@@ -1,0 +1,2841 @@
+{
+ "id": "ihl_meslek",
+ "name": "İslami İlimler (Alan Bilgisi)",
+ "color": "0xFF047857",
+ "topics": [
+  {
+   "id": "isl_kuran_tefsir",
+   "title": "Kur'an İlimleri ve Tefsir",
+   "minutes": 8,
+   "summary": [
+    [
+     "Ulûmü'l-Kur'ân ve nüzul",
+     "Kur'an'ı anlamaya yardımcı ilimlerin bütününe ulûmü'l-Kur'ân denir; nüzul, esbâb-ı nüzul, Mekkî-Medenî, nâsih-mensuh, muhkem-müteşâbih, i'câz ve kıraat bunların başlıcalarıdır. İlk vahiy 610 yılında Ramazan ayında Hira mağarasında Alak suresinin ilk beş ayetiyle gelmiş, nüzul yaklaşık 23 yıl sürmüştür. Kur'an'ın bir defada değil, olaylara ve ihtiyaçlara göre parça parça (münecceman) indirilmesi tedrîc ilkesinin temelidir."
+    ],
+    [
+     "Mekkî ve Medenî ayırımı",
+     "Yaygın ölçüt zaman ölçütüdür: Hicretten önce inenler Mekkî, sonra inenler Medenî sayılır. Mekkî surelerde tevhit, ahiret, peygamber kıssaları ve ahlak; kısa ve ahenkli ayetler; \"Ey insanlar\" hitabı öne çıkar. Medenî surelerde ibadet, aile, ticaret, savaş hükümleri, münafıklar ve Ehl-i kitapla ilişkiler; \"Ey iman edenler\" hitabı yaygındır."
+    ],
+    [
+     "Cem ve istinsah",
+     "Hz. Peygamber döneminde ayetler vahiy kâtiplerince yazılmış ve ezberlenmişti. Hz. Ebû Bekir döneminde Yemâme Savaşı'nda çok sayıda hafızın şehit olması üzerine Hz. Ömer'in önerisiyle Zeyd b. Sâbit başkanlığında Kur'an iki kapak arasında toplanmış (cem) ve mushaf adını almıştır. Hz. Osman döneminde okuyuş farklılıkları üzerine Kureyş lehçesi esas alınarak çoğaltılan nüshalar (istinsah) merkezlere gönderilmiştir."
+    ],
+    [
+     "Harekeleme ve noktalama",
+     "İlk mushaflar nokta ve harekesizdi. Okuma hatalarını önlemek için Ebü'l-Esved ed-Düelî noktalarla hareke sistemini, Nasr b. Âsım ve Yahyâ b. Ya'mer benzer harfleri ayıran noktalamayı (i'câm) geliştirmiştir. Bugünkü hareke işaretlerinin temeli Halil b. Ahmed'e dayandırılır."
+    ],
+    [
+     "Kıraat ilmi",
+     "Kıraat, Kur'an kelimelerinin farklı okunuş biçimlerini senetleriyle inceler. İbn Mücâhid yedi kıraat imamını (Nâfi', İbn Kesîr, Ebû Amr, İbn Âmir, Âsım, Hamza, Kisâî) belirlemiş, sonradan Ebû Ca'fer, Ya'kūb ve Halef ile on kıraat kabul görmüştür. İbnü'l-Cezerî'ye göre sahih kıraatin ölçütleri sahih senet, Osman mushafının hattına ve Arap diline uygunluktur. Türkiye'de yaygın okuyuş Âsım kıraatinin Hafs rivayetidir."
+    ],
+    [
+     "Tecvit esasları",
+     "Tecvit, harfleri mahreç ve sıfatlarına uygun okuma ilmidir. Nûn sâkin ve tenvinin dört hâli izhar, idgam, iklâb ve ihfâdır; mim sâkinin hâlleri izhâr-ı şefevî, idgâm-ı şefevî ve ihfâ-yı şefevîdir. Med; tabiî, muttasıl, munfasıl, lâzım ve ârız gibi türlere ayrılır; kalkale harfleri kaf, tı, be, cim ve daldır."
+    ],
+    [
+     "Tefsir çeşitleri",
+     "Rivayet (me'sûr) tefsiri ayet, hadis, sahabe ve tâbiûn sözlerine dayanır (Taberî, İbn Kesîr). Dirayet (re'y) tefsiri dil, akıl ve ilimlerle yorum yapar (Zemahşerî, Fahreddin er-Râzî, Beyzâvî). İşârî tefsir tasavvufi sezgilere (Kuşeyrî, Sülemî), fıkhî tefsir hükümlere (Cessâs, Kurtubî) yoğunlaşır. Modern dönemde konulu (mevzûî), içtimai ve nüzul sırasına göre tefsir öne çıkmıştır."
+    ],
+    [
+     "Müfessirler ve Türk tefsir geleneği",
+     "Sahabede İbn Abbas \"Tercümânü'l-Kur'ân\" olarak anılır; tâbiûn döneminde Mekke, Medine ve Irak (Kûfe) tefsir ekolleri oluşmuştur. Mâtürîdî'nin Te'vîlâtü'l-Kur'ân'ı Hanefî-Mâtürîdî çizginin temel tefsiridir. Cumhuriyet döneminde Elmalılı Muhammed Hamdi Yazır'ın Hak Dini Kur'an Dili adlı eseri Diyanet İşleri Başkanlığınca yazdırılmıştır."
+    ],
+    [
+     "Meal ve tefsir usulü",
+     "Meal, Kur'an'ın anlamını başka bir dile aktaran ve onun yerini tutmayan yaklaşık çeviridir; kelimesi kelimesine (harfî) ve anlamı esas alan (tefsîrî) çeviri türleri vardır. Tefsir usulüne göre Kur'an önce Kur'an'la, sonra sünnetle, sahabe sözleriyle ve Arap diliyle açıklanır; bağlam (siyak-sibak), nüzul sebebi ve dilin kuralları gözetilir. İsrâiliyat denen Ehl-i kitap kaynaklı rivayetler eleştirel biçimde değerlendirilmelidir."
+    ]
+   ],
+   "mustKnow": [
+    "İlk vahiy: Alak suresi 1–5. ayetler, 610, Ramazan, Hira mağarası.",
+    "Cem: Hz. Ebû Bekir dönemi, Yemâme Savaşı sonrası, Zeyd b. Sâbit başkanlığında; ortaya çıkan nüsha \"mushaf\".",
+    "İstinsah: Hz. Osman dönemi, Kureyş lehçesi esas, nüshalar merkezlere gönderildi.",
+    "Mekkî-Medenî ayırımında yaygın ölçüt hicrettir (zaman ölçütü).",
+    "Yedi kıraat imamını İbn Mücâhid belirlemiştir; Türkiye'de Âsım kıraati Hafs rivayeti okunur.",
+    "Nûn sâkin/tenvin: izhar (boğaz harfleri), idgam (ye, nun, mim, vav, lam, ra), iklâb (be), ihfâ (kalan 15 harf).",
+    "Rivayet tefsiri: Taberî; dirayet tefsiri: Zemahşerî (Keşşâf), Râzî (Mefâtîhu'l-gayb); işârî: Kuşeyrî.",
+    "Ulûmü'l-Kur'ân klasikleri: Zerkeşî (el-Burhân) ve Süyûtî (el-İtkân).",
+    "Hak Dini Kur'an Dili: Elmalılı Hamdi Yazır; Tefsîrü'l-Menâr: Muhammed Abduh ve Reşîd Rızâ.",
+    "Muhkem-müteşâbih ayırımının dayanağı Âl-i İmrân suresi 7. ayettir."
+   ],
+   "haps": [
+    {
+     "f": "Kur'an'ın iki kapak arasında toplanması (cem) hangi halife döneminde, kimin başkanlığında yapıldı?",
+     "b": "Hz. Ebû Bekir döneminde, Yemâme Savaşı'ndan sonra Zeyd b. Sâbit başkanlığında.",
+     "hot": true
+    },
+    {
+     "f": "İstinsahın sebebi ve esas alınan lehçe?",
+     "b": "Hz. Osman döneminde fethedilen bölgelerde ortaya çıkan okuyuş farklılıkları; Kureyş lehçesi esas alındı.",
+     "hot": true
+    },
+    {
+     "f": "İklâb nedir?",
+     "b": "Nûn sâkin veya tenvinden sonra be harfi gelince nûnun mime çevrilip gunneyle okunması."
+    },
+    {
+     "f": "Sahih kıraatin üç ölçütü (İbnü'l-Cezerî)?",
+     "b": "Sahih senet, Osman mushafının hattına uygunluk, Arap dili kurallarına uygunluk."
+    },
+    {
+     "f": "Rivayet ve dirayet tefsirine birer örnek?",
+     "b": "Rivayet: Taberî, Câmiu'l-beyân; dirayet: Zemahşerî, el-Keşşâf (ya da Râzî, Mefâtîhu'l-gayb)."
+    },
+    {
+     "f": "Tefsir ile te'vil farkı?",
+     "b": "Tefsir daha çok rivayet ve lafzın açık anlamıyla açıklama; te'vil lafzı muhtemel anlamlardan delille birine yöneltme (dirayet ağırlıklı)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kur'an'ın indirilmesine sebep olan olayları ve soruları inceleyen ilim dalı hangisidir?",
+     "o": [
+      "Nâsih-mensuh",
+      "Garîbü'l-Kur'ân",
+      "İ'câzü'l-Kur'ân",
+      "Esbâb-ı nüzul",
+      "Vücûh ve nezâir"
+     ],
+     "a": 3,
+     "e": "Ayetlerin inmesine yol açan olay ve soruları inceleyen ilim esbâb-ı nüzuldür. Nâsih-mensuh hükmü kaldırılan-kaldıran ayetleri, garîbü'l-Kur'ân anlamı kapalı kelimeleri, i'câz Kur'an'ın taklit edilemezliğini, vücûh ve nezâir ise bir kelimenin farklı anlamlarını inceler.",
+     "l": 1
+    },
+    {
+     "q": "Kur'an'ın Hz. Ebû Bekir döneminde iki kapak arasında toplanmasını doğrudan tetikleyen gelişme aşağıdakilerden hangisidir?",
+     "o": [
+      "Ermenistan ve Azerbaycan seferinde kıraat farklılıklarının görülmesi",
+      "Kerbela olayından sonra ortaya çıkan siyasi ayrılıklar",
+      "Bedir Savaşı'nda vahiy kâtiplerinin şehit düşmesi",
+      "Yemâme Savaşı'nda çok sayıda hafızın şehit olması",
+      "Fetihlerle Arapçayı bilmeyenlerin okuyuş hatalarının artması"
+     ],
+     "a": 3,
+     "e": "Yemâme Savaşı'nda (Hz. Ebû Bekir dönemi) pek çok hafızın şehit olması, Hz. Ömer'in cem teklifini doğurdu. Ermenistan-Azerbaycan seferindeki okuyuş farkları Hz. Osman dönemindeki istinsahın; Arap olmayanların okuma hataları ise harekeleme ve noktalamanın sebebidir.",
+     "l": 1
+    },
+    {
+     "q": "Hz. Osman döneminde Kur'an çoğaltılırken okuyuş farklılığında hangi lehçenin esas alınması istenmiştir?",
+     "o": [
+      "Temîm lehçesi",
+      "Hüzeyl lehçesi",
+      "Medine'deki Evs lehçesi",
+      "Yemen'deki Himyer lehçesi",
+      "Kureyş lehçesi"
+     ],
+     "a": 4,
+     "e": "Hz. Osman, istinsah heyetine bir anlaşmazlık olduğunda Kur'an'ın indiği Kureyş lehçesine göre yazmalarını söylemiştir. Diğer şıklar Arap kabile lehçeleridir ancak esas alınmamıştır.",
+     "l": 1
+    },
+    {
+     "q": "İlk vahiy hangi surenin ayetleridir?",
+     "o": [
+      "Fâtiha suresinin tamamı",
+      "Müddessir suresinin ilk yedi ayeti",
+      "İhlâs suresinin tamamı",
+      "Kadr suresinin ilk ayeti",
+      "Alak suresinin ilk beş ayeti"
+     ],
+     "a": 4,
+     "e": "Kaynaklarda genel kabul gören görüşe göre ilk inen ayetler \"Oku!\" emriyle başlayan Alak suresinin ilk beş ayetidir. Müddessir'in başı fetret döneminden sonra inen ilk ayetler olarak anılır; Kadr suresi Kur'an'ın indirildiği geceden söz eder.",
+     "l": 1
+    },
+    {
+     "q": "Nûn sâkin veya tenvinden sonra boğaz (halk) harflerinden biri gelirse uygulanan tecvit kuralı hangisidir?",
+     "o": [
+      "İhfâ",
+      "İklâb",
+      "İzhar",
+      "İdgâm-ı meal-gunne",
+      "Kalkale"
+     ],
+     "a": 2,
+     "e": "Boğaz harflerinden (hemze, he, ayın, ha, gayın, hı) önce gelen nûn sâkin ve tenvin açıkça okunur; bu izhardır. İhfâ 15 harfte gizleme, iklâb be harfinde mime çevirme, idgam ye-nun-mim-vav ve lam-ra harflerinde katmadır; kalkale ise sâkin kalkale harflerinin titretilmesidir.",
+     "l": 1
+    },
+    {
+     "q": "\"Tercümânü'l-Kur'ân\" unvanıyla anılan sahabi kimdir?",
+     "o": [
+      "Abdullah b. Mes'ûd",
+      "Übey b. Ka'b",
+      "Zeyd b. Sâbit",
+      "Ebû Hüreyre",
+      "Abdullah b. Abbas"
+     ],
+     "a": 4,
+     "e": "Hz. Peygamber'in duasına mazhar olduğu rivayet edilen İbn Abbas, tefsirdeki otoritesiyle \"Kur'an'ın tercümanı\" diye anılır; Mekke tefsir ekolü ona dayanır. İbn Mes'ûd Irak (Kûfe), Übey b. Ka'b Medine ekolüyle ilişkilendirilir. Zeyd b. Sâbit cem ve istinsahta görev almıştır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Medenî surelerin genel özelliklerinden biri değildir?",
+     "o": [
+      "Ağırlıklı olarak kısa ve secili ayetlerle tevhit ve ahiret inancını işlemesi",
+      "Münafıklardan söz etmesi",
+      "Miras, nikâh ve ticaret gibi hükümler içermesi",
+      "\"Ey iman edenler\" hitabının sık geçmesi",
+      "Ehl-i kitapla ilişkilere geniş yer vermesi"
+     ],
+     "a": 0,
+     "e": "Kısa, ahenkli ayetlerle tevhit ve ahireti işlemek Mekkî surelerin özelliğidir. Münafıklar, hukuki hükümler, \"Ey iman edenler\" hitabı ve Ehl-i kitapla ilişkiler Medine döneminin şartlarını yansıttığı için Medenî surelerin özellikleridir.",
+     "l": 1
+    },
+    {
+     "q": "Rivayet (me'sûr) tefsirinin en önemli örneği kabul edilen Câmiu'l-beyân adlı eserin müellifi kimdir?",
+     "o": [
+      "Taberî",
+      "Zemahşerî",
+      "Beyzâvî",
+      "Kuşeyrî",
+      "Cessâs"
+     ],
+     "a": 0,
+     "e": "Câmiu'l-beyân an te'vîli âyi'l-Kur'ân, Muhammed b. Cerîr et-Taberî'nin rivayetleri senetleriyle aktaran tefsiridir. Zemahşerî ve Beyzâvî dirayet, Kuşeyrî işârî, Cessâs ise fıkhî (ahkâm) tefsirin temsilcileridir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki eserlerden hangisi ulûmü'l-Kur'ân alanının klasik kaynaklarındandır?",
+     "o": [
+      "el-İtkân fî ulûmi'l-Kur'ân",
+      "el-Muvatta'",
+      "Kitâbü't-Tevhîd",
+      "İhyâü ulûmi'd-dîn",
+      "Mukaddime"
+     ],
+     "a": 0,
+     "e": "Süyûtî'nin el-İtkân'ı ve Zerkeşî'nin el-Burhân'ı Kur'an ilimlerinin temel kaynaklarıdır. el-Muvatta' İmam Mâlik'in hadis-fıkıh eseri, Kitâbü't-Tevhîd Mâtürîdî'nin kelam eseri, İhyâ Gazzâlî'nin, Mukaddime İbn Haldun'un eseridir.",
+     "l": 1
+    },
+    {
+     "q": "I. Âsım kıraati Hafs rivayeti\nII. Nâfi' kıraati Verş rivayeti\nIII. Ebû Amr kıraati Dûrî rivayeti\nTürkiye'de ve İslam dünyasının büyük bölümünde yaygın olarak okunan kıraat ve rivayet hangisidir?",
+     "o": [
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I"
+     ],
+     "a": 4,
+     "e": "Türkiye ve İslam dünyasının büyük bölümünde Âsım kıraatinin Hafs rivayeti okunur. Nâfi'in Verş rivayeti Kuzey ve Batı Afrika'nın bazı bölgelerinde, Ebû Amr'ın Dûrî rivayeti Sudan gibi bazı bölgelerde okunur; ancak bunlar Türkiye'de yaygın değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, \"Bu kelimede nûn sâkinden sonra be harfi geldiği için nûn mime dönüştürülerek gunneyle okunur.\" açıklamasını yapıyor. Öğretmenin anlattığı kural hangisidir?",
+     "o": [
+      "İhfâ-yı şefevî",
+      "İdgâm-ı bilâ gunne",
+      "İzhâr-ı şefevî",
+      "İklâb",
+      "İdgâm-ı misleyn"
+     ],
+     "a": 3,
+     "e": "Nûn sâkin veya tenvinden sonra be gelirse nûn mime çevrilir (kalb) ve gunneyle okunur; buna iklâb denir. İhfâ-yı şefevî mim sâkinden sonra be gelmesidir (mim zaten mimdir, çevrilmez). İdgâm-ı bilâ gunne lam ve ra harflerinde; izhâr-ı şefevî mim sâkinden sonra mim ve be dışındaki harflerde; idgâm-ı misleyn aynı iki harfin birleşmesinde uygulanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir kelimede med harfinden sonra hemze aynı kelime içinde gelirse uygulanan med türü hangisidir?",
+     "o": [
+      "Med-i munfasıl",
+      "Med-i tabiî",
+      "Med-i ârız",
+      "Med-i muttasıl",
+      "Med-i lîn"
+     ],
+     "a": 3,
+     "e": "Med harfi ile hemze aynı kelimedeyse med-i muttasıl (bitişik), ayrı kelimelerdeyse med-i munfasıl (ayrık) olur. Med-i tabiî sebepsiz asli uzatma, med-i ârız vakıf sebebiyle oluşan sükûna bağlı uzatma, med-i lîn ise üstünlü harften sonra gelen sâkin vav veya yeyle ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Fahreddin er-Râzî'nin Mefâtîhu'l-gayb adlı tefsiri için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Yalnız sahabe ve tâbiûn sözlerini senetleriyle aktaran rivayet tefsiridir.",
+      "Kelam ve felsefe tartışmalarına geniş yer veren dirayet tefsiridir.",
+      "Tasavvufi sezgileri esas alan işârî bir tefsirdir.",
+      "Sadece ahkâm ayetlerini ele alan fıkhî bir tefsirdir.",
+      "Mu'tezilî görüşleri savunmak için yazılmış bir tefsirdir."
+     ],
+     "a": 1,
+     "e": "Et-Tefsîrü'l-kebîr olarak da bilinen Mefâtîhu'l-gayb, Eş'arî kelamcı Râzî'nin akli tartışmalara, kelam ve felsefi meselelere geniş yer verdiği bir dirayet tefsiridir. Mu'tezilî eğilimli dirayet tefsiri Zemahşerî'nin el-Keşşâf'ıdır; işârî tefsire Kuşeyrî, fıkhî tefsire Cessâs örnektir.",
+     "l": 2
+    },
+    {
+     "q": "Hz. Ebû Bekir dönemindeki cem ile Hz. Osman dönemindeki istinsah karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Cemde ilk kez harekeler konmuş, istinsahta noktalama yapılmıştır.",
+      "Cem Hz. Ömer'in, istinsah Hz. Ali'nin başkanlığında yürütülmüştür.",
+      "Cemin amacı Kur'an'ı tek nüshada toplamak, istinsahın amacı okuyuş birliğini sağlayacak nüshaları çoğaltıp dağıtmaktır.",
+      "Cem Kureyş lehçesi esas alınarak, istinsah ise bütün lehçeler bir arada yazılarak yapılmıştır.",
+      "İstinsahta sure sayısı artırılmış, cemde ise bazı sureler çıkarılmıştır."
+     ],
+     "a": 2,
+     "e": "Cem, hafız kayıplarına karşı yazılı malzemeyi resmî bir nüshada toplamak; istinsah ise farklı okuyuşların yol açtığı tartışmaları bitirmek için bu nüshadan çoğaltılan mushafları merkezlere göndermektir. Harekeleme ve noktalama daha sonraki dönemde yapılmıştır; her iki faaliyette de Zeyd b. Sâbit görev almıştır; sure sayısında değişiklik söz konusu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Muhkem ve müteşâbih ayetlerin varlığına doğrudan işaret eden ayet hangi surededir?",
+     "o": [
+      "Bakara",
+      "Nisâ",
+      "Hicr",
+      "Kadr",
+      "Âl-i İmrân"
+     ],
+     "a": 4,
+     "e": "Âl-i İmrân suresinin 7. ayeti Kur'an'da muhkem ayetlerin \"kitabın anası\" olduğunu, bir kısmının ise müteşâbih olduğunu bildirir. Hicr 9 Kur'an'ın korunmasını, Kadr suresi indiriliş gecesini anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki eser-müellif eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Te'vîlâtü'l-Kur'ân – Mâtürîdî",
+      "Ahkâmü'l-Kur'ân – Cessâs",
+      "el-Keşşâf – Beyzâvî",
+      "Letâifü'l-işârât – Kuşeyrî",
+      "el-Burhân fî ulûmi'l-Kur'ân – Zerkeşî"
+     ],
+     "a": 2,
+     "e": "el-Keşşâf Zemahşerî'nindir. Beyzâvî'nin tefsiri Envârü't-tenzîl ve esrârü't-te'vîl'dir ve büyük ölçüde Keşşâf'tan yararlanarak Ehl-i sünnet çizgisinde yazılmıştır. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'ın parça parça indirilmesinin (tedrîc) hikmetleriyle ilgili olarak aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Ayetlerin Arapça dışındaki dillere çevrilmesini kolaylaştırmak",
+      "Hz. Peygamber'in kalbini sağlamlaştırmak",
+      "Ezberlenmesini ve anlaşılmasını kolaylaştırmak",
+      "Hükümleri toplumun hazırlık durumuna göre aşamalı yerleştirmek",
+      "Ortaya çıkan olay ve sorulara zamanında cevap vermek"
+     ],
+     "a": 0,
+     "e": "Tedrîcin hikmetleri arasında Peygamber'in kalbinin sağlamlaştırılması (Furkân suresinde işaret edilir), ezber ve anlamayı kolaylaştırma, hükümlerin aşamalı yerleşmesi (içki yasağı örneği) ve olaylara cevap verme sayılır. Başka dillere çeviriyi kolaylaştırmak klasik kaynaklarda sayılan bir hikmet değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir müfessir, bir ayeti açıklarken önce aynı konudaki başka ayetlere, ardından sahih hadislere ve sahabe görüşlerine başvuruyor; Arap dilinin kurallarını da gözetiyor. Bu yaklaşım aşağıdakilerden hangisini en iyi yansıtır?",
+     "o": [
+      "Yalnızca aklı ölçü alan felsefi yorum yöntemini",
+      "Kur'an'ın önce Kur'an'la, sonra sünnetle açıklanmasını esas alan tefsir usulünü",
+      "Ayetlerin bâtınî anlamlarını öne çıkaran işârî yöntemi",
+      "Ayetleri çağdaş bilimsel bulgulara göre yorumlayan ilmî tefsiri",
+      "İsrâiliyatı birincil kaynak kabul eden kıssa merkezli yöntemi"
+     ],
+     "a": 1,
+     "e": "Kaynaklara göre tefsirin en sağlam yolu Kur'an'ın Kur'an'la, sonra sünnetle, sahabe sözleriyle ve dilin kurallarıyla açıklanmasıdır. Senaryo bu sıralamayı yansıtır. Diğer şıklar ya tek bir unsuru mutlaklaştırır ya da (İsrâiliyat gibi) eleştirel kullanılması gereken bir kaynağı öne çıkarır.",
+     "l": 2
+    },
+    {
+     "q": "Kalkale harflerinin tamamı aşağıdakilerin hangisinde verilmiştir?",
+     "o": [
+      "Kaf, tı, ra, cim, lam",
+      "Kaf, tı, be, cim, dal",
+      "Be, mim, vav, ye, nun",
+      "Hemze, he, ayın, ha, gayın",
+      "Sad, dad, tı, zı, kaf"
+     ],
+     "a": 1,
+     "e": "Kalkale harfleri \"kutbu cedd\" ifadesinde toplanan kaf, tı, be, cim ve daldır; sâkin olduklarında titretilerek okunurlar. Hemze-he-ayın-ha-gayın boğaz harfleri, sad-dad-tı-zı ise itbak (kalın) harfleridir.",
+     "l": 2
+    },
+    {
+     "q": "Kur'an'ın başka bir dile aktarılmasıyla ilgili aşağıdaki ifadelerden hangisi İslam âlimlerinin genel yaklaşımına uygun değildir?",
+     "o": [
+      "Meal, anlamın yaklaşık bir aktarımıdır.",
+      "Harfî çeviri çoğu zaman anlamı bozabileceği için tefsîrî çeviri tercih edilir.",
+      "Meal, insan emeği olduğundan hata ihtimali taşır.",
+      "Mealler Kur'an'ın mesajını Arapça bilmeyenlere ulaştırmada önemlidir.",
+      "Meal, Kur'an'ın yerini tutar; namazda Arapça metin yerine okunması bütün mezheplere göre aynı hükümdedir."
+     ],
+     "a": 4,
+     "e": "Meal Kur'an'ın yerini tutmaz; i'câz lafız ve mananın birlikteliğindedir. Namazda Arapça dışında okuma meselesinde Ebû Hanîfe'ye nispet edilen ve sonradan döndüğü rivayet edilen görüş dışında âlimlerin çoğunluğu Arapça okumayı şart koşar; dolayısıyla \"bütün mezheplere göre aynı hüküm\" ifadesi de yanlıştır. Diğer ifadeler meal anlayışına uygundur.",
+     "l": 3
+    },
+    {
+     "q": "İbn Mücâhid'in belirlediği yedi kıraat imamından üçü aynı şehre nispet edilir. Bu şehir aşağıdakilerden hangisidir?",
+     "o": [
+      "Kûfe",
+      "Mekke",
+      "Medine",
+      "Basra",
+      "Şam"
+     ],
+     "a": 0,
+     "e": "Yedi imamdan Âsım, Hamza ve Kisâî Kûfelidir. Nâfi' Medine'nin, İbn Kesîr Mekke'nin, Ebû Amr Basra'nın, İbn Âmir Şam'ın kıraat imamıdır. Bu dağılım Kûfe'nin erken dönemde kıraat merkezi olduğunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerin hangisinde mim sâkinden sonra gelen harfe göre uygulanacak kural doğru eşleştirilmiştir?",
+     "o": [
+      "Mim sâkin + be → ihfâ-yı şefevî",
+      "Mim sâkin + mim → izhâr-ı şefevî",
+      "Mim sâkin + be → iklâb",
+      "Mim sâkin + lam → idgâm-ı şefevî",
+      "Mim sâkin + nun → ihfâ-yı hakîkî"
+     ],
+     "a": 0,
+     "e": "Mim sâkinden sonra be gelirse ihfâ-yı şefevî, mim gelirse idgâm-ı şefevî (misleyn), bu iki harf dışında bir harf gelirse izhâr-ı şefevî olur. İklâb ve ihfâ-yı hakîkî nûn sâkin ve tenvine ait kurallardır.",
+     "l": 3
+    },
+    {
+     "q": "I. Sahih bir senetle nakledilmiş olması\nII. Osman mushaflarından birinin yazısına (resmine) uygun olması\nIII. Yedi kıraat imamından birine nispet edilmesi\nIV. Arap dilinin kurallarına uygun düşmesi\nİbnü'l-Cezerî'nin sahih kıraat ölçütleri arasında hangileri yer alır?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "I, III ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 2,
+     "e": "İbnü'l-Cezerî sahih kıraat için sahih senet, Osman mushaflarından birinin hattına (ihtimalen de olsa) uygunluk ve Arap diline uygunluk şartlarını sayar. Yedi imamdan birine nispet şart değildir; nitekim on kıraatteki Ebû Ca'fer, Ya'kūb ve Halef'in okuyuşları da sahih kabul edilir.",
+     "l": 3
+    },
+    {
+     "q": "Tefsir ile te'vil arasındaki farka dair aşağıdaki değerlendirmelerden hangisi kaynaklardaki yaygın ayırıma en uygundur?",
+     "o": [
+      "Tefsir yalnız Mekkî, te'vil yalnız Medenî ayetler için kullanılır.",
+      "Te'vil, ayetin indiği sebebi anlatmak; tefsir ise kıraat farklarını açıklamaktır.",
+      "Tefsir sadece Arapça yazılan, te'vil ise başka dillere yapılan açıklamalardır.",
+      "Tefsir daha çok rivayete ve lafzın açık anlamına, te'vil ise lafzı muhtemel anlamlardan birine delille yöneltmeye dayanır.",
+      "Te'vil kavramını yalnızca Mu'tezile kullanmış, Ehl-i sünnet hiç kullanmamıştır."
+     ],
+     "a": 3,
+     "e": "Kaynaklara göre tefsir rivayet ve açık anlam (beyan) ağırlıklıyken te'vil dirayet ağırlıklıdır: Lafzın taşıyabileceği anlamlardan birini delille tercih etmektir. Mâtürîdî eserine Te'vîlâtü'l-Kur'ân adını vermiş, Taberî de \"te'vil\" kelimesini tefsir anlamında kullanmıştır; dolayısıyla te'vil Ehl-i sünnet tarafından da kullanılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"Bir tefsir öğretmeni, sınıfta Âdem kıssasıyla ilgili Kur'an'da yer almayan ayrıntıları (yasak ağacın türü, yılanın rolü vb.) aktaran rivayetleri değerlendiriyor.\" Öğretmenin bu rivayetlere yaklaşımı tefsir usulüne göre nasıl olmalıdır?",
+     "o": [
+      "Sahabe döneminde nakledildikleri için hepsini kesin bilgi olarak sunmalıdır.",
+      "İsrâiliyat kapsamındaki bu rivayetleri Kur'an ve sahih sünnetle çelişip çelişmediğine bakarak eleştirel biçimde ele almalıdır.",
+      "Ehl-i kitap kaynaklı oldukları için hiçbir koşulda anmamalıdır.",
+      "Kıssanın asıl anlamının bu ayrıntılar olduğunu vurgulamalıdır.",
+      "Bu rivayetleri esbâb-ı nüzul bilgisi olarak sınıflandırmalıdır."
+     ],
+     "a": 1,
+     "e": "Ehl-i kitap kaynaklı rivayetlere İsrâiliyat denir. Kaynaklara göre bunlar Kur'an ve sahih sünnete uyanlar, aykırı olanlar ve hakkında hüküm verilemeyenler şeklinde ayrılır; eleştirel yaklaşım esastır. Bunlar kesin bilgi değildir, tümüyle yasak da sayılmamıştır; ayetin indiği olayı anlatan esbâb-ı nüzul ile de karıştırılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Muhammed Abduh ve öğrencisi Reşîd Rızâ'nın Tefsîrü'l-Menâr adlı eseri hangi tefsir yönelimiyle anılır?",
+     "o": [
+      "İşârî-tasavvufi tefsir",
+      "İçtimai-edebî ve ıslahçı tefsir",
+      "Fıkhî-mezhebî tefsir",
+      "Bâtınî tefsir",
+      "Rivayet tefsiri"
+     ],
+     "a": 1,
+     "e": "Tefsîrü'l-Menâr, modern dönemde Müslüman toplumların sorunlarına çözüm arayan, taklide karşı çıkan ve Kur'an'ın hidayet yönünü öne çıkaran içtimai-edebî (ıslahçı) tefsirin başlıca örneğidir. Diğer şıklardaki yönelimler bu eserin temel karakterini yansıtmaz.",
+     "l": 3
+    },
+    {
+     "q": "Nüzul sırasına göre tefsir yönteminin temel varsayımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mushaftaki sure sıralaması nüzul sırasıyla aynıdır.",
+      "Ayetler yalnız indiği döneme hitap eder, evrensel mesaj içermez.",
+      "Ayetleri indiriliş sırası ve tarihî bağlamı içinde okumak, mesajın gelişimini daha iyi kavratır.",
+      "Medenî sureler Mekkî surelerden önce okunmalıdır.",
+      "Nüzul sırası tamamen kesin ve tartışmasız bilinmektedir."
+     ],
+     "a": 2,
+     "e": "Nüzul sırasına göre tefsir (örneğin İzzet Derveze'nin et-Tefsîrü'l-hadîs'i) ayetleri iniş sırasına ve tarihî bağlama göre okuyarak mesajın aşamalarını göstermeyi amaçlar. Mushaf tertibi nüzul sırasından farklıdır; nüzul sırası da büyük ölçüde rivayetlere dayalı olup bazı noktalarda tartışmalıdır. Yöntem Kur'an'ın evrenselliğini reddetmez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi i'câzü'l-Kur'ân konusunun kapsamında değerlendirilir?",
+     "o": [
+      "Ayetlerin nüzul sırasına göre tasnifi",
+      "Kur'an'ın benzerini getirme çağrısı (tehaddî) ve dil-üslup üstünlüğü",
+      "Kıraat imamlarının ravileri",
+      "Mushafın harekelenme aşamaları",
+      "Bir ayetin hükmünün başka bir ayetle kaldırılması"
+     ],
+     "a": 1,
+     "e": "İ'câz, Kur'an'ın benzerinin getirilemeyeceği, yani mucize oluşudur; tehaddî ayetleri ve dil-üslup, gaybî haberler gibi yönler bu konuda incelenir. Nüzul sırası, kıraat ravileri, harekeleme ve nesih farklı ulûmü'l-Kur'ân başlıklarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Hz. Osman dönemindeki istinsah heyetinde görev aldığı kaynaklarda belirtilen sahabiler arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Zeyd b. Sâbit",
+      "Abdullah b. Zübeyr",
+      "Ebû Hüreyre",
+      "Saîd b. Âs",
+      "Abdurrahman b. Hâris"
+     ],
+     "a": 2,
+     "e": "Kaynaklarda istinsah heyeti Zeyd b. Sâbit, Abdullah b. Zübeyr, Saîd b. Âs ve Abdurrahman b. Hâris b. Hişâm olarak geçer. Ebû Hüreyre en çok hadis rivayet eden sahabi olarak bilinir; istinsah heyetinde anılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Elmalılı Muhammed Hamdi Yazır'ın Hak Dini Kur'an Dili adlı tefsiriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Osmanlı döneminde Arapça yazılmış bir rivayet tefsiridir.",
+      "Yalnızca ahkâm ayetlerini açıklayan fıkhî bir tefsirdir.",
+      "Nüzul sırasına göre düzenlenmiş ilk Türkçe tefsirdir.",
+      "Cumhuriyet döneminde Diyanet İşleri Başkanlığınca yazdırılmış Türkçe bir tefsirdir.",
+      "Mu'tezilî kelam görüşlerini savunmak amacıyla yazılmıştır."
+     ],
+     "a": 3,
+     "e": "Hak Dini Kur'an Dili, TBMM kararı doğrultusunda Diyanet İşleri Başkanlığınca Elmalılı Hamdi Yazır'a yazdırılan, meal ve tefsirden oluşan Türkçe bir eserdir; dil, kelam ve fıkıh tartışmalarına yer veren dirayet ağırlıklı bir tefsirdir. Mushaf sırasını izler; Ehl-i sünnet çizgisindedir.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "isl_hadis",
+   "title": "Hadis ve Siyer",
+   "minutes": 8,
+   "summary": [
+    [
+     "Hadis, sünnet ve temel kavramlar",
+     "Hadis, Hz. Peygamber'in söz, fiil ve onaylarını (takrir) aktaran rivayetlerdir; sünnet ise onun dinî hayattaki örnek uygulamasıdır. Rivayet zincirine sened (isnad), aktarılan söze metin, aktaran kişiye râvi denir. Anlamı Allah'a, lafzı Peygamber'e ait kabul edilen sözlere hadis-i kudsî adı verilir."
+    ],
+    [
+     "Sahih, hasen ve zayıf",
+     "Sahih hadisin beş şartı vardır: senedin muttasıl olması, râvilerin âdil ve zabıt sahibi olması, hadisin şâz ve illetli olmaması. Hasen hadiste râvilerin zabtı sahih hadistekinden biraz hafiftir. Bu şartlardan birini taşımayan hadis zayıftır; uydurma hadise mevzû denir."
+    ],
+    [
+     "Sayı ve nispet açısından hadisler",
+     "Her tabakada yalan üzerinde birleşmeleri aklen mümkün olmayan kalabalık bir topluluğun naklettiği haber mütevâtirdir; bu sayıya ulaşmayan haber âhâttır ve meşhur, azîz, garîb diye ayrılır. Söz Peygamber'e ulaşıyorsa merfû, sahabede kalıyorsa mevkuf, tâbiûnda kalıyorsa maktû adını alır."
+    ],
+    [
+     "Senette kopukluk",
+     "Tâbiînin sahabeyi atlayarak doğrudan Peygamber'den naklettiği hadis mürseldir. Senedin başından râvi düşmüşse muallak, ortasından bir râvi düşmüşse munkatı', art arda iki veya daha fazla râvi düşmüşse mu'dal denir. Râvilerin güvenilirliğini inceleyen ilme cerh ve ta'dil adı verilir."
+    ],
+    [
+     "Yazım ve tedvin",
+     "Peygamber döneminde bazı sahabiler hadisleri sahifelere yazmıştır (Abdullah b. Amr'ın es-Sahîfetü's-sâdıka'sı gibi). Resmî tedvin Emevî halifesi Ömer b. Abdülazîz'in emriyle başlamış, İbn Şihâb ez-Zührî bu çalışmanın öncüsü olmuştur. Hicrî 3. yüzyıl hadis tasnifinin altın çağıdır."
+    ],
+    [
+     "Hadis eseri türleri",
+     "Musannef, câmi' ve sünen konulara göre; müsned ise hadisleri rivayet eden sahabiye göre düzenlenir. Câmi' sekiz ana konuyu (akaid, ahkâm, siyer, âdâb, tefsir, fiten, eşrâtü's-sâat, menâkıb) kapsar; sünen ise ağırlıklı olarak ahkâm hadislerini içerir. Erbaîn kırk hadis, müstedrek bir eserin şartlarına uyup ona alınmamış hadisleri derleyen eserdir."
+    ],
+    [
+     "Kütüb-i Sitte",
+     "Altı temel hadis kitabı Buhârî ve Müslim'in Sahîh'leri ile Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce'nin Sünen'leridir. Buhârî ve Müslim'in eserlerine birlikte Sahîhayn denir. Bazı âlimler altıncı kitap olarak İbn Mâce yerine İmam Mâlik'in Muvatta'ını veya Dârimî'nin Sünen'ini sayar."
+    ],
+    [
+     "Siyer kaynakları ve Mekke dönemi",
+     "Siyer, Peygamber'in hayatını; megâzî ise gazvelerini inceler. İbn İshak'ın eseri İbn Hişâm'ın düzenlemesiyle ulaşmıştır; Vâkıdî'nin Kitâbü'l-Megâzî'si ve İbn Sa'd'ın et-Tabakātü'l-kübrâ'sı diğer temel kaynaklardır. Mekke döneminde 610'da vahiy başlamış, gizli davet, açık davet, Habeşistan hicretleri, boykot, Hüzün yılı, Tâif yolculuğu ve Akabe biatları yaşanmıştır."
+    ],
+    [
+     "Medine dönemi",
+     "622'deki hicretten sonra Mescid-i Nebevî inşa edilmiş, muhacir ve ensar arasında kardeşlik (muâhât) kurulmuş, Medine Vesikası hazırlanmıştır. Bedir (624), Uhud (625), Hendek (627), Hudeybiye Antlaşması (628), Hayber (628) ve Mekke'nin fethi (630) başlıca olaylardır. Veda Haccı 632'de yapılmış, Hz. Peygamber aynı yıl vefat etmiştir."
+    ]
+   ],
+   "mustKnow": [
+    "Sahih hadisin şartları: ittisâl, adalet, zabt, şâz olmama, illetsizlik.",
+    "Merfû: Peygamber'e; mevkuf: sahabeye; maktû: tâbiûna ait söz.",
+    "Mürsel: tâbiî + sahabe atlanmış; mu'dal: art arda en az iki râvi düşmüş.",
+    "Resmî tedvin: Ömer b. Abdülazîz'in emri, öncüsü İbn Şihâb ez-Zührî.",
+    "Müsned sahabiye göre; musannef, câmi' ve sünen konulara göre düzenlenir.",
+    "Kütüb-i Sitte: Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî, İbn Mâce.",
+    "Fethu'l-bârî: İbn Hacer'in Buhârî şerhi; Riyâzü's-sâlihîn ve Erbaîn: Nevevî.",
+    "Siyerin temel kaynağı: İbn İshak, İbn Hişâm rivayetiyle (es-Sîretü'n-nebeviyye).",
+    "Bedir 624, Uhud 625, Hendek 627, Hudeybiye 628, Mekke'nin fethi 630, Veda Haccı 632.",
+    "Hüzün yılı (619): Hz. Hatice ve Ebû Tâlib'in vefatı."
+   ],
+   "haps": [
+    {
+     "f": "Sahih hadisin beş şartı?",
+     "b": "Senedin muttasıl olması, râvilerin âdil ve zabıt sahibi olması, şâz ve illetli olmaması.",
+     "hot": true
+    },
+    {
+     "f": "Müsned ile sünen farkı?",
+     "b": "Müsned hadisleri rivayet eden sahabiye göre; sünen ahkâm konularına göre (fıkıh bablarına göre) düzenlenir.",
+     "hot": true
+    },
+    {
+     "f": "Mürsel hadis nedir?",
+     "b": "Tâbiînin, aradaki sahabiyi anmadan doğrudan Hz. Peygamber'den naklettiği hadis."
+    },
+    {
+     "f": "Hadis-i kudsî nedir?",
+     "b": "Anlamı Allah'a, lafzı Hz. Peygamber'e ait kabul edilen ve Peygamber'in Allah'tan naklettiği söz."
+    },
+    {
+     "f": "Hudeybiye Antlaşması'nın önemi?",
+     "b": "628'de Kureyş, Müslümanları siyasi taraf olarak tanıdı; barış ortamında İslam hızla yayıldı ve Mekke'nin fethine giden yol açıldı."
+    },
+    {
+     "f": "Kütüb-i Sitte'nin altıncı kitabı konusundaki farklılık?",
+     "b": "Yaygın görüş İbn Mâce; bazı âlimler Muvatta'ı veya Dârimî'nin Sünen'ini sayar."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hz. Peygamber'in huzurunda yapılan bir davranışı görüp ses çıkarmaması ve onaylaması şeklinde ortaya çıkan sünnete ne ad verilir?",
+     "o": [
+      "Kavlî sünnet",
+      "Takrîrî sünnet",
+      "Fiilî sünnet",
+      "Hadis-i kudsî",
+      "Mevkuf haber"
+     ],
+     "a": 1,
+     "e": "Peygamber'in bir söz veya davranışı görüp susarak ya da açıkça onaylaması takrîrî sünnettir. Kavlî sünnet sözleri, fiilî sünnet davranışlarıdır. Hadis-i kudsî anlamı Allah'a ait söz, mevkuf ise sahabeye ait haberdir.",
+     "l": 1
+    },
+    {
+     "q": "Bir hadisi Hz. Peygamber'e kadar ulaştıran râviler zincirine ne denir?",
+     "o": [
+      "Metin",
+      "Tabaka",
+      "Muhaddis",
+      "Şerh",
+      "Sened"
+     ],
+     "a": 4,
+     "e": "Hadisi nakleden râvilerin oluşturduğu zincir sened veya isnaddır. Metin hadisin söz kısmı, tabaka aynı kuşaktaki râviler, muhaddis hadis âlimi, şerh ise açıklamadır.",
+     "l": 1
+    },
+    {
+     "q": "Hadislerin resmî olarak toplanması (tedvin) için ilk emri veren Emevî halifesi kimdir?",
+     "o": [
+      "Ömer b. Abdülazîz",
+      "Muâviye b. Ebû Süfyân",
+      "Abdülmelik b. Mervân",
+      "I. Velîd",
+      "Hişâm b. Abdülmelik"
+     ],
+     "a": 0,
+     "e": "Kaynaklarda resmî tedvin emri Ömer b. Abdülazîz'e nispet edilir; bu çalışmanın öncüsü İbn Şihâb ez-Zührî'dir. Diğer halifeler Emevî yöneticileridir ancak tedvin emriyle anılmazlar.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Kütüb-i Sitte içinde yer almaz?",
+     "o": [
+      "Sahîh-i Buhârî",
+      "Müsned (Ahmed b. Hanbel)",
+      "Sünen-i Ebû Dâvûd",
+      "Sünen-i Tirmizî",
+      "Sünen-i Nesâî"
+     ],
+     "a": 1,
+     "e": "Kütüb-i Sitte; Buhârî, Müslim, Ebû Dâvûd, Tirmizî, Nesâî ve İbn Mâce'nin eserleridir. Ahmed b. Hanbel'in Müsned'i çok hacimli ve önemli bir eser olmakla birlikte bu altılı içinde sayılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Sözü sahabeye ait olan, Hz. Peygamber'e ulaşmayan rivayete ne ad verilir?",
+     "o": [
+      "Merfû",
+      "Maktû",
+      "Mevkuf",
+      "Mürsel",
+      "Muallak"
+     ],
+     "a": 2,
+     "e": "Sahabeye ait söz ve fiiller mevkuf, Peygamber'e ait olanlar merfû, tâbiûna ait olanlar maktûdur. Mürsel ve muallak senetteki kopuklukla ilgili terimlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Hz. Peygamber'in hayatıyla ilgili temel kaynak kabul edilen eseri İbn İshak'tan derleyip düzenleyerek sonraki nesillere ulaştıran âlim kimdir?",
+     "o": [
+      "Vâkıdî",
+      "İbn Sa'd",
+      "Taberî",
+      "İbn Hişâm",
+      "Belâzürî"
+     ],
+     "a": 3,
+     "e": "İbn İshak'ın siyer eseri büyük ölçüde İbn Hişâm'ın es-Sîretü'n-nebeviyye'si aracılığıyla bize ulaşmıştır. Vâkıdî megâzî, İbn Sa'd tabakat, Taberî ve Belâzürî ise genel tarih ve fütuh eserleriyle bilinir.",
+     "l": 1
+    },
+    {
+     "q": "Hz. Hatice ile Ebû Tâlib'in vefat ettiği yıl kaynaklarda nasıl anılır?",
+     "o": [
+      "Fil yılı",
+      "Heyetler yılı",
+      "Boykot yılı",
+      "Hüzün yılı",
+      "Fetih yılı"
+     ],
+     "a": 3,
+     "e": "Peygamber'in en büyük destekçileri olan eşi Hz. Hatice ile amcası Ebû Tâlib'in aynı yıl (619) vefatı nedeniyle bu yıla Hüzün yılı (âmü'l-hüzn) denir. Fil yılı Peygamber'in doğum yılı, Heyetler yılı Medine'ye elçilerin geldiği yıldır.",
+     "l": 1
+    },
+    {
+     "q": "Hz. Peygamber'in Medine'ye hicretten sonra ilk yaptığı işlerden biri olan muhacirlerle ensar arasında kurulan kardeşliğe ne ad verilir?",
+     "o": [
+      "Mübâhele",
+      "Mîsâk",
+      "Muâhât",
+      "Biat",
+      "Ridde"
+     ],
+     "a": 2,
+     "e": "Muâhât, muhacirlerle ensar arasında kurulan kardeşliktir. Mübâhele karşılıklı lanetleşme daveti, mîsâk antlaşma, biat bağlılık sözü, ridde ise dinden dönme anlamına gelir.",
+     "l": 1
+    },
+    {
+     "q": "Bir hadisin senedinde art arda iki râvinin düştüğü tespit edilmiştir. Bu hadis aşağıdakilerden hangisi olarak adlandırılır?",
+     "o": [
+      "Mürsel",
+      "Munkatı'",
+      "Muallak",
+      "Mu'dal",
+      "Müdrec"
+     ],
+     "a": 3,
+     "e": "Senedin ortasında art arda iki veya daha fazla râvinin düşmesi mu'daldır. Munkatı' bir râvi düşmesi, mürsel tâbiînin sahabeyi atlaması, muallak senedin baş tarafından râvi düşmesidir. Müdrec ise metne veya senede râvinin kendi sözünün karışmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Ahmed b. Hanbel'in el-Müsned adlı eserinin tasnif yöntemi aşağıdakilerden hangisidir?",
+     "o": [
+      "Hadisler, onları rivayet eden sahabilerin adlarına göre bir araya getirilmiştir.",
+      "Hadisler yalnızca fıkıh konularına göre bablara ayrılmıştır.",
+      "Hadisler metinlerinin ilk harfine göre alfabetik sıralanmıştır.",
+      "Sadece kırk hadis seçilerek açıklanmıştır.",
+      "Başka bir eserin şartlarına uyup ona alınmamış hadisler derlenmiştir."
+     ],
+     "a": 0,
+     "e": "Müsned türü eserlerde sahabe esas alınır: Her sahabinin rivayetleri bir başlık altında toplanır. Konulara göre tasnif câmi', sünen ve musannef; kırk hadis erbaîn; bir eserin şartlarına uyup alınmamış hadisler müstedrek türünün özelliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Hasen hadisi sahih hadisten ayıran temel özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Senedinde kopukluk bulunması",
+      "Râvilerinden birinin yalancılıkla itham edilmesi",
+      "Râvilerinden birinin zabtının sahih hadis râvisine göre biraz daha hafif olması",
+      "Metninin Kur'an'a aykırı olması",
+      "Sadece sahabe sözü olması"
+     ],
+     "a": 2,
+     "e": "Hasen hadis, sahih hadisin şartlarını taşır; tek farkı râvi veya râvilerin zabtının biraz daha hafif olmasıdır. Senette kopukluk ve yalancılık zayıf veya mevzû hadise yol açar; sahabe sözü olmak ise mevkuf kavramıyla ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Hadis rivayet eden kişilerin güvenilirliklerini ve kusurlarını inceleyen hadis ilmi hangisidir?",
+     "o": [
+      "Garîbü'l-hadîs",
+      "Muhtelifü'l-hadîs",
+      "Nâsihu'l-hadîs ve mensûhuh",
+      "Cerh ve ta'dîl",
+      "Esbâbü vürûdi'l-hadîs"
+     ],
+     "a": 3,
+     "e": "Râvilerin kusurlarını ortaya koyma (cerh) ve güvenilirliklerini tespit etme (ta'dîl) ilmi cerh ve ta'dîldir. Garîbü'l-hadîs anlamı kapalı kelimeleri, muhtelifü'l-hadîs çelişkili görünen hadislerin uzlaştırılmasını, esbâbü vürûd hadislerin söylenme sebeplerini inceler.",
+     "l": 2
+    },
+    {
+     "q": "I. Buhârî\nII. Müslim\nIII. Tirmizî\nIV. İbn Mâce\nEserlerine \"sahih\" adı verilen ve birlikte Sahîhayn olarak anılan muhaddisler hangileridir?",
+     "o": [
+      "I ve III",
+      "I ve II",
+      "II ve IV",
+      "I, II ve III",
+      "III ve IV"
+     ],
+     "a": 1,
+     "e": "Sahîhayn, yalnızca sahih hadisleri toplama amacı güden Buhârî ve Müslim'in eserleridir. Tirmizî ve İbn Mâce'nin eserleri sünen türündedir ve sahih dışında hasen ve zayıf hadisler de içerir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki şerh-eser eşleştirmelerinden hangisi doğrudur?",
+     "o": [
+      "Fethu'l-bârî – Sahîh-i Buhârî",
+      "el-Minhâc – Sünen-i Ebû Dâvûd",
+      "Umdetü'l-kārî – Muvatta'",
+      "Fethu'l-bârî – Sahîh-i Müslim",
+      "el-Minhâc – Müsned"
+     ],
+     "a": 0,
+     "e": "İbn Hacer el-Askalânî'nin Fethu'l-bârî'si ve Bedreddin el-Aynî'nin Umdetü'l-kārî'si Buhârî şerhleridir. Nevevî'nin el-Minhâc'ı ise Sahîh-i Müslim şerhidir. Bu nedenle yalnızca ilk eşleştirme doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Câmi' türü hadis eserlerini sünen türünden ayıran temel özellik nedir?",
+     "o": [
+      "Ahkâm dışında akaid, tefsir, siyer, âdâb, fiten gibi konuları da kapsaması",
+      "Hadislerin sahabe adına göre sıralanması",
+      "Yalnızca kudsî hadisleri içermesi",
+      "Senetlerin tamamen çıkarılmış olması",
+      "Sadece zayıf hadislerin toplanması"
+     ],
+     "a": 0,
+     "e": "Câmi' türü sekiz ana konu başlığını kapsayan kapsamlı eserlerdir (Buhârî'nin el-Câmiu's-sahîh'i gibi). Sünen ise ağırlıklı olarak fıkıh konularına (ahkâm) göre düzenlenir. Sahabe adına göre sıralama müsned türünün özelliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Hz. Peygamber'in hayatındaki aşağıdaki olaylardan hangisi Mekke döneminde gerçekleşmemiştir?",
+     "o": [
+      "Habeşistan'a hicret",
+      "Kureyş'in boykotu",
+      "Tâif yolculuğu",
+      "Muâhât'ın kurulması",
+      "Akabe biatları"
+     ],
+     "a": 3,
+     "e": "Muâhât (kardeşlik) hicretten sonra Medine'de kurulmuştur. Habeşistan hicretleri, boykot, Tâif yolculuğu ve Akabe biatları Mekke döneminin olaylarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Hicretin ardından Medine'deki Müslümanlar, Yahudiler ve diğer gruplar arasındaki ilişkileri düzenleyen belge aşağıdakilerden hangisidir?",
+     "o": [
+      "Hudeybiye Antlaşması",
+      "Hilfü'l-fudûl",
+      "Akabe Biatı",
+      "Medine Vesikası",
+      "Veda Hutbesi"
+     ],
+     "a": 3,
+     "e": "Medine Vesikası (Medine Sözleşmesi), şehirdeki toplulukların hak ve yükümlülüklerini belirleyen yazılı bir belgedir. Hudeybiye Kureyş'le yapılan antlaşma, Hilfü'l-fudûl peygamberlik öncesi Mekke'de kurulan adalet cemiyeti, Akabe biatları hicret öncesi Medinelilerle yapılan bağlılık sözleri, Veda Hutbesi ise 632'de irat edilen hutbedir.",
+     "l": 2
+    },
+    {
+     "q": "Bir hadis öğretmeni, \"Bu rivayeti Saîd b. Müseyyeb, sahabeyi anmadan 'Resûlullah şöyle buyurdu' diye nakletmiştir.\" diyor. Öğretmenin söz ettiği rivayetin türü ve fıkıh mezheplerinin buna yaklaşımı hakkında aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Rivayet mürseldir; Hanefî ve Mâlikîler belli şartlarla bu tür hadislerle amel etmiş, Şâfiî ise ek şartlar aramıştır.",
+      "Rivayet mevzûdur; bütün mezhepler bunu kesin olarak reddeder.",
+      "Rivayet mütevâtirdir; inkârı küfür sayılır.",
+      "Rivayet mevkuftur; çünkü söz Saîd b. Müseyyeb'e aittir.",
+      "Rivayet maktûdur; Peygamber'e nispet edilmesi mümkün değildir."
+     ],
+     "a": 0,
+     "e": "Saîd b. Müseyyeb tâbiûndandır; sahabeyi atlayarak Peygamber'den nakil yapması mürseldir. Kaynaklara göre Hanefî ve Mâlikîler güvenilir tâbiînin mürsellerini genel olarak delil kabul etmiş, Şâfiî ise başka bir rivayetle desteklenmesi gibi şartlar aramıştır (Saîd b. Müseyyeb'in mürsellerini özellikle değerli saydığı da nakledilir). Söz Peygamber'e nispet edildiği için mevkuf ya da maktû değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki gelişmeler kronolojik olarak sıralandığında üçüncü sırada hangisi yer alır?",
+     "o": [
+      "Bedir Savaşı",
+      "Uhud Savaşı",
+      "Hendek Savaşı",
+      "Akabe biatları",
+      "Hudeybiye Antlaşması"
+     ],
+     "a": 1,
+     "e": "Sıralama: Akabe biatları (621-622) → Bedir (624) → Uhud (625) → Hendek (627) → Hudeybiye (628). Buna göre üçüncü sırada Uhud Savaşı yer alır.",
+     "l": 3
+    },
+    {
+     "q": "I. Senedinin muttasıl olması\nII. Râvilerin âdil ve zabıt sahibi olması\nIII. Başka bir senetle de rivayet edilmiş olması\nIV. Daha güvenilir râvilerin rivayetine aykırı olmaması\nV. Gizli bir kusur taşımaması\nYukarıdakilerden hangisi sahih hadisin şartları arasında sayılmaz?",
+     "o": [
+      "I",
+      "II",
+      "IV",
+      "V",
+      "III"
+     ],
+     "a": 4,
+     "e": "Sahih hadisin şartları ittisâl (I), adalet ve zabt (II), şâz olmama (IV) ve illetsizliktir (V). Birden fazla senetle rivayet edilmek şart değildir; tek senetle gelen (garîb) bir hadis de sahih olabilir. Nitekim Buhârî'nin ilk hadisi olan niyet hadisi ilk tabakalarda garîbdir.",
+     "l": 3
+    },
+    {
+     "q": "Tirmizî'nin hadis usulüne katkısıyla ilgili aşağıdaki ifadelerden hangisi kaynaklarda özellikle vurgulanır?",
+     "o": [
+      "Hadisleri ilk kez sahabe adlarına göre sıralaması",
+      "Hasen hadis terimini yaygın ve sistemli biçimde kullanarak hadislerin derecesini belirtmesi",
+      "Yalnızca mütevâtir hadisleri toplaması",
+      "Kütüb-i Sitte'nin ilk derleyicisi olması",
+      "Mevzû hadisleri sistematik olarak ayıklayan ilk eseri yazması"
+     ],
+     "a": 1,
+     "e": "Tirmizî, Sünen'inde (el-Câmi') her hadisten sonra sıhhat derecesini belirtmiş ve hasen terimini yaygınlaştırmıştır. Sahabe adlarına göre tasnif müsned türünün özelliğidir; eserinde yalnız mütevâtir hadis yoktur; Kütüb-i Sitte'nin ilk derleyicisi değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci, \"Mütevâtir haber de âhâd haber de aynı derecede kesin bilgi ifade eder.\" diyor. Öğrencinin bu yargısı kaynaklara göre nasıl değerlendirilmelidir?",
+     "o": [
+      "Doğrudur; senet sahih olduktan sonra sayı önemli değildir.",
+      "Yanlıştır; âhâd haber mütevâtirden daha kesin bilgi ifade eder.",
+      "Yanlıştır; mütevâtir haber kesin (yakînî) bilgi ifade ederken âhâd haberin genellikle zan ifade ettiği kabul edilir.",
+      "Doğrudur; ancak yalnızca hadis-i kudsîler için geçerlidir.",
+      "Yanlıştır; çünkü mütevâtir haber yalnızca ahlaki konularda bulunur."
+     ],
+     "a": 2,
+     "e": "Kaynaklarda mütevâtir haberin zarurî ve kesin bilgi ifade ettiği, âhâd haberin ise çoğunluğa göre zan (galib-i zan) ifade ettiği belirtilir; bu nedenle akaid konularında âhâd haberle delil getirilmesi tartışılmıştır. Ehl-i hadisten bazı âlimler sahih âhâd haberin de bilgi ifade ettiğini savunmuştur; ama iki türün eşit kesinlikte olduğu genel bir kabul değildir.",
+     "l": 3
+    },
+    {
+     "q": "Peygamberlik öncesinde Mekke'de haksızlığa uğrayanların hakkını korumak amacıyla kurulan ve Hz. Muhammed'in de katıldığı cemiyet aşağıdakilerden hangisidir?",
+     "o": [
+      "Dârü'n-nedve",
+      "Dârü'l-erkam",
+      "Ehl-i suffe",
+      "Muâhât",
+      "Hilfü'l-fudûl"
+     ],
+     "a": 4,
+     "e": "Hilfü'l-fudûl, Mekke'de haksızlığa uğrayanları korumak için kurulan ve Hz. Muhammed'in gençliğinde katıldığı cemiyettir. Dârü'n-nedve Mekke'nin danışma meclisi, Dârü'l-erkam erken dönemde Müslümanların toplandığı ev, Ehl-i suffe Mescid-i Nebevî'de eğitim gören sahabiler, muâhât ise Medine'deki kardeşliktir.",
+     "l": 2
+    },
+    {
+     "q": "Hudeybiye Antlaşması'nın sonuçlarına ilişkin aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Kureyş, Müslümanları bir taraf olarak resmen tanımıştır.",
+      "Barış ortamında İslam'ın yayılması hızlanmıştır.",
+      "Hükümdarlara İslam'a davet mektupları gönderilmesine zemin hazırlamıştır.",
+      "Antlaşma maddeleri ilk bakışta Müslümanların aleyhine görünmüştür.",
+      "Mekke'nin savaşsız fethiyle sonuçlanmış ve Kâbe'deki putlar o yıl kaldırılmıştır."
+     ],
+     "a": 4,
+     "e": "Mekke'nin fethi 630'da, Kureyş'in antlaşmayı bozması üzerine gerçekleşmiştir; Hudeybiye 628'dedir. Diğer şıklar antlaşmanın kaynaklarda sayılan sonuçlarıdır; Kur'an'da (Fetih suresi) bu antlaşma \"apaçık bir fetih\" olarak nitelenir.",
+     "l": 3
+    },
+    {
+     "q": "Hadis tarihinde hicrî 3. yüzyılın \"altın çağ\" olarak anılmasının temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Hadislerin yazılmasının ilk kez bu dönemde başlaması",
+      "Kütüb-i Sitte başta olmak üzere temel hadis eserlerinin bu dönemde tasnif edilmesi",
+      "İlk sahifelerin bu dönemde yazılması",
+      "Tedvin emrinin bu yüzyılda verilmesi",
+      "Hadis şerhlerinin ilk ve en kapsamlı örneklerinin bu dönemde yazılması"
+     ],
+     "a": 1,
+     "e": "Buhârî, Müslim, Ebû Dâvûd, Tirmizî, İbn Mâce ve (4. yüzyılın başında vefat eden) Nesâî'nin eserleri büyük ölçüde hicrî 3. yüzyılda derlendiği için bu dönem tasnif döneminin zirvesidir. Yazım Peygamber döneminde, sahifeler sahabe döneminde, tedvin emri 2. yüzyılın başında başlamıştır; Fethu'l-bârî gibi büyük şerhler çok sonraki dönemlere aittir.",
+     "l": 3
+    },
+    {
+     "q": "Peygamberimizin hayatını, gazvelerini ve sahabeyi tabakalar hâlinde ele alan et-Tabakātü'l-kübrâ adlı eserin yazarı kimdir?",
+     "o": [
+      "İbn Hişâm",
+      "Vâkıdî",
+      "İbn Sa'd",
+      "İbn Kesîr",
+      "Kādî İyâz"
+     ],
+     "a": 2,
+     "e": "et-Tabakātü'l-kübrâ, Vâkıdî'nin kâtibi olarak da bilinen İbn Sa'd'ın eseridir. İbn Hişâm siyer, Vâkıdî megâzî, Kādî İyâz ise eş-Şifâ adlı şemâil eseriyle tanınır; İbn Kesîr'in siyer bölümü el-Bidâye ve'n-nihâye içindedir.",
+     "l": 2
+    },
+    {
+     "q": "Hz. Peygamber'in akrabalarını İslam'a davet etmesini emreden ayetin inmesiyle başlayan dönem aşağıdakilerden hangisidir?",
+     "o": [
+      "Fetret dönemi",
+      "Medine dönemi",
+      "Gizli davet dönemi",
+      "Hicret dönemi",
+      "Açık davet dönemi"
+     ],
+     "a": 4,
+     "e": "Kaynaklara göre yaklaşık üç yıl süren gizli davetten sonra yakın akrabaların uyarılmasını emreden ayetle (Şuarâ suresi) açık davet dönemine geçilmiştir. Fetret vahyin bir süre kesilmesi, Medine dönemi hicret sonrasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Hadislerin anlaşılmasında \"esbâbü vürûdi'l-hadîs\" bilgisinin önemi aşağıdakilerden hangisiyle en iyi açıklanır?",
+     "o": [
+      "Hadisin söylendiği bağlamı göstererek yanlış genellemeleri önlemesi",
+      "Râvilerin doğum ve ölüm tarihlerini tespit etmesi",
+      "Hadisin sened zincirini kısaltması",
+      "Hadisleri Arapçadan başka dillere çevirmesi",
+      "Hadislerin sayısını artırması"
+     ],
+     "a": 0,
+     "e": "Esbâbü vürûd, hadisin hangi olay veya soru üzerine söylendiğini inceler; tıpkı esbâb-ı nüzul gibi bağlamı ortaya koyarak sözün kapsamını doğru belirlemeye yardım eder. Râvilerin hayatı ricâl ilmine, sened incelemesi isnad tenkidine aittir.",
+     "l": 2
+    },
+    {
+     "q": "Hadis rivayetinde \"bi'l-mana rivayet\" kavramıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Hadisin anlamının değiştirilerek aktarılmasıdır ve bütün âlimlerce yasaklanmıştır.",
+      "Yalnızca Kur'an ayetleri için kullanılan bir yöntemdir.",
+      "Hadisin lafzı yerine anlamını, dili ve anlamı iyi bilen râvinin kendi ifadesiyle aktarmasıdır.",
+      "Hadisin senedini atlayarak yalnızca metni aktarmaktır.",
+      "Hadisi başka dile tercüme etmektir."
+     ],
+     "a": 2,
+     "e": "Mana ile rivayet, râvinin hadisin anlamını koruyarak farklı kelimelerle aktarmasıdır. Kaynaklara göre âlimlerin çoğunluğu, Arapçayı ve anlamı iyi bilen râviler için bunu caiz görmüştür; anlamın değiştirilmesi söz konusu değildir. Kur'an için mana ile rivayet geçerli değildir.",
+     "l": 3
+    },
+    {
+     "q": "Mekke'nin fethinden hemen sonra Hevâzin kabilesine karşı yapılan savaş aşağıdakilerden hangisidir?",
+     "o": [
+      "Mûte Savaşı",
+      "Hayber'in fethi",
+      "Tebük Seferi",
+      "Benî Kurayza Kuşatması",
+      "Huneyn Savaşı"
+     ],
+     "a": 4,
+     "e": "630'da Mekke'nin fethinden kısa süre sonra Hevâzin ve Sakîf kabilelerine karşı Huneyn Savaşı yapılmıştır. Mûte Bizans'a bağlı güçlerle 629'da, Hayber 628'de, Tebük Seferi 630'da Bizans'a karşı, Benî Kurayza kuşatması Hendek'ten sonra 627'de gerçekleşmiştir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "isl_fikih",
+   "title": "Fıkıh ve Fıkıh Usulü",
+   "minutes": 8,
+   "summary": [
+    [
+     "Fıkıh ve fıkıh usulü",
+     "Fıkıh, ameli şer'î hükümleri ayrıntılı delillerinden çıkarıp bilmektir; Ebû Hanîfe ise onu \"kişinin lehine ve aleyhine olanı bilmesi\" diye tanımlamıştır. Fıkıh usulü, hüküm çıkarmanın (istinbat) yöntemlerini, delilleri ve müçtehidin şartlarını inceler. İlk usul eseri olarak İmam Şâfiî'nin er-Risâle'si kabul edilir."
+    ],
+    [
+     "Asli deliller",
+     "Üzerinde ittifak edilen dört delil Kitap, Sünnet, icma ve kıyastır. İcma, Hz. Peygamber'den sonra bir dönemdeki müçtehitlerin bir hüküm üzerinde birleşmesidir. Kıyas, hakkında nas bulunmayan bir meseleyi ortak illet sebebiyle nas bulunan meselenin hükmüne bağlamaktır; rükünleri asl, fer', illet ve hükümdür."
+    ],
+    [
+     "Tali (ihtilaflı) deliller",
+     "İstihsan özellikle Hanefîlerle, istislah (mesâlih-i mürsele) ve Medine ehlinin ameli Mâlikîlerle, istishâb Şâfiîlerle anılır. Örf, sedd-i zerâi', sahabe kavli ve bizden önceki şeriatlar da kaynaklara göre farklı ölçülerde kabul edilen delillerdir. Şâtıbî'nin el-Muvâfakāt'ı şeriatın amaçlarını (makāsıd) sistemleştiren eserdir."
+    ],
+    [
+     "Hüküm türleri",
+     "Teklifî hükümler farz, vacip, sünnet (mendup), mubah, mekruh ve haramdır; Hanefîler kat'i delille sabit olanı farz, zannî delille sabit olanı vacip sayar. Vaz'î hükümler sebep, şart, mâni, sıhhat-fesat-butlan, azimet-ruhsat gibi kavramlardır. Mekruh Hanefîlerde tahrîmen ve tenzîhen olarak ikiye ayrılır."
+    ],
+    [
+     "İbadetler",
+     "Taharet (abdest, gusül, teyemmüm), namaz, oruç, zekât, hac ve kurban ibadetler bölümünün konularıdır. Hanefîlere göre abdestin farzları dörttür; Şâfiîler niyet ve tertibi de ekler. Namazın dışındaki (şartlar) ve içindeki (rükünler) farzlar altışardır; vitir ve kurban Hanefîlerce vacip, diğer mezheplerce sünnet kabul edilir."
+    ],
+    [
+     "Zekât ve hac",
+     "Zekât, nisap miktarı mala sahip olup üzerinden bir yıl geçen Müslümanın ticari mal, altın, gümüş ve paradan kırkta bir oranında vermesi gereken ibadettir; harcanacağı sekiz sınıf Tevbe suresi 60. ayette sayılır. Hanefîlere göre haccın farzları ihram, Arafat vakfesi ve ziyaret tavafıdır; sa'y, Müzdelife vakfesi, şeytan taşlama ve veda tavafı vaciptir."
+    ],
+    [
+     "Muamelat ve diğer bölümler",
+     "Muamelat; alım-satım (bey'), selem, istisna', icâre (kira), şirket, mudârebe, rehin, kefalet, havale, vekâlet, vakıf gibi akitleri kapsar. Aile hukuku nikâh, mehir, talak ve iddeti; feraiz mirası; ukubat had, kısas ve ta'zir cezalarını inceler. Mecelle, Ahmed Cevdet Paşa başkanlığında hazırlanan ve Hanefî fıkhına dayanan medeni hukuk kanunudur."
+    ],
+    [
+     "Mezhepler",
+     "Hanefî (Ebû Hanîfe; Ebû Yûsuf, İmam Muhammed), Mâlikî (Mâlik b. Enes; el-Muvatta'), Şâfiî (Muhammed b. İdrîs eş-Şâfiî; er-Risâle, el-Ümm) ve Hanbelî (Ahmed b. Hanbel) Sünnî fıkıh mezhepleridir. Ca'ferî (İmâmiyye) ve Zeydî mezhepleri Şiî fıkhını temsil eder; Zâhirîlik nasların zahirine bağlılığıyla tanınır. Erken dönemde Irak'ta ehl-i re'y, Hicaz'da ehl-i hadis yönelimleri belirgindi."
+    ]
+   ],
+   "mustKnow": [
+    "Asli deliller: Kitap, Sünnet, icma, kıyas.",
+    "Kıyasın rükünleri: asl, fer', illet, hüküm.",
+    "İstihsan → Hanefî; mesâlih-i mürsele ve Medine ameli → Mâlikî; istishâb → Şâfiî ile özdeşleşir.",
+    "İlk usul eseri: Şâfiî, er-Risâle; makāsıdın sistemleştiricisi: Şâtıbî, el-Muvâfakāt.",
+    "Hanefîlerde farz kat'i, vacip zannî delille sabittir.",
+    "Hanefîlere göre abdestin farzları: yüzü yıkamak, kolları dirseklerle yıkamak, başın dörtte birini meshetmek, ayakları topuklarla yıkamak.",
+    "Namazın dıştaki farzları: hadesten ve necasetten taharet, setr-i avret, istikbâl-i kıble, vakit, niyet.",
+    "Zekât oranı kırkta bir; zekât verilecek sekiz sınıf Tevbe 60'ta.",
+    "Mecelle: Ahmed Cevdet Paşa başkanlığında, Hanefî fıkhına dayalı; ilk 100 maddenin büyük kısmı küllî kaidelerdir.",
+    "Zaruriyyât (beş temel değer): din, can, akıl, nesil, mal."
+   ],
+   "haps": [
+    {
+     "f": "Kıyas örneği: rakının hükmü?",
+     "b": "Asl: şarap; fer': rakı; illet: sarhoşluk vermesi (iskâr); hüküm: haramlık.",
+     "hot": true
+    },
+    {
+     "f": "Farz ile vacip farkı (Hanefî)?",
+     "b": "Farz kat'i delille sabittir, inkârı küfür sayılır; vacip zannî delille sabittir, inkârı küfür sayılmaz ama terki günahtır.",
+     "hot": true
+    },
+    {
+     "f": "İstihsan nedir?",
+     "b": "Müçtehidin daha güçlü bir delil sebebiyle bir meselede kıyasın gerektirdiği hükümden ayrılması; Hanefîlerle özdeşleşir."
+    },
+    {
+     "f": "Fâsit ile bâtıl farkı (Hanefî, muamelat)?",
+     "b": "Bâtıl akit aslı (rükün) itibarıyla kusurlu, hiç doğmamış sayılır; fâsit akit aslı sağlam ama vasfı kusurlu olandır."
+    },
+    {
+     "f": "Haccın farzları (Hanefî)?",
+     "b": "İhram, Arafat vakfesi, ziyaret tavafı."
+    },
+    {
+     "f": "Mudârebe nedir?",
+     "b": "Bir tarafın sermaye, diğerinin emek koyduğu ve kârın paylaşıldığı ortaklık."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hakkında nas bulunmayan bir meselenin hükmünü, aralarındaki ortak illet sebebiyle nas bulunan meselenin hükmüne bağlamaya ne ad verilir?",
+     "o": [
+      "İcma",
+      "İstishâb",
+      "Örf",
+      "Kıyas",
+      "İstihsan"
+     ],
+     "a": 3,
+     "e": "Ortak illet üzerinden yeni meseleye hüküm taşımak kıyastır. İcma müçtehitlerin ittifakı, istishâb önceki durumun devamına hükmetme, örf toplumun yerleşik uygulaması, istihsan ise kıyastan daha güçlü bir delil nedeniyle ayrılmaktır.",
+     "l": 1
+    },
+    {
+     "q": "İlk fıkıh usulü eseri olarak kabul edilen er-Risâle'nin müellifi kimdir?",
+     "o": [
+      "Ebû Hanîfe",
+      "İmam Mâlik",
+      "İmam Şâfiî",
+      "Ahmed b. Hanbel",
+      "Ebû Yûsuf"
+     ],
+     "a": 2,
+     "e": "er-Risâle, Muhammed b. İdrîs eş-Şâfiî'nin usul alanındaki temel eseridir ve sistemli ilk usul kitabı sayılır. Diğer imamların bu alanda böyle bir telif eseri günümüze ulaşmamıştır; Ebû Yûsuf ise Kitâbü'l-Harâc ile tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi üzerinde ittifak edilen dört asli delilden biri değildir?",
+     "o": [
+      "Kitap",
+      "İstihsan",
+      "Sünnet",
+      "İcma",
+      "Kıyas"
+     ],
+     "a": 1,
+     "e": "Asli deliller Kitap, Sünnet, icma ve kıyastır. İstihsan özellikle Hanefîlerce kullanılan, Şâfiî'nin ise eleştirdiği tali bir delildir.",
+     "l": 1
+    },
+    {
+     "q": "Hanefî mezhebine göre abdestin farzlarından biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Niyet etmek",
+      "Başın dörtte birini meshetmek",
+      "Ağza ve burna su vermek",
+      "Uzuvları belirli sırayla yıkamak",
+      "Kulakları meshetmek"
+     ],
+     "a": 1,
+     "e": "Hanefîlere göre abdestin farzları dörttür: yüzü yıkamak, kolları dirseklerle yıkamak, başın dörtte birini meshetmek ve ayakları topuklarla yıkamak. Niyet ve tertip Şâfiîlerde farzdır; ağza-burna su vermek ve kulakları meshetmek Hanefîlerde abdestin sünnetlerindendir.",
+     "l": 1
+    },
+    {
+     "q": "Zekâtın kimlere verileceğini sekiz sınıf hâlinde sayan ayet hangi surededir?",
+     "o": [
+      "Bakara",
+      "Nisâ",
+      "Tevbe",
+      "Mâide",
+      "Enfâl"
+     ],
+     "a": 2,
+     "e": "Zekât verilecek sınıflar (fakirler, miskinler, zekât memurları, müellefe-i kulûb, köleler, borçlular, Allah yolunda olanlar, yolcular) Tevbe suresi 60. ayette sayılır.",
+     "l": 1
+    },
+    {
+     "q": "Muhammed b. Hasan eş-Şeybânî ve Ebû Yûsuf hangi mezhep imamının en önemli öğrencilerindendir?",
+     "o": [
+      "İmam Mâlik",
+      "İmam Şâfiî",
+      "Ahmed b. Hanbel",
+      "Ca'fer es-Sâdık",
+      "Ebû Hanîfe"
+     ],
+     "a": 4,
+     "e": "Ebû Yûsuf ve İmam Muhammed Ebû Hanîfe'nin önde gelen öğrencileridir; Züfer de bu öğrenciler arasında sayılır. Hanefî mezhebinin görüşleri büyük ölçüde İmam Muhammed'in eserleriyle aktarılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Bir tarafın sermaye, diğer tarafın emek koyduğu ve kârın önceden belirlenen oranda paylaşıldığı ortaklık türü hangisidir?",
+     "o": [
+      "Selem",
+      "Mudârebe",
+      "İcâre",
+      "Kefalet",
+      "Havale"
+     ],
+     "a": 1,
+     "e": "Sermaye-emek ortaklığı mudârebedir. Selem bedeli peşin, malı vadeli satış; icâre kira; kefalet borca kefil olma; havale borcun başka birine nakledilmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Osmanlı Devleti'nde Hanefî fıkhına dayanarak hazırlanan Mecelle-i Ahkâm-ı Adliyye'nin hazırlanmasında başkanlık eden kişi kimdir?",
+     "o": [
+      "Ebüssuûd Efendi",
+      "Molla Hüsrev",
+      "Kemalpaşazâde",
+      "İbn Âbidîn",
+      "Ahmed Cevdet Paşa"
+     ],
+     "a": 4,
+     "e": "Mecelle, Ahmed Cevdet Paşa başkanlığındaki bir heyet tarafından hazırlanmıştır. Ebüssuûd ve Kemalpaşazâde Osmanlı şeyhülislamları, Molla Hüsrev Dürerü'l-hükkâm'ın müellifi, İbn Âbidîn ise Reddü'l-muhtâr adlı Hanefî eserin yazarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Şarabın haramlığına kıyasla diğer sarhoş edici içeceklerin de haram olduğuna hükmedilirken \"sarhoşluk vermesi\" özelliği kıyasın hangi rüknüne karşılık gelir?",
+     "o": [
+      "Asl",
+      "Fer'",
+      "Hüküm",
+      "İllet",
+      "Mâni"
+     ],
+     "a": 3,
+     "e": "Kıyasta hükmün bağlandığı ortak vasıf illettir; burada sarhoşluk verme (iskâr). Asl şarap, fer' diğer sarhoş edici içecek, hüküm haramlıktır. Mâni ise vaz'î hüküm türlerinden biridir, kıyasın rüknü değildir.",
+     "l": 2
+    },
+    {
+     "q": "Hanefî usulcülerin farz ile vacip arasında yaptığı ayırımın temel ölçütü aşağıdakilerden hangisidir?",
+     "o": [
+      "Hükmün ibadet ya da muamelatla ilgili olması",
+      "Hükmün kadınlara ya da erkeklere yönelik olması",
+      "Hükmün dayandığı delilin kat'i ya da zannî olması",
+      "Hükmü terk edenin cezalandırılıp cezalandırılmaması",
+      "Hükmün Mekke ya da Medine döneminde konmuş olması"
+     ],
+     "a": 2,
+     "e": "Hanefîlere göre kat'i delille (Kur'an, mütevâtir sünnet) sabit olan bağlayıcı hüküm farz, zannî delille (âhâd haber gibi) sabit olan vaciptir. Diğer mezhepler genellikle iki kavramı eş anlamlı kullanır. Her ikisinin terki de günahtır; ayırım delilin sübût ve delâletine dayanır.",
+     "l": 2
+    },
+    {
+     "q": "I. İstihsan\nII. Mesâlih-i mürsele\nIII. Medine ehlinin ameli\nIV. İstishâb\nAşağıdakilerden hangisi delil-mezhep eşleştirmesini kaynaklardaki yaygın kabule uygun olarak vermektedir?",
+     "o": [
+      "I – Hanefî, II – Mâlikî, III – Mâlikî, IV – Şâfiî",
+      "I – Şâfiî, II – Hanefî, III – Hanbelî, IV – Mâlikî",
+      "I – Mâlikî, II – Şâfiî, III – Hanefî, IV – Hanbelî",
+      "I – Hanefî, II – Şâfiî, III – Hanbelî, IV – Mâlikî",
+      "I – Hanbelî, II – Mâlikî, III – Şâfiî, IV – Hanefî"
+     ],
+     "a": 0,
+     "e": "Kaynaklara göre istihsan özellikle Hanefîlerle, mesâlih-i mürsele ve Medine ehlinin ameli Mâlikîlerle, istishâb ise Şâfiîlerle anılır. Bu eşleştirmeler delilin o mezhepte daha yoğun kullanıldığını ifade eder; diğer mezhepler bu delillere tamamen kapalı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Dinin korumayı amaçladığı beş temel değer (zaruriyyât) aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Din, devlet, aile, mülk, onur",
+      "Din, can, akıl, nesil, mal",
+      "İman, ibadet, ahlak, ilim, servet",
+      "Can, mal, vatan, millet, bayrak",
+      "Akıl, ilim, sağlık, zenginlik, güvenlik"
+     ],
+     "a": 1,
+     "e": "Makāsıd teorisinde (Gazzâlî ve Şâtıbî) zaruriyyât din, can, akıl, nesil (ırz) ve malın korunmasıdır. Haciyyât ihtiyaçları kolaylaştıran, tahsîniyyât ise güzelleştiren hükümlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Namazın içindeki farzlar (rükünler) ile ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "İftitah tekbiri bazı Hanefî âlimlere göre namazın şartlarından sayılır.",
+      "Kıyam, kıraat, rükû ve secde namazın rükünlerindendir.",
+      "Son oturuş (ka'de-i ahîre) namazın içindeki farzlardandır.",
+      "Setr-i avret namazın içindeki farzlardandır.",
+      "Rükünler namazın mahiyetini oluşturan unsurlardır."
+     ],
+     "a": 3,
+     "e": "Setr-i avret (avret yerlerini örtmek) namazın dışındaki farzlardan (şartlardan) biridir. İçteki farzlar iftitah tekbiri, kıyam, kıraat, rükû, secde ve ka'de-i ahîredir; iftitah tekbirinin şart mı rükün mü olduğu Hanefî âlimleri arasında tartışmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bedeli peşin ödenip malın ileri bir tarihte teslim edilmesi şartıyla yapılan satış akdine ne ad verilir?",
+     "o": [
+      "İstisna'",
+      "Murâbaha",
+      "Teverrük",
+      "Bey'u'l-vefâ",
+      "Selem"
+     ],
+     "a": 4,
+     "e": "Peşin bedel - vadeli mal satışı selemdir; tarım ürünlerinin hasattan önce finansmanında kullanılmıştır. İstisna' sipariş üzerine imal akdi, murâbaha maliyet artı kârla satış, bey'u'l-vefâ geri alım şartlı satıştır.",
+     "l": 2
+    },
+    {
+     "q": "Hanefî mezhebine göre aşağıdakilerden hangisi vacip hükmündedir?",
+     "o": [
+      "Sabah namazının farzı",
+      "Ramazan orucu",
+      "Vitir namazı",
+      "Teravih namazı",
+      "Cuma namazının sünneti"
+     ],
+     "a": 2,
+     "e": "Hanefîlere göre vitir namazı, kurban ve fıtır sadakası vaciptir; diğer mezhepler vitri sünnet kabul eder. Beş vakit namazın farzı ve Ramazan orucu farz, teravih ve cuma sünnetleri ise sünnettir.",
+     "l": 2
+    },
+    {
+     "q": "Hanefî mezhebine göre haccın farzları hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "İhram, sa'y, veda tavafı",
+      "Arafat vakfesi, Müzdelife vakfesi, şeytan taşlama",
+      "İhram, Arafat vakfesi, ziyaret tavafı",
+      "Ziyaret tavafı, sa'y, tıraş olmak",
+      "Kudüm tavafı, Arafat vakfesi, sa'y"
+     ],
+     "a": 2,
+     "e": "Hanefîlere göre haccın farzları ihram (şart), Arafat vakfesi ve ziyaret tavafıdır (rükünler). Sa'y, Müzdelife vakfesi, şeytan taşlama, tıraş ve veda tavafı vacip; kudüm tavafı ise sünnettir. Diğer mezheplerde sa'y rükün sayılır.",
+     "l": 2
+    },
+    {
+     "q": "Ölüme bağlı olarak terekenin mirasçılar arasında paylaştırılmasını inceleyen fıkıh dalı hangisidir?",
+     "o": [
+      "Ukubat",
+      "Siyer",
+      "Münâkehât",
+      "Kaza",
+      "Ferâiz"
+     ],
+     "a": 4,
+     "e": "Miras hukuku ferâiz ilmidir; Kur'an'da paylarının belirlenmiş olması (farz) nedeniyle bu adı almıştır. Ukubat cezalar, siyer devletler arası ilişkiler, münâkehât nikâh, kaza ise yargılama konularını inceler.",
+     "l": 2
+    },
+    {
+     "q": "Bir fıkıh öğretmeni şu örneği veriyor: \"Bir kişi abdest aldığından eminse, sonradan abdestinin bozulup bozulmadığından şüphe etse bile abdestli kabul edilir.\" Bu örnek aşağıdaki küllî kaidelerden hangisini en iyi yansıtır?",
+     "o": [
+      "Meşakkat teysîri celbeder.",
+      "Âdet muhakkemdir.",
+      "Zarar izâle olunur.",
+      "Yakîn şek ile zâil olmaz.",
+      "Umûr makāsıdına göredir."
+     ],
+     "a": 3,
+     "e": "Kesin bilinen bir durum şüpheyle ortadan kalkmaz; abdestli olduğu kesin olan kişi şüpheyle abdestsiz sayılmaz. Meşakkat-kolaylık, örf-âdet, zararın giderilmesi ve işlerin amaçlarına göre değerlendirilmesi başka kaidelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Hanefî fıkhında muamelatla ilgili olarak \"bâtıl akit\" ile \"fâsit akit\" arasındaki fark aşağıdakilerden hangisidir?",
+     "o": [
+      "Bâtıl akit rüknünde kusur bulunduğu için hiç doğmamış sayılır; fâsit akit aslı sağlam olup vasfında kusur bulunan akittir.",
+      "Bâtıl akit sonradan düzeltilebilir, fâsit akit asla düzeltilemez.",
+      "İki kavram bütün mezheplerde aynı anlamda kullanılır.",
+      "Fâsit akit yalnız ibadetlerde, bâtıl akit yalnız muamelatta söz konusudur.",
+      "Bâtıl akit mülkiyeti teslimle geçirir, fâsit akit hiçbir sonuç doğurmaz."
+     ],
+     "a": 0,
+     "e": "Hanefîler muamelatta bâtıl ile fâsidi ayırır: Bâtıl akit (ör. ehliyetsiz kişinin akdi) aslen geçersizdir; fâsit akit (ör. bedeli belirsiz satış) aslen meşru, vasfen kusurludur ve kusur giderilerek düzeltilebilir, teslimle bazı sonuçlar doğurabilir. Diğer mezhepler çoğunlukla iki kavramı eş anlamlı kullanır.",
+     "l": 3
+    },
+    {
+     "q": "Hanefî ve Şâfiî mezheplerinin abdesti bozan durumlara bakışıyla ilgili aşağıdakilerden hangisi kaynaklara göre doğrudur?",
+     "o": [
+      "Hanefîlere göre vücuttan kan akması abdesti bozar; Şâfiîlere göre bozmaz.",
+      "Her iki mezhebe göre de vücuttan kan akması abdesti bozmaz.",
+      "Şâfiîlere göre kan akması abdesti bozar, Hanefîlere göre bozmaz.",
+      "Her iki mezhebe göre de karşı cinse dokunmak abdesti bozar.",
+      "Hanefîlere göre namazda gülmek hiçbir durumda abdesti bozmaz."
+     ],
+     "a": 0,
+     "e": "Kaynaklara göre Hanefîlerde vücuttan akan kan, irin abdesti bozar; Şâfiîlerde bozmaz. Şâfiîlerde yabancı karşı cinse doğrudan dokunmak abdesti bozarken Hanefîlerde bozmaz. Hanefîlere göre rükûlu-secdeli namazda yetişkinin sesli gülmesi (kahkaha) abdesti de bozar.",
+     "l": 3
+    },
+    {
+     "q": "İmam Mâlik'in fıkıh anlayışıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Kıyası tamamen reddetmiş ve yalnızca nasların zahirine bağlı kalmıştır.",
+      "Medine ehlinin amelini delil olarak kabul etmiştir.",
+      "Mesâlih-i mürseleye önem vermiştir.",
+      "el-Muvatta' adlı eseri hem hadis hem fıkıh kaynağıdır.",
+      "Sedd-i zerâi' ilkesini yaygın biçimde kullanmıştır."
+     ],
+     "a": 0,
+     "e": "Kıyası reddedip zahire bağlı kalmak Zâhirîlerin (Dâvûd ez-Zâhirî, İbn Hazm) yaklaşımıdır. İmam Mâlik kıyası kullanmış; Medine ehlinin ameli, mesâlih-i mürsele ve sedd-i zerâi' onun usulünün belirgin özellikleridir.",
+     "l": 3
+    },
+    {
+     "q": "Fıkıh usulünde \"mütekellimîn (Şâfiî) yöntemi\" ile \"fukahâ (Hanefî) yöntemi\" arasındaki temel fark nedir?",
+     "o": [
+      "Mütekellimîn yöntemi yalnızca hadisleri, fukahâ yöntemi yalnızca Kur'an'ı delil alır.",
+      "Fukahâ yöntemi kıyası reddeder, mütekellimîn yöntemi kabul eder.",
+      "İki yöntem arasında hiçbir fark yoktur, sadece isimleri farklıdır.",
+      "Mütekellimîn yöntemi yalnızca Şiî usulcülerce kullanılmıştır.",
+      "Mütekellimîn önce kuralları teorik olarak belirleyip fürûa uygular; fukahâ ise imamların fürû görüşlerinden hareketle kuralları çıkarır."
+     ],
+     "a": 4,
+     "e": "Mütekellimîn yöntemi (Cüveynî, Gazzâlî, Râzî) teorik ve tümdengelimci; fukahâ yöntemi (Debûsî, Pezdevî, Serahsî) ise mezhep imamlarının fürû çözümlerinden kurallar çıkaran tümevarımcı bir yaklaşımdır. Sonraki dönemde iki yöntemi birleştiren eserler de yazılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Bir kişi zekâta tabi malının nisaba ulaştığı tarihten itibaren bir yıl geçmeden malını harcamış ve elinde nisap miktarı mal kalmamıştır. Hanefî mezhebine göre bu kişinin durumu hakkında aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Malı üzerinden bir yıl geçmediği için zekât yükümlülüğü doğmamıştır.",
+      "Nisaba ulaştığı anda zekât borcu kesinleştiği için zekât vermelidir.",
+      "Harcadığı malın tamamı kadar sadaka vermelidir.",
+      "Zekâtı iki katı olarak ödemekle yükümlüdür.",
+      "Zekât yerine fitre vermesi gerekir."
+     ],
+     "a": 0,
+     "e": "Zekâtın şartlarından biri havelânü'l-havl, yani nisap miktarı malın üzerinden bir kamerî yıl geçmesidir. Hanefîlere göre nisap yılın başında ve sonunda tam olmalıdır; yıl dolmadan nisabın altına düşen mal için zekât gerekmez. Diğer şıkların fıkhi dayanağı yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Mecelle ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Hanefî mezhebine dayanan, madde madde düzenlenmiş bir medeni hukuk kanunudur ve başındaki küllî kaidelerle bilinir.",
+      "Şâfiî fıkhına göre hazırlanmış bir ceza kanunudur.",
+      "Aile ve miras hukukunu ayrıntılı biçimde düzenleyen tek Osmanlı kanunudur.",
+      "Fransız Medeni Kanunu'nun doğrudan tercümesidir.",
+      "Cumhuriyetin ilanından sonra hazırlanmıştır."
+     ],
+     "a": 0,
+     "e": "Mecelle, 19. yüzyılın ikinci yarısında Ahmed Cevdet Paşa başkanlığında hazırlanan, Hanefî fıkhına dayalı medeni hukuk (borçlar, eşya, usul) kanunudur; aile ve miras hukukunu içermez. Aile hukuku 1917 Hukuk-ı Aile Kararnamesi ile düzenlenmiştir. Mecelle'nin baş kısmındaki küllî kaideler fıkıh öğretiminde hâlâ önemlidir.",
+     "l": 3
+    },
+    {
+     "q": "Abbâsîler döneminde Irak'ta ortaya çıkan \"ehl-i re'y\" yönelimi için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Hadisleri tamamen reddetmiştir.",
+      "Yalnızca Medine uygulamasını delil kabul etmiştir.",
+      "Kıyası haram saymıştır.",
+      "Nas bulunmayan konularda akıl yürütme, kıyas ve istihsana geniş yer vermiştir.",
+      "Şiî fıkhının kurucusu olmuştur."
+     ],
+     "a": 3,
+     "e": "Ehl-i re'y, Kûfe merkezli olup Hanefî mezhebinin temelini oluşturur; nas bulunmayan konularda re'y, kıyas ve istihsana başvurmuştur. Hadisleri reddetmemiş, ancak rivayetlerin kabulünde bazı şartlar aramıştır. Medine uygulamasına vurgu Mâlikîlere, kıyası reddetmek Zâhirîlere aittir.",
+     "l": 2
+    },
+    {
+     "q": "Ayakta duramayacak kadar hasta olan bir kişinin farz namazı oturarak kılması fıkıh usulü açısından aşağıdaki kavramlardan hangisine örnektir?",
+     "o": [
+      "Azimet",
+      "Ruhsat",
+      "Mâni",
+      "Butlan",
+      "İstihsan"
+     ],
+     "a": 1,
+     "e": "Asıl hükme azimet, bir zorluk sebebiyle tanınan kolaylığa ruhsat denir. Hastanın oturarak namaz kılması tipik ruhsat örneğidir. Mâni hükmün doğmasını engelleyen durum, butlan geçersizlik, istihsan ise bir delil türüdür.",
+     "l": 1
+    },
+    {
+     "q": "Şâfiî mezhebinde \"kavl-i kadîm\" ve \"kavl-i cedîd\" kavramları neyi ifade eder?",
+     "o": [
+      "Şâfiî'nin hocası İmam Mâlik ile kendi görüşleri arasındaki farkı",
+      "Şâfiî mezhebinin Hanefî mezhebinden aldığı görüşleri",
+      "İmam Şâfiî'nin Irak'taki önceki görüşleri ile Mısır'a geçtikten sonraki yeni görüşlerini",
+      "Mezhebin Abbâsî ve Osmanlı dönemlerindeki uygulamalarını",
+      "Kur'an ve hadise dayanan görüşleri"
+     ],
+     "a": 2,
+     "e": "İmam Şâfiî'nin Bağdat'taki (Irak) görüşleri kavl-i kadîm, Mısır'a yerleştikten sonra gözden geçirip değiştirdiği görüşleri kavl-i cedîd olarak anılır; el-Ümm Mısır dönemine ait eserdir. Mezhepte kural olarak cedîd görüşle amel edilir.",
+     "l": 3
+    },
+    {
+     "q": "Kişinin, sahibi olduğu bir malın gelirini belirli bir hayır amacına sürekli olarak tahsis etmesini konu alan kurum hangisidir?",
+     "o": [
+      "Rehin",
+      "Hibe",
+      "Vasiyet",
+      "Kefalet",
+      "Vakıf"
+     ],
+     "a": 4,
+     "e": "Vakıf, bir malın mülkiyetini Allah'a ait sayarak menfaatini sürekli bir hayır amacına tahsis etmektir; İslam medeniyetinde cami, medrese, darüşşifa ve çeşme gibi hizmetler vakıflarla yürütülmüştür. Hibe karşılıksız bağış, vasiyet ölüme bağlı tasarruf, rehin borca karşılık güvence, kefalet borca kefil olmaktır.",
+     "l": 1
+    },
+    {
+     "q": "Kıyasa göre caiz olmaması gereken istisna' (sipariş) akdinin, insanların ihtiyacı ve yaygın uygulama sebebiyle caiz görülmesi aşağıdaki delillerden hangisinin tipik örneğidir?",
+     "o": [
+      "İstishâb",
+      "İstihsan",
+      "Sedd-i zerâi'",
+      "Şer'u men kablenâ",
+      "İcma-ı sükûtî"
+     ],
+     "a": 1,
+     "e": "Hanefîler, mevcut olmayan bir şeyin satışı olduğu için kıyasen caiz olmayan istisna' akdini, örf ve ihtiyaç gerekçesiyle istihsan yoluyla caiz görmüştür. İstishâb önceki durumun devamı, sedd-i zerâi' kötülüğe giden yolun kapatılması, şer'u men kablenâ önceki şeriatlardır.",
+     "l": 3
+    },
+    {
+     "q": "Türü ve miktarı naslarla belirlenmeyip yetkili otoritenin takdirine bırakılan cezalara ne ad verilir?",
+     "o": [
+      "Had",
+      "Kısas",
+      "Diyet",
+      "Ta'zir",
+      "Keffâret"
+     ],
+     "a": 3,
+     "e": "Ta'zir, nasla belirlenmemiş, suçun ve failin durumuna göre yetkili otoritece belirlenen cezadır. Had nasla belirlenmiş Allah hakkı cezalar, kısas misliyle karşılık, diyet kan bedeli, keffâret ise bazı ihlallerin dinî telafisidir.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "isl_kelam_akaid",
+   "title": "Kelam ve Akaid",
+   "minutes": 8,
+   "summary": [
+    [
+     "Kelam ve akaid",
+     "Kelam, İslam inanç esaslarını naklî ve aklî delillerle açıklayıp savunan ilimdir; usûlü'd-dîn, ilmü't-tevhîd ve's-sıfât, el-fıkhu'l-ekber gibi adlarla da anılır. Akaid, inanılması gereken esasların kendisini; kelam ise bu esasların delillendirilmesini ve savunusunu öne çıkarır. Gazzâlî ve Fahreddin er-Râzî ile birlikte felsefi konuların da işlendiği müteahhirîn dönemi başlamıştır."
+    ],
+    [
+     "İman esasları ve imanın tanımı",
+     "İman esasları Allah'a, meleklere, kitaplara, peygamberlere, ahiret gününe ve kadere imandır. Mâtürîdîler imanı kalple tasdik (ikrar dünyevi hükümler için şart) olarak tanımlar, ameli imanın parçası saymaz ve imanın artıp eksilmeyeceğini söyler. Ehl-i hadis ise imanı tasdik, ikrar ve amel bütünü olarak görür ve artıp eksildiğini kabul eder."
+    ],
+    [
+     "Allah'ın sıfatları",
+     "Zâtî (selbî) sıfatlar vücûd, kıdem, bekā, vahdâniyyet, muhâlefetün li'l-havâdis ve kıyâm bi-nefsihîdir. Sübûtî sıfatlar hayat, ilim, semi', basar, irade, kudret, kelâm ve tekvîndir; tekvîni ayrı ve ezelî bir sıfat olarak Mâtürîdîler kabul eder. Haberî sıfatlarda (yed, vech, istivâ) selef çoğunlukla tefvîzi, halef ise te'vili tercih etmiştir."
+    ],
+    [
+     "Mu'tezile",
+     "Vâsıl b. Atâ'nın Hasan-ı Basrî'nin meclisinden ayrılmasıyla ortaya çıktığı rivayet edilir. Beş esası (usûl-i hamse) tevhid, adl, va'd ve vaîd, el-menzile beyne'l-menzileteyn ve emr bi'l-ma'rûf nehy ani'l-münkerdir. Sıfatları zattan ayrı kabul etmemiş, halku'l-Kur'ân görüşünü savunmuş, insanın fiillerini kendisinin yarattığını ileri sürmüş ve ahirette Allah'ın görülmesini reddetmiştir."
+    ],
+    [
+     "Eş'arîlik",
+     "Ebü'l-Hasan el-Eş'arî Mu'tezile'den ayrılarak nas ile akıl arasında Ehl-i sünnet çizgisinde bir sistem kurmuştur. Kesb teorisine göre fiili Allah yaratır, insan kazanır; iyilik ve kötülük (hüsün-kubuh) şer'î olarak bilinir. Bâkıllânî, Cüveynî, Gazzâlî ve Fahreddin er-Râzî ekolün önde gelen temsilcileridir."
+    ],
+    [
+     "Mâtürîdîlik",
+     "Ebû Mansûr el-Mâtürîdî Semerkant'ta Hanefî gelenek içinde sistemini kurmuştur; temel eserleri Kitâbü't-Tevhîd ve Te'vîlâtü'l-Kur'ân'dır. Akla daha geniş yer verir: Allah'ın varlığını bilmek vahiy gelmese de akılla gereklidir, hüsün-kubhun bir kısmı akılla bilinebilir. Ebü'l-Muîn en-Nesefî, Ebü'l-Yüsr el-Pezdevî ve Necmeddin Ömer en-Nesefî (el-Akāid) ekolün önemli isimleridir."
+    ],
+    [
+     "Diğer itikadi ekoller",
+     "Hâricîler Sıffîn sonrası tahkim olayına tepkiyle ortaya çıkmış, büyük günah işleyeni kâfir saymıştır. Mürcie ameli imandan ayırmış, büyük günah işleyenin durumunu Allah'a bırakmıştır. Cebriye insanın iradesini yok sayarken Kaderiyye insanın fiillerinin yaratıcısı olduğunu savunmuş; Şîa imamet meselesini itikadi bir esas olarak görmüştür."
+    ],
+    [
+     "Temel kelam meseleleri",
+     "Allah'ın varlığına dair başlıca kelami delil hudûs delilidir; filozoflar imkân (vücûb-imkân) delilini kullanmıştır. Peygamberlerin sıfatları sıdk, emanet, ismet, fetânet ve tebliğdir; nübüvvet mucizeyle desteklenir. Kader-insan iradesi tartışmasında Eş'arîler kesb, Mâtürîdîler cüz'î irade kavramını öne çıkarır; ahiret konularında ba's, haşr, mîzan, sırat ve şefaat ele alınır."
+    ]
+   ],
+   "mustKnow": [
+    "İman esasları: Allah, melekler, kitaplar, peygamberler, ahiret, kader.",
+    "Mu'tezile'nin kurucusu Vâsıl b. Atâ; beş esası usûl-i hamse.",
+    "El-menzile beyne'l-menzileteyn: büyük günah işleyen ne mümin ne kâfirdir (Mu'tezile).",
+    "Eş'arî: kesb teorisi; hüsün-kubuh şer'î. Mâtürîdî: cüz'î irade; hüsün-kubuh kısmen aklî.",
+    "Tekvîn sıfatını ayrı ve ezelî kabul eden Mâtürîdîlerdir.",
+    "Mâtürîdî eserleri: Kitâbü't-Tevhîd, Te'vîlâtü'l-Kur'ân; Akāid-i Nesefiyye: Necmeddin Ömer en-Nesefî.",
+    "Halku'l-Kur'ân ve mihne: Me'mûn döneminde başladı; Ahmed b. Hanbel direnişiyle bilinir.",
+    "Hâricîler: tahkim sonrası; büyük günah işleyen kâfir.",
+    "Zâtî sıfatlar altı, sübûtî sıfatlar sekizdir (tekvîn dahil, Mâtürîdî sayımı).",
+    "Peygamberlerin sıfatları: sıdk, emanet, ismet, fetânet, tebliğ."
+   ],
+   "haps": [
+    {
+     "f": "Usûl-i hamse (Mu'tezile)?",
+     "b": "Tevhid, adl, va'd ve vaîd, el-menzile beyne'l-menzileteyn, emr bi'l-ma'rûf nehy ani'l-münker.",
+     "hot": true
+    },
+    {
+     "f": "Kesb teorisi kime ait, ne der?",
+     "b": "Eş'arîlere; fiili Allah yaratır, insan kudreti ve iradesiyle onu kazanır (kesb), sorumluluk bundan doğar.",
+     "hot": true
+    },
+    {
+     "f": "Mâtürîdî'ye göre Allah'ı bilmenin hükmü?",
+     "b": "Peygamber gönderilmemiş olsa bile akıl sahibinin Allah'ı tanıması akılla gereklidir."
+    },
+    {
+     "f": "İmanın tanımında Mâtürîdî-Ehl-i hadis farkı?",
+     "b": "Mâtürîdî: kalple tasdik, amel imandan cüz değil, iman artmaz eksilmez. Ehl-i hadis: tasdik, ikrar, amel; artar ve eksilir."
+    },
+    {
+     "f": "Hudûs delili nedir?",
+     "b": "Âlem değişkendir; değişen sonradan olmuştur (hâdis); her hâdisin bir muhdisi vardır; o da Allah'tır."
+    },
+    {
+     "f": "Haberî sıfatlarda tefvîz ve te'vil?",
+     "b": "Tefvîz: anlamını Allah'a havale etmek (selef); te'vil: dilin imkânlarıyla uygun bir anlama yorumlamak (halef)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "İslam inanç esaslarını aklî ve naklî delillerle açıklayan ve itirazlara karşı savunan ilim aşağıdakilerden hangisidir?",
+     "o": [
+      "Fıkıh",
+      "Tasavvuf",
+      "Usûl-i fıkıh",
+      "Kelam",
+      "Ahlak"
+     ],
+     "a": 3,
+     "e": "İnanç esaslarını delillendiren ve savunan ilim kelamdır. Fıkıh ameli hükümleri, tasavvuf manevi arınmayı, fıkıh usulü hüküm çıkarma yöntemlerini, ahlak ise erdemleri inceler.",
+     "l": 1
+    },
+    {
+     "q": "Mu'tezile mezhebinin kurucusu olarak kabul edilen kişi kimdir?",
+     "o": [
+      "Hasan-ı Basrî",
+      "Cehm b. Safvân",
+      "Ebü'l-Hüzeyl el-Allâf",
+      "Kādî Abdülcebbâr",
+      "Vâsıl b. Atâ"
+     ],
+     "a": 4,
+     "e": "Kaynaklara göre Vâsıl b. Atâ, büyük günah meselesinde hocası Hasan-ı Basrî'nin meclisinden ayrılmış ve Mu'tezile adı bu ayrılıkla ilişkilendirilmiştir. Allâf ve Kādî Abdülcebbâr sonraki Mu'tezile âlimleridir; Cehm b. Safvân Cebriye ile anılır.",
+     "l": 1
+    },
+    {
+     "q": "Kitâbü't-Tevhîd ve Te'vîlâtü'l-Kur'ân adlı eserlerin müellifi kimdir?",
+     "o": [
+      "Ebü'l-Hasan el-Eş'arî",
+      "Ebû Bekir el-Bâkıllânî",
+      "Ebû Mansûr el-Mâtürîdî",
+      "Necmeddin Ömer en-Nesefî",
+      "Ebû Ca'fer et-Tahâvî"
+     ],
+     "a": 2,
+     "e": "Her iki eser de Mâtürîdî'ye aittir. Eş'arî'nin önemli eserleri el-İbâne ve Makālâtü'l-İslâmiyyîn; Nesefî'nin el-Akāid; Tahâvî'nin el-Akîdetü't-Tahâviyye'dir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Allah'ın zâtî (selbî) sıfatlarından biri değildir?",
+     "o": [
+      "Kıdem",
+      "Bekā",
+      "Vahdâniyyet",
+      "Kıyâm bi-nefsihî",
+      "İrade"
+     ],
+     "a": 4,
+     "e": "Zâtî sıfatlar vücûd, kıdem, bekā, vahdâniyyet, muhâlefetün li'l-havâdis ve kıyâm bi-nefsihîdir. İrade sübûtî sıfatlardandır.",
+     "l": 1
+    },
+    {
+     "q": "Büyük günah işleyen Müslümanın kâfir olduğunu ileri süren itikadi grup aşağıdakilerden hangisidir?",
+     "o": [
+      "Mürcie",
+      "Hâricîler",
+      "Mu'tezile",
+      "Mâtürîdîler",
+      "Eş'arîler"
+     ],
+     "a": 1,
+     "e": "Hâricîler büyük günah işleyeni kâfir saymıştır. Mu'tezile onu iman ile küfür arasında bir yerde (el-menzile beyne'l-menzileteyn) görmüş; Ehl-i sünnet onu günahkâr mümin saymış; Mürcie ise hükmü Allah'a bırakmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Peygamberlerin yalan söylememesi, doğru sözlü olması aşağıdaki sıfatlardan hangisiyle ifade edilir?",
+     "o": [
+      "Sıdk",
+      "Emanet",
+      "İsmet",
+      "Fetânet",
+      "Tebliğ"
+     ],
+     "a": 0,
+     "e": "Doğruluk sıdk, güvenilirlik emanet, günahtan korunmuşluk ismet, akıl ve zekâ fetânet, vahyi eksiksiz iletmek tebliğdir.",
+     "l": 1
+    },
+    {
+     "q": "Necmeddin Ömer en-Nesefî'nin el-Akāid adlı eseri hangi itikadi ekolün temel metinlerindendir?",
+     "o": [
+      "Mâtürîdîlik",
+      "Mu'tezile",
+      "Eş'arîlik",
+      "Selefiyye",
+      "Zeydiyye"
+     ],
+     "a": 0,
+     "e": "Akāid-i Nesefiyye Mâtürîdî akaidinin özlü bir metnidir; Teftâzânî'nin Şerhu'l-Akāid'i bu metnin en meşhur şerhidir ve medreselerde yaygın okutulmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Halku'l-Kur'ân (Kur'an'ın yaratılmışlığı) görüşünü resmî politika hâline getirerek mihne sürecini başlatan Abbâsî halifesi kimdir?",
+     "o": [
+      "Hârûnürreşîd",
+      "Mansûr",
+      "Mütevekkil",
+      "Mu'tasım",
+      "Me'mûn"
+     ],
+     "a": 4,
+     "e": "Mihne Me'mûn'un son yılında başlatılmış, Mu'tasım ve Vâsik dönemlerinde sürmüş, Mütevekkil döneminde sona ermiştir. Ahmed b. Hanbel bu süreçte görüşünden dönmeyerek baskıya maruz kalmıştır.",
+     "l": 2
+    },
+    {
+     "q": "I. Allah'ın varlığını bilmek, peygamber gönderilmese de akılla gereklidir.\nII. Tekvîn, Allah'ın ayrı ve ezelî bir sıfatıdır.\nIII. Mümin \"inşallah müminim\" diyerek imanında istisna yapabilir.\nYukarıdaki görüşlerden hangileri Mâtürîdîlere aittir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Mâtürîdîler Allah'ı bilmenin akılla gerekli olduğunu (I) ve tekvînin ezelî bir sıfat olduğunu (II) savunur. İmanda istisnayı caiz görenler Eş'arîlerdir; Mâtürîdîler iman kesin tasdik olduğu için istisnayı uygun bulmaz (III).",
+     "l": 2
+    },
+    {
+     "q": "Mu'tezile'nin \"adl\" ilkesiyle doğrudan ilişkili görüş aşağıdakilerden hangisidir?",
+     "o": [
+      "Allah'ın sıfatları zâtının aynıdır.",
+      "İnsan kendi fiillerinin yaratıcısıdır; Allah kulun fiilinden dolayı onu adaletle cezalandırır.",
+      "Büyük günah işleyen iki yer arasında bir yerdedir.",
+      "Kötülüğü elden geldiğince düzeltmek gerekir.",
+      "Allah verdiği vaadi ve tehdidi mutlaka yerine getirir."
+     ],
+     "a": 1,
+     "e": "Adl ilkesine göre Allah zulmetmez; insanı yapmadığı bir fiilden sorumlu tutmaz; bu nedenle Mu'tezile insanın fiillerini kendisinin yarattığını savunur. Sıfatlar tevhid, büyük günah el-menzile, kötülüğü düzeltme emr bi'l-ma'rûf, vaat ve tehdit ise va'd ve vaîd ilkesiyle ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Eş'arî kelamcıların insan fiillerini açıklamak için geliştirdiği kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Tevlîd",
+      "Tefvîz",
+      "Aslah",
+      "Kesb",
+      "Kümûn"
+     ],
+     "a": 3,
+     "e": "Eş'arîlere göre fiili yaratan Allah'tır; insan ise yaratılan bu fiili kudreti ve iradesiyle kazanır (kesb). Tevlîd Mu'tezile'nin dolaylı fiil teorisi, tefvîz haberî sıfatlarda anlamı Allah'a bırakma, aslah Mu'tezile'nin en uygunu yaratma ilkesi, kümûn ise Nazzâm'a nispet edilen gizlilik teorisidir.",
+     "l": 2
+    },
+    {
+     "q": "\"Âlem değişkendir; değişen her şey sonradan olmuştur; sonradan olan her şeyin bir yapıcısı vardır.\" Bu akıl yürütme aşağıdaki delillerden hangisidir?",
+     "o": [
+      "Hudûs delili",
+      "İmkân delili",
+      "Gaye (nizam) delili",
+      "Ontolojik delil",
+      "Ahlak delili"
+     ],
+     "a": 0,
+     "e": "Kelamcıların en yaygın kullandığı hudûs delili, âlemin sonradan olduğunu (hâdis) ve bir yaratıcıya muhtaç olduğunu temellendirir. İmkân delili varlığın zorunlu-mümkün ayrımına (İbn Sînâ), gaye delili düzen ve amaçlılığa, ontolojik delil Tanrı kavramına, ahlak delili ahlaki yükümlülüğe dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Allah'ın el, yüz, istivâ gibi haberî sıfatlarıyla ilgili olarak \"anlamını Allah'a havale edip keyfiyetini sormamak\" şeklindeki yaklaşıma ne ad verilir?",
+     "o": [
+      "Te'vil",
+      "Tefvîz",
+      "Teşbih",
+      "Ta'tîl",
+      "Tecsîm"
+     ],
+     "a": 1,
+     "e": "Selef âlimlerinin çoğu haberî sıfatları teşbihe düşmeden kabul edip anlamını Allah'a bırakmıştır (tefvîz). Te'vil uygun bir mecazi anlama yorumlama (halef), teşbih ve tecsîm Allah'ı yaratılmışlara benzetme, ta'tîl ise sıfatları tamamen işlevsiz bırakmadır.",
+     "l": 2
+    },
+    {
+     "q": "Eş'arî ve Mâtürîdî ekolleri karşılaştırıldığında aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Her ikisi de Ehl-i sünnet içinde değerlendirilir.",
+      "Tekvîn sıfatı konusunda farklı düşünürler.",
+      "İmanda istisna konusunda farklı görüştedirler.",
+      "Her ikisi de iyilik ve kötülüğün yalnızca vahiyle bilinebileceğini savunur.",
+      "Her ikisi de ahirette Allah'ın görüleceğini (rü'yetullah) kabul eder."
+     ],
+     "a": 3,
+     "e": "Hüsün-kubhun yalnız vahiyle (şer'î) bilinebileceği Eş'arî görüşüdür; Mâtürîdîler bir kısmının akılla bilinebileceğini savunur. Diğer ifadeler doğrudur: İki ekol de Ehl-i sünnettir, tekvîn ve istisna konusunda ayrılır, rü'yeti kabul eder.",
+     "l": 2
+    },
+    {
+     "q": "Hz. Ali ile Muâviye arasındaki Sıffîn Savaşı'ndan sonra yapılan tahkime tepki olarak ortaya çıkan grup aşağıdakilerden hangisidir?",
+     "o": [
+      "Mürcie",
+      "Hâricîler",
+      "Mu'tezile",
+      "Cebriye",
+      "Kerrâmiyye"
+     ],
+     "a": 1,
+     "e": "\"Hüküm ancak Allah'ındır\" diyerek tahkimi reddeden ve Hz. Ali'nin saflarından ayrılanlar Hâricîlerdir. Mürcie bu tartışmalarda tarafların durumunu Allah'a bırakan bir tavırla, Mu'tezile daha sonra büyük günah tartışmasıyla ortaya çıkmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Ebü'l-Hasan el-Eş'arî'nin hayatı ve düşüncesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Semerkant'ta Hanefî gelenek içinde yetişmiştir.",
+      "Kur'an'ın yaratılmış olduğunu savunmuştur.",
+      "Ahirette Allah'ın görülmesini reddetmiştir.",
+      "Uzun süre Mu'tezilî olarak yetiştikten sonra bu ekolden ayrılmış ve Ehl-i sünnet kelamının temsilcisi olmuştur.",
+      "Kesb teorisini reddederek insanın fiillerini yarattığını söylemiştir."
+     ],
+     "a": 3,
+     "e": "Eş'arî, Mu'tezilî kelamcı Ebû Ali el-Cübbâî'nin yanında yetişmiş, kırk yaşlarında ondan ayrılmıştır. Semerkant ve Hanefî gelenek Mâtürîdî'yi; halku'l-Kur'ân, rü'yetin reddi ve insanın fiillerini yaratması Mu'tezile'yi çağrıştırır. Eş'arî kesb teorisinin temsilcisidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi peygamberlerin sıfatlarından biri olan \"ismet\" ile en doğrudan ilgilidir?",
+     "o": [
+      "Peygamberlerin üstün zekâya sahip olması",
+      "Peygamberlerin vahyi eksiksiz iletmesi",
+      "Peygamberlerin büyük günah işlemekten korunmuş olması",
+      "Peygamberlerin mucize göstermesi",
+      "Peygamberlerin doğru sözlü olması"
+     ],
+     "a": 2,
+     "e": "İsmet, peygamberlerin günah işlemekten korunmuş olmasıdır. Kaynaklara göre küçük hata (zelle) konusunda farklı görüşler bulunsa da büyük günahlardan korunmuşlukta ittifak vardır. Zekâ fetânet, eksiksiz iletme tebliğ, doğru sözlülük sıdktır; mucize ise nübüvvetin delilidir.",
+     "l": 1
+    },
+    {
+     "q": "Mürcie ile ilgili aşağıdaki ifadelerden hangisi kaynaklardaki genel nitelendirmeye uygundur?",
+     "o": [
+      "Büyük günah işleyeni kâfir saymış ve ona karşı savaşmayı meşru görmüştür.",
+      "Halku'l-Kur'ân görüşünü resmî ideoloji hâline getirmiştir.",
+      "İmamet meselesini imanın temel esası saymıştır.",
+      "Ameli imanın bir parçası saymamış ve büyük günah işleyenin ahiretteki durumunu Allah'a bırakmıştır.",
+      "İnsanın iradesini tamamen reddeden cebrî bir anlayış geliştirmiştir."
+     ],
+     "a": 3,
+     "e": "Mürcie (irca: erteleme) ameli imandan ayırmış ve büyük günah işleyen hakkında hükmü Allah'a bırakmıştır. Kaynaklarda Ebû Hanîfe'nin de bu anlamda \"Mürcie-i sünnet\" olarak nitelendiği görülür; aşırı Mürcie ise amelin önemini küçümsemekle eleştirilmiştir. Diğer şıklar Hâricîler, Mu'tezile, Şîa ve Cebriye'ye aittir.",
+     "l": 3
+    },
+    {
+     "q": "Mâtürîdî kelamında tekvîn sıfatının kabul edilmesinin Eş'arî görüşten farkı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mâtürîdîler yaratma, rızık verme gibi fiilî sıfatları ezelî tekvîn sıfatına bağlarken Eş'arîler bunları kudret ve iradenin taalluku olarak görüp ezelî bir sıfat saymaz.",
+      "Mâtürîdîler tekvîni sonradan olmuş bir sıfat sayar, Eş'arîler ise ezelî kabul eder.",
+      "Eş'arîler tekvîn sıfatını Allah'ın zâtının aynı sayar.",
+      "İki ekol de tekvîn sıfatını reddeder.",
+      "Tekvîn, yalnızca Mu'tezile tarafından kabul edilen bir kavramdır."
+     ],
+     "a": 0,
+     "e": "Mâtürîdîler, Allah'ın yaratıcılığının sonradan kazanılmış olamayacağını vurgulayarak tekvîni ayrı ve ezelî bir sıfat sayar; yaratılanlar hâdis, yaratma sıfatı ezelîdir. Eş'arîlere göre yaratma, ezelî kudret ve iradenin yaratılanla ilişkisidir (taalluk) ve fiilî sıfatlar hâdistir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci, \"Allah Teâlâ kullar için en uygun olanı (aslah) yaratmak zorundadır.\" görüşünün hangi ekole ait olduğunu soruyor. Doğru cevap ve gerekçe aşağıdakilerin hangisinde verilmiştir?",
+     "o": [
+      "Eş'arîlik; Allah'a hiçbir şeyin vacip olmadığını savunduğu için bu görüşü benimsemiştir.",
+      "Mâtürîdîlik; tekvîn sıfatından dolayı bu görüşü kabul etmiştir.",
+      "Cebriye; insanın iradesi olmadığı için Allah'ın en iyisini yapması gerektiğini söylemiştir.",
+      "Hâricîler; büyük günah görüşünden dolayı bu ilkeyi geliştirmiştir.",
+      "Mu'tezile; adalet ilkesinden hareketle Allah'ın kulları için en iyisini yapması gerektiğini savunmuştur."
+     ],
+     "a": 4,
+     "e": "Aslah, Mu'tezile'nin (özellikle Bağdat kolunun) adalet anlayışıyla bağlantılı bir görüşüdür. Eş'arî ve Mâtürîdîler Allah'a bir şeyin vacip olmayacağını, O'nun fiillerinin lütuf olduğunu belirterek bu görüşü eleştirmiştir.",
+     "l": 3
+    },
+    {
+     "q": "I. Allah'ın sıfatları zâtının aynıdır.\nII. Kur'an mahluktur.\nIII. Ahirette Allah gözle görülecektir.\nIV. Büyük günah işleyen tövbe etmeden ölürse ebedî cehennemde kalır.\nYukarıdaki görüşlerden hangileri Mu'tezile'ye aittir?",
+     "o": [
+      "I ve II",
+      "II ve III",
+      "I, II ve IV",
+      "I, II ve III",
+      "I, III ve IV"
+     ],
+     "a": 2,
+     "e": "Mu'tezile sıfatları zattan ayrı kabul etmez (I), Kur'an'ın yaratılmış olduğunu söyler (II) ve va'd-vaîd ilkesi gereği tövbesiz ölen büyük günahkârın ebedî cehennemde kalacağını (azabın onunkinden hafif olacağını) savunur (IV). Rü'yetullahı ise reddeder; III Ehl-i sünnet görüşüdür.",
+     "l": 3
+    },
+    {
+     "q": "İmanın artıp eksilmesi meselesinde Ebû Hanîfe ve Mâtürîdîlerin görüşü ile bu görüşün gerekçesi aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "İman artar ve eksilir; çünkü amel imanın parçasıdır.",
+      "İman yalnızca dil ile ikrardan ibarettir; kalbin tasdiki gerekmez.",
+      "İman, artma ve eksilme kabul etmez; çünkü imanın özü tasdiktir ve tasdik kesinlik gerektirir, amel imanın parçası değildir.",
+      "İman yalnız amelden ibarettir; amel etmeyen kâfirdir.",
+      "İman artar ama eksilmez; çünkü ibadetler sevap kazandırır."
+     ],
+     "a": 2,
+     "e": "Ebû Hanîfe ve Mâtürîdîlere göre imanın özü kalple tasdiktir; tasdikte azlık-çokluk olmaz; artış ve eksilme ancak imanın kuvvet ve parlaklığı ya da iman edilen şeylerin sayısı açısından düşünülebilir. Ehl-i hadis ise ameli imana dahil ederek artıp eksildiğini savunur. Sadece dil ile ikrar Kerrâmiyye'ye nispet edilir.",
+     "l": 3
+    },
+    {
+     "q": "Kelam tarihinde \"müteahhirîn dönemi\" ile ilgili aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Gazzâlî ve Fahreddin er-Râzî ile birlikte felsefi konuların ve mantığın kelamda yoğun biçimde kullanılmaya başlandığı dönemdir.",
+      "Kelamın yalnızca hadis rivayetiyle sınırlandırıldığı dönemdir.",
+      "Mu'tezile'nin ortaya çıktığı ilk dönemdir.",
+      "Kelam ilminin tamamen terk edildiği dönemdir.",
+      "Hâricîlerin itikadi sistemini kurduğu dönemdir."
+     ],
+     "a": 0,
+     "e": "Kelam tarihinde Gazzâlî öncesi mütekaddimîn, Gazzâlî ve Râzî ile başlayan dönem müteahhirîn olarak adlandırılır; bu dönemde felsefi meseleler ve mantık kelamın konusu hâline gelmiş, Seyfeddin el-Âmidî, Beyzâvî, Teftâzânî ve Seyyid Şerîf Cürcânî gibi isimler eser vermiştir.",
+     "l": 3
+    },
+    {
+     "q": "Allah'ın varlığına dair \"imkân delili\"nin temel öncülü aşağıdakilerden hangisidir?",
+     "o": [
+      "Âlemde gözlenen düzen, akıllı bir düzenleyiciyi gerektirir.",
+      "Mümkün varlıklar var olmak için kendi dışında bir sebebe muhtaçtır; bu zincir varlığı zorunlu olan (vâcibü'l-vücûd) bir varlıkta son bulmalıdır.",
+      "Zihnimizdeki en mükemmel varlık kavramı onun gerçekte de var olmasını gerektirir.",
+      "İnsanın ahlaki yükümlülük duygusu bir ahlak koyucuyu gösterir.",
+      "Bütün insanlarda doğuştan bir Allah inancı bulunur."
+     ],
+     "a": 1,
+     "e": "İmkân delili, özellikle İbn Sînâ ile sistemleşen, varlıkları zorunlu ve mümkün diye ayıran delildir. Düzen gaye (nizam), en mükemmel varlık kavramı ontolojik, ahlaki yükümlülük ahlak, doğuştan inanç ise fıtrat deliline aittir.",
+     "l": 3
+    },
+    {
+     "q": "Mâtürîdîlerin insan fiilleri konusundaki görüşünü en iyi yansıtan kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Cebr-i mutlak",
+      "Halku'l-ef'âl",
+      "Tevlîd",
+      "Kümûn",
+      "Cüz'î irade"
+     ],
+     "a": 4,
+     "e": "Mâtürîdîler insanın fiillerini Allah'ın yarattığını, ancak insanın bu fiillere cüz'î iradesiyle yöneldiğini ve sorumluluğun buradan doğduğunu savunur. Cebr-i mutlak Cebriye'ye, halku'l-ef'âl ve tevlîd Mu'tezile'ye ait kavramlardır.",
+     "l": 2
+    },
+    {
+     "q": "Şîa'yı diğer İslam ekollerinden ayıran temel itikadi mesele aşağıdakilerden hangisidir?",
+     "o": [
+      "Kader inancının reddedilmesi",
+      "Allah'ın sıfatlarının zâtının aynı kabul edilmesi",
+      "İmametin nas ve tayinle belirlendiğine ve imamların masum olduğuna inanılması",
+      "Büyük günah işleyenin kâfir sayılması",
+      "Ahiret inancının mecazi yorumlanması"
+     ],
+     "a": 2,
+     "e": "Şîa'ya (özellikle İmâmiyye) göre imamet, Hz. Peygamber'in nassı ve tayiniyle Hz. Ali ve soyuna aittir; imamlar masumdur. Büyük günah görüşü Hâricîlere, sıfatların zatın aynı olması Mu'tezile'ye aittir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen, \"Bu ekol akla önemli bir yer verir; ancak aklın tek başına bütün dinî hükümleri belirleyemeyeceğini, vahyin aklı tamamladığını söyler. Ona göre akıl sahibi bir kişi, peygamber gelmese de Allah'ın varlığını bilmekle yükümlüdür.\" diyor. Öğretmenin anlattığı ekol hangisidir?",
+     "o": [
+      "Eş'arîlik",
+      "Selefiyye",
+      "Cebriye",
+      "Mâtürîdîlik",
+      "Zâhirîlik"
+     ],
+     "a": 3,
+     "e": "Allah'ın varlığını bilmenin akılla gerekli olduğu, ama aklın vahye ihtiyaç duyduğu görüşü Mâtürîdîliğin belirgin özelliğidir. Eş'arîlere göre dinî yükümlülük vahiyle başlar; Selefiyye ve Zâhirîlik naslara bağlılığı öne çıkarır; Cebriye irade özgürlüğünü reddeder.",
+     "l": 2
+    },
+    {
+     "q": "Ebû Ca'fer et-Tahâvî'nin el-Akîde adlı eseri için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Mu'tezile'nin beş esasını savunan bir eserdir.",
+      "Eş'arî'nin Mu'tezile'den ayrılmasını anlatan bir otobiyografidir.",
+      "Tasavvufi makamları anlatan bir eserdir.",
+      "Hadis usulüne dair ilk eserdir.",
+      "Ebû Hanîfe ve öğrencilerinin itikadi görüşlerini özetleyen ve Ehl-i sünnet çevrelerinde geniş kabul gören bir akide metnidir."
+     ],
+     "a": 4,
+     "e": "Tahâvî, Hanefî fakih ve muhaddistir; el-Akîde'de Ebû Hanîfe, Ebû Yûsuf ve İmam Muhammed'in itikadi görüşlerini özetlemiştir. Eser farklı Sünnî çevrelerce şerh edilmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kelam ilminin diğer adlarından biri değildir?",
+     "o": [
+      "Usûlü'd-dîn",
+      "İlmü'l-ferâiz",
+      "İlmü't-tevhîd ve's-sıfât",
+      "El-fıkhu'l-ekber",
+      "İlmü'n-nazar ve'l-istidlâl"
+     ],
+     "a": 1,
+     "e": "İlmü'l-ferâiz miras hukukudur. Usûlü'd-dîn, ilmü't-tevhîd ve's-sıfât, el-fıkhu'l-ekber ve ilmü'n-nazar ve'l-istidlâl kelam için kullanılan adlardır.",
+     "l": 1
+    },
+    {
+     "q": "Haberî sıfatları yaratılmışların özelliklerine benzeterek Allah'a cisim nispet eden yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Teşbih ve tecsîm",
+      "Tefvîz",
+      "Te'vil",
+      "Tenzih",
+      "Tevhid"
+     ],
+     "a": 0,
+     "e": "Allah'ı yaratılmışlara benzetmek teşbih, cisim nispet etmek tecsîmdir; Ehl-i sünnet bu yaklaşımı reddeder. Tefvîz ve te'vil teşbihten kaçınmanın iki yoludur; tenzih Allah'ı eksikliklerden uzak tutmak, tevhid ise birliğini kabul etmektir. \"O'nun benzeri hiçbir şey yoktur\" (Şûrâ 11) ayeti tenzihin temel dayanaklarındandır.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "isl_tarih_kultur",
+   "title": "İslam Tarihi, Kültür-Medeniyet ve Tasavvuf",
+   "minutes": 8,
+   "summary": [
+    [
+     "Hulefâ-yi Râşidîn",
+     "Hz. Ebû Bekir (632-634) ridde olaylarını bastırmış ve Kur'an'ı toplatmıştır. Hz. Ömer (634-644) döneminde Suriye, Irak, İran ve Mısır fethedilmiş; divan teşkilatı kurulmuş, hicrî takvim başlatılmıştır. Hz. Osman (644-656) Kur'an'ı çoğaltmış ve donanma kurdurmuş; Hz. Ali (656-661) döneminde Cemel ve Sıffîn savaşları, tahkim ve Hâricîlerin ortaya çıkışı yaşanmıştır."
+    ],
+    [
+     "Emevîler (661-750)",
+     "Muâviye ile halifelik saltanata dönüşmüş, başkent Şam olmuştur. Kerbela (680), Abdülmelik döneminde Arapçanın resmî dil yapılması ve İslam parası basılması, I. Velîd döneminde Endülüs, Maveraünnehir ve Sind fetihleri önemlidir. Ömer b. Abdülazîz adaletiyle ve hadislerin tedvini emriyle anılır; Arap olmayan Müslümanlara (mevâlî) yönelik ayrımcılık devletin yıkılışında etkili olmuştur."
+    ],
+    [
+     "Abbâsîler (750-1258)",
+     "Mansûr Bağdat'ı kurmuş, Talas Savaşı (751) Türklerle ilişkilerde dönüm noktası olmuştur. Me'mûn döneminde Beytü'l-hikme tercüme faaliyetlerinin merkezi hâline gelmiş; Mu'tasım ordusunda Türklere geniş yer vermiştir. Büveyhîler ve Selçuklular dönemlerinde halifeler siyasi gücünü yitirmiş, 1258'de Moğolların Bağdat'ı almasıyla devlet yıkılmıştır."
+    ],
+    [
+     "Türk-İslam devletleri",
+     "Karahanlılar ilk Müslüman Türk devletlerinden biridir; Kutadgu Bilig ve Dîvânu Lugâti't-Türk bu dönemin eserleridir. Gazneliler Hindistan'a seferler düzenlemiş, Büyük Selçuklular Dandanakan (1040) ve Malazgirt (1071) zaferleriyle Anadolu'nun kapısını açmış, Nizâmülmülk Nizamiye medreselerini kurmuştur. Anadolu Selçukluları, Memlükler ve Osmanlılar İslam medeniyetinin taşıyıcıları olmuştur."
+    ],
+    [
+     "Kültür ve medeniyet kurumları",
+     "Medrese, vakıf, darüşşifa (bîmâristan), kütüphane ve rasathane İslam medeniyetinin temel kurumlarıdır. Beytü'l-hikme, Nizamiye medreseleri, Merâga ve Semerkant rasathaneleri ilim tarihinde önemli yer tutar. Hat, tezhip, ebru, minyatür ve mimari İslam sanatlarının başlıcalarıdır; Mimar Sinan klasik Osmanlı mimarisinin zirvesidir."
+    ],
+    [
+     "İslam düşüncesi ve bilim",
+     "Kindî ilk Müslüman filozof, Fârâbî \"Muallim-i Sânî\", İbn Sînâ eş-Şifâ ve el-Kānûn'un yazarıdır; İbn Rüşd Aristo şerhleriyle tanınır. Gazzâlî Tehâfütü'l-felâsife ile filozofları eleştirmiş, İbn Rüşd Tehâfütü't-tehâfüt ile cevap vermiştir. Hârizmî cebir, İbnü'l-Heysem optik, Bîrûnî astronomi ve coğrafya, İbn Haldun Mukaddime'deki umran ilmiyle öne çıkar."
+    ],
+    [
+     "Tasavvufun gelişimi",
+     "Tasavvuf zühd döneminde (Hasan-ı Basrî, Râbia el-Adeviyye), tasavvuf döneminde (Cüneyd-i Bağdâdî, Bâyezîd-i Bistâmî, Hallâc-ı Mansûr) ve tarikatlar döneminde gelişmiştir. Klasik kaynaklar Serrâc'ın el-Luma', Kelâbâzî'nin et-Taarruf, Kuşeyrî'nin er-Risâle ve Hücvîrî'nin Keşfü'l-mahcûb adlı eserleridir. Gazzâlî İhyâu ulûmi'd-dîn ile tasavvufu Sünnî çizgiyle bütünleştirmiştir."
+    ],
+    [
+     "Tarikatlar ve mutasavvıflar",
+     "Kādiriyye (Abdülkādir-i Geylânî), Rifâiyye (Ahmed er-Rifâî), Yesevîlik (Ahmed Yesevî), Nakşibendiyye (Bahâeddin Nakşibend), Mevlevîlik (Mevlânâ), Bektaşîlik (Hacı Bektâş-ı Velî), Halvetiyye ve Bayramiyye (Hacı Bayrâm-ı Velî) başlıca tarikatlardır. İbnü'l-Arabî vahdet-i vücûd, İmâm-ı Rabbânî vahdet-i şuhûd anlayışıyla anılır. Türkiye'de tekke ve zaviyeler 1925'te kapatılmıştır."
+    ]
+   ],
+   "mustKnow": [
+    "Hicrî takvim ve divan teşkilatı Hz. Ömer dönemindedir.",
+    "Kerbela 680; Hz. Hüseyin'in şehadeti, Emevîler dönemi.",
+    "Abdülmelik: Arapça resmî dil, İslam sikkesi; Kubbetü's-Sahre.",
+    "Talas Savaşı 751: Abbâsîler-Çin; kâğıt yapımının İslam dünyasına geçişiyle ilişkilendirilir.",
+    "Beytü'l-hikme Me'mûn döneminde tercüme ve ilim merkezi oldu; Nizamiye medreseleri Nizâmülmülk'ün eseridir.",
+    "Malazgirt 1071 Alparslan; Dandanakan 1040 Tuğrul ve Çağrı Bey.",
+    "Fârâbî: Muallim-i Sânî, el-Medînetü'l-fâzıla; İbn Sînâ: eş-Şifâ, el-Kānûn fi't-tıb.",
+    "Gazzâlî: Tehâfütü'l-felâsife, İhyâ, el-Munkız; İbn Rüşd: Tehâfütü't-tehâfüt.",
+    "Vahdet-i vücûd: İbnü'l-Arabî; vahdet-i şuhûd: İmâm-ı Rabbânî.",
+    "Yesevîlik: Ahmed Yesevî, Dîvân-ı Hikmet; Mevlevîlik: Mevlânâ, Mesnevî."
+   ],
+   "haps": [
+    {
+     "f": "Hz. Ömer döneminin kurumsal yenilikleri?",
+     "b": "Divan teşkilatı, hicrî takvim, kadılık, ordugâh şehirler (Basra, Kûfe, Fustat), eyalet sistemi.",
+     "hot": true
+    },
+    {
+     "f": "Sahv ve sekr ekolleri?",
+     "b": "Sahv (ayıklık, şeriata sıkı bağlılık): Cüneyd-i Bağdâdî; sekr (vecd, coşku): Bâyezîd-i Bistâmî.",
+     "hot": true
+    },
+    {
+     "f": "Kuşeyrî Risâlesi nedir?",
+     "b": "Kuşeyrî'nin tasavvufu Sünnî çizgide anlatan ve mutasavvıfların biyografileri ile tasavvuf terimlerini içeren klasik eseri."
+    },
+    {
+     "f": "İbn Haldun'un temel kavramı?",
+     "b": "Asabiyet; Mukaddime'de umran ilmi ile toplumların doğuş, yükseliş ve çöküşünü inceledi."
+    },
+    {
+     "f": "Nakşibendîlikte zikir türü?",
+     "b": "Hafî (gizli, sessiz) zikir; şeriata ve sünnete bağlılığa vurgu."
+    },
+    {
+     "f": "Mimar Sinan'ın çıraklık-kalfalık-ustalık eserleri?",
+     "b": "Şehzade Camii (çıraklık), Süleymaniye (kalfalık), Selimiye (ustalık)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hicrî takvimi başlatan ve divan teşkilatını kuran halife kimdir?",
+     "o": [
+      "Hz. Ömer",
+      "Hz. Ebû Bekir",
+      "Hz. Osman",
+      "Hz. Ali",
+      "Muâviye"
+     ],
+     "a": 0,
+     "e": "Hicretin başlangıç kabul edildiği takvim ve maaş-ordu kayıtlarını tutan divan teşkilatı Hz. Ömer döneminin kurumsal yeniliklerindendir. Hz. Ebû Bekir ridde ile, Hz. Osman istinsah ve donanma ile, Hz. Ali iç savaşlarla, Muâviye ise Emevî Devleti'nin kuruluşuyla anılır.",
+     "l": 1
+    },
+    {
+     "q": "Hz. Hüseyin'in şehit edildiği Kerbela olayı hangi devlet döneminde yaşanmıştır?",
+     "o": [
+      "Abbâsîler",
+      "Fâtımîler",
+      "Emevîler",
+      "Hulefâ-yi Râşidîn",
+      "Büveyhîler"
+     ],
+     "a": 2,
+     "e": "Kerbela olayı 680 yılında Yezîd döneminde, yani Emevîler zamanında gerçekleşmiştir. Bu olay Şîa'nın siyasi ve itikadi bir topluluk olarak şekillenmesinde belirleyici olmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Bağdat şehrini kurarak Abbâsî Devleti'nin başkenti yapan halife kimdir?",
+     "o": [
+      "Ebü'l-Abbâs es-Seffâh",
+      "Hârûnürreşîd",
+      "Ebû Ca'fer el-Mansûr",
+      "Me'mûn",
+      "Mu'tasım"
+     ],
+     "a": 2,
+     "e": "Bağdat, 762 yılında ikinci Abbâsî halifesi Mansûr tarafından kurulmuştur. Seffâh devletin ilk halifesi, Hârûnürreşîd ve Me'mûn ilim ve kültür faaliyetleriyle, Mu'tasım ise Türk askerlerine verdiği önem ve Sâmerrâ ile tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Kutadgu Bilig adlı eser hangi Türk-İslam devleti döneminde yazılmıştır?",
+     "o": [
+      "Gazneliler",
+      "Karahanlılar",
+      "Büyük Selçuklular",
+      "Anadolu Selçukluları",
+      "Memlükler"
+     ],
+     "a": 1,
+     "e": "Yûsuf Has Hâcib'in Kutadgu Bilig'i ve Kaşgarlı Mahmûd'un Dîvânu Lugâti't-Türk'ü Karahanlılar dönemine aittir. Bu eserler Türk-İslam kültürünün ilk büyük ürünleri arasında sayılır.",
+     "l": 1
+    },
+    {
+     "q": "\"Muallim-i Sânî\" (ikinci öğretmen) unvanıyla anılan İslam filozofu kimdir?",
+     "o": [
+      "Fârâbî",
+      "Kindî",
+      "İbn Sînâ",
+      "İbn Rüşd",
+      "İbn Tufeyl"
+     ],
+     "a": 0,
+     "e": "Aristo'nun \"birinci öğretmen\" sayılmasına karşılık mantık ve felsefedeki katkıları nedeniyle Fârâbî \"ikinci öğretmen\" olarak anılır. Kindî ilk Müslüman filozof, İbn Sînâ \"Şeyhü'r-reîs\", İbn Rüşd \"Şârih\" (Aristo şarihi) olarak bilinir.",
+     "l": 1
+    },
+    {
+     "q": "Mesnevî adlı eseriyle tanınan ve Mevlevîliğin kendisine nispet edildiği mutasavvıf kimdir?",
+     "o": [
+      "Yûnus Emre",
+      "Hacı Bektâş-ı Velî",
+      "Ahmed Yesevî",
+      "Mevlânâ Celâleddîn-i Rûmî",
+      "Hacı Bayrâm-ı Velî"
+     ],
+     "a": 3,
+     "e": "Mesnevî Mevlânâ'nın eseridir; Mevlevîlik onun adına, büyük ölçüde oğlu Sultan Veled döneminde kurumsallaşmıştır. Yûnus Emre Divan ve Risâletü'n-Nushiyye, Hacı Bektâş Makālât, Ahmed Yesevî Dîvân-ı Hikmet ile tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Tasavvuf tarihinde \"ilahi aşk\" anlayışını öne çıkaran ve zühd döneminin önemli temsilcilerinden kabul edilen kadın sufi kimdir?",
+     "o": [
+      "Hz. Hafsa",
+      "Râbia el-Adeviyye",
+      "Nefîse Hâtun",
+      "Ümmü Seleme",
+      "Fâtıma bint Esed"
+     ],
+     "a": 1,
+     "e": "Râbia el-Adeviyye, cennet ümidi veya cehennem korkusu yerine yalnızca Allah sevgisini öne çıkaran anlayışıyla tanınır. Diğer isimler farklı bağlamlarda anılan kadınlardır.",
+     "l": 1
+    },
+    {
+     "q": "Nizamiye medreselerini kuran Selçuklu veziri kimdir?",
+     "o": [
+      "Kündürî",
+      "Nizâmülmülk",
+      "Sa'deddin Köpek",
+      "Celâleddin Karatay",
+      "Fahreddin Ali"
+     ],
+     "a": 1,
+     "e": "Nizamiye medreseleri Büyük Selçuklu veziri Nizâmülmülk tarafından Bağdat başta olmak üzere birçok şehirde kurulmuştur; Siyâsetnâme de onun eseridir. Kündürî Tuğrul Bey'in veziri; diğerleri Anadolu Selçuklu dönemi devlet adamlarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Hz. Osman döneminin olaylarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Kur'an'ın çoğaltılarak merkezlere gönderilmesi",
+      "Donanmanın kurulması ve deniz seferlerinin başlaması",
+      "Ridde olaylarının bastırılması",
+      "Kıbrıs'a sefer düzenlenmesi",
+      "Halifenin evinde kuşatılarak şehit edilmesi"
+     ],
+     "a": 2,
+     "e": "Ridde (dinden dönme ve isyan) olayları Hz. Ebû Bekir döneminde bastırılmıştır. Hz. Osman döneminde Kur'an istinsah edilmiş, Muâviye'nin teşvikiyle donanma kurulmuş, Kıbrıs'a sefer yapılmış ve halife 656'da şehit edilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Emevî halifesi Abdülmelik b. Mervân dönemine ait aşağıdaki uygulamalardan hangisi devletin merkezîleşme ve Araplaştırma politikasıyla doğrudan ilgilidir?",
+     "o": [
+      "Divan kayıtlarının Arapçaya çevrilmesi ve İslami sikke basılması",
+      "Bağdat şehrinin kurulması",
+      "Beytü'l-hikmenin açılması",
+      "Türk askerlerinin orduya alınması",
+      "Nizamiye medreselerinin kurulması"
+     ],
+     "a": 0,
+     "e": "Abdülmelik divan dilini Arapça yapmış ve üzerinde İslami ifadeler bulunan sikkeler bastırmıştır; Kudüs'teki Kubbetü's-Sahre de onun dönemine aittir. Bağdat ve Beytü'l-hikme Abbâsîlere, Türk askerlerinin yoğun biçimde orduya alınması Mu'tasım'a, Nizamiye medreseleri Selçuklulara aittir.",
+     "l": 2
+    },
+    {
+     "q": "Abbâsîler ile Çinliler arasında yapılan ve kâğıt yapım tekniğinin İslam dünyasına geçmesiyle ilişkilendirilen savaş hangisidir?",
+     "o": [
+      "Kadisiye Savaşı",
+      "Yermük Savaşı",
+      "Nihâvend Savaşı",
+      "Talas Savaşı",
+      "Zâtü's-Savârî Savaşı"
+     ],
+     "a": 3,
+     "e": "751'deki Talas Savaşı'nda Abbâsîler Karlukların desteğiyle Çinlileri yenmiş; kaynaklara göre esirler aracılığıyla kâğıt yapımı Semerkant'a geçmiştir. Bu savaş Türklerin İslam'a ilgisinin artmasında da etkili olmuştur. Kadisiye ve Nihâvend İran'a, Yermük Bizans'a karşı Hz. Ömer döneminde; Zâtü's-Savârî deniz savaşı Hz. Osman döneminde yapılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Gazzâlî'nin Tehâfütü'l-felâsife adlı eserine reddiye olarak Tehâfütü't-tehâfüt'ü yazan düşünür kimdir?",
+     "o": [
+      "İbn Rüşd",
+      "İbn Sînâ",
+      "Fârâbî",
+      "İbn Bâcce",
+      "Sühreverdî"
+     ],
+     "a": 0,
+     "e": "Endülüslü filozof İbn Rüşd, Gazzâlî'nin filozofları eleştirdiği eserine Tehâfütü't-tehâfüt ile cevap vermiştir. İbn Sînâ ve Fârâbî Gazzâlî'den önce yaşamıştır; Gazzâlî'nin eleştirileri büyük ölçüde onların görüşlerine yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "I. Cüneyd-i Bağdâdî\nII. Bâyezîd-i Bistâmî\nIII. Hallâc-ı Mansûr\nYukarıdaki mutasavvıflardan hangisi \"sahv\" (ayıklık) ekolünün temsilcisi olarak bilinir ve tasavvufu şeriata sıkı bağlılıkla temellendirir?",
+     "o": [
+      "Yalnız II",
+      "Yalnız III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I"
+     ],
+     "a": 4,
+     "e": "Cüneyd-i Bağdâdî \"seyyidü't-tâife\" diye anılan, sahv ve şeriata bağlılık çizgisinin temsilcisidir. Bâyezîd-i Bistâmî sekr (coşku, vecd) ekolüyle; Hallâc-ı Mansûr \"Ene'l-Hak\" sözü ve idamıyla tanınır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki tarikat-kurucu eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Kādiriyye – Abdülkādir-i Geylânî",
+      "Nakşibendiyye – Ahmed er-Rifâî",
+      "Yesevîlik – Ahmed Yesevî",
+      "Bayramiyye – Hacı Bayrâm-ı Velî",
+      "Kübreviyye – Necmeddîn-i Kübrâ"
+     ],
+     "a": 1,
+     "e": "Nakşibendiyye Bahâeddin Nakşibend'e nispet edilir. Ahmed er-Rifâî Rifâiyye'nin kurucusudur. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "\"Varlık birdir, o da Allah'ın varlığıdır; diğer varlıklar O'nun tecellileridir\" şeklinde özetlenen görüşle en çok anılan mutasavvıf ve eseri hangisidir?",
+     "o": [
+      "İmâm-ı Rabbânî – Mektûbât",
+      "Kuşeyrî – er-Risâle",
+      "Hücvîrî – Keşfü'l-mahcûb",
+      "Gazzâlî – el-Munkız mine'd-dalâl",
+      "İbnü'l-Arabî – Füsûsü'l-hikem"
+     ],
+     "a": 4,
+     "e": "Vahdet-i vücûd anlayışı İbnü'l-Arabî ile sistemleşmiştir; Füsûsü'l-hikem ve el-Fütûhâtü'l-Mekkiyye onun temel eserleridir. İmâm-ı Rabbânî ise bu anlayışa karşı vahdet-i şuhûdu (birliğin varlıkta değil, şuhûdda/görüşte olduğu) savunmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Tasavvufa dair Farsça yazılmış ilk sistematik eser olarak kabul edilen Keşfü'l-mahcûb'un müellifi kimdir?",
+     "o": [
+      "Kuşeyrî",
+      "Serrâc",
+      "Kelâbâzî",
+      "Hücvîrî",
+      "Sülemî"
+     ],
+     "a": 3,
+     "e": "Keşfü'l-mahcûb Hücvîrî'nin Farsça eseridir. Kuşeyrî'nin er-Risâle'si, Serrâc'ın el-Luma'ı, Kelâbâzî'nin et-Taarruf'u ve Sülemî'nin Tabakātü's-sûfiyye'si Arapça klasik tasavvuf kaynaklarıdır.",
+     "l": 2
+    },
+    {
+     "q": "İbn Haldun'un Mukaddime'sinde toplumların kuruluş, yükseliş ve çöküşünü açıklamak için kullandığı temel kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "İcma",
+      "Tevekkül",
+      "Hilm",
+      "Fütüvvet",
+      "Asabiyet"
+     ],
+     "a": 4,
+     "e": "İbn Haldun, toplulukları bir arada tutan dayanışma bilincini asabiyet kavramıyla açıklar ve bunu devletlerin yükseliş-çöküş döngüsünün merkezine koyar; umran ilmi bu analizin genel adıdır. Diğer kavramlar fıkıh, ahlak ve tasavvuf alanlarına aittir.",
+     "l": 2
+    },
+    {
+     "q": "Mimar Sinan'ın kendi eserleri için yaptığı değerlendirmede \"ustalık eserim\" dediği yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şehzade Camii",
+      "Süleymaniye Camii",
+      "Sultanahmet Camii",
+      "Selimiye Camii",
+      "Rüstem Paşa Camii"
+     ],
+     "a": 3,
+     "e": "Kaynaklarda Sinan'ın Şehzade Camii'ni çıraklık, Süleymaniye'yi kalfalık, Edirne'deki Selimiye'yi ustalık eseri olarak nitelediği aktarılır. Sultanahmet Camii Sinan'ın öğrencisi Sedefkâr Mehmed Ağa'nın eseridir.",
+     "l": 2
+    },
+    {
+     "q": "Abbâsî halifeliğinin siyasi gücünü kaybetme sürecine ilişkin aşağıdaki gelişmeler kronolojik olarak sıralandığında hangisi en sonda yer alır?",
+     "o": [
+      "Büveyhîlerin Bağdat'a girmesi",
+      "Tuğrul Bey'in Bağdat'a girmesi",
+      "Moğolların Bağdat'ı ele geçirmesi",
+      "Me'mûn'un Beytü'l-hikmeyi geliştirmesi",
+      "Mu'tasım'ın Sâmerrâ'yı başkent yapması"
+     ],
+     "a": 2,
+     "e": "Sıralama: Me'mûn (9. yy başları) → Mu'tasım ve Sâmerrâ (9. yy) → Büveyhîler (945) → Tuğrul Bey (1055) → Moğol istilası (1258). Hülâgû'nun Bağdat'ı alması Abbâsî Devleti'nin Bağdat'taki varlığını sona erdirmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Emevî Devleti'nin yıkılış sebepleri arasında kaynaklarda özellikle vurgulanan aşağıdakilerden hangisidir?",
+     "o": [
+      "Haçlı seferlerinin başlaması",
+      "Arap olmayan Müslümanlara (mevâlî) yönelik ayrımcı politikalar ve bunun doğurduğu hoşnutsuzluk",
+      "Moğol istilası",
+      "Osmanlı Devleti'nin kurulması",
+      "Kur'an'ın istinsah edilmesi"
+     ],
+     "a": 1,
+     "e": "Emevîlerin Arap üstünlüğüne dayanan politikası mevâlîyi rahatsız etmiş; Horasan'da başlayan Abbâsî ihtilali bu hoşnutsuzluktan beslenmiştir. Haçlı seferleri 1096'da, Moğol istilası 13. yüzyılda, Osmanlı'nın kuruluşu ise çok sonra gerçekleşmiştir; istinsah Hz. Osman dönemindedir.",
+     "l": 3
+    },
+    {
+     "q": "Gazzâlî'nin düşünce serüveniyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Şüphe ve arayış dönemini el-Munkız mine'd-dalâl'de anlatmış, sonunda tasavvufta huzur bulduğunu ifade etmiştir.",
+      "Felsefeyi tamamen savunmuş ve kelamı reddetmiştir.",
+      "Mu'tezilî kelamın son büyük temsilcisi olmuştur.",
+      "Vahdet-i vücûd anlayışını sistemleştiren ilk düşünürdür.",
+      "Tasavvufu şeriattan bağımsız bir yol olarak tanımlamıştır."
+     ],
+     "a": 0,
+     "e": "Gazzâlî, el-Munkız'da kelam, felsefe, Bâtınîlik ve tasavvufu incelediğini, kesin bilgiye tasavvufla ulaştığını anlatır. Felsefenin bazı görüşlerini Tehâfüt'te eleştirmiş, Eş'arî kelamcı olarak bilinir; İhyâ ile tasavvufu Sünnî çizgide şeriatla bütünleştirmiştir. Vahdet-i vücûd İbnü'l-Arabî ile sistemleşmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Hz. Ali döneminde gerçekleşen aşağıdaki olayların kronolojik sıralaması hangisidir?",
+     "o": [
+      "Sıffîn Savaşı – Cemel Savaşı – Tahkim – Nehrevan",
+      "Tahkim – Cemel Savaşı – Sıffîn Savaşı – Nehrevan",
+      "Cemel Savaşı – Tahkim – Sıffîn Savaşı – Nehrevan",
+      "Cemel Savaşı – Sıffîn Savaşı – Tahkim – Nehrevan",
+      "Nehrevan – Cemel Savaşı – Sıffîn Savaşı – Tahkim"
+     ],
+     "a": 3,
+     "e": "Hz. Ali'nin halifeliğinin başında Cemel (656), ardından Muâviye ile Sıffîn (657) savaşı ve onun sonunda tahkim yapılmıştır. Tahkime karşı çıkan Hâricîlerle Nehrevan'da (kaynaklarda 658 civarı) savaşılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Türk-İslam düşüncesinde Ahmed Yesevî'nin yeri ile ilgili aşağıdakilerden hangisi söylenemez?",
+     "o": [
+      "Dîvân-ı Hikmet'teki hikmetlerini Türkçe söylemiştir.",
+      "Türkistan bölgesinde tasavvufun yayılmasında etkili olmuştur.",
+      "Yesevîlik tarikatı ona nispet edilir.",
+      "Anadolu'daki bazı tasavvufi çevreler üzerinde etkisi bulunduğu kabul edilir.",
+      "Mesnevî'yi Farsça yazarak tasavvufi düşünceyi Anadolu'ya taşımıştır."
+     ],
+     "a": 4,
+     "e": "Mesnevî Mevlânâ'nın Farsça eseridir. Ahmed Yesevî Türkistan'da yaşamış, hikmetlerini Türkçe söylemiş ve \"Pîr-i Türkistan\" olarak anılmıştır; kaynaklara göre Yesevî dervişleri Anadolu'nun manevi hayatında da etkili olmuştur.",
+     "l": 3
+    },
+    {
+     "q": "İslam medeniyetinde vakıf kurumunun işlevleriyle ilgili aşağıdakilerden hangisi kaynaklara göre doğru değildir?",
+     "o": [
+      "Medreselerin giderlerini karşılamıştır.",
+      "Darüşşifa gibi sağlık kurumlarını desteklemiştir.",
+      "Kütüphane, çeşme ve imaret gibi kamu hizmetleri sunmuştur.",
+      "Toplumsal dayanışmanın kurumsal bir aracı olmuştur.",
+      "Vakıflar yalnızca cami yapımı için kurulmuş, eğitim ve sağlık hizmetlerinde rol almamıştır."
+     ],
+     "a": 4,
+     "e": "Vakıflar cami yanında medrese, darüşşifa, kütüphane, imaret, çeşme, kervansaray ve köprü gibi geniş bir hizmet alanına kaynak sağlamıştır. Dolayısıyla vakıfların yalnız cami yapımına yönelik olduğu ifadesi yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Merâga Rasathanesi'nin kuruluşuna öncülük eden ve astronomi alanındaki çalışmalarıyla tanınan âlim kimdir?",
+     "o": [
+      "Uluğ Bey",
+      "Bîrûnî",
+      "Nasîrüddîn-i Tûsî",
+      "Hârizmî",
+      "Takıyyüddin"
+     ],
+     "a": 2,
+     "e": "Merâga Rasathanesi İlhanlılar döneminde Nasîrüddîn-i Tûsî'nin öncülüğünde kurulmuştur. Uluğ Bey Semerkant Rasathanesi, Takıyyüddin İstanbul Rasathanesi ile anılır. Bîrûnî ve Hârizmî daha erken dönemin bilginleridir.",
+     "l": 2
+    },
+    {
+     "q": "Yesevîlik ve Nakşibendîlik gibi tarikatların doğduğu ve Türklerin tasavvufla tanıştığı bölgeler arasında öne çıkan coğrafya aşağıdakilerden hangisidir?",
+     "o": [
+      "Endülüs",
+      "Mağrib",
+      "Maveraünnehir ve Türkistan",
+      "Yemen",
+      "Mısır"
+     ],
+     "a": 2,
+     "e": "Ahmed Yesevî Türkistan'da (Yesi), Bahâeddin Nakşibend Buhara'da yaşamıştır; Maveraünnehir ve Türkistan Türklerin tasavvufla tanıştığı temel bölgelerdendir. Endülüs ve Mağrib İbnü'l-Arabî ve Şâzeliyye ile, Mısır Memlük dönemi tasavvufuyla anılır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de tekke ve zaviyelerin kapatılması ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Osmanlı Devleti'nin kuruluş döneminde gerçekleşmiştir.",
+      "1925 yılında çıkarılan kanunla tekke, zaviye ve türbeler kapatılmış, tarikat unvanlarının kullanımı yasaklanmıştır.",
+      "II. Meşrutiyet'in ilanıyla aynı yıl yapılmıştır.",
+      "Yalnızca Mevlevîhaneleri kapsamış, diğer tekkeler açık kalmıştır.",
+      "1950'li yıllarda çıkarılan bir yönetmelikle düzenlenmiştir."
+     ],
+     "a": 1,
+     "e": "Tekke ve zaviyeler ile türbeler 30 Kasım 1925 tarihli 677 sayılı Kanun ile kapatılmış, şeyhlik, dervişlik gibi unvanların kullanımı yasaklanmıştır. Kanun bütün tekkeleri kapsamıştır.",
+     "l": 2
+    },
+    {
+     "q": "Endülüs'te Emevî Devleti'nin kurulması aşağıdaki gelişmelerden hangisinin doğrudan sonucudur?",
+     "o": [
+      "Abbâsî ihtilali sırasında Emevî ailesinden kurtulan I. Abdurrahman'ın İspanya'ya geçmesi",
+      "Haçlı seferleri sonrası Avrupa'dan gelen göçler",
+      "Hz. Ömer döneminde İspanya'nın fethedilmesi",
+      "Moğolların Bağdat'ı ele geçirmesi",
+      "Fâtımîlerin Mısır'ı ele geçirmesi"
+     ],
+     "a": 0,
+     "e": "750'de Abbâsîlerin iktidara gelmesinden sonra Emevî ailesinden I. Abdurrahman Endülüs'e geçmiş ve 756'da Kurtuba merkezli Endülüs Emevî Devleti'ni kurmuştur. İspanya'nın fethi I. Velîd döneminde (711) başlamıştır; diğer olaylar sonraki dönemlere aittir.",
+     "l": 3
+    },
+    {
+     "q": "Bir İslam kültür ve medeniyeti öğretmeni, öğrencilerine ilmî çalışmaları kurumsallaştıran yapıları sıralamalarını istiyor. Öğrencilerden biri şu eşleştirmeleri yapıyor:\nI. Beytü'l-hikme – Abbâsîler\nII. Nizamiye medreseleri – Büyük Selçuklular\nIII. Semerkant Rasathanesi – Uluğ Bey\nIV. Süleymaniye Külliyesi – Gazneliler\nÖğrencinin yaptığı eşleştirmelerden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "II ve IV",
+      "I, III ve IV",
+      "I, II ve III",
+      "I, II, III ve IV"
+     ],
+     "a": 3,
+     "e": "Beytü'l-hikme Abbâsîlere (özellikle Me'mûn dönemi), Nizamiye medreseleri Büyük Selçuklulara, Semerkant Rasathanesi Timurlu hükümdarı Uluğ Bey'e aittir. Süleymaniye Külliyesi ise Osmanlı dönemi eseridir (Kanuni adına, Mimar Sinan).",
+     "l": 3
+    },
+    {
+     "q": "Büyük Selçuklu Sultanı Alparslan'ın Bizans'a karşı kazandığı ve Anadolu'nun kapılarını Türklere açan savaş hangisidir?",
+     "o": [
+      "Dandanakan Savaşı (1040)",
+      "Miryokefalon Savaşı (1176)",
+      "Kösedağ Savaşı (1243)",
+      "Pasinler Savaşı (1048)",
+      "Malazgirt Savaşı (1071)"
+     ],
+     "a": 4,
+     "e": "Malazgirt Savaşı 1071'de Alparslan komutasında Bizans'a karşı kazanılmıştır. Dandanakan Gaznelilere karşı (Tuğrul ve Çağrı Bey), Miryokefalon Anadolu Selçuklularının Bizans'a karşı, Kösedağ Moğollara karşı yenilgiyle sonuçlanan savaştır; Pasinler de Tuğrul Bey döneminde Bizans'la yapılmıştır.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "isl_dinler_felsefe",
+   "title": "Dinler Tarihi, Din Bilimleri ve Din Eğitimi",
+   "minutes": 8,
+   "summary": [
+    [
+     "Yahudilik",
+     "Kutsal metinler Tanah (Tora, Neviim, Ketuvim) ve Mişna ile Gemara'dan oluşan Talmud'dur. Musa b. Meymun (Maimonides) on üç iman esasını formüle etmiştir; Şema duası tevhidin ifadesidir. Şabat, koşer kuralları, Pesah, Şavuot, Sukot, Roş Haşana ve Yom Kipur temel uygulamalardır; günümüzde Ortodoks, Muhafazakâr ve Reform gibi akımlar bulunur."
+    ],
+    [
+     "Hristiyanlık",
+     "Kitab-ı Mukaddes Eski ve Yeni Ahit'ten oluşur; Matta, Markos ve Luka İncilleri sinoptik, Yuhanna İncili ise ayrı karakterdedir. Teslis, enkarnasyon, aslî günah ve kefaret temel inançlardır; İznik (325) ve İstanbul (381) konsilleri bu inançların formüle edilmesinde belirleyicidir. 1054'te Ortodoks-Katolik ayrılığı, 1517'de Luther'in tezleriyle Protestan Reformu yaşanmıştır."
+    ],
+    [
+     "Hint dinleri",
+     "Hinduizmde Vedalar ve Upanişadlar temel metinlerdir; Brahman-Atman, karma, samsara ve mokşa kavramları ile kast sistemi öne çıkar. Budizm, Siddhartha Gautama'nın Dört Yüce Gerçek ve Sekiz Dilimli Yol öğretisine dayanır; amaç nirvanadır; Theravada ve Mahayana başlıca kollarıdır. Caynizm Mahavira ile ahimsayı (canlıya zarar vermeme), Sihizm Guru Nanak ile tek Tanrı inancını öne çıkarır."
+    ],
+    [
+     "Çin ve Japon dinleri, yeni dini hareketler",
+     "Konfüçyüsçülük jen (insanlık), li (adap) ve evlatlık saygısı gibi ahlaki-toplumsal ilkeler üzerine kuruludur; Taoizm Lao Tzu'ya nispet edilen Tao Te Ching ve wu wei (zorlamama) ilkesiyle bilinir. Şintoizm kami inancına dayanan Japon dinidir. Bahâîlik, Ahmedîlik (Kādiyânîlik), Yehova Şahitleri, Mormonlar, Moon hareketi ve Scientology yeni dini hareketler arasında incelenir."
+    ],
+    [
+     "Din felsefesi",
+     "Tanrı'nın varlığına dair ontolojik (Anselmus), kozmolojik (Thomas Aquinas, kelamcılar, İbn Sînâ), teleolojik (Paley) ve ahlak (Kant) delilleri tartışılır. Kötülük problemi, din dili, iman-akıl ilişkisi (fideizm, akılcılık) ve dinî çoğulculuk (John Hick) temel konulardır. Teizm, deizm, panteizm, agnostisizm ve ateizm Tanrı anlayışları açısından ayrılır."
+    ],
+    [
+     "Din psikolojisi",
+     "William James Dinî Tecrübenin Çeşitleri'nde dinî tecrübeyi bireysel düzeyde incelemiş; Freud dini bir yanılsama olarak görmüş, Jung kolektif bilinçdışı ve arketiplerle dine daha olumlu yaklaşmıştır. Allport iç güdümlü ve dış güdümlü dindarlığı ayırmış, Fowler inanç gelişimini evrelerle açıklamıştır. Glock ve Stark dindarlığın inanç, ibadet, tecrübe, bilgi ve sonuç boyutlarını tanımlamıştır."
+    ],
+    [
+     "Din sosyolojisi",
+     "Durkheim dini kutsal ile profanı ayıran ve toplumu bütünleştiren bir sistem olarak tanımlamış, totemizmi incelemiştir. Weber Protestan Ahlakı ve Kapitalizmin Ruhu'nda dinî değerlerin ekonomik davranışa etkisini, Marx ise dinin \"halkın afyonu\" olduğunu ileri sürmüştür. Comte üç hâl yasası, Berger kutsal şemsiye ve sekülerleşme, Luckmann görünmez din, Bellah sivil din kavramlarıyla anılır."
+    ],
+    [
+     "Din eğitimi ve DKAB öğretimi",
+     "Din eğitimi yaklaşımları itiraflı (bir inanç içinden) ve itirafsız (dinler hakkında bilgi veren) olarak ayrılır; Türkiye'de DKAB mezhepler üstü ve kültürel bir yaklaşımla okutulur. 1982 Anayasası'nın 24. maddesine göre din kültürü ve ahlak öğretimi ilk ve ortaöğretimde zorunlu dersler arasındadır. Goldman dinî düşüncenin gelişimini Piaget'nin evrelerine dayandırmış; DKAB derslerinde değerler eğitimi, örnek olay, drama, tartışma ve kavram haritası gibi yöntemler kullanılır."
+    ]
+   ],
+   "mustKnow": [
+    "Talmud = Mişna + Gemara; on üç iman esası Musa b. Meymun'a aittir.",
+    "Sinoptik İnciller: Matta, Markos, Luka. İznik Konsili 325.",
+    "1054 Doğu-Batı kilisesi ayrılığı; 1517 Luther ve Reform.",
+    "Budizm: Dört Yüce Gerçek, Sekiz Dilimli Yol, nirvana; Theravada ve Mahayana.",
+    "Hinduizm: Brahman-Atman, karma, samsara, mokşa; dört ana kast.",
+    "Konfüçyüsçülük: jen, li; Taoizm: Tao Te Ching, wu wei; Şintoizm: kami.",
+    "Ontolojik delil: Anselmus; ahlak delili: Kant; dinî çoğulculuk: John Hick.",
+    "Allport: iç güdümlü-dış güdümlü dindarlık; Fowler: inanç gelişimi evreleri.",
+    "Durkheim: kutsal-profan; Weber: Protestan ahlakı; Comte: üç hâl yasası.",
+    "1982 Anayasası m. 24: din kültürü ve ahlak öğretimi zorunlu dersler arasındadır."
+   ],
+   "haps": [
+    {
+     "f": "Allport'un dindarlık yönelimleri?",
+     "b": "İç güdümlü (dinin kendisi amaç) ve dış güdümlü (din başka amaçlar için araç).",
+     "hot": true
+    },
+    {
+     "f": "Durkheim'a göre dinin özü?",
+     "b": "Kutsal ile profanın ayrılması; din, inananları ahlaki bir toplulukta birleştiren kutsal şeylerle ilgili inanç ve pratikler sistemidir.",
+     "hot": true
+    },
+    {
+     "f": "Sinoptik İnciller hangileri?",
+     "b": "Matta, Markos ve Luka; benzer anlatım ve sıralama taşırlar. Yuhanna ayrı karakterdedir."
+    },
+    {
+     "f": "Budizm'in Dört Yüce Gerçeği?",
+     "b": "Hayat acıdır; acının kaynağı arzudur; arzunun sona ermesiyle acı biter (nirvana); bunun yolu Sekiz Dilimli Yol'dur."
+    },
+    {
+     "f": "Fideizm nedir?",
+     "b": "İmanın akla dayanmadığı, akıldan bağımsız ya da ona üstün olduğu görüşü (Tertullianus, Kierkegaard)."
+    },
+    {
+     "f": "Goldman'ın din eğitimine katkısı?",
+     "b": "Piaget'nin bilişsel gelişim kuramını dinî düşünceye uygulamış, soyut dinî kavramların çocuğun gelişim düzeyine göre öğretilmesi gerektiğini vurgulamıştır."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Yahudilikte Mişna ve Gemara'dan oluşan, sözlü geleneğin yazıya geçirilmiş hâli olan kaynak hangisidir?",
+     "o": [
+      "Talmud",
+      "Tanah",
+      "Tora",
+      "Zohar",
+      "Midraş"
+     ],
+     "a": 0,
+     "e": "Talmud, Mişna (sözlü yasanın derlemesi) ile onun şerhi olan Gemara'dan oluşur; Babil ve Kudüs Talmudu olarak iki versiyonu vardır. Tanah Yahudi kutsal kitabının bütünü, Tora ilk beş kitap, Zohar Kabala'nın temel eseri, Midraş ise yorum literatürüdür.",
+     "l": 1
+    },
+    {
+     "q": "Hristiyanlıkta Matta, Markos ve Luka İncillerine benzer anlatımları nedeniyle verilen ad aşağıdakilerden hangisidir?",
+     "o": [
+      "Apokrif İnciller",
+      "Pavlus Mektupları",
+      "Katolik Mektuplar",
+      "Sinoptik İnciller",
+      "Septuaginta"
+     ],
+     "a": 3,
+     "e": "Ortak bakış açısı ve benzer sıralama nedeniyle bu üç İncil'e sinoptik denir. Apokrif kanon dışı metinler, Pavlus Mektupları Yeni Ahit'teki mektuplar, Septuaginta ise Eski Ahit'in Yunanca çevirisidir.",
+     "l": 1
+    },
+    {
+     "q": "Budizm'de acıdan tam kurtuluşu ve arzuların sönmesini ifade eden kavram hangisidir?",
+     "o": [
+      "Nirvana",
+      "Samsara",
+      "Karma",
+      "Dharma",
+      "Mokşa"
+     ],
+     "a": 0,
+     "e": "Budizm'de nihai amaç nirvanadır. Samsara doğum-ölüm döngüsü, karma eylemlerin sonuçları, dharma öğreti veya düzendir; mokşa ise Hinduizm'de döngüden kurtuluşu ifade eder.",
+     "l": 1
+    },
+    {
+     "q": "\"Din halkın afyonudur\" sözüyle dini, sınıflı toplumdaki yabancılaşmanın bir ürünü olarak gören düşünür kimdir?",
+     "o": [
+      "Emile Durkheim",
+      "Max Weber",
+      "Auguste Comte",
+      "Peter Berger",
+      "Karl Marx"
+     ],
+     "a": 4,
+     "e": "Marx dini, ekonomik altyapının belirlediği bir üstyapı unsuru ve ezilenlerin teselli kaynağı olarak görmüştür. Durkheim dinin bütünleştirici işlevini, Weber dinin ekonomik davranışa etkisini, Comte üç hâl yasasını, Berger kutsal şemsiye ve sekülerleşmeyi incelemiştir.",
+     "l": 1
+    },
+    {
+     "q": "Dinî Tecrübenin Çeşitleri adlı eseriyle din psikolojisinin kurucuları arasında sayılan düşünür kimdir?",
+     "o": [
+      "Sigmund Freud",
+      "Carl Gustav Jung",
+      "Gordon Allport",
+      "William James",
+      "Erich Fromm"
+     ],
+     "a": 3,
+     "e": "William James bu eserinde bireysel dinî tecrübeyi, din değiştirme ve mistik tecrübeyi incelemiştir. Freud dini yanılsama olarak, Jung arketipler üzerinden, Allport dindarlık yönelimleriyle, Fromm otoriter-hümanist din ayrımıyla tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Tanrı'nın âlemi yarattıktan sonra ona müdahale etmediğini, vahyi ve mucizeleri kabul etmeyen görüş hangisidir?",
+     "o": [
+      "Teizm",
+      "Panteizm",
+      "Agnostisizm",
+      "Deizm",
+      "Politeizm"
+     ],
+     "a": 3,
+     "e": "Deizm yaratıcı bir Tanrı'yı kabul eder, ancak vahiy, mucize ve âleme müdahaleyi reddeder. Teizm aşkın ve âlemle ilgilenen Tanrı'yı, panteizm Tanrı ile âlemin özdeşliğini kabul eder; agnostisizm bilinemezcilik, politeizm çok tanrıcılıktır.",
+     "l": 1
+    },
+    {
+     "q": "Türkiye'de din kültürü ve ahlak öğretiminin ilk ve ortaöğretim kurumlarında zorunlu dersler arasında yer alacağını hükme bağlayan düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "1924 Tevhid-i Tedrisat Kanunu",
+      "1982 Anayasası'nın 24. maddesi",
+      "1739 sayılı Millî Eğitim Temel Kanunu'nun ilk maddesi",
+      "1961 Anayasası'nın başlangıç bölümü",
+      "1926 Türk Medeni Kanunu"
+     ],
+     "a": 1,
+     "e": "1982 Anayasası m. 24, din kültürü ve ahlak öğretiminin ilk ve ortaöğretim kurumlarında okutulan zorunlu dersler arasında yer alacağını belirtir. Tevhid-i Tedrisat eğitimin birleştirilmesiyle, Medeni Kanun ise özel hukukla ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Konfüçyüsçülükte insanlar arası ilişkilerde uyulması gereken adap, tören ve görgü kurallarını ifade eden kavram hangisidir?",
+     "o": [
+      "Li",
+      "Jen",
+      "Tao",
+      "Wu wei",
+      "Kami"
+     ],
+     "a": 0,
+     "e": "Li, toplumsal düzeni sağlayan adap ve törenleri ifade eder. Jen (ren) insanlık ve iyilikseverlik, Tao ve wu wei Taoizm'e, kami ise Şintoizm'e ait kavramlardır.",
+     "l": 2
+    },
+    {
+     "q": "Hristiyanlıkta İsa'nın tanrısal niteliği tartışmasında Arius'un görüşlerinin reddedildiği ve inanç formülünün (Credo) ilk biçiminin belirlendiği konsil hangisidir?",
+     "o": [
+      "İznik Konsili (325)",
+      "İstanbul Konsili (381)",
+      "Efes Konsili (431)",
+      "Kadıköy Konsili (451)",
+      "II. Vatikan Konsili"
+     ],
+     "a": 0,
+     "e": "325 İznik Konsili'nde Arius'un İsa'nın Baba ile aynı özden olmadığı görüşü reddedilmiş ve İznik inanç formülü belirlenmiştir. İstanbul Konsili Kutsal Ruh'un tanrılığını, Efes Nestorius'u, Kadıköy Monofizitliği ele almış; II. Vatikan Konsili 20. yüzyılda toplanmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Hinduizmde ruhun (Atman), evrenin mutlak gerçekliği olan Brahman ile özdeş olduğunu en açık biçimde işleyen metinler aşağıdakilerden hangisidir?",
+     "o": [
+      "Tripitaka",
+      "Upanişadlar",
+      "Guru Granth Sahib",
+      "Avesta",
+      "Tao Te Ching"
+     ],
+     "a": 1,
+     "e": "Upanişadlar, Vedaların felsefi bölümleridir ve Brahman-Atman özdeşliğini işler. Tripitaka Budizm'in, Guru Granth Sahib Sihizm'in, Avesta Zerdüştlüğün, Tao Te Ching Taoizm'in temel metnidir.",
+     "l": 2
+    },
+    {
+     "q": "Gordon Allport'a göre dinini kendi başına bir amaç olarak gören, inancını hayatının merkezine yerleştiren kişinin dindarlık yönelimi aşağıdakilerden hangisidir?",
+     "o": [
+      "Dış güdümlü dindarlık",
+      "Arayış yönelimli dindarlık",
+      "İç güdümlü dindarlık",
+      "Otoriter din",
+      "Sivil din"
+     ],
+     "a": 2,
+     "e": "Allport, dini amaç olarak yaşayan iç güdümlü dindarlık ile dini sosyal statü, güven gibi başka amaçların aracı olarak kullanan dış güdümlü dindarlığı ayırmıştır. Arayış yönelimi Batson'a, otoriter din Fromm'a, sivil din Bellah'a ait kavramlardır.",
+     "l": 2
+    },
+    {
+     "q": "Durkheim'ın dine ilişkin yaklaşımı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Dini bireysel bir nevroz olarak açıklamıştır.",
+      "Dinin ekonomik sınıfların çıkarlarını gizlediğini savunmuştur.",
+      "Dini kutsal ile profanın ayrılmasına dayanan ve inananları ahlaki bir toplulukta birleştiren bir sistem olarak tanımlamıştır.",
+      "Protestan ahlakının kapitalizmi doğurduğunu ileri sürmüştür.",
+      "İnsanlık tarihini teolojik, metafizik ve pozitif hâllere ayırmıştır."
+     ],
+     "a": 2,
+     "e": "Durkheim, Dinî Hayatın İlkel Biçimleri'nde totemizmi incelemiş, dinin özünü kutsal-profan ayrımında bulmuş ve dinin toplumsal bütünleşme işlevini vurgulamıştır. Nevroz Freud'a, sınıf çıkarları Marx'a, Protestan ahlakı Weber'e, üç hâl yasası Comte'a aittir.",
+     "l": 2
+    },
+    {
+     "q": "Anselmus'un \"kendisinden daha büyüğü düşünülemeyen varlık\" kavramından hareketle Tanrı'nın varlığını temellendirdiği delil hangisidir?",
+     "o": [
+      "Kozmolojik delil",
+      "Teleolojik delil",
+      "Ahlak delili",
+      "Ontolojik delil",
+      "Dinî tecrübe delili"
+     ],
+     "a": 3,
+     "e": "Ontolojik delil, Tanrı kavramının analizinden O'nun varlığına ulaşır; Anselmus'la ilişkilendirilir ve Descartes tarafından da kullanılmıştır. Kozmolojik delil sebeplilikten, teleolojik delil düzenden, ahlak delili ahlaki yükümlülükten, dinî tecrübe delili kişisel tecrübeden hareket eder.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki din-kurucu/öncü eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Budizm – Siddhartha Gautama",
+      "Taoizm – Lao Tzu",
+      "Konfüçyüsçülük – Konfüçyüs",
+      "Bahâîlik – Bahâullah",
+      "Sihizm – Mahavira"
+     ],
+     "a": 4,
+     "e": "Sihizmin kurucusu Guru Nanak'tır. Mahavira, Caynizmin son tirthankarası ve dinin sistemleştiricisi olarak kabul edilir. Diğer eşleştirmeler doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Max Weber'in din sosyolojisine katkısını en iyi özetleyen ifade aşağıdakilerden hangisidir?",
+     "o": [
+      "Dinin tamamen ekonomik altyapının bir yansıması olduğunu savunmuştur.",
+      "Dinin özünü totemizmde bulmuştur.",
+      "Dinin insanlığın çocukluk dönemine ait bir yanılsama olduğunu ileri sürmüştür.",
+      "Pozitivizmin yerine geçecek bir insanlık dini önermiştir.",
+      "Dinî inanç ve değerlerin ekonomik davranışı ve toplumsal değişmeyi etkileyebileceğini göstermeye çalışmıştır."
+     ],
+     "a": 4,
+     "e": "Weber, Protestan Ahlakı ve Kapitalizmin Ruhu'nda Kalvinist çalışma ahlakının modern kapitalizmin ruhuyla ilişkisini incelemiştir; ayrıca karizma ve rasyonelleşme kavramlarıyla tanınır. Altyapı görüşü Marx'a, totemizm Durkheim'a, yanılsama Freud'a, insanlık dini Comte'a aittir.",
+     "l": 2
+    },
+    {
+     "q": "Din eğitiminde öğrencilere belirli bir inancı benimsetmeyi amaçlamadan dinler hakkında nesnel bilgi vermeyi esas alan yaklaşım hangisidir?",
+     "o": [
+      "İtiraflı (confessional) yaklaşım",
+      "İtirafsız (non-confessional) yaklaşım",
+      "Mezhebe dayalı yaklaşım",
+      "Katekizm yaklaşımı",
+      "Telkin yaklaşımı"
+     ],
+     "a": 1,
+     "e": "İtirafsız yaklaşım dinler hakkında (about religion) bilgi verir ve öğrencinin bir inancı benimsemesini hedeflemez. İtiraflı ve mezhebe dayalı yaklaşımlar ile katekizm belirli bir inanç içinden öğretim yapar.",
+     "l": 2
+    },
+    {
+     "q": "Fowler'ın inanç gelişimi kuramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "İnancın yalnızca çocuklukta geliştiğini, yetişkinlikte değişmediğini savunur.",
+      "Dinî tecrübeyi kolektif bilinçdışı ile açıklar.",
+      "İnancı tamamen toplumsal sınıf yapısının ürünü olarak görür.",
+      "İnancın yaşam boyu evreler hâlinde geliştiğini ileri sürer ve Piaget, Kohlberg ve Erikson'dan etkilenmiştir.",
+      "Dindarlığı inanç, ibadet, tecrübe, bilgi ve sonuç boyutlarına ayırır."
+     ],
+     "a": 3,
+     "e": "James Fowler, inanç gelişimini yaşam boyu süren evrelerle açıklamış ve Piaget, Kohlberg, Erikson'dan yararlanmıştır. Kolektif bilinçdışı Jung'a, sınıf yapısı Marx'a, beş boyut Glock ve Stark'a aittir.",
+     "l": 3
+    },
+    {
+     "q": "I. Kötülüğün varlığı, her şeye gücü yeten ve tamamen iyi bir Tanrı inancıyla nasıl bağdaşır?\nII. Tanrı hakkında kullanılan sıfatlar insanlar için kullanılanlarla aynı anlamda mıdır?\nIII. Farklı dinlerin hakikat iddiaları nasıl değerlendirilmelidir?\nYukarıdaki sorular din felsefesinin hangi konularıyla sırasıyla eşleşir?",
+     "o": [
+      "Din dili – Kötülük problemi – Ontolojik delil",
+      "Teodise – Fideizm – Deizm",
+      "Dinî çoğulculuk – Din dili – Kötülük problemi",
+      "Kötülük problemi – Dinî tecrübe – Sekülerleşme",
+      "Kötülük problemi – Din dili – Dinî çoğulculuk"
+     ],
+     "a": 4,
+     "e": "Kötülüğün Tanrı'nın kudret ve iyiliğiyle uyumu kötülük problemi (teodise), Tanrı'ya ilişkin ifadelerin anlamı din dili, farklı dinlerin hakikat iddiaları ise dinî çoğulculuk (dışlayıcılık-kapsayıcılık-çoğulculuk) konusudur.",
+     "l": 3
+    },
+    {
+     "q": "Freud ve Jung'un din hakkındaki görüşleri karşılaştırıldığında aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Her ikisi de dini toplumsal sınıf çatışmasıyla açıklamıştır.",
+      "Freud dini kolektif bilinçdışının ürünü sayarken Jung onu nevroz olarak tanımlamıştır.",
+      "Her ikisi de dinî tecrübenin ampirik olarak incelenemeyeceğini savunmuştur.",
+      "Freud dini çocukluk ihtiyaçlarından doğan bir yanılsama olarak görürken Jung dinin ruh sağlığı ve bütünleşme açısından olumlu işlevine dikkat çekmiştir.",
+      "Jung dini tamamen reddederken Freud dinin olumlu yönlerini vurgulamıştır."
+     ],
+     "a": 3,
+     "e": "Freud, Bir Yanılsamanın Geleceği'nde dini koruyucu baba ihtiyacından doğan bir yanılsama olarak değerlendirmiştir. Jung ise kolektif bilinçdışı ve arketipler kavramlarıyla dinin psikolojik bütünleşmedeki olumlu işlevini vurgulamıştır. Freud'a kolektif bilinçdışını, Jung'a nevroz yorumunu yükleyen ifade iki düşünürün görüşlerini yer değiştirmiştir.",
+     "l": 3
+    },
+    {
+     "q": "John Hick'in dinî çoğulculuk anlayışına göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kurtuluş yalnızca tek bir dinin mensuplarına aittir.",
+      "Farklı dinler, aynı nihai gerçekliğe yönelik farklı kültürel tepkiler ve kurtuluşa giden geçerli yollar olabilir.",
+      "Diğer din mensupları farkında olmadan tek bir dinin mensubu sayılır.",
+      "Hiçbir dinin hakikat iddiası anlamlı değildir.",
+      "Dinlerin hakikat iddiaları yalnızca bilimsel yöntemle sınanabilir."
+     ],
+     "a": 1,
+     "e": "Hick'in çoğulculuğu, dinleri aynı nihai gerçekliğe (the Real) yönelik farklı tepkiler olarak görür. Kurtuluşu tek bir dine ait gören görüş dışlayıcılık, diğer din mensuplarını farkında olmadan tek bir dinin mensubu sayan görüş ise Karl Rahner'in \"anonim Hristiyan\" kavramıyla bilinen kapsayıcılıktır; hakikat iddialarını anlamsız sayan ya da yalnız bilimsel yöntemle sınayan görüşler pozitivist veya şüpheci yaklaşımlardır.",
+     "l": 3
+    },
+    {
+     "q": "Glock ve Stark'ın dindarlık boyutlarıyla ilgili olarak \"bir kişinin dinî inancının iş ahlakına, komşuluk ilişkilerine ve gündelik davranışlarına yansıması\" hangi boyuta karşılık gelir?",
+     "o": [
+      "İnanç boyutu",
+      "İbadet boyutu",
+      "Sonuç (etki) boyutu",
+      "Tecrübe boyutu",
+      "Bilgi boyutu"
+     ],
+     "a": 2,
+     "e": "Glock ve Stark, dindarlığı inanç, ibadet (pratik), tecrübe (duygusal), bilgi ve sonuç (etki) boyutlarıyla incelemiştir. Dinin gündelik hayata ve davranışlara yansıması sonuç boyutudur.",
+     "l": 3
+    },
+    {
+     "q": "Comte'un üç hâl yasasında insan zihninin geçtiği aşamaların doğru sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "Metafizik – Teolojik – Pozitif",
+      "Teolojik – Metafizik – Pozitif",
+      "Pozitif – Teolojik – Metafizik",
+      "Teolojik – Pozitif – Metafizik",
+      "Metafizik – Pozitif – Teolojik"
+     ],
+     "a": 1,
+     "e": "Comte'a göre insanlık düşüncesi teolojik (olayları doğaüstü varlıklarla açıklama), metafizik (soyut güçlerle açıklama) ve pozitif (gözlem ve deneye dayalı bilimsel açıklama) aşamalardan geçer.",
+     "l": 2
+    },
+    {
+     "q": "Bir DKAB öğretmeni 5. sınıfta \"Allah'ın her yerde hazır ve nazır olması\" konusunu işlerken öğrencilerin soyut kavramları somut ve fiziksel imgelerle (örneğin gökyüzünde oturan biri) düşündüğünü fark ediyor. Öğretmenin bu durumu yorumlarken en çok yararlanabileceği kuramcı aşağıdakilerden hangisidir?",
+     "o": [
+      "Emile Durkheim",
+      "Ronald Goldman",
+      "Max Weber",
+      "Karl Marx",
+      "Auguste Comte"
+     ],
+     "a": 1,
+     "e": "Goldman, Piaget'nin bilişsel gelişim kuramını dinî düşünceye uygulamış ve çocukların dinî kavramları somut işlemler döneminde somut, fiziksel imgelerle anladığını göstermiştir; bu nedenle soyut kavramların gelişim düzeyine uygun öğretilmesini savunmuştur. Diğer kuramcılar din sosyolojisi alanındadır.",
+     "l": 3
+    },
+    {
+     "q": "Peter Berger'in din sosyolojisindeki görüşleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Dini sınıf mücadelesinin aracı olarak görmüş ve görüşünü hiç değiştirmemiştir.",
+      "Totemizmi dinin en ilkel biçimi olarak incelemiştir.",
+      "Dini, toplumsal dünyaya anlam veren \"kutsal şemsiye\" olarak tanımlamış; sekülerleşme tezini savunmuş, sonraki dönemde dünyanın büyük bölümünün hâlâ dindar olduğunu kabul ederek görüşünü gözden geçirmiştir.",
+      "İç güdümlü ve dış güdümlü dindarlık ayrımını yapmıştır.",
+      "Sivil din kavramını Amerikan toplumu için ilk kez kullanmıştır."
+     ],
+     "a": 2,
+     "e": "Berger, Kutsal Şemsiye adlı eseriyle tanınır; erken dönemde sekülerleşme tezini savunmuş, ilerleyen yıllarda dünyanın desekülerleşmesinden söz ederek görüşlerini revize etmiştir. Totemizm Durkheim'a, dindarlık yönelimleri Allport'a, sivil din Robert Bellah'a aittir.",
+     "l": 3
+    },
+    {
+     "q": "Yahudilikte \"kefaret günü\" olarak bilinen ve oruç tutularak tövbe edilen gün aşağıdakilerden hangisidir?",
+     "o": [
+      "Pesah",
+      "Şavuot",
+      "Yom Kipur",
+      "Sukot",
+      "Hanuka"
+     ],
+     "a": 2,
+     "e": "Yom Kipur, tövbe ve kefaret günüdür; oruç ve dua ile geçirilir. Pesah Mısır'dan çıkışı, Şavuot Tora'nın verilişini, Sukot çöldeki çadır hayatını, Hanuka ise Mabet'in yeniden adanmasını anar.",
+     "l": 1
+    },
+    {
+     "q": "1054 yılında yaşanan olay Hristiyanlık tarihinde hangi ayrılık olarak bilinir?",
+     "o": [
+      "Protestan Reformu",
+      "Anglikan Kilisesi'nin Roma'dan ayrılması",
+      "Doğu (Ortodoks) ve Batı (Katolik) kiliselerinin ayrılığı",
+      "Nestûrîlerin ayrılması",
+      "Monofizit kiliselerin ayrılması"
+     ],
+     "a": 2,
+     "e": "1054'te Roma ve İstanbul kiliseleri birbirini aforoz etmiş ve Doğu-Batı ayrılığı kesinleşmiştir. Reform 1517'de Luther'le, Anglikan ayrılığı 16. yüzyılda VIII. Henry döneminde başlamıştır; Nestûrî ve Monofizit ayrılıkları 5. yüzyıl konsilleriyle ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi yeni dini hareketler arasında değerlendirilmez?",
+     "o": [
+      "Konfüçyüsçülük",
+      "Bahâîlik",
+      "Yehova Şahitleri",
+      "Scientology",
+      "Moon hareketi (Birleşme Kilisesi)"
+     ],
+     "a": 0,
+     "e": "Konfüçyüsçülük milattan önce 6-5. yüzyıllara uzanan köklü bir Çin geleneğidir. Bahâîlik (19. yy), Yehova Şahitleri (19. yy sonu), Scientology ve Moon hareketi (20. yy) yeni dini hareketler kapsamında incelenir.",
+     "l": 1
+    },
+    {
+     "q": "Bir DKAB öğretmeni, \"Peygamberimizin hoşgörüsü\" konusunu işlerken öğrencilerine gerçek hayattan bir anlaşmazlık durumunu anlatan kısa bir metin okutup \"Siz olsaydınız ne yapardınız, neden?\" sorusu üzerine tartışma yürütüyor. Öğretmenin kullandığı yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Düz anlatım yöntemi",
+      "Gösterip yaptırma yöntemi",
+      "Ezber yöntemi",
+      "Programlı öğretim",
+      "Örnek olay yöntemi"
+     ],
+     "a": 4,
+     "e": "Gerçek ya da gerçekçi bir durumun analiz edilerek çözüm önerilerinin tartışılması örnek olay yöntemidir; değerler eğitiminde sıkça kullanılır. Düz anlatım öğretmen merkezlidir; gösterip yaptırma beceri öğretiminde (ör. abdest alma) kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "İmanın akla dayanmadığını, hatta aklın sınırlarını aşan bir bağlılık olduğunu savunan ve Tertullianus ile Kierkegaard'ın adlarıyla anılan yaklaşım hangisidir?",
+     "o": [
+      "Aşırı akılcılık",
+      "Eleştirel akılcılık",
+      "Pozitivizm",
+      "Deizm",
+      "Fideizm"
+     ],
+     "a": 4,
+     "e": "Fideizm imanın akıldan bağımsız ya da ona üstün olduğunu savunur. Aşırı akılcılık dinî inançların akılla kesin biçimde kanıtlanması gerektiğini, eleştirel akılcılık ise inançların akılla değerlendirilebileceğini ama kesin ispatın zor olduğunu ileri sürer.",
+     "l": 3
+    },
+    {
+     "q": "Mezhepler üstü bir yaklaşımla hazırlanan DKAB öğretim programıyla ilgili aşağıdaki uygulamalardan hangisi bu yaklaşıma en az uygundur?",
+     "o": [
+      "Ders kitabında yalnızca tek bir mezhebin görüşlerini doğru kabul edip diğerlerini yanlış olarak sunmak",
+      "Farklı mezheplerin ibadet uygulamalarındaki ortak noktaları vurgulamak",
+      "Mezhepleri dinin farklı yorumları olarak tanıtmak",
+      "Farklılıkları \"kaynaklara göre\" ifadesiyle aktarmak",
+      "Öğrencilere farklı yorumlara saygı bilinci kazandırmak"
+     ],
+     "a": 0,
+     "e": "Mezhepler üstü yaklaşım, dinin ana kaynaklarını esas alır ve mezhepleri dinin farklı yorumları olarak saygıyla tanıtır; tek bir mezhebin görüşünü mutlak doğru, diğerlerini yanlış olarak sunmak bu yaklaşıma aykırıdır.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}
