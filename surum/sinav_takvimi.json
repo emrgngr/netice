@@ -1,16 +1,11 @@
 {
  "kaynak": "https://www.osym.gov.tr/Sayfa/SinavTakvimi",
- "son_kontrol": "2026-12-05T09:29:55+00:00",
- "son_degisim": "2026-12-05T09:29:55+00:00",
- "surum": 3,
+ "son_kontrol": "2026-12-05T09:35:37+00:00",
+ "son_degisim": "2026-12-05T09:35:37+00:00",
+ "surum": 4,
  "degisenler": [
-  "kpss_oabt",
-  "ydt_almanca",
-  "ydt_arapca",
-  "ydt_fransizca",
-  "ydt_rusca",
-  "yks_ayt",
-  "yks_ydt"
+  "kpss_a",
+  "kpss_lisans"
  ],
  "sinavlar": {
   "ales": {
@@ -64,6 +59,16 @@
    "sonuc": "2027-05-14"
   },
   "kpss_a": {
+   "ad": "KPSS Kamu Personel Seçme Sınavı 2027-KPSS A Grubu (Alan Bilgisi) 1. gün",
+   "tarih": "2027-09-18",
+   "basvuru": [
+    "2027-07-08",
+    "2027-07-19"
+   ],
+   "gec": "2027-07-28",
+   "sonuc": "2027-10-13"
+  },
+  "kpss_lisans": {
    "ad": "KPSS Kamu Personel Seçme Sınavı 2027-KPSS A Grubu (Genel Yetenek-Genel Kültür)",
    "tarih": "2027-09-12",
    "basvuru": [
