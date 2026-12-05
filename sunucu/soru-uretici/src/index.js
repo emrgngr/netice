@@ -227,6 +227,17 @@ export default {
  * Ayrı kota: cihaz başına aylık SINAV_DEVICE_LIMIT birim, IP başına günlük,
  * herkes için aylık SINAV_MONTHLY_LIMIT (maliyet emniyeti).
  */
+/**
+ * Plana göre aylık cihaz hakkı: free 60, pro 200, pro_yz 600 (uygulamadaki
+ * SinavPro sabitleriyle aynı). Plan uygulamanın bildirdiği addır; kötüye
+ * kullanıma karşı toplam aylık sınır (SINAV_MONTHLY_LIMIT) maliyeti korur.
+ */
+export function sinavDeviceLimit(env, plan) {
+  if (plan === "pro_yz") return Number(env.SINAV_PRO_YZ_LIMIT) || 600;
+  if (plan === "pro") return Number(env.SINAV_PRO_LIMIT) || 200;
+  return Number(env.SINAV_DEVICE_LIMIT) || 60;
+}
+
 export async function handleSinav(request, env) {
   if (request.headers.get("x-netice-app") !== (env.SINAV_APP_KEY || "netice-sinav-1")) return fail("forbidden", "Unknown client", 403);
   const device = request.headers.get("x-netice-device") || "";
@@ -244,7 +255,7 @@ export async function handleSinav(request, env) {
   const ip = request.headers.get("cf-connecting-ip") || "unknown";
   const keys = { device: `sd:${device}:${month}`, ip: `si:${ip}:${day}`, allMonth: `sgm:${month}` };
   const limits = {
-    device: Number(env.SINAV_DEVICE_LIMIT) || 60,
+    device: sinavDeviceLimit(env, request.headers.get("x-netice-plan")),
     ip: Number(env.SINAV_DAILY_IP_LIMIT) || 100,
     allMonth: Number(env.SINAV_MONTHLY_LIMIT) || 3000,
   };

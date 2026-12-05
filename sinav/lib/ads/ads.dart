@@ -7,6 +7,8 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import '../core/pro.dart';
+
 /// Netice Sınav'ın kendi reklamları (Netice'deki sistemin aynısı, ayrı liste) (reklam ağı yok, kullanıcı izlenmez).
 ///
 /// Reklam listesi depodaki `reklamlar` dalında `reklam/reklamlar.json`
@@ -888,6 +890,8 @@ class AdService extends ChangeNotifier {
   /// Sayfada şimdi gösterilecek reklamlar (dosyası hazır, hedefe uyan,
   /// günlük sınırı dolmamış olanlar).
   List<Ad> adsFor(AdPage page, AdFormat format, [AdAudience? audience]) {
+    // Pro'da reklam yok (yönetici önizlemesi hariç).
+    if (preview == null && SinavPro.instance.adFree) return const [];
     final aud = audience ?? AdAudience(now: DateTime.now());
     final targeted = audience != null;
     return [
@@ -925,6 +929,7 @@ class AdService extends ChangeNotifier {
   /// en az süre (Reklam yönetimi > Ayarlar). Önizlemede sınır yok.
   bool fullscreenAllowed() {
     if (preview != null) return true;
+    if (SinavPro.instance.adFree) return false;
     final s = activeSettings;
     if (s.fullscreenPerDay <= 0) return false;
     final t = _today();

@@ -154,7 +154,7 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
           title: const Text('Reklamlar yayınlandı'),
           content: const Text(
             'Kullanıcılar uygulamayı bir sonraki açışlarında (en geç bir saat içinde) yeni reklamları görür. '
-            'Netice Sınav Pro gelince abonelere reklam gösterilmeyecek.',
+            'Netice Sınav Pro abonelerine reklam gösterilmez.',
           ),
           actions: [FilledButton(onPressed: () => Navigator.pop(ctx), child: const Text('Tamam'))],
         ),

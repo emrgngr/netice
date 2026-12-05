@@ -8,6 +8,7 @@ import 'package:http/http.dart' as http;
 import 'package:url_launcher/url_launcher.dart';
 
 import '../l10n/l10n.dart';
+import 'pro.dart';
 
 /// Güncellemeleri kullanıcıya duyurma (Netice'deki sistemin aynısı):
 /// * "Bu sürümde yenilikler" penceresi: yeni sürüm ilk açıldığında [releaseNotes]
@@ -62,6 +63,7 @@ List<ReleaseNote> releaseNotes() => [
         ReleaseItem(tr('Güvenlik ve Askerî bölümü: polis, jandarma, sahil güvenlik, TSK ve diğer güvenlik kadroları için 17 sınav; Kolluk Meslek Bilgisi, Askerî Genel Bilgiler, Misyon Koruma, Mülakat ve Fiziki Yeterlilik dersleri.')),
         ReleaseItem(tr('Fiziki yeterlilik kronometresi, mülakat provası, nöbet modu ve terfi takvimi.')),
         ReleaseItem(tr('Düello kodları tüm sınavlarda çalışır.')),
+        ReleaseItem(tr('Netice Sınav Pro: reklamsız kullanım ve daha çok yapay zekâ hakkı (satışa açıldığında Profil\'den).')),
       ]),
       ReleaseNote('1.0.0', [
         ReleaseItem(tr('KPSS, YDS, YÖKDİL, ALES, DGS, YKS, ehliyet ve diğer sınavlar için konu özeti, hap bilgi ve soru.')),
@@ -184,6 +186,8 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
       final l = j['linkler'];
       links = {if (l is Map) for (final e in l.entries) if (e.value is String) '${e.key}': e.value as String};
       _rawNotes = j['notlar'];
+      final ps = j['pro_satis'];
+      SinavPro.instance.remoteSales = ps == true || (ps is Map && ps[currentPlatform] == true);
     } catch (_) {
       // İnternet yok: kart gösterilmez.
     }

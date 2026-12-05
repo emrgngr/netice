@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import worker from "../src/index.js";
+import worker, { sinavDeviceLimit } from "../src/index.js";
 import { cleanSinav, parseSinavRequest, sinavCost, sinavModel, sinavPrompt } from "../src/sinav.js";
 
 function fakeKv() {
@@ -77,4 +77,12 @@ test("podcast: ayrıştırma, kota, istem, temizleme", () => {
   assert.deepEqual(c.chapters[0].lines.map((l) => l.host), ["B", "A"]);
   assert.deepEqual(c.key_points, ["1839"]);
   assert.equal(c.quiz.length, 1);
+});
+
+test("plana göre aylık hak: ücretsiz 60, Pro 200, Pro + YZ 600", () => {
+  assert.equal(sinavDeviceLimit({}, null), 60);
+  assert.equal(sinavDeviceLimit({}, "free"), 60);
+  assert.equal(sinavDeviceLimit({}, "pro"), 200);
+  assert.equal(sinavDeviceLimit({}, "pro_yz"), 600);
+  assert.equal(sinavDeviceLimit({ SINAV_PRO_LIMIT: "250" }, "pro"), 250);
 });

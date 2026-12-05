@@ -4,6 +4,7 @@ import 'ads/ad_admin.dart';
 import 'ads/ads.dart';
 import 'core/library.dart';
 import 'core/mevzuat.dart';
+import 'core/pro.dart';
 import 'core/progress.dart';
 import 'core/updates.dart';
 import 'l10n/l10n.dart';
@@ -28,6 +29,8 @@ Future<void> main() async {
   // Yeni sürüm ve mevzuat güncellemeleri: beklenmez, internet yoksa sessizce atlanır.
   MevzuatService.instance.load();
   UpdateService.instance.check();
+  // Pro: kayıtlı durum + mağazadan geri yükleme (beklenmez).
+  SinavPro.instance.start();
   runApp(SinavApp(progress: p));
 }
 

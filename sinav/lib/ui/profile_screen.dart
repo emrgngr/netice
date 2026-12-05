@@ -9,6 +9,8 @@ import '../core/content.dart';
 import 'day_night.dart';
 import 'exam_picker.dart';
 import 'guide_screens.dart';
+import 'pro_screen.dart';
+import '../core/pro.dart';
 import 'report.dart';
 import 'scope.dart';
 import 'share_card.dart';
@@ -237,6 +239,15 @@ class ProfileScreen extends StatelessWidget {
           ]),
         ),
         SectionTitle(tr('Netice Sınav')),
+        ListenableBuilder(
+          listenable: SinavPro.instance,
+          builder: (context, _) => _Setting(
+            icon: Icons.workspace_premium_rounded,
+            title: tr('Netice Sınav Pro'),
+            value: SinavPro.instance.plan?.title ?? tr('Reklamsız kullanım, daha çok yapay zekâ'),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+          ),
+        ),
         _Setting(
           icon: Icons.fact_check_outlined,
           title: tr('Sorularımız nasıl hazırlanır'),
