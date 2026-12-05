@@ -25,6 +25,8 @@ Bu soru türünde başarının anahtarı, iyi bir çevirinin ne olduğunu bilmek
 
 Yanlış şıklar genellikle bu bileşenlerden **yalnızca birini** bozar; geri kalanı doğru olduğu için ilk bakışta çok inandırıcı görünür. Bu nedenle çeviri sorusunu çözmek, şıkları "en çok benzeyen" ölçütüyle değil, **her bileşeni tek tek denetleyerek** elemeyi gerektirir.
 
+**Sınav ipucu:** Çeviri sorusunda doğru şık kaynak cümledeki bütün bilgiyi, fazlası ve eksiği olmadan verir; şıkları okumadan önce kaynak cümlenin öğelerini (kim, ne yaptı, ne zaman, ne kadar) not edin.
+
 ## 2. Çince ve Türkçe: Yapısal Farklar
 
 Çince ile Türkçe arasındaki farklar, çevirinin nerede zorlaşacağını önceden gösterir:
@@ -50,6 +52,20 @@ Yanlış şıklar genellikle bu bileşenlerden **yalnızca birini** bozar; geri 
 
 Buna karşılık **temel sıra farkı** (SVO–SOV) dikkat ister. 警察抓住了嫌疑人 cümlesinde fiil (抓住 yakalamak) ortadadır; solundaki özne (警察 polis), sağındaki nesnedir (嫌疑人 şüpheli). Türkçeye "Polis şüpheliyi yakaladı" diye aktarılır. Sıra değişirse anlam da değişir: 嫌疑人抓住了警察 "Şüpheli polisi yakaladı" demektir. Çincede belirtme eki bulunmadığı için **kimin kimi** yaptığı yalnızca fiile göre konumdan anlaşılır.
 
+:::ornek Örnek 1 — Hatalı çeviriyi bulma (yapısal farklar)
+Aşağıdaki Çince–Türkçe eşleştirmelerinin hangisinde çeviri **hatalıdır**?
+
+A) 我在网上买的书 — internetten aldığım kitap
+B) 这本书我看过 — Bu kitabı okudum.
+C) 给我打电话 — beni ara
+D) 在北京 — Pekin'de
+E) 警察抓住了嫌疑人 — Şüpheli polisi yakaladı.
+---
+Çincede belirtme eki olmadığı için kimin kimi yaptığı **fiile göre konumdan** anlaşılır: fiilin solundaki 警察 (polis) özne, sağındaki 嫌疑人 (şüpheli) nesnedir. Doğru çeviri "Polis şüpheliyi yakaladı"dır; E'de roller ters çevrilmiştir. A'da 的'den önceki öbek Türkçedeki sıfat-fiil öbeğine, B'de konu–yorum yapısında başa alınmış nesne "-i" hâline, C'de 给 "-i/-e" ilişkisine, D'de isimden önceki 在 "-de" ekine doğru aktarılmıştır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Çincede kimin kimi yaptığını fiile göre konum belirler; şıklarda özne ve nesnenin yer değiştirdiği çeviri en sık çeldiricidir.
+
 ## 3. Uzun Cümleyi Çözümleme
 
 Uzun cümlelerde paniğe kapılmamak için cümleyi parçalara ayırmanın sistematik bir yolu vardır:
@@ -68,6 +84,8 @@ Bir uygulama yapalım:
 Çözümleme: Ana yüklem **进行了会谈** (görüşme gerçekleştirdi, görüştü). Özne **两国领导人** (iki ülkenin liderleri). **[去年在伊斯坦布尔举行的]国际会议上** bir yer öbeğidir: "[geçen yıl İstanbul'da düzenlenen] uluslararası toplantıda". **就…问题** "… meselesi üzerine, hakkında" anlamındadır. Türkçe: "Geçen yıl İstanbul'da düzenlenen uluslararası toplantıda iki ülkenin liderleri ekonomik iş birliği konusunda görüştü."
 
 Bu cümlede şıklar şunları bozarak çeldirici üretebilir: toplantının yeri ya da zamanı (去年 → "bu yıl"), toplantıyı kimin düzenlediği, görüşmenin konusu (经济 → "güvenlik"), görüşmenin gerçekleşip gerçekleşmediği (进行了 → "gerçekleştirecek").
+
+**Sınav ipucu:** Uzun cümlede önce ana yüklemi, sonra öznesini bulun; 的 ile biten uzun öbekleri Türkçede ismin önündeki sıfat-fiil öbeği olarak çevirin.
 
 ## 4. Zaman ve Görünüşün Çevirisi
 
@@ -104,7 +122,7 @@ Süre bildiren cümlelerde iki 了'nin farkı Türkçeye farklı zamanla yansır
 
 他去了上海 "Şanghay'a gitti" (ve muhtemelen hâlâ orada ya da yolda); 他去过上海 "Şanghay'da bulundu, Şanghay'ı gördü" (gidip döndü). Türkçede ikisi de "gitti" diye çevrilebilir; ancak şıklar arasında "hiç gitmedi / bir kez gitti / hâlâ orada" gibi ayrıntılar varsa bu fark belirleyici olur.
 
-:::ornek Örnek 1 — Görünüş ve süre
+:::ornek Örnek 2 — Görünüş ve süre
 "我学汉语已经三年了，可是还没去过中国。" cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Üç yıl Çince öğrendim ve sonra Çin'e gittim.
@@ -115,6 +133,8 @@ E) Çince öğrenmeyi üç yıl önce bıraktım ama Çin'e hâlâ gitmedim.
 ---
 İlk cümlede 已经…了 süreyle birlikte kullanılmıştır: eylem **hâlâ sürmektedir** ("üç yıldır öğreniyorum"). İkinci cümlede 可是 **karşıtlık** kurar; 还没…过 ise "**henüz hiç** … -medim" demektir. B bütün bileşenleri korur. A'da süren eylem bitmiş gibi gösterilmiş ve olumsuzluk olumluya çevrilmiştir. C'de Çin'e "iki kez gitmek" eklenmiş, olumsuzluk kaybolmuştur. D'de karşıtlık (可是) neden–sonuca (bu yüzden) dönüşmüştür. E'de "öğrenmeyi bıraktım" diyerek süren eylem tersine çevrilmiştir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** 了 her zaman "-dı" değildir; 已经…了, 过 ve süre ifadeleri (三年了) çeviride "-dır, -den beri, hiç … -medi" gibi karşılıklar gerektirir.
 
 ## 5. Olumsuzluk ve Kapsamın Çevirisi
 
@@ -148,7 +168,7 @@ Olumsuzluk, çeviri sorularında en sık bozulan bileşendir. Yalnızca cümleni
 - 他只回答了这个问题。 — O **yalnızca bu soruyu** cevapladı (nesne sınırlanıyor).
 - 他只看了一遍。 — Yalnızca **bir kez** okudu (sıklık sınırlanıyor).
 
-:::ornek Örnek 2 — Olumsuzluğun kapsamı
+:::ornek Örnek 3 — Olumsuzluğun kapsamı
 "我们班的同学不都是土耳其人。" cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Sınıfımızdaki öğrencilerin hiçbiri Türk değil.
@@ -159,6 +179,8 @@ E) Sınıfımızdaki Türk öğrenciler okula gelmedi.
 ---
 Olumsuzluk sözcüğü 不, 都'dan **önce** gelmiştir: 不都 = "**hepsi değil**", yani kısmi olumsuzluk. Sınıftaki öğrencilerin bir kısmı Türk, bir kısmı başka uyruktandır. C bu anlamı verir. A, olumsuzluğun 都'dan **sonra** geldiği 都不是 yapısının çevirisidir ("hiçbiri"). B olumsuzluğu tamamen kaldırır. D'de "yalnızca bir" bilgisi eklenmiştir; cümlede sayı yoktur. E başka bir olayı anlatır. 同学 *tóngxué* "sınıf arkadaşı, öğrenci", 班 *bān* "sınıf" demektir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Olumsuzluğun kapsamını kelime sırasından okuyun: 都不 "hiçbiri", 不都 "hepsi değil"; 只 ve 只有'in neyi kısıtladığını belirleyin.
 
 ## 6. Kim Kime Ne Yaptı? Özne, Nesne ve Özel Yapılar
 
@@ -185,6 +207,20 @@ Son iki örnek, 借 *jiè* fiilinin yönünün edata göre değiştiğini göste
 
 **把** yapısı Türkçeye etken cümleyle, nesne belirtme eki alarak aktarılır: 他把我的自行车骑走了 — Bisikletimi alıp gitti. **被** yapısı edilgen ya da "tarafından" ile aktarılır: 我的自行车被他骑走了 — Bisikletim onun tarafından alınıp götürüldü / Bisikletimi o alıp gitti. İki cümle de aynı olayı anlatır; Türkçede etken çeviri daha doğal olduğunda edilgen şıktan kaçınmak gerekmez, önemli olan **kimin yaptığı ve kimin etkilendiğinin** korunmasıdır.
 
+:::ornek Örnek 4 — Anlamca en yakın cümle (被 / 把)
+"那本书被小王借走了。"
+
+Bu cümleye anlamca **en yakın** Çince cümle aşağıdakilerden hangisidir?
+
+A) 我把那本书借给小王了。
+B) 那本书小王还没借。
+C) 小王被那本书借走了。
+D) 小王把那本书借走了。
+E) 小王让我借那本书。
+---
+Kaynak cümle "O kitabı Xiao Wang ödünç alıp götürdü." anlamındadır; eylemi yapan 小王, etkilenen 那本书'tür. D aynı olayı 把 yapısıyla, yapan ve etkilenen rolleri koruyarak anlatır. A'da eylemi yapan "ben" olmuştur ("Kitabı Xiao Wang'a ödünç verdim"); sonuç benzese de kişi rolleri değişmiştir. B olayı olumsuzlar ("henüz almadı"). C rolleri ters çevirir ve anlamsız bir cümle kurar. E ettirgen 让 ile "Xiao Wang bana o kitabı ödünç aldırdı / almamı söyledi" anlamına gelir. **Doğru cevap: D.**
+:::
+
 ### 让, 叫, 使: Ettirgenlik
 
 - 老师让学生们写报告。 — Öğretmen öğrencilere rapor yazdırdı / yazmalarını söyledi.
@@ -201,7 +237,7 @@ Bu cümlelerde ilk fiilin nesnesi (学生们, 大家, 我) ikinci eylemin öznes
 - 我是跟朋友一起来的。 — Arkadaşımla birlikte geldim.
 - 这个计划是谁提出的? — Bu planı kim önerdi?
 
-:::ornek Örnek 3 — Türkçeden Çinceye: kişi rolleri
+:::ornek Örnek 5 — Türkçeden Çinceye: kişi rolleri
 「Müdür, bu raporu yarına kadar bitirmemi istedi.」
 
 A) 我让经理明天以前写完这个报告。
@@ -212,6 +248,8 @@ E) 经理不让我明天以前写完这个报告。
 ---
 Türkçe cümlede isteyen kişi **müdür**, işi yapacak kişi **ben**dir; Çincede bu ilişki **经理让我…** ile kurulur. "Yarına kadar" 明天以前 ile, "bitirmek" sonuç tümleçli 写完 ile karşılanır. B bütün bileşenleri korur. A'da roller tersine dönmüştür (ben müdüre yazdırıyorum). C'de istek ortadan kalkmış, raporu müdür bitirmiştir. D'de 以后 "yarından sonra" anlamına gelir ve 写完 yerine 写 kullanıldığından "bitirme" bilgisi de kaybolmuştur. E'deki 不让 "izin vermedi" diyerek anlamı tersine çevirir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** 把 ve 被 cümlelerinde "kim yaptı, kim etkilendi" sorusunu sorun; etken ya da edilgen Türkçe çeviri, rolleri koruduğu sürece doğrudur.
 
 ## 7. Bağlaçlar ve Mantık İlişkileri
 
@@ -258,7 +296,7 @@ Türkçe cümlede isteyen kişi **müdür**, işi yapacak kişi **ben**dir; Çin
 | 终于 *zhōngyú* | Sonunda | 他终于成功了。 — Sonunda başardı. |
 | 突然 *tūrán* | Aniden | 天突然黑了。 — Hava aniden karardı. |
 
-:::ornek Örnek 4 — Mantık ilişkisi
+:::ornek Örnek 6 — Mantık ilişkisi
 "除非政府采取有效措施，否则空气污染问题会越来越严重。" cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Hükümet etkili önlemler aldığı için hava kirliliği sorunu gittikçe azalıyor.
@@ -269,6 +307,8 @@ E) Hava kirliliği sorunu ciddileştiği için hükümet etkili önlemler almak 
 ---
 **除非…否则…** "-medikçe, aksi hâlde" anlamında **olumsuz koşul** bildirir: önlem alınmazsa sonuç ortaya çıkacaktır. 会 gelecek ve olasılık, 越来越严重 "gittikçe ciddileşmek" demektir. C bütün bileşenleri korur. A, neden–sonuç kurmuş ve "ciddileşmek" yerine "azalmak" demiştir. B karşıtlık kurmuş, önlemlerin alındığını söylemiştir. D'de koşulun yönü ters çevrilmiştir: önlem alınırsa sorun ağırlaşacakmış gibi. E neden ile sonucun yerini değiştirmiş, gelecek zamanı geçmişe çevirmiştir. 采取措施 *cǎiqǔ cuòshī* "önlem almak", 有效 *yǒuxiào* "etkili" demektir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bağlaç çiftinin mantık ilişkisini (koşul, karşıtlık, neden, -medikçe) belirleyin; şıklarda bu ilişkiyi tersine çeviren cümle genellikle diğer bütün öğeleri doğru verir.
 
 ## 8. Sayılar, Tarih, Saat ve Ölçüler
 
@@ -308,7 +348,7 @@ Sayı ve zaman ifadeleri, çeldirici üretmenin en kolay yoludur: bir sayıyı o
 | 三年前 | üç yıl önce | 三年后: üç yıl sonra |
 | 每天 / 每年 | her gün / her yıl | 天天 de "her gün" |
 
-:::ornek Örnek 5 — Sayı ve zaman
+:::ornek Örnek 7 — Sayı ve zaman
 "据统计，去年来土耳其旅游的中国游客比前年增加了一倍。" cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) İstatistiklere göre geçen yıl Türkiye'yi ziyaret eden Çinli turist sayısı bir önceki yıla göre iki katına çıktı.
@@ -319,6 +359,8 @@ E) İstatistiklere göre geçen yıl Türkiye'yi ziyaret eden Çinli turist say�
 ---
 据统计 *jù tǒngjì* "istatistiklere göre", 去年 "geçen yıl", 前年 *qiánnián* "önceki yıl (iki yıl önce)", **增加了一倍** "bir kat arttı = **iki katına çıktı**" demektir. A bütün bileşenleri korur. B artışı azalışa çevirir. C'de zaman (去年 → bu yıl) ve miktar (一倍 → yüzde bir) bozulmuştur. D'de kişi rolleri yer değiştirmiştir: Çin'e giden Türk turistler. E artışı tamamen kaldırır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** 万 ve 亿'yi Türkçeye çevirirken basamakları yazarak hesaplayın; 一倍 "bir kat (iki katına)", 多 "-den fazla", 左右 "civarında" anlamındadır.
 
 ## 9. Haber ve Resmî Dilin Kalıpları
 
@@ -358,7 +400,7 @@ E) İstatistiklere göre geçen yıl Türkiye'yi ziyaret eden Çinli turist say�
 
 **据说 ve "-mış":** Türkçedeki duyulan geçmiş zaman eki (-mış) Çincede ek olarak bulunmaz; bilgi kaynağı **据说, 听说, 据报道** gibi sözcüklerle verilir. "Yarın kar yağacakmış" → 听说明天要下雪.
 
-:::ornek Örnek 6 — Resmî dil
+:::ornek Örnek 8 — Resmî dil
 "据报道，两国外交部长将于下个月在安卡拉举行会谈。" cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Haberlere göre iki ülkenin dışişleri bakanları geçen ay Ankara'da görüştü.
@@ -369,6 +411,22 @@ E) Haberlere göre iki ülkenin dışişleri bakanları gelecek ay Ankara'da bir
 ---
 据报道 "haberlere göre", 外交部长 *wàijiāo bùzhǎng* "dışişleri bakanı", **将于** "-de … -ecek" (将 gelecek, 于 yer/zaman), 下个月 "gelecek ay", 在安卡拉 "Ankara'da", 举行会谈 "görüşme yapmak" demektir. B bütün bileşenleri korur. A'da zaman geçmişe (下个月 → geçen ay; doğrusu 上个月) çevrilmiştir. C olumsuzluk ekler. D'de bakanlık (国防部长 olurdu) ve şehir değiştirilmiştir. E'de "görüşme" yerine "antlaşma imzalamak" denmiştir; cümlede 签订条约 gibi bir ifade yoktur. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 9 — Çinceden Türkçeye (kısa paragraf)
+"近年来，中国的高速铁路发展很快。现在从北京到上海坐高铁只需要四个多小时。"
+
+Parçanın en uygun Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Son yıllarda Çin'de otoyollar hızla gelişti. Artık Pekin'den Şanghay'a otomobille dört saatte gidiliyor.
+B) Son yıllarda Çin'in hızlı treni yavaş gelişti. Artık Pekin'den Şanghay'a hızlı trenle dört saatten az sürüyor.
+C) Son yıllarda Çin'de hızlı tren hızla gelişti. Artık Pekin'den Şanghay'a hızlı trenle tam dört saatte gidiliyor.
+D) Gelecek yıllarda Çin'de hızlı tren hızla gelişecek; Pekin'den Şanghay'a dört saatte gidilebilecek.
+E) Son yıllarda Çin'de hızlı tren hızla gelişti. Artık Pekin'den Şanghay'a hızlı trenle yalnızca dört saati biraz aşan bir sürede gidilebiliyor.
+---
+Öğeleri eşleyelim: 近年来 "son yıllarda", 高速铁路 / 高铁 "hızlı tren (demiryolu)", 发展很快 "hızla gelişti", 只需要 "yalnızca … gerekir", 四个多小时 "dört saati aşkın". A'da demiryolu "otoyol" (高速公路) ile karıştırılmıştır. B 很快'yı "yavaş" diye çevirir ve 多 "-den fazla" anlamını "az" yapar. C'de 多 karşılanmamış, süre "tam dört saat" olmuştur. D zamanı geleceğe kaydırır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Haber dilindeki kısa sözcükleri konuşma dili karşılıklarına çevirerek okuyun (于=在, 将=要, 已=已经, 为=是); 据报道 "habere göre" gibi kaynak ifadeleri çeviride atlanmamalıdır.
 
 ## 10. Türkçeden Çinceye Çeviri
 
@@ -413,7 +471,7 @@ Türkçeden Çinceye çeviride, Türkçe cümledeki **ekin ya da yapının** Çi
 5. **"Saat iki" ve "iki saat"i karıştırmak.** **两点** saat iki, **两个小时** iki saat.
 6. **Sayı sözcüğünü unutmak.** "Üç öğrenci" → **三个学生**; 三学生 ya da 三个学生们 yanlıştır.
 
-:::ornek Örnek 7 — Türkçeden Çinceye: karşılaştırma ve koşul
+:::ornek Örnek 10 — Türkçeden Çinceye: karşılaştırma ve koşul
 「Bu yol o yoldan daha kısa; acele ediyorsan buradan git.」
 
 A) 这条路比那条路很短，如果你着急，就走这条路吧。
@@ -433,6 +491,8 @@ Birinci yarı, **A 比 B + sıfat** kalıbıyla kurulmalıdır: 这条路比那�
 Doğru çeviri, Çince cümlede **olmayan** bir bilgi eklemez ve olan bir bilgiyi **atmaz**. "Çok" (很), "bile" (连…都), "hâlâ" (还), "yalnızca" (只), "artık" (不…了), "yine" (又), "yaklaşık" (大约) gibi küçük sözcükler cümlenin anlamına önemli katkı yapar; bunları atan şık eksik, cümlede olmayan "sonunda, maalesef, mutlaka" gibi sözcükler ekleyen şık ise fazladır. Türkçede doğal duyulan ama Çince cümleyi aşan şıktan kaçının.
 :::
 
+**Sınav ipucu:** Türkçeden Çinceye çeviride önce Çince sözcük sırasını kurun (zaman–özne–yer–fiil–nesne); sonra bağlaç çiftlerinin doğru eşleşip eşleşmediğini kontrol edin.
+
 ## 11. Çeviri Sorularında Beş Adımlı Yöntem
 
 Aşağıdaki sıra, şıkları en hızlı biçimde elemeyi sağlar:
@@ -443,7 +503,7 @@ Aşağıdaki sıra, şıkları en hızlı biçimde elemeyi sağlar:
 4. **Mantık ilişkisini eşleyin.** Bağlaç hangi ilişkiyi kuruyor: neden, karşıtlık, koşul, zaman, ekleme? Türkçe şıkta aynı ilişki var mı?
 5. **Ayrıntıları kontrol edin.** Sayılar (万, 亿, 倍, 百分之), saat ve süre (九点 / 九个小时), yer ve kurum adları, derece sözcükleri (很, 更, 最, 有点儿).
 
-:::ornek Örnek 8 — Yöntemin uygulanması
+:::ornek Örnek 11 — Yöntemin uygulanması
 "他不是不想帮你，而是实在没有时间。" cümlesinin en uygun Türkçe karşılığı hangisidir?
 
 A) Sana yardım etmek istemiyor çünkü hiç vakti yok.
@@ -454,6 +514,8 @@ E) Vakti olsa bile sana yardım etmek istemezdi.
 ---
 Adım adım çözelim. **Yüklem ve zaman:** 想帮你 "sana yardım etmek istemek" ve 没有时间 "vakti yok"; geniş/şimdiki zaman. **Olumsuzluk:** 不是不想 bir **çifte olumsuzluktur** ("istemediğinden değil" = aslında istiyor). **Mantık ilişkisi:** **不是…而是…** "… değil, …" düzeltme yapısıdır: asıl neden, istememek değil, vakitsizliktir. 实在 *shízài* "gerçekten" demektir. D bütün bileşenleri korur. A çifte olumsuzluğu tek olumsuzluk gibi okuyup "istemiyor" demiştir. B'de "yalnızca biraz vakti var" ifadesi 没有时间 ile çelişir. C bahane ilişkisi kurar ve kişinin aslında istemediğini ima eder. E, cümlede olmayan bir varsayımsal koşul (即使…也) ekler. **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Beş adımı her soruda aynı sırayla uygulayın; alışkanlık hâline gelen yöntem, sınavdaki zaman baskısında hata oranını belirgin biçimde düşürür.
 
 ## 12. Özet Tablo
 
@@ -483,6 +545,8 @@ Adım adım çözelim. **Yüklem ve zaman:** 想帮你 "sana yardım etmek istem
 - **Türkçedeki "-mış" (duyulan) = 听说 / 据说 / 据报道.**
 :::
 
+**Sınav ipucu:** Tablodaki her yapı için bir Çince ve bir Türkçe örnek cümle yazın; tablo yalnızca iki yönlü çalışıldığında işe yarar.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS'nin Çince oturumunda soru sayısı, soru türleri ve süre dönemden döneme değişebilir; kesin bilgi için **güncel ÖSYM kılavuzu** esas alınmalıdır. Çeviri sorularıyla karşılaşıldığında aşağıdaki stratejiler işe yarar:
@@ -499,6 +563,8 @@ YDS'nin Çince oturumunda soru sayısı, soru türleri ve süre dönemden dönem
 - Kendi çeldiricilerinizi üretin: doğru bir çeviriyi alıp zamanı, olumsuzluğu, kişi rollerini, bağlacı ve sayıyı ayrı ayrı bozarak beş yanlış şık yazın. Bu alıştırma, sınavda çeldiricileri tanıma hızını belirgin biçimde artırır.
 - Türkçe–Çince yapı eşleştirme tablosunu kart hâline getirip iki yönlü tekrar edin.
 - Sayı dönüştürmeyi ve zaman ifadelerini (九点 / 九号 / 九个小时) düzenli olarak çalışın.
+
+**Sınav ipucu:** Şıkları dikey okuyun: tüm şıklarda önce yüklemi, sonra sayıları, en son bağlaçları karşılaştırın; tek farkı bulmak şıkları baştan sona okumaktan hızlıdır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Standart Çince ile Türkçenin genel kabul görmüş dilbilgisi betimlemeleri ve çeviri kuramında yaygın olan anlam eşdeğerliği ilkesi esas alınarak özgün olarak hazırlanmıştır. Çince örnekler basitleştirilmiş karakterle, okunuşlar Hanyu Pinyin ile verilmiştir. Resmî ve haber dilindeki kalıplar, Çince yazı dilinin yerleşik kullanımlarını yansıtır; Türkçe karşılıklar işlevsel eşdeğer olarak sunulmuştur ve bağlama göre farklı çevriler de kabul edilebilir. Sınav biçimine (soru sayısı, türü, süre) ilişkin ayrıntılar dönemden döneme değişebileceğinden güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular ve örnek cümlelerdeki kişi, kurum ve olaylar sınav tarzını yansıtmak amacıyla kurgulanmıştır.

@@ -18,6 +18,8 @@
 Bulgarca, ÖSYM'nin e-YDS kapsamında sunulan diller arasındadır. Çeviri sorularının sınavdaki ağırlığı, soru sayısı ve soru biçimleri değişebileceğinden kesin bilgi için **güncel ÖSYM kılavuzuna** bakılmalıdır. Bu anlatımdaki örnek sorular, çeviri becerisinin çoktan seçmeli sorularda nasıl ölçülebileceğini göstermek amacıyla özgün olarak yazılmıştır. Okunuşlar gerektiğinde köşeli parantez içinde Türkçe harflerle verilmiştir.
 :::
 
+**Sınav ipucu:** Çeviri sorusunda doğru şık kaynak cümlenin her öğesini korur; tek bir öğesi (zaman, kişi, olumsuzluk, sayı) değişmiş şık, ne kadar doğal görünürse görünsün yanlıştır.
+
 ## 2. Türkçe ile Bulgarca Arasındaki Temel Yapı Farkları
 
 Çeviri yaparken iki dilin cümleyi nasıl kurduğunu bilmek, şıklardaki "yapay" cümleleri hemen fark etmenizi sağlar.
@@ -39,6 +41,20 @@ Bu tablodan iki önemli sonuç çıkar:
 
 1. **Türkçedeki tek bir ek, Bulgarcada çoğu zaman ayrı bir kelimedir.** "Gidemeyecekmiş" gibi tek kelimelik bir Türkçe yüklem, Bulgarcada *нямало да може да отиде* gibi bir kelime dizisine dönüşebilir. Bu nedenle Bulgarca cümleyi Türkçeye çevirirken kelimeleri **öbekler** hâlinde düşünmek gerekir.
 2. **Türkçede cinsiyet bulunmadığı için** "o" zamiri Bulgarcada *той* (eril), *тя* (dişil) ya da *то* (nötr) olabilir. Kaynak Türkçe cümlede cinsiyet belirtilmemişse, şıklardaki cinsiyet farkı genellikle ayırt edici değildir; Bulgarca kaynak cümlede ise *тя* "o (kadın)" ve *той* "o (erkek)" ayrımı korunmalıdır.
+
+:::ornek Örnek 1 — Hatalı çeviriyi bulma (temel yapı farkları)
+Aşağıdaki Türkçe–Bulgarca eşleştirmelerinin hangisinde çeviri **hatalıdır**?
+
+A) Evde kimse yok. – Вкъщи няма никой.
+B) Bulgarca konuşuyor musun? – Говориш ли български?
+C) Okumayı severim. – Обичам да чета.
+D) Ben öğrenciyim. – Аз съм студент.
+E) Kitabım masanın üstünde. – Моята книга има на масата.
+---
+E'de "üstünde (bulunuyor)" anlamı varlık bildiren *има* ile verilmiştir. *има* belirsiz bir şeyin var olduğunu bildirir ("Masada bir kitap var": *На масата има книга*); belirli bir şeyin nerede olduğu ise *съм* ile söylenir: *Книгата ми е на масата.* A'da "kimse yok" *няма никой* ile, B'de soru *ли* ile, C'de mastar *да + çekimli fiil* ile, D'de ek-fiil *съм* ile doğru karşılanmıştır. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Şıklarda Türkçe söz dizimini taklit eden, *има* ile *е*'yi karıştıran ya da mastar kullanmaya çalışan cümleler yapay olduğu için ilk elenecek adaylardır.
 
 ## 3. Zaman ve Kip Eşleştirme
 
@@ -82,7 +98,7 @@ Bu tablodan iki önemli sonuç çıkar:
 Türkçedeki "-mış" eki iki farklı işlev taşır ve Bulgarcada iki ayrı yapıyla karşılanır. Konuşanın **başkasından duyduğu** ya da sonradan fark ettiği olay **aktarılan kip** ile verilir: *Казват, че той заминал за Германия.* "Almanya'ya gitmiş, diyorlar." Konuşanın kendi yaşantısındaki **deneyim** ya da şimdiye uzanan **sonuç** ise **perfekt** ile verilir: *Бил съм в Германия.* "Almanya'da bulundum / bulunmuşluğum var." 3. kişide aradaki biçim farkı yardımcı fiildir: *той е заминал* (perfekt) — *той заминал* (aktarılan). Şıklarda bu ikisi yan yana verildiğinde bağlamdaki *според, казват, явно* "-e göre, diyorlar, anlaşılan" gibi ifadelere bakın.
 :::
 
-:::ornek Örnek 1 — Türkçe → Bulgarca (-mıştı)
+:::ornek Örnek 2 — Türkçe → Bulgarca (-mıştı)
 "Sinemaya vardığımızda film çoktan başlamıştı."
 
 A) Когато стигнахме до киното, филмът вече започна.
@@ -94,7 +110,7 @@ E) Когато стигнахме до киното, филмът започв�
 Kaynak cümlede iki geçmiş olay vardır: önce film başlamış, sonra biz varmışız. Önceki olay "-mıştı" ile verildiği için Bulgarcada **pluperfekt** (*беше започнал*) gerekir; "çoktan" *вече* ile karşılanır. A'daki aorist (*започна*) olayların sırasını belirsizleştirir ve "-mıştı" anlamını vermez; B'de olumsuzluk eklenmiştir ("henüz başlamamıştı"); C gelecek zamana kaymıştır ("vardığımızda başlamış olacak"); E imperfekttir ("başlıyordu"). **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 2 — Bulgarca → Türkçe (geçmiş alışkanlık)
+:::ornek Örnek 3 — Bulgarca → Türkçe (geçmiş alışkanlık)
 "Като студент живеех в общежитие и всяка събота ходех на театър."
 
 A) Öğrenciyken yurtta kalırdım ve her cumartesi tiyatroya giderdim.
@@ -106,7 +122,7 @@ E) Öğrenciyken evde kalırdım ve her cumartesi sinemaya giderdim.
 *живеех* ve *ходех* **imperfekt** biçimleridir ve *всяка събота* "her cumartesi" ile birlikte geçmişteki bir **alışkanlığı** anlatır: "kalırdım, giderdim". *Като студент* "öğrenciyken", *общежитие* "yurt" demektir. B tek seferlik geçmiş ("gittim") vermiş ve "her" anlamını kaybetmiştir; C şimdiki zamana çevirmiştir; D'de *събота* yanlışlıkla "pazar" olmuştur (pazar = *неделя*); E'de "yurt" ve "tiyatro" kelimeleri değiştirilmiştir. **Doğru cevap: A.**
 :::
 
-:::ornek Örnek 3 — Bulgarca → Türkçe (gerçek dışı şart)
+:::ornek Örnek 4 — Bulgarca → Türkçe (gerçek dışı şart)
 "Ако бях знаел, че си болен, щях да те посетя."
 
 A) Hasta olduğunu biliyordum, bu yüzden seni ziyaret ettim.
@@ -117,6 +133,8 @@ E) Hasta olduğunu bilmeme rağmen seni ziyaret etmedim.
 ---
 *Ако* + pluperfekt (*бях знаел*) ve ana cümlede *щях да* + fiil, Bulgarcada **gerçekleşmemiş geçmiş şartı** anlatır: "bilseydim … ederdim" (ama bilmiyordum, ziyaret etmedim). *си болен* "hastasın" ve *те* "seni" ikinci kişiyi gösterir. A şartı gerçek bir sebebe dönüştürmüştür; B gerçek (gelecekte mümkün) şarttır; D kişileri yer değiştirmiştir ("ben hastayım, sen ziyaret ederdin"); E'de "rağmen" ilişkisi ve olumsuzluk eklenmiştir. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Önce yüklemin zamanını ve kipini Türkçe adıyla belirleyin (-dı, -ıyordu, -mış, -mıştı, -acak, -meli, -se); şıkları bu tek ölçüte göre elemek çoğu zaman iki şık bırakır.
 
 ## 4. Yan Cümleler: Türkçe Fiilimsilerin Bulgarca Karşılıkları
 
@@ -134,7 +152,7 @@ Türkçedeki "-en, -an", "-dığı", "-acağı" sıfat-fiilleri Bulgarcada **к�
 | yaşadığımız şehir | *градът, в който живеем* (ya da *където живеем*) |
 | tanıştığımız aile | *семейството, с което се запознахме* |
 
-:::ornek Örnek 4 — Türkçe → Bulgarca (sıfat-fiil)
+:::ornek Örnek 5 — Türkçe → Bulgarca (sıfat-fiil)
 "Geçen yaz tanıştığımız aile bizi evine davet etti."
 
 A) Семейството, което ни запозна миналото лято, ни покани в дома си.
@@ -176,9 +194,25 @@ E) Семейството, с което се запознахме минало�
 | -mesini istemek | искам (някой) да | *Учителят поиска от нас да прочетем текста.* Öğretmen metni okumamızı istedi. |
 | -mek (özne olarak) | да + fiil; да се + fiil | *Не е трудно да се реши тази задача.* Bu problemi çözmek zor değil. |
 
+:::ornek Örnek 6 — Anlamca en yakın cümle
+*Той не дойде на работа, защото беше болен.*
+
+Bu cümleye anlamca **en yakın** Bulgarca cümle aşağıdakilerden hangisidir?
+
+A) Той беше болен, затова не дойде на работа.
+B) Въпреки че беше болен, той дойде на работа.
+C) Ако беше болен, нямаше да дойде на работа.
+D) Той ще дойде на работа, когато оздравее.
+E) Той не беше болен, но не дойде на работа.
+---
+Kaynak cümle "Hasta olduğu için işe gelmedi." anlamındadır; sebep *защото* ile verilmiştir. A aynı ilişkiyi sonuç bağlacı *затова* "bu yüzden" ile kurar: "Hastaydı, bu yüzden işe gelmedi." B beklentiye aykırılık bildirir ve işe geldiğini söyler. C gerçek dışı şarttır ("Hasta olsaydı işe gelmezdi"). D geleceğe ilişkindir ("İyileşince işe gelecek"). E hastalığı olumsuzlar. Bu soru tipinde bağlaç değişse de mantık ilişkisinin (sebep–sonuç) korunup korunmadığına bakılır. **Doğru cevap: A.**
+:::
+
 :::dikkat Sık yapılan hata: aktarılan sözde zaman uyumu
 Türkçede "Hasta olduğunu söyledi." cümlesinde yan cümlenin zamanı belirsizdir. Bulgarcada *че*'den sonra konuşanın **söylediği andaki** zaman korunur: *Каза, че е болен.* (kelimesi kelimesine "Hastayım, dedi.") — *Каза, че е бил болен.* ("Hasta olmuştum / hastaydım, dedi.") — *Каза, че ще дойде.* ("Geleceğim, dedi."). İngilizcedeki gibi zaman kaydırması yapılmaz; dolayısıyla *Каза, че е болен* "Hasta olduğunu söyledi" demektir, "Hasta olacağını söyledi" ya da "Hastaydı, dedi" değildir.
 :::
+
+**Sınav ipucu:** Türkçe fiilimsileri Bulgarca bağlaçlara çevirin: -en/-dığı → *който*, -ken → *докато*, -mek için → *за да*, -diğini → *че*, -ip -mediğini → *дали*. *докато* ile *докато не* farkına dikkat edin.
 
 ## 5. Kişi, Nesne ve Yön: Kim, Kime, Neyi?
 
@@ -205,7 +239,7 @@ Türkçedeki iyelik eki Bulgarcada sahibin kim olduğuna göre farklı karşıla
 - *Отидох на кино с приятелите си.* "Arkadaşlarımla sinemaya gittim."
 - *Приятелите ми отидоха на кино.* "Arkadaşlarım sinemaya gitti." (Burada *приятелите* özne olduğundan *ми* kullanılır.)
 
-:::ornek Örnek 5 — Türkçe → Bulgarca (yön ve dönüşlü iyelik)
+:::ornek Örnek 7 — Türkçe → Bulgarca (yön ve dönüşlü iyelik)
 "Maria doğum günümde bana güzel bir saat hediye etti."
 
 A) Подарих на Мария хубав часовник за рождения ѝ ден.
@@ -231,7 +265,7 @@ Türkçedeki edilgen (-ıl, -ın) ve kişisiz yapılar Bulgarcada **се** ile y
 - *Тук е забранено да се снима.* "Burada fotoğraf çekmek yasaktır."
 - *Пътят беше затворен заради катастрофата.* "Yol kaza nedeniyle kapatıldı / kapalıydı."
 
-:::ornek Örnek 6 — Bulgarca → Türkçe (aktarılan kip)
+:::ornek Örnek 8 — Bulgarca → Türkçe (aktarılan kip)
 "Според вестниците министърът подал оставка."
 
 A) Gazetelere göre bakan istifa edecek.
@@ -242,6 +276,8 @@ E) Bakan, gazetelere göre istifa etmeyi düşünüyor.
 ---
 *подал* fiili yardımcı fiil (*е*) olmadan kullanılmıştır; 3. kişide bu biçim **aktarılan kip**tir ve Türkçedeki duyulan geçmiş "-mış" ile karşılanır. *Според вестниците* "gazetelere göre" de bilginin başkasından aktarıldığını doğrular; *подавам оставка* "istifa etmek" kalıbıdır. A gelecek, C olumsuz, D "istedi" (talep), E "düşünüyor" anlamı ekleyerek kaynak cümleden uzaklaşır. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** "Kim kime ne yaptı?" sorusunu kısa zamirlerle cevaplayın (*ми, му, ѝ, им*); dönüşlü *си* öznenin kendisine ait olanı gösterir ve çeviride "kendi" ile karşılanır.
 
 ## 6. Olumsuzluk, Nicelik ve Karşılaştırma
 
@@ -271,7 +307,7 @@ Kaynak cümledeki küçük bir zarf ya da sayı, çoğu zaman doğru şıkkı be
 
 Yaş farkı Bulgarcada *с* edatıyla verilir: *Брат ми е с три години по-голям от мен.* "Kardeşim benden üç yaş büyük." Karşılaştırmanın **yönüne** dikkat edin: *по-голям от мен* "benden büyük", *по-малък от мен* "benden küçük"tür; çeldirici şıklar sık sık bu yönü tersine çevirir.
 
-:::ornek Örnek 7 — Türkçe → Bulgarca (zarf-fiil ve kip)
+:::ornek Örnek 9 — Türkçe → Bulgarca (zarf-fiil ve kip)
 "Karar vermeden önce herkesi dinlemeliyiz."
 
 A) След като вземем решение, трябва да изслушаме всички.
@@ -283,7 +319,7 @@ E) Преди да вземем решение, можем да изслушам
 "-meden önce" Bulgarcada **преди да** ile, "-meli" ise **трябва да** ile karşılanır; "karar vermek" kalıplaşmış biçimde *вземам решение*'dir. A'da zaman ilişkisi tersine dönmüştür ("karar verdikten sonra"); B olumsuz gereklilik ve "hiç kimseyi" anlamı ekleyerek kaynakla çelişir; D gereklilik kipini kaybetmiş ve geçmiş zamana kaymıştır ("dinledik"); E'de gereklilik, olasılık/yeterliliğe ("dinleyebiliriz") dönüşmüştür. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 8 — Bulgarca → Türkçe (nicelik ve karşılaştırma)
+:::ornek Örnek 10 — Bulgarca → Türkçe (nicelik ve karşılaştırma)
 "Тази година в града са дошли почти два пъти повече туристи, отколкото миналата година."
 
 A) Bu yıl şehre geçen yıla göre tam iki kat daha fazla turist geldi.
@@ -295,7 +331,7 @@ E) Bu yıl şehre neredeyse iki bin turist geldi.
 Cümlenin öğeleri: *тази година* "bu yıl", *почти* "neredeyse", *два пъти повече* "iki kat fazla", *отколкото миналата година* "geçen yıldan / geçen yıla göre". Perfekt *са дошли* Türkçede "geldi / gelmiştir" ile karşılanır. A'da "neredeyse" yerine "tam" denmiştir; B'de "fazla" "az"a dönmüştür; C'de karşılaştırılan yıllar yer değiştirmiştir; E'de *два пъти* "iki kat" ifadesi "iki bin" olarak yanlış okunmuş ve karşılaştırma kaybolmuştur. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 9 — Türkçe → Bulgarca (kişisiz edilgen)
+:::ornek Örnek 11 — Türkçe → Bulgarca (kişisiz edilgen)
 "Bu binada sigara içilmez."
 
 A) В тази сграда се пуши.
@@ -306,6 +342,8 @@ E) В тази сграда не се яде.
 ---
 Türkçedeki kişisiz edilgen yapı ("içilmez") Bulgarcada **се** ile kurulan kişisiz yapıyla karşılanır; olumsuzluk *не* ile *се*'den önce gelir: *не се пуши*. A olumsuzluğu kaybetmiştir ("içilir"); B bir emir cümlesidir ve yer de değişmiştir ("binanın önünde içmeyin"); C geçmişteki bir durumu kişi zamiriyle anlatır ("kimse içmiyordu"); E'de eylem değişmiştir (*яде* "yemek yemek"). **Doğru cevap: D.**
 :::
+
+**Sınav ipucu:** Olumsuzluk, karşılaştırma ve nicelik sözcükleri (*никой, нищо, по-, най-, около, почти*) son iki şık arasındaki farkı çoğu zaman tek başına oluşturur.
 
 ## 7. Çeldirici Türleri ve Adım Adım Yöntem
 
@@ -324,6 +362,20 @@ Türkçedeki kişisiz edilgen yapı ("içilmez") Bulgarcada **се** ile kurulan
 | Kelime | eş alandan başka kelime | *гара → летище; чай → кафе* |
 | Mantık ilişkisi | çünkü ↔ rağmen ↔ -se | *защото → въпреки че → ако* |
 
+:::ornek Örnek 12 — Bulgarca → Türkçe (kısa paragraf)
+*Миналата седмица в града се проведе международен фестивал. Въпреки лошото време на него присъстваха около десет хиляди души.*
+
+Parçanın Türkçe karşılığı aşağıdakilerden hangisidir?
+
+A) Geçen hafta şehirde ulusal bir festival düzenlendi. Kötü hava nedeniyle yaklaşık on bin kişi katılamadı.
+B) Gelecek hafta şehirde uluslararası bir festival düzenlenecek; kötü havaya rağmen on bin kişinin katılması bekleniyor.
+C) Geçen hafta şehirde uluslararası bir festival düzenlendi. Kötü hava yüzünden ancak bin kadar kişi katıldı.
+D) Geçen hafta şehirde uluslararası bir festival düzenlendi. Kötü havaya rağmen festivale tam on bin kişi katıldı.
+E) Geçen hafta şehirde uluslararası bir festival düzenlendi. Kötü havaya rağmen festivale yaklaşık on bin kişi katıldı.
+---
+Öğeleri tek tek eşleyelim: *миналата седмица* "geçen hafta", *международен* "uluslararası", *се проведе* "düzenlendi" (aorist, *се* ile edilgen), *въпреки* "-e rağmen", *около* "yaklaşık", *десет хиляди души* "on bin kişi". A'da "ulusal" ve "nedeniyle … katılamadı" yanlıştır. B zamanı geleceğe kaydırır. C hem mantık ilişkisini (rağmen → yüzünden) hem sayıyı (bin) bozar. D'de *около* "yaklaşık" yerine "tam" denmiştir; bu, tablodaki nicelik çeldiricisinin tipik örneğidir. **Doğru cevap: E.**
+:::
+
 ### Adım adım çözüm
 
 1. **Kaynak cümleyi öğelerine ayırın.** Özne, yüklem (zaman, kişi, olumlu/olumsuz, kip), nesne, zaman zarfı, yer, nicelik ve bağlaç ilişkisini tek tek not edin. Örneğin "Dün akşam arkadaşlarımla sinemaya gittim." → zaman: dün akşam / -dı; kişi: ben; olumlu; yer: sinema; birliktelik: arkadaşlarım.
@@ -336,6 +388,8 @@ Türkçedeki kişisiz edilgen yapı ("içilmez") Bulgarcada **се** ile kurulan
 :::dikkat Sık yapılan hata: kelimesi kelimesine çeviri
 Türkçedeki kalıpları Bulgarcaya birebir aktarmak çoğu zaman yanlış ya da doğal olmayan bir cümle üretir. "Karar vermek" *давам решение* değil *вземам решение*; "dikkat etmek" *правя внимание* değil *обръщам внимание*; "sınava girmek" için *влизам в изпит* yerine *явявам се на изпит* ya da *държа изпит* kullanılır; "saçımı kestirdim" için *накарах да ми отрежат косата* gibi bir yapı değil, kısaca *подстригах се* denir. Bulgarcadan Türkçeye çeviride de aynı ilke geçerlidir: *Имаш право.* "Hakkın var." değil, bağlama göre "Haklısın." demektir.
 :::
+
+**Sınav ipucu:** Paragraf çevirisinde her cümleyi ayrı ayrı denetleyin; çeldirici genellikle ikinci cümlede bir bağlacı ya da sayıyı değiştirir.
 
 ## 8. Özet Tablo: Türkçe Yapı → Bulgarca Karşılık
 
@@ -370,6 +424,8 @@ Türkçedeki kalıpları Bulgarcaya birebir aktarmak çoğu zaman yanlış ya da
 - **Kalıpları kalıp olarak çevir:** *вземам решение, обръщам внимание, подавам оставка*.
 :::
 
+**Sınav ipucu:** Tabloyu iki yönlü çalışın: Türkçe yapıyı görünce Bulgarca karşılığını, Bulgarca yapıyı görünce Türkçe karşılığını söyleyebilmelisiniz.
+
 ## 9. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Çeviri becerisi, sınavda iki yönde (Türkçeden Bulgarcaya ve Bulgarcadan Türkçeye) ölçülebilir. Soru sayısı ve dağılımı için güncel ÖSYM kılavuzunu esas alın; ancak hangi yönde olursa olsun yöntem aynıdır.
@@ -385,6 +441,8 @@ Türkçedeki kalıpları Bulgarcaya birebir aktarmak çoğu zaman yanlış ya da
 - Kendi çeldiricilerinizi üretin: doğru bir çeviriyi alıp zamanını, kişisini, olumsuzluğunu ve bir kelimesini değiştirerek dört yanlış şık yazın. Bu alıştırma, sınavdaki çeldiricileri tanıma hızınızı artırır.
 - Zaman eşleştirme tablosunu (bölüm 3) ezbere bilecek düzeyde tekrar edin; çeviri sorularındaki hataların büyük bölümü zamandan kaynaklanır.
 - Bulgarca haber başlıklarını ve kısa haberleri okuyun; *според, заради, въпреки, подал оставка, проведоха се избори* gibi kalıplar haber dilinde sık geçer.
+
+**Sınav ipucu:** Uzun çeviri sorularında şıkları tek tek okumak yerine bir öğeyi (örneğin yüklem) bütün şıklarda karşılaştırın; dikey okuma yatay okumadan daha hızlıdır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Bulgarcanın ve Türkçenin standart dil bilgisi esas alınarak karşılaştırmalı (karşıtsal) bir yaklaşımla özgün olarak hazırlanmıştır. Zaman ve kip eşleştirmeleri en yaygın karşılıkları gösterir; bağlama göre başka çeviri seçenekleri de mümkün olabilir (örneğin Bulgarca perfekt, Türkçede bağlama göre "-dı" ya da "-mış" ile karşılanabilir). Sınavın biçimi, soru tipleri ve uygulama esasları için güncel ÖSYM kılavuzu ve duyuruları geçerlidir. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

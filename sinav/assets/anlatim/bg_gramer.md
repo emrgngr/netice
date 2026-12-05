@@ -26,6 +26,8 @@ Bu durum Türk öğrenciler açısından bir avantaj ve bir dezavantaj taşır. 
 Bulgarca, ÖSYM'nin yabancı dil sınavlarında (e-YDS kapsamında) sunulan diller arasındadır. Soru sayısı, soru tipleri, oturum süresi ve uygulama takvimi zaman içinde değişebileceği için bu bilgiler her zaman **güncel ÖSYM kılavuzundan** kontrol edilmelidir. Bu anlatımdaki örnek sorular, dil bilgisi bilgisinin çoktan seçmeli sorularda nasıl ölçülebileceğini göstermek amacıyla özgün olarak hazırlanmıştır.
 :::
 
+**Sınav ipucu:** Bulgarcada hâl eki olmadığı için ismin görevini edat, söz dizimi ve tanımlık belirler; soruyu çözerken önce fiili ve öznesini bulun.
+
 ## 2. Alfabe ve Okunuş
 
 Bulgarca **30 harfli Kiril alfabesiyle** yazılır. Kiril yazısı Bulgaristan'da gelişmiş ve oradan diğer Slav halklarına yayılmıştır; Bulgaristan'ın 2007'de Avrupa Birliği'ne katılmasıyla Kiril alfabesi AB'nin resmî alfabelerinden biri olmuştur. Rusça alfabeyle karşılaştırıldığında Bulgarcada **ы, э, ё** harfleri yoktur; **ъ** ise Rusçadaki gibi sessiz bir işaret değil, tam bir ünlüdür.
@@ -53,6 +55,8 @@ Okunuşla ilgili sınavda işe yarayan üç küçük kural vardır:
 - Bazı kelimelerde **ъ** düşer ya da yer değiştirir: *добър* [dobır] "iyi" → *добра, добро, добри*; *малък* [malık] "küçük" → *малка*.
 
 Ayrıca *и* harfinin üzerinde aksan bulunan **ѝ** biçimi ayrı bir harf değildir; yalnızca "ona (kadına)" anlamındaki kısa zamiri "ve" bağlacı *и*'den ayırmak için kullanılır: *Дадох ѝ книгата.* "Ona (kadına) kitabı verdim."
+
+**Sınav ipucu:** Okunuş soruları seyrek gelse de *щ* [şt], *ъ* [ı] ve *ю, я* gibi harfleri doğru okumak, kelimeyi tanımanın ve çeviri şıklarını hızla ayırmanın ön koşuludur.
 
 ## 3. İsim: Cinsiyet ve Çoğul
 
@@ -84,9 +88,23 @@ Bulgarcada üç cinsiyet vardır ve isimlerin çoğunun cinsiyeti son sesinden a
 
 Düzensiz çoğullar sınavda en sık sorulanlardır: *човек → хора* (insan → insanlar), *дете → деца* (çocuk → çocuklar), *брат → братя*, *ден → дни* (gün), *око → очи* (göz), *ухо → уши* (kulak), *крак → крака* (ayak, bacak), *ръка → ръце* (el, kol), *мъж → мъже* (adam, koca), *кон → коне* (at).
 
+:::ornek Örnek 1 — Hatalı biçimi bulma (çoğul)
+Aşağıdaki tekil–çoğul eşleştirmelerinden hangisi **yanlıştır**?
+
+A) град – градове
+B) жена – жени
+C) село – села
+D) море – морета
+E) дете – детета
+---
+*дете* "çocuk" düzensiz çoğul alır: *деца*. "детета" biçimi, -е ile biten nötr isimlerin -ета kuralının (*море → морета, кафе → кафета*) yanlışlıkla genellenmesiyle oluşur. A'da tek heceli eril isim -ове almıştır; B'de -а ile biten dişil isim -и almıştır; C'de -о ile biten nötr isim -а almıştır; D'de -е ile biten nötr isim -ета almıştır. Düzensiz çoğullar (*деца, хора, очи, уши, ръце*) sınavda en sık sorulan istisnalardır. **Doğru cevap: E.**
+:::
+
 :::dikkat Sık yapılan hata: деца ve хора çoğuldur
 *Децата* ve *хората* -та ile bittiği için dişil tekil gibi görünür; ancak ikisi de **çoğul** isimdir ve çoğul fiil ister: *Децата играят в парка.* [detsata igrayat v parka] "Çocuklar parkta oynuyor." *Хората са доволни.* [horata sa dovolni] "İnsanlar memnun." Şıklarda *Децата играе* gibi tekil fiil görürseniz bunu ilk elemeniz gerekir.
 :::
+
+**Sınav ipucu:** Cinsiyeti son sesten tahmin edin, ama *-ост/-ест* ile biten dişilleri ve *баща, съдия* gibi -а ile biten erilleri istisna olarak ayrı not edin; düzensiz çoğullar şıklarda en sık çeldiricidir.
 
 ## 4. Sonek Tanımlık (Определителен член)
 
@@ -123,7 +141,7 @@ Bir isim öbeğinde tanımlık **ilk çekimli kelimeye** eklenir; ismin kendisi 
 
 Akrabalık isimleri tekilde kısa iyelik zamiriyle kullanıldığında tanımlık **almaz**: *майка ми* "annem", *баща ми* "babam", *брат ми* "kardeşim". Ancak çoğulda ve sıfatla birlikte tanımlık gelir: *братята ми* "kardeşlerim", *по-малкият ми брат* "küçük kardeşim".
 
-:::ornek Örnek 1 — Tam/kısa tanımlık
+:::ornek Örnek 2 — Tam/kısa tanımlık
 ---- ни е от Варна, но живее в София от много години.
 
 A) Учител
@@ -138,6 +156,8 @@ Boşluktaki isim, *е* ve *живее* fiillerinin **öznesidir**; fiiller tekil
 ### Hitap biçimi (звателна форма)
 
 Bulgarcada eski hâl sisteminin en canlı kalıntısı hitap biçimidir. Eril isimler genellikle **-е** veya **-о**, dişil isimler **-о** veya **-е** alır: *Иване!* "İvan!", *господине* "beyefendi", *приятелю* "dostum", *Марийо!*, *госпожо* "hanımefendi", *мамо* "anneciğim". Günlük dilde özellikle kadın adlarında hitap biçimi giderek az kullanılmaktadır; sınav açısından tanınması yeterlidir.
+
+**Sınav ipucu:** Eril tekil isimde boşluk varsa önce görevine bakın: özne veya *съм*'dan sonraki yüklem ise tam tanımlık (-ът/-ят), nesne veya edattan sonra ise kısa tanımlık (-а/-я).
 
 ## 5. Sıfat: Uyum, Tanımlık ve Karşılaştırma
 
@@ -170,7 +190,7 @@ Bulgarcada karşılaştırma son derece düzenlidir: sıfat ya da zarfın önün
 
 "-den" anlamı **от** ile verilir; karşılaştırılan öğe bir yan cümle veya edatlı öbekse **отколкото** kullanılır: *По-добре е днес, отколкото утре.* "Bugün, yarından iyidir." *В София е по-студено, отколкото в Пловдив.* "Sofya'da Plovdiv'den daha soğuk."
 
-:::ornek Örnek 2 — Üstünlük derecesi ve uyum
+:::ornek Örnek 3 — Üstünlük derecesi ve uyum
 Рила е планина, а Мусала е ---- връх на Балканския полуостров.
 
 A) по-високият
@@ -181,6 +201,8 @@ E) високият
 ---
 "Balkan Yarımadası'nın en yüksek zirvesi" ifadesi **üstünlük** derecesi ister: *най-*. *връх* "zirve" eril tekildir; *е* fiilinden sonra özneyle eşitlenen yüklemde eril **tam tanımlık** kullanılır: *най-високият*. A karşılaştırma ("daha yüksek"), E derecesiz biçimdir; B kısa tanımlıktır (nesne/edat sonrası); D dişil biçimdir ve *връх* ile uyuşmaz. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Sıfatlı öbekte tanımlık sıfata eklenir; *по-* ve *най-* ile kurulan biçimlerde de uyum ve tanımlık kuralları aynen geçerlidir.
 
 ## 6. Sayılar ve Sayı Biçimi
 
@@ -209,9 +231,25 @@ Dişil ve nötr isimlerde ayrı bir sayı biçimi yoktur; normal çoğul kullan�
 
 **Kişi bildiren eril isimler** için özel sayı sözcükleri kullanılır ve isim normal çoğuldadır: *двама студенти* "iki öğrenci", *трима братя* "üç erkek kardeş", *петима приятели* "beş arkadaş". Konuşma dilinde "kişi" anlamında *души* kullanılır: *пет души* "beş kişi", *около два милиона души* "yaklaşık iki milyon kişi".
 
+:::ornek Örnek 4 — Boşluk doldurma (sayı biçimi)
+В книжарницата купих три ---- и една тетрадка.
+
+(Kitapçıdan üç kalem ve bir defter aldım.)
+
+A) молив
+B) моливи
+C) моливът
+D) молива
+E) моливите
+---
+*молив* kişi bildirmeyen eril bir isimdir; sayıdan (*три*) hemen sonra ve tanımlıksız kullanıldığı için **sayı biçimi** (-а) alır: *три молива*. B normal çoğuldur; sayıdan sonra yalnız dişil ve nötr isimlerde kullanılır (*три книги*). Araya sıfat girdiğinde de eril isim sayı biçiminde kalır, yalnız sıfat çoğul olur: *три нови молива*. A tekildir ve "üç" ile uyuşmaz. C tam tanımlıklı tekil, E tanımlıklı çoğuldur; sayıdan sonra belirsiz isim beklenir. **Doğru cevap: D.**
+:::
+
 :::dikkat Sık yapılan hata: sayı biçimi tanımlıklı ve sıfatlı öbeklerde
 Sayı biçimi yalnızca sayıdan hemen sonra gelen, **tanımlıksız** eril isimde kullanılır. Tanımlık eklenirse normal çoğul gelir: *двата молива* "iki kalem (o ikisi)" — burada tanımlık sayıya eklenir. Araya sıfat girdiğinde sıfat çoğul olur: *два нови молива* "iki yeni kalem". Kişi bildiren erillerde ise sayı biçimi değil özel sayı sözcüğü kullanılır: *двама лекари* (iki doktor), *два лекаря* biçimi konuşmada duyulsa da yazı dilinde kaçınılır.
 :::
+
+**Sınav ipucu:** Sayıdan sonra kişi bildirmeyen eril isim görürseniz -а/-я ile biten sayı biçimini arayın; kişi bildiren erillerde *двама, трима* gibi özel sayı sözcükleri gelir.
 
 ## 7. Zamirler
 
@@ -247,7 +285,7 @@ Kısa zamirler (klitikler) cümlede kendi başına vurgu taşıyamaz ve bu neden
 
 **Zamir ikilemesi:** Vurgulu ya da cümle başına alınmış nesne kısa zamirle tekrar edilir: *Мен ме боли главата.* "Benim başım ağrıyor." *На Мария ѝ дадох цветята.* "Çiçekleri Maria'ya verdim." *Тази книга я прочетох.* "Bu kitabı okudum." Türkçe düşünen öğrenci bu tekrarı "fazlalık" sanabilir; Bulgarcada ise doğal ve çoğu zaman zorunludur.
 
-:::ornek Örnek 3 — Kısa zamir seçimi
+:::ornek Örnek 5 — Kısa zamir seçimi
 Срещнах Петър и Елена на улицата и ---- поканих на вечеря.
 
 A) ги
@@ -298,6 +336,8 @@ E) ни
 
 **Çifte olumsuzluk:** Bulgarcada olumsuz zamir fiilden önce gelse bile fiil *не* alır: *Никой не дойде.* "Kimse gelmedi." *Нищо не видях.* "Hiçbir şey görmedim." *Никога не съм бил в Япония.* "Japonya'da hiç bulunmadım."
 
+**Sınav ipucu:** "Kimi?" sorusu *го, я, ги*, "kime?" sorusu *му, ѝ, им* ister; kısa zamir cümlenin ilk kelimesi olamaz ve *не, ще, да*'dan hemen sonra gelir.
+
 ## 8. Edatlar: Hâl Eklerinin Yerini Tutan Sözcükler
 
 Türkçedeki hâl eklerinin ve Rusçadaki hâl çekiminin Bulgarcadaki karşılığı edatlardır. Edattan sonra isim biçim değiştirmez (yalnızca eril tekilde kısa tanımlık alır), zamir ise tam nesne biçimine geçer: *с него, за нея, от тях*.
@@ -322,6 +362,22 @@ Türkçedeki hâl eklerinin ve Rusçadaki hâl çekiminin Bulgarcadaki karşıl�
 | според | -e göre | *според мен* bana göre |
 
 *в* ve *с* edatları, aynı sesle başlayan kelimeden önce sesli biçim alır: *във Франция*, *със син си*.
+
+:::ornek Örnek 6 — Edat seçimi
+Днес следобед отивам ---- зъболекаря, защото ме боли зъб.
+
+(Bugün öğleden sonra dişçiye gidiyorum, çünkü dişim ağrıyor.)
+
+A) през
+B) при
+C) без
+D) под
+E) въпреки
+---
+Bir **kişinin yanına** gitmek *при* edatıyla anlatılır: *отивам при лекаря / при зъболекаря*. İsim edattan sonra geldiği için eril tekil kısa tanımlık (-я) almıştır. A "-den geçerek, sırasında", C "-sız", D "altında", E "-e rağmen" anlamı verir ve cümleye uymaz. Not: Mekâna gidişte *в* veya *на* kullanılır (*отивам в болницата*, *отивам на работа*); kişiye gidişte *при* seçilir. **Doğru cevap: B.**
+:::
+
+**Sınav ipucu:** Edat sorularında Türkçe hâl ekine değil, ilişkinin türüne bakın: kişiye gidiş *при*, yöne doğru *към*, bir şehir için yola çıkış *за*, içinden geçme *през*.
 
 ## 9. Fiil: Çekim Grupları, съм ve Görünüş
 
@@ -381,6 +437,8 @@ Bulgarca fiillerin çoğu **çift** hâlinde bulunur. **Tamamlanmamış** (не�
 
 Görünüşün sınav açısından en önemli sonucu şudur: **tamamlanmış fiillerin şimdiki zaman biçimi tek başına kullanılmaz.** *Отида* ya da *науча* bağımsız bir cümlenin yüklemi olamaz; yalnızca *да, ще, ако, когато, щом* gibi sözcüklerden sonra görünür: *Искам да науча български.* "Bulgarca öğrenmek istiyorum." *Утре ще отида на море.* "Yarın denize gideceğim." "Şu anda yazıyorum" için yalnızca tamamlanmamış *пиша* kullanılabilir.
 
+**Sınav ipucu:** Tamamlanmış fiilin şimdiki zaman biçimi tek başına yüklem olamaz; şıklarda *да, ще, ако* olmadan *напиша, отида* gibi biçimler görürseniz eleyin.
+
 ## 10. Zamanlar
 
 Bulgarcada dokuz zaman vardır. Aşağıdaki tablo bunları Türkçe karşılıklarıyla birlikte özetler; ardından sınavda en çok ayırt edilmesi gereken biçimler ayrıntılı ele alınır.
@@ -439,7 +497,19 @@ Bu iki zaman ve şart kipi **geçmiş zaman etken ortacıyla** (-л ortacı) kur
 
 **Pluperfekt** (*бях + -л*), geçmişteki başka bir olaydan **daha önce** tamamlanmış eylemi bildirir; Türkçedeki **-mıştı** yapısıdır: *Когато стигнах на гарата, влакът вече беше заминал.* "İstasyona vardığımda tren çoktan gitmişti."
 
-:::ornek Örnek 4 — Geçmiş zamanların ayırt edilmesi
+:::ornek Örnek 7 — Türkçeden Bulgarcaya çeviri (perfekt)
+"Bu filmi hiç izlemedim." cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?
+
+A) Вчера не гледах този филм.
+B) Ще гледам този филм.
+C) Гледах този филм много пъти.
+D) Никога не съм гледал този филм.
+E) Не бях гледал този филм.
+---
+"Hiç … -medim" ifadesi konuşma anına kadarki **deneyimi** sorgular; Bulgarcada bu anlam **perfekt** (*съм + -л ortacı*) ve *никога* zarfıyla verilir: *Никога не съм гледал този филм.* A belirli bir geçmiş zamanı (*вчера*) içerir ve "Dün bu filmi izlemedim" demektir. B gelecek zamandır. C "Bu filmi birçok kez izledim" diyerek anlamı tersine çevirir. E pluperfekttir ("izlememiştim") ve geçmişteki başka bir ana göre önceliği bildirir. **Doğru cevap: D.**
+:::
+
+:::ornek Örnek 8 — Geçmiş zamanların ayırt edilmesi
 Когато живеехме на село, баба ми всяка сутрин ---- хляб.
 
 A) опече
@@ -462,7 +532,7 @@ Gelecek zaman, değişmeyen **ще** sözcüğü ve şimdiki zaman çekimiyle ku
 
 Geçmişte gelecek (*щях да*), Türkçedeki **-acaktı** yapısıdır ve hem gerçekleşmemiş niyeti hem de gerçek dışı şartın sonucunu anlatır: *Щях да ти се обадя, но забравих.* "Seni arayacaktım ama unuttum." *Ако знаех, щях да дойда.* "Bilseydim gelirdim / gelecektim." Olumsuzu *нямаше да*'dır: *Нямаше да дойда.* "Gelmeyecektim."
 
-:::ornek Örnek 5 — Olumsuz gelecek
+:::ornek Örnek 9 — Olumsuz gelecek
 Утре е празник, затова децата ---- на училище.
 
 A) не ще отидат
@@ -473,6 +543,8 @@ E) не са отишли
 ---
 *Утре* "yarın" gelecek zaman ister; cümlenin anlamı olumsuzdur ("gitmeyecekler"). Bulgarcada olumsuz gelecek **няма да + şimdiki çekim** ile kurulur: *няма да отидат*. A, olumlu gelecekteki *ще*'nin önüne *не* koyarak yapılan yanlış (eskimiş, standart olmayan) bir kuruluştur; B aorist, E perfekttir ve *утре* ile çelişir; D'de *няма да*'dan sonra aorist gelmiştir, oysa *да*'dan sonra şimdiki çekim gelir. Cümle: "Yarın bayram, bu yüzden çocuklar okula gitmeyecek." **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Zaman zarfı soruyu çözer: *вчера* → aorist, *всеки ден / когато бях дете* → imperfekt, *никога / още не* → perfekt, *вече … когато* → pluperfekt, *утре* → *ще*.
 
 ## 11. Kipler ve Diğer Fiil Yapıları
 
@@ -525,9 +597,28 @@ Bulgarcanın Türk öğrenciye en tanıdık gelecek özelliği, **başkasından 
 - *Тя замина за Варна.* "Varna'ya gitti (gördüm)." — *Тя заминала за Варна.* "Varna'ya gitmiş (duydum)."
 - *Казват, че времето утре щяло да бъде хубаво.* "Yarın havanın güzel olacağını söylüyorlar." (*щяло да*: -acakmış)
 
+:::ornek Örnek 10 — Diyalog tamamlama (kibar rica)
+В ресторанта:
+
+— Какво ще желаете?
+— ---- една салата и чаша вода, моля.
+
+(Lokantada: — Ne arzu edersiniz? — Bir salata ve bir bardak su rica ediyorum, lütfen.)
+
+A) Искахме
+B) Ще искаш
+C) Искайте
+D) Искаш ли
+E) Бих искал
+---
+Garsonun nazik sorusuna verilen kibar istek cevabı **şart kipi** ile kurulur: *бих + -л ortacı* → *Бих искал* "isterdim, rica ediyorum". A geçmiş zamandır ("istiyorduk"), B ikinci tekil kişiye ve geleceğe kayar, C emir kipidir ("isteyin!"), D ise soru cümlesidir ("İstiyor musun?"); hiçbiri sipariş veren kişinin cevabına uymaz. Konuşan kadınsa ortaç dişil olur: *Бих искала*. **Doğru cevap: E.**
+:::
+
 :::dikkat Sık yapılan hata: perfekt ile aktarılan kip
 3. tekil ve çoğul kişide perfektte yardımcı fiil vardır, aktarılan kipte yoktur: *Той е заминал.* (perfekt: "gitmiş, gitmiş bulunuyor" — sonuç vurgusu) — *Той заминал.* (aktarılan: "gitmiş, öyle söylüyorlar"). 1. ve 2. kişide biçimler aynı görünebilir (*заминал съм*); anlamı bağlam belirler. Türkçeye çeviride ikisi de çoğu zaman "-mış" ile karşılanır; ancak "henüz, hiç, şimdiye kadar" gibi zarflar varsa perfekt, "söylendiğine göre, güya, anlaşılan" gibi ifadeler varsa aktarılan kip söz konusudur.
 :::
+
+**Sınav ipucu:** Türkçedeki mastar ve isim-fiillerin karşılığı *да + çekimli fiil*dir; *да*'dan sonra fiilin kendi öznesine göre çekildiğini kontrol edin. Kibar rica ve gerçek dışı koşulda *бих* ve *щях да* arayın.
 
 ## 12. Cümle Yapısı: Olumsuzluk, Soru ve Bağlaçlar
 
@@ -558,7 +649,7 @@ Soru sözcükleriyle *ли* kullanılmaz: *Къде живееш?* "Nerede yaş�
 | въпреки че | -e rağmen, -dığı hâlde | *Въпреки че валеше, излязохме.* |
 | затова, следователно | bu yüzden; dolayısıyla | *Болен съм, затова си стоя вкъщи.* |
 
-:::ornek Örnek 6 — Bağlaç seçimi
+:::ornek Örnek 11 — Bağlaç seçimi
 Не успях да хвана влака, ---- станах много рано.
 
 A) защото
@@ -570,7 +661,7 @@ E) че
 Cümlenin iki parçası arasında **beklentiye aykırılık** vardır: çok erken kalkmama rağmen treni yakalayamadım. Bu ilişki *въпреки че* "-dığı hâlde, -e rağmen" ile kurulur. A (*защото*) sebep bildirir ve "erken kalktığım için treni kaçırdım" gibi mantıksız bir anlam verir; B (*затова*) sonuç bildirir ve virgülden sonraki cümleyi sonuç yapar; D şart, E tümleç bağlacıdır. Cümle: "Çok erken kalkmama rağmen treni yakalayamadım." **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — да yapısı ve kişi uyumu
+:::ornek Örnek 12 — да yapısı ve kişi uyumu
 Майка ми иска аз ---- лекар, но аз искам да стана музикант.
 
 A) ставам
@@ -581,6 +672,8 @@ E) станах
 ---
 "İstemek" fiilinden sonra Bulgarcada mastar değil **да + çekimli fiil** gelir. Burada istenen eylemin öznesi annemin kendisi değil *аз* "ben"dir; bu nedenle fiil 1. tekil kişide çekilir: *да стана* "olmamı". D (*да стане*) 3. tekil kişidir ve "annem kendisinin doktor olmasını istiyor" gibi cümledeki *аз* ile çelişen bir anlam verir; A ve B *да* olmadan kullanılamaz (B tamamlanmış fiil olduğu için tek başına zaten kullanılamaz); E aoristtir. Cümle: "Annem benim doktor olmamı istiyor, ama ben müzisyen olmak istiyorum." **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** Bağlaç sorularında iki cümlenin mantıksal ilişkisini Türkçe olarak adlandırıp ondan sonra şıklara bakın; *ли* sorgulanan öğenin hemen arkasına gelir ve soru sözcüğüyle birlikte kullanılmaz.
 
 ## 13. Özet Tablo
 
@@ -615,6 +708,8 @@ E) станах
 - **ли sorunun odağından sonra gelir.**
 :::
 
+**Sınav ipucu:** Tablodaki her satırı bir örnek cümleyle tekrar edin; tanımlık, sayı biçimi ve kısa zamir sınavda en çok puan kaybettiren üç alandır.
+
 ## 14. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Bulgarca dil bilgisi, çoktan seçmeli sorularda doğrudan boşluk doldurma biçiminde ya da çeviri ve cümle tamamlama sorularında dolaylı olarak ölçülebilir. Sınavın güncel biçimi için ÖSYM kılavuzu esas alınmalıdır; aşağıdaki stratejiler hangi soru tipinde olursa olsun işe yarar.
@@ -631,6 +726,8 @@ Bulgarca dil bilgisi, çoktan seçmeli sorularda doğrudan boşluk doldurma biç
 - Tanımlık için kısa bir liste oluşturun: her cinsiyetten beş isim, tekil ve çoğul, tanımlıksız ve tanımlıklı.
 - Kısa zamirleri ezberlerken tablo yerine cümle kalıpları kullanın: *Виждам го. Не го виждам. Ще го видя. Дадох му го.*
 - Türkçe bir cümleyi Bulgarcaya çevirirken önce **zamanı** (-dı / -ıyordu / -mış / -mıştı / -acak) belirleyip tabloya göre Bulgarca karşılığını seçin.
+
+**Sınav ipucu:** Her soruda sırasıyla özne (kişi), zaman zarfı ve isim türü (cinsiyet–sayı) üzerinden eleme yapın; çoğu soruda bu üç adım tek doğru şıkkı bırakır.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Bulgarcanın standart (normatif) dil bilgisi esas alınarak özgün olarak hazırlanmıştır; terimler Bulgar dilbilim geleneğindeki adlandırmalara (определителен член, бройна форма, вид на глагола, преизказно наклонение) dayanır. Tam/kısa tanımlık ve sayı biçimi gibi konularda konuşma dili ile yazı dili normu farklılık gösterebilir; anlatımda yazı dili normu esas alınmıştır. Sınavın soru sayısı, soru tipleri ve uygulama esasları için güncel ÖSYM kılavuzu ve duyuruları geçerlidir. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

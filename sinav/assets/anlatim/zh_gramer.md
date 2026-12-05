@@ -46,6 +46,8 @@ Yazılışta pinyin genellikle sözcüğün asıl tonunu gösterir; ancak bazı 
 
 Sınavda tonlar doğrudan sorulmasa bile pinyin okuyabilmek, sözlük kullanmak, sözcük ezberlemek ve aynı karakterin farklı okunuşlarını (ör. 长 *cháng* "uzun" / *zhǎng* "büyümek") ayırt etmek için vazgeçilmezdir.
 
+**Sınav ipucu:** Çince sınav sorularında karakterlerin yanında pinyin verilmeyebilir; sık kullanılan işlev sözcüklerini (了, 过, 着, 的, 地, 得, 把, 被) karakterleriyle tanımanız gerekir.
+
 ## 2. Temel Cümle Düzeni
 
 Çincede temel sıra **özne – yüklem – nesne** (SVO) dizilimidir; yani Türkçedeki gibi yüklem sonda değildir: 我看书 *wǒ kàn shū* "ben + okurum + kitap" = Kitap okurum. Ancak **zaman ve yer bildiren öğeler fiilden önce** gelir. Genişletilmiş kalıp şöyledir:
@@ -81,6 +83,8 @@ Türkçede olduğu gibi Çincede de **niteleyen, nitelenenden önce** gelir. Sı
 - 在银行工作的那个人 *zài yínháng gōngzuò de nàge rén* — bankada çalışan o kişi
 
 Bu benzerlik çeviride büyük kolaylık sağlar: 的'den önceki her şey, Türkçede "-an, -dığı" ile kurulan sıfat-fiil öbeğine karşılık gelir.
+
+**Sınav ipucu:** Zaman, yer ve tarz bildiren öğeler fiilden önce gelir; şıklarda zaman veya yer ifadesini fiilden sonraya koyan cümleler Türkçe ya da İngilizce düzen taklididir ve elenmelidir.
 
 ## 3. Temel Fiiller: 是, 有, 在 ve Sıfat Yüklemli Cümle
 
@@ -126,6 +130,22 @@ Yer bildiren sözcükler isimden **sonra** gelir: 桌子上 *zhuōzi shang* (mas
 
 Varlık cümlelerinin bir türü de **beliren ya da kaybolan** şeyi anlatır (存现句 *cúnxiànjù*). Burada yer başa geçer, fiilden sonra görünüş sözcüğü gelir ve "var olan" şey nesne konumundadır: 墙上挂着一张地图 *qiáng shang guàzhe yì zhāng dìtú* (Duvarda bir harita asılı), 前面来了一辆车 *qiánmiàn láile yí liàng chē* (Önden bir araba geldi).
 
+:::ornek Örnek 1 — Boşluk doldurma (有 / 在)
+我的手机 ---- 桌子上，你帮我拿一下吧。
+
+(Telefonum masanın üstünde, bir zahmet bana verir misin?)
+
+A) 在
+B) 有
+C) 是
+D) 着
+E) 给
+---
+Cümlede **bilinen** bir şeyin (我的手机, benim telefonum) **nerede bulunduğu** söylenmektedir; bu kalıp "şey + 在 + yer" biçimindedir: *Wǒ de shǒujī zài zhuōzi shang.* B (有) "yer + 有 + belirsiz şey" kalıbında kullanılır; 桌子上有一个手机 "Masada bir telefon var" demek gerekirdi. C (是) iki ismi eşitler ve "Telefonum masanın üstüdür" gibi anlamsız bir cümle kurar. D (着) fiilden sonra gelen görünüş sözcüğüdür, tek başına yüklem olamaz. E (给) "vermek / -e" anlamındadır. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Sıfat yüklemli cümlede 是 kullanılmaz (他很高, 他是高 değil); bilinen şeyin yeri 在, bir yerde ne olduğu 有 ile söylenir. 不有 biçimi hiçbir zaman doğru değildir.
+
 ## 4. Sayılar ve Sayı Sözcükleri (量词)
 
 Çincede bir sayı ya da gösterme sözcüğü (这 *zhè* bu, 那 *nà* o, 哪 *nǎ* hangi) bir isme doğrudan bağlanamaz; araya **sayı sözcüğü** (量词 *liàngcí*) girer. Türkçedeki "iki **tane** elma", "bir **adet** mektup", "üç **baş** sığır" yapılarına benzer; farkı, Çincede bunun **zorunlu** olmasıdır:
@@ -163,7 +183,7 @@ Varlık cümlelerinin bir türü de **beliren ya da kaybolan** şeyi anlatır (�
 
 Çincede isim çoğul eki almaz: 书 hem "kitap" hem "kitaplar"dır. 们 *men* yalnızca zamirlere ve **insan bildiren** isimlere eklenir (我们, 老师们, 朋友们) ve **sayıyla birlikte kullanılmaz**: 三个学生们 yanlıştır; doğrusu 三个学生'dir.
 
-:::ornek Örnek 1 — Sayı sözcüğü ve 两
+:::ornek Örnek 2 — Sayı sözcüğü ve 两
 我 昨天 在 书店 买了 ---- 词典 和 一 ---- 地图。
 
 A) 二本 / 张
@@ -174,6 +194,8 @@ E) 两张 / 条
 ---
 İlk boşlukta "iki sözlük" denmektedir. Sayı sözcüğünden önce "iki" **两** olur; 二 sayma ve sıra sayısı içindir, bu yüzden A ve D elenir. Sözlük ciltli bir nesne olduğundan sayı sözcüğü **本** *běn*'dir; C'deki 个 konuşma dilinde duyulsa bile standart eşleşme 本'dir, E'deki 张 düz yüzeyli şeyler içindir. Harita (地图 *dìtú*) ise düz bir kâğıt olduğundan **张** *zhāng* alır; 本 ve 条 uymaz. Cümle: *Wǒ zuótiān zài shūdiàn mǎile liǎng běn cídiǎn hé yì zhāng dìtú.* — "Dün kitapçıdan iki sözlük ve bir harita aldım." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Her isim için en az bir sayı sözcüğü ezberleyin (本 kitap, 张 kâğıt/masa, 辆 araç, 件 giysi/iş); sayı sözcüğü yanında 两 mi 二 mi geleceği de sıkça sorulur.
 
 ## 5. Olumsuzluk ve Soru
 
@@ -187,6 +209,18 @@ E) 两张 / 条
 | 不用 *búyòng* | Gerek yok | 你不用来 (gelmene gerek yok) |
 
 Kuralın özü şudur: **不 iradeyi ya da genel durumu, 没 bir olayın gerçekleşmediğini** olumsuzlar. 我不吃 "yemem / yemeyeceğim (istemiyorum)", 我没吃 "yemedim (henüz yemek olayı gerçekleşmedi)" demektir. Geçmişteki bir **alışkanlık** ise 不 ile olumsuzlanır: 他以前不抽烟 *tā yǐqián bù chōuyān* (Eskiden sigara içmezdi). 没 ile olumsuzlanan cümlede tamamlanma bildiren 了 **düşer**: 我没买了 değil, 我**没买** *wǒ méi mǎi*.
+
+:::ornek Örnek 3 — Hatalı cümleyi bulma (olumsuzluk)
+Aşağıdaki cümlelerin hangisinde olumsuzluk sözcüğü **yanlış** kullanılmıştır?
+
+A) 我昨天没去学校。
+B) 他不喝咖啡。
+C) 我没有哥哥。
+D) 别在这儿抽烟！
+E) 我没有是学生。
+---
+是 fiili yalnızca **不** ile olumsuzlanır: 我不是学生 *Wǒ bú shì xuésheng* (Öğrenci değilim). 没(有) gerçekleşmemiş olayı ve 有'nun olumsuzunu bildirir; 是 ile birlikte kullanılmaz. A'da geçmişte gerçekleşmemiş eylem 没 ile (dün okula gitmedim), B'de alışkanlık 不 ile (kahve içmez), C'de 有'nun olumsuzu 没有 ile (ağabeyim yok), D'de yasaklama 别 ile (burada sigara içme!) doğru olarak kurulmuştur. **Doğru cevap: E.**
+:::
 
 ### Soru türleri
 
@@ -217,6 +251,8 @@ Soru sözcüğü 都 ya da 也 ile birleşince **"herkes, her şey, hiç kimse, 
 - 谁都知道。 — *Shéi dōu zhīdào.* — Herkes biliyor.
 - 我什么都不想吃。 — *Wǒ shénme dōu bù xiǎng chī.* — Hiçbir şey yemek istemiyorum.
 - 他哪儿也没去。 — *Tā nǎr yě méi qù.* — Hiçbir yere gitmedi.
+
+**Sınav ipucu:** Olumsuzluk sorusunda önce eylemin gerçekleşip gerçekleşmediğini sorun: gerçekleşmemiş olay 没, irade/alışkanlık/sıfat/是 不 ile olumsuzlanır. 吗 soru sözcüklü sorularda kullanılmaz.
 
 ## 6. Görünüş: 了, 过, 着 ve Süren Eylem
 
@@ -272,7 +308,7 @@ Bir eylemin konuşma anında (ya da sözü edilen anda) **sürmekte olduğu**, f
 
 **就要…了** önüne belirli bir zaman alabilir (明天就要考试了 — Yarın sınav var/olacak), **快要…了** alamaz: 明天快要考试了 yanlıştır.
 
-:::ornek Örnek 2 — Görünüş sözcükleri
+:::ornek Örnek 4 — Görünüş sözcükleri
 A: 你 ---- 长城 吗？
 B: 没 去 ---- 。我 打算 明年 夏天 去。
 
@@ -284,6 +320,8 @@ E) 去了 / 过
 ---
 B'nin cevabı ("…-medim, gelecek yaz gitmeyi düşünüyorum") bir **deneyimin** olup olmadığını konuşmaktadır: "Seddi gördün mü (hiç)?" Deneyim **过** ile kurulur; olumsuzunda da 过 korunur: 没去过. A'daki 了 tamamlanma bildirir, 没 ile olumsuzlanan cümlede 了 düşeceği için 没去了 yanlıştır. B'deki 着 süren durum içindir; "gitmek" böyle bir durum oluşturmaz. D'deki 在 şu anda süren eylemi sorar ("gitmekte misin?"), cevapla uyuşmaz. E'de soru 了 ile, cevap 过 ile kurulmuştur; soru ile cevap uyumsuzdur ve 去了吗 "gittin mi (şu an orada mısın)" anlamına kayar. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** 了'yi geçmiş zaman eki olarak düşünmeyin; 没 ile olumsuzlanan cümlede 了 düşer, alışkanlık bildiren geçmişte 了 kullanılmaz. Deneyim 过, süren durum 着 ile verilir.
 
 ## 7. Tümleçler: Fiilden Sonra Gelen Bilgi
 
@@ -327,6 +365,18 @@ Sonuç ve yön tümleçlerinin arasına 得 *de* ya da 不 *bu* girerek "yapabil
 
 Bu yapı, 能 *néng* ile kurulan "yapabilmek"ten farklıdır: olanak tümleci, eylemin **sonucuna ulaşılıp ulaşılamayacağını** anlatır. 我看不懂这本书 "Bu kitabı (okuyorum ama) anlayamıyorum"; 我不能看这本书 "Bu kitabı okuyamam (izin yok / koşullar elvermiyor)".
 
+:::ornek Örnek 5 — Türkçeden Çinceye çeviri (olanak tümleci)
+"Yazı çok küçük, göremiyorum." cümlesinin Çince karşılığı aşağıdakilerden hangisidir?
+
+A) 字太小了，我看不见。
+B) 字太小了，我不看见。
+C) 字太小了，我没看。
+D) 字太小了，我看见了。
+E) 字很小，我不要看。
+---
+"Göremiyorum" bakma eyleminin **sonuca ulaşamadığını** (görme sonucunun gerçekleşemediğini) anlatır; bu anlam olanak tümleciyle verilir: 看不见 *kàn bu jiàn*. B'de 不 sonuç tümlecinin önüne konmuştur; olanak tümlecinde olumsuzluk fiil ile tümlecin **arasına** girer. C "bakmadım", D "gördüm", E "bakmak istemiyorum" anlamındadır. 太…了 yapısı "aşırı, fazla" anlamını verir ve olanaksızlığın nedenini bildirir. **Doğru cevap: A.**
+:::
+
 ### Derece ve durum tümleci: 得
 
 Bir eylemin **nasıl yapıldığını** ya da ne derecede olduğunu değerlendirmek için fiilden sonra 得 gelir: 她跑得很快 *tā pǎo de hěn kuài* (Çok hızlı koşar), 他写得不好 (İyi yazmaz). Fiilin nesnesi varsa ya fiil tekrarlanır ya da nesne öne alınır:
@@ -364,7 +414,7 @@ Pratik ölçüt: boşluktan **sonra isim** geliyorsa 的, **fiil** geliyorsa 地
 了 bir geçmiş zaman eki değildir. Geçmişteki **alışkanlık** (他以前常常去 — eskiden sık giderdi), **durum** (那时候我是学生 — o zamanlar öğrenciydim) ve **zihinsel durum** (我以前喜欢他 — eskiden onu severdim) 了 almaz. Öte yandan gelecekte tamamlanacak bir eylem 了 alabilir (你吃了饭再走吧 — yemeği yedikten sonra git). Olumsuzda da 了 düşer: 我没去了 değil, **我没去**. Sınavda "dün" sözcüğünü görür görmez 了'li şıkkı işaretlemek yerine, eylemin tek seferlik ve tamamlanmış bir olay mı, yoksa alışkanlık ya da durum mu olduğuna bakın.
 :::
 
-:::ornek Örnek 3 — 的, 地, 得
+:::ornek Örnek 6 — 的, 地, 得
 他 ---- 汉语 说 ---- 很 好，大家 都 认真 ---- 听 他 讲话。
 
 A) 地 / 的 / 得
@@ -375,6 +425,8 @@ E) 地 / 得 / 的
 ---
 Birinci boşluktan sonra bir **isim** (汉语) gelir ve 他 ile iyelik ilişkisi kurulur: "onun Çincesi" → **的**. İkinci boşluk **fiilden sonra** (说) gelir ve ardından bir değerlendirme (很好) vardır: derece tümleci → **得**. Üçüncü boşlukta 认真 (ciddi, dikkatli) sıfatı, ardından gelen **fiili** (听) niteler: zarf yapan → **地**. Sıra 的 / 得 / 地 olduğundan doğru şık B'dir; öteki şıklar bu üç konum ölçütünden en az birini bozar. Cümle: *Tā de Hànyǔ shuō de hěn hǎo, dàjiā dōu rènzhēn de tīng tā jiǎnghuà.* — "Onun Çincesi çok iyi; herkes onu dikkatle dinliyor." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Fiilden sonraki 得 derece/durum tümleci, fiilden önceki 地 tarz zarfı, isimden önceki 的 niteleyici kurar; olanak tümlecinde olumsuzluk fiil ile tümlecin arasına girer (看不见).
 
 ## 8. Yardımcı Fiiller ve Edatlar
 
@@ -415,7 +467,7 @@ Yardımcı fiiller ana fiilden **önce** gelir ve olumsuzları 不 ile yapılır
 
 **从 ile 离 karışıklığı:** 从 hareketin başladığı noktayı gösterir (他从学校回来 — okuldan dönüyor), 离 ise iki nokta arasındaki **uzaklığı** ölçer (学校离这儿不远 — okul buraya uzak değil). "A, B'ye yakın/uzak" daima **A 离 B 近/远** kalıbıyla söylenir.
 
-:::ornek Örnek 4 — Yardımcı fiil seçimi
+:::ornek Örnek 7 — Yardımcı fiil seçimi
 我 会 开车，可是 今天 喝了 酒，不 ---- 开车。
 
 A) 会
@@ -426,6 +478,8 @@ E) 应该
 ---
 Cümlenin ilk yarısı **öğrenilmiş beceriyi** (会开车 — araba kullanmayı biliyorum) söyler; ikinci yarısı ise becerinin değil **koşulların** buna engel olduğunu belirtir ("bugün içki içtim"). Koşullardan kaynaklanan "yapamamak" **不能** ile anlatılır. A (不会) "araba kullanmayı bilmiyorum" anlamına gelir ve ilk yarıyla çelişir. C (不要) olumsuz emir ya da "istemiyorum" anlamı taşır; D (不想) yalnızca isteksizlik bildirir, alkolün yarattığı engeli karşılamaz. E (不应该) "kullanmamalıyım" diyerek dilbilgisel olarak kurulabilir; ancak "可是" ile kurulan karşıtlık, **beceri (会) – olanak (能)** zıtlığına dayanır ve en uygun seçenek 不能'dir. Cümle: *Wǒ huì kāichē, kěshì jīntiān hēle jiǔ, bù néng kāichē.* — "Araba kullanmayı biliyorum ama bugün içki içtim, kullanamam." **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** 会 öğrenilmiş beceri veya olasılık, 能 koşulların elverdiği yapabilirlik, 可以 izin bildirir; edat öbekleri fiilden önce yer alır.
 
 ## 9. Özel Yapılar
 
@@ -519,7 +573,7 @@ Fiilin ikilenmesi eyleme **kısa süre, deneme, hafiflik** anlamı katar: 看看
 把 cümlesinde fiil yalın bırakılmaz ve olumsuzluk fiilden değil 把'dan önce gelir: 我把作业没写完 yanlış, **我没把作业写完** doğrudur. 比 cümlesinde ise Türkçedeki "çok daha" alışkanlığıyla 很 eklemek klasik hatadır: 他比我很高 yanlış, **他比我高得多** ya da **他比我更高** doğrudur. Ayrıca fark sıfattan sonra gelir: 他比我大三岁 (Türkçedeki "üç yaş büyük" sırasıyla karıştırmayın).
 :::
 
-:::ornek Örnek 5 — 把 yapısı
+:::ornek Örnek 8 — 把 yapısı
 Aşağıdakilerden hangisi dilbilgisi açısından doğrudur?
 
 A) 我把这本书看。
@@ -531,7 +585,7 @@ E) 我把那个问题知道了。
 D'de 把'dan sonra belirli bir nesne (这些衣服 — bu giysiler) gelir, fiil (洗) ise sonuç tümleciyle (干净) tamamlanmıştır: "Lütfen bu giysileri yıkayıp temizle." Kuralların hepsi yerindedir. A'da fiil yalın kalmıştır (看完了 gibi bir ek öğe gerekir). B'de 认识 (tanımak) nesneyi etkileyen bir fiil değildir ve nesne belirsizdir (一个朋友). C'de olumsuzluk 把'dan sonraya konmuştur; doğrusu 他没把作业做完. E'de 知道 (bilmek) zihinsel bir fiildir, 把 ile kullanılmaz. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Karşılaştırma
+:::ornek Örnek 9 — Karşılaştırma
 「Bu yılki sınav geçen yılkinden çok daha zordu.」
 
 A) 今年的考试比去年的很难。
@@ -542,6 +596,8 @@ E) 今年的考试跟去年的一样难。
 ---
 "A, B'den çok daha …" kalıbı **A 比 B + sıfat + 得多**'dur. B bu kalıbı doğru kurar ve karşılaştırmanın yönünü korur: 今年的考试 (bu yılki sınav) > 去年的 (geçen yılki). A'da 比 cümlesine 很 eklenmiştir; bu dilbilgisel olarak yanlıştır. C "bu yılki geçen yılki kadar zor değildi" diyerek anlamı tersine çevirir. D'de karşılaştırmanın yönü değişmiştir (geçen yılki daha zor). E iki sınavın **eşit** zorlukta olduğunu söyler. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** 把 cümlesinde fiil yalın kalamaz (ardından tümleç, 了 veya başka bir öğe gelir); 比 cümlesinde sıfatın önüne 很 / 非常 gelmez, fark sıfattan sonra eklenir (高三公分).
 
 ## 10. Bağlaç Çiftleri ve Kapsam Sözcükleri
 
@@ -608,7 +664,22 @@ Olumsuzluğun 都'dan önce mi sonra mı geldiği, anlamı tamamen değiştirir:
 
 Aynı ilke 不太 (pek … değil: 不太好) ile 太不 (hiç/çok … değil: 太不好了), 一定不 (kesinlikle değil) ile 不一定 (kesin değil, belki) arasında da geçerlidir.
 
-:::ornek Örnek 7 — Bağlaç çifti
+:::ornek Örnek 10 — Diyalog tamamlama
+A：你昨天为什么没来上课？
+B：----
+
+(A: Dün neden derse gelmedin? B: …)
+
+A) 我明天一定来。
+B) 我是坐地铁来的。
+C) 我在图书馆看书呢。
+D) 我不喜欢喝茶。
+E) 因为我生病了，在家休息了一天。
+---
+Soru 为什么 *wèishénme* "neden" ile sorulmuştur; cevap bir **sebep** bildirmelidir. E bunu 因为 ile verir: "Çünkü hastalandım, bir gün evde dinlendim." A gelecekle ilgilidir ve nedeni söylemez. B (是…的) gelişin nasıl olduğunu vurgular; üstelik soruda gelmediği belirtilmiştir. C "Kütüphanede kitap okuyorum" diyerek şimdiki zamana kayar. D konuyla ilgisizdir. **Doğru cevap: E.**
+:::
+
+:::ornek Örnek 11 — Bağlaç çifti
 ---- 你 每天 坚持 练习，你的 汉语 ---- 会 越来越 好。
 
 A) 只有 / 就
@@ -620,7 +691,7 @@ E) 即使 / 才
 Cümle bir **yeterli koşul** bildirir: "Her gün düzenli pratik yapman yeter, Çincen gittikçe iyileşir." Bu ilişki **只要…就** ile kurulur. A'da 只有 ile 就 eşleştirilmiştir; 只有 daima 才 ile kullanılır. B'deki karşıtlık (虽然…但是) cümlenin mantığına aykırıdır: pratik yapmak ile ilerlemek arasında zıtlık yoktur. D'de 因为 ile 而且 eşleşmez (因为 所以 ile, 不但 而且 ile kullanılır). E'de 即使 ("-se bile") 也 ile eşleşir; 才 ile değil. Cümle: *Zhǐyào nǐ měitiān jiānchí liànxí, nǐ de Hànyǔ jiù huì yuèláiyuè hǎo.* **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 8 — Kapsam ve 就/才
+:::ornek Örnek 12 — Kapsam ve 就/才
 「Toplantı saat dokuzda başlayacaktı ama Müdür Zhang ancak dokuz buçukta geldi.」
 
 A) 会议九点开始，可是张经理九点半就来了。
@@ -635,6 +706,8 @@ Türkçe cümledeki "ancak dokuz buçukta" ifadesi **geç kalmayı** anlatır; b
 :::dikkat Sık yapılan hata: Bağlaçları tek tek çevirmek
 Bağlaç çiftlerinin ikinci parçası (就, 才, 也, 都, 还) genellikle **öznenin arkasına, fiilin önüne** gelir; birinci parçası ise özneden önce ya da sonra olabilir: 如果你去，我就去 doğru, 如果你去，就我去 yanlıştır. Ayrıca 虽然 cümlesinde Türkçedeki "ama" duygusuyla ikinci bir bağlaç eklemekten çekinmeyin; Çincede 虽然…但是 çifti birlikte kullanılır (Türkçede "-e rağmen … ama" fazlalık sayılır, Çincede değil). En çok karıştırılan çiftler: 只要…就 / 只有…才, 除了…都 / 除了…还, 不是…而是 / 不是…就是.
 :::
+
+**Sınav ipucu:** Bağlaç sorularında önce eşleşmeyi kontrol edin (只有…才, 只要…就, 虽然…但是, 即使…也); ardından iki cümlenin mantık ilişkisinin bağlaçla uyuşup uyuşmadığına bakın.
 
 ## 11. Özet Tablo
 
@@ -672,6 +745,8 @@ Bağlaç çiftlerinin ikinci parçası (就, 才, 也, 都, 还) genellikle **ö
 - **都不 hiçbiri, 不都 hepsi değil; 就 erken, 才 geç.**
 :::
 
+**Sınav ipucu:** Tabloyu karakter–pinyin–işlev üçlüsüyle tekrar edin; sınavda kural adı değil, işlev sözcüğünün cümledeki doğru yeri ve eşleşmesi sorulur.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS'nin Çince oturumunda soru sayısı, soru türleri ve dağılımı dönemden döneme değişebilir; bu konularda **güncel ÖSYM kılavuzu** esas alınmalıdır. Çince gibi oturumlarda soruların çeviri ve anlam ağırlıklı olduğu bilinse de şıkları birbirinden ayıran unsur neredeyse her zaman bir dilbilgisi öğesidir: bir görünüş sözcüğü, bir olumsuzluk, bir bağlacın eşi ya da sözcük sırası. Uygulamadaki sorular ise gramer bilgisini doğrudan boşluk doldurma biçiminde de ölçer.
@@ -688,6 +763,8 @@ YDS'nin Çince oturumunda soru sayısı, soru türleri ve dağılımı dönemden
 - Fiilleri tümleçleriyle öğrenin: 看 / 看见 / 看懂 / 看完 / 看不懂 ayrı ayrı anlam taşır.
 - Bağlaç çiftleri tablosunu kendi yazdığınız birer örnek cümleyle tekrarlayın; özellikle 只要/只有, 除了…都/还, 就/才 ayrımlarını sesli okuyarak pekiştirin.
 - Okuduğunuz her Çince cümlede 的'yi bulup ondan önceki öbeği köşeli ayraca alın; uzun cümlelerin iskeleti hemen ortaya çıkar.
+
+**Sınav ipucu:** Her soruda önce cümlenin yüklemini bulun, sonra boşluğun yükleme göre konumunu (önce mi, sonra mı) belirleyin; Çincede bir öğenin yeri çoğu zaman görevini de gösterir.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, Standart Çincenin (普通话) genel kabul görmüş dilbilgisi betimlemesi ile yabancı dil olarak Çince öğretiminde yaygın kullanılan temel ve orta düzey gramer kapsamı (yaklaşık HSK 1–4 düzeyindeki yapılar) esas alınarak özgün olarak hazırlanmıştır. Karakterler basitleştirilmiş biçimde, okunuşlar Hanyu Pinyin ile verilmiş; 不 ve 一 için konuşmadaki ton değişimi gösterilmiştir. Bazı kullanımlarda (ör. sayı sözcüğü 个'nin genelleşmesi, 被'nin olumlu bağlamlarda kullanımı) konuşma dili ile normatif dil arasında farklar bulunur. Sınav biçimine ilişkin ayrıntılar (soru sayısı, türü, süre) dönemden döneme değişebileceğinden güncel ÖSYM kılavuzu esas alınmalıdır. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

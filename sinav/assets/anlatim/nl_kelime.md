@@ -22,6 +22,8 @@ Bir ismi öğrenirken şu dört bilgiyi birlikte kaydedin:
 
 Fiiller için de üç biçim birlikte öğrenilmelidir: **mastar – geçmiş – ortaç** (*kopen – kocht – gekocht*), ve fiilin ayrılabilen olup olmadığı (*uitstellen* → *Ze stellen de wedstrijd uit.*).
 
+**Sınav ipucu:** Sözcükleri artikeliyle ve bir örnek cümleyle birlikte öğrenin; sınavda sözcüğün kendisi kadar hangi sözcüklerle birlikte kullanıldığı da sorulur.
+
 ## 2. Sözcük Türetme: Tanımadığınız Sözcüğü Çözmek
 
 Bir sınav metninde bütün sözcükleri bilmek mümkün değildir; ama ekleri tanıyan öğrenci yeni bir sözcüğün anlamını çoğu kez doğru tahmin eder.
@@ -65,6 +67,8 @@ Hollandacada bileşik isimler **bitişik** yazılır ve **son sözcüğün artik
 - *de lucht* + *de haven* → **de luchthaven** (havalimanı); *de vlieg-* + *het veld* → **het vliegveld**
 
 Uzun bir bileşik sözcükle karşılaşınca onu **sondan başa** parçalayın: *ziektekostenverzekering* → *ziekte* (hastalık) + *kosten* (masraflar) + *verzekering* (sigorta) = sağlık (hastalık giderleri) sigortası.
+
+**Sınav ipucu:** Tanımadığınız sözcüğü parçalarına ayırın: *-heid/-ing* isim, *-lijk/-baar* sıfat, *on-* olumsuzluk bildirir; bileşik isimde anlam ve artikel son parçadan gelir.
 
 ## 3. Tematik Sözcük Alanları
 
@@ -137,6 +141,20 @@ Hollanda parlamentosunun alt kanadı *de Tweede Kamer*, üst kanadı *de Eerste 
 | de pijn / de koorts | ağrı / ateş |
 | herstellen / de beterschap | iyileşmek / (dilek) geçmiş olsun |
 
+:::ornek Örnek 1 — Boşluk doldurma (tematik sözcük)
+Mijn vader heeft al twee dagen hoge koorts; daarom gaan we vanmiddag naar de ----.
+
+(Babamın iki gündür yüksek ateşi var; bu yüzden bugün öğleden sonra …-e gidiyoruz.)
+
+A) huisarts
+B) bakkerij
+C) gemeente
+D) rechtbank
+E) bibliotheek
+---
+Yüksek ateş (*hoge koorts*) bir sağlık sorunudur; gidilecek yer aile hekimidir: *de huisarts*. B (*bakkerij*) fırın, C (*gemeente*) belediye, D (*rechtbank*) mahkeme, E (*bibliotheek*) kütüphanedir. Cümledeki *daarom* "bu yüzden" bağlayıcısı, boşluğun ilk cümledeki sorunun çözümüne işaret ettiğini gösterir; tematik sözcük sorularında bu tür sebep–sonuç ipuçları alanı hemen belirler. **Doğru cevap: A.**
+:::
+
 ### Eğitim ve bilim
 
 | Hollandaca | Türkçe |
@@ -187,6 +205,8 @@ Hollanda parlamentosunun alt kanadı *de Tweede Kamer*, üst kanadı *de Eerste 
 *de regering* (iş başındaki hükümet, bakanlar kurulu) ile *de overheid* (devletin bütün yönetim kademeleri) aynı değildir. *de politie* teşkilattır, *de agent* tek bir polis memurudur. *de baan* belirli bir iş pozisyonudur (*een nieuwe baan*), *het werk* genel olarak çalışmadır. *de leerling* okul öğrencisi, *de student* üniversite öğrencisidir. *het milieu* doğal çevredir; "sosyal çevre" anlamında *de omgeving* ya da *de kring* kullanılır. Çeviri sorularında şıkların biri çoğu kez bu yakın sözcüklerden birini kullanarak anlamı hafifçe kaydırır.
 :::
 
+**Sınav ipucu:** Boşluk doldurmada önce cümlenin konusunu (sağlık, hukuk, ekonomi) belirleyin; konu dışı alanlardan gelen şıklar anlamına bakmaya gerek kalmadan elenir.
+
 ## 4. Sık Fiiller: Zıt Çiftler ve Karıştırılan Çiftler
 
 ### Zıt anlamlı fiiller
@@ -235,6 +255,20 @@ Ayrılabilen fiilin anlamı çoğu kez kök fiilin anlamından tahmin edilemez; 
 
 *voorkomen* sözcüğü vurguya göre iki anlam taşır: *vóórkomen* (ayrılabilen) "görülmek, meydana gelmek" (*Dat komt vaak voor.* — Bu sık görülür); *voorkómen* (ayrılmayan) "önlemek" (*We moeten ongelukken voorkomen.* — Kazaları önlemeliyiz).
 
+:::ornek Örnek 2 — Bağlamda anlam (ayrılabilen fiil)
+"Door het slechte weer wordt de wedstrijd tot volgende week **uitgesteld**." cümlesinde koyu yazılan sözcüğün anlamı hangisidir?
+
+A) iptal edildi
+B) kazanıldı
+C) başlatıldı
+D) izlendi
+E) ertelendi
+---
+*uitstellen* "ertelemek" demektir; *uitgesteld* bunun ortacıdır ve *worden* ile edilgen yapı kurar: "Kötü hava nedeniyle maç gelecek haftaya **ertelendi**." Cümledeki *tot volgende week* "gelecek haftaya kadar" ifadesi de bir ertelemeyi doğrular. A en güçlü çeldiricidir, ancak "iptal etmek" Hollandacada *afgelasten* ya da *annuleren* ile karşılanır ve yeni bir tarih bildirmez. B, C ve D bağlamla ilgisizdir. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Ayrılabilen fiillerin anlamını kökten tahmin etmeye çalışmayın; *uitstellen* "ertelemek", *afspreken* "sözleşmek" gibi bütün olarak ezberleyin ve cümle sonundaki ön eki gözden kaçırmayın.
+
 ## 5. Edatlı Fiil ve Sıfat Kalıpları
 
 Bu kalıplar mantıkla değil **ezberle** çözülür ve Türkçedeki hâl ekleriyle çoğu zaman örtüşmez.
@@ -258,6 +292,8 @@ Bu kalıplar mantıkla değil **ezberle** çözülür ve Türkçedeki hâl ekler
 | geïnteresseerd zijn in | -e ilgi duymak | Ik ben geïnteresseerd in politiek. |
 | tevreden zijn met | -den memnun olmak | Hij is tevreden met het resultaat. |
 | rekening houden met | -i hesaba katmak | Houd rekening met vertraging. |
+
+**Sınav ipucu:** Edatlı kalıplar Türkçedeki hâl ekleriyle örtüşmez (*wachten op* "-i beklemek"); boşluktan önceki fiile bakarak edatı kalıp olarak seçin.
 
 ## 6. Zarflar ve Bağlayıcı Sözcükler
 
@@ -299,6 +335,8 @@ Bu sözcükler bağlaç değil zarftır; cümlenin başına geldiklerinde ardın
 
 *misschien* (belki), *waarschijnlijk* (muhtemelen), *zeker* (kesinlikle), *eigenlijk* (aslında), *vooral* (özellikle), *bijna* (neredeyse), *ongeveer* (yaklaşık), *genoeg* (yeterince), *zelfs* (bile), *ook* (de, da), *alleen* (yalnızca; yalnız başına), *heel / erg / zeer* (çok), *te* (fazla: *te duur* — fazla pahalı), *helaas* (maalesef), *gelukkig* (neyse ki; mutlu).
 
+**Sınav ipucu:** Bağlayıcı zarf cümle başına gelince fiil ikinci sıraya geçer (*Daarom ga ik …*); paragraf sorularında boşluğun iki yanındaki cümlelerin ilişkisini adlandırarak seçim yapın.
+
 ## 7. Zıt ve Eş Anlamlı Sıfatlar
 
 | Sıfat | Zıddı |
@@ -322,6 +360,20 @@ Bu sözcükler bağlaç değil zarftır; cümlenin başına geldiklerinde ardın
 *heet* "çok sıcak, kızgın" anlamındadır (*heet water*); *warm* ise genel "sıcak"tır. *oud* iki zıt alır: insanlar için *jong*, eşyalar için *nieuw*.
 
 Eş anlamlı ya da yakın anlamlı çiftler: *mooi – prachtig* (güzel – harika), *snel – vlug* (hızlı), *beginnen – starten*, *ongeveer – circa* (yaklaşık), *gebeuren – plaatsvinden* (olmak, gerçekleşmek), *belangrijk – van belang*, *nodig – noodzakelijk* (gerekli).
+
+:::ornek Örnek 3 — Eş anlam
+"De vergadering duurde **ongeveer** twee uur." cümlesinde koyu yazılan sözcüğe anlamca en yakın sözcük hangisidir?
+
+A) circa
+B) precies
+C) bijna
+D) minstens
+E) hooguit
+---
+*ongeveer* "yaklaşık" demektir; eş anlamlısı *circa*'dır. B (*precies*) "tam olarak" anlamıyla yaklaşıklığın zıddıdır. C (*bijna*) "neredeyse" demektir ve sürenin iki saatin biraz altında kaldığını ima eder; yakın ama denk değildir. D (*minstens*) "en az", E (*hooguit*) "en fazla" anlamında bir sınır bildirir. Eş anlam sorularında yön bildiren (az mı, çok mu) sözcükler en sık kullanılan çeldiricilerdir. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** Eş ve zıt anlam sorularında *oud* gibi iki zıddı olan sözcüklere ve "yaklaşık / tam / en az / en fazla" gibi derece farklarına dikkat edin.
 
 ## 8. Yalancı Eşdeğerler ve Çok Anlamlı Sözcükler
 
@@ -363,9 +415,23 @@ Eş anlamlı ya da yakın anlamlı çiftler: *mooi – prachtig* (güzel – har
 | lenen | (1) ödünç almak; (2) ödünç vermek |
 | gelukkig | (1) mutlu; (2) neyse ki |
 
+:::ornek Örnek 4 — Türkçeden Hollandacaya çeviri (yalancı eşdeğer)
+"Bu çok tuhaf bir hikâye." cümlesinin Hollandaca karşılığı hangisidir?
+
+A) Dat is een heel zeldzaam verhaal.
+B) Dat is een heel actueel verhaal.
+C) Dat is een heel brutaal verhaal.
+D) Dat is een heel raar verhaal.
+E) Dat is een heel slim verhaal.
+---
+"Tuhaf" Hollandacada *raar* ile karşılanır; İngilizcedeki *rare* "nadir" anlamına gelse de Hollandaca *raar* "tuhaf, garip" demektir. A'daki *zeldzaam* "nadir", B'deki *actueel* "güncel", C'deki *brutaal* "küstah", E'deki *slim* "akıllı" anlamındadır. Bu şıkların her biri, tablodaki yalancı eşdeğerlerden birine dayanır. Sıfatın *een … verhaal* öbeğinde -e almadığına da dikkat edin: *verhaal* bir het-sözcüğüdür. **Doğru cevap: D.**
+:::
+
 :::dikkat Sık yapılan hata: eigenlijk – eindelijk ve over – geleden
 Biçimce çok yakın iki sözcük çeviri sorularında sistemli olarak birbirinin yerine konur. *eigenlijk* "aslında", *eindelijk* "nihayet, sonunda" demektir: *Eindelijk is hij gekomen* = "Nihayet geldi." Benzer biçimde *over twee jaar* "iki yıl **sonra**" (şimdiden ileriye), *twee jaar geleden* "iki yıl **önce**"dir. Ayrıca *al twee jaar* "iki **yıldır**" anlamına gelir. Bir şıkta süre ifadesinin yönü ters çevrilmişse o şık elenir.
 :::
+
+**Sınav ipucu:** İngilizce veya Almanca çağrışımla anlam vermeyin; *slim, raar, eventueel, brutaal* gibi yalancı eşdeğerler sınavın bilinçli çeldiricileridir.
 
 ## 9. Sayılar, Saat ve Tarih
 
@@ -401,6 +467,8 @@ Hollandacada 21–99 arası sayılarda **birler basamağı önce** söylenir: *v
 
 Günler: *maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag* (küçük harfle yazılır). Aylar: *januari, februari, maart, april, mei, juni, juli, augustus, september, oktober, november, december*. Mevsimler: *de lente / het voorjaar* (ilkbahar), *de zomer, de herfst / het najaar* (sonbahar), *de winter*.
 
+**Sınav ipucu:** *half tien* "dokuz buçuk" demektir, "on buçuk" değil; saat sorularında *voor / over* ve *half* kalıplarını yüksek sesle tekrar ederek pekiştirin.
+
 ## 10. Günlük Kalıp İfadeler
 
 | İfade | Türkçe ve kullanım |
@@ -425,9 +493,26 @@ Günler: *maandag, dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag* (kü
 | Hoe heet je? — Ik heet … | Adın ne? — Adım … |
 | gezellig | hoş, samimi, keyifli (Hollanda kültürüne özgü sıcak ortam) |
 
+:::ornek Örnek 5 — Diyalog tamamlama (kalıp ifade)
+— Ik heb morgen mijn rijexamen.
+— ----
+
+(— Yarın ehliyet sınavım var. — …)
+
+A) Beterschap!
+B) Eet smakelijk!
+C) Proost!
+D) Gefeliciteerd!
+E) Veel succes!
+---
+Henüz gerçekleşmemiş bir sınav için karşı tarafa başarı dilenir: *Veel succes!* (Bol şans! / Başarılar!). A hasta birine "geçmiş olsun", B yemeğe başlarken "afiyet olsun", C kadeh kaldırırken "şerefe" demektir. D (*Gefeliciteerd!*) "tebrikler" anlamındadır ve sınav başarıyla geçildikten sonra söylenir; zamanlama bakımından uymaz. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Kalıp ifade sorularında ifadenin hangi durumda söylendiğini düşünün: sınav öncesi *Veel succes!*, sonrası *Gefeliciteerd!*, hastaya *Beterschap!*.
+
 ## 11. Çözümlü Örnekler
 
-:::ornek Örnek 1 — Yalancı eşdeğer
+:::ornek Örnek 6 — Yalancı eşdeğer
 "Hij is een bijzonder **slimme** student." cümlesinde koyu yazılan sözcüğün Türkçe karşılığı hangisidir?
 
 A) ince
@@ -439,7 +524,7 @@ E) kibar
 Hollandaca *slim* "akıllı, zeki" anlamına gelir; cümle "O son derece zeki bir öğrencidir." demektir. A (ince) İngilizce *slim* sözcüğünün anlamıdır; yalancı eşdeğer tuzağıdır. Hollandacada "ince, zayıf" *slank* ya da *dun* olur. C (tembel) *lui*, D (yavaş) *langzaam*, E (kibar) *beleefd* ya da *vriendelijk* ile karşılanır. *bijzonder* burada "son derece, özellikle" anlamında derece zarfıdır. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 2 — Sözcük türetme
+:::ornek Örnek 7 — Sözcük türetme
 "Door de economische crisis is de **werkloosheid** sterk gestegen." cümlesinde koyu yazılan sözcüğün anlamı hangisidir?
 
 A) çalışkanlık
@@ -451,7 +536,7 @@ E) iş yükü
 Sözcüğü parçalara ayıralım: *werk* (iş) + *-loos* (-sız) = *werkloos* (işsiz) + *-heid* (soyut isim) = **werkloosheid** (işsizlik). Cümle: "Ekonomik kriz nedeniyle işsizlik büyük ölçüde arttı." A (çalışkanlık) *ijver*, B (istihdam) *werkgelegenheid*, D (iş güvenliği) *veiligheid op het werk*, E (iş yükü) *werkdruk* olur. B şıkkı, aynı kökten gelen ama *-loos* ekinin olumsuz anlamını görmezden gelen öğrenciyi yakalamak için konmuştur. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 3 — Edatlı fiil kalıbı
+:::ornek Örnek 8 — Edatlı fiil kalıbı
 We moeten nog een half uur ---- de volgende trein wachten.
 
 A) aan
@@ -463,7 +548,7 @@ E) van
 *wachten* fiili Hollandacada **op** edatıyla kullanılır: *wachten op* = -i beklemek. Cümle: "Bir sonraki treni yarım saat daha beklememiz gerekiyor." A (*aan*) *denken aan* kalıbının, C (*naar*) *kijken / luisteren naar* kalıbının, E (*van*) *houden van* kalıbının edatıdır. D (*voor*) *bang zijn voor, zorgen voor* gibi kalıplarda görülür. Türkçedeki "-i" hâl eki edat seçimine yol göstermez; kalıp ezberlenmelidir. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 4 — Zıt anlam
+:::ornek Örnek 9 — Zıt anlam
 "Na de verkiezingen hebben de nieuwe ministers besloten de belastingen te **verlagen**." cümlesinde koyu yazılan fiilin zıt anlamlısı hangisidir?
 
 A) betalen
@@ -475,7 +560,7 @@ E) verliezen
 *verlagen* (*laag* = alçak + *ver-*) "düşürmek, indirmek" demektir; cümle "Seçimlerden sonra yeni bakanlar vergileri düşürmeye karar verdi." Zıddı *hoog* (yüksek) kökünden gelen **verhogen** (artırmak, yükseltmek)'tir. A (*betalen* — ödemek), B (*verkopen* — satmak), D (*verdienen* — kazanmak) ve E (*verliezen* — kaybetmek) ya anlamca ilgisizdir ya da yalnızca *ver-* ön ekinin biçimsel benzerliğine dayanan çeldiricilerdir. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 5 — Saat ifadesi
+:::ornek Örnek 10 — Saat ifadesi
 "De vergadering begint om **half tien**." cümlesine göre toplantı saat kaçta başlar?
 
 A) 10.30
@@ -487,7 +572,7 @@ E) 9.45
 Hollandacada *half* + saat, söylenen saatten **yarım saat önce** demektir; *half tien* "onun yarısı", yani **9.30**'dur. A (10.30) İngilizce *half past ten* mantığıyla, Türkçedeki "on buçuk" çağrışımıyla yapılan hatadır; 10.30 Hollandacada *half elf* olur. B (10.00) *tien uur*, C (9.15) *kwart over negen*, E (9.45) *kwart voor tien* ile söylenir. **Doğru cevap: D.**
 :::
 
-:::ornek Örnek 6 — Bağlayıcı zarf
+:::ornek Örnek 11 — Bağlayıcı zarf
 Het museum is erg interessant; het is ---- vrij duur, dus veel studenten gaan er niet naartoe.
 
 A) bovendien
@@ -499,7 +584,7 @@ E) misschien
 Cümlenin ilk kısmı müzeyi olumlu değerlendirir ("Müze çok ilginç"), ikinci kısım olumsuz bir özellik getirir ("oldukça pahalı") ve bunun sonucunu söyler ("bu yüzden pek çok öğrenci oraya gitmiyor"). Olumlu ile olumsuz arasındaki karşıtlığı **echter** (ancak) kurar. A (*bovendien* — üstelik) aynı yönde bir bilgi ekler; ilginçlik ile pahalılık aynı yönde değildir. B (*daarom* — bu yüzden) ilginç olduğu için pahalı olduğunu ima eder. D (*namelijk* — zira) bir gerekçe verir. E (*misschien* — belki) yargıyı belirsizleştirir ve ardındaki kesin sonuçla (*dus*) uyuşmaz. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Karıştırılan fiiller
+:::ornek Örnek 12 — Karıştırılan fiiller
 Ik ---- niet waar het nieuwe gemeentehuis is. ---- jij de burgemeester van deze stad?
 
 A) ken – Weet
@@ -510,6 +595,8 @@ E) leer – Ken
 ---
 İlk boşlukta bir **bilgi** söz konusudur (belediye binasının nerede olduğu); bir bilgi, özellikle de *waar, wat, of, dat* ile başlayan bir yan cümle, *weten* ile bilinir: *Ik weet niet waar …* (… nerede olduğunu bilmiyorum). İkinci boşlukta nesne bir **kişidir** (*de burgemeester*); bir kişiyi tanımak *kennen* ile anlatılır: *Ken jij de burgemeester van deze stad?* (Bu şehrin belediye başkanını tanıyor musun?) A iki fiilin yerini değiştirmiştir. C'deki *Weet jij de burgemeester?* yapısı kişi nesnesiyle kurulamaz. D'deki *Ik ken niet waar …* yapısı yanlıştır; *kennen* yan cümle almaz. E'deki *leren* (öğrenmek) anlam vermez. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Çözümlü örneklerdeki çeldiricilerin hangi sözcük grubundan (yalancı eşdeğer, eş alan, zıt anlam) geldiğini not edin; aynı gruplar sınavda tekrar tekrar kullanılır.
 
 ## 12. Özet Tablo
 
@@ -532,6 +619,8 @@ E) leer – Ken
 "Benzerliğe güven ama doğrula." Hollandaca sözcüklerin çoğu İngilizce ya da Almanca bir akrabaya sahiptir; ama sınav, tam da bu benzerliğin bozulduğu yerleri sorar. Yeni bir sözcüğü (1) **artikeli ve çoğuluyla**, (2) **kalıbıyla** ve (3) **ailesiyle** kaydedin. Tanımadığınız uzun bir sözcüğü sondan başa parçalayın; ekler (*-heid, -ing, -loos, on-, ver-*) anlamın yarısını size verir. Kısa ezberler: *slim zeki, raar tuhaf, eventueel gerekirse*; *over sonra, geleden önce*; *half negen = sekiz buçuk*; *eenentwintig = 21*.
 :::
 
+**Sınav ipucu:** Tablodaki karıştırılan çiftleri kendi örnek cümlelerinizle tekrar edin; tanıma değil doğru kullanma becerisi puan getirir.
+
 ## 13. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 YDS Hollandaca'nın soru türleri ve dağılımı için **güncel ÖSYM kılavuzu** ve ÖSYM'nin yayımladığı örnek/çıkmış sorular esas alınmalıdır. Sözcük bilgisi her soru tipinde temel araçtır: doğrudan "sözcüğün karşılığı" soruları, cümle içinde boşluk doldurma ve özellikle **çeviri** soruları, şıklar arasındaki tek sözcüklük farkları ayırt etmeye dayanır.
@@ -550,6 +639,8 @@ YDS Hollandaca'nın soru türleri ve dağılımı için **güncel ÖSYM kılavuz
 - Hollandaca haber sitelerinin kolaylaştırılmış dil bölümlerinden kısa haberler okuyup bilinmeyen bileşik sözcükleri parçalayarak tahmin edin, sonra sözlükten doğrulayın.
 - Edatlı fiilleri ve ayrılabilen fiilleri ayrı bir listeye, cümle içinde yazın.
 - Bu uygulamadaki hap bilgi kartlarıyla yalancı eşdeğerleri ve zıt çiftleri düzenli tekrar edin.
+
+**Sınav ipucu:** Kelime sorularını hızlı çözüp okuma sorularına zaman ayırın; emin olmadığınız şıkkı cümleye yerleştirip Türkçe anlamın tutarlılığını kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, standart Hollandacanın sözcük dağarcığı ve sözcük türetme kuralları (Van Dale ve benzeri genel sözlüklerin tanımları, Nederlandse Taalunie'nin yazım kuralları, Avrupa Ortak Dil Çerçevesi A1–B2 düzeyi sözcük listeleri çizgisi) esas alınarak özgün olarak hazırlanmıştır. Örnek cümleler ve sorular bu anlatım için yazılmıştır. Bazı sözcüklerin kullanımı ve sıklığı Hollanda ile Belçika (Flaman) arasında farklılık gösterebilir; YDS Hollandaca'nın biçimi için güncel ÖSYM kılavuzuna başvurunuz.

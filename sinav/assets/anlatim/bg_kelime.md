@@ -23,6 +23,8 @@ Buna karşılık Bulgarcanın temel kelimeleri (fiiller, sıfatlar, zarflar) **S
 Bulgarca, ÖSYM'nin e-YDS kapsamında sunulan diller arasında yer alır. Kelime bilgisinin hangi soru tipleriyle ve kaç soruyla ölçüldüğü, sınavın biçimi ve takvimi değişebileceğinden **güncel ÖSYM kılavuzundan** kontrol edilmelidir. Bu anlatımdaki örnek sorular kelime bilgisinin çoktan seçmeli sorularda nasıl sınanabileceğini göstermek için özgün olarak hazırlanmıştır. Okunuşlar köşeli parantez içinde Türkçe harflerle verilmiştir (ъ = ı, ж = j, ш = ş, ч = ç, щ = şt, ц = ts).
 :::
 
+**Sınav ipucu:** Bilinmeyen bir kelimeyle karşılaştığınızda paniğe kapılmayın; cümledeki tanıdık kelimeler, kelimenin türü ve ekleri çoğu zaman anlamı daraltmaya yeter.
+
 ## 2. Kelime Yapısı: Bilinmeyen Kelimeyi Çözmek
 
 Bulgarca, Türkçe gibi bol türetme yapan bir dildir. Ekleri ve önekleri tanıyan bir aday, sözlükte hiç görmediği bir kelimenin anlamını büyük ölçüde tahmin edebilir: *работа* "iş" biliniyorsa *работник* "işçi", *безработица* "işsizlik", *работодател* "işveren" kolayca çözülür.
@@ -73,6 +75,8 @@ E) работилницата
 ---
 Cümle "son yıllarda ülkede … azalıyor, çünkü yeni fabrikalar açılıyor" demektir. Yeni fabrikaların açılmasıyla azalacak olan şey **işsizliktir**: *без-* "-sız" + *работ-* "iş" + *-ица* soyut isim eki = *безработица*. B "işveren", C "işçi" anlamındadır ve tekil bir kişinin "azalması" mantıksızdır; D "iş, çalışma" fabrikalar açılınca azalmaz, artar; E "atölye" anlamındadır. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Bilinmeyen kelimenin kökünü ve ekini ayırın: *-ище* yer, *-тел* kişi, *-ост* soyut kavram, *без-* yokluk, *пре-* yeniden bildirir; bu ipuçları çoğu şıkkı eler.
 
 ## 3. Günlük Kalıplar ve Zaman Sözcükleri
 
@@ -137,9 +141,26 @@ Aylar Latince kökenlidir ve kolay tanınır: *януари, февруари, �
 
 Sınav açısından *вече* ve *още* ayrımı önemlidir: *Вече съм свършил.* "Çoktan / zaten bitirdim." — *Още не съм свършил.* "Henüz bitirmedim." *още* olumlu cümlede "daha, hâlâ" demektir: *Искам още кафе.* "Biraz daha kahve istiyorum." *Той още спи.* "Hâlâ uyuyor."
 
+:::ornek Örnek 2 — Diyalog tamamlama (nezaket ifadesi)
+— Благодаря ви много за помощта!
+— ----
+
+(— Yardımınız için çok teşekkür ederim! — …)
+
+A) Наздраве!
+B) Лека нощ!
+C) Моля.
+D) Добре дошли!
+E) Честит рожден ден!
+---
+Teşekküre verilen kalıp karşılık "Rica ederim" anlamındaki *Моля.* ifadesidir (aynı işlevde *Няма защо.* de kullanılır). A kadeh kaldırırken ya da hapşırana söylenir ("Şerefe! / Çok yaşa!"), B vedalaşırken gece söylenir ("İyi geceler!"), D bir yere gelen kişiyi karşılarken ("Hoş geldiniz!"), E doğum gününde kullanılır. Diyalog sorularında önceki repliğin işlevine (teşekkür, özür, selam, kutlama) uygun kalıp aranır. **Doğru cevap: C.**
+:::
+
 :::dikkat Sık yapılan hata: неделя, сряда ve среда
 *неделя* Bulgarcada "pazar" günüdür; "hafta" *седмица*'dır. Rusça bilen adaylar burada sık yanılır, çünkü Rusçada *неделя* "hafta" anlamına gelir. Benzer biçimde **сряда** "çarşamba" ile **среда** "ortam, çevre, orta" kelimeleri tek harfle ayrılır: *околна среда* "doğal çevre", *в сряда* "çarşamba günü". Ayrıca Türkçe kökenli *пазар* Bulgarcada "pazar yeri, piyasa" demektir, haftanın günü değildir: *пазарна икономика* "piyasa ekonomisi".
 :::
+
+**Sınav ipucu:** Diyalog sorularında önceki repliğin işlevini (teşekkür, özür, selam, kutlama) belirleyin; *моля*'nın "lütfen, rica ederim, buyurun, efendim?" anlamlarının hepsini bilin. *вече / още* ayrımı zaman sorularında sık sorulur.
 
 ## 4. Tematik Söz Varlığı
 
@@ -173,6 +194,20 @@ Sınav metinleri genellikle toplum, devlet, ekonomi, bilim, çevre ve sağlık g
 | джамия / църква | cami / kilise | кола / кораб | araba / gemi |
 
 *летище* kelimesi *летя* "uçmak" kökünden, *пристанище* ise *пристан* "iskele" kökünden türemiştir; *-ище* eki "yer" bildirir (*училище* de aynı ekle, *уча* "öğrenmek" kökünden türer).
+
+:::ornek Örnek 3 — Boşluk doldurma (yer ve kurum adları)
+Влакът за Варна тръгва от централната ---- в седем часа сутринта.
+
+(Varna treni sabah saat yedide merkez … kalkıyor.)
+
+A) спирка
+B) летище
+C) аптека
+D) гара
+E) поща
+---
+Trenin kalktığı yer **tren istasyonu**dur: *гара*. A (*спирка*) otobüs ve tramvay durağıdır; B (*летище*) havalimanı, C (*аптека*) eczane, E (*поща*) postanedir. Cümlede sıfatın dişil tanımlıklı biçimi (*централната*) dişil bir isim beklendiğini de gösterir; *летище* nötr olduğu için ayrıca biçim bakımından da uymaz. Cümle: "Varna treni sabah saat yedide merkez garından kalkıyor." **Doğru cevap: D.**
+:::
 
 ### Devlet, hukuk ve güvenlik
 
@@ -294,7 +329,7 @@ Hareket fiillerinde yön, önekle verilir: *идвам / дойда* "gelmek", *
 | чист | мръсен | temiz / kirli |
 | близо | далеч | yakın / uzak (zarf) |
 
-:::ornek Örnek 2 — Zıt anlam
+:::ornek Örnek 4 — Zıt anlam
 "Този ресторант не е евтин, напротив, много е ---- ."
 
 A) скъп
@@ -305,6 +340,8 @@ E) стар
 ---
 Cümle "Bu restoran ucuz değil, aksine çok …" demektir. *напротив* "aksine" bağlacı, boşluğa *евтин* "ucuz" kelimesinin **zıt anlamlısının** geleceğini gösterir: *скъп* "pahalı". B "boş", C "küçük", D "yavaş", E "eski" anlamındadır; hiçbiri *евтин* ile karşıtlık kurmaz. **Doğru cevap: A.**
 :::
+
+**Sınav ipucu:** Tematik kelimeleri listeler hâlinde değil, kısa cümleler içinde öğrenin; boşluk doldurmada cümlenin konusu (ulaşım, sağlık, hukuk) doğru kelime alanını hemen gösterir.
 
 ## 5. Türkçe Kökenli Kelimeler ve Aldatıcı Benzerler
 
@@ -361,7 +398,7 @@ Rusça bilen ya da Rusça kaynaklardan da çalışan adaylar için şu çiftler 
 Bazı kaynaklarda *мир* için "barış ve dünya" anlamları birlikte verilir. Günümüz Bulgarcasında *мир* temel olarak **"barış"** demektir: *мирен договор* "barış antlaşması", *световен мир* "dünya barışı". **"Dünya"** için standart kelime **свят**'tır: *светът* "dünya", *по целия свят* "bütün dünyada", *световен* "dünya ile ilgili" (*Световна банка* "Dünya Bankası"). *мир*'in "dünya, evren" anlamı eski ve edebî metinlerde, kalıplaşmış birkaç ifadede kalmıştır. Çeviri sorularında "dünya" gördüğünüzde *свят*, "barış" gördüğünüzde *мир* arayın.
 :::
 
-:::ornek Örnek 3 — Aldatıcı benzer
+:::ornek Örnek 5 — Aldatıcı benzer
 "Всяка неделя ходим на пазар, за да купим пресни плодове и зеленчуци." cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?
 
 A) Her hafta pazar günü taze meyve ve sebze satın alırız.
@@ -372,6 +409,8 @@ E) Pazar günleri pazarda taze meyve ve sebze satarız.
 ---
 *Всяка неделя* "her pazar (günü)" demektir; "her hafta" olsaydı *всяка седмица* kullanılırdı (A ve D bu yüzden yanlıştır). *пазар* "pazar yeri", *за да купим* "almak için" anlamındadır. *ходим* şimdiki zaman / geniş zaman bildirir; C'deki "gittik" geçmiş zamandır. E'de *купя* "almak" yerine "satmak" verilmiştir. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** Türkçeye ya da Rusçaya benzeyen bir kelime gördüğünüzde anlamını hemen varsaymayın; aldatıcı benzerler (*булка, мир, стол*) sınavın bilinçli çeldiricileridir.
 
 ## 6. Çok Anlamlı Kelimeler
 
@@ -392,7 +431,7 @@ Bulgarcada bazı sık kelimeler bağlama göre çok farklı anlamlar kazanır. �
 | карам | (araç) sürmek; *карам се* tartışmak, azarlamak | *карам кола* araba kullanmak |
 | държа | tutmak; *държа на* önem vermek | *Държа на честността.* Dürüstlüğe önem veririm. |
 
-:::ornek Örnek 4 — Bağlama göre anlam
+:::ornek Örnek 6 — Bağlama göre anlam
 "Според прогнозата времето утре ще бъде слънчево, но студено."
 
 Bu cümlede *времето* kelimesinin anlamı aşağıdakilerden hangisidir?
@@ -405,6 +444,20 @@ E) saat
 ---
 *време* hem "zaman" hem "hava" anlamına gelir; doğru anlamı bağlam belirler. Cümlede *прогноза* "tahmin, hava tahmini", *слънчево* "güneşli" ve *студено* "soğuk" kelimeleri meteorolojik bir durumdan söz edildiğini gösterir. Cümle: "Tahmine göre yarın hava güneşli ama soğuk olacak." A ve C kelimenin öbür anlamını verir ama bağlama uymaz; "mevsim" *сезон*, "saat" *час*'tır. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 7 — Türkçeden Bulgarcaya çeviri (çok anlamlı kelimeler)
+"Haklısın, bugün hava çok güzel." cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?
+
+A) Имаш право, часът днес е много хубав.
+B) Имаш нужда, времето днес е много хубаво.
+C) Имаш право, светът днес е много хубав.
+D) Имаш право, времето днес е много хубаво.
+E) Имаш време, днес е много хубаво.
+---
+"Haklısın" kalıp olarak *Имаш право* ile, "hava" ise *време* ile karşılanır; *време* nötr olduğu için yüklem sıfatı da nötr biçimdedir (*хубаво*). A'da *час* "saat" anlamındadır. B'deki *имаш нужда* "ihtiyacın var" demektir. C'de *свят* "dünya" anlamına gelir. E "Vaktin var, bugün çok güzel" anlamındadır. Bu soru, *право* ve *време* kelimelerinin çok anlamlılığını birlikte yoklar. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Çok anlamlı kelimede doğru anlamı cümledeki yardımcı kelimeler belirler: *прогноза, слънчево* varsa *време* "hava", *нямам* varsa "vakit" anlamındadır.
 
 ## 7. Eşdizimler ve Kalıp İfadeler
 
@@ -455,7 +508,7 @@ Okuma metinlerinde paragrafın mantığını kuran bağlayıcıları bilmek, kel
 | по този начин | bu şekilde | sonuç, yöntem |
 | накрая / в заключение | sonunda / sonuç olarak | bitiriş |
 
-:::ornek Örnek 5 — Eşdizim
+:::ornek Örnek 8 — Eşdizim
 "Преди да ---- решение, правителството проведе консултации с експертите."
 
 A) направи
@@ -467,6 +520,20 @@ E) задава
 Türkçedeki "karar almak / vermek" Bulgarcada kalıplaşmış olarak **вземам / взема решение** ile karşılanır; *преди да* yapısından sonra tamamlanmış fiilin şimdiki çekimi gelir: *преди да вземе решение*. A (*направи*) "yapmak" fiilidir ve bu isimle kalıp oluşturmaz; C (*даде*) "vermek" fiilini Türkçeden kelimesi kelimesine aktarmaktır; D *обърне* "çevirmek" *внимание* ile kalıplaşır; E tamamlanmamış biçimdir ve özneyle (3. tekil) uysa da kalıba uymaz. Cümle: "Hükümet, karar almadan önce uzmanlarla istişareler yaptı." **Doğru cevap: B.**
 :::
 
+:::ornek Örnek 9 — Paragraf tamamlama (söylem bağlayıcısı)
+Градският транспорт в София се развива бързо. През последните години бяха построени нови линии на метрото. ----, много жители все още предпочитат да пътуват с кола.
+
+Parçadaki boşluğa aşağıdakilerden hangisi getirilmelidir?
+
+A) Например
+B) Освен това
+C) Затова
+D) Благодарение на това
+E) Въпреки това
+---
+İlk iki cümle toplu taşımanın geliştiğini anlatır; üçüncü cümle ise beklenenin tersine birçok kişinin hâlâ araba kullandığını söyler. Bu **beklentiye aykırılık** ilişkisi *Въпреки това* "buna rağmen" ile kurulur. A örnekleme, B ekleme, C sonuç, D olumlu sebep bildirir; hiçbiri iki fikir arasındaki çelişkiyi yansıtmaz. Parça: "Sofya'da şehir içi ulaşım hızla gelişiyor. Son yıllarda yeni metro hatları yapıldı. Buna rağmen birçok kişi hâlâ arabayla yolculuk etmeyi tercih ediyor." **Doğru cevap: E.**
+:::
+
 ### Atasözü ve deyim örnekleri
 
 Atasözleri sınavda nadiren doğrudan sorulsa da okuma parçalarında karşılaşılabilir. Aşağıdakiler Bulgarcada yaygın olarak bilinen birkaç örnektir:
@@ -474,6 +541,8 @@ Atasözleri sınavda nadiren doğrudan sorulsa da okuma parçalarında karşıla
 - *Капка по капка вир става.* "Damla damla göl olur." (Türkçedeki "Damlaya damlaya göl olur.")
 - *Бързата работа — срам за майстора.* Kelimesi kelimesine "Aceleye getirilen iş, ustanın utancıdır."; Türkçedeki "Acele işe şeytan karışır." ile benzer anlamda kullanılır.
 - *Ни лук ял, ни лук мирисал.* "Ne soğan yemiş ne soğan koklamış"; bir işle hiç ilgisi yokmuş gibi davranan kişi için söylenir.
+
+**Sınav ipucu:** Eşdizim sorularında Türkçeyi kelimesi kelimesine çevirmeyin ("karar vermek" → *вземам решение*); paragraf sorularında boşluktan önceki ve sonraki cümlenin ilişkisini adlandırıp bağlayıcıyı ona göre seçin.
 
 ## 8. Eş Anlamlılar ve Üslup Farkları
 
@@ -492,7 +561,7 @@ Bulgarcada aynı kavram için biri günlük, biri resmî iki kelime bulunabilir.
 | помагам | оказвам помощ | yardım etmek |
 | голям | значителен | büyük / önemli ölçüde |
 
-:::ornek Örnek 6 — Eş anlamlı
+:::ornek Örnek 10 — Eş anlamlı
 "Лекарят ме прегледа и ми предписа ново лекарство."
 
 Bu cümledeki *лекарят* kelimesine anlamca en yakın kelime aşağıdakilerden hangisidir?
@@ -506,7 +575,7 @@ E) учителят
 *лекар* "hekim, doktor" kelimesinin günlük dildeki eş anlamlısı *доктор*'dur; tanımlıklı ve özne olduğu için tam tanımlık alır: *докторът*. A "ilaç" (*лекарство*, aynı *лек-* kökünden ama nesne), B "eczacı", D "hasta", E "öğretmen" anlamındadır. Cümle: "Doktor beni muayene etti ve bana yeni bir ilaç yazdı." **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Anlam grubu (farklı olanı bulma)
+:::ornek Örnek 11 — Anlam grubu (farklı olanı bulma)
 Aşağıdaki kelimelerden hangisi anlam bakımından diğerlerinden farklı bir gruba girer?
 
 A) закон
@@ -517,6 +586,8 @@ E) летище
 ---
 A "kanun", B "mahkeme", C "hâkim", D "avukat" kelimeleri **hukuk ve yargı** alanına aittir. E (*летище*) ise "havalimanı" anlamındadır ve ulaşım alanına girer. Bu tür sorularda her kelimeyi ayrı ayrı Türkçeye çevirip ortak alanı bulmak en güvenli yoldur. **Doğru cevap: E.**
 :::
+
+**Sınav ipucu:** Eş anlamlı sorularında üslup farkına (resmî / günlük) dikkat edin; anlamı yakın ama kullanım alanı farklı kelimeler çeldirici olarak verilir.
 
 ## 9. Özet Tablo: Karıştırılan Kelime Çiftleri
 
@@ -547,12 +618,14 @@ A "kanun", B "mahkeme", C "hâkim", D "avukat" kelimeleri **hukuk ve yargı** al
 - **Türkçe benzeri her kelimeye güvenme:** *пазар, мерак, сарай*.
 :::
 
+**Sınav ipucu:** Karıştırılan kelime çiftlerini tablo hâlinde kendiniz yazın ve her birine bir örnek cümle ekleyin; tanıma değil kullanım hatası puan kaybettirir.
+
 ## 10. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 Kelime bilgisi; doğrudan anlam sorularında, cümle tamamlama sorularında, çeviri sorularında ve okuma parçalarında farklı biçimlerde karşınıza çıkabilir. Sınavda hangi soru tiplerinin yer aldığı için güncel ÖSYM kılavuzunu esas alın; aşağıdaki stratejiler her tip için geçerlidir.
 
 1. **Doğrudan karşılık soruları** ("… kelimesinin Türkçe karşılığı hangisidir?"). Önce kelimenin **ekine ve önekine** bakın; *-ство, -ост, -не* gibi ekler kelimenin soyut isim olduğunu, *-тел, -ник* kişi olduğunu gösterir. Şıklarda kelime türü uymayanları (isim yerine fiil, sıfat yerine kişi) eleyin.
-2. **Bağlamdan anlam soruları.** Boşluğun çevresindeki **anahtar kelimelere** odaklanın: *напротив* (aksine) zıt anlam, *и* (ve) benzer anlam, *защото* (çünkü) sebep ilişkisi bekler. Örnek 2'deki gibi bağlaç, doğru kelimenin yönünü gösterir.
+2. **Bağlamdan anlam soruları.** Boşluğun çevresindeki **anahtar kelimelere** odaklanın: *напротив* (aksine) zıt anlam, *и* (ve) benzer anlam, *защото* (çünkü) sebep ilişkisi bekler. Örnek 4'teki gibi bağlaç, doğru kelimenin yönünü gösterir.
 3. **Eşdizim soruları.** Türkçeden kelimesi kelimesine çeviri yapan şık çoğu zaman çeldiricidir: "karar vermek" *давам решение* değil, *вземам решение*'dir.
 4. **Aldatıcı benzer soruları.** Türkçeye veya Rusçaya benzeyen kelimede durup anlamını kontrol edin; özellikle *неделя, пазар, стол, мир* gibi kelimeler bilinçli tuzak olarak kullanılabilir.
 5. **Okuma parçaları.** Bilmediğiniz her kelimede takılmayın; paragrafın ana fikrini *обаче, затова, въпреки това, от една страна* gibi bağlayıcılarla çıkarın.
@@ -564,6 +637,8 @@ Kelime bilgisi; doğrudan anlam sorularında, cümle tamamlama sorularında, çe
 - İsimleri **tanımlıklı biçimiyle** öğrenin (*гарата, летището, правителството*); böylece hem cinsiyet hem tanımlık pekişir.
 - Bir **"tuzak kelimeler"** listesi tutun ve sınavdan önceki günlerde yalnızca bu listeyi tekrar edin.
 - Kısa Bulgarca haber metinleri okuyup her paragraftan beş yeni kelime çıkarın; uygulamadaki hap bilgi kartlarıyla aralıklı tekrar yapın.
+
+**Sınav ipucu:** Kelime sorularını önce çözüp zaman kazanın; emin olmadığınız şıkta kelimeyi cümleye yerleştirip Türkçe anlamın tutarlı olup olmadığını kontrol edin.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım Bulgarcanın standart söz varlığı ve yaygın kabul gören sözlük anlamları esas alınarak özgün olarak hazırlanmıştır. Türkçe kökenli kelimelerin bir kısmının üslup değeri (konuşma dili, eskicil) ve kullanım sıklığı bölgeye ve kuşağa göre değişebilir; tabloda genel eğilim verilmiştir. Baş hareketleriyle ilgili kültürel not geleneksel kullanımı yansıtır, bireysel farklılıklar görülebilir. Sınavın biçimi, soru tipleri ve uygulama esasları için güncel ÖSYM kılavuzu ve duyuruları geçerlidir. Örnek sorular sınav tarzını yansıtmak amacıyla özgün olarak yazılmıştır.

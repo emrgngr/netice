@@ -28,6 +28,8 @@ Arapça ile Türkçe arasındaki temel dizilim farkı, çevirinin en büyük gü
 
 Kısacası Arapçada **niteleyen unsurlar sonra**, Türkçede **önce** gelir. Bu bölümdeki her yapıyı öğrenirken "Türkçede nereye taşınacak?" sorusunu da sormak gerekir.
 
+**Sınav ipucu:** Cümlenin isimle mi fiille mi başladığını belirlemek, uyum ve i'râb sorularında ilk adımdır; isimle başlayan cümlede fiil özneye tam uyar.
+
 ## 2. İlgi Zamirleri (İsm-i Mevsûl)
 
 İlgi zamiri, belirli bir ismi (öncül) kendisinden sonra gelen bir yan cümleye bağlar. Bu yan cümleye **sıla** denir. Türkçede ilgi zamiri yoktur; sıla cümlesi **"-en, -an, -dığı, -acağı"** gibi sıfat-fiil ekleriyle karşılanır.
@@ -97,6 +99,8 @@ E) اللَّتَيْنِ
 ---
 Öncül الطَّالِبَيْنِ **eril ikildir** ve شَكَرْتُ fiilinin nesnesi olduğu için **mansûbdur** (ikilde -ayni). İlgi zamirleri arasında yalnızca ikil biçimler i'râba göre değişir; mansûb eril ikil için doğru biçim **اللَّذَيْنِ**'dir. B aynı zamirin merfû biçimidir; öncül özne olsaydı doğru olurdu (جَاءَ الطَّالِبَانِ اللَّذَانِ …). A tekil, D çoğul, E dişil ikildir. Sıla cümlesindeki سَاعَدَانِي fiilinin de ikil olması, öncülün ikil olduğunu doğrular. **Doğru cevap: C.**
 :::
+
+**Sınav ipucu:** İlgi zamiri yalnız belirli isimden sonra gelir; belirsiz isimden sonra ilgi zamirsiz sıfat cümlesi kurulur. Şıklarda الَّذِي / الَّتِي / الَّذِينَ arasında seçim yaparken önceki ismin cinsiyet ve sayısına, akıl dışı çoğulda ise dişil tekile (الَّتِي) bakın.
 
 ## 3. Bağlaçlar ve Geçiş İfadeleri
 
@@ -193,6 +197,8 @@ E) لٰكِنَّ
 Cümlede işsizliğin artması bir **sonuç**, yatırımların gerilemesi ise **nedendir**. Boşluktan sonra gelen تَرَاجُعِ kelimesi **mecrûrdur** ve bir isim tamlamasıdır (تَرَاجُعُ الِاسْتِثْمَارَاتِ — yatırımların gerilemesi). Mecrûr isimle neden bildiren ifade **بِسَبَبِ**'dir: "… gerilemesi yüzünden". A da neden bildirir ama ardından mansûb isim ister (لِأَنَّ الِاسْتِثْمَارَاتِ تَرَاجَعَتْ). C "-e rağmen" anlamıyla mantığı tersine çevirir. D amaç bildirir ve fiil ister. E zıtlık bildirir ve mansûb isim ister. **Doğru cevap: B.**
 :::
 
+**Sınav ipucu:** Bağlaç sorularında önce iki cümlenin ilişkisini Türkçe olarak adlandırın (neden, sonuç, zıtlık, amaç); sonra bağlacın ardından isim mi, fiil mi, mansûb isim mi geldiğine bakarak şıkları daraltın.
+
 ## 4. Şart Cümleleri
 
 Şart cümlesi iki bölümden oluşur: **şart** (koşul) ve **cevap** (sonuç). Arapçada şart edatının türü, hem fiillerin biçimini hem de koşulun gerçekleşme ihtimalini belirler.
@@ -227,6 +233,22 @@ E) عِنْدَمَا سَمِعْتُ هٰذَا الْخَبَرَ قُلْت�
 Türkçe cümle geçmişte **gerçekleşmemiş** bir koşulu anlatır ("duysaydım ama duymadım"). Arapçada bu anlam **لَوْ + mâzî** ve cevapta **لَـ + mâzî** ile verilir: لَوْ سَمِعْتُ … لَقُلْتُهُ لَكَ. A (إِذَا) ve B (إِنْ) gerçekleşmesi mümkün koşul bildirir; "duyarsam söylerim" anlamına gelir. D "bu haber olmasaydı" demektir ve anlamı değiştirir. E "duyduğumda sana söyledim" diyerek koşulu gerçekleşmiş bir olaya çevirir. **Doğru cevap: C.**
 :::
 
+:::ornek Örnek 4 — Cümle tamamlama (şart cevabı)
+إِنْ تَدْرُسْ بِجِدٍّ ----.
+
+(Ciddi çalışırsan …)
+
+A) تَنْجَحْ فِي الِامْتِحَانِ
+B) لَمْ تَنْجَحْ فِي الِامْتِحَانِ أَمْسِ
+C) تَنْجَحُونَ فِي الِامْتِحَانِ
+D) فَسَوْفَ تَرْسُبُ فِي الِامْتِحَانِ
+E) لَنْ تَنْجَحَ فِي الِامْتِحَانِ
+---
+إِنْ edatı şart ve cevaptaki muzâriyi cezm eder; özne ikinci tekil şahıs olduğundan cevap da *tencah* (başarırsın) biçiminde olmalıdır: "Ciddi çalışırsan sınavda başarırsın." B'de أَمْسِ (dün) ile geçmiş anlam şart yapısıyla çelişir. C'de şahıs ikinci çoğula kaymıştır. D dil bilgisi bakımından kurallıdır (سَوْفَ ile başlayan cevaba فَـ gelmiştir) ama "sınavda kalırsın" diyerek anlamı tersine çevirir. E'de hem anlam terstir hem de لَنْ ile başlayan cevaba gerekli olan فَـ yoktur. **Doğru cevap: A.**
+:::
+
+**Sınav ipucu:** إِنْ ve şart isimleri muzâriyi cezm eder, إِذَا etmez; لَوْ görürseniz gerçek dışı koşul ve cevapta لَـ arayın. Cevap isim cümlesi veya لَنْ / سَوْفَ ile başlıyorsa فَـ şarttır.
+
 ## 5. İstisna ve "Sadece" Anlamı
 
 İstisna, bir hükümden bir ögeyi dışarıda bırakmaktır. En sık kullanılan istisna edatı **إِلَّا**'dır; ondan sonra gelen isme **müstesnâ** denir. Müstesnânın i'râbı, cümlenin olumlu ya da olumsuz olmasına ve hükmün kapsadığı grubun söylenip söylenmemesine bağlıdır.
@@ -254,7 +276,7 @@ Bu yapı (olumsuzluk + إِلَّا) Türkçeye çoğunlukla **"sadece, yalnızc
 
 غَيْرُ ayrıca bir sıfatın başına gelerek olumsuzluk bildirir: هٰذَا الْكَلَامُ غَيْرُ صَحِيحٍ (Bu söz doğru değil), طَالِبٌ غَيْرُ مُجْتَهِدٍ (çalışkan olmayan bir öğrenci). Türkçedeki "gayriresmî, gayrimeşru" kelimeleri bu kullanımdan gelir.
 
-:::ornek Örnek 4 — Müferrağ istisna
+:::ornek Örnek 5 — Müferrağ istisna
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 لَمْ يَحْضُرِ الِاجْتِمَاعَ إِلَّا ---- .
@@ -269,6 +291,8 @@ E) بِأَحْمَدَ
 ---
 Cümle olumsuzdur ve dışarıda bırakılan grup (katılanlar) söylenmemiştir; bu bir **müferrağ istisnadır**. Bu durumda إِلَّا'dan sonraki isim, cümledeki görevine göre i'râb alır. يَحْضُرْ fiilinin öznesi yoktur; özne Ahmet'tir, dolayısıyla **merfû** olmalıdır. أَحْمَدُ gayr-i munsarif bir isimdir; tenvin almaz: **أَحْمَدُ**. A mansûb biçimdir ve tam mûceb istisnada doğru olurdu. C ve D gayr-i munsarif bir isme tenvin verdiği için yanlıştır. E'deki harf-i cer cümlenin yapısına uymaz. **Doğru cevap: B.**
 :::
+
+**Sınav ipucu:** إِلَّا'dan önceki cümle olumsuz ve eksikse (müferrağ istisna) إِلَّا'dan sonraki isim cümledeki görevine göre i'râb alır; Türkçeye "sadece, ancak" diye çevrilir.
 
 ## 6. Soru Edatları ve Olumsuzluk
 
@@ -313,7 +337,7 @@ Cümle olumsuzdur ve dışarıda bırakılan grup (katılanlar) söylenmemiştir
 
 لَسْتُ مُعَلِّمًا (Ben öğretmen değilim), لَسْنَا مُتَأَكِّدِينَ (Emin değiliz). Haber mansûb olduğu için eril sağlam çoğulda -îne, ikilde -ayni kullanılır.
 
-:::ornek Örnek 5 — لَيْسَ ve haberin i'râbı
+:::ornek Örnek 6 — لَيْسَ ve haberin i'râbı
 Aşağıdaki cümlede boş bırakılan yere hangisi getirilmelidir?
 
 لَيْسَ الْمُوَظَّفُونَ ---- عَنْ هٰذَا الْخَطَإِ.
@@ -328,6 +352,25 @@ E) مَسْؤُولَاتٍ
 ---
 لَيْسَ, kâne'nin kardeşlerindendir: ismini (الْمُوَظَّفُونَ) **merfû**, haberini **mansûb** yapar. İsim eril sağlam çoğul olduğu için haber de eril çoğul olmalıdır; eril sağlam çoğulun mansûb biçimi -îne ile biter: **مَسْؤُولِينَ**. A merfû biçimdir ve isim cümlesinde (الْمُوَظَّفُونَ مَسْؤُولُونَ) doğru olurdu, لَيْسَ'ten sonra değil. C tekil, D ikil, E dişil çoğuldur; sayı ya da cinsiyet uyumu bozulur. Ayrıca لَيْسَ isimden önce geldiği için tekil kalmıştır; bu, fiil–özne uyumu kuralının bir uygulamasıdır. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 7 — Diyalog tamamlama (soru edatı)
+Aşağıdaki diyalogda boş bırakılan yere hangisi getirilmelidir?
+
+— ----
+— أَدْرُسُ الطِّبَّ فِي جَامِعَةِ إِسْطَنْبُولَ.
+
+(— … — İstanbul Üniversitesinde tıp okuyorum.)
+
+A) مَتَى تَدْرُسُ؟
+B) أَيْنَ تَسْكُنُ؟
+C) لِمَاذَا تَأَخَّرْتَ؟
+D) كَمْ عُمْرُكَ؟
+E) مَاذَا تَدْرُسُ وَأَيْنَ؟
+---
+Cevap iki bilgi verir: okunan bölüm (tıp) ve yer (İstanbul Üniversitesi). Bu iki bilgiyi birlikte isteyen soru "Ne ve nerede okuyorsun?" (*mâzâ tedrusu ve eyne*) sorusudur; fiilden önce gelen "ne" için مَاذَا kullanıldığına dikkat edin. A zaman (ne zaman), B oturulan yer, C neden, D yaş sorar; cevaptaki bilgilerle örtüşmez. Diyalog sorularında cevap cümlesindeki her bilgi parçasının soruda karşılığı olup olmadığını kontrol edin. **Doğru cevap: E.**
+:::
+
+**Sınav ipucu:** Diyalog sorularında cevap cümlesindeki bilgi türü (zaman, yer, sayı, neden) hangi soru edatının seçileceğini belirler; كَمْ'den sonra tekil mansûb isim geldiğini unutmayın.
 
 ## 7. Mansûb Tamamlayıcılar ve Özel Kalıplar
 
@@ -364,6 +407,22 @@ Okuma metinlerinde ve çeviri sorularında sık karşılaşılan, cümleyi tamam
 | وَفْقًا لِـ / حَسَبَ | -e göre (kaynak) | وَفْقًا لِلدِّرَاسَةِ — araştırmaya göre |
 | عَلَى الرَّغْمِ مِنْ أَنَّ | -mesine rağmen | — |
 | لَيْسَ … فَحَسْبُ بَلْ | sadece … değil, aynı zamanda | — |
+
+:::ornek Örnek 8 — Boşluk doldurma (hâl)
+دَخَلَ الطِّفْلُ الْبَيْتَ ----.
+
+(Çocuk eve gülerek girdi.)
+
+A) ضَاحِكٌ
+B) الضَّاحِكَ
+C) ضَاحِكٍ
+D) ضَاحِكًا
+E) ضَحِكَ
+---
+"Gülerek" ifadesi öznenin eylem sırasındaki durumunu bildirir; bu ögeye **hâl** denir. Hâl genellikle **belirsiz ve mansûb** bir ism-i fâildir: *dâhiken*. A merfûdur ve cümleyi "Çocuk eve girdi, (o) gülen biridir" gibi anlamsız bir yapıya çevirir. B el'li olduğu için hâl olamaz; yalnız الْبَيْتَ kelimesinin sıfatı gibi okunabilir ve "gülen eve girdi" gibi anlamsız bir ifade ortaya çıkar. C mecrûrdur ve önünde harf-i cer yoktur. E mâzî fiildir ("güldü"); vâv-ı hâliye ya da قَدْ olmadan bu konumda hâl cümlesi kurmaz. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Cümle tamamlanmış görünüyor ama boşluk "nasıl?" sorusuna cevap veriyorsa belirsiz ve mansûb bir hâl arayın; "neden?" sorusuna cevap veriyorsa mef'ûl li-ecli düşünün.
 
 ## 8. YDS/YÖKDİL Kelime Alanları
 
@@ -434,9 +493,27 @@ YDS ve YÖKDİL Arapça sınavlarında kelime soruları doğrudan anlam, eş anl
 
 Eş anlamlı gruplar: بَدَأَ = شَرَعَ فِي (başladı); أَرَادَ = رَغِبَ فِي (istedi); اِسْتَطَاعَ = تَمَكَّنَ مِنْ (-ebildi); هَدَفٌ = غَايَةٌ (amaç); سَبَبٌ = عِلَّةٌ (neden); مُهِمٌّ = هَامٌّ (önemli); حَدَثَ = وَقَعَ (meydana geldi).
 
+:::ornek Örnek 9 — Zıt anlam
+اِرْتَفَعَتْ أَسْعَارُ الْخُبْزِ هٰذَا الشَّهْرَ.
+
+(Bu ay ekmek fiyatları yükseldi.)
+
+Cümledeki اِرْتَفَعَتْ fiilinin **zıt anlamlısı** aşağıdakilerden hangisidir?
+
+A) زَادَتْ
+B) تَضَاعَفَتْ
+C) اِسْتَقَرَّتْ
+D) نَمَتْ
+E) اِنْخَفَضَتْ
+---
+اِرْتَفَعَ "yükseldi" demektir; zıddı اِنْخَفَضَ (düştü, azaldı) fiilidir. A (*zâdet*, arttı), B (*tedâafet*, iki katına çıktı) ve D (*nemet*, büyüdü) anlamca اِرْتَفَعَ'e yakındır; sınav bu tür soruda eş anlamlıları çeldirici olarak verir. C (*istekarret*, sabitlendi) bir değişimin durduğunu bildirir; artışın zıddı değil, "değişmeme" anlamıdır. **Doğru cevap: E.**
+:::
+
 :::dikkat Sık yapılan hata: Türkçedeki anlamla Arapçadaki anlamı eşitlemek
 Türkçeye geçmiş Arapça kelimelerin çoğu anlam değiştirmiştir; sınav bu farkı bilinçli olarak çeldirici yapar. جَامِعَةٌ "cami" değil **üniversite**dir (cami: جَامِعٌ / مَسْجِدٌ). حُكُومَةٌ **hükümet**tir; mahkeme مَحْكَمَةٌ'dir. مَكْتَبٌ "mektep, okul" değil **büro, masa**dır; okul مَدْرَسَةٌ'dir. جَرِيدَةٌ **gazete**dir, "ceride" değil. مُعَلِّمٌ öğretmen, عَالِمٌ ise bilgindir. Kelimenin Türkçedeki hâline güvenmek yerine Arapça bağlamdaki anlamını esas alın.
 :::
+
+**Sınav ipucu:** Kelime sorularında eş anlamlılar zıt anlam sorusunda, zıt anlamlılar eş anlam sorusunda çeldirici olarak verilir; soru kökündeki "zıt" ve "en yakın" ifadelerinin altını çizin.
 
 ## 9. Çeviri Stratejisi: Uzun Cümleyi Çözümleme
 
@@ -452,7 +529,7 @@ YDS/YÖKDİL çeviri sorularında doğru şıkkı bulmanın en güvenilir yolu, 
 
 Çeviri şıklarını karşılaştırırken şu ayrıntılara bakın: **zaman** (سَتَتَّخِذُ gelecek), **belirlilik** (إِجْرَاءَاتٍ belirsiz: "bazı/yeni önlemler"), **etken–edilgen**, **olumsuzluk ve "sadece"** (لَا … إِلَّا), **karşılaştırma** (أَفْعَلُ مِنْ) ve **ilgi zamirinin hangi isme bağlandığı**. Çeldirici şıklar çoğu zaman bu unsurlardan yalnızca birini değiştirir.
 
-:::ornek Örnek 6 — Arapçadan Türkçeye çeviri
+:::ornek Örnek 10 — Arapçadan Türkçeye çeviri
 Aşağıdaki cümlenin Türkçesi hangisidir?
 
 لَا يَسْتَطِيعُ الْإِنْسَانُ أَنْ يَعِيشَ دُونَ الْمَاءِ إِلَّا أَيَّامًا قَلِيلَةً.
@@ -466,6 +543,8 @@ E) İnsan, suyun az olduğu günlerde yaşayamaz.
 Cümlede **olumsuzluk + إِلَّا** yapısı vardır; bu yapı "ancak, sadece" anlamı verir. لَا يَسْتَطِيعُ … أَنْ يَعِيشَ "yaşayamaz", دُونَ الْمَاءِ "su olmadan, susuz", إِلَّا أَيَّامًا قَلِيلَةً "birkaç gün dışında" demektir; birleşince "İnsan susuz ancak birkaç gün yaşayabilir." A'da يَسْتَطِيعُ "istemek" diye yanlış çevrilmiştir (istemek: يُرِيدُ). B'de دُونَ "ile birlikte" diye ters çevrilmiştir. D ve E cümlede bulunmayan "giderek azalma" ve "suyun az olduğu günler" anlamlarını ekler. **Doğru cevap: C.**
 :::
 
+**Sınav ipucu:** Uzun cümlede önce ana fiili ve öznesini, sonra bağlaçla bağlanan yan cümleleri ayırın; şıklarda zaman ve olumsuzluk farkı en sık kullanılan tuzaktır.
+
 ## 10. Okuma Parçası Soruları
 
 Okuma sorularında metin genellikle kısa bir haber, bilimsel bilgi ya da günlük hayat anlatısıdır. Soru kökleri "metne göre hangisi doğrudur / söylenemez", "metnin ana fikri nedir", "altı çizili zamir neye döner" biçimindedir. Strateji şöyledir:
@@ -475,7 +554,7 @@ Okuma sorularında metin genellikle kısa bir haber, bilimsel bilgi ya da günl�
 3. **Zamirlerin** (ـهُ ، ـهَا ، ـهُمْ) hangi isme döndüğünü cinsiyet ve sayıya bakarak belirleyin; akıl dışı çoğula ـهَا ile dönüldüğünü unutmayın.
 4. Şıklarda metindeki kelimelerin aynen tekrarlandığı ama anlamın değiştirildiği tuzaklara dikkat edin.
 
-:::ornek Örnek 7 — Okuma parçası
+:::ornek Örnek 11 — Okuma parçası
 تَعْتَمِدُ كَثِيرٌ مِنَ الدُّوَلِ عَلَى النِّفْطِ مَصْدَرًا رَئِيسِيًّا لِلطَّاقَةِ، لٰكِنَّ الْعُلَمَاءَ يُحَذِّرُونَ مِنْ أَنَّ هٰذَا الْمَصْدَرَ سَيَنْفَدُ يَوْمًا مَا، كَمَا أَنَّهُ يُسَبِّبُ تَلَوُّثَ الْبِيئَةِ. لِذٰلِكَ بَدَأَتْ دُوَلٌ عَدِيدَةٌ تَسْتَثْمِرُ فِي الطَّاقَةِ الشَّمْسِيَّةِ وَطَاقَةِ الرِّيَاحِ.
 
 Bu metne göre aşağıdakilerden hangisi söylenebilir?
@@ -488,6 +567,22 @@ E) Bilim insanları güneş enerjisinin yakında tükeneceğini söylemektedir.
 ---
 Metin şunu söyler: Birçok ülke enerjide petrole dayanır; **ama** (لٰكِنَّ) bilim insanları bu kaynağın bir gün tükeneceği ve çevreyi kirlettiği konusunda uyarır; **bu yüzden** (لِذٰلِكَ) birçok ülke güneş ve rüzgâr enerjisine yatırım yapmaya başlamıştır. B bu neden–sonuç ilişkisini doğru özetler. A ve E metindeki "tükenme" bilgisini yanlış kaynağa bağlar ya da tersine çevirir. C kirliliği yanlış kaynağa yükler. D, metindeki "تَعْتَمِدُ" (dayanır) bilgisiyle çelişir. **Doğru cevap: B.**
 :::
+
+:::ornek Örnek 12 — Anlamı bozan cümle
+(I) يُعَدُّ الْمَاءُ أَسَاسَ الْحَيَاةِ عَلَى الْأَرْضِ. (II) وَهُوَ يُشَكِّلُ الْجُزْءَ الْأَكْبَرَ مِنْ جِسْمِ الْإِنْسَانِ. (III) لِذٰلِكَ يَنْصَحُ الْأَطِبَّاءُ بِشُرْبِ كَمِّيَّةٍ كَافِيَةٍ مِنْهُ كُلَّ يَوْمٍ. (IV) وَتَقَعُ مَدِينَةُ الْقَاهِرَةِ عَلَى ضِفَافِ نَهْرِ النِّيلِ. (V) كَمَا أَنَّ قِلَّةَ الْمَاءِ فِي الْجِسْمِ تُسَبِّبُ التَّعَبَ وَالصُّدَاعَ.
+
+Yukarıdaki parçada numaralanmış cümlelerden hangisi anlam akışını **bozmaktadır**?
+
+A) I
+B) II
+C) III
+D) IV
+E) V
+---
+Parçanın konusu suyun insan sağlığı için önemidir: I genel yargıyı verir, II suyun vücuttaki payını belirtir, III bundan bir sonuç çıkarır (لِذٰلِكَ, bu yüzden), V ise كَمَا أَنَّ (ayrıca) ile susuzluğun zararlarını ekler. IV'te Kahire'nin Nil kıyısında bulunduğu söylenir; bilgi doğrudur ama paragrafın konusuyla ilgisizdir. Bu soru tipinde bağlaçlar (لِذٰلِكَ ، كَمَا أَنَّ) akışı izlemenin en güvenilir ipucudur; konusu farklı olan cümle, "su" kelimesini içermese bile çoğunlukla cevaptır. **Doğru cevap: D.**
+:::
+
+**Sınav ipucu:** Anlamı bozan cümle sorularında her cümleyi önceki ve sonraki cümleyle bağlacı üzerinden okuyun; konu dışı cümle çoğu zaman doğru bir bilgi verse de paragrafın ana fikrine hizmet etmez.
 
 ## 11. Özet Tablo
 
@@ -521,6 +616,8 @@ Metin şunu söyler: Birçok ülke enerjide petrole dayanır; **ama** (لٰكِ�
 - **Çeviride niteleyen öne:** ilgi cümlesi ve sıfat Türkçede ismin önüne geçer.
 :::
 
+**Sınav ipucu:** Tablodaki her yapıyı bir örnek cümleyle tekrar edin; özellikle أَنَّ / إِنَّ / أَنْ ve إِنْ / إِذَا / لَوْ üçlüleri sınavda en çok karışan gruplardır.
+
 ## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 ### En sık karşılaşılan soru tipleri
@@ -538,6 +635,8 @@ Metin şunu söyler: Birçok ülke enerjide petrole dayanır; **ama** (لٰكِ�
 - Her gün kısa bir Arapça haber metni okuyup içindeki ilgi zamirlerini, şart edatlarını ve bağlaçları işaretleyin; ardından metni Türkçeye çevirin.
 - Ekonomi, siyaset, sağlık, eğitim ve çevre alanlarında her hafta yirmi yeni kelime öğrenin; kelimeleri kök–kalıp bilgisiyle gruplayın (ör. ع ل م: عِلْمٌ ، عَالِمٌ ، تَعْلِيمٌ ، مَعْلُومَاتٌ).
 - Çözdüğünüz her çeviri sorusunda yanlış şıkların hangi unsuru değiştirdiğini not edin; çeldirici türlerini tanımak, sınavda hız kazandırır.
+
+**Sınav ipucu:** Zaman yönetimi için önce kelime ve boşluk doldurma sorularını, sonra çeviri ve en son okuma parçalarını çözün; okuma sorularında önce soru kökünü okuyun.
 
 :::dayanak Kaynak ve dayanak
 Bu anlatım, klasik Arap nahiv geleneğinde genel kabul gören kurallar (ism-i mevsûl, atıf, nevâsıh, şart, istisna, hâl, temyiz, mef'ûller, taaccüp ve nidâ) ile ÖSYM'nin YDS ve YÖKDİL Arapça sınavlarının kelime, dil bilgisi, cümle tamamlama, çeviri ve okuma odaklı soru yapısı esas alınarak özgün olarak hazırlanmıştır. Örnek sorular ve okuma metni özgündür. Okunuşlar sadeleştirilmiş transkripsiyonla verilmiştir. Bazı ayrıntılarda (ör. tam menfî istisnada bedel tercihi, إِذَا'nın cezm etmemesi, modern basın dilindeki bağlaç kullanımları) gramer kitapları arasında terminoloji ve tercih farkları bulunabilir.
