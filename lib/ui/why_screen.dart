@@ -472,15 +472,33 @@ class _CompareTable extends StatelessWidget {
   }
 }
 
-class _PriceCard extends StatelessWidget {
+/// Fiyat karşılaştırması. Pro fiyatı Pro ekranıyla aynı kaynaktan gelir:
+/// önce önerilen fiyat, mağaza fiyatı okununca mağazadaki fiyat (davet
+/// indirimi uygulandıysa indirimli fiyat). Böylece iki sayfa farklı fiyat
+/// yazmaz.
+class _PriceCard extends StatefulWidget {
   const _PriceCard();
+
+  @override
+  State<_PriceCard> createState() => _PriceCardState();
+}
+
+class _PriceCardState extends State<_PriceCard> {
+  late List<ProPlan> _plans = ProService.plansFor(DateTime.now(), invite: ProService.instance.inviteApplied);
+
+  @override
+  void initState() {
+    super.initState();
+    ProService.instance.plans().then((p) {
+      if (mounted && p.isNotEmpty) setState(() => _plans = p);
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.68);
-    final plans = ProService.fallbackPlans;
-    final yearly = plans.first;
+    final yearly = _plans.firstWhere((p) => p.id == proYearlyId, orElse: () => _plans.first);
     final items = [
       (tr('Netice'), tr('Okuma ücretsiz · Pro {0}', [yearly.price]), yearly.note, true),
       (
