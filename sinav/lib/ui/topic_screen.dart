@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import '../core/models.dart';
 import 'hap_screen.dart';
 import 'library_screen.dart';
@@ -23,6 +24,8 @@ class TopicScreen extends StatelessWidget {
     final c = context.c;
     final s = Content.subjectOfTopic(topic.id);
     final read = p.readTopics.contains(topic.id);
+    final questions = validQuestions(topic.questions);
+    final removed = MevzuatService.instance.removedIn(topic);
     return Scaffold(
       appBar: AppBar(title: Text(s?.name ?? tr('Konu')), actions: [
         IconButton(tooltip: tr('Podcast olarak dinle'), onPressed: () => makePodcast(context, topic: topic), icon: const Icon(Icons.headphones_rounded)),
@@ -68,6 +71,21 @@ class TopicScreen extends StatelessWidget {
               ),
           ]),
         ),
+        if (removed > 0) ...[
+          const SizedBox(height: 14),
+          Container(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+            decoration: BoxDecoration(color: c.warn.withValues(alpha: .14), borderRadius: BorderRadius.circular(14)),
+            child: Row(children: [
+              Icon(Icons.gavel_rounded, color: c.warn, size: 20),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(tr('Mevzuat değişikliği nedeniyle {0} soru kaldırıldı.', [removed]),
+                    style: TextStyle(color: c.ink, fontSize: 13.5, fontWeight: FontWeight.w600)),
+              ),
+            ]),
+          ),
+        ],
         const SizedBox(height: 22),
         if (!read)
           FilledButton.icon(
@@ -93,14 +111,16 @@ class TopicScreen extends StatelessWidget {
           const SizedBox(width: 10),
           Expanded(
             child: (read ? FilledButton.icon : OutlinedButton.icon)(
-              onPressed: () {
-                p.markTopicRead(topic.id);
-                Navigator.of(context).push(MaterialPageRoute(
-                  builder: (_) => QuizScreen(title: topic.title, examId: p.activeExam, questions: topic.questions, mode: QuizMode.practice),
-                ));
-              },
+              onPressed: questions.isEmpty
+                  ? null
+                  : () {
+                      p.markTopicRead(topic.id);
+                      Navigator.of(context).push(MaterialPageRoute(
+                        builder: (_) => QuizScreen(title: topic.title, examId: p.activeExam, questions: questions, mode: QuizMode.practice),
+                      ));
+                    },
               icon: const Icon(Icons.quiz_outlined),
-              label: Text(tr('{0} soru çöz', [topic.questions.length])),
+              label: Text(tr('{0} soru çöz', [questions.length])),
             ),
           ),
         ]),

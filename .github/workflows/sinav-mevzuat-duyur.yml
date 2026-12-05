@@ -1,0 +1,94 @@
+name: Mevzuat değişikliğini duyur
+
+# Netice Sınav'daki "Mevzuat güncellemesi" kartı reklamlar dalındaki
+# surum/mevzuat.json dosyasını okur. Bu iş akışı listeye yeni bir değişiklik
+# ekler (aynı kimlik varsa günceller). "gecersiz" alanındaki sorular uygulamada
+# testlerden, denemelerden ve pratikten kaldırılır.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Kimlik (ör. 2026-12-anayasa-degisikligi)'
+        required: true
+      baslik:
+        description: 'Başlık'
+        required: true
+      metin:
+        description: 'Açıklama (kartta kısaltılır, Ayrıntı''da tamamı)'
+        required: true
+      konular:
+        description: 'Etkilenen konu kimlikleri, virgülle (ör. vat_anayasa,vat_yasama)'
+        required: false
+      gecersiz:
+        description: 'Kaldırılacak soru kimlikleri, virgülle (ör. q_vat_12,q_vat_15)'
+        required: false
+      kaynak:
+        description: 'Kaynak bağlantısı (Resmî Gazete vb., https://...)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: surum-json
+  cancel-in-progress: false
+
+jobs:
+  duyur:
+    runs-on: ubuntu-latest
+    steps:
+      - name: reklamlar dalını al
+        run: |
+          git clone --depth 1 --branch reklamlar "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" d \
+            || { git init -q -b reklamlar d; cd d; git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"; }
+      - name: mevzuat.json yaz
+        working-directory: d
+        env:
+          M_ID: ${{ inputs.id }}
+          M_BASLIK: ${{ inputs.baslik }}
+          M_METIN: ${{ inputs.metin }}
+          M_KONULAR: ${{ inputs.konular }}
+          M_GECERSIZ: ${{ inputs.gecersiz }}
+          M_KAYNAK: ${{ inputs.kaynak }}
+        run: |
+          mkdir -p surum
+          python3 - <<'PY'
+          import json, os, re, datetime
+          p = 'surum/mevzuat.json'
+          d = json.load(open(p)) if os.path.exists(p) else {}
+          lst = d.get('guncellemeler')
+          if not isinstance(lst, list):
+              lst = []
+          e = lambda k: os.environ.get(k, '').strip()
+          liste = lambda k: [x.strip() for x in e(k).split(',') if x.strip()]
+          mid = e('M_ID')
+          if not re.fullmatch(r'[0-9A-Za-z_.-]+', mid):
+              raise SystemExit(f'geçersiz kimlik {mid!r} (harf, rakam, - _ .)')
+          kaynak = e('M_KAYNAK')
+          if kaynak and not kaynak.startswith('https://'):
+              raise SystemExit('kaynak https:// ile başlamalı')
+          yeni = {
+              'id': mid,
+              'tarih': datetime.date.today().isoformat(),
+              'baslik': e('M_BASLIK'),
+              'metin': e('M_METIN'),
+              'konular': liste('M_KONULAR'),
+              'gecersizSorular': liste('M_GECERSIZ'),
+              'kaynak': kaynak,
+          }
+          lst = [x for x in lst if not (isinstance(x, dict) and x.get('id') == mid)] + [yeni]
+          d['guncellemeler'] = lst
+          d['guncellendi'] = datetime.date.today().isoformat()
+          json.dump(d, open(p, 'w'), indent=1, ensure_ascii=False)
+          print(json.dumps(yeni, indent=1, ensure_ascii=False))
+          PY
+      - name: Gönder
+        working-directory: d
+        env:
+          M_ID: ${{ inputs.id }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add surum/mevzuat.json
+          git commit -q -m "Mevzuat duyurusu: $M_ID" || { echo "değişiklik yok"; exit 0; }
+          git push -q origin HEAD:reklamlar

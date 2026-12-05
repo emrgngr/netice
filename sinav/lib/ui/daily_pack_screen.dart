@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
 import 'hap_screen.dart';
@@ -40,7 +41,7 @@ class _DailyPackScreenState extends State<DailyPackScreen> {
     final haps = Content.hapsOf(p.activeExam).where((h) => !p.knownHaps.contains(h.id)).toList();
     final allHaps = haps.isEmpty ? Content.hapsOf(p.activeExam) : haps;
     final hap = allHaps.isEmpty ? null : allHaps[rnd.nextInt(allHaps.length)];
-    final qs = Content.questionsOf(p.activeExam)..shuffle(rnd);
+    final qs = validQuestions(Content.questionsOf(p.activeExam))..shuffle(rnd);
     final wrong = p.wrongBook.keys.map(Content.question).whereType<Question>().where((q) => qs.any((x) => x.id == q.id)).toList();
     final review = wrong.isNotEmpty ? wrong[rnd.nextInt(wrong.length)] : null;
     final three = qs.where((q) => q.id != review?.id).take(3).toList();

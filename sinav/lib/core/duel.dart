@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'content.dart';
+import 'mevzuat.dart';
 import 'models.dart';
 
 /// 10 soruluk düello. Sunucu gerekmez: aynı kodu giren iki kişi aynı soruları
@@ -25,7 +26,7 @@ class Duel {
 
   /// Düellonun soruları: sınavın sorularından tohuma göre karıştırılıp seçilir.
   List<Question> questions() {
-    final all = Content.questionsOf(examId)..sort((a, b) => a.id.compareTo(b.id));
+    final all = validQuestions(Content.questionsOf(examId))..sort((a, b) => a.id.compareTo(b.id));
     all.shuffle(math.Random(seed));
     return all.take(size).toList();
   }

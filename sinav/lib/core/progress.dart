@@ -200,6 +200,15 @@ class Progress extends ChangeNotifier {
   int duelsPlayed = 0;
   int duelsWon = 0;
 
+  /// "Bu sürümde yenilikler" penceresi için son görülen uygulama sürümü (ilk kurulumda null).
+  String? lastSeenVersion;
+
+  /// "Yeni sürüm hazır" kartını kapattığı sürüm (sonraki sürümde kart yine çıkar).
+  String? dismissedUpdate;
+
+  /// "Anladım" denen mevzuat güncellemeleri.
+  final Set<String> mevzuatSeen = {};
+
   /// Yeni kazanılan rozetler (ekranda kutlama için bir kez gösterilir).
   final List<BadgeDef> newBadges = [];
 
@@ -520,6 +529,20 @@ class Progress extends ChangeNotifier {
     _changed();
   }
 
+  void markVersionSeen(String v) {
+    lastSeenVersion = v;
+    _changed();
+  }
+
+  void dismissUpdate(String v) {
+    dismissedUpdate = v;
+    _changed();
+  }
+
+  void markMevzuatSeen(String id) {
+    if (mevzuatSeen.add(id)) _changed();
+  }
+
   void duelFinished({required bool won}) {
     duelsPlayed++;
     if (won) duelsWon++;
@@ -728,6 +751,9 @@ class Progress extends ChangeNotifier {
         'packs': dailyPacks.toList(),
         'duels': duelsPlayed,
         'duelsWon': duelsWon,
+        'seenVersion': lastSeenVersion,
+        'dismissedUpdate': dismissedUpdate,
+        'mevzuatSeen': mevzuatSeen.toList(),
       };
 
   void fromJson(Map m) {
@@ -824,6 +850,11 @@ class Progress extends ChangeNotifier {
       ..addAll(strs(m['packs']));
     duelsPlayed = (m['duels'] as num?)?.toInt() ?? 0;
     duelsWon = (m['duelsWon'] as num?)?.toInt() ?? 0;
+    lastSeenVersion = m['seenVersion'] as String?;
+    dismissedUpdate = m['dismissedUpdate'] as String?;
+    mevzuatSeen
+      ..clear()
+      ..addAll(strs(m['mevzuatSeen']));
   }
 }
 

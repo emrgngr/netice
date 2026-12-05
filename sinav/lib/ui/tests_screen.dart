@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import 'quiz_screen.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
@@ -22,7 +23,7 @@ class TestsScreen extends StatelessWidget {
     final p = ProgressScope.of(context);
     final c = context.c;
     final exam = p.exam;
-    final all = Content.questionsOf(exam.id);
+    final all = validQuestions(Content.questionsOf(exam.id));
     final history = p.results.where((r) => r.examId == exam.id).toList().reversed.toList();
     final full = history.where((r) => r.full).toList();
     return Scaffold(
@@ -113,7 +114,7 @@ class TestsScreen extends StatelessWidget {
                       builder: (_) => QuizScreen(
                         title: tr('{0} testi', [s.name]),
                         examId: exam.id,
-                        questions: [for (final t in s.topics) ...t.questions],
+                        questions: validQuestions([for (final t in s.topics) ...t.questions]),
                         mode: QuizMode.practice,
                       ),
                     )),
@@ -121,7 +122,7 @@ class TestsScreen extends StatelessWidget {
                       Container(width: 10, height: 36, decoration: BoxDecoration(color: Color(s.color), borderRadius: BorderRadius.circular(6))),
                       const SizedBox(width: 12),
                       Expanded(child: Text(s.name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
-                      Text(tr('{0} soru', [s.topics.fold<int>(0, (a, t) => a + t.questions.length)]), style: TextStyle(color: c.sub)),
+                      Text(tr('{0} soru', [validQuestions([for (final t in s.topics) ...t.questions]).length]), style: TextStyle(color: c.sub)),
                       const SizedBox(width: 6),
                       Icon(Icons.chevron_right_rounded, color: c.mute),
                     ]),

@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/vocab.dart';
 import 'ai_screens.dart';
@@ -26,10 +27,10 @@ List<Question> myExamQuestions(BuildContext context) {
   for (final id in p.wrongBook.keys) {
     final q = Content.question(id);
     final t = Content.topicOfQuestion(id);
-    if (q != null && t != null && Content.topicsOf(p.activeExam).contains(t)) out.add(q);
+    if (q != null && t != null && MevzuatService.instance.isValid(q) && Content.topicsOf(p.activeExam).contains(t)) out.add(q);
   }
   for (final t in p.weakTopics(p.activeExam)) {
-    for (final q in t.questions) {
+    for (final q in validQuestions(t.questions)) {
       if (!out.contains(q)) out.add(q);
     }
   }

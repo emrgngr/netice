@@ -5,6 +5,7 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 
 import '../core/content.dart';
+import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
 import 'ai_screens.dart';
@@ -64,7 +65,12 @@ class QuizScreen extends StatefulWidget {
 }
 
 class _QuizScreenState extends State<QuizScreen> {
-  late final List<int?> answers = List.filled(widget.questions.length, null);
+  /// Mevzuat değişikliğiyle kaldırılan sorular çıkarılır (hepsi kaldırıldıysa liste olduğu gibi kalır).
+  late final List<Question> questions = () {
+    final v = validQuestions(widget.questions);
+    return v.isEmpty ? widget.questions : v;
+  }();
+  late final List<int?> answers = List.filled(questions.length, null);
   final Set<int> revealed = {};
   int i = 0;
   int seconds = 0;
@@ -98,7 +104,7 @@ class _QuizScreenState extends State<QuizScreen> {
     if (practice && revealed.contains(i)) return;
     setState(() => answers[i] = answers[i] == o && !practice ? null : o);
     if (practice) {
-      final q = widget.questions[i];
+      final q = questions[i];
       ProgressScope.read(context).answer(q, o == q.answer);
       setState(() => revealed.add(i));
     }
@@ -130,8 +136,8 @@ class _QuizScreenState extends State<QuizScreen> {
     final p = ProgressScope.read(context);
     var correct = 0, wrong = 0;
     final bySubject = <String, List<int>>{};
-    for (var k = 0; k < widget.questions.length; k++) {
-      final q = widget.questions[k];
+    for (var k = 0; k < questions.length; k++) {
+      final q = questions[k];
       final a = answers[k];
       final t = Content.topicOfQuestion(q.id);
       final s = t == null ? tr('Diğer') : (Content.subjectOfTopic(t.id)?.name ?? tr('Diğer'));
@@ -152,7 +158,7 @@ class _QuizScreenState extends State<QuizScreen> {
       date: DateTime.now(),
       examId: widget.examId,
       title: widget.title,
-      total: widget.questions.length,
+      total: questions.length,
       correct: correct,
       wrong: wrong,
       seconds: seconds,
@@ -170,15 +176,15 @@ class _QuizScreenState extends State<QuizScreen> {
     await AdInterstitial.maybeShow(context, AdPage.result);
     if (!mounted) return;
     Navigator.of(context).pushReplacement(MaterialPageRoute(
-      builder: (_) => ResultScreen(result: r, questions: widget.questions, answers: List.of(answers)),
+      builder: (_) => ResultScreen(result: r, questions: questions, answers: List.of(answers)),
     ));
   }
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    final q = widget.questions[i];
-    final n = widget.questions.length;
+    final q = questions[i];
+    final n = questions.length;
     final shown = practice && revealed.contains(i);
     final left = widget.timeLimit == null ? null : widget.timeLimit! - seconds;
     return Scaffold(
@@ -222,7 +228,7 @@ class _QuizScreenState extends State<QuizScreen> {
                     Color bg = c.card;
                     Color fg = c.sub;
                     if (practice && revealed.contains(k)) {
-                      final ok = a == widget.questions[k].answer;
+                      final ok = a == questions[k].answer;
                       bg = ok ? c.em : c.bad;
                       fg = Colors.white;
                     } else if (a != null) {
