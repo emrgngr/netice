@@ -17,8 +17,8 @@ import 'package:netice_sinav/core/ai.dart';
 import 'package:netice_sinav/core/community.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/progress.dart';
-import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/ai_screens.dart';
+import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:netice_sinav/ui/calendar_screen.dart';
 import 'package:netice_sinav/ui/collection_screen.dart';
 import 'package:netice_sinav/ui/community_screens.dart';
@@ -177,6 +177,7 @@ void main() {
         _yer = '${d}_sinav_secimi_$m';
         await _ac(tester, app(p, night, const Shell()), size);
         ExamPicker.open(tester.element(find.byType(Shell)));
+        await tester.pump();
         await tester.pump(const Duration(milliseconds: 800));
         _al(tester);
         if (d != 'kucuk') await _gor(tester, _yer);
@@ -219,22 +220,70 @@ void main() {
       }
     }
 
-    // Sınav seçimi: tek sınav kalınca kaldırma.
+    // Sınav seçimi: tek sınav kalınca kaldırma reddedilir, ikinci sınav eklenince kaldırılabilir.
     {
       final p = demoProgress();
       p.finishOnboarding(selected: ['yds'], active: 'yds');
-      _yer = 'tek_sinav_kaldir';
-      await _ac(tester, app(p, false, const Shell()), tel);
-      ExamPicker.open(tester.element(find.byType(Shell)));
-      await tester.pump(const Duration(milliseconds: 800));
-      final cb = find.byWidgetPredicate((w) => w is Checkbox && w.value == true);
-      await tester.ensureVisible(cb.first);
-      await tester.pump();
-      await tester.tap(cb.first);
-      await tester.pump(const Duration(milliseconds: 600));
-      _al(tester);
-      _not('tek sınav kaldırma sonrası seçili: ${p.exams}');
-      await _gor(tester, 'tek_sinav_kaldir');
+      final r1 = p.toggleExam('yds');
+      p.toggleExam('kpss_lisans');
+      final r2 = p.toggleExam('yds');
+      _not('tek sınav: kaldırma=$r1 (false olmalı); ikinci eklendikten sonra kaldırma=$r2, seçili=${p.exams}, ana=${p.activeExam}');
+    }
+
+    // Menüden ve araç sayfalarından açılan her sayfa.
+    Future<void> gez(String ad, Widget Function() kok, {Future<void> Function()? hazirla, Finder? icinde}) async {
+      for (final night in [false, true]) {
+        final m = night ? 'gece' : 'gunduz';
+        var i = 0;
+        while (i < 90) {
+          final p = demoProgress();
+          await _ac(tester, app(p, night, kok()), tel);
+          if (hazirla != null) {
+            await hazirla();
+            await tester.pump(const Duration(milliseconds: 700));
+          }
+          final hedef = find.descendant(of: icinde ?? find.byType(MaterialApp), matching: find.byWidgetPredicate((w) => w is InkWell && w.onTap != null, skipOffstage: false), skipOffstage: false);
+          final n = hedef.evaluate().length;
+          if (i >= n) break;
+          _yer = 'gez_${ad}_${i}_$m';
+          File('build/denetim/son_yer.txt').writeAsStringSync(_yer);
+          try {
+            await tester.ensureVisible(hedef.at(i));
+            await tester.pump(const Duration(milliseconds: 300));
+            await tester.tapAt(tester.getCenter(hedef.at(i)));
+            await tester.pump(const Duration(milliseconds: 700));
+            _al(tester);
+            await tester.pump(const Duration(milliseconds: 700));
+            _al(tester);
+            if (!night) await _gor(tester, _yer);
+          } catch (x) {
+            _hatalar.add('[$_yer] ÇÖKTÜ: ${'$x'.split('\n').first}');
+          }
+          i++;
+        }
+        _not('$ad/$m: $i öğe denendi');
+      }
+    }
+
+    await gez('menu', () => const Shell(), hazirla: () async {
+      AppMenuDrawer.open(tester.element(find.byType(Shell)));
+    }, icinde: find.byType(AppMenuDrawer, skipOffstage: false));
+    await gez('araclar', () => const ToolsScreen());
+    await gez('guvenlik', () => const SecurityScreen());
+    await gez('topluluk', () => const CommunityScreen());
+    for (final night in [false, true]) {
+      for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
+        _yer = '${d}_arama_${night ? 'gece' : 'gunduz'}';
+        await _ac(tester, app(demoProgress(), night, const SearchScreen(query: 'osmanlı')), size);
+        await _gor(tester, _yer);
+        _yer = '${d}_menu_${night ? 'gece' : 'gunduz'}';
+        await _ac(tester, app(demoProgress(), night, const Shell()), size);
+        AppMenuDrawer.open(tester.element(find.byType(Shell)));
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 800));
+        _al(tester);
+        await _gor(tester, _yer);
+      }
     }
 
     Community.client = null;

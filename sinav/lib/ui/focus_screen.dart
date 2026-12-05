@@ -47,15 +47,7 @@ class _FocusScreenState extends State<FocusScreen> {
           if (rooms.length > 1)
             Wrap(spacing: 6, children: [
               for (final r in rooms)
-                ChoiceChip(
-                  label: Text(r.$2),
-                  selected: room == r.$1,
-                  showCheckmark: false,
-                  color: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? const Color(0xFF059669) : Colors.white.withValues(alpha: .12)),
-                  side: BorderSide.none,
-                  labelStyle: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700),
-                  onSelected: (_) => _setRoom(r.$1),
-                ),
+                _DarkChip(label: r.$2, selected: room == r.$1, onTap: () => _setRoom(r.$1)),
             ]),
           if (people.isNotEmpty) ...[
             const SizedBox(height: 6),
@@ -219,16 +211,7 @@ class _FocusScreenState extends State<FocusScreen> {
                 const Spacer(),
                 Wrap(spacing: 10, children: [
                   for (final m in const [25, 50, 90])
-                    ChoiceChip(
-                      label: Text('$m dk'),
-                      selected: minutes == m,
-                      showCheckmark: false,
-                      // Koyu zeminde seçili olmayan süreler de görünsün (yarı saydam beyaz zemin, beyaz yazı).
-                      color: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? c.btn : Colors.white.withValues(alpha: .12)),
-                      side: BorderSide.none,
-                      labelStyle: const TextStyle(fontWeight: FontWeight.w700, color: Colors.white),
-                      onSelected: running ? null : (_) => _set(m),
-                    ),
+                    _DarkChip(label: tr('{0} dk', [m]), selected: minutes == m, onTap: running ? null : () => _set(m)),
                 ]),
                 const SizedBox(height: 18),
                 SizedBox(
@@ -251,4 +234,27 @@ class _FocusScreenState extends State<FocusScreen> {
       ),
     );
   }
+}
+
+/// Koyu zemin üzerindeki seçim düğmesi: seçili yeşil, diğerleri yarı saydam beyaz;
+/// yazı her durumda beyaz (ChoiceChip gündüz temasında beyaz zemin çiziyordu).
+class _DarkChip extends StatelessWidget {
+  final String label;
+  final bool selected;
+  final VoidCallback? onTap;
+  const _DarkChip({required this.label, required this.selected, this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Material(
+        color: selected ? const Color(0xFF059669) : Colors.white.withValues(alpha: .12),
+        borderRadius: BorderRadius.circular(10),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(10),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 9),
+            child: Text(label, style: TextStyle(color: Colors.white.withValues(alpha: onTap == null && !selected ? .5 : 1), fontWeight: FontWeight.w700)),
+          ),
+        ),
+      );
 }
