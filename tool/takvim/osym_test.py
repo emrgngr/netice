@@ -37,7 +37,7 @@ def main():
     assert osym.eslestir('KPSS Kamu Personel Seçme Sınavı 2026-KPSS Din Hizmetleri Alan Bilgisi Testi (DHBT)') == []
     assert osym.eslestir('2027-KPSS Ortaöğretim') == ['kpss_ortaogretim']
     assert osym.eslestir('2027-KPSS Ön Lisans') == ['kpss_onlisans']
-    assert osym.eslestir('2027-KPSS ÖABT') == ['kpss_oabt']
+    assert osym.eslestir('2027-KPSS ÖABT') == osym.OABT
     assert osym.eslestir('2027-e-YDS İngilizce') == []
     assert 'yds_japonca' in osym.eslestir('2027-YDS/1')
     assert osym.eslestir('2027-EKPSS') == ['ekpss']
@@ -50,9 +50,9 @@ def main():
     assert 'ydt_rusca' in osym.eslestir('YKS Yükseköğretim Kurumları Sınavı 2026-YKS 3. Oturum (YDT)')
     assert osym.eslestir('YKS Yükseköğretim Kurumları Sınavı 2026-YKS Yerleştirme') == []
     assert osym.eslestir('ÖZYES YKS Kapsamında Spor Bilimleri İçin Özel Yetenek Sınavı 2026-ÖZYES') == []
-    assert osym.eslestir('MEB-AGS Millî Eğitim Bakanlığı Akademi Giriş Sınavı 2027-MEB-AGS') == []
-    assert osym.eslestir('MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT') == ['kpss_oabt']
-    assert osym.eslestir('MEB-AGS Millî Eğitim Bakanlığı Akademi Giriş Sınavı 2026-MEB-AGS (Akademi Giriş Sınavı (AGS), Öğretmenlik Alan Bilgisi Testi (ÖABT))') == ['kpss_oabt']
+    assert osym.eslestir('MEB-AGS Millî Eğitim Bakanlığı Akademi Giriş Sınavı 2027-MEB-AGS') == ['kpss_oabt']
+    assert osym.eslestir('MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT') == osym.OABT
+    assert osym.eslestir('MEB-AGS Millî Eğitim Bakanlığı Akademi Giriş Sınavı 2026-MEB-AGS (Akademi Giriş Sınavı (AGS), Öğretmenlik Alan Bilgisi Testi (ÖABT))') == ['kpss_oabt'] + osym.OABT
     assert osym.eslestir('EKPSS Engelli Kamu Personeli Seçme Sınavı 2026-EKPSS') == ['ekpss']
     assert osym.eslestir('YDUS Tıpta Yan Dal Uzmanlık Eğitimi Giriş Sınavı 2026-YDUS') == []
     assert osym.eslestir('e-YDS Elektronik Yabancı Dil Sınavı e-YDS 2026/9 İngilizce') == []

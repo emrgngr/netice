@@ -13,7 +13,8 @@ import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 DIL = {'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'farsca', 'yunanca', 'bulgarca',
-       'cince', 'korece', 'hollandaca', 'grammar', 'vocabulary', 'reading'}
+       'cince', 'korece', 'hollandaca', 'grammar', 'vocabulary', 'reading',
+       'arnavutca', 'bosnakca', 'danimarkaca', 'ermenice', 'gurcuce', 'lehce', 'macarca', 'rumence', 'sirpca', 'ukraynaca'}
 KISA = {'motor', 'trafik', 'trafik_adabi', 'ilkyardim'}
 
 topics = {}

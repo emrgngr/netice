@@ -40,6 +40,13 @@ YDS_DILLERI = ['almanca', 'fransizca', 'arapca', 'rusca', 'arnavutca', 'bosnakca
                'ukraynaca', 'farsca', 'yunanca', 'bulgarca']
 
 
+# ÖABT branşları (lib/core/content.dart'taki oabt_* sınavları).
+OABT = ['oabt_' + b for b in (
+    'turkce', 'ilk_matematik', 'fen', 'sosyal', 'edebiyat', 'tarih', 'cografya', 'lise_matematik',
+    'fizik', 'kimya', 'biyoloji', 'din', 'imam_hatip', 'ingilizce', 'almanca', 'arapca', 'rehberlik',
+    'sinif', 'okul_oncesi', 'beden', 'bilisim', 'ozel_egitim', 'muzik', 'gorsel', 'felsefe')]
+
+
 def kucuk(s):
     """Türkçe küçük harf + sadeleştirme (İ→i, I→ı)."""
     s = s.replace('İ', 'i').replace('I', 'ı').lower()
@@ -52,15 +59,20 @@ def eslestir(ad):
     if 'özyes' in a or 'özel yetenek' in a or 'yerleştirme' in a:
         return []  # yetenek sınavı ve tercih/yerleştirme dönemleri sınav değildir
     if 'meb-ags' in a or 'akademi giriş sınavı' in a:
-        # ÖABT 2026'dan beri MEB-AGS kapsamında (2027'de ayrı gün) yapılır.
-        return ['kpss_oabt'] if 'öabt' in a or 'alan bilgisi' in a else []
+        # ÖABT 2026'dan beri MEB-AGS kapsamında yapılır: 2026'da tek satır (AGS + ÖABT),
+        # 2027'den beri ayrı satırlar ("MEB-AGS" ve "MEB-AGS-ÖABT"). kpss_oabt = MEB-AGS.
+        if 'meb-ags-öabt' in a:
+            return list(OABT)
+        if 'öabt' in a or 'alan bilgisi' in a:
+            return ['kpss_oabt'] + OABT
+        return ['kpss_oabt']
     if 'e-yds' in a or 'e-yökdil' in a or 'e-ydus' in a:
         return []  # her ay yapılan elektronik oturumlar: geri sayıma uygun değil
     if re.search(r'\bekpss\b', a):
         return ['ekpss']
     if 'kpss' in a:
         if 'öabt' in a or 'öğretmenlik alan' in a:
-            return ['kpss_oabt']
+            return list(OABT)
         if 'ortaöğretim' in a:
             return ['kpss_ortaogretim']
         if 'ön lisans' in a or 'önlisans' in a:
