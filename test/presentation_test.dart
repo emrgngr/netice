@@ -170,4 +170,58 @@ void main() {
     expect(clipForAi(s, 11), '${'a' * 9}😀');
     expect(clipForAi('kısa', 10), 'kısa');
   });
+
+  test('İnternetsiz sunum: sayfa üst bilgisi atılır, noktasız hap bilgiler ve alt başlıklar slayta girer', () {
+    final slides = slidesFromText(_tarih, o: const DeckOptions(count: 20));
+    final all = slides.map((d) => stripEmphasis(d.plain)).join('\n');
+    expect(all, isNot(contains('Öğrenci ders notları')));
+    expect(slides.where((d) => d.kind == SlideKind.section).map((d) => d.title), containsAll(['Uygurlar', 'Kök Türkler (Göktürkler)', 'Türk İslam Devletleri']));
+    expect(all, contains('Karahanlılar'));
+    expect(slides.where((d) => d.kind == SlideKind.definition).map((d) => d.term), isNot(contains('DİKKAT')));
+    expect(slides.last.kind, SlideKind.summary);
+    expect(slides.where((d) => d.kind != SlideKind.section && d.kind != SlideKind.summary).length, greaterThanOrEqualTo(8));
+  });
+
+  test('Yapay zekâ sunumu: cihaz kimliği yüklenmemişse istekten önce yüklenir (bad_device olmaz)', () async {
+    final usage = AiUsage.forTest();
+    expect(usage.device, isEmpty);
+    String? sent;
+    final c = MockClient((r) async {
+      sent = r.headers['x-netice-device'];
+      return http.Response(jsonEncode({'title': 'T', 'slides': [{'type': 'key_fact', 'text': 'Bilgi'}], 'cost': 1}), 200,
+          headers: {'content-type': 'application/json; charset=utf-8'});
+    });
+    final n = BankNote(id: 'n', title: 'Tarih', body: 'Göktürkler Türk adını resmî devlet adı olarak kullanan ilk Türk devletidir. ' * 3, created: DateTime(2026), updated: DateTime(2026));
+    await generateAiDeck(n, const DeckOptions(), usage: usage, tier: AiTier.ai, client: c, url: 'http://x', store: BankStore.forTest());
+    expect(sent, matches(RegExp(r'^[a-z0-9]{24}$')));
+  });
 }
+
+const _tarih = '''DİJİTAL KÜTÜPHANE / TÜRK TARİHİ
+Öğrenci ders notları • Tarih 1
+Hap Bilgiler ve Ders Notları Devletler • Kuruluş ve Yıkılış
+İlk Türk Devletleri
+• Asya Hun Devleti: Bilinen ilk Türk devletidir, Teoman tarafından kurulmuştur
+• Mete Han döneminde onlu sistem kurulmuş, Türk ordusunun temeli atılmıştır
+• Çin Seddi Hun akınlarını durdurmak için yapılmıştır
+Kök Türkler (Göktürkler)
+Türk adını resmi devlet adı olarak kullanan ilk Türk devleti
+Orhun Yazıtları Türk tarihinin ilk yazılı belgeleri
+Bumin Kağan ve İstemi Yabgu tarafından 552 yılında kuruldu
+1
+Öğrenci ders notları • Tarih 1
+Uygurlar
+Yerleşik hayata geçen ilk Türk topluluğu
+Mani dinini kabul ettiler, matbaayı kullandılar
+Kendilerine ait alfabeleri vardı, kütüphaneler kurdular
+DİKKAT: Uygurlar Mani dinini benimseyince savaşçı özelliklerini kaybetti
+Türk İslam Devletleri
+Karahanlılar İslamiyeti resmi din olarak kabul eden ilk Türk devletidir
+Gazneliler Hindistan'a 17 sefer düzenleyen Gazneli Mahmut ile bilinir
+Büyük Selçuklu Devleti 1040 Dandanakan Savaşı ile kuruldu
+2
+Öğrenci ders notları • Tarih 1
+Malazgirt Savaşı 1071: Alparslan Bizans'ı yendi, Anadolu'nun kapıları Türklere açıldı
+Miryokefalon Savaşı 1176: Anadolu'nun Türk yurdu olduğu kesinleşti
+Kösedağ Savaşı 1243: Anadolu Selçukluları Moğollara yenildi
+3''';
