@@ -49,6 +49,11 @@ def kucuk(s):
 def eslestir(ad):
     """ÖSYM sınav adı → uygulamadaki sınav kimlikleri (boş: ilgilenmiyoruz)."""
     a = kucuk(ad)
+    if 'özyes' in a or 'özel yetenek' in a or 'yerleştirme' in a:
+        return []  # yetenek sınavı ve tercih/yerleştirme dönemleri sınav değildir
+    if 'meb-ags' in a or 'akademi giriş sınavı' in a:
+        # ÖABT 2026'dan beri MEB-AGS kapsamında (2027'de ayrı gün) yapılır.
+        return ['kpss_oabt'] if 'öabt' in a or 'alan bilgisi' in a else []
     if 'e-yds' in a or 'e-yökdil' in a or 'e-ydus' in a:
         return []  # her ay yapılan elektronik oturumlar: geri sayıma uygun değil
     if re.search(r'\bekpss\b', a):
@@ -66,6 +71,13 @@ def eslestir(ad):
             return ['kpss_lisans']
         return []
     if re.search(r'\byks\b', a) or 'yükseköğretim kurumları sınavı' in a:
+        ydt = ['yks_ydt'] + [f'ydt_{d}' for d in ('almanca', 'fransizca', 'arapca', 'rusca')]
+        if '(tyt)' in a or 'temel yeterlilik' in a:
+            return ['yks_tyt']
+        if '(ayt)' in a or 'alan yeterlilik' in a:
+            return ['yks_ayt']
+        if '(ydt)' in a or 'yabancı dil testi' in a:
+            return ydt
         return ['yks_tyt', 'yks_ayt', 'yks_ydt'] + [f'ydt_{d}' for d in ('almanca', 'fransizca', 'arapca', 'rusca')]
     if re.search(r'\bmsü\b', a) or 'millî savunma üniversitesi' in a or 'milli savunma üniversitesi' in a:
         return ['guv_msu']
@@ -278,19 +290,8 @@ def main(argv=None):
         print(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', belge))[:4000])
         for i, t in enumerate(tablolar(belge)):
             print(f'--- tablo {i} ({len(t)} satır)')
-            for r in t[:3] + [r for r in t if '2027' in ' '.join(r)][:40]:
+            for r in t[:80]:
                 print(' | '.join(r)[:300])
-        for js in re.findall(r'src=["\'](/js/yeniTakvim[^"\']*)["\']', belge):
-            try:
-                print('--- js', js)
-                print(getir('https://www.osym.gov.tr' + js)[:6000])
-            except Exception as e:  # noqa: BLE001
-                print('js açılamadı', e)
-        for m in re.finditer(r'(?i)(yıl|year|2027)', belge):
-            pass
-        print('--- 2027 geçen yerler:', len(re.findall('2027', belge)))
-        for m in list(re.finditer('2027', belge))[:15]:
-            print('  …', re.sub(r'\s+', ' ', belge[max(0, m.start()-200):m.start()+100]))
     rows = satirlar(belge)
     yeni = takvim(rows, a.bugun)
     ozet(f'### ÖSYM sınav takvimi\n{len(rows)} satır okundu, {len(yeni)} sınava tarih eşlendi.')

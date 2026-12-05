@@ -42,6 +42,35 @@ def main():
     assert osym.eslestir('2027-DUS') == ['dus']
     assert osym.eslestir('Hâkim ve Savcı Yardımcılığı Sınavı (HMGS)') == ['hmgs']
 
+    assert osym.eslestir('YKS Yükseköğretim Kurumları Sınavı 2026-YKS 1. Oturum (TYT)') == ['yks_tyt']
+    assert osym.eslestir('YKS Yükseköğretim Kurumları Sınavı 2026-YKS 2. Oturum (AYT)') == ['yks_ayt']
+    assert 'ydt_rusca' in osym.eslestir('YKS Yükseköğretim Kurumları Sınavı 2026-YKS 3. Oturum (YDT)')
+    assert osym.eslestir('YKS Yükseköğretim Kurumları Sınavı 2026-YKS Yerleştirme') == []
+    assert osym.eslestir('ÖZYES YKS Kapsamında Spor Bilimleri İçin Özel Yetenek Sınavı 2026-ÖZYES') == []
+    assert osym.eslestir('MEB-AGS Millî Eğitim Bakanlığı Akademi Giriş Sınavı 2027-MEB-AGS') == []
+    assert osym.eslestir('MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT') == ['kpss_oabt']
+    assert osym.eslestir('MEB-AGS Millî Eğitim Bakanlığı Akademi Giriş Sınavı 2026-MEB-AGS (Akademi Giriş Sınavı (AGS), Öğretmenlik Alan Bilgisi Testi (ÖABT))') == ['kpss_oabt']
+    assert osym.eslestir('EKPSS Engelli Kamu Personeli Seçme Sınavı 2026-EKPSS') == ['ekpss']
+    assert osym.eslestir('YDUS Tıpta Yan Dal Uzmanlık Eğitimi Giriş Sınavı 2026-YDUS') == []
+    assert osym.eslestir('e-YDS Elektronik Yabancı Dil Sınavı e-YDS 2026/9 İngilizce') == []
+    assert osym.eslestir('e-YÖKDİL Elektronik Yükseköğretim Kurumları Yabancı Dil Sınavı e-YÖKDİL 2026/1') == []
+    assert osym.eslestir('TR-YÖS Türkiye Yurt Dışından Öğrenci Kabul Sınavı 2026-TR-YÖS/1') == []
+
+    # ÖSYM'nin gerçek tablo düzeni (2026-12): ön başvuru sütunu, saatli aralıklar.
+    gercek = '''<table><tr><th>Sınav Adı</th><th>Ön Başvuru Tarihi</th><th>Başvuru Tarihi</th><th>Geç Başvuru Tarihi**</th>
+    <th>Sınav Tarihi</th><th>Ön Başvurunun Sonuç Tarihi</th><th>Sonuç Tarihi****</th><th>Tercih Tarihleri</th></tr>
+    <tr><td>GUY Gelir İdaresi 2026-GUY</td><td>14.01.2026 10:00 21.01.2026 23:59</td><td>02.02.2026 05.02.2026</td>
+    <td>10.02.2026 10.02.2026 23:59</td><td>07.03.2026</td><td>30.01.2026</td><td>27.03.2026</td><td>-</td></tr>
+    <tr><td>MSÜ Millî Savunma Üniversitesi Askerî Öğrenci Aday Belirleme Sınavı 2026-MSÜ</td><td>-</td>
+    <td>05.01.2026 10:30 29.01.2026 23:59</td><td>03.02.2026 03.02.2026 23:59</td><td>01.03.2026 10:15</td><td>-</td><td>24.03.2026</td><td>-</td></tr>
+    <tr><td>YKS 2026-YKS Yerleştirme</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>29.07.2026 11:45 10.08.2026 23:59</td></tr>
+    </table>'''
+    g = osym.satirlar(gercek)
+    assert len(g) == 2, g
+    assert g[0]['basvuru'] == ['2026-02-02', '2026-02-05'] and g[0]['sinav'] == '2026-03-07' and g[0]['sonuc'] == '2026-03-27', g[0]
+    assert g[1]['basvuru'] == ['2026-01-05', '2026-01-29'] and g[1]['gec'] == '2026-02-03' and g[1]['sinav'] == '2026-03-01', g[1]
+    assert osym.takvim(g, '2026-01-01')['guv_msu']['tarih'] == '2026-03-01'
+
     rows = osym.satirlar(HTML)
     assert len(rows) == 10, rows
     t = osym.takvim(rows, '2027-05-10')
