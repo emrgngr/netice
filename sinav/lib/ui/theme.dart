@@ -153,6 +153,15 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
     textButtonTheme: TextButtonThemeData(
       style: TextButton.styleFrom(foregroundColor: c.accInk, textStyle: TextStyle(fontFamily: font, fontWeight: FontWeight.w700)),
     ),
+    // Seçili parça yeşil zeminde: yazı ve tik daima beyaz (gece de).
+    segmentedButtonTheme: SegmentedButtonThemeData(
+      style: ButtonStyle(
+        backgroundColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? c.btn : Colors.transparent),
+        foregroundColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? Colors.white : c.ink),
+        iconColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? Colors.white : c.ink),
+        side: WidgetStatePropertyAll(BorderSide(color: c.line, width: 1.2)),
+      ),
+    ),
     dividerTheme: DividerThemeData(color: c.line, space: 1),
     snackBarTheme: SnackBarThemeData(
       behavior: SnackBarBehavior.floating,

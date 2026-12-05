@@ -81,7 +81,7 @@ class _PickerSheet extends StatelessWidget {
           const SizedBox(height: 16),
           Text(tr('Sınavlarım'), style: TextStyle(fontSize: 22, fontWeight: FontWeight.w800, color: c.ink)),
           const SizedBox(height: 4),
-          Text(tr('Birden çok sınav seçebilirsin. Dokunduğun sınav ana ekranda öne gelir.'), style: TextStyle(color: c.sub)),
+          Text(tr('Kutucukla sınav ekle ya da çıkar. Karta dokunduğun sınav ana sınavın olur ve ana ekranda öne gelir. En az bir sınav seçili kalmalı.'), style: TextStyle(color: c.sub)),
           for (final g in Content.groups) ...[
             SectionTitle(g),
             for (final e in Content.exams.where((e) => e.group == g))
@@ -97,7 +97,10 @@ class _PickerSheet extends StatelessWidget {
                   child: Row(children: [
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(e.name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                        Wrap(spacing: 8, runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
+                          Text(e.name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                          if (e.id == p.activeExam) Pill(tr('Ana sınav'), bg: c.btn, fg: Colors.white),
+                        ]),
                         const SizedBox(height: 2),
                         Text(e.prep ? tr('{0} · deneme: {1} soru · {2} dk', [e.detail, e.questionCount, e.minutes]) : tr('{0} · {1} soru · {2} dk', [e.detail, e.questionCount, e.minutes]), style: TextStyle(fontSize: 12.5, color: c.sub)),
                         if (!e.hasContent) ...[const SizedBox(height: 6), Pill(tr('İçerik yakında'), bg: c.line, fg: c.sub)],
@@ -113,7 +116,9 @@ class _PickerSheet extends StatelessWidget {
                       value: p.exams.contains(e.id),
                       activeColor: c.btn,
                       checkColor: Colors.white,
-                      onChanged: (_) => p.toggleExam(e.id),
+                      onChanged: (_) {
+                        if (!p.toggleExam(e.id)) _lastExam(context, e.name);
+                      },
                     ),
                   ]),
                 ),
@@ -123,4 +128,19 @@ class _PickerSheet extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Son kalan sınav kaldırılmak istenince ne yapılacağını açıkça söyler.
+void _lastExam(BuildContext context, String name) {
+  final c = context.c;
+  showDialog<void>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      backgroundColor: c.card,
+      title: Text(tr('En az bir sınav gerekli'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w800)),
+      content: Text(tr('{0} şu an tek sınavın, bu yüzden kaldırılamıyor. Önce listeden başka bir sınavın kutucuğunu işaretle, sonra bunun işaretini kaldırabilirsin.', [name]),
+          style: TextStyle(color: c.sub)),
+      actions: [FilledButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Tamam')))],
+    ),
+  );
 }

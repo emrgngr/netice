@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
+import '../core/models.dart';
 import '../core/mevzuat.dart';
 import 'quiz_screen.dart';
 import 'score_screen.dart';
@@ -24,6 +25,10 @@ class TestsScreen extends StatelessWidget {
     final c = context.c;
     final exam = p.exam;
     final all = validQuestions(Content.questionsOf(exam.id));
+    // Karma deneme gerçek sınav kadar soru ve süreyle (ör. KPSS 120 soru, 130 dk);
+    // havuz daha küçükse havuzun tamamı, soru başına gerçek süreyle.
+    final count = math.min(all.length, exam.questionCount);
+    final minutes = math.max(5, (exam.minutes * count / exam.questionCount).round());
     final history = p.results.where((r) => r.examId == exam.id).toList().reversed.toList();
     final full = history.where((r) => r.full).toList();
     return Scaffold(
@@ -38,22 +43,22 @@ class TestsScreen extends StatelessWidget {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(tr('KARMA DENEME'), style: TextStyle(color: Colors.white.withValues(alpha: .75), fontWeight: FontWeight.w800, letterSpacing: 1.2, fontSize: 12.5)),
                   const SizedBox(height: 8),
-                  Text(tr('{0} soru · {1} dakika', [all.length, math.max(5, (exam.minutes * all.length / exam.questionCount).round())]),
+                  Text(tr('{0} soru · {1} dakika', [count, minutes]),
                       style: const TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.w800)),
                   const SizedBox(height: 6),
-                  Text(tr('Gerçek sınavdaki soru başına süreyle. Cevaplar sonda görünür, net otomatik hesaplanır.'),
+                  Text(tr('Her seferinde tüm konulardan karışık yeni sorular, gerçek sınavdaki süreyle. Cevaplar sonda görünür, net otomatik hesaplanır.'),
                       style: TextStyle(color: Colors.white.withValues(alpha: .85), height: 1.4)),
                   const SizedBox(height: 16),
                   FilledButton.icon(
                     onPressed: () {
-                      final qs = [...all]..shuffle();
+                      final qs = mixedMock(exam.id, count);
                       Navigator.of(context).push(MaterialPageRoute(
                         builder: (_) => QuizScreen(
                           title: tr('{0} karma deneme', [exam.name]),
                           examId: exam.id,
                           questions: qs,
                           mode: QuizMode.exam,
-                          timeLimit: math.max(5, (exam.minutes * all.length / exam.questionCount).round()) * 60,
+                          timeLimit: minutes * 60,
                         ),
                       ));
                     },
@@ -202,4 +207,20 @@ class _TrendPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_TrendPainter o) => true;
+}
+
+/// Karma deneme soruları: her konudan sırayla (dengeli), karışık, en çok [count] soru.
+List<Question> mixedMock(String examId, int count, [math.Random? rnd]) {
+  final r = rnd ?? math.Random();
+  final pools = [
+    for (final t in Content.topicsOf(examId))
+      if (validQuestions(t.questions).isNotEmpty) [...validQuestions(t.questions)]..shuffle(r),
+  ]..shuffle(r);
+  final out = <Question>[];
+  for (var i = 0; out.length < count && pools.any((p) => i < p.length); i++) {
+    for (final p in pools) {
+      if (i < p.length && out.length < count) out.add(p[i]);
+    }
+  }
+  return out..shuffle(r);
 }

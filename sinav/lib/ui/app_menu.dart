@@ -476,6 +476,7 @@ class _SearchScreenState extends State<SearchScreen> {
 
   @override
   void dispose() {
+    SearchScreen._open = false;
     _q.dispose();
     super.dispose();
   }
