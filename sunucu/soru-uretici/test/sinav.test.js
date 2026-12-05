@@ -86,3 +86,27 @@ test("plana göre aylık hak: ücretsiz 60, Pro 200, Pro + YZ 600", () => {
   assert.equal(sinavDeviceLimit({}, "pro_yz"), 600);
   assert.equal(sinavDeviceLimit({ SINAV_PRO_LIMIT: "250" }, "pro"), 250);
 });
+
+test("özet çıkar: istek, kota ve temizlik", () => {
+  const text = "Osmanlı Devleti 1299 yılında Söğüt ve Domaniç çevresinde kuruldu. Orhan Bey döneminde ilk para basıldı ve ilk düzenli ordu kuruldu.";
+  const r = parseSinavRequest({ kind: "summary", text, depth: "x", questions: 50 });
+  assert.equal(r.depth, "orta");
+  assert.equal(r.questions, 10);
+  assert.equal(sinavCost("summary", r), 2);
+  assert.throws(() => parseSinavRequest({ kind: "summary", text: "kısa" }));
+  assert.match(sinavPrompt(r)[0].text, /exactly 5 options/);
+  const c = cleanSinav("summary", {
+    summary: [{ heading: "Kuruluş", points: ["1299", ""] }, { heading: "boş", points: [] }],
+    haps: [{ title: "Söğüt", text: "İlk merkez" }, { title: "", text: "x" }],
+    terms: [{ term: "Tımar", meaning: "Toprak düzeni" }],
+    mnemonic: "SÖĞÜT",
+    questions: [
+      { question: "Q", options: ["a", "b", "c", "d", "e"], answer: 2, explanation: "e" },
+      { question: "Q2", options: ["a", "b"], answer: 0, explanation: "" },
+    ],
+  });
+  assert.equal(c.summary.length, 1);
+  assert.deepEqual(c.summary[0].points, ["1299"]);
+  assert.equal(c.haps.length, 1);
+  assert.equal(c.questions.length, 1);
+});

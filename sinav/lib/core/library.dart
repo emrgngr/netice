@@ -36,12 +36,59 @@ class LibraryNote {
 }
 
 /// Notlar, derlenen podcastler ve kalınan yerler. Cihazda kutuphane.json.
+/// Nottan yapay zekâyla çıkarılan özet (sunucunun temizlenmiş cevabı olduğu gibi saklanır).
+class NoteSummary {
+  final String noteId;
+  final String title;
+  final String depth;
+  final DateTime created;
+  final Map<String, dynamic> data;
+  const NoteSummary({required this.noteId, required this.title, required this.depth, required this.created, required this.data});
+
+  List<Map<String, dynamic>> _maps(String k) => [for (final x in (data[k] as List? ?? const [])) if (x is Map) x.cast<String, dynamic>()];
+
+  /// Bölümler: (başlık, maddeler).
+  List<(String, List<String>)> get sections => [
+        for (final s in _maps('summary')) ('${s['heading'] ?? ''}', [for (final p in (s['points'] as List? ?? const [])) '$p']),
+      ];
+  List<(String, String)> get haps => [for (final h in _maps('haps')) ('${h['title'] ?? ''}', '${h['text'] ?? ''}')];
+  List<(String, String)> get terms => [for (final t in _maps('terms')) ('${t['term'] ?? ''}', '${t['meaning'] ?? ''}')];
+  String get mnemonic => '${data['mnemonic'] ?? ''}'.trim();
+  List<(String, List<String>, int, String)> get questions => [
+        for (final q in _maps('questions'))
+          ('${q['question'] ?? ''}', [for (final o in (q['options'] as List? ?? const [])) '$o'], (q['answer'] as num?)?.toInt() ?? 0, '${q['explanation'] ?? ''}'),
+      ];
+
+  bool get isEmpty => sections.isEmpty && haps.isEmpty;
+
+  /// Paylaşmak ya da kopyalamak için düz metin.
+  String toText() => [
+        title,
+        for (final (h, ps) in sections) '\n$h\n${ps.map((p) => '• $p').join('\n')}',
+        if (haps.isNotEmpty) '\nHap bilgiler\n${haps.map((h) => '• ${h.$1}: ${h.$2}').join('\n')}',
+        if (terms.isNotEmpty) '\nKavramlar\n${terms.map((t) => '• ${t.$1}: ${t.$2}').join('\n')}',
+        if (mnemonic.isNotEmpty) '\nAkılda tut: $mnemonic',
+      ].join('\n');
+
+  Map<String, dynamic> toJson() => {'not': noteId, 'baslik': title, 'derinlik': depth, 'tarih': created.toIso8601String(), 'veri': data};
+  factory NoteSummary.fromJson(Map<String, dynamic> j) => NoteSummary(
+        noteId: '${j['not'] ?? ''}',
+        title: '${j['baslik'] ?? ''}',
+        depth: '${j['derinlik'] ?? 'orta'}',
+        created: DateTime.tryParse('${j['tarih']}') ?? DateTime.now(),
+        data: ((j['veri'] as Map?) ?? const {}).cast<String, dynamic>(),
+      );
+}
+
 class Library extends ChangeNotifier {
   Library._();
   static final instance = Library._();
 
   final List<LibraryNote> notes = [];
   final List<PodcastEpisode> episodes = [];
+
+  /// Not kimliği → yapay zekâ özeti.
+  final Map<String, NoteSummary> summaries = {};
 
   /// Bölüm → [bölüm no, satır no] (kalınan yer).
   final Map<String, List<int>> positions = {};
@@ -88,6 +135,12 @@ class Library extends ChangeNotifier {
             if (e is Map) PodcastEpisode.fromJson(e.cast<String, dynamic>()),
         ]);
       positions.clear();
+      for (final s in (j['ozetler'] as List? ?? const [])) {
+        if (s is Map) {
+          final n = NoteSummary.fromJson(s.cast<String, dynamic>());
+          summaries[n.noteId] = n;
+        }
+      }
       for (final e in ((j['konumlar'] as Map?) ?? const {}).entries) {
         if (e.value is List) positions['${e.key}'] = [for (final v in e.value as List) (v as num).toInt()];
       }
@@ -109,6 +162,7 @@ class Library extends ChangeNotifier {
         await (await _file()).writeAsString(jsonEncode({
           'notlar': [for (final n in notes) n.toJson()],
           'podcastler': [for (final e in episodes) e.toJson()],
+          'ozetler': [for (final s in summaries.values) s.toJson()],
           'konumlar': positions,
           'hiz': speed,
           'ikiSes': twoVoices,
@@ -138,12 +192,18 @@ class Library extends ChangeNotifier {
 
   void removeNote(String id) {
     notes.removeWhere((n) => n.id == id);
+    summaries.remove(id);
     _changed();
   }
 
   LibraryNote? note(String id) => notes.where((n) => n.id == id).firstOrNull;
 
   /// Aynı kimlikli bölüm varsa yenisiyle değişir, en üste gelir.
+  void saveSummary(NoteSummary s) {
+    summaries[s.noteId] = s;
+    _changed();
+  }
+
   void saveEpisode(PodcastEpisode e) {
     episodes.removeWhere((x) => x.id == e.id);
     episodes.insert(0, e);

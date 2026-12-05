@@ -5,6 +5,7 @@
 //   photo    "Fotoğraftan soru": çözemediği sorunun fotoğrafı → adım adım çözüm (cevabı en sonda)
 //   plan     "Haftalık plan": sınav, kalan gün, zayıf konular, günlük hedef → 7 günlük plan
 //   podcast  "Podcast": not ya da konu metni → iki sunuculu, gerçekten özetlenmiş sohbet metni
+//   summary  "Özet çıkar": ders notu → konu özeti, hap bilgi kartları, anahtar kavramlar ve 5 şıklı sorular
 //
 // Soru ve fotoğraflar saklanmaz; yalnız kota sayaçları tutulur (cihaz kimliği, ay, adet).
 // Maliyet: anlatım ve plan en ucuz modelle (MODEL_LIGHT), fotoğraf çözümü orta modelle (MODEL).
@@ -28,7 +29,7 @@ export const SINAV_LIMITS = {
 export const podcastWords = (minutes) => Math.round(minutes * 130);
 
 /** İş başına kota birimi (fotoğraf çözümü daha pahalı model kullanır). */
-export const sinavCost = (kind, req) => (kind === "photo" ? 3 : kind === "podcast" ? (req?.minutes >= 12 ? 3 : 2) : 1);
+export const sinavCost = (kind, req) => (kind === "photo" ? 3 : kind === "podcast" ? (req?.minutes >= 12 ? 3 : 2) : kind === "summary" ? 2 : 1);
 
 const str = (v, max) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
@@ -69,7 +70,13 @@ export function parseSinavRequest(body) {
     const minutes = [4, 8, 15].includes(Number(body.minutes)) ? Number(body.minutes) : 8;
     return { kind, lang, exam, title: str(body.title, 160), text, minutes, quiz: Math.max(0, Math.min(4, Math.round(Number(body.quiz) || 0))) };
   }
-  throw new SinavError("bad_kind", "kind must be explain, photo, plan or podcast");
+  if (kind === "summary") {
+    const text = str(body.text, SINAV_LIMITS.maxPodcastText);
+    if (text.split(/\s+/).filter(Boolean).length < 15) throw new SinavError("too_short", "Text is too short");
+    const depth = ["kisa", "orta", "detayli"].includes(body.depth) ? body.depth : "orta";
+    return { kind, lang, exam, title: str(body.title, 160), text, depth, questions: Math.max(0, Math.min(10, Math.round(Number(body.questions) || 0))) };
+  }
+  throw new SinavError("bad_kind", "kind must be explain, photo, plan, podcast or summary");
 }
 
 const LANG_RULE = (lang) =>
@@ -134,6 +141,31 @@ Rules:
 - "key_points": 3-6 must-remember sentences for the final recap.
 ${req.quiz > 0 ? `- "quiz": ${req.quiz} short multiple-choice questions (A-D) testing the most important points, answer index 0-3 and a one-sentence explanation.` : `- "quiz": empty array.`}
 Do not write a greeting or a goodbye; the app adds them.`,
+      },
+    ];
+  }
+  if (req.kind === "summary") {
+    const size = { kisa: "about 150 words", orta: "about 350 words", detayli: "about 700 words" }[req.depth];
+    return [
+      {
+        type: "text",
+        text: `${LANG_RULE(req.lang)}
+Exam: ${req.exam || "unknown"}
+Title: ${req.title || "(none)"}
+
+<source>
+${req.text}
+</source>
+
+The student pasted their own lecture notes. Produce a study summary of the source for exam revision.
+Rules:
+- Use only facts that are in the source; never add facts. Rewrite clearly and compactly; do not copy long sentences.
+- "summary": ${size}, split into 2-6 sections with short headings; each section has 2-6 short bullet sentences. Most exam-relevant points first.
+- "haps": 4-10 flashcard-style "must know" items: a short title (front) and one or two sentences (back). Dates, numbers, definitions, lists to memorise, typical traps.
+- "terms": up to 10 key terms with a one-sentence meaning.
+- "mnemonic": one memorable trick for the hardest list or sequence in the source, or empty.
+${req.questions > 0 ? `- "questions": ${req.questions} multiple-choice questions with exactly 5 options (A-E), one correct answer (index 0-4) and a one-sentence explanation, each answerable from the source.` : `- "questions": empty array.`}
+Plain text only: no Markdown, emojis or tables.`,
       },
     ];
   }
@@ -220,6 +252,32 @@ export function sinavSchema(kind) {
       },
     };
   }
+  if (kind === "summary") {
+    const pair = (a, b) => ({ type: "object", additionalProperties: false, required: [a, b], properties: { [a]: { type: "string" }, [b]: { type: "string" } } });
+    return {
+      type: "object",
+      additionalProperties: false,
+      required: ["summary", "haps", "terms", "mnemonic", "questions"],
+      properties: {
+        summary: {
+          type: "array",
+          items: { type: "object", additionalProperties: false, required: ["heading", "points"], properties: { heading: { type: "string" }, points: { type: "array", items: { type: "string" } } } },
+        },
+        haps: { type: "array", items: pair("title", "text") },
+        terms: { type: "array", items: pair("term", "meaning") },
+        mnemonic: { type: "string" },
+        questions: {
+          type: "array",
+          items: {
+            type: "object",
+            additionalProperties: false,
+            required: ["question", "options", "answer", "explanation"],
+            properties: { question: { type: "string" }, options: { type: "array", items: { type: "string" } }, answer: { type: "integer" }, explanation: { type: "string" } },
+          },
+        },
+      },
+    };
+  }
   return {
     type: "object",
     additionalProperties: false,
@@ -260,6 +318,18 @@ export function cleanSinav(kind, o) {
       return { question: s(q?.question, 800), options, answer, explanation: s(q?.explanation, 600) };
     }).filter((q) => q.question && q.options.length >= 2 && q.answer >= 0 && q.answer < q.options.length);
     return { chapters, key_points: arr(o.key_points, 8, 400), quiz };
+  }
+  if (kind === "summary") {
+    const list = (v, n) => (Array.isArray(v) ? v.slice(0, n) : []);
+    const summary = list(o.summary, 8).map((x) => ({ heading: s(x?.heading, 120), points: arr(x?.points, 8, 500) })).filter((x) => x.points.length);
+    const haps = list(o.haps, 12).map((x) => ({ title: s(x?.title, 120), text: s(x?.text, 500) })).filter((x) => x.title && x.text);
+    const terms = list(o.terms, 12).map((x) => ({ term: s(x?.term, 100), meaning: s(x?.meaning, 400) })).filter((x) => x.term && x.meaning);
+    const questions = list(o.questions, 10).map((q) => {
+      const options = arr(q?.options, 5, 300);
+      const answer = Math.round(Number(q?.answer));
+      return { question: s(q?.question, 800), options, answer, explanation: s(q?.explanation, 600) };
+    }).filter((q) => q.question && q.options.length === 5 && q.answer >= 0 && q.answer < 5);
+    return { summary, haps, terms, mnemonic: s(o.mnemonic, 400), questions };
   }
   const days = Array.isArray(o.days) ? o.days.slice(0, 7) : [];
   return {

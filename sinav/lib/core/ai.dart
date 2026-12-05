@@ -121,6 +121,16 @@ class SinavAi {
     });
   }
 
+  /// Özet çıkar: ders notundan konu özeti, hap kartları, kavramlar ve
+  /// 5 şıklı sorular. [depth] kisa, orta ya da detayli; [questions] 0–10.
+  static Future<AiAnswer> summary(Progress p, {required String title, required String text, String depth = 'orta', int questions = 5}) => _send(p, {
+        'kind': 'summary',
+        'title': title,
+        'text': text.length > 24000 ? text.substring(0, 24000) : text,
+        'depth': depth,
+        'questions': questions,
+      });
+
   /// Podcast: metin gerçekten özetlenir, iki sunuculu sohbete çevrilir.
   /// [minutes] 4, 8 ya da 15; [quiz] sonda sorulacak soru sayısı (0–4).
   static Future<AiAnswer> podcast(Progress p, {required String title, required String text, required int minutes, int quiz = 0}) => _send(p, {

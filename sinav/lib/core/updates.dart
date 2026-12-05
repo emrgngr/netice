@@ -63,6 +63,7 @@ List<ReleaseNote> releaseNotes() => [
         ReleaseItem(tr('Güvenlik ve Askerî bölümü: polis, jandarma, sahil güvenlik, TSK ve diğer güvenlik kadroları için 17 sınav; Kolluk Meslek Bilgisi, Askerî Genel Bilgiler, Misyon Koruma, Mülakat ve Fiziki Yeterlilik dersleri.')),
         ReleaseItem(tr('Fiziki yeterlilik kronometresi, mülakat provası, nöbet modu ve terfi takvimi.')),
         ReleaseItem(tr('Düello kodları tüm sınavlarda çalışır.')),
+        ReleaseItem(tr('Kütüphanede "Özet çıkar": notundan yapay zekâyla bölüm bölüm özet, hap kartları, kavramlar ve sorular.')),
         ReleaseItem(tr('Netice Sınav Pro: reklamsız kullanım ve daha çok yapay zekâ hakkı (satışa açıldığında Profil\'den).')),
       ]),
       ReleaseNote('1.0.0', [
