@@ -53,6 +53,15 @@ void main() {
     });
   });
 
+  group('mağaza fiyatı notu', () {
+    test('aylık karşılığı mağaza fiyatından hesaplanır', () {
+      expect(ProService.storeNote(proYearlyId, '₺399,99', 'eski'), contains('33,33'));
+      expect(ProService.storeNote(proYearlyId, '449 TL', 'eski'), contains('37 TL'));
+      expect(ProService.storeNote(proAiYearlyId, '699 TL', 'eski'), contains('58 TL'));
+      expect(ProService.storeNote(proTermPassId, '119 TL', 'eski'), 'eski');
+    });
+  });
+
   group('okul paketi', () {
     test('öğretmen sayısına göre indirim', () {
       expect(SchoolPackage.discountFor(4), 0);
