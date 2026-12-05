@@ -1,12 +1,14 @@
 import 'dart:io';
-import 'dart:typed_data';
 
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../bank/bank_models.dart';
+import '../../bank/note_outline.dart';
+import '../../core/doc_text.dart';
 import '../../l10n/l10n.dart';
 import '../../reports/office_pdf.dart';
 import 'bank_widgets.dart';
@@ -15,13 +17,17 @@ import '../report_preview_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
 
-/// Belgeden alınan notta "Orijinal" (dosyanın kendisi, sayfa sayfa) ile
-/// "Metin" (okunan yazı) arasında geçiş. Özgün dosyası olmayan notlarda
-/// yalnız [text] gösterilir.
+/// Notun gövdesi: "Orijinal" (dosyanın kendisi, sayfa sayfa) ile "Metin"
+/// (okunan yazı) arasında geçiş ve "Bölümler" listesi. Bölüme dokununca
+/// metinde o başlığa, orijinal belgede o başlığın sayfasına gidilir.
+/// Belgeden bölünerek alınmış notta orijinal görünüm yalnız o bölümün
+/// sayfalarıyla açılır ("Belgenin tamamı" ile hepsi gösterilir).
 class NoteBodySwitch extends StatefulWidget {
   final BankNote note;
-  final Widget text;
-  const NoteBodySwitch({super.key, required this.note, required this.text});
+
+  /// Metin görünümünün rengi (not türünün rengi).
+  final Color color;
+  const NoteBodySwitch({super.key, required this.note, required this.color});
 
   /// Önizleme araçları için: PDF sayfalarını platformsuz verir.
   static Stream<Uint8List> Function(Uint8List pdf)? debugPages;
@@ -29,65 +35,207 @@ class NoteBodySwitch extends StatefulWidget {
   /// Word/Excel notunun PDF hâlini önceden hazırlar.
   static Future<Uint8List?> prepare(BankNote n) => _NoteBodySwitchState.prepare(n);
 
+  /// Notun sayfa metinlerini önceden çıkarır (bölüm sayfaları hemen bulunsun).
+  static Future<void> preparePages(BankNote n) async {
+    final pdf = await prepare(n);
+    if (pdf == null || !_NoteBodySwitchState._isPdf(pdf)) return;
+    final texts = await (_NoteBodySwitchState._pageTexts[n.docId!] ??= compute(pdfPageTexts, pdf));
+    _NoteBodySwitchState._pageTexts[n.docId!] = SynchronousFuture(texts);
+  }
+
   @override
   State<NoteBodySwitch> createState() => _NoteBodySwitchState();
 }
 
+/// Notun belgedeki yeri: kapladığı sayfalar ve başlıkların sayfaları.
+class _DocMap {
+  final int pageCount;
+
+  /// Notun sayfaları (0'dan); belgenin tamamıysa null.
+  final (int, int)? range;
+
+  /// Başlık sırasına göre sayfa (bulunamayan null).
+  final List<int?> headingPages;
+  const _DocMap(this.pageCount, this.range, this.headingPages);
+}
+
 class _NoteBodySwitchState extends State<NoteBodySwitch> {
   bool _original = true;
+  bool _whole = false;
+  final _jump = ValueNotifier<int?>(null);
+  List<GlobalKey> _headingKeys = const [];
+  List<GlobalKey> _imageKeys = const [];
+  String _outlineOf = '';
+  List<NoteHeading> _outline = const [];
+  Future<_DocMap?>? _map;
+  String _mapOf = '';
+
+  @override
+  void dispose() {
+    _jump.dispose();
+    super.dispose();
+  }
+
+  List<NoteHeading> get outline {
+    final b = widget.note.body;
+    if (b != _outlineOf) {
+      _outlineOf = b;
+      _outline = noteOutline(b);
+      _headingKeys = [for (final _ in _outline) GlobalKey()];
+    }
+    if (_imageKeys.length != widget.note.imageIds.length) _imageKeys = [for (final _ in widget.note.imageIds) GlobalKey()];
+    return _outline;
+  }
+
+  /// Sayfa metinleri (belge başına bir kez çıkarılır).
+  static final _pageTexts = <String, Future<List<String>>>{};
+
+  Future<_DocMap?> _docMap(BankNote n) {
+    final key = '${n.docId}|${n.body.length}|${n.body.hashCode}';
+    if (_map != null && key == _mapOf) return _map!;
+    _mapOf = key;
+    final heads = [for (final h in outline) h.title];
+    return _map = () async {
+      try {
+        final pdf = await prepare(n);
+        if (pdf == null || !_isPdf(pdf)) return null;
+        final texts = await (_pageTexts[n.docId!] ??= compute(pdfPageTexts, pdf));
+        if (texts.isEmpty) return null;
+        final idx = PageIndex(texts);
+        var range = n.body.trim().isEmpty ? null : idx.rangeOf(n.body);
+        if (range != null && range.$1 == 0 && range.$2 >= texts.length - 1) range = null;
+        final hp = <int?>[];
+        var from = range?.$1 ?? 0;
+        for (final h in heads) {
+          final p = idx.pageOf(h, from: from);
+          hp.add(p);
+          if (p != null) from = p;
+        }
+        return _DocMap(texts.length, range, hp);
+      } catch (_) {
+        return null;
+      }
+    }();
+  }
+
+  void _goText(int i) {
+    final c = _headingKeys[i].currentContext;
+    if (c != null) Scrollable.ensureVisible(c, duration: const Duration(milliseconds: 350), alignment: 0.05);
+  }
+
+  void _goImage(int i) {
+    final c = _imageKeys[i].currentContext;
+    if (c != null) Scrollable.ensureVisible(c, duration: const Duration(milliseconds: 350), alignment: 0.05);
+  }
+
+  /// Bölüme git: orijinal görünümde başlığın sayfası, metinde başlığın kendisi.
+  Future<void> _goHeading(int i, bool original) async {
+    if (!original) {
+      _goText(i);
+      return;
+    }
+    final m = await _map;
+    final p = m == null || i >= m.headingPages.length ? null : m.headingPages[i];
+    if (!mounted) return;
+    if (p == null) {
+      // Sayfası bulunamadı: metin görünümünde başlığa git.
+      setState(() => _original = false);
+      WidgetsBinding.instance.addPostFrameCallback((_) => _goText(i));
+      return;
+    }
+    final r = m!.range;
+    if (r != null && !_whole && (p < r.$1 || p > r.$2)) setState(() => _whole = true);
+    _jump.value = null;
+    _jump.value = p;
+  }
 
   @override
   Widget build(BuildContext context) {
     final n = widget.note;
+    final heads = outline;
     final bytes = bank.documentBytes(n.docId);
-    if (bytes == null) return widget.text;
+    final text = _NoteText(note: n, color: widget.color, outline: heads, headingKeys: _headingKeys, imageKeys: _imageKeys);
+    if (bytes == null) {
+      return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        if (heads.length >= 2)
+          _SectionsPanel(headings: heads, onTap: _goText)
+        else if (n.imageIds.length >= 2)
+          _SectionsPanel.images(count: n.imageIds.length, onTap: _goImage),
+        text,
+      ]);
+    }
     final isPdf = _isPdf(bytes);
     final hasText = n.body.trim().isNotEmpty || n.imageIds.isNotEmpty;
     final original = _original || !hasText;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        if (hasText)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 14),
-            child: Align(
-              alignment: AlignmentDirectional.centerStart,
-              child: SegmentedButton<bool>(
-                showSelectedIcon: false,
-                segments: [
-                  ButtonSegment(value: true, icon: Icon(originIcon(n.type)), label: Text(tr('Orijinal belge'))),
-                  ButtonSegment(value: false, icon: const Icon(Icons.notes_rounded), label: Text(tr('Metin'))),
-                ],
-                selected: {original},
-                onSelectionChanged: (v) => setState(() => _original = v.first),
+    final map = _docMap(n);
+    return FutureBuilder<_DocMap?>(
+      future: map,
+      builder: (context, snap) {
+        final m = snap.data;
+        final range = _whole ? null : m?.range;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (hasText)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 14),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: SegmentedButton<bool>(
+                    showSelectedIcon: false,
+                    segments: [
+                      ButtonSegment(value: true, icon: Icon(originIcon(n.type)), label: Text(tr('Orijinal belge'))),
+                      ButtonSegment(value: false, icon: const Icon(Icons.notes_rounded), label: Text(tr('Metin'))),
+                    ],
+                    selected: {original},
+                    onSelectionChanged: (v) => setState(() => _original = v.first),
+                  ),
+                ),
               ),
-            ),
-          ),
-        if (!original)
-          widget.text
-        else if (isPdf)
-          _PdfPages(key: ValueKey(n.docId), bytes: bytes, title: n.displayTitle, fileName: _pdfName(n))
-        else if (_ready.containsKey(n.docId))
-          _officeView(n, _ready[n.docId])
-        else
-          FutureBuilder<Uint8List?>(
-            key: ValueKey(n.docId),
-            future: _NoteBodySwitchState.prepare(n),
-            builder: (context, snap) {
-              if (snap.connectionState != ConnectionState.done) {
-                return Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 24),
-                  child: Column(children: [
-                    const CircularProgressIndicator(),
-                    const SizedBox(height: 10),
-                    Text(tr('Sayfalar hazırlanıyor…')),
-                  ]),
-                );
-              }
-              return _officeView(n, snap.data);
-            },
-          ),
-      ],
+            if (m?.range case final r? when original)
+              _RangeBar(range: r, pageCount: m!.pageCount, whole: _whole, onToggle: () => setState(() => _whole = !_whole)),
+            if (heads.length >= 2)
+              _SectionsPanel(
+                headings: heads,
+                pages: original ? m?.headingPages : null,
+                onTap: (i) => _goHeading(i, original),
+              )
+            else if (!original && n.imageIds.length >= 2)
+              _SectionsPanel.images(count: n.imageIds.length, onTap: _goImage),
+            if (!original)
+              text
+            else if (isPdf)
+              _PdfPages(
+                key: ValueKey('${n.docId}|${range?.$1}|${range?.$2}'),
+                bytes: bytes,
+                title: n.displayTitle,
+                fileName: _pdfName(n),
+                range: range,
+                jump: _jump,
+              )
+            else if (_ready.containsKey(n.docId))
+              _officeView(n, _ready[n.docId], range)
+            else
+              FutureBuilder<Uint8List?>(
+                key: ValueKey(n.docId),
+                future: _NoteBodySwitchState.prepare(n),
+                builder: (context, snap) {
+                  if (snap.connectionState != ConnectionState.done) {
+                    return Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 24),
+                      child: Column(children: [
+                        const CircularProgressIndicator(),
+                        const SizedBox(height: 10),
+                        Text(tr('Sayfalar hazırlanıyor…')),
+                      ]),
+                    );
+                  }
+                  return _officeView(n, snap.data, range);
+                },
+              ),
+          ],
+        );
+      },
     );
   }
 
@@ -110,10 +258,10 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
     return n.source;
   }
 
-  Widget _officeView(BankNote n, Uint8List? pdf) {
+  Widget _officeView(BankNote n, Uint8List? pdf, (int, int)? range) {
     if (pdf == null) return _OtherDocument(note: n);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      _PdfPages(bytes: pdf, title: n.displayTitle, fileName: _pdfName(n)),
+      _PdfPages(key: ValueKey('${n.docId}|${range?.$1}|${range?.$2}'), bytes: pdf, title: n.displayTitle, fileName: _pdfName(n), range: range, jump: _jump),
       const SizedBox(height: 6),
       _OtherDocument(note: n),
     ]);
@@ -128,13 +276,176 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
   }
 }
 
+/// Notun okunan metni; başlıklar ayrı satırda, bölüme gidilebilsin diye
+/// her başlığın bir anahtarı var.
+class _NoteText extends StatelessWidget {
+  final BankNote note;
+  final Color color;
+  final List<NoteHeading> outline;
+  final List<GlobalKey> headingKeys;
+  final List<GlobalKey> imageKeys;
+  const _NoteText({required this.note, required this.color, required this.outline, required this.headingKeys, required this.imageKeys});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final n = note;
+    final style = t.textTheme.bodyLarge?.copyWith(height: 1.55);
+    final parts = <Widget>[];
+    if (outline.isEmpty) {
+      parts.add(SelectableText(n.body, style: style));
+    } else {
+      final first = n.body.substring(0, outline.first.offset).trim();
+      if (first.isNotEmpty) parts.add(SelectableText(first, style: style));
+      for (final (i, h) in outline.indexed) {
+        final end = i + 1 < outline.length ? outline[i + 1].offset : n.body.length;
+        final rest = n.body.substring((h.offset + h.title.length).clamp(0, end), end).trim();
+        parts.add(Padding(
+          key: headingKeys[i],
+          padding: EdgeInsets.only(top: parts.isEmpty ? 0 : (h.sub ? 10 : 16), bottom: 4),
+          child: SelectableText(
+            h.title,
+            style: (h.sub ? t.textTheme.titleSmall : t.textTheme.titleMedium)?.copyWith(fontWeight: FontWeight.w800, height: 1.35),
+          ),
+        ));
+        if (rest.isNotEmpty) parts.add(SelectableText(rest, style: style));
+      }
+    }
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      if (n.body.isNotEmpty)
+        Container(
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(
+            color: color.withValues(alpha: 0.07),
+            borderRadius: BorderRadius.circular(16),
+            border: BorderDirectional(start: BorderSide(color: color, width: 4)),
+          ),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: parts),
+        ),
+      for (final (i, id) in n.imageIds.indexed)
+        Padding(
+          key: i < imageKeys.length ? imageKeys[i] : null,
+          padding: const EdgeInsets.only(top: 14),
+          child: ClipRRect(borderRadius: BorderRadius.circular(12), child: ColoredBox(color: Colors.white, child: BankImage(id))),
+        ),
+    ]);
+  }
+}
+
+/// "Bölümler" listesi: dokununca o bölüme gidilir.
+class _SectionsPanel extends StatelessWidget {
+  final List<String> titles;
+  final List<bool> subs;
+  final List<int?>? pages;
+  final ValueChanged<int> onTap;
+  final bool images;
+
+  _SectionsPanel({required List<NoteHeading> headings, this.pages, required this.onTap})
+      : titles = [for (final h in headings) h.title],
+        subs = [for (final h in headings) h.sub],
+        images = false;
+
+  _SectionsPanel.images({required int count, required this.onTap})
+      : titles = [for (var i = 0; i < count; i++) tr('Görsel {0}', [i + 1])],
+        subs = List.filled(count, false),
+        pages = null,
+        images = true;
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: Card(
+        margin: EdgeInsets.zero,
+        clipBehavior: Clip.antiAlias,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: t.colorScheme.outlineVariant.withValues(alpha: 0.6))),
+        child: ExpansionTile(
+          initiallyExpanded: true,
+          leading: Icon(images ? Icons.photo_library_outlined : Icons.toc_rounded, color: NColors.emerald),
+          title: Text(images ? tr('Görseller · {0}', [titles.length]) : tr('Bölümler · {0}', [titles.length]),
+              style: const TextStyle(fontWeight: FontWeight.w800)),
+          subtitle: Text(tr('Dokunduğunuz bölüm açılır.'), style: TextStyle(color: muted, fontSize: 12.5)),
+          shape: const Border(),
+          collapsedShape: const Border(),
+          childrenPadding: const EdgeInsets.only(bottom: 8),
+          children: [
+            ConstrainedBox(
+              constraints: const BoxConstraints(maxHeight: 320),
+              child: ListView.builder(
+                shrinkWrap: true,
+                padding: EdgeInsets.zero,
+                itemCount: titles.length,
+                itemBuilder: (context, i) {
+                  final p = pages != null && i < pages!.length ? pages![i] : null;
+                  return ListTile(
+                    dense: true,
+                    visualDensity: VisualDensity.compact,
+                    contentPadding: EdgeInsetsDirectional.only(start: subs[i] ? 40 : 16, end: 12),
+                    title: Text(titles[i],
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(fontWeight: subs[i] ? FontWeight.w500 : FontWeight.w700, fontSize: subs[i] ? 13.5 : 14.5)),
+                    trailing: p == null
+                        ? const Icon(Icons.chevron_right_rounded, size: 20)
+                        : Text(tr('s. {0}', [p + 1]), style: TextStyle(color: muted, fontSize: 12.5, fontWeight: FontWeight.w600)),
+                    onTap: () => onTap(i),
+                  );
+                },
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Belgeden bölünerek alınan notta: bu bölümün sayfaları / belgenin tamamı.
+class _RangeBar extends StatelessWidget {
+  final (int, int) range;
+  final int pageCount;
+  final bool whole;
+  final VoidCallback onToggle;
+  const _RangeBar({required this.range, required this.pageCount, required this.whole, required this.onToggle});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final (a, b) = range;
+    final pages = a == b ? tr('Sayfa {0}', [a + 1]) : tr('Sayfa {0}–{1}', [a + 1, b + 1]);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Container(
+        padding: const EdgeInsetsDirectional.fromSTEB(14, 8, 8, 8),
+        decoration: BoxDecoration(color: NColors.emerald.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(14)),
+        child: Row(children: [
+          const Icon(Icons.bookmark_rounded, color: NColors.emerald, size: 20),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(
+              whole ? tr('Belgenin tamamı · {0} sayfa', [pageCount]) : tr('Bu bölüm: {0} / {1}', [pages, pageCount]),
+              style: t.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
+            ),
+          ),
+          TextButton(onPressed: onToggle, child: Text(whole ? tr('Yalnız bu bölüm') : tr('Belgenin tamamı'))),
+        ]),
+      ),
+    );
+  }
+}
+
 /// PDF'in sayfaları, belgenin kendi görünümüyle. Dokununca tam ekran
-/// (yakınlaştırma, yazdırma, paylaşma) açılır.
+/// (yakınlaştırma, yazdırma, paylaşma) açılır. [range] verilirse yalnız o
+/// sayfalar gösterilir; [jump] değişince o sayfaya kaydırılır.
 class _PdfPages extends StatefulWidget {
   final Uint8List bytes;
   final String title;
   final String fileName;
-  const _PdfPages({super.key, required this.bytes, required this.title, required this.fileName});
+  final (int, int)? range;
+  final ValueNotifier<int?>? jump;
+  const _PdfPages({super.key, required this.bytes, required this.title, required this.fileName, this.range, this.jump});
 
   @override
   State<_PdfPages> createState() => _PdfPagesState();
@@ -142,28 +453,66 @@ class _PdfPages extends StatefulWidget {
 
 class _PdfPagesState extends State<_PdfPages> {
   static const _maxPages = 80;
-  final _pages = <Uint8List>[];
+
+  /// (belgedeki sayfa no, görsel)
+  final _pages = <(int, Uint8List)>[];
+  final _keys = <int, GlobalKey>{};
   bool _done = false;
   bool _failed = false;
   bool _more = false;
+  int? _pending;
 
   @override
   void initState() {
     super.initState();
+    widget.jump?.addListener(_onJump);
+    _pending = widget.jump?.value;
     _render();
+  }
+
+  @override
+  void dispose() {
+    widget.jump?.removeListener(_onJump);
+    super.dispose();
+  }
+
+  void _onJump() {
+    final p = widget.jump?.value;
+    if (p == null) return;
+    _pending = p;
+    _tryJump();
+  }
+
+  void _tryJump() {
+    final p = _pending;
+    if (p == null) return;
+    final c = _keys[p]?.currentContext;
+    if (c == null) return;
+    _pending = null;
+    Scrollable.ensureVisible(c, duration: const Duration(milliseconds: 350), alignment: 0.02);
   }
 
   Future<void> _render() async {
     try {
-      final pages = NoteBodySwitch.debugPages?.call(widget.bytes) ?? Printing.raster(widget.bytes, dpi: 120).asyncMap((r) => r.toPng());
-      await for (final png in pages) {
+      final r = widget.range;
+      final wanted = r == null ? null : [for (var i = r.$1; i <= r.$2; i++) i];
+      final Stream<(int, Uint8List)> pages;
+      if (NoteBodySwitch.debugPages case final dbg?) {
+        var i = 0;
+        pages = dbg(widget.bytes).map((png) => (i++, png)).where((e) => wanted == null || wanted.contains(e.$1));
+      } else {
+        var i = 0;
+        pages = Printing.raster(widget.bytes, pages: wanted, dpi: 120).asyncMap((r) async => (wanted == null ? i++ : wanted[i++], await r.toPng()));
+      }
+      await for (final pg in pages) {
         if (!mounted) return;
         if (_pages.length >= _maxPages) {
           _more = true;
           break;
         }
-        if (!mounted) return;
-        setState(() => _pages.add(png));
+        _keys[pg.$1] = GlobalKey();
+        setState(() => _pages.add(pg));
+        if (_pending == pg.$1) WidgetsBinding.instance.addPostFrameCallback((_) => _tryJump());
       }
     } catch (_) {
       _failed = true;
@@ -183,11 +532,12 @@ class _PdfPagesState extends State<_PdfPages> {
           alignment: AlignmentDirectional.centerEnd,
           child: TextButton.icon(onPressed: _full, icon: const Icon(Icons.open_in_full_rounded, size: 18), label: Text(tr('Tam ekran, yakınlaştır, yazdır'))),
         ),
-        for (final (i, p) in _pages.indexed)
+        for (final (no, p) in _pages)
           Padding(
+            key: _keys[no],
             padding: const EdgeInsets.only(bottom: 14),
             child: Semantics(
-              label: tr('Sayfa {0}', [i + 1]),
+              label: tr('Sayfa {0}', [no + 1]),
               button: true,
               child: GestureDetector(
                 onTap: _full,

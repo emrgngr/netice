@@ -88,9 +88,15 @@ Future<void> noteFromDocument(BuildContext context, {NoteKind kind = NoteKind.su
       if (text.isEmpty && docId == null) continue;
       final parts = splitNoteText(text);
       final base = _fileTitle(name);
+      var last = '';
       for (var i = 0; i < parts.length; i++) {
         final p = parts[i];
-        final t = parts.length == 1 ? base : (p.title.isEmpty ? tr('{0} · Bölüm {1}', [base, i + 1]) : '$base · ${p.title}');
+        // Başlık: bölümün başlığı; yoksa ilk satırlardaki başlık; o da yoksa
+        // önceki bölümün devamı.
+        var head = p.title.isNotEmpty ? p.title : partHeading(p.body);
+        if (head.isEmpty && last.isNotEmpty) head = tr('{0} (devam)', [last]);
+        if (p.title.isNotEmpty || partHeading(p.body).isNotEmpty) last = head;
+        final t = parts.length == 1 ? base : (head.isEmpty ? tr('{0} · Bölüm {1}', [base, i + 1]) : '$base · $head');
         drafts.add(NoteDraft(name, NoteOrigin.ofFile(name), t, p.body, docId: docId));
       }
     }

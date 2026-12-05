@@ -430,7 +430,12 @@ class NoteViewScreen extends StatelessWidget {
                     if (n.grade.isNotEmpty) ...[const SizedBox(width: 8), Pill(n.grade, color: NColors.gray)],
                   ]),
                   const SizedBox(height: 12),
-                  Text(n.displayTitle, style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800)),
+                  if (n.docSection case (final doc, _))
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 2),
+                      child: Text(doc, style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6), fontWeight: FontWeight.w600)),
+                    ),
+                  Text(n.shortTitle, style: t.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.w800)),
                   if (n.topicLabel.isNotEmpty && n.topicLabel != n.displayTitle)
                     Padding(
                       padding: const EdgeInsets.only(top: 4),
@@ -439,26 +444,8 @@ class NoteViewScreen extends StatelessWidget {
                   const SizedBox(height: 14),
                   NoteFlowCard(note: n),
                   const SizedBox(height: 18),
-                  NoteBodySwitch(
-                    note: n,
-                    text: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                      if (n.body.isNotEmpty)
-                        Container(
-                          padding: const EdgeInsets.all(16),
-                          decoration: BoxDecoration(
-                            color: c.withValues(alpha: 0.07),
-                            borderRadius: BorderRadius.circular(16),
-                            border: BorderDirectional(start: BorderSide(color: c, width: 4)),
-                          ),
-                          child: SelectableText(n.body, style: t.textTheme.bodyLarge?.copyWith(height: 1.55)),
-                        ),
-                      for (final id in n.imageIds)
-                        Padding(
-                          padding: const EdgeInsets.only(top: 14),
-                          child: ClipRRect(borderRadius: BorderRadius.circular(12), child: ColoredBox(color: Colors.white, child: BankImage(id))),
-                        ),
-                    ]),
-                  ),
+                  NoteBodySwitch(note: n, color: c),
+                  _SectionNav(note: n),
                   if (n.tags.isNotEmpty || n.source.isNotEmpty) ...[
                     const SizedBox(height: 18),
                     Wrap(spacing: 6, runSpacing: 6, children: [
@@ -489,4 +476,51 @@ Future<void> openNotesPdf(BuildContext context, List<BankNote> notes, {required 
       image: bank.imageBytes,
     ),
   );
+}
+
+
+/// Aynı belgeden bölünmüş notlarda önceki / sonraki bölüme geçiş.
+class _SectionNav extends StatelessWidget {
+  final BankNote note;
+  const _SectionNav({required this.note});
+
+  @override
+  Widget build(BuildContext context) {
+    final doc = note.docId;
+    if (doc == null) return const SizedBox.shrink();
+    final parts = bank.notes.where((x) => x.docId == doc && !x.archived).toList();
+    if (parts.length < 2) return const SizedBox.shrink();
+    final i = parts.indexWhere((x) => x.id == note.id);
+    if (i < 0) return const SizedBox.shrink();
+    void go(BankNote x) => Navigator.of(context).pushReplacement(MaterialPageRoute(builder: (_) => NoteViewScreen(noteId: x.id)));
+    Widget btn(BankNote x, bool next) => Expanded(
+          child: OutlinedButton(
+            onPressed: () => go(x),
+            style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12)),
+            child: Row(children: [
+              if (!next) const Icon(Icons.chevron_left_rounded),
+              Expanded(
+                child: Column(crossAxisAlignment: next ? CrossAxisAlignment.end : CrossAxisAlignment.start, children: [
+                  Text(next ? tr('Sonraki bölüm') : tr('Önceki bölüm'), style: const TextStyle(fontSize: 12)),
+                  Text(x.shortTitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+                ]),
+              ),
+              if (next) const Icon(Icons.chevron_right_rounded),
+            ]),
+          ),
+        );
+    return Padding(
+      padding: const EdgeInsets.only(top: 18),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Text(tr('Bölüm {0} / {1}', [i + 1, parts.length]),
+            textAlign: TextAlign.center, style: TextStyle(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6), fontWeight: FontWeight.w600)),
+        const SizedBox(height: 8),
+        Row(children: [
+          if (i > 0) btn(parts[i - 1], false) else const Spacer(),
+          const SizedBox(width: 10),
+          if (i + 1 < parts.length) btn(parts[i + 1], true) else const Spacer(),
+        ]),
+      ]),
+    );
+  }
 }

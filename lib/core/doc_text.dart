@@ -113,7 +113,11 @@ class _Font {
   double width(int code) => widths[code] ?? dw;
 }
 
-String pdfText(Uint8List data) {
+String pdfText(Uint8List data) => pdfPageTexts(data).join('\n');
+
+/// PDF'in yazısı sayfa sayfa (her sayfa ayrı metin). Bölüme ait sayfayı
+/// bulmak için kullanılır; yazı çıkmazsa sayfalar boş metin olur.
+List<String> pdfPageTexts(Uint8List data) {
   final raw = latin1.decode(data);
   final objs = <int, _Obj>{};
 
@@ -344,8 +348,9 @@ String pdfText(Uint8List data) {
     pages.addAll([for (final e in objs.entries) if (isPage.hasMatch(e.value.dict)) e.key]..sort());
   }
 
-  final out = StringBuffer();
+  final texts = <String>[];
   for (final p in pages) {
+    final out = StringBuffer();
     final d = body(p);
     final fonts = fontsOf(resourcesOf(p));
     final contents = <int>[];
@@ -369,9 +374,9 @@ String pdfText(Uint8List data) {
       final f = fonts[name];
       return f == null ? null : fontOf(f);
     }, out);
-    out.writeln();
+    texts.add(out.toString().replaceAll(RegExp(r'[ \t]{2,}'), ' '));
   }
-  return out.toString().replaceAll(RegExp(r'[ \t]{2,}'), ' ');
+  return texts;
 }
 
 _CMap _parseCMap(String s) {

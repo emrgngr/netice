@@ -776,6 +776,21 @@ class BankNote {
 
   String get displayTitle => title.trim().isNotEmpty ? title.trim() : (topicLabel.isNotEmpty ? topicLabel : tr('Adsız not'));
 
+  /// Belgeden bölünerek alınmış notta (başlık "Belge adı · Bölüm"):
+  /// (belge adı, bölüm başlığı). Kartta bölüm adı öne çıksın diye.
+  (String, String)? get docSection {
+    final s = source.trim();
+    if (s.isEmpty) return null;
+    final base = s.replaceAll(RegExp(r'\.[^.]+$'), '').replaceAll('_', ' ').trim();
+    final t = title.trim();
+    if (base.isEmpty || !t.startsWith('$base · ')) return null;
+    final rest = t.substring(base.length + 3).trim();
+    return rest.isEmpty ? null : (base, rest);
+  }
+
+  /// Kısa başlık: bölünmüş notta yalnız bölüm adı.
+  String get shortTitle => docSection?.$2 ?? displayTitle;
+
   String get searchText => [subject, grade, topic, outcome, title, body, ...tags, source].join(' ').toLowerCase();
 
   BankNote copyWith({

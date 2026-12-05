@@ -50,6 +50,11 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.19', [
+        ReleaseItem(tr('Kütüphanede belgeden bölünen ders notunun bölümüne dokununca belgenin başı değil, o bölümün sayfaları açılır.')),
+        ReleaseItem(tr('Her not ve belgede "Bölümler" listesi: başlığa dokununca orijinal belgede o sayfaya, metinde o başlığa gidilir.')),
+        ReleaseItem(tr('Bölüm kartlarında bölüm adı başta görünür; notta önceki ve sonraki bölüme geçiş düğmeleri var.')),
+      ]),
       ReleaseNote('1.0.18', [
         ReleaseItem(tr('"Otomatik" görünüm artık saate göre değişir: gündüz açık, gece koyu. Telefonun ayarına uymak için "Sistem" seçeneği eklendi.')),
         ReleaseItem(tr('Neden Netice ekranındaki fiyat, Pro ekranındaki mağaza fiyatıyla aynı gösterilir.')),
