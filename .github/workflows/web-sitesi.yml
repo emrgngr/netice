@@ -206,6 +206,10 @@ jobs:
           CEVIRI_MODEL: ${{ vars.CEVIRI_MODEL }}
         run: python3 tool/site/cevir.py web-sitesi build/site
 
+      # Google AdSense kodu her sayfanın <head> bölümünde olmalı (çeviriler dahil).
+      - name: AdSense kodu her sayfada
+        run: python3 tool/site/adsense.py build/site
+
       - name: Türkçe bilgisayar videosu (yüksek kaliteli sürüm varsa)
         run: |
           if [ -f build/site/video/tr/bilgisayar.mp4 ]; then
