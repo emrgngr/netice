@@ -60,18 +60,18 @@ Future<KeySource?> pickKeySource(BuildContext context) => showSheet<KeySource>(
 
 /// Seçilen kaynaktan cevap anahtarlarını okur. İptal ya da hata olursa null.
 Future<KeyImport?> importKey(BuildContext context, KeySource src,
-    {required int questions, required int choices, required int booklets}) async {
+    {required int questions, required int choices, required int booklets, List<int>? sectionSizes}) async {
   try {
     switch (src) {
       case KeySource.document:
-        return await _fromDocument(context, choices: choices);
+        return await _fromDocument(context, choices: choices, sectionSizes: sectionSizes);
       case KeySource.gallery || KeySource.camera:
         final f = await ImagePicker().pickImage(
             source: src == KeySource.camera ? ImageSource.camera : ImageSource.gallery, requestFullMetadata: false);
         if (f == null) return null;
         final text = await _ocr(f.path);
         if (!context.mounted) return null;
-        return _check(context, parseKeyText(text, questions: 100, choices: choices));
+        return _check(context, parseKeyText(text, questions: 100, choices: choices, sectionSizes: sectionSizes));
       case KeySource.neticeForm:
         return await _fromNeticeForms(context, questions: questions, choices: choices, booklets: booklets);
     }
@@ -91,7 +91,7 @@ KeyImport? _check(BuildContext context, KeyImport r) {
   return r;
 }
 
-Future<KeyImport?> _fromDocument(BuildContext context, {required int choices}) async {
+Future<KeyImport?> _fromDocument(BuildContext context, {required int choices, List<int>? sectionSizes}) async {
   final files = await FilePicker.pickFiles(
     dialogTitle: tr('Cevap anahtarı belgesi'),
     type: FileType.custom,
@@ -120,7 +120,7 @@ Future<KeyImport?> _fromDocument(BuildContext context, {required int choices}) a
     toast(context, tr('Belgeden yazı okunamadı. Eski .doc dosyalarını Word\'de .docx olarak kaydedip deneyin.'));
     return null;
   }
-  return _check(context, parseKeyText(text, questions: 100, choices: choices));
+  return _check(context, parseKeyText(text, questions: 100, choices: choices, sectionSizes: sectionSizes));
 }
 
 Future<String> _ocr(String path) async {

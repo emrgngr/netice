@@ -15,6 +15,7 @@ import 'widgets.dart';
 import '../l10n/l10n.dart';
 import '../core/ads.dart';
 import 'ad_slot.dart';
+import 'official_exam_screen.dart';
 
 /// Öğrencinin sınav geçmişi, gelişim grafiği ve güçlü/zayıf kazanımları.
 class StudentDetailScreen extends StatelessWidget {
@@ -186,6 +187,7 @@ class StudentDetailScreen extends StatelessWidget {
                             Text(L10n.percent((e.value.$1 * 100).round()),
                                 style: const TextStyle(fontWeight: FontWeight.w800, fontFeatures: tabular)),
                             Text(tr('  sınıf %{0}', [(e.value.$2 * 100).round()]), style: TextStyle(color: muted, fontSize: 12)),
+                            if (e.value.$1 < 0.5) MebiStudyButton(topic: e.key, compact: true),
                           ]),
                           const SizedBox(height: 5),
                           ClipRRect(

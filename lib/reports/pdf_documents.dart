@@ -31,6 +31,7 @@ import '../l10n/l10n.dart';
 import 'brand_footer.dart';
 import 'kid_pdf.dart';
 import 'kid_reports_pdf.dart';
+import '../core/official_exams.dart';
 
 part 'teaching_pdf.dart';
 part 'student_pages_pdf.dart';

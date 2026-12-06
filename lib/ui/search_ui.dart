@@ -44,6 +44,7 @@ import 'home_screen.dart' show startScanFlow;
 import 'invite_screen.dart';
 import 'lan_sync_screen.dart';
 import 'new_exam_screen.dart';
+import 'official_exam_screen.dart';
 import 'pro_screen.dart';
 import 'music_screen.dart';
 import 'sample_reports_screen.dart';
@@ -196,6 +197,10 @@ bool get _mobile => defaultTargetPlatform == TargetPlatform.android || defaultTa
 List<SearchEntry> featureEntries() => [
   _feature(MenuGroupId.exam, tr('Yeni sınav'), tr('Cevap anahtarıyla başlayın'), 'sinav olustur ekle cevap anahtari quiz test exam new',
       _Target(page: () => const NewExamScreen(), section: Section.newExam), boost: 2),
+  if (L10n.code == 'tr')
+    _feature(MenuGroupId.exam, tr('MEBİ / ÖSYM denemesi'), tr('LGS, TYT, AYT, YDT ve KPSS denemelerini hazır düzenle kâğıtta uygulayın'),
+        'mebi meb osym ösym lgs tyt ayt ydt kpss yks deneme resmi kitapcik cevap anahtari official mock exam',
+        _Target(page: () => const OfficialExamScreen(), icon: Icons.account_balance_rounded), boost: 1),
   _feature(MenuGroupId.exam, tr('Kâğıt okut'), tr('Fotoğraf, taranmış PDF ya da telefondan'), 'okut oku tara kamera optik form kagit scan read',
       _Target(action: startScanFlow, section: Section.scan), boost: 2),
   _feature(MenuGroupId.exam, tr('Tüm sınıfları toplu okut'), tr('Birden çok sınıfa verilen sınavın kâğıtları karışık okutulur, her kâğıt doğru sınıfa yerleşir'),
