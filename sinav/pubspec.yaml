@@ -2,7 +2,7 @@ name: netice_sinav
 description: "Netice Sınav: KPSS, YDS, ALES, DGS, YKS, LGS ve diğer sınavlar için konu özeti, hap bilgi ve deneme."
 publish_to: 'none'
 
-version: 1.0.5+6
+version: 1.0.6+7
 
 environment:
   sdk: ^3.14.0
