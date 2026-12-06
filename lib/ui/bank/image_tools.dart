@@ -127,7 +127,7 @@ Future<Uint8List?> pickBankImage(BuildContext context) async {
     if (pages.isEmpty || !context.mounted) return null;
     return await Navigator.of(context).push<Uint8List>(MaterialPageRoute(builder: (_) => CropScreen(pages: pages)));
   } catch (e) {
-    if (context.mounted) toast(context, tr('Açılamadı: {0}', [e]));
+    if (context.mounted) toast(context, tr('Açılamadı: {0}', [errorText(e)]));
     return null;
   }
 }

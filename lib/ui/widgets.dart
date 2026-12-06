@@ -7,6 +7,7 @@ import '../core/models.dart';
 import 'logo.dart';
 import 'theme.dart';
 import '../l10n/l10n.dart';
+export '../core/error_text.dart';
 
 /// Rakam önde: büyük, tabular rakamlı istatistik kartı.
 class StatCard extends StatelessWidget {

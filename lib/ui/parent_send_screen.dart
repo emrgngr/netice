@@ -356,7 +356,7 @@ class ParentSender {
           return false;
       }
     } catch (e) {
-      _toast(tr('Karne paylaşılamadı: {0}', [e]));
+      _toast(tr('Karne paylaşılamadı: {0}', [errorText(e)]));
       return false;
     }
   }

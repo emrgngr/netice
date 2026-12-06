@@ -265,7 +265,7 @@ class _RaceScreenState extends State<RaceScreen> {
         if (mounted) {
           setState(() {
             _starting = false;
-            _error = tr('Yarışma açılamadı: {0}', [e]);
+            _error = tr('Yarışma açılamadı: {0}', [errorText(e)]);
           });
         }
         return;

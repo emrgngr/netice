@@ -65,7 +65,7 @@ class _OutcomeListsScreenState extends State<OutcomeListsScreen> with Selectable
       final name = f.name.replaceAll(RegExp(r'\.[^.]+$'), '');
       await _confirm(context, name, items);
     } catch (e) {
-      if (context.mounted) toast(context, tr('Dosya okunamadı: {0}', [e]));
+      if (context.mounted) toast(context, tr('Dosya okunamadı: {0}', [errorText(e)]));
     }
   }
 

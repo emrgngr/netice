@@ -154,7 +154,7 @@ class _MarkedBatchScreenState extends State<MarkedBatchScreen> {
       }
       return Uint8List.fromList(ZipEncoder().encode(archive));
     } catch (e) {
-      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [errorText(e)]));
       return null;
     } finally {
       nav.pop();

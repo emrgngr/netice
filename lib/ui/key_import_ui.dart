@@ -75,7 +75,7 @@ Future<KeyImport?> importKey(BuildContext context, KeySource src,
         return await _fromNeticeForms(context, questions: questions, choices: choices, booklets: booklets);
     }
   } catch (e) {
-    if (context.mounted) toast(context, tr('Okunamadı: {0}', [e]));
+    if (context.mounted) toast(context, tr('Okunamadı: {0}', [errorText(e)]));
     return null;
   }
 }

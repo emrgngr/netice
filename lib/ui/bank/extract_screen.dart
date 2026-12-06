@@ -160,7 +160,7 @@ class _ExtractQuestionsScreenState extends State<ExtractQuestionsScreen> {
       });
       if (!_hasSource) toast(context, tr('Belgeden yazı okunamadı.'));
     } catch (e) {
-      if (mounted) toast(context, tr('Okunamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Okunamadı: {0}', [errorText(e)]));
     } finally {
       if (mounted) setState(() => _loading = false);
     }

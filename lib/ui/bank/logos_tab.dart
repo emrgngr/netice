@@ -44,7 +44,7 @@ Future<(Uint8List, String)?> pickLogoFile(BuildContext context) async {
     if (name.contains('.')) name = name.substring(0, name.lastIndexOf('.'));
     return (bytes, name.replaceAll(RegExp(r'[_-]+'), ' ').trim());
   } catch (e) {
-    if (context.mounted) toast(context, tr('Açılamadı: {0}', [e]));
+    if (context.mounted) toast(context, tr('Açılamadı: {0}', [errorText(e)]));
     return null;
   }
 }

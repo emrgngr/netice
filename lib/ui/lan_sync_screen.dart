@@ -67,7 +67,7 @@ class _LanSyncScreenState extends State<LanSyncScreen> {
     try {
       await host.start();
     } catch (e) {
-      if (mounted) toast(context, tr('Ağ bağlantısı açılamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Ağ bağlantısı açılamadı: {0}', [errorText(e)]));
       return;
     }
     final addrs = await LanHost.localAddresses();
@@ -159,7 +159,7 @@ class _LanSyncScreenState extends State<LanSyncScreen> {
   String _error(Object e) => switch (e is LanException ? e.message : '') {
         'pin' => tr('Kod yanlış. Toplayıcı cihazdaki kodu yeniden yazın.'),
         'exam' => tr('Bu sonuçlar toplayıcıdaki ortak sınava ait değil.'),
-        _ => tr('Bağlantı kurulamadı: {0}', [e]),
+        _ => tr('Bağlantı kurulamadı: {0}', [errorText(e)]),
       };
 
   Future<void> _connect(LanPeer p) async {

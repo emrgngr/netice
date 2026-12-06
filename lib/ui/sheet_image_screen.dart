@@ -63,7 +63,7 @@ class _SheetImageScreenState extends State<SheetImageScreen> {
         text: tr('{0} "{1}" sınavındaki işaretli kâğıdı ektedir. Yeşil: doğru, kırmızı: yanlış, kesikli: doğru cevap.{2}', [st?.fullName ?? tr('Öğrencinin'), widget.exam.name, downloadSignature]),
       ));
     } catch (e) {
-      if (mounted) toast(context, tr('Paylaşılamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Paylaşılamadı: {0}', [errorText(e)]));
     }
   }
 

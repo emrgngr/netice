@@ -170,7 +170,7 @@ class _ScanScreenState extends State<ScanScreen> {
       final e = out.error;
       final msg = e is OmrException ? e.message : 'Okunamadı: {0}';
       final region = e is OmrException ? _regionOf(e.message) : tr('formun tamamı');
-      _fail(source, e is OmrException ? tr(e.message) : tr('Okunamadı: {0}', [e]), region: region);
+      _fail(source, e is OmrException ? tr(e.message) : tr('Okunamadı: {0}', [errorText(e)]), region: region);
       // Görüntü saklanır: "Okunamayan kâğıtlar" bölümünden yeniden okutulur ya da elle girilir.
       StoreScope.of(context).addUnreadScan(_exam.id, source, e is OmrException ? msg : '$e', region: region, jpeg: out.preview);
       return;
@@ -266,7 +266,7 @@ class _ScanScreenState extends State<ScanScreen> {
     try {
       await host.start();
     } catch (e) {
-      if (mounted) toast(context, tr('Ağ bağlantısı açılamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Ağ bağlantısı açılamadı: {0}', [errorText(e)]));
       return;
     }
     final addrs = await LanHost.localAddresses();
@@ -303,7 +303,7 @@ class _ScanScreenState extends State<ScanScreen> {
     try {
       files = await ImagePicker().pickMultiImage(requestFullMetadata: false);
     } catch (e) {
-      if (mounted) toast(context, tr('Galeri açılamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Galeri açılamadı: {0}', [errorText(e)]));
       return;
     }
     if (files.isEmpty) return;
@@ -378,7 +378,7 @@ class _ScanScreenState extends State<ScanScreen> {
             if (!mounted) return;
           }
         } catch (e) {
-          if (mounted) _fail(f.name, tr('PDF açılamadı: {0}', [e]));
+          if (mounted) _fail(f.name, tr('PDF açılamadı: {0}', [errorText(e)]));
         }
         await drain(0);
         if (!mounted) return;

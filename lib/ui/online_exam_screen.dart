@@ -88,7 +88,7 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
         pages.add(await p.toPng());
       }
     } catch (e) {
-      if (mounted) toast(context, tr('PDF açılamadı: {0}', [e]));
+      if (mounted) toast(context, tr('PDF açılamadı: {0}', [errorText(e)]));
     }
     if (!mounted) return;
     setState(() {
@@ -125,7 +125,7 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
       if (mounted) {
         setState(() {
           _starting = false;
-          _error = tr('Sınıf açılamadı: {0}', [e]);
+          _error = tr('Sınıf açılamadı: {0}', [errorText(e)]);
         });
       }
       return;

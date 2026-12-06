@@ -412,7 +412,7 @@ extension on _BatchFormsScreenState {
       }
     } catch (e) {
       nav.pop();
-      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [errorText(e)]));
       return;
     }
     nav.pop();

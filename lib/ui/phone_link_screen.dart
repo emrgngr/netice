@@ -122,7 +122,7 @@ class _PhoneLinkScreenState extends State<PhoneLinkScreen> {
       if (!mounted) return;
       setState(() => _status = e is LanException && e.message == 'pin'
           ? tr('Kod yanlış. Bilgisayardaki kodu yeniden yazın.')
-          : tr('Bağlantı kurulamadı: {0}', [e]));
+          : tr('Bağlantı kurulamadı: {0}', [errorText(e)]));
     }
   }
 
