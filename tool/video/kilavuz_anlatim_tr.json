@@ -56,5 +56,12 @@
  "k_sonuc_kosesi": "Telefon kullanılmayan kurumlarda kurum bilgisayarını Sonuç köşesi olarak açın. Ekran tam ekran olur; öğrenci kartındaki sekiz karakterlik sonuç kodunu ekrandaki tuşlarla yazar.",
  "k_sonuc_kosesi_ac": "Kod doğruysa yalnız o öğrencinin sonucu görünür. Süre dolunca ekran kendiliğinden kapanır ve sıradaki öğrenciye hazır olur. Çok fazla yanlış denemede ekran kısa bir süre bekletir.",
  "k_akilli_tahta": "Akıllı tahtada öğrenciler sırayla gelir. Kod gizli yazılır ve sonuç bulanık görünür; öğrenci alanı basılı tuttuğunda okunur. Böylece arkadaşları sonucu göremez.",
- "k_tahta_sinif": "Sınıf görünümünde isim yoktur. Herkes kendi sonucunu kodunun son dört karakteriyle bulur. Yanında soru soru sınıf başarısı ve puan dağılımı sınıfla birlikte incelenir."
+ "k_tahta_sinif": "Sınıf görünümünde isim yoktur. Herkes kendi sonucunu kodunun son dört karakteriyle bulur. Yanında soru soru sınıf başarısı ve puan dağılımı sınıfla birlikte incelenir.",
+ "k_uzun_sinav": "Bir sınavda yüz altmış soruya kadar soru olabilir. Yüzden çok soruda form daha küçük dairelerle beş sütun hâlinde tek kâğıda basılır. TYT, KPSS ve tüm AYT tek forma sığar.",
+ "k_resmi_sinav": "MEBİ ve ÖSYM denemelerini kâğıtta uygulayın. LGS, TYT, AYT ya da KPSS'yi seçin; soru sayıları ve dersler hazır gelir. Kitapçığı resmî siteden indirin, cevap anahtarını ekleyin ve kâğıtları okutun. Netice soruları kopyalamaz, yalnız okur ve analiz eder.",
+ "k_konudan_sinav": "Konudan sınava kartı bütün yolu tek ekranda toplar. Önce ders notunu hazırlayın, sonra istediğiniz tarzda soru üretin, kitapçığı ve optik formu basın, kâğıtları okutun ve analizleri açın. Her adımın durumu yanında görünür.",
+ "k_yz_not": "Yapay zekâyla not hazırla ekranında konuyu, dersi ve sınıf düzeyini yazın. Not türünü ve uzunluğu seçin. İnternette kaynak ara açıkken yapay zekâ güvenilir kaynakları bulur ve metinde numarayla atıf yapar.",
+ "k_kaynakca": "Not sizin adınızla kaydedilir. Altında kaynakça ve telif satırı yer alır. Atıf biçimini APA, MLA, Chicago, IEEE ya da İSNAD gibi on iki biçimden seçebilirsiniz. Kaynaklar yalnız gerçek arama sonuçlarından gelir.",
+ "k_soru_tarzi": "Nottan soru üretirken soru tarzını seçin: LGS, TYT, AYT, KPSS ya da PISA, SAT ve IB gibi kırka yakın sınav. Şekil, grafik ve tablolu soruları açın, isterseniz yalnız belli bir konudan sorulmasını isteyin. Sorular yalnız tarzı örnek alır, kopyalanmaz.",
+ "k_tarzlarim": "Kendi sınav tarzınızı da tanımlayabilirsiniz. Tarzınıza ad verin, kendi sözlerinizle anlatın ve birkaç örnek soru ekleyin. Yapay zekâ aynı tarzda yepyeni sorular yazar."
 }

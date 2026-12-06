@@ -77,6 +77,18 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('A dışındaki her kitapçık için soruların A\'daki numaralarını sırayla yazın (veya "Karışık sıra öner").'),
       tr('Öğrenci formunda kendi kitapçığını işaretler; uygulama cevapları kendiliğinden A sırasına çevirir ve doğru anahtarla puanlar.'),
     ]),
+    GuideTopic(tr('Uzun sınavlar (160 soruya kadar)'), [
+      tr('Yeni sınavda soru sayısını 100\'ün üstüne çıkarın; en fazla 160 soru olabilir.'),
+      tr('100\'den çok soruda form daha küçük dairelerle 5 sütun hâlinde tek kâğıda basılır. Ad soyad ve kimlik alanları bu formda yer almaz; öğrenci numarasını kodlar.'),
+      tr('Formu A4\'e, %100 ölçekle basın. Kâğıtlar telefonla ya da tarayıcıdan PDF ile her zamanki gibi okunur.'),
+    ], tip: tr('TYT ve KPSS (120 soru) ile tüm AYT (160 soru) tek forma sığar. 100 soruya kadar olan formlar eskisi gibi büyük dairelidir.')),
+    if (L10n.code == 'tr')
+      GuideTopic(tr('MEBİ / ÖSYM denemesi (LGS, TYT, AYT, KPSS)'), [
+        tr('Yeni sınav ekranında "MEBİ / ÖSYM denemesi uygula"ya dokunun ve sınav türünü seçin. Soru sayıları, dersler ve yanlış kuralı hazır gelir.'),
+        tr('Kitapçığı ve cevap anahtarını MEBİ\'den ya da ÖSYM\'den indirip kitapçığı basın.'),
+        tr('Cevap anahtarı PDF\'ini "Görselden / belgeden oku" ile ekleyin; anahtar ders ders doğru yere yerleşir.'),
+        tr('Optik formları basın, kâğıtları okutun. Ders ders net, sıralama ve konu raporları hazırdır; zayıf konularda öğrenciye MEBİ önerilir.'),
+      ], tip: tr('Sorular MEB ve ÖSYM\'ye aittir; Netice onları kopyalamaz ve dağıtmaz. Kitapçığı resmî siteden indirip yalnız kendi sınıfınızda kullanın.')),
   ]),
   GuideSection(tr('Form yazdırma'), 'print', [
     GuideTopic(tr('Başka firma formu (yayınevi formu) kullanma'), [
@@ -218,6 +230,42 @@ List<GuideSection> get guideSections => <GuideSection>[
     ], tip: tr('Sonuç köşesi ve akıllı tahtada öğrenci kodunu yazar, yalnız kendi sonucunu görür; ekran kendiliğinden kapanır. Tam ekrandan çıkmak için eğitmen şifresi koyabilirsiniz. İnternet ve sunucu gerekmez.')),
   ]),
   GuideSection(tr('Soru bankası ve kitapçık'), 'library', [
+    GuideTopic(tr('Konudan sınava, tek yolda'), [
+      tr('Ana sayfadaki yeşil "Konudan sınava" kartına ya da Kütüphane\'deki aynı adlı düğmeye dokunun.'),
+      tr('1. adımda yapay zekâyla yeni bir ders notu yazdırın ya da kütüphanenizdeki bir notu seçin.'),
+      tr('Sonra sırayla: istediğiniz sınav tarzında soru üretin, soruları bankaya ekleyin, kitapçığı hazırlayın, sınavı ve optik formu oluşturun, kâğıtları okutun, analizleri açın.'),
+      tr('Her adımın yanında yaptığınız işin durumu görünür; kaldığınız yerden devam edersiniz.'),
+    ], tip: tr('Bütün yol tek ekrandadır: konu → kaynakçalı not → soru → kitapçık → optik form → okuma → analiz.')),
+    GuideTopic(tr('Yapay zekâyla ders notu hazırlayın'), [
+      tr('Kütüphane\'de "Yapay zekâyla not hazırla"ya dokunun.'),
+      tr('Konuyu, dersi ve sınıf düzeyini yazın. İsterseniz müfredatı ya da sınavı (MEB programı, LGS, IB, AP, A Level…) ve kazanımları ekleyin.'),
+      tr('Not türünü (konu anlatımı, özet, hap bilgi, çalışma kâğıdı, ders planı, çalışma rehberi, soru-cevap, örnek olay) ve uzunluğu seçin. Örnekler, kavram sözlüğü, formüller, kavram yanılgıları gibi ekleri işaretleyin.'),
+      tr('"İnternette güvenilir kaynak ara" açıkken yapay zekâ bakanlık, üniversite ve ansiklopedi gibi kaynakları bulur, metinde [1], [2] diye atıf yapar ve kaynakçayı ekler.'),
+      tr('Kendi kaynaklarınızı (kütüphanedeki notlar ya da yapıştırdığınız metin) ve kendi not tarzınızı da ekleyebilirsiniz.'),
+    ], tip: tr('Kaynaklar yalnız gerçek arama sonuçlarından alınır; uydurma kaynak eklenmez. Notu ve kaynakları yine de kontrol edin. Bir not 5 soru hakkı kullanır (çok uzun not 8).')),
+    GuideTopic(tr('Hazırlayan, kaynakça ve atıf biçimi'), [
+      tr('Not sizin adınızla kaydedilir. Adınız "Hazırlayan" alanında yazar; kurum bilgilerinizdeki öğretmen adı kendiliğinden gelir.'),
+      tr('Notu düzenlerken "Kaynakça" bölümünden kaynak ekleyin, sıralayın ya da silin. Metinde [1], [2] diye atıf yapın; numara listedeki sıradır.'),
+      tr('Atıf biçimini seçin: APA, MLA, Chicago, Harvard, IEEE, Vancouver, İSNAD, ISO 690, DIN 1505, ГОСТ, ABNT ya da Sade.'),
+      tr('Notun PDF\'inde kapakta "Hazırlayan", sonda Kaynakça ve "© yıl Ad Soyad" satırı basılır.'),
+    ]),
+    GuideTopic(tr('Soru tarzı seçin (LGS, TYT, SAT, IB…)'), [
+      tr('Nottan soru üretirken "Soru tarzı" satırına dokunun.'),
+      tr('Hazır tarzlardan birini seçin: sınıf içi sınav, MEB yazılı, LGS, TYT, AYT, KPSS, ALES, YDS, MSÜ, Polis Akademisi ile PISA, TIMSS, SAT, ACT, AP, IB, IGCSE, A Level, Abitur, Bac, Gaokao, ENEM, JEE ve daha birçoğu.'),
+      tr('İsterseniz soru biçimlerini (öncüllü, bağlamlı, veri/grafik okumalı, paragraflı, olumsuz kök, günlük hayat…) ve Bloom düşünme düzeyini seçin.'),
+      tr('"Hangi konudan sorulsun?" ile notun yalnız bazı bölümlerinden ya da kendi yazdığınız bir odaktan soru isteyin.'),
+    ], tip: tr('Sorular yalnız tarzı örnek alır; hiçbir sınavdan soru kopyalanmaz.')),
+    GuideTopic(tr('Kendi sınav tarzınızı tanımlayın'), [
+      tr('Soru tarzı penceresinde "Kendi tarzımı tanımla"ya dokunun.'),
+      tr('Tarzınıza ad verin ve kendi sözlerinizle anlatın (ör. kökler kısa bir senaryoyla başlar, her testte iki grafik sorusu olur).'),
+      tr('2–6 örnek soru yapıştırın ya da "Bankadaki sorularımdan örnek al" ile seçin. Şık sayısını, biçimleri ve şekilli soruları belirleyin.'),
+      tr('Tarzınız "Tarzlarım" altında saklanır; her soru üretiminde tek dokunuşla seçersiniz.'),
+    ], tip: tr('Hangi ülkede, hangi sınava hazırlarsanız hazırlayın tarzınızı tanımlayabilirsiniz. Yapay zekâ yeni sorular yazar; örneklerinizi kopyalamaz.')),
+    GuideTopic(tr('Şekilli ve grafikli sorular'), [
+      tr('Soru üretirken "Şekil, grafik ve tablolu sorular"ı açın.'),
+      tr('Yapay zekâ gereken sorularda geometri şekli, grafik, sayı doğrusu ya da şema çizer; şekil sorunun görseli olarak eklenir.'),
+      tr('Şekiller kitapçıkta, PDF\'te ve Word\'de soruyla birlikte basılır. Beğenmediğiniz şekli soru düzenleyicide değiştirebilir ya da silebilirsiniz.'),
+    ]),
     GuideTopic(tr('Soru bankasına soru ekleyin'), [
       tr('Alttaki "Kütüphane" sekmesini açın ve "Soru ekle"ye dokunun.'),
       tr('"Soru yaz" ile metni, şıkları, görseli ve çözümü tek tek girin; doğru şıkkın harfine dokunun.'),

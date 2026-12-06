@@ -167,8 +167,9 @@ def video(dil, uyg):
     for key, t in tr_k['_baslik'].items():
         if not k.get('_baslik', {}).get(key):
             isler.append((f'b:{key}', t, 'chapter title shown on screen'))
+    yalniz_tr = set(yukle(f'{V}/kilavuz.json').get('yalniz_tr', []))
     for key, t in tr_k.items():
-        if key != '_baslik' and not k.get(key):
+        if key != '_baslik' and key not in yalniz_tr and not k.get(key):
             isler.append((f'k:{key}', t, 'narration'))
     if not isler:
         return
@@ -224,6 +225,8 @@ def akademi(dil, uyg):
         if sc['id'] in eski_s and ozetler.get(sc['id']) == _ozet(sc):
             continue
         if sc.get('pdf') == 'eokul_listesi':  # e-Okul yalnız Türkçede; aşağıda zaten çıkarılıyor
+            continue
+        if sc.get('diller') and dil not in sc['diller']:  # yalnız bazı dillerde olan sahne
             continue
         for alan in ('metin', 'baslik', 'alt', 'sinav', 'ogrenci'):
             if isinstance(sc.get(alan), str) and sc[alan]:
@@ -298,7 +301,7 @@ def akademi(dil, uyg):
                     m['bul'] = _bul(uyg, m['bul'].split(' ')[0]) or m['bul']
         yeni.append(sc)
     # e-Okul yalnız Türkiye'de: başka dillerde örnek raporu üretilmez, sahnesi de olmaz.
-    out['sahneler'] = [sc for sc in yeni if sc.get('pdf') != 'eokul_listesi']
+    out['sahneler'] = [sc for sc in yeni if sc.get('pdf') != 'eokul_listesi' and dil in sc.get('diller', [dil])]
     out['album'] = [x for x in out.get('album') or [] if x[0] != 'eokul_listesi']
     out['_kaynak_ozet'] = {sc['id']: _ozet(sc) for sc in tr['sahneler']}
     out['_genel_ozet'] = _ozet([genel, tr['bolumler'], tr.get('sunum'), tr.get('album')])

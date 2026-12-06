@@ -22,7 +22,12 @@ import 'package:netice/core/pro.dart';
 import 'package:netice/core/store.dart';
 import 'package:netice/l10n/l10n.dart';
 import 'package:netice/main.dart';
+import 'package:netice/omr/form_layout.dart';
+import 'package:netice/ui/bank/ai_note_screen.dart';
 import 'package:netice/ui/bank/ai_questions_screen.dart';
+import 'package:netice/ui/bank/style_picker.dart';
+import 'package:netice/ui/bank/topic_to_exam_screen.dart';
+import 'package:netice/ui/official_exam_screen.dart';
 import 'package:netice/ui/bank/booklet_wizard_screen.dart';
 import 'package:netice/ui/bank/image_tools.dart';
 import 'package:netice/ui/bank/import_screens.dart';
@@ -380,6 +385,42 @@ void main() {
     await scene('k_yz_soru', AiQuestionsScreen(noteId: 'n3', initialDrafts: drafts),
         () => [text(tr('Çocuklar için (ilkokul)')), find.byType(FilledButton).first, text(tr('Öneriler'))],
         then: () => reveal(text(tr('Çocuklar için (ilkokul)')), dy: -200));
+    // Konudan sınava (bölüm videosu "library"): kaynakçalı, öğretmenin adıyla not ve tarzlı soru.
+    final n3 = bank.noteById('n3')!;
+    final n3Before = n3;
+    bank.upsertNote(n3.copyWith(author: store.school.teacher, citeStyle: CitationStyle.apa, refs: [
+      NoteRef(authors: 'Urone, P. P.; Hinrichs, R.', title: 'College Physics 2e', publisher: 'OpenStax, Rice University', year: '2022', url: 'https://openstax.org/details/books/college-physics-2e', kind: RefKind.book),
+      NoteRef(authors: 'Encyclopaedia Britannica', title: 'Kinetic energy', publisher: 'Britannica', year: '2025', url: 'https://www.britannica.com/science/kinetic-energy', accessed: DateTime(2026, 12, 6)),
+      NoteRef(authors: 'Khan Academy', title: 'Work and energy', publisher: 'Khan Academy', year: '2024', url: 'https://www.khanacademy.org/science/physics/work-and-energy', accessed: DateTime(2026, 12, 6)),
+    ]));
+    await scene('k_konudan_sinav', TopicToExamScreen(noteId: n3.id),
+        () => [text(tr('Değiştir')), text(tr('Bu nottan sınava')), text(tr('Bu nottan soru üret'))]);
+    await scene('k_yz_not', AiNoteScreen(topic: n3.topic, subject: n3.subject, grade: n3.grade),
+        () => [text(tr('Konu')), text(tr('Not türü')), text(tr('İnternette güvenilir kaynak ara'))]);
+    await scene('k_kaynakca', NoteViewScreen(noteId: n3.id),
+        () => [find.textContaining('${tr('Kaynakça')} ('), text(copyrightLine(store.school.teacher))],
+        then: () => reveal(find.textContaining('${tr('Kaynakça')} ('), dy: -300));
+    await scene('k_soru_tarzi', AiQuestionsScreen(noteId: n3.id, initialDrafts: drafts),
+        () => [text(tr('Soru tarzı')), text(tr('Şekil, grafik ve tablolu sorular')), text(tr('Hangi konudan sorulsun?'))],
+        then: () => reveal(text(tr('Soru tarzı')), dy: -200));
+    await scene('k_tarzlarim', const MyStyleEditor(),
+        () => [text(tr('Tarzın adı')), text(tr('Tarzınızı anlatın')), text(tr('Örnek sorular (yapıştırın)'))]);
+    bank.upsertNote(n3Before);
+    // Uzun sınav (160 soru) ve MEBİ / ÖSYM denemesi (bölüm videosu "exam").
+    await scene('k_uzun_sinav', const NewExamScreen(), () => [
+          find.byType(NumberStepper),
+          text(tr('100\'den çok soruda form, daha küçük dairelerle 5 sütun hâlinde basılır (en fazla {0} soru). Ad soyad ve kimlik alanları bu formda yer almaz.',
+              [FormLayout.maxQuestions])),
+        ], then: () async {
+      await tester.enterText(find.descendant(of: find.byType(NumberStepper), matching: find.byType(TextField)).first, '160');
+      await settle();
+      FocusManager.instance.primaryFocus?.unfocus();
+      await settle();
+    });
+    if (lang == 'tr') {
+      await scene('k_resmi_sinav', const OfficialExamScreen(),
+          () => [text(tr('MEB · LGS')), text(tr('MEBİ\'yi aç')), text(tr('ÖSYM kitapçıkları'))]);
+    }
     await scene('k_cocuk', BookletWizardScreen(booklet: bank.bookletById('k1')),
         () => [text(tr('Çocuk / İlkokul')), text(tr('Renk teması'))], then: () async {
       await tester.tap(find.text(tr('İleri')).last);

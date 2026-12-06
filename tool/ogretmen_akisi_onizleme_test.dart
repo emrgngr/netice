@@ -107,6 +107,13 @@ void main() {
     }
     await shot(tester, app(TopicToExamScreen(noteId: note.id), false), const Size(1280, 1100), 'akis_7_masaustu');
     await shot(tester, app(NoteEditorScreen(note: note, isNew: false), false), const Size(390, 2200), 'akis_8_not_duzenle');
+    // Web sitesi görselleri (web-sitesi/img/pc_konudan_sinav.jpg, tel_sekilli_soru.jpg).
+    await shot(tester, app(TopicToExamScreen(noteId: note.id), false), const Size(1280, 800), 'site_pc_konudan_sinav');
+    await shot(tester, app(AiQuestionsScreen(noteId: note.id, initialDrafts: [q]), false), const Size(390, 844), 'site_tel_sekilli_soru',
+        then: () async {
+      await tester.scrollUntilVisible(find.text(q.text), 300, scrollable: find.byType(Scrollable).first);
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -260));
+    });
     final pdf = await tester.runAsync(() => buildNoteDocumentPdf(note: note, school: store.school, image: (_) => null));
     Directory('build/screenshots').createSync(recursive: true);
     File('build/screenshots/akis_not.pdf').writeAsBytesSync(pdf!);
