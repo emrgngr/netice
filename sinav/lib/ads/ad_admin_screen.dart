@@ -15,6 +15,7 @@ import 'ad_admin_panels.dart';
 import 'ad_device_preview.dart';
 import 'ad_slot.dart';
 import 'ad_stats_screen.dart';
+import 'promo_editor_screen.dart';
 
 /// Uygulama sahibinin reklamları eklediği, düzenlediği ve yayınladığı ekran.
 /// (Yalnızca sahibin cihazında açılır; metinler Türkçedir.)
@@ -923,16 +924,42 @@ class _AdAdminScreenState extends State<AdAdminScreen> {
         RoundedPanel(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
-            child: SwitchListTile(
-              contentPadding: EdgeInsets.zero,
-              title: const Text('Netice öneri kartı', style: bold),
-              subtitle: Text(
-                'Ana sayfanın altındaki "Netice Optik" tanıtım kartı. Kapatıp "Değişiklikleri yayınla"ya basarsanız '
-                'tüm kullanıcılarda kaybolur.',
-                style: sub(),
-              ),
-              value: s.promoCard,
-              onChanged: (v) => _setSettings(s.copyWith(promoCard: v)),
+            child: Column(
+              children: [
+                SwitchListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: const Text('Öneri kartı', style: bold),
+                  subtitle: Text(
+                    'Ana sayfanın altındaki öneri kartı (ürün girilmediyse "Netice Optik" tanıtımı). Kapatıp '
+                    '"Değişiklikleri yayınla"ya basarsanız tüm kullanıcılarda kaybolur.',
+                    style: sub(),
+                  ),
+                  value: s.promoCard,
+                  onChanged: (v) => _setSettings(s.copyWith(promoCard: v)),
+                ),
+                const Divider(height: 1),
+                ListTile(
+                  key: const ValueKey('oneri-duzenle'),
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.storefront_outlined),
+                  title: const Text('Öneri kartını düzenle', style: bold),
+                  subtitle: Text(
+                    s.promo == null
+                        ? 'SepetMix gibi kendi ürünlerinizi ekleyin; sırasını, görsellerini ve kartta kaç ürün '
+                              'görüneceğini seçin.'
+                        : '${s.promo!.store} · ${s.promo!.items.length} ürün · kartta '
+                              '${s.promoCount == 0 ? 'hepsi' : '${s.promoCount} ürün'}',
+                    style: sub(),
+                  ),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () async {
+                    await Navigator.of(context).push(MaterialPageRoute(builder: (_) => const PromoEditorScreen()));
+                    if (!mounted) return;
+                    _refreshPreview();
+                    setState(() {});
+                  },
+                ),
+              ],
             ),
           ),
         ),

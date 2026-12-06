@@ -461,13 +461,46 @@ class AdAdmin extends ChangeNotifier {
         }
         out.add(up);
       }
+      // Öneri kartının bu cihazdan seçilen ürün görselleri.
+      final promo = settings.promo;
+      if (promo != null && promo.items.any((i) => i.hasLocalImage)) {
+        final items = <PromoItem>[];
+        for (final (n, it) in promo.items.indexed) {
+          if (!it.hasLocalImage) {
+            items.add(it);
+            continue;
+          }
+          progress?.call('Öneri görseli yükleniyor ${n + 1}/${promo.items.length}');
+          final f = File(it.image!);
+          if (!await f.exists()) throw '"${it.title}" ürününün görseli bulunamadı.';
+          final src = it.image!;
+          final ext = src.contains('.') ? src.substring(src.lastIndexOf('.')).toLowerCase() : '';
+          final stamp = DateTime.now().millisecondsSinceEpoch.toRadixString(36);
+          final path = '${AdService.mediaDir}/oneri_${n}_$stamp$ext';
+          await _put(path, await f.readAsBytes(), 'Öneri kartı görseli: ${it.title}');
+          items.add(it.copyWith(image: AdService.rawUrl(path)));
+        }
+        settings = settings.copyWith(promo: promo.copyWith(items: items));
+        await save();
+        for (final it in promo.items) {
+          if (!it.hasLocalImage) continue;
+          try {
+            await File(it.image!).delete();
+          } catch (_) {}
+        }
+      }
+
       progress?.call('Liste yayınlanıyor…');
       final json = Ad.listToJson(out, settings: settings);
       await _put(AdService.feedPath, utf8.encode(json), 'Reklam listesi güncellendi');
 
       // Artık kullanılmayan dosyaları depodan sil.
       progress?.call('Eski dosyalar temizleniyor…');
-      final used = {for (final a in out) ...a.sources, for (final a in out) a.media};
+      final used = {
+        for (final a in out) ...a.sources,
+        for (final a in out) a.media,
+        for (final it in settings.promo?.items ?? const <PromoItem>[]) ?it.image,
+      };
       final l = await http.get(
         Uri.parse('$_api/contents/${AdService.mediaDir}?ref=${AdService.branch}'),
         headers: _headers,
