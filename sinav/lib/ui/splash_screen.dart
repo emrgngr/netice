@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:material_ui/material_ui.dart';
@@ -8,6 +10,11 @@ import 'splash_scene.dart';
 
 /// Netice Sınav açılış animasyonu ve sesi. Sahne Profil › Okuma ve ses'ten
 /// seçilir: "SINAV" (varsayılan), "Optik tarama" ya da kapalı.
+///
+/// Ses açıksa animasyon müziğin saatine bağlıdır: ses dosyası önceden
+/// yüklenir, animasyon ses gerçekten çalmaya başladığı anda başlar ve çalma
+/// konumu geldikçe kayma düzeltilir. Böylece dolan daireler notalara, harflerin
+/// oturduğu an güçlü vuruşa denk gelir (bkz. [SplashBeat]).
 class SplashScreen extends StatefulWidget {
   /// Uygulama açık kaldıkça bir kez oynar.
   static bool played = false;
@@ -40,10 +47,19 @@ class SplashScreen extends StatefulWidget {
   State<SplashScreen> createState() => _SplashScreenState();
 }
 
-class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderStateMixin {
-  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 3200));
+class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMixin {
+  /// [SplashBeat.seconds] ile aynı (3,2 sn).
+  static const _total = Duration(milliseconds: 3200);
+  late final AnimationController _c = AnimationController(vsync: this, duration: _total);
+
+  /// Sesin başlamasını en çok bu kadar bekler; bekleme de kare ürettiği için
+  /// ekran donmuş görünmez, ses gelmezse animasyon kendiliğinden başlar.
+  late final AnimationController _wait = AnimationController(vsync: this, duration: const Duration(milliseconds: 800));
   late final bool _night = widget.night ?? SplashScreen.isNightNow();
   bool _done = false;
+  bool _running = false;
+  StreamSubscription<Duration>? _posSub;
+  StreamSubscription<PlayerState>? _stateSub;
 
   @override
   void initState() {
@@ -63,9 +79,9 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
     final p = ProgressScope.read(context);
-    if (p.splashSound) _playSound(p.splashTune);
-    _c.forward().whenComplete(() {
-      if (!mounted || _c.value < 1) return;
+    _c.addStatusListener((s) {
+      if (s != AnimationStatus.completed || !mounted) return;
+      _detach();
       if (widget.next == null) {
         Navigator.of(context).pop();
         return;
@@ -73,13 +89,83 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       SplashScreen.played = true;
       setState(() => _done = true);
     });
+    if (!p.splashSound) {
+      _run(0);
+      return;
+    }
+    _wait.forward().whenComplete(() {
+      if (mounted && !_running) _run(0);
+    });
+    final player = await _prepare(p.splashTune);
+    if (!mounted) {
+      player?.dispose();
+      return;
+    }
+    if (player == null) {
+      _run(0);
+      return;
+    }
+    _syncTo(player);
   }
 
-  /// Açılış sesi; çalınamazsa sessizce geçer.
-  Future<void> _playSound(String tune) => playSplashTune(tune);
+  /// Animasyonu [from] konumundan (0..1) sona doğru oynatır.
+  void _run(double from) {
+    if (!mounted || _c.isCompleted) return;
+    _running = true;
+    _wait.stop();
+    _c.forward(from: from.clamp(0.0, 1.0));
+  }
+
+  /// Ses dosyasını çalmadan önce yükler (ilk çalmadaki gecikme animasyonu
+  /// sesin önüne geçirmesin). Yüklenemezse ya da çok uzun sürerse null.
+  static Future<AudioPlayer?> _prepare(String tune) async {
+    final player = AudioPlayer();
+    try {
+      await player.setReleaseMode(ReleaseMode.release);
+      await player.setVolume(0.9);
+      await player.setSource(AssetSource(splashTuneAsset(tune))).timeout(const Duration(milliseconds: 900));
+      return player;
+    } catch (_) {
+      player.dispose();
+      return null;
+    }
+  }
+
+  /// Sesi başlatır ve animasyonu sesin çalma konumuna bağlar.
+  void _syncTo(AudioPlayer player) {
+    // Müzik ana sayfaya geçince de sonuna kadar çalar; bitince oynatıcı bırakılır.
+    player.onPlayerComplete.first.then((_) => player.dispose()).catchError((_) {});
+    _stateSub = player.onPlayerStateChanged.listen((st) async {
+      if (st != PlayerState.playing || _running) return;
+      // Ses başladı: animasyon sesin o anki konumundan başlar.
+      final pos = await player.getCurrentPosition().catchError((_) => null);
+      if (!_running) _run((pos?.inMicroseconds ?? 0) / _total.inMicroseconds);
+    }, onError: (_) {});
+    _posSub = player.onPositionChanged.listen((pos) {
+      final v = pos.inMicroseconds / _total.inMicroseconds;
+      if (!_running) {
+        if (pos > Duration.zero) _run(v);
+        return;
+      }
+      // Kayma 70 ms'yi geçerse animasyon sesin konumuna çekilir.
+      if (v < 1 && _c.isAnimating && (v - _c.value).abs() * _total.inMilliseconds > 70) _c.forward(from: v);
+    }, onError: (_) {});
+    player.resume().catchError((_) {
+      if (!_running) _run(0);
+    });
+  }
+
+  void _detach() {
+    _posSub?.cancel();
+    _stateSub?.cancel();
+    _posSub = null;
+    _stateSub = null;
+  }
 
   @override
   void dispose() {
+    _detach();
+    _wait.dispose();
     _c.dispose();
     super.dispose();
   }

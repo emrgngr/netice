@@ -94,7 +94,6 @@ class ProfileScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final p = ProgressScope.of(context);
     final c = context.c;
-    final earned = Badges.all.where((b) => p.badges.containsKey(b.id)).length;
     return Scaffold(
       appBar: AppBar(title: Text(tr('Profil'))),
       body: PageBody(children: [
@@ -127,15 +126,8 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(width: 8),
           Expanded(child: _Stat('🎧', (p.totalFocus / 60).toStringAsFixed(1).replaceAll('.', ','), tr('saat'))),
         ]),
-        SectionTitle(tr('Rozetler'), action: '$earned / ${Badges.all.length}'),
-        LayoutBuilder(builder: (context, box) {
-          final cols = box.maxWidth > 600 ? 6 : 4;
-          final w = (box.maxWidth - (cols - 1) * 8) / cols;
-          return Wrap(spacing: 8, runSpacing: 8, children: [
-            for (final b in Badges.all)
-              SizedBox(width: w, child: _BadgeTile(id: b.id, earned: p.badges.containsKey(b.id))),
-          ]);
-        }),
+        const SizedBox(height: 12),
+        const _BadgesMenu(),
         const AdSlot.card(AdPage.profile, padding: EdgeInsets.only(top: 14)),
         SectionTitle(tr('Ayarlar')),
         _Setting(icon: Icons.school_outlined, title: tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamPicker.open(context)),
@@ -307,6 +299,147 @@ class _Stat extends StatelessWidget {
         Text(label, style: TextStyle(fontSize: 12, color: c.sub, fontWeight: FontWeight.w600)),
       ]),
     );
+  }
+}
+
+/// Rozetler: açılır kapanır menü. Kapalıyken başlıkta kazanılan sayısı,
+/// ilerleme çubuğu ve son kazanılan rozetler görünür; açılınca rozetler
+/// gruplara (Seri, Soru, Öğrenme...) ayrılır, her grup da ayrıca açılıp kapanır.
+class _BadgesMenu extends StatefulWidget {
+  const _BadgesMenu();
+
+  @override
+  State<_BadgesMenu> createState() => _BadgesMenuState();
+}
+
+class _BadgesMenuState extends State<_BadgesMenu> {
+  // Uygulama açık kaldıkça hatırlanır (profilden çıkıp girince aynı kalır).
+  static bool _open = false;
+  static final Set<String> _openGroups = {};
+
+  @override
+  Widget build(BuildContext context) {
+    final p = ProgressScope.of(context);
+    final c = context.c;
+    final all = Badges.all;
+    final earned = all.where((b) => p.badges.containsKey(b.id)).toList()
+      ..sort((a, b) => (p.badges[b.id] ?? '').compareTo(p.badges[a.id] ?? ''));
+    final groups = <String, List<BadgeDef>>{};
+    for (final b in all) {
+      groups.putIfAbsent(b.group, () => []).add(b);
+    }
+    final ratio = all.isEmpty ? 0.0 : earned.length / all.length;
+    return SCard(
+      padding: EdgeInsets.zero,
+      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        InkWell(
+          borderRadius: BorderRadius.circular(20),
+          onTap: () => setState(() => _open = !_open),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(14, 13, 10, 13),
+            child: Row(children: [
+              Container(
+                width: 42,
+                height: 42,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(13)),
+                child: const Text('🏅', style: TextStyle(fontSize: 22)),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Row(children: [
+                    Text(tr('Rozetler'), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: c.ink)),
+                    const SizedBox(width: 8),
+                    Text('${earned.length} / ${all.length}', style: TextStyle(fontWeight: FontWeight.w700, color: c.accInk)),
+                  ]),
+                  const SizedBox(height: 6),
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(4),
+                    child: LinearProgressIndicator(value: ratio, minHeight: 5, color: c.btn, backgroundColor: c.line),
+                  ),
+                ]),
+              ),
+              if (!_open && earned.isNotEmpty) ...[
+                const SizedBox(width: 10),
+                Text(earned.take(3).map((b) => b.emoji).join(' '), style: const TextStyle(fontSize: 17)),
+              ],
+              const SizedBox(width: 4),
+              AnimatedRotation(
+                turns: _open ? 0.5 : 0,
+                duration: const Duration(milliseconds: 220),
+                child: Icon(Icons.expand_more_rounded, color: c.mute),
+              ),
+            ]),
+          ),
+        ),
+        AnimatedSize(
+          duration: const Duration(milliseconds: 260),
+          curve: Curves.easeOutCubic,
+          alignment: Alignment.topCenter,
+          child: !_open
+              ? const SizedBox(width: double.infinity)
+              : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                  Divider(height: 1, color: c.line),
+                  for (final e in groups.entries) _group(context, e.key, e.value, p.badges),
+                  const SizedBox(height: 6),
+                ]),
+        ),
+      ]),
+    );
+  }
+
+  Widget _group(BuildContext context, String name, List<BadgeDef> list, Map<String, String> got) {
+    final c = context.c;
+    final n = list.where((b) => got.containsKey(b.id)).length;
+    final open = _openGroups.contains(name);
+    // Grubun simgesi: kazanılan son rozetin, yoksa ilk rozetin simgesi.
+    final icon = list.lastWhere((b) => got.containsKey(b.id), orElse: () => list.first).emoji;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      InkWell(
+        onTap: () => setState(() => open ? _openGroups.remove(name) : _openGroups.add(name)),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 11, 12, 11),
+          child: Row(children: [
+            Opacity(opacity: n > 0 ? 1 : .4, child: Text(icon, style: const TextStyle(fontSize: 20))),
+            const SizedBox(width: 12),
+            Expanded(child: Text(name, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink))),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+              decoration: BoxDecoration(
+                color: n == list.length ? c.accSoft : c.bg,
+                borderRadius: BorderRadius.circular(99),
+              ),
+              child: Text('$n / ${list.length}',
+                  style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: n > 0 ? c.accInk : c.sub)),
+            ),
+            const SizedBox(width: 4),
+            AnimatedRotation(
+              turns: open ? 0.25 : 0,
+              duration: const Duration(milliseconds: 200),
+              child: Icon(Icons.chevron_right_rounded, color: c.mute),
+            ),
+          ]),
+        ),
+      ),
+      AnimatedSize(
+        duration: const Duration(milliseconds: 220),
+        curve: Curves.easeOutCubic,
+        alignment: Alignment.topCenter,
+        child: !open
+            ? const SizedBox(width: double.infinity)
+            : Padding(
+                padding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
+                child: LayoutBuilder(builder: (context, box) {
+                  final cols = box.maxWidth > 600 ? 6 : 4;
+                  final w = (box.maxWidth - (cols - 1) * 8) / cols;
+                  return Wrap(spacing: 8, runSpacing: 8, children: [
+                    for (final b in list) SizedBox(width: w, child: _BadgeTile(id: b.id, earned: got.containsKey(b.id))),
+                  ]);
+                }),
+              ),
+      ),
+    ]);
   }
 }
 

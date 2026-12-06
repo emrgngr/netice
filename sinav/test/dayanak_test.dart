@@ -134,6 +134,31 @@ void main() {
     expect(find.text('Özgün sorular'), findsOneWidget);
     expect(find.text('Otomatik denetimler'), findsOneWidget);
     expect(find.text('Resmî çıkmış sorular'), findsOneWidget);
-    expect(find.text('ÖSYM · Çıkmış sorular'), findsOneWidget);
+
+    // Profildeki sayfa: her sınav kendi soru kitapçığı sayfasına gider.
+    tester.view.physicalSize = const Size(1080, 4000);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(_app(demoProgress(), const OfficialPapersScreen()));
+    await tester.pumpAndSettle();
+    expect(find.text('DGS'), findsOneWidget);
+    expect(find.text('LGS'), findsOneWidget);
+    await tester.pumpWidget(const SizedBox());
+  });
+
+  test('resmî çıkmış soru bağlantıları kitapçık sayfalarına gider', () {
+    final links = OfficialPapersCard.links;
+    expect(links.map((l) => l.url).toSet().length, links.length);
+    for (final l in links) {
+      final u = Uri.parse(l.url);
+      expect(u.scheme, 'https', reason: l.title);
+      if (u.host.endsWith('osym.gov.tr') && u.host != 'ais.osym.gov.tr') {
+        expect(u.path, startsWith('/SinavGrubu/'), reason: '${l.title}: ana sayfa değil, sınavın sayfası olmalı');
+      }
+    }
+    // Uygulamadaki ÖSYM/MEB sınavlarının hepsinin bir bağlantısı var.
+    for (final id in ['kpss_lisans', 'kpss_a', 'kpss_oabt', 'yks_tyt', 'ydt_almanca', 'ales', 'dgs', 'yds', 'yokdil_rusca', 'ekpss', 'hmgs', 'tus', 'dus', 'lgs', 'ehliyet']) {
+      expect(links.any((l) => l.matches(id)), isTrue, reason: id);
+    }
   });
 }
