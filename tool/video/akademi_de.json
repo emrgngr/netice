@@ -1,14 +1,14 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
  "ad": "Netice Akademie",
- "alt_baslik": "Die komplette Schulung von A bis Z",
+ "alt_baslik": "Schulung zur Nutzung von Anfang bis Ende",
  "bolumler": [
   {
    "no": 1,
    "ad": "Erste Schritte",
    "simge": "start",
    "ogrenecekler": [
-    "Netice installieren und zum ersten Mal öffnen",
+    "Netice einrichten und erster Start",
     "Die Startseite kennenlernen",
     "Angaben zur Einrichtung und Notensystem"
    ]
@@ -18,9 +18,9 @@
    "ad": "Klassen und Schüler",
    "simge": "classes",
    "ogrenecekler": [
-    "Import aus Excel, e-Okul oder einer PDF-Liste",
+    "Import aus Excel, e-Okul oder PDF-Liste",
     "Schüler einzeln hinzufügen",
-    "Warum die Schülernummer wichtig ist"
+    "Die Bedeutung der Schülernummer"
    ]
   },
   {
@@ -29,8 +29,8 @@
    "simge": "exam",
    "ogrenecekler": [
     "Neue Prüfung und Lösungsschlüssel",
-    "Bewertung und Abzug für falsche Antworten",
-    "Offene Fragen und Heftvarianten"
+    "Bewertung, klassische Fragen und Heftarten",
+    "Lange Prüfungen mit bis zu 160 Fragen"
    ]
   },
   {
@@ -38,9 +38,9 @@
    "ad": "Fragenbank und Aufgabenhefte",
    "simge": "library",
    "ogrenecekler": [
-    "Fragen schreiben, aus Seiten ausschneiden, in Ordnern ablegen",
-    "Fragen per KI aus Unterrichtsnotizen",
-    "Aufgabenheft mit Deckblatt und Lösungsschlüssel"
+    "Vom Thema zur Prüfung: mit Quellen, mit eigenem Namen als Unterrichtsnotiz",
+    "Fragen mit Grafiken im Stil von LGS, TYT, SAT, IB",
+    "Heft mit Titelfolie und Lösungsschlüssel"
    ]
   },
   {
@@ -48,19 +48,19 @@
    "ad": "Bögen drucken",
    "simge": "print",
    "ogrenecekler": [
-    "Antwortbögen mit Namen und als Sammeldruck",
+    "Namentlicher und Sammel-Optikbogen",
     "Kurzquiz-Bogen",
-    "Verlagsbögen einlernen"
+    "Den Verlagsbogen vorstellen"
    ]
   },
   {
    "no": 6,
-   "ad": "Bögen auswerten",
+   "ad": "Bögen einlesen",
    "simge": "scan",
    "ogrenecekler": [
     "Serienauswertung mit der Kamera",
     "Alle Klassen zusammen scannen",
-    "Mit dem Handy scannen und an den Computer übertragen"
+    "Mit dem Telefon scannen und an den Computer übertragen"
    ]
   },
   {
@@ -68,9 +68,9 @@
    "ad": "Ergebnisse und Prüfungsanalyse",
    "simge": "report",
    "ogrenecekler": [
-    "Ergebnisliste und Analyseansicht",
+    "Ergebnisliste und Analysebildschirm",
     "Sechsseitiger Prüfungsbericht",
-    "Itemanalyse und Maßnahmenplan"
+    "Itemanalyse und Aktionsplan"
    ]
   },
   {
@@ -78,9 +78,9 @@
    "ad": "Berichte für Schüler und Eltern",
    "simge": "parents",
    "ogrenecekler": [
-    "Schülerzeugnis und Lernentwicklung",
+    "Schülerzeugnis und Entwicklung",
     "Sammeldruck von Dokumenten",
-    "An Eltern senden und Lerngruppen bilden"
+    "An Eltern senden und Lerngruppen"
    ]
   },
   {
@@ -95,12 +95,12 @@
   },
   {
    "no": 10,
-   "ad": "Halbjahres- und Schuljahresende",
+   "ad": "Halbjahr und Jahresende",
    "simge": "term",
    "ogrenecekler": [
     "Notenliste zum Halbjahresende",
     "Halbjahres-Lernzielzeugnis",
-    "Lernzielverfolgung und Übergabedatei"
+    "Lernzielverfolgung und Übergabemappe"
    ]
   },
   {
@@ -108,9 +108,9 @@
    "ad": "Kinderfreundlich für die Grundschule",
    "simge": "booklet",
    "ogrenecekler": [
-    "Buntes Aufgabenheft und Antwortkarte",
-    "Kinderzeugnis und Klassenbericht",
-    "Urkunde"
+    "Buntes Heft und Antwortkarte",
+    "Schülerzeugnis und Klassenbericht",
+    "Urkunde für Erfolg"
    ]
   },
   {
@@ -118,9 +118,9 @@
    "ad": "Computer und Ihre Daten",
    "simge": "data",
    "ogrenecekler": [
-    "Programm für Windows und Mac",
+    "Windows- und Mac-Programm",
     "Sicherung, Schriftart und Musik",
-    "Löschen, Korrigieren und Datenschutz"
+    "Löschen, Korrektur und Datenschutz"
    ]
   },
   {
@@ -128,7 +128,7 @@
    "ad": "Netice Pro",
    "simge": "pro",
    "ogrenecekler": [
-    "Unterschied zwischen Kostenlos und Pro",
+    "Unterschied zwischen kostenlos und Pro",
     "Pläne und Schulpaket"
    ]
   },
@@ -137,8 +137,8 @@
    "ad": "Quiz starten",
    "simge": "race",
    "ogrenecekler": [
-    "Ein Quiz mit Fragen aus den Notizen anlegen",
-    "Beitritt per QR-Code, sofortige Quelle und Live-Rangliste"
+    "Quiz mit Fragen aus Notizen erstellen",
+    "Teilnahme per QR-Code, sofortige Quellen und Live-Rangliste"
    ]
   }
  ],
@@ -151,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Diese Schulung hat 14 Kapitel",
-   "metin": "Die Schulung besteht aus vierzehn Kapiteln. Jedes Kapitel erklärt eine Aufgabe und zeigt echte Bildschirme und echte Berichte. In den Beispielen verwenden wir die Klasse neun A des Netice Beispiel-Gymnasiums und eine Physikprüfung. Sie können auch nur das Kapitel ansehen, das Sie gerade brauchen."
+   "baslik": "Dieser Kurs hat 14 Abschnitte",
+   "metin": "Der Kurs besteht aus vierzehn Abschnitten. Jeder Abschnitt erklärt eine Aufgabe und zeigt echte Bildschirme mit echten Berichtsausdrucken. In den Beispielen verwenden wir die Klasse 9-A des Netice Beispiel-Gymnasiums und die Physikprüfung. Wenn Sie möchten, können Sie nur den Abschnitt ansehen, den Sie brauchen."
   },
   {
    "id": "b1",
@@ -358,6 +358,20 @@
    "metin": "Um das Abschreiben zu erschweren, können Sie bis zu acht Heftversionen verwenden: von A bis H. Die Schüler markieren ihr Heft auf dem Bogen. Netice bringt die Antworten automatisch in die Reihenfolge von Heft A und bewertet sie mit dem richtigen Schlüssel. Für Sie entsteht keine zusätzliche Arbeit."
   },
   {
+   "id": "uzun_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Lange Prüfungen mit bis zu 160 Fragen",
+   "adimlar": [
+    "Erhöhen Sie die Anzahl der Fragen über 100",
+    "Der Bogen wird mit kleinen Kreisen in 5 Spalten gedruckt",
+    "TYT, KPSS und alle AYT auf einem Blatt"
+   ],
+   "ekran": "k_uzun_sinav",
+   "hedef": 1,
+   "metin": "Eine Prüfung kann bis zu einhundertsechzig Fragen haben. Wenn Sie die Anzahl der Fragen über hundert erhöhen, wird der Bogen mit kleineren Kreisen in fünf Spalten auf ein einziges Blatt gedruckt. In diesem Bogen gibt es kein Namensfeld; die Schülernummer wird codiert. Lange Prüfungen wie TYT, KPSS und alle AYT passen so auf einen einzigen Bogen."
+  },
+  {
    "id": "b4",
    "tur": "bolum",
    "bolum": 4,
@@ -376,6 +390,48 @@
    "ekran": "12_kutuphane",
    "hedef": 1,
    "metin": "Im Reiter Bibliothek unten gibt es vier Bereiche: Fragen, Notizen, Hefte und Analyse. Jede Frage wird mit Fach, Klasse, Thema und der Stufe leicht, mittel oder schwer gespeichert. Mit den Filtern oben finden Sie, was Sie suchen. Für eine neue Frage tippen Sie auf Frage hinzufügen."
+  },
+  {
+   "id": "konudan_sinav",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Vom Thema zur Prüfung, in einem Schritt",
+   "adimlar": [
+    "Notiz mit Quellenverzeichnis",
+    "Fragen im gewünschten Stil",
+    "Heft, optischer Bogen, Einlesen und Auswertung"
+   ],
+   "ekran": "k_konudan_sinav",
+   "hedef": 2,
+   "metin": "Die Karte Vom Thema zur Prüfung auf der Startseite fasst Ihre ganze Arbeit auf einem Weg zusammen. Lassen Sie zuerst für ein Thema eine Notiz mit Quellenverzeichnis von der KI schreiben oder wählen Sie Ihre eigene Notiz aus. Erstellen Sie dann aus dieser Notiz Fragen im gewünschten Prüfungsstil, drucken Sie das Heft und den optischen Bogen, lesen Sie die Bögen ein und öffnen Sie die Auswertungen. Der Status jedes Schritts wird neben ihm angezeigt; Sie machen dort weiter, wo Sie aufgehört haben."
+  },
+  {
+   "id": "yz_not",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Notiz mit KI und Quellenverzeichnis",
+   "adimlar": [
+    "Thema, Fach und Klassenstufe",
+    "Notiztyp, Länge und Zusätze",
+    "Im Internet nach vertrauenswürdigen Quellen suchen"
+   ],
+   "ekran": "k_yz_not",
+   "hedef": 0,
+   "metin": "Schreiben Sie im Bildschirm Notiz mit KI vorbereiten das Thema, das Fach und die Klassenstufe. Wenn Sie möchten, fügen Sie auch den Lehrplan und die Lernziele hinzu. Wählen Sie einen Notiztyp wie Themenerklärung, Zusammenfassung, Kurzwissen, Arbeitsblatt oder Unterrichtsplan sowie die Länge. Wenn In Quellen im Internet suchen aktiv ist, findet die KI vertrauenswürdige Quellen wie Ministerien, Universitäten und Enzyklopädien und verweist im Text mit einer Nummer darauf. Sie können auch eigene Quelltexte und Ihren Notizstil hinzufügen."
+  },
+  {
+   "id": "kaynakca",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Mit Ihrem Namen und Quellenverzeichnis",
+   "adimlar": [
+    "Verfasser: Ihr Name",
+    "Quellenverzeichnis: zwölf Zitierstile",
+    "Deckblatt und Urheberzeile im PDF"
+   ],
+   "ekran": "k_kaynakca",
+   "hedef": 0,
+   "metin": "Die Notiz wird mit Ihrem Namen gespeichert. Darunter stehen das Quellenverzeichnis und die Urheberzeile. Den Zitierstil können Sie aus zwölf Formaten wählen, zum Beispiel APA, MLA, Chicago, IEEE oder ISNAD. Die Quellen stammen nur aus echten Suchergebnissen; es werden keine erfundenen Quellen hinzugefügt. Im PDF der Notiz steht Ihr Name auf dem Deckblatt, das Quellenverzeichnis steht am Ende."
   },
   {
    "id": "soru_yaz",
@@ -446,6 +502,34 @@
    "ekran": "k_yz_soru",
    "hedef": 1,
    "metin": "Öffnen Sie eine Notiz und tippen Sie auf Fragen aus Notiz erstellen. Wählen Sie die Anzahl der Fragen, die Anzahl der Antwortoptionen und die Schwierigkeit. Die KI schlägt Fragen, richtige Antworten und kurze Lösungen vor. Bei jeder Frage steht auch, aus welchem Abschnitt und aus welchem Satz der Notiz sie stammt. Prüfen Sie jede Frage, korrigieren Sie sie bei Bedarf und fügen Sie die passenden mit einem Tippen zur Fragenbank hinzu. Diese Funktion braucht eine Internetverbindung."
+  },
+  {
+   "id": "soru_tarzi",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Fragen im Stil von LGS, TYT, SAT, IB …",
+   "adimlar": [
+    "Fast vierzig fertige Prüfungsstile",
+    "Fragen mit Abbildungen, Diagrammen und Tabellen",
+    "Wählen Sie das Thema der Fragen aus"
+   ],
+   "ekran": "k_soru_tarzi",
+   "hedef": 0,
+   "metin": "Wählen Sie beim Erstellen von Fragen aus einer Notiz den Fragenstil. Von LGS, TYT, AYT und KPSS bis zu PISA, SAT, IB, A Level und Gaokao stehen fast vierzig Prüfungsstile fertig zur Verfügung. Sie können auch Formen mit Prämissen, Fragen zum Lesen von Diagrammen oder mit Alltagsbezug sowie die Denkstufe wählen. Wenn Sie Fragen mit Abbildungen, Diagrammen und Tabellen aktivieren, zeichnet die KI die Abbildung und fügt sie der Frage hinzu. Die Fragen übernehmen nur den Stil des Vorbilds; keine Frage wird aus einer Prüfung kopiert."
+  },
+  {
+   "id": "tarzlarim",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Definieren Sie Ihren eigenen Prüfungsstil",
+   "adimlar": [
+    "Geben Sie Ihrem Stil einen Namen",
+    "Beschreiben Sie ihn mit eigenen Worten",
+    "Fügen Sie einige Beispielfragen hinzu"
+   ],
+   "ekran": "k_tarzlarim",
+   "hedef": 1,
+   "metin": "Egal in welchem Land und für welche Prüfung Sie sich vorbereiten, Sie können Ihren eigenen Fragenstil festlegen. Geben Sie Ihrem Stil einen Namen, beschreiben Sie ihn mit Ihren eigenen Worten und fügen Sie einige Beispielfragen ein oder wählen Sie sie aus Ihrer Sammlung. Ihr Stil wird unter Meine Stile gespeichert; die KI schreibt im gleichen Stil ganz neue Fragen."
   },
   {
    "id": "sihirbaz",
@@ -1692,7 +1776,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Kapitel dreizehn: Netice Pro."
+   "metin": "Dreizehnter Abschnitt: Netice Pro."
   },
   {
    "id": "pro",
@@ -1726,21 +1810,21 @@
    "id": "b14",
    "tur": "bolum",
    "bolum": 14,
-   "metin": "Letztes Kapitel: Quiz starten. Mit Fragen aus Ihren Unterrichtsnotizen bringen wir Ihre Schüler oder Freunde in einem Live-Quiz zusammen."
+   "metin": "Letzter Abschnitt: Quiz starten. Mit Fragen aus Ihren Unterrichtsnotizen bringen wir Ihre Schüler oder Freunde in einem Live-Quiz zusammen."
   },
   {
    "id": "y_giris",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Wo starte ich ein Quiz?",
+   "baslik": "Wo starte ich das Quiz?",
    "adimlar": [
     "In der Bibliothek auf das Pokalsymbol tippen",
-    "Oder auf Quiz starten unter einer Notiz",
-    "Auch mit ausgewählten Fragen möglich"
+    "Oder auf die Schaltfläche Quiz starten unter der Notiz",
+    "Sie können auch mit den ausgewählten Fragen beginnen"
    ],
    "ekran": "y_giris",
    "hedef": 0,
-   "metin": "Sobald Ihre Fragenbank Fragen enthält, erscheint oben in der Bibliothek ein Pokalsymbol; damit starten Sie ein Quiz. Die Schaltfläche Quiz starten unter einer Notiz verwendet nur deren Fragen, und Sie können auch nur mit ausgewählten Fragen beginnen."
+   "metin": "Wenn Sie Fragen in Ihrer Fragensammlung haben, erscheint oben rechts in der Bibliothek ein Pokalsymbol. Tippen Sie darauf, um ein Quiz zu starten. Mit der Schaltfläche Quiz starten unter einer Notiz verwenden Sie nur die Fragen dieser Notiz, mit den ausgewählten Fragen nur diese."
   },
   {
    "id": "y_kurulum",
@@ -1754,7 +1838,7 @@
    ],
    "ekran": "y_kurulum",
    "hedef": 1,
-   "metin": "Geben Sie dem Quiz zuerst einen Namen. Wählen Sie dann die Notizen, die Stufen leicht, mittel und schwer sowie die Fragetypen. Multiple Choice, Richtig oder Falsch, Lückentext und offene Fragen lassen sich mischen. Netice verteilt die Fragen ausgewogen auf die gewählten Stufen."
+   "metin": "Geben Sie dem Quiz zuerst einen Namen. Wählen Sie dann aus, aus welchen Notizen die Fragen stammen, die Schwierigkeitsstufen leicht, mittel und schwer sowie die Fragetypen. Multiple Choice, Richtig-Falsch, Lückentext und klassische Fragen können gemeinsam verwendet werden. Netice verteilt die Fragen anhand der gewählten Schwierigkeiten ausgewogen."
   },
   {
    "id": "y_ayarlar",
@@ -1762,27 +1846,27 @@
    "bolum": 14,
    "baslik": "Quiz-Einstellungen",
    "adimlar": [
-    "Antwort sofort oder am Ende zeigen",
+    "Richtige Antwort sofort oder am Ende",
     "Live-Rangliste, Mischen und Zeit",
-    "Kostenlos 10 Personen, Jahres-Pro 300"
+    "Kostenlos 10 Personen, mit Jahresabo Pro 300 Personen"
    ],
    "ekran": "y_ayarlar",
    "hedef": 0,
-   "metin": "Legen Sie fest, ob die richtige Antwort direkt nach jeder Antwort oder erst am Ende erscheint. Auch die Live-Rangliste, das Mischen der Fragen und die Zeit stellen Sie hier ein. In der kostenlosen Version spielen bis zu zehn Personen, mit dem Jahres-Pro bis zu dreihundert. Die Teilnehmenden zahlen nichts."
+   "metin": "Wählen Sie, ob die richtige Antwort direkt nach jeder Antwort oder erst am Ende des Quiz angezeigt wird. Hier legen Sie auch die Live-Rangliste, das Mischen der Fragen und die Zeit fest. In der kostenlosen Version können bis zu zehn Personen mitmachen, mit dem Jahresabo Pro bis zu dreihundert. Teilnehmer zahlen nichts."
   },
   {
    "id": "y_davet",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Beitritt per QR-Code",
+   "baslik": "Teilnahme per QR-Code",
    "adimlar": [
-    "Teilnehmende scannen den QR-Code",
-    "Spitzname eingeben und beitreten",
-    "Keine App, kein Internet nötig"
+    "Teilnehmer scannen den QR-Code",
+    "Spitznamen eingeben und beitreten",
+    "Keine App und kein Internet nötig"
    ],
    "ekran": "y_davet",
    "hedef": 0,
-   "metin": "Wenn Sie das Quiz öffnen, erscheinen ein QR-Code und ein Raumcode. Ihre Schüler oder Freunde scannen den Code mit der Handykamera, geben einen Spitznamen ein und sind dabei, ganz ohne App. Dasselbe WLAN oder der Hotspot Ihres Handys genügt, Internet ist nicht nötig. Sind alle bereit, tippen Sie auf Quiz starten."
+   "metin": "Wenn Sie das Quiz öffnen, erscheinen auf dem Bildschirm ein QR-Code und ein Raumcode. Ihre Schüler oder Freunde scannen den QR-Code mit der Handykamera, schreiben ihren Spitznamen und treten bei; sie müssen keine App installieren. Ein gemeinsames Wi-Fi-Netz oder der Hotspot Ihres Handys reicht aus, Internet ist nicht nötig. Wenn alle bereit sind, tippen Sie auf Quiz starten."
   },
   {
    "id": "y_cevap",
@@ -1790,13 +1874,13 @@
    "bolum": 14,
    "baslik": "Antwort und Quelle",
    "adimlar": [
-    "Die richtige Antwort erscheint sofort",
-    "Lösung und passende Stelle der Notiz",
+    "Die richtige Option erscheint sofort",
+    "Lösung und passender Abschnitt der Notiz",
     "In den Notizen weiterlesen"
    ],
    "ekran": "y_cevap",
    "hedef": 0,
-   "metin": "Nach jeder Antwort erscheinen sofort die richtige Antwort und die Lösung. Der eigentliche Unterschied: Netice zeigt, in welchem Abschnitt der Notiz die Antwort steht, und zitiert den Satz. Mit In den Notizen weiterlesen sehen Sie den ganzen Absatz. So wird ein Fehler sofort zum Lernmoment."
+   "metin": "Nach jeder Antwort erscheinen sofort die richtige Option und die Lösung. Der eigentliche Unterschied ist dieser: Netice zeigt, in welchem Abschnitt der Unterrichtsnotiz die Antwort vorkommt, und zitiert diesen Satz. Mit einem Tipp auf In den Notizen weiterlesen können Sie den ganzen Absatz lesen. So wird der Stoff, bei dem ein Fehler gemacht wurde, sofort gefestigt."
   },
   {
    "id": "y_siralama",
@@ -1804,13 +1888,13 @@
    "bolum": 14,
    "baslik": "Live-Rangliste",
    "adimlar": [
-    "Sofort sehen, wer wie viele richtig hat",
-    "Bei Gleichstand liegt der Schnellere vorn",
-    "Auf Wunsch selbst mitspielen"
+    "Wer wie viele richtig hat, sehen Sie sofort",
+    "Bei Gleichstand liegt vorn, wer schneller war",
+    "Wenn Sie wollen, machen Sie auch mit"
    ],
    "ekran": "y_siralama",
    "hedef": 0,
-   "metin": "Auf dem Bildschirm des Gastgebers erscheint eine Live-Rangliste. Wie viele Fragen jemand beantwortet und richtig hat, wird sofort aktualisiert; bei Gleichstand liegt der Schnellere vorn. Die Teilnehmenden sehen auf ihrem Handy die ersten zehn und ihren eigenen Platz. Mit Ich spiele auch mit können Sie selbst teilnehmen."
+   "metin": "Auf dem Bildschirm des Quiz-Leiters erscheint die Live-Rangliste. Wie viele Fragen jeder beantwortet hat und wie viele richtig sind, wird sofort aktualisiert; bei gleicher Anzahl richtiger Antworten steht der Schnellere vorn. Die Teilnehmer sehen auf ihrem Handy ebenfalls die ersten zehn und ihren eigenen Platz. Wenn Sie möchten, können Sie mit Ich spiele auch mit selbst teilnehmen."
   },
   {
    "id": "y_sonuc",
@@ -1818,13 +1902,13 @@
    "bolum": 14,
    "baslik": "Ergebnis und Wiederholung",
    "adimlar": [
-    "Platz, richtige Antworten und Zeit",
+    "Rang, richtige Antworten und Zeit",
     "Frage für Frage durchgehen",
-    "Fragen mit Lösungen gespeichert"
+    "Fragen mit Lösungen in der Bibliothek"
    ],
    "ekran": "y_sonuc",
    "hedef": 0,
-   "metin": "Am Ende sieht jeder seinen Platz, die Zahl der richtigen und falschen Antworten und seine Zeit. Jede Frage lässt sich mit ihrer Quelle noch einmal ansehen. Die Fragen werden mit Lösungsschlüssel und Quellen unter Bibliothek › Hefte gespeichert; mit Fragen mit Lösungen drucken erhalten Sie einen Ausdruck. Ist niemand zum Mitspielen da, lösen Sie mit Allein lernen dieselben Fragen für sich."
+   "metin": "Wenn das Quiz endet, sieht jeder seinen Rang, die Anzahl richtiger und falscher Antworten und seine Zeit. Die Fragen können Sie einzeln mit ihren Quellen durchgehen. Die Fragen werden mit Lösungsschlüssel und Quellen unter Bibliothek > Hefte gespeichert. Den Ausdruck erstellen Sie mit Fragen mit Lösungen drucken. Wenn niemand mitmachen möchte, können Sie dieselben Fragen mit Allein lernen selbst durchgehen."
   },
   {
    "id": "kapanis",
@@ -1843,7 +1927,7 @@
   }
  ],
  "album_baslik": "Berichtsalbum",
- "album_alt": "Alle Berichte von Netice mit Beispieldaten als vollständige Ausdrucke",
+ "album_alt": "Alle Berichte, die Netice mit Beispieldaten erstellt hat, in vollständigem Ausdruck",
  "album": [
   [
    "optik_form",
@@ -1923,30 +2007,30 @@
   ]
  ],
  "sunum": {
-  "anlatim": "Erklärung",
+  "anlatim": "Sprechertext",
   "icindekiler": "Inhalt",
   "sayfa": "Seite",
   "rapor_sayfa": "Berichtsalbum, Seite",
   "kapanis": "Abschluss",
   "yt_baslik_etiket": "TITEL",
   "yt_aciklama_etiket": "BESCHREIBUNG",
-  "yt_baslik": "Netice Akademie {0}: {1} | Netice-Schulung",
-  "yt_giris": "Teil {0} der Netice Akademie: {1}.",
-  "yt_ogrenecekler": "Das lernen Sie in diesem Teil:",
+  "yt_baslik": "Netice Akademi {0}: {1} | Netice Einführung",
+  "yt_giris": "Teil {0} der Netice Akademi: {1}.",
+  "yt_ogrenecekler": "In diesem Teil lernen Sie:",
   "yt_konular": "Themen in diesem Teil:",
-  "yt_liste": "Die Netice Akademie besteht aus {0} Teilen. Sie können die ganze Schulung der Reihe nach in der Playlist ansehen.",
-  "yt_indir": "Netice kostenlos herunterladen: Suchen Sie im App Store nach \"Netice\". Alle Download-Links (Android, Windows, Mac): www.neticeoptik.com",
-  "yt_tanim": "Netice ist eine App zum Scannen von Antwortbögen, zur Prüfungsanalyse und zum Erstellen von Zeugnissen und Berichten. Keine Registrierung nötig, Ihre Daten bleiben auf Ihrem Gerät.",
-  "yt_etiketler": "#Netice #Antwortbogen #Prüfungsanalyse #Lehrkraft #Bildung #Scannen #Zeugnis",
-  "yt_oku_beni": "NETICE AKADEMIE · YOUTUBE-UPLOADPAKET\n\nFür jeden Teil gibt es ein Video (.mp4) und eine Textdatei (.txt) mit demselben Namen. In der Textdatei stehen TITEL und BESCHREIBUNG bereit, die Sie in YouTube einfügen.\n\nSo laden Sie hoch:\n1. studio.youtube.com > Erstellen > Video hochladen; wählen Sie die Videos der Reihe nach aus, beginnend mit 01.\n2. Fügen Sie für jedes Video Titel und Beschreibung aus der gleichnamigen .txt-Datei ein.\n3. Wählen Sie \"Nicht speziell für Kinder\" (für Lehrkräfte gedacht).\n4. Erstellen Sie eine Playlist und fügen Sie die Videos der Reihe nach hinzu.\n5. Wenn Sie möchten, wählen Sie das Startbild des Teils als Miniaturansicht.",
-  "yt_tam": "Titel, Beschreibung und Kapitelzeiten für das vollständige Video (in einem Stück):",
-  "yt_tam_aciklama": "Jeder Schritt für alle, die Netice noch nicht kennen: vom Anlegen einer Klasse bis zu Zeugnissen und Abschlussberichten.",
-  "yt_dk": "{0} Min."
+  "yt_liste": "Netice Akademi besteht aus {0} Teilen. Die gesamte Schulung können Sie über die Wiedergabeliste der Reihe nach ansehen.",
+  "yt_indir": "Laden Sie Netice kostenlos herunter: Geben Sie im App Store \"Netice\" ein. Alle Download-Links (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice ist eine App für das Auslesen von Antwortbogen, die Prüfungsanalyse sowie die Erstellung von Zeugnissen und Berichten. Keine Anmeldung nötig, Ihre Daten bleiben auf Ihrem Gerät.",
+  "yt_etiketler": "#Netice #OptischeAuswertung #PrüfungsAnalyse #Lehrkraft #Bildung #Antwortbogen #Zeugnis",
+  "yt_oku_beni": "NETICE AKADEMI · YOUTUBE-UPLOAD-PAKET\n\nFür jeden Teil gibt es ein Video (.mp4) und eine gleichnamige Textdatei (.txt). In der Textdatei stehen TITEL und BESCHREIBUNG fertig zum Einfügen in YouTube.\n\nSchritte zum Hochladen:\n1. studio.youtube.com > Erstellen > Video hochladen; wählen Sie die Videos ab 01 der Reihe nach aus.\n2. Fügen Sie für jedes Video den Titel und die Beschreibung aus der gleichnamigen .txt-Datei ein.\n3. Wählen Sie \"Nicht für Kinder bestimmt\" (für Lehrkräfte).\n4. Erstellen Sie eine Wiedergabeliste und fügen Sie die Videos der Reihe nach hinzu.\n5. Wenn Sie möchten, wählen Sie als Vorschaubild das Startbild des Teils.",
+  "yt_tam": "Ganzes Video (ein Stück) mit Titel, Beschreibung und Teilzeiten:",
+  "yt_tam_aciklama": "Jeder Schritt, vom Anlegen einer Klasse bis zu Zeugnissen und Halbjahresberichten, für jemanden, der Netice noch gar nicht kennt.",
+  "yt_dk": "{0} Min"
  },
  "dil": "de",
  "_kaynak_ozet": {
   "kapak": "39e3431412",
-  "harita": "db7ba77f08",
+  "harita": "6c823bf44b",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
   "ana_sayfa": "05a497a4a1",
@@ -1962,13 +2046,20 @@
   "anahtar": "c1a1cdee41",
   "sinav_ayar": "bd33222fdd",
   "kitapcik_turu": "770e8b3838",
+  "uzun_sinav": "5cca2f6483",
+  "resmi_sinav": "c56558e63b",
   "b4": "6930e30195",
   "kutuphane": "715956e99c",
+  "konudan_sinav": "f2af1c0a2d",
+  "yz_not": "8d8520c2ec",
+  "kaynakca": "6dc49ce3ae",
   "soru_yaz": "24d63b8e1e",
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
   "yz_soru": "dd8c583bdb",
+  "soru_tarzi": "0610969d02",
+  "tarzlarim": "da9306e9b5",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
@@ -2038,10 +2129,18 @@
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "daf948b7fe",
-  "b13": "1d4f447cd8",
+  "b13": "c059828c8a",
   "pro": "cd0215af30",
   "okul_paketi": "514235922b",
+  "b14": "b7811513cd",
+  "y_giris": "91e97fca38",
+  "y_kurulum": "b4facaeb23",
+  "y_ayarlar": "8e08dad320",
+  "y_davet": "d3a8c0fdb8",
+  "y_cevap": "b69d1bae77",
+  "y_siralama": "cc37677dae",
+  "y_sonuc": "40380d7fbe",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "3ace803976"
+ "_genel_ozet": "32da8fde6c"
 }

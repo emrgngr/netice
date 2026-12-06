@@ -8,8 +8,8 @@
    "ad": "Primeiros passos",
    "simge": "start",
    "ogrenecekler": [
-    "Instalar o Netice e abrir pela primeira vez",
-    "Conhecer a tela Início",
+    "Instalação do Netice e primeira abertura",
+    "Conhecendo a tela inicial",
     "Dados da instituição e sistema de notas"
    ]
   },
@@ -18,8 +18,8 @@
    "ad": "Turmas e alunos",
    "simge": "classes",
    "ogrenecekler": [
-    "Importar de lista em Excel, e-Okul ou PDF",
-    "Adicionar alunos um a um",
+    "Importação de lista do Excel, e-Okul ou PDF",
+    "Cadastro de alunos um a um",
     "A importância do número de matrícula"
    ]
   },
@@ -29,17 +29,17 @@
    "simge": "exam",
    "ogrenecekler": [
     "Nova prova e gabarito",
-    "Pontuação e desconto por erro",
-    "Questões abertas e tipos de caderno"
+    "Pontuação, questões clássicas e tipos de caderno",
+    "Provas longas com até 160 questões"
    ]
   },
   {
    "no": 4,
-   "ad": "Banco de questões e cadernos",
+   "ad": "Banco de questões e caderno",
    "simge": "library",
    "ogrenecekler": [
-    "Escrever questões, recortar da página, organizar em pastas",
-    "Questões com IA a partir das anotações de aula",
+    "Do tema à prova: com fontes, com seu nome, como material de aula",
+    "Questões com figuras no estilo LGS, TYT, SAT, IB…",
     "Caderno com capa e gabarito"
    ]
   },
@@ -48,9 +48,9 @@
    "ad": "Imprimir formulários",
    "simge": "print",
    "ogrenecekler": [
-    "Folha de respostas nominal e em lote",
+    "Formulário óptico nominal e em lote",
     "Formulário de quiz curto",
-    "Cadastrar o formulário da editora"
+    "Apresentando o formulário da editora"
    ]
   },
   {
@@ -60,7 +60,7 @@
    "ogrenecekler": [
     "Leitura em série com a câmera",
     "Ler todas as turmas juntas",
-    "Escanear no celular e enviar ao computador"
+    "Ler com o celular e enviar para o computador"
    ]
   },
   {
@@ -69,23 +69,23 @@
    "simge": "report",
    "ogrenecekler": [
     "Lista de resultados e tela de análise",
-    "Relatório da prova de seis páginas",
+    "Relatório da prova com seis páginas",
     "Análise de itens e plano de ação"
    ]
   },
   {
    "no": 8,
-   "ad": "Relatórios para alunos e responsáveis",
+   "ad": "Relatórios de alunos e responsáveis",
    "simge": "parents",
    "ogrenecekler": [
-    "Boletim do aluno e evolução",
+    "Boletim do aluno e desenvolvimento",
     "Impressão em lote de documentos",
     "Envio aos responsáveis e grupos de estudo"
    ]
   },
   {
    "no": 9,
-   "ad": "Análise da turma e da escola",
+   "ad": "Análise de turma e de escola",
    "simge": "compare",
    "ogrenecekler": [
     "Comparar turmas",
@@ -95,7 +95,7 @@
   },
   {
    "no": 10,
-   "ad": "Fim do período e do ano",
+   "ad": "Período e fim do ano",
    "simge": "term",
    "ogrenecekler": [
     "Planilha de notas do fim do período",
@@ -105,21 +105,21 @@
   },
   {
    "no": 11,
-   "ad": "Para os anos iniciais, feito para crianças",
+   "ad": "Para o ensino fundamental: amigável para crianças",
    "simge": "booklet",
    "ogrenecekler": [
-    "Caderno colorido e cartão-resposta",
+    "Caderno colorido e cartão de resposta",
     "Boletim infantil e relatório da turma",
     "Certificado de desempenho"
    ]
   },
   {
    "no": 12,
-   "ad": "O computador e seus dados",
+   "ad": "Computador e seus dados",
    "simge": "data",
    "ogrenecekler": [
     "Programa para Windows e Mac",
-    "Backup, fontes e música",
+    "Backup, fonte e música",
     "Exclusão, correção e privacidade"
    ]
   },
@@ -128,8 +128,8 @@
    "ad": "Netice Pro",
    "simge": "pro",
    "ogrenecekler": [
-    "Diferença entre Grátis e Pro",
-    "Planos e pacote para escolas"
+    "Diferença entre o grátis e o Pro",
+    "Planos e pacote para escola"
    ]
   },
   {
@@ -137,8 +137,8 @@
    "ad": "Iniciar disputa",
    "simge": "race",
    "ogrenecekler": [
-    "Criar uma disputa com perguntas das anotações",
-    "Entrada por QR code, fonte na hora e ranking ao vivo"
+    "Criar uma disputa com questões das anotações",
+    "Participação por QR code, recurso na hora e classificação ao vivo"
    ]
   }
  ],
@@ -151,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Este treinamento tem 14 partes",
-   "metin": "O treinamento tem catorze partes. Cada parte explica uma tarefa e mostra telas reais e relatórios reais. Nos exemplos, vamos usar a turma nove A do Colégio Exemplo Netice e a prova de Física. Se quiser, assista só à parte de que você precisa."
+   "baslik": "Este curso tem 14 capítulos",
+   "metin": "O curso tem quatorze capítulos. Cada capítulo explica uma função e mostra telas reais e relatórios reais. Nos exemplos, vamos usar a turma 9-A do Colégio Exemplo Netice e a prova de Física. Se quiser, pode assistir apenas ao capítulo de que precisa."
   },
   {
    "id": "b1",
@@ -358,6 +358,20 @@
    "metin": "Para reduzir o risco de cola, você pode usar até oito versões de caderno: de A a H. O aluno marca na folha qual é o caderno dele. O Netice converte as respostas para a ordem do caderno A automaticamente e corrige com o gabarito certo. Você não tem nenhum trabalho extra."
   },
   {
+   "id": "uzun_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Provas longas, até 160 questões",
+   "adimlar": [
+    "Passe o número de questões de 100",
+    "O formulário é impresso em 5 colunas",
+    "TYT, KPSS e todo o AYT em uma folha"
+   ],
+   "ekran": "k_uzun_sinav",
+   "hedef": 1,
+   "metin": "Uma prova pode ter até cento e sessenta questões. Quando você passar de cem questões, o formulário é impresso em uma única folha, em cinco colunas, com bolinhas menores. Este formulário não tem campo de nome; o aluno é identificado pelo número, codificado nas bolinhas. Assim, provas longas como TYT, KPSS e todo o AYT cabem em um único formulário."
+  },
+  {
    "id": "b4",
    "tur": "bolum",
    "bolum": 4,
@@ -376,6 +390,48 @@
    "ekran": "12_kutuphane",
    "hedef": 1,
    "metin": "Na aba Biblioteca, na parte de baixo, há quatro seções: Questões, Anotações, Cadernos e Análise. Cada questão é salva com disciplina, turma, conteúdo e o nível fácil, médio ou difícil. Use os filtros no topo para encontrar o que procura. Para criar uma nova questão, toque em Adicionar questão."
+  },
+  {
+   "id": "konudan_sinav",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Do tema à prova, em um só caminho",
+   "adimlar": [
+    "Anotação de aula com referências",
+    "Questões no estilo que você quiser",
+    "Caderno, formulário óptico, leitura e análise"
+   ],
+   "ekran": "k_konudan_sinav",
+   "hedef": 2,
+   "metin": "No início, o cartão Do tema à prova reúne todo o trabalho do professor em um só caminho. Primeiro, peça à IA uma anotação de aula com referências para um tema, ou escolha a sua própria anotação. Depois, gere questões no estilo de prova que quiser a partir dessa anotação, imprima o caderno e o formulário de respostas, leia as folhas e abra as análises. O estado de cada etapa aparece ao lado; você continua de onde parou."
+  },
+  {
+   "id": "yz_not",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Anotação com referências, feita com IA",
+   "adimlar": [
+    "Tema, disciplina e ano escolar",
+    "Tipo de anotação, tamanho e anexos",
+    "Pesquisar fontes confiáveis na internet"
+   ],
+   "ekran": "k_yz_not",
+   "hedef": 0,
+   "metin": "Na tela Preparar nota com IA, escreva o tema, a disciplina e o ano escolar. Se quiser, inclua também o currículo e as competências. Escolha um tipo de anotação, como explicação do conteúdo, resumo, pontos essenciais, folha de atividades ou plano de aula, e também o tamanho. Com a pesquisa de fontes na internet ativada, a IA encontra fontes confiáveis, como órgãos do governo, universidades e enciclopédias, e cita essas fontes no texto com números. Você também pode incluir os seus próprios textos de referência e o seu estilo de anotação."
+  },
+  {
+   "id": "kaynakca",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Com o seu nome e as suas referências",
+   "adimlar": [
+    "Elaborado por: o seu nome",
+    "Referências: doze formatos de citação",
+    "No PDF, capa e linha de direitos autorais"
+   ],
+   "ekran": "k_kaynakca",
+   "hedef": 0,
+   "metin": "A anotação é salva com o seu nome. Logo abaixo, aparecem as referências e a linha de direitos autorais. Você pode escolher o formato de citação entre doze opções, como APA, MLA, Chicago, IEEE ou ISNAD. As fontes vêm apenas de resultados reais de pesquisa; nenhuma fonte inventada é adicionada. No PDF da anotação, o seu nome aparece na capa e as referências aparecem no final."
   },
   {
    "id": "soru_yaz",
@@ -446,6 +502,34 @@
    "ekran": "k_yz_soru",
    "hedef": 1,
    "metin": "Abra uma anotação e toque em Gerar questões a partir de uma anotação. Escolha o número de questões, o número de alternativas e a dificuldade. A IA sugere questões, respostas certas e resoluções curtas. Ao lado de cada questão aparece também de qual seção e de qual frase da anotação ela veio. Revise cada questão, corrija se precisar e adicione ao banco as que você aprovar com um toque. Este recurso usa a internet."
+  },
+  {
+   "id": "soru_tarzi",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Questões no estilo de LGS, TYT, SAT, IB…",
+   "adimlar": [
+    "Cerca de quarenta estilos prontos",
+    "Questões com figuras, gráficos e tabelas",
+    "Escolha de qual conteúdo a questão será"
+   ],
+   "ekran": "k_soru_tarzi",
+   "hedef": 0,
+   "metin": "Ao gerar questões a partir de uma anotação, escolha o estilo das questões. Há cerca de quarenta estilos prontos, de LGS, TYT, AYT e KPSS até PISA, SAT, IB, A Level e Gaokao. Você também pode escolher formatos com premissas, questões de leitura de gráficos ou com contexto do dia a dia, e o nível de raciocínio. Se você ativar questões com figuras, gráficos e tabelas, a IA desenha a figura e a acrescenta à questão. As questões apenas seguem o estilo do modelo; nenhuma questão é copiada de prova alguma."
+  },
+  {
+   "id": "tarzlarim",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Defina o seu próprio estilo de prova",
+   "adimlar": [
+    "Dê um nome ao seu estilo",
+    "Descreva com as suas palavras",
+    "Adicione alguns exemplos de questões"
+   ],
+   "ekran": "k_tarzlarim",
+   "hedef": 1,
+   "metin": "Seja qual for o país ou a prova para a qual você prepara seus alunos, pode definir o seu próprio estilo de questão. Dê um nome ao seu estilo, descreva-o com as suas palavras e cole alguns exemplos de questões ou escolha-os no seu banco. O seu estilo fica salvo em Meus estilos, e a IA escreve questões totalmente novas no mesmo estilo."
   },
   {
    "id": "sihirbaz",
@@ -1726,105 +1810,105 @@
    "id": "b14",
    "tur": "bolum",
    "bolum": 14,
-   "metin": "Último capítulo: Iniciar disputa. Vamos reunir seus alunos ou amigos em uma disputa ao vivo com perguntas feitas a partir das suas anotações."
+   "metin": "Último capítulo: Iniciar o quiz. Com as questões preparadas a partir das anotações de aula, vamos reunir seus alunos ou amigos em uma disputa ao vivo."
   },
   {
    "id": "y_giris",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Onde inicio uma disputa?",
+   "baslik": "Onde começo um quiz?",
    "adimlar": [
-    "Toque no troféu na Biblioteca",
-    "Ou em Iniciar disputa embaixo de uma nota",
-    "Também com as perguntas selecionadas"
+    "Toque no ícone de troféu na Biblioteca",
+    "Ou no botão Iniciar disputa abaixo da anotação",
+    "Também pode começar com as questões selecionadas"
    ],
    "ekran": "y_giris",
    "hedef": 0,
-   "metin": "Quando o seu banco tem perguntas, um troféu aparece no canto de cima da Biblioteca; toque nele para iniciar uma disputa. O botão Iniciar disputa embaixo de uma nota usa só as perguntas dessa nota, e você também pode começar só com as perguntas selecionadas."
+   "metin": "Se o seu banco de questões tiver questões, aparece um ícone de troféu no canto superior da Biblioteca; toque nele para iniciar um quiz. Pelo botão Iniciar disputa, logo abaixo de uma anotação, você usa apenas as questões daquela anotação. Com as questões selecionadas, use somente elas."
   },
   {
    "id": "y_kurulum",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Escolha as perguntas",
+   "baslik": "Selecione as questões",
    "adimlar": [
-    "Dê um nome à disputa",
-    "Escolha notas, dificuldade e tipo de pergunta",
-    "Defina quantas perguntas"
+    "Dê um nome ao quiz",
+    "Escolha anotações, dificuldade e tipo de questão",
+    "Defina quantas questões haverá"
    ],
    "ekran": "y_kurulum",
    "hedef": 1,
-   "metin": "Primeiro dê um nome à disputa. Depois escolha de quais notas vêm as perguntas, os níveis fácil, médio e difícil, e os tipos de pergunta. Múltipla escolha, verdadeiro ou falso, completar e perguntas abertas podem ser misturadas. O Netice distribui as perguntas de forma equilibrada entre os níveis escolhidos."
+   "metin": "Primeiro, dê um nome ao quiz. Depois, escolha de quais anotações vêm as questões, os níveis fácil, médio e difícil, e os tipos de questão. Múltipla escolha, verdadeiro ou falso, lacunas e questões dissertativas podem ser usados juntos. O Netice distribui as questões de forma equilibrada entre os níveis que você escolheu."
   },
   {
    "id": "y_ayarlar",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Ajustes da disputa",
+   "baslik": "Configurações do quiz",
    "adimlar": [
-    "Resposta na hora ou no final",
-    "Ranking ao vivo, embaralhar e tempo",
-    "Grátis 10 pessoas, Pro anual 300"
+    "Resposta correta logo ou no fim",
+    "Ranking ao vivo, embaralhamento e tempo",
+    "Grátis 10 pessoas, com Pro anual 300 pessoas"
    ],
    "ekran": "y_ayarlar",
    "hedef": 0,
-   "metin": "Escolha se a resposta certa aparece logo após cada resposta ou no final. Aqui você também ajusta o ranking ao vivo, o embaralhamento das perguntas e o tempo. Na versão gratuita participam até dez pessoas e com o Pro anual até trezentas. Os participantes não pagam nada."
+   "metin": "Escolha se a resposta correta aparece logo após cada resposta ou só quando o quiz terminar. Aqui também você configura o ranking ao vivo, o embaralhamento das questões e o tempo. No plano gratuito, participam até 10 pessoas; com o Pro anual, até 300. Quem participa não paga nada."
   },
   {
    "id": "y_davet",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Entrada por QR code",
+   "baslik": "Entrar com QR code",
    "adimlar": [
     "Os participantes leem o QR code",
-    "Digitam um apelido e entram",
-    "Sem aplicativo e sem internet"
+    "Digitam o seu apelido e entram",
+    "Não precisa de aplicativo nem de internet"
    ],
    "ekran": "y_davet",
    "hedef": 0,
-   "metin": "Ao abrir a disputa, aparecem um QR code e um código da sala. Seus alunos ou amigos leem o código com a câmera do celular, digitam um apelido e entram, sem instalar nada. Basta o mesmo Wi-Fi ou o roteador do seu celular; não precisa de internet. Quando todos estiverem prontos, toque em Iniciar o quiz."
+   "metin": "Ao abrir o quiz, aparecem na tela um QR code e um código da sala. Os alunos ou amigos leem o QR code com a câmera do celular, digitam o seu apelido e entram; não precisam instalar nenhum aplicativo. Basta estar na mesma rede Wi-Fi ou no ponto de acesso do seu celular; não é preciso internet. Quando todos estiverem prontos, toque em Iniciar disputa."
   },
   {
    "id": "y_cevap",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "A resposta e a fonte",
+   "baslik": "Resposta e fonte",
    "adimlar": [
-    "A alternativa certa aparece na hora",
-    "A solução e o trecho da anotação",
-    "Ler mais nas anotações"
+    "A alternativa correta aparece na hora",
+    "Resolução e a parte da anotação",
+    "Leia mais na anotação"
    ],
    "ekran": "y_cevap",
    "hedef": 0,
-   "metin": "Depois de cada resposta, a alternativa certa e a solução aparecem na hora. A grande diferença: o Netice mostra em que parte da anotação está a resposta e cita a frase. Toque em Ler mais nas anotações para ver o parágrafo inteiro. Assim, um erro vira aprendizado na mesma hora."
+   "metin": "Depois de cada resposta, a alternativa correta e a resolução aparecem na hora. A grande diferença está aqui: o Netice mostra em qual parte da anotação de aula aquela resposta está e cita a frase. Toque em Ler mais nas anotações para ler o parágrafo inteiro. Assim, o assunto em que houve erro fica fixado logo em seguida."
   },
   {
    "id": "y_siralama",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Ranking ao vivo",
+   "baslik": "Classificação ao vivo",
    "adimlar": [
-    "Veja na hora quem acertou mais",
-    "No empate, o mais rápido fica na frente",
-    "Se quiser, jogue também"
+    "Veja quem acertou quantas, na hora",
+    "Em caso de empate, quem for mais rápido fica na frente",
+    "Se quiser, participe também"
    ],
    "ekran": "y_siralama",
    "hedef": 0,
-   "metin": "A tela de quem organiza mostra um ranking ao vivo. Quantas perguntas cada um respondeu e acertou é atualizado na hora; em caso de empate, o mais rápido fica na frente. Os participantes veem no celular os dez primeiros e a própria posição. Se quiser, toque em Eu também vou jogar e participe."
+   "metin": "Na tela de quem criou o quiz, aparece o ranking ao vivo. Quantas perguntas cada pessoa respondeu e quantas acertou é atualizado na hora; se o número de acertos for igual, fica na frente quem respondeu mais rápido. Os participantes também veem, no celular, os dez primeiros e a própria posição. Se quiser, toque em Eu também vou jogar para participar também."
   },
   {
    "id": "y_sonuc",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Resultado e revisão",
+   "baslik": "Resultado e repetição",
    "adimlar": [
-    "Posição, acertos e tempo",
-    "Revisão pergunta por pergunta",
-    "Perguntas salvas com respostas"
+    "Posição, número de acertos e tempo",
+    "Revisão questão por questão",
+    "Questões com respostas na biblioteca"
    ],
    "ekran": "y_sonuc",
    "hedef": 0,
-   "metin": "No final, cada um vê a sua posição, os acertos e erros e o tempo. Cada pergunta pode ser revista com a sua fonte. As perguntas ficam salvas em Biblioteca › Cadernos com o gabarito e as fontes; com Imprimir as perguntas com respostas você as imprime. Se não houver com quem jogar, escolha Estudar sozinho e resolva as mesmas perguntas por conta própria."
+   "metin": "Quando o quiz terminar, todos veem a própria posição, o número de acertos e erros e o tempo. As questões podem ser revisadas uma por uma, com as fontes. As questões são salvas com o gabarito e as fontes em Biblioteca > Cadernos; você pode imprimi-las com as respostas usando Imprimir as perguntas com respostas. Se não houver ninguém para competir, você pode resolver as mesmas questões sozinho com a opção Estudar sozinho."
   },
   {
    "id": "kapanis",
@@ -1843,7 +1927,7 @@
   }
  ],
  "album_baslik": "Álbum de relatórios",
- "album_alt": "Todos os relatórios completos que o Netice gera com dados de exemplo",
+ "album_alt": "Todos os relatórios completos preparados pelo Netice com dados de exemplo",
  "album": [
   [
    "optik_form",
@@ -1926,27 +2010,27 @@
   "anlatim": "Narração",
   "icindekiler": "Sumário",
   "sayfa": "página",
-  "rapor_sayfa": "Álbum de relatórios, página",
+  "rapor_sayfa": "Álbum de relatório, página",
   "kapanis": "Encerramento",
   "yt_baslik_etiket": "TÍTULO",
   "yt_aciklama_etiket": "DESCRIÇÃO",
-  "yt_baslik": "Netice Akademi {0}: {1} | Tutorial de uso do Netice",
-  "yt_giris": "Capítulo {0} da Netice Akademi: {1}.",
-  "yt_ogrenecekler": "Neste capítulo você vai aprender:",
-  "yt_konular": "Temas do capítulo:",
-  "yt_liste": "A Netice Akademi tem {0} capítulos. Você pode assistir a todo o curso em ordem pela playlist.",
-  "yt_indir": "Baixe o Netice grátis: procure \"Netice\" na App Store. Todos os links de download (Android, Windows, Mac): www.neticeoptik.com",
-  "yt_tanim": "Netice é um app para ler folhas de respostas, analisar provas e preparar boletins e relatórios. Não precisa de cadastro, e seus dados ficam no seu aparelho.",
-  "yt_etiketler": "#Netice #LeituraÓptica #AnáliseDeProvas #Professor #Educação #FolhaDeRespostas #Boletim",
-  "yt_oku_beni": "NETICE AKADEMI · PACOTE PARA UPLOAD NO YOUTUBE\n\nPara cada capítulo há um vídeo (.mp4) e um arquivo de texto (.txt) com o mesmo nome. No arquivo de texto já estão prontos o TÍTULO e a DESCRIÇÃO para colar no YouTube.\n\nPassos para o upload:\n1. studio.youtube.com > Criar > Enviar vídeos; selecione os vídeos em ordem, começando pelo 01.\n2. Para cada vídeo, cole o título e a descrição do arquivo .txt com o mesmo nome.\n3. Selecione \"Não é conteúdo para crianças\" (é voltado para professores).\n4. Crie uma playlist e adicione os vídeos em ordem.\n5. Se quiser, escolha como miniatura o quadro de abertura do capítulo.",
-  "yt_tam": "Título, descrição e marcações de tempo dos capítulos para o vídeo completo (em uma só parte):",
-  "yt_tam_aciklama": "Todos os passos para quem nunca usou o Netice, desde adicionar uma turma até os boletins e os relatórios de fim de período.",
+  "yt_baslik": "Netice Akademi {0}: {1} | Treinamento de uso do Netice",
+  "yt_giris": "Esta é a parte {0} do Netice Akademi: {1}.",
+  "yt_ogrenecekler": "Nesta parte você vai aprender:",
+  "yt_konular": "Assuntos desta parte:",
+  "yt_liste": "O Netice Akademi tem {0} partes. Você pode assistir ao treinamento completo em ordem pela lista de reprodução.",
+  "yt_indir": "Baixe o Netice de graça: procure \"Netice\" na App Store. Todos os links de download (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "O Netice é um aplicativo para ler folhas de respostas, analisar provas e preparar boletins e relatórios. Não é preciso cadastro, e seus dados ficam no seu aparelho.",
+  "yt_etiketler": "#Netice #LeituraOptica #AnaliseDeProvas #Professor #Educacao #FolhaDeRespostas #Boletim",
+  "yt_oku_beni": "NETICE AKADEMI · PACOTE DE UPLOAD PARA O YOUTUBE\n\nHá um vídeo (.mp4) e um arquivo de texto (.txt) com o mesmo nome para cada parte. No arquivo de texto estão prontos o TÍTULO e a DESCRIÇÃO para colar no YouTube.\n\nPassos para o upload:\n1. Acesse studio.youtube.com > Criar > Enviar vídeo; selecione os vídeos em ordem, começando pelo 01.\n2. Em cada vídeo, cole o título e a descrição do arquivo .txt com o mesmo nome.\n3. Marque \"Não é conteúdo infantil\" (o conteúdo é para professores).\n4. Crie uma lista de reprodução e adicione os vídeos em ordem.\n5. Se quiser, escolha como miniatura o quadro de abertura da parte do vídeo.",
+  "yt_tam": "Para o vídeo completo (em uma só parte), título, descrição e tempos das partes:",
+  "yt_tam_aciklama": "Cada passo, desde adicionar turmas até os boletins e os relatórios de fim de período, para quem nunca usou o Netice.",
   "yt_dk": "{0} min"
  },
  "dil": "pt",
  "_kaynak_ozet": {
   "kapak": "39e3431412",
-  "harita": "db7ba77f08",
+  "harita": "6c823bf44b",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
   "ana_sayfa": "05a497a4a1",
@@ -1962,13 +2046,20 @@
   "anahtar": "c1a1cdee41",
   "sinav_ayar": "bd33222fdd",
   "kitapcik_turu": "770e8b3838",
+  "uzun_sinav": "5cca2f6483",
+  "resmi_sinav": "c56558e63b",
   "b4": "6930e30195",
   "kutuphane": "715956e99c",
+  "konudan_sinav": "f2af1c0a2d",
+  "yz_not": "8d8520c2ec",
+  "kaynakca": "6dc49ce3ae",
   "soru_yaz": "24d63b8e1e",
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
   "yz_soru": "dd8c583bdb",
+  "soru_tarzi": "0610969d02",
+  "tarzlarim": "da9306e9b5",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
@@ -2038,10 +2129,18 @@
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "daf948b7fe",
-  "b13": "1d4f447cd8",
+  "b13": "c059828c8a",
   "pro": "cd0215af30",
   "okul_paketi": "514235922b",
+  "b14": "b7811513cd",
+  "y_giris": "91e97fca38",
+  "y_kurulum": "b4facaeb23",
+  "y_ayarlar": "8e08dad320",
+  "y_davet": "d3a8c0fdb8",
+  "y_cevap": "b69d1bae77",
+  "y_siralama": "cc37677dae",
+  "y_sonuc": "40380d7fbe",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "3ace803976"
+ "_genel_ozet": "32da8fde6c"
 }

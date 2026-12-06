@@ -1,15 +1,15 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
  "ad": "Netice Akademi",
- "alt_baslik": "Pelatihan penggunaan dari awal sampai akhir",
+ "alt_baslik": "Panduan penggunaan dari awal sampai akhir",
  "bolumler": [
   {
    "no": 1,
    "ad": "Memulai",
    "simge": "start",
    "ogrenecekler": [
-    "Memasang Netice dan membukanya pertama kali",
-    "Mengenal Beranda",
+    "Memasang Netice dan pertama kali membukanya",
+    "Mengenal beranda",
     "Data lembaga dan sistem nilai"
    ]
   },
@@ -18,7 +18,7 @@
    "ad": "Kelas dan siswa",
    "simge": "classes",
    "ogrenecekler": [
-    "Impor dari daftar Excel, e-Okul, atau PDF",
+    "Impor dari Excel, e-Okul, atau daftar PDF",
     "Menambah siswa satu per satu",
     "Pentingnya nomor induk"
    ]
@@ -29,8 +29,8 @@
    "simge": "exam",
    "ogrenecekler": [
     "Ujian baru dan kunci jawaban",
-    "Penilaian dan pengurangan nilai jawaban salah",
-    "Soal terbuka dan jenis buklet"
+    "Penilaian, soal esai, dan jenis buklet",
+    "Ujian panjang hingga 160 soal"
    ]
   },
   {
@@ -38,8 +38,8 @@
    "ad": "Bank soal dan buklet",
    "simge": "library",
    "ogrenecekler": [
-    "Menulis soal, memotong dari halaman, menyimpan dalam folder",
-    "Soal dari catatan pelajaran dengan AI",
+    "Dari topik ke ujian: dengan sumber, catatan pelajaran atas nama Anda",
+    "Soal bergaya LGS, TYT, SAT, IB, dengan gambar",
     "Buklet bersampul dan kunci jawaban"
    ]
   },
@@ -48,9 +48,9 @@
    "ad": "Mencetak formulir",
    "simge": "print",
    "ogrenecekler": [
-    "Lembar jawaban bernama dan massal",
+    "Formulir optik bernama dan massal",
     "Formulir kuis singkat",
-    "Mengenalkan formulir penerbit"
+    "Mengenal formulir penerbit"
    ]
   },
   {
@@ -59,8 +59,8 @@
    "simge": "scan",
    "ogrenecekler": [
     "Pemindaian beruntun dengan kamera",
-    "Memindai semua kelas sekaligus",
-    "Memindai dengan telepon lalu mengirim ke komputer"
+    "Pindai semua kelas sekaligus",
+    "Pindai dengan telepon lalu kirim ke komputer"
    ]
   },
   {
@@ -78,9 +78,9 @@
    "ad": "Laporan siswa dan orang tua",
    "simge": "parents",
    "ogrenecekler": [
-    "Rapor siswa dan perkembangan",
+    "Rapor siswa dan perkembangannya",
     "Cetak dokumen massal",
-    "Mengirim ke orang tua dan kelompok belajar"
+    "Kirim ke orang tua dan kelompok belajar"
    ]
   },
   {
@@ -90,12 +90,12 @@
    "ogrenecekler": [
     "Perbandingan kelas",
     "Analisis umum sekolah",
-    "Daftar e-Okul dan Excel"
+    "Daftar dari e-Okul dan Excel"
    ]
   },
   {
    "no": 10,
-   "ad": "Akhir semester dan akhir tahun",
+   "ad": "Semester dan akhir tahun",
    "simge": "term",
    "ogrenecekler": [
     "Daftar nilai akhir semester",
@@ -105,12 +105,12 @@
   },
   {
    "no": 11,
-   "ad": "Ramah anak untuk SD",
+   "ad": "Ramah untuk anak SD",
    "simge": "booklet",
    "ogrenecekler": [
     "Buklet berwarna dan kartu jawaban",
     "Rapor anak dan laporan kelas",
-    "Sertifikat keberhasilan"
+    "Sertifikat prestasi"
    ]
   },
   {
@@ -120,7 +120,7 @@
    "ogrenecekler": [
     "Program untuk Windows dan Mac",
     "Cadangan, font, dan musik",
-    "Menghapus, mengoreksi, dan privasi"
+    "Penghapusan, koreksi, dan privasi"
    ]
   },
   {
@@ -128,7 +128,7 @@
    "ad": "Netice Pro",
    "simge": "pro",
    "ogrenecekler": [
-    "Perbedaan Gratis dan Pro",
+    "Perbedaan versi Gratis dan Pro",
     "Paket dan paket sekolah"
    ]
   },
@@ -138,7 +138,7 @@
    "simge": "race",
    "ogrenecekler": [
     "Membuat kompetisi dengan soal dari catatan",
-    "Bergabung lewat kode QR, sumber seketika, dan peringkat langsung"
+    "Bergabung lewat kode QR, sumber langsung, dan peringkat live"
    ]
   }
  ],
@@ -151,8 +151,8 @@
   {
    "id": "harita",
    "tur": "harita",
-   "baslik": "Pelatihan ini berisi 14 bagian",
-   "metin": "Pelatihan ini terdiri dari empat belas bagian. Setiap bagian membahas satu pekerjaan dan menampilkan layar serta hasil laporan yang sebenarnya. Dalam contoh, kita akan memakai kelas sembilan A dari SMA Contoh Netice dan ujian Fisika. Anda juga bisa menonton bagian yang Anda butuhkan saja."
+   "baslik": "Pelatihan ini ada 14 bagian",
+   "metin": "Pelatihan ini terdiri dari empat belas bagian. Setiap bagian menjelaskan satu pekerjaan dan menunjukkan layar sungguhan serta cetakan laporan sungguhan. Dalam contoh, kita akan memakai kelas 9 A dari SMA Contoh Netice dan ujian Fisika. Jika mau, Anda bisa menonton hanya bagian yang Anda butuhkan."
   },
   {
    "id": "b1",
@@ -358,6 +358,20 @@
    "metin": "Untuk mengurangi risiko mencontek, Anda bisa memakai sampai delapan jenis buklet: dari A sampai H. Siswa menandai jenis bukletnya sendiri di lembar jawaban. Netice otomatis mengubah jawabannya ke urutan buklet A dan menilainya dengan kunci yang benar. Tidak ada pekerjaan tambahan untuk Anda."
   },
   {
+   "id": "uzun_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Ujian panjang hingga 160 soal",
+   "adimlar": [
+    "Naikkan jumlah soal di atas 100",
+    "Formulir dicetak dengan 5 kolom lingkaran kecil",
+    "TYT, KPSS, dan semua AYT dalam satu lembar"
+   ],
+   "ekran": "k_uzun_sinav",
+   "hedef": 1,
+   "metin": "Ujian bisa punya sampai seratus enam puluh soal. Saat jumlah soal Anda lebih dari seratus, formulir dicetak dalam satu lembar dengan lima kolom lingkaran yang lebih kecil. Formulir ini tidak punya kolom nama; nomor siswa dikodekan sebagai gantinya. Dengan begitu, ujian panjang seperti TYT, KPSS, dan semua AYT muat dalam satu formulir."
+  },
+  {
    "id": "b4",
    "tur": "bolum",
    "bolum": 4,
@@ -376,6 +390,48 @@
    "ekran": "12_kutuphane",
    "hedef": 1,
    "metin": "Tab Pustaka di bagian bawah punya empat bagian: Soal, Catatan, Buklet, dan Analisis. Setiap soal disimpan dengan label mata pelajaran, kelas, topik, serta tingkat mudah, sedang, atau sulit. Gunakan filter di atas untuk menemukan yang Anda cari. Untuk soal baru, ketuk Tambah soal."
+  },
+  {
+   "id": "konudan_sinav",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Dari topik ke ujian, satu jalur",
+   "adimlar": [
+    "Catatan pelajaran dengan daftar pustaka",
+    "Soal dengan gaya yang Anda inginkan",
+    "Buklet, formulir optik, pembacaan, dan analisis"
+   ],
+   "ekran": "k_konudan_sinav",
+   "hedef": 2,
+   "metin": "Kartu Dari topik ke ujian di beranda mengumpulkan seluruh pekerjaan guru dalam satu jalur. Pertama, minta AI menulis catatan pelajaran lengkap dengan daftar pustaka untuk satu topik, atau pilih catatan Anda sendiri. Lalu buat soal dari catatan itu dalam gaya ujian yang Anda inginkan, cetak buklet dan formulir optik, pindai lembar jawaban, dan buka analisisnya. Status setiap langkah terlihat di sampingnya; Anda bisa melanjutkan dari tempat terakhir."
+  },
+  {
+   "id": "yz_not",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Catatan pelajaran dengan daftar pustaka dengan AI",
+   "adimlar": [
+    "Topik, mata pelajaran, dan tingkat kelas",
+    "Jenis catatan, panjang, dan lampiran",
+    "Cari sumber terpercaya di internet"
+   ],
+   "ekran": "k_yz_not",
+   "hedef": 0,
+   "metin": "Di layar Siapkan catatan dengan AI, tulis topik, mata pelajaran, dan tingkat kelas. Jika mau, tambahkan kurikulum dan capaian pembelajaran. Pilih salah satu jenis catatan, seperti penjelasan topik, ringkasan, poin penting, lembar kerja, atau rencana pembelajaran, lalu pilih panjangnya. Saat Cari sumber terpercaya di internet aktif, AI menemukan sumber yang bisa dipercaya, seperti kementerian, universitas, dan ensiklopedia, lalu memberi kutipan bernomor di dalam teks. Anda juga bisa menambahkan teks sumber dan gaya catatan Anda sendiri."
+  },
+  {
+   "id": "kaynakca",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Atas nama Anda, dengan daftar pustakanya",
+   "adimlar": [
+    "Penyusun: nama Anda",
+    "Daftar pustaka: dua belas format kutipan",
+    "Sampul dan baris hak cipta di PDF"
+   ],
+   "ekran": "k_kaynakca",
+   "hedef": 0,
+   "metin": "Catatan disimpan atas nama Anda. Di bawahnya ada baris daftar pustaka dan hak cipta. Anda bisa memilih format kutipan dari dua belas gaya, seperti APA, MLA, Chicago, IEEE, atau İSNAD. Sumber hanya berasal dari hasil pencarian yang nyata; tidak ada sumber yang dikarang. Pada PDF catatan, nama Anda dicetak di sampul dan daftar pustaka dicetak di bagian akhir."
   },
   {
    "id": "soru_yaz",
@@ -446,6 +502,34 @@
    "ekran": "k_yz_soru",
    "hedef": 1,
    "metin": "Buka sebuah catatan, lalu ketuk Buat soal dari catatan. Pilih jumlah soal, jumlah pilihan jawaban, dan tingkat kesukaran. AI akan menyarankan soal, jawaban benar, dan pembahasan singkat. Di samping tiap soal juga tertulis dari bagian dan kalimat mana dalam catatan soal itu diambil. Tinjau setiap soal, perbaiki bila perlu, dan tambahkan yang Anda sukai ke bank soal dengan sekali ketuk. Fitur ini memerlukan internet."
+  },
+  {
+   "id": "soru_tarzi",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Soal dengan gaya LGS, TYT, SAT, IB…",
+   "adimlar": [
+    "Hampir 40 gaya ujian siap pakai",
+    "Soal dengan bentuk, grafik, dan tabel",
+    "Pilih topik yang akan ditanyakan"
+   ],
+   "ekran": "k_soru_tarzi",
+   "hedef": 0,
+   "metin": "Saat membuat soal dari catatan, pilih gaya soal. Ada hampir empat puluh gaya ujian siap pakai, mulai dari LGS, TYT, AYT, dan KPSS sampai PISA, SAT, IB, A Level, dan Gaokao. Anda juga bisa memilih bentuk soal dengan premis, soal membaca grafik, atau soal berkonteks kehidupan sehari-hari, dan tingkat berpikirnya. Jika Anda mengaktifkan soal dengan bentuk, grafik, dan tabel, AI menggambar bentuknya dan menambahkannya ke soal. Soal hanya meniru gayanya; tidak ada soal yang disalin dari ujian mana pun."
+  },
+  {
+   "id": "tarzlarim",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Tentukan gaya ujian Anda sendiri",
+   "adimlar": [
+    "Beri nama pada gaya Anda",
+    "Jelaskan dengan kata-kata Anda sendiri",
+    "Tambahkan beberapa contoh soal"
+   ],
+   "ekran": "k_tarzlarim",
+   "hedef": 1,
+   "metin": "Apa pun negara dan ujian yang Anda persiapkan, Anda bisa menentukan gaya soal sendiri. Beri nama pada gaya Anda, jelaskan dengan kata-kata Anda sendiri, lalu tempelkan beberapa contoh soal atau pilih dari bank soal Anda. Gaya Anda disimpan di bawah Gaya saya; AI menulis soal-soal baru yang sepenuhnya baru dengan gaya yang sama."
   },
   {
    "id": "sihirbaz",
@@ -1692,7 +1776,7 @@
    "id": "b13",
    "tur": "bolum",
    "bolum": 13,
-   "metin": "Bagian tiga belas: Netice Pro."
+   "metin": "Bagian ketiga belas: Netice Pro."
   },
   {
    "id": "pro",
@@ -1726,63 +1810,63 @@
    "id": "b14",
    "tur": "bolum",
    "bolum": 14,
-   "metin": "Bagian terakhir: Mulai kompetisi. Kita akan mengumpulkan siswa atau teman Anda dalam kompetisi langsung dengan soal dari catatan pelajaran."
+   "metin": "Bagian terakhir: Mulai kompetisi. Dengan soal yang dibuat dari catatan pelajaran, kita akan mempertemukan siswa Anda atau teman-teman Anda dalam kompetisi langsung."
   },
   {
    "id": "y_giris",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Dari mana memulai kompetisi?",
+   "baslik": "Dari mana saya memulai kompetisi?",
    "adimlar": [
     "Ketuk ikon piala di Pustaka",
-    "Atau tombol Mulai kompetisi di bawah catatan",
-    "Bisa juga dengan soal yang dipilih"
+    "Atau ketuk tombol Mulai kuis di bawah catatan",
+    "Anda juga bisa mulai dengan soal yang Anda pilih"
    ],
    "ekran": "y_giris",
    "hedef": 0,
-   "metin": "Jika bank soal Anda berisi soal, ikon piala muncul di bagian atas Pustaka; ketuk untuk memulai kompetisi. Tombol Mulai kompetisi di bawah catatan hanya memakai soal dari catatan itu, dan Anda juga bisa memulai hanya dengan soal yang dipilih."
+   "metin": "Jika bank soal Anda sudah berisi soal, ikon piala muncul di pojok kanan atas Pustaka. Ketuk ikon itu untuk memulai kompetisi. Dengan tombol Mulai kuis di bawah sebuah catatan, Anda hanya memakai soal dari catatan itu, dan dengan soal yang Anda pilih, Anda hanya memakai soal-soal tersebut."
   },
   {
    "id": "y_kurulum",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Pilih soal",
+   "baslik": "Pilih soal-soalnya",
    "adimlar": [
-    "Beri nama kompetisi",
+    "Beri nama pada kompetisi",
     "Pilih catatan, tingkat kesulitan, dan jenis soal",
-    "Tentukan jumlah soal"
+    "Tentukan berapa jumlah soalnya"
    ],
    "ekran": "y_kurulum",
    "hedef": 1,
-   "metin": "Pertama, beri nama kompetisi. Lalu pilih catatan sumber soal, tingkat mudah, sedang, dan sulit, serta jenis soal. Pilihan ganda, benar atau salah, isian, dan uraian bisa dicampur. Netice membagi soal secara seimbang ke tingkat yang dipilih."
+   "metin": "Pertama, beri nama pada kompetisi. Lalu pilih catatan mana yang soalnya akan dipakai, tingkat mudah, sedang, dan sulit, serta jenis soalnya. Pilihan ganda, benar salah, isian, dan soal esai bisa digunakan bersamaan. Netice membagi soal secara seimbang sesuai tingkat kesulitan yang Anda pilih."
   },
   {
    "id": "y_ayarlar",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Pengaturan kompetisi",
+   "baslik": "Pengaturan kuis",
    "adimlar": [
-    "Jawaban langsung atau di akhir",
-    "Peringkat langsung, acak, dan waktu",
-    "Gratis 10 orang, Pro tahunan 300"
+    "Jawaban benar langsung atau di akhir",
+    "Papan peringkat langsung, pengacakan, dan waktu",
+    "Gratis 10 orang, Pro tahunan 300 orang"
    ],
    "ekran": "y_ayarlar",
    "hedef": 0,
-   "metin": "Pilih apakah jawaban benar muncul langsung setelah setiap jawaban atau di akhir kompetisi. Peringkat langsung, pengacakan soal, dan waktu juga diatur di sini. Versi gratis untuk hingga sepuluh orang, Pro tahunan hingga tiga ratus orang. Peserta tidak membayar apa pun."
+   "metin": "Pilih apakah jawaban benar langsung muncul setelah setiap jawaban, atau baru muncul saat kompetisi selesai. Papan peringkat langsung, pengacakan soal, dan waktu juga diatur di sini. Di versi gratis, kompetisi bisa diikuti hingga sepuluh orang; dengan Pro tahunan, hingga tiga ratus orang. Peserta tidak membayar apa pun."
   },
   {
    "id": "y_davet",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Bergabung lewat kode QR",
+   "baslik": "Ikut dengan kode QR",
    "adimlar": [
     "Peserta memindai kode QR",
-    "Menulis nama panggilan lalu masuk",
-    "Tanpa aplikasi dan tanpa internet"
+    "Ketik nama panggilanmu lalu masuk",
+    "Tidak perlu aplikasi atau internet"
    ],
    "ekran": "y_davet",
    "hedef": 0,
-   "metin": "Saat kompetisi dibuka, muncul kode QR dan kode ruang. Siswa atau teman Anda memindai kode dengan kamera ponsel, menulis nama panggilan, lalu masuk tanpa memasang apa pun. Cukup Wi-Fi yang sama atau hotspot ponsel Anda, tanpa internet. Setelah semua siap, ketuk Mulai kuis."
+   "metin": "Saat Anda membuka kompetisi, kode QR dan kode ruang muncul di layar. Siswa Anda atau teman-teman Anda memindai kode QR dengan kamera ponsel, mengetik nama panggilan mereka, lalu masuk; mereka tidak perlu memasang aplikasi apa pun. Jaringan Wi-Fi yang sama atau titik akses ponsel Anda sudah cukup, tidak perlu internet. Saat semua sudah siap, tekan Mulai kompetisi."
   },
   {
    "id": "y_cevap",
@@ -1790,13 +1874,13 @@
    "bolum": 14,
    "baslik": "Jawaban dan sumbernya",
    "adimlar": [
-    "Pilihan benar langsung terlihat",
-    "Pembahasan dan bagian catatan yang sesuai",
+    "Pilihan benar langsung muncul",
+    "Pembahasan dan bagian catatan yang terkait",
     "Baca selengkapnya di catatan"
    ],
    "ekran": "y_cevap",
    "hedef": 0,
-   "metin": "Setelah setiap jawaban, pilihan yang benar dan pembahasannya langsung terlihat. Bedanya di sini: Netice menunjukkan di bagian catatan mana jawabannya berada dan mengutip kalimat itu. Ketuk Baca selengkapnya di catatan untuk membaca seluruh paragraf, sehingga kesalahan langsung menjadi pelajaran."
+   "metin": "Setelah setiap jawaban, pilihan yang benar dan pembahasannya langsung muncul. Keunggulan utamanya ada di sini: Netice menunjukkan bagian mana dari catatan pelajaran yang membahas jawaban itu dan mengutip kalimatnya. Ketuk Baca selengkapnya di catatan untuk membaca seluruh paragraf. Dengan begitu, topik yang salah langsung diperkuat."
   },
   {
    "id": "y_siralama",
@@ -1804,13 +1888,13 @@
    "bolum": 14,
    "baslik": "Peringkat langsung",
    "adimlar": [
-    "Langsung lihat siapa paling banyak benar",
-    "Jika seri, yang tercepat di depan",
-    "Ikut bermain jika mau"
+    "Lihat siapa yang benar berapa soal, langsung",
+    "Jika nilai sama, yang lebih cepat ada di depan",
+    "Jika mau, Anda juga bisa ikut berlomba"
    ],
    "ekran": "y_siralama",
    "hedef": 0,
-   "metin": "Layar penyelenggara menampilkan peringkat langsung. Berapa soal yang dijawab dan dijawab benar oleh tiap orang diperbarui seketika; jika seri, yang lebih cepat berada di depan. Peserta melihat sepuluh besar dan peringkatnya sendiri di ponsel. Jika mau, ketuk Aku ikut juga untuk bergabung."
+   "metin": "Di layar orang yang membuka kompetisi, papan peringkat langsung muncul. Berapa soal yang sudah dijawab setiap orang dan berapa yang benar diperbarui seketika; jika jumlah benarnya sama, yang lebih cepat berada di depan. Peserta juga melihat sepuluh peringkat teratas dan peringkat mereka sendiri di ponsel mereka. Jika mau, Anda juga bisa ikut dengan mengatakan Aku ikut juga."
   },
   {
    "id": "y_sonuc",
@@ -1818,13 +1902,13 @@
    "bolum": 14,
    "baslik": "Hasil dan ulasan",
    "adimlar": [
-    "Peringkat, jawaban benar, dan waktu",
-    "Ulasan soal demi soal",
-    "Soal tersimpan di pustaka beserta jawaban"
+    "Peringkat, jumlah benar, dan waktu",
+    "Ulas per soal",
+    "Soal beserta jawabannya ada di pustaka"
    ],
    "ekran": "y_sonuc",
    "hedef": 0,
-   "metin": "Saat kompetisi selesai, setiap orang melihat peringkat, jumlah jawaban benar dan salah, serta waktunya, dan bisa mengulas tiap soal beserta sumbernya. Soal tersimpan di Pustaka › Buklet beserta kunci jawaban dan sumbernya, dan bisa dicetak dengan Cetak soal beserta jawaban. Jika tidak ada lawan bermain, pilih Belajar sendiri dan kerjakan soal yang sama sendirian."
+   "metin": "Saat kuis selesai, semua siswa melihat peringkatnya, jumlah jawaban benar dan salahnya, serta waktunya. Soal bisa ditinjau satu per satu beserta sumbernya. Soal beserta kunci jawaban dan sumbernya disimpan di Pustaka lalu Buklet; Anda bisa mencetaknya lewat Cetak soal beserta jawaban. Jika tidak ada yang ikut berlomba, Anda bisa mengerjakan soal yang sama sendiri dengan pilihan Belajar sendiri."
   },
   {
    "id": "kapanis",
@@ -1843,7 +1927,7 @@
   }
  ],
  "album_baslik": "Album laporan",
- "album_alt": "Hasil cetak lengkap semua laporan yang dibuat Netice dengan data contoh",
+ "album_alt": "Semua laporan Netice lengkap, dibuat dari contoh data",
  "album": [
   [
    "optik_form",
@@ -1919,34 +2003,34 @@
   ],
   [
    "tebrik_belgesi",
-   "Piagam keberhasilan"
+   "Sertifikat keberhasilan"
   ]
  ],
  "sunum": {
-  "anlatim": "Penjelasan",
+  "anlatim": "Narasi",
   "icindekiler": "Daftar isi",
   "sayfa": "halaman",
   "rapor_sayfa": "Album laporan, halaman",
   "kapanis": "Penutup",
   "yt_baslik_etiket": "JUDUL",
   "yt_aciklama_etiket": "DESKRIPSI",
-  "yt_baslik": "Netice Akademi {0}: {1} | Pelatihan Penggunaan Netice",
-  "yt_giris": "Bagian ke-{0} dari Netice Akademi: {1}.",
-  "yt_ogrenecekler": "Yang akan Anda pelajari di bagian ini:",
+  "yt_baslik": "Netice Akademi {0}: {1} | Panduan Penggunaan Netice",
+  "yt_giris": "Bagian {0} dari Netice Akademi: {1}.",
+  "yt_ogrenecekler": "Di bagian ini Anda akan belajar:",
   "yt_konular": "Topik di bagian ini:",
-  "yt_liste": "Netice Akademi terdiri dari {0} bagian. Anda bisa menonton seluruh pelatihan secara berurutan dari playlist.",
+  "yt_liste": "Netice Akademi terdiri dari {0} bagian. Anda dapat menonton seluruh pelatihan secara berurutan dari daftar putar.",
   "yt_indir": "Unduh Netice gratis: ketik \"Netice\" di App Store. Semua tautan unduhan (Android, Windows, Mac): www.neticeoptik.com",
-  "yt_tanim": "Netice adalah aplikasi untuk memindai lembar jawaban, menganalisis ujian, serta menyiapkan rapor dan laporan. Tidak perlu daftar, data Anda tetap di perangkat Anda.",
-  "yt_etiketler": "#Netice #PemindaianLJK #AnalisisUjian #Guru #Pendidikan #LembarJawaban #Rapor",
-  "yt_oku_beni": "NETICE AKADEMI · PAKET UNGGAHAN YOUTUBE\n\nSetiap bagian punya satu video (.mp4) dan satu file teks (.txt) dengan nama yang sama. Di file teks sudah tersedia JUDUL dan DESKRIPSI untuk ditempel ke YouTube.\n\nLangkah mengunggah:\n1. studio.youtube.com > Buat > Upload video; pilih video secara berurutan mulai dari 01.\n2. Untuk setiap video, tempel judul dan deskripsi dari file .txt dengan nama yang sama.\n3. Pilih \"Tidak, konten ini tidak dibuat untuk anak-anak\" (ditujukan untuk guru).\n4. Buat playlist dan tambahkan video secara berurutan.\n5. Jika mau, pilih frame pembuka bagian sebagai thumbnail.",
-  "yt_tam": "Judul, deskripsi, dan waktu bagian untuk video lengkap (satu bagian):",
-  "yt_tam_aciklama": "Setiap langkah untuk yang belum pernah memakai Netice, mulai dari menambahkan kelas hingga rapor dan laporan akhir periode.",
+  "yt_tanim": "Netice adalah aplikasi untuk membaca lembar jawaban pilihan ganda, menganalisis ujian, serta menyiapkan rapor dan laporan. Tidak perlu daftar, data Anda tetap tersimpan di perangkat Anda.",
+  "yt_etiketler": "#Netice #PemindaianOptik #AnalisisUjian #Guru #Pendidikan #LembarJawaban #Rapor",
+  "yt_oku_beni": "NETICE AKADEMI · PAKET UNGGAH YOUTUBE\n\nSetiap bagian memiliki satu video (.mp4) dan satu file teks (.txt) dengan nama yang sama. Di file teks sudah tersedia JUDUL dan DESKRIPSI yang siap Anda tempel di YouTube.\n\nLangkah unggah:\n1. Buka studio.youtube.com > Buat > Unggah video; pilih video satu per satu mulai dari 01.\n2. Untuk setiap video, tempel judul dan deskripsi dari file .txt dengan nama yang sama.\n3. Pilih \"Tidak dibuat untuk anak-anak\" (ditujukan untuk guru).\n4. Buat daftar putar dan tambahkan videonya secara berurutan.\n5. Jika mau, pilih gambar kecil berupa frame pembuka bagian dari video.",
+  "yt_tam": "Video lengkap (satu bagian) untuk judul, deskripsi, dan waktu setiap bagian:",
+  "yt_tam_aciklama": "Setiap langkah, mulai dari menambahkan kelas sampai rapor dan laporan akhir semester, untuk orang yang belum pernah memakai Netice.",
   "yt_dk": "{0} mnt"
  },
  "dil": "id",
  "_kaynak_ozet": {
   "kapak": "39e3431412",
-  "harita": "db7ba77f08",
+  "harita": "6c823bf44b",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
   "ana_sayfa": "05a497a4a1",
@@ -1962,13 +2046,20 @@
   "anahtar": "c1a1cdee41",
   "sinav_ayar": "bd33222fdd",
   "kitapcik_turu": "770e8b3838",
+  "uzun_sinav": "5cca2f6483",
+  "resmi_sinav": "c56558e63b",
   "b4": "6930e30195",
   "kutuphane": "715956e99c",
+  "konudan_sinav": "f2af1c0a2d",
+  "yz_not": "8d8520c2ec",
+  "kaynakca": "6dc49ce3ae",
   "soru_yaz": "24d63b8e1e",
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
   "yz_soru": "dd8c583bdb",
+  "soru_tarzi": "0610969d02",
+  "tarzlarim": "da9306e9b5",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
@@ -2038,10 +2129,18 @@
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "daf948b7fe",
-  "b13": "1d4f447cd8",
+  "b13": "c059828c8a",
   "pro": "cd0215af30",
   "okul_paketi": "514235922b",
+  "b14": "b7811513cd",
+  "y_giris": "91e97fca38",
+  "y_kurulum": "b4facaeb23",
+  "y_ayarlar": "8e08dad320",
+  "y_davet": "d3a8c0fdb8",
+  "y_cevap": "b69d1bae77",
+  "y_siralama": "cc37677dae",
+  "y_sonuc": "40380d7fbe",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "3ace803976"
+ "_genel_ozet": "32da8fde6c"
 }
