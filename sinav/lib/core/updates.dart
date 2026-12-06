@@ -18,7 +18,7 @@ import 'pro.dart';
 ///   ("Sınav sürümünü duyur" iş akışı yazar); internet yoksa sessizce atlanır.
 
 /// Uygulamanın sürümü: pubspec.yaml'daki `version` ile aynı tutulur.
-const appVersion = '1.0.4';
+const appVersion = '1.0.5';
 
 /// Mağaza ve indirme sayfaları.
 const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.netice.sinav';
@@ -54,6 +54,10 @@ String get currentPlatform => kIsWeb
 /// Yeni sürüm çıkarken buraya en üste bir giriş eklenir ve [appVersion] ile
 /// pubspec.yaml'daki sürüm birlikte artırılır. Metinler Türkçe yazılır, tr() ile çevrilir.
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.5', [
+        ReleaseItem(tr('Ana sayfadaki öneri kartı yenilendi: ürünler görselli gösterilir ve internetsiz de görünür.')),
+        ReleaseItem(tr('Eksik arayüz çevirileri tamamlandı, küçük düzeltmeler.')),
+      ]),
       ReleaseNote('1.0.4', [
         ReleaseItem(tr('Öğretmenlik: MEB-AGS (eğitim bilimleri ve MEB mevzuatı) ile 25 ÖABT branşının tamamı; alan bilgisi ve alan eğitimi konuları.')),
         ReleaseItem(tr('YDS: Arnavutça, Boşnakça, Danca, Ermenice, Gürcüce, Lehçe, Macarca, Rumence, Sırpça ve Ukraynaca için dil bilgisi, kelime ve çeviri.')),

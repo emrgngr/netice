@@ -50,6 +50,11 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.20', [
+        ReleaseItem(tr('Tüm menü: telefonda ana sayfanın sol üstünde, bilgisayarda yan menünün altında. Uygulamadaki her bölüm gruplu tek listede, menünün içinde arama.')),
+        ReleaseItem(tr('Ders notundan sunum: internetsiz sunum daha düzgün (yıllar, kısaltmalar ve tekrarlar düzeldi), taşan maddeler sığar; taranmış PDF\'lerden de yapay zekâ ile sunum hazırlanır.')),
+        ReleaseItem(tr('Sunum hazırlanırken çıkan "bad_device" hatası giderildi; yapay zekâ hakkı bitince internetsiz sunum düğmesi çıkar.')),
+      ]),
       ReleaseNote('1.0.19', [
         ReleaseItem(tr('Kütüphanede belgeden bölünen ders notunun bölümüne dokununca belgenin başı değil, o bölümün sayfaları açılır.')),
         ReleaseItem(tr('Her not ve belgede "Bölümler" listesi: başlığa dokununca orijinal belgede o sayfaya, metinde o başlığa gidilir.')),
