@@ -71,7 +71,7 @@ Future<KeyImport?> importKey(BuildContext context, KeySource src,
         if (f == null) return null;
         final text = await _ocr(f.path);
         if (!context.mounted) return null;
-        return _check(context, parseKeyText(text, questions: 100, choices: choices, sectionSizes: sectionSizes));
+        return _check(context, parseKeyText(text, questions: FormLayout.maxQuestions, choices: choices, sectionSizes: sectionSizes));
       case KeySource.neticeForm:
         return await _fromNeticeForms(context, questions: questions, choices: choices, booklets: booklets);
     }
@@ -120,7 +120,7 @@ Future<KeyImport?> _fromDocument(BuildContext context, {required int choices, Li
     toast(context, tr('Belgeden yazı okunamadı. Eski .doc dosyalarını Word\'de .docx olarak kaydedip deneyin.'));
     return null;
   }
-  return _check(context, parseKeyText(text, questions: 100, choices: choices, sectionSizes: sectionSizes));
+  return _check(context, parseKeyText(text, questions: FormLayout.maxQuestions, choices: choices, sectionSizes: sectionSizes));
 }
 
 Future<String> _ocr(String path) async {

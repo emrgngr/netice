@@ -910,7 +910,7 @@ void _paintForm(PdfGraphics g, PdfPoint size, FormLayout layout, Exam exam, Stud
     final rows = math.min(per, layout.questionCount - firstQ);
     final a0 = layout.answerBubble(firstQ, 0);
     final aN = layout.answerBubble(firstQ, layout.choiceCount - 1);
-    final compact = layout.compact;
+    final compact = layout.small;
     final arad = layout.bubbleR * mm;
     final x0 = a0.x - (compact ? 8.6 : 10), x1 = aN.x + (compact ? 2.9 : 5);
     final y0 = layout.answerTop - 8.2;

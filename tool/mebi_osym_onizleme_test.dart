@@ -22,7 +22,7 @@ void main() {
     Widget app(Widget home, bool dark) => StoreScope(
         store: store,
         child: MaterialApp(debugShowCheckedModeBanner: false, theme: dark ? NTheme.dark() : NTheme.light(), home: home));
-    final tyt = officialExams().firstWhere((e) => e.id == 'tyt1');
+    final tyt = officialExams().firstWhere((e) => e.id == 'tyt');
     for (final dark in [false, true]) {
       final n = dark ? '_gece' : '';
       await shot(tester, app(const OfficialExamScreen(), dark), const Size(390, 1900), 'mebi_1_telefon_liste$n');

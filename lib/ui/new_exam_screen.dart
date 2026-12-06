@@ -13,6 +13,7 @@ import '../l10n/l10n.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
 import '../core/official_exams.dart';
+import '../omr/form_layout.dart';
 import 'official_exam_screen.dart';
 
 /// Hızlı sınav oluşturma: soru sayısı, şık sayısı, kitapçıklar, her
@@ -39,7 +40,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
 
   /// Düzenlenen kitapçık (0 = A).
   int _bk = 0;
-  final List<List<int?>> _keys = List.generate(Exam.maxBooklets, (_) => List<int?>.filled(100, null));
+  final List<List<int?>> _keys = List.generate(Exam.maxBooklets, (_) => List<int?>.filled(FormLayout.maxQuestions, null));
   final List<int> _cursors = List.filled(Exam.maxBooklets, 0);
   final Set<String> _classes = {};
   final List<String> _typed = []; // Bu ekranda yazılarak eklenen sınıflar.
@@ -107,12 +108,11 @@ class _NewExamScreenState extends State<NewExamScreen> {
     final src = await pickKeySource(context);
     if (src == null || !mounted) return;
     final official = widget.official;
-    final r = await importKey(context, src,
-        questions: _count,
-        choices: _choices,
-        booklets: _booklets,
-        sectionSizes: official == null ? null : [for (final p in official.parts) p.$2]);
-    if (r == null || !mounted) return;
+    final read = await importKey(context, src,
+        questions: _count, choices: _choices, booklets: _booklets, sectionSizes: official?.keyTests);
+    if (read == null || !mounted) return;
+    // Resmî anahtar belgesindeki testlerden yalnız bu formunkiler, formdaki sırayla.
+    final r = official != null && src != KeySource.neticeForm ? official.fit(read) : read;
     setState(() {
       // Belgedeki soru sayısı daha fazlaysa soru sayısını büyütür.
       var maxQ = 0;
@@ -127,11 +127,11 @@ class _NewExamScreenState extends State<NewExamScreen> {
       for (final q in r.topics.keys) {
         if (q > maxQ) maxQ = q;
       }
-      if (src != KeySource.neticeForm && official == null && maxQ > _count) _count = maxQ.clamp(5, 100);
+      if (src != KeySource.neticeForm && official == null && maxQ > _count) _count = maxQ.clamp(5, FormLayout.maxQuestions);
       if (r.bookletCount > _booklets) _booklets = r.bookletCount.clamp(1, Exam.maxBooklets);
       for (final e in r.keys.entries) {
         if (e.key >= _booklets) continue;
-        for (var i = 0; i < e.value.length && i < 100; i++) {
+        for (var i = 0; i < e.value.length && i < FormLayout.maxQuestions; i++) {
           if (e.value[i] != null) _keys[e.key][i] = e.value[i];
         }
         final empty = List.generate(_count, (i) => _keys[e.key][i]).indexOf(null);
@@ -376,7 +376,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
             NumberStepper(
               value: _count,
               min: 5,
-              max: 100,
+              max: FormLayout.maxQuestions,
               semanticLabel: tr('Soru sayısı'),
               onChanged: (v) => setState(() {
                 _count = v;
@@ -385,6 +385,15 @@ class _NewExamScreenState extends State<NewExamScreen> {
                 }
               }),
             ),
+            if (_count > FormLayout.classicMax)
+              Padding(
+                padding: const EdgeInsets.only(top: 4),
+                child: Text(
+                  tr('100\'den çok soruda form, daha küçük dairelerle 5 sütun hâlinde basılır (en fazla {0} soru). Ad soyad ve kimlik alanları bu formda yer almaz.',
+                      [FormLayout.maxQuestions]),
+                  style: t.textTheme.bodySmall,
+                ),
+              ),
             const SizedBox(height: 12),
             // Dar ekranlarda ve uzun çevirilerde taşmasın diye alt alta.
             Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
