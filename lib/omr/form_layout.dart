@@ -65,6 +65,14 @@ class FormLayout {
   /// Formda en fazla kaç kitapçık dairesi olabilir (A–H).
   static const maxBooklets = 8;
 
+  /// Bir A4 formda en fazla soru. 100'e kadar klasik yerleşim (4 sütun × 25);
+  /// fazlası geniş yerleşimle basılır ([dense]): 5 sütun, küçük daireler,
+  /// 125'ten sonra satırlar sıklaşır (160'ta 32 satır, 4,8 mm aralık).
+  static const maxQuestions = 160;
+
+  /// Klasik yerleşimin en fazla soru sayısı.
+  static const classicMax = 100;
+
   /// Öğrenci numarasına ek olarak kodlanan bilgiler (ad soyad, sınıf/şube,
   /// kimlik no). Biri bile seçiliyse form "kimlik bilgili" yerleşimle
   /// basılır: bu alanlar üstte küçük daireli ızgaralar olarak yer alır,
@@ -76,8 +84,8 @@ class FormLayout {
     if (digits != 6 && digits != 10) {
       throw ArgumentError('Öğrenci numarası 6 ya da 10 hane olmalı');
     }
-    if (questionCount < 1 || questionCount > 100) {
-      throw ArgumentError('Soru sayısı 1–100 arasında olmalı');
+    if (questionCount < 1 || questionCount > maxQuestions) {
+      throw ArgumentError('Soru sayısı 1–$maxQuestions arasında olmalı');
     }
     // 2–3 şık yalnız çocuk (ilkokul) sınavlarında; formun yerleşimi aynıdır.
     if (choiceCount < 2 || choiceCount > 5) {
@@ -96,7 +104,7 @@ class FormLayout {
 
   /// Bu kimlik alanlarıyla A4 formda en fazla kaç soru olur.
   static int capacityFor(IdFields ids, {int digits = 10, int booklets = 1}) {
-    if (!ids.any) return 100;
+    if (!ids.any) return maxQuestions;
     return FormLayout(questionCount: 1, choiceCount: 5, digits: digits, booklets: booklets, ids: ids).capacity;
   }
 
@@ -106,7 +114,15 @@ class FormLayout {
       ids.any && questions <= capacityFor(ids, digits: digits, booklets: booklets) ? ids : IdFields.none;
 
   /// Bu yerleşimde en fazla kaç soru basılabilir.
-  int get capacity => math.min(100, perColumn * (compact ? 5 : 4));
+  int get capacity => extended ? math.min(classicMax, perColumn * (compact ? 5 : 4)) : maxQuestions;
+
+  /// Geniş yerleşim: kimlik alanı olmayan, 100'den çok sorulu form. Sıkı
+  /// yerleşimin daire ölçüleriyle 5 sütuna dizilir. 100 soruya kadar formlar
+  /// eskisiyle birebir aynıdır (basılmış formlar okunmaya devam eder).
+  bool get dense => !extended && !mini && questionCount > classicMax;
+
+  /// Küçük daireli yerleşim (sıkı ya da geniş).
+  bool get small => compact || dense;
 
   // ---- Kimlik bilgili yerleşimin ızgaraları ----
 
@@ -129,7 +145,7 @@ class FormLayout {
   bool get hasBooklets => booklets > 1;
 
   /// Bu yerleşimdeki (cevap) dairelerin yarıçapı (form birimiyle).
-  double get bubbleR => compact ? 1.8 : bubbleRadius;
+  double get bubbleR => small ? 1.8 : bubbleRadius;
 
   /// Sıkı yerleşim: ad soyadlı (ya da pasaport no'lu) formda 100 soruya kadar
   /// (5 sütun, küçük daireler).
@@ -139,13 +155,17 @@ class FormLayout {
   double get idCharR => ids.idAlnum ? 1.25 : idBubbleR;
 
   /// Cevap şıkları arası yatay mesafe.
-  double get answerChoicePitch => compact ? 5.1 : choicePitch;
+  double get answerChoicePitch => small ? 5.1 : choicePitch;
 
   /// Soru numarası ile ilk şık arasındaki pay.
-  double get _labelOffset => compact ? 9.0 : 10.0;
+  double get _labelOffset => small ? 9.0 : 10.0;
 
   /// Cevap satırları arası dikey mesafe: sıkı yerleşimde 20 satır sığacak kadar.
-  double get rowStep => compact ? math.min(rowPitch, (_answersBottom - answerTop) / 19) : rowPitch;
+  double get rowStep {
+    if (compact) return math.min(rowPitch, (_answersBottom - answerTop) / 19);
+    if (dense) return math.min(rowPitch, (_answersBottom - answerTop) / (perColumn - 1));
+    return rowPitch;
+  }
 
   /// Çeyrek A4 kısa quiz formu mu?
   bool get mini => false;
@@ -221,14 +241,17 @@ class FormLayout {
   double get answerTop => extended ? _geo.bottom + 16 : answersTop;
 
   /// Bir sütundaki soru sayısı (klasik formda 25).
-  int get perColumn =>
-      extended ? math.min(questionsPerColumn, ((_answersBottom - answerTop) / rowStep + 1e-9).floor() + 1) : questionsPerColumn;
+  int get perColumn => extended
+      ? math.min(questionsPerColumn, ((_answersBottom - answerTop) / rowStep + 1e-9).floor() + 1)
+      : dense
+          ? math.max(questionsPerColumn, (questionCount / 5).ceil())
+          : questionsPerColumn;
 
   int get columnCount => (questionCount / perColumn).ceil();
 
   /// Sütunlar arası mesafe, kullanılabilir genişliğe yayılır.
   double get columnPitch {
-    if (compact) {
+    if (small) {
       // Numara + şıklar + sağ pay; sütunlar sayfanın genişliğine yayılır.
       final span = _labelOffset + (choiceCount - 1) * answerChoicePitch + 2.9;
       if (columnCount <= 1) return span;

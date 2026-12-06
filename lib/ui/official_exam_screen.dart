@@ -156,14 +156,16 @@ class OfficialExamScreen extends StatelessWidget {
             SectionTitle(tr('MEB · LGS')),
             for (final e in all.where((e) => e.org == OfficialOrg.meb)) tile(e),
             SectionTitle(tr('ÖSYM · YKS ve KPSS')),
-            for (final e in all.where((e) => e.org == OfficialOrg.osym)) tile(e),
+            for (final e in all.where((e) => e.org == OfficialOrg.osym && !isSplitForm(e))) tile(e),
             Padding(
               padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
               child: Text(
-                tr('Bir optik form en fazla 100 soru alır. TYT ve KPSS bu yüzden iki forma bölünür; her form ayrı sınav olarak okunur.'),
+                tr('TYT ve KPSS (120 soru) ile tüm AYT (160 soru) tek forma, daha küçük dairelerle basılır. Büyük daire isterseniz aşağıdaki iki forma bölünmüş hâllerini kullanın; her form ayrı sınav olarak okunur.'),
                 style: t.textTheme.bodySmall,
               ),
             ),
+            SectionTitle(tr('İki forma bölünmüş (büyük daireli)')),
+            for (final e in all.where(isSplitForm)) tile(e),
           ]),
         ),
       ),

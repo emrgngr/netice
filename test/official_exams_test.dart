@@ -16,20 +16,43 @@ void main() {
     final all = officialExams();
     expect(all.map((e) => e.id).toSet().length, all.length);
     for (final e in all) {
-      expect(e.questions, lessThanOrEqualTo(100), reason: e.title);
+      expect(e.questions, lessThanOrEqualTo(FormLayout.maxQuestions), reason: e.title);
       expect(ExamSection.validate(e.sections, e.questions), isNull, reason: e.title);
       expect(e.sources, isNotEmpty, reason: e.title);
+      // Kullanılan testlerin toplamı formdaki soru sayısına eşit.
+      expect(e.takenTests.fold(0, (a, t) => a + e.keyTests[t]), e.questions, reason: e.title);
       FormLayout(questionCount: e.questions, choiceCount: e.choices, booklets: 2, digits: 10);
     }
-    final lgs = all.firstWhere((e) => e.id == 'lgs');
-    expect((lgs.questions, lgs.choices, lgs.wrongsPerCorrect), (90, 4, 3));
-    final tyt = [for (final e in all) if (e.exam == 'TYT') e.questions];
-    expect(tyt.fold(0, (a, b) => a + b), 120);
-    final kpss = [for (final e in all) if (e.exam == 'KPSS') e.questions];
-    expect(kpss.fold(0, (a, b) => a + b), 120);
+    OfficialExam byId(String id) => all.firstWhere((e) => e.id == id);
+    expect((byId('lgs').questions, byId('lgs').choices, byId('lgs').wrongsPerCorrect), (90, 4, 3));
+    expect(byId('tyt').questions, 120);
+    expect(byId('kpss').questions, 120);
+    expect(byId('ayt').questions, 160);
+    expect(byId('tyt1').questions + byId('tyt2').questions, 120);
+    expect(byId('kpss_gy').questions + byId('kpss_gk').questions, 120);
     for (final id in ['ayt_say', 'ayt_ea', 'ayt_soz', 'ydt']) {
-      expect(all.firstWhere((e) => e.id == id).questions, 80, reason: id);
+      expect(byId(id).questions, 80, reason: id);
     }
+  });
+
+  test('AYT anahtarından yalnız alanın testleri, formdaki sırayla alınır', () {
+    // Belge: 4 test × 40, her biri 1'den numaralı. Test t'nin soru i cevabı (t + i) % 5.
+    final text = [
+      for (var t = 0; t < 4; t++) ...['TEST ${t + 1}', for (var i = 1; i <= 40; i++) '$i-${'ABCDE'[(t + i) % 5]}'],
+    ].join('\n');
+    final doc = parseKeyText(text, questions: FormLayout.maxQuestions, choices: 5, sectionSizes: [40, 40, 40, 40]);
+    expect(doc.keys[0]!.where((c) => c != null).length, 160);
+    OfficialExam byId(String id) => officialExams().firstWhere((e) => e.id == id);
+    final ea = byId('ayt_ea').fit(doc); // TDE-SB1 (test 0) + Matematik (test 2)
+    expect(ea.keys[0]!.length, 80);
+    expect(ea.keys[0]![0], (0 + 1) % 5);
+    expect(ea.keys[0]![40], (2 + 1) % 5);
+    final say = byId('ayt_say').fit(doc); // Matematik + Fen
+    expect(say.keys[0]![0], (2 + 1) % 5);
+    expect(say.keys[0]![79], (3 + 40) % 5);
+    final all = byId('ayt').fit(doc);
+    expect(all.keys[0]!.length, 160);
+    expect(all.keys[0]![120], (3 + 1) % 5);
   });
 
   test('her testi 1\'den numaralayan cevap anahtarı doğru derse yerleşir', () {

@@ -376,7 +376,7 @@ List<Faq> get faqs => <Faq>[
   Faq(tr('Formlar'), tr('Formu fotokopiyle çoğaltabilir miyim?'),
       tr('Evet. Fotokopinin küçültülmemiş (%100) ve köşe karelerinin net olması yeterlidir. İsimli formlar yerine boş öğrenci formunu çoğaltıp öğrencilerin numaralarını kodlamasını isteyebilirsiniz.')),
   Faq(tr('Formlar'), tr('Kaç soruya kadar form hazırlanabilir?'),
-      tr('Bir sınavda 5 ile 100 arasında soru olabilir; sorular 2 ile 5 arasında şıklı olabilir.')),
+      tr('Bir sınavda 5 ile 160 arasında soru olabilir; sorular 2 ile 5 arasında şıklı olabilir. 100\'e kadar soru klasik formla, daha fazlası (TYT, KPSS, tüm AYT gibi) daha küçük daireli 5 sütunlu formla tek kâğıda basılır.')),
   Faq(tr('Puanlama'), tr('Sınavda A ve B dışında C, D gibi kitapçıklar da var. Olur mu?'),
       tr('Evet. Sınav ayarları > Kitapçık türü bölümünden kitapçık sayısını 8\'e kadar (A–H) artırabilirsiniz. Her kitapçığın soru sırasını girdiğinizde formda o kadar kitapçık dairesi çıkar; her kâğıt kendi kitapçığının anahtarıyla puanlanır.')),
   Faq(tr('Puanlama'), tr('Yanlışlar doğruyu götürüyor mu?'),

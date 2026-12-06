@@ -5232,6 +5232,10 @@
 "Çalışma önerisi: \"{0}\" konusunu MEB'in ücretsiz MEBİ platformunda (mebi.eba.gov.tr) tekrar edin.": "학습 제안: MEB의 무료 플랫폼 MEBİ(mebi.eba.gov.tr)에서 \"{0}\"을(를) 복습하세요.",
 "ÖSYM kitapçıkları": "ÖSYM 문제지",
 "ÖSYM · YKS ve KPSS": "ÖSYM · YKS 및 KPSS",
+"100'den çok soruda form, daha küçük dairelerle 5 sütun hâlinde basılır (en fazla {0} soru). Ad soyad ve kimlik alanları bu formda yer almaz.": "100문항을 넘으면 답안지가 더 작은 동그라미로 5열에 인쇄됩니다(최대 {0}문항). 이 답안지에는 이름·신분증 칸이 없습니다.",
+"Bir sınavda 5 ile 160 arasında soru olabilir; sorular 2 ile 5 arasında şıklı olabilir. 100'e kadar soru klasik formla, daha fazlası (TYT, KPSS, tüm AYT gibi) daha küçük daireli 5 sütunlu formla tek kâğıda basılır.": "시험은 5~160문항, 문항당 2~5지선다로 만들 수 있습니다. 100문항까지는 기본 답안지, 그 이상(TYT, KPSS, AYT 전체 등)은 작은 동그라미의 5열 답안지 한 장에 들어갑니다.",
+"TYT ve KPSS (120 soru) ile tüm AYT (160 soru) tek forma, daha küçük dairelerle basılır. Büyük daire isterseniz aşağıdaki iki forma bölünmüş hâllerini kullanın; her form ayrı sınav olarak okunur.": "TYT와 KPSS(120문항), AYT 전체(160문항)는 작은 동그라미로 답안지 한 장에 인쇄됩니다. 큰 동그라미를 원하면 아래의 두 장으로 나눈 버전을 쓰세요. 각 답안지는 별도의 시험으로 채점됩니다.",
+"İki forma bölünmüş (büyük daireli)": "두 장으로 나누기(큰 동그라미)",
 "Tüm menü: telefonda ana sayfanın sol üstünde, bilgisayarda yan menünün altında. Uygulamadaki her bölüm gruplu tek listede, menünün içinde arama.": "전체 메뉴: 휴대폰에서는 홈 화면 왼쪽 위, 컴퓨터에서는 사이드 메뉴 아래에 있습니다. 앱의 모든 기능을 그룹별 한 목록으로 보여 주며 메뉴 안에서 검색할 수 있습니다.",
 "Ders notundan sunum: internetsiz sunum daha düzgün (yıllar, kısaltmalar ve tekrarlar düzeldi), taşan maddeler sığar; taranmış PDF'lerden de yapay zekâ ile sunum hazırlanır.": "수업 노트로 프레젠테이션 만들기: 오프라인 프레젠테이션이 더 깔끔해졌고(연도, 약어, 반복 수정) 긴 항목도 들어갑니다. 스캔한 PDF로도 AI 프레젠테이션을 만들 수 있습니다.",
 "Sunum hazırlanırken çıkan \"bad_device\" hatası giderildi; yapay zekâ hakkı bitince internetsiz sunum düğmesi çıkar.": "프레젠테이션을 준비할 때 나타나던 \"bad_device\" 오류를 고쳤습니다. AI 사용 횟수가 소진되면 오프라인 프레젠테이션 버튼이 나타납니다."
