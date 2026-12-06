@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -11,7 +13,12 @@ import '../l10n/l10n.dart';
 /// Ana sayfanın altındaki sade, kapatılabilir öneri kartı.
 /// Uygulama sahibi Reklam yönetimi > Ayarlar'dan herkes için kapatabilir.
 class PromoCard extends StatefulWidget {
-  const PromoCard({super.key});
+  /// Yönetim ekranındaki önizleme için: verilirse yayındaki ayarlar yerine bu
+  /// liste, ürün sayısı ve sıra kullanılır; kapatma düğmesi gizlenir.
+  final PromoFeed? feed;
+  final int? count;
+  final bool? shuffle;
+  const PromoCard({super.key, this.feed, this.count, this.shuffle});
 
   @override
   State<PromoCard> createState() => _PromoCardState();
@@ -19,6 +26,9 @@ class PromoCard extends StatefulWidget {
 
 class _PromoCardState extends State<PromoCard> {
   PromoFeed _feed = PromoService.instance.feed;
+
+  /// "Her açılışta farklı ürünler" için oturumluk başlangıç.
+  static final _seed = math.Random().nextInt(1 << 20);
 
   void _adsChanged() {
     if (mounted) setState(() {});
@@ -34,6 +44,7 @@ class _PromoCardState extends State<PromoCard> {
   void initState() {
     super.initState();
     AdService.instance.addListener(_adsChanged);
+    if (widget.feed != null) return; // Yönetim önizlemesi: hazır liste gerekmez.
     PromoService.instance.load(onUpdate: (f) {
       if (mounted) setState(() => _feed = f);
     }).then((f) {
@@ -52,10 +63,18 @@ class _PromoCardState extends State<PromoCard> {
 
   @override
   Widget build(BuildContext context) {
-    if (!AdService.instance.activeSettings.promoCard) return const SizedBox.shrink();
+    final set = AdService.instance.activeSettings;
+    final preview = widget.feed != null;
+    if (!preview && !set.promoCard) return const SizedBox.shrink();
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.55);
-    final items = _feed.items;
+    // Reklam yönetiminden girilen liste varsa o, yoksa uygulamayla gelen liste.
+    final feed = widget.feed ?? set.promo ?? _feed;
+    final items = feed.visible(
+      widget.count ?? set.promoCount,
+      shuffle: widget.shuffle ?? set.promoShuffle,
+      seed: preview ? 0 : _seed,
+    );
     return Card(
       clipBehavior: Clip.antiAlias,
       child: Padding(
@@ -72,8 +91,9 @@ class _PromoCardState extends State<PromoCard> {
             ),
             const SizedBox(width: 8),
             Expanded(
-              child: Text(_feed.store, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
+              child: Text(feed.store, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
             ),
+            if (!preview)
             IconButton(
               tooltip: tr('Bir hafta gösterme'),
               visualDensity: VisualDensity.compact,
@@ -89,7 +109,7 @@ class _PromoCardState extends State<PromoCard> {
               padding: const EdgeInsets.only(right: 10, top: 4),
               child: InkWell(
                 borderRadius: BorderRadius.circular(14),
-                onTap: () => _open(_feed.url),
+                onTap: () => _open(feed.url),
                 child: Ink(
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(
@@ -104,7 +124,7 @@ class _PromoCardState extends State<PromoCard> {
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(tr('{0} mağazasını keşfedin', [_feed.store]),
+                        Text(tr('{0} mağazasını keşfedin', [feed.store]),
                             style: const TextStyle(fontWeight: FontWeight.w700)),
                         const SizedBox(height: 2),
                         Text(tr('Netice\'yi ücretsiz sunmamıza destek olan mağazamız'),
@@ -145,7 +165,6 @@ class _Product extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (!AdService.instance.activeSettings.promoCard) return const SizedBox.shrink();
     final t = Theme.of(context);
     Widget placeholder() => Container(
           color: NColors.emerald.withValues(alpha: 0.08),
@@ -164,7 +183,7 @@ class _Product extends StatelessWidget {
               width: 140,
               child: item.image == null
                   ? placeholder()
-                  : _promoImage(item.image!, placeholder),
+                  : promoImage(item.image!, placeholder),
             ),
           ),
           const SizedBox(height: 8),
@@ -201,7 +220,7 @@ class _WideProduct extends StatelessWidget {
             dimension: 84,
             child: item.image == null
                 ? _promoPlaceholder()
-                : _promoImage(item.image!, _promoPlaceholder),
+                : promoImage(item.image!, _promoPlaceholder),
           ),
         ),
         const SizedBox(width: 14),
@@ -233,7 +252,13 @@ class _WideProduct extends StatelessWidget {
 /// varsa internetten indirmek yerine bu kullanılır.
 const _bundledImages = {'aselya_gunes_kremi.jpg', 'kuyruk_bamya_tohumu.jpg', 'magic_patch.jpg'};
 
-Widget _promoImage(String url, Widget Function() placeholder) {
+/// Ürün görseli: yerel dosya, önbellek, uygulamayla gelen ya da internet.
+Widget promoImage(String url, Widget Function() placeholder) {
+  // Panelden seçilip henüz yayınlanmamış görsel ya da önbelleğe alınmış kopya.
+  final file = AdService.instance.fileOf(url);
+  if (file != null) {
+    return Image.file(file, fit: BoxFit.cover, errorBuilder: (_, _, _) => placeholder());
+  }
   final name = url.split('/').last;
   if (_bundledImages.contains(name)) {
     return Image.asset('promo/img/$name', fit: BoxFit.cover, errorBuilder: (_, _, _) => placeholder());

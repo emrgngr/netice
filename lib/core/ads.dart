@@ -7,6 +7,8 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
+import 'promo.dart';
+
 /// Netice'nin kendi reklamları (reklam ağı yok, kullanıcı izlenmez).
 ///
 /// Reklam listesi depodaki `reklamlar` dalında `reklam/reklamlar.json`
@@ -531,6 +533,16 @@ class AdSettings {
   /// tam adres). Boş olanlar uygulamada ve sitede gösterilmez.
   final Map<String, String> social;
 
+  /// Öneri kartının panelden girilen içeriği (mağaza adı, ürünler, görseller,
+  /// bağlantılar, sıra). null ise uygulamayla gelen hazır liste gösterilir.
+  final PromoFeed? promo;
+
+  /// Kartta kaç ürün gösterilsin (0 = hepsi).
+  final int promoCount;
+
+  /// Ürün sayısı listeden azsa her açılışta farklı ürünler gösterilsin mi.
+  final bool promoShuffle;
+
   const AdSettings({
     this.emptySlotCard = false,
     this.contactEmail = 'info@neticeoptik.com',
@@ -539,6 +551,9 @@ class AdSettings {
     this.whatsapp = '',
     this.promoCard = true,
     this.social = const {},
+    this.promo,
+    this.promoCount = 0,
+    this.promoShuffle = false,
   });
 
   AdSettings copyWith({
@@ -549,6 +564,10 @@ class AdSettings {
     String? whatsapp,
     bool? promoCard,
     Map<String, String>? social,
+    PromoFeed? promo,
+    bool clearPromo = false,
+    int? promoCount,
+    bool? promoShuffle,
   }) => AdSettings(
     emptySlotCard: emptySlotCard ?? this.emptySlotCard,
     contactEmail: contactEmail ?? this.contactEmail,
@@ -557,6 +576,9 @@ class AdSettings {
     whatsapp: whatsapp ?? this.whatsapp,
     promoCard: promoCard ?? this.promoCard,
     social: social ?? this.social,
+    promo: clearPromo ? null : (promo ?? this.promo),
+    promoCount: promoCount ?? this.promoCount,
+    promoShuffle: promoShuffle ?? this.promoShuffle,
   );
 
   Map<String, dynamic> toJson() => {
@@ -567,6 +589,9 @@ class AdSettings {
     if (whatsapp.isNotEmpty) 'whatsapp': whatsapp,
     'oneriKarti': promoCard,
     if (social.isNotEmpty) 'sosyal': social,
+    if (promo != null) 'oneriListesi': promo!.toJson(),
+    if (promoCount > 0) 'oneriAdet': promoCount,
+    if (promoShuffle) 'oneriKaristir': true,
   };
 
   factory AdSettings.fromJson(Object? j) {
@@ -585,6 +610,9 @@ class AdSettings {
           for (final n in SocialNetwork.values)
             n.key: ?SocialNetwork.normalize(n, '${(j['sosyal'] as Map)[n.key] ?? ''}'),
       },
+      promo: j['oneriListesi'] is Map ? PromoFeed.fromJson((j['oneriListesi'] as Map).cast<String, dynamic>()) : null,
+      promoCount: (int.tryParse('${j['oneriAdet'] ?? 0}') ?? 0).clamp(0, 50),
+      promoShuffle: j['oneriKaristir'] == true,
     );
   }
 }
@@ -1428,6 +1456,31 @@ class AdService extends ChangeNotifier {
           }
         } catch (_) {}
       }
+    }
+    // Öneri kartının ürün görselleri de internetsizken görünsün diye saklanır.
+    for (final it in settings.promo?.items ?? const <PromoItem>[]) {
+      final src = it.image;
+      if (src == null || !src.startsWith('https://')) continue;
+      final f = File('${media.path}${Platform.pathSeparator}${_fileName(src)}');
+      wanted.add(f.path);
+      if (await f.exists()) {
+        if (_files[src]?.path != f.path) {
+          _files[src] = f;
+          notifyListeners();
+        }
+        continue;
+      }
+      if (!download) continue;
+      try {
+        final r = await http.get(Uri.parse(src)).timeout(const Duration(minutes: 1));
+        if (r.statusCode == 200 && r.bodyBytes.isNotEmpty) {
+          final tmp = File('${f.path}.part');
+          await tmp.writeAsBytes(r.bodyBytes, flush: true);
+          await tmp.rename(f.path);
+          _files[src] = f;
+          notifyListeners();
+        }
+      } catch (_) {}
     }
     if (download) {
       await for (final e in media.list()) {
