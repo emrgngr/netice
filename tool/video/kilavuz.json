@@ -8,7 +8,9 @@
   ],
   "exam": [
    "04_yeni_sinav",
-   "k_sinav_ayar"
+   "k_sinav_ayar",
+   "k_uzun_sinav",
+   "k_resmi_sinav"
   ],
   "print": [
    "05_form_yazdir",
@@ -47,6 +49,9 @@
   ],
   "library": [
    "12_kutuphane",
+   "k_konudan_sinav",
+   "k_yz_not",
+   "k_kaynakca",
    "k_soru_kes",
    "k_soru_yaz",
    "k_notlar",
@@ -58,6 +63,8 @@
    "k_banka_analiz",
    "k_logolar",
    "k_yz_soru",
+   "k_soru_tarzi",
+   "k_tarzlarim",
    "k_cocuk",
    "k_cocuk_rapor"
   ],
@@ -83,5 +90,8 @@
  "kareler": {
   "k_kontrol": "08_sonuclar",
   "k_telefonsuz": "11_kurum"
- }
+ },
+ "yalniz_tr": [
+  "k_resmi_sinav"
+ ]
 }

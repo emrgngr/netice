@@ -27,6 +27,8 @@ def gerekli():
     for _, a in BOLUMLER:
         yield a
     for s in SAYFALAR:
+        if s.get('diller') == ['tr']:
+            continue  # yalnız Türkçe sayfa: çeviri gerekmez
         yield s['baslik']
         giris, adimlar = s['giris'], s['adimlar']
         if 'adimlar_diger' in s:

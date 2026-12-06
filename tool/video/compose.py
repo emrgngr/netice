@@ -599,6 +599,8 @@ def kilavuz(lang, only=None):
         label = {'tr': 'Kullanma kılavuzu', 'de': 'Benutzerhandbuch'}.get(lang, TITLES.get(lang, TITLES['en']))
         segs = [dict(kind='intro', label=label, heading=heading, chip=f'{n + 1} / {len(sections)}')]
         for k in keys:
+            if k not in base and not extra.get(k):
+                continue  # yalnız bazı dillerde olan sahne (kilavuz.json yalniz_tr)
             if k in base:
                 text, audio = base[k], f'build/video/audio/{lang}/{order.index(k):02d}.mp3'
             else:

@@ -26,6 +26,8 @@ from bolum_simgeleri import KILAVUZ, SIMGELER, hepsi as simgeleri_hazirla  # noq
 
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 DIL = sys.argv[1] if len(sys.argv) > 1 else 'tr'
+# Yalnız bazı dillerde görünen sayfalar (ör. MEBİ / ÖSYM yalnız Türkçede).
+SAYFALAR = [s for s in SAYFALAR if DIL in s.get('diller', [DIL])]
 KARE = os.path.join(KOK, 'build', 'kilavuz', DIL, 'frames')
 CIKTI = sys.argv[2] if len(sys.argv) > 2 else os.path.join(KOK, 'build', 'kilavuz', f'Netice_Kullanim_Kilavuzu_{DIL}.pdf')
 RTL = DIL == 'ar'

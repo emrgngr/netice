@@ -35,7 +35,12 @@ import 'package:netice/core/result_codes.dart';
 import 'package:netice/ui/phone_link_screen.dart';
 import 'package:netice/ui/student_bundle_screen.dart';
 import 'package:image/image.dart' as img;
+import 'package:netice/omr/form_layout.dart';
+import 'package:netice/ui/bank/ai_note_screen.dart';
 import 'package:netice/ui/bank/ai_questions_screen.dart';
+import 'package:netice/ui/bank/style_picker.dart';
+import 'package:netice/ui/bank/topic_to_exam_screen.dart';
+import 'package:netice/ui/official_exam_screen.dart';
 import 'package:netice/ui/bank/booklet_wizard_screen.dart';
 import 'package:netice/ui/bank/image_tools.dart';
 import 'package:netice/ui/bank/import_screens.dart';
@@ -293,6 +298,26 @@ void main() {
           'yanlis': find.text(tr('Yanlış götürme')).first,
           'form': find.text(tr('Netice formu (önerilen)')).first,
         }, then: () async => tester.drag(find.byType(Scrollable).first, const Offset(0, -200)));
+    // 160 soruya kadar: sık form notu.
+    await scene('63_uzun_sinav', const NewExamScreen(), () => {
+          'soru': find.byType(NumberStepper).first,
+          'not': find.text(tr('100\'den çok soruda form, daha küçük dairelerle 5 sütun hâlinde basılır (en fazla {0} soru). Ad soyad ve kimlik alanları bu formda yer almaz.',
+                  [FormLayout.maxQuestions]))
+              .first,
+        }, then: () async {
+      await tester.enterText(find.descendant(of: find.byType(NumberStepper), matching: find.byType(TextField)).first, '160');
+      await settle();
+      FocusManager.instance.primaryFocus?.unfocus();
+      await settle();
+      await scrollTo(find.byType(NumberStepper).first, center: 260);
+    });
+    if (lang == 'tr') {
+      await scene('64_resmi_sinav', const OfficialExamScreen(), () => {
+            'lgs': text(tr('MEB · LGS')),
+            'mebi': text(tr('MEBİ\'yi aç')),
+            'osym': text(tr('ÖSYM kitapçıkları')),
+          });
+    }
 
     // 3. Form yazdırma
     await scene('09_form_yazdir', const ExamScreen(examId: 'demo_exam'), () => {'form': find.text(tr('Form yazdır')).last},
@@ -612,6 +637,49 @@ void main() {
           'klasor': text(topics.first),
           'ekle': fab(),
         });
+
+    // Konudan sınava: kaynakçalı, öğretmenin adıyla not → tarzlı soru.
+    final n3 = bank.noteById('n3')!;
+    final n3Before = n3;
+    bank.upsertNote(n3.copyWith(author: store.school.teacher, citeStyle: CitationStyle.apa, refs: [
+      NoteRef(authors: 'Urone, P. P.; Hinrichs, R.', title: 'College Physics 2e', publisher: 'OpenStax, Rice University', year: '2022', url: 'https://openstax.org/details/books/college-physics-2e', kind: RefKind.book),
+      NoteRef(authors: 'Encyclopaedia Britannica', title: 'Kinetic energy', publisher: 'Britannica', year: '2025', url: 'https://www.britannica.com/science/kinetic-energy', accessed: DateTime(2026, 12, 6)),
+      NoteRef(authors: 'Khan Academy', title: 'Work and energy', publisher: 'Khan Academy', year: '2024', url: 'https://www.khanacademy.org/science/physics/work-and-energy', accessed: DateTime(2026, 12, 6)),
+    ]));
+    await scene('65_konudan_sinav', TopicToExamScreen(noteId: n3.id), () => {
+          'not': text(tr('Değiştir')),
+          'akis': text(tr('Bu nottan sınava')),
+          'uret': text(tr('Bu nottan soru üret')),
+        });
+    await scene('66_yz_not', AiNoteScreen(topic: n3.topic, subject: n3.subject, grade: n3.grade), () => {
+          'konu': find.text(tr('Konu')).first,
+          'tur': text(tr('Not türü')),
+          'yaz': find.byType(FilledButton).last,
+        });
+    await scene('67_yz_not_kaynak', AiNoteScreen(topic: n3.topic, subject: n3.subject, grade: n3.grade), () => {
+          'web': text(tr('İnternette güvenilir kaynak ara')),
+          'kendi': text(tr('Kendi kaynaklarınız (isteğe bağlı)')),
+          'hazirlayan': text(tr('Hazırlayan')),
+        }, then: () => scrollTo(find.text(tr('Kaynaklar')).first, center: 110));
+    await scene('68_kaynakca', NoteViewScreen(noteId: n3.id), () => {
+          'kaynakca': find.textContaining('${tr('Kaynakça')} (').last,
+          'telif': text(copyrightLine(store.school.teacher)),
+        }, then: () => scrollTo(find.textContaining('${tr('Kaynakça')} (').last, center: 280));
+    await scene('69_soru_tarzi', AiQuestionsScreen(noteId: n3.id, initialDrafts: drafts), () => {
+          'tarz': text(tr('Soru tarzı')),
+          'bicim': text(tr('Soru biçimleri (isteğe bağlı)')),
+        }, then: () => scrollTo(find.text(tr('Soru tarzı')).first, center: 100));
+    await scene('71_sekilli_soru', AiQuestionsScreen(noteId: n3.id, initialDrafts: drafts), () => {
+          'bloom': text(tr('Düşünme düzeyi (Bloom, isteğe bağlı)')),
+          'sekil': text(tr('Şekil, grafik ve tablolu sorular')),
+          'konu': text(tr('Hangi konudan sorulsun?')),
+        }, then: () => scrollTo(find.text(tr('Düşünme düzeyi (Bloom, isteğe bağlı)')).first, center: 100));
+    await scene('70_tarzlarim', const MyStyleEditor(), () => {
+          'ad': text(tr('Tarzın adı')),
+          'tarif': text(tr('Tarzınızı anlatın')),
+          'ornek': text(tr('Örnek sorular (yapıştırın)')),
+        });
+    bank.upsertNote(n3Before);
     final logoIm = img.Image(width: 300, height: 300, numChannels: 4)..clear(img.ColorRgba8(0, 0, 0, 0));
     img.fillCircle(logoIm, x: 150, y: 150, radius: 145, color: img.ColorRgb8(19, 37, 79));
     img.fillCircle(logoIm, x: 150, y: 150, radius: 110, color: img.ColorRgb8(255, 255, 255));
