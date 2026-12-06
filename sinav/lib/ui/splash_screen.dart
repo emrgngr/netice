@@ -47,16 +47,19 @@ class SplashScreen extends StatefulWidget {
   State<SplashScreen> createState() => _SplashScreenState();
 }
 
-class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderStateMixin {
+class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMixin {
   /// [SplashBeat.seconds] ile aynı (3,2 sn).
   static const _total = Duration(milliseconds: 3200);
   late final AnimationController _c = AnimationController(vsync: this, duration: _total);
+
+  /// Sesin başlamasını en çok bu kadar bekler; bekleme de kare ürettiği için
+  /// ekran donmuş görünmez, ses gelmezse animasyon kendiliğinden başlar.
+  late final AnimationController _wait = AnimationController(vsync: this, duration: const Duration(milliseconds: 800));
   late final bool _night = widget.night ?? SplashScreen.isNightNow();
   bool _done = false;
   bool _running = false;
   StreamSubscription<Duration>? _posSub;
   StreamSubscription<PlayerState>? _stateSub;
-  Timer? _fallback;
 
   @override
   void initState() {
@@ -90,6 +93,9 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       _run(0);
       return;
     }
+    _wait.forward().whenComplete(() {
+      if (mounted && !_running) _run(0);
+    });
     final player = await _prepare(p.splashTune);
     if (!mounted) {
       player?.dispose();
@@ -106,6 +112,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   void _run(double from) {
     if (!mounted || _c.isCompleted) return;
     _running = true;
+    _wait.stop();
     _c.forward(from: from.clamp(0.0, 1.0));
   }
 
@@ -143,17 +150,12 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       // Kayma 70 ms'yi geçerse animasyon sesin konumuna çekilir.
       if (v < 1 && _c.isAnimating && (v - _c.value).abs() * _total.inMilliseconds > 70) _c.forward(from: v);
     }, onError: (_) {});
-    // Ses hiç başlamazsa (ör. sessiz mod kısıtı) animasyon beklemeden oynar.
-    _fallback = Timer(const Duration(milliseconds: 700), () {
-      if (!_running) _run(0);
-    });
     player.resume().catchError((_) {
       if (!_running) _run(0);
     });
   }
 
   void _detach() {
-    _fallback?.cancel();
     _posSub?.cancel();
     _stateSub?.cancel();
     _posSub = null;
@@ -163,6 +165,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   @override
   void dispose() {
     _detach();
+    _wait.dispose();
     _c.dispose();
     super.dispose();
   }
