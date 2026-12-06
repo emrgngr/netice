@@ -12,7 +12,6 @@ import 'package:netice/bank/bank_models.dart';
 import 'package:netice/bank/bank_store.dart';
 import 'package:netice/bank/question_style.dart';
 import 'package:netice/bank/svg_figure.dart';
-import 'package:netice/core/models.dart';
 import 'package:netice/core/store.dart';
 import 'package:netice/main.dart';
 import 'package:netice/reports/notes_pdf.dart';
