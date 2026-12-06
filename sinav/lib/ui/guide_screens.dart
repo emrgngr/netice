@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -520,20 +521,96 @@ class QuestionMethodScreen extends StatelessWidget {
   }
 }
 
-/// "Resmî çıkmış sorular": resmî yayıncıların sayfalarına bağlantılar.
-/// Çıkmış sorular ÖSYM ve MEB tarafından yayımlanır; uygulamaya kopyalanmaz.
+/// Resmî çıkmış soru bağlantısı: sınavı yapan kurumun soru kitapçıklarını
+/// listelediği sayfa ve bu bağlantının ilgili olduğu sınavlar.
+class OfficialPaperLink {
+  final String org;
+  final String title;
+  final String sub;
+  final String url;
+  final bool Function(String examId) matches;
+  const OfficialPaperLink(this.org, this.title, this.sub, this.url, this.matches);
+}
+
+/// "Resmî çıkmış sorular": her sınav için kurumun soru kitapçığı sayfasına
+/// doğrudan bağlantı (ana sayfaya değil). Çıkmış sorular ÖSYM ve MEB
+/// tarafından yayımlanır; uygulamaya kopyalanmaz.
 class OfficialPapersCard extends StatelessWidget {
   const OfficialPapersCard({super.key});
 
-  static List<(String, String, String)> get links => [
-        (tr('ÖSYM · Çıkmış sorular'), tr('KPSS, ALES, YDS, YKS ve diğer ÖSYM sınavları'), 'https://www.osym.gov.tr/'),
-        (tr('MEB · LGS örnek sorular'), tr('LGS örnek soruları ve çıkmış sorular'), 'https://www.meb.gov.tr/'),
-        (tr('MEBİ platformu'), tr('MEB\'in ücretsiz bireysel öğrenme platformu'), 'https://mebi.eba.gov.tr/'),
-      ];
+  /// ÖSYM'nin "Sınav Soru ve Cevapları" sayfaları (SinavGrubu/Menu) ve
+  /// MEB ÖDSGM'nin kitapçık duyuruları. Adresler Aralık 2026'da denetlendi.
+  static List<OfficialPaperLink> get links {
+    final kitapcik = tr('Temel soru kitapçıkları ve cevap anahtarları');
+    return [
+      OfficialPaperLink('ÖSYM', 'KPSS', tr('Lisans, ön lisans, ortaöğretim, A grubu ve ÖABT kitapçıkları'),
+          'https://www.osym.gov.tr/SinavGrubu/Menu/344', (e) => e.startsWith('kpss_') && e != 'kpss_oabt'),
+      OfficialPaperLink('ÖSYM', 'MEB-AGS', tr('AGS ve ÖABT kitapçıkları, örnek sorular'),
+          'https://www.osym.gov.tr/SinavGrubu/Menu/1145', (e) => e == 'kpss_oabt'),
+      OfficialPaperLink('ÖSYM', 'YKS (TYT, AYT, YDT)', kitapcik,
+          'https://www.osym.gov.tr/SinavGrubu/Menu/323', (e) => e.startsWith('yks_') || e.startsWith('ydt_')),
+      OfficialPaperLink('ÖSYM', 'ALES', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Menu/374', (e) => e == 'ales'),
+      OfficialPaperLink('ÖSYM', 'DGS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Menu/770', (e) => e == 'dgs'),
+      OfficialPaperLink('ÖSYM', 'YDS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Menu/848', (e) => e == 'yds' || e.startsWith('yds_')),
+      OfficialPaperLink('ÖSYM', 'YÖKDİL', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Menu/530', (e) => e.startsWith('yokdil')),
+      OfficialPaperLink('ÖSYM', 'EKPSS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Index/4', (e) => e == 'ekpss'),
+      OfficialPaperLink('ÖSYM', 'HMGS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Index/19', (e) => e == 'hmgs'),
+      OfficialPaperLink('ÖSYM', 'TUS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Index/6', (e) => e == 'tus'),
+      OfficialPaperLink('ÖSYM', 'DUS', kitapcik, 'https://www.osym.gov.tr/SinavGrubu/Index/9', (e) => e == 'dus'),
+      OfficialPaperLink('MEB', 'LGS', tr('Son LGS soru kitapçıkları ve cevap anahtarları'),
+          'https://odsgm.meb.gov.tr/www/lgs-kapsamindaki-merkezi-sinavin-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi/icerik/1678',
+          (e) => e == 'lgs'),
+      OfficialPaperLink('MEB', tr('Ehliyet (e-sınav)'), tr('MEB e-sınav örnek soruları ve deneme uygulaması'),
+          'https://odsgm.meb.gov.tr/www/motorlu-tasit-surucu-kursiyerlerine-yonelik-hazirlanan-e-sinav-ornek-sorulari-ve-deneme-uygulamasi-erisime-acildi/icerik/1547/tr',
+          (e) => e == 'ehliyet'),
+      OfficialPaperLink('MEB', tr('MEBİ platformu'), tr('MEB\'in ücretsiz bireysel öğrenme platformu'), 'https://mebi.eba.gov.tr/',
+          (e) => e == 'lgs' || e.startsWith('yks_')),
+    ];
+  }
+
+  /// Bağlantıyı tarayıcıda açar; açılamazsa adresi gösterip kopyalatır.
+  static Future<void> open(BuildContext context, String url) async {
+    final uri = Uri.parse(url);
+    var ok = false;
+    try {
+      ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
+    } catch (_) {}
+    if (!ok) {
+      try {
+        ok = await launchUrl(uri);
+      } catch (_) {}
+    }
+    if (ok || !context.mounted) return;
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+      content: Text('${tr('Bağlantı açılamadı.')} $url'),
+      action: SnackBarAction(label: tr('Kopyala'), onPressed: () => Clipboard.setData(ClipboardData(text: url))),
+    ));
+  }
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
+    final mine = ProgressScope.of(context).exams;
+    final all = links;
+    final forMe = [for (final l in all) if (mine.any(l.matches)) l];
+    Widget tile(OfficialPaperLink l) => ListTile(
+          contentPadding: EdgeInsets.zero,
+          leading: Container(
+            width: 46,
+            padding: const EdgeInsets.symmetric(vertical: 4),
+            alignment: Alignment.center,
+            decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(8)),
+            child: Text(l.org, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: c.accInk)),
+          ),
+          title: Text(l.title, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
+          subtitle: Text(l.sub, style: TextStyle(color: c.sub, fontSize: 12.5)),
+          trailing: Icon(Icons.open_in_new_rounded, size: 20, color: c.accInk),
+          onTap: () => open(context, l.url),
+        );
+    Widget head(String t) => Padding(
+          padding: const EdgeInsets.only(top: 12, bottom: 2),
+          child: Text(t, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 13, color: c.mute, letterSpacing: .4)),
+        );
     return SCard(
       padding: const EdgeInsets.all(14),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -547,15 +624,24 @@ class OfficialPapersCard extends StatelessWidget {
           tr('Resmî çıkmış sorular ÖSYM ve MEB tarafından yayımlanır. Biz onları kopyalamayız; aşağıdaki bağlantılar resmî sitede açılır.'),
           style: TextStyle(color: c.sub, height: 1.45),
         ),
+        if (forMe.isNotEmpty) ...[
+          head(tr('Senin sınavların')),
+          for (final l in forMe) tile(l),
+        ],
+        head('ÖSYM'),
+        for (final l in all.where((l) => l.org == 'ÖSYM' && !forMe.contains(l))) tile(l),
+        head('MEB'),
+        for (final l in all.where((l) => l.org == 'MEB' && !forMe.contains(l))) tile(l),
         const SizedBox(height: 8),
-        for (final (title, sub, url) in links)
-          ListTile(
-            contentPadding: EdgeInsets.zero,
-            leading: Icon(Icons.open_in_new_rounded, color: c.accInk),
-            title: Text(title, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
-            subtitle: Text(sub, style: TextStyle(color: c.sub, fontSize: 12.5)),
-            onTap: () => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
-          ),
+        Text(
+          tr('ÖSYM soruların %10\'unu herkese açık yayımlar. Sınava girdiysen tamamını sınav günü başlayarak 10 gün boyunca ÖSYM AİS\'ten görebilirsin.'),
+          style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.4),
+        ),
+        TextButton.icon(
+          onPressed: () => open(context, 'https://ais.osym.gov.tr/'),
+          icon: const Icon(Icons.open_in_new_rounded, size: 18),
+          label: const Text('ÖSYM AİS'),
+        ),
       ]),
     );
   }

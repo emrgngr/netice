@@ -4,6 +4,30 @@ import 'package:material_ui/material_ui.dart';
 
 import '../l10n/l10n.dart';
 
+/// Açılış müziğinin vuruşları. Beş açılış sesinin (assets/sounds/acilis_*.mp3)
+/// hepsi aynı ritimdedir: 0,51 sn'den başlayarak 0,223 sn arayla beş nota,
+/// ardından 2,37 sn'de güçlü vuruş (ses dosyalarından ölçüldü). Sahneler bu
+/// anlara göre zamanlanır; animasyonun t değeri 0..1 = 0..3,2 sn.
+class SplashBeat {
+  SplashBeat._();
+
+  /// Animasyon süresi (sn).
+  static const seconds = 3.2;
+
+  /// Görsel vuruşun sesten biraz önce başlaması (dolma/büyüme birkaç kare
+  /// sürdüğü için göz, vuruşu notayla aynı anda görür).
+  static const lead = 0.04;
+
+  /// i. notanın (0..4) saniyesi (görsel öncülük dahil).
+  static double noteSec(int i) => 0.508 + 0.223 * i - lead;
+
+  /// i. notanın t değeri.
+  static double note(int i) => noteSec(i) / seconds;
+
+  /// Güçlü vuruşun t değeri (harfler "SINAV"a oturur, onay işareti konur).
+  static const hit = (2.37 - 0.01) / seconds;
+}
+
 /// Netice ile aynı renkler (açılış sahnesi Netice'deki "Optik tarama" ile aynı dilde).
 class _N {
   static const ink = Color(0xFF0F1B3D);
@@ -302,7 +326,7 @@ class _ScanPainter extends CustomPainter {
   void paint(Canvas canvas, Size s) {
     final cw0 = math.min(s.width * 0.62, wide ? 290.0 : 250.0);
     final ch0 = cw0 * 1.32;
-    final m = _seg(0.58, 0.74, Curves.easeInOutCubic);
+    final m = _seg(SplashBeat.hit - 0.16, SplashBeat.hit, Curves.easeInOutCubic);
     final enter = _seg(0.02, 0.22);
     final cw = _lerp(cw0, tile, m);
     final ch = _lerp(ch0, tile, m);
@@ -380,8 +404,9 @@ class _ScanPainter extends CustomPainter {
       canvas.restore();
     }
 
-    // Tarama çizgisi kartın üstünden aşağı iner; geçtiği satırın daireleri dolar.
-    final sc = _seg(0.20, 0.52, Curves.easeInOut);
+    // Tarama çizgisi kartın üstünden aşağı iner; geçtiği satırın daireleri
+    // dolar. Dört satır müziğin 2.–5. notasında dolacak biçimde zamanlanır.
+    final sc = _scanAt(t * SplashBeat.seconds, (gc.dy - card.top) / ch, cell / ch);
     final lineY = card.top + ch * (0.04 + 0.92 * sc);
     double fillOf(int i) {
       final (_, y) = _order[i];
@@ -422,8 +447,8 @@ class _ScanPainter extends CustomPainter {
       canvas.restore();
     }
 
-    // Vizör köşeleri: kartın çevresinde belirir, okuma bitince içe kilitlenir.
-    final vA = _seg(0.10, 0.20) * (1 - _seg(0.58, 0.66));
+    // Vizör köşeleri: ilk notada kartın çevresinde belirir, okuma bitince içe kilitlenir.
+    final vA = _seg(SplashBeat.note(0) - 0.03, SplashBeat.note(0) + 0.03) * (1 - _seg(0.58, 0.66));
     if (vA > 0) {
       final lock = _seg(0.50, 0.58, Curves.easeOutBack);
       final vr = card.inflate(_lerp(22, 10, lock));
@@ -449,8 +474,8 @@ class _ScanPainter extends CustomPainter {
       }
     }
 
-    // Simgeye dönüştükten sonra üzerinden geçen ışık.
-    final sw = _seg(0.70, 0.88, Curves.easeInOutCubic);
+    // Güçlü vuruşta simgeye dönüşen kartın üzerinden geçen ışık.
+    final sw = _seg(SplashBeat.hit, SplashBeat.hit + 0.17, Curves.easeInOutCubic);
     if (sw > 0 && sw < 1) {
       canvas.save();
       canvas.clipRRect(rr);
@@ -468,6 +493,26 @@ class _ScanPainter extends CustomPainter {
       canvas.restore();
     }
     if (layered) canvas.restore();
+  }
+
+  /// Tarama çizgisinin konumu (0..1), [sec] saniyesinde. [gcF] ızgara
+  /// merkezinin, [cellF] bir hücrenin kart yüksekliğine oranı. Çizgi 0,25
+  /// sn'de üstten yola çıkar, 1. satırı 2. notada, 4. satırı 5. notada geçer
+  /// (aralarda sabit hızla), sonra aynı hızla kartın altına iner.
+  static double _scanAt(double sec, double gcF, double cellF) {
+    double pos(int row) => (gcF + cellF * (row - 1.5) + 0.3 * cellF - 0.04) / 0.92;
+    const t0 = 0.25;
+    final n1 = SplashBeat.noteSec(1), n4 = SplashBeat.noteSec(4);
+    final a = pos(0), b = pos(3);
+    final v = (b - a) / (n4 - n1);
+    if (sec <= t0) return 0;
+    if (sec < n1) {
+      // Hızlı başlar, 1. satıra varırken satırlar arasındaki hıza yavaşlar.
+      final u = (sec - t0) / (n1 - t0);
+      final k = (v * (n1 - t0) / a).clamp(0.0, 1.9);
+      return a * ((2 - k) * u + (k - 1) * u * u);
+    }
+    return _clamp01(a + v * (sec - n1));
   }
 
   @override
@@ -492,7 +537,7 @@ class SinavHeroScene extends StatelessWidget {
   double seg(double a, double b, [Curve c = Curves.easeOutCubic]) => c.transform(((t - a) / (b - a)).clamp(0.0, 1.0));
 
   /// i. dairenin kodlanma anı.
-  static double fillAt(int i) => 0.14 + 0.07 * i;
+  static double fillAt(int i) => SplashBeat.note(i);
 
   Color _final(int i) {
     final a = night ? const Color(0xFFF472A0) : _N.pink;
@@ -517,8 +562,10 @@ class SinavHeroScene extends StatelessWidget {
             (TextPainter(textDirection: TextDirection.ltr, text: TextSpan(text: l, style: TextStyle(fontFamily: 'Anton', fontSize: big, height: 1.0)))..layout()).width
         ];
         final wordW = widths.fold<double>(0, (a, b) => a + b) + spacing * 4;
-        final m = seg(0.54, 0.72, Curves.easeInOutCubic);
-        final pulse = 1 + 0.035 * math.sin(math.pi * seg(0.74, 0.86));
+        // Harfler güçlü vuruşta büyük yazıya oturur, vuruşla birlikte nabız atar.
+        const hit = SplashBeat.hit;
+        final m = seg(hit - 0.17, hit, Curves.easeInOutCubic);
+        final pulse = 1 + 0.035 * math.sin(math.pi * seg(hit, hit + 0.12));
         final children = <Widget>[
           CustomPaint(painter: _SoftBg(night: night, t: t, glowA: _N.pink, glowB: _N.emerald, soft: 1.1)),
           CustomPaint(painter: _BubbleField(t: t, night: night)),
@@ -580,7 +627,7 @@ class SinavHeroScene extends StatelessWidget {
           fx += widths[i] + spacing;
         }
         // Onay işareti: "V" harfinin sağ üstünde (zümrüt zemin, beyaz işaret).
-        final chk = seg(0.72, 0.82, Curves.elasticOut);
+        final chk = seg(hit, hit + 0.10, Curves.elasticOut);
         if (chk > 0) {
           final r = big * 0.15;
           final c = Offset(s.width / 2 + wordW / 2 + r * 1.5, cy - big * 0.50);
@@ -589,13 +636,13 @@ class SinavHeroScene extends StatelessWidget {
             top: c.dy - r * 2,
             width: r * 4,
             height: r * 4,
-            child: CustomPaint(painter: _CheckBadge(k: chk, tick: seg(0.76, 0.84), ripple: seg(0.74, 0.98))),
+            child: CustomPaint(painter: _CheckBadge(k: chk, tick: seg(hit + 0.03, hit + 0.11), ripple: seg(hit, hit + 0.24))),
           ));
         }
         // Üstte küçük "Netice" (marka), altta çizgi ve slogan.
-        final top = seg(0.70, 0.84);
-        final ln = seg(0.72, 0.88, Curves.easeInOutCubic);
-        final slogan = seg(0.78, 0.94);
+        final top = seg(hit - 0.02, hit + 0.12);
+        final ln = seg(hit, hit + 0.16, Curves.easeInOutCubic);
+        final slogan = seg(hit + 0.04, hit + 0.20);
         children.addAll([
           Positioned(
             left: 0,

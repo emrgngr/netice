@@ -62,6 +62,11 @@
 
          In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
     <queries>
+        <!-- Resmî sitelere giden bağlantılar (ÖSYM, MEB...): tarayıcı bulunabilsin (Android 11+). -->
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
         <!-- Podcast seslendirme: cihazdaki konuşma motoru (Android 11+). -->
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE"/>
