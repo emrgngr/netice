@@ -50,6 +50,11 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.21', [
+        ReleaseItem(tr('MEBİ / ÖSYM denemesi: LGS, TYT, AYT, YDT ve KPSS için hazır düzenler; resmî kitapçığı indirip Netice formuyla okut, bölüm bölüm rapor al.')),
+        ReleaseItem(tr('Tek optik formda 160 soruya kadar: TYT ve KPSS (120 soru) ile tüm AYT (160 soru) artık tek kâğıtta.')),
+        ReleaseItem(tr('Fotoğraftan not eklerken ve cevap anahtarını fotoğraftan okurken oluşan çökme giderildi; alttan açılan pencereler telefonun alt tuşlarının arkasında kalmıyor.')),
+      ]),
       ReleaseNote('1.0.20', [
         ReleaseItem(tr('Tüm menü: telefonda ana sayfanın sol üstünde, bilgisayarda yan menünün altında. Uygulamadaki her bölüm gruplu tek listede, menünün içinde arama.')),
         ReleaseItem(tr('Ders notundan sunum: internetsiz sunum daha düzgün (yıllar, kısaltmalar ve tekrarlar düzeldi), taşan maddeler sığar; taranmış PDF\'lerden de yapay zekâ ile sunum hazırlanır.')),
