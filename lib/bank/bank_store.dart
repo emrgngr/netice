@@ -13,6 +13,7 @@ import 'package:path_provider/path_provider.dart';
 import '../core/json_io.dart';
 import '../core/models.dart';
 import 'bank_models.dart';
+import 'question_style.dart';
 import 'presentation.dart';
 
 class BankStore extends ChangeNotifier {
@@ -49,6 +50,9 @@ class BankStore extends ChangeNotifier {
 
   /// Kullanıcının açtığı not ve soru klasörleri.
   final List<BankFolder> folders = [];
+
+  /// Öğretmenin kendi soru tarzları ("Tarzlarım").
+  final List<MyStyle> myStyles = [];
 
   /// Son kullanılan etiket değerleri (yeni soru eklerken önerilir).
   String lastSubject = '';
@@ -105,6 +109,7 @@ class BankStore extends ChangeNotifier {
     outcomeLists.clear();
     passages.clear();
     folders.clear();
+    myStyles.clear();
     final f = _file!;
     if (await f.exists()) {
       try {
@@ -134,6 +139,7 @@ class BankStore extends ChangeNotifier {
         if (outcomeLists.isNotEmpty) 'outcomeLists': outcomeLists.map((l) => l.toJson()).toList(),
         if (passages.isNotEmpty) 'passages': passages.map((p) => p.toJson()).toList(),
         if (folders.isNotEmpty) 'folders': folders.map((f) => f.toJson()).toList(),
+        if (myStyles.isNotEmpty) 'myStyles': myStyles.map((x) => x.toJson()).toList(),
         'lastSubject': lastSubject,
         'lastGrade': lastGrade,
         'lastTopic': lastTopic,
@@ -150,6 +156,7 @@ class BankStore extends ChangeNotifier {
     outcomeLists.addAll([for (final e in (j['outcomeLists'] as List? ?? [])) OutcomeList.fromJson((e as Map).cast<String, dynamic>())]);
     passages.addAll([for (final e in (j['passages'] as List? ?? [])) BankPassage.fromJson((e as Map).cast<String, dynamic>())]);
     folders.addAll([for (final e in (j['folders'] as List? ?? [])) BankFolder.fromJson((e as Map).cast<String, dynamic>())]);
+    myStyles.addAll([for (final e in (j['myStyles'] as List? ?? [])) MyStyle.fromJson((e as Map).cast<String, dynamic>())]);
     lastSubject = j['lastSubject'] as String? ?? '';
     lastGrade = j['lastGrade'] as String? ?? '';
     lastTopic = j['lastTopic'] as String? ?? '';
@@ -440,6 +447,23 @@ class BankStore extends ChangeNotifier {
     final now = DateTime.now();
     return BankNote(id: newId('n'), kind: kind, subject: lastSubject, grade: lastGrade, topic: lastTopic, created: now, updated: now);
   }
+
+  void upsertStyle(MyStyle x) {
+    final i = myStyles.indexWhere((y) => y.id == x.id);
+    if (i < 0) {
+      myStyles.insert(0, x);
+    } else {
+      myStyles[i] = x;
+    }
+    _changed();
+  }
+
+  void removeStyle(String id) {
+    myStyles.removeWhere((x) => x.id == id);
+    _changed();
+  }
+
+  MyStyle? styleById(String? id) => id == null ? null : myStyles.where((x) => x.id == id).firstOrNull;
 
   void upsertNote(BankNote n) {
     final i = notes.indexWhere((x) => x.id == n.id);

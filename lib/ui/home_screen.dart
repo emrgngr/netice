@@ -26,6 +26,7 @@ import 'illustrations.dart';
 import 'help_screen.dart';
 import 'bank/booklet_wizard_screen.dart';
 import 'bank/library_screen.dart';
+import 'bank/topic_to_exam_screen.dart';
 import 'bulk_delete.dart';
 import 'select_delete.dart';
 import 'rate_share.dart';
@@ -1052,6 +1053,10 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               ),
             ),
           SliverToBoxAdapter(child: UpdateBanner(padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0))),
+          SliverPadding(
+            padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 14, wide ? 28 : 16, 0),
+            sliver: const SliverToBoxAdapter(child: TopicToExamCard()),
+          ),
           if (unreadCounts(store) case (final u, final m) when u > 0 || (!wide && m > 0))
             SliverPadding(
               padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0),
@@ -1770,6 +1775,55 @@ class DemoDataCard extends StatelessWidget {
               child: Text(tr('Örnekleri sil')),
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Panoda "Konudan sınava": öğretmenin bütün yolunu açan kart (yeşil zemin, beyaz yazı).
+class TopicToExamCard extends StatelessWidget {
+  const TopicToExamCard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final steps = [tr('Kaynakçalı not'), tr('Tarzlı sorular'), tr('Kitapçık'), tr('Optik form'), tr('Okuma'), tr('Analiz')];
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        borderRadius: BorderRadius.circular(22),
+        onTap: () => TopicToExamScreen.open(context),
+        child: Ink(
+          padding: const EdgeInsets.fromLTRB(18, 16, 18, 16),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(22),
+            gradient: const LinearGradient(colors: [Color(0xFF059669), NColors.emerald], begin: Alignment.topLeft, end: Alignment.bottomRight),
+          ),
+          child: Row(children: [
+            Container(
+              width: 54,
+              height: 54,
+              decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.18), shape: BoxShape.circle),
+              child: const Icon(Icons.route_rounded, color: Colors.white, size: 30),
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Konudan sınava'), style: t.textTheme.titleMedium?.copyWith(color: Colors.white, fontWeight: FontWeight.w800)),
+                const SizedBox(height: 6),
+                Wrap(spacing: 6, runSpacing: 6, children: [
+                  for (final (i, s) in steps.indexed)
+                    Container(
+                      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                      decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.16), borderRadius: BorderRadius.circular(20)),
+                      child: Text('${i + 1}. $s', style: const TextStyle(color: Colors.white, fontSize: 12, fontWeight: FontWeight.w600)),
+                    ),
+                ]),
+              ]),
+            ),
+            const Icon(Icons.chevron_right_rounded, color: Colors.white),
+          ]),
         ),
       ),
     );

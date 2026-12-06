@@ -7,6 +7,8 @@ import 'dart:math' as math;
 
 import '../core/models.dart';
 import '../l10n/l10n.dart';
+import 'note_refs.dart';
+export 'note_refs.dart';
 
 /// Sorunun zorluk derecesi.
 enum Difficulty {
@@ -748,6 +750,15 @@ class BankNote {
 
   /// Arşive kaldırıldı: listelerde görünmez, "Arşiv" bölümünde durur.
   final bool archived;
+
+  /// Notu hazırlayan (öğretmen); PDF'te kapakta, alt bilgide ve © satırında.
+  final String author;
+
+  /// Kaynakça: metindeki [1], [2]… atıfları bu sıradaki kaynaklardır.
+  final List<NoteRef> refs;
+
+  /// Kaynakçanın biçimi (null: dile göre önerilen).
+  final CitationStyle? citeStyle;
   final DateTime created;
   final DateTime updated;
 
@@ -768,6 +779,9 @@ class BankNote {
     this.origin,
     this.docId,
     this.archived = false,
+    this.author = '',
+    this.refs = const [],
+    this.citeStyle,
     required this.created,
     required this.updated,
   });
@@ -791,7 +805,10 @@ class BankNote {
   /// Kısa başlık: bölünmüş notta yalnız bölüm adı.
   String get shortTitle => docSection?.$2 ?? displayTitle;
 
-  String get searchText => [subject, grade, topic, outcome, title, body, ...tags, source].join(' ').toLowerCase();
+  String get searchText => [subject, grade, topic, outcome, title, body, ...tags, source, author].join(' ').toLowerCase();
+
+  /// Kullanılacak atıf biçimi.
+  CitationStyle get citation => citeStyle ?? CitationStyle.forLanguage(L10n.code);
 
   BankNote copyWith({
     NoteKind? kind,
@@ -811,6 +828,9 @@ class BankNote {
     String? docId,
     bool clearDoc = false,
     bool? archived,
+    String? author,
+    List<NoteRef>? refs,
+    CitationStyle? citeStyle,
   }) =>
       BankNote(
         id: id,
@@ -829,6 +849,9 @@ class BankNote {
         origin: origin ?? this.origin,
         docId: clearDoc ? null : (docId ?? this.docId),
         archived: archived ?? this.archived,
+        author: author ?? this.author,
+        refs: refs ?? this.refs,
+        citeStyle: citeStyle ?? this.citeStyle,
         created: created,
         updated: DateTime.now(),
       );
@@ -850,6 +873,9 @@ class BankNote {
         if (origin != null) 'origin': origin!.name,
         if (docId != null) 'docId': docId,
         if (archived) 'archived': true,
+        if (author.isNotEmpty) 'author': author,
+        if (refs.isNotEmpty) 'refs': [for (final r in refs) r.toJson()],
+        if (citeStyle != null) 'citeStyle': citeStyle!.name,
         'created': created.toIso8601String(),
         'updated': updated.toIso8601String(),
       };
@@ -871,6 +897,9 @@ class BankNote {
         origin: NoteOrigin.values.asNameMap()[j['origin']],
         docId: j['docId'] as String?,
         archived: j['archived'] as bool? ?? false,
+        author: j['author'] as String? ?? '',
+        refs: [for (final r in (j['refs'] as List?) ?? const []) if (r is Map) NoteRef.fromJson(r.cast<String, dynamic>())],
+        citeStyle: CitationStyle.values.asNameMap()[j['citeStyle']],
         created: DateTime.tryParse(j['created'] as String? ?? '') ?? DateTime.now(),
         updated: DateTime.tryParse(j['updated'] as String? ?? '') ?? DateTime.now(),
       );

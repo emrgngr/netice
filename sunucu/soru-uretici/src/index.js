@@ -21,6 +21,7 @@ import {
   periods,
   quotaCost,
 } from "./lib.js";
+import { cleanNote, noteCost, parseNoteRequest, writeNote } from "./note.js";
 import { SLIDES_PROMPT, buildSlidesContent, cleanSlides, slidesSchema } from "./slides.js";
 import { SesError, handleSesRequest, parseSesRequest } from "./sinav_ses.js";
 import { SINAV_SYSTEM, SinavError, cleanSinav, parseSinavRequest, sinavCost, sinavModel, sinavPrompt, sinavSchema } from "./sinav.js";
@@ -91,7 +92,8 @@ export default {
 
     let req;
     try {
-      req = parseRequest(await request.json());
+      const body = await request.json();
+      req = body?.mode === "note" ? parseNoteRequest(body) : parseRequest(body);
     } catch (e) {
       if (e instanceof RequestError) return fail(e.code, e.message, e.status);
       return fail("bad_request", "Invalid JSON", 400);
@@ -132,7 +134,7 @@ export default {
       readCount(kv, keys.all),
       readCount(kv, keys.allMonth),
     ]);
-    const need = quotaCost(req, req.count);
+    const need = req.mode === "note" ? noteCost(req) : quotaCost(req, req.count);
     if (usedDevice + need > limits.device) {
       return json({ error: "quota", message: "Monthly limit reached", used: usedDevice, limit: limits.device }, 429);
     }
@@ -141,6 +143,9 @@ export default {
     }
 
     const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 2, timeout: 280_000 });
+    if (req.mode === "note") {
+      return handleNote(client, env, req, { kv, keys, need, usedDevice, limit: limits.device, month });
+    }
     const m = {
       extract: [EXTRACT_PROMPT, buildExtractContent, extractSchema, "low"],
       slides: [SLIDES_PROMPT, buildSlidesContent, slidesSchema, "medium"],
@@ -223,6 +228,41 @@ export default {
     return json({ ...result, cost: n, used: usedDevice + n, limit: limits.device });
   },
 };
+
+/** Yapay zekâyla sıfırdan ders notu (kaynakçalı). */
+async function handleNote(client, env, req, { kv, keys, need, usedDevice, limit, month }) {
+  const model = pickModel(env, "generate", req);
+  let out;
+  try {
+    out = await writeNote(client, model, req, { hasFallback: hasFallback(model) });
+  } catch (e) {
+    if (e instanceof Anthropic.RateLimitError) return fail("busy", "Service is busy, try again shortly", 503);
+    if (e instanceof Anthropic.BadRequestError) {
+      console.error("note bad request", e.message);
+      return fail("bad_request", "The note could not be written", 400);
+    }
+    console.error("note upstream", e?.status, String(e?.message || e));
+    return fail("upstream", "Note service error, try again", 502);
+  }
+  const { response, sources, webOk } = out;
+  if (response.stop_reason === "refusal") return fail("refused", "No note could be written on this topic", 422);
+  let parsed;
+  try {
+    parsed = JSON.parse(response.content.filter((b) => b.type === "text").map((b) => b.text).join(""));
+  } catch {
+    return fail("incomplete", "The answer was incomplete, try a shorter note", 502);
+  }
+  const result = cleanNote(parsed, sources);
+  if (!result.sections.length) return json({ error: "refused", message: result.problem || "No note could be written on this topic" }, 422);
+  await Promise.all([
+    addCount(kv, keys.device, need, 40 * 24 * 3600),
+    addCount(kv, keys.ip, need, 2 * 24 * 3600),
+    addCount(kv, keys.all, need, 2 * 24 * 3600),
+    addCount(kv, keys.allMonth, need, 40 * 24 * 3600),
+  ]);
+  console.log(JSON.stringify({ month, mode: "note", model, web: webOk, sources: result.sources.length, out: response.usage?.output_tokens }));
+  return json({ ...result, web: webOk, cost: need, used: usedDevice + need, limit });
+}
 
 /**
  * Netice Sınav asistanı: yanlışımı açıkla, fotoğraftan soru, haftalık plan.

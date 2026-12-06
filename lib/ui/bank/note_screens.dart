@@ -14,6 +14,7 @@ import 'folders.dart';
 import 'image_tools.dart';
 import 'note_flow.dart';
 import 'note_original.dart';
+import 'note_refs_editor.dart';
 
 Color noteColor(NoteKind k) => k == NoteKind.tip ? NColors.amber : NColors.emerald;
 IconData noteIcon(NoteKind k) => k == NoteKind.tip ? Icons.bolt_rounded : Icons.menu_book_rounded;
@@ -45,13 +46,16 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
   late final _outcome = TextEditingController(text: _n.outcome);
   late final _tags = TextEditingController(text: _n.tags.join(', '));
   late final _source = TextEditingController(text: _n.source);
+  late final _author = TextEditingController(text: _n.author.isEmpty && widget.isNew ? defaultAuthor(context) : _n.author);
+  late List<NoteRef> _refs = _n.refs;
+  late CitationStyle _cite = _n.citation;
   late bool _dirty = widget.isNew && (_n.body.isNotEmpty || _n.imageIds.isNotEmpty);
   late String? _folder = widget.isNew && _n.folderId == null && bank.folderById(bank.openNoteFolder) != null ? bank.openNoteFolder : _n.folderId;
   late bool _more = _n.outcome.isNotEmpty || _n.tags.isNotEmpty || _n.source.isNotEmpty;
 
   @override
   void dispose() {
-    for (final c in [_title, _body, _subject, _grade, _topic, _outcome, _tags, _source]) {
+    for (final c in [_title, _body, _subject, _grade, _topic, _outcome, _tags, _source, _author]) {
       c.dispose();
     }
     super.dispose();
@@ -68,6 +72,9 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
       outcome: _outcome.text.trim(),
       tags: [for (final t in _tags.text.split(RegExp(r'[,;]'))) if (t.trim().isNotEmpty) t.trim()],
       source: _source.text.trim(),
+      author: _author.text.trim(),
+      refs: _refs,
+      citeStyle: _cite,
       folderId: _folder,
       clearFolder: _folder == null,
     );
@@ -208,6 +215,18 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                   style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700),
                   decoration: InputDecoration(labelText: tr('Başlık'), prefixIcon: Icon(noteIcon(_n.kind), color: c)),
                 ),
+                const SizedBox(height: 10),
+                TextField(
+                  controller: _author,
+                  onChanged: (_) => _dirty = true,
+                  textCapitalization: TextCapitalization.words,
+                  decoration: InputDecoration(
+                    labelText: tr('Hazırlayan'),
+                    helperMaxLines: 3,
+                    helperText: tr('Adınız PDF\'te kapakta ve "© yıl Ad Soyad" satırında yazar.'),
+                    prefixIcon: const Icon(Icons.person_outline_rounded),
+                  ),
+                ),
                 const SizedBox(height: 12),
                 TextField(
                   controller: _body,
@@ -252,6 +271,30 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
                     ]),
                   OutlinedButton.icon(onPressed: _addImage, icon: const Icon(Icons.add_photo_alternate_outlined), label: Text(tr('Görsel ekle'))),
                 ]),
+                // Kaynakça ve atıf biçimi.
+                const SizedBox(height: 14),
+                Card(
+                  margin: EdgeInsets.zero,
+                  clipBehavior: Clip.antiAlias,
+                  child: ExpansionTile(
+                    initiallyExpanded: _refs.isNotEmpty,
+                    leading: const Icon(Icons.library_books_outlined),
+                    title: Text(_refs.isEmpty ? tr('Kaynakça') : tr('Kaynakça · {0} kaynak', [_refs.length]), style: const TextStyle(fontWeight: FontWeight.w700)),
+                    subtitle: Text(tr('APA, MLA, Chicago, IEEE, İSNAD…'), style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
+                    childrenPadding: const EdgeInsets.fromLTRB(12, 0, 12, 14),
+                    children: [
+                      RefsEditor(
+                        refs: _refs,
+                        style: _cite,
+                        onChanged: (r, st) => setState(() {
+                          _refs = r;
+                          _cite = st;
+                          _dirty = true;
+                        }),
+                      ),
+                    ],
+                  ),
+                ),
                 // 3) Ek bilgiler (çoğu zaman gerekmez, kapalı durur).
                 const SizedBox(height: 14),
                 Card(
@@ -441,11 +484,17 @@ class NoteViewScreen extends StatelessWidget {
                       padding: const EdgeInsets.only(top: 4),
                       child: Text(n.topicLabel, style: TextStyle(color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
                     ),
+                  if (n.author.trim().isNotEmpty)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 4),
+                      child: Text(tr('Hazırlayan: {0}', [n.author.trim()]), style: const TextStyle(fontWeight: FontWeight.w600)),
+                    ),
                   const SizedBox(height: 14),
                   NoteFlowCard(note: n),
                   const SizedBox(height: 18),
                   NoteBodySwitch(note: n, color: c),
                   _SectionNav(note: n),
+                  NoteAuthorAndRefs(note: n),
                   if (n.tags.isNotEmpty || n.source.isNotEmpty) ...[
                     const SizedBox(height: 18),
                     Wrap(spacing: 6, runSpacing: 6, children: [
@@ -468,7 +517,9 @@ Future<void> openNotesPdf(BuildContext context, List<BankNote> notes, {required 
     context,
     title: title,
     fileName: '${safeFileName(title)}.pdf',
-    build: () => buildNotesPdf(
+    build: () => notes.length == 1 && sections == null
+        ? buildNoteDocumentPdf(note: notes.single, school: store.reportSchool, image: bank.imageBytes)
+        : buildNotesPdf(
       title: title,
       subtitle: store.reportSchool.name,
       school: store.reportSchool,

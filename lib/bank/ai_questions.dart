@@ -20,10 +20,15 @@ import '../l10n/l10n.dart';
 import 'bank_models.dart';
 import 'bank_store.dart';
 import 'note_source.dart';
+import 'question_style.dart';
+import 'svg_figure.dart';
 
 /// Sunucu adresi. Derlemede `--dart-define=SORU_SERVIS_URL=…` ile değiştirilebilir.
 const aiServiceUrl = String.fromEnvironment('SORU_SERVIS_URL', defaultValue: 'https://netice-soru.bilgi-7ff.workers.dev');
 const _appKey = 'netice-app-1';
+
+/// Sunucuya tanıtılan uygulama anahtarı (ai_note.dart da kullanır).
+const aiAppKey = _appKey;
 
 /// Sunucuya bir istekte sorulan en fazla soru. Daha fazlası istenirse
 /// uygulama bunu 20'şerlik parçalara böler.
@@ -77,8 +82,17 @@ class AiOptions {
 
   /// Çocuklara (ilkokul) uygun dil: kısa cümleler, basit kelimeler, çocuğa hitap.
   final bool kids;
+
+  /// Soru tarzı (LGS, TYT, PISA… ya da öğretmenin kendi tarzı), biçimler,
+  /// düşünme düzeyleri, konu odağı ve şekil isteği.
+  final QuestionStyle style;
   const AiOptions(
-      {this.count = 5, this.choices = 5, this.difficulty = AiDifficulty.mixed, this.types = const {QuestionType.multiple}, this.kids = false});
+      {this.count = 5,
+      this.choices = 5,
+      this.difficulty = AiDifficulty.mixed,
+      this.types = const {QuestionType.multiple},
+      this.kids = false,
+      this.style = const QuestionStyle()});
 }
 
 /// Sunucudaki tür adları.
@@ -98,7 +112,10 @@ class AiResult {
 
   /// Notla ilgili açıklama (ör. "not kısa, 3 soru yazılabildi"); yoksa boş.
   final String problem;
-  const AiResult(this.questions, this.problem);
+
+  /// Yapay zekânın çizdiği şekiller (soru kimliği → SVG); kaydedilince PNG olur.
+  final Map<String, String> figures;
+  const AiResult(this.questions, this.problem, [this.figures = const {}]);
 }
 
 class AiException implements Exception {
@@ -291,6 +308,7 @@ Map<String, dynamic> aiRequestBody(BankNote note, AiOptions o, {List<String> ima
       'types': [for (final t in QuestionType.values) if (o.types.contains(t)) aiTypeNames[t]],
       'lang': L10n.code,
       if (o.kids) 'audience': 'kids',
+      ...o.style.toRequest(),
       'avoid': avoid,
       'note': {
         'title': note.title,
@@ -308,6 +326,7 @@ AiResult parseAiResponse(Map<String, dynamic> j, BankNote note, BankStore store,
   final t = now ?? DateTime.now();
   final tag = tr('yapay zekâ');
   final list = <BankQuestion>[];
+  final figures = <String, String>{};
   for (final raw in (j['questions'] as List?) ?? const []) {
     if (raw is! Map) continue;
     final type = aiTypeNames.entries.where((e) => e.value == raw['type']).firstOrNull?.key ?? QuestionType.multiple;
@@ -357,11 +376,14 @@ AiResult parseAiResponse(Map<String, dynamic> j, BankNote note, BankStore store,
       items: items,
       itemKeys: keys,
       solution: '${raw['solution'] ?? ''}'.trim(),
+      cognitive: CognitiveLevel.values.asNameMap()[raw['cognitive']] ?? CognitiveLevel.none,
       tags: [...note.tags.where((x) => x != tag), tag],
       source: note.displayTitle,
       created: t,
       updated: t,
     );
+    final svg = '${raw['figure_svg'] ?? ''}'.trim();
+    if (svg.startsWith('<svg')) figures[q.id] = svg;
     // Kaynak: notun hangi bölümü, hangi cümlesi (cevap anahtarında gösterilir).
     list.add(withNoteSource(
       q,
@@ -371,7 +393,7 @@ AiResult parseAiResponse(Map<String, dynamic> j, BankNote note, BankStore store,
       image: (raw['source_image'] as num?)?.toInt() ?? 0,
     ));
   }
-  return AiResult(balanceAnswers(list, seed: t.microsecondsSinceEpoch), '${j['problem'] ?? ''}'.trim());
+  return AiResult(balanceAnswers(list, seed: t.microsecondsSinceEpoch), '${j['problem'] ?? ''}'.trim(), figures);
 }
 
 /// Doğru şıkları harflere eşit dağıtır (ör. 20 soru, 5 şık → her harf 4 kez).
@@ -492,11 +514,23 @@ Future<AiResult> generateAiQuestions(
       quota: code == 'quota',
     );
   }
-  final result = parseAiResponse(j, note, store);
+  final parsed = parseAiResponse(j, note, store);
+  final result = parsed.figures.isEmpty ? parsed : AiResult(await attachFigures(parsed, store), parsed.problem);
   usage.record(result.questions.length, tier);
   final used = (j['used'] as num?)?.toInt();
   if (used != null) usage.syncServer(used);
   return result;
+}
+
+/// Çizilen şekilleri PNG'ye çevirip soru görseli olarak bağlar.
+Future<List<BankQuestion>> attachFigures(AiResult r, BankStore store) async {
+  final out = <BankQuestion>[];
+  for (final q in r.questions) {
+    final svg = r.figures[q.id];
+    final png = svg == null ? null : await svgToPng(svg);
+    out.add(png == null ? q : q.copyWith(imageId: await store.saveImage(png)));
+  }
+  return out;
 }
 
 /// Hak dolduğunda gösterilecek açıklama.

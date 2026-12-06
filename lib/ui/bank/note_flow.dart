@@ -15,20 +15,24 @@ import '../present/presentation_screens.dart' show DeckSetupScreen;
 import 'booklet_wizard_screen.dart';
 import 'library_screen.dart' show QuestionCard;
 import 'question_editor_screen.dart';
+import 'note_screens.dart' show NoteEditorScreen;
 
 /// Notun sınava giden yolu: soru üret → bankada → kitapçık → sınav ve optik
 /// form → okut. Her adım nerede kaldığını gösterir ve bir dokunuşla sıradaki
 /// işe götürür.
 class NoteFlowCard extends StatefulWidget {
   final BankNote note;
-  const NoteFlowCard({super.key, required this.note});
+
+  /// Adımlar açık başlasın mı ("Konudan sınava" sihirbazında açık).
+  final bool open;
+  const NoteFlowCard({super.key, required this.note, this.open = false});
 
   @override
   State<NoteFlowCard> createState() => _NoteFlowCardState();
 }
 
 class _NoteFlowCardState extends State<NoteFlowCard> {
-  bool _open = false;
+  late bool _open = widget.open;
 
   @override
   Widget build(BuildContext context) {
@@ -47,6 +51,18 @@ class _NoteFlowCardState extends State<NoteFlowCard> {
     final exam = exams.firstOrNull;
 
     final steps = <_Step>[
+      _Step(
+        icon: Icons.menu_book_rounded,
+        title: tr('Ders notu'),
+        status: [
+          if (note.author.trim().isNotEmpty) tr('Hazırlayan: {0}', [note.author.trim()]),
+          if (note.refs.isNotEmpty) tr('{0} kaynak', [note.refs.length]),
+          if (note.author.trim().isEmpty && note.refs.isEmpty) tr('Not hazır. Adınızı ve kaynakçayı ekleyebilirsiniz.'),
+        ].join(' · '),
+        done: true,
+        action: tr('Notu düzenle'),
+        onTap: () => NoteEditorScreen.open(context, note),
+      ),
       _Step(
         icon: Icons.auto_awesome_rounded,
         title: tr('Soru üret'),
@@ -101,6 +117,16 @@ class _NoteFlowCardState extends State<NoteFlowCard> {
         action: exam == null ? null : tr('Okut'),
         onTap: () => exam == null ? null : startExamScan(context, exam),
       ),
+      _Step(
+        icon: Icons.insights_rounded,
+        title: tr('Analiz ve raporlar'),
+        status: scanned == 0
+            ? tr('Okunan kâğıtlardan sınıf, öğrenci, soru ve kazanım analizleri, karneler ve raporlar hazırlanır.')
+            : tr('Analizler hazır: sınıf, öğrenci, soru ve kazanım.'),
+        done: scanned > 0,
+        action: exam != null && scanned > 0 ? tr('Analizleri aç') : null,
+        onTap: () => exam == null ? null : Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExamScreen(examId: exam.id))),
+      ),
     ];
     final next = steps.indexWhere((s) => !s.done);
 
@@ -144,6 +170,18 @@ class _NoteFlowCardState extends State<NoteFlowCard> {
             ]),
           ),
         ),
+        if (!_open && cur == null && exam != null)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
+            child: Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: FilledButton.icon(
+                onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExamScreen(examId: exam.id))),
+                icon: const Icon(Icons.insights_rounded),
+                label: Text(tr('Analizleri aç')),
+              ),
+            ),
+          ),
         if (!_open && cur?.action != null)
           Padding(
             padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),

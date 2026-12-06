@@ -10,6 +10,8 @@ import '../theme.dart';
 import '../service_cards.dart' show ChunkedList;
 import '../widgets.dart';
 import 'ai_questions_screen.dart';
+import 'ai_note_screen.dart';
+import 'topic_to_exam_screen.dart';
 import 'bank_analysis_view.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
@@ -73,6 +75,12 @@ class _LibraryScreenState extends State<LibraryScreen> with SingleTickerProvider
       }, color: const Color(0xFF2563EB)),
     ];
     final n = [
+      ActionTileData(Icons.route_rounded, tr('Konudan sınava'),
+          tr('Not → sorular → kitapçık ve form → okuma → analiz, tek yolda'), () => TopicToExamScreen.open(context),
+          color: NColors.emerald),
+      ActionTileData(Icons.auto_awesome_rounded, tr('Yapay zekâyla not hazırla'),
+          tr('Konuyu yazın; kaynaklı ve kaynakçalı not sizin adınızla hazırlansın'), () => AiNoteScreen.open(context),
+          color: const Color(0xFF7C5CE0)),
       ActionTileData(Icons.bolt_rounded, tr('Hap bilgi yaz'), tr('Kısa kural, formül ya da püf noktası'),
           () => NoteEditorScreen.open(context, null, NoteKind.tip),
           color: NColors.amber),
@@ -872,6 +880,8 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
           text: tr('Konu özetleri ve hap bilgiler ekleyin. Sınav analizinde zayıf çıkan konular için bu notlar öğrenciye ve veliye önerilir.'),
           actions: [
             FilledButton.icon(
+                onPressed: () => AiNoteScreen.open(context), icon: const Icon(Icons.auto_awesome_rounded), label: Text(tr('Yapay zekâyla not hazırla'))),
+            OutlinedButton.icon(
                 onPressed: () => NoteEditorScreen.open(context, null, NoteKind.tip), icon: const Icon(Icons.bolt_rounded), label: Text(tr('Hap bilgi yaz'))),
             OutlinedButton.icon(onPressed: () => noteFromDocument(context), icon: const Icon(Icons.description_outlined), label: Text(tr('PDF / Word / Excel\'den'))),
             OutlinedButton.icon(onPressed: () => noteFromPhoto(context), icon: const Icon(Icons.photo_camera_outlined), label: Text(tr('Fotoğraftan'))),

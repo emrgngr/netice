@@ -2,6 +2,7 @@
 // yanıtı temizleme. Ağ ve kota işleri index.js'tedir.
 
 import { SLIDES_LIMITS, parseSlidesOptions, slidesCost } from "./slides.js";
+import { COGNITIVE, cleanSvg, parseStyle, styleText } from "./styles.js";
 
 export const LANGUAGES = {
   tr: "Turkish",
@@ -114,6 +115,9 @@ export function parseRequest(body) {
     types,
     avoid,
     kids,
+    // Soru tarzı (LGS, TYT, PISA… ya da öğretmenin kendi tarzı), biçim ekleri,
+    // düşünme düzeyleri, "hangi konudan" odağı ve şekil isteği.
+    style: mode === "generate" ? parseStyle(body) : null,
     note: {
       title: str(note.title),
       subject: str(note.subject),
@@ -152,6 +156,9 @@ Rules:
 - For each question give its source in the note, so the teacher can show it in the answer key: "source_quote" is the sentence (or at most two consecutive sentences) of the note that the correct answer rests on, copied EXACTLY as written in the note (same words, same language, no paraphrase, at most 300 characters); "source_section" is the heading of the note section that sentence is under, copied exactly (empty if the note has no headings); "source_image" is the 1-based number of the note image the question is based on, or 0 if it is based on the text. If the question comes from an image and the image has no copyable sentence, "source_quote" is empty.
 - Use plain text. For formulas use ordinary characters (x², √, π, ≤, →); no LaTeX, no Markdown.
 - Do not put choice letters (A), B) …) inside the choice texts.
+- For each question give "cognitive": the main thinking level it tests (revised Bloom's taxonomy: remember, understand, apply, analyze, evaluate, create).
+- "figure_svg" is an empty string unless figures are requested below.
+- If a question style of a real exam is requested, imitate only its form; never copy or reconstruct a real exam question.
 
 If the note does not contain enough material for the requested number of good questions, write as many good ones as you can and explain briefly in "note_problem". If the note is not lesson material at all, return no questions and explain in "note_problem". Otherwise "note_problem" is an empty string.`;
 
@@ -333,6 +340,8 @@ export function buildContent(req) {
       ? `All questions are of type "${req.types[0]}" — ${typeNames[req.types[0]]}.`
       : `Use these question types, split about evenly over the set: ${req.types.map((t) => `"${t}" (${typeNames[t]})`).join(", ")}.`;
   if (req.kids) text += KIDS_PROMPT + "\n\n";
+  const st = styleText(req.style);
+  if (st) text += st + "\n\n";
   text += `Write ${req.count} question(s). ${kinds} Difficulty: ${diff}. Write everything (stems, choices, answers, solutions, note_problem) in ${language}.`;
   blocks.push({ type: "text", text });
   return blocks;
@@ -351,9 +360,11 @@ export function outputSchema() {
         items: {
           type: "object",
           additionalProperties: false,
-          required: ["type", "text", "topic", "choices", "correct_index", "answer", "items", "item_keys", "difficulty", "solution", "source_quote", "source_section", "source_image"],
+          required: ["type", "text", "topic", "choices", "correct_index", "answer", "items", "item_keys", "difficulty", "solution", "source_quote", "source_section", "source_image", "cognitive", "figure_svg"],
           properties: {
             type: { type: "string", enum: TYPES },
+            cognitive: { type: "string", enum: COGNITIVE },
+            figure_svg: { type: "string" },
             text: { type: "string" },
             topic: { type: "string" },
             choices: { type: "array", items: { type: "string" } },
@@ -442,6 +453,8 @@ export function cleanOutput(parsed, req) {
       source_section: str(q?.source_section, 200),
       source_image:
         Number.isInteger(q?.source_image) && q.source_image > 0 && q.source_image <= (req.note?.images?.length ?? 0) ? q.source_image : 0,
+      cognitive: COGNITIVE.includes(q?.cognitive) ? q.cognitive : "",
+      figure_svg: req.style?.figures ? cleanSvg(q?.figure_svg) : "",
     });
     if (out.length >= req.count) break;
   }
