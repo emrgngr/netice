@@ -20,7 +20,7 @@ import 'section_icons.dart';
 import 'service_cards.dart' show RoundedPanel;
 import 'student_bundle_screen.dart' show renderMarkedSheet;
 import 'theme.dart';
-import 'widgets.dart' show SectionTitle, toast;
+import 'widgets.dart' show SectionTitle, errorText, toast;
 
 /// Okunan formların toplu çıktısı: sınavdan sonra okutulan (işaretli)
 /// kâğıtları birden çok ders ve sınıf için tek PDF'te verir.

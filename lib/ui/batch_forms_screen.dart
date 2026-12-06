@@ -17,7 +17,7 @@ import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
-import 'widgets.dart' show SectionTitle, toast;
+import 'widgets.dart' show SectionTitle, errorText, toast;
 
 /// Toplu optik form: birden çok ders ve sınıf için isimli formları tek
 /// seferde üretir. Dersler ve sınıflar seçim daireli kartlarla seçilir;
