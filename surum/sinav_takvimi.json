@@ -1,11 +1,35 @@
 {
  "kaynak": "https://www.osym.gov.tr/Sayfa/SinavTakvimi",
- "son_kontrol": "2026-12-05T18:23:23+00:00",
- "son_degisim": "2026-12-05T09:35:37+00:00",
- "surum": 4,
+ "son_kontrol": "2026-12-06T14:33:47+00:00",
+ "son_degisim": "2026-12-06T14:33:47+00:00",
+ "surum": 5,
  "degisenler": [
-  "kpss_a",
-  "kpss_lisans"
+  "kpss_oabt",
+  "oabt_almanca",
+  "oabt_arapca",
+  "oabt_beden",
+  "oabt_bilisim",
+  "oabt_biyoloji",
+  "oabt_cografya",
+  "oabt_din",
+  "oabt_edebiyat",
+  "oabt_felsefe",
+  "oabt_fen",
+  "oabt_fizik",
+  "oabt_gorsel",
+  "oabt_ilk_matematik",
+  "oabt_imam_hatip",
+  "oabt_ingilizce",
+  "oabt_kimya",
+  "oabt_lise_matematik",
+  "oabt_muzik",
+  "oabt_okul_oncesi",
+  "oabt_ozel_egitim",
+  "oabt_rehberlik",
+  "oabt_sinif",
+  "oabt_sosyal",
+  "oabt_tarih",
+  "oabt_turkce"
  ],
  "sinavlar": {
   "ales": {
@@ -79,6 +103,256 @@
    "sonuc": "2027-10-13"
   },
   "kpss_oabt": {
+   "ad": "MEB-AGS Millî Eğitim Bakanlığı Akademi Giriş Sınavı 2027-MEB-AGS",
+   "tarih": "2027-05-08",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_almanca": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_arapca": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_beden": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_bilisim": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_biyoloji": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_cografya": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_din": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_edebiyat": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_felsefe": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_fen": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_fizik": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_gorsel": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_ilk_matematik": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_imam_hatip": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_ingilizce": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_kimya": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_lise_matematik": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_muzik": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_okul_oncesi": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_ozel_egitim": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_rehberlik": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_sinif": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_sosyal": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_tarih": {
+   "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
+   "tarih": "2027-05-09",
+   "basvuru": [
+    "2027-03-19",
+    "2027-03-29"
+   ],
+   "gec": "2027-04-06",
+   "sonuc": "2027-06-11"
+  },
+  "oabt_turkce": {
    "ad": "MEB-AGS-ÖABT Milli Eğitim Bakanlığı Akademi Giriş Sınavı Öğretmenlik Alan Bilgisi Testi 2027-MEB-AGS-ÖABT",
    "tarih": "2027-05-09",
    "basvuru": [
