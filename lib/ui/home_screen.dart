@@ -53,6 +53,7 @@ import 'sample_reports_screen.dart';
 import 'music_screen.dart';
 import 'app_menu.dart';
 import 'search_ui.dart';
+import 'sheet.dart';
 
 /// Ana sayfa / pano. Geniş ekranda (masaüstü) yan menülü pano,
 /// dar ekranda (telefon) büyük "Okut" düğmeli mobil düzen.
@@ -290,7 +291,7 @@ Future<void> startScanFlow(BuildContext context) async {
     await startExamScan(context, store.exams.first);
     return;
   }
-  final picked = await showModalBottomSheet<Object>(
+  final picked = await showSheet<Object>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
@@ -1422,7 +1423,7 @@ class _Insights extends StatelessWidget {
                   ),
                 if (warnings.length > 4)
                   TextButton(
-                    onPressed: () => showModalBottomSheet(
+                    onPressed: () => showSheet(
                       context: context,
                       showDragHandle: true,
                       isScrollControlled: true,

@@ -31,6 +31,7 @@ import '../core/ads.dart';
 import 'ad_slot.dart';
 import 'ad_admin_screen.dart';
 import 'social_links.dart';
+import 'sheet.dart';
 
 /// Ayarlar: okul bilgileri, yedekleme, gizlilik metinleri, rehber, geri bildirim.
 class SettingsScreen extends StatefulWidget {
@@ -662,7 +663,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 /// Dil seçici. "Cihazın dili" seçilirse telefonun dili kullanılır.
 Future<void> pickLanguage(BuildContext context) async {
   final store = StoreScope.of(context);
-  final picked = await showModalBottomSheet<String>(
+  final picked = await showSheet<String>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,

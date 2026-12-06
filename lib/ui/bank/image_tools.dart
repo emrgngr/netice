@@ -12,6 +12,7 @@ import '../../l10n/l10n.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart' show withBusy;
+import '../sheet.dart';
 
 bool get _mobile => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
 
@@ -93,7 +94,7 @@ Future<List<DocPage>> pickDocumentPages(BuildContext context, {bool camera = fal
 
 /// "Görsel ekle" seçenekleri; kesilmiş JPG baytlarını döndürür.
 Future<Uint8List?> pickBankImage(BuildContext context) async {
-  final src = await showModalBottomSheet<String>(
+  final src = await showSheet<String>(
     context: context,
     showDragHandle: true,
     builder: (ctx) => SafeArea(

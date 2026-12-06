@@ -7,6 +7,7 @@ import '../main.dart';
 import 'camera_scan_screen.dart' show scanRoute;
 import 'theme.dart';
 import 'widgets.dart';
+import 'sheet.dart';
 
 /// Tüm sınıfların formlarını tek oturumda karışık okutma.
 ///
@@ -43,7 +44,7 @@ Future<void> startExamScan(BuildContext context, Exam exam, {bool fromExam = fal
 /// Okutma biçimi penceresi. Dönen: okutulacak sınıfların sınavları
 /// (tek eleman = sınıf sınıf okuma); vazgeçilirse null.
 Future<List<Exam>?> showScanModeSheet(BuildContext context, Exam exam) {
-  return showModalBottomSheet<List<Exam>>(
+  return showSheet<List<Exam>>(
     context: context,
     isScrollControlled: true,
     showDragHandle: true,
@@ -519,7 +520,7 @@ String unplacedReason(AppStore store, Sheet s, List<Exam> group) {
 
 /// Sınıfı bulunamayan (ya da öğrencisi bulunamayan) kâğıdı başka bir sınıfın
 /// öğrencisine verir: sınıf seçilir, kâğıdı gelmemiş öğrencilerden biri seçilir.
-Future<void> showPlaceSheet(BuildContext context, Sheet sheet, List<Exam> group) => showModalBottomSheet<void>(
+Future<void> showPlaceSheet(BuildContext context, Sheet sheet, List<Exam> group) => showSheet<void>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
@@ -670,7 +671,7 @@ class _PlaceSheetState extends State<_PlaceSheet> {
 
 /// Telefonda kamera okurken sınıf sınıf ilerleme ve sınıfı bulunamayan
 /// kâğıtlar penceresi.
-Future<void> showBulkProgressSheet(BuildContext context, List<Exam> group) => showModalBottomSheet<void>(
+Future<void> showBulkProgressSheet(BuildContext context, List<Exam> group) => showSheet<void>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,

@@ -29,6 +29,7 @@ import 'service_cards.dart' show LayoutToggle, TileGrid;
 import 'widgets.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
+import 'sheet.dart';
 
 /// Velilere toplu gönderim ekranını açar.
 Future<void> openBulkParentSend(BuildContext context, Exam exam) async {
@@ -472,7 +473,7 @@ Future<bool> showParentSendSheet(BuildContext context, Exam exam, Student st) as
   final r = results.where((x) => x.sheet.studentId == st.id).firstOrNull;
   if (r == null) return false;
   final mean = ExamReport.build(exam, results).stats.mean;
-  final sent = await showModalBottomSheet<bool>(
+  final sent = await showSheet<bool>(
     context: context,
     isScrollControlled: true,
     showDragHandle: true,
@@ -766,7 +767,7 @@ class _ParentSendScreenState extends State<ParentSendScreen> {
 
   Future<void> _pickChannel() async {
     final store = StoreScope.of(context);
-    final picked = await showModalBottomSheet<ParentChannel>(
+    final picked = await showSheet<ParentChannel>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,

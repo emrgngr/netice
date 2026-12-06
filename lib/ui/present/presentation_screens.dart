@@ -27,6 +27,7 @@ import '../theme.dart';
 import '../widgets.dart';
 import 'slide_theme.dart';
 import 'slide_view.dart';
+import '../sheet.dart';
 
 BankStore get _bank => BankStore.instance;
 Uint8List? _img(String? id) => _bank.imageBytes(id);
@@ -517,7 +518,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
 }
 
 /// Şablon seçici: tüm şablonlar, kullanım süzgeciyle; sunumun kapağı her şablonda gösterilir.
-Future<String?> pickSlideTheme(BuildContext context, Deck deck) => showModalBottomSheet<String>(
+Future<String?> pickSlideTheme(BuildContext context, Deck deck) => showSheet<String>(
   context: context,
   isScrollControlled: true,
   showDragHandle: true,
@@ -657,7 +658,7 @@ class _DeckEditorScreenState extends State<DeckEditorScreen> {
   }
 
   Future<void> _addSlide() async {
-    final kind = await showModalBottomSheet<SlideKind>(
+    final kind = await showSheet<SlideKind>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,
@@ -1227,7 +1228,7 @@ class _SlideEditScreenState extends State<SlideEditScreen> {
 
 // ———————————————————————————— Tasarım
 
-Future<void> showDeckDesign(BuildContext context, String id) => showModalBottomSheet<void>(
+Future<void> showDeckDesign(BuildContext context, String id) => showSheet<void>(
   context: context,
   isScrollControlled: true,
   showDragHandle: true,
@@ -1429,7 +1430,7 @@ class _DesignSheetState extends State<_DesignSheet> {
 
 Future<void> showDeckExport(BuildContext context, Deck d) async {
   var reveal = true;
-  final choice = await showModalBottomSheet<String>(
+  final choice = await showSheet<String>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,

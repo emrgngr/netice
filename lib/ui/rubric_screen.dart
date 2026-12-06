@@ -6,6 +6,7 @@ import 'theme.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
+import 'sheet.dart';
 
 String _num(double v) => v == v.roundToDouble() ? v.toInt().toString() : v.toStringAsFixed(2).replaceAll('.', L10n.decimal);
 
@@ -193,7 +194,7 @@ Color _levelColor(int l) => switch (l) {
 /// düzeyleri döndürür (vazgeçilirse null).
 Future<List<int>?> scoreWithRubric(BuildContext context, OpenQuestion q, List<int> current, {String? student}) {
   var levels = [for (var i = 0; i < q.rubric.length; i++) i < current.length ? current[i] : -1];
-  return showModalBottomSheet<List<int>>(
+  return showSheet<List<int>>(
     context: context,
     isScrollControlled: true,
     showDragHandle: true,

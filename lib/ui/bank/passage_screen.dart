@@ -11,6 +11,7 @@ import 'bank_widgets.dart';
 import 'image_tools.dart';
 import '../ad_slot.dart';
 import '../../core/ads.dart';
+import '../sheet.dart';
 
 class PassageEditorScreen extends StatefulWidget {
   final BankPassage? passage;
@@ -185,7 +186,7 @@ class PassagePicker extends StatelessWidget {
         if (bank.passages.isNotEmpty)
           OutlinedButton.icon(
             onPressed: () async {
-              final id = await showModalBottomSheet<String>(
+              final id = await showSheet<String>(
                 context: context,
                 showDragHandle: true,
                 isScrollControlled: true,

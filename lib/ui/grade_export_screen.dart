@@ -18,13 +18,14 @@ import 'theme.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
+import 'sheet.dart';
 
 /// Sınav ekranındaki "Classroom / Moodle'a aktar" menüsü.
 Future<void> openGradeExport(BuildContext context, Exam exam) async {
   final store = StoreScope.of(context);
   final rows = gradeRows(store.resultsOf(exam), store.studentById);
   if (rows.isEmpty) return toast(context, tr('Aktarmak için önce kâğıt okutun ve öğrencilerle eşleştirin.'));
-  final choice = await showModalBottomSheet<String>(
+  final choice = await showSheet<String>(
     context: context,
     showDragHandle: true,
     builder: (ctx) => SafeArea(

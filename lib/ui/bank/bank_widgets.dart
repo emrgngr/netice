@@ -11,6 +11,7 @@ import '../../bank/bank_store.dart';
 import '../../l10n/l10n.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import '../sheet.dart';
 
 BankStore get bank => BankStore.instance;
 
@@ -205,7 +206,7 @@ class ActionTileData {
   const ActionTileData(this.icon, this.title, this.subtitle, this.onTap, {this.color = NColors.emerald});
 }
 
-Future<void> showActionSheet(BuildContext context, String title, List<ActionTileData> items) => showModalBottomSheet<void>(
+Future<void> showActionSheet(BuildContext context, String title, List<ActionTileData> items) => showSheet<void>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,

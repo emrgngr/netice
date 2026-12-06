@@ -11,6 +11,7 @@ import '../l10n/l10n.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
+import 'sheet.dart';
 
 /// Öğrenci ya da veli için "Sonuçlarım": eğitmenin verdiği karekodlu
 /// kartlardaki sonuçlar. Karekod okutulur ya da bağlantı yapıştırılır,
@@ -193,7 +194,7 @@ class _ResultsInboxScreenState extends State<ResultsInboxScreen> {
   }
 
   void _addMenu() {
-    showModalBottomSheet<void>(
+    showSheet<void>(
       context: context,
       showDragHandle: true,
       builder: (ctx) => SafeArea(

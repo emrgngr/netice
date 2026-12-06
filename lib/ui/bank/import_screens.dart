@@ -17,6 +17,7 @@ import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'image_tools.dart';
 import 'note_screens.dart';
+import '../sheet.dart';
 export 'note_import.dart' show noteFromDocument;
 
 bool get _mobile => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
@@ -185,7 +186,7 @@ class CropImportScreen extends StatefulWidget {
   /// Kaynağı sorup ekranı açar.
   static Future<void> start(BuildContext context, {CropTarget target = CropTarget.questions}) async {
     final src = _mobile
-        ? await showModalBottomSheet<String>(
+        ? await showSheet<String>(
             context: context,
             showDragHandle: true,
             builder: (ctx) => SafeArea(

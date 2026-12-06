@@ -33,6 +33,7 @@ import 'logos_tab.dart';
 import 'note_source_sheet.dart';
 import '../ad_slot.dart';
 import '../../core/ads.dart';
+import '../sheet.dart';
 
 /// Soru kitapçığı sihirbazı: soruları seç → görünüm → kitapçık ve puan → önizle.
 class BookletWizardScreen extends StatefulWidget {
@@ -221,7 +222,7 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
 
   Future<void> _auto({Set<String> subjects = const {}, Set<String> topics = const {}}) async {
     final store = StoreScope.of(context);
-    final r = await showModalBottomSheet<List<BankQuestion>>(
+    final r = await showSheet<List<BankQuestion>>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
@@ -298,12 +299,12 @@ class _BookletWizardScreenState extends State<BookletWizardScreen> {
     }
     final classes = <String>{};
     final other = TextEditingController();
-    final ok = await showModalBottomSheet<bool>(
+    final ok = await showSheet<bool>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
       builder: (ctx) => StatefulBuilder(
-        builder: (ctx, set) => Padding(
+        builder: (ctx, set) => SingleChildScrollView(
           padding: EdgeInsets.fromLTRB(20, 0, 20, 20 + MediaQuery.viewInsetsOf(ctx).bottom),
           child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Text(tr('Sınavı oluştur'), style: Theme.of(ctx).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
@@ -1149,7 +1150,7 @@ class _QuestionPickerScreenState extends State<QuestionPickerScreen> {
               child: IconButton.filledTonal(
                 icon: const Icon(Icons.tune_rounded),
                 onPressed: () async {
-                  final r = await showModalBottomSheet<BankFilter>(
+                  final r = await showSheet<BankFilter>(
                       context: context, isScrollControlled: true, showDragHandle: true, builder: (_) => FilterSheet(initial: _f));
                   if (r != null) setState(() => _f = r);
                 },

@@ -5,9 +5,10 @@ import '../../bank/blueprint.dart';
 import '../../l10n/l10n.dart';
 import '../theme.dart';
 import 'bank_widgets.dart' show Pill;
+import '../sheet.dart';
 
 /// Belirtke tablosunu alttan açılan sayfada gösterir.
-Future<void> showBlueprintSheet(BuildContext context, List<BankQuestion> questions) => showModalBottomSheet<void>(
+Future<void> showBlueprintSheet(BuildContext context, List<BankQuestion> questions) => showSheet<void>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
@@ -103,7 +104,7 @@ class BlueprintTable extends StatelessWidget {
 }
 
 /// Soru kontrolü sonuçlarını alttan açılan sayfada gösterir.
-Future<void> showQualitySheet(BuildContext context, List<QualityIssue> issues) => showModalBottomSheet<void>(
+Future<void> showQualitySheet(BuildContext context, List<QualityIssue> issues) => showSheet<void>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,

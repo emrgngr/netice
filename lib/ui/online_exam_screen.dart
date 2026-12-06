@@ -17,6 +17,7 @@ import 'ad_slot.dart' show AdQr;
 import 'service_cards.dart' show RoundedPanel;
 import 'theme.dart';
 import 'widgets.dart';
+import 'sheet.dart';
 
 /// Ekrandan sınav (kâğıtsız): öğretmen ayarları seçer, sınıfı açar, öğrenciler
 /// karekodla tarayıcıdan girer; canlı panoda izlenir, teslim edilenler sınavın
@@ -766,7 +767,7 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
       };
 
   Future<void> _seatSheet(Exam exam, OnlineExamSession s, OnlineSeat seat) async {
-    await showModalBottomSheet<void>(
+    await showSheet<void>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,

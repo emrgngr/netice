@@ -20,6 +20,7 @@ import 'note_screens.dart';
 import 'question_editor_screen.dart';
 import '../ad_slot.dart';
 import '../../core/ads.dart';
+import '../sheet.dart';
 
 /// Bir notu seçtirip soru üretme ekranını açar.
 Future<void> pickNoteForAi(BuildContext context) async {
@@ -28,7 +29,7 @@ Future<void> pickNoteForAi(BuildContext context) async {
     return;
   }
   final notes = [...bank.notes]..sort((a, b) => b.updated.compareTo(a.updated));
-  final n = await showModalBottomSheet<BankNote>(
+  final n = await showSheet<BankNote>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,

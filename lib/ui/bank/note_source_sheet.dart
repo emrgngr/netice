@@ -7,6 +7,7 @@ import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
 import 'note_screens.dart';
+import '../sheet.dart';
 
 /// Kitapçık hazırlarken ders notlarıyla ne yapılacağı.
 enum NoteSourceAction {
@@ -39,7 +40,7 @@ class NoteSourceSheet extends StatefulWidget {
   const NoteSourceSheet({super.key, this.appendedNoteIds = const []});
 
   static Future<NoteSourceResult?> show(BuildContext context, {List<String> appendedNoteIds = const []}) =>
-      showModalBottomSheet<NoteSourceResult>(
+      showSheet<NoteSourceResult>(
         context: context,
         isScrollControlled: true,
         showDragHandle: true,

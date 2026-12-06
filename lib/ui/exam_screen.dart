@@ -64,6 +64,7 @@ import '../bank/bank_store.dart';
 import '../bank/makeup.dart';
 import 'bank/booklet_wizard_screen.dart';
 import 'bank/bank_analysis_view.dart' show WeakTopicsCard;
+import 'sheet.dart';
 
 class ExamScreen extends StatelessWidget {
   final String examId;
@@ -111,7 +112,7 @@ class ExamScreen extends StatelessWidget {
       var alternate = true;
       var bigCards = false;
       var picked = allClasses.any((c) => store.studentsOf(c).isNotEmpty) ? 'named' : 'blank';
-      final choice = await showModalBottomSheet<String>(
+      final choice = await showSheet<String>(
         context: context,
         showDragHandle: true,
         isScrollControlled: true,
@@ -399,7 +400,7 @@ class ExamScreen extends StatelessWidget {
     Future<void> eokul() async {
       final cls = store.studentsOf(exam.className);
       if (cls.isEmpty) return toast(context, tr('Bu sınıfta kayıtlı öğrenci yok.'));
-      final choice = await showModalBottomSheet<String>(
+      final choice = await showSheet<String>(
         context: context,
         showDragHandle: true,
         builder: (ctx) => SafeArea(
@@ -945,7 +946,7 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
 
 void showSheetDetail(BuildContext context, Exam exam, Result r) {
   final st = StoreScope.of(context).studentById[r.sheet.studentId];
-  showModalBottomSheet(
+  showSheet(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
