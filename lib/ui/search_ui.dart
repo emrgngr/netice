@@ -13,6 +13,9 @@ import '../l10n/l10n.dart';
 import '../main.dart';
 import '../core/models.dart';
 import 'bank/booklet_wizard_screen.dart';
+import 'bank/topic_to_exam_screen.dart';
+import 'bank/ai_note_screen.dart';
+import 'bank/style_picker.dart' show pickQuestionStyle;
 import 'common_exam_ui.dart';
 import 'exam_settings_screen.dart';
 import 'grade_export_screen.dart';
@@ -228,6 +231,15 @@ List<SearchEntry> featureEntries() => [
       _Target(page: () => const CompareScreen(), section: Section.compare)),
   _feature(MenuGroupId.results, tr('Örnek raporlar'), tr('Uygulamanın hazırladığı raporların örnekleri'),
       'rapor ornek pdf karne word excel report sample', _Target(page: () => const SampleReportsScreen(), section: Section.samples)),
+  _feature(MenuGroupId.library, tr('Konudan sınava'), tr('Kaynakçalı not → tarzlı sorular → kitapçık ve form → okuma → analiz, tek yolda'),
+      'konudan sinava sihirbaz adim akis not soru kitapcik optik form wizard topic exam flow',
+      _Target(page: () => const TopicToExamScreen(), icon: Icons.route_rounded), boost: 0.6),
+  _feature(MenuGroupId.library, tr('Yapay zekâyla not hazırla'), tr('Konuyu yazın; kaynaklı, kaynakçalı not sizin adınızla'),
+      'yapay zeka not yaz ders notu kaynakca kaynak atif apa mla konu anlatimi ai note write citation bibliography',
+      _Target(page: () => const AiNoteScreen(), icon: Icons.auto_awesome_rounded), boost: 0.4),
+  _feature(MenuGroupId.library, tr('Soru tarzlarım'), tr('Kendi sınav tarzınızı tarif ve örnek sorularla tanımlayın'),
+      'soru tarzi tarzlarim lgs tyt ayt kpss pisa sat ib stil ornek soru style exam custom',
+      _Target(action: (c) => pickQuestionStyle(c), icon: Icons.brush_rounded)),
   _feature(MenuGroupId.library, tr('Kütüphane'), tr('Soru bankası, notlar ve kitapçıklar'), 'soru bankasi kutuphane library question bank',
       _Target(tab: 2, section: Section.library)),
   _feature(MenuGroupId.library, tr('Yeni soru ekle'), tr('Soru bankasına soru yazın'), 'soru ekle yaz bankasi question add',

@@ -8,6 +8,7 @@ import 'package:pdf/pdf.dart';
 import 'package:pdf/widgets.dart' as pw;
 
 import '../bank/bank_models.dart';
+import '../bank/note_outline.dart';
 import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'brand_footer.dart';
@@ -137,3 +138,123 @@ Future<Uint8List> buildNotesPdf({
   ));
   return doc.save();
 }
+
+/// Tek notun belge PDF'i: başlık, hazırlayan, bölümler, kaynakça ve
+/// "© yıl Ad Soyad". Uzun notlar sayfalara bölünür (paragraf paragraf).
+Future<Uint8List> buildNoteDocumentPdf({
+  required BankNote note,
+  required SchoolInfo school,
+  required Uint8List? Function(String? id) image,
+  DateTime? now,
+}) async {
+  final theme = await pdfTheme(school.fontFamily);
+  final author = note.author.trim();
+  final doc = pw.Document(title: note.displayTitle, author: author.isEmpty ? 'Netice' : author, theme: theme);
+  final dir = L10n.rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr;
+  final copy = copyrightLine(author, now);
+  final meta = [note.subject, note.grade, note.topicLabel].where((s) => s.trim().isNotEmpty).toSet().join(' · ');
+  final headings = {for (final h in noteHeadingsOf(note.body)) h};
+
+  final body = <pw.Widget>[];
+  for (final para in note.body.trim().split(RegExp(r'\n\s*\n'))) {
+    final lines = para.split('\n').where((l) => l.trim().isNotEmpty).toList();
+    for (final l in lines) {
+      final s = l.trim();
+      if (headings.contains(s)) {
+        body.add(pw.Padding(
+          padding: const pw.EdgeInsets.only(top: 10, bottom: 4),
+          child: pw.Text(s, style: pw.TextStyle(fontSize: 12.5, fontWeight: pw.FontWeight.bold, color: _ink)),
+        ));
+      } else if (s.startsWith('• ') || s.startsWith('- ')) {
+        body.add(pw.Padding(
+          padding: const pw.EdgeInsets.only(left: 10, bottom: 2),
+          child: pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+            pw.Text('•  ', style: const pw.TextStyle(fontSize: 10, color: _emerald)),
+            pw.Expanded(child: pw.Text(s.substring(2).trim(), style: const pw.TextStyle(fontSize: 10, color: _ink, lineSpacing: 2))),
+          ]),
+        ));
+      } else {
+        body.add(pw.Padding(
+          padding: const pw.EdgeInsets.only(bottom: 3),
+          child: pw.Text(s, style: const pw.TextStyle(fontSize: 10, color: _ink, lineSpacing: 2)),
+        ));
+      }
+    }
+    body.add(pw.SizedBox(height: 4));
+  }
+  final imgs = [for (final id in note.imageIds) image(id)].whereType<Uint8List>().toList();
+  final bib = bibliography(note.refs, note.citation);
+
+  doc.addPage(pw.MultiPage(
+    pageFormat: PdfPageFormat.a4,
+    margin: const pw.EdgeInsets.fromLTRB(42, 36, 42, 30),
+    textDirection: dir,
+    header: (c) => c.pageNumber == 1
+        ? pw.SizedBox()
+        : pw.Padding(
+            padding: const pw.EdgeInsets.only(bottom: 8),
+            child: pw.Row(children: [
+              pw.Expanded(child: pw.Text(note.displayTitle, style: const pw.TextStyle(fontSize: 8, color: _muted))),
+              if (author.isNotEmpty) pw.Text(author, style: const pw.TextStyle(fontSize: 8, color: _muted)),
+            ]),
+          ),
+    footer: (c) => pw.Column(children: [
+      pw.Row(children: [
+        pw.Text(copy.isNotEmpty ? copy : school.name.trim(), style: const pw.TextStyle(fontSize: 7.5, color: _muted)),
+        pw.Spacer(),
+        pw.Text('${c.pageNumber} / ${c.pagesCount}', style: const pw.TextStyle(fontSize: 7.5, color: _muted)),
+      ]),
+      pw.SizedBox(height: 3),
+      brandStrip(ctx: c),
+    ]),
+    build: (c) => [
+      pw.Container(
+        padding: const pw.EdgeInsets.fromLTRB(18, 16, 18, 16),
+        decoration: pw.BoxDecoration(color: _ink, borderRadius: pw.BorderRadius.circular(8)),
+        child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          if (meta.isNotEmpty) pw.Text(meta, style: const pw.TextStyle(fontSize: 9, color: PdfColor.fromInt(0xFFB8C2DC))),
+          pw.SizedBox(height: 3),
+          pw.Text(note.displayTitle, style: pw.TextStyle(fontSize: 19, fontWeight: pw.FontWeight.bold, color: PdfColors.white)),
+          if (author.isNotEmpty)
+            pw.Padding(
+              padding: const pw.EdgeInsets.only(top: 6),
+              child: pw.Text(tr('Hazırlayan: {0}', [author]), style: const pw.TextStyle(fontSize: 10.5, color: PdfColors.white)),
+            ),
+          if (school.name.trim().isNotEmpty)
+            pw.Text(school.name.trim(), style: const pw.TextStyle(fontSize: 9, color: PdfColor.fromInt(0xFFB8C2DC))),
+        ]),
+      ),
+      pw.SizedBox(height: 14),
+      ...body,
+      for (final b in imgs)
+        pw.Padding(
+          padding: const pw.EdgeInsets.only(top: 6),
+          child: () {
+            final img = pw.MemoryImage(b);
+            final w = math.min(480.0, (img.width ?? 600) * 0.55);
+            return pw.Image(img, width: w, fit: pw.BoxFit.contain);
+          }(),
+        ),
+      if (bib.isNotEmpty) ...[
+        pw.Padding(
+          padding: const pw.EdgeInsets.only(top: 14, bottom: 6),
+          child: pw.Text('${tr('Kaynakça')} (${note.citation.label})', style: pw.TextStyle(fontSize: 12.5, fontWeight: pw.FontWeight.bold, color: _ink)),
+        ),
+        for (final line in bib)
+          pw.Padding(
+            padding: const pw.EdgeInsets.only(bottom: 4, left: 14),
+            child: pw.Text(line, style: const pw.TextStyle(fontSize: 9, color: _ink, lineSpacing: 1.5)),
+          ),
+      ],
+      if (copy.isNotEmpty)
+        pw.Padding(
+          padding: const pw.EdgeInsets.only(top: 16),
+          child: pw.Text(tr('{0}. Bu not öğretmenin izniyle çoğaltılabilir.', [copy]), style: const pw.TextStyle(fontSize: 8.5, color: _muted)),
+        ),
+    ],
+  ));
+  return doc.save();
+}
+
+/// Not metnindeki başlık satırları (noteOutline ile aynı kural).
+List<String> noteHeadingsOf(String body) => [for (final h in noteOutline(body)) h.title];

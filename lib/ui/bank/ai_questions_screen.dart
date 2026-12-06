@@ -18,6 +18,8 @@ import 'booklet_wizard_screen.dart';
 import 'note_original.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
+import 'style_picker.dart';
+import '../../bank/question_style.dart';
 import '../ad_slot.dart';
 import '../../core/ads.dart';
 import '../sheet.dart';
@@ -113,6 +115,7 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
   int _easyPct = 30, _mediumPct = 50, _hardPct = 20;
   int get _pctTotal => _easyPct + _mediumPct + _hardPct;
   Set<QuestionType> _types = {QuestionType.multiple};
+  QuestionStyle _style = const QuestionStyle();
   bool _busy = false;
   int _done = 0;
   int _target = 0;
@@ -197,7 +200,7 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
           final n = math.min(aiMaxPerRequest, want - got);
           final r = await generateAiQuestions(
             note,
-            AiOptions(count: n, choices: _choices, difficulty: difficulty, types: _types, kids: _kids),
+            AiOptions(count: n, choices: _choices, difficulty: difficulty, types: _types, kids: _kids, style: _style),
             store: bank,
             usage: _usage,
             tier: tier,
@@ -472,6 +475,14 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
                         onSelectionChanged: _busy ? null : (s) => setState(() => _choices = s.first),
                       ),
                     ],
+                    const Divider(height: 28),
+                    QuestionStyleCard(
+                      bare: true,
+                      note: note,
+                      value: _style,
+                      onChanged: (s) => setState(() => _style = s),
+                      onChoices: (c) => setState(() => _choices = _kids ? 3 : c),
+                    ),
                     const SizedBox(height: 16),
                     FilledButton.icon(
                       style: FilledButton.styleFrom(minimumSize: const Size.fromHeight(50)),
@@ -674,6 +685,18 @@ class _DraftCard extends StatelessWidget {
                       style: t.textTheme.labelSmall?.copyWith(fontWeight: FontWeight.w800, letterSpacing: 0.6, color: t.colorScheme.primary)),
                 ),
               SelectableText(q.text, style: t.textTheme.bodyLarge?.copyWith(height: 1.45)),
+              // Yapay zekânın çizdiği şekil / grafik.
+              if (bank.imageBytes(q.imageId) case final img?)
+                Padding(
+                  padding: const EdgeInsets.only(top: 8),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(10),
+                    child: ConstrainedBox(
+                      constraints: const BoxConstraints(maxHeight: 260),
+                      child: Container(color: Colors.white, padding: const EdgeInsets.all(6), child: Image.memory(img, fit: BoxFit.contain)),
+                    ),
+                  ),
+                ),
               for (var i = 0; i < q.items.length; i++)
                 Padding(
                   padding: const EdgeInsets.only(top: 4),
