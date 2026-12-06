@@ -1,4 +1,5 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart';
 
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
@@ -7,6 +8,7 @@ import '../core/mevzuat.dart';
 import '../core/mevzuat_kaynak.dart';
 import '../core/models.dart';
 import '../core/lesson.dart';
+import 'guide_screens.dart' show OfficialPapersCard;
 import 'hap_screen.dart';
 import 'lesson_view.dart';
 import 'library_screen.dart';
@@ -71,6 +73,26 @@ class _TopicScreenState extends State<TopicScreen> {
         if (kanunlarOf(topic.id).isNotEmpty) ...[
           const SizedBox(height: 10),
           Align(alignment: Alignment.centerLeft, child: MevzuatLinkChip(topicId: topic.id)),
+        ],
+        // MEBİ (MEB'in ücretsiz platformu) ortaokul ve lise konularını kapsar:
+        // LGS ve YKS hazırlananlara konuyu orada da çalışma kısayolu.
+        if (p.exams.any((e) => e == 'lgs' || e.startsWith('yks_') || e.startsWith('ydt_'))) ...[
+          const SizedBox(height: 10),
+          Align(
+            alignment: Alignment.centerLeft,
+            child: ActionChip(
+              avatar: Icon(Icons.school_outlined, size: 18, color: c.accInk),
+              label: Text(tr('Bu konuyu MEBİ\'de çalış')),
+              onPressed: () async {
+                await Clipboard.setData(ClipboardData(text: topic.title));
+                if (!context.mounted) return;
+                ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                  content: Text(tr('"{0}" kopyalandı. MEBİ açılınca arama kutusuna yapıştır.', [topic.title])),
+                ));
+                await OfficialPapersCard.open(context, 'https://mebi.eba.gov.tr/');
+              },
+            ),
+          ),
         ],
         if (lesson != null) ...[
           const SizedBox(height: 16),

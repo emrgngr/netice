@@ -40,7 +40,11 @@ final _range = RegExp(r'^\s*(\d{1,3})\s*[-–]\s*(\d{1,3})\s*[:.)\-–|]?\s+([^\
 
 /// Cevap anahtarı belgesinin yazısını çözer. Her kitapçığın cevaplarını ve
 /// varsa soru–konu dağılımını döndürür. [choices] dışındaki şıklar yok sayılır.
-KeyImport parseKeyText(String text, {required int questions, required int choices}) {
+///
+/// [sectionSizes] verilirse (çok dersli resmî deneme) belge her testi 1'den
+/// numaralandırıyor sayılır: numara geri dönünce sıradaki derse geçilir
+/// (TYT'de Türkçe 1–40, ardından Sosyal Bilimler 1–20 → 41–60).
+KeyImport parseKeyText(String text, {required int questions, required int choices, List<int>? sectionSizes}) {
   final keys = <int, List<int?>>{};
   final topics = <int, String>{};
   var booklet = 0;
@@ -48,6 +52,26 @@ KeyImport parseKeyText(String text, {required int questions, required int choice
   final next = <int, int>{}; // Art arda yazılmış harfler için kitapçık başına sıradaki soru.
 
   List<int?> keyOf(int b) => keys.putIfAbsent(b, () => List<int?>.filled(questions, null));
+
+  // Kitapçık başına: sıradaki ders ve son okunan (belgedeki) soru numarası.
+  final section = <int, int>{}, lastRaw = <int, int>{};
+  final offsets = <int>[0];
+  for (final n in sectionSizes ?? const <int>[]) {
+    offsets.add(offsets.last + n);
+  }
+
+  /// Belgedeki numarayı sınavdaki soru numarasına çevirir.
+  int at(int b, int q) {
+    final sizes = sectionSizes;
+    if (sizes == null || sizes.length < 2) return q;
+    var k = section[b] ?? 0;
+    final last = lastRaw[b];
+    if (last != null && q <= last && k < sizes.length - 1) k++;
+    section[b] = k;
+    lastRaw[b] = q;
+    // Dersin soru sayısını aşan numara (ör. tek tablo, düz numaralı) olduğu gibi kalır.
+    return q > sizes[k] ? q : offsets[k] + q;
+  }
 
   void put(int b, int q, String letter) {
     final c = letter.toUpperCase().codeUnitAt(0) - 65;
@@ -106,9 +130,12 @@ KeyImport parseKeyText(String text, {required int questions, required int choice
       if (q != null) {
         final rest = cells.skip(1).where((c) => c.isNotEmpty).toList();
         var used = 0;
+        var mapped = q;
         for (var k = 0; k < columns.length && k < rest.length; k++) {
           if (RegExp(r'^[A-Ha-h]$').hasMatch(rest[k])) {
-            put(columns[k], q, rest[k]);
+            final aq = at(columns[k], q);
+            if (k == 0) mapped = aq;
+            put(columns[k], aq, rest[k]);
             used = k + 1;
           } else {
             break;
@@ -116,7 +143,7 @@ KeyImport parseKeyText(String text, {required int questions, required int choice
         }
         if (used > 0) {
           final m = RegExp(r'^\s*\d{1,3}[.)\-:]?\s*(?:\|?\s*[A-Ha-h]\s*){' '$used' r'}\|?\s*(.*)$').firstMatch(line);
-          if (m != null) topic(q, m.group(1)!);
+          if (m != null) topic(mapped, m.group(1)!);
           continue;
         }
       }
@@ -137,10 +164,12 @@ KeyImport parseKeyText(String text, {required int questions, required int choice
     // "1-A 2-C 3-B" ya da "1. C Hareket".
     final pairs = _pair.allMatches(line).toList();
     if (pairs.isNotEmpty) {
+      var mapped = 0;
       for (final m in pairs) {
-        put(booklet, int.parse(m.group(1)!), m.group(2)!);
+        mapped = at(booklet, int.parse(m.group(1)!));
+        put(booklet, mapped, m.group(2)!);
       }
-      if (pairs.length == 1) topic(int.parse(pairs.first.group(1)!), line.substring(pairs.first.end));
+      if (pairs.length == 1) topic(mapped, line.substring(pairs.first.end));
       continue;
     }
 

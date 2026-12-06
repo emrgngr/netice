@@ -12,6 +12,7 @@ import 'theme.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
+import 'official_exam_screen.dart';
 
 /// Bir sınıfın kazanım ustalığı ve hatırlatma (aralıklı tekrar) önerileri.
 class MasteryScreen extends StatelessWidget {
@@ -159,8 +160,9 @@ class MasteryScreen extends StatelessWidget {
                           o.students.length,
                         ])),
                         trailing: SizedBox(
-                          width: 90,
+                          width: o.status == MasteryStatus.mastered ? 90 : 130,
                           child: Row(mainAxisAlignment: MainAxisAlignment.end, children: [
+                            if (o.status != MasteryStatus.mastered) MebiStudyButton(topic: o.code, compact: true),
                             for (final a in o.attempts.length > 6 ? o.attempts.sublist(o.attempts.length - 6) : o.attempts)
                               Container(
                                 width: 9,

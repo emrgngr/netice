@@ -12,12 +12,16 @@ import 'widgets.dart';
 import '../l10n/l10n.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
+import '../core/official_exams.dart';
+import 'official_exam_screen.dart';
 
 /// Hızlı sınav oluşturma: soru sayısı, şık sayısı, kitapçıklar, her
 /// kitapçığın cevap anahtarı (tuş takımı, klavye, belge ya da görselden)
 /// ve sınavın yapılacağı sınıflar.
 class NewExamScreen extends StatefulWidget {
-  const NewExamScreen({super.key});
+  /// MEBİ / ÖSYM denemesi: soru sayısı, şıklar, yanlış götürme ve dersler hazır gelir.
+  final OfficialExam? official;
+  const NewExamScreen({super.key, this.official});
 
   @override
   State<NewExamScreen> createState() => _NewExamScreenState();
@@ -68,6 +72,13 @@ class _NewExamScreenState extends State<NewExamScreen> {
   @override
   void initState() {
     super.initState();
+    final o = widget.official;
+    if (o != null) {
+      _count = o.questions;
+      _choices = o.choices;
+      _wrongsPerCorrect = o.wrongsPerCorrect;
+      _name.text = o.suggestedName(_date);
+    }
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final classes = StoreScope.of(context).classNames;
       if (classes.isNotEmpty && _classes.isEmpty) setState(() => _classes.add(classes.first));
@@ -95,7 +106,12 @@ class _NewExamScreenState extends State<NewExamScreen> {
   Future<void> _import() async {
     final src = await pickKeySource(context);
     if (src == null || !mounted) return;
-    final r = await importKey(context, src, questions: _count, choices: _choices, booklets: _booklets);
+    final official = widget.official;
+    final r = await importKey(context, src,
+        questions: _count,
+        choices: _choices,
+        booklets: _booklets,
+        sectionSizes: official == null ? null : [for (final p in official.parts) p.$2]);
     if (r == null || !mounted) return;
     setState(() {
       // Belgedeki soru sayısı daha fazlaysa soru sayısını büyütür.
@@ -111,7 +127,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
       for (final q in r.topics.keys) {
         if (q > maxQ) maxQ = q;
       }
-      if (src != KeySource.neticeForm && maxQ > _count) _count = maxQ.clamp(5, 100);
+      if (src != KeySource.neticeForm && official == null && maxQ > _count) _count = maxQ.clamp(5, 100);
       if (r.bookletCount > _booklets) _booklets = r.bookletCount.clamp(1, Exam.maxBooklets);
       for (final e in r.keys.entries) {
         if (e.key >= _booklets) continue;
@@ -203,6 +219,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
           ],
           commonId: commonId,
           numberDigits: 10,
+          sections: widget.official?.sections ?? const [],
         ),
     ];
     for (final e in exams) {
@@ -297,7 +314,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
     final t = Theme.of(context);
     final letterMax = letter(_choices - 1);
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Yeni sınav'))),
+      appBar: AppBar(title: Text(widget.official == null ? tr('Yeni sınav') : tr('MEBİ / ÖSYM denemesi'))),
       bottomNavigationBar: AdBottomBar(page: AdPage.newExam, child: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 12),
@@ -317,7 +334,20 @@ class _NewExamScreenState extends State<NewExamScreen> {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),
           child: ListView(padding: const EdgeInsets.all(20), children: [
+            if (widget.official != null) ...[
+              OfficialExamBanner(exam: widget.official!),
+              const SizedBox(height: 12),
+            ],
             TextField(controller: _name, decoration: InputDecoration(labelText: tr('Sınav adı'), hintText: tr('ör. Fizik Quiz 3'))),
+            if (widget.official == null && officialSourcesFor(StoreScope.of(context).school))
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: TextButton.icon(
+                  onPressed: () => OfficialExamScreen.open(context),
+                  icon: const Icon(Icons.account_balance_rounded, size: 18),
+                  label: Text(tr('MEBİ / ÖSYM denemesi uygula (LGS, TYT, AYT, KPSS)')),
+                ),
+              ),
             const SizedBox(height: 12),
             _classPicker(t),
             const SizedBox(height: 12),
@@ -340,6 +370,9 @@ class _NewExamScreenState extends State<NewExamScreen> {
             ]),
             const SizedBox(height: 20),
             Text(tr('Soru sayısı: {0}', [_count]), style: t.textTheme.titleSmall),
+            if (widget.official != null)
+              Text(tr('Hazır düzen: soru sayısı ve dersler resmî kitapçıktaki gibidir.'), style: t.textTheme.bodySmall)
+            else
             NumberStepper(
               value: _count,
               min: 5,

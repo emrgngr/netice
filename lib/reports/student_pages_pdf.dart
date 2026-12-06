@@ -217,6 +217,14 @@ Future<void> addStudentHistoryPages(
             tr('Güçlü: {0}{1}', [summary.first.key, summary.length > 1 ? tr(' · Geliştirilmeli: {0}', [summary.last.key]) : '']),
             style: pw.TextStyle(fontSize: 8.5, fontWeight: pw.FontWeight.bold),
           ),
+          if (officialSourcesFor(school) && summary.length > 1 && summary.last.value.$1 < 0.5)
+            pw.Padding(
+              padding: const pw.EdgeInsets.only(top: 3),
+              child: pw.Text(
+                tr('Çalışma önerisi: "{0}" konusunu MEB\'in ücretsiz MEBİ platformunda (mebi.eba.gov.tr) tekrar edin.', [summary.last.key]),
+                style: const pw.TextStyle(fontSize: 8),
+              ),
+            ),
         ],
       ],
       k.signatures(),
