@@ -5,6 +5,7 @@ import '../../l10n/l10n.dart';
 import 'bank_widgets.dart';
 import '../theme.dart';
 import '../widgets.dart';
+import '../sheet.dart';
 
 /// Klasör renkleri (sırayla).
 const folderColors = <Color>[
@@ -85,7 +86,7 @@ Future<BankFolder?> createFolder(BuildContext context, FolderKind kind, {String?
 /// Klasörü başka bir klasörün altına ya da en üste taşıma penceresi.
 Future<void> moveFolderTo(BuildContext context, BankFolder f) async {
   final blocked = bank.folderTree(f.id);
-  final r = await showModalBottomSheet<String>(
+  final r = await showSheet<String>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
@@ -202,7 +203,7 @@ Future<bool> moveToFolder(BuildContext context, FolderKind kind, Set<String> ids
     for (final id in ids)
       kind == FolderKind.notes ? bank.noteById(id)?.folderId : bank.questionById(id)?.folderId,
   };
-  final r = await showModalBottomSheet<String>(
+  final r = await showSheet<String>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,

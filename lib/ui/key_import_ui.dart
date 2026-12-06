@@ -14,6 +14,7 @@ import '../l10n/l10n.dart';
 import '../omr/form_layout.dart';
 import '../omr/omr_reader.dart';
 import 'widgets.dart';
+import 'sheet.dart';
 
 /// Yazı tanıma (fotoğraftaki yazıyı okuma) yalnız telefonda var.
 bool get ocrSupported => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
@@ -21,7 +22,7 @@ bool get ocrSupported => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
 enum KeySource { document, gallery, camera, neticeForm }
 
 /// "Görselden veya belgeden oku" seçenekleri.
-Future<KeySource?> pickKeySource(BuildContext context) => showModalBottomSheet<KeySource>(
+Future<KeySource?> pickKeySource(BuildContext context) => showSheet<KeySource>(
       context: context,
       showDragHandle: true,
       builder: (ctx) => SafeArea(
@@ -75,7 +76,7 @@ Future<KeyImport?> importKey(BuildContext context, KeySource src,
         return await _fromNeticeForms(context, questions: questions, choices: choices, booklets: booklets);
     }
   } catch (e) {
-    if (context.mounted) toast(context, tr('Okunamadı: {0}', [e]));
+    if (context.mounted) toast(context, tr('Okunamadı: {0}', [errorText(e)]));
     return null;
   }
 }

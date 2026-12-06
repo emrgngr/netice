@@ -23,6 +23,7 @@ import 'note_screens.dart';
 import 'question_editor_screen.dart';
 import '../ad_slot.dart';
 import '../../core/ads.dart';
+import '../sheet.dart';
 
 /// Kütüphane: soru bankası, konu özetleri / hap bilgiler, kitapçıklar ve analiz.
 class LibraryScreen extends StatefulWidget {
@@ -296,7 +297,7 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
   }
 
   Future<void> _filters() async {
-    final r = await showModalBottomSheet<BankFilter>(
+    final r = await showSheet<BankFilter>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
@@ -329,7 +330,7 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
   Future<void> _bulkEdit() async {
     final subject = TextEditingController(), grade = TextEditingController(), topic = TextEditingController(), tag = TextEditingController();
     Difficulty? d;
-    final ok = await showModalBottomSheet<bool>(
+    final ok = await showSheet<bool>(
       context: context,
       isScrollControlled: true,
       showDragHandle: true,
@@ -1008,7 +1009,7 @@ class _NotesTabState extends State<NotesTab> with _BankListener {
               tooltip: tr('Süzgeç'),
               icon: const Icon(Icons.tune_rounded),
               onPressed: () async {
-                final r = await showModalBottomSheet<BankFilter>(
+                final r = await showSheet<BankFilter>(
                     context: context, isScrollControlled: true, showDragHandle: true, builder: (_) => FilterSheet(initial: _f, notes: true));
                 if (r != null) setState(() => _f = r);
               },

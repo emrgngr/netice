@@ -8,6 +8,7 @@ import 'package:in_app_purchase_storekit/in_app_purchase_storekit.dart';
 import '../bank/ai_questions.dart';
 import 'campaigns.dart';
 import 'device_limit.dart';
+import 'error_text.dart';
 import 'price_increase.dart';
 import 'legal.dart';
 import 'ms_store.dart';
@@ -345,7 +346,7 @@ class ProService {
       }
       return null;
     } catch (e) {
-      return tr('Satın alma başlatılamadı: {0}', [e]);
+      return tr('Satın alma başlatılamadı: {0}', [errorText(e)]);
     }
   }
 
@@ -359,7 +360,7 @@ class ProService {
       await InAppPurchase.instance.restorePurchases();
       return null;
     } catch (e) {
-      return tr('Geri yüklenemedi: {0}', [e]);
+      return tr('Geri yüklenemedi: {0}', [errorText(e)]);
     }
   }
 
@@ -422,7 +423,7 @@ class ProService {
           return tr('Satın alma tamamlanamadı.');
       }
     } catch (e) {
-      return tr('Satın alma başlatılamadı: {0}', [e]);
+      return tr('Satın alma başlatılamadı: {0}', [errorText(e)]);
     }
   }
 
@@ -465,7 +466,7 @@ class ProService {
       if (pro && purchased && !DeviceLimit.instance.blocked) _events.add(tr('Netice Pro etkinleştirildi. Teşekkürler!'));
       return null;
     } catch (e) {
-      return tr('Geri yüklenemedi: {0}', [e]);
+      return tr('Geri yüklenemedi: {0}', [errorText(e)]);
     }
   }
 

@@ -274,7 +274,7 @@ class _StudentBundleScreenState extends State<StudentBundleScreen> {
           ? await buildStudentBundleZip(_data!, order: students, docs: docs, options: opts, onProgress: (a, b) => progress.value = (a, b))
           : await buildStudentBundlePdf(_data!, order: students, docs: docs, options: opts, onProgress: (a, b) => progress.value = (a, b));
     } catch (e) {
-      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [errorText(e)]));
       return null;
     } finally {
       nav.pop();

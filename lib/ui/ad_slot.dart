@@ -15,6 +15,7 @@ import '../l10n/l10n.dart';
 import '../main.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'sheet.dart';
 
 /// Video oynatılabilen platformlar (Windows için video_player_win eklidir).
 bool get adVideoSupported =>
@@ -810,7 +811,7 @@ Future<void> showAdApplicationForm(
   required String email,
   String whatsapp = '',
   String slot = '',
-}) => showModalBottomSheet<void>(
+}) => showSheet<void>(
   context: context,
   isScrollControlled: true,
   showDragHandle: true,

@@ -16,6 +16,7 @@ import 'theme.dart';
 import 'widgets.dart';
 import 'zoom_view.dart';
 import '../l10n/l10n.dart';
+import 'sheet.dart';
 
 /// Okunamayan kâğıtlar ve kâğıdı okutulmayan öğrenciler: sınıf sınıf ya da
 /// ders ders, yatay (kartlar) ya da dikey (liste) görünüm.
@@ -664,7 +665,7 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
 
 /// Kâğıdı okutulmayan öğrencinin ayrıntısı: bilgileri, bu sınavın okunamayan
 /// ve öğrencisi bulunamayan kâğıtları (köprü), elle giriş ve okutma.
-Future<void> showMissingStudent(BuildContext context, Exam exam, Student s) => showModalBottomSheet<void>(
+Future<void> showMissingStudent(BuildContext context, Exam exam, Student s) => showSheet<void>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,

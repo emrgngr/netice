@@ -193,7 +193,7 @@ class _TemplateEditorScreenState extends State<TemplateEditorScreen> {
         if (files.isNotEmpty) bytes = await files.first.readAsBytes();
       }
     } catch (e) {
-      if (mounted) toast(context, tr('Görüntü açılamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Görüntü açılamadı: {0}', [errorText(e)]));
       return;
     }
     if (bytes == null) return;

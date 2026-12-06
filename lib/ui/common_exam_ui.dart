@@ -19,6 +19,7 @@ import 'lan_sync_screen.dart';
 import 'pro_screen.dart';
 import 'report_preview_screen.dart';
 import 'widgets.dart';
+import 'sheet.dart';
 
 /// Dosyayı telefonda paylaşım menüsüyle gönderir, bilgisayarda kaydettirir.
 Future<void> shareOrSaveFile(BuildContext context,
@@ -70,7 +71,7 @@ Future<void> openCommonExamMenu(BuildContext context, Exam exam) async {
   if (!await requirePro(context, ProFeature.commonExam) || !context.mounted) return;
   final store = StoreScope.of(context);
   final group = exam.isCommon ? commonGroups(store)[exam.commonId] ?? [exam] : [exam];
-  final choice = await showModalBottomSheet<String>(
+  final choice = await showSheet<String>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,

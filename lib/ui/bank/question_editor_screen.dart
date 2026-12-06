@@ -11,6 +11,7 @@ import 'image_tools.dart';
 import 'passage_screen.dart';
 import '../ad_slot.dart';
 import '../../core/ads.dart';
+import '../sheet.dart';
 
 /// Soru ekleme / düzenleme.
 class QuestionEditorScreen extends StatefulWidget {
@@ -137,7 +138,7 @@ class _QuestionEditorScreenState extends State<QuestionEditorScreen> {
 
   Future<BankNote?> _pickNote() {
     final notes = [...bank.notes]..sort((a, b) => b.updated.compareTo(a.updated));
-    return showModalBottomSheet<BankNote>(
+    return showSheet<BankNote>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,

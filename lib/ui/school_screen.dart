@@ -13,6 +13,7 @@ import 'widgets.dart';
 import '../l10n/l10n.dart';
 import 'ad_slot.dart';
 import '../core/ads.dart';
+import 'sheet.dart';
 
 /// Kurum ve eğitici bilgileri. Okul, üniversite, polis ve askerî eğitim
 /// kurumları ile kurslar için; tüm PDF rapor ve listelerde resmi yazı başlığı
@@ -142,7 +143,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
   TitleSystem get _titles => TitleSystem.byCode(_system);
 
   /// Gruplu seçenek listesi; seçileni döndürür. Listede olmayan unvan elle yazılabilir.
-  Future<String?> _choose(String title, List<(String, List<String>)> groups) => showModalBottomSheet<String>(
+  Future<String?> _choose(String title, List<(String, List<String>)> groups) => showSheet<String>(
         context: context,
         isScrollControlled: true,
         showDragHandle: true,
@@ -435,7 +436,7 @@ class _SchoolScreenState extends State<SchoolScreen> {
 
   Future<void> _pickPreset() async {
     final list = HeaderPreset.of(_type);
-    final p = await showModalBottomSheet<HeaderPreset>(
+    final p = await showSheet<HeaderPreset>(
       context: context,
       showDragHandle: true,
       isScrollControlled: true,

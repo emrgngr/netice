@@ -20,7 +20,7 @@ import 'section_icons.dart';
 import 'service_cards.dart' show RoundedPanel;
 import 'student_bundle_screen.dart' show renderMarkedSheet;
 import 'theme.dart';
-import 'widgets.dart' show SectionTitle, toast;
+import 'widgets.dart' show SectionTitle, errorText, toast;
 
 /// Okunan formların toplu çıktısı: sınavdan sonra okutulan (işaretli)
 /// kâğıtları birden çok ders ve sınıf için tek PDF'te verir.
@@ -154,7 +154,7 @@ class _MarkedBatchScreenState extends State<MarkedBatchScreen> {
       }
       return Uint8List.fromList(ZipEncoder().encode(archive));
     } catch (e) {
-      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Belgeler hazırlanamadı: {0}', [errorText(e)]));
       return null;
     } finally {
       nav.pop();

@@ -17,6 +17,7 @@ import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'image_tools.dart';
 import 'note_screens.dart';
+import '../sheet.dart';
 export 'note_import.dart' show noteFromDocument;
 
 bool get _mobile => !kIsWeb && (Platform.isAndroid || Platform.isIOS);
@@ -66,7 +67,7 @@ Future<void> importBankExcel(BuildContext context) async {
       ..addNotes(r.notes);
     if (context.mounted) toast(context, tr('{0} soru ve {1} not eklendi.', [r.questions.length, r.notes.length]));
   } catch (e) {
-    if (context.mounted) toast(context, tr('Okunamadı: {0}', [e]));
+    if (context.mounted) toast(context, tr('Okunamadı: {0}', [errorText(e)]));
   }
 }
 
@@ -148,14 +149,26 @@ Future<void> noteFromPhoto(BuildContext context, {NoteKind kind = NoteKind.summa
     }
     if (bytes == null || !context.mounted) return;
     final img = bytes;
+    var ocrFailed = false;
     final (id, text) = await withBusy(context, message: ocrSupported ? tr('Yazı okunuyor…') : null, () async {
       final id = await bank.saveImage(img);
-      return (id, ocrSupported ? await ocrImageBytes(img) : '');
+      var text = '';
+      if (ocrSupported) {
+        // Yazı okunamasa da (el yazısı, bileşen hatası) fotoğraf not olarak eklenir.
+        try {
+          text = await ocrImageBytes(img);
+        } catch (e) {
+          debugPrint('Netice yazı tanıma: $e');
+          ocrFailed = true;
+        }
+      }
+      return (id, text);
     });
     if (!context.mounted) return;
+    if (ocrFailed) toast(context, tr('Fotoğraftaki yazı okunamadı; fotoğraf not olarak eklendi. Metni isterseniz kendiniz yazabilirsiniz.'));
     await NoteEditorScreen.open(context, bank.newNote(kind: kind).copyWith(body: text, imageIds: [id], origin: NoteOrigin.photo));
   } catch (e) {
-    if (context.mounted) toast(context, tr('Açılamadı: {0}', [e]));
+    if (context.mounted) toast(context, tr('Fotoğraf eklenemedi: {0}', [errorText(e)]));
   }
 }
 
@@ -173,7 +186,7 @@ class CropImportScreen extends StatefulWidget {
   /// Kaynağı sorup ekranı açar.
   static Future<void> start(BuildContext context, {CropTarget target = CropTarget.questions}) async {
     final src = _mobile
-        ? await showModalBottomSheet<String>(
+        ? await showSheet<String>(
             context: context,
             showDragHandle: true,
             builder: (ctx) => SafeArea(
@@ -204,7 +217,7 @@ class CropImportScreen extends StatefulWidget {
     } catch (e) {
       if (context.mounted) {
         if (opened) Navigator.pop(context);
-        toast(context, tr('Açılamadı: {0}', [e]));
+        toast(context, tr('Açılamadı: {0}', [errorText(e)]));
       }
     }
   }

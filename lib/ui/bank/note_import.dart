@@ -102,7 +102,7 @@ Future<void> noteFromDocument(BuildContext context, {NoteKind kind = NoteKind.su
     }
     await Navigator.of(context).push(MaterialPageRoute(builder: (_) => DocImportScreen(drafts: drafts, kind: kind)));
   } catch (e) {
-    if (context.mounted) toast(context, tr('Okunamadı: {0}', [e]));
+    if (context.mounted) toast(context, tr('Okunamadı: {0}', [errorText(e)]));
   }
 }
 

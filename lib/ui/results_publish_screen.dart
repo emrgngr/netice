@@ -195,7 +195,7 @@ class _ResultsPublishScreenState extends State<ResultsPublishScreen> {
       _cacheKey = key;
       return _cache;
     } catch (e) {
-      if (mounted) toast(context, tr('Karekodlar hazırlanamadı: {0}', [e]));
+      if (mounted) toast(context, tr('Karekodlar hazırlanamadı: {0}', [errorText(e)]));
       return null;
     } finally {
       nav.pop();

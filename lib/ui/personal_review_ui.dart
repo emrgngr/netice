@@ -10,6 +10,7 @@ import '../reports/review_pdf.dart';
 import 'pro_screen.dart';
 import 'report_preview_screen.dart';
 import 'widgets.dart';
+import 'sheet.dart';
 
 String _safe(String s) => s.replaceAll(RegExp(r'[^\wğüşıöçĞÜŞİÖÇ -]'), '').replaceAll(' ', '_');
 
@@ -37,7 +38,7 @@ Future<void> openPersonalReview(BuildContext context, Exam exam, {String? onlySt
   var optical = false;
   var key = true;
   var seed = 1;
-  final ok = await showModalBottomSheet<bool>(
+  final ok = await showSheet<bool>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,

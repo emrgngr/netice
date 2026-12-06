@@ -64,6 +64,7 @@ import 'video_library_screen.dart';
 import 'why_screen.dart';
 import 'unread_scans.dart';
 import 'widgets.dart';
+import 'sheet.dart';
 
 /// Arama sonucunu açan işlem. [tab] verilirse ana ekranın o sekmesine geçilir.
 typedef SearchTab = void Function(int tab);
@@ -96,7 +97,7 @@ Future<Exam?> _pickExam(BuildContext context) async {
     return null;
   }
   if (exams.length == 1) return exams.first;
-  return showModalBottomSheet<Exam>(
+  return showSheet<Exam>(
     context: context,
     showDragHandle: true,
     isScrollControlled: true,
@@ -127,7 +128,7 @@ Future<String?> _pickClass(BuildContext context) async {
     return null;
   }
   if (classes.length == 1) return classes.first;
-  return showModalBottomSheet<String>(
+  return showSheet<String>(
     context: context,
     showDragHandle: true,
     builder: (ctx) => SafeArea(
@@ -574,7 +575,7 @@ Future<void> openSearchEntry(BuildContext context, SearchEntry e, {SearchTab? on
       await BookletWizardScreen.open(context, booklet: ref as Booklet);
     case SearchKind.help:
       final h = ref as _HelpItem;
-      await showModalBottomSheet<void>(
+      await showSheet<void>(
         context: context,
         showDragHandle: true,
         isScrollControlled: true,

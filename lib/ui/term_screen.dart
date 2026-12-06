@@ -142,7 +142,7 @@ class _TermScreenState extends State<TermScreen> {
               tr('Sayın Velimiz,\n\n{0} adlı öğrencimizin {1} kazanım karnesi ektedir.\nDönem ortalaması: {2} · Sınıf ortalaması: {3}\n\nSaygılarımızla,\n{4}{5}', [r.student.fullName, _term.label, r.grade, fmt1(report.classAverage), store.school.teacher.trim().isEmpty ? tr('Ders öğretmeni') : store.school.teacher.trim(), downloadSignature]),
         );
       } catch (e) {
-        if (context.mounted) toast(context, tr('Karne paylaşılamadı: {0}', [e]));
+        if (context.mounted) toast(context, tr('Karne paylaşılamadı: {0}', [errorText(e)]));
       }
     }
 
