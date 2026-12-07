@@ -118,7 +118,8 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
     colorScheme: scheme,
     fontFamily: font,
     // Rozet ve seri simgeleri (emoji) her platformda renkli görünsün.
-    fontFamilyFallback: const ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji'],
+    // NotoDil: yalnız ekran görüntüsü testlerinde yüklenir (Latin dışı diller); cihazda sistem yazı tipi kullanılır.
+    fontFamilyFallback: const ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', 'NotoDil'],
     scaffoldBackgroundColor: c.bg,
     extensions: [c],
   );

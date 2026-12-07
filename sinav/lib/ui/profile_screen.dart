@@ -6,6 +6,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/badges.dart';
 import '../core/content.dart';
+import 'help_screen.dart';
 import 'day_night.dart';
 import 'exam_picker.dart';
 import 'guide_screens.dart';
@@ -240,6 +241,12 @@ class ProfileScreen extends StatelessWidget {
             value: SinavPro.instance.plan?.title ?? tr('Reklamsız kullanım, daha çok yapay zekâ'),
             onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
           ),
+        ),
+        _Setting(
+          icon: Icons.menu_book_outlined,
+          title: tr('Kullanım kılavuzu'),
+          value: tr('Bölüm bölüm anlatım, videolar, PDF'),
+          onTap: () => HelpScreen.open(context),
         ),
         _Setting(
           icon: Icons.fact_check_outlined,

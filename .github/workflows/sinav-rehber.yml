@@ -1,0 +1,201 @@
+name: Netice Sınav kılavuzu ve rehber videoları (15 dil)
+
+# Her uygulama dili için:
+#   - senaryo çevirisi (tool/sinav_video/senaryo_cevir.py, Claude API; yalnız değişen sahneler)
+#   - uygulamanın o dildeki ekran görüntüleri (sinav/tool/ekranlar_test.dart --dart-define=DIL=<dil>)
+#   - kullanım kılavuzu PDF'i (tool/sinav_kilavuz/kilavuz_pdf.py)
+#   - ElevenLabs seslendirmesi (tool/video/seslendir.py --sinav; önbellek sinav-sesleri[-<dil>] sürümleri)
+#   - 30 sn tanıtım + baştan sona rehber + bölüm bölüm videolar, dikey (9:16) ve yatay (16:9) (tool/sinav_video/tanitim.py)
+# Çıktılar 'sinav-rehber' sürümünde; uygulamanın Yardım ekranı buradan oynatır (sinav/lib/core/guide.dart):
+#   sinav_<dil>_<bölüm>_<dikey|yatay>.mp4   (bölüm: 30sn, rehber, giris, baslarken, calis, ...)
+#   Netice_Sinav_Kilavuzu_<dil>.pdf
+# Çevrilen senaryolar ve arayüz çevirileri sonda aynı dala işlenir.
+# Gerekenler: ANTHROPIC_API_KEY, ELEVENLABS_API_KEY (isteğe bağlı ELEVENLABS_VOICE_ID değişkeni).
+on:
+  workflow_dispatch:
+    inputs:
+      diller:
+        description: 'Diller (boşlukla, ör. "tr en de") ya da hepsi'
+        default: 'hepsi'
+      video:
+        description: 'Videolar da üretilsin mi (hayır: yalnız PDF)'
+        default: 'evet'
+  # Dal itmesinde çalışır (ana dala birleşince yeniden üretilmez; sürüm dosyaları kalıcıdır).
+  push:
+    branches: ['claude/**']
+    paths: ['tool/sinav_kilavuz/**', '.github/workflows/sinav-rehber.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sinav-rehber-${{ github.ref }}
+  # Yarıda kesilen seslendirme boşa ücret demek: çalışan iş bitirilir.
+  cancel-in-progress: false
+
+jobs:
+  hazirla:
+    runs-on: ubuntu-latest
+    outputs:
+      diller: ${{ steps.d.outputs.diller }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - id: d
+        run: |
+          d="${{ inputs.diller || 'hepsi' }}"
+          [ "$d" = "hepsi" ] && d="tr en de fr es it pt ru ar az zh ja ko hi id"
+          echo "diller=$(printf '%s\n' $d | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
+      - name: Sürüm
+        run: |
+          gh release view sinav-rehber -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || \
+            gh release create sinav-rehber -R "$GITHUB_REPOSITORY" --title "Netice Sınav kılavuzu ve rehber videoları" \
+              --notes "15 dilde kullanım kılavuzu (PDF) ve seslendirilmiş rehber videoları, dikey (9:16) ve yatay (16:9). Uygulamanın Yardım ekranı buradan oynatır (.github/workflows/sinav-rehber.yml)." \
+              --prerelease --target "${{ github.sha }}"
+
+  dil:
+    needs: hazirla
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        dil: ${{ fromJSON(needs.hazirla.outputs.diller) }}
+    env:
+      DIL: ${{ matrix.dil }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - name: Araçlar
+        run: |
+          for i in 1 2 3 4 5; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg libraqm0 fonts-noto-color-emoji >/dev/null && break
+            sleep $((i*20))
+          done
+          pip install --quiet pillow numpy anthropic fonttools reportlab arabic_reshaper python-bidi uharfbuzz
+      - name: Senaryo çevirisi
+        if: matrix.dil != 'tr'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CEVIRI_MODEL: ${{ vars.SENARYO_MODEL }}
+        run: python3 tool/sinav_video/senaryo_cevir.py "$DIL"
+      - name: Arayüz çevirisi (eksikler)
+        if: matrix.dil != 'tr'
+        working-directory: sinav
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CEVIRI_MODEL: ${{ vars.CEVIRI_MODEL }}
+        run: |
+          python3 tool/l10n/collect.py
+          python3 tool/l10n/cevir.py "$DIL"
+      - uses: actions/upload-artifact@v5
+        if: matrix.dil != 'tr'
+        with:
+          name: ceviri-${{ matrix.dil }}
+          path: |
+            tool/sinav_video/senaryo_${{ matrix.dil }}.json
+            sinav/assets/l10n/${{ matrix.dil }}.json
+      - name: Ekran görüntüleri
+        working-directory: sinav
+        run: |
+          flutter pub get
+          flutter test tool/ekranlar_test.dart --dart-define=DIL=$DIL
+      - name: Kılavuz PDF
+        run: |
+          mkdir -p build/sinav_rehber
+          python3 tool/sinav_kilavuz/kilavuz_pdf.py "$DIL" "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf"
+          for i in 1 2 3 4; do gh release upload sinav-rehber "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf" --clobber && break; sleep $((i*15)); done
+      - name: Seslendirme
+        id: ses
+        if: inputs.video != 'hayır'
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: |
+          B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
+          mkdir -p build/video
+          curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")" || echo "müzik indirilemedi, müziksiz"
+          set +e
+          python3 tool/video/seslendir.py "$DIL" --sinav
+          k=$?
+          set -e
+          if [ $k = 3 ]; then
+            echo "::warning::$DIL: ElevenLabs kredisi yetmedi; bu dilin videoları üretilmedi (PDF hazır)."
+            echo "tamam=hayir" >> "$GITHUB_OUTPUT"
+          elif [ $k != 0 ]; then
+            exit $k
+          else
+            echo "tamam=evet" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Videolar
+        if: steps.ses.outputs.tamam == 'evet'
+        run: |
+          E=sinav/build/ekranlar; [ "$DIL" = tr ] || E=sinav/build/ekranlar/$DIL
+          for c in mobil masaustu; do
+            python3 tool/sinav_video/tanitim.py kisa --dil=$DIL --cihaz=$c --ekranlar=$E
+            python3 tool/sinav_video/tanitim.py detay --dil=$DIL --cihaz=$c --ekranlar=$E
+          done
+      - name: Sürüme yükle
+        if: steps.ses.outputs.tamam == 'evet'
+        run: |
+          d=build/sinav_video; o=build/sinav_rehber/video; mkdir -p $o
+          for c in mobil masaustu; do
+            [ $c = mobil ] && yon=dikey || yon=yatay
+            cp $d/$c/netice_sinav_30sn_$yon.mp4 $o/sinav_${DIL}_30sn_$yon.mp4
+            cp $d/$c/netice_sinav_tanitim_detayli_$yon.mp4 $o/sinav_${DIL}_rehber_$yon.mp4
+            cp $d/$c/youtube_bolum_zamanlari.txt $o/sinav_${DIL}_youtube_bolumleri_$yon.txt
+            for f in $d/$c/bolumler/netice_sinav_*_$yon.mp4; do
+              b=$(basename "$f" _$yon.mp4); b=${b#netice_sinav_}; id=${b#*_}
+              cp "$f" "$o/sinav_${DIL}_${id}_$yon.mp4"
+            done
+          done
+          ls -la $o
+          for f in $o/*; do
+            for i in 1 2 3 4; do gh release upload sinav-rehber "$f" --clobber && break; sleep $((i*15)); done
+          done
+          echo "**$DIL**: $(ls $o/*.mp4 | wc -l) video, $(du -sh $o | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
+
+  isle:
+    needs: dil
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          path: /tmp/parcalar
+          pattern: ceviri-*
+      - name: Çevirileri dala işle
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          B="${GITHUB_REF#refs/heads/}"
+          # Aynı anda sinav-ceviri.yml de çeviri işleyebilir: daldaki son hâl alınır, yalnız eksik metinler eklenir.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$B" && git reset -q --hard "origin/$B"
+            python3 - <<'PY'
+          import glob, json, os, shutil
+          for d in glob.glob('/tmp/parcalar/ceviri-*'):
+              for f in glob.glob(f'{d}/tool/sinav_video/senaryo_*.json'):
+                  shutil.copy(f, 'tool/sinav_video/')
+              for f in glob.glob(f'{d}/sinav/assets/l10n/*.json'):
+                  hedef = f'sinav/assets/l10n/{os.path.basename(f)}'
+                  eski = json.load(open(hedef, encoding='utf-8')) if os.path.exists(hedef) else {}
+                  yeni = json.load(open(f, encoding='utf-8'))
+                  for k, v in yeni.items():
+                      eski.setdefault(k, v)
+                  json.dump(dict(sorted(eski.items())), open(hedef, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+          PY
+            git add tool/sinav_video sinav/assets/l10n
+            git diff --cached --quiet && { echo "Değişiklik yok"; exit 0; }
+            git commit -q -m "Netice Sınav: rehber senaryosu ve arayüz çevirileri"
+            git push -q origin "HEAD:$B" && exit 0
+            sleep $((i*15))
+          done
+          exit 1

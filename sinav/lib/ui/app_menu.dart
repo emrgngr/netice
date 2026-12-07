@@ -28,6 +28,7 @@ import 'exam_picker.dart';
 import 'focus_screen.dart';
 import 'guide_screens.dart';
 import 'hap_screen.dart';
+import 'help_screen.dart';
 import 'library_screen.dart';
 import 'mevzuat_screen.dart';
 import 'pro_screen.dart';
@@ -151,6 +152,10 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.local_fire_department_outlined, tr('Seri kartı'), tr('Serini hikâyende paylaş'), (c) => ShareCardScreen.open(c, ShareKind.streak)),
     ]),
     MenuGroup(Icons.tune_rounded, tr('Ayarlar ve yardım'), [
+      MenuEntry(Icons.menu_book_outlined, tr('Kullanım kılavuzu'), tr('Bölüm bölüm anlatım, PDF ve sık sorulanlar'), (c) => HelpScreen.open(c),
+          keywords: 'yardım kılavuz nasıl kullanılır pdf sss destek'),
+      MenuEntry(Icons.play_circle_outline_rounded, tr('Video rehber'), tr('Her bölüm için sesli video; indir ve paylaş'), (c) => HelpScreen.open(c, tab: 1),
+          keywords: 'video izle tanıtım rehber paylaş instagram youtube'),
       MenuEntry(Icons.workspace_premium_outlined, tr('Netice Sınav Pro'), tr('Reklamsız, daha çok yapay zekâ, stüdyo sesli podcast'), _to(const ProScreen()),
           keywords: 'pro abonelik reklamsız satın'),
       MenuEntry(Icons.text_fields_rounded, tr('Okuma ve ses'), tr('Yazı tipi, satır aralığı, okuma hızı'), _to(const ReadingSettingsScreen()),

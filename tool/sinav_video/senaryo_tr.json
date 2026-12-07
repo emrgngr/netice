@@ -1463,6 +1463,130 @@
    ]
   },
   {
+   "id": "araclar",
+   "baslik": "Puan hesaplama ve araçlar",
+   "sahneler": [
+    {
+     "id": "d_puan",
+     "tur": "ekran",
+     "ekran": "tel_41_puan_hesaplama",
+     "baslik": "Puan hesaplama",
+     "metin": "Puan hesaplamada doğru ve yanlış sayılarını yazarsın ya da son denemeni tek dokunuşla getirirsin. Tahmini puanın hemen çıkar; istersen kendine bir hedef puan koyarsın.",
+     "ekran_pc": "pc_41_puan_hesaplama"
+    },
+    {
+     "id": "d_cevap",
+     "tur": "ekran",
+     "ekran": "tel_42_cevap_kontrolu",
+     "baslik": "Sınavdan sonra cevap kontrolü",
+     "metin": "Sınavdan sonra cevap anahtarı yayımlanınca kendi cevaplarını harf harf yazarsın. Doğru, yanlış, net ve tahmini puanın anında hesaplanır."
+    },
+    {
+     "id": "d_kelime",
+     "tur": "ekran",
+     "ekran": "tel_46_kelime_oyunlari",
+     "baslik": "Kelime oyunları",
+     "metin": "Dil sınavına hazırlanıyorsan kelime oyunlarıyla akademik kelimeleri eşleştirir, hızlı seçimle pekiştirir ve okunuşlarını dinlersin."
+    },
+    {
+     "id": "d_fethet",
+     "tur": "ekran",
+     "ekran": "tel_45_konu_haritasi",
+     "baslik": "Konu haritası ve hap koleksiyonu",
+     "metin": "Konu haritasında her konuyu bitirdikçe bir bölgeyi fethedersin. Hap koleksiyonunda çalıştığın kartlar birikir; nadir parlak kartları bulmaya çalış.",
+     "ekran_pc": "pc_45_konu_haritasi",
+     "ekran2": "tel_44_hap_koleksiyonu",
+     "ekran2_pc": "pc_44_hap_koleksiyonu"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "baslik": "Yapay zekâ yardımcıları",
+   "sahneler": [
+    {
+     "id": "d_yz_acikla",
+     "tur": "ekran",
+     "ekran": "tel_51_yanlisimi_acikla",
+     "baslik": "Yanlışımı açıkla",
+     "metin": "Yanlış yaptığın bir soruda Yanlışımı açıkla dersin. Yapay zekâ çözümü adım adım anlatır, seçtiğin şıkkın neden yanlış olduğunu söyler ve akılda kalacak kısa bir kural verir."
+    },
+    {
+     "id": "d_yz_foto",
+     "tur": "ekran",
+     "ekran": "tel_53_fotograftan_soru",
+     "baslik": "Fotoğraftan soru",
+     "metin": "Çözemediğin bir sorunun fotoğrafını çekersin ya da galeriden seçersin; çözümü adım adım anlatılır."
+    },
+    {
+     "id": "d_yz_plan",
+     "tur": "ekran",
+     "ekran": "tel_52_haftalik_plan",
+     "baslik": "Sana özel haftalık plan",
+     "metin": "Haftalık plan, zayıf konularına ve sınavına kalan güne göre yedi günlük bir çalışma programı hazırlar. Yapay zekâ özellikleri için internet gerekir.",
+     "ekran_pc": "pc_52_haftalik_plan"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "baslik": "Lig, Türkiye geneli deneme ve gruplar",
+   "sahneler": [
+    {
+     "id": "d_lig",
+     "tur": "ekran",
+     "ekran": "tel_61_lig",
+     "baslik": "Haftalık lig",
+     "metin": "Haftalık ligde otuz kişiyle yarışırsın. Çalıştıkça puanın artar; hafta sonunda üst sıradakiler bir üst lige çıkar.",
+     "ekran_pc": "pc_61_lig"
+    },
+    {
+     "id": "d_turkiye",
+     "tur": "ekran",
+     "ekran": "tel_62_turkiye_geneli",
+     "baslik": "Türkiye geneli deneme",
+     "metin": "Her hafta herkes aynı denemeyi çözer. Deneme bitince gerçek sıralamanı ve yüzdelik dilimini görürsün."
+    },
+    {
+     "id": "d_grup",
+     "tur": "ekran",
+     "ekran": "tel_63_ogretmen_panosu",
+     "baslik": "Sınıf ve kurs grupları",
+     "metin": "Öğretmenin bir grup kurar ve kodu sınıfla paylaşır; sen kodla katılırsın. Öğretmen panosunda ödevler ve sınıfın ilerlemesi görünür. Toplulukta yalnız takma adın görünür.",
+     "ekran_pc": "pc_63_ogretmen_panosu"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "Ayarlar, okuma ve paylaşım",
+   "sahneler": [
+    {
+     "id": "d_okuma",
+     "tur": "ekran",
+     "ekran": "tel_49_okuma_ses",
+     "baslik": "Okuma ve ses",
+     "metin": "Okuma ve ses bölümünde okumayı kolaylaştıran yazı tiplerinden birini seçer, yazı boyutunu ve satır aralığını ayarlarsın. Menüler on beş dilde; görünümü gündüz, gece ya da otomatik yaparsın."
+    },
+    {
+     "id": "d_paylas",
+     "tur": "ekran",
+     "ekran": "tel_47_sonuc_karti",
+     "baslik": "Sonuç kartı ve haftalık özet",
+     "metin": "Deneme sonucunu şık bir kart olarak paylaşırsın. Haftalık özetini de veline ya da öğretmenine tek dokunuşla gönderirsin.",
+     "ekran2": "tel_48_haftalik_ozet"
+    },
+    {
+     "id": "d_yardim",
+     "tur": "ekran",
+     "ekran": "tel_90_kilavuz",
+     "baslik": "Kılavuz ve video rehber",
+     "metin": "Takıldığın her yerde menüdeki Kullanım kılavuzu yanında. Her bölümün sesli videosu var; videoları indirip paylaşabilir, kılavuzu PDF olarak yazdırabilirsin.",
+     "ekran_pc": "pc_90_kilavuz"
+    }
+   ]
+  },
+  {
    "id": "kapanis",
    "baslik": "Hemen başla",
    "sahneler": [
@@ -1473,5 +1597,17 @@
     }
    ]
   }
- ]
+ ],
+ "_ui": {
+  "bolum": "BÖLÜM {0}",
+  "kapak_alt": "Tanıtım ve kullanım rehberi",
+  "kapak_rozet": "15.800+ ÖZGÜN SORU",
+  "slogan": "Oku. Çöz. Neticeyi gör.",
+  "maddeler": [
+   "Ücretsiz indir",
+   "Hesap gerekmez",
+   "Verilerin cihazında"
+  ],
+  "_not": "bolum: {0} bölüm numarasıdır."
+ }
 }
