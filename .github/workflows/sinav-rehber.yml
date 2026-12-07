@@ -126,23 +126,24 @@ jobs:
           k=$?
           set -e
           if [ $k = 3 ]; then
-            echo "::warning::$DIL: ElevenLabs kredisi yetmedi; bu dilin videoları üretilmedi (PDF hazır)."
-            echo "tamam=hayir" >> "$GITHUB_OUTPUT"
+            echo "::warning::$DIL: ElevenLabs kredisi yetmedi; videolar müzikli ve altyazılı (anlatımsız) üretiliyor. Kredi eklenince iş yeniden çalıştırılırsa sesli sürümler bunların yerine geçer."
+            echo "tamam=sessiz" >> "$GITHUB_OUTPUT"
           elif [ $k != 0 ]; then
             exit $k
           else
             echo "tamam=evet" >> "$GITHUB_OUTPUT"
           fi
       - name: Videolar
-        if: steps.ses.outputs.tamam == 'evet'
+        if: steps.ses.outputs.tamam == 'evet' || steps.ses.outputs.tamam == 'sessiz'
         run: |
           E=sinav/build/ekranlar; [ "$DIL" = tr ] || E=sinav/build/ekranlar/$DIL
+          S=""; [ "${{ steps.ses.outputs.tamam }}" = sessiz ] && S=--sessiz
           for c in mobil masaustu; do
-            python3 tool/sinav_video/tanitim.py kisa --dil=$DIL --cihaz=$c --ekranlar=$E
-            python3 tool/sinav_video/tanitim.py detay --dil=$DIL --cihaz=$c --ekranlar=$E
+            python3 tool/sinav_video/tanitim.py kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
+            python3 tool/sinav_video/tanitim.py detay --dil=$DIL --cihaz=$c --ekranlar=$E $S
           done
       - name: Sürüme yükle
-        if: steps.ses.outputs.tamam == 'evet'
+        if: steps.ses.outputs.tamam == 'evet' || steps.ses.outputs.tamam == 'sessiz'
         run: |
           d=build/sinav_video; o=build/sinav_rehber/video; mkdir -p $o
           for c in mobil masaustu; do
@@ -159,7 +160,7 @@ jobs:
           for f in $o/*; do
             for i in 1 2 3 4; do gh release upload sinav-rehber "$f" --clobber && break; sleep $((i*15)); done
           done
-          echo "**$DIL**: $(ls $o/*.mp4 | wc -l) video, $(du -sh $o | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
+          echo "**$DIL** (${{ steps.ses.outputs.tamam }}): $(ls $o/*.mp4 | wc -l) video, $(du -sh $o | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
 
   isle:
     needs: dil

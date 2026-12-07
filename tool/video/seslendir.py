@@ -40,9 +40,13 @@ def api(path, body=None):
             if e.code not in (429, 500, 502, 503, 504) or attempt == 7:
                 # 401 çoğunlukla kredi bitti (quota_exceeded) demektir; nedeni yazdır.
                 try:
-                    print('ElevenLabs yanıtı:', e.read().decode()[:400])
+                    body = e.read().decode()[:400]
                 except Exception:  # noqa: BLE001
-                    pass
+                    body = ''
+                print('ElevenLabs yanıtı:', body)
+                # Kredi bitti: 3 koduyla çıkılır (iş akışı sesli videoyu atlar ya da sessiz üretir).
+                if 'quota_exceeded' in body:
+                    sys.exit(3)
                 raise
             wait = 5 * (attempt + 1)
             print(f'ElevenLabs {e.code}, {wait} sn sonra yeniden deneniyor')
