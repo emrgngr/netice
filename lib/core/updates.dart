@@ -50,6 +50,11 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.22', [
+        ReleaseItem(tr('Konudan sınava: konu seç, yapay zekâ kaynakçalı ders notunu senin adınla hazırlasın; nottan sınav tarzında sorular, kitapçık, optik form, okuma ve analiz tek akışta.')),
+        ReleaseItem(tr('Soru tarzı: 40 hazır sınav tarzı ya da kendi tarzın (Tarzlarım); gerektiğinde şekilli sorular.')),
+        ReleaseItem(tr('Kılavuz, videolar ve Netice Akademi yeni özelliklerle güncellendi; eksik çeviriler tamamlandı.')),
+      ]),
       ReleaseNote('1.0.21', [
         ReleaseItem(tr('MEBİ / ÖSYM denemesi: LGS, TYT, AYT, YDT ve KPSS için hazır düzenler; resmî kitapçığı indirip Netice formuyla okut, bölüm bölüm rapor al.')),
         ReleaseItem(tr('Tek optik formda 160 soruya kadar: TYT ve KPSS (120 soru) ile tüm AYT (160 soru) artık tek kâğıtta.')),
