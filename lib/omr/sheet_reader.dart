@@ -171,6 +171,7 @@ OmrResult _withMarkers(OmrResult r, List<Pt> markers) => OmrResult(
       markers: markers,
       code: r.code,
       booklet: r.booklet,
+      bookletIssue: r.bookletIssue,
       numberPattern: r.numberPattern,
       mini: r.mini,
       name: r.name,

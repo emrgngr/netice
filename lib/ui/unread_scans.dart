@@ -10,6 +10,7 @@ import '../core/store.dart' show AppStore, ScanStatus, layoutFor, mixedSpecFor;
 import '../main.dart';
 import '../omr/form_layout.dart';
 import '../omr/omr_reader.dart';
+import '../omr/scan_diagnosis.dart';
 import '../omr/sheet_reader.dart';
 import 'bulk_scan_ui.dart' show startExamScan;
 import 'theme.dart';
@@ -43,8 +44,54 @@ class UnreadScansScreen extends StatefulWidget {
   return (store.unreadScans.where((u) => live.contains(u.examId)).length, missing);
 }
 
+/// Okunamayan kâğıdın asıl nedeni (eski kayıtlarda hata metninden).
+ScanCause causeOf(UnreadScan u) => ScanCause.from(u.cause, u.reason);
+
+/// Nedenin simgesi.
+IconData causeIcon(ScanCause c) => switch (c) {
+      ScanCause.blank => Icons.crop_portrait_rounded,
+      ScanCause.lowRes => Icons.photo_size_select_small_rounded,
+      ScanCause.tooDark => Icons.dark_mode_outlined,
+      ScanCause.faint => Icons.opacity_rounded,
+      ScanCause.glare => Icons.wb_sunny_outlined,
+      ScanCause.blurry => Icons.blur_on_rounded,
+      ScanCause.cornersMissing => Icons.crop_free_rounded,
+      ScanCause.cornersUnclear => Icons.fit_screen_rounded,
+      ScanCause.noPaper => Icons.layers_clear_outlined,
+      ScanCause.answerBox => Icons.crop_square_rounded,
+      ScanCause.fileError => Icons.broken_image_outlined,
+      ScanCause.other => Icons.help_outline_rounded,
+    };
+
+/// Nedenin açıklaması ve çözüm önerileri (madde madde).
+class CauseHelp extends StatelessWidget {
+  final ScanCause cause;
+  const CauseHelp({super.key, required this.cause});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Text(tr(cause.why), style: t.textTheme.bodySmall),
+      const SizedBox(height: 6),
+      for (final f in cause.fixes)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 3),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Icon(Icons.check_circle_outline_rounded, size: 16, color: NColors.readable(NColors.emerald, dark: t.brightness == Brightness.dark)),
+            const SizedBox(width: 6),
+            Expanded(child: Text(tr(f), style: t.textTheme.bodySmall)),
+          ]),
+        ),
+    ]);
+  }
+}
+
 class _UnreadScansScreenState extends State<UnreadScansScreen> {
   bool _byClass = true;
+
+  /// Yalnız bu nedenle okunamayanlar (null = hepsi).
+  ScanCause? _cause;
 
   @override
   void initState() {
@@ -120,6 +167,13 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
     }
     final (unread, missing) = unreadCounts(store);
     final allUnread = [for (final e in exams) ...store.unreadOf(e)];
+    // Nedenlere göre özet (en sık önce).
+    final byCause = <ScanCause, int>{};
+    for (final u in allUnread) {
+      byCause.update(causeOf(u), (n) => n + 1, ifAbsent: () => 1);
+    }
+    final causes = byCause.keys.toList()..sort((a, b) => byCause[b]!.compareTo(byCause[a]!));
+    final cause = byCause.containsKey(_cause) ? _cause : null;
 
     return Scaffold(
       appBar: AppBar(title: Text(tr('Okunamayan kâğıtlar'))),
@@ -162,16 +216,50 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
         ]),
         if (_show != 2 && allUnread.isNotEmpty) ...[
           const SizedBox(height: 10),
+          Card(
+            margin: EdgeInsets.zero,
+            color: NColors.coral.withValues(alpha: 0.07),
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Neden okunamadı?'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+                const SizedBox(height: 8),
+                Wrap(spacing: 6, runSpacing: 6, children: [
+                  ChoiceChip(
+                    label: Text(tr('Tüm nedenler ({0})', [allUnread.length])),
+                    selected: cause == null,
+                    showCheckmark: false,
+                    onSelected: (_) => setState(() => _cause = null),
+                  ),
+                  for (final c in causes)
+                    ChoiceChip(
+                      avatar: Icon(causeIcon(c), size: 18),
+                      label: Text('${tr(c.title)} (${byCause[c]})'),
+                      selected: cause == c,
+                      showCheckmark: false,
+                      onSelected: (_) => setState(() => _cause = cause == c ? null : c),
+                    ),
+                ]),
+                if (cause != null || causes.length == 1) ...[
+                  const SizedBox(height: 10),
+                  CauseHelp(cause: cause ?? causes.first),
+                ],
+              ]),
+            ),
+          ),
+          const SizedBox(height: 10),
           Align(
             alignment: AlignmentDirectional.centerStart,
             child: OutlinedButton.icon(
-              onPressed: _rereading != null ? null : () => _rereadAll(allUnread),
+              onPressed: _rereading != null
+                  ? null
+                  : () => _rereadAll([for (final u in allUnread) if (cause == null || causeOf(u) == cause) u]),
               icon: _rereading != null
                   ? const SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2))
                   : const Icon(Icons.refresh_rounded),
               label: Text(_rereading != null
                   ? tr('Yeniden okunuyor… {0} / {1}', [_rereading!.$1, _rereading!.$2])
-                  : tr('Tümünü yeniden oku ({0})', [allUnread.length])),
+                  : tr('Tümünü yeniden oku ({0})', [cause == null ? allUnread.length : byCause[cause]])),
             ),
           ),
         ],
@@ -192,6 +280,7 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
             byClass: _byClass,
             grid: grid,
             show: _show,
+            cause: cause,
             initiallyExpanded: i == 0 || keys.length <= 3 || focus != null,
           ),
       ]),
@@ -216,8 +305,15 @@ class _Group extends StatelessWidget {
   final List<Exam> exams;
   final bool byClass, grid, initiallyExpanded;
   final int show;
+  final ScanCause? cause;
   const _Group(
-      {required this.title, required this.exams, required this.byClass, required this.grid, required this.show, required this.initiallyExpanded});
+      {required this.title,
+      required this.exams,
+      required this.byClass,
+      required this.grid,
+      required this.show,
+      this.cause,
+      required this.initiallyExpanded});
 
   @override
   Widget build(BuildContext context) {
@@ -246,7 +342,7 @@ class _Group extends StatelessWidget {
         ].join(' · ')),
         childrenPadding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
         expandedCrossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [for (final e in exams) _ExamBlock(exam: e, byClass: byClass, grid: grid, show: show)],
+        children: [for (final e in exams) _ExamBlock(exam: e, byClass: byClass, grid: grid, show: show, cause: cause)],
       ),
     );
   }
@@ -256,13 +352,16 @@ class _ExamBlock extends StatelessWidget {
   final Exam exam;
   final bool byClass, grid;
   final int show;
-  const _ExamBlock({required this.exam, required this.byClass, required this.grid, required this.show});
+  final ScanCause? cause;
+  const _ExamBlock({required this.exam, required this.byClass, required this.grid, required this.show, this.cause});
 
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final t = Theme.of(context);
-    final scans = show == 2 ? const <UnreadScan>[] : store.unreadOf(exam).reversed.toList();
+    final scans = show == 2
+        ? const <UnreadScan>[]
+        : [for (final u in store.unreadOf(exam).reversed) if (cause == null || causeOf(u) == cause) u];
     final missing = show == 1 || store.sheetsOf(exam.id).isEmpty ? const <Student>[] : store.missingStudents(exam);
     if (scans.isEmpty && missing.isEmpty) return const SizedBox.shrink();
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.62);
@@ -387,8 +486,14 @@ class UnreadThumb extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(8, 6, 8, 8),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(scan.source, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
-                Text(scan.region ?? tr(scan.reason),
-                    maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall),
+                Row(children: [
+                  Icon(causeIcon(causeOf(scan)), size: 14, color: NColors.readable(NColors.coral, dark: t.brightness == Brightness.dark)),
+                  const SizedBox(width: 4),
+                  Expanded(
+                    child: Text(tr(causeOf(scan).title),
+                        maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600)),
+                  ),
+                ]),
               ]),
             ),
           ]),
@@ -413,7 +518,7 @@ class UnreadTile extends StatelessWidget {
           child: SizedBox(width: 44, height: 58, child: UnreadImage(scan: scan)),
         ),
         title: Text(scan.source, maxLines: 1, overflow: TextOverflow.ellipsis),
-        subtitle: Text('${tr(scan.reason)} · ${L10n.date(scan.time)} ${_hm(scan.time)}', maxLines: 2, overflow: TextOverflow.ellipsis),
+        subtitle: Text('${tr(causeOf(scan).title)} · ${L10n.date(scan.time)} ${_hm(scan.time)}', maxLines: 2, overflow: TextOverflow.ellipsis),
         trailing: const Icon(Icons.chevron_right_rounded),
         onTap: () => UnreadScanScreen.open(context, scan, studentId: studentId),
       );
@@ -594,12 +699,29 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
       Card(
         color: NColors.coral.withValues(alpha: 0.10),
         child: ListTile(
-          leading: const Icon(Icons.error_outline_rounded, color: NColors.coral),
-          title: Text(tr(s.reason), style: const TextStyle(fontWeight: FontWeight.w700)),
-          subtitle: Text([if (s.region != null) tr('Okunamayan bölge: {0}', [s.region]), s.source, '${L10n.date(s.time)} ${_hm(s.time)}'].join('\n')),
+          leading: Icon(causeIcon(causeOf(s)), color: NColors.coral),
+          title: Text(tr(causeOf(s).title), style: const TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: Text([
+            tr(causeOf(s).why),
+            if (s.region != null) tr('Okunamayan bölge: {0}', [s.region]),
+            s.source,
+            '${L10n.date(s.time)} ${_hm(s.time)}',
+          ].join('\n')),
           isThreeLine: true,
         ),
       ),
+      const SizedBox(height: 8),
+      Text(tr('Nasıl düzelir?'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+      const SizedBox(height: 4),
+      for (final f in causeOf(s).fixes)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 3),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Icon(Icons.check_circle_outline_rounded, size: 16, color: NColors.readable(NColors.emerald, dark: t.brightness == Brightness.dark)),
+            const SizedBox(width: 6),
+            Expanded(child: Text(tr(f), style: t.textTheme.bodySmall)),
+          ]),
+        ),
       const SizedBox(height: 4),
       ListTile(
         contentPadding: EdgeInsets.zero,

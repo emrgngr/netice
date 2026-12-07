@@ -130,6 +130,11 @@ class OmrResult {
   /// Öğrencinin işaretlediği kitapçık (0 = A, 1 = B, 2 = C…); işaret yoksa null.
   final int? booklet;
 
+  /// Formda kitapçık alanı var ama tek bir işaret okunamadıysa nedeni:
+  /// 'blank' (boş), 'multiple' (birden çok harf), 'unclear' (silik / yarım
+  /// silinmiş). Kitapçık okunduysa ya da alan yoksa null.
+  final String? bookletIssue;
+
   /// Çeyrek A4 kısa quiz formundan mı okundu?
   final bool mini;
 
@@ -159,6 +164,7 @@ class OmrResult {
     required this.markers,
     this.code,
     this.booklet,
+    this.bookletIssue,
     this.numberPattern,
     this.mini = false,
     this.name,
@@ -275,9 +281,14 @@ class OmrReader {
 
     // Kitapçık türü.
     int? booklet;
+    String? bookletIssue;
     if (layout.hasBooklets) {
       final a = classify([for (var k = 0; k < layout.booklets; k++) fillAt(layout.bookletBubble(k), layout.bookletR)]);
-      if (a.state == MarkState.filled && a.marked.length == 1) booklet = a.marked.first;
+      if (a.state == MarkState.filled && a.marked.length == 1) {
+        booklet = a.marked.first;
+      } else {
+        bookletIssue = bookletIssueOf(a.state);
+      }
     }
 
     // Kimlik bilgili formun ızgaraları (ad soyad, sınıf/şube, kimlik no).
@@ -349,6 +360,7 @@ class OmrReader {
       markers: markers,
       code: FormCode.decode(bits),
       booklet: booklet,
+      bookletIssue: bookletIssue,
       mini: layout.mini,
       name: name,
       fields: fields,
@@ -907,3 +919,10 @@ class MarkerBlob {
 }
 
 const _digits = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
+
+/// Kitapçık alanının okunamama nedeni ([OmrResult.bookletIssue]).
+String bookletIssueOf(MarkState state) => switch (state) {
+      MarkState.multiple => 'multiple',
+      MarkState.uncertain => 'unclear',
+      _ => 'blank',
+    };

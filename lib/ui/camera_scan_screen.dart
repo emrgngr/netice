@@ -18,7 +18,7 @@ import '../omr/serial_scanner.dart';
 import 'bulk_scan_ui.dart';
 import 'scan_feedback.dart';
 import 'exam_screen.dart';
-import 'review_screen.dart' show autoMatchNote, unmatchedReason;
+import 'review_screen.dart' show autoMatchNote, bookletIssueText, unmatchedReason;
 import 'rate_share.dart';
 import 'scan_screen.dart';
 import 'theme.dart';
@@ -726,7 +726,8 @@ class _LastCard extends StatelessWidget {
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(color: Color(0xFF047857), fontWeight: FontWeight.w600))
             else if (warn)
-              Text(tr('Kontrol gerekiyor'), style: TextStyle(color: Color(0xFFB7791F), fontWeight: FontWeight.w600))
+              Text(bookletIssueText(sheet) ?? tr('Kontrol gerekiyor'),
+                  maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(color: Color(0xFFB7791F), fontWeight: FontWeight.w600))
             else
               Theme(data: NTheme.light(), child: DybText(r.correct, r.wrong, r.blank)),
           ]),

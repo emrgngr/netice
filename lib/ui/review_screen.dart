@@ -2,9 +2,11 @@ import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import '../core/models.dart';
+import '../core/scoring.dart';
 import '../core/store.dart' show AppStore;
 import '../main.dart';
 import 'bulk_scan_ui.dart';
+import 'sheet_image_screen.dart' show openSheetImage;
 import 'theme.dart';
 import 'unread_scans.dart' show SheetQuestionPreview;
 import 'widgets.dart';
@@ -207,6 +209,8 @@ class _ReviewCardState extends State<_ReviewCard> {
       ]);
     }
 
+    if (sheet.bookletIssue != null) return _BookletStep(exam: exam, sheet: sheet, student: student, remaining: widget.remaining);
+
     final qIndex = sheet.answers.indexWhere((a) => a.needsReview);
     final a = sheet.answers[qIndex];
     final reason = a.state == MarkState.multiple
@@ -347,6 +351,93 @@ String unmatchedLabel(Sheet s) {
 /// Okunamayan hanelerin sırası (soldan, 1'den), ör. "2, 5".
 String _digitPlaces(String read) =>
     [for (var i = 0; i < read.length; i++) if (read[i] == '?') '${i + 1}'].join(', ');
+
+/// Kitapçık türü okunamayan kâğıt için kısa açıklama (yoksa null).
+String? bookletIssueText(Sheet s) => switch (s.bookletIssue) {
+      null => null,
+      'multiple' => tr('Kitapçık türü alanında birden çok harf işaretli. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.',
+          [Exam.bookletLetter(s.booklet)]),
+      'unclear' => tr('Kitapçık türü işareti silik ya da yarım silinmiş. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.',
+          [Exam.bookletLetter(s.booklet)]),
+      'none' => tr('Kitapçık türü okunamadı. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.', [Exam.bookletLetter(s.booklet)]),
+      _ => tr('Kitapçık türü işaretlenmemiş. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.', [Exam.bookletLetter(s.booklet)]),
+    };
+
+/// Kontrolde kitapçık türü seçimi: her kitapçığa göre kaç doğru ettiği
+/// gösterilir, en çok uyan önerilir.
+class _BookletStep extends StatelessWidget {
+  final Exam exam;
+  final Sheet sheet;
+  final Student student;
+  final int remaining;
+  const _BookletStep({required this.exam, required this.sheet, required this.student, required this.remaining});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final printed = exam.toPrintedOrder(sheet.booklet, sheet.answers);
+    final fit = AppStore.bookletFit(exam, printed);
+    final best = AppStore.bestBooklet(exam, printed);
+    return ListView(padding: const EdgeInsets.all(20), children: [
+      Text('${student.fullName} · ${student.number}', style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w700)),
+      const SizedBox(height: 10),
+      Card(
+        color: NColors.amber.withValues(alpha: 0.12),
+        margin: EdgeInsets.zero,
+        child: ListTile(
+          leading: const Icon(Icons.menu_book_rounded, color: NColors.amber),
+          title: Text(tr('Kitapçık türü kontrol bekliyor'), style: const TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: Text(bookletIssueText(sheet) ?? ''),
+          isThreeLine: true,
+        ),
+      ),
+      const SizedBox(height: 12),
+      Text(tr('Öğrenci hangi kitapçığı kullandı? ({0} kâğıt kontrol bekliyor)', [remaining]), style: t.textTheme.bodySmall),
+      const SizedBox(height: 8),
+      for (var b = 0; b < exam.bookletCount; b++)
+        Card(
+          margin: const EdgeInsets.only(bottom: 8),
+          color: b == best ? NColors.emerald.withValues(alpha: 0.10) : null,
+          shape: b == best
+              ? RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(16),
+                  side: BorderSide(color: NColors.emerald.withValues(alpha: 0.5)),
+                )
+              : null,
+          child: ListTile(
+            key: Key('kitapcik_$b'),
+            leading: CircleAvatar(
+              backgroundColor: b == best ? NColors.emerald : t.colorScheme.surfaceContainerHighest,
+              foregroundColor: b == best ? Colors.white : t.colorScheme.onSurface,
+              child: Text(Exam.bookletLetter(b), style: const TextStyle(fontWeight: FontWeight.w800)),
+            ),
+            title: Text(tr('{0} kitapçığı', [Exam.bookletLetter(b)]), style: TextStyle(fontWeight: b == best ? FontWeight.w700 : null)),
+            subtitle: Text(tr('Bu kitapçığa göre {0} / {1} doğru', [fit[b], exam.questionCount])),
+            trailing: b == best
+                ? Text(tr('En uygun'), style: TextStyle(color: NColors.readable(NColors.emerald, dark: dark), fontWeight: FontWeight.w700))
+                : null,
+            onTap: () {
+              store.setSheetBooklet(sheet, b);
+              HapticFeedback.selectionClick();
+            },
+          ),
+        ),
+      if (store.sheetImageFile(sheet) != null) ...[
+        const SizedBox(height: 8),
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: OutlinedButton.icon(
+            onPressed: () => openSheetImage(context, exam, Scorer.score(exam, sheet)),
+            icon: const Icon(Icons.image_search_rounded),
+            label: Text(tr('Kâğıdın görüntüsünü aç')),
+          ),
+        ),
+      ],
+    ]);
+  }
+}
 
 /// Öğrencisi bulunamayan kâğıtta formun hangi bölgesinin okunamadığı.
 String unmatchedReason(AppStore store, Sheet s) {

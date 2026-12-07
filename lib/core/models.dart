@@ -605,6 +605,23 @@ class Exam {
 
   /// [booklet] kitapçığının cevaplarını A sırasına (ve şıklar karıştırılmışsa
   /// A'nın şıklarına) çevirir.
+  /// [toMasterOrder]'ın tersi: A sırasıyla saklanan cevapları [booklet]
+  /// kitapçığının basılı sırasına (ve şıklarına) çevirir.
+  List<Answer> toPrintedOrder(int booklet, List<Answer> a) {
+    if (booklet <= 0 || booklet > bookletOrders.length) return a;
+    final order = bookletOrders[booklet - 1];
+    final b = List<Answer>.filled(order.length, const Answer.blank());
+    for (var i = 0; i < order.length; i++) {
+      if (order[i] >= a.length) continue;
+      final x = a[order[i]];
+      final m = _choiceMap(booklet, i);
+      b[i] = m == null
+          ? x
+          : Answer(x.state, {for (final c in x.marked) m.contains(c) ? m.indexOf(c) : c}, confirmed: x.confirmed);
+    }
+    return b;
+  }
+
   List<Answer> toMasterOrder(int booklet, List<Answer> b) {
     if (booklet <= 0 || booklet > bookletOrders.length) return b;
     final order = bookletOrders[booklet - 1];
@@ -852,6 +869,11 @@ class Sheet {
   /// var). Kâğıt başlanan sınıfta bekler; öğretmen sınıfı ve öğrenciyi seçer.
   final bool unplaced;
 
+  /// Kitapçık türü okunamadı: 'blank' (boş), 'multiple' (birden çok harf),
+  /// 'unclear' (silik), 'none' (kitapçık alanı okunamadı). [booklet]
+  /// cevaplara en çok uyan kitapçıktır (tahmin); öğretmen kontrolde seçer.
+  final String? bookletIssue;
+
   /// Kâğıt değil, ekrandan (kâğıtsız online sınav) girildi: süre, uyarılar
   /// ve soru başına süre gibi ek bilgiler. null = kâğıttan okundu.
   final ScreenInfo? screen;
@@ -871,6 +893,7 @@ class Sheet {
     this.rubricLevels = const {},
     this.autoMatch,
     this.unplaced = false,
+    this.bookletIssue,
     this.screen,
   });
 
@@ -878,7 +901,7 @@ class Sheet {
   bool get fromScreen => screen != null;
 
   bool get needsReview =>
-      studentId == null || answers.any((a) => a.needsReview);
+      studentId == null || bookletIssue != null || answers.any((a) => a.needsReview);
 
   Sheet copyWith({
     String? examId,
@@ -890,12 +913,14 @@ class Sheet {
     String? autoMatch,
     bool clearAutoMatch = false,
     bool? unplaced,
+    int? booklet,
+    bool clearBookletIssue = false,
   }) =>
       Sheet(
         examId: examId ?? this.examId,
         studentId: studentId ?? this.studentId,
         answers: answers ?? this.answers,
-        booklet: booklet,
+        booklet: booklet ?? this.booklet,
         openScores: openScores ?? this.openScores,
         imageId: imageId ?? this.imageId,
         readNumber: readNumber,
@@ -906,6 +931,7 @@ class Sheet {
         rubricLevels: rubricLevels ?? this.rubricLevels,
         autoMatch: clearAutoMatch ? null : (autoMatch ?? this.autoMatch),
         unplaced: unplaced ?? this.unplaced,
+        bookletIssue: clearBookletIssue ? null : bookletIssue,
         screen: screen,
       );
 
@@ -925,6 +951,7 @@ class Sheet {
         if (autoMatch != null) 'autoMatch': autoMatch,
         if (screen != null) 'screen': screen!.toJson(),
         if (unplaced) 'unplaced': true,
+        if (bookletIssue != null) 'bookletIssue': bookletIssue,
       };
 
   factory Sheet.fromJson(Map<String, dynamic> j) => Sheet(
@@ -947,6 +974,7 @@ class Sheet {
         },
         autoMatch: j['autoMatch'] as String?,
         unplaced: j['unplaced'] == true,
+        bookletIssue: j['bookletIssue'] as String?,
         screen: j['screen'] is Map ? ScreenInfo.fromJson((j['screen'] as Map).cast<String, dynamic>()) : null,
       );
 }
@@ -1460,6 +1488,10 @@ class UnreadScan {
 
   /// Formun okunamayan bölgesi (ör. "köşe kareleri").
   final String? region;
+
+  /// Görüntüye bakılarak bulunan asıl neden ([ScanCause] adı: "blurry",
+  /// "faint"…). Eski kayıtlarda yok; o zaman [reason]'dan çıkarılır.
+  final String? cause;
   final DateTime time;
 
   /// Görüntü dosyasının kimliği (kagitlar klasöründe).
@@ -1471,6 +1503,7 @@ class UnreadScan {
     required this.source,
     required this.reason,
     this.region,
+    this.cause,
     required this.time,
     this.imageId,
   });
@@ -1481,6 +1514,7 @@ class UnreadScan {
       source: source,
       reason: reason,
       region: region,
+      cause: cause,
       time: time,
       imageId: imageId ?? this.imageId);
 
@@ -1490,6 +1524,7 @@ class UnreadScan {
         'source': source,
         'reason': reason,
         if (region != null) 'region': region,
+        if (cause != null) 'cause': cause,
         'time': time.toIso8601String(),
         if (imageId != null) 'imageId': imageId,
       };
@@ -1500,6 +1535,7 @@ class UnreadScan {
         source: '${j['source'] ?? ''}',
         reason: '${j['reason'] ?? ''}',
         region: j['region'] as String?,
+        cause: j['cause'] as String?,
         time: DateTime.tryParse('${j['time'] ?? ''}') ?? DateTime.now(),
         imageId: j['imageId'] as String?,
       );

@@ -649,12 +649,17 @@ class TemplateReader {
     }
 
     int? booklet;
+    String? bookletIssue;
     final bb = template.booklet;
     if (bb != null && bb.count >= 2) {
       final raw = [for (var k = 0; k < bb.count; k++) fillAt(bb.bubble(k), bb.radius)];
       final fills = _rebase(raw, raw.reduce(math.min));
       final a = helper.classify(fills);
-      if (a.state == MarkState.filled) booklet = a.marked.first;
+      if (a.state == MarkState.filled) {
+        booklet = a.marked.first;
+      } else {
+        bookletIssue = bookletIssueOf(a.state);
+      }
     }
 
     (String?, String?) readNumber(NumberBlock nb) {
@@ -785,6 +790,7 @@ class TemplateReader {
       numberPattern: pattern,
       markers: page,
       booklet: booklet,
+      bookletIssue: bookletIssue,
       name: name,
       otherNumbers: others,
       fields: fields,
