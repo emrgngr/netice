@@ -5,8 +5,8 @@
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "10.000+ SORU.\nTÜM SINAVLAR.",
-   "metin": "Sekiz bin dört yüzü aşkın soru, tüm sınavlar tek uygulamada: Netice Sınav.",
+   "manset": "15.800+ SORU.\nTÜM SINAVLAR.",
+   "metin": "On beş bin sekiz yüzü aşkın soru, üç yüz kırk beş konu; tüm sınavlar tek uygulamada: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -26,30 +26,30 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "rozet": "YENİ SÜRÜM 1.0.1"
+   "rozet": "YENİ SÜRÜM 1.0.7"
   },
   {
    "id": "k_ozet",
    "tur": "ekran",
-   "ekran": "tel_03_konu_ozeti",
+   "ekran": "tel_80_konu_anlatimi",
    "ekran2": "tel_04_hap_bilgi",
-   "manset": "5 DAKİKADA\nKONU TEKRARI",
-   "metin": "Beş dakikalık özetler ve sınavda çıkan hap bilgilerle hızlı tekrar.",
+   "manset": "AYRINTILI ANLATIM\nVE HAP BİLGİ",
+   "metin": "Her konuda çözümlü örnekli ayrıntılı anlatım ve sınavda çıkan hap bilgilerle hızlı tekrar.",
    "isaretler": [
     {
      "kutu": [
-      14,
-      124,
-      330,
-      156
+      12,
+      410,
+      380,
+      830
      ],
-     "kelime": "Beş",
-     "yazi": "5 dk okuma",
+     "kelime": "ayrıntılı",
+     "yazi": "Çözümlü örnekler",
      "kutu_pc": [
-      336,
-      116,
-      586,
-      138
+      316,
+      456,
+      1050,
+      680
      ]
     },
     {
@@ -70,7 +70,7 @@
      ]
     }
    ],
-   "ekran_pc": "pc_03_konu_ozeti",
+   "ekran_pc": "pc_80_konu_anlatimi",
    "ekran2_pc": "pc_04_hap_bilgi"
   },
   {
@@ -202,7 +202,7 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. Kamu Personeli Seçme Sınavı'ndan Liselere Geçiş Sistemi'ne, Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan polis ve askerî sınavlara kadar; on bini aşkın özgün soruyla hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
+     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. Kamu Personeli Seçme Sınavı'ndan Liselere Geçiş Sistemi'ne, Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan polis ve askerî sınavlara kadar; on beş bin sekiz yüzü aşkın özgün soruyla hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
     },
     {
      "id": "d_vaat",
@@ -362,7 +362,7 @@
   },
   {
    "id": "calis",
-   "baslik": "Konu özetleri ve hap bilgiler",
+   "baslik": "Konu anlatımı, özet ve hap bilgi",
    "sahneler": [
     {
      "id": "d_harita",
@@ -400,14 +400,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "Yeni dersler ve daha çok soru",
+     "baslik": "345 konu, 15.800'den fazla soru",
      "maddeler": [
-      "Kamu Personeli Seçme Sınavı derslerinde yaklaşık 1.000'er soru",
-      "Matematikte 1.680 soru",
+      "345 konuda 15.800'den fazla özgün soru",
+      "Öğretmenlik: Akademiye Giriş Sınavı ve 25 alan bilgisi branşı",
       "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
-      "Fizik, Kimya, Biyoloji, Edebiyat, Hukuk, Tıp; 13 yabancı dil"
+      "Yabancı dil sınavında 23 dil"
      ],
-     "metin": "Soru bankası on bini aştı. Kamu Personeli Seçme Sınavı'nın Tarih, Türkçe, Coğrafya ve Vatandaşlık derslerinde yaklaşık biner, matematikte bin altı yüz seksen soru var. Liselere Geçiş Sistemi için de Fen Bilimleri, İnkılap Tarihi ve Din Kültürü dersleri eklendi. Fizik, Kimya, Biyoloji, Edebiyat, Hukuk ve Temel Tıp Bilimleri de geldi.",
+     "metin": "Soru bankası on beş bin sekiz yüzü aştı; üç yüz kırk beş konunun hepsinde soru var. Liselere Geçiş Sistemi için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü; öğretmen adayları için Milli Eğitim Bakanlığı Akademiye Giriş Sınavı ve yirmi beş Öğretmenlik Alan Bilgisi Testi branşının tamamı geldi. Yabancı Dil Bilgisi Seviye Tespit Sınavı'nda yirmi üç dil var.",
      "isaretler": [
       {
        "kutu": [
@@ -431,13 +431,13 @@
      "id": "d_ozet",
      "tur": "ekran",
      "ekran": "tel_03_konu_ozeti",
-     "baslik": "3–5 dakikalık konu özeti",
+     "baslik": "Kısa özet ya da ayrıntılı anlatım",
      "maddeler": [
-      "Kısa, sade, sınava yönelik",
+      "Kısa özet: 3–5 dakikada tekrar",
       "Okundu olarak işaretle",
       "İstersen sesli dinle"
      ],
-     "metin": "Konu özetleri kısa ve sınava yöneliktir; üç ile beş dakikada okunur. Okuduğunda konu işaretlenir. Sağ üstteki kulaklık simgesiyle özeti podcast gibi dinleyebilirsin.",
+     "metin": "Her konuda iki seçenek var: ayrıntılı konu anlatımı ya da üç ile beş dakikada okunan kısa özet. Okuduğunda konu işaretlenir. Sağ üstteki kulaklık simgesiyle konuyu podcast gibi dinleyebilirsin.",
      "isaretler": [
       {
        "kutu": [
@@ -473,6 +473,68 @@
       }
      ],
      "ekran_pc": "pc_03_konu_ozeti"
+    },
+    {
+     "id": "d_anlatim",
+     "tur": "ekran",
+     "ekran": "tel_80_konu_anlatimi",
+     "ekran_pc": "pc_80_konu_anlatimi",
+     "baslik": "Ayrıntılı konu anlatımı",
+     "maddeler": [
+      "345 konunun hepsinde akademik ama sade anlatım",
+      "Bol çözümlü örnek, farklı soru tipleri",
+      "Her bölümün sonunda sınav ipucu"
+     ],
+     "metin": "Konu anlatımı sekmesinde her konu baştan sona, bölüm bölüm anlatılır. İçindekilerden istediğin bölüme atlarsın. Her bölümde çözümlü örnekler ve farklı soru tipleri var; bölüm sonundaki sınav ipucu, o konunun sınavda nasıl sorulduğunu söyler.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        410,
+        380,
+        830
+       ],
+       "kelime": "çözümlü",
+       "yazi": "Çözümlü örnekler",
+       "kutu_pc": [
+        316,
+        456,
+        1050,
+        680
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d_mebi",
+     "tur": "ekran",
+     "ekran": "tel_84_mebi",
+     "ekran_pc": "pc_84_mebi",
+     "baslik": "Bu konuyu MEBİ'de çalış",
+     "maddeler": [
+      "Liselere Geçiş Sistemi ve üniversite sınavı konularında",
+      "Konu adı kopyalanır, MEBİ açılır",
+      "Milli Eğitim Bakanlığı'nın ücretsiz platformu"
+     ],
+     "metin": "Liselere Geçiş Sistemi ya da üniversite sınavına hazırlanıyorsan konu sayfasında Bu konuyu MEBİ'de çalış düğmesi görünür. Dokunduğunda konu adı kopyalanır ve Milli Eğitim Bakanlığı'nın ücretsiz platformu MEBİ açılır; arama kutusuna yapıştırman yeterli.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        168,
+        233,
+        207
+       ],
+       "kelime": "düğmesi",
+       "yazi": "MEBİ kısayolu",
+       "kutu_pc": [
+        316,
+        142,
+        536,
+        184
+       ]
+      }
+     ]
     },
     {
      "id": "d_hap",
@@ -1187,6 +1249,136 @@
         60,
         1044,
         184
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "baslik": "Menü, arama ve takvim",
+   "sahneler": [
+    {
+     "id": "d_menu",
+     "tur": "ekran",
+     "ekran": "tel_81_menu",
+     "ekran_pc": "pc_81_menu",
+     "baslik": "Her bölüm tek menüde",
+     "maddeler": [
+      "Bütün bölümler gruplu, tek listede",
+      "Menünün içinde arama",
+      "Telefonda ve bilgisayarda aynı"
+     ],
+     "metin": "Sol üstteki menü uygulamanın bütün bölümlerini gruplar hâlinde tek listede toplar. Aradığını bulamazsan menünün içindeki arama kutusuna yazman yeterli.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        100,
+        330,
+        148
+       ],
+       "kelime": "arama",
+       "yazi": "Menüde ara",
+       "kutu_pc": [
+        15,
+        76,
+        364,
+        126
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d_arama",
+     "tur": "ekran",
+     "ekran": "tel_82_arama",
+     "ekran_pc": "pc_82_arama",
+     "baslik": "Hızlı arama",
+     "maddeler": [
+      "Konu, hap bilgi, soru ve notlar",
+      "On binlerce soru içinde anında",
+      "Bilgisayarda Ctrl ve F"
+     ],
+     "metin": "Hızlı arama konuları, hap bilgileri, on binlerce soruyu ve kendi notlarını tek kutudan tarar. Örneğin Lozan yazınca ilgili hap bilgiler ve sorular hemen listelenir. Bilgisayarda Kontrol ve F tuşlarıyla açılır.",
+     "isaretler": [
+      {
+       "kutu": [
+        8,
+        112,
+        382,
+        195
+       ],
+       "kelime": "Lozan",
+       "yazi": "Anında sonuç",
+       "kutu_pc": [
+        10,
+        96,
+        1356,
+        148
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d_takvim",
+     "tur": "ekran",
+     "ekran": "tel_85_resmi_takvim",
+     "ekran_pc": "pc_85_resmi_takvim",
+     "baslik": "Resmî sınav takvimi",
+     "maddeler": [
+      "Tarihler Ölçme, Seçme ve Yerleştirme Merkezi takviminden",
+      "Her gün güncellenir",
+      "Geri sayım ve başvuru hatırlatıcısı"
+     ],
+     "metin": "Sınav ve başvuru tarihleri Ölçme, Seçme ve Yerleştirme Merkezi'nin resmî takviminden her gün güncellenir. Geri sayım ve başvuru hatırlatıcısı bu tarihleri kullanır; istersen takvimine tek dokunuşla eklersin.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        450,
+        380,
+        610
+       ],
+       "kelime": "başvuru",
+       "yazi": "Resmî tarihler",
+       "kutu_pc": [
+        320,
+        370,
+        1046,
+        572
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d_cikmis",
+     "tur": "ekran",
+     "ekran": "tel_83_cikmis_sorular",
+     "ekran_pc": "pc_83_cikmis_sorular",
+     "baslik": "Resmî çıkmış sorular",
+     "maddeler": [
+      "Kurumun kendi soru kitapçığı sayfası",
+      "Kopyalanmaz, bağlantı verilir",
+      "Uygulamadaki sorular özgün"
+     ],
+     "metin": "Resmî çıkmış sorular bölümü, her sınav için Ölçme, Seçme ve Yerleştirme Merkezi'nin ya da Milli Eğitim Bakanlığı'nın soru kitapçığı sayfasını doğrudan açar. Bu soruları kopyalamayız; uygulamadaki sorular bizim yazdığımız özgün sorulardır.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        225,
+        384,
+        295
+       ],
+       "kelime": "doğrudan",
+       "yazi": "Resmî kaynak",
+       "kutu_pc": [
+        324,
+        190,
+        1040,
+        240
        ]
       }
      ]
