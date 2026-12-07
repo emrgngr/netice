@@ -1,0 +1,1684 @@
+{
+ "_not": "OTOMATİK ÇEVİRİ (Korean): python3 tool/sinav_video/senaryo_cevir.py ko. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
+ "_ui": {
+  "bolum": "파트 {0}",
+  "kapak_alt": "소개 및 사용 가이드",
+  "kapak_rozet": "오리지널 문제 15,800+",
+  "slogan": "읽고. 풀고. 결과를 보세요.",
+  "maddeler": [
+   "무료 설치",
+   "계정 필요 없음",
+   "데이터는 내 기기에"
+  ],
+  "_kaynak": "b4625907ed"
+ },
+ "kisa": [
+  {
+   "id": "k_kanca",
+   "tur": "ekran",
+   "ekran": "tel_00_ilk_acilis",
+   "manset": "15,800+ 문제.\n모든 시험.",
+   "metin": "만 오천팔백 개가 넘는 문제, 삼백사십오 개 단원. 모든 시험이 하나의 앱에: Netice Sınav.",
+   "isaretler": [
+    {
+     "kutu": [
+      18,
+      344,
+      372,
+      570
+     ],
+     "kelime": "하나의 앱",
+     "yazi": "모두 한곳에",
+     "kutu_pc": [
+      396,
+      340,
+      970,
+      570
+     ]
+    }
+   ],
+   "ekran_pc": "pc_00_ilk_acilis",
+   "rozet": "새 버전 1.0.7",
+   "_kaynak": "fb5111c78f"
+  },
+  {
+   "id": "k_ozet",
+   "tur": "ekran",
+   "ekran": "tel_80_konu_anlatimi",
+   "ekran2": "tel_04_hap_bilgi",
+   "manset": "자세한 설명과\n핵심 정보",
+   "metin": "모든 단원마다 풀이가 있는 예제와 자세한 설명, 시험에 나오는 핵심 정보로 빠르게 복습하세요.",
+   "isaretler": [
+    {
+     "kutu": [
+      12,
+      410,
+      380,
+      830
+     ],
+     "kelime": "자세한",
+     "yazi": "풀이가 있는 예제",
+     "kutu_pc": [
+      316,
+      456,
+      1050,
+      680
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      140,
+      370,
+      738
+     ],
+     "kelime": "핵심 정보",
+     "yazi": "시험에 나와요!",
+     "ekran2": true,
+     "kutu_pc": [
+      424,
+      136,
+      942,
+      750
+     ]
+    }
+   ],
+   "ekran_pc": "pc_80_konu_anlatimi",
+   "ekran2_pc": "pc_04_hap_bilgi",
+   "_kaynak": "81c3e48973"
+  },
+  {
+   "id": "k_deneme",
+   "tur": "ekran",
+   "ekran": "tel_06_sonuc",
+   "manset": "네트 점수\n바로 확인",
+   "metin": "모의고사를 풀면 네트 점수가 바로 나오고, 틀린 문제는 오답 노트에 쌓여.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      88,
+      372,
+      302
+     ],
+     "kelime": "네트 점수",
+     "yazi": "네트와 성공",
+     "kutu_pc": [
+      320,
+      64,
+      1046,
+      216
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      272,
+      372,
+      358
+     ],
+     "kelime": "틀린 문제",
+     "yazi": "오답 노트에 저장",
+     "kutu_pc": [
+      564,
+      232,
+      802,
+      320
+     ]
+    }
+   ],
+   "ekran_pc": "pc_06_sonuc",
+   "_kaynak": "378ac0c1b6"
+  },
+  {
+   "id": "k_guvenlik",
+   "tur": "ekran",
+   "ekran": "tel_70_guvenlik_merkezi",
+   "ekran2": "tel_72_kronometre",
+   "ekran_pc": "pc_70_guvenlik_merkezi",
+   "ekran2_pc": "pc_72_kronometre",
+   "manset": "경찰, 헌병,\n군인 지원자",
+   "rozet": "새 코너",
+   "metin": "경찰, 헌병, 군인 지원자를 위한 새 코너: 스톱워치와 면접 연습.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      90,
+      374,
+      272
+     ],
+     "kelime": "경찰",
+     "yazi": "경찰·군 인력",
+     "kutu_pc": [
+      207,
+      62,
+      1154,
+      161
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      148,
+      374,
+      394
+     ],
+     "kelime": "스톱워치",
+     "yazi": "코스 스톱워치",
+     "ekran2": true,
+     "kutu_pc": [
+      316,
+      124,
+      1044,
+      362
+     ]
+    }
+   ],
+   "_kaynak": "3eabc79e45"
+  },
+  {
+   "id": "k_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_75_mevzuat_karti",
+   "ekran_pc": "pc_75_mevzuat_karti",
+   "manset": "법령이 바뀌었나요?\n바로 알려드려요.",
+   "rozet": "신규",
+   "metin": "법령이 바뀌면 카드가 뜨고, 낡은 문제는 저절로 사라져.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      94,
+      374,
+      382
+     ],
+     "kelime": "카드",
+     "yazi": "mevzuat 카드",
+     "kutu_pc": [
+      275,
+      95,
+      838,
+      308
+     ]
+    }
+   ],
+   "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_kapanis",
+   "tur": "kapanis",
+   "metin": "Android, iPhone, Windows, Mac에서 가입 없이 무료로.",
+   "_kaynak": "4dab61d3ac"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "giris",
+   "baslik": "Netice Sınav란?",
+   "_kaynak": "ee01cbccc8",
+   "sahneler": [
+    {
+     "id": "d_kapak",
+     "tur": "kapak",
+     "metin": "Netice Sınav에 온 걸 환영해. 이 영상에서 앱을 처음부터 끝까지 단원별로 살펴볼 거야. 공무원 선발시험부터 고등학교 입학시험, 외국어 수준 평가시험, 경찰과 군 시험까지. 만 오천팔백 개가 넘는 오리지널 문제로, 준비에 필요한 모든 게 하나의 앱에 있어.",
+     "_kaynak": "114e9c3d31"
+    },
+    {
+     "id": "d_vaat",
+     "tur": "ekran",
+     "ekran": "tel_00_ilk_acilis",
+     "baslik": "읽고. 풀고. 결과 확인.",
+     "maddeler": [
+      "3~5분 단원 요약",
+      "시험에 나오는 핵심 정보",
+      "실제 시간제 모의고사",
+      "계정 없음, 데이터는 내 기기에"
+     ],
+     "metin": "앱의 아이디어는 간단해. 짧은 요약으로 읽고, 문제로 풀고, 결과를 바로 확인해. 게다가 계정도 필요 없고, 학습 데이터는 네 기기에만 남아.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        344,
+        372,
+        570
+       ],
+       "kelime": "짧은 요약",
+       "yazi": "네 가지 핵심 기능",
+       "kutu_pc": [
+        396,
+        340,
+        970,
+        570
+       ]
+      }
+     ],
+     "ekran_pc": "pc_00_ilk_acilis",
+     "_kaynak": "a2ac076c41"
+    },
+    {
+     "id": "d_bilgisayar",
+     "tur": "pc",
+     "ekran": "pc_01_ana",
+     "baslik": "폰과 컴퓨터에서",
+     "metin": "Netice Sınav는 Android 폰, iPhone, Windows, Mac에서 작동해. 큰 화면에서는 모든 게 두 열로 편하게 보여.",
+     "_kaynak": "84db8b8db6"
+    }
+   ]
+  },
+  {
+   "id": "baslarken",
+   "baslik": "시작하기와 홈 화면",
+   "_kaynak": "b09f030cf4",
+   "sahneler": [
+    {
+     "id": "d_ana",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "시험까지 며칠 남았을까?",
+     "maddeler": [
+      "시험 선택: KPSS, YKS, YDS, ALES, DGS, LGS, 운전면허, TUS…",
+      "카운트다운과 일일 목표 링",
+      "오늘 할 공부가 준비됨"
+     ],
+     "metin": "처음 열면 준비하는 시험을 골라. 홈 화면에서 시험까지 며칠 남았는지와 일일 목표 링을 볼 수 있어. 오늘 공부할 것도 준비되어 있으니 계속하기 버튼만 누르면 돼.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        374,
+        302
+       ],
+       "kelime": "며칠",
+       "yazi": "카운트다운 + 목표",
+       "kutu_pc": [
+        292,
+        96,
+        856,
+        296
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "daf7db3eae"
+    },
+    {
+     "id": "d_seri",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "연속 기록과 5분 패키지",
+     "maddeler": [
+      "매일 공부하면 연속 기록이 늘어요",
+      "한 달에 2번 동결권",
+      "시간이 없을 땐: 5분 패키지"
+     ],
+     "metin": "매일 조금씩 공부할수록 연속 기록이 늘어나. 하루를 놓쳐도 한 달에 두 번 연속 기록 동결권이 기록을 지켜 줘. 시간이 부족하면 오 분짜리 일일 패키지로 하루를 채우면 돼.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        196,
+        445
+       ],
+       "kelime": "연속 기록",
+       "yazi": "연속 기록",
+       "kutu_pc": [
+        292,
+        316,
+        568,
+        450
+       ]
+      },
+      {
+       "kutu": [
+        196,
+        330,
+        374,
+        445
+       ],
+       "kelime": "오 분짜리",
+       "yazi": "5분 패키지",
+       "kutu_pc": [
+        582,
+        316,
+        856,
+        450
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "99054b953c"
+    },
+    {
+     "id": "d_paket",
+     "tur": "ekran",
+     "ekran": "tel_10_gunluk_paket",
+     "baslik": "오늘의 패키지",
+     "maddeler": [
+      "핵심 정보 1개",
+      "문제 3개, 바로 풀이",
+      "복습 1개"
+     ],
+     "metin": "일일 패키지는 순서대로 핵심 정보 하나, 문제 세 개, 복습 하나를 줘. 버스에서, 줄 서면서, 쉬는 시간에도 편하게 끝낼 수 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        166,
+        374,
+        436
+       ],
+       "kelime": "순서대로",
+       "yazi": "총 5분",
+       "kutu_pc": [
+        420,
+        164,
+        946,
+        424
+       ]
+      }
+     ],
+     "ekran_pc": "pc_10_gunluk_paket",
+     "_kaynak": "46be4e4f9d"
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "baslik": "개념 설명, 요약, 핵심 카드",
+   "_kaynak": "df09d0b7a5",
+   "sahneler": [
+    {
+     "id": "d_harita",
+     "tur": "ekran",
+     "ekran": "tel_02_calis",
+     "baslik": "단원 지도",
+     "maddeler": [
+      "과목과 단원이 순서대로",
+      "단원별 읽는 시간, 핵심 정보와 문제 수",
+      "진행률을 퍼센트로"
+     ],
+     "metin": "학습 탭은 네 시험의 단원 지도야. 단원마다 읽는 시간, 핵심 정보와 문제 수, 얼마나 끝냈는지를 퍼센트로 볼 수 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        228,
+        374,
+        300
+       ],
+       "kelime": "퍼센트로",
+       "yazi": "내 진도",
+       "kutu_pc": [
+        444,
+        218,
+        1170,
+        298
+       ]
+      }
+     ],
+     "ekran_pc": "pc_02_konu",
+     "_kaynak": "408a60d9ea"
+    },
+    {
+     "id": "d_lgs",
+     "tur": "ekran",
+     "ekran": "tel_78_lgs_dersler",
+     "ekran_pc": "pc_78_lgs_dersler",
+     "baslik": "345개 단원, 15,800개 이상의 문제",
+     "maddeler": [
+      "345개 단원에 15,800개 이상의 오리지널 문제",
+      "교직: 아카데미 입학시험과 25개 전공 분야",
+      "LGS: 과학, 현대사, 종교문화",
+      "외국어 시험 23개 언어"
+     ],
+     "metin": "문제 은행이 만 오천팔백 개를 넘었고, 삼백사십오 개 단원 모두에 문제가 있어. 고등학교 입학시험을 위해 과학, 현대사, 종교문화가 추가됐고, 예비 교사를 위해 교육부 아카데미 입학시험과 스물다섯 개 교직 전공 시험 분야가 전부 들어왔어. 외국어 수준 평가시험에는 스물세 개 언어가 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        180,
+        374,
+        480
+       ],
+       "kelime": "과학",
+       "yazi": "신규: 과학",
+       "kutu_pc": [
+        440,
+        160,
+        1172,
+        560
+       ]
+      }
+     ],
+     "_kaynak": "1c4ee7e6c5"
+    },
+    {
+     "id": "d_ozet",
+     "tur": "ekran",
+     "ekran": "tel_03_konu_ozeti",
+     "baslik": "짧은 요약 또는 자세한 설명",
+     "maddeler": [
+      "짧은 요약: 3~5분 복습",
+      "읽음으로 표시",
+      "원하면 소리로 듣기"
+     ],
+     "metin": "모든 단원에는 두 가지 선택지가 있어. 자세한 단원 설명, 또는 삼 분에서 오 분이면 읽는 짧은 요약. 읽고 나면 단원에 표시가 돼. 오른쪽 위 헤드폰 아이콘으로 팟캐스트처럼 들을 수도 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        14,
+        124,
+        330,
+        156
+       ],
+       "kelime": "삼 분",
+       "yazi": "읽는 시간",
+       "kutu_pc": [
+        336,
+        116,
+        586,
+        138
+       ]
+      },
+      {
+       "kutu": [
+        338,
+        36,
+        384,
+        72
+       ],
+       "kelime": "헤드폰",
+       "yazi": "듣기",
+       "kutu_pc": [
+        1330,
+        20,
+        1366,
+        54
+       ]
+      }
+     ],
+     "ekran_pc": "pc_03_konu_ozeti",
+     "_kaynak": "8e726fb8dd"
+    },
+    {
+     "id": "d_anlatim",
+     "tur": "ekran",
+     "ekran": "tel_80_konu_anlatimi",
+     "ekran_pc": "pc_80_konu_anlatimi",
+     "baslik": "자세한 단원 설명",
+     "maddeler": [
+      "345개 단원 모두 학문적이지만 쉬운 설명",
+      "풍부한 풀이 예제, 다양한 문제 유형",
+      "각 부분 끝에 시험 팁"
+     ],
+     "metin": "단원 설명 탭에서는 모든 단원을 처음부터 끝까지 부분별로 설명해. 목차에서 원하는 부분으로 바로 넘어갈 수 있어. 각 부분에는 풀이가 있는 예제와 다양한 문제 유형이 있고, 끝에 있는 시험 팁은 그 단원이 시험에 어떻게 나오는지 알려 줘.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        410,
+        380,
+        830
+       ],
+       "kelime": "풀이가 있는",
+       "yazi": "풀이가 있는 예제",
+       "kutu_pc": [
+        316,
+        456,
+        1050,
+        680
+       ]
+      }
+     ],
+     "_kaynak": "ab6af1a1b6"
+    },
+    {
+     "id": "d_mebi",
+     "tur": "ekran",
+     "ekran": "tel_84_mebi",
+     "ekran_pc": "pc_84_mebi",
+     "baslik": "이 단원을 MEBİ에서 공부",
+     "maddeler": [
+      "고등학교 입학시험과 대학 시험 단원에서",
+      "단원 이름이 복사되고 MEBİ가 열려요",
+      "교육부의 무료 플랫폼"
+     ],
+     "metin": "고등학교 입학시험이나 대학 시험을 준비한다면 단원 페이지에 \"이 단원을 MEBİ에서 공부\" 버튼이 보여. 누르면 단원 이름이 복사되고 교육부의 무료 플랫폼 MEBİ가 열려. 검색창에 붙여넣기만 하면 돼.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        168,
+        233,
+        207
+       ],
+       "kelime": "버튼",
+       "yazi": "MEBİ 바로가기",
+       "kutu_pc": [
+        316,
+        142,
+        536,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "1d2249b7d9"
+    },
+    {
+     "id": "d_hap",
+     "tur": "ekran",
+     "ekran": "tel_04_hap_bilgi",
+     "baslik": "핵심 정보 카드",
+     "maddeler": [
+      "시험에 나오는 정보를 카드로",
+      "뒤집어서 답 확인",
+      "모르는 건 복습 목록에 추가"
+     ],
+     "metin": "핵심 정보 카드는 시험에 가장 자주 나오는 정보를 문제처럼 물어봐. 카드를 뒤집어 답을 확인해. \"알아요\" 또는 \"다시 하기\"를 고르면 되고, 모르는 카드는 복습 목록에 추가돼.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        140,
+        370,
+        738
+       ],
+       "kelime": "뒤집어",
+       "yazi": "터치해서 뒤집기",
+       "kutu_pc": [
+        424,
+        136,
+        942,
+        750
+       ]
+      }
+     ],
+     "ekran_pc": "pc_04_hap_bilgi",
+     "_kaynak": "502f06af7d"
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "baslik": "문제 풀이와 모의고사",
+   "_kaynak": "44c80d55cb",
+   "sahneler": [
+    {
+     "id": "d_soru",
+     "tur": "ekran",
+     "ekran": "tel_05_soru",
+     "baslik": "문제 풀고, 바로 풀이 확인",
+     "maddeler": [
+      "정답과 짧은 해설",
+      "시간 타이머",
+      "오류 문제는 한 번 터치로 신고"
+     ],
+     "metin": "단원 끝 문제에서는 답을 표시하는 순간 정답과 짧은 해설이 보여. 오류가 있는 문제는 오른쪽 위 깃발로 우리에게 알려 줄 수 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        482,
+        372,
+        552
+       ],
+       "kelime": "정답",
+       "yazi": "정답",
+       "kutu_pc": [
+        336,
+        420,
+        1062,
+        480
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        636,
+        372,
+        740
+       ],
+       "kelime": "짧은 해설",
+       "yazi": "풀이",
+       "kutu_pc": [
+        336,
+        564,
+        1062,
+        660
+       ]
+      }
+     ],
+     "ekran_pc": "pc_05_soru",
+     "_kaynak": "93264b35e2"
+    },
+    {
+     "id": "d_deneme",
+     "tur": "ekran",
+     "ekran": "tel_07_deneme",
+     "baslik": "실제 시간제 모의고사",
+     "maddeler": [
+      "종합 모의고사와 과목별 테스트",
+      "실제 시험 속도의 시간",
+      "네트 자동 계산"
+     ],
+     "metin": "모의고사 탭에는 종합 모의고사와 과목별 테스트가 있어. 시간은 실제 시험의 문제당 시간에 맞춰지고, 답은 마지막에 보이며 네트 점수는 자동으로 계산돼.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        370,
+        298
+       ],
+       "kelime": "시간",
+       "yazi": "실전 속도",
+       "kutu_pc": [
+        460,
+        64,
+        1186,
+        256
+       ]
+      }
+     ],
+     "ekran_pc": "pc_07_deneme",
+     "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sonuc",
+     "tur": "ekran",
+     "ekran": "tel_06_sonuc",
+     "baslik": "결과와 과목별 분석",
+     "maddeler": [
+      "넷, 성공률, 소요 시간",
+      "과목별 정답, 오답, 빈칸",
+      "결과 공유"
+     ],
+     "metin": "결과 화면에서 네 넷 점수와 성공률, 걸린 시간을 볼 수 있어. 과목별 분석으로 어떤 과목에서 점수를 잃었는지 바로 알 수 있지. 원하면 결과를 친구들에게 공유할 수도 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        302
+       ],
+       "kelime": "넷 점수",
+       "yazi": "넷",
+       "kutu_pc": [
+        320,
+        64,
+        1046,
+        216
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        445,
+        372,
+        545
+       ],
+       "kelime": "과목별",
+       "yazi": "과목별",
+       "kutu_pc": [
+        318,
+        368,
+        1048,
+        504
+       ]
+      }
+     ],
+     "ekran_pc": "pc_06_sonuc",
+     "_kaynak": "a53c34fc01"
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "baslik": "오답 노트와 복습",
+   "_kaynak": "d8703a46f1",
+   "sahneler": [
+    {
+     "id": "d_defter",
+     "tur": "ekran",
+     "ekran": "tel_08_defter",
+     "baslik": "틀린 문제는 사라지지 않아",
+     "maddeler": [
+      "틀린 문제는 자동으로 노트에 저장",
+      "다시 풀기로 재도전",
+      "맞힌 문제는 노트에서 삭제"
+     ],
+     "metin": "틀린 문제는 전부 자동으로 오답 노트에 들어가. 다시 풀기를 누르면 그 문제들을 다시 풀 수 있고, 맞힌 문제는 노트에서 빠져. 그러면 시험에 빈틈없이 들어갈 수 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        196,
+        245
+       ],
+       "kelime": "틀린 문제",
+       "yazi": "오답",
+       "kutu_pc": [
+        444,
+        74,
+        804,
+        230
+       ]
+      },
+      {
+       "kutu": [
+        200,
+        88,
+        372,
+        245
+       ],
+       "kelime": "다시 풀기",
+       "yazi": "복습 카드",
+       "kutu_pc": [
+        810,
+        74,
+        1170,
+        230
+       ]
+      }
+     ],
+     "ekran_pc": "pc_08_defter",
+     "_kaynak": "2f1d8d7395"
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "baslik": "서재와 팟캐스트",
+   "_kaynak": "c2a679bef4",
+   "sahneler": [
+    {
+     "id": "d_kutuphane",
+     "tur": "ekran",
+     "ekran": "tel_30_kutuphane_podcast",
+     "baslik": "내 노트를 팟캐스트로",
+     "maddeler": [
+      "PDF, Word, 텍스트 노트 추가",
+      "핵심만 요약",
+      "4분, 8분, 15분 길이"
+     ],
+     "metin": "라이브러리에 내 수업 노트를 추가할 수 있어. PDF, Word, 아니면 붙여넣은 텍스트도 돼. 팟캐스트 만들기를 누르면 앱이 노트의 핵심을 요약해서 사 분, 팔 분, 십오 분 길이의 오디오로 바꿔 줘. 인터넷은 필요 없어.",
+     "isaretler": [
+      {
+       "kutu": [
+        200,
+        698,
+        358,
+        750
+       ],
+       "kelime": "팟캐스트 만들기",
+       "yazi": "터치 한 번",
+       "kutu_pc": [
+        854,
+        610,
+        1010,
+        660
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        306,
+        372,
+        530
+       ],
+       "kelime": "사 분",
+       "yazi": "내 팟캐스트",
+       "kutu_pc": [
+        340,
+        250,
+        1026,
+        430
+       ]
+      }
+     ],
+     "ekran_pc": "pc_30_kutuphane_podcast",
+     "_kaynak": "0748a9e007"
+    },
+    {
+     "id": "d_oynatici",
+     "tur": "ekran",
+     "ekran": "tel_31_podcast_oynatici",
+     "baslik": "이어폰으로, 원하는 곳부터",
+     "maddeler": [
+      "화면이 꺼져도 재생",
+      "이어폰 버튼으로 정지, 재생",
+      "속도, 수면 타이머, 두 목소리 설명",
+      "듣던 곳부터 이어서"
+     ],
+     "metin": "플레이어는 지금 읽는 문장을 크게 보여 줘. 화면을 꺼도 재생은 계속되고, 이어폰 버튼으로 멈추거나 다시 재생할 수 있어. 속도를 조절하고 수면 타이머를 맞추고, 챕터 목록에서 원하는 곳으로 건너뛸 수도 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        430
+       ],
+       "kelime": "문장",
+       "yazi": "읽는 문장",
+       "kutu_pc": [
+        156,
+        80,
+        768,
+        426
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        456,
+        372,
+        548
+       ],
+       "kelime": "속도",
+       "yazi": "속도와 수면",
+       "kutu_pc": [
+        156,
+        446,
+        666,
+        488
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        606,
+        372,
+        844
+       ],
+       "kelime": "챕터",
+       "yazi": "원하는 곳으로 이동",
+       "kutu_pc": [
+        792,
+        88,
+        1210,
+        622
+       ]
+      }
+     ],
+     "ekran_pc": "pc_31_podcast_oynatici",
+     "_kaynak": "5c281b5958"
+    },
+    {
+     "id": "d_podcast_pc",
+     "tur": "pc",
+     "ekran": "pc_31_podcast_oynatici",
+     "baslik": "컴퓨터에서도 들어요",
+     "metin": "같은 팟캐스트를 컴퓨터에서도 들을 수 있어. 큰 화면에서는 챕터 목록이 옆에 놓여 있어.",
+     "_kaynak": "d320f8ea93"
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "baslik": "배지와 집중 모드",
+   "_kaynak": "08754f2d91",
+   "sahneler": [
+    {
+     "id": "d_rozet",
+     "tur": "ekran",
+     "ekran": "tel_09_profil_rozetler",
+     "baslik": "배지로 동기부여",
+     "maddeler": [
+      "연속, 문제, 시간 배지",
+      "최장 연속 기록과 총 공부 시간",
+      "계정 없는 프로필"
+     ],
+     "metin": "프로필에서 연속 학습일, 최장 연속 기록, 푼 문제 수, 총 공부 시간을 볼 수 있어. 공부할수록 새 배지가 열리고, 배지 하나하나가 다음 목표로 이끌어 줘.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        205,
+        372,
+        290
+       ],
+       "kelime": "연속 학습일",
+       "yazi": "나의 통계",
+       "kutu_pc": [
+        460,
+        180,
+        1186,
+        286
+       ]
+      },
+      {
+       "kutu": [
+        12,
+        328,
+        376,
+        752
+       ],
+       "kelime": "배지",
+       "yazi": "배지 오십오 개",
+       "kutu_pc": [
+        460,
+        344,
+        1186,
+        816
+       ]
+      }
+     ],
+     "ekran_pc": "pc_09_profil_rozetler",
+     "_kaynak": "ac9f487312"
+    },
+    {
+     "id": "d_odak",
+     "tur": "ekran",
+     "ekran": "tel_13_odak",
+     "baslik": "집중 모드",
+     "maddeler": [
+      "25분, 50분, 90분",
+      "휴대폰을 뒤집고 알림 끄기",
+      "시간이 연속 기록에 추가"
+     ],
+     "metin": "집중 모드에서는 이십오 분, 오십 분, 구십 분 중 공부 시간을 골라 시작해. 휴대폰을 뒤집어 놓고 알림을 끄면 돼. 공부한 시간은 연속 기록과 하루 공부 시간에 더해져.",
+     "isaretler": [
+      {
+       "kutu": [
+        62,
+        252,
+        326,
+        516
+       ],
+       "kelime": "공부",
+       "yazi": "집중 타이머",
+       "kutu_pc": [
+        570,
+        236,
+        828,
+        496
+       ]
+      }
+     ],
+     "ekran_pc": "pc_13_odak",
+     "_kaynak": "30043b6097"
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "baslik": "친구와 대결",
+   "_kaynak": "44fae771e1",
+   "sahneler": [
+    {
+     "id": "d_duello",
+     "tur": "ekran",
+     "ekran": "tel_11_duello",
+     "baslik": "10문제 대결",
+     "maddeler": [
+      "둘이 같은 10문제를 풀어요",
+      "정답이 많으면 승리",
+      "동점이면 빠른 사람",
+      "계정도 서버도 필요 없이 코드로 참가"
+     ],
+     "metin": "대결에서는 너와 친구가 똑같은 열 문제를 풀어. 정답이 많은 사람이 이기고, 동점이면 빠른 사람이 이겨. 먼저 네가 풀고 코드를 친구에게 보내면, 친구는 코드로 참가에 코드를 입력해서 대결에 들어와.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        274
+       ],
+       "kelime": "똑같은",
+       "yazi": "규칙",
+       "kutu_pc": [
+        406,
+        86,
+        992,
+        270
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        512,
+        372,
+        704
+       ],
+       "kelime": "코드로 참가",
+       "yazi": "코드로 참가",
+       "kutu_pc": [
+        406,
+        526,
+        992,
+        680
+       ]
+      }
+     ],
+     "ekran_pc": "pc_11_duello",
+     "_kaynak": "89b5d1e80e"
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "baslik": "시험 날",
+   "_kaynak": "518a10707c",
+   "sahneler": [
+    {
+     "id": "d_sinav_gunu",
+     "tur": "ekran",
+     "ekran": "tel_12_sinav_gunu",
+     "baslik": "시험 아침, 아무것도 잊지 마",
+     "maddeler": [
+      "신분증, 수험표, 시험장",
+      "출발 시간, 수면, 먹을 것",
+      "체크할수록 진행 링이 채워져요"
+     ],
+     "metin": "시험날 체크리스트는 시험 아침에 잊지 말아야 할 것들을 정리해 줘. 신분증, 수험표, 시험장 위치, 출발 시간까지. 체크할 때마다 위쪽 링이 채워져서, 차분하고 준비된 마음으로 시험을 볼 수 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        226,
+        372,
+        768
+       ],
+       "kelime": "신분증",
+       "yazi": "체크리스트",
+       "kutu_pc": [
+        390,
+        204,
+        976,
+        752
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        210
+       ],
+       "kelime": "링",
+       "yazi": "준비",
+       "kutu_pc": [
+        390,
+        64,
+        976,
+        186
+       ]
+      }
+     ],
+     "ekran_pc": "pc_12_sinav_gunu",
+     "_kaynak": "d16502cc8b"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "baslik": "보안과 군 시험",
+   "_kaynak": "24c315f01a",
+   "sahneler": [
+    {
+     "id": "d_guv_merkez",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran2": "tel_71_guvenlik_sinavlari",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "ekran2_pc": "pc_71_guvenlik_sinavlari",
+     "baslik": "치안 및 군 인력 센터",
+     "metin": "새로 생긴 보안 및 군 섹션은 경찰, 헌병, 해안경비, 튀르키예 군 인력과 지원자를 위한 곳이야. 경찰대학, 경찰학교, 부경감과 계급 승진, 특수작전, 야간경비, 헌병 및 해안경비 아카데미, 부사관과 전문하사, 국방대학, 세관 보호, 교정, 민간 경비, 소방, 해외 임무 보호 직무가 여기에 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        272
+       ],
+       "kelime": "새로 생긴",
+       "yazi": "지원자와 현직자",
+       "kutu_pc": [
+        207,
+        62,
+        1154,
+        161
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        560
+       ],
+       "kelime": "경찰대학",
+       "yazi": "보안 시험",
+       "ekran2": true,
+       "kutu_pc": [
+        207,
+        52,
+        1158,
+        352
+       ]
+      }
+     ],
+     "_kaynak": "d3a6283ccf"
+    },
+    {
+     "id": "d_guv_dersler",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "baslik": "새 과목과 도구",
+     "metin": "치안 직무 지식, 군사 일반 지식, 해외 임무 보호, 면접 및 체력 과목이 추가됐어. 센터에는 네 가지 도구가 기다리고 있어. 체력 측정, 면접 연습, 당직 모드, 승진 캘린더야.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        284,
+        374,
+        603
+       ],
+       "kelime": "네 가지 도구",
+       "yazi": "새 도구 4개",
+       "kutu_pc": [
+        207,
+        176,
+        1154,
+        331
+       ]
+      }
+     ],
+     "_kaynak": "a8b20b6123"
+    },
+    {
+     "id": "d_guv_kronometre",
+     "tur": "ekran",
+     "ekran": "tel_72_kronometre",
+     "ekran_pc": "pc_72_kronometre",
+     "baslik": "체력 측정 스톱워치",
+     "metin": "장애물 코스나 달리기를 할 때 스톱워치를 시작하고, 랩을 기록하고 시간을 저장해. 목표 시간을 입력하면 성장 그래프와 주간 훈련 계획이 발전 과정을 보여 줘.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        148,
+        374,
+        394
+       ],
+       "kelime": "스톱워치",
+       "yazi": "랩과 시간",
+       "kutu_pc": [
+        316,
+        124,
+        1044,
+        362
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        620,
+        374,
+        812
+       ],
+       "kelime": "성장",
+       "yazi": "성장 그래프",
+       "kutu_pc": [
+        316,
+        600,
+        1044,
+        800
+       ]
+      }
+     ],
+     "_kaynak": "ea020754c0"
+    },
+    {
+     "id": "d_guv_mulakat",
+     "tur": "ekran",
+     "ekran": "tel_73_mulakat_provasi",
+     "ekran_pc": "pc_73_mulakat_provasi",
+     "baslik": "음성 면접 연습",
+     "metin": "면접 연습에서는 질문을 음성으로 읽어 줘. 먼저 삼십 초 동안 생각하고, 이 분 안에 대답한 다음 스스로 일 점에서 오 점까지 점수를 매겨. 음성 녹음은 하지 않아.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        262,
+        374,
+        540
+       ],
+       "kelime": "음성으로",
+       "yazi": "질문을 음성으로",
+       "kutu_pc": [
+        320,
+        184,
+        1044,
+        401
+       ]
+      }
+     ],
+     "_kaynak": "e95450ace8"
+    },
+    {
+     "id": "d_guv_nobet",
+     "tur": "ekran",
+     "ekran": "tel_74_nobet_modu",
+     "ekran_pc": "pc_74_nobet_modu",
+     "baslik": "당직 모드와 승진 캘린더",
+     "metin": "당직 모드에서는 근무 교대 패턴을 골라. 휴무일에 맞춰 공부 시간이 추천되고, 당직 중간에 오 분짜리 미니 테스트를 풀 수 있어. 승진, 교육, 지원 날짜도 캘린더에 추가해. 부대와 기관을 위한 단체용 기관 패키지도 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        374,
+        676
+       ],
+       "kelime": "근무 교대",
+       "yazi": "교대 근무 패턴",
+       "kutu_pc": [
+        316,
+        236,
+        1044,
+        633
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        216
+       ],
+       "kelime": "미니 테스트",
+       "yazi": "5분 미니 테스트",
+       "kutu_pc": [
+        316,
+        60,
+        1044,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "43ac895ee5"
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "baslik": "메뉴, 검색, 캘린더",
+   "_kaynak": "53d9ec8fc7",
+   "sahneler": [
+    {
+     "id": "d_menu",
+     "tur": "ekran",
+     "ekran": "tel_81_menu",
+     "ekran_pc": "pc_81_menu",
+     "baslik": "모든 섹션을 한 메뉴에",
+     "maddeler": [
+      "모든 섹션을 그룹별 한 목록으로",
+      "메뉴 안에서 검색",
+      "휴대폰과 컴퓨터에서 동일"
+     ],
+     "metin": "왼쪽 위 메뉴에는 앱의 모든 섹션이 그룹별로 한 목록에 모여 있어. 찾는 게 없으면 메뉴 안의 검색창에 입력하면 돼.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        100,
+        330,
+        148
+       ],
+       "kelime": "검색창",
+       "yazi": "메뉴에서 검색",
+       "kutu_pc": [
+        15,
+        76,
+        364,
+        126
+       ]
+      }
+     ],
+     "_kaynak": "716bffe448"
+    },
+    {
+     "id": "d_arama",
+     "tur": "ekran",
+     "ekran": "tel_82_arama",
+     "ekran_pc": "pc_82_arama",
+     "baslik": "빠른 검색",
+     "maddeler": [
+      "주제, 핵심 정보, 문제, 노트",
+      "수만 개의 문제 속에서 즉시",
+      "컴퓨터에서는 Ctrl과 F"
+     ],
+     "metin": "빠른 검색은 주제, 핵심 정보, 수만 개의 문제와 내 노트를 한 검색창에서 찾아 줘. 예를 들어 로잔이라고 쓰면 관련 핵심 정보와 문제가 바로 나와. 컴퓨터에서는 Ctrl과 F 키로 열어.",
+     "isaretler": [
+      {
+       "kutu": [
+        8,
+        112,
+        382,
+        195
+       ],
+       "kelime": "로잔",
+       "yazi": "즉시 결과",
+       "kutu_pc": [
+        10,
+        96,
+        1356,
+        148
+       ]
+      }
+     ],
+     "_kaynak": "c162a1b8cd"
+    },
+    {
+     "id": "d_takvim",
+     "tur": "ekran",
+     "ekran": "tel_85_resmi_takvim",
+     "ekran_pc": "pc_85_resmi_takvim",
+     "baslik": "공식 시험 일정",
+     "maddeler": [
+      "평가선발배치센터 일정 기준 날짜",
+      "매일 업데이트",
+      "카운트다운과 접수 알림"
+     ],
+     "metin": "시험과 접수 날짜는 평가선발배치센터의 공식 일정에서 매일 업데이트돼. 카운트다운과 접수 알림이 이 날짜를 사용하고, 원하면 터치 한 번으로 내 캘린더에 추가할 수 있어.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        450,
+        380,
+        610
+       ],
+       "kelime": "접수",
+       "yazi": "공식 날짜",
+       "kutu_pc": [
+        320,
+        370,
+        1046,
+        572
+       ]
+      }
+     ],
+     "_kaynak": "bc2c8ab58e"
+    },
+    {
+     "id": "d_cikmis",
+     "tur": "ekran",
+     "ekran": "tel_83_cikmis_sorular",
+     "ekran_pc": "pc_83_cikmis_sorular",
+     "baslik": "공식 기출문제",
+     "maddeler": [
+      "기관의 문제 책자 페이지",
+      "복사 없이 링크로 연결",
+      "앱 속 문제는 오리지널"
+     ],
+     "metin": "공식 기출문제 메뉴는 시험마다 ÖSYM 또는 MEB의 문제 책자 페이지를 바로 열어 줘요. 이 문제들을 복사하지는 않아요. 앱 속 문제는 우리가 직접 만든 오리지널 문제예요.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        225,
+        384,
+        295
+       ],
+       "kelime": "바로",
+       "yazi": "공식 출처",
+       "kutu_pc": [
+        324,
+        190,
+        1040,
+        240
+       ]
+      }
+     ],
+     "_kaynak": "8a62a6d7ff"
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "baslik": "Mevzuat 카드와 새 버전",
+   "_kaynak": "99d33060a0",
+   "sahneler": [
+    {
+     "id": "d_mevzuat",
+     "tur": "ekran",
+     "ekran": "tel_75_mevzuat_karti",
+     "ekran_pc": "pc_75_mevzuat_karti",
+     "baslik": "법령이 바뀌면 바로 알려줘요",
+     "metin": "헌법, 법률이나 시행규칙이 바뀌면 홈 화면에 mevzuat 카드가 나타나요. 카드에서 어떤 주제가 영향을 받는지 볼 수 있고, 더 이상 유효하지 않은 문제는 테스트와 모의고사, 오늘의 문제 묶음에서 저절로 빠져요.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        94,
+        374,
+        382
+       ],
+       "kelime": "mevzuat 카드",
+       "yazi": "Mevzuat 카드",
+       "kutu_pc": [
+        275,
+        95,
+        838,
+        308
+       ]
+      }
+     ],
+     "_kaynak": "3f3e95ad13"
+    },
+    {
+     "id": "d_yeni_surum",
+     "tur": "ekran",
+     "ekran": "tel_76_yeni_surum_karti",
+     "ekran2": "tel_77_yenilikler",
+     "ekran_pc": "pc_76_yeni_surum_karti",
+     "ekran2_pc": "pc_77_yenilikler",
+     "baslik": "새 버전 준비됨",
+     "metin": "새 버전이 나오면 홈 화면에 \"새 버전 준비됨\" 카드가 보여요. 한 번만 터치하면 업데이트되고, 데이터는 그대로 남아요. 업데이트 후에는 \"이번 버전의 새 기능\" 창이 바뀐 점을 알려 줘요.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        99,
+        374,
+        234
+       ],
+       "kelime": "새 버전",
+       "yazi": "한 번 터치로 업데이트",
+       "kutu_pc": [
+        275,
+        95,
+        842,
+        234
+       ]
+      },
+      {
+       "kutu": [
+        40,
+        100,
+        350,
+        760
+       ],
+       "kelime": "이번 버전의 새 기능",
+       "yazi": "새 기능",
+       "ekran2": true,
+       "kutu_pc": [
+        460,
+        110,
+        906,
+        740
+       ]
+      }
+     ],
+     "_kaynak": "f3d21b65d7"
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "baslik": "점수 계산과 도구",
+   "_kaynak": "158523158b",
+   "sahneler": [
+    {
+     "id": "d_puan",
+     "tur": "ekran",
+     "ekran": "tel_41_puan_hesaplama",
+     "baslik": "점수 계산",
+     "metin": "점수 계산에서는 맞은 개수와 틀린 개수를 입력하거나, 가장 최근 모의고사를 한 번에 불러와요. 예상 점수가 바로 나오고, 원하면 목표 점수도 정할 수 있어요.",
+     "ekran_pc": "pc_41_puan_hesaplama",
+     "_kaynak": "1f58c450ee"
+    },
+    {
+     "id": "d_cevap",
+     "tur": "ekran",
+     "ekran": "tel_42_cevap_kontrolu",
+     "baslik": "시험 후 정답 확인",
+     "metin": "시험이 끝나고 정답이 발표되면 내 답을 한 문제씩 입력해요. 맞은 개수, 틀린 개수, 넷, 예상 점수가 바로 계산돼요.",
+     "_kaynak": "e4fe2f3d07"
+    },
+    {
+     "id": "d_kelime",
+     "tur": "ekran",
+     "ekran": "tel_46_kelime_oyunlari",
+     "baslik": "단어 게임",
+     "metin": "어학 시험을 준비한다면 단어 게임으로 학술 단어를 짝지어 보고, 빠른 선택으로 다지고, 발음도 들어 봐요.",
+     "_kaynak": "66df94e960"
+    },
+    {
+     "id": "d_fethet",
+     "tur": "ekran",
+     "ekran": "tel_45_konu_haritasi",
+     "baslik": "주제 지도와 카드 컬렉션",
+     "metin": "주제 지도에서 주제를 끝낼 때마다 한 지역을 정복해요. 핵심 카드 컬렉션에는 공부한 카드가 쌓이니, 희귀한 반짝이 카드를 찾아봐요.",
+     "ekran_pc": "pc_45_konu_haritasi",
+     "ekran2": "tel_44_hap_koleksiyonu",
+     "ekran2_pc": "pc_44_hap_koleksiyonu",
+     "_kaynak": "167d10ee26"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "baslik": "인공지능 도우미",
+   "_kaynak": "a07abe9e22",
+   "sahneler": [
+    {
+     "id": "d_yz_acikla",
+     "tur": "ekran",
+     "ekran": "tel_51_yanlisimi_acikla",
+     "baslik": "내 오답 설명해줘",
+     "metin": "틀린 문제에서 \"내 오답 설명해줘\"를 눌러요. 인공지능이 풀이를 단계별로 알려 주고, 고른 보기가 왜 틀렸는지 말해 주며, 기억하기 쉬운 짧은 규칙도 줘요.",
+     "_kaynak": "d639a3da7d"
+    },
+    {
+     "id": "d_yz_foto",
+     "tur": "ekran",
+     "ekran": "tel_53_fotograftan_soru",
+     "baslik": "사진으로 문제 풀기",
+     "metin": "못 푼 문제는 사진을 찍거나 갤러리에서 골라요. 풀이를 단계별로 설명해 줘요.",
+     "_kaynak": "5a6cff995d"
+    },
+    {
+     "id": "d_yz_plan",
+     "tur": "ekran",
+     "ekran": "tel_52_haftalik_plan",
+     "baslik": "나만의 주간 계획",
+     "metin": "주간 계획은 약한 주제와 시험까지 남은 날짜에 맞춰 칠 일짜리 공부 계획을 만들어 줘요. 인공지능 기능에는 인터넷이 필요해요.",
+     "ekran_pc": "pc_52_haftalik_plan",
+     "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "baslik": "리그, 전국 모의고사, 그룹",
+   "_kaynak": "76019507c1",
+   "sahneler": [
+    {
+     "id": "d_lig",
+     "tur": "ekran",
+     "ekran": "tel_61_lig",
+     "baslik": "주간 리그",
+     "metin": "주간 리그에서는 서른 명과 겨뤄요. 공부할수록 점수가 오르고, 주말에 상위권은 한 단계 높은 리그로 올라가요.",
+     "ekran_pc": "pc_61_lig",
+     "_kaynak": "3769d902e1"
+    },
+    {
+     "id": "d_turkiye",
+     "tur": "ekran",
+     "ekran": "tel_62_turkiye_geneli",
+     "baslik": "전국 모의고사",
+     "metin": "매주 모두가 같은 모의고사를 풀어요. 끝나면 실제 순위와 백분위를 확인할 수 있어요.",
+     "_kaynak": "68afa49f2b"
+    },
+    {
+     "id": "d_grup",
+     "tur": "ekran",
+     "ekran": "tel_63_ogretmen_panosu",
+     "baslik": "반·학원 그룹",
+     "metin": "선생님이 그룹을 만들어 코드를 반에 알려 주면, 여러분은 코드로 참여해요. 교사 대시보드에서 과제와 반의 진도를 볼 수 있어요. 커뮤니티에는 닉네임만 보여요.",
+     "ekran_pc": "pc_63_ogretmen_panosu",
+     "_kaynak": "101ab76efc"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "설정, 읽기, 공유",
+   "_kaynak": "8a82083038",
+   "sahneler": [
+    {
+     "id": "d_okuma",
+     "tur": "ekran",
+     "ekran": "tel_49_okuma_ses",
+     "baslik": "읽기와 소리",
+     "metin": "읽기와 소리 메뉴에서 읽기 편한 글꼴을 고르고, 글자 크기와 줄 간격을 조절해요. 메뉴는 열다섯 개 언어로 제공되고, 화면은 낮, 밤, 자동 중에 골라요.",
+     "_kaynak": "175b3bb2e6"
+    },
+    {
+     "id": "d_paylas",
+     "tur": "ekran",
+     "ekran": "tel_47_sonuc_karti",
+     "baslik": "결과 카드와 주간 요약",
+     "metin": "모의고사 결과를 멋진 카드로 공유해요. 주간 요약도 한 번의 터치로 학부모님이나 선생님께 보낼 수 있어요.",
+     "ekran2": "tel_48_haftalik_ozet",
+     "_kaynak": "e56762ceff"
+    },
+    {
+     "id": "d_yardim",
+     "tur": "ekran",
+     "ekran": "tel_90_kilavuz",
+     "baslik": "설명서와 영상 가이드",
+     "metin": "막힐 때마다 메뉴의 사용 설명서가 곁에 있어요. 각 메뉴마다 음성 영상이 있고, 영상은 내려받아 공유할 수 있으며, 설명서는 PDF로 인쇄할 수 있어요.",
+     "ekran_pc": "pc_90_kilavuz",
+     "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "baslik": "지금 시작하세요",
+   "_kaynak": "922b2bdc77",
+   "sahneler": [
+    {
+     "id": "d_kapanis",
+     "tur": "kapanis",
+     "metin": "이게 전부예요. Netice Sınav는 무료로 설치하고, 계정도 필요 없고, 데이터는 내 기기에만 남아요. 읽고, 풀고, 결과를 확인하세요. 시험 잘 보길 응원해요!",
+     "_kaynak": "787d08acf0"
+    }
+   ]
+  }
+ ]
+}

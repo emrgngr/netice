@@ -1,0 +1,1684 @@
+{
+ "_not": "OTOMATİK ÇEVİRİ (Simplified Chinese): python3 tool/sinav_video/senaryo_cevir.py zh. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
+ "_ui": {
+  "bolum": "第{0}章",
+  "kapak_alt": "介绍与使用指南",
+  "kapak_rozet": "15,800+ 道原创题",
+  "slogan": "读一读,做一做,看见成绩。",
+  "maddeler": [
+   "免费下载",
+   "无需账号",
+   "数据留在设备上"
+  ],
+  "_kaynak": "b4625907ed"
+ },
+ "kisa": [
+  {
+   "id": "k_kanca",
+   "tur": "ekran",
+   "ekran": "tel_00_ilk_acilis",
+   "manset": "15,800+ 道题。\n所有考试。",
+   "metin": "一万五千八百多道题,三百四十五个知识点;所有考试,尽在一个应用:Netice Sınav。",
+   "isaretler": [
+    {
+     "kutu": [
+      18,
+      344,
+      372,
+      570
+     ],
+     "kelime": "一个应用",
+     "yazi": "一应俱全",
+     "kutu_pc": [
+      396,
+      340,
+      970,
+      570
+     ]
+    }
+   ],
+   "ekran_pc": "pc_00_ilk_acilis",
+   "rozet": "新版本 1.0.7",
+   "_kaynak": "fb5111c78f"
+  },
+  {
+   "id": "k_ozet",
+   "tur": "ekran",
+   "ekran": "tel_80_konu_anlatimi",
+   "ekran2": "tel_04_hap_bilgi",
+   "manset": "详细讲解\n与要点卡",
+   "metin": "每个知识点都有带例题解析的详细讲解,还有考试常考的要点卡,快速复习。",
+   "isaretler": [
+    {
+     "kutu": [
+      12,
+      410,
+      380,
+      830
+     ],
+     "kelime": "详细讲解",
+     "yazi": "带解析的例题",
+     "kutu_pc": [
+      316,
+      456,
+      1050,
+      680
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      140,
+      370,
+      738
+     ],
+     "kelime": "要点卡",
+     "yazi": "考试常考!",
+     "ekran2": true,
+     "kutu_pc": [
+      424,
+      136,
+      942,
+      750
+     ]
+    }
+   ],
+   "ekran_pc": "pc_80_konu_anlatimi",
+   "ekran2_pc": "pc_04_hap_bilgi",
+   "_kaynak": "81c3e48973"
+  },
+  {
+   "id": "k_deneme",
+   "tur": "ekran",
+   "ekran": "tel_06_sonuc",
+   "manset": "净胜分\n立刻出炉",
+   "metin": "做完模拟考试,净胜分马上出来,错题自动进入错题本。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      88,
+      372,
+      302
+     ],
+     "kelime": "净胜分",
+     "yazi": "净胜分与成功",
+     "kutu_pc": [
+      320,
+      64,
+      1046,
+      216
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      272,
+      372,
+      358
+     ],
+     "kelime": "错题",
+     "yazi": "进入错题本",
+     "kutu_pc": [
+      564,
+      232,
+      802,
+      320
+     ]
+    }
+   ],
+   "ekran_pc": "pc_06_sonuc",
+   "_kaynak": "378ac0c1b6"
+  },
+  {
+   "id": "k_guvenlik",
+   "tur": "ekran",
+   "ekran": "tel_70_guvenlik_merkezi",
+   "ekran2": "tel_72_kronometre",
+   "ekran_pc": "pc_70_guvenlik_merkezi",
+   "ekran2_pc": "pc_72_kronometre",
+   "manset": "警察、宪兵、\n军人考生",
+   "rozet": "新板块",
+   "metin": "警察、宪兵和军人考生的新板块:秒表计时,面试演练。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      90,
+      374,
+      272
+     ],
+     "kelime": "警察",
+     "yazi": "警务与军事人员",
+     "kutu_pc": [
+      207,
+      62,
+      1154,
+      161
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      148,
+      374,
+      394
+     ],
+     "kelime": "秒表",
+     "yazi": "障碍跑秒表",
+     "ekran2": true,
+     "kutu_pc": [
+      316,
+      124,
+      1044,
+      362
+     ]
+    }
+   ],
+   "_kaynak": "3eabc79e45"
+  },
+  {
+   "id": "k_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_75_mevzuat_karti",
+   "ekran_pc": "pc_75_mevzuat_karti",
+   "manset": "法规变了?\n你会第一时间知道。",
+   "rozet": "新",
+   "metin": "法规一变就会出现提示卡,过时的题目会自动下架。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      94,
+      374,
+      382
+     ],
+     "kelime": "提示卡",
+     "yazi": "法规卡片",
+     "kutu_pc": [
+      275,
+      95,
+      838,
+      308
+     ]
+    }
+   ],
+   "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_kapanis",
+   "tur": "kapanis",
+   "metin": "支持 Android、iPhone、Windows 和 Mac;无需账号,完全免费。",
+   "_kaynak": "4dab61d3ac"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "giris",
+   "baslik": "Netice Sınav是什么?",
+   "_kaynak": "ee01cbccc8",
+   "sahneler": [
+    {
+     "id": "d_kapak",
+     "tur": "kapak",
+     "metin": "欢迎来到 Netice Sınav。这个视频会带你一个板块一个板块地认识整个应用。从公务员选拔考试到高中升学考试,从外语水平测试到警察和军人考试;一万五千八百多道原创题目,备考需要的一切,都在这一个应用里。",
+     "_kaynak": "114e9c3d31"
+    },
+    {
+     "id": "d_vaat",
+     "tur": "ekran",
+     "ekran": "tel_00_ilk_acilis",
+     "baslik": "阅读。做题。看结果。",
+     "maddeler": [
+      "3–5 分钟知识点总结",
+      "考试常考的要点卡",
+      "真实计时的模拟考试",
+      "无需账号,数据在本机"
+     ],
+     "metin": "这个应用的理念很简单:先读简短的总结,再做题,马上看到结果。而且不用注册账号,你的学习数据只保存在你自己的设备上。",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        344,
+        372,
+        570
+       ],
+       "kelime": "简短",
+       "yazi": "四大核心功能",
+       "kutu_pc": [
+        396,
+        340,
+        970,
+        570
+       ]
+      }
+     ],
+     "ekran_pc": "pc_00_ilk_acilis",
+     "_kaynak": "a2ac076c41"
+    },
+    {
+     "id": "d_bilgisayar",
+     "tur": "pc",
+     "ekran": "pc_01_ana",
+     "baslik": "手机和电脑都能用",
+     "metin": "Netice Sınav 可以在 Android 手机、iPhone、Windows 和 Mac 上使用。在大屏幕上,内容分成两栏,一目了然。",
+     "_kaynak": "84db8b8db6"
+    }
+   ]
+  },
+  {
+   "id": "baslarken",
+   "baslik": "入门与首页",
+   "_kaynak": "b09f030cf4",
+   "sahneler": [
+    {
+     "id": "d_ana",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "距离考试还有几天?",
+     "maddeler": [
+      "选择你的考试:KPSS、YKS、YDS、ALES、DGS、LGS、驾照、TUS……",
+      "倒计时和每日目标圆环",
+      "今天学什么,已经安排好"
+     ],
+     "metin": "第一次打开时,你要选择备考的考试。在首页,你能看到距离考试还有多少天,还有每日目标圆环。今天学什么也已经安排好了,点一下“继续”按钮就行。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        374,
+        302
+       ],
+       "kelime": "多少天",
+       "yazi": "倒计时 + 目标",
+       "kutu_pc": [
+        292,
+        96,
+        856,
+        296
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "daf7db3eae"
+    },
+    {
+     "id": "d_seri",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "连续打卡和5分钟套餐",
+     "maddeler": [
+      "每天学习,连续打卡不断增长",
+      "每月 2 次冻结机会",
+      "时间不多:5 分钟套餐"
+     ],
+     "metin": "你每天学一点,连续打卡天数就会增长。如果哪天漏了,每月有两次连续打卡冻结机会,保住你的记录。时间不多的话,用五分钟的每日套餐,也能完成当天的学习。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        196,
+        445
+       ],
+       "kelime": "连续打卡天数",
+       "yazi": "连续打卡",
+       "kutu_pc": [
+        292,
+        316,
+        568,
+        450
+       ]
+      },
+      {
+       "kutu": [
+        196,
+        330,
+        374,
+        445
+       ],
+       "kelime": "五分钟",
+       "yazi": "5 分钟套餐",
+       "kutu_pc": [
+        582,
+        316,
+        856,
+        450
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "99054b953c"
+    },
+    {
+     "id": "d_paket",
+     "tur": "ekran",
+     "ekran": "tel_10_gunluk_paket",
+     "baslik": "今日套餐",
+     "maddeler": [
+      "1 张要点卡",
+      "3 道题,即时解析",
+      "1 次复习"
+     ],
+     "metin": "每日套餐会依次给你一张要点卡、三道题和一次复习。在公交上、排队时或者课间,轻松就能完成。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        166,
+        374,
+        436
+       ],
+       "kelime": "依次",
+       "yazi": "共 5 分钟",
+       "kutu_pc": [
+        420,
+        164,
+        946,
+        424
+       ]
+      }
+     ],
+     "ekran_pc": "pc_10_gunluk_paket",
+     "_kaynak": "46be4e4f9d"
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "baslik": "知识讲解、总结与点滴知识",
+   "_kaynak": "df09d0b7a5",
+   "sahneler": [
+    {
+     "id": "d_harita",
+     "tur": "ekran",
+     "ekran": "tel_02_calis",
+     "baslik": "知识点地图",
+     "maddeler": [
+      "科目和知识点按顺序排列",
+      "每个知识点显示阅读时长、要点卡和题目数",
+      "完成进度以百分比显示"
+     ],
+     "metin": "“学习”标签页就是你这门考试的知识点地图。每个知识点的阅读时长、要点卡和题目数量,还有你完成了多少,都用百分比显示出来。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        228,
+        374,
+        300
+       ],
+       "kelime": "百分比",
+       "yazi": "你的进度",
+       "kutu_pc": [
+        444,
+        218,
+        1170,
+        298
+       ]
+      }
+     ],
+     "ekran_pc": "pc_02_konu",
+     "_kaynak": "408a60d9ea"
+    },
+    {
+     "id": "d_lgs",
+     "tur": "ekran",
+     "ekran": "tel_78_lgs_dersler",
+     "ekran_pc": "pc_78_lgs_dersler",
+     "baslik": "345 个知识点,15,800 多道题",
+     "maddeler": [
+      "345 个知识点,15,800 多道原创题",
+      "教师考试:学院入学考试和 25 个专业科目",
+      "LGS:自然科学、革命史、宗教文化",
+      "外语考试支持 23 种语言"
+     ],
+     "metin": "题库已经超过一万五千八百道;三百四十五个知识点,每一个都有题。高中升学考试新增了自然科学、革命史和宗教文化;教师考生则有教育部学院入学考试,以及全部二十五个教师专业科目测试。外语水平测试支持二十三种语言。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        180,
+        374,
+        480
+       ],
+       "kelime": "自然科学",
+       "yazi": "新增:自然科学",
+       "kutu_pc": [
+        440,
+        160,
+        1172,
+        560
+       ]
+      }
+     ],
+     "_kaynak": "1c4ee7e6c5"
+    },
+    {
+     "id": "d_ozet",
+     "tur": "ekran",
+     "ekran": "tel_03_konu_ozeti",
+     "baslik": "简短总结或详细讲解",
+     "maddeler": [
+      "简短总结:3–5 分钟复习",
+      "标记为已读",
+      "想听也可以语音收听"
+     ],
+     "metin": "每个知识点有两种选择:详细的知识点讲解,或者三到五分钟就能读完的简短总结。读完后知识点会被标记。点右上角的耳机图标,还能像听播客一样听这个知识点。",
+     "isaretler": [
+      {
+       "kutu": [
+        14,
+        124,
+        330,
+        156
+       ],
+       "kelime": "三",
+       "yazi": "阅读时长",
+       "kutu_pc": [
+        336,
+        116,
+        586,
+        138
+       ]
+      },
+      {
+       "kutu": [
+        338,
+        36,
+        384,
+        72
+       ],
+       "kelime": "耳机",
+       "yazi": "收听",
+       "kutu_pc": [
+        1330,
+        20,
+        1366,
+        54
+       ]
+      }
+     ],
+     "ekran_pc": "pc_03_konu_ozeti",
+     "_kaynak": "8e726fb8dd"
+    },
+    {
+     "id": "d_anlatim",
+     "tur": "ekran",
+     "ekran": "tel_80_konu_anlatimi",
+     "ekran_pc": "pc_80_konu_anlatimi",
+     "baslik": "详细知识点讲解",
+     "maddeler": [
+      "345 个知识点全部严谨又通俗",
+      "大量带解析的例题,多种题型",
+      "每章结尾附考试提示"
+     ],
+     "metin": "在知识点讲解标签页里,每个知识点都从头到尾分章节讲解。你可以从目录跳到任何一个章节。每个章节都有带解析的例题和不同题型;章末的考试提示,会告诉你这个知识点在考试中是怎么出题的。",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        410,
+        380,
+        830
+       ],
+       "kelime": "带解析的例题",
+       "yazi": "带解析的例题",
+       "kutu_pc": [
+        316,
+        456,
+        1050,
+        680
+       ]
+      }
+     ],
+     "_kaynak": "ab6af1a1b6"
+    },
+    {
+     "id": "d_mebi",
+     "tur": "ekran",
+     "ekran": "tel_84_mebi",
+     "ekran_pc": "pc_84_mebi",
+     "baslik": "在 MEBİ 学习这个知识点",
+     "maddeler": [
+      "适用于高中升学考试和大学入学考试知识点",
+      "复制知识点名称,打开 MEBİ",
+      "教育部的免费平台"
+     ],
+     "metin": "如果你在备考高中升学考试或大学入学考试,知识点页面会出现“在 MEBİ 学习这个知识点”按钮。点一下,知识点名称就会被复制,同时打开教育部的免费平台 MEBİ;粘贴到搜索框就可以了。",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        168,
+        233,
+        207
+       ],
+       "kelime": "按钮",
+       "yazi": "MEBİ 快捷入口",
+       "kutu_pc": [
+        316,
+        142,
+        536,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "1d2249b7d9"
+    },
+    {
+     "id": "d_hap",
+     "tur": "ekran",
+     "ekran": "tel_04_hap_bilgi",
+     "baslik": "要点卡",
+     "maddeler": [
+      "考试常考知识,一张一张来",
+      "翻开卡片,看答案",
+      "不会的会加入复习列表"
+     ],
+     "metin": "要点卡会把考试里最常出现的知识点,像提问一样问你。翻开卡片就能看到答案。你可以选“我会了”或者“重新复习”;不会的卡片会加入你的复习列表。",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        140,
+        370,
+        738
+       ],
+       "kelime": "翻开",
+       "yazi": "点一下,翻过来",
+       "kutu_pc": [
+        424,
+        136,
+        942,
+        750
+       ]
+      }
+     ],
+     "ekran_pc": "pc_04_hap_bilgi",
+     "_kaynak": "502f06af7d"
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "baslik": "刷题与模拟考试",
+   "_kaynak": "44c80d55cb",
+   "sahneler": [
+    {
+     "id": "d_soru",
+     "tur": "ekran",
+     "ekran": "tel_05_soru",
+     "baslik": "做题,马上看解析",
+     "maddeler": [
+      "正确答案和简短解析",
+      "计时器",
+      "一键反馈有误的题目"
+     ],
+     "metin": "在知识点末尾的题目里,你一选好答案,就能看到正确答案和简短解析。如果发现哪道题有错,可以用右上角的小旗子告诉我们。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        482,
+        372,
+        552
+       ],
+       "kelime": "正确答案",
+       "yazi": "正确答案",
+       "kutu_pc": [
+        336,
+        420,
+        1062,
+        480
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        636,
+        372,
+        740
+       ],
+       "kelime": "简短解析",
+       "yazi": "解析",
+       "kutu_pc": [
+        336,
+        564,
+        1062,
+        660
+       ]
+      }
+     ],
+     "ekran_pc": "pc_05_soru",
+     "_kaynak": "93264b35e2"
+    },
+    {
+     "id": "d_deneme",
+     "tur": "ekran",
+     "ekran": "tel_07_deneme",
+     "baslik": "真实计时的模拟考试",
+     "maddeler": [
+      "综合模拟考试和科目测试",
+      "按真实考试节奏计时",
+      "自动计算净胜分"
+     ],
+     "metin": "在模拟考试标签页里,有综合模拟考试和科目测试。时间按真实考试每道题的用时来设定;答案在最后显示,你的净胜分也会自动算出来。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        370,
+        298
+       ],
+       "kelime": "时间",
+       "yazi": "真实节奏",
+       "kutu_pc": [
+        460,
+        64,
+        1186,
+        256
+       ]
+      }
+     ],
+     "ekran_pc": "pc_07_deneme",
+     "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sonuc",
+     "tur": "ekran",
+     "ekran": "tel_06_sonuc",
+     "baslik": "结果与分科目分析",
+     "maddeler": [
+      "净分、正确率、用时",
+      "分科目:对、错、空白",
+      "分享成绩"
+     ],
+     "metin": "在结果页面,你能看到自己的净分、正确率和用时。通过分科目分析,你马上就知道在哪一科丢了分。如果你愿意,还可以把成绩分享给朋友。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        302
+       ],
+       "kelime": "净分",
+       "yazi": "净分",
+       "kutu_pc": [
+        320,
+        64,
+        1046,
+        216
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        445,
+        372,
+        545
+       ],
+       "kelime": "科目",
+       "yazi": "分科目",
+       "kutu_pc": [
+        318,
+        368,
+        1048,
+        504
+       ]
+      }
+     ],
+     "ekran_pc": "pc_06_sonuc",
+     "_kaynak": "a53c34fc01"
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "baslik": "错题本与复习",
+   "_kaynak": "d8703a46f1",
+   "sahneler": [
+    {
+     "id": "d_defter",
+     "tur": "ekran",
+     "ekran": "tel_08_defter",
+     "baslik": "错题不会消失",
+     "maddeler": [
+      "错题自动进入错题本",
+      "用“再练一遍”重做",
+      "答对的题从本子里移除"
+     ],
+     "metin": "你做错的每一道题,都会自动进入错题本。点“再练一遍”,就能重新做这些题;答对的题会从本子里移除。这样你就能毫无遗漏地走进考场。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        196,
+        245
+       ],
+       "kelime": "错",
+       "yazi": "错题",
+       "kutu_pc": [
+        444,
+        74,
+        804,
+        230
+       ]
+      },
+      {
+       "kutu": [
+        200,
+        88,
+        372,
+        245
+       ],
+       "kelime": "再练一遍",
+       "yazi": "复习卡片",
+       "kutu_pc": [
+        810,
+        74,
+        1170,
+        230
+       ]
+      }
+     ],
+     "ekran_pc": "pc_08_defter",
+     "_kaynak": "2f1d8d7395"
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "baslik": "图书馆与播客",
+   "_kaynak": "c2a679bef4",
+   "sahneler": [
+    {
+     "id": "d_kutuphane",
+     "tur": "ekran",
+     "ekran": "tel_30_kutuphane_podcast",
+     "baslik": "让笔记变成播客",
+     "maddeler": [
+      "添加PDF、Word或文字笔记",
+      "自动提炼重点",
+      "4、8或15分钟的音频"
+     ],
+     "metin": "你可以把自己的学习笔记加进资料库:PDF、Word,或者粘贴的一段文字。点“制作播客”,应用会提炼笔记的重点,做成四分钟、八分钟或十五分钟的音频。不需要网络。",
+     "isaretler": [
+      {
+       "kutu": [
+        200,
+        698,
+        358,
+        750
+       ],
+       "kelime": "播客",
+       "yazi": "一键完成",
+       "kutu_pc": [
+        854,
+        610,
+        1010,
+        660
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        306,
+        372,
+        530
+       ],
+       "kelime": "四分钟",
+       "yazi": "我的播客",
+       "kutu_pc": [
+        340,
+        250,
+        1026,
+        430
+       ]
+      }
+     ],
+     "ekran_pc": "pc_30_kutuphane_podcast",
+     "_kaynak": "0748a9e007"
+    },
+    {
+     "id": "d_oynatici",
+     "tur": "ekran",
+     "ekran": "tel_31_podcast_oynatici",
+     "baslik": "戴上耳机,想听哪就听哪",
+     "maddeler": [
+      "关屏也能播放",
+      "耳机按键暂停、继续",
+      "语速、睡眠定时、双人讲解",
+      "从上次听到的地方继续"
+     ],
+     "metin": "播放器会把正在朗读的句子放大显示。就算关掉屏幕,也会继续播放;用耳机上的按键就能暂停和继续。你还可以调节语速、设置睡眠定时,从章节列表跳到任何地方。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        430
+       ],
+       "kelime": "句子",
+       "yazi": "当前朗读句",
+       "kutu_pc": [
+        156,
+        80,
+        768,
+        426
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        456,
+        372,
+        548
+       ],
+       "kelime": "语速",
+       "yazi": "语速与睡眠",
+       "kutu_pc": [
+        156,
+        446,
+        666,
+        488
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        606,
+        372,
+        844
+       ],
+       "kelime": "章节",
+       "yazi": "想跳哪就跳哪",
+       "kutu_pc": [
+        792,
+        88,
+        1210,
+        622
+       ]
+      }
+     ],
+     "ekran_pc": "pc_31_podcast_oynatici",
+     "_kaynak": "5c281b5958"
+    },
+    {
+     "id": "d_podcast_pc",
+     "tur": "pc",
+     "ekran": "pc_31_podcast_oynatici",
+     "baslik": "在电脑上也能听",
+     "metin": "同样的播客,你也可以在电脑上听;大屏幕上,章节列表就在一旁。",
+     "_kaynak": "d320f8ea93"
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "baslik": "徽章与专注模式",
+   "_kaynak": "08754f2d91",
+   "sahneler": [
+    {
+     "id": "d_rozet",
+     "tur": "ekran",
+     "ekran": "tel_09_profil_rozetler",
+     "baslik": "用徽章保持动力",
+     "maddeler": [
+      "连续天数、题数和时长徽章",
+      "最长连续纪录和总学习时长",
+      "无需账号的个人资料"
+     ],
+     "metin": "在个人资料里,你能看到连续天数、最长连续纪录、做过的题数和总学习时长。学得越多,就会解锁新徽章,每个徽章都带你走向下一个。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        205,
+        372,
+        290
+       ],
+       "kelime": "连续天数",
+       "yazi": "你的统计",
+       "kutu_pc": [
+        460,
+        180,
+        1186,
+        286
+       ]
+      },
+      {
+       "kutu": [
+        12,
+        328,
+        376,
+        752
+       ],
+       "kelime": "徽章",
+       "yazi": "55枚徽章",
+       "kutu_pc": [
+        460,
+        344,
+        1186,
+        816
+       ]
+      }
+     ],
+     "ekran_pc": "pc_09_profil_rozetler",
+     "_kaynak": "ac9f487312"
+    },
+    {
+     "id": "d_odak",
+     "tur": "ekran",
+     "ekran": "tel_13_odak",
+     "baslik": "专注模式",
+     "maddeler": [
+      "25、50或90分钟",
+      "手机翻面,通知静音",
+      "时长计入连续天数"
+     ],
+     "metin": "在专注模式里,你可以开始二十五分钟、五十分钟或九十分钟的学习。把手机翻过来,静音通知;你学习的时间会计入连续天数和每日学习量。",
+     "isaretler": [
+      {
+       "kutu": [
+        62,
+        252,
+        326,
+        516
+       ],
+       "kelime": "学习",
+       "yazi": "专注计时器",
+       "kutu_pc": [
+        570,
+        236,
+        828,
+        496
+       ]
+      }
+     ],
+     "ekran_pc": "pc_13_odak",
+     "_kaynak": "30043b6097"
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "baslik": "和朋友对决",
+   "_kaynak": "44fae771e1",
+   "sahneler": [
+    {
+     "id": "d_duello",
+     "tur": "ekran",
+     "ekran": "tel_11_duello",
+     "baslik": "10题对决",
+     "maddeler": [
+      "你们俩做同样的10道题",
+      "答对多的人获胜",
+      "平局看谁更快",
+      "无需账号或服务器:用代码加入"
+     ],
+     "metin": "在对决里,你和朋友做同样的十道题。答对多的人获胜,平局就看谁更快。你先做完,再把代码发给朋友;他在“加入代码”里输入代码,就能加入对决。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        274
+       ],
+       "kelime": "同样",
+       "yazi": "规则",
+       "kutu_pc": [
+        406,
+        86,
+        992,
+        270
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        512,
+        372,
+        704
+       ],
+       "kelime": "加入代码",
+       "yazi": "用代码加入",
+       "kutu_pc": [
+        406,
+        526,
+        992,
+        680
+       ]
+      }
+     ],
+     "ekran_pc": "pc_11_duello",
+     "_kaynak": "89b5d1e80e"
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "baslik": "考试当天",
+   "_kaynak": "518a10707c",
+   "sahneler": [
+    {
+     "id": "d_sinav_gunu",
+     "tur": "ekran",
+     "ekran": "tel_12_sinav_gunu",
+     "baslik": "考试早晨,什么都别忘",
+     "maddeler": [
+      "证件、准考证、考场",
+      "出发时间、睡眠、饮食",
+      "每勾选一项,进度圆环就更满"
+     ],
+     "metin": "考试日清单会列出考试当天早上不能忘的东西:身份证件、准考证、考场建筑、出发时间。你每勾选一项,上方的圆环就会更满;这样你就能从容而充分地走进考场。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        226,
+        372,
+        768
+       ],
+       "kelime": "身份证件",
+       "yazi": "检查清单",
+       "kutu_pc": [
+        390,
+        204,
+        976,
+        752
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        210
+       ],
+       "kelime": "圆环",
+       "yazi": "做好准备",
+       "kutu_pc": [
+        390,
+        64,
+        976,
+        186
+       ]
+      }
+     ],
+     "ekran_pc": "pc_12_sinav_gunu",
+     "_kaynak": "d16502cc8b"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "baslik": "警务与军事",
+   "_kaynak": "24c315f01a",
+   "sahneler": [
+    {
+     "id": "d_guv_merkez",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran2": "tel_71_guvenlik_sinavlari",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "ekran2_pc": "pc_71_guvenlik_sinavlari",
+     "baslik": "警务与军事人员中心",
+     "metin": "全新的“安全与军事”板块,面向警察、宪兵、海岸警卫队和土耳其武装部队的人员与考生。警察学院、警校、副警长与晋升、特种行动、巡守员、宪兵与海岸警卫学院、士官与专业军士、国防大学、海关警卫、监狱看守、私人保安、消防和使团保护岗位,都在这里。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        272
+       ],
+       "kelime": "全新",
+       "yazi": "考生与在职人员",
+       "kutu_pc": [
+        207,
+        62,
+        1154,
+        161
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        560
+       ],
+       "kelime": "警察学院",
+       "yazi": "安全类考试",
+       "ekran2": true,
+       "kutu_pc": [
+        207,
+        52,
+        1158,
+        352
+       ]
+      }
+     ],
+     "_kaynak": "d3a6283ccf"
+    },
+    {
+     "id": "d_guv_dersler",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "baslik": "新科目与新工具",
+     "metin": "新增了警务职业知识、军事通识、使团保护与海外任务、面试与体能等科目。中心里还有四个工具在等你:体能、面试演练、值班模式和晋升日历。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        284,
+        374,
+        603
+       ],
+       "kelime": "四个工具",
+       "yazi": "4个新工具",
+       "kutu_pc": [
+        207,
+        176,
+        1154,
+        331
+       ]
+      }
+     ],
+     "_kaynak": "a8b20b6123"
+    },
+    {
+     "id": "d_guv_kronometre",
+     "tur": "ekran",
+     "ekran": "tel_72_kronometre",
+     "ekran_pc": "pc_72_kronometre",
+     "baslik": "体能测试秒表",
+     "metin": "跑障碍或跑步时,启动秒表,记录每一圈和你的用时。输入目标成绩,进步曲线和每周训练计划会显示你的进展。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        148,
+        374,
+        394
+       ],
+       "kelime": "秒表",
+       "yazi": "圈数与用时",
+       "kutu_pc": [
+        316,
+        124,
+        1044,
+        362
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        620,
+        374,
+        812
+       ],
+       "kelime": "进步",
+       "yazi": "进步曲线",
+       "kutu_pc": [
+        316,
+        600,
+        1044,
+        800
+       ]
+      }
+     ],
+     "_kaynak": "ea020754c0"
+    },
+    {
+     "id": "d_guv_mulakat",
+     "tur": "ekran",
+     "ekran": "tel_73_mulakat_provasi",
+     "ekran_pc": "pc_73_mulakat_provasi",
+     "baslik": "语音面试演练",
+     "metin": "在面试演练中,题目会被朗读出来。你先思考三十秒,然后在两分钟内作答,再给自己打一到五分。不会录音。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        262,
+        374,
+        540
+       ],
+       "kelime": "朗读",
+       "yazi": "语音朗读题目",
+       "kutu_pc": [
+        320,
+        184,
+        1044,
+        401
+       ]
+      }
+     ],
+     "_kaynak": "e95450ace8"
+    },
+    {
+     "id": "d_guv_nobet",
+     "tur": "ekran",
+     "ekran": "tel_74_nobet_modu",
+     "ekran_pc": "pc_74_nobet_modu",
+     "baslik": "值班模式与晋升日历",
+     "metin": "在值班模式里,你选择自己的排班方式;应用会根据你的休息日推荐学习时间,值班间隙你可以做五分钟的小测验。你还可以把晋升、课程和报名日期加入日历。针对部队和机关,还有适合集体使用的机构套餐。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        374,
+        676
+       ],
+       "kelime": "排班",
+       "yazi": "排班方式",
+       "kutu_pc": [
+        316,
+        236,
+        1044,
+        633
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        216
+       ],
+       "kelime": "小测验",
+       "yazi": "5分钟小测验",
+       "kutu_pc": [
+        316,
+        60,
+        1044,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "43ac895ee5"
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "baslik": "菜单、搜索与日历",
+   "_kaynak": "53d9ec8fc7",
+   "sahneler": [
+    {
+     "id": "d_menu",
+     "tur": "ekran",
+     "ekran": "tel_81_menu",
+     "ekran_pc": "pc_81_menu",
+     "baslik": "所有板块,一个菜单",
+     "maddeler": [
+      "所有板块分组呈现在一个列表里",
+      "菜单内搜索",
+      "手机和电脑上一致"
+     ],
+     "metin": "左上角的菜单,把应用的所有板块分组放在一个列表里。找不到想要的,在菜单里的搜索框输入就行。",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        100,
+        330,
+        148
+       ],
+       "kelime": "搜索",
+       "yazi": "在菜单中搜索",
+       "kutu_pc": [
+        15,
+        76,
+        364,
+        126
+       ]
+      }
+     ],
+     "_kaynak": "716bffe448"
+    },
+    {
+     "id": "d_arama",
+     "tur": "ekran",
+     "ekran": "tel_82_arama",
+     "ekran_pc": "pc_82_arama",
+     "baslik": "快速搜索",
+     "maddeler": [
+      "知识点、hap bilgi、题目和笔记",
+      "上万道题中瞬间找到",
+      "电脑上按Ctrl加F"
+     ],
+     "metin": "快速搜索会在一个搜索框里查找知识点、hap bilgi、上万道题和你自己的笔记。比如输入洛桑,相关的hap bilgi和题目马上就列出来。在电脑上按Ctrl加F键打开。",
+     "isaretler": [
+      {
+       "kutu": [
+        8,
+        112,
+        382,
+        195
+       ],
+       "kelime": "洛桑",
+       "yazi": "即时结果",
+       "kutu_pc": [
+        10,
+        96,
+        1356,
+        148
+       ]
+      }
+     ],
+     "_kaynak": "c162a1b8cd"
+    },
+    {
+     "id": "d_takvim",
+     "tur": "ekran",
+     "ekran": "tel_85_resmi_takvim",
+     "ekran_pc": "pc_85_resmi_takvim",
+     "baslik": "官方考试日历",
+     "maddeler": [
+      "日期来自ÖSYM日历",
+      "每天更新",
+      "倒计时和报名提醒"
+     ],
+     "metin": "考试和报名日期,每天都会根据ÖSYM的官方日历更新。倒计时和报名提醒都用这些日期;你愿意的话,一键就能加到自己的日历里。",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        450,
+        380,
+        610
+       ],
+       "kelime": "报名",
+       "yazi": "官方日期",
+       "kutu_pc": [
+        320,
+        370,
+        1046,
+        572
+       ]
+      }
+     ],
+     "_kaynak": "bc2c8ab58e"
+    },
+    {
+     "id": "d_cikmis",
+     "tur": "ekran",
+     "ekran": "tel_83_cikmis_sorular",
+     "ekran_pc": "pc_83_cikmis_sorular",
+     "baslik": "官方历年真题",
+     "maddeler": [
+      "机构自己的试题册页面",
+      "不复制,只提供链接",
+      "应用内题目均为原创"
+     ],
+     "metin": "官方历年真题板块,会针对每个考试,直接打开考试评估、选拔与安置中心或教育部的试题册页面。我们不会复制这些题目;应用里的题目都是我们自己编写的原创题。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        225,
+        384,
+        295
+       ],
+       "kelime": "直接",
+       "yazi": "官方来源",
+       "kutu_pc": [
+        324,
+        190,
+        1040,
+        240
+       ]
+      }
+     ],
+     "_kaynak": "8a62a6d7ff"
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "baslik": "法规卡片与新版本",
+   "_kaynak": "99d33060a0",
+   "sahneler": [
+    {
+     "id": "d_mevzuat",
+     "tur": "ekran",
+     "ekran": "tel_75_mevzuat_karti",
+     "ekran_pc": "pc_75_mevzuat_karti",
+     "baslik": "法规变更,第一时间知道",
+     "metin": "宪法、法律或条例一旦变更,你的首页就会出现一张mevzuat卡片。卡片会显示哪些知识点受到影响;已经失效的题目,会自动从测验、模拟考试和每日题包中移除。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        94,
+        374,
+        382
+       ],
+       "kelime": "mevzuat卡片",
+       "yazi": "法规卡片",
+       "kutu_pc": [
+        275,
+        95,
+        838,
+        308
+       ]
+      }
+     ],
+     "_kaynak": "3f3e95ad13"
+    },
+    {
+     "id": "d_yeni_surum",
+     "tur": "ekran",
+     "ekran": "tel_76_yeni_surum_karti",
+     "ekran2": "tel_77_yenilikler",
+     "ekran_pc": "pc_76_yeni_surum_karti",
+     "ekran2_pc": "pc_77_yenilikler",
+     "baslik": "新版本已就绪",
+     "metin": "有新版本时,首页会出现“新版本已就绪”卡片;轻轻一点就能更新,你的数据原封不动。更新之后,“本版本新功能”窗口会告诉你有哪些变化。",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        99,
+        374,
+        234
+       ],
+       "kelime": "新版本已就绪",
+       "yazi": "一键更新",
+       "kutu_pc": [
+        275,
+        95,
+        842,
+        234
+       ]
+      },
+      {
+       "kutu": [
+        40,
+        100,
+        350,
+        760
+       ],
+       "kelime": "本版本新功能",
+       "yazi": "新功能",
+       "ekran2": true,
+       "kutu_pc": [
+        460,
+        110,
+        906,
+        740
+       ]
+      }
+     ],
+     "_kaynak": "f3d21b65d7"
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "baslik": "分数计算与工具",
+   "_kaynak": "158523158b",
+   "sahneler": [
+    {
+     "id": "d_puan",
+     "tur": "ekran",
+     "ekran": "tel_41_puan_hesaplama",
+     "baslik": "分数计算",
+     "metin": "在分数计算里,你可以填写答对和答错的题数,或者一键导入最近一次模拟考试。预估分数马上就出来;你还可以给自己设一个目标分数。",
+     "ekran_pc": "pc_41_puan_hesaplama",
+     "_kaynak": "1f58c450ee"
+    },
+    {
+     "id": "d_cevap",
+     "tur": "ekran",
+     "ekran": "tel_42_cevap_kontrolu",
+     "baslik": "考后核对答案",
+     "metin": "考试结束、答案公布后,你把自己的答案一个字母一个字母填进去。答对、答错、净分和预估分数,立刻为你算好。",
+     "_kaynak": "e4fe2f3d07"
+    },
+    {
+     "id": "d_kelime",
+     "tur": "ekran",
+     "ekran": "tel_46_kelime_oyunlari",
+     "baslik": "单词游戏",
+     "metin": "如果你在准备语言类考试,可以用单词游戏来配对学术词汇,用快速选择来巩固,还能听到它们的发音。",
+     "_kaynak": "66df94e960"
+    },
+    {
+     "id": "d_fethet",
+     "tur": "ekran",
+     "ekran": "tel_45_konu_haritasi",
+     "baslik": "知识地图与点滴收藏",
+     "metin": "在知识地图上,每学完一个知识点,你就征服一块区域。你学过的卡片会收进知识点滴收藏;试着找到稀有的闪光卡片吧。",
+     "ekran_pc": "pc_45_konu_haritasi",
+     "ekran2": "tel_44_hap_koleksiyonu",
+     "ekran2_pc": "pc_44_hap_koleksiyonu",
+     "_kaynak": "167d10ee26"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "baslik": "人工智能助手",
+   "_kaynak": "a07abe9e22",
+   "sahneler": [
+    {
+     "id": "d_yz_acikla",
+     "tur": "ekran",
+     "ekran": "tel_51_yanlisimi_acikla",
+     "baslik": "解释我的错误",
+     "metin": "做错一道题时,点一下“解释我的错误”。人工智能会一步一步讲解解法,告诉你选的选项为什么错,还会给你一条好记的简短规则。",
+     "_kaynak": "d639a3da7d"
+    },
+    {
+     "id": "d_yz_foto",
+     "tur": "ekran",
+     "ekran": "tel_53_fotograftan_soru",
+     "baslik": "拍照搜题",
+     "metin": "遇到不会的题,拍张照,或者从相册里选一张;解法会一步一步讲给你听。",
+     "_kaynak": "5a6cff995d"
+    },
+    {
+     "id": "d_yz_plan",
+     "tur": "ekran",
+     "ekran": "tel_52_haftalik_plan",
+     "baslik": "专属每周计划",
+     "metin": "每周计划会根据你的薄弱知识点和距离考试的天数,为你制定七天的学习安排。人工智能功能需要联网。",
+     "ekran_pc": "pc_52_haftalik_plan",
+     "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "baslik": "联赛、全国模拟考与小组",
+   "_kaynak": "76019507c1",
+   "sahneler": [
+    {
+     "id": "d_lig",
+     "tur": "ekran",
+     "ekran": "tel_61_lig",
+     "baslik": "每周联赛",
+     "metin": "在每周联赛里,你和三十个人一起竞争。你越努力,积分越高;到了周末,排名靠前的人会晋级到更高一级的联赛。",
+     "ekran_pc": "pc_61_lig",
+     "_kaynak": "3769d902e1"
+    },
+    {
+     "id": "d_turkiye",
+     "tur": "ekran",
+     "ekran": "tel_62_turkiye_geneli",
+     "baslik": "全国模拟考试",
+     "metin": "每周所有人做同一套模拟考试。考完之后,你能看到自己的真实排名和百分位。",
+     "_kaynak": "68afa49f2b"
+    },
+    {
+     "id": "d_grup",
+     "tur": "ekran",
+     "ekran": "tel_63_ogretmen_panosu",
+     "baslik": "班级和课程小组",
+     "metin": "老师创建一个小组,把邀请码分享给全班;你用邀请码加入。在老师看板上,可以看到作业和全班的进度。社区里只会显示你的昵称。",
+     "ekran_pc": "pc_63_ogretmen_panosu",
+     "_kaynak": "101ab76efc"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "设置、阅读与分享",
+   "_kaynak": "8a82083038",
+   "sahneler": [
+    {
+     "id": "d_okuma",
+     "tur": "ekran",
+     "ekran": "tel_49_okuma_ses",
+     "baslik": "阅读与声音",
+     "metin": "在阅读和声音里,你可以选一种便于阅读的字体,调整字号和行距。菜单支持十五种语言;外观可以选白天、夜间或自动。",
+     "_kaynak": "175b3bb2e6"
+    },
+    {
+     "id": "d_paylas",
+     "tur": "ekran",
+     "ekran": "tel_47_sonuc_karti",
+     "baslik": "成绩卡片与每周总结",
+     "metin": "你可以把模拟考试成绩做成一张漂亮的卡片分享出去。每周总结也能一键发给家长或老师。",
+     "ekran2": "tel_48_haftalik_ozet",
+     "_kaynak": "e56762ceff"
+    },
+    {
+     "id": "d_yardim",
+     "tur": "ekran",
+     "ekran": "tel_90_kilavuz",
+     "baslik": "指南与视频教程",
+     "metin": "不管在哪里卡住了,菜单里的使用指南都在你身边。每个板块都有配音视频;视频可以下载和分享,指南还可以导出为PDF打印。",
+     "ekran_pc": "pc_90_kilavuz",
+     "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "baslik": "马上开始",
+   "_kaynak": "922b2bdc77",
+   "sahneler": [
+    {
+     "id": "d_kapanis",
+     "tur": "kapanis",
+     "metin": "就是这些啦。Netice Sınav免费下载,不用注册账号,你的数据都留在你的设备上。读一读,做一做,看见成绩。祝你考试顺利!",
+     "_kaynak": "787d08acf0"
+    }
+   ]
+  }
+ ]
+}

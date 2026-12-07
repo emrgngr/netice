@@ -1,0 +1,1684 @@
+{
+ "_not": "OTOMATİK ÇEVİRİ (English): python3 tool/sinav_video/senaryo_cevir.py en. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
+ "_ui": {
+  "bolum": "CHAPTER {0}",
+  "kapak_alt": "Introduction and user guide",
+  "kapak_rozet": "15,800+ ORIGINAL QUESTIONS",
+  "slogan": "Read. Solve. See the result.",
+  "maddeler": [
+   "Free download",
+   "No account needed",
+   "Data stays on your device"
+  ],
+  "_kaynak": "b4625907ed"
+ },
+ "kisa": [
+  {
+   "id": "k_kanca",
+   "tur": "ekran",
+   "ekran": "tel_00_ilk_acilis",
+   "manset": "15,800+ QUESTIONS.\nALL EXAMS.",
+   "metin": "More than fifteen thousand eight hundred questions, three hundred forty-five topics; all the exams in one single app: Netice Sınav.",
+   "isaretler": [
+    {
+     "kutu": [
+      18,
+      344,
+      372,
+      570
+     ],
+     "kelime": "single",
+     "yazi": "All in one",
+     "kutu_pc": [
+      396,
+      340,
+      970,
+      570
+     ]
+    }
+   ],
+   "ekran_pc": "pc_00_ilk_acilis",
+   "rozet": "NEW VERSION 1.0.7",
+   "_kaynak": "fb5111c78f"
+  },
+  {
+   "id": "k_ozet",
+   "tur": "ekran",
+   "ekran": "tel_80_konu_anlatimi",
+   "ekran2": "tel_04_hap_bilgi",
+   "manset": "DETAILED LESSONS\nAND KEY FACTS",
+   "metin": "Detailed explanations with solved examples for every topic, plus quick review with the key facts that show up on the exam.",
+   "isaretler": [
+    {
+     "kutu": [
+      12,
+      410,
+      380,
+      830
+     ],
+     "kelime": "Detailed",
+     "yazi": "Solved examples",
+     "kutu_pc": [
+      316,
+      456,
+      1050,
+      680
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      140,
+      370,
+      738
+     ],
+     "kelime": "key facts",
+     "yazi": "Shows up on the exam!",
+     "ekran2": true,
+     "kutu_pc": [
+      424,
+      136,
+      942,
+      750
+     ]
+    }
+   ],
+   "ekran_pc": "pc_80_konu_anlatimi",
+   "ekran2_pc": "pc_04_hap_bilgi",
+   "_kaynak": "81c3e48973"
+  },
+  {
+   "id": "k_deneme",
+   "tur": "ekran",
+   "ekran": "tel_06_sonuc",
+   "manset": "YOUR NET SCORE\nIN AN INSTANT",
+   "metin": "Take your practice exam; your net score shows up instantly, and your mistakes land in your notebook.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      88,
+      372,
+      302
+     ],
+     "kelime": "net score",
+     "yazi": "Net score and success",
+     "kutu_pc": [
+      320,
+      64,
+      1046,
+      216
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      272,
+      372,
+      358
+     ],
+     "kelime": "mistakes",
+     "yazi": "Goes to your notebook",
+     "kutu_pc": [
+      564,
+      232,
+      802,
+      320
+     ]
+    }
+   ],
+   "ekran_pc": "pc_06_sonuc",
+   "_kaynak": "378ac0c1b6"
+  },
+  {
+   "id": "k_guvenlik",
+   "tur": "ekran",
+   "ekran": "tel_70_guvenlik_merkezi",
+   "ekran2": "tel_72_kronometre",
+   "ekran_pc": "pc_70_guvenlik_merkezi",
+   "ekran2_pc": "pc_72_kronometre",
+   "manset": "POLICE, GENDARMERIE,\nMILITARY CANDIDATES",
+   "rozet": "NEW SECTION",
+   "metin": "A new section for police, gendarmerie and military candidates: a stopwatch and interview practice.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      90,
+      374,
+      272
+     ],
+     "kelime": "police",
+     "yazi": "Law enforcement and military personnel",
+     "kutu_pc": [
+      207,
+      62,
+      1154,
+      161
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      148,
+      374,
+      394
+     ],
+     "kelime": "stopwatch",
+     "yazi": "Obstacle course stopwatch",
+     "ekran2": true,
+     "kutu_pc": [
+      316,
+      124,
+      1044,
+      362
+     ]
+    }
+   ],
+   "_kaynak": "3eabc79e45"
+  },
+  {
+   "id": "k_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_75_mevzuat_karti",
+   "ekran_pc": "pc_75_mevzuat_karti",
+   "manset": "LAW CHANGED?\nYOU'LL KNOW.",
+   "rozet": "NEW",
+   "metin": "When legislation changes, a card appears, and outdated questions drop out on their own.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      94,
+      374,
+      382
+     ],
+     "kelime": "card",
+     "yazi": "Mevzuat card",
+     "kutu_pc": [
+      275,
+      95,
+      838,
+      308
+     ]
+    }
+   ],
+   "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_kapanis",
+   "tur": "kapanis",
+   "metin": "On Android, iPhone, Windows and Mac; no account, free.",
+   "_kaynak": "4dab61d3ac"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "giris",
+   "baslik": "What is Netice Sınav?",
+   "_kaynak": "ee01cbccc8",
+   "sahneler": [
+    {
+     "id": "d_kapak",
+     "tur": "kapak",
+     "metin": "Welcome to Netice Sınav. In this video you'll get to know the app from start to finish, section by section. From KPSS, the public personnel selection exam, to LGS, the high school entrance exam, from YDS, the foreign language exam, to police and military exams: with more than fifteen thousand eight hundred original questions, everything you need for your prep is in one single app.",
+     "_kaynak": "114e9c3d31"
+    },
+    {
+     "id": "d_vaat",
+     "tur": "ekran",
+     "ekran": "tel_00_ilk_acilis",
+     "baslik": "Read. Solve. See the result.",
+     "maddeler": [
+      "Topic summaries of 3–5 minutes",
+      "Key facts that show up on the exam",
+      "Real timed practice exams",
+      "No account, data stays on your device"
+     ],
+     "metin": "The idea behind the app is simple: read a short summary, solve questions, see your result right away. And you don't even need an account; your study data stays only on your device.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        344,
+        372,
+        570
+       ],
+       "kelime": "short",
+       "yazi": "Four core features",
+       "kutu_pc": [
+        396,
+        340,
+        970,
+        570
+       ]
+      }
+     ],
+     "ekran_pc": "pc_00_ilk_acilis",
+     "_kaynak": "a2ac076c41"
+    },
+    {
+     "id": "d_bilgisayar",
+     "tur": "pc",
+     "ekran": "pc_01_ana",
+     "baslik": "On phone and computer",
+     "metin": "Netice Sınav works on Android phones, iPhone, Windows and Mac. On a big screen, everything appears comfortably in two columns.",
+     "_kaynak": "84db8b8db6"
+    }
+   ]
+  },
+  {
+   "id": "baslarken",
+   "baslik": "Getting started and home",
+   "_kaynak": "b09f030cf4",
+   "sahneler": [
+    {
+     "id": "d_ana",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "How many days until your exam?",
+     "maddeler": [
+      "Pick your exam: KPSS, YKS, YDS, ALES, DGS, LGS, driving licence, TUS…",
+      "Countdown and daily goal ring",
+      "Today's study plan is ready"
+     ],
+     "metin": "The first time you open it, you pick the exam you're preparing for. On the home page you see how many days are left until your exam, and your daily goal ring. What to study today is ready too; just tap the Continue button.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        374,
+        302
+       ],
+       "kelime": "how many days",
+       "yazi": "Countdown + goal",
+       "kutu_pc": [
+        292,
+        96,
+        856,
+        296
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "daf7db3eae"
+    },
+    {
+     "id": "d_seri",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Streak and 5-minute pack",
+     "maddeler": [
+      "Study every day, grow your streak",
+      "2 freezes a month",
+      "Short on time: 5-minute pack"
+     ],
+     "metin": "The more you study each day, the more your streak grows. If you miss a day, your two streak freezes a month protect your streak. And if you're short on time, you can close out the day with the five-minute daily pack.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        196,
+        445
+       ],
+       "kelime": "your streak grows",
+       "yazi": "Streak",
+       "kutu_pc": [
+        292,
+        316,
+        568,
+        450
+       ]
+      },
+      {
+       "kutu": [
+        196,
+        330,
+        374,
+        445
+       ],
+       "kelime": "five-minute",
+       "yazi": "5 min pack",
+       "kutu_pc": [
+        582,
+        316,
+        856,
+        450
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "99054b953c"
+    },
+    {
+     "id": "d_paket",
+     "tur": "ekran",
+     "ekran": "tel_10_gunluk_paket",
+     "baslik": "Today's pack",
+     "maddeler": [
+      "1 key fact",
+      "3 questions, instant solutions",
+      "1 review"
+     ],
+     "metin": "The daily pack gives you, in order, one key fact, three questions and one review. You can easily finish it on the bus, in a queue, or between classes.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        166,
+        374,
+        436
+       ],
+       "kelime": "in order",
+       "yazi": "5 minutes total",
+       "kutu_pc": [
+        420,
+        164,
+        946,
+        424
+       ]
+      }
+     ],
+     "ekran_pc": "pc_10_gunluk_paket",
+     "_kaynak": "46be4e4f9d"
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "baslik": "Lessons, summaries and key facts",
+   "_kaynak": "df09d0b7a5",
+   "sahneler": [
+    {
+     "id": "d_harita",
+     "tur": "ekran",
+     "ekran": "tel_02_calis",
+     "baslik": "Topic map",
+     "maddeler": [
+      "Subjects and topics in order",
+      "Reading time, key facts and question count for each topic",
+      "Your completion as a percentage"
+     ],
+     "metin": "The Study tab is the topic map of your exam. For each topic you see the reading time, the number of key facts and questions, and how much you've completed as a percentage.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        228,
+        374,
+        300
+       ],
+       "kelime": "as a percentage",
+       "yazi": "Your progress",
+       "kutu_pc": [
+        444,
+        218,
+        1170,
+        298
+       ]
+      }
+     ],
+     "ekran_pc": "pc_02_konu",
+     "_kaynak": "408a60d9ea"
+    },
+    {
+     "id": "d_lgs",
+     "tur": "ekran",
+     "ekran": "tel_78_lgs_dersler",
+     "ekran_pc": "pc_78_lgs_dersler",
+     "baslik": "345 topics, over 15,800 questions",
+     "maddeler": [
+      "Over 15,800 original questions in 345 topics",
+      "Teaching: Academy Entrance Exam and 25 subject fields",
+      "LGS: Science, Revolution History, Religious Culture",
+      "23 languages in the foreign language exam"
+     ],
+     "metin": "The question bank has passed fifteen thousand eight hundred; every one of the three hundred forty-five topics has questions. For LGS, the high school entrance exam, we've added Science, Revolution History and Religious Culture. For teacher candidates, there's the Ministry of Education Academy Entrance Exam and all twenty-five ÖABT subject knowledge test fields. And the YDS foreign language exam covers twenty-three languages.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        180,
+        374,
+        480
+       ],
+       "kelime": "Science",
+       "yazi": "New: Science",
+       "kutu_pc": [
+        440,
+        160,
+        1172,
+        560
+       ]
+      }
+     ],
+     "_kaynak": "1c4ee7e6c5"
+    },
+    {
+     "id": "d_ozet",
+     "tur": "ekran",
+     "ekran": "tel_03_konu_ozeti",
+     "baslik": "Short summary or detailed lesson",
+     "maddeler": [
+      "Short summary: review in 3–5 minutes",
+      "Mark as read",
+      "Listen aloud if you like"
+     ],
+     "metin": "Every topic has two options: a detailed lesson, or a short summary you read in three to five minutes. When you've read it, the topic gets marked. With the headphone icon at the top right, you can listen to the topic like a podcast.",
+     "isaretler": [
+      {
+       "kutu": [
+        14,
+        124,
+        330,
+        156
+       ],
+       "kelime": "three",
+       "yazi": "Reading time",
+       "kutu_pc": [
+        336,
+        116,
+        586,
+        138
+       ]
+      },
+      {
+       "kutu": [
+        338,
+        36,
+        384,
+        72
+       ],
+       "kelime": "headphone",
+       "yazi": "Listen",
+       "kutu_pc": [
+        1330,
+        20,
+        1366,
+        54
+       ]
+      }
+     ],
+     "ekran_pc": "pc_03_konu_ozeti",
+     "_kaynak": "8e726fb8dd"
+    },
+    {
+     "id": "d_anlatim",
+     "tur": "ekran",
+     "ekran": "tel_80_konu_anlatimi",
+     "ekran_pc": "pc_80_konu_anlatimi",
+     "baslik": "Detailed lessons",
+     "maddeler": [
+      "Academic yet clear explanations for all 345 topics",
+      "Plenty of solved examples, different question types",
+      "An exam tip at the end of each section"
+     ],
+     "metin": "In the Lessons tab, every topic is explained from start to finish, section by section. You can jump to any section from the table of contents. Each section has solved examples and different question types; the exam tip at the end of a section tells you how that topic is asked on the exam.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        410,
+        380,
+        830
+       ],
+       "kelime": "solved",
+       "yazi": "Solved examples",
+       "kutu_pc": [
+        316,
+        456,
+        1050,
+        680
+       ]
+      }
+     ],
+     "_kaynak": "ab6af1a1b6"
+    },
+    {
+     "id": "d_mebi",
+     "tur": "ekran",
+     "ekran": "tel_84_mebi",
+     "ekran_pc": "pc_84_mebi",
+     "baslik": "Study this topic on MEBİ",
+     "maddeler": [
+      "For LGS and university exam topics",
+      "Topic name copied, MEBİ opens",
+      "The Ministry of Education's free platform"
+     ],
+     "metin": "If you're preparing for LGS or the university entrance exam, you'll see a Study this topic on MEBİ button on the topic page. When you tap it, the topic name is copied and MEBİ, the Ministry of Education's free platform, opens; just paste it into the search box.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        168,
+        233,
+        207
+       ],
+       "kelime": "button",
+       "yazi": "MEBİ shortcut",
+       "kutu_pc": [
+        316,
+        142,
+        536,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "1d2249b7d9"
+    },
+    {
+     "id": "d_hap",
+     "tur": "ekran",
+     "ekran": "tel_04_hap_bilgi",
+     "baslik": "Key fact cards",
+     "maddeler": [
+      "Exam facts, card by card",
+      "Flip, see the answer",
+      "What you don't know goes to your review list"
+     ],
+     "metin": "Key fact cards ask the facts that come up most often on the exam, like questions. You flip the card and see the answer. You say I know it or Review again; cards you don't know are added to your review list.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        140,
+        370,
+        738
+       ],
+       "kelime": "flip",
+       "yazi": "Tap, flip",
+       "kutu_pc": [
+        424,
+        136,
+        942,
+        750
+       ]
+      }
+     ],
+     "ekran_pc": "pc_04_hap_bilgi",
+     "_kaynak": "502f06af7d"
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "baslik": "Solving questions and practice exams",
+   "_kaynak": "44c80d55cb",
+   "sahneler": [
+    {
+     "id": "d_soru",
+     "tur": "ekran",
+     "ekran": "tel_05_soru",
+     "baslik": "Solve a question, see the solution right away",
+     "maddeler": [
+      "Correct answer and short explanation",
+      "Timer",
+      "Report a faulty question with one tap"
+     ],
+     "metin": "In the questions at the end of a topic, the moment you mark an answer, you see the correct answer and a short explanation. If you find a faulty question, you can report it to us with the flag at the top right.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        482,
+        372,
+        552
+       ],
+       "kelime": "correct",
+       "yazi": "Correct answer",
+       "kutu_pc": [
+        336,
+        420,
+        1062,
+        480
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        636,
+        372,
+        740
+       ],
+       "kelime": "explanation",
+       "yazi": "Solution",
+       "kutu_pc": [
+        336,
+        564,
+        1062,
+        660
+       ]
+      }
+     ],
+     "ekran_pc": "pc_05_soru",
+     "_kaynak": "93264b35e2"
+    },
+    {
+     "id": "d_deneme",
+     "tur": "ekran",
+     "ekran": "tel_07_deneme",
+     "baslik": "Real timed practice exams",
+     "maddeler": [
+      "Mixed practice exams and subject tests",
+      "Timing at real exam pace",
+      "Net score calculated automatically"
+     ],
+     "metin": "The Practice Exam tab has mixed practice exams and subject tests. The time is set according to the time per question in the real exam; the answers appear at the end and your net score is calculated automatically.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        370,
+        298
+       ],
+       "kelime": "time",
+       "yazi": "Real pace",
+       "kutu_pc": [
+        460,
+        64,
+        1186,
+        256
+       ]
+      }
+     ],
+     "ekran_pc": "pc_07_deneme",
+     "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sonuc",
+     "tur": "ekran",
+     "ekran": "tel_06_sonuc",
+     "baslik": "Results and subject-by-subject analysis",
+     "maddeler": [
+      "Net, success rate, time",
+      "Correct, wrong, blank by subject",
+      "Share your result"
+     ],
+     "metin": "On the result screen, you see your net score, your success rate and your time. The subject-by-subject analysis shows right away which subject you're losing points in. And if you like, you can share the result with your friends.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        302
+       ],
+       "kelime": "net score",
+       "yazi": "Net",
+       "kutu_pc": [
+        320,
+        64,
+        1046,
+        216
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        445,
+        372,
+        545
+       ],
+       "kelime": "subject",
+       "yazi": "Subject by subject",
+       "kutu_pc": [
+        318,
+        368,
+        1048,
+        504
+       ]
+      }
+     ],
+     "ekran_pc": "pc_06_sonuc",
+     "_kaynak": "a53c34fc01"
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "baslik": "Mistakes notebook and review",
+   "_kaynak": "d8703a46f1",
+   "sahneler": [
+    {
+     "id": "d_defter",
+     "tur": "ekran",
+     "ekran": "tel_08_defter",
+     "baslik": "Your mistakes never get lost",
+     "maddeler": [
+      "Wrong questions drop into the notebook automatically",
+      "Solve them again with Review",
+      "The ones you get right leave the notebook"
+     ],
+     "metin": "Every question you get wrong drops into your mistakes notebook automatically. When you tap Review, you solve those questions again, and the ones you get right leave the notebook. That way you walk into the exam with no gaps.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        196,
+        245
+       ],
+       "kelime": "wrong",
+       "yazi": "Mistakes",
+       "kutu_pc": [
+        444,
+        74,
+        804,
+        230
+       ]
+      },
+      {
+       "kutu": [
+        200,
+        88,
+        372,
+        245
+       ],
+       "kelime": "Review",
+       "yazi": "Review cards",
+       "kutu_pc": [
+        810,
+        74,
+        1170,
+        230
+       ]
+      }
+     ],
+     "ekran_pc": "pc_08_defter",
+     "_kaynak": "2f1d8d7395"
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "baslik": "Library and podcast",
+   "_kaynak": "c2a679bef4",
+   "sahneler": [
+    {
+     "id": "d_kutuphane",
+     "tur": "ekran",
+     "ekran": "tel_30_kutuphane_podcast",
+     "baslik": "Turn your notes into a podcast",
+     "maddeler": [
+      "Add a PDF, Word or text note",
+      "The key parts get summarized",
+      "4, 8 or 15-minute episode"
+     ],
+     "metin": "You can add your own study notes to the library: a PDF, a Word file, or text you paste in. When you tap Make podcast, the app summarizes the most important parts of your note and turns it into an audio episode of four, eight or fifteen minutes. No internet needed.",
+     "isaretler": [
+      {
+       "kutu": [
+        200,
+        698,
+        358,
+        750
+       ],
+       "kelime": "podcast",
+       "yazi": "One tap",
+       "kutu_pc": [
+        854,
+        610,
+        1010,
+        660
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        306,
+        372,
+        530
+       ],
+       "kelime": "four,",
+       "yazi": "My podcasts",
+       "kutu_pc": [
+        340,
+        250,
+        1026,
+        430
+       ]
+      }
+     ],
+     "ekran_pc": "pc_30_kutuphane_podcast",
+     "_kaynak": "0748a9e007"
+    },
+    {
+     "id": "d_oynatici",
+     "tur": "ekran",
+     "ekran": "tel_31_podcast_oynatici",
+     "baslik": "With headphones, from anywhere you like",
+     "maddeler": [
+      "Plays even with the screen off",
+      "Pause and resume with the headphone button",
+      "Speed, sleep timer, two-voice narration",
+      "Pick up where you left off"
+     ],
+     "metin": "The player shows the sentence being read right now in large text. Listening continues even if you turn the screen off; you can pause and resume with the button on your headphones. You can adjust the speed, set a sleep timer, and jump anywhere from the episode list.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        430
+       ],
+       "kelime": "sentence",
+       "yazi": "Current sentence",
+       "kutu_pc": [
+        156,
+        80,
+        768,
+        426
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        456,
+        372,
+        548
+       ],
+       "kelime": "speed",
+       "yazi": "Speed and sleep",
+       "kutu_pc": [
+        156,
+        446,
+        666,
+        488
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        606,
+        372,
+        844
+       ],
+       "kelime": "episode list",
+       "yazi": "Jump anywhere",
+       "kutu_pc": [
+        792,
+        88,
+        1210,
+        622
+       ]
+      }
+     ],
+     "ekran_pc": "pc_31_podcast_oynatici",
+     "_kaynak": "5c281b5958"
+    },
+    {
+     "id": "d_podcast_pc",
+     "tur": "pc",
+     "ekran": "pc_31_podcast_oynatici",
+     "baslik": "Listen on your computer too",
+     "metin": "You can listen to the same podcasts on your computer too; on the big screen, the episode list sits on the side.",
+     "_kaynak": "d320f8ea93"
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "baslik": "Badges and focus mode",
+   "_kaynak": "08754f2d91",
+   "sahneler": [
+    {
+     "id": "d_rozet",
+     "tur": "ekran",
+     "ekran": "tel_09_profil_rozetler",
+     "baslik": "Stay motivated with badges",
+     "maddeler": [
+      "Streak, question and time badges",
+      "Your longest streak and total study time",
+      "Profile without an account"
+     ],
+     "metin": "On your profile, you see your streak, your longest streak, the number of questions you've solved and your total study time. As you study, new badges unlock, and each badge carries you on to the next one.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        205,
+        372,
+        290
+       ],
+       "kelime": "streak,",
+       "yazi": "Your stats",
+       "kutu_pc": [
+        460,
+        180,
+        1186,
+        286
+       ]
+      },
+      {
+       "kutu": [
+        12,
+        328,
+        376,
+        752
+       ],
+       "kelime": "badges",
+       "yazi": "55 badges",
+       "kutu_pc": [
+        460,
+        344,
+        1186,
+        816
+       ]
+      }
+     ],
+     "ekran_pc": "pc_09_profil_rozetler",
+     "_kaynak": "ac9f487312"
+    },
+    {
+     "id": "d_odak",
+     "tur": "ekran",
+     "ekran": "tel_13_odak",
+     "baslik": "Focus mode",
+     "maddeler": [
+      "25, 50 or 90 minutes",
+      "Flip your phone, silence notifications",
+      "Time counts toward your streak"
+     ],
+     "metin": "In Focus mode, you start a study session of twenty-five, fifty or ninety minutes. You flip your phone over and silence notifications; the time you study is added to your streak and your daily study total.",
+     "isaretler": [
+      {
+       "kutu": [
+        62,
+        252,
+        326,
+        516
+       ],
+       "kelime": "study",
+       "yazi": "Focus timer",
+       "kutu_pc": [
+        570,
+        236,
+        828,
+        496
+       ]
+      }
+     ],
+     "ekran_pc": "pc_13_odak",
+     "_kaynak": "30043b6097"
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "baslik": "Duel with a friend",
+   "_kaynak": "44fae771e1",
+   "sahneler": [
+    {
+     "id": "d_duello",
+     "tur": "ekran",
+     "ekran": "tel_11_duello",
+     "baslik": "10-question duel",
+     "maddeler": [
+      "You both solve the same 10 questions",
+      "Most correct answers wins",
+      "Tie? The faster one wins",
+      "No account or server needed: join with a code"
+     ],
+     "metin": "In a duel, you and your friend solve the same ten questions. Whoever gets more right wins, and if it's a tie, the faster one wins. You solve first, then send the code to your friend; they enter the duel by typing the code under Join with code.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        274
+       ],
+       "kelime": "same",
+       "yazi": "Rules",
+       "kutu_pc": [
+        406,
+        86,
+        992,
+        270
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        512,
+        372,
+        704
+       ],
+       "kelime": "Join",
+       "yazi": "Join with code",
+       "kutu_pc": [
+        406,
+        526,
+        992,
+        680
+       ]
+      }
+     ],
+     "ekran_pc": "pc_11_duello",
+     "_kaynak": "89b5d1e80e"
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "baslik": "Exam day",
+   "_kaynak": "518a10707c",
+   "sahneler": [
+    {
+     "id": "d_sinav_gunu",
+     "tur": "ekran",
+     "ekran": "tel_12_sinav_gunu",
+     "baslik": "Forget nothing on exam morning",
+     "maddeler": [
+      "ID, entry document, exam building",
+      "Departure time, sleep, food",
+      "The progress ring fills as you tick items off"
+     ],
+     "metin": "The exam day checklist lists what you must not forget on exam morning: your ID, your exam entry document, the exam building, and when to leave. As you tick things off, the ring at the top fills up, so you walk into the exam calm and ready.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        226,
+        372,
+        768
+       ],
+       "kelime": "ID,",
+       "yazi": "Checklist",
+       "kutu_pc": [
+        390,
+        204,
+        976,
+        752
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        210
+       ],
+       "kelime": "ring",
+       "yazi": "Preparation",
+       "kutu_pc": [
+        390,
+        64,
+        976,
+        186
+       ]
+      }
+     ],
+     "ekran_pc": "pc_12_sinav_gunu",
+     "_kaynak": "d16502cc8b"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "baslik": "Security and Military",
+   "_kaynak": "24c315f01a",
+   "sahneler": [
+    {
+     "id": "d_guv_merkez",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran2": "tel_71_guvenlik_sinavlari",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "ekran2_pc": "pc_71_guvenlik_sinavlari",
+     "baslik": "Law enforcement and military personnel hub",
+     "metin": "The new Security and Military section is for police, gendarmerie, coast guard and Turkish Armed Forces personnel and candidates. Police Academy, police schools, assistant commissioner and rank promotion, special operations, night watchman, the Gendarmerie and Coast Guard Academy, non-commissioned officers and specialist sergeants, the National Defense University, customs enforcement, prison guard, private security, firefighting and mission protection duties are all here.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        272
+       ],
+       "kelime": "new",
+       "yazi": "Candidates and personnel",
+       "kutu_pc": [
+        207,
+        62,
+        1154,
+        161
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        560
+       ],
+       "kelime": "Police Academy",
+       "yazi": "Security exams",
+       "ekran2": true,
+       "kutu_pc": [
+        207,
+        52,
+        1158,
+        352
+       ]
+      }
+     ],
+     "_kaynak": "d3a6283ccf"
+    },
+    {
+     "id": "d_guv_dersler",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "baslik": "New courses and tools",
+     "metin": "We've added the courses Law Enforcement Professional Knowledge, General Military Knowledge, Mission Protection and Overseas Duty, and Interview and Physical Fitness. Four tools are waiting for you in the hub: physical fitness, interview practice, duty mode and the promotion calendar.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        284,
+        374,
+        603
+       ],
+       "kelime": "Four tools",
+       "yazi": "4 new tools",
+       "kutu_pc": [
+        207,
+        176,
+        1154,
+        331
+       ]
+      }
+     ],
+     "_kaynak": "a8b20b6123"
+    },
+    {
+     "id": "d_guv_kronometre",
+     "tur": "ekran",
+     "ekran": "tel_72_kronometre",
+     "ekran_pc": "pc_72_kronometre",
+     "baslik": "Physical fitness stopwatch",
+     "metin": "For an obstacle course or a run, start the stopwatch, record your laps and save your time. You enter your target time, and a progress chart and weekly training plan show how you're improving.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        148,
+        374,
+        394
+       ],
+       "kelime": "stopwatch",
+       "yazi": "Laps and time",
+       "kutu_pc": [
+        316,
+        124,
+        1044,
+        362
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        620,
+        374,
+        812
+       ],
+       "kelime": "progress",
+       "yazi": "Progress chart",
+       "kutu_pc": [
+        316,
+        600,
+        1044,
+        800
+       ]
+      }
+     ],
+     "_kaynak": "ea020754c0"
+    },
+    {
+     "id": "d_guv_mulakat",
+     "tur": "ekran",
+     "ekran": "tel_73_mulakat_provasi",
+     "ekran_pc": "pc_73_mulakat_provasi",
+     "baslik": "Spoken interview practice",
+     "metin": "In interview practice, the question is read aloud. You first think for thirty seconds, then answer within two minutes and rate yourself from one to five. No audio is recorded.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        262,
+        374,
+        540
+       ],
+       "kelime": "aloud",
+       "yazi": "Question read aloud",
+       "kutu_pc": [
+        320,
+        184,
+        1044,
+        401
+       ]
+      }
+     ],
+     "_kaynak": "e95450ace8"
+    },
+    {
+     "id": "d_guv_nobet",
+     "tur": "ekran",
+     "ekran": "tel_74_nobet_modu",
+     "ekran_pc": "pc_74_nobet_modu",
+     "baslik": "Duty mode and promotion calendar",
+     "metin": "In duty mode, you choose your shift pattern; study hours are suggested around your days off, and between duties you take a five-minute mini test. You can also add promotion, course and application dates to the calendar. There's also an institution package for units and directorates to use in bulk.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        374,
+        676
+       ],
+       "kelime": "shift",
+       "yazi": "Shift pattern",
+       "kutu_pc": [
+        316,
+        236,
+        1044,
+        633
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        216
+       ],
+       "kelime": "mini test",
+       "yazi": "5-min mini test",
+       "kutu_pc": [
+        316,
+        60,
+        1044,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "43ac895ee5"
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "baslik": "Menu, search and calendar",
+   "_kaynak": "53d9ec8fc7",
+   "sahneler": [
+    {
+     "id": "d_menu",
+     "tur": "ekran",
+     "ekran": "tel_81_menu",
+     "ekran_pc": "pc_81_menu",
+     "baslik": "Every section in one menu",
+     "maddeler": [
+      "All sections, grouped, in one list",
+      "Search inside the menu",
+      "Same on phone and computer"
+     ],
+     "metin": "The menu at the top left gathers every section of the app into a single list, organized in groups. If you can't find what you're looking for, just type it in the search box inside the menu.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        100,
+        330,
+        148
+       ],
+       "kelime": "search box",
+       "yazi": "Search the menu",
+       "kutu_pc": [
+        15,
+        76,
+        364,
+        126
+       ]
+      }
+     ],
+     "_kaynak": "716bffe448"
+    },
+    {
+     "id": "d_arama",
+     "tur": "ekran",
+     "ekran": "tel_82_arama",
+     "ekran_pc": "pc_82_arama",
+     "baslik": "Quick search",
+     "maddeler": [
+      "Topics, key facts, questions and notes",
+      "Instant, across tens of thousands of questions",
+      "Ctrl and F on a computer"
+     ],
+     "metin": "Quick search scans topics, key fact cards, tens of thousands of questions and your own notes from a single box. For example, type Lozan and the related key facts and questions are listed right away. On a computer, it opens with the Control and F keys.",
+     "isaretler": [
+      {
+       "kutu": [
+        8,
+        112,
+        382,
+        195
+       ],
+       "kelime": "Lozan",
+       "yazi": "Instant results",
+       "kutu_pc": [
+        10,
+        96,
+        1356,
+        148
+       ]
+      }
+     ],
+     "_kaynak": "c162a1b8cd"
+    },
+    {
+     "id": "d_takvim",
+     "tur": "ekran",
+     "ekran": "tel_85_resmi_takvim",
+     "ekran_pc": "pc_85_resmi_takvim",
+     "baslik": "Official exam calendar",
+     "maddeler": [
+      "Dates from the Measurement, Selection and Placement Center calendar",
+      "Updated every day",
+      "Countdown and application reminder"
+     ],
+     "metin": "Exam and application dates are updated every day from the official calendar of the Measurement, Selection and Placement Center. The countdown and application reminder use these dates; if you like, you can add them to your calendar with one tap.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        450,
+        380,
+        610
+       ],
+       "kelime": "application",
+       "yazi": "Official dates",
+       "kutu_pc": [
+        320,
+        370,
+        1046,
+        572
+       ]
+      }
+     ],
+     "_kaynak": "bc2c8ab58e"
+    },
+    {
+     "id": "d_cikmis",
+     "tur": "ekran",
+     "ekran": "tel_83_cikmis_sorular",
+     "ekran_pc": "pc_83_cikmis_sorular",
+     "baslik": "Official past questions",
+     "maddeler": [
+      "The institution's own booklet page",
+      "Linked, never copied",
+      "Questions in the app are original"
+     ],
+     "metin": "The official past questions section opens the question booklet page of the Measuring, Selection and Placement Centre or the Ministry of National Education straight away, for each exam. We never copy these questions; the questions in the app are original ones that we write ourselves.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        225,
+        384,
+        295
+       ],
+       "kelime": "straight away",
+       "yazi": "Official source",
+       "kutu_pc": [
+        324,
+        190,
+        1040,
+        240
+       ]
+      }
+     ],
+     "_kaynak": "8a62a6d7ff"
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "baslik": "Mevzuat card and new version",
+   "_kaynak": "99d33060a0",
+   "sahneler": [
+    {
+     "id": "d_mevzuat",
+     "tur": "ekran",
+     "ekran": "tel_75_mevzuat_karti",
+     "ekran_pc": "pc_75_mevzuat_karti",
+     "baslik": "Know when legislation changes",
+     "metin": "When the Constitution, a law or a regulation changes, a mevzuat card appears on your home screen. The card shows which topics are affected, and questions that are no longer valid are removed automatically from tests, practice exams and the daily pack.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        94,
+        374,
+        382
+       ],
+       "kelime": "mevzuat card",
+       "yazi": "Mevzuat card",
+       "kutu_pc": [
+        275,
+        95,
+        838,
+        308
+       ]
+      }
+     ],
+     "_kaynak": "3f3e95ad13"
+    },
+    {
+     "id": "d_yeni_surum",
+     "tur": "ekran",
+     "ekran": "tel_76_yeni_surum_karti",
+     "ekran2": "tel_77_yenilikler",
+     "ekran_pc": "pc_76_yeni_surum_karti",
+     "ekran2_pc": "pc_77_yenilikler",
+     "baslik": "New version ready",
+     "metin": "When a new version is out, a New version ready card shows up on the home screen; you update with one tap and your data stays just as it was. After updating, the What's new in this version window tells you what changed.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        99,
+        374,
+        234
+       ],
+       "kelime": "New version ready",
+       "yazi": "Update with one tap",
+       "kutu_pc": [
+        275,
+        95,
+        842,
+        234
+       ]
+      },
+      {
+       "kutu": [
+        40,
+        100,
+        350,
+        760
+       ],
+       "kelime": "What's new in this version",
+       "yazi": "What's new",
+       "ekran2": true,
+       "kutu_pc": [
+        460,
+        110,
+        906,
+        740
+       ]
+      }
+     ],
+     "_kaynak": "f3d21b65d7"
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "baslik": "Score calculator and tools",
+   "_kaynak": "158523158b",
+   "sahneler": [
+    {
+     "id": "d_puan",
+     "tur": "ekran",
+     "ekran": "tel_41_puan_hesaplama",
+     "baslik": "Score calculator",
+     "metin": "In score calculation, you enter your numbers of correct and wrong answers, or bring in your latest practice exam with one tap. Your estimated score appears right away, and if you like, you can set a target score for yourself.",
+     "ekran_pc": "pc_41_puan_hesaplama",
+     "_kaynak": "1f58c450ee"
+    },
+    {
+     "id": "d_cevap",
+     "tur": "ekran",
+     "ekran": "tel_42_cevap_kontrolu",
+     "baslik": "Answer check after the exam",
+     "metin": "After the exam, once the answer key is published, you enter your own answers letter by letter. Your correct, wrong, net and estimated score are calculated instantly.",
+     "_kaynak": "e4fe2f3d07"
+    },
+    {
+     "id": "d_kelime",
+     "tur": "ekran",
+     "ekran": "tel_46_kelime_oyunlari",
+     "baslik": "Word games",
+     "metin": "If you're preparing for a language exam, you match academic words with word games, reinforce them with quick-pick rounds, and listen to how they're pronounced.",
+     "_kaynak": "66df94e960"
+    },
+    {
+     "id": "d_fethet",
+     "tur": "ekran",
+     "ekran": "tel_45_konu_haritasi",
+     "baslik": "Topic map and key fact collection",
+     "metin": "On the topic map, you conquer a region each time you finish a topic. The cards you've studied pile up in your key fact collection; try to find the rare shiny ones.",
+     "ekran_pc": "pc_45_konu_haritasi",
+     "ekran2": "tel_44_hap_koleksiyonu",
+     "ekran2_pc": "pc_44_hap_koleksiyonu",
+     "_kaynak": "167d10ee26"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "baslik": "AI helpers",
+   "_kaynak": "a07abe9e22",
+   "sahneler": [
+    {
+     "id": "d_yz_acikla",
+     "tur": "ekran",
+     "ekran": "tel_51_yanlisimi_acikla",
+     "baslik": "Explain my mistake",
+     "metin": "On a question you got wrong, you say Explain my mistake. The AI walks through the solution step by step, tells you why the option you chose was wrong, and gives you a short rule that's easy to remember.",
+     "_kaynak": "d639a3da7d"
+    },
+    {
+     "id": "d_yz_foto",
+     "tur": "ekran",
+     "ekran": "tel_53_fotograftan_soru",
+     "baslik": "Question from a photo",
+     "metin": "Take a photo of a question you can't solve, or pick one from your gallery, and the solution is explained step by step.",
+     "_kaynak": "5a6cff995d"
+    },
+    {
+     "id": "d_yz_plan",
+     "tur": "ekran",
+     "ekran": "tel_52_haftalik_plan",
+     "baslik": "Your personal weekly plan",
+     "metin": "The weekly plan prepares a seven-day study program based on your weak topics and the days left until your exam. AI features need an internet connection.",
+     "ekran_pc": "pc_52_haftalik_plan",
+     "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "baslik": "League, nationwide exam and groups",
+   "_kaynak": "76019507c1",
+   "sahneler": [
+    {
+     "id": "d_lig",
+     "tur": "ekran",
+     "ekran": "tel_61_lig",
+     "baslik": "Weekly league",
+     "metin": "In the weekly league, you compete with thirty people. Your points grow as you study; at the end of the week, those at the top move up to the next league.",
+     "ekran_pc": "pc_61_lig",
+     "_kaynak": "3769d902e1"
+    },
+    {
+     "id": "d_turkiye",
+     "tur": "ekran",
+     "ekran": "tel_62_turkiye_geneli",
+     "baslik": "Nationwide practice exam",
+     "metin": "Every week, everyone takes the same practice exam. When it's over, you see your real ranking and your percentile.",
+     "_kaynak": "68afa49f2b"
+    },
+    {
+     "id": "d_grup",
+     "tur": "ekran",
+     "ekran": "tel_63_ogretmen_panosu",
+     "baslik": "Class and course groups",
+     "metin": "Your teacher creates a group and shares the code with the class; you join with the code. Assignments and the class's progress show up on the teacher dashboard. In the community, only your nickname is visible.",
+     "ekran_pc": "pc_63_ogretmen_panosu",
+     "_kaynak": "101ab76efc"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "Settings, reading and sharing",
+   "_kaynak": "8a82083038",
+   "sahneler": [
+    {
+     "id": "d_okuma",
+     "tur": "ekran",
+     "ekran": "tel_49_okuma_ses",
+     "baslik": "Reading and sound",
+     "metin": "In Reading and sound, you choose one of the fonts that make reading easier, and adjust text size and line spacing. The menus come in fifteen languages; you can set the look to day, night or automatic.",
+     "_kaynak": "175b3bb2e6"
+    },
+    {
+     "id": "d_paylas",
+     "tur": "ekran",
+     "ekran": "tel_47_sonuc_karti",
+     "baslik": "Result card and weekly summary",
+     "metin": "You share your practice exam result as a stylish card. You can also send your weekly summary to your parent or teacher with one tap.",
+     "ekran2": "tel_48_haftalik_ozet",
+     "_kaynak": "e56762ceff"
+    },
+    {
+     "id": "d_yardim",
+     "tur": "ekran",
+     "ekran": "tel_90_kilavuz",
+     "baslik": "Guide and video tutorials",
+     "metin": "Wherever you get stuck, the User guide in the menu is right there with you. Every section has a narrated video; you can download and share the videos, and print the guide as a PDF.",
+     "ekran_pc": "pc_90_kilavuz",
+     "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "baslik": "Start now",
+   "_kaynak": "922b2bdc77",
+   "sahneler": [
+    {
+     "id": "d_kapanis",
+     "tur": "kapanis",
+     "metin": "That's all. Netice Sınav is free to download, needs no account, and your data stays on your device. Read, solve, see the result. Good luck on your exam!",
+     "_kaynak": "787d08acf0"
+    }
+   ]
+  }
+ ]
+}

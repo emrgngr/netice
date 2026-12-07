@@ -1,0 +1,1684 @@
+{
+ "_not": "OTOMATİK ÇEVİRİ (Indonesian): python3 tool/sinav_video/senaryo_cevir.py id. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
+ "_ui": {
+  "bolum": "BAB {0}",
+  "kapak_alt": "Pengenalan dan panduan penggunaan",
+  "kapak_rozet": "15.800+ SOAL ORISINAL",
+  "slogan": "Baca. Kerjakan. Lihat hasilnya.",
+  "maddeler": [
+   "Unduh gratis",
+   "Tanpa akun",
+   "Data di perangkatmu"
+  ],
+  "_kaynak": "b4625907ed"
+ },
+ "kisa": [
+  {
+   "id": "k_kanca",
+   "tur": "ekran",
+   "ekran": "tel_00_ilk_acilis",
+   "manset": "15.800+ SOAL.\nSEMUA UJIAN.",
+   "metin": "Lebih dari lima belas ribu delapan ratus soal, tiga ratus empat puluh lima topik; semua ujian dalam satu aplikasi: Netice Sınav.",
+   "isaretler": [
+    {
+     "kutu": [
+      18,
+      344,
+      372,
+      570
+     ],
+     "kelime": "satu",
+     "yazi": "Semua jadi satu",
+     "kutu_pc": [
+      396,
+      340,
+      970,
+      570
+     ]
+    }
+   ],
+   "ekran_pc": "pc_00_ilk_acilis",
+   "rozet": "VERSI BARU 1.0.7",
+   "_kaynak": "fb5111c78f"
+  },
+  {
+   "id": "k_ozet",
+   "tur": "ekran",
+   "ekran": "tel_80_konu_anlatimi",
+   "ekran2": "tel_04_hap_bilgi",
+   "manset": "PENJELASAN RINCI\nDAN HAP BİLGİ",
+   "metin": "Di setiap topik ada penjelasan rinci dengan contoh berikut pembahasan, plus ulasan cepat lewat hap bilgi yang sering muncul di ujian.",
+   "isaretler": [
+    {
+     "kutu": [
+      12,
+      410,
+      380,
+      830
+     ],
+     "kelime": "rinci",
+     "yazi": "Contoh dengan pembahasan",
+     "kutu_pc": [
+      316,
+      456,
+      1050,
+      680
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      140,
+      370,
+      738
+     ],
+     "kelime": "hap bilgi",
+     "yazi": "Sering keluar di ujian!",
+     "ekran2": true,
+     "kutu_pc": [
+      424,
+      136,
+      942,
+      750
+     ]
+    }
+   ],
+   "ekran_pc": "pc_80_konu_anlatimi",
+   "ekran2_pc": "pc_04_hap_bilgi",
+   "_kaynak": "81c3e48973"
+  },
+  {
+   "id": "k_deneme",
+   "tur": "ekran",
+   "ekran": "tel_06_sonuc",
+   "manset": "NET-MU\nLANGSUNG JADI",
+   "metin": "Kerjakan try out-mu; net-mu langsung keluar, dan soal yang salah masuk ke buku kesalahan.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      88,
+      372,
+      302
+     ],
+     "kelime": "net-mu",
+     "yazi": "Net dan sukses",
+     "kutu_pc": [
+      320,
+      64,
+      1046,
+      216
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      272,
+      372,
+      358
+     ],
+     "kelime": "salah",
+     "yazi": "Masuk buku kesalahan",
+     "kutu_pc": [
+      564,
+      232,
+      802,
+      320
+     ]
+    }
+   ],
+   "ekran_pc": "pc_06_sonuc",
+   "_kaynak": "378ac0c1b6"
+  },
+  {
+   "id": "k_guvenlik",
+   "tur": "ekran",
+   "ekran": "tel_70_guvenlik_merkezi",
+   "ekran2": "tel_72_kronometre",
+   "ekran_pc": "pc_70_guvenlik_merkezi",
+   "ekran2_pc": "pc_72_kronometre",
+   "manset": "CALON POLISI, JANDARMA,\nDAN TENTARA",
+   "rozet": "BAGIAN BARU",
+   "metin": "Bagian baru untuk calon polisi, jandarma, dan tentara: stopwatch dan latihan wawancara.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      90,
+      374,
+      272
+     ],
+     "kelime": "polisi",
+     "yazi": "Aparat dan personel militer",
+     "kutu_pc": [
+      207,
+      62,
+      1154,
+      161
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      148,
+      374,
+      394
+     ],
+     "kelime": "stopwatch",
+     "yazi": "Stopwatch lintasan",
+     "ekran2": true,
+     "kutu_pc": [
+      316,
+      124,
+      1044,
+      362
+     ]
+    }
+   ],
+   "_kaynak": "3eabc79e45"
+  },
+  {
+   "id": "k_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_75_mevzuat_karti",
+   "ekran_pc": "pc_75_mevzuat_karti",
+   "manset": "MEVZUAT BERUBAH?\nKAMU TAHU.",
+   "rozet": "BARU",
+   "metin": "Kalau mevzuat berubah, kartu baru muncul, dan soal yang sudah usang hilang dengan sendirinya.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      94,
+      374,
+      382
+     ],
+     "kelime": "kartu",
+     "yazi": "Kartu mevzuat",
+     "kutu_pc": [
+      275,
+      95,
+      838,
+      308
+     ]
+    }
+   ],
+   "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_kapanis",
+   "tur": "kapanis",
+   "metin": "Tersedia di Android, iPhone, Windows, dan Mac; tanpa akun, gratis.",
+   "_kaynak": "4dab61d3ac"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "giris",
+   "baslik": "Apa itu Netice Sınav?",
+   "_kaynak": "ee01cbccc8",
+   "sahneler": [
+    {
+     "id": "d_kapak",
+     "tur": "kapak",
+     "metin": "Selamat datang di Netice Sınav. Di video ini kamu akan mengenal aplikasinya dari awal sampai akhir, bagian demi bagian. Dari ujian pegawai negeri KPSS, ujian masuk SMA LGS, ujian kemampuan bahasa asing YDS, sampai ujian polisi dan militer; dengan lebih dari lima belas ribu delapan ratus soal orisinal, semua yang kamu butuhkan untuk persiapan ada di satu aplikasi.",
+     "_kaynak": "114e9c3d31"
+    },
+    {
+     "id": "d_vaat",
+     "tur": "ekran",
+     "ekran": "tel_00_ilk_acilis",
+     "baslik": "Baca. Kerjakan. Lihat hasilnya.",
+     "maddeler": [
+      "Ringkasan topik 3–5 menit",
+      "Hap bilgi yang keluar di ujian",
+      "Try out dengan waktu asli",
+      "Tanpa akun, data di perangkatmu"
+     ],
+     "metin": "Idenya sederhana: baca ringkasan singkat, kerjakan soal, lihat hasilnya langsung. Dan kamu tidak perlu membuat akun; data belajarmu hanya tersimpan di perangkatmu.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        344,
+        372,
+        570
+       ],
+       "kelime": "singkat",
+       "yazi": "Empat fitur utama",
+       "kutu_pc": [
+        396,
+        340,
+        970,
+        570
+       ]
+      }
+     ],
+     "ekran_pc": "pc_00_ilk_acilis",
+     "_kaynak": "a2ac076c41"
+    },
+    {
+     "id": "d_bilgisayar",
+     "tur": "pc",
+     "ekran": "pc_01_ana",
+     "baslik": "Di ponsel dan komputer",
+     "metin": "Netice Sınav berjalan di ponsel Android, iPhone, Windows, dan Mac. Di layar besar semuanya tampil dalam dua kolom, lega dan nyaman.",
+     "_kaynak": "84db8b8db6"
+    }
+   ]
+  },
+  {
+   "id": "baslarken",
+   "baslik": "Memulai dan beranda",
+   "_kaynak": "b09f030cf4",
+   "sahneler": [
+    {
+     "id": "d_ana",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Berapa hari lagi ujianmu?",
+     "maddeler": [
+      "Pilih ujianmu: KPSS, YKS, YDS, ALES, DGS, LGS, SIM, TUS…",
+      "Hitung mundur dan lingkaran target harian",
+      "Materi hari ini sudah siap"
+     ],
+     "metin": "Saat pertama dibuka, kamu memilih ujian yang kamu persiapkan. Di beranda kamu melihat berapa hari lagi ujianmu dan lingkaran target harianmu. Apa yang harus dipelajari hari ini juga sudah siap; cukup tekan tombol Lanjutkan.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        374,
+        302
+       ],
+       "kelime": "berapa",
+       "yazi": "Hitung mundur + target",
+       "kutu_pc": [
+        292,
+        96,
+        856,
+        296
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "daf7db3eae"
+    },
+    {
+     "id": "d_seri",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Streak dan paket 5 menit",
+     "maddeler": [
+      "Belajar tiap hari, streak-mu bertambah",
+      "2 hak bekukan per bulan",
+      "Kalau waktu sempit: paket 5 menit"
+     ],
+     "metin": "Makin rajin belajar tiap hari, streak-mu makin panjang. Kalau suatu hari terlewat, hak bekukan streak dua kali sebulan menjaga streak-mu. Kalau waktumu sempit, selesaikan harimu dengan paket harian lima menit.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        196,
+        445
+       ],
+       "kelime": "streak-mu",
+       "yazi": "Streak",
+       "kutu_pc": [
+        292,
+        316,
+        568,
+        450
+       ]
+      },
+      {
+       "kutu": [
+        196,
+        330,
+        374,
+        445
+       ],
+       "kelime": "lima",
+       "yazi": "Paket 5 mnt",
+       "kutu_pc": [
+        582,
+        316,
+        856,
+        450
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "99054b953c"
+    },
+    {
+     "id": "d_paket",
+     "tur": "ekran",
+     "ekran": "tel_10_gunluk_paket",
+     "baslik": "Paket hari ini",
+     "maddeler": [
+      "1 hap bilgi",
+      "3 soal, pembahasan langsung",
+      "1 ulasan"
+     ],
+     "metin": "Paket harian menyajikan berurutan satu hap bilgi, tiga soal, dan satu ulasan. Kamu bisa menyelesaikannya dengan santai di bus, saat antre, atau di sela pelajaran.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        166,
+        374,
+        436
+       ],
+       "kelime": "berurutan",
+       "yazi": "Total 5 menit",
+       "kutu_pc": [
+        420,
+        164,
+        946,
+        424
+       ]
+      }
+     ],
+     "ekran_pc": "pc_10_gunluk_paket",
+     "_kaynak": "46be4e4f9d"
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "baslik": "Materi, ringkasan, dan hap bilgi",
+   "_kaynak": "df09d0b7a5",
+   "sahneler": [
+    {
+     "id": "d_harita",
+     "tur": "ekran",
+     "ekran": "tel_02_calis",
+     "baslik": "Peta topik",
+     "maddeler": [
+      "Mata pelajaran dan topik berurutan",
+      "Waktu baca, jumlah hap bilgi dan soal tiap topik",
+      "Progres selesai dalam persen"
+     ],
+     "metin": "Tab Belajar adalah peta topik ujianmu. Kamu melihat waktu baca tiap topik, jumlah hap bilgi dan soalnya, serta seberapa banyak yang sudah kamu selesaikan dalam persen.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        228,
+        374,
+        300
+       ],
+       "kelime": "persen",
+       "yazi": "Kemajuanmu",
+       "kutu_pc": [
+        444,
+        218,
+        1170,
+        298
+       ]
+      }
+     ],
+     "ekran_pc": "pc_02_konu",
+     "_kaynak": "408a60d9ea"
+    },
+    {
+     "id": "d_lgs",
+     "tur": "ekran",
+     "ekran": "tel_78_lgs_dersler",
+     "ekran_pc": "pc_78_lgs_dersler",
+     "baslik": "345 topik, lebih dari 15.800 soal",
+     "maddeler": [
+      "Lebih dari 15.800 soal orisinal di 345 topik",
+      "Keguruan: ujian masuk akademi dan 25 cabang bidang",
+      "LGS: IPA, Sejarah Revolusi, Budaya Agama",
+      "23 bahasa di ujian bahasa asing"
+     ],
+     "metin": "Bank soal sudah melewati lima belas ribu delapan ratus; semua tiga ratus empat puluh lima topik punya soal. Untuk LGS ada IPA, Sejarah Revolusi, dan Budaya Agama; untuk calon guru ada ujian masuk akademi dari Kementerian Pendidikan dan semua dua puluh lima cabang tes pengetahuan bidang keguruan. Di ujian bahasa asing YDS ada dua puluh tiga bahasa.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        180,
+        374,
+        480
+       ],
+       "kelime": "IPA",
+       "yazi": "Baru: IPA",
+       "kutu_pc": [
+        440,
+        160,
+        1172,
+        560
+       ]
+      }
+     ],
+     "_kaynak": "1c4ee7e6c5"
+    },
+    {
+     "id": "d_ozet",
+     "tur": "ekran",
+     "ekran": "tel_03_konu_ozeti",
+     "baslik": "Ringkasan singkat atau penjelasan rinci",
+     "maddeler": [
+      "Ringkasan: ulasan 3–5 menit",
+      "Tandai sudah dibaca",
+      "Kalau mau, dengarkan"
+     ],
+     "metin": "Setiap topik punya dua pilihan: penjelasan rinci atau ringkasan singkat yang dibaca dalam tiga sampai lima menit. Setelah dibaca, topiknya ditandai. Dengan ikon headphone di kanan atas, kamu bisa mendengarkan topik seperti podcast.",
+     "isaretler": [
+      {
+       "kutu": [
+        14,
+        124,
+        330,
+        156
+       ],
+       "kelime": "tiga",
+       "yazi": "Waktu baca",
+       "kutu_pc": [
+        336,
+        116,
+        586,
+        138
+       ]
+      },
+      {
+       "kutu": [
+        338,
+        36,
+        384,
+        72
+       ],
+       "kelime": "headphone",
+       "yazi": "Dengarkan",
+       "kutu_pc": [
+        1330,
+        20,
+        1366,
+        54
+       ]
+      }
+     ],
+     "ekran_pc": "pc_03_konu_ozeti",
+     "_kaynak": "8e726fb8dd"
+    },
+    {
+     "id": "d_anlatim",
+     "tur": "ekran",
+     "ekran": "tel_80_konu_anlatimi",
+     "ekran_pc": "pc_80_konu_anlatimi",
+     "baslik": "Penjelasan topik rinci",
+     "maddeler": [
+      "Penjelasan akademis tapi sederhana di 345 topik",
+      "Banyak contoh pembahasan, beragam tipe soal",
+      "Tips ujian di akhir tiap bagian"
+     ],
+     "metin": "Di tab Penjelasan topik, setiap topik diuraikan dari awal sampai akhir, bagian demi bagian. Dari daftar isi kamu bisa loncat ke bagian mana pun. Tiap bagian punya contoh dengan pembahasan dan berbagai tipe soal; tips ujian di akhir bagian memberi tahu bagaimana topik itu ditanyakan di ujian.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        410,
+        380,
+        830
+       ],
+       "kelime": "pembahasan",
+       "yazi": "Contoh dengan pembahasan",
+       "kutu_pc": [
+        316,
+        456,
+        1050,
+        680
+       ]
+      }
+     ],
+     "_kaynak": "ab6af1a1b6"
+    },
+    {
+     "id": "d_mebi",
+     "tur": "ekran",
+     "ekran": "tel_84_mebi",
+     "ekran_pc": "pc_84_mebi",
+     "baslik": "Pelajari topik ini di MEBİ",
+     "maddeler": [
+      "Untuk topik LGS dan ujian universitas",
+      "Nama topik tersalin, MEBİ terbuka",
+      "Platform gratis Kementerian Pendidikan"
+     ],
+     "metin": "Kalau kamu mempersiapkan LGS atau ujian universitas, di halaman topik muncul tombol Pelajari topik ini di MEBİ. Saat disentuh, nama topik tersalin dan MEBİ, platform gratis dari Kementerian Pendidikan, terbuka; tinggal tempel di kotak pencarian.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        168,
+        233,
+        207
+       ],
+       "kelime": "tombol",
+       "yazi": "Pintasan MEBİ",
+       "kutu_pc": [
+        316,
+        142,
+        536,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "1d2249b7d9"
+    },
+    {
+     "id": "d_hap",
+     "tur": "ekran",
+     "ekran": "tel_04_hap_bilgi",
+     "baslik": "Kartu hap bilgi",
+     "maddeler": [
+      "Info ujian, kartu demi kartu",
+      "Balik, lihat jawabannya",
+      "Yang belum kamu tahu masuk daftar ulangan"
+     ],
+     "metin": "Kartu hap bilgi menanyakan informasi yang paling sering keluar di ujian seperti soal. Kamu membalik kartu dan melihat jawabannya. Pilih Aku tahu atau Ulangi; kartu yang belum kamu kuasai masuk ke daftar ulanganmu.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        140,
+        370,
+        738
+       ],
+       "kelime": "membalik",
+       "yazi": "Ketuk, balik",
+       "kutu_pc": [
+        424,
+        136,
+        942,
+        750
+       ]
+      }
+     ],
+     "ekran_pc": "pc_04_hap_bilgi",
+     "_kaynak": "502f06af7d"
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "baslik": "Mengerjakan soal dan tryout",
+   "_kaynak": "44c80d55cb",
+   "sahneler": [
+    {
+     "id": "d_soru",
+     "tur": "ekran",
+     "ekran": "tel_05_soru",
+     "baslik": "Kerjakan soal, lihat pembahasan langsung",
+     "maddeler": [
+      "Jawaban benar dan penjelasan singkat",
+      "Penghitung waktu",
+      "Laporkan soal keliru dengan satu ketukan"
+     ],
+     "metin": "Pada soal di akhir topik, begitu kamu memilih jawaban, kamu langsung melihat jawaban benar dan penjelasan singkatnya. Kalau menemukan soal yang keliru, laporkan ke kami lewat ikon bendera di kanan atas.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        482,
+        372,
+        552
+       ],
+       "kelime": "benar",
+       "yazi": "Jawaban benar",
+       "kutu_pc": [
+        336,
+        420,
+        1062,
+        480
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        636,
+        372,
+        740
+       ],
+       "kelime": "penjelasan",
+       "yazi": "Pembahasan",
+       "kutu_pc": [
+        336,
+        564,
+        1062,
+        660
+       ]
+      }
+     ],
+     "ekran_pc": "pc_05_soru",
+     "_kaynak": "93264b35e2"
+    },
+    {
+     "id": "d_deneme",
+     "tur": "ekran",
+     "ekran": "tel_07_deneme",
+     "baslik": "Try out dengan waktu asli",
+     "maddeler": [
+      "Try out campuran dan tes per pelajaran",
+      "Waktu dengan tempo ujian asli",
+      "Net dihitung otomatis"
+     ],
+     "metin": "Di tab Try out ada try out campuran dan tes per pelajaran. Waktunya diatur sesuai waktu per soal di ujian asli; jawaban muncul di akhir dan net-mu dihitung otomatis.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        370,
+        298
+       ],
+       "kelime": "Waktunya",
+       "yazi": "Tempo asli",
+       "kutu_pc": [
+        460,
+        64,
+        1186,
+        256
+       ]
+      }
+     ],
+     "ekran_pc": "pc_07_deneme",
+     "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sonuc",
+     "tur": "ekran",
+     "ekran": "tel_06_sonuc",
+     "baslik": "Hasil dan analisis per pelajaran",
+     "maddeler": [
+      "Net, persentase, waktu",
+      "Benar, salah, kosong per pelajaran",
+      "Bagikan hasil"
+     ],
+     "metin": "Di layar hasil, kamu bisa lihat net, persentase keberhasilan, dan waktu pengerjaanmu. Lewat analisis per pelajaran, langsung kelihatan di pelajaran mana kamu kehilangan poin. Kalau mau, hasilnya bisa kamu bagikan ke teman-temanmu.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        302
+       ],
+       "kelime": "net",
+       "yazi": "Net",
+       "kutu_pc": [
+        320,
+        64,
+        1046,
+        216
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        445,
+        372,
+        545
+       ],
+       "kelime": "pelajaran",
+       "yazi": "Per pelajaran",
+       "kutu_pc": [
+        318,
+        368,
+        1048,
+        504
+       ]
+      }
+     ],
+     "ekran_pc": "pc_06_sonuc",
+     "_kaynak": "a53c34fc01"
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "baslik": "Buku kesalahan dan ulasan",
+   "_kaynak": "d8703a46f1",
+   "sahneler": [
+    {
+     "id": "d_defter",
+     "tur": "ekran",
+     "ekran": "tel_08_defter",
+     "baslik": "Kesalahanmu tidak hilang",
+     "maddeler": [
+      "Soal salah otomatis masuk buku",
+      "Kerjakan ulang dengan \"Ulangi\"",
+      "Yang sudah benar keluar dari buku"
+     ],
+     "metin": "Setiap soal yang kamu jawab salah otomatis masuk ke buku kesalahanmu. Saat kamu pilih \"Ulangi\", kamu mengerjakan soal-soal itu lagi; yang sudah kamu kuasai keluar dari buku. Dengan begitu kamu masuk ujian tanpa kekurangan.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        196,
+        245
+       ],
+       "kelime": "salah",
+       "yazi": "Kesalahan",
+       "kutu_pc": [
+        444,
+        74,
+        804,
+        230
+       ]
+      },
+      {
+       "kutu": [
+        200,
+        88,
+        372,
+        245
+       ],
+       "kelime": "Ulangi",
+       "yazi": "Kartu ulangan",
+       "kutu_pc": [
+        810,
+        74,
+        1170,
+        230
+       ]
+      }
+     ],
+     "ekran_pc": "pc_08_defter",
+     "_kaynak": "2f1d8d7395"
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "baslik": "Perpustakaan dan podcast",
+   "_kaynak": "c2a679bef4",
+   "sahneler": [
+    {
+     "id": "d_kutuphane",
+     "tur": "ekran",
+     "ekran": "tel_30_kutuphane_podcast",
+     "baslik": "Jadikan catatanmu podcast",
+     "maddeler": [
+      "Tambah catatan PDF, Word, atau teks",
+      "Bagian terpenting diringkas",
+      "Episode 4, 8, atau 15 menit"
+     ],
+     "metin": "Kamu bisa menambahkan catatan pelajaranmu sendiri ke perpustakaan: PDF, Word, atau teks yang kamu tempel. Saat kamu pilih \"Buat podcast\", aplikasi meringkas bagian terpenting catatanmu dan mengubahnya jadi episode audio berdurasi empat, delapan, atau lima belas menit. Tanpa internet pun bisa.",
+     "isaretler": [
+      {
+       "kutu": [
+        200,
+        698,
+        358,
+        750
+       ],
+       "kelime": "podcast",
+       "yazi": "Sekali sentuh",
+       "kutu_pc": [
+        854,
+        610,
+        1010,
+        660
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        306,
+        372,
+        530
+       ],
+       "kelime": "empat,",
+       "yazi": "Podcast saya",
+       "kutu_pc": [
+        340,
+        250,
+        1026,
+        430
+       ]
+      }
+     ],
+     "ekran_pc": "pc_30_kutuphane_podcast",
+     "_kaynak": "0748a9e007"
+    },
+    {
+     "id": "d_oynatici",
+     "tur": "ekran",
+     "ekran": "tel_31_podcast_oynatici",
+     "baslik": "Dengan earphone, dari bagian mana saja",
+     "maddeler": [
+      "Tetap jalan saat layar mati",
+      "Jeda dan lanjut lewat tombol earphone",
+      "Kecepatan, timer tidur, narasi dua suara",
+      "Lanjut dari terakhir kali"
+     ],
+     "metin": "Pemutar menampilkan kalimat yang sedang dibacakan dengan tulisan besar. Layar mati pun audio tetap jalan; lewat tombol di earphone kamu bisa jeda dan lanjutkan. Kamu bisa atur kecepatan, pasang timer tidur, dan loncat ke bagian mana pun dari daftar bab.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        430
+       ],
+       "kelime": "kalimat",
+       "yazi": "Kalimat yang dibacakan",
+       "kutu_pc": [
+        156,
+        80,
+        768,
+        426
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        456,
+        372,
+        548
+       ],
+       "kelime": "kecepatan",
+       "yazi": "Kecepatan dan tidur",
+       "kutu_pc": [
+        156,
+        446,
+        666,
+        488
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        606,
+        372,
+        844
+       ],
+       "kelime": "bab",
+       "yazi": "Loncat ke mana saja",
+       "kutu_pc": [
+        792,
+        88,
+        1210,
+        622
+       ]
+      }
+     ],
+     "ekran_pc": "pc_31_podcast_oynatici",
+     "_kaynak": "5c281b5958"
+    },
+    {
+     "id": "d_podcast_pc",
+     "tur": "pc",
+     "ekran": "pc_31_podcast_oynatici",
+     "baslik": "Dengarkan juga di komputer",
+     "metin": "Podcast yang sama bisa kamu dengarkan juga di komputer; di layar besar, daftar bab ada di sisi samping.",
+     "_kaynak": "d320f8ea93"
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "baslik": "Lencana dan mode fokus",
+   "_kaynak": "08754f2d91",
+   "sahneler": [
+    {
+     "id": "d_rozet",
+     "tur": "ekran",
+     "ekran": "tel_09_profil_rozetler",
+     "baslik": "Semangat lewat lencana",
+     "maddeler": [
+      "Lencana streak, soal, dan waktu",
+      "Streak terpanjang dan total belajarmu",
+      "Profil tanpa akun"
+     ],
+     "metin": "Di profil, kamu bisa lihat streakmu, streak terpanjangmu, jumlah soal yang sudah kamu kerjakan, dan total waktu belajarmu. Makin rajin belajar, makin banyak lencana terbuka, dan tiap lencana membawamu ke lencana berikutnya.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        205,
+        372,
+        290
+       ],
+       "kelime": "streakmu,",
+       "yazi": "Statistikmu",
+       "kutu_pc": [
+        460,
+        180,
+        1186,
+        286
+       ]
+      },
+      {
+       "kutu": [
+        12,
+        328,
+        376,
+        752
+       ],
+       "kelime": "lencana",
+       "yazi": "55 lencana",
+       "kutu_pc": [
+        460,
+        344,
+        1186,
+        816
+       ]
+      }
+     ],
+     "ekran_pc": "pc_09_profil_rozetler",
+     "_kaynak": "ac9f487312"
+    },
+    {
+     "id": "d_odak",
+     "tur": "ekran",
+     "ekran": "tel_13_odak",
+     "baslik": "Mode fokus",
+     "maddeler": [
+      "25, 50, atau 90 menit",
+      "Telungkupkan ponsel, bisukan notifikasi",
+      "Waktu masuk ke streak"
+     ],
+     "metin": "Di mode fokus, kamu memulai sesi belajar dua puluh lima, lima puluh, atau sembilan puluh menit. Kamu telungkupkan ponsel dan membisukan notifikasi; waktu belajarmu ditambahkan ke streak dan belajar harianmu.",
+     "isaretler": [
+      {
+       "kutu": [
+        62,
+        252,
+        326,
+        516
+       ],
+       "kelime": "belajar",
+       "yazi": "Penghitung fokus",
+       "kutu_pc": [
+        570,
+        236,
+        828,
+        496
+       ]
+      }
+     ],
+     "ekran_pc": "pc_13_odak",
+     "_kaynak": "30043b6097"
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "baslik": "Duel dengan temanmu",
+   "_kaynak": "44fae771e1",
+   "sahneler": [
+    {
+     "id": "d_duello",
+     "tur": "ekran",
+     "ekran": "tel_11_duello",
+     "baslik": "Duel 10 soal",
+     "maddeler": [
+      "Kalian berdua mengerjakan 10 soal yang sama",
+      "Yang paling banyak benar menang",
+      "Kalau seri, yang lebih cepat",
+      "Tanpa akun atau server: gabung dengan kode"
+     ],
+     "metin": "Di duel, kamu dan temanmu mengerjakan sepuluh soal yang sama. Yang paling banyak benar menang, kalau seri, yang lebih cepat. Kamu mengerjakan dulu, lalu kirim kodenya ke temanmu; dia masuk ke duel dengan mengetik kode itu di bagian \"Gabung dengan kode\".",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        274
+       ],
+       "kelime": "yang sama",
+       "yazi": "Aturan",
+       "kutu_pc": [
+        406,
+        86,
+        992,
+        270
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        512,
+        372,
+        704
+       ],
+       "kelime": "Gabung dengan kode",
+       "yazi": "Gabung dengan kode",
+       "kutu_pc": [
+        406,
+        526,
+        992,
+        680
+       ]
+      }
+     ],
+     "ekran_pc": "pc_11_duello",
+     "_kaynak": "89b5d1e80e"
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "baslik": "Hari ujian",
+   "_kaynak": "518a10707c",
+   "sahneler": [
+    {
+     "id": "d_sinav_gunu",
+     "tur": "ekran",
+     "ekran": "tel_12_sinav_gunu",
+     "baslik": "Jangan lupa apa pun di pagi ujian",
+     "maddeler": [
+      "Identitas, dokumen masuk, gedung ujian",
+      "Jam berangkat, tidur, makanan",
+      "Lingkaran progres terisi tiap kamu centang"
+     ],
+     "metin": "Daftar hari ujian mencantumkan hal-hal yang tidak boleh terlupa di pagi hari ujian: kartu identitas, dokumen masuk ujian, gedung ujian, dan jam berangkat. Setiap kamu centang, lingkaran di atas makin penuh; jadi kamu masuk ujian dengan tenang dan siap.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        226,
+        372,
+        768
+       ],
+       "kelime": "kartu identitas,",
+       "yazi": "Daftar periksa",
+       "kutu_pc": [
+        390,
+        204,
+        976,
+        752
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        210
+       ],
+       "kelime": "lingkaran",
+       "yazi": "Persiapan",
+       "kutu_pc": [
+        390,
+        64,
+        976,
+        186
+       ]
+      }
+     ],
+     "ekran_pc": "pc_12_sinav_gunu",
+     "_kaynak": "d16502cc8b"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "baslik": "Keamanan dan Militer",
+   "_kaynak": "24c315f01a",
+   "sahneler": [
+    {
+     "id": "d_guv_merkez",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran2": "tel_71_guvenlik_sinavlari",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "ekran2_pc": "pc_71_guvenlik_sinavlari",
+     "baslik": "Pusat personel kepolisian dan militer",
+     "metin": "Bagian baru Keamanan dan Militer untuk personel dan calon polisi, jandarma, penjaga pantai, dan Angkatan Bersenjata Turki. Akademi Kepolisian, sekolah polisi, asisten komisaris dan kenaikan pangkat, pasukan khusus, bekçi, Akademi Jandarma dan Penjaga Pantai, bintara dan sersan ahli, Universitas Pertahanan Nasional, penjaga bea cukai, petugas lembaga pemasyarakatan, satpam, pemadam kebakaran, dan tugas perlindungan misi, semuanya ada di sini.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        272
+       ],
+       "kelime": "baru",
+       "yazi": "Calon dan personel",
+       "kutu_pc": [
+        207,
+        62,
+        1154,
+        161
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        560
+       ],
+       "kelime": "Akademi Kepolisian",
+       "yazi": "Ujian keamanan",
+       "ekran2": true,
+       "kutu_pc": [
+        207,
+        52,
+        1158,
+        352
+       ]
+      }
+     ],
+     "_kaynak": "d3a6283ccf"
+    },
+    {
+     "id": "d_guv_dersler",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "baslik": "Pelajaran dan alat baru",
+     "metin": "Pelajaran Pengetahuan Profesi Kepolisian, Pengetahuan Umum Militer, Perlindungan Misi dan Tugas Luar Negeri, serta Wawancara dan Kecakapan Fisik sudah ditambahkan. Di pusatnya, empat alat menantimu: kecakapan fisik, latihan wawancara, mode jaga, dan kalender kenaikan pangkat.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        284,
+        374,
+        603
+       ],
+       "kelime": "empat alat",
+       "yazi": "4 alat baru",
+       "kutu_pc": [
+        207,
+        176,
+        1154,
+        331
+       ]
+      }
+     ],
+     "_kaynak": "a8b20b6123"
+    },
+    {
+     "id": "d_guv_kronometre",
+     "tur": "ekran",
+     "ekran": "tel_72_kronometre",
+     "ekran_pc": "pc_72_kronometre",
+     "baslik": "Stopwatch kecakapan fisik",
+     "metin": "Untuk lintasan atau lari, mulai stopwatch, catat putaranmu, dan simpan waktumu. Kamu masukkan target waktu; grafik perkembangan dan rencana latihan mingguan menunjukkan kemajuanmu.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        148,
+        374,
+        394
+       ],
+       "kelime": "stopwatch",
+       "yazi": "Putaran dan waktu",
+       "kutu_pc": [
+        316,
+        124,
+        1044,
+        362
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        620,
+        374,
+        812
+       ],
+       "kelime": "perkembangan",
+       "yazi": "Grafik perkembangan",
+       "kutu_pc": [
+        316,
+        600,
+        1044,
+        800
+       ]
+      }
+     ],
+     "_kaynak": "ea020754c0"
+    },
+    {
+     "id": "d_guv_mulakat",
+     "tur": "ekran",
+     "ekran": "tel_73_mulakat_provasi",
+     "ekran_pc": "pc_73_mulakat_provasi",
+     "baslik": "Latihan wawancara bersuara",
+     "metin": "Di latihan wawancara, soal dibacakan dengan suara. Kamu berpikir dulu tiga puluh detik, lalu menjawab dalam dua menit dan menilai dirimu dari satu sampai lima. Suaramu tidak direkam.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        262,
+        374,
+        540
+       ],
+       "kelime": "dengan suara",
+       "yazi": "Soal dibacakan",
+       "kutu_pc": [
+        320,
+        184,
+        1044,
+        401
+       ]
+      }
+     ],
+     "_kaynak": "e95450ace8"
+    },
+    {
+     "id": "d_guv_nobet",
+     "tur": "ekran",
+     "ekran": "tel_74_nobet_modu",
+     "ekran_pc": "pc_74_nobet_modu",
+     "baslik": "Mode jaga dan kalender kenaikan pangkat",
+     "metin": "Di mode jaga, kamu memilih pola shift; jam belajar disarankan sesuai hari liburmu, dan di sela jaga kamu mengerjakan mini tes lima menit. Tanggal kenaikan pangkat, kursus, dan pendaftaran juga bisa kamu tambahkan ke kalender. Ada juga paket institusi untuk pemakaian massal oleh satuan dan direktorat.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        374,
+        676
+       ],
+       "kelime": "shift",
+       "yazi": "Pola shift",
+       "kutu_pc": [
+        316,
+        236,
+        1044,
+        633
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        216
+       ],
+       "kelime": "mini tes",
+       "yazi": "Mini tes 5 mnt",
+       "kutu_pc": [
+        316,
+        60,
+        1044,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "43ac895ee5"
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "baslik": "Menu, pencarian, dan kalender",
+   "_kaynak": "53d9ec8fc7",
+   "sahneler": [
+    {
+     "id": "d_menu",
+     "tur": "ekran",
+     "ekran": "tel_81_menu",
+     "ekran_pc": "pc_81_menu",
+     "baslik": "Semua bagian dalam satu menu",
+     "maddeler": [
+      "Semua bagian berkelompok dalam satu daftar",
+      "Pencarian di dalam menu",
+      "Sama di ponsel dan komputer"
+     ],
+     "metin": "Menu di kiri atas mengumpulkan semua bagian aplikasi dalam satu daftar yang berkelompok. Kalau tidak menemukan yang kamu cari, cukup ketik di kotak pencarian dalam menu.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        100,
+        330,
+        148
+       ],
+       "kelime": "pencarian",
+       "yazi": "Cari di menu",
+       "kutu_pc": [
+        15,
+        76,
+        364,
+        126
+       ]
+      }
+     ],
+     "_kaynak": "716bffe448"
+    },
+    {
+     "id": "d_arama",
+     "tur": "ekran",
+     "ekran": "tel_82_arama",
+     "ekran_pc": "pc_82_arama",
+     "baslik": "Pencarian cepat",
+     "maddeler": [
+      "Topik, info singkat, soal, dan catatan",
+      "Seketika di antara puluhan ribu soal",
+      "Ctrl dan F di komputer"
+     ],
+     "metin": "Pencarian cepat menelusuri topik, info singkat, puluhan ribu soal, dan catatanmu sendiri dari satu kotak. Misalnya, ketik Lozan, dan info singkat serta soal terkait langsung muncul. Di komputer, buka dengan tombol Ctrl dan F.",
+     "isaretler": [
+      {
+       "kutu": [
+        8,
+        112,
+        382,
+        195
+       ],
+       "kelime": "Lozan",
+       "yazi": "Hasil seketika",
+       "kutu_pc": [
+        10,
+        96,
+        1356,
+        148
+       ]
+      }
+     ],
+     "_kaynak": "c162a1b8cd"
+    },
+    {
+     "id": "d_takvim",
+     "tur": "ekran",
+     "ekran": "tel_85_resmi_takvim",
+     "ekran_pc": "pc_85_resmi_takvim",
+     "baslik": "Kalender ujian resmi",
+     "maddeler": [
+      "Tanggal dari kalender Pusat Pengukuran, Seleksi, dan Penempatan",
+      "Diperbarui setiap hari",
+      "Hitung mundur dan pengingat pendaftaran"
+     ],
+     "metin": "Tanggal ujian dan pendaftaran diperbarui setiap hari dari kalender resmi Pusat Pengukuran, Seleksi, dan Penempatan. Hitung mundur dan pengingat pendaftaran memakai tanggal-tanggal ini; kalau mau, kamu bisa menambahkannya ke kalendermu dengan sekali sentuh.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        450,
+        380,
+        610
+       ],
+       "kelime": "pendaftaran",
+       "yazi": "Tanggal resmi",
+       "kutu_pc": [
+        320,
+        370,
+        1046,
+        572
+       ]
+      }
+     ],
+     "_kaynak": "bc2c8ab58e"
+    },
+    {
+     "id": "d_cikmis",
+     "tur": "ekran",
+     "ekran": "tel_83_cikmis_sorular",
+     "ekran_pc": "pc_83_cikmis_sorular",
+     "baslik": "Soal resmi tahun lalu",
+     "maddeler": [
+      "Halaman buklet soal dari lembaga resmi",
+      "Tidak disalin, hanya ditautkan",
+      "Soal di aplikasi orisinal"
+     ],
+     "metin": "Bagian soal resmi tahun-tahun lalu langsung membuka halaman buklet soal dari ÖSYM, yaitu Pusat Pengukuran, Seleksi, dan Penempatan, atau dari MEB, Kementerian Pendidikan Nasional, untuk setiap ujian. Kami tidak menyalin soal-soal ini; soal di aplikasi adalah soal orisinal yang kami tulis sendiri.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        225,
+        384,
+        295
+       ],
+       "kelime": "langsung",
+       "yazi": "Sumber resmi",
+       "kutu_pc": [
+        324,
+        190,
+        1040,
+        240
+       ]
+      }
+     ],
+     "_kaynak": "8a62a6d7ff"
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "baslik": "Kartu mevzuat dan versi baru",
+   "_kaynak": "99d33060a0",
+   "sahneler": [
+    {
+     "id": "d_mevzuat",
+     "tur": "ekran",
+     "ekran": "tel_75_mevzuat_karti",
+     "ekran_pc": "pc_75_mevzuat_karti",
+     "baslik": "Kamu tahu saat mevzuat berubah",
+     "metin": "Kalau konstitusi, undang-undang, atau peraturan berubah, kartu mevzuat muncul di beranda kamu. Kartu itu menunjukkan topik mana yang terpengaruh; soal yang sudah tidak berlaku otomatis dihapus dari tes, tryout, dan paket harian.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        94,
+        374,
+        382
+       ],
+       "kelime": "kartu mevzuat",
+       "yazi": "Kartu mevzuat",
+       "kutu_pc": [
+        275,
+        95,
+        838,
+        308
+       ]
+      }
+     ],
+     "_kaynak": "3f3e95ad13"
+    },
+    {
+     "id": "d_yeni_surum",
+     "tur": "ekran",
+     "ekran": "tel_76_yeni_surum_karti",
+     "ekran2": "tel_77_yenilikler",
+     "ekran_pc": "pc_76_yeni_surum_karti",
+     "ekran2_pc": "pc_77_yenilikler",
+     "baslik": "Versi baru siap",
+     "metin": "Saat versi baru keluar, kartu \"Versi baru siap\" muncul di beranda; cukup satu sentuhan untuk memperbarui, dan datamu tetap utuh. Setelah diperbarui, jendela \"Yang baru di versi ini\" menjelaskan apa saja yang berubah.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        99,
+        374,
+        234
+       ],
+       "kelime": "Versi baru",
+       "yazi": "Perbarui dengan satu sentuhan",
+       "kutu_pc": [
+        275,
+        95,
+        842,
+        234
+       ]
+      },
+      {
+       "kutu": [
+        40,
+        100,
+        350,
+        760
+       ],
+       "kelime": "Yang baru di versi ini",
+       "yazi": "Yang baru",
+       "ekran2": true,
+       "kutu_pc": [
+        460,
+        110,
+        906,
+        740
+       ]
+      }
+     ],
+     "_kaynak": "f3d21b65d7"
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "baslik": "Hitung skor dan alat",
+   "_kaynak": "158523158b",
+   "sahneler": [
+    {
+     "id": "d_puan",
+     "tur": "ekran",
+     "ekran": "tel_41_puan_hesaplama",
+     "baslik": "Hitung skor",
+     "metin": "Di hitung skor, kamu tinggal mengisi jumlah benar dan salah, atau mengambil tryout terakhirmu dengan satu sentuhan. Perkiraan skormu langsung muncul; kalau mau, kamu bisa menetapkan skor target.",
+     "ekran_pc": "pc_41_puan_hesaplama",
+     "_kaynak": "1f58c450ee"
+    },
+    {
+     "id": "d_cevap",
+     "tur": "ekran",
+     "ekran": "tel_42_cevap_kontrolu",
+     "baslik": "Cek jawaban setelah ujian",
+     "metin": "Setelah ujian, begitu kunci jawaban diumumkan, kamu mengetik jawabanmu huruf demi huruf. Benar, salah, net, dan perkiraan skormu langsung dihitung.",
+     "_kaynak": "e4fe2f3d07"
+    },
+    {
+     "id": "d_kelime",
+     "tur": "ekran",
+     "ekran": "tel_46_kelime_oyunlari",
+     "baslik": "Permainan kata",
+     "metin": "Kalau kamu menyiapkan ujian bahasa, lewat permainan kata kamu mencocokkan kosakata akademik, memperkuatnya dengan pilihan cepat, dan mendengarkan cara membacanya.",
+     "_kaynak": "66df94e960"
+    },
+    {
+     "id": "d_fethet",
+     "tur": "ekran",
+     "ekran": "tel_45_konu_haritasi",
+     "baslik": "Peta topik dan koleksi hap",
+     "metin": "Di peta topik, setiap kali kamu menyelesaikan satu topik, kamu menaklukkan satu wilayah. Di koleksi hap, kartu yang sudah kamu pelajari terkumpul; coba temukan kartu langka yang berkilau.",
+     "ekran_pc": "pc_45_konu_haritasi",
+     "ekran2": "tel_44_hap_koleksiyonu",
+     "ekran2_pc": "pc_44_hap_koleksiyonu",
+     "_kaynak": "167d10ee26"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "baslik": "Asisten kecerdasan buatan",
+   "_kaynak": "a07abe9e22",
+   "sahneler": [
+    {
+     "id": "d_yz_acikla",
+     "tur": "ekran",
+     "ekran": "tel_51_yanlisimi_acikla",
+     "baslik": "Jelaskan kesalahanku",
+     "metin": "Pada soal yang kamu jawab salah, kamu bilang \"Jelaskan kesalahanku\". Kecerdasan buatan menjelaskan solusinya langkah demi langkah, mengatakan kenapa pilihanmu salah, dan memberi aturan singkat yang mudah diingat.",
+     "_kaynak": "d639a3da7d"
+    },
+    {
+     "id": "d_yz_foto",
+     "tur": "ekran",
+     "ekran": "tel_53_fotograftan_soru",
+     "baslik": "Soal dari foto",
+     "metin": "Foto soal yang tidak bisa kamu kerjakan, atau pilih dari galeri; solusinya dijelaskan langkah demi langkah.",
+     "_kaynak": "5a6cff995d"
+    },
+    {
+     "id": "d_yz_plan",
+     "tur": "ekran",
+     "ekran": "tel_52_haftalik_plan",
+     "baslik": "Rencana mingguan khusus untukmu",
+     "metin": "Rencana mingguan menyusun program belajar tujuh hari sesuai topik lemahmu dan sisa hari menuju ujian. Fitur kecerdasan buatan butuh internet.",
+     "ekran_pc": "pc_52_haftalik_plan",
+     "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "baslik": "Liga, tryout se-Turki, dan grup",
+   "_kaynak": "76019507c1",
+   "sahneler": [
+    {
+     "id": "d_lig",
+     "tur": "ekran",
+     "ekran": "tel_61_lig",
+     "baslik": "Liga mingguan",
+     "metin": "Di liga mingguan kamu bersaing dengan tiga puluh orang. Makin rajin belajar, makin naik poinmu; di akhir pekan, peringkat teratas naik ke liga di atasnya.",
+     "ekran_pc": "pc_61_lig",
+     "_kaynak": "3769d902e1"
+    },
+    {
+     "id": "d_turkiye",
+     "tur": "ekran",
+     "ekran": "tel_62_turkiye_geneli",
+     "baslik": "Tryout se-Turki",
+     "metin": "Setiap minggu semua orang mengerjakan tryout yang sama. Setelah selesai, kamu melihat peringkat sebenarnya dan persentil kamu.",
+     "_kaynak": "68afa49f2b"
+    },
+    {
+     "id": "d_grup",
+     "tur": "ekran",
+     "ekran": "tel_63_ogretmen_panosu",
+     "baslik": "Grup kelas dan kursus",
+     "metin": "Gurumu membuat grup dan membagikan kodenya ke kelas; kamu bergabung dengan kode itu. Di dasbor guru terlihat tugas dan kemajuan kelas. Di komunitas, hanya nama panggilanmu yang terlihat.",
+     "ekran_pc": "pc_63_ogretmen_panosu",
+     "_kaynak": "101ab76efc"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "Pengaturan, baca, dan berbagi",
+   "_kaynak": "8a82083038",
+   "sahneler": [
+    {
+     "id": "d_okuma",
+     "tur": "ekran",
+     "ekran": "tel_49_okuma_ses",
+     "baslik": "Baca dan suara",
+     "metin": "Di bagian baca dan suara, kamu memilih salah satu font yang memudahkan membaca, lalu mengatur ukuran huruf dan jarak baris. Menunya tersedia dalam lima belas bahasa; tampilannya bisa siang, malam, atau otomatis.",
+     "_kaynak": "175b3bb2e6"
+    },
+    {
+     "id": "d_paylas",
+     "tur": "ekran",
+     "ekran": "tel_47_sonuc_karti",
+     "baslik": "Kartu hasil dan ringkasan mingguan",
+     "metin": "Hasil tryout bisa kamu bagikan sebagai kartu yang keren. Ringkasan mingguanmu juga bisa dikirim ke orang tua atau gurumu dengan satu sentuhan.",
+     "ekran2": "tel_48_haftalik_ozet",
+     "_kaynak": "e56762ceff"
+    },
+    {
+     "id": "d_yardim",
+     "tur": "ekran",
+     "ekran": "tel_90_kilavuz",
+     "baslik": "Panduan dan video",
+     "metin": "Di mana pun kamu bingung, Panduan penggunaan di menu siap membantu. Setiap bagian punya video bersuara; kamu bisa mengunduh dan membagikan videonya, dan mencetak panduannya sebagai PDF.",
+     "ekran_pc": "pc_90_kilavuz",
+     "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "baslik": "Mulai sekarang",
+   "_kaynak": "922b2bdc77",
+   "sahneler": [
+    {
+     "id": "d_kapanis",
+     "tur": "kapanis",
+     "metin": "Itu saja. Netice Sınav bisa diunduh gratis, tanpa akun, dan datamu tetap di perangkatmu. Baca, kerjakan, lihat hasilnya. Semoga sukses di ujianmu!",
+     "_kaynak": "787d08acf0"
+    }
+   ]
+  }
+ ]
+}
