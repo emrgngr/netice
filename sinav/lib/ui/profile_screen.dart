@@ -177,21 +177,7 @@ class ProfileScreen extends StatelessWidget {
               Text(tr('Görünüm'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
             ]),
             const SizedBox(height: 10),
-            SegmentedButton<String>(
-              segments: [
-                ButtonSegment(value: 'auto', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Otomatik'), maxLines: 1))),
-                ButtonSegment(value: 'system', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Sistem'), maxLines: 1))),
-                ButtonSegment(value: 'light', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gündüz'), maxLines: 1))),
-                ButtonSegment(value: 'dark', label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gece'), maxLines: 1))),
-              ],
-              selected: {p.themeMode},
-              showSelectedIcon: false,
-              style: ButtonStyle(
-                backgroundColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? c.btn : c.card),
-                foregroundColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? Colors.white : c.ink),
-              ),
-              onSelectionChanged: (s) => p.setTheme(s.first),
-            ),
+            _ThemeModeGrid(selected: p.themeMode, onChanged: p.setTheme),
             const SizedBox(height: 8),
             Text(
               switch (p.themeMode) {
@@ -212,7 +198,7 @@ class ProfileScreen extends StatelessWidget {
                   Row(mainAxisSize: MainAxisSize.min, children: [
                     Icon(night ? Icons.dark_mode_rounded : Icons.light_mode_rounded, size: 18, color: c.accInk),
                     const SizedBox(width: 6),
-                    Text(label, style: TextStyle(fontWeight: FontWeight.w600, color: c.ink)),
+                    Flexible(child: Text(label, maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w600, color: c.ink))),
                     const SizedBox(width: 8),
                     DropdownButton<int>(
                       value: value,
@@ -503,5 +489,77 @@ class _Setting extends StatelessWidget {
         ]),
       ),
     );
+  }
+}
+
+/// Gece/gündüz seçimi: büyük, okunur kutucuklar. Telefonda 2×2, geniş
+/// ekranda 4 yan yana; simge üstte, yazı altta (16 punto, kalın).
+/// Seçili kutu dolu yeşil + beyaz yazı.
+class _ThemeModeGrid extends StatelessWidget {
+  final String selected;
+  final ValueChanged<String> onChanged;
+  const _ThemeModeGrid({required this.selected, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final options = [
+      ('auto', Icons.schedule_rounded, tr('Otomatik')),
+      ('system', Icons.brightness_auto_rounded, tr('Sistem')),
+      ('light', Icons.light_mode_rounded, tr('Gündüz')),
+      ('dark', Icons.dark_mode_rounded, tr('Gece')),
+    ];
+    Widget tile((String, IconData, String) o) {
+      final (value, icon, label) = o;
+      final on = value == selected;
+      final fg = on ? Colors.white : c.ink;
+      final style = TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: fg, height: 1.2);
+      return Semantics(
+        selected: on,
+        button: true,
+        child: Material(
+          color: on ? c.btn : c.bg2,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(16),
+            side: BorderSide(color: on ? c.btn : c.line, width: 1.4),
+          ),
+          clipBehavior: Clip.antiAlias,
+          child: InkWell(
+            onTap: () => onChanged(value),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(minHeight: 76),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 12),
+                child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                  Icon(icon, size: 26, color: on ? fg : c.accInk),
+                  const SizedBox(height: 6),
+                  // Tek kelime bölünmez: sığmazsa yalnız o kelime biraz küçülür.
+                  label.contains(' ')
+                      ? Text(label, maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis, style: style)
+                      : FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1, softWrap: false, style: style)),
+                ]),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
+    return LayoutBuilder(builder: (context, box) {
+      final cols = box.maxWidth >= 520 ? 4 : 2;
+      return Column(mainAxisSize: MainAxisSize.min, children: [
+        for (var i = 0; i < options.length; i += cols) ...[
+          if (i > 0) const SizedBox(height: 10),
+          IntrinsicHeight(
+            child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              for (var j = i; j < i + cols; j++) ...[
+                if (j > i) const SizedBox(width: 10),
+                Expanded(child: j < options.length ? tile(options[j]) : const SizedBox()),
+              ],
+            ]),
+          ),
+        ],
+      ]);
+    });
   }
 }

@@ -301,20 +301,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ]),
                 const SizedBox(height: 14),
-                SizedBox(
-                  width: double.infinity,
-                  child: SegmentedButton<String>(
-                    showSelectedIcon: false,
-                    style: ButtonStyle(visualDensity: VisualDensity.compact, padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 4)), textStyle: WidgetStatePropertyAll(Theme.of(context).textTheme.labelLarge?.copyWith(fontSize: 13, fontWeight: FontWeight.w700))),
-                    segments: [
-                      ButtonSegment(value: 'auto', icon: const Icon(Icons.schedule_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Otomatik'), maxLines: 1, softWrap: false))),
-                      ButtonSegment(value: 'system', icon: const Icon(Icons.brightness_auto_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Sistem'), maxLines: 1, softWrap: false))),
-                      ButtonSegment(value: 'light', icon: const Icon(Icons.light_mode_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gündüz'), maxLines: 1, softWrap: false))),
-                      ButtonSegment(value: 'dark', icon: const Icon(Icons.dark_mode_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gece'), maxLines: 1, softWrap: false))),
-                    ],
-                    selected: {store.themeMode},
-                    onSelectionChanged: (v) => store.setThemeMode(v.first),
-                  ),
+                _ThemeModeGrid(
+                  selected: store.themeMode,
+                  onChanged: store.setThemeMode,
+                  options: [
+                    ('auto', Icons.schedule_rounded, tr('Otomatik')),
+                    ('system', Icons.brightness_auto_rounded, tr('Sistem')),
+                    ('light', Icons.light_mode_rounded, tr('Gündüz')),
+                    ('dark', Icons.dark_mode_rounded, tr('Gece')),
+                  ],
                 ),
                 // Otomatik: gündüzün ve gecenin başladığı saat seçilebilir.
                 if (store.themeMode == 'auto') ...[
@@ -733,6 +728,74 @@ class _MelodyOption extends StatelessWidget {
 
 
 /// Otomatik görünümde saat seçici (00:00–23:00).
+/// Gece/gündüz seçimi: büyük, okunur kutucuklar. Telefonda 2×2, geniş
+/// ekranda 4 yan yana; simge üstte, yazı altta (16 punto, kalın).
+/// Seçili kutu dolu yeşil + beyaz yazı (yeşil üstünde lacivert yok).
+class _ThemeModeGrid extends StatelessWidget {
+  final String selected;
+  final ValueChanged<String> onChanged;
+  final List<(String, IconData, String)> options;
+  const _ThemeModeGrid({required this.selected, required this.onChanged, required this.options});
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final scheme = Theme.of(context).colorScheme;
+    return LayoutBuilder(builder: (context, box) {
+      final cols = box.maxWidth >= 520 ? 4 : 2;
+      return Column(mainAxisSize: MainAxisSize.min, children: [
+        for (var i = 0; i < options.length; i += cols) ...[
+          if (i > 0) const SizedBox(height: 10),
+          IntrinsicHeight(
+            child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              for (var j = i; j < i + cols; j++) ...[
+                if (j > i) const SizedBox(width: 10),
+                Expanded(child: j < options.length ? _tile(options[j], dark, scheme) : const SizedBox()),
+              ],
+            ]),
+          ),
+        ],
+      ]);
+    });
+  }
+
+  Widget _tile((String, IconData, String) o, bool dark, ColorScheme scheme) {
+    final (value, icon, label) = o;
+    final on = value == selected;
+    final fg = on ? NColors.onGreen : scheme.onSurface;
+    final style = TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: fg, height: 1.2);
+    return Semantics(
+      selected: on,
+      button: true,
+      child: Material(
+        color: on ? NColors.buttonBg(dark) : scheme.surfaceContainerHighest.withValues(alpha: dark ? 0.35 : 0.55),
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+          side: BorderSide(color: on ? NColors.buttonBg(dark) : scheme.outlineVariant, width: 1.4),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: () => onChanged(value),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 76),
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 12),
+              child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                Icon(icon, size: 26, color: on ? fg : NColors.readable(NColors.emerald, dark: dark)),
+                const SizedBox(height: 6),
+                // Tek kelime bölünmez: sığmazsa yalnız o kelime biraz küçülür.
+                label.contains(' ')
+                    ? Text(label, maxLines: 2, textAlign: TextAlign.center, overflow: TextOverflow.ellipsis, style: style)
+                    : FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1, softWrap: false, style: style)),
+              ]),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 class _HourPick extends StatelessWidget {
   final IconData icon;
   final String label;
@@ -745,7 +808,7 @@ class _HourPick extends StatelessWidget {
     return Row(mainAxisSize: MainAxisSize.min, children: [
       Icon(icon, size: 18, color: NColors.on(context, NColors.emerald)),
       const SizedBox(width: 6),
-      Text(label, style: const TextStyle(fontWeight: FontWeight.w600)),
+      Flexible(child: Text(label, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w600))),
       const SizedBox(width: 8),
       DropdownButton<int>(
         value: value,
