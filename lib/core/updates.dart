@@ -50,6 +50,10 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.23', [
+        ReleaseItem(tr('Okunamayan kâğıtlarda asıl neden ve çözümü: boş sayfa, düşük çözünürlük, karanlık, soluk, ışık yansıması, bulanık, kesik köşe… Okunamayan kâğıtlar ekranında nedenlere göre süzgeç.')),
+        ReleaseItem(tr('Kitapçık türü boş ya da çift işaretli kâğıt artık A sayılmıyor: cevaplara en çok uyan kitapçık önerilir ve kâğıt kontrole düşer.')),
+      ]),
       ReleaseNote('1.0.22', [
         ReleaseItem(tr('Konudan sınava: konu seç, yapay zekâ kaynakçalı ders notunu senin adınla hazırlasın; nottan sınav tarzında sorular, kitapçık, optik form, okuma ve analiz tek akışta.')),
         ReleaseItem(tr('Soru tarzı: 40 hazır sınav tarzı ya da kendi tarzın (Tarzlarım); gerektiğinde şekilli sorular.')),
