@@ -1,0 +1,39 @@
+name: Netice Sınav sosyal medya ZIP'leri
+
+# sinav-rehber sürümündeki videoları dil ve yöne göre ZIP'ler, aynı sürüme yükler:
+#   Netice_Sinav_Videolari_<Dikey_9x16|Yatay_16x9>_<dil>.zip, Netice_Sinav_30sn_Tanitim_15dil.zip,
+#   Netice_Sinav_Kilavuz_PDF_15dil.zip
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/sinav-rehber-zip.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: İndir ve ZIP'le
+        run: |
+          set -e
+          R="$GITHUB_REPOSITORY"
+          mkdir v z && cd v
+          gh release download sinav-rehber -R "$R" -p 'sinav_*' -p 'Netice_Sinav_Kilavuzu_*.pdf'
+          for d in tr en de fr es it pt ru ar az zh ja ko hi id; do
+            for y in dikey yatay; do
+              ls sinav_${d}_*_${y}.* >/dev/null 2>&1 || { echo "::warning::$d $y yok"; continue; }
+              Y=Dikey_9x16; [ $y = yatay ] && Y=Yatay_16x9
+              zip -q -0 ../z/Netice_Sinav_Videolari_${Y}_${d}.zip sinav_${d}_*_${y}.*
+            done
+          done
+          zip -q -0 ../z/Netice_Sinav_30sn_Tanitim_15dil.zip sinav_*_30sn_*.mp4
+          zip -q -0 ../z/Netice_Sinav_Kilavuz_PDF_15dil.zip Netice_Sinav_Kilavuzu_*.pdf
+          cd ../z && ls -la
+          for f in *.zip; do
+            for i in 1 2 3 4; do gh release upload sinav-rehber "$f" -R "$R" --clobber && break; sleep $((i*15)); done
+          done
