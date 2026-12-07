@@ -1,15 +1,15 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
- "ad": "Netice Akademi",
- "alt_baslik": "A complete guide from start to finish",
+ "ad": "Netice Academy",
+ "alt_baslik": "A full user training",
  "bolumler": [
   {
    "no": 1,
    "ad": "Getting started",
    "simge": "start",
    "ogrenecekler": [
-    "Installing Netice and first launch",
-    "Getting to know the Home screen",
+    "Installing Netice and the first opening",
+    "Getting to know the home page",
     "Institution details and grading system"
    ]
   },
@@ -25,22 +25,22 @@
   },
   {
    "no": 3,
-   "ad": "Creating an exam",
+   "ad": "Create exam",
    "simge": "exam",
    "ogrenecekler": [
     "New exam and answer key",
-    "Scoring and wrong-answer penalty",
-    "Open-ended questions and booklet types"
+    "Scoring, classic questions and booklet types",
+    "Long exams up to 160 questions"
    ]
   },
   {
    "no": 4,
-   "ad": "Question bank and booklets",
+   "ad": "Question bank and booklet",
    "simge": "library",
    "ogrenecekler": [
-    "Writing questions, cropping from pages, using folders",
-    "AI questions from lesson notes",
-    "Booklets with covers and answer keys"
+    "From topic to exam: course note with sources, under your own name",
+    "Questions with figures in LGS, TYT, SAT, IB… style",
+    "Booklet with cover and answer key"
    ]
   },
   {
@@ -48,19 +48,19 @@
    "ad": "Printing forms",
    "simge": "print",
    "ogrenecekler": [
-    "Named and blank answer sheets",
+    "Named and bulk optical forms",
     "Short quiz form",
-    "Setting up a publisher's form"
+    "Introducing the publisher form"
    ]
   },
   {
    "no": 6,
-   "ad": "Scanning the sheets",
+   "ad": "Scanning sheets",
    "simge": "scan",
    "ogrenecekler": [
     "Serial scanning with the camera",
     "Scanning all classes together",
-    "Scanning on your phone and sending to your computer"
+    "Scanning with a phone and transferring to the computer"
    ]
   },
   {
@@ -68,8 +68,8 @@
    "ad": "Results and exam analysis",
    "simge": "report",
    "ogrenecekler": [
-    "Results list and analysis screen",
-    "The six-page exam report",
+    "Result list and analysis screen",
+    "Six-page exam report",
     "Item analysis and action plan"
    ]
   },
@@ -78,7 +78,7 @@
    "ad": "Student and parent reports",
    "simge": "parents",
    "ogrenecekler": [
-    "Student report card and progress",
+    "Student report card and growth",
     "Bulk document printing",
     "Sending to parents and study groups"
    ]
@@ -89,28 +89,28 @@
    "simge": "compare",
    "ogrenecekler": [
     "Class comparison",
-    "School-wide analysis",
-    "e-Okul and Excel lists"
+    "Overall school analysis",
+    "Grade lists in e-Okul and Excel"
    ]
   },
   {
    "no": 10,
-   "ad": "End of term and year",
+   "ad": "Term and year end",
    "simge": "term",
    "ogrenecekler": [
     "End-of-term grade sheet",
     "Term outcome report card",
-    "Outcome tracking and handover file"
+    "Outcome tracking and carry-over file"
    ]
   },
   {
    "no": 11,
-   "ad": "Child-friendly for primary school",
+   "ad": "Kid-friendly for primary school",
    "simge": "booklet",
    "ogrenecekler": [
     "Colorful booklet and answer card",
-    "Child report card and class report",
-    "Certificate of achievement"
+    "Kids report card and class report",
+    "Success certificate"
    ]
   },
   {
@@ -118,8 +118,8 @@
    "ad": "Your computer and your data",
    "simge": "data",
    "ogrenecekler": [
-    "Windows and Mac app",
-    "Backup, fonts and music",
+    "Windows and Mac program",
+    "Backup, font and music",
     "Deleting, correcting and privacy"
    ]
   },
@@ -128,8 +128,8 @@
    "ad": "Netice Pro",
    "simge": "pro",
    "ogrenecekler": [
-    "Free vs. Pro",
-    "Plans and the school package"
+    "Free and Pro difference",
+    "Plans and school package"
    ]
   },
   {
@@ -137,8 +137,8 @@
    "ad": "Start a quiz",
    "simge": "race",
    "ogrenecekler": [
-    "Building a quiz from questions in your notes",
-    "QR code entry, instant sources and a live leaderboard"
+    "Creating a quiz from your notes with questions",
+    "Joining with a QR code, instant resources and live ranking"
    ]
   }
  ],
@@ -358,6 +358,20 @@
    "metin": "To cut down on cheating, you can use up to eight booklet versions, from A to H. Each student marks their own booklet on the form. Netice converts the answers back to the A order and scores them with the right key. There's no extra work for you."
   },
   {
+   "id": "uzun_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Long exams up to 160 questions",
+   "adimlar": [
+    "Set the number of questions above 100",
+    "Form is printed in 5 columns with small circles",
+    "TYT, KPSS and all of AYT on one sheet"
+   ],
+   "ekran": "k_uzun_sinav",
+   "hedef": 1,
+   "metin": "A test can have up to one hundred sixty questions. When you set the number of questions above one hundred, the form is printed on a single sheet in five columns, using smaller circles. This form has no name field; it codes the student number instead. Long exams such as TYT, KPSS and all of AYT fit onto one form this way."
+  },
+  {
    "id": "b4",
    "tur": "bolum",
    "bolum": 4,
@@ -376,6 +390,48 @@
    "ekran": "12_kutuphane",
    "hedef": 1,
    "metin": "The Library tab at the bottom has four sections: Questions, Notes, Booklets and Analysis. Each question is stored with its subject, grade, topic and an easy, medium or hard tag. Use the filters at the top to find what you need. To create a new question, tap Add question."
+  },
+  {
+   "id": "konudan_sinav",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "From topic to exam, in one go",
+   "adimlar": [
+    "Course note with sources",
+    "Questions in the style you want",
+    "Booklet, optical form, scanning and analysis"
+   ],
+   "ekran": "k_konudan_sinav",
+   "hedef": 2,
+   "metin": "The From topic to exam card on the home page brings the whole teacher's job together in one flow. First, have AI write a course note with sources for a topic, or select your own note. Then generate questions in the exam style you want from that note, print the booklet and the optical form, scan the sheets and open the analyses. The status of each step stays visible next to it, so you continue where you left off."
+  },
+  {
+   "id": "yz_not",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Course note with sources, prepared with AI",
+   "adimlar": [
+    "Topic, subject and class level",
+    "Note type, length and extras",
+    "Search the internet for reliable sources"
+   ],
+   "ekran": "k_yz_not",
+   "hedef": 0,
+   "metin": "On the Prepare a note with AI screen, write the topic, the subject and the class level. If you wish, add the curriculum and the learning outcomes too. Choose one note type, such as topic explanation, summary, quick facts, worksheet or lesson plan, and choose its length. While Search the internet for reliable sources is on, AI finds reliable sources such as ministries, universities and encyclopedias, and cites them in the text with numbers. You can also add your own source texts and your note style."
+  },
+  {
+   "id": "kaynakca",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "With your name and its bibliography",
+   "adimlar": [
+    "Prepared by: your name",
+    "Bibliography: twelve citation styles",
+    "Cover and copyright line in the PDF"
+   ],
+   "ekran": "k_kaynakca",
+   "hedef": 0,
+   "metin": "The note is saved under your name. A bibliography and a copyright line appear below it. You can choose the citation style from twelve formats, such as APA, MLA, Chicago, IEEE or ISNAD. Sources come only from real search results; no made-up sources are added. In the PDF of the note, your name is printed on the cover and the bibliography is printed at the end."
   },
   {
    "id": "soru_yaz",
@@ -446,6 +502,34 @@
    "ekran": "k_yz_soru",
    "hedef": 1,
    "metin": "Open a note and tap Generate questions from a note. Choose the number of questions, the number of options and the difficulty. The AI suggests questions, correct answers and short solutions. Next to each question, you'll also see which section and which sentence of the note it came from. Check every question, fix it if needed, and add the ones you like to the question bank with a single tap. This feature uses the internet."
+  },
+  {
+   "id": "soru_tarzi",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Questions in the style of LGS, TYT, SAT, IB and more",
+   "adimlar": [
+    "About forty ready-made exam styles",
+    "Questions with figures, graphs and tables",
+    "Select the topic the questions will come from"
+   ],
+   "ekran": "k_soru_tarzi",
+   "hedef": 0,
+   "metin": "When you generate questions from a note, choose the question style. About forty ready-made exam styles are available, from LGS, TYT, AYT and KPSS to PISA, SAT, IB, A Level and Gaokao. You can also choose question formats with premises, graph reading or everyday life contexts, and the level of thinking. If you turn on questions with figures, graphs and tables, AI draws the figure and adds it to the question. Questions only follow the style of an exam; no question is copied from any exam."
+  },
+  {
+   "id": "tarzlarim",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Define your own exam style",
+   "adimlar": [
+    "Give your style a name",
+    "Describe it in your own words",
+    "Add a few sample questions"
+   ],
+   "ekran": "k_tarzlarim",
+   "hedef": 1,
+   "metin": "Whichever country or exam you prepare for, you can define your own question style. Give your style a name, describe it in your own words, and paste a few sample questions or pick them from your bank. Your style is saved under My styles; AI writes brand new questions in the same style."
   },
   {
    "id": "sihirbaz",
@@ -1843,11 +1927,11 @@
   }
  ],
  "album_baslik": "Report album",
- "album_alt": "Full printouts of every report Netice made from the sample data",
+ "album_alt": "Full outputs of all reports Netice prepared with sample data",
  "album": [
   [
    "optik_form",
-   "Answer sheet (named)"
+   "Answer sheet (with name)"
   ],
   [
    "kisa_quiz_formu",
@@ -1919,7 +2003,7 @@
   ],
   [
    "tebrik_belgesi",
-   "Certificate of achievement"
+   "Success certificate"
   ]
  ],
  "sunum": {
@@ -1930,17 +2014,17 @@
   "kapanis": "Closing",
   "yt_baslik_etiket": "TITLE",
   "yt_aciklama_etiket": "DESCRIPTION",
-  "yt_baslik": "Netice Akademi {0}: {1} | How to Use Netice",
-  "yt_giris": "Netice Akademi, part {0}: {1}.",
-  "yt_ogrenecekler": "In this part you'll learn:",
+  "yt_baslik": "Netice Academy {0}: {1} | Netice User Training",
+  "yt_giris": "This is part {0} of Netice Academy: {1}.",
+  "yt_ogrenecekler": "In this part you will learn:",
   "yt_konular": "Topics in this part:",
-  "yt_liste": "Netice Akademi has {0} parts. You can watch the whole course in order from the playlist.",
-  "yt_indir": "Download Netice for free: search for \"Netice\" on the App Store. All download links (Android, Windows, Mac): www.neticeoptik.com",
-  "yt_tanim": "Netice is an app for scanning answer sheets, analyzing exams, and making report cards and reports. No sign-up needed, and your data stays on your device.",
-  "yt_etiketler": "#Netice #OMR #ExamAnalysis #Teacher #Education #AnswerSheet #ReportCard",
-  "yt_oku_beni": "NETICE AKADEMI · YOUTUBE UPLOAD PACKAGE\n\nEach part has a video (.mp4) and a text file (.txt) with the same name. The text file has the TITLE and DESCRIPTION ready to paste into YouTube.\n\nUpload steps:\n1. Go to studio.youtube.com > Create > Upload videos, and select the videos in order, starting with 01.\n2. For each video, paste the title and description from the .txt file with the same name.\n3. Select \"No, it's not made for kids\" (it's for teachers).\n4. Create a playlist and add the videos in order.\n5. If you like, pick the part's opening frame as the thumbnail.",
-  "yt_tam": "Title, description and chapter timestamps for the full (single) video:",
-  "yt_tam_aciklama": "Every step for someone new to Netice, from adding a class to report cards and end-of-term reports.",
+  "yt_liste": "Netice Academy has {0} parts. You can watch the whole training in order from the playlist.",
+  "yt_indir": "Download Netice for free: search for \"Netice\" in the App Store. All download links (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice is an app for reading answer sheets, analyzing exams, and preparing report cards and reports. No sign-up is required, and your data stays on your device.",
+  "yt_etiketler": "#Netice #OpticalReading #ExamAnalysis #Teacher #Education #AnswerSheet #ReportCard",
+  "yt_oku_beni": "NETICE ACADEMY · YOUTUBE UPLOAD PACKAGE\n\nThere is one video (.mp4) and one text (.txt) file with the same name for each part. The text file has the TITLE and DESCRIPTION ready to paste into YouTube.\n\nUpload steps:\n1. Go to studio.youtube.com > Create > Upload video; select the videos in order, starting from 01.\n2. For each video, paste the title and description from the .txt file with the same name.\n3. Select \"Not made for kids\" (intended for teachers).\n4. Create a playlist and add the videos in order.\n5. If you like, choose the opening frame of the part as the thumbnail.",
+  "yt_tam": "For the full (single piece) video, the title, description and part times:",
+  "yt_tam_aciklama": "Every step from adding a class to report cards and end-of-term reports, for someone who has never used Netice.",
   "yt_dk": "{0} min"
  },
  "dil": "en",
@@ -1962,13 +2046,20 @@
   "anahtar": "c1a1cdee41",
   "sinav_ayar": "bd33222fdd",
   "kitapcik_turu": "770e8b3838",
+  "uzun_sinav": "5cca2f6483",
+  "resmi_sinav": "c56558e63b",
   "b4": "6930e30195",
   "kutuphane": "715956e99c",
+  "konudan_sinav": "f2af1c0a2d",
+  "yz_not": "8d8520c2ec",
+  "kaynakca": "6dc49ce3ae",
   "soru_yaz": "24d63b8e1e",
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
   "yz_soru": "dd8c583bdb",
+  "soru_tarzi": "0610969d02",
+  "tarzlarim": "da9306e9b5",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
@@ -2051,5 +2142,5 @@
   "y_sonuc": "40380d7fbe",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "c467d61f66"
+ "_genel_ozet": "32da8fde6c"
 }

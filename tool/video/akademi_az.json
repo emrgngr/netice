@@ -1,15 +1,15 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
  "ad": "Netice Akademi",
- "alt_baslik": "Başdan sona istifadə təlimi",
+ "alt_baslik": "Baştan sona istifadə təlimi",
  "bolumler": [
   {
    "no": 1,
    "ad": "Başlanğıc",
    "simge": "start",
    "ogrenecekler": [
-    "Netice-ni quraşdırmaq və ilk açılış",
-    "Ana səhifə ilə tanışlıq",
+    "Netice-ni qurmaq və ilk açılış",
+    "Ana səhifəni tanımaq",
     "Qurum məlumatları və qiymət sistemi"
    ]
   },
@@ -18,19 +18,19 @@
    "ad": "Siniflər və şagirdlər",
    "simge": "classes",
    "ogrenecekler": [
-    "Excel, e-Okul və ya PDF siyahısından köçürmə",
-    "Şagirdləri tək-tək əlavə etmək",
+    "Excel, e-Okul ya da PDF siyahısından köçürmə",
+    "Tək-tək şagird əlavə etmə",
     "Məktəb nömrəsinin əhəmiyyəti"
    ]
   },
   {
    "no": 3,
-   "ad": "İmtahan yaratmaq",
+   "ad": "İmtahan yaratma",
    "simge": "exam",
    "ogrenecekler": [
     "Yeni imtahan və cavab açarı",
-    "Qiymətləndirmə və səhvlərin düzgünləri silməsi",
-    "Açıq suallar və kitabça növləri"
+    "Qiymətləndirmə, klassik suallar və kitabça növləri",
+    "160 suala qədər uzun imtahanlar"
    ]
   },
   {
@@ -38,14 +38,14 @@
    "ad": "Sual bankı və kitabça",
    "simge": "library",
    "ogrenecekler": [
-    "Sual yazmaq, səhifədən kəsmək, qovluqlara yığmaq",
-    "Dərs qeydlərindən süni intellekt ilə sual",
-    "Üz qabıqlı kitabça və cavab açarı"
+    "Mövzudan imtahana: mənbəli, öz adınızla dərs qeydi",
+    "LGS, TYT, SAT, IB tipli, şəkilli suallar",
+    "Üz qabığı olan kitabça və cavab açarı"
    ]
   },
   {
    "no": 5,
-   "ad": "Vərəqləri çap etmək",
+   "ad": "Vərəqləri çap etmə",
    "simge": "print",
    "ogrenecekler": [
     "Adlı və toplu optik vərəq",
@@ -55,12 +55,12 @@
   },
   {
    "no": 6,
-   "ad": "Vərəqləri oxutmaq",
+   "ad": "Kağızları oxutma",
    "simge": "scan",
    "ogrenecekler": [
     "Kamera ilə ardıcıl oxutma",
-    "Bütün sinifləri birlikdə oxutmaq",
-    "Telefonla oxudub kompüterə köçürmək"
+    "Bütün sinifləri birlikdə oxutma",
+    "Telefonla oxudub kompüterə köçürmə"
    ]
   },
   {
@@ -100,12 +100,12 @@
    "ogrenecekler": [
     "Yarımil sonu qiymət cədvəli",
     "Yarımil bacarıq karnesi",
-    "Təlim nəticələrinin izlənməsi və təhvil faylı"
+    "Təlim nəticələrinin izlənməsi və ötürmə faylı"
    ]
   },
   {
    "no": 11,
-   "ad": "İbtidai sinif üçün uşaqlara uyğun",
+   "ad": "İbtidai sinif üçün uşaq dostu",
    "simge": "booklet",
    "ogrenecekler": [
     "Rəngli kitabça və cavab kartı",
@@ -119,7 +119,7 @@
    "simge": "data",
    "ogrenecekler": [
     "Windows və Mac proqramı",
-    "Ehtiyat, şrift və musiqi",
+    "Ehtiyat nüsxə, şrift və musiqi",
     "Silmə, düzəliş və məxfilik"
    ]
   },
@@ -138,7 +138,7 @@
    "simge": "race",
    "ogrenecekler": [
     "Qeydlərdən suallarla yarış qurmaq",
-    "Karekodla qoşulma, dərhal mənbə və canlı sıralama"
+    "QR kodla qoşulma, dərhal mənbə və canlı sıralama"
    ]
   }
  ],
@@ -152,7 +152,7 @@
    "id": "harita",
    "tur": "harita",
    "baslik": "Bu təlimdə 14 bölmə var",
-   "metin": "Təlim on dörd bölmədən ibarətdir. Hər bölmə bir işi izah edir və real ekranları, real hesabat nümunələrini göstərir. Nümunələrdə Netice Nümunə Liseyinin doqquz A sinfindən və Fizika imtahanından istifadə edəcəyik. İstəsəniz, yalnız lazım olan bölməyə baxa bilərsiniz."
+   "metin": "Təlim on dörd bölmədən ibarətdir. Hər bölmə bir işi izah edir və real ekranları, real hesabat çıxarışları ilə göstərir. Nümunələrdə Netice Nümunə Liseyinin 9-A sinifini və Fizika imtahanını istifadə edəcəyik. İstəsəniz yalnız ehtiyacınız olan bölməyə baxa bilərsiniz."
   },
   {
    "id": "b1",
@@ -358,6 +358,20 @@
    "metin": "Köçürmə riskini azaltmaq üçün səkkizə qədər kitabça növündən istifadə edə bilərsiniz: A-dan H-yə. Şagird formada öz kitabçasını işarələyir. Netice cavabları özü A sırasına çevirir və düzgün açarla qiymətləndirir. Sizə əlavə iş düşmür."
   },
   {
+   "id": "uzun_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "160 suala qədər uzun imtahanlar",
+   "adimlar": [
+    "Sual sayını 100-dən yuxarı qaldırın",
+    "Form kiçik dairələrlə 5 sütun çap olunur",
+    "TYT, KPSS və bütün AYT tək vərəqdə"
+   ],
+   "ekran": "k_uzun_sinav",
+   "hedef": 1,
+   "metin": "Bir imtahanda yüz altmış suala qədər sual ola bilər. Sual sayını yüzdən yuxarı qaldırdıqda forma kiçik dairələrlə beş sütun halında tək vərəqdə çap olunur. Bu formada ad soyad sahəsi yoxdur; şagird nömrəsini kodlaşdırır. TYT, KPSS və bütün AYT kimi uzun imtahanlar beləliklə tək formaya sığır."
+  },
+  {
    "id": "b4",
    "tur": "bolum",
    "bolum": 4,
@@ -376,6 +390,48 @@
    "ekran": "12_kutuphane",
    "hedef": 1,
    "metin": "Aşağıdakı Kitabxana bölməsində dörd hissə var: Suallar, Qeydlər, Kitabçalar və Təhlil. Hər sual fənn, sinif, mövzu və asan, orta, çətin etiketi ilə saxlanılır. Yuxarıdakı filtrlərlə axtardığınızı tapırsınız. Yeni sual üçün Sual əlavə et düyməsinə toxunun."
+  },
+  {
+   "id": "konudan_sinav",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Mövzudan imtahana, tək yolda",
+   "adimlar": [
+    "Mənbə siyahılı dərs qeydi",
+    "İstədiyiniz tərzdə suallar",
+    "Kitabça, optik forma, oxuma və təhlil"
+   ],
+   "ekran": "k_konudan_sinav",
+   "hedef": 2,
+   "metin": "Ana səhifədəki Mövzudan imtahana kartı müəllimin bütün işini tək yolda toplayır. Əvvəlcə bir mövzu üçün mənbə siyahılı dərs qeydini süni intellektə yazdırın və ya öz qeydinizi seçin. Sonra bu qeyddən istədiyiniz imtahan tərzində suallar yaradın, kitabçanı və optik formanı çap edin, vərəqləri oxudun və təhlilləri açın. Hər addımın vəziyyəti yanında görünür; qaldığınız yerdən davam edirsiniz."
+  },
+  {
+   "id": "yz_not",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Süni intellektlə mənbə siyahılı dərs qeydi",
+   "adimlar": [
+    "Mövzu, fənn və sinif səviyyəsi",
+    "Qeyd növü, uzunluq və əlavələr",
+    "İnternetdə etibarlı mənbə axtar"
+   ],
+   "ekran": "k_yz_not",
+   "hedef": 0,
+   "metin": "Süni intellektlə qeyd hazırla ekranında mövzunu, fənni və sinif səviyyəsini yazın. İstəsəniz proqramı və təlim nəticələrini də əlavə edin. İzah, xülasə, hap bilik, iş vərəqi və ya dərs planı kimi qeyd növlərindən birini və uzunluğu seçin. İnternetdə mənbə axtarışı açıq olduqda süni intellekt nazirlik, universitet və ensiklopediya kimi etibarlı mənbələri tapır və mətndə nömrə ilə istinad edir. Öz mənbə mətnlərinizi və qeyd üslubunuzu da əlavə edə bilərsiniz."
+  },
+  {
+   "id": "kaynakca",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Sizin adınızla, mənbə siyahınızla",
+   "adimlar": [
+    "Hazırlayan: sizin adınız",
+    "Mənbə siyahısı: on iki istinad formatı",
+    "PDF-də üz səhifə və müəllif hüquqları sətri"
+   ],
+   "ekran": "k_kaynakca",
+   "hedef": 0,
+   "metin": "Qeyd sizin adınızla saxlanılır. Altında mənbə siyahısı və müəllif hüquqları sətri yer alır. İstinad formatını APA, MLA, Chicago, IEEE və ya İSNAD kimi on iki formatdan seçə bilərsiniz. Mənbələr yalnız real axtarış nəticələrindən gəlir; uydurma mənbə əlavə olunmur. Qeydin PDF-ində üz səhifədə adınız, sonda mənbə siyahısı çap olunur."
   },
   {
    "id": "soru_yaz",
@@ -446,6 +502,34 @@
    "ekran": "k_yz_soru",
    "hedef": 1,
    "metin": "Bir qeydi açıb Qeyddən sual yarat düyməsinə toxunun. Sual sayını, variant sayını və çətinliyi seçin. Süni intellekt suallar, düz cavablar və qısa həllər təklif edir. Hər sualın qeydin hansı hissəsindən və hansı cümləsindən götürüldüyü də yanında yazılır. Hər sualı yoxlayın, lazım olsa düzəldin və bəyəndiklərinizi bir toxunuşla banka əlavə edin. Bu funksiya internetdən istifadə edir."
+  },
+  {
+   "id": "soru_tarzi",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "LGS, TYT, SAT, IB… tərzində suallar",
+   "adimlar": [
+    "Qırxa yaxın hazır imtahan tərzi",
+    "Şəkil, qrafik və cədvəlli suallar",
+    "Hansı mövzudan soruşulacağını seçin"
+   ],
+   "ekran": "k_soru_tarzi",
+   "hedef": 0,
+   "metin": "Qeyddən sual yaradarkən sual tərzini seçin. LGS, TYT, AYT və KPSS-dən PISA, SAT, IB, A Level və Gaokao-ya qədər qırxa yaxın imtahanın tərzi hazırdır. Önçüllü, qrafik oxumalı və ya gündəlik həyat kontekstli sual formalarını və düşüncə səviyyəsini də seçə bilərsiniz. Şəkil, qrafik və cədvəlli sualları açsanız süni intellekt şəkli çəkir və suala əlavə edir. Suallar yalnız tərzi nümunə götürür; heç bir imtahandan sual köçürülmür."
+  },
+  {
+   "id": "tarzlarim",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Öz imtahan tərzinizi müəyyən edin",
+   "adimlar": [
+    "Tərzinizə ad verin",
+    "Öz sözlərinizlə izah edin",
+    "Bir neçə nümunə sual əlavə edin"
+   ],
+   "ekran": "k_tarzlarim",
+   "hedef": 1,
+   "metin": "Hansı ölkədə, hansı imtahana hazırlaşsanız hazırlaşın öz sual tərzinizi müəyyən edə bilərsiniz. Tərzinizə ad verin, öz sözlərinizlə izah edin və bir neçə nümunə sual yapışdırın və ya banknotdan seçin. Tərziniz Üslublarım altında saxlanılır; süni intellekt eyni tərzdə tamamilə yeni suallar yazır."
   },
   {
    "id": "sihirbaz",
@@ -1726,21 +1810,21 @@
    "id": "b14",
    "tur": "bolum",
    "bolum": 14,
-   "metin": "Son bölmə: Yarış başlat. Dərs qeydlərindən hazırlanan suallarla şagirdlərinizi ya da dostlarınızı canlı yarışda bir araya gətirəcəyik."
+   "metin": "Son bölmə: Yarış başlat. Dərs qeydlərindən hazırlanan suallarla şagirdlərinizi və ya dostlarınızı canlı yarışda bir araya gətirəcəyik."
   },
   {
    "id": "y_giris",
    "tur": "ekran",
    "bolum": 14,
-   "baslik": "Yarışı haradan başladım?",
+   "baslik": "Yarışı haradan başladıram?",
    "adimlar": [
-    "Kitabxanada kubok nişanına toxunun",
-    "Ya da qeydin altındakı Yarış başlat düyməsinə",
+    "Kitabxanada kubok işarəsinə toxunun",
+    "Və ya qeydin altındakı Yarış başlat düyməsinə",
     "Seçdiyiniz suallarla da başlaya bilərsiniz"
    ],
    "ekran": "y_giris",
    "hedef": 0,
-   "metin": "Sual bankınızda sual varsa Kitabxananın yuxarı küncündə kubok nişanı görünür; ona toxunaraq yarış başladırsınız. Qeydin altındakı Yarış başlat düyməsi yalnız o qeydin suallarını işlədir, seçdiyiniz suallarla da başlaya bilərsiniz."
+   "metin": "Sual bankınızda suallar varsa Kitabxananın yuxarı küncündə kubok işarəsi görünür; ona toxunaraq yarış başladırsınız. Qeydin altındakı Yarış başlat düyməsi ilə yalnız o qeydin sualları, seçdiyiniz suallarla isə yalnız onlar istifadə olunur."
   },
   {
    "id": "y_kurulum",
@@ -1748,13 +1832,13 @@
    "bolum": 14,
    "baslik": "Sualları seçin",
    "adimlar": [
-    "Yarışa ad verin",
+    "Yarışa bir ad verin",
     "Qeydləri, çətinliyi və sual növünü seçin",
-    "Sual sayını təyin edin"
+    "Neçə sual olacağını müəyyən edin"
    ],
    "ekran": "y_kurulum",
    "hedef": 1,
-   "metin": "Əvvəlcə yarışa ad verin. Sonra sualların hansı qeydlərdən gələcəyini, asan, orta və çətin səviyyələri və sual növlərini seçin. Çoxseçimli, doğru yanlış, boşluq doldurma və açıq suallar birlikdə işlədilə bilər. Netice sualları seçdiyiniz səviyyələrə tarazlı paylayır."
+   "metin": "Əvvəlcə yarışa bir ad verin. Sonra hansı qeydlərin suallarını istifadə edəcəyinizi, asan, orta və çətin səviyyələri və sual növlərini seçin. Çoxseçimli, doğru-yanlış, boşluq doldurma və klassik suallar birlikdə istifadə oluna bilər. Netice seçdiyiniz çətinliklərə görə balanslı bölgü edir."
   },
   {
    "id": "y_ayarlar",
@@ -1762,13 +1846,13 @@
    "bolum": 14,
    "baslik": "Yarış ayarları",
    "adimlar": [
-    "Düzgün cavab dərhal ya da sonda",
+    "Düz cavab dərhal və ya sonda",
     "Canlı sıralama, qarışdırma və vaxt",
-    "Pulsuz 10 nəfər, illik Pro 300"
+    "Pulsuz 10 nəfər, illik Pro ilə 300 nəfər"
    ],
    "ekran": "y_ayarlar",
    "hedef": 0,
-   "metin": "Düzgün cavabın hər cavabdan dərhal sonra, yoxsa yarış bitəndə görünəcəyini seçin. Canlı sıralamanı, sualların qarışdırılmasını və vaxtı da burada ayarlayırsınız. Pulsuz versiyada on nəfərədək, illik Pro ilə üç yüz nəfərədək yarışılır. İştirakçılar heç nə ödəmir."
+   "metin": "Düzgün cavabın hər cavabdan dərhal sonra, yoxsa yarış bitəndə görünməsini seçin. Canlı sıralama cədvəlini, sualların qarışdırılmasını və vaxtı da buradan tənzimləyirsiniz. Pulsuz versiyada on nəfərə qədər, illik Pro ilə üç yüz nəfərə qədər yarışmaq olar. Qoşulanlar heç nə ödəmir."
   },
   {
    "id": "y_davet",
@@ -1776,13 +1860,13 @@
    "bolum": 14,
    "baslik": "Karekodla qoşulma",
    "adimlar": [
-    "İştirakçılar karekodu oxudur",
+    "Qoşulanlar karekodu oxudur",
     "Ləqəbini yazıb daxil olur",
-    "Tətbiq və internet lazım deyil"
+    "Tətbiq və ya internet lazım deyil"
    ],
    "ekran": "y_davet",
    "hedef": 0,
-   "metin": "Yarışı açanda ekranda karekod və otaq kodu görünür. Şagirdləriniz ya da dostlarınız telefon kamerası ilə karekodu oxudur, ləqəbini yazır və daxil olur, heç nə qurmadan. Eyni Wi-Fi şəbəkəsi ya da telefonunuzun giriş nöqtəsi kifayətdir, internet lazım deyil. Hamı hazır olanda Yarışı başlat düyməsinə toxunun."
+   "metin": "Yarışı açanda ekranda karekod və otaq kodu görünür. Şagirdləriniz və ya dostlarınız telefon kamerası ilə karekodu oxudur, ləqəblərini yazır və daxil olur; heç bir tətbiq quraşdırmaları lazım deyil. Eyni Wi-Fi şəbəkəsi və ya telefonunuzun giriş nöqtəsi kifayətdir, internet lazım deyil. Hamı hazır olanda Yarışı başlat düyməsinə basırsınız."
   },
   {
    "id": "y_cevap",
@@ -1790,13 +1874,13 @@
    "bolum": 14,
    "baslik": "Cavab və mənbəyi",
    "adimlar": [
-    "Düzgün variant dərhal görünür",
+    "Düz variant dərhal görünür",
     "Həll və qeydin müvafiq hissəsi",
-    "Qeyddə davamını oxu"
+    "Qeyddə davamını oxuyun"
    ],
    "ekran": "y_cevap",
    "hedef": 0,
-   "metin": "Hər cavabdan sonra düzgün variant və həll dərhal görünür. Əsas fərq budur: Netice cavabın dərs qeydinin hansı hissəsində olduğunu göstərir və həmin cümləni sitat gətirir. Qeyddə davamını oxu ilə bütün abzası görə bilərsiniz. Belə ki, səhv dərhal öyrənməyə çevrilir."
+   "metin": "Hər cavabdan sonra düz variant və həll dərhal görünür. Əsas fərq burada: Netice cavabın dərs qeydinin hansı hissəsində keçdiyini göstərir və həmin cümləni sitat gətirir. Qeyddə davamını oxu düyməsinə toxunaraq paraqrafın tamamını oxuya bilərsiniz. Beləliklə, səhv edilən mövzu dərhal möhkəmlənir."
   },
   {
    "id": "y_siralama",
@@ -1804,13 +1888,13 @@
    "bolum": 14,
    "baslik": "Canlı sıralama",
    "adimlar": [
-    "Kimin neçə düz cavabı var, dərhal görün",
-    "Bərabərlikdə daha sürətli önə keçir",
+    "Kim neçə düz cavab verdi, dərhal görün",
+    "Bərabərlikdə tez olan önə keçir",
     "İstəsəniz siz də yarışın"
    ],
    "ekran": "y_siralama",
    "hedef": 0,
-   "metin": "Yarışı quranın ekranında canlı sıralama görünür. Kimin neçə suala cavab verdiyi və neçəsini düz tapdığı dərhal yenilənir; bərabərlikdə daha sürətli olan önə keçir. İştirakçılar telefonlarında ilk onluğu və öz yerlərini görür. İstəsəniz Mən də yarışım deyərək qoşula bilərsiniz."
+   "metin": "Yarışı quran şəxsin ekranında canlı sıralama cədvəli görünür. Kimin neçə suala cavab verdiyi və neçəsini düz etdiyi dərhal yenilənir; düz sayı bərabərdirsə, daha sürətli olan önə keçir. Qoşulanlar da öz telefonlarında ilk onu və öz yerlərini görürlər. İstəsəniz Mən də yarışım deyərək siz də qoşula bilərsiniz."
   },
   {
    "id": "y_sonuc",
@@ -1818,13 +1902,13 @@
    "bolum": 14,
    "baslik": "Nəticə və təkrar",
    "adimlar": [
-    "Yer, düz cavablar və vaxt",
-    "Sual-sual nəzərdən keçirmə",
+    "Yer, düz say və vaxt",
+    "Sual-sual gözdən keçirmə",
     "Suallar cavabları ilə kitabxanada"
    ],
    "ekran": "y_sonuc",
    "hedef": 0,
-   "metin": "Yarış bitəndə hər kəs öz yerini, düz və səhv cavablarının sayını və vaxtını görür. Hər sual mənbəyi ilə birlikdə yenidən nəzərdən keçirilə bilər. Suallar cavab açarı və mənbələri ilə Kitabxana › Kitabçalar bölməsinə yazılır; Sualları cavabları ilə çap et ilə çap edirsiniz. Yarışacaq kimsə yoxdursa, Tək çalış seçimi ilə eyni sualları özünüz həll edə bilərsiniz."
+   "metin": "Yarış bitəndə hər kəs öz yerini, düz və səhv sayını və vaxtını görür. Suallar tək-tək, mənbələri ilə birlikdə gözdən keçirilə bilər. Suallar cavab açarı və mənbələri ilə Kitabxana > Kitabçalar bölməsinə yadda saxlanılır; Sualları cavabları ilə çap et ilə çıxarışını alırsınız. Yarışacaq kimsə yoxdursa, Tək çalış seçimi ilə eyni sualları özünüz həll edə bilərsiniz."
   },
   {
    "id": "kapanis",
@@ -1843,7 +1927,7 @@
   }
  ],
  "album_baslik": "Hesabat albomu",
- "album_alt": "Netice-nin nümunə məlumatlarla hazırladığı bütün hesabatların tam çapları",
+ "album_alt": "Netice-nin nümunə məlumatlarla hazırladığı bütün hesabatların tam çıxarışları",
  "album": [
   [
    "optik_form",
@@ -1863,7 +1947,7 @@
   ],
   [
    "sinav_raporu",
-   "İmtahan təhlili hesabatı"
+   "İmtahan təhlil hesabatı"
   ],
   [
    "ogrenci_karnesi",
@@ -1923,30 +2007,30 @@
   ]
  ],
  "sunum": {
-  "anlatim": "İzah",
+  "anlatim": "Səsləndirmə",
   "icindekiler": "Mündəricat",
   "sayfa": "səhifə",
   "rapor_sayfa": "Hesabat albomu, səhifə",
   "kapanis": "Yekun",
   "yt_baslik_etiket": "BAŞLIQ",
   "yt_aciklama_etiket": "TƏSVİR",
-  "yt_baslik": "Netice Akademi {0}: {1} | Netice istifadə təlimi",
-  "yt_giris": "Netice Akademi-nin {0}-ci bölməsi: {1}.",
+  "yt_baslik": "Netice Akademi {0}: {1} | Netice İstifadə Təlimi",
+  "yt_giris": "Netice Akademinin {0}. bölməsi: {1}.",
   "yt_ogrenecekler": "Bu bölmədə öyrənəcəkləriniz:",
   "yt_konular": "Bölmədəki mövzular:",
-  "yt_liste": "Netice Akademi {0} bölmədən ibarətdir. Bütün təlimi pleylistdən ardıcıl izləyə bilərsiniz.",
-  "yt_indir": "Netice-ni pulsuz yükləyin: App Store-da \"Netice\" yazın. Bütün yükləmə keçidləri (Android, Windows, Mac): www.neticeoptik.com",
-  "yt_tanim": "Netice optik forma oxuma, imtahan təhlili, karne və hesabat hazırlama tətbiqidir. Qeydiyyat lazım deyil, məlumatlarınız cihazınızda qalır.",
-  "yt_etiketler": "#Netice #OptikOxuma #İmtahanTəhlili #Müəllim #Təhsil #OptikForma #Karne",
-  "yt_oku_beni": "NETICE AKADEMİ · YOUTUBE YÜKLƏMƏ PAKETİ\n\nHər bölmə üçün bir video (.mp4) və eyni adlı mətn (.txt) faylı var. Mətn faylında YouTube-a yapışdıracağınız BAŞLIQ və TƏSVİR hazırdır.\n\nYükləmə addımları:\n1. studio.youtube.com > Yarat > Video yüklə; 01-dən başlayaraq videoları ardıcıl seçin.\n2. Hər video üçün eyni adlı .txt faylındakı başlığı və təsviri yapışdırın.\n3. \"Uşaqlar üçün hazırlanmayıb\" seçin (müəllimlər üçündür).\n4. Pleylist yaradın və videoları ardıcıl əlavə edin.\n5. İstəsəniz, kiçik şəkil kimi videonun bölmə açılış kadrını seçin.",
-  "yt_tam": "Tam (bir hissəli) video üçün başlıq, təsvir və bölmə vaxtları:",
-  "yt_tam_aciklama": "Netice-ni heç tanımayan biri üçün sinif əlavə etməkdən karneyə və dövr sonu hesabatlarına qədər hər addım.",
+  "yt_liste": "Netice Akademi {0} bölmədən ibarətdir. Bütün təlimi oynatma siyahısından ardıcıl izləyə bilərsiniz.",
+  "yt_indir": "Neticeni pulsuz endirin: App Store-da \"Netice\" yazın. Bütün endirmə bağlantıları (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice; optik forma oxuma, imtahan təhlili, karne və hesabat hazırlama tətbiqidir. Qeydiyyat tələb olunmur, məlumatlarınız cihazınızda qalır.",
+  "yt_etiketler": "#Netice #OptikOxuma #İmtahanTəhlili #Müəllim #Təlim #OptikForma #Karne",
+  "yt_oku_beni": "NETICE AKADEMİ · YOUTUBE YÜKLƏMƏ PAKETİ\n\nHər bölmə üçün bir video (.mp4) və eyni adlı mətn (.txt) faylı var. Mətn faylında YouTube-a yapışdıracağınız BAŞLIQ və TƏSVİR hazırdır.\n\nYükləmə addımları:\n1. studio.youtube.com > Yarat > Video yüklə; 01-dən başlayaraq videoları ardıcıl seçin.\n2. Hər video üçün eyni adlı .txt faylındakı başlığı və təsviri yapışdırın.\n3. \"Uşaqlar üçün hazırlanmayıb\" seçin (müəllimlərə yönəlib).\n4. Bir oynatma siyahısı yaradın və videoları ardıcıl əlavə edin.\n5. İstəsəniz kiçik şəkil kimi videonun bölmə açılış kadrını seçin.",
+  "yt_tam": "Tam (tək parça) video üçün başlıq, təsvir və bölmə vaxtları:",
+  "yt_tam_aciklama": "Neticeni heç bilməyən biri üçün sinif əlavə etməkdən karne və yarımil hesabatlarına qədər hər addım.",
   "yt_dk": "{0} dəq"
  },
  "dil": "az",
  "_kaynak_ozet": {
   "kapak": "39e3431412",
-  "harita": "db7ba77f08",
+  "harita": "6c823bf44b",
   "b1": "4b997d8117",
   "kurulum": "ad207b697d",
   "ana_sayfa": "05a497a4a1",
@@ -1962,13 +2046,20 @@
   "anahtar": "c1a1cdee41",
   "sinav_ayar": "bd33222fdd",
   "kitapcik_turu": "770e8b3838",
+  "uzun_sinav": "5cca2f6483",
+  "resmi_sinav": "c56558e63b",
   "b4": "6930e30195",
   "kutuphane": "715956e99c",
+  "konudan_sinav": "f2af1c0a2d",
+  "yz_not": "8d8520c2ec",
+  "kaynakca": "6dc49ce3ae",
   "soru_yaz": "24d63b8e1e",
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
   "yz_soru": "dd8c583bdb",
+  "soru_tarzi": "0610969d02",
+  "tarzlarim": "da9306e9b5",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
@@ -2038,10 +2129,18 @@
   "muzik": "bfbb146606",
   "sil": "befcbf5099",
   "yardim": "daf948b7fe",
-  "b13": "1d4f447cd8",
+  "b13": "c059828c8a",
   "pro": "cd0215af30",
   "okul_paketi": "514235922b",
+  "b14": "b7811513cd",
+  "y_giris": "91e97fca38",
+  "y_kurulum": "b4facaeb23",
+  "y_ayarlar": "8e08dad320",
+  "y_davet": "d3a8c0fdb8",
+  "y_cevap": "b69d1bae77",
+  "y_siralama": "cc37677dae",
+  "y_sonuc": "40380d7fbe",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "3ace803976"
+ "_genel_ozet": "32da8fde6c"
 }

@@ -1,7 +1,7 @@
 {
  "_not": "Netice Akademi: hiç bilmeyen birine Netice'yi baştan sona öğreten uzun eğitim videosu (tool/video/akademi.py) ve aynı içerikten sunum PDF'i (tool/video/akademi_sunum.py). 'bolumler' bölüm listesidir (simge: tool/brand/bolum_simgeleri.py anahtarı). Sahne türleri: kapak, harita (bölüm haritası), bolum (bölüm açılış kartı), ekran (telefon karesi + numaralı adımlar), masaustu (bilgisayar ekranı + adımlar), belge (rapor sayfası, 'isaretler' sırayla yakınlaştırılır; 'bul' sayfadaki başlık metni, 'h' sayfa yüksekliğine oranla bölge yüksekliği, ya da 'kutu' [x0,y0,x1,y1] oranları), sayfalar (çok sayfalı raporun tüm sayfaları), okuma (kamerayla okuma canlandırması), resim (hazır görsel + işaretler), kapanis. Her sahnenin 'metin'i seslendirilir.",
  "ad": "Netice Akademi",
- "alt_baslik": "Capacitación completa de uso",
+ "alt_baslik": "Curso completo de uso",
  "bolumler": [
   {
    "no": 1,
@@ -9,7 +9,7 @@
    "simge": "start",
    "ogrenecekler": [
     "Instalar Netice y primer inicio",
-    "Conocer la pantalla de Inicio",
+    "Conocer la pantalla de inicio",
     "Datos de la institución y sistema de notas"
    ]
   },
@@ -29,8 +29,8 @@
    "simge": "exam",
    "ogrenecekler": [
     "Nuevo examen y clave de respuestas",
-    "Puntuación y descuento por errores",
-    "Preguntas abiertas y tipos de cuadernillo"
+    "Puntuación, preguntas clásicas y tipos de cuadernillo",
+    "Exámenes largos de hasta 160 preguntas"
    ]
   },
   {
@@ -38,24 +38,24 @@
    "ad": "Banco de preguntas y cuadernillos",
    "simge": "library",
    "ogrenecekler": [
-    "Escribir preguntas, recortarlas de una página, organizarlas en carpetas",
-    "Preguntas con IA desde sus apuntes",
+    "Del tema al examen: nota de clase con fuentes y con su nombre",
+    "Preguntas en estilo LGS, TYT, SAT, IB…, con figuras",
     "Cuadernillo con portada y clave de respuestas"
    ]
   },
   {
    "no": 5,
-   "ad": "Imprimir las hojas",
+   "ad": "Imprimir hojas",
    "simge": "print",
    "ogrenecekler": [
-    "Hoja de respuestas con nombre y masiva",
+    "Hoja óptica con nombre y masiva",
     "Hoja de quiz corto",
-    "Registrar la hoja de una editorial"
+    "Presentar el formato de la editorial"
    ]
   },
   {
    "no": 6,
-   "ad": "Escanear las hojas",
+   "ad": "Escanear hojas",
    "simge": "scan",
    "ogrenecekler": [
     "Corrección en serie con la cámara",
@@ -69,7 +69,7 @@
    "simge": "report",
    "ogrenecekler": [
     "Lista de resultados y pantalla de análisis",
-    "Informe del examen de seis páginas",
+    "Informe de examen de seis páginas",
     "Análisis de ítems y plan de acción"
    ]
   },
@@ -78,14 +78,14 @@
    "ad": "Informes para alumnos y familias",
    "simge": "parents",
    "ogrenecekler": [
-    "Boletín del alumno y progreso",
+    "Boletín del alumno y desarrollo",
     "Impresión masiva de documentos",
-    "Envío a las familias y grupos de estudio"
+    "Envío a familias y grupos de estudio"
    ]
   },
   {
    "no": 9,
-   "ad": "Análisis de la clase y del centro",
+   "ad": "Análisis de clase y centro",
    "simge": "compare",
    "ogrenecekler": [
     "Comparar grupos",
@@ -95,27 +95,27 @@
   },
   {
    "no": 10,
-   "ad": "Fin de trimestre y de año",
+   "ad": "Trimestre y fin de año",
    "simge": "term",
    "ogrenecekler": [
     "Hoja de notas de fin de trimestre",
     "Informe de objetivos del trimestre",
-    "Seguimiento de objetivos y archivo de traspaso"
+    "Seguimiento de objetivos y archivo de traspaso de año"
    ]
   },
   {
    "no": 11,
-   "ad": "Pensado para niños de primaria",
+   "ad": "Para primaria, pensado para niños",
    "simge": "booklet",
    "ogrenecekler": [
-    "Cuadernillo a color y tarjeta de respuestas",
-    "Boletín infantil e informe de la clase",
-    "Diploma de rendimiento"
+    "Cuadernillo de colores y tarjeta de respuestas",
+    "Boletín infantil e informe de clase",
+    "Certificado de logro"
    ]
   },
   {
    "no": 12,
-   "ad": "La computadora y tus datos",
+   "ad": "Ordenador y sus datos",
    "simge": "data",
    "ogrenecekler": [
     "Programa para Windows y Mac",
@@ -128,8 +128,8 @@
    "ad": "Netice Pro",
    "simge": "pro",
    "ogrenecekler": [
-    "Diferencias entre Gratis y Pro",
-    "Planes y paquete para centros"
+    "Diferencia entre Gratis y Pro",
+    "Planes y paquete para el centro"
    ]
   },
   {
@@ -138,7 +138,7 @@
    "simge": "race",
    "ogrenecekler": [
     "Crear un concurso con preguntas de tus notas",
-    "Participación con código QR, fuente al instante y ranking en vivo"
+    "Participación con código QR, recursos al instante y clasificación en vivo"
    ]
   }
  ],
@@ -358,6 +358,20 @@
    "metin": "Para reducir el riesgo de copia, puede usar hasta ocho versiones de cuadernillo: de la A a la H. El alumno marca su cuadernillo en la hoja; Netice convierte sus respuestas al orden de la versión A y las califica con la clave correcta. Usted no tiene que hacer nada más."
   },
   {
+   "id": "uzun_sinav",
+   "tur": "ekran",
+   "bolum": 3,
+   "baslik": "Exámenes largos de hasta 160 preguntas",
+   "adimlar": [
+    "Suba el número de preguntas a más de 100",
+    "La hoja se imprime con burbujas pequeñas en 5 columnas",
+    "TYT, KPSS y todo el AYT en una sola hoja"
+   ],
+   "ekran": "k_uzun_sinav",
+   "hedef": 1,
+   "metin": "Un examen puede tener hasta ciento sesenta preguntas. Cuando el número de preguntas supere cien, la hoja se imprime en un solo papel, en cinco columnas, con burbujas más pequeñas. Esta hoja no tiene campo de nombre; el alumno se identifica con su número escolar. Así, los exámenes largos como TYT, KPSS y todo el AYT caben en una sola hoja."
+  },
+  {
    "id": "b4",
    "tur": "bolum",
    "bolum": 4,
@@ -376,6 +390,48 @@
    "ekran": "12_kutuphane",
    "hedef": 1,
    "metin": "En la pestaña Biblioteca, abajo, hay cuatro secciones: Preguntas, Notas, Cuadernillos y Análisis. Cada pregunta se guarda con su asignatura, grado, tema y una etiqueta de fácil, media o difícil; con los filtros de arriba encuentra lo que busca. Para una pregunta nueva, toque Añadir pregunta."
+  },
+  {
+   "id": "konudan_sinav",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Del tema al examen, en un solo paso",
+   "adimlar": [
+    "Nota de clase con bibliografía",
+    "Preguntas en el estilo que elija",
+    "Cuadernillo, hoja óptica, lectura y análisis"
+   ],
+   "ekran": "k_konudan_sinav",
+   "hedef": 2,
+   "metin": "La tarjeta Del tema al examen de la pantalla de inicio reúne todo el trabajo del docente en un solo paso. Primero, pida a la IA una nota de clase con fuentes para un tema, o seleccione su propia nota. Luego, genere preguntas de la nota en el estilo de examen que desee, imprima el cuadernillo y la hoja óptica, escanee las hojas y abra los análisis. El estado de cada paso aparece a su lado, así que puede seguir donde se quedó."
+  },
+  {
+   "id": "yz_not",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Nota de clase con IA y bibliografía",
+   "adimlar": [
+    "Tema, materia y nivel del grupo",
+    "Tipo de nota, extensión y anexos",
+    "Buscar fuentes confiables en internet"
+   ],
+   "ekran": "k_yz_not",
+   "hedef": 0,
+   "metin": "En Preparar nota con IA, escriba el tema, la materia y el nivel del grupo. Si quiere, agregue el programa y los objetivos de aprendizaje. Elija un tipo de nota, como explicación del tema, resumen, repaso rápido, hoja de trabajo o plan de clase, y también la extensión. Con la búsqueda de fuentes en internet activada, la IA encuentra fuentes confiables, como ministerios, universidades y enciclopedias, y cita con números en el texto. También puede agregar sus propios textos de referencia y su estilo de nota."
+  },
+  {
+   "id": "kaynakca",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Con su nombre y su bibliografía",
+   "adimlar": [
+    "Preparado por: su nombre",
+    "Bibliografía: doce formatos de cita",
+    "En el PDF, portada y línea de derechos"
+   ],
+   "ekran": "k_kaynakca",
+   "hedef": 0,
+   "metin": "La nota se guarda con su nombre. Debajo aparecen la bibliografía y la línea de derechos de autor. Puede elegir el formato de cita entre doce opciones, como APA, MLA, Chicago, IEEE o ISNAD. Las fuentes provienen solo de resultados de búsqueda reales; no se agregan fuentes inventadas. En el PDF de la nota, su nombre aparece en la portada y la bibliografía al final."
   },
   {
    "id": "soru_yaz",
@@ -446,6 +502,34 @@
    "ekran": "k_yz_soru",
    "hedef": 1,
    "metin": "Abra una nota y toque Generar preguntas de una nota. Elija el número de preguntas, el número de opciones y la dificultad. La IA propone preguntas, respuestas correctas y soluciones breves. Junto a cada pregunta se indica de qué sección y de qué oración de la nota proviene. Revise cada pregunta, corríjala si hace falta y añada las que le gusten al banco con un solo toque. Esta función usa internet."
+  },
+  {
+   "id": "soru_tarzi",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Preguntas en estilo LGS, TYT, SAT, IB…",
+   "adimlar": [
+    "Casi cuarenta estilos de examen listos",
+    "Preguntas con figuras, gráficas y tablas",
+    "Elija de qué tema se preguntará"
+   ],
+   "ekran": "k_soru_tarzi",
+   "hedef": 0,
+   "metin": "Al generar preguntas de una nota, elija el estilo de pregunta. Hay casi cuarenta estilos de examen listos, desde LGS, TYT, AYT y KPSS hasta PISA, SAT, IB, A Level y Gaokao. También puede elegir preguntas con premisas, preguntas de lectura de gráficas o preguntas con contexto de la vida diaria, y el nivel de pensamiento. Si activa las preguntas con figuras, gráficas y tablas, la IA dibuja la figura y la agrega a la pregunta. Los estilos solo sirven de modelo; no se copia ninguna pregunta de ningún examen."
+  },
+  {
+   "id": "tarzlarim",
+   "tur": "ekran",
+   "bolum": 4,
+   "baslik": "Defina su propio estilo de examen",
+   "adimlar": [
+    "Ponga un nombre a su estilo",
+    "Descríbalo con sus propias palabras",
+    "Agregue algunas preguntas de ejemplo"
+   ],
+   "ekran": "k_tarzlarim",
+   "hedef": 1,
+   "metin": "En cualquier país y para cualquier examen, puede definir su propio estilo de preguntas. Ponga un nombre a su estilo, descríbalo con sus propias palabras y pegue algunas preguntas de ejemplo o elíjalas de su banco. Su estilo se guarda en Mis estilos, y la IA escribe preguntas nuevas en ese mismo estilo."
   },
   {
    "id": "sihirbaz",
@@ -1843,11 +1927,11 @@
   }
  ],
  "album_baslik": "Álbum de informes",
- "album_alt": "Copias completas de todos los informes que Netice preparó con datos de ejemplo",
+ "album_alt": "Todos los informes completos que Netice preparó con datos de ejemplo",
  "album": [
   [
    "optik_form",
-   "Hoja de respuestas (con nombre)"
+   "Hoja de respuestas (con nombres)"
   ],
   [
    "kisa_quiz_formu",
@@ -1863,7 +1947,7 @@
   ],
   [
    "sinav_raporu",
-   "Informe de análisis del examen"
+   "Informe de análisis de examen"
   ],
   [
    "ogrenci_karnesi",
@@ -1924,23 +2008,23 @@
  ],
  "sunum": {
   "anlatim": "Narración",
-  "icindekiler": "Contenido",
+  "icindekiler": "Índice",
   "sayfa": "página",
   "rapor_sayfa": "Álbum de informes, página",
   "kapanis": "Cierre",
   "yt_baslik_etiket": "TÍTULO",
   "yt_aciklama_etiket": "DESCRIPCIÓN",
-  "yt_baslik": "Netice Akademi {0}: {1} | Curso de uso de Netice",
-  "yt_giris": "Capítulo {0} de Netice Akademi: {1}.",
-  "yt_ogrenecekler": "En este capítulo aprenderás:",
-  "yt_konular": "Temas del capítulo:",
-  "yt_liste": "Netice Akademi tiene {0} capítulos. Puedes ver todo el curso en orden desde la lista de reproducción.",
-  "yt_indir": "Descarga Netice gratis: escribe \"Netice\" en la App Store. Todos los enlaces de descarga (Android, Windows, Mac): www.neticeoptik.com",
-  "yt_tanim": "Netice es una app para corregir hojas de respuestas, analizar exámenes y preparar boletines e informes. No necesitas registrarte y tus datos se quedan en tu dispositivo.",
-  "yt_etiketler": "#Netice #LecturaÓptica #AnálisisDeExámenes #Docente #Educación #HojaDeRespuestas #Boletín",
-  "yt_oku_beni": "NETICE AKADEMI · PAQUETE PARA SUBIR A YOUTUBE\n\nPara cada capítulo hay un video (.mp4) y un archivo de texto (.txt) con el mismo nombre. En el archivo de texto están listos el TÍTULO y la DESCRIPCIÓN para pegar en YouTube.\n\nPasos para subir:\n1. studio.youtube.com > Crear > Subir video; selecciona los videos en orden, empezando por el 01.\n2. Para cada video, pega el título y la descripción del archivo .txt con el mismo nombre.\n3. Elige \"No, no es contenido creado para niños\" (está dirigido a docentes).\n4. Crea una lista de reproducción y agrega los videos en orden.\n5. Si quieres, elige como miniatura el fotograma de apertura del capítulo.",
-  "yt_tam": "Título, descripción y marcas de tiempo de los capítulos para el video completo (en una sola pieza):",
-  "yt_tam_aciklama": "Cada paso, desde agregar una clase hasta los boletines y los informes de fin de trimestre, para quien nunca ha usado Netice.",
+  "yt_baslik": "Netice Academia {0}: {1} | Curso de uso de Netice",
+  "yt_giris": "Este es el módulo {0} de Netice Academia: {1}.",
+  "yt_ogrenecekler": "En este módulo aprenderás:",
+  "yt_konular": "Temas del módulo:",
+  "yt_liste": "Netice Academia tiene {0} módulos. Puedes ver todo el curso en orden desde la lista de reproducción.",
+  "yt_indir": "Descarga Netice gratis: en App Store busca \"Netice\". Todos los enlaces de descarga (Android, Windows, Mac): www.neticeoptik.com",
+  "yt_tanim": "Netice es una app para leer hojas de respuestas, analizar exámenes y preparar boletines e informes. No necesitas registro y tus datos se quedan en tu dispositivo.",
+  "yt_etiketler": "#Netice #LecturaOptica #AnalisisDeExamenes #Docente #Educacion #HojaDeRespuestas #Boletin",
+  "yt_oku_beni": "PAQUETE DE SUBIDA A YOUTUBE DE NETICE ACADEMIA\n\nHay un video (.mp4) y un archivo de texto (.txt) con el mismo nombre para cada módulo. En el archivo de texto encontrarás el TÍTULO y la DESCRIPCIÓN listos para pegar en YouTube.\n\nPasos para subir:\n1. Entra a studio.youtube.com > Crear > Subir video; selecciona los videos en orden, empezando por el 01.\n2. Pega el título y la descripción del archivo .txt con el mismo nombre en cada video.\n3. Elige \"No apto para niños\" (dirigido a docentes).\n4. Crea una lista de reproducción y agrega los videos en orden.\n5. Si quieres, elige como miniatura el fotograma de apertura del módulo.",
+  "yt_tam": "Video completo (en una sola parte) con título, descripción y tiempos de cada módulo:",
+  "yt_tam_aciklama": "Todos los pasos, desde agregar un grupo hasta los boletines y los informes de fin de trimestre, para quien nunca haya usado Netice.",
   "yt_dk": "{0} min"
  },
  "dil": "es",
@@ -1962,13 +2046,20 @@
   "anahtar": "c1a1cdee41",
   "sinav_ayar": "bd33222fdd",
   "kitapcik_turu": "770e8b3838",
+  "uzun_sinav": "5cca2f6483",
+  "resmi_sinav": "c56558e63b",
   "b4": "6930e30195",
   "kutuphane": "715956e99c",
+  "konudan_sinav": "f2af1c0a2d",
+  "yz_not": "8d8520c2ec",
+  "kaynakca": "6dc49ce3ae",
   "soru_yaz": "24d63b8e1e",
   "soru_kes": "3bb5c16d1c",
   "notlar": "77b3505428",
   "klasor": "ffafcf0e3a",
   "yz_soru": "dd8c583bdb",
+  "soru_tarzi": "0610969d02",
+  "tarzlarim": "da9306e9b5",
   "sihirbaz": "556e3c2aa5",
   "zorluk_yuzde": "5387d7878a",
   "kitapcik_kapak": "7df6253124",
@@ -2051,5 +2142,5 @@
   "y_sonuc": "40380d7fbe",
   "kapanis": "f496b6dcde"
  },
- "_genel_ozet": "c467d61f66"
+ "_genel_ozet": "32da8fde6c"
 }
