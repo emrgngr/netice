@@ -189,6 +189,20 @@ def ok(c, x1, y1, x2, y2):
     c.drawPath(p, stroke=1, fill=1)
 
 
+
+def _ekran_jpeg(kaynak, en=720):
+    """Ekran görüntüsünü küçültüp JPEG olarak gömer: PNG'ler PDF'i 25 MiB'ı aştırıyordu
+    (site Cloudflare sınırı). 720 px genişlik telefon çerçevesinde ~250 dpi eder."""
+    import io
+    from PIL import Image
+    im = (Image.open(kaynak) if isinstance(kaynak, str) else kaynak).convert('RGB')
+    if im.width > en:
+        im = im.resize((en, round(im.height * en / im.width)), Image.LANCZOS)
+    b = io.BytesIO()
+    im.save(b, 'JPEG', quality=88, optimize=True)
+    b.seek(0)
+    return ImageReader(b)
+
 def telefon(c, ekran, x, y_top, w):
     """Telefon çerçevesi içinde ekran görüntüsü. Dönüş: (ölçek, sol, üst)."""
     h = w * SH / SW
@@ -201,7 +215,7 @@ def telefon(c, ekran, x, y_top, w):
     p = c.beginPath()
     p.roundRect(x, y_top - h, w, h, w * 0.085)
     c.clipPath(p, stroke=0)
-    c.drawImage(ImageReader(os.path.join(KARE, ekran + '.png')), x, y_top - h, w, h)
+    c.drawImage(_ekran_jpeg(os.path.join(KARE, ekran + '.png')), x, y_top - h, w, h)
     c.restoreState()
     return w / SW, x, y_top
 
@@ -306,7 +320,7 @@ def menu_sayfasi(c, s, no):
     p = c.beginPath()
     p.roundRect(M, by, bw, bh, 14)
     c.clipPath(p, stroke=0)
-    c.drawImage(ImageReader(kirp), M, by, bw, bh)
+    c.drawImage(_ekran_jpeg(kirp, en=1400), M, by, bw, bh)
     c.restoreState()
     c.setStrokeColor(LINE)
     c.roundRect(M, by, bw, bh, 14, stroke=1, fill=0)
