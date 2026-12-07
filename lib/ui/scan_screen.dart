@@ -18,8 +18,9 @@ import '../main.dart';
 import '../omr/form_layout.dart';
 import '../omr/form_raster.dart';
 import '../omr/omr_reader.dart';
+import '../omr/scan_diagnosis.dart';
 import '../omr/sheet_reader.dart';
-import 'review_screen.dart' show autoMatchNote, unmatchedLabel, unmatchedReason;
+import 'review_screen.dart' show autoMatchNote, bookletIssueText, unmatchedLabel, unmatchedReason;
 import 'bulk_scan_ui.dart';
 import 'scan_feedback.dart';
 import 'theme.dart';
@@ -170,9 +171,17 @@ class _ScanScreenState extends State<ScanScreen> {
       final e = out.error;
       final msg = e is OmrException ? e.message : 'Okunamadı: {0}';
       final region = e is OmrException ? _regionOf(e.message) : tr('formun tamamı');
-      _fail(source, e is OmrException ? tr(e.message) : tr('Okunamadı: {0}', [errorText(e)]), region: region);
+      // Asıl neden (bulanık, soluk, boş sayfa…) ve ilk çözüm önerisi.
+      final cause = out.cause;
+      _fail(
+          source,
+          cause == ScanCause.other
+              ? (e is OmrException ? tr(e.message) : tr('Okunamadı: {0}', [errorText(e)]))
+              : '${tr(cause.title)} · ${tr(cause.fixes.first)}',
+          region: region);
       // Görüntü saklanır: "Okunamayan kâğıtlar" bölümünden yeniden okutulur ya da elle girilir.
-      StoreScope.of(context).addUnreadScan(_exam.id, source, e is OmrException ? msg : '$e', region: region, jpeg: out.preview);
+      StoreScope.of(context).addUnreadScan(_exam.id, source, e is OmrException ? msg : '$e',
+          region: region, cause: cause.name, jpeg: out.preview);
       return;
     }
     if (out is OmrException) {
@@ -878,15 +887,17 @@ class _EntryCard extends StatelessWidget {
       );
     }
     final note = autoMatchNote(sheet);
-    final warn = reviewN > 0;
+    final warn = reviewN > 0 || sheet.bookletIssue != null;
     return Card(
       child: ListTile(
         leading: warn ? mark(NColors.amber, Icons.priority_high) : mark(NColors.emerald, Icons.check),
         title: titled('${st.fullName} · ${st.number}'),
         subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           if (note != null) line(note, NColors.emerald, bold: true),
+          if (bookletIssueText(sheet) != null) line(bookletIssueText(sheet)!, NColors.amber, bold: true),
           warn
-              ? Text(tr('{0} işaret kontrol bekliyor', [reviewN]), style: const TextStyle(color: NColors.amber))
+              ? Text(reviewN > 0 ? tr('{0} işaret kontrol bekliyor', [reviewN]) : tr('Kitapçık türü kontrol bekliyor'),
+                  style: const TextStyle(color: NColors.amber))
               : DybText(r.correct, r.wrong, r.blank),
         ]),
         trailing: Text(fmt1(r.score),
@@ -922,7 +933,10 @@ class _Job {
 class _ReadFail {
   final Object error;
   final Uint8List? preview;
-  _ReadFail(this.error, this.preview);
+
+  /// Görüntüye bakılarak bulunan asıl neden.
+  final ScanCause cause;
+  _ReadFail(this.error, this.preview, this.cause);
 }
 
 /// Okunan kâğıt (sonuç, düzleştirilmiş görüntü, başka sınavın kimliği) ya da [_ReadFail].
@@ -939,7 +953,11 @@ Object _readJob(_Job j) {
     try {
       preview = previewJpeg(j.image);
     } catch (_) {}
-    return _ReadFail(e is OmrException ? e : '$e', preview);
+    var cause = ScanCause.other;
+    try {
+      cause = ScanDiagnosis.diagnose(j.image, e is OmrException ? e.message : '$e');
+    } catch (_) {}
+    return _ReadFail(e is OmrException ? e : '$e', preview, cause);
   }
 }
 

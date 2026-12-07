@@ -1360,6 +1360,13 @@ class AppStore extends ChangeNotifier {
     final codeBooklet = code?.resolve(FormCode.examCodeOf(target.id))?.booklet;
     var booklet = target.hasBooklets ? (r.booklet ?? codeBooklet ?? 0) : 0;
     if (booklet >= target.bookletCount) booklet = 0;
+    // Kitapçık türü boş ya da çift işaretli: sessizce A sayılmaz. Cevaplara
+    // en çok uyan kitapçık seçilir ve kâğıt kontrole düşer.
+    String? bookletIssue;
+    if (target.hasBooklets && r.booklet == null && codeBooklet == null) {
+      bookletIssue = r.bookletIssue ?? 'none';
+      booklet = bestBooklet(target, r.answers);
+    }
     final answers = [
       // Çok doğrulu sorularda birden çok işaret beklenir; öğretmene sorulmaz.
       for (final (i, a) in target.toMasterOrder(booklet, r.answers).indexed)
@@ -1406,10 +1413,53 @@ class AppStore extends ChangeNotifier {
       classicForm: target.idFields.any && !r.mini && !r.idForm && target.templateId == null && !target.kidForm,
       autoMatch: studentId == null ? null : auto,
       unplaced: unplaced,
+      bookletIssue: bookletIssue,
     );
     sheets.add(sheet);
     _changed();
     return sheet;
+  }
+
+  /// Basılı sırayla okunan cevaplar her kitapçığa göre kaç doğru eder?
+  /// (Kitapçık türü işaretlenmemiş kâğıtta hangi kitapçık olduğunu tahmin
+  /// etmek için.)
+  static List<int> bookletFit(Exam exam, List<Answer> printed) => [
+        for (var b = 0; b < exam.bookletCount; b++)
+          () {
+            final master = exam.toMasterOrder(b, printed);
+            var n = 0;
+            for (var i = 0; i < master.length && i < exam.questions.length; i++) {
+              final q = exam.questionAt(b, i);
+              final m = master[i].marked;
+              if (!q.cancelled && m.isNotEmpty && q.correct.isNotEmpty && m.length == q.correct.length && m.containsAll(q.correct)) n++;
+            }
+            return n;
+          }(),
+      ];
+
+  /// Cevaplara en çok uyan kitapçık (eşitlikte A).
+  static int bestBooklet(Exam exam, List<Answer> printed) {
+    final fit = bookletFit(exam, printed);
+    var best = 0;
+    for (var b = 1; b < fit.length; b++) {
+      if (fit[b] > fit[best]) best = b;
+    }
+    return best;
+  }
+
+  /// Kâğıdın kitapçığını değiştirir (öğretmen kontrolde seçti): cevaplar
+  /// yeni kitapçığın sırasına göre yeniden dizilir, uyarı kalkar.
+  Sheet setSheetBooklet(Sheet sheet, int booklet) {
+    final exam = examById(sheet.examId);
+    if (exam == null) return sheet;
+    final printed = exam.toPrintedOrder(sheet.booklet, sheet.answers);
+    final updated = sheet.copyWith(
+      booklet: booklet,
+      answers: booklet == sheet.booklet ? sheet.answers : exam.toMasterOrder(booklet, printed),
+      clearBookletIssue: true,
+    );
+    replaceSheet(sheet, updated);
+    return updated;
   }
 
   /// İşaretli kâğıt görüntüleri: düzleştirilmiş fotoğraf, yalnızca bu cihazda.
@@ -1465,7 +1515,7 @@ class AppStore extends ChangeNotifier {
 
   /// Okunamayan kâğıdı görüntüsüyle saklar (aynı görüntü iki kez eklenmez).
   Future<UnreadScan> addUnreadScan(String examId, String source, String reason,
-      {String? region, Uint8List? jpeg}) async {
+      {String? region, String? cause, Uint8List? jpeg}) async {
     String? imageId;
     final d = _imageDir;
     if (jpeg != null && d != null) {
@@ -1479,6 +1529,7 @@ class AppStore extends ChangeNotifier {
       source: source,
       reason: reason,
       region: region,
+      cause: cause,
       time: DateTime.now(),
       imageId: imageId,
     );
