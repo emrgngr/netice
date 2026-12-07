@@ -1,0 +1,1684 @@
+{
+ "_not": "OTOMATİK ÇEVİRİ (Azerbaijani (Latin script)): python3 tool/sinav_video/senaryo_cevir.py az. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
+ "_ui": {
+  "bolum": "BÖLMƏ {0}",
+  "kapak_alt": "Tanıtım və istifadə bələdçisi",
+  "kapak_rozet": "15.800+ ORİJİNAL SUAL",
+  "slogan": "Oxu. Həll et. Nəticəni gör.",
+  "maddeler": [
+   "Pulsuz yüklə",
+   "Hesab lazım deyil",
+   "Məlumatlar cihazında"
+  ],
+  "_kaynak": "b4625907ed"
+ },
+ "kisa": [
+  {
+   "id": "k_kanca",
+   "tur": "ekran",
+   "ekran": "tel_00_ilk_acilis",
+   "manset": "15.800+ SUAL.\nBÜTÜN İMTAHANLAR.",
+   "metin": "On beş mindən çox sual, üç yüz qırx beş mövzu; bütün imtahanlar tək tətbiqdə: Netice Sınav.",
+   "isaretler": [
+    {
+     "kutu": [
+      18,
+      344,
+      372,
+      570
+     ],
+     "kelime": "tək",
+     "yazi": "Hamısı bir yerdə",
+     "kutu_pc": [
+      396,
+      340,
+      970,
+      570
+     ]
+    }
+   ],
+   "ekran_pc": "pc_00_ilk_acilis",
+   "rozet": "YENİ VERSİYA 1.0.7",
+   "_kaynak": "fb5111c78f"
+  },
+  {
+   "id": "k_ozet",
+   "tur": "ekran",
+   "ekran": "tel_80_konu_anlatimi",
+   "ekran2": "tel_04_hap_bilgi",
+   "manset": "ƏTRAFLI İZAH\nVƏ HAP MƏLUMAT",
+   "metin": "Hər mövzuda həlli və nümunələri olan ətraflı izah və imtahanda çıxan hap məlumatlarla sürətli təkrar.",
+   "isaretler": [
+    {
+     "kutu": [
+      12,
+      410,
+      380,
+      830
+     ],
+     "kelime": "ətraflı",
+     "yazi": "Həlli olan nümunələr",
+     "kutu_pc": [
+      316,
+      456,
+      1050,
+      680
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      140,
+      370,
+      738
+     ],
+     "kelime": "hap",
+     "yazi": "İmtahanda çıxır!",
+     "ekran2": true,
+     "kutu_pc": [
+      424,
+      136,
+      942,
+      750
+     ]
+    }
+   ],
+   "ekran_pc": "pc_80_konu_anlatimi",
+   "ekran2_pc": "pc_04_hap_bilgi",
+   "_kaynak": "81c3e48973"
+  },
+  {
+   "id": "k_deneme",
+   "tur": "ekran",
+   "ekran": "tel_06_sonuc",
+   "manset": "NETİN\nDƏRHAL HAZIR",
+   "metin": "Sınağını həll et; netin dərhal çıxsın, səhvlərin dəftərə düşsün.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      88,
+      372,
+      302
+     ],
+     "kelime": "netin",
+     "yazi": "Net və uğur",
+     "kutu_pc": [
+      320,
+      64,
+      1046,
+      216
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      272,
+      372,
+      358
+     ],
+     "kelime": "səhvlərin",
+     "yazi": "Dəftərə düşür",
+     "kutu_pc": [
+      564,
+      232,
+      802,
+      320
+     ]
+    }
+   ],
+   "ekran_pc": "pc_06_sonuc",
+   "_kaynak": "378ac0c1b6"
+  },
+  {
+   "id": "k_guvenlik",
+   "tur": "ekran",
+   "ekran": "tel_70_guvenlik_merkezi",
+   "ekran2": "tel_72_kronometre",
+   "ekran_pc": "pc_70_guvenlik_merkezi",
+   "ekran2_pc": "pc_72_kronometre",
+   "manset": "POLİS, JANDARMA,\nHƏRBİ NAMİZƏDLƏR",
+   "rozet": "YENİ BÖLMƏ",
+   "metin": "Polis, jandarma və hərbi namizədlər üçün yeni bölmə: xronometr, müsahibə məşqi.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      90,
+      374,
+      272
+     ],
+     "kelime": "Polis",
+     "yazi": "Hüquq-mühafizə və hərbi personal",
+     "kutu_pc": [
+      207,
+      62,
+      1154,
+      161
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      148,
+      374,
+      394
+     ],
+     "kelime": "xronometr",
+     "yazi": "Poliqon xronometri",
+     "ekran2": true,
+     "kutu_pc": [
+      316,
+      124,
+      1044,
+      362
+     ]
+    }
+   ],
+   "_kaynak": "3eabc79e45"
+  },
+  {
+   "id": "k_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_75_mevzuat_karti",
+   "ekran_pc": "pc_75_mevzuat_karti",
+   "manset": "MEVZUAT DƏYİŞDİMİ?\nXƏBƏRİN OLUR.",
+   "rozet": "YENİ",
+   "metin": "Mevzuat dəyişəndə kart çıxır, köhnələn suallar özü-özünə silinir.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      94,
+      374,
+      382
+     ],
+     "kelime": "kart",
+     "yazi": "Mevzuat kartı",
+     "kutu_pc": [
+      275,
+      95,
+      838,
+      308
+     ]
+    }
+   ],
+   "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_kapanis",
+   "tur": "kapanis",
+   "metin": "Android, iPhone, Windows və Mac-də; hesabsız, pulsuz.",
+   "_kaynak": "4dab61d3ac"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "giris",
+   "baslik": "Netice Sınav nədir?",
+   "_kaynak": "ee01cbccc8",
+   "sahneler": [
+    {
+     "id": "d_kapak",
+     "tur": "kapak",
+     "metin": "Netice Sınav-a xoş gəldin. Bu videoda tətbiqi baştan sona, bölmə-bölmə tanıyacaqsan. KPSS-dən, yəni Dövlət Qulluğu Seçmə İmtahanından, LGS-yə, yəni Liselərə Keçid Sistemindən, YDS-dən, yəni Xarici Dil Səviyyə Müəyyənləşdirmə İmtahanından, polis və hərbi imtahanlara qədər; on beş mindən çox orijinal sualla hazırlığın üçün lazım olan hər şey tək tətbiqdə.",
+     "_kaynak": "114e9c3d31"
+    },
+    {
+     "id": "d_vaat",
+     "tur": "ekran",
+     "ekran": "tel_00_ilk_acilis",
+     "baslik": "Oxu. Həll et. Neticeni gör.",
+     "maddeler": [
+      "3–5 dəqiqəlik mövzu xülasələri",
+      "İmtahanda çıxan hap məlumatlar",
+      "Real vaxtlı sınaqlar",
+      "Hesab yoxdur, məlumatlar cihazında"
+     ],
+     "metin": "Tətbiqin ideyası sadədir: qısa xülasə ilə oxu, sualla həll et, nəticəni dərhal gör. Üstəlik hesab açmağa ehtiyac yoxdur; çalışma məlumatların yalnız sənin cihazında qalır.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        344,
+        372,
+        570
+       ],
+       "kelime": "qısa",
+       "yazi": "Dörd əsas özəllik",
+       "kutu_pc": [
+        396,
+        340,
+        970,
+        570
+       ]
+      }
+     ],
+     "ekran_pc": "pc_00_ilk_acilis",
+     "_kaynak": "a2ac076c41"
+    },
+    {
+     "id": "d_bilgisayar",
+     "tur": "pc",
+     "ekran": "pc_01_ana",
+     "baslik": "Telefonda və kompüterdə",
+     "metin": "Netice Sınav Android telefonda, iPhone-da, Windows-da və Mac-də işləyir. Böyük ekranda hər şey iki sütunda, rahat görünür.",
+     "_kaynak": "84db8b8db6"
+    }
+   ]
+  },
+  {
+   "id": "baslarken",
+   "baslik": "Başlanğıc və ana səhifə",
+   "_kaynak": "b09f030cf4",
+   "sahneler": [
+    {
+     "id": "d_ana",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "İmtahanına neçə gün qaldı?",
+     "maddeler": [
+      "İmtahanını seç: KPSS, YKS, YDS, ALES, DGS, LGS, sürücülük, TUS…",
+      "Geri sayım və gündəlik hədəf halqası",
+      "Bu gün nə çalışacağın hazırdır"
+     ],
+     "metin": "İlk açılışda hazırlaşdığın imtahanı seçirsən. Ana səhifədə imtahanına neçə gün qaldığını və gündəlik hədəf halqanı görürsən. Bu gün nə çalışacağın da hazırdır; Davam et düyməsinə basmağın kifayətdir.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        374,
+        302
+       ],
+       "kelime": "neçə",
+       "yazi": "Geri sayım + hədəf",
+       "kutu_pc": [
+        292,
+        96,
+        856,
+        296
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "daf7db3eae"
+    },
+    {
+     "id": "d_seri",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Seriya və 5 dəqiqəlik paket",
+     "maddeler": [
+      "Hər gün çalış, seriyan böyüsün",
+      "Ayda 2 dondurma haqqı",
+      "Vaxtın azdırsa: 5 dəqiqəlik paket"
+     ],
+     "metin": "Hər gün bir az çalışdıqca seriyan böyüyür. Bir gün buraxsan, ayda iki dəfə seriya dondurma haqqın seriyanı qoruyur. Vaxtın azdırsa, beş dəqiqəlik gündəlik paketlə günü bağlayırsan.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        196,
+        445
+       ],
+       "kelime": "seriyan",
+       "yazi": "Seriya",
+       "kutu_pc": [
+        292,
+        316,
+        568,
+        450
+       ]
+      },
+      {
+       "kutu": [
+        196,
+        330,
+        374,
+        445
+       ],
+       "kelime": "beş",
+       "yazi": "5 dəq paket",
+       "kutu_pc": [
+        582,
+        316,
+        856,
+        450
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "99054b953c"
+    },
+    {
+     "id": "d_paket",
+     "tur": "ekran",
+     "ekran": "tel_10_gunluk_paket",
+     "baslik": "Bu günün paketi",
+     "maddeler": [
+      "1 hap məlumat",
+      "3 sual, anında həll",
+      "1 təkrar"
+     ],
+     "metin": "Gündəlik paket ardıcıllıqla bir hap məlumat, üç sual və bir təkrar təqdim edir. Avtobusda, növbədə ya da dərs arası rahatca bitirirsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        166,
+        374,
+        436
+       ],
+       "kelime": "ardıcıllıqla",
+       "yazi": "Cəmi 5 dəqiqə",
+       "kutu_pc": [
+        420,
+        164,
+        946,
+        424
+       ]
+      }
+     ],
+     "ekran_pc": "pc_10_gunluk_paket",
+     "_kaynak": "46be4e4f9d"
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "baslik": "Mövzu izahı, xülasə və hap bilgi",
+   "_kaynak": "df09d0b7a5",
+   "sahneler": [
+    {
+     "id": "d_harita",
+     "tur": "ekran",
+     "ekran": "tel_02_calis",
+     "baslik": "Mövzu xəritəsi",
+     "maddeler": [
+      "Fənlər və mövzular sıra ilə",
+      "Hər mövzuda oxuma müddəti, hap və sual sayı",
+      "Nə qədər tamamladığın faizlə"
+     ],
+     "metin": "Çalış bölməsi imtahanının mövzu xəritəsidir. Hər mövzunun oxuma müddətini, hap məlumat və sual sayını, nə qədərini tamamladığını faizlə görürsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        228,
+        374,
+        300
+       ],
+       "kelime": "faizlə",
+       "yazi": "İrəliləyişin",
+       "kutu_pc": [
+        444,
+        218,
+        1170,
+        298
+       ]
+      }
+     ],
+     "ekran_pc": "pc_02_konu",
+     "_kaynak": "408a60d9ea"
+    },
+    {
+     "id": "d_lgs",
+     "tur": "ekran",
+     "ekran": "tel_78_lgs_dersler",
+     "ekran_pc": "pc_78_lgs_dersler",
+     "baslik": "345 mövzu, 15.800-dən çox sual",
+     "maddeler": [
+      "345 mövzuda 15.800-dən çox orijinal sual",
+      "Müəllimlik: Akademiyaya Giriş İmtahanı və 25 sahə bilgisi ixtisası",
+      "LGS: Fen Bilimləri, İnqilab Tarixi, Din Mədəniyyəti",
+      "Xarici dil imtahanında 23 dil"
+     ],
+     "metin": "Sual bankı on beş min səkkiz yüzü keçdi; üç yüz qırx beş mövzunun hamısında sual var. Liselərə Keçid Sistemi üçün Fen Bilimləri, İnqilab Tarixi və Din Mədəniyyəti; müəllim namizədləri üçün Milli Təhsil Nazirliyinin Akademiyaya Giriş İmtahanı və iyirmi beş Müəllimlik Sahə Bilgisi Testi ixtisasının hamısı gəldi. Xarici dil səviyyə müəyyənləşdirmə imtahanında iyirmi üç dil var.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        180,
+        374,
+        480
+       ],
+       "kelime": "Fen Bilimləri",
+       "yazi": "Yeni: Fen Bilimləri",
+       "kutu_pc": [
+        440,
+        160,
+        1172,
+        560
+       ]
+      }
+     ],
+     "_kaynak": "1c4ee7e6c5"
+    },
+    {
+     "id": "d_ozet",
+     "tur": "ekran",
+     "ekran": "tel_03_konu_ozeti",
+     "baslik": "Qısa xülasə ya da ətraflı izah",
+     "maddeler": [
+      "Qısa xülasə: 3–5 dəqiqəyə təkrar",
+      "Oxundu kimi işarələ",
+      "İstəsən səslə dinlə"
+     ],
+     "metin": "Hər mövzuda iki seçim var: ətraflı mövzu izahı ya da üç ilə beş dəqiqəyə oxunan qısa xülasə. Oxuyanda mövzu işarələnir. Sağ üstdəki qulaqlıq simgəsi ilə mövzuya podkast kimi qulaq asa bilərsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        14,
+        124,
+        330,
+        156
+       ],
+       "kelime": "üç",
+       "yazi": "Oxuma müddəti",
+       "kutu_pc": [
+        336,
+        116,
+        586,
+        138
+       ]
+      },
+      {
+       "kutu": [
+        338,
+        36,
+        384,
+        72
+       ],
+       "kelime": "qulaqlıq",
+       "yazi": "Dinlə",
+       "kutu_pc": [
+        1330,
+        20,
+        1366,
+        54
+       ]
+      }
+     ],
+     "ekran_pc": "pc_03_konu_ozeti",
+     "_kaynak": "8e726fb8dd"
+    },
+    {
+     "id": "d_anlatim",
+     "tur": "ekran",
+     "ekran": "tel_80_konu_anlatimi",
+     "ekran_pc": "pc_80_konu_anlatimi",
+     "baslik": "Ətraflı mövzu izahı",
+     "maddeler": [
+      "345 mövzunun hamısında akademik, amma sadə izah",
+      "Bol həlli olan nümunə, fərqli sual tipləri",
+      "Hər bölmənin sonunda imtahan ipucu"
+     ],
+     "metin": "Mövzu izahı bölməsində hər mövzu baştan sona, bölmə-bölmə izah olunur. Mündəricatdan istədiyin bölməyə keçirsən. Hər bölmədə həlli olan nümunələr və fərqli sual tipləri var; bölmə sonundakı imtahan ipucu mövzunun imtahanda necə verildiyini deyir.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        410,
+        380,
+        830
+       ],
+       "kelime": "həlli olan",
+       "yazi": "Həlli olan nümunələr",
+       "kutu_pc": [
+        316,
+        456,
+        1050,
+        680
+       ]
+      }
+     ],
+     "_kaynak": "ab6af1a1b6"
+    },
+    {
+     "id": "d_mebi",
+     "tur": "ekran",
+     "ekran": "tel_84_mebi",
+     "ekran_pc": "pc_84_mebi",
+     "baslik": "Bu mövzunu MEBİ-də çalış",
+     "maddeler": [
+      "Liselərə Keçid Sistemi və universitet imtahanı mövzularında",
+      "Mövzu adı kopyalanır, MEBİ açılır",
+      "Milli Təhsil Nazirliyinin pulsuz platforması"
+     ],
+     "metin": "Liselərə Keçid Sisteminə ya da universitet imtahanına hazırlaşırsansa, mövzu səhifəsində Bu mövzunu MEBİ-də çalış düyməsi görünür. Toxunanda mövzu adı kopyalanır və Milli Təhsil Nazirliyinin pulsuz platforması MEBİ açılır; axtarış qutusuna yapışdırmağın kifayətdir.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        168,
+        233,
+        207
+       ],
+       "kelime": "düyməsi",
+       "yazi": "MEBİ qısayolu",
+       "kutu_pc": [
+        316,
+        142,
+        536,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "1d2249b7d9"
+    },
+    {
+     "id": "d_hap",
+     "tur": "ekran",
+     "ekran": "tel_04_hap_bilgi",
+     "baslik": "Hap məlumat kartları",
+     "maddeler": [
+      "İmtahanda çıxan məlumatlar kart-kart",
+      "Çevir, cavabı gör",
+      "Bilmədiklərin təkrar siyahına əlavə olunur"
+     ],
+     "metin": "Hap məlumat kartları imtahanda ən çox çıxan məlumatları sual kimi verir. Kartı çevirib cavabı görürsən. Bilirəm ya da Təkrar et deyirsən; bilmədiyin kartlar təkrar siyahına əlavə olunur.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        140,
+        370,
+        738
+       ],
+       "kelime": "çevirib",
+       "yazi": "Toxun, çevir",
+       "kutu_pc": [
+        424,
+        136,
+        942,
+        750
+       ]
+      }
+     ],
+     "ekran_pc": "pc_04_hap_bilgi",
+     "_kaynak": "502f06af7d"
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "baslik": "Sual həlli və imtahanlar",
+   "_kaynak": "44c80d55cb",
+   "sahneler": [
+    {
+     "id": "d_soru",
+     "tur": "ekran",
+     "ekran": "tel_05_soru",
+     "baslik": "Sual həll et, həlli dərhal gör",
+     "maddeler": [
+      "Düzgün cavab və qısa izah",
+      "Vaxt sayğacı",
+      "Səhv sualı bir toxunuşla bildir"
+     ],
+     "metin": "Mövzu sonundakı suallarda işarələdiyin anda düzgün cavabı və qısa izahını görürsən. Səhv tapdığın sualı sağ üstdəki bayraqla bizə bildirə bilərsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        482,
+        372,
+        552
+       ],
+       "kelime": "düzgün",
+       "yazi": "Düzgün cavab",
+       "kutu_pc": [
+        336,
+        420,
+        1062,
+        480
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        636,
+        372,
+        740
+       ],
+       "kelime": "izahını",
+       "yazi": "Həll",
+       "kutu_pc": [
+        336,
+        564,
+        1062,
+        660
+       ]
+      }
+     ],
+     "ekran_pc": "pc_05_soru",
+     "_kaynak": "93264b35e2"
+    },
+    {
+     "id": "d_deneme",
+     "tur": "ekran",
+     "ekran": "tel_07_deneme",
+     "baslik": "Real vaxtlı sınaqlar",
+     "maddeler": [
+      "Qarışıq sınaq və fənn testləri",
+      "Real imtahan templi ilə vaxt",
+      "Net avtomatik hesablanır"
+     ],
+     "metin": "Sınaq bölməsində qarışıq sınaqlar və fənn testləri var. Vaxt real imtahandakı sual başına düşən vaxta görə ayarlanır; cavablar sonda görünür və netin avtomatik hesablanır.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        370,
+        298
+       ],
+       "kelime": "Vaxt",
+       "yazi": "Real tempo",
+       "kutu_pc": [
+        460,
+        64,
+        1186,
+        256
+       ]
+      }
+     ],
+     "ekran_pc": "pc_07_deneme",
+     "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sonuc",
+     "tur": "ekran",
+     "ekran": "tel_06_sonuc",
+     "baslik": "Nəticə və fənn-fənn təhlil",
+     "maddeler": [
+      "Net, uğur faizi, vaxt",
+      "Fənn-fənn düz, səhv, boş",
+      "Nəticəni paylaş"
+     ],
+     "metin": "Nəticə ekranında netini, uğur faizini və sərf etdiyin vaxtı görürsən. Fənn-fənn təhlillə hansı fənndə bal itirdiyin dərhal üzə çıxır. İstəsən nəticəni dostlarınla paylaşa bilərsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        302
+       ],
+       "kelime": "netini",
+       "yazi": "Net",
+       "kutu_pc": [
+        320,
+        64,
+        1046,
+        216
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        445,
+        372,
+        545
+       ],
+       "kelime": "Fənn-fənn",
+       "yazi": "Fənn-fənn",
+       "kutu_pc": [
+        318,
+        368,
+        1048,
+        504
+       ]
+      }
+     ],
+     "ekran_pc": "pc_06_sonuc",
+     "_kaynak": "a53c34fc01"
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "baslik": "Yanlış dəftəri və təkrar",
+   "_kaynak": "d8703a46f1",
+   "sahneler": [
+    {
+     "id": "d_defter",
+     "tur": "ekran",
+     "ekran": "tel_08_defter",
+     "baslik": "Səhvlərin itmir",
+     "maddeler": [
+      "Səhv suallar avtomatik dəftərə düşür",
+      "Təkrar et ilə yenidən həll et",
+      "Düz bildiklərin dəftərdən çıxır"
+     ],
+     "metin": "Səhv etdiyin hər sual avtomatik olaraq səhv dəftərinə düşür. Təkrar et dedikdə bu sualları yenidən həll edirsən; düz bildiklərin dəftərdən çıxır. Beləcə imtahana əskiksiz girirsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        196,
+        245
+       ],
+       "kelime": "səhv",
+       "yazi": "Səhvlər",
+       "kutu_pc": [
+        444,
+        74,
+        804,
+        230
+       ]
+      },
+      {
+       "kutu": [
+        200,
+        88,
+        372,
+        245
+       ],
+       "kelime": "Təkrar",
+       "yazi": "Təkrar kartları",
+       "kutu_pc": [
+        810,
+        74,
+        1170,
+        230
+       ]
+      }
+     ],
+     "ekran_pc": "pc_08_defter",
+     "_kaynak": "2f1d8d7395"
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "baslik": "Kitabxana və podkast",
+   "_kaynak": "c2a679bef4",
+   "sahneler": [
+    {
+     "id": "d_kutuphane",
+     "tur": "ekran",
+     "ekran": "tel_30_kutuphane_podcast",
+     "baslik": "Qeydlərin podcast olsun",
+     "maddeler": [
+      "PDF, Word və ya mətn qeydi əlavə et",
+      "Ən vacib yerlər ümumiləşdirilir",
+      "4, 8 və ya 15 dəqiqəlik bölüm"
+     ],
+     "metin": "Kitabxanaya öz dərs qeydlərini əlavə edə bilərsən: PDF, Word və ya yapışdırdığın mətn. Podcast yap dedikdə tətbiq qeydin ən vacib yerlərini ümumiləşdirir və dörd, səkkiz və ya on beş dəqiqəlik səsli bölümə çevirir. İnternet lazım deyil.",
+     "isaretler": [
+      {
+       "kutu": [
+        200,
+        698,
+        358,
+        750
+       ],
+       "kelime": "Podcast",
+       "yazi": "Bir toxunuş",
+       "kutu_pc": [
+        854,
+        610,
+        1010,
+        660
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        306,
+        372,
+        530
+       ],
+       "kelime": "dörd,",
+       "yazi": "Podcastlərim",
+       "kutu_pc": [
+        340,
+        250,
+        1026,
+        430
+       ]
+      }
+     ],
+     "ekran_pc": "pc_30_kutuphane_podcast",
+     "_kaynak": "0748a9e007"
+    },
+    {
+     "id": "d_oynatici",
+     "tur": "ekran",
+     "ekran": "tel_31_podcast_oynatici",
+     "baslik": "Qulaqlıqla, istədiyin yerdən",
+     "maddeler": [
+      "Ekran sönükkən də oxuyur",
+      "Qulaqlıq düyməsi ilə dayandır, davam et",
+      "Sürət, yuxu taymeri, iki səsli izah",
+      "Qaldığın yerdən davam"
+     ],
+     "metin": "Oynadıcı o an oxunan cümləni böyük yazır. Ekranı söndürsən də dinləmə davam edir; qulaqlıqdakı düymə ilə dayandırıb davam etdirirsən. Sürəti tənzimləyə, yuxu taymeri qura, bölmə siyahısından istədiyin yerə keçə bilərsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        430
+       ],
+       "kelime": "cümləni",
+       "yazi": "Oxunan cümlə",
+       "kutu_pc": [
+        156,
+        80,
+        768,
+        426
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        456,
+        372,
+        548
+       ],
+       "kelime": "Sürəti",
+       "yazi": "Sürət və yuxu",
+       "kutu_pc": [
+        156,
+        446,
+        666,
+        488
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        606,
+        372,
+        844
+       ],
+       "kelime": "bölmə",
+       "yazi": "İstədiyin yerə keç",
+       "kutu_pc": [
+        792,
+        88,
+        1210,
+        622
+       ]
+      }
+     ],
+     "ekran_pc": "pc_31_podcast_oynatici",
+     "_kaynak": "5c281b5958"
+    },
+    {
+     "id": "d_podcast_pc",
+     "tur": "pc",
+     "ekran": "pc_31_podcast_oynatici",
+     "baslik": "Kompüterdə də dinlə",
+     "metin": "Eyni podcastləri kompüterdə də dinləyə bilərsən; böyük ekranda bölmə siyahısı yanda durur.",
+     "_kaynak": "d320f8ea93"
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "baslik": "Nişanlar və fokus rejimi",
+   "_kaynak": "08754f2d91",
+   "sahneler": [
+    {
+     "id": "d_rozet",
+     "tur": "ekran",
+     "ekran": "tel_09_profil_rozetler",
+     "baslik": "Nişanlarla motivasiya",
+     "maddeler": [
+      "Seriya, sual və vaxt nişanları",
+      "Ən uzun seriyan və ümumi çalışman",
+      "Hesabsız profil"
+     ],
+     "metin": "Profildə seriyanı, ən uzun seriyanı, həll etdiyin sualların sayını və ümumi çalışma vaxtını görürsən. Çalışdıqca yeni nişanlar açılır və hər nişan səni növbətisinə aparır.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        205,
+        372,
+        290
+       ],
+       "kelime": "seriyanı,",
+       "yazi": "Sənin statistikan",
+       "kutu_pc": [
+        460,
+        180,
+        1186,
+        286
+       ]
+      },
+      {
+       "kutu": [
+        12,
+        328,
+        376,
+        752
+       ],
+       "kelime": "nişanlar",
+       "yazi": "55 nişan",
+       "kutu_pc": [
+        460,
+        344,
+        1186,
+        816
+       ]
+      }
+     ],
+     "ekran_pc": "pc_09_profil_rozetler",
+     "_kaynak": "ac9f487312"
+    },
+    {
+     "id": "d_odak",
+     "tur": "ekran",
+     "ekran": "tel_13_odak",
+     "baslik": "Fokus rejimi",
+     "maddeler": [
+      "25, 50 və ya 90 dəqiqə",
+      "Telefonu tərsinə çevir, bildirişləri sustur",
+      "Vaxt seriyaya əlavə olunur"
+     ],
+     "metin": "Fokus rejimində iyirmi beş, əlli və ya doxsan dəqiqəlik çalışma vaxtı başladırsan. Telefonu tərsinə çevirib bildirişləri susdurursan; çalışdığın vaxt seriyana və gündəlik çalışmana əlavə olunur.",
+     "isaretler": [
+      {
+       "kutu": [
+        62,
+        252,
+        326,
+        516
+       ],
+       "kelime": "çalışma",
+       "yazi": "Fokus sayğacı",
+       "kutu_pc": [
+        570,
+        236,
+        828,
+        496
+       ]
+      }
+     ],
+     "ekran_pc": "pc_13_odak",
+     "_kaynak": "30043b6097"
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "baslik": "Dostunla duel",
+   "_kaynak": "44fae771e1",
+   "sahneler": [
+    {
+     "id": "d_duello",
+     "tur": "ekran",
+     "ekran": "tel_11_duello",
+     "baslik": "10 suallıq duell",
+     "maddeler": [
+      "Eyni 10 sualı ikiniz də həll edirsiniz",
+      "Çox düz cavab verən qalib gəlir",
+      "Bərabərlikdə sürətli olan",
+      "Hesab və ya server lazım deyil: kodla qoşul"
+     ],
+     "metin": "Duelldə eyni on sualı sən və dostun həll edirsiniz. Çox düz cavab verən qalib gəlir, bərabərlikdə isə sürətli olan. Əvvəlcə sən həll edir, sonra kodu dostuna göndərirsən; o da Koda qoşul hissəsinə kodu yazaraq duellə girir.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        274
+       ],
+       "kelime": "eyni",
+       "yazi": "Qaydalar",
+       "kutu_pc": [
+        406,
+        86,
+        992,
+        270
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        512,
+        372,
+        704
+       ],
+       "kelime": "Koda",
+       "yazi": "Kodla qoşul",
+       "kutu_pc": [
+        406,
+        526,
+        992,
+        680
+       ]
+      }
+     ],
+     "ekran_pc": "pc_11_duello",
+     "_kaynak": "89b5d1e80e"
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "baslik": "İmtahan günü",
+   "_kaynak": "518a10707c",
+   "sahneler": [
+    {
+     "id": "d_sinav_gunu",
+     "tur": "ekran",
+     "ekran": "tel_12_sinav_gunu",
+     "baslik": "İmtahan səhəri heç nəyi unutma",
+     "maddeler": [
+      "Vəsiqə, giriş sənədi, imtahan binası",
+      "Durma saatı, yuxu, yemək",
+      "İşarələdikcə irəliləyiş halqası dolur"
+     ],
+     "metin": "İmtahan günü siyahısı imtahan səhəri unudulmaması lazım olanları sıralayır: şəxsiyyət vəsiqəsi, imtahana giriş sənədi, imtahan binası, durma saatı. İşarələdikcə üstdəki halqa dolur; beləcə imtahana sakit və hazır girirsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        226,
+        372,
+        768
+       ],
+       "kelime": "şəxsiyyət vəsiqəsi,",
+       "yazi": "Yoxlama siyahısı",
+       "kutu_pc": [
+        390,
+        204,
+        976,
+        752
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        210
+       ],
+       "kelime": "halqa",
+       "yazi": "Hazırlıq",
+       "kutu_pc": [
+        390,
+        64,
+        976,
+        186
+       ]
+      }
+     ],
+     "ekran_pc": "pc_12_sinav_gunu",
+     "_kaynak": "d16502cc8b"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "baslik": "Təhlükəsizlik və Hərbi",
+   "_kaynak": "24c315f01a",
+   "sahneler": [
+    {
+     "id": "d_guv_merkez",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran2": "tel_71_guvenlik_sinavlari",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "ekran2_pc": "pc_71_guvenlik_sinavlari",
+     "baslik": "Hüquq-mühafizə və hərbi personal mərkəzi",
+     "metin": "Yeni Təhlükəsizlik və Hərbi bölməsi; polis, jandarma, sahil mühafizəsi və Türk Silahlı Qüvvələri personalı və namizədləri üçündür. Polis Akademiyası, polis məktəbləri, komissar köməkçiliyi və rütbə yüksəlişi, xüsusi əməliyyat, gözətçilik, Jandarma və Sahil Mühafizəsi Akademiyası, gizir və mütəxəssis çavuş, Milli Müdafiə Universiteti, gömrük mühafizəsi, icra mühafizəsi, xüsusi mühafizə, yanğınsöndürmə və missiya mühafizəsi vəzifələri buradadır.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        272
+       ],
+       "kelime": "Yeni",
+       "yazi": "Namizədlər və personal",
+       "kutu_pc": [
+        207,
+        62,
+        1154,
+        161
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        560
+       ],
+       "kelime": "Polis Akademiyası",
+       "yazi": "Təhlükəsizlik imtahanları",
+       "ekran2": true,
+       "kutu_pc": [
+        207,
+        52,
+        1158,
+        352
+       ]
+      }
+     ],
+     "_kaynak": "d3a6283ccf"
+    },
+    {
+     "id": "d_guv_dersler",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "baslik": "Yeni dərslər və alətlər",
+     "metin": "Hüquq-mühafizə peşə bilikləri, Hərbi ümumi biliklər, Missiya mühafizəsi və xaricdə xidmət, Müsahibə və fiziki hazırlıq dərsləri əlavə olundu. Mərkəzdə dörd alət səni gözləyir: fiziki hazırlıq, müsahibə məşqi, növbə rejimi və yüksəliş təqvimi.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        284,
+        374,
+        603
+       ],
+       "kelime": "dörd alət",
+       "yazi": "4 yeni alət",
+       "kutu_pc": [
+        207,
+        176,
+        1154,
+        331
+       ]
+      }
+     ],
+     "_kaynak": "a8b20b6123"
+    },
+    {
+     "id": "d_guv_kronometre",
+     "tur": "ekran",
+     "ekran": "tel_72_kronometre",
+     "ekran_pc": "pc_72_kronometre",
+     "baslik": "Fiziki hazırlıq xronometri",
+     "metin": "Poliqon və ya qaçış üçün xronometri işə sal, dövrələrini götür və vaxtını yadda saxla. Hədəf vaxtını daxil edirsən; inkişaf qrafiki və həftəlik məşq planı irəliləyişini göstərir.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        148,
+        374,
+        394
+       ],
+       "kelime": "xronometri",
+       "yazi": "Dövrə və vaxt",
+       "kutu_pc": [
+        316,
+        124,
+        1044,
+        362
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        620,
+        374,
+        812
+       ],
+       "kelime": "inkişaf",
+       "yazi": "İnkişaf qrafiki",
+       "kutu_pc": [
+        316,
+        600,
+        1044,
+        800
+       ]
+      }
+     ],
+     "_kaynak": "ea020754c0"
+    },
+    {
+     "id": "d_guv_mulakat",
+     "tur": "ekran",
+     "ekran": "tel_73_mulakat_provasi",
+     "ekran_pc": "pc_73_mulakat_provasi",
+     "baslik": "Səsli müsahibə məşqi",
+     "metin": "Müsahibə məşqində sual səsli oxunur. Əvvəlcə otuz saniyə düşünür, sonra iki dəqiqə ərzində cavab verirsən və özünü birdən beşə qədər qiymətləndirirsən. Səs yazısı götürülmür.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        262,
+        374,
+        540
+       ],
+       "kelime": "səsli",
+       "yazi": "Sual səsli oxunur",
+       "kutu_pc": [
+        320,
+        184,
+        1044,
+        401
+       ]
+      }
+     ],
+     "_kaynak": "e95450ace8"
+    },
+    {
+     "id": "d_guv_nobet",
+     "tur": "ekran",
+     "ekran": "tel_74_nobet_modu",
+     "ekran_pc": "pc_74_nobet_modu",
+     "baslik": "Növbə rejimi və yüksəliş təqvimi",
+     "metin": "Növbə rejimində növbə düzənini seçirsən; istirahət günlərinə görə çalışma saatı təklif olunur, növbə arasında beş dəqiqəlik mini test həll edirsən. Yüksəliş, kurs və müraciət tarixlərini də təqvimə əlavə edirsən. Hissələr və idarələr üçün toplu istifadəyə uyğun qurum paketi də var.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        374,
+        676
+       ],
+       "kelime": "növbə",
+       "yazi": "Növbə düzəni",
+       "kutu_pc": [
+        316,
+        236,
+        1044,
+        633
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        216
+       ],
+       "kelime": "mini test",
+       "yazi": "5 dəq mini test",
+       "kutu_pc": [
+        316,
+        60,
+        1044,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "43ac895ee5"
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "baslik": "Menyu, axtarış və təqvim",
+   "_kaynak": "53d9ec8fc7",
+   "sahneler": [
+    {
+     "id": "d_menu",
+     "tur": "ekran",
+     "ekran": "tel_81_menu",
+     "ekran_pc": "pc_81_menu",
+     "baslik": "Hər bölmə bir menyuda",
+     "maddeler": [
+      "Bütün bölmələr qruplu, vahid siyahıda",
+      "Menyunun içində axtarış",
+      "Telefonda və kompüterdə eyni"
+     ],
+     "metin": "Sol üstdəki menyu tətbiqin bütün bölmələrini qruplar şəklində vahid siyahıda toplayır. Axtardığını tapmasan, menyunun içindəki axtarış qutusuna yazman kifayətdir.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        100,
+        330,
+        148
+       ],
+       "kelime": "axtarış",
+       "yazi": "Menyuda axtar",
+       "kutu_pc": [
+        15,
+        76,
+        364,
+        126
+       ]
+      }
+     ],
+     "_kaynak": "716bffe448"
+    },
+    {
+     "id": "d_arama",
+     "tur": "ekran",
+     "ekran": "tel_82_arama",
+     "ekran_pc": "pc_82_arama",
+     "baslik": "Sürətli axtarış",
+     "maddeler": [
+      "Mövzu, hap bilik, sual və qeydlər",
+      "On minlərlə sual içində anında",
+      "Kompüterdə Ctrl və F"
+     ],
+     "metin": "Sürətli axtarış mövzuları, hap biliklərini, on minlərlə sualı və öz qeydlərini bir qutudan axtarır. Məsələn, Lozan yazanda aid hap biliklər və suallar dərhal siyahılanır. Kompüterdə Ctrl və F düymələri ilə açılır.",
+     "isaretler": [
+      {
+       "kutu": [
+        8,
+        112,
+        382,
+        195
+       ],
+       "kelime": "Lozan",
+       "yazi": "Ani nəticə",
+       "kutu_pc": [
+        10,
+        96,
+        1356,
+        148
+       ]
+      }
+     ],
+     "_kaynak": "c162a1b8cd"
+    },
+    {
+     "id": "d_takvim",
+     "tur": "ekran",
+     "ekran": "tel_85_resmi_takvim",
+     "ekran_pc": "pc_85_resmi_takvim",
+     "baslik": "Rəsmi imtahan təqvimi",
+     "maddeler": [
+      "Tarixlər Ölçmə, Seçmə və Yerləşdirmə Mərkəzinin təqvimindən",
+      "Hər gün yenilənir",
+      "Geri sayım və müraciət xatırladıcısı"
+     ],
+     "metin": "İmtahan və müraciət tarixləri Ölçmə, Seçmə və Yerləşdirmə Mərkəzinin rəsmi təqvimindən hər gün yenilənir. Geri sayım və müraciət xatırladıcısı bu tarixlərdən istifadə edir; istəsən təqvimə bir toxunuşla əlavə edirsən.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        450,
+        380,
+        610
+       ],
+       "kelime": "müraciət",
+       "yazi": "Rəsmi tarixlər",
+       "kutu_pc": [
+        320,
+        370,
+        1046,
+        572
+       ]
+      }
+     ],
+     "_kaynak": "bc2c8ab58e"
+    },
+    {
+     "id": "d_cikmis",
+     "tur": "ekran",
+     "ekran": "tel_83_cikmis_sorular",
+     "ekran_pc": "pc_83_cikmis_sorular",
+     "baslik": "Rəsmi çıxmış suallar",
+     "maddeler": [
+      "Qurumun öz sual kitabçası səhifəsi",
+      "Kopyalanmır, keçid verilir",
+      "Tətbiqdəki suallar orijinaldır"
+     ],
+     "metin": "Rəsmi çıxmış suallar bölməsi hər imtahan üçün ÖSYM-in ya da MEB-in sual kitabçası səhifəsini birbaşa açır. Bu sualları kopyalamırıq; tətbiqdəki suallar bizim yazdığımız orijinal suallardır.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        225,
+        384,
+        295
+       ],
+       "kelime": "birbaşa",
+       "yazi": "Rəsmi mənbə",
+       "kutu_pc": [
+        324,
+        190,
+        1040,
+        240
+       ]
+      }
+     ],
+     "_kaynak": "8a62a6d7ff"
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "baslik": "Mevzuat kartı və yeni versiya",
+   "_kaynak": "99d33060a0",
+   "sahneler": [
+    {
+     "id": "d_mevzuat",
+     "tur": "ekran",
+     "ekran": "tel_75_mevzuat_karti",
+     "ekran_pc": "pc_75_mevzuat_karti",
+     "baslik": "Mevzuat dəyişəndə xəbərin olur",
+     "metin": "Konstitusiya, qanun ya da əsasnamə dəyişəndə ana səhifəndə bir mevzuat kartı çıxır. Kart hansı mövzuların təsirləndiyini göstərir; artıq keçərli olmayan suallar testlərdən, imtahanlardan və gündəlik paketdən avtomatik silinir.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        94,
+        374,
+        382
+       ],
+       "kelime": "mevzuat kartı",
+       "yazi": "Mevzuat kartı",
+       "kutu_pc": [
+        275,
+        95,
+        838,
+        308
+       ]
+      }
+     ],
+     "_kaynak": "3f3e95ad13"
+    },
+    {
+     "id": "d_yeni_surum",
+     "tur": "ekran",
+     "ekran": "tel_76_yeni_surum_karti",
+     "ekran2": "tel_77_yenilikler",
+     "ekran_pc": "pc_76_yeni_surum_karti",
+     "ekran2_pc": "pc_77_yenilikler",
+     "baslik": "Yeni versiya hazırdır",
+     "metin": "Yeni versiya çıxanda ana səhifədə Yeni versiya hazırdır kartı görünür; bir toxunuşla yeniləyirsən, məlumatların olduğu kimi qalır. Yenilədikdən sonra Bu versiyada yeniliklər pəncərəsi nələrin dəyişdiyini izah edir.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        99,
+        374,
+        234
+       ],
+       "kelime": "Yeni versiya",
+       "yazi": "Bir toxunuşla yenilə",
+       "kutu_pc": [
+        275,
+        95,
+        842,
+        234
+       ]
+      },
+      {
+       "kutu": [
+        40,
+        100,
+        350,
+        760
+       ],
+       "kelime": "Bu versiyada",
+       "yazi": "Yeniliklər",
+       "ekran2": true,
+       "kutu_pc": [
+        460,
+        110,
+        906,
+        740
+       ]
+      }
+     ],
+     "_kaynak": "f3d21b65d7"
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "baslik": "Bal hesablama və alətlər",
+   "_kaynak": "158523158b",
+   "sahneler": [
+    {
+     "id": "d_puan",
+     "tur": "ekran",
+     "ekran": "tel_41_puan_hesaplama",
+     "baslik": "Bal hesablama",
+     "metin": "Bal hesablamada düz və səhv sayını yazırsan ya da son imtahanını bir toxunuşla gətirirsən. Təxmini balın dərhal çıxır; istəsən özünə hədəf bal qoyursan.",
+     "ekran_pc": "pc_41_puan_hesaplama",
+     "_kaynak": "1f58c450ee"
+    },
+    {
+     "id": "d_cevap",
+     "tur": "ekran",
+     "ekran": "tel_42_cevap_kontrolu",
+     "baslik": "İmtahandan sonra cavab yoxlaması",
+     "metin": "İmtahandan sonra cavab açarı dərc olunanda öz cavablarını hərf-hərf yazırsan. Düz, səhv, net və təxmini balın anında hesablanır.",
+     "_kaynak": "e4fe2f3d07"
+    },
+    {
+     "id": "d_kelime",
+     "tur": "ekran",
+     "ekran": "tel_46_kelime_oyunlari",
+     "baslik": "Söz oyunları",
+     "metin": "Dil imtahanına hazırlaşırsansa, söz oyunları ilə akademik sözləri uyğunlaşdırır, sürətli seçimlə möhkəmləndirir və tələffüzlərini dinləyirsən.",
+     "_kaynak": "66df94e960"
+    },
+    {
+     "id": "d_fethet",
+     "tur": "ekran",
+     "ekran": "tel_45_konu_haritasi",
+     "baslik": "Mövzu xəritəsi və hap kolleksiyası",
+     "metin": "Mövzu xəritəsində hər mövzunu bitirdikcə bir bölgəni fəth edirsən. Hap kolleksiyasında çalışdığın kartlar toplanır; nadir parlaq kartları tapmağa çalış.",
+     "ekran_pc": "pc_45_konu_haritasi",
+     "ekran2": "tel_44_hap_koleksiyonu",
+     "ekran2_pc": "pc_44_hap_koleksiyonu",
+     "_kaynak": "167d10ee26"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "baslik": "Süni intellekt köməkçiləri",
+   "_kaynak": "a07abe9e22",
+   "sahneler": [
+    {
+     "id": "d_yz_acikla",
+     "tur": "ekran",
+     "ekran": "tel_51_yanlisimi_acikla",
+     "baslik": "Yanlışımı izah et",
+     "metin": "Səhv etdiyin sualda Yanlışımı izah et deyirsən. Süni intellekt həlli addım-addım izah edir, seçdiyin variantın niyə səhv olduğunu deyir və yadda qalacaq qısa bir qayda verir.",
+     "_kaynak": "d639a3da7d"
+    },
+    {
+     "id": "d_yz_foto",
+     "tur": "ekran",
+     "ekran": "tel_53_fotograftan_soru",
+     "baslik": "Şəkildən sual",
+     "metin": "Həll edə bilmədiyin sualın şəklini çəkirsən ya da qalereyadan seçirsən; həlli addım-addım izah olunur.",
+     "_kaynak": "5a6cff995d"
+    },
+    {
+     "id": "d_yz_plan",
+     "tur": "ekran",
+     "ekran": "tel_52_haftalik_plan",
+     "baslik": "Sənə özəl həftəlik plan",
+     "metin": "Həftəlik plan zəif mövzularına və imtahana qalan günə görə yeddi günlük çalışma proqramı hazırlayır. Süni intellekt funksiyaları üçün internet lazımdır.",
+     "ekran_pc": "pc_52_haftalik_plan",
+     "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "baslik": "Liqa, Türkiyə üzrə imtahan və qruplar",
+   "_kaynak": "76019507c1",
+   "sahneler": [
+    {
+     "id": "d_lig",
+     "tur": "ekran",
+     "ekran": "tel_61_lig",
+     "baslik": "Həftəlik liqa",
+     "metin": "Həftəlik liqada otuz nəfərlə yarışırsan. Çalışdıqca balın artır; həftə sonunda yuxarı sıradakılar bir üst liqaya çıxır.",
+     "ekran_pc": "pc_61_lig",
+     "_kaynak": "3769d902e1"
+    },
+    {
+     "id": "d_turkiye",
+     "tur": "ekran",
+     "ekran": "tel_62_turkiye_geneli",
+     "baslik": "Türkiyə üzrə imtahan",
+     "metin": "Hər həftə hamı eyni imtahanı həll edir. İmtahan bitəndə real sıralamanı və faiz dilimini görürsən.",
+     "_kaynak": "68afa49f2b"
+    },
+    {
+     "id": "d_grup",
+     "tur": "ekran",
+     "ekran": "tel_63_ogretmen_panosu",
+     "baslik": "Sinif və kurs qrupları",
+     "metin": "Müəllimin qrup qurur və kodu siniflə paylaşır; sən kodla qoşulursan. Müəllim panelində tapşırıqlar və sinfin irəliləyişi görünür. İcmada yalnız ləqəbin görünür.",
+     "ekran_pc": "pc_63_ogretmen_panosu",
+     "_kaynak": "101ab76efc"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "Ayarlar, oxu və paylaşım",
+   "_kaynak": "8a82083038",
+   "sahneler": [
+    {
+     "id": "d_okuma",
+     "tur": "ekran",
+     "ekran": "tel_49_okuma_ses",
+     "baslik": "Oxu və səs",
+     "metin": "Oxu və səs bölməsində oxumağı asanlaşdıran şriftlərdən birini seçir, yazı ölçüsünü və sətir aralığını tənzimləyirsən. Menyular on beş dildədir; görünüşü gündüz, gecə ya da avtomatik edirsən.",
+     "_kaynak": "175b3bb2e6"
+    },
+    {
+     "id": "d_paylas",
+     "tur": "ekran",
+     "ekran": "tel_47_sonuc_karti",
+     "baslik": "Nəticə kartı və həftəlik xülasə",
+     "metin": "İmtahan nəticəni şık kart kimi paylaşırsan. Həftəlik xülasəni də valideyninə ya da müəlliminə bir toxunuşla göndərirsən.",
+     "ekran2": "tel_48_haftalik_ozet",
+     "_kaynak": "e56762ceff"
+    },
+    {
+     "id": "d_yardim",
+     "tur": "ekran",
+     "ekran": "tel_90_kilavuz",
+     "baslik": "Təlimat və video bələdçi",
+     "metin": "Ilişdiyin hər yerdə menyudakı İstifadə təlimatı yanındadır. Hər bölmənin səsli videosu var; videoları endirib paylaşa, təlimatı PDF kimi çap edə bilərsən.",
+     "ekran_pc": "pc_90_kilavuz",
+     "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "baslik": "Dərhal başla",
+   "_kaynak": "922b2bdc77",
+   "sahneler": [
+    {
+     "id": "d_kapanis",
+     "tur": "kapanis",
+     "metin": "Hamısı bu qədər. Netice Sınav pulsuz yüklənir, hesab lazım deyil və məlumatların cihazında qalır. Oxu, həll et, nəticəni gör. İmtahanında uğurlar!",
+     "_kaynak": "787d08acf0"
+    }
+   ]
+  }
+ ]
+}

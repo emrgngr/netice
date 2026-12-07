@@ -74,11 +74,55 @@ FONTS = {
 }
 _fc = {}
 
+# Latin dışı diller: her yazı türü için önce dilin Noto yazı tipi denenir (kök assets/pdf_fonts).
+_PDF = f'{ROOT}/assets/pdf_fonts'
+_NOTO = {
+    'ar': (f'{_PDF}/NotoSansArabic-Regular.ttf', f'{_PDF}/NotoSansArabic-Bold.ttf'),
+    'zh': (f'{_PDF}/NotoSansSC-Regular.ttf', f'{_PDF}/NotoSansSC-Regular.ttf'),
+    'ja': (f'{_PDF}/NotoSansJP-Regular.ttf', f'{_PDF}/NotoSansJP-Regular.ttf'),
+    'ko': (f'{_PDF}/NotoSansKR-Regular.ttf', f'{_PDF}/NotoSansKR-Regular.ttf'),
+    'hi': (f'{_PDF}/NotoSansDevanagari-Regular.ttf', f'{_PDF}/NotoSansDevanagari-Regular.ttf'),
+    'ru': (f'{_PDF}/NotoSans-Regular.ttf', f'{_PDF}/NotoSans-Bold.ttf'),
+}
+RTL = LANG == 'ar'
+DIR = 'rtl' if RTL else None
+NOSPACE = LANG in ('zh', 'ja')
+_LAYOUT = {'layout_engine': ImageFont.Layout.RAQM} if LANG in ('ar', 'hi') else {}
+_CHARS = set()   # senaryodaki tüm harfler (main() doldurur): yazı tipi bunları kapsamalı
+_path_cache = {}
+
+
+def _covers(path, chars):
+    try:
+        from fontTools.ttLib import TTFont
+    except ImportError:  # fontTools yoksa yalnız dil eşlemesi kullanılır
+        return True
+    cmap = TTFont(path, lazy=True).getBestCmap()
+    return all(ord(ch) in cmap for ch in chars)
+
+
+def font_path(kind):
+    """Yazı türünün bu dilde kullanılacak dosyası: senaryodaki harflerin hepsini çizebilen ilk aday."""
+    if kind in _path_cache:
+        return _path_cache[kind]
+    bold = kind in ('bold', 'xbold', 'anton', 'bebas', 'semi')
+    cands = []
+    if LANG in _NOTO:
+        cands.append(_NOTO[LANG][1 if bold else 0])
+    cands += [FONTS[kind], FONTS['xbold' if bold else 'reg'], f'{_PDF}/NotoSans-Bold.ttf' if bold else f'{_PDF}/NotoSans-Regular.ttf']
+    chars = {ch for ch in _CHARS if not ch.isspace() and ord(ch) > 0x7F and not 0x2000 <= ord(ch) <= 0x2BFF and ord(ch) < 0x1F000}
+    pick = next((c for c in cands if os.path.exists(c) and _covers(c, chars)), cands[0])
+    _path_cache[kind] = pick
+    return pick
+
 
 def F(kind, size):
     k = (kind, size)
     if k not in _fc:
-        f = ImageFont.truetype(FONTS[kind], size)
+        path = font_path(kind)
+        f = ImageFont.truetype(path, size, **_LAYOUT)
+        if path != FONTS[kind]:
+            kind = 'other'
         if kind == 'el':
             try:
                 f.set_variation_by_axes([700])
@@ -110,13 +154,24 @@ def duration(path):
     return float(out or 0)
 
 
+def tl(d, s, fnt):
+    return d.textlength(s, font=fnt, direction=DIR)
+
+
+def upper(s):
+    """Büyük harf (Türkçe/Azericede i → İ)."""
+    return s.replace('i', 'İ').upper() if LANG in ('tr', 'az') else s.upper()
+
+
 def wrap(d, text, fnt, width):
     lines = []
+    sep = '' if NOSPACE else ' '
     for para in text.split('\n'):
         cur = ''
-        for w in para.split(' '):
-            t = f'{cur} {w}'.strip()
-            if d.textlength(t, font=fnt) <= width or not cur:
+        for w in (list(para) if NOSPACE else para.split(' ')):
+            t = (cur + sep + w) if cur else w
+            # Çince/Japoncada satır başına noktalama düşmez.
+            if tl(d, t, fnt) <= width or not cur or (NOSPACE and w in '。、，．！？」』）)!?.,:;：；'):
                 cur = t
             else:
                 lines.append(cur)
@@ -257,7 +312,7 @@ def text(frame, xy, s, fnt, fill, a=1.0, anchor='la'):
     if a <= 0:
         return
     lay = Image.new('RGBA', frame.size, (0, 0, 0, 0))
-    ImageDraw.Draw(lay).text(xy, s, font=fnt, fill=fill + (round(255 * a),), anchor=anchor)
+    ImageDraw.Draw(lay).text(xy, s, font=fnt, fill=fill + (round(255 * a),), anchor=anchor, direction=DIR)
     frame.alpha_composite(lay)
 
 
@@ -265,7 +320,7 @@ def pill(frame, cx, cy, s, fnt, bg, fg=INK, a=1.0, pad=(26, 14), anchor='mm', sc
     if a <= 0:
         return (0, 0, 0, 0)
     d = ImageDraw.Draw(frame)
-    tw = d.textlength(s, font=fnt)
+    tw = tl(d, s, fnt)
     asc, desc = fnt.getmetrics()
     th = asc + desc
     w, h = tw + 2 * pad[0], th + 2 * pad[1]
@@ -273,7 +328,7 @@ def pill(frame, cx, cy, s, fnt, bg, fg=INK, a=1.0, pad=(26, 14), anchor='mm', sc
     ld = ImageDraw.Draw(lay)
     ba = bg[3] if len(bg) > 3 else 255
     ld.rounded_rectangle([0, 0, w, h], h / 2, fill=bg[:3] + (round(ba * a),))
-    ld.text((w / 2, h / 2), s, font=fnt, fill=fg + (round(255 * a),), anchor='mm')
+    ld.text((w / 2, h / 2), s, font=fnt, fill=fg + (round(255 * a),), anchor='mm', direction=DIR)
     if scale != 1.0:
         lay = lay.resize((max(1, round(lay.width * scale)), max(1, round(lay.height * scale))), Image.BILINEAR)
     x = cx - lay.width / 2 if anchor[0] == 'm' else (cx if anchor[0] == 'l' else cx - lay.width)
@@ -340,6 +395,21 @@ def words_at(sc, word):
 
 def chunks(s, max_words):
     """Alt yazı parçaları: cümle ve virgülde bölünür, uzun parça sözcük sayısıyla."""
+    if NOSPACE:
+        # Çince/Japonca: boşluk yok; noktalamada bölünür, parça en çok ~2,5 sözcük boyu karakter.
+        limit = max_words * 2 + 2
+        out, cur = [], ''
+        for part in re.split(r'(?<=[。！？；，、!?;,])', s.strip()):
+            if cur and len(cur) + len(part) > limit:
+                out.append(cur)
+                cur = ''
+            cur += part
+            while len(cur) > limit + 4:
+                out.append(cur[:limit])
+                cur = cur[limit:]
+        if cur:
+            out.append(cur)
+        return out
     out = []
     for part in re.split(r'(?<=[.!?;:])\s+', s.strip()):
         words = part.split()
@@ -404,13 +474,13 @@ def subtitle(frame, seg, t):
     lh = (66 if VERT else 48)
     y0 = base - lh * (len(lines) - 1) / 2
     for i, ln in enumerate(lines):
-        tw = d.textlength(ln, font=fnt)
+        tw = tl(d, ln, fnt)
         lay = Image.new('RGBA', frame.size, (0, 0, 0, 0))
         ld = ImageDraw.Draw(lay)
         cy = y0 + i * lh
         ld.rounded_rectangle([cx - tw / 2 - 22, cy - lh / 2 - 2, cx + tw / 2 + 22, cy + lh / 2 + 2], 14,
                              fill=(4, 8, 22, round(200 * a)))
-        ld.text((cx, cy), ln, font=fnt, fill=(255, 255, 255, round(255 * a)), anchor='mm')
+        ld.text((cx, cy), ln, font=fnt, fill=(255, 255, 255, round(255 * a)), anchor='mm', direction=DIR)
         frame.alpha_composite(lay)
 
 
@@ -431,13 +501,20 @@ def swap_time(seg):
 
 
 def screen(sc, key='ekran'):
-    """Sahnenin bu cihazdaki ekran görüntüsü (masaüstünde bilgisayar ekranı)."""
-    if PC and sc['tur'] == 'ekran':
-        return sc.get(key + '_pc')
+    """Sahnenin bu cihazdaki ekran görüntüsü (masaüstünde bilgisayar ekranı; yoksa telefon ekranı)."""
+    if PC and sc['tur'] == 'ekran' and sc.get('ekran_pc'):
+        return sc.get(key + '_pc') or sc.get(key)
     return sc.get(key)
 
 
+def phone_only(sc):
+    """Masaüstü videosunda bilgisayar ekranı olmayan sahne: telefon gösterilir."""
+    return PC and sc['tur'] == 'ekran' and not sc.get('ekran_pc')
+
+
 def device(sc, name, size):
+    if phone_only(sc):
+        return phone(name, size)
     return laptop(name, size) if (PC or sc['tur'] == 'pc') else phone(name, size)
 
 
@@ -487,7 +564,7 @@ def scene_vertical_screen(frame, seg, t):
         ch = seg.chapter
         k = ease_out(t / 0.4)
         if ch:
-            tag = f'BÖLÜM {seg.chapter_no} · {ch["baslik"].upper()}' if seg.chapter_no else ch['baslik'].upper()
+            tag = f'{bolum_no(seg.chapter_no)} · {upper(ch["baslik"])}' if seg.chapter_no else upper(ch['baslik'])
             pill(frame, W / 2, 215, tag, F('bebas', 44), (45, 212, 191, 40), fg=TEAL2, a=k, pad=(24, 8))
         d = ImageDraw.Draw(frame)
         tf = F('xbold', 64)
@@ -508,7 +585,7 @@ def scene_pc(frame, seg, t):
     ch = seg.chapter
     k = ease_out(t / 0.5)
     if ch and seg.chapter_no:
-        pill(frame, W / 2, 70, f'BÖLÜM {seg.chapter_no} · {ch["baslik"].upper()}', F('bebas', 36), (45, 212, 191, 40),
+        pill(frame, W / 2, 70, f'{bolum_no(seg.chapter_no)} · {upper(ch["baslik"])}', F('bebas', 36), (45, 212, 191, 40),
              fg=TEAL2, a=k, pad=(22, 6))
     if sc.get('manset'):
         if sc.get('rozet'):
@@ -516,7 +593,7 @@ def scene_pc(frame, seg, t):
         parts = sc['manset'].split('\n')
         fnt = F('anton', 72)
         d = ImageDraw.Draw(frame)
-        widths = [d.textlength(x, font=fnt) for x in parts]
+        widths = [tl(d, x, fnt) for x in parts]
         x = W / 2 - (sum(widths) + 30 * (len(parts) - 1)) / 2
         for i, (ln, w) in enumerate(zip(parts, widths)):
             ki = ease_out((t - 0.08 * i) / 0.5)
@@ -524,7 +601,24 @@ def scene_pc(frame, seg, t):
             x += w + 30
     else:
         text(frame, (W / 2, 140 + 20 * (1 - k)), sc.get('baslik', ''), F('xbold', 58), INK, a=k, anchor='mm')
-    draw_phone(frame, seg, t, W / 2, 150, 1120)
+    if phone_only(sc):
+        draw_phone(frame, seg, t, W / 2, 110, 790)
+    else:
+        draw_phone(frame, seg, t, W / 2, 150, 1120)
+
+
+# Yazılar (senaryodaki '_ui' ile dile göre değişir).
+UI = {
+    'bolum': 'BÖLÜM {0}',
+    'kapak_alt': 'Tanıtım ve kullanım rehberi',
+    'kapak_rozet': '15.800+ ÖZGÜN SORU',
+    'slogan': 'Oku. Çöz. Neticeyi gör.',
+    'maddeler': ['Ücretsiz indir', 'Hesap gerekmez', 'Verilerin cihazında'],
+}
+
+def bolum_no(n):
+    b = UI['bolum']
+    return b.replace('{0}', str(n)) if '{0}' in b else f'{b} {n}'
 
 
 EXAMS = ['KPSS', 'YKS', 'YDS', 'YÖKDİL', 'ALES', 'DGS', 'LGS', 'Ehliyet', 'TUS', 'DUS', 'ÖABT', 'HMGS', 'EKPSS',
@@ -541,16 +635,16 @@ def scene_cover(frame, seg, t):
         im.putalpha(im.getchannel('A').point(lambda v: round(v * a)))
         frame.alpha_composite(im, (round(W / 2 - im.width / 2), round(H * (0.30 if VERT else 0.28) - im.height / 2)))
     k2 = ease_out((t - 0.6) / 0.6)
-    text(frame, (W / 2, H * (0.30 if VERT else 0.28) + 190), 'Tanıtım ve kullanım rehberi', F('serif', 64), TEAL2, a=k2, anchor='mm')
+    text(frame, (W / 2, H * (0.30 if VERT else 0.28) + 190), UI['kapak_alt'], F('serif', 64), TEAL2, a=k2, anchor='mm')
     # Sürüm rozeti: 10.000+ özgün soru.
-    rozet(frame, W / 2, H * (0.30 if VERT else 0.28) - (230 if VERT else 190), 'SÜRÜM 1.0.1 · 10.000+ ÖZGÜN SORU', t - 0.4)
+    rozet(frame, W / 2, H * (0.30 if VERT else 0.28) - (230 if VERT else 190), UI['kapak_rozet'], t - 0.4)
     # Sınav etiketleri sırayla belirir.
     fnt = F('bold', 36)
     d = ImageDraw.Draw(frame)
     rows, cur, maxw = [], [], W - 360
     for e in EXAMS:
         test_row = cur + [e]
-        wsum = sum(d.textlength(x, font=fnt) + 70 for x in test_row)
+        wsum = sum(tl(d, x, fnt) + 70 for x in test_row)
         if wsum > maxw and cur:
             rows.append(cur)
             cur = [e]
@@ -560,7 +654,7 @@ def scene_cover(frame, seg, t):
     y = H * (0.30 if VERT else 0.28) + 300
     n = 0
     for row in rows:
-        widths = [d.textlength(x, font=fnt) + 52 for x in row]
+        widths = [tl(d, x, fnt) + 52 for x in row]
         x = W / 2 - (sum(widths) + 18 * (len(row) - 1)) / 2
         for e, w in zip(row, widths):
             a = ease_back((t - 1.0 - 0.12 * n) / 0.4)
@@ -598,9 +692,9 @@ def scene_end(frame, seg, t):
     cy = H * (0.30 if VERT else 0.27)
     frame.alpha_composite(im, (round(W / 2 - im.width / 2), round(cy - im.height / 2)))
     k2 = ease_out((t - 0.5) / 0.6)
-    text(frame, (W / 2, cy + (200 if VERT else 170) + 20 * (1 - k2)), 'Oku. Çöz. Neticeyi gör.', F('serif', 92 if VERT else 80), TEAL2,
+    text(frame, (W / 2, cy + (200 if VERT else 170) + 20 * (1 - k2)), UI['slogan'], F('serif', 92 if VERT else 80), TEAL2,
          a=k2, anchor='mm')
-    items = ['Ücretsiz indir', 'Hesap gerekmez', 'Verilerin cihazında']
+    items = UI['maddeler']
     fnt = F('bold', 44 if VERT else 38)
     if VERT:
         for i, it in enumerate(items):
@@ -611,7 +705,7 @@ def scene_end(frame, seg, t):
         ys = cy + 780
     else:
         d = ImageDraw.Draw(frame)
-        widths = [d.textlength(x, font=fnt) + 80 for x in items]
+        widths = [tl(d, x, fnt) + 80 for x in items]
         x = W / 2 - (sum(widths) + 30 * 2) / 2
         for i, (it, w) in enumerate(zip(items, widths)):
             a3 = ease_back((t - 1.0 - 0.25 * i) / 0.45)
@@ -741,6 +835,9 @@ def fmt(t):
 def main():
     global BG
     data = json.load(open(f'{HERE}/senaryo_{LANG}.json', encoding='utf-8'))
+    UI.update(data.get('_ui', {}))
+    _CHARS.update(json.dumps(data, ensure_ascii=False))
+    _CHARS.update(''.join(EXAMS) + UI['bolum'] + '0123456789')
     segs, chapters = build_segments(data)
     if LIMIT:
         over = sum(s.dur for s in segs) - LIMIT

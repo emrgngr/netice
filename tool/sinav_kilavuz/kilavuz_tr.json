@@ -1,0 +1,533 @@
+{
+ "_not": "Netice Sınav kullanım kılavuzu (Türkçe kaynak). Uygulamadaki Yardım ekranı (sinav/lib/core/guide_content.g.dart, python3 tool/sinav_kilavuz/dart_uret.py) ve 15 dilde PDF (tool/sinav_kilavuz/kilavuz_pdf.py) buradan üretilir. Çeviriler uygulamanın çeviri tablolarından gelir (sinav/assets/l10n/<dil>.json). 'video' = tool/sinav_video/senaryo_tr.json bölüm kimliği; 'ekran' = sinav/tool/ekranlar_test.dart ekran görüntüsü (sonundaki _gunduz/_gece olmadan).",
+ "bolumler": [
+  {
+   "id": "baslarken",
+   "simge": "rocket",
+   "baslik": "Başlarken ve ana sayfa",
+   "giris": "Sınavını seç, günlük hedefini koy ve her gün ana sayfadan devam et.",
+   "video": "baslarken",
+   "konular": [
+    {
+     "baslik": "İlk açılış: sınavını seç",
+     "adimlar": [
+      "Uygulamayı ilk açtığında hazırlandığın sınavı seç: KPSS, YKS, YDS, ALES, DGS, LGS, ehliyet, TUS ve daha fazlası.",
+      "Birden çok sınava hazırlanıyorsan hepsini ekleyebilirsin; aralarında ana sayfanın üstünden geçiş yaparsın.",
+      "Hesap açman gerekmez. Çalışma verilerin yalnız senin cihazında kalır."
+     ],
+     "ipucu": "Sınavlarını sonradan Profil > Sınavlarım bölümünden ekleyip çıkarabilirsin.",
+     "ekran": "tel_00_ilk_acilis"
+    },
+    {
+     "baslik": "Ana sayfa: geri sayım ve günlük hedef",
+     "adimlar": [
+      "Üstte sınavına kaç gün kaldığını görürsün. Tarihler ÖSYM'nin resmî takviminden gelir.",
+      "Günlük hedef halkası bugün kaç soru çözdüğünü gösterir; halka dolunca günün hedefi tamamdır.",
+      "Devam et düğmesi seni kaldığın konuya götürür; bugün ne çalışacağını düşünmene gerek kalmaz."
+     ],
+     "ipucu": "Günlük soru hedefini Profil > Ayarlar > Günlük soru hedefi bölümünden değiştirebilirsin.",
+     "ekran": "tel_01_ana"
+    },
+    {
+     "baslik": "Seri ve günlük 5 dakika",
+     "adimlar": [
+      "Her gün biraz çalıştıkça serin büyür.",
+      "Bir gün kaçırırsan ayda iki seri dondurma hakkın serini korur.",
+      "Zamanın azsa Günlük 5 dakika paketini aç: 1 hap bilgi, 3 soru ve 1 tekrar."
+     ],
+     "ipucu": "Paket otobüste, kuyrukta ya da ders arasında bitecek kadar kısadır.",
+     "ekran": "tel_10_gunluk_paket"
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "simge": "book",
+   "baslik": "Konu anlatımı, özet ve hap bilgi",
+   "giris": "Çalış sekmesi sınavının konu haritasıdır: anlatım, kısa özet ve hap bilgi kartları burada.",
+   "video": "calis",
+   "konular": [
+    {
+     "baslik": "Konu haritası",
+     "adimlar": [
+      "Alttaki Çalış sekmesine dokun. Dersler ve konular sırayla listelenir.",
+      "Her konuda okuma süresini, hap bilgi ve soru sayısını görürsün.",
+      "Ne kadarını tamamladığın yüzdeyle yazar; eksik kalan konular hemen göze çarpar."
+     ],
+     "ekran": "tel_02_calis"
+    },
+    {
+     "baslik": "Ayrıntılı anlatım ya da kısa özet",
+     "adimlar": [
+      "Bir konuya dokun. Konu anlatımı sekmesinde konu baştan sona, bölüm bölüm anlatılır.",
+      "İçindekilerden istediğin bölüme atla. Her bölümde çözümlü örnekler ve sınav ipucu vardır.",
+      "Tekrar için Özet sekmesini aç: konu 3–5 dakikada okunur.",
+      "Bitirince Okudum olarak işaretle; konu haritasında ilerlemen artar."
+     ],
+     "ipucu": "Sağ üstteki kulaklık simgesiyle konuyu podcast gibi dinleyebilirsin.",
+     "ekran": "tel_80_konu_anlatimi"
+    },
+    {
+     "baslik": "Hap bilgi kartları",
+     "adimlar": [
+      "Hap bilgi, sınavda en sık çıkan bilgileri soru gibi soran kartlardır.",
+      "Karta dokunup çevir ve cevabı gör.",
+      "Biliyorum ya da Tekrar et de. Bilmediğin kartlar tekrar listene eklenir ve sonra yeniden karşına çıkar."
+     ],
+     "ipucu": "Topladığın kartlar Hap koleksiyonunda birikir; parlak kartları bulmaya çalış.",
+     "ekran": "tel_04_hap_bilgi"
+    },
+    {
+     "baslik": "MEBİ ile çalış (LGS ve YKS)",
+     "adimlar": [
+      "LGS ya da üniversite sınavına hazırlanıyorsan konu sayfasında Bu konuyu MEBİ'de çalış düğmesi görünür.",
+      "Dokunduğunda konu adı kopyalanır ve Millî Eğitim Bakanlığı'nın ücretsiz platformu MEBİ açılır.",
+      "MEBİ'deki arama kutusuna yapıştırman yeterli."
+     ],
+     "ekran": "tel_84_mebi"
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "simge": "quiz",
+   "baslik": "Soru çözme ve denemeler",
+   "giris": "Konu testleri, süreli denemeler, net ve ders ders analiz.",
+   "video": "soru",
+   "konular": [
+    {
+     "baslik": "Soru çöz, çözümü hemen gör",
+     "adimlar": [
+      "Konu sayfasının sonundaki soruları aç.",
+      "Bir şık işaretlediğin anda doğru cevabı ve kısa açıklamasını görürsün.",
+      "Hatalı bulduğun bir soruyu sağ üstteki bayrakla bize bildir; bildirdiklerin Bildirdiklerim bölümünde durur."
+     ],
+     "ipucu": "Soru üzerinde karalama yapabilirsin: kalem simgesine dokun ve ekrana yaz.",
+     "ekran": "tel_05_soru"
+    },
+    {
+     "baslik": "Süreli deneme",
+     "adimlar": [
+      "Alttaki Deneme sekmesine dokun.",
+      "Karma deneme ya da ders testi seç. Süre, gerçek sınavdaki soru başına süreye göre ayarlanır.",
+      "Cevaplar deneme bitince görünür; netin otomatik hesaplanır."
+     ],
+     "ekran": "tel_07_deneme"
+    },
+    {
+     "baslik": "Sonuç ve ders ders analiz",
+     "adimlar": [
+      "Sonuç ekranında netini, başarı yüzdeni ve süreni görürsün.",
+      "Ders ders doğru, yanlış ve boş sayıların hangi derste puan kaybettiğini gösterir.",
+      "Sonucu kart olarak arkadaşlarınla ya da öğretmeninle paylaşabilirsin."
+     ],
+     "ekran": "tel_06_sonuc"
+    },
+    {
+     "baslik": "Benim sınavım",
+     "adimlar": [
+      "Menüden Benim sınavım bölümünü aç.",
+      "Yalnız yanlış yaptığın konulardan 20 soruluk sana özel bir deneme hazırlanır.",
+      "Önce birkaç test çözmen gerekir; uygulama zayıf konularını böyle öğrenir."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "simge": "notebook",
+   "baslik": "Yanlış defteri ve tekrar",
+   "giris": "Yanlış yaptığın hiçbir soru kaybolmaz.",
+   "video": "defter",
+   "konular": [
+    {
+     "baslik": "Yanlış defteri",
+     "adimlar": [
+      "Yanlış yaptığın her soru kendiliğinden yanlış defterine düşer.",
+      "Alttaki Defter sekmesinde yanlışlarını, işaretlediğin soruları ve notlarını görürsün.",
+      "Tekrar et dediğinde bu soruları yeniden çözersin; doğru bildiklerin defterden çıkar."
+     ],
+     "ipucu": "Sınavdan önceki hafta yalnız yanlış defterini bitirmek en verimli tekrardır.",
+     "ekran": "tel_08_defter"
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "simge": "calculate",
+   "baslik": "Puan hesaplama ve araçlar",
+   "giris": "Puan hesaplama, cevap kontrolü, kelime oyunları ve konu haritası.",
+   "video": "araclar",
+   "konular": [
+    {
+     "baslik": "Puan hesaplama",
+     "adimlar": [
+      "Menüden Puan hesaplama bölümünü aç.",
+      "Doğru ve yanlış sayılarını yaz ya da Son denemeden düğmesiyle son denemeni getir.",
+      "Tahmini puanını hemen görürsün. İstersen hedef puan koyarsın."
+     ],
+     "ipucu": "Puan geçmiş yılların ortalamalarına göre yaklaşık hesaplanır. Kesin puanını sınavı yapan kurum açıklar.",
+     "ekran": "tel_41_puan_hesaplama"
+    },
+    {
+     "baslik": "Cevap kontrolü",
+     "adimlar": [
+      "Sınavdan sonra cevap anahtarı yayımlanınca Cevap kontrolü bölümünü aç.",
+      "Kendi cevaplarını harf harf yaz (ör. ABDCE). Boş bıraktığın soru için tire (-) koy.",
+      "Doğru, yanlış, net ve tahmini puanın hemen hesaplanır."
+     ],
+     "ekran": "tel_42_cevap_kontrolu"
+    },
+    {
+     "baslik": "Kelime oyunları",
+     "adimlar": [
+      "YDS, YÖKDİL ve YDT gibi dil sınavlarında Kelime oyunları açılır.",
+      "Eşleştir, hızlı seçim ve okunuş oyunlarıyla akademik kelimeleri öğren.",
+      "Okunuşu dinlemek için hoparlör simgesine dokun."
+     ],
+     "ekran": "tel_46_kelime_oyunlari"
+    },
+    {
+     "baslik": "Konu haritası ve hap koleksiyonu",
+     "adimlar": [
+      "Konu haritasında her konu bir bölgedir; konuyu bitirdikçe bölgeyi fethedersin.",
+      "Hap koleksiyonunda çalıştığın kartlar birikir; nadir parlak kartları bul."
+     ],
+     "ipucu": "Tüm araçları tek sayfada görmek için menüden Tüm araçlar bölümünü aç.",
+     "ekran": "tel_45_konu_haritasi"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "simge": "ai",
+   "baslik": "Yapay zekâ yardımcıları",
+   "giris": "Yanlışını anlat, fotoğraftan soru çöz, sana özel haftalık plan al. İnternet gerekir.",
+   "video": "yz",
+   "konular": [
+    {
+     "baslik": "Yanlışımı açıkla",
+     "adimlar": [
+      "Yanlış yaptığın bir sorunun çözümünde Yanlışımı açıkla düğmesine dokun.",
+      "Yapay zekâ çözümü adım adım anlatır ve seçtiğin şıkkın neden yanlış olduğunu söyler.",
+      "Akılda kalsın diye kısa bir kural ve pekiştirme sorusu verir."
+     ],
+     "ekran": "tel_51_yanlisimi_acikla"
+    },
+    {
+     "baslik": "Fotoğraftan soru",
+     "adimlar": [
+      "Menüden Fotoğraftan soru bölümünü aç.",
+      "Çözemediğin sorunun fotoğrafını çek ya da galeriden seç.",
+      "Sorunun çözümü adım adım anlatılır."
+     ],
+     "ekran": "tel_53_fotograftan_soru"
+    },
+    {
+     "baslik": "Haftalık plan",
+     "adimlar": [
+      "Menüden Haftalık plan bölümünü aç.",
+      "Zayıf konularına ve sınavına kalan güne göre 7 günlük çalışma planı hazırlanır.",
+      "Planı her hafta yenileyebilirsin."
+     ],
+     "ipucu": "Yapay zekâ özelliklerinin aylık kullanım hakkı vardır; kalan hakkını ekranda görürsün.",
+     "ekran": "tel_52_haftalik_plan"
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "simge": "headphones",
+   "baslik": "Kütüphane ve podcast",
+   "giris": "Kendi notlarını ekle, özet çıkar, podcast olarak dinle.",
+   "video": "podcast",
+   "konular": [
+    {
+     "baslik": "Kütüphaneye not ekle",
+     "adimlar": [
+      "Menüden Kütüphane ve podcast bölümünü aç.",
+      "Ekle düğmesiyle PDF, Word ya da metin notu ekle; istersen metni yapıştır.",
+      "Özet çıkar ile notun en önemli yerleri kısa bir özete dönüşür."
+     ],
+     "ekran": "tel_30_kutuphane_podcast"
+    },
+    {
+     "baslik": "Podcast yap ve dinle",
+     "adimlar": [
+      "Bir notta ya da konuda Podcast yap de; 4, 8 ya da 15 dakikalık uzunluğu seç.",
+      "Oynatıcı o an okunan cümleyi büyük yazar.",
+      "Ekran kapalıyken de dinleme sürer; kulaklıktaki düğmeyle durdur ve devam ettir.",
+      "Hızı ayarla, uyku zamanlayıcısı kur, bölüm listesinden istediğin yere atla."
+     ],
+     "ipucu": "Podcast internet olmadan da hazırlanır. Kaldığın yerden devam eder.",
+     "ekran": "tel_31_podcast_oynatici"
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "simge": "badge",
+   "baslik": "Rozetler ve odak modu",
+   "giris": "Serini koru, rozet kazan, odaklanarak çalış.",
+   "video": "motivasyon",
+   "konular": [
+    {
+     "baslik": "Profil ve rozetler",
+     "adimlar": [
+      "Alttaki Profil sekmesinde serini, en uzun serini, çözdüğün soru sayısını ve toplam çalışma süreni görürsün.",
+      "Çalıştıkça yeni rozetler açılır.",
+      "İstersen bir takma ad ekle; hesap gerekmez."
+     ],
+     "ekran": "tel_09_profil_rozetler"
+    },
+    {
+     "baslik": "Odak modu",
+     "adimlar": [
+      "Menüden Odak modu bölümünü aç.",
+      "25, 50 ya da 90 dakikalık bir süre seç ve başlat.",
+      "Telefonu ters çevir, bildirimleri sustur. Çalıştığın süre serine ve günlük çalışmana eklenir."
+     ],
+     "ekran": "tel_13_odak"
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "simge": "duel",
+   "baslik": "Arkadaşınla düello",
+   "giris": "Aynı 10 soruyu çözün, çok doğru yapan kazansın.",
+   "video": "duello",
+   "konular": [
+    {
+     "baslik": "Düello başlat ya da koda katıl",
+     "adimlar": [
+      "Menüden Düello bölümünü aç.",
+      "Düello başlat de ve 10 soruyu çöz. Sonunda bir kod görürsün.",
+      "Kodu arkadaşına gönder. Arkadaşın Koda katıl kısmına kodu yazar ve aynı soruları çözer.",
+      "Çok doğru yapan kazanır; eşitlikte hızlı olan kazanır."
+     ],
+     "ipucu": "Düello için hesap ya da sunucu gerekmez; kod her şeyi taşır.",
+     "ekran": "tel_11_duello"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "simge": "groups",
+   "baslik": "Lig, Türkiye geneli deneme ve gruplar",
+   "giris": "Haftalık ligde yarış, Türkiye geneli denemeye katıl, sınıfınla grup kur. İnternet gerekir.",
+   "video": "topluluk",
+   "konular": [
+    {
+     "baslik": "Haftalık lig",
+     "adimlar": [
+      "Menüden Haftalık lig bölümünü aç.",
+      "30 kişilik bir ligde haftalık puanınla yarışırsın.",
+      "Hafta sonunda üst sıralardakiler bir üst lige çıkar."
+     ],
+     "ekran": "tel_61_lig"
+    },
+    {
+     "baslik": "Türkiye geneli deneme",
+     "adimlar": [
+      "Her hafta herkes aynı denemeyi çözer.",
+      "Deneme bitince gerçek sıralamanı ve yüzdelik dilimini görürsün."
+     ],
+     "ekran": "tel_62_turkiye_geneli"
+    },
+    {
+     "baslik": "Sınıf ve kurs grupları",
+     "adimlar": [
+      "Öğretmen Grup kur der ve grup kodunu öğrencilerine verir.",
+      "Öğrenciler Koda katıl ile gruba girer.",
+      "Öğretmen panosunda ödev verilir; öğrencilerin ilerlemesi tek ekranda görünür."
+     ],
+     "ipucu": "Toplulukta yalnız takma adın görünür; gerçek adın ya da telefon numaran paylaşılmaz.",
+     "ekran": "tel_63_ogretmen_panosu"
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "simge": "backpack",
+   "baslik": "Sınav günü",
+   "giris": "Sınav sabahı hiçbir şeyi unutma.",
+   "video": "sinav_gunu",
+   "konular": [
+    {
+     "baslik": "Sınav günü kontrol listesi",
+     "adimlar": [
+      "Menüden Sınav günü kontrol listesi bölümünü aç.",
+      "Kimlik, sınava giriş belgesi, sınav binası ve kalkış saati gibi maddeleri tek tek işaretle.",
+      "İşaretledikçe üstteki halka dolar."
+     ],
+     "ipucu": "Listeyi sınavdan bir gün önce akşam doldur; sabah yalnız kontrol et.",
+     "ekran": "tel_12_sinav_gunu"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "simge": "shield",
+   "baslik": "Güvenlik ve Askerî",
+   "giris": "Polis, jandarma, sahil güvenlik ve TSK sınavlarına hazırlananlar için.",
+   "video": "guvenlik",
+   "konular": [
+    {
+     "baslik": "Güvenlik merkezi",
+     "adimlar": [
+      "Menüden Güvenlik merkezi bölümünü aç.",
+      "Polis Akademisi, komiser yardımcılığı, bekçilik, Jandarma ve Sahil Güvenlik Akademisi, astsubay, uzman erbaş, Millî Savunma Üniversitesi ve diğer sınavlar burada.",
+      "Kolluk Meslek Bilgisi, Askerî Genel Bilgiler ve Mülakat dersleri de bu bölümdedir."
+     ],
+     "ekran": "tel_70_guvenlik_merkezi"
+    },
+    {
+     "baslik": "Fiziki yeterlilik kronometresi",
+     "adimlar": [
+      "Parkur ya da koşu için kronometreyi başlat ve turlarını al.",
+      "Hedef süreni gir; gelişim grafiği ilerlemeni gösterir.",
+      "Haftalık antrenman planını takip et."
+     ],
+     "ekran": "tel_72_kronometre"
+    },
+    {
+     "baslik": "Mülakat provası ve nöbet modu",
+     "adimlar": [
+      "Mülakat provasında soru sesli okunur; 30 saniye düşün, 2 dakikada cevapla, kendini 1–5 arası puanla. Ses kaydı alınmaz.",
+      "Nöbet modunda vardiya düzenini seç; izinli günlerine göre çalışma saati önerilir, nöbet arasında 5 dakikalık mini test çözersin.",
+      "Terfi ve sınav takviminde terfi, kurs ve başvuru tarihlerini hatırlatıcıyla takip et."
+     ],
+     "ekran": "tel_73_mulakat_provasi"
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "simge": "menu",
+   "baslik": "Menü, arama ve takvim",
+   "giris": "Her bölüm tek menüde; aradığını tek kutudan bul.",
+   "video": "kolay",
+   "konular": [
+    {
+     "baslik": "Menü",
+     "adimlar": [
+      "Sol üstteki menü simgesine dokun.",
+      "Uygulamanın bütün bölümleri gruplar hâlinde tek listede görünür.",
+      "Bu kılavuz da menüde, Ayarlar ve yardım grubundadır."
+     ],
+     "ekran": "tel_81_menu"
+    },
+    {
+     "baslik": "Hızlı arama",
+     "adimlar": [
+      "Ana sayfadaki arama kutusuna dokun.",
+      "Konu, hap bilgi, soru, kendi notların ya da bir özelliğin adını yaz (ör. Lozan).",
+      "Sonuca dokununca ilgili sayfa açılır. Bilgisayarda Ctrl+F (Mac'te Cmd+F) aramayı açar."
+     ],
+     "ekran": "tel_82_arama"
+    },
+    {
+     "baslik": "Resmî sınav takvimi",
+     "adimlar": [
+      "Menüden Sınav takvimi bölümünü aç.",
+      "Sınav ve başvuru tarihleri ÖSYM'nin resmî takviminden her gün güncellenir.",
+      "Başvuru hatırlatıcısı kur ya da tarihi tek dokunuşla telefonunun takvimine ekle."
+     ],
+     "ipucu": "Kendi girdiğin tarih resmî tarihin önüne geçer; tarih açıklanmamışsa tahmini tarih gösterilir.",
+     "ekran": "tel_85_resmi_takvim"
+    },
+    {
+     "baslik": "Resmî çıkmış sorular",
+     "adimlar": [
+      "Menüden Resmî çıkmış sorular bölümünü aç.",
+      "Her sınav için ÖSYM'nin ya da MEB'in kendi soru kitapçığı sayfası açılır.",
+      "Bu sorular uygulamaya kopyalanmaz; uygulamadaki sorular bizim yazdığımız özgün sorulardır."
+     ],
+     "ekran": "tel_83_cikmis_sorular"
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "simge": "gavel",
+   "baslik": "Mevzuat kartı ve yeni sürüm",
+   "giris": "Mevzuat değişince ve yeni sürüm çıkınca haberin olur.",
+   "video": "mevzuat",
+   "konular": [
+    {
+     "baslik": "Mevzuat kartı",
+     "adimlar": [
+      "Anayasa, kanun ya da yönetmelik değişince ana sayfada bir mevzuat kartı çıkar.",
+      "Kart hangi konuların etkilendiğini gösterir.",
+      "Artık geçerli olmayan sorular testlerden, denemelerden ve günlük paketten kendiliğinden kaldırılır."
+     ],
+     "ipucu": "Güncel mevzuat bölümü kanunların resmî metnini mevzuat.gov.tr'den açar.",
+     "ekran": "tel_75_mevzuat_karti"
+    },
+    {
+     "baslik": "Yeni sürüm",
+     "adimlar": [
+      "Yeni bir sürüm çıkınca ana sayfada Yeni sürüm hazır kartı görünür.",
+      "Tek dokunuşla güncellersin; verilerin olduğu gibi kalır.",
+      "Güncelledikten sonra Bu sürümde yenilikler penceresi neler değiştiğini anlatır."
+     ],
+     "ekran": "tel_76_yeni_surum_karti"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "simge": "settings",
+   "baslik": "Ayarlar, okuma ve paylaşım",
+   "giris": "Dil, görünüm, yazı boyutu, okuma ve ses ayarları; sonuç kartı ve haftalık özet.",
+   "video": "ayarlar",
+   "konular": [
+    {
+     "baslik": "Dil ve görünüm",
+     "adimlar": [
+      "Profil > Ayarlar bölümünü aç.",
+      "Dil: menüler ve düğmeler 15 dilde görünür. Ders içerikleri Türkiye'deki sınavlara ait olduğu için Türkçedir.",
+      "Görünüm: Otomatik, Sistem, Gündüz ya da Gece. Otomatik görünüm akşam geceye, sabah gündüze geçer.",
+      "Yazı boyutunu kaydırarak büyüt ya da küçült."
+     ],
+     "ekran": "tel_09_profil_rozetler"
+    },
+    {
+     "baslik": "Okuma ve ses",
+     "adimlar": [
+      "Menüden Okuma ve ses bölümünü aç.",
+      "Okumayı kolaylaştıran yazı tiplerinden birini seç; yazı boyutunu ve satır aralığını ayarla.",
+      "Sesli okuma hızını seç; açılış ekranını ve açılış sesini değiştir ya da kapat."
+     ],
+     "ekran": "tel_49_okuma_ses"
+    },
+    {
+     "baslik": "Sonuç kartı ve haftalık özet",
+     "adimlar": [
+      "Deneme sonucunda Paylaş de; sonucun şık bir kart olarak hazırlanır.",
+      "Menüden Haftalık özet bölümünü aç; haftanı veline ya da öğretmenine gönder.",
+      "Seri kartıyla serini sosyal medyada paylaş."
+     ],
+     "ipucu": "Sorun ya da önerin için menüden Bize yaz: info@neticeoptik.com",
+     "ekran": "tel_48_haftalik_ozet"
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {"k": "Genel", "s": "Netice Sınav ücretli mi?", "c": "Hayır. Uygulama ücretsiz indirilir; konular, sorular ve denemeler ücretsizdir."},
+  {"k": "Genel", "s": "Hesap açmam gerekiyor mu?", "c": "Hayır. Hesap gerekmez. Çalışma verilerin yalnız senin cihazında tutulur."},
+  {"k": "Genel", "s": "Hangi cihazlarda çalışır?", "c": "Android telefon ve tablet, iPhone ve iPad, Windows bilgisayar ve Mac."},
+  {"k": "Genel", "s": "İnternet gerekir mi?", "c": "Konular, sorular, denemeler ve podcast internetsiz çalışır. Yapay zekâ özellikleri, lig, Türkiye geneli deneme, gruplar ve videolar için internet gerekir."},
+  {"k": "Çalışma", "s": "Sorular nereden geliyor?", "c": "Sorular bizim yazdığımız özgün sorulardır; resmî kaynaklara dayanır ve denetlenir. ÖSYM ve MEB'in çıkmış soruları kopyalanmaz, kendi sayfalarında açılır."},
+  {"k": "Çalışma", "s": "Hatalı bir soru buldum, ne yapmalıyım?", "c": "Sorunun sağ üstündeki bayrağa dokun ve kısaca yaz. Bildirdiklerin Bildirdiklerim bölümünde görünür."},
+  {"k": "Çalışma", "s": "Sınav tarihim değişti, nasıl düzeltirim?", "c": "Profil > Sınavlarım bölümünde sınav tarihine dokun ve yeni tarihi seç. Kendi girdiğin tarih resmî tarihin önüne geçer."},
+  {"k": "Çalışma", "s": "Birden fazla sınava hazırlanabilir miyim?", "c": "Evet. Profil > Sınavlarım bölümünden istediğin kadar sınav ekle; ana sayfanın üstünden aralarında geçiş yap."},
+  {"k": "Ayarlar", "s": "Uygulamanın dilini nasıl değiştiririm?", "c": "Profil > Ayarlar > Dil. Menüler 15 dilde görünür; ders içerikleri Türkçedir."},
+  {"k": "Ayarlar", "s": "Yazılar küçük, nasıl büyütürüm?", "c": "Profil > Ayarlar > Yazı boyutu ya da menüden Okuma ve ses."},
+  {"k": "Ayarlar", "s": "Gece görünümünü nasıl açarım?", "c": "Profil > Ayarlar > Görünüm bölümünden Gece'yi seç. Otomatik seçilirse akşam kendiliğinden gece görünümüne geçer."},
+  {"k": "Destek", "s": "Videoları ve kılavuzu paylaşabilir miyim?", "c": "Evet. Kılavuz bölümlerindeki Videoyu paylaş düğmesiyle videoyu, Kılavuzu paylaş düğmesiyle PDF'i WhatsApp, Instagram ya da e-postayla gönderebilirsin."},
+  {"k": "Destek", "s": "Size nasıl ulaşırım?", "c": "Menüden Bize yaz bölümüne dokun ya da info@neticeoptik.com adresine e-posta gönder."}
+ ]
+}

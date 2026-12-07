@@ -40,9 +40,13 @@ def api(path, body=None):
             if e.code not in (429, 500, 502, 503, 504) or attempt == 7:
                 # 401 çoğunlukla kredi bitti (quota_exceeded) demektir; nedeni yazdır.
                 try:
-                    print('ElevenLabs yanıtı:', e.read().decode()[:400])
+                    body = e.read().decode()[:400]
                 except Exception:  # noqa: BLE001
-                    pass
+                    body = ''
+                print('ElevenLabs yanıtı:', body)
+                # Kredi bitti: 3 koduyla çıkılır (iş akışı sesli videoyu atlar ya da sessiz üretir).
+                if 'quota_exceeded' in body:
+                    sys.exit(3)
                 raise
             wait = 5 * (attempt + 1)
             print(f'ElevenLabs {e.code}, {wait} sn sonra yeniden deneniyor')
@@ -66,8 +70,9 @@ def main(lang):
         # Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py): kısa + bölüm bölüm.
         d = json.load(open(f'tool/sinav_video/senaryo_{lang}.json', encoding='utf-8'))
         scenes = d['kisa'] + [s for b in d['bolumler'] for s in b['sahneler']]
+        # Türkçe sesler 'sinav-sesleri'nde; diğer diller ayrı sürümlerde (bir sürümde en çok 1000 dosya).
         produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in scenes],
-                release='sinav-sesleri', check_credit=True)
+                release='sinav-sesleri' if lang == 'tr' else f'sinav-sesleri-{lang}', check_credit=True)
         return
     if '--akademi' in sys.argv:
         # Netice Akademi (tool/video/akademi.py): uzun eğitim videosu.

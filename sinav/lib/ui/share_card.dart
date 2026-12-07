@@ -268,11 +268,11 @@ class _Card extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 4),
                 child: Column(mainAxisAlignment: MainAxisAlignment.end, children: [
                   Container(
-                    height: 6 + 84 * w[i].answered / maxA,
+                    height: 6 + 74 * w[i].answered / maxA,
                     decoration: BoxDecoration(color: w[i].active ? c.acc2 : Colors.white.withValues(alpha: .15), borderRadius: BorderRadius.circular(6)),
                   ),
                   const SizedBox(height: 6),
-                  Text(names[now.subtract(Duration(days: 6 - i)).weekday - 1], style: TextStyle(color: Colors.white.withValues(alpha: .7), fontSize: 11, fontWeight: FontWeight.w700)),
+                  Text(names[now.subtract(Duration(days: 6 - i)).weekday - 1], maxLines: 1, overflow: TextOverflow.clip, style: TextStyle(color: Colors.white.withValues(alpha: .7), fontSize: 11, fontWeight: FontWeight.w700)),
                 ]),
               ),
             ),

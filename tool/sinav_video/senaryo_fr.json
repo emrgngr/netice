@@ -1,0 +1,1684 @@
+{
+ "_not": "OTOMATİK ÇEVİRİ (French): python3 tool/sinav_video/senaryo_cevir.py fr. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
+ "_ui": {
+  "bolum": "PARTIE {0}",
+  "kapak_alt": "Présentation et guide d'utilisation",
+  "kapak_rozet": "15 800+ QUESTIONS ORIGINALES",
+  "slogan": "Lis. Résous. Vois ton résultat.",
+  "maddeler": [
+   "Téléchargement gratuit",
+   "Aucun compte requis",
+   "Données sur ton appareil"
+  ],
+  "_kaynak": "b4625907ed"
+ },
+ "kisa": [
+  {
+   "id": "k_kanca",
+   "tur": "ekran",
+   "ekran": "tel_00_ilk_acilis",
+   "manset": "15 800+ QUESTIONS.\nTOUS LES EXAMENS.",
+   "metin": "Plus de quinze mille huit cents questions, trois cent quarante-cinq sujets ; tous les examens dans une seule application : Netice Sınav.",
+   "isaretler": [
+    {
+     "kutu": [
+      18,
+      344,
+      372,
+      570
+     ],
+     "kelime": "une seule application",
+     "yazi": "Tout en un",
+     "kutu_pc": [
+      396,
+      340,
+      970,
+      570
+     ]
+    }
+   ],
+   "ekran_pc": "pc_00_ilk_acilis",
+   "rozet": "NOUVELLE VERSION 1.0.7",
+   "_kaynak": "fb5111c78f"
+  },
+  {
+   "id": "k_ozet",
+   "tur": "ekran",
+   "ekran": "tel_80_konu_anlatimi",
+   "ekran2": "tel_04_hap_bilgi",
+   "manset": "EXPLICATIONS DÉTAILLÉES\nET FICHES CLÉS",
+   "metin": "Pour chaque sujet, des explications détaillées avec exemples corrigés, et une révision rapide grâce aux fiches clés tombées à l'examen.",
+   "isaretler": [
+    {
+     "kutu": [
+      12,
+      410,
+      380,
+      830
+     ],
+     "kelime": "détaillées",
+     "yazi": "Exemples corrigés",
+     "kutu_pc": [
+      316,
+      456,
+      1050,
+      680
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      140,
+      370,
+      738
+     ],
+     "kelime": "fiches clés",
+     "yazi": "Tombe à l'examen !",
+     "ekran2": true,
+     "kutu_pc": [
+      424,
+      136,
+      942,
+      750
+     ]
+    }
+   ],
+   "ekran_pc": "pc_80_konu_anlatimi",
+   "ekran2_pc": "pc_04_hap_bilgi",
+   "_kaynak": "81c3e48973"
+  },
+  {
+   "id": "k_deneme",
+   "tur": "ekran",
+   "ekran": "tel_06_sonuc",
+   "manset": "TON NET\nIMMÉDIAT",
+   "metin": "Fais ton examen blanc : ton net s'affiche aussitôt, et tes erreurs vont dans ton carnet.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      88,
+      372,
+      302
+     ],
+     "kelime": "ton net",
+     "yazi": "Net et réussite",
+     "kutu_pc": [
+      320,
+      64,
+      1046,
+      216
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      272,
+      372,
+      358
+     ],
+     "kelime": "tes erreurs",
+     "yazi": "Direct au carnet",
+     "kutu_pc": [
+      564,
+      232,
+      802,
+      320
+     ]
+    }
+   ],
+   "ekran_pc": "pc_06_sonuc",
+   "_kaynak": "378ac0c1b6"
+  },
+  {
+   "id": "k_guvenlik",
+   "tur": "ekran",
+   "ekran": "tel_70_guvenlik_merkezi",
+   "ekran2": "tel_72_kronometre",
+   "ekran_pc": "pc_70_guvenlik_merkezi",
+   "ekran2_pc": "pc_72_kronometre",
+   "manset": "CANDIDATS POLICE,\nGENDARMERIE, ARMÉE",
+   "rozet": "NOUVELLE SECTION",
+   "metin": "Une nouvelle section pour les candidats à la police, à la gendarmerie et à l'armée : chronomètre, entraînement à l'entretien.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      90,
+      374,
+      272
+     ],
+     "kelime": "police",
+     "yazi": "Forces de l'ordre et armée",
+     "kutu_pc": [
+      207,
+      62,
+      1154,
+      161
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      148,
+      374,
+      394
+     ],
+     "kelime": "chronomètre",
+     "yazi": "Chrono du parcours",
+     "ekran2": true,
+     "kutu_pc": [
+      316,
+      124,
+      1044,
+      362
+     ]
+    }
+   ],
+   "_kaynak": "3eabc79e45"
+  },
+  {
+   "id": "k_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_75_mevzuat_karti",
+   "ekran_pc": "pc_75_mevzuat_karti",
+   "manset": "LA MEVZUAT CHANGE ?\nTU ES PRÉVENU.",
+   "rozet": "NOUVEAU",
+   "metin": "Quand la mevzuat change, une carte apparaît et les questions périmées disparaissent toutes seules.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      94,
+      374,
+      382
+     ],
+     "kelime": "carte",
+     "yazi": "Carte mevzuat",
+     "kutu_pc": [
+      275,
+      95,
+      838,
+      308
+     ]
+    }
+   ],
+   "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_kapanis",
+   "tur": "kapanis",
+   "metin": "Sur Android, iPhone, Windows et Mac ; sans compte, gratuit.",
+   "_kaynak": "4dab61d3ac"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "giris",
+   "baslik": "Qu'est-ce que Netice Sınav ?",
+   "_kaynak": "ee01cbccc8",
+   "sahneler": [
+    {
+     "id": "d_kapak",
+     "tur": "kapak",
+     "metin": "Bienvenue sur Netice Sınav. Dans cette vidéo, tu vas découvrir l'application de A à Z, section par section. Du KPSS, l'examen de la fonction publique, au LGS, l'examen d'entrée au lycée, du YDS, le test de niveau en langues étrangères, jusqu'aux examens de la police et de l'armée : avec plus de quinze mille huit cents questions originales, tout ce qu'il te faut pour te préparer est dans une seule application.",
+     "_kaynak": "114e9c3d31"
+    },
+    {
+     "id": "d_vaat",
+     "tur": "ekran",
+     "ekran": "tel_00_ilk_acilis",
+     "baslik": "Lis. Résous. Vois ton résultat.",
+     "maddeler": [
+      "Résumés de 3 à 5 minutes",
+      "Fiches clés tombées à l'examen",
+      "Examens blancs chronométrés",
+      "Sans compte, données sur ton appareil"
+     ],
+     "metin": "L'idée de l'application est simple : lis un court résumé, résous des questions, vois le résultat tout de suite. En plus, pas besoin de créer de compte ; tes données d'étude restent uniquement sur ton appareil.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        344,
+        372,
+        570
+       ],
+       "kelime": "court résumé",
+       "yazi": "Quatre atouts",
+       "kutu_pc": [
+        396,
+        340,
+        970,
+        570
+       ]
+      }
+     ],
+     "ekran_pc": "pc_00_ilk_acilis",
+     "_kaynak": "a2ac076c41"
+    },
+    {
+     "id": "d_bilgisayar",
+     "tur": "pc",
+     "ekran": "pc_01_ana",
+     "baslik": "Sur téléphone et ordinateur",
+     "metin": "Netice Sınav fonctionne sur téléphone Android, iPhone, Windows et Mac. Sur grand écran, tout s'affiche confortablement sur deux colonnes.",
+     "_kaynak": "84db8b8db6"
+    }
+   ]
+  },
+  {
+   "id": "baslarken",
+   "baslik": "Premiers pas et accueil",
+   "_kaynak": "b09f030cf4",
+   "sahneler": [
+    {
+     "id": "d_ana",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Plus que combien de jours ?",
+     "maddeler": [
+      "Choisis ton examen : KPSS, YKS, YDS, ALES, DGS, LGS, permis, TUS…",
+      "Compte à rebours et anneau d'objectif",
+      "Ton programme du jour est prêt"
+     ],
+     "metin": "Au premier lancement, tu choisis l'examen que tu prépares. Sur l'accueil, tu vois combien de jours il te reste et ton anneau d'objectif quotidien. Ce que tu dois travailler aujourd'hui est déjà prêt ; il te suffit d'appuyer sur Continuer.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        374,
+        302
+       ],
+       "kelime": "combien de jours",
+       "yazi": "Compte à rebours + objectif",
+       "kutu_pc": [
+        292,
+        96,
+        856,
+        296
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "daf7db3eae"
+    },
+    {
+     "id": "d_seri",
+     "tur": "ekran",
+     "ekran": "tel_01_ana",
+     "baslik": "Série et pack de 5 minutes",
+     "maddeler": [
+      "Étudie chaque jour, ta série grandit",
+      "2 gels par mois",
+      "Peu de temps : pack de 5 minutes"
+     ],
+     "metin": "Plus tu étudies chaque jour, plus ta série grandit. Si tu rates un jour, tu as deux gels de série par mois pour la protéger. Si tu manques de temps, valide ta journée avec le pack quotidien de cinq minutes.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        196,
+        445
+       ],
+       "kelime": "ta série",
+       "yazi": "Série",
+       "kutu_pc": [
+        292,
+        316,
+        568,
+        450
+       ]
+      },
+      {
+       "kutu": [
+        196,
+        330,
+        374,
+        445
+       ],
+       "kelime": "cinq minutes",
+       "yazi": "Pack 5 min",
+       "kutu_pc": [
+        582,
+        316,
+        856,
+        450
+       ]
+      }
+     ],
+     "ekran_pc": "pc_01_ana",
+     "_kaynak": "99054b953c"
+    },
+    {
+     "id": "d_paket",
+     "tur": "ekran",
+     "ekran": "tel_10_gunluk_paket",
+     "baslik": "Le pack du jour",
+     "maddeler": [
+      "1 fiche clé",
+      "3 questions, correction immédiate",
+      "1 révision"
+     ],
+     "metin": "Le pack quotidien te propose dans l'ordre une fiche clé, trois questions et une révision. Tu le termines facilement dans le bus, dans une file d'attente ou entre deux cours.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        166,
+        374,
+        436
+       ],
+       "kelime": "dans l'ordre",
+       "yazi": "5 minutes en tout",
+       "kutu_pc": [
+        420,
+        164,
+        946,
+        424
+       ]
+      }
+     ],
+     "ekran_pc": "pc_10_gunluk_paket",
+     "_kaynak": "46be4e4f9d"
+    }
+   ]
+  },
+  {
+   "id": "calis",
+   "baslik": "Cours, résumé et hap bilgi",
+   "_kaynak": "df09d0b7a5",
+   "sahneler": [
+    {
+     "id": "d_harita",
+     "tur": "ekran",
+     "ekran": "tel_02_calis",
+     "baslik": "La carte des sujets",
+     "maddeler": [
+      "Matières et sujets classés",
+      "Temps de lecture, fiches et questions par sujet",
+      "Ton avancement en pourcentage"
+     ],
+     "metin": "L'onglet Étudier est la carte des sujets de ton examen. Pour chaque sujet, tu vois le temps de lecture, le nombre de fiches clés et de questions, et ton avancement en pourcentage.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        228,
+        374,
+        300
+       ],
+       "kelime": "en pourcentage",
+       "yazi": "Ta progression",
+       "kutu_pc": [
+        444,
+        218,
+        1170,
+        298
+       ]
+      }
+     ],
+     "ekran_pc": "pc_02_konu",
+     "_kaynak": "408a60d9ea"
+    },
+    {
+     "id": "d_lgs",
+     "tur": "ekran",
+     "ekran": "tel_78_lgs_dersler",
+     "ekran_pc": "pc_78_lgs_dersler",
+     "baslik": "345 sujets, plus de 15 800 questions",
+     "maddeler": [
+      "Plus de 15 800 questions originales sur 345 sujets",
+      "Enseignement : examen d'entrée à l'Académie et 25 matières",
+      "LGS : Sciences, Histoire de la Révolution, Culture religieuse",
+      "23 langues à l'examen de langues"
+     ],
+     "metin": "La banque de questions dépasse quinze mille huit cents ; les trois cent quarante-cinq sujets ont tous des questions. Pour le LGS, il y a les Sciences, l'Histoire de la Révolution et la Culture religieuse ; pour les futurs enseignants, l'examen d'entrée à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires. Le test de langues YDS propose vingt-trois langues.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        180,
+        374,
+        480
+       ],
+       "kelime": "Sciences",
+       "yazi": "Nouveau : Sciences",
+       "kutu_pc": [
+        440,
+        160,
+        1172,
+        560
+       ]
+      }
+     ],
+     "_kaynak": "1c4ee7e6c5"
+    },
+    {
+     "id": "d_ozet",
+     "tur": "ekran",
+     "ekran": "tel_03_konu_ozeti",
+     "baslik": "Court résumé ou explication détaillée",
+     "maddeler": [
+      "Court résumé : révision en 3 à 5 minutes",
+      "Marque comme lu",
+      "Écoute-le si tu veux"
+     ],
+     "metin": "Pour chaque sujet, tu as deux options : l'explication détaillée ou un court résumé qui se lit en trois à cinq minutes. Quand tu as lu, le sujet est marqué. Avec l'icône de casque en haut à droite, tu peux écouter le sujet comme un podcast.",
+     "isaretler": [
+      {
+       "kutu": [
+        14,
+        124,
+        330,
+        156
+       ],
+       "kelime": "trois",
+       "yazi": "Temps de lecture",
+       "kutu_pc": [
+        336,
+        116,
+        586,
+        138
+       ]
+      },
+      {
+       "kutu": [
+        338,
+        36,
+        384,
+        72
+       ],
+       "kelime": "casque",
+       "yazi": "Écouter",
+       "kutu_pc": [
+        1330,
+        20,
+        1366,
+        54
+       ]
+      }
+     ],
+     "ekran_pc": "pc_03_konu_ozeti",
+     "_kaynak": "8e726fb8dd"
+    },
+    {
+     "id": "d_anlatim",
+     "tur": "ekran",
+     "ekran": "tel_80_konu_anlatimi",
+     "ekran_pc": "pc_80_konu_anlatimi",
+     "baslik": "Explication détaillée du sujet",
+     "maddeler": [
+      "Un cours rigoureux mais simple sur les 345 sujets",
+      "Nombreux exemples corrigés, types de questions variés",
+      "Conseil d'examen à la fin de chaque section"
+     ],
+     "metin": "Dans l'onglet Cours, chaque sujet est expliqué de bout en bout, section par section. Depuis le sommaire, tu sautes à la section de ton choix. Chaque section contient des exemples corrigés et différents types de questions ; le conseil d'examen en fin de section t'explique comment le sujet est posé à l'examen.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        410,
+        380,
+        830
+       ],
+       "kelime": "exemples corrigés",
+       "yazi": "Exemples corrigés",
+       "kutu_pc": [
+        316,
+        456,
+        1050,
+        680
+       ]
+      }
+     ],
+     "_kaynak": "ab6af1a1b6"
+    },
+    {
+     "id": "d_mebi",
+     "tur": "ekran",
+     "ekran": "tel_84_mebi",
+     "ekran_pc": "pc_84_mebi",
+     "baslik": "Étudier ce sujet sur MEBİ",
+     "maddeler": [
+      "Pour les sujets du LGS et de l'examen universitaire",
+      "Le nom du sujet est copié, MEBİ s'ouvre",
+      "Plateforme gratuite du ministère de l'Éducation"
+     ],
+     "metin": "Si tu prépares le LGS ou l'examen universitaire, le bouton Étudier ce sujet sur MEBİ apparaît sur la page du sujet. Quand tu appuies, le nom du sujet est copié et MEBİ, la plateforme gratuite du ministère de l'Éducation, s'ouvre ; il te suffit de le coller dans la barre de recherche.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        168,
+        233,
+        207
+       ],
+       "kelime": "bouton",
+       "yazi": "Raccourci MEBİ",
+       "kutu_pc": [
+        316,
+        142,
+        536,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "1d2249b7d9"
+    },
+    {
+     "id": "d_hap",
+     "tur": "ekran",
+     "ekran": "tel_04_hap_bilgi",
+     "baslik": "Fiches clés",
+     "maddeler": [
+      "Les infos d'examen, carte par carte",
+      "Retourne, vois la réponse",
+      "Ce que tu ne sais pas va dans ta liste de révision"
+     ],
+     "metin": "Les fiches clés te posent comme des questions les infos les plus fréquentes à l'examen. Tu retournes la carte pour voir la réponse. Tu dis Je sais ou Réviser ; les cartes que tu ne connais pas sont ajoutées à ta liste de révision.",
+     "isaretler": [
+      {
+       "kutu": [
+        18,
+        140,
+        370,
+        738
+       ],
+       "kelime": "retournes la carte",
+       "yazi": "Touche, retourne",
+       "kutu_pc": [
+        424,
+        136,
+        942,
+        750
+       ]
+      }
+     ],
+     "ekran_pc": "pc_04_hap_bilgi",
+     "_kaynak": "502f06af7d"
+    }
+   ]
+  },
+  {
+   "id": "soru",
+   "baslik": "Questions et examens blancs",
+   "_kaynak": "44c80d55cb",
+   "sahneler": [
+    {
+     "id": "d_soru",
+     "tur": "ekran",
+     "ekran": "tel_05_soru",
+     "baslik": "Résous, vois la correction aussitôt",
+     "maddeler": [
+      "Bonne réponse et courte explication",
+      "Compteur de temps",
+      "Signale une question erronée d'un geste"
+     ],
+     "metin": "Dans les questions de fin de sujet, dès que tu réponds, tu vois la bonne réponse et sa courte explication. Si une question te semble erronée, signale-la-nous avec le drapeau en haut à droite.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        482,
+        372,
+        552
+       ],
+       "kelime": "bonne réponse",
+       "yazi": "Bonne réponse",
+       "kutu_pc": [
+        336,
+        420,
+        1062,
+        480
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        636,
+        372,
+        740
+       ],
+       "kelime": "explication",
+       "yazi": "Correction",
+       "kutu_pc": [
+        336,
+        564,
+        1062,
+        660
+       ]
+      }
+     ],
+     "ekran_pc": "pc_05_soru",
+     "_kaynak": "93264b35e2"
+    },
+    {
+     "id": "d_deneme",
+     "tur": "ekran",
+     "ekran": "tel_07_deneme",
+     "baslik": "Examens blancs chronométrés",
+     "maddeler": [
+      "Examens mixtes et tests par matière",
+      "Temps au rythme du vrai examen",
+      "Net calculé automatiquement"
+     ],
+     "metin": "L'onglet Examen blanc contient des examens mixtes et des tests par matière. Le temps est réglé selon le temps par question du vrai examen ; les réponses s'affichent à la fin et ton net est calculé automatiquement.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        370,
+        298
+       ],
+       "kelime": "temps",
+       "yazi": "Rythme réel",
+       "kutu_pc": [
+        460,
+        64,
+        1186,
+        256
+       ]
+      }
+     ],
+     "ekran_pc": "pc_07_deneme",
+     "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sonuc",
+     "tur": "ekran",
+     "ekran": "tel_06_sonuc",
+     "baslik": "Résultat et analyse par matière",
+     "maddeler": [
+      "Net, pourcentage de réussite, durée",
+      "Par matière : justes, fausses, vides",
+      "Partager le résultat"
+     ],
+     "metin": "Sur l'écran de résultat, tu vois ton net, ton pourcentage de réussite et ta durée. Grâce à l'analyse matière par matière, tu sais tout de suite dans quelle matière tu perds des points. Si tu veux, tu partages ton résultat avec tes amis.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        302
+       ],
+       "kelime": "ton net",
+       "yazi": "Net",
+       "kutu_pc": [
+        320,
+        64,
+        1046,
+        216
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        445,
+        372,
+        545
+       ],
+       "kelime": "matière",
+       "yazi": "Par matière",
+       "kutu_pc": [
+        318,
+        368,
+        1048,
+        504
+       ]
+      }
+     ],
+     "ekran_pc": "pc_06_sonuc",
+     "_kaynak": "a53c34fc01"
+    }
+   ]
+  },
+  {
+   "id": "defter",
+   "baslik": "Carnet d'erreurs et révision",
+   "_kaynak": "d8703a46f1",
+   "sahneler": [
+    {
+     "id": "d_defter",
+     "tur": "ekran",
+     "ekran": "tel_08_defter",
+     "baslik": "Tes erreurs ne se perdent pas",
+     "maddeler": [
+      "Tes questions ratées vont seules dans le carnet",
+      "Refais-les avec « Révise »",
+      "Celles que tu maîtrises sortent du carnet"
+     ],
+     "metin": "Chaque question que tu rates tombe automatiquement dans ton carnet d'erreurs. Quand tu appuies sur « Révise », tu refais ces questions ; celles que tu maîtrises sortent du carnet. Comme ça, tu arrives à l'examen sans lacune.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        88,
+        196,
+        245
+       ],
+       "kelime": "rates",
+       "yazi": "Erreurs",
+       "kutu_pc": [
+        444,
+        74,
+        804,
+        230
+       ]
+      },
+      {
+       "kutu": [
+        200,
+        88,
+        372,
+        245
+       ],
+       "kelime": "Révise",
+       "yazi": "Cartes de révision",
+       "kutu_pc": [
+        810,
+        74,
+        1170,
+        230
+       ]
+      }
+     ],
+     "ekran_pc": "pc_08_defter",
+     "_kaynak": "2f1d8d7395"
+    }
+   ]
+  },
+  {
+   "id": "podcast",
+   "baslik": "Bibliothèque et podcast",
+   "_kaynak": "c2a679bef4",
+   "sahneler": [
+    {
+     "id": "d_kutuphane",
+     "tur": "ekran",
+     "ekran": "tel_30_kutuphane_podcast",
+     "baslik": "Tes notes en podcast",
+     "maddeler": [
+      "Ajoute une note PDF, Word ou texte",
+      "Les passages clés sont résumés",
+      "Épisode de 4, 8 ou 15 minutes"
+     ],
+     "metin": "Tu peux ajouter tes propres notes de cours à la bibliothèque : un PDF, un Word ou un texte collé. Quand tu appuies sur « Créer un podcast », l'application résume les passages les plus importants et les transforme en épisode audio de quatre, huit ou quinze minutes. Pas besoin d'internet.",
+     "isaretler": [
+      {
+       "kutu": [
+        200,
+        698,
+        358,
+        750
+       ],
+       "kelime": "podcast",
+       "yazi": "Un seul toucher",
+       "kutu_pc": [
+        854,
+        610,
+        1010,
+        660
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        306,
+        372,
+        530
+       ],
+       "kelime": "quatre",
+       "yazi": "Mes podcasts",
+       "kutu_pc": [
+        340,
+        250,
+        1026,
+        430
+       ]
+      }
+     ],
+     "ekran_pc": "pc_30_kutuphane_podcast",
+     "_kaynak": "0748a9e007"
+    },
+    {
+     "id": "d_oynatici",
+     "tur": "ekran",
+     "ekran": "tel_31_podcast_oynatici",
+     "baslik": "Au casque, où tu veux",
+     "maddeler": [
+      "Joue aussi écran éteint",
+      "Pause et reprise avec le bouton du casque",
+      "Vitesse, minuterie, narration à deux voix",
+      "Reprise là où tu t'es arrêté"
+     ],
+     "metin": "Le lecteur affiche en grand la phrase lue à cet instant. Même écran éteint, l'écoute continue ; avec le bouton des écouteurs, tu mets en pause et tu reprends. Tu peux régler la vitesse, programmer une minuterie de sommeil et sauter où tu veux grâce à la liste des épisodes.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        430
+       ],
+       "kelime": "phrase",
+       "yazi": "Phrase lue",
+       "kutu_pc": [
+        156,
+        80,
+        768,
+        426
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        456,
+        372,
+        548
+       ],
+       "kelime": "vitesse",
+       "yazi": "Vitesse et sommeil",
+       "kutu_pc": [
+        156,
+        446,
+        666,
+        488
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        606,
+        372,
+        844
+       ],
+       "kelime": "épisodes",
+       "yazi": "Saute où tu veux",
+       "kutu_pc": [
+        792,
+        88,
+        1210,
+        622
+       ]
+      }
+     ],
+     "ekran_pc": "pc_31_podcast_oynatici",
+     "_kaynak": "5c281b5958"
+    },
+    {
+     "id": "d_podcast_pc",
+     "tur": "pc",
+     "ekran": "pc_31_podcast_oynatici",
+     "baslik": "Écoute aussi sur ordinateur",
+     "metin": "Tu peux écouter les mêmes podcasts sur ordinateur ; sur le grand écran, la liste des épisodes reste sur le côté.",
+     "_kaynak": "d320f8ea93"
+    }
+   ]
+  },
+  {
+   "id": "motivasyon",
+   "baslik": "Badges et mode concentration",
+   "_kaynak": "08754f2d91",
+   "sahneler": [
+    {
+     "id": "d_rozet",
+     "tur": "ekran",
+     "ekran": "tel_09_profil_rozetler",
+     "baslik": "Motivé par les badges",
+     "maddeler": [
+      "Badges de série, de questions et de temps",
+      "Ta plus longue série et ton travail total",
+      "Profil sans compte"
+     ],
+     "metin": "Dans ton profil, tu vois ta série, ta plus longue série, ton nombre de questions résolues et ton temps total de travail. Plus tu travailles, plus de nouveaux badges se débloquent, et chaque badge te porte vers le suivant.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        205,
+        372,
+        290
+       ],
+       "kelime": "ta série",
+       "yazi": "Tes statistiques",
+       "kutu_pc": [
+        460,
+        180,
+        1186,
+        286
+       ]
+      },
+      {
+       "kutu": [
+        12,
+        328,
+        376,
+        752
+       ],
+       "kelime": "badges",
+       "yazi": "55 badges",
+       "kutu_pc": [
+        460,
+        344,
+        1186,
+        816
+       ]
+      }
+     ],
+     "ekran_pc": "pc_09_profil_rozetler",
+     "_kaynak": "ac9f487312"
+    },
+    {
+     "id": "d_odak",
+     "tur": "ekran",
+     "ekran": "tel_13_odak",
+     "baslik": "Mode concentration",
+     "maddeler": [
+      "25, 50 ou 90 minutes",
+      "Retourne le téléphone, coupe les notifications",
+      "Le temps s'ajoute à la série"
+     ],
+     "metin": "En mode concentration, tu lances une session de travail de vingt-cinq, cinquante ou quatre-vingt-dix minutes. Tu retournes le téléphone et tu coupes les notifications ; le temps travaillé s'ajoute à ta série et à ton travail du jour.",
+     "isaretler": [
+      {
+       "kutu": [
+        62,
+        252,
+        326,
+        516
+       ],
+       "kelime": "travail",
+       "yazi": "Minuteur de concentration",
+       "kutu_pc": [
+        570,
+        236,
+        828,
+        496
+       ]
+      }
+     ],
+     "ekran_pc": "pc_13_odak",
+     "_kaynak": "30043b6097"
+    }
+   ]
+  },
+  {
+   "id": "duello",
+   "baslik": "Duel avec ton ami",
+   "_kaynak": "44fae771e1",
+   "sahneler": [
+    {
+     "id": "d_duello",
+     "tur": "ekran",
+     "ekran": "tel_11_duello",
+     "baslik": "Duel de 10 questions",
+     "maddeler": [
+      "Vous résolvez tous les deux les mêmes 10 questions",
+      "Le plus de bonnes réponses gagne",
+      "En cas d'égalité, le plus rapide",
+      "Ni compte ni serveur : rejoins avec un code"
+     ],
+     "metin": "Dans le duel, ton ami et toi résolvez les mêmes dix questions. Celui qui a le plus de bonnes réponses gagne, et en cas d'égalité, le plus rapide. Tu joues d'abord, puis tu envoies le code à ton ami ; lui entre le code dans « Rejoindre avec un code » pour rejoindre le duel.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        92,
+        372,
+        274
+       ],
+       "kelime": "mêmes",
+       "yazi": "Règles",
+       "kutu_pc": [
+        406,
+        86,
+        992,
+        270
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        512,
+        372,
+        704
+       ],
+       "kelime": "Rejoindre avec un code",
+       "yazi": "Rejoindre avec un code",
+       "kutu_pc": [
+        406,
+        526,
+        992,
+        680
+       ]
+      }
+     ],
+     "ekran_pc": "pc_11_duello",
+     "_kaynak": "89b5d1e80e"
+    }
+   ]
+  },
+  {
+   "id": "sinav_gunu",
+   "baslik": "Le jour de l'examen",
+   "_kaynak": "518a10707c",
+   "sahneler": [
+    {
+     "id": "d_sinav_gunu",
+     "tur": "ekran",
+     "ekran": "tel_12_sinav_gunu",
+     "baslik": "N'oublie rien le matin de l'examen",
+     "maddeler": [
+      "Identité, convocation, bâtiment d'examen",
+      "Heure de départ, sommeil, repas",
+      "L'anneau de progression se remplit au fil des cases"
+     ],
+     "metin": "La liste du jour de l'examen énumère ce qu'il ne faut pas oublier le matin : pièce d'identité, convocation, bâtiment de l'examen, heure de départ. À chaque case cochée, l'anneau en haut se remplit ; tu arrives ainsi à l'examen serein et prêt.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        226,
+        372,
+        768
+       ],
+       "kelime": "pièce d'identité",
+       "yazi": "Liste de contrôle",
+       "kutu_pc": [
+        390,
+        204,
+        976,
+        752
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        88,
+        372,
+        210
+       ],
+       "kelime": "anneau",
+       "yazi": "Préparation",
+       "kutu_pc": [
+        390,
+        64,
+        976,
+        186
+       ]
+      }
+     ],
+     "ekran_pc": "pc_12_sinav_gunu",
+     "_kaynak": "d16502cc8b"
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "baslik": "Sécurité et Militaire",
+   "_kaynak": "24c315f01a",
+   "sahneler": [
+    {
+     "id": "d_guv_merkez",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran2": "tel_71_guvenlik_sinavlari",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "ekran2_pc": "pc_71_guvenlik_sinavlari",
+     "baslik": "Centre des forces de l'ordre et du personnel militaire",
+     "metin": "La nouvelle section Sécurité et Militaire s'adresse au personnel et aux candidats de la police, de la gendarmerie, des garde-côtes et des Forces armées turques. Académie de police, écoles de police, commissaire adjoint et promotion de grade, forces spéciales, gardiens de quartier, Académie de la gendarmerie et des garde-côtes, sous-officiers et sergents spécialistes, Université de la Défense nationale, garde douanière, surveillants pénitentiaires, sécurité privée, pompiers et protection de missions : tout est ici.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        272
+       ],
+       "kelime": "nouvelle",
+       "yazi": "Candidats et personnel",
+       "kutu_pc": [
+        207,
+        62,
+        1154,
+        161
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        560
+       ],
+       "kelime": "Académie de police",
+       "yazi": "Examens de sécurité",
+       "ekran2": true,
+       "kutu_pc": [
+        207,
+        52,
+        1158,
+        352
+       ]
+      }
+     ],
+     "_kaynak": "d3a6283ccf"
+    },
+    {
+     "id": "d_guv_dersler",
+     "tur": "ekran",
+     "ekran": "tel_70_guvenlik_merkezi",
+     "ekran_pc": "pc_70_guvenlik_merkezi",
+     "baslik": "Nouveaux cours et outils",
+     "metin": "Les cours Métier des forces de l'ordre, Culture militaire générale, Protection de missions et service à l'étranger, Entretien et aptitude physique ont été ajoutés. Quatre outils t'attendent dans le centre : aptitude physique, simulation d'entretien, mode garde et calendrier de promotion.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        284,
+        374,
+        603
+       ],
+       "kelime": "Quatre outils",
+       "yazi": "4 nouveaux outils",
+       "kutu_pc": [
+        207,
+        176,
+        1154,
+        331
+       ]
+      }
+     ],
+     "_kaynak": "a8b20b6123"
+    },
+    {
+     "id": "d_guv_kronometre",
+     "tur": "ekran",
+     "ekran": "tel_72_kronometre",
+     "ekran_pc": "pc_72_kronometre",
+     "baslik": "Chronomètre d'aptitude physique",
+     "metin": "Pour le parcours ou la course, lance le chronomètre, prends tes tours et enregistre ton temps. Tu saisis ton temps cible ; le graphique de progression et le plan d'entraînement hebdomadaire te montrent ton avancée.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        148,
+        374,
+        394
+       ],
+       "kelime": "chronomètre",
+       "yazi": "Tours et temps",
+       "kutu_pc": [
+        316,
+        124,
+        1044,
+        362
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        620,
+        374,
+        812
+       ],
+       "kelime": "progression",
+       "yazi": "Graphique de progression",
+       "kutu_pc": [
+        316,
+        600,
+        1044,
+        800
+       ]
+      }
+     ],
+     "_kaynak": "ea020754c0"
+    },
+    {
+     "id": "d_guv_mulakat",
+     "tur": "ekran",
+     "ekran": "tel_73_mulakat_provasi",
+     "ekran_pc": "pc_73_mulakat_provasi",
+     "baslik": "Simulation d'entretien à voix haute",
+     "metin": "Dans la simulation d'entretien, la question est lue à voix haute. Tu réfléchis d'abord trente secondes, puis tu réponds en deux minutes et tu te notes de un à cinq. Aucun enregistrement audio n'est fait.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        262,
+        374,
+        540
+       ],
+       "kelime": "à voix haute",
+       "yazi": "Question lue à voix haute",
+       "kutu_pc": [
+        320,
+        184,
+        1044,
+        401
+       ]
+      }
+     ],
+     "_kaynak": "e95450ace8"
+    },
+    {
+     "id": "d_guv_nobet",
+     "tur": "ekran",
+     "ekran": "tel_74_nobet_modu",
+     "ekran_pc": "pc_74_nobet_modu",
+     "baslik": "Mode garde et calendrier de promotion",
+     "metin": "En mode garde, tu choisis ton rythme de service ; des horaires de travail te sont proposés selon tes jours de repos, et entre deux gardes tu fais un mini-test de cinq minutes. Tu ajoutes aussi au calendrier tes dates de promotion, de stage et de candidature. Il existe aussi un pack institutionnel pour les unités et directions.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        330,
+        374,
+        676
+       ],
+       "kelime": "rythme de service",
+       "yazi": "Rythme de service",
+       "kutu_pc": [
+        316,
+        236,
+        1044,
+        633
+       ]
+      },
+      {
+       "kutu": [
+        16,
+        90,
+        374,
+        216
+       ],
+       "kelime": "mini-test",
+       "yazi": "Mini-test de 5 min",
+       "kutu_pc": [
+        316,
+        60,
+        1044,
+        184
+       ]
+      }
+     ],
+     "_kaynak": "43ac895ee5"
+    }
+   ]
+  },
+  {
+   "id": "kolay",
+   "baslik": "Menu, recherche et calendrier",
+   "_kaynak": "53d9ec8fc7",
+   "sahneler": [
+    {
+     "id": "d_menu",
+     "tur": "ekran",
+     "ekran": "tel_81_menu",
+     "ekran_pc": "pc_81_menu",
+     "baslik": "Toutes les sections dans un menu",
+     "maddeler": [
+      "Toutes les sections, par groupes, en une liste",
+      "Recherche dans le menu",
+      "Pareil sur téléphone et ordinateur"
+     ],
+     "metin": "Le menu en haut à gauche regroupe toutes les sections de l'application dans une seule liste, par groupes. Si tu ne trouves pas ce que tu cherches, tape-le simplement dans la barre de recherche du menu.",
+     "isaretler": [
+      {
+       "kutu": [
+        15,
+        100,
+        330,
+        148
+       ],
+       "kelime": "recherche",
+       "yazi": "Chercher dans le menu",
+       "kutu_pc": [
+        15,
+        76,
+        364,
+        126
+       ]
+      }
+     ],
+     "_kaynak": "716bffe448"
+    },
+    {
+     "id": "d_arama",
+     "tur": "ekran",
+     "ekran": "tel_82_arama",
+     "ekran_pc": "pc_82_arama",
+     "baslik": "Recherche rapide",
+     "maddeler": [
+      "Sujets, hap bilgi, questions et notes",
+      "Instantané parmi des dizaines de milliers de questions",
+      "Sur ordinateur : Ctrl et F"
+     ],
+     "metin": "La recherche rapide fouille les sujets, les hap bilgi, des dizaines de milliers de questions et tes propres notes depuis une seule barre. Par exemple, tape Lozan et les hap bilgi et questions liés s'affichent aussitôt. Sur ordinateur, elle s'ouvre avec les touches Ctrl et F.",
+     "isaretler": [
+      {
+       "kutu": [
+        8,
+        112,
+        382,
+        195
+       ],
+       "kelime": "Lozan",
+       "yazi": "Résultat instantané",
+       "kutu_pc": [
+        10,
+        96,
+        1356,
+        148
+       ]
+      }
+     ],
+     "_kaynak": "c162a1b8cd"
+    },
+    {
+     "id": "d_takvim",
+     "tur": "ekran",
+     "ekran": "tel_85_resmi_takvim",
+     "ekran_pc": "pc_85_resmi_takvim",
+     "baslik": "Calendrier officiel des examens",
+     "maddeler": [
+      "Dates issues du calendrier de l'ÖSYM",
+      "Mis à jour chaque jour",
+      "Compte à rebours et rappel d'inscription"
+     ],
+     "metin": "Les dates d'examens et d'inscriptions sont mises à jour chaque jour d'après le calendrier officiel de l'ÖSYM. Le compte à rebours et le rappel d'inscription utilisent ces dates ; si tu veux, tu les ajoutes à ton calendrier d'un seul toucher.",
+     "isaretler": [
+      {
+       "kutu": [
+        12,
+        450,
+        380,
+        610
+       ],
+       "kelime": "inscription",
+       "yazi": "Dates officielles",
+       "kutu_pc": [
+        320,
+        370,
+        1046,
+        572
+       ]
+      }
+     ],
+     "_kaynak": "bc2c8ab58e"
+    },
+    {
+     "id": "d_cikmis",
+     "tur": "ekran",
+     "ekran": "tel_83_cikmis_sorular",
+     "ekran_pc": "pc_83_cikmis_sorular",
+     "baslik": "Annales officielles",
+     "maddeler": [
+      "La page du livret de l'organisme",
+      "Pas de copie, juste un lien",
+      "Questions de l'appli 100 % originales"
+     ],
+     "metin": "La section des annales officielles ouvre directement, pour chaque examen, la page du livret de questions de l'ÖSYM, le Centre de sélection et de placement, ou du ministère de l'Éducation nationale, le MEB. Nous ne copions pas ces questions : celles de l'appli sont des questions originales, écrites par nous.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        225,
+        384,
+        295
+       ],
+       "kelime": "directement",
+       "yazi": "Source officielle",
+       "kutu_pc": [
+        324,
+        190,
+        1040,
+        240
+       ]
+      }
+     ],
+     "_kaynak": "8a62a6d7ff"
+    }
+   ]
+  },
+  {
+   "id": "mevzuat",
+   "baslik": "Carte mevzuat et nouvelle version",
+   "_kaynak": "99d33060a0",
+   "sahneler": [
+    {
+     "id": "d_mevzuat",
+     "tur": "ekran",
+     "ekran": "tel_75_mevzuat_karti",
+     "ekran_pc": "pc_75_mevzuat_karti",
+     "baslik": "Tu es prévenu quand la mevzuat change",
+     "metin": "Quand la Constitution, une loi ou un règlement change, une carte mevzuat apparaît sur ton accueil. Elle montre quels sujets sont touchés ; les questions qui ne sont plus valables sont retirées automatiquement des tests, des examens blancs et du paquet quotidien.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        94,
+        374,
+        382
+       ],
+       "kelime": "carte mevzuat",
+       "yazi": "Carte mevzuat",
+       "kutu_pc": [
+        275,
+        95,
+        838,
+        308
+       ]
+      }
+     ],
+     "_kaynak": "3f3e95ad13"
+    },
+    {
+     "id": "d_yeni_surum",
+     "tur": "ekran",
+     "ekran": "tel_76_yeni_surum_karti",
+     "ekran2": "tel_77_yenilikler",
+     "ekran_pc": "pc_76_yeni_surum_karti",
+     "ekran2_pc": "pc_77_yenilikler",
+     "baslik": "Nouvelle version prête",
+     "metin": "Quand une nouvelle version sort, la carte « Nouvelle version prête » s'affiche sur l'accueil ; tu mets à jour d'une seule touche, et tes données restent intactes. Après la mise à jour, la fenêtre « Nouveautés de cette version » t'explique ce qui a changé.",
+     "isaretler": [
+      {
+       "kutu": [
+        16,
+        99,
+        374,
+        234
+       ],
+       "kelime": "Nouvelle version",
+       "yazi": "Mise à jour en une touche",
+       "kutu_pc": [
+        275,
+        95,
+        842,
+        234
+       ]
+      },
+      {
+       "kutu": [
+        40,
+        100,
+        350,
+        760
+       ],
+       "kelime": "Nouveautés de cette version",
+       "yazi": "Nouveautés",
+       "ekran2": true,
+       "kutu_pc": [
+        460,
+        110,
+        906,
+        740
+       ]
+      }
+     ],
+     "_kaynak": "f3d21b65d7"
+    }
+   ]
+  },
+  {
+   "id": "araclar",
+   "baslik": "Calcul de points et outils",
+   "_kaynak": "158523158b",
+   "sahneler": [
+    {
+     "id": "d_puan",
+     "tur": "ekran",
+     "ekran": "tel_41_puan_hesaplama",
+     "baslik": "Calcul de points",
+     "metin": "Dans le calcul de points, tu saisis ton nombre de bonnes et de mauvaises réponses, ou tu importes ton dernier examen blanc d'une touche. Ton score estimé s'affiche aussitôt ; si tu veux, tu te fixes un objectif.",
+     "ekran_pc": "pc_41_puan_hesaplama",
+     "_kaynak": "1f58c450ee"
+    },
+    {
+     "id": "d_cevap",
+     "tur": "ekran",
+     "ekran": "tel_42_cevap_kontrolu",
+     "baslik": "Vérifier ses réponses après l'examen",
+     "metin": "Après l'examen, quand la clé de correction est publiée, tu saisis tes réponses lettre par lettre. Tes bonnes réponses, tes erreurs, ton net et ton score estimé sont calculés instantanément.",
+     "_kaynak": "e4fe2f3d07"
+    },
+    {
+     "id": "d_kelime",
+     "tur": "ekran",
+     "ekran": "tel_46_kelime_oyunlari",
+     "baslik": "Jeux de vocabulaire",
+     "metin": "Si tu prépares un examen de langue, tu associes des mots académiques avec les jeux de vocabulaire, tu les renforces par des choix rapides et tu écoutes leur prononciation.",
+     "_kaynak": "66df94e960"
+    },
+    {
+     "id": "d_fethet",
+     "tur": "ekran",
+     "ekran": "tel_45_konu_haritasi",
+     "baslik": "Carte des sujets et collection de cartes",
+     "metin": "Sur la carte des sujets, chaque sujet terminé te fait conquérir une région. Dans la collection de hap bilgi, les cartes que tu as étudiées s'accumulent ; essaie de trouver les cartes brillantes rares.",
+     "ekran_pc": "pc_45_konu_haritasi",
+     "ekran2": "tel_44_hap_koleksiyonu",
+     "ekran2_pc": "pc_44_hap_koleksiyonu",
+     "_kaynak": "167d10ee26"
+    }
+   ]
+  },
+  {
+   "id": "yz",
+   "baslik": "Assistants d'IA",
+   "_kaynak": "a07abe9e22",
+   "sahneler": [
+    {
+     "id": "d_yz_acikla",
+     "tur": "ekran",
+     "ekran": "tel_51_yanlisimi_acikla",
+     "baslik": "Explique mon erreur",
+     "metin": "Sur une question ratée, tu dis « Explique mon erreur ». L'intelligence artificielle détaille la solution pas à pas, explique pourquoi ton choix était faux et te donne une courte règle facile à retenir.",
+     "_kaynak": "d639a3da7d"
+    },
+    {
+     "id": "d_yz_foto",
+     "tur": "ekran",
+     "ekran": "tel_53_fotograftan_soru",
+     "baslik": "Une question depuis une photo",
+     "metin": "Tu prends en photo une question que tu n'arrives pas à résoudre, ou tu la choisis dans la galerie ; la solution t'est expliquée pas à pas.",
+     "_kaynak": "5a6cff995d"
+    },
+    {
+     "id": "d_yz_plan",
+     "tur": "ekran",
+     "ekran": "tel_52_haftalik_plan",
+     "baslik": "Ton plan hebdomadaire sur mesure",
+     "metin": "Le plan hebdomadaire prépare un programme de révision sur sept jours, selon tes points faibles et le nombre de jours avant ton examen. Les fonctions d'intelligence artificielle nécessitent internet.",
+     "ekran_pc": "pc_52_haftalik_plan",
+     "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "topluluk",
+   "baslik": "Ligue, examen national et groupes",
+   "_kaynak": "76019507c1",
+   "sahneler": [
+    {
+     "id": "d_lig",
+     "tur": "ekran",
+     "ekran": "tel_61_lig",
+     "baslik": "Ligue hebdomadaire",
+     "metin": "Dans la ligue hebdomadaire, tu te mesures à trente personnes. Plus tu révises, plus tes points montent ; en fin de semaine, ceux du haut du classement montent dans la ligue supérieure.",
+     "ekran_pc": "pc_61_lig",
+     "_kaynak": "3769d902e1"
+    },
+    {
+     "id": "d_turkiye",
+     "tur": "ekran",
+     "ekran": "tel_62_turkiye_geneli",
+     "baslik": "Examen blanc national",
+     "metin": "Chaque semaine, tout le monde passe le même examen blanc. Une fois terminé, tu vois ton vrai classement et ton percentile.",
+     "_kaynak": "68afa49f2b"
+    },
+    {
+     "id": "d_grup",
+     "tur": "ekran",
+     "ekran": "tel_63_ogretmen_panosu",
+     "baslik": "Groupes de classe et de cours",
+     "metin": "Ton enseignant crée un groupe et partage le code avec la classe ; toi, tu rejoins avec le code. Le tableau de bord enseignant affiche les devoirs et la progression de la classe. Dans la communauté, seul ton pseudo est visible.",
+     "ekran_pc": "pc_63_ogretmen_panosu",
+     "_kaynak": "101ab76efc"
+    }
+   ]
+  },
+  {
+   "id": "ayarlar",
+   "baslik": "Réglages, lecture et partage",
+   "_kaynak": "8a82083038",
+   "sahneler": [
+    {
+     "id": "d_okuma",
+     "tur": "ekran",
+     "ekran": "tel_49_okuma_ses",
+     "baslik": "Lecture et audio",
+     "metin": "Dans Lecture et audio, tu choisis une police facilitant la lecture, et tu règles la taille du texte et l'interligne. Les menus existent en quinze langues ; tu choisis l'affichage jour, nuit ou automatique.",
+     "_kaynak": "175b3bb2e6"
+    },
+    {
+     "id": "d_paylas",
+     "tur": "ekran",
+     "ekran": "tel_47_sonuc_karti",
+     "baslik": "Carte de résultat et résumé hebdomadaire",
+     "metin": "Tu partages ton résultat d'examen blanc sous forme d'une jolie carte. Tu envoies aussi ton résumé hebdomadaire à tes parents ou à ton enseignant d'une seule touche.",
+     "ekran2": "tel_48_haftalik_ozet",
+     "_kaynak": "e56762ceff"
+    },
+    {
+     "id": "d_yardim",
+     "tur": "ekran",
+     "ekran": "tel_90_kilavuz",
+     "baslik": "Guide et vidéos d'aide",
+     "metin": "Partout où tu bloques, le Guide d'utilisation du menu est là. Chaque section a sa vidéo commentée ; tu peux télécharger et partager les vidéos, et imprimer le guide en PDF.",
+     "ekran_pc": "pc_90_kilavuz",
+     "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "kapanis",
+   "baslik": "Lance-toi",
+   "_kaynak": "922b2bdc77",
+   "sahneler": [
+    {
+     "id": "d_kapanis",
+     "tur": "kapanis",
+     "metin": "Voilà, c'est tout. Netice Sınav se télécharge gratuitement, aucun compte n'est nécessaire et tes données restent sur ton appareil. Lis, résous, vois ton résultat. Bonne chance pour ton examen !",
+     "_kaynak": "787d08acf0"
+    }
+   ]
+  }
+ ]
+}

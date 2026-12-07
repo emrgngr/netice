@@ -41,6 +41,7 @@ import 'package:netice_sinav/ui/ai_screens.dart';
 import 'package:netice_sinav/ui/splash_screen.dart';
 import 'package:netice_sinav/ui/community_screens.dart';
 import 'package:netice_sinav/ui/guide_screens.dart';
+import 'package:netice_sinav/ui/help_screen.dart';
 import 'package:netice_sinav/core/community.dart';
 import 'package:netice_sinav/core/ai.dart';
 import 'package:netice_sinav/core/mevzuat.dart';
@@ -73,6 +74,22 @@ Future<void> loadFonts() async {
     }
     await l.load();
   }
+  // Başka dilde ekranlar: Latin dışı yazılar (Kiril, Arapça, Çince, Japonca, Korece, Hintçe) için
+  // Noto yazı tipi 'NotoDil' adıyla yüklenir (temadaki yedek yazı tipi listesinde; cihazda sistem yazı tipi kullanılır).
+  final noto = switch (_dil) {
+    'ar' => ['NotoSansArabic-Regular', 'NotoSansArabic-Bold'],
+    'zh' => ['NotoSansSC-Regular'],
+    'ja' => ['NotoSansJP-Regular'],
+    'ko' => ['NotoSansKR-Regular'],
+    'hi' => ['NotoSansDevanagari-Regular'],
+    _ => ['NotoSans-Regular', 'NotoSans-Bold'],
+  };
+  final nl = FontLoader('NotoDil');
+  for (final f in noto) {
+    final file = File('../assets/pdf_fonts/$f.ttf');
+    if (file.existsSync()) nl.addFont(Future.value(ByteData.sublistView(file.readAsBytesSync())));
+  }
+  await nl.load();
   final emoji = File('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf');
   if (emoji.existsSync()) {
     await (FontLoader('Noto Color Emoji')..addFont(Future.value(ByteData.sublistView(emoji.readAsBytesSync())))).load();
@@ -457,6 +474,13 @@ void main() {
         final l = demoProgress()..finishOnboarding(selected: ['lgs', 'yks_tyt'], active: 'lgs', target: 450, goal: 40, name: 'Ece');
         await shot(tester, app(l, night, TopicScreen(topic: lgsTopic)), size, '${d}_84_mebi_$m');
         await shot(tester, app(p, night, const CalendarScreen()), size, '${d}_85_resmi_takvim_$m');
+        // Yardım: kullanım kılavuzu, videolar, sık sorulanlar (rehber videosu ve kılavuz PDF'i için).
+        await shot(tester, app(p, night, const HelpScreen()), size, '${d}_90_kilavuz_$m', then: () async {
+          await tester.tap(find.byType(ExpansionTile).first);
+          await tester.pump(const Duration(milliseconds: 800));
+        });
+        await shot(tester, app(p, night, const HelpScreen(initialTab: 1)), size, '${d}_91_videolar_$m');
+        await shot(tester, app(p, night, const HelpScreen(initialTab: 2)), size, '${d}_92_sss_$m');
       }
     }
     debugDisableShadows = true;
