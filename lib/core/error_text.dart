@@ -10,6 +10,7 @@ String errorText(Object e) {
   debugPrint('Netice hata: $e');
   if (e is PlatformException) return tr('Telefonun bir bileşeni yanıt vermedi. Uygulamayı kapatıp yeniden açın; sorun sürerse bize yazın.');
   if (e is MissingPluginException) return tr('Bu özellik bu cihazda kullanılamıyor.');
+  if (e is OutOfMemoryError) return tr('Belge çok büyük, cihazın belleği yetmedi. Daha az not ya da sayfa seçip yeniden deneyin.');
   var t = e.toString().replaceFirst(RegExp(r'^(Exception|Bad state|FormatException|FileSystemException): ?'), '');
   final nl = t.indexOf('\n');
   if (nl >= 0) t = t.substring(0, nl);

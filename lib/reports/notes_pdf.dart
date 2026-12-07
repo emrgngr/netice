@@ -38,50 +38,70 @@ Future<Uint8List> buildNotesPdf({
   final doc = pw.Document(title: title, author: 'Netice', theme: theme);
   final dir = L10n.rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr;
 
-  pw.Widget note(BankNote n) {
+  // Not kartı tek parça (Container) olursa bir sayfadan uzun notlar
+  // sığmaz ve föy hiç oluşmaz. Kart satır satır parçalara bölünür; her
+  // parça aynı zemin ve sol çizgiyle çizilir, MultiPage sayfa arasında böler.
+  List<pw.Widget> note(BankNote n) {
     final tip = n.kind == NoteKind.tip;
     final color = tip ? _amber : _emerald;
+    final bg = tip ? const PdfColor.fromInt(0xFFFFFBEB) : const PdfColor.fromInt(0xFFF0FDF7);
     final imgs = [for (final id in n.imageIds) image(id)].whereType<Uint8List>().toList();
-    return pw.Container(
-      margin: const pw.EdgeInsets.only(bottom: 10),
-      padding: const pw.EdgeInsets.fromLTRB(12, 9, 12, 10),
-      decoration: pw.BoxDecoration(
-        color: tip ? const PdfColor.fromInt(0xFFFFFBEB) : const PdfColor.fromInt(0xFFF0FDF7),
-        border: pw.Border(left: pw.BorderSide(color: color, width: 3)),
-        borderRadius: pw.BorderRadius.circular(4),
-      ),
-      child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
-        pw.Row(children: [
-          pw.Container(
-            padding: const pw.EdgeInsets.symmetric(horizontal: 5, vertical: 1.5),
-            decoration: pw.BoxDecoration(color: color, borderRadius: pw.BorderRadius.circular(6)),
-            child: pw.Text(SchoolInfo.upper(n.kind.label), style: const pw.TextStyle(fontSize: 6.5, color: PdfColors.white)),
-          ),
-          pw.SizedBox(width: 6),
-          pw.Expanded(child: pw.Text(n.displayTitle, style: pw.TextStyle(fontSize: 11, fontWeight: pw.FontWeight.bold, color: _ink))),
+    pw.Widget part(pw.Widget child, {double top = 0, double bottom = 0}) => pw.Container(
+          padding: pw.EdgeInsets.fromLTRB(12, top, 12, bottom),
+          decoration: pw.BoxDecoration(color: bg, border: pw.Border(left: pw.BorderSide(color: color, width: 3))),
+          child: child,
+        );
+    final parts = <pw.Widget>[
+      part(
+        top: 9,
+        bottom: 2,
+        pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
+          pw.Row(children: [
+            pw.Container(
+              padding: const pw.EdgeInsets.symmetric(horizontal: 5, vertical: 1.5),
+              decoration: pw.BoxDecoration(color: color, borderRadius: pw.BorderRadius.circular(6)),
+              child: pw.Text(SchoolInfo.upper(n.kind.label), style: const pw.TextStyle(fontSize: 6.5, color: PdfColors.white)),
+            ),
+            pw.SizedBox(width: 6),
+            pw.Expanded(child: pw.Text(n.displayTitle, style: pw.TextStyle(fontSize: 11, fontWeight: pw.FontWeight.bold, color: _ink))),
+          ]),
+          if (n.topicLabel.isNotEmpty && n.topicLabel != n.displayTitle)
+            pw.Padding(
+              padding: const pw.EdgeInsets.only(top: 2),
+              child: pw.Text([n.subject, n.grade, n.topicLabel].where((s) => s.trim().isNotEmpty).toSet().join(' · '),
+                  style: const pw.TextStyle(fontSize: 8, color: _muted)),
+            ),
         ]),
-        if (n.topicLabel.isNotEmpty && n.topicLabel != n.displayTitle)
-          pw.Padding(
-            padding: const pw.EdgeInsets.only(top: 2),
-            child: pw.Text([n.subject, n.grade, n.topicLabel].where((s) => s.trim().isNotEmpty).toSet().join(' · '),
-                style: const pw.TextStyle(fontSize: 8, color: _muted)),
-          ),
-        if (n.body.trim().isNotEmpty)
-          pw.Padding(
-            padding: const pw.EdgeInsets.only(top: 5),
-            child: pw.Text(n.body.trim(), style: const pw.TextStyle(fontSize: 9.5, color: _ink, lineSpacing: 2)),
-          ),
-        for (final b in imgs)
-          pw.Padding(
-            padding: const pw.EdgeInsets.only(top: 6),
-            child: () {
-              final img = pw.MemoryImage(b);
-              final w = math.min(480.0, (img.width ?? 600) * 0.55);
-              return pw.Image(img, width: w, fit: pw.BoxFit.contain);
-            }(),
-          ),
-      ]),
-    );
+      ),
+    ];
+    final lines = [for (final l in n.body.trim().split('\n')) ...splitLongLine(l)];
+    var first = true;
+    for (final l in lines) {
+      final t = l.trimRight();
+      if (n.body.trim().isEmpty) break;
+      parts.add(part(
+        top: first ? 3 : 0,
+        t.trim().isEmpty
+            ? pw.SizedBox(height: 6)
+            : pw.Text(t, style: const pw.TextStyle(fontSize: 9.5, color: _ink, lineSpacing: 2)),
+      ));
+      first = false;
+    }
+    for (final b in imgs) {
+      final img = pw.MemoryImage(b);
+      final w = math.min(480.0, (img.width ?? 600) * 0.55);
+      parts.add(part(
+        top: 6,
+        // Uzun görseller sayfaya sığsın.
+        pw.ConstrainedBox(
+          constraints: pw.BoxConstraints(maxWidth: w, maxHeight: 600),
+          child: pw.Image(img, fit: pw.BoxFit.contain, alignment: pw.Alignment.centerLeft),
+        ),
+      ));
+    }
+    parts.add(part(pw.SizedBox(height: 8)));
+    parts.add(pw.SizedBox(height: 10));
+    return parts;
   }
 
   doc.addPage(pw.MultiPage(
@@ -132,7 +152,7 @@ Future<Uint8List> buildNotesPdf({
             child: pw.Text(tr('Bu konu için henüz not eklenmemiş. Ders kitabındaki ilgili bölümü tekrar edin.'),
                 style: const pw.TextStyle(fontSize: 9, color: _muted)),
           ),
-        for (final n in s.notes) note(n),
+        for (final n in s.notes) ...note(n),
       ],
     ],
   ));
@@ -157,7 +177,7 @@ Future<Uint8List> buildNoteDocumentPdf({
 
   final body = <pw.Widget>[];
   for (final para in note.body.trim().split(RegExp(r'\n\s*\n'))) {
-    final lines = para.split('\n').where((l) => l.trim().isNotEmpty).toList();
+    final lines = [for (final l in para.split('\n')) if (l.trim().isNotEmpty) ...splitLongLine(l)];
     for (final l in lines) {
       final s = l.trim();
       if (headings.contains(s)) {
@@ -232,7 +252,10 @@ Future<Uint8List> buildNoteDocumentPdf({
           child: () {
             final img = pw.MemoryImage(b);
             final w = math.min(480.0, (img.width ?? 600) * 0.55);
-            return pw.Image(img, width: w, fit: pw.BoxFit.contain);
+            return pw.ConstrainedBox(
+              constraints: pw.BoxConstraints(maxWidth: w, maxHeight: 600),
+              child: pw.Image(img, fit: pw.BoxFit.contain, alignment: pw.Alignment.centerLeft),
+            );
           }(),
         ),
       if (bib.isNotEmpty) ...[
@@ -258,3 +281,27 @@ Future<Uint8List> buildNoteDocumentPdf({
 
 /// Not metnindeki başlık satırları (noteOutline ile aynı kural).
 List<String> noteHeadingsOf(String body) => [for (final h in noteOutline(body)) h.title];
+
+/// Bir sayfaya sığmayacak kadar uzun satırları (PDF'ten alınmış tek
+/// paragraflık metinler) cümle sınırlarından parçalara böler; her parça
+/// ayrı satır olarak basılır ve sayfa sonunda bölünebilir.
+List<String> splitLongLine(String line, {int max = 1200}) {
+  if (line.length <= max) return [line];
+  final out = <String>[];
+  var rest = line;
+  while (rest.length > max) {
+    var cut = -1;
+    for (final sep in const ['. ', '! ', '? ', '; ', ', ', ' ']) {
+      final i = rest.lastIndexOf(sep, max);
+      if (i > max ~/ 3) {
+        cut = i + sep.length;
+        break;
+      }
+    }
+    if (cut <= 0) cut = max;
+    out.add(rest.substring(0, cut).trimRight());
+    rest = rest.substring(cut).trimLeft();
+  }
+  if (rest.isNotEmpty) out.add(rest);
+  return out;
+}

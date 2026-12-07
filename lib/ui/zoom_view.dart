@@ -1,11 +1,14 @@
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:pdf/pdf.dart';
 import 'package:printing/printing.dart';
 
+import '../core/error_text.dart';
+import '../core/pdf_pages.dart';
 import '../l10n/l10n.dart';
 import 'theme.dart';
 
@@ -134,11 +137,34 @@ class _WithControls extends StatelessWidget {
 /// PDF önizlemesinin (printing) sayfa listesi: yakınlaştırılabilir.
 /// `PdfPreview.builder(pagesBuilder: (c, pages) => ZoomablePdfPages(pages: pages))`
 class ZoomablePdfPages extends StatefulWidget {
-  final List<PdfPreviewPageData> pages;
+  /// Sayfa sayısı.
+  final int pageCount;
+
+  /// [i]. sayfanın en/boy oranı (çizilmemiş sayfalar için de yer ayrılır).
+  final double Function(int i) aspectRatioOf;
+
+  /// [i]. sayfanın içeriği (görüntü ya da yükleniyor göstergesi).
+  final Widget Function(BuildContext context, int i) pageBuilder;
   final double maxPageWidth;
   final BoxDecoration? pageDecoration;
 
-  const ZoomablePdfPages({super.key, required this.pages, this.maxPageWidth = 820, this.pageDecoration});
+  /// Önceden çizilmiş sayfalar (printing [PdfPreview] çıktısı).
+  ZoomablePdfPages({super.key, required List<PdfPreviewPageData> pages, this.maxPageWidth = 820, this.pageDecoration})
+      : pageCount = pages.length,
+        aspectRatioOf = ((i) => pages[i].aspectRatio),
+        pageBuilder = ((context, i) =>
+            Image(image: pages[i].image, fit: BoxFit.fill, filterQuality: FilterQuality.medium, gaplessPlayback: true));
+
+  /// Sayfalar ekrana geldikçe çizilir ([ZoomPdfPreview]); uzun belgelerde
+  /// bellek yalnız görünen sayfalar kadar kullanılır.
+  const ZoomablePdfPages.lazy({
+    super.key,
+    required this.pageCount,
+    required this.aspectRatioOf,
+    required this.pageBuilder,
+    this.maxPageWidth = 820,
+    this.pageDecoration,
+  });
 
   /// Yakınlaştırınca bulanık olmasın diye sayfalar daha yüksek çözünürlükte çizilir.
   static double dpiFor(BuildContext context, {double maxPageWidth = 820}) {
@@ -270,19 +296,18 @@ class _ZoomablePdfPagesState extends State<ZoomablePdfPages> {
                         controller: _v,
                         physics: _touches.length >= 2 ? const NeverScrollableScrollPhysics() : null,
                         padding: const EdgeInsets.fromLTRB(_pad, _pad, _pad, 84),
-                        itemCount: widget.pages.length,
+                        itemCount: widget.pageCount,
                         itemBuilder: (context, i) {
-                          final pg = widget.pages[i];
                           return Listener(
                             onPointerSignal: (e) => _onSignal(e, viewport, _viewportOrigin()),
                             behavior: HitTestBehavior.opaque,
                             child: Padding(
-                              padding: EdgeInsets.only(bottom: i == widget.pages.length - 1 ? 0 : _gap),
+                              padding: EdgeInsets.only(bottom: i == widget.pageCount - 1 ? 0 : _gap),
                               child: Center(
                                 child: SizedBox(
                                   width: pageW,
                                   child: AspectRatio(
-                                    aspectRatio: pg.aspectRatio,
+                                    aspectRatio: widget.aspectRatioOf(i),
                                     child: DecoratedBox(
                                       decoration: widget.pageDecoration ??
                                           BoxDecoration(color: Colors.white, boxShadow: [
@@ -290,7 +315,7 @@ class _ZoomablePdfPagesState extends State<ZoomablePdfPages> {
                                           ]),
                                       child: ClipRRect(
                                         borderRadius: widget.pageDecoration?.borderRadius ?? BorderRadius.zero,
-                                        child: Image(image: pg.image, fit: BoxFit.fill, filterQuality: FilterQuality.medium, gaplessPlayback: true),
+                                        child: widget.pageBuilder(context, i),
                                       ),
                                     ),
                                   ),
@@ -328,9 +353,16 @@ class _ZoomablePdfPagesState extends State<ZoomablePdfPages> {
   }
 }
 
-/// Hazır yakınlaştırılabilir PDF önizlemesi: [PdfPreview] ile aynı
-/// ayarlar, sayfalar [ZoomablePdfPages] ile gösterilir.
-class ZoomPdfPreview extends StatelessWidget {
+/// Hazır yakınlaştırılabilir PDF önizlemesi: alttaki Yazdır / Paylaş
+/// çubuğu ve [ZoomablePdfPages] sayfaları.
+///
+/// printing paketinin [PdfPreview]'u belgenin bütün sayfalarını aynı anda
+/// çizer; telefonda her sayfa çizilirken 10–20 MB ham görüntü belleğe
+/// gelir ve uzun belgelerde (ör. bütün notlardan çalışma föyü) uygulama
+/// "Out of Memory" hatası verir. Burada belge bir kez üretilir, sayfalar
+/// ekrana geldikçe tek tek çizilir ve yalnız son [_keepPages] sayfa
+/// bellekte tutulur.
+class ZoomPdfPreview extends StatefulWidget {
   final LayoutCallback makePdf;
   final String? pdfFileName;
   final PdfPageFormat? initialPageFormat;
@@ -353,24 +385,278 @@ class ZoomPdfPreview extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => DecoratedBox(
-        decoration: scrollViewDecoration ?? const BoxDecoration(),
-        child: PdfPreview.builder(
-          build: makePdf,
-          initialPageFormat: initialPageFormat ?? PdfPageFormat.a4,
-          canChangePageFormat: false,
-          canChangeOrientation: false,
-          canDebug: false,
-          pdfFileName: pdfFileName,
-          maxPageWidth: maxPageWidth,
-          dpi: ZoomablePdfPages.dpiFor(context, maxPageWidth: maxPageWidth),
-          scrollViewDecoration: scrollViewDecoration,
-          actionBarTheme: actionBarTheme,
-          loadingWidget: loadingWidget ?? const Center(child: CircularProgressIndicator()),
-          pagesBuilder: (context, pages) =>
-              ZoomablePdfPages(pages: pages, maxPageWidth: maxPageWidth, pageDecoration: pageDecoration),
+  State<ZoomPdfPreview> createState() => _ZoomPdfPreviewState();
+}
+
+/// Bellekte tutulan en çok çizilmiş sayfa (PNG) sayısı.
+const _keepPages = 16;
+
+int? _countPages(Uint8List b) => pdfPageCount(b);
+
+class _ZoomPdfPreviewState extends State<ZoomPdfPreview> {
+  Uint8List? _bytes;
+  int _count = 0;
+  Object? _error;
+  PrintingInfo? _info;
+  double _dpi = 170;
+
+  final _images = <int, MemoryImage>{};
+  final _aspects = <int, double>{};
+  final _failed = <int>{};
+
+  /// Ekranda (ya da hemen yakınında) olup henüz çizilmemiş sayfalar.
+  final _wanted = <int>{};
+  bool _working = false;
+  int _lastShown = 0;
+
+  PdfPageFormat get _format => widget.initialPageFormat ?? PdfPageFormat.a4;
+
+  @override
+  void initState() {
+    super.initState();
+    _load();
+    Printing.info().then((i) {
+      if (mounted) setState(() => _info = i);
+    }).ignore();
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _dpi = ZoomablePdfPages.dpiFor(context, maxPageWidth: widget.maxPageWidth);
+  }
+
+  @override
+  void dispose() {
+    for (final im in _images.values) {
+      im.evict().ignore();
+    }
+    _images.clear();
+    _wanted.clear();
+    super.dispose();
+  }
+
+  Future<void> _load() async {
+    try {
+      final b = await widget.makePdf(_format);
+      // Büyük belgelerde sayma ayrı iş parçacığında (ekran donmasın).
+      var n = (b.length < 4 << 20 ? _countPages(b) : await compute(_countPages, b)) ?? 0;
+      if (n <= 0) {
+        // Sayfa sayısı okunamadı: çok düşük çözünürlükte bir kez çizerek say.
+        var k = 0;
+        await for (final r in Printing.raster(b, dpi: 6)) {
+          _aspects[k++] = r.width / r.height;
+        }
+        n = k;
+      }
+      if (!mounted) return;
+      setState(() {
+        _bytes = b;
+        _count = n;
+      });
+    } catch (e, s) {
+      _report(e, s, 'while generating a PDF');
+      if (mounted) setState(() => _error = e);
+    }
+  }
+
+  void _report(Object e, StackTrace s, String what) => FlutterError.reportError(
+      FlutterErrorDetails(exception: e, stack: s, library: 'netice', context: ErrorDescription(what)));
+
+  void _want(int i) {
+    if (_images.containsKey(i) || _failed.contains(i)) return;
+    _wanted.add(i);
+    _pump();
+  }
+
+  Future<void> _pump() async {
+    final bytes = _bytes;
+    if (_working || bytes == null) return;
+    _working = true;
+    try {
+      while (mounted && _wanted.isNotEmpty) {
+        final i = _wanted.first;
+        _wanted.remove(i);
+        if (_images.containsKey(i)) continue;
+        try {
+          final r = await Printing.raster(bytes, pages: [i], dpi: _dpi).first;
+          final png = await r.toPng();
+          if (!mounted) return;
+          setState(() {
+            _images[i] = MemoryImage(png);
+            _aspects[i] = r.width / r.height;
+            _lastShown = i;
+            _trim();
+          });
+        } catch (e, s) {
+          _report(e, s, 'while rastering page $i');
+          if (!mounted) return;
+          setState(() => _failed.add(i));
+        }
+      }
+    } finally {
+      _working = false;
+    }
+  }
+
+  /// Bellekte en çok [_keepPages] sayfa kalsın: son çizilen sayfaya en
+  /// uzak olanlar bırakılır (yeniden görününce tekrar çizilir).
+  void _trim() {
+    while (_images.length > _keepPages) {
+      final far = _images.keys.reduce((a, b) => (a - _lastShown).abs() >= (b - _lastShown).abs() ? a : b);
+      _images.remove(far)?.evict().ignore();
+    }
+  }
+
+  Future<void> _print() async {
+    final b = _bytes;
+    if (b == null) return;
+    await Printing.layoutPdf(onLayout: (_) async => b, name: widget.pdfFileName ?? 'document.pdf', format: _format);
+  }
+
+  Future<void> _share(BuildContext btn) async {
+    final b = _bytes;
+    if (b == null) return;
+    final box = btn.findRenderObject();
+    Rect? bounds;
+    if (box is RenderBox && box.hasSize) bounds = box.localToGlobal(Offset.zero) & box.size;
+    await Printing.sharePdf(bytes: b, filename: widget.pdfFileName ?? 'document.pdf', bounds: bounds);
+  }
+
+  Widget _body(BuildContext context) {
+    final err = _error;
+    if (err != null) {
+      return Center(
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Icon(Icons.error_outline_rounded, size: 40, color: Theme.of(context).colorScheme.error),
+            const SizedBox(height: 12),
+            Text(tr('Önizleme hazırlanamadı: {0}', [errorText(err)]), textAlign: TextAlign.center),
+          ]),
         ),
       );
+    }
+    if (_bytes == null) return widget.loadingWidget ?? const Center(child: CircularProgressIndicator());
+    final fallback = _format.width / _format.height;
+    return ZoomablePdfPages.lazy(
+      pageCount: _count,
+      maxPageWidth: widget.maxPageWidth,
+      pageDecoration: widget.pageDecoration,
+      aspectRatioOf: (i) => _aspects[i] ?? (i > 0 ? _aspects[i - 1] : null) ?? fallback,
+      pageBuilder: (context, i) => _PageSlot(
+        index: i,
+        image: _images[i],
+        failed: _failed.contains(i),
+        onNeed: _want,
+        onGone: _wanted.remove,
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final bar = widget.actionBarTheme;
+    final theme = Theme.of(context);
+    final ready = _bytes != null;
+    final actions = <Widget>[
+      if (_info?.canPrint ?? false)
+        IconButton(icon: const Icon(Icons.print), tooltip: tr('Yazdır'), onPressed: ready ? _print : null),
+      if (_info?.canShare ?? false)
+        Builder(
+          builder: (btn) => IconButton(icon: const Icon(Icons.share), tooltip: tr('Paylaş'), onPressed: ready ? () => _share(btn) : null),
+        ),
+    ];
+    return DecoratedBox(
+      decoration: widget.scrollViewDecoration ?? const BoxDecoration(),
+      child: Column(children: [
+        Expanded(child: _body(context)),
+        if (actions.isNotEmpty)
+          IconTheme.merge(
+            data: IconThemeData(color: bar.iconColor ?? theme.primaryIconTheme.color ?? Colors.white),
+            child: Material(
+              elevation: bar.elevation,
+              color: bar.backgroundColor ?? theme.primaryColor,
+              textStyle: bar.textStyle,
+              child: SizedBox(
+                width: double.infinity,
+                height: bar.height,
+                child: SafeArea(
+                  child: Wrap(
+                    spacing: bar.actionSpacing,
+                    alignment: bar.alignment,
+                    runAlignment: bar.runAlignment,
+                    crossAxisAlignment: bar.crossAxisAlignment,
+                    children: actions,
+                  ),
+                ),
+              ),
+            ),
+          ),
+      ]),
+    );
+  }
+}
+
+/// Önizlemedeki bir sayfanın yeri: ekrana gelince çizilmesini ister,
+/// ekrandan çıkınca isteği geri alır.
+class _PageSlot extends StatefulWidget {
+  final int index;
+  final MemoryImage? image;
+  final bool failed;
+  final void Function(int i) onNeed;
+  final void Function(int i) onGone;
+  const _PageSlot({required this.index, required this.image, required this.failed, required this.onNeed, required this.onGone});
+
+  @override
+  State<_PageSlot> createState() => _PageSlotState();
+}
+
+class _PageSlotState extends State<_PageSlot> {
+  @override
+  void initState() {
+    super.initState();
+    _ask();
+  }
+
+  @override
+  void didUpdateWidget(covariant _PageSlot old) {
+    super.didUpdateWidget(old);
+    if (old.index != widget.index) widget.onGone(old.index);
+    _ask();
+  }
+
+  void _ask() {
+    if (widget.image != null || widget.failed) return;
+    // Çizim isteği kare bittikten sonra (build sırasında setState olmasın).
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && widget.image == null && !widget.failed) widget.onNeed(widget.index);
+    });
+  }
+
+  @override
+  void dispose() {
+    widget.onGone(widget.index);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final im = widget.image;
+    if (im != null) return Image(image: im, fit: BoxFit.fill, filterQuality: FilterQuality.medium, gaplessPlayback: true);
+    return ColoredBox(
+      color: Colors.white,
+      child: Center(
+        child: widget.failed
+            ? const Icon(Icons.broken_image_outlined, color: Colors.black38, size: 36)
+            : Column(mainAxisSize: MainAxisSize.min, children: [
+                const SizedBox(width: 26, height: 26, child: CircularProgressIndicator(strokeWidth: 2.5)),
+                const SizedBox(height: 10),
+                Text(tr('Sayfa {0}', [widget.index + 1]), style: const TextStyle(color: Colors.black45, fontSize: 12)),
+              ]),
+      ),
+    );
+  }
 }
 
 // ————————————————————————————————————————————— Görüntüler
