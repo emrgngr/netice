@@ -974,6 +974,62 @@
     "zh": "修复了从照片添加笔记以及从照片读取答案时的崩溃问题；底部弹出窗口不再被手机导航按钮遮挡。"
    }
   ],
+  "1.0.22": [
+   {
+    "ar": "من الموضوع إلى الاختبار: اختر موضوعًا ودع الذكاء الاصطناعي يعدّ ملاحظة درس موثّقة بالمراجع باسمك؛ ومنها أسئلة بنمط الاختبارات وكتيب واستمارة إجابة وقراءة وتحليل في مسار واحد.",
+    "az": "Mövzudan imtahana: mövzu seçin, süni intellekt mənbəli dərs qeydini sizin adınızla hazırlasın; qeyddən imtahan tərzində suallar, kitabça, optik forma, oxuma və təhlil bir axında.",
+    "de": "Vom Thema zur Prüfung: Thema wählen, die KI erstellt eine Unterrichtsnotiz mit Quellen unter Ihrem Namen; daraus Fragen im Prüfungsstil, Heft, Antwortbogen, Einlesen und Auswertung in einem Ablauf.",
+    "en": "Topic to exam: pick a topic and let AI prepare a referenced lesson note under your name; exam-style questions, booklet, answer sheet, scanning and analysis from that note in one flow.",
+    "es": "Del tema al examen: elige un tema y deja que la IA prepare un apunte con bibliografía a tu nombre; desde él, preguntas de estilo examen, cuadernillo, hoja de respuestas, lectura y análisis en un solo flujo.",
+    "fr": "Du sujet à l'examen : choisissez un sujet et l'IA rédige une fiche de cours sourcée à votre nom ; puis questions de type examen, livret, feuille de réponses, lecture et analyse en un seul parcours.",
+    "hi": "विषय से परीक्षा तक: विषय चुनें, AI आपके नाम से संदर्भ-सहित पाठ नोट तैयार करे; उसी नोट से परीक्षा-शैली के प्रश्न, पुस्तिका, उत्तर पत्रक, जाँच और विश्लेषण एक ही प्रवाह में।",
+    "id": "Dari topik ke ujian: pilih topik dan biarkan AI menyusun catatan pelajaran berreferensi atas nama Anda; dari catatan itu soal bergaya ujian, buklet, lembar jawaban, pemindaian, dan analisis dalam satu alur.",
+    "it": "Dall'argomento all'esame: scegli un argomento e l'IA prepara una dispensa con bibliografia a tuo nome; da lì domande in stile esame, fascicolo, foglio risposte, lettura e analisi in un unico flusso.",
+    "ja": "トピックから試験へ：トピックを選ぶと、AI が出典付きの授業ノートをあなたの名前で作成。そこから試験形式の問題、問題冊子、答案用紙、読み取り、分析まで一つの流れで。",
+    "ko": "주제에서 시험까지: 주제를 고르면 AI가 참고문헌이 달린 수업 노트를 내 이름으로 작성합니다. 그 노트로 시험형 문제, 문제지, 답안지, 채점, 분석까지 한 번에.",
+    "p": [],
+    "pt": "Do tema ao exame: escolha um tema e a IA prepara um apontamento com bibliografia em seu nome; a partir dele, perguntas ao estilo de exame, caderno, folha de respostas, leitura e análise num só fluxo.",
+    "ru": "От темы к экзамену: выберите тему, и ИИ подготовит конспект со списком источников под вашим именем; из него вопросы в стиле экзамена, буклет, бланк ответов, проверка и анализ в одном потоке.",
+    "tr": "Konudan sınava: konu seç, yapay zekâ kaynakçalı ders notunu senin adınla hazırlasın; nottan sınav tarzında sorular, kitapçık, optik form, okuma ve analiz tek akışta.",
+    "zh": "从知识点到考试：选择知识点，AI 以您的名义生成附参考文献的课堂笔记；再由笔记生成考试风格题目、试题册、答题卡、阅卷与分析，一气呵成。"
+   },
+   {
+    "ar": "نمط الأسئلة: 40 نمطًا جاهزًا للاختبارات أو نمطك الخاص (أنماطي)؛ وأسئلة بأشكال عند الحاجة.",
+    "az": "Sual tərzi: 40 hazır imtahan tərzi və ya öz tərziniz (Tərzlərim); lazım olduqda şəkilli suallar.",
+    "de": "Fragestil: 40 fertige Prüfungsstile oder Ihr eigener Stil (Meine Stile); bei Bedarf Fragen mit Abbildungen.",
+    "en": "Question style: 40 ready-made exam styles or your own style (My styles); questions with figures when needed.",
+    "es": "Estilo de pregunta: 40 estilos de examen listos o tu propio estilo (Mis estilos); preguntas con figuras cuando haga falta.",
+    "fr": "Style de question : 40 styles d'examen prêts ou votre propre style (Mes styles) ; questions avec figures si nécessaire.",
+    "hi": "प्रश्न शैली: 40 तैयार परीक्षा शैलियाँ या आपकी अपनी शैली (मेरी शैलियाँ); ज़रूरत पड़ने पर चित्र वाले प्रश्न।",
+    "id": "Gaya soal: 40 gaya ujian siap pakai atau gaya Anda sendiri (Gaya saya); soal bergambar bila perlu.",
+    "it": "Stile delle domande: 40 stili d'esame pronti o il tuo stile (I miei stili); domande con figure quando serve.",
+    "ja": "問題スタイル：40 種類の試験スタイルまたは自分のスタイル（マイスタイル）。必要に応じて図入りの問題も。",
+    "ko": "문제 스타일: 40가지 시험 스타일 또는 나만의 스타일(내 스타일), 필요하면 그림이 들어간 문제도.",
+    "p": [],
+    "pt": "Estilo de pergunta: 40 estilos de exame prontos ou o seu próprio estilo (Os meus estilos); perguntas com figuras quando necessário.",
+    "ru": "Стиль вопросов: 40 готовых экзаменационных стилей или ваш собственный (Мои стили); при необходимости вопросы с рисунками.",
+    "tr": "Soru tarzı: 40 hazır sınav tarzı ya da kendi tarzın (Tarzlarım); gerektiğinde şekilli sorular.",
+    "zh": "题目风格：40 种现成考试风格或您自己的风格（我的风格）；需要时可生成带图题目。"
+   },
+   {
+    "ar": "حُدّث الدليل والفيديوهات وأكاديمية Netice بالميزات الجديدة، واكتملت الترجمات الناقصة.",
+    "az": "Bələdçi, videolar və Netice Akademiya yeni xüsusiyyətlərlə yeniləndi; çatışmayan tərcümələr tamamlandı.",
+    "de": "Anleitung, Videos und Netice Akademie um die neuen Funktionen ergänzt; fehlende Übersetzungen vervollständigt.",
+    "en": "The guide, videos and Netice Academy now cover the new features; missing translations completed.",
+    "es": "La guía, los vídeos y Netice Academia incluyen las nuevas funciones; se completaron las traducciones que faltaban.",
+    "fr": "Le guide, les vidéos et Netice Académie couvrent les nouvelles fonctions ; traductions manquantes complétées.",
+    "hi": "गाइड, वीडियो और Netice अकादमी नई सुविधाओं के साथ अपडेट; छूटे अनुवाद पूरे किए गए।",
+    "id": "Panduan, video, dan Netice Akademi diperbarui dengan fitur baru; terjemahan yang kurang telah dilengkapi.",
+    "it": "Guida, video e Netice Accademia aggiornati con le nuove funzioni; completate le traduzioni mancanti.",
+    "ja": "ガイド、動画、Netice アカデミーを新機能に合わせて更新し、不足していた翻訳を補いました。",
+    "ko": "가이드, 동영상, Netice 아카데미에 새 기능을 반영하고 빠진 번역을 채웠습니다.",
+    "p": [],
+    "pt": "O guia, os vídeos e a Netice Academia incluem as novas funções; traduções em falta concluídas.",
+    "ru": "Руководство, видео и Академия Netice дополнены новыми функциями; недостающие переводы завершены.",
+    "tr": "Kılavuz, videolar ve Netice Akademi yeni özelliklerle güncellendi; eksik çeviriler tamamlandı.",
+    "zh": "使用指南、视频和 Netice 学院已加入新功能；缺失的翻译已补全。"
+   }
+  ],
   "1.0.3": [
    {
     "ar": "شاشة بدء أكثر سلاسة؛ ويفتح التطبيق بشكل أسرع.",
