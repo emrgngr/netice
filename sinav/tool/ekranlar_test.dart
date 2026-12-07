@@ -48,6 +48,7 @@ import 'package:netice_sinav/core/security.dart';
 import 'package:netice_sinav/core/updates.dart';
 import 'package:netice_sinav/ui/security_screen.dart';
 import 'package:netice_sinav/ui/update_ui.dart';
+import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
@@ -423,6 +424,39 @@ void main() {
           await tester.drag(find.byType(Scrollable).first, const Offset(0, 120));
           await tester.pump(const Duration(milliseconds: 600));
         });
+      }
+    }
+    debugDisableShadows = true;
+  });
+
+  // 1.0.2–1.0.7 yenilikleri (tanıtım videoları): konu anlatımı, menü, arama,
+  // resmî çıkmış sorular, MEBİ kısayolu, resmî sınav takvimi.
+  testWidgets('yenilikler', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    final topic = Content.topic('osmanli_kurulus')!;
+    final lgsTopic = Content.topicsOf('lgs').firstWhere((t) => t.title.isNotEmpty);
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
+        final p = demoProgress();
+        await shot(tester, app(p, night, TopicScreen(topic: topic)), size, '${d}_80_konu_anlatimi_$m', then: () async {
+          await tester.drag(find.byType(Scrollable).first, Offset(0, d == 'tel' ? -900 : -600));
+          await tester.pump(const Duration(milliseconds: 600));
+        });
+        await shot(tester, app(p, night, const Shell()), size, '${d}_81_menu_$m', then: () async {
+          AppMenuDrawer.open(tester.element(find.byType(Shell)));
+          await tester.pump(const Duration(milliseconds: 800));
+        });
+        await shot(tester, app(p, night, const SearchScreen(query: 'Lozan')), size, '${d}_82_arama_$m', then: () async {
+          await tester.pump(const Duration(milliseconds: 800));
+        });
+        await shot(tester, app(p, night, const OfficialPapersScreen()), size, '${d}_83_cikmis_sorular_$m');
+        final l = demoProgress()..finishOnboarding(selected: ['lgs', 'yks_tyt'], active: 'lgs', target: 450, goal: 40, name: 'Ece');
+        await shot(tester, app(l, night, TopicScreen(topic: lgsTopic)), size, '${d}_84_mebi_$m');
+        await shot(tester, app(p, night, const CalendarScreen()), size, '${d}_85_resmi_takvim_$m');
       }
     }
     debugDisableShadows = true;
