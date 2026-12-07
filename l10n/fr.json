@@ -5595,5 +5595,7 @@
 "Tüm nedenler ({0})": "Toutes les causes ({0})",
 "{0}: {1}": "{0} : {1}",
 "Öğrenci hangi kitapçığı kullandı? ({0} kâğıt kontrol bekliyor)": "Quel sujet l'élève a-t-il utilisé ? ({0} feuilles à vérifier)",
-"Öğrencilerden işaretleri koyu kurşun kalemle (2B) doldurmalarını isteyin.": "Demandez aux élèves de remplir les cases avec un crayon foncé (2B)."
+"Öğrencilerden işaretleri koyu kurşun kalemle (2B) doldurmalarını isteyin.": "Demandez aux élèves de remplir les cases avec un crayon foncé (2B).",
+"Kitapçık türü boş ya da çift işaretli kâğıt artık A sayılmıyor: cevaplara en çok uyan kitapçık önerilir ve kâğıt kontrole düşer.": "Une feuille dont le type de sujet est vide ou coché deux fois n'est plus comptée comme A : le sujet qui correspond le mieux aux réponses est proposé et la feuille passe en vérification.",
+"Okunamayan kâğıtlarda asıl neden ve çözümü: boş sayfa, düşük çözünürlük, karanlık, soluk, ışık yansıması, bulanık, kesik köşe… Okunamayan kâğıtlar ekranında nedenlere göre süzgeç.": "Les feuilles illisibles indiquent désormais la vraie cause et la solution : page vide, faible résolution, sombre, pâle, reflet, flou, coin coupé… Filtre par cause sur l'écran des feuilles illisibles."
 }

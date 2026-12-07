@@ -5595,5 +5595,7 @@
 "Tüm nedenler ({0})": "All causes ({0})",
 "{0}: {1}": "{0}: {1}",
 "Öğrenci hangi kitapçığı kullandı? ({0} kâğıt kontrol bekliyor)": "Which booklet did the student use? ({0} sheets awaiting review)",
-"Öğrencilerden işaretleri koyu kurşun kalemle (2B) doldurmalarını isteyin.": "Ask students to fill in the marks with a dark pencil (2B)."
+"Öğrencilerden işaretleri koyu kurşun kalemle (2B) doldurmalarını isteyin.": "Ask students to fill in the marks with a dark pencil (2B).",
+"Kitapçık türü boş ya da çift işaretli kâğıt artık A sayılmıyor: cevaplara en çok uyan kitapçık önerilir ve kâğıt kontrole düşer.": "A sheet with a blank or double-marked booklet type is no longer counted as A: the booklet that best matches the answers is suggested and the sheet goes to review.",
+"Okunamayan kâğıtlarda asıl neden ve çözümü: boş sayfa, düşük çözünürlük, karanlık, soluk, ışık yansıması, bulanık, kesik köşe… Okunamayan kâğıtlar ekranında nedenlere göre süzgeç.": "Unread sheets now show the real cause and how to fix it: blank page, low resolution, dark, faint, glare, blurry, cut-off corner… Filter by cause on the Unread sheets screen."
 }

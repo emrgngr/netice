@@ -5530,5 +5530,7 @@
 "Tüm nedenler ({0})": "Todas as causas ({0})",
 "{0}: {1}": "{0}: {1}",
 "Öğrenci hangi kitapçığı kullandı? ({0} kâğıt kontrol bekliyor)": "Qual caderno o aluno usou? ({0} folhas aguardando revisão)",
-"Öğrencilerden işaretleri koyu kurşun kalemle (2B) doldurmalarını isteyin.": "Peça aos alunos que preencham as marcações com lápis escuro (2B)."
+"Öğrencilerden işaretleri koyu kurşun kalemle (2B) doldurmalarını isteyin.": "Peça aos alunos que preencham as marcações com lápis escuro (2B).",
+"Kitapçık türü boş ya da çift işaretli kâğıt artık A sayılmıyor: cevaplara en çok uyan kitapçık önerilir ve kâğıt kontrole düşer.": "Uma folha com o tipo de caderno em branco ou marcado duas vezes não é mais contada como A: o caderno que melhor corresponde às respostas é sugerido e a folha vai para revisão.",
+"Okunamayan kâğıtlarda asıl neden ve çözümü: boş sayfa, düşük çözünürlük, karanlık, soluk, ışık yansıması, bulanık, kesik köşe… Okunamayan kâğıtlar ekranında nedenlere göre süzgeç.": "As folhas não lidas agora mostram a causa real e como corrigir: página em branco, baixa resolução, escura, clara, reflexo, desfocada, canto cortado… Filtro por causa na tela de folhas não lidas."
 }
