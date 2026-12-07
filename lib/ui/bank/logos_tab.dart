@@ -1,14 +1,14 @@
 // Kütüphane > Logolar: okul, kurs, akademi logolarını yükleme; kitapçık
 // kapağında ve optik formda kullanılacak logoyu seçme.
 
-import 'dart:math' as math;
 import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:file_picker/file_picker.dart';
-import 'package:image/image.dart' as img;
 import 'package:material_ui/material_ui.dart';
 
 import '../../bank/bank_models.dart';
+import '../../core/image_shrink.dart';
 import '../../l10n/l10n.dart';
 import '../../main.dart';
 import '../service_cards.dart' show ChunkedList;
@@ -28,18 +28,26 @@ Future<(Uint8List, String)?> pickLogoFile(BuildContext context) async {
     if (files.isEmpty) return null;
     final f = files.first;
     var bytes = await f.readAsBytes();
-    final im = img.decodeImage(bytes);
+    // Telefonun çözücüsüyle küçültülerek açılır (büyük fotoğraflar tam
+    // boyut açılınca "Out of Memory" veriyordu).
+    final im = await decodeScaled(bytes, 800);
     if (im == null) {
       if (context.mounted) toast(context, tr('Görsel açılamadı.'));
       return null;
     }
-    final big = math.max(im.width, im.height) > 800;
+    final atLimit = (im.width >= im.height ? im.width : im.height) >= 800;
+    final scaled = await () async {
+      try {
+        final d = await im.toByteData(format: ui.ImageByteFormat.png);
+        return d?.buffer.asUint8List();
+      } finally {
+        im.dispose();
+      }
+    }();
     final isPng = bytes.length > 4 && bytes[0] == 0x89 && bytes[1] == 0x50;
     final isJpg = bytes.length > 2 && bytes[0] == 0xFF && bytes[1] == 0xD8;
-    if (big || (!isPng && !isJpg)) {
-      final small = big ? img.copyResize(im, width: im.width >= im.height ? 800 : null, height: im.height > im.width ? 800 : null) : im;
-      bytes = Uint8List.fromList(img.encodePng(small));
-    }
+    // Büyük ya da PNG/JPG dışı (WEBP…) görseller küçültülmüş PNG olarak saklanır.
+    if (scaled != null && (atLimit || bytes.length > 600 * 1024 || (!isPng && !isJpg))) bytes = scaled;
     var name = f.name;
     if (name.contains('.')) name = name.substring(0, name.lastIndexOf('.'));
     return (bytes, name.replaceAll(RegExp(r'[_-]+'), ' ').trim());

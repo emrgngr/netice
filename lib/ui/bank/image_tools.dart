@@ -8,6 +8,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:printing/printing.dart';
 
+import '../../core/image_shrink.dart';
 import '../../l10n/l10n.dart';
 import '../theme.dart';
 import '../widgets.dart';
@@ -26,14 +27,25 @@ class DocPage {
 
 /// Görseli [rel] (0–1 arası) dikdörtgeninden keser, en fazla [maxW] genişliğe
 /// küçültür ve JPG olarak döndürür.
-Future<Uint8List> cropBytes(Uint8List src, Rect? rel, {int maxW = 1600}) =>
-    compute(_crop, (src, rel == null ? null : [rel.left, rel.top, rel.right, rel.bottom], maxW));
+///
+/// Görsel önce telefonun çözücüsüyle küçültülerek açılır: büyük kamera
+/// fotoğrafları tam boyut açılınca uygulama "Out of Memory" veriyordu.
+Future<Uint8List> cropBytes(Uint8List src, Rect? rel, {int maxW = 1600}) async {
+  final r = rel == null ? null : [rel.left, rel.top, rel.right, rel.bottom];
+  final pre = await decodeScaledImage(src, math.max(2400, (maxW * 1.5).round()));
+  if (pre != null) return compute(_cropImage, (pre, r, maxW));
+  return compute(_crop, (src, r, maxW));
+}
 
 Uint8List _crop((Uint8List, List<double>?, int) a) {
   final (src, r, maxW) = a;
-  var im = img.decodeImage(src);
+  final im = img.decodeImage(src);
   if (im == null) return src;
-  im = img.bakeOrientation(im);
+  return _cropImage((img.bakeOrientation(im), r, maxW));
+}
+
+Uint8List _cropImage((img.Image, List<double>?, int) a) {
+  var (im, r, maxW) = a;
   if (r != null) {
     final x = (r[0].clamp(0.0, 1.0) * im.width).round();
     final y = (r[1].clamp(0.0, 1.0) * im.height).round();

@@ -112,8 +112,19 @@ Future<Uint8List> buildBookletPdf(
   final dir = L10n.rtl ? pw.TextDirection.rtl : pw.TextDirection.ltr;
   final multi = plan.variants.length > 1;
   final date = o.date ?? DateTime.now();
-  final logoBytes = o.logoId == null ? null : image(o.logoId);
-  final logo = logoBytes == null ? null : pw.MemoryImage(logoBytes);
+  // Aynı görsel (soru görseli, logo) belgeye bir kez gömülsün: her
+  // kitapçık türünde ve ölçümde yeni MemoryImage açılınca PDF şişiyor,
+  // PNG'ler her seferinde yeniden çözülüyordu (bellek).
+  final memImages = <String, pw.MemoryImage?>{};
+  pw.MemoryImage? memImage(String? id) {
+    if (id == null) return null;
+    return memImages.putIfAbsent(id, () {
+      final b = image(id);
+      return b == null ? null : pw.MemoryImage(b);
+    });
+  }
+
+  final logo = memImage(o.logoId);
 
   double measure(pw.Widget w, double width) {
     final box = pw.SizedBox(width: width, child: w);
@@ -124,9 +135,8 @@ Future<Uint8List> buildBookletPdf(
   // ———————————————————————————— Parçalar
 
   pw.Widget imageBox(String? id, double width, double maxH) {
-    final bytes = image(id);
-    if (bytes == null) return pw.SizedBox();
-    final img = pw.MemoryImage(bytes);
+    final img = memImage(id);
+    if (img == null) return pw.SizedBox();
     final iw = (img.width ?? 600).toDouble(), ih = (img.height ?? 400).toDouble();
     // Kesilmiş görseller ~150 dpi; küçük görseller büyütülmesin.
     var w = math.min(width, iw * 0.55);
@@ -167,11 +177,11 @@ Future<Uint8List> buildBookletPdf(
               child: pw.Text('${_letter(i)})', style: pw.TextStyle(fontSize: fs, fontWeight: pw.FontWeight.bold, color: kids ? kidInk : null))),
           pw.Expanded(
             child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
-              if (i < imgs.length && image(imgs[i]) != null)
+              if (i < imgs.length && memImage(imgs[i]) != null)
                 pw.Container(
                   height: math.min(fs * 7, cellW * 0.75),
                   alignment: pw.Alignment.topLeft,
-                  child: pw.Image(pw.MemoryImage(image(imgs[i])!), fit: pw.BoxFit.contain),
+                  child: pw.Image(memImage(imgs[i])!, fit: pw.BoxFit.contain),
                 ),
               if (texts[i].trim().isNotEmpty) pw.Text(texts[i], style: style),
             ]),
