@@ -309,6 +309,7 @@ class _ProScreenState extends State<ProScreen> {
                 ),
               ),
               const _PriceLock(),
+              if (_plans.any((p) => p.details != null)) const _StoreCurrencyLine(),
               const _OneLicenseLine(),
               const SizedBox(height: 14),
               Center(
@@ -766,6 +767,34 @@ class _OtherDeviceCardState extends State<_OtherDeviceCard> {
 }
 
 /// "Bir öğretmen, bir lisans" notu (satın alma bölümünde).
+/// Mağaza fiyatı gösterilirken: para birimi uygulama dilinden değil, mağaza
+/// hesabının ülkesinden gelir (ör. Türkiye hesabında İngilizce arayüzde de ₺).
+class _StoreCurrencyLine extends StatelessWidget {
+  const _StoreCurrencyLine();
+
+  @override
+  Widget build(BuildContext context) {
+    final store = Platform.isIOS || Platform.isMacOS
+        ? 'App Store'
+        : Platform.isWindows
+            ? 'Microsoft Store'
+            : 'Google Play';
+    return Padding(
+      padding: const EdgeInsets.only(top: 8),
+      child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        const Icon(Icons.currency_exchange_rounded, color: Color(0xFF7BE0B4), size: 18),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Text(
+            tr('Fiyat ve para birimi, uygulamanın dilinden değil {0} hesabınızın ülkesinden gelir; ödeme bu para birimiyle yapılır.', [store]),
+            style: const TextStyle(color: Color(0xFF7BE0B4), fontSize: 12.5, fontWeight: FontWeight.w600, height: 1.35),
+          ),
+        ),
+      ]),
+    );
+  }
+}
+
 class _OneLicenseLine extends StatelessWidget {
   const _OneLicenseLine();
 
