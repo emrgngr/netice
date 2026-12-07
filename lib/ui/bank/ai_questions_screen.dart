@@ -15,6 +15,7 @@ import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'booklet_wizard_screen.dart';
+import 'folders.dart' show originIcon, originColor;
 import 'note_original.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
@@ -68,12 +69,27 @@ Future<void> pickNoteForAi(BuildContext context) async {
 class AiQuestionsScreen extends StatefulWidget {
   final String noteId;
 
+  /// Kütüphanede birden çok not seçildiyse hepsi (ilk [noteId]); soru
+  /// sayısı notlara eşit bölünür, her not kendi isteğiyle gönderilir.
+  final List<String> noteIds;
+
   /// Önizleme ve testler için hazır öneriler.
   final List<BankQuestion> initialDrafts;
 
   /// Kitapçık sihirbazından açıldıysa eklenen sorular sihirbaza geri döner.
   final bool forBooklet;
-  const AiQuestionsScreen({super.key, required this.noteId, this.initialDrafts = const [], this.forBooklet = false});
+  const AiQuestionsScreen(
+      {super.key, required this.noteId, this.noteIds = const [], this.initialDrafts = const [], this.forBooklet = false});
+
+  /// Kütüphanede seçilen notların hepsinden birlikte soru üretir.
+  static Future<void> openMany(BuildContext context, List<BankNote> notes) async {
+    if (notes.isEmpty) return;
+    if (notes.length == 1) return open(context, notes.first);
+    await AiUsage.instance.load();
+    if (!context.mounted) return;
+    await Navigator.of(context).push(MaterialPageRoute(
+        builder: (_) => AiQuestionsScreen(noteId: notes.first.id, noteIds: [for (final n in notes) n.id])));
+  }
 
   static Future<void> open(BuildContext context, BankNote n) async {
     await AiUsage.instance.load();
@@ -99,12 +115,28 @@ class _Draft {
   BankQuestion q;
   bool selected = true;
   bool added = false;
-  _Draft(this.q);
+
+  /// Sorunun üretildiği not (çoklu seçimde klasör ve not bağı için).
+  final String? noteId;
+  _Draft(this.q, [this.noteId]);
+}
+
+/// [count] soruyu [k] nota olabildiğince eşit böler (ilk notlar bir fazla).
+List<int> splitAcrossNotes(int count, int k) {
+  if (k <= 0) return const [];
+  final base = count ~/ k, rem = count % k;
+  return [for (var i = 0; i < k; i++) base + (i < rem ? 1 : 0)];
 }
 
 class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
   AiUsage get _usage => AiUsage.instance;
   late BankNote? _note = bank.noteById(widget.noteId);
+
+  /// Soru üretilecek notların hepsi (tek notta yalnız [_note]).
+  List<BankNote> get _notes {
+    final ids = widget.noteIds.isEmpty ? [widget.noteId] : widget.noteIds;
+    return [for (final id in ids) ?bank.noteById(id)];
+  }
   int _count = 20;
   late bool _kids = _defaultKids();
   late int _choices = _kids ? 3 : _defaultChoices();
@@ -178,8 +210,8 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
       _usage.giveConsent();
     }
     final count = math.min(_count, left);
-    // Yüzdeyle: her zorluk için ayrı istek (ör. 6 kolay, 10 orta, 4 zor).
-    final plan = aiDifficultyPlan(count, _difficulty, pcts: _byPct ? (_easyPct, _mediumPct, _hardPct) : null);
+    final notes = _notes.isEmpty ? [note] : _notes;
+    final shares = splitAcrossNotes(count, notes.length);
     setState(() {
       _busy = true;
       _error = null;
@@ -189,35 +221,59 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
     });
     // 20'den fazlası 20'şerlik parçalarla üretilir; her parça öncekileri tekrar etmez.
     final made = <String>[];
+    final skipped = <String>[];
     try {
-      // Yazısı az olan (taranmış) belgede orijinalin ilk sayfaları da gönderilir.
-      final pages = note.body.trim().length < 400 ? await notePageImages(note) : const <Uint8List>[];
-      plan:
-      for (final (difficulty, want) in plan) {
-        final tag = aiDifficultyTag(difficulty);
-        var got = 0;
-        while (got < want) {
-          final n = math.min(aiMaxPerRequest, want - got);
-          final r = await generateAiQuestions(
-            note,
-            AiOptions(count: n, choices: _choices, difficulty: difficulty, types: _types, kids: _kids, style: _style),
-            store: bank,
-            usage: _usage,
-            tier: tier,
-            alsoAvoid: made,
-            pageImages: pages,
-          );
+      notes:
+      for (var k = 0; k < notes.length; k++) {
+        final nt = notes[k];
+        if (shares[k] <= 0) continue;
+        // Yüzdeyle: her zorluk için ayrı istek (ör. 6 kolay, 10 orta, 4 zor).
+        final plan = aiDifficultyPlan(shares[k], _difficulty, pcts: _byPct ? (_easyPct, _mediumPct, _hardPct) : null);
+        try {
+          // Yazısı az olan (taranmış) belgede orijinalin ilk sayfaları da gönderilir.
+          final pages = nt.body.trim().length < 400 ? await notePageImages(nt) : const <Uint8List>[];
+          plan:
+          for (final (difficulty, want) in plan) {
+            final tag = aiDifficultyTag(difficulty);
+            var got = 0;
+            while (got < want) {
+              final n = math.min(aiMaxPerRequest, want - got);
+              final r = await generateAiQuestions(
+                nt,
+                AiOptions(count: n, choices: _choices, difficulty: difficulty, types: _types, kids: _kids, style: _style),
+                store: bank,
+                usage: _usage,
+                tier: tier,
+                alsoAvoid: made,
+                pageImages: pages,
+              );
+              if (!mounted) return;
+              made.addAll(r.questions.map((q) => q.text));
+              setState(() {
+                _drafts.insertAll(0, r.questions.map((q) => _Draft(tag == null ? q : q.copyWith(difficulty: tag), nt.id)));
+                _done += n;
+                _problem = r.problem;
+              });
+              got += n;
+              // Not daha fazlasına yetmiyorsa durulur.
+              if (r.questions.isEmpty || r.problem.isNotEmpty) break plan;
+            }
+          }
+        } on AiException catch (e) {
+          // Çoklu seçimde tek notun sorunu (çok kısa vb.) ötekileri durdurmaz.
+          if (e.quota || notes.length == 1) rethrow;
+          skipped.add(nt.displayTitle);
           if (!mounted) return;
-          made.addAll(r.questions.map((q) => q.text));
-          setState(() {
-            _drafts.insertAll(0, r.questions.map((q) => _Draft(tag == null ? q : q.copyWith(difficulty: tag))));
-            _done += n;
-            _problem = r.problem;
-          });
-          got += n;
-          // Not daha fazlasına yetmiyorsa durulur.
-          if (r.questions.isEmpty || r.problem.isNotEmpty) break plan;
+          setState(() => _done += shares[k]);
+          if (_usage.remaining(tier) <= 0) break notes;
         }
+      }
+      if (!mounted) return;
+      if (skipped.isNotEmpty) {
+        setState(() => _problem = [
+              if (_problem.isNotEmpty) _problem,
+              tr('Şu notlardan soru üretilemedi: {0}', [skipped.join(', ')]),
+            ].join('\n'));
       }
       if (made.isEmpty && _problem.isEmpty && mounted) {
         setState(() => _error = tr('Bu nottan soru üretilemedi. Notun ders içeriği olduğundan emin olun.'));
@@ -236,9 +292,18 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
     if (list.isEmpty) return;
     // Nottan üretilen sorular notun klasörüyle aynı adlı soru klasörüne girer
     // (Kütüphane'de açık bir soru klasörü yoksa).
-    final note = _note;
-    final folder = bank.folderById(bank.openQuestionFolder) == null && note != null ? bank.mirrorFolder(note.folderId, FolderKind.questions) : null;
-    bank.addQuestions(list.map((d) => d.q.copyWith(updated: DateTime.now(), folderId: d.q.folderId ?? folder)));
+    final openFolder = bank.folderById(bank.openQuestionFolder) != null;
+    String? folderFor(_Draft d) {
+      if (openFolder) return null;
+      final note = d.noteId == null ? _note : bank.noteById(d.noteId!) ?? _note;
+      return note == null ? null : bank.mirrorFolder(note.folderId, FolderKind.questions);
+    }
+
+    bank.addQuestions(list.map((d) => d.q.copyWith(
+          updated: DateTime.now(),
+          folderId: d.q.folderId ?? folderFor(d),
+          noteId: d.q.noteId ?? d.noteId,
+        )));
     setState(() {
       for (final d in list) {
         d.added = true;
@@ -338,7 +403,7 @@ class _AiQuestionsScreenState extends State<AiQuestionsScreen> {
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 820),
             child: ListView(padding: const EdgeInsets.fromLTRB(14, 4, 14, 32), children: [
-              _NoteHeader(note),
+              if (_notes.length > 1) _NotesHeader(_notes) else _NoteHeader(note),
               const SizedBox(height: 12),
               Card(
                 child: Padding(
@@ -613,6 +678,59 @@ class _NoteHeader extends StatelessWidget {
             ),
           ]),
         ),
+      ]),
+    );
+  }
+}
+
+/// Birden çok not seçildiğinde üst bilgi: kaç not, adları, soru dağılımı.
+class _NotesHeader extends StatelessWidget {
+  final List<BankNote> notes;
+  const _NotesHeader(this.notes);
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    const c = NColors.emerald;
+    final subjects = {for (final n in notes) if (n.subject.isNotEmpty) n.subject};
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: c.withValues(alpha: 0.08),
+        borderRadius: BorderRadius.circular(16),
+        border: const BorderDirectional(start: BorderSide(color: c, width: 4)),
+      ),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          IconBadge(Icons.library_books_rounded, color: c),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(tr('{0} not seçildi', [notes.length]), style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+              const SizedBox(height: 2),
+              Text(
+                [
+                  if (subjects.isNotEmpty) subjects.take(3).join(', '),
+                  tr('Soru sayısı notlara eşit bölünür.'),
+                ].join(' · '),
+                style: TextStyle(fontSize: 12.5, color: t.colorScheme.onSurface.withValues(alpha: 0.65)),
+              ),
+            ]),
+          ),
+        ]),
+        const SizedBox(height: 10),
+        Wrap(spacing: 6, runSpacing: 6, children: [
+          for (final n in notes.take(8))
+            Chip(
+              visualDensity: VisualDensity.compact,
+              avatar: Icon(originIcon(n.type), size: 16, color: originColor(n.type)),
+              label: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 220),
+                child: Text(n.displayTitle, maxLines: 1, overflow: TextOverflow.ellipsis),
+              ),
+            ),
+          if (notes.length > 8) Chip(visualDensity: VisualDensity.compact, label: Text(tr('+{0} not', [notes.length - 8]))),
+        ]),
       ]),
     );
   }
