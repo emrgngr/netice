@@ -16,6 +16,7 @@ import 'ui/day_night.dart';
 import 'ui/home_screen.dart';
 import 'ui/music_player_bar.dart';
 import 'ui/splash_screen.dart';
+import 'ui/system_bar_guard.dart';
 import 'ui/theme.dart';
 
 void main() {
@@ -85,7 +86,8 @@ class NeticeApp extends StatelessWidget {
           navigatorObservers: [back.observer],
           // Yüzen müzik çalar her sayfanın üstünde durur (yalnız müzik açıksa görünür).
           builder: (context, child) {
-            final page = back.wrap(MusicOverlay(navigatorKey: back.navigatorKey, child: child ?? const SizedBox()));
+            // Alt sistem şeridi (3 tuş / hareket çubuğu) tüm sayfalarda ayrılır.
+            final page = SystemBarGuard(child: back.wrap(MusicOverlay(navigatorKey: back.navigatorKey, child: child ?? const SizedBox())));
             if (textScale == 1.0) return page;
             final mq = MediaQuery.of(context);
             return MediaQuery(

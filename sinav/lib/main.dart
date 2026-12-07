@@ -14,6 +14,7 @@ import 'ui/onboarding_screen.dart';
 import 'ui/scope.dart';
 import 'ui/shell.dart';
 import 'ui/splash_screen.dart';
+import 'ui/system_bar_guard.dart';
 import 'ui/theme.dart';
 
 Future<void> main() async {
@@ -66,7 +67,8 @@ class SinavApp extends StatelessWidget {
           themeMode: DayNight.resolve(progress.themeMode, dayStart: progress.dayStartHour, nightStart: progress.nightStartHour),
           builder: (context, child) => MediaQuery(
             data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(progress.textScale)),
-            child: child!,
+            // Alt sistem şeridi (3 tuş / hareket çubuğu) tüm sayfalarda ayrılır.
+            child: SystemBarGuard(child: child!),
           ),
           home: !progress.loaded
               ? const _Loading()
