@@ -1086,14 +1086,22 @@ class AdEmptyCard extends StatelessWidget {
                     children: [
                       Icon(Icons.campaign_rounded, color: NColors.amber, size: 34 * k),
                       SizedBox(height: 8 * k),
-                      Text(
-                        tr('Burada reklamınız olsun'),
-                        style: TextStyle(color: Colors.white, fontSize: 20 * k, fontWeight: FontWeight.w900),
+                      Flexible(
+                        child: Text(
+                          tr('Burada reklamınız olsun'),
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: Colors.white, fontSize: 20 * k, fontWeight: FontWeight.w900),
+                        ),
                       ),
                       SizedBox(height: 4 * k),
-                      Text(
-                        tr('Öğretmenlere ve kurumlara ulaşın. Bu alan için bize yazın.'),
-                        style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontSize: 12.5 * k),
+                      Flexible(
+                        child: Text(
+                          tr('Öğretmenlere ve kurumlara ulaşın. Bu alan için bize yazın.'),
+                          maxLines: 3,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontSize: 12.5 * k),
+                        ),
                       ),
                       SizedBox(height: 12 * k),
                       _CtaPill(label: tr('Reklam ver'), scale: k, onTap: () => _apply(context)),

@@ -42,8 +42,13 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - id: d
+        env:
+          MESAJ: ${{ github.event.head_commit.message }}
         run: |
           d="${{ inputs.diller || 'hepsi' }}"
+          # Dal itmesinde commit mesajındaki "[diller: ru ar]" yalnız o dilleri üretir.
+          m=$(printf '%s' "$MESAJ" | grep -oP '\[diller:\s*\K[a-z ]+(?=\])' | head -1 || true)
+          [ -n "$m" ] && d="$m"
           [ "$d" = "hepsi" ] && d="tr en de fr es it pt ru ar az zh ja ko hi id"
           echo "diller=$(printf '%s\n' $d | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
       - name: Sürüm
