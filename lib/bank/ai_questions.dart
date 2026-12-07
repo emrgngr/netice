@@ -15,6 +15,7 @@ import 'package:http/http.dart' as http;
 import 'package:image/image.dart' as img;
 import 'package:path_provider/path_provider.dart';
 
+import '../core/image_shrink.dart';
 import '../core/store.dart';
 import '../l10n/l10n.dart';
 import 'bank_models.dart';
@@ -283,8 +284,15 @@ class AiUsage extends ChangeNotifier {
 /// Görseli sunucuya uygun boyuta getirir (en uzun kenar 1568 px, JPEG).
 /// Görselleri ayrı iş parçacığında küçültüp base64'e çevirir. Ayrı fonksiyon:
 /// kapanış yalnız görselleri taşısın (çağıranın durumu gönderilemez).
-Future<List<String>> shrinkAllForAi(List<Uint8List> raws) =>
-    Isolate.run(() => [for (final b in raws) base64Encode(shrinkForAi(b))]);
+/// Önce telefonun çözücüsüyle küçültülür (büyük fotoğraflar tam boyut
+/// açılınca "Out of Memory" veriyordu); açılamayanlar eski yoldan.
+Future<List<String>> shrinkAllForAi(List<Uint8List> raws) async {
+  final pre = [for (final b in raws) await decodeScaledImage(b, 1568)];
+  return Isolate.run(() => [
+        for (var i = 0; i < raws.length; i++)
+          base64Encode(pre[i] == null ? shrinkForAi(raws[i]) : Uint8List.fromList(img.encodeJpg(pre[i]!, quality: 82))),
+      ]);
+}
 
 Uint8List shrinkForAi(Uint8List bytes) {
   final im = img.decodeImage(bytes);
