@@ -4,13 +4,24 @@
   "bolum": "BÖLMƏ {0}",
   "kapak_alt": "Tanıtım və istifadə bələdçisi",
   "kapak_rozet": "15.800+ ORİJİNAL SUAL",
-  "slogan": "Oxu. Həll et. Nəticəni gör.",
+  "slogan": "Oxu. Həll et. Neticeni gör.",
   "maddeler": [
    "Pulsuz yüklə",
-   "Hesab lazım deyil",
-   "Məlumatlar cihazında"
+   "Hesab tələb olunmur",
+   "Məlumatların cihazında"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Böyük platformalar",
+   "Kiçik tətbiqlər",
+   "Xarici tətbiqlər"
+  ],
+  "kars_not": [
+   "var",
+   "qismən",
+   "yoxdur"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Onlarda nə varsa, bizdə də var, üstəlik daha çoxu",
+   "maddeler": [
+    "Deneme, net və bal",
+    "Süni intellekt və şəkildən sual",
+    "Bütün imtahanlar bir tətbiqdə",
+    "İnternetsiz və hesabsız",
+    "Mevzuat xəbərdarlığı"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Digər tətbiqlərdə nə varsa, burada da var; üstəlik daha çoxu da.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1664,6 +1696,76 @@
      "metin": "Ilişdiyin hər yerdə menyudakı İstifadə təlimatı yanındadır. Hər bölmənin səsli videosu var; videoları endirib paylaşa, təlimatı PDF kimi çap edə bilərsən.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Niyə Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Onlarda nə varsa, bizdə də var",
+     "maddeler": [
+      "Mövzu izahı və xülasə",
+      "Sual bankı və həllər",
+      "Real vaxtlı deneme, net və bal",
+      "Süni intellekt: Yanlışımı izah et",
+      "Şəkildən sual həlli",
+      "Aralıqlı təkrar və ağıllı kartlar",
+      "Düello və həftəlik liqa",
+      "Türkiyə üzrə deneme",
+      "Bal hesablama",
+      "Söz oyunları və tələffüz"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Oxşar tətbiqlərdə nə axtarırsansa, Netice Sınav-da da var: mövzu izahı, həllli sual bankı, real vaxtlı deneme, süni intellektlə səhvin izahı, şəkildən sual həlli, ağıllı kartlar, düello və liqa, Türkiyə üzrə deneme, bal hesablama və söz oyunları. Hamısı bir tətbiqdə.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "YALNIZ NETİCE SINAV-DA",
+     "baslik": "Bizdə daha çoxu var",
+     "maddeler": [
+      "Bütün imtahanlar bir tətbiqdə",
+      "İnternetsiz çalışma",
+      "Hesab açmadan istifadə",
+      "Öz qeydindən podkast və sual",
+      "Mevzuat dəyişəndə xəbərdarlıq",
+      "Fiziki yararlılıq və müsahibə məşqi",
+      "Telefon, planşet və kompüter",
+      "15 dildə menyu",
+      "Müəllimlə bağlantı",
+      "Sərfəli reklamsız versiya"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Üstəlik başqa tətbiqlərdə tapa bilməyəcəyin şeylər də var. Bütün imtahanlar bir yerdə, internetsiz və hesabsız çalışırsan. Öz qeydindən podkast və sual yaradırsan, mevzuat dəyişəndə xəbərin olur. Polis və hərbçi namizədlər üçün fiziki yararlılıq və müsahibə məşqi var. Telefonda, planşetdə, kompüterdə, on beş dildə; müəllimin ilə bağlantılı və sərfəli qiymətlə.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

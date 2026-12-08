@@ -3,14 +3,25 @@
  "_ui": {
   "bolum": "CAPITOLO {0}",
   "kapak_alt": "Presentazione e guida all'uso",
-  "kapak_rozet": "15.800+ DOMANDE ORIGINALI",
-  "slogan": "Leggi. Risolvi. Guarda il risultato.",
+  "kapak_rozet": "OLTRE 15.800 DOMANDE ORIGINALI",
+  "slogan": "Leggi. Risolvi. Scopri il risultato.",
   "maddeler": [
    "Scarica gratis",
-   "Nessun account",
+   "Nessun account richiesto",
    "Dati sul tuo dispositivo"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Grandi piattaforme",
+   "Piccole app",
+   "App straniere"
+  ],
+  "kars_not": [
+   "sì",
+   "in parte",
+   "no"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Ciò che hanno loro, lo abbiamo anche noi, e di più",
+   "maddeler": [
+    "Simulazioni, net e punteggio",
+    "IA e domande da foto",
+    "Tutti gli esami in un'unica app",
+    "Senza internet e senza account",
+    "Avviso sulle norme"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Tutto quello che trovi nelle altre app c'è anche qui, e in più c'è dell'altro.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1664,6 +1696,76 @@
      "metin": "Ovunque ti blocchi, la Guida all'uso nel menu è lì con te. Ogni sezione ha il suo video con voce; puoi scaricare e condividere i video e stampare la guida in PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Perché Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Ciò che hanno loro, c'è anche da noi",
+     "maddeler": [
+      "Lezioni e riassunti",
+      "Banca domande e soluzioni",
+      "Simulazione a tempo reale, net e punteggio",
+      "IA: spiega il mio errore",
+      "Soluzione di domande da foto",
+      "Ripetizione dilazionata e schede intelligenti",
+      "Duello e lega settimanale",
+      "Simulazione nazionale",
+      "Calcolo del punteggio",
+      "Giochi di parole e pronuncia"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Qualsiasi cosa cerchi nelle app simili, la trovi anche in Netice Sınav: spiegazioni degli argomenti, banca di domande con soluzioni, simulazioni a tempo reale, spiegazione degli errori con l'intelligenza artificiale, soluzione di domande da una foto, schede intelligenti, duelli e lega, simulazione nazionale in tutta la Turchia, calcolo del punteggio e giochi di parole. Tutto in un'unica app.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "SOLO IN NETICE SINAV",
+     "baslik": "Da noi c'è di più",
+     "maddeler": [
+      "Tutti gli esami in un'unica app",
+      "Studio senza internet",
+      "Uso senza creare un account",
+      "Podcast e domande dai tuoi appunti",
+      "Avviso se cambia la normativa",
+      "Idoneità fisica e simulazione del colloquio",
+      "Telefono, tablet e computer",
+      "Menu in 15 lingue",
+      "Collegamento con l'insegnante",
+      "Versione senza pubblicità a prezzo accessibile"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Inoltre ci sono cose che nelle altre app non trovi. Studi tutti gli esami in un solo posto, senza internet e senza account. Crei podcast e domande dai tuoi appunti, e se cambia la normativa ti avvisiamo. Per i candidati di polizia ed esercito ci sono l'idoneità fisica e la simulazione del colloquio. Su telefono, tablet e computer, in quindici lingue; collegata al tuo insegnante e a prezzo accessibile.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

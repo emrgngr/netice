@@ -8,9 +8,20 @@
   "maddeler": [
    "Free download",
    "No account needed",
-   "Data stays on your device"
+   "Your data stays on your device"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Big platforms",
+   "Small apps",
+   "Foreign apps"
+  ],
+  "kars_not": [
+   "yes",
+   "partly",
+   "no"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Everything they have, and more",
+   "maddeler": [
+    "Practice exams, nets and scores",
+    "AI and questions from photos",
+    "All exams in one app",
+    "No internet, no account",
+    "Legislation alerts"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Everything other apps have is right here, and there's even more.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1664,6 +1696,76 @@
      "metin": "Wherever you get stuck, the User guide in the menu is right there with you. Every section has a narrated video; you can download and share the videos, and print the guide as a PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Why Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "What they have, we have too",
+     "maddeler": [
+      "Topic lessons and summaries",
+      "Question bank and solutions",
+      "Real-timed exams, nets and scores",
+      "AI: explain my mistake",
+      "Solve questions from a photo",
+      "Spaced repetition and smart flashcards",
+      "Duels and weekly league",
+      "Nationwide practice exam",
+      "Score calculation",
+      "Word games and pronunciation"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Whatever you look for in similar apps, Netice Sınav has it too: topic lessons, a question bank with worked solutions, timed practice exams like the real thing, AI explanations for your mistakes, solving questions from a photo, smart flashcards, duels and leagues, nationwide practice exams, score calculation, and word games. All in one app.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "ONLY IN NETICE SINAV",
+     "baslik": "We offer even more",
+     "maddeler": [
+      "All exams in one app",
+      "Study offline",
+      "Use without an account",
+      "Podcasts and questions from your notes",
+      "Alerts when legislation changes",
+      "Fitness and interview practice",
+      "Phone, tablet and computer",
+      "Menus in 15 languages",
+      "Connect with your teacher",
+      "Affordable ad-free version"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "And there's more you won't find in other apps. You can study every exam in one place, without internet and without an account. You can make podcasts and questions from your own notes, and you'll know when legislation changes. Police and military candidates get physical fitness and interview practice. It works on phone, tablet and computer, in fifteen languages, connects with your teacher, and it's affordably priced.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

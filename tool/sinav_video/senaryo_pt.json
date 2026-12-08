@@ -1,16 +1,27 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (Brazilian Portuguese): python3 tool/sinav_video/senaryo_cevir.py pt. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "SEÇÃO {0}",
+  "bolum": "CAPÍTULO {0}",
   "kapak_alt": "Apresentação e guia de uso",
   "kapak_rozet": "MAIS DE 15.800 QUESTÕES ORIGINAIS",
   "slogan": "Leia. Resolva. Veja o resultado.",
   "maddeler": [
    "Baixe grátis",
-   "Sem precisar de conta",
+   "Sem conta",
    "Dados no seu aparelho"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Grandes plataformas",
+   "Apps pequenos",
+   "Apps estrangeiros"
+  ],
+  "kars_not": [
+   "tem",
+   "parcial",
+   "não tem"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Tem o que eles têm, e muito mais",
+   "maddeler": [
+    "Simulado, net e pontuação",
+    "IA e questões por foto",
+    "Todos os exames em um só app",
+    "Sem internet e sem conta",
+    "Alerta de legislação"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Tudo o que você encontra em outros aplicativos está aqui, e ainda tem mais.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1664,6 +1696,76 @@
      "metin": "Onde você travar, o Guia de uso no menu está ao seu lado. Cada seção tem um vídeo com narração; você pode baixar e compartilhar os vídeos, e imprimir o guia em PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Por que o Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Tem o que eles têm",
+     "maddeler": [
+      "Conteúdo e resumos",
+      "Banco de questões e resoluções",
+      "Simulado com tempo real, net e pontuação",
+      "IA: Explicar meu erro",
+      "Questão resolvida por foto",
+      "Revisão espaçada e cartões inteligentes",
+      "Duelo e liga semanal",
+      "Simulado nacional",
+      "Cálculo de pontuação",
+      "Jogos de palavras e leitura"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Tudo o que você procura em apps parecidos também está no Netice Sınav: explicação de conteúdo, banco de questões resolvidas, simulado com tempo real, explicação de erros com inteligência artificial, resolução de questões por foto, cartões inteligentes, duelo e liga, simulado nacional, cálculo de pontuação e jogos de palavras. Tudo em um só aplicativo.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "SÓ NO NETICE SINAV",
+     "baslik": "Aqui tem mais",
+     "maddeler": [
+      "Todos os exames em um só app",
+      "Estude sem internet",
+      "Use sem criar conta",
+      "Podcast e questões das suas notas",
+      "Alerta quando a legislação muda",
+      "Aptidão física e ensaio de entrevista",
+      "Celular, tablet e computador",
+      "Menu em 15 idiomas",
+      "Conexão com o professor",
+      "Versão sem anúncios a preço acessível"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "E tem mais: coisas que você não encontra em outros apps. Você estuda todos os exames em um só lugar, sem internet e sem conta. Cria podcast e questões a partir das suas próprias notas e é avisado quando a legislação muda. Para candidatos a polícia e forças armadas, há aptidão física e ensaio de entrevista. No celular, no tablet e no computador, em quinze idiomas; conectado ao seu professor e com preço acessível.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

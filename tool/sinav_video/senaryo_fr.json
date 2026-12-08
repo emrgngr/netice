@@ -1,16 +1,27 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (French): python3 tool/sinav_video/senaryo_cevir.py fr. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "PARTIE {0}",
+  "bolum": "CHAPITRE {0}",
   "kapak_alt": "Présentation et guide d'utilisation",
   "kapak_rozet": "15 800+ QUESTIONS ORIGINALES",
-  "slogan": "Lis. Résous. Vois ton résultat.",
+  "slogan": "Lis. Résous. Vois le résultat.",
   "maddeler": [
    "Téléchargement gratuit",
    "Aucun compte requis",
-   "Données sur ton appareil"
+   "Tes données restent sur ton appareil"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Grandes plateformes",
+   "Petites applis",
+   "Applis étrangères"
+  ],
+  "kars_not": [
+   "oui",
+   "en partie",
+   "non"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Ce qu'ils ont, on l'a aussi, et plus encore",
+   "maddeler": [
+    "Examens blancs, nets et points",
+    "IA et question par photo",
+    "Tous les examens dans une seule appli",
+    "Sans internet, sans compte",
+    "Alerte mevzuat"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Tout ce que proposent les autres applis est ici, et même plus.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1664,6 +1696,76 @@
      "metin": "Partout où tu bloques, le Guide d'utilisation du menu est là. Chaque section a sa vidéo commentée ; tu peux télécharger et partager les vidéos, et imprimer le guide en PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Pourquoi Netice Sınav ?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Ce qu'ils ont, on l'a aussi",
+     "maddeler": [
+      "Cours et résumés",
+      "Banque de questions et corrigés",
+      "Examen en temps réel, nets et points",
+      "IA : explique mon erreur",
+      "Question résolue par photo",
+      "Révision espacée et cartes intelligentes",
+      "Duel et ligue hebdomadaire",
+      "Examen blanc national",
+      "Calcul des points",
+      "Jeux de vocabulaire et lecture à voix haute"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Tout ce que tu cherches dans les applis similaires, tu le trouves aussi dans Netice Sınav : cours, banque de questions corrigées, examens blancs en temps réel, explication des erreurs par l'IA, résolution de question par photo, cartes intelligentes, duel et ligue, examens blancs à l'échelle nationale, calcul des points et jeux de vocabulaire. Le tout dans une seule appli.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "SEULEMENT DANS NETICE SINAV",
+     "baslik": "Chez nous, il y a plus",
+     "maddeler": [
+      "Tous les examens dans une seule appli",
+      "Révision sans internet",
+      "Utilisation sans compte",
+      "Podcast et questions depuis tes notes",
+      "Alerte si la mevzuat change",
+      "Aptitude physique et entretien blanc",
+      "Téléphone, tablette et ordinateur",
+      "Menus en 15 langues",
+      "Lien avec l'enseignant",
+      "Version sans pub à petit prix"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Et en plus, il y a des choses que tu ne trouveras pas ailleurs. Tous les examens au même endroit, et tu révises sans internet et sans compte. Tu crées un podcast et des questions à partir de tes propres notes, et tu es prévenu quand la mevzuat change. Pour les candidats police et armée, il y a l'aptitude physique et l'entraînement à l'entretien. Sur téléphone, tablette, ordinateur, en quinze langues ; relié à ton enseignant et à prix abordable.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },
