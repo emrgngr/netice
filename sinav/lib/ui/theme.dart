@@ -119,7 +119,7 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
     fontFamily: font,
     // Rozet ve seri simgeleri (emoji) her platformda renkli görünsün.
     // NotoDil: yalnız ekran görüntüsü testlerinde yüklenir (Latin dışı diller); cihazda sistem yazı tipi kullanılır.
-    fontFamilyFallback: const ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', 'NotoDil'],
+    fontFamilyFallback: _fallback,
     scaffoldBackgroundColor: c.bg,
     extensions: [c],
   );
@@ -131,14 +131,14 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
       elevation: 0,
       scrolledUnderElevation: 0,
       centerTitle: false,
-      titleTextStyle: TextStyle(fontFamily: font, fontSize: 19, fontWeight: FontWeight.w800, color: c.ink),
+      titleTextStyle: TextStyle(fontFamily: font, fontFamilyFallback: _fallback, fontSize: 19, fontWeight: FontWeight.w800, color: c.ink),
     ),
     filledButtonTheme: FilledButtonThemeData(
       style: FilledButton.styleFrom(
         backgroundColor: c.btn,
         foregroundColor: Colors.white,
         minimumSize: const Size(48, 50),
-        textStyle: TextStyle(fontFamily: font, fontWeight: FontWeight.w700, fontSize: 15),
+        textStyle: TextStyle(fontFamily: font, fontFamilyFallback: _fallback, fontWeight: FontWeight.w700, fontSize: 15),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),
     ),
@@ -147,12 +147,12 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
         foregroundColor: c.ink,
         minimumSize: const Size(48, 50),
         side: BorderSide(color: c.line, width: 1.5),
-        textStyle: TextStyle(fontFamily: font, fontWeight: FontWeight.w700, fontSize: 15),
+        textStyle: TextStyle(fontFamily: font, fontFamilyFallback: _fallback, fontWeight: FontWeight.w700, fontSize: 15),
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
       ),
     ),
     textButtonTheme: TextButtonThemeData(
-      style: TextButton.styleFrom(foregroundColor: c.accInk, textStyle: TextStyle(fontFamily: font, fontWeight: FontWeight.w700)),
+      style: TextButton.styleFrom(foregroundColor: c.accInk, textStyle: TextStyle(fontFamily: font, fontFamilyFallback: _fallback, fontWeight: FontWeight.w700)),
     ),
     // Seçili parça yeşil zeminde: yazı ve tik daima beyaz (gece de).
     segmentedButtonTheme: SegmentedButtonThemeData(
@@ -167,7 +167,7 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
     snackBarTheme: SnackBarThemeData(
       behavior: SnackBarBehavior.floating,
       backgroundColor: c.dark ? c.card : c.ink,
-      contentTextStyle: TextStyle(fontFamily: font, color: Colors.white, fontWeight: FontWeight.w600),
+      contentTextStyle: TextStyle(fontFamily: font, fontFamilyFallback: _fallback, color: Colors.white, fontWeight: FontWeight.w600),
     ),
     switchTheme: SwitchThemeData(
       thumbColor: WidgetStateProperty.resolveWith((s) => s.contains(WidgetState.selected) ? Colors.white : c.mute),
@@ -175,3 +175,6 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
     ),
   );
 }
+
+/// Yedek yazı tipleri: tema metin stilleri de kullanır (aksi halde düğme/başlıkta Latin dışı harfler kutu çıkabilir).
+const _fallback = ['Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', 'NotoDil'];

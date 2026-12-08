@@ -1,0 +1,161 @@
+{
+ "netice": [
+  {
+   "id": "tum_ozellikler",
+   "fan": [
+    "ana_sayfa",
+    "analiz",
+    "sonuclar"
+   ]
+  },
+  {
+   "id": "okut",
+   "shot": "okut",
+   "stat": true
+  },
+  {
+   "id": "toplu_okuma",
+   "shot": "yeni_sinav",
+   "stat": true
+  },
+  {
+   "id": "sonuclar",
+   "shot": "sonuclar"
+  },
+  {
+   "id": "analiz",
+   "shot": "analiz"
+  },
+  {
+   "id": "optik_form",
+   "shot": "formlar"
+  },
+  {
+   "id": "soru_bankasi",
+   "shot": "kutuphane_1"
+  },
+  {
+   "id": "kitapcik",
+   "shot": "kitapcik",
+   "stat": true
+  },
+  {
+   "id": "yapay_zeka",
+   "shot": "yz_not"
+  },
+  {
+   "id": "karne_veli",
+   "shot": "veli"
+  },
+  {
+   "id": "kazanim",
+   "shot": "kazanim"
+  },
+  {
+   "id": "genel_analiz",
+   "shot": "sube_karsilastirma"
+  },
+  {
+   "id": "sinifta",
+   "shot": "yarisma"
+  },
+  {
+   "id": "ekrandan_sinav",
+   "shot": "ekrandan_sinav",
+   "stat": true
+  },
+  {
+   "id": "wifi",
+   "shot": "wifi"
+  },
+  {
+   "id": "donem_rapor",
+   "shot": "donem"
+  },
+  {
+   "id": "kurum",
+   "shot": "kurum",
+   "stat": true
+  },
+  {
+   "id": "gizlilik",
+   "shot": "tanitim",
+   "stat": true
+  }
+ ],
+ "sinav": [
+  {
+   "id": "tum_ozellikler",
+   "fan": [
+    "03_konu_ozeti",
+    "01_ana",
+    "06_sonuc"
+   ]
+  },
+  {
+   "id": "konu_ozeti",
+   "shot": "03_konu_ozeti",
+   "stat": true
+  },
+  {
+   "id": "sinav_secimi",
+   "shot": "01_ana",
+   "stat": true
+  },
+  {
+   "id": "hap_bilgi",
+   "shot": "04_hap_bilgi"
+  },
+  {
+   "id": "soru_coz",
+   "shot": "05_soru",
+   "stat": true
+  },
+  {
+   "id": "deneme",
+   "shot": "06_sonuc"
+  },
+  {
+   "id": "yanlis_defteri",
+   "shot": "51_yanlisimi_acikla"
+  },
+  {
+   "id": "podcast",
+   "shot": "31_podcast_oynatici"
+  },
+  {
+   "id": "gunluk_paket",
+   "shot": "10_gunluk_paket",
+   "stat": true
+  },
+  {
+   "id": "duello",
+   "shot": "11_duello"
+  },
+  {
+   "id": "guvenlik",
+   "shot": "70_guvenlik_merkezi"
+  },
+  {
+   "id": "takvim",
+   "shot": "43_sinav_takvimi"
+  },
+  {
+   "id": "kutuphane",
+   "shot": "30_kutuphane_podcast"
+  },
+  {
+   "id": "kelime",
+   "shot": "46_kelime_oyunlari",
+   "stat": true
+  },
+  {
+   "id": "topluluk",
+   "shot": "60_topluluk"
+  },
+  {
+   "id": "gizlilik",
+   "shot": "09_profil_rozetler"
+  }
+ ]
+}
