@@ -101,8 +101,8 @@ class DenemeScreen extends StatelessWidget {
                 child: Wrap(spacing: 28, runSpacing: 14, children: [
                   _HeroNum(tr('ORTALAMA TOPLAM NET'), '${_f(rep.meanTotalNet)} / ${exam.questionCount}'),
                   if (w) _HeroNum(tr('ORTALAMA PUAN'), _f(rep.meanWeighted ?? 0)),
-                  _HeroNum(tr('EN BAŞARILI DERS'), ranked.first.section.name),
-                  _HeroNum(tr('EN ÇOK ÇALIŞILACAK DERS'), ranked.last.section.name),
+                  if (ranked.isNotEmpty) _HeroNum(tr('EN BAŞARILI DERS'), ranked.first.section.name),
+                  if (ranked.isNotEmpty) _HeroNum(tr('EN ÇOK ÇALIŞILACAK DERS'), ranked.last.section.name),
                 ]),
               ),
               SectionTitle(tr('Dersler')),

@@ -216,7 +216,9 @@ class AppStore extends ChangeNotifier {
   String get myInviteCode {
     if (inviteCode == null) {
       inviteCode = Referral.newInviteCode();
-      _changed();
+      // Kod sayfa çizilirken üretilir: dinleyicilere çizim bittikten sonra
+      // haber verilir (çizim sırasında haber vermek hata veriyordu).
+      scheduleMicrotask(_changed);
     }
     return inviteCode!;
   }

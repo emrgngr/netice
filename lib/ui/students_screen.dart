@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/doc_text.dart';
 import '../core/import_export.dart';
 import '../core/spreadsheet.dart';
+import '../core/store.dart';
 import '../core/models.dart';
 import '../main.dart';
 import 'bulk_delete.dart';
@@ -306,6 +307,15 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
     void open(Student s) => Navigator.of(context).push(MaterialPageRoute(
         builder: (_) => StudentDetailScreen(studentId: s.id, onEdit: (st) => _edit(existing: st))));
 
+    final page = _page(context, store, classes, current, list, order, deleteSelected, open);
+    // Aramadan (sınıf adı) ayrı sayfa olarak açılınca kendi çubuğu olur;
+    // önceden Material zemini olmadığı için sayfa hata veriyordu.
+    if (widget.embedded) return page;
+    return Scaffold(appBar: AppBar(title: Text(tr('Sınıflar ve öğrenciler'))), body: page);
+  }
+
+  Widget _page(BuildContext context, AppStore store, List<String> classes, String? current, List<Student> list, List<String> order,
+      Future<void> Function() deleteSelected, void Function(Student) open) {
     return SelectionKeys<String>(
       sel: sel,
       all: () => order,
@@ -325,7 +335,8 @@ class _StudentsScreenState extends State<StudentsScreen> with SelectableState<St
           spacing: 12,
           runSpacing: 12,
           children: [
-            Text(tr('Sınıflar ve öğrenciler'), style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
+            if (widget.embedded)
+              Text(tr('Sınıflar ve öğrenciler'), style: Theme.of(context).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
             Wrap(spacing: 8, runSpacing: 8, children: [
               FilledButton.icon(onPressed: _import, icon: const Icon(Icons.upload_file), label: Text(tr('Excel / PDF aktar'))),
               OutlinedButton.icon(

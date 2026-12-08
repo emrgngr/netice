@@ -7,6 +7,7 @@ import '../core/models.dart';
 import '../omr/kid_layout.dart';
 import 'bank_models.dart';
 import 'bank_store.dart';
+import 'online_items.dart' show fallbackPassage;
 
 /// Bir kitapçıkta basılan soru: hangi banka sorusu, hangi şık sırası.
 class PrintedQuestion {
@@ -66,14 +67,20 @@ class BookletPlan {
   /// Sorulara bağlı okuma parçaları (kimlik → parça).
   final Map<String, BankPassage> passages;
 
+  /// Okuma parçası bağlanmadan üretilmiş eski sorular: soru nottaki bir
+  /// metne gönderme yapıyorsa notun paragrafından kurulan parça (soru → parça).
+  final Map<String, String> fallbackIds;
+
   BookletPlan._(this.testMaster, this.openMaster, this.variants, this.options, this.choiceCount, this.testPoints, this.openPoints,
-      [this.passages = const {}]);
+      [this.passages = const {}, this.fallbackIds = const {}]);
+
+  String? _passageIdOf(BankQuestion? q) => q == null ? null : (q.passageId ?? fallbackIds[q.id]);
 
   /// [p] sorusunun okuma parçası; parça yoksa ya da önceki soruyla aynıysa
   /// (parça zaten basıldı) null. [prev]: aynı listede bir önceki soru.
   BankPassage? passageStarting(BankQuestion q, BankQuestion? prev) {
-    final id = q.passageId;
-    if (id == null || prev?.passageId == id) return null;
+    final id = _passageIdOf(q);
+    if (id == null || _passageIdOf(prev) == id) return null;
     return passages[id];
   }
 
@@ -186,7 +193,20 @@ class BookletPlan {
       final p = BankStore.instance.passageById(q.passageId);
       if (p != null) passages[p.id] = p;
     }
-    return BookletPlan._(test, open, variants, o, choiceCount, testPts, openPts, passages);
+    final fallbackIds = <String, String>{};
+    final byText = <String, String>{};
+    for (final q in sorted) {
+      if (q.passageId != null) continue;
+      final text = fallbackPassage(q, BankStore.instance);
+      if (text.isEmpty) continue;
+      final id = byText.putIfAbsent(text, () {
+        final pid = 'not_${byText.length}';
+        passages[pid] = BankPassage(id: pid, text: text, created: q.created, updated: q.updated);
+        return pid;
+      });
+      fallbackIds[q.id] = id;
+    }
+    return BookletPlan._(test, open, variants, o, choiceCount, testPts, openPts, passages, fallbackIds);
   }
 
   static String? _cognitive(BankQuestion q) {

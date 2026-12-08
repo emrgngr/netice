@@ -10,6 +10,23 @@ import 'package:netice/bank/bank_store.dart';
 import 'package:netice/core/store.dart';
 import 'package:netice/l10n/l10n.dart';
 import 'package:netice/main.dart';
+import 'package:netice/ui/race_screen.dart';
+import 'package:netice/ui/bank/topic_to_exam_screen.dart';
+import 'package:netice/ui/unread_scans.dart';
+import 'package:netice/ui/results_inbox_screen.dart';
+import 'package:netice/ui/music_screen.dart';
+import 'package:netice/ui/video_library_screen.dart';
+import 'package:netice/ui/deneme_screen.dart';
+import 'package:netice/ui/bank/ai_note_screen.dart';
+import 'package:netice/ui/students_screen.dart';
+import 'package:netice/ui/online_exam_screen.dart';
+import 'package:netice/ui/official_exam_screen.dart';
+import 'package:netice/ui/results_publish_screen.dart';
+import 'package:netice/ui/bulk_results_xlsx_screen.dart';
+import 'package:netice/ui/class_results_xlsx_screen.dart';
+import 'package:netice/ui/bank/note_flow.dart';
+import 'package:netice/ui/phone_link_screen.dart';
+import 'package:netice/ui/font_library_screen.dart';
 import 'package:netice/ui/ad_admin_screen.dart';
 import 'package:netice/ui/ad_stats_screen.dart';
 import 'package:netice/ui/admin_panel_screen.dart';
@@ -145,6 +162,23 @@ void main() {
       'kitapcik': (() => BookletWizardScreen(booklet: b.bookletById('k1')), 0),
       'kazanim_listeleri': (() => const OutcomeListsScreen(), 0),
       'soru_ayikla': (() => const ExtractQuestionsScreen(), 0),
+      'yarisma': (() => const RaceScreen(title: '1. dönem 1. quiz'), 0),
+      'konudan_sinava': (() => const TopicToExamScreen(), 0),
+      'okunamayan': (() => const UnreadScansScreen(), 0),
+      'sonuc_kutusu': (() => const ResultsInboxScreen(), 0),
+      'muzik': (() => const MusicScreen(), 0),
+      'video_kutuphane': (() => const VideoLibraryScreen(), 0),
+      'deneme': (() => DenemeScreen(examId: exam.id), 0),
+      'yz_not': (() => const AiNoteScreen(), 0),
+      'ogrenciler': (() => const StudentsScreen(), 0),
+      'ekrandan_sinav': (() => OnlineExamScreen(examId: exam.id), 0),
+      'resmi_sinav': (() => const OfficialExamScreen(), 0),
+      'sonuc_yayinla': (() => ResultsPublishScreen(examId: exam.id), 0),
+      'toplu_excel': (() => const BulkResultsXlsxScreen(), 0),
+      'sinif_excel': (() => ClassResultsXlsxScreen(examId: exam.id), 0),
+      'not_sorulari': (() => const NoteQuestionsScreen(noteId: 'n3'), 0),
+      'telefon_bagla': (() => const PhoneLinkScreen(), 0),
+      'yazi_tipleri': (() => const FontLibraryScreen(selected: 'PlusJakartaSans'), 0),
       // Öğrenci listesi "Dikey" görünümde (seçim sonraki sayfalara da uyar; en sonda).
       'sonuclar_dikey': (() {
         store.studentGrid = false;
@@ -162,7 +196,11 @@ void main() {
         for (final scroll in phone ? [0.0, 700.0, 1400.0, 2100.0] : [0.0, 800.0]) {
           final name = '$out/${theme}_$key${scroll == 0 ? '' : '_${scroll.toInt()}'}';
           final old = FlutterError.onError;
-          FlutterError.onError = (d) => problems.add('$name: ${d.exceptionAsString().split('\n').first}');
+          FlutterError.onError = (d) {
+            problems.add('$name: ${d.exceptionAsString().split('\n').first}');
+            // ignore: avoid_print
+            if (const bool.fromEnvironment('DETAIL')) print('AYRINTI $name\n$d\n${d.stack}');
+          };
           var canScroll = true;
           try {
             await shot(tester, NeticeApp(store: store, splash: false), size, name, then: () async {

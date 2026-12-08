@@ -50,6 +50,16 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.24', [
+        ReleaseItem(tr('Okuma metnine dayanan sorularda metin (yazma örneği, mektup, diyalog…) artık sorunun üstünde: yarışmada, ekrandan sınavda ve kitapçıkta.')),
+        ReleaseItem(tr('"Out of Memory" hatası giderildi: çalışma föyü, kitapçık önizlemesi ve logo yükleme.')),
+        ReleaseItem(tr('Okunamayan ve kontrol bekleyen kâğıtlar sınıf ve derse göre; toplu Excel analiz çıktısı (kişi, sınıf, ders ya da tümü).')),
+        ReleaseItem(tr('Notlarda toplu seçim: seçili notlardan soru oluştur; Konudan sınava birden çok notla.')),
+        ReleaseItem(tr('Telefonun alt tuş şeridi artık sayfaların altını örtmüyor; gece modunda şerit de koyu.')),
+        ReleaseItem(tr('Eşit puanlı öğrenciler önce numaraya, sonra ad soyada göre sıralanır; aramadan sınıf açma, davet ve deneme ekranlarındaki hatalar düzeltildi.')),
+        ReleaseItem(tr('Mac: Netice App Store\'da; mağaza bağlantıları ve değerlendirme etkin.'), {'macos'}),
+        ReleaseItem(tr('Windows: Netice Pro artık Microsoft Store\'dan alınır.'), {'windows'}),
+      ]),
       ReleaseNote('1.0.23', [
         ReleaseItem(tr('Okunamayan kâğıtlarda asıl neden ve çözümü: boş sayfa, düşük çözünürlük, karanlık, soluk, ışık yansıması, bulanık, kesik köşe… Okunamayan kâğıtlar ekranında nedenlere göre süzgeç.')),
         ReleaseItem(tr('Kitapçık türü boş ya da çift işaretli kâğıt artık A sayılmıyor: cevaplara en çok uyan kitapçık önerilir ve kâğıt kontrole düşer.')),

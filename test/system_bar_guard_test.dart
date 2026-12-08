@@ -44,4 +44,13 @@ void main() {
       expect(t.getRect(btn).bottom, lessThanOrEqualTo(300 - inset));
     });
   }
+
+  test('Alt şerit: gece modunda açık simgeler, gri perde kapalı', () {
+    final night = SystemBarGuard.navStyle(ThemeData(brightness: Brightness.dark, scaffoldBackgroundColor: const Color(0xFF0B1020)));
+    expect(night.systemNavigationBarColor, const Color(0xFF0B1020));
+    expect(night.systemNavigationBarIconBrightness, Brightness.light);
+    expect(night.systemNavigationBarContrastEnforced, isFalse);
+    final day = SystemBarGuard.navStyle(ThemeData(brightness: Brightness.light));
+    expect(day.systemNavigationBarIconBrightness, Brightness.dark);
+  });
 }

@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 /// Telefonun alt sistem şeridini (Android 3 tuş / hareket çubuğu, iPhone ana
@@ -18,14 +19,43 @@ class SystemBarGuard extends StatelessWidget {
 
   final Widget child;
 
+  /// Alt şeridin rengi ve tuş simgeleri: zemin tema rengi, gece modunda
+  /// açık simgeler. Android 3 tuşlu şeritte kendiliğinden yarı saydam açık
+  /// gri bir perde koyar (gece modunda koyu sayfanın altında açık gri şerit
+  /// görünüyordu); bu perde kapatılır.
+  static SystemUiOverlayStyle navStyle(ThemeData t) {
+    final bg = t.scaffoldBackgroundColor;
+    final dark = t.brightness == Brightness.dark;
+    return SystemUiOverlayStyle(
+      // Üst çubuk da temaya uyar (üst çubuğu olmayan sayfalarda; AppBar'lı
+      // sayfalarda AppBar'ın kendi ayarı geçerlidir).
+      statusBarColor: const Color(0x00000000),
+      statusBarIconBrightness: dark ? Brightness.light : Brightness.dark,
+      statusBarBrightness: dark ? Brightness.dark : Brightness.light,
+      systemNavigationBarColor: bg,
+      systemNavigationBarDividerColor: bg,
+      systemNavigationBarIconBrightness: dark ? Brightness.light : Brightness.dark,
+      systemNavigationBarContrastEnforced: false,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final mq = MediaQuery.of(context);
+    final theme = Theme.of(context);
     final bottom = mq.viewPadding.bottom;
-    if (bottom <= 0) return child;
+    final style = navStyle(theme);
+    if (bottom <= 0) return AnnotatedRegion<SystemUiOverlayStyle>(value: style, child: child);
     final keyboard = math.max(0.0, mq.viewInsets.bottom - bottom);
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: style,
+      child: _guarded(theme, mq, bottom, keyboard),
+    );
+  }
+
+  Widget _guarded(ThemeData theme, MediaQueryData mq, double bottom, double keyboard) {
     return ColoredBox(
-      color: Theme.of(context).scaffoldBackgroundColor,
+      color: theme.scaffoldBackgroundColor,
       child: Padding(
         padding: EdgeInsets.only(bottom: bottom),
         child: MediaQuery(
