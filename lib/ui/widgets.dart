@@ -17,7 +17,10 @@ class StatCard extends StatelessWidget {
   final Color? accent;
   final IconData? icon;
 
-  const StatCard({super.key, required this.label, required this.value, this.hint, this.accent, this.icon});
+  /// Kart dokunulabilir (ör. "Kontrol bekleyen" → kâğıt listesi).
+  final VoidCallback? onTap;
+
+  const StatCard({super.key, required this.label, required this.value, this.hint, this.accent, this.icon, this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -25,10 +28,13 @@ class StatCard extends StatelessWidget {
     final c = accent ?? NColors.emerald;
     final dark = t.brightness == Brightness.dark;
     return Card(
+      clipBehavior: onTap == null ? Clip.none : Clip.antiAlias,
       color: NDesign.current.tint
           ? Color.alphaBlend(c.withValues(alpha: dark ? 0.16 : 0.10), t.cardTheme.color ?? t.colorScheme.surface)
           : null,
-      child: Padding(
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -66,6 +72,7 @@ class StatCard extends StatelessWidget {
             ],
           ],
         ),
+      ),
       ),
     );
   }

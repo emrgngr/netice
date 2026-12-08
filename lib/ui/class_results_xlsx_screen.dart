@@ -14,6 +14,7 @@ import '../core/store.dart';
 import '../l10n/l10n.dart';
 import '../main.dart' show StoreScope;
 import '../reports/student_bundle.dart' show safeFileName;
+import 'bulk_results_xlsx_screen.dart' show BulkResultsXlsxScreen;
 import 'batch_forms_screen.dart' show AllToggle, OptionSwitch, PickCard, PickChoices, PickGrid;
 import 'section_icons.dart';
 import 'service_cards.dart' show RoundedPanel;
@@ -312,9 +313,15 @@ class _ClassResultsXlsxScreenState extends State<ClassResultsXlsxScreen> {
               onPressed: () => _csv(exam), icon: const Icon(Icons.notes_rounded), label: Text(tr('Düz liste (CSV)'))),
         ),
       ]),
+      const SizedBox(height: 4),
+      TextButton.icon(
+        onPressed: () => BulkResultsXlsxScreen.open(context),
+        icon: const Icon(Icons.dataset_outlined),
+        label: Text(tr('Tüm dersler ve sınıflar: toplu Excel')),
+      ),
     ]);
 
-    final preview = _Preview(
+    final preview = XlsxPreview(
       sheets: sheets,
       index: _sheet,
       onPick: (i) => setState(() => _sheet = i),
@@ -381,11 +388,11 @@ class _Intro extends StatelessWidget {
 }
 
 /// Excel görünümlü önizleme: altta sayfa sekmeleri, beyaz kâğıt üstünde tablo.
-class _Preview extends StatelessWidget {
+class XlsxPreview extends StatelessWidget {
   final List<XSheet> sheets;
   final int index;
   final ValueChanged<int> onPick;
-  const _Preview({required this.sheets, required this.index, required this.onPick});
+  const XlsxPreview({super.key, required this.sheets, required this.index, required this.onPick});
 
   @override
   Widget build(BuildContext context) {

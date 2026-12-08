@@ -39,6 +39,7 @@ import 'results_publish_screen.dart';
 import 'student_detail_screen.dart';
 import 'student_bundle_screen.dart';
 import 'class_results_xlsx_screen.dart';
+import 'bulk_results_xlsx_screen.dart';
 import 'marked_batch_screen.dart';
 import '../reports/student_bundle.dart' show StudentDoc;
 import 'teaching_screen.dart';
@@ -491,6 +492,7 @@ class ExamScreen extends StatelessWidget {
       if (exam.kidStyle) _Action(Icons.workspace_premium_outlined, tr('Tebrik belgeleri'), certificates),
       _Action(Icons.fact_check_rounded, tr('Okunan formlar toplu çıktı'), () => MarkedBatchScreen.open(context, examId: exam.id)),
       _Action(Icons.table_view_outlined, tr('Excel sonuç belgesi'), excel),
+      _Action(Icons.dataset_outlined, tr('Toplu Excel analiz (tüm dersler)'), () => BulkResultsXlsxScreen.open(context)),
       _Action(Icons.school_outlined, tr('e-Okul listesi'), eokul),
       _Action(Icons.co_present_outlined, tr('Classroom / Moodle\'a aktar'), () => openGradeExport(context, exam)),
       _Action(Icons.label_outline, tr('Sonuç etiketi'), labels),

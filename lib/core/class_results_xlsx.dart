@@ -10,6 +10,8 @@ import 'models.dart';
 import 'report.dart';
 import 'scoring.dart';
 
+part 'bulk_results_xlsx.dart';
+
 /// Biçimli "Sınıf sonuç belgesi" (Excel .xlsx): kurum başlığı, renkli başlık
 /// satırı, sınıf ortalamaları, başarı özeti ve imza alanı. Her sınıf ayrı
 /// sayfada; istenirse genel özet, tüm öğrencilerin sıralaması ve soru

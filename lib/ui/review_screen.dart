@@ -17,7 +17,10 @@ import '../l10n/l10n.dart';
 /// Masaüstünde A–E tuşlarıyla karar, boşluk ile "boş".
 class ReviewList extends StatelessWidget {
   final Exam exam;
-  const ReviewList({super.key, required this.exam});
+
+  /// Önce açılacak kâğıt (kontrol bekliyorsa); yoksa ilk bekleyen.
+  final Sheet? first;
+  const ReviewList({super.key, required this.exam, this.first});
 
   @override
   Widget build(BuildContext context) {
@@ -32,7 +35,10 @@ class ReviewList extends StatelessWidget {
         ]),
       );
     }
-    final sheet = pending.first;
+    final f = first;
+    final sheet = f == null
+        ? pending.first
+        : pending.firstWhere((s) => identical(s, f) || (f.imageId != null && s.imageId == f.imageId), orElse: () => pending.first);
     return _ReviewCard(key: ValueKey(store.sheets.indexOf(sheet)), exam: exam, sheet: sheet, remaining: pending.length);
   }
 }

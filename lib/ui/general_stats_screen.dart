@@ -1,3 +1,4 @@
+import 'bulk_results_xlsx_screen.dart' show BulkResultsXlsxScreen;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/ads.dart';
@@ -52,6 +53,10 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
 
     return Scaffold(
       appBar: AppBar(title: Text(tr('Genel analiz')), actions: [
+        IconButton(
+            tooltip: tr('Toplu Excel analiz çıktısı'),
+            onPressed: () => BulkResultsXlsxScreen.open(context),
+            icon: const Icon(Icons.table_view_outlined)),
         IconButton(tooltip: tr('PDF rapor'), onPressed: pdf, icon: const Icon(Icons.picture_as_pdf_outlined)),
       ]),
       bottomNavigationBar: const AdBannerBar(AdPage.compare),
