@@ -1,0 +1,83 @@
+name: Instagram'a yükle
+
+# Netice dikey videolarını (tanıtım, 15/30 sn reklam, Türkçe Akademi 14 bölüm) Instagram
+# hesabına Reels olarak paylaşır; hikaye=true ise Öne Çıkanlar için dil başına 2 hikâye.
+# tool/instagram/yukle.py; ayarlar tool/instagram/komut.json (dala itince çalışır).
+# Gizli değişken INSTAGRAM_TOKEN: Meta geliştirici uygulamasının uzun ömürlü erişim belirteci.
+# Durum 'instagram-yukleme' sürümündeki instagram_durum.json'da; aynı video iki kez paylaşılmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      diller:
+        description: 'Diller (virgüllü) ya da hepsi'
+        default: 'tr'
+      hikaye:
+        description: 'Öne Çıkanlar için hikâye paylaş (true/false)'
+        default: 'false'
+      en_fazla:
+        description: 'Bu çalışmada en fazla paylaşım'
+        default: '20'
+  push:
+    branches: ['claude/**']
+    paths: ['tool/instagram/komut.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+      INSTAGRAM_KAPAK_DAL: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Ayarlar
+        id: ayar
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            diller="${{ inputs.diller }}"; hikaye="${{ inputs.hikaye }}"; enf="${{ inputs.en_fazla }}"
+          else
+            diller=$(jq -r .diller tool/instagram/komut.json); hikaye=$(jq -r .hikaye tool/instagram/komut.json)
+            enf=$(jq -r '.en_fazla // 20' tool/instagram/komut.json)
+          fi
+          echo "diller=$diller" >> $GITHUB_OUTPUT; echo "hikaye=$hikaye" >> $GITHUB_OUTPUT; echo "enf=$enf" >> $GITHUB_OUTPUT
+          echo "diller=$diller hikaye=$hikaye en fazla=$enf"
+      - name: Gizli değişken var mı
+        run: |
+          if [ -z "$INSTAGRAM_TOKEN" ]; then
+            echo "INSTAGRAM_TOKEN gizli değişkeni yok; önce Meta uygulaması kurulumunu tamamlayın." | tee -a $GITHUB_STEP_SUMMARY
+            exit 1
+          fi
+      - name: Durum dosyasını al
+        run: |
+          gh release view instagram-yukleme >/dev/null 2>&1 || \
+            gh release create instagram-yukleme --title "Instagram yükleme durumu" --notes "instagram.yml durum dosyası" --prerelease
+          if gh release view instagram-yukleme --json assets -q '.assets[].name' | grep -qx instagram_durum.json; then
+            for i in 1 2 3 4; do gh release download instagram-yukleme -p instagram_durum.json --clobber && break; sleep $((i*15)); done
+            [ -s instagram_durum.json ] || { echo "durum dosyası indirilemedi"; exit 1; }
+          fi
+      - name: Yükle
+        run: |
+          arg=""
+          [ "${{ steps.ayar.outputs.hikaye }}" = "true" ] && arg="--hikaye"
+          python3 -u tool/instagram/yukle.py --durum instagram_durum.json --diller "${{ steps.ayar.outputs.diller }}" \
+            --en-fazla "${{ steps.ayar.outputs.enf }}" --ozet ozet.md $arg 2>&1 | tee gunluk.txt
+          exit ${PIPESTATUS[0]}
+      - name: Durumu sakla
+        if: always()
+        run: |
+          [ -s instagram_durum.json ] || exit 0
+          [ -f ozet.md ] && cat ozet.md >> $GITHUB_STEP_SUMMARY
+          cp gunluk.txt instagram_son_calisma.txt 2>/dev/null || echo "günlük yok" > instagram_son_calisma.txt
+          for i in 1 2 3; do
+            gh release upload instagram-yukleme instagram_durum.json instagram_son_calisma.txt --clobber && break
+            sleep $((i*15))
+          done
