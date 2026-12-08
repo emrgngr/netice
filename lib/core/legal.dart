@@ -23,9 +23,9 @@ const playStoreUrl = 'https://play.google.com/store/apps/details?id=$androidPack
 /// App Store kaydı (iPhone, iPad ve Mac aynı kayıt). iPhone/iPad sürümü
 /// 2026-11-28'de yayına girdi.
 const appStoreLive = true;
-/// Mac App Store sürümü yayına girince true yapılır; o zamana kadar
-/// Mac rozeti "Yakında" görünür.
-const macAppStoreLive = false;
+/// Mac App Store sürümü 2026-12-08'de yayına girdi: Mac rozeti ve Mac'te
+/// "Yıldız ver" App Store sayfasına gider.
+const macAppStoreLive = true;
 /// Google Play bağlantısı uygulamada ve belgelerde etkin (kapalı testteyken
 /// test kullanıcıları açabilir; herkese açılınca da aynı adres).
 const playStoreLive = true;
