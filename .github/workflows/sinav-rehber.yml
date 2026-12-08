@@ -131,7 +131,7 @@ jobs:
           k=$?
           set -e
           if [ $k = 3 ]; then
-            echo "::warning::$DIL: ElevenLabs kredisi yetmedi; videolar müzikli ve altyazılı (anlatımsız) üretiliyor. Kredi eklenince iş yeniden çalıştırılırsa sesli sürümler bunların yerine geçer."
+            echo "::warning::$DIL: ElevenLabs kredisi yetmedi; sesi önbellekte olmayan sahneler müzikli ve altyazılı (anlatımsız) üretiliyor. Kredi eklenince iş yeniden çalıştırılırsa sesli sürümler bunların yerine geçer."
             echo "tamam=sessiz" >> "$GITHUB_OUTPUT"
           elif [ $k != 0 ]; then
             exit $k
@@ -142,7 +142,9 @@ jobs:
         if: steps.ses.outputs.tamam == 'evet' || steps.ses.outputs.tamam == 'sessiz'
         run: |
           E=sinav/build/ekranlar; [ "$DIL" = tr ] || E=sinav/build/ekranlar/$DIL
-          S=""; [ "${{ steps.ses.outputs.tamam }}" = sessiz ] && S=--sessiz
+          # Kredi yetmese de önbellekteki sesler kullanılır: sesi olan sahneler anlatımlı, olmayanlar
+          # müzikli ve altyazılı (tanitim.py sesi olmayan sahnenin süresini metinden hesaplar).
+          S=""
           for c in mobil masaustu; do
             python3 tool/sinav_video/tanitim.py kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
             python3 tool/sinav_video/tanitim.py detay --dil=$DIL --cihaz=$c --ekranlar=$E $S
