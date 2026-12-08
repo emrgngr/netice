@@ -148,6 +148,8 @@ Rules:
 - For multiple choice: exactly one choice is correct. Distractors are plausible: common misconceptions, calculation slips, or partly true statements — never joke answers, never "all of the above" / "none of the above".
 - Choices are short, parallel in grammar and similar in length, so the longest choice is not a giveaway. Spread the correct answers over different positions.
 - Question stems are self-contained, clear and age-appropriate for the stated grade or level; avoid negative stems unless the negation is emphasised (e.g. in capitals).
+- The student sees ONLY the question, never the note. A stem, statement or item must never refer to "the text", "the passage", "the example", "the writing sample", "the dialogue", "the letter", "the note" or similar unless that text is given in "passage".
+- "passage": when a question can only be answered by reading a specific text in the note (a reading passage, writing sample, letter, e-mail, dialogue, story, poem, table, data or case), copy that text EXACTLY and in full from the note into "passage" (at most 2500 characters; the app shows it above the question). Questions on the same text use the identical "passage" string. A question that tests general knowledge from the note has an empty "passage".
 - Mix question kinds where the material allows: recall, understanding, application, interpreting a table/graph/figure from the note.
 - Do not repeat questions and do not write near-duplicates of the questions listed under "Avoid".
 - For each question give "topic": the specific sub-topic or learning outcome it tests, as a short phrase (2–8 words) taken from the note's own headings or terms, so a teacher can group the answer key by topic.
@@ -360,7 +362,7 @@ export function outputSchema() {
         items: {
           type: "object",
           additionalProperties: false,
-          required: ["type", "text", "topic", "choices", "correct_index", "answer", "items", "item_keys", "difficulty", "solution", "source_quote", "source_section", "source_image", "cognitive", "figure_svg"],
+          required: ["type", "text", "topic", "choices", "correct_index", "answer", "items", "item_keys", "difficulty", "solution", "source_quote", "source_section", "source_image", "cognitive", "figure_svg", "passage"],
           properties: {
             type: { type: "string", enum: TYPES },
             cognitive: { type: "string", enum: COGNITIVE },
@@ -377,6 +379,7 @@ export function outputSchema() {
             source_quote: { type: "string" },
             source_section: { type: "string" },
             source_image: { type: "integer" },
+            passage: { type: "string" },
           },
         },
       },
@@ -455,6 +458,8 @@ export function cleanOutput(parsed, req) {
         Number.isInteger(q?.source_image) && q.source_image > 0 && q.source_image <= (req.note?.images?.length ?? 0) ? q.source_image : 0,
       cognitive: COGNITIVE.includes(q?.cognitive) ? q.cognitive : "",
       figure_svg: req.style?.figures ? cleanSvg(q?.figure_svg) : "",
+      // Sorunun dayandığı okuma metni (yazma örneği, mektup, diyalog…).
+      passage: str(q?.passage, 4000),
     });
     if (out.length >= req.count) break;
   }

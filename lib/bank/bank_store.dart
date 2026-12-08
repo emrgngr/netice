@@ -325,7 +325,29 @@ class BankStore extends ChangeNotifier {
 
   // ———————————————————————————— Okuma parçaları
 
-  BankPassage? passageById(String? id) => id == null ? null : passages.where((p) => p.id == id).firstOrNull;
+  BankPassage? passageById(String? id) => id == null ? null : (passages.where((p) => p.id == id).firstOrNull ?? _pendingPassages[id]);
+
+  /// Yapay zekânın soruyla birlikte getirdiği okuma metinleri (yazma örneği,
+  /// mektup, diyalog…). Taslak sorular bankaya eklenince parça da eklenir;
+  /// taslaklar atılırsa Parçalar listesi boş kopyalarla dolmaz.
+  final Map<String, BankPassage> _pendingPassages = {};
+
+  /// [text] metinli parça: bankada aynısı varsa o, yoksa bekleyen yeni parça.
+  BankPassage passageForText(String text, {String subject = '', String title = ''}) {
+    final t = text.trim();
+    final have = passages.where((p) => p.text.trim() == t).firstOrNull ?? _pendingPassages.values.where((p) => p.text.trim() == t).firstOrNull;
+    if (have != null) return have;
+    final now = DateTime.now();
+    final p = BankPassage(id: newId('p'), title: title, text: t, subject: subject, created: now, updated: now);
+    _pendingPassages[p.id] = p;
+    return p;
+  }
+
+  /// Soru bankaya girerken bekleyen parçası da bankaya alınır.
+  void _adoptPassage(BankQuestion q) {
+    final p = _pendingPassages.remove(q.passageId);
+    if (p != null && !passages.any((x) => x.id == p.id)) passages.insert(0, p);
+  }
 
   BankPassage newPassage() {
     final now = DateTime.now();
@@ -373,6 +395,7 @@ class BankStore extends ChangeNotifier {
   }
 
   void upsertQuestion(BankQuestion q) {
+    _adoptPassage(q);
     final i = questions.indexWhere((x) => x.id == q.id);
     if (i < 0) {
       questions.insert(0, _intoQuestionFolder(q));
@@ -386,6 +409,7 @@ class BankStore extends ChangeNotifier {
   void addQuestions(Iterable<BankQuestion> list) {
     final l = list.toList();
     if (l.isEmpty) return;
+    l.forEach(_adoptPassage);
     questions.insertAll(0, l.map(_intoQuestionFolder));
     _remember(l.last.subject, l.last.grade, l.last.topic);
     _changed();
