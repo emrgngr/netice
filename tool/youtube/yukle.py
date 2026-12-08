@@ -74,9 +74,10 @@ def plan(dil):
     out = [(f'akademi_{dil}_00', 'akademi_tam', ('netice-akademi', f'Netice_Akademi_{dil}.mp4'), 'akademi')]
     for no in range(1, 15):
         out.append((f'akademi_{dil}_{no:02d}', 'akademi_bolum', ('zip', no), 'akademi'))
-    for tur, ad in (('yatay', f'egitim_{dil}.mp4'), ('dikey', f'egitim_{dil}_dikey.mp4'),
-                    ('r15', f'egitim_{dil}_reklam15_dikey.mp4'), ('r30', f'egitim_{dil}_reklam30_dikey.mp4')):
-        out.append((f'tanitim_{dil}_{tur}', tur, ('egitim-videolari', ad), 'tanitim'))
+    for tur, ad, ls in (('yatay', f'egitim_{dil}.mp4', 'tanitim'), ('dikey', f'egitim_{dil}_dikey.mp4', 'tanitim'),
+                        ('r15', f'egitim_{dil}_reklam15_dikey.mp4', 'shorts'),
+                        ('r30', f'egitim_{dil}_reklam30_dikey.mp4', 'shorts')):
+        out.append((f'tanitim_{dil}_{tur}', tur, ('egitim-videolari', ad), ls))
     return out
 
 
@@ -228,15 +229,39 @@ def yukle_video(yt, dosya, baslik, aciklama, dil, gizlilik, tags):
     return resp['id']
 
 
+def liste_basligi(dil, ad):
+    m = METIN[dil]
+    if ad == 'akademi':
+        return m['liste_akademi'], akademi(dil)['sunum']['yt_tam_aciklama']
+    if ad == 'shorts':
+        return f"Netice Shorts · {m['dil']}", m['liste_tanitim_aciklama']
+    return m['liste_tanitim'], m['liste_tanitim_aciklama']
+
+
+def mevcut_listeler(yt, durum):
+    """Kanalda zaten olan oynatma listeleri (başlık -> kimlik); aynı adlı liste yeniden açılmaz."""
+    if '_mevcut' not in durum:
+        out, tok = {}, None
+        while True:
+            r = cagir(yt.playlists().list(part='snippet', mine=True, maxResults=50, pageToken=tok))
+            out.update({i['snippet']['title'].strip().casefold(): i['id'] for i in r.get('items', [])})
+            tok = r.get('nextPageToken')
+            if not tok:
+                break
+        durum['_mevcut'] = out
+    return durum['_mevcut']
+
+
 def liste(yt, durum, dil, ad, gizlilik):
     k = f'{ad}_{dil}'
     if k in durum['listeler']:
         return durum['listeler'][k]
     m = METIN[dil]
-    if ad == 'akademi':
-        baslik, aciklama = m['liste_akademi'], akademi(dil)['sunum']['yt_tam_aciklama']
-    else:
-        baslik, aciklama = m['liste_tanitim'], m['liste_tanitim_aciklama']
+    baslik, aciklama = liste_basligi(dil, ad)
+    var = mevcut_listeler(yt, durum).get(temizle(baslik, 150).casefold())
+    if var:
+        durum['listeler'][k] = var
+        return var
     aciklama += '\n\n🌐 www.neticeoptik.com'
     r = cagir(yt.playlists().insert(part='snippet,status', body={
         'snippet': {'title': temizle(baslik, 150), 'description': temizle(aciklama, 5000),
@@ -259,6 +284,7 @@ def listeye_ekle(yt, durum, anahtar):
 # ---------------------------------------------------------------- ana akış
 
 def kaydet(durum, yol):
+    durum = {k: v for k, v in durum.items() if not k.startswith('_')}
     durum['guncellendi'] = time.strftime('%Y-%m-%d %H:%M:%S UTC', time.gmtime())
     tmp = yol + '.tmp'
     json.dump(durum, open(tmp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
@@ -267,13 +293,13 @@ def kaydet(durum, yol):
 
 def ozet(durum, diller, yol):
     satir = ['# YouTube yükleme durumu', '',
-             '| Dil | Yüklenen | Herkese açık | Akademi listesi | Tanıtım listesi |', '|---|---|---|---|---|']
+             '| Dil | Yüklenen | Herkese açık | Akademi | Tanıtım | Shorts |', '|---|---|---|---|---|---|']
     for d in diller:
         ks = [k for k, *_ in plan(d)]
         y = [k for k in ks if k in durum['videolar']]
         a = [k for k in y if durum['videolar'][k].get('gizlilik') == 'public']
         satir.append(f"| {d} | {len(y)}/{len(ks)} | {len(a)} | {liste_url(durum, d, 'akademi') or '-'} | "
-                     f"{liste_url(durum, d, 'tanitim') or '-'} |")
+                     f"{liste_url(durum, d, 'tanitim') or '-'} | {liste_url(durum, d, 'shorts') or '-'} |")
     if durum.get('son_hata'):
         satir += ['', f"Son hata: {durum['son_hata']}"]
     s = '\n'.join(satir) + '\n'
@@ -313,7 +339,7 @@ def main():
     try:
         if a.yayinla:
             for d in diller:
-                for ad in ('akademi', 'tanitim'):
+                for ad in ('akademi', 'tanitim', 'shorts'):
                     pid = durum['listeler'].get(f'{ad}_{d}')
                     if pid and durum.get('liste_acik', {}).get(pid) != 'public':
                         cagir(yt.playlists().update(part='snippet,status', body={
