@@ -359,7 +359,7 @@ class _BadgesMenuState extends State<_BadgesMenu> {
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Row(children: [
-                    Text(tr('Rozetler'), style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: c.ink)),
+                    Flexible(child: Text(tr('Rozetler'), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 16, color: c.ink))),
                     const SizedBox(width: 8),
                     Text('${earned.length} / ${all.length}', style: TextStyle(fontWeight: FontWeight.w700, color: c.accInk)),
                   ]),

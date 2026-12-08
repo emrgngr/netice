@@ -492,25 +492,11 @@ class QuestionMethodScreen extends StatelessWidget {
     final c = context.c;
     return Scaffold(
       appBar: AppBar(title: Text(tr('Sorularımız nasıl hazırlanır'))),
-      body: PageBody(children: [
-        for (final (icon, title, text) in items)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: SCard(
-              padding: const EdgeInsets.all(14),
-              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                CircleAvatar(radius: 18, backgroundColor: c.btn, child: Icon(icon, color: Colors.white, size: 20)),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                    const SizedBox(height: 4),
-                    Text(text, style: TextStyle(color: c.sub, height: 1.45)),
-                  ]),
-                ),
-              ]),
-            ),
-          ),
+      body: PageBody(max: 1080, children: [
+        TileGrid(phone: 1, wide: 3, minTile: 260, children: [
+          for (final (icon, title, text) in items)
+            FeatureTile(icon: icon, tint: c.em, title: title, text: text, textLines: 8),
+        ]),
         const SizedBox(height: 6),
         const OfficialPapersCard(),
         const SizedBox(height: 10),

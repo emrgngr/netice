@@ -19,6 +19,8 @@ import 'package:netice_sinav/ui/exam_picker.dart';
 import 'package:netice_sinav/ui/onboarding_screen.dart';
 import 'package:netice_sinav/ui/security_screen.dart';
 import 'package:netice_sinav/ui/tools_screen.dart';
+import 'package:netice_sinav/ui/calendar_screen.dart';
+import 'package:netice_sinav/ui/guide_screens.dart';
 
 import '../test/demo.dart';
 import 'ekranlar_test.dart' show app, loadFonts;
@@ -71,6 +73,8 @@ void main() {
       'ilk_acilis': (_) => const OnboardingScreen(),
       'okuma_ses': (_) => const ReadingSettingsScreen(),
       'nobet': (_) => const ShiftScreen(),
+      'takvim': (_) => const CalendarScreen(),
+      'soru_yontemi': (_) => const QuestionMethodScreen(),
     };
     for (final night in [false, true]) {
       for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
