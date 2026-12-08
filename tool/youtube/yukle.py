@@ -150,18 +150,19 @@ def metadata(kaynak, durum, dil, anahtar, tur, src):
         u = liste_url(durum, dil, 'akademi')
         if u:
             a = a.replace(alt_bilgi(dil).split('\n')[0], f'▶️ {u}\n\n' + alt_bilgi(dil).split('\n')[0], 1)
-        return b, a, p
+        return '🎓 ' + b, a, p
     if tur == 'akademi_tam':
         b, a = tam_metni(kaynak.zip(dil), dil)
         u = liste_url(durum, dil, 'akademi')
         ek = f"{m['tam_bolumler']}\n▶️ {u}\n\n" if u else ''
-        return b, f'{a}\n\n{ek}{alt_bilgi(dil)}', kaynak.indir(*src)
+        return '🎓 ' + b, f'{a}\n\n{ek}{alt_bilgi(dil)}', kaynak.indir(*src)
     b = m[tur]
     u = liste_url(durum, dil, 'akademi')
     ek = f"\n\n{m['akademi_link']}\n▶️ {u}" if u else ''
     a = f"{m['aciklama']}{ek}\n\n{alt_bilgi(dil)}"
     if tur in ('r15', 'r30'):
         a += ' #Shorts'
+        b = '🎯 ' + b
     return b, a, kaynak.indir(*src)
 
 

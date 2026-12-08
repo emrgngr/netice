@@ -75,7 +75,8 @@ jobs:
             for i in 1 2 3 4; do gh release download youtube-yukleme -p youtube_durum.json --clobber && break; sleep $((i*15)); done
             [ -s youtube_durum.json ] || { echo "durum dosyası indirilemedi"; exit 1; }
           else
-            echo '{}' > youtube_durum.json
+            # İlk çalışma: kanalda elle yüklenmiş videolar ve listeler (yeniden yüklenmez).
+            cp tool/youtube/baslangic_durum.json youtube_durum.json
           fi
       - name: Yükle
         run: |
