@@ -14,6 +14,7 @@ import 'legal.dart';
 import 'ms_store.dart';
 import 'referral.dart';
 import 'store.dart';
+import 'store_open.dart';
 import '../l10n/l10n.dart';
 
 /// Netice Pro: okuma ve temel sonuçlar ücretsizdir; aşağıdaki özellikler
@@ -328,6 +329,13 @@ class ProService {
   Future<String?> buy(ProPlan plan) async {
     if (salesDisabled) return tr('Pro aboneliği yakında App Store\'da.');
     if (!storeSupported) {
+      // Kurulum programıyla kurulan Windows sürümü: satın alma için
+      // Microsoft Store sayfası da açılır.
+      if (Platform.isWindows && msStoreUrl.isNotEmpty) {
+        try {
+          await openStoreLink(msStoreUrl);
+        } catch (_) {}
+      }
       return tr('Windows\'ta Pro, Microsoft Store\'dan kurulan Netice\'den satın alınır. Kurum lisans kodunuz varsa Profil > Kurum lisansı bölümüne girin. Sorularınız için: {0}', [contactEmail]);
     }
     if (_msStore) return _msBuy(plan);
