@@ -1,0 +1,116 @@
+name: Netice Akademi dikey (9:16)
+
+# Netice Akademi'nin telefona göre dizilmiş dikey sürümü (tool/video/dikey_akademi.py).
+# Aynı senaryo ve sesler (akademi-sesleri-<dil> önbelleği); sesi olmayan sahne yeniden seslendirilir.
+# Çıktılar "netice-akademi-dikey" sürümüne:
+#   Netice_Akademi_9x16_<dil>.mp4            tam eğitim
+#   Netice_Akademi_9x16_paket_<dil>.zip      14 bölüm videosu (adlı) + sunum PDF + bölüm zamanları
+#   akademi_9x16_<dil>_NN.mp4                bölüm videoları (sabit ad)
+on:
+  workflow_dispatch:
+    inputs:
+      diller:
+        description: 'Diller (boşlukla)'
+        default: 'tr en es ru ar fr pt de hi id zh ja ko it az'
+  push:
+    branches: ['claude/**']
+    paths: ['tool/video/dikey_akademi.py', '.github/workflows/akademi-dikey.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: akademi-dikey-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  diller:
+    runs-on: ubuntu-latest
+    outputs:
+      liste: ${{ steps.l.outputs.liste }}
+    steps:
+      - id: l
+        env:
+          DILLER: ${{ inputs.diller }}
+        run: |
+          [ -n "$DILLER" ] || DILLER='tr en es ru ar fr pt de hi id zh ja ko it az'
+          echo "liste=$(python3 -c 'import json,sys;print(json.dumps(sys.argv[1:]))' $DILLER)" >> "$GITHUB_OUTPUT"
+
+  video:
+    needs: diller
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        lang: ${{ fromJson(needs.diller.outputs.liste) }}
+    env:
+      lang: ${{ matrix.lang }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: |
+          for i in 1 2 3 4 5; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 ffmpeg libraqm0 zip >/dev/null && break
+            sleep $((i*20))
+          done
+      - run: pip install --quiet pillow numpy qrcode pypdfium2 pypdf
+      - name: Ekranlar ve raporlar
+        run: |
+          ICON=$(dirname "$(which flutter)")/cache/artifacts/material_fonts/MaterialIcons-Regular.otf
+          echo "ICON_FONT=$ICON" >> "$GITHUB_ENV"
+          flutter test tool/video_test.dart --dart-define=LANG_SHOT=$lang --dart-define=ICON_FONT="$ICON" || true
+          test -f build/video/frames/$lang/hedefler.json
+          flutter test tool/magaza/genis_ekranlar_test.dart --dart-define=LANG_SHOT=$lang
+          flutter test tool/annotated_preview_test.dart
+          flutter test tool/ornek_raporlar_test.dart --dart-define=LANGS=$lang
+      - name: Sesler (önbellekten)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+        run: |
+          B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
+          mkdir -p build/video/audio/$lang
+          curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")" || true
+          python3 tool/video/seslendir.py $lang --akademi
+      - name: Dikey video ve bölümler
+        run: python3 tool/video/dikey_akademi.py $lang --is=$(nproc)
+      - name: Paket ve sürüme yükleme
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          O=build/akademi-dikey/$lang
+          gh release download netice-akademi -p "Netice_Akademi_Sunum_${lang}.pdf" -D $O --clobber || true
+          python3 - <<'PY'
+          import os, re, zipfile, json
+          lang = os.environ['lang']
+          O = f'build/akademi-dikey/{lang}'
+          ad = {b['no']: b['ad'] for b in json.load(open(f'tool/video/akademi_{lang}.json', encoding='utf-8'))['bolumler']}
+          with zipfile.ZipFile(f'{O}/Netice_Akademi_9x16_paket_{lang}.zip', 'w', zipfile.ZIP_STORED) as z:
+              root = f'Netice_Akademi_9x16_{lang}'
+              for f in sorted(os.listdir(f'{O}/bolumler')):
+                  no = int(f[:2])
+                  t = re.sub(r'[\\/:*?"<>|]', '-', ad.get(no, f))
+                  z.write(f'{O}/bolumler/{f}', f'{root}/{no:02d} - {t}.mp4')
+              pdf = f'{O}/Netice_Akademi_Sunum_{lang}.pdf'
+              if os.path.exists(pdf):
+                  z.write(pdf, f'{root}/Netice_Akademi_Sunum_{lang}.pdf')
+              z.write(f'{O}/bolumler.txt', f'{root}/Bolum_zamanlari_{lang}.txt')
+          PY
+          cp $O/Netice_Akademi_${lang}.mp4 $O/Netice_Akademi_9x16_${lang}.mp4
+          for f in $O/bolumler/*.mp4; do b=$(basename "$f"); cp "$f" "$O/akademi_9x16_${lang}_${b:0:2}.mp4"; done
+          gh release view netice-akademi-dikey >/dev/null 2>&1 || \
+            gh release create netice-akademi-dikey --title "Netice Akademi dikey (9:16)" \
+              --notes "Netice Akademi'nin telefona göre dikey (9:16) sürümü: tam video, bölüm videoları ve dil paketleri." --prerelease --target "${{ github.sha }}"
+          for i in 1 2 3; do
+            gh release upload netice-akademi-dikey $O/Netice_Akademi_9x16_${lang}.mp4 $O/Netice_Akademi_9x16_paket_${lang}.zip \
+              $O/akademi_9x16_${lang}_*.mp4 --clobber && break
+            sleep $((i*30))
+          done
