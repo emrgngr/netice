@@ -1,3 +1,4 @@
+import '../core/rank_order.dart';
 import 'dart:typed_data';
 
 import 'package:archive/archive.dart';
@@ -129,8 +130,8 @@ class StudentBundleData {
         BundleSort.number => numCmp(a, b),
         BundleSort.name => a.fullName.toLowerCase().compareTo(b.fullName.toLowerCase()),
         BundleSort.surname => a.lastName.toLowerCase().compareTo(b.lastName.toLowerCase()),
-        BundleSort.scoreDesc => score(b).compareTo(score(a)),
-        BundleSort.scoreAsc => score(a).compareTo(score(b)),
+        BundleSort.scoreDesc => score(b).compareTo(score(a)) != 0 ? score(b).compareTo(score(a)) : RankOrder.compare(a, b),
+        BundleSort.scoreAsc => score(a).compareTo(score(b)) != 0 ? score(a).compareTo(score(b)) : RankOrder.compare(a, b),
         BundleSort.classNumber => a.className.compareTo(b.className) != 0 ? a.className.compareTo(b.className) : numCmp(a, b),
       };
       return c != 0 ? c : a.fullName.compareTo(b.fullName);

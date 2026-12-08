@@ -1,3 +1,4 @@
+import 'rank_order.dart';
 import '../l10n/l10n.dart';
 import 'batch_forms.dart';
 import 'models.dart';
@@ -274,8 +275,8 @@ int _cmp(MarkedItem x, MarkedItem y, MarkedSort sort) {
     MarkedSort.number => _numCmp(a, b),
     MarkedSort.firstName => a.fullName.toLowerCase().compareTo(b.fullName.toLowerCase()),
     MarkedSort.lastName => a.lastName.toLowerCase().compareTo(b.lastName.toLowerCase()),
-    MarkedSort.scoreDesc => y.result.score.compareTo(x.result.score),
-    MarkedSort.scoreAsc => x.result.score.compareTo(y.result.score),
+    MarkedSort.scoreDesc => _or(y.result.score.compareTo(x.result.score), RankOrder.compare(a, b)),
+    MarkedSort.scoreAsc => _or(x.result.score.compareTo(y.result.score), RankOrder.compare(a, b)),
   };
 }
 
@@ -353,3 +354,6 @@ List<(String, List<MarkedItem>)> splitMarkedItems(List<MarkedItem> items, Marked
   }
   return [...map.values];
 }
+
+/// Eşitlikte ikinci ölçüt.
+int _or(int c, int tie) => c != 0 ? c : tie;

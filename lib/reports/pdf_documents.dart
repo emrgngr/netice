@@ -1,3 +1,4 @@
+import '../core/rank_order.dart';
 import 'dart:math' as math;
 import 'dart:typed_data';
 
@@ -2155,7 +2156,7 @@ Future<Uint8List> buildComparePdf(List<BranchRow> rows,
   final all = [
     for (final r in rows)
       for (final st in r.report.standings) (r, st),
-  ]..sort((a, b) => b.$2.pct.compareTo(a.$2.pct));
+  ]..sort(RankOrder.byScore((e) => e.$2.pct, (e) => e.$2.result));
   final total = all.length;
   final allMean = total == 0 ? 0.0 : all.map((x) => x.$2.result.score).reduce((a, b) => a + b) / total;
   final allPass = total == 0 ? 0.0 : all.where((x) => x.$2.result.score >= x.$1.exam.rule.pass).length / total;

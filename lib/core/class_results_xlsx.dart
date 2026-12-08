@@ -1,3 +1,4 @@
+import 'rank_order.dart';
 import 'dart:convert';
 import 'dart:math' as math;
 import 'dart:typed_data';
@@ -160,6 +161,8 @@ String colName(int i) {
   return s;
 }
 
+int _or(int c, int tie) => c != 0 ? c : tie;
+
 String _ref(int c, int r) => '${colName(c)}${r + 1}';
 
 double _r2(double v) => (v * 100).roundToDouble() / 100;
@@ -288,7 +291,8 @@ XSheet _classSheet(ClassXlsxInput c, ExamReport report, Map<String, Student> stu
     final x = a.student, y = b.student;
     if ((x == null) != (y == null)) return x == null ? 1 : -1;
     final cmp = switch (o.sort) {
-      XlsSort.rank => (a.st!.rank).compareTo(b.st!.rank),
+      // Eşit puanda numara, sonra ad (RankOrder).
+      XlsSort.rank => _or((a.st!.rank).compareTo(b.st!.rank), RankOrder.compare(x, y, ra: a.r, rb: b.r)),
       XlsSort.number => x == null ? 0 : _numCmp(x, y!),
       XlsSort.firstName => x == null ? 0 : x.fullName.toLowerCase().compareTo(y!.fullName.toLowerCase()),
       XlsSort.lastName => x == null ? 0 : x.lastName.toLowerCase().compareTo(y!.lastName.toLowerCase()),
@@ -557,7 +561,7 @@ XSheet _rankingSheet(List<ClassXlsxInput> classes, List<ExamReport> reports, Map
   final entries = <(ClassXlsxInput, StudentStanding)>[
     for (final (i, c) in classes.indexed)
       for (final st in reports[i].standings) (c, st),
-  ]..sort((a, b) => b.$2.result.score.compareTo(a.$2.result.score));
+  ]..sort(RankOrder.byScore(((ClassXlsxInput, StudentStanding) e) => e.$2.result.score, (e) => e.$2.result, students));
   final heads = [
     tr('Genel sıra'),
     school.group,

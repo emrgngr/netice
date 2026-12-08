@@ -1,3 +1,4 @@
+import 'rank_order.dart';
 import 'dart:math' as math;
 
 import '../l10n/l10n.dart';
@@ -72,7 +73,7 @@ List<ActionItem> classActionPlan(ExamReport r, Map<String, Student> students) {
   }
 
   final topCut = math.max(1, (r.standings.length * 0.15).round());
-  final top = [...r.standings]..sort((a, b) => b.pct.compareTo(a.pct));
+  final top = [...r.standings]..sort(RankOrder.byScore((StudentStanding s) => s.pct, (s) => s.result, students));
   final stars = top.take(topCut).where((s) => s.pct >= 85).toList();
   if (stars.isNotEmpty) {
     final names = stars.map((s) => students[s.result.sheet.studentId]?.fullName).whereType<String>().toList();

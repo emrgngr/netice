@@ -1,6 +1,7 @@
 // Çok dersli deneme sınavı: ders ders doğru/yanlış/net, toplam net,
 // ağırlıklı (katsayılı) puan, sınıf içi sıralama ve ders başarı sıralaması.
 // Saf fonksiyonlar; kâğıtlar yeniden okutulmadan hesaplanır.
+import 'rank_order.dart';
 import 'dart:math' as math;
 
 import 'models.dart';
@@ -109,10 +110,13 @@ class DenemeReport {
           : null;
       raw.add((r, ss, total, weighted));
     }
+    final tie = RankOrder.results();
     raw.sort((a, b) {
       final ka = a.$4 ?? a.$3, kb = b.$4 ?? b.$3;
       final c = kb.compareTo(ka);
-      return c != 0 ? c : b.$1.score.compareTo(a.$1.score);
+      if (c != 0) return c;
+      final c2 = b.$1.score.compareTo(a.$1.score);
+      return c2 != 0 ? c2 : tie(a.$1, b.$1);
     });
     final rows = <DenemeRow>[];
     for (var i = 0; i < raw.length; i++) {

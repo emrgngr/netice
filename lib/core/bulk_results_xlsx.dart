@@ -142,7 +142,7 @@ class BulkData {
     final list = [...?classes[className]];
     list.sort((a, b) {
       final cmp = switch (sort) {
-        XlsSort.rank => (meanPct(b.id) ?? -1).compareTo(meanPct(a.id) ?? -1),
+        XlsSort.rank => _or((meanPct(b.id) ?? -1).compareTo(meanPct(a.id) ?? -1), RankOrder.compare(a, b)),
         XlsSort.number => _numCmp(a, b),
         XlsSort.firstName => a.fullName.toLowerCase().compareTo(b.fullName.toLowerCase()),
         XlsSort.lastName => a.lastName.toLowerCase().compareTo(b.lastName.toLowerCase()),
@@ -533,7 +533,7 @@ XSheet _bulkRankingSheet(BulkData d, BulkXlsxOptions o, List<String> classNames,
     for (final c in classNames)
       for (final s in d.classes[c] ?? const <Student>[])
         if (_meanPct(d, s.id, subs) case final m?) (c, s, m),
-  ]..sort((a, b) => b.$3.compareTo(a.$3));
+  ]..sort((a, b) => _or(b.$3.compareTo(a.$3), RankOrder.compare(a.$2, b.$2)));
   final heads = [
     tr('Genel sıra'),
     d.school.group,

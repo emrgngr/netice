@@ -1,3 +1,4 @@
+import 'rank_order.dart';
 import 'dart:math' as math;
 
 import 'analysis.dart';
@@ -249,7 +250,8 @@ class ExamReport {
     }
 
     // Sıralama, yüzdelik, T puanı.
-    final sorted = [...results]..sort((a, b) => b.score.compareTo(a.score));
+    // Eşit puanda numara, sonra ad sırası (RankOrder).
+    final sorted = [...results]..sort(RankOrder.byScore((Result r) => r.score, (r) => r));
     final standings = <StudentStanding>[];
     for (var i = 0; i < sorted.length; i++) {
       final r = sorted[i];
