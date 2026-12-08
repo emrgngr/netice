@@ -614,6 +614,9 @@ UI = {
     'kapak_rozet': '15.800+ ÖZGÜN SORU',
     'slogan': 'Oku. Çöz. Neticeyi gör.',
     'maddeler': ['Ücretsiz indir', 'Hesap gerekmez', 'Verilerin cihazında'],
+    # Karşılaştırma tablosu sütunları: rakipler marka adıyla değil grup olarak anılır.
+    'kars_sutunlar': ['Netice Sınav', 'Büyük platformlar', 'Küçük uygulamalar', 'Yabancı uygulamalar'],
+    'kars_not': ['var', 'kısmen', 'yok'],
 }
 
 def bolum_no(n):
@@ -719,6 +722,124 @@ def scene_end(frame, seg, t):
     text(frame, (W / 2, ys + (80 if VERT else 64)), 'neticeoptik.com/sinav', F('xbold', 52 if VERT else 44), INK, a=a4, anchor='mm')
 
 
+def _mark(d, cx, cy, r, v, on_green, a):
+    """Tablo işareti: ✓ var, ◐ kısmen, ✕ yok (yazı tipine bağlı kalmadan çizilir)."""
+    al = round(255 * a)
+    if v == '✓':
+        fill = (255, 255, 255, al) if on_green else EM + (al,)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fill)
+        col = BTN + (al,) if on_green else (255, 255, 255, al)
+        w = max(4, round(r * .28))
+        d.line([(cx - r * .45, cy + r * .02), (cx - r * .1, cy + r * .38), (cx + r * .5, cy - r * .35)], fill=col, width=w, joint='curve')
+    elif v == '◐':
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=GOLD + (al,), width=max(3, round(r * .16)))
+        d.pieslice([cx - r, cy - r, cx + r, cy + r], 90, 270, fill=GOLD + (al,))
+    else:
+        w = max(4, round(r * .22))
+        k = r * .5
+        col = (248, 113, 113, round(al * .9))
+        d.line([(cx - k, cy - k), (cx + k, cy + k)], fill=col, width=w)
+        d.line([(cx - k, cy + k), (cx + k, cy - k)], fill=col, width=w)
+
+
+def scene_compare(frame, seg, t):
+    """Karşılaştırma tablosu: satırlar ('maddeler') sırayla gelir; Netice Sınav sütunu zümrüt zeminde, işaretler beyaz."""
+    sc = seg.sc
+    ch = seg.chapter
+    k = ease_out(t / 0.5)
+    rows = sc.get('maddeler', [])
+    vals = sc.get('degerler', [])
+    cols = UI['kars_sutunlar']
+    if VERT:
+        if sc.get('rozet'):
+            rozet(frame, W / 2, 192, sc['rozet'], t)
+        d = ImageDraw.Draw(frame)
+        tf = F('xbold', 62)
+        lines = wrap(d, sc.get('baslik', ''), tf, W - 140)[:2]
+        for i, ln in enumerate(lines):
+            ki = ease_out((t - 0.1 - 0.06 * i) / 0.5)
+            text(frame, (W / 2, 300 + i * 76 + 24 * (1 - ki)), ln, tf, INK, a=ki, anchor='mm')
+        top = 300 + 76 * len(lines) + 20
+        left, right, bottom = 50, W - 50, H - 300
+        label_w = 372
+        hf, lf, hh = F('bold', 22), F('bold', 31), 120
+    else:
+        if ch and seg.chapter_no:
+            pill(frame, W / 2, 70, f'{bolum_no(seg.chapter_no)} · {upper(ch["baslik"])}', F('bebas', 36), (45, 212, 191, 40),
+                 fg=TEAL2, a=k, pad=(22, 6))
+        if sc.get('rozet'):
+            rozet(frame, 60, 152, sc['rozet'], t, anchor='lm')
+        text(frame, (W / 2, 140 + 20 * (1 - k)), sc.get('baslik', ''), F('xbold', 54), INK, a=k, anchor='mm')
+        top = 200
+        left, right, bottom = 180, W - 180, H - 150
+        label_w = 640
+        hf, lf, hh = F('bold', 26), F('bold', 30), 92
+    n = max(1, len(rows))
+    rh = min(112 if VERT else 74, (bottom - top - hh) / n)
+    cw = (right - left - label_w) / len(cols)
+    # Az satırlı tablo dikeyde ortalanır.
+    top += max(0, ((bottom - top) - (hh + rh * n)) / 2 - 20)
+    # Katmanlar: satır şeritleri → zümrüt sütun → yazı ve işaretler (ImageDraw üst üste boyamaz, yerine yazar).
+    zebra = Image.new('RGBA', frame.size, (0, 0, 0, 0))
+    zd = ImageDraw.Draw(zebra)
+    col = Image.new('RGBA', frame.size, (0, 0, 0, 0))
+    lay = Image.new('RGBA', frame.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    # Netice Sınav sütunu: zümrüt zemin (üzerindeki her şey beyaz).
+    gx1 = left + label_w + 6
+    ka = ease_out((t - 0.2) / 0.5)
+    tbl_bottom = top + hh + rh * n + 10
+    ImageDraw.Draw(col).rounded_rectangle([gx1, top - 6, gx1 + cw - 12, tbl_bottom], 26, fill=BTN + (round(255 * ka),))
+    # Diğer sütunlar: koyu kart zemin.
+    zd.rounded_rectangle([left - 14, top - 6, right + 14, tbl_bottom], 30, outline=(255, 255, 255, round(30 * ka)), width=2)
+    for j, name in enumerate(cols):
+        cx = left + label_w + cw * j + cw / 2 - (6 if j == 0 else 0)
+        ls = wrap(d, name, hf, cw - 22)[:3]
+        lh = 32
+        y0 = top + hh / 2 - lh * (len(ls) - 1) / 2
+        for i, ln in enumerate(ls):
+            fill = (255, 255, 255, round(255 * ka)) if j == 0 else SUB + (round(255 * ka),)
+            d.text((cx, y0 + i * lh), ln, font=hf, fill=fill, anchor='mm', direction=DIR)
+    # Satırlar anlatım boyunca sırayla belirir.
+    span = max(0.6, seg.voice * 0.85)
+    for i, lab in enumerate(rows):
+        st = LEAD + 0.3 + span * i / n
+        a = clamp((t - st) / 0.35)
+        if a <= 0:
+            continue
+        y = top + hh + rh * i
+        cy = y + rh / 2
+        if i % 2 == 0:
+            zd.rounded_rectangle([left - 4, y + 3, right + 4, y + rh - 3], 16, fill=(255, 255, 255, round(12 * a)))
+        ls = wrap(d, lab, lf, label_w - 30)[:2]
+        lh = lf.size + 6
+        ly = cy - lh * (len(ls) - 1) / 2
+        dx = 30 * (1 - ease_out(a))
+        for m, ln in enumerate(ls):
+            d.text((left + 10 + dx, ly + m * lh), ln, font=lf, fill=(255, 255, 255, round(255 * a)), anchor='lm', direction=DIR)
+        v = vals[i] if i < len(vals) else ''
+        for j in range(len(cols)):
+            mv = v[j] if j < len(v) else '✕'
+            cx = left + label_w + cw * j + cw / 2 - (6 if j == 0 else 0)
+            r = (24 if VERT else 20) * (0.6 + 0.4 * ease_back(a))
+            _mark(d, cx, cy, r, mv, j == 0, a)
+    ka2 = ease_out((t - LEAD - span) / 0.5)
+    if ka2 > 0:
+        nf = F('semi', 28 if VERT else 24)
+        r = 13 if VERT else 11
+        items = list(zip(['✓', '◐', '✕'], UI['kars_not']))
+        widths = [2 * r + 12 + tl(d, x, nf) for _, x in items]
+        x = W / 2 - (sum(widths) + 40 * (len(items) - 1)) / 2
+        y = tbl_bottom + (44 if VERT else 34)
+        for (mv, lab), w in zip(items, widths):
+            _mark(d, x + r, y, r, mv, False, ka2)
+            d.text((x + 2 * r + 12, y), lab, font=nf, fill=SUB + (round(255 * ka2),), anchor='lm', direction=DIR)
+            x += w + 40
+    frame.alpha_composite(zebra)
+    frame.alpha_composite(col)
+    frame.alpha_composite(lay)
+
+
 def chrome(frame, seg, t, gstart, total):
     """Üstte ilerleme çubuğu; yatayda köşede logo ve bölüm adı."""
     p = clamp((gstart + t) / total)
@@ -740,6 +861,8 @@ def render_frame(seg, t, gstart, total):
     tur = 'bolum' if seg.title_card else seg.sc['tur']
     if tur in ('ekran', 'pc'):
         (scene_vertical_screen if VERT else scene_pc)(frame, seg, t)
+    elif tur == 'karsilastirma':
+        scene_compare(frame, seg, t)
     elif tur == 'kapak':
         scene_cover(frame, seg, t)
     elif tur == 'kapanis':
@@ -837,7 +960,7 @@ def main():
     data = json.load(open(f'{HERE}/senaryo_{LANG}.json', encoding='utf-8'))
     UI.update(data.get('_ui', {}))
     _CHARS.update(json.dumps(data, ensure_ascii=False))
-    _CHARS.update(''.join(EXAMS) + UI['bolum'] + '0123456789')
+    _CHARS.update(''.join(EXAMS) + UI['bolum'] + '0123456789' + ''.join(UI['kars_sutunlar']) + ''.join(UI['kars_not']))
     segs, chapters = build_segments(data)
     if LIMIT:
         over = sum(s.dur for s in segs) - LIMIT
