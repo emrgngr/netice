@@ -1,3 +1,4 @@
+import '../core/rank_order.dart';
 import '../reports/report_docx.dart';
 import 'back_nav.dart';
 import 'dart:convert';
@@ -665,7 +666,7 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final students = store.studentById;
-    final sorted = [...results]..sort((a, b) => b.score.compareTo(a.score));
+    final sorted = [...results]..sort(RankOrder.byScore((Result r) => r.score, (r) => r, students));
     final st = Analysis.examStats(exam, results);
     final t = Theme.of(context);
     if (results.isEmpty) {

@@ -1,3 +1,4 @@
+import 'rank_order.dart';
 import 'dart:math' as math;
 
 import 'models.dart';
@@ -361,7 +362,10 @@ class Overview {
       final ex = {for (final x in xs) x.exam.id: x.exam}.values.toList()..sort((a, b) => a.date.compareTo(b.date));
       final tl = [for (final e in ex) point(e, xs.where((x) => x.exam.id == e.id))];
       final mates = students.where((s) => s.student.className == c).toList()
-        ..sort((a, b) => b.average.compareTo(a.average));
+        ..sort((a, b) {
+          final d = b.average.compareTo(a.average);
+          return d != 0 ? d : RankOrder.compare(a.student, b.student);
+        });
       summaries.add(ClassSummary(
         name: c,
         examCount: ex.length,

@@ -1,3 +1,4 @@
+import '../core/rank_order.dart';
 import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
@@ -189,7 +190,7 @@ class _CompareScreenState extends State<CompareScreen> {
     final ranking = [
       for (final b in bs)
         for (final s in b.rep.standings) (b, s),
-    ]..sort((a, b) => b.$2.pct.compareTo(a.$2.pct));
+    ]..sort(RankOrder.byScore((e) => e.$2.pct, (e) => e.$2.result));
 
     return [
       SectionTitle(tr('Öne çıkanlar'), full: true),

@@ -1,3 +1,4 @@
+import 'rank_order.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
@@ -452,6 +453,8 @@ class AppStore extends ChangeNotifier {
   }
 
   Future<void> load({Directory? dir}) async {
+    // Sıralamalarda eşit puanlıların numara / ad sırası bu mağazanın öğrencilerinden.
+    RankOrder.source = () => studentById;
     final base = dir ?? await getApplicationSupportDirectory();
     _file = File('${base.path}${Platform.pathSeparator}netice_data.json');
     if (await _file!.exists()) {
