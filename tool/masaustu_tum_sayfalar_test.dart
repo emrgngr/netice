@@ -79,11 +79,12 @@ void main() {
     const themes = String.fromEnvironment('THEMES', defaultValue: 'light');
     const only = String.fromEnvironment('ONLY');
     const phone = bool.fromEnvironment('PHONE');
-    const out = phone ? 'tel' : 'tum';
+    const out = phone ? 'tel_${String.fromEnvironment('LANG_SHOT', defaultValue: 'tr')}' : 'tum';
     const size = phone ? Size(412, 892) : Size(1440, 900);
     debugDisableShadows = false;
-    await tester.runAsync(loadFonts);
-    L10n.use('tr');
+    const lang = String.fromEnvironment('LANG_SHOT', defaultValue: 'tr');
+    await tester.runAsync(() => loadFonts(lang));
+    L10n.use(lang);
     Directory('build/screenshots/$out').createSync(recursive: true);
     final store = AppStore();
     final dir = Directory.systemTemp.createTempSync('tum');
@@ -193,7 +194,7 @@ void main() {
       for (final MapEntry(key: key, value: page) in pages.entries) {
         final (builder, tab) = page;
         if (only.isNotEmpty && !only.split(',').contains(key)) continue;
-        for (final scroll in phone ? [0.0, 700.0, 1400.0, 2100.0] : [0.0, 800.0]) {
+        for (final scroll in const bool.fromEnvironment('NOSCROLL') ? [0.0] : phone ? [0.0, 700.0, 1400.0, 2100.0] : [0.0, 800.0]) {
           final name = '$out/${theme}_$key${scroll == 0 ? '' : '_${scroll.toInt()}'}';
           final old = FlutterError.onError;
           FlutterError.onError = (d) {

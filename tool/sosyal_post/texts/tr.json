@@ -1,0 +1,357 @@
+{
+ "netice": {
+  "tum_ozellikler": {
+   "e": "Netice nedir?",
+   "t": "Optik okuma, soru bankası ve analiz *tek uygulamada*",
+   "g": [
+    "Kamerayla optik okuma",
+    "Toplu PDF ve galeri okuma",
+    "Soru bankası ve kitapçık",
+    "Yapay zekâ ile nottan soru",
+    "Soru, konu, kazanım analizi",
+    "Karne ve veliye WhatsApp",
+    "Sınıfta canlı yarışma",
+    "Ders sunumu, 20 şablon",
+    "Wi-Fi ile internetsiz eşitleme",
+    "Hesapsız, veriler cihazda"
+   ]
+  },
+  "okut": {
+   "e": "Okut",
+   "t": "Kâğıdı kameraya tutun, *sonuç hazır*",
+   "b": [
+    "Tek tek ya da seri halde okuma",
+    "Gölgeli, eğik, buruşuk kâğıdı düzeltir",
+    "Canlı ipucu: \"Biraz yaklaşın\""
+   ],
+   "s": "okuma, ücretsiz",
+   "v": "Sınırsız"
+  },
+  "toplu_okuma": {
+   "e": "Toplu okuma",
+   "t": "Yüzlerce kâğıt, *tek seferde*",
+   "b": [
+    "Taranmış PDF'i bir kerede okuyun",
+    "Galeriden toplu fotoğraf seçin",
+    "Karışık sınıflar doğru şubeye yerleşir"
+   ],
+   "s": "tüm sınıf",
+   "v": "Tek PDF"
+  },
+  "sonuclar": {
+   "e": "Sonuçlar",
+   "t": "Puan, net ve sıralama *anında*",
+   "b": [
+    "Sınıf ortalaması ve puan dağılımı",
+    "Öğrenci öğrenci doğru, yanlış, boş",
+    "İşaretli kâğıt görüntüsü: itirazda kanıt"
+   ]
+  },
+  "analiz": {
+   "e": "Analiz",
+   "t": "Hangi konu eksik, *bir bakışta* görün",
+   "b": [
+    "Soru, konu ve kazanım analizi",
+    "Konu ısı haritası, şık dağılımı",
+    "Bloom ve madde güçlüğü"
+   ]
+  },
+  "optik_form": {
+   "e": "Optik form",
+   "t": "Kendi formunuzu *tasarlayın*",
+   "b": [
+    "Ad soyad, sınıf, kimlik no alanları",
+    "Kısa quiz: bir A4'e dört form",
+    "Yayınevi formlarını da okur"
+   ]
+  },
+  "soru_bankasi": {
+   "e": "Soru bankası",
+   "t": "Sorularınız *tek yerde*, düzenli",
+   "b": [
+    "PDF, fotoğraf, Excel ya da elle ekleyin",
+    "Ders, konu, kazanım, zorluk etiketi",
+    "Konu notları ve hap bilgiler"
+   ]
+  },
+  "kitapcik": {
+   "e": "Kitapçık",
+   "t": "Sınav kitapçığınız *dakikalar içinde*",
+   "b": [
+    "A'dan H'ye kitapçık türü",
+    "Kurum logosu ve hazır kapaklar",
+    "PDF ya da Word olarak kaydedin"
+   ],
+   "s": "kitapçık türü",
+   "v": "A–H"
+  },
+  "yapay_zeka": {
+   "e": "Yapay zekâ",
+   "t": "Ders notunuzdan *soru üretin*",
+   "b": [
+    "Not, PDF ya da fotoğraftan soru",
+    "Siz kontrol edin, bankaya ekleyin",
+    "Okuma metinli, görselli sorular"
+   ]
+  },
+  "karne_veli": {
+   "e": "Karne ve veli",
+   "t": "Bütün sınıfın karnesi, *tek dokunuşla* veliye",
+   "b": [
+    "Öğrenci karnesi ve gelişim grafiği",
+    "Hazır mesajla WhatsApp'tan toplu gönderim",
+    "Sonuçlarım karekodu"
+   ]
+  },
+  "kazanim": {
+   "e": "Kazanım takibi",
+   "t": "Her öğrenciye *kendi* tekrar testi",
+   "b": [
+    "Kazanım takip çizelgesi",
+    "Kişiye özel tekrar testi",
+    "Erken uyarı listesi"
+   ]
+  },
+  "genel_analiz": {
+   "e": "Genel istatistik",
+   "t": "Şubeleri *karşılaştırın*, gelişimi izleyin",
+   "b": [
+    "Şube karşılaştırması",
+    "Dönem boyunca gelişim grafiği",
+    "Genel istatistik ekranı"
+   ]
+  },
+  "sinifta": {
+   "e": "Sınıfta",
+   "t": "Canlı yarışma ve *ders sunumu*",
+   "b": [
+    "Öğrenciler karekodla yarışmaya katılır",
+    "Belgeden hap bilgi sunumu, 20 şablon",
+    "PDF ve PowerPoint olarak kaydedin"
+   ]
+  },
+  "ekrandan_sinav": {
+   "e": "Kâğıtsız sınav",
+   "t": "Kâğıt yok, *ekrandan sınav*",
+   "b": [
+    "Öğrenciler karekodla katılır, uygulama gerekmez",
+    "Aynı Wi-Fi yeter, internet gerekmez",
+    "Sonuçlar anında öğretmende"
+   ],
+   "s": "sınav, internetsiz",
+   "v": "Kâğıtsız"
+  },
+  "wifi": {
+   "e": "Wi-Fi eşitleme",
+   "t": "İnternet yok mu? *Sorun değil*",
+   "b": [
+    "Aynı Wi-Fi ile sonuçlar tek cihazda",
+    "Telefondan bilgisayara okutma",
+    "Ortak sınavlar için ideal"
+   ]
+  },
+  "donem_rapor": {
+   "e": "Raporlar",
+   "t": "Resmî rapor, Excel ve *e-Okul* listesi",
+   "b": [
+    "Resmî başlıklı PDF raporlar",
+    "Dönem raporu ve not sistemi",
+    "Excel ve e-Okul'a aktarma"
+   ]
+  },
+  "kurum": {
+   "e": "Kurumlar",
+   "t": "Okuldan akademiye, *her kurum* için",
+   "b": [
+    "Okul, kurs, üniversite, polis ve askerî okullar",
+    "Kurum lisansı ve kurum başlığı",
+    "15 dilde kullanılabilir"
+   ],
+   "s": "dil",
+   "v": "15"
+  },
+  "gizlilik": {
+   "e": "Gizlilik",
+   "t": "Hesap yok, *verileriniz cihazınızda*",
+   "b": [
+    "Kayıt ya da giriş gerekmez",
+    "İnternetsiz çalışır",
+    "İsterseniz Google Drive'a yedek"
+   ],
+   "s": "hesap, 0 kayıt",
+   "v": "0"
+  }
+ },
+ "sinav": {
+  "tum_ozellikler": {
+   "e": "Netice Sınav nedir?",
+   "t": "60'tan fazla sınava *tek uygulamada* hazırlan",
+   "g": [
+    "KPSS, YKS, LGS, YDS, ALES, DGS",
+    "15.000+ özgün soru",
+    "345 konuda konu anlatımı",
+    "Hap bilgi kartları",
+    "Süreli deneme ve net hesabı",
+    "Yanlış defteri, zayıf konu",
+    "Konuları podcast gibi dinle",
+    "Arkadaşınla düello, lig",
+    "Polis, jandarma, askerî sınavlar",
+    "Hesapsız, veriler cihazda"
+   ]
+  },
+  "konu_ozeti": {
+   "e": "Çalış",
+   "t": "Konu özeti *kısa ve net*, hap bilgi cebinde",
+   "b": [
+    "345 konuda ayrıntılı anlatım",
+    "Çevrilebilir hap bilgi kartları",
+    "Günlük 5 dakikalık paket"
+   ],
+   "s": "konu anlatımı",
+   "v": "345"
+  },
+  "sinav_secimi": {
+   "e": "60+ sınav",
+   "t": "Hangi sınava hazırlanıyorsan, *burada*",
+   "b": [
+    "KPSS, MEB-AGS ve 25 ÖABT branşı",
+    "YKS, LGS, ALES, DGS, YDS, YÖKDİL",
+    "Ehliyet, TUS, DUS, HMGS ve daha fazlası"
+   ],
+   "s": "sınav",
+   "v": "60+"
+  },
+  "hap_bilgi": {
+   "e": "Hap bilgi",
+   "t": "Dokun, çevir, *aklında kalsın*",
+   "b": [
+    "Çevrilebilir hap bilgi kartları",
+    "\"Biliyorum\" ya da \"Tekrar et\"",
+    "Hap koleksiyonu"
+   ]
+  },
+  "soru_coz": {
+   "e": "Çöz",
+   "t": "15.000+ özgün soru, *her birinde açıklama*",
+   "b": [
+    "Her sorunun dayanağı: kanun, yönetmelik, program",
+    "Karalama alanı",
+    "Hatalı soru bildir"
+   ],
+   "s": "özgün soru",
+   "v": "15.000+"
+  },
+  "deneme": {
+   "e": "Deneme",
+   "t": "Süreli deneme, *net ve puan* hesabı",
+   "b": [
+    "Süreli denemeler",
+    "Konu konu analiz",
+    "Sonuç kartını paylaş"
+   ]
+  },
+  "yanlis_defteri": {
+   "e": "Yanlış defteri",
+   "t": "Yanlışlarından *öğren*",
+   "b": [
+    "Yanlış defteri ve zayıf konu radarı",
+    "Yapay zekâ ile \"Yanlışımı açıkla\"",
+    "Fotoğraftan soru çöz"
+   ]
+  },
+  "podcast": {
+   "e": "Podcast",
+   "t": "Konuları *dinleyerek* çalış",
+   "b": [
+    "İki sunuculu anlatım",
+    "Kilit ekranından kontrol",
+    "Uyku zamanlayıcı ve hız"
+   ]
+  },
+  "gunluk_paket": {
+   "e": "Her gün",
+   "t": "Günde *5 dakika*, seri bozulmasın",
+   "b": [
+    "Günlük 5 dakikalık paket",
+    "Seri ve dondurma hakkı",
+    "Rozetler ve günlük hedef"
+   ],
+   "s": "günlük paket",
+   "v": "5 dk"
+  },
+  "duello": {
+   "e": "Yarış",
+   "t": "Arkadaşınla *düello*, haftalık lig",
+   "b": [
+    "Kodu paylaş, aynı soruları çözün",
+    "Haftalık lig",
+    "Türkiye geneli deneme"
+   ]
+  },
+  "guvenlik": {
+   "e": "Güvenlik ve Askerî",
+   "t": "Polis, jandarma ve *askerî* sınavlar",
+   "b": [
+    "Polis Akademisi, MSÜ, astsubay, bekçi",
+    "Fiziki yeterlilik kronometresi",
+    "Sesli mülakat provası, nöbet modu"
+   ]
+  },
+  "takvim": {
+   "e": "Sınav takvimi",
+   "t": "Sınav gününe *geri sayım*",
+   "b": [
+    "Resmî sınav takvimi",
+    "Geri sayım ve günlük hedef",
+    "Haftalık çalışma planı"
+   ]
+  },
+  "kutuphane": {
+   "e": "Kütüphane",
+   "t": "Kendi notların, *yapay zekâ* ile özet",
+   "b": [
+    "PDF, Word ya da metin ekle",
+    "Özet, hap kartı ve soru çıkar",
+    "Notlarını podcast'e çevir"
+   ]
+  },
+  "kelime": {
+   "e": "Kelime oyunları",
+   "t": "Yabancı dil kelimeleri *oyunla*",
+   "b": [
+    "YDS, YÖKDİL: İngilizce dahil 23 dil",
+    "Kelime oyunları",
+    "Okuma ve ses ayarları"
+   ],
+   "s": "dil",
+   "v": "23"
+  },
+  "topluluk": {
+   "e": "Topluluk",
+   "t": "Birlikte çalış, *birlikte kazan*",
+   "b": [
+    "Çalışma odası ve gruplar",
+    "Soru altı tartışma",
+    "Öğretmen panosu"
+   ]
+  },
+  "gizlilik": {
+   "e": "Gizlilik",
+   "t": "Hesap yok, *ilerlemen cihazında*",
+   "b": [
+    "Kayıt ya da giriş gerekmez",
+    "Gündüz ve gece görünümü",
+    "Telefon, tablet, Windows ve Mac"
+   ]
+  }
+ },
+ "ui": {
+  "cta_n": "ÜCRETSİZ İNDİR",
+  "cta_s": "ÇOK YAKINDA",
+  "soon": "YAKINDA",
+  "qr": "Okut, indir",
+  "apple": "iPhone · iPad · Mac",
+  "slogan_n": "Kâğıttan sonuca, saniyeler içinde.",
+  "slogan_s": "Çalış. Çöz. Neticeyi gör."
+ }
+}
