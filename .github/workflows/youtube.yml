@@ -1,0 +1,98 @@
+name: YouTube'a yükle
+
+# Netice Akademi (tam + 14 bölüm) ve tanıtım videolarını (yatay, dikey, 15/30 sn Shorts)
+# 15 dilde YouTube kanalına başlık, açıklama, etiket ve oynatma listeleriyle yükler.
+# tool/youtube/yukle.py; ayarlar tool/youtube/komut.json (dala itince çalışır).
+# Gizli değişken YOUTUBE_TOKEN: {"client_id","client_secret","refresh_token"} JSON.
+# Kota: günde 100 yükleme. Durum 'youtube-yukleme' sürümündeki youtube_durum.json'da;
+# kota bitince iş durur, sonraki çalışma kaldığı yerden sürer (aynı video iki kez yüklenmez).
+on:
+  workflow_dispatch:
+    inputs:
+      islem:
+        description: 'yukle ya da yayinla'
+        default: 'yukle'
+      diller:
+        description: 'Diller (virgüllü) ya da hepsi'
+        default: 'hepsi'
+      gorunurluk:
+        description: 'unlisted / public / private'
+        default: 'public'
+  push:
+    branches: ['claude/**']
+    paths: ['tool/youtube/komut.json']
+  schedule:
+    - cron: '17 9 * * *' # her gün 12:17 TSİ (yalnız varsayılan dalda çalışır)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          # Zamanlı çalışma varsayılan daldan başlar; betikler bu daldan ya da ilk-surum'dan alınır.
+          ref: ${{ github.event_name == 'schedule' && 'ilk-surum' || github.ref }}
+      - name: Ayarlar
+        id: ayar
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            islem="${{ inputs.islem }}"; diller="${{ inputs.diller }}"; gor="${{ inputs.gorunurluk }}"; enf=95
+          elif [ "${{ github.event_name }}" = "schedule" ]; then
+            islem=yukle; diller=hepsi; gor=public; enf=95
+          else
+            islem=$(jq -r .islem tool/youtube/komut.json); diller=$(jq -r .diller tool/youtube/komut.json)
+            gor=$(jq -r .gorunurluk tool/youtube/komut.json); enf=$(jq -r '.en_fazla // 95' tool/youtube/komut.json)
+          fi
+          [ "$diller" = "hepsi" ] && diller=tr,en,de,es,fr,it,pt,ru,ar,az,id,hi,ja,ko,zh
+          echo "islem=$islem" >> $GITHUB_OUTPUT; echo "diller=$diller" >> $GITHUB_OUTPUT
+          echo "gor=$gor" >> $GITHUB_OUTPUT; echo "enf=$enf" >> $GITHUB_OUTPUT
+          echo "işlem=$islem diller=$diller görünürlük=$gor en fazla=$enf"
+      - name: Gizli değişken var mı
+        run: |
+          if [ -z "$YOUTUBE_TOKEN" ]; then
+            echo "YOUTUBE_TOKEN gizli değişkeni yok; önce izin adımlarını tamamlayın." | tee -a $GITHUB_STEP_SUMMARY
+            exit 1
+          fi
+      - run: pip install -q google-api-python-client google-auth
+      - name: Durum dosyasını al
+        run: |
+          gh release view youtube-yukleme >/dev/null 2>&1 || \
+            gh release create youtube-yukleme --title "YouTube yükleme durumu" --notes "youtube.yml durum dosyası" --prerelease
+          if gh release view youtube-yukleme --json assets -q '.assets[].name' | grep -qx youtube_durum.json; then
+            # Durum dosyası varsa mutlaka indirilmeli; yoksa videolar ikinci kez yüklenir.
+            for i in 1 2 3 4; do gh release download youtube-yukleme -p youtube_durum.json --clobber && break; sleep $((i*15)); done
+            [ -s youtube_durum.json ] || { echo "durum dosyası indirilemedi"; exit 1; }
+          else
+            echo '{}' > youtube_durum.json
+          fi
+      - name: Yükle
+        run: |
+          arg=""
+          [ "${{ steps.ayar.outputs.islem }}" = "yayinla" ] && arg="--yayinla"
+          python3 -u tool/youtube/yukle.py --durum youtube_durum.json --diller "${{ steps.ayar.outputs.diller }}" \
+            --gorunurluk "${{ steps.ayar.outputs.gor }}" --en-fazla "${{ steps.ayar.outputs.enf }}" \
+            --ozet ozet.md $arg 2>&1 | tee gunluk.txt
+          exit ${PIPESTATUS[0]}
+      - name: Durumu sakla
+        if: always()
+        run: |
+          [ -s youtube_durum.json ] || exit 0
+          [ -f ozet.md ] && cat ozet.md >> $GITHUB_STEP_SUMMARY
+          cp gunluk.txt youtube_son_calisma.txt 2>/dev/null || echo "günlük yok" > youtube_son_calisma.txt
+          [ -f ozet.md ] && cp ozet.md youtube_ozet.md || echo "özet yok" > youtube_ozet.md
+          for i in 1 2 3; do
+            gh release upload youtube-yukleme youtube_durum.json youtube_son_calisma.txt youtube_ozet.md --clobber && break
+            sleep $((i*15))
+          done
