@@ -7,6 +7,7 @@ import 'package:http/testing.dart';
 import 'package:netice/bank/ai_questions.dart';
 import 'package:netice/bank/bank_models.dart';
 import 'package:netice/bank/bank_store.dart';
+import 'package:netice/bank/online_items.dart';
 
 BankNote note({String body = 'Hücre zarı seçici geçirgendir; bazı maddeleri geçirir, bazılarını geçirmez. Difüzyon ve osmoz pasif taşımadır.'}) {
   final t = DateTime(2026, 11, 24);
@@ -211,6 +212,65 @@ void main() {
     await expectLater(
       generateAiQuestions(note(), const AiOptions(), store: store, usage: usage, tier: AiTier.ai, url: ''),
       throwsA(isA<AiException>()),
+    );
+  });
+  test('soru nottaki metne dayanıyorsa okuma metni parça olarak gelir ve soruyla bankaya girer', () {
+    const sample = "Hi! My name is Ali. I live in Ankara with my family.";
+    final n = note(body: 'Writing sample\n\n$sample\n\nUnit 1 words: apple, book.');
+    Map<String, dynamic> tf(String text) => {
+      'type': 'tf_table',
+      'text': text,
+      'items': ["Yazma örneğindeki kişi İstanbul'da yaşar.", 'Ali ailesiyle yaşar.'],
+      'item_keys': [1, 0],
+      'passage': sample,
+    };
+    final r = parseAiResponse(
+      {
+        'questions': [
+          tf('Doğru mu yanlış mı?'),
+          tf('Hangileri doğru?'),
+          {
+            'text': 'Soru',
+            'choices': ['a', 'b'],
+            'correct': 0,
+          },
+        ],
+      },
+      n,
+      store,
+    );
+    expect(r.questions, hasLength(3));
+    final pid = r.questions[0].passageId;
+    expect(pid, isNotNull);
+    expect(r.questions[1].passageId, pid, reason: 'aynı metin tek parça olur');
+    expect(r.questions[2].passageId, isNull);
+    expect(store.passageById(pid)?.text, sample);
+    expect(store.passages, isEmpty, reason: 'taslak kaydedilmeden Parçalar listesine girmez');
+    store.addQuestions(r.questions);
+    expect(store.passages.single.id, pid);
+  });
+
+  test('eski sorular: metne gönderme yapan soruda notun paragrafı gösterilir', () {
+    const sample = "Hi! My name is Ali. I live in Ankara with my family.";
+    final n = note(body: 'Writing sample\n\n$sample\n\nUnit 1 words: apple, book.');
+    store.upsertNote(n);
+    final t = DateTime(2026, 12, 8);
+    BankQuestion q(String text, String quote) => BankQuestion(
+      id: BankStore.newId('q'),
+      type: QuestionType.trueFalseTable,
+      text: 'Doğru mu yanlış mı?',
+      items: [text],
+      itemKeys: const [1],
+      noteId: n.id,
+      sourceQuote: quote,
+      created: t,
+      updated: t,
+    );
+    expect(fallbackPassage(q("Yazma örneğindeki kişi İstanbul'da yaşar.", 'I live in Ankara with my family.'), store), sample);
+    expect(
+      fallbackPassage(q('Hücre zarı seçici geçirgendir.', 'I live in Ankara with my family.'), store),
+      isEmpty,
+      reason: 'metne gönderme yoksa cevap verilmez',
     );
   });
 }

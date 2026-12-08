@@ -390,11 +390,17 @@ AiResult parseAiResponse(Map<String, dynamic> j, BankNote note, BankStore store,
       created: t,
       updated: t,
     );
+    // Soru nottaki belli bir metne dayanıyorsa (yazma örneği, mektup,
+    // diyalog…) o metin okuma parçası olarak sorunun üstünde gösterilir;
+    // yoksa öğrenci "örnekteki kişi…" diye neyin sorulduğunu göremez.
+    final passageText = '${raw['passage'] ?? ''}'.trim();
+    final withPassage =
+        passageText.isEmpty ? q : q.copyWith(passageId: store.passageForText(passageText, subject: note.subject).id, updated: q.updated);
     final svg = '${raw['figure_svg'] ?? ''}'.trim();
     if (svg.startsWith('<svg')) figures[q.id] = svg;
     // Kaynak: notun hangi bölümü, hangi cümlesi (cevap anahtarında gösterilir).
     list.add(withNoteSource(
-      q,
+      withPassage,
       note,
       hintQuote: '${raw['source_quote'] ?? ''}',
       hintSection: '${raw['source_section'] ?? ''}',

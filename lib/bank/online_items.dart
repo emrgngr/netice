@@ -9,6 +9,33 @@ import 'bank_models.dart';
 import 'bank_store.dart';
 import 'note_source.dart';
 
+/// Soru, öğrencinin göremediği bir metne gönderme yapıyor mu ("yazma
+/// örneğindeki kişi…", "metne göre…", "according to the text…")?
+final _refersToText = RegExp(
+  r'(metinde|metne göre|metindeki|metnin|metni |paragrafta|paragrafa göre|paragraftaki|parçada|parçaya göre|parçadaki|okuma parçası'
+  r'|örnekte|örnekteki|örneğinde|örneğindeki|örneğe göre|diyalogda|diyaloğa göre|diyalogdaki|mektupta|mektuba göre|mektuptaki'
+  r'|hikâyede|hikayede|öyküde|şiirde|yukarıdaki|notta|nota göre'
+  r'|the text|the passage|the example|the writing|the dialogue|the conversation|the letter|the e-?mail|the story|the poem|the reading|above)',
+  caseSensitive: false,
+);
+
+/// Okuma metni olmadan üretilmiş eski sorular için: soru nottaki bir metne
+/// dayanıyorsa notun o paragrafı okuma parçası olarak gösterilir.
+String fallbackPassage(BankQuestion src, BankStore bank) {
+  if (src.passageId != null) return '';
+  final asks = [src.text, ...src.items].join('\n');
+  if (!_refersToText.hasMatch(asks)) return '';
+  final note = bank.noteById(src.noteId);
+  if (note == null) return '';
+  final quote = src.sourceQuote.trim();
+  if (quote.isNotEmpty) {
+    final ex = noteExcerpt(note, quote, max: 2500);
+    if (ex.isNotEmpty) return ex;
+  }
+  final body = note.body.trim();
+  return body.length <= 2500 ? body : '';
+}
+
 /// Sınavın A sırasındaki her sorusu için ekrandaki karşılığı.
 List<OnlineItem> buildOnlineItems(Exam exam, BankStore bank) {
   // Aynı bankadan gelen gruplu soruların (eşleştirme, D/Y tablosu…) kaçıncı
@@ -41,6 +68,7 @@ List<OnlineItem> buildOnlineItems(Exam exam, BankStore bank) {
       passage: [
         if (passage != null && passage.title.trim().isNotEmpty) passage.title.trim(),
         if (passage != null) passage.text.trim(),
+        if (passage == null) fallbackPassage(src, bank),
         // Gruplu sorularda ana soru metni ortak metindir; madde soru kökü olur.
         if (grouped) src.text.trim(),
       ].where((t) => t.isNotEmpty).join('\n\n'),
@@ -94,6 +122,7 @@ List<OnlineItem> buildOnlineItems(Exam exam, BankStore bank) {
         passage: [
           if (passage != null && passage.title.trim().isNotEmpty) passage.title.trim(),
           if (passage != null) passage.text.trim(),
+          if (passage == null) fallbackPassage(src, bank),
           if (grouped) src.text.trim(),
         ].where((t) => t.isNotEmpty).join('\n\n'),
         passageImage: passage?.imageId ?? (grouped ? src.imageId : null),

@@ -187,3 +187,18 @@ test("kaynak: notta dayandığı cümle, bölüm ve görsel sırası yanıta ekl
   assert.match(SYSTEM_PROMPT, /source_quote/);
   assert.ok(outputSchema().properties.questions.items.required.includes("source_quote"));
 });
+
+test("okuma metni (passage) soruyla birlikte döner", () => {
+  const req = parseRequest({ count: 2, types: ["tf_table"], note: { text: "x".repeat(200) } });
+  const out = cleanOutput(
+    {
+      questions: [
+        { type: "tf_table", text: "Doğru mu yanlış mı?", topic: "t", choices: [], correct_index: -1, answer: "", items: ["Ali Ankara'da yaşar.", "Ali 12 yaşındadır."], item_keys: [0, 1], difficulty: "easy", solution: "", source_quote: "", source_section: "", source_image: 0, cognitive: "", figure_svg: "", passage: "  Hi! My name is Ali. I live in Ankara.  " },
+      ],
+    },
+    req,
+  );
+  assert.equal(out.questions[0].passage, "Hi! My name is Ali. I live in Ankara.");
+  assert.ok(outputSchema().properties.questions.items.required.includes("passage"));
+  assert.match(SYSTEM_PROMPT, /never the note/);
+});
