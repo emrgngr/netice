@@ -38,6 +38,8 @@ import 'general_stats_screen.dart';
 import 'grade_scale_screen.dart';
 import 'help_screen.dart';
 import 'class_results_xlsx_screen.dart';
+import 'bulk_results_xlsx_screen.dart';
+import '../core/class_results_xlsx.dart' show BulkSplit;
 import 'license_screen.dart';
 import 'online_exam_screen.dart' show OnlineExamScreen;
 import 'phone_link_screen.dart';
@@ -227,6 +229,9 @@ List<SearchEntry> featureEntries() => [
   _feature(MenuGroupId.exam, tr('Okunamayan kâğıtlar'), tr('Okunamayan cevap kâğıtları ve kâğıdı okutulmayan öğrenciler, sınıf ve derse göre'),
       'okunamayan okunmayan kagit form hata okutulmadi girmeyen eksik elle gir yeniden oku unread failed missing sheets manual',
       _Target(page: () => const UnreadScansScreen(), section: Section.unread)),
+  _feature(MenuGroupId.exam, tr('Kontrol bekleyen kâğıtlar'), tr('Belirsiz işaretli, kitapçığı ya da öğrencisi bulunamayan kâğıtlar, sınıf ve derse göre'),
+      'kontrol bekleyen belirsiz isaret kitapcik ogrenci bulunamadi duzelt review pending check sheets',
+      _Target(page: () => const UnreadScansScreen(show: UnreadScansScreen.showReview), section: Section.review)),
   _feature(MenuGroupId.results, tr('Şube karşılaştırması'), tr('Şubeleri yan yana karşılaştırın'), 'sube sinif karsilastir compare',
       _Target(page: () => const CompareScreen(), section: Section.compare)),
   _feature(MenuGroupId.results, tr('Örnek raporlar'), tr('Uygulamanın hazırladığı raporların örnekleri'),
@@ -318,6 +323,15 @@ List<SearchEntry> featureEntries() => [
   _feature(MenuGroupId.results, tr('Excel sonuç belgesi'), tr('Kurum başlıklı, sınıf ortalamalı ve imza alanlı Excel dosyası'),
       'excel xlsx sonuc belgesi tablo sinif listesi imza results spreadsheet',
       _Target(exam: ClassResultsXlsxScreen.open, icon: Icons.table_view_rounded)),
+  _feature(MenuGroupId.results, tr('Toplu Excel analiz çıktısı'), tr('Tüm dersler ve tüm sınıflar: istatistik, sıralama, sınıf çizelgesi, öğrenci karnesi'),
+      'toplu excel xlsx analiz istatistik tum dersler tum siniflar ogrenci bazli sinif bazli karne siralama zip bulk spreadsheet statistics',
+      _Target(action: BulkResultsXlsxScreen.open, icon: Icons.table_view_rounded), boost: 0.8),
+  _feature(MenuGroupId.results, tr('Sınıf Excel\'i (tüm dersler)'), tr('Bir sınıfın bütün derslerdeki sonuçları ve istatistiği tek Excel\'de'),
+      'sinif excel tum dersler sinif bazli cizelge ortalama class spreadsheet all subjects',
+      _Target(cls: (c, name) => BulkResultsXlsxScreen.open(c, className: name), icon: Icons.groups_rounded)),
+  _feature(MenuGroupId.results, tr('Öğrenci başına Excel'), tr('Her öğrenciye ders ders sonuç ve sıralama içeren ayrı Excel karnesi (ZIP)'),
+      'ogrenci bazli kisi bazli excel karne her ogrenci ayri dosya zip student spreadsheet',
+      _Target(action: (c) => BulkResultsXlsxScreen.open(c, split: BulkSplit.perStudent), icon: Icons.person_rounded)),
   _feature(MenuGroupId.results, tr('Toplu belge çıktısı'), tr('Öğrenci belgelerini tek PDF ya da ZIP olarak alın'),
       'toplu belge cikti karne pdf zip yazdir ogrenci bulk print documents',
       _Target(exam: (c, e) => StudentBundleScreen.open(c, e), icon: Icons.print_rounded)),

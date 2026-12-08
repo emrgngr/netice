@@ -102,6 +102,45 @@ void main() {
     expect(sh, contains('<mergeCell'));
     expect(sh, contains('<f>'));
   });
+
+  test('toplu Excel: ders × sınıf, sınıf çizelgesi, öğrenci karnesi, dosyalara bölme', () {
+    final s = _store();
+    BulkSubject sub(String key, String name) => BulkSubject(key, name, [
+          for (final e in s.exams)
+            if ((e.commonId ?? e.name.toLowerCase()) == key) ClassXlsxInput(e, s.resultsOf(e), s.studentsOf(e.className)),
+        ]);
+    final d = BulkData([sub('fizik', 'Fizik'), sub('mat', 'Matematik')], {'9-A': s.studentsOf('9-A'), '9-B': s.studentsOf('9-B')},
+        students: s.studentById, now: DateTime(2026, 12, 8));
+    // a1: Matematik 90, Fizik 30 → ortalama 60; b2 Matematikte 100.
+    expect(d.meanPct('a1'), closeTo(60, 1e-9));
+    expect(d.cell('b2', 'mat')!.genRank, 1);
+    expect(d.cell('a1', 'mat')!.genRank, 2);
+    expect(d.cell('b3', 'mat'), isNull);
+
+    final single = planBulkXlsx(d, const BulkXlsxOptions(studentSheets: true, subjectSheets: true));
+    expect(single.length, 1);
+    final sheets = single.first.build();
+    final names = sheets.map((x) => x.name).toList();
+    expect(names.take(4), ['Genel istatistik', 'Genel sıralama', '9-A', '9-B']);
+    expect(names.where((n) => n.startsWith('12 ')).length, 1); // Zeynep Kaya'nın karnesi
+    expect(names.any((n) => n.startsWith('Matematik · ')), isTrue);
+    // 9-B'de Fizik yok: sınıf çizelgesinde yalnız Matematik sütunu; b3 "Girmedi".
+    final b = sheets[3];
+    final head = b.rows.firstWhere((r) => r.isNotEmpty && r.first?.v == 'S.No');
+    expect(head.map((c) => c?.v), contains('Matematik'));
+    expect(head.map((c) => c?.v), isNot(contains('Fizik')));
+    expect(b.rows.any((r) => r.length > 4 && r[2]?.v == 'Su' && r[4]?.v == 'Girmedi'), isTrue);
+
+    expect(planBulkXlsx(d, const BulkXlsxOptions(split: BulkSplit.perClass)).map((f) => f.path), ['9-A.xlsx', '9-B.xlsx']);
+    final per = planBulkXlsx(d, const BulkXlsxOptions(split: BulkSplit.perStudent));
+    expect(per.length, 4); // b3 hiçbir sınava girmedi
+    expect(per.first.path, startsWith('9-A/'));
+    expect(planBulkXlsx(d, const BulkXlsxOptions(split: BulkSplit.perSubject)).length, 2);
+    for (final f in [...single, ...per]) {
+      final x = ZipDecoder().decodeBytes(writeStyledXlsx(f.build()));
+      expect(x.files.any((a) => a.name == 'xl/workbook.xml'), isTrue);
+    }
+  });
 }
 
 List<Exam> groupsOf(AppStore s) => batchExamGroups(s.exams).firstWhere((g) => g.key == 'mat').exams.toList()

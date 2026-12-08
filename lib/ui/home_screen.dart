@@ -204,7 +204,11 @@ class _HomeScreenState extends State<HomeScreen> {
             item(5, Section.exams, badge: store.exams.isEmpty ? null : store.exams.length),
             DesktopNavItem(section: Section.scan, onTap: () => startScanFlow(context)),
             if (reviewCount > 0)
-              DesktopNavItem(section: Section.review, badge: reviewCount, warn: true, onTap: () => go(5)),
+              DesktopNavItem(
+                  section: Section.review,
+                  badge: reviewCount,
+                  warn: true,
+                  onTap: () => UnreadScansScreen.open(context, show: UnreadScansScreen.showReview)),
             if (unreadN + missingN > 0)
               DesktopNavItem(
                   section: Section.unread, badge: unreadN > 0 ? unreadN : missingN, warn: unreadN > 0, onTap: () => UnreadScansScreen.open(context)),
@@ -441,6 +445,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
         hint: reviewCount > 0 ? tr('kâğıt bekliyor') : tr('Her şey yolunda'),
         accent: reviewCount > 0 ? NColors.amber : NColors.emerald,
         icon: reviewCount > 0 ? Icons.priority_high_rounded : Icons.verified_outlined,
+        onTap: reviewCount > 0 ? () => UnreadScansScreen.open(context, show: UnreadScansScreen.showReview) : null,
       ),
       StatCard(
         label: tr('Kazandığınız zaman'),
@@ -1057,7 +1062,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
             padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 14, wide ? 28 : 16, 0),
             sliver: const SliverToBoxAdapter(child: TopicToExamCard()),
           ),
-          if (unreadCounts(store) case (final u, final m) when u > 0 || (!wide && m > 0))
+          if ((unreadCounts(store), reviewCount) case ((final u, final m), final r) when u > 0 || r > 0 || (!wide && m > 0))
             SliverPadding(
               padding: EdgeInsets.fromLTRB(wide ? 28 : 16, 12, wide ? 28 : 16, 0),
               sliver: SliverToBoxAdapter(
@@ -1069,6 +1074,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                     title: Text(tr('Okunamayan kâğıtlar'), style: const TextStyle(fontWeight: FontWeight.w800)),
                     subtitle: Text([
                       if (u > 0) tr('{0} okunamayan kâğıt', [u]),
+                      if (r > 0) tr('{0} kâğıt kontrol bekliyor', [r]),
                       if (m > 0) tr('{0} öğrencinin kâğıdı okutulmadı', [m]),
                     ].join(' · ')),
                     trailing: const Icon(Icons.chevron_right_rounded),

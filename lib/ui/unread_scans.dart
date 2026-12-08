@@ -17,17 +17,24 @@ import 'theme.dart';
 import 'widgets.dart';
 import 'zoom_view.dart';
 import '../l10n/l10n.dart';
+import 'review_screen.dart' show ReviewList;
 import 'sheet.dart';
 
-/// Okunamayan kâğıtlar ve kâğıdı okutulmayan öğrenciler: sınıf sınıf ya da
-/// ders ders, yatay (kartlar) ya da dikey (liste) görünüm.
+/// Okunamayan kâğıtlar, kontrol bekleyen kâğıtlar ve kâğıdı okutulmayan
+/// öğrenciler: sınıf sınıf ya da ders ders, yatay (kartlar) ya da dikey
+/// (liste) görünüm; sınıf ve ders süzgeci.
 class UnreadScansScreen extends StatefulWidget {
   /// Yalnız bu sınavın sınıfları/dersi (null = hepsi).
   final String? examId;
-  const UnreadScansScreen({super.key, this.examId});
 
-  static Future<void> open(BuildContext context, {String? examId}) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => UnreadScansScreen(examId: examId)));
+  /// Açılışta gösterilen: [showAll], [showUnread], [showMissing], [showReview].
+  final int show;
+  const UnreadScansScreen({super.key, this.examId, this.show = showAll});
+
+  static const showAll = 0, showUnread = 1, showMissing = 2, showReview = 3;
+
+  static Future<void> open(BuildContext context, {String? examId, int show = showAll}) =>
+      Navigator.of(context).push(MaterialPageRoute(builder: (_) => UnreadScansScreen(examId: examId, show: show)));
 
   @override
   State<UnreadScansScreen> createState() => _UnreadScansScreenState();
@@ -43,6 +50,16 @@ class UnreadScansScreen extends StatefulWidget {
   final live = {for (final e in store.exams) e.id};
   return (store.unreadScans.where((u) => live.contains(u.examId)).length, missing);
 }
+
+/// Kontrol bekleyen kâğıt sayısı (bütün sınavlar).
+int reviewCount(AppStore store) =>
+    store.exams.fold<int>(0, (n, e) => n + store.sheetsOf(e.id).where((s) => s.needsReview).length);
+
+/// Sınavın kontrol bekleyen kâğıtları.
+List<Sheet> reviewOf(AppStore store, Exam e) => [for (final s in store.sheetsOf(e.id)) if (s.needsReview) s];
+
+/// Ders anahtarı: ortak sınav ya da aynı ad tek derste toplanır.
+String subjectKeyOf(Exam e) => e.commonId ?? e.name.trim().toLowerCase();
 
 /// Okunamayan kâğıdın asıl nedeni (eski kayıtlarda hata metninden).
 ScanCause causeOf(UnreadScan u) => ScanCause.from(u.cause, u.reason);
@@ -132,9 +149,13 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
     toast(context, tr('{0} kâğıttan {1} tanesi okundu; {2} tanesi hâlâ okunamıyor.', [scans.length, ok, scans.length - ok]));
   }
 
-  /// 0 hepsi, 1 yalnız okunamayan kâğıtlar, 2 yalnız okutulmayan öğrenciler.
-  int _show = 0;
+  /// 0 hepsi, 1 yalnız okunamayan kâğıtlar, 2 yalnız okutulmayan öğrenciler,
+  /// 3 yalnız kontrol bekleyen kâğıtlar.
+  late int _show = widget.show;
   bool? _grid;
+
+  /// Yalnız bu sınıf / bu ders (null = hepsi).
+  String? _classF, _subjectF;
 
   @override
   Widget build(BuildContext context) {
@@ -143,30 +164,45 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
     final grid = _grid ?? MediaQuery.sizeOf(context).width >= 700;
     final focus = widget.examId == null ? null : store.examById(widget.examId!);
     // Okuma başlamış sınavlar (hiç kâğıt okunmamış sınavda herkes "okutulmadı" sayılmaz).
-    final exams = [
+    final candidates = [
       for (final e in store.exams)
         if (focus == null || e.id == focus.id || (focus.commonId != null && e.commonId == focus.commonId))
-          if (store.unreadOf(e).isNotEmpty || (store.sheetsOf(e.id).isNotEmpty && store.missingStudents(e).isNotEmpty)) e,
+          if (store.unreadOf(e).isNotEmpty ||
+              reviewOf(store, e).isNotEmpty ||
+              (store.sheetsOf(e.id).isNotEmpty && store.missingStudents(e).isNotEmpty))
+            e,
+    ];
+    String cls(Exam e) => e.className.isEmpty ? '–' : e.className;
+    // Süzgeç seçenekleri (yalnız sorunu olan sınıflar ve dersler).
+    final classOpts = {for (final e in candidates) cls(e)}.toList()..sort(AppStore.compareClassNames);
+    final subjectOpts = <String, String>{for (final e in candidates) subjectKeyOf(e): e.name};
+    if (!classOpts.contains(_classF)) _classF = null;
+    if (!subjectOpts.containsKey(_subjectF)) _subjectF = null;
+    final exams = [
+      for (final e in candidates)
+        if ((_classF == null || cls(e) == _classF) && (_subjectF == null || subjectKeyOf(e) == _subjectF)) e,
     ];
     // Gruplar: sınıf → dersler ya da ders → sınıflar.
     final groups = <String, List<Exam>>{};
     for (final e in exams) {
-      final key = _byClass ? (e.className.isEmpty ? '–' : e.className) : (e.commonId ?? e.id);
+      final key = _byClass ? cls(e) : subjectKeyOf(e);
       groups.putIfAbsent(key, () => []).add(e);
     }
     final keys = groups.keys.toList();
     if (_byClass) {
-      final order = store.classNames;
-      keys.sort((a, b) {
-        final ia = order.indexOf(a), ib = order.indexOf(b);
-        return (ia < 0 ? 1 << 20 : ia).compareTo(ib < 0 ? 1 << 20 : ib);
-      });
+      keys.sort(AppStore.compareClassNames);
+    } else {
+      keys.sort((a, b) => groups[a]!.first.name.toLowerCase().compareTo(groups[b]!.first.name.toLowerCase()));
     }
     for (final g in groups.values) {
       g.sort((a, b) => _byClass ? a.name.compareTo(b.name) : naturalCompare(a.className, b.className));
     }
-    final (unread, missing) = unreadCounts(store);
-    final allUnread = [for (final e in exams) ...store.unreadOf(e)];
+    final unread = exams.fold<int>(0, (n, e) => n + store.unreadOf(e).length);
+    final missing = exams.fold<int>(0, (n, e) => n + (store.sheetsOf(e.id).isEmpty ? 0 : store.missingStudents(e).length));
+    final review = exams.fold<int>(0, (n, e) => n + reviewOf(store, e).length);
+    final allUnread = _show == UnreadScansScreen.showMissing || _show == UnreadScansScreen.showReview
+        ? const <UnreadScan>[]
+        : [for (final e in exams) ...store.unreadOf(e)];
     // Nedenlere göre özet (en sık önce).
     final byCause = <ScanCause, int>{};
     for (final u in allUnread) {
@@ -176,10 +212,11 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
     final cause = byCause.containsKey(_cause) ? _cause : null;
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Okunamayan kâğıtlar'))),
+      appBar: AppBar(
+          title: Text(_show == UnreadScansScreen.showReview ? tr('Kontrol bekleyen kâğıtlar') : tr('Okunamayan kâğıtlar'))),
       body: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 32), children: [
         Text(
-          tr('Okunamayan kâğıtlar burada görüntüsüyle saklanır: yeniden okutabilir ya da cevaplarını elle girebilirsiniz. Kâğıdı okutulmayan öğrenciler de sınıf ve derse göre listelenir.'),
+          tr('Okunamayan kâğıtlar burada görüntüsüyle saklanır: yeniden okutabilir ya da cevaplarını elle girebilirsiniz. Kontrol bekleyen kâğıtlar ve kâğıdı okutulmayan öğrenciler de sınıf ve derse göre listelenir.'),
           style: t.textTheme.bodySmall,
         ),
         const SizedBox(height: 10),
@@ -207,14 +244,43 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
         ]),
         const SizedBox(height: 10),
         Wrap(spacing: 6, runSpacing: 6, children: [
-          for (final (i, label) in [
-            tr('Tümü'),
-            tr('Okunamayan kâğıtlar ({0})', [unread]),
-            tr('Okutulmayan öğrenciler ({0})', [missing]),
-          ].indexed)
-            ChoiceChip(label: Text(label), selected: _show == i, showCheckmark: false, onSelected: (_) => setState(() => _show = i)),
+          for (final (i, icon, label) in [
+            (UnreadScansScreen.showAll, Icons.all_inclusive_rounded, tr('Tümü')),
+            (UnreadScansScreen.showUnread, Icons.report_gmailerrorred_rounded, tr('Okunamayan kâğıtlar ({0})', [unread])),
+            (UnreadScansScreen.showReview, Icons.fact_check_rounded, tr('Kontrol bekleyen kâğıtlar ({0})', [review])),
+            (UnreadScansScreen.showMissing, Icons.person_search_rounded, tr('Okutulmayan öğrenciler ({0})', [missing])),
+          ])
+            ChoiceChip(
+                avatar: Icon(icon, size: 18),
+                label: Text(label),
+                selected: _show == i,
+                showCheckmark: false,
+                onSelected: (_) => setState(() => _show = i)),
         ]),
-        if (_show != 2 && allUnread.isNotEmpty) ...[
+        if (classOpts.length > 1 || subjectOpts.length > 1) ...[
+          const SizedBox(height: 10),
+          Wrap(spacing: 10, runSpacing: 8, children: [
+            if (classOpts.length > 1)
+              _FilterMenu(
+                icon: Icons.groups_rounded,
+                label: tr('Sınıf'),
+                value: _classF,
+                all: tr('Tüm sınıflar'),
+                options: {for (final c in classOpts) c: c},
+                onChanged: (v) => setState(() => _classF = v),
+              ),
+            if (subjectOpts.length > 1)
+              _FilterMenu(
+                icon: Icons.menu_book_rounded,
+                label: tr('Ders'),
+                value: _subjectF,
+                all: tr('Tüm dersler'),
+                options: subjectOpts,
+                onChanged: (v) => setState(() => _subjectF = v),
+              ),
+          ]),
+        ],
+        if (allUnread.isNotEmpty) ...[
           const SizedBox(height: 10),
           Card(
             margin: EdgeInsets.zero,
@@ -270,7 +336,7 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
             child: Column(children: [
               const Icon(Icons.check_circle_outline, size: 56, color: NColors.emerald),
               const SizedBox(height: 8),
-              Text(tr('Okunamayan kâğıt ya da okutulmayan öğrenci yok.'), textAlign: TextAlign.center),
+              Text(tr('Okunamayan kâğıt, kontrol bekleyen kâğıt ya da okutulmayan öğrenci yok.'), textAlign: TextAlign.center),
             ]),
           ),
         for (final (i, k) in keys.indexed)
@@ -284,6 +350,48 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
             initiallyExpanded: i == 0 || keys.length <= 3 || focus != null,
           ),
       ]),
+    );
+  }
+}
+
+/// Sınıf / ders süzgeci: "Sınıf: Tüm sınıflar ▾".
+class _FilterMenu extends StatelessWidget {
+  final IconData icon;
+  final String label, all;
+  final String? value;
+  final Map<String, String> options; // anahtar → görünen ad
+  final ValueChanged<String?> onChanged;
+  const _FilterMenu(
+      {required this.icon, required this.label, required this.all, required this.value, required this.options, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final on = value != null;
+    return PopupMenuButton<String>(
+      tooltip: label,
+      onSelected: (v) => onChanged(v.isEmpty ? null : v),
+      itemBuilder: (_) => [
+        CheckedPopupMenuItem(value: '', checked: !on, child: Text(all)),
+        const PopupMenuDivider(),
+        for (final e in options.entries) CheckedPopupMenuItem(value: e.key, checked: value == e.key, child: Text(e.value)),
+      ],
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: on ? t.colorScheme.primary : t.colorScheme.outlineVariant, width: on ? 1.6 : 1),
+        ),
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          Icon(icon, size: 18),
+          const SizedBox(width: 6),
+          Flexible(
+            child: Text('$label: ${on ? options[value] ?? value! : all}',
+                maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+          ),
+          const Icon(Icons.arrow_drop_down_rounded),
+        ]),
+      ),
     );
   }
 }
@@ -319,11 +427,15 @@ class _Group extends StatelessWidget {
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final t = Theme.of(context);
-    var u = 0, m = 0;
+    var u = 0, m = 0, r = 0;
     for (final e in exams) {
-      u += store.unreadOf(e).length;
-      if (store.sheetsOf(e.id).isNotEmpty) m += store.missingStudents(e).length;
+      if (show != UnreadScansScreen.showMissing && show != UnreadScansScreen.showReview) u += store.unreadOf(e).length;
+      if (show == UnreadScansScreen.showAll || show == UnreadScansScreen.showReview) r += reviewOf(store, e).length;
+      if ((show == UnreadScansScreen.showAll || show == UnreadScansScreen.showMissing) && store.sheetsOf(e.id).isNotEmpty) {
+        m += store.missingStudents(e).length;
+      }
     }
+    if (u + m + r == 0) return const SizedBox.shrink();
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
       clipBehavior: Clip.antiAlias,
@@ -336,8 +448,9 @@ class _Group extends StatelessWidget {
         ),
         title: Text(title, style: const TextStyle(fontWeight: FontWeight.w800)),
         subtitle: Text([
-          tr('{0} ders', [exams.length]),
+          byClass ? tr('{0} ders', [exams.length]) : tr('{0} sınıf', [exams.length]),
           if (u > 0) tr('{0} okunamayan kâğıt', [u]),
+          if (r > 0) tr('{0} kâğıt kontrol bekliyor', [r]),
           if (m > 0) tr('{0} öğrencinin kâğıdı okutulmadı', [m]),
         ].join(' · ')),
         childrenPadding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
@@ -359,11 +472,14 @@ class _ExamBlock extends StatelessWidget {
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final t = Theme.of(context);
-    final scans = show == 2
+    final scans = show == UnreadScansScreen.showMissing || show == UnreadScansScreen.showReview
         ? const <UnreadScan>[]
         : [for (final u in store.unreadOf(exam).reversed) if (cause == null || causeOf(u) == cause) u];
-    final missing = show == 1 || store.sheetsOf(exam.id).isEmpty ? const <Student>[] : store.missingStudents(exam);
-    if (scans.isEmpty && missing.isEmpty) return const SizedBox.shrink();
+    final review = show == UnreadScansScreen.showAll || show == UnreadScansScreen.showReview ? reviewOf(store, exam) : const <Sheet>[];
+    final missing = (show != UnreadScansScreen.showAll && show != UnreadScansScreen.showMissing) || store.sheetsOf(exam.id).isEmpty
+        ? const <Student>[]
+        : store.missingStudents(exam);
+    if (scans.isEmpty && missing.isEmpty && review.isEmpty) return const SizedBox.shrink();
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.62);
     return Container(
       margin: const EdgeInsets.only(top: 10),
@@ -389,6 +505,26 @@ class _ExamBlock extends StatelessWidget {
             Wrap(spacing: 10, runSpacing: 10, children: [for (final u in scans) UnreadThumb(scan: u, exam: exam)])
           else
             for (final u in scans) UnreadTile(scan: u, exam: exam),
+        ],
+        if (review.isNotEmpty) ...[
+          const SizedBox(height: 10),
+          Row(children: [
+            Expanded(
+              child: Text(tr('Kontrol bekleyen kâğıtlar ({0})', [review.length]),
+                  style: t.textTheme.labelLarge
+                      ?.copyWith(color: NColors.readable(NColors.amber, dark: t.brightness == Brightness.dark), fontWeight: FontWeight.w800)),
+            ),
+            TextButton.icon(
+              onPressed: () => openReviewOf(context, exam, review.first),
+              icon: const Icon(Icons.fact_check_rounded, size: 18),
+              label: Text(tr('Sırayla kontrol et')),
+            ),
+          ]),
+          const SizedBox(height: 6),
+          if (grid)
+            Wrap(spacing: 10, runSpacing: 10, children: [for (final s in review) ReviewThumb(sheet: s, exam: exam)])
+          else
+            for (final s in review) ReviewTile(sheet: s, exam: exam),
         ],
         if (missing.isNotEmpty) ...[
           const SizedBox(height: 10),
@@ -1228,4 +1364,102 @@ class _BoxPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_BoxPainter old) => old.box != box;
+}
+
+// ———————————————————————————— Kontrol bekleyen kâğıtlar
+
+/// Kâğıdın neden kontrol beklediği (kısa, madde madde).
+List<String> reviewReasons(Sheet s) {
+  final marks = s.answers.where((a) => a.needsReview).length;
+  return [
+    if (s.studentId == null && s.unplaced) tr('Sınıfı bulunamadı'),
+    if (s.studentId == null && !s.unplaced) tr('Öğrenci tespit edilemedi'),
+    if (s.bookletIssue != null) tr('Kitapçık türü belirsiz'),
+    if (marks > 0) tr('{0} soruda belirsiz işaret', [marks]),
+  ];
+}
+
+/// Kâğıdın sahibi (bulunamadıysa okunan numara/ad).
+String reviewTitle(AppStore store, Sheet s) {
+  final st = s.studentId == null ? null : store.studentById[s.studentId];
+  if (st != null) return '${st.number} · ${st.fullName}';
+  final read = [s.readNumber, s.readName].where((x) => x != null && x.trim().isNotEmpty).join(' · ');
+  return read.isEmpty ? tr('Kimliği okunamayan kâğıt') : read;
+}
+
+/// Kontrol ekranını bu kâğıttan başlatır.
+Future<void> openReviewOf(BuildContext context, Exam exam, Sheet sheet) => Navigator.of(context).push(MaterialPageRoute(
+      builder: (_) => Scaffold(
+        appBar: AppBar(title: Text('${exam.className} · ${exam.name}')),
+        body: SafeArea(top: false, child: ReviewList(exam: exam, first: sheet)),
+      ),
+    ));
+
+/// Yatay görünümde kontrol bekleyen kâğıt kartı.
+class ReviewThumb extends StatelessWidget {
+  final Sheet sheet;
+  final Exam exam;
+  const ReviewThumb({super.key, required this.sheet, required this.exam});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    final t = Theme.of(context);
+    final f = store.sheetImageFile(sheet);
+    final amber = NColors.readable(NColors.amber, dark: t.brightness == Brightness.dark);
+    return SizedBox(
+      width: 150,
+      child: Card(
+        margin: EdgeInsets.zero,
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: () => openReviewOf(context, exam, sheet),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            SizedBox(
+              height: 140,
+              child: Stack(fit: StackFit.expand, children: [
+                f == null
+                    ? ColoredBox(color: t.colorScheme.surfaceContainerHighest, child: const Icon(Icons.description_outlined, size: 40))
+                    : Image.memory(fileBytes(f), fit: BoxFit.cover, cacheWidth: 300),
+                const Positioned(
+                  top: 6,
+                  right: 6,
+                  child: CircleAvatar(radius: 12, backgroundColor: NColors.amber, child: Icon(Icons.priority_high_rounded, size: 16, color: Colors.white)),
+                ),
+              ]),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(8, 6, 8, 8),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(reviewTitle(store, sheet),
+                    maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 12)),
+                Text(reviewReasons(sheet).join(' · '),
+                    maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600, color: amber)),
+              ]),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+/// Dikey görünümde kontrol bekleyen kâğıt satırı.
+class ReviewTile extends StatelessWidget {
+  final Sheet sheet;
+  final Exam exam;
+  const ReviewTile({super.key, required this.sheet, required this.exam});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    return ListTile(
+      contentPadding: EdgeInsets.zero,
+      leading: _SheetThumb(sheet: sheet),
+      title: Text(reviewTitle(store, sheet), maxLines: 1, overflow: TextOverflow.ellipsis),
+      subtitle: Text(reviewReasons(sheet).join(' · '), maxLines: 2, overflow: TextOverflow.ellipsis),
+      trailing: const Icon(Icons.chevron_right_rounded),
+      onTap: () => openReviewOf(context, exam, sheet),
+    );
+  }
 }
