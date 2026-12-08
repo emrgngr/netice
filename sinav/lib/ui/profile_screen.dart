@@ -97,7 +97,7 @@ class ProfileScreen extends StatelessWidget {
     final c = context.c;
     return Scaffold(
       appBar: AppBar(title: Text(tr('Profil'))),
-      body: PageBody(children: [
+      body: ListenableBuilder(listenable: SinavPro.instance, builder: (context, _) => PageBody(max: 1080, children: [
         SCard(
           child: Row(children: [
             CircleAvatar(
@@ -131,6 +131,7 @@ class ProfileScreen extends StatelessWidget {
         const _BadgesMenu(),
         const AdSlot.card(AdPage.profile, padding: EdgeInsets.only(top: 14)),
         SectionTitle(tr('Ayarlar')),
+        _Settings([
         _Setting(icon: Icons.school_outlined, title: tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamPicker.open(context)),
         _Setting(
           icon: Icons.event_outlined,
@@ -169,7 +170,10 @@ class ProfileScreen extends StatelessWidget {
           value: tr('Puan hesaplama, takvim, kelime oyunları ve daha fazlası'),
           onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ToolsScreen())),
         ),
+        ]),
+        const SizedBox(height: 12),
         SCard(
+          radius: 24,
           padding: const EdgeInsets.all(14),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
@@ -213,7 +217,7 @@ class ProfileScreen extends StatelessWidget {
                   Row(mainAxisSize: MainAxisSize.min, children: [
                     Icon(night ? Icons.dark_mode_rounded : Icons.light_mode_rounded, size: 18, color: c.accInk),
                     const SizedBox(width: 6),
-                    Text(label, style: TextStyle(fontWeight: FontWeight.w600, color: c.ink)),
+                    Flexible(child: Text(label, style: TextStyle(fontWeight: FontWeight.w600, color: c.ink))),
                     const SizedBox(width: 8),
                     DropdownButton<int>(
                       value: value,
@@ -233,15 +237,13 @@ class ProfileScreen extends StatelessWidget {
           ]),
         ),
         SectionTitle(tr('Netice Sınav')),
-        ListenableBuilder(
-          listenable: SinavPro.instance,
-          builder: (context, _) => _Setting(
+        _Settings([
+        _Setting(
             icon: Icons.workspace_premium_rounded,
             title: tr('Netice Sınav Pro'),
             value: SinavPro.instance.plan?.title ?? tr('Reklamsız kullanım, daha çok yapay zekâ'),
             onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
           ),
-        ),
         _Setting(
           icon: Icons.menu_book_outlined,
           title: tr('Kullanım kılavuzu'),
@@ -278,6 +280,7 @@ class ProfileScreen extends StatelessWidget {
           value: 'www.neticeoptik.com/sinav',
           onTap: () => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication),
         ),
+        ]),
         const SizedBox(height: 18),
         const SocialLinks(),
         const SizedBox(height: 18),
@@ -285,7 +288,7 @@ class ProfileScreen extends StatelessWidget {
         const Center(child: SecretAdminTap(child: BrandLockup(height: 34))),
         const SizedBox(height: 8),
         Text(tr('Sürüm {0} · Netice ailesinden', [appVersion]), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
-      ]),
+      ])),
     );
   }
 }
@@ -483,32 +486,52 @@ class _BadgeTile extends StatelessWidget {
   }
 }
 
-class _Setting extends StatelessWidget {
+class _Setting {
   final IconData icon;
   final String title, value;
   final VoidCallback onTap;
   const _Setting({required this.icon, required this.title, required this.value, required this.onTap});
+}
+
+/// Ayar grubu: telefonda tek yuvarlak panelde satırlar, geniş ekranda kart ızgarası.
+class _Settings extends StatelessWidget {
+  final List<_Setting> items;
+  const _Settings(this.items);
 
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 8),
-      child: SCard(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
-        onTap: onTap,
-        child: Row(children: [
-          Icon(icon, color: c.accInk),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-              Text(value, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 13)),
-            ]),
+    return LayoutBuilder(builder: (context, box) {
+      if (box.maxWidth >= 640) {
+        return TileGrid(wide: 3, children: [
+          for (final s in items) FeatureTile(icon: s.icon, title: s.title, text: s.value, onTap: s.onTap),
+        ]);
+      }
+      return GroupPanel(children: [
+        for (final s in items)
+          InkWell(
+            onTap: s.onTap,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+              child: Row(children: [
+                Container(
+                  width: 36,
+                  height: 36,
+                  decoration: BoxDecoration(shape: BoxShape.circle, color: c.accSoft),
+                  child: Icon(s.icon, color: c.accInk, size: 19),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Text(s.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                    Text(s.value, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 13)),
+                  ]),
+                ),
+                Icon(Directionality.of(context) == TextDirection.rtl ? Icons.chevron_left_rounded : Icons.chevron_right_rounded, color: c.mute),
+              ]),
+            ),
           ),
-          Icon(Icons.chevron_right_rounded, color: c.mute),
-        ]),
-      ),
-    );
+      ]);
+    });
   }
 }

@@ -103,31 +103,26 @@ class HomeScreen extends StatelessWidget {
       _TargetCard(p: p),
       if (weak.isNotEmpty) ...[
         SectionTitle(tr('Zayıf konu radarı'), action: tr('Teste başla'), onAction: () => _weakTest(context, p, weak)),
-        for (final t in weak) ...[_WeakRow(topic: t, rate: p.topicRate(t.id)!), const SizedBox(height: 8)],
+        TileGrid(phone: 2, wide: 3, minTile: 130, children: [for (final t in weak) _WeakRow(topic: t, rate: p.topicRate(t.id)!)]),
       ],
       SectionTitle(tr('Sınavlarım'), action: tr('Düzenle'), onAction: () => ExamPicker.open(context)),
       _ExamGrid(p: p),
       const SizedBox(height: 12),
-      SCard(
-        onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ExamDayScreen())),
-        child: Row(children: [
-          Container(
-            width: 44,
-            height: 44,
-            decoration: BoxDecoration(color: c.emSoft, borderRadius: BorderRadius.circular(14)),
-            child: Icon(Icons.backpack_outlined, color: c.em),
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(tr('Sınav günü kontrol listesi'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-              const SizedBox(height: 2),
-              Text(tr('Kimlik, giriş belgesi, bina, kalkış saati'), style: TextStyle(color: c.sub, fontSize: 13)),
-            ]),
-          ),
-          Icon(Icons.chevron_right_rounded, color: c.mute),
-        ]),
-      ),
+      TileGrid(phone: 2, wide: 2, minTile: 130, children: [
+        FeatureTile(
+          icon: Icons.backpack_outlined,
+          tint: c.em,
+          title: tr('Sınav günü kontrol listesi'),
+          text: tr('Kimlik, giriş belgesi, bina, kalkış saati'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ExamDayScreen())),
+        ),
+        FeatureTile(
+          icon: Icons.event_note_outlined,
+          title: tr('Sınav takvimi'),
+          text: tr('Sınav, başvuru ve hatırlatıcılar'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const CalendarScreen())),
+        ),
+      ]),
       const AdSlot.card(AdPage.home, padding: EdgeInsets.only(top: 14)),
       const PromoCard(),
     ];
@@ -485,20 +480,13 @@ class _WeakRow extends StatelessWidget {
   Widget build(BuildContext context) {
     final c = context.c;
     final s = Content.subjectOfTopic(topic.id);
-    return SCard(
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+    return FeatureTile(
+      icon: Icons.radar_rounded,
+      tint: c.bad,
+      title: topic.title,
+      text: s?.name ?? '',
+      trailing: '%${(rate * 100).round()}',
       onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => TopicScreen(topic: topic))),
-      child: Row(children: [
-        Icon(Icons.radar_rounded, color: c.bad),
-        const SizedBox(width: 12),
-        Expanded(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(topic.title, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
-            Text(s?.name ?? '', style: TextStyle(fontSize: 12.5, color: c.sub)),
-          ]),
-        ),
-        Text('%${(rate * 100).round()}', style: TextStyle(fontWeight: FontWeight.w800, color: c.bad)),
-      ]),
     );
   }
 }

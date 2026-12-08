@@ -485,19 +485,16 @@ class ResultScreen extends StatelessWidget {
         const AdSlot.card(AdPage.result, padding: EdgeInsets.only(top: 10)),
         if (r.bySubject.length > 1) ...[
           SectionTitle(tr('Ders ders')),
-          for (final e in r.bySubject.entries)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: SCard(
-                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-                child: Row(children: [
-                  Expanded(child: Text(e.key, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink))),
-                  Text('${e.value[0]} D · ${e.value[1]} Y · ${e.value[2]} B', style: TextStyle(color: c.sub, fontWeight: FontWeight.w600)),
-                  const SizedBox(width: 12),
-                  Text(tr('{0} net', [fmtNet(netOf(r.examId, e.value[0], e.value[1]))]), style: TextStyle(fontWeight: FontWeight.w800, color: c.accInk)),
-                ]),
+          TileGrid(phone: 2, wide: 4, minTile: 130, children: [
+            for (final e in r.bySubject.entries)
+              FeatureTile(
+                icon: Icons.auto_graph_rounded,
+                tint: c.em,
+                title: e.key,
+                trailing: tr('{0} net', [fmtNet(netOf(r.examId, e.value[0], e.value[1]))]),
+                text: '${e.value[0]} D · ${e.value[1]} Y · ${e.value[2]} B',
               ),
-            ),
+          ]),
         ],
         const SizedBox(height: 14),
         Row(children: [

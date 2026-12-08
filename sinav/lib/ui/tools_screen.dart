@@ -145,26 +145,17 @@ class ReadingSettingsScreen extends StatelessWidget {
     final c = context.c;
     return Scaffold(
       appBar: AppBar(title: Text(tr('Okuma ve ses'))),
-      body: PageBody(children: [
+      body: PageBody(max: 1080, children: [
         SectionTitle(tr('Yazı tipi')),
-        for (final f in fonts)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: SCard(
+        TileGrid(phone: 2, wide: 4, minTile: 150, children: [
+          for (final f in fonts)
+            ChoiceTile(
+              selected: p.font == f.$1,
               onTap: () => p.setFont(f.$1),
-              padding: const EdgeInsets.all(14),
-              child: Row(children: [
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(f.$2, style: TextStyle(fontFamily: f.$1, fontWeight: FontWeight.w700, fontSize: 17, color: c.ink)),
-                    const SizedBox(height: 2),
-                    Text('Iı İi lI1 0O · ${tr(f.$3)}', style: TextStyle(fontFamily: f.$1, color: c.sub, fontSize: 13)),
-                  ]),
-                ),
-                Icon(p.font == f.$1 ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded, color: p.font == f.$1 ? c.em : c.mute),
-              ]),
+              title: Text(f.$2, style: TextStyle(fontFamily: f.$1, fontWeight: FontWeight.w700, fontSize: 16, color: c.ink)),
+              subtitle: Text('Iı İi lI1 0O · ${tr(f.$3)}', style: TextStyle(fontFamily: f.$1, color: c.sub, fontSize: 12.5)),
             ),
-          ),
+        ]),
         SectionTitle(tr('Yazı boyutu')),
         Slider(value: p.textScale, min: .85, max: 1.4, divisions: 11, activeColor: c.btn, label: '%${(p.textScale * 100).round()}', onChanged: p.setTextScale),
         SectionTitle(tr('Satır aralığı')),
@@ -184,34 +175,27 @@ class ReadingSettingsScreen extends StatelessWidget {
         ]),
         Text(tr('Kelime okunuşlarında kullanılır. Podcast hızını oynatıcıdan ayrıca seçebilirsin.'), style: TextStyle(color: c.sub, fontSize: 13)),
         SectionTitle(tr('Açılış')),
-        for (final (id, name, text) in [
-          ('sinav', tr('SINAV'), tr('Cevap daireleri kodlanır, harfler büyük SINAV yazısına dönüşür')),
-          ('tarama', tr('Optik tarama'), tr('Optik form taranır, Netice logosuna dönüşür')),
-          ('kapali', tr('Kapalı'), tr('Uygulama doğrudan açılır')),
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: SCard(
+        TileGrid(phone: 1, wide: 3, minTile: 150, children: [
+          for (final (id, name, text) in [
+            ('sinav', tr('SINAV'), tr('Cevap daireleri kodlanır, harfler büyük SINAV yazısına dönüşür')),
+            ('tarama', tr('Optik tarama'), tr('Optik form taranır, Netice logosuna dönüşür')),
+            ('kapali', tr('Kapalı'), tr('Uygulama doğrudan açılır')),
+          ])
+            ChoiceTile(
+              selected: p.splashStyle == id,
               onTap: () => p.setSplash(style: id),
-              padding: const EdgeInsets.all(14),
-              child: Row(children: [
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(name, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: c.ink)),
-                    const SizedBox(height: 2),
-                    Text(text, style: TextStyle(color: c.sub, fontSize: 13)),
-                  ]),
-                ),
-                if (id != 'kapali')
-                  IconButton(
-                    tooltip: tr('Önizle'),
-                    onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => SplashScreen(style: id))),
-                    icon: Icon(Icons.play_circle_outline_rounded, color: c.accInk),
-                  ),
-                Icon(p.splashStyle == id ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded, color: p.splashStyle == id ? c.em : c.mute),
-              ]),
+              title: Text(name, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: c.ink)),
+              subtitle: Text(text, style: TextStyle(color: c.sub, fontSize: 13)),
+              action: id == 'kapali'
+                  ? null
+                  : IconButton(
+                      tooltip: tr('Önizle'),
+                      onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => SplashScreen(style: id))),
+                      icon: Icon(Icons.play_circle_outline_rounded, color: c.accInk),
+                    ),
             ),
-          ),
+        ]),
+        const SizedBox(height: 8),
         SwitchListTile(
           contentPadding: EdgeInsets.zero,
           value: p.splashSound,
@@ -221,35 +205,29 @@ class ReadingSettingsScreen extends StatelessWidget {
           title: Text(tr('Açılış sesi'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
         ),
         if (p.splashSound)
-          for (final (id, name, text) in [
-            ('enerjik', tr('Enerjik'), tr('Modern synth notaları, davul ve el çırpma')),
-            ('sinematik', tr('Sinematik'), tr('Tel tınısı, yükselen hava, sıcak akor ve derin vuruş')),
-            ('piyano', tr('Piyano'), tr('Yumuşak piyano arpeji ve dolgun akor')),
-            ('kristal', tr('Kristal'), tr('Cam çanlar ve ışıltı')),
-            ('klasik', tr('Klasik'), tr('İlk sürümdeki sade ses')),
-          ])
-            Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: SCard(
+          TileGrid(phone: 2, wide: 4, minTile: 150, children: [
+            for (final (id, name, text) in [
+              ('enerjik', tr('Enerjik'), tr('Modern synth notaları, davul ve el çırpma')),
+              ('sinematik', tr('Sinematik'), tr('Tel tınısı, yükselen hava, sıcak akor ve derin vuruş')),
+              ('piyano', tr('Piyano'), tr('Yumuşak piyano arpeji ve dolgun akor')),
+              ('kristal', tr('Kristal'), tr('Cam çanlar ve ışıltı')),
+              ('klasik', tr('Klasik'), tr('İlk sürümdeki sade ses')),
+            ])
+              ChoiceTile(
+                selected: p.splashTune == id,
                 onTap: () {
                   p.setSplash(tune: id);
                   playSplashTune(id);
                 },
-                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-                child: Row(children: [
-                  Icon(Icons.music_note_rounded, color: c.accInk),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                      Text(text, style: TextStyle(color: c.sub, fontSize: 12.5)),
-                    ]),
-                  ),
-                  IconButton(tooltip: tr('Dinle'), onPressed: () => playSplashTune(id), icon: Icon(Icons.play_circle_outline_rounded, color: c.accInk)),
-                  Icon(p.splashTune == id ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded, color: p.splashTune == id ? c.em : c.mute),
+                title: Row(children: [
+                  Icon(Icons.music_note_rounded, color: c.accInk, size: 18),
+                  const SizedBox(width: 6),
+                  Flexible(child: Text(name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
                 ]),
+                subtitle: Text(text, style: TextStyle(color: c.sub, fontSize: 12.5)),
+                action: IconButton(tooltip: tr('Dinle'), onPressed: () => playSplashTune(id), icon: Icon(Icons.play_circle_outline_rounded, color: c.accInk)),
               ),
-            ),
+          ]),
       ]),
     );
   }

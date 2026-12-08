@@ -35,7 +35,7 @@ class TestsScreen extends StatelessWidget {
       appBar: AppBar(title: Text(tr('Deneme'))),
       body: all.isEmpty
           ? EmptyState(icon: Icons.timer_outlined, title: tr('Denemeler yakında'), text: tr('{0} denemeleri hazırlanıyor.', [exam.name]))
-          : PageBody(children: [
+          : PageBody(max: 1080, children: [
               SCard(
                 gradient: heroGradient(c),
                 radius: 26,
@@ -68,53 +68,29 @@ class TestsScreen extends StatelessWidget {
                 ]),
               ),
               const SizedBox(height: 12),
-              SCard(
-                onTap: () => openMyExam(context),
-                child: Row(children: [
-                  Container(
-                    width: 44,
-                    height: 44,
-                    decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(14)),
-                    child: Icon(Icons.person_search_outlined, color: c.accInk),
-                  ),
-                  const SizedBox(width: 14),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(tr('Benim sınavım'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                      const SizedBox(height: 2),
-                      Text(tr('Yalnız yanlış yaptığın ve zayıf olduğun konulardan 20 soruluk deneme'), style: TextStyle(color: c.sub, fontSize: 13)),
-                    ]),
-                  ),
-                  Icon(Icons.chevron_right_rounded, color: c.mute),
-                ]),
-              ),
-              const SizedBox(height: 8),
-              SCard(
-                onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ScoreScreen())),
-                child: Row(children: [
-                  Container(
-                    width: 44,
-                    height: 44,
-                    decoration: BoxDecoration(color: c.emSoft, borderRadius: BorderRadius.circular(14)),
-                    child: Icon(Icons.calculate_outlined, color: c.em),
-                  ),
-                  const SizedBox(width: 14),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(tr('Puan hesaplama ve cevap kontrolü'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                      const SizedBox(height: 2),
-                      Text(tr('Netlerinden tahmini puanını gör'), style: TextStyle(color: c.sub, fontSize: 13)),
-                    ]),
-                  ),
-                  Icon(Icons.chevron_right_rounded, color: c.mute),
-                ]),
-              ),
+              TileGrid(wide: 2, children: [
+                FeatureTile(
+                  icon: Icons.person_search_outlined,
+                  title: tr('Benim sınavım'),
+                  text: tr('Yalnız yanlış yaptığın ve zayıf olduğun konulardan 20 soruluk deneme'),
+                  onTap: () => openMyExam(context),
+                ),
+                FeatureTile(
+                  icon: Icons.calculate_outlined,
+                  tint: c.em,
+                  title: tr('Puan hesaplama ve cevap kontrolü'),
+                  text: tr('Netlerinden tahmini puanını gör'),
+                  onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ScoreScreen())),
+                ),
+              ]),
               SectionTitle(tr('Ders testleri')),
-              for (final s in Content.subjectsOf(exam.id))
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 8),
-                  child: SCard(
-                    padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+              TileGrid(phone: 2, wide: 4, minTile: 140, children: [
+                for (final s in Content.subjectsOf(exam.id))
+                  FeatureTile(
+                    icon: Icons.quiz_outlined,
+                    tint: Color(s.color),
+                    title: s.name,
+                    text: tr('{0} soru', [validQuestions([for (final t in s.topics) ...t.questions]).length]),
                     onTap: () => Navigator.of(context).push(MaterialPageRoute(
                       builder: (_) => QuizScreen(
                         title: tr('{0} testi', [s.name]),
@@ -123,16 +99,8 @@ class TestsScreen extends StatelessWidget {
                         mode: QuizMode.practice,
                       ),
                     )),
-                    child: Row(children: [
-                      Container(width: 10, height: 36, decoration: BoxDecoration(color: Color(s.color), borderRadius: BorderRadius.circular(6))),
-                      const SizedBox(width: 12),
-                      Expanded(child: Text(s.name, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
-                      Text(tr('{0} soru', [validQuestions([for (final t in s.topics) ...t.questions]).length]), style: TextStyle(color: c.sub)),
-                      const SizedBox(width: 6),
-                      Icon(Icons.chevron_right_rounded, color: c.mute),
-                    ]),
                   ),
-                ),
+              ]),
               const AdSlot.card(AdPage.tests, padding: EdgeInsets.only(top: 10)),
               if (full.length >= 2) ...[
                 SectionTitle(tr('Gelişim')),
@@ -142,24 +110,16 @@ class TestsScreen extends StatelessWidget {
               if (history.isEmpty)
                 Text(tr('Henüz test çözmedin. İlk denemen burada görünecek.'), style: TextStyle(color: c.sub))
               else
-                for (final r in history.take(20))
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 8),
-                    child: SCard(
-                      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-                      child: Row(children: [
-                        Icon(r.full ? Icons.timer_outlined : Icons.quiz_outlined, color: c.accInk),
-                        const SizedBox(width: 12),
-                        Expanded(
-                          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                            Text(r.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
-                            Text('${fmtDate(r.date)} · ${r.correct} D ${r.wrong} Y ${r.empty} B', style: TextStyle(fontSize: 12.5, color: c.sub)),
-                          ]),
-                        ),
-                        Text(tr('{0} net', [fmtNet(r.net)]), style: TextStyle(fontWeight: FontWeight.w800, color: c.em)),
-                      ]),
+                TileGrid(phone: 2, wide: 4, minTile: 140, children: [
+                  for (final r in history.take(20))
+                    FeatureTile(
+                      icon: r.full ? Icons.timer_outlined : Icons.quiz_outlined,
+                      tint: c.em,
+                      trailing: tr('{0} net', [fmtNet(r.net)]),
+                      title: r.title,
+                      text: '${fmtDate(r.date)}\n${r.correct} D · ${r.wrong} Y · ${r.empty} B',
                     ),
-                  ),
+                ]),
             ]),
     );
   }

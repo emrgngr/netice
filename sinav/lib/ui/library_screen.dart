@@ -39,7 +39,7 @@ class LibraryScreen extends StatelessWidget {
             icon: const Icon(Icons.note_add_outlined),
             label: Text(tr('Not ekle')),
           ),
-          body: PageBody(max: 720, children: [
+          body: PageBody(max: 980, children: [
             SCard(
               gradient: heroGradient(c),
               radius: 26,
@@ -86,7 +86,7 @@ class LibraryScreen extends StatelessWidget {
               for (final n in lib.notes) ...[_NoteCard(n), const SizedBox(height: 8)],
             if (topics.isNotEmpty) ...[
               SectionTitle(tr('Konu özetlerini dinle'), action: p.exam.name),
-              for (final t in topics) ...[_TopicListenCard(t), const SizedBox(height: 8)],
+              TileGrid(phone: 2, wide: 3, minTile: 140, children: [for (final t in topics) _TopicListenCard(t)]),
             ],
             const SizedBox(height: 72),
           ]),
@@ -521,17 +521,12 @@ class _TopicListenCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    return SCard(
+    return FeatureTile(
+      icon: Icons.graphic_eq_rounded,
+      tint: c.em,
+      title: t.title,
+      text: tr('{0} başlık', [t.summary.length]),
       onTap: () => makePodcast(context, topic: t),
-      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-      child: Row(children: [
-        Icon(Icons.graphic_eq_rounded, color: c.em),
-        const SizedBox(width: 12),
-        Expanded(child: Text(t.title, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink))),
-        Text(tr('{0} başlık', [t.summary.length]), style: TextStyle(color: c.mute, fontSize: 12.5)),
-        const SizedBox(width: 6),
-        Icon(Icons.headphones_rounded, color: c.accInk, size: 20),
-      ]),
     );
   }
 }

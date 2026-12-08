@@ -13,10 +13,12 @@ import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/ads/ad_admin_screen.dart';
+import 'package:netice_sinav/ads/promo_editor_screen.dart';
 import 'package:netice_sinav/core/ai.dart';
 import 'package:netice_sinav/core/community.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/progress.dart';
+import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/ai_screens.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:netice_sinav/ui/calendar_screen.dart';
@@ -61,7 +63,7 @@ Future<void> _gor(WidgetTester tester, String name) async {
     final b = tester.renderObject<RenderRepaintBoundary>(find.byKey(const ValueKey('shot')));
     final img = await b.toImage(pixelRatio: 1);
     final data = await img.toByteData(format: ui.ImageByteFormat.png);
-    final f = File('build/denetim/$name.png');
+    final f = File('$_kok/$name.png');
     f.parent.createSync(recursive: true);
     f.writeAsBytesSync(data!.buffer.asUint8List());
   });
@@ -76,7 +78,7 @@ void _al(WidgetTester tester) {
   final s = '[$_yer] $m';
   if (_hatalar.contains(s)) return;
   _hatalar.add(s);
-  File('build/denetim/hatalar.txt')
+  File('$_kok/hatalar.txt')
     ..createSync(recursive: true)
     ..writeAsStringSync('$s\n', mode: FileMode.append);
 }
@@ -95,7 +97,16 @@ Future<void> _ac(WidgetTester tester, Widget w, Size size) async {
   _al(tester);
 }
 
+/// Başka dilde denetim: --dart-define=DIL=de → build/denetim/de/ (yalnız sayfa açma bölümü; HIZLI=true gezintiyi atlar).
+const _dil = String.fromEnvironment('DIL', defaultValue: 'tr');
+const _hizli = bool.fromEnvironment('HIZLI');
+String get _kok => _dil == 'tr' ? 'build/denetim' : 'build/denetim/$_dil';
+
 void main() {
+  if (_dil != 'tr') {
+    Map<String, String> load(String c) => (jsonDecode(File('assets/l10n/$c.json').readAsStringSync()) as Map).cast<String, String>();
+    L10n.debugSet(_dil, {...load('en'), ...load(_dil)});
+  }
   testWidgets('denetim', timeout: Timeout.none, (tester) async {
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (c) async => Directory.systemTemp.createTempSync('den').path);
     await tester.runAsync(loadFonts);
@@ -156,6 +167,12 @@ void main() {
       'nobet': (_) => const ShiftScreen(),
       'terfi_takvim': (_) => const PersonalDatesScreen(),
       'reklam_yonetimi': (_) => const AdAdminScreen(),
+      'reklam_alanlar': (_) => const AdAdminScreen(initialTab: 1),
+      'reklam_istatistik': (_) => const AdAdminScreen(initialTab: 2),
+      'reklam_basvurular': (_) => const AdAdminScreen(initialTab: 3),
+      'reklam_ayarlar': (_) => const AdAdminScreen(initialTab: 4),
+      'reklam_yeni': (_) => const AdEditScreen(),
+      'reklam_oneri_kartlari': (_) => const PromoEditorScreen(),
     };
 
     for (final night in [false, true]) {
@@ -184,6 +201,12 @@ void main() {
       }
     }
 
+    if (_hizli) {
+      File('$_kok/rapor.txt')
+        ..createSync(recursive: true)
+        ..writeAsStringSync(['HATALAR (${_hatalar.length}):', ..._hatalar].join('\n'));
+      return;
+    }
     // Gezinti: ana sekmelerdeki her dokunulabilir öğeye bas, açılan sayfayı denetle, geri dön.
     for (final (tab, ad) in [(0, 'ana'), (1, 'calis'), (2, 'deneme'), (3, 'defter'), (4, 'profil')]) {
       for (final night in [false, true]) {
@@ -196,7 +219,7 @@ void main() {
           final n = hedef.evaluate().length;
           if (i >= n) break;
           _yer = 'gez_${ad}_${i}_$m';
-          File('build/denetim/son_yer.txt').writeAsStringSync(_yer);
+          File('$_kok/son_yer.txt').writeAsStringSync(_yer);
           try {
             await tester.ensureVisible(hedef.at(i));
             await tester.pump(const Duration(milliseconds: 300));
@@ -246,7 +269,7 @@ void main() {
           final n = hedef.evaluate().length;
           if (i >= n) break;
           _yer = 'gez_${ad}_${i}_$m';
-          File('build/denetim/son_yer.txt').writeAsStringSync(_yer);
+          File('$_kok/son_yer.txt').writeAsStringSync(_yer);
           try {
             await tester.ensureVisible(hedef.at(i));
             await tester.pump(const Duration(milliseconds: 300));
@@ -289,7 +312,7 @@ void main() {
     Community.client = null;
     SinavAi.client = null;
     _al(tester);
-    final f = File('build/denetim/rapor.txt')..createSync(recursive: true);
+    final f = File('$_kok/rapor.txt')..createSync(recursive: true);
     f.writeAsStringSync([..._rapor, '', 'HATALAR (${_hatalar.length}):', ..._hatalar].join('\n'));
     // ignore: avoid_print
     print('HATALAR: ${_hatalar.length}');

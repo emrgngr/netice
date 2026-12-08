@@ -76,10 +76,12 @@ class WordGamesScreen extends StatelessWidget {
           ]),
         ),
         const SizedBox(height: 12),
+        TileGrid(children: [
         _GameTile(icon: Icons.record_voice_over_outlined, title: tr('Kelime listesi ve okunuş'), text: tr('Anlamına bak, okunuşunu dinle, bildiklerini işaretle.'), onTap: () => push(const _WordList())),
         _GameTile(icon: Icons.join_inner_rounded, title: tr('Eşleştir'), text: tr('5 kelimeyi Türkçe anlamlarıyla eşleştir.'), onTap: () => push(const _MatchGame())),
         _GameTile(icon: Icons.bolt_rounded, title: tr('60 saniye hızlı seçim'), text: tr('Süre bitmeden en çok kelimeyi bil.'), onTap: () => push(const _SpeedGame())),
         _GameTile(icon: Icons.abc_rounded, title: tr('Harf karıştır'), text: tr('Anlamı verilen kelimeyi harflerden kur.'), onTap: () => push(const _Scramble())),
+        ]),
       ]),
     );
   }
@@ -92,32 +94,7 @@ class _GameTile extends StatelessWidget {
   const _GameTile({required this.icon, required this.title, required this.text, required this.onTap});
 
   @override
-  Widget build(BuildContext context) {
-    final c = context.c;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
-      child: SCard(
-        onTap: onTap,
-        child: Row(children: [
-          Container(
-            width: 46,
-            height: 46,
-            decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(14)),
-            child: Icon(icon, color: c.accInk),
-          ),
-          const SizedBox(width: 14),
-          Expanded(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink, fontSize: 16)),
-              const SizedBox(height: 2),
-              Text(text, style: TextStyle(color: c.sub, fontSize: 13)),
-            ]),
-          ),
-          Icon(Icons.chevron_right_rounded, color: c.mute),
-        ]),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => FeatureTile(icon: icon, title: title, text: text, onTap: onTap);
 }
 
 class _WordList extends StatefulWidget {
