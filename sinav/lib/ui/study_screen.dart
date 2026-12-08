@@ -43,18 +43,25 @@ class StudyScreen extends StatelessWidget {
               text: tr('{0} için konu özetleri ve sorular hazırlanıyor. Şimdilik KPSS GY-GK ve YDS içerikleri hazır.', [p.exam.name]),
               action: FilledButton(onPressed: () => ExamPicker.open(context), child: Text(tr('Başka sınav seç'))),
             )
-          : PageBody(children: [
+          : LayoutBuilder(builder: (context, box) {
+              // Geniş ekranda konular yan yana kart ızgarası; telefonda tek sütun kart.
+              final wide = box.maxWidth >= 700;
+              return PageBody(max: wide ? 1180 : 760, children: [
               const _PodcastBanner(),
               for (final s in subjects) ...[
                 SectionTitle(s.name),
-                for (final t in s.topics) ...[
-                  _TopicCard(subjectColor: Color(s.color), topicId: t.id),
-                  const SizedBox(height: 10),
-                ],
+                if (wide)
+                  TileGrid(wide: 3, children: [for (final t in s.topics) _TopicTile(subjectColor: Color(s.color), topicId: t.id)])
+                else
+                  for (final t in s.topics) ...[
+                    _TopicCard(subjectColor: Color(s.color), topicId: t.id),
+                    const SizedBox(height: 10),
+                  ],
               ],
               const SizedBox(height: 8),
               Text(tr('Yeni konular içerik güncellemeleriyle eklenir.'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
-            ]),
+            ]);
+            }),
     );
   }
 }
@@ -93,6 +100,30 @@ class _TopicCard extends StatelessWidget {
         else
           Icon(Icons.chevron_right_rounded, color: c.mute),
       ]),
+    );
+  }
+}
+
+/// Geniş ekranda konu kartı (ızgara içinde).
+class _TopicTile extends StatelessWidget {
+  final Color subjectColor;
+  final String topicId;
+  const _TopicTile({required this.subjectColor, required this.topicId});
+
+  @override
+  Widget build(BuildContext context) {
+    final p = ProgressScope.of(context);
+    final c = context.c;
+    final t = Content.topic(topicId)!;
+    final read = p.readTopics.contains(t.id);
+    final rate = p.topicRate(t.id);
+    return FeatureTile(
+      icon: read ? Icons.check_rounded : Icons.menu_book_outlined,
+      tint: read ? c.em : subjectColor,
+      title: t.title,
+      text: tr('{0} dk okuma · {1} hap bilgi · {2} soru', [t.minutes, t.haps.length, validQuestions(t.questions).length]),
+      trailing: rate == null ? null : '%${(rate * 100).round()}',
+      onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => TopicScreen(topic: t))),
     );
   }
 }

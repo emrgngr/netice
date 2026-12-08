@@ -759,19 +759,15 @@ class ShiftScreen extends StatelessWidget {
         const SizedBox(height: 8),
         FilledButton.icon(onPressed: () => miniTest(context), icon: const Icon(Icons.timer_outlined), label: Text(tr('5 dakikalık mini test'))),
         SectionTitle(tr('Nöbet düzenim')),
-        for (final sp in ShiftPattern.all)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: SCard(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-              color: s.shift == sp.id ? c.accSoft : null,
+        TileGrid(phone: 2, wide: 4, minTile: 140, children: [
+          for (final sp in ShiftPattern.all)
+            ChoiceTile(
+              selected: s.shift == sp.id,
               onTap: () => p.updateSecurity((x) => x.shift = sp.id),
-              child: Row(children: [
-                Expanded(child: Text(tr(sp.name), style: TextStyle(fontWeight: FontWeight.w700, color: c.ink))),
-                Icon(s.shift == sp.id ? Icons.radio_button_checked_rounded : Icons.radio_button_off_rounded, color: s.shift == sp.id ? c.em : c.mute),
-              ]),
+              title: Text(tr(sp.name), style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)),
             ),
-          ),
+        ]),
+        const SizedBox(height: 10),
         if (pattern != null && pattern.blocks.isNotEmpty)
           SCard(
             onTap: () async {

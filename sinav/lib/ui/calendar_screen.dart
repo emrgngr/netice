@@ -45,7 +45,7 @@ class CalendarScreen extends StatelessWidget {
     final remindAt = hour ?? 20;
     return Scaffold(
       appBar: AppBar(title: Text(tr('Sınav takvimi'))),
-      body: PageBody(children: [
+      body: PageBody(max: 1080, children: [
         Text(
           tr('Sınav ve başvuru tarihlerini gir; hatırlatıcıları tek dokunuşla telefonunun ya da bilgisayarının takvimine ekle. Kesin tarihleri sınavı yapan kurumun takviminden kontrol et.'),
           style: TextStyle(color: c.sub, height: 1.4),
@@ -91,7 +91,8 @@ class CalendarScreen extends StatelessWidget {
           ]),
         ),
         SectionTitle(tr('Sınavlarım')),
-        for (final id in p.exams) _ExamCalCard(examId: id),
+        TileGrid(phone: 1, wide: 2, minTile: 340, children: [for (final id in p.exams) _ExamCalCard(examId: id)]),
+        const SizedBox(height: 10),
       ]),
     );
   }
@@ -117,7 +118,7 @@ class _ExamCalCard extends StatelessWidget {
     final weeks = applyWeeksBefore(examId);
     final left = p.applyDaysLeft(examId);
     return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+      padding: EdgeInsets.zero,
       child: SCard(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [

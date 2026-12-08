@@ -189,6 +189,26 @@
    ]
   },
   {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Onlarda olan bizde de var, fazlası da",
+   "maddeler": [
+    "Deneme, net ve puan",
+    "Yapay zekâ ve fotoğraftan soru",
+    "Tüm sınavlar tek uygulamada",
+    "İnternetsiz ve hesapsız",
+    "Mevzuat uyarısı"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Diğer uygulamalarda olan her şey burada; fazlası da var."
+  },
+  {
    "id": "k_kapanis",
    "tur": "kapanis",
    "metin": "Android, iPhone, Windows ve Mac'te; hesapsız, ücretsiz."
@@ -1587,6 +1607,73 @@
    ]
   },
   {
+   "id": "neden",
+   "baslik": "Neden Netice Sınav?",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Onlarda olan, bizde de var",
+     "maddeler": [
+      "Konu anlatımı ve özet",
+      "Soru bankası ve çözümler",
+      "Gerçek süreli deneme, net ve puan",
+      "Yapay zekâ: yanlışımı açıkla",
+      "Fotoğraftan soru çözümü",
+      "Aralıklı tekrar ve akıllı kartlar",
+      "Düello ve haftalık lig",
+      "Türkiye geneli deneme",
+      "Puan hesaplama",
+      "Kelime oyunları ve okunuş"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Benzer uygulamalarda ne arıyorsan Netice Sınav'da da var: konu anlatımı, çözümlü soru bankası, gerçek süreli deneme, yapay zekâyla yanlış açıklama, fotoğraftan soru çözümü, akıllı kartlar, düello ve lig, Türkiye geneli deneme, puan hesaplama ve kelime oyunları. Hepsi tek uygulamada."
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "YALNIZ NETİCE SINAV'DA",
+     "baslik": "Bizde fazlası var",
+     "maddeler": [
+      "Tüm sınavlar tek uygulamada",
+      "İnternetsiz çalışma",
+      "Hesap açmadan kullanım",
+      "Kendi notundan podcast ve soru",
+      "Mevzuat değişince uyarı",
+      "Fiziki yeterlilik ve mülakat provası",
+      "Telefon, tablet ve bilgisayar",
+      "15 dilde menü",
+      "Öğretmenle bağlantı",
+      "Uygun fiyatlı reklamsız sürüm"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Üstelik başka uygulamalarda bulamayacağın şeyler de var. Bütün sınavlar tek yerde, internetsiz ve hesapsız çalışırsın. Kendi notundan podcast ve soru üretirsin, mevzuat değişince haberin olur. Polis ve asker adayları için fiziki yeterlilik ve mülakat provası var. Telefonda, tablette, bilgisayarda, on beş dilde; öğretmeninle bağlantılı ve uygun fiyatlı."
+    }
+   ]
+  },
+  {
    "id": "kapanis",
    "baslik": "Hemen başla",
    "sahneler": [
@@ -1608,6 +1695,17 @@
    "Hesap gerekmez",
    "Verilerin cihazında"
   ],
-  "_not": "bolum: {0} bölüm numarasıdır."
+  "_not": "bolum: {0} bölüm numarasıdır.",
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Büyük platformlar",
+   "Küçük uygulamalar",
+   "Yabancı uygulamalar"
+  ],
+  "kars_not": [
+   "var",
+   "kısmen",
+   "yok"
+  ]
  }
 }

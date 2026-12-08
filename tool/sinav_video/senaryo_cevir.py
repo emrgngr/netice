@@ -134,7 +134,7 @@ def main(dil):
         if s['id'] not in yeniden:
             e = dict(eski_sahne[s['id']])
             # Ekran ve kutular her zaman Türkçeden.
-            for k in ('tur', 'ekran', 'ekran2', 'ekran_pc', 'ekran2_pc'):
+            for k in ('tur', 'ekran', 'ekran2', 'ekran_pc', 'ekran2_pc', 'degerler'):
                 if k in s:
                     e[k] = s[k]
                 else:

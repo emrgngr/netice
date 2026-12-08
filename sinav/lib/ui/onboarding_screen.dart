@@ -113,19 +113,15 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         Text(tr('Konu özetleri, hap bilgiler, denemeler ve yanlış defteri tek yerde. Hesap açman gerekmez; verilerin cihazında kalır.'),
             textAlign: TextAlign.center, style: TextStyle(fontSize: 15.5, color: c.sub, height: 1.45)),
         const SizedBox(height: 28),
-        for (final (i, t) in [
-          (Icons.menu_book_outlined, tr('3–5 dakikalık konu özetleri')),
-          (Icons.medication_outlined, tr('Sınavda çıkan hap bilgiler')),
-          (Icons.timer_outlined, tr('Gerçek süreli denemeler ve net hesabı')),
-          (Icons.sports_kabaddi_outlined, tr('Arkadaşınla 10 soruluk düello')),
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: SCard(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-              child: Row(children: [Icon(i, color: c.accInk), const SizedBox(width: 12), Expanded(child: Text(t, style: TextStyle(fontWeight: FontWeight.w700, color: c.ink)))]),
-            ),
-          ),
+        TileGrid(phone: 2, wide: 4, minTile: 130, children: [
+          for (final (i, t, tint) in [
+            (Icons.menu_book_outlined, tr('3–5 dakikalık konu özetleri'), c.acc),
+            (Icons.medication_outlined, tr('Sınavda çıkan hap bilgiler'), const Color(0xFF7C3AED)),
+            (Icons.timer_outlined, tr('Gerçek süreli denemeler ve net hesabı'), c.em),
+            (Icons.sports_kabaddi_outlined, tr('Arkadaşınla 10 soruluk düello'), const Color(0xFFF59E0B)),
+          ])
+            FeatureTile(icon: i, title: t, tint: tint),
+        ]),
       ]);
 
   Widget _exams(SinavColors c) => ListView(padding: const EdgeInsets.all(20), children: [

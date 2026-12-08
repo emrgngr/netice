@@ -357,3 +357,219 @@ String fmtNet(double v) => v == v.roundToDouble() ? v.toStringAsFixed(0) : v.toS
 List<String> get trMonths => [tr('Ocak'), tr('Şubat'), tr('Mart'), tr('Nisan'), tr('Mayıs'), tr('Haziran'), tr('Temmuz'), tr('Ağustos'), tr('Eylül'), tr('Ekim'), tr('Kasım'), tr('Aralık')];
 
 String fmtDate(DateTime d) => '${d.day} ${trMonths[d.month - 1]} ${d.year}';
+
+/// Kart ızgarası: öğeleri yan yana, eşit yükseklikte yuvarlak kartlar olarak dizer
+/// (ince uzun satır yerine). Sütun sayısı genişliğe göre: telefonda [phone],
+/// tablette 3, geniş ekranda [wide].
+class TileGrid extends StatelessWidget {
+  final List<Widget> children;
+  final int phone;
+  final int wide;
+  final double gap;
+  /// Bu genişliğin altında tek sütun (çok dar ekran ya da uzun yazılı diller).
+  final double minTile;
+  const TileGrid({super.key, required this.children, this.phone = 2, this.wide = 4, this.gap = 10, this.minTile = 150});
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(builder: (context, box) {
+        final w = box.maxWidth;
+        var cols = w >= 980 ? wide : (w >= 640 ? math.min(3, wide) : phone);
+        while (cols > 1 && (w - (cols - 1) * gap) / cols < minTile) {
+          cols--;
+        }
+        final rows = <Widget>[];
+        for (var i = 0; i < children.length; i += cols) {
+          final row = children.sublist(i, math.min(i + cols, children.length));
+          rows.add(Padding(
+            padding: EdgeInsets.only(bottom: i + cols < children.length ? gap : 0),
+            child: IntrinsicHeight(
+              child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                for (var j = 0; j < cols; j++) ...[
+                  if (j > 0) SizedBox(width: gap),
+                  Expanded(child: j < row.length ? row[j] : const SizedBox()),
+                ],
+              ]),
+            ),
+          ));
+        }
+        return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: rows);
+      });
+}
+
+/// Premium özellik kartı: köşede yumuşak daire, yuvarlak simge, başlık, açıklama,
+/// isteğe bağlı değer/etiket ve sağ altta ok. Kart ızgaralarında kullanılır.
+class FeatureTile extends StatelessWidget {
+  final IconData icon;
+  final String title;
+  final String? text;
+  final String? trailing;
+  final Color? tint;
+  final VoidCallback? onTap;
+  final Widget? leading;
+  final bool arrow;
+  final int textLines;
+  const FeatureTile({super.key, required this.icon, required this.title, this.text, this.trailing, this.tint, this.onTap, this.leading, this.arrow = true, this.textLines = 4});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final t = tint ?? c.acc;
+    final iconColor = c.dark ? Color.lerp(t, Colors.white, .35)! : (tint == null ? c.accInk : t);
+    return Container(
+      decoration: BoxDecoration(
+        color: c.card,
+        borderRadius: BorderRadius.circular(24),
+        border: Border.all(color: c.line),
+        boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0F1B3D).withValues(alpha: .06), blurRadius: 22, offset: const Offset(0, 8))],
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          onTap: onTap,
+          child: Stack(children: [
+            Positioned(
+              right: -26,
+              top: -26,
+              child: Container(width: 92, height: 92, decoration: BoxDecoration(shape: BoxShape.circle, color: t.withValues(alpha: c.dark ? .14 : .08))),
+            ),
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 16, 14, 14),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  leading ??
+                      Container(
+                        width: 44,
+                        height: 44,
+                        decoration: BoxDecoration(shape: BoxShape.circle, color: t.withValues(alpha: c.dark ? .22 : .13)),
+                        child: Icon(icon, color: iconColor, size: 22),
+                      ),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: trailing == null
+                        ? const SizedBox()
+                        : Align(
+                            alignment: AlignmentDirectional.topEnd,
+                            child: Container(
+                              padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
+                              decoration: BoxDecoration(color: t.withValues(alpha: c.dark ? .24 : .12), borderRadius: BorderRadius.circular(20)),
+                              child: Text(trailing!,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle(fontWeight: FontWeight.w800, fontSize: 12.5, color: c.dark ? Colors.white : (tint == null ? c.accInk : Color.lerp(t, Colors.black, .25)!))),
+                            ),
+                          ),
+                  ),
+                ]),
+                const SizedBox(height: 12),
+                Text(title, maxLines: 3, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15, color: c.ink, height: 1.25)),
+                if (text != null && text!.isNotEmpty) ...[
+                  const SizedBox(height: 4),
+                  Text(text!, maxLines: textLines, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.35)),
+                ],
+                const Spacer(),
+                if (arrow && onTap != null)
+                  Align(
+                    alignment: AlignmentDirectional.bottomEnd,
+                    child: Container(
+                      margin: const EdgeInsets.only(top: 10),
+                      width: 28,
+                      height: 28,
+                      decoration: BoxDecoration(shape: BoxShape.circle, color: c.dark ? Colors.white.withValues(alpha: .08) : c.bg),
+                      child: Icon(Directionality.of(context) == TextDirection.rtl ? Icons.arrow_back_rounded : Icons.arrow_forward_rounded, size: 16, color: c.sub),
+                    ),
+                  ),
+              ]),
+            ),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+/// iOS tarzı gruplu panel: başlıksız satırlar tek yuvarlak panelde, aralarında ince çizgi.
+/// Telefonda ayar listeleri için (her satır ayrı ince kutu olmaz).
+class GroupPanel extends StatelessWidget {
+  final List<Widget> children;
+  const GroupPanel({super.key, required this.children});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return Container(
+      decoration: BoxDecoration(
+        color: c.card,
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(color: c.line),
+        boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0F1B3D).withValues(alpha: .05), blurRadius: 18, offset: const Offset(0, 6))],
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Material(
+        type: MaterialType.transparency,
+        child: Column(children: [
+          for (var i = 0; i < children.length; i++) ...[
+            if (i > 0) Divider(height: 1, indent: 64, color: c.line),
+            children[i],
+          ],
+        ]),
+      ),
+    );
+  }
+}
+
+/// Seçenek kartı: kart ızgarasında tek seçim (radyo satırları yerine).
+/// Seçili kart yeşil çerçeveli, köşede dolu yeşil daire içinde beyaz tik.
+class ChoiceTile extends StatelessWidget {
+  final bool selected;
+  final VoidCallback onTap;
+  final Widget title;
+  final Widget? subtitle;
+  final Widget? action;
+  const ChoiceTile({super.key, required this.selected, required this.onTap, required this.title, this.subtitle, this.action});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 180),
+      decoration: BoxDecoration(
+        color: selected ? (c.dark ? const Color(0xFF0F2E2A) : const Color(0xFFF0FBF6)) : c.card,
+        borderRadius: BorderRadius.circular(22),
+        border: Border.all(color: selected ? c.em : c.line, width: selected ? 2 : 1),
+        boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0F1B3D).withValues(alpha: .05), blurRadius: 16, offset: const Offset(0, 6))],
+      ),
+      child: Material(
+        type: MaterialType.transparency,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(22),
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(14, 12, 10, 12),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
+                  title,
+                  if (subtitle != null) ...[const SizedBox(height: 4), subtitle!],
+                ]),
+              ),
+              Column(mainAxisSize: MainAxisSize.min, children: [
+                Container(
+                  width: 24,
+                  height: 24,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: selected ? c.btn : Colors.transparent,
+                    border: selected ? null : Border.all(color: c.mute, width: 1.6),
+                  ),
+                  child: selected ? const Icon(Icons.check_rounded, size: 16, color: Colors.white) : null,
+                ),
+                ?action,
+              ]),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}

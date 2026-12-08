@@ -123,12 +123,13 @@ class _ScoreScreenState extends State<ScoreScreen> {
         Row(crossAxisAlignment: CrossAxisAlignment.end, children: [
           Text(_fmt(score), style: const TextStyle(color: Colors.white, fontSize: 40, fontWeight: FontWeight.w800, height: 1)),
           const SizedBox(width: 10),
-          Padding(
-            padding: const EdgeInsets.only(bottom: 4),
-            child: Text(tr('tahmini puan'), style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
+          Expanded(
+            child: Padding(
+              padding: const EdgeInsets.only(bottom: 4),
+              child: Text(tr('tahmini puan'), style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
+            ),
           ),
-          const Spacer(),
-          if (lvl != null) Pill(tr(lvl), bg: Colors.white.withValues(alpha: .18), fg: Colors.white),
+          if (lvl != null) Flexible(child: Pill(tr(lvl), bg: Colors.white.withValues(alpha: .18), fg: Colors.white)),
         ]),
         const SizedBox(height: 8),
         Text(tr('Toplam {0} net', [fmtNet(total)]), style: TextStyle(color: Colors.white.withValues(alpha: .9), fontWeight: FontWeight.w700)),

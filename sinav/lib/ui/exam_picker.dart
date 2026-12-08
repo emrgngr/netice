@@ -15,6 +15,7 @@ class ExamPicker {
         isScrollControlled: true,
         backgroundColor: context.c.bg,
         shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(26))),
+        constraints: const BoxConstraints(maxWidth: 920),
         builder: (_) => const _PickerSheet(),
       );
 
@@ -84,10 +85,9 @@ class _PickerSheet extends StatelessWidget {
           Text(tr('Kutucukla sınav ekle ya da çıkar. Karta dokunduğun sınav ana sınavın olur ve ana ekranda öne gelir. En az bir sınav seçili kalmalı.'), style: TextStyle(color: c.sub)),
           for (final g in Content.groups) ...[
             SectionTitle(g),
+            TileGrid(phone: 1, wide: 2, gap: 8, minTile: 280, children: [
             for (final e in Content.exams.where((e) => e.group == g))
-              Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: SCard(
+              SCard(
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
                   color: e.id == p.activeExam ? c.accSoft : null,
                   onTap: () {
@@ -122,7 +122,7 @@ class _PickerSheet extends StatelessWidget {
                     ),
                   ]),
                 ),
-              ),
+            ]),
           ],
         ],
       ),

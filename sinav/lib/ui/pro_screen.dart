@@ -21,7 +21,7 @@ class ProScreen extends StatelessWidget {
         final active = pro.plan;
         return Scaffold(
           appBar: AppBar(title: Text(tr('Netice Sınav Pro'))),
-          body: PageBody(children: [
+          body: PageBody(max: 1080, children: [
             Container(
               padding: const EdgeInsets.all(18),
               decoration: BoxDecoration(
@@ -39,26 +39,14 @@ class ProScreen extends StatelessWidget {
               ]),
             ),
             const SizedBox(height: 14),
-            for (final f in ProFeature.all)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: SCard(
-                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-                  child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Icon(Icons.check_circle_rounded, color: c.good),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(f.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
-                        Text(f.detail, style: TextStyle(color: c.sub, height: 1.4)),
-                      ]),
-                    ),
-                  ]),
-                ),
-              ),
+            TileGrid(wide: 3, children: [
+              for (final f in ProFeature.all)
+                FeatureTile(icon: Icons.check_circle_rounded, tint: c.em, title: f.title, text: f.detail, textLines: 10),
+            ]),
             const SizedBox(height: 6),
             SectionTitle(tr('Planlar')),
-            for (final p in ProPlan.values) _PlanCard(plan: p, active: active == p),
+            TileGrid(phone: 1, wide: 3, minTile: 200, children: [for (final p in ProPlan.values) _PlanCard(plan: p, active: active == p)]),
+            const SizedBox(height: 10),
             if (!pro.salesOpen)
               Padding(
                 padding: const EdgeInsets.only(top: 4, bottom: 8),
@@ -128,10 +116,10 @@ class _PlanCard extends StatelessWidget {
     final c = context.c;
     final pro = SinavPro.instance;
     final best = plan == ProPlan.yearly;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
-      child: SCard(
-        padding: const EdgeInsets.all(14),
+    return SCard(
+        radius: 24,
+        padding: const EdgeInsets.all(16),
+        color: best ? (c.dark ? const Color(0xFF0F2E2A) : const Color(0xFFF0FBF6)) : null,
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
             Expanded(child: Text(plan.title, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink))),
@@ -152,6 +140,7 @@ class _PlanCard extends StatelessWidget {
           if (pro.salesOpen) Text(pro.priceOf(plan), style: TextStyle(fontWeight: FontWeight.w900, fontSize: 20, color: c.accInk)),
           Text(plan.note, style: TextStyle(color: c.sub, height: 1.4)),
           if (pro.salesOpen && !active) ...[
+            const Spacer(),
             const SizedBox(height: 10),
             SizedBox(
               width: double.infinity,
@@ -163,7 +152,6 @@ class _PlanCard extends StatelessWidget {
             ),
           ],
         ]),
-      ),
     );
   }
 }
