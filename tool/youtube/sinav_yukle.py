@@ -90,7 +90,11 @@ def liste(yt, durum, dil, ad, gizlilik):
         baslik, aciklama, yd = 'Netice Sınav Shorts', M['tr']['liste_aciklama'], 'tr'
     else:
         baslik, aciklama, yd = m['liste'], m['liste_aciklama'], m['yt_dil']
-    var = Y.mevcut_listeler(yt, durum).get(baslik.casefold())
+    mevcut = Y.mevcut_listeler(yt, durum)
+    var = mevcut.get(baslik.casefold())
+    if not var and dil == 'tr' and ad == 'sinav':
+        # Kanalda elle açılmış "Netice Sınav | 60+ Sınav ..." listesi varsa Türkçe videolar oraya.
+        var = next((i for t, i in mevcut.items() if t.startswith('netice sınav |')), None)
     if var:
         durum['listeler'][k] = var
         return var
