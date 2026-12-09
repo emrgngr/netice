@@ -285,7 +285,51 @@ def group_to_draft(aid):
     summary(f'- Grup taslağa {"EKLENDİ" if r else "eklenemedi"}.')
 
 
+IOS_NOTE = ('No account or sign-in is required. Netice Pro is sold with in-app purchases in this version: open the app > Pro '
+            '(crown icon on the home screen) to see the two yearly subscriptions (Netice Pro, Netice Pro + AI) and two one-time '
+            'products (3-month exam pass, 200 AI questions). All Pro features are also unlocked for a 14-day free trial on first '
+            'launch. To test optical reading: create an exam, tap "Print forms" on the exam screen to open the bubble sheet PDF, '
+            'fill some bubbles (or display it on another screen) and scan it with the camera. Contact: info@neticeoptik.com')
+
+
+def mac_ready(aid, want='1.0.24'):
+    """Mac sürümünün açıklama ve inceleme notunu satış açık hale getirir, taslağa ekler (göndermez)."""
+    from mac_magaza import TR, EN, MAC_NOTE
+    vs = call('GET', f'/apps/{aid}/appStoreVersions?filter[platform]=MAC_OS&filter[versionString]={want}&include=build')
+    v = vs['data'][0]
+    vid = v['id']
+    b = next((i for i in vs.get('included', []) if i['type'] == 'builds'), None)
+    summary(f'- macOS {want}: {v["attributes"].get("appStoreState")} · derleme {b and b["attributes"].get("version")}')
+    for l in call('GET', f'/appStoreVersions/{vid}/appStoreVersionLocalizations?limit=50')['data']:
+        loc = l['attributes']['locale']
+        text = TR if loc.startswith('tr') else EN
+        r = call('PATCH', f'/appStoreVersionLocalizations/{l["id"]}', {'data': {'type': 'appStoreVersionLocalizations',
+                 'id': l['id'], 'attributes': {'description': text['description']}}}, fatal=False)
+        summary(f'  - açıklama {loc}: {"güncellendi" if r else "olmadı"}')
+    cur = call('GET', f'/appStoreVersions/{vid}/appStoreReviewDetail', fatal=False)
+    if cur and cur.get('data'):
+        r = call('PATCH', f'/appStoreReviewDetails/{cur["data"]["id"]}', {'data': {'type': 'appStoreReviewDetails',
+                 'id': cur['data']['id'], 'attributes': {'notes': (MAC_NOTE + IOS_NOTE)[:4000], 'contactEmail': 'info@neticeoptik.com'}}}, fatal=False)
+        summary(f'- inceleme notu: {"güncellendi" if r else "olmadı"}')
+    subs = call('GET', f'/reviewSubmissions?filter[app]={aid}&filter[platform]=MAC_OS&filter[state]=READY_FOR_REVIEW&limit=5')['data']
+    if subs:
+        sid = subs[0]['id']
+        summary(f'- Mac taslağı zaten var: {sid}')
+    else:
+        r = call('POST', '/reviewSubmissions', {'data': {'type': 'reviewSubmissions', 'attributes': {'platform': 'MAC_OS'},
+                 'relationships': {'app': {'data': {'type': 'apps', 'id': aid}}}}}, fatal=False)
+        sid = r and r['data']['id']
+        summary(f'- Mac taslağı açıldı: {sid}')
+    if sid:
+        r = call('POST', '/reviewSubmissionItems', {'data': {'type': 'reviewSubmissionItems', 'relationships': {
+                 'reviewSubmission': {'data': {'type': 'reviewSubmissions', 'id': sid}},
+                 'appStoreVersion': {'data': {'type': 'appStoreVersions', 'id': vid}}}}}, fatal=False)
+        summary(f'- Mac sürümü taslağa {"EKLENDİ" if r else "eklenemedi (zaten ekli olabilir)"}.')
+
+
 def main(mode):
+    if mode == 'mac':
+        return mac_ready(app_id())
     if mode == 'grup':
         return group_to_draft(app_id())
     create = mode == 'olustur'

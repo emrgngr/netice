@@ -63,7 +63,15 @@ GİZLİLİK ÖNCE GELİR
 • İsterseniz kendi Google Drive hesabınıza yedekleyebilirsiniz.
 
 NETİCE PRO
-Okuma, soru bankası ve temel raporlar ücretsizdir. İlk 14 gün bütün Pro özellikleri açıktır. Pro aboneliği yakında App Store'da. Okullar ve kurumlar için kurum lisansı mevcuttur.
+Okuma, soru bankası ve temel raporlar ücretsizdir. İlk 14 gün bütün Pro özellikleri açıktır.
+• Netice Pro (yıllık abonelik): 399 TL, ayda 50 yapay zekâ sorusu
+• Netice Pro + Yapay Zekâ (yıllık abonelik): 699 TL, ayda 300 yapay zekâ sorusu
+• Sınav dönemi paketi (3 ay, tek seferlik): 119 TL
+• 200 yapay zekâ sorusu (tek seferlik): 79 TL
+Ödeme Apple Kimliğinizden alınır. Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse aynı süre ve fiyatla kendiliğinden yenilenir; Sistem Ayarları > Apple Kimliği > Abonelikler bölümünden yönetebilir ve iptal edebilirsiniz.
+Kullanım koşulları: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Gizlilik: https://www.neticeoptik.com/gizlilik.html
+Okullar ve kurumlar için kurum lisansı mevcuttur.
 
 15 dilde kullanılabilir.
 Sorularınız için: info@neticeoptik.com""",
@@ -108,14 +116,22 @@ PRIVACY FIRST
 • Optionally back up to your own Google Drive.
 
 NETICE PRO
-Scanning, the question bank and basic reports are free. All Pro features are open for the first 14 days. The Pro subscription is coming soon to the App Store. Institution licences are available for schools.
+Scanning, the question bank and basic reports are free. All Pro features are open for the first 14 days.
+• Netice Pro (yearly subscription): 50 AI questions a month
+• Netice Pro + AI (yearly subscription): 300 AI questions a month
+• Exam season pass (3 months, one-time)
+• 200 AI questions (one-time)
+Payment is charged to your Apple Account. The subscription renews automatically for the same period and price unless cancelled at least 24 hours before the end of the current period; manage or cancel it in System Settings > Apple Account > Subscriptions.
+Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy: https://www.neticeoptik.com/gizlilik.html
+Institution licences are available for schools.
 
 Available in 15 languages.
 Contact: info@neticeoptik.com""",
 }
 
 MAC_NOTE = """MAC VERSION
-This is the macOS version of the same app (universal purchase with the iOS app, which is already approved). On Mac there is no live camera scanning: filled answer sheets are read from a scanned multi-page PDF or from photo files the user picks with the standard file picker, or sent from the iPhone app over the local Wi-Fi network (this is why the app uses the network server entitlement). In-app purchases are not offered in this build.
+This is the macOS version of the same app (universal purchase with the iOS app, which is already approved). On Mac there is no live camera scanning: filled answer sheets are read from a scanned multi-page PDF or from photo files the user picks with the standard file picker, or sent from the iPhone app over the local Wi-Fi network (this is why the app uses the network server entitlement). Netice Pro is sold with the same in-app purchases as the iOS app (two yearly subscriptions and two one-time products), from the Pro screen.
 
 """
 
