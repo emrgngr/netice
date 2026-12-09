@@ -153,7 +153,14 @@ void main() {
       'yonetici': (() => const AdminPanelScreen(), 0),
       'reklam': (() => const AdAdminScreen(), 0),
       'reklam_istatistik': (() => const AdStatsScreen(), 0),
-      'kutuphane_1': (() => const LibraryScreen(), 0),
+      'kutuphane_1': (() {
+        store.bankCompact = false;
+        return const LibraryScreen();
+      }, 0),
+      'kutuphane_1_kisa': (() {
+        store.bankCompact = true;
+        return const LibraryScreen();
+      }, 0),
       'kutuphane_2': (() => const LibraryScreen(initialTab: 1), 0),
       'kutuphane_3': (() => const LibraryScreen(initialTab: 2), 0),
       'kutuphane_4': (() => const LibraryScreen(initialTab: 3), 0),

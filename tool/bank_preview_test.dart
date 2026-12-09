@@ -91,6 +91,47 @@ Future<void> seedBank(BankStore b) async {
     created: now,
     updated: now,
   ));
+  // Okuma metinli, öncüllü ve eşleştirme soruları (Sorular sekmesi önizlemesi).
+  b.upsertPassage(BankPassage(
+    id: 'bp1',
+    title: 'Serbest düşme deneyi',
+    text: 'Galileo, farklı kütledeki iki topu aynı yükseklikten bıraktığında ikisinin de yere neredeyse aynı anda düştüğünü gözlemledi. '
+        'Hava direnci ihmal edildiğinde serbest düşen her cisim aynı ivmeyle hızlanır; bu ivme yaklaşık 9,8 m/s²\'dir.',
+    subject: 'Fizik',
+    created: now,
+    updated: now,
+  ));
+  b.upsertQuestion(BankQuestion(
+    id: 'bq_passage',
+    subject: 'Fizik',
+    grade: '9. sınıf',
+    topic: 'Serbest düşme',
+    difficulty: Difficulty.medium,
+    passageId: 'bp1',
+    text: 'Metne göre hava direnci ihmal edildiğinde aşağıdakilerden hangisi doğrudur?',
+    items: const ['Ağır cisim daha hızlı düşer.', 'Cisimlerin ivmesi eşittir.', 'İvme yaklaşık 9,8 m/s²\'dir.'],
+    choices: const ['Yalnız I', 'Yalnız II', 'I ve II', 'II ve III', 'I, II ve III'],
+    choiceCount: 5,
+    correct: const {3},
+    solution: 'Metinde ivmenin her cisim için aynı ve yaklaşık 9,8 m/s² olduğu söyleniyor; I yanlış.',
+    favorite: true,
+    created: now.add(const Duration(minutes: 2)),
+    updated: now,
+  ));
+  b.upsertQuestion(BankQuestion(
+    id: 'bq_match',
+    subject: 'Fizik',
+    grade: '9. sınıf',
+    topic: 'Birimler',
+    difficulty: Difficulty.easy,
+    type: QuestionType.matching,
+    text: 'Büyüklükleri birimleriyle eşleştiriniz.',
+    items: const ['Kuvvet', 'Enerji', 'Güç'],
+    choices: const ['Watt', 'Newton', 'Joule'],
+    itemKeys: const [1, 2, 0],
+    created: now.add(const Duration(minutes: 1)),
+    updated: now,
+  ));
   b.addNotes([
     BankNote(
         id: 'n1',
