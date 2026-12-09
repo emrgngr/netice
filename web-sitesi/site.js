@@ -141,7 +141,7 @@
 // Mağaza rozetine tıklama "Lead", e-posta/WhatsApp tıklaması "Contact" olarak sayılır.
 // META_PIKSEL boşsa hiçbir şey yapılmaz ve kutu görünmez.
 (function () {
-  var META_PIKSEL = '';
+  var META_PIKSEL = '2096436494340054';
   var ANAHTAR = 'netice_cerez_meta';
   var kutu = document.getElementById('cerez');
   if (!META_PIKSEL) return;
