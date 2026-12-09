@@ -15,6 +15,7 @@ import '../widgets.dart';
 import 'bank_widgets.dart';
 import 'folders.dart';
 import 'note_screens.dart';
+import 'section_select.dart';
 
 /// Belge türüne göre seçilebilecek uzantılar.
 List<String> documentExtensions(NoteOrigin? only) => switch (only) {
@@ -130,16 +131,54 @@ class _DocImportScreenState extends State<DocImportScreen> {
   late String _folder = bank.folderById(bank.openNoteFolder) != null ? bank.openNoteFolder! : (_files.length > 1 ? _perFile : _none);
   late NoteKind _kind = widget.kind;
 
+  /// Bölüm bölüm ayrı notlar mı, her belge tek not mu (tercih hatırlanır).
+  bool _split = bank.splitDocs;
+
+  /// Her belgenin tamamı tek not olarak (belge başına bir taslak).
+  late final List<NoteDraft> _wholes = [
+    for (final f in _files)
+      () {
+        final ds = widget.drafts.where((d) => d.file == f).toList();
+        final body = ds.map((d) => d.body.trim()).where((b) => b.isNotEmpty).join('\n\n');
+        return NoteDraft(f, ds.first.origin, _fileTitle(f), body, docId: ds.first.docId);
+      }(),
+  ];
+
+  /// Ekranda gösterilen ve eklenecek taslaklar.
+  List<NoteDraft> get _shown => _split ? widget.drafts : _wholes;
+
+  /// Bölümler belgede birden çok parçaya ayrıldı mı (yoksa seçim gereksiz).
+  bool get _anySplit => widget.drafts.length > _files.length;
+
+  Future<void> _pickRange() async {
+    final ds = widget.drafts;
+    final sel = await pickSections(
+      context,
+      titles: [for (final d in ds) d.title.text],
+      details: [for (final d in ds) tr('{0} karakter', [d.body.length])],
+      initial: {for (final (i, d) in ds.indexed) if (d.on) i},
+      confirm: tr('Seçimi uygula'),
+    );
+    if (sel == null || !mounted) return;
+    setState(() {
+      for (final (i, d) in ds.indexed) {
+        d.on = sel.contains(i) && (d.body.trim().isNotEmpty || d.docId != null);
+      }
+    });
+  }
+
   @override
   void dispose() {
-    for (final c in [_subject, _grade, _topic, _folderName, ...widget.drafts.map((d) => d.title)]) {
+    for (final c in [_subject, _grade, _topic, _folderName, ...widget.drafts.map((d) => d.title), ..._wholes.map((d) => d.title)]) {
       c.dispose();
     }
     super.dispose();
   }
 
   void _save() {
-    final chosen = widget.drafts.where((d) => d.on).toList();
+    final chosen = _shown.where((d) => d.on).toList();
+    bank.setSplitDocs(_split);
+    bank.setNoteWhole(!_split);
     if (chosen.isEmpty) return toast(context, tr('Eklenecek bölüm seçin.'));
     if (_folder == _newFolder && _folderName.text.trim().isEmpty) return toast(context, tr('Yeni klasörün adını yazın.'));
     final perFile = <String, String>{};
@@ -185,7 +224,8 @@ class _DocImportScreenState extends State<DocImportScreen> {
     final t = Theme.of(context);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
     final folders = bank.foldersOf(FolderKind.notes);
-    final on = widget.drafts.where((d) => d.on).length;
+    final shown = _shown;
+    final on = shown.where((d) => d.on).length;
     return Scaffold(
       appBar: AppBar(title: Text(tr('Belgeleri kütüphaneye ekle'))),
       bottomNavigationBar: SafeArea(
@@ -202,8 +242,15 @@ class _DocImportScreenState extends State<DocImportScreen> {
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 860),
           child: ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 24), children: [
+            if (_anySplit) ...[
+              SectionTitle(tr('Nasıl eklensin?')),
+              _ModeChoice(split: _split, onChanged: (v) => setState(() => _split = v)),
+              const SizedBox(height: 8),
+            ],
             Text(
-              _files.length > 1
+              !_split
+                  ? tr('Her belge tek not olarak eklenir. Notu açınca "Tek dosya" ya da "Bölüm bölüm" okuyabilir, sunumu tamamı ya da seçtiğiniz bölümler için hazırlayabilirsiniz.')
+                  : _files.length > 1
                   ? tr('{0} belge okundu. Uzun belgeler okunması kolay bölümlere ayrıldı; istemediğiniz bölümün işaretini kaldırın.', [_files.length])
                   : tr('Belge uzun olduğu için okunması kolay bölümlere ayrıldı; istemediğiniz bölümün işaretini kaldırın.'),
               style: TextStyle(color: muted),
@@ -275,19 +322,31 @@ class _DocImportScreenState extends State<DocImportScreen> {
             SuggestField(
                 controller: _topic, label: tr('Konu / ünite (isteğe bağlı)'), icon: Icons.topic_outlined, options: () => bank.topicsOf(_subject.text.trim())),
             SectionTitle(
-              tr('Bölümler · {0}/{1}', [on, widget.drafts.length]),
+              _split ? tr('Bölümler · {0}/{1}', [on, shown.length]) : tr('Belgeler · {0}/{1}', [on, shown.length]),
               trailing: TextButton(
                 onPressed: () => setState(() {
-                  final all = widget.drafts.every((d) => d.on || d.body.trim().isEmpty);
-                  for (final d in widget.drafts) {
+                  final all = shown.every((d) => d.on || d.body.trim().isEmpty);
+                  for (final d in shown) {
                     d.on = !all && d.body.trim().isNotEmpty;
                   }
                 }),
-                child: Text(widget.drafts.every((d) => d.on || d.body.trim().isEmpty) ? tr('Hiçbirini seçme') : tr('Tümünü seç')),
+                child: Text(shown.every((d) => d.on || d.body.trim().isEmpty) ? tr('Hiçbirini seçme') : tr('Tümünü seç')),
               ),
             ),
-            for (final (i, d) in widget.drafts.indexed) ...[
-              if (i == 0 || widget.drafts[i - 1].file != d.file)
+            if (_split && shown.length >= 3)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Align(
+                  alignment: AlignmentDirectional.centerStart,
+                  child: OutlinedButton.icon(
+                    onPressed: _pickRange,
+                    icon: const Icon(Icons.checklist_rounded),
+                    label: Text(tr('Toplu seç: aralık, buraya kadar…')),
+                  ),
+                ),
+              ),
+            for (final (i, d) in shown.indexed) ...[
+              if (_split && (i == 0 || shown[i - 1].file != d.file))
                 Padding(
                   padding: const EdgeInsets.fromLTRB(4, 10, 4, 6),
                   child: Row(children: [
@@ -330,6 +389,56 @@ class _DocImportScreenState extends State<DocImportScreen> {
           ]),
         ),
       ),
+    );
+  }
+}
+
+/// "Tek not (tamamı)" / "Bölüm bölüm ayrı notlar" seçimi, iki kart.
+class _ModeChoice extends StatelessWidget {
+  final bool split;
+  final ValueChanged<bool> onChanged;
+  const _ModeChoice({required this.split, required this.onChanged});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.65);
+    Widget card(bool value, IconData icon, String title, String sub) {
+      final on = split == value;
+      return Expanded(
+        child: Card(
+          margin: const EdgeInsets.all(4),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(18),
+            side: BorderSide(color: on ? NColors.emerald : t.colorScheme.outlineVariant, width: on ? 2 : 1),
+          ),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(18),
+            onTap: () => onChanged(value),
+            child: Padding(
+              padding: const EdgeInsets.all(14),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [
+                  Icon(icon, color: on ? NColors.emerald : muted),
+                  const Spacer(),
+                  if (on) const Icon(Icons.check_circle_rounded, color: NColors.emerald, size: 20),
+                ]),
+                const SizedBox(height: 8),
+                Text(title, style: const TextStyle(fontWeight: FontWeight.w800)),
+                const SizedBox(height: 4),
+                Text(sub, style: TextStyle(fontSize: 12.5, color: muted)),
+              ]),
+            ),
+          ),
+        ),
+      );
+    }
+
+    return IntrinsicHeight(
+      child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        card(false, Icons.description_outlined, tr('Tek not (tamamı)'), tr('Belge tek not olur; içinde bölümler listesiyle gezinirsiniz.')),
+        card(true, Icons.view_agenda_outlined, tr('Bölüm bölüm'), tr('Her bölüm ayrı not olur; istemediğiniz bölümü eklemezsiniz.')),
+      ]),
     );
   }
 }
