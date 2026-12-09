@@ -1,0 +1,35 @@
+name: App Store Pro ürünleri
+
+# App Store'daki Pro ürünlerini (2 abonelik + 2 tek seferlik) denetler ya da
+# eksikleri açar (tool/ios_iap.py). Dala gönderimde kip tool/ios_iap_mod.txt'den
+# okunur (durum | olustur). Ürünleri incelemeye göndermeyi kullanıcı yapar.
+on:
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: 'durum (yalnız listele) ya da olustur'
+        default: durum
+  push:
+    branches: ['claude/**']
+    paths: ['tool/ios_iap.py', 'tool/ios_iap_mod.txt', '.github/workflows/ios-iap.yml']
+
+jobs:
+  urunler:
+    runs-on: ubuntu-latest
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: API anahtarı
+        run: |
+          KEY=$RUNNER_TEMP/AuthKey.p8
+          printf '%s\n' "$ASC_PRIVATE_KEY" | tr -d '\r' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' > "$KEY"
+          echo "ASC_KEY_PATH=$KEY" >> "$GITHUB_ENV"
+          pip3 install --quiet pyjwt cryptography
+      - name: Ürünler
+        run: |
+          M="${{ inputs.mod }}"
+          [ -n "$M" ] || M=$(tr -d '[:space:]' < tool/ios_iap_mod.txt)
+          python3 tool/ios_iap.py "$M"
