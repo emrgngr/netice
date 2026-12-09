@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../bank/bank_models.dart';
+import '../../bank/note_outline.dart';
 import '../../l10n/l10n.dart';
 import '../../reports/notes_pdf.dart';
 import '../theme.dart';
@@ -383,6 +384,25 @@ class NoteViewScreen extends StatelessWidget {
   static Future<void> open(BuildContext context, BankNote n) =>
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => NoteViewScreen(noteId: n.id)));
 
+  /// Notun gövdesi: kullanıcının tercihine göre tek dosya (belgenin tamamı)
+  /// ya da bölüm bölüm. Bölünmüş belgede "Tek dosya" bütün parçaları
+  /// birleştirir; tek parça notta "Bölüm bölüm" başlıklara göre ayırır.
+  List<Widget> _body(BuildContext context, BankNote n, Color c) {
+    final parts = bank.docParts(n);
+    final split = parts.length >= 2;
+    final canSplit = split || noteSections(n.body).length >= 2;
+    if (!canSplit) return [NoteBodySwitch(note: n, color: c)];
+    final whole = bank.noteWhole;
+    return [
+      _ViewModeBar(whole: whole, parts: split ? parts.length : null),
+      if (split && whole)
+        NoteBodySwitch(key: ValueKey('whole|${n.docId}'), note: bank.wholeOf(parts), color: c)
+      else
+        NoteBodySwitch(key: ValueKey('${n.id}|$whole'), note: n, color: c, bySection: !whole && !split),
+      if (split && !whole) _SectionNav(note: n),
+    ];
+  }
+
   @override
   Widget build(BuildContext context) => ListenableBuilder(
         listenable: bank,
@@ -403,6 +423,12 @@ class NoteViewScreen extends StatelessWidget {
                 icon: const Icon(Icons.picture_as_pdf_outlined),
                 onPressed: () => openNotesPdf(context, [n], title: n.displayTitle),
               ),
+              if (n.body.trim().length >= 40 || n.imageIds.isNotEmpty)
+                IconButton(
+                  tooltip: tr('Sunum hazırla'),
+                  icon: const Icon(Icons.slideshow_rounded, color: NColors.emerald),
+                  onPressed: () => DeckSetupScreen.open(context, n),
+                ),
               IconButton(tooltip: tr('Düzenle'), icon: const Icon(Icons.edit_outlined), onPressed: () => NoteEditorScreen.open(context, n)),
               PopupMenuButton<String>(
                 tooltip: tr('Diğer'),
@@ -489,10 +515,13 @@ class NoteViewScreen extends StatelessWidget {
                       child: Text(tr('Hazırlayan: {0}', [n.author.trim()]), style: const TextStyle(fontWeight: FontWeight.w600)),
                     ),
                   const SizedBox(height: 14),
+                  if (n.body.trim().length >= 40 || n.imageIds.isNotEmpty) ...[
+                    _DeckCta(note: n),
+                    const SizedBox(height: 14),
+                  ],
                   NoteFlowCard(note: n),
                   const SizedBox(height: 18),
-                  NoteBodySwitch(note: n, color: c),
-                  _SectionNav(note: n),
+                  ..._body(context, n, c),
                   NoteAuthorAndRefs(note: n),
                   if (n.tags.isNotEmpty || n.source.isNotEmpty) ...[
                     const SizedBox(height: 18),
@@ -557,6 +586,94 @@ class _SectionNav extends StatelessWidget {
           if (i + 1 < parts.length) btn(parts[i + 1], true) else const Spacer(),
         ]),
       ]),
+    );
+  }
+}
+
+
+/// "Tek dosya / Bölüm bölüm" seçimi (tercih hatırlanır).
+class _ViewModeBar extends StatelessWidget {
+  final bool whole;
+
+  /// Belge ayrı notlara bölünmüşse parça sayısı.
+  final int? parts;
+  const _ViewModeBar({required this.whole, this.parts});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.62);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: Wrap(spacing: 12, runSpacing: 6, crossAxisAlignment: WrapCrossAlignment.center, children: [
+        SegmentedButton<bool>(
+          showSelectedIcon: false,
+          segments: [
+            ButtonSegment(value: true, icon: const Icon(Icons.description_outlined), label: Text(tr('Tek dosya'))),
+            ButtonSegment(value: false, icon: const Icon(Icons.view_agenda_outlined), label: Text(tr('Bölüm bölüm'))),
+          ],
+          selected: {whole},
+          onSelectionChanged: (v) => bank.setNoteWhole(v.first),
+        ),
+        Text(
+          whole
+              ? (parts != null ? tr('Belgenin {0} bölümü tek dosyada', [parts]) : tr('Belgenin tamamı'))
+              : tr('Her seferinde bir bölüm'),
+          style: TextStyle(color: muted, fontSize: 12.5, fontWeight: FontWeight.w600),
+        ),
+      ]),
+    );
+  }
+}
+
+/// Not ekranında öne çıkan "Sunum hazırla" kartı.
+class _DeckCta extends StatelessWidget {
+  final BankNote note;
+  const _DeckCta({required this.note});
+
+  @override
+  Widget build(BuildContext context) {
+    final units = bank.noteUnits(note).length;
+    const fg = Colors.white;
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(20),
+        gradient: const LinearGradient(colors: [NColors.nightEmerald, Color(0xFF045C42)], begin: Alignment.topLeft, end: Alignment.bottomRight),
+        boxShadow: [BoxShadow(color: NColors.emerald.withValues(alpha: 0.28), blurRadius: 16, offset: const Offset(0, 6))],
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          borderRadius: BorderRadius.circular(20),
+          onTap: () => DeckSetupScreen.open(context, note),
+          child: Padding(
+            padding: const EdgeInsets.all(16),
+            child: Row(children: [
+              Container(
+                width: 48,
+                height: 48,
+                decoration: BoxDecoration(color: fg.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(14)),
+                child: const Icon(Icons.slideshow_rounded, color: fg, size: 28),
+              ),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr('Bu nottan ders sunumu hazırla'), style: const TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: 16)),
+                  const SizedBox(height: 3),
+                  Text(
+                    units >= 2
+                        ? tr('Belgenin tamamından ya da seçtiğiniz bölümlerden ({0} bölüm); akademik dil, 20 şablon.', [units])
+                        : tr('Akademik ve profesyonel dil, 20 şablon, PDF ve PowerPoint.'),
+                    style: TextStyle(color: fg.withValues(alpha: 0.92), fontSize: 12.5),
+                  ),
+                ]),
+              ),
+              const SizedBox(width: 10),
+              const Icon(Icons.arrow_forward_rounded, color: fg),
+            ]),
+          ),
+        ),
+      ),
     );
   }
 }

@@ -122,3 +122,51 @@ class PageIndex {
     return i < 0 ? null : _pageAt(i);
   }
 }
+
+/// Notun bir bölümü: başlığı ve metni (başlık dahil).
+class NoteSection {
+  final String title;
+  final String body;
+
+  /// Metindeki başlangıç konumu (karakter).
+  final int offset;
+
+  /// Bu bölümün [noteOutline] listesindeki ilk başlığının sırası.
+  final int heading;
+  const NoteSection(this.title, this.body, this.offset, this.heading);
+}
+
+/// Notu bölümlerine ayırır (bölüm bölüm okuma ve bölümden sunum için).
+/// Üst düzey başlıklardan bölünür; alt başlıklar bölümün içinde kalır.
+/// Yalnız başlıktan oluşan çok kısa bölüm ("BİRİNCİ KISIM") sonrakiyle
+/// birleşir. Başlıktan önceki giriş yazısı ilk bölüme katılır. İkiden az
+/// bölüm çıkarsa boş liste döner.
+List<NoteSection> noteSections(String body, [List<NoteHeading>? outline]) {
+  final heads = outline ?? noteOutline(body);
+  final top = heads.any((h) => !h.sub) ? [for (final (i, h) in heads.indexed) if (!h.sub) (i, h)] : [for (final (i, h) in heads.indexed) (i, h)];
+  if (top.length < 2) return const [];
+  final out = <NoteSection>[];
+  String? pendTitle;
+  int? pendOffset, pendHeading;
+  for (var k = 0; k < top.length; k++) {
+    final (hi, h) = top[k];
+    final start = k == 0 ? 0 : h.offset;
+    final end = k + 1 < top.length ? top[k + 1].$2.offset : body.length;
+    final title = pendTitle == null ? h.title : '$pendTitle · ${h.title}';
+    final offset = pendOffset ?? start;
+    final heading = pendHeading ?? hi;
+    // Başlıktan sonra neredeyse yazı yoksa sonraki bölümle birleşir.
+    final rest = body.substring((h.offset + h.title.length).clamp(0, end), end).trim();
+    if (rest.length < 120 && k + 1 < top.length) {
+      pendTitle = title;
+      pendOffset = offset;
+      pendHeading = heading;
+      continue;
+    }
+    out.add(NoteSection(title, body.substring(offset, end).trim(), offset, heading));
+    pendTitle = null;
+    pendOffset = null;
+    pendHeading = null;
+  }
+  return out.length < 2 ? const [] : out;
+}

@@ -219,7 +219,266 @@ class _Canvas extends StatelessWidget {
     SlideKind.question => _question(),
     SlideKind.image => _image(),
     SlideKind.summary => _summary(),
+    SlideKind.timeline => _timeline(),
+    SlideKind.chart => _chart(),
+    SlideKind.conceptMap => _conceptMap(),
+    SlideKind.cycle => _cycle(),
   };
+
+  // ———————————————————————— Görsel slaytlar (şema ve grafik)
+
+  Color _tone(int i) => i.isEven ? t.accent : t.accent2;
+
+  Widget _timeline() {
+    final items = s.stats.take(8).toList();
+    Widget event(int i, SlideStat e, {required bool up, double size = 36}) => Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Text(e.value, style: _titleStyle(size * 1.45, color: _tone(i))),
+            ),
+            const SizedBox(height: 8),
+            _rich(e.label, TextStyle(fontSize: size, height: 1.22, color: t.ink), maxLines: 5, align: TextAlign.center),
+          ],
+        );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        _heading(s.title),
+        Expanded(
+          child: LayoutBuilder(builder: (context, c) {
+            final horizontal = c.maxWidth > c.maxHeight * 1.2;
+            if (!horizontal) {
+              // Dikey: solda çizgi ve noktalar, sağda tarih + olay.
+              return Stack(children: [
+                Positioned(left: 27, top: 10, bottom: 10, child: Container(width: 6, color: t.muted.withValues(alpha: 0.3))),
+                Column(
+                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                  children: [
+                    for (final (i, e) in items.indexed)
+                      Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+                        Container(
+                          width: 60,
+                          height: 60,
+                          decoration: BoxDecoration(color: _tone(i), shape: t.radius == 0 ? BoxShape.rectangle : BoxShape.circle, border: Border.all(color: t.bg, width: 6)),
+                        ),
+                        const SizedBox(width: 30),
+                        SizedBox(
+                          width: 260,
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: Alignment.centerLeft,
+                            child: Text(e.value, style: _titleStyle(54, color: _tone(i))),
+                          ),
+                        ),
+                        const SizedBox(width: 20),
+                        Expanded(child: _rich(e.label, TextStyle(fontSize: items.length > 6 ? 36 : 42, height: 1.25), maxLines: 3)),
+                      ]),
+                  ],
+                ),
+              ]);
+            }
+            final size = items.length > 6 ? 28.0 : (items.length > 4 ? 32.0 : 38.0);
+            // Uzun olay yazısı yarım alana sığmazsa küçülür, taşmaz.
+            Widget fit(Alignment al, Widget child) => LayoutBuilder(
+                  builder: (context, k) => Align(
+                    alignment: al,
+                    child: FittedBox(fit: BoxFit.scaleDown, alignment: al, child: SizedBox(width: k.maxWidth, child: child)),
+                  ),
+                );
+            return Stack(children: [
+              Positioned(
+                left: 0,
+                right: 0,
+                top: c.maxHeight / 2 - 4,
+                child: Container(height: 8, decoration: BoxDecoration(color: t.muted.withValues(alpha: 0.28), borderRadius: BorderRadius.circular(4))),
+              ),
+              Row(children: [
+                for (final (i, e) in items.indexed)
+                  Expanded(
+                    child: Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 10),
+                      child: Column(children: [
+                        Expanded(
+                          child: i.isEven ? fit(Alignment.bottomCenter, event(i, e, up: true, size: size)) : const SizedBox.shrink(),
+                        ),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 18),
+                          child: Container(
+                            width: 46,
+                            height: 46,
+                            decoration: BoxDecoration(color: _tone(i), shape: t.radius == 0 ? BoxShape.rectangle : BoxShape.circle, border: Border.all(color: t.bg, width: 6)),
+                          ),
+                        ),
+                        Expanded(
+                          child: i.isOdd ? fit(Alignment.topCenter, event(i, e, up: false, size: size)) : const SizedBox.shrink(),
+                        ),
+                      ]),
+                    ),
+                  ),
+              ]),
+            ]);
+          }),
+        ),
+      ],
+    );
+  }
+
+  Widget _chart() {
+    final rows = [
+      for (final e in s.stats.take(8))
+        if (statNumber(e.value) case final v?) (e, v),
+    ];
+    final maxV = rows.fold<double>(0, (a, r) => math.max(a, r.$2.abs()));
+    final fs = rows.length > 5 ? 34.0 : 40.0;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        _heading(s.title),
+        if (s.text.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 26),
+            child: _rich(s.text, TextStyle(fontSize: 36, color: t.muted), maxLines: 2),
+          ),
+        Expanded(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+            children: [
+              for (final (i, (e, v)) in rows.indexed)
+                Row(children: [
+                  Expanded(
+                    flex: 30,
+                    child: _rich(e.label.isEmpty ? e.value : e.label, TextStyle(fontSize: fs, height: 1.2), maxLines: 2),
+                  ),
+                  const SizedBox(width: 24),
+                  Expanded(
+                    flex: 70,
+                    child: LayoutBuilder(builder: (context, c) {
+                      final w = maxV <= 0 ? 0.0 : (c.maxWidth - 230) * (v.abs() / maxV);
+                      return Row(children: [
+                        Container(
+                          width: math.max(10, w),
+                          height: rows.length > 5 ? 46 : 62,
+                          decoration: BoxDecoration(
+                            color: _tone(i),
+                            borderRadius: BorderRadiusDirectional.horizontal(end: Radius.circular(t.radius == 0 ? 0 : 14)),
+                          ),
+                        ),
+                        const SizedBox(width: 18),
+                        SizedBox(
+                          width: 210,
+                          child: FittedBox(
+                            fit: BoxFit.scaleDown,
+                            alignment: AlignmentDirectional.centerStart,
+                            child: Text(e.value, style: _titleStyle(fs * 1.15, color: t.ink)),
+                          ),
+                        ),
+                      ]);
+                    }),
+                  ),
+                ]),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+
+  /// "Kavram: ilişki" maddesi → (kavram, ilişki).
+  (String, String) _pair(String p) {
+    final i = p.indexOf(RegExp(r'[:：]'));
+    if (i <= 0 || i > 60) return (p, '');
+    return (p.substring(0, i).trim(), p.substring(i + 1).trim());
+  }
+
+  /// Merkez etrafına dizilen düğümler; [lines] merkeze çizgi, [ring] düğümler arası ok.
+  Widget _radial({required Widget center, required List<Widget> nodes, required double nodeW, bool lines = true, bool ring = false, bool columns = false}) {
+    return LayoutBuilder(builder: (context, c) {
+      final w = c.maxWidth, h = c.maxHeight;
+      final cx = w / 2, cy = h / 2;
+      final rx = math.max(0.0, w / 2 - nodeW / 2 - 10), ry = math.max(0.0, h / 2 - 70);
+      final n = nodes.length;
+      // Sütunlu düzen (kavram haritası, yatay slayt): düğümler merkezin
+      // solunda ve sağında alt alta; merkezle çakışmaz.
+      final left = (n + 1) ~/ 2, right = n - left;
+      final pts = columns
+          ? [
+              for (var i = 0; i < left; i++) Offset(nodeW / 2, h * (i + 0.5) / left),
+              for (var i = 0; i < right; i++) Offset(w - nodeW / 2, h * (i + 0.5) / right),
+            ]
+          : [
+              for (var i = 0; i < n; i++)
+                Offset(cx + rx * math.cos(-math.pi / 2 + 2 * math.pi * i / n), cy + ry * math.sin(-math.pi / 2 + 2 * math.pi * i / n)),
+            ];
+      return Stack(clipBehavior: Clip.none, children: [
+        Positioned.fill(child: CustomPaint(painter: _LinksPainter(center: Offset(cx, cy), nodes: pts, color: t.muted.withValues(alpha: 0.45), lines: lines, ring: ring, rx: rx, ry: ry))),
+        Positioned(left: cx - 230, top: cy - 140, width: 460, height: 280, child: Center(child: center)),
+        for (final (i, p) in pts.indexed)
+          Positioned(
+            left: p.dx - nodeW / 2,
+            top: p.dy - (portrait ? 110 : 80),
+            width: nodeW,
+            height: portrait ? 220 : 160,
+            // Uzun düğüm yazısı kutuya sığmazsa küçülür, taşmaz.
+            child: Center(child: FittedBox(fit: BoxFit.scaleDown, child: SizedBox(width: nodeW, child: nodes[i]))),
+          ),
+      ]);
+    });
+  }
+
+  Widget _conceptMap() {
+    final items = s.points.take(6).toList();
+    final k = portrait ? 1.35 : 1.0;
+    final hub = Container(
+      padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 30),
+      decoration: BoxDecoration(color: t.accent, borderRadius: BorderRadius.circular(t.radius == 0 ? 0 : 999)),
+      child: _rich(s.term.isEmpty ? s.title : s.term, TextStyle(fontFamily: t.titleFont, fontSize: 46, fontWeight: FontWeight.w800, color: t.onAccent(t.accent)),
+          maxLines: 3, align: TextAlign.center),
+    );
+    final nodes = [
+      for (final (i, p) in items.indexed)
+        () {
+          final (a, b) = _pair(p);
+          return _card(
+            padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 18),
+            border: _tone(i + 1),
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              _rich(a, TextStyle(fontFamily: t.titleFont, fontSize: 34 * k, fontWeight: FontWeight.w800, color: t.ink), maxLines: 2, align: TextAlign.center),
+              if (b.isNotEmpty) ...[
+                const SizedBox(height: 4),
+                _rich(b, TextStyle(fontSize: 27 * k, color: t.muted, height: 1.2), maxLines: 3, align: TextAlign.center),
+              ],
+            ]),
+          );
+        }(),
+    ];
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      _heading(s.title == s.term ? '' : s.title, size: 64),
+      Expanded(child: _radial(center: hub, nodes: nodes, nodeW: portrait ? 520 : 440, columns: !portrait)),
+    ]);
+  }
+
+  Widget _cycle() {
+    final items = s.points.take(6).toList();
+    final nodes = [
+      for (final (i, p) in items.indexed)
+        _card(
+          color: _tone(i),
+          padding: const EdgeInsets.symmetric(horizontal: 26, vertical: 18),
+          child: Column(mainAxisSize: MainAxisSize.min, children: [
+            Text('${i + 1}', style: TextStyle(fontFamily: t.titleFont, fontSize: 30, fontWeight: FontWeight.w900, color: t.onAccent(_tone(i)))),
+            _rich(p, TextStyle(fontSize: portrait ? 42 : 32, fontWeight: FontWeight.w700, height: 1.2, color: t.onAccent(_tone(i))), maxLines: 3, align: TextAlign.center),
+          ]),
+        ),
+    ];
+    final hub = Icon(Icons.autorenew_rounded, size: 120, color: t.muted.withValues(alpha: 0.5));
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      _heading(s.title, size: 64),
+      Expanded(child: _radial(center: s.text.isEmpty ? hub : _rich(s.text, TextStyle(fontSize: 36, color: t.muted), maxLines: 4, align: TextAlign.center), nodes: nodes, nodeW: portrait ? 460 : 340, lines: false, ring: true)),
+    ]);
+  }
 
   Widget _cover() {
     final d = view.deck;
@@ -875,6 +1134,59 @@ class _Canvas extends StatelessWidget {
 }
 
 // ———————————————————————— Zemin süslemeleri
+
+/// Kavram haritası çizgileri (merkezden düğümlere) ve döngü okları.
+class _LinksPainter extends CustomPainter {
+  final Offset center;
+  final List<Offset> nodes;
+  final Color color;
+  final bool lines;
+  final bool ring;
+  final double rx, ry;
+  _LinksPainter({required this.center, required this.nodes, required this.color, required this.lines, required this.ring, required this.rx, required this.ry});
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = Paint()
+      ..color = color
+      ..strokeWidth = 6
+      ..style = PaintingStyle.stroke
+      ..strokeCap = StrokeCap.round;
+    if (lines) {
+      for (final n in nodes) {
+        canvas.drawLine(center, n, p);
+      }
+    }
+    if (ring && nodes.length >= 2) {
+      final n = nodes.length;
+      final rect = Rect.fromCenter(center: center, width: rx * 2, height: ry * 2);
+      final step = 2 * math.pi / n;
+      // Düğümlerin arasında, düğüme değmeyen yaylar ve uçlarında ok.
+      final gap = step * 0.28;
+      for (var i = 0; i < n; i++) {
+        final a0 = -math.pi / 2 + step * i + gap;
+        final sweep = step - 2 * gap;
+        canvas.drawArc(rect, a0, sweep, false, p);
+        final a1 = a0 + sweep;
+        final tip = Offset(center.dx + rx * math.cos(a1), center.dy + ry * math.sin(a1));
+        // Teğet yönü (elips üzerinde).
+        final dir = Offset(-rx * math.sin(a1), ry * math.cos(a1));
+        final len = dir.distance == 0 ? 1.0 : dir.distance;
+        final u = Offset(dir.dx / len, dir.dy / len);
+        final nrm = Offset(-u.dy, u.dx);
+        final head = Path()
+          ..moveTo(tip.dx + u.dx * 8, tip.dy + u.dy * 8)
+          ..lineTo(tip.dx - u.dx * 26 + nrm.dx * 16, tip.dy - u.dy * 26 + nrm.dy * 16)
+          ..lineTo(tip.dx - u.dx * 26 - nrm.dx * 16, tip.dy - u.dy * 26 - nrm.dy * 16)
+          ..close();
+        canvas.drawPath(head, Paint()..color = color);
+      }
+    }
+  }
+
+  @override
+  bool shouldRepaint(_LinksPainter o) => o.center != center || o.nodes.length != nodes.length || o.color != color || o.rx != rx || o.ry != ry;
+}
 
 class _DecoPainter extends CustomPainter {
   final SlideTheme t;

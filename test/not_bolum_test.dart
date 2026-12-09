@@ -13,4 +13,15 @@ void main() {
     expect(idx.pageOf('2. Hedefler'), 1);
     expect(idx.rangeOf('2. Hedefler öğrenci üçüncü 3. Özet'), (1, 2));
   });
+
+  test('not bölümlere ayrılır: kısa başlık sonrakiyle birleşir, giriş ilk bölüme katılır', () {
+    final long = 'Bu maddenin uygulanmasında usul ve esaslar yönetmelikle belirlenir ve ilgili kurumlarca yürütülür. ' * 2;
+    final body = 'Resmî Gazete Sayı: 1\nBİRİNCİ KISIM\nGENEL HÜKÜMLER\nMADDE 1 – $long\nİKİNCİ KISIM\nMADDE 5 – $long\nÜÇÜNCÜ KISIM\nMADDE 9 – $long';
+    final s = noteSections(body);
+    expect(s.map((e) => e.title), ['BİRİNCİ KISIM · GENEL HÜKÜMLER', 'İKİNCİ KISIM', 'ÜÇÜNCÜ KISIM']);
+    expect(s.first.body, startsWith('Resmî Gazete'));
+    expect(s[1].body, startsWith('İKİNCİ KISIM'));
+    expect(s.map((e) => e.body).join('\n'), contains('MADDE 9'));
+    expect(noteSections('Tek paragraf, başlık yok.'), isEmpty);
+  });
 }

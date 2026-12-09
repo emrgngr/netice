@@ -39,16 +39,30 @@ enum SlideKind {
   question,
   image,
   summary,
-  end;
+  end,
+
+  /// Görsel slaytlar: zaman çizelgesi (stats: tarih | olay), çubuk grafik
+  /// (stats: sayı | kategori), kavram haritası (term + points), döngü (points).
+  timeline,
+  chart,
+  conceptMap,
+  cycle;
 
   /// Sunucudaki adı.
   String get wire => switch (this) {
         SlideKind.keyFact => 'key_fact',
+        SlideKind.conceptMap => 'concept_map',
         _ => name,
       };
 
-  static SlideKind fromWire(Object? v) =>
-      v == 'key_fact' ? SlideKind.keyFact : SlideKind.values.asNameMap()['$v'] ?? SlideKind.bullets;
+  static SlideKind fromWire(Object? v) => switch (v) {
+        'key_fact' => SlideKind.keyFact,
+        'concept_map' => SlideKind.conceptMap,
+        _ => SlideKind.values.asNameMap()['$v'] ?? SlideKind.bullets,
+      };
+
+  /// Görselleştirme slaytı mı (şema / grafik).
+  bool get visual => this == SlideKind.timeline || this == SlideKind.chart || this == SlideKind.conceptMap || this == SlideKind.cycle;
 
   String get label => switch (this) {
         SlideKind.cover => tr('Kapak'),
@@ -66,6 +80,10 @@ enum SlideKind {
         SlideKind.image => tr('Görsel'),
         SlideKind.summary => tr('Özet'),
         SlideKind.end => tr('Kapanış'),
+        SlideKind.timeline => tr('Zaman çizelgesi'),
+        SlideKind.chart => tr('Grafik'),
+        SlideKind.conceptMap => tr('Kavram haritası'),
+        SlideKind.cycle => tr('Döngü şeması'),
       };
 }
 
@@ -421,13 +439,47 @@ class DeckOptions {
   /// Sunan notları yazılsın mı.
   final bool notes;
   final bool kids;
+
+  /// Akademik ve profesyonel anlatım dili (resmî, nesnel, terimli).
+  final bool academic;
   final String audience;
 
-  const DeckOptions({this.style = DeckStyle.hap, this.count = 12, this.questions = 2, this.notes = true, this.kids = false, this.audience = ''});
+  const DeckOptions({
+    this.style = DeckStyle.hap,
+    this.count = 12,
+    this.questions = 2,
+    this.notes = true,
+    this.kids = false,
+    this.academic = true,
+    this.audience = '',
+  });
 
   static const minCount = 4;
   static const maxCount = 40;
   static const maxQuestions = 10;
+}
+
+/// Grafik için değerin sayısı: "%42", "1.250 TL", "3,5 yıl", "12 000" → 42,
+/// 1250, 3.5, 12000. Sayı yoksa null.
+double? statNumber(String v) {
+  final m = RegExp(r'-?\d[\d.,\s\u00a0\u202f]*').firstMatch(v);
+  if (m == null) return null;
+  var x = m[0]!.trim().replaceAll(RegExp(r'[\s\u00a0\u202f]'), '');
+  x = x.replaceAll(RegExp(r'[.,]$'), '');
+  final dot = x.lastIndexOf('.'), comma = x.lastIndexOf(',');
+  if (dot >= 0 && comma >= 0) {
+    // İkisi de varsa sondaki ondalık ayırıcıdır.
+    final dec = dot > comma ? '.' : ',';
+    final th = dec == '.' ? ',' : '.';
+    x = x.replaceAll(th, '').replaceAll(dec, '.');
+  } else if (dot >= 0 || comma >= 0) {
+    final sep = dot >= 0 ? '.' : ',';
+    final parts = x.split(sep);
+    // "1.250", "12.500.000" binlik; "3,5", "2.75" ondalık.
+    final thousands = parts.length > 2 || (parts.length == 2 && parts[1].length == 3 && parts[0].length <= 3 && parts[0] != '0');
+    x = thousands ? parts.join() : parts.join('.');
+  }
+  return double.tryParse(x);
 }
 
 // ———————————————————————————— İnternetsiz: başlıklardan sunum
@@ -447,6 +499,8 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
   final usedSentences = <String>{};
   // Bölümlerde kullanılmayan bilgiler: sunum hedef sayıya ulaşmazsa ek madde slaytı olur.
   final spare = <(String, List<String>)>[];
+  // Kavram haritası için belgedeki tanımlar (kavram, kısa tanım).
+  final allDefs = <(String, String)>[];
 
   for (final (title, body) in sections) {
     final lines = body.split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty).toList();
@@ -487,7 +541,7 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     // Sayılar (yıl, yüzde, ölçü).
     final stats = <SlideStat>[];
     for (final s in sentences) {
-      if (stats.length >= 4) break;
+      if (stats.length >= 8) break;
       final m = _statNum.firstMatch(s);
       if (m == null || m[1]!.trim().length < 2) continue;
       if (s.length > 180 || _isWarn(s)) continue;
@@ -510,7 +564,7 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     if (top.isNotEmpty && o.style != DeckStyle.ozet && (factPool.isNotEmpty || defs.isEmpty)) {
       fact = factPool.isNotEmpty ? factPool.first : top.firstWhere((s) => !_isWarn(s), orElse: () => top.first);
       usedSentences.add(fact);
-      slides.add(DeckSlide(kind: SlideKind.keyFact, title: tr('Hap bilgi'), text: _highlight(_short(fact, 200), freq), source: title));
+      slides.add(DeckSlide(kind: SlideKind.keyFact, title: o.academic ? tr('Temel bilgi') : tr('Hap bilgi'), text: _highlight(_short(fact, 200), freq), source: title));
     }
     // Özet slaytı: bölümün ana fikri (hap bilgi, yoksa en önemli cümle, yoksa ilk madde).
     final gist = fact ?? factPool.firstOrNull ?? top.firstOrNull;
@@ -519,7 +573,7 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
       slides.add(DeckSlide(kind: SlideKind.definition, term: term, text: _short(def, 260), source: title));
     }
     if (steps.length >= 3) {
-      slides.add(DeckSlide(kind: SlideKind.steps, title: title.isEmpty ? tr('Adım adım') : title, points: [for (final s in steps.take(7)) _short(s, 110)], source: title));
+      slides.add(DeckSlide(kind: SlideKind.steps, title: title.isEmpty ? (o.academic ? tr('Süreç basamakları') : tr('Adım adım')) : title, points: [for (final s in steps.take(7)) _short(s, 110)], source: title));
     }
     final pts = <String>[
       ...bullets.take(6),
@@ -533,26 +587,40 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     if (pts.isNotEmpty && !lonely) {
       slides.add(DeckSlide(
         kind: SlideKind.bullets,
-        title: title.isEmpty ? (o.style == DeckStyle.ozet ? tr('Özet') : tr('Ana fikirler')) : title,
+        title: title.isEmpty ? (o.style == DeckStyle.ozet ? (o.academic ? tr('Genel değerlendirme') : tr('Özet')) : (o.academic ? tr('Temel kavram ve ilkeler') : tr('Ana fikirler'))) : title,
         points: [for (final p in pts.take(6)) _highlight(_short(p, 120), freq)],
         source: title,
       ));
     }
     final sum = gist ?? (pts.isEmpty ? null : stripEmphasis(pts.first));
     if (sum != null) summary.add(_short(sum.replaceFirst(_warnLead, ''), 110));
-    if (stats.length >= 2 && o.style != DeckStyle.ozet) {
-      slides.add(DeckSlide(kind: SlideKind.stats, title: title.isEmpty ? tr('Önemli sayılar') : title, stats: stats, source: title));
+    for (final d in defs) {
+      if (allDefs.length < 6 && !allDefs.any((x) => x.$1 == d.$1)) allDefs.add((d.$1, d.$2));
+    }
+    // Görselleştirme: yıllar zaman çizelgesi, aynı birimli sayılar grafik olur.
+    final years = [
+      for (final x in stats)
+        if (RegExp(r'^(1[0-9]{3}|20[0-9]{2})$').hasMatch(x.value)) x,
+    ]..sort((a, b) => a.value.compareTo(b.value));
+    final unit = _chartUnit(stats);
+    if (years.length >= 3) {
+      slides.add(DeckSlide(kind: SlideKind.timeline, title: title.isEmpty ? (o.academic ? tr('Kronolojik gelişim') : tr('Zaman çizelgesi')) : title, stats: years.take(8).toList(), source: title));
+    } else if (unit != null) {
+      final rows = [for (final x in stats) if (_unitOf(x.value) == unit && statNumber(x.value) != null) x];
+      slides.add(DeckSlide(kind: SlideKind.chart, title: title.isEmpty ? (o.academic ? tr('Sayısal karşılaştırma') : tr('Grafik')) : title, stats: rows.take(8).toList(), source: title));
+    } else if (stats.length >= 2 && o.style != DeckStyle.ozet) {
+      slides.add(DeckSlide(kind: SlideKind.stats, title: title.isEmpty ? (o.academic ? tr('Sayısal veriler') : tr('Önemli sayılar')) : title, stats: stats.take(4).toList(), source: title));
     }
     final w = warn.where((s) => !usedSentences.contains(s)).firstOrNull;
     if (w != null && o.style != DeckStyle.ozet) {
-      slides.add(DeckSlide(kind: SlideKind.remember, title: tr('Unutma!'), text: _highlight(_short(w, 220), freq), source: title));
+      slides.add(DeckSlide(kind: SlideKind.remember, title: o.academic ? tr('Dikkat edilmesi gereken husus') : tr('Unutma!'), text: _highlight(_short(w, 220), freq), source: title));
     }
     // Bölüm başına düşen slayt sayısına göre en değerlileri kalır.
     final keepSection = slides.isNotEmpty && slides.first.kind == SlideKind.section;
     final body0 = keepSection ? slides.sublist(1) : slides;
     final room = math.max(1, perSection - (keepSection ? 1 : 0));
     // Yer azsa önce hap bilgi, uyarı ve tanım kalır; slaytlar belgedeki sırasını korur.
-    const prio = [SlideKind.keyFact, SlideKind.remember, SlideKind.definition, SlideKind.bullets, SlideKind.steps, SlideKind.stats];
+    const prio = [SlideKind.keyFact, SlideKind.timeline, SlideKind.chart, SlideKind.remember, SlideKind.definition, SlideKind.bullets, SlideKind.steps, SlideKind.stats];
     final keep = ([...body0]..sort((x, y) => prio.indexOf(x.kind).compareTo(prio.indexOf(y.kind)))).take(room).toSet();
     out.addAll([if (keepSection) slides.first, for (final x in body0) if (keep.contains(x)) x]);
     final shown = {for (final d in out) ...[d.text, ...d.points].map(stripEmphasis)};
@@ -580,7 +648,7 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
           title,
           DeckSlide(
             kind: SlideKind.bullets,
-            title: title.isEmpty ? tr('Ana fikirler') : title,
+            title: title.isEmpty ? (o.academic ? tr('Temel kavram ve ilkeler') : tr('Ana fikirler')) : title,
             points: [for (final f in chunk) _highlight(f, freq)],
             source: title,
           ),
@@ -602,6 +670,19 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     }
   }
 
+  // Belgede en az üç tanım varsa başa temel kavramların haritası gelir.
+  if (allDefs.length >= 3 && o.style != DeckStyle.tekrar) {
+    out.insert(
+      0,
+      DeckSlide(
+        kind: SlideKind.conceptMap,
+        title: o.academic ? tr('Temel kavramlar ve ilişkileri') : tr('Temel kavramlar'),
+        term: tr('Temel kavramlar'),
+        points: [for (final (term, def) in allDefs) '$term: ${_short(stripEmphasis(def), 60)}'],
+      ),
+    );
+  }
+
   // Bölüm başlıkları bazen içeriği olmadan kalır; arka arkaya gelenler atılır.
   final pruned = <DeckSlide>[];
   for (var i = 0; i < out.length; i++) {
@@ -615,9 +696,25 @@ List<DeckSlide> slidesFromText(String text, {DeckOptions o = const DeckOptions()
     limited.removeLast();
   }
   if (summary.isNotEmpty) {
-    limited.add(DeckSlide(kind: SlideKind.summary, title: tr('Özet'), points: summary.take(7).toList()));
+    limited.add(DeckSlide(kind: SlideKind.summary, title: o.academic ? tr('Sonuç ve genel değerlendirme') : tr('Özet'), points: summary.take(7).toList()));
   }
   return limited;
+}
+
+/// Sayının birimi ("%", "km", "TL"…); birimsiz sayı için boş.
+String _unitOf(String v) => v.replaceAll(RegExp(r'[\d.,\s\-]'), '').toLowerCase();
+
+/// En az üç sayı aynı birimdeyse (ör. hepsi yüzde) grafik birimi; yıllar sayılmaz.
+String? _chartUnit(List<SlideStat> stats) {
+  final count = <String, int>{};
+  for (final x in stats) {
+    if (RegExp(r'^(1[0-9]{3}|20[0-9]{2})$').hasMatch(x.value)) continue;
+    final u = _unitOf(x.value);
+    if (u.isEmpty || u.contains('yıl') || u.contains('yüzyıl')) continue;
+    count[u] = (count[u] ?? 0) + 1;
+  }
+  final best = count.entries.where((e) => e.value >= 3).fold<MapEntry<String, int>?>(null, (a, e) => a == null || e.value > a.value ? e : a);
+  return best?.key;
 }
 
 /// "Dikkat:", "Unutma!" gibi baştaki uyarı sözcüğü (özet satırında gereksiz).
@@ -823,6 +920,7 @@ Map<String, dynamic> deckRequestBody(BankNote note, DeckOptions o, {List<String>
       'questions': o.questions,
       'notes': o.notes,
       if (o.kids) 'audience': 'kids',
+      'tone': o.kids ? 'plain' : (o.academic ? 'academic' : 'plain'),
       if (o.audience.isNotEmpty) 'audience_level': o.audience,
       'lang': L10n.code,
       'note': {
