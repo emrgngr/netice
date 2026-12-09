@@ -276,10 +276,20 @@ def listeye_ekle(yt, durum, anahtar):
     v = durum['videolar'][anahtar]
     if v.get('liste_ogesi'):
         return
-    r = cagir(yt.playlistItems().insert(part='snippet', body={'snippet': {
-        'playlistId': v['liste'],
-        'resourceId': {'kind': 'youtube#video', 'videoId': v['id']}}}))
-    v['liste_ogesi'] = r['id']
+    from googleapiclient.errors import HttpError
+    for i in range(6):
+        try:
+            r = cagir(yt.playlistItems().insert(part='snippet', body={'snippet': {
+                'playlistId': v['liste'],
+                'resourceId': {'kind': 'youtube#video', 'videoId': v['id']}}}))
+            v['liste_ogesi'] = r['id']
+            return
+        except HttpError as e:
+            # Yeni yüklenen video birkaç saniye "bulunamadı" dönebilir; sonraki çalışmada da tamamlanır.
+            if 'videoNotFound' not in str(e):
+                raise
+            time.sleep(20 * (i + 1))
+    print('listeye eklenemedi (sonra denenecek):', anahtar)
 
 
 # ---------------------------------------------------------------- ana akış
