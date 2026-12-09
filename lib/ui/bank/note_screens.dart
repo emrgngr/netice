@@ -3,9 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../bank/bank_models.dart';
 import '../../bank/note_outline.dart';
 import '../../l10n/l10n.dart';
-import '../../main.dart';
 import '../../reports/notes_pdf.dart';
-import '../report_preview_screen.dart';
 import '../theme.dart';
 import '../widgets.dart';
 import 'bank_widgets.dart';
@@ -16,6 +14,7 @@ import 'image_tools.dart';
 import 'note_flow.dart';
 import 'note_original.dart';
 import 'note_refs_editor.dart';
+import 'worksheet_screen.dart';
 
 Color noteColor(NoteKind k) => k == NoteKind.tip ? NColors.amber : NColors.emerald;
 IconData noteIcon(NoteKind k) => k == NoteKind.tip ? Icons.bolt_rounded : Icons.menu_book_rounded;
@@ -539,24 +538,10 @@ class NoteViewScreen extends StatelessWidget {
       );
 }
 
-/// Notlardan çalışma föyü PDF'i.
-Future<void> openNotesPdf(BuildContext context, List<BankNote> notes, {required String title, List<NotesSection>? sections}) {
-  final store = StoreScope.of(context);
-  return ReportPreviewScreen.open(
-    context,
-    title: title,
-    fileName: '${safeFileName(title)}.pdf',
-    build: () => notes.length == 1 && sections == null
-        ? buildNoteDocumentPdf(note: notes.single, school: store.reportSchool, image: bank.imageBytes)
-        : buildNotesPdf(
-      title: title,
-      subtitle: store.reportSchool.name,
-      school: store.reportSchool,
-      sections: sections ?? [NotesSection('', notes)],
-      image: bank.imageBytes,
-    ),
-  );
-}
+/// Notlardan çalışma föyü PDF'i: Çalışma föyü ekranı (bölüm seçimi,
+/// yazı boyutu, görseller, not alanı ve önizleme).
+Future<void> openNotesPdf(BuildContext context, List<BankNote> notes, {required String title, List<NotesSection>? sections}) =>
+    WorksheetScreen.open(context, notes, title: title, sections: sections);
 
 
 /// Aynı belgeden bölünmüş notlarda önceki / sonraki bölüme geçiş.
