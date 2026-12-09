@@ -1166,8 +1166,10 @@ class _QuestionPickerScreenState extends State<QuestionPickerScreen> {
               final q = list[i];
               final on = _sel.contains(q.id);
               return QuestionCard(
+                key: ValueKey(q.id),
                 q: q,
                 used: used[q.id] ?? 0,
+                compact: StoreScope.of(context).bankCompact,
                 selected: on,
                 selecting: true,
                 onTap: () => setState(() => on ? _sel.remove(q.id) : _sel.add(q.id)),

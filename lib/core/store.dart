@@ -96,6 +96,8 @@ class AppStore extends ChangeNotifier {
   bool errorSound = true;
   /// Masaüstünde öğrenci listelerinin görünümü: yan yana kartlar (yatay) ya da alt alta liste (dikey).
   bool studentGrid = true;
+  /// Kütüphane > Sorular görünümü: tam (soru, şıklar, doğru cevap) ya da kısa liste.
+  bool bankCompact = false;
 
   /// Masaüstü sınav listesinin düzeni: 'list' (tarih sırası), 'class' (sınıf sınıf), 'subject' (ders ders).
   String examGrouping = 'list';
@@ -525,6 +527,7 @@ class AppStore extends ChangeNotifier {
         'scanMelody': scanMelody,
         'errorSound': errorSound,
         'studentGrid': studentGrid,
+        if (bankCompact) 'bankCompact': true,
         if (examGrouping != 'list') 'examGrouping': examGrouping,
         if (homeExamView != 'all') 'homeExamView': homeExamView,
         'errorMelody': errorMelody,
@@ -631,6 +634,7 @@ class AppStore extends ChangeNotifier {
     scanMelody = j['scanMelody'] as String? ?? scanMelody;
     errorSound = j['errorSound'] as bool? ?? errorSound;
     studentGrid = j['studentGrid'] as bool? ?? studentGrid;
+    bankCompact = j['bankCompact'] as bool? ?? false;
     examGrouping = j['examGrouping'] as String? ?? examGrouping;
     homeExamView = j['homeExamView'] as String? ?? homeExamView;
     errorMelody = j['errorMelody'] as String? ?? errorMelody;
@@ -841,6 +845,11 @@ class AppStore extends ChangeNotifier {
 
   void setStudentGrid(bool v) {
     studentGrid = v;
+    _changed();
+  }
+
+  void setBankCompact(bool v) {
+    bankCompact = v;
     _changed();
   }
 

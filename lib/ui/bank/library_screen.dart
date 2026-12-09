@@ -23,6 +23,8 @@ import 'import_screens.dart';
 import 'logos_tab.dart';
 import 'note_screens.dart';
 import 'question_editor_screen.dart';
+import 'question_card.dart';
+export 'question_card.dart' show QuestionCard;
 import '../ad_slot.dart';
 import '../../core/ads.dart';
 import '../sheet.dart';
@@ -575,17 +577,39 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
             : ChunkedList(
                 padding: const EdgeInsets.fromLTRB(12, 4, 12, 96),
                 itemCount: list.length,
+                minItemWidth: store.bankCompact ? 420 : 520,
                 top: Padding(
-                  padding: const EdgeInsets.fromLTRB(6, 2, 6, 6),
-                  child: Text(tr('{0} soru listeleniyor', [list.length]),
-                      style: t.textTheme.labelMedium?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.55))),
+                  padding: const EdgeInsets.fromLTRB(6, 2, 0, 8),
+                  child: Row(children: [
+                    Expanded(
+                      child: Text(tr('{0} soru listeleniyor', [list.length]),
+                          style: t.textTheme.labelMedium?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.55))),
+                    ),
+                    SegmentedButton<bool>(
+                      showSelectedIcon: false,
+                      style: const ButtonStyle(visualDensity: VisualDensity.compact, tapTargetSize: MaterialTapTargetSize.shrinkWrap),
+                      segments: [
+                        ButtonSegment(
+                            value: false,
+                            icon: const Icon(Icons.view_agenda_outlined, size: 16),
+                            label: Text(tr('Tam')),
+                            tooltip: tr('Soru, şıklar ve doğru cevap birlikte')),
+                        ButtonSegment(
+                            value: true, icon: const Icon(Icons.view_headline_rounded, size: 16), label: Text(tr('Kısa')), tooltip: tr('Yalnız soru başlığı')),
+                      ],
+                      selected: {store.bankCompact},
+                      onSelectionChanged: (v) => store.setBankCompact(v.first),
+                    ),
+                  ]),
                 ),
                 itemBuilder: (context, i) {
                   final q = list[i];
                   final selected = _sel.contains(q.id);
                   return QuestionCard(
+                    key: ValueKey(q.id),
                     q: q,
                     used: used[q.id] ?? 0,
+                    compact: store.bankCompact,
                     selected: selected,
                     selecting: _sel.isNotEmpty,
                     onTap: () => _sel.isNotEmpty
@@ -633,104 +657,6 @@ class _QuestionsTabState extends State<QuestionsTab> with _BankListener {
               ),
       ),
     ]);
-  }
-}
-
-class QuestionCard extends StatelessWidget {
-  final BankQuestion q;
-  final int used;
-  final bool selected;
-  final bool selecting;
-  final VoidCallback onTap;
-  final VoidCallback? onLongPress;
-  final Widget? trailing;
-  const QuestionCard({
-    super.key,
-    required this.q,
-    this.used = 0,
-    this.selected = false,
-    this.selecting = false,
-    required this.onTap,
-    this.onLongPress,
-    this.trailing,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final t = Theme.of(context);
-    final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
-    final c = difficultyColor(q.difficulty);
-    return Card(
-      margin: const EdgeInsets.only(bottom: 8),
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
-        side: BorderSide(color: selected ? NColors.emerald : Colors.transparent, width: 2),
-      ),
-      clipBehavior: Clip.antiAlias,
-      child: InkWell(
-        onTap: onTap,
-        onLongPress: onLongPress,
-        child: IntrinsicHeight(
-          child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            Container(width: 5, color: c),
-            Expanded(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
-                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  if (selecting)
-                    Padding(
-                      padding: const EdgeInsetsDirectional.only(end: 10, top: 2),
-                      child: SelectCheck(selected),
-                    ),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Row(children: [
-                        Icon(typeIcon(q.type), size: 15, color: muted),
-                        const SizedBox(width: 6),
-                        Expanded(
-                          child: Text(
-                            [q.subject, q.grade, q.topicLabel].where((s) => s.trim().isNotEmpty).toSet().join(' · ').ifEmpty(tr('Konu yazılmamış')),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: t.textTheme.labelMedium?.copyWith(color: muted, fontWeight: FontWeight.w700),
-                          ),
-                        ),
-                        if (q.favorite) const Icon(Icons.star_rounded, size: 16, color: NColors.amber),
-                      ]),
-                      const SizedBox(height: 6),
-                      if (q.text.trim().isNotEmpty)
-                        Text(q.text.trim(), maxLines: 3, overflow: TextOverflow.ellipsis, style: t.textTheme.bodyMedium?.copyWith(height: 1.35)),
-                      if (q.imageId != null)
-                        Padding(
-                          padding: const EdgeInsets.only(top: 6),
-                          child: ClipRRect(
-                            borderRadius: BorderRadius.circular(8),
-                            child: ColoredBox(
-                              color: Colors.white,
-                              child: Align(alignment: AlignmentDirectional.centerStart, child: BankImage(q.imageId, height: q.text.trim().isEmpty ? 110 : 64)),
-                            ),
-                          ),
-                        ),
-                      const SizedBox(height: 8),
-                      Wrap(spacing: 6, runSpacing: 6, children: [
-                        DifficultyPill(q.difficulty),
-                        if (q.type.optical || q.answerText.isNotEmpty)
-                          Pill(q.answerLabel.isEmpty ? tr('Cevap yok') : tr('Cevap: {0}', [q.answerLabel]),
-                              color: q.complete ? NColors.ink : NColors.coral, icon: q.complete ? Icons.check_rounded : Icons.error_outline_rounded),
-                        if (!q.complete && !q.type.optical) Pill(tr('Eksik'), color: NColors.coral, icon: Icons.error_outline_rounded),
-                        if (used > 0) Pill(tr('{0} sınavda', [used]), color: NColors.gray, icon: Icons.history_rounded),
-                        if (q.hasSolution) Pill(tr('Çözümlü'), color: NColors.emerald, icon: Icons.lightbulb_outline_rounded),
-                      ]),
-                    ]),
-                  ),
-                  ?trailing,
-                ]),
-              ),
-            ),
-          ]),
-        ),
-      ),
-    );
   }
 }
 
