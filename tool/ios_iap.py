@@ -143,7 +143,13 @@ def subscription(g, pid, period, level, usd, tl, texts, create):
         if not shot or not shot.get('data'):
             upload('subscriptionAppStoreReviewScreenshots', 'subscription', sid)
     s = call('GET', f'/subscriptions/{sid}')['data']
-    summary(f'- {pid}: **{s["attributes"].get("state")}**')
+    locs = [l['attributes']['locale'] + ':' + str(l['attributes'].get('state')) for l in call('GET', f'/subscriptions/{sid}/subscriptionLocalizations')['data']]
+    pr = call('GET', f'/subscriptions/{sid}/prices?limit=200')['data']
+    shot = call('GET', f'/subscriptions/{sid}/appStoreReviewScreenshot', fatal=False) or {}
+    sd = shot.get('data') or {}
+    av = call('GET', f'/subscriptions/{sid}/subscriptionAvailability', fatal=False) or {}
+    summary(f'- {pid}: **{s["attributes"].get("state")}** · diller {locs} · fiyat {len(pr)} ülke · '
+            f'görsel {(sd.get("attributes") or {}).get("assetDeliveryState")} · satış bölgesi {"var" if av.get("data") else "yok"}')
 
 
 # ---------------------------------------------------------------- tek seferlik
@@ -171,8 +177,8 @@ def consumable(aid, pid, usd, tl, texts, create):
              'relationships': {'inAppPurchase': {'data': {'type': 'inAppPurchases', 'id': iid}},
                                'availableTerritories': {'data': [{'type': 'territories', 'id': t} for t in territories()]}}}},
              fatal=False)
-        sched = v2('GET', f'/inAppPurchases/{iid}/iapPriceSchedule', fatal=False)
-        if not sched or not sched.get('data'):
+        manual = call('GET', f'/inAppPurchasePriceSchedules/{iid}/manualPrices?limit=5', fatal=False)
+        if not manual or not manual.get('data'):
             us = nearest(v2_pages(f'/inAppPurchases/{iid}/pricePoints?filter[territory]=USA&limit=200'), usd)
             tr = nearest(v2_pages(f'/inAppPurchases/{iid}/pricePoints?filter[territory]=TUR&limit=200'), tl)
             call('POST', '/inAppPurchasePriceSchedules', {
@@ -192,7 +198,12 @@ def consumable(aid, pid, usd, tl, texts, create):
         if not shot or not shot.get('data'):
             upload('inAppPurchaseAppStoreReviewScreenshots', 'inAppPurchaseV2', iid)
     p = v2('GET', f'/inAppPurchases/{iid}')['data']
-    summary(f'- {pid}: **{p["attributes"].get("state")}**')
+    locs = [l['attributes']['locale'] + ':' + str(l['attributes'].get('state')) for l in v2('GET', f'/inAppPurchases/{iid}/inAppPurchaseLocalizations')['data']]
+    manual = call('GET', f'/inAppPurchasePriceSchedules/{iid}/manualPrices?limit=5', fatal=False) or {'data': []}
+    shot = v2('GET', f'/inAppPurchases/{iid}/appStoreReviewScreenshot', fatal=False) or {}
+    sd = shot.get('data') or {}
+    summary(f'- {pid}: **{p["attributes"].get("state")}** · diller {locs} · elle fiyat {len(manual["data"])} · '
+            f'görsel {(sd.get("attributes") or {}).get("assetDeliveryState")}')
 
 
 def v2(method, path, body=None, fatal=True):
@@ -221,6 +232,9 @@ def main(mode):
     aid = app_id()
     summary(f'## App Store Pro ürünleri ({mode})')
     g = group(aid, create)
+    if g is not None:
+        gl = [l['attributes']['locale'] + ':' + str(l['attributes'].get('state')) for l in call('GET', f'/subscriptionGroups/{g["id"]}/subscriptionGroupLocalizations')['data']]
+        summary(f'- Grup dilleri: {gl}')
     for pid, kind, period, level, usd, tl, texts in PRODUCTS:
         if kind == 'SUB':
             subscription(g, pid, period, level, usd, tl, texts, create)
