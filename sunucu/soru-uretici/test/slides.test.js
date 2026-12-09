@@ -46,3 +46,35 @@ test("bozuk slaytlar atılır, soru sayısı sınırlanır", () => {
   assert.equal(out.slides[1].answer, 1);
   assert.ok(slidesSchema().properties.slides.items.properties.type.enum.includes("compare"));
 });
+
+test("anlatım dili: varsayılan akademik, istenirse sade, çocukta çocuk dili", () => {
+  const a = parseRequest({ mode: "slides", count: 8, note });
+  assert.equal(a.slides.tone, "academic");
+  assert.match(buildSlidesContent(a).at(-1).text, /formal, academic and professional/);
+  const p = parseRequest({ mode: "slides", count: 8, tone: "plain", note });
+  assert.match(buildSlidesContent(p).at(-1).text, /clear, friendly and plain/);
+  const k = parseRequest({ mode: "slides", count: 8, tone: "academic", audience: "kids", note });
+  assert.doesNotMatch(buildSlidesContent(k).at(-1).text, /formal, academic/);
+});
+
+test("görsel slaytlar: zaman çizelgesi, grafik, kavram haritası, döngü", () => {
+  const r = parseRequest({ mode: "slides", count: 8, questions: 0, note });
+  const base = { title: "T", text: "", term: "", points: [], left: { title: "", points: [] }, right: { title: "", points: [] }, stats: [], choices: [], answer: -1, explanation: "", notes: "", source: "" };
+  const st = (n) => Array.from({ length: n }, (_, i) => ({ value: `${1900 + i}`, label: `olay ${i}` }));
+  const out = cleanSlides(
+    {
+      slides: [
+        { ...base, type: "timeline", stats: st(7) },
+        { ...base, type: "chart", stats: [{ value: "%40", label: "a" }, { value: "%60", label: "b" }] },
+        { ...base, type: "chart", stats: [{ value: "çok", label: "a" }, { value: "az", label: "b" }] },
+        { ...base, type: "concept_map", term: "Hücre", points: ["Zar: sınır", "Çekirdek: yönetim"] },
+        { ...base, type: "cycle", points: ["a", "b"] },
+        { ...base, type: "cycle", points: ["a", "b", "c"] },
+      ],
+    },
+    r,
+  ).slides;
+  assert.deepEqual(out.map((s) => s.type), ["timeline", "chart", "concept_map", "cycle"]);
+  assert.equal(out[0].stats.length, 7);
+  assert.ok(slidesSchema().properties.slides.items.properties.type.enum.includes("concept_map"));
+});

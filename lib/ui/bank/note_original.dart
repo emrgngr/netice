@@ -27,7 +27,11 @@ class NoteBodySwitch extends StatefulWidget {
 
   /// Metin görünümünün rengi (not türünün rengi).
   final Color color;
-  const NoteBodySwitch({super.key, required this.note, required this.color});
+
+  /// Bölüm bölüm okuma: aynı anda yalnız bir bölüm gösterilir; bölümler
+  /// arasında seçici ve önceki/sonraki düğmeleriyle geçilir.
+  final bool bySection;
+  const NoteBodySwitch({super.key, required this.note, required this.color, this.bySection = false});
 
   /// Önizleme araçları için: PDF sayfalarını platformsuz verir.
   static Stream<Uint8List> Function(Uint8List pdf)? debugPages;
@@ -67,6 +71,9 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
   List<GlobalKey> _imageKeys = const [];
   String _outlineOf = '';
   List<NoteHeading> _outline = const [];
+  List<NoteSection> _sections = const [];
+  int _sec = 0;
+  final _top = GlobalKey();
   Future<_DocMap?>? _map;
   String _mapOf = '';
 
@@ -81,6 +88,8 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
     if (b != _outlineOf) {
       _outlineOf = b;
       _outline = noteOutline(b);
+      _sections = noteSections(b, _outline);
+      if (_sec >= _sections.length) _sec = 0;
       _headingKeys = [for (final _ in _outline) GlobalKey()];
     }
     if (_imageKeys.length != widget.note.imageIds.length) _imageKeys = [for (final _ in widget.note.imageIds) GlobalKey()];
@@ -149,11 +158,40 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
     _jump.value = p;
   }
 
+  /// Bölüm bölüm okumada seçili bölüme geç ve başına kaydır.
+  void _pickSection(int i) {
+    setState(() => _sec = i);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final c = _top.currentContext;
+      if (c != null) Scrollable.ensureVisible(c, duration: const Duration(milliseconds: 300), alignment: 0);
+    });
+  }
+
+  /// Bölümün belgedeki sayfaları (bölüm başlığının sayfasından sonraki
+  /// bölümün başladığı sayfaya kadar). Bulunamazsa null.
+  (int, int)? _sectionPages(_DocMap? m, int i) {
+    if (m == null) return null;
+    final hp = m.headingPages;
+    final s = _sections[i];
+    final a = i == 0 ? (m.range?.$1 ?? 0) : (s.heading < hp.length ? hp[s.heading] : null);
+    if (a == null) return null;
+    int? b;
+    if (i + 1 < _sections.length) {
+      final h = _sections[i + 1].heading;
+      b = h < hp.length ? hp[h] : null;
+    } else {
+      b = m.range?.$2 ?? m.pageCount - 1;
+    }
+    if (b == null || b < a) b = a;
+    return (a, b);
+  }
+
   @override
   Widget build(BuildContext context) {
     final n = widget.note;
     final heads = outline;
     final bytes = bank.documentBytes(n.docId);
+    if (widget.bySection && _sections.length >= 2) return _buildSection(n, bytes);
     final text = _NoteText(note: n, color: widget.color, outline: heads, headingKeys: _headingKeys, imageKeys: _imageKeys);
     if (bytes == null) {
       return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -235,6 +273,84 @@ class _NoteBodySwitchState extends State<NoteBodySwitch> {
               ),
           ],
         );
+      },
+    );
+  }
+
+  /// Bölüm bölüm görünüm: seçici + yalnız seçili bölüm (metin ya da sayfaları).
+  Widget _buildSection(BankNote n, Uint8List? bytes) {
+    final sec = _sections[_sec];
+    final part = n.copyWith(body: sec.body, imageIds: const []);
+    final partOutline = noteOutline(sec.body);
+    final text = _NoteText(
+      note: part,
+      color: widget.color,
+      outline: partOutline,
+      headingKeys: [for (final _ in partOutline) GlobalKey()],
+      imageKeys: const [],
+    );
+    final picker = _SectionPicker(
+      key: _top,
+      titles: [for (final s in _sections) s.title],
+      index: _sec,
+      onPick: _pickSection,
+    );
+    final nav = _SectionSteps(titles: [for (final s in _sections) s.title], index: _sec, onPick: _pickSection);
+    if (bytes == null) {
+      return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [picker, text, nav]);
+    }
+    final hasText = n.body.trim().isNotEmpty;
+    final original = _original || !hasText;
+    return FutureBuilder<_DocMap?>(
+      future: _docMap(n),
+      builder: (context, snap) {
+        final range = _sectionPages(snap.data, _sec);
+        final waiting = snap.connectionState != ConnectionState.done;
+        return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          if (hasText)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: SegmentedButton<bool>(
+                  showSelectedIcon: false,
+                  segments: [
+                    ButtonSegment(value: true, icon: Icon(originIcon(n.type)), label: Text(tr('Orijinal belge'))),
+                    ButtonSegment(value: false, icon: const Icon(Icons.notes_rounded), label: Text(tr('Metin'))),
+                  ],
+                  selected: {original},
+                  onSelectionChanged: (v) => setState(() => _original = v.first),
+                ),
+              ),
+            ),
+          picker,
+          if (!original)
+            text
+          else if (waiting)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 24),
+              child: Column(children: [const CircularProgressIndicator(), const SizedBox(height: 10), Text(tr('Sayfalar hazırlanıyor…'))]),
+            )
+          else if (range == null) ...[
+            // Bölümün sayfası bulunamadı: bölümün metni gösterilir.
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: Text(tr('Bu bölümün sayfaları belgede bulunamadı; bölümün metni gösteriliyor.'),
+                  style: TextStyle(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.65), fontSize: 12.5)),
+            ),
+            text,
+          ] else ...[
+            _RangeBar(range: range, pageCount: snap.data!.pageCount, whole: false, onToggle: null),
+            _PdfPages(
+              key: ValueKey('${n.docId}|${range.$1}|${range.$2}'),
+              bytes: _isPdf(bytes) ? bytes : (_ready[n.docId] ?? bytes),
+              title: n.displayTitle,
+              fileName: _pdfName(n),
+              range: range,
+            ),
+          ],
+          nav,
+        ]);
       },
     );
   }
@@ -407,7 +523,9 @@ class _RangeBar extends StatelessWidget {
   final (int, int) range;
   final int pageCount;
   final bool whole;
-  final VoidCallback onToggle;
+
+  /// Verilmezse "Belgenin tamamı" düğmesi gösterilmez.
+  final VoidCallback? onToggle;
   const _RangeBar({required this.range, required this.pageCount, required this.whole, required this.onToggle});
 
   @override
@@ -418,7 +536,7 @@ class _RangeBar extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Container(
-        padding: const EdgeInsetsDirectional.fromSTEB(14, 8, 8, 8),
+        padding: EdgeInsetsDirectional.fromSTEB(14, 8, 8, onToggle == null ? 10 : 8),
         decoration: BoxDecoration(color: NColors.emerald.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(14)),
         child: Row(children: [
           const Icon(Icons.bookmark_rounded, color: NColors.emerald, size: 20),
@@ -429,7 +547,7 @@ class _RangeBar extends StatelessWidget {
               style: t.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.w700),
             ),
           ),
-          TextButton(onPressed: onToggle, child: Text(whole ? tr('Yalnız bu bölüm') : tr('Belgenin tamamı'))),
+          if (onToggle != null) TextButton(onPressed: onToggle, child: Text(whole ? tr('Yalnız bu bölüm') : tr('Belgenin tamamı'))),
         ]),
       ),
     );
@@ -648,5 +766,134 @@ Future<List<Uint8List>> notePageImages(BankNote n, {int max = 6}) async {
     return out;
   } catch (_) {
     return const [];
+  }
+}
+
+/// Bölüm bölüm okumada üstteki seçici: hangi bölümde olunduğu, dokununca
+/// bölüm listesi, yanında önceki / sonraki.
+class _SectionPicker extends StatelessWidget {
+  final List<String> titles;
+  final int index;
+  final ValueChanged<int> onPick;
+  const _SectionPicker({super.key, required this.titles, required this.index, required this.onPick});
+
+  Future<void> _list(BuildContext context) async {
+    final i = await showModalBottomSheet<int>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (ctx) => SafeArea(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(ctx).height * 0.75),
+          child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+              child: Text(tr('Bölümler · {0}', [titles.length]), style: Theme.of(ctx).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+            ),
+            Flexible(
+              child: ListView.builder(
+                shrinkWrap: true,
+                itemCount: titles.length,
+                itemBuilder: (ctx, k) => ListTile(
+                  selected: k == index,
+                  selectedTileColor: NColors.emerald.withValues(alpha: 0.10),
+                  leading: CircleAvatar(
+                    radius: 15,
+                    backgroundColor: k == index ? NColors.nightEmerald : Theme.of(ctx).colorScheme.surfaceContainerHighest,
+                    child: Text('${k + 1}',
+                        style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: k == index ? Colors.white : Theme.of(ctx).colorScheme.onSurface)),
+                  ),
+                  title: Text(titles[k], maxLines: 2, overflow: TextOverflow.ellipsis),
+                  onTap: () => Navigator.pop(ctx, k),
+                ),
+              ),
+            ),
+          ]),
+        ),
+      ),
+    );
+    if (i != null) onPick(i);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: Card(
+        margin: EdgeInsets.zero,
+        clipBehavior: Clip.antiAlias,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: t.colorScheme.outlineVariant.withValues(alpha: 0.6))),
+        child: Row(children: [
+          IconButton(
+            tooltip: tr('Önceki bölüm'),
+            onPressed: index > 0 ? () => onPick(index - 1) : null,
+            icon: const Icon(Icons.chevron_left_rounded),
+          ),
+          Expanded(
+            child: InkWell(
+              borderRadius: BorderRadius.circular(12),
+              onTap: () => _list(context),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 10, horizontal: 4),
+                child: Row(children: [
+                  const Icon(Icons.toc_rounded, color: NColors.emerald),
+                  const SizedBox(width: 10),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(tr('Bölüm {0} / {1}', [index + 1, titles.length]), style: TextStyle(color: muted, fontSize: 12, fontWeight: FontWeight.w600)),
+                      Text(titles[index], maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w800)),
+                    ]),
+                  ),
+                  const Icon(Icons.expand_more_rounded),
+                ]),
+              ),
+            ),
+          ),
+          IconButton(
+            tooltip: tr('Sonraki bölüm'),
+            onPressed: index + 1 < titles.length ? () => onPick(index + 1) : null,
+            icon: const Icon(Icons.chevron_right_rounded),
+          ),
+        ]),
+      ),
+    );
+  }
+}
+
+/// Bölümün sonunda önceki / sonraki bölüm düğmeleri.
+class _SectionSteps extends StatelessWidget {
+  final List<String> titles;
+  final int index;
+  final ValueChanged<int> onPick;
+  const _SectionSteps({required this.titles, required this.index, required this.onPick});
+
+  @override
+  Widget build(BuildContext context) {
+    Widget btn(int i, bool next) => Expanded(
+          child: OutlinedButton(
+            onPressed: () => onPick(i),
+            style: OutlinedButton.styleFrom(padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12)),
+            child: Row(children: [
+              if (!next) const Icon(Icons.chevron_left_rounded),
+              Expanded(
+                child: Column(crossAxisAlignment: next ? CrossAxisAlignment.end : CrossAxisAlignment.start, children: [
+                  Text(next ? tr('Sonraki bölüm') : tr('Önceki bölüm'), style: const TextStyle(fontSize: 12)),
+                  Text(titles[i], maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
+                ]),
+              ),
+              if (next) const Icon(Icons.chevron_right_rounded),
+            ]),
+          ),
+        );
+    return Padding(
+      padding: const EdgeInsets.only(top: 18),
+      child: Row(children: [
+        if (index > 0) btn(index - 1, false) else const Spacer(),
+        const SizedBox(width: 10),
+        if (index + 1 < titles.length) btn(index + 1, true) else const Spacer(),
+      ]),
+    );
   }
 }

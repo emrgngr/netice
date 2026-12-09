@@ -201,7 +201,8 @@ void main() {
         "1326'da Bursa fethedildi ve başkent yapıldı. I. Murat döneminde Edirne alındı, 1363'te başkent oldu. "
         "Yıldırım Bayezid 1402 Ankara Savaşı'nda Timur'a yenildi. Unutma: Fetret Devri 11 yıl sürmüştür.";
     final s = slidesFromText(yazili, o: const DeckOptions(count: 12));
-    final stats = s.firstWhere((d) => d.kind == SlideKind.stats).stats;
+    // Dört yıl zaman çizelgesine dönüşür (sıralı).
+    final stats = s.firstWhere((d) => d.kind == SlideKind.timeline).stats;
     expect([for (final x in stats) x.value], containsAll(['1299', '1326', '1363', '1402']));
     expect(stats.every((x) => !x.label.startsWith("'")), isTrue);
     final all = [for (final d in s) ...[d.text, ...d.points]].map(stripEmphasis).toList();
@@ -218,6 +219,45 @@ void main() {
     expect(p.where((d) => stripEmphasis(d.text).contains('Suyun seçici geçirgen')), hasLength(1));
     // Yer azken de "Unutma!" uyarısı atlanmaz.
     expect(p.any((d) => d.kind == SlideKind.remember), isTrue);
+  });
+
+  test('Grafik sayıları: yüzde, binlik, ondalık', () {
+    expect(statNumber('%42'), 42);
+    expect(statNumber('1.250 TL'), 1250);
+    expect(statNumber('3,5 yıl'), 3.5);
+    expect(statNumber('12 000 km'), 12000);
+    expect(statNumber('2,750.5'), 2750.5);
+    expect(statNumber('çok'), isNull);
+  });
+
+  test('İnternetsiz sunum: akademik dil, kavram haritası, grafik', () {
+    L10n.use('tr');
+    const t = 'NÜFUS\nKentsel nüfus oranı %75 düzeyindedir. Kırsal nüfus oranı %25 olarak ölçülmüştür. '
+        'Genç nüfus oranı %30 civarındadır.\n'
+        'Demografi: Nüfusun yapısını ve değişimini inceleyen bilim dalıdır.\n'
+        'Göç: Bireylerin sürekli ya da geçici olarak yer değiştirmesidir.\n'
+        'Doğurganlık: Bir kadının yaşamı boyunca doğurduğu ortalama çocuk sayısıdır.\n'
+        'Dikkat: Göç ile seyahat birbirine karıştırılmamalıdır.\n';
+    final a = slidesFromText(t, o: const DeckOptions(count: 10));
+    expect(a.first.kind, SlideKind.conceptMap);
+    expect(a.first.points.length, greaterThanOrEqualTo(3));
+    final chart = a.firstWhere((d) => d.kind == SlideKind.chart);
+    expect(chart.stats.map((x) => x.value), containsAll(['%75', '%25', '%30']));
+    expect(a.any((d) => d.title == 'Dikkat edilmesi gereken husus'), isTrue);
+    expect(a.last.title, 'Sonuç ve genel değerlendirme');
+    final plain = slidesFromText(t, o: const DeckOptions(count: 10, academic: false));
+    expect(plain.any((d) => d.title == 'Unutma!'), isTrue);
+    expect(plain.last.title, 'Özet');
+  });
+
+  test('Sunum isteği anlatım dilini taşır; görsel slayt türleri sunucudan okunur', () {
+    final n = BankNote(id: 'n', title: 'T', body: 'x', created: DateTime(2026), updated: DateTime(2026));
+    expect(deckRequestBody(n, const DeckOptions())['tone'], 'academic');
+    expect(deckRequestBody(n, const DeckOptions(academic: false))['tone'], 'plain');
+    expect(deckRequestBody(n, const DeckOptions(kids: true))['tone'], 'plain');
+    expect(SlideKind.fromWire('concept_map'), SlideKind.conceptMap);
+    expect(SlideKind.fromWire('timeline'), SlideKind.timeline);
+    expect(SlideKind.conceptMap.wire, 'concept_map');
   });
 }
 

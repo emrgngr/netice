@@ -19,6 +19,7 @@ import '../../main.dart' show StoreScope;
 import '../../reports/presentation_export.dart';
 import '../bank/image_tools.dart' show pickBankImage;
 import '../bank/note_original.dart' show notePageImages;
+import '../bank/section_select.dart';
 import '../common_exam_ui.dart' show saveOrShareBytes;
 import '../font_settings.dart' show FontPicker, prepareFont;
 import '../pro_screen.dart' show ProBadge, requirePro;
@@ -72,6 +73,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
   double _questions = 2;
   bool _notes = true;
   bool _kids = false;
+  bool _academic = true;
   String _theme = 'ferah';
   final _audience = TextEditingController();
   bool _busy = false;
@@ -82,11 +84,40 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
 
   BankNote get n => widget.note;
 
+  /// Belgenin bölümleri (bölünmüş belgede parçalar, tek notta başlıklar).
+  late final List<(String, BankNote)> _units = _bank.noteUnits(n);
+  late final bool _splitDoc = _bank.docParts(n).length >= 2;
+
+  /// Sunum belgenin tamamından mı, seçilen bölümlerden mi.
+  late bool _whole = !_splitDoc;
+  late Set<int> _sel = {if (_splitDoc) _units.indexWhere((u) => u.$2.id == n.id)}..remove(-1);
+
+  bool get _hasUnits => _units.length >= 2;
+
+  /// Belgenin adı (bölünmüş belgede bölüm adı olmadan).
+  String get _docName => _splitDoc ? (n.docSection?.$1 ?? n.displayTitle) : n.displayTitle;
+
+  List<int> get _chosen => !_hasUnits || _whole ? [for (var i = 0; i < _units.length; i++) i] : ([..._sel]..sort());
+
+  /// Sunumun hazırlanacağı metin: tamamı ya da seçilen bölümler, belge sırasıyla.
+  BankNote get src {
+    if (!_hasUnits) return n;
+    final idx = _chosen;
+    if (idx.length == _units.length) return _splitDoc ? _bank.wholeOf([for (final u in _units) u.$2]) : n;
+    final title = idx.length == 1
+        ? '$_docName · ${_units[idx.first].$1}'
+        : tr('{0} · {1}–{2}. bölümler', [_docName, idx.first + 1, idx.last + 1]);
+    return _bank.joinUnits(n, [for (final i in idx) _units[i].$2], title: title).copyWith(title: title);
+  }
+
   /// Bu belgeye bağlı, çoktan seçmeli bankadaki sorular (internetsiz yolda kontrol sorusu olur).
-  List<BankQuestion> get _noteQuestions => [
-    for (final q in _bank.questions)
-      if (q.noteId == n.id && q.type == QuestionType.multiple && q.correct.length == 1 && q.choices.length >= 2 && q.correct.first < 5) q,
-  ];
+  List<BankQuestion> get _noteQuestions {
+    final ids = _splitDoc ? {for (final i in _chosen) _units[i].$2.id} : {n.id};
+    return [
+      for (final q in _bank.questions)
+        if (ids.contains(q.noteId) && q.type == QuestionType.multiple && q.correct.length == 1 && q.choices.length >= 2 && q.correct.first < 5) q,
+    ];
+  }
 
   @override
   void dispose() {
@@ -96,7 +127,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
 
   /// İnternetsiz ("Başlıklardan") sunum: belgenin başlık ve maddeleri + bankadaki kontrol soruları.
   List<DeckSlide> _offlineSlides(DeckOptions o) {
-    final content = slidesFromText(n.body, o: o);
+    final content = slidesFromText(src.body, o: o);
     // Kontrol soruları: bu belgeden bankaya eklenmiş sorular.
     final qs = _noteQuestions.take(o.questions).toList();
     if (qs.isNotEmpty) {
@@ -121,14 +152,27 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
 
   Future<void> _make() async {
     if (_busy) return;
+    if (_hasUnits && !_whole && _sel.isEmpty) {
+      setState(() => _error = tr('Sunum için en az bir bölüm seçin.'));
+      return;
+    }
     setState(() {
       _busy = true;
       _error = null;
       _offerOffline = false;
     });
-    final o = DeckOptions(style: _style, count: _count.round(), questions: _questions.round(), notes: _notes, kids: _kids, audience: _audience.text.trim());
+    final o = DeckOptions(
+      style: _style,
+      count: _count.round(),
+      questions: _questions.round(),
+      notes: _notes,
+      kids: _kids,
+      academic: _academic && !_kids,
+      audience: _audience.text.trim(),
+    );
+    final src = this.src;
     try {
-      var title = n.displayTitle;
+      var title = src.displayTitle;
       var subtitle = [n.subject, n.grade, n.topic].where((s) => s.trim().isNotEmpty).join(' · ');
       List<DeckSlide> content;
       String? fellBack;
@@ -157,10 +201,10 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
         }
         // Yazısı az olan (taranmış PDF) belgede orijinalin ilk sayfaları da gönderilir;
         // fotoğraf notlarının görselleri generateAiDeck içinde eklenir.
-        final pages = n.body.trim().length < 400 ? await notePageImages(n) : const <Uint8List>[];
+        final pages = src.body.trim().length < 400 ? await notePageImages(n) : const <Uint8List>[];
         if (!mounted) return;
         try {
-          final d = await generateAiDeck(n, o, usage: usage, tier: tier, pageImages: pages);
+          final d = await generateAiDeck(src, o, usage: usage, tier: tier, pageImages: pages);
           if (d.title.isNotEmpty) title = d.title;
           if (d.subtitle.isNotEmpty) subtitle = d.subtitle;
           content = d.slides;
@@ -206,7 +250,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
       if (mounted) {
         setState(() {
           _error = e.message;
-          _offerOffline = _ai && n.body.trim().length >= 40;
+          _offerOffline = _ai && this.src.body.trim().length >= 40;
         });
       }
     } finally {
@@ -270,9 +314,63 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
       );
     }
 
+    Widget scope(bool whole, IconData icon, String title, String sub) {
+      final on = _whole == whole;
+      return Expanded(
+        child: Card(
+          margin: const EdgeInsets.all(4),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(18),
+            side: BorderSide(color: on ? NColors.emerald : t.colorScheme.outlineVariant, width: on ? 2 : 1),
+          ),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(18),
+            onTap: () => setState(() => _whole = whole),
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [
+                  Icon(icon, color: on ? NColors.emerald : muted),
+                  const Spacer(),
+                  if (on) const Icon(Icons.check_circle_rounded, color: NColors.emerald, size: 20),
+                ]),
+                const SizedBox(height: 10),
+                Text(title, style: const TextStyle(fontWeight: FontWeight.w800)),
+                const SizedBox(height: 4),
+                Text(sub, style: TextStyle(fontSize: 12.5, color: muted)),
+              ]),
+            ),
+          ),
+        ),
+      );
+    }
+
     final form = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        if (_hasUnits) ...[
+          head(tr('Sunum neyi kapsasın?')),
+          IntrinsicHeight(
+            child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+              scope(true, Icons.description_outlined, tr('Belgenin tamamı'), tr('{0} bölümün hepsi tek sunumda.', [_units.length])),
+              scope(false, Icons.checklist_rounded, tr('Seçtiğim bölümler'),
+                  _sel.isEmpty ? tr('Bir ya da birkaç bölüm, bir aralık…') : tr('{0} bölüm seçili', [_sel.length])),
+            ]),
+          ),
+          if (!_whole)
+            Padding(
+              padding: const EdgeInsets.only(top: 10),
+              child: SectionSelector(
+                titles: [for (final u in _units) u.$1],
+                details: [for (final u in _units) tr('{0} karakter', [u.$2.body.length])],
+                selected: _sel,
+                onChanged: (s) => setState(() {
+                  _sel = s;
+                  _error = null;
+                }),
+              ),
+            ),
+        ],
         head(tr('Nasıl hazırlansın?')),
         Row(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -313,6 +411,32 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
         Padding(
           padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
           child: Text(_style.hint, style: TextStyle(color: muted, fontSize: 13)),
+        ),
+        head(tr('Anlatım dili')),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          ChoiceChip(
+            avatar: const Icon(Icons.school_outlined, size: 18),
+            label: Text(tr('Akademik ve profesyonel')),
+            selected: _academic && !_kids,
+            onSelected: _kids ? null : (_) => setState(() => _academic = true),
+          ),
+          ChoiceChip(
+            avatar: const Icon(Icons.chat_bubble_outline_rounded, size: 18),
+            label: Text(tr('Sade ve anlaşılır')),
+            selected: !_academic || _kids,
+            onSelected: _kids ? null : (_) => setState(() => _academic = false),
+          ),
+        ]),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(4, 8, 4, 0),
+          child: Text(
+            _kids
+                ? tr('Çocuklara uygun dil açıkken sunum çok sade yazılır.')
+                : _academic
+                ? tr('Resmî, nesnel ve terim yerinde kullanılan bir dil; kanun ve yönetmeliklerde madde numaralarıyla.')
+                : tr('Günlük, kısa ve kolay anlaşılır cümleler.'),
+            style: TextStyle(color: muted, fontSize: 12.5),
+          ),
         ),
         head(tr('Slayt sayısı: {0}', [_count.round()])),
         Slider(
@@ -441,7 +565,7 @@ class _DeckSetupScreenState extends State<DeckSetupScreen> {
                     ListTile(
                       contentPadding: const EdgeInsets.symmetric(horizontal: 4),
                       leading: const Icon(Icons.description_outlined),
-                      title: Text(n.displayTitle, style: const TextStyle(fontWeight: FontWeight.w800)),
+                      title: Text(_hasUnits ? _docName : n.displayTitle, style: const TextStyle(fontWeight: FontWeight.w800)),
                       subtitle: Text(
                         tr('Sunum bu belgenin en önemli yerlerinden hazırlanır: hap bilgiler, tanımlar, karşılaştırmalar, sayılar, uyarılar ve özet.'),
                       ),
@@ -1023,6 +1147,10 @@ IconData slideKindIcon(SlideKind k) => switch (k) {
   SlideKind.image => Icons.image_outlined,
   SlideKind.summary => Icons.checklist_rounded,
   SlideKind.end => Icons.flag_outlined,
+  SlideKind.timeline => Icons.view_timeline_outlined,
+  SlideKind.chart => Icons.bar_chart_rounded,
+  SlideKind.conceptMap => Icons.hub_outlined,
+  SlideKind.cycle => Icons.autorenew_rounded,
 };
 
 // ———————————————————————————— Slayt düzenleme
@@ -1106,8 +1234,9 @@ class _SlideEditScreenState extends State<SlideEditScreen> {
       SlideKind.question,
       SlideKind.image,
       SlideKind.end,
+      SlideKind.chart,
     }.contains(k);
-    final hasPoints = const {SlideKind.bullets, SlideKind.steps, SlideKind.summary, SlideKind.example}.contains(k);
+    final hasPoints = const {SlideKind.bullets, SlideKind.steps, SlideKind.summary, SlideKind.example, SlideKind.conceptMap, SlideKind.cycle}.contains(k);
     final choices = _lines(_choices);
 
     final form = Column(
@@ -1133,15 +1262,27 @@ class _SlideEditScreenState extends State<SlideEditScreen> {
         const SizedBox(height: 12),
         if (hasTitle) field(_title, tr('Başlık')),
         if (k == SlideKind.definition) field(_term, tr('Kavram')),
+        if (k == SlideKind.conceptMap) field(_term, tr('Merkez kavram')),
         if (hasText)
           field(_text, switch (k) {
             SlideKind.question => tr('Soru'),
             SlideKind.definition => tr('Tanım'),
             SlideKind.image => tr('Açıklama'),
+            SlideKind.chart => tr('Grafik açıklaması (ör. ölçü birimi)'),
             SlideKind.cover || SlideKind.section || SlideKind.end => tr('Alt yazı'),
             _ => tr('Metin'),
           }, lines: 3),
-        if (hasPoints) field(_points, k == SlideKind.example ? tr('Çözüm adımları (her satır bir adım)') : tr('Maddeler (her satır bir madde)'), lines: 5),
+        if (hasPoints)
+          field(
+            _points,
+            switch (k) {
+              SlideKind.example => tr('Çözüm adımları (her satır bir adım)'),
+              SlideKind.conceptMap => tr('İlişkili kavramlar (her satır: kavram: ilişki)'),
+              SlideKind.cycle => tr('Evreler (her satır bir evre; sonuncusu ilkine döner)'),
+              _ => tr('Maddeler (her satır bir madde)'),
+            },
+            lines: 5,
+          ),
         if (k == SlideKind.compare) ...[
           field(_lt, tr('Sol sütun başlığı')),
           field(_lp, tr('Sol sütun maddeleri (her satır bir madde)'), lines: 4),
@@ -1149,6 +1290,8 @@ class _SlideEditScreenState extends State<SlideEditScreen> {
           field(_rp, tr('Sağ sütun maddeleri (her satır bir madde)'), lines: 4),
         ],
         if (k == SlideKind.stats) field(_stats, tr('Sayılar (her satır: değer | açıklama)'), lines: 4, hint: '1665 | Robert Hooke hücreyi gözlemledi'),
+        if (k == SlideKind.timeline) field(_stats, tr('Olaylar (her satır: tarih | olay)'), lines: 5, hint: '1665 | Robert Hooke hücreyi gözlemledi'),
+        if (k == SlideKind.chart) field(_stats, tr('Veriler (her satır: sayı | kategori)'), lines: 5, hint: '%42 | Kentsel nüfus'),
         if (k == SlideKind.question) ...[
           field(_choices, tr('Şıklar (her satır bir şık, en çok 5)'), lines: 4),
           if (choices.length >= 2)

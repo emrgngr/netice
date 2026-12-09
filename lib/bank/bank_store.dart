@@ -13,6 +13,7 @@ import 'package:path_provider/path_provider.dart';
 import '../core/json_io.dart';
 import '../core/models.dart';
 import 'bank_models.dart';
+import 'note_outline.dart';
 import 'question_style.dart';
 import 'presentation.dart';
 
@@ -58,6 +59,26 @@ class BankStore extends ChangeNotifier {
   String lastSubject = '';
   String lastGrade = '';
   String lastTopic = '';
+
+  /// Uzun belge kütüphaneye eklenirken bölüm bölüm ayrı notlara mı ayrılsın
+  /// (yoksa tek not olarak mı kalsın). Kullanıcının son seçimi hatırlanır.
+  bool splitDocs = true;
+
+  /// Notlar tek dosya (belgenin tamamı) olarak mı, bölüm bölüm mü okunsun.
+  bool noteWhole = false;
+
+  void setSplitDocs(bool v) {
+    if (splitDocs == v) return;
+    splitDocs = v;
+    save();
+  }
+
+  void setNoteWhole(bool v) {
+    if (noteWhole == v) return;
+    noteWhole = v;
+    notifyListeners();
+    save();
+  }
 
   Directory? _dir;
   bool loaded = false;
@@ -143,6 +164,8 @@ class BankStore extends ChangeNotifier {
         'lastSubject': lastSubject,
         'lastGrade': lastGrade,
         'lastTopic': lastTopic,
+        if (!splitDocs) 'splitDocs': false,
+        if (noteWhole) 'noteWhole': true,
       };
 
   void _apply(Map<String, dynamic> j) {
@@ -160,6 +183,8 @@ class BankStore extends ChangeNotifier {
     lastSubject = j['lastSubject'] as String? ?? '';
     lastGrade = j['lastGrade'] as String? ?? '';
     lastTopic = j['lastTopic'] as String? ?? '';
+    splitDocs = j['splitDocs'] != false;
+    noteWhole = j['noteWhole'] == true;
   }
 
   Future<void>? _saving;
@@ -466,6 +491,50 @@ class BankStore extends ChangeNotifier {
   // ———————————————————————————— Notlar
 
   BankNote? noteById(String? id) => id == null ? null : notes.where((n) => n.id == id).firstOrNull;
+
+  /// Aynı belgeden bölünerek eklenmiş notlar (belge sırasıyla). Not tek
+  /// parçaysa ya da belgesi yoksa yalnız kendisi.
+  List<BankNote> docParts(BankNote n) {
+    final doc = n.docId;
+    if (doc == null) return [n];
+    final parts = notes.where((x) => x.docId == doc && (!x.archived || x.id == n.id)).toList();
+    return parts.length < 2 ? [n] : parts;
+  }
+
+  /// Notun bölümleri, (başlık, not) olarak: bölünmüş belgede her parça bir
+  /// not; tek parça notta başlıklara göre bölümler (geçici, kaydedilmez).
+  /// Bölümü yoksa tek öğe döner. Sunum, çalışma föyü, soru üretme gibi
+  /// "bölüm seç" isteyen her yerde kullanılır.
+  List<(String, BankNote)> noteUnits(BankNote n) {
+    final parts = docParts(n);
+    if (parts.length >= 2) return [for (final p in parts) (p.shortTitle, p)];
+    final secs = noteSections(n.body);
+    if (secs.length < 2) return [(n.shortTitle, n)];
+    return [
+      for (final s in secs) (s.title, n.copyWith(title: '${n.displayTitle} · ${s.title}', body: s.body, imageIds: const [])),
+    ];
+  }
+
+  /// Seçilen bölümleri belge sırasıyla tek not olarak birleştirir (kaydedilmez).
+  BankNote joinUnits(BankNote base, List<BankNote> units, {String? title}) {
+    if (units.length == 1) return units.first;
+    return base.copyWith(
+      title: title ?? base.displayTitle,
+      body: units.map((p) => p.body.trim()).where((b) => b.isNotEmpty).join('\n\n'),
+      imageIds: [for (final p in units) ...p.imageIds],
+    );
+  }
+
+  /// Bölünmüş belgenin bütünü tek not olarak (okuma ve sunum için; kaydedilmez).
+  BankNote wholeOf(List<BankNote> parts) {
+    final first = parts.first;
+    if (parts.length == 1) return first;
+    return first.copyWith(
+      title: first.docSection?.$1 ?? first.source.replaceAll(RegExp(r'\.[^.]+$'), ''),
+      body: parts.map((p) => p.body.trim()).where((b) => b.isNotEmpty).join('\n\n'),
+      imageIds: [for (final p in parts) ...p.imageIds],
+    );
+  }
 
   BankNote newNote({NoteKind kind = NoteKind.summary}) {
     final now = DateTime.now();
