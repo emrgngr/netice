@@ -227,7 +227,67 @@ def v2_pages(path):
     return out
 
 
+def v2call(method, path, body=None, fatal=False):
+    import mac_imza
+    old = mac_imza.API
+    mac_imza.API = old.replace('/v1', '/v2')
+    try:
+        return call(method, path, body, fatal)
+    finally:
+        mac_imza.API = old
+
+
+def group_to_draft(aid):
+    """Abonelik grubunun sürümünü (subscriptionGroupVersion, API 4.4.1) açıp
+    yerelleştirmelerini girer ve iOS taslak gönderimine ekler. Göndermez."""
+    g = group(aid, False)
+    gid = g['id']
+    summary(f'- Grup id {gid}: {g["attributes"]}')
+    vers = None
+    for path in (f'/subscriptionGroups/{gid}/versions', f'/subscriptionGroups/{gid}/subscriptionGroupVersions'):
+        r = call('GET', path, fatal=False)
+        if r is not None:
+            vers = r.get('data') or []
+            summary(f'- {path}: {[(v["id"], v.get("attributes")) for v in vers]}')
+            break
+    ver = next((v for v in (vers or []) if (v.get('attributes') or {}).get('state') in (None, 'PREPARE_FOR_SUBMISSION', 'READY_FOR_REVIEW')), None)
+    if ver is None:
+        r = call('POST', '/subscriptionGroupVersions', {'data': {'type': 'subscriptionGroupVersions',
+                 'relationships': {'subscriptionGroup': {'data': {'type': 'subscriptionGroups', 'id': gid}}}}}, fatal=False)
+        ver = r['data'] if r else None
+        summary(f'- Grup sürümü açıldı: {ver and ver["id"]} {ver and ver.get("attributes")}')
+    if ver is None:
+        return
+    vid = ver['id']
+    have = v2call('GET', f'/subscriptionGroupVersions/{vid}/localizations') or call('GET', f'/subscriptionGroupVersions/{vid}/localizations', fatal=False) or {}
+    locs = {(l.get('attributes') or {}).get('locale') for l in have.get('data', [])}
+    summary(f'- Grup sürümü dilleri: {locs}')
+    for loc in ('tr', 'en-US'):
+        if loc in locs:
+            continue
+        r = v2call('POST', '/subscriptionGroupLocalizations', {'data': {'type': 'subscriptionGroupLocalizations',
+                   'attributes': {'name': 'Netice Pro', 'locale': loc},
+                   'relationships': {'subscriptionGroupVersion': {'data': {'type': 'subscriptionGroupVersions', 'id': vid}}}}})
+        summary(f'  - {loc}: {"eklendi" if r else "eklenemedi"}')
+    subs = call('GET', f'/reviewSubmissions?filter[app]={aid}&filter[platform]=IOS&filter[state]=READY_FOR_REVIEW&include=items&limit=5')
+    for d in subs['data']:
+        summary(f'- Taslak {d["id"]}: {d["attributes"]} · öğe {len(d["relationships"].get("items", {}).get("data", []))}')
+    for inc in subs.get('included', []):
+        rel = {k: (v.get('data') or {}).get('type') for k, v in (inc.get('relationships') or {}).items() if isinstance(v, dict) and v.get('data')}
+        summary(f'  - öğe {inc["id"]} {inc.get("attributes", {}).get("state")} {rel}')
+    if not subs['data']:
+        summary('- Taslak gönderim yok.')
+        return
+    sid = subs['data'][0]['id']
+    r = call('POST', '/reviewSubmissionItems', {'data': {'type': 'reviewSubmissionItems', 'relationships': {
+             'reviewSubmission': {'data': {'type': 'reviewSubmissions', 'id': sid}},
+             'subscriptionGroupVersion': {'data': {'type': 'subscriptionGroupVersions', 'id': vid}}}}}, fatal=False)
+    summary(f'- Grup taslağa {"EKLENDİ" if r else "eklenemedi"}.')
+
+
 def main(mode):
+    if mode == 'grup':
+        return group_to_draft(app_id())
     create = mode == 'olustur'
     aid = app_id()
     summary(f'## App Store Pro ürünleri ({mode})')
