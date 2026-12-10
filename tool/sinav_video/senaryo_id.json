@@ -2,15 +2,26 @@
  "_not": "OTOMATİK ÇEVİRİ (Indonesian): python3 tool/sinav_video/senaryo_cevir.py id. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
   "bolum": "BAB {0}",
-  "kapak_alt": "Pengenalan dan panduan penggunaan",
+  "kapak_alt": "Perkenalan dan panduan penggunaan",
   "kapak_rozet": "15.800+ SOAL ORISINAL",
   "slogan": "Baca. Kerjakan. Lihat hasilnya.",
   "maddeler": [
    "Unduh gratis",
    "Tanpa akun",
-   "Data di perangkatmu"
+   "Datamu di perangkatmu"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Platform besar",
+   "Aplikasi kecil",
+   "Aplikasi asing"
+  ],
+  "kars_not": [
+   "ada",
+   "sebagian",
+   "tidak ada"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Yang mereka punya, kami punya, plus lebih banyak",
+   "maddeler": [
+    "Tryout, net, dan skor",
+    "AI dan soal dari foto",
+    "Semua ujian dalam satu aplikasi",
+    "Tanpa internet dan tanpa akun",
+    "Peringatan mevzuat"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Semua yang ada di aplikasi lain ada di sini, dan masih ada lebih banyak lagi.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1575,14 +1607,6 @@
    "_kaynak": "a07abe9e22",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_cozum_yolu",
-     "baslik": "Jelaskan kesalahanku",
-     "metin": "Pada soal yang kamu jawab salah, kamu bilang \"Jelaskan kesalahanku\". Kecerdasan buatan menjelaskan solusinya langkah demi langkah, mengatakan kenapa pilihanmu salah, dan memberi aturan singkat yang mudah diingat.",
-     "_kaynak": "d639a3da7d"
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1598,6 +1622,67 @@
      "metin": "Rencana mingguan menyusun program belajar tujuh hari sesuai topik lemahmu dan sisa hari menuju ujian. Fitur kecerdasan buatan butuh internet.",
      "ekran_pc": "pc_52_haftalik_plan",
      "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Jalan penyelesaian: mengerjakan soal langkah demi langkah",
+   "_kaynak": "d437d04e0c",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Metode Penyelesaian Netice",
+     "maddeler": [
+      "Pahami, ambil petunjuk, coba, selesaikan",
+      "Periksa pilihan, ingat, perkuat",
+      "Jenis soal dan sorotan kata kunci"
+     ],
+     "metin": "Setiap soal yang tidak bisa kamu kerjakan atau yang kamu jawab salah, buka jalan penyelesaiannya. Metode Penyelesaian Netice membimbingmu dalam tujuh langkah: pahami soal, ambil petunjuk, coba sendiri, selesaikan langkah demi langkah, periksa pilihan jawaban, ingat kembali materinya, dan perkuat dengan soal serupa. Kata kunci seperti kalimat negatif akan disorot.",
+     "_kaynak": "d68056959d"
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "Buntu: beri petunjuk",
+     "maddeler": [
+      "Petunjuk bertahap tanpa membocorkan jawaban",
+      "Dua pilihan salah disingkirkan",
+      "Jawaban temuanmu sendiri lebih awet"
+     ],
+     "metin": "Saat buntu di tes, jangan langsung lihat jawabannya. Kalau kamu minta petunjuk, pertama aplikasi mengingatkan apa yang ditanyakan, lalu info yang dibutuhkan dari materinya, setelah itu menyingkirkan dua pilihan yang salah. Jawaban yang kamu temukan sendiri lebih mudah diingat.",
+     "_kaynak": "0d505936c8"
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "Guru AI",
+     "maddeler": [
+      "Solusi bertahap dan ulasan tiap pilihan",
+      "Jelaskan lebih sederhana atau solusi mendalam",
+      "Jebakan, taktik ujian, soal serupa baru"
+     ],
+     "metin": "Guru AI menjelaskan soal khusus untukmu: setiap langkah, kenapa tiap pilihan benar atau salah, jebakan dalam soal, dan taktik yang menghemat waktu saat ujian. Kalau belum paham, penjelasannya dibuat lebih sederhana; dengan Pro, solusi mendalam menunjukkan cara kedua dan jalan pintasnya.",
+     "_kaynak": "fef5b6e30a"
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Kenapa aku salah?",
+     "maddeler": [
+      "Pilih jenis kesalahan, dapat saran",
+      "Lihat kesalahan tersering",
+      "Penjelasan bisa dibuka lagi tanpa internet"
+     ],
+     "metin": "Setelah setiap kesalahan, pilih penyebabnya: tidak tahu materinya, salah membaca soal, atau bimbang di antara dua pilihan. Buku solusi menunjukkan kesalahan yang paling sering kamu buat dan memberi saran belajar khusus untukmu. Penjelasan tersimpan, dan membukanya lagi tidak memakai jatah.",
+     "_kaynak": "9659bf3e1b"
     }
    ]
   },
@@ -1664,6 +1749,76 @@
      "metin": "Di mana pun kamu bingung, Panduan penggunaan di menu siap membantu. Setiap bagian punya video bersuara; kamu bisa mengunduh dan membagikan videonya, dan mencetak panduannya sebagai PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Kenapa Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Yang mereka punya, kami juga punya",
+     "maddeler": [
+      "Materi dan ringkasan",
+      "Bank soal dan pembahasan",
+      "Tryout berwaktu asli, net dan skor",
+      "AI: Jelaskan salahku",
+      "Soal dari foto",
+      "Pengulangan berjeda dan kartu pintar",
+      "Duel dan liga mingguan",
+      "Tryout seluruh Turki",
+      "Hitung skor",
+      "Game kata dan cara baca"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Apa pun yang kamu cari di aplikasi serupa, ada juga di Netice Sınav: materi pelajaran, bank soal dengan pembahasan, tryout dengan waktu asli, penjelasan jawaban salah lewat AI, soal dari foto, kartu pintar, duel dan liga, tryout seluruh Turki, hitung skor, dan game kata. Semuanya dalam satu aplikasi.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "HANYA DI NETICE SINAV",
+     "baslik": "Kami punya lebih",
+     "maddeler": [
+      "Semua ujian dalam satu aplikasi",
+      "Belajar tanpa internet",
+      "Pakai tanpa buat akun",
+      "Podcast dan soal dari catatanmu",
+      "Peringatan saat mevzuat berubah",
+      "Kemampuan fisik dan latihan wawancara",
+      "Ponsel, tablet, dan komputer",
+      "Menu dalam 15 bahasa",
+      "Terhubung dengan guru",
+      "Versi tanpa iklan harga terjangkau"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Plus, ada hal-hal yang tidak akan kamu temukan di aplikasi lain. Semua ujian di satu tempat, belajar tanpa internet dan tanpa akun. Kamu bisa membuat podcast dan soal dari catatanmu sendiri, dan kamu diberi tahu saat mevzuat berubah. Untuk calon polisi dan militer ada kemampuan fisik dan latihan wawancara. Di ponsel, tablet, komputer, dalam lima belas bahasa; terhubung dengan gurumu dan harganya terjangkau.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

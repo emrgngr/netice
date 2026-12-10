@@ -8,9 +8,20 @@
   "maddeler": [
    "Free download",
    "No account needed",
-   "Data stays on your device"
+   "Your data stays on your device"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Big platforms",
+   "Small apps",
+   "Foreign apps"
+  ],
+  "kars_not": [
+   "yes",
+   "partly",
+   "no"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Everything they have, and more",
+   "maddeler": [
+    "Practice exams, nets and scores",
+    "AI and questions from photos",
+    "All exams in one app",
+    "No internet, no account",
+    "Legislation alerts"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Everything other apps have is right here, and then some.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1575,14 +1607,6 @@
    "_kaynak": "a07abe9e22",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_cozum_yolu",
-     "baslik": "Explain my mistake",
-     "metin": "On a question you got wrong, you say Explain my mistake. The AI walks through the solution step by step, tells you why the option you chose was wrong, and gives you a short rule that's easy to remember.",
-     "_kaynak": "d639a3da7d"
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1598,6 +1622,67 @@
      "metin": "The weekly plan prepares a seven-day study program based on your weak topics and the days left until your exam. AI features need an internet connection.",
      "ekran_pc": "pc_52_haftalik_plan",
      "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Solution path: solving questions step by step",
+   "_kaynak": "d437d04e0c",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Netice Solution Method",
+     "maddeler": [
+      "Understand, get a hint, try, solve",
+      "Review options, recall, reinforce",
+      "Question type and key word highlights"
+     ],
+     "metin": "For every question you can't solve or get wrong, open the solution path. The Netice Solution Method takes you through seven steps: understand the question, get a hint, try it yourself, solve it step by step, review the options, recall the topic, and reinforce it with similar questions. Key words, like a negative question stem, are highlighted.",
+     "_kaynak": "d68056959d"
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "I'm stuck: give me a hint",
+     "maddeler": [
+      "Step-by-step hints without giving the answer",
+      "Two wrong options eliminated",
+      "An answer you find yourself lasts"
+     ],
+     "metin": "When you get stuck on a test, don't just look at the answer. When you ask for a hint, it first reminds you what is being asked, then the knowledge you need from the topic, and then it eliminates two wrong options. The answer you find yourself sticks in your mind.",
+     "_kaynak": "0d505936c8"
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "AI teacher",
+     "maddeler": [
+      "Step-by-step solution and option-by-option review",
+      "Explain simpler, or deep solution",
+      "Trap, exam tactic, new similar question"
+     ],
+     "metin": "The AI teacher explains the question just for you: every step, why each option is right or wrong, the trap in the question, and the tactic that saves you time in the exam. If you don't get it, it explains more simply. With Pro, the deep solution shows you a second method and a shortcut.",
+     "_kaynak": "fef5b6e30a"
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Why did I get it wrong?",
+     "maddeler": [
+      "Pick the mistake type, get advice",
+      "See your most frequent mistake",
+      "Explanations reopen offline"
+     ],
+     "metin": "After every mistake, pick the reason: didn't you know the topic, did you misread the question, or were you torn between two options? The solution notebook shows your most frequent mistake and suggests a study plan just for you. Explanations are saved, and reopening them doesn't use up any credits.",
+     "_kaynak": "9659bf3e1b"
     }
    ]
   },
@@ -1664,6 +1749,76 @@
      "metin": "Wherever you get stuck, the User guide in the menu is right there with you. Every section has a narrated video; you can download and share the videos, and print the guide as a PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Why Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "What they have, we have too",
+     "maddeler": [
+      "Topic lessons and summaries",
+      "Question bank and solutions",
+      "Real-timed practice exams, nets and scores",
+      "AI: Explain my mistake",
+      "Photo question solving",
+      "Spaced repetition and smart flashcards",
+      "Duels and weekly league",
+      "Nationwide practice exams",
+      "Score calculation",
+      "Word games and pronunciation"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Whatever you look for in similar apps, Netice Sınav has it too: topic lessons, a question bank with solutions, timed practice exams like the real thing, AI explanations of your mistakes, photo question solving, smart flashcards, duels and leagues, nationwide practice exams, score calculation and word games. All in one app.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "ONLY IN NETICE SINAV",
+     "baslik": "We have more",
+     "maddeler": [
+      "All exams in one app",
+      "Study offline",
+      "Use without an account",
+      "Podcasts and questions from your notes",
+      "Alerts when legislation changes",
+      "Physical fitness and interview practice",
+      "Phone, tablet and computer",
+      "Menu in 15 languages",
+      "Teacher connection",
+      "Affordable ad-free version"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "And there's even more you won't find in other apps. You study every exam in one place, with no internet and no account. You create podcasts and questions from your own notes, and you get notified when legislation changes. For police and military candidates, there's physical fitness and interview practice. On phone, tablet and computer, in fifteen languages; connected to your teacher and affordably priced.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

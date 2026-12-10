@@ -3,14 +3,25 @@
  "_ui": {
   "bolum": "KAPITEL {0}",
   "kapak_alt": "Vorstellung und Anleitung",
-  "kapak_rozet": "15.800+ ORIGINALFRAGEN",
+  "kapak_rozet": "ÜBER 15.800 EIGENE FRAGEN",
   "slogan": "Lesen. Lösen. Ergebnis sehen.",
   "maddeler": [
    "Kostenlos laden",
    "Kein Konto nötig",
    "Daten auf deinem Gerät"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Große Plattformen",
+   "Kleine Apps",
+   "Ausländische Apps"
+  ],
+  "kars_not": [
+   "ja",
+   "teilweise",
+   "nein"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Was andere haben, haben wir auch – und mehr",
+   "maddeler": [
+    "Probeklausur, Netto und Punkte",
+    "KI und Fragen per Foto",
+    "Alle Prüfungen in einer App",
+    "Ohne Internet und ohne Konto",
+    "Warnung bei Gesetzesänderung"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Alles, was andere Apps können, steckt auch hier drin – und noch mehr.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1575,14 +1607,6 @@
    "_kaynak": "a07abe9e22",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_cozum_yolu",
-     "baslik": "Meinen Fehler erklären",
-     "metin": "Bei einer Frage, die du falsch hattest, tippst du auf „Meinen Fehler erklären“. Die KI erklärt die Lösung Schritt für Schritt, sagt dir, warum deine gewählte Option falsch ist, und gibt dir eine kurze Merkregel.",
-     "_kaynak": "d639a3da7d"
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1598,6 +1622,67 @@
      "metin": "Der Wochenplan erstellt dir ein Lernprogramm für sieben Tage, abgestimmt auf deine schwachen Themen und die Tage bis zur Prüfung. Für die KI-Funktionen brauchst du Internet.",
      "ekran_pc": "pc_52_haftalik_plan",
      "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Lösungsweg: Fragen Schritt für Schritt lösen",
+   "_kaynak": "d437d04e0c",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Netice Lösungsmethode",
+     "maddeler": [
+      "Verstehen, Hinweis, Versuch, Lösung",
+      "Antworten prüfen, auffrischen, festigen",
+      "Fragetyp und Schlüsselwörter markiert"
+     ],
+     "metin": "Öffne bei jeder Frage, die du nicht lösen konntest oder falsch hattest, den Lösungsweg. Die Netice Lösungsmethode führt dich in sieben Schritten: Frage verstehen, Hinweis holen, selbst versuchen, Schritt für Schritt lösen, Antworten prüfen, Thema auffrischen und mit ähnlichen Fragen festigen. Schlüsselwörter wie die verneinte Fragestellung werden hervorgehoben.",
+     "_kaynak": "d68056959d"
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "Ich hänge: Hinweis geben",
+     "maddeler": [
+      "Stufenweise Hinweise ohne Antwort",
+      "Zwei falsche Antworten fallen weg",
+      "Selbst gefunden bleibt im Kopf"
+     ],
+     "metin": "Wenn du im Test hängst, schau nicht gleich die Antwort an. Sagst du „Hinweis geben“, erinnert dich die App erst daran, was gefragt ist, dann an das nötige Wissen aus dem Thema und streicht danach zwei falsche Antworten. Was du selbst findest, bleibt hängen.",
+     "_kaynak": "0d505936c8"
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "KI-Lehrer",
+     "maddeler": [
+      "Lösung Schritt für Schritt, jede Antwort geprüft",
+      "Einfacher erklären oder tiefe Lösung",
+      "Falle, Prüfungstaktik, neue ähnliche Frage"
+     ],
+     "metin": "Die KI-Lehrerin erklärt dir die Frage ganz persönlich: jeden Schritt, warum jede Antwort richtig oder falsch ist, die Falle der Frage und den Trick, der in der Prüfung Zeit spart. Verstehst du es nicht, erklärt sie es einfacher; mit Pro zeigt die tiefe Lösung einen zweiten Weg und die Abkürzung.",
+     "_kaynak": "fef5b6e30a"
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Warum habe ich es falsch gemacht?",
+     "maddeler": [
+      "Fehlerart wählen, Tipp erhalten",
+      "Deinen häufigsten Fehler sehen",
+      "Erklärungen offline erneut öffnen"
+     ],
+     "metin": "Wähle nach jedem Fehler den Grund: Kanntest du das Thema nicht, hast du die Frage falsch gelesen oder warst du zwischen zwei Antworten unsicher? Das Lösungsheft zeigt dir deinen häufigsten Fehler und schlägt dir passenden Lernstoff vor. Die Erklärungen werden gespeichert, und erneutes Öffnen kostet kein Guthaben.",
+     "_kaynak": "9659bf3e1b"
     }
    ]
   },
@@ -1664,6 +1749,76 @@
      "metin": "Wo immer du hängst, ist die Anleitung im Menü an deiner Seite. Jeder Bereich hat ein Video mit Ton; du kannst die Videos herunterladen und teilen und die Anleitung als PDF ausdrucken.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Warum Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Was andere haben, haben wir auch",
+     "maddeler": [
+      "Themenerklärung und Zusammenfassung",
+      "Fragenbank und Lösungen",
+      "Probeklausur in Echtzeit, Netto und Punkte",
+      "KI: Meinen Fehler erklären",
+      "Fragen per Foto lösen",
+      "Wiederholung in Abständen und Lernkarten",
+      "Duell und Wochenliga",
+      "Landesweite Probeklausur",
+      "Punkteberechnung",
+      "Wortspiele und Aussprache"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Was du in ähnlichen Apps suchst, gibt es auch bei Netice Sınav: Themenerklärungen, Fragenbank mit Lösungen, Probeklausuren mit echter Zeit, KI-Erklärung deiner Fehler, Fragen per Foto lösen, Lernkarten, Duelle und Liga, landesweite Probeklausuren, Punkteberechnung und Wortspiele. Alles in einer App.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "NUR BEI NETICE SINAV",
+     "baslik": "Wir bieten mehr",
+     "maddeler": [
+      "Alle Prüfungen in einer App",
+      "Lernen ohne Internet",
+      "Nutzung ohne Konto",
+      "Podcast und Fragen aus eigenen Notizen",
+      "Warnung bei Gesetzesänderung",
+      "Fitnesstest und Gesprächstraining",
+      "Handy, Tablet und Computer",
+      "Menü in 15 Sprachen",
+      "Verbindung zur Lehrkraft",
+      "Günstige werbefreie Version"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Dazu gibt es Dinge, die du in anderen Apps nicht findest. Alle Prüfungen an einem Ort, lernen ohne Internet und ohne Konto. Aus deinen eigenen Notizen machst du Podcasts und Fragen, und bei Gesetzesänderungen wirst du informiert. Für Polizei- und Militäranwärter gibt es körperliche Eignungstests und Vorstellungsgesprächs-Training. Auf Handy, Tablet und Computer, in fünfzehn Sprachen, mit Verbindung zu deiner Lehrkraft und zu fairem Preis.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },
