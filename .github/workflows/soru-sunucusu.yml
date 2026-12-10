@@ -2,7 +2,8 @@
 #
 # Gerekli GitHub secret'ları (Settings > Secrets and variables > Actions):
 #   ANTHROPIC_API_KEY      Claude API anahtarı (console.anthropic.com)
-#   ELEVENLABS_API_KEY     Netice Sınav stüdyo podcast sesi (isteğe bağlı; vars.SINAV_SES_A/B ses kimlikleri)
+#   ELEVENLABS_API_KEY     Netice Sınav stüdyo podcast sesi, konu podcastleri (isteğe bağlı)
+#   GOOGLE_TTS_KEY         Netice Sınav not podcastleri, Google Cloud Text-to-Speech (Chirp 3 HD) API anahtarı (isteğe bağlı)
 #   CLOUDFLARE_API_TOKEN   Cloudflare "Edit Cloudflare Workers" şablonlu API token
 #   CLOUDFLARE_ACCOUNT_ID  Cloudflare hesap kimliği
 # Secret'lar eklenmemişse iş hata vermeden atlanır.
@@ -36,8 +37,7 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-      SES_VOICE_A: ${{ vars.SINAV_SES_A || vars.ELEVENLABS_VOICE_ID }}
-      SES_VOICE_B: ${{ vars.SINAV_SES_B }}
+      GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -83,10 +83,9 @@ jobs:
           set -euo pipefail
           npx wrangler deploy | tee yayin.log
           printf '%s' "$ANTHROPIC_API_KEY" | npx wrangler secret put ANTHROPIC_API_KEY
-          # Netice Sınav stüdyo ses (ElevenLabs): anahtar ve isteğe bağlı ses kimlikleri.
+          # Netice Sınav stüdyo ses: ElevenLabs (konu podcastleri) ve Google (not podcastleri).
           if [ -n "${ELEVENLABS_API_KEY:-}" ]; then printf '%s' "$ELEVENLABS_API_KEY" | npx wrangler secret put ELEVENLABS_API_KEY; fi
-          if [ -n "${SES_VOICE_A:-}" ]; then printf '%s' "$SES_VOICE_A" | npx wrangler secret put SES_VOICE_A; fi
-          if [ -n "${SES_VOICE_B:-}" ]; then printf '%s' "$SES_VOICE_B" | npx wrangler secret put SES_VOICE_B; fi
+          if [ -n "${GOOGLE_TTS_KEY:-}" ]; then printf '%s' "$GOOGLE_TTS_KEY" | npx wrangler secret put GOOGLE_TTS_KEY; fi
           ADRES=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' yayin.log | head -n1 || true)
           echo "Sunucu adresi: $ADRES"
           echo "### Soru sunucusu yayında" >> "$GITHUB_STEP_SUMMARY"

@@ -10,6 +10,8 @@ import '../core/doc_text.dart';
 import '../core/library.dart';
 import '../core/models.dart';
 import '../core/podcast.dart';
+import '../core/studio_voice.dart';
+import '../core/pro.dart';
 import 'note_summary_screen.dart';
 import 'podcast_screen.dart';
 import 'scope.dart';
@@ -64,6 +66,17 @@ class LibraryScreen extends StatelessWidget {
                 ),
               ]),
             ),
+            const SizedBox(height: 12),
+            if (!SinavPro.instance.isPro)
+              const StudioProPromo()
+            else
+              FeatureTile(
+                icon: Icons.mic_external_on_rounded,
+                tint: c.em,
+                title: tr('Stüdyo sesleri'),
+                text: tr('{0} profesyonel ses arasından anlatanı ve soranı seç, her sesi dinle.', [StudioCatalog.all.length]),
+                onTap: () => showStudioVoicePicker(context, null),
+              ),
             if (lib.episodes.isNotEmpty) ...[
               SectionTitle(tr('Podcastlerim'), action: '${lib.episodes.length}'),
               for (final e in lib.episodes) ...[_EpisodeCard(e), const SizedBox(height: 8)],
