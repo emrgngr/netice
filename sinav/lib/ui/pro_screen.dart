@@ -34,7 +34,7 @@ class ProScreen extends StatelessWidget {
                 Text(active != null ? tr('Pro açık: {0}', [active.title]) : tr('Reklamsız çalış, yapay zekâdan daha çok yararlan'),
                     style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w900, height: 1.25)),
                 const SizedBox(height: 6),
-                Text(tr('Sorular, özetler, denemeler ve tüm bölümler herkese ücretsiz. Pro reklamları kaldırır ve yapay zekâ hakkını artırır.'),
+                Text(tr('Sorular, özetler, denemeler ve tüm bölümler herkese ücretsiz. Pro reklamları kaldırır, yapay zekâ hakkını artırır ve podcastlerini profesyonel stüdyo sesiyle dinletir.'),
                     style: const TextStyle(color: Colors.white, height: 1.45)),
               ]),
             ),

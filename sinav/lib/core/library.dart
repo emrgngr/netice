@@ -7,6 +7,7 @@ import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'podcast.dart';
+import 'studio_voice.dart';
 import '../l10n/l10n.dart';
 
 /// Kütüphaneye eklenen ders notu.
@@ -106,6 +107,20 @@ class Library extends ChangeNotifier {
   /// Seçilen sesler (cihazın ses adları; boşsa en iyi ses otomatik seçilir).
   String voiceA = '', voiceB = '';
 
+  /// Seçilen stüdyo sesleri: aile adı + A/B → katalog anahtarı (boşsa varsayılan).
+  final Map<String, String> studioVoices = {};
+
+  /// Ailenin anlatan ([second] false) ya da soran sesi.
+  String studioVoice(StudioEngine e, bool second) {
+    final k = studioVoices['${e.name}${second ? 'B' : 'A'}'];
+    return k != null && StudioCatalog.all.any((v) => v.key == k && v.engine == e) ? k : StudioCatalog.defaultKey(e, second);
+  }
+
+  void setStudioVoice(StudioEngine e, bool second, String key) {
+    studioVoices['${e.name}${second ? 'B' : 'A'}'] = key;
+    _changed();
+  }
+
   bool _loaded = false;
   Timer? _save;
 
@@ -153,6 +168,9 @@ class Library extends ChangeNotifier {
       podcastAi = j['podYz'] != false;
       voiceA = '${j['sesA'] ?? ''}';
       voiceB = '${j['sesB'] ?? ''}';
+      studioVoices
+        ..clear()
+        ..addAll({for (final e in ((j['studyoSes'] as Map?) ?? const {}).entries) '${e.key}': '${e.value}'});
       notifyListeners();
     } catch (_) {}
   }
@@ -174,6 +192,7 @@ class Library extends ChangeNotifier {
           'podYz': podcastAi,
           'sesA': voiceA,
           'sesB': voiceB,
+          'studyoSes': studioVoices,
         }));
       } catch (_) {}
     });
