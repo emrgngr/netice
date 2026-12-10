@@ -28,6 +28,32 @@ jobs:
           done
           echo "== hesaptaki sesler"
           curl -sf "${h[@]}" "https://api.elevenlabs.io/v2/voices?page_size=100" | jq -r '.voices[] | [.voice_id, .name, .category, (.labels.gender//""), (.labels.accent//"")] | @tsv'
+      - name: Seçilen Türkçe sesleri hesaba ekle
+        env:
+          KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          while IFS=$'\t' read -r id owner name; do
+            kod=$(curl -s -o r.json -w '%{http_code}' -X POST "https://api.elevenlabs.io/v1/voices/add/$owner/$id" \
+              -H "xi-api-key: $KEY" -H 'content-type: application/json' --data "{\"new_name\": \"Netice $name\"}")
+            echo "$id $name -> $kod $(head -c 200 r.json)"
+          done < <(sed "s/^ *//" <<'LISTE'
+          oPC5I9GKjMReiaM29gjY	991994d44c6bfe4b3978666d09e5539d22ad7a82e1ffc137334d524a61057e0f	Gökçe
+          PdYVUd1CAGSXsTvZZTNn	ad50827bd49bc3cf8315f998cdbf2e71885fde967ff265f582df732f3eef6d71	Mia
+          NNn9dv8zq2kUo7d3JSGG	4a68d66d548b34cf224b53d26837793e4fd7c40adb81021f8dc125485f08cc6f	Derya
+          xyqF3vGMQlPk3e7yA4DI	ad50827bd49bc3cf8315f998cdbf2e71885fde967ff265f582df732f3eef6d71	Ahu
+          mBUB5zYuPwfVE6DTcEjf	bac6bcf16a4ccb378beba838d896fb9fd0cae917927729afe0114c420a25aac0	Eda
+          5RqXmIU9ikjifeWoXHMG	0f2c64cfbcb60fd9b265cd6faa4640a8e9fe33097fce0f8470420c006b88058e	Ayça
+          J17lijyP1BHYcM7ld0Rg	45e18645fdd8c38109528a09c7034b0f941e463b16f66434a6404ba1376ec95b	Adam
+          IuRRIAcbQK5AQk1XevPj	3c5f8ec5e254c2b5c218004fd69e258afd3afcd5a454c10b35558677050270c8	Doğa
+          7VqWGAWwo2HMrylfKrcm	498dee577b9474794f17e268c852cb80fb7ae61d43ab43034a98c055ab3e30f3	Fatih
+          DpEiQMnL9WxMsymCsjPY	038589976f0333b3b44cc6c6e3916bb5805f7ebb6e70cdb2f690622c958f54d1	Emrullah
+          5nr6ATQepuidiLb6OT3B	b1b6a09377af17c20b71232c750d0f5df27e2e5dc69dc58a501f87596556d541	Ozan
+          Q2IX97JeHBY3vNGzgM5s	a28ab06fdab535f13936bb656cf22f7710ef9ccc6e8ae33601d46c244cbcdf36	Cavit
+          LISTE
+          )
+          echo "== kısa deneme (Adam)"
+          curl -s -o d.mp3 -w '%{http_code} ' -X POST "https://api.elevenlabs.io/v1/text-to-speech/J17lijyP1BHYcM7ld0Rg?output_format=mp3_44100_128" \
+            -H "xi-api-key: $KEY" -H 'content-type: application/json' --data '{"text":"Merhaba.","model_id":"eleven_multilingual_v2"}'; ls -la d.mp3; file d.mp3 || true
       - uses: actions/upload-artifact@v4
         with:
           name: ses-katalog
