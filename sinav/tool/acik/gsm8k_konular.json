@@ -1,0 +1,233 @@
+{
+ "gsm_short": {
+  "minutes": 5,
+  "summary": [
+   [
+    "About this set",
+    "These problems come from GSM8K, an open (MIT-licensed) collection of grade-school math word problems. They train the arithmetic reasoning tested in SAT/ACT Math, GRE/GMAT Quant, GED and CAT."
+   ],
+   [
+    "One or two steps",
+    "Most problems here need one operation after a careful reading: add, subtract, multiply or divide. The challenge is choosing the operation, not the arithmetic."
+   ],
+   [
+    "Key words",
+    "\"Each\", \"per\" and \"times\" point to multiplication; \"split\", \"shared equally\" and \"per person\" to division; \"more than\" and \"fewer than\" compare two amounts."
+   ],
+   [
+    "Units",
+    "Keep units with every number (dollars, minutes, kilograms). Convert before you calculate when units differ."
+   ],
+   [
+    "Checking",
+    "Estimate before calculating. If your answer is far from the estimate, re-read the question."
+   ],
+   [
+    "Distractors",
+    "Wrong options often equal an intermediate result (a number you calculate on the way) or a value off by one step. Make sure you answered the final question."
+   ],
+   [
+    "Exam tip",
+    "Write the one-line equation before calculating: it prevents choosing an operation by guesswork."
+   ]
+  ],
+  "mustKnow": [
+   "Identify the unknown before computing.",
+   "\"Half as many\" = divide by 2; \"twice as many\" = multiply by 2.",
+   "Per/each = multiplication or division.",
+   "Convert units before calculating.",
+   "An intermediate result is a common wrong option.",
+   "Estimate, then compare.",
+   "Money problems: keep two decimal places.",
+   "Read the last sentence of the problem twice."
+  ],
+  "haps": [
+   {
+    "f": "What is the first thing to do with a word problem?",
+    "b": "Find exactly what is being asked (the unknown) and underline the numbers you will need.",
+    "hot": true,
+    "id": "h_gsm_short_1"
+   },
+   {
+    "f": "How do you turn \"half as many\" into math?",
+    "b": "Divide the original amount by 2.",
+    "id": "h_gsm_short_2"
+   },
+   {
+    "f": "\"Altogether\", \"in total\", \"combined\" usually signal…",
+    "b": "Addition of all the parts.",
+    "id": "h_gsm_short_3"
+   },
+   {
+    "f": "How do you convert minutes to hours?",
+    "b": "Divide by 60 (e.g. 45 min = 0.75 h).",
+    "id": "h_gsm_short_4"
+   },
+   {
+    "f": "What is a quick check for your final answer?",
+    "b": "Estimate first, then compare; also check units and whether the size of the answer makes sense.",
+    "hot": true,
+    "id": "h_gsm_short_5"
+   },
+   {
+    "f": "A price rises by 20% then falls by 20%. Is it back to the start?",
+    "b": "No: 1.2 × 0.8 = 0.96, so it ends 4% lower.",
+    "id": "h_gsm_short_6"
+   }
+  ]
+ },
+ "gsm_medium": {
+  "minutes": 6,
+  "summary": [
+   [
+    "Three-step problems",
+    "These problems chain three operations. Plan the chain first: what do you need to know before you can find the answer?"
+   ],
+   [
+    "Work backwards",
+    "Start from the question: to find the total cost you need the number of items and the price per item; find each of these in turn."
+   ],
+   [
+    "Rates",
+    "Distance = speed × time; earnings = hourly rate × hours; total = unit price × quantity."
+   ],
+   [
+    "Percentages",
+    "x% of A = A × x/100. A discount of x% leaves (100 − x)% of the price."
+   ],
+   [
+    "Fractions of a group",
+    "\"A third of the remaining\" applies to what is left after the previous step, not to the original total."
+   ],
+   [
+    "Distractors",
+    "Options include results of the first or second step. Check that your last calculation answers the question asked."
+   ],
+   [
+    "Exam tip",
+    "Label each intermediate result in words (\"cost of shirts = 45\") so you do not lose track."
+   ]
+  ],
+  "mustKnow": [
+   "Plan the chain of steps before calculating.",
+   "Work backwards from the question.",
+   "Distance = speed × time.",
+   "Percent of a quantity: multiply by x/100.",
+   "\"Of the remaining\" refers to what is left, not the original.",
+   "Label intermediate results.",
+   "Check units at every step.",
+   "The final step answers the exact question asked."
+  ],
+  "haps": [
+   {
+    "f": "What is the first thing to do with a word problem?",
+    "b": "Find exactly what is being asked (the unknown) and underline the numbers you will need.",
+    "hot": true,
+    "id": "h_gsm_medium_1"
+   },
+   {
+    "f": "How do you turn \"half as many\" into math?",
+    "b": "Divide the original amount by 2.",
+    "id": "h_gsm_medium_2"
+   },
+   {
+    "f": "\"Altogether\", \"in total\", \"combined\" usually signal…",
+    "b": "Addition of all the parts.",
+    "id": "h_gsm_medium_3"
+   },
+   {
+    "f": "How do you convert minutes to hours?",
+    "b": "Divide by 60 (e.g. 45 min = 0.75 h).",
+    "id": "h_gsm_medium_4"
+   },
+   {
+    "f": "What is a quick check for your final answer?",
+    "b": "Estimate first, then compare; also check units and whether the size of the answer makes sense.",
+    "hot": true,
+    "id": "h_gsm_medium_5"
+   },
+   {
+    "f": "A price rises by 20% then falls by 20%. Is it back to the start?",
+    "b": "No: 1.2 × 0.8 = 0.96, so it ends 4% lower.",
+    "id": "h_gsm_medium_6"
+   }
+  ]
+ },
+ "gsm_long": {
+  "minutes": 8,
+  "summary": [
+   [
+    "Multi-step problems",
+    "These problems need four or more operations. They test organisation: you must keep several intermediate quantities in order."
+   ],
+   [
+    "Make a table",
+    "When there are several people, days or items, a small table (name, quantity, price) keeps the data organised."
+   ],
+   [
+    "Total and remainder",
+    "Many long problems ask how much is left: total available − total used. Find both totals separately first."
+   ],
+   [
+    "Averages",
+    "Average = sum ÷ number of values. To find a missing value, use: missing = target average × count − sum of known values."
+   ],
+   [
+    "Ratios",
+    "If A:B = 2:3 and the total is 40, one share = 40 ÷ 5 = 8, so A = 16 and B = 24."
+   ],
+   [
+    "Distractors",
+    "With many steps there are many tempting intermediate results among the options. Re-read the final question before choosing."
+   ],
+   [
+    "Exam tip",
+    "If a problem takes longer than about two minutes in a timed test, mark it and return later; long chains are where arithmetic slips happen."
+   ]
+  ],
+  "mustKnow": [
+   "Organise data in a small table.",
+   "Remaining = total − used.",
+   "Average = sum ÷ count.",
+   "Missing value = average × count − known sum.",
+   "Ratio shares: divide the total by the sum of the ratio parts.",
+   "Keep every intermediate result labelled.",
+   "Re-read the final question before choosing.",
+   "Estimate to catch arithmetic slips."
+  ],
+  "haps": [
+   {
+    "f": "What is the first thing to do with a word problem?",
+    "b": "Find exactly what is being asked (the unknown) and underline the numbers you will need.",
+    "hot": true,
+    "id": "h_gsm_long_1"
+   },
+   {
+    "f": "How do you turn \"half as many\" into math?",
+    "b": "Divide the original amount by 2.",
+    "id": "h_gsm_long_2"
+   },
+   {
+    "f": "\"Altogether\", \"in total\", \"combined\" usually signal…",
+    "b": "Addition of all the parts.",
+    "id": "h_gsm_long_3"
+   },
+   {
+    "f": "How do you convert minutes to hours?",
+    "b": "Divide by 60 (e.g. 45 min = 0.75 h).",
+    "id": "h_gsm_long_4"
+   },
+   {
+    "f": "What is a quick check for your final answer?",
+    "b": "Estimate first, then compare; also check units and whether the size of the answer makes sense.",
+    "hot": true,
+    "id": "h_gsm_long_5"
+   },
+   {
+    "f": "A price rises by 20% then falls by 20%. Is it back to the start?",
+    "b": "No: 1.2 × 0.8 = 0.96, so it ends 4% lower.",
+    "id": "h_gsm_long_6"
+   }
+  ]
+ }
+}

@@ -63,6 +63,7 @@ import 'felsefe.g.dart';
 import 'gmat.g.dart';
 import 'gorsel_sanatlar.g.dart';
 import 'gre_verbal.g.dart';
+import 'gsm8k.g.dart';
 import 'gurcuce.g.dart';
 import 'ielts.g.dart';
 import 'ihl_meslek.g.dart';
@@ -149,6 +150,7 @@ const allSubjects = <Subject>[
   subject_gmat,
   subject_gorsel_sanatlar,
   subject_gre_verbal,
+  subject_gsm8k,
   subject_gurcuce,
   subject_ielts,
   subject_ihl_meslek,
