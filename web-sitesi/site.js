@@ -135,3 +135,63 @@
     });
   }).catch(function () {});
 })();
+
+// Meta (Facebook/Instagram) pikseli: reklamların ölçümü için. Ziyaretçi alttaki
+// çerez kutusunda "Kabul et" demeden piksel hiç yüklenmez (KVKK ve AB kuralları).
+// Mağaza rozetine tıklama "Lead", e-posta/WhatsApp tıklaması "Contact" olarak sayılır.
+// META_PIKSEL boşsa hiçbir şey yapılmaz ve kutu görünmez.
+(function () {
+  var META_PIKSEL = '2096436494340054';
+  var ANAHTAR = 'netice_cerez_meta';
+  var kutu = document.getElementById('cerez');
+  if (!META_PIKSEL) return;
+  // Sonuç sayfasının adresinde (# sonrası) şifreli öğrenci sonucu var: orada piksel asla çalışmaz.
+  if (/\/sonuc(\.html)?$/.test(location.pathname)) return;
+  var yuklendi = false;
+  function yukle() {
+    if (yuklendi) return; yuklendi = true;
+    /* Meta'nın resmî piksel yükleyicisi */
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    window.fbq('init', META_PIKSEL);
+    window.fbq('track', 'PageView');
+    var yol = location.pathname.replace(/^\/[a-z]{2}\//, '/');
+    if (/ozellikler/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'Netice Pro fiyatlar', content_category: 'netice' });
+    else if (/sinav(\.html)?$/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'Netice Sınav', content_category: 'sinav' });
+    else if (/indir/.test(yol)) window.fbq('track', 'ViewContent', { content_name: 'İndir', content_category: 'netice' });
+  }
+  function magaza(h) {
+    if (/apps\.apple\.com/.test(h)) return 'App Store';
+    if (/play\.google\.com/.test(h)) return 'Google Play';
+    if (/apps\.microsoft\.com|microsoft\.com\/store/.test(h)) return 'Microsoft Store';
+    return '';
+  }
+  document.addEventListener('click', function (e) {
+    if (!yuklendi || !window.fbq) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.href, m = magaza(h);
+    if (m) window.fbq('track', 'Lead', { content_name: m });
+    else if (/^mailto:|wa\.me\//.test(h)) window.fbq('track', 'Contact');
+  }, true);
+  var secim = null;
+  try { secim = localStorage.getItem(ANAHTAR); } catch (e) {}
+  if (secim === 'evet') yukle();
+  function goster() { if (kutu) kutu.hidden = false; }
+  if (!secim) goster();
+  if (kutu) {
+    var sakla = function (d) { try { localStorage.setItem(ANAHTAR, d); } catch (e) {} kutu.hidden = true; };
+    var ok = kutu.querySelector('[data-cerez="evet"]'), no = kutu.querySelector('[data-cerez="hayir"]');
+    if (ok) ok.addEventListener('click', function () { sakla('evet'); yukle(); });
+    if (no) no.addEventListener('click', function () {
+      sakla('hayir');
+      if (yuklendi) location.reload(); // önceden kabul edilmişse pikseli bu sayfada da durdur
+    });
+  }
+  document.querySelectorAll('[data-cerez-ayar]').forEach(function (b) {
+    b.addEventListener('click', function (e) { e.preventDefault(); goster(); });
+  });
+})();
