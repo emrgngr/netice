@@ -3,14 +3,25 @@
  "_ui": {
   "bolum": "CAPITOLO {0}",
   "kapak_alt": "Presentazione e guida all'uso",
-  "kapak_rozet": "15.800+ DOMANDE ORIGINALI",
-  "slogan": "Leggi. Risolvi. Guarda il risultato.",
+  "kapak_rozet": "OLTRE 15.800 DOMANDE ORIGINALI",
+  "slogan": "Leggi. Risolvi. Vedi il risultato.",
   "maddeler": [
    "Scarica gratis",
-   "Nessun account",
-   "Dati sul tuo dispositivo"
+   "Nessun account richiesto",
+   "I tuoi dati restano sul dispositivo"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Grandi piattaforme",
+   "Piccole app",
+   "App straniere"
+  ],
+  "kars_not": [
+   "sì",
+   "in parte",
+   "no"
+  ],
+  "_kaynak": "9d440111eb"
  },
  "kisa": [
   {
@@ -204,6 +215,27 @@
     }
    ],
    "_kaynak": "33db14b51d"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Quello che hanno loro, ce l'abbiamo anche noi, e di più",
+   "maddeler": [
+    "Simulazioni, net e punteggio",
+    "IA e domande da foto",
+    "Tutti gli esami in un'unica app",
+    "Senza internet e senza account",
+    "Avviso sulla normativa"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Tutto ciò che trovi nelle altre app c'è anche qui, e anche di più.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -1575,14 +1607,6 @@
    "_kaynak": "a07abe9e22",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_cozum_yolu",
-     "baslik": "Spiega il mio errore",
-     "metin": "Quando sbagli una domanda, scegli Spiega il mio errore. L'intelligenza artificiale spiega la soluzione passo dopo passo, ti dice perché l'opzione scelta è sbagliata e ti dà una breve regola facile da ricordare.",
-     "_kaynak": "d639a3da7d"
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1598,6 +1622,67 @@
      "metin": "Il piano settimanale prepara un programma di studio di sette giorni in base ai tuoi argomenti deboli e ai giorni che mancano all'esame. Per le funzioni di intelligenza artificiale serve internet.",
      "ekran_pc": "pc_52_haftalik_plan",
      "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Percorso di soluzione: risolvere le domande passo passo",
+   "_kaynak": "d437d04e0c",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Metodo di Soluzione Netice",
+     "maddeler": [
+      "Capisci, indizio, prova, risolvi",
+      "Analizza le opzioni, ripassa, consolida",
+      "Tipo di domanda e parole chiave evidenziate"
+     ],
+     "metin": "Per ogni domanda che non riesci a risolvere o che sbagli, apri il percorso di soluzione. Il Metodo di Soluzione Netice ti guida in sette passaggi: capisci la domanda, ricevi un indizio, prova da solo, risolvi passo dopo passo, analizza le opzioni, ripassa l'argomento e consolida con domande simili. Le parole chiave, come la negazione nel testo della domanda, vengono evidenziate.",
+     "_kaynak": "d68056959d"
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "Sono bloccato: dammi un indizio",
+     "maddeler": [
+      "Indizi graduali, senza svelare la risposta",
+      "Due opzioni sbagliate eliminate",
+      "La risposta trovata da te resta"
+     ],
+     "metin": "Quando ti blocchi in un test, non guardare subito la risposta. Se chiedi un indizio, ti ricorda prima cosa viene chiesto, poi l'informazione necessaria dall'argomento, e infine elimina due opzioni sbagliate. La risposta che trovi da solo resta in mente.",
+     "_kaynak": "0d505936c8"
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "Insegnante IA",
+     "maddeler": [
+      "Soluzione passo passo e analisi di ogni opzione",
+      "Spiegazione più semplice o soluzione approfondita",
+      "Trappola, tattica d'esame, nuova domanda simile"
+     ],
+     "metin": "L'insegnante IA ti spiega la domanda su misura: ogni passaggio, perché ogni opzione è giusta o sbagliata, la trappola della domanda e la tattica che fa risparmiare tempo all'esame. Se non capisci, spiega in modo più semplice; con Pro, la soluzione approfondita ti mostra un secondo metodo e la scorciatoia.",
+     "_kaynak": "fef5b6e30a"
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Perché ho sbagliato?",
+     "maddeler": [
+      "Scegli il tipo di errore, ricevi consigli",
+      "Scopri il tuo errore più frequente",
+      "Spiegazioni riaperte anche senza internet"
+     ],
+     "metin": "Dopo ogni errore scegli il motivo: non conoscevi l'argomento, hai letto male la domanda, o eri indeciso tra due opzioni. Il quaderno delle soluzioni mostra l'errore che fai più spesso e ti consiglia uno studio su misura. Le spiegazioni vengono salvate, e riaprirle non consuma crediti.",
+     "_kaynak": "9659bf3e1b"
     }
    ]
   },
@@ -1664,6 +1749,76 @@
      "metin": "Ovunque ti blocchi, la Guida all'uso nel menu è lì con te. Ogni sezione ha il suo video con voce; puoi scaricare e condividere i video e stampare la guida in PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Perché Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Quello che hanno loro, ce l'abbiamo anche noi",
+     "maddeler": [
+      "Spiegazioni e riassunti",
+      "Banca di domande e soluzioni",
+      "Simulazione a tempo reale, net e punteggio",
+      "IA: spiega il mio errore",
+      "Soluzione di domande da foto",
+      "Ripetizione dilazionata e flashcard",
+      "Duelli e lega settimanale",
+      "Simulazione nazionale",
+      "Calcolo del punteggio",
+      "Giochi di parole e pronuncia"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Tutto ciò che cerchi nelle app simili c'è anche in Netice Sınav: spiegazioni degli argomenti, banca di domande con soluzioni, simulazioni a tempo reale, spiegazione degli errori con l'IA, soluzione di domande da foto, flashcard intelligenti, duelli e lega, simulazioni a livello nazionale, calcolo del punteggio e giochi di parole. Tutto in un'unica app.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "SOLO IN NETICE SINAV",
+     "baslik": "Da noi c'è di più",
+     "maddeler": [
+      "Tutti gli esami in un'unica app",
+      "Studio senza internet",
+      "Uso senza creare un account",
+      "Podcast e domande dai tuoi appunti",
+      "Avviso se cambia la normativa",
+      "Prova fisica e simulazione del colloquio",
+      "Telefono, tablet e computer",
+      "Menu in 15 lingue",
+      "Collegamento con l'insegnante",
+      "Versione senza pubblicità a prezzo accessibile"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "E ci sono anche cose che non trovi in altre app. Studi tutti gli esami in un unico posto, senza internet e senza account. Crei podcast e domande dai tuoi appunti, e ti avvisiamo quando cambia la normativa, il mevzuat. Per i candidati di polizia ed esercito ci sono la prova di idoneità fisica e la simulazione del colloquio. Su telefono, tablet e computer, in quindici lingue; collegata al tuo insegnante e a un prezzo accessibile.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },
