@@ -39,7 +39,12 @@ void main() {
       final ids = Content.exams.map((e) => e.id).toList();
       expect(ids.toSet().length, ids.length);
       for (final e in Content.exams) {
-        expect(Content.groups, contains(e.group), reason: e.id);
+        final known = switch (e.region) {
+          'tr' => Content.groups,
+          'intl' => Content.intlGroups,
+          _ => [Content.regionNames[e.region]],
+        };
+        expect(known, contains(e.group), reason: e.id);
       }
       final sec = Content.exams.where((e) => e.group == 'Güvenlik').toList();
       expect(sec.length, greaterThanOrEqualTo(15));
@@ -104,8 +109,8 @@ void main() {
 
     test('yeni (v2) kod katalogdaki son sınav için gidip gelir', () {
       expect(Content.exams.length, greaterThan(32));
-      final last = Content.exams.last;
-      expect(last.hasContent, isTrue);
+      final last = Content.exams.lastWhere((e) => e.hasContent);
+      expect(Content.exams.indexOf(last), greaterThan(32));
       final d = Duel(examId: last.id, seed: 0xABCDE, correct: 9, seconds: 2047);
       final code = d.code;
       expect(code, matches(RegExp(r'^[0-9A-Z]{5}-[0-9A-Z]{5}-[0-9A-Z]{2}$')));

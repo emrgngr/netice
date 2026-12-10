@@ -16,6 +16,14 @@ class Exam {
   final int usualMonth;
   final List<String> subjectIds;
 
+  /// Sınavın ülkesi: 'tr' Türkiye (ÖSYM/MEB), 'intl' uluslararası (IELTS, TOEFL,
+  /// Goethe...), diğerleri ülke kodu ('us', 'de', 'cn'...). Sınav listesinde
+  /// "Ulusal sınavlar" seçilen arayüz dilinin ülkelerine göre kurulur.
+  final String region;
+
+  /// Bu sınavın öne çıkacağı arayüz dilleri (ör. Goethe → 'de', TOEIC → 'en', 'ja', 'ko').
+  final List<String> langs;
+
   const Exam({
     required this.id,
     required this.name,
@@ -25,12 +33,17 @@ class Exam {
     required this.minutes,
     required this.usualMonth,
     this.subjectIds = const [],
+    this.region = 'tr',
+    this.langs = const [],
   });
 
   bool get hasContent => subjectIds.isNotEmpty;
 
-  /// Hazırlık girişi (güvenlik/askerî): soru sayısı ve süre resmî değil, uygulamanın deneme boyutu.
-  bool get prep => group == 'Güvenlik';
+  bool get international => region == 'intl';
+
+  /// Hazırlık girişi (güvenlik/askerî ve Türkiye dışındaki sınavlar): soru sayısı ve
+  /// süre resmî değil, uygulamanın deneme boyutu (resmî biçim kılavuzdan kontrol edilir).
+  bool get prep => group == 'Güvenlik' || region != 'tr';
 }
 
 /// Ders (Tarih, Coğrafya, Grammar...).

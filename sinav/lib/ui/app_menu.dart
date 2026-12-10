@@ -126,6 +126,18 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.map_outlined, tr('Kadro ve tercih rehberi'), tr('Tercih adımları, il il tercih listem'), _to(const PreferenceGuideScreen()),
           keywords: 'tercih kadro atama'),
     ]),
+    // Sınav listesi iki başlıkta: seçilen dilin ülkesinin sınavları ve uluslararası
+    // sınavlar (dile ait olanlar önce). Satır o grubu Sınavlarım listesinde açar.
+    for (final s in Content.sectionsFor(L10n.code).where((s) => s.key != 'diger'))
+      MenuGroup(sectionIcon(s.key), tr(s.title), [
+        for (final g in s.groups)
+          MenuEntry(s.key == 'ulusal' ? Icons.flag_outlined : Icons.public_rounded, groupTitle(g), g.exams.map((e) => e.name).join(', '),
+              (c) => ExamPicker.open(c, focus: g.key),
+              keywords: '${tr(s.title)} ${g.exams.map((e) => '${e.name} ${e.id}').join(' ')}'),
+        if (s.key == 'uluslararasi')
+          MenuEntry(Icons.travel_explore_rounded, tr('Diğer ülkelerin sınavları'), tr('Ülke ülke tüm sınavlar'), (c) => ExamPicker.open(c, focus: 'diger'),
+              keywords: 'ülke yurt dışı'),
+      ]),
     MenuGroup(Icons.groups_rounded, tr('Yarış ve topluluk'), [
       MenuEntry(Icons.sports_kabaddi_outlined, tr('Düello'), tr('Arkadaşınla aynı soruları çöz'), _to(const DuelScreen()), keywords: 'kod arkadaş'),
       MenuEntry(Icons.emoji_events_outlined, tr('Haftalık lig'), tr('30 kişilik ligde yarış, üst lige çık'), _to(const LeagueScreen())),
@@ -183,7 +195,7 @@ List<MenuGroup> appMenu(BuildContext context) {
 List<SearchEntry>? _contentIndex;
 
 List<SearchEntry> _content() => _contentIndex ??= [
-      for (final e in Content.exams) SearchEntry(SearchKind.exam, e.name, subtitle: e.detail, keywords: '${e.group} ${e.id}', ref: e, boost: 2),
+      for (final e in Content.exams) SearchEntry(SearchKind.exam, e.name, subtitle: tr(e.detail), keywords: '${e.group} ${tr(e.group)} ${e.id} ${Content.regionNames[e.region] ?? ''}', ref: e, boost: 2),
       for (final s in Content.subjects)
         for (final t in s.topics) ...[
           SearchEntry(SearchKind.topic, t.title, subtitle: s.name, keywords: t.mustKnow.join(' '), ref: t, boost: 1),

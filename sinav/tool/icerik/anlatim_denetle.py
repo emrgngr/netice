@@ -14,7 +14,9 @@ import sys
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 DIL = {'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'farsca', 'yunanca', 'bulgarca',
        'cince', 'korece', 'hollandaca', 'grammar', 'vocabulary', 'reading',
-       'arnavutca', 'bosnakca', 'danimarkaca', 'ermenice', 'gurcuce', 'lehce', 'macarca', 'rumence', 'sirpca', 'ukraynaca'}
+       'arnavutca', 'bosnakca', 'danimarkaca', 'ermenice', 'gurcuce', 'lehce', 'macarca', 'rumence', 'sirpca', 'ukraynaca',
+       # Uluslararası sınav dersleri (içerik sınavın dilinde, bkz. tool/icerik/ULUSLARARASI_BRIEF.md)
+       'ielts', 'toefl', 'sat_rw', 'gre_verbal', 'gmat', 'deutsch'}
 KISA = {'motor', 'trafik', 'trafik_adabi', 'ilkyardim'}
 
 topics = {}

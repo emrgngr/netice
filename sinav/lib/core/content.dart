@@ -6,6 +6,23 @@ import 'models.dart';
 /// Sorular Netice Sınav için özgün yazılmıştır; ÖSYM/MEB soruları kopyalanmaz.
 /// Diğer sınavların içeriği sonraki paketlerle gelir; sınav listesinde
 /// "İçerik yakında" olarak görünür ama geri sayım, hedef ve odak modu çalışır.
+/// Sınav listesinde bir grup (ör. "Kamu", "İngilizce yeterlik", "Almanya").
+class ExamGroup {
+  final String key;
+  final String title; // Türkçe kaynak; tr() ile gösterilir
+  final List<Exam> exams;
+  final String? region; // ülke grubu ise ülke kodu (bayrak için)
+  const ExamGroup(this.key, this.title, this.exams, {this.region});
+}
+
+/// Sınav listesinin üç ana bölümünden biri.
+class ExamSection {
+  final String key; // ulusal, uluslararasi, diger
+  final String title;
+  final List<ExamGroup> groups;
+  const ExamSection(this.key, this.title, this.groups);
+}
+
 class Content {
   Content._();
 
@@ -109,9 +126,172 @@ class Content {
     Exam(id: 'oabt_muzik', name: 'ÖABT Müzik', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['muzik']),
     Exam(id: 'oabt_gorsel', name: 'ÖABT Görsel Sanatlar', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['gorsel_sanatlar']),
     Exam(id: 'oabt_felsefe', name: 'ÖABT Felsefe Grubu', group: 'Öğretmenlik', detail: 'Alan bilgisi ve alan eğitimi', questionCount: 50, minutes: 115, usualMonth: 5, subjectIds: ['felsefe']),
+
+    // Uluslararası ve diğer ülkelerin sınavları (region, langs). Sorular özgündür;
+    // resmî biçim ve tarih için sınavın güncel kılavuzu kontrol edilir (prep).
+    Exam(id: 'ielts_academic', name: 'IELTS Academic', group: 'İngilizce yeterlik', region: 'intl', langs: ['en'], detail: 'Dinleme, okuma, akademik yazma, konuşma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['ielts']),
+    Exam(id: 'ielts_general', name: 'IELTS General Training', group: 'İngilizce yeterlik', region: 'intl', langs: ['en'], detail: 'Dinleme, okuma, genel yazma, konuşma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['ielts']),
+    Exam(id: 'toefl_ibt', name: 'TOEFL iBT', group: 'İngilizce yeterlik', region: 'intl', langs: ['en'], detail: 'Okuma, dinleme, yazma, konuşma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['toefl']),
+    Exam(id: 'toefl_itp', name: 'TOEFL ITP', group: 'İngilizce yeterlik', region: 'intl', langs: ['en', 'id', 'ja'], detail: 'Dinleme, yapı ve yazılı ifade, okuma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['toefl']),
+    Exam(id: 'pte_academic', name: 'PTE Academic', group: 'İngilizce yeterlik', region: 'intl', langs: ['en', 'hi'], detail: 'Konuşma ve yazma, okuma, dinleme', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'duolingo_det', name: 'Duolingo English Test', group: 'İngilizce yeterlik', region: 'intl', langs: ['en'], detail: 'Uyarlanabilir okuma, yazma, dinleme, konuşma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'cambridge_b2', name: 'Cambridge B2 First', group: 'İngilizce yeterlik', region: 'intl', langs: ['en'], detail: 'Okuma ve dil kullanımı, yazma, dinleme, konuşma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'cambridge_c1', name: 'Cambridge C1 Advanced', group: 'İngilizce yeterlik', region: 'intl', langs: ['en'], detail: 'Okuma ve dil kullanımı, yazma, dinleme, konuşma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'toeic', name: 'TOEIC Listening & Reading', group: 'İngilizce yeterlik', region: 'intl', langs: ['en', 'ja', 'ko'], detail: 'İş İngilizcesi: dinleme ve okuma', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'sat', name: 'SAT', group: 'Yurt dışı üniversite ve lisansüstü', region: 'intl', langs: ['en'], detail: 'Okuma-yazma ve matematik (dijital)', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['sat_rw', 'sat_math']),
+    Exam(id: 'act', name: 'ACT', group: 'Yurt dışı üniversite ve lisansüstü', region: 'intl', langs: ['en'], detail: 'İngilizce, matematik, okuma, fen', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['sat_rw', 'sat_math']),
+    Exam(id: 'gre', name: 'GRE General Test', group: 'Yurt dışı üniversite ve lisansüstü', region: 'intl', langs: ['en', 'hi'], detail: 'Sözel, sayısal, analitik yazma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['gre_verbal', 'quant']),
+    Exam(id: 'gmat', name: 'GMAT', group: 'Yurt dışı üniversite ve lisansüstü', region: 'intl', langs: ['en', 'hi'], detail: 'Sayısal, sözel, veri yorumlama', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['gmat', 'quant']),
+    Exam(id: 'lsat', name: 'LSAT', group: 'Yurt dışı üniversite ve lisansüstü', region: 'intl', langs: ['en'], detail: 'Hukuk fakültesi girişi: mantık ve okuma', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'mcat', name: 'MCAT', group: 'Yurt dışı üniversite ve lisansüstü', region: 'intl', langs: ['en'], detail: 'Tıp fakültesi girişi: fen ve eleştirel okuma', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'testas', name: 'TestAS', group: 'Yurt dışı üniversite ve lisansüstü', region: 'intl', langs: ['de', 'en'], detail: 'Almanya\'da lisans için yetenek sınavı', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'goethe_b1', name: 'Goethe-Zertifikat B1', group: 'Almanca yeterlik', region: 'intl', langs: ['de'], detail: 'Lesen, Hören, Schreiben, Sprechen', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['deutsch']),
+    Exam(id: 'goethe_b2', name: 'Goethe-Zertifikat B2', group: 'Almanca yeterlik', region: 'intl', langs: ['de'], detail: 'Lesen, Hören, Schreiben, Sprechen', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['deutsch']),
+    Exam(id: 'goethe_c1', name: 'Goethe-Zertifikat C1', group: 'Almanca yeterlik', region: 'intl', langs: ['de'], detail: 'Lesen, Hören, Schreiben, Sprechen', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['deutsch']),
+    Exam(id: 'testdaf', name: 'TestDaF', group: 'Almanca yeterlik', region: 'intl', langs: ['de'], detail: 'Almanya\'da üniversite için Almanca', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['deutsch']),
+    Exam(id: 'telc_b2', name: 'telc Deutsch B2', group: 'Almanca yeterlik', region: 'intl', langs: ['de'], detail: 'Lesen, Sprachbausteine, Hören, Schreiben, Sprechen', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['deutsch']),
+    Exam(id: 'dsh', name: 'DSH', group: 'Almanca yeterlik', region: 'intl', langs: ['de'], detail: 'Üniversitelerin Almanca giriş sınavı', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['deutsch']),
+    Exam(id: 'osd', name: 'ÖSD', group: 'Almanca yeterlik', region: 'intl', langs: ['de'], detail: 'Avusturya Almanca diploması', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: ['deutsch']),
+    Exam(id: 'delf', name: 'DELF (A1–B2)', group: 'Fransızca yeterlik', region: 'intl', langs: ['fr'], detail: 'Compréhension et production orales et écrites', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'dalf', name: 'DALF (C1–C2)', group: 'Fransızca yeterlik', region: 'intl', langs: ['fr'], detail: 'İleri düzey Fransızca diploması', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'tcf', name: 'TCF', group: 'Fransızca yeterlik', region: 'intl', langs: ['fr'], detail: 'Fransızca bilgi testi (TCF Canada, TCF IRN...)', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'tef', name: 'TEF', group: 'Fransızca yeterlik', region: 'intl', langs: ['fr'], detail: 'Fransızca değerlendirme testi (TEF Canada...)', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'dele', name: 'DELE', group: 'İspanyolca yeterlik', region: 'intl', langs: ['es'], detail: 'Instituto Cervantes İspanyolca diploması', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'siele', name: 'SIELE', group: 'İspanyolca yeterlik', region: 'intl', langs: ['es'], detail: 'Çevrim içi İspanyolca sertifikası', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'cils', name: 'CILS', group: 'İtalyanca yeterlik', region: 'intl', langs: ['it'], detail: 'Siena Üniversitesi İtalyanca sertifikası', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'celi', name: 'CELI', group: 'İtalyanca yeterlik', region: 'intl', langs: ['it'], detail: 'Perugia Üniversitesi İtalyanca sertifikası', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'plida', name: 'PLIDA', group: 'İtalyanca yeterlik', region: 'intl', langs: ['it'], detail: 'Società Dante Alighieri sertifikası', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'celpe_bras', name: 'Celpe-Bras', group: 'Portekizce yeterlik', region: 'intl', langs: ['pt'], detail: 'Brezilya Portekizcesi yeterlik sınavı', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'caple', name: 'CAPLE', group: 'Portekizce yeterlik', region: 'intl', langs: ['pt'], detail: 'Avrupa Portekizcesi sertifikaları', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'torfl', name: 'ТРКИ (TORFL)', group: 'Rusça yeterlik', region: 'intl', langs: ['ru'], detail: 'Yabancılar için Rusça sınavı', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'hsk', name: 'HSK', group: 'Çince yeterlik', region: 'intl', langs: ['zh'], detail: 'Çince yeterlik sınavı (HSK 3.0)', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'hskk', name: 'HSKK', group: 'Çince yeterlik', region: 'intl', langs: ['zh'], detail: 'Çince konuşma sınavı', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'jlpt_n1', name: 'JLPT N1', group: 'Japonca yeterlik', region: 'intl', langs: ['ja'], detail: 'Japonca yeterlik, en ileri düzey', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'jlpt_n2', name: 'JLPT N2', group: 'Japonca yeterlik', region: 'intl', langs: ['ja'], detail: 'Japonca yeterlik', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'jlpt_n3', name: 'JLPT N3', group: 'Japonca yeterlik', region: 'intl', langs: ['ja'], detail: 'Japonca yeterlik', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'jlpt_n4', name: 'JLPT N4', group: 'Japonca yeterlik', region: 'intl', langs: ['ja'], detail: 'Japonca yeterlik', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'jlpt_n5', name: 'JLPT N5', group: 'Japonca yeterlik', region: 'intl', langs: ['ja'], detail: 'Japonca yeterlik, başlangıç', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'eju', name: 'EJU', group: 'Japonca yeterlik', region: 'intl', langs: ['ja'], detail: 'Japonya\'da üniversite için yabancı öğrenci sınavı', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'topik_1', name: 'TOPIK I', group: 'Korece yeterlik', region: 'intl', langs: ['ko'], detail: 'Korece yeterlik, 1–2. düzey', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'topik_2', name: 'TOPIK II', group: 'Korece yeterlik', region: 'intl', langs: ['ko'], detail: 'Korece yeterlik, 3–6. düzey', questionCount: 40, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'us_ap', name: 'AP Exams', group: 'ABD', region: 'us', langs: ['en'], detail: 'Advanced Placement ders sınavları', questionCount: 50, minutes: 60, usualMonth: 5, subjectIds: []),
+    Exam(id: 'us_ged', name: 'GED', group: 'ABD', region: 'us', langs: ['en'], detail: 'Lise denklik sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'uk_gcse', name: 'GCSE', group: 'Birleşik Krallık', region: 'uk', langs: ['en'], detail: 'Ortaöğretim bitirme sınavları', questionCount: 50, minutes: 60, usualMonth: 5, subjectIds: []),
+    Exam(id: 'uk_alevel', name: 'A-Level', group: 'Birleşik Krallık', region: 'uk', langs: ['en'], detail: 'Üniversiteye hazırlık sınavları', questionCount: 50, minutes: 60, usualMonth: 5, subjectIds: []),
+    Exam(id: 'de_abitur', name: 'Abitur', group: 'Almanya', region: 'de', langs: ['de'], detail: 'Lise bitirme ve üniversite giriş yeterliği', questionCount: 50, minutes: 60, usualMonth: 4, subjectIds: []),
+    Exam(id: 'de_einbuergerung', name: 'Einbürgerungstest', group: 'Almanya', region: 'de', langs: ['de'], detail: 'Vatandaşlık testi: Leben in Deutschland', questionCount: 33, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'de_fuehrerschein', name: 'Führerschein Theorieprüfung', group: 'Almanya', region: 'de', langs: ['de'], detail: 'Sürücü belgesi teori sınavı', questionCount: 30, minutes: 45, usualMonth: 0, subjectIds: []),
+    Exam(id: 'fr_bac', name: 'Baccalauréat', group: 'Fransa', region: 'fr', langs: ['fr'], detail: 'Lise bitirme sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'fr_brevet', name: 'Diplôme national du brevet', group: 'Fransa', region: 'fr', langs: ['fr'], detail: 'Ortaokul bitirme sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'fr_code', name: 'Code de la route', group: 'Fransa', region: 'fr', langs: ['fr'], detail: 'Sürücü belgesi teori sınavı', questionCount: 40, minutes: 45, usualMonth: 0, subjectIds: []),
+    Exam(id: 'es_pau', name: 'PAU / EBAU (Selectividad)', group: 'İspanya', region: 'es', langs: ['es'], detail: 'Üniversite giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'mx_exani', name: 'EXANI-II', group: 'Meksika', region: 'mx', langs: ['es'], detail: 'Üniversite giriş sınavı (CENEVAL)', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'co_saber11', name: 'Saber 11 (ICFES)', group: 'Kolombiya', region: 'co', langs: ['es'], detail: 'Lise bitirme ve üniversite giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'it_maturita', name: 'Esame di Maturità', group: 'İtalya', region: 'it', langs: ['it'], detail: 'Lise bitirme sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'it_tolc', name: 'TOLC (CISIA)', group: 'İtalya', region: 'it', langs: ['it'], detail: 'Üniversite giriş testleri', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'br_enem', name: 'ENEM', group: 'Brezilya', region: 'br', langs: ['pt'], detail: 'Ulusal lise sınavı ve üniversite girişi', questionCount: 50, minutes: 60, usualMonth: 11, subjectIds: []),
+    Exam(id: 'br_fuvest', name: 'FUVEST', group: 'Brezilya', region: 'br', langs: ['pt'], detail: 'São Paulo Üniversitesi giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 11, subjectIds: []),
+    Exam(id: 'br_oab', name: 'Exame da OAB', group: 'Brezilya', region: 'br', langs: ['pt'], detail: 'Avukatlık sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'ru_ege', name: 'ЕГЭ', group: 'Rusya', region: 'ru', langs: ['ru'], detail: 'Birleşik devlet sınavı (üniversite girişi)', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'ru_oge', name: 'ОГЭ', group: 'Rusya', region: 'ru', langs: ['ru'], detail: '9. sınıf ana devlet sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'sa_qudrat', name: 'اختبار القدرات العامة (Qudrat)', group: 'Suudi Arabistan', region: 'sa', langs: ['ar'], detail: 'Genel yetenek: sözel ve sayısal', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'sa_tahsili', name: 'الاختبار التحصيلي (Tahsili)', group: 'Suudi Arabistan', region: 'sa', langs: ['ar'], detail: 'Başarı testi: matematik ve fen', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'eg_thanaweya', name: 'الثانوية العامة (Thanaweya Amma)', group: 'Mısır', region: 'eg', langs: ['ar'], detail: 'Lise bitirme sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'jo_tawjihi', name: 'التوجيهي (Tawjihi)', group: 'Ürdün', region: 'jo', langs: ['ar'], detail: 'Lise bitirme sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'cn_gaokao', name: '高考 (Gaokao)', group: 'Çin', region: 'cn', langs: ['zh'], detail: 'Ulusal üniversite giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'cn_kaoyan', name: '考研 (Kaoyan)', group: 'Çin', region: 'cn', langs: ['zh'], detail: 'Lisansüstü giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 12, subjectIds: []),
+    Exam(id: 'cn_zhongkao', name: '中考 (Zhongkao)', group: 'Çin', region: 'cn', langs: ['zh'], detail: 'Liseye giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'cn_cet4', name: 'CET-4', group: 'Çin', region: 'cn', langs: ['zh'], detail: 'Üniversite İngilizce sınavı, 4. düzey', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'cn_cet6', name: 'CET-6', group: 'Çin', region: 'cn', langs: ['zh'], detail: 'Üniversite İngilizce sınavı, 6. düzey', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'jp_kyotsu', name: '大学入学共通テスト', group: 'Japonya', region: 'jp', langs: ['ja'], detail: 'Üniversite giriş ortak testi', questionCount: 50, minutes: 60, usualMonth: 1, subjectIds: []),
+    Exam(id: 'jp_eiken', name: '英検 (Eiken)', group: 'Japonya', region: 'jp', langs: ['ja'], detail: 'İngilizce yeterlik sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'kr_suneung', name: '수능 (CSAT)', group: 'Güney Kore', region: 'kr', langs: ['ko'], detail: 'Üniversite giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 11, subjectIds: []),
+    Exam(id: 'in_jee_main', name: 'JEE Main', group: 'Hindistan', region: 'in', langs: ['hi', 'en'], detail: 'Mühendislik girişi: fizik, kimya, matematik', questionCount: 50, minutes: 60, usualMonth: 1, subjectIds: []),
+    Exam(id: 'in_jee_adv', name: 'JEE Advanced', group: 'Hindistan', region: 'in', langs: ['hi', 'en'], detail: 'IIT girişi: fizik, kimya, matematik', questionCount: 50, minutes: 60, usualMonth: 5, subjectIds: []),
+    Exam(id: 'in_neet', name: 'NEET-UG', group: 'Hindistan', region: 'in', langs: ['hi', 'en'], detail: 'Tıp girişi: fizik, kimya, biyoloji', questionCount: 50, minutes: 60, usualMonth: 5, subjectIds: []),
+    Exam(id: 'in_cuet', name: 'CUET-UG', group: 'Hindistan', region: 'in', langs: ['hi', 'en'], detail: 'Merkezî üniversiteler giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 5, subjectIds: []),
+    Exam(id: 'in_cat', name: 'CAT', group: 'Hindistan', region: 'in', langs: ['hi', 'en'], detail: 'IIM işletme yüksek lisans girişi', questionCount: 50, minutes: 60, usualMonth: 11, subjectIds: []),
+    Exam(id: 'in_upsc', name: 'UPSC Civil Services (Prelims)', group: 'Hindistan', region: 'in', langs: ['hi', 'en'], detail: 'Devlet memurluğu ön sınavı', questionCount: 50, minutes: 60, usualMonth: 5, subjectIds: []),
+    Exam(id: 'in_gate', name: 'GATE', group: 'Hindistan', region: 'in', langs: ['hi', 'en'], detail: 'Mühendislik lisansüstü girişi', questionCount: 50, minutes: 60, usualMonth: 2, subjectIds: []),
+    Exam(id: 'id_utbk', name: 'UTBK-SNBT', group: 'Endonezya', region: 'id', langs: ['id'], detail: 'Üniversite giriş sınavı: TPS ve okuryazarlık', questionCount: 50, minutes: 60, usualMonth: 4, subjectIds: []),
+    Exam(id: 'id_cpns', name: 'CPNS (SKD)', group: 'Endonezya', region: 'id', langs: ['id'], detail: 'Devlet memurluğu temel yeterlik testi', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'az_qebul', name: 'DİM qəbul imtahanı', group: 'Azerbaycan', region: 'az', langs: ['az'], detail: 'Üniversite giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 6, subjectIds: []),
+    Exam(id: 'az_buraxilis', name: 'Buraxılış imtahanı', group: 'Azerbaycan', region: 'az', langs: ['az'], detail: '9. ve 11. sınıf bitirme sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'az_dovlet', name: 'Dövlət qulluğu imtahanı', group: 'Azerbaycan', region: 'az', langs: ['az'], detail: 'Devlet memurluğu sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
+    Exam(id: 'az_magistr', name: 'Magistratura imtahanı', group: 'Azerbaycan', region: 'az', langs: ['az'], detail: 'Yüksek lisans giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: []),
   ];
 
+  /// Türkiye'deki sınavların grupları (sıra listede görünen sıradır).
   static const groups = ['Kamu', 'Öğretmenlik', 'Dil', 'Lisansüstü', 'Üniversite', 'Lise', 'Sürücü', 'Sağlık', 'Güvenlik'];
+
+  /// Uluslararası sınavların grupları (varsayılan sıra; seçilen dile ait olanlar öne alınır).
+  static const intlGroups = [
+    'İngilizce yeterlik', 'Yurt dışı üniversite ve lisansüstü', 'Almanca yeterlik', 'Fransızca yeterlik', 'İspanyolca yeterlik',
+    'İtalyanca yeterlik', 'Portekizce yeterlik', 'Rusça yeterlik', 'Çince yeterlik', 'Japonca yeterlik', 'Korece yeterlik',
+  ];
+
+  /// Yeterlik grubunun dili (o dil seçilince grup en üste gelir).
+  static const intlGroupLang = <String, String>{
+    'İngilizce yeterlik': 'en', 'Almanca yeterlik': 'de', 'Fransızca yeterlik': 'fr', 'İspanyolca yeterlik': 'es', 'İtalyanca yeterlik': 'it',
+    'Portekizce yeterlik': 'pt', 'Rusça yeterlik': 'ru', 'Çince yeterlik': 'zh', 'Japonca yeterlik': 'ja', 'Korece yeterlik': 'ko',
+  };
+
+  /// Arayüz dilinin "ulusal" sayılan ülkeleri. Sıra: [AppLanguage.all].
+  static const regionsOfLang = <String, List<String>>{
+    'tr': ['tr'], 'en': ['us', 'uk'], 'az': ['az'], 'de': ['de'], 'ar': ['sa', 'eg', 'jo'], 'es': ['es', 'mx', 'co'],
+    'ru': ['ru'], 'it': ['it'], 'fr': ['fr'], 'zh': ['cn'], 'ja': ['jp'], 'pt': ['br'], 'hi': ['in'], 'id': ['id'], 'ko': ['kr'],
+  };
+
+  /// Ülke adları (Türkçe kaynak; arayüzde tr() ile çevrilir) ve bayrakları.
+  static const regionNames = <String, String>{
+    'tr': 'Türkiye', 'us': 'ABD', 'uk': 'Birleşik Krallık', 'az': 'Azerbaycan', 'de': 'Almanya', 'sa': 'Suudi Arabistan', 'eg': 'Mısır',
+    'jo': 'Ürdün', 'es': 'İspanya', 'mx': 'Meksika', 'co': 'Kolombiya', 'ru': 'Rusya', 'it': 'İtalya', 'fr': 'Fransa', 'cn': 'Çin',
+    'jp': 'Japonya', 'br': 'Brezilya', 'in': 'Hindistan', 'id': 'Endonezya', 'kr': 'Güney Kore',
+  };
+  static const regionFlags = <String, String>{
+    'tr': '🇹🇷', 'us': '🇺🇸', 'uk': '🇬🇧', 'az': '🇦🇿', 'de': '🇩🇪', 'sa': '🇸🇦', 'eg': '🇪🇬', 'jo': '🇯🇴', 'es': '🇪🇸', 'mx': '🇲🇽',
+    'co': '🇨🇴', 'ru': '🇷🇺', 'it': '🇮🇹', 'fr': '🇫🇷', 'cn': '🇨🇳', 'jp': '🇯🇵', 'br': '🇧🇷', 'in': '🇮🇳', 'id': '🇮🇩', 'kr': '🇰🇷',
+  };
+
+  /// Sınav listesi (Sınavlarım, ilk açılış, menü) için üç bölüm:
+  /// 1. Ulusal sınavlar: arayüz dilinin ülke(ler)i (Türkçe → ÖSYM/MEB grupları).
+  /// 2. Uluslararası sınavlar: bu dille ilgili gruplar ve sınavlar önce.
+  /// 3. Diğer ülkelerin sınavları: ülke ülke (Türkçe dışındaki dillerde Türkiye de burada).
+  static List<ExamSection> sectionsFor(String lang) {
+    final home = regionsOfLang[lang] ?? const <String>[];
+    List<ExamGroup> regionGroups(String r) => r == 'tr'
+        ? [
+            for (final g in groups)
+              if (exams.any((e) => e.region == 'tr' && e.group == g)) ExamGroup('tr:$g', g, exams.where((e) => e.region == 'tr' && e.group == g).toList(), region: 'tr'),
+          ]
+        : [ExamGroup(r, regionNames[r] ?? r, exams.where((e) => e.region == r).toList(), region: r)];
+
+    final national = [for (final r in home) ...regionGroups(r)];
+
+    int rank(Exam e) => e.langs.contains(lang) ? 0 : 1;
+    final intl = <ExamGroup>[
+      for (final g in intlGroups)
+        if (exams.any((e) => e.international && e.group == g))
+          ExamGroup('intl:$g', g, [...exams.where((e) => e.international && e.group == g)]..sort((a, b) => rank(a) - rank(b))),
+    ];
+    // Kararlı sıralama: önce bu dilin yeterlik grubu (Almanca → Almanca yeterlik),
+    // sonra bu dile ait sınavı olan gruplar, sonra kalanlar.
+    int grank(ExamGroup g) => intlGroupLang[g.title] == lang ? 0 : g.exams.any((e) => e.langs.contains(lang)) ? 1 : 2;
+    final ordered = [for (final r in [0, 1, 2]) ...intl.where((g) => grank(g) == r)];
+
+    final others = <ExamGroup>[];
+    final seen = <String>{...home};
+    for (final l in regionsOfLang.keys) {
+      for (final r in regionsOfLang[l]!) {
+        if (seen.add(r)) others.addAll(regionGroups(r));
+      }
+    }
+    return [
+      ExamSection('ulusal', 'Ulusal sınavlar', national),
+      ExamSection('uluslararasi', 'Uluslararası sınavlar', ordered),
+      ExamSection('diger', 'Diğer ülkelerin sınavları', others),
+    ];
+  }
 
   /// Yazımı süren dersler: katalogda geçebilir, içerik gelene kadar atlanır.
   static const pendingSubjectIds = <String>{};

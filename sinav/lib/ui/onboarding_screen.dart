@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../core/content.dart';
 import '../core/progress.dart';
 import 'profile_screen.dart';
+import 'exam_picker.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -124,35 +125,55 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         ]),
       ]);
 
-  Widget _exams(SinavColors c) => ListView(padding: const EdgeInsets.all(20), children: [
-        Text(tr('Hangi sınava hazırlanıyorsun?'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
-        const SizedBox(height: 6),
-        Text(tr('Birden çok seçebilirsin. Sonra da değiştirebilirsin.'), style: TextStyle(color: c.sub)),
-        for (final g in Content.groups) ...[
-          SectionTitle(g),
-          Wrap(spacing: 8, runSpacing: 8, children: [
-            for (final e in Content.exams.where((e) => e.group == g))
-              FilterChip(
-                label: Text(e.name),
-                selected: selected.contains(e.id),
-                showCheckmark: false,
-                selectedColor: c.btn,
-                backgroundColor: c.card,
-                side: BorderSide(color: selected.contains(e.id) ? c.btn : c.line),
-                labelStyle: TextStyle(fontWeight: FontWeight.w700, color: selected.contains(e.id) ? Colors.white : c.ink),
-                onSelected: (v) => setState(() {
-                  if (v) {
-                    selected.add(e.id);
-                    active ??= e.id;
-                  } else {
-                    selected.remove(e.id);
-                    if (active == e.id) active = selected.firstOrNull;
-                  }
-                }),
-              ),
-          ]),
+  Widget _exams(SinavColors c) {
+    Widget chips(ExamGroup g) => Wrap(spacing: 8, runSpacing: 8, children: [
+          for (final e in g.exams)
+            FilterChip(
+              label: Text(e.name),
+              selected: selected.contains(e.id),
+              showCheckmark: false,
+              selectedColor: c.btn,
+              backgroundColor: c.card,
+              side: BorderSide(color: selected.contains(e.id) ? c.btn : c.line),
+              labelStyle: TextStyle(fontWeight: FontWeight.w700, color: selected.contains(e.id) ? Colors.white : c.ink),
+              onSelected: (v) => setState(() {
+                if (v) {
+                  selected.add(e.id);
+                  active ??= e.id;
+                } else {
+                  selected.remove(e.id);
+                  if (active == e.id) active = selected.firstOrNull;
+                }
+              }),
+            ),
+        ]);
+    return ListView(padding: const EdgeInsets.all(20), children: [
+      Text(tr('Hangi sınava hazırlanıyorsun?'), style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800, color: c.ink)),
+      const SizedBox(height: 6),
+      Text(tr('Birden çok seçebilirsin. Sonra da değiştirebilirsin.'), style: TextStyle(color: c.sub)),
+      for (final s in Content.sectionsFor(L10n.code))
+        if (s.groups.isNotEmpty) ...[
+          SectionHeader(section: s),
+          if (s.key == 'diger')
+            for (final g in s.groups)
+              Theme(
+                data: Theme.of(context).copyWith(dividerColor: Colors.transparent),
+                child: ExpansionTile(
+                  tilePadding: const EdgeInsets.symmetric(horizontal: 4),
+                  initiallyExpanded: g.exams.any((e) => selected.contains(e.id)),
+                  iconColor: c.ink,
+                  collapsedIconColor: c.sub,
+                  title: Text(groupTitle(g, inOthers: true), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                  childrenPadding: const EdgeInsets.only(bottom: 10),
+                  expandedAlignment: Alignment.centerLeft,
+                  children: [chips(g)],
+                ),
+              )
+          else
+            for (final g in s.groups) ...[SectionTitle(groupTitle(g)), chips(g)],
         ],
-      ]);
+    ]);
+  }
 
   Widget _plan(SinavColors c) {
     final a = active ?? selected.firstOrNull ?? 'kpss_lisans';
