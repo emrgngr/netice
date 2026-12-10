@@ -1,0 +1,3058 @@
+{
+ "id": "deutsch",
+ "name": "Deutschprüfungen (Goethe, TestDaF, telc, DSH)",
+ "color": "0xFF7A4B12",
+ "topics": [
+  {
+   "id": "dt_lesen",
+   "title": "Leseverstehen: Strategien und Aufgabentypen",
+   "minutes": 8,
+   "summary": [
+    [
+     "Drei Lesestile",
+     "Globales Lesen erfasst Thema und Hauptaussage, selektives Lesen sucht gezielt einzelne Informationen (Zahlen, Namen, Bedingungen), detailliertes Lesen prüft jede Einschränkung eines Satzes. Gute Kandidaten wechseln den Lesestil je nach Aufgabe, statt jeden Text Wort für Wort zu lesen."
+    ],
+    [
+     "Erst die Aufgabe, dann der Text",
+     "Lesen Sie zuerst Aufgabenstellung und Items und markieren Sie Schlüsselwörter. Erst danach suchen Sie die passende Textstelle. So wissen Sie, welcher Lesestil gefragt ist, und sparen Zeit."
+    ],
+    [
+     "Paraphrase statt Wortgleichheit",
+     "Die richtige Antwort steht fast nie wörtlich im Text. Prüfungen formulieren um: aus 'kostenlos' wird 'ohne Gebühr', aus 'zunehmen' wird 'steigen'. Wörtliche Übereinstimmung ist oft ein Hinweis auf einen Distraktor."
+    ],
+    [
+     "Richtig / falsch / nicht im Text",
+     "'Falsch' heißt: Der Text sagt das Gegenteil. 'Nicht im Text' heißt: Der Text sagt dazu nichts. Eigenes Weltwissen zählt nicht; entscheidend ist nur, was der Text ausdrücklich oder eindeutig impliziert."
+    ],
+    [
+     "Zuordnung",
+     "Bei Zuordnungsaufgaben (Überschriften, Personen, Anzeigen) passt jede Option nur einmal, und oft gibt es eine Option zu viel. Beginnen Sie mit den eindeutigen Fällen und streichen Sie verbrauchte Optionen."
+    ],
+    [
+     "Multiple Choice",
+     "Distraktoren enthalten oft Wörter aus dem Text, verändern aber eine Kleinigkeit: Zeit, Mengenangabe, Subjekt oder Modalität (kann/muss). Prüfen Sie jede Option an der Textstelle."
+    ],
+    [
+     "Lückentext und Textrekonstruktion",
+     "Bei Lücken mit Sätzen oder Abschnitten helfen Verweiswörter (dies, deshalb, dagegen, ebenfalls) und Pronomen. Der eingesetzte Satz muss nach vorn und nach hinten passen."
+    ],
+    [
+     "Prüfungsunterschiede",
+     "Goethe B2/C1: Lesen 65 Minuten mit Artikeln, Kommentaren, Foren und Regeltexten. telc Deutsch B2: Leseverstehen mit Global-, Detail- und Selektivverstehen plus Sprachbausteine. Digitaler TestDaF: 7 Aufgaben, ca. 55 Minuten, wissenschaftsnahe Texte, auch Grafikvergleich. DSH: ein längerer Fachtext mit offenen Aufgaben und wissenschaftssprachlichen Strukturen."
+    ]
+   ],
+   "mustKnow": [
+    "Zuerst Aufgaben lesen, Schlüsselwörter markieren, dann gezielt im Text suchen.",
+    "Falsch = Text sagt das Gegenteil; nicht im Text = Text sagt nichts dazu.",
+    "Richtige Antworten sind meist Paraphrasen, nicht wörtliche Zitate.",
+    "Signalwörter für Einschränkungen: nur, kaum, nicht mehr, noch nicht, zumindest, vorerst.",
+    "Kontrastsignale (jedoch, allerdings, dagegen, trotzdem) markieren oft die eigentliche Meinung des Autors.",
+    "Bei Zuordnung: Jede Option einmal, eine bleibt oft übrig; eindeutige Fälle zuerst.",
+    "Bei Satzlücken: Verweiswörter und Pronomen prüfen, nach vorn und hinten lesen.",
+    "Modalität beachten: kann, muss, soll, darf verändern die Aussage entscheidend.",
+    "Digitaler TestDaF Lesen: 7 Aufgaben, ca. 55 Minuten (laut g.a.s.t.).",
+    "Zeit pro Teil planen und keine Aufgabe leer lassen, wenn falsche Antworten keinen Abzug geben."
+   ],
+   "haps": [
+    {
+     "f": "Unterschied 'falsch' und 'nicht im Text'?",
+     "b": "Falsch: Der Text widerspricht der Aussage. Nicht im Text: Der Text enthält dazu keine Information.",
+     "hot": true
+    },
+    {
+     "f": "Warum ist ein wörtlich übernommenes Wort in einer Option verdächtig?",
+     "b": "Distraktoren nutzen oft Textwörter, verändern aber Zeit, Subjekt oder Menge. Die richtige Lösung ist meist eine Paraphrase.",
+     "hot": true
+    },
+    {
+     "f": "Welche Wörter helfen beim Einsetzen von Sätzen in Lücken?",
+     "b": "Verweiswörter (dies, dabei, deshalb), Pronomen (er, sie, diese) und Konnektoren (jedoch, außerdem)."
+    },
+    {
+     "f": "Globales Lesen – wann?",
+     "b": "Wenn Thema, Hauptaussage oder passende Überschrift gefragt ist: Einleitung, Schluss und Themensätze lesen."
+    },
+    {
+     "f": "Selektives Lesen – wann?",
+     "b": "Wenn gezielt Daten, Namen, Bedingungen gesucht werden (z. B. Anzeigen zuordnen): Text überfliegen, an der Fundstelle genau lesen."
+    },
+    {
+     "f": "Woran erkennt man die Meinung des Autors?",
+     "b": "An wertenden Adjektiven, Modalpartikeln, Konjunktiv II und Kontrastsignalen wie 'allerdings' oder 'dennoch'."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Text: Die Stadtbibliothek verlängert ab März ihre Öffnungszeiten. Montags bis freitags ist sie künftig bis 21 Uhr geöffnet, samstags bleibt es bei 10 bis 16 Uhr. Der Lesesaal im zweiten Stock kann allerdings erst ab Mai abends genutzt werden, weil dort noch die Beleuchtung erneuert wird. Aussage: Ab März kann man die Bibliothek werktags abends bis 21 Uhr besuchen. Richtig, falsch oder nicht im Text?",
+     "o": [
+      "Falsch – die Bibliothek schließt weiterhin um 16 Uhr.",
+      "Nicht im Text – es werden keine Uhrzeiten genannt.",
+      "Richtig – 'montags bis freitags bis 21 Uhr' entspricht 'werktags abends'.",
+      "Falsch – die Verlängerung gilt erst ab Mai.",
+      "Nicht im Text – nur der Samstag wird erwähnt."
+     ],
+     "a": 2,
+     "e": "Der Text sagt ausdrücklich: Montag bis Freitag bis 21 Uhr ab März. 16 Uhr gilt nur für Samstag; 'ab Mai' betrifft nur den Lesesaal. Die Aussage ist also eine Paraphrase und richtig.",
+     "l": 1
+    },
+    {
+     "q": "Text: Die Stadtbibliothek verlängert ab März ihre Öffnungszeiten. Montags bis freitags ist sie künftig bis 21 Uhr geöffnet, samstags bleibt es bei 10 bis 16 Uhr. Der Lesesaal im zweiten Stock kann allerdings erst ab Mai abends genutzt werden, weil dort noch die Beleuchtung erneuert wird. Aussage: Der Lesesaal ist ab März abends geöffnet. Richtig, falsch oder nicht im Text?",
+     "o": [
+      "Falsch",
+      "Richtig",
+      "Nicht im Text",
+      "Richtig, aber nur samstags",
+      "Nicht im Text, weil der Lesesaal nicht erwähnt wird"
+     ],
+     "a": 0,
+     "e": "Der Text widerspricht: Der Lesesaal kann 'erst ab Mai' abends genutzt werden. Wenn der Text das Gegenteil sagt, lautet die Lösung 'falsch', nicht 'nicht im Text'. Das Signalwort 'allerdings' markiert die Einschränkung.",
+     "l": 1
+    },
+    {
+     "q": "Text: Die Stadtbibliothek verlängert ab März ihre Öffnungszeiten. Montags bis freitags ist sie künftig bis 21 Uhr geöffnet, samstags bleibt es bei 10 bis 16 Uhr. Der Lesesaal im zweiten Stock kann allerdings erst ab Mai abends genutzt werden, weil dort noch die Beleuchtung erneuert wird. Aussage: Die Bibliothek stellt für die längeren Öffnungszeiten zusätzliches Personal ein. Richtig, falsch oder nicht im Text?",
+     "o": [
+      "Richtig",
+      "Falsch",
+      "Richtig, weil längere Öffnungszeiten mehr Personal erfordern",
+      "Falsch, weil die Beleuchtung erneuert wird",
+      "Nicht im Text"
+     ],
+     "a": 4,
+     "e": "Über Personal sagt der Text nichts. Logisches Weltwissen ('man braucht wohl mehr Personal') zählt nicht. Die Beleuchtung hat mit Personal nichts zu tun.",
+     "l": 2
+    },
+    {
+     "q": "Text: Immer mehr Hochschulen bieten Prüfungen ausschließlich digital an. Befürworter verweisen auf schnellere Korrekturen und geringeren Papierverbrauch. Kritiker geben zu bedenken, dass nicht alle Studierenden gleich sicher mit der Technik umgehen. Eine Umfrage unter 800 Studierenden ergab, dass knapp zwei Drittel digitale Prüfungen bevorzugen, sofern vorher ein Probedurchlauf angeboten wird. Welche Überschrift passt am besten?",
+     "o": [
+      "Hochschulen schaffen Papierprüfungen gesetzlich ab",
+      "Digitale Prüfungen: Zustimmung unter Bedingungen",
+      "Studierende lehnen Technik an der Uni ab",
+      "Korrekturen dauern immer länger",
+      "Umfrage: Alle Studierenden wollen Probedurchläufe abschaffen"
+     ],
+     "a": 1,
+     "e": "Der Text stellt Pro und Contra dar und endet mit einer Zustimmung, die an eine Bedingung geknüpft ist ('sofern vorher ein Probedurchlauf angeboten wird'). Von Gesetzen, Ablehnung oder längeren Korrekturen ist keine Rede; das Gegenteil wird teils sogar gesagt.",
+     "l": 2
+    },
+    {
+     "q": "Text: Immer mehr Hochschulen bieten Prüfungen ausschließlich digital an. Befürworter verweisen auf schnellere Korrekturen und geringeren Papierverbrauch. Kritiker geben zu bedenken, dass nicht alle Studierenden gleich sicher mit der Technik umgehen. Eine Umfrage unter 800 Studierenden ergab, dass knapp zwei Drittel digitale Prüfungen bevorzugen, sofern vorher ein Probedurchlauf angeboten wird. Was sagt die Umfrage aus?",
+     "o": [
+      "Zwei Drittel der Studierenden lehnen digitale Prüfungen ab.",
+      "800 Hochschulen haben auf digitale Prüfungen umgestellt.",
+      "Fast alle Studierenden sind technisch unsicher.",
+      "Etwa 65 % der Befragten ziehen digitale Prüfungen vor, wenn es vorher eine Probe gibt.",
+      "Die Mehrheit wünscht sich Prüfungen auf Papier, auch mit Probedurchlauf."
+     ],
+     "a": 3,
+     "e": "'Knapp zwei Drittel' sind etwas weniger als 67 %, also ungefähr 65 %. Die Bedingung 'sofern…' wird in der richtigen Option als 'wenn es vorher eine Probe gibt' wiedergegeben. 800 ist die Zahl der Befragten, nicht der Hochschulen.",
+     "l": 2
+    },
+    {
+     "q": "Text: Immer mehr Hochschulen bieten Prüfungen ausschließlich digital an. Befürworter verweisen auf schnellere Korrekturen und geringeren Papierverbrauch. Kritiker geben zu bedenken, dass nicht alle Studierenden gleich sicher mit der Technik umgehen. Eine Umfrage unter 800 Studierenden ergab, dass knapp zwei Drittel digitale Prüfungen bevorzugen, sofern vorher ein Probedurchlauf angeboten wird. Welche Haltung haben die Kritiker?",
+     "o": [
+      "Sie halten Papierprüfungen für umweltfreundlicher.",
+      "Sie befürchten Nachteile für Studierende, die mit Technik weniger vertraut sind.",
+      "Sie meinen, Korrekturen würden langsamer.",
+      "Sie fordern, Prüfungen ganz abzuschaffen.",
+      "Sie bezweifeln die Ergebnisse der Umfrage."
+     ],
+     "a": 1,
+     "e": "'Nicht alle Studierenden gehen gleich sicher mit der Technik um' heißt: Manche sind benachteiligt. Umwelt und Korrekturgeschwindigkeit sind Argumente der Befürworter, nicht der Kritiker.",
+     "l": 1
+    },
+    {
+     "q": "Text: Wer in Deutschland eine Wohnung mietet, zahlt meist eine Kaution. Sie darf höchstens drei Nettokaltmieten betragen und kann in drei Monatsraten gezahlt werden. Nach dem Auszug erhält der Mieter das Geld zurück, sofern keine Schäden oder offenen Forderungen bestehen. Aussage: Die Kaution muss vollständig vor dem Einzug bezahlt werden.",
+     "o": [
+      "Richtig – sonst erhält man keinen Schlüssel.",
+      "Nicht im Text – über die Zahlungsweise wird nichts gesagt.",
+      "Richtig – sie beträgt drei Monatsmieten.",
+      "Nicht im Text – nur der Auszug wird behandelt.",
+      "Falsch – sie kann in drei Monatsraten gezahlt werden."
+     ],
+     "a": 4,
+     "e": "Der Text erlaubt ausdrücklich die Zahlung in drei Raten; die Aussage widerspricht dem Text. Die Höhe (höchstens drei Kaltmieten) betrifft nicht den Zeitpunkt der Zahlung.",
+     "l": 1
+    },
+    {
+     "q": "Text: Wer in Deutschland eine Wohnung mietet, zahlt meist eine Kaution. Sie darf höchstens drei Nettokaltmieten betragen und kann in drei Monatsraten gezahlt werden. Nach dem Auszug erhält der Mieter das Geld zurück, sofern keine Schäden oder offenen Forderungen bestehen. Welche Aussage gibt den Text korrekt wieder?",
+     "o": [
+      "Die Kaution darf drei Nettokaltmieten nicht überschreiten.",
+      "Die Kaution beträgt immer genau drei Warmmieten.",
+      "Der Vermieter darf die Kaution in jedem Fall behalten.",
+      "Mieter erhalten die Kaution nur bei Schäden zurück.",
+      "Eine Kaution ist in Deutschland gesetzlich verboten."
+     ],
+     "a": 0,
+     "e": "'Höchstens' bedeutet Obergrenze, nicht festen Betrag; 'netto kalt' ist nicht 'warm'. Die Rückzahlung erfolgt gerade dann, wenn KEINE Schäden bestehen. Achten Sie auf Mengenwörter wie 'höchstens', 'immer', 'nur'.",
+     "l": 2
+    },
+    {
+     "q": "Welche Lesestrategie ist am sinnvollsten, wenn Sie in zehn Kurzanzeigen die passende für eine Person suchen, die 'eine günstige Unterkunft nahe der Uni ab Oktober' braucht?",
+     "o": [
+      "Detailliertes Lesen aller Anzeigen Wort für Wort",
+      "Nur die Überschriften lesen und raten",
+      "Selektives Lesen: gezielt nach Preis, Lage und Datum suchen",
+      "Globales Lesen der ersten Anzeige und Übertragung auf die anderen",
+      "Zuerst unbekannte Wörter im Wörterbuch nachschlagen"
+     ],
+     "a": 2,
+     "e": "Bei Anzeigenzuordnung zählen einzelne Kriterien (Preis, Ort, Zeitpunkt). Selektives Lesen spart Zeit; erst bei Kandidaten liest man genau. Wort-für-Wort-Lesen kostet zu viel Zeit, Raten nach Überschriften ist unzuverlässig.",
+     "l": 1
+    },
+    {
+     "q": "Text: 'Die neue Regelung gilt zunächst nur für Neukunden; für bestehende Verträge ändert sich vorerst nichts.' Welche Aussage ist richtig?",
+     "o": [
+      "Alle Kunden müssen neue Verträge abschließen.",
+      "Bestehende Verträge werden ab sofort angepasst.",
+      "Die Regelung wird nie für bestehende Verträge gelten.",
+      "Bestandskunden sind von der Regelung derzeit nicht betroffen.",
+      "Neukunden sind von der Regelung ausgenommen."
+     ],
+     "a": 3,
+     "e": "'Vorerst' und 'zunächst' bedeuten 'im Moment', nicht 'nie'. Bestandskunden sind also derzeit nicht betroffen; eine spätere Änderung ist offen. 'Nie' ist zu stark.",
+     "l": 2
+    },
+    {
+     "q": "Text: 'Zwar hat das Projekt die Erwartungen bei den Teilnehmerzahlen übertroffen, die Finanzierung für das kommende Jahr ist jedoch keineswegs gesichert.' Was ist die Hauptaussage?",
+     "o": [
+      "Trotz Erfolg ist die Zukunft des Projekts finanziell unsicher.",
+      "Das Projekt war ein Misserfolg.",
+      "Die Finanzierung ist für mehrere Jahre gesichert.",
+      "Es haben weniger Personen teilgenommen als erwartet.",
+      "Das Projekt wird im kommenden Jahr sicher beendet."
+     ],
+     "a": 0,
+     "e": "'Zwar … jedoch' stellt einen Kontrast her; das Gewicht liegt auf dem zweiten Teil: Die Finanzierung ist 'keineswegs gesichert' (= unsicher). 'Sicher beendet' geht zu weit, 'Misserfolg' widerspricht dem ersten Teil.",
+     "l": 2
+    },
+    {
+     "q": "Welche Wiedergabe ist eine korrekte Paraphrase von: 'Die Zahl der Pendler ist im letzten Jahrzehnt deutlich gestiegen.'?",
+     "o": [
+      "Im letzten Jahr ist die Zahl der Pendler leicht gesunken.",
+      "Pendler fahren heute deutlich längere Strecken.",
+      "Die Zahl der Pendler blieb zehn Jahre lang konstant.",
+      "In den vergangenen zehn Jahren pendeln erheblich mehr Menschen.",
+      "Pendeln ist in den letzten zehn Jahren teurer geworden."
+     ],
+     "a": 3,
+     "e": "Jahrzehnt = zehn Jahre, deutlich gestiegen = erheblich mehr. Länge der Strecke und Kosten sind andere Inhalte; 'letztes Jahr' verändert den Zeitraum.",
+     "l": 1
+    },
+    {
+     "q": "Text: 'Ob die Maßnahme tatsächlich zu weniger Verkehr führt, lässt sich derzeit noch nicht abschließend beurteilen.' Welche Aussage trifft zu?",
+     "o": [
+      "Die Maßnahme hat den Verkehr deutlich reduziert.",
+      "Die Wirkung der Maßnahme ist noch offen.",
+      "Die Maßnahme ist gescheitert.",
+      "Die Maßnahme wurde noch nicht eingeführt.",
+      "Experten lehnen die Maßnahme ab."
+     ],
+     "a": 1,
+     "e": "'Lässt sich noch nicht abschließend beurteilen' = Ergebnis unklar. Weder Erfolg noch Scheitern wird behauptet. Dass die Maßnahme existiert, setzt der Satz voraus.",
+     "l": 1
+    },
+    {
+     "q": "Lückentext (Satz einsetzen): 'Viele Städte setzen auf Fahrradstraßen. ___ Dort haben Radfahrer Vorrang, Autos dürfen nur als Anlieger fahren.' Welcher Satz passt?",
+     "o": [
+      "Deshalb wurden alle Fahrradstraßen wieder abgeschafft.",
+      "Autos sind dort grundsätzlich schneller.",
+      "Dagegen nutzen immer weniger Menschen das Rad.",
+      "Außerdem bauen sie neue Autobahnen.",
+      "Doch was genau ist eine Fahrradstraße?"
+     ],
+     "a": 4,
+     "e": "Der folgende Satz erklärt mit 'Dort' die Eigenschaften einer Fahrradstraße. Die Frage nach der Definition leitet genau diese Erklärung ein. Die anderen Sätze widersprechen dem Kontext oder passen nicht zu 'Dort'.",
+     "l": 2
+    },
+    {
+     "q": "Lückentext: 'Die Forscher befragten 2.000 Haushalte. ___ zeigte sich, dass ältere Menschen häufiger Zeitung lesen.' Welches Wort passt?",
+     "o": [
+      "Trotzdem",
+      "Stattdessen",
+      "Dabei",
+      "Andernfalls",
+      "Obwohl"
+     ],
+     "a": 2,
+     "e": "'Dabei' verweist auf die Befragung (bei dieser Befragung zeigte sich …). 'Trotzdem' und 'stattdessen' setzen einen Gegensatz voraus, 'andernfalls' eine Bedingung. 'Obwohl' ist eine Subjunktion und verlangt Verbendstellung.",
+     "l": 2
+    },
+    {
+     "q": "Zuordnung: Sie suchen eine Überschrift zu einem Text über Schulen, die das Smartphone im Unterricht verbieten, weil Schüler sich besser konzentrieren sollen. Welche passt?",
+     "o": [
+      "Neue Smartphones für alle Schüler",
+      "Lehrer fordern mehr digitale Geräte",
+      "Handyfreie Klassenzimmer für mehr Aufmerksamkeit",
+      "Konzentrationsstörungen durch Lärm im Schulhof",
+      "Schulen verlängern die Pausen"
+     ],
+     "a": 2,
+     "e": "Kernelemente: Verbot von Smartphones + Ziel Konzentration. Nur 'handyfrei' + 'Aufmerksamkeit' trifft beides. Die anderen Überschriften nehmen einzelne Wörter (Smartphone, Konzentration) auf, verändern aber den Inhalt.",
+     "l": 1
+    },
+    {
+     "q": "Text: 'Kritiker halten die Studie für wenig aussagekräftig, da lediglich 40 Personen befragt wurden.' Welchen Kritikpunkt nennt der Text?",
+     "o": [
+      "Die Stichprobe war zu klein.",
+      "Die Fragen waren zu schwer.",
+      "Die Studie wurde nicht veröffentlicht.",
+      "Es wurden zu viele Personen befragt.",
+      "Die Ergebnisse widersprechen früheren Studien."
+     ],
+     "a": 0,
+     "e": "'Lediglich 40 Personen' (= nur) zeigt, dass die Anzahl als zu gering bewertet wird. Fachwort: Stichprobe. Über Fragen, Veröffentlichung oder frühere Studien sagt der Satz nichts.",
+     "l": 2
+    },
+    {
+     "q": "Text: 'Die Teilnahme ist freiwillig, wird aber dringend empfohlen.' Welche Aussage ist falsch?",
+     "o": [
+      "Man muss nicht teilnehmen.",
+      "Die Veranstalter raten zur Teilnahme.",
+      "Wer nicht teilnimmt, verstößt gegen keine Regel.",
+      "Eine Teilnahme wird als wichtig angesehen.",
+      "Die Teilnahme ist Pflicht."
+     ],
+     "a": 4,
+     "e": "Gefragt ist die FALSCHE Aussage. 'Freiwillig' widerspricht 'Pflicht'. Alle anderen Aussagen geben den Satz korrekt wieder. Achtung bei negativ formulierten Fragen: Markieren Sie 'falsch' in der Aufgabenstellung.",
+     "l": 2
+    },
+    {
+     "q": "Kommentar: 'Man mag die Einführung der Gebühr für sinnvoll halten. Dass sie jedoch ohne jede Übergangsfrist erfolgt, ist schlicht unverantwortlich.' Wie bewertet der Autor die Gebühr?",
+     "o": [
+      "Er lehnt jede Gebühr grundsätzlich ab.",
+      "Er kritisiert vor allem die fehlende Übergangszeit, nicht die Gebühr an sich.",
+      "Er begrüßt die Einführung ohne Einschränkung.",
+      "Er hält die Übergangsfrist für zu lang.",
+      "Er äußert keine eigene Meinung."
+     ],
+     "a": 1,
+     "e": "'Man mag … halten' räumt ein (Konzession); mit 'jedoch' folgt die eigentliche Kritik: fehlende Übergangsfrist, bewertet als 'unverantwortlich'. Die Gebühr selbst lehnt er nicht ausdrücklich ab. Wertende Wörter (schlicht, unverantwortlich) zeigen deutlich seine Meinung.",
+     "l": 3
+    },
+    {
+     "q": "Text: 'Nicht der Preis, sondern die mangelnde Zuverlässigkeit hält viele Pendler davon ab, auf die Bahn umzusteigen.' Warum steigen laut Text viele nicht auf die Bahn um?",
+     "o": [
+      "Weil die Bahn zu teuer ist",
+      "Weil es keine Bahnverbindungen gibt",
+      "Weil Pendler lieber Rad fahren",
+      "Weil die Bahn zu unzuverlässig ist",
+      "Weil der Preis und die Zuverlässigkeit gleich wichtig sind"
+     ],
+     "a": 3,
+     "e": "'Nicht A, sondern B' schließt A (Preis) ausdrücklich aus. Der Grund ist B: mangelnde Zuverlässigkeit. Der Distraktor 'zu teuer' nutzt das Textwort 'Preis'.",
+     "l": 1
+    },
+    {
+     "q": "Text: 'Die Ergebnisse legen nahe, dass Bewegung das Gedächtnis fördert. Einen kausalen Zusammenhang belegen sie allerdings nicht.' Welche Schlussfolgerung ist zulässig?",
+     "o": [
+      "Bewegung verbessert nachweislich das Gedächtnis.",
+      "Bewegung und bessere Gedächtnisleistung treten zusammen auf, Ursache und Wirkung sind aber nicht bewiesen.",
+      "Bewegung schadet dem Gedächtnis.",
+      "Die Studie hat keinerlei Zusammenhang gefunden.",
+      "Gedächtnistraining führt zu mehr Bewegung."
+     ],
+     "a": 1,
+     "e": "'Legen nahe' = deuten darauf hin; 'kausalen Zusammenhang belegen sie nicht' = keine bewiesene Ursache. Die Option 'nachweislich' übertreibt; 'keinerlei Zusammenhang' untertreibt. In wissenschaftlichen Texten (TestDaF, DSH) ist dieser Unterschied zwischen Korrelation und Kausalität häufig prüfungsrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Text: 'Die Zahl der Neuanmeldungen hat sich binnen fünf Jahren verdreifacht – von 1.200 auf 3.600.' Welche Aussage stimmt?",
+     "o": [
+      "Die Zahl hat sich um 300 erhöht.",
+      "Die Zahl hat sich verdoppelt.",
+      "Die Zahl ist um ein Drittel gestiegen.",
+      "Die Zahl ist in jedem Jahr gleich stark gestiegen.",
+      "Die Zahl ist um 2.400 gestiegen."
+     ],
+     "a": 4,
+     "e": "3.600 − 1.200 = 2.400; 3.600 : 1.200 = 3, also verdreifacht. 'Um ein Drittel' wäre nur 1.600. Über den jährlichen Verlauf sagt der Text nichts.",
+     "l": 2
+    },
+    {
+     "q": "Textrekonstruktion: Welche Reihenfolge ergibt einen logischen Absatz? (1) Diese Methode ist jedoch zeitaufwendig. (2) Viele Lernende schreiben neue Wörter auf Karteikarten. (3) Deshalb nutzen inzwischen viele eine App. (4) Die App wiederholt schwierige Wörter automatisch häufiger.",
+     "o": [
+      "2 – 1 – 3 – 4",
+      "1 – 2 – 3 – 4",
+      "2 – 3 – 1 – 4",
+      "3 – 4 – 2 – 1",
+      "4 – 3 – 1 – 2"
+     ],
+     "a": 0,
+     "e": "Satz 2 führt das Thema ein; 'Diese Methode … jedoch' (1) verweist auf die Karteikarten; 'Deshalb' (3) zieht die Konsequenz; 'Die App' (4) mit bestimmtem Artikel setzt voraus, dass die App schon erwähnt wurde. Verweiswörter entscheiden die Reihenfolge.",
+     "l": 3
+    },
+    {
+     "q": "Text: 'Kaum ein Unternehmen der Branche verzichtet heute noch auf Homeoffice-Angebote.' Was bedeutet das?",
+     "o": [
+      "Kaum ein Unternehmen bietet Homeoffice an.",
+      "Homeoffice wurde in der Branche verboten.",
+      "Fast alle Unternehmen der Branche bieten Homeoffice an.",
+      "Die Unternehmen verzichten zunehmend auf Homeoffice.",
+      "Nur wenige Mitarbeiter wollen im Homeoffice arbeiten."
+     ],
+     "a": 2,
+     "e": "Doppelte Verneinung: 'kaum ein … verzichtet' = fast keines verzichtet = fast alle bieten es an. Viele Kandidaten lesen nur 'kaum' und wählen die gegenteilige Bedeutung.",
+     "l": 3
+    },
+    {
+     "q": "Forumsbeitrag: 'Ich war anfangs skeptisch, was Online-Kurse angeht. Mittlerweile schätze ich vor allem, dass ich mir die Zeit frei einteilen kann – auch wenn mir der direkte Austausch manchmal fehlt.' Welche Haltung hat die Person heute?",
+     "o": [
+      "Durchweg negativ",
+      "Immer noch skeptisch",
+      "Völlig gleichgültig",
+      "Überwiegend positiv, mit einer Einschränkung",
+      "Begeistert ohne jeden Vorbehalt"
+     ],
+     "a": 3,
+     "e": "'Anfangs skeptisch' beschreibt die Vergangenheit; 'mittlerweile schätze ich' die Gegenwart (positiv); 'auch wenn mir … fehlt' ist eine Einschränkung. Bei Meinungsfragen in Goethe-Forentexten zählen Zeitsignale wie anfangs/mittlerweile.",
+     "l": 2
+    },
+    {
+     "q": "Regeltext (Hausordnung): 'Fahrräder dürfen ausschließlich im Hof abgestellt werden. Das Abstellen im Treppenhaus ist aus Brandschutzgründen untersagt.' Welche Aussage stimmt?",
+     "o": [
+      "Im Treppenhaus dürfen keine Fahrräder stehen.",
+      "Fahrräder dürfen im Hof und im Treppenhaus stehen.",
+      "Fahrräder sind im ganzen Haus verboten.",
+      "Das Treppenhaus darf nur kurzzeitig genutzt werden.",
+      "Der Brandschutz gilt nur für den Hof."
+     ],
+     "a": 0,
+     "e": "'Ausschließlich im Hof' = nur dort; 'untersagt' = verboten. Regeltexte (Goethe B2 Lesen) arbeiten mit Wörtern wie untersagt, gestattet, zulässig, verpflichtet – diese müssen Sie sicher verstehen.",
+     "l": 1
+    },
+    {
+     "q": "Welches Wort aus einem Regeltext bedeutet 'erlaubt'?",
+     "o": [
+      "untersagt",
+      "verpflichtend",
+      "ausgeschlossen",
+      "gestattet",
+      "unzulässig"
+     ],
+     "a": 3,
+     "e": "'Gestattet' = erlaubt. 'Untersagt', 'ausgeschlossen', 'unzulässig' = verboten bzw. nicht möglich; 'verpflichtend' = Pflicht. Typisches Wortfeld in Haus-, Bibliotheks- und Teilnahmebedingungen.",
+     "l": 1
+    },
+    {
+     "q": "Grafikvergleich (TestDaF-Stil): Ein Text sagt 'Der Anteil der Studierenden, die neben dem Studium arbeiten, ist seit 2015 kontinuierlich gesunken.' Die Grafik zeigt: 2015 60 %, 2018 64 %, 2021 58 %, 2024 55 %. Was stellen Sie fest?",
+     "o": [
+      "Text und Grafik stimmen vollständig überein.",
+      "Der Text ist ungenau: Der Anteil stieg zunächst und sank erst danach.",
+      "Die Grafik zeigt einen kontinuierlichen Anstieg.",
+      "Der Anteil hat sich seit 2015 halbiert.",
+      "Die Grafik enthält keine Angaben zu 2018."
+     ],
+     "a": 1,
+     "e": "'Kontinuierlich gesunken' bedeutet ohne Unterbrechung. Die Grafik zeigt aber 2018 einen Anstieg (60 → 64 %). Gesamt sinkt der Wert nur von 60 auf 55 %, also keine Halbierung. Im digitalen TestDaF sollen solche inhaltlichen Fehler beim Vergleich von Text und Grafik erkannt werden.",
+     "l": 3
+    },
+    {
+     "q": "Text: 'Die Verlängerung der Frist wurde zwar beantragt, bislang aber nicht bewilligt.' Was ist der aktuelle Stand?",
+     "o": [
+      "Die Frist wurde verlängert.",
+      "Der Antrag wurde abgelehnt.",
+      "Niemand hat eine Verlängerung beantragt.",
+      "Die Frist ist bereits abgelaufen.",
+      "Es gibt noch keine Zustimmung zur Fristverlängerung."
+     ],
+     "a": 4,
+     "e": "'Bislang nicht bewilligt' = bis jetzt nicht genehmigt; das heißt aber nicht 'abgelehnt' – die Entscheidung kann noch ausstehen. Unterscheiden Sie 'noch nicht' von 'nicht'.",
+     "l": 3
+    },
+    {
+     "q": "Wissenschaftlicher Text (DSH-Stil): 'Während frühere Untersuchungen vor allem soziale Faktoren betonten, rückt die neuere Forschung genetische Einflüsse stärker in den Vordergrund.' Was beschreibt der Satz?",
+     "o": [
+      "Die Widerlegung aller sozialen Faktoren",
+      "Die Übereinstimmung alter und neuer Forschung",
+      "Einen Wandel des Forschungsschwerpunkts",
+      "Den Verzicht auf jede Forschung zu Genen",
+      "Ein Experiment mit Zwillingen"
+     ],
+     "a": 2,
+     "e": "'Während' zeigt hier einen Gegensatz zwischen früher und heute; 'stärker in den Vordergrund rücken' = mehr Gewicht geben. Soziale Faktoren werden nicht 'widerlegt', nur weniger betont. Eine Zwillingsstudie wird nicht erwähnt.",
+     "l": 3
+    },
+    {
+     "q": "Text: 'Der Bericht bestätigt im Wesentlichen die Ergebnisse der Vorgängerstudie, weicht jedoch in einem Punkt ab: Die Kosten werden deutlich höher eingeschätzt.' Welche Aussage ist richtig?",
+     "o": [
+      "Der Bericht widerspricht der Vorgängerstudie vollständig.",
+      "Die Kosten werden niedriger eingeschätzt als zuvor.",
+      "Beide Studien kommen zu ähnlichen Ergebnissen, unterscheiden sich aber bei den Kosten.",
+      "Die Studien sind in allen Punkten identisch.",
+      "Die Vorgängerstudie enthielt keine Kostenschätzung."
+     ],
+     "a": 2,
+     "e": "'Im Wesentlichen bestätigt' = weitgehend gleich; 'weicht in einem Punkt ab' = ein Unterschied: höhere Kosten. Ob die alte Studie keine Schätzung enthielt, steht nicht im Text – aus 'höher eingeschätzt' folgt eher, dass sie eine hatte.",
+     "l": 3
+    },
+    {
+     "q": "Sie haben im Lesen-Teil noch fünf Minuten und drei Items unbearbeitet. Was ist am sinnvollsten?",
+     "o": [
+      "Jedes Item kurz bearbeiten und notfalls begründet raten",
+      "Die Items leer lassen, um keinen Fehler zu machen",
+      "Den längsten Text noch einmal vollständig lesen",
+      "Nur das erste Item gründlich bearbeiten",
+      "Die bereits gelösten Items noch einmal ändern"
+     ],
+     "a": 0,
+     "e": "Bei Aufgaben ohne Minuspunkte (gilt für die gängigen Prüfungen; Durchführungsbestimmungen prüfen) bringt eine leere Antwort sicher null Punkte. Schnelles Prüfen der Schlüsselstelle und begründetes Raten erhöhen die Chance. Gelöste Antworten ohne neuen Grund zu ändern ist riskant.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "dt_hoeren",
+   "title": "Hörverstehen: Durchsagen, Gespräche, Vorträge",
+   "minutes": 8,
+   "summary": [
+    [
+     "Vor dem Hören",
+     "Die Lesezeit vor dem Hören ist die wichtigste Phase: Items lesen, Schlüsselwörter markieren, Erwartungen bilden (Wer spricht? Wo? Worum geht es?). Wer vorbereitet hört, erkennt die relevante Stelle sofort."
+    ],
+    [
+     "Durchsagen",
+     "Bei Durchsagen (Bahnhof, Flughafen, Kaufhaus, Radio) zählen Details: Gleis, Uhrzeit, Ort, Grund einer Änderung. Oft wird eine erste Information später korrigiert ('statt', 'nicht … sondern', 'Achtung, Änderung')."
+    ],
+    [
+     "Gespräche",
+     "In Gesprächen ändern Sprecher ihre Meinung oder einigen sich am Ende auf etwas anderes als zuerst vorgeschlagen. Die Lösung ist meist das Ergebnis, nicht der erste Vorschlag."
+    ],
+    [
+     "Vorträge",
+     "Vorträge haben eine Gliederung: Einleitung, Hauptpunkte, Zusammenfassung. Gliederungssignale (erstens, kommen wir nun zu, abschließend) helfen beim Mitschreiben. DSH und TestDaF arbeiten mit vorlesungsähnlichen Texten."
+    ],
+    [
+     "Notizen",
+     "Notieren Sie Stichwörter, Zahlen, Abkürzungen und Pfeile statt ganzer Sätze. Eine einfache Struktur (Thema – Punkt 1, 2, 3 – Fazit) macht Notizen später nutzbar."
+    ],
+    [
+     "Signalwörter",
+     "Gegensatz (aber, allerdings), Korrektur (eigentlich, genauer gesagt), Betonung (entscheidend ist, vor allem), Beispiel (zum Beispiel, etwa), Ergebnis (also, das heißt) – diese Wörter kündigen prüfungsrelevante Informationen an."
+    ],
+    [
+     "Distraktoren",
+     "Im Hörtext werden oft mehrere Uhrzeiten, Orte oder Preise genannt; nur einer ist die Lösung. Typische Fallen: zuerst genannte und dann verworfene Information, Information über eine andere Person, wörtlich gehörtes Wort mit falscher Aussage."
+    ],
+    [
+     "Einmal oder zweimal hören",
+     "Das hängt von Prüfung und Teil ab. Laut DSH-Musterprüfungsordnung wird der Hörtext zweimal präsentiert, Notizen sind erlaubt. Im digitalen TestDaF wird jeder Text laut Prüfungsbeschreibung einmal gehört. Beim Goethe-Zertifikat und telc steht es in der jeweiligen Aufgabenanweisung."
+    ]
+   ],
+   "mustKnow": [
+    "Vor dem Hören Items lesen und Schlüsselwörter markieren.",
+    "Bei Durchsagen auf Korrekturen achten: statt, nicht … sondern, Änderung.",
+    "In Gesprächen zählt das Ergebnis, nicht der erste Vorschlag.",
+    "Wenn eine Person etwas zitiert oder über andere spricht, ist das nicht unbedingt ihre eigene Meinung.",
+    "Gliederungssignale in Vorträgen strukturieren die Notizen.",
+    "Notizen: Stichwörter, Zahlen, Symbole – keine ganzen Sätze.",
+    "DSH: Hörtext wird zweimal präsentiert, Notizen erlaubt (HRK-Musterprüfungsordnung).",
+    "Digitaler TestDaF Hören: 7 Aufgaben, ca. 40 Minuten, jeder Text einmal (laut Prüfungsbeschreibung).",
+    "Paraphrase erkennen: Im Hörtext 'ausgebucht', im Item 'keine Plätze mehr frei'.",
+    "Nach dem Hören keine Lücke lassen: plausibelste Option wählen."
+   ],
+   "haps": [
+    {
+     "f": "Was ist die häufigste Falle in Durchsagen?",
+     "b": "Eine Information wird genannt und dann korrigiert (z. B. 'nicht von Gleis 4, sondern von Gleis 7'). Die korrigierte ist die Lösung.",
+     "hot": true
+    },
+    {
+     "f": "Worauf achten Sie bei Gesprächen mit Planung?",
+     "b": "Auf das Ergebnis am Ende: Vorschläge werden abgelehnt, geändert, kombiniert.",
+     "hot": true
+    },
+    {
+     "f": "Drei Gliederungssignale in Vorträgen",
+     "b": "Zunächst / erstens …; Kommen wir nun zu …; Abschließend / Zusammenfassend lässt sich sagen …"
+    },
+    {
+     "f": "Wie notiert man Zahlen und Tendenzen schnell?",
+     "b": "Ziffern und Symbole: ↑ steigt, ↓ sinkt, = gleich, → führt zu, ≠ Gegensatz."
+    },
+    {
+     "f": "Signal für eine Korrektur des Sprechers",
+     "b": "eigentlich, genauer gesagt, ich meine, nein, Moment, Entschuldigung, ich korrigiere mich"
+    },
+    {
+     "f": "Was tun, wenn man eine Stelle verpasst?",
+     "b": "Nicht hängen bleiben, sofort beim nächsten Item weiterhören; am Ende plausibelste Antwort wählen."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Transcript: 'Achtung an Gleis 4: Der Regionalexpress nach Leipzig, planmäßige Abfahrt 14:12 Uhr, fährt heute ausnahmsweise von Gleis 7.' Von welchem Gleis fährt der Zug?",
+     "o": [
+      "Von Gleis 4",
+      "Von Gleis 7",
+      "Von Gleis 14",
+      "Von Gleis 12",
+      "Der Zug fällt aus"
+     ],
+     "a": 1,
+     "e": "Die Durchsage wird an Gleis 4 gemacht, der Zug fährt aber 'ausnahmsweise von Gleis 7'. Gleis 4 ist der Distraktor; 14 und 12 stammen aus der Uhrzeit.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: 'Liebe Kundinnen und Kunden, unser Geschäft schließt heute wegen einer Betriebsversammlung bereits um 18 Uhr statt um 20 Uhr. Morgen sind wir wie gewohnt für Sie da.' Was stimmt?",
+     "o": [
+      "Das Geschäft hat morgen geschlossen.",
+      "Das Geschäft schließt heute um 20 Uhr.",
+      "Die Öffnungszeiten ändern sich dauerhaft.",
+      "Heute schließt das Geschäft zwei Stunden früher.",
+      "Das Geschäft öffnet heute später."
+     ],
+     "a": 3,
+     "e": "'Bereits um 18 Uhr statt um 20 Uhr' = früher als üblich; 'morgen wie gewohnt' = keine dauerhafte Änderung. 20 Uhr ist die normale, nicht die heutige Zeit.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Radio): 'Auf der A7 zwischen Hamburg-Nord und Quickborn staut es sich nach einem Unfall auf acht Kilometern. Die Polizei empfiehlt, über die B4 auszuweichen.' Was wird empfohlen?",
+     "o": [
+      "Auf der A7 zu bleiben",
+      "Eine andere Straße zu nehmen",
+      "Mit dem Zug zu fahren",
+      "Die Polizei anzurufen",
+      "Acht Kilometer zu Fuß zu gehen"
+     ],
+     "a": 1,
+     "e": "'Ausweichen über die B4' = eine andere Strecke nehmen. Die anderen Optionen werden nicht gesagt; 'acht Kilometer' ist die Staulänge.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: Frau: 'Sollen wir uns am Freitag um sieben im Café treffen?' Mann: 'Freitag ist schlecht, da habe ich Training. Wie wäre es mit Samstag?' Frau: 'Samstag geht, aber erst ab acht.' Mann: 'Gut, dann acht Uhr.' Wann treffen sie sich?",
+     "o": [
+      "Am Freitag um sieben",
+      "Am Samstag um sieben",
+      "Am Freitag um acht",
+      "Sie treffen sich nicht",
+      "Am Samstag um acht"
+     ],
+     "a": 4,
+     "e": "Der erste Vorschlag (Freitag, sieben) wird abgelehnt. Ergebnis: Samstag ab acht, bestätigt mit 'dann acht Uhr'. In Planungsgesprächen zählt das Ende.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: Studentin: 'Ich wollte eigentlich das Seminar zur Stadtsoziologie belegen, aber das war schon voll. Jetzt mache ich Migrationsforschung – das passt sogar besser zu meiner Bachelorarbeit.' Welches Seminar besucht die Studentin?",
+     "o": [
+      "Migrationsforschung",
+      "Stadtsoziologie",
+      "Beide Seminare",
+      "Keines, weil alle Seminare voll sind",
+      "Ein Seminar zur Bachelorarbeit"
+     ],
+     "a": 0,
+     "e": "'Eigentlich … aber … schon voll' zeigt, dass der ursprüngliche Plan nicht geklappt hat. 'Jetzt mache ich Migrationsforschung' ist die Lösung. 'Bachelorarbeit' ist kein Seminar.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Interview): Moderator: 'Viele sagen, Ehrenamt sei heute weniger gefragt.' Expertin: 'Das hört man oft. Unsere Zahlen zeigen aber, dass sich nicht weniger Menschen engagieren – sie tun es nur kürzer und projektbezogener.' Was sagt die Expertin?",
+     "o": [
+      "Immer weniger Menschen engagieren sich ehrenamtlich.",
+      "Ehrenamt ist heute kaum noch gefragt.",
+      "Das Engagement hat sich in seiner Form verändert, nicht in seinem Umfang an Personen.",
+      "Menschen engagieren sich heute länger als früher.",
+      "Die Expertin hat keine Zahlen."
+     ],
+     "a": 2,
+     "e": "Die Expertin widerspricht der verbreiteten Meinung ('Das hört man oft. … aber'): nicht weniger Menschen, aber kürzer und projektbezogen. 'Weniger gefragt' ist die zitierte Meinung anderer – ein typischer Distraktor.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Vortrag): 'Kommen wir nun zum zweiten Faktor, der Urbanisierung. Ich möchte hier vor allem auf die Folgen für die Wasserversorgung eingehen.' Was ist der Schwerpunkt dieses Abschnitts?",
+     "o": [
+      "Der erste Faktor des Vortrags",
+      "Die Geschichte der Urbanisierung",
+      "Wasserknappheit auf dem Land",
+      "Auswirkungen der Verstädterung auf die Wasserversorgung",
+      "Die Zusammenfassung des Vortrags"
+     ],
+     "a": 3,
+     "e": "'Kommen wir nun zu' kündigt einen neuen Gliederungspunkt an; 'vor allem auf … eingehen' nennt den Schwerpunkt: Folgen für die Wasserversorgung. Urbanisierung = Verstädterung (Paraphrase).",
+     "l": 2
+    },
+    {
+     "q": "Transcript: 'Die Führung durch die Ausstellung beginnt um 11 Uhr im Foyer. Bitte beachten Sie: Wegen Bauarbeiten ist der Haupteingang geschlossen; nutzen Sie den Seiteneingang in der Museumsstraße.' Wo sollen Besucher hineingehen?",
+     "o": [
+      "Durch den Seiteneingang",
+      "Durch den Haupteingang",
+      "Durch das Foyer im ersten Stock",
+      "Durch den Notausgang",
+      "Durch die Baustelle"
+     ],
+     "a": 0,
+     "e": "Der Haupteingang ist geschlossen, der Seiteneingang soll benutzt werden. Das Foyer ist der Treffpunkt drinnen, nicht der Eingang.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: Mann: 'Der Kurs kostet 240 Euro, für Studierende gibt es zehn Prozent Rabatt, und wer sich bis Ende des Monats anmeldet, bekommt nochmal 20 Euro Nachlass.' Die Frau ist keine Studentin und meldet sich nächste Woche, also vor Monatsende, an. Wie viel zahlt sie?",
+     "o": [
+      "240 Euro",
+      "216 Euro",
+      "196 Euro",
+      "220 Euro",
+      "200 Euro"
+     ],
+     "a": 3,
+     "e": "Kein Studierendenrabatt, aber Frühbucher-Nachlass: 240 − 20 = 220 Euro. 216 wäre nur der Studentenpreis, 196 beide Rabatte zusammen. Bei Zahlen im Hörtext alle Bedingungen mitnotieren.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: Frau: 'Ich finde die Idee mit dem gemeinsamen Garten super.' Mann: 'Ja, schon … nur, wer gießt im Sommer, wenn alle im Urlaub sind? Das müssten wir vorher klären.' Wie steht der Mann zur Idee?",
+     "o": [
+      "Völlig ablehnend",
+      "Grundsätzlich positiv, aber mit einem organisatorischen Bedenken",
+      "Begeistert ohne Einwände",
+      "Gleichgültig",
+      "Er möchte den Garten allein nutzen"
+     ],
+     "a": 1,
+     "e": "'Ja, schon … nur' ist eine typische Zustimmung mit Einschränkung. Er lehnt nicht ab, er will eine praktische Frage vorher klären. Die Intonation und Partikeln (schon, nur) sind wichtige Signale.",
+     "l": 2
+    },
+    {
+     "q": "Welche Notiz gibt diesen Vortragsausschnitt am effizientesten wieder? Transcript: 'Seit 2010 ist der Anteil erneuerbarer Energien am Stromverbrauch deutlich gestiegen, vor allem durch den Ausbau der Windkraft.'",
+     "o": [
+      "Erneuerbare Energien sind gut für die Umwelt",
+      "2010: Windkraft erfunden",
+      "Anteil Strom ↓ seit 2010",
+      "Seit dem Jahr 2010 ist der Anteil der erneuerbaren Energien am Stromverbrauch deutlich gestiegen",
+      "seit 2010 Anteil Erneuerbare ↑ deutlich – v. a. Windkraft"
+     ],
+     "a": 4,
+     "e": "Gute Notizen enthalten Zeit, Tendenz, Ursache – kurz und mit Symbolen. Der vollständige Satz ist zu langsam, die anderen Notizen sind falsch oder enthalten eine Bewertung, die nicht gesagt wurde.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Vortrag): 'Man könnte nun meinen, dass höhere Löhne automatisch zu höherer Zufriedenheit führen. Die Daten sprechen jedoch eine andere Sprache.' Was will der Sprecher ausdrücken?",
+     "o": [
+      "Höhere Löhne führen immer zu höherer Zufriedenheit.",
+      "Die Daten sind unzuverlässig.",
+      "Höhere Löhne führen nicht automatisch zu höherer Zufriedenheit.",
+      "Zufriedenheit lässt sich nicht messen.",
+      "Löhne sind in den letzten Jahren gesunken."
+     ],
+     "a": 2,
+     "e": "'Man könnte meinen' führt eine Gegenposition ein, 'jedoch … eine andere Sprache' widerlegt sie. Distraktor: die zitierte, aber abgelehnte Annahme.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: 'Die Sprechstunde von Professor Albers entfällt diese Woche. Studierende mit dringenden Fragen wenden sich bitte an Frau Dr. Kühn, und zwar per E-Mail, nicht telefonisch.' Was sollen Studierende mit dringenden Fragen tun?",
+     "o": [
+      "Professor Albers anrufen",
+      "Frau Dr. Kühn anrufen",
+      "Frau Dr. Kühn eine E-Mail schreiben",
+      "Bis nächste Woche warten",
+      "Zur Sprechstunde von Professor Albers gehen"
+     ],
+     "a": 2,
+     "e": "Zwei Personen und zwei Kanäle werden genannt. Richtig: Kühn + E-Mail. 'Nicht telefonisch' schließt den Anruf aus; Albers' Sprechstunde entfällt.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Radiogespräch): 'Herr Weber, Sie haben drei Jahre in Japan gelebt. Was war die größte Umstellung?' – 'Viele denken, die Sprache. Die war tatsächlich schwer, aber viel mehr hat mich überrascht, wie früh dort Geschäfte schließen – nein, Moment, ich meine die Arbeitszeiten: Wie lange alle im Büro bleiben.' Was war für Herrn Weber die größte Umstellung?",
+     "o": [
+      "Die langen Arbeitszeiten im Büro",
+      "Die Sprache",
+      "Die frühen Ladenschlusszeiten",
+      "Das Essen",
+      "Das Klima"
+     ],
+     "a": 0,
+     "e": "Herr Weber korrigiert sich ('nein, Moment, ich meine'). Die Sprache war schwer, aber nicht die größte Umstellung; die Ladenschlusszeiten werden zurückgenommen. Selbstkorrekturen sind ein typisches Prüfungsmittel.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: 'Laut einer Umfrage nutzen 70 Prozent der Jugendlichen täglich soziale Medien, aber nur 30 Prozent vertrauen den dort verbreiteten Nachrichten.' Welche Aussage passt?",
+     "o": [
+      "30 Prozent der Jugendlichen nutzen täglich soziale Medien.",
+      "Die meisten Jugendlichen vertrauen Nachrichten in sozialen Medien.",
+      "70 Prozent der Jugendlichen vertrauen sozialen Medien.",
+      "Jugendliche lesen keine Nachrichten.",
+      "Die meisten Jugendlichen nutzen soziale Medien täglich, vertrauen den Nachrichten dort aber mehrheitlich nicht."
+     ],
+     "a": 4,
+     "e": "Zwei Zahlen, zwei Aussagen: 70 % Nutzung, 30 % Vertrauen. Distraktoren vertauschen die Zahlen. Notieren Sie Zahlen immer zusammen mit dem Bezug.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Seminargespräch): Studentin A: 'Ich würde die Umfrage online machen, das geht schneller.' Student B: 'Stimmt, aber dann erreichen wir ältere Menschen kaum. Wie wäre es, wenn wir beides kombinieren?' Studentin A: 'Okay, online plus ein paar persönliche Interviews im Seniorenzentrum.' Wofür entscheiden sie sich?",
+     "o": [
+      "Nur für eine Online-Umfrage",
+      "Für eine Kombination aus Online-Umfrage und persönlichen Interviews",
+      "Nur für persönliche Interviews",
+      "Gegen jede Umfrage",
+      "Für eine telefonische Befragung"
+     ],
+     "a": 1,
+     "e": "Vorschlag A (online) wird durch Einwand B ergänzt; A stimmt der Kombination zu. Die Lösung ist das gemeinsame Ergebnis.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: 'Das Konzert im Stadtpark findet trotz der Wetterwarnung statt. Sollte es allerdings zu Gewitter kommen, wird es in die Stadthalle verlegt.' Welche Aussage stimmt?",
+     "o": [
+      "Das Konzert ist wegen der Wetterwarnung abgesagt.",
+      "Das Konzert findet in jedem Fall in der Stadthalle statt.",
+      "Bei Gewitter wird das Konzert verschoben.",
+      "Bei Gewitter findet das Konzert in der Stadthalle statt.",
+      "Das Konzert findet nur bei Sonne statt."
+     ],
+     "a": 3,
+     "e": "'Trotz' = es findet statt; 'sollte es … kommen' = Bedingung; dann Ortswechsel, nicht Verschiebung. Bedingungen ('falls', 'sollte', 'bei') genau notieren.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Vortrag): 'Lassen Sie mich das an einem Beispiel verdeutlichen: In Kopenhagen werden rund die Hälfte der Wege zur Arbeit oder Ausbildung mit dem Rad zurückgelegt.' Welche Funktion hat dieser Satz im Vortrag?",
+     "o": [
+      "Er fasst den gesamten Vortrag zusammen.",
+      "Er veranschaulicht eine vorher gemachte Aussage mit einem Beispiel.",
+      "Er leitet ein neues Thema ein.",
+      "Er widerlegt eine frühere Aussage.",
+      "Er nennt eine Quelle für eine Statistik."
+     ],
+     "a": 1,
+     "e": "'Lassen Sie mich das an einem Beispiel verdeutlichen' ist ein Signal für ein Beispiel (Funktion: Veranschaulichung). Fragen nach der Funktion einer Äußerung kommen in akademischen Hörtexten vor. Die Zahl ist hier nur Teil des Beispiels.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: 'Für die Exkursion brauchen Sie festes Schuhwerk und Regenkleidung. Verpflegung wird gestellt, Getränke bringen Sie bitte selbst mit.' Was müssen die Teilnehmenden NICHT mitbringen?",
+     "o": [
+      "Getränke",
+      "Regenkleidung",
+      "Feste Schuhe",
+      "Wanderschuhe oder andere feste Schuhe",
+      "Essen"
+     ],
+     "a": 4,
+     "e": "'Verpflegung wird gestellt' = das Essen wird organisiert. Getränke, Regenkleidung und Schuhe müssen mitgebracht werden. Achten Sie auf das großgeschriebene NICHT in der Frage.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: 'Die Bibliothek bleibt über die Feiertage geschlossen. Die Rückgabefrist für ausgeliehene Bücher verlängert sich automatisch um diesen Zeitraum; Mahngebühren fallen nicht an.' Was müssen Nutzer tun?",
+     "o": [
+      "Nichts – die Frist verlängert sich automatisch.",
+      "Die Bücher vor den Feiertagen zurückgeben.",
+      "Eine Verlängerung beantragen.",
+      "Mahngebühren bezahlen.",
+      "Die Bücher per Post zurückschicken."
+     ],
+     "a": 0,
+     "e": "'Verlängert sich automatisch' bedeutet: kein Antrag nötig. 'Mahngebühren fallen nicht an' schließt Gebühren aus.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Diskussion): Moderatorin: 'Frau Ritter, sind Sie für die Vier-Tage-Woche?' Frau Ritter: 'In der Verwaltung kann ich mir das gut vorstellen. In der Pflege halte ich das unter den derzeitigen Personalbedingungen für unrealistisch.' Welche Position vertritt Frau Ritter?",
+     "o": [
+      "Sie lehnt die Vier-Tage-Woche überall ab.",
+      "Sie fordert die Vier-Tage-Woche für alle Berufe.",
+      "Sie hält die Vier-Tage-Woche je nach Branche für unterschiedlich umsetzbar.",
+      "Sie meint, in der Pflege sei die Vier-Tage-Woche schon üblich.",
+      "Sie äußert sich nicht zur Pflege."
+     ],
+     "a": 2,
+     "e": "Differenzierte Position: Verwaltung ja, Pflege derzeit unrealistisch. Pauschale Optionen ('überall', 'für alle') sind falsch.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: 'Wer an der Prüfung teilnehmen möchte, muss sich bis zum 15. online anmelden. Eine Anmeldung im Prüfungsamt ist nur in Ausnahmefällen möglich, etwa bei technischen Problemen.' Wann ist die Anmeldung im Prüfungsamt möglich?",
+     "o": [
+      "Immer, als Alternative zur Online-Anmeldung",
+      "Nur nach dem 15.",
+      "Nie",
+      "Nur ausnahmsweise, zum Beispiel bei technischen Problemen",
+      "Nur für ausländische Studierende"
+     ],
+     "a": 3,
+     "e": "'Nur in Ausnahmefällen, etwa bei …' begrenzt die Möglichkeit. 'Immer' ignoriert 'nur', 'nie' ignoriert 'Ausnahmefälle'.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Vorlesung): 'Der Begriff Nachhaltigkeit stammt ursprünglich aus der Forstwirtschaft: Man sollte nur so viel Holz schlagen, wie nachwachsen kann. Heute wird er deutlich breiter verwendet.' Was sagt die Dozentin über den Begriff?",
+     "o": [
+      "Er hat seinen Ursprung in der Forstwirtschaft und wird heute weiter gefasst.",
+      "Er wird heute ausschließlich in der Forstwirtschaft verwendet.",
+      "Er stammt aus der Wirtschaftswissenschaft.",
+      "Seine Bedeutung ist heute enger als früher.",
+      "Er bedeutet, möglichst viel Holz zu schlagen."
+     ],
+     "a": 0,
+     "e": "Zwei Informationen: Ursprung (Forstwirtschaft, nur so viel schlagen wie nachwächst) und heutiger Gebrauch (breiter). 'Enger' und 'ausschließlich' verdrehen 'breiter'.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: Mann: 'Hast du das Buch zurückgegeben?' Frau: 'Wollte ich, aber die Bibliothek hatte zu. Ich bring's morgen früh vorbei – ach nein, morgen habe ich den Zahnarzt. Dann eben übermorgen.' Wann will die Frau das Buch zurückgeben?",
+     "o": [
+      "Heute",
+      "Morgen früh",
+      "Nach dem Zahnarzt morgen",
+      "Übermorgen",
+      "Gar nicht"
+     ],
+     "a": 3,
+     "e": "Erst 'morgen früh', dann Korrektur wegen Zahnarzt, Ergebnis 'übermorgen'. Mehrere Zeitpunkte in einem Gespräch: die letzte gültige Aussage zählt.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Vortrag): 'Zusammenfassend lässt sich festhalten: Die Maßnahme hat zwar kurzfristig Kosten verursacht, langfristig aber zu erheblichen Einsparungen geführt.' Welche Aussage fasst das Fazit zusammen?",
+     "o": [
+      "Die Maßnahme war insgesamt zu teuer.",
+      "Die Maßnahme hat sich langfristig finanziell gelohnt.",
+      "Die Maßnahme hatte keine Wirkung.",
+      "Die Maßnahme hat nur kurzfristig Geld gespart.",
+      "Die Kosten sind langfristig gestiegen."
+     ],
+     "a": 1,
+     "e": "'Zusammenfassend' markiert das Fazit. 'Zwar kurzfristig Kosten, langfristig aber Einsparungen' = insgesamt lohnend. Die Optionen vertauschen kurz- und langfristig.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: 'Hallo Jana, hier ist Tim. Das Treffen der Lerngruppe ist nicht wie geplant in Raum 204, sondern in der Cafeteria, weil der Raum besetzt ist. Die Uhrzeit bleibt gleich.' Was hat sich geändert?",
+     "o": [
+      "Die Uhrzeit",
+      "Der Tag",
+      "Die Teilnehmer",
+      "Das Thema",
+      "Der Treffpunkt"
+     ],
+     "a": 4,
+     "e": "'Nicht … in Raum 204, sondern in der Cafeteria' – der Ort ändert sich; 'die Uhrzeit bleibt gleich'. Typische Telefonnachricht (Goethe B1/B2).",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Vortrag, DSH-Stil): 'Ich unterscheide im Folgenden drei Formen der Mobilität: erstens die räumliche, zweitens die soziale und drittens die virtuelle Mobilität. Letztere wird uns heute am meisten beschäftigen.' Worauf liegt der Schwerpunkt des Vortrags?",
+     "o": [
+      "Auf der räumlichen Mobilität",
+      "Auf der sozialen Mobilität",
+      "Auf der virtuellen Mobilität",
+      "Gleichmäßig auf allen drei Formen",
+      "Auf der Geschichte der Mobilität"
+     ],
+     "a": 2,
+     "e": "'Letztere' bezieht sich auf das zuletzt Genannte: die virtuelle Mobilität. Verweiswörter wie 'letztere/erstere' sind in akademischen Vorträgen häufig und prüfungsrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: 'Nach unseren Messungen ist die Luftqualität in der Innenstadt besser geworden. Ob das an der Umweltzone liegt oder am milden Winter, können wir derzeit nicht sagen.' Was folgt daraus?",
+     "o": [
+      "Die Umweltzone hat die Luft verbessert.",
+      "Der milde Winter hat die Luft verschlechtert.",
+      "Die Ursache der Verbesserung ist unklar.",
+      "Die Luftqualität ist schlechter geworden.",
+      "Es wurden keine Messungen durchgeführt."
+     ],
+     "a": 2,
+     "e": "Die Verbesserung ist gemessen, die Ursache bleibt offen ('können wir derzeit nicht sagen'). Die Option 'Umweltzone hat verbessert' behauptet eine Kausalität, die der Sprecher ausdrücklich offenlässt.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (TestDaF-Stil, Mitlesetext): Im Text steht 'Die Ergebnisse waren eindeutig.' Die Sprecherin sagt: 'Die Ergebnisse waren uneindeutig.' Was müssen Sie markieren?",
+     "o": [
+      "Das Wort 'eindeutig', weil gesprochen 'uneindeutig' gesagt wird",
+      "Das Wort 'Ergebnisse'",
+      "Nichts, beide Fassungen bedeuten dasselbe",
+      "Das Wort 'waren', weil die Zeitform falsch ist",
+      "Den ganzen Satz, weil er nicht gesprochen wurde"
+     ],
+     "a": 0,
+     "e": "Laut Prüfungsbeschreibung gibt es im digitalen TestDaF Aufgaben, in denen ein Mitlesetext Abweichungen zum Gehörten enthält. Hier fehlt im Text die Vorsilbe 'un-': Die Bedeutung kehrt sich um. Gehört werden muss jedes Wort genau.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: 'Der Workshop richtet sich in erster Linie an Erstsemester, aber auch Studierende höherer Semester sind willkommen, sofern noch Plätze frei sind.' Wer kann teilnehmen?",
+     "o": [
+      "Nur Erstsemester",
+      "Nur höhere Semester",
+      "Niemand, der Workshop ist ausgebucht",
+      "Alle Studierenden ohne Einschränkung",
+      "Vor allem Erstsemester, bei freien Plätzen auch andere Studierende"
+     ],
+     "a": 4,
+     "e": "'In erster Linie' = vorrangig, nicht ausschließlich; 'sofern noch Plätze frei sind' = Bedingung. 'Nur' und 'ohne Einschränkung' ignorieren je einen Teil.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Gespräch): 'Ich fand den Film eigentlich ganz gut – also die Schauspieler. Die Geschichte dagegen war mir zu vorhersehbar.' Wie bewertet die Person den Film?",
+     "o": [
+      "Insgesamt sehr negativ",
+      "Schauspieler positiv, Handlung negativ",
+      "Alles positiv",
+      "Handlung positiv, Schauspieler negativ",
+      "Sie hat den Film nicht gesehen"
+     ],
+     "a": 1,
+     "e": "Zwei Aspekte mit 'dagegen' kontrastiert: Schauspieler gut, Geschichte zu vorhersehbar. Bei Bewertungen immer Aspekt und Wertung zusammen notieren.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Vortrag): 'Ein häufig genannter Einwand lautet, Elektroautos seien wegen der Batterieproduktion nicht klimafreundlicher. Dieser Einwand greift jedoch zu kurz, wenn man die gesamte Nutzungsdauer betrachtet.' Welche Meinung hat der Sprecher?",
+     "o": [
+      "Er stimmt dem Einwand vollständig zu.",
+      "Er hält Elektroautos für klimaschädlicher als Verbrenner.",
+      "Er meint, Batterieproduktion habe keine Klimawirkung.",
+      "Über die gesamte Nutzungsdauer betrachtet hält er den Einwand für unzureichend.",
+      "Er äußert keine eigene Meinung."
+     ],
+     "a": 3,
+     "e": "'Greift zu kurz' = ist unvollständig. Der Sprecher bestreitet nicht, dass die Batterieproduktion eine Wirkung hat; er meint nur, dass man die gesamte Nutzungsdauer betrachten muss. Die Option 'keine Klimawirkung' übertreibt.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "dt_schreiben",
+   "title": "Schreiben: E-Mail, Forumsbeitrag, Erörterung, Grafik",
+   "minutes": 8,
+   "summary": [
+    [
+     "Was bewertet wird",
+     "Alle Prüfungen bewerten im Kern dasselbe: Erfüllung der Aufgabe (alle Inhaltspunkte), Textaufbau und Kohärenz, Register (formell/informell), Wortschatz und grammatische Korrektheit. Ein fehlender Inhaltspunkt kostet oft mehr als ein Grammatikfehler."
+    ],
+    [
+     "Formelle E-Mail",
+     "Betreff, Anrede (Sehr geehrte Frau …), Anlass im ersten Satz, Inhaltspunkte in Absätzen, höfliche Bitte im Konjunktiv II, Gruß (Mit freundlichen Grüßen). Konsequent 'Sie' verwenden."
+    ],
+    [
+     "Halbformelle E-Mail",
+     "An bekannte Personen in offiziellem Kontext (Kursleiterin, Vermieter, Kollegin): 'Liebe Frau …', 'Viele Grüße'. Freundlich, aber sachlich. telc Deutsch B2 verlangt laut Lernzielbeschreibung eine halbformelle E-Mail."
+    ],
+    [
+     "Forumsbeitrag",
+     "Goethe B1/B2/C1: Meinung zu einem gesellschaftlichen Thema begründen. Aufbau: Bezug zum Thema, eigene Position, zwei bis drei Argumente mit Beispielen, Gegenargument, Fazit."
+    ],
+    [
+     "Erörterung / argumentativer Text",
+     "TestDaF, DSH und ÖSD verlangen argumentative Texte: Einleitung mit Fragestellung, Pro- und Contra-Argumente, Abwägung, begründetes Fazit. Konnektoren und Nominalstil heben das Niveau."
+    ],
+    [
+     "Grafik und Quellen",
+     "Im digitalen TestDaF werden laut Prüfungsbeschreibung Informationen aus Text und Grafik zusammengefasst. Redemittel: Die Grafik zeigt …, Der Anteil stieg von … auf …, Auffällig ist …, Im Vergleich zu …"
+    ],
+    [
+     "Textaufbau und Kohärenz",
+     "Absätze mit Themensatz, Konnektoren (außerdem, dagegen, folglich), Verweiswörter (dies, diese Entwicklung) und eine klare Linie von der These zum Fazit."
+    ],
+    [
+     "Zeit und Kontrolle",
+     "Planen (5–10 Min.), Schreiben, Kontrollieren (5 Min.): Verbposition, Endungen, Inhaltspunkte abhaken, Register prüfen. Wortzahl einhalten, wenn eine Mindestlänge vorgegeben ist."
+    ]
+   ],
+   "mustKnow": [
+    "Alle Inhaltspunkte der Aufgabe behandeln – jeden in einem eigenen Absatz.",
+    "Formell: Sehr geehrte Damen und Herren / Sehr geehrte Frau X – Mit freundlichen Grüßen.",
+    "Halbformell: Liebe Frau X / Lieber Herr Y – Viele Grüße / Herzliche Grüße.",
+    "Nach der Anrede mit Komma beginnt der erste Satz klein (außer Nomen und Sie).",
+    "Höfliche Bitten im Konjunktiv II: Könnten Sie …? Ich wäre Ihnen dankbar, wenn …",
+    "Forumsbeitrag: Position + Begründung + Beispiel + Gegenargument + Fazit.",
+    "Grafik: Quelle/Thema, Haupttendenz, auffällige Werte, Vergleich – keine Meinung im beschreibenden Teil.",
+    "Konnektoren variieren: außerdem, zudem, dagegen, allerdings, folglich, somit.",
+    "DSH-Textproduktion: ca. 250 Wörter, 70 Minuten (HRK-Musterprüfungsordnung).",
+    "Digitaler TestDaF Schreiben: 2 Aufgaben, ca. 60 Minuten (g.a.s.t.)."
+   ],
+   "haps": [
+    {
+     "f": "Häufigster Punktverlust beim Schreiben?",
+     "b": "Ein Inhaltspunkt der Aufgabe fehlt oder wird nur gestreift.",
+     "hot": true
+    },
+    {
+     "f": "Anrede, wenn Sie den Namen nicht kennen?",
+     "b": "Sehr geehrte Damen und Herren, – Schluss: Mit freundlichen Grüßen",
+     "hot": true
+    },
+    {
+     "f": "Drei Redemittel für eine Beschwerde",
+     "b": "Ich wende mich an Sie, weil … / Leider musste ich feststellen, dass … / Ich erwarte daher, dass …"
+    },
+    {
+     "f": "Redemittel für Grafikbeschreibung",
+     "b": "Die Grafik zeigt … / Der Anteil ist von … auf … gestiegen / Am höchsten ist … / Im Vergleich zu …"
+    },
+    {
+     "f": "Aufbau einer Erörterung",
+     "b": "Einleitung (Thema, Frage) – Argumente pro – Argumente contra – Abwägung – Fazit mit eigener Position."
+    },
+    {
+     "f": "Wie wird ein Gegenargument elegant eingebaut?",
+     "b": "Zwar …, aber … / Einerseits …, andererseits … / Man könnte einwenden, dass … Dem ist jedoch entgegenzuhalten, dass …"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sie schreiben an eine Firma, deren Ansprechpartner Sie nicht kennen. Welche Anrede ist korrekt?",
+     "o": [
+      "Liebe Firma,",
+      "Hallo zusammen,",
+      "Sehr geehrte Damen und Herren!",
+      "Guten Tag liebe Damen und Herren",
+      "Sehr geehrte Damen und Herren,"
+     ],
+     "a": 4,
+     "e": "Standard ist 'Sehr geehrte Damen und Herren,' mit Komma; danach beginnt der Text klein. Das Ausrufezeichen ist veraltet und in Prüfungen unüblich; 'Liebe Firma' und 'Hallo zusammen' sind zu informell.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Gruß passt zu einer formellen E-Mail an eine Behörde?",
+     "o": [
+      "Mit freundlichen Grüßen",
+      "Viele Grüße und bis bald",
+      "Liebe Grüße",
+      "Tschüss",
+      "Dein Max"
+     ],
+     "a": 0,
+     "e": "'Mit freundlichen Grüßen' ist der neutrale formelle Gruß. 'Liebe Grüße', 'Tschüss' und 'Dein' sind privat; 'Viele Grüße' ist halbformell, 'bis bald' passt nicht zu einer Behörde.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz ist der beste Einstieg in eine formelle E-Mail an eine Sprachschule?",
+     "o": [
+      "Hey, was kostet euer Kurs?",
+      "Ich bin Ali und ich bin 24 Jahre alt und ich wohne in Ankara.",
+      "ich interessiere mich für Ihren Intensivkurs im Juli und hätte dazu einige Fragen.",
+      "Ihr Kurs ist bestimmt sehr gut, glaube ich.",
+      "Ich schreibe, weil ich schreibe."
+     ],
+     "a": 2,
+     "e": "Der erste Satz nennt sofort den Anlass, im höflichen Register. Nach der Anrede mit Komma beginnt er klein. Die anderen sind zu informell, inhaltsleer oder reihen nur 'und' aneinander.",
+     "l": 1
+    },
+    {
+     "q": "Welche Formulierung ist eine höfliche Bitte im formellen Brief?",
+     "o": [
+      "Sagen Sie mir sofort, ob noch Plätze frei sind!",
+      "Gib mir Bescheid, ob was frei ist.",
+      "Ich will wissen, ob noch Plätze frei sind.",
+      "Könnten Sie mir bitte mitteilen, ob noch Plätze frei sind?",
+      "Plätze frei?"
+     ],
+     "a": 3,
+     "e": "Konjunktiv II ('Könnten Sie …') + 'bitte' ist die Standardform. Imperativ mit 'sofort' ist unhöflich, 'gib' ist Du-Form, 'ich will' wirkt fordernd.",
+     "l": 1
+    },
+    {
+     "q": "Aufgabe: E-Mail an die Vermieterin mit drei Punkten: (1) Heizung defekt seit einer Woche, (2) Termin für Handwerker vorschlagen, (3) Mietminderung ansprechen. Ein Kandidat schreibt ausführlich über Punkt 1 und 2. Wie ist das zu bewerten?",
+     "o": [
+      "Ein Inhaltspunkt fehlt; das führt zu deutlichem Punktabzug bei der Aufgabenerfüllung.",
+      "Die Aufgabe ist voll erfüllt, weil der Text lang genug ist.",
+      "Das ist ideal, weil man sich auf das Wichtigste konzentrieren soll.",
+      "Punkt 3 ist unwichtig, weil er unhöflich ist.",
+      "Kein Problem, solange die Grammatik fehlerfrei ist."
+     ],
+     "a": 0,
+     "e": "Prüfungen bewerten die Aufgabenerfüllung anhand aller Leitpunkte. Ein fehlender Punkt kostet unabhängig von Länge und Grammatik. Auch heikle Punkte (Mietminderung) lassen sich höflich formulieren.",
+     "l": 2
+    },
+    {
+     "q": "Welche Formulierung leitet eine Beschwerde sachlich und angemessen ein?",
+     "o": [
+      "Ihre Firma ist eine Katastrophe!",
+      "Ich bin total sauer, echt jetzt.",
+      "Ich möchte mich bedanken, dass alles kaputt ist.",
+      "Leider muss ich Ihnen mitteilen, dass die bestellte Ware beschädigt bei mir angekommen ist.",
+      "Sie haben wohl keine Ahnung von Ihrem Job."
+     ],
+     "a": 3,
+     "e": "Eine Beschwerde bleibt im formellen Brief sachlich: 'Leider muss ich Ihnen mitteilen …' nennt das Problem klar, ohne Beleidigung. Ironie und Umgangssprache verfehlen das Register.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz passt am besten als Schluss einer formellen Anfrage?",
+     "o": [
+      "Antworten Sie schnell.",
+      "Für eine baldige Antwort wäre ich Ihnen sehr dankbar.",
+      "Das war's.",
+      "Ich warte.",
+      "Schreib zurück!"
+     ],
+     "a": 1,
+     "e": "'Für eine baldige Antwort wäre ich Ihnen sehr dankbar' ist eine typische höfliche Schlussformel (Konjunktiv II). Die anderen sind zu knapp, fordernd oder informell.",
+     "l": 1
+    },
+    {
+     "q": "Eine E-Mail an Ihre Kursleiterin, die Sie gut kennen (halbformell). Welche Kombination passt?",
+     "o": [
+      "Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen",
+      "Hi Anna, … Hdl",
+      "Hallo Hoffmann, … Tschau",
+      "Sehr geehrte Frau Hoffmann! … Bis dann",
+      "Liebe Frau Hoffmann, … Viele Grüße"
+     ],
+     "a": 4,
+     "e": "Halbformell = bekannte Person, offizieller Kontext: 'Liebe Frau + Nachname' und 'Viele Grüße' oder 'Herzliche Grüße'. 'Damen und Herren' ist zu unpersönlich, 'Hi Anna/Hdl' zu privat, 'Hallo Hoffmann' unhöflich.",
+     "l": 2
+    },
+    {
+     "q": "Forumsbeitrag (Goethe-Stil) zum Thema 'Sollten Schulen Hausaufgaben abschaffen?'. Welcher Einstieg ist am besten?",
+     "o": [
+      "Hausaufgaben.",
+      "Ich hatte früher immer viele Hausaufgaben und mein Bruder auch und meine Freunde auch.",
+      "Die Frage, ob Hausaufgaben noch zeitgemäß sind, wird in vielen Familien heftig diskutiert. Ich persönlich halte eine Abschaffung für falsch, und zwar aus zwei Gründen.",
+      "Sehr geehrte Damen und Herren, hiermit bewerbe ich mich.",
+      "Keine Ahnung, ist mir egal."
+     ],
+     "a": 2,
+     "e": "Ein guter Einstieg greift das Thema auf, nennt die eigene Position und kündigt die Struktur an ('aus zwei Gründen'). Die anderen Einstiege sind inhaltsleer, reihen Erzählungen oder wählen die falsche Textsorte.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz verbindet ein Argument mit einem Beispiel am besten?",
+     "o": [
+      "Gemeinsames Lernen ist gut. Beispiel Konflikte.",
+      "Konflikte sind schlecht, deshalb lernen alle allein.",
+      "Gemeinsames Lernen fördert soziale Kompetenzen; so lernen Kinder beispielsweise, Konflikte im Team zu lösen.",
+      "Gemeinsames Lernen, zum Beispiel, ist, weil Team.",
+      "Beispielsweise ist gemeinsames Lernen ein Beispiel."
+     ],
+     "a": 2,
+     "e": "Argument (fördert soziale Kompetenzen) + konkretes Beispiel (Konflikte im Team lösen), verbunden mit 'so … beispielsweise'. Die anderen Varianten sind unvollständig, unlogisch oder grammatisch falsch.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Konnektor passt? 'Online-Unterricht spart Fahrtzeit. ___ fehlt vielen Lernenden der persönliche Kontakt.'",
+     "o": [
+      "Allerdings",
+      "Deshalb",
+      "Außerdem",
+      "Folglich",
+      "Zum Beispiel"
+     ],
+     "a": 0,
+     "e": "Der zweite Satz nennt einen Nachteil nach einem Vorteil: Gegensatz → 'Allerdings' (mit Inversion: Allerdings fehlt …). 'Deshalb/Folglich' drücken Folge aus, 'Außerdem' Ergänzung in dieselbe Richtung.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz drückt eine Einräumung mit Gegenargument aus?",
+     "o": [
+      "Ein Auto ist praktisch und es belastet die Umwelt.",
+      "Weil ein Auto praktisch ist, belastet es die Umwelt.",
+      "Ein Auto ist praktisch, also ist es umweltfreundlich.",
+      "Wenn ein Auto praktisch ist, dann ist es auf dem Land.",
+      "Zwar ist ein Auto auf dem Land praktisch, doch belastet es die Umwelt erheblich."
+     ],
+     "a": 4,
+     "e": "'Zwar …, doch/aber …' räumt einen Punkt ein und setzt ein stärkeres Gegenargument. Typisches Mittel für argumentative Texte. 'Weil' behauptet einen falschen Kausalzusammenhang.",
+     "l": 2
+    },
+    {
+     "q": "Welche Formulierung leitet ein Fazit in einer Erörterung ein?",
+     "o": [
+      "Erstens möchte ich sagen, dass …",
+      "Wägt man die Argumente gegeneinander ab, so überwiegen meines Erachtens die Vorteile.",
+      "Zum Beispiel …",
+      "Sehr geehrte Damen und Herren …",
+      "Ich komme jetzt zum ersten Argument."
+     ],
+     "a": 1,
+     "e": "'Wägt man … ab, so überwiegen …' fasst zusammen und bezieht Position – typisch für den Schluss. 'Erstens' und 'erstes Argument' gehören zum Hauptteil, die Anrede zum Brief.",
+     "l": 2
+    },
+    {
+     "q": "Grafikbeschreibung: Der Anteil von Fahrradpendlern stieg 2015 bis 2024 von 8 % auf 14 %. Welcher Satz beschreibt das korrekt?",
+     "o": [
+      "Der Anteil stieg um 14 Prozent.",
+      "Der Anteil hat sich verdreifacht.",
+      "Der Anteil sank von 14 auf 8 Prozent.",
+      "Der Anteil der Fahrradpendler stieg zwischen 2015 und 2024 von 8 auf 14 Prozent.",
+      "Fahrräder sind 14 Prozent besser als Autos."
+     ],
+     "a": 3,
+     "e": "Ausgangs- und Endwert mit 'von … auf' angeben. Der Anstieg beträgt 6 Prozentpunkte, nicht 14 Prozent; von 8 auf 14 ist auch keine Verdreifachung. Präzision bei Zahlen ist ein Bewertungskriterium.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz ist eine angemessene Einleitung einer Grafikbeschreibung?",
+     "o": [
+      "Ich finde die Grafik sehr schön.",
+      "Die Grafik zeigt, wie sich die Zahl der internationalen Studierenden in Deutschland zwischen 2014 und 2024 entwickelt hat.",
+      "Grafiken sind wichtig für die Wissenschaft.",
+      "Es gibt viele Zahlen.",
+      "Am Ende ist alles gestiegen, das ist gut."
+     ],
+     "a": 1,
+     "e": "Die Einleitung nennt Thema, Gegenstand und Zeitraum. Persönliche Bewertungen ('schön', 'das ist gut') gehören nicht in die Beschreibung; allgemeine Sätze ohne Bezug sagen nichts.",
+     "l": 1
+    },
+    {
+     "q": "Was ist der Unterschied zwischen 'Prozent' und 'Prozentpunkten'?",
+     "o": [
+      "Es gibt keinen Unterschied.",
+      "Prozentpunkte gibt es nur bei Geldbeträgen.",
+      "Von 10 % auf 15 % sind 5 Prozent Zuwachs.",
+      "Prozentpunkte sind immer größer als Prozente.",
+      "Steigt ein Anteil von 10 % auf 15 %, sind das 5 Prozentpunkte bzw. 50 Prozent Zuwachs."
+     ],
+     "a": 4,
+     "e": "Die Differenz zweier Prozentwerte wird in Prozentpunkten angegeben (15 − 10 = 5). Der relative Zuwachs ist 5 : 10 = 50 %. In Grafikbeschreibungen (TestDaF) ist diese Unterscheidung ein Zeichen für Genauigkeit.",
+     "l": 3
+    },
+    {
+     "q": "Welches Verb passt? 'Die Zahl der Neuzulassungen ist im Jahr 2023 deutlich ___.'",
+     "o": [
+      "zurückgegangen",
+      "zurückgegeben",
+      "zurückgehalten",
+      "abgegangen",
+      "verringern"
+     ],
+     "a": 0,
+     "e": "'Zurückgehen' = sinken; Perfekt mit 'sein': ist zurückgegangen. 'Zurückgegeben/zurückgehalten' haben andere Bedeutungen; 'verringern' ist reflexiv (hat sich verringert) und hier nicht im Partizip.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz eignet sich, um im TestDaF-Integrationsteil eine Quelle korrekt wiederzugeben?",
+     "o": [
+      "Ich habe gehört, dass die Mensa schlecht ist.",
+      "Der Text ist falsch.",
+      "Laut dem vorliegenden Text ist die Zahl der Mensa-Besuche gesunken, was auch die Grafik bestätigt.",
+      "Alle wissen, dass Mensa-Essen teuer ist.",
+      "Die Grafik ist schön bunt."
+     ],
+     "a": 2,
+     "e": "Quellen werden mit 'laut', 'dem Text zufolge', 'wie die Grafik zeigt' eingeführt und miteinander verknüpft. Hörensagen und Allgemeinbehauptungen sind keine Quellenarbeit.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz zeigt höheres sprachliches Niveau (Nominalstil, B2/C1) bei gleichem Inhalt?",
+     "o": [
+      "Man hat Studiengebühren eingeführt, und dann haben sich weniger beworben.",
+      "Studiengebühren kamen, Bewerber gingen.",
+      "Es gab Gebühren, deshalb weniger.",
+      "Die Einführung von Studiengebühren führte zu einem Rückgang der Bewerberzahlen.",
+      "Weil Gebühren, weniger Bewerber."
+     ],
+     "a": 3,
+     "e": "Nominalisierung (Einführung, Rückgang) verdichtet die Information und ist typisch für Erörterungen und wissenschaftliche Texte. Die anderen Sätze sind umgangssprachlich oder unvollständig.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz ist grammatisch korrekt?",
+     "o": [
+      "Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen bis Freitag zusenden könnten.",
+      "Ich wäre Ihnen dankbar, wenn Sie könnten mir die Unterlagen zusenden.",
+      "Ich bin Ihnen dankbar, wenn Sie mir zusenden die Unterlagen.",
+      "Ich wäre Ihnen dankbar, dass Sie mir die Unterlagen zusenden könnten würden.",
+      "Ich wäre dankbar Ihnen, wenn Sie die Unterlagen mir zusenden."
+     ],
+     "a": 0,
+     "e": "Im Nebensatz mit 'wenn' steht das finite Verb am Ende: '… zusenden könnten'. 'Dass' passt nicht zur Bedingung, 'könnten würden' ist doppelt.",
+     "l": 2
+    },
+    {
+     "q": "Sie haben 30 Minuten für eine E-Mail mit mindestens 150 Wörtern. Was ist die sinnvollste Zeiteinteilung?",
+     "o": [
+      "30 Minuten schreiben ohne Kontrolle",
+      "15 Minuten planen, 15 Minuten schreiben",
+      "Erst alles auf Konzeptpapier, dann alles abschreiben",
+      "5 Minuten planen, 20 Minuten schreiben, 5 Minuten kontrollieren",
+      "25 Minuten kontrollieren, 5 Minuten schreiben"
+     ],
+     "a": 3,
+     "e": "Kurze Planung (Leitpunkte ordnen), zügiges Schreiben und eine Kontrollphase für Verbstellung, Endungen und Leitpunkte. Vollständiges Abschreiben eines Entwurfs kostet zu viel Zeit.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Absatzanfang zeigt einen klaren Themensatz?",
+     "o": [
+      "Also, und dann, ja.",
+      "Ein weiterer Vorteil des Ehrenamts liegt in der Stärkung des gesellschaftlichen Zusammenhalts.",
+      "Ehrenamt.",
+      "Wie ich schon gesagt habe, habe ich schon gesagt.",
+      "Meine Tante arbeitet im Krankenhaus."
+     ],
+     "a": 1,
+     "e": "Ein Themensatz nennt den Inhalt des Absatzes und verbindet ihn mit dem Vorherigen ('ein weiterer Vorteil'). Die übrigen Sätze sind inhaltsleer oder beginnen mit einem Detail ohne Bezug.",
+     "l": 1
+    },
+    {
+     "q": "Welche Kombination ist im Register inkonsistent?",
+     "o": [
+      "Sehr geehrter Herr Lang, … könnten Sie mir bitte Bescheid geben? … Mit freundlichen Grüßen",
+      "Liebe Frau Lang, … könnten Sie mir kurz Bescheid geben? … Viele Grüße",
+      "Lieber Tom, … kannst du mir Bescheid geben? … Liebe Grüße",
+      "Sehr geehrte Frau Lang, … ich bitte Sie um eine kurze Rückmeldung. … Mit freundlichen Grüßen",
+      "Sehr geehrter Herr Lang, … kannst du mir bitte Bescheid geben? … Mit freundlichen Grüßen"
+     ],
+     "a": 4,
+     "e": "Formelle Anrede und Gruß mit 'du' im Text ist ein Registerbruch – ein häufiger Fehler. Die anderen Kombinationen sind in sich stimmig (formell, halbformell, informell).",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz ist am besten geeignet, ein Gegenargument zu entkräften?",
+     "o": [
+      "Das Gegenargument ist dumm.",
+      "Ich sage nichts dazu.",
+      "Diesem Einwand lässt sich jedoch entgegenhalten, dass die Kosten langfristig sinken.",
+      "Das stimmt alles nicht, weil es nicht stimmt.",
+      "Gegenargumente sind immer falsch."
+     ],
+     "a": 2,
+     "e": "'Diesem Einwand lässt sich entgegenhalten, dass …' ist ein akademisches Redemittel, das das Gegenargument ernst nimmt und mit einem Grund widerlegt. Abwertung und Zirkelschluss sind nicht argumentativ.",
+     "l": 3
+    },
+    {
+     "q": "Im DSH-Teil 'vorgabenorientierte Textproduktion' sollen Sie etwa 250 Wörter schreiben. Was ist mit 'vorgabenorientiert' gemeint?",
+     "o": [
+      "Der Text ist ein freier Aufsatz ohne Vorgaben.",
+      "Der Text wird aus dem Gedächtnis abgeschrieben.",
+      "Der Text folgt vorgegebenen Inhaltspunkten oder Materialien (z. B. Grafik, Stichpunkte).",
+      "Der Text darf nur aus Zitaten bestehen.",
+      "Der Text ist ein Brief an einen Freund."
+     ],
+     "a": 2,
+     "e": "Laut Musterprüfungsordnung ist die Textproduktion an Vorgaben gebunden (ca. 250 Wörter, 70 Minuten). Die Aufgabe nennt, was der Text leisten soll – etwa Grafik beschreiben, vergleichen, Stellung nehmen. Diese Vorgaben müssen vollständig umgesetzt werden.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz zeigt eine angemessen vorsichtige Formulierung für einen wissenschaftlichen Text?",
+     "o": [
+      "Die Daten deuten darauf hin, dass flexible Arbeitszeiten die Zufriedenheit erhöhen können.",
+      "Flexible Arbeitszeiten machen alle glücklich.",
+      "Es ist absolut sicher, dass flexible Arbeitszeiten immer helfen.",
+      "Jeder weiß, dass flexible Arbeitszeiten super sind.",
+      "Flexible Arbeitszeiten sind das Beste überhaupt."
+     ],
+     "a": 0,
+     "e": "Wissenschaftlicher Stil vermeidet Übertreibungen: 'deuten darauf hin', 'können' schwächen angemessen ab (Hedging). Absolute Aussagen ('alle', 'immer', 'absolut sicher') wirken unwissenschaftlich.",
+     "l": 3
+    },
+    {
+     "q": "Welches Redemittel eignet sich, um in einer Grafikbeschreibung zwei Werte zu vergleichen?",
+     "o": [
+      "Die Grafik ist interessant.",
+      "Werte sind Zahlen.",
+      "Ich vergleiche jetzt.",
+      "Der Wert ist da.",
+      "Im Vergleich zu 2010 hat sich der Wert fast verdoppelt."
+     ],
+     "a": 4,
+     "e": "'Im Vergleich zu …' + präzise Angabe der Veränderung ist ein klassisches Vergleichsredemittel. Die anderen Sätze enthalten keinen Vergleich.",
+     "l": 1
+    },
+    {
+     "q": "Was ist bei der Wortzahl zu beachten, wenn eine Mindestlänge angegeben ist?",
+     "o": [
+      "Je länger, desto besser – immer.",
+      "Die Mindestlänge einhalten; deutlich darüber hinaus zu schreiben erhöht vor allem das Fehlerrisiko.",
+      "Die Wortzahl ist egal.",
+      "Man sollte genau die Hälfte schreiben.",
+      "Man darf nur Nomen zählen."
+     ],
+     "a": 1,
+     "e": "Unterschreiten der Mindestlänge führt in der Regel zu Abzug. Sehr lange Texte bringen keinen Bonus, kosten aber Zeit und erhöhen die Fehlerzahl. Ziel: Mindestlänge plus etwa 10–20 %.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz verwendet den Konnektor 'trotzdem' korrekt?",
+     "o": [
+      "Trotzdem der Zug Verspätung hatte, kam ich pünktlich.",
+      "Der Zug hatte Verspätung, trotzdem ich kam pünktlich.",
+      "Ich kam pünktlich, trotzdem der Zug.",
+      "Der Zug hatte Verspätung. Trotzdem kam ich pünktlich zur Prüfung.",
+      "Trotzdem Verspätung kam ich pünktlich."
+     ],
+     "a": 3,
+     "e": "'Trotzdem' ist ein Adverb (Position 1 → Inversion: Trotzdem kam ich). Für einen Nebensatz braucht man 'obwohl': Obwohl der Zug Verspätung hatte, …",
+     "l": 2
+    },
+    {
+     "q": "Welche Satzfolge ist am kohärentesten?",
+     "o": [
+      "Viele Städte bauen Radwege aus. Autofahrer. Kritik ist da.",
+      "Viele Städte bauen Radwege aus. Diese Entwicklung hat jedoch auch Kritiker, vor allem unter Autofahrern.",
+      "Diese Entwicklung hat Kritiker. Viele Städte bauen Radwege aus.",
+      "Radwege. Autos. Kritik.",
+      "Viele Städte bauen Radwege aus, weil Autofahrer kritisieren."
+     ],
+     "a": 1,
+     "e": "'Diese Entwicklung' verweist auf den vorherigen Satz; 'jedoch' markiert den Gegensatz. Wird der Verweis vor den Bezug gestellt, ist der Text unlogisch; 'weil' erzeugt einen falschen Grund.",
+     "l": 3
+    },
+    {
+     "q": "Sie schreiben einen Forumsbeitrag (Goethe C1). Welche Aussage über das Register trifft zu?",
+     "o": [
+      "Ein Forumsbeitrag muss mit 'Sehr geehrte Damen und Herren' beginnen.",
+      "Im Forumsbeitrag sind Argumente verboten.",
+      "Ein Forumsbeitrag besteht nur aus Emojis und Abkürzungen.",
+      "Im Forumsbeitrag darf keine eigene Meinung stehen.",
+      "Ein Forumsbeitrag darf persönlich sein, sollte aber sachlich argumentieren und Ton und Stil dem Anlass anpassen."
+     ],
+     "a": 4,
+     "e": "Goethe nennt für C1 ausdrücklich, dass Ton, Stil und Register dem Anlass und Adressaten angepasst werden. Ein Forumsbeitrag ist meinungsbetont, aber argumentativ; keine Briefformeln, keine Chatsprache.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz beschreibt eine Tendenz in einer Grafik präzise?",
+     "o": [
+      "Nach einem leichten Rückgang bis 2019 stieg der Wert ab 2020 deutlich an.",
+      "Der Wert macht was.",
+      "Es geht hoch und runter und so.",
+      "Die Linie ist blau.",
+      "Der Wert ist interessant."
+     ],
+     "a": 0,
+     "e": "Präzise Beschreibungen nennen Richtung (Rückgang, Anstieg), Stärke (leicht, deutlich) und Zeitpunkt. Farbe und Bewertungen ohne Inhalt sind keine Tendenzbeschreibung.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "dt_sprechen",
+   "title": "Sprechen: Präsentation, Diskussion, gemeinsam planen",
+   "minutes": 8,
+   "summary": [
+    [
+     "Formate",
+     "Goethe B1/B2/C1 und telc Deutsch B2 prüfen in der Regel paarweise mit Prüfenden; der digitale TestDaF prüft halbdirekt am Computer (7 Aufgaben, ca. 35 Minuten); die DSH mündlich als Einzelprüfung mit Kurzvortrag und Gespräch; ÖSD B2 mit Informationsgespräch, Bildbeschreibung und Diskussion."
+    ],
+    [
+     "Präsentation",
+     "Aufbau: Thema nennen, Gliederung ankündigen, Punkte mit Beispielen ausführen, Vor- und Nachteile, eigene Meinung, Schluss. Redemittel für Übergänge machen den Vortrag hörbar strukturiert."
+    ],
+    [
+     "Diskussion",
+     "Meinung äußern, begründen, auf den Partner eingehen, widersprechen, Kompromiss suchen. Bewertet wird auch die Interaktion: Nachfragen und Anknüpfen an das Gesagte bringen Punkte."
+    ],
+    [
+     "Gemeinsam planen",
+     "Vorschläge machen, annehmen, ablehnen mit Begründung, Gegenvorschlag, Einigung. Ziel ist ein gemeinsames Ergebnis, nicht ein Monolog."
+    ],
+    [
+     "Stellung nehmen",
+     "Meinung + Begründung + Beispiel + Einschränkung. Im TestDaF kommen Aufgaben vor, bei denen man Vor- und Nachteile abwägt, eine Grafik einbezieht oder eine Position begründet kritisiert."
+    ],
+    [
+     "Bewertung (zusammengefasst)",
+     "Aufgabenerfüllung, Kohärenz, Interaktion (bei Paarprüfungen), Wortschatz, Strukturen, Aussprache und Flüssigkeit. Ein natürlicher, verständlicher Vortrag ist wichtiger als perfekte Grammatik."
+    ],
+    [
+     "Strategien",
+     "Vorbereitungszeit nutzen für Stichwörter, nicht für ganze Sätze. Bei Wortlücken umschreiben ('ein Ding, mit dem man …'). Füllwendungen (Lassen Sie mich kurz überlegen …) statt Schweigen."
+    ],
+    [
+     "Häufige Fehler",
+     "Auswendig gelernte Texte, die nicht zur Aufgabe passen; den Partner nicht beachten; nur 'Ja' oder 'Nein' antworten; zu leise und zu schnell sprechen."
+    ]
+   ],
+   "mustKnow": [
+    "Präsentation: Einleitung mit Gliederung – Hauptteil – Meinung – Schluss.",
+    "In Paarprüfungen auf den Partner eingehen: Nachfragen, Anknüpfen, Widersprechen.",
+    "Meinung immer begründen und mit Beispiel stützen.",
+    "Höflich widersprechen: Da bin ich anderer Meinung, weil … / Ich sehe das etwas anders.",
+    "Planen: Vorschlag – Reaktion – Gegenvorschlag – Einigung.",
+    "Wortlücken umschreiben, nicht schweigen.",
+    "Goethe B2 Sprechen: ca. 15 Minuten, Paarprüfung (Goethe-Institut).",
+    "Digitaler TestDaF Sprechen: 7 Aufgaben, ca. 35 Minuten, halbdirekt am Computer.",
+    "DSH mündlich: Kurzvortrag bis 5 Min. + Gespräch bis 15 Min., 20 Min. Vorbereitung (HRK-MPO).",
+    "Im halbdirekten Format auf die Zeitanzeige achten und die gesamte Sprechzeit nutzen."
+   ],
+   "haps": [
+    {
+     "f": "Wie widersprechen Sie höflich?",
+     "b": "Ich verstehe Ihren Punkt, sehe das aber etwas anders, weil … / Da muss ich Ihnen leider widersprechen.",
+     "hot": true
+    },
+    {
+     "f": "Was tun, wenn Ihnen ein Wort fehlt?",
+     "b": "Umschreiben: 'Das ist ein Gerät, mit dem man …' / 'Wie sagt man … – ich meine …'",
+     "hot": true
+    },
+    {
+     "f": "Gliederung in einer Präsentation ankündigen",
+     "b": "Ich möchte zunächst …, anschließend …, und zum Schluss …"
+    },
+    {
+     "f": "Einen Vorschlag ablehnen und Alternative bieten",
+     "b": "Das ist eine gute Idee, aber … Wie wäre es stattdessen mit …?"
+    },
+    {
+     "f": "Eine Präsentation abschließen",
+     "b": "Zusammenfassend lässt sich sagen … Vielen Dank für Ihre Aufmerksamkeit. Haben Sie Fragen?"
+    },
+    {
+     "f": "Auf eine Frage reagieren, die man nicht sofort beantworten kann",
+     "b": "Das ist eine interessante Frage. Lassen Sie mich kurz überlegen …"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie leiten Sie eine Präsentation am besten ein?",
+     "o": [
+      "Also, ähm, Autos.",
+      "Ich weiß nicht, was ich sagen soll.",
+      "Mein Thema ist langweilig, aber okay.",
+      "Ich möchte heute über das Thema 'Leben ohne Auto' sprechen. Zunächst stelle ich die Situation in meinem Heimatland dar, dann nenne ich Vor- und Nachteile, und zum Schluss sage ich meine Meinung.",
+      "Erstens bin ich fertig."
+     ],
+     "a": 3,
+     "e": "Eine gute Einleitung nennt das Thema und kündigt die Gliederung an. So kann das Publikum folgen und die Prüfenden erkennen eine klare Struktur.",
+     "l": 1
+    },
+    {
+     "q": "Welches Redemittel nutzen Sie, um in einer Präsentation zum nächsten Punkt überzuleiten?",
+     "o": [
+      "Damit komme ich zu meinem zweiten Punkt.",
+      "Tschüss.",
+      "Das war's.",
+      "Haben Sie Fragen?",
+      "Ich fange jetzt an."
+     ],
+     "a": 0,
+     "e": "'Damit komme ich zu …' ist ein klassisches Übergangssignal. 'Haben Sie Fragen?' steht am Ende, 'Ich fange jetzt an' am Anfang.",
+     "l": 1
+    },
+    {
+     "q": "Ihr Partner sagt: 'Ich finde, man sollte Fleisch viel höher besteuern.' Sie sind anderer Meinung. Welche Reaktion ist am angemessensten?",
+     "o": [
+      "Das ist totaler Quatsch.",
+      "Okay.",
+      "Ich sage dazu nichts.",
+      "Ich verstehe dein Argument, aber ich sehe das etwas anders: Eine Steuer trifft vor allem Menschen mit wenig Geld.",
+      "Du hast immer unrecht."
+     ],
+     "a": 3,
+     "e": "Höflich widersprechen = Anerkennung + Gegenposition + Begründung. 'Okay' zeigt keine Interaktion, Beleidigungen sind unangemessen.",
+     "l": 1
+    },
+    {
+     "q": "Welche Reaktion zeigt in einer Paarprüfung gute Interaktion?",
+     "o": [
+      "Ich rede jetzt über mein Thema.",
+      "Du hast gerade die Kosten erwähnt – wie hoch dürfte das Budget deiner Meinung nach sein?",
+      "Ja.",
+      "Das ist mir egal.",
+      "Ich habe die gleiche Meinung wie immer."
+     ],
+     "a": 1,
+     "e": "Anknüpfen an das Gesagte und eine Nachfrage zeigen, dass Sie zuhören und das Gespräch gemeinsam entwickeln. Interaktion ist in Paarprüfungen ein eigenes Bewertungskriterium.",
+     "l": 1
+    },
+    {
+     "q": "Sie planen mit Ihrem Partner ein Abschiedsfest für eine Kollegin. Er schlägt ein Restaurant vor, das Sie zu teuer finden. Was sagen Sie?",
+     "o": [
+      "Nein.",
+      "Restaurant ist schlecht.",
+      "Mach, was du willst.",
+      "Ich gehe nicht zu dem Fest.",
+      "Ein Restaurant wäre schön, aber vielleicht ein bisschen teuer. Wie wäre es, wenn wir stattdessen im Büro ein Buffet organisieren?"
+     ],
+     "a": 4,
+     "e": "Gemeinsam planen = Vorschlag würdigen, Bedenken nennen, Alternative anbieten. Ein bloßes 'Nein' blockiert das Gespräch.",
+     "l": 1
+    },
+    {
+     "q": "Mit welchem Satz einigen Sie sich am Ende einer Planungsaufgabe?",
+     "o": [
+      "Wir sehen mal.",
+      "Keine Ahnung.",
+      "Gut, dann machen wir es so: Wir treffen uns am Samstag um 15 Uhr, du kümmerst dich um die Getränke und ich um den Kuchen.",
+      "Ich habe keine Zeit.",
+      "Das ist alles schwierig."
+     ],
+     "a": 2,
+     "e": "Eine klare Einigung fasst die Ergebnisse zusammen (Zeit, Ort, Aufgabenverteilung). Vage Aussagen beenden die Aufgabe ohne Ergebnis.",
+     "l": 1
+    },
+    {
+     "q": "Ihnen fehlt in der Prüfung das Wort 'Wasserkocher'. Was ist die beste Strategie?",
+     "o": [
+      "Schweigen, bis das Wort einfällt.",
+      "Das Wort in der Muttersprache sagen und weiterreden.",
+      "Umschreiben: 'Das ist ein elektrisches Gerät, mit dem man schnell Wasser heiß macht.'",
+      "Das Thema wechseln.",
+      "Die Prüfung abbrechen."
+     ],
+     "a": 2,
+     "e": "Umschreibungen (Relativsatz: 'ein Gerät, mit dem man …') zeigen Kommunikationsfähigkeit. Schweigen oder Muttersprache kosten Punkte bei Flüssigkeit und Wortschatz.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz drückt eine begründete Meinung aus?",
+     "o": [
+      "Ich bin der Meinung, dass Pflichtpraktika sinnvoll sind, weil Studierende dadurch früh Berufserfahrung sammeln.",
+      "Praktika.",
+      "Ich meine Praktika ja.",
+      "Praktika gibt es überall.",
+      "Vielleicht, vielleicht nicht."
+     ],
+     "a": 0,
+     "e": "Meinung (Ich bin der Meinung, dass …) + Begründung (weil …). Ohne Begründung bleibt eine Meinung in Prüfungen schwach.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Ausdruck eignet sich, um sich in einer Diskussion Zeit zum Nachdenken zu verschaffen?",
+     "o": [
+      "Weiß nicht.",
+      "Nächste Frage!",
+      "Darauf antworte ich nicht.",
+      "Hm.",
+      "Das ist eine interessante Frage – lassen Sie mich kurz überlegen."
+     ],
+     "a": 4,
+     "e": "Solche Füllwendungen sind natürlich und höflich. Sie überbrücken Pausen, ohne dass das Gespräch abbricht.",
+     "l": 2
+    },
+    {
+     "q": "In der Präsentation sollen Sie die Situation im eigenen Land beschreiben. Welcher Satz passt?",
+     "o": [
+      "Mein Land ist schön.",
+      "In meinem Heimatland ist es üblich, dass junge Erwachsene relativ lange bei den Eltern wohnen; das hat vor allem wirtschaftliche Gründe.",
+      "In Deutschland ist alles anders.",
+      "Ich wohne bei meinen Eltern.",
+      "Das weiß ich nicht."
+     ],
+     "a": 1,
+     "e": "Der Satz beschreibt eine Situation (üblich, lange bei den Eltern) und nennt einen Grund – genau das verlangt dieser Präsentationsteil. Persönliche Einzelangaben ohne Verallgemeinerung reichen nicht.",
+     "l": 2
+    },
+    {
+     "q": "Welche Formulierung eignet sich, um Vor- und Nachteile abzuwägen?",
+     "o": [
+      "Fahrrad ist gut.",
+      "Ich habe kein Fahrrad.",
+      "Fahrräder haben zwei Räder.",
+      "Einerseits spart man mit dem Fahrrad Geld, andererseits ist es bei schlechtem Wetter unbequem.",
+      "Fahrrad oder Auto, egal."
+     ],
+     "a": 3,
+     "e": "'Einerseits … andererseits …' stellt Vor- und Nachteil gegenüber – ein Kernredemittel für Diskussions- und TestDaF-Aufgaben.",
+     "l": 2
+    },
+    {
+     "q": "Ihr Partner spricht sehr lange. Wie können Sie höflich übernehmen?",
+     "o": [
+      "Sei still!",
+      "Darf ich hier kurz einhaken? Zu dem Punkt mit den Kosten möchte ich etwas ergänzen.",
+      "Ich warte, bis du fertig bist, und sage dann nichts.",
+      "Ich fange einfach ein neues Thema an.",
+      "Ich rede gleichzeitig weiter."
+     ],
+     "a": 1,
+     "e": "'Darf ich kurz einhaken?' unterbricht höflich und knüpft an. Interaktion heißt auch, das Rederecht angemessen zu übernehmen.",
+     "l": 2
+    },
+    {
+     "q": "Welche Reaktion passt, wenn Sie einen Punkt Ihres Partners teilweise gut finden?",
+     "o": [
+      "Du hast völlig unrecht.",
+      "Ich stimme dir zu, ja, genau, ja.",
+      "Das ist dein Problem.",
+      "Ich weiß es nicht.",
+      "Da gebe ich dir teilweise recht, allerdings sollte man auch bedenken, dass …"
+     ],
+     "a": 4,
+     "e": "Teilweise Zustimmung + Einschränkung ist differenziert und zeigt B2/C1-Niveau. Pauschale Zustimmung oder Ablehnung wirkt einfach.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz schließt eine Präsentation gelungen ab?",
+     "o": [
+      "Zusammenfassend lässt sich sagen, dass beide Modelle Vorteile haben; für mich überwiegen jedoch die des Teilzeitstudiums. Vielen Dank für Ihre Aufmerksamkeit.",
+      "Ende.",
+      "Das war alles, glaube ich.",
+      "Ich habe vergessen, was ich sagen wollte.",
+      "Jetzt kommt mein erster Punkt."
+     ],
+     "a": 0,
+     "e": "Ein guter Schluss fasst zusammen, nennt die eigene Position und bedankt sich. 'Ende' oder 'Das war alles' wirken abrupt.",
+     "l": 2
+    },
+    {
+     "q": "Nach Ihrer Präsentation fragt die Prüferin: 'Wie wird sich das Thema in Zukunft entwickeln?' Welche Antwort ist am besten?",
+     "o": [
+      "Das weiß niemand.",
+      "Ja.",
+      "Ich vermute, dass digitale Angebote weiter zunehmen werden, weil sie flexibler sind; ganz ersetzen werden sie den Präsenzunterricht aber wohl nicht.",
+      "Gute Frage.",
+      "Die Zukunft ist morgen."
+     ],
+     "a": 2,
+     "e": "Eine gute Antwort nimmt die Frage auf, äußert eine vorsichtige Prognose (vermute, wohl), begründet und differenziert. 'Gute Frage' allein ist keine Antwort.",
+     "l": 2
+    },
+    {
+     "q": "TestDaF (halbdirekt): Ein Kommilitone fragt um Rat, wie er sich besser auf Prüfungen vorbereiten kann. Welche Antwort erfüllt die Aufgabe am besten?",
+     "o": [
+      "Lern einfach mehr.",
+      "Ich habe auch keine Ahnung.",
+      "Prüfungen sind schwer.",
+      "An deiner Stelle würde ich einen Lernplan machen und den Stoff in kleine Einheiten aufteilen. Außerdem könntest du eine Lerngruppe gründen, denn dort erklärt man sich gegenseitig schwierige Inhalte.",
+      "Ich habe früher nie gelernt."
+     ],
+     "a": 3,
+     "e": "Ratschläge geben verlangt konkrete Tipps mit Begründung: 'An deiner Stelle würde ich …', 'Du könntest …', '… denn …'. Laut Prüfungsbeschreibung gehört 'Ratschläge geben' zu den Sprechhandlungen im digitalen TestDaF.",
+     "l": 2
+    },
+    {
+     "q": "TestDaF-Stil: Sie sollen einen Beitrag in einer Hochschulveranstaltung kritisieren und Ihre Kritik begründen. Welcher Satz passt am besten?",
+     "o": [
+      "Ich halte den Vorschlag, die Bibliothek nachts zu schließen, für problematisch, weil viele Studierende gerade abends lernen, wenn sie tagsüber arbeiten.",
+      "Ihr Vorschlag ist blöd.",
+      "Das finde ich gut.",
+      "Bibliotheken sind wichtig.",
+      "Ich gehe nie in die Bibliothek."
+     ],
+     "a": 0,
+     "e": "Kritisieren und begründen: Bezug auf den Vorschlag + Bewertung (problematisch) + konkreter Grund. Abwertung ohne Begründung erfüllt die Aufgabe nicht.",
+     "l": 3
+    },
+    {
+     "q": "TestDaF-Stil: Sie fassen für eine Lerngruppe einen gelesenen Text zusammen. Wie beginnen Sie am besten?",
+     "o": [
+      "Ich habe den Text gelesen.",
+      "Der Text war lang.",
+      "Ich finde Studiengebühren schlecht.",
+      "In dem Text geht es um die Frage, ob Studiengebühren die Qualität der Lehre verbessern. Die Autorin argumentiert, dass …",
+      "Am Anfang steht die Überschrift."
+     ],
+     "a": 3,
+     "e": "Eine mündliche Zusammenfassung nennt Thema und Kernaussage der Quelle, nicht die eigene Meinung. Redemittel: 'In dem Text geht es um …', 'Die Autorin vertritt die Auffassung, dass …'.",
+     "l": 3
+    },
+    {
+     "q": "Sie sollen die Argumente eines anderen Seminarteilnehmers wiedergeben. Welcher Satz ist am geeignetsten?",
+     "o": [
+      "Herr Yılmaz will vegan.",
+      "Herr Yılmaz vertrat die Ansicht, die Mensa solle mehr vegane Gerichte anbieten, da die Nachfrage deutlich gestiegen sei.",
+      "Ich will mehr vegane Gerichte.",
+      "Die Mensa ist gut.",
+      "Herr Yılmaz hat geredet."
+     ],
+     "a": 1,
+     "e": "Fremde Positionen werden mit 'vertrat die Ansicht' und Konjunktiv I (solle, sei) wiedergegeben. Das zeigt Distanz und C1-Niveau. Die eigene Meinung gehört hier nicht hinein.",
+     "l": 3
+    },
+    {
+     "q": "Welche Antwort auf eine Grafik-Aufgabe im Sprechen ist am stärksten?",
+     "o": [
+      "Die Grafik ist bunt.",
+      "Viele fahren Rad, glaube ich.",
+      "Ich fahre Bus.",
+      "Zahlen sind schwer.",
+      "Die Grafik zeigt, dass der Anteil der Studierenden, die mit dem Rad zur Uni fahren, seit 2018 deutlich gestiegen ist. Das bestätigt die Aussage meiner Kommilitonin, allerdings sieht man auch, dass der Bus noch immer am häufigsten genutzt wird."
+     ],
+     "a": 4,
+     "e": "Sie beschreiben die Tendenz, beziehen sich auf die Aussage einer anderen Person und differenzieren mit 'allerdings'. So verbinden Sie Hören, Grafik und Sprechen – wie bei integrierten Aufgaben des digitalen TestDaF.",
+     "l": 3
+    },
+    {
+     "q": "Welche Aussage über die Vorbereitungszeit ist am sinnvollsten?",
+     "o": [
+      "Den ganzen Vortrag Wort für Wort aufschreiben und dann vorlesen",
+      "Nichts notieren, um spontan zu wirken",
+      "Stichwörter und eine Gliederung notieren, keine vollständigen Sätze ausformulieren",
+      "Nur die Einleitung ausformulieren und den Rest improvisieren ohne Notizen",
+      "Die Zeit nutzen, um ein Wörterbuch auswendig zu lernen"
+     ],
+     "a": 2,
+     "e": "Stichwörter halten den Vortrag frei und flüssig. Vorlesen wirkt unnatürlich und wird schlechter bewertet; ganz ohne Notizen fehlt oft die Struktur.",
+     "l": 2
+    },
+    {
+     "q": "Wie reagieren Sie, wenn Sie die Frage der Prüferin nicht verstanden haben?",
+     "o": [
+      "Ja, genau.",
+      "Einfach irgendetwas antworten.",
+      "Entschuldigung, könnten Sie die Frage bitte noch einmal wiederholen?",
+      "Schweigen.",
+      "Ich verstehe kein Deutsch."
+     ],
+     "a": 2,
+     "e": "Nachfragen ist eine legitime Kommunikationsstrategie und zeigt sprachliche Kompetenz. Raten und Schweigen führen zu Missverständnissen.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz drückt eine Vermutung vorsichtig aus?",
+     "o": [
+      "Es könnte sein, dass die Preise im nächsten Jahr weiter steigen.",
+      "Die Preise steigen nächstes Jahr ganz sicher um 20 %.",
+      "Preise steigen.",
+      "Ich weiß, dass die Preise steigen.",
+      "Preise steigen immer."
+     ],
+     "a": 0,
+     "e": "'Es könnte sein, dass …' (Konjunktiv II) drückt Unsicherheit aus. Für Prognosen ohne Belege ist vorsichtiges Formulieren angemessen.",
+     "l": 2
+    },
+    {
+     "q": "Sie diskutieren das Thema 'Sollte das Wahlalter auf 16 Jahre gesenkt werden?'. Welcher Beitrag ist am stärksten?",
+     "o": [
+      "Ja, auf jeden Fall.",
+      "Nein, Jugendliche sind dumm.",
+      "Ich bin 16.",
+      "Wahlen sind kompliziert.",
+      "Ich bin dafür, weil Jugendliche von vielen politischen Entscheidungen langfristig betroffen sind, etwa beim Klimaschutz. Man könnte zwar einwenden, sie seien zu wenig informiert, aber das lässt sich durch politische Bildung in der Schule ändern."
+     ],
+     "a": 4,
+     "e": "Position + Begründung + Beispiel + Gegenargument + Entkräftung – ein vollständiger Argumentationsbaustein auf B2/C1-Niveau. Abwertende Pauschalurteile sind unangemessen.",
+     "l": 3
+    },
+    {
+     "q": "Was ist ein typischer Fehler in einer Paarprüfung?",
+     "o": [
+      "Nachfragen stellen",
+      "Einen auswendig gelernten Monolog halten, ohne auf den Partner einzugehen",
+      "Einen Kompromiss vorschlagen",
+      "Höflich widersprechen",
+      "Das Gesagte des Partners aufgreifen"
+     ],
+     "a": 1,
+     "e": "Auswendig Gelerntes passt selten genau zur Aufgabe und verhindert Interaktion. Alle anderen Optionen sind erwünschte Gesprächsstrategien.",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz ist grammatisch korrekt und für eine Diskussion geeignet?",
+     "o": [
+      "Meiner Meinung nach Schulen sollten später beginnen.",
+      "Meine Meinung nach sollten Schulen später beginnen.",
+      "Nach meiner Meinung Schulen später beginnen sollten.",
+      "Meiner Meinung nach sollten Schulen später beginnen.",
+      "Ich bin Meinung, dass Schulen später beginnen."
+     ],
+     "a": 3,
+     "e": "'Meiner Meinung nach' steht auf Position 1, also folgt das Verb direkt (Inversion): sollten Schulen. 'Meine Meinung nach' hat die falsche Kasusendung; bei 'Ich bin Meinung' fehlt der Artikel: Ich bin der Meinung, dass …",
+     "l": 2
+    },
+    {
+     "q": "Welche Form ist in einer Diskussion für einen Kompromissvorschlag am besten geeignet?",
+     "o": [
+      "Wir machen, was ich will.",
+      "Wie wäre es, wenn wir beide Ideen kombinieren: vormittags das Museum und nachmittags die Stadtführung?",
+      "Keine Kompromisse!",
+      "Ich bin dagegen.",
+      "Dann machen wir gar nichts."
+     ],
+     "a": 1,
+     "e": "'Wie wäre es, wenn …' ist ein höflicher Vorschlag; die Kombination beider Ideen ist ein echter Kompromiss. Die anderen Antworten beenden die Verhandlung.",
+     "l": 1
+    },
+    {
+     "q": "DSH mündlich: Nach Ihrem Kurzvortrag fragt der Prüfer kritisch nach Ihrer Quelle. Wie reagieren Sie am besten?",
+     "o": [
+      "Das weiß ich nicht mehr.",
+      "Die Zahl habe ich erfunden.",
+      "Warum fragen Sie das?",
+      "Quellen sind unwichtig.",
+      "Die Zahl stammt aus dem Text, den ich in der Vorbereitung erhalten habe. Wie belastbar sie langfristig ist, müsste man allerdings mit weiteren Studien prüfen."
+     ],
+     "a": 4,
+     "e": "Eine wissenschaftliche Gesprächshaltung nennt die Quelle und reflektiert ihre Grenzen. Abwehr oder Ausweichen wirkt im akademischen Gespräch unangemessen.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz zeigt C1-Niveau beim Stellungnehmen?",
+     "o": [
+      "Wenngleich ich die Bedenken hinsichtlich des Datenschutzes nachvollziehen kann, überwiegen aus meiner Sicht die Vorteile einer digitalen Patientenakte.",
+      "Datenschutz ist schlecht, Akte ist gut.",
+      "Ich finde das gut, weil gut.",
+      "Akte ja.",
+      "Ich habe darüber nie nachgedacht."
+     ],
+     "a": 0,
+     "e": "Konzessive Konjunktion 'wenngleich', Präposition 'hinsichtlich' + Genitiv und differenzierte Abwägung ('überwiegen aus meiner Sicht') – typische C1-Mittel.",
+     "l": 3
+    },
+    {
+     "q": "Im halbdirekten Format (TestDaF) zeigt die Zeitanzeige noch 20 Sekunden, Sie haben alles gesagt. Was ist am sinnvollsten?",
+     "o": [
+      "Schweigen bis zum Ende",
+      "Den Raum verlassen",
+      "Den wichtigsten Punkt mit einem Beispiel vertiefen oder kurz zusammenfassen",
+      "Ein neues, nicht passendes Thema beginnen",
+      "Die Aufgabenstellung vorlesen"
+     ],
+     "a": 2,
+     "e": "Die verfügbare Sprechzeit sollte sinnvoll genutzt werden: vertiefen, Beispiel ergänzen, zusammenfassen. Inhaltsfremde Ausführungen bringen keine Punkte.",
+     "l": 3
+    },
+    {
+     "q": "ÖSD Zertifikat B2 enthält laut ÖSD unter anderem eine Bildbeschreibung. Welcher Einstieg passt?",
+     "o": [
+      "Das Bild ist schön.",
+      "Ich sehe nichts.",
+      "Bilder sind langweilig.",
+      "Auf dem Bild sieht man eine Gruppe junger Menschen, die in einem Park gemeinsam picknicken. Im Vordergrund …",
+      "Mein Lieblingsbild ist ein anderes."
+     ],
+     "a": 3,
+     "e": "Bildbeschreibung: Was ist zu sehen? Wo? (Vordergrund, Hintergrund, links, rechts). Danach kann man vermuten und auf das Thema überleiten. Wertungen ohne Beschreibung reichen nicht.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "dt_grammatik",
+   "title": "Grammatik B1–C1: Konnektoren, Passiv, Konjunktiv, Nominalstil",
+   "minutes": 9,
+   "summary": [
+    [
+     "Konnektoren und Wortstellung",
+     "Konjunktionen (und, aber, denn, oder, sondern) ändern die Wortstellung nicht. Subjunktionen (weil, obwohl, dass, wenn, nachdem) schicken das Verb ans Satzende. Adverbien (deshalb, trotzdem, außerdem) stehen auf Position 1 und lösen Inversion aus."
+    ],
+    [
+     "Nebensätze",
+     "Kausal (weil, da), konzessiv (obwohl, wenngleich), konditional (wenn, falls, sofern), temporal (als, wenn, nachdem, bevor, während, seitdem), final (damit, um … zu), konsekutiv (sodass, so … dass), modal (indem, ohne dass, anstatt dass)."
+    ],
+    [
+     "Passiv",
+     "Vorgangspassiv: werden + Partizip II (Das Haus wird gebaut). Zustandspassiv: sein + Partizip II (Das Haus ist gebaut). Perfekt: ist gebaut worden. Mit Modalverb: muss gebaut werden."
+    ],
+    [
+     "Passiversatzformen",
+     "man + Aktiv; sein + zu + Infinitiv (Der Antrag ist auszufüllen = muss ausgefüllt werden); sich lassen + Infinitiv (Das lässt sich lösen = kann gelöst werden); Adjektive auf -bar/-lich (lösbar)."
+    ],
+    [
+     "Konjunktiv II",
+     "Irreale Bedingungen, Wünsche, höfliche Bitten: wäre, hätte, könnte, würde + Infinitiv. Vergangenheit: hätte/wäre + Partizip II (Wenn ich das gewusst hätte, …). Mit Modalverb: hätte … machen müssen."
+    ],
+    [
+     "Konjunktiv I (indirekte Rede)",
+     "In Medien und Wissenschaft: er sei, er habe, er könne, sie werde. Wenn Konjunktiv I und Indikativ gleich lauten (sie haben), wird Konjunktiv II verwendet (sie hätten)."
+    ],
+    [
+     "Nominalisierung",
+     "Verbalstil ↔ Nominalstil: weil es regnete → wegen des Regens; nachdem er angekommen war → nach seiner Ankunft; wenn man das Formular ausfüllt → beim Ausfüllen des Formulars. Zentral in DSH-Strukturaufgaben."
+    ],
+    [
+     "Partizipialattribute",
+     "Partizip I (aktiv, gleichzeitig): die steigenden Preise = die Preise, die steigen. Partizip II (passiv/abgeschlossen): das renovierte Haus = das Haus, das renoviert wurde. zu + Partizip I: die zu lösende Aufgabe = die Aufgabe, die gelöst werden muss."
+    ],
+    [
+     "Präpositionen mit Genitiv",
+     "wegen, trotz, während, aufgrund, infolge, innerhalb, außerhalb, anstatt, hinsichtlich, bezüglich, angesichts, mithilfe, zugunsten. In der Umgangssprache oft mit Dativ – in der Prüfung den Genitiv verwenden."
+    ]
+   ],
+   "mustKnow": [
+    "Subjunktion → Verb am Ende; Adverb auf Position 1 → Verb direkt danach.",
+    "als = einmalig in der Vergangenheit; wenn = Gegenwart/Zukunft oder wiederholt.",
+    "um … zu nur bei gleichem Subjekt, sonst damit.",
+    "Passiv Perfekt: ist + Partizip II + worden (nicht geworden).",
+    "sein + zu + Infinitiv = Passiv mit müssen/können.",
+    "Konjunktiv II Vergangenheit: hätte/wäre + Partizip II.",
+    "Indirekte Rede: Konjunktiv I; bei Formgleichheit Konjunktiv II.",
+    "Partizip I = aktiv/gleichzeitig; Partizip II = passiv/abgeschlossen.",
+    "Nominalisierung: Subjekt wird oft zum Genitivattribut (der Preis steigt → der Anstieg des Preises).",
+    "wegen, trotz, während, aufgrund, innerhalb + Genitiv."
+   ],
+   "haps": [
+    {
+     "f": "Passiv Perfekt von 'Man hat die Brücke gebaut.'",
+     "b": "Die Brücke ist gebaut worden.",
+     "hot": true
+    },
+    {
+     "f": "Indirekte Rede: 'Ich habe keine Zeit', sagt er.",
+     "b": "Er sagt, er habe keine Zeit.",
+     "hot": true
+    },
+    {
+     "f": "Umformung: 'Das Problem kann gelöst werden.'",
+     "b": "Das Problem ist zu lösen. / Das Problem lässt sich lösen. / Das Problem ist lösbar."
+    },
+    {
+     "f": "Nominalisierung: 'Nachdem er das Studium abgeschlossen hatte, …'",
+     "b": "Nach dem Abschluss seines Studiums …"
+    },
+    {
+     "f": "Partizipialattribut: 'die Studie, die im Jahr 2020 veröffentlicht wurde'",
+     "b": "die im Jahr 2020 veröffentlichte Studie"
+    },
+    {
+     "f": "Unterschied als / wenn in der Vergangenheit",
+     "b": "als: einmaliges Ereignis (Als ich zehn war, …); wenn: wiederholt (Immer wenn ich krank war, …)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ich bleibe heute zu Hause, ___ ich erkältet bin.",
+     "o": [
+      "deshalb",
+      "weil",
+      "denn",
+      "trotzdem",
+      "obwohl"
+     ],
+     "a": 1,
+     "e": "Das Verb steht am Ende ('erkältet bin') → Subjunktion. Kausal: weil. 'Denn' verlangt Hauptsatzstellung (denn ich bin erkältet), 'deshalb/trotzdem' sind Adverbien, 'obwohl' ist konzessiv.",
+     "l": 1
+    },
+    {
+     "q": "Es regnete stark. ___ fand das Konzert im Freien statt.",
+     "o": [
+      "Obwohl",
+      "Weil",
+      "Deshalb",
+      "Damit",
+      "Trotzdem"
+     ],
+     "a": 4,
+     "e": "Nach dem Punkt folgt Inversion (fand das Konzert) → Adverb. Inhaltlich Gegensatz zur Erwartung: trotzdem. 'Obwohl/Weil/Damit' sind Subjunktionen mit Verbendstellung; 'Deshalb' wäre logisch falsch.",
+     "l": 1
+    },
+    {
+     "q": "___ ich als Kind in Hamburg wohnte, ging ich oft an den Hafen.",
+     "o": [
+      "Wenn",
+      "Wann",
+      "Als",
+      "Ob",
+      "Seit"
+     ],
+     "a": 2,
+     "e": "Ein abgeschlossener Zeitraum in der Vergangenheit, einmalig betrachtet → als. 'Wenn' für Vergangenheit nur bei Wiederholung ('immer wenn'). 'Wann' ist Fragewort, 'ob' indirekte Ja/Nein-Frage.",
+     "l": 1
+    },
+    {
+     "q": "Sie lernt jeden Tag Vokabeln, ___ sie die Prüfung besteht.",
+     "o": [
+      "um",
+      "sodass",
+      "damit",
+      "obwohl",
+      "weil"
+     ],
+     "a": 2,
+     "e": "Final mit konjugiertem Verb: damit. 'Um … zu' bräuchte einen Infinitiv (um die Prüfung zu bestehen). 'Sodass' drückt Folge, nicht Absicht aus.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Satz ist korrekt?",
+     "o": [
+      "Er spart Geld, um sich ein Auto zu kaufen.",
+      "Er spart Geld, um er sich ein Auto kauft.",
+      "Er spart Geld, damit sich ein Auto zu kaufen.",
+      "Er spart Geld, um sich ein Auto kaufen.",
+      "Er spart Geld, zu sich ein Auto um kaufen."
+     ],
+     "a": 0,
+     "e": "'Um … zu + Infinitiv' bei gleichem Subjekt, 'zu' direkt vor dem Infinitiv am Ende. 'Damit' braucht ein konjugiertes Verb mit Subjekt.",
+     "l": 1
+    },
+    {
+     "q": "Das neue Stadion ___ zurzeit ___.",
+     "o": [
+      "ist … gebaut worden",
+      "hat … gebaut",
+      "wird … bauen",
+      "ist … bauen",
+      "wird … gebaut"
+     ],
+     "a": 4,
+     "e": "'Zurzeit' = laufender Vorgang → Vorgangspassiv Präsens: wird gebaut. 'Ist gebaut worden' wäre abgeschlossen (Perfekt), 'wird bauen' ist Futur Aktiv ohne Subjekt.",
+     "l": 1
+    },
+    {
+     "q": "Setzen Sie ins Passiv Perfekt: 'Man hat den Vertrag gestern unterschrieben.'",
+     "o": [
+      "Der Vertrag hat gestern unterschrieben worden.",
+      "Der Vertrag ist gestern unterschrieben worden.",
+      "Der Vertrag ist gestern unterschrieben geworden.",
+      "Der Vertrag wurde gestern unterschrieben geworden.",
+      "Der Vertrag hat gestern unterschrieben."
+     ],
+     "a": 1,
+     "e": "Passiv Perfekt: sein + Partizip II + worden. 'Geworden' nur beim Vollverb werden (Er ist Arzt geworden). Hilfsverb ist immer 'sein'.",
+     "l": 2
+    },
+    {
+     "q": "Welche Form entspricht 'Der Antrag muss bis Freitag eingereicht werden.'?",
+     "o": [
+      "Der Antrag lässt sich bis Freitag einreichen.",
+      "Der Antrag ist bis Freitag eingereicht.",
+      "Der Antrag hat bis Freitag einzureichen.",
+      "Der Antrag ist bis Freitag einzureichen.",
+      "Der Antrag ist bis Freitag einreichbar."
+     ],
+     "a": 3,
+     "e": "'Sein + zu + Infinitiv' = Passiv mit müssen (oder können, je nach Kontext); hier Pflicht. 'Sich lassen' und '-bar' drücken nur Möglichkeit aus. 'Ist eingereicht' ist Zustandspassiv. Bei trennbaren Verben steht 'zu' zwischen Präfix und Stamm: einzureichen.",
+     "l": 2
+    },
+    {
+     "q": "'Dieses Problem lässt sich leicht lösen.' Was bedeutet der Satz?",
+     "o": [
+      "Dieses Problem muss sofort gelöst werden.",
+      "Dieses Problem kann leicht gelöst werden.",
+      "Jemand lässt das Problem liegen.",
+      "Das Problem hat sich von selbst gelöst.",
+      "Dieses Problem darf nicht gelöst werden."
+     ],
+     "a": 1,
+     "e": "'Sich lassen + Infinitiv' ist Passiversatz mit der Bedeutung 'können'. Synonym: Das Problem ist leicht lösbar.",
+     "l": 2
+    },
+    {
+     "q": "Wenn ich mehr Zeit ___, ___ ich einen Sprachkurs machen.",
+     "o": [
+      "habe … werde",
+      "hatte … würde",
+      "hätte … werde",
+      "habe … würde",
+      "hätte … würde"
+     ],
+     "a": 4,
+     "e": "Irreale Bedingung in der Gegenwart: Konjunktiv II in beiden Teilen – hätte / würde … machen. Indikativ (habe, werde) beschreibt eine reale Möglichkeit, Mischformen sind falsch.",
+     "l": 1
+    },
+    {
+     "q": "Irreale Vergangenheit: 'Ich habe den Bus verpasst, weil ich zu spät aufgestanden bin.' Welcher Satz drückt aus, was anders hätte sein können?",
+     "o": [
+      "Wenn ich früher aufgestanden wäre, hätte ich den Bus nicht verpasst.",
+      "Wenn ich früher aufstehe, verpasse ich den Bus nicht.",
+      "Wenn ich früher aufgestanden hätte, wäre ich den Bus nicht verpasst.",
+      "Wenn ich früher aufstehen würde, hätte ich den Bus nicht verpassen.",
+      "Wenn ich früher aufgestanden bin, habe ich den Bus nicht verpasst."
+     ],
+     "a": 0,
+     "e": "Konjunktiv II Vergangenheit: wäre/hätte + Partizip II. 'Aufstehen' bildet das Perfekt mit sein → wäre aufgestanden; 'verpassen' mit haben → hätte verpasst.",
+     "l": 2
+    },
+    {
+     "q": "Indirekte Rede: Die Ministerin sagte: 'Die Regierung plant keine Steuererhöhung.'",
+     "o": [
+      "Die Ministerin sagte, die Regierung plant keine Steuererhöhung geplant.",
+      "Die Ministerin sagte, die Regierung planen keine Steuererhöhung.",
+      "Die Ministerin sagte, die Regierung plane keine Steuererhöhung.",
+      "Die Ministerin sagte, die Regierung habe keine Steuererhöhung planen.",
+      "Die Ministerin sagte, die Regierung würde keine Steuererhöhung geplant."
+     ],
+     "a": 2,
+     "e": "Konjunktiv I, 3. Person Singular: plane (Stamm + e). In Nachrichten Standard. Die anderen Formen sind grammatisch falsch.",
+     "l": 2
+    },
+    {
+     "q": "Indirekte Rede: Die Forscher erklärten: 'Wir haben neue Daten ausgewertet.' Welche Form ist korrekt?",
+     "o": [
+      "Die Forscher erklärten, sie haben neue Daten ausgewertet worden.",
+      "Die Forscher erklärten, sie habe neue Daten ausgewertet.",
+      "Die Forscher erklärten, wir hätten neue Daten ausgewertet.",
+      "Die Forscher erklärten, sie hätten neue Daten ausgewertet.",
+      "Die Forscher erklärten, sie seien neue Daten ausgewertet."
+     ],
+     "a": 3,
+     "e": "Konjunktiv I 'sie haben' ist mit dem Indikativ identisch → Ersatz durch Konjunktiv II 'hätten'. Pronomen wechselt (wir → sie). 'Habe' ist Singular, 'seien' falsches Hilfsverb.",
+     "l": 3
+    },
+    {
+     "q": "Nominalisieren Sie: 'Weil die Mieten stark gestiegen sind, ziehen viele an den Stadtrand.'",
+     "o": [
+      "Wegen des starken Anstiegs der Mieten ziehen viele an den Stadtrand.",
+      "Wegen die Mieten stark gestiegen ziehen viele an den Stadtrand.",
+      "Wegen dem starken Steigen ziehen viele die Mieten an den Stadtrand.",
+      "Trotz des starken Anstiegs der Mieten ziehen viele an den Stadtrand.",
+      "Wegen starker Mieten steigen viele an den Stadtrand."
+     ],
+     "a": 0,
+     "e": "weil → wegen + Genitiv; steigen → der Anstieg; Subjekt (die Mieten) → Genitivattribut (der Mieten); Adverb stark → Adjektiv starken. 'Trotz' kehrt die Logik um.",
+     "l": 2
+    },
+    {
+     "q": "Welche Präpositionalgruppe entspricht 'Nachdem er sein Studium abgeschlossen hatte, …'?",
+     "o": [
+      "Vor dem Abschluss seines Studiums …",
+      "Während des Abschlusses sein Studium …",
+      "Nach dem Abschließen von sein Studium …",
+      "Nach dem Abschluss seines Studiums …",
+      "Seit seinem Abschluss das Studium …"
+     ],
+     "a": 3,
+     "e": "nachdem → nach + Dativ; abschließen → der Abschluss; Akkusativobjekt (sein Studium) → Genitivattribut (seines Studiums). 'Vor' ändert die Zeit.",
+     "l": 2
+    },
+    {
+     "q": "Verbalisieren Sie (DSH-Stil): 'Bei der Auswertung der Daten zeigten sich Unterschiede.'",
+     "o": [
+      "Weil man die Daten auswertete, zeigten sich keine Unterschiede.",
+      "Als/Während man die Daten auswertete, zeigten sich Unterschiede.",
+      "Obwohl die Daten ausgewertet wurden, zeigten sich Unterschiede.",
+      "Bevor man die Daten auswertete, zeigten sich Unterschiede.",
+      "Damit die Daten ausgewertet werden, zeigten sich Unterschiede."
+     ],
+     "a": 1,
+     "e": "'Bei' + Nominalisierung drückt Gleichzeitigkeit aus → als/während/wenn. 'Weil' ist kausal, 'obwohl' konzessiv, 'bevor' vorzeitig, 'damit' final – alle verändern die Bedeutung.",
+     "l": 3
+    },
+    {
+     "q": "Ersetzen Sie den Relativsatz durch ein Partizipialattribut: 'die Kosten, die ständig steigen'",
+     "o": [
+      "die ständig gestiegenen Kosten",
+      "die ständig zu steigenden Kosten",
+      "die steigende ständig Kosten",
+      "die ständig gesteigten Kosten",
+      "die ständig steigenden Kosten"
+     ],
+     "a": 4,
+     "e": "Aktiv und gleichzeitig → Partizip I (steigend) + Adjektivendung (-en nach 'die' im Plural). Partizip II 'gestiegen' wäre abgeschlossen.",
+     "l": 2
+    },
+    {
+     "q": "Ersetzen Sie den Relativsatz: 'die Ergebnisse, die im letzten Jahr veröffentlicht wurden'",
+     "o": [
+      "die im letzten Jahr veröffentlichenden Ergebnisse",
+      "die im letzten Jahr zu veröffentlichenden Ergebnisse",
+      "die im letzten Jahr veröffentlichten Ergebnisse",
+      "die veröffentlicht im letzten Jahr Ergebnisse",
+      "die im letzten Jahr veröffentlichte Ergebnisse"
+     ],
+     "a": 2,
+     "e": "Passiv/abgeschlossen → Partizip II 'veröffentlicht' + Endung -en (Plural nach bestimmtem Artikel). Partizip I wäre aktiv ('die Ergebnisse veröffentlichen'), was keinen Sinn ergibt. '-e' ist die falsche Endung.",
+     "l": 2
+    },
+    {
+     "q": "Was bedeutet 'die zu klärenden Fragen'?",
+     "o": [
+      "die Fragen, die schon geklärt sind",
+      "die Fragen, die etwas klären",
+      "die Fragen, die geklärt werden müssen",
+      "die Fragen, die niemand klären kann",
+      "die Fragen, die geklärt worden sind"
+     ],
+     "a": 2,
+     "e": "'Zu + Partizip I' als Attribut entspricht 'sein + zu + Infinitiv': Notwendigkeit oder Möglichkeit im Passiv. Hier: müssen geklärt werden.",
+     "l": 3
+    },
+    {
+     "q": "___ des schlechten Wetters fand das Fest statt.",
+     "o": [
+      "Trotz",
+      "Wegen",
+      "Obwohl",
+      "Statt",
+      "Während"
+     ],
+     "a": 0,
+     "e": "Inhaltlich Gegensatz (schlechtes Wetter, aber Fest) → trotz + Genitiv. 'Wegen' wäre kausal, 'obwohl' eine Subjunktion (braucht Nebensatz).",
+     "l": 1
+    },
+    {
+     "q": "Welche Präposition verlangt den Genitiv?",
+     "o": [
+      "mit",
+      "seit",
+      "gegenüber",
+      "ohne",
+      "innerhalb"
+     ],
+     "a": 4,
+     "e": "'Innerhalb' + Genitiv (innerhalb einer Woche). 'Mit, seit, gegenüber' + Dativ, 'ohne' + Akkusativ.",
+     "l": 1
+    },
+    {
+     "q": "___ der hohen Nachfrage wurden zusätzliche Kurse angeboten.",
+     "o": [
+      "Trotz",
+      "Aufgrund",
+      "Anstatt",
+      "Außerhalb",
+      "Ohne"
+     ],
+     "a": 1,
+     "e": "Kausal: aufgrund + Genitiv (= wegen). Die hohe Nachfrage ist der Grund für zusätzliche Kurse. 'Trotz' widerspricht der Logik.",
+     "l": 1
+    },
+    {
+     "q": "Indirekte Frage: Welcher Satz ist korrekt?",
+     "o": [
+      "Ich weiß nicht, ob kommt er morgen.",
+      "Ich weiß nicht, wenn er morgen kommt.",
+      "Ich weiß nicht, dass er morgen kommt ob.",
+      "Ich weiß nicht, ob er morgen kommt.",
+      "Ich weiß nicht, ob er kommt morgen."
+     ],
+     "a": 3,
+     "e": "Indirekte Ja/Nein-Frage → ob + Verbendstellung. 'Wenn' ist konditional/temporal, nicht für indirekte Fragen.",
+     "l": 1
+    },
+    {
+     "q": "Er hat das Projekt abgeschlossen, ___ jemand ihm geholfen hat.",
+     "o": [
+      "ohne zu",
+      "ohne dass",
+      "anstatt zu",
+      "damit",
+      "indem"
+     ],
+     "a": 1,
+     "e": "Verschiedene Subjekte (er / jemand) → 'ohne dass' mit Nebensatz. 'Ohne zu' nur bei gleichem Subjekt. 'Indem' gibt das Mittel an, 'damit' den Zweck.",
+     "l": 2
+    },
+    {
+     "q": "Man kann Energie sparen, ___ man die Heizung nachts herunterdreht.",
+     "o": [
+      "sodass",
+      "obwohl",
+      "nachdem",
+      "falls",
+      "indem"
+     ],
+     "a": 4,
+     "e": "Mittel/Art und Weise (Wie spart man Energie?) → indem. 'Sodass' drückt Folge aus, 'falls' Bedingung.",
+     "l": 2
+    },
+    {
+     "q": "Kritik an der Vergangenheit (Passiv mit Modalverb): Welcher Satz ist korrekt?",
+     "o": [
+      "Der Bericht hätte früher veröffentlicht werden müssen.",
+      "Der Bericht hätte früher veröffentlicht müssen werden.",
+      "Der Bericht hat früher veröffentlicht werden gemusst.",
+      "Der Bericht wäre früher veröffentlichen müssen.",
+      "Der Bericht hätte früher müssen veröffentlicht worden."
+     ],
+     "a": 0,
+     "e": "Konjunktiv II Vergangenheit mit Modalverb im Passiv: hätte + Partizip II + werden + müssen (Ersatzinfinitiv 'müssen' am Ende). Typische C1-Form für Kritik: Es hätte … werden müssen.",
+     "l": 3
+    },
+    {
+     "q": "Je früher man mit dem Lernen beginnt, ___ ist man in der Prüfung.",
+     "o": [
+      "so entspannt",
+      "umso entspannt",
+      "desto entspannter",
+      "als entspannter",
+      "wie entspannter"
+     ],
+     "a": 2,
+     "e": "Doppelkonjunktion 'je + Komparativ …, desto/umso + Komparativ'. Nach 'desto' folgt der Komparativ, dann Verb vor Subjekt (desto entspannter ist man).",
+     "l": 2
+    },
+    {
+     "q": "Welche Umformung ist korrekt? 'Falls Sie Fragen haben, wenden Sie sich an das Sekretariat.'",
+     "o": [
+      "Trotz Fragen wenden Sie sich an das Sekretariat.",
+      "Wegen Fragen wandten Sie sich an das Sekretariat.",
+      "Ohne Fragen wenden Sie sich an das Sekretariat.",
+      "Bei Fragen wenden Sie sich an das Sekretariat.",
+      "Nach Fragen wenden Sie sich an das Sekretariat."
+     ],
+     "a": 3,
+     "e": "Bedingung (falls) → 'bei' + Nomen. Die anderen Präpositionen verändern die Bedeutung (Gegensatz, Grund, Ausschluss, zeitliche Folge).",
+     "l": 2
+    },
+    {
+     "q": "Welcher Satz enthält einen Fehler?",
+     "o": [
+      "Wegen dem Streik fiel der Unterricht aus.",
+      "Wegen des Streiks fiel der Unterricht aus.",
+      "Aufgrund des Streiks fiel der Unterricht aus.",
+      "Infolge des Streiks fiel der Unterricht aus.",
+      "Da gestreikt wurde, fiel der Unterricht aus."
+     ],
+     "a": 0,
+     "e": "'Wegen' mit Dativ ist umgangssprachlich verbreitet, gilt in der Standard- und Prüfungssprache aber als Fehler. Korrekt: wegen des Streiks (Genitiv). Die übrigen Sätze sind korrekt.",
+     "l": 2
+    },
+    {
+     "q": "Indirekte Rede, Vergangenheit: Der Zeuge sagte: 'Ich war zur Tatzeit zu Hause.'",
+     "o": [
+      "Der Zeuge sagte, er wäre zur Tatzeit zu Hause.",
+      "Der Zeuge sagte, er war zur Tatzeit zu Hause gewesen.",
+      "Der Zeuge sagte, er habe zur Tatzeit zu Hause gewesen.",
+      "Der Zeuge sagte, er sei zur Tatzeit zu Hause gewesen.",
+      "Der Zeuge sagte, er sei zur Tatzeit zu Hause sein."
+     ],
+     "a": 3,
+     "e": "Vergangenheit in indirekter Rede: Konjunktiv I von sein/haben + Partizip II. 'Sein' bildet das Perfekt mit sein → er sei gewesen. Eine eigene Präteritumform gibt es im Konjunktiv I nicht.",
+     "l": 3
+    },
+    {
+     "q": "Welche Form ist eine korrekte Zustandspassiv-Aussage?",
+     "o": [
+      "Die Tür wird geschlossen worden.",
+      "Die Tür ist geschlossen.",
+      "Die Tür hat geschlossen.",
+      "Die Tür ist schließen.",
+      "Die Tür wird geschlossen gewesen."
+     ],
+     "a": 1,
+     "e": "Zustandspassiv: sein + Partizip II – beschreibt das Ergebnis (Die Tür ist zu). Vorgangspassiv wäre 'wird geschlossen'. Die übrigen Formen sind ungrammatisch.",
+     "l": 1
+    },
+    {
+     "q": "Erweitertes Partizipialattribut auflösen (DSH-Stil): 'die von der Regierung seit Jahren angekündigte Reform'",
+     "o": [
+      "die Reform, die die Regierung seit Jahren ankündigen muss",
+      "die Regierung, die seit Jahren eine Reform ankündigt",
+      "die Reform, die seit Jahren von der Regierung abgelehnt wird",
+      "die Reform, die die Regierung seit Jahren nicht angekündigt hat",
+      "die Reform, die von der Regierung seit Jahren angekündigt wird/wurde"
+     ],
+     "a": 4,
+     "e": "Bezugswort ist 'Reform' (steht direkt nach dem Attribut). Partizip II 'angekündigt' → Passiv; Agens 'von der Regierung' bleibt. Bezugswort mit der Regierung zu vertauschen, eine Pflicht ('muss') hinzuzufügen oder das Verb zu ändern (abgelehnt, nicht angekündigt), verändert die Aussage.",
+     "l": 3
+    },
+    {
+     "q": "Nominalisieren Sie (DSH-Stil): 'Die Stadt beschloss, die Gebühren zu senken.'",
+     "o": [
+      "die Senkung der Stadt zum Beschluss der Gebühren",
+      "der Beschluss die Stadt die Gebühren senken",
+      "der Beschluss der Stadt zur Senkung der Gebühren",
+      "die Stadt beschließt Gebühren senkend",
+      "der beschlossene Senken der Gebühren durch die Stadt"
+     ],
+     "a": 2,
+     "e": "beschließen → der Beschluss; Subjekt → Genitiv (der Stadt); Infinitivgruppe → 'zu' + Nominalisierung (zur Senkung) + Genitivobjekt (der Gebühren).",
+     "l": 3
+    },
+    {
+     "q": "Welcher Konnektor drückt einen Gegensatz zwischen zwei Hauptsätzen aus und steht im Satz nach dem Subjekt oder auf Position 1? 'Mein Bruder lernt gern Sprachen, ich ___ interessiere mich mehr für Mathematik.'",
+     "o": [
+      "weil",
+      "obwohl",
+      "dagegen",
+      "denn",
+      "sodass"
+     ],
+     "a": 2,
+     "e": "'Dagegen/hingegen' sind Adverbien des Gegensatzes, die auch nach dem Subjekt stehen können (ich dagegen interessiere mich …). Subjunktionen wären hier ungrammatisch.",
+     "l": 3
+    },
+    {
+     "q": "Welcher Satz ist korrekt (Konjunktiv II, höfliche Bitte)?",
+     "o": [
+      "Würden Sie mir bitte das Fenster öffnen?",
+      "Werden Sie mir bitte das Fenster öffnen würden?",
+      "Würden Sie mir bitte das Fenster geöffnet?",
+      "Wurden Sie mir bitte das Fenster öffnen?",
+      "Würde Sie mir bitte das Fenster öffnen?"
+     ],
+     "a": 0,
+     "e": "Würde-Form: würden + Infinitiv am Ende. 'Wurden' (ohne Umlaut) ist Präteritum Indikativ; 'Würde Sie' hat die falsche Personalform.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "dt_wortschatz",
+   "title": "Wortschatz: Nomen-Verb-Verbindungen, Präpositionen, Wortbildung",
+   "minutes": 8,
+   "summary": [
+    [
+     "Wortschatz in der Prüfung",
+     "telc Deutsch B2 prüft Wortschatz laut Lernzielbeschreibung direkt in den Sprachbausteinen (Lexik-Lückentext mit Wortkasten). In Goethe, TestDaF, DSH und ÖSD entscheidet der Wortschatz über Lese- und Hörverstehen und wird in Schreiben und Sprechen bewertet."
+    ],
+    [
+     "Nomen-Verb-Verbindungen",
+     "Feste Verbindungen aus Nomen und 'blassem' Verb: eine Entscheidung treffen, Kritik üben, in Kraft treten, zur Verfügung stellen, Rücksicht nehmen auf. Sie sind typisch für formelle Texte und müssen als Einheit gelernt werden."
+    ],
+    [
+     "Verben mit Präpositionen",
+     "Viele Verben haben feste Präpositionen mit festem Kasus: sich interessieren für + Akk., teilnehmen an + Dat., sich beschäftigen mit + Dat., abhängen von + Dat., sich gewöhnen an + Akk. Pronominaladverbien: darauf, worauf, damit."
+    ],
+    [
+     "Adjektive und Nomen mit Präpositionen",
+     "stolz auf, zufrieden mit, abhängig von, bekannt für, interessiert an; die Angst vor, das Interesse an, die Teilnahme an, der Grund für."
+    ],
+    [
+     "Wortbildung",
+     "Präfixe (un-, miss-, ver-, ent-, zer-), Suffixe (-ung, -heit, -keit, -schaft, -bar, -los, -lich, -ig), Komposita (Grundwort am Ende bestimmt Genus und Bedeutung). Wortbildung hilft, unbekannte Wörter zu erschließen."
+    ],
+    [
+     "Akademischer Wortschatz",
+     "Verben wie erörtern, belegen, untersuchen, darlegen, ableiten, hervorheben; Nomen wie Ansatz, Befund, Hypothese, Zusammenhang, Auswirkung. Für TestDaF und DSH unverzichtbar."
+    ],
+    [
+     "Kollokationen und Register",
+     "Wörter, die typischerweise zusammen auftreten: eine Frage stellen, einen Antrag stellen, Bedenken äußern, einen Beitrag leisten. Formell vs. umgangssprachlich: erhalten/bekommen, benötigen/brauchen."
+    ],
+    [
+     "Lernstrategie",
+     "Wörter in Verbindungen lernen (Nomen mit Artikel und Plural, Verb mit Präposition und Kasus), thematisch ordnen, regelmäßig wiederholen und aktiv in eigenen Sätzen verwenden."
+    ]
+   ],
+   "mustKnow": [
+    "Nomen immer mit Artikel und Plural lernen.",
+    "Verben mit Präposition und Kasus lernen: warten auf + Akk.",
+    "Nomen-Verb-Verbindungen als Einheit: eine Entscheidung treffen (nicht machen).",
+    "Pronominaladverbien: da(r)- + Präposition für Sachen, Präposition + Pronomen für Personen.",
+    "Kompositum: Das letzte Wort bestimmt Genus und Grundbedeutung (die Haustür).",
+    "-bar / -lich drücken oft Möglichkeit aus: lesbar, verständlich.",
+    "-los = ohne (arbeitslos); un- = Gegenteil (unklar).",
+    "Formelle Synonyme: erhalten, benötigen, erfolgen, sich befinden, beantragen.",
+    "telc-Sprachbausteine Lexik: Wortkasten mit mehr Wörtern als Lücken (laut Lernzielbeschreibung).",
+    "Akademische Verben: untersuchen, belegen, hervorheben, ableiten, erörtern."
+   ],
+   "haps": [
+    {
+     "f": "Eine Entscheidung …?",
+     "b": "treffen (nicht machen). Ebenso: eine Maßnahme ergreifen, Kritik üben, einen Antrag stellen.",
+     "hot": true
+    },
+    {
+     "f": "sich interessieren / Interesse haben / interessiert sein – welche Präposition?",
+     "b": "sich interessieren FÜR + Akk.; Interesse haben AN + Dat.; interessiert sein AN + Dat.",
+     "hot": true
+    },
+    {
+     "f": "zur Verfügung stellen – Bedeutung?",
+     "b": "bereitstellen, anbieten (Die Uni stellt Räume zur Verfügung)."
+    },
+    {
+     "f": "Pronominaladverb: Ich warte auf den Bus. → Ich warte ___.",
+     "b": "darauf. Frage: Worauf wartest du? (Person: Auf wen wartest du?)"
+    },
+    {
+     "f": "Bedeutung von 'in Kraft treten'",
+     "b": "gültig werden (Das Gesetz tritt am 1. Januar in Kraft)."
+    },
+    {
+     "f": "Bedeutung des Suffixes -los",
+     "b": "ohne: hilflos, kostenlos, erfolglos."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Nach langer Diskussion hat der Vorstand eine Entscheidung ___.",
+     "o": [
+      "gemacht",
+      "genommen",
+      "getroffen",
+      "gestellt",
+      "gegeben"
+     ],
+     "a": 2,
+     "e": "Feste Verbindung: eine Entscheidung treffen. 'Machen' ist ein häufiger Fehler aus anderen Sprachen ('make a decision').",
+     "l": 1
+    },
+    {
+     "q": "Die Universität stellt den Studierenden kostenlos Laptops zur ___.",
+     "o": [
+      "Verfügung",
+      "Stelle",
+      "Hand",
+      "Lage",
+      "Seite"
+     ],
+     "a": 0,
+     "e": "Nomen-Verb-Verbindung: etwas zur Verfügung stellen = bereitstellen. Andere Varianten existieren nicht in dieser Bedeutung.",
+     "l": 1
+    },
+    {
+     "q": "Das neue Gesetz tritt am 1. Januar in ___.",
+     "o": [
+      "Geltung",
+      "Wirkung",
+      "Ordnung",
+      "Macht",
+      "Kraft"
+     ],
+     "a": 4,
+     "e": "Feste Wendung: in Kraft treten = gültig werden. 'Geltung' kommt in 'zur Geltung kommen' vor (mit anderer Bedeutung).",
+     "l": 1
+    },
+    {
+     "q": "Kritiker ___ scharfe Kritik an dem Vorhaben.",
+     "o": [
+      "machten",
+      "übten",
+      "gaben",
+      "stellten",
+      "hielten"
+     ],
+     "a": 1,
+     "e": "Feste Verbindung: Kritik üben (an + Dat.). Formelles Register, typisch für Zeitungs- und Sachtexte.",
+     "l": 2
+    },
+    {
+     "q": "Bitte nehmen Sie ___ auf die anderen Fahrgäste.",
+     "o": [
+      "Acht",
+      "Sorge",
+      "Platz",
+      "Rücksicht",
+      "Bezug"
+     ],
+     "a": 3,
+     "e": "Rücksicht nehmen auf + Akk. = beachten, nicht stören. 'Bezug nehmen auf' bedeutet 'sich beziehen auf'. 'Acht' kommt in 'Acht geben auf' vor.",
+     "l": 2
+    },
+    {
+     "q": "Die Regierung will Maßnahmen gegen die Wohnungsnot ___.",
+     "o": [
+      "greifen",
+      "ergreifen",
+      "begreifen",
+      "angreifen",
+      "fassen"
+     ],
+     "a": 1,
+     "e": "Maßnahmen ergreifen = Maßnahmen durchführen. 'Begreifen' = verstehen, 'angreifen' = attackieren. ('Einen Beschluss fassen' ist eine andere Verbindung.)",
+     "l": 2
+    },
+    {
+     "q": "Ich interessiere mich sehr ___ moderne Architektur.",
+     "o": [
+      "an",
+      "auf",
+      "über",
+      "mit",
+      "für"
+     ],
+     "a": 4,
+     "e": "sich interessieren für + Akk. Aber: Interesse an + Dat. / interessiert sein an + Dat. Diese Unterscheidung wird oft geprüft.",
+     "l": 1
+    },
+    {
+     "q": "Viele Studierende nehmen ___ dem Austauschprogramm teil.",
+     "o": [
+      "an",
+      "bei",
+      "für",
+      "in",
+      "zu"
+     ],
+     "a": 0,
+     "e": "teilnehmen an + Dat. (dem Programm). 'Bei' ist umgangssprachlich verbreitet in 'mitmachen bei', aber nicht mit 'teilnehmen'.",
+     "l": 1
+    },
+    {
+     "q": "Ob wir morgen wandern, hängt ___ Wetter ab.",
+     "o": [
+      "am",
+      "zum",
+      "vom",
+      "beim",
+      "im"
+     ],
+     "a": 2,
+     "e": "abhängen von + Dat.; von + dem = vom. Auch: abhängig sein von.",
+     "l": 1
+    },
+    {
+     "q": "Ich kann mich noch nicht ___ das frühe Aufstehen gewöhnen.",
+     "o": [
+      "auf",
+      "für",
+      "mit",
+      "an",
+      "zu"
+     ],
+     "a": 3,
+     "e": "sich gewöhnen an + Akk. (an das frühe Aufstehen). Ebenso: die Gewöhnung an.",
+     "l": 1
+    },
+    {
+     "q": "Die Studie beschäftigt sich ___ den Folgen des Klimawandels.",
+     "o": [
+      "mit",
+      "über",
+      "um",
+      "an",
+      "von"
+     ],
+     "a": 0,
+     "e": "sich beschäftigen mit + Dat. Häufig in akademischen Texten: Die Arbeit befasst sich / beschäftigt sich mit …",
+     "l": 1
+    },
+    {
+     "q": "'Worauf freust du dich?' – 'Ich freue mich ___, dass bald Ferien sind.'",
+     "o": [
+      "worauf",
+      "dafür",
+      "darüber",
+      "darauf",
+      "davon"
+     ],
+     "a": 3,
+     "e": "sich freuen auf (Zukunft) → Pronominaladverb darauf, das auf den dass-Satz verweist. 'Darüber' gehört zu 'sich freuen über' (Gegenwart/Vergangenheit). Die Frage mit 'worauf' zeigt die Präposition.",
+     "l": 2
+    },
+    {
+     "q": "Welche Präposition passt? 'Die Firma ist bekannt ___ ihre innovativen Produkte.'",
+     "o": [
+      "von",
+      "für",
+      "an",
+      "über",
+      "mit"
+     ],
+     "a": 1,
+     "e": "bekannt für + Akk. (= berühmt wegen). 'Bekannt mit' heißt 'jemanden kennen' (Ich bin mit ihm bekannt).",
+     "l": 2
+    },
+    {
+     "q": "Er hat große Angst ___ der mündlichen Prüfung.",
+     "o": [
+      "für",
+      "um",
+      "über",
+      "von",
+      "vor"
+     ],
+     "a": 4,
+     "e": "Angst haben vor + Dat. 'Angst um' bedeutet Sorge um jemanden/etwas (Angst um die Kinder).",
+     "l": 1
+    },
+    {
+     "q": "Was bedeutet 'unverzichtbar'?",
+     "o": [
+      "unwichtig",
+      "nicht erlaubt",
+      "so wichtig, dass man nicht darauf verzichten kann",
+      "schon verzichtet",
+      "leicht zu ersetzen"
+     ],
+     "a": 2,
+     "e": "Wortbildung: verzichten → verzichtbar (man kann darauf verzichten) → un- verneint: man kann nicht verzichten = unbedingt nötig.",
+     "l": 2
+    },
+    {
+     "q": "Welches Wort hat die Bedeutung 'ohne Erfolg'?",
+     "o": [
+      "erfolgreich",
+      "unerfolgbar",
+      "erfolglos",
+      "erfolgsam",
+      "missfolgt"
+     ],
+     "a": 2,
+     "e": "Suffix -los = ohne. 'Erfolgreich' ist das Gegenteil; die anderen Formen existieren nicht.",
+     "l": 1
+    },
+    {
+     "q": "Welcher Artikel gehört zu 'Studiengebühr'?",
+     "o": [
+      "die",
+      "der",
+      "das",
+      "den",
+      "dem"
+     ],
+     "a": 0,
+     "e": "Bei Komposita bestimmt das letzte Wort das Genus: die Gebühr → die Studiengebühr. 'Den' und 'dem' sind keine Grundformen.",
+     "l": 1
+    },
+    {
+     "q": "Was bedeutet das Präfix 'miss-' in 'Missverständnis'?",
+     "o": [
+      "sehr",
+      "wieder",
+      "zusammen",
+      "weg",
+      "falsch, fehlerhaft"
+     ],
+     "a": 4,
+     "e": "miss- bezeichnet etwas Falsches oder Misslungenes: missverstehen, Misserfolg, misstrauen.",
+     "l": 2
+    },
+    {
+     "q": "Welches Wort passt? 'Die Ergebnisse der Studie ___ die These, dass Schlaf das Lernen fördert.'",
+     "o": [
+      "legen",
+      "belegen",
+      "verlegen",
+      "erlegen",
+      "auflegen"
+     ],
+     "a": 1,
+     "e": "'Belegen' = beweisen, mit Daten stützen. Zentrales Verb in wissenschaftlichen Texten. 'Verlegen' = an einen anderen Ort/Termin bringen.",
+     "l": 2
+    },
+    {
+     "q": "Welches Nomen passt? 'Die ___ der Untersuchung zeigen, dass die Maßnahme wirkt.'",
+     "o": [
+      "Befunden",
+      "Befindungen",
+      "Findungen",
+      "Befunde",
+      "Fundsachen"
+     ],
+     "a": 3,
+     "e": "'Der Befund, die Befunde' = Ergebnis einer Untersuchung (auch medizinisch). Akademisches Wort; die anderen Formen existieren nicht oder haben eine andere Bedeutung (Fundsachen = gefundene Gegenstände).",
+     "l": 3
+    },
+    {
+     "q": "Welches Verb ist das formelle Synonym zu 'bekommen'?",
+     "o": [
+      "halten",
+      "erhalten",
+      "verhalten",
+      "behalten",
+      "enthalten"
+     ],
+     "a": 1,
+     "e": "'Erhalten' = bekommen (formell). 'Behalten' = nicht abgeben, 'enthalten' = in sich haben, 'sich verhalten' = sich benehmen. Präfixe verändern die Bedeutung stark.",
+     "l": 2
+    },
+    {
+     "q": "Welches Wort ist im formellen Brief am angemessensten? 'Für die Anmeldung ___ Sie eine Kopie Ihres Passes.'",
+     "o": [
+      "kriegen",
+      "checken",
+      "kaufen",
+      "brauchen halt",
+      "benötigen"
+     ],
+     "a": 4,
+     "e": "'Benötigen' ist die formelle Variante von 'brauchen'. 'Kriegen' und 'checken' sind umgangssprachlich.",
+     "l": 1
+    },
+    {
+     "q": "Sprachbausteine (telc-Stil): 'Wir möchten Sie ___ informieren, dass das Büro am Freitag geschlossen bleibt.'",
+     "o": [
+      "darüber",
+      "davon",
+      "daran",
+      "dafür",
+      "damit"
+     ],
+     "a": 0,
+     "e": "jemanden informieren über + Akk. → Pronominaladverb 'darüber' verweist auf den dass-Satz.",
+     "l": 3
+    },
+    {
+     "q": "Sprachbausteine: 'Für Ihre Unterstützung möchte ich mich ganz herzlich ___.'",
+     "o": [
+      "danken",
+      "verdanken",
+      "bedanken",
+      "denken",
+      "gedenken"
+     ],
+     "a": 2,
+     "e": "sich bedanken für (reflexiv). 'Danken' ist nicht reflexiv (Ich danke Ihnen für …). 'Verdanken' = etwas jemandem zu verdanken haben.",
+     "l": 3
+    },
+    {
+     "q": "Was bedeutet 'etwas in Frage stellen'?",
+     "o": [
+      "eine Frage beantworten",
+      "eine Frage schriftlich formulieren",
+      "etwas bestätigen",
+      "an etwas zweifeln",
+      "etwas verbieten"
+     ],
+     "a": 3,
+     "e": "'In Frage stellen' (auch: infrage stellen) = bezweifeln. Nicht verwechseln mit 'eine Frage stellen' (fragen).",
+     "l": 2
+    },
+    {
+     "q": "Welches Verb passt? 'Die Autorin ___ in ihrem Aufsatz die Vor- und Nachteile des Fernstudiums.'",
+     "o": [
+      "erörtert",
+      "erinnert",
+      "erledigt",
+      "erholt",
+      "erreicht"
+     ],
+     "a": 0,
+     "e": "'Erörtern' = ausführlich und argumentativ besprechen – typisch für Fachtexte (daher auch die Textsorte 'Erörterung').",
+     "l": 2
+    },
+    {
+     "q": "Welches Wort passt? 'Aus den Daten lässt sich ___, dass die Nachfrage weiter steigen wird.'",
+     "o": [
+      "anleiten",
+      "umleiten",
+      "verleiten",
+      "ableiten",
+      "einleiten"
+     ],
+     "a": 3,
+     "e": "'Ableiten' = folgern, schließen. 'Anleiten' = anweisen, 'einleiten' = beginnen, 'verleiten' = zu etwas Falschem verführen, 'umleiten' = auf einen anderen Weg lenken.",
+     "l": 3
+    },
+    {
+     "q": "Welche Kollokation ist korrekt?",
+     "o": [
+      "einen Antrag machen",
+      "einen Antrag stellen",
+      "einen Antrag geben",
+      "einen Antrag treffen",
+      "einen Antrag nehmen"
+     ],
+     "a": 1,
+     "e": "Einen Antrag stellen (auch: beantragen). 'Stellen' verbindet sich auch mit: eine Frage, eine Forderung, eine Bedingung.",
+     "l": 1
+    },
+    {
+     "q": "Welche Bedeutung hat 'zur Sprache bringen'?",
+     "o": [
+      "eine Sprache lernen",
+      "jemanden zum Schweigen bringen",
+      "etwas übersetzen",
+      "eine Rede halten",
+      "ein Thema ansprechen"
+     ],
+     "a": 4,
+     "e": "Nomen-Verb-Verbindung: etwas zur Sprache bringen = ein Thema in einem Gespräch erwähnen. Passiv-ähnlich: zur Sprache kommen.",
+     "l": 3
+    },
+    {
+     "q": "Welches Wort ersetzt 'wichtig' im wissenschaftlichen Stil am besten? 'Dieser Aspekt ist für die Fragestellung ___.'",
+     "o": [
+      "total wichtig",
+      "voll relevant halt",
+      "von zentraler Bedeutung",
+      "ziemlich okay",
+      "megawichtig"
+     ],
+     "a": 2,
+     "e": "'Von zentraler Bedeutung' ist ein akademischer Ausdruck. Die anderen Varianten sind umgangssprachlich und in TestDaF/DSH-Texten unangemessen.",
+     "l": 1
+    },
+    {
+     "q": "Sprachbausteine: 'Die Prüfungsergebnisse werden Ihnen ___ von vier Wochen mitgeteilt.'",
+     "o": [
+      "während",
+      "seit",
+      "innerhalb",
+      "bis",
+      "ab"
+     ],
+     "a": 2,
+     "e": "Zeitraum, in dem etwas geschieht: innerhalb + Genitiv oder 'von' + Dativ (innerhalb von vier Wochen). 'Während' bezeichnet Gleichzeitigkeit mit einem Vorgang.",
+     "l": 2
+    },
+    {
+     "q": "Welches Nomen gehört zu 'sich auswirken auf'?",
+     "o": [
+      "die Auswirkung auf",
+      "die Auswirkung an",
+      "die Wirkung von auf",
+      "das Auswirken mit",
+      "die Auswirkung für"
+     ],
+     "a": 0,
+     "e": "Verb und Nomen behalten oft die Präposition: sich auswirken auf → die Auswirkung auf + Akk. Ebenso: sich beziehen auf → der Bezug auf.",
+     "l": 3
+    },
+    {
+     "q": "Welches Adjektiv bildet man aus 'Nachhaltigkeit' zurück?",
+     "o": [
+      "nachhaltlich",
+      "nachhaltbar",
+      "nachhaltlos",
+      "nachhaltsam",
+      "nachhaltig"
+     ],
+     "a": 4,
+     "e": "-keit wird an Adjektive auf -ig angehängt: nachhaltig → Nachhaltigkeit. Rückbildung also 'nachhaltig'. Ebenso: flüssig → Flüssigkeit.",
+     "l": 2
+    },
+    {
+     "q": "Lexik-Lückentext: 'Die Firma hat im letzten Jahr einen deutlichen ___ erzielt.' Welches Wort passt?",
+     "o": [
+      "Gewinnung",
+      "Gewinn",
+      "Gewinnen",
+      "Gewinner",
+      "Gewonnenes"
+     ],
+     "a": 1,
+     "e": "Kollokation: einen Gewinn erzielen. 'Gewinnung' bezeichnet das Gewinnen von Rohstoffen, 'Gewinner' eine Person.",
+     "l": 3
+    },
+    {
+     "q": "Welches Verb passt in den Kontext? 'Die Referentin möchte besonders ___, dass die Studie nur eine kleine Stichprobe hatte.'",
+     "o": [
+      "aufheben",
+      "anheben",
+      "erheben",
+      "hervorheben",
+      "abheben"
+     ],
+     "a": 3,
+     "e": "'Hervorheben' = betonen. 'Erheben' (Daten erheben = sammeln), 'anheben' (erhöhen), 'aufheben' (beenden/aufbewahren), 'abheben' (Geld holen) passen nicht.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

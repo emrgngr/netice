@@ -56,11 +56,15 @@ import 'beden_egitimi.g.dart';
 import 'bilisim.g.dart';
 import 'bosnakca.g.dart';
 import 'danimarkaca.g.dart';
+import 'deutsch.g.dart';
 import 'egitim_bilimleri.g.dart';
 import 'ermenice.g.dart';
 import 'felsefe.g.dart';
+import 'gmat.g.dart';
 import 'gorsel_sanatlar.g.dart';
+import 'gre_verbal.g.dart';
 import 'gurcuce.g.dart';
+import 'ielts.g.dart';
 import 'ihl_meslek.g.dart';
 import 'ileri_matematik.g.dart';
 import 'ingilizce_alan.g.dart';
@@ -70,10 +74,14 @@ import 'meb_mevzuat.g.dart';
 import 'muzik.g.dart';
 import 'okul_oncesi.g.dart';
 import 'ozel_egitim.g.dart';
+import 'quant.g.dart';
 import 'rehberlik.g.dart';
 import 'rumence.g.dart';
+import 'sat_math.g.dart';
+import 'sat_rw.g.dart';
 import 'sinif_ogretmenligi.g.dart';
 import 'sirpca.g.dart';
+import 'toefl.g.dart';
 import 'ukraynaca.g.dart';
 
 /// Uygulamadaki tüm dersler.
@@ -134,11 +142,15 @@ const allSubjects = <Subject>[
   subject_bilisim,
   subject_bosnakca,
   subject_danimarkaca,
+  subject_deutsch,
   subject_egitim_bilimleri,
   subject_ermenice,
   subject_felsefe,
+  subject_gmat,
   subject_gorsel_sanatlar,
+  subject_gre_verbal,
   subject_gurcuce,
+  subject_ielts,
   subject_ihl_meslek,
   subject_ileri_matematik,
   subject_ingilizce_alan,
@@ -148,9 +160,13 @@ const allSubjects = <Subject>[
   subject_muzik,
   subject_okul_oncesi,
   subject_ozel_egitim,
+  subject_quant,
   subject_rehberlik,
   subject_rumence,
+  subject_sat_math,
+  subject_sat_rw,
   subject_sinif_ogretmenligi,
   subject_sirpca,
+  subject_toefl,
   subject_ukraynaca,
 ];
