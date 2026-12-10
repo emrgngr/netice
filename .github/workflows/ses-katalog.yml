@@ -3,9 +3,6 @@
 name: Ses kataloğu
 on:
   workflow_dispatch:
-  push:
-    branches: ["claude/**"]
-    paths: [".github/workflows/ses-katalog.yml"]
 permissions:
   contents: read
 jobs:
@@ -28,20 +25,6 @@ jobs:
           done
           echo "== hesaptaki sesler"
           curl -sf "${h[@]}" "https://api.elevenlabs.io/v2/voices?page_size=100" | jq -r '.voices[] | [.voice_id, .name, .category, (.labels.gender//""), (.labels.accent//"")] | @tsv'
-      - name: Kısa seslendirme denemesi
-        env:
-          KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: |
-          for v in JBFqnCBsd6RMkjVDRZzb J17lijyP1BHYcM7ld0Rg mBUB5zYuPwfVE6DTcEjf; do
-            for m in eleven_multilingual_v2 eleven_v3; do
-              kod=$(curl -s -o d.bin -w '%{http_code}' -X POST "https://api.elevenlabs.io/v1/text-to-speech/$v?output_format=mp3_44100_128" \
-                -H "xi-api-key: $KEY" -H 'content-type: application/json' --data "{\"text\":\"Merhaba.\",\"model_id\":\"$m\"}")
-              echo "$v $m -> $kod $(file -b d.bin | head -c 40) $(head -c 300 d.bin | tr -d '\0' | grep -a '{' || true)"
-            done
-          done
-          kod=$(curl -s -o d.bin -w '%{http_code}' -X POST "https://api.elevenlabs.io/v1/text-to-speech/J17lijyP1BHYcM7ld0Rg?output_format=mp3_44100_64" \
-                -H "xi-api-key: $KEY" -H 'content-type: application/json' --data '{"text":"Merhaba.","model_id":"eleven_multilingual_v2"}')
-          echo "64kbps -> $kod $(head -c 300 d.bin | grep -a '{' || true)"
       - uses: actions/upload-artifact@v4
         with:
           name: ses-katalog

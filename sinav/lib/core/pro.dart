@@ -20,6 +20,7 @@ import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../l10n/l10n.dart';
+import 'studio_voice.dart';
 
 /// Pro planı. [server] yapay zekâ sunucusuna gönderilen plan adıdır.
 enum ProPlan {
@@ -66,8 +67,10 @@ class ProFeature {
         ProFeature(tr('Hiç reklam yok'), tr('Ana sayfa, test arası ve hap kartlarında reklam gösterilmez.')),
         ProFeature(tr('Daha çok yapay zekâ'),
             tr('Ücretsiz sürümde ayda {0} hak; Pro\'da {1}, Pro + Yapay Zekâ\'da {2}.', [SinavPro.aiLimitFree, SinavPro.aiLimitPro, SinavPro.aiLimitProAi])),
-        ProFeature(tr('Stüdyo sesli podcast'),
-            tr('Konu podcastleri sınırsız stüdyo sesle; kendi notlarından ayda 10 (Pro + Yapay Zekâ\'da 30). Ücretsiz sürümde ayda 2.')),
+        ProFeature(tr('Profesyonel stüdyo sesi'),
+            tr('Konu podcastlerini Türkçe anadili seslendirme sanatçılarının sesiyle sınırsız dinle. Kendi notlarından ayda {0} podcast (Pro + Yapay Zekâ\'da {1}), 15 dilde 30 stüdyo sesiyle.', [SinavPro.studioLimitPro, SinavPro.studioLimitProAi])),
+        ProFeature(tr('Sesini sen seç'),
+            tr('{0} profesyonel ses: kadın ya da erkek, anlatanı ve soranı ayrı ayrı seç; tek ya da iki sesli dinle.', [StudioCatalog.all.length])),
         ProFeature(tr('Yanlışımı açıkla'), tr('Yanlış yaptığın sorunun adım adım açıklaması ve benzer soru.')),
         ProFeature(tr('Fotoğraftan soru çöz'), tr('Kitaptaki soruyu çek, çözümü ve konusunu gör.')),
         ProFeature(tr('Podcast özeti'), tr('Notlarından ve konulardan iki sunuculu sesli özet.')),
@@ -123,9 +126,14 @@ class SinavPro extends ChangeNotifier {
 
   int get aiLimit => plan?.aiLimit ?? aiLimitFree;
 
+  /// Stüdyo sesli not podcasti hakları (sunucudaki SES_*_LIMIT ile aynı); ücretsizde bir kerelik deneme.
+  static const studioLimitPro = 10;
+  static const studioLimitProAi = 30;
+  static const studioTrialFree = 1;
+
   /// Aylık stüdyo sesli not podcasti hakkı (sunucudaki SES_*_LIMIT ile aynı).
   /// Uygulamadaki konuların podcastleri Pro'da sınırsızdır.
-  int get studioLimit => switch (plan) { ProPlan.aiYearly => 30, ProPlan.monthly || ProPlan.yearly => 10, null => 2 };
+  int get studioLimit => switch (plan) { ProPlan.aiYearly => studioLimitProAi, ProPlan.monthly || ProPlan.yearly => studioLimitPro, null => studioTrialFree };
 
   /// Mağazadan okunan fiyatlar (ürün kimliği → ürün).
   final products = <String, ProductDetails>{};

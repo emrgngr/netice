@@ -23,7 +23,7 @@ import {
 } from "./lib.js";
 import { cleanNote, noteCost, parseNoteRequest, writeNote } from "./note.js";
 import { SLIDES_PROMPT, buildSlidesContent, cleanSlides, slidesSchema } from "./slides.js";
-import { SesError, handleSesRequest, parseSesRequest } from "./sinav_ses.js";
+import { SesError, handleSesOrnek, handleSesRequest, parseSesRequest } from "./sinav_ses.js";
 import { SINAV_SYSTEM, SinavError, cleanSinav, parseSinavRequest, sinavCost, sinavModel, sinavPrompt, sinavSchema } from "./sinav.js";
 
 const DEFAULT_APP_KEY = "netice-app-1";
@@ -70,7 +70,7 @@ async function readCount(kv, key) {
 async function addCount(kv, key, n, ttlSeconds) {
   if (!kv || n <= 0) return;
   const v = (await readCount(kv, key)) + n;
-  await kv.put(key, String(v), { expirationTtl: ttlSeconds });
+  await kv.put(key, String(v), ttlSeconds ? { expirationTtl: ttlSeconds } : {});
 }
 
 export default {
@@ -81,6 +81,7 @@ export default {
     }
     if (request.method === "POST" && url.pathname === "/sinav") return handleSinav(request, env);
     if (request.method === "POST" && url.pathname === "/sinav/ses") return handleSes(request, env);
+    if (request.method === "GET" && url.pathname === "/sinav/ses/ornek") return handleOrnek(url, env);
     if (request.method !== "POST" || url.pathname !== "/uret") return fail("not_found", "Not found", 404);
 
     if (request.headers.get("x-netice-app") !== (env.APP_KEY || DEFAULT_APP_KEY)) {
@@ -361,12 +362,12 @@ async function sha40(text) {
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 40);
 }
 
-/** Netice Sınav stüdyo ses: podcast satırlarını ElevenLabs ile seslendirir (bkz. sinav_ses.js). */
+/** Netice Sınav stüdyo ses: podcast satırlarını ElevenLabs ya da Google ile seslendirir (bkz. sinav_ses.js). */
 export async function handleSes(request, env) {
   if (request.headers.get("x-netice-app") !== (env.SINAV_APP_KEY || "netice-sinav-1")) return fail("forbidden", "Unknown client", 403);
   const device = request.headers.get("x-netice-device") || "";
   if (!/^[A-Za-z0-9-]{8,64}$/.test(device)) return fail("bad_device", "Device id missing", 400);
-  if (!env.ELEVENLABS_API_KEY) return fail("not_configured", "Voice service is not configured yet", 503);
+  if (!env.ELEVENLABS_API_KEY && !env.GOOGLE_TTS_KEY) return fail("not_configured", "Voice service is not configured yet", 503);
   let req;
   try {
     req = parseSesRequest(await request.json());
@@ -381,6 +382,21 @@ export async function handleSes(request, env) {
   } catch (e) {
     if (e instanceof SesError) return fail(e.code, e.message, e.status);
     console.error("ses", String(e?.message || e));
+    return fail("upstream", "Voice service error", 502);
+  }
+}
+
+/** Ses örneği (mp3): ses seçicideki "Dinle" düğmesi. Önbellekten gelir, herkese açık. */
+export async function handleOrnek(url, env) {
+  const key = (url.searchParams.get("v") || "").slice(0, 40);
+  const lang = /^[a-z]{2}$/.test(url.searchParams.get("lang") || "") ? url.searchParams.get("lang") : "tr";
+  const { month } = periods();
+  try {
+    const r = await handleSesOrnek({ key, lang }, { env, kv: env.KOTA, month, fetcher: fetch, readCount, addCount });
+    if (r.status !== 200) return json(r.body, r.status);
+    return new Response(r.body, { headers: { "content-type": "audio/mpeg", "cache-control": "public, max-age=604800" } });
+  } catch (e) {
+    if (e instanceof SesError) return fail(e.code, e.message, e.status);
     return fail("upstream", "Voice service error", 502);
   }
 }
