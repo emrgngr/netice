@@ -5,7 +5,6 @@ import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/ai.dart';
-import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -122,125 +121,6 @@ class _Text extends StatelessWidget {
   const _Text(this.text);
   @override
   Widget build(BuildContext context) => SelectableText(text, style: TextStyle(color: context.c.ink, height: 1.5));
-}
-
-// -----------------------------------------------------------------------------
-// Yanlışımı açıkla
-// -----------------------------------------------------------------------------
-
-/// Soru için adım adım anlatım: neden doğru, seçtiğin neden yanlış, akılda
-/// tutma ipucu ve benzer mini soru.
-class ExplainScreen extends StatefulWidget {
-  final Question q;
-  final int? chosen;
-
-  /// Yanlış defterinde öğrencinin işaretlediği şık bilinmez.
-  final bool knownChoice;
-  const ExplainScreen({super.key, required this.q, required this.chosen, this.knownChoice = true});
-
-  static void open(BuildContext context, Question q, int? chosen, {bool knownChoice = true}) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExplainScreen(q: q, chosen: chosen, knownChoice: knownChoice)));
-
-  @override
-  State<ExplainScreen> createState() => _ExplainScreenState();
-}
-
-class _ExplainScreenState extends State<ExplainScreen> {
-  AiAnswer? _a;
-  AiError? _err;
-  bool _loading = false;
-  bool _showPractice = false;
-
-  @override
-  void initState() {
-    super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _load());
-  }
-
-  Future<void> _load() async {
-    setState(() {
-      _loading = true;
-      _err = null;
-    });
-    try {
-      final a = await SinavAi.explain(ProgressScope.read(context), widget.q, widget.chosen);
-      if (mounted) setState(() => _a = a);
-    } on AiError catch (e) {
-      if (mounted) setState(() => _err = e);
-    } finally {
-      if (mounted) setState(() => _loading = false);
-    }
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final c = context.c;
-    final q = widget.q;
-    final a = _a;
-    String l(int i) => String.fromCharCode(65 + i);
-    return Scaffold(
-      appBar: AppBar(title: Text(tr('Yanlışımı açıkla'))),
-      body: PageBody(children: [
-        SCard(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text(q.text, style: TextStyle(color: c.ink, height: 1.45, fontWeight: FontWeight.w600)),
-            const SizedBox(height: 8),
-            for (var i = 0; i < q.options.length; i++)
-              Padding(
-                padding: const EdgeInsets.only(top: 3),
-                child: Text('${l(i)}) ${q.options[i]}',
-                    style: TextStyle(
-                      color: i == q.answer ? c.em : (i == widget.chosen ? c.bad : c.sub),
-                      fontWeight: i == q.answer || i == widget.chosen ? FontWeight.w800 : FontWeight.w500,
-                    )),
-              ),
-            const SizedBox(height: 8),
-            Wrap(spacing: 8, runSpacing: 6, children: [
-              Pill(tr('Doğru: {0}', [l(q.answer)]), bg: c.em, fg: Colors.white, icon: Icons.check_rounded),
-              if (widget.knownChoice)
-                Pill(widget.chosen == null ? tr('Boş bıraktın') : tr('Senin: {0}', [l(widget.chosen!)]), bg: c.accSoft, fg: c.accInk),
-            ]),
-          ]),
-        ),
-        const SizedBox(height: 12),
-        _AiState(loading: _loading, error: _err, onRetry: _load, loadingText: tr('Asistan soruyu inceliyor...')),
-        if (a != null) ...[
-          if (a.list('steps').isNotEmpty) _Box(icon: Icons.format_list_numbered_rounded, title: tr('Adım adım çözüm'), child: _Steps(a.list('steps'))),
-          if (a.s('why_wrong').isNotEmpty) _Box(icon: Icons.psychology_alt_outlined, title: tr('Neden yanlış oldu?'), child: _Text(a.s('why_wrong'))),
-          if (a.s('remember').isNotEmpty) _Box(icon: Icons.lightbulb_outline_rounded, title: tr('Aklında tut'), soft: true, child: _Text(a.s('remember'))),
-          if (a.s('practice_question').isNotEmpty)
-            _Box(
-              icon: Icons.quiz_outlined,
-              title: tr('Kendini dene'),
-              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                _Text(a.s('practice_question')),
-                const SizedBox(height: 8),
-                if (_showPractice)
-                  Text(a.s('practice_answer'), style: TextStyle(color: c.em, fontWeight: FontWeight.w700, height: 1.45))
-                else
-                  OutlinedButton(onPressed: () => setState(() => _showPractice = true), child: Text(tr('Cevabı göster'))),
-              ]),
-            ),
-          if (a.s('note').isNotEmpty) _Box(icon: Icons.info_outline_rounded, title: tr('Not'), child: _Text(a.s('note'))),
-          _Quota(a),
-        ],
-      ]),
-    );
-  }
-}
-
-/// Soru altında küçük "Yanlışımı açıkla" düğmesi.
-class ExplainButton extends StatelessWidget {
-  final Question q;
-  final int? chosen;
-  const ExplainButton({super.key, required this.q, required this.chosen});
-
-  @override
-  Widget build(BuildContext context) => TextButton.icon(
-        onPressed: () => ExplainScreen.open(context, q, chosen),
-        icon: const Icon(Icons.auto_awesome_rounded, size: 18),
-        label: Text(chosen == q.answer ? tr('Daha ayrıntılı anlat') : tr('Yanlışımı açıkla')),
-      );
 }
 
 // -----------------------------------------------------------------------------

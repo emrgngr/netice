@@ -8,7 +8,8 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
-import 'ai_screens.dart';
+import '../core/solve.dart';
+import 'solve_screen.dart';
 import 'community_screens.dart';
 import 'dayanak_ui.dart';
 import 'report.dart';
@@ -85,6 +86,21 @@ class _QuizScreenState extends State<QuizScreen> {
 
   bool get practice => widget.mode == QuizMode.practice;
 
+  /// Konu testinde cevaplamadan önce alınan ipuçları (soru → basamak).
+  final Map<int, int> hintLv = {};
+  final Map<int, SolvePlan> _plans = {};
+  SolvePlan _plan(int k) => _plans.putIfAbsent(k, () => SolvePlan.of(questions[k]));
+
+  Set<int> _eliminated(int k) => {for (final h in _plan(k).hints.take(hintLv[k] ?? 0)) ...h.eliminate};
+
+  void _hint() {
+    final n = _plan(i).hints.length;
+    final cur = hintLv[i] ?? 0;
+    if (cur >= n) return;
+    ProgressScope.read(context).useHint();
+    setState(() => hintLv[i] = cur + 1);
+  }
+
   @override
   void initState() {
     super.initState();
@@ -103,6 +119,7 @@ class _QuizScreenState extends State<QuizScreen> {
 
   void _choose(int o) {
     if (practice && revealed.contains(i)) return;
+    if (practice && _eliminated(i).contains(o)) return;
     setState(() => answers[i] = answers[i] == o && !practice ? null : o);
     if (practice) {
       final q = questions[i];
@@ -278,10 +295,12 @@ class _QuizScreenState extends State<QuizScreen> {
                     text: q.options[o],
                     selected: answers[i] == o,
                     state: !shown ? null : (o == q.answer ? true : (answers[i] == o ? false : null)),
+                    out: practice && !shown && _eliminated(i).contains(o),
                     onTap: () => _choose(o),
                   ),
                   const SizedBox(height: 10),
                 ],
+                if (practice && !shown) _HintBar(plan: _plan(i), level: hintLv[i] ?? 0, onHint: _hint, onPath: () => SolveScreen.open(context, q, null, knownChoice: false, hideAnswer: true)),
                 if (shown) ...[
                   const SizedBox(height: 4),
                   _Explanation(q: q, chosen: answers[i]),
@@ -337,8 +356,11 @@ class _Option extends StatelessWidget {
   final String text;
   final bool selected;
   final bool? state; // true doğru, false yanlış, null nötr
+
+  /// İpucuyla elenen şık: soluk ve üstü çizili.
+  final bool out;
   final VoidCallback onTap;
-  const _Option({required this.letter, required this.text, required this.selected, required this.state, required this.onTap});
+  const _Option({required this.letter, required this.text, required this.selected, required this.state, required this.onTap, this.out = false});
 
   @override
   Widget build(BuildContext context) {
@@ -360,12 +382,12 @@ class _Option extends StatelessWidget {
       circle = c.acc;
       letterColor = c.dark ? const Color(0xFF08102A) : Colors.white;
     }
-    return Material(
+    final tile = Material(
       color: bg,
       borderRadius: BorderRadius.circular(16),
       child: InkWell(
         borderRadius: BorderRadius.circular(16),
-        onTap: onTap,
+        onTap: out ? null : onTap,
         child: Container(
           padding: const EdgeInsets.all(12),
           decoration: BoxDecoration(borderRadius: BorderRadius.circular(16), border: Border.all(color: border, width: 1.5)),
@@ -378,11 +400,51 @@ class _Option extends StatelessWidget {
               child: Text(letter, style: TextStyle(fontWeight: FontWeight.w800, color: letterColor)),
             ),
             const SizedBox(width: 12),
-            Expanded(child: Text(text, style: TextStyle(fontSize: 15.5, height: 1.35, color: c.ink, fontWeight: FontWeight.w500))),
+            Expanded(
+                child: Text(text,
+                    style: TextStyle(fontSize: 15.5, height: 1.35, color: c.ink, fontWeight: FontWeight.w500, decoration: out ? TextDecoration.lineThrough : null))),
           ]),
         ),
       ),
     );
+    return out ? Opacity(opacity: .38, child: tile) : tile;
+  }
+}
+
+/// Konu testinde cevaplamadan önce: kademeli ipucu ve "Çözüm yolu".
+class _HintBar extends StatelessWidget {
+  final SolvePlan plan;
+  final int level;
+  final VoidCallback onHint;
+  final VoidCallback onPath;
+  const _HintBar({required this.plan, required this.level, required this.onHint, required this.onPath});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final n = plan.hints.length;
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      for (final h in plan.hints.take(level))
+        Container(
+          margin: const EdgeInsets.only(bottom: 8),
+          padding: const EdgeInsets.all(12),
+          decoration: BoxDecoration(color: c.accSoft, borderRadius: BorderRadius.circular(14)),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(h.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.accInk)),
+            const SizedBox(height: 3),
+            Text(h.text, style: TextStyle(color: c.ink, height: 1.45)),
+          ]),
+        ),
+      Wrap(spacing: 8, runSpacing: 6, children: [
+        if (level < n)
+          TextButton.icon(
+            onPressed: onHint,
+            icon: const Icon(Icons.lightbulb_outline_rounded, size: 18),
+            label: Text(level == 0 ? tr('Takıldım: ipucu ver') : tr('Bir ipucu daha ({0}/{1})', [level + 1, n])),
+          ),
+        TextButton.icon(onPressed: onPath, icon: const Icon(Icons.route_outlined, size: 18), label: Text(tr('Çözüm yolu'))),
+      ]),
+    ]);
   }
 }
 
@@ -414,7 +476,7 @@ class _Explanation extends StatelessWidget {
         ],
         Wrap(alignment: WrapAlignment.end, children: [
           DiscussButton(qid: q.id, text: q.text),
-          ExplainButton(q: q, chosen: chosen),
+          SolveButton(q: q, chosen: chosen),
           ReportButton(q: q),
         ]),
       ]),
@@ -579,7 +641,7 @@ class _ReviewTile extends StatelessWidget {
             SourceLine(q: q),
             Wrap(alignment: WrapAlignment.end, children: [
               DiscussButton(qid: q.id, text: q.text),
-              ExplainButton(q: q, chosen: answer),
+              SolveButton(q: q, chosen: answer),
               ReportButton(q: q),
             ]),
           ],

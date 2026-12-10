@@ -6,6 +6,10 @@
 //   plan     "Haftalık plan": sınav, kalan gün, zayıf konular, günlük hedef → 7 günlük plan
 //   podcast  "Podcast": not ya da konu metni → iki sunuculu, gerçekten özetlenmiş sohbet metni
 //   summary  "Özet çıkar": ders notu → konu özeti, hap bilgi kartları, anahtar kavramlar ve 5 şıklı sorular
+//   solve    "Çözüm yolu" (Netice Çözüm Yöntemi): soruyu anla → kademeli ipucu → adım adım çözüm →
+//            şık şık inceleme → tuzak ve sınav taktiği → benzer soru. mode: full | simple | deep
+//            (deep: Pro, daha güçlü model). Uygulamadaki sorularda (shared) sonuç herkes için aynıdır,
+//            sunucuda saklanır ve tekrar istenince kotadan düşülmez.
 //
 // Soru ve fotoğraflar saklanmaz; yalnız kota sayaçları tutulur (cihaz kimliği, ay, adet).
 // Maliyet: anlatım ve plan en ucuz modelle (MODEL_LIGHT), fotoğraf çözümü orta modelle (MODEL).
@@ -29,7 +33,11 @@ export const SINAV_LIMITS = {
 export const podcastWords = (minutes) => Math.round(minutes * 130);
 
 /** İş başına kota birimi (fotoğraf çözümü daha pahalı model kullanır). */
-export const sinavCost = (kind, req) => (kind === "photo" ? 3 : kind === "podcast" ? (req?.minutes >= 12 ? 3 : 2) : kind === "summary" ? 2 : 1);
+export const sinavCost = (kind, req) =>
+  kind === "photo" ? 3 : kind === "podcast" ? (req?.minutes >= 12 ? 3 : 2) : kind === "summary" ? 2 : kind === "solve" && req?.mode === "deep" ? 2 : 1;
+
+/** Çözüm yolu biçimleri: full (öğretmen anlatımı), simple (daha basit), deep (derin çözüm, Pro). */
+export const SOLVE_MODES = ["full", "simple", "deep"];
 
 const str = (v, max) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 
@@ -48,6 +56,27 @@ export function parseSinavRequest(body) {
       throw new SinavError("bad_question", "Question, options and answer are required");
     }
     return { kind, lang, exam, question: { text, options, answer, chosen: chosen >= 0 && chosen < options.length ? chosen : -1, explanation: str(q.explanation, 2000) } };
+  }
+  if (kind === "solve") {
+    const q = body.question && typeof body.question === "object" ? body.question : {};
+    const text = str(q.text, SINAV_LIMITS.maxText);
+    const options = Array.isArray(q.options) ? q.options.slice(0, 6).map((o) => str(o, 600)) : [];
+    const answer = Number(q.answer);
+    const chosen = q.chosen === null || q.chosen === undefined ? -1 : Number(q.chosen);
+    if (text.length < 5 || options.length < 2 || !(answer >= 0 && answer < options.length)) {
+      throw new SinavError("bad_question", "Question, options and answer are required");
+    }
+    const mode = SOLVE_MODES.includes(body.mode) ? body.mode : "full";
+    return {
+      kind,
+      lang,
+      exam,
+      mode,
+      shared: body.shared === true,
+      topic: str(body.topic, 160),
+      subject: str(body.subject, 80),
+      question: { text, options, answer, chosen: chosen >= 0 && chosen < options.length ? chosen : -1, explanation: str(q.explanation, 2000) },
+    };
   }
   if (kind === "photo") {
     const im = body.image && typeof body.image === "object" ? body.image : {};
@@ -76,7 +105,7 @@ export function parseSinavRequest(body) {
     const depth = ["kisa", "orta", "detayli"].includes(body.depth) ? body.depth : "orta";
     return { kind, lang, exam, title: str(body.title, 160), text, depth, questions: Math.max(0, Math.min(10, Math.round(Number(body.questions) || 0))) };
   }
-  throw new SinavError("bad_kind", "kind must be explain, photo, plan, podcast or summary");
+  throw new SinavError("bad_kind", "kind must be explain, solve, photo, plan, podcast or summary");
 }
 
 const LANG_RULE = (lang) =>
@@ -104,6 +133,48 @@ Student's answer: ${q.chosen >= 0 ? L(q.chosen) : "left blank"}
 ${q.explanation ? `Short official explanation: ${q.explanation}` : ""}
 
 Explain to the student, step by step, why ${L(q.answer)} is correct${q.chosen >= 0 && q.chosen !== q.answer ? ` and exactly why ${L(q.chosen)} is wrong (the likely misconception)` : ""}. Then give one memorable tip ("remember") that prevents the same mistake, and one similar mini question with its answer so the student can test themselves.`,
+      },
+    ];
+  }
+  if (req.kind === "solve") {
+    const q = req.question;
+    const L = (i) => String.fromCharCode(65 + i);
+    const wrongChoice = q.chosen >= 0 && q.chosen !== q.answer;
+    const style = {
+      full: "Explain like a patient, expert private tutor: clear, exact and complete.",
+      simple:
+        "The student did not understand the normal explanation. Explain it again much more simply, as to a 13-year-old: everyday words, very short steps, one concrete everyday analogy or example, no jargon (or explain each term in brackets).",
+      deep: "Give a deep expert solution: the full reasoning, the underlying rule or formula and why it works, a second (shorter or faster) solution method when one exists, and the exam-time shortcut.",
+    }[req.mode];
+    return [
+      {
+        type: "text",
+        text: `${LANG_RULE(req.lang)}
+Exam: ${req.exam || "unknown"}${req.subject ? `\nSubject: ${req.subject}` : ""}${req.topic ? `\nTopic: ${req.topic}` : ""}
+Question: ${q.text}
+${q.options.map((o, i) => `${L(i)}) ${o}`).join("\n")}
+Correct answer (answer key): ${L(q.answer)}
+Student's answer: ${q.chosen >= 0 ? L(q.chosen) : "left blank / could not solve"}
+${q.explanation ? `Short official explanation: ${q.explanation}` : ""}
+
+Teach the student how to solve this question with the Netice solving method. ${style}
+Fill every field:
+- "question_type": a 2-5 word name of the question type (e.g. "negative stem knowledge question", "percentage problem", "premise (I-II-III) question", "paragraph main idea", "tense / grammar gap").
+- "asked": one sentence: what exactly is being asked. If the stem is negative (not, cannot, false, except, değildir, yoktur, olamaz...), say so clearly.
+- "given": the key data / clues in the stem (0-6 short items; numbers with units, key words, conditions).
+- "key_words": 0-5 words or short phrases copied exactly from the question text that decide the answer (the student's app highlights them), e.g. "değildir", "ilk", "kesinlikle".
+- "strategy": the solving method for this type in one or two sentences (what to do first and why).
+- "hints": exactly 3 graded hints that do NOT reveal the answer letter: 1 = where to look / what to think about, 2 = the needed rule, fact or formula, 3 = an almost-final push (e.g. which options can be eliminated and why).
+- "steps": 3-7 solution steps, each {"title": 2-6 words, "detail": 1-3 sentences}. For calculations show every operation with numbers. The last step states the answer as "${L(q.answer)}" with its text.
+- "check": one sentence on how to verify the answer (substitute back, estimate, re-read the stem, check units...).
+- "options": one item per option in order A, B, C...: {"letter","verdict": "correct" or "wrong","why": one sentence}.
+- "misconception": ${wrongChoice ? `why a student would pick ${L(q.chosen)} - the exact misconception or trap - in 1-2 sentences.` : "the most common wrong reasoning for this question in 1-2 sentences."}
+- "trap": the typical trap of this question type in one sentence.
+- "remember": one memorable rule, formula or mnemonic to keep.
+- "exam_tip": one time-saving tactic for this question type in the real exam.
+- "similar": one NEW similar practice question (same skill, different numbers/content) with exactly 5 options, "answer" index 0-4 and a one-sentence "explanation". Never copy a real ÖSYM/MEB question.
+- "note": empty, unless the question is ambiguous or the answer key looks wrong - then say so politely.
+Never invent facts; if unsure about a fact, say so in "note". Plain text only (no Markdown).`,
       },
     ];
   }
@@ -183,7 +254,50 @@ Each day: a short title, 2-4 concrete tasks (read a topic summary, review haps, 
   ];
 }
 
+const SOLVE_SCHEMA = (() => {
+  const str = { type: "string" };
+  return {
+    type: "object",
+    additionalProperties: false,
+    required: ["question_type", "asked", "given", "key_words", "strategy", "hints", "steps", "check", "options", "misconception", "trap", "remember", "exam_tip", "similar", "note"],
+    properties: {
+      question_type: str,
+      asked: str,
+      given: { type: "array", items: str },
+      key_words: { type: "array", items: str },
+      strategy: str,
+      hints: { type: "array", items: str },
+      steps: {
+        type: "array",
+        items: { type: "object", additionalProperties: false, required: ["title", "detail"], properties: { title: str, detail: str } },
+      },
+      check: str,
+      options: {
+        type: "array",
+        items: {
+          type: "object",
+          additionalProperties: false,
+          required: ["letter", "verdict", "why"],
+          properties: { letter: str, verdict: { type: "string", enum: ["correct", "wrong"] }, why: str },
+        },
+      },
+      misconception: str,
+      trap: str,
+      remember: str,
+      exam_tip: str,
+      similar: {
+        type: "object",
+        additionalProperties: false,
+        required: ["question", "options", "answer", "explanation"],
+        properties: { question: str, options: { type: "array", items: str }, answer: { type: "integer" }, explanation: str },
+      },
+      note: str,
+    },
+  };
+})();
+
 export function sinavSchema(kind) {
+  if (kind === "solve") return SOLVE_SCHEMA;
   if (kind === "explain") {
     return {
       type: "object",
@@ -304,6 +418,39 @@ export function cleanSinav(kind, o) {
   if (kind === "explain") {
     return { steps: arr(o.steps, 8), why_wrong: s(o.why_wrong), remember: s(o.remember, 400), practice_question: s(o.practice_question, 800), practice_answer: s(o.practice_answer, 600), note: s(o.note, 400) };
   }
+  if (kind === "solve") {
+    const steps = (Array.isArray(o.steps) ? o.steps : [])
+      .slice(0, 8)
+      .map((x) => ({ title: s(x?.title, 80), detail: s(x?.detail, 900) }))
+      .filter((x) => x.detail);
+    const options = (Array.isArray(o.options) ? o.options : [])
+      .slice(0, 6)
+      .map((x, i) => ({ letter: String.fromCharCode(65 + i), verdict: x?.verdict === "correct" ? "correct" : "wrong", why: s(x?.why, 500) }));
+    const sq = o.similar && typeof o.similar === "object" ? o.similar : {};
+    const sOpts = arr(sq.options, 5, 300);
+    const sAns = Math.round(Number(sq.answer));
+    const similar =
+      s(sq.question, 900) && sOpts.length === 5 && sAns >= 0 && sAns < 5
+        ? { question: s(sq.question, 900), options: sOpts, answer: sAns, explanation: s(sq.explanation, 600) }
+        : null;
+    return {
+      question_type: s(o.question_type, 80),
+      asked: s(o.asked, 400),
+      given: arr(o.given, 6, 200),
+      key_words: arr(o.key_words, 5, 60),
+      strategy: s(o.strategy, 500),
+      hints: arr(o.hints, 3, 400),
+      steps,
+      check: s(o.check, 400),
+      options,
+      misconception: s(o.misconception, 500),
+      trap: s(o.trap, 400),
+      remember: s(o.remember, 400),
+      exam_tip: s(o.exam_tip, 400),
+      similar,
+      note: s(o.note, 400),
+    };
+  }
   if (kind === "photo") {
     return { question: s(o.question, 3000), steps: arr(o.steps, 12), answer: s(o.answer, 600), remember: s(o.remember, 400), problem: s(o.problem, 400) };
   }
@@ -339,4 +486,5 @@ export function cleanSinav(kind, o) {
 }
 
 /** İşe göre model: fotoğraftan çözüm MODEL, diğerleri MODEL_LIGHT. */
-export const sinavModel = (env, kind) => (kind === "photo" ? env.MODEL || "claude-sonnet-5-5" : env.MODEL_LIGHT || "claude-haiku-5-5");
+export const sinavModel = (env, kind, req) =>
+  kind === "photo" || (kind === "solve" && req?.mode === "deep") ? env.MODEL || "claude-sonnet-5-5" : env.MODEL_LIGHT || "claude-haiku-5-5";

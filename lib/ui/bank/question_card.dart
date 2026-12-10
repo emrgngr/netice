@@ -343,7 +343,7 @@ class _QuestionCardState extends State<QuestionCard> {
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(color: NColors.amber.withValues(alpha: dark ? 0.14 : 0.10), borderRadius: BorderRadius.circular(14)),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              if (q.solution.trim().isNotEmpty) Text(q.solution.trim(), style: t.textTheme.bodyMedium?.copyWith(height: 1.45)),
+              if (q.solution.trim().isNotEmpty) SolutionSteps(q.solution, accent: accent),
               if (q.solutionImageId != null) ...[const SizedBox(height: 8), _image(q.solutionImageId, 160)],
             ]),
           ),
@@ -515,5 +515,57 @@ class _Chip extends StatelessWidget {
       ),
       child: Text(text, style: t.textTheme.labelMedium?.copyWith(fontWeight: FontWeight.w600)),
     );
+  }
+}
+
+
+/// Çözüm metni: "1) … 2) …" ya da satır satır yazılmışsa numaralı adımlar
+/// (adım adım çözüm yolu), değilse düz metin.
+class SolutionSteps extends StatelessWidget {
+  final String text;
+  final Color accent;
+  const SolutionSteps(this.text, {super.key, required this.accent});
+
+  /// Çözümü adımlara böler; tek adımsa boş liste.
+  static List<String> split(String text) {
+    final t = text.trim();
+    if (t.isEmpty) return const [];
+    final numbered = RegExp(r'(?:^|\s)(?:\d{1,2}[).]|Adım\s*\d+\s*[:.)-])\s+', caseSensitive: false);
+    List<String> parts;
+    if (numbered.allMatches(t).length >= 2) {
+      parts = t.split(numbered);
+    } else if (t.contains('\n')) {
+      parts = t.split(RegExp(r'\n+'));
+    } else {
+      return const [];
+    }
+    parts = [for (final p in parts) if (p.trim().isNotEmpty) p.trim()];
+    return parts.length >= 2 ? parts : const [];
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final steps = split(text);
+    if (steps.isEmpty) return Text(text.trim(), style: t.textTheme.bodyMedium?.copyWith(height: 1.45));
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Text(tr('Adım adım çözüm'), style: t.textTheme.labelLarge?.copyWith(color: accent, fontWeight: FontWeight.w800)),
+      const SizedBox(height: 6),
+      for (var i = 0; i < steps.length; i++)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 6),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Container(
+              width: 22,
+              height: 22,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(color: accent, shape: BoxShape.circle),
+              child: Text('${i + 1}', style: const TextStyle(color: Colors.white, fontSize: 11.5, fontWeight: FontWeight.w800)),
+            ),
+            const SizedBox(width: 8),
+            Expanded(child: Text(steps[i], style: t.textTheme.bodyMedium?.copyWith(height: 1.45))),
+          ]),
+        ),
+    ]);
   }
 }

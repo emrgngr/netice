@@ -55,3 +55,40 @@ Progress demoProgress({bool fresh = false}) {
   p.newBadges.clear();
   return p;
 }
+
+/// Örnek yapay zekâ çözüm yolu (sunucunun temizlenmiş cevabı biçiminde).
+const aiSolveOrnek = {
+  'question_type': 'olumsuz köklü bilgi sorusu',
+  'asked': 'Kuruluş dönemindeki büyüme etkenlerinden hangisinin yanlış olduğu soruluyor.',
+  'given': ['Kuruluş dönemi', 'olumsuz kök: yoktur'],
+  'key_words': ['yoktur'],
+  'strategy': 'Olumsuz kökte her şıkkı D/Y diye işaretle; dört doğru şıkkı ele.',
+  'hints': ['Kuruluş dönemindeki Osmanlının coğrafi konumunu düşün.', 'Donanma ne zaman güçlendi?', 'Kara etkenleri doğru; denizle ilgili şık şüpheli.'],
+  'steps': [
+    {'title': 'Kökü oku', 'detail': '"yoktur" olumsuz kök: etken OLMAYANI arıyoruz.'},
+    {'title': 'Şıkları işaretle', 'detail': 'Bizans sınırı, Ahiler, istimalet politikası doğru etkenlerdir.'},
+    {'title': 'Cevap', 'detail': 'Denizlerde üstünlük çok sonra sağlandı: E.'},
+  ],
+  'check': 'Kuruluş döneminde güçlü donanma yoktu; E kesin yanlış.',
+  'options': [
+    {'letter': 'A', 'verdict': 'wrong', 'why': 'Bizans sınırı gaza ile büyümeyi sağladı.'},
+    {'letter': 'B', 'verdict': 'wrong', 'why': 'Bizans’a yönelmek doğru bir etken.'},
+    {'letter': 'C', 'verdict': 'wrong', 'why': 'Ahi ve dervişler destek verdi.'},
+    {'letter': 'D', 'verdict': 'wrong', 'why': 'İstimalet halkın desteğini kazandırdı.'},
+    {'letter': 'E', 'verdict': 'correct', 'why': 'Denizde üstünlük kuruluşta yoktu.'},
+  ],
+  'misconception': 'Sonraki dönemlerin bilgisini kuruluş dönemine taşımak.',
+  'trap': 'Olumsuz kökü kaçırıp ilk doğru etkeni işaretlemek.',
+  'remember': 'Kuruluş = kara + sınır + Ahilik; deniz = Yükselme.',
+  'exam_tip': 'Olumsuz kökte şıkların yanına D/Y yaz, 30 saniyede biter.',
+  'similar': {
+    'question': 'Osmanlı kuruluş döneminde aşağıdakilerden hangisi görülmez?',
+    'options': ['Gaza anlayışı', 'Ahilik', 'İstimalet', 'Güçlü donanma', 'Türkmen göçleri'],
+    'answer': 3,
+    'explanation': 'Güçlü donanma sonraki dönemde kuruldu.',
+  },
+  'note': '',
+  'used': 5,
+  'limit': 60,
+};
+
