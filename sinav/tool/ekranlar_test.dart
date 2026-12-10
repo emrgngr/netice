@@ -262,6 +262,12 @@ void main() {
       await shot(tester, app(p, night, PodcastScreen(episode: ep, autoplay: false)), tel, 'tel_31_podcast_oynatici_$m', then: () async {
         await tester.pump(const Duration(milliseconds: 500));
       });
+      await shot(tester, app(p, night, PodcastScreen(episode: ep2, autoplay: false)), tel, 'tel_32_studyo_sesleri_$m', then: () async {
+        showStudioVoicePicker(tester.element(find.byType(PodcastScreen)), ep2);
+        for (var i = 0; i < 6; i++) {
+          await tester.pump(const Duration(milliseconds: 200));
+        }
+      });
       await shot(tester, app(p, night, const LibraryScreen()), pc, 'pc_30_kutuphane_podcast_$m');
       await shot(tester, app(p, night, PodcastScreen(episode: ep2, autoplay: false)), pc, 'pc_31_podcast_oynatici_$m', then: () async {
         await tester.pump(const Duration(milliseconds: 500));

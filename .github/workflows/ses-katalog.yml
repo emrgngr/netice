@@ -1,0 +1,31 @@
+# Netice Sınav podcast ses kataloğu: ElevenLabs ses kütüphanesinden Türkçe
+# (ve İngilizce) profesyonel sesleri listeler. Yalnız okur; kredi harcamaz.
+name: Ses kataloğu
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sesleri listele
+        env:
+          KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          set -euo pipefail
+          h=(-H "xi-api-key: $KEY")
+          curl -sf "${h[@]}" "https://api.elevenlabs.io/v1/user/subscription" | jq '{tier, character_count, character_limit, next_character_count_reset_unix}' || echo "abonelik okunamadı"
+          for lang in tr en; do
+            for g in female male; do
+              curl -sf "${h[@]}" "https://api.elevenlabs.io/v1/shared-voices?page_size=40&language=$lang&gender=$g&sort=usage_character_count_1y" > v_${lang}_${g}.json
+              echo "== $lang $g"
+              jq -r '.voices[] | [.voice_id, .public_owner_id, .name, .gender, .age, .accent, .category, (.use_case//""), (.descriptive//""), (.usage_character_count_1y|tostring), (.verified_languages//[] | map(select(.language=="'$lang'") | .model_id) | join(",")), .preview_url] | @tsv' v_${lang}_${g}.json
+            done
+          done
+          echo "== hesaptaki sesler"
+          curl -sf "${h[@]}" "https://api.elevenlabs.io/v2/voices?page_size=100" | jq -r '.voices[] | [.voice_id, .name, .category, (.labels.gender//""), (.labels.accent//"")] | @tsv'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ses-katalog
+          path: v_*.json
