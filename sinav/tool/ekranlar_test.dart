@@ -38,6 +38,8 @@ import 'package:netice_sinav/ui/collection_screen.dart';
 import 'package:netice_sinav/ui/word_games_screen.dart';
 import 'package:netice_sinav/ui/share_card.dart';
 import 'package:netice_sinav/ui/ai_screens.dart';
+import 'package:netice_sinav/ui/solve_screen.dart';
+import 'package:netice_sinav/core/solve.dart';
 import 'package:netice_sinav/ui/splash_screen.dart';
 import 'package:netice_sinav/ui/community_screens.dart';
 import 'package:netice_sinav/ui/guide_screens.dart';
@@ -319,9 +321,67 @@ void main() {
         await tester.dragFrom(g + const Offset(40, 60), const Offset(-60, 120));
         await tester.pump();
       });
-      SinavAi.client = MockClient((r) async => http.Response(jsonEncode(_aiExplain), 200, headers: {'content-type': 'application/json; charset=utf-8'}));
-      final q0 = topic.questions.first;
-      await shot(tester, app(p, night, ExplainScreen(q: q0, chosen: (q0.answer + 1) % q0.options.length)), tel, 'tel_51_yanlisimi_acikla_$m');
+      SinavAi.client = MockClient((r) async => http.Response(
+          jsonEncode((jsonDecode(r.body) as Map)['kind'] == 'solve' ? aiSolveOrnek : _aiExplain), 200,
+          headers: {'content-type': 'application/json; charset=utf-8'}));
+      // Çözüm yolu ekranları: örnek öğretmen anlatımıyla aynı soru (olumsuz köklü).
+      Future<void> tapSeen(Finder f) async {
+        await tester.ensureVisible(f);
+        await tester.pump();
+        await tester.tap(f);
+        await tester.pump();
+      }
+
+      final q0 = Content.question('q_osm_9') ?? topic.questions.first;
+      SolutionBook.instance.debugClear();
+      p.solveAuto = true;
+      await shot(tester, app(p, night, SolveScreen(q: q0, chosen: (q0.answer + 1) % q0.options.length)), tel, 'tel_51_cozum_yolu_$m');
+      await shot(tester, app(p, night, SolveScreen(q: q0, chosen: (q0.answer + 1) % q0.options.length)), pc, 'pc_51_cozum_yolu_$m');
+      // Çözüm yolu: öğretmen anlatımının adımları (4. adıma kaydırılmış).
+      await shot(tester, app(p, night, SolveScreen(q: q0, chosen: (q0.answer + 1) % q0.options.length)), tel, 'tel_57_ogretmen_anlatimi_$m', then: () async {
+        await tester.pump(const Duration(milliseconds: 300));
+        await tapSeen(find.text(tr('Hepsini göster')));
+        await tester.tap(find.text(tr('Çöz')).first);
+        await tester.pumpAndSettle();
+      });
+      p.solveAuto = null;
+      SolutionBook.instance.debugClear();
+      // Cevap gizli: kademeli ipucu ve kendin dene.
+      final nh = SolvePlan.of(q0).hints.length;
+      await shot(tester, app(p, night, SolveScreen(q: q0, knownChoice: false, hideAnswer: true)), tel, 'tel_54_cozum_ipucu_$m', then: () async {
+        await tapSeen(find.textContaining(tr('İpucu al ({0}/{1})', [1, nh])));
+        await tapSeen(find.textContaining(tr('Bir ipucu daha ({0}/{1})', [2, nh])));
+        await tapSeen(find.textContaining(tr('Bir ipucu daha ({0}/{1})', [3, nh])));
+        await tester.tap(find.text(tr('İpucu')).first);
+        await tester.pumpAndSettle();
+      });
+      // Konu testinde cevaplamadan önce "Takıldım: ipucu ver".
+      final i0 = topic.questions.indexWhere((x) => x.id == q0.id);
+      final qs0 = i0 < 0 ? topic.questions : [...topic.questions.skip(i0), ...topic.questions.take(i0)];
+      await shot(tester, app(p, night, QuizScreen(title: topic.title, examId: 'kpss_lisans', questions: qs0, mode: QuizMode.practice)), tel, 'tel_55_testte_ipucu_$m',
+          then: () async {
+        await tapSeen(find.text(tr('Takıldım: ipucu ver')));
+        await tapSeen(find.textContaining(tr('Bir ipucu daha ({0}/{1})', [2, nh])));
+        await tapSeen(find.textContaining(tr('Bir ipucu daha ({0}/{1})', [3, nh])));
+        await tester.ensureVisible(find.text(tr('Çözüm yolu')));
+        await tester.pumpAndSettle();
+      });
+      // Çözüm defteri ve hata türleri.
+      SolutionBook.instance.put(q0.id, SolveMode.full, aiSolveOrnek.cast<String, dynamic>());
+      final mk = {...p.mistakes};
+      p.mistakes
+        ..[q0.id] = MistakeKind.misread.id
+        ..[topic.questions[1].id] = MistakeKind.unknown.id
+        ..[topic.questions[2].id] = MistakeKind.misread.id
+        ..[topic.questions[3].id] = MistakeKind.twoOptions.id;
+      p.selfSolved.addAll([topic.questions[4].id, topic.questions[5].id]);
+      p.hintsUsed = 9;
+      await shot(tester, app(p, night, const SolutionBookScreen()), tel, 'tel_56_cozum_defteri_$m');
+      await shot(tester, app(p, night, const SolutionBookScreen()), pc, 'pc_56_cozum_defteri_$m');
+      p.mistakes
+        ..clear()
+        ..addAll(mk);
+      SolutionBook.instance.debugClear();
       p.aiPlan = jsonEncode({..._aiPlan, 'exam': p.activeExam, 'made': DateTime.now().toIso8601String()});
       await shot(tester, app(p, night, const WeeklyPlanScreen()), tel, 'tel_52_haftalik_plan_$m');
       await shot(tester, app(p, night, const PhotoSolveScreen()), tel, 'tel_53_fotograftan_soru_$m');

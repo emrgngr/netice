@@ -1525,13 +1525,6 @@
    "baslik": "Yapay zekâ yardımcıları",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_yanlisimi_acikla",
-     "baslik": "Yanlışımı açıkla",
-     "metin": "Yanlış yaptığın bir soruda Yanlışımı açıkla dersin. Yapay zekâ çözümü adım adım anlatır, seçtiğin şıkkın neden yanlış olduğunu söyler ve akılda kalacak kısa bir kural verir."
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1545,6 +1538,62 @@
      "baslik": "Sana özel haftalık plan",
      "metin": "Haftalık plan, zayıf konularına ve sınavına kalan güne göre yedi günlük bir çalışma programı hazırlar. Yapay zekâ özellikleri için internet gerekir.",
      "ekran_pc": "pc_52_haftalik_plan"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Çözüm yolu: adım adım soru çözme",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Netice Çözüm Yöntemi",
+     "maddeler": [
+      "Anla, ipucu al, dene, çöz",
+      "Şıkları incele, hatırla, pekiştir",
+      "Soru türü ve kilit sözcük vurgusu"
+     ],
+     "metin": "Çözemediğin ya da yanlış yaptığın her soruda çözüm yolunu aç. Netice Çözüm Yöntemi seni yedi adımda götürür: soruyu anla, ipucu al, kendin dene, adım adım çöz, şıkları incele, konuyu hatırla ve benzer sorularla pekiştir. Olumsuz kök gibi kilit sözcükler vurgulanır."
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "Takıldım: ipucu ver",
+     "maddeler": [
+      "Cevabı söylemeden kademeli ipucu",
+      "İki yanlış şık elenir",
+      "Kendin bulduğun cevap kalıcı olur"
+     ],
+     "metin": "Testte takıldığında cevabı hemen görme. İpucu ver dediğinde önce ne sorulduğunu, sonra konudan gereken bilgiyi hatırlatır, ardından iki yanlış şıkkı eler. Kendin bulduğun cevap akılda kalır."
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "Yapay zekâ öğretmen",
+     "maddeler": [
+      "Adım adım çözüm ve şık şık inceleme",
+      "Daha basit anlat ya da derin çözüm",
+      "Tuzak, sınav taktiği, yeni benzer soru"
+     ],
+     "metin": "Yapay zekâ öğretmen soruyu sana özel anlatır: her adımı, her şıkkın neden doğru ya da yanlış olduğunu, sorunun tuzağını ve sınavda zaman kazandıran taktiği. Anlamazsan daha basit anlatır; Pro ile derin çözüm ikinci yolu ve kestirmeyi gösterir."
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Neden yanlış yaptım?",
+     "maddeler": [
+      "Hata türünü seç, öneri al",
+      "En sık hatanı gör",
+      "Anlatımlar internetsiz yeniden açılır"
+     ],
+     "metin": "Her yanlıştan sonra nedenini seç: konuyu mu bilmiyordun, soruyu mu yanlış okudun, iki şık arasında mı kaldın. Çözüm defteri en sık yaptığın hatayı gösterir ve sana özel çalışma önerir. Anlatımlar saklanır, yeniden açmak hak harcamaz."
     }
    ]
   },

@@ -63,12 +63,13 @@ class ProFeature {
   const ProFeature(this.title, this.detail);
 
   static List<ProFeature> get all => [
+        ProFeature(tr('Çözüm yolu: her soruda özel öğretmen'),
+            tr('Çözemediğin soru adım adım, şık şık anlatılır; anlamazsan daha basit, istersen derin çözüm (yalnız Pro). Anlatım kendiliğinden açılır, {0} anlatım çözüm defterinde saklanır.', [2000])),
         ProFeature(tr('Hiç reklam yok'), tr('Ana sayfa, test arası ve hap kartlarında reklam gösterilmez.')),
         ProFeature(tr('Daha çok yapay zekâ'),
             tr('Ücretsiz sürümde ayda {0} hak; Pro\'da {1}, Pro + Yapay Zekâ\'da {2}.', [SinavPro.aiLimitFree, SinavPro.aiLimitPro, SinavPro.aiLimitProAi])),
         ProFeature(tr('Stüdyo sesli podcast'),
             tr('Konu podcastleri sınırsız stüdyo sesle; kendi notlarından ayda 10 (Pro + Yapay Zekâ\'da 30). Ücretsiz sürümde ayda 2.')),
-        ProFeature(tr('Yanlışımı açıkla'), tr('Yanlış yaptığın sorunun adım adım açıklaması ve benzer soru.')),
         ProFeature(tr('Fotoğraftan soru çöz'), tr('Kitaptaki soruyu çek, çözümü ve konusunu gör.')),
         ProFeature(tr('Podcast özeti'), tr('Notlarından ve konulardan iki sunuculu sesli özet.')),
         ProFeature(tr('Haftalık çalışma planı'), tr('Zayıf konularına ve sınav tarihine göre plan.')),

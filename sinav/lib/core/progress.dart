@@ -174,6 +174,17 @@ class Progress extends ChangeNotifier {
   final Set<String> knownHaps = {};
   final Map<String, List<int>> topicStats = {}; // konu → [doğru, yanlış]
   final Map<String, int> wrongBook = {}; // soru → yanlış sayısı
+
+  /// Çözüm yolu: "Neden yanlış yaptım?" (soru → MistakeKind.id).
+  final Map<String, String> mistakes = {};
+
+  /// Çözüm yolunda kullanılan ipucu sayısı ve ipucuyla kendi bulduğu sorular.
+  int hintsUsed = 0;
+  final Set<String> selfSolved = {};
+
+  /// Çözüm yolu açılınca yapay zekâ öğretmen anlatımı kendiliğinden gelsin mi?
+  /// null: varsayılan (Pro'da açık, ücretsiz sürümde kapalı: hak korunur).
+  bool? solveAuto;
   final List<TestResult> results = [];
   final Map<String, String> badges = {}; // rozet → kazanıldığı gün
   final Map<String, Set<String>> checklist = {}; // sınav → işaretli maddeler
@@ -546,6 +557,29 @@ class Progress extends ChangeNotifier {
     _activity();
   }
 
+  void setMistake(String qid, String? kind) {
+    if (kind == null) {
+      mistakes.remove(qid);
+    } else {
+      mistakes[qid] = kind;
+    }
+    _changed();
+  }
+
+  void useHint() {
+    hintsUsed++;
+    _changed();
+  }
+
+  void markSelfSolved(String qid) {
+    if (selfSolved.add(qid)) _changed();
+  }
+
+  void setSolveAuto(bool? v) {
+    solveAuto = v;
+    _changed();
+  }
+
   void removeFromWrongBook(String qid) {
     wrongBook.remove(qid);
     _changed();
@@ -813,6 +847,10 @@ class Progress extends ChangeNotifier {
         'known': knownHaps.toList(),
         'topicStats': topicStats,
         'wrong': wrongBook,
+        'mistakes': mistakes,
+        'hints': hintsUsed,
+        'selfSolved': selfSolved.toList(),
+        if (solveAuto != null) 'solveAuto': solveAuto,
         'results': [for (final r in results) r.toJson()],
         'badges': badges,
         'checklist': {for (final e in checklist.entries) e.key: e.value.toList()},
@@ -910,6 +948,14 @@ class Progress extends ChangeNotifier {
     wrongBook
       ..clear()
       ..addAll({for (final e in ((m['wrong'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
+    mistakes
+      ..clear()
+      ..addAll({for (final e in ((m['mistakes'] as Map?) ?? {}).entries) '${e.key}': '${e.value}'});
+    hintsUsed = (m['hints'] as num?)?.toInt() ?? 0;
+    selfSolved
+      ..clear()
+      ..addAll(strs(m['selfSolved']));
+    solveAuto = m['solveAuto'] as bool?;
     results
       ..clear()
       ..addAll([for (final r in (m['results'] as List?) ?? const []) TestResult.fromJson(r as Map)]);

@@ -134,6 +134,66 @@
    ]
   },
   {
+   "id": "cozum",
+   "simge": "route",
+   "baslik": "Çözüm yolu: adım adım soru çözme",
+   "giris": "Çözemediğin ya da yanlış yaptığın her soru Netice Çözüm Yöntemi ile adım adım öğretilir: anla, ipucu al, kendin dene, çöz, şıkları incele, hatırla, pekiştir.",
+   "video": "cozum",
+   "konular": [
+    {
+     "baslik": "Netice Çözüm Yöntemi (7 adım)",
+     "adimlar": [
+      "Bir sorunun çözümünde ya da sonuç ekranında Adım adım çözüm yolu düğmesine dokun.",
+      "Üstteki şeritte yedi adımı görürsün: Anla, İpucu, Dene, Çöz, İncele, Hatırla, Pekiştir. Bir adıma dokununca o bölüme gidersin.",
+      "Anla bölümü soru türünü, ne sorulduğunu, kilit sözcükleri (ör. olumsuz kök) ve bu türün çözüm yöntemini gösterir.",
+      "Çöz bölümünde çözüm adım adım açılır; Sonraki adım ile ilerle ya da Hepsini göster."
+     ],
+     "ipucu": "Sağ üstteki bilgi düğmesi yöntemin yedi adımını kısaca anlatır.",
+     "ekran": "tel_51_cozum_yolu"
+    },
+    {
+     "baslik": "Takıldım: ipucu ver",
+     "adimlar": [
+      "Konu testinde cevaplamadan önce Takıldım: ipucu ver düğmesine dokun.",
+      "1. ipucu ne sorulduğunu, 2. ipucu konudan gereken bilgiyi (cevap gizlenerek) hatırlatır.",
+      "3. ipucu iki yanlış şıkkı eler, son ipucunda iki şık kalır. Elenen şıklar soluk ve üstü çizili görünür.",
+      "İpucuyla kendin bulduğun sorular ayrıca sayılır."
+     ],
+     "ekran": "tel_55_testte_ipucu"
+    },
+    {
+     "baslik": "Kendin dene, sonra çözümü aç",
+     "adimlar": [
+      "Yanlış defterinde bir sorunun yanındaki Yeniden çöz düğmesine dokun; cevap gizli açılır.",
+      "İpucu al ve Kendin dene bölümünde yeniden cevapla. Doğru bulunca çözüm kendiliğinden açılır.",
+      "Takılırsan Çözümü göster ile istediğin an çözümü açabilirsin."
+     ],
+     "ekran": "tel_54_cozum_ipucu"
+    },
+    {
+     "baslik": "Yapay zekâ öğretmen: basit ve derin anlatım",
+     "adimlar": [
+      "Çözüm yolunda Yapay zekâ öğretmen kartından Öğretmen anlatımı'nı seç: adımlar, şık şık inceleme, tuzak, sınav taktiği ve yeni bir benzer soru gelir.",
+      "Anlamadıysan Daha basit anlat'ı seç: günlük dille, kısa adımlarla ve bir örnekle yeniden anlatır.",
+      "Derin çözüm (Pro) kuralın nedenini, ikinci çözüm yolunu ve sınavda kestirmeyi gösterir.",
+      "Anlatımlar Çözüm defterinde saklanır; yeniden açmak internet ve hak gerektirmez. Başkasının daha önce istediği hazır çözümler de hak harcamaz."
+     ],
+     "ipucu": "Pro'da öğretmen anlatımı çözüm yolu açılır açılmaz kendiliğinden gelir; bunu kartın altındaki kutudan değiştirebilirsin.",
+     "ekran": "tel_57_ogretmen_anlatimi"
+    },
+    {
+     "baslik": "Neden yanlış yaptım? ve Çözüm defteri",
+     "adimlar": [
+      "Çözüm yolunun sonunda hatanın türünü seç: konuyu bilmiyordum, soruyu yanlış okudum, işlem hatası, iki şık arasında kaldım, süre yetmedi ya da tahmin ettim.",
+      "Seçtiğin türe göre sana özel bir çalışma önerisi çıkar.",
+      "Defter ekranındaki Çözüm defteri ve hata türlerin kartı en sık yaptığın hata türünü, ipucu sayını ve anlatılan soruları gösterir.",
+      "Pekiştir bölümünde aynı konudan benzer soruları çöz ya da Bu konudan 10 soru çöz ile teste geç."
+     ],
+     "ekran": "tel_56_cozum_defteri"
+    }
+   ]
+  },
+  {
    "id": "defter",
    "simge": "notebook",
    "baslik": "Yanlış defteri ve tekrar",
@@ -202,18 +262,9 @@
    "id": "yz",
    "simge": "ai",
    "baslik": "Yapay zekâ yardımcıları",
-   "giris": "Yanlışını anlat, fotoğraftan soru çöz, sana özel haftalık plan al. İnternet gerekir.",
+   "giris": "Fotoğraftan soru çöz, sana özel haftalık plan al. İnternet gerekir. Çözemediğin soruların anlatımı için Çözüm yolu bölümüne bak.",
    "video": "yz",
    "konular": [
-    {
-     "baslik": "Yanlışımı açıkla",
-     "adimlar": [
-      "Yanlış yaptığın bir sorunun çözümünde Yanlışımı açıkla düğmesine dokun.",
-      "Yapay zekâ çözümü adım adım anlatır ve seçtiğin şıkkın neden yanlış olduğunu söyler.",
-      "Akılda kalsın diye kısa bir kural ve pekiştirme sorusu verir."
-     ],
-     "ekran": "tel_51_yanlisimi_acikla"
-    },
     {
      "baslik": "Fotoğraftan soru",
      "adimlar": [
@@ -525,6 +576,8 @@
   {"k": "Çalışma", "s": "Hatalı bir soru buldum, ne yapmalıyım?", "c": "Sorunun sağ üstündeki bayrağa dokun ve kısaca yaz. Bildirdiklerin Bildirdiklerim bölümünde görünür."},
   {"k": "Çalışma", "s": "Sınav tarihim değişti, nasıl düzeltirim?", "c": "Profil > Sınavlarım bölümünde sınav tarihine dokun ve yeni tarihi seç. Kendi girdiğin tarih resmî tarihin önüne geçer."},
   {"k": "Çalışma", "s": "Birden fazla sınava hazırlanabilir miyim?", "c": "Evet. Profil > Sınavlarım bölümünden istediğin kadar sınav ekle; ana sayfanın üstünden aralarında geçiş yap."},
+  {"k": "Çalışma", "s": "Çözüm yolu internetsiz çalışır mı?", "c": "Evet. Soru türü, yöntem, ipuçları, adım adım çözüm, konu bilgileri, benzer sorular ve hata türü internetsiz çalışır. Yalnız yapay zekâ öğretmen anlatımı internet ister; bir kez gelen anlatım Çözüm defterinde saklanır."},
+  {"k": "Çalışma", "s": "Yapay zekâ öğretmen hakkımı harcar mı?", "c": "Her yeni anlatım bir hak, Derin çözüm (Pro) iki hak kullanır. Çözüm defterinden yeniden açtığın ve daha önce başka öğrencilerin istediği hazır çözümler hak harcamaz."},
   {"k": "Ayarlar", "s": "Uygulamanın dilini nasıl değiştiririm?", "c": "Profil > Ayarlar > Dil. Menüler 15 dilde görünür; ders içerikleri Türkçedir."},
   {"k": "Ayarlar", "s": "Yazılar küçük, nasıl büyütürüm?", "c": "Profil > Ayarlar > Yazı boyutu ya da menüden Okuma ve ses."},
   {"k": "Ayarlar", "s": "Gece görünümünü nasıl açarım?", "c": "Profil > Ayarlar > Görünüm bölümünden Gece'yi seç. Otomatik seçilirse akşam kendiliğinden gece görünümüne geçer."},

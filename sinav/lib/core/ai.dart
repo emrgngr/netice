@@ -36,6 +36,7 @@ class AiError implements Exception {
         'refused' => tr('Asistan bu isteğe yardımcı olamıyor.'),
         'too_short' => tr('Metin çok kısa. Biraz daha uzun bir not ekle.'),
         'not_configured' => tr('Asistan henüz hazır değil. Yakında açılacak.'),
+        'pro_only' => tr('Bu anlatım Pro\'ya özel.'),
         _ => tr('Asistana ulaşılamadı. Biraz sonra tekrar dene.'),
       };
 
@@ -90,6 +91,9 @@ class SinavAi {
       if (client == null) c.close();
     }
   }
+
+  /// Genel istek (ör. çözüm yolu, bkz. solve.dart).
+  static Future<AiAnswer> send(Progress p, Map<String, Object?> body) => _send(p, body);
 
   /// "Yanlışımı açıkla": [chosen] öğrencinin cevabı (boşsa null).
   static Future<AiAnswer> explain(Progress p, Question q, int? chosen) => _send(p, {
