@@ -5,6 +5,7 @@ import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/vocab.dart';
 import 'ai_screens.dart';
+import 'solve_screen.dart';
 import 'calendar_screen.dart';
 import 'community_screens.dart';
 import 'guide_screens.dart';
@@ -67,6 +68,7 @@ class ToolsScreen extends StatelessWidget {
       (Icons.gavel_rounded, tr('Güncel mevzuat'), tr('Kanunların resmî metni: mevzuat.gov.tr'), () => push(const MevzuatScreen())),
       (Icons.slow_motion_video_rounded, tr('Kısa anlatımlar'), tr('60 saniyede "Sınavda çıkar" kartları'), () => push(const ShortLessonsScreen())),
       (Icons.map_outlined, tr('Kadro ve tercih rehberi'), tr('Tercih adımları, il il tercih listem'), () => push(const PreferenceGuideScreen())),
+      (Icons.route_rounded, tr('Çözüm defteri'), tr('Adım adım çözüm yolları ve hata türlerin'), () => push(const SolutionBookScreen())),
       (Icons.document_scanner_outlined, tr('Fotoğraftan soru'), tr('Çözemediğin soruyu çek, adım adım öğren'), () => push(const PhotoSolveScreen())),
       (Icons.auto_awesome_rounded, tr('Haftalık plan'), tr('Zayıf konularına göre 7 günlük plan'), () => push(const WeeklyPlanScreen())),
       (Icons.calculate_outlined, tr('Puan hesaplama'), tr('Netlerini yaz, tahmini puanını gör'), () => push(const ScoreScreen())),

@@ -4,7 +4,7 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/mevzuat.dart';
-import 'ai_screens.dart';
+import 'solve_screen.dart';
 import 'hap_screen.dart';
 import 'dayanak_ui.dart';
 import 'quiz_screen.dart';
@@ -67,6 +67,32 @@ class NotebookScreen extends StatelessWidget {
             ),
           ),
         ]),
+        const SizedBox(height: 12),
+        SCard(
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const SolutionBookScreen())),
+          child: Row(children: [
+            Container(
+              width: 44,
+              height: 44,
+              decoration: BoxDecoration(color: c.em, borderRadius: BorderRadius.circular(14)),
+              child: const Icon(Icons.route_rounded, color: Colors.white),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Çözüm defteri ve hata türlerin'), style: TextStyle(fontWeight: FontWeight.w900, color: c.ink)),
+                const SizedBox(height: 2),
+                Text(
+                  p.mistakes.isEmpty
+                      ? tr('Öğretmen anlatımları, ipuçları ve "Neden yanlış yaptım?" özeti')
+                      : tr('{0} sorunun hata türü işaretli · {1} soruyu ipucuyla kendin buldun', [p.mistakes.length, p.selfSolved.length]),
+                  style: TextStyle(color: c.sub, height: 1.35, fontSize: 13),
+                ),
+              ]),
+            ),
+            Icon(Icons.chevron_right_rounded, color: c.sub),
+          ]),
+        ),
         if (wrong.isEmpty)
           EmptyState(
             icon: Icons.task_alt_rounded,
@@ -93,9 +119,14 @@ class NotebookScreen extends StatelessWidget {
                     ]),
                   ),
                   IconButton(
-                    tooltip: tr('Yanlışımı açıkla'),
-                    onPressed: () => ExplainScreen.open(context, q, null, knownChoice: false),
-                    icon: Icon(Icons.auto_awesome_rounded, color: c.accInk),
+                    tooltip: tr('Yeniden çöz (ipuçlarıyla)'),
+                    onPressed: () => SolveScreen.open(context, q, null, knownChoice: false, hideAnswer: true),
+                    icon: Icon(Icons.replay_circle_filled_outlined, color: c.em),
+                  ),
+                  IconButton(
+                    tooltip: tr('Çözüm yolu'),
+                    onPressed: () => SolveScreen.open(context, q, null, knownChoice: false),
+                    icon: Icon(Icons.route_outlined, color: c.accInk),
                   ),
                   IconButton(
                     tooltip: tr('Hata bildir'),

@@ -20,6 +20,7 @@ import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/progress.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/ai_screens.dart';
+import 'package:netice_sinav/ui/solve_screen.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:netice_sinav/ui/calendar_screen.dart';
 import 'package:netice_sinav/ui/collection_screen.dart';
@@ -148,7 +149,9 @@ void main() {
       'raporlarim': (_) => const MyReportsScreen(),
       'pro': (_) => const ProScreen(),
       'mevzuat': (_) => const MevzuatScreen(),
-      'aciklama_yz': (_) => ExplainScreen(q: topic.questions.first, chosen: 1),
+      'cozum_yolu': (_) => SolveScreen(q: topic.questions.first, chosen: 1),
+      'cozum_yolu_gizli': (_) => SolveScreen(q: topic.questions.first, knownChoice: false, hideAnswer: true),
+      'cozum_defteri': (_) => const SolutionBookScreen(),
       'fotograf': (_) => const PhotoSolveScreen(),
       'haftalik_plan': (_) => const WeeklyPlanScreen(),
       'topluluk': (_) => const CommunityScreen(),

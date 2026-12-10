@@ -18,6 +18,7 @@ import '../core/search.dart';
 import '../core/vocab.dart';
 import '../l10n/l10n.dart';
 import 'ai_screens.dart';
+import 'solve_screen.dart';
 import 'calendar_screen.dart';
 import 'collection_screen.dart';
 import 'community_screens.dart';
@@ -104,6 +105,8 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.timer_outlined, tr('Denemeler'), tr('Süreli deneme, net ve puan'), _tab(2), keywords: 'deneme sınavı'),
       MenuEntry(Icons.person_search_outlined, tr('Benim sınavım'), tr('Yalnız yanlış yaptığın konulardan 20 soru'), openMyExam),
       MenuEntry(Icons.error_outline_rounded, tr('Yanlış defteri'), tr('Yanlışlarını tekrar çöz'), _tab(3), keywords: 'yanlış hata'),
+      MenuEntry(Icons.route_rounded, tr('Çözüm defteri'), tr('Adım adım çözüm yolları, hata türlerin, ipuçları'), _to(const SolutionBookScreen()),
+          keywords: 'çözüm yolu adım adım ipucu öğretmen anlatım nasıl çözülür'),
       MenuEntry(Icons.document_scanner_outlined, tr('Fotoğraftan soru'), tr('Çözemediğin soruyu çek, adım adım öğren'), _to(const PhotoSolveScreen()),
           keywords: 'kamera foto yapay zeka'),
       MenuEntry(Icons.history_edu_outlined, tr('Resmî çıkmış sorular'), tr('ÖSYM ve MEB\'in yayımladığı kitapçıklar'), _to(const OfficialPapersScreen()),

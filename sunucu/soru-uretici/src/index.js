@@ -266,7 +266,7 @@ async function handleNote(client, env, req, { kv, keys, need, usedDevice, limit,
 }
 
 /**
- * Netice Sınav asistanı: yanlışımı açıkla, fotoğraftan soru, haftalık plan.
+ * Netice Sınav asistanı: yanlışımı açıkla, çözüm yolu, fotoğraftan soru, haftalık plan.
  * Ayrı kota: cihaz başına aylık SINAV_DEVICE_LIMIT birim, IP başına günlük,
  * herkes için aylık SINAV_MONTHLY_LIMIT (maliyet emniyeti).
  */
@@ -305,7 +305,16 @@ export async function handleSinav(request, env) {
   const need = sinavCost(req.kind, req);
   // Uygulamadaki konuların podcast metni herkes için aynıdır: 90 gün saklanır,
   // böylece stüdyo sesleri de paylaşılır ve tekrar istenince kotadan düşülmez.
-  const shareKey = kv && req.kind === "podcast" && req.shared ? `spc:${await sha40(JSON.stringify([req.lang, req.minutes, req.quiz, req.title, req.text]))}` : null;
+  // Çözüm yolu da uygulamadaki sorularda (shared) herkes için aynıdır: bir kez yazılır, 180 gün saklanır.
+  const plan = request.headers.get("x-netice-plan") || "free";
+  if (req.kind === "solve" && req.mode === "deep" && plan === "free") return fail("pro_only", "Deep solution is a Pro feature", 403);
+  const shareKey = !kv
+    ? null
+    : req.kind === "podcast" && req.shared
+      ? `spc:${await sha40(JSON.stringify([req.lang, req.minutes, req.quiz, req.title, req.text]))}`
+      : req.kind === "solve" && req.shared
+        ? `ssv:${await sha40(JSON.stringify([req.lang, req.mode, req.question.text, req.question.options, req.question.answer, req.question.chosen]))}`
+        : null;
   if (shareKey) {
     const hit = await kv.get(shareKey);
     if (hit) {
@@ -317,7 +326,7 @@ export async function handleSinav(request, env) {
   if (usedDevice + need > limits.device) return json({ error: "quota", message: "Monthly limit reached", used: usedDevice, limit: limits.device }, 429);
   if (usedIp + need > limits.ip || usedAll + need > limits.allMonth) return fail("busy", "Daily limit reached, try again tomorrow", 429);
 
-  const model = sinavModel(env, req.kind);
+  const model = sinavModel(env, req.kind, req);
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 2, timeout: 120_000 });
   let response;
   try {
@@ -348,7 +357,7 @@ export async function handleSinav(request, env) {
   }
   const result = cleanSinav(req.kind, parsed);
   await Promise.all([
-    shareKey ? kv.put(shareKey, JSON.stringify(result), { expirationTtl: 90 * 24 * 3600 }) : null,
+    shareKey ? kv.put(shareKey, JSON.stringify(result), { expirationTtl: (req.kind === "solve" ? 180 : 90) * 24 * 3600 }) : null,
     addCount(kv, keys.device, need, 40 * 24 * 3600),
     addCount(kv, keys.ip, need, 2 * 24 * 3600),
     addCount(kv, keys.allMonth, need, 40 * 24 * 3600),

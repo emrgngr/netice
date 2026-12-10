@@ -110,3 +110,64 @@ test("özet çıkar: istek, kota ve temizlik", () => {
   assert.equal(c.haps.length, 1);
   assert.equal(c.questions.length, 1);
 });
+
+const solve = { kind: "solve", lang: "tr", exam: "KPSS", mode: "simple", shared: true, topic: "Yüzdeler", question: { text: "120'nin %25'i kaçtır?", options: ["20", "25", "30", "35", "40"], answer: 2, chosen: 1, explanation: "120 × 25 / 100 = 30." } };
+
+test("çözüm yolu: ayrıştırma, model, kota, istem", () => {
+  const r = parseSinavRequest(solve);
+  assert.equal(r.mode, "simple");
+  assert.equal(r.shared, true);
+  assert.equal(r.question.chosen, 1);
+  assert.equal(parseSinavRequest({ ...solve, mode: "x" }).mode, "full");
+  assert.equal(sinavModel({}, "solve", r), "claude-haiku-5-5");
+  assert.equal(sinavModel({}, "solve", { mode: "deep" }), "claude-sonnet-5-5");
+  assert.equal(sinavCost("solve", r), 1);
+  assert.equal(sinavCost("solve", { mode: "deep" }), 2);
+  const t = sinavPrompt(r)[0].text;
+  assert.match(t, /why a student would pick B/);
+  assert.match(t, /13-year-old/);
+  assert.match(t, /Topic: Yüzdeler/);
+});
+
+test("çözüm yolu: temizleme", () => {
+  const c = cleanSinav("solve", {
+    question_type: "yüzde problemi",
+    asked: "120'nin yüzde 25'i",
+    given: ["120", "%25"],
+    key_words: ["%25"],
+    strategy: "Yüzdeyi kesre çevir.",
+    hints: ["a", "b", "c", "d"],
+    steps: [{ title: "Kesre çevir", detail: "25/100 = 1/4" }, { title: "", detail: "" }, { title: "Böl", detail: "120/4 = 30 → C" }],
+    check: "30 × 4 = 120",
+    options: [{ verdict: "wrong", why: "x" }, { verdict: "correct", why: "y" }],
+    misconception: "m",
+    trap: "t",
+    remember: "r",
+    exam_tip: "e",
+    similar: { question: "80'in %25'i?", options: ["10", "15", "20", "25", "30"], answer: 2, explanation: "80/4" },
+    note: "",
+  });
+  assert.equal(c.hints.length, 3);
+  assert.equal(c.steps.length, 2);
+  assert.equal(c.options[1].letter, "B");
+  assert.equal(c.similar.answer, 2);
+  assert.equal(cleanSinav("solve", { similar: { question: "x", options: ["a"], answer: 0 } }).similar, null);
+});
+
+test("çözüm yolu: derin çözüm ücretsiz planda reddedilir, paylaşılan sonuç kotadan düşmez", async () => {
+  const deny = await worker.fetch(post({ ...solve, mode: "deep" }), { ANTHROPIC_API_KEY: "t", KOTA: fakeKv() });
+  assert.equal(deny.status, 403);
+  assert.equal((await deny.json()).error, "pro_only");
+  const kv = fakeKv();
+  const { periods } = await import("../src/lib.js");
+  kv.m.set(`sd:sinav-cihaz-01:${periods().month}`, "60");
+  const r = parseSinavRequest(solve);
+  const enc = new TextEncoder().encode(JSON.stringify([r.lang, r.mode, r.question.text, r.question.options, r.question.answer, r.question.chosen]));
+  const h = [...new Uint8Array(await crypto.subtle.digest("SHA-256", enc))].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 40);
+  kv.m.set(`ssv:${h}`, JSON.stringify({ steps: [{ title: "a", detail: "b" }] }));
+  const res = await worker.fetch(post(solve), { ANTHROPIC_API_KEY: "t", KOTA: kv });
+  assert.equal(res.status, 200);
+  const j = await res.json();
+  assert.equal(j.cost, 0);
+  assert.equal(j.cached, true);
+});
