@@ -4,6 +4,7 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/content.dart';
+import '../core/open_sources.dart';
 import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'scope.dart';
@@ -500,8 +501,58 @@ class QuestionMethodScreen extends StatelessWidget {
         const SizedBox(height: 6),
         const OfficialPapersCard(),
         const SizedBox(height: 10),
+        Center(
+          child: TextButton.icon(
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const OpenSourcesScreen())),
+            icon: const Icon(Icons.copyright_outlined),
+            label: Text(tr('Açık kaynaklar ve lisanslar')),
+          ),
+        ),
+        const SizedBox(height: 6),
         Text(tr('Soru ve önerilerin için: info@neticeoptik.com'), textAlign: TextAlign.center, style: TextStyle(color: c.mute, fontSize: 12.5)),
         const SizedBox(height: 40),
+      ]),
+    );
+  }
+}
+
+/// Açık lisanslı soru kaynakları: ad, sahibi, lisans, nerede kullanıldığı ve
+/// yapılan uyarlama (lisansların istediği atıf).
+class OpenSourcesScreen extends StatelessWidget {
+  const OpenSourcesScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    Widget link(String label, String url) => TextButton.icon(
+          onPressed: () => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
+          icon: const Icon(Icons.open_in_new_rounded, size: 18),
+          label: Text(label),
+        );
+    return Scaffold(
+      appBar: AppBar(title: Text(tr('Açık kaynaklar ve lisanslar'))),
+      body: PageBody(max: 920, children: [
+        Text(
+            tr('Netice Sınav\'daki soruların çoğu bizim yazdığımız özgün sorulardır. Soru sayısını artırmak için ticari kullanıma izin veren açık lisanslı kaynaklardan da yararlanırız. Bu sorularda dayanak satırında kaynak ve lisans yazar.'),
+            style: TextStyle(color: c.sub, height: 1.45)),
+        const SizedBox(height: 14),
+        for (final s in openSources)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: SCard(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(s.name, style: TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: c.ink)),
+                const SizedBox(height: 2),
+                Text('${s.owner} · ${s.license}', style: TextStyle(color: c.em, fontWeight: FontWeight.w700, fontSize: 13)),
+                const SizedBox(height: 8),
+                Text(tr(s.used), style: TextStyle(color: c.ink)),
+                const SizedBox(height: 6),
+                Text(tr(s.changes), style: TextStyle(color: c.sub, fontSize: 13)),
+                Wrap(spacing: 4, children: [link(tr('Kaynak'), s.url), link(tr('Lisans'), s.licenseUrl)]),
+              ]),
+            ),
+          ),
+        const SizedBox(height: 30),
       ]),
     );
   }

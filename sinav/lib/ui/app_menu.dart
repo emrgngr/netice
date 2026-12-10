@@ -113,6 +113,8 @@ List<MenuGroup> appMenu(BuildContext context) {
           keywords: 'çıkmış soru ösym meb'),
       MenuEntry(Icons.verified_outlined, tr('Sorularımız nasıl hazırlanır'), tr('Özgün soru, dayanak ve denetim'), _to(const QuestionMethodScreen()),
           keywords: 'dayanak kaynak'),
+      MenuEntry(Icons.copyright_outlined, tr('Açık kaynaklar ve lisanslar'), tr('Açık lisanslı soru kaynakları ve atıflar'), _to(const OpenSourcesScreen()),
+          keywords: 'lisans kaynak gsm8k mit açık'),
       MenuEntry(Icons.flag_outlined, tr('Bildirdiklerim'), tr('Hata bildirdiğin sorular'), _to(const MyReportsScreen()), keywords: 'hata bildir'),
     ]),
     MenuGroup(Icons.event_note_rounded, tr('Sınav ve puan'), [
