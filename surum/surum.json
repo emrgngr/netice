@@ -1294,6 +1294,44 @@
     "zh": "资料库 › 题目：解析现以编号步骤显示（分步解析）。"
    }
   ],
+  "1.0.27": [
+   {
+    "ar": "ورقة لم تُمسح: إذا مُسحت ورقة صف آخر ضمن اختبار هذا الصف فسيُذكر ذلك الآن، ويضعها زر \"نقل إلى الصف\" في الصف الصحيح؛ وتُطابَق بشكل أفضل الأوراق التي قُرئ رقم واحد من رقمها خطأً.",
+    "az": "Oxudulmamış vərəq: başqa sinfin vərəqi bu sinfin imtahanına oxudulubsa, artıq bu bildirilir və \"sinfinə köçür\" ilə düzgün sinfə keçir; nömrəsi bir rəqəm səhv oxunan vərəqlər daha yaxşı uyğunlaşdırılır.",
+    "de": "Nicht eingelesener Bogen: Wurde ein Bogen einer anderen Klasse in die Prüfung dieser Klasse eingelesen, wird das jetzt angezeigt und „In Klasse verschieben“ ordnet ihn richtig zu; Bögen mit um eine Ziffer falsch gelesener Nummer werden besser zugeordnet.",
+    "en": "Unscanned sheet: if a sheet from another class was scanned into this class's exam, the app now says so and \"Move to class\" puts it in the right class; sheets whose number was read one digit off are matched better.",
+    "es": "Hoja no escaneada: si una hoja de otra clase se escaneó en el examen de esta clase, ahora se indica y \"Mover a la clase\" la lleva a la clase correcta; las hojas con un dígito del número mal leído se asignan mejor.",
+    "fr": "Feuille non scannée : si une feuille d'une autre classe a été scannée dans l'examen de cette classe, l'application le signale et « Déplacer vers la classe » la range au bon endroit ; les feuilles dont un chiffre du numéro a été mal lu sont mieux attribuées.",
+    "hi": "स्कैन न हुई शीट: यदि किसी दूसरी कक्षा की शीट इस कक्षा की परीक्षा में स्कैन हुई है, तो अब बताया जाता है और \"कक्षा में ले जाएँ\" उसे सही कक्षा में रखता है; जिन शीटों का एक अंक ग़लत पढ़ा गया, वे बेहतर मिलती हैं।",
+    "id": "Lembar belum dipindai: jika lembar kelas lain dipindai ke ujian kelas ini, kini diberi tahu dan \"Pindahkan ke kelas\" menaruhnya di kelas yang benar; lembar yang satu angka nomornya salah terbaca dicocokkan lebih baik.",
+    "it": "Foglio non scansionato: se un foglio di un'altra classe è stato scansionato nella prova di questa classe ora viene segnalato e \"Sposta nella classe\" lo porta nella classe giusta; i fogli con una cifra del numero letta male vengono abbinati meglio.",
+    "ja": "未読み取りの用紙：他クラスの用紙がこのクラスの試験に読み取られた場合、そのことが表示され、「クラスへ移動」で正しいクラスに移せます。番号が1桁誤って読まれた用紙もより正確に照合されます。",
+    "ko": "스캔 안 된 답안지: 다른 반의 답안지가 이 반 시험으로 스캔되면 이제 알려 주고 \"반으로 이동\"으로 올바른 반에 옮깁니다. 번호 한 자리가 잘못 읽힌 답안지도 더 잘 연결됩니다.",
+    "p": [],
+    "pt": "Folha não lida: se uma folha de outra turma foi lida na prova desta turma, agora isso é indicado e \"Mover para a turma\" coloca-a na turma certa; folhas com um dígito do número mal lido são associadas melhor.",
+    "ru": "Неотсканированный бланк: если бланк другого класса отсканирован в экзамен этого класса, приложение теперь сообщает об этом, а «Перенести в класс» переносит его куда нужно; бланки с одной неверно прочитанной цифрой номера сопоставляются лучше.",
+    "tr": "Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.",
+    "zh": "未扫描答题卡：如果其他班级的答题卡被扫描到本班考试中，现在会提示，并可用\"移至班级\"放到正确班级；学号有一位识别错误的答题卡匹配更准确。"
+   },
+   {
+    "ar": "الأوراق غير المقروءة وغير المطابقة وبانتظار المراجعة: يُفتح النموذج كاملًا بملء الشاشة ويمكن تكبيره.",
+    "az": "Oxunmayan, uyğunlaşmayan və yoxlama gözləyən vərəqlərdə optik formun hamısı tam ekranda açılır və böyüdülə bilir.",
+    "de": "Bei unlesbaren, nicht zugeordneten und zu prüfenden Bögen öffnet sich das ganze Formular im Vollbild und lässt sich zoomen.",
+    "en": "Unreadable, unmatched and awaiting-review sheets: the whole answer form opens full screen and can be zoomed.",
+    "es": "Hojas ilegibles, sin asignar y pendientes de revisión: el formulario completo se abre a pantalla completa y se puede ampliar.",
+    "fr": "Feuilles illisibles, non attribuées et à vérifier : le formulaire entier s'ouvre en plein écran et peut être agrandi.",
+    "hi": "न पढ़ी गई, बिना मिलान वाली और जाँच प्रतीक्षित शीटें: पूरा फ़ॉर्म फ़ुल स्क्रीन में खुलता है और ज़ूम होता है।",
+    "id": "Lembar tak terbaca, tak cocok, dan menunggu pemeriksaan: formulir lengkap terbuka layar penuh dan bisa diperbesar.",
+    "it": "Fogli illeggibili, non abbinati e da controllare: il modulo intero si apre a schermo intero e si può ingrandire.",
+    "ja": "読み取れない用紙、照合できない用紙、確認待ちの用紙：用紙全体を全画面で開いて拡大できます。",
+    "ko": "읽을 수 없는 답안지, 연결되지 않은 답안지, 검토 대기 답안지: 양식 전체를 전체 화면으로 열고 확대할 수 있습니다.",
+    "p": [],
+    "pt": "Folhas ilegíveis, sem aluno e a verificar: o formulário inteiro abre em ecrã cheio e pode ser ampliado.",
+    "ru": "Нечитаемые, несопоставленные и ожидающие проверки бланки: весь бланк открывается на весь экран и масштабируется.",
+    "tr": "Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.",
+    "zh": "无法识别、未匹配和待检查的答题卡：完整表格可全屏打开并缩放。"
+   }
+  ],
   "1.0.3": [
    {
     "ar": "شاشة بدء أكثر سلاسة؛ ويفتح التطبيق بشكل أسرع.",
