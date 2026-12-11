@@ -1352,6 +1352,27 @@ class AppStore extends ChangeNotifier {
       if (st != null || unplaced) break;
       st = studentsOf(target.className).where((s) => int.tryParse(s.number) == n).firstOrNull;
     }
+    // Numara bu sınıfta yok ama aynı ortak sınavın başka bir şubesinde tam
+    // olarak var: kâğıt o şubenin sınavına kaydedilir (başka sınıfın kâğıdı
+    // bu sınıfın sınavı açıkken okutulmuş). Yalnız okul genelinde tek olan
+    // uzun numaralarda (en az 6 hane); sınıf içi kısa numaralar (1–40) her
+    // şubede tekrarlandığı için kâğıt yerinde bekler.
+    if (st == null && !unplaced) {
+      for (final n in numbers) {
+        if (n < 100000) continue;
+        final hits = [
+          for (final e in classGroupOf(target))
+            if (e.id != target.id)
+              for (final s in studentsOf(e.className))
+                if (int.tryParse(s.number) == n) (e, s)
+        ];
+        if (hits.length == 1) {
+          target = hits.first.$1;
+          st = hits.first.$2;
+          break;
+        }
+      }
+    }
     // Öğrenciye özel basılmış formun makine kodundaki numara.
     if (st == null && !unplaced && code?.studentNumber != null) {
       st = studentsOf(target.className).where((s) => FormCode.matches(s.number, code!.studentNumber!)).firstOrNull;
@@ -1865,6 +1886,15 @@ class AppStore extends ChangeNotifier {
           changed = true;
         }
       }
+      if (changed) continue;
+      final missing = [
+        for (final e in group)
+          for (final st in missingStudents(e)) (e, st)
+      ];
+      if (mutualNear(unplacedIn(group), missing) case (final sh, final e, final st)) {
+        give(sh, e, st, 'near');
+        changed = true;
+      }
     }
     final left = unplacedIn(group);
     if (left.length == 1) {
@@ -1876,6 +1906,54 @@ class AppStore extends ChangeNotifier {
     }
     if (done.isNotEmpty) _changed();
     return done;
+  }
+
+  /// Kayıtlı bütün sınavlarda öğrencisi bulunamayan kâğıtlar için eşleştirme
+  /// kurallarını yeniden çalıştırır (program güncellenince eski kâğıtlar da
+  /// yeni kurallarla eşleşsin). Dönen: öğrencisine verilen kâğıt sayısı.
+  int rematchAll() {
+    var n = 0;
+    // Başka şubenin öğrencisine ait numara: o şubenin (aynı ortak sınavdaki)
+    // sınavında kâğıdı yoksa oraya taşınır.
+    for (final sh in sheets.where((s) => s.studentId == null).toList()) {
+      final owner = ownerElsewhere(sh);
+      final exam = examById(sh.examId);
+      if (owner == null || exam == null || (int.tryParse(owner.number) ?? 0) < 100000) continue;
+      final sib = classGroupOf(exam).where((e) => e.id != exam.id && studentsOf(e.className).any((x) => x.id == owner.id)).firstOrNull;
+      if (sib == null || sheetsOf(sib.id).any((x) => x.studentId == owner.id)) continue;
+      assignSheet(sh, owner.id);
+      n++;
+    }
+    // Bir rakamı yanlış okunmuş numara: yalnız karşılıklı tek yakın eşleşme
+    // (okuma sırasındaki tahmin kuralları zaten çalıştı; burada zincirleme
+    // tahmin yapılmaz).
+    final seen = <String>{};
+    for (final e in [...exams]) {
+      final g = classGroupOf(e);
+      final key = g.map((x) => x.id).join('|');
+      if (!seen.add(key)) continue;
+      while (true) {
+        final open = [
+          for (final x in g)
+            for (final sh in sheetsOf(x.id))
+              if (sh.studentId == null && conflictOwner(sh) == null) sh,
+        ];
+        if (open.isEmpty) break;
+        final missing = [
+          for (final x in g)
+            if (sheetsOf(x.id).any((sh) => sh.studentId != null))
+              for (final st in missingStudents(x)) (x, st)
+        ];
+        final hit = mutualNear(open, missing);
+        if (hit == null) break;
+        final (sh, x, st) = hit;
+        final i = sheets.indexOf(sh);
+        sheets[i] = sh.copyWith(examId: x.id, studentId: st.id, autoMatch: 'near', unplaced: false);
+        n++;
+      }
+    }
+    if (n > 0) _changed();
+    return n;
   }
 
   /// Numarası eksik/okunamayan kâğıdın sahibini sınıf listesinden bulur.
@@ -1898,21 +1976,54 @@ class AppStore extends ChangeNotifier {
         if (known >= 6) {
           final near = free.where((s) => numberDistance(pattern, s.number) == 1).toList();
           if (near.length == 1) return (near.first, 'near');
+          // Birden çok öğrenci tek hane farkla uyuyor: okunan ad ayırır.
+          if (near.length > 1 && name != null) {
+            final byName = _closestByName(near, name);
+            if (byName != null) return (byName, 'name');
+          }
         }
         return (null, null);
       }
     }
     if (name == null) return (null, null);
+    final byName = _closestByName(cands, name);
+    return byName == null ? (null, null) : (byName, 'name');
+  }
+
+  /// Okunan ada açık farkla en yakın tek öğrenci (en çok 2 harf farkı).
+  Student? _closestByName(List<Student> cands, String name) {
     final letters = normalizeName(name.replaceAll('?', '')).length;
-    if (letters < 4) return (null, null);
+    if (letters < 4) return null;
     final scored = [
       for (final s in cands)
         if (nameDistance(name, s.fullName) case final d?) (s, d)
     ]..sort((a, b) => a.$2.compareTo(b.$2));
-    if (scored.isEmpty || scored.first.$2 > 2) return (null, null);
+    if (scored.isEmpty || scored.first.$2 > 2) return null;
     // En yakın ad açık farkla öne çıkmalı.
-    if (scored.length > 1 && scored[1].$2 <= scored.first.$2 + 1) return (null, null);
-    return (scored.first.$1, 'name');
+    if (scored.length > 1 && scored[1].$2 <= scored.first.$2 + 1) return null;
+    return scored.first.$1;
+  }
+
+  /// Numarası bir rakamı yanlış okunmuş/kodlanmış kâğıtlar için karşılıklı
+  /// tek eşleşme: kâğıdın (en az 6 rakamı okunmuş) numarası kâğıdı gelmeyen
+  /// öğrencilerden yalnız birine tek hane farkla uyuyor ve o öğrenciye de
+  /// eşleşmeyen kâğıtlardan yalnız bu kâğıt bu kadar yakınsa ikisi eşleşir.
+  /// [missing]: (sınav, öğrenci) çiftleri; [open]: eşleşmeyen kâğıtlar.
+  static (Sheet, Exam, Student)? mutualNear(List<Sheet> open, List<(Exam, Student)> missing) {
+    bool near(Sheet sh, Student st) {
+      final read = sh.readNumber;
+      if (read == null || read.split('').where((c) => c != '?').length < 6) return false;
+      final d = numberDistance(read, st.number);
+      return d != null && d <= 1;
+    }
+
+    for (final sh in open) {
+      final c = missing.where((m) => near(sh, m.$2)).toList();
+      if (c.length != 1) continue;
+      if (open.where((o) => near(o, c.first.$2)).length != 1) continue;
+      return (sh, c.first.$1, c.first.$2);
+    }
+    return null;
   }
 
   /// Okuma bittikten sonra eşleşmeyen kâğıtları sınıf listesinden tamamlar.
@@ -1946,6 +2057,11 @@ class AppStore extends ChangeNotifier {
       if (changed) continue;
       final u = open();
       final m = missingStudents(exam);
+      if (mutualNear(u, [for (final st in m) (exam, st)]) case (final sh, _, final st)) {
+        give(sh, st, 'near');
+        changed = true;
+        continue;
+      }
       if (u.isEmpty || u.length != m.length) break;
       // Her kâğıdın uyabileceği öğrenciler: okunan rakamlardan en çok biri
       // farklı (tek kâğıt kaldıysa rakam şartı yok), ad belirgin şekilde farklı değil.
@@ -1984,6 +2100,20 @@ class AppStore extends ChangeNotifier {
     return studentsOf(exam.className)
         .where((s) => have.contains(s.id) && numberDistance(read, s.number) == 0)
         .firstOrNull;
+  }
+
+  /// Öğrencisi bulunamayan kâğıdın okunan numarası tam olarak başka bir
+  /// sınıftaki tek öğrenciye aitse o öğrenci (kâğıt başka sınıfın sınavına
+  /// okutulmuş). Numaralar karşılaştırılırken baştaki sıfırlar yok sayılır.
+  Student? ownerElsewhere(Sheet sheet) {
+    final read = sheet.readNumber;
+    final exam = examById(sheet.examId);
+    if (read == null || read.contains('?') || exam == null) return null;
+    final n = int.tryParse(read);
+    if (n == null) return null;
+    final mine = groupKey(exam.className);
+    final hits = students.where((x) => int.tryParse(x.number) == n && groupKey(x.className) != mine).toList();
+    return hits.length == 1 ? hits.first : null;
   }
 
   /// Bu sınavda kâğıdı okutulmamış öğrenciler.
