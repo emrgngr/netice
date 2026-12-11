@@ -1,5 +1,4 @@
 {
-"Adım adım çözüm": "分步解答",
 "\n\n— Netice ile hazırlandı. Siz de deneyin: {0}": "\n\n— 由 Netice 制作。您也来试试：{0}",
 "  sınıf %{0}": "  班级 {0}%",
 " kişi": " 名学生",
@@ -5663,6 +5662,8 @@
 "Notlar iki görünümde: Tek dosya ya da Bölüm bölüm. İstediğin bölümden sunum ve soru hazırla; sunumlar akademik dilde ve görsel slaytlarla.": "笔记有两种视图：单个文件或逐章节。可从任意章节制作演示文稿和题目；演示文稿采用学术语言并配有图示幻灯片。",
 "Çalışma föyü: kanun metni gibi çok uzun notlarda oluşan çökme giderildi; bölüm ve madde seçimi, yazı boyutu ve not alanı eklendi.": "复习资料：修复了法律条文等超长笔记导致的崩溃；新增章节和条款选择、字号设置及笔记区。",
 "Kütüphane › Sorular: soru kartı artık sorunun tamamını gösterir (okuma metni, şıklar, doğru cevap ve çözüm); Tam ya da Kısa görünüm seçilebilir.": "资料库 › 题目：题目卡片现在显示完整题目（阅读材料、选项、正确答案和解析）；可选择完整或简洁视图。",
+"Kütüphane › Sorular: çözümler artık numaralı adımlarla gösterilir (adım adım çözüm).": "资料库 › 题目：解析现以编号步骤显示（分步解析）。",
+"Adım adım çözüm": "分步解答",
 "Tüm menü: telefonda ana sayfanın sol üstünde, bilgisayarda yan menünün altında. Uygulamadaki her bölüm gruplu tek listede, menünün içinde arama.": "全部菜单：手机上位于主页左上角，电脑上位于侧边菜单底部。应用的所有部分集中在一个分组列表中，菜单内可搜索。",
 "Ders notundan sunum: internetsiz sunum daha düzgün (yıllar, kısaltmalar ve tekrarlar düzeldi), taşan maddeler sığar; taranmış PDF'lerden de yapay zekâ ile sunum hazırlanır.": "从课堂笔记生成演示文稿：离线演示更规整（年份、缩写和重复问题已修复），长条目可完整显示；扫描版 PDF 也能用 AI 生成演示文稿。",
 "Sunum hazırlanırken çıkan \"bad_device\" hatası giderildi; yapay zekâ hakkı bitince internetsiz sunum düğmesi çıkar.": "修复了准备演示文稿时出现的“bad_device”错误；AI 次数用完时会出现离线演示按钮。",
