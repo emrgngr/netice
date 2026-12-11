@@ -4603,5 +4603,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "У {0} в этом экзамене уже есть бланк. Откройте его в разделе «Бланки на проверке» и примите решение.",
 "{0} sınıfına taşı": "Перенести в класс {0}",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "Масштабируйте двумя пальцами, колесом мыши или кнопками + / − в углу.",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "Бланков, привязанных к ученику с номером, отличающимся на одну цифру: {0}. В результатах они отмечены «проверьте»."
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "Бланков, привязанных к ученику с номером, отличающимся на одну цифру: {0}. В результатах они отмечены «проверьте».",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "Неотсканированный бланк: если бланк другого класса отсканирован в экзамен этого класса, приложение теперь сообщает об этом, а «Перенести в класс» переносит его куда нужно; бланки с одной неверно прочитанной цифрой номера сопоставляются лучше.",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "Нечитаемые, несопоставленные и ожидающие проверки бланки: весь бланк открывается на весь экран и масштабируется."
 }

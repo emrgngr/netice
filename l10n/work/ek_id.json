@@ -3676,5 +3676,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "{0} sudah memiliki lembar di ujian ini. Buka lembar dari Lembar menunggu pemeriksaan lalu putuskan.",
 "{0} sınıfına taşı": "Pindahkan ke kelas {0}",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "Perbesar dengan dua jari, roda mouse, atau tombol + / − di pojok.",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} lembar diberikan kepada siswa yang nomornya berbeda satu angka. Lembar ini tampil di hasil dengan catatan \"mohon periksa\"."
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} lembar diberikan kepada siswa yang nomornya berbeda satu angka. Lembar ini tampil di hasil dengan catatan \"mohon periksa\".",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "Lembar belum dipindai: jika lembar kelas lain dipindai ke ujian kelas ini, kini diberi tahu dan \"Pindahkan ke kelas\" menaruhnya di kelas yang benar; lembar yang satu angka nomornya salah terbaca dicocokkan lebih baik.",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "Lembar tak terbaca, tak cocok, dan menunggu pemeriksaan: formulir lengkap terbuka layar penuh dan bisa diperbesar."
 }

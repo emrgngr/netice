@@ -5807,5 +5807,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "{0} already has a sheet in this exam. Open the sheet from Sheets awaiting review and decide.",
 "{0} sınıfına taşı": "Move to class {0}",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "Zoom with two fingers, the mouse wheel or the + / − buttons in the corner.",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} sheets were given to the student whose number differs by one digit. They appear in the results with a \"please check\" note."
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} sheets were given to the student whose number differs by one digit. They appear in the results with a \"please check\" note.",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "Unscanned sheet: if a sheet from another class was scanned into this class's exam, the app now says so and \"Move to class\" puts it in the right class; sheets whose number was read one digit off are matched better.",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "Unreadable, unmatched and awaiting-review sheets: the whole answer form opens full screen and can be zoomed."
 }

@@ -4603,5 +4603,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "{0} a déjà une feuille dans cet examen. Ouvrez-la depuis Feuilles à vérifier et décidez.",
 "{0} sınıfına taşı": "Déplacer vers la classe {0}",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "Zoomez avec deux doigts, la molette de la souris ou les boutons + / − dans le coin.",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} feuilles ont été attribuées à l'élève dont le numéro diffère d'un chiffre. Elles apparaissent dans les résultats avec la mention « à vérifier »."
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} feuilles ont été attribuées à l'élève dont le numéro diffère d'un chiffre. Elles apparaissent dans les résultats avec la mention « à vérifier ».",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "Feuille non scannée : si une feuille d'une autre classe a été scannée dans l'examen de cette classe, l'application le signale et « Déplacer vers la classe » la range au bon endroit ; les feuilles dont un chiffre du numéro a été mal lu sont mieux attribuées.",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "Feuilles illisibles, non attribuées et à vérifier : le formulaire entier s'ouvre en plein écran et peut être agrandi."
 }
