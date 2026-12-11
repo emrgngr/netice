@@ -8,6 +8,11 @@ python3 tool/ios_surum.py <sürüm> <derleme_no>
 * işlenmiş derlemeyi sürüme bağlar.
 
 İncelemeye gönderme düğmesine kullanıcı basar. Tekrar çalıştırmak güvenlidir.
+
+Ortam değişkenleri:
+  PLATFORM=MAC_OS     aynı işi Mac sürümü için yapar (Mac'te açıklamaya dokunulmaz)
+  ACIKLAMA_KORU=1     mağaza açıklaması ve anahtar kelimeler değiştirilmez; yalnız yenilikler
+                      metni, sürüm numarası ve derleme (sayfa başka yerden güncellendiyse)
 """
 import os
 import re
@@ -34,33 +39,37 @@ def store_text(name):
     return open(p, encoding='utf-8').read().strip() if os.path.exists(p) else ''
 
 
+PLATFORM = os.environ.get('PLATFORM', 'IOS').strip() or 'IOS'
+AD = 'Mac' if PLATFORM == 'MAC_OS' else 'iOS'
+
+
 def main(want, build_no):
     aid = app_id()
-    ios = versions(aid, 'IOS')
+    ios = versions(aid, PLATFORM)
     for v in ios:
-        summary(f'- iOS {v["attributes"]["versionString"]}: {v["attributes"].get("appStoreState")}')
+        summary(f'- {AD} {v["attributes"]["versionString"]}: {v["attributes"].get("appStoreState")}')
     ed = next((v for v in ios if v['attributes'].get('appStoreState') in EDITABLE), None)
     if ed is None and os.environ.get('GERI_CEK') == '1':
         # Kullanıcının isteğiyle incelemedeki eski iOS sürümünü geri çek (yalnız iOS gönderimi).
-        subs = call('GET', f'/reviewSubmissions?filter[app]={aid}&filter[platform]=IOS'
+        subs = call('GET', f'/reviewSubmissions?filter[app]={aid}&filter[platform]={PLATFORM}'
                            f'&filter[state]=WAITING_FOR_REVIEW,IN_REVIEW,READY_FOR_REVIEW&limit=5')['data']
         for s in subs:
             r = call('PATCH', f'/reviewSubmissions/{s["id"]}', {'data': {'type': 'reviewSubmissions', 'id': s['id'],
                      'attributes': {'canceled': True}}}, fatal=False)
-            summary('- İncelemedeki iOS gönderimi geri çekildi.' if r is not None else '- iOS gönderimi geri çekilemedi.')
+            summary(f'- İncelemedeki {AD} gönderimi geri çekildi.' if r is not None else f'- {AD} gönderimi geri çekilemedi.')
         for _ in range(20):
-            ios = versions(aid, 'IOS')
+            ios = versions(aid, PLATFORM)
             ed = next((v for v in ios if v['attributes'].get('appStoreState') in EDITABLE), None)
             if ed is not None:
                 break
             time.sleep(15)
     if ed is None:
         if any(v['attributes'].get('appStoreState') in ('WAITING_FOR_REVIEW', 'IN_REVIEW') for v in ios):
-            sys.exit('İncelemede bir iOS sürümü var; önce "İncelemeden kaldır" yapılmalı.')
+            sys.exit(f'İncelemede bir {AD} sürümü var; önce "İncelemeden kaldır" yapılmalı.')
         ed = call('POST', '/appStoreVersions', {'data': {'type': 'appStoreVersions',
-                  'attributes': {'platform': 'IOS', 'versionString': want},
+                  'attributes': {'platform': PLATFORM, 'versionString': want},
                   'relationships': {'app': {'data': {'type': 'apps', 'id': aid}}}}})['data']
-        summary(f'- Yeni iOS sürümü {want} açıldı.')
+        summary(f'- Yeni {AD} sürümü {want} açıldı.')
     vid = ed['id']
     if ed['attributes']['versionString'] != want:
         r = call('PATCH', f'/appStoreVersions/{vid}', {'data': {'type': 'appStoreVersions', 'id': vid,
@@ -71,7 +80,7 @@ def main(want, build_no):
         loc = l['attributes']['locale']
         text = tr if loc.startswith('tr') else en
         attrs = {'whatsNew': text} if text else {}
-        if loc.startswith('tr'):
+        if loc.startswith('tr') and PLATFORM == 'IOS' and os.environ.get('ACIKLAMA_KORU') != '1':
             # Mağaza açıklaması ve anahtar kelimeler (taslak başlıklar olmadan).
             desc, kw = store_text('aciklama_tr.txt'), store_text('anahtar_kelimeler_tr.txt')
             if desc:
@@ -85,10 +94,10 @@ def main(want, build_no):
         summary(f'  - {loc}: {", ".join(attrs)} {"girildi" if r is not None else "girilemedi"}')
     for _ in range(40):
         b = call('GET', f'/builds?filter[app]={aid}&filter[version]={build_no}'
-                        f'&filter[preReleaseVersion.platform]=IOS&limit=5')['data']
+                        f'&filter[preReleaseVersion.platform]={PLATFORM}&limit=5')['data']
         if b and b[0]['attributes']['processingState'] == 'VALID':
             call('PATCH', f'/appStoreVersions/{vid}/relationships/build', {'data': {'type': 'builds', 'id': b[0]['id']}})
-            summary(f'- Derleme {build_no} iOS {want} sürümüne bağlandı. İncelemeye göndermeye hazır.')
+            summary(f'- Derleme {build_no} {AD} {want} sürümüne bağlandı. İncelemeye göndermeye hazır.')
             return
         state = b[0]['attributes']['processingState'] if b else 'henüz görünmüyor'
         print('Derleme durumu:', state)
