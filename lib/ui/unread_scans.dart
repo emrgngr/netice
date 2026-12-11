@@ -19,6 +19,8 @@ import 'zoom_view.dart';
 import '../l10n/l10n.dart';
 import 'review_screen.dart' show ReviewList;
 import 'sheet.dart';
+import 'form_image_page.dart';
+import '../core/common_exam.dart' show examForClass;
 
 /// Okunamayan kâğıtlar, kontrol bekleyen kâğıtlar ve kâğıdı okutulmayan
 /// öğrenciler: sınıf sınıf ya da ders ders, yatay (kartlar) ya da dikey
@@ -113,7 +115,18 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
   @override
   void initState() {
     super.initState();
-    WidgetsBinding.instance.addPostFrameCallback((_) => _fixRed());
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _rematch();
+      _fixRed();
+    });
+  }
+
+  /// Öğrencisi bulunamayan kâğıtlar güncel eşleştirme kurallarıyla yeniden
+  /// denenir (bir rakamı yanlış okunmuş numara, okunan ad…).
+  void _rematch() {
+    if (!mounted) return;
+    final n = StoreScope.of(context).rematchAll();
+    if (n > 0 && mounted) toast(context, tr('{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda "lütfen kontrol edin" notuyla görünür.', [n]));
   }
 
   /// Eski sürümlerin kırmızı kaydettiği görüntüleri griye çevirir.
@@ -610,7 +623,7 @@ class UnreadThumb extends StatelessWidget {
             SizedBox(
               height: 140,
               child: Stack(fit: StackFit.expand, children: [
-                UnreadImage(scan: scan),
+                _FullFormTap(onTap: () => openUnreadForm(context, scan, exam, studentId: studentId), child: UnreadImage(scan: scan)),
                 const Positioned(
                   top: 6,
                   right: 6,
@@ -651,13 +664,75 @@ class UnreadTile extends StatelessWidget {
         contentPadding: EdgeInsets.zero,
         leading: ClipRRect(
           borderRadius: BorderRadius.circular(8),
-          child: SizedBox(width: 44, height: 58, child: UnreadImage(scan: scan)),
+          child: SizedBox(
+              width: 44,
+              height: 58,
+              child: _FullFormTap(onTap: () => openUnreadForm(context, scan, exam, studentId: studentId), small: true, child: UnreadImage(scan: scan))),
         ),
         title: Text(scan.source, maxLines: 1, overflow: TextOverflow.ellipsis),
         subtitle: Text('${tr(causeOf(scan).title)} · ${L10n.date(scan.time)} ${_hm(scan.time)}', maxLines: 2, overflow: TextOverflow.ellipsis),
         trailing: const Icon(Icons.chevron_right_rounded),
         onTap: () => UnreadScanScreen.open(context, scan, studentId: studentId),
       );
+}
+
+/// Küçük resme dokununca formun tamamı tam ekran açılır (köşede büyüteç).
+class _FullFormTap extends StatelessWidget {
+  final Widget child;
+  final VoidCallback onTap;
+  final bool small;
+  const _FullFormTap({required this.child, required this.onTap, this.small = false});
+
+  @override
+  Widget build(BuildContext context) => Tooltip(
+        message: tr('Formun tamamını tam ekran gör'),
+        child: InkWell(
+          onTap: onTap,
+          child: Stack(fit: small ? StackFit.loose : StackFit.expand, children: [
+            child,
+            PositionedDirectional(
+              start: small ? 2 : 6,
+              bottom: small ? 2 : 6,
+              child: CircleAvatar(
+                radius: small ? 9 : 14,
+                backgroundColor: Colors.black54,
+                child: Icon(Icons.zoom_in_rounded, size: small ? 12 : 18, color: Colors.white),
+              ),
+            ),
+          ]),
+        ),
+      );
+}
+
+/// Okunamayan kâğıdın formu tam ekran; altta "Aç ve düzelt".
+Future<void> openUnreadForm(BuildContext context, UnreadScan scan, Exam exam, {String? studentId}) => openFormImage(
+      context,
+      file: StoreScope.of(context).unreadImageFile(scan),
+      title: tr('Okunamayan kâğıt'),
+      subtitle: [exam.name, if (exam.className.isNotEmpty) exam.className, tr(causeOf(scan).title)].join(' · '),
+      actionLabel: tr('Aç: yeniden oku ya da elle gir'),
+      actionIcon: Icons.edit_note_rounded,
+      onAction: () {
+        Navigator.pop(context);
+        UnreadScanScreen.open(context, scan, studentId: studentId);
+      },
+    );
+
+/// Kontrol bekleyen kâğıdın formu tam ekran; altta "Kontrol et".
+Future<void> openReviewForm(BuildContext context, Exam exam, Sheet sheet) {
+  final store = StoreScope.of(context);
+  return openFormImage(
+    context,
+    file: store.sheetImageFile(sheet),
+    title: reviewTitle(store, sheet),
+    subtitle: [exam.name, if (exam.className.isNotEmpty) exam.className, ...reviewReasons(sheet)].join(' · '),
+    actionLabel: tr('Bu kâğıdı kontrol et'),
+    actionIcon: Icons.fact_check_rounded,
+    onAction: () {
+      Navigator.pop(context);
+      openReviewOf(context, exam, sheet);
+    },
+  );
 }
 
 String _hm(DateTime t) => '${t.hour.toString().padLeft(2, '0')}:${t.minute.toString().padLeft(2, '0')}';
@@ -827,6 +902,16 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
               onPressed: canRotate ? () => _retry(turns: 1) : null,
               icon: const Icon(Icons.rotate_right_rounded),
             ),
+            IconButton(
+              tooltip: tr('Formun tamamını tam ekran gör'),
+              onPressed: store.unreadImageFile(s) == null
+                  ? null
+                  : () => openFormImage(context,
+                      file: store.unreadImageFile(s),
+                      title: tr('Okunamayan kâğıt'),
+                      subtitle: '${exam.name} · ${s.source}'),
+              icon: const Icon(Icons.fullscreen_rounded),
+            ),
           ]),
         ),
       ),
@@ -947,6 +1032,11 @@ class _MissingStudentSheet extends StatelessWidget {
         for (final sh in store.sheetsOf(e.id))
           if (sh.studentId == null) sh,
     ];
+    // Numarası bu öğrenciye en yakın kâğıt en üstte.
+    final ranked = [
+      for (final sh in unmatched)
+        (sh, store.ownerElsewhere(sh) != null || sh.readNumber == null ? null : AppStore.numberDistance(sh.readNumber!, student.number)),
+    ]..sort((a, b) => (a.$2 ?? 99).compareTo(b.$2 ?? 99));
     final has = store.sheetsOf(exam.id).any((x) => x.studentId == student.id);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.62);
     Widget row(IconData i, String k, String v) => Padding(
@@ -966,6 +1056,12 @@ class _MissingStudentSheet extends StatelessWidget {
           const SizedBox(height: 4),
           Text(has ? tr('Bu öğrencinin kâğıdı okundu.') : tr('Bu öğrencinin kâğıdı okutulmadı.'),
               style: TextStyle(color: NColors.readable(has ? NColors.emerald : NColors.amber, dark: dark), fontWeight: FontWeight.w700)),
+          if (!has) ...[
+            const SizedBox(height: 4),
+            Text(
+                tr('"Okutulmadı", bu sınavda bu öğrenciye bağlanmış bir kâğıt olmadığı anlamına gelir. Ya kâğıdı hiç taranmadı ya da tarandı ama formdaki numara okunamadığı veya listedekiyle tutmadığı için aşağıdaki kâğıtlardan biri olarak bekliyor.'),
+                style: t.textTheme.bodySmall),
+          ],
           const SizedBox(height: 10),
           row(Icons.badge_outlined, tr('Öğrenci no'), student.number.isEmpty ? '–' : student.number),
           row(Icons.groups_outlined, tr('Sınıf / şube'), student.className.isEmpty ? '–' : student.className),
@@ -993,28 +1089,22 @@ class _MissingStudentSheet extends StatelessWidget {
           if (unmatched.isNotEmpty) ...[
             Text(tr('Öğrencisi bulunamayan kâğıtlar ({0})', [unmatched.length]),
                 style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800, color: NColors.readable(NColors.amber, dark: dark))),
-            Text(tr('Cevapları okundu ama numarası eşleşmedi. Bu öğrencininse "Bu öğrencinin" düğmesine basın.'), style: t.textTheme.bodySmall),
-            const SizedBox(height: 6),
-            for (final sh in unmatched)
-              Card(
-                margin: const EdgeInsets.only(bottom: 8),
-                child: ListTile(
-                  leading: _SheetThumb(sheet: sh),
-                  title: Text(sh.readNumber == null ? tr('Numara okunamadı') : tr('Okunan no: {0}', [sh.readNumber!.replaceAll('?', '•')])),
-                  subtitle: Text([
-                    if (sh.readName != null) sh.readName!.replaceAll('?', '•'),
-                    if (exam.bookletCount > 1) tr('Kitapçık {0}', [Exam.bookletLetter(sh.booklet)]),
-                  ].join(' · ')),
-                  trailing: FilledButton(
-                    style: FilledButton.styleFrom(backgroundColor: NColors.buttonBg(dark), foregroundColor: NColors.buttonFg(dark)),
-                    onPressed: () {
-                      store.assignSheet(sh, student.id);
-                      Navigator.pop(context);
-                      toast(context, tr('Kâğıt {0} adlı öğrenciye verildi.', [student.fullName]));
-                    },
-                    child: Text(tr('Bu öğrencinin')),
-                  ),
-                ),
+            Text(
+                tr('Bu kâğıtların cevapları okundu ama formdaki öğrenci numarası listedeki hiçbir numarayla tam tutmadı (öğrenci bir rakamı yanlış kodlamış ya da bir rakam silik okunmuş olabilir). Numarası bu öğrenciye en yakın olan en üstte. Formun tamamını görmek için kâğıda dokunun; bu öğrencinin kâğıdıysa "Bu öğrencinin" düğmesine basın.'),
+                style: t.textTheme.bodySmall),
+            const SizedBox(height: 8),
+            for (final (sh, d) in ranked)
+              _UnmatchedCard(
+                sheet: sh,
+                exam: store.examById(sh.examId) ?? exam,
+                student: student,
+                distance: d,
+                best: d != null && d <= 1 && identical(sh, ranked.first.$1) && (ranked.length == 1 || ranked[1].$2 != d),
+                onAssign: () {
+                  store.assignSheet(sh, student.id);
+                  Navigator.pop(context);
+                  toast(context, tr('Kâğıt {0} adlı öğrenciye verildi.', [student.fullName]));
+                },
               ),
             const SizedBox(height: 8),
           ],
@@ -1071,6 +1161,148 @@ class _SheetThumb extends StatelessWidget {
         width: 36,
         height: 50,
         child: f == null ? const Icon(Icons.description_outlined) : Image.memory(fileBytes(f), fit: BoxFit.cover, cacheWidth: 120),
+      ),
+    );
+  }
+}
+
+/// Öğrencisi bulunamayan kâğıt: büyük önizleme (dokununca formun tamamı tam
+/// ekran), okunan numara, bu öğrencinin numarasına ne kadar yakın olduğu.
+class _UnmatchedCard extends StatelessWidget {
+  final Sheet sheet;
+  final Exam exam;
+  final Student student;
+  final int? distance;
+  final bool best;
+  final VoidCallback onAssign;
+  const _UnmatchedCard(
+      {required this.sheet, required this.exam, required this.student, required this.distance, required this.best, required this.onAssign});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final f = store.sheetImageFile(sheet);
+    final read = sheet.readNumber;
+    final owner = store.ownerElsewhere(sheet);
+    final title = read == null ? tr('Numara okunamadı') : tr('Okunan no: {0}', [read.replaceAll('?', '•')]);
+    final hint = switch (distance) {
+      _ when owner != null => tr('Bu kâğıt {0} sınıfındaki {1} adlı öğrencinin; {2} sınıfının sınavına okutulmuş',
+          [owner.className, owner.fullName, exam.className.isEmpty ? '–' : exam.className]),
+      null => read == null ? tr('Formda numara okunamadı') : tr('Numara bu öğrencininkiyle karşılaştırılamadı'),
+      0 => tr('Okunan rakamlar bu öğrencinin numarasına uyuyor'),
+      1 => tr('Bu öğrencinin numarasından yalnız 1 rakam farklı'),
+      final d => tr('Bu öğrencinin numarasından {0} rakam farklı', [d]),
+    };
+    final hintColor = owner != null
+        ? NColors.readable(NColors.coral, dark: dark)
+        : distance != null && distance! <= 1
+            ? NColors.readable(NColors.emerald, dark: dark)
+            : t.colorScheme.onSurface.withValues(alpha: 0.62);
+    // Kâğıdı asıl sahibinin sınıfının (aynı) sınavına taşır; o sınıf için bu
+    // sınav yoksa aynı cevap anahtarıyla açılır.
+    void moveToOwner() {
+      final o = owner!;
+      final had = store.exams.where((e) => e.className == o.className && (e.id == exam.id || (exam.commonId != null && e.commonId == exam.commonId))).firstOrNull;
+      if (had != null && store.sheetsOf(had.id).any((x) => x.studentId == o.id)) {
+        toast(context, tr('{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.', [o.fullName]));
+        return;
+      }
+      final target = examForClass(store, exam, o.className);
+      final live = store.sheets.where((x) => identical(x, sheet)).firstOrNull ?? sheet;
+      store.assignSheet(live, o.id);
+      Navigator.pop(context);
+      toast(context, tr('Kâğıt {0} sınıfının "{1}" sınavına taşındı ve {2} adlı öğrenciye verildi.', [o.className, target.name, o.fullName]));
+    }
+
+    void open() => openFormImage(
+          context,
+          file: f,
+          title: title,
+          subtitle: [exam.name, if (exam.className.isNotEmpty) exam.className, if (exam.bookletCount > 1) tr('Kitapçık {0}', [Exam.bookletLetter(sheet.booklet)])].join(' · '),
+          actionLabel: tr('Bu kâğıt {0} adlı öğrencinin', [student.fullName]),
+          onAction: () {
+            Navigator.pop(context);
+            onAssign();
+          },
+        );
+    return Card(
+      margin: const EdgeInsets.only(bottom: 10),
+      shape: best
+          ? RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(14), side: BorderSide(color: NColors.readable(NColors.emerald, dark: dark), width: 2))
+          : null,
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: open,
+        child: Padding(
+          padding: const EdgeInsets.all(10),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            ClipRRect(
+              borderRadius: BorderRadius.circular(6),
+              child: Container(
+                width: 96,
+                height: 134,
+                color: t.colorScheme.surfaceContainerHighest,
+                child: Stack(fit: StackFit.expand, children: [
+                  f == null
+                      ? const Icon(Icons.description_outlined, size: 36)
+                      : ColoredBox(color: Colors.white, child: Image.memory(fileBytes(f), fit: BoxFit.contain, cacheWidth: 300)),
+                  const Positioned(
+                    right: 4,
+                    bottom: 4,
+                    child: CircleAvatar(radius: 13, backgroundColor: Colors.black54, child: Icon(Icons.zoom_in_rounded, size: 17, color: Colors.white)),
+                  ),
+                ]),
+              ),
+            ),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                if (best)
+                  Container(
+                    margin: const EdgeInsets.only(bottom: 4),
+                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                    decoration: BoxDecoration(color: NColors.emerald, borderRadius: BorderRadius.circular(20)),
+                    child: Text(tr('En olası'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 12)),
+                  ),
+                Text(title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
+                Text(
+                  [
+                    if (sheet.readName != null) sheet.readName!.replaceAll('?', '•'),
+                    if (exam.className.isNotEmpty) exam.className,
+                    if (exam.bookletCount > 1) tr('Kitapçık {0}', [Exam.bookletLetter(sheet.booklet)]),
+                  ].join(' · '),
+                  style: t.textTheme.bodySmall,
+                ),
+                const SizedBox(height: 4),
+                Text(hint, style: t.textTheme.bodySmall?.copyWith(color: hintColor, fontWeight: FontWeight.w700)),
+                const SizedBox(height: 8),
+                Wrap(spacing: 8, runSpacing: 6, children: [
+                  OutlinedButton.icon(
+                    onPressed: open,
+                    icon: const Icon(Icons.fullscreen_rounded, size: 18),
+                    label: Text(tr('Formu tam gör')),
+                  ),
+                  if (owner != null)
+                    FilledButton.icon(
+                      style: FilledButton.styleFrom(backgroundColor: NColors.buttonBg(dark), foregroundColor: NColors.buttonFg(dark)),
+                      onPressed: moveToOwner,
+                      icon: const Icon(Icons.drive_file_move_outline, size: 18),
+                      label: Text(tr('{0} sınıfına taşı', [owner.className])),
+                    )
+                  else
+                    FilledButton(
+                      style: FilledButton.styleFrom(backgroundColor: NColors.buttonBg(dark), foregroundColor: NColors.buttonFg(dark)),
+                      onPressed: onAssign,
+                      child: Text(tr('Bu öğrencinin')),
+                    ),
+                ]),
+              ]),
+            ),
+          ]),
+        ),
       ),
     );
   }
@@ -1420,7 +1652,10 @@ class ReviewThumb extends StatelessWidget {
               child: Stack(fit: StackFit.expand, children: [
                 f == null
                     ? ColoredBox(color: t.colorScheme.surfaceContainerHighest, child: const Icon(Icons.description_outlined, size: 40))
-                    : Image.memory(fileBytes(f), fit: BoxFit.cover, cacheWidth: 300),
+                    : _FullFormTap(
+                        onTap: () => openReviewForm(context, exam, sheet),
+                        child: Image.memory(fileBytes(f), fit: BoxFit.cover, cacheWidth: 300),
+                      ),
                 const Positioned(
                   top: 6,
                   right: 6,
@@ -1455,7 +1690,7 @@ class ReviewTile extends StatelessWidget {
     final store = StoreScope.of(context);
     return ListTile(
       contentPadding: EdgeInsets.zero,
-      leading: _SheetThumb(sheet: sheet),
+      leading: _FullFormTap(onTap: () => openReviewForm(context, exam, sheet), small: true, child: _SheetThumb(sheet: sheet)),
       title: Text(reviewTitle(store, sheet), maxLines: 1, overflow: TextOverflow.ellipsis),
       subtitle: Text(reviewReasons(sheet).join(' · '), maxLines: 2, overflow: TextOverflow.ellipsis),
       trailing: const Icon(Icons.chevron_right_rounded),

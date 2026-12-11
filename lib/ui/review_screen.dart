@@ -451,6 +451,12 @@ String unmatchedReason(AppStore store, Sheet s) {
   if (owner != null) {
     return tr('Öğrenci numarası alanı: bu numara {0} adlı öğrencinin kâğıdında da var', [owner.fullName]);
   }
+  final elsewhere = store.ownerElsewhere(s);
+  if (elsewhere != null) {
+    final exam = store.examById(s.examId);
+    return tr('Bu kâğıt {0} sınıfındaki {1} adlı öğrencinin; {2} sınıfının sınavına okutulmuş',
+        [elsewhere.className, elsewhere.fullName, exam?.className ?? '–']);
+  }
   final read = s.readNumber;
   final parts = <String>[
     if (read == null)
