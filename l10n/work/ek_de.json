@@ -4603,5 +4603,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "{0} hat in dieser Prüfung bereits einen Bogen. Öffnen Sie den Bogen unter „Zu prüfende Bögen“ und entscheiden Sie.",
 "{0} sınıfına taşı": "In Klasse {0} verschieben",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "Mit zwei Fingern, dem Mausrad oder den Tasten + / − in der Ecke zoomen.",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} Bögen wurden dem Schüler zugeordnet, dessen Nummer sich um eine Ziffer unterscheidet. Sie erscheinen in den Ergebnissen mit dem Hinweis „bitte prüfen“."
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} Bögen wurden dem Schüler zugeordnet, dessen Nummer sich um eine Ziffer unterscheidet. Sie erscheinen in den Ergebnissen mit dem Hinweis „bitte prüfen“.",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "Nicht eingelesener Bogen: Wurde ein Bogen einer anderen Klasse in die Prüfung dieser Klasse eingelesen, wird das jetzt angezeigt und „In Klasse verschieben“ ordnet ihn richtig zu; Bögen mit um eine Ziffer falsch gelesener Nummer werden besser zugeordnet.",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "Bei unlesbaren, nicht zugeordneten und zu prüfenden Bögen öffnet sich das ganze Formular im Vollbild und lässt sich zoomen."
 }

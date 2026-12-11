@@ -4603,5 +4603,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "{0}在本次考试中已有答题卡。请在待检查答题卡中打开并决定。",
 "{0} sınıfına taşı": "移至{0}班",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "可用双指、鼠标滚轮或角落的 + / − 按钮缩放。",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "已将{0}张答题卡分配给学号仅差一位的学生。它们在结果中带有\"请检查\"提示。"
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "已将{0}张答题卡分配给学号仅差一位的学生。它们在结果中带有\"请检查\"提示。",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "未扫描答题卡：如果其他班级的答题卡被扫描到本班考试中，现在会提示，并可用\"移至班级\"放到正确班级；学号有一位识别错误的答题卡匹配更准确。",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "无法识别、未匹配和待检查的答题卡：完整表格可全屏打开并缩放。"
 }

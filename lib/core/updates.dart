@@ -50,6 +50,10 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.27', [
+        ReleaseItem(tr('Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve "sınıfına taşı" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.')),
+        ReleaseItem(tr('Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.')),
+      ]),
       ReleaseNote('1.0.26', [
         ReleaseItem(tr('Kütüphane › Sorular: çözümler artık numaralı adımlarla gösterilir (adım adım çözüm).')),
       ]),

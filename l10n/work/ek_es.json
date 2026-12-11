@@ -4603,5 +4603,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "{0} ya tiene una hoja en este examen. Ábrala desde Hojas pendientes de revisión y decida.",
 "{0} sınıfına taşı": "Mover a la clase {0}",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "Amplíe con dos dedos, la rueda del ratón o los botones + / − de la esquina.",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} hojas se asignaron al alumno cuyo número difiere en un dígito. Aparecen en los resultados con la nota \"compruébelo\"."
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} hojas se asignaron al alumno cuyo número difiere en un dígito. Aparecen en los resultados con la nota \"compruébelo\".",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "Hoja no escaneada: si una hoja de otra clase se escaneó en el examen de esta clase, ahora se indica y \"Mover a la clase\" la lleva a la clase correcta; las hojas con un dígito del número mal leído se asignan mejor.",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "Hojas ilegibles, sin asignar y pendientes de revisión: el formulario completo se abre a pantalla completa y se puede ampliar."
 }

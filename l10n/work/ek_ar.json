@@ -4603,5 +4603,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "لدى {0} ورقة في هذا الاختبار بالفعل. افتح الورقة من الأوراق بانتظار المراجعة وقرّر.",
 "{0} sınıfına taşı": "نقل إلى الصف {0}",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "كبّر بإصبعين أو بعجلة الفأرة أو بزرّي + / − في الزاوية.",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "أُسندت {0} ورقة إلى الطالب الذي يختلف رقمه برقم واحد. تظهر في النتائج مع ملاحظة \"يرجى التحقق\"."
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "أُسندت {0} ورقة إلى الطالب الذي يختلف رقمه برقم واحد. تظهر في النتائج مع ملاحظة \"يرجى التحقق\".",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "ورقة لم تُمسح: إذا مُسحت ورقة صف آخر ضمن اختبار هذا الصف فسيُذكر ذلك الآن، ويضعها زر \"نقل إلى الصف\" في الصف الصحيح؛ وتُطابَق بشكل أفضل الأوراق التي قُرئ رقم واحد من رقمها خطأً.",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "الأوراق غير المقروءة وغير المطابقة وبانتظار المراجعة: يُفتح النموذج كاملًا بملء الشاشة ويمكن تكبيره."
 }

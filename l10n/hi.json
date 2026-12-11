@@ -5742,5 +5742,7 @@
 "{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.": "{0} की इस परीक्षा में पहले से एक शीट है। जाँच प्रतीक्षित शीटों से खोलकर निर्णय लें।",
 "{0} sınıfına taşı": "कक्षा {0} में ले जाएँ",
 "İki parmakla, fare tekerleğiyle ya da köşedeki + / − düğmeleriyle yakınlaştırabilirsiniz.": "दो उँगलियों, माउस व्हील या कोने के + / − बटनों से ज़ूम करें।",
-"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} शीटें उस छात्र को दी गईं जिसका नंबर एक अंक से अलग है। परिणामों में ये \"कृपया जाँचें\" टिप्पणी के साथ दिखती हैं।"
+"{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0} शीटें उस छात्र को दी गईं जिसका नंबर एक अंक से अलग है। परिणामों में ये \"कृपया जाँचें\" टिप्पणी के साथ दिखती हैं।",
+"Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "स्कैन न हुई शीट: यदि किसी दूसरी कक्षा की शीट इस कक्षा की परीक्षा में स्कैन हुई है, तो अब बताया जाता है और \"कक्षा में ले जाएँ\" उसे सही कक्षा में रखता है; जिन शीटों का एक अंक ग़लत पढ़ा गया, वे बेहतर मिलती हैं।",
+"Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "न पढ़ी गई, बिना मिलान वाली और जाँच प्रतीक्षित शीटें: पूरा फ़ॉर्म फ़ुल स्क्रीन में खुलता है और ज़ूम होता है।"
 }
