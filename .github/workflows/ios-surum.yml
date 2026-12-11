@@ -15,6 +15,13 @@ on:
         description: 'İncelemedeki eski iOS sürümünü geri çekip yenisini hazırla'
         type: boolean
         default: false
+      mac_derleme:
+        description: 'Mac derleme numarası (mac-app-store.yml çalışma numarası; boşsa Mac atlanır)'
+        required: false
+      aciklama_koru:
+        description: 'Mağaza açıklamasına dokunma (yalnız yenilikler, sürüm ve derleme)'
+        type: boolean
+        default: false
   push:
     branches: ['claude/**']
     paths: ['tool/ios_surum.py', '.github/workflows/ios-surum.yml']
@@ -41,4 +48,12 @@ jobs:
           # Dala gönderimde derleme numarası verilmez: hiçbir şey yapma (eski derleme bağlanmasın).
           if [ -z "$B" ]; then echo "Derleme numarası yok; elle başlatın."; exit 0; fi
           export GERI_CEK=${{ inputs.geri_cek && '1' || '0' }}
+          export ACIKLAMA_KORU=${{ inputs.aciklama_koru && '1' || '0' }}
           python3 tool/ios_surum.py "$V" "$B"
+      - name: Mac sürümünü hazırla ve derlemeyi bağla
+        if: inputs.mac_derleme != ''
+        run: |
+          V=${{ inputs.surum }}
+          [ -n "$V" ] || V=$(grep '^version:' pubspec.yaml | sed 's/version: *//;s/+.*//')
+          export GERI_CEK=${{ inputs.geri_cek && '1' || '0' }}
+          PLATFORM=MAC_OS python3 tool/ios_surum.py "$V" "${{ inputs.mac_derleme }}"
