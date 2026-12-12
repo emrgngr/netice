@@ -112,7 +112,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'sporda_siddet', ad: 'Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanun', kisa: '6222 s. K.', no: 6222, tur: 1, tertip: 5, mid: '103798', metinTarihi: '2026-12-12', rg: '2011-04-14', konular: ['km_sporda_siddet']),
   Kanun(id: 'zilyetlik', ad: 'Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun', kisa: '3091 s. K.', no: 3091, tur: 1, tertip: 5, mid: '104801', metinTarihi: '2026-12-12', rg: '1984-12-15', konular: ['km_zilyetlik']),
   Kanun(id: 'kimlik_bildirme', ad: 'Kimlik Bildirme Kanunu', kisa: 'Kimlik Bildirme K.', no: 1774, tur: 1, tertip: 5, mid: '104580', metinTarihi: '2026-12-12', konular: ['km_kimlik_bildirme']),
-  Kanun(id: 'nufus', ad: 'Nüfus Hizmetleri Kanunu', kisa: 'Nüfus Hizmetleri K.', no: 5490, tur: 1, tertip: 5, mid: '103829', metinTarihi: '2026-12-12', rg: '2006-04-29', konular: []),
+  Kanun(id: 'nufus', ad: 'Nüfus Hizmetleri Kanunu', kisa: 'Nüfus Hizmetleri K.', no: 5490, tur: 1, tertip: 5, mid: '103829', metinTarihi: '2026-12-12', rg: '2006-04-29', konular: ['km_nufus']),
   Kanun(id: 'dernekler', ad: 'Dernekler Kanunu', kisa: 'Dernekler K.', no: 5253, tur: 1, tertip: 5, mid: '103163', metinTarihi: '2026-12-12', konular: []),
   Kanun(id: 'tutun', ad: 'Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun', kisa: '4207 s. K.', no: 4207, tur: 1, tertip: 5, mid: '103366', metinTarihi: '2026-12-12', rg: '1996-11-26', konular: []),
   Kanun(id: 'afet', ad: 'Afet ve Acil Durum Yönetimi Başkanlığı ile İlgili Bazı Düzenlemeler Hakkında Kanun', kisa: 'AFAD K.', no: 5902, tur: 1, tertip: 5, mid: '103122', metinTarihi: '2026-12-12', rg: '2009-06-17', konular: []),
