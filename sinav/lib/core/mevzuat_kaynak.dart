@@ -82,7 +82,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'emniyet', ad: 'Emniyet Teşkilatı Kanunu', kisa: 'Emniyet Teşkilatı K.', no: 3201, tur: 1, tertip: 3, mid: '103124', metinTarihi: '2026-12-12', konular: ['kol_teskilat', 'km_emniyet_teskilat']),
   Kanun(id: 'jandarma', ad: 'Jandarma Teşkilat, Görev ve Yetkileri Kanunu', kisa: 'Jandarma K.', no: 2803, tur: 1, tertip: 5, mid: '102989', metinTarihi: '2026-12-12', konular: ['kol_teskilat', 'kol_yetki_kavram', 'ask_teskilat', 'km_jandarma']),
   Kanun(id: 'sahil_guvenlik', ad: 'Sahil Güvenlik Komutanlığı Kanunu', kisa: 'Sahil Güvenlik K.', no: 2692, tur: 1, tertip: 5, mid: '102985', metinTarihi: '2026-12-12', konular: ['kol_teskilat', 'ask_teskilat']),
-  Kanun(id: 'ozel_guvenlik', ad: 'Özel Güvenlik Hizmetlerine Dair Kanun', kisa: 'Özel Güvenlik K.', no: 5188, tur: 1, tertip: 5, mid: '103487', metinTarihi: '2026-12-12', konular: ['kol_teskilat', 'kol_yetki_kavram']),
+  Kanun(id: 'ozel_guvenlik', ad: 'Özel Güvenlik Hizmetlerine Dair Kanun', kisa: 'Özel Güvenlik K.', no: 5188, tur: 1, tertip: 5, mid: '103487', metinTarihi: '2026-12-12', konular: ['kol_teskilat', 'kol_yetki_kavram', 'km_ozel_guvenlik']),
   Kanun(id: 'infaz', ad: 'Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun', kisa: 'İnfaz K.', no: 5275, tur: 1, tertip: 5, mid: '102944', metinTarihi: '2026-12-12', konular: ['huk_ceza_genel', 'km_infaz']),
   Kanun(id: 'kabahatler', ad: 'Kabahatler Kanunu', kisa: 'Kabahatler K.', no: 5326, tur: 1, tertip: 5, mid: '103475', metinTarihi: '2026-12-12', konular: ['huk_ceza_genel', 'kol_yetki_kavram', 'km_kabahatler']),
   Kanun(id: 'ktk', ad: 'Karayolları Trafik Kanunu', kisa: 'KTK', no: 2918, tur: 1, tertip: 5, mid: '102918', metinTarihi: '2026-12-12', konular: ['trafik_kurallari', 'trafik_isaretleri']),
