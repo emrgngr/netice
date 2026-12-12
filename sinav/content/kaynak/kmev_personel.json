@@ -1050,6 +1050,543 @@
      "k": "7068 m. 34"
     }
    ]
+  },
+  {
+   "id": "km_dilekce",
+   "title": "Dilekçe Hakkının Kullanılmasına Dair Kanun (3071)",
+   "minutes": 6,
+   "kaynak": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun (RG 10.11.1984/18571)",
+   "summary": [
+    [
+     "Amaç, kapsam ve hak sahipleri (m. 1–3)",
+     "Kanun, Türk vatandaşlarının ve Türkiye’de ikamet eden yabancıların kendileriyle veya kamuyla ilgili dilek ve şikâyetleri hakkında TBMM’ye ve yetkili makamlara yazıyla başvurma hakkının kullanılma biçimini düzenler. Anayasa m. 74 dayanağıdır. Yabancılar karşılıklılık esası gözetilerek ve dilekçelerini Türkçe yazmak kaydıyla bu haktan yararlanır."
+    ],
+    [
+     "Dilekçenin şartları ve incelenemeyecek dilekçeler (m. 4–6)",
+     "Dilekçede dilekçe sahibinin adı-soyadı, imzası ve iş veya ikametgâh adresi bulunmalıdır. Konusuyla ilgisiz bir idari makama verilen dilekçe yetkili makama gönderilir ve dilekçe sahibine bilgi verilir. Belli bir konu içermeyen, yargı mercilerinin görevine giren ve zorunlu şartları taşımayan dilekçeler incelenmez."
+    ],
+    [
+     "Cevap süreleri ve TBMM Dilekçe Komisyonu (m. 7–8)",
+     "Yetkili makamlar başvurunun sonucunu veya işlemin safahatını en geç 30 gün içinde gerekçeli olarak bildirir; safahat bildirilmişse sonuç ayrıca bildirilir. TBMM’ye gönderilen dilekçeler Dilekçe Komisyonunca 60 gün içinde sonuçlandırılır; kurumlar Komisyonun gönderdiği dilekçeleri 30 gün içinde cevaplar. Komisyon bilgi-belge isteme, ilgilileri çağırma, idari denetim isteme, bilirkişi görevlendirme ve yerinde inceleme yetkisine sahiptir."
+    ]
+   ],
+   "mustKnow": [
+    "Dilekçe hakkı: vatandaşlar ve Türkiye’de ikamet eden yabancılar (m. 1, 3).",
+    "Yabancı: karşılıklılık + dilekçe Türkçe (m. 3).",
+    "Zorunlu unsurlar: ad-soyad, imza, iş veya ikametgâh adresi (m. 4).",
+    "Yanlış makama verilen dilekçe yetkili makama gönderilir, sahibine bilgi verilir (m. 5).",
+    "İncelenmez: konusuz, yargıya ilişkin, şartları taşımayan (m. 6).",
+    "Cevap en geç 30 gün, gerekçeli (m. 7).",
+    "TBMM Dilekçe Komisyonu 60 gün; kurumlar Komisyona 30 gün (m. 8)."
+   ],
+   "haps": [
+    {
+     "f": "30 gün",
+     "b": "İdare dilekçeye en geç 30 gün içinde gerekçeli cevap verir.",
+     "hot": true
+    },
+    {
+     "f": "Ad + imza + adres",
+     "b": "Bu üçünden biri eksik dilekçe incelenmez.",
+     "hot": true
+    },
+    {
+     "f": "Yabancıya Türkçe şart",
+     "b": "Yabancı, karşılıklılık esasıyla ve Türkçe dilekçeyle başvurabilir.",
+     "hot": false
+    },
+    {
+     "f": "60 gün TBMM",
+     "b": "TBMM Dilekçe Komisyonu dilekçeyi 60 günde sonuçlandırır.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "3071 sayılı Kanun’a göre Türkiye’de ikamet eden yabancılar dilekçe hakkından hangi şartla yararlanabilir?",
+     "o": [
+      "Hiçbir şart olmadan",
+      "Karşılıklılık esası gözetilerek ve dilekçelerini Türkçe yazmak kaydıyla",
+      "Yalnız elçilik aracılığıyla",
+      "Avukat aracılığıyla",
+      "Oturma izni beş yılı geçmişse"
+     ],
+     "a": 1,
+     "e": "3071 m. 3/2: Türkiye’de ikamet eden yabancılar karşılıklılık esası gözetilmek ve dilekçelerinin Türkçe yazılması kaydıyla dilekçe hakkından yararlanabilir.",
+     "l": 2,
+     "k": "3071 m. 3"
+    },
+    {
+     "q": "3071 sayılı Kanun’a göre dilekçede bulunması zorunlu unsurlar arasında hangisi yoktur?",
+     "o": [
+      "Adı-soyadı",
+      "İmza",
+      "İş veya ikametgâh adresi",
+      "T.C. kimlik numarası",
+      "Hepsi zorunludur"
+     ],
+     "a": 3,
+     "e": "3071 m. 4: Dilekçede dilekçe sahibinin adı-soyadı ve imzası ile iş veya ikametgâh adresinin bulunması gerekir; Kanun kimlik numarasını zorunlu unsur olarak saymaz.",
+     "l": 2,
+     "k": "3071 m. 4"
+    },
+    {
+     "q": "Dilekçe konusuyla ilgili olmayan bir idari makama verilirse 3071 sayılı Kanun’a göre ne yapılır?",
+     "o": [
+      "Dilekçe iade edilir",
+      "İşlemden kaldırılır",
+      "Yetkili idari makama gönderilir ve dilekçe sahibine bilgi verilir",
+      "Dilekçe sahibine para cezası verilir",
+      "Mahkemeye gönderilir"
+     ],
+     "a": 2,
+     "e": "3071 m. 5: Konusuyla ilgili olmayan bir idari makama verilen dilekçe, bu makam tarafından yetkili idari makama gönderilir ve dilekçe sahibine bilgi verilir.",
+     "l": 1,
+     "k": "3071 m. 5"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 3071 sayılı Kanun’a göre incelenemeyecek dilekçelerden biri değildir?",
+     "o": [
+      "Belli bir konu içermeyen dilekçe",
+      "Yargı mercilerinin görevine giren konuyla ilgili dilekçe",
+      "İmzası bulunmayan dilekçe",
+      "Adres içermeyen dilekçe",
+      "Kamu hizmetinin aksadığına ilişkin imzalı ve adresli şikâyet"
+     ],
+     "a": 4,
+     "e": "3071 m. 6: Belli bir konu içermeyen, yargı mercilerinin görevine giren ve m. 4’teki şartlardan birini taşımayan dilekçeler incelenmez; usulüne uygun bir şikâyet incelenir.",
+     "l": 1,
+     "k": "3071 m. 6"
+    },
+    {
+     "q": "3071 sayılı Kanun’a göre yetkili makamlar dilekçe sahibine en geç kaç gün içinde cevap vermek zorundadır?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "90"
+     ],
+     "a": 1,
+     "e": "3071 m. 7: Başvuruların sonucu veya işlemin safahatı hakkında dilekçe sahiplerine en geç 30 gün içinde gerekçeli olarak cevap verilir.",
+     "l": 1,
+     "k": "3071 m. 7"
+    },
+    {
+     "q": "Dilekçeye verilen cevapta yalnız işlemin safahatı (gidişatı) bildirilmişse 3071 sayılı Kanun’a göre ne yapılır?",
+     "o": [
+      "Başka bir şey yapılmaz",
+      "Alınan sonuç ayrıca bildirilir",
+      "Dilekçe sahibi yeniden başvurmak zorundadır",
+      "Dosya kapatılır",
+      "Sonuç yalnız istenirse bildirilir"
+     ],
+     "a": 1,
+     "e": "3071 m. 7: İşlem safahatının duyurulması hâlinde alınan sonuç ayrıca bildirilir.",
+     "l": 2,
+     "k": "3071 m. 7"
+    },
+    {
+     "q": "TBMM’ye gönderilen dilekçelerin Dilekçe Komisyonunda incelenip karara bağlanma süresi kaç gündür?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "90"
+     ],
+     "a": 3,
+     "e": "3071 m. 8: TBMM’ye gönderilen dilekçelerin Dilekçe Komisyonunda incelenmesi ve karara bağlanması 60 gün içinde sonuçlandırılır; kurumlar Komisyonun gönderdiği dilekçeleri 30 gün içinde cevaplar.",
+     "l": 2,
+     "k": "3071 m. 8"
+    },
+    {
+     "q": "TBMM Dilekçe Komisyonunca gönderilen bir dilekçeyi ilgili kurum kaç gün içinde cevaplandırmalıdır?",
+     "o": [
+      "7",
+      "15",
+      "30",
+      "60",
+      "90"
+     ],
+     "a": 2,
+     "e": "3071 m. 8: İlgili kamu kurum ve kuruluşları TBMM Dilekçe Komisyonunca gönderilen dilekçeleri 30 gün içinde cevaplandırır.",
+     "l": 2,
+     "k": "3071 m. 8"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi TBMM Dilekçe Komisyonunun yetkilerinden biri değildir?",
+     "o": [
+      "Kurumlardan bilgi ve belge istemek",
+      "İlgilileri çağırıp bilgi almak",
+      "İdari denetim yapılmasını istemek",
+      "Bilirkişi görevlendirmek",
+      "İdari işlemi doğrudan iptal etmek"
+     ],
+     "a": 4,
+     "e": "3071 m. 8/2: Komisyon bilgi ve belge almak, ilgilileri çağırmak, idari denetim istemek, bilirkişi görevlendirmek ve yerinde inceleme yapmak yetkisine sahiptir; idari işlemi iptal yetkisi yargıya aittir.",
+     "l": 2,
+     "k": "3071 m. 8"
+    },
+    {
+     "q": "Bir vatandaş, hakkında görülmekte olan ceza davasında mahkemenin vereceği karar konusunda emniyet müdürlüğüne dilekçe veriyor. 3071 sayılı Kanun’a göre bu dilekçe hakkında ne söylenebilir?",
+     "o": [
+      "30 gün içinde esastan cevaplanır",
+      "Yargı mercilerinin görevine giren konuya ilişkin olduğundan incelenemez",
+      "Valiliğe gönderilir",
+      "Dilekçe Komisyonuna gönderilir",
+      "Emniyet müdürlüğü davayı sonuçlandırır"
+     ],
+     "a": 1,
+     "e": "3071 m. 6/b: Yargı mercilerinin görevine giren konularla ilgili dilekçeler incelenemez; idare yargılamaya ilişkin konuda karar veremez.",
+     "l": 2,
+     "k": "3071 m. 6"
+    },
+    {
+     "q": "Dilekçe hakkının anayasal dayanağı hangisidir?",
+     "o": [
+      "Anayasa m. 26",
+      "Anayasa m. 74",
+      "Anayasa m. 40",
+      "Anayasa m. 129",
+      "Anayasa m. 137"
+     ],
+     "a": 1,
+     "e": "Anayasa m. 74 vatandaşlara ve karşılıklılık esasıyla Türkiye’de ikamet eden yabancılara kendileriyle veya kamuyla ilgili dilek ve şikâyetleri hakkında yetkili makamlara ve TBMM’ye yazıyla başvurma hakkı tanır; 3071 sayılı Kanun bu hakkın kullanılma biçimini düzenler.",
+     "l": 2,
+     "k": "Anayasa m. 74; 3071 m. 1"
+    }
+   ]
+  },
+  {
+   "id": "km_bilgi_edinme",
+   "title": "Bilgi Edinme Hakkı Kanunu (4982)",
+   "minutes": 7,
+   "kaynak": "4982 sayılı Bilgi Edinme Hakkı Kanunu (RG 24.10.2003/25269)",
+   "summary": [
+    [
+     "Amaç, kapsam ve hak sahipleri (m. 1–5)",
+     "Kanun demokratik ve şeffaf yönetimin gereği olan eşitlik, tarafsızlık ve açıklık ilkelerine uygun olarak bilgi edinme hakkının esas ve usullerini düzenler. Kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarında uygulanır; 3071 sayılı Kanun hükümleri saklıdır. Herkes bilgi edinme hakkına sahiptir; Türkiye’de ikamet eden yabancılar ve faaliyette bulunan yabancı tüzel kişiler kendileri veya faaliyet alanlarıyla ilgili olmak ve karşılıklılık ilkesiyle yararlanır."
+    ],
+    [
+     "Başvuru ve erişim (m. 6–12)",
+     "Başvuru ad-soyad, imza, oturma yeri veya iş adresini içeren dilekçeyle ya da kimliği belirleyen elektronik yolla yapılır. Ayrı bir çalışma, araştırma veya analiz gerektiren bilgi için olumsuz cevap verilebilir. Yayımlanmış bilgiler başvuruya konu olamaz; nerede yayımlandığı bildirilir. Gizli kısımlar ayrılabiliyorsa ayrılarak verilir. Belgenin onaylı kopyası verilir; mümkün değilse inceleme, dinleme veya izleme sağlanır; maliyet ücreti alınabilir. Erişim 15 iş günü, başka birim veya kurumun görüşü gerekirse 30 iş günü içinde sağlanır; uzatma 15 iş günü içinde gerekçesiyle bildirilir. Ücret bildirimi süreyi keser; 15 iş günü içinde ödenmezse talepten vazgeçilmiş sayılır. Ret gerekçeli olur ve başvuru yolları gösterilir."
+    ],
+    [
+     "İtiraz ve Kurul (m. 13–14)",
+     "Reddedilen başvuru sahibi yargı yoluna gitmeden önce tebliğden itibaren 15 gün içinde Bilgi Edinme Değerlendirme Kuruluna itiraz edebilir; Kurul 30 iş günü içinde karar verir; kurumlar Kurulun istediği bilgiyi 15 iş günü içinde verir. İtiraz idari yargıya başvurma süresini durdurur. Kurul Cumhurbaşkanınca seçilen 9 üyeden oluşur, görev süresi 4 yıl, sekretaryası Adalet Bakanlığındadır."
+    ],
+    [
+     "Bilgi edinme hakkının sınırları (m. 15–28)",
+     "Devlet sırrı, ülkenin ekonomik çıkarları, istihbarat (çalışma hayatı ve meslek onurunu etkileyen hariç), idari soruşturma, adli soruşturma ve kovuşturma, özel hayatın gizliliği, haberleşmenin gizliliği, ticari sır, kurum içi düzenlemeler ile tavsiye ve mütalaa talepleri kapsam dışıdır. Yargı denetimi dışındaki işlemlerden çalışma hayatı ve mesleki onuru etkileyenler kapsamdadır. Kamu yararı gerektiriyorsa kişisel bilgi, kişiye en az 7 gün önceden haber verilip yazılı rızası alınarak açıklanabilir."
+    ],
+    [
+     "Yaptırım ve rapor (m. 29–30)",
+     "Kanun’un uygulanmasında ihmali, kusuru veya kastı bulunan görevlilere disiplin cezası uygulanır, ceza kovuşturması saklıdır. Erişilen bilgi ticari amaçla çoğaltılamaz. Kurumlar yıllık raporlarını Şubat sonuna kadar Kurula, Kurul genel raporu Nisan sonuna kadar TBMM’ye gönderir."
+    ]
+   ],
+   "mustKnow": [
+    "Herkes bilgi edinme hakkına sahiptir; yabancı: kendisiyle ilgili + karşılıklılık (m. 4).",
+    "Yayımlanmış bilgi başvuruya konu olamaz (m. 8).",
+    "Erişim: 15 iş günü; başka birim/kurum gerekirse 30 iş günü (m. 11).",
+    "Ücret 15 iş günü içinde ödenmezse vazgeçilmiş sayılır (m. 11).",
+    "İtiraz: 15 gün içinde Kurula; Kurul 30 iş günü (m. 13).",
+    "Kurula itiraz dava açma süresini durdurur (m. 13).",
+    "Kurul 9 üye, 4 yıl, sekretarya Adalet Bakanlığı (m. 14).",
+    "İstihbarat kapsam dışı; çalışma hayatını etkileyen hariç (m. 18).",
+    "Adli soruşturmayı tehlikeye sokan bilgi kapsam dışı (m. 20).",
+    "Tavsiye ve mütalaa talepleri kapsam dışı (m. 27)."
+   ],
+   "haps": [
+    {
+     "f": "15 / 30 iş günü",
+     "b": "Bilgiye erişim 15 iş günü; başka birim veya kurum gerekiyorsa 30 iş günü.",
+     "hot": true
+    },
+    {
+     "f": "15 gün itiraz",
+     "b": "Ret kararına tebliğden itibaren 15 gün içinde Bilgi Edinme Değerlendirme Kuruluna itiraz.",
+     "hot": true
+    },
+    {
+     "f": "İstihbarat istisnası",
+     "b": "İstihbarat bilgileri kapsam dışı; ama kişinin çalışma hayatını etkiliyorsa kapsamda.",
+     "hot": true
+    },
+    {
+     "f": "7 gün önceden",
+     "b": "Kamu yararı için kişisel bilgi, kişiye 7 gün önce haber verilip yazılı rızası alınarak açıklanır.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "4982 sayılı Kanun aşağıdakilerden hangisinin faaliyetlerinde uygulanmaz?",
+     "o": [
+      "Bakanlıklar",
+      "Belediyeler",
+      "Kamu kurumu niteliğindeki meslek kuruluşları",
+      "Valilikler",
+      "Özel şirketler"
+     ],
+     "a": 4,
+     "e": "4982 m. 2: Kanun kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarının faaliyetlerinde uygulanır; özel şirketler kapsam dışındadır.",
+     "l": 1,
+     "k": "4982 m. 2"
+    },
+    {
+     "q": "4982 sayılı Kanun’a göre Türkiye’de ikamet eden yabancılar bilgi edinme hakkından hangi şartla yararlanır?",
+     "o": [
+      "Hiçbir şart aranmaz",
+      "İsteyecekleri bilgi kendileri veya faaliyet alanlarıyla ilgili olmak ve karşılıklılık ilkesiyle",
+      "Yalnız elçilik aracılığıyla",
+      "Vatandaşlık başvurusu yapmış olmak",
+      "Türkçe bilmek"
+     ],
+     "a": 1,
+     "e": "4982 m. 4: Türkiye’de ikamet eden yabancılar ile faaliyette bulunan yabancı tüzel kişiler, bilgi kendileriyle veya faaliyet alanlarıyla ilgili olmak kaydıyla ve karşılıklılık ilkesi çerçevesinde yararlanır.",
+     "l": 2,
+     "k": "4982 m. 4"
+    },
+    {
+     "q": "Ayrı veya özel bir çalışma, araştırma, inceleme ya da analiz sonucunda oluşturulabilecek bir bilgi için yapılan başvuruya kurum ne yapabilir?",
+     "o": [
+      "Mutlaka bilgiyi hazırlamak zorundadır",
+      "Olumsuz cevap verebilir",
+      "Başvuruyu Kurula gönderir",
+      "Ücret almadan hazırlar",
+      "Başvuruyu mahkemeye gönderir"
+     ],
+     "a": 1,
+     "e": "4982 m. 7/2: Kurumlar ayrı veya özel bir çalışma, araştırma, inceleme ya da analiz neticesinde oluşturulabilecek türden bir bilgi için yapılan başvurulara olumsuz cevap verebilir.",
+     "l": 2,
+     "k": "4982 m. 7"
+    },
+    {
+     "q": "Kurumca daha önce yayımlanmış bir bilgi için yapılan bilgi edinme başvurusu hakkında hangisi doğrudur?",
+     "o": [
+      "Bilgi yeniden kopyalanıp verilir",
+      "Başvuruya konu olamaz; ne zaman ve nerede yayımlandığı başvurana bildirilir",
+      "Başvuru reddedilir ve gerekçe gösterilmez",
+      "Kurula gönderilir",
+      "Ücret iki katı alınır"
+     ],
+     "a": 1,
+     "e": "4982 m. 8: Yayımlanmış veya kamuya açıklanmış bilgi veya belgeler başvuruya konu olamaz; ancak ne şekilde, ne zaman ve nerede yayımlandığı başvurana bildirilir.",
+     "l": 1,
+     "k": "4982 m. 8"
+    },
+    {
+     "q": "İstenen belgede gizli bilgiler ile açıklanabilir bilgiler bir arada bulunuyor ve ayrılabiliyorsa ne yapılır?",
+     "o": [
+      "Belge hiç verilmez",
+      "Gizli kısımlar çıkarılarak belge verilir ve ayırma gerekçesi yazılı bildirilir",
+      "Belgenin tamamı verilir",
+      "Karar Kurula bırakılır",
+      "Başvurandan gizlilik taahhüdü alınarak tamamı verilir"
+     ],
+     "a": 1,
+     "e": "4982 m. 9: Gizli ve açıklanabilir bilgiler ayrılabiliyorsa gizli kısım çıkarılarak belge başvuranın bilgisine sunulur; ayırma gerekçesi yazılı olarak bildirilir.",
+     "l": 2,
+     "k": "4982 m. 9"
+    },
+    {
+     "q": "4982 sayılı Kanun’a göre kurumlar istenen bilgi veya belgeye erişimi kural olarak kaç iş günü içinde sağlar?",
+     "o": [
+      "7",
+      "10",
+      "15",
+      "30",
+      "60"
+     ],
+     "a": 2,
+     "e": "4982 m. 11: Kurumlar istenen bilgi veya belgeye erişimi 15 iş günü içinde sağlar; başka birimden temin veya başka kurumun görüşü gerekiyorsa süre 30 iş günüdür.",
+     "l": 1,
+     "k": "4982 m. 11"
+    },
+    {
+     "q": "Başvuru konusu bilginin başka bir kurumun görüşü alınarak verilmesi gerekiyorsa erişim süresi kaç iş günüdür?",
+     "o": [
+      "15",
+      "20",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "4982 m. 11: Başka birimden sağlanması, başka kurumun görüşünün alınması veya başvurunun birden fazla kurumu ilgilendirmesi hâlinde erişim 30 iş günü içinde sağlanır; uzatma ve gerekçesi 15 iş günlük süre içinde başvurana bildirilir.",
+     "l": 2,
+     "k": "4982 m. 11"
+    },
+    {
+     "q": "Erişim maliyeti başvuru sahibine bildirildikten sonra ücret kaç iş günü içinde ödenmezse başvuru sahibi talebinden vazgeçmiş sayılır?",
+     "o": [
+      "5",
+      "7",
+      "10",
+      "15",
+      "30"
+     ],
+     "a": 3,
+     "e": "4982 m. 11/2: Maliyet tutarının bildirilmesiyle süre kesilir; başvuru sahibi 15 iş günü içinde ücreti ödemezse talebinden vazgeçmiş sayılır.",
+     "l": 2,
+     "k": "4982 m. 11"
+    },
+    {
+     "q": "4982 sayılı Kanun’a göre bilgi edinme başvurusu reddedilen kişi Bilgi Edinme Değerlendirme Kuruluna kaç gün içinde itiraz edebilir?",
+     "o": [
+      "7",
+      "10",
+      "15",
+      "30",
+      "60"
+     ],
+     "a": 2,
+     "e": "4982 m. 13: Bilgi edinme istemi reddedilen başvuru sahibi yargı yoluna başvurmadan önce kararın tebliğinden itibaren 15 gün içinde Kurula itiraz edebilir; Kurul 30 iş günü içinde karar verir.",
+     "l": 1,
+     "k": "4982 m. 13"
+    },
+    {
+     "q": "Bilgi Edinme Değerlendirme Kuruluna yapılan itiraz, başvuru sahibinin idari yargıya başvurma süresini nasıl etkiler?",
+     "o": [
+      "Etkilemez",
+      "Süreyi durdurur",
+      "Süreyi yeniden başlatır",
+      "Dava hakkını düşürür",
+      "Süreyi iki katına çıkarır"
+     ],
+     "a": 1,
+     "e": "4982 m. 13/2: Kurula itiraz başvuru sahibinin idari yargıya başvurma süresini durdurur.",
+     "l": 2,
+     "k": "4982 m. 13"
+    },
+    {
+     "q": "Bilgi Edinme Değerlendirme Kurulu hakkında aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Dokuz üyeden oluşur",
+      "Üyeleri Cumhurbaşkanınca seçilir",
+      "Üyelerin görev süresi dört yıldır",
+      "Sekretaryası Adalet Bakanlığınca yürütülür",
+      "Üyeleri TBMM tarafından seçilir"
+     ],
+     "a": 4,
+     "e": "4982 m. 14: Kurul Cumhurbaşkanınca seçilen dokuz üyeden oluşur, görev süresi dört yıldır, sekretaryası Adalet Bakanlığınca yürütülür.",
+     "l": 2,
+     "k": "4982 m. 14"
+    },
+    {
+     "q": "Aşağıdaki bilgilerden hangisi 4982 sayılı Kanun’a göre kural olarak bilgi edinme hakkı kapsamındadır?",
+     "o": [
+      "Devlet sırrı niteliğindeki gizlilik dereceli belge",
+      "İstihbarat biriminin faaliyetine ilişkin belge",
+      "Kişinin çalışma hayatını ve meslek onurunu etkileyen istihbarat bilgisi",
+      "Ticari sır",
+      "Haberleşmenin gizliliğini ihlal eden bilgi"
+     ],
+     "a": 2,
+     "e": "4982 m. 18: İstihbarata ilişkin bilgi ve belgeler kapsam dışıdır; ancak kişilerin çalışma hayatını ve meslek onurunu etkileyecek nitelikte ise bilgi edinme hakkı kapsamındadır.",
+     "l": 3,
+     "k": "4982 m. 16, 18, 22, 23"
+    },
+    {
+     "q": "Açıklanması hâlinde suçluların kanuni yollarla yakalanıp kovuşturulmasını tehlikeye düşürecek bilgiler hakkında 4982 sayılı Kanun ne öngörür?",
+     "o": [
+      "Her durumda açıklanır",
+      "Bilgi edinme hakkı kapsamı dışındadır",
+      "Yalnız avukata verilir",
+      "Kurul izniyle açıklanır",
+      "Ücret karşılığı verilir"
+     ],
+     "a": 1,
+     "e": "4982 m. 20: Suç işlenmesine yol açacak, suçların önlenmesi ve soruşturulmasını veya suçluların yakalanıp kovuşturulmasını tehlikeye düşürecek bilgi ve belgeler kapsam dışındadır.",
+     "l": 1,
+     "k": "4982 m. 20"
+    },
+    {
+     "q": "Kamu yararının gerektirdiği hâllerde kişisel bilgi veya belgeler hangi şartla açıklanabilir?",
+     "o": [
+      "Hiçbir şart olmadan",
+      "İlgili kişiye en az yedi gün önceden haber verilerek yazılı rızası alınmak koşuluyla",
+      "Valinin onayıyla",
+      "Mahkeme kararıyla",
+      "Kişi öldükten sonra"
+     ],
+     "a": 1,
+     "e": "4982 m. 21/2: Kamu yararının gerektirdiği hâllerde kişisel bilgi veya belgeler ilgili kişiye en az yedi gün önceden haber verilerek yazılı rızası alınmak koşuluyla açıklanabilir.",
+     "l": 2,
+     "k": "4982 m. 21"
+    },
+    {
+     "q": "Kamuoyunu ilgilendirmeyen ve yalnız kurum personeline ilişkin kurum içi düzenlemeler hakkında hangisi doğrudur?",
+     "o": [
+      "Herkes isteyebilir",
+      "Bilgi edinme hakkının kapsamı dışındadır; düzenlemeden etkilenen çalışanların hakkı saklıdır",
+      "Yalnız basın isteyebilir",
+      "Kurula sorulmadan verilemez",
+      "Hiç kimse isteyemez"
+     ],
+     "a": 1,
+     "e": "4982 m. 25: Kamuoyunu ilgilendirmeyen ve yalnız kendi personeli ile kurum içi uygulamalarına ilişkin düzenlemeler kapsam dışıdır; ancak bu düzenlemeden etkilenen kurum çalışanlarının bilgi edinme hakları saklıdır.",
+     "l": 2,
+     "k": "4982 m. 25"
+    },
+    {
+     "q": "4982 sayılı Kanun’a göre aşağıdakilerden hangisi bilgi edinme başvurusuna konu olamaz?",
+     "o": [
+      "Bir ihalenin sonucu",
+      "Kurumun bütçe harcaması",
+      "Tavsiye ve mütalaa talebi",
+      "Kurumun yıllık faaliyet verisi",
+      "Kişinin kendi sınav sonucu"
+     ],
+     "a": 2,
+     "e": "4982 m. 27: Tavsiye ve mütalaa talepleri Kanun kapsamı dışındadır; kurumdan görüş veya hukuki yorum istemek bilgi edinme başvurusu sayılmaz.",
+     "l": 2,
+     "k": "4982 m. 27"
+    },
+    {
+     "q": "Bilgi edinme başvurusunu kusurlu olarak cevapsız bırakan kamu görevlisi hakkında 4982 sayılı Kanun ne öngörür?",
+     "o": [
+      "Hiçbir yaptırım yoktur",
+      "Tabi olduğu mevzuattaki disiplin cezaları uygulanır; ceza kovuşturması saklıdır",
+      "Yalnız idari para cezası verilir",
+      "Görevden alınır",
+      "Kurul hapis cezası verir"
+     ],
+     "a": 1,
+     "e": "4982 m. 29: Kanun’un uygulanmasında ihmali, kusuru veya kastı bulunan memur ve kamu görevlilerine tabi oldukları mevzuattaki disiplin cezaları uygulanır; ceza kovuşturması saklıdır.",
+     "l": 2,
+     "k": "4982 m. 29"
+    },
+    {
+     "q": "Kurum ve kuruluşlar bilgi edinme başvurularına ilişkin yıllık raporlarını Bilgi Edinme Değerlendirme Kuruluna ne zamana kadar gönderir?",
+     "o": [
+      "Ocak sonu",
+      "Şubat sonu",
+      "Mart sonu",
+      "Nisan sonu",
+      "Haziran sonu"
+     ],
+     "a": 1,
+     "e": "4982 m. 30: Kurumlar bir önceki yıla ait raporlarını her yıl Şubat ayının sonuna kadar Kurula gönderir; Kurul genel raporu Nisan sonuna kadar TBMM’ye iletir.",
+     "l": 2,
+     "k": "4982 m. 30"
+    },
+    {
+     "q": "4982 sayılı Kanun kapsamında erişilen bilgi ve belgeler hakkında hangisi yasaktır?",
+     "o": [
+      "Bilimsel çalışmada kullanmak",
+      "Ticari amaçla çoğaltmak ve kullanmak",
+      "Mahkemeye sunmak",
+      "Avukata göstermek",
+      "Kişisel arşivde saklamak"
+     ],
+     "a": 1,
+     "e": "4982 m. 29/2: Bu Kanunla erişilen bilgi ve belgeler ticari amaçla çoğaltılamaz ve kullanılamaz.",
+     "l": 1,
+     "k": "4982 m. 29"
+    }
+   ]
   }
  ]
 }
