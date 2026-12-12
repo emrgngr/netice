@@ -1017,7 +1017,8 @@ class _Chip extends StatelessWidget {
         decoration: BoxDecoration(color: selected ? c.em : c.bg2, borderRadius: BorderRadius.circular(20), border: Border.all(color: selected ? c.em : c.line)),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
           if (selected) ...[const Icon(Icons.check_rounded, size: 16, color: Colors.white), const SizedBox(width: 4)],
-          Text(label, style: TextStyle(fontWeight: FontWeight.w700, color: selected ? Colors.white : c.ink, fontSize: 13)),
+          // Uzun çeviriler (ör. Rusça) dar ekranda taşmasın: satır kırılır.
+          Flexible(child: Text(label, softWrap: true, style: TextStyle(fontWeight: FontWeight.w700, color: selected ? Colors.white : c.ink, fontSize: 13))),
         ]),
       ),
     );
