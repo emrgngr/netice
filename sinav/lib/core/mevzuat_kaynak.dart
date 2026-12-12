@@ -92,7 +92,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'il_idaresi', ad: 'İl İdaresi Kanunu', kisa: 'İl İdaresi K.', no: 5442, tur: 1, tertip: 3, mid: '104572', metinTarihi: '2026-12-12', rg: '1949-06-18', konular: ['km_il_idaresi']),
   Kanun(id: 'kolluk_gozetim', ad: 'Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun', kisa: 'Kolluk Gözetim K.', no: 6713, tur: 1, tertip: 5, mid: '104411', metinTarihi: '2026-12-12', rg: '2016-05-20', konular: ['km_kolluk_gozetim']),
   Kanun(id: 'polis_akademisi', ad: 'Polis Yüksek Öğretim Kanunu', kisa: 'Polis Yüksek Öğretim K.', no: 4652, tur: 1, tertip: 5, mid: '103117', metinTarihi: '2026-12-12', konular: ['km_polis_akademisi']),
-  Kanun(id: 'jsga', ad: 'Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği', kisa: 'JSGA Eğitim Yön.', no: 23993, tur: 7, tertip: 5, mid: '106292', metinTarihi: '2026-12-12', rg: '2017-10-18', konular: []),
+  Kanun(id: 'jsga', ad: 'Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği', kisa: 'JSGA Eğitim Yön.', no: 23993, tur: 7, tertip: 5, mid: '106292', metinTarihi: '2026-12-12', rg: '2017-10-18', konular: ['km_jsga']),
   Kanun(id: 'koy_kanunu', ad: 'Köy Kanunu', kisa: 'Köy K.', no: 442, tur: 1, tertip: 3, mid: '103115', metinTarihi: '2026-12-12', rg: '1924-04-07', konular: []),
   Kanun(id: 'cocuk_koruma', ad: 'Çocuk Koruma Kanunu', kisa: 'Çocuk Koruma K.', no: 5395, tur: 1, tertip: 5, mid: '103904', metinTarihi: '2026-12-12', konular: ['km_cocuk_koruma']),
   Kanun(id: '6284', ad: 'Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun', kisa: '6284 s. K.', no: 6284, tur: 1, tertip: 5, mid: '104228', metinTarihi: '2026-12-12', rg: '2012-03-20', konular: ['km_6284']),
