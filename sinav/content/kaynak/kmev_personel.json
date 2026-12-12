@@ -1587,6 +1587,467 @@
      "k": "4982 m. 29"
     }
    ]
+  },
+  {
+   "id": "km_etik",
+   "title": "Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği",
+   "minutes": 6,
+   "kaynak": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik (RG 13.04.2005/25785); dayanak 5176 sayılı Kanun",
+   "summary": [
+    [
+     "Amaç, kapsam ve dayanak (m. 1–4)",
+     "Yönetmelik, 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun’a dayanır. Kamuda etik kültürünü yerleştirmeyi, kamu görevlilerinin uyacağı etik davranış ilkelerini belirlemeyi ve Kurula başvuru usulünü düzenlemeyi amaçlar. Kapsama genel ve katma bütçeli idareler, KİT’ler, döner sermayeli kuruluşlar, mahallî idareler ve diğer kamu kurumlarında çalışan tüm personel girer; Emniyet ve Jandarma personeli de kapsamdadır. Cumhurbaşkanı, TBMM üyeleri, Bakanlar, Türk Silahlı Kuvvetleri, yargı mensupları ve üniversiteler kapsam dışıdır."
+    ],
+    [
+     "Etik davranış ilkeleri (m. 5–22)",
+     "Kamu hizmeti ve halka hizmet bilinci, hizmet standartlarına uyma, amaç ve misyona bağlılık, dürüstlük ve tarafsızlık, saygınlık ve güven, nezaket ve saygı, yetkili makamlara bildirim, çıkar çatışmasından kaçınma, görev ve yetkiyi menfaat için kullanmama, hediye alma yasağı, kamu mallarını amacı dışında kullanmama, savurganlıktan kaçınma, gerçek dışı beyan vermeme, bilgi verme-saydamlık-katılımcılık, yöneticilerin hesap verme sorumluluğu, eski kamu görevlilerine ayrıcalık tanımama ve mal bildirimi ilkeleri sayılır."
+    ],
+    [
+     "Hediye yasağı (m. 15)",
+     "Görevi etkileyen ya da etkileme ihtimali bulunan her türlü eşya ve menfaat hediyedir. Temel ilke hediye almamak ve görev sebebiyle çıkar sağlamamaktır. Kitap, dergi, takvim; halka açık yarışmada kazanılan ödül; herkese açık etkinlikte verilen hatıra; sembolik tanıtım ürünleri; piyasa koşullarındaki banka kredisi ve demirbaşa kaydedilip kamuoyuna açıklanan kuruma katkı niteliğindeki hediyeler yasak dışıdır. İş ilişkisi olanlardan karşılama-veda hediyesi, burs, seyahat, ücretsiz konaklama, hediye çeki; hizmetten yararlananların verdiği eşya, giysi, takı, gıda; piyasa dışı bedelli alım-satım ve iş ilişkisi olanlardan borç yasaktır."
+    ],
+    [
+     "Uygulama: etik sözleşme ve etik komisyonu (m. 23–30)",
+     "Kamu görevlileri bir ay içinde Ek-1 Etik Sözleşmesini imzalar; belge özlük dosyasına konur. Sicil amirleri personeli etik ilkelere uygunluk yönünden de değerlendirir. Kurumun üst yöneticisi kurum içinden en az üç kişilik etik komisyonu kurar; üyelerin bilgileri üç ay içinde Kurula bildirilir. Kurul inceleme ve araştırmasını en geç üç ayda sonuçlandırır."
+    ],
+    [
+     "Başvuru ve karar (m. 31–40)",
+     "Medeni hakları kullanma ehliyetine sahip vatandaşlar ve Türkiye’de oturan yabancılar, menfaatleri etkilenmese de başvurabilir. Başvuru yazılı dilekçe, e-posta veya tutanağa geçirilen sözlü başvuruyla yapılır. Genel müdür ve üstü görevliler için Kurul Başkanlığına, diğerleri için kurum yetkili disiplin kuruluna başvurulur. Yargıdaki uyuşmazlıklar için başvuru yapılamaz. Savunma süresi 10 gündür; Kurul üye tam sayısının salt çoğunluğuyla karar verir. İhlal kararları Resmî Gazete’de yayımlanır; disiplin kurulu kararları kamuoyuna duyurulmaz. Davranışın oluştuğu tarihi izleyen günden başlayarak iki yıl içinde yapılmayan başvurular incelenmez."
+    ]
+   ],
+   "mustKnow": [
+    "Dayanak: 5176 sayılı Kanun; TSK, yargı, üniversiteler, Cumhurbaşkanı, TBMM üyeleri kapsam dışı (m. 2–3).",
+    "Emniyet ve jandarma personeli kapsamdadır (TSK değildir).",
+    "Etik sözleşme bir ay içinde imzalanır, özlük dosyasına konur (m. 23).",
+    "Etik komisyonu: üst yönetici kurar, en az üç kişi, bilgileri üç ayda Kurula (m. 29).",
+    "Yasadışı istek veya eylem öğrenilince yetkili makama bildirilir; ihbarcının kimliği gizli tutulur (m. 12).",
+    "Çıkar çatışması fark edilir edilmez üstlere bildirilir (m. 13).",
+    "Genel müdür ve üstü: hediye listesi her yıl Ocak sonuna kadar Kurula (m. 15).",
+    "Başvuru: dilekçe, e-posta, tutanaklı sözlü; menfaat şartı yok (m. 31–32).",
+    "Savunma 10 gün; Kurul incelemesi en geç üç ay; salt çoğunluk (m. 35).",
+    "Başvuru süresi: davranıştan itibaren iki yıl (m. 40)."
+   ],
+   "haps": [
+    {
+     "f": "Kapsam dışı 6",
+     "b": "Cumhurbaşkanı, TBMM üyeleri, Bakanlar, TSK, yargı mensupları, üniversiteler etik yönetmeliği kapsamında değildir.",
+     "hot": true
+    },
+    {
+     "f": "1 ay – 3 kişi – 3 ay",
+     "b": "Etik sözleşme 1 ayda imzalanır; komisyon en az 3 kişi; Kurul incelemesi en geç 3 ay.",
+     "hot": true
+    },
+    {
+     "f": "Kitap serbest, hediye çeki yasak",
+     "b": "Kitap, takvim, sembolik tanıtım ürünü serbest; iş ilişkisi olandan hediye çeki, burs, konaklama yasak.",
+     "hot": true
+    },
+    {
+     "f": "2 yıl",
+     "b": "Etik ihlal başvurusu davranışın oluştuğu tarihi izleyen günden itibaren 2 yıl içinde yapılır.",
+     "hot": false
+    },
+    {
+     "f": "Ocak sonu",
+     "b": "Genel müdür ve üstü, bir önceki yıl aldığı hediyelerin listesini her yıl Ocak sonuna kadar Kurula bildirir.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği hangi kanuna dayanılarak çıkarılmıştır?",
+     "o": [
+      "657 sayılı Devlet Memurları Kanunu",
+      "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun",
+      "3628 sayılı Mal Bildirimi Kanunu",
+      "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+      "7068 sayılı Kanun"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 3: dayanak 5176 sayılı Kanun’un 3 ve 7. maddeleridir.",
+     "l": 1,
+     "k": "Etik Yön. m. 3"
+    },
+    {
+     "q": "Etik Davranış İlkeleri Yönetmeliği aşağıdakilerden hangisine uygulanmaz?",
+     "o": [
+      "Emniyet Genel Müdürlüğü personeli",
+      "Jandarma Genel Komutanlığı personeli",
+      "Türk Silahlı Kuvvetleri",
+      "Valiler",
+      "Belediye personeli"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 2/2: Cumhurbaşkanı, TBMM üyeleri, Bakanlar, Türk Silahlı Kuvvetleri, yargı mensupları ve üniversiteler hakkında Yönetmelik uygulanmaz. Emniyet ve jandarma personeli kapsamdadır.",
+     "l": 2,
+     "k": "Etik Yön. m. 2"
+    },
+    {
+     "q": "Yönetmeliğe göre aşağıdakilerden hangisi kapsam dışında kalanlardan biri değildir?",
+     "o": [
+      "Yargı mensupları",
+      "Üniversiteler",
+      "TBMM üyeleri",
+      "Kaymakamlar",
+      "Cumhurbaşkanı"
+     ],
+     "a": 3,
+     "e": "Kaymakamlar kapsamdadır; hatta Ek-2 listesinde genel müdür eşiti sayılarak Kurulun yetki alanına girerler. Diğerleri m. 2/2 uyarınca kapsam dışıdır.",
+     "l": 2,
+     "k": "Etik Yön. m. 2, Ek-2"
+    },
+    {
+     "q": "Etik Sözleşmesi kamu görevlilerince hangi süre içinde imzalanır?",
+     "o": [
+      "On beş gün",
+      "Bir ay",
+      "Üç ay",
+      "Altı ay",
+      "Bir yıl"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 23/2: kamu görevlileri bir ay içinde Ek-1’deki Etik Sözleşmesini imzalar; belge özlük dosyasına konur.",
+     "l": 1,
+     "k": "Etik Yön. m. 23"
+    },
+    {
+     "q": "İmzalanan Etik Sözleşmesi nerede saklanır?",
+     "o": [
+      "Kurul arşivinde",
+      "Personelin özlük dosyasında",
+      "Valilikte",
+      "Noterde",
+      "Sayıştayda"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 23/2: Etik Sözleşmesi personelin özlük dosyasına konur.",
+     "l": 1,
+     "k": "Etik Yön. m. 23"
+    },
+    {
+     "q": "Kurumlarda oluşturulan etik komisyonu ile ilgili hangisi doğrudur?",
+     "o": [
+      "Kurul tarafından atanır",
+      "Üst yönetici kurum içinden en az üç kişiyle oluşturur",
+      "En az beş kişidir",
+      "Kurum dışından üye alınması zorunludur",
+      "Disiplin cezası verir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 29: etik komisyonu kurum veya kuruluşun üst yöneticisi tarafından kurum içinden en az üç kişiden oluşturulur; tavsiye ve yönlendirme görevi vardır.",
+     "l": 2,
+     "k": "Etik Yön. m. 29"
+    },
+    {
+     "q": "Etik komisyonu üyelerinin özgeçmiş ve iletişim bilgileri hangi süre içinde Kurula bildirilir?",
+     "o": [
+      "Bir ay",
+      "İki ay",
+      "Üç ay",
+      "Altı ay",
+      "Bir yıl"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 29/2: etik komisyonu üyelerinin bilgileri üç ay içinde Kurula bildirilir.",
+     "l": 2,
+     "k": "Etik Yön. m. 29"
+    },
+    {
+     "q": "Kamu görevlisi, kendisinden yasadışı bir işlem yapması istendiğinde ne yapmalıdır?",
+     "o": [
+      "Talebi yerine getirip sonra bildirmelidir",
+      "Durumu yetkili makamlara bildirmelidir",
+      "Basına açıklamalıdır",
+      "Sessiz kalmalıdır",
+      "İstifa etmelidir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 12: etik ilkelerle bağdaşmayan veya yasadışı iş ve eylem talep edilmesi hâlinde kamu görevlisi durumu yetkili makamlara bildirir; amirler ihbarcının kimliğini gizli tutar.",
+     "l": 1,
+     "k": "Etik Yön. m. 12"
+    },
+    {
+     "q": "Yönetmeliğe göre ihbarda bulunan kamu görevlisi için amirlerin yükümlülüğü nedir?",
+     "o": [
+      "İhbarcının adını duyurmak",
+      "İhbarcının kimliğini gizli tutmak ve zarar görmemesi için tedbir almak",
+      "İhbarcıyı başka yere atamak",
+      "İhbarcıdan teminat istemek",
+      "İhbarı Kurula sormadan reddetmek"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 12/2: kurum amirleri ihbarda bulunan kamu görevlilerinin kimliğini gizli tutar ve onlara zarar gelmemesi için gerekli tedbirleri alır.",
+     "l": 2,
+     "k": "Etik Yön. m. 12"
+    },
+    {
+     "q": "Çıkar çatışması fark edildiğinde kamu görevlisinin yapması gereken nedir?",
+     "o": [
+      "Görevine devam etmek",
+      "Durumu farkına varır varmaz üstlerine bildirmek",
+      "Kurula dava açmak",
+      "Yalnız yıl sonunda beyan etmek",
+      "Yakınlarına bildirmek"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 13/2: kamu görevlisi çıkar çatışmasının farkına varır varmaz durumu üstlerine bildirir ve kapsamdaki menfaatlerden kendini uzak tutar.",
+     "l": 2,
+     "k": "Etik Yön. m. 13"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi hediye alma yasağı kapsamı dışındadır?",
+     "o": [
+      "İş ilişkisi olan firmadan hediye çeki",
+      "Hizmetten yararlanan vatandaşın verdiği gıda",
+      "Herkese açık sempozyumda verilen hatıra niteliğindeki hediye",
+      "İş ilişkisi olandan ücretsiz konaklama",
+      "Piyasa fiyatının çok altında araç satın alma"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 15/6-d: herkese açık konferans, sempozyum ve benzeri etkinliklerde verilen hatıra niteliğindeki hediyeler yasak dışıdır. Diğerleri m. 15/7 uyarınca yasaktır.",
+     "l": 2,
+     "k": "Etik Yön. m. 15"
+    },
+    {
+     "q": "Bir trafik polisine, işlemini yaptırdığı vatandaşın teşekkür için getirdiği kutu tatlı hakkında hangisi doğrudur?",
+     "o": [
+      "Değeri düşük olduğu için alınabilir",
+      "Hizmetten yararlananların verdiği gıda türü hediye yasak kapsamındadır",
+      "Bayramda alınabilir",
+      "Amirin izniyle alınabilir",
+      "Kurula bildirilerek alınabilir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 15/7-c: hizmetten yararlananların vereceği her türlü eşya, giysi, takı veya gıda türü hediyeler yasak kapsamındadır; değerin düşük olması sonucu değiştirmez.",
+     "l": 2,
+     "k": "Etik Yön. m. 15"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi hediye yasağı kapsamında değildir?",
+     "o": [
+      "Kitap ve takvim",
+      "Burs",
+      "Seyahat",
+      "Hediye çeki",
+      "İş ilişkisi olandan borç"
+     ],
+     "a": 0,
+     "e": "Yönetmelik m. 15/6-b: kitap, dergi, makale, kaset, takvim, cd ve benzerleri yasak dışıdır. Burs, seyahat, hediye çeki ve iş ilişkisi olandan borç yasak kapsamındadır.",
+     "l": 1,
+     "k": "Etik Yön. m. 15"
+    },
+    {
+     "q": "Kuruma yapılan bağış niteliğindeki bir hediyenin yasak dışında kalması için hangisi şart değildir?",
+     "o": [
+      "Kamu hizmetine tahsis edilmesi",
+      "Demirbaş listesine kaydedilmesi",
+      "Kamuoyuna açıklanması",
+      "Hizmetin hukuka uygun yürütülmesini etkilememesi",
+      "Kurulun önceden onay vermesi"
+     ],
+     "a": 4,
+     "e": "Yönetmelik m. 15/6-a kamu hizmetine tahsis, demirbaşa kayıt, kamuoyuna açıklama ve hizmeti etkilememe şartlarını arar; Kurulun önceden onayı aranmaz. Makam aracı ve belli bir görevlinin hizmetine tahsis edilen hediyeler bu istisnadan yararlanamaz.",
+     "l": 3,
+     "k": "Etik Yön. m. 15"
+    },
+    {
+     "q": "Genel müdür ve üstü görevliler, bir önceki yılda aldıkları hediyelerin listesini ne zamana kadar Kurula bildirir?",
+     "o": [
+      "Her yıl Ocak ayı sonuna kadar",
+      "Her yıl Mart sonuna kadar",
+      "Her yıl Haziran sonuna kadar",
+      "Her yıl Aralık sonuna kadar",
+      "Yalnız istenirse"
+     ],
+     "a": 0,
+     "e": "Yönetmelik m. 15/son: en az genel müdür, eşiti ve üstü görevliler listeyi uyarı beklemeksizin her yıl Ocak ayı sonuna kadar Kurula bildirir.",
+     "l": 2,
+     "k": "Etik Yön. m. 15"
+    },
+    {
+     "q": "Kamu görevlilerinin kamu kaynaklarıyla çelenk veya çiçek gönderebileceği durum hangisidir?",
+     "o": [
+      "Hiçbir zaman",
+      "Resmî gün, tören ve bayramlarda",
+      "Amirin doğum gününde",
+      "Emeklilik törenlerinde her zaman",
+      "Seçim dönemlerinde"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 15/4: kamu görevlileri resmî gün, tören ve bayramlar dışında hiçbir gerçek veya tüzel kişiye çelenk veya çiçek gönderemez.",
+     "l": 2,
+     "k": "Etik Yön. m. 15"
+    },
+    {
+     "q": "Bir emniyet amirinin hizmet aracını hafta sonu ailesiyle tatile gitmek için kullanması hangi ilkeye aykırıdır?",
+     "o": [
+      "Bilgi verme",
+      "Kamu malları ve kaynaklarının kullanımı",
+      "Nezaket ve saygı",
+      "Hizmet standartlarına uyma",
+      "Eski kamu görevlileriyle ilişkiler"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 16: kamu bina ve taşıtları ile diğer kamu malları kamusal amaçlar ve hizmet gerekleri dışında kullanılamaz ve kullandırılamaz.",
+     "l": 1,
+     "k": "Etik Yön. m. 16"
+    },
+    {
+     "q": "Görevden ayrılan kamu görevlisine daha önce çalıştığı kurumdan hangisi verilemez?",
+     "o": [
+      "Emekli ikramiyesi",
+      "Yüklenicilik, komisyonculuk, temsilcilik veya bilirkişilik işi",
+      "Hizmet belgesi",
+      "Teşekkür belgesi",
+      "Kimlik kartı"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 21/2: kamu görevinden ayrılanlara, ilgili kanunlardaki hükümler ve süreler saklı kalmak kaydıyla, eski kurumlarından yüklenicilik, komisyonculuk, temsilcilik, bilirkişilik, aracılık veya benzeri iş verilemez.",
+     "l": 2,
+     "k": "Etik Yön. m. 21"
+    },
+    {
+     "q": "Etik ilke ihlali başvurusu hangi yollarla yapılabilir?",
+     "o": [
+      "Yalnız noter aracılığıyla",
+      "Yazılı dilekçe, elektronik posta ve tutanağa geçirilen sözlü başvuru",
+      "Yalnız e-Devlet",
+      "Yalnız telefonla",
+      "Yalnız avukat aracılığıyla"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 32: başvurular yazılı dilekçe, elektronik posta ve tutanağa geçirilen sözlü başvuru yollarıyla yapılır.",
+     "l": 1,
+     "k": "Etik Yön. m. 32"
+    },
+    {
+     "q": "Etik Kurula başvuru için hangisi aranmaz?",
+     "o": [
+      "Medeni hakları kullanma ehliyeti",
+      "Başvuranın kimliğinin belli olması",
+      "Başvuranın menfaatinin etkilenmiş olması",
+      "Somut iddia",
+      "Ad, soyad ve adres"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 31/1: başvuruda bulunabilmek için başvuranın menfaatinin etkilenmesi koşulu aranmaz.",
+     "l": 2,
+     "k": "Etik Yön. m. 31"
+    },
+    {
+     "q": "Bir ilçe emniyet müdürü hakkındaki etik ihlal başvurusu nereye yapılır?",
+     "o": [
+      "Kamu Görevlileri Etik Kurulu Başkanlığına",
+      "Kurum yetkili disiplin kuruluna yöneltilmek üzere kurum amirliğine",
+      "Cumhuriyet başsavcılığına",
+      "Danıştaya",
+      "Kamu Denetçiliği Kurumuna"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 33: genel müdür ve Ek-2 listesindeki üst düzey görevliler için Kurul Başkanlığına, diğer görevliler için kurum yetkili disiplin kurullarına yöneltilmek üzere kurum amirliğine başvurulur. İlçe emniyet müdürü Ek-2’de yer almaz.",
+     "l": 3,
+     "k": "Etik Yön. m. 33"
+    },
+    {
+     "q": "Etik Kurul incelemesinde şikâyet edilen kamu görevlisinin savunma süresi kaç gündür?",
+     "o": [
+      "5",
+      "7",
+      "10",
+      "15",
+      "30"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 35/e: savunma süresi istem yazısının bildirildiği tarihi izleyen günden itibaren 10 gündür.",
+     "l": 2,
+     "k": "Etik Yön. m. 35"
+    },
+    {
+     "q": "Kamu Görevlileri Etik Kurulu başvuru üzerine incelemesini en geç ne kadar sürede bitirir?",
+     "o": [
+      "Bir ay",
+      "İki ay",
+      "Üç ay",
+      "Altı ay",
+      "Bir yıl"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 35/g: Kurul incelemesini en geç üç aylık süre içinde bitirir ve üye tam sayısının salt çoğunluğuyla karar verir.",
+     "l": 2,
+     "k": "Etik Yön. m. 35"
+    },
+    {
+     "q": "Etik ilkelere aykırı davranış hakkında başvuru, davranışın oluştuğu tarihi izleyen günden başlayarak en geç ne kadar içinde yapılmalıdır?",
+     "o": [
+      "Altı ay",
+      "Bir yıl",
+      "İki yıl",
+      "Üç yıl",
+      "Beş yıl"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 40: oluştuğu tarihi izleyen günden başlayarak iki yıl içinde yapılmayan başvurular incelenmez.",
+     "l": 2,
+     "k": "Etik Yön. m. 40"
+    },
+    {
+     "q": "Yetkili disiplin kurullarının etik ilke ihlaline ilişkin kararları hakkında hangisi doğrudur?",
+     "o": [
+      "Resmî Gazete’de yayımlanır",
+      "Kamuoyuna duyurulmaz; kurum yetkilisine, ilgili görevliye ve başvurana bildirilir",
+      "Yalnız basına bildirilir",
+      "TBMM’ye sunulur",
+      "Gizli tutulur, kimseye bildirilmez"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 38/2: disiplin kurullarının kararları ilgili kurum yetkilisine, hakkında başvuru yapılan kamu görevlisine ve başvuru sahibine bildirilir; kamuoyuna duyurulmaz.",
+     "l": 3,
+     "k": "Etik Yön. m. 38"
+    },
+    {
+     "q": "Kurulun etik ihlal tespit eden kararı hakkında hangisi doğrudur?",
+     "o": [
+      "Kararlar kesindir, yargı yolu kapalıdır",
+      "Resmî Gazete aracılığıyla kamuoyuna duyurulur ve kararlara karşı idari yargı yolu açıktır",
+      "Yalnız ilgiliye bildirilir",
+      "Disiplin cezası yerine geçer",
+      "Ceza mahkemesine gönderilir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 39: ihlal tespit eden Kurul kararları Resmî Gazete aracılığıyla kamuoyuna duyurulur; kararlara karşı idari yargı yolu açıktır.",
+     "l": 3,
+     "k": "Etik Yön. m. 39"
+    },
+    {
+     "q": "Yargı organlarınca incelenmekte olan bir uyuşmazlık hakkında Etik Kurula başvuru yapılırsa ne olur?",
+     "o": [
+      "Kurul öncelikle inceler",
+      "Başvuru yapılamaz; inceleme sırasında yargıya gidildiği anlaşılırsa işlem durdurulur",
+      "Kurul yargıyı bağlayan karar verir",
+      "Başvuru Danıştaya gönderilir",
+      "Kurul yargılamayı durdurur"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 31/3: yargı organlarınca incelenmekte olan veya karara bağlanmış uyuşmazlıklar hakkında başvuru yapılamaz; inceleme sırasında yargı yoluna gidildiği anlaşılan başvuruların işlemi durdurulur.",
+     "l": 2,
+     "k": "Etik Yön. m. 31"
+    },
+    {
+     "q": "Kamu görevlisinin seçim kampanyasında kurum kaynaklarını kullanması hakkında hangisi doğrudur?",
+     "o": [
+      "Mesai dışında serbesttir",
+      "Doğrudan veya dolaylı olarak kullanamaz ve kullandıramaz",
+      "Amir izniyle kullanabilir",
+      "Yalnız taşıtları kullanabilir",
+      "Yalnız yerel seçimlerde yasaktır"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 14/son: kamu görevlileri seçim kampanyalarında görev yaptığı kurumun kaynaklarını doğrudan veya dolaylı olarak kullanamaz ve kullandıramaz.",
+     "l": 1,
+     "k": "Etik Yön. m. 14"
+    }
+   ]
   }
  ]
 }
