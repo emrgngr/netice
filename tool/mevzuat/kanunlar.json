@@ -42,7 +42,7 @@
   {"id": "silah", "ad": "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun", "kisa": "6136 s. K.", "no": 6136, "tur": 1, "tertip": 3, "konular": ["km_silah"], "mid": "103126", "metin_tarihi": "2026-12-12"},
   {"id": "ohal", "ad": "Olağanüstü Hal Kanunu", "kisa": "OHAL K.", "no": 2935, "tur": 1, "tertip": 5, "konular": ["km_ohal"], "mid": "102919", "metin_tarihi": "2026-12-12", "rg": "1983-10-27"},
   {"id": "sporda_siddet", "ad": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanun", "kisa": "6222 s. K.", "no": 6222, "tur": 1, "tertip": 5, "konular": ["km_sporda_siddet"], "mid": "103798", "metin_tarihi": "2026-12-12", "rg": "2011-04-14"},
-  {"id": "zilyetlik", "ad": "Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun", "kisa": "3091 s. K.", "no": 3091, "tur": 1, "tertip": 5, "konular": [], "mid": "104801", "metin_tarihi": "2026-12-12", "rg": "1984-12-15"},
+  {"id": "zilyetlik", "ad": "Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun", "kisa": "3091 s. K.", "no": 3091, "tur": 1, "tertip": 5, "konular": ["km_zilyetlik"], "mid": "104801", "metin_tarihi": "2026-12-12", "rg": "1984-12-15"},
   {"id": "kimlik_bildirme", "ad": "Kimlik Bildirme Kanunu", "kisa": "Kimlik Bildirme K.", "no": 1774, "tur": 1, "tertip": 5, "konular": [], "mid": "104580", "metin_tarihi": "2026-12-12"},
   {"id": "nufus", "ad": "Nüfus Hizmetleri Kanunu", "kisa": "Nüfus Hizmetleri K.", "no": 5490, "tur": 1, "tertip": 5, "konular": [], "mid": "103829", "metin_tarihi": "2026-12-12", "rg": "2006-04-29"},
   {"id": "dernekler", "ad": "Dernekler Kanunu", "kisa": "Dernekler K.", "no": 5253, "tur": 1, "tertip": 5, "konular": [], "mid": "103163", "metin_tarihi": "2026-12-12"},
