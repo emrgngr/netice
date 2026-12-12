@@ -1,0 +1,2277 @@
+{
+ "id": "kmev_teskilat",
+ "name": "Kolluk Mevzuatı: Teşkilat ve Yetki",
+ "color": "0xFF1E3A8A",
+ "topics": [
+  {
+   "id": "km_pvsk",
+   "title": "Polis Vazife ve Salahiyet Kanunu (2559)",
+   "minutes": 14,
+   "kaynak": "2559 sayılı Polis Vazife ve Salahiyet Kanunu",
+   "summary": [
+    [
+     "Genel görev (m. 1, 4)",
+     "Polis kamu asayişini, kişi ve mülkiyet güvenliğini ve konut dokunulmazlığını korur; yardıma muhtaç çocuk, engelli ve güçsüzlere yardım eder. Polis hiçbir suretle görevinden başka bir işte kullanılamaz."
+    ],
+    [
+     "Önleyici ve adli görev (m. 2)",
+     "Polisin genel emniyet görevleri iki kısımdır: (A) mevzuata ve kamu düzenine aykırı hareketlerin işlenmesinden önce önünü almak (önleyici/idari), (B) işlenmiş suç hakkında ceza muhakemesi mevzuatındaki görevleri yapmak (adli)."
+    ],
+    [
+     "Amirin emri (m. 2)",
+     "Mevzuata aykırı görülen emir yerine getirilmez ve aykırılık bildirilir; amir yazılı olarak ısrar ederse emir yapılır, sorumluluk emri verene aittir. Konusu suç olan emir hiçbir şekilde yerine getirilmez. Can, mal güvenliği, kaçan sanık, kanunsuz toplantı, afet gibi hallerde sözlü emir derhal yapılır, yazılı istenemez."
+    ],
+    [
+     "Durdurma ve kimlik sorma (m. 4/A)",
+     "Dört amaçla durdurma yapılabilir; tecrübe ve izlenime dayanan makul sebep şarttır, keyfî ve sürekli durdurma yasaktır. Polis önce kimliğini gösterir, sonra kimlik sorar. Kimliği belirlenemeyen kişi için derhal savcıya bilgi verilir; gözaltı ve tutuklama CMK'ya göre yapılır."
+    ],
+    [
+     "Parmak izi (m. 5)",
+     "Gönüllüler, ruhsat-ehliyet-pasaport başvuranlar, kolluk ve özel güvenlik görevlileri, vatandaşlık başvuranlar, sığınmacılar ve gözaltındakilerin parmak izi alınır. Alınma sebebi kaydedilmez; kayıtlar ölümden 10, kayıttan 80 yıl sonra silinir."
+    ],
+    [
+     "Umuma açık yerler (m. 6–8, 12)",
+     "Ruhsatı kolluk görüşüyle belediye veya il özel idaresi verir (görüş 7 gün, ruhsat 1 ay). Kesin delil halinde mülki amir 30 günü geçmemek üzere faaliyetten men eder; bir yılda üç menden sonra tekrarında ruhsat 5 iş gününde iptal edilir. 18 yaş altı içkili yerlere veliyle bile giremez."
+    ],
+    [
+     "Önleme araması (m. 9)",
+     "Sulh ceza hâkiminin kararı ya da gecikmesinde sakınca bulunan hallerde mülki amirin yazılı emriyle yapılır. Konut, yerleşim yeri ve kamuya açık olmayan işyerlerinde yapılamaz. Miting, maç, konser gibi hallerde gecikmede sakınca var sayılır."
+    ],
+    [
+     "Yakalama (m. 13, 13/A)",
+     "Suçüstü şüpheliler, kararı olanlar, rezalet çıkaran sarhoşlar, kaçak girenler, direnenler ve başkalarının can güvenliğini tehlikeye düşürenler yakalanabilir. Sebep derhal bildirilir; zorla yakalananlara tabip raporu alınır. Kayıp çocuk için iletişim tedbiri 1 ay + 1 ay; mahkeme 24 saatte onaylar."
+    ],
+    [
+     "Zor ve silah (m. 16)",
+     "Zor kademelidir: bedenî kuvvet, maddî güç, silah. Toplu müdahalede araç ve derece amirce belirlenir. Silah: meşru savunma, kırılamayan direniş, yakalama (dur → uyarı ateşi → yakalamaya yönelik ateş) ve molotof-patlayıcı saldırıları."
+    ]
+   ],
+   "mustKnow": [
+    "Önleyici görevde mülki amir, adli görevde Cumhuriyet savcısı yetkilidir.",
+    "Konusu suç olan emir yazılı ısrara rağmen yerine getirilmez.",
+    "Durdurmada makul sebep şart; keyfî, sürekli durdurma yasak (m. 4/A).",
+    "Parmak izinin alınma sebebi sisteme kaydedilmez.",
+    "Önleme araması konutta yapılamaz (m. 9).",
+    "Umuma açık yerlerde men en çok 30 gün, mülki amir kararıyla (m. 8).",
+    "18 yaşından küçükler içkili yerlere veli yanında olsa bile giremez (m. 12).",
+    "Zor kullanmada kademelilik: bedenî kuvvet → maddî güç → silah (m. 16).",
+    "Kaçan şüpheliye: dur çağrısı → uyarı ateşi → yakalamaya yönelik ateş.",
+    "İletişim denetiminde yetkili hâkim Ankara ağır ceza mahkemesi üyesidir (ek m. 7)."
+   ],
+   "haps": [
+    {
+     "f": "Önleme aramasına kim karar verir?",
+     "b": "Sulh ceza hâkimi; gecikmesinde sakınca bulunan hallerde mülki amirin yazılı emri (PVSK m. 9).",
+     "hot": true
+    },
+    {
+     "f": "Önleme araması nerede yapılamaz?",
+     "b": "Konutta, yerleşim yerinde, kamuya açık olmayan işyerlerinde ve eklentilerinde."
+    },
+    {
+     "f": "Durdurmanın dört amacı?",
+     "b": "Suç/kabahati önlemek; kaçan faili yakalamak ve kimliğini tespit; yakalama emri-zorla getirme kararı olanları tespit; tehlikeyi önlemek."
+    },
+    {
+     "f": "Zor kullanmada maddî güç neleri kapsar?",
+     "b": "Kelepçe, cop, basınçlı/boyalı su, göz yaşartıcı gaz/toz, fizikî engel, polis köpeği ve atı, hizmet araçları."
+    },
+    {
+     "f": "Kaçan şüpheliye silah kullanmanın aşamaları?",
+     "b": "Duyabileceği şekilde “dur” çağrısı → uyarı ateşi → yakalamayı sağlayacak ölçüde ateş.",
+     "hot": true
+    },
+    {
+     "f": "Parmak izi kayıtları ne zaman silinir?",
+     "b": "Ölümden itibaren 10 yıl, her hâlde kayıttan itibaren 80 yıl sonra."
+    }
+   ],
+   "questions": [
+    {
+     "q": "2559 sayılı Kanun'a göre polisin genel emniyetle ilgili görevleri kaç kısma ayrılır?",
+     "o": [
+      "İki",
+      "Üç",
+      "Dört",
+      "Beş",
+      "Altı"
+     ],
+     "a": 0,
+     "e": "PVSK m. 2: görevler önleyici (suçtan önce önünü alma) ve adli (işlenmiş suçla ilgili) olmak üzere iki kısımdır.",
+     "l": 1,
+     "k": "PVSK m. 2"
+    },
+    {
+     "q": "Polisin, amirinden aldığı ve konusu suç teşkil eden bir emir karşısındaki doğru tutumu hangisidir?",
+     "o": [
+      "Emri yazılı olarak isterse yerine getirir.",
+      "Emri hiçbir suretle yerine getirmez.",
+      "Emri yerine getirir, sorumluluk amire geçer.",
+      "Mülki amire danışarak yerine getirir.",
+      "Emri savcıya bildirdikten sonra yerine getirir."
+     ],
+     "a": 1,
+     "e": "PVSK m. 2: konusu suç teşkil eden emir hiçbir suretle yerine getirilmez; yerine getirenler sorumluluktan kurtulamaz.",
+     "l": 1,
+     "k": "PVSK m. 2"
+    },
+    {
+     "q": "Mevzuata aykırı görülen ancak konusu suç olmayan emri amir yazılı olarak yenilerse ne olur?",
+     "o": [
+      "Emir yerine getirilmez.",
+      "Emir yerine getirilir; yerine getiren de birlikte sorumlu olur.",
+      "Emir yerine getirilir; yerine getiren sorumlu olmaz.",
+      "Emir Cumhuriyet savcısının onayıyla yapılır.",
+      "Emir disiplin kuruluna gönderilir."
+     ],
+     "a": 2,
+     "e": "Amir emrinde ısrar eder ve yazılı yenilerse emir yerine getirilir; bu halde emri yerine getiren sorumlu olmaz, sorumluluk emri verene aittir.",
+     "l": 2,
+     "k": "PVSK m. 2"
+    },
+    {
+     "q": "PVSK m. 2'de sayılan acil hallerde verilen sözlü emirlerle ilgili hangisi doğrudur?",
+     "o": [
+      "Sözlü emir ancak yazılıya dönüştürülünce yapılır.",
+      "Emir derhal yerine getirilir, yazılı verilmesi istenemez.",
+      "Sorumluluk emri yerine getirene aittir.",
+      "Sözlü emri yalnız vali verebilir.",
+      "Sözlü emir yalnız adli görevlerde geçerlidir."
+     ],
+     "a": 1,
+     "e": "Sayılan hallerde yetkili amirin sözlü emri derhal yerine getirilir, yazılı istenemez; sorumluluk emri verene aittir.",
+     "l": 2,
+     "k": "PVSK m. 2"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi PVSK m. 2'ye göre amirin sözlü emrinin derhal yerine getirileceği hallerden biri değildir?",
+     "o": [
+      "Kanunsuz toplantıları dağıtmak",
+      "Yangın ve su baskınında tedbir almak",
+      "Tıkanmış yolları trafiğe açmak",
+      "Personelin yıllık izin planını yapmak",
+      "İşlenmekte olan suçu engellemek"
+     ],
+     "a": 3,
+     "e": "Kanunda sayılan haller can-mal güvenliği, kaçan sanık, kanunsuz toplantı, afet, düzenin bozulması, yol açma gibi acil durumlardır; izin planı idari bir iştir.",
+     "l": 1,
+     "k": "PVSK m. 2"
+    },
+    {
+     "q": "“Polis hiçbir suretle vazifesinden başka bir işte kullanılamaz.” hükmü PVSK'nın hangi maddesindedir?",
+     "o": [
+      "1",
+      "2",
+      "4",
+      "9",
+      "16"
+     ],
+     "a": 2,
+     "e": "Bu kısa ama önemli hüküm PVSK m. 4'tedir.",
+     "l": 2,
+     "k": "PVSK m. 4"
+    },
+    {
+     "q": "PVSK m. 4/A'ya göre durdurma yetkisinin kullanılabilmesi için ne gerekir?",
+     "o": [
+      "Cumhuriyet savcısının yazılı emri",
+      "Sulh ceza hâkiminin kararı",
+      "Polisin tecrübesine ve izlenimine dayanan makul sebep",
+      "Mülki amirin onayı",
+      "Kişinin daha önce sabıkalı olması"
+     ],
+     "a": 2,
+     "e": "Durdurma için polisin tecrübesine ve içinde bulunulan durumdan edindiği izlenime dayanan makul bir sebep bulunmalıdır.",
+     "l": 1,
+     "k": "PVSK m. 4/A"
+    },
+    {
+     "q": "Durdurma işlemiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Durdurma sebebi kişiye bildirilir.",
+      "Durdurma süresi zorunlu süreyi aşamaz.",
+      "Sebep ortadan kalkınca kişinin ayrılmasına izin verilir.",
+      "Süreklilik arz eden, keyfî durdurma yapılabilir.",
+      "Kimlik veya bulundurulması gereken belgeler istenebilir."
+     ],
+     "a": 3,
+     "e": "Kanun süreklilik arz edecek, fiilî durum ve keyfilik oluşturacak şekilde durdurma yapılmasını açıkça yasaklar.",
+     "l": 2,
+     "k": "PVSK m. 4/A"
+    },
+    {
+     "q": "Durdurulan kişinin üzerinde silah bulunduğuna dair yeterli şüphe varsa polis aşağıdakilerden hangisini isteyemez?",
+     "o": [
+      "Kimlik ibraz etmesini",
+      "Durdurma sebebine ilişkin sorulara cevap vermesini",
+      "Elbisesini çıkarmasını",
+      "Ellerini görünür tutmasını",
+      "Araçtan inmesini"
+     ],
+     "a": 2,
+     "e": "PVSK m. 4/A: bu amaçla kişinin üzerindeki elbisenin çıkarılması istenemez.",
+     "l": 2,
+     "k": "PVSK m. 4/A"
+    },
+    {
+     "q": "Polisin kimlik sorma yetkisini kullanmadan önce yapması gereken nedir?",
+     "o": [
+      "Savcıdan izin almak",
+      "Polis olduğunu belirleyen belgeyi göstermek",
+      "Kişiyi karakola götürmek",
+      "Tutanak düzenlemek",
+      "Mülki amire haber vermek"
+     ],
+     "a": 1,
+     "e": "Polis görevini yaparken kendisinin polis olduğunu belirleyen belgeyi gösterdikten sonra kişilere kimliğini sorabilir.",
+     "l": 1,
+     "k": "PVSK m. 4/A"
+    },
+    {
+     "q": "Kimliği belirlenemeyen kişi hakkında gözaltı ve tutuklama kararında hangi kanunun hükümleri uygulanır?",
+     "o": [
+      "2559 sayılı PVSK",
+      "5326 sayılı Kabahatler Kanunu",
+      "5271 sayılı Ceza Muhakemesi Kanunu",
+      "1774 sayılı Kimlik Bildirme Kanunu",
+      "5442 sayılı İl İdaresi Kanunu"
+     ],
+     "a": 2,
+     "e": "PVSK m. 4/A: gözaltına ve tutuklamaya karar verme yetkisi ve usulü bakımından 5271 sayılı CMK hükümleri uygulanır.",
+     "l": 2,
+     "k": "PVSK m. 4/A"
+    },
+    {
+     "q": "PVSK m. 5'e göre aşağıdakilerden hangisinin parmak izi alınmaz?",
+     "o": [
+      "Sürücü belgesi için başvuranın",
+      "Gözaltına alınanın",
+      "Türk vatandaşlığına başvuranın",
+      "Özel güvenlik görevlisi olarak istihdam edilenin",
+      "Nüfus cüzdanını yenileyen vatandaşın"
+     ],
+     "a": 4,
+     "e": "Sayılanlar: gönüllüler; silah ruhsatı, sürücü belgesi, pasaport başvuranlar; kolluk ve özel güvenlik görevlileri; vatandaşlık başvuranlar; sığınmacı ve bazı yabancılar; gözaltındakiler. Kimlik yenileme sayılmamıştır.",
+     "l": 2,
+     "k": "PVSK m. 5"
+    },
+    {
+     "q": "Parmak izi sistemine kayıtla ilgili hangisi doğrudur?",
+     "o": [
+      "Parmak izinin alınma sebebi de kaydedilir.",
+      "Kayıtlar herkese açıktır.",
+      "Kayıtlar ölümden itibaren on yıl ve her hâlde kayıttan itibaren seksen yıl sonra silinir.",
+      "Gönüllülerin fotoğrafı da zorunlu olarak alınır.",
+      "Kayıtlar yalnız mahkemelerce kullanılabilir."
+     ],
+     "a": 2,
+     "e": "Alınma sebebi kaydedilmez, kayıtlar gizlidir, gönüllülerin fotoğrafı alınmaz; kayıtlar ölümden 10, kayıttan 80 yıl sonra silinir. Mahkeme, hâkim, savcı ve kolluk kullanabilir.",
+     "l": 2,
+     "k": "PVSK m. 5"
+    },
+    {
+     "q": "Umuma açık istirahat ve eğlence yerlerinin ruhsatını belediye sınırları içinde kim verir?",
+     "o": [
+      "Valilik",
+      "Emniyet müdürlüğü",
+      "Belediye",
+      "Kaymakamlık",
+      "İl özel idaresi"
+     ],
+     "a": 2,
+     "e": "Ruhsat, kolluk görüşü alındıktan sonra belediye ve mücavir alanda belediye, dışında il özel idaresi tarafından verilir.",
+     "l": 1,
+     "k": "PVSK m. 7"
+    },
+    {
+     "q": "Umuma açık istirahat ve eğlence yeri ruhsatı için kolluk görüşünü kaç gün içinde verir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "15",
+      "30"
+     ],
+     "a": 2,
+     "e": "PVSK m. 7: kolluk kuvveti görüşünü yedi gün içinde verir; ruhsat talepleri bir ay içinde sonuçlandırılır.",
+     "l": 2,
+     "k": "PVSK m. 7"
+    },
+    {
+     "q": "Kumar oynatılan bir yerde kesin delil elde edilmesi halinde iş yeri kim tarafından ve en çok ne kadar süreyle faaliyetten men edilir?",
+     "o": [
+      "Belediye başkanı, 15 gün",
+      "Mahallin en büyük mülki amiri, 30 gün",
+      "Cumhuriyet savcısı, 30 gün",
+      "Emniyet müdürü, 60 gün",
+      "Sulh ceza hâkimi, 90 gün"
+     ],
+     "a": 1,
+     "e": "PVSK m. 8: mahallin en büyük mülki amiri tarafından otuz günü geçmemek üzere geçici süreyle faaliyetten men edilir.",
+     "l": 2,
+     "k": "PVSK m. 8"
+    },
+    {
+     "q": "PVSK m. 6'ya göre verilen idari para cezalarına karşı tebliğden itibaren en geç kaç gün içinde idare mahkemesine itiraz edilebilir?",
+     "o": [
+      "7",
+      "10",
+      "15",
+      "30",
+      "60"
+     ],
+     "a": 0,
+     "e": "Cezalara karşı tebliğ tarihinden itibaren en geç yedi gün içinde yetkili idare mahkemesine itiraz edilebilir; itiraz cezanın yerine getirilmesini durdurmaz.",
+     "l": 3,
+     "k": "PVSK m. 6"
+    },
+    {
+     "q": "On yedi yaşındaki bir genç babasıyla birlikte bir meyhaneye girmek istiyor. PVSK'ya göre polis ne yapar?",
+     "o": [
+      "Veli yanında olduğu için girişe izin verir.",
+      "Yalnız alkol alınmaması şartıyla izin verir.",
+      "Veli yanında olsa bile girmesini engeller.",
+      "İşletmeciden yazılı taahhüt alır.",
+      "Mülki amire danışır."
+     ],
+     "a": 2,
+     "e": "PVSK m. 12: polis içkili yerlere yanlarında veli ve vasileri olsa bile on sekiz yaşını doldurmamış küçüklerin girmesini engeller.",
+     "l": 1,
+     "k": "PVSK m. 12"
+    },
+    {
+     "q": "Önleme aramasıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Sulh ceza hâkiminin kararıyla yapılabilir.",
+      "Gecikmesinde sakınca bulunan hallerde mülki amirin yazılı emriyle yapılabilir.",
+      "Konutlarda yapılabilir.",
+      "Toplu taşıma araçlarında yapılabilir.",
+      "Sonucu tutanakla karar veya emri veren makama bildirilir."
+     ],
+     "a": 2,
+     "e": "PVSK m. 9: konutta, yerleşim yerinde ve kamuya açık olmayan işyerlerinde ve eklentilerinde önleme araması yapılamaz.",
+     "l": 1,
+     "k": "PVSK m. 9"
+    },
+    {
+     "q": "Önleme araması karar veya emrinde aşağıdakilerden hangisinin belirtilmesi gerekmez?",
+     "o": [
+      "Aramanın sebebi",
+      "Aramanın konusu ve kapsamı",
+      "Aramanın yapılacağı yer",
+      "Aramayı yapacak polislerin sicil numaraları",
+      "Aramanın zamanı ve geçerli olacağı süre"
+     ],
+     "a": 3,
+     "e": "Kararda sebep, konu ve kapsam, yer, zaman ve süre belirtilir; aramayı yapacak personelin sicil numaraları sayılmamıştır.",
+     "l": 2,
+     "k": "PVSK m. 9"
+    },
+    {
+     "q": "Hangi durumda önleme araması bakımından gecikmesinde sakınca bulunan hal var sayılır?",
+     "o": [
+      "Gece saatlerinde",
+      "Bayram tatillerinde",
+      "Spor karşılaşması, miting, konser veya aniden toplulukların oluştuğu hallerde",
+      "Hâkimin izinli olduğu günlerde",
+      "Seçim dönemlerinde"
+     ],
+     "a": 2,
+     "e": "Spor karşılaşması, miting, konser, festival, toplantı ve gösteri yürüyüşünün düzenlendiği veya aniden toplulukların oluştuğu hallerde gecikmesinde sakınca bulunan hal var sayılır.",
+     "l": 2,
+     "k": "PVSK m. 9"
+    },
+    {
+     "q": "Polis, güvenliğini sağladığı bir kamu binasına gelenlerin üstünü ve eşyasını hangi şartla teknik cihazlarla kontrol edebilir?",
+     "o": [
+      "Sulh ceza hâkiminin kararıyla",
+      "Mülki amirin yazılı emriyle",
+      "Savcının talimatıyla",
+      "Herhangi bir emir veya karar olmaksızın",
+      "Yalnız şüpheli kişiler için hâkim kararıyla"
+     ],
+     "a": 3,
+     "e": "PVSK m. 9: polis güvenliğini sağladığı bina ve tesislere gelenlerin üstünü, aracını ve eşyasını herhangi bir emir veya karar olmasına bakılmaksızın kontrol etmeye ve aramaya yetkilidir.",
+     "l": 2,
+     "k": "PVSK m. 9"
+    },
+    {
+     "q": "PVSK m. 13'e göre yakalananlardan hangilerinin yakalanma anındaki sağlık durumu tabip raporuyla tespit edilir?\nI. Zor kullanılarak yakalananlar\nII. Sarhoş olanlar\nIII. Hakkında suç soruşturması yapılacak şüpheliler",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Uyuşturucu kullanmış veya sarhoş olanlar, zor kullanılarak yakalananlar ve hakkında suç soruşturması yapılacak şüpheli ve sanıkların sağlık durumu tabip raporuyla tespit edilir.",
+     "l": 3,
+     "k": "PVSK m. 13"
+    },
+    {
+     "q": "2015 yılında PVSK m. 13'e eklenen yakalama hali hangisidir?",
+     "o": [
+      "Kaçak girenler",
+      "Rezalet çıkaran sarhoşlar",
+      "Başkalarının can güvenliğini tehlikeye düşürenler",
+      "Hakkında tutuklama kararı olanlar",
+      "Islahına karar verilen küçükler"
+     ],
+     "a": 2,
+     "e": "(H) bendi 6638 sayılı Kanunla eklenmiştir: başkalarının can güvenliğini tehlikeye düşürenler.",
+     "l": 3,
+     "k": "PVSK m. 13"
+    },
+    {
+     "q": "Kayıp çocukların bulunması amacıyla verilen iletişimin denetlenmesi tedbiri en çok ne kadar süreyle verilebilir?",
+     "o": [
+      "15 gün, uzatılamaz",
+      "Bir ay, bir defa bir ay uzatılabilir",
+      "Üç ay, üçer ay uzatılabilir",
+      "Altı ay",
+      "Çocuk bulunana kadar süresiz"
+     ],
+     "a": 1,
+     "e": "PVSK m. 13/A: tedbir en çok bir ay için verilir; bir defaya mahsus bir ay daha uzatılabilir.",
+     "l": 2,
+     "k": "PVSK m. 13/A"
+    },
+    {
+     "q": "PVSK m. 16'ya göre zor kullanmanın amacı ve ölçüsü nasıl tanımlanmıştır?",
+     "o": [
+      "Kişiyi cezalandırmak amacıyla ve gerektiği kadar",
+      "Direnişi kırmak amacıyla ve kıracak ölçüde",
+      "Kamu düzenini caydırmak için en üst düzeyde",
+      "Amirin uygun gördüğü ölçüde",
+      "Delil elde etmek amacıyla"
+     ],
+     "a": 1,
+     "e": "Polis direnişle karşılaşması halinde bu direnişi kırmak amacıyla ve kıracak ölçüde zor kullanmaya yetkilidir.",
+     "l": 1,
+     "k": "PVSK m. 16"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi PVSK m. 16'da “maddî güç” olarak sayılmamıştır?",
+     "o": [
+      "Kelepçe",
+      "Polis köpekleri",
+      "Basınçlı su",
+      "Göz yaşartıcı gaz",
+      "Ateşli silah"
+     ],
+     "a": 4,
+     "e": "Ateşli silah ayrı bir kademedir; maddî güç kelepçe, cop, basınçlı/boyalı su, göz yaşartıcı gaz ve tozlar, fizikî engeller, köpek ve atlar ile hizmet araçlarıdır.",
+     "l": 2,
+     "k": "PVSK m. 16"
+    },
+    {
+     "q": "Toplu kuvvet olarak müdahale edilen bir olayda kullanılacak zorun derecesini kim belirler?",
+     "o": [
+      "Her polis kendisi",
+      "Müdahale eden kuvvetin amiri",
+      "Cumhuriyet savcısı",
+      "Vali",
+      "Emniyet Genel Müdürü"
+     ],
+     "a": 1,
+     "e": "Toplu kuvvet olarak müdahalede zorun derecesi ve araçlar müdahale eden kuvvetin amiri tarafından tayin ve tespit edilir.",
+     "l": 2,
+     "k": "PVSK m. 16"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi PVSK m. 16'da sayılan silah kullanma hallerinden biri değildir?",
+     "o": [
+      "Meşru savunma",
+      "Bedenî kuvvet ve maddî güçle kırılamayan direniş",
+      "Suçüstü halinde şüphelinin yakalanmasını sağlamak",
+      "Molotofla saldıranlara karşı",
+      "Trafik cezasını ödemeyen sürücünün aracına el koymak"
+     ],
+     "a": 4,
+     "e": "Silah meşru savunma, kırılamayan direniş, yakalama ve molotof-patlayıcı saldırıları hallerinde kullanılır; trafik cezası gibi idari işlemler için silah kullanılamaz.",
+     "l": 1,
+     "k": "PVSK m. 16"
+    },
+    {
+     "q": "Polis, bir suçla karşılaştığında hizmet branşı, yeri ve zamanına bakılmaksızın suça el koymakla görevlidir. Bu hükmün yer aldığı madde ve sınır hangisidir?",
+     "o": [
+      "m. 1, ülke genelinde",
+      "Ek m. 4, görevli bulunduğu mülki sınırlar içinde",
+      "m. 13, yalnız mesai saatinde",
+      "Ek m. 6, savcı izniyle",
+      "m. 25, jandarma bölgesinde"
+     ],
+     "a": 1,
+     "e": "Ek m. 4: polis görevli bulunduğu mülki sınırlar içinde, hizmet branşı, yeri ve zamanına bakılmaksızın suça el koyar.",
+     "l": 3,
+     "k": "PVSK ek m. 4"
+    },
+    {
+     "q": "PVSK ek m. 6'daki teşhis işlemiyle ilgili hangisi yanlıştır?",
+     "o": [
+      "Teşhis en az iki kez tekrarlanır.",
+      "Teşhis eden ile edilenler birbirini görmez.",
+      "Tanıklıktan çekinebilecek olanlar teşhise zorlanamaz.",
+      "Tek bir fotoğraf üzerinden teşhis yaptırılabilir.",
+      "Teşhis tutanağa bağlanır."
+     ],
+     "a": 3,
+     "e": "Fotoğraf üzerinden teşhis mümkündür ancak tek bir fotoğraf veya aynı kişinin farklı fotoğrafları üzerinden teşhis yaptırılamaz.",
+     "l": 2,
+     "k": "PVSK ek m. 6"
+    },
+    {
+     "q": "PVSK ek m. 7 kapsamında telekomünikasyon yoluyla iletişimin denetlenmesine karar vermeye yetkili hâkim kimdir?",
+     "o": [
+      "Sulh ceza hâkimi",
+      "İstanbul ağır ceza mahkemesi başkanı",
+      "Ankara ağır ceza mahkemesi üyesi",
+      "Yargıtay ceza dairesi üyesi",
+      "Anayasa Mahkemesi üyesi"
+     ],
+     "a": 2,
+     "e": "Ek m. 7: yetkili ve görevli hâkim Ankara ağır ceza mahkemesi üyesidir.",
+     "l": 3,
+     "k": "PVSK ek m. 7"
+    },
+    {
+     "q": "Polis teşkilatı bulunmayan yerlerde PVSK'da yazılı görev ve yetkileri kim kullanır?",
+     "o": [
+      "Belediye zabıtası",
+      "Köy muhtarı",
+      "Jandarma komutanları",
+      "Çarşı ve mahalle bekçileri",
+      "Özel güvenlik görevlileri"
+     ],
+     "a": 2,
+     "e": "PVSK m. 25: polis teşkilatı bulunmayan yerlerde il, ilçe ve bucak jandarma komutanları ile karakol komutanları bu kanundaki görevleri yapar ve yetkileri kullanır.",
+     "l": 1,
+     "k": "PVSK m. 25"
+    },
+    {
+     "q": "Zabıtanın üniversite binalarına herhangi bir davet veya izne bağlı olmaksızın girebileceği hal hangisidir?",
+     "o": [
+      "Öğrenci kulüplerinin etkinliklerini izlemek",
+      "Suç ve suçluların kovuşturulması",
+      "Sınav güvenliğini sağlamak",
+      "Rektörlük seçimlerini denetlemek",
+      "Kampüste trafik düzenlemek"
+     ],
+     "a": 1,
+     "e": "PVSK m. 20 (B): suç ve suçluların kovuşturulması için herhangi bir davet veya izne bağlı olmaksızın her zaman girilebilir; (A) halinde ise rektör veya dekanın talebi gerekir.",
+     "l": 2,
+     "k": "PVSK m. 20"
+    }
+   ]
+  },
+  {
+   "id": "km_emniyet_teskilat",
+   "title": "Emniyet Teşkilatı Kanunu (3201)",
+   "minutes": 14,
+   "kaynak": "3201 sayılı Emniyet Teşkilatı Kanunu",
+   "summary": [
+    [
+     "Sorumluluk (m. 1–3)",
+     "Genel emniyet ve asayişten İçişleri Bakanı sorumludur; işleri EGM, Jandarma ve diğer zabıta ile yürütür, gerektiğinde Cumhurbaşkanı kararıyla ordudan yararlanır. Zabıta genel ve özel olmak üzere ikiye ayrılır."
+    ],
+    [
+     "Polisin kısımları (m. 4–12)",
+     "Polis silahlı icra ve inzibat kuvvetidir; üniformalı ve sivil kısımlardan oluşur. Görev yönünden idari (genel düzen), siyasi (Devletin genel emniyeti) ve adli (adli işler) polis ayrılır. İdari polis adli olayla karşılaşınca görevini yapar, adli zabıtayı haberdar eder ve gelince işi devreder."
+    ],
+    [
+     "Teşkilat (m. 16)",
+     "EGM merkez (Teftiş Kurulu, Başkanlıklar, Hukuk Müşavirliği, Daire Başkanlıkları) ve taşra (il ve ilçe emniyet müdürlükleri/amirlikleri) teşkilatından oluşur. Daire başkanlığı en az üç şube müdürlüğünden, şube müdürlüğü en az üç büro amirliğinden oluşur."
+    ],
+    [
+     "Rütbeler (m. 13)",
+     "Polis memuru (12. derece), başpolis memuru (11), kıdemli başpolis memuru (10); amirler komiser yardımcısı (9), komiser (8), başkomiser (7), emniyet amiri (6), dördüncü (5), üçüncü (4), ikinci (3), birinci sınıf (2–1) ve sınıf üstü emniyet müdürü."
+    ],
+    [
+     "Terfi (m. 55)",
+     "En az bekleme süreleri 4-4-3-3-2-2-2-2 yıl. Kurullarda görüşme kıdeme, terfi liyakate göre. Kıdem listesi mart, kurullar mayıs, terfiler haziran. Merkez Değerlendirme Kurulu komiser yardımcısı-komiser-başkomiser, Yüksek Değerlendirme Kurulu emniyet amiri ile dördüncü ve üçüncü sınıf müdürler içindir."
+    ],
+    [
+     "Çevik kuvvet (ek m. 12–18)",
+     "Toplantı-gösteri güvenliği, grev-lokavtta işyerlerinin korunması, kanunsuz sokak hareketleri ve özel tim operasyonlarında görev yapar. Hizmet süresi 3 yıl, 3 yıla kadar uzatılabilir. Başka ile geçici görev: vali ister, Genel Müdür önerir, Bakan onaylar."
+    ],
+    [
+     "Polis meslek eğitim merkezleri (ek m. 24)",
+     "Cumhurbaşkanı kararıyla açılır; lisans mezunları KPSS taban puanıyla, ön lisans mezunları kontenjanın %20'sine kadar alınır. Özel harekât için 28 yaşından gün almamış lise mezunları KPSS'siz fiziki yeterlilik ve mülakatla alınabilir. Mezunlar 6 yıl başka kuruma nakil olamaz."
+    ],
+    [
+     "Personel hükümleri",
+     "Haftada 24 saat izin; izni 15 gün aşan istifa etmiş sayılır. Performans değerlendirmesi yılda en az bir kez. Ödül aylığın 2–5 katı, olağanüstü yararlılıkta 6–24 katı; 2024'ten beri üç emniyet madalyası verilebilir."
+    ]
+   ],
+   "mustKnow": [
+    "Genel emniyet ve asayişten İçişleri Bakanı sorumludur (m. 1).",
+    "Zabıta genel ve özel olmak üzere ikiye ayrılır (m. 3).",
+    "Polis görev yönünden idari, siyasi ve adli kısımlara ayrılır (m. 8–9).",
+    "Daire başkanlığı ≥ 3 şube müdürlüğü; şube müdürlüğü ≥ 3 büro amirliği.",
+    "Polis amirleri: Komiser Yrd., Komiser, Başkomiser, Emniyet Amiri, 4., 3., 2., 1. Sınıf ve Sınıf Üstü Emniyet Müdürü.",
+    "Bekleme süreleri: 4-4-3-3-2-2-2-2 yıl.",
+    "Kıdem listesi mart, kurul mayıs, terfi haziran.",
+    "Üçüncü Sınıf Emniyet Müdürlüğüne terfi için zorunlu ikinci bölge hizmeti şart (ek m. 30).",
+    "Çevik kuvvette hizmet süresi 3 yıl (ek m. 15).",
+    "Polis meslek eğitim merkezi mezunları 6 yıl başka kuruma nakil olamaz."
+   ],
+   "haps": [
+    {
+     "f": "Polis amirlerinin en az bekleme süreleri?",
+     "b": "Komiser Yrd. 4, Komiser 4, Başkomiser 3, Emniyet Amiri 3, 4.–1. Sınıf Müdürler 2'şer yıl.",
+     "hot": true
+    },
+    {
+     "f": "Terfi takvimi?",
+     "b": "Kıdem sırası mart ayında duyurulur, kurullar mayısta toplanır, terfiler haziranda topluca yapılır."
+    },
+    {
+     "f": "Merkez ve Yüksek Değerlendirme Kurulunun başkanları?",
+     "b": "Merkez: personelden sorumlu Genel Müdür Yardımcısı. Yüksek: Emniyet Genel Müdürü."
+    },
+    {
+     "f": "Çevik kuvvet başka ile nasıl gönderilir?",
+     "b": "Valinin istemi, Emniyet Genel Müdürünün önerisi ve İçişleri Bakanının onayıyla, geçici olarak."
+    },
+    {
+     "f": "Polis meslek eğitim merkezine ön lisans kotası?",
+     "b": "Toplam kontenjanın %20'sini aşmamak üzere.",
+     "hot": true
+    },
+    {
+     "f": "Kıdem eşitliğinde sıralama?",
+     "b": "Terfi tarihi → performans puanı → başarı/üstün başarı belgesi sayısı → küçük sicil numarası."
+    }
+   ],
+   "questions": [
+    {
+     "q": "3201 sayılı Kanun'a göre ülkenin genel emniyet ve asayiş işlerinden kim sorumludur?",
+     "o": [
+      "Emniyet Genel Müdürü",
+      "İçişleri Bakanı",
+      "Adalet Bakanı",
+      "Jandarma Genel Komutanı",
+      "Cumhurbaşkanı Yardımcısı"
+     ],
+     "a": 1,
+     "e": "M. 1: memleketin umumi emniyet ve asayiş işlerinden Dahiliye Vekili (İçişleri Bakanı) sorumludur.",
+     "l": 1,
+     "k": "3201 s. K. m. 1"
+    },
+    {
+     "q": "İçişleri Bakanı genel emniyet işlerinde silahlı kuvvetlerden hangi kararla yararlanabilir?",
+     "o": [
+      "Valilik kararı",
+      "Emniyet Genel Müdürü onayı",
+      "Cumhurbaşkanı kararı",
+      "TBMM kararı",
+      "Genelkurmay Başkanı emri"
+     ],
+     "a": 2,
+     "e": "M. 1: lüzum halinde Cumhurbaşkanı kararıyla ordu kuvvetlerinden istifade edilir.",
+     "l": 2,
+     "k": "3201 s. K. m. 1"
+    },
+    {
+     "q": "3201 sayılı Kanun'un 2. maddesindeki emniyet komisyonunun raportörü kimdir?",
+     "o": [
+      "İçişleri Bakanı",
+      "Emniyet Genel Müdürü",
+      "Jandarma Genel Komutanı",
+      "Ankara Valisi",
+      "Teftiş Kurulu Başkanı"
+     ],
+     "a": 1,
+     "e": "M. 2: komisyon raportörü Emniyet Umum Müdürüdür.",
+     "l": 3,
+     "k": "3201 s. K. m. 2"
+    },
+    {
+     "q": "3201 sayılı Kanun'a göre zabıta teşkilatı kaç kısma ayrılır?",
+     "o": [
+      "İki: genel ve özel",
+      "Üç: idari, adli, siyasi",
+      "İki: üniformalı ve sivil",
+      "Dört",
+      "Beş"
+     ],
+     "a": 0,
+     "e": "M. 3: zabıta teşkilatı umumi (genel) ve hususi (özel) olmak üzere iki kısma ayrılır.",
+     "l": 1,
+     "k": "3201 s. K. m. 3"
+    },
+    {
+     "q": "Polisin “silahlı icra ve inzibat kuvveti” olarak tanımlandığı ve üniformalı-sivil ayrımının yapıldığı madde hangisidir?",
+     "o": [
+      "m. 1",
+      "m. 3",
+      "m. 4",
+      "m. 9",
+      "m. 12"
+     ],
+     "a": 2,
+     "e": "M. 4: polis silahlı icra ve inzibat kuvveti olup üniformalı ve sivil olmak üzere iki kısımdır.",
+     "l": 2,
+     "k": "3201 s. K. m. 4"
+    },
+    {
+     "q": "Toplumsal ve genel düzeni sağlamakla görevli polis kısmı hangisidir?",
+     "o": [
+      "Adli polis",
+      "Siyasi polis",
+      "İdari polis",
+      "Sivil polis",
+      "Çevik kuvvet"
+     ],
+     "a": 2,
+     "e": "M. 9 (A): idari polis içtimai ve umumi intizamı temin etmekle mükelleftir.",
+     "l": 1,
+     "k": "3201 s. K. m. 9"
+    },
+    {
+     "q": "Devletin genel emniyetine ilişkin işlerle görevli polis kısmı hangisidir?",
+     "o": [
+      "İdari polis",
+      "Siyasi polis",
+      "Adli polis",
+      "Vasıtalı polis",
+      "Trafik polisi"
+     ],
+     "a": 1,
+     "e": "M. 9 (B): siyasi polis Devletin umumi emniyetine taalluk eden işlerle mükelleftir.",
+     "l": 1,
+     "k": "3201 s. K. m. 9"
+    },
+    {
+     "q": "Adli polis, adli tahkikat dışındaki hizmetlerde kimin emrindedir?",
+     "o": [
+      "Cumhuriyet savcısının",
+      "Kendi amirlerinin",
+      "Sulh ceza hâkiminin",
+      "Belediye başkanının",
+      "Mahkeme başkanının"
+     ],
+     "a": 1,
+     "e": "M. 10: adli polis, adli tahkikat vazifeleri haricindeki hizmetlerde mafevklerinin (amirlerinin) emrindedir.",
+     "l": 2,
+     "k": "3201 s. K. m. 10"
+    },
+    {
+     "q": "İdari polis adli zabıta görevini gerektiren bir olayla karşılaştığında 3201 m. 12'ye göre ne yapar?",
+     "o": [
+      "Olaya müdahale etmez.",
+      "Yalnızca mülki amire haber verir.",
+      "Adli görevi yapar, adli zabıtayı haberdar eder ve gelince işi devreder.",
+      "Soruşturmayı bitirir ve dosyayı mahkemeye gönderir.",
+      "Olayı jandarmaya devreder."
+     ],
+     "a": 2,
+     "e": "M. 12: idari polis bir taraftan adli zabıta vazifesini yapar, diğer taraftan adli zabıtayı haberdar eder ve adli zabıta gelince işi ona devreder.",
+     "l": 2,
+     "k": "3201 s. K. m. 12"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Emniyet Genel Müdürlüğü merkez teşkilatında sayılmamıştır?",
+     "o": [
+      "Teftiş Kurulu Başkanlığı",
+      "Başkanlıklar",
+      "Hukuk Müşavirliği",
+      "Daire Başkanlıkları",
+      "İl emniyet müdürlükleri"
+     ],
+     "a": 4,
+     "e": "M. 16: il emniyet müdürlükleri taşra teşkilatıdır; merkez teşkilatı Teftiş Kurulu, Başkanlıklar, Hukuk Müşavirliği ve Daire Başkanlıklarından oluşur.",
+     "l": 1,
+     "k": "3201 s. K. m. 16"
+    },
+    {
+     "q": "3201 m. 16'ya göre bir daire başkanlığı en az kaç şube müdürlüğünden oluşur?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "Daire başkanlıkları en az üç şube müdürlüğü veya koruma müdürlüğünden; şube müdürlükleri en az üç büro amirliğinden oluşur.",
+     "l": 2,
+     "k": "3201 s. K. m. 16"
+    },
+    {
+     "q": "Emniyet hizmetleri sınıfında 6. meslek derecesine karşılık gelen rütbe hangisidir?",
+     "o": [
+      "Başkomiser",
+      "Emniyet Amiri",
+      "Dördüncü Sınıf Emniyet Müdürü",
+      "Komiser",
+      "Kıdemli Başpolis Memuru"
+     ],
+     "a": 1,
+     "e": "M. 13 tablosu: 6. derece Emniyet Amiri; 7 Başkomiser, 8 Komiser, 5 Dördüncü Sınıf Emniyet Müdürü.",
+     "l": 2,
+     "k": "3201 s. K. m. 13"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi polis amiri rütbelerinden biri değildir?",
+     "o": [
+      "Komiser Yardımcısı",
+      "Başkomiser",
+      "Emniyet Amiri",
+      "Kıdemli Başpolis Memuru",
+      "Dördüncü Sınıf Emniyet Müdürü"
+     ],
+     "a": 3,
+     "e": "M. 55'te polis amirleri Komiser Yardımcısından Sınıf Üstü Emniyet Müdürüne kadar sayılır; kıdemli başpolis memuru polis memuru rütbesidir.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Polis amirlerinin rütbe sırasına göre doğru dizilişi hangisidir?",
+     "o": [
+      "Komiser → Komiser Yardımcısı → Başkomiser → Emniyet Amiri",
+      "Komiser Yardımcısı → Komiser → Başkomiser → Emniyet Amiri",
+      "Komiser Yardımcısı → Başkomiser → Komiser → Emniyet Amiri",
+      "Emniyet Amiri → Başkomiser → Komiser → Komiser Yardımcısı",
+      "Komiser Yardımcısı → Komiser → Emniyet Amiri → Başkomiser"
+     ],
+     "a": 1,
+     "e": "M. 55: Komiser Yardımcısı, Komiser, Başkomiser, Emniyet Amiri, Dördüncü… Birinci Sınıf ve Sınıf Üstü Emniyet Müdürü.",
+     "l": 1,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Başkomiser rütbesinde zorunlu en az bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "M. 55 tablosu: Komiser Yardımcısı 4, Komiser 4, Başkomiser 3, Emniyet Amiri 3 yıl.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Komiser yardımcısı ve komiser rütbelerinin her birinde en az bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 2,
+     "e": "Her ikisinde de en az bekleme süresi 4 yıldır.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Rütbe terfilerinde kurullarda görüşülme ve terfi hangi esaslara göre yapılır?",
+     "o": [
+      "Görüşme liyakate, terfi kıdeme göre",
+      "Görüşme kıdem sırasına, terfi liyakate göre",
+      "İkisi de yalnız kıdeme göre",
+      "İkisi de sınav puanına göre",
+      "Görüşme yaşa, terfi kıdeme göre"
+     ],
+     "a": 1,
+     "e": "M. 55: rütbelere terfi ettirilecek personelin kurullarda görüşülmesi kıdem sırasına göre, terfiler ise liyakate göre yapılır.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Aynı tarihte terfi eden ve performans puanları eşit olan iki personelden hangisi kıdemli sayılır?",
+     "o": [
+      "Yaşı büyük olan",
+      "Başarı ve üstün başarı belgesi fazla olan",
+      "Hizmet süresi uzun olan",
+      "Eğitim düzeyi yüksek olan",
+      "Görev yeri büyükşehir olan"
+     ],
+     "a": 1,
+     "e": "M. 55: performans eşitliğinde bulunduğu rütbede aldığı başarı ve üstün başarı belgesi fazla olan; o da eşitse sicil numarası küçük olan kıdemlidir.",
+     "l": 3,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Kıdem sırası Emniyet Genel Müdürlüğünce teşkilata hangi ay duyurulur?",
+     "o": [
+      "Ocak",
+      "Mart",
+      "Mayıs",
+      "Haziran",
+      "Eylül"
+     ],
+     "a": 1,
+     "e": "M. 55: kıdem sırası her yıl mart ayında teşkilata duyurulur.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Değerlendirme kurulları her yıl hangi ayda toplanır ve terfiler hangi ayda topluca yapılır?",
+     "o": [
+      "Mart – Nisan",
+      "Nisan – Mayıs",
+      "Mayıs – Haziran",
+      "Haziran – Temmuz",
+      "Eylül – Ekim"
+     ],
+     "a": 2,
+     "e": "M. 55: kurullar her yıl mayısta toplanır, terfiler haziranda topluca yapılır.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Komiser yardımcısı, komiser ve başkomiserlerin terfilerini önermek üzere oluşturulan kurul hangisidir?",
+     "o": [
+      "Yüksek Değerlendirme Kurulu",
+      "Merkez Değerlendirme Kurulu",
+      "Performans Değerlendirme Kurulu",
+      "Yüksek Disiplin Kurulu",
+      "Teftiş Kurulu"
+     ],
+     "a": 1,
+     "e": "M. 55: bu rütbeler için Genel Müdürlük Merkez Değerlendirme Kurulu oluşturulur.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Yüksek Değerlendirme Kurulunun başkanı kimdir?",
+     "o": [
+      "İçişleri Bakanı",
+      "Emniyet Genel Müdürü",
+      "Personel Dairesi Başkanı",
+      "Teftiş Kurulu Başkanı",
+      "Polis Akademisi Başkanı"
+     ],
+     "a": 1,
+     "e": "M. 55: Yüksek Değerlendirme Kurulu Emniyet Genel Müdürünün başkanlığında toplanır.",
+     "l": 2,
+     "k": "3201 s. K. m. 55"
+    },
+    {
+     "q": "Üçüncü Sınıf Emniyet Müdürü rütbesine terfi için özel olarak aranan şart hangisidir?",
+     "o": [
+      "Yüksek lisans yapmış olmak",
+      "Zorunlu ikinci bölge hizmetini en az bir kez yapmış olmak veya yapıyor olmak",
+      "Yabancı dil sınavından 70 almak",
+      "Özel harekât kursunu bitirmek",
+      "En az iki ödül almış olmak"
+     ],
+     "a": 1,
+     "e": "Ek m. 30: Üçüncü Sınıf Emniyet Müdürü rütbesine terfi için zorunlu ikinci bölge hizmetini en az bir kez yapmış olmak veya halen yapıyor olmak şarttır.",
+     "l": 3,
+     "k": "3201 s. K. ek m. 30"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi polis çevik kuvvet birimlerinin görevlerinden biri değildir?",
+     "o": [
+      "Kanuna uygun toplantıların düzenini sağlamak",
+      "Grev ve lokavtlarda işyerlerinin işgalini önlemek",
+      "Kanuna aykırı sokak hareketlerini önlemek",
+      "Adli soruşturmayı yürütüp iddianame düzenlemek",
+      "Özel timlerin gerektiği operasyonları yapmak"
+     ],
+     "a": 3,
+     "e": "Ek m. 13'te sayılan görevler toplumsal olaylar ve güvenlikle ilgilidir; iddianame Cumhuriyet savcısınca düzenlenir.",
+     "l": 1,
+     "k": "3201 s. K. ek m. 13"
+    },
+    {
+     "q": "Polis çevik kuvvet birimlerinde hizmet süresi ne kadardır?",
+     "o": [
+      "İki yıl",
+      "Üç yıl; en çok üç yıl uzatılabilir",
+      "Dört yıl",
+      "Beş yıl; uzatılamaz",
+      "Süresizdir"
+     ],
+     "a": 1,
+     "e": "Ek m. 15: hizmet süresi üç yıldır; idarenin gerekli görmesi veya personelin istemi üzerine üç yıla kadar uzatılabilir.",
+     "l": 2,
+     "k": "3201 s. K. ek m. 15"
+    },
+    {
+     "q": "Polis çevik kuvvet birimlerinin başka bir ilde geçici görevlendirilmesinde onay makamı kimdir?",
+     "o": [
+      "Gönderilecek ilin valisi",
+      "Emniyet Genel Müdürü",
+      "İçişleri Bakanı",
+      "Cumhurbaşkanı",
+      "Jandarma Genel Komutanı"
+     ],
+     "a": 2,
+     "e": "Ek m. 16: valinin istemi üzerine, Emniyet Genel Müdürünün önerisi ve İçişleri Bakanının onayı ile geçici görevlendirme yapılır.",
+     "l": 3,
+     "k": "3201 s. K. ek m. 16"
+    },
+    {
+     "q": "Polis meslek eğitim merkezleri hangi kararla açılır?",
+     "o": [
+      "İçişleri Bakanı onayı",
+      "Cumhurbaşkanı kararı",
+      "YÖK kararı",
+      "Emniyet Genel Müdürü onayı",
+      "TBMM kararı"
+     ],
+     "a": 1,
+     "e": "Ek m. 24: polis memuru ihtiyacını karşılamak üzere Cumhurbaşkanı kararı ile polis meslek eğitim merkezleri açılabilir.",
+     "l": 2,
+     "k": "3201 s. K. ek m. 24"
+    },
+    {
+     "q": "Polis meslek eğitim merkezlerine ön lisans mezunu alımı hangi sınırla mümkündür?",
+     "o": [
+      "Kontenjanın %10'u",
+      "Kontenjanın %15'i",
+      "Kontenjanın %20'si",
+      "Kontenjanın %25'i",
+      "Sınır yoktur"
+     ],
+     "a": 2,
+     "e": "Ek m. 24: toplam kontenjanın %20'sini aşmamak kaydıyla ön lisans mezunu da alınabilir.",
+     "l": 2,
+     "k": "3201 s. K. ek m. 24"
+    },
+    {
+     "q": "Özel harekât birimlerinde istihdam için polis meslek eğitim merkezine KPSS şartı aranmadan alınacaklarda yaş sınırı nedir?",
+     "o": [
+      "25 yaşından gün almamış",
+      "26 yaşından gün almamış",
+      "27 yaşından gün almamış",
+      "28 yaşından gün almamış",
+      "30 yaşından gün almamış"
+     ],
+     "a": 3,
+     "e": "Ek m. 24: yirmi sekiz yaşından gün almamış, en az lise mezunları fiziki yeterlilik ve mülakatla alınabilir.",
+     "l": 2,
+     "k": "3201 s. K. ek m. 24"
+    },
+    {
+     "q": "Polis meslek eğitim merkezini bitirip aday polis memuru olarak atananlar kaç yıl başka kurumlara nakil yoluyla atanamaz?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "a": 3,
+     "e": "Ek m. 24: atanma tarihinden itibaren altı yıl süreyle başka kurumlara nakil yoluyla atanamazlar.",
+     "l": 2,
+     "k": "3201 s. K. ek m. 24"
+    },
+    {
+     "q": "3201 sayılı Kanun'a göre komiser ve polislere yıllık izinleri dışında haftada ne kadar izin verilir?",
+     "o": [
+      "12 saat",
+      "24 saat",
+      "36 saat",
+      "48 saat",
+      "72 saat"
+     ],
+     "a": 1,
+     "e": "M. 61: komiser ve polislere senelik mezuniyetlerinden başka haftada 24 saat izin verilir.",
+     "l": 2,
+     "k": "3201 s. K. m. 61"
+    },
+    {
+     "q": "Olağanüstü durumlarda yaşamını ortaya koyarak büyük yararlılık gösteren emniyet mensubuna aylığının kaç katına kadar para ödülü verilebilir?",
+     "o": [
+      "İki ile beş katı",
+      "Üç ile on katı",
+      "Altı ile yirmi dört katı",
+      "On ile otuz katı",
+      "Bir ile üç katı"
+     ],
+     "a": 2,
+     "e": "M. 86 (B): fiilen aldıkları aylık tutarlarının altı katından yirmi dört katına kadar para ödülü verilir.",
+     "l": 3,
+     "k": "3201 s. K. m. 86"
+    },
+    {
+     "q": "Emniyet teşkilatında bireysel performans değerlendirmesi en az ne sıklıkla yapılır?",
+     "o": [
+      "Ayda bir",
+      "Üç ayda bir",
+      "Altı ayda bir",
+      "Yılda en az bir kez",
+      "İki yılda bir"
+     ],
+     "a": 3,
+     "e": "M. 85: performans değerlendirmesi yılda en az bir kez yapılır.",
+     "l": 1,
+     "k": "3201 s. K. m. 85"
+    },
+    {
+     "q": "Ek m. 33'e göre Emniyet Teşkilatının eylem ve işlemleri kimler tarafından denetlenir ve teftiş edilir?",
+     "o": [
+      "Yalnız Sayıştay",
+      "İçişleri Bakanlığı, mülki idare amirleri ve kendi amirleri",
+      "Yalnız Cumhuriyet savcıları",
+      "Kamu Denetçiliği Kurumu",
+      "Yalnız TBMM"
+     ],
+     "a": 1,
+     "e": "Ek m. 33: Emniyet Teşkilatının her türlü göreviyle ilgili eylem ve işlemleri İçişleri Bakanlığı, mülki idare amirleri ve kendi amirleri tarafından denetlenir ve teftiş edilir.",
+     "l": 2,
+     "k": "3201 s. K. ek m. 33"
+    }
+   ]
+  },
+  {
+   "id": "km_jandarma",
+   "title": "Jandarma Teşkilat, Görev ve Yetkileri Kanunu (2803)",
+   "minutes": 14,
+   "kaynak": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu",
+   "summary": [
+    [
+     "Tanım ve bağlılık (m. 3–4)",
+     "Jandarma, emniyet ve asayiş ile kamu düzeninin korunmasını sağlayan silahlı genel kolluk kuvvetidir. Jandarma Genel Komutanlığı 2016'dan beri İçişleri Bakanlığına bağlıdır."
+    ],
+    [
+     "Kuruluş ve Genel Komutan (m. 5–6)",
+     "Kuruluş ve konuşu İçişleri Bakanlığı düzenler; seferberlikte Kuvvet Komutanlıkları emrine girecek birlikler için Genelkurmay görüşü alınır. Mülki taksimat esastır; bölge komutanı konuşlu olduğu ilin valisine karşı sorumludur. Genel Komutan tüm teşkilatın komutanıdır."
+    ],
+    [
+     "Görevler (m. 7–9)",
+     "Mülki (asayiş, kaçakçılık, cezaevi dış koruması), adli (işlenmiş suçlar) ve askerî görevler. Seferberlik ve savaşta Cumhurbaşkanı kararıyla belirlenen bölümler Kuvvet Komutanlıkları emrine girer. Mevzuatın öngörmediği görev jandarmadan istenemez."
+    ],
+    [
+     "Sorumluluk alanı (m. 10)",
+     "Belediye sınırları dışı veya polis teşkilatı olmayan yerler. İçişleri Bakanı bir il veya ilçenin tamamını polis ya da jandarma alanı yapabilir. Sınırları vali/kaymakam başkanlığındaki komisyon belirler; belediye değişikliğinde en geç üç ayda yeniden düzenlenir."
+    ],
+    [
+     "Akademi (m. 13/A)",
+     "İçişleri Bakanlığına bağlı Jandarma ve Sahil Güvenlik Akademisi; Başkanı ve dekanları İçişleri Bakanı atar. 7599 sayılı Kanunla (2026) fakülte ve MYO adayları için 1 Ocak itibarıyla 21 yaş sınırı, siyasi partiye üye olmama gibi şartlar kanuna yazıldı. Disiplinsizlikle ilişiği kesilen dört kat tazminat öder."
+    ],
+    [
+     "Atama ve soruşturma (m. 14–15)",
+     "Üst makamlar dışındaki atamalar İçişleri Bakanınca; il içi yer değiştirme vali tarafından yapılır. Mülki görev suçlarında 4483, adli görev suçlarında CMK 161/5, kişisel suçlarda genel hükümler uygulanır."
+    ],
+    [
+     "Mali hükümler ve izin",
+     "Bütçe İçişleri Bakanlığı bünyesinde ayrı düzenlenir. Asayiş tazminatı komando-sınır birliklerinde %52, diğerlerinde %40. Yıllık izin 30 gün, mazeret 15 gün, devirle en çok 60 gün."
+    ],
+    [
+     "Denetim ve iletişim",
+     "Eylem ve işlemler İçişleri Bakanlığı, mülki amirler ve kendi amirlerince denetlenir. Vali, il ve ilçe jandarma komutanları için yıllık değerlendirme raporu düzenler. İletişim denetimi kendi alanında, Ankara ağır ceza üyesinin kararıyla, en çok üç ay."
+    ]
+   ],
+   "mustKnow": [
+    "Jandarma silahlı genel kolluk kuvvetidir (m. 3).",
+    "Jandarma Genel Komutanlığı İçişleri Bakanlığına bağlıdır (m. 4).",
+    "Kuruluşta mülki taksimat esastır (m. 5).",
+    "Cezaevi dış koruması jandarmanın mülki görevidir (m. 7).",
+    "Seferberlikte Cumhurbaşkanı kararıyla Kuvvet Komutanlıkları emrine girer (m. 8).",
+    "Mevzuatın öngörmediği görev jandarmadan istenemez (m. 9).",
+    "Bir il/ilçenin tamamını İçişleri Bakanı polis veya jandarma alanı yapabilir (m. 10).",
+    "Akademi Başkanı ve dekanları İçişleri Bakanı atar (m. 13/A).",
+    "Mülki görev suçu 4483; adli görev suçu CMK 161/5 (m. 15).",
+    "Asayiş tazminatı %52 (komando-sınır) / %40 (diğer)."
+   ],
+   "haps": [
+    {
+     "f": "Jandarmanın güncel tanımı?",
+     "b": "Emniyet ve asayiş ile kamu düzeninin korunmasını sağlayan silahlı genel kolluk kuvveti; İçişleri Bakanlığına bağlı.",
+     "hot": true
+    },
+    {
+     "f": "Jandarmanın üç görev türü?",
+     "b": "Mülki (asayiş, kaçakçılık, cezaevi dış koruması), adli (işlenmiş suçlar), askerî."
+    },
+    {
+     "f": "Polis-jandarma sınırını kim belirler?",
+     "b": "İlçede kaymakam, ilde vali veya vali yardımcısı başkanlığında jandarma ve emniyet temsilcilerinden oluşan komisyon.",
+     "hot": true
+    },
+    {
+     "f": "Jandarma personelinin görev suçlarında usul?",
+     "b": "Mülki görev: 4483 sayılı Kanun. Adli görev: CMK m. 161/5. Kişisel suç: genel hükümler."
+    },
+    {
+     "f": "Akademi öğrencisinin tazminatı?",
+     "b": "Sağlık dışı nedenle ilişik: masrafın 2 katı; disiplinsizlik: 4 katı (kanuni faiziyle). Şehit/malul yakınları akademik başarısızlıkta muaf."
+    },
+    {
+     "f": "Jandarmada yıllık izin?",
+     "b": "30 gün (yol hariç) + 15 güne kadar mazeret; devredilen izinle toplam en çok 60 gün."
+    }
+   ],
+   "questions": [
+    {
+     "q": "2803 sayılı Kanun'a göre jandarmanın tanımı hangisidir?",
+     "o": [
+      "Millî Savunma Bakanlığına bağlı askerî kolluk",
+      "Silahlı genel kolluk kuvveti",
+      "Özel kolluk birimi",
+      "Silahsız idari kolluk",
+      "Sınır muhafaza teşkilatı"
+     ],
+     "a": 1,
+     "e": "M. 3: Jandarma emniyet ve asayiş ile kamu düzeninin korunmasını sağlayan silahlı genel kolluk kuvvetidir.",
+     "l": 1,
+     "k": "2803 s. K. m. 3"
+    },
+    {
+     "q": "2803 sayılı Kanun'a göre Jandarma Genel Komutanlığı teşkilat bakımından hangi bakanlığın bağlı kuruluşudur?",
+     "o": [
+      "Millî Savunma Bakanlığı",
+      "Adalet Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Dışişleri Bakanlığı",
+      "Cumhurbaşkanlığı İdari İşler Başkanlığı"
+     ],
+     "a": 2,
+     "e": "M. 4: Jandarma Genel Komutanlığı İçişleri Bakanlığına bağlıdır.",
+     "l": 1,
+     "k": "2803 s. K. m. 4"
+    },
+    {
+     "q": "2803 sayılı Kanun'a göre jandarma birliklerinin kuruluşu ve konuşu düzenlenirken hangi bölünme dikkate alınır?",
+     "o": [
+      "Nüfus yoğunluğu",
+      "Mülki taksimat",
+      "Coğrafi bölgeler",
+      "Askerî garnizonlar",
+      "Seçim çevreleri"
+     ],
+     "a": 1,
+     "e": "M. 5: jandarma birliklerinin kuruluş ve konuşlarının düzenlenmesinde mülki taksimat esas alınır.",
+     "l": 1,
+     "k": "2803 s. K. m. 5"
+    },
+    {
+     "q": "Birden çok ili içine alan jandarma bölge komutanı kime karşı sorumludur?",
+     "o": [
+      "Jandarma Genel Komutanına",
+      "Bölgedeki tüm valilere",
+      "Bölge teşkilatının konuşlu bulunduğu ilin valisine",
+      "Genelkurmay Başkanına",
+      "İçişleri Bakan Yardımcısına"
+     ],
+     "a": 2,
+     "e": "M. 5: bölge komutanı, bölge teşkilatının konuşlu bulunduğu ilin valisine karşı sorumlu olarak görev yapar.",
+     "l": 2,
+     "k": "2803 s. K. m. 5"
+    },
+    {
+     "q": "Seferberlik ve savaşta Kuvvet Komutanlıkları emrine girecek jandarma birliklerinin kuruluşunun düzenlenmesinde kimin görüşü alınır?",
+     "o": [
+      "Millî Güvenlik Kurulunun",
+      "Genelkurmay Başkanlığının",
+      "TBMM'nin",
+      "Dışişleri Bakanlığının",
+      "Valilerin"
+     ],
+     "a": 1,
+     "e": "M. 5: bu birliklerin kuruluş ve kadrolarıyla konuş yerlerinin düzenlenmesinde Genelkurmay Başkanlığının görüşü alınır.",
+     "l": 2,
+     "k": "2803 s. K. m. 5"
+    },
+    {
+     "q": "Ceza infaz kurumlarının dış korunması jandarmanın hangi görevleri arasındadır?",
+     "o": [
+      "Adli görevler",
+      "Askerî görevler",
+      "Mülki görevler",
+      "Seferberlik görevleri",
+      "Özel kolluk görevleri"
+     ],
+     "a": 2,
+     "e": "M. 7 (a): ceza infaz kurumları ve tutukevlerinin dış korunmalarını yapmak mülki görevler arasında sayılmıştır.",
+     "l": 1,
+     "k": "2803 s. K. m. 7"
+    },
+    {
+     "q": "Kaçakçılığı men, takip ve tahkik etmek jandarmanın hangi görev türündedir?",
+     "o": [
+      "Mülki",
+      "Adli",
+      "Askerî",
+      "Seferberlik",
+      "Diplomatik"
+     ],
+     "a": 0,
+     "e": "M. 7 (a): kaçakçılığı men, takip ve tahkik etmek mülki görevler arasındadır.",
+     "l": 2,
+     "k": "2803 s. K. m. 7"
+    },
+    {
+     "q": "Seferberlik ve savaş hallerinde jandarma birliklerinin hangi bölümlerinin Kuvvet Komutanlıkları emrine gireceği hangi kararla belirlenir?",
+     "o": [
+      "İçişleri Bakanı onayı",
+      "Genelkurmay Başkanı emri",
+      "Cumhurbaşkanı kararı",
+      "TBMM kararı",
+      "Jandarma Genel Komutanı emri"
+     ],
+     "a": 2,
+     "e": "M. 8: Cumhurbaşkanı kararıyla belirlenecek bölümleriyle Kuvvet Komutanlıkları emrine girer, kalanı normal görevine devam eder.",
+     "l": 2,
+     "k": "2803 s. K. m. 8"
+    },
+    {
+     "q": "İllerde garnizon komutanının talebi halinde jandarmaya askerî görev verilmesini kim onaylar?",
+     "o": [
+      "Vali",
+      "İçişleri Bakanı",
+      "Jandarma Genel Komutanı",
+      "Genelkurmay Başkanı",
+      "Kaymakam"
+     ],
+     "a": 0,
+     "e": "M. 8: illerde garnizon komutanının talep etmesi halinde valinin onayıyla askerî görevler de yapılır.",
+     "l": 3,
+     "k": "2803 s. K. m. 8"
+    },
+    {
+     "q": "“Kanun ve nizamlar ile bunlara dayalı emir ve kararların öngörmediği hiçbir görev jandarmadan istenemez.” hükmü hangi başlık altındadır?",
+     "o": [
+      "Hizmet sınırı",
+      "Bağlılık",
+      "Silah kullanma",
+      "Disiplin",
+      "Bütçe"
+     ],
+     "a": 0,
+     "e": "Bu hüküm m. 9 “Hizmet sınırı” başlığındadır.",
+     "l": 2,
+     "k": "2803 s. K. m. 9"
+    },
+    {
+     "q": "Jandarmanın genel görev ve sorumluluk alanı hangisidir?",
+     "o": [
+      "İl merkezleri",
+      "Belediye hudutları dışında kalan veya polis teşkilatı bulunmayan yerler",
+      "Yalnız sınır bölgeleri",
+      "Büyükşehir belediye sınırları",
+      "Askerî yasak bölgeler"
+     ],
+     "a": 1,
+     "e": "M. 10: jandarmanın alanı polis görev sahası dışı olup il ve ilçe belediye hudutları dışında kalan veya polis teşkilatı bulunmayan yerlerdir.",
+     "l": 1,
+     "k": "2803 s. K. m. 10"
+    },
+    {
+     "q": "Bir ilçenin tamamının polis ya da jandarma görev alanı olarak belirlenmesine kim karar verir?",
+     "o": [
+      "Kaymakam",
+      "Vali",
+      "İçişleri Bakanı",
+      "Belediye meclisi",
+      "Cumhurbaşkanı"
+     ],
+     "a": 2,
+     "e": "M. 10: İçişleri Bakanının kararıyla bir il veya ilçenin tamamı polis ya da jandarma görev ve sorumluluk alanı olarak belirlenebilir.",
+     "l": 2,
+     "k": "2803 s. K. m. 10"
+    },
+    {
+     "q": "İlçelerde jandarma ve polis sorumluluk alanı sınırlarını belirleyen komisyona kim başkanlık eder?",
+     "o": [
+      "İlçe jandarma komutanı",
+      "İlçe emniyet müdürü",
+      "Kaymakam",
+      "Belediye başkanı",
+      "Cumhuriyet başsavcısı"
+     ],
+     "a": 2,
+     "e": "M. 10: ilçelerde kaymakam, illerde vali veya görevlendireceği vali yardımcısı başkanlığında komisyon kurulur.",
+     "l": 1,
+     "k": "2803 s. K. m. 10"
+    },
+    {
+     "q": "Belediye sınırlarında değişiklik olması halinde sorumluluk alanları en geç ne kadar sürede yeniden düzenlenir?",
+     "o": [
+      "Bir ay",
+      "İki ay",
+      "Üç ay",
+      "Altı ay",
+      "Bir yıl"
+     ],
+     "a": 2,
+     "e": "M. 10: değişikliğin yürürlüğe girdiği tarihten itibaren en geç üç ay içerisinde sorumluluk alanları yeniden düzenlenir.",
+     "l": 2,
+     "k": "2803 s. K. m. 10"
+    },
+    {
+     "q": "Jandarma kendi sorumluluk alanında yetersiz kalırsa polisin jandarma alanında geçici görevlendirilmesine kim karar verir?",
+     "o": [
+      "İçişleri Bakanı",
+      "Mahallî mülki amirler",
+      "Jandarma Genel Komutanı",
+      "Emniyet Genel Müdürü",
+      "Cumhuriyet savcısı"
+     ],
+     "a": 1,
+     "e": "M. 10: jandarma veya emniyet yetersiz kaldığında mahallî mülki amirler tarafından birbirlerinin sahalarında geçici görevlendirilebilir.",
+     "l": 2,
+     "k": "2803 s. K. m. 10"
+    },
+    {
+     "q": "EGM, Sahil Güvenlik ve Jandarma arasında personelin geçici görevlendirilmesi yetkisi kime aittir ve bu yetki kime devredilebilir?",
+     "o": [
+      "Cumhurbaşkanı – Bakanlara",
+      "İçişleri Bakanı – Valilere",
+      "Vali – Kaymakamlara",
+      "Jandarma Genel Komutanı – İl komutanlarına",
+      "Emniyet Genel Müdürü – İl emniyet müdürlerine"
+     ],
+     "a": 1,
+     "e": "M. 12: İçişleri Bakanı her kademedeki personeli geçici görevlendirebilir ve bu yetkisini il valilerine devredebilir.",
+     "l": 3,
+     "k": "2803 s. K. m. 12"
+    },
+    {
+     "q": "Jandarma Hizmetleri Sınıfı personelinin özlük işlerinde 2803'te hüküm bulunmayan hallerde genel olarak hangi kanun uygulanır?",
+     "o": [
+      "926 sayılı TSK Personel Kanunu",
+      "657 sayılı Devlet Memurları Kanunu",
+      "211 sayılı İç Hizmet Kanunu",
+      "3201 sayılı Emniyet Teşkilatı Kanunu",
+      "4857 sayılı İş Kanunu"
+     ],
+     "a": 1,
+     "e": "M. 13: hüküm bulunmayan hallerde 657 sayılı DMK uygulanır; nasıp, terfi ve mali haklarda ise 926 ve ilgili kanunlar uygulanır.",
+     "l": 2,
+     "k": "2803 s. K. m. 13"
+    },
+    {
+     "q": "Hizmetine ihtiyaç duyulan jandarma generalleri İçişleri Bakanının onayıyla en çok kaç yaşına kadar görevde bırakılabilir?",
+     "o": [
+      "60",
+      "62",
+      "63",
+      "65",
+      "67"
+     ],
+     "a": 3,
+     "e": "M. 13: albaylar 60, generaller 65 yaşına kadar İçişleri Bakanının onayıyla görevde bırakılabilir.",
+     "l": 3,
+     "k": "2803 s. K. m. 13"
+    },
+    {
+     "q": "Jandarma ve Sahil Güvenlik Akademisi hangi bakanlığa bağlıdır?",
+     "o": [
+      "Millî Savunma Bakanlığı",
+      "Millî Eğitim Bakanlığı",
+      "İçişleri Bakanlığı",
+      "Adalet Bakanlığı",
+      "YÖK"
+     ],
+     "a": 2,
+     "e": "M. 13/A: İçişleri Bakanlığına bağlı Jandarma ve Sahil Güvenlik Akademisi kurulmuştur; ihtiyaçları Jandarma Genel Komutanlığı bütçesinden karşılanır.",
+     "l": 1,
+     "k": "2803 s. K. m. 13/A"
+    },
+    {
+     "q": "Jandarma ve Sahil Güvenlik Akademisi Başkanını kim atar?",
+     "o": [
+      "Cumhurbaşkanı",
+      "YÖK Başkanı",
+      "İçişleri Bakanı",
+      "Jandarma Genel Komutanı",
+      "Sahil Güvenlik Komutanı"
+     ],
+     "a": 2,
+     "e": "M. 13/A: Akademi Başkanı İçişleri Bakanı tarafından atanır; en fazla dört başkan yardımcısı da Bakan tarafından atanır.",
+     "l": 1,
+     "k": "2803 s. K. m. 13/A"
+    },
+    {
+     "q": "7599 sayılı Kanunla yapılan düzenlemeye göre Akademinin fakülte ve meslek yüksekokuluna başvuracak adaylar başvuru yılının 1 Ocak tarihi itibarıyla kaç yaşını bitirmemiş olmalıdır?",
+     "o": [
+      "18",
+      "20",
+      "21",
+      "22",
+      "24"
+     ],
+     "a": 2,
+     "e": "M. 13/A (2026 eki): düzeltilmemiş nüfus kaydına göre başvuru yılının ocak ayının biri itibarıyla yirmi bir yaşını bitirmemiş olmak gerekir.",
+     "l": 2,
+     "k": "2803 s. K. m. 13/A"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 2026'da 2803'e eklenen Akademi fakülte ve MYO adaylarında aranan şartlardan biri değildir?",
+     "o": [
+      "Yalnızca Türk vatandaşı olmak",
+      "Herhangi bir siyasi partiye üye olmamak",
+      "Kumar oynamaktan idari yaptırım uygulanmamış olmak",
+      "En az bir yabancı dil bilmek",
+      "Kamu haklarından yasaklı olmamak"
+     ],
+     "a": 3,
+     "e": "Kanunda vatandaşlık, siyasi parti üyeliği, kumar, kamu hakları, sabıka gibi şartlar sayılır; yabancı dil bilme şartı sayılmamıştır.",
+     "l": 2,
+     "k": "2803 s. K. m. 13/A"
+    },
+    {
+     "q": "Kendi hesabına okuyup muvazzaf subay olmak isteyen adaylar için sıralamaya esas puan nasıl hesaplanır?",
+     "o": [
+      "Yalnız YKS puanı",
+      "KPSS puanının %60'ı ve ALES puanının %40'ı",
+      "KPSS'nin %50'si ve mülakatın %50'si",
+      "Yalnız ALES puanı",
+      "YDS puanının %100'ü"
+     ],
+     "a": 1,
+     "e": "M. 13/A (2026): subaylar için KPSS puanının %60'ı ile ALES puanının %40'ının toplamı; astsubaylar için KPSS puanı esas alınır.",
+     "l": 3,
+     "k": "2803 s. K. m. 13/A"
+    },
+    {
+     "q": "Akademide disiplinsizlik nedeniyle ilişiği kesilen öğrenci öğretim masraflarının kaç katını tazminat olarak öder?",
+     "o": [
+      "Bir katını",
+      "İki katını",
+      "Üç katını",
+      "Dört katını",
+      "Beş katını"
+     ],
+     "a": 3,
+     "e": "M. 13/A (2024): sağlık dışı nedenle ilişiği kesilenler iki katını, disiplinsizlik nedeniyle ilişiği kesilenler dört katını kanuni faiziyle öder.",
+     "l": 2,
+     "k": "2803 s. K. m. 13/A"
+    },
+    {
+     "q": "Nokta ataması yapılmayan jandarma subay ve astsubaylarının il içi yer değiştirmelerini kim yapar?",
+     "o": [
+      "İçişleri Bakanı",
+      "Jandarma Genel Komutanı",
+      "Vali",
+      "Kaymakam",
+      "İl jandarma komutanı"
+     ],
+     "a": 2,
+     "e": "M. 14: nokta ataması yapılmayanlar valilik emrine atanır; istihdam yerleri ve il içi yer değiştirmeleri vali tarafından yapılır.",
+     "l": 2,
+     "k": "2803 s. K. m. 14"
+    },
+    {
+     "q": "Jandarma personelinin mülki görevlerinden doğan suçlarında hangi kanuna göre işlem yapılır?",
+     "o": [
+      "5271 sayılı CMK m. 161/5",
+      "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+      "1632 sayılı Askerî Ceza Kanunu",
+      "Genel hükümler",
+      "6413 sayılı TSK Disiplin Kanunu"
+     ],
+     "a": 1,
+     "e": "M. 15 (b): mülki görevlerden doğan suçlarda 4483 sayılı Kanun hükümlerine göre işlem yapılır.",
+     "l": 2,
+     "k": "2803 s. K. m. 15"
+    },
+    {
+     "q": "Jandarma personelinin adli görevlerinden doğan suçlarında hangi hüküm uygulanır?",
+     "o": [
+      "4483 sayılı Kanun",
+      "CMK m. 161/5",
+      "Askerî Ceza Kanunu",
+      "İl İdaresi Kanunu",
+      "7068 sayılı Kanun"
+     ],
+     "a": 1,
+     "e": "M. 15 (c): adli görevlerden doğan suçlarda CMK'nın 161. maddesinin beşinci fıkrası uygulanır.",
+     "l": 2,
+     "k": "2803 s. K. m. 15"
+    },
+    {
+     "q": "2803 m. 15/A'ya göre jandarma hizmet binalarında erbaş ve erlerin aranmasında birlik komutanının yazılı emri kaç saat içinde hâkimin onayına sunulur?",
+     "o": [
+      "12",
+      "24",
+      "48",
+      "72",
+      "96"
+     ],
+     "a": 1,
+     "e": "M. 15/A: gecikmesinde sakınca bulunan hallerde yirmi dört saat içinde görevli hâkimin onayına sunulması şartıyla birlik komutanının yazılı emriyle arama yapılır.",
+     "l": 3,
+     "k": "2803 s. K. m. 15/A"
+    },
+    {
+     "q": "Jandarma Genel Komutanlığının bütçesi nasıl düzenlenir?",
+     "o": [
+      "Millî Savunma Bakanlığı bütçesi içinde",
+      "İçişleri Bakanlığı bünyesinde, Bakanlık bütçesinden ayrı olarak",
+      "Genelkurmay bütçesi içinde",
+      "Valilik bütçeleri içinde",
+      "Döner sermaye ile"
+     ],
+     "a": 1,
+     "e": "M. 18: bütçe İçişleri Bakanlığının bünyesinde ve bu Bakanlığın bütçesinden ayrı olarak düzenlenir.",
+     "l": 2,
+     "k": "2803 s. K. m. 18"
+    },
+    {
+     "q": "Komando ve sınır birliklerinde görevli jandarma personeline ödenen asayiş tazminatının üst sınırı en yüksek devlet memuru aylığının yüzde kaçıdır?",
+     "o": [
+      "%27",
+      "%35",
+      "%40",
+      "%52",
+      "%60"
+     ],
+     "a": 3,
+     "e": "M. 21: komando ve sınır birliklerinde %52, diğer karargâh, birlik ve kurumlarda %40.",
+     "l": 3,
+     "k": "2803 s. K. m. 21"
+    },
+    {
+     "q": "İlçe jandarma komutanı hakkındaki yıllık değerlendirme raporunu kim düzenler?",
+     "o": [
+      "Kaymakam",
+      "Kaymakamın değerlendirmesi alınarak il valisi",
+      "İl jandarma komutanı",
+      "Jandarma Genel Komutanı",
+      "İçişleri Bakanı"
+     ],
+     "a": 1,
+     "e": "Ek m. 2: ilçe jandarma komutanı hakkında kaymakamın değerlendirmesi alınarak il valisi her yıl sonunda rapor düzenler.",
+     "l": 2,
+     "k": "2803 s. K. ek m. 2"
+    },
+    {
+     "q": "Jandarma subay ve astsubaylarının yıllık izin süresi ne kadardır?",
+     "o": [
+      "20 gün",
+      "24 gün",
+      "30 gün",
+      "45 gün",
+      "60 gün"
+     ],
+     "a": 2,
+     "e": "Ek m. 3: personelin her yıl otuz gün yıllık izin hakkı vardır; yol bu süreye dahil değildir.",
+     "l": 1,
+     "k": "2803 s. K. ek m. 3"
+    },
+    {
+     "q": "Jandarma personeline kendisinin veya çocuğunun evlenmesi halinde isteği üzerine kaç güne kadar mazeret izni verilebilir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "Ek madde 3: evlenmede 7 güne, eşin doğumu ve yakın ölümlerinde 10 güne kadar mazeret izni verilebilir.",
+     "l": 3,
+     "k": "2803 s. K. ek m. 3"
+    },
+    {
+     "q": "Jandarmanın iletişimin denetlenmesine ilişkin ek m. 5 kapsamındaki yetkisiyle ilgili hangisi doğrudur?",
+     "o": [
+      "Tüm ülkede sınırsız uygulanır.",
+      "Sadece kendi sorumluluk alanında ve Ankara ağır ceza mahkemesi üyesinin kararıyla uygulanır.",
+      "Valinin kararı yeterlidir.",
+      "Süre sınırı yoktur.",
+      "Kararı Jandarma Genel Komutanı tek başına verir ve onaya gerek yoktur."
+     ],
+     "a": 1,
+     "e": "Ek m. 5: önleyici amaçla sadece kendi sorumluluk alanında; yetkili hâkim Ankara ağır ceza mahkemesi üyesidir; kararlar en fazla üç ay için verilir.",
+     "l": 3,
+     "k": "2803 s. K. ek m. 5"
+    },
+    {
+     "q": "Jandarma Genel Komutanlığında uzman erbaş adaylarında başvuru yılının 1 Ocak tarihi itibarıyla aranan yaş şartı hangisidir?",
+     "o": [
+      "22 yaşını bitirmemiş",
+      "25 yaşını bitirmemiş",
+      "27 yaşını bitirmemiş",
+      "30 yaşını bitirmemiş",
+      "32 yaşını bitirmemiş"
+     ],
+     "a": 2,
+     "e": "Ek m. 13: uzman erbaş adaylarının müracaat yılının ocak ayının ilk günü itibarıyla yirmi yedi yaşını bitirmemiş olması gerekir.",
+     "l": 3,
+     "k": "2803 s. K. ek m. 13"
+    }
+   ]
+  },
+  {
+   "id": "km_bekci",
+   "title": "Çarşı ve Mahalle Bekçileri Kanunu (7245)",
+   "minutes": 12,
+   "kaynak": "7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu",
+   "summary": [
+    [
+     "İstihdam ve amirlik (m. 1–2)",
+     "Bekçiler, genel kolluğa yardımcı olmak üzere emniyet ve jandarma teşkilatları bünyesinde istihdam edilen silahlı kolluktur. 7533 sayılı Kanunla (2024) emniyette polis memuru ve üstü, jandarmada subay, astsubay ve uzman jandarma çavuşlar bekçilerin rütbece üstüdür."
+    ],
+    [
+     "Şartlar ve sınav (m. 3)",
+     "Türk vatandaşı, en az lise, erkekler için askerlik bitmiş, sınav yılı 1 Ocak itibarıyla 18 yaşını tamamlamış ve 31 yaşından gün almamış; siyasi partiye üye olmama; son bir yıldır başvurulan ilde yerleşik olma. Sınav Polis Akademisi Başkanlığı veya Jandarma ve Sahil Güvenlik Akademisi Başkanlığınca yapılır: yazılı (en az 50), fiziki yeterlilik (en az 60), mülakat (en az 70). Başarı puanı: yazılı %25 + fiziki %25 + mülakat %50."
+    ],
+    [
+     "Atama ve adaylık (m. 4)",
+     "Başarılılar İçişleri Bakanının onayıyla aday memur olarak atanır. Adaylık bir yıldan az, iki yıldan fazla olamaz; en az üç ay temel ve hazırlayıcı eğitim verilir. Başarısızlık, devamsızlık, aylıktan kesme veya kademe durdurma cezasında ilişik Bakan onayıyla kesilir."
+    ],
+    [
+     "Halka yardım ve önleyici görevler (m. 5–6)",
+     "Yardıma muhtaçlara yardım, şiddet riski taşıyan kadın ve çocukları en yakın genel kolluğa teslim, adres tarifi, afette uyarı; devriye, konut-işyeri-araç güvenlik tedbirleri, şüpheli durum bildirimi, kabahatleri önleyip genel kolluğa bildirme, trafiğe engel taşıtların kaldırılması."
+    ],
+    [
+     "Durdurma, kimlik sorma, yoklama (m. 7)",
+     "Yalnız görev bölgesi ve çalışma saatleriyle sınırlı; makul sebep şart. Kimliği belirlenemeyen kişi tutulur ve genel kolluk derhal haberdar edilir. Yeterli şüphede el ile dıştan yoklama ve aracın dışarıdan görünen bölümlerinin kontrolü yapılabilir; üst ve araç araması yapılamaz."
+    ],
+    [
+     "Adli görev, zor ve silah (m. 8–10)",
+     "Suç işlenirken veya izleri meydanda iken şüpheliyi yakalama, zarar vermesini önleme, delilleri muhafaza, tanık kimliğini tespit; yakalama-tutuklama kararlı kişileri yakalayıp genel kolluğa teslim. PVSK m. 16'daki zor ve silah kullanma yetkisine sahiptir."
+    ],
+    [
+     "Çalışma düzeni (m. 11–14)",
+     "Kolluk dışı işte çalıştırılamaz. Haftalık 40 saat; vali onayıyla en çok 56 saate çıkarılabilir. Günlük çalışma esas olarak gün batımından doğuşa kadar; zorunluluk hâllerinde İçişleri Bakanının onayıyla bu dilim dışında çalıştırılabilir. Disiplin, ödül ve performansta bağlı olduğu teşkilatın hükümleri uygulanır."
+    ]
+   ],
+   "mustKnow": [
+    "Bekçiler genel kolluğa yardımcı silahlı kolluktur; emniyet ve jandarma bünyesinde istihdam edilir (m. 2).",
+    "Yaş: sınav yılı 1 Ocak itibarıyla 18'i tamamlamış, 31'den gün almamış (m. 3).",
+    "Başarı barajı: yazılı 50, fiziki 60, mülakat 70; ağırlık %25-%25-%50 (m. 3).",
+    "Adaylık 1–2 yıl, en az 3 ay temel ve hazırlayıcı eğitim (m. 4).",
+    "Atama ve ilişik kesme İçişleri Bakanının onayıyla (m. 4).",
+    "Durdurma yalnız görev bölgesi ve çalışma saatlerinde, makul sebeple (m. 7).",
+    "Üst ve araç araması yapamaz; yalnız el ile dıştan yoklama (m. 7/6).",
+    "PVSK m. 16'daki zor ve silah kullanma yetkisine sahiptir (m. 9).",
+    "Haftalık 40 saat, vali onayıyla en çok 56 saat (m. 12).",
+    "772 sayılı eski Bekçi Kanunu yürürlükten kaldırıldı (m. 16)."
+   ],
+   "haps": [
+    {
+     "f": "Bekçinin hukuki niteliği?",
+     "b": "Genel kolluk kuvvetlerine yardımcı, emniyet ve jandarma bünyesinde silahlı kolluk (m. 2).",
+     "hot": true
+    },
+    {
+     "f": "Bekçi yaş sınırı?",
+     "b": "Sınav yılının 1 Ocak'ı itibarıyla 18 yaşını tamamlamış, 31 yaşından gün almamış (m. 3/ç).",
+     "hot": true
+    },
+    {
+     "f": "Bekçi sınavı başarı puanları?",
+     "b": "Yazılı ≥50, fiziki ≥60, mülakat ≥70; sıralama puanı yazılı %25 + fiziki %25 + mülakat %50.",
+     "hot": true
+    },
+    {
+     "f": "Bekçi üst araması yapabilir mi?",
+     "b": "Hayır. Yeterli şüphede yalnız el ile dıştan yoklama; araçta yalnız dışarıdan görünen bölümler (m. 7/6).",
+     "hot": true
+    },
+    {
+     "f": "Bekçi çalışma süresi?",
+     "b": "Haftalık 40 saat; vali onayıyla en çok 56 saat. Esas olarak gün batımından doğuşa (m. 12)."
+    },
+    {
+     "f": "Bekçinin adli yetkileri?",
+     "b": "Suç işlenirken veya izleri meydanda iken yakalama, zarar önleme, delil muhafazası, tanık kimliği tespiti (m. 8)."
+    },
+    {
+     "f": "Bekçi adaylık süresi?",
+     "b": "1 yıldan az, 2 yıldan fazla olamaz; en az 3 ay temel ve hazırlayıcı eğitim (m. 4)."
+    },
+    {
+     "f": "Bekçiyi kimin rütbece üstü sayılır?",
+     "b": "Emniyette polis memuru ve üstü; jandarmada subay, astsubay, uzman jandarma çavuş (m. 2, 7533 s. K.)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "7245 sayılı Kanun'a göre çarşı ve mahalle bekçilerinin hukuki niteliği hangisidir?",
+     "o": [
+      "Belediyelere bağlı zabıta görevlisi",
+      "Genel kolluğa yardımcı silahlı kolluk",
+      "Özel güvenlik görevlisi",
+      "Silahsız gönüllü güvenlik personeli",
+      "Köy korucusu"
+     ],
+     "a": 1,
+     "e": "M. 2: Genel kolluk kuvvetlerine yardımcı olmak üzere emniyet ve jandarma teşkilatları bünyesinde silahlı bir kolluk olarak istihdam edilir.",
+     "l": 1,
+     "k": "7245 s. K. m. 2"
+    },
+    {
+     "q": "Çarşı ve mahalle bekçileri hangi teşkilatların bünyesinde istihdam edilir?",
+     "o": [
+      "Belediye ve il özel idaresi",
+      "Emniyet ve jandarma teşkilatları",
+      "Valilik ve kaymakamlık",
+      "Sahil Güvenlik ve Gümrük",
+      "Millî Savunma Bakanlığı"
+     ],
+     "a": 1,
+     "e": "M. 2/1: Emniyet ve jandarma teşkilatları bünyesinde istihdam edilirler.",
+     "l": 1,
+     "k": "7245 s. K. m. 2"
+    },
+    {
+     "q": "7533 sayılı Kanunla yapılan düzenlemeye göre Emniyet Genel Müdürlüğü bünyesindeki bekçilerin rütbece üstü kimlerdir?",
+     "o": [
+      "Yalnız emniyet müdürleri",
+      "Polis memuru ve üstü rütbelerdeki personel",
+      "Komiser yardımcısı ve üstü",
+      "Yalnız ilçe emniyet amirleri",
+      "Mülki amirler"
+     ],
+     "a": 1,
+     "e": "M. 2/2: Polis memuru ve üstü rütbelerde bulunan personel, EGM bünyesindeki bekçilerin rütbece üstüdür.",
+     "l": 2,
+     "k": "7245 s. K. m. 2/2"
+    },
+    {
+     "q": "Jandarma Genel Komutanlığı bünyesindeki bekçilerin rütbece üstü olarak sayılmayan hangisidir?",
+     "o": [
+      "Subaylar",
+      "Astsubaylar",
+      "Uzman jandarma çavuşlar",
+      "Jandarma Genel Komutanlığındaki sivil memurlar",
+      "Hiçbiri sayılmaz; hepsi rütbece üsttür"
+     ],
+     "a": 3,
+     "e": "M. 2/3: Subay, astsubay ve uzman jandarma çavuşlar bekçilerin rütbece üstüdür; sivil memurlar sayılmamıştır.",
+     "l": 2,
+     "k": "7245 s. K. m. 2/3"
+    },
+    {
+     "q": "Bekçi adaylarında aranan yaş şartı hangisidir?",
+     "o": [
+      "Başvuru tarihinde 18–30 yaş",
+      "Sınav yılının 1 Ocak'ı itibarıyla 18 yaşını tamamlamış ve 31 yaşından gün almamış",
+      "Sınav tarihinde 20–35 yaş",
+      "Son başvuru tarihinde 21–33 yaş",
+      "Sınav yılının 1 Ocak'ı itibarıyla 18–27 yaş"
+     ],
+     "a": 1,
+     "e": "M. 3/1-ç: Sınavın yapıldığı yılın 1 Ocak tarihi itibarıyla 18 yaşını tamamlamış ve 31 yaşından gün almamış olmak.",
+     "l": 1,
+     "k": "7245 s. K. m. 3/1-ç"
+    },
+    {
+     "q": "Bekçi adaylarında aranan öğrenim şartı hangisidir?",
+     "o": [
+      "En az ortaokul",
+      "En az lise veya dengi",
+      "En az ön lisans",
+      "En az lisans",
+      "Öğrenim şartı yoktur"
+     ],
+     "a": 1,
+     "e": "M. 3/1-b: Son başvuru tarihi itibarıyla en az lise veya dengi okul mezunu olmak.",
+     "l": 1,
+     "k": "7245 s. K. m. 3/1-b"
+    },
+    {
+     "q": "Bekçi adayının yerleşim yeri bakımından aranan şart hangisidir?",
+     "o": [
+      "Son beş yıldır aynı ilçede oturmak",
+      "Son bir yıldır başvuru yapılan ilin sınırları içinde yerleşik olmak",
+      "Doğum yerinin başvurulan il olması",
+      "Son altı aydır aynı mahallede oturmak",
+      "Böyle bir şart yoktur"
+     ],
+     "a": 1,
+     "e": "M. 3/1-ı: Son başvuru tarihi itibarıyla yerleşim yeri son bir yıldır başvuru yapılan ilin sınırları içinde bulunmak.",
+     "l": 2,
+     "k": "7245 s. K. m. 3/1-ı"
+    },
+    {
+     "q": "Bekçi giriş sınavı hangi aşamalardan oluşur?",
+     "o": [
+      "Yazılı ve mülakat",
+      "Yazılı, fiziki yeterlilik ve mülakat",
+      "Fiziki yeterlilik ve sağlık",
+      "Yalnız KPSS puanı",
+      "Yazılı, uygulamalı atış ve mülakat"
+     ],
+     "a": 1,
+     "e": "M. 3/2: Giriş sınavı yazılı sınav, fiziki yeterlilik sınavı ve mülakat sınavı aşamalarından oluşur.",
+     "l": 1,
+     "k": "7245 s. K. m. 3/2"
+    },
+    {
+     "q": "Bekçi giriş sınavını hangi kurumlar yapar?",
+     "o": [
+      "ÖSYM ve valilikler",
+      "Polis Akademisi Başkanlığı veya Jandarma ve Sahil Güvenlik Akademisi Başkanlığı",
+      "İl emniyet müdürlükleri",
+      "Millî Eğitim Bakanlığı",
+      "Cumhurbaşkanlığı İnsan Kaynakları Ofisi"
+     ],
+     "a": 1,
+     "e": "M. 3/2: Sınav Polis Akademisi Başkanlığınca veya Jandarma ve Sahil Güvenlik Akademisi Başkanlığınca yapılır; soruların hazırlanması ÖSYM veya MEB'e yaptırılabilir.",
+     "l": 2,
+     "k": "7245 s. K. m. 3/2"
+    },
+    {
+     "q": "Bekçi sınavında mülakattan başarılı sayılmak için alınması gereken en az puan kaçtır?",
+     "o": [
+      "50",
+      "60",
+      "65",
+      "70",
+      "75"
+     ],
+     "a": 3,
+     "e": "M. 3/3: Yazılıdan 50, fiziki yeterlilikten 60, mülakattan 70 puan alınması şarttır.",
+     "l": 1,
+     "k": "7245 s. K. m. 3/3"
+    },
+    {
+     "q": "Bekçi sınavında başarı sıralamasına esas puanda mülakatın ağırlığı yüzde kaçtır?",
+     "o": [
+      "%25",
+      "%30",
+      "%40",
+      "%50",
+      "%60"
+     ],
+     "a": 3,
+     "e": "M. 3/3: Yazılı %25 + fiziki yeterlilik %25 + mülakat %50.",
+     "l": 2,
+     "k": "7245 s. K. m. 3/3"
+    },
+    {
+     "q": "Yazılı 80, fiziki yeterlilik 60, mülakat 90 puan alan bekçi adayının başarı puanı kaçtır?",
+     "o": [
+      "76",
+      "77,5",
+      "80",
+      "82,5",
+      "85"
+     ],
+     "a": 2,
+     "e": "80×0,25 + 60×0,25 + 90×0,50 = 20 + 15 + 45 = 80.",
+     "l": 3,
+     "k": "7245 s. K. m. 3/3"
+    },
+    {
+     "q": "Sınavları kazanan bekçiler hangi makamın onayı ile aday memur olarak atanır?",
+     "o": [
+      "Vali",
+      "Emniyet Genel Müdürü",
+      "İçişleri Bakanı",
+      "Jandarma Genel Komutanı",
+      "Kaymakam"
+     ],
+     "a": 2,
+     "e": "M. 4/1: İçişleri Bakanının onayı ile aday memur olarak atanırlar.",
+     "l": 1,
+     "k": "7245 s. K. m. 4/1"
+    },
+    {
+     "q": "Bekçilerin adaylık süresi için doğru olan hangisidir?",
+     "o": [
+      "6 ay ile 1 yıl arası",
+      "1 yıldan az, 2 yıldan fazla olamaz",
+      "Tam 2 yıl",
+      "En az 3 yıl",
+      "Adaylık uygulanmaz"
+     ],
+     "a": 1,
+     "e": "M. 4/2: Adaylık süresi bir yıldan az iki yıldan fazla olamaz.",
+     "l": 1,
+     "k": "7245 s. K. m. 4/2"
+    },
+    {
+     "q": "Adaylık süresi içinde bekçilere en az ne kadar süreyle temel ve hazırlayıcı eğitim verilir?",
+     "o": [
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay",
+      "1 yıl"
+     ],
+     "a": 2,
+     "e": "M. 4/2: Adaylık süresi içinde en az üç ay süreyle temel ve hazırlayıcı eğitimler verilir.",
+     "l": 1,
+     "k": "7245 s. K. m. 4/2"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi aday bekçinin memuriyetle ilişiğinin kesilmesi nedenlerinden biri değildir?",
+     "o": [
+      "Temel eğitimde başarısız olmak",
+      "Göreve devamsızlık",
+      "Aylıktan kesme cezası almak",
+      "Kademe ilerlemesinin durdurulması cezası almak",
+      "Uyarma cezası almak"
+     ],
+     "a": 4,
+     "e": "M. 4/3: Aylıktan kesme veya kademe ilerlemesinin durdurulması cezası sayılmış; uyarma cezası sayılmamıştır.",
+     "l": 2,
+     "k": "7245 s. K. m. 4/3"
+    },
+    {
+     "q": "Şiddet mağduru veya şiddete uğrama riski taşıyan bir kadın ya da çocukla karşılaşan bekçinin görevi hangisidir?",
+     "o": [
+      "Kişiyi evine bırakmak",
+      "Kişiyi en yakın genel kolluk birimine teslim etmek",
+      "Kişiyi doğrudan hastaneye götürmek",
+      "Cumhuriyet savcısına götürmek",
+      "Yalnız tutanak tutmak"
+     ],
+     "a": 1,
+     "e": "M. 5/1-b: Şiddet mağduru veya risk taşıyan kadın ve çocukları, kimsesizleri, engellileri ve acizleri en yakın genel kolluk birimlerine teslim etmek.",
+     "l": 1,
+     "k": "7245 s. K. m. 5/1-b"
+    },
+    {
+     "q": "Bekçinin, görev bölgesinde uyuşturucu satıldığından şüphe ettiği bir yerle ilgili görevi nedir?",
+     "o": [
+      "Yeri arayıp delilleri toplamak",
+      "Yeri mühürlemek",
+      "Bağlı olduğu genel kolluk birimine bildirmek",
+      "Kişileri gözaltına almak",
+      "Belediyeye bildirmek"
+     ],
+     "a": 2,
+     "e": "M. 6/1-d: Uyuşturucu, kumar veya fuhuş şüphesi olan yerleri bağlı bulundukları genel kolluk birimlerine bildirmek.",
+     "l": 2,
+     "k": "7245 s. K. m. 6/1-d"
+    },
+    {
+     "q": "Bekçinin tespit ettiği kabahat fiilleriyle ilgili görevi, 7533 sayılı Kanunla yeniden düzenlenen hâliyle nedir?",
+     "o": [
+      "İdari para cezası vermek",
+      "Önlemek ve genel kolluğa bildirmek",
+      "Belediye zabıtasına havale etmek",
+      "Doğrudan savcılığa bildirmek",
+      "Herhangi bir görevi yoktur"
+     ],
+     "a": 1,
+     "e": "M. 6/1-g: Görev saatlerinde görevlendirildikleri bölgede tespit ettikleri kabahat fiillerini önlemek ve genel kolluğa bildirmek.",
+     "l": 2,
+     "k": "7245 s. K. m. 6/1-g"
+    },
+    {
+     "q": "Bekçinin durdurma yetkisi hangi sınırlar içinde kullanılabilir?",
+     "o": [
+      "Türkiye genelinde, her saatte",
+      "Görev bölgesi ve çalışma saatleriyle sınırlı",
+      "Yalnız il merkezlerinde",
+      "Yalnız gece 00.00–06.00 arasında",
+      "Yalnız genel kolluk eşliğinde"
+     ],
+     "a": 1,
+     "e": "M. 7/1: Görev bölgesi ve çalışma saatleri ile sınırlı olmak kaydıyla kişileri ve araçları durdurabilir.",
+     "l": 1,
+     "k": "7245 s. K. m. 7/1"
+    },
+    {
+     "q": "Bekçinin durdurma yetkisini kullanabilmesi için gereken koşul hangisidir?",
+     "o": [
+      "Savcı talimatı",
+      "Makul bir sebebin bulunması",
+      "Mülki amir izni",
+      "Hâkim kararı",
+      "Genel kolluk amirinin yazılı emri"
+     ],
+     "a": 1,
+     "e": "M. 7/2: Durdurma yetkisinin kullanılabilmesi için makul bir sebebin bulunması gerekir; süreklilik ve keyfîlik oluşturacak durdurma yapılamaz.",
+     "l": 1,
+     "k": "7245 s. K. m. 7/2"
+    },
+    {
+     "q": "Bekçinin durdurduğu kişinin kimliği belirlenemezse ne yapılır?",
+     "o": [
+      "Kişi serbest bırakılır",
+      "Kişi tutularak genel kolluk derhal haberdar edilir",
+      "Kişi 24 saat bekçi kulübesinde tutulur",
+      "Kişi doğrudan savcılığa götürülür",
+      "Kişiye idari para cezası verilir"
+     ],
+     "a": 1,
+     "e": "M. 7/3: Kimliği belirlenemeyen kişi tutularak durumdan derhal genel kolluk görevlileri haberdar edilir.",
+     "l": 2,
+     "k": "7245 s. K. m. 7/3"
+    },
+    {
+     "q": "Durdurduğu kişinin üzerinde silah bulunduğu hususunda yeterli şüphe bulunan bekçi ne yapabilir?",
+     "o": [
+      "Üst araması yapar",
+      "Kişinin elbiselerini çıkarmasını ister",
+      "Yoklama suretiyle el ile dıştan kontrol yapar",
+      "Kişiyi arama için karakola götürür",
+      "Hiçbir işlem yapamaz"
+     ],
+     "a": 2,
+     "e": "M. 7/6: Yeterli şüphede kişiler üzerinde yoklama suretiyle el ile dıştan kontrol yapabilir; üst araması yapılamaz, elbise çıkarılması istenemez.",
+     "l": 2,
+     "k": "7245 s. K. m. 7/6"
+    },
+    {
+     "q": "Bekçinin araçlarda yapabileceği kontrol hangisidir?",
+     "o": [
+      "Bagaj dahil tüm aracı arama",
+      "Aracın dışarıdan bakıldığında içi görünen bölümlerini kontrol",
+      "Torpidoyu açtırarak kontrol",
+      "Hâkim kararıyla tam arama",
+      "Araçlarda hiçbir kontrol yapamaz"
+     ],
+     "a": 1,
+     "e": "M. 7/6: Araçlarda aracın dışarıdan bakıldığında içerisi görünen bölümlerini kontrol edebilir; görünmeyen bölümlerin açılması istenemez.",
+     "l": 2,
+     "k": "7245 s. K. m. 7/6"
+    },
+    {
+     "q": "Bekçinin suç işlendikten sonra, izler henüz meydanda iken yapabileceklerinden biri değildir?",
+     "o": [
+      "Şüpheliyi yakalamak",
+      "Delillerin bozulmaması için muhafaza tedbiri almak",
+      "Tanıkların kimlik ve adres bilgisini tespit etmek",
+      "Şüphelinin ifadesini alıp tutanağa bağlamak",
+      "Şüphelinin kendine zarar vermesini önlemek"
+     ],
+     "a": 3,
+     "e": "M. 8/1: Yakalama, zarar önleme, delil muhafazası ve tanık kimliği tespiti sayılmıştır; ifade alma bekçinin yetkisinde değildir.",
+     "l": 2,
+     "k": "7245 s. K. m. 8/1"
+    },
+    {
+     "q": "Hakkında yakalama kararı bulunan birini gören bekçinin görevi hangisidir?",
+     "o": [
+      "Yalnız genel kolluğa haber vermek",
+      "Yakalayıp bağlı olduğu genel kolluğa teslim etmek",
+      "Yakalayıp doğrudan cezaevine götürmek",
+      "Yakalayıp mahkemeye götürmek",
+      "Kişinin adresini tespit etmek"
+     ],
+     "a": 1,
+     "e": "M. 8/2: Haklarında tutuklama veya yakalama kararı çıkarılmış kimseleri yakalamak ve bağlı bulunduğu genel kolluğa teslim etmek.",
+     "l": 1,
+     "k": "7245 s. K. m. 8/2"
+    },
+    {
+     "q": "Bekçilerin zor ve silah kullanma yetkisi hangi hükme dayanır?",
+     "o": [
+      "TCK m. 25",
+      "2559 sayılı PVSK m. 16",
+      "CMK m. 90",
+      "3713 sayılı TMK m. 2",
+      "2803 sayılı Kanun m. 7"
+     ],
+     "a": 1,
+     "e": "M. 9: Bekçiler 2559 sayılı PVSK'nın 16. maddesinde belirtilen zor ve silah kullanma yetkisini haizdir.",
+     "l": 1,
+     "k": "7245 s. K. m. 9"
+    },
+    {
+     "q": "Bekçilerin haftalık çalışma süresi kaç saattir?",
+     "o": [
+      "36",
+      "40",
+      "45",
+      "48",
+      "56"
+     ],
+     "a": 1,
+     "e": "M. 12/1: Haftalık çalışma süresi kırk saattir.",
+     "l": 1,
+     "k": "7245 s. K. m. 12/1"
+    },
+    {
+     "q": "Personel yetersizliği gibi hâllerde bekçilerin haftalık çalışma süresi kimin onayıyla en çok kaç saate çıkarılabilir?",
+     "o": [
+      "Kaymakam – 48",
+      "Vali – 56",
+      "İçişleri Bakanı – 60",
+      "Emniyet müdürü – 50",
+      "Vali – 60"
+     ],
+     "a": 1,
+     "e": "M. 12/1: Valinin onayı ile en fazla elli altı saate kadar artırılabilir; fazla süre istirahate eklenir.",
+     "l": 2,
+     "k": "7245 s. K. m. 12/1"
+    },
+    {
+     "q": "Bekçilerin günlük çalışma saatleri esas olarak nasıl düzenlenir?",
+     "o": [
+      "08.00–17.00 arası",
+      "Güneşin batışından doğuşuna kadar",
+      "24 saat nöbet 48 saat izin",
+      "Vardiya usulüyle 3 dilim",
+      "Gece yarısından sabaha kadar"
+     ],
+     "a": 1,
+     "e": "M. 12/2: Günlük çalışma saatleri esas olarak güneşin batış saatinden doğuş saatine kadar olan dilimi kapsar.",
+     "l": 1,
+     "k": "7245 s. K. m. 12/2"
+    },
+    {
+     "q": "Salgın hastalık veya toplumsal olaylar gibi zorunluluk hâllerinde bekçilerin gündüz çalıştırılmasına kim onay verir?",
+     "o": [
+      "Vali",
+      "Kaymakam",
+      "İçişleri Bakanı",
+      "Cumhurbaşkanı",
+      "İl emniyet müdürü"
+     ],
+     "a": 2,
+     "e": "M. 12/3: Zorunluluk hâllerinde İçişleri Bakanının onayı ile ikinci fıkradaki zaman dilimi dışında çalıştırılabilir.",
+     "l": 2,
+     "k": "7245 s. K. m. 12/3"
+    },
+    {
+     "q": "Bekçilerin kolluk hizmeti dışında başka işlerde çalıştırılmasıyla ilgili doğru olan hangisidir?",
+     "o": [
+      "Vali izniyle çalıştırılabilir",
+      "Belediye işlerinde çalıştırılabilir",
+      "Her ne suretle olursa olsun çalıştırılamaz",
+      "Haftada 4 saate kadar çalıştırılabilir",
+      "Muhtarın isteğiyle çalıştırılabilir"
+     ],
+     "a": 2,
+     "e": "M. 11: Bekçiler kolluk hizmet ve görevleri dışında her ne suretle olursa olsun çalıştırılamazlar.",
+     "l": 1,
+     "k": "7245 s. K. m. 11"
+    },
+    {
+     "q": "Jandarma bünyesindeki bir bekçinin disiplin işlemlerinde hangi hükümler uygulanır?",
+     "o": [
+      "657 sayılı DMK'nın genel hükümleri",
+      "Jandarma hizmetleri sınıfı mensuplarına uygulanan hükümler",
+      "Emniyet Teşkilatı Disiplin Yönetmeliği",
+      "Belediye personel mevzuatı",
+      "Türk Silahlı Kuvvetleri Disiplin Kanunu"
+     ],
+     "a": 1,
+     "e": "M. 13: Disiplin, ödül ve performansta istihdam edildikleri genel kolluğa göre emniyet ya da jandarma hizmetleri sınıfı hükümleri uygulanır.",
+     "l": 2,
+     "k": "7245 s. K. m. 13"
+    },
+    {
+     "q": "7245 sayılı Kanunla yürürlükten kaldırılan önceki bekçi kanunu hangisidir?",
+     "o": [
+      "2559 sayılı Kanun",
+      "772 sayılı Kanun",
+      "3201 sayılı Kanun",
+      "5442 sayılı Kanun",
+      "442 sayılı Köy Kanunu"
+     ],
+     "a": 1,
+     "e": "M. 16: 14/7/1966 tarihli ve 772 sayılı Çarşı ve Mahalle Bekçileri Kanunu yürürlükten kaldırılmıştır.",
+     "l": 1,
+     "k": "7245 s. K. m. 16"
+    },
+    {
+     "q": "Anayasa Mahkemesinin 2023 tarihli iptal kararından sonra bekçilerle ilgili hükümleri yeniden düzenleyen kanun hangisidir?",
+     "o": [
+      "7245",
+      "7533",
+      "7068",
+      "7599",
+      "6638"
+     ],
+     "a": 1,
+     "e": "AYM'nin 22/3/2023 tarihli kararıyla iptal edilen m. 2, 3, 6, 7, 12 hükümleri 7533 sayılı Kanunla (30/11/2024 yürürlük) yeniden düzenlendi.",
+     "l": 3,
+     "k": "7245 s. K. yürürlük tablosu"
+    }
+   ]
+  }
+ ]
+}

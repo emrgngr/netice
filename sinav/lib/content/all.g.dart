@@ -13,6 +13,8 @@ import 'fen.g.dart';
 import 'inkilap.g.dart';
 import 'din.g.dart';
 import 'kolluk.g.dart';
+import 'kmev_teskilat.g.dart';
+import 'kmev_yonetmelik.g.dart';
 import 'askeri.g.dart';
 import 'misyon.g.dart';
 import 'mulakat.g.dart';
@@ -134,6 +136,8 @@ const allSubjects = <Subject>[
   subject_inkilap,
   subject_din,
   subject_kolluk,
+  subject_kmev_teskilat,
+  subject_kmev_yonetmelik,
   subject_askeri,
   subject_misyon,
   subject_mulakat,

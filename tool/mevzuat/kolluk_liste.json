@@ -1,0 +1,558 @@
+{
+ "_aciklama": "Kolluk (polis, jandarma, sahil güvenlik, bekçi, askerî) sınavları için resmî mevzuat listesi. metin_getir.py adla arar (bedesten.adalet.gov.tr / mevzuat.gov.tr), resmî metni ve künyeyi indirir. grup: konu grubu. tur: KANUN, CB_KARARNAME, CB_YONETMELIK, YONETMELIK (kurum), TUZUK, KHK.",
+ "liste": [
+  {
+   "id": "km_pvsk",
+   "ad": "Polis Vazife ve Salahiyet Kanunu",
+   "no": "2559",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_emniyet_teskilat",
+   "ad": "Emniyet Teşkilatı Kanunu",
+   "no": "3201",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_jandarma",
+   "ad": "Jandarma Teşkilat, Görev ve Yetkileri Kanunu",
+   "no": "2803",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_sahil_guvenlik",
+   "ad": "Sahil Güvenlik Komutanlığı Kanunu",
+   "no": "2692",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_bekci",
+   "ad": "Çarşı ve Mahalle Bekçileri Kanunu",
+   "no": "7245",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_ozel_guvenlik",
+   "ad": "Özel Güvenlik Hizmetlerine Dair Kanun",
+   "no": "5188",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_il_idaresi",
+   "ad": "İl İdaresi Kanunu",
+   "no": "5442",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_kolluk_gozetim",
+   "ad": "Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun",
+   "no": "6713",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_polis_akademisi",
+   "ad": "Polis Yüksek Öğretim Kanunu",
+   "no": "",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki",
+   "mid": "103117"
+  },
+  {
+   "id": "km_jsga",
+   "ad": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği",
+   "no": "",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki",
+   "mid": "106292"
+  },
+  {
+   "id": "km_koy_kanunu",
+   "ad": "Köy Kanunu",
+   "no": "442",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki"
+  },
+  {
+   "id": "km_tck",
+   "ad": "Türk Ceza Kanunu",
+   "no": "5237",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_cmk",
+   "ad": "Ceza Muhakemesi Kanunu",
+   "no": "5271",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi",
+   "mid": "102946"
+  },
+  {
+   "id": "km_kabahatler",
+   "ad": "Kabahatler Kanunu",
+   "no": "5326",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_infaz",
+   "ad": "Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun",
+   "no": "5275",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_cocuk_koruma",
+   "ad": "Çocuk Koruma Kanunu",
+   "no": "5395",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_6284",
+   "ad": "Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun",
+   "no": "6284",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_memur_yargilama",
+   "ad": "Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+   "no": "4483",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_kacakcilik",
+   "ad": "Kaçakçılıkla Mücadele Kanunu",
+   "no": "5607",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_uyusturucu",
+   "ad": "Uyuşturucu Maddelerin Murakabesi Hakkında Kanun",
+   "no": "2313",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_internet",
+   "ad": "İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun",
+   "no": "5651",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_aklama",
+   "ad": "Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun",
+   "no": "5549",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_kvkk",
+   "ad": "Kişisel Verilerin Korunması Kanunu",
+   "no": "6698",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_tanik_koruma",
+   "ad": "Tanık Koruma Kanunu",
+   "no": "5726",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_adli_sicil",
+   "ad": "Adli Sicil Kanunu",
+   "no": "5352",
+   "tur": "KANUN",
+   "grup": "Ceza ve ceza muhakemesi"
+  },
+  {
+   "id": "km_toplanti_gosteri",
+   "ad": "Toplantı ve Gösteri Yürüyüşleri Kanunu",
+   "no": "2911",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_terorle_mucadele",
+   "ad": "Terörle Mücadele Kanunu",
+   "no": "3713",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_teror_finansman",
+   "ad": "Terörizmin Finansmanının Önlenmesi Hakkında Kanun",
+   "no": "6415",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "mid": "104356"
+  },
+  {
+   "id": "km_silah",
+   "ad": "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun",
+   "no": "6136",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_ohal",
+   "ad": "Olağanüstü Hal Kanunu",
+   "no": "2935",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_sporda_siddet",
+   "ad": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanun",
+   "no": "6222",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_zilyetlik",
+   "ad": "Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun",
+   "no": "3091",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "mid": "104801"
+  },
+  {
+   "id": "km_kimlik_bildirme",
+   "ad": "Kimlik Bildirme Kanunu",
+   "no": "1774",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_nufus",
+   "ad": "Nüfus Hizmetleri Kanunu",
+   "no": "5490",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_dernekler",
+   "ad": "Dernekler Kanunu",
+   "no": "5253",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_tutun",
+   "ad": "Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun",
+   "no": "4207",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "mid": "103366"
+  },
+  {
+   "id": "km_afet",
+   "ad": "Afet ve Acil Durum Yönetimi Başkanlığı ile İlgili Bazı Düzenlemeler Hakkında Kanun",
+   "no": "5902",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "mid": "103122"
+  },
+  {
+   "id": "km_sivil_savunma",
+   "ad": "Sivil Savunma Kanunu",
+   "no": "7126",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele"
+  },
+  {
+   "id": "km_pasaport",
+   "ad": "Pasaport Kanunu",
+   "no": "5682",
+   "tur": "KANUN",
+   "grup": "Yabancılar, sınır ve göç"
+  },
+  {
+   "id": "km_yukk",
+   "ad": "Yabancılar ve Uluslararası Koruma Kanunu",
+   "no": "6458",
+   "tur": "KANUN",
+   "grup": "Yabancılar, sınır ve göç"
+  },
+  {
+   "id": "km_insan_ticareti",
+   "ad": "İnsan Ticaretiyle Mücadele ve Mağdurların Korunması Hakkında Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yabancılar, sınır ve göç"
+  },
+  {
+   "id": "km_askeri_yasak",
+   "ad": "Askeri Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu",
+   "no": "2565",
+   "tur": "KANUN",
+   "grup": "Yabancılar, sınır ve göç"
+  },
+  {
+   "id": "km_ktk",
+   "ad": "Karayolları Trafik Kanunu",
+   "no": "2918",
+   "tur": "KANUN",
+   "grup": "Trafik"
+  },
+  {
+   "id": "km_trafik_yonetmelik",
+   "ad": "Karayolları Trafik Yönetmeliği",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Trafik"
+  },
+  {
+   "id": "km_karayolu_tasima",
+   "ad": "Karayolu Taşıma Kanunu",
+   "no": "4925",
+   "tur": "KANUN",
+   "grup": "Trafik"
+  },
+  {
+   "id": "km_dmk",
+   "ad": "Devlet Memurları Kanunu",
+   "no": "657",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_kolluk_disiplin",
+   "ad": "Genel Kolluk Disiplin Hükümleri Hakkında Kanun",
+   "no": "7068",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_tsk_disiplin",
+   "ad": "Türk Silahlı Kuvvetleri Disiplin Kanunu",
+   "no": "6413",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_bilgi_edinme",
+   "ad": "Bilgi Edinme Hakkı Kanunu",
+   "no": "4982",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_dilekce",
+   "ad": "Dilekçe Hakkının Kullanılmasına Dair Kanun",
+   "no": "3071",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_etik",
+   "ad": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_resmi_yazisma",
+   "ad": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik",
+   "no": "",
+   "tur": "CB_YONETMELIK",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_emniyet_rutbe",
+   "ad": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Personel ve disiplin",
+   "mid": "103018"
+  },
+  {
+   "id": "km_mal_bildirimi",
+   "ad": "Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+   "no": "3628",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin"
+  },
+  {
+   "id": "km_tsk_personel",
+   "ad": "Türk Silahlı Kuvvetleri Personel Kanunu",
+   "no": "926",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat"
+  },
+  {
+   "id": "km_ic_hizmet",
+   "ad": "Türk Silahlı Kuvvetleri İç Hizmet Kanunu",
+   "no": "211",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat"
+  },
+  {
+   "id": "km_askeri_ceza",
+   "ad": "Askeri Ceza Kanunu",
+   "no": "1632",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat"
+  },
+  {
+   "id": "km_askeralma",
+   "ad": "Askeralma Kanunu",
+   "no": "7179",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat"
+  },
+  {
+   "id": "km_uzman_erbas",
+   "ad": "Uzman Erbaş Kanunu",
+   "no": "3269",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat"
+  },
+  {
+   "id": "km_ic_hizmet_yonetmelik",
+   "ad": "Türk Silahlı Kuvvetleri İç Hizmet Yönetmeliği",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Askerî mevzuat"
+  },
+  {
+   "id": "km_sozlesmeli_er",
+   "ad": "Sözleşmeli Erbaş ve Erler Kanunu",
+   "no": "6191",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat"
+  },
+  {
+   "id": "km_adli_kolluk",
+   "ad": "Adli Kolluk Yönetmeliği",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_gozalti",
+   "ad": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_arama",
+   "ad": "Adlî ve Önleme Aramaları Yönetmeliği",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "mid": "112987"
+  },
+  {
+   "id": "km_tgy_yonetmelik",
+   "ad": "Toplantı ve Gösteri Yürüyüşleri Kanununun Uygulanmasına Dair Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_silah_yonetmelik",
+   "ad": "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_bekci_yonetmelik",
+   "ad": "Çarşı ve Mahalle Bekçilerinin Çalışma Usul ve Esasları ile Kıyafetlerine Dair Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "mid": "120171"
+  },
+  {
+   "id": "km_ozel_guvenlik_yonetmelik",
+   "ad": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_yukk_yonetmelik",
+   "ad": "Yabancılar ve Uluslararası Koruma Kanununun Uygulanmasına İlişkin Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_jandarma_yonetmelik",
+   "ad": "Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_6284_yonetmelik",
+   "ad": "6284 Sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanuna İlişkin Uygulama Yönetmeliği",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "mid": "108912"
+  },
+  {
+   "id": "km_cocuk_yonetmelik",
+   "ad": "Çocuk Koruma Kanununa Göre Verilen Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "mid": "111860"
+  },
+  {
+   "id": "km_kolluk_gozetim_yonetmelik",
+   "ad": "6713 Sayılı Kolluk Gözetim Komisyonu Kurulması Hakkında Kanunun Uygulanmasına Dair Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "mid": "116894"
+  },
+  {
+   "id": "km_kimlik_yonetmelik",
+   "ad": "Kimlik Bildirme Kanununun Uygulanması ile İlgili Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "mid": "112589"
+  },
+  {
+   "id": "km_sporda_siddet_yonetmelik",
+   "ad": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunun Uygulanmasına İlişkin Yönetmelik",
+   "no": "",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_pa_guvenlik_fakultesi",
+   "ad": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği",
+   "mid": "227120",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_pa_amirler",
+   "ad": "Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği",
+   "mid": "227119",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler"
+  }
+ ]
+}

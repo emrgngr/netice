@@ -38,7 +38,7 @@ OUT = os.path.join(ROOT, 'lib', 'content')
 GEN = os.path.join(ROOT, 'content', 'uretilen')  # tool/icerik/sayisal.py çıktıları
 
 # Derslerin uygulamadaki sırası (listede olmayanlar sona, ada göre).
-ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'edebiyat', 'fizik', 'kimya', 'biyoloji', 'fen', 'inkilap', 'din', 'kolluk', 'askeri', 'misyon', 'mulakat', 'hukuk', 'tip_temel', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'farsca', 'yunanca', 'bulgarca', 'cince', 'korece', 'hollandaca', 'ispanyolca', 'italyanca', 'trafik', 'ilkyardim', 'motor', 'trafik_adabi']
+ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'edebiyat', 'fizik', 'kimya', 'biyoloji', 'fen', 'inkilap', 'din', 'kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_yabanci', 'kmev_trafik', 'kmev_personel', 'kmev_askeri', 'askeri', 'misyon', 'mulakat', 'hukuk', 'tip_temel', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'farsca', 'yunanca', 'bulgarca', 'cince', 'korece', 'hollandaca', 'ispanyolca', 'italyanca', 'trafik', 'ilkyardim', 'motor', 'trafik_adabi']
 
 
 def s(x):

@@ -69,7 +69,7 @@ class _MevzuatScreenState extends State<MevzuatScreen> {
             if (ilgili.isNotEmpty) ...[
               SectionTitle(tr('Bu konuyla ilgili')),
               for (final k in ilgili) _KanunCard(k: k),
-              SectionTitle(tr('Diğer kanunlar')),
+              SectionTitle(tr('Diğer mevzuat')),
             ] else
               const SizedBox(height: 14),
             for (final k in digerleri) _KanunCard(k: k),
@@ -100,7 +100,14 @@ class _KanunCard extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(k.ad, style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15.5, color: c.ink)),
                 const SizedBox(height: 2),
-                Text(tr('Kanun no: {0}', [k.no]), style: TextStyle(color: c.sub, fontSize: 12.5)),
+                Text(
+                  [
+                    if (k.tur == 1) tr('Kanun no: {0}', [k.no]) else tr(k.turAdi),
+                    if (k.rg != null && DateTime.tryParse(k.rg!) != null) tr('Resmî Gazete: {0}', [_tarih(DateTime.parse(k.rg!))]),
+                    if (k.metinGunu != null) tr('Resmî metne göre güncellendi: {0}', [_tarih(k.metinGunu!)]),
+                  ].join(' · '),
+                  style: TextStyle(color: c.sub, fontSize: 12.5),
+                ),
               ]),
             ),
             if (degisti) ...[
@@ -160,6 +167,68 @@ class MevzuatLinkChip extends StatelessWidget {
       side: BorderSide.none,
       shape: const StadiumBorder(),
       onPressed: () => ks.length == 1 ? openKanun(ks.first) : MevzuatScreen.open(context, topicId: topicId),
+    );
+  }
+}
+
+/// Konunun altında güncellik satırı: "Resmî metne göre güncellendi: tarih",
+/// haftalık son kontrol ve mevzuat sonradan değiştiyse uyarı.
+class KonuGuncellikSatiri extends StatefulWidget {
+  final String topicId;
+  const KonuGuncellikSatiri({super.key, required this.topicId});
+
+  @override
+  State<KonuGuncellikSatiri> createState() => _KonuGuncellikSatiriState();
+}
+
+class _KonuGuncellikSatiriState extends State<KonuGuncellikSatiri> {
+  @override
+  void initState() {
+    super.initState();
+    MevzuatIzleme.instance.load();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return ListenableBuilder(
+      listenable: MevzuatIzleme.instance,
+      builder: (context, _) {
+        final g = konuGuncellik(widget.topicId, MevzuatIzleme.instance.durum);
+        if (g == null) return const SizedBox.shrink();
+        final satirlar = <String>[
+          if (g.metinTarihi != null) tr('Resmî metne göre güncellendi: {0}', [_tarih(g.metinTarihi!)]),
+          if (g.sonKontrol != null) tr('Değişiklik kontrolü: {0} (her hafta)', [_tarih(g.sonKontrol!)]),
+        ];
+        return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            Icon(Icons.verified_rounded, size: 16, color: c.em),
+            const SizedBox(width: 6),
+            Expanded(
+              child: Text(satirlar.join(' · '),
+                  style: TextStyle(fontSize: 12.5, height: 1.3, color: c.ink.withValues(alpha: .75), fontWeight: FontWeight.w600)),
+            ),
+          ]),
+          if (g.guncellenmeli) ...[
+            const SizedBox(height: 8),
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(color: const Color(0xFFB45309), borderRadius: BorderRadius.circular(14)),
+              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                const Icon(Icons.update_rounded, color: Colors.white, size: 20),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    tr('Güncellenmesi gerekiyor: {0} bu konu yazıldıktan sonra değişti. Resmî metni kontrol edin; konu ve sorular gözden geçiriliyor.',
+                        [g.degisenler.map((k) => k.ad).join(', ')]),
+                    style: const TextStyle(color: Colors.white, fontSize: 13, height: 1.35, fontWeight: FontWeight.w600),
+                  ),
+                ),
+              ]),
+            ),
+          ],
+        ]);
+      },
     );
   }
 }

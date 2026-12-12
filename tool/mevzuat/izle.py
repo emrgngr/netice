@@ -15,6 +15,7 @@ Bir adres açılmazsa ya da kanun metni bulunamazsa url_ok false olur, eski
 Yalnız standart kütüphane kullanır.
 """
 import argparse
+import base64
 import datetime
 import hashlib
 import html
@@ -170,6 +171,48 @@ def kanun_getir(k, tertip=None, bekle=BEKLE, _getir=getir, _uyu=time.sleep):
     return False, '', 'kanun metni bulunamadı' + (f' (iframe: {hata2 or kod2})' if kod2 != 200 else '')
 
 
+BEDESTEN = 'https://bedesten.adalet.gov.tr/mevzuat/getDocumentContent'
+
+
+def _bedesten_post(govde, zaman=60):
+    req = urllib.request.Request(BEDESTEN, data=json.dumps(govde).encode(), method='POST', headers={
+        'Content-Type': 'application/json; charset=utf-8',
+        'Accept': 'application/json, text/plain, */*',
+        'AdaletApplicationName': 'UyapMevzuat',
+        'Origin': 'https://mevzuat.adalet.gov.tr',
+        'Referer': 'https://mevzuat.adalet.gov.tr/',
+        'User-Agent': UA,
+    })
+    with urllib.request.urlopen(req, timeout=zaman) as r:
+        return json.loads(r.read().decode('utf-8'))
+
+
+def bedesten_getir(k, _post=_bedesten_post):
+    """Adalet Bakanlığı mevzuat servisinden (mevzuat.gov.tr ile aynı veri)
+    metni getirir: (ok, metin, hata). Kimlik (mid) yoksa (False, '', '')."""
+    if not k.get('mid'):
+        return False, '', ''
+    try:
+        j = _post({'data': {'documentType': 'MEVZUAT', 'id': str(k['mid'])}, 'applicationName': 'UyapMevzuat'})
+        icerik = ((j or {}).get('data') or {}).get('content') or ''
+        metin = metin_cikar(base64.b64decode(icerik).decode('utf-8', 'replace')) if icerik else ''
+    except Exception as e:  # ağ, JSON, base64
+        return False, '', f'bedesten: {type(e).__name__}: {e}'[:200]
+    if kanun_metni_mi(metin):
+        return True, metin, ''
+    return False, '', 'bedesten: metin bulunamadı'
+
+
+def metin_getir(k, bekle=BEKLE):
+    """Önce Adalet Bakanlığı servisi (mid varsa), olmazsa mevzuat.gov.tr.
+    (ok, metin, hata, kaynak) döndürür."""
+    ok, metin, hata = bedesten_getir(k)
+    if ok:
+        return True, metin, '', 'bedesten'
+    ok2, metin2, hata2 = kanun_getir(k, bekle=bekle)
+    return ok2, metin2, '; '.join(h for h in (hata, hata2) if h), 'mevzuat.gov.tr'
+
+
 # --- durum -----------------------------------------------------------------
 
 def kanunlari_oku(yol=KANUNLAR):
@@ -186,7 +229,7 @@ def durumu_oku(yol):
         return {}
 
 
-def guncelle(onceki, k, url_ok, metin, bugun, hata='', tertip_onerisi=None):
+def guncelle(onceki, k, url_ok, metin, bugun, hata='', tertip_onerisi=None, kaynak=None):
     """Bir kanunun yeni durum kaydı ve değişip değişmediği."""
     eski = onceki if isinstance(onceki, dict) else {}
     yeni = {
@@ -202,9 +245,15 @@ def guncelle(onceki, k, url_ok, metin, bugun, hata='', tertip_onerisi=None):
     if tertip_onerisi is not None:
         yeni['tertip_onerisi'] = tertip_onerisi
     degisti = False
+    if kaynak:
+        yeni['kaynak'] = kaynak
     if url_ok:
         h = ozet(metin)
-        if eski.get('hash') and eski['hash'] != h:
+        # Kaynak değişince (mevzuat.gov.tr -> Adalet servisi) metin biçimi farklı
+        # olabilir: bu ilk karşılaştırma değişiklik sayılmaz.
+        onceki_kaynak = eski.get('kaynak') or 'mevzuat.gov.tr'
+        ayni_kaynak = kaynak is None or onceki_kaynak == kaynak
+        if eski.get('hash') and eski['hash'] != h and ayni_kaynak:
             degisti = True
             yeni['son_degisim'] = bugun
         yeni['hash'] = h
@@ -256,7 +305,11 @@ def dart_listesi(kanunlar):
         satir.append(
             f"  Kanun(id: {_dstr(k['id'])}, ad: {_dstr(k['ad'])}, kisa: {_dstr(k.get('kisa', k['ad']))}, "
             f"no: {k['no']}, tur: {k['tur']}, tertip: {k['tertip']}, "
-            f"{'dogrula: true, ' if k.get('dogrula') else ''}konular: [{konular}]),")
+            f"{'dogrula: true, ' if k.get('dogrula') else ''}"
+            f"{'mid: ' + _dstr(str(k['mid'])) + ', ' if k.get('mid') else ''}"
+            f"{'metinTarihi: ' + _dstr(k['metin_tarihi']) + ', ' if k.get('metin_tarihi') else ''}"
+            f"{'rg: ' + _dstr(k['rg']) + ', ' if k.get('rg') else ''}"
+            f"konular: [{konular}]),")
     satir.append(SON)
     return '\n'.join(satir)
 
@@ -295,7 +348,7 @@ def main(argv=None):
     for i, k in enumerate(kanunlar):
         if i:
             time.sleep(BEKLE)
-        ok, metin, hata = kanun_getir(k)
+        ok, metin, hata, kaynak = metin_getir(k)
         oneri = None
         # Sunucu yanıt verdi ama metin yoksa (ağ hatası değil) tertip yanlış olabilir.
         if not ok and k.get('dogrula') and (hata.startswith('HTTP') or 'bulunamadı' in hata):
@@ -309,7 +362,7 @@ def main(argv=None):
                     oneri = t
                     oneriler.append((k, t))
                     break
-        kayit, degisti = guncelle(durum.get(k['id']), k, ok, metin, bugun, hata, oneri)
+        kayit, degisti = guncelle(durum.get(k['id']), k, ok, metin, bugun, hata, oneri, kaynak if ok else None)
         yeni_durum[k['id']] = kayit
         print(f"{k['id']:16} {'OK ' if ok else 'YOK'} {'DEĞİŞTİ' if degisti else ''} {hata}")
         if degisti:
@@ -329,7 +382,7 @@ def main(argv=None):
             json.dump(degisenler, f, ensure_ascii=False, indent=1)
 
     md = [f'## Mevzuat izleme ({bugun})', '',
-          f'{len(kanunlar)} kanun denetlendi · {len(degisenler)} değişti · {len(sorunlu)} açılamadı', '']
+          f'{len(kanunlar)} mevzuat denetlendi · {len(degisenler)} değişti · {len(sorunlu)} açılamadı', '']
     if degisenler:
         md += ['### Değişenler', ''] + [f"- [{d['ad']}]({d['url']}): {', '.join(d['konular'])}" for d in degisenler] + ['']
     if sorunlu:
