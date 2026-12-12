@@ -1,172 +1,749 @@
 {
+ "6284": {
+  "ad": "Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun",
+  "hash": "56847d5fe846851b96f915740c90bc57b9861e77da142dee9ff55b1dac5d8170",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6284&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "6284_yonetmelik": {
+  "ad": "6284 Sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanuna İlişkin Uygulama Yönetmeliği",
+  "hash": "9067a08cd2ca14373e93ac5abd5aff93fcebffa994961dbfadecbc8eedcfaac4",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=17030&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "adli_kolluk": {
+  "ad": "Adli Kolluk Yönetmeliği",
+  "hash": "63cdac8465e21e16232b7dc431f187067683b7ccbef2d2f6b3b72f1741a7e7fa",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8201&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "adli_sicil": {
+  "ad": "Adli Sicil Kanunu",
+  "hash": "688d77f455e84ac7f640d6dda60ea38a7c565e5e79ba07a3c706a1ff868ba6c1",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5352&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "afet": {
+  "ad": "Afet ve Acil Durum Yönetimi Başkanlığı ile İlgili Bazı Düzenlemeler Hakkında Kanun",
+  "hash": "0f8c511758c0bb4d461b06d5a9e2a23344ab5e4827da70de193e7bdf00223352",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5902&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "aklama": {
+  "ad": "Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun",
+  "hash": "b10c7728fd72023cc06c096ba0c2a010e7c04042f5d5bd490beb1421911f21cd",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5549&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
  "anayasa": {
   "ad": "Türkiye Cumhuriyeti Anayasası",
   "hash": "33efbcbbde3a94d65b0af1faa275ba0140f596133463ec19d38ccfc392e76a6b",
+  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2709&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": false
+ },
+ "arama": {
+  "ad": "Adlî ve Önleme Aramaları Yönetmeliği",
+  "hash": "15f3d55cd7aa431960d84b500ed3084202154eb23fca661f19feec4ed929534c",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8203&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "askeralma": {
+  "ad": "Askeralma Kanunu",
+  "hash": "33ab8a79de44399e03d66c3fb6f8572cfab74d8f4f5cfdbafa1eccb7aefa3cbc",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7179&MevzuatTur=1&MevzuatTertip=5",
   "url_ok": true
  },
  "askeri_ceza": {
   "ad": "Askeri Ceza Kanunu",
-  "hash": null,
-  "hata": "URLError: <urlopen error timed out>",
+  "hash": "bacd2e5a8212b2618d0731bcb1c58e2127921496f5e97202b3da13f513920570",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1632&MevzuatTur=1&MevzuatTertip=3",
-  "url_ok": false
+  "url_ok": true
+ },
+ "askeri_yasak": {
+  "ad": "Askeri Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu",
+  "hash": "d9bb267c7f07e0c21cf4984f75ad92e81578bcdc1cf8d1a69913825799d0b333",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2565&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "bekci": {
+  "ad": "Çarşı ve Mahalle Bekçileri Kanunu",
+  "hash": "ad3fbd3398fc83c4db2454baa666689de41af02da6196701fb24369b7636c405",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7245&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "bekci_yonetmelik": {
+  "ad": "Çarşı ve Mahalle Bekçilerinin Çalışma Usul ve Esasları ile Kıyafetlerine Dair Yönetmelik",
+  "hash": "2f621ad49b259e1f4c2adac519506b3035bd286890e90aa74a2b428d9db9c3ec",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40130&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "bilgi_edinme": {
+  "ad": "Bilgi Edinme Hakkı Kanunu",
+  "hash": "31dfae72154b34fac7678a9a3f608c2166f8daaed0f95957f1a5f67591277150",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4982&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  },
  "cmk": {
   "ad": "Ceza Muhakemesi Kanunu",
   "hash": "2aab6e9c68361e38564d2e5c494a83d37da2f0cdcadff1ece92da7f31d884c5a",
-  "hata": "URLError: <urlopen error timed out>",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "cocuk_koruma": {
+  "ad": "Çocuk Koruma Kanunu",
+  "hash": "cabd36dd05a1e6074f59da5c5bcdedf2f51f5fa887dbea91ab7d6a00423bda1b",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5395&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "cocuk_yonetmelik": {
+  "ad": "Çocuk Koruma Kanununa Göre Verilen Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik",
+  "hash": "f05fadc9ce3e6e12b213af994445cf9bb6eb290ee4fbaebb0598a80f61d203fb",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=10884&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "dernekler": {
+  "ad": "Dernekler Kanunu",
+  "hash": "dd1c20f99991bf1a84b620b9beee310cb789693230c9e40378585e1dbf711767",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5253&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "dilekce": {
+  "ad": "Dilekçe Hakkının Kullanılmasına Dair Kanun",
+  "hash": "6101a07e72c7e83e9944fe4fd6fc3e86ce935cde186b408896288f192ff296ad",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3071&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  },
  "dmk": {
   "ad": "Devlet Memurları Kanunu",
-  "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hash": "57c930b751338967389631049da44941399c25b97dc237ba5d44edde4237409c",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=657&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "emniyet": {
   "ad": "Emniyet Teşkilatı Kanunu",
-  "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hash": "b5e5415b99358a278728aaacad2f3a81a1be1b3658206609a7a2cfb15e55d20b",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
-  "tertip_onerisi": 5,
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3201&MevzuatTur=1&MevzuatTertip=3",
-  "url_ok": false
+  "url_ok": true
+ },
+ "emniyet_rutbe": {
+  "ad": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik",
+  "hash": "d14ef9d9e8ea207a80883090a918cb80d209379af3ce1bc06f6f7a6fc389c0c9",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20157685&MevzuatTur=3&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "etik": {
+  "ad": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik",
+  "hash": "c43af2f11cbb7b48e91ec9e88bd96dcd5f51854cdb779a4a08d9c9abf2caebe4",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8044&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "gozalti": {
+  "ad": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği",
+  "hash": "574aae390834f8970aac0a3d1be220fe37666d962555ba83e11201ae703057a5",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8197&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
  },
  "hmk": {
   "ad": "Hukuk Muhakemeleri Kanunu",
   "hash": "768509d74469599f574fbeb2763d5410527ee2023eef401010a655f437e6f3e8",
   "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5",
   "url_ok": false
  },
+ "ic_hizmet": {
+  "ad": "Türk Silahlı Kuvvetleri İç Hizmet Kanunu",
+  "hash": "120121ba52a05e3c0c42091f6c02a8adf7eb47b90c2877278d6d17a332064f09",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=211&MevzuatTur=1&MevzuatTertip=4",
+  "url_ok": true
+ },
+ "ic_hizmet_yonetmelik": {
+  "ad": "Türk Silahlı Kuvvetleri İç Hizmet Yönetmeliği",
+  "hash": "feb3c18a113016de49a0f8430b847ab88f609b74621158fb03a005ebab376e68",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5905&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "il_idaresi": {
+  "ad": "İl İdaresi Kanunu",
+  "hash": "09088f36760463294873d8cb3f590da5d577e211ba38edb900d77dd77b4d41ae",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5442&MevzuatTur=1&MevzuatTertip=3",
+  "url_ok": true
+ },
  "infaz": {
   "ad": "Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun",
-  "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hash": "c2b64780e3b1373e31831da56444ea1a0aa54957d4e4e24ac0542f220d13e88a",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5275&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "insan_ticareti": {
+  "ad": "İnsan Ticaretiyle Mücadele ve Mağdurların Korunması Hakkında Yönetmelik",
+  "hash": "99f02a34421e649bf6f919ed965f548673bf39c718f4733ca5cddb403e4242de",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21459&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "internet": {
+  "ad": "İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun",
+  "hash": "19bb361d3646af14f263a022217373e2369922b6a905439b413b0dcff16d6831",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5651&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  },
  "iyuk": {
   "ad": "İdari Yargılama Usulü Kanunu",
   "hash": "8dd3a0720a426ab21c75bb444bc4b509927647202a77c538d79b62144942bffb",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5",
   "url_ok": false
  },
  "jandarma": {
   "ad": "Jandarma Teşkilat, Görev ve Yetkileri Kanunu",
-  "hash": null,
-  "hata": "URLError: <urlopen error timed out>",
+  "hash": "da6811c3bdf9f36533cd4669f4ab0374815737f3c8a16866e4bc726fd99e5051",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2803&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "jandarma_yonetmelik": {
+  "ad": "Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği",
+  "hash": "50b4453b2ec6e2fa37e46b9e416105d370765918dacd4d6d6c683d1116625af6",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20169741&MevzuatTur=21&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "jsga": {
+  "ad": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği",
+  "hash": "93e0e91a841a911cbecbe82a1087450470d9d5be64cb76d342ae21f622871a17",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=23993&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
  },
  "kabahatler": {
   "ad": "Kabahatler Kanunu",
-  "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hash": "67f1fe3eea41d8b366903cc24ff4e5a76a1554e0df0b52dc68b2a01cb241c722",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5326&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "kacakcilik": {
+  "ad": "Kaçakçılıkla Mücadele Kanunu",
+  "hash": "abc9d6d53dea3e9eff533254c8080fa20f24dcf74ce8f0f3e07a7ecf0a5faf75",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5607&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "karayolu_tasima": {
+  "ad": "Karayolu Taşıma Kanunu",
+  "hash": "774f4135e1098ad0c06e75312759dd4ab7aafe4f86d43c6a6523469ab209eca6",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4925&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "kimlik_bildirme": {
+  "ad": "Kimlik Bildirme Kanunu",
+  "hash": "1dc1635b268b1534f0ab3b1cd847b85cfcd8a58a4102ede74786e589fdbb1e7e",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1774&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "kimlik_yonetmelik": {
+  "ad": "Kimlik Bildirme Kanununun Uygulanması ile İlgili Yönetmelik",
+  "hash": "e8e13498434c4398e2c5d5914321a002d56b88e59100577f21e8c277b67e784a",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=9484&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "kolluk_disiplin": {
+  "ad": "Genel Kolluk Disiplin Hükümleri Hakkında Kanun",
+  "hash": "ec70ac2329ae29d3f4d444dbbce76db92cd91e7836b8321bf60817749dd4d2fc",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7068&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "kolluk_gozetim": {
+  "ad": "Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun",
+  "hash": "1d9fce4d681103ef7f6bf4eac9fd3da4aa1a3d8ca59dbe5a52dee47c78f37d53",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6713&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "kolluk_gozetim_yonetmelik": {
+  "ad": "6713 Sayılı Kolluk Gözetim Komisyonu Kurulması Hakkında Kanunun Uygulanmasına Dair Yönetmelik",
+  "hash": "4c613e35aa933d78f683c3bc2d6cdbc6deb948c949c47a1376b338fac926a0ce",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=1401&MevzuatTur=21&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "koy_kanunu": {
+  "ad": "Köy Kanunu",
+  "hash": "e091964aa9645f52fc0b235e1ca0d8c588794d4ef1802f7763aa5cffd19732d2",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=442&MevzuatTur=1&MevzuatTertip=3",
+  "url_ok": true
  },
  "ktk": {
   "ad": "Karayolları Trafik Kanunu",
   "hash": "b7e3ff44899b5a31246e2d343e96adc739034f6b1123bf0c66e0e2ae9d69c8bb",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2918&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "kvkk": {
+  "ad": "Kişisel Verilerin Korunması Kanunu",
+  "hash": "ad6b0f913033c4a9dd43fba2ffd24ba806c9eae1dea021406b83d502ce1233d4",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6698&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "mal_bildirimi": {
+  "ad": "Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+  "hash": "26e31f3d5fc570541a770ac757c024d79a9ed29f45d14f2eebdcd1981a220b83",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3628&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "memur_yargilama": {
+  "ad": "Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "hash": "f7e7ab4f31908d446283de2de4820080ced69d3b09596a4cf265bd836f62b5bd",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4483&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "nufus": {
+  "ad": "Nüfus Hizmetleri Kanunu",
+  "hash": "26835b9602aeb61a602c736267e95ef4e99fff1e69ce6afc92d0d116d9baec79",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5490&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "ohal": {
+  "ad": "Olağanüstü Hal Kanunu",
+  "hash": "d4d7709208cc60b1c06dc1d42e9bdccedb502e3e17d914b5cb5851c3647a9e77",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2935&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  },
  "ozel_guvenlik": {
   "ad": "Özel Güvenlik Hizmetlerine Dair Kanun",
-  "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hash": "8462f3ecb90553ff124856c618338bfec3d9649d06b810ecfb3916ead91ac7fe",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5188&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "ozel_guvenlik_yonetmelik": {
+  "ad": "Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik",
+  "hash": "540c0c1581c1a9d009e99cd0d1ff7a5fcefacbe3ce0d694fe6877be4f647a87f",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7190&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "pa_amirler": {
+  "ad": "Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği",
+  "hash": "267e5525d15fb53f68f0e6a137db8dab85df9e818dd0c4c3cb23cf64f724dd0e",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40805&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "pa_guvenlik_fakultesi": {
+  "ad": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği",
+  "hash": "a1415f0883d12c164f21de9a1e17b07344793f9154cd42012153242bd3582803",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=40804&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "pasaport": {
+  "ad": "Pasaport Kanunu",
+  "hash": "81cb50b49676c1b6813e5f1815bbb7b3ec980c026487f6775fe2d2ecce7adea6",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5682&MevzuatTur=1&MevzuatTertip=3",
+  "url_ok": true
+ },
+ "polis_akademisi": {
+  "ad": "Polis Yüksek Öğretim Kanunu",
+  "hash": "748d374907ebed9b48ed6b442e9c774e4ae67c65d026ffe2b67181aad138d948",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4652&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  },
  "pvsk": {
   "ad": "Polis Vazife ve Salahiyet Kanunu",
   "hash": "53e6e135c5d69fa879e70c11df49e62a493689d3a838cc0ce9425d39d0de7f9f",
-  "hata": "URLError: <urlopen error timed out>",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2559&MevzuatTur=1&MevzuatTertip=3",
-  "url_ok": false
+  "url_ok": true
+ },
+ "resmi_yazisma": {
+  "ad": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik",
+  "hash": "0f40d511b4ccb25b2f90179664bed448402b7573c3ad3d094ff4335834e86546",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2646&MevzuatTur=21&MevzuatTertip=5",
+  "url_ok": true
  },
  "sahil_guvenlik": {
   "ad": "Sahil Güvenlik Komutanlığı Kanunu",
-  "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hash": "0af2f7ccd3eb1a58e0fa1b634bb031b7f007af5866957b85b68939ff95045995",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2692&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "silah": {
+  "ad": "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun",
+  "hash": "bf4676634597a24c0ecde244ee8434aac43882b8292078156101ea8263551339",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6136&MevzuatTur=1&MevzuatTertip=3",
+  "url_ok": true
+ },
+ "silah_yonetmelik": {
+  "ad": "Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Yönetmelik",
+  "hash": "1e5280bdce629fb68adee567b47f245ef376c3e1bdc3f8cd65f98db3ff5df994",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=911779&MevzuatTur=21&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "sivil_savunma": {
+  "ad": "Sivil Savunma Kanunu",
+  "hash": "c225462e49a3e27b59b55e38b7697fe07b8f344b87201b278bd528da1f255de4",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=7126&MevzuatTur=1&MevzuatTertip=3",
+  "url_ok": true
+ },
+ "sozlesmeli_er": {
+  "ad": "Sözleşmeli Erbaş ve Erler Kanunu",
+  "hash": "722e88d3b8b490a7632aae37da53410b61b6a779d7ef8c0fc4925a9c7e18f0af",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6191&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "sporda_siddet": {
+  "ad": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanun",
+  "hash": "0915327d0ffa63669c309ab58cfdf4305732e494b2ca7695fc749f73c2139a68",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6222&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "sporda_siddet_yonetmelik": {
+  "ad": "Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunun Uygulanmasına İlişkin Yönetmelik",
+  "hash": "3d344f75abcc5d1d20f2fef0769e045e526b0195db1be8bb08b9f20bd34792b2",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=20124018&MevzuatTur=3&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "tanik_koruma": {
+  "ad": "Tanık Koruma Kanunu",
+  "hash": "57ebb80cc2417cff792e1b37f75973c70d0b0b160d85d6e604d3bf399f835933",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5726&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  },
  "tbk": {
   "ad": "Türk Borçlar Kanunu",
   "hash": "023ea3068c38ca0733307221b8ef5a1cfc69485a6cefe94e98df7b05cdf47ac9",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": true
+  "url_ok": false
  },
  "tck": {
   "ad": "Türk Ceza Kanunu",
-  "hash": null,
-  "hata": "URLError: <urlopen error timed out>",
+  "hash": "e3240db799047a3624e671941e67494360f1b7a00bbdecc72a903ff5d669253e",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5237&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "teror_finansman": {
+  "ad": "Terörizmin Finansmanının Önlenmesi Hakkında Kanun",
+  "hash": "8b657af1a91f002cc11d1d79ad46d74f11c3d8c2bf87b4b1062867f83f3adcc3",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6415&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "terorle_mucadele": {
+  "ad": "Terörle Mücadele Kanunu",
+  "hash": "39a101ca16089170cd53c2465045c60232cfae6575bfa92f32463bbd6ec69cf7",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3713&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "tgy_yonetmelik": {
+  "ad": "Toplantı ve Gösteri Yürüyüşleri Kanununun Uygulanmasına Dair Yönetmelik",
+  "hash": "dd8b2606c1de85bcb77803f9429da54afabc5e98e42d4cc1ae0ac32a0dfa9435",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=14500&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
  },
  "tmk": {
   "ad": "Türk Medeni Kanunu",
-  "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hash": "6c88277ca0a4723cf185f6a5a36abf4465ce6474341bf3f2bee09f72253d0e9c",
+  "kaynak": "mevzuat.gov.tr",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
+ },
+ "toplanti_gosteri": {
+  "ad": "Toplantı ve Gösteri Yürüyüşleri Kanunu",
+  "hash": "9ba4256509babf3de23a4adc465c806bb5d5cd49d73231039f1a587f5538773c",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2911&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "trafik_yonetmelik": {
+  "ad": "Karayolları Trafik Yönetmeliği",
+  "hash": "728c4671bf2415ec99b20247b50ba2abcd622866b0241731faa07b56e12d7db2",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=8182&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "tsk_disiplin": {
+  "ad": "Türk Silahlı Kuvvetleri Disiplin Kanunu",
+  "hash": "8a2c61fc6b0829e2376c0377417339971c58196f1c5aa752bafc628906245d50",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6413&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  },
  "tsk_personel": {
   "ad": "Türk Silahlı Kuvvetleri Personel Kanunu",
   "hash": "843d7d753dc2432eee04b271846348c31ce9312c44f8617631a21d2477d86e7e",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "kaynak": "bedesten",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=926&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": false
+  "url_ok": true
  },
  "ttk": {
   "ad": "Türk Ticaret Kanunu",
   "hash": null,
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
-  "son_kontrol": "2026-12-08",
+  "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5",
   "url_ok": false
+ },
+ "tutun": {
+  "ad": "Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun",
+  "hash": "6fd71b4ae2524b3c5c837709ea781893bcb90f44ebb91c190743e22297d3e83c",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4207&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "uyusturucu": {
+  "ad": "Uyuşturucu Maddelerin Murakabesi Hakkında Kanun",
+  "hash": "74d5cbe169cfcaf679a841e4c3cdb078b4cbb43d343cbcccedcaeaeb645f4a5d",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2313&MevzuatTur=1&MevzuatTertip=3",
+  "url_ok": true
+ },
+ "uzman_erbas": {
+  "ad": "Uzman Erbaş Kanunu",
+  "hash": "862478b8e0e63bb58e2e99bade79a3ad5e8c885f420bb9f1bb60614fabb1a969",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3269&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "yukk": {
+  "ad": "Yabancılar ve Uluslararası Koruma Kanunu",
+  "hash": "89df77e82c2446b4291671e1004e72683215fafa640d906f6a48cafda78146ac",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6458&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "yukk_yonetmelik": {
+  "ad": "Yabancılar ve Uluslararası Koruma Kanununun Uygulanmasına İlişkin Yönetmelik",
+  "hash": "c87679b78e8f0d4b97a020ff3cbe9caf5982fe2fa6fcdfe59f1d18959ce22939",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=21460&MevzuatTur=7&MevzuatTertip=5",
+  "url_ok": true
+ },
+ "zilyetlik": {
+  "ad": "Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun",
+  "hash": "7d9eea5fc3df55d0c767b0537fe3b84f863a4c538e9362542a904783e7d69180",
+  "kaynak": "bedesten",
+  "son_degisim": null,
+  "son_kontrol": "2026-12-12",
+  "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3091&MevzuatTur=1&MevzuatTertip=5",
+  "url_ok": true
  }
 }
