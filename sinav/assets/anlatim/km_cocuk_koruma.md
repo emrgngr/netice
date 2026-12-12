@@ -1,0 +1,222 @@
+:::bilgi Bu konuda neler öğreneceksiniz?
+- Çocuk, korunma ihtiyacı olan çocuk ve adli süreçteki çocuk kavramları; temel ilkeler (m. 1–4)
+- Koruyucu ve destekleyici tedbirler ve 2026'da eklenen yönlendirme tedbirleri (m. 5–5/A)
+- Bildirim yükümlülüğü, tedbir kararı, acil korunma kararı ve itiraz (m. 6–14)
+- Soruşturma, gözaltı, nakil, kelepçe yasağı, KDAE, adli kontrol ve tutuklama yasağı (m. 15–21)
+- Kovuşturma, HAGB, uzlaşma, çocuk mahkemeleri ve çocuk bürosu (m. 22–30)
+- Kolluğun çocuk birimi ve kolluğa düşen yükümlülükler (m. 31) ile diğer hükümler
+:::
+
+## 1. Kanunun Yeri, Kavramlar ve İlkeler
+
+**5395 sayılı Çocuk Koruma Kanunu** 3 Temmuz 2005'te kabul edilmiş, **15 Temmuz 2005 tarihli ve 25876 sayılı Resmî Gazete**de yayımlanmıştır. Kanun, 1979 tarihli 2253 sayılı Çocuk Mahkemelerinin Kuruluşu, Görev ve Yargılama Usulleri Hakkında Kanun'un yerini almıştır. Türkiye'nin taraf olduğu **BM Çocuk Hakları Sözleşmesi**'nin "çocuğun üstün yararı" ilkesini iç hukuka taşıyan temel düzenlemedir. Kanun son olarak **8 Ağustos 2026 tarihli 7593 sayılı Kanun**'la önemli değişiklikler görmüştür (yönlendirme tedbirleri, sağlık kurumlarında acil korunma, kamu davasının bildirilmesi).
+
+Kanun'un amacı, **korunma ihtiyacı olan** veya **adli süreçteki** çocukların korunmasına, haklarının ve esenliklerinin güvence altına alınmasına ilişkin usul ve esasları düzenlemektir (m. 1).
+
+### Kavramlar (m. 3)
+
+| Kavram | Tanım |
+|---|---|
+| **Çocuk** | Daha erken yaşta ergin olsa bile **18 yaşını doldurmamış** kişi |
+| **Korunma ihtiyacı olan çocuk** | Bedensel, zihinsel, ahlaki, sosyal ve duygusal gelişimi ile kişisel güvenliği **tehlikede** olan, **ihmal veya istismar** edilen ya da **suç mağduru** çocuk |
+| **Adli süreçteki çocuk** | Kanunlarda suç olarak tanımlanan bir fiili işlediği **iddiasıyla** hakkında soruşturma veya kovuşturma yapılan ya da güvenlik tedbirine karar verilen çocuk (eski metinlerde "suça sürüklenen çocuk") |
+| **Mahkeme** | Çocuk mahkemeleri ve çocuk ağır ceza mahkemeleri |
+| **Çocuk hâkimi** | Kovuşturma başlatılmış olanlar hariç, adli süreçteki ve korunma ihtiyacı olan çocuklar hakkında tedbir kararı veren çocuk mahkemesi hâkimi |
+| **Sosyal çalışma görevlisi** | Psikolojik danışmanlık, psikoloji, sosyoloji, çocuk gelişimi, öğretmenlik, sosyal hizmet gibi alanlardan mezun meslek mensubu |
+
+:::dikkat "Evlenen çocuk" da çocuktur
+Türk Medeni Kanunu'na göre evlenen veya mahkeme kararıyla ergin kılınan kişi 18 yaşından önce ergin olur. Ancak Çocuk Koruma Kanunu bakımından bu kişi **18 yaşını doldurana kadar çocuktur**; tanımdaki "daha erken yaşta ergin olsa bile" ifadesi bunu açıkça söyler. Ceza hukukunda da yaş, **fiilin işlendiği tarihe** göre belirlenir.
+:::
+
+### Temel ilkeler (m. 4)
+
+Çocuğun **yaşama, gelişme, korunma ve katılım** haklarının güvenceye alınması; **yarar ve esenliğinin gözetilmesi**; çocuk ve ailesine **ayrımcılık yapılmaması**; bilgilendirilerek **karar sürecine katılım**; kurumlar arası **işbirliği**; insan haklarına dayalı, **adil, etkili ve süratli** usul; soruşturma ve kovuşturmada **özel ihtimam**; eğitimini ve kişiliğini destekleme; **özgürlüğü kısıtlayıcı tedbirler ve hapis cezasına en son çare** olarak başvurulması; **kurumda bakımın son çare** olması; kurumlarda **yetişkinlerden ayrı** tutulma; işlemlerde çocuğun **kimliğinin başkalarınca belirlenememesi** için önlem alınması.
+
+## 2. Koruyucu, Destekleyici ve Yönlendirme Tedbirleri (m. 5–5/A)
+
+### Koruyucu ve destekleyici tedbirler (m. 5)
+
+Bu tedbirler, çocuğun **öncelikle kendi aile ortamında** korunmasını sağlamaya yöneliktir:
+
+| Tedbir | İçerik |
+|---|---|
+| **Danışmanlık** | Bakımından sorumlu kişilere çocuk yetiştirme, çocuğa eğitim ve gelişim sorunlarında yol gösterme |
+| **Eğitim** | Gündüzlü veya yatılı okula devam, meslek kursu, usta yanı veya işyerine yerleştirme |
+| **Bakım** | Bakımından sorumlu kişi görevini yapamazsa resmî veya özel **bakım yurdu** ya da **koruyucu aile** |
+| **Sağlık** | Fiziksel ve ruhsal sağlık için tıbbi bakım, rehabilitasyon, **bağımlılık tedavisi** |
+| **Barınma** | Barınma yeri olmayan çocuklu kişilere veya **hayatı tehlikede olan hamile kadınlara** barınma yeri; istenirse kimlik ve adres **gizli tutulur** |
+
+Çocuk tehlike altında değilse veya ailesi desteklenerek tehlike giderilebilecekse çocuk **ailesine teslim** edilir; gerekirse yanında bir tedbir de uygulanır.
+
+### Yönlendirme tedbirleri (m. 5/A, 2026)
+
+7593 sayılı Kanun'la eklenen bu tedbirler, **ceza sorumluluğu olmayan adli süreçteki çocuklar** için **çocuklara özgü güvenlik tedbiri** niteliğindedir:
+
+| Tedbir | Süre ve uygulayan |
+|---|---|
+| **Sosyal ve toplumsal hizmetler** | Spor kulüpleri, gençlik merkezlerinde **20–300 saat**; Gençlik ve Spor, Kültür ve Turizm Bakanlıkları, yerel yönetimler |
+| **Dijital risklerden korunma** | Çocuğun telefon, hat, bilgisayar ve tableti **3 aydan az, 2 yıldan fazla olmamak** üzere BTK ve Siber Güvenlik Başkanlığı denetimine açılır; riskli platformlara **erişim engeli** |
+| **Kitap ve kütüphane** | **20–300 saat** kütüphanede görev veya belirlenen eserleri okuma |
+| **Çevreye saygı ve çevre temizliği** | **20–300 saat** park, bahçe, sahil temizliği, ağaçlandırma |
+| **Bağımlılık tedbiri** | Tütün, alkol, kumar, uyuşturucu ve **davranışsal bağımlılık** için Sağlık Bakanlığı, Aile Bakanlığı ve Yeşilay programları |
+
+## 3. Bildirim, Tedbir Kararı ve Acil Korunma (m. 6–14)
+
+### Bildirim yükümlülüğü (m. 6)
+
+**Adli ve idari merciler, kolluk görevlileri**, sağlık ve eğitim kuruluşları ve sivil toplum kuruluşları **korunma ihtiyacı olan çocuğu** Sosyal Hizmetler ve Çocuk Esirgeme Kurumuna (bugün **Aile ve Sosyal Hizmetler Bakanlığı**) **bildirmekle yükümlüdür**. Çocuk ve bakımından sorumlu kişiler de başvurabilir. Kurum gerekli araştırmayı **derhal** yapar.
+
+### Tedbir kararı (m. 7–8, 13)
+
+- Karar; ana, baba, vasi, bakım ve gözetimden sorumlu kişi, Kurum ve **Cumhuriyet savcısının** istemi üzerine veya **re'sen çocuk hâkimi** tarafından verilir.
+- Önce **sosyal inceleme** yaptırılabilir; yeterli idrak gücüne sahip çocuğun **görüşü alınır**.
+- Kural olarak **duruşma yapılmaksızın** karar verilir; hâkim zaruret görürse duruşma yapar.
+- Hâkim, tedbirle birlikte çocuğun **denetim** altına alınmasına ve **velayet, vesayet, kayyım, nafaka, kişisel ilişki** konularına da karar verebilir.
+- Tedbir **18 yaşın doldurulmasıyla** kendiliğinden biter; hâkim eğitim için ve çocuğun **rızasıyla** süreyi uzatabilir.
+- Yetkili hâkim, çocuğun, ana-babasının, vasisinin veya birlikte yaşadığı kişilerin **bulunduğu yer** çocuk hâkimidir. Uygulama **en geç üç ayda bir** incelettirilir.
+
+### Acil korunma kararı (m. 9)
+
+| Aşama | Süre |
+|---|---|
+| Kurum, çocuğu bakım ve gözetim altına aldıktan sonra hâkime başvuru | Çocuğun Kuruma geldiği tarihten itibaren **en geç 5 gün** |
+| Hâkimin kararı | **3 gün** içinde |
+| Acil korunma kararının süresi | **En fazla 30 gün**; bu sürede sosyal inceleme yapılır |
+
+**2026 değişikliğiyle**, akıl hastalığı, bağımlılık veya bulaşıcı hastalık nedeniyle kendisi veya başkaları için ciddi tehlike oluşturan çocuk yataklı sağlık kurumuna gelir veya getirilirse uzman hekim **24 saat** içinde rapor düzenler; sağlık kurumu **24 saat** içinde hâkime başvurur; **48 saat** içinde üç uzman hekimli sağlık kurulu raporu sunulur ve hâkim **48 saat** içinde karar verir. Bu süreçte **kolluktan yardım** istenebilir.
+
+Ceza sorumluluğu olmayan adli süreçteki çocuklar bakımından koruyucu ve destekleyici tedbirler **çocuklara özgü güvenlik tedbiri** olarak anlaşılır (m. 11). Çocuk hâkiminin tedbir kararlarına karşı CMK'ya göre **en yakın çocuk mahkemesine itiraz** edilir (m. 14).
+
+:::ornek Örnek 1 — Sokakta bulunan çocuk
+Gece devriyesinde polis, ailesinden kaçtığını ve şiddet gördüğünü söyleyen 13 yaşındaki bir çocuğu sokakta bulmuştur. Çocuğun ailesine teslim edilmesi tehlikeli görünmektedir. Kolluğun yapması gereken hangisidir?
+A) Çocuğu derhal ailesine teslim etmek
+B) Çocuğu nezarethanede sabaha kadar tutmak
+C) Çocuğun güvenliğini sağlayıp en kısa sürede Aile ve Sosyal Hizmetler Bakanlığı birimine teslim etmek ve durumu bildirmek
+D) Çocuk hâkiminin kararını sokakta beklemek
+E) Çocuğu bir komşuya bırakmak
+---
+**Cevap: C.** Madde 6'ya göre kolluk, **korunma ihtiyacı olan** çocuğu Kuruma bildirmekle yükümlüdür. Madde 31/5'e göre beklemek çocuğun yararına aykırıysa kolluğun çocuk birimi **güvenliğini sağlar** ve **en kısa sürede Kuruma teslim eder**. Kurum, acil korunma kararı için 5 gün içinde hâkime başvurur. Şiddet iddiası ayrıca savcılığa bildirilir.
+:::
+
+## 4. Soruşturma ve Kolluk İşlemleri (m. 15–21)
+
+### Soruşturma (m. 15)
+
+Adli süreçteki çocuk hakkındaki soruşturmayı **çocuk bürosunda görevli Cumhuriyet savcısı bizzat** yapar. Çocuğun **ifadesinin alınması** veya diğer işlemler sırasında yanında **sosyal çalışma görevlisi** bulundurulabilir. Savcı gerekirse çocuk hâkiminden koruyucu ve destekleyici tedbir isteyebilir. 2026 değişikliğiyle çocuk hakkında **kamu davası açılırsa** durum Aile ve Sosyal Hizmetler ile Milli Eğitim Bakanlıklarının il-ilçe müdürlüklerine bildirilir.
+
+:::dikkat Çocuğun ifadesini kolluk alamaz mı?
+Kanun soruşturmanın çocuk bürosu savcısınca **bizzat** yapılacağını söyler. Bu nedenle adli süreçteki çocuğun **şüpheli sıfatıyla ifadesi** kural olarak **savcı** tarafından alınır; kolluk yakalama, delil toplama, bildirim gibi işlemleri yapar. Ayrıca CMK m. 150'ye göre 18 yaşından küçük şüpheliye **müdafi atanması zorunludur**. Sınavda "kolluk, çocuk şüphelinin ifadesini kendi başına alır" seçeneği yanlıştır.
+:::
+
+### Gözaltı, iştirak ve nakil (m. 16–18)
+
+- Gözaltına alınan çocuklar **kolluğun çocuk biriminde**; çocuk birimi yoksa gözaltındaki **yetişkinlerden ayrı** bir yerde tutulur.
+- Çocukların yetişkinlerle birlikte suç işlemesi hâlinde soruşturma ve kovuşturma **ayrı** yürütülür; mahkeme gerekirse çocuğun yargılamasını genel mahkemedeki davanın sonucuna kadar **bekletebilir**; zorunluysa davalar **genel mahkemede birleştirilebilir**.
+- Çocuklara **zincir, kelepçe ve benzeri aletler takılamaz**. Ancak zorunlu hâllerde çocuğun **kaçmasını** veya kendisinin ya da başkalarının hayat veya beden bütünlüğüne yönelik **tehlikeyi** önlemek için kolluk gerekli önlemi alabilir.
+
+### Yakalama Yönetmeliği ile birlikte okuma
+
+Kolluğun sahadaki işlemleri için Kanun, **Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği m. 19** ile birlikte uygulanır:
+
+| Yaş | Kolluk işlemi |
+|---|---|
+| Fiil tarihinde **12 yaşını doldurmamış** (sağır ve dilsizlerde **15**) | Suç nedeniyle **yakalanamaz**, suç tespitinde kullanılamaz; yalnız **kimlik ve suç tespiti** için yakalanır, tespitten **hemen sonra serbest** bırakılır ve durum savcılığa bildirilir |
+| **12–18 yaş** | Suç sebebiyle yakalanabilir; yakınlarına ve müdafiye haber verilerek **derhal savcılığa sevk** edilir; soruşturmayı savcı **bizzat** yapar; **müdafi hazır** bulunmadan ifade alınmaz; ana-baba veya vasi ifadede hazır bulunabilir |
+| Tüm çocuklar | **Yetişkinlerden ayrı** tutulur; kimlikleri ve eylemleri **gizli** tutulur; işlemler mümkün olduğunca **sivil kıyafetli** görevlilerce yapılır |
+
+### KDAE, adli kontrol ve tutuklama (m. 19–21)
+
+| Kurum | Çocuklara özgü kural |
+|---|---|
+| **Kamu davasının açılmasının ertelenmesi** | Erteleme süresi **3 yıl** (yetişkinlerde 5 yıl); 15 yaşını doldurmamışlarda CMK 171/2'deki üst sınır **5 yıl** olarak uygulanır |
+| **Adli kontrol** | CMK 109'dakilere ek olarak: belirlenen **çevre sınırları dışına çıkmamak**, bazı yerlere **gidememek** veya yalnız bazı yerlere gidebilmek, belirlenen kişi ve kuruluşlarla **ilişki kurmamak**; sonuç alınamazsa tutuklama |
+| **Tutuklama yasağı** | **15 yaşını doldurmamış** çocuk, üst sınırı **5 yılı aşmayan** hapis cezası gerektiren fiilden **tutuklanamaz** |
+
+:::ornek Örnek 2 — Gözaltı ve nakil
+14 yaşındaki bir çocuk, iki yetişkinle birlikte bir iş yerinden hırsızlık yaparken yakalanmıştır. Kolluğun işlemleriyle ilgili hangisi doğrudur?
+A) Çocuk yetişkinlerle aynı nezarethanede tutulur ve nakilde kelepçelenir.
+B) Çocuk kolluğun çocuk biriminde, yoksa yetişkinlerden ayrı tutulur; kural olarak kelepçe takılmaz; veli-vasi, baro ve Bakanlığa bildirim yapılır; soruşturma yetişkinlerden ayrı yürür.
+C) Çocuk hakkında soruşturma yapılamaz.
+D) Çocuğun ifadesini karakol amiri alır ve dosya yetişkinlerle birleştirilir.
+E) Çocuk ailesine haber verilmeden savcılığa gönderilir.
+---
+**Cevap: B.** Madde 16'ya göre çocuk **kolluğun çocuk biriminde** veya **yetişkinlerden ayrı** tutulur; m. 18'e göre **kelepçe takılamaz** (zorunlu hâllerde gerekli önlem alınabilir); m. 31'e göre **veli-vasi, baro ve Bakanlığa** bildirim yapılır; m. 17'ye göre soruşturma **ayrı** yürütülür ve m. 15'e göre soruşturmayı **çocuk bürosu savcısı** yapar.
+:::
+
+## 5. Kovuşturma, Mahkemeler ve Savcılık (m. 22–30)
+
+### Kovuşturma (m. 22–24)
+
+Duruşmada çocuk, velisi, vasisi, **sosyal çalışma görevlisi**, bakımını üstlenen aile veya kurum temsilcisi hazır bulunabilir. Çocuğun yararı gerektiriyorsa duruşma salonundan **çıkarılabilir**. **HAGB**'de çocuklar için **denetim süresi 3 yıldır**; 2026'dan itibaren HAGB ile birlikte **yönlendirme tedbirleri** denetimli serbestlik tedbiri olarak uygulanır ve zarar azsa **zararın giderilmesi şartı aranmayabilir**. CMK'nın **uzlaşma** hükümleri çocuklara da uygulanır.
+
+### Mahkemeler (m. 25–27)
+
+| Mahkeme | Yapı | Görev |
+|---|---|---|
+| **Çocuk mahkemesi** | **Tek hâkim**; her **il merkezinde**, gerekirse HSK'nın olumlu görüşüyle ilçelerde; **duruşmada savcı bulunmaz** (kanun yoluna başvurabilir) | **Asliye ceza ve sulh ceza** görevindeki suçlar |
+| **Çocuk ağır ceza mahkemesi** | **Başkan ve iki üye** | **Ağır ceza** görevindeki suçlar |
+
+### Çocuk bürosu (m. 29–30)
+
+Cumhuriyet başsavcılıklarında bir **çocuk bürosu** kurulur. Görevi; adli süreçteki çocukların **soruşturmasını** yürütmek, gerekli **tedbirlerin gecikmeksizin** alınmasını sağlamak ve destek hizmetleri için kurumlarla **işbirliği** yapmaktır. Gecikmesinde sakınca varsa bu görevler büroda olmayan savcılarca da yapılabilir.
+
+## 6. Kolluğun Çocuk Birimi (m. 31) ve Diğer Hükümler
+
+Çocuklarla ilgili kolluk görevi **öncelikle kolluğun çocuk birimleri** tarafından yerine getirilir. Çocuk birimi, korunma ihtiyacı olan veya adli süreçteki çocuk hakkında işleme başlandığında durumu:
+
+1. Çocuğun **veli veya vasisine** ya da bakımını üstlenen kişiye,
+2. **Baroya**,
+3. **Aile ve Sosyal Hizmetler Bakanlığına** (Kanun metninde SHÇEK),
+4. Çocuk resmî bir kurumda kalıyorsa **kurum temsilcisine**
+
+bildirir. Ancak çocuğu **suça azmettirdiğinden veya istismar ettiğinden şüphelenilen yakınlarına** bilgi verilmez. Çocuk kollukta bulunduğu sırada **yanında yakınlarından birinin bulunmasına** imkân sağlanır. Çocuk birimi personeline **çocuk hukuku, çocuk suçluluğunun önlenmesi, çocuk gelişimi ve psikolojisi, sosyal hizmet** konularında eğitim verilir.
+
+Koruyucu ve destekleyici tedbir giderleri **Devletçe** ödenir; bakmakla yükümlü kişinin mali durumu müsaitse ona **rücu** edilir (m. 43). Bu Kanun kapsamındaki görevlerle bağlantılı olarak kamu görevlileri hakkında **4483 sayılı Kanun uygulanmaz** (m. 44); yani izin aranmadan soruşturma yapılır. 2021'de eklenen hükümlerle **çocuk teslimi ve kişisel ilişki** ilamları, icra daireleri yerine Adalet Bakanlığının **adli destek ve mağdur hizmetleri müdürlüklerince** yerine getirilir (m. 41/A vd.).
+
+:::ornek Örnek 3 — Bildirim yapılmayacak kişi
+Babası tarafından hırsızlık yapmaya zorlandığı anlaşılan 12 yaşındaki çocuk hakkında kolluğun çocuk birimi işleme başlamıştır. Birim aşağıdakilerden hangisine bilgi vermez?
+A) Baroya
+B) Aile ve Sosyal Hizmetler Bakanlığına
+C) Çocuğu suça azmettirdiğinden şüphelenilen babaya
+D) Cumhuriyet savcısına
+E) Çocuğun annesine (şüphe yoksa)
+---
+**Cevap: C.** Madde 31/2'ye göre çocuk birimi veli-vasi, baro ve Kuruma bildirim yapar; ancak **çocuğu suça azmettirdiğinden veya istismar ettiğinden şüphelenilen yakınlarına bilgi verilmez**. Savcılığa bildirim ise CMK gereği zaten yapılır.
+:::
+
+:::ornek Örnek 4 — Tutuklama yasağı
+14 yaşındaki bir çocuk, üst sınırı 3 yıl olan basit yaralama suçunu işlediği iddiasıyla yakalanmıştır. Savcı tutuklama talep etmeyi düşünmektedir. Hangisi doğrudur?
+A) Tutuklama talep edilebilir.
+B) 15 yaşını doldurmamış çocuk, üst sınırı 5 yılı aşmayan suçtan tutuklanamaz; adli kontrol uygulanabilir.
+C) Yalnız velisi isterse tutuklanır.
+D) Çocuk hâkimi tutuklama kararı verir.
+E) Çocuk 30 gün gözaltında tutulur.
+---
+**Cevap: B.** Madde 21'e göre **15 yaşını doldurmamış** çocuklar hakkında üst sınırı **5 yılı aşmayan** hapis cezası gerektiren fiillerden **tutuklama kararı verilemez**. Madde 20'ye göre çocuğa özgü **adli kontrol** tedbirleri uygulanabilir. Ayrıca 12 yaşını doldurmuş ama 15 yaşını doldurmamış olduğundan TCK m. 31'e göre işlediği fiilin hukuki anlamını algılama yeteneği de araştırılır.
+:::
+
+:::ornek Örnek 5 — Acil korunma süreleri
+Aile ve Sosyal Hizmetler Bakanlığı il müdürlüğü, istismara uğradığı bildirilen bir çocuğu 3 Mart'ta bakım altına almıştır. Hangisi doğrudur?
+A) Kurum 30 gün içinde hâkime başvurur.
+B) Kurum en geç 8 Mart'a kadar çocuk hâkimine başvurur; hâkim 3 gün içinde karar verir; acil korunma kararı en çok 30 gün sürer.
+C) Kararı kolluk amiri verir.
+D) Acil korunma kararı süresiz verilir.
+E) Hâkim 15 gün içinde karar verir.
+---
+**Cevap: B.** Madde 9'a göre Kurum, çocuğun Kuruma geldiği tarihten itibaren **en geç 5 gün** içinde çocuk hâkimine başvurur (3 Mart + 5 = 8 Mart). Hâkim **3 gün** içinde karar verir; acil korunma kararı **en fazla 30 gün** için verilir ve bu sürede sosyal inceleme yapılır.
+:::
+
+:::akilda Akılda kalsın
+- Çocuk: **18 yaşını doldurmamış** (erken ergin olsa bile)
+- Tedbirler: **danışmanlık, eğitim, bakım, sağlık, barınma**; 2026 yönlendirme: **20–300 saat**, dijital **3 ay–2 yıl**
+- Acil korunma: başvuru **5 gün**, karar **3 gün**, süre **30 gün**; tedbir incelemesi **3 ayda bir**
+- Soruşturma: **çocuk bürosu savcısı bizzat**; gözaltı: **çocuk birimi** veya yetişkinlerden ayrı
+- **Kelepçe yasak** (zorunlu hâl istisnası); yetişkinlerle soruşturma **ayrı**
+- KDAE ve HAGB süresi **3 yıl**; 15 yaş altı, üst sınır **5 yıla** kadar suçta **tutuklama yok**
+- Çocuk mahkemesi **tek hâkim**, duruşmada **savcı yok**; çocuk ağır ceza **başkan + 2 üye**
+- Bildirim: veli-vasi, **baro**, Bakanlık; **istismarcı yakına bildirim yok**; 4483 **uygulanmaz**
+:::
+
+:::dayanak Kaynak ve dayanak
+5395 sayılı Çocuk Koruma Kanunu (RG 15.07.2005/25876; 5560 sayılı Kanun 2006, 6327 sayılı Kanun 2012, 7188 sayılı Kanun 2019, 7242 sayılı Kanun 2020, 7343 sayılı Kanun 2021, 7531 sayılı Kanun 2024 ve 7593 sayılı Kanun 2026 değişiklikleri dahil), mevzuat.gov.tr'deki güncel metin (12.12.2026 tarihli resmî metin esas alınmıştır). İlgili: 5271 sayılı CMK m. 109, 150, 171, 231; 5237 sayılı TCK m. 31; BM Çocuk Hakları Sözleşmesi; Çocuk Koruma Kanununa Göre Alınacak Koruyucu ve Destekleyici Tedbir Kararlarının Uygulanması Hakkında Yönetmelik.
+:::
