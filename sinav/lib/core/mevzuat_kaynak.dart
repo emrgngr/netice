@@ -89,7 +89,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'tsk_personel', ad: 'Türk Silahlı Kuvvetleri Personel Kanunu', kisa: 'TSK Personel K.', no: 926, tur: 1, tertip: 5, mid: '102954', metinTarihi: '2026-12-12', konular: ['ask_teskilat', 'ask_rutbe', 'ask_deger']),
   Kanun(id: 'askeri_ceza', ad: 'Askeri Ceza Kanunu', kisa: 'Askeri Ceza K.', no: 1632, tur: 1, tertip: 3, mid: '103426', metinTarihi: '2026-12-12', rg: '1930-06-15', konular: ['ask_deger']),
   Kanun(id: 'bekci', ad: 'Çarşı ve Mahalle Bekçileri Kanunu', kisa: 'Bekçi K.', no: 7245, tur: 1, tertip: 5, mid: '104178', metinTarihi: '2026-12-12', rg: '2020-06-18', konular: ['km_bekci']),
-  Kanun(id: 'il_idaresi', ad: 'İl İdaresi Kanunu', kisa: 'İl İdaresi K.', no: 5442, tur: 1, tertip: 3, mid: '104572', metinTarihi: '2026-12-12', rg: '1949-06-18', konular: []),
+  Kanun(id: 'il_idaresi', ad: 'İl İdaresi Kanunu', kisa: 'İl İdaresi K.', no: 5442, tur: 1, tertip: 3, mid: '104572', metinTarihi: '2026-12-12', rg: '1949-06-18', konular: ['km_il_idaresi']),
   Kanun(id: 'kolluk_gozetim', ad: 'Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun', kisa: 'Kolluk Gözetim K.', no: 6713, tur: 1, tertip: 5, mid: '104411', metinTarihi: '2026-12-12', rg: '2016-05-20', konular: []),
   Kanun(id: 'polis_akademisi', ad: 'Polis Yüksek Öğretim Kanunu', kisa: 'Polis Yüksek Öğretim K.', no: 4652, tur: 1, tertip: 5, mid: '103117', metinTarihi: '2026-12-12', konular: []),
   Kanun(id: 'jsga', ad: 'Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği', kisa: 'JSGA Eğitim Yön.', no: 23993, tur: 7, tertip: 5, mid: '106292', metinTarihi: '2026-12-12', rg: '2017-10-18', konular: []),
