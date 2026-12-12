@@ -50,6 +50,9 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.28', [
+        ReleaseItem(tr('Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.')),
+      ]),
       ReleaseNote('1.0.27', [
         ReleaseItem(tr('Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve "sınıfına taşı" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.')),
         ReleaseItem(tr('Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.')),
