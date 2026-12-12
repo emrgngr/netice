@@ -2998,6 +2998,519 @@
      "k": "Rütbe Yön. m. 4"
     }
    ]
+  },
+  {
+   "id": "km_resmi_yazisma",
+   "title": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Yönetmeliği",
+   "minutes": 6,
+   "kaynak": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik (Cumhurbaşkanı Kararı 9.6.2020/2646; RG 10.06.2020/31151)",
+   "summary": [
+    [
+     "Amaç, kapsam ve yazışma ortamları (m. 1–7)",
+     "Yönetmelik bütün kamu kurum ve kuruluşlarını kapsar; 1 sayılı Cumhurbaşkanlığı Kararnamesine dayanır. Resmî yazışmalar esas olarak EBYS’de, e-Yazışma Teknik Rehberine uygun ve güvenli elektronik imzalı belgelerle yapılır; bu belgeler tek nüsha hazırlanır, çıktısı alınıp ayrıca elle imzalanmaz. Zorunlu hâllerde ve olağanüstü durumlarda el yazısıyla imzalı belge kullanılır, en az iki nüsha düzenlenir ve paraflı nüsha idarede kalır. Belgeler A4 boyutunda; Times New Roman 12 veya Arial 11 punto ile yazılır; gerekirse yazı alanında 9, iletişim bilgilerinde 8 puntoya düşülebilir."
+    ],
+    [
+     "Belgenin bölümleri: başlık, sayı, tarih, konu, muhatap, ilgi (m. 8–15)",
+     "Yazı alanında üst, sol ve sağdan 1,5 cm boşluk bırakılır; logo kullanılırsa üst boşluk 0,5 cm olur; en fazla iki logo kullanılır. Başlıkta ilk satıra T.C., ikinci satıra idare adı büyük harfle, üçüncü satıra birim adı ilk harfleri büyük yazılır; il ve ilçe teşkilatında ikinci satıra mülki idare (valilik, kaymakamlık) yazılır. Sayı E, Z veya O harfi, DETSİS numarası, standart dosya planı kodu ve kayıt numarasından oluşur. Tarih gün.ay.yıl biçiminde sayıyla aynı satırda sağa yazılır. Konu kelimelerin baş harfleri büyük ve sonuna noktalama konmadan yazılır. Muhatap idare ise büyük harfle ve yönelme ekiyle yazılır; birden çok muhatap için DAĞITIM YERLERİNE yazılır. Birden fazla ilgi eski tarihliden başlanarak küçük harflerle sıralanır."
+    ],
+    [
+     "Metin, imza, ek, dağıtım, olur, paraf (m. 16–24)",
+     "Paragrafa 1,25 cm içeriden başlanır; dört ve daha çok haneli sayılar üçlü gruplara ayrılıp nokta konur. Alt makamlara rica ederim, üst ve aynı düzeydeki makamlara arz ederim ile bitirilir; gerçek kişilere Saygılarımla gibi ifadeler kullanılabilir. İmza metinden iki ila dört satır sonra sağda; ad ilk harfi büyük, soyadı büyük harfle yazılır. El yazısıyla imza ve paraf mavi kalemle atılır. Yetki devrinde Vali a., vekâlette Genel Müdür V. ibaresi kullanılır. Ek varsa Ek:, birden çok muhatapta Dağıtım: (Gereği/Bilgi) bölümü bulunur. Olur belgesinde OLUR büyük harfle yazı alanının ortasına yazılır."
+    ],
+    [
+     "Gizlilik, süreli yazılar ve süreler (m. 25–35)",
+     "Hizmete Özel belgeler elektronik ortamda, Özel ve üstü gizlilik dereceli belgeler fiziksel ortamda işlenir; gizlilik derecesini imzacı yetkili belirler. ACELE ve GÜNLÜDÜR ibareleri yazı alanının sağ üst köşesinde kırmızı yazılır; ACELE yazıya derhâl, GÜNLÜDÜR yazıya belirtilen sürede cevap verilir. KİŞİYE ÖZEL zarf açılmadan kaydedilip ilgilisine verilir. Fiziksel çoğaltmada ASLI GİBİDİR yazılıp yetkili görevlice imzalanır. Rehbere uymayan elektronik belge ikinci iş günü sonuna kadar gerekçesiyle reddedilir. Süre belirtilmeyen belge talepleri beş iş günü, bilgi ve görüş talepleri on beş iş günü içinde karşılanır; süresinde cevap verilmezse tekit yazısı yazılabilir."
+    ]
+   ],
+   "mustKnow": [
+    "Kapsam: bütün kamu kurum ve kuruluşları; dayanak 1 sayılı CBK (m. 1–2).",
+    "Esas: EBYS + güvenli elektronik imza, tek nüsha; zorunlu/olağanüstü hâlde en az iki nüsha (m. 4–5).",
+    "Times New Roman 12 / Arial 11 punto; yazı alanında 9, iletişimde 8 puntoya inebilir (m. 7).",
+    "Kenar boşlukları 1,5 cm; logolu belgede üst 0,5 cm; en fazla iki logo (m. 8–9).",
+    "Sayı: E (elektronik), Z (zorunlu hâl), O (olağanüstü) + DETSİS + dosya planı kodu + kayıt no (m. 11).",
+    "Konu: baş harfler büyük, sonunda noktalama yok (m. 13).",
+    "Alt makama “rica ederim”, üst ve aynı düzeye “arz ederim” (m. 16).",
+    "El yazısı imza ve paraf mavi kalemle (m. 17, 21).",
+    "ACELE/GÜNLÜDÜR sağ üst köşede kırmızı (m. 26).",
+    "Süre belirtilmeyen talepler: belge 5 iş günü, bilgi-görüş 15 iş günü (m. 33)."
+   ],
+   "haps": [
+    {
+     "f": "E – Z – O",
+     "b": "Sayıdaki harf: E elektronik ortam, Z zorunlu hâl, O olağanüstü durum.",
+     "hot": true
+    },
+    {
+     "f": "Rica aşağı, arz yukarı",
+     "b": "Alt makama “rica ederim”, üst ve aynı düzeydeki makama “arz ederim”.",
+     "hot": true
+    },
+    {
+     "f": "5 iş günü / 15 iş günü",
+     "b": "Süresiz belge talebi 5, bilgi ve görüş talebi 15 iş günü içinde karşılanır.",
+     "hot": true
+    },
+    {
+     "f": "12 punto / 11 punto",
+     "b": "Times New Roman 12, Arial 11 punto esastır.",
+     "hot": false
+    },
+    {
+     "f": "Mavi kalem",
+     "b": "Elle atılan imza ve paraf kaybolmayacak mavi renkli kalemle atılır.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik’in kapsamı nedir?",
+     "o": [
+      "Yalnız bakanlıklar",
+      "Bütün kamu kurum ve kuruluşları",
+      "Yalnız belediyeler",
+      "Özel şirketler dahil herkes",
+      "Yalnız Cumhurbaşkanlığı"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 1/2: Yönetmelik bütün kamu kurum ve kuruluşlarını kapsar.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 1"
+    },
+    {
+     "q": "Resmî yazışmalar kural olarak hangi ortamda yapılır?",
+     "o": [
+      "Faksla",
+      "Elektronik ortamda, güvenli elektronik imzalı belgelerle",
+      "Yalnız elle imzalı kâğıt belgeyle",
+      "Telefonla",
+      "Sosyal medya üzerinden"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 4/1: resmî yazışmalar elektronik ortamda e-Yazışma Teknik Rehberine uygun hazırlanan ve güvenli elektronik imzayla imzalanan belgelerle yapılır.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 4"
+    },
+    {
+     "q": "Güvenli elektronik imzayla imzalanan bir belge hakkında hangisi doğrudur?",
+     "o": [
+      "Çıktısı alınıp ayrıca elle imzalanır",
+      "Tek nüsha hazırlanır ve çıktısı alınıp elle imzalanmaz",
+      "Üç nüsha hazırlanır",
+      "Mutlaka fiziksel ortamda saklanır",
+      "Noter onayı gerekir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 4/1 ve m. 5/1: güvenli elektronik imzalı belgeler tek nüsha hazırlanır, çıktısı alınarak elle imzalanmaz ve fiziksel ortamda saklanmaz.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 4–5"
+    },
+    {
+     "q": "Zorunlu hâllerde veya olağanüstü durumlarda hazırlanan belgeler en az kaç nüsha düzenlenir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 5/2: bu belgeler paraflı nüshası hazırlayan idarede kalacak şekilde en az 2 nüsha olarak düzenlenir.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 5"
+    },
+    {
+     "q": "Resmî belgede Times New Roman yazı tipi kullanıldığında esas harf büyüklüğü kaç puntodur?",
+     "o": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 7: Times New Roman için 12 punto, Arial için 11 punto esastır.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 7"
+    },
+    {
+     "q": "Resmî belgede gerekli hâllerde iletişim bilgileri kısmında harf büyüklüğü en fazla kaç puntoya düşürülebilir?",
+     "o": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 7: gerekli hâllerde yazı alanında 9 puntoya, iletişim bilgileri kısmında ise 8 puntoya kadar düşülebilir.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 7"
+    },
+    {
+     "q": "Logo kullanılmayan bir resmî belgede yazı alanı sayfanın üst, sol ve sağ kenarından ne kadar boşluk bırakılarak düzenlenir?",
+     "o": [
+      "1 cm",
+      "1,5 cm",
+      "2 cm",
+      "2,5 cm",
+      "3 cm"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 8: yazı alanı üst, sol ve sağ kenardan 1,5 cm boşluk bırakılarak düzenlenir; logo kullanılırsa üst boşluk 0,5 cm olur.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 8"
+    },
+    {
+     "q": "Bir resmî belgede en fazla kaç logo kullanılabilir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "Sınır yoktur"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 9: belge üzerinde en fazla 2 logo kullanılabilir; hiyerarşide üst olan idarenin logosu solda yer alır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 9"
+    },
+    {
+     "q": "Bir ilçe emniyet müdürlüğünün yazısında başlığın ikinci satırına ne yazılır?",
+     "o": [
+      "EMNİYET GENEL MÜDÜRLÜĞÜ",
+      "İÇİŞLERİ BAKANLIĞI",
+      "İlgili kaymakamlığın adı büyük harflerle",
+      "İlçe Emniyet Müdürlüğü",
+      "T.C."
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 10/3: il ve ilçe teşkilatında ilk satıra T.C., ikinci satıra bağlı olunan mülki idarenin adı (ör. … KAYMAKAMLIĞI) büyük harflerle, üçüncü satıra birimin adı ilk harfleri büyük yazılır.",
+     "l": 3,
+     "k": "Resmî Yazışma Yön. m. 10"
+    },
+    {
+     "q": "Belge sayısında yer alan “Z” harfi neyi ifade eder?",
+     "o": [
+      "Elektronik ortamı",
+      "Zorunlu hâlde hazırlanan belgeyi",
+      "Olağanüstü durumu",
+      "Zimmet kaydını",
+      "Zaman damgasını"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 11/1: sayıda elektronik ortam için E, zorunlu hâller için Z, olağanüstü durumlar için O ibaresi kullanılır.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 11"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi belge sayısının unsurlarından biri değildir?",
+     "o": [
+      "Hazırlanma sürecini gösteren harf",
+      "DETSİS numarası",
+      "Standart dosya planı kodu",
+      "Kayıt numarası",
+      "İmzalayanın sicil numarası"
+     ],
+     "a": 4,
+     "e": "Yönetmelik m. 11/1: sayı; E/Z/O harfi, DETSİS’teki Devlet Teşkilatı Numarası, standart dosya planı kodu ve kayıt numarasından oluşur.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 11"
+    },
+    {
+     "q": "Resmî belgede tarih hangi biçimde yazılır?",
+     "o": [
+      "2026/09/01",
+      "01.09.2026",
+      "1-9-26",
+      "09.01.2026",
+      "1.9.2026"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 12/1: tarih gün, ay, yıl sırasıyla, aralarına nokta konularak; gün ve ay iki, yıl dört haneli yazılır (01.09.2026).",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 12"
+    },
+    {
+     "q": "Resmî belgede “Konu” bölümünün yazımı hakkında hangisi doğrudur?",
+     "o": [
+      "Tamamı büyük harfle yazılır ve sonuna nokta konur",
+      "Kelimelerin baş harfleri büyük yazılır ve sonuna noktalama işareti konmaz",
+      "Tamamı küçük harfle yazılır",
+      "Sonuna iki nokta konur",
+      "Tırnak içinde yazılır"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 13/1: konu, kelimelerin baş harfleri büyük olarak ve sonuna herhangi bir noktalama işareti konulmaksızın yazılır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 13"
+    },
+    {
+     "q": "Birden fazla muhataba gönderilecek dağıtımlı belgelerin muhatap bölümüne ne yazılır?",
+     "o": [
+      "TÜM BİRİMLERE",
+      "DAĞITIM YERLERİNE",
+      "İLGİLİLERE",
+      "GEREĞİ İÇİN",
+      "MUHATAPLARA"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 14/6: birden fazla muhataba iletilecek dağıtımlı belgelerin muhatap bölümüne “DAĞITIM YERLERİNE” ibaresi yazılır.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 14"
+    },
+    {
+     "q": "Muhatabı gerçek kişi olan bir belgede muhatap nasıl yazılır?",
+     "o": [
+      "AHMET YILMAZ’A",
+      "Sayın Ahmet YILMAZ",
+      "Bay ahmet yılmaz",
+      "Sn. AHMET Yılmaz",
+      "Ahmet Yılmaz Bey’e"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 14/3: muhatap gerçek kişi ise “Sayın” ibaresinden sonra ad ilk harfi büyük diğerleri küçük, soyadı büyük harflerle yazılır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 14"
+    },
+    {
+     "q": "Birden fazla ilgi bulunan belgede ilgiler nasıl sıralanır?",
+     "o": [
+      "Yeni tarihliden eskiye, rakamla",
+      "Önceki tarihli olandan başlanarak, küçük harf ve kapama parantezi ile",
+      "Önem sırasına göre",
+      "Büyük harflerle rastgele",
+      "Gönderen idarenin adına göre alfabetik"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 15/5: ilgiler önceki tarihli olandan başlanarak tarih sırasına göre ve Türk alfabesindeki küçük harfler ile “)” işareti kullanılarak sıralanır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 15"
+    },
+    {
+     "q": "Resmî belgede metin paragraflarına nasıl başlanır?",
+     "o": [
+      "Hiç girinti yapılmaz",
+      "1,25 cm içeriden başlanır ve metin iki yana hizalanır",
+      "2 cm içeriden başlanır, sola hizalanır",
+      "0,5 cm içeriden başlanır",
+      "Ortalanır"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 16/4: paragrafa 1,25 cm içeriden başlanır, metin iki yana hizalanır ve paragraflar arasında satır boşluğu bırakılmaz.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 16"
+    },
+    {
+     "q": "Resmî belgede “25126” sayısı nasıl yazılır?",
+     "o": [
+      "25,126",
+      "25.126",
+      "25 126",
+      "25126,00",
+      "25-126"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 16/7: dört ve daha çok haneli sayılar sondan üçlü gruplara ayrılır ve araya nokta konur (25.126); kesirler virgülle ayrılır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 16"
+    },
+    {
+     "q": "İlçe emniyet müdürlüğünden il emniyet müdürlüğüne yazılan bir yazı hangi ibareyle bitirilir?",
+     "o": [
+      "Rica ederim.",
+      "Arz ederim.",
+      "Saygılarımla.",
+      "Gereğini rica ederim.",
+      "Bilgilerinize sunulur."
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 16/12-a: hiyerarşide üst ve aynı düzeydeki makamlara yazılar “arz ederim” ibaresiyle; alt makamlara “rica ederim” ile bitirilir. İl emniyet müdürlüğü üst makamdır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 16"
+    },
+    {
+     "q": "Üst, aynı düzey ve alt makamlara birlikte dağıtımlı gönderilen yazı nasıl bitirilir?",
+     "o": [
+      "Rica ederim.",
+      "Arz ederim.",
+      "Arz ve rica ederim.",
+      "Saygılarımla.",
+      "Bilgilerinize."
+     ],
+     "a": 2,
+     "e": "Yönetmelik m. 16/12-b: üst, aynı düzey ve alt makamlara birlikte dağıtımlı yazışmalar “arz ve rica ederim” veya “arz/rica ederim” ile bitirilir.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 16"
+    },
+    {
+     "q": "Zorunlu hâllerde belgeye el yazısıyla atılacak imza hangi renk kalemle atılır?",
+     "o": [
+      "Siyah",
+      "Mavi",
+      "Kırmızı",
+      "Yeşil",
+      "Herhangi bir renk"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 17/6: el yazısıyla atılan imza kaybolmayacak ve kâğıda işlemesini sağlayacak mavi renkli kalemle atılır.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 17"
+    },
+    {
+     "q": "Valinin imza yetkisini devrettiği vali yardımcısının imzaladığı belgede ikinci satıra ne yazılır?",
+     "o": [
+      "Vali V.",
+      "Vali a.",
+      "Vali Yardımcısı",
+      "Valilik Makamı",
+      "Vekil"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 17/9: yetki devredilen makam imzaladığında ikinci satıra yetkiyi devreden makamı gösteren “Vali a.” ibaresi, üçüncü satıra imzalayanın unvanı yazılır. “V.” vekâlette kullanılır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 17"
+    },
+    {
+     "q": "Belge iki yetkili tarafından imzalanacaksa üst unvan sahibinin imzası nerede yer alır?",
+     "o": [
+      "Solda",
+      "Sağda",
+      "Ortada",
+      "En altta",
+      "İmzalar alt alta yazılır"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 17/11: iki yetkili imzalarsa üst unvan sahibinin imzası sağda yer alır; ikiden fazla yetkilide ise en üst unvan sahibi en solda olur.",
+     "l": 3,
+     "k": "Resmî Yazışma Yön. m. 17"
+    },
+    {
+     "q": "Dağıtımlı bir belgede gereğini yerine getirecek birimler hangi kısma yazılır?",
+     "o": [
+      "Bilgi:",
+      "Gereği:",
+      "İlgi:",
+      "Ek:",
+      "Konu:"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 19/2: belgenin gereğini yerine getirecekler “Gereği:”, bilgi sahibi olması istenenler “Bilgi:” kısmına yazılır.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 19"
+    },
+    {
+     "q": "“Özel” gizlilik dereceli belgelerin işlemleri hangi ortamda yürütülür?",
+     "o": [
+      "Elektronik ortamda",
+      "İlgili mevzuata uygun olarak fiziksel ortamda",
+      "E-postayla",
+      "Kısa mesajla",
+      "Kurumun internet sitesinde"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 25: “Hizmete Özel” belgeler elektronik ortamda; “Özel” ve üstü gizlilik dereceli belgeler ilgili mevzuata uygun olarak fiziksel ortamda işlenir.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 25"
+    },
+    {
+     "q": "Belgenin gizlilik derecesinin belirlenmesinden kim sorumludur?",
+     "o": [
+      "Yazıyı hazırlayan memur",
+      "Belgenin imzacısı olan yetkili makam",
+      "Evrak birimi",
+      "Muhatap idare",
+      "Bilgi işlem birimi"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 25/3: belgenin imzacısı olan yetkili makam gizlilik derecesinin belirlenmesinden sorumludur.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 25"
+    },
+    {
+     "q": "“ACELE” ve “GÜNLÜDÜR” ibareleri belgede nerede ve hangi renkte gösterilir?",
+     "o": [
+      "Sol alt köşede siyah",
+      "Yazı alanının sağ üst köşesinde kırmızı",
+      "Konu satırında mavi",
+      "Ortada yeşil",
+      "İmzanın altında siyah"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 26/3: “ACELE” veya “GÜNLÜDÜR” ibaresi yazı alanının sağ üst köşesinde kırmızı renkli olarak belirtilir.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 26"
+    },
+    {
+     "q": "Fiziksel ortamdaki bir belgeden çıkarılan örneğin asıl belge gibi kabul edilmesi için ne yapılır?",
+     "o": [
+      "Noter onayı alınır",
+      "“ASLI GİBİDİR” ibaresi konulup yetkili görevlice ad, soyad, unvan ve tarihle imzalanır",
+      "Mühür yeterlidir",
+      "Kurum logosu basılır",
+      "İki tanık imzalar"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 29/2: çoğaltılan belgeye “ASLI GİBİDİR” ibaresi konulur ve yetkilendirilmiş görevli ad, soyad, unvan ve tarih belirterek imzalar; bu belge asıl gibi kabul edilir.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 29"
+    },
+    {
+     "q": "Süre belirtilmeyen bir belge talebi, talebin ulaşmasından itibaren en geç kaç iş günü içinde karşılanır?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 33: süre belirtilmeyen belge talepleri en geç 5 iş günü, bilgi ve görüş talepleri en geç 15 iş günü içinde yerine getirilir.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 33"
+    },
+    {
+     "q": "Süre belirtilmeyen bilgi ve görüş talepleri en geç kaç iş günü içinde cevaplanır?",
+     "o": [
+      "5",
+      "7",
+      "10",
+      "15",
+      "30"
+     ],
+     "a": 3,
+     "e": "Yönetmelik m. 33: süre belirtilmeyen bilgi ve görüş talepleri en geç 15 iş günü içinde; belge talepleri ise 5 iş günü içinde karşılanır.",
+     "l": 2,
+     "k": "Resmî Yazışma Yön. m. 33"
+    },
+    {
+     "q": "Belgeye süresi içinde cevap verilmemesi hâlinde muhataba yazılabilecek yazıya ne ad verilir?",
+     "o": [
+      "İhtarname",
+      "Tekit yazısı",
+      "Olur yazısı",
+      "Tebliğ yazısı",
+      "Genelge"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 34: belgeye süresi içinde cevap verilmemesi durumunda muhataba tekit yazısı yazılabilir.",
+     "l": 1,
+     "k": "Resmî Yazışma Yön. m. 34"
+    },
+    {
+     "q": "e-Yazışma Teknik Rehberine uygun hazırlanmamış elektronik belgeyi reddeden idare durumu gönderene ne zamana kadar bildirir?",
+     "o": [
+      "Aynı gün",
+      "Belgenin ulaştığı tarihi takip eden ikinci iş gününün sonuna kadar",
+      "Beş iş günü içinde",
+      "On beş gün içinde",
+      "Bildirmek zorunda değildir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik m. 30/4: reddeden idare durumu sebepleriyle birlikte belgenin ulaştığı tarihi takip eden ikinci iş gününün sonuna kadar gönderen idareye bildirir.",
+     "l": 3,
+     "k": "Resmî Yazışma Yön. m. 30"
+    }
+   ]
   }
  ]
 }
