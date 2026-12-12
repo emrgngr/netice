@@ -1,0 +1,305 @@
+{
+ "id": "gutenberg_fr",
+ "name": "Textes classiques (Project Gutenberg)",
+ "color": "0xFF1E3A8A",
+ "topics": [
+  {
+   "id": "gut_fr",
+   "title": "Compréhension écrite avec des textes classiques : Verne et Hugo",
+   "minutes": 8,
+   "kaynak": "Romans du domaine public (Verne, Hugo) ; textes de Project Gutenberg",
+   "summary": [
+    [
+     "Cette série",
+     "Extraits originaux de « Voyage au centre de la Terre » de Jules Verne et des « Misérables » de Victor Hugo, avec des questions de compréhension."
+    ],
+    [
+     "Questions de détail",
+     "La réponse est dans le texte : cherchez le mot-clé et lisez toute la phrase."
+    ],
+    [
+     "Inférence",
+     "Choisissez ce que le texte permet d'affirmer, pas ce qui semble seulement probable."
+    ],
+    [
+     "Dialogues",
+     "Dans les textes anciens, les répliques commencent par un tiret ; repérez qui parle."
+    ],
+    [
+     "Vocabulaire",
+     "Mots anciens ou rares : « cure » (paroisse), « bonhomme » (homme simple), « regagner » (retourner)."
+    ]
+   ],
+   "mustKnow": [
+    "D'abord la question, ensuite le texte.",
+    "Chaque bonne réponse se prouve par une phrase du texte.",
+    "Les mauvaises réponses reprennent souvent des mots du texte avec un autre sens.",
+    "Dans un dialogue, identifiez toujours qui parle."
+   ],
+   "haps": [
+    {
+     "f": "Que signifie « la cure » chez Hugo ?",
+     "b": "La paroisse dont s'occupe un curé.",
+     "id": "h_gut_fr_1",
+     "hot": true
+    },
+    {
+     "f": "Où habite le professeur Lidenbrock ?",
+     "b": "À Hambourg, König-strasse, numéro 19.",
+     "id": "h_gut_fr_2",
+     "hot": true
+    },
+    {
+     "f": "Qu'est-ce qu'une question d'inférence ?",
+     "b": "La réponse n'est pas écrite telle quelle mais le texte la justifie.",
+     "id": "h_gut_fr_3"
+    },
+    {
+     "f": "Comment vérifier une réponse ?",
+     "b": "Trouver la phrase du texte qui la prouve.",
+     "id": "h_gut_fr_4"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nLe 24 mai 1863, un dimanche, mon oncle, le professeur Lidenbrock, revint précipitamment vers sa petite maison située au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg.\n\nLa bonne Marthe dut se croire fort en retard, car le dîner commençait à peine à chanter sur le fourneau de la cuisine.\n\n«Bon, me dis-je, s'il a faim, mon oncle, qui est le plus impatient des hommes, va pousser des cris de détresse.\n\n—Déja M. Lidenbrock! s'écria la bonne Marthe stupéfaite, en entre-bâillant la porte de la salle à manger.\n\n—Oui, Marthe; mais le dîner a le droit de ne point être cuit, car il n'est pas deux heures. La demie vient à peine de sonner à Saint-Michel.\n\n—Alors pourquoi M. Lidenbrock rentre-t-il?\n\n—Il nous le dira vraisemblablement.\n\n—Le voilà! je me sauve. Monsieur Axel, vous lui ferez entendre raison.»\n\nEt la bonne Marthe regagna son laboratoire culinaire.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nOù habite le professeur Lidenbrock ?",
+     "o": [
+      "À Hambourg, dans une petite maison de la König-strasse",
+      "À Paris, près de Saint-Michel",
+      "À Berlin, dans une grande maison",
+      "À Londres, au numéro 19",
+      "Dans un village près de la mer"
+     ],
+     "a": 0,
+     "e": "Sa petite maison est « au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg ».",
+     "l": 1,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nLe 24 mai 1863, un dimanche, mon oncle, le professeur Lidenbrock, revint précipitamment vers sa petite maison située au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg.\n\nLa bonne Marthe dut se croire fort en retard, car le dîner commençait à peine à chanter sur le fourneau de la cuisine.\n\n«Bon, me dis-je, s'il a faim, mon oncle, qui est le plus impatient des hommes, va pousser des cris de détresse.\n\n—Déja M. Lidenbrock! s'écria la bonne Marthe stupéfaite, en entre-bâillant la porte de la salle à manger.\n\n—Oui, Marthe; mais le dîner a le droit de ne point être cuit, car il n'est pas deux heures. La demie vient à peine de sonner à Saint-Michel.\n\n—Alors pourquoi M. Lidenbrock rentre-t-il?\n\n—Il nous le dira vraisemblablement.\n\n—Le voilà! je me sauve. Monsieur Axel, vous lui ferez entendre raison.»\n\nEt la bonne Marthe regagna son laboratoire culinaire.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nPourquoi Marthe est-elle surprise ?",
+     "o": [
+      "Le professeur rentre plus tôt que d'habitude.",
+      "Le professeur a oublié ses clés.",
+      "Le dîner est déjà froid.",
+      "Axel est parti en voyage.",
+      "Il est déjà le soir."
+     ],
+     "a": 0,
+     "e": "Elle s'écrie « Déjà M. Lidenbrock! » : il n'est pas encore deux heures et le dîner n'est pas prêt.",
+     "l": 1,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nLe 24 mai 1863, un dimanche, mon oncle, le professeur Lidenbrock, revint précipitamment vers sa petite maison située au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg.\n\nLa bonne Marthe dut se croire fort en retard, car le dîner commençait à peine à chanter sur le fourneau de la cuisine.\n\n«Bon, me dis-je, s'il a faim, mon oncle, qui est le plus impatient des hommes, va pousser des cris de détresse.\n\n—Déja M. Lidenbrock! s'écria la bonne Marthe stupéfaite, en entre-bâillant la porte de la salle à manger.\n\n—Oui, Marthe; mais le dîner a le droit de ne point être cuit, car il n'est pas deux heures. La demie vient à peine de sonner à Saint-Michel.\n\n—Alors pourquoi M. Lidenbrock rentre-t-il?\n\n—Il nous le dira vraisemblablement.\n\n—Le voilà! je me sauve. Monsieur Axel, vous lui ferez entendre raison.»\n\nEt la bonne Marthe regagna son laboratoire culinaire.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nComment le narrateur décrit-il son oncle ?",
+     "o": [
+      "Comme le plus impatient des hommes",
+      "Comme un homme calme et patient",
+      "Comme un homme très drôle",
+      "Comme un mauvais cuisinier",
+      "Comme un homme pauvre"
+     ],
+     "a": 0,
+     "e": "« mon oncle, qui est le plus impatient des hommes, va pousser des cris de détresse ».",
+     "l": 2,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nLe 24 mai 1863, un dimanche, mon oncle, le professeur Lidenbrock, revint précipitamment vers sa petite maison située au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg.\n\nLa bonne Marthe dut se croire fort en retard, car le dîner commençait à peine à chanter sur le fourneau de la cuisine.\n\n«Bon, me dis-je, s'il a faim, mon oncle, qui est le plus impatient des hommes, va pousser des cris de détresse.\n\n—Déja M. Lidenbrock! s'écria la bonne Marthe stupéfaite, en entre-bâillant la porte de la salle à manger.\n\n—Oui, Marthe; mais le dîner a le droit de ne point être cuit, car il n'est pas deux heures. La demie vient à peine de sonner à Saint-Michel.\n\n—Alors pourquoi M. Lidenbrock rentre-t-il?\n\n—Il nous le dira vraisemblablement.\n\n—Le voilà! je me sauve. Monsieur Axel, vous lui ferez entendre raison.»\n\nEt la bonne Marthe regagna son laboratoire culinaire.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nQue fait Marthe à la fin du passage ?",
+     "o": [
+      "Elle retourne dans sa cuisine.",
+      "Elle ouvre la porte au professeur.",
+      "Elle sert le dîner.",
+      "Elle part à l'église Saint-Michel.",
+      "Elle explique tout à Axel."
+     ],
+     "a": 0,
+     "e": "« Et la bonne Marthe regagna son laboratoire culinaire. »",
+     "l": 2,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nLe 24 mai 1863, un dimanche, mon oncle, le professeur Lidenbrock, revint précipitamment vers sa petite maison située au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg.\n\nLa bonne Marthe dut se croire fort en retard, car le dîner commençait à peine à chanter sur le fourneau de la cuisine.\n\n«Bon, me dis-je, s'il a faim, mon oncle, qui est le plus impatient des hommes, va pousser des cris de détresse.\n\n—Déja M. Lidenbrock! s'écria la bonne Marthe stupéfaite, en entre-bâillant la porte de la salle à manger.\n\n—Oui, Marthe; mais le dîner a le droit de ne point être cuit, car il n'est pas deux heures. La demie vient à peine de sonner à Saint-Michel.\n\n—Alors pourquoi M. Lidenbrock rentre-t-il?\n\n—Il nous le dira vraisemblablement.\n\n—Le voilà! je me sauve. Monsieur Axel, vous lui ferez entendre raison.»\n\nEt la bonne Marthe regagna son laboratoire culinaire.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nQue signifie, avec humour, « son laboratoire culinaire » ?",
+     "o": [
+      "La cuisine",
+      "Le bureau du professeur",
+      "Un laboratoire de chimie",
+      "La salle à manger",
+      "Une boutique de la rue"
+     ],
+     "a": 0,
+     "e": "L'expression scientifique désigne de façon amusante la cuisine, dans la maison d'un savant.",
+     "l": 3,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nEn 1815, M. Charles-François-Bienvenu Myriel était évêque de Digne. C'était un vieillard d'environ soixante-quinze ans; il occupait le siège de Digne depuis 1806.\n\nEn 1804, M. Myriel était curé de Brignolles. Il était déjà vieux, et vivait dans une retraite profonde.\n\nVers l'époque du couronnement, une petite affaire de sa cure, on ne sait plus trop quoi, l'amena à Paris. Entre autres personnes puissantes, il alla solliciter pour ses paroissiens M. le cardinal Fesch. Un jour que l'empereur était venu faire visite à son oncle, le digne curé, qui attendait dans l'antichambre, se trouva sur le passage de sa majesté. Napoléon, se voyant regardé avec une certaine curiosité par ce vieillard, se retourna, et dit brusquement:\n\n—Quel est ce bonhomme qui me regarde?\n\n—Sire, dit M. Myriel, vous regardez un bonhomme, et moi je regarde un grand homme. Chacun de nous peut profiter.\n\nL'empereur, le soir même, demanda au cardinal le nom de ce curé, et quelque temps après M. Myriel fut tout surpris d'apprendre qu'il était nommé évêque de Digne.\n\n— Victor Hugo, Les Misérables, tome I : Fantine (1862)\n\nQuel âge a environ M. Myriel en 1815 ?",
+     "o": [
+      "Environ soixante-quinze ans",
+      "Environ cinquante ans",
+      "Environ quarante ans",
+      "Environ quatre-vingt-dix ans",
+      "Environ soixante ans"
+     ],
+     "a": 0,
+     "e": "« C'était un vieillard d'environ soixante-quinze ans ».",
+     "l": 1,
+     "k": "Victor Hugo, Les Misérables, tome I : Fantine (1862), Livre I, chapitre I; domaine public; Project Gutenberg #17489"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nEn 1815, M. Charles-François-Bienvenu Myriel était évêque de Digne. C'était un vieillard d'environ soixante-quinze ans; il occupait le siège de Digne depuis 1806.\n\nEn 1804, M. Myriel était curé de Brignolles. Il était déjà vieux, et vivait dans une retraite profonde.\n\nVers l'époque du couronnement, une petite affaire de sa cure, on ne sait plus trop quoi, l'amena à Paris. Entre autres personnes puissantes, il alla solliciter pour ses paroissiens M. le cardinal Fesch. Un jour que l'empereur était venu faire visite à son oncle, le digne curé, qui attendait dans l'antichambre, se trouva sur le passage de sa majesté. Napoléon, se voyant regardé avec une certaine curiosité par ce vieillard, se retourna, et dit brusquement:\n\n—Quel est ce bonhomme qui me regarde?\n\n—Sire, dit M. Myriel, vous regardez un bonhomme, et moi je regarde un grand homme. Chacun de nous peut profiter.\n\nL'empereur, le soir même, demanda au cardinal le nom de ce curé, et quelque temps après M. Myriel fut tout surpris d'apprendre qu'il était nommé évêque de Digne.\n\n— Victor Hugo, Les Misérables, tome I : Fantine (1862)\n\nPourquoi M. Myriel va-t-il à Paris ?",
+     "o": [
+      "Pour une petite affaire de sa paroisse",
+      "Pour rencontrer l'empereur",
+      "Pour devenir évêque",
+      "Pour voir sa famille",
+      "Pour fuir la guerre"
+     ],
+     "a": 0,
+     "e": "« une petite affaire de sa cure, on ne sait plus trop quoi, l'amena à Paris ».",
+     "l": 2,
+     "k": "Victor Hugo, Les Misérables, tome I : Fantine (1862), Livre I, chapitre I; domaine public; Project Gutenberg #17489"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nEn 1815, M. Charles-François-Bienvenu Myriel était évêque de Digne. C'était un vieillard d'environ soixante-quinze ans; il occupait le siège de Digne depuis 1806.\n\nEn 1804, M. Myriel était curé de Brignolles. Il était déjà vieux, et vivait dans une retraite profonde.\n\nVers l'époque du couronnement, une petite affaire de sa cure, on ne sait plus trop quoi, l'amena à Paris. Entre autres personnes puissantes, il alla solliciter pour ses paroissiens M. le cardinal Fesch. Un jour que l'empereur était venu faire visite à son oncle, le digne curé, qui attendait dans l'antichambre, se trouva sur le passage de sa majesté. Napoléon, se voyant regardé avec une certaine curiosité par ce vieillard, se retourna, et dit brusquement:\n\n—Quel est ce bonhomme qui me regarde?\n\n—Sire, dit M. Myriel, vous regardez un bonhomme, et moi je regarde un grand homme. Chacun de nous peut profiter.\n\nL'empereur, le soir même, demanda au cardinal le nom de ce curé, et quelque temps après M. Myriel fut tout surpris d'apprendre qu'il était nommé évêque de Digne.\n\n— Victor Hugo, Les Misérables, tome I : Fantine (1862)\n\nQue répond M. Myriel à Napoléon ?",
+     "o": [
+      "Que chacun d'eux regarde l'autre et peut en profiter",
+      "Qu'il demande pardon",
+      "Qu'il veut devenir cardinal",
+      "Qu'il ne sait pas qui est l'empereur",
+      "Qu'il attend son oncle"
+     ],
+     "a": 0,
+     "e": "« vous regardez un bonhomme, et moi je regarde un grand homme. Chacun de nous peut profiter. »",
+     "l": 2,
+     "k": "Victor Hugo, Les Misérables, tome I : Fantine (1862), Livre I, chapitre I; domaine public; Project Gutenberg #17489"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nEn 1815, M. Charles-François-Bienvenu Myriel était évêque de Digne. C'était un vieillard d'environ soixante-quinze ans; il occupait le siège de Digne depuis 1806.\n\nEn 1804, M. Myriel était curé de Brignolles. Il était déjà vieux, et vivait dans une retraite profonde.\n\nVers l'époque du couronnement, une petite affaire de sa cure, on ne sait plus trop quoi, l'amena à Paris. Entre autres personnes puissantes, il alla solliciter pour ses paroissiens M. le cardinal Fesch. Un jour que l'empereur était venu faire visite à son oncle, le digne curé, qui attendait dans l'antichambre, se trouva sur le passage de sa majesté. Napoléon, se voyant regardé avec une certaine curiosité par ce vieillard, se retourna, et dit brusquement:\n\n—Quel est ce bonhomme qui me regarde?\n\n—Sire, dit M. Myriel, vous regardez un bonhomme, et moi je regarde un grand homme. Chacun de nous peut profiter.\n\nL'empereur, le soir même, demanda au cardinal le nom de ce curé, et quelque temps après M. Myriel fut tout surpris d'apprendre qu'il était nommé évêque de Digne.\n\n— Victor Hugo, Les Misérables, tome I : Fantine (1862)\n\nQuelle est la conséquence de cette rencontre ?",
+     "o": [
+      "M. Myriel est nommé évêque de Digne.",
+      "M. Myriel est chassé de Paris.",
+      "Napoléon devient son ami.",
+      "Le cardinal Fesch se fâche.",
+      "M. Myriel quitte l'Église."
+     ],
+     "a": 0,
+     "e": "Le soir même, l'empereur demande son nom, et peu après Myriel apprend « qu'il était nommé évêque de Digne ».",
+     "l": 3,
+     "k": "Victor Hugo, Les Misérables, tome I : Fantine (1862), Livre I, chapitre I; domaine public; Project Gutenberg #17489"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle, malheureusement, ne jouissait pas d'une extrême facilité de prononciation, sinon dans l'intimité, au moins quand il parlait en public, et c'est un défaut regrettable chez un orateur. En effet, dans ses démonstrations au Johannaeum, souvent le professeur s'arrêtait court; il luttait contre un mot récalcitrant qui ne voulait pas glisser entre ses lèvres, un de ces mots qui résistent, se gonflent et finissent par sortir sous la forme peu scientifique d'un juron. De là, grande colère.\n\nIl y a en minéralogie bien des dénominations semi-grecques, semi-latines, difficiles à prononcer, de ces rudes appellations qui écorcheraient les lèvres d'un poète. Je ne veux pas dire du mal de cette science. Loin de moi. Mais lorsqu'on se trouve en présence des cristallisations rhomboédriques, des résines rétinasphaltes, des ghélénites, des tangasites, des molybdates de plomb, des tungstates de manganèse et des titaniates de zircone, il est permis à la langue la plus adroite de fourcher.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nQuel défaut a le professeur quand il parle en public ?",
+     "o": [
+      "Il a du mal à prononcer certains mots.",
+      "Il parle beaucoup trop vite.",
+      "Il oublie toujours ses notes.",
+      "Il parle trop bas pour être entendu.",
+      "Il ne connaît pas bien la minéralogie."
+     ],
+     "a": 0,
+     "e": "« Mon oncle ... ne jouissait pas d'une extrême facilité de prononciation ... quand il parlait en public ».",
+     "l": 1,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle, malheureusement, ne jouissait pas d'une extrême facilité de prononciation, sinon dans l'intimité, au moins quand il parlait en public, et c'est un défaut regrettable chez un orateur. En effet, dans ses démonstrations au Johannaeum, souvent le professeur s'arrêtait court; il luttait contre un mot récalcitrant qui ne voulait pas glisser entre ses lèvres, un de ces mots qui résistent, se gonflent et finissent par sortir sous la forme peu scientifique d'un juron. De là, grande colère.\n\nIl y a en minéralogie bien des dénominations semi-grecques, semi-latines, difficiles à prononcer, de ces rudes appellations qui écorcheraient les lèvres d'un poète. Je ne veux pas dire du mal de cette science. Loin de moi. Mais lorsqu'on se trouve en présence des cristallisations rhomboédriques, des résines rétinasphaltes, des ghélénites, des tangasites, des molybdates de plomb, des tungstates de manganèse et des titaniates de zircone, il est permis à la langue la plus adroite de fourcher.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nQue se passe-t-il quand un mot « récalcitrant » résiste au professeur ?",
+     "o": [
+      "Le mot sort sous forme de juron et le professeur se met en colère.",
+      "Le professeur quitte la salle.",
+      "Les étudiants l'aident à le dire.",
+      "Il écrit le mot au tableau.",
+      "Il remplace le mot par un mot latin."
+     ],
+     "a": 0,
+     "e": "Le mot finit « par sortir sous la forme peu scientifique d'un juron. De là, grande colère. »",
+     "l": 2,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle, malheureusement, ne jouissait pas d'une extrême facilité de prononciation, sinon dans l'intimité, au moins quand il parlait en public, et c'est un défaut regrettable chez un orateur. En effet, dans ses démonstrations au Johannaeum, souvent le professeur s'arrêtait court; il luttait contre un mot récalcitrant qui ne voulait pas glisser entre ses lèvres, un de ces mots qui résistent, se gonflent et finissent par sortir sous la forme peu scientifique d'un juron. De là, grande colère.\n\nIl y a en minéralogie bien des dénominations semi-grecques, semi-latines, difficiles à prononcer, de ces rudes appellations qui écorcheraient les lèvres d'un poète. Je ne veux pas dire du mal de cette science. Loin de moi. Mais lorsqu'on se trouve en présence des cristallisations rhomboédriques, des résines rétinasphaltes, des ghélénites, des tangasites, des molybdates de plomb, des tungstates de manganèse et des titaniates de zircone, il est permis à la langue la plus adroite de fourcher.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nPourquoi le narrateur cite-t-il une liste de noms de minéralogie ?",
+     "o": [
+      "Pour montrer que ces noms sont très difficiles à prononcer, ce qui excuse un peu son oncle.",
+      "Pour montrer qu'il connaît mieux la science que son oncle.",
+      "Pour critiquer la minéralogie.",
+      "Pour expliquer le programme du Johannaeum.",
+      "Pour se moquer des poètes."
+     ],
+     "a": 0,
+     "e": "Ces « rudes appellations » sont si difficiles qu'« il est permis à la langue la plus adroite de fourcher » ; il ajoute « Je ne veux pas dire du mal de cette science ».",
+     "l": 3,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle, malheureusement, ne jouissait pas d'une extrême facilité de prononciation, sinon dans l'intimité, au moins quand il parlait en public, et c'est un défaut regrettable chez un orateur. En effet, dans ses démonstrations au Johannaeum, souvent le professeur s'arrêtait court; il luttait contre un mot récalcitrant qui ne voulait pas glisser entre ses lèvres, un de ces mots qui résistent, se gonflent et finissent par sortir sous la forme peu scientifique d'un juron. De là, grande colère.\n\nIl y a en minéralogie bien des dénominations semi-grecques, semi-latines, difficiles à prononcer, de ces rudes appellations qui écorcheraient les lèvres d'un poète. Je ne veux pas dire du mal de cette science. Loin de moi. Mais lorsqu'on se trouve en présence des cristallisations rhomboédriques, des résines rétinasphaltes, des ghélénites, des tangasites, des molybdates de plomb, des tungstates de manganèse et des titaniates de zircone, il est permis à la langue la plus adroite de fourcher.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\n« Il est permis à la langue la plus adroite de fourcher » signifie :",
+     "o": [
+      "Même une personne très habile en parole peut se tromper en prononçant.",
+      "Les poètes ont le droit de parler latin.",
+      "Il est interdit de mal parler en public.",
+      "Les langues étrangères sont faciles.",
+      "Il faut toujours parler lentement."
+     ],
+     "a": 0,
+     "e": "« La langue fourche » quand on prononce mal un mot par erreur ; même la langue « la plus adroite » peut le faire.",
+     "l": 3,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle ne laissait pas d'être riche pour un professeur allemand. La maison lui appartenait en toute propriété, contenant et contenu. Le contenu, c'était sa filleule Graüben, jeune Virlandaise de dix-sept ans, la bonne Marthe et moi. En ma double qualité de neveu et d'orphelin, je devins son aide-préparateur dans ses expériences.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nQui habite dans la maison du professeur ?",
+     "o": [
+      "Sa filleule Graüben, Marthe et le narrateur",
+      "Sa femme et ses deux fils",
+      "Ses étudiants du Johannaeum",
+      "Le narrateur seul",
+      "Marthe et son mari"
+     ],
+     "a": 0,
+     "e": "« Le contenu, c'était sa filleule Graüben, jeune Virlandaise de dix-sept ans, la bonne Marthe et moi. »",
+     "l": 1,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle ne laissait pas d'être riche pour un professeur allemand. La maison lui appartenait en toute propriété, contenant et contenu. Le contenu, c'était sa filleule Graüben, jeune Virlandaise de dix-sept ans, la bonne Marthe et moi. En ma double qualité de neveu et d'orphelin, je devins son aide-préparateur dans ses expériences.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nQuel âge a Graüben ?",
+     "o": [
+      "Dix-sept ans",
+      "Douze ans",
+      "Vingt ans",
+      "Vingt-cinq ans",
+      "Quinze ans"
+     ],
+     "a": 0,
+     "e": "« jeune Virlandaise de dix-sept ans ».",
+     "l": 1,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle ne laissait pas d'être riche pour un professeur allemand. La maison lui appartenait en toute propriété, contenant et contenu. Le contenu, c'était sa filleule Graüben, jeune Virlandaise de dix-sept ans, la bonne Marthe et moi. En ma double qualité de neveu et d'orphelin, je devins son aide-préparateur dans ses expériences.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\nPourquoi le narrateur devient-il l'aide-préparateur de son oncle ?",
+     "o": [
+      "Parce qu'il est à la fois son neveu et orphelin",
+      "Parce qu'il a étudié la chimie",
+      "Parce que Marthe le lui a demandé",
+      "Parce qu'il voulait gagner de l'argent",
+      "Parce que Graüben ne voulait pas le faire"
+     ],
+     "a": 0,
+     "e": "« En ma double qualité de neveu et d'orphelin, je devins son aide-préparateur ».",
+     "l": 2,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    },
+    {
+     "q": "Lisez le texte et répondez à la question.\n\nMon oncle ne laissait pas d'être riche pour un professeur allemand. La maison lui appartenait en toute propriété, contenant et contenu. Le contenu, c'était sa filleule Graüben, jeune Virlandaise de dix-sept ans, la bonne Marthe et moi. En ma double qualité de neveu et d'orphelin, je devins son aide-préparateur dans ses expériences.\n\n— Jules Verne, Voyage au centre de la Terre (1864)\n\n« Mon oncle ne laissait pas d'être riche » signifie :",
+     "o": [
+      "Mon oncle était plutôt riche.",
+      "Mon oncle n'était pas riche.",
+      "Mon oncle ne voulait pas devenir riche.",
+      "Mon oncle a perdu sa fortune.",
+      "Mon oncle a quitté sa maison."
+     ],
+     "a": 0,
+     "e": "L'expression ancienne « ne pas laisser de » signifie « ne pas manquer de » : il était bien riche « pour un professeur allemand ».",
+     "l": 3,
+     "k": "Jules Verne, Voyage au centre de la Terre (1864), Chapitre I; domaine public; Project Gutenberg #4791"
+    }
+   ]
+  }
+ ]
+}

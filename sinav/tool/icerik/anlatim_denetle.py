@@ -17,6 +17,9 @@ DIL = {'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'fars
        'arnavutca', 'bosnakca', 'danimarkaca', 'ermenice', 'gurcuce', 'lehce', 'macarca', 'rumence', 'sirpca', 'ukraynaca',
        # Uluslararası sınav dersleri (içerik sınavın dilinde, bkz. tool/icerik/ULUSLARARASI_BRIEF.md)
        'ielts', 'toefl', 'sat_rw', 'gre_verbal', 'gmat', 'deutsch'}
+# Açık kaynak dil dersleri (tool/acik/tatoeba.py, tool/acik/gutenberg.py)
+DIL |= {sid for sid in (os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, 'content', 'kaynak', '*.json')))
+        if sid.startswith(('ceviri_', 'tatoeba_', 'gutenberg_'))}
 KISA = {'motor', 'trafik', 'trafik_adabi', 'ilkyardim'}
 
 topics = {}

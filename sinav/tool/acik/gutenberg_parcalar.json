@@ -1,0 +1,1692 @@
+{
+ "libros": {
+  "1342": [
+   "Jane Austen",
+   "Pride and Prejudice",
+   1813,
+   "Chapter 1"
+  ],
+  "46": [
+   "Charles Dickens",
+   "A Christmas Carol",
+   1843,
+   "Stave 1"
+  ],
+  "11": [
+   "Lewis Carroll",
+   "Alice's Adventures in Wonderland",
+   1865,
+   "Chapter 1"
+  ],
+  "1661": [
+   "Arthur Conan Doyle",
+   "The Adventures of Sherlock Holmes",
+   1892,
+   "A Scandal in Bohemia"
+  ],
+  "215": [
+   "Jack London",
+   "The Call of the Wild",
+   1903,
+   "Chapter 1"
+  ],
+  "514": [
+   "Louisa May Alcott",
+   "Little Women",
+   1868,
+   "Chapter 1"
+  ],
+  "120": [
+   "Robert Louis Stevenson",
+   "Treasure Island",
+   1883,
+   "Chapter 1"
+  ],
+  "1260": [
+   "Charlotte Brontë",
+   "Jane Eyre",
+   1847,
+   "Chapter 1"
+  ],
+  "2701": [
+   "Herman Melville",
+   "Moby-Dick",
+   1851,
+   "Chapter 1"
+  ],
+  "205": [
+   "Henry David Thoreau",
+   "Walden",
+   1854,
+   "Where I Lived, and What I Lived For"
+  ],
+  "34901": [
+   "John Stuart Mill",
+   "On Liberty",
+   1859,
+   "Chapter 1"
+  ],
+  "23": [
+   "Frederick Douglass",
+   "Narrative of the Life of Frederick Douglass",
+   1845,
+   "Chapter 7"
+  ],
+  "944": [
+   "Charles Darwin",
+   "The Voyage of the Beagle",
+   1839,
+   "Chapter 17"
+  ],
+  "14474": [
+   "Michael Faraday",
+   "The Chemical History of a Candle",
+   1861,
+   "Lecture 1"
+  ],
+  "20203": [
+   "Benjamin Franklin",
+   "Autobiography",
+   1791,
+   "Part 2"
+  ],
+  "22367": [
+   "Franz Kafka",
+   "Die Verwandlung",
+   1915,
+   "Kapitel I"
+  ],
+  "6651": [
+   "Theodor Storm",
+   "Immensee",
+   1849,
+   "Der Alte"
+  ],
+  "4791": [
+   "Jules Verne",
+   "Voyage au centre de la Terre",
+   1864,
+   "Chapitre I"
+  ],
+  "17489": [
+   "Victor Hugo",
+   "Les Misérables, tome I : Fantine",
+   1862,
+   "Livre I, chapitre I"
+  ],
+  "2000": [
+   "Miguel de Cervantes",
+   "Don Quijote de la Mancha",
+   1605,
+   "Primera parte, capítulo I"
+  ],
+  "320": [
+   "Anónimo",
+   "Lazarillo de Tormes",
+   1554,
+   "Tratado primero"
+  ],
+  "17340": [
+   "Benito Pérez Galdós",
+   "Marianela",
+   1878,
+   "Capítulo I"
+  ]
+ },
+ "parcalar": [
+  {
+   "topic": "gut_en_fiction",
+   "book": "1342",
+   "start": "It is a truth universally",
+   "n": 5,
+   "end": null,
+   "questions": [
+    {
+     "q": "What does the narrator say \"everyone\" believes about a rich single man?",
+     "o": [
+      "He must want to get married.",
+      "He must want to buy a house in the country.",
+      "He must already be engaged.",
+      "He must avoid the families in the neighbourhood.",
+      "He must be unhappy with his fortune."
+     ],
+     "e": "The first sentence says that a single man with \"a good fortune must be in want of a wife\", that is, he must want a wife.",
+     "l": 1
+    },
+    {
+     "q": "According to the second paragraph, how do the local families see such a man when he arrives?",
+     "o": [
+      "As the rightful property of one of their daughters",
+      "As a dangerous stranger",
+      "As a man whose views must first be learned",
+      "As a friend of Mr. Bennet",
+      "As the new owner of every estate nearby"
+     ],
+     "e": "The families do not care about his feelings or views; he is \"considered as the rightful property of some one or other of their daughters\".",
+     "l": 2
+    },
+    {
+     "q": "Who told Mrs. Bennet the news about Netherfield Park?",
+     "o": [
+      "Mrs. Long",
+      "Mr. Bennet",
+      "The new tenant",
+      "One of her daughters",
+      "A servant from Netherfield"
+     ],
+     "e": "Mrs. Bennet says that \"Mrs. Long has just been here, and she told me all about it.\"",
+     "l": 1
+    },
+    {
+     "q": "What is the tone of the opening sentence?",
+     "o": [
+      "Ironic: it presents a local assumption as if it were a universal truth",
+      "Tragic: it describes a terrible loss",
+      "Scientific: it states a proven fact",
+      "Angry: it attacks rich men",
+      "Mysterious: it hides the meaning of the story"
+     ],
+     "e": "The \"truth universally acknowledged\" is really the wishful belief of families with daughters; presenting it as a universal law is irony.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "46",
+   "start": "Scrooge never painted out",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "Why do some people call Scrooge \"Marley\"?",
+     "o": [
+      "The firm still carries both names above the door.",
+      "Scrooge changed his name after Marley died.",
+      "Marley and Scrooge look very much alike.",
+      "Scrooge asked people to use his partner's name.",
+      "Marley is Scrooge's first name."
+     ],
+     "e": "Scrooge never painted out Marley's name, so \"Scrooge and Marley\" stayed above the door and newcomers sometimes used the wrong name.",
+     "l": 1
+    },
+    {
+     "q": "The phrase \"solitary as an oyster\" suggests that Scrooge is",
+     "o": [
+      "closed and alone",
+      "rich and generous",
+      "quiet but friendly",
+      "hungry and poor",
+      "old but healthy"
+     ],
+     "e": "An oyster is shut in its shell; the simile, with \"secret, and self-contained\", shows a closed, lonely man.",
+     "l": 2
+    },
+    {
+     "q": "What does the writer mean by \"He carried his own low temperature always about with him\"?",
+     "o": [
+      "Scrooge's coldness is part of his character, not the weather.",
+      "Scrooge always felt cold in winter.",
+      "Scrooge kept his office warm only at Christmas.",
+      "Scrooge was ill and had a fever.",
+      "Scrooge liked to travel to cold places."
+     ],
+     "e": "The cold is figurative: \"The cold within him froze his old features\"; he \"iced his office\" even in summer.",
+     "l": 2
+    },
+    {
+     "q": "Which word best summarises how the narrator presents Scrooge in this passage?",
+     "o": [
+      "Miserly",
+      "Generous",
+      "Forgetful",
+      "Brave",
+      "Cheerful"
+     ],
+     "e": "\"Tight-fisted\", \"grasping\", \"covetous\" and \"squeezing\" all describe a miser, a person who hates spending or giving.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "11",
+   "start": "Alice was beginning to get very tired",
+   "n": 3,
+   "end": null,
+   "questions": [
+    {
+     "q": "Why was Alice bored at the beginning?",
+     "o": [
+      "She had nothing to do and her sister's book had no pictures or conversations.",
+      "She had to help her sister make a daisy-chain.",
+      "Her sister would not let her read.",
+      "It was raining and she had to stay indoors.",
+      "She was waiting for a late train."
+     ],
+     "e": "She was tired \"of having nothing to do\", and the book her sister was reading had \"no pictures or conversations\".",
+     "l": 1
+    },
+    {
+     "q": "What first surprised Alice enough to make her run after the Rabbit?",
+     "o": [
+      "It took a watch out of its waistcoat-pocket.",
+      "It had pink eyes.",
+      "It said \"I shall be late!\"",
+      "It ran close by her.",
+      "It jumped into the river."
+     ],
+     "e": "The narrator says hearing it speak \"seemed quite natural\" at the time; she started to her feet when it \"took a watch out of its waistcoat-pocket\".",
+     "l": 2
+    },
+    {
+     "q": "The words in brackets \"(when she thought it over afterwards...)\" show that",
+     "o": [
+      "Alice later realised that a talking rabbit should have surprised her",
+      "Alice had seen talking rabbits before",
+      "the narrator does not believe Alice's story",
+      "Alice was asleep the whole time",
+      "the Rabbit was really a toy"
+     ],
+     "e": "Afterwards \"it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural\".",
+     "l": 3
+    },
+    {
+     "q": "Where did the Rabbit go at the end of the passage?",
+     "o": [
+      "Down a large rabbit-hole under the hedge",
+      "Into the house",
+      "Across the river",
+      "Behind Alice's sister",
+      "Into a tree"
+     ],
+     "e": "Alice was \"just in time to see it pop down a large rabbit-hole under the hedge\".",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "1661",
+   "start": "To Sherlock Holmes she is always",
+   "n": 1,
+   "end": null,
+   "questions": [
+    {
+     "q": "How did Holmes feel about Irene Adler, according to the narrator?",
+     "o": [
+      "He admired her above all women but did not love her.",
+      "He was secretly in love with her.",
+      "He hated her for defeating him.",
+      "He never mentioned her at all.",
+      "He thought she was an ordinary woman."
+     ],
+     "e": "She is \"the woman\" who \"eclipses\" all others in his eyes, yet \"It was not that he felt any emotion akin to love\".",
+     "l": 2
+    },
+    {
+     "q": "Why did Holmes avoid strong emotions?",
+     "o": [
+      "They could disturb his precise reasoning.",
+      "They made him physically ill.",
+      "His friends disliked emotional people.",
+      "He had promised Irene Adler to avoid them.",
+      "The police did not trust emotional detectives."
+     ],
+     "e": "An emotion would be \"a distracting factor which might throw a doubt upon all his mental results\", like grit in a sensitive instrument.",
+     "l": 2
+    },
+    {
+     "q": "What is \"grit in a sensitive instrument\" an image of?",
+     "o": [
+      "A strong emotion in Holmes's mind",
+      "Irene Adler's cleverness",
+      "A crime that Holmes could not solve",
+      "The narrator's marriage",
+      "Dust in Holmes's rooms"
+     ],
+     "e": "The sentence compares grit in an instrument or a crack in a lens with \"a strong emotion in a nature such as his\".",
+     "l": 2
+    },
+    {
+     "q": "What does \"the late Irene Adler\" tell the reader?",
+     "o": [
+      "Irene Adler has died.",
+      "Irene Adler was always late.",
+      "Irene Adler is a young woman.",
+      "Irene Adler arrived after Holmes.",
+      "Irene Adler is still Holmes's client."
+     ],
+     "e": "\"The late\" before a name means that the person is dead.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "215",
+   "start": "Buck did not read the newspapers",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "Why were thousands of men rushing into the Northland?",
+     "o": [
+      "Gold (\"a yellow metal\") had been found in the Arctic.",
+      "They wanted to buy dogs in California.",
+      "The newspapers offered them jobs.",
+      "They were escaping a war in the south.",
+      "Judge Miller had invited them."
+     ],
+     "e": "Men \"had found a yellow metal\", and transportation companies were \"booming the find\": it is the gold rush.",
+     "l": 1
+    },
+    {
+     "q": "Why was trouble \"brewing\" for dogs like Buck?",
+     "o": [
+      "The men needed strong, heavy dogs with warm coats to work in the cold.",
+      "Dogs were no longer allowed in Santa Clara.",
+      "A disease was spreading among dogs.",
+      "Judge Miller was selling his house.",
+      "Steamship companies refused to carry dogs."
+     ],
+     "e": "\"These men wanted dogs ... heavy dogs, with strong muscles by which to toil, and furry coats to protect them from the frost.\"",
+     "l": 2
+    },
+    {
+     "q": "What impression does the description of Judge Miller's place give?",
+     "o": [
+      "A large, comfortable and well-ordered estate",
+      "A small and poor farm",
+      "A dangerous and wild forest",
+      "A busy city street",
+      "An old and empty ruin"
+     ],
+     "e": "Wide lawns, great stables, a dozen grooms, orchards and a cement tank for swimming describe a rich, spacious and orderly place.",
+     "l": 2
+    },
+    {
+     "q": "Why does the writer begin with \"Buck did not read the newspapers\"?",
+     "o": [
+      "To show, with humour, that Buck could not know the danger coming to him",
+      "To prove that Buck was a stupid dog",
+      "To tell us that Buck was blind",
+      "To explain that the newspapers were wrong",
+      "To show that Judge Miller hid the news"
+     ],
+     "e": "A dog cannot read; the joke prepares the reader for events that Buck cannot foresee (\"or he would have known that trouble was brewing\").",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "514",
+   "start": "Christmas won",
+   "n": 5,
+   "end": null,
+   "questions": [
+    {
+     "q": "Why is Jo unhappy at the start?",
+     "o": [
+      "There will be no presents at Christmas.",
+      "Her father has come home.",
+      "Meg has a new dress.",
+      "Amy has taken her book.",
+      "The fire has gone out."
+     ],
+     "e": "Jo grumbles that \"Christmas won't be Christmas without any presents.\"",
+     "l": 1
+    },
+    {
+     "q": "Which sister answers in the most positive way?",
+     "o": [
+      "Beth",
+      "Jo",
+      "Meg",
+      "Amy",
+      "None of them"
+     ],
+     "e": "Beth says \"contentedly\" that they have Father, Mother and each other.",
+     "l": 1
+    },
+    {
+     "q": "Why do the girls' faces darken again?",
+     "o": [
+      "Jo reminds them that their father is away at the war.",
+      "Amy starts to cry about her dress.",
+      "Their mother scolds them.",
+      "The firelight goes out.",
+      "Meg says they must sell the house."
+     ],
+     "e": "Jo says \"We haven't got Father\", who is \"far away, where the fighting was\".",
+     "l": 2
+    },
+    {
+     "q": "What does \"each silently added it\" mean?",
+     "o": [
+      "Each girl thought \"perhaps never\" without saying it.",
+      "Each girl added a present to the pile.",
+      "Each girl counted the days to Christmas.",
+      "Each girl agreed with Amy.",
+      "Each girl wrote a letter to their father."
+     ],
+     "e": "Jo did not say \"perhaps never\", \"but each silently added it\": they all feared their father might not return.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "120",
+   "start": "Squire Trelawney, Dr. Livesey",
+   "n": 2,
+   "end": "and the sabre cut across one cheek, a dirty, livid white.",
+   "questions": [
+    {
+     "q": "Why does the narrator keep the \"bearings of the island\" secret?",
+     "o": [
+      "There is still treasure on the island that has not been taken.",
+      "He has forgotten where the island is.",
+      "The squire asked him to lie.",
+      "The island has sunk into the sea.",
+      "He wants to write a second book."
+     ],
+     "e": "He keeps back the bearings \"only because there is still treasure not yet lifted\".",
+     "l": 2
+    },
+    {
+     "q": "Who ran the Admiral Benbow inn?",
+     "o": [
+      "The narrator's father",
+      "Squire Trelawney",
+      "Dr. Livesey",
+      "The old seaman",
+      "The narrator's uncle"
+     ],
+     "e": "He goes back \"to the time when my father kept the Admiral Benbow inn\".",
+     "l": 1
+    },
+    {
+     "q": "Which detail is NOT part of the description of the seaman?",
+     "o": [
+      "He wore a clean white coat.",
+      "He had a sabre cut across one cheek.",
+      "He was tall, strong and heavy.",
+      "His hands were ragged and scarred.",
+      "He had a tarry pigtail."
+     ],
+     "e": "His coat was \"soiled blue\"; all the other details are in the text.",
+     "l": 2
+    },
+    {
+     "q": "What does \"I remember him as if it were yesterday\" suggest?",
+     "o": [
+      "The seaman made a very strong impression on the narrator.",
+      "The seaman arrived the day before.",
+      "The narrator has a poor memory.",
+      "The narrator met him only in a dream.",
+      "The story happened recently."
+     ],
+     "e": "The events were long ago (\"17—\"), but the memory is still vivid: the seaman made a deep impression.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "1260",
+   "start": "There was no possibility of taking a walk",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "Why was a walk impossible that day?",
+     "o": [
+      "Cold wind and heavy rain had arrived.",
+      "Mrs. Reed had forbidden it.",
+      "The children were ill.",
+      "It was already dark.",
+      "They had guests for dinner."
+     ],
+     "e": "The \"cold winter wind\" brought \"clouds so sombre, and a rain so penetrating\" that going out was \"out of the question\".",
+     "l": 1
+    },
+    {
+     "q": "How did the narrator feel about not going out?",
+     "o": [
+      "She was glad.",
+      "She was disappointed.",
+      "She was angry with Bessie.",
+      "She was afraid of the storm.",
+      "She did not care either way."
+     ],
+     "e": "\"I was glad of it: I never liked long walks\".",
+     "l": 1
+    },
+    {
+     "q": "What made coming home from walks unpleasant for the narrator?",
+     "o": [
+      "Cold fingers and toes, Bessie's scolding and feeling weaker than the Reed children",
+      "The long distance and the heavy bags",
+      "Meeting strangers on the road",
+      "Losing her way in the shrubbery",
+      "Having to cook dinner afterwards"
+     ],
+     "e": "She mentions \"nipped fingers and toes\", \"the chidings of Bessie\" and \"my physical inferiority to Eliza, John, and Georgiana Reed\".",
+     "l": 2
+    },
+    {
+     "q": "The word \"chidings\" is closest in meaning to",
+     "o": [
+      "scoldings",
+      "stories",
+      "songs",
+      "gifts",
+      "jokes"
+     ],
+     "e": "To chide is to scold; \"a heart saddened by the chidings of Bessie\" means saddened by her scolding.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_fiction",
+   "book": "2701",
+   "start": "Call me Ishmael",
+   "n": 1,
+   "end": null,
+   "questions": [
+    {
+     "q": "Why did the narrator decide to go to sea?",
+     "o": [
+      "He had no money, nothing to do on shore and he felt gloomy.",
+      "He wanted to become a rich merchant.",
+      "His family forced him to work on a ship.",
+      "He was escaping from the police.",
+      "He wanted to hunt a famous whale."
+     ],
+     "e": "He had \"little or no money\" and \"nothing particular to interest me on shore\"; going to sea is his way of \"driving off the spleen\" (bad mood).",
+     "l": 1
+    },
+    {
+     "q": "What does \"a damp, drizzly November in my soul\" describe?",
+     "o": [
+      "A sad, depressed mood",
+      "The weather in New York",
+      "A cold illness",
+      "The month he sailed",
+      "A religious feeling"
+     ],
+     "e": "It is a metaphor for gloom, like \"growing grim about the mouth\".",
+     "l": 2
+    },
+    {
+     "q": "What does the narrator compare going to sea with?",
+     "o": [
+      "Cato's suicide: the sea is his \"substitute for pistol and ball\"",
+      "A long holiday in the country",
+      "A visit to a funeral",
+      "Knocking people's hats off",
+      "A doctor's medicine for fever"
+     ],
+     "e": "He says \"This is my substitute for pistol and ball\" and contrasts Cato, who \"throws himself upon his sword\", with \"I quietly take to the ship\".",
+     "l": 3
+    },
+    {
+     "q": "What does the narrator believe about other people at the end of the passage?",
+     "o": [
+      "Almost everyone shares his feelings about the ocean at some time.",
+      "Most people are afraid of the ocean.",
+      "Nobody understands his feelings.",
+      "Only sailors love the sea.",
+      "People should stay on shore."
+     ],
+     "e": "\"Almost all men ... cherish very nearly the same feelings towards the ocean with me.\"",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_nonfiction",
+   "book": "205",
+   "start": "I went to the woods because",
+   "n": 1,
+   "end": "give a true account of it in my next excursion.",
+   "questions": [
+    {
+     "q": "Why did Thoreau go to the woods?",
+     "o": [
+      "To live deliberately and learn what life essentially is",
+      "To escape from the law",
+      "To build a farm and earn money",
+      "To study the animals of the forest",
+      "To write a guidebook for travellers"
+     ],
+     "e": "\"I went to the woods because I wished to live deliberately, to front only the essential facts of life\".",
+     "l": 1
+    },
+    {
+     "q": "What did Thoreau fear discovering \"when I came to die\"?",
+     "o": [
+      "That he had not really lived",
+      "That he had lost his money",
+      "That he had no friends",
+      "That he had been ill",
+      "That he had not travelled enough"
+     ],
+     "e": "He did not want to \"discover that I had not lived\".",
+     "l": 1
+    },
+    {
+     "q": "What does \"suck out all the marrow of life\" mean?",
+     "o": [
+      "Experience the richest, most essential part of life",
+      "Eat as much as possible",
+      "Take everything from other people",
+      "Live a short and dangerous life",
+      "Avoid all pleasure"
+     ],
+     "e": "Marrow is the rich inner part of a bone; the metaphor means getting the essential substance of life.",
+     "l": 2
+    },
+    {
+     "q": "What would Thoreau do if life \"proved to be mean\"?",
+     "o": [
+      "Get to know its meanness fully and publish it to the world",
+      "Leave the woods immediately",
+      "Hide the truth from others",
+      "Accept it with resignation",
+      "Ask God for help"
+     ],
+     "e": "\"If it proved to be mean, why then to get the whole and genuine meanness of it, and publish its meanness to the world\".",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_nonfiction",
+   "book": "34901",
+   "start": "The object of this Essay is to assert",
+   "n": 1,
+   "end": "but not for compelling him, or visiting him with any evil in case he do otherwise.",
+   "questions": [
+    {
+     "q": "According to Mill, when may society rightfully use power over an individual against his will?",
+     "o": [
+      "Only to prevent harm to others",
+      "Whenever it will make him happier",
+      "When most people think it is wise",
+      "When he breaks religious rules",
+      "Whenever the law is old enough"
+     ],
+     "e": "\"The only purpose for which power can be rightfully exercised ... is to prevent harm to others.\"",
+     "l": 1
+    },
+    {
+     "q": "Which reason is NOT enough, for Mill, to compel a person?",
+     "o": [
+      "It would be better for his own good.",
+      "He is harming other people.",
+      "He is about to injure a neighbour.",
+      "He is endangering the public.",
+      "He is damaging someone else's property."
+     ],
+     "e": "\"His own good, either physical or moral, is not a sufficient warrant.\"",
+     "l": 2
+    },
+    {
+     "q": "What may people do when they think someone's choice is unwise?",
+     "o": [
+      "Reason with, persuade or entreat him",
+      "Punish him by law",
+      "Force him to change",
+      "Take away his property",
+      "Make him leave the community"
+     ],
+     "e": "These are \"good reasons for remonstrating with him, or reasoning with him, or persuading him, or entreating him, but not for compelling him\".",
+     "l": 2
+    },
+    {
+     "q": "Mill mentions \"the moral coercion of public opinion\". What does this show?",
+     "o": [
+      "He thinks social pressure can limit freedom, not only laws.",
+      "He believes public opinion is always right.",
+      "He wants newspapers to be closed.",
+      "He thinks only physical force is dangerous.",
+      "He supports the death penalty."
+     ],
+     "e": "His principle covers both \"physical force in the form of legal penalties\" and \"the moral coercion of public opinion\".",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_nonfiction",
+   "book": "23",
+   "start": "The plan which I adopted",
+   "n": 1,
+   "end": "for it is almost an unpardonable offence to teach slaves to read in this Christian country.",
+   "questions": [
+    {
+     "q": "How did Douglass learn to read?",
+     "o": [
+      "He turned white boys he met in the street into his teachers.",
+      "His master sent him to school.",
+      "He taught himself from newspapers alone.",
+      "A priest gave him lessons.",
+      "His mother taught him at night."
+     ],
+     "e": "\"As many of these as I could, I converted into teachers. With their kindly aid ... I finally succeeded in learning to read.\"",
+     "l": 1
+    },
+    {
+     "q": "What did Douglass give the boys in return?",
+     "o": [
+      "Bread",
+      "Money",
+      "Books",
+      "Clothes",
+      "Lessons in writing"
+     ],
+     "e": "He gave bread to \"the hungry little urchins, who, in return, would give me that more valuable bread of knowledge\".",
+     "l": 1
+    },
+    {
+     "q": "What does \"that more valuable bread of knowledge\" mean?",
+     "o": [
+      "Knowledge was more precious to him than food.",
+      "The boys gave him better bread.",
+      "He sold bread to buy books.",
+      "Knowledge made him less hungry.",
+      "The boys were bakers."
+     ],
+     "e": "The metaphor compares learning to food and calls it \"more valuable\".",
+     "l": 2
+    },
+    {
+     "q": "Why does Douglass not name the boys?",
+     "o": [
+      "It might embarrass them, because teaching slaves to read was considered almost unforgivable.",
+      "He had forgotten their names.",
+      "They asked him to keep their names secret.",
+      "They were later punished in court.",
+      "They did not really help him."
+     ],
+     "e": "Prudence forbids it, \"not that it would injure me, but it might embarrass them; for it is almost an unpardonable offence to teach slaves to read\".",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_nonfiction",
+   "book": "944",
+   "start": "The natural history of these islands",
+   "n": 1,
+   "end": null,
+   "questions": [
+    {
+     "q": "What is most remarkable about the living things of the Galapagos, according to Darwin?",
+     "o": [
+      "Most are found nowhere else, yet they are related to American species.",
+      "They all came from Europe.",
+      "They are identical on every island.",
+      "They are larger than animals elsewhere.",
+      "They cannot survive on the mainland."
+     ],
+     "e": "Most are \"aboriginal creations, found nowhere else\", yet \"all show a marked relationship with those of America\".",
+     "l": 2
+    },
+    {
+     "q": "How far are the islands from the American continent, according to the passage?",
+     "o": [
+      "Between 500 and 600 miles",
+      "About 50 miles",
+      "Between 1,000 and 1,200 miles",
+      "Less than 100 miles",
+      "More than 2,000 miles"
+     ],
+     "e": "They are separated \"by an open space of ocean, between 500 and 600 miles in width\".",
+     "l": 1
+    },
+    {
+     "q": "What evidence makes Darwin think the islands are geologically young?",
+     "o": [
+      "Every height has a crater and the edges of lava-streams are still clear.",
+      "Their animals are very old.",
+      "They have no plants.",
+      "They are very small.",
+      "They are close to America."
+     ],
+     "e": "\"Seeing every height crowned with its crater, and the boundaries of most of the lava-streams still distinct, we are led to believe\" the ocean was there recently.",
+     "l": 3
+    },
+    {
+     "q": "What does Darwin call \"that mystery of mysteries\"?",
+     "o": [
+      "The first appearance of new beings on earth",
+      "The origin of volcanoes",
+      "The distance between islands",
+      "The age of the ocean",
+      "The arrival of colonists from America"
+     ],
+     "e": "He writes of \"that great fact--that mystery of mysteries--the first appearance of new beings on this earth\".",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_nonfiction",
+   "book": "14474",
+   "start": "I purpose, in return for the honour",
+   "n": 1,
+   "end": null,
+   "questions": [
+    {
+     "q": "What is the subject of Faraday's lectures?",
+     "o": [
+      "The chemical history of a candle",
+      "The history of electricity",
+      "The life of famous scientists",
+      "How to make candles for sale",
+      "The laws of the universe in astronomy"
+     ],
+     "e": "He will \"bring before you ... the Chemical History of a Candle\".",
+     "l": 1
+    },
+    {
+     "q": "Why does Faraday like to repeat this subject?",
+     "o": [
+      "It touches every law of nature and is an open door to science.",
+      "It is the only subject he knows.",
+      "The audience asked him to.",
+      "It is the newest topic in science.",
+      "Candles are cheap to buy."
+     ],
+     "e": "\"There is not a law under which any part of this universe is governed which does not come into play\" and \"there is no more open door\" into natural philosophy.",
+     "l": 2
+    },
+    {
+     "q": "In this passage \"natural philosophy\" means",
+     "o": [
+      "the study of nature, that is, science",
+      "the history of religion",
+      "the study of good behaviour",
+      "the art of speaking well",
+      "the study of old books"
+     ],
+     "e": "In Faraday's time \"natural philosophy\" meant physical science.",
+     "l": 3
+    },
+    {
+     "q": "How does Faraday address any doubt about choosing an old subject?",
+     "o": [
+      "He says no newer topic could be better, even if it were as good.",
+      "He apologises and promises a new subject next year.",
+      "He says the audience is too young for new topics.",
+      "He blames the organisers.",
+      "He says old subjects are always easier."
+     ],
+     "e": "\"I trust ... I shall not disappoint you in choosing this ... rather than any newer topic, which could not be better, were it even so good.\"",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_en_nonfiction",
+   "book": "20203",
+   "start": "It was about this time I conceived the bold",
+   "n": 1,
+   "end": null,
+   "questions": [
+    {
+     "q": "What project did Franklin begin?",
+     "o": [
+      "To reach moral perfection",
+      "To become rich",
+      "To write a dictionary",
+      "To found a library",
+      "To travel to Europe"
+     ],
+     "e": "\"I conceived the bold and arduous project of arriving at moral perfection.\"",
+     "l": 1
+    },
+    {
+     "q": "What problem did Franklin soon discover?",
+     "o": [
+      "While he guarded against one fault, another one surprised him.",
+      "He did not know what was right and wrong.",
+      "His friends laughed at his project.",
+      "He had no time to work on it.",
+      "He forgot his plan after a week."
+     ],
+     "e": "\"While my care was employ'd in guarding against one fault, I was often surprised by another\".",
+     "l": 2
+    },
+    {
+     "q": "What did Franklin conclude was necessary?",
+     "o": [
+      "Breaking bad habits and building good ones",
+      "Reading more books about virtue",
+      "Asking others to watch him",
+      "Avoiding all company",
+      "Believing more strongly in virtue"
+     ],
+     "e": "Mere conviction \"was not sufficient\"; \"the contrary habits must be broken, and good ones acquired and established\".",
+     "l": 2
+    },
+    {
+     "q": "\"Inclination was sometimes too strong for reason\" means that",
+     "o": [
+      "his desires sometimes defeated his good judgement",
+      "he was too clever to make mistakes",
+      "he was usually lazy",
+      "his reasons were always wrong",
+      "he never wanted to do wrong"
+     ],
+     "e": "Inclination (what one wants to do) sometimes won against reason (what one knows is right).",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_de",
+   "book": "22367",
+   "start": "Als Gregor Samsa eines Morgens",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "Was entdeckt Gregor Samsa, als er aufwacht?",
+     "o": [
+      "Er hat sich in ein riesiges Ungeziefer verwandelt.",
+      "Er hat verschlafen und den Zug verpasst.",
+      "Sein Zimmer ist leer geräumt.",
+      "Er ist in einem fremden Haus.",
+      "Er hat seine Stelle verloren."
+     ],
+     "e": "Der erste Satz: Er fand sich „zu einem ungeheueren Ungeziefer verwandelt“.",
+     "l": 1
+    },
+    {
+     "q": "Wie beschreibt der Text Gregors Beine?",
+     "o": [
+      "Viele, im Vergleich zum Körper sehr dünne Beine",
+      "Zwei kräftige, lange Beine",
+      "Kurze, dicke Beine",
+      "Beine aus Metall",
+      "Er hat keine Beine mehr"
+     ],
+     "e": "„Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.“",
+     "l": 2
+    },
+    {
+     "q": "Was ist Gregor von Beruf?",
+     "o": [
+      "Reisender (Handelsvertreter für Tuchwaren)",
+      "Maler",
+      "Fotograf",
+      "Schneider",
+      "Zeitungsredakteur"
+     ],
+     "e": "Auf dem Tisch liegt eine Musterkollektion von Tuchwaren, und es heißt: „Samsa war Reisender“.",
+     "l": 2
+    },
+    {
+     "q": "Welche Bedeutung hat der Satz „Es war kein Traum.“ für die Erzählung?",
+     "o": [
+      "Das Unglaubliche wird als Wirklichkeit festgestellt.",
+      "Gregor wacht endlich richtig auf.",
+      "Der Erzähler beschreibt einen Albtraum.",
+      "Gregor erinnert sich an einen schönen Traum.",
+      "Die Geschichte ist nur ausgedacht."
+     ],
+     "e": "Nach Gregors Frage „Was ist mit mir geschehen?“ stellt der Erzähler nüchtern fest, dass die Verwandlung real ist.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_de",
+   "book": "22367",
+   "start": "Gregors Blick richtete sich dann zum Fenster",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "Warum macht das Wetter Gregor melancholisch?",
+     "o": [
+      "Es ist trüb und es regnet.",
+      "Es ist zu heiß.",
+      "Es schneit stark.",
+      "Es ist ein Gewitter.",
+      "Die Sonne blendet ihn."
+     ],
+     "e": "„das trübe Wetter -- man hörte Regentropfen auf das Fensterblech aufschlagen -- machte ihn ganz melancholisch“.",
+     "l": 1
+    },
+    {
+     "q": "Warum kann Gregor nicht weiterschlafen?",
+     "o": [
+      "Er kann sich nicht auf die rechte Seite drehen.",
+      "Der Wecker klingelt laut.",
+      "Seine Mutter klopft an die Tür.",
+      "Er hat Hunger.",
+      "Das Bett ist zu klein."
+     ],
+     "e": "Er schläft gewöhnlich auf der rechten Seite, „konnte sich aber in seinem gegenwärtigen Zustand nicht in diese Lage bringen“.",
+     "l": 2
+    },
+    {
+     "q": "Was denkt Gregor über seinen Beruf?",
+     "o": [
+      "Er ist anstrengend: ständiges Reisen, schlechtes Essen und keine echten Freundschaften.",
+      "Er macht ihm großen Spaß.",
+      "Er ist gut bezahlt und ruhig.",
+      "Er will bald Chef werden.",
+      "Er arbeitet lieber im Büro zu Hause."
+     ],
+     "e": "Er klagt über „die Sorgen um die Zuganschlüsse, das unregelmäßige, schlechte Essen“ und einen „nie herzlich werdenden menschlichen Verkehr“.",
+     "l": 2
+    },
+    {
+     "q": "Was zeigt Gregors Reaktion auf seine Lage?",
+     "o": [
+      "Er denkt mehr an seinen Beruf als an die Verwandlung.",
+      "Er ruft sofort einen Arzt.",
+      "Er ist glücklich über die Veränderung.",
+      "Er versucht, aus dem Fenster zu fliehen.",
+      "Er bittet seine Familie um Hilfe."
+     ],
+     "e": "Statt über die Verwandlung zu erschrecken, klagt er über seinen anstrengenden Beruf; das ist das Absurde der Szene.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_de",
+   "book": "6651",
+   "start": "An einem Spätherbstnachmittage ging",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "Zu welcher Zeit spielt die Szene?",
+     "o": [
+      "An einem Nachmittag im Spätherbst",
+      "An einem Wintermorgen",
+      "Im Frühling am Abend",
+      "An einem Sommermittag",
+      "In der Nacht"
+     ],
+     "e": "Der erste Satz: „An einem Spätherbstnachmittage“.",
+     "l": 1
+    },
+    {
+     "q": "Woran erkennt man, dass der Mann von einem Spaziergang kommt?",
+     "o": [
+      "Seine Schuhe sind staubig.",
+      "Er trägt einen Rucksack.",
+      "Er ist müde und schwitzt.",
+      "Er hat Blumen in der Hand.",
+      "Er erzählt es der Frau."
+     ],
+     "e": "Er schien von einem Spaziergang zurückzukehren, „denn seine Schnallenschuhe ... waren bestäubt“.",
+     "l": 2
+    },
+    {
+     "q": "Was sagt der Text über die Augen des alten Mannes?",
+     "o": [
+      "In ihnen scheint seine verlorene Jugend weiterzuleben.",
+      "Sie sind müde und traurig.",
+      "Sie sind blau wie der Himmel.",
+      "Er sieht schlecht.",
+      "Sie sind geschlossen."
+     ],
+     "e": "Seine dunklen Augen, „in welche sich die ganze verlorene Jugend gerettet zu haben schien“.",
+     "l": 3
+    },
+    {
+     "q": "Warum wirkt der Mann „fast ein Fremder“?",
+     "o": [
+      "Nur wenige Vorübergehende grüßen ihn.",
+      "Er spricht eine andere Sprache.",
+      "Er kommt aus einem anderen Land.",
+      "Er trägt fremde Kleidung.",
+      "Niemand kennt sein Haus."
+     ],
+     "e": "„Er schien fast ein Fremder, denn von den Vorübergehenden grüßten ihn nur wenige“.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "topic": "gut_de",
+   "book": "22367",
+   "start": "Er glitt wieder in seine frühere Lage zurück",
+   "n": 1,
+   "end": "ich würde auf der Stelle hinausfliegen.",
+   "questions": [
+    {
+     "q": "Was meint Gregor mit „Dies frühzeitige Aufstehen macht einen ganz blödsinnig“?",
+     "o": [
+      "Das frühe Aufstehen macht ihn müde und dumm.",
+      "Er steht gern früh auf.",
+      "Er hat heute zu lange geschlafen.",
+      "Er möchte früher ins Bett gehen.",
+      "Er hält andere Menschen für dumm."
+     ],
+     "e": "Er klagt, dass das frühe Aufstehen ihn „ganz blödsinnig“ macht; „Der Mensch muß seinen Schlaf haben.“",
+     "l": 2
+    },
+    {
+     "q": "Was tun die anderen Reisenden laut Gregor am Vormittag?",
+     "o": [
+      "Sie sitzen noch beim Frühstück.",
+      "Sie arbeiten im Büro.",
+      "Sie sind schon unterwegs.",
+      "Sie schreiben Briefe an den Chef.",
+      "Sie schlafen im Zug."
+     ],
+     "e": "„sitzen diese Herren erst beim Frühstück“.",
+     "l": 1
+    },
+    {
+     "q": "Was würde passieren, wenn Gregor sich wie die anderen verhielte?",
+     "o": [
+      "Er würde sofort entlassen werden.",
+      "Er bekäme mehr Geld.",
+      "Er würde befördert.",
+      "Sein Chef würde ihn loben.",
+      "Er müsste mehr reisen."
+     ],
+     "e": "„Das sollte ich bei meinem Chef versuchen; ich würde auf der Stelle hinausfliegen.“ (hinausfliegen = entlassen werden)",
+     "l": 2
+    },
+    {
+     "q": "Welches Bild nutzt Gregor für das bequeme Leben der anderen Reisenden?",
+     "o": [
+      "Sie leben wie Haremsfrauen.",
+      "Sie leben wie Könige.",
+      "Sie leben wie Kinder.",
+      "Sie leben wie Soldaten.",
+      "Sie leben wie Bauern."
+     ],
+     "e": "„Andere Reisende leben wie Haremsfrauen.“",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_fr",
+   "book": "4791",
+   "start": "Le 24 mai 1863, un dimanche",
+   "n": 9,
+   "end": null,
+   "questions": [
+    {
+     "q": "Où habite le professeur Lidenbrock ?",
+     "o": [
+      "À Hambourg, dans une petite maison de la König-strasse",
+      "À Paris, près de Saint-Michel",
+      "À Berlin, dans une grande maison",
+      "À Londres, au numéro 19",
+      "Dans un village près de la mer"
+     ],
+     "e": "Sa petite maison est « au numéro 19 de König-strasse, l'une des plus anciennes rues du vieux quartier de Hambourg ».",
+     "l": 1
+    },
+    {
+     "q": "Pourquoi Marthe est-elle surprise ?",
+     "o": [
+      "Le professeur rentre plus tôt que d'habitude.",
+      "Le professeur a oublié ses clés.",
+      "Le dîner est déjà froid.",
+      "Axel est parti en voyage.",
+      "Il est déjà le soir."
+     ],
+     "e": "Elle s'écrie « Déjà M. Lidenbrock! » : il n'est pas encore deux heures et le dîner n'est pas prêt.",
+     "l": 1
+    },
+    {
+     "q": "Comment le narrateur décrit-il son oncle ?",
+     "o": [
+      "Comme le plus impatient des hommes",
+      "Comme un homme calme et patient",
+      "Comme un homme très drôle",
+      "Comme un mauvais cuisinier",
+      "Comme un homme pauvre"
+     ],
+     "e": "« mon oncle, qui est le plus impatient des hommes, va pousser des cris de détresse ».",
+     "l": 2
+    },
+    {
+     "q": "Que fait Marthe à la fin du passage ?",
+     "o": [
+      "Elle retourne dans sa cuisine.",
+      "Elle ouvre la porte au professeur.",
+      "Elle sert le dîner.",
+      "Elle part à l'église Saint-Michel.",
+      "Elle explique tout à Axel."
+     ],
+     "e": "« Et la bonne Marthe regagna son laboratoire culinaire. »",
+     "l": 2
+    },
+    {
+     "q": "Que signifie, avec humour, « son laboratoire culinaire » ?",
+     "o": [
+      "La cuisine",
+      "Le bureau du professeur",
+      "Un laboratoire de chimie",
+      "La salle à manger",
+      "Une boutique de la rue"
+     ],
+     "e": "L'expression scientifique désigne de façon amusante la cuisine, dans la maison d'un savant.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_fr",
+   "book": "17489",
+   "start": "En 1815, M. Charles-François-Bienvenu Myriel",
+   "n": 7,
+   "end": null,
+   "questions": [
+    {
+     "q": "Quel âge a environ M. Myriel en 1815 ?",
+     "o": [
+      "Environ soixante-quinze ans",
+      "Environ cinquante ans",
+      "Environ quarante ans",
+      "Environ quatre-vingt-dix ans",
+      "Environ soixante ans"
+     ],
+     "e": "« C'était un vieillard d'environ soixante-quinze ans ».",
+     "l": 1
+    },
+    {
+     "q": "Pourquoi M. Myriel va-t-il à Paris ?",
+     "o": [
+      "Pour une petite affaire de sa paroisse",
+      "Pour rencontrer l'empereur",
+      "Pour devenir évêque",
+      "Pour voir sa famille",
+      "Pour fuir la guerre"
+     ],
+     "e": "« une petite affaire de sa cure, on ne sait plus trop quoi, l'amena à Paris ».",
+     "l": 2
+    },
+    {
+     "q": "Que répond M. Myriel à Napoléon ?",
+     "o": [
+      "Que chacun d'eux regarde l'autre et peut en profiter",
+      "Qu'il demande pardon",
+      "Qu'il veut devenir cardinal",
+      "Qu'il ne sait pas qui est l'empereur",
+      "Qu'il attend son oncle"
+     ],
+     "e": "« vous regardez un bonhomme, et moi je regarde un grand homme. Chacun de nous peut profiter. »",
+     "l": 2
+    },
+    {
+     "q": "Quelle est la conséquence de cette rencontre ?",
+     "o": [
+      "M. Myriel est nommé évêque de Digne.",
+      "M. Myriel est chassé de Paris.",
+      "Napoléon devient son ami.",
+      "Le cardinal Fesch se fâche.",
+      "M. Myriel quitte l'Église."
+     ],
+     "e": "Le soir même, l'empereur demande son nom, et peu après Myriel apprend « qu'il était nommé évêque de Digne ».",
+     "l": 3
+    }
+   ],
+   "omit": [
+    "Quoique ce détail"
+   ]
+  },
+  {
+   "topic": "gut_fr",
+   "book": "4791",
+   "start": "Mon oncle, malheureusement",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "Quel défaut a le professeur quand il parle en public ?",
+     "o": [
+      "Il a du mal à prononcer certains mots.",
+      "Il parle beaucoup trop vite.",
+      "Il oublie toujours ses notes.",
+      "Il parle trop bas pour être entendu.",
+      "Il ne connaît pas bien la minéralogie."
+     ],
+     "e": "« Mon oncle ... ne jouissait pas d'une extrême facilité de prononciation ... quand il parlait en public ».",
+     "l": 1
+    },
+    {
+     "q": "Que se passe-t-il quand un mot « récalcitrant » résiste au professeur ?",
+     "o": [
+      "Le mot sort sous forme de juron et le professeur se met en colère.",
+      "Le professeur quitte la salle.",
+      "Les étudiants l'aident à le dire.",
+      "Il écrit le mot au tableau.",
+      "Il remplace le mot par un mot latin."
+     ],
+     "e": "Le mot finit « par sortir sous la forme peu scientifique d'un juron. De là, grande colère. »",
+     "l": 2
+    },
+    {
+     "q": "Pourquoi le narrateur cite-t-il une liste de noms de minéralogie ?",
+     "o": [
+      "Pour montrer que ces noms sont très difficiles à prononcer, ce qui excuse un peu son oncle.",
+      "Pour montrer qu'il connaît mieux la science que son oncle.",
+      "Pour critiquer la minéralogie.",
+      "Pour expliquer le programme du Johannaeum.",
+      "Pour se moquer des poètes."
+     ],
+     "e": "Ces « rudes appellations » sont si difficiles qu'« il est permis à la langue la plus adroite de fourcher » ; il ajoute « Je ne veux pas dire du mal de cette science ».",
+     "l": 3
+    },
+    {
+     "q": "« Il est permis à la langue la plus adroite de fourcher » signifie :",
+     "o": [
+      "Même une personne très habile en parole peut se tromper en prononçant.",
+      "Les poètes ont le droit de parler latin.",
+      "Il est interdit de mal parler en public.",
+      "Les langues étrangères sont faciles.",
+      "Il faut toujours parler lentement."
+     ],
+     "e": "« La langue fourche » quand on prononce mal un mot par erreur ; même la langue « la plus adroite » peut le faire.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_fr",
+   "book": "4791",
+   "start": "Mon oncle ne laissait pas d",
+   "n": 1,
+   "end": null,
+   "questions": [
+    {
+     "q": "Qui habite dans la maison du professeur ?",
+     "o": [
+      "Sa filleule Graüben, Marthe et le narrateur",
+      "Sa femme et ses deux fils",
+      "Ses étudiants du Johannaeum",
+      "Le narrateur seul",
+      "Marthe et son mari"
+     ],
+     "e": "« Le contenu, c'était sa filleule Graüben, jeune Virlandaise de dix-sept ans, la bonne Marthe et moi. »",
+     "l": 1
+    },
+    {
+     "q": "Quel âge a Graüben ?",
+     "o": [
+      "Dix-sept ans",
+      "Douze ans",
+      "Vingt ans",
+      "Vingt-cinq ans",
+      "Quinze ans"
+     ],
+     "e": "« jeune Virlandaise de dix-sept ans ».",
+     "l": 1
+    },
+    {
+     "q": "Pourquoi le narrateur devient-il l'aide-préparateur de son oncle ?",
+     "o": [
+      "Parce qu'il est à la fois son neveu et orphelin",
+      "Parce qu'il a étudié la chimie",
+      "Parce que Marthe le lui a demandé",
+      "Parce qu'il voulait gagner de l'argent",
+      "Parce que Graüben ne voulait pas le faire"
+     ],
+     "e": "« En ma double qualité de neveu et d'orphelin, je devins son aide-préparateur ».",
+     "l": 2
+    },
+    {
+     "q": "« Mon oncle ne laissait pas d'être riche » signifie :",
+     "o": [
+      "Mon oncle était plutôt riche.",
+      "Mon oncle n'était pas riche.",
+      "Mon oncle ne voulait pas devenir riche.",
+      "Mon oncle a perdu sa fortune.",
+      "Mon oncle a quitté sa maison."
+     ],
+     "e": "L'expression ancienne « ne pas laisser de » signifie « ne pas manquer de » : il était bien riche « pour un professeur allemand ».",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_es",
+   "book": "2000",
+   "start": "En un lugar de la Mancha",
+   "n": 1,
+   "end": "gran madrugador y amigo de la caza.",
+   "questions": [
+    {
+     "q": "¿Dónde vivía el hidalgo?",
+     "o": [
+      "En un lugar de la Mancha cuyo nombre el narrador no quiere recordar",
+      "En Madrid, cerca del palacio",
+      "En un pueblo de Andalucía",
+      "En una ciudad junto al mar",
+      "En Salamanca"
+     ],
+     "e": "El texto empieza: «En un lugar de la Mancha, de cuyo nombre no quiero acordarme».",
+     "l": 1
+    },
+    {
+     "q": "¿En qué gastaba el hidalgo la mayor parte de su dinero?",
+     "o": [
+      "En la comida",
+      "En libros",
+      "En caballos",
+      "En viajes",
+      "En su casa"
+     ],
+     "e": "La olla, el salpicón, los duelos y quebrantos, las lantejas y el palomino «consumían las tres partes de su hacienda».",
+     "l": 2
+    },
+    {
+     "q": "¿Quiénes vivían con el hidalgo?",
+     "o": [
+      "Una ama de más de cuarenta años, una sobrina de menos de veinte y un mozo",
+      "Su esposa y sus dos hijos",
+      "Su hermano y un criado",
+      "Solo un perro y un caballo",
+      "Un cura y un barbero"
+     ],
+     "e": "«Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza».",
+     "l": 1
+    },
+    {
+     "q": "¿Cómo era físicamente el hidalgo?",
+     "o": [
+      "Fuerte, delgado y de cara seca, de unos cincuenta años",
+      "Gordo y bajo, de unos treinta años",
+      "Joven y elegante",
+      "Muy viejo y enfermo",
+      "Alto y rubio, de unos veinte años"
+     ],
+     "e": "«Frisaba la edad ... con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro».",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "topic": "gut_es",
+   "book": "2000",
+   "start": "Es, pues, de saber que este sobredicho hidalgo",
+   "n": 1,
+   "end": "para comprar libros de caballerías en que leer, y así, llevó a su casa todos cuantos pudo haber dellos;",
+   "questions": [
+    {
+     "q": "¿Qué hacía el hidalgo en sus ratos libres?",
+     "o": [
+      "Leía libros de caballerías.",
+      "Cazaba en el monte.",
+      "Trabajaba la tierra.",
+      "Escribía poesía.",
+      "Visitaba a sus vecinos."
+     ],
+     "e": "«los ratos que estaba ocioso ... se daba a leer libros de caballerías».",
+     "l": 1
+    },
+    {
+     "q": "¿Qué olvidó el hidalgo por culpa de la lectura?",
+     "o": [
+      "La caza y la administración de su hacienda",
+      "A su familia",
+      "Su propio nombre",
+      "Leer y escribir",
+      "Sus deudas"
+     ],
+     "e": "«olvidó casi de todo punto el ejercicio de la caza, y aun la administración de su hacienda».",
+     "l": 2
+    },
+    {
+     "q": "¿Qué hizo para comprar más libros?",
+     "o": [
+      "Vendió muchas hanegas de tierra de sembradura.",
+      "Vendió su caballo.",
+      "Pidió dinero a la sobrina.",
+      "Trabajó como escribano.",
+      "Robó libros en la ciudad."
+     ],
+     "e": "«vendió muchas hanegas de tierra de sembradura para comprar libros de caballerías».",
+     "l": 2
+    },
+    {
+     "q": "¿Qué palabras del texto muestran que su afición era excesiva?",
+     "o": [
+      "«curiosidad y desatino»",
+      "«ratos que estaba ocioso»",
+      "«ejercicio de la caza»",
+      "«tierra de sembradura»",
+      "«todos cuantos pudo haber»"
+     ],
+     "e": "«Desatino» significa locura o falta de juicio: «llegó a tanto su curiosidad y desatino».",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "topic": "gut_es",
+   "book": "17340",
+   "start": "Se puso el sol",
+   "n": 2,
+   "end": null,
+   "questions": [
+    {
+     "q": "¿En qué momento del día empieza la acción?",
+     "o": [
+      "Al ponerse el sol, cuando llega la noche",
+      "Al amanecer",
+      "A mediodía",
+      "Por la mañana temprano",
+      "En plena noche cerrada desde el principio"
+     ],
+     "e": "«Se puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche».",
+     "l": 1
+    },
+    {
+     "q": "¿Dónde ocurre la escena, según el narrador?",
+     "o": [
+      "En el norte de España",
+      "En el sur de España",
+      "En una ciudad grande",
+      "Junto al mar",
+      "En otro país"
+     ],
+     "e": "El narrador lo dice entre paréntesis: «(Ya se ve que estamos en el Norte de España.)».",
+     "l": 1
+    },
+    {
+     "q": "¿Para qué usaba el viajero su bastón?",
+     "o": [
+      "Para apartar las zarzas que se le enganchaban en la ropa",
+      "Para apoyarse porque estaba cojo",
+      "Para defenderse de los lobos",
+      "Para medir el camino",
+      "Para llamar a la puerta"
+     ],
+     "e": "Su grueso bastón le servía «para apalear las zarzas cuando extendían sus ramas ... para atraparle la ropa».",
+     "l": 2
+    },
+    {
+     "q": "¿Qué opinión tiene el narrador del viajero?",
+     "o": [
+      "Que es una excelente persona",
+      "Que es un hombre peligroso",
+      "Que es un hombre perezoso",
+      "Que es un hombre pobre",
+      "Que es un hombre triste"
+     ],
+     "e": "Lo dice aunque «sea prematuro»: «excelente persona por doquiera que se le mirara».",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "topic": "gut_es",
+   "book": "320",
+   "start": "Pues sepa V.M. ante todas cosas",
+   "n": 1,
+   "end": "de manera que con verdad puedo decir nacido en el río.",
+   "questions": [
+    {
+     "q": "¿Cómo se llama el narrador?",
+     "o": [
+      "Lázaro de Tormes",
+      "Tomé González",
+      "Antona Pérez",
+      "Pedro de Salamanca",
+      "Juan de Tejares"
+     ],
+     "e": "«a mí llaman Lázaro de Tormes, hijo de Tomé González y de Antona Pérez».",
+     "l": 1
+    },
+    {
+     "q": "¿Por qué lleva el sobrenombre «de Tormes»?",
+     "o": [
+      "Porque nació dentro del río Tormes.",
+      "Porque su padre era de Tormes.",
+      "Porque vivió en un castillo llamado Tormes.",
+      "Porque su madre se llamaba Tormes.",
+      "Porque así lo quiso el rey."
+     ],
+     "e": "«Mi nacimiento fue dentro del río Tormes, por la cual causa tomé el sobrenombre».",
+     "l": 1
+    },
+    {
+     "q": "¿Cuál era el oficio del padre?",
+     "o": [
+      "Era molinero en una aceña del río.",
+      "Era soldado.",
+      "Era pescador.",
+      "Era cura.",
+      "Era comerciante en Salamanca."
+     ],
+     "e": "«tenía cargo de proveer una molienda de una aceña ... en la cual fue molinero más de quince años».",
+     "l": 2
+    },
+    {
+     "q": "¿Dónde estaba la madre cuando nació Lázaro?",
+     "o": [
+      "En la aceña, junto al río, una noche",
+      "En su casa de Salamanca",
+      "En la iglesia",
+      "En el camino a la ciudad",
+      "En casa de unos estudiantes"
+     ],
+     "e": "«estando mi madre una noche en la aceña, preñada de mí, tomóle el parto y parióme allí».",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

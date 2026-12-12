@@ -1,0 +1,291 @@
+{
+ "id": "gutenberg_de",
+ "name": "Klassische Lesetexte (Project Gutenberg)",
+ "color": "0xFF0F766E",
+ "topics": [
+  {
+   "id": "gut_de",
+   "title": "Leseverstehen mit klassischen Texten: Kafka und Storm",
+   "minutes": 8,
+   "kaynak": "Gemeinfreie Erzählungen (Kafka, Storm); Texte von Project Gutenberg",
+   "summary": [
+    [
+     "Dieses Set",
+     "Originalauszüge aus Franz Kafkas „Die Verwandlung“ und Theodor Storms „Immensee“ mit eigenen Fragen zum Leseverstehen."
+    ],
+    [
+     "Detailfragen",
+     "Die Antwort steht im Text: Schlüsselwort suchen, ganzen Satz lesen."
+    ],
+    [
+     "Schlussfolgerungen",
+     "Wählen Sie die Antwort, die der Text stützt, nicht die, die nur plausibel klingt."
+    ],
+    [
+     "Satzbau",
+     "Lange Sätze: zuerst das konjugierte Verb und das Subjekt finden, dann die Nebensätze."
+    ],
+    [
+     "Wortschatz",
+     "Ältere Wörter wie „Spätherbstnachmittage“ (Dativ-e) oder „hinausfliegen“ (umgangssprachlich: entlassen werden) aus dem Kontext erschließen."
+    ]
+   ],
+   "mustKnow": [
+    "Erst die Frage, dann der Text.",
+    "Jede richtige Antwort lässt sich mit einer Textstelle belegen.",
+    "Falsche Optionen benutzen oft Wörter aus dem Text mit anderem Sinn.",
+    "In langen Sätzen zuerst Verb und Subjekt suchen."
+   ],
+   "haps": [
+    {
+     "f": "Was bedeutet „hinausfliegen“ umgangssprachlich?",
+     "b": "Entlassen werden, die Stelle verlieren.",
+     "id": "h_gut_de_1",
+     "hot": true
+    },
+    {
+     "f": "Wie beginnt „Die Verwandlung“?",
+     "b": "Gregor Samsa erwacht und ist in ein Ungeziefer verwandelt.",
+     "id": "h_gut_de_2",
+     "hot": true
+    },
+    {
+     "f": "Was ist eine Schlussfolgerungsfrage?",
+     "b": "Die Antwort steht nicht wörtlich im Text, wird aber von ihm gestützt.",
+     "id": "h_gut_de_3"
+    },
+    {
+     "f": "Wie prüft man eine Antwort?",
+     "b": "Man sucht die Textstelle, die sie beweist.",
+     "id": "h_gut_de_4"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAls Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum noch erhalten konnte. Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.\n\n»Was ist mit mir geschehen?« dachte er. Es war kein Traum. Sein Zimmer, ein richtiges, nur etwas zu kleines Menschenzimmer, lag ruhig zwischen den vier wohlbekannten Wänden. Über dem Tisch, auf dem eine auseinandergepackte Musterkollektion von Tuchwaren ausgebreitet war — Samsa war Reisender —, hing das Bild, das er vor kurzem aus einer illustrierten Zeitschrift ausgeschnitten und in einem hübschen, vergoldeten Rahmen untergebracht hatte. Es stellte eine Dame dar, die, mit einem Pelzhut und einer Pelzboa versehen, aufrecht dasaß und einen schweren Pelzmuff, in dem ihr ganzer Unterarm verschwunden war, dem Beschauer entgegenhob.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWas entdeckt Gregor Samsa, als er aufwacht?",
+     "o": [
+      "Er hat sich in ein riesiges Ungeziefer verwandelt.",
+      "Er hat verschlafen und den Zug verpasst.",
+      "Sein Zimmer ist leer geräumt.",
+      "Er ist in einem fremden Haus.",
+      "Er hat seine Stelle verloren."
+     ],
+     "a": 0,
+     "e": "Der erste Satz: Er fand sich „zu einem ungeheueren Ungeziefer verwandelt“.",
+     "l": 1,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAls Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum noch erhalten konnte. Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.\n\n»Was ist mit mir geschehen?« dachte er. Es war kein Traum. Sein Zimmer, ein richtiges, nur etwas zu kleines Menschenzimmer, lag ruhig zwischen den vier wohlbekannten Wänden. Über dem Tisch, auf dem eine auseinandergepackte Musterkollektion von Tuchwaren ausgebreitet war — Samsa war Reisender —, hing das Bild, das er vor kurzem aus einer illustrierten Zeitschrift ausgeschnitten und in einem hübschen, vergoldeten Rahmen untergebracht hatte. Es stellte eine Dame dar, die, mit einem Pelzhut und einer Pelzboa versehen, aufrecht dasaß und einen schweren Pelzmuff, in dem ihr ganzer Unterarm verschwunden war, dem Beschauer entgegenhob.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWie beschreibt der Text Gregors Beine?",
+     "o": [
+      "Viele, im Vergleich zum Körper sehr dünne Beine",
+      "Zwei kräftige, lange Beine",
+      "Kurze, dicke Beine",
+      "Beine aus Metall",
+      "Er hat keine Beine mehr"
+     ],
+     "a": 0,
+     "e": "„Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.“",
+     "l": 2,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAls Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum noch erhalten konnte. Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.\n\n»Was ist mit mir geschehen?« dachte er. Es war kein Traum. Sein Zimmer, ein richtiges, nur etwas zu kleines Menschenzimmer, lag ruhig zwischen den vier wohlbekannten Wänden. Über dem Tisch, auf dem eine auseinandergepackte Musterkollektion von Tuchwaren ausgebreitet war — Samsa war Reisender —, hing das Bild, das er vor kurzem aus einer illustrierten Zeitschrift ausgeschnitten und in einem hübschen, vergoldeten Rahmen untergebracht hatte. Es stellte eine Dame dar, die, mit einem Pelzhut und einer Pelzboa versehen, aufrecht dasaß und einen schweren Pelzmuff, in dem ihr ganzer Unterarm verschwunden war, dem Beschauer entgegenhob.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWas ist Gregor von Beruf?",
+     "o": [
+      "Reisender (Handelsvertreter für Tuchwaren)",
+      "Maler",
+      "Fotograf",
+      "Schneider",
+      "Zeitungsredakteur"
+     ],
+     "a": 0,
+     "e": "Auf dem Tisch liegt eine Musterkollektion von Tuchwaren, und es heißt: „Samsa war Reisender“.",
+     "l": 2,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAls Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt. Er lag auf seinem panzerartig harten Rücken und sah, wenn er den Kopf ein wenig hob, seinen gewölbten, braunen, von bogenförmigen Versteifungen geteilten Bauch, auf dessen Höhe sich die Bettdecke, zum gänzlichen Niedergleiten bereit, kaum noch erhalten konnte. Seine vielen, im Vergleich zu seinem sonstigen Umfang kläglich dünnen Beine flimmerten ihm hilflos vor den Augen.\n\n»Was ist mit mir geschehen?« dachte er. Es war kein Traum. Sein Zimmer, ein richtiges, nur etwas zu kleines Menschenzimmer, lag ruhig zwischen den vier wohlbekannten Wänden. Über dem Tisch, auf dem eine auseinandergepackte Musterkollektion von Tuchwaren ausgebreitet war — Samsa war Reisender —, hing das Bild, das er vor kurzem aus einer illustrierten Zeitschrift ausgeschnitten und in einem hübschen, vergoldeten Rahmen untergebracht hatte. Es stellte eine Dame dar, die, mit einem Pelzhut und einer Pelzboa versehen, aufrecht dasaß und einen schweren Pelzmuff, in dem ihr ganzer Unterarm verschwunden war, dem Beschauer entgegenhob.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWelche Bedeutung hat der Satz „Es war kein Traum.“ für die Erzählung?",
+     "o": [
+      "Das Unglaubliche wird als Wirklichkeit festgestellt.",
+      "Gregor wacht endlich richtig auf.",
+      "Der Erzähler beschreibt einen Albtraum.",
+      "Gregor erinnert sich an einen schönen Traum.",
+      "Die Geschichte ist nur ausgedacht."
+     ],
+     "a": 0,
+     "e": "Nach Gregors Frage „Was ist mit mir geschehen?“ stellt der Erzähler nüchtern fest, dass die Verwandlung real ist.",
+     "l": 3,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nGregors Blick richtete sich dann zum Fenster, und das trübe Wetter — man hörte Regentropfen auf das Fensterblech aufschlagen — machte ihn ganz melancholisch. »Wie wäre es, wenn ich noch ein wenig weiterschliefe und alle Narrheiten vergäße,« dachte er, aber das war gänzlich undurchführbar, denn er war gewöhnt, auf der rechten Seite zu schlafen, konnte sich aber in seinem gegenwärtigen Zustand nicht in diese Lage bringen. Mit welcher Kraft er sich auch auf die rechte Seite warf, immer wieder schaukelte er in die Rückenlage zurück. Er versuchte es wohl hundertmal, schloß die Augen, um die zappelnden Beine nicht sehen zu müssen, und ließ erst ab, als er in der Seite einen noch nie gefühlten, leichten, dumpfen Schmerz zu fühlen begann.\n\n»Ach Gott,« dachte er, »was für einen anstrengenden Beruf habe ich gewählt! Tag aus, Tag ein auf der Reise. Die geschäftlichen Aufregungen sind viel größer, als im eigentlichen Geschäft zu Hause, und außerdem ist mir noch diese Plage des Reisens auferlegt, die Sorgen um die Zuganschlüsse, das unregelmäßige, schlechte Essen, ein immer wechselnder, nie andauernder, nie herzlich werdender menschlicher Verkehr. Der Teufel soll das alles holen!« Er fühlte ein leichtes Jucken oben auf dem Bauch; schob sich auf dem Rücken langsam näher zum Bettpfosten, um den Kopf besser heben zu können; fand die juckende Stelle, die mit lauter kleinen weißen Pünktchen besetzt war, die er nicht zu beurteilen verstand; und wollte mit einem Bein die Stelle betasten, zog es aber gleich zurück, denn bei der Berührung umwehten ihn Kälteschauer.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWarum macht das Wetter Gregor melancholisch?",
+     "o": [
+      "Es ist trüb und es regnet.",
+      "Es ist zu heiß.",
+      "Es schneit stark.",
+      "Es ist ein Gewitter.",
+      "Die Sonne blendet ihn."
+     ],
+     "a": 0,
+     "e": "„das trübe Wetter -- man hörte Regentropfen auf das Fensterblech aufschlagen -- machte ihn ganz melancholisch“.",
+     "l": 1,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nGregors Blick richtete sich dann zum Fenster, und das trübe Wetter — man hörte Regentropfen auf das Fensterblech aufschlagen — machte ihn ganz melancholisch. »Wie wäre es, wenn ich noch ein wenig weiterschliefe und alle Narrheiten vergäße,« dachte er, aber das war gänzlich undurchführbar, denn er war gewöhnt, auf der rechten Seite zu schlafen, konnte sich aber in seinem gegenwärtigen Zustand nicht in diese Lage bringen. Mit welcher Kraft er sich auch auf die rechte Seite warf, immer wieder schaukelte er in die Rückenlage zurück. Er versuchte es wohl hundertmal, schloß die Augen, um die zappelnden Beine nicht sehen zu müssen, und ließ erst ab, als er in der Seite einen noch nie gefühlten, leichten, dumpfen Schmerz zu fühlen begann.\n\n»Ach Gott,« dachte er, »was für einen anstrengenden Beruf habe ich gewählt! Tag aus, Tag ein auf der Reise. Die geschäftlichen Aufregungen sind viel größer, als im eigentlichen Geschäft zu Hause, und außerdem ist mir noch diese Plage des Reisens auferlegt, die Sorgen um die Zuganschlüsse, das unregelmäßige, schlechte Essen, ein immer wechselnder, nie andauernder, nie herzlich werdender menschlicher Verkehr. Der Teufel soll das alles holen!« Er fühlte ein leichtes Jucken oben auf dem Bauch; schob sich auf dem Rücken langsam näher zum Bettpfosten, um den Kopf besser heben zu können; fand die juckende Stelle, die mit lauter kleinen weißen Pünktchen besetzt war, die er nicht zu beurteilen verstand; und wollte mit einem Bein die Stelle betasten, zog es aber gleich zurück, denn bei der Berührung umwehten ihn Kälteschauer.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWarum kann Gregor nicht weiterschlafen?",
+     "o": [
+      "Er kann sich nicht auf die rechte Seite drehen.",
+      "Der Wecker klingelt laut.",
+      "Seine Mutter klopft an die Tür.",
+      "Er hat Hunger.",
+      "Das Bett ist zu klein."
+     ],
+     "a": 0,
+     "e": "Er schläft gewöhnlich auf der rechten Seite, „konnte sich aber in seinem gegenwärtigen Zustand nicht in diese Lage bringen“.",
+     "l": 2,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nGregors Blick richtete sich dann zum Fenster, und das trübe Wetter — man hörte Regentropfen auf das Fensterblech aufschlagen — machte ihn ganz melancholisch. »Wie wäre es, wenn ich noch ein wenig weiterschliefe und alle Narrheiten vergäße,« dachte er, aber das war gänzlich undurchführbar, denn er war gewöhnt, auf der rechten Seite zu schlafen, konnte sich aber in seinem gegenwärtigen Zustand nicht in diese Lage bringen. Mit welcher Kraft er sich auch auf die rechte Seite warf, immer wieder schaukelte er in die Rückenlage zurück. Er versuchte es wohl hundertmal, schloß die Augen, um die zappelnden Beine nicht sehen zu müssen, und ließ erst ab, als er in der Seite einen noch nie gefühlten, leichten, dumpfen Schmerz zu fühlen begann.\n\n»Ach Gott,« dachte er, »was für einen anstrengenden Beruf habe ich gewählt! Tag aus, Tag ein auf der Reise. Die geschäftlichen Aufregungen sind viel größer, als im eigentlichen Geschäft zu Hause, und außerdem ist mir noch diese Plage des Reisens auferlegt, die Sorgen um die Zuganschlüsse, das unregelmäßige, schlechte Essen, ein immer wechselnder, nie andauernder, nie herzlich werdender menschlicher Verkehr. Der Teufel soll das alles holen!« Er fühlte ein leichtes Jucken oben auf dem Bauch; schob sich auf dem Rücken langsam näher zum Bettpfosten, um den Kopf besser heben zu können; fand die juckende Stelle, die mit lauter kleinen weißen Pünktchen besetzt war, die er nicht zu beurteilen verstand; und wollte mit einem Bein die Stelle betasten, zog es aber gleich zurück, denn bei der Berührung umwehten ihn Kälteschauer.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWas denkt Gregor über seinen Beruf?",
+     "o": [
+      "Er ist anstrengend: ständiges Reisen, schlechtes Essen und keine echten Freundschaften.",
+      "Er macht ihm großen Spaß.",
+      "Er ist gut bezahlt und ruhig.",
+      "Er will bald Chef werden.",
+      "Er arbeitet lieber im Büro zu Hause."
+     ],
+     "a": 0,
+     "e": "Er klagt über „die Sorgen um die Zuganschlüsse, das unregelmäßige, schlechte Essen“ und einen „nie herzlich werdenden menschlichen Verkehr“.",
+     "l": 2,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nGregors Blick richtete sich dann zum Fenster, und das trübe Wetter — man hörte Regentropfen auf das Fensterblech aufschlagen — machte ihn ganz melancholisch. »Wie wäre es, wenn ich noch ein wenig weiterschliefe und alle Narrheiten vergäße,« dachte er, aber das war gänzlich undurchführbar, denn er war gewöhnt, auf der rechten Seite zu schlafen, konnte sich aber in seinem gegenwärtigen Zustand nicht in diese Lage bringen. Mit welcher Kraft er sich auch auf die rechte Seite warf, immer wieder schaukelte er in die Rückenlage zurück. Er versuchte es wohl hundertmal, schloß die Augen, um die zappelnden Beine nicht sehen zu müssen, und ließ erst ab, als er in der Seite einen noch nie gefühlten, leichten, dumpfen Schmerz zu fühlen begann.\n\n»Ach Gott,« dachte er, »was für einen anstrengenden Beruf habe ich gewählt! Tag aus, Tag ein auf der Reise. Die geschäftlichen Aufregungen sind viel größer, als im eigentlichen Geschäft zu Hause, und außerdem ist mir noch diese Plage des Reisens auferlegt, die Sorgen um die Zuganschlüsse, das unregelmäßige, schlechte Essen, ein immer wechselnder, nie andauernder, nie herzlich werdender menschlicher Verkehr. Der Teufel soll das alles holen!« Er fühlte ein leichtes Jucken oben auf dem Bauch; schob sich auf dem Rücken langsam näher zum Bettpfosten, um den Kopf besser heben zu können; fand die juckende Stelle, die mit lauter kleinen weißen Pünktchen besetzt war, die er nicht zu beurteilen verstand; und wollte mit einem Bein die Stelle betasten, zog es aber gleich zurück, denn bei der Berührung umwehten ihn Kälteschauer.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWas zeigt Gregors Reaktion auf seine Lage?",
+     "o": [
+      "Er denkt mehr an seinen Beruf als an die Verwandlung.",
+      "Er ruft sofort einen Arzt.",
+      "Er ist glücklich über die Veränderung.",
+      "Er versucht, aus dem Fenster zu fliehen.",
+      "Er bittet seine Familie um Hilfe."
+     ],
+     "a": 0,
+     "e": "Statt über die Verwandlung zu erschrecken, klagt er über seinen anstrengenden Beruf; das ist das Absurde der Szene.",
+     "l": 3,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAn einem Spätherbstnachmittage ging ein alter wohlgekleideter Mann langsam die Straße hinab. Er schien von einem Spaziergange nach Hause zurückzukehren, denn seine Schnallenschuhe, die einer vorübergegangenen Mode angehörten, waren bestäubt. Den langen Rohrstock mit goldenem Knopf trug er unter dem Arm; mit seinen dunklen Augen, in welche sich die ganze verlorene Jugend gerettet zu haben schien, und welche eigentümlich von den schneeweißen Haaren abstachen, sah er ruhig umher oder in die Stadt hinab, welche im Abendsonnendufte vor ihm lag.\n\nEr schien fast ein Fremder, denn von den Vorübergehenden grüßten ihn nur wenige, obgleich mancher unwillkürlich in diese ernsten Augen zu sehen gezwungen wurde. Endlich stand er vor einem hohen Giebelhause still, sah noch einmal in die Stadt hinaus und trat dann in die Hausdiele. Bei dem Schall der Türglocke wurde drinnen in der Stube von einem Guckfenster, welches nach der Diele hinausging, der grüne Vorhang weggeschoben und das Gesicht einer alten Frau dahinter sichtbar. Der Mann winkte ihr mit seinem Rohrstock.\n\n— Theodor Storm, Immensee (1849)\n\nZu welcher Zeit spielt die Szene?",
+     "o": [
+      "An einem Nachmittag im Spätherbst",
+      "An einem Wintermorgen",
+      "Im Frühling am Abend",
+      "An einem Sommermittag",
+      "In der Nacht"
+     ],
+     "a": 0,
+     "e": "Der erste Satz: „An einem Spätherbstnachmittage“.",
+     "l": 1,
+     "k": "Theodor Storm, Immensee (1849), Der Alte; gemeinfrei; Project Gutenberg #6651"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAn einem Spätherbstnachmittage ging ein alter wohlgekleideter Mann langsam die Straße hinab. Er schien von einem Spaziergange nach Hause zurückzukehren, denn seine Schnallenschuhe, die einer vorübergegangenen Mode angehörten, waren bestäubt. Den langen Rohrstock mit goldenem Knopf trug er unter dem Arm; mit seinen dunklen Augen, in welche sich die ganze verlorene Jugend gerettet zu haben schien, und welche eigentümlich von den schneeweißen Haaren abstachen, sah er ruhig umher oder in die Stadt hinab, welche im Abendsonnendufte vor ihm lag.\n\nEr schien fast ein Fremder, denn von den Vorübergehenden grüßten ihn nur wenige, obgleich mancher unwillkürlich in diese ernsten Augen zu sehen gezwungen wurde. Endlich stand er vor einem hohen Giebelhause still, sah noch einmal in die Stadt hinaus und trat dann in die Hausdiele. Bei dem Schall der Türglocke wurde drinnen in der Stube von einem Guckfenster, welches nach der Diele hinausging, der grüne Vorhang weggeschoben und das Gesicht einer alten Frau dahinter sichtbar. Der Mann winkte ihr mit seinem Rohrstock.\n\n— Theodor Storm, Immensee (1849)\n\nWoran erkennt man, dass der Mann von einem Spaziergang kommt?",
+     "o": [
+      "Seine Schuhe sind staubig.",
+      "Er trägt einen Rucksack.",
+      "Er ist müde und schwitzt.",
+      "Er hat Blumen in der Hand.",
+      "Er erzählt es der Frau."
+     ],
+     "a": 0,
+     "e": "Er schien von einem Spaziergang zurückzukehren, „denn seine Schnallenschuhe ... waren bestäubt“.",
+     "l": 2,
+     "k": "Theodor Storm, Immensee (1849), Der Alte; gemeinfrei; Project Gutenberg #6651"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAn einem Spätherbstnachmittage ging ein alter wohlgekleideter Mann langsam die Straße hinab. Er schien von einem Spaziergange nach Hause zurückzukehren, denn seine Schnallenschuhe, die einer vorübergegangenen Mode angehörten, waren bestäubt. Den langen Rohrstock mit goldenem Knopf trug er unter dem Arm; mit seinen dunklen Augen, in welche sich die ganze verlorene Jugend gerettet zu haben schien, und welche eigentümlich von den schneeweißen Haaren abstachen, sah er ruhig umher oder in die Stadt hinab, welche im Abendsonnendufte vor ihm lag.\n\nEr schien fast ein Fremder, denn von den Vorübergehenden grüßten ihn nur wenige, obgleich mancher unwillkürlich in diese ernsten Augen zu sehen gezwungen wurde. Endlich stand er vor einem hohen Giebelhause still, sah noch einmal in die Stadt hinaus und trat dann in die Hausdiele. Bei dem Schall der Türglocke wurde drinnen in der Stube von einem Guckfenster, welches nach der Diele hinausging, der grüne Vorhang weggeschoben und das Gesicht einer alten Frau dahinter sichtbar. Der Mann winkte ihr mit seinem Rohrstock.\n\n— Theodor Storm, Immensee (1849)\n\nWas sagt der Text über die Augen des alten Mannes?",
+     "o": [
+      "In ihnen scheint seine verlorene Jugend weiterzuleben.",
+      "Sie sind müde und traurig.",
+      "Sie sind blau wie der Himmel.",
+      "Er sieht schlecht.",
+      "Sie sind geschlossen."
+     ],
+     "a": 0,
+     "e": "Seine dunklen Augen, „in welche sich die ganze verlorene Jugend gerettet zu haben schien“.",
+     "l": 3,
+     "k": "Theodor Storm, Immensee (1849), Der Alte; gemeinfrei; Project Gutenberg #6651"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nAn einem Spätherbstnachmittage ging ein alter wohlgekleideter Mann langsam die Straße hinab. Er schien von einem Spaziergange nach Hause zurückzukehren, denn seine Schnallenschuhe, die einer vorübergegangenen Mode angehörten, waren bestäubt. Den langen Rohrstock mit goldenem Knopf trug er unter dem Arm; mit seinen dunklen Augen, in welche sich die ganze verlorene Jugend gerettet zu haben schien, und welche eigentümlich von den schneeweißen Haaren abstachen, sah er ruhig umher oder in die Stadt hinab, welche im Abendsonnendufte vor ihm lag.\n\nEr schien fast ein Fremder, denn von den Vorübergehenden grüßten ihn nur wenige, obgleich mancher unwillkürlich in diese ernsten Augen zu sehen gezwungen wurde. Endlich stand er vor einem hohen Giebelhause still, sah noch einmal in die Stadt hinaus und trat dann in die Hausdiele. Bei dem Schall der Türglocke wurde drinnen in der Stube von einem Guckfenster, welches nach der Diele hinausging, der grüne Vorhang weggeschoben und das Gesicht einer alten Frau dahinter sichtbar. Der Mann winkte ihr mit seinem Rohrstock.\n\n— Theodor Storm, Immensee (1849)\n\nWarum wirkt der Mann „fast ein Fremder“?",
+     "o": [
+      "Nur wenige Vorübergehende grüßen ihn.",
+      "Er spricht eine andere Sprache.",
+      "Er kommt aus einem anderen Land.",
+      "Er trägt fremde Kleidung.",
+      "Niemand kennt sein Haus."
+     ],
+     "a": 0,
+     "e": "„Er schien fast ein Fremder, denn von den Vorübergehenden grüßten ihn nur wenige“.",
+     "l": 2,
+     "k": "Theodor Storm, Immensee (1849), Der Alte; gemeinfrei; Project Gutenberg #6651"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nEr glitt wieder in seine frühere Lage zurück. »Dies frühzeitige Aufstehen«, dachte er, »macht einen ganz blödsinnig. Der Mensch muß seinen Schlaf haben. Andere Reisende leben wie Haremsfrauen. Wenn ich zum Beispiel im Laufe des Vormittags ins Gasthaus zurückgehe, um die erlangten Aufträge zu überschreiben, sitzen diese Herren erst beim Frühstück. Das sollte ich bei meinem Chef versuchen; ich würde auf der Stelle hinausfliegen.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWas meint Gregor mit „Dies frühzeitige Aufstehen macht einen ganz blödsinnig“?",
+     "o": [
+      "Das frühe Aufstehen macht ihn müde und dumm.",
+      "Er steht gern früh auf.",
+      "Er hat heute zu lange geschlafen.",
+      "Er möchte früher ins Bett gehen.",
+      "Er hält andere Menschen für dumm."
+     ],
+     "a": 0,
+     "e": "Er klagt, dass das frühe Aufstehen ihn „ganz blödsinnig“ macht; „Der Mensch muß seinen Schlaf haben.“",
+     "l": 2,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nEr glitt wieder in seine frühere Lage zurück. »Dies frühzeitige Aufstehen«, dachte er, »macht einen ganz blödsinnig. Der Mensch muß seinen Schlaf haben. Andere Reisende leben wie Haremsfrauen. Wenn ich zum Beispiel im Laufe des Vormittags ins Gasthaus zurückgehe, um die erlangten Aufträge zu überschreiben, sitzen diese Herren erst beim Frühstück. Das sollte ich bei meinem Chef versuchen; ich würde auf der Stelle hinausfliegen.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWas tun die anderen Reisenden laut Gregor am Vormittag?",
+     "o": [
+      "Sie sitzen noch beim Frühstück.",
+      "Sie arbeiten im Büro.",
+      "Sie sind schon unterwegs.",
+      "Sie schreiben Briefe an den Chef.",
+      "Sie schlafen im Zug."
+     ],
+     "a": 0,
+     "e": "„sitzen diese Herren erst beim Frühstück“.",
+     "l": 1,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nEr glitt wieder in seine frühere Lage zurück. »Dies frühzeitige Aufstehen«, dachte er, »macht einen ganz blödsinnig. Der Mensch muß seinen Schlaf haben. Andere Reisende leben wie Haremsfrauen. Wenn ich zum Beispiel im Laufe des Vormittags ins Gasthaus zurückgehe, um die erlangten Aufträge zu überschreiben, sitzen diese Herren erst beim Frühstück. Das sollte ich bei meinem Chef versuchen; ich würde auf der Stelle hinausfliegen.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWas würde passieren, wenn Gregor sich wie die anderen verhielte?",
+     "o": [
+      "Er würde sofort entlassen werden.",
+      "Er bekäme mehr Geld.",
+      "Er würde befördert.",
+      "Sein Chef würde ihn loben.",
+      "Er müsste mehr reisen."
+     ],
+     "a": 0,
+     "e": "„Das sollte ich bei meinem Chef versuchen; ich würde auf der Stelle hinausfliegen.“ (hinausfliegen = entlassen werden)",
+     "l": 2,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    },
+    {
+     "q": "Lesen Sie den Text und beantworten Sie die Frage.\n\nEr glitt wieder in seine frühere Lage zurück. »Dies frühzeitige Aufstehen«, dachte er, »macht einen ganz blödsinnig. Der Mensch muß seinen Schlaf haben. Andere Reisende leben wie Haremsfrauen. Wenn ich zum Beispiel im Laufe des Vormittags ins Gasthaus zurückgehe, um die erlangten Aufträge zu überschreiben, sitzen diese Herren erst beim Frühstück. Das sollte ich bei meinem Chef versuchen; ich würde auf der Stelle hinausfliegen.\n\n— Franz Kafka, Die Verwandlung (1915)\n\nWelches Bild nutzt Gregor für das bequeme Leben der anderen Reisenden?",
+     "o": [
+      "Sie leben wie Haremsfrauen.",
+      "Sie leben wie Könige.",
+      "Sie leben wie Kinder.",
+      "Sie leben wie Soldaten.",
+      "Sie leben wie Bauern."
+     ],
+     "a": 0,
+     "e": "„Andere Reisende leben wie Haremsfrauen.“",
+     "l": 3,
+     "k": "Franz Kafka, Die Verwandlung (1915), Kapitel I; gemeinfrei; Project Gutenberg #22367"
+    }
+   ]
+  }
+ ]
+}
