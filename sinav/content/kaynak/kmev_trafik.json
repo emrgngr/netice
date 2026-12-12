@@ -1,0 +1,575 @@
+{
+ "id": "kmev_trafik",
+ "name": "Kolluk Mevzuatı: Trafik",
+ "color": "0xFF854D0E",
+ "topics": [
+  {
+   "id": "km_ktk",
+   "title": "Karayolları Trafik Kanunu (2918)",
+   "minutes": 12,
+   "kaynak": "2918 sayılı Karayolları Trafik Kanunu (RG 18.10.1983/18195; 7574 sayılı Kanunla 2026 değişiklikleri işlenmiş)",
+   "summary": [
+    [
+     "Görevli kuruluşlar ve trafik zabıtası (m. 5–6, 83, 114)",
+     "Araç, belge ve sürücü denetimi, duran ve akan trafiğin düzenlenmesi, kaza tespit tutanağı, trafik suçu tutanağı, tescil ve sürücü belgesi işleri İçişleri Bakanlığının görevidir. Trafik zabıtası görevi sırasında acil ve zorunlu hâllerde genel zabıta görevi de yapabilir; mülki amirler emniyet ve asayiş bakımından zorunlu hâller dışında trafik zabıtasına genel zabıta görevi veremez. Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde genel zabıta (polis, jandarma) trafiği düzenler ve trafik suçlarına el koyar. Kazaya adli yönden mahallî genel zabıta, kaza tespit tutanağı için trafik zabıtası el koyar. Tutanakları yetki sınırları içinde EGM ve JGK personeli ile Ulaştırma ve Karayolları birimlerinin yetkili personeli düzenler; tutanağa açık kimlik yerine personel tanıtım numarası yazılır."
+    ],
+    [
+     "Sürücü belgesi (m. 36–41)",
+     "Motorlu aracı sürücü belgesi olmadan sürmek ve sürdürmek yasaktır. Belgesiz sürene 40.000 TL; belgesi geçici geri alınmış veya iptal edilmişken sürene 200.000 TL idari para cezası; sürmesine izin veren işletene 40.000 TL verilir. Bisiklet için 11, elektrikli bisiklet ve elektrikli skuter için 15, motorsuz taşıt ve hayvan sürücüleri için 13 yaşını bitirmiş olmak gerekir. Sürücü adayında yaş, en az ilkokul eğitimi, sağlık şartı, kurs ve sınav başarısı ve TCK m. 188, 190, 191 ile bazı kaçakçılık ve silah suçlarından mahkûmiyet olmaması aranır."
+    ],
+    [
+     "Kurallara uyma sırası, alkol ve hız (m. 47–51)",
+     "Yol kullananlar sırasıyla trafik zabıtasının işaretlerine, trafik ışıklarına, levha ve yer işaretlerine ve diğer kurallara uyar. Dur ikazına uymayıp kaçana 200.000 TL ceza, sürücü belgesi ve araç 60 gün. Hususi otomobilde 0,50, diğer araçlarda 0,20 promilin üzerinde alkollü araç kullanmaya ilk defada 25.000 TL ve belge 6 ay; beş yıl içinde ikinci defada 50.000 TL ve 2 yıl; üçüncü ve sonrasında 150.000 TL ve 5 yıl. 1,00 promilin üzerinde ayrıca TCK m. 179/3 uygulanır. Uyuşturucu alan sürücüye 150.000 TL ve belge iptali; ölçüm yaptırmayana 150.000 TL ve 5 yıl geri alma. Kazaya karışan sürücünün muayenesi zorunludur. Hız ihlalinde cezalar kademelidir; yerleşim yerinde 46 km/s üzeri, dışında 51 km/s üzeri aşımda belge 30, 60, 90 gün geri alınır. Radar tespit cihazı bulundurmak yasaktır."
+    ],
+    [
+     "Geçiş üstünlüğü ve kazalar (m. 71, 81–84)",
+     "Geçiş üstünlüğü sırası: cankurtaran, itfaiye ve orman yangını araçları, hükümlü veya sanığı takip eden ya da acele olay yerine giden zabıta araçları, trafik görevlileri, afet araçları, üst makam araçları. Hak duyulur ve görünür işaret verilerek kullanılır; zorunluluk yokken kullanan sürücüye 46.000 TL ceza verilir. Kazaya karışanlar durur, tedbir alır, kaza yerini değiştirmez, kimlik ve belgelerini gösterir, kazayı bildirir ve izinsiz ayrılmaz. Yalnız maddi hasarlı kazada taraflar yazılı anlaşarak ayrılabilir. Ölümlü veya yaralanmalı kazada izinsiz ayrılana 1–3 yıl hapis ve 2 yıl belge geri alma. Kırmızı ışıkta geçme, arkadan çarpma, geçme yasağında geçme, şeride tecavüz, kavşakta geçiş önceliğine uymama gibi hâllerde sürücü asli kusurludur."
+    ],
+    [
+     "Yaptırımların uygulanması ve ceza puanı (m. 112–118)",
+     "Sürücü belgesinin geri alınması ve iptaline kural olarak sulh ceza mahkemesi karar verir; hız ihlali ve 100 ceza puanı nedeniyle geri almaya trafik görevlileri yetkilidir. Para cezası tebliğden itibaren bir ay içinde ödenir; ödenmezse her ay %5 gecikme uygulanır, toplam cezanın iki katını geçemez. Tutanağı düzenleyen personel tahsilat yapamaz. Sürücüsü tespit edilemeyen araca plakaya göre tutanak düzenlenir. Bir yıl içinde 100 ceza puanını dolduranın belgesi 2 ay geri alınır ve eğitime tabi tutulur; aynı yıl ikinci defada 4 ay ve psiko-teknik değerlendirme; üçüncü defada belge süresiz iptal edilir. Ölümlü kazaya asli kusurla sebep olanın belgesi 1 yıl geri alınır."
+    ]
+   ],
+   "mustKnow": [
+    "Trafik zabıtasına mülki amir ancak emniyet-asayiş zorunluluğunda genel zabıta görevi verebilir (m. 6).",
+    "Trafik zabıtası olmayan yerde genel zabıta trafiği düzenler ve suçlara el koyar (m. 6).",
+    "Kaza: adli yönden genel zabıta; kaza tespit tutanağı trafik zabıtası (m. 83).",
+    "Uyma sırası: zabıta işareti → ışıklar → levha ve yer işaretleri → diğer kurallar (m. 47).",
+    "Dur ikazına uymayıp kaçma: 200.000 TL; belge ve araç 60 gün (m. 47).",
+    "Alkol sınırı: hususi otomobil 0,50; diğer araçlar 0,20 promil; ilk ihlal 6 ay (m. 48).",
+    "1,00 promil üzeri: ayrıca TCK m. 179/3 (m. 48).",
+    "Uyuşturucu: 150.000 TL + belge iptali; ölçüm yaptırmamak: 150.000 TL + 5 yıl (m. 48).",
+    "Geçiş üstünlüğü sırası: cankurtaran → itfaiye → zabıta → trafik görevlisi → afet → üst makam (m. 71).",
+    "Ölümlü/yaralanmalı kazada izinsiz ayrılma: 1–3 yıl hapis + belge 2 yıl (m. 81).",
+    "Asli kusur: kırmızı ışık, arkadan çarpma, geçme yasağı, şerit tecavüzü, kavşak önceliği (m. 84).",
+    "Para cezası 1 ay içinde; aylık %5; en çok cezanın iki katı (m. 115).",
+    "100 ceza puanı: 2 ay; ikinci 4 ay; üçüncü süresiz iptal (m. 118).",
+    "Ölümlü kazada asli kusurlu sürücünün belgesi 1 yıl geri alınır (m. 118)."
+   ],
+   "haps": [
+    {
+     "f": "0,50 / 0,20",
+     "b": "Alkol sınırı hususi otomobilde 0,50, diğer araçlarda 0,20 promil.",
+     "hot": true
+    },
+    {
+     "f": "6 ay – 2 yıl – 5 yıl",
+     "b": "Alkollü sürüşte belge geri alma: ilk 6 ay, beş yıl içinde ikinci 2 yıl, sonrakiler 5’er yıl.",
+     "hot": true
+    },
+    {
+     "f": "100 puan",
+     "b": "Bir yılda 100 ceza puanı: 2 ay; ikinci kez 4 ay; üçüncü kez süresiz iptal.",
+     "hot": true
+    },
+    {
+     "f": "Önce zabıta",
+     "b": "Uyma sırası: zabıta → ışık → levha → diğer kurallar.",
+     "hot": true
+    },
+    {
+     "f": "1–3 yıl",
+     "b": "Ölümlü veya yaralanmalı kazada izinsiz kaçan sürücüye hapis.",
+     "hot": false
+    },
+    {
+     "f": "Asli kusur 12",
+     "b": "Kırmızı ışık, arkadan çarpma, şerit tecavüzü gibi 12 hâl asli kusurdur.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "2918 sayılı Kanun’a göre mülki idare amirleri trafik zabıtasına hangi durumda genel zabıta görevi verebilir?",
+     "o": [
+      "Hiçbir durumda veremez",
+      "Emniyet ve asayiş bakımından zorunlu görülen hâllerde",
+      "Bayram ve tatillerde",
+      "Vali onayı bulunan her durumda",
+      "Trafik yoğunluğu olmadığında"
+     ],
+     "a": 1,
+     "e": "2918 m. 6/a: Mülki idare amirlerince emniyet ve asayiş bakımından zorunlu görülen hâller dışında trafik zabıtasına genel zabıta görevi verilemez.",
+     "l": 2,
+     "k": "2918 m. 6"
+    },
+    {
+     "q": "Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde trafiği düzenleme ve trafik suçlarına el koyma görevi kime aittir?",
+     "o": [
+      "Belediye zabıtasına",
+      "Özel güvenliğe",
+      "Sorumluluk bölgesine göre genel zabıtaya",
+      "Karayolları Genel Müdürlüğüne",
+      "Muhtarlığa"
+     ],
+     "a": 2,
+     "e": "2918 m. 6/b: Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde sorumluluk bölgesine göre genel zabıta trafiği düzenlemeye ve trafik suçlarına el koymaya görevli ve yetkilidir.",
+     "l": 1,
+     "k": "2918 m. 6"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre karayollarından faydalananların uymak zorunda olduğu sıralamada ilk sırada ne vardır?",
+     "o": [
+      "Trafik ışıkları",
+      "Trafik işaret levhaları",
+      "Yer işaretlemeleri",
+      "Trafik zabıtasının uyarı ve işaretleri",
+      "Yönetmelikteki diğer kurallar"
+     ],
+     "a": 3,
+     "e": "2918 m. 47/1: Sıralama trafik zabıtası veya yetkili kişilerin uyarı ve işaretleri, trafik ışıkları, levha-cihaz-yer işaretlemeleri ve diğer kurallardır.",
+     "l": 1,
+     "k": "2918 m. 47"
+    },
+    {
+     "q": "Denetimde zabıtanın dur ikazına uymayarak kaçan sürücü hakkında 2918 sayılı Kanun’a göre hangi yaptırım uygulanır?",
+     "o": [
+      "Yalnız uyarı",
+      "200.000 TL idari para cezası; sürücü belgesi ve araç 60 gün",
+      "5.000 TL ceza",
+      "Belge 6 ay geri alınır",
+      "Aracı müsadere edilir"
+     ],
+     "a": 1,
+     "e": "2918 m. 47 (7574 sayılı Kanunla eklenen fıkra): Dur ikazına uymayarak kaçanlara 200.000 TL idari para cezası uygulanır, sürücü belgesi 60 gün geri alınır ve araç 60 gün trafikten menedilir.",
+     "l": 2,
+     "k": "2918 m. 47"
+    },
+    {
+     "q": "Sürücü belgesi olmadan motorlu araç kullanan kişiye 2918 sayılı Kanun’a göre kaç TL idari para cezası verilir?",
+     "o": [
+      "5.000",
+      "20.000",
+      "40.000",
+      "100.000",
+      "200.000"
+     ],
+     "a": 2,
+     "e": "2918 m. 36/3-a: Sürücü belgesi sahibi olmadan motorlu araç kullananlara 40.000 TL idari para cezası verilir; sürmesine izin veren işletene de 40.000 TL verilir.",
+     "l": 2,
+     "k": "2918 m. 36"
+    },
+    {
+     "q": "Sürücü belgesi geçici olarak geri alınmışken motorlu araç kullanan kişiye kaç TL idari para cezası verilir?",
+     "o": [
+      "25.000",
+      "40.000",
+      "100.000",
+      "150.000",
+      "200.000"
+     ],
+     "a": 4,
+     "e": "2918 m. 36/3-b: Sürücü belgesi geçici olarak ya da tedbiren geri alındığı hâlde motorlu araç kullananlara 200.000 TL idari para cezası verilir.",
+     "l": 2,
+     "k": "2918 m. 36"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre elektrikli skuter kullanacak kişinin en az kaç yaşını bitirmiş olması gerekir?",
+     "o": [
+      "11",
+      "13",
+      "15",
+      "16",
+      "18"
+     ],
+     "a": 2,
+     "e": "2918 m. 37: Elektrikli bisiklet ve elektrikli skuter kullananların 15 yaşını bitirmiş olması zorunludur. Bisiklette sınır 11; motorsuz taşıt ve hayvan sürücülerinde 13 yaştır.",
+     "l": 2,
+     "k": "2918 m. 37"
+    },
+    {
+     "q": "Hususi otomobil sürücüleri için alkollü araç kullanma yasağında esas alınan promil sınırı nedir?",
+     "o": [
+      "0,00",
+      "0,20",
+      "0,50",
+      "1,00",
+      "1,50"
+     ],
+     "a": 2,
+     "e": "2918 m. 48/5: 0,50 promilin üzerinde alkollü olarak araç kullananlara ceza verilir; hususi otomobil dışındaki araçlarda alt sınır 0,20 promildir.",
+     "l": 1,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Hususi otomobil dışındaki araç sürücüleri için alkol sınırı kaç promildir?",
+     "o": [
+      "0,00",
+      "0,20",
+      "0,50",
+      "0,80",
+      "1,00"
+     ],
+     "a": 1,
+     "e": "2918 m. 48/5: Hususi otomobil dışındaki araçları alkollü kullanan sürücüler bakımından promil alt sınırı 0,21 olarak uygulanır; yani 0,20 promilin üzeri yasaktır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "İlk defa 0,50 promilin üzerinde alkollü otomobil kullanan sürücünün sürücü belgesi kaç ay geri alınır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "12"
+     ],
+     "a": 3,
+     "e": "2918 m. 48/5: 0,50 promilin üzerinde alkollü araç kullanan sürücülere 25.000 TL idari para cezası verilir ve sürücü belgesi 6 ay süreyle geri alınır.",
+     "l": 1,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Beş yıl içinde ikinci defa alkollü araç kullandığı tespit edilen sürücünün belgesi ne kadar süreyle geri alınır?",
+     "o": [
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "5 yıl",
+      "Süresiz"
+     ],
+     "a": 2,
+     "e": "2918 m. 48/5: İkinci defasında 50.000 TL idari para cezası verilir ve sürücü belgesi 2 yıl süreyle geri alınır; üç ve fazlasında 150.000 TL ve her seferinde 5 yıl.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Kaç promilin üzerinde alkollü olduğu tespit edilen sürücü hakkında ayrıca TCK m. 179/3 hükümleri uygulanır?",
+     "o": [
+      "0,20",
+      "0,50",
+      "0,80",
+      "1,00",
+      "1,50"
+     ],
+     "a": 3,
+     "e": "2918 m. 48/6: 1,00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca TCK m. 179/3 (trafik güvenliğini tehlikeye sokma) uygulanır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Uyuşturucu veya uyarıcı madde aldığı tespit edilen sürücü hakkında 2918 sayılı Kanun’a göre ne yapılır?",
+     "o": [
+      "Belge 6 ay geri alınır",
+      "150.000 TL idari para cezası verilir ve sürücü belgesi iptal edilir",
+      "Yalnız uyarılır",
+      "Belge 30 gün geri alınır",
+      "Yalnız adli işlem yapılır"
+     ],
+     "a": 1,
+     "e": "2918 m. 48/8: Uyuşturucu veya uyarıcı madde aldığı tespit edilen sürücülere 150.000 TL idari para cezası uygulanır ve sürücü belgesi iptal edilir; ayrıca TCK hükümleri uygulanır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Kolluğun alkol veya uyuşturucu ölçümünü yaptırmayan sürücü hakkında hangi yaptırım uygulanır?",
+     "o": [
+      "Uyarı verilir",
+      "25.000 TL ve belge 6 ay",
+      "150.000 TL ve belge 5 yıl geri alınır",
+      "Belge iptal edilir, para cezası yoktur",
+      "Yalnız aracı bağlanır"
+     ],
+     "a": 2,
+     "e": "2918 m. 48/9: Ölçüm yaptırmayan sürücülere 150.000 TL idari para cezası verilir ve sürücü belgesi 5 yıl süreyle geri alınır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Yaralanmalı bir trafik kazasına karışan sürücü teknik cihazla ölçüme itiraz ederse ne yapılır?",
+     "o": [
+      "Ölçüm yapılmaz",
+      "Sürücü en yakın adli tıp kurumuna, adli tabipliğe veya sağlık kuruluşuna götürülerek kan, tükürük veya idrar örneği alınır",
+      "Sürücü serbest bırakılır",
+      "Yalnız tutanak tutulur",
+      "Sürücüden yazılı beyan alınır"
+     ],
+     "a": 1,
+     "e": "2918 m. 48/3: Yaralanmalı veya ölümlü kazaya karışanların muayenesi zorunludur; cihaz ölçümüne itiraz eden sürücüler en yakın adli tıp kurumuna, adli tabipliğe veya sağlık kuruluşuna götürülerek örnek alınır (CMK m. 75 uygulanır).",
+     "l": 3,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Yerleşim yeri içinde hız sınırını kaç km/s aşan sürücünün sürücü belgesi ilk olarak 30 gün geri alınır?",
+     "o": [
+      "21–25",
+      "26–35",
+      "36–45",
+      "46–55",
+      "66 ve üzeri"
+     ],
+     "a": 3,
+     "e": "2918 m. 51 (2026 değişikliği): Yerleşim yeri içinde 46–55 km/s aşanların belgesi 30 gün, 56–65 km/s aşanların 60 gün, 66 km/s ve fazlası aşanların 90 gün geri alınır.",
+     "l": 3,
+     "k": "2918 m. 51"
+    },
+    {
+     "q": "Hız tespit cihazlarının yerini tespit eden veya sürücüyü uyaran cihazlar hakkında 2918 sayılı Kanun ne öngörür?",
+     "o": [
+      "Serbesttir",
+      "İmali, ithali ve araçlarda bulundurulması yasaktır",
+      "Yalnız ticari araçlarda yasaktır",
+      "Belediye izniyle kullanılabilir",
+      "Yalnız otoyolda yasaktır"
+     ],
+     "a": 1,
+     "e": "2918 m. 51: Hız ölçen cihazların yerini tespit veya sürücüyü ikaz eden cihazların imali, ithali ve araçlarda bulundurulması yasaktır; cihazlara mülki amir el koyar.",
+     "l": 2,
+     "k": "2918 m. 51"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre geçiş üstünlüğüne sahip araçlar arasında öncelik sırası hangisinde doğru verilmiştir?",
+     "o": [
+      "İtfaiye – cankurtaran – zabıta",
+      "Cankurtaran – itfaiye – zabıta",
+      "Zabıta – cankurtaran – itfaiye",
+      "Üst makam araçları – cankurtaran – itfaiye",
+      "Afet araçları – zabıta – itfaiye"
+     ],
+     "a": 1,
+     "e": "2918 m. 71: Sıra; cankurtaran ve acil hasta taşıyan araçlar, itfaiye ve orman yangını araçları, hükümlü/sanık takip eden veya acele olay yerine giden zabıta araçları, trafik görevlileri, afet araçları, üst makam araçları şeklindedir.",
+     "l": 2,
+     "k": "2918 m. 71"
+    },
+    {
+     "q": "Zorunluluk olmadığı hâlde geçiş üstünlüğü hakkını kullanan sürücüye kaç TL idari para cezası uygulanır?",
+     "o": [
+      "5.000",
+      "10.000",
+      "25.000",
+      "46.000",
+      "100.000"
+     ],
+     "a": 3,
+     "e": "2918 m. 71: Zorunluluk olmadığı hâlde geçiş üstünlüğü hakkını kullanan sürücülere 46.000 TL idari para cezası uygulanır.",
+     "l": 3,
+     "k": "2918 m. 71"
+    },
+    {
+     "q": "Seyir hâlinde cep telefonu kullanan sürücüye ilk ihlalde kaç TL idari para cezası uygulanır?",
+     "o": [
+      "1.000",
+      "2.500",
+      "5.000",
+      "10.000",
+      "21.000"
+     ],
+     "a": 2,
+     "e": "2918 m. 73/2 (2026 değişikliği): Seyir hâlinde cep ve araç telefonu ile benzer cihazları kullanan sürücülere 5.000 TL idari para cezası uygulanır.",
+     "l": 2,
+     "k": "2918 m. 73"
+    },
+    {
+     "q": "Emniyet kemeri takmayan sürücüye veya yolcuya kaç TL idari para cezası uygulanır?",
+     "o": [
+      "1.000",
+      "2.500",
+      "5.000",
+      "10.000",
+      "25.000"
+     ],
+     "a": 1,
+     "e": "2918 m. 78 (2026 değişikliği): Emniyet kemeri kuralını ihlal eden sürücülere/yolculara 2.500 TL idari para cezası uygulanır; sürücü bir yılda dört ve daha fazla ihlal ederse belgesi her seferinde 30 gün geri alınır.",
+     "l": 2,
+     "k": "2918 m. 78"
+    },
+    {
+     "q": "Ölümlü veya yaralanmalı trafik kazasında zabıtanın iznini almadan zaruret dışında olay yerinden ayrılan sürücüye hangi ceza verilir?",
+     "o": [
+      "Yalnız idari para cezası",
+      "3 aydan 1 yıla kadar hapis",
+      "1 yıldan 3 yıla kadar hapis",
+      "2 yıldan 5 yıla kadar hapis",
+      "Uyarı"
+     ],
+     "a": 2,
+     "e": "2918 m. 81/3 (2026 değişikliği): Bu sürücülere 1 yıldan 3 yıla kadar hapis cezası verilir ve sürücü belgesi 2 yıl süreyle geri alınır.",
+     "l": 2,
+     "k": "2918 m. 81"
+    },
+    {
+     "q": "Yalnız maddi hasarlı bir trafik kazasında taraflar kaza yerinden nasıl ayrılabilir?",
+     "o": [
+      "Hiçbir şekilde ayrılamaz",
+      "Zabıtanın gelmesine gerek görmezlerse bunu aralarında yazılı olarak saptayarak ayrılabilirler",
+      "Sigorta şirketi izin verirse",
+      "Yalnız gündüz saatlerinde",
+      "Muhtar onayıyla"
+     ],
+     "a": 1,
+     "e": "2918 m. 81/2: Yalnız maddi hasarlı kazalarda kazaya dahil kişilerin tümü yetkili kişinin gelmesine lüzum görmezlerse bunu aralarında yazılı olarak saptayarak kaza yerinden ayrılabilirler.",
+     "l": 1,
+     "k": "2918 m. 81"
+    },
+    {
+     "q": "Trafik kazalarına adli yönden hangi birim el koyar?",
+     "o": [
+      "Trafik zabıtası",
+      "Mahallî genel zabıta",
+      "Karayolları Genel Müdürlüğü",
+      "Sigorta şirketi",
+      "Belediye zabıtası"
+     ],
+     "a": 1,
+     "e": "2918 m. 83: Trafik kazalarına adli yönden gereği yapılmak üzere mahallî genel zabıtaca, kaza tespit tutanağı düzenlemek üzere trafik zabıtasınca el konulur.",
+     "l": 2,
+     "k": "2918 m. 83"
+    },
+    {
+     "q": "Trafik zabıtasının bulunmadığı bir karayolunda meydana gelen kazada trafik kaza tespit tutanağını kim düzenler?",
+     "o": [
+      "Sürücüler",
+      "Mahallî genel zabıta",
+      "Cumhuriyet savcısı",
+      "Belediye",
+      "Sigorta eksperi"
+     ],
+     "a": 1,
+     "e": "2918 m. 83/2: Trafik zabıtasının görevli olmadığı veya bulunmadığı yerlerde tutanak mahallî genel zabıtaca düzenlenir ve bir örneği trafik zabıtasına gönderilir.",
+     "l": 2,
+     "k": "2918 m. 83"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 2918 sayılı Kanun’a göre sürücüyü asli kusurlu sayan hâllerden biri değildir?",
+     "o": [
+      "Kırmızı ışıkta geçme",
+      "Arkadan çarpma",
+      "Şeride tecavüz etme",
+      "Kavşaklarda geçiş önceliğine uymama",
+      "Gece farların kısa huzmeye alınmaması"
+     ],
+     "a": 4,
+     "e": "2918 m. 84 asli kusur hâllerini sayar: kırmızı ışık, taşıt giremez yola girme, karşı şeride girme, arkadan çarpma, geçme yasağında geçme, yanlış doğrultu değiştirme, şeride tecavüz, kavşak ve dar yolda önceliğe uymama, manevra kuralları, yol dışında park ve park hâlindeki araca çarpma. Far kullanımı bunlardan değildir.",
+     "l": 2,
+     "k": "2918 m. 84"
+    },
+    {
+     "q": "Trafik suçu tutanaklarını kimler düzenler?",
+     "o": [
+      "Yalnız Emniyet Genel Müdürlüğü personeli",
+      "Yetki sınırları içinde EGM ve JGK personeli ile Ulaştırma ve Karayolları birimlerinin yetkili personeli",
+      "Belediye zabıtası",
+      "Sulh ceza hâkimi",
+      "Muhtarlar"
+     ],
+     "a": 1,
+     "e": "2918 m. 114/1: Trafik suçlarını işleyenler hakkında yetki sınırları içinde EGM ve JGK personeli ile Ulaştırma ve Altyapı Bakanlığının ve Karayolları Genel Müdürlüğünün yetkili personelince tutanak düzenlenir.",
+     "l": 2,
+     "k": "2918 m. 114"
+    },
+    {
+     "q": "Trafik idari para cezası karar tutanaklarına, düzenleyen personelin açık kimliği yerine ne yazılır?",
+     "o": [
+      "Sicil numarası",
+      "Personel tanıtım numarası",
+      "T.C. kimlik numarası",
+      "Rütbesi",
+      "Hiçbir bilgi yazılmaz"
+     ],
+     "a": 1,
+     "e": "2918 m. 114 (2026 eki): Tutanaklara görevli ve yetkili personelin açık kimliği yerine personel tanıtım numarası yazılır.",
+     "l": 2,
+     "k": "2918 m. 114"
+    },
+    {
+     "q": "Trafik idari para cezası tebliğden itibaren ne kadar sürede ödenmelidir?",
+     "o": [
+      "15 gün",
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay"
+     ],
+     "a": 1,
+     "e": "2918 m. 115/1: Ödeme derhâl yapılmazsa para cezası tutanağın tebliğ tarihinden itibaren bir ay içinde ödenir; ödenmezse her ay %5 faiz uygulanır, tutar cezanın iki katını geçemez.",
+     "l": 1,
+     "k": "2918 m. 115"
+    },
+    {
+     "q": "Trafik idari para cezası karar tutanağı düzenleyen personel hakkında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Cezayı nakden tahsil eder",
+      "Trafik idari para cezası tahsilatı yapamaz",
+      "Cezayı yarıya indirebilir",
+      "Cezayı erteleyebilir",
+      "Kredi kartıyla tahsil etmek zorundadır"
+     ],
+     "a": 1,
+     "e": "2918 m. 115: Tutanak düzenlemeyle yetkilendirilen personel tarafından trafik idari para cezası tahsilatı yapılamaz.",
+     "l": 2,
+     "k": "2918 m. 115"
+    },
+    {
+     "q": "Yasak yere park etmiş ve sürücüsü tespit edilemeyen araç hakkında nasıl işlem yapılır?",
+     "o": [
+      "İşlem yapılmaz",
+      "Tescil plakasına göre ceza tutanağı düzenlenir",
+      "Araç müsadere edilir",
+      "Sürücü bulunana kadar beklenir",
+      "Muhtara bildirilir"
+     ],
+     "a": 1,
+     "e": "2918 m. 116/1: Yasaklanmış yerlerde park etmiş ve sürücüsü tespit edilemeyen araçlara tescil plakalarına göre ceza veya suç tutanağı düzenlenir.",
+     "l": 1,
+     "k": "2918 m. 116"
+    },
+    {
+     "q": "Bir yıl içinde 100 ceza puanını ilk kez dolduran sürücünün belgesi ne kadar süreyle geri alınır?",
+     "o": [
+      "15 gün",
+      "1 ay",
+      "2 ay",
+      "4 ay",
+      "6 ay"
+     ],
+     "a": 2,
+     "e": "2918 m. 118/2: Bir yıl içinde toplam 100 ceza puanını dolduranların belgeleri 2 ay geri alınır ve eğitime tabi tutulurlar; aynı yıl ikinci defada 4 ay; üçüncü defada süresiz iptal.",
+     "l": 1,
+     "k": "2918 m. 118"
+    },
+    {
+     "q": "Bir yıl içinde üç defa 100 ceza puanını dolduran sürücünün belgesi hakkında ne yapılır?",
+     "o": [
+      "2 ay geri alınır",
+      "4 ay geri alınır",
+      "1 yıl geri alınır",
+      "Süresiz olarak iptal edilir",
+      "Yalnız eğitim verilir"
+     ],
+     "a": 3,
+     "e": "2918 m. 118/4: Bir yıl içinde üç defa 100 ceza puanını dolduran sürücülerin sürücü belgeleri süresiz olarak iptal edilir.",
+     "l": 2,
+     "k": "2918 m. 118"
+    },
+    {
+     "q": "Ölümle sonuçlanan trafik kazasına asli kusurlu olarak sebep olan sürücünün belgesi ne kadar süreyle geri alınır?",
+     "o": [
+      "2 ay",
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "5 yıl"
+     ],
+     "a": 2,
+     "e": "2918 m. 118/5: Ölümle sonuçlanan trafik kazalarına asli kusurlu olarak sebebiyet veren sürücülerin sürücü belgeleri 1 yıl süre ile geri alınır.",
+     "l": 2,
+     "k": "2918 m. 118"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre görevlilerin yetkilendirildiği hâller dışında sürücü belgelerinin geri alınmasına ve iptaline hangi mahkeme karar verir?",
+     "o": [
+      "Asliye ceza mahkemesi",
+      "Sulh ceza mahkemesi",
+      "İdare mahkemesi",
+      "Sulh hukuk mahkemesi",
+      "Ağır ceza mahkemesi"
+     ],
+     "a": 1,
+     "e": "2918 m. 112/1: Görevlilerin ve trafik tescil kuruluşlarının yetkilendirildiği hâller hariç, sürücü belgelerinin geri alınmasına ve iptaline sulh ceza mahkemeleri karar verir.",
+     "l": 2,
+     "k": "2918 m. 112"
+    }
+   ]
+  }
+ ]
+}
