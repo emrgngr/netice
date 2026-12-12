@@ -151,7 +151,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'kimlik_yonetmelik', ad: 'Kimlik Bildirme Kanununun Uygulanması ile İlgili Yönetmelik', kisa: 'Kimlik Bildirme Yön.', no: 9484, tur: 7, tertip: 5, mid: '112589', metinTarihi: '2026-12-12', rg: '1974-07-13', konular: []),
   Kanun(id: 'sporda_siddet_yonetmelik', ad: 'Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanunun Uygulanmasına İlişkin Yönetmelik', kisa: '6222 Uygulama Yön.', no: 20124018, tur: 3, tertip: 5, mid: '103015', metinTarihi: '2026-12-12', rg: '2012-12-22', konular: []),
   Kanun(id: 'pa_guvenlik_fakultesi', ad: 'Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği', kisa: 'İç Güvenlik Fakültesi Yön.', no: 40804, tur: 7, tertip: 5, mid: '227120', metinTarihi: '2026-12-12', rg: '2024-05-22', konular: ['km_pa_guvenlik_fakultesi']),
-  Kanun(id: 'pa_amirler', ad: 'Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği', kisa: 'Polis Amirleri Eğitimi Yön.', no: 40805, tur: 7, tertip: 5, mid: '227119', metinTarihi: '2026-12-12', rg: '2024-05-22', konular: []),
+  Kanun(id: 'pa_amirler', ad: 'Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği', kisa: 'Polis Amirleri Eğitimi Yön.', no: 40805, tur: 7, tertip: 5, mid: '227119', metinTarihi: '2026-12-12', rg: '2024-05-22', konular: ['km_pa_amirler']),
   // END kanunlar.json
 ];
 // dart format on
