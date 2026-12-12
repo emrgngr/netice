@@ -185,11 +185,11 @@
  "sinav": {
   "tum_ozellikler": {
    "e": "Netice Sınav nedir?",
-   "t": "60'tan fazla sınava *tek uygulamada* hazırlan",
+   "t": "180'i aşkın sınava *tek uygulamada* hazırlan",
    "g": [
     "KPSS, YKS, LGS, YDS, ALES, DGS",
-    "15.000+ özgün soru",
-    "345 konuda konu anlatımı",
+    "37.400+ soru",
+    "422 konuda konu anlatımı",
     "Hap bilgi kartları",
     "Süreli deneme ve net hesabı",
     "Yanlış defteri, zayıf konu",
@@ -203,23 +203,24 @@
    "e": "Çalış",
    "t": "Konu özeti *kısa ve net*, hap bilgi cebinde",
    "b": [
-    "345 konuda ayrıntılı anlatım",
+    "422 konuda ayrıntılı anlatım",
     "Çevrilebilir hap bilgi kartları",
     "Günlük 5 dakikalık paket"
    ],
    "s": "konu anlatımı",
-   "v": "345"
+   "v": "422"
   },
   "sinav_secimi": {
-   "e": "60+ sınav",
+   "e": "180+ sınav",
    "t": "Hangi sınava hazırlanıyorsan, *burada*",
    "b": [
     "KPSS, MEB-AGS ve 25 ÖABT branşı",
     "YKS, LGS, ALES, DGS, YDS, YÖKDİL",
-    "Ehliyet, TUS, DUS, HMGS ve daha fazlası"
+    "Ehliyet, TUS, DUS, HMGS ve daha fazlası",
+    "IELTS, TOEFL, SAT, GRE, Goethe, JLPT"
    ],
    "s": "sınav",
-   "v": "60+"
+   "v": "180+"
   },
   "hap_bilgi": {
    "e": "Hap bilgi",
@@ -232,14 +233,14 @@
   },
   "soru_coz": {
    "e": "Çöz",
-   "t": "15.000+ özgün soru, *her birinde açıklama*",
+   "t": "37.400+ soru, *her birinde açıklama*",
    "b": [
     "Her sorunun dayanağı: kanun, yönetmelik, program",
     "Karalama alanı",
     "Hatalı soru bildir"
    ],
-   "s": "özgün soru",
-   "v": "15.000+"
+   "s": "soru",
+   "v": "37.400+"
   },
   "deneme": {
    "e": "Deneme",

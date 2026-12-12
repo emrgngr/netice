@@ -611,7 +611,7 @@ def scene_pc(frame, seg, t):
 UI = {
     'bolum': 'BÖLÜM {0}',
     'kapak_alt': 'Tanıtım ve kullanım rehberi',
-    'kapak_rozet': '15.800+ ÖZGÜN SORU',
+    'kapak_rozet': '37.400+ SORU',
     'slogan': 'Oku. Çöz. Neticeyi gör.',
     'maddeler': ['Ücretsiz indir', 'Hesap gerekmez', 'Verilerin cihazında'],
     # Karşılaştırma tablosu sütunları: rakipler marka adıyla değil grup olarak anılır.

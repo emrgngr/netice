@@ -533,7 +533,7 @@ class OpenSourcesScreen extends StatelessWidget {
       appBar: AppBar(title: Text(tr('Açık kaynaklar ve lisanslar'))),
       body: PageBody(max: 920, children: [
         Text(
-            tr('Netice Sınav\'daki soruların 17.000\'i aşkını bizim yazdığımız özgün sorulardır. Soru sayısını artırmak için ticari kullanıma izin veren açık lisanslı kaynaklardan 20.000\'i aşkın soru eklendi. Bu sorularda dayanak satırında kaynak ve lisans yazar.'),
+            tr('Netice Sınav\'daki soruların 17.100\'ü aşkını bizim yazdığımız özgün sorulardır. Soru sayısını artırmak için ticari kullanıma izin veren açık lisanslı kaynaklardan 20.200\'ü aşkın soru eklendi. Bu sorularda dayanak satırında kaynak ve lisans yazar.'),
             style: TextStyle(color: c.sub, height: 1.45)),
         const SizedBox(height: 14),
         for (final s in openSources)
