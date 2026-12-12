@@ -2048,6 +2048,453 @@
      "k": "Etik Yön. m. 14"
     }
    ]
+  },
+  {
+   "id": "km_mal_bildirimi",
+   "title": "Mal Bildirimi, Rüşvet ve Yolsuzlukla Mücadele Kanunu (3628)",
+   "minutes": 6,
+   "kaynak": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu (RG 04.05.1990/20508)",
+   "summary": [
+    [
+     "Amaç ve kapsam (m. 1–2)",
+     "Kanun, rüşvet ve yolsuzlukla mücadele kapsamında mal bildirimini, bildirimlerin yenilenmesini, mal edinmelerin denetimini, haksız mal edinme ve gerçeğe aykırı bildirimin yaptırımlarını ve bazı suçlarda kamu görevlileri hakkında soruşturma usulünü düzenler. Seçimle gelen kamu görevlileri (muhtar ve ihtiyar heyeti hariç), Cumhurbaşkanı yardımcıları ve bakanlar, noterler, kamu kurumlarında aylık veya ücretle çalışan memurlar ve işçi niteliği taşımayan diğer kamu görevlileri, siyasi parti genel başkanları, vakıf, kooperatif ve kamu yararına dernek yöneticileri, yeminli mali müşavirler ve gazete sahipleri ile başyazar ve fıkra yazarları mal bildiriminde bulunur. Polis ve jandarma personeli de kapsamdadır."
+    ],
+    [
+     "Hediye ve haksız mal edinme (m. 3–4)",
+     "Yabancı devletlerden, uluslararası kuruluşlardan veya yabancı kişilerden alınan ve değeri on aylık net asgari ücret toplamını aşan hediyeler bir ay içinde kuruma teslim edilir; imzalı hatıra fotoğraflarının çerçeveleri hariçtir. Kanuna veya genel ahlaka uygun sağlandığı ispat edilemeyen mallar ve gelirle uyumsuz harcamalar haksız mal edinme sayılır."
+    ],
+    [
+     "Bildirimin konusu, zamanı ve yenilenmesi (m. 5–7)",
+     "Görevlinin kendisi, eşi ve velayeti altındaki çocuklarının taşınmazları ile aylık net ödemenin beş katını aşan her bir para, hisse senedi, tahvil, altın, mücevher ve diğer taşınırları, hak, alacak, gelir ve borçları bildirilir. Bildirim göreve atanmada belgelerle; bakan ve yardımcılarda bir ay; seçimle gelinen görevlerde seçimin kesinleşmesini izleyen iki ay; mal varlığında önemli değişiklikte bir ay; görevden ayrılmada bir ay içinde verilir. Bildirim verilmedikçe atama yapılamaz. Bildirimler sonu 0 ve 5 ile biten yıllarda en geç şubat sonuna kadar yenilenir."
+    ],
+    [
+     "Merciler ve gizlilik (m. 8–9)",
+     "Kamu personeli bildirimini özlük ve sicil dosyasının bulunduğu makama verir; TBMM üyeleri TBMM Başkanlığına, Cumhurbaşkanı yardımcıları ve bakanlar Cumhurbaşkanlığına, siyasi parti genel başkanları Yargıtay Cumhuriyet Başsavcılığına, belediye başkanları İçişleri Bakanlığına verir. Birden fazla görevi olan asli görevi için tek bildirim verir. Bildirimler özel dosyada saklanır, içeriği açıklanamaz; Etik Kurul gerektiğinde inceleyebilir ve ilgililer istenen bilgiyi 30 gün içinde verir."
+    ],
+    [
+     "Cezalar ve soruşturma (m. 10–20)",
+     "Süresinde bildirim vermeyene ihtar yapılır; ihtarın tebliğinden itibaren 30 gün içinde mazeretsiz bildirim vermeyene üç aya kadar hapis verilir. Bildirim içeriğini açıklayana üç aydan bir yıla kadar hapis (basın yoluyla yarı oranında artırılır), gerçeğe aykırı bildirime altı aydan üç yıla kadar, haksız mal edinmeye ve bu malı kaçırma veya gizlemeye üç yıldan beş yıla kadar hapis ve para cezası verilir; haksız mallar zoralıma tabidir. Rüşvet, irtikâp, zimmet, ihaleye fesat gibi suçlarda 4483 sayılı Kanun uygulanmaz (müsteşar, vali ve kaymakam hariç); ihbarlar doğrudan Cumhuriyet başsavcılığına yapılır. Savcının istediği mal bildirimi yedi gün içinde verilir."
+    ]
+   ],
+   "mustKnow": [
+    "Kapsam: memurlar, işçi niteliği taşımayan kamu görevlileri, seçilmişler (muhtar ve ihtiyar heyeti hariç), noterler, gazete sahipleri (m. 2).",
+    "Yabancılardan hediye: 10 aylık net asgari ücreti aşan → bir ay içinde kuruma teslim (m. 3).",
+    "Bildirim: görevli + eşi + velayetindeki çocuklar; taşınır sınırı aylık net ödemenin 5 katı (m. 5).",
+    "Atamada bildirim verilmedikçe atama yapılamaz (m. 6).",
+    "Seçimle gelinen görev: kesinleşmeden itibaren 2 ay; diğer hâller 1 ay (m. 6).",
+    "Yenileme: sonu 0 ve 5 ile biten yıllarda şubat sonu (m. 7).",
+    "Kamu personeli: sicil ve özlük dosyasının bulunduğu makam (m. 8).",
+    "Bildirim vermeme: ihtar + 30 gün → üç aya kadar hapis (m. 10).",
+    "Gerçeğe aykırı bildirim 6 ay–3 yıl; haksız mal edinme 3–5 yıl hapis (m. 12–13).",
+    "Rüşvet, irtikâp, zimmet vb.: 4483 uygulanmaz; ihbar doğrudan başsavcılığa (m. 17–18)."
+   ],
+   "haps": [
+    {
+     "f": "0 ve 5 yılları",
+     "b": "Mal bildirimi sonu 0 ve 5 ile biten yıllarda en geç şubat sonuna kadar yenilenir.",
+     "hot": true
+    },
+    {
+     "f": "Kendisi + eş + velayetteki çocuk",
+     "b": "Mal bildirimi bu üç kişinin mallarını kapsar; anne-baba ve reşit çocuk kapsamda değildir.",
+     "hot": true
+    },
+    {
+     "f": "4483 yok",
+     "b": "Rüşvet, irtikâp, zimmet, ihaleye fesat gibi suçlarda memur yargılama izni aranmaz; vali, kaymakam ve müsteşar hariç.",
+     "hot": true
+    },
+    {
+     "f": "10 aylık asgari ücret",
+     "b": "Yabancıdan alınan hediye 10 aylık net asgari ücret toplamını aşarsa bir ay içinde kuruma teslim edilir.",
+     "hot": false
+    },
+    {
+     "f": "7 gün",
+     "b": "Savcı veya müfettişin istediği mal bildirimi istemin ulaştığı tarihten itibaren 7 gün içinde verilir.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "3628 sayılı Kanun’a göre aşağıdakilerden hangisi mal bildiriminde bulunmak zorunda değildir?",
+     "o": [
+      "Polis memuru",
+      "Noter",
+      "Muhtar",
+      "Belediye başkanı",
+      "Gazete başyazarı"
+     ],
+     "a": 2,
+     "e": "3628 m. 2/a: her tür seçimle iş başına gelen kamu görevlileri mal bildiriminde bulunur; ancak muhtarlar ve ihtiyar heyeti üyeleri hariç tutulmuştur.",
+     "l": 2,
+     "k": "3628 m. 2"
+    },
+    {
+     "q": "Mal bildirimi aşağıdakilerden hangisinin mallarını kapsamaz?",
+     "o": [
+      "Görevlinin kendisi",
+      "Görevlinin eşi",
+      "Görevlinin velayeti altındaki çocukları",
+      "Görevlinin annesi",
+      "Hepsi kapsamdadır"
+     ],
+     "a": 3,
+     "e": "3628 m. 5: bildirim görevlinin kendisine, eşine ve velayeti altındaki çocuklarına ait mallarını kapsar; anne ve baba kapsamda değildir.",
+     "l": 1,
+     "k": "3628 m. 5"
+    },
+    {
+     "q": "3628 sayılı Kanun’a göre mal bildirimleri hangi yıllarda yenilenir?",
+     "o": [
+      "Her yıl",
+      "Sonu çift rakamla biten yıllarda",
+      "Sonu (0) ve (5) ile biten yıllarda",
+      "Üç yılda bir",
+      "Yalnız terfi yılında"
+     ],
+     "a": 2,
+     "e": "3628 m. 7: görevlere devam edenler sonu (0) ve (5) ile biten yılların en geç şubat ayı sonuna kadar bildirimlerini yenilerler.",
+     "l": 1,
+     "k": "3628 m. 7"
+    },
+    {
+     "q": "Mal bildirimi yenileme yıllarında en geç hangi ayın sonuna kadar verilir?",
+     "o": [
+      "Ocak",
+      "Şubat",
+      "Mart",
+      "Haziran",
+      "Aralık"
+     ],
+     "a": 1,
+     "e": "3628 m. 7: yenileme, sonu 0 ve 5 ile biten yılların en geç şubat ayı sonuna kadar yapılır.",
+     "l": 1,
+     "k": "3628 m. 7"
+    },
+    {
+     "q": "Polis Akademisinden mezun olup ilk kez polis memurluğuna atanacak kişi mal bildirimini ne zaman verir?",
+     "o": [
+      "Atamadan bir ay sonra",
+      "Göreve giriş için gerekli belgelerle birlikte; bildirim verilmedikçe atama yapılamaz",
+      "İlk yenileme yılında",
+      "Yalnız istenirse",
+      "Göreve başladıktan iki ay sonra"
+     ],
+     "a": 1,
+     "e": "3628 m. 6/a: göreve atanmada bildirim göreve giriş için gerekli belgelerle verilir; m. 6/son: bu bildirim verilmedikçe atama yapılamaz.",
+     "l": 2,
+     "k": "3628 m. 6"
+    },
+    {
+     "q": "Seçimle gelinen görevlerde mal bildirimi hangi süre içinde verilir?",
+     "o": [
+      "Seçimden itibaren 15 gün",
+      "Seçimin kesinleşmesini izleyen bir ay",
+      "Seçimin kesinleşmesini izleyen iki ay",
+      "Göreve başlamadan önce",
+      "Altı ay"
+     ],
+     "a": 2,
+     "e": "3628 m. 6/c: seçimle gelinen görevlerde bildirim seçimin kesinleşmesi tarihini izleyen iki ay içinde verilir.",
+     "l": 2,
+     "k": "3628 m. 6"
+    },
+    {
+     "q": "Bir komiserin mal varlığında önemli bir değişiklik olduğunda bildirim süresi nedir?",
+     "o": [
+      "Bir hafta",
+      "On beş gün",
+      "Bir ay",
+      "İki ay",
+      "Bir sonraki yenileme yılı"
+     ],
+     "a": 2,
+     "e": "3628 m. 6/d: mal varlığında önemli bir değişiklik olduğunda bildirim bir ay içinde verilir.",
+     "l": 2,
+     "k": "3628 m. 6"
+    },
+    {
+     "q": "Görevden ayrılan kamu görevlisi mal bildirimini hangi süre içinde verir?",
+     "o": [
+      "Ayrılma tarihini izleyen bir ay",
+      "Ayrılma tarihini izleyen iki ay",
+      "Ayrılmadan önce",
+      "Altı ay",
+      "Vermez"
+     ],
+     "a": 0,
+     "e": "3628 m. 6/f: görevin sona ermesi hâlinde bildirim ayrılma tarihini izleyen bir ay içinde verilir.",
+     "l": 2,
+     "k": "3628 m. 6"
+    },
+    {
+     "q": "Kamu kurumlarında görevli personel mal bildirimini kime verir?",
+     "o": [
+      "Cumhuriyet başsavcılığına",
+      "Özlük işleriyle ilgili sicil ve belge raporlarının bulunduğu makam veya merciye",
+      "Valiliğe",
+      "Kamu Görevlileri Etik Kuruluna",
+      "Noterlere"
+     ],
+     "a": 1,
+     "e": "3628 m. 8/b: kamu kurumlarında görevli personel bildirimini özlük işleriyle ilgili sicil ve belge raporlarının bulunduğu makam veya merciye verir.",
+     "l": 2,
+     "k": "3628 m. 8"
+    },
+    {
+     "q": "Siyasi parti genel başkanları mal bildirimini nereye verir?",
+     "o": [
+      "TBMM Başkanlığına",
+      "Yargıtay Cumhuriyet Başsavcılığına",
+      "İçişleri Bakanlığına",
+      "Anayasa Mahkemesine",
+      "YSK’ya"
+     ],
+     "a": 1,
+     "e": "3628 m. 8/j: siyasi parti genel başkanları için bildirim mercii Yargıtay Cumhuriyet Başsavcılığıdır.",
+     "l": 2,
+     "k": "3628 m. 8"
+    },
+    {
+     "q": "Belediye başkanları mal bildirimini nereye verir?",
+     "o": [
+      "Valiliğe",
+      "Belediye meclisine",
+      "İçişleri Bakanlığına",
+      "Sayıştaya",
+      "Kaymakamlığa"
+     ],
+     "a": 2,
+     "e": "3628 m. 8/n: il genel meclisi üyeleri valilere, belediye meclis üyeleri belediye başkanlarına, belediye başkanları İçişleri Bakanlığına bildirim verir.",
+     "l": 2,
+     "k": "3628 m. 8"
+    },
+    {
+     "q": "Yabancı bir heyetten hediye alan emniyet müdürü, hangi değeri aşan hediyeyi kurumuna teslim etmek zorundadır?",
+     "o": [
+      "Bir aylık net asgari ücret",
+      "Beş aylık net asgari ücret",
+      "On aylık net asgari ücret toplamı",
+      "Aylık net maaşı",
+      "Her hediye teslim edilir"
+     ],
+     "a": 2,
+     "e": "3628 m. 3: yabancı devlet, uluslararası kuruluş veya yabancı kişilerden alınan ve değeri on aylık net asgari ücret toplamını aşan hediyeler kuruma teslim edilir.",
+     "l": 2,
+     "k": "3628 m. 3"
+    },
+    {
+     "q": "Yabancılardan alınan ve teslimi gereken hediye hangi süre içinde kuruma teslim edilir?",
+     "o": [
+      "Yedi gün",
+      "On beş gün",
+      "Bir ay",
+      "Üç ay",
+      "Görevden ayrılırken"
+     ],
+     "a": 2,
+     "e": "3628 m. 3: hediye alındığı tarihten itibaren bir ay içinde kuruma teslim edilir.",
+     "l": 2,
+     "k": "3628 m. 3"
+    },
+    {
+     "q": "3628 sayılı Kanun’a göre hediye teslim yükümlülüğünün dışında kalan nedir?",
+     "o": [
+      "Değerli saat",
+      "Yabancı devlet adamlarının verdiği imzalı hatıra fotoğraflarının çerçeveleri",
+      "Altın kol düğmesi",
+      "Halı",
+      "Tablo"
+     ],
+     "a": 1,
+     "e": "3628 m. 3: yabancı devlet adamları ve uluslararası kuruluş temsilcilerince verilen imzalı hatıra fotoğraflarının çerçeveleri teslim yükümlülüğüne dahil değildir.",
+     "l": 2,
+     "k": "3628 m. 3"
+    },
+    {
+     "q": "Kanuna veya genel ahlaka uygun sağlandığı ispat edilemeyen mallar 3628 sayılı Kanun’da nasıl nitelendirilir?",
+     "o": [
+      "Zimmet",
+      "Haksız mal edinme",
+      "Rüşvet",
+      "İrtikâp",
+      "Örtülü kazanç"
+     ],
+     "a": 1,
+     "e": "3628 m. 4: kanuna veya genel ahlaka uygun sağlandığı ispat edilemeyen mallar ve gelirle uyumsuz harcama artışları haksız mal edinme sayılır.",
+     "l": 1,
+     "k": "3628 m. 4"
+    },
+    {
+     "q": "Süresinde mal bildirimi vermeyen görevliye ihtar yapılmasına rağmen ihtarın tebliğinden itibaren kaç gün içinde bildirim verilmezse ceza uygulanır?",
+     "o": [
+      "7",
+      "15",
+      "30",
+      "60",
+      "90"
+     ],
+     "a": 2,
+     "e": "3628 m. 10/1: ihtarın tebliğinden itibaren 30 gün içinde mazeretsiz bildirimde bulunmayana üç aya kadar hapis cezası verilir.",
+     "l": 2,
+     "k": "3628 m. 10"
+    },
+    {
+     "q": "3628 sayılı Kanun’a göre gerçeğe aykırı mal bildiriminde bulunmanın cezası nedir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Altı aydan üç yıla kadar hapis",
+      "Üç yıldan beş yıla kadar hapis",
+      "Yalnız disiplin cezası",
+      "İdari para cezası"
+     ],
+     "a": 1,
+     "e": "3628 m. 12: kanunen daha ağır bir cezayı gerektirmediği takdirde gerçeğe aykırı bildirimde bulunana altı aydan üç yıla kadar hapis cezası verilir.",
+     "l": 2,
+     "k": "3628 m. 12"
+    },
+    {
+     "q": "Haksız mal edinen kamu görevlisine 3628 sayılı Kanun’a göre hangi hapis cezası verilir?",
+     "o": [
+      "Üç aya kadar",
+      "Altı aydan üç yıla kadar",
+      "Üç yıldan beş yıla kadar",
+      "Beş yıldan on yıla kadar",
+      "Müebbet"
+     ],
+     "a": 2,
+     "e": "3628 m. 13: daha ağır bir cezayı gerektirmediği takdirde haksız mal edinene üç yıldan beş yıla kadar hapis ve para cezası verilir; malı kaçıran veya gizleyene de aynı ceza verilir.",
+     "l": 2,
+     "k": "3628 m. 13"
+    },
+    {
+     "q": "Haksız mal edinme nedeniyle cezalandırılan kişiye ayrıca hangi yaptırım uygulanır?",
+     "o": [
+      "Ceza süresi kadar kamu hizmetinden yasaklanma",
+      "Müebbeten kamu hizmetlerinden yasaklanma ve malların zoralımı",
+      "Yalnız uyarı",
+      "Kınama",
+      "Hiçbiri"
+     ],
+     "a": 1,
+     "e": "3628 m. 14–15: haksız edinilen malların zoralımına hükmolunur; m. 13’e göre cezalandırılanlara müebbeten kamu hizmetlerinden yasaklanma cezası verilir.",
+     "l": 3,
+     "k": "3628 m. 14–15"
+    },
+    {
+     "q": "Mal bildiriminin içeriğini açıklayan kişinin cezası basın yoluyla işlenirse ne olur?",
+     "o": [
+      "Değişmez",
+      "Yarı oranında artırılır",
+      "İki katına çıkar",
+      "Para cezasına çevrilir",
+      "Kaldırılır"
+     ],
+     "a": 1,
+     "e": "3628 m. 11: bildirim içeriğini açıklayana üç aydan bir yıla kadar hapis verilir; fiil basın yoluyla işlenirse ceza yarı oranında artırılır.",
+     "l": 2,
+     "k": "3628 m. 11"
+    },
+    {
+     "q": "Bir polis memuru hakkında rüşvet suçundan soruşturma yapılacaktır. Hangisi doğrudur?",
+     "o": [
+      "4483 sayılı Kanun’a göre validen izin alınır",
+      "4483 sayılı Kanun uygulanmaz; Cumhuriyet savcısı doğrudan soruşturur",
+      "Disiplin kurulu karar verir",
+      "Etik Kurul soruşturur",
+      "İçişleri Bakanından izin alınır"
+     ],
+     "a": 1,
+     "e": "3628 m. 17: rüşvet, irtikâp, zimmet, ihaleye fesat, görev sırasında kaçakçılık ve Devlet sırlarını açıklama suçlarında 4483 sayılı Kanun uygulanmaz; savcı doğrudan soruşturma yapar.",
+     "l": 2,
+     "k": "3628 m. 17"
+    },
+    {
+     "q": "3628 m. 17’deki “4483 sayılı Kanun uygulanmaz” kuralı aşağıdakilerden hangisi için geçerli değildir?",
+     "o": [
+      "Polis memuru",
+      "Jandarma astsubayı",
+      "Kaymakam",
+      "Belediye memuru",
+      "Gümrük muhafaza memuru"
+     ],
+     "a": 2,
+     "e": "3628 m. 17/2: 4483 sayılı Kanun’un uygulanmayacağına ilişkin hüküm müsteşarlar, valiler ve kaymakamlar hakkında uygulanamaz.",
+     "l": 3,
+     "k": "3628 m. 17"
+    },
+    {
+     "q": "3628 m. 17’de sayılan suçlara ilişkin ihbarlar nereye yapılır?",
+     "o": [
+      "Valiliğe",
+      "Doğrudan Cumhuriyet başsavcılıklarına",
+      "Kurum amirine",
+      "Etik Kurula",
+      "Sayıştaya"
+     ],
+     "a": 1,
+     "e": "3628 m. 18: bu suçlara ilişkin ihbarlar doğrudan Cumhuriyet başsavcılıklarına yapılır; ihbar tutanağının bir örneği muhbire verilir.",
+     "l": 2,
+     "k": "3628 m. 18"
+    },
+    {
+     "q": "Muhbirin kimliği hangi durumda açıklanır?",
+     "o": [
+      "Her zaman",
+      "Hiçbir zaman",
+      "İhbar asılsız çıkarsa, aleyhine takibat yapılanın istemi üzerine",
+      "Savcı isterse",
+      "Dava açılınca"
+     ],
+     "a": 2,
+     "e": "3628 m. 18: muhbirlerin kimlikleri rızaları olmadıkça açıklanmaz; ihbar asılsız çıktığında aleyhine takibat yapılanın istemi üzerine kimlik açıklanır.",
+     "l": 2,
+     "k": "3628 m. 18"
+    },
+    {
+     "q": "Cumhuriyet savcısının istediği mal bildirimi, istemin ulaştığı tarihten itibaren kaç gün içinde verilmelidir?",
+     "o": [
+      "3",
+      "7",
+      "15",
+      "30",
+      "60"
+     ],
+     "a": 1,
+     "e": "3628 m. 19/2: sanık ve ilgililer mal bildirimini istemin ulaştığı tarihten itibaren 7 gün içinde savcıya vermek zorundadır.",
+     "l": 2,
+     "k": "3628 m. 19"
+    },
+    {
+     "q": "Haksız mal kaçırıldığına dair delil bulunursa savcı kimlerden de mal bildirimi isteyebilir?",
+     "o": [
+      "Yalnız sanıktan",
+      "Sanığın ikinci dereceye kadar kan ve sıhri hısımları ile gelini ve damadından",
+      "Komşularından",
+      "Yalnız eşinden",
+      "İş arkadaşlarından"
+     ],
+     "a": 1,
+     "e": "3628 m. 19/2: haksız edinilen malın kaçırıldığı yolunda delil elde edilirse sanığın ikinci dereceye kadar kan ve sıhri hısımları ile gelini ve damadından da mal bildirimi istenir.",
+     "l": 3,
+     "k": "3628 m. 19"
+    },
+    {
+     "q": "Görevleri sebebiyle birden fazla mal bildirimi vermesi gerekenler hakkında hangisi doğrudur?",
+     "o": [
+      "Her görev için ayrı bildirim verir",
+      "Asli görevlerinden dolayı tek bir bildirim verir",
+      "Hiç bildirim vermez",
+      "Yalnız Etik Kurula verir",
+      "İki bildirim verir"
+     ],
+     "a": 1,
+     "e": "3628 m. 8/son: görevleri sebebiyle birden fazla mal bildirimi vermesi gerekenler asli görevlerinden dolayı bir tek mal bildirimi verir.",
+     "l": 2,
+     "k": "3628 m. 8"
+    }
+   ]
   }
  ]
 }
