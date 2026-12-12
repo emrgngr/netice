@@ -3,22 +3,33 @@
  "_ui": {
   "bolum": "CHAPTER {0}",
   "kapak_alt": "Introduction and user guide",
-  "kapak_rozet": "15,800+ ORIGINAL QUESTIONS",
+  "kapak_rozet": "37,400+ QUESTIONS",
   "slogan": "Read. Solve. See the result.",
   "maddeler": [
-   "Free download",
+   "Free to download",
    "No account needed",
-   "Data stays on your device"
+   "Your data stays on your device"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Big platforms",
+   "Small apps",
+   "Foreign apps"
+  ],
+  "kars_not": [
+   "yes",
+   "partly",
+   "no"
+  ],
+  "_kaynak": "4073ec4e51"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "15,800+ QUESTIONS.\nALL EXAMS.",
-   "metin": "More than fifteen thousand eight hundred questions, three hundred forty-five topics; all the exams in one single app: Netice Sınav.",
+   "manset": "37,400+ QUESTIONS.\nALL EXAMS.",
+   "metin": "More than thirty-seven thousand questions, more than four hundred topics; the exams of Turkey and the world, all in one app: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -27,7 +38,7 @@
       372,
       570
      ],
-     "kelime": "single",
+     "kelime": "one app",
      "yazi": "All in one",
      "kutu_pc": [
       396,
@@ -38,8 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "rozet": "NEW VERSION 1.0.7",
-   "_kaynak": "fb5111c78f"
+   "_kaynak": "090ab79801"
   },
   {
    "id": "k_ozet",
@@ -178,32 +188,69 @@
    "_kaynak": "3eabc79e45"
   },
   {
-   "id": "k_mevzuat",
+   "id": "k_dunya",
    "tur": "ekran",
-   "ekran": "tel_75_mevzuat_karti",
-   "ekran_pc": "pc_75_mevzuat_karti",
-   "manset": "LAW CHANGED?\nYOU'LL KNOW.",
+   "ekran": "tel_87_uluslararasi",
+   "ekran_pc": "pc_87_uluslararasi",
+   "manset": "EXAMS FROM AROUND\nTHE WORLD ARE HERE",
    "rozet": "NEW",
-   "metin": "When legislation changes, a card appears, and outdated questions drop out on their own.",
+   "metin": "International language and university exams are here too, with the exams of your chosen language right at the top.",
    "isaretler": [
     {
      "kutu": [
-      16,
-      94,
-      374,
-      382
+      18,
+      153,
+      372,
+      225
      ],
-     "kelime": "card",
-     "yazi": "Mevzuat card",
+     "kelime": "International",
+     "yazi": "180+ exams",
      "kutu_pc": [
-      275,
-      95,
-      838,
-      308
+      241,
+      149,
+      1125,
+      222
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      250,
+      372,
+      540
+     ],
+     "kelime": "your chosen language",
+     "yazi": "English proficiency",
+     "kutu_pc": [
+      241,
+      282,
+      1125,
+      704
      ]
     }
    ],
-   "_kaynak": "33db14b51d"
+   "_kaynak": "a5e60ac9d9"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Everything they have, and more",
+   "maddeler": [
+    "Practice exams, nets and scores",
+    "AI and questions from photos",
+    "All exams in one app",
+    "Offline, no account needed",
+    "Legislation alerts"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Everything other apps have is here, and there's even more.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -221,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Welcome to Netice Sınav. In this video you'll get to know the app from start to finish, section by section. From KPSS, the public personnel selection exam, to LGS, the high school entrance exam, from YDS, the foreign language exam, to police and military exams: with more than fifteen thousand eight hundred original questions, everything you need for your prep is in one single app.",
-     "_kaynak": "114e9c3d31"
+     "metin": "Welcome to Netice Sınav. In this video you'll get to know the app from start to finish, section by section. From KPSS, the public personnel selection exam, to LGS, the high school entrance exam, from YDS, the foreign language proficiency exam, to police and military exams, and international language and university exams; with more than thirty-seven thousand questions, everything you need to prepare is in one app.",
+     "_kaynak": "acf0675f87"
     },
     {
      "id": "d_vaat",
@@ -428,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "345 topics, over 15,800 questions",
+     "baslik": "420+ topics, over 37,400 questions",
      "maddeler": [
-      "Over 15,800 original questions in 345 topics",
-      "Teaching: Academy Entrance Exam and 25 subject fields",
+      "17,100+ original and 20,300+ open-source questions",
+      "Teaching: Academy Entry Exam and 25 subject branches",
       "LGS: Science, Revolution History, Religious Culture",
-      "23 languages in the foreign language exam"
+      "23 languages in the language exam"
      ],
-     "metin": "The question bank has passed fifteen thousand eight hundred; every one of the three hundred forty-five topics has questions. For LGS, the high school entrance exam, we've added Science, Revolution History and Religious Culture. For teacher candidates, there's the Ministry of Education Academy Entrance Exam and all twenty-five ÖABT subject knowledge test fields. And the YDS foreign language exam covers twenty-three languages.",
+     "metin": "The question bank has passed thirty-seven thousand: alongside more than seventeen thousand original questions, there are more than twenty thousand from openly licensed sources. For LGS, Science, Revolution History and Religious Culture are in; for teacher candidates, the MEB Academy Entry Exam and all twenty-five subject knowledge test branches have arrived. The YDS language exam covers twenty-three languages.",
      "isaretler": [
       {
        "kutu": [
@@ -454,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "1c4ee7e6c5"
+     "_kaynak": "0fda56ba17"
     },
     {
      "id": "d_ozet",
@@ -686,6 +733,34 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_serit",
+     "tur": "ekran",
+     "ekran": "tel_58_soru_seridi",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "Question strip and flagging",
+     "maddeler": [
+      "Answered green, blank gray, flagged orange",
+      "Flag questions you're unsure of",
+      "Swipe or use the keyboard to switch questions"
+     ],
+     "metin": "In a practice exam, the question strip at the top moves along with you. Answered questions show green, blank ones gray. Flag any question you're unsure about and come back to it later. You can swipe between questions; on a computer, the arrow keys and option letters work too.",
+     "_kaynak": "f99cd4026f"
+    },
+    {
+     "id": "d_tum_sorular",
+     "tur": "ekran",
+     "ekran": "tel_59_tum_sorular",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "All questions panel",
+     "maddeler": [
+      "Every question, by subject",
+      "Blank, flagged, answered filter",
+      "Tap a number, jump to that question"
+     ],
+     "metin": "The All questions panel shows every question of the exam, subject by subject. Use the blank, flagged or answered filter to find the question you want, tap its number and jump right to it. On a computer, this panel stays open on the right.",
+     "_kaynak": "81ad063689"
     },
     {
      "id": "d_sonuc",
@@ -1575,14 +1650,6 @@
    "_kaynak": "a07abe9e22",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_cozum_yolu",
-     "baslik": "Explain my mistake",
-     "metin": "On a question you got wrong, you say Explain my mistake. The AI walks through the solution step by step, tells you why the option you chose was wrong, and gives you a short rule that's easy to remember.",
-     "_kaynak": "d639a3da7d"
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1598,6 +1665,116 @@
      "metin": "The weekly plan prepares a seven-day study program based on your weak topics and the days left until your exam. AI features need an internet connection.",
      "ekran_pc": "pc_52_haftalik_plan",
      "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Solution path: solving questions step by step",
+   "_kaynak": "d437d04e0c",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Netice Solution Method",
+     "maddeler": [
+      "Understand, get a hint, try, solve",
+      "Review options, recall, reinforce",
+      "Question type and key word highlights"
+     ],
+     "metin": "For every question you couldn't solve or got wrong, open the solution. The Netice Solution Method takes you through seven steps: understand the question, get a hint, try it yourself, solve step by step, review the options, recall the topic, and reinforce with similar questions. Key words like a negative question stem are highlighted.",
+     "_kaynak": "d68056959d"
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "I'm stuck: give me a hint",
+     "maddeler": [
+      "Step-by-step hints without giving the answer",
+      "Two wrong options eliminated",
+      "An answer you find yourself lasts"
+     ],
+     "metin": "When you're stuck on a test, don't just look at the answer. When you ask for a hint, it first reminds you what's being asked, then the knowledge you need from the topic, and then eliminates two wrong options. An answer you find yourself sticks in your mind.",
+     "_kaynak": "0d505936c8"
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "AI teacher",
+     "maddeler": [
+      "Step-by-step solution and option-by-option review",
+      "Explain simpler or deep solution",
+      "Trap, exam tactic, new similar question"
+     ],
+     "metin": "The AI teacher explains the question just for you: every step, why each option is right or wrong, the trap in the question, and the tactic that saves you time in the exam. If you don't get it, it explains more simply; with Pro, the deep solution shows a second method and the shortcut.",
+     "_kaynak": "fef5b6e30a"
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Why did I get it wrong?",
+     "maddeler": [
+      "Pick the mistake type, get advice",
+      "See your most common mistake",
+      "Explanations reopen offline"
+     ],
+     "metin": "After every mistake, pick the reason: you didn't know the topic, you misread the question, or you were torn between two options. The solution notebook shows the mistake you make most often and suggests a study plan just for you. Explanations are saved, and reopening them doesn't use up your credits.",
+     "_kaynak": "9659bf3e1b"
+    }
+   ]
+  },
+  {
+   "id": "sinavlar",
+   "baslik": "National and international exams",
+   "_kaynak": "922b7615b2",
+   "sahneler": [
+    {
+     "id": "d_sinav_liste",
+     "tur": "ekran",
+     "ekran": "tel_86_sinav_listesi",
+     "ekran_pc": "pc_86_sinav_listesi",
+     "baslik": "My exams",
+     "maddeler": [
+      "National exams: the country of your chosen language",
+      "International exams",
+      "Exams of other countries"
+     ],
+     "metin": "The My exams list is gathered under three headings: national exams, international exams and exams of other countries. National exams change with the app's language; in Turkish, Turkey's exams appear first. Add an exam with the box, and tap a card to choose your main exam.",
+     "_kaynak": "9e6d5b0813"
+    },
+    {
+     "id": "d_sinav_dunya",
+     "tur": "ekran",
+     "ekran": "tel_87_uluslararasi",
+     "ekran_pc": "pc_87_uluslararasi",
+     "baslik": "International exams",
+     "maddeler": [
+      "English proficiency, universities abroad",
+      "German, French, Spanish, Asian languages",
+      "Questions in the exam's own language"
+     ],
+     "metin": "International exams include English proficiency exams, university and graduate exams abroad, and German, French, Spanish, Chinese, Japanese and Korean language exams. Questions are in the exam's own language. Other exams, country by country, have their own heading too.",
+     "_kaynak": "3096b4d78e"
+    },
+    {
+     "id": "d_acik_kaynak",
+     "tur": "ekran",
+     "ekran": "tel_88_acik_kaynaklar",
+     "ekran_pc": "pc_88_acik_kaynaklar",
+     "baslik": "Open sources and licenses",
+     "maddeler": [
+      "Math problems, translation sentences",
+      "Citizenship questions, public-domain literature",
+      "Source and license on every question"
+     ],
+     "metin": "More than seventeen thousand questions are originals we wrote ourselves. To these we added math problems, translation sentences in twenty languages, American citizenship questions and public-domain literary texts from openly licensed sources that allow commercial use. Every question shows its source and license.",
+     "_kaynak": "d954fb6a2d"
     }
    ]
   },
@@ -1664,6 +1841,76 @@
      "metin": "Wherever you get stuck, the User guide in the menu is right there with you. Every section has a narrated video; you can download and share the videos, and print the guide as a PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Why Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "What they have, we have too",
+     "maddeler": [
+      "Topic lessons and summaries",
+      "Question bank and solutions",
+      "Timed exams, nets and scores",
+      "AI: explain my mistake",
+      "Solve questions from photos",
+      "Spaced repetition and smart cards",
+      "Duels and weekly league",
+      "Nationwide practice exams",
+      "Score calculation",
+      "Word games and pronunciation"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Whatever you look for in similar apps, Netice Sınav has it: topic lessons, a question bank with solutions, timed practice exams, AI mistake explanations, solving questions from photos, smart cards, duels and leagues, nationwide practice exams, score calculation and word games. All in one app.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "ONLY IN NETICE SINAV",
+     "baslik": "We offer more",
+     "maddeler": [
+      "All exams in one app",
+      "Offline study",
+      "Use without an account",
+      "Podcasts and questions from your notes",
+      "Alerts when legislation changes",
+      "Physical fitness and interview practice",
+      "Phone, tablet and computer",
+      "Menu in 15 languages",
+      "Link to your teacher",
+      "Affordable ad-free version"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "On top of that, there are things you won't find in other apps. You study all exams in one place, offline and without an account. You create podcasts and questions from your own notes, and you hear about it when legislation changes. For police and military candidates there's physical fitness and interview practice. On phone, tablet and computer, in fifteen languages; linked to your teacher and affordable.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

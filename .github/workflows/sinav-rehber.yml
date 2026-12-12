@@ -47,6 +47,7 @@ jobs:
         run: |
           d="${{ inputs.diller || 'hepsi' }}"
           # Dal itmesinde commit mesajındaki "[diller: ru ar]" yalnız o dilleri üretir (örnek: Rusça ve Arapça yeniden).
+          # Uygulama kodu düzeltmesinden sonra (ör. bir dilde taşma) bu iş kendiliğinden çalışmaz: bu dosyaya da dokunup aynı commit'e [diller: ..] yaz.
           m=$(printf '%s' "$MESAJ" | grep -oP '\[diller:\s*\K[a-z ]+(?=\])' | head -1 || true)
           [ -n "$m" ] && d="$m"
           [ "$d" = "hepsi" ] && d="tr en de fr es it pt ru ar az zh ja ko hi id"

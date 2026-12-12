@@ -2,23 +2,34 @@
  "_not": "OTOMATİK ÇEVİRİ (Azerbaijani (Latin script)): python3 tool/sinav_video/senaryo_cevir.py az. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
   "bolum": "BÖLMƏ {0}",
-  "kapak_alt": "Tanıtım və istifadə bələdçisi",
-  "kapak_rozet": "15.800+ ORİJİNAL SUAL",
-  "slogan": "Oxu. Həll et. Nəticəni gör.",
+  "kapak_alt": "Təqdimat və istifadə bələdçisi",
+  "kapak_rozet": "37.400+ SUAL",
+  "slogan": "Oxu. Həll et. Neticeni gör.",
   "maddeler": [
    "Pulsuz yüklə",
    "Hesab lazım deyil",
-   "Məlumatlar cihazında"
+   "Məlumatların cihazında"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Böyük platformalar",
+   "Kiçik tətbiqlər",
+   "Xarici tətbiqlər"
+  ],
+  "kars_not": [
+   "var",
+   "qismən",
+   "yoxdur"
+  ],
+  "_kaynak": "4073ec4e51"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "15.800+ SUAL.\nBÜTÜN İMTAHANLAR.",
-   "metin": "On beş mindən çox sual, üç yüz qırx beş mövzu; bütün imtahanlar tək tətbiqdə: Netice Sınav.",
+   "manset": "37.400+ SUAL.\nBÜTÜN İMTAHANLAR.",
+   "metin": "Otuz yeddi mindən çox sual, dörd yüzdən çox mövzu; Türkiyənin və dünyanın imtahanları tək tətbiqdə: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -38,8 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "rozet": "YENİ VERSİYA 1.0.7",
-   "_kaynak": "fb5111c78f"
+   "_kaynak": "090ab79801"
   },
   {
    "id": "k_ozet",
@@ -178,32 +188,69 @@
    "_kaynak": "3eabc79e45"
   },
   {
-   "id": "k_mevzuat",
+   "id": "k_dunya",
    "tur": "ekran",
-   "ekran": "tel_75_mevzuat_karti",
-   "ekran_pc": "pc_75_mevzuat_karti",
-   "manset": "MEVZUAT DƏYİŞDİMİ?\nXƏBƏRİN OLUR.",
+   "ekran": "tel_87_uluslararasi",
+   "ekran_pc": "pc_87_uluslararasi",
+   "manset": "DÜNYANIN İMTAHANLARI\nDA BURADADIR",
    "rozet": "YENİ",
-   "metin": "Mevzuat dəyişəndə kart çıxır, köhnələn suallar özü-özünə silinir.",
+   "metin": "Beynəlxalq dil və universitet imtahanları da burada; seçdiyin dilin imtahanları ən başda.",
    "isaretler": [
     {
      "kutu": [
-      16,
-      94,
-      374,
-      382
+      18,
+      153,
+      372,
+      225
      ],
-     "kelime": "kart",
-     "yazi": "Mevzuat kartı",
+     "kelime": "Beynəlxalq",
+     "yazi": "180+ imtahan",
      "kutu_pc": [
-      275,
-      95,
-      838,
-      308
+      241,
+      149,
+      1125,
+      222
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      250,
+      372,
+      540
+     ],
+     "kelime": "dilin",
+     "yazi": "İngilis dili səriştəsi",
+     "kutu_pc": [
+      241,
+      282,
+      1125,
+      704
      ]
     }
    ],
-   "_kaynak": "33db14b51d"
+   "_kaynak": "a5e60ac9d9"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Onlarda olan bizdə də var, üstəlik daha çoxu",
+   "maddeler": [
+    "Deneme, net və bal",
+    "Süni intellekt və şəkildən sual",
+    "Bütün imtahanlar tək tətbiqdə",
+    "İnternetsiz və hesabsız",
+    "Mevzuat xəbərdarlığı"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Digər tətbiqlərdə nə varsa, burada da var; üstəlik daha çoxu da.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -221,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Netice Sınav-a xoş gəldin. Bu videoda tətbiqi baştan sona, bölmə-bölmə tanıyacaqsan. KPSS-dən, yəni Dövlət Qulluğu Seçmə İmtahanından, LGS-yə, yəni Liselərə Keçid Sistemindən, YDS-dən, yəni Xarici Dil Səviyyə Müəyyənləşdirmə İmtahanından, polis və hərbi imtahanlara qədər; on beş mindən çox orijinal sualla hazırlığın üçün lazım olan hər şey tək tətbiqdə.",
-     "_kaynak": "114e9c3d31"
+     "metin": "Netice Sınav'a xoş gəldin. Bu videoda tətbiqi əvvəldən sona, bölmə-bölmə tanıyacaqsan. Dövlət qulluqçuları seçmə imtahanından liseylərə keçid sisteminə, xarici dil bilik səviyyəsini müəyyənləşdirmə imtahanından polis və hərbi imtahanlara, beynəlxalq dil və universitet imtahanlarına qədər; otuz yeddi mindən çox sualla hazırlığın üçün lazım olan hər şey tək tətbiqdədir.",
+     "_kaynak": "acf0675f87"
     },
     {
      "id": "d_vaat",
@@ -428,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "345 mövzu, 15.800-dən çox sual",
+     "baslik": "420+ mövzu, 37.400-dən çox sual",
      "maddeler": [
-      "345 mövzuda 15.800-dən çox orijinal sual",
-      "Müəllimlik: Akademiyaya Giriş İmtahanı və 25 sahə bilgisi ixtisası",
-      "LGS: Fen Bilimləri, İnqilab Tarixi, Din Mədəniyyəti",
+      "17.100+ orijinal və 20.300+ açıq mənbəli sual",
+      "Müəllimlik: Akademiyaya Giriş İmtahanı və 25 sahə bilgisi branşı",
+      "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "Xarici dil imtahanında 23 dil"
      ],
-     "metin": "Sual bankı on beş min səkkiz yüzü keçdi; üç yüz qırx beş mövzunun hamısında sual var. Liselərə Keçid Sistemi üçün Fen Bilimləri, İnqilab Tarixi və Din Mədəniyyəti; müəllim namizədləri üçün Milli Təhsil Nazirliyinin Akademiyaya Giriş İmtahanı və iyirmi beş Müəllimlik Sahə Bilgisi Testi ixtisasının hamısı gəldi. Xarici dil səviyyə müəyyənləşdirmə imtahanında iyirmi üç dil var.",
+     "metin": "Sual bankı otuz yeddi mini keçdi; on yeddi mindən çox orijinal sualın yanında açıq lisenziyalı mənbələrdən iyirmi mindən çox sual var. Liseylərə keçid sistemi üçün Fen Bilimleri, İnkılap Tarihi və Din Kültürü; müəllim namizədləri üçün Milli Təhsil Nazirliyinin Akademiyaya Giriş İmtahanı və iyirmi beş Müəllimlik Sahə Bilgisi Testi branşının hamısı gəldi. Xarici dil bilik səviyyəsini müəyyənləşdirmə imtahanında iyirmi üç dil var.",
      "isaretler": [
       {
        "kutu": [
@@ -444,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "Fen Bilimləri",
-       "yazi": "Yeni: Fen Bilimləri",
+       "kelime": "Fen Bilimleri",
+       "yazi": "Yeni: Fen Bilimleri",
        "kutu_pc": [
         440,
         160,
@@ -454,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "1c4ee7e6c5"
+     "_kaynak": "0fda56ba17"
     },
     {
      "id": "d_ozet",
@@ -686,6 +733,34 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_serit",
+     "tur": "ekran",
+     "ekran": "tel_58_soru_seridi",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "Sual şeridi və işarələmə",
+     "maddeler": [
+      "Cavablı yaşıl, boş boz, işarəli narıncı",
+      "Əmin olmadığın sualı işarələ",
+      "Sürüşdürərək və ya klaviaturayla sualı dəyiş"
+     ],
+     "metin": "Denemedə yuxarıdakı sual şeridi səninlə birlikdə irəliləyir. Cavab verdiyin suallar yaşıl, boşlar boz görünür. Əmin olmadığın sualı işarələ, sonra qayıdıb bax. Suallar arasında sürüşdürərək keçə bilərsən; kompüterdə ox düymələri və variant hərfləri də işləyir.",
+     "_kaynak": "f99cd4026f"
+    },
+    {
+     "id": "d_tum_sorular",
+     "tur": "ekran",
+     "ekran": "tel_59_tum_sorular",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "Bütün suallar paneli",
+     "maddeler": [
+      "Bütün suallar fənn-fənn",
+      "Boş, işarəli, cavablı süzgəci",
+      "Nömrəyə toxun, suala keç"
+     ],
+     "metin": "Bütün suallar paneli denemenin bütün suallarını fənn-fənn göstərir. Boş, işarəli və ya cavablı süzgəcilə axtardığın sualı tap, nömrəsinə toxun və həmin suala keç. Kompüterdə bu panel sağda həmişə açıq qalır.",
+     "_kaynak": "81ad063689"
     },
     {
      "id": "d_sonuc",
@@ -1575,14 +1650,6 @@
    "_kaynak": "a07abe9e22",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_cozum_yolu",
-     "baslik": "Yanlışımı izah et",
-     "metin": "Səhv etdiyin sualda Yanlışımı izah et deyirsən. Süni intellekt həlli addım-addım izah edir, seçdiyin variantın niyə səhv olduğunu deyir və yadda qalacaq qısa bir qayda verir.",
-     "_kaynak": "d639a3da7d"
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1598,6 +1665,116 @@
      "metin": "Həftəlik plan zəif mövzularına və imtahana qalan günə görə yeddi günlük çalışma proqramı hazırlayır. Süni intellekt funksiyaları üçün internet lazımdır.",
      "ekran_pc": "pc_52_haftalik_plan",
      "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Həll yolu: addım-addım sual həlli",
+   "_kaynak": "d437d04e0c",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Netice Həll Metodu",
+     "maddeler": [
+      "Anla, ipucu al, sına, həll et",
+      "Variantları araşdır, xatırla, möhkəmləndir",
+      "Sual növü və açar söz vurğusu"
+     ],
+     "metin": "Həll edə bilmədiyin və ya səhv etdiyin hər sualda həll yolunu aç. Netice Həll Metodu səni yeddi addımda aparır: sualı anla, ipucu al, özün sına, addım-addım həll et, variantları araşdır, mövzunu xatırla və oxşar suallarla möhkəmləndir. Mənfi kök kimi açar sözlər vurğulanır.",
+     "_kaynak": "d68056959d"
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "İlişdim: ipucu ver",
+     "maddeler": [
+      "Cavabı deməyən mərhələli ipucu",
+      "İki səhv variant aradan qalxır",
+      "Özün tapdığın cavab qalıcı olur"
+     ],
+     "metin": "Testdə ilişəndə cavabı dərhal görmə. İpucu ver deyəndə əvvəlcə nə soruşulduğunu, sonra mövzudan lazım olan məlumatı xatırladır, ardınca iki səhv variantı aradan qaldırır. Özün tapdığın cavab yadda qalır.",
+     "_kaynak": "0d505936c8"
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "Süni intellekt müəllim",
+     "maddeler": [
+      "Addım-addım həll və variant-variant təhlil",
+      "Daha sadə izah et və ya dərin həll",
+      "Tələ, imtahan taktikası, yeni oxşar sual"
+     ],
+     "metin": "Süni intellekt müəllim sualı sənə özəl izah edir: hər addımı, hər variantın niyə doğru və ya səhv olduğunu, sualın tələsini və imtahanda vaxt qazandıran taktikanı. Başa düşməsən, daha sadə izah edir; Pro ilə dərin həll ikinci yolu və qısa yolu göstərir.",
+     "_kaynak": "fef5b6e30a"
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Niyə səhv etdim?",
+     "maddeler": [
+      "Səhv növünü seç, təklif al",
+      "Ən çox etdiyin səhvi gör",
+      "İzahlar internetsiz yenidən açılır"
+     ],
+     "metin": "Hər səhvdən sonra səbəbini seç: mövzunu bilmirdin, sualı səhv oxudun, yoxsa iki variant arasında qaldın. Həll dəftəri ən çox etdiyin səhvi göstərir və sənə özəl çalışma təklif edir. İzahlar saxlanılır, yenidən açmaq hüquq xərcləmir.",
+     "_kaynak": "9659bf3e1b"
+    }
+   ]
+  },
+  {
+   "id": "sinavlar",
+   "baslik": "Milli və beynəlxalq imtahanlar",
+   "_kaynak": "922b7615b2",
+   "sahneler": [
+    {
+     "id": "d_sinav_liste",
+     "tur": "ekran",
+     "ekran": "tel_86_sinav_listesi",
+     "ekran_pc": "pc_86_sinav_listesi",
+     "baslik": "İmtahanlarım",
+     "maddeler": [
+      "Milli imtahanlar: seçdiyin dilin ölkəsi",
+      "Beynəlxalq imtahanlar",
+      "Digər ölkələrin imtahanları"
+     ],
+     "metin": "İmtahanlarım siyahısı üç başlıqda toplanır: milli imtahanlar, beynəlxalq imtahanlar və digər ölkələrin imtahanları. Milli imtahanlar tətbiqin dilinə görə dəyişir; Türk dilində Türkiyənin imtahanları ən başda görünür. Xanaçıqla imtahan əlavə et, karta toxunaraq əsas imtahanını seç.",
+     "_kaynak": "9e6d5b0813"
+    },
+    {
+     "id": "d_sinav_dunya",
+     "tur": "ekran",
+     "ekran": "tel_87_uluslararasi",
+     "ekran_pc": "pc_87_uluslararasi",
+     "baslik": "Beynəlxalq imtahanlar",
+     "maddeler": [
+      "İngilis dili səriştəsi, xaricdə universitet",
+      "Alman, fransız, ispan, Asiya dilləri",
+      "Suallar imtahanın öz dilində"
+     ],
+     "metin": "Beynəlxalq imtahanlarda ingilis dili səriştə imtahanları, xaricdə universitet və magistratura imtahanları, alman, fransız, ispan, çin, yapon və koreya dili imtahanları var. Suallar imtahanın öz dilindədir. Ölkə-ölkə digər imtahanlar da ayrı başlıqdadır.",
+     "_kaynak": "3096b4d78e"
+    },
+    {
+     "id": "d_acik_kaynak",
+     "tur": "ekran",
+     "ekran": "tel_88_acik_kaynaklar",
+     "ekran_pc": "pc_88_acik_kaynaklar",
+     "baslik": "Açıq mənbələr və lisenziyalar",
+     "maddeler": [
+      "Riyaziyyat məsələləri, tərcümə cümlələri",
+      "Vətəndaşlıq sualları, müəllif hüququsuz ədəbi mətnlər",
+      "Hər sualda mənbə və lisenziya"
+     ],
+     "metin": "On yeddi mindən çox sual bizim yazdığımız orijinal suallardır. Bunlara kommersiya istifadəsinə icazə verən açıq lisenziyalı mənbələrdən riyaziyyat məsələləri, iyirmi dildə tərcümə cümlələri, Amerika vətəndaşlıq sualları və müəllif hüququsuz ədəbi mətnlər əlavə edildi. Hər sualda mənbə və lisenziya yazılır.",
+     "_kaynak": "d954fb6a2d"
     }
    ]
   },
@@ -1664,6 +1841,76 @@
      "metin": "Ilişdiyin hər yerdə menyudakı İstifadə təlimatı yanındadır. Hər bölmənin səsli videosu var; videoları endirib paylaşa, təlimatı PDF kimi çap edə bilərsən.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Niyə Netice Sınav?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Onlarda olan bizdə də var",
+     "maddeler": [
+      "Mövzu izahı və xülasə",
+      "Sual bankı və həllər",
+      "Real vaxtlı deneme, net və bal",
+      "Süni intellekt: yanlışımı açıqla",
+      "Şəkildən sual həlli",
+      "Aralıqlı təkrar və ağıllı kartlar",
+      "Düello və həftəlik liqa",
+      "Türkiyə üzrə deneme",
+      "Bal hesablama",
+      "Söz oyunları və tələffüz"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Oxşar tətbiqlərdə nə axtarırsansa, Netice Sınav'da da var: mövzu izahı, həlli ilə sual bankı, real vaxtlı deneme, süni intellektlə səhvin izahı, şəkildən sual həlli, ağıllı kartlar, düello və liqa, Türkiyə üzrə deneme, bal hesablama və söz oyunları. Hamısı tək tətbiqdə.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "YALNIZ NETİCE SINAV'DA",
+     "baslik": "Bizdə daha çoxu var",
+     "maddeler": [
+      "Bütün imtahanlar tək tətbiqdə",
+      "İnternetsiz çalışma",
+      "Hesab açmadan istifadə",
+      "Öz qeydindən podkast və sual",
+      "Mevzuat dəyişəndə xəbərdarlıq",
+      "Fiziki yararlılıq və müsahibə məşqi",
+      "Telefon, planşet və kompüter",
+      "15 dildə menyu",
+      "Müəllimlə əlaqə",
+      "Münasib qiymətli reklamsız versiya"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Üstəlik başqa tətbiqlərdə tapa bilməyəcəyin şeylər də var. Bütün imtahanlar bir yerdə, internetsiz və hesabsız işləyirsən. Öz qeydindən podkast və sual yaradırsan, mevzuat dəyişəndə xəbərin olur. Polis və hərbi namizədlər üçün fiziki yararlılıq və müsahibə məşqi var. Telefonda, planşetdə, kompüterdə, on beş dildə; müəllimlə əlaqəli və münasib qiymətli.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },

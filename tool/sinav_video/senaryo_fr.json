@@ -3,22 +3,33 @@
  "_ui": {
   "bolum": "PARTIE {0}",
   "kapak_alt": "Présentation et guide d'utilisation",
-  "kapak_rozet": "15 800+ QUESTIONS ORIGINALES",
+  "kapak_rozet": "37 400+ QUESTIONS",
   "slogan": "Lis. Résous. Vois ton résultat.",
   "maddeler": [
    "Téléchargement gratuit",
    "Aucun compte requis",
-   "Données sur ton appareil"
+   "Tes données sur ton appareil"
   ],
-  "_kaynak": "b4625907ed"
+  "kars_sutunlar": [
+   "Netice Sınav",
+   "Grandes plateformes",
+   "Petites applis",
+   "Applis étrangères"
+  ],
+  "kars_not": [
+   "oui",
+   "en partie",
+   "non"
+  ],
+  "_kaynak": "4073ec4e51"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "15 800+ QUESTIONS.\nTOUS LES EXAMENS.",
-   "metin": "Plus de quinze mille huit cents questions, trois cent quarante-cinq sujets ; tous les examens dans une seule application : Netice Sınav.",
+   "manset": "37 400+ QUESTIONS.\nTOUS LES EXAMENS.",
+   "metin": "Plus de trente-sept mille questions, plus de quatre cents sujets ; les examens de la Turquie et du monde dans une seule application : Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -38,8 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "rozet": "NOUVELLE VERSION 1.0.7",
-   "_kaynak": "fb5111c78f"
+   "_kaynak": "090ab79801"
   },
   {
    "id": "k_ozet",
@@ -178,32 +188,69 @@
    "_kaynak": "3eabc79e45"
   },
   {
-   "id": "k_mevzuat",
+   "id": "k_dunya",
    "tur": "ekran",
-   "ekran": "tel_75_mevzuat_karti",
-   "ekran_pc": "pc_75_mevzuat_karti",
-   "manset": "LA MEVZUAT CHANGE ?\nTU ES PRÉVENU.",
+   "ekran": "tel_87_uluslararasi",
+   "ekran_pc": "pc_87_uluslararasi",
+   "manset": "LES EXAMENS DU MONDE\nSONT AUSSI LÀ",
    "rozet": "NOUVEAU",
-   "metin": "Quand la mevzuat change, une carte apparaît et les questions périmées disparaissent toutes seules.",
+   "metin": "Les examens internationaux de langues et d'université sont là aussi ; ceux de la langue que tu choisis arrivent en premier.",
    "isaretler": [
     {
      "kutu": [
-      16,
-      94,
-      374,
-      382
+      18,
+      153,
+      372,
+      225
      ],
-     "kelime": "carte",
-     "yazi": "Carte mevzuat",
+     "kelime": "internationaux",
+     "yazi": "180+ examens",
      "kutu_pc": [
-      275,
-      95,
-      838,
-      308
+      241,
+      149,
+      1125,
+      222
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      250,
+      372,
+      540
+     ],
+     "kelime": "langue que tu choisis",
+     "yazi": "Anglais : tests de niveau",
+     "kutu_pc": [
+      241,
+      282,
+      1125,
+      704
      ]
     }
    ],
-   "_kaynak": "33db14b51d"
+   "_kaynak": "a5e60ac9d9"
+  },
+  {
+   "id": "k_fark",
+   "tur": "karsilastirma",
+   "baslik": "Ce qu'ils ont, on l'a aussi, et plus encore",
+   "maddeler": [
+    "Examens blancs, nets et scores",
+    "IA et question par photo",
+    "Tous les examens dans une seule appli",
+    "Sans internet, sans compte",
+    "Alerte mevzuat"
+   ],
+   "degerler": [
+    "✓✓◐✕",
+    "✓✓✕✓",
+    "✓✓✕✕",
+    "✓✕◐✕",
+    "✓✕✕✕"
+   ],
+   "metin": "Tout ce que proposent les autres applications est ici, et il y a même plus.",
+   "_kaynak": "5d0e59ce0a"
   },
   {
    "id": "k_kapanis",
@@ -221,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Bienvenue sur Netice Sınav. Dans cette vidéo, tu vas découvrir l'application de A à Z, section par section. Du KPSS, l'examen de la fonction publique, au LGS, l'examen d'entrée au lycée, du YDS, le test de niveau en langues étrangères, jusqu'aux examens de la police et de l'armée : avec plus de quinze mille huit cents questions originales, tout ce qu'il te faut pour te préparer est dans une seule application.",
-     "_kaynak": "114e9c3d31"
+     "metin": "Bienvenue sur Netice Sınav. Dans cette vidéo, tu vas découvrir l'application de A à Z, section par section. Du concours de la fonction publique à l'examen d'entrée au lycée, de l'examen de niveau en langues étrangères aux concours de police et de l'armée, jusqu'aux examens internationaux de langues et d'université : avec plus de trente-sept mille questions, tout ce qu'il te faut pour te préparer est dans une seule application.",
+     "_kaynak": "acf0675f87"
     },
     {
      "id": "d_vaat",
@@ -428,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "345 sujets, plus de 15 800 questions",
+     "baslik": "420+ sujets, plus de 37 400 questions",
      "maddeler": [
-      "Plus de 15 800 questions originales sur 345 sujets",
-      "Enseignement : examen d'entrée à l'Académie et 25 matières",
-      "LGS : Sciences, Histoire de la Révolution, Culture religieuse",
+      "17 100+ questions originales, 20 300+ en sources ouvertes",
+      "Enseignement : examen d'accès à l'Académie et 25 matières",
+      "LGS : sciences, histoire de la Révolution, culture religieuse",
       "23 langues à l'examen de langues"
      ],
-     "metin": "La banque de questions dépasse quinze mille huit cents ; les trois cent quarante-cinq sujets ont tous des questions. Pour le LGS, il y a les Sciences, l'Histoire de la Révolution et la Culture religieuse ; pour les futurs enseignants, l'examen d'entrée à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires. Le test de langues YDS propose vingt-trois langues.",
+     "metin": "La banque de questions dépasse trente-sept mille ; à côté de plus de dix-sept mille questions originales, il y a plus de vingt mille questions issues de sources sous licence ouverte. Pour le LGS, l'examen d'entrée au lycée, arrivent les sciences, l'histoire de la Révolution et la culture religieuse ; pour les futurs enseignants, l'examen d'accès à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires. À l'examen de niveau en langues étrangères, il y a vingt-trois langues.",
      "isaretler": [
       {
        "kutu": [
@@ -444,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "Sciences",
-       "yazi": "Nouveau : Sciences",
+       "kelime": "les sciences",
+       "yazi": "Nouveau : sciences",
        "kutu_pc": [
         440,
         160,
@@ -454,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "1c4ee7e6c5"
+     "_kaynak": "0fda56ba17"
     },
     {
      "id": "d_ozet",
@@ -686,6 +733,34 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_serit",
+     "tur": "ekran",
+     "ekran": "tel_58_soru_seridi",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "Bande de questions et marquage",
+     "maddeler": [
+      "Répondue verte, vide grise, marquée orange",
+      "Marque la question douteuse",
+      "Change de question en glissant ou au clavier"
+     ],
+     "metin": "Pendant un examen blanc, la bande de questions en haut avance avec toi. Les questions répondues sont vertes, les vides sont grises. Marque la question dont tu n'es pas sûr, tu y reviendras. Tu peux passer d'une question à l'autre en faisant glisser ; sur ordinateur, les flèches et les lettres des choix fonctionnent aussi.",
+     "_kaynak": "f99cd4026f"
+    },
+    {
+     "id": "d_tum_sorular",
+     "tur": "ekran",
+     "ekran": "tel_59_tum_sorular",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "Panneau Toutes les questions",
+     "maddeler": [
+      "Toutes les questions, matière par matière",
+      "Filtre : vide, marquée, répondue",
+      "Touche le numéro, va à la question"
+     ],
+     "metin": "Le panneau Toutes les questions affiche toutes les questions de l'examen, matière par matière. Avec le filtre vide, marquée ou répondue, trouve la question que tu cherches, touche son numéro et va directement dessus. Sur ordinateur, ce panneau reste toujours ouvert à droite.",
+     "_kaynak": "81ad063689"
     },
     {
      "id": "d_sonuc",
@@ -1575,14 +1650,6 @@
    "_kaynak": "a07abe9e22",
    "sahneler": [
     {
-     "id": "d_yz_acikla",
-     "tur": "ekran",
-     "ekran": "tel_51_cozum_yolu",
-     "baslik": "Explique mon erreur",
-     "metin": "Sur une question ratée, tu dis « Explique mon erreur ». L'intelligence artificielle détaille la solution pas à pas, explique pourquoi ton choix était faux et te donne une courte règle facile à retenir.",
-     "_kaynak": "d639a3da7d"
-    },
-    {
      "id": "d_yz_foto",
      "tur": "ekran",
      "ekran": "tel_53_fotograftan_soru",
@@ -1598,6 +1665,116 @@
      "metin": "Le plan hebdomadaire prépare un programme de révision sur sept jours, selon tes points faibles et le nombre de jours avant ton examen. Les fonctions d'intelligence artificielle nécessitent internet.",
      "ekran_pc": "pc_52_haftalik_plan",
      "_kaynak": "ebe9713aac"
+    }
+   ]
+  },
+  {
+   "id": "cozum",
+   "baslik": "Méthode de résolution : résoudre pas à pas",
+   "_kaynak": "d437d04e0c",
+   "sahneler": [
+    {
+     "id": "d_cozum_yontem",
+     "tur": "ekran",
+     "ekran": "tel_51_cozum_yolu",
+     "ekran_pc": "pc_51_cozum_yolu",
+     "baslik": "Méthode de résolution Netice",
+     "maddeler": [
+      "Comprendre, indice, essayer, résoudre",
+      "Examiner les choix, revoir, consolider",
+      "Type de question et mots clés surlignés"
+     ],
+     "metin": "Pour chaque question que tu n'arrives pas à résoudre ou que tu rates, ouvre la solution. La méthode de résolution Netice te guide en sept étapes : comprendre la question, demander un indice, essayer seul, résoudre pas à pas, examiner les choix, revoir le sujet et consolider avec des questions similaires. Les mots clés, comme une consigne négative, sont mis en évidence.",
+     "_kaynak": "d68056959d"
+    },
+    {
+     "id": "d_cozum_ipucu",
+     "tur": "ekran",
+     "ekran": "tel_55_testte_ipucu",
+     "baslik": "Je bloque : donne-moi un indice",
+     "maddeler": [
+      "Indices progressifs sans donner la réponse",
+      "Deux choix faux éliminés",
+      "Une réponse trouvée seul reste en mémoire"
+     ],
+     "metin": "Quand tu bloques sur un test, ne regarde pas tout de suite la réponse. Quand tu demandes un indice, l'appli te rappelle d'abord ce qui est demandé, puis l'information nécessaire du cours, et enfin élimine deux choix faux. La réponse que tu trouves toi-même reste en mémoire.",
+     "_kaynak": "0d505936c8"
+    },
+    {
+     "id": "d_cozum_ogretmen",
+     "tur": "ekran",
+     "ekran": "tel_57_ogretmen_anlatimi",
+     "baslik": "Prof IA",
+     "maddeler": [
+      "Solution pas à pas et analyse de chaque choix",
+      "Explique plus simplement ou solution approfondie",
+      "Piège, astuce d'examen, nouvelle question similaire"
+     ],
+     "metin": "Le prof IA t'explique la question sur mesure : chaque étape, pourquoi chaque choix est juste ou faux, le piège de la question et l'astuce qui fait gagner du temps à l'examen. Si tu ne comprends pas, il réexplique plus simplement ; avec Pro, la solution approfondie montre une seconde méthode et le raccourci.",
+     "_kaynak": "fef5b6e30a"
+    },
+    {
+     "id": "d_cozum_defter",
+     "tur": "ekran",
+     "ekran": "tel_56_cozum_defteri",
+     "ekran_pc": "pc_56_cozum_defteri",
+     "baslik": "Pourquoi me suis-je trompé ?",
+     "maddeler": [
+      "Choisis le type d'erreur, reçois un conseil",
+      "Vois ton erreur la plus fréquente",
+      "Explications rouvertes sans internet"
+     ],
+     "metin": "Après chaque erreur, choisis la cause : tu ne connaissais pas le sujet, tu as mal lu la question, ou tu hésitais entre deux choix. Le carnet de solutions te montre ton erreur la plus fréquente et te propose un travail sur mesure. Les explications sont conservées, et les rouvrir ne consomme aucun crédit.",
+     "_kaynak": "9659bf3e1b"
+    }
+   ]
+  },
+  {
+   "id": "sinavlar",
+   "baslik": "Examens nationaux et internationaux",
+   "_kaynak": "922b7615b2",
+   "sahneler": [
+    {
+     "id": "d_sinav_liste",
+     "tur": "ekran",
+     "ekran": "tel_86_sinav_listesi",
+     "ekran_pc": "pc_86_sinav_listesi",
+     "baslik": "Mes examens",
+     "maddeler": [
+      "Examens nationaux : le pays de ta langue",
+      "Examens internationaux",
+      "Examens d'autres pays"
+     ],
+     "metin": "La liste Mes examens se répartit en trois rubriques : examens nationaux, examens internationaux et examens d'autres pays. Les examens nationaux changent selon la langue de l'application ; en turc, ceux de la Turquie apparaissent en premier. Ajoute un examen avec la case, et choisis ton examen principal en touchant la carte.",
+     "_kaynak": "9e6d5b0813"
+    },
+    {
+     "id": "d_sinav_dunya",
+     "tur": "ekran",
+     "ekran": "tel_87_uluslararasi",
+     "ekran_pc": "pc_87_uluslararasi",
+     "baslik": "Examens internationaux",
+     "maddeler": [
+      "Niveau d'anglais, université à l'étranger",
+      "Allemand, français, espagnol, langues d'Asie",
+      "Questions dans la langue de l'examen"
+     ],
+     "metin": "Côté examens internationaux, il y a les tests de niveau d'anglais, les examens d'université et de master à l'étranger, et les examens d'allemand, de français, d'espagnol, de chinois, de japonais et de coréen. Les questions sont dans la langue de l'examen. Les autres examens, pays par pays, ont leur propre rubrique.",
+     "_kaynak": "3096b4d78e"
+    },
+    {
+     "id": "d_acik_kaynak",
+     "tur": "ekran",
+     "ekran": "tel_88_acik_kaynaklar",
+     "ekran_pc": "pc_88_acik_kaynaklar",
+     "baslik": "Sources ouvertes et licences",
+     "maddeler": [
+      "Problèmes de maths, phrases de traduction",
+      "Questions de citoyenneté, textes littéraires libres de droits",
+      "Source et licence pour chaque question"
+     ],
+     "metin": "Plus de dix-sept mille questions sont des questions originales écrites par nous. À cela s'ajoutent, issus de sources sous licence ouverte autorisant l'usage commercial, des problèmes de maths, des phrases de traduction en vingt langues, des questions de citoyenneté américaine et des textes littéraires libres de droits. Chaque question indique sa source et sa licence.",
+     "_kaynak": "d954fb6a2d"
     }
    ]
   },
@@ -1664,6 +1841,76 @@
      "metin": "Partout où tu bloques, le Guide d'utilisation du menu est là. Chaque section a sa vidéo commentée ; tu peux télécharger et partager les vidéos, et imprimer le guide en PDF.",
      "ekran_pc": "pc_90_kilavuz",
      "_kaynak": "8d4e80424a"
+    }
+   ]
+  },
+  {
+   "id": "neden",
+   "baslik": "Pourquoi Netice Sınav ?",
+   "_kaynak": "141770dd03",
+   "sahneler": [
+    {
+     "id": "d_kars_ortak",
+     "tur": "karsilastirma",
+     "baslik": "Ce qu'ils ont, on l'a aussi",
+     "maddeler": [
+      "Cours et résumés",
+      "Banque de questions et corrigés",
+      "Examen chronométré réel, nets et score",
+      "IA : explique mon erreur",
+      "Résolution par photo",
+      "Répétition espacée et cartes intelligentes",
+      "Duels et ligue hebdomadaire",
+      "Examen à l'échelle nationale",
+      "Calcul des points",
+      "Jeux de mots et prononciation"
+     ],
+     "degerler": [
+      "✓✓◐◐",
+      "✓✓✓◐",
+      "✓✓◐✕",
+      "✓✓◐✓",
+      "✓✓✕✓",
+      "✓◐◐✓",
+      "✓◐◐◐",
+      "✓✓◐✕",
+      "✓✓✓✕",
+      "✓◐◐✓"
+     ],
+     "metin": "Tout ce que tu cherches dans des applications similaires, Netice Sınav l'a aussi : cours, banque de questions corrigées, examens blancs chronométrés, explication des erreurs par IA, résolution par photo, cartes intelligentes, duels et ligue, examens à l'échelle nationale, calcul des points et jeux de mots. Le tout dans une seule application.",
+     "_kaynak": "d38ebff42f"
+    },
+    {
+     "id": "d_kars_fazla",
+     "tur": "karsilastirma",
+     "rozet": "UNIQUEMENT SUR NETICE SINAV",
+     "baslik": "Chez nous, il y a plus",
+     "maddeler": [
+      "Tous les examens dans une seule appli",
+      "Travail sans internet",
+      "Utilisation sans compte",
+      "Podcast et questions depuis tes notes",
+      "Alerte quand la mevzuat change",
+      "Aptitude physique et entraînement à l'entretien",
+      "Téléphone, tablette et ordinateur",
+      "Menu en 15 langues",
+      "Lien avec l'enseignant",
+      "Version sans pub à petit prix"
+     ],
+     "degerler": [
+      "✓✓✕✕",
+      "✓✕◐◐",
+      "✓✕◐✕",
+      "✓✕✕◐",
+      "✓✕✕✕",
+      "✓✕✕✕",
+      "✓◐✕✓",
+      "✓✕✕✓",
+      "✓◐✕✕",
+      "✓✕◐✕"
+     ],
+     "metin": "Et il y a même des choses que tu ne trouveras pas ailleurs. Tous les examens au même endroit, tu travailles sans internet et sans compte. Tu crées des podcasts et des questions à partir de tes notes, et tu es prévenu quand la mevzuat change. Pour les candidats police et armée, il y a l'aptitude physique et l'entraînement à l'entretien. Sur téléphone, tablette, ordinateur, en quinze langues ; relié à ton professeur, à prix abordable.",
+     "_kaynak": "fa04618f4f"
     }
    ]
   },
