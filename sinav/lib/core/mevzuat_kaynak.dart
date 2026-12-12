@@ -87,7 +87,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'kabahatler', ad: 'Kabahatler Kanunu', kisa: 'Kabahatler K.', no: 5326, tur: 1, tertip: 5, mid: '103475', metinTarihi: '2026-12-12', konular: ['huk_ceza_genel', 'kol_yetki_kavram', 'km_kabahatler']),
   Kanun(id: 'ktk', ad: 'Karayolları Trafik Kanunu', kisa: 'KTK', no: 2918, tur: 1, tertip: 5, mid: '102918', metinTarihi: '2026-12-12', konular: ['trafik_kurallari', 'trafik_isaretleri', 'km_ktk']),
   Kanun(id: 'tsk_personel', ad: 'Türk Silahlı Kuvvetleri Personel Kanunu', kisa: 'TSK Personel K.', no: 926, tur: 1, tertip: 5, mid: '102954', metinTarihi: '2026-12-12', konular: ['ask_teskilat', 'ask_rutbe', 'ask_deger', 'km_tsk_personel']),
-  Kanun(id: 'askeri_ceza', ad: 'Askeri Ceza Kanunu', kisa: 'Askeri Ceza K.', no: 1632, tur: 1, tertip: 3, mid: '103426', metinTarihi: '2026-12-12', rg: '1930-06-15', konular: ['ask_deger']),
+  Kanun(id: 'askeri_ceza', ad: 'Askeri Ceza Kanunu', kisa: 'Askeri Ceza K.', no: 1632, tur: 1, tertip: 3, mid: '103426', metinTarihi: '2026-12-12', rg: '1930-06-15', konular: ['ask_deger', 'km_askeri_ceza']),
   Kanun(id: 'bekci', ad: 'Çarşı ve Mahalle Bekçileri Kanunu', kisa: 'Bekçi K.', no: 7245, tur: 1, tertip: 5, mid: '104178', metinTarihi: '2026-12-12', rg: '2020-06-18', konular: ['km_bekci']),
   Kanun(id: 'il_idaresi', ad: 'İl İdaresi Kanunu', kisa: 'İl İdaresi K.', no: 5442, tur: 1, tertip: 3, mid: '104572', metinTarihi: '2026-12-12', rg: '1949-06-18', konular: ['km_il_idaresi']),
   Kanun(id: 'kolluk_gozetim', ad: 'Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun', kisa: 'Kolluk Gözetim K.', no: 6713, tur: 1, tertip: 5, mid: '104411', metinTarihi: '2026-12-12', rg: '2016-05-20', konular: ['km_kolluk_gozetim']),

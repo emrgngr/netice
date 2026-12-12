@@ -1512,6 +1512,492 @@
      "k": "211 m. 92"
     }
    ]
+  },
+  {
+   "id": "km_askeri_ceza",
+   "title": "Askerî Ceza Kanunu (1632)",
+   "minutes": 7,
+   "kaynak": "1632 sayılı Askerî Ceza Kanunu (RG 15.06.1930/1520)",
+   "summary": [
+    [
+     "Genel hükümler ve kavramlar (m. 1–17)",
+     "TCK’nın genel esasları, Kanun’da aksi yazılı değilse askerî suçlara da uygulanır; askerî şahısların askerî olmayan suçlarına TCK uygulanır. Askerî şahıslar: subaylar, astsubaylar, MSB ve TSK’da çalışan sivil personel, uzman erbaş, sözleşmeli erbaş ve er, erbaş ve erler ile askerî öğrencilerdir; ihtiyatlar askerî hizmette bulundukları sürece Kanun’a tabidir. Yabancı ülkede Türk askerî birliğinde işlenen askerî suçlar Türkiye’de işlenmiş sayılır, MSB talebiyle yeniden yargılanır. Harp hükümleri seferberlik, sıkıyönetim ve isyan gibi hâllerde uygulanır. Silahlı eşkıya düşman sayılır. Toplu asker karşısı için amir ve fail dışında hizmet amacıyla toplanmış en az yedi asker gerekir. 2017 Anayasa değişikliğiyle askerî mahkemeler kaldırılmış, askerî suçlar adli yargıda görülür; savaş hâlinde askerî mahkeme kurulabilir."
+    ],
+    [
+     "Askerlik yükümlülüğünden kaçma ve firar (m. 63–79)",
+     "Barışta yoklama kaçağı, bakaya ve sevk edildiği birliğe katılmayanlar, idari para cezası kesinleştikten sonra dört ay içinde gelirlerse altı aya kadar, yakalanırlarsa iki aydan altı aya kadar hapisle cezalandırılır; süre uzadıkça ceza artar. Firar: kıtasından izinsiz altı günden fazla uzaklaşan veya izinden altı gün içinde dönmeyen bir yıldan üç yıla kadar hapis alır; silahla kaçma, hizmet sırasında kaçma ve mükerrirlikte ceza iki yıldan az olamaz; seferberlikte süreler yarıya iner. Yurt dışında izinsiz üç günü geçiren yabancı ülkeye kaçmış sayılır (bir yıldan beş yıla kadar). Süre içinde yakalananlara iki aydan altı aya kadar hapis verilir. Altı hafta (seferberlikte bir hafta) içinde kendiliğinden dönen kaçağın cezası yarısına kadar indirilir. Kendini askerliğe yaramaz hâle getiren bir yıldan beş yıla kadar hapis alır."
+    ],
+    [
+     "İtaat ve disipline karşı suçlar (m. 84–118)",
+     "Bilerek asılsız şikâyette bulunan üç aya kadar hapis alır. Amire veya üste hakaret üç aydan bir yıla, hizmet sırasında altı aydan üç yıla kadar hapisle cezalandırılır. Hizmete ilişkin emri hiç yapmayan bir aydan bir yıla, emri açıkça reddeden veya tekrarlanan emri yapmayan üç aydan iki yıla kadar hapis alır; toplu asker karşısında, silahlı iken veya hizmetten sıyrılmak için itaatsizlikte ceza ağırlaşır. Mukavemet, amiri zor ve tehditle emri yapmaktan alıkoymaya kalkışmaktır. Amire fiilen taarruz üç yıldan az olmamak üzere hapisle cezalandırılır. Amir astını tahrik ederse astın cezası hafifletilir. Astını döven veya ona kötü muamele eden amir iki yıla kadar hapis alır."
+    ],
+    [
+     "Hizmete ilişkin diğer suçlar ve siyasi yasak (m. 121–149)",
+     "Hizmete ilişkin kasten gerçeğe aykırı rapor veya resmî evrak düzenleyen altı aydan üç yıla kadar hapis alır. Askerî şahıslardan siyasi partiye giren, siyasi amaçla toplantı yapan, nutuk ve demeç veren, siyasi beyanname hazırlayan bir aydan beş yıla kadar hapisle cezalandırılır; seferberlikte ceza iki katıdır. Kıta, karargâh veya askerî kurumlarda ya da görev sırasında uyuşturucu kullanma veya kullanmayı kolaylaştırma suçlarında TCK hükümleri uygulanır. Disiplin hükümleri 2013’te 6413 sayılı Kanun’a taşınmıştır. Ölüm cezası 2004’te kaldırılmış, yerine ağırlaştırılmış müebbet hapis uygulanır."
+    ]
+   ],
+   "mustKnow": [
+    "Askerî olmayan suçlara TCK uygulanır (m. 2).",
+    "MSB ve TSK sivil personeli de askerî şahıs sayılır (m. 3).",
+    "Silahlı eşkıya düşman sayılır (m. 10).",
+    "Toplu asker karşısı: en az 7 asker (m. 14).",
+    "Firar: izinsiz 6 günden fazla uzaklaşma; 1–3 yıl hapis (m. 66).",
+    "Yabancı ülkeye kaçma: yurt dışında izinsiz 3 günü geçirme; 1–5 yıl (m. 67).",
+    "Süre içinde yakalanana 2–6 ay hapis (m. 68).",
+    "6 hafta (seferberlikte 1 hafta) içinde dönen kaçağın cezası yarısına kadar iner (m. 73).",
+    "Emri hiç yapmama 1 ay–1 yıl; açıkça reddetme 3 ay–2 yıl (m. 87).",
+    "Siyasi faaliyet suçu 1 ay–5 yıl; seferberlikte 2 kat (m. 148).",
+    "2017’den beri askerî suçlar adli yargıda görülür; savaşta askerî mahkeme kurulabilir."
+   ],
+   "haps": [
+    {
+     "f": "6 gün → firar",
+     "b": "Kıtasından izinsiz altı günden fazla uzaklaşan ya da izinden altı gün içinde dönmeyen firar etmiş olur.",
+     "hot": true
+    },
+    {
+     "f": "Yurt dışı: 3 gün",
+     "b": "İzinsiz yurt dışında üç günü geçiren yabancı ülkeye kaçmış sayılır; seferberlikte süre bir güne iner.",
+     "hot": true
+    },
+    {
+     "f": "6 hafta pişmanlık",
+     "b": "Altı hafta içinde (seferberlikte bir hafta) kendiliğinden dönen kaçağın cezası yarısına kadar indirilir.",
+     "hot": true
+    },
+    {
+     "f": "7 asker = toplu",
+     "b": "Toplu asker karşısında sayılmak için amir ve fail dışında en az yedi askerî şahıs gerekir.",
+     "hot": false
+    },
+    {
+     "f": "Eşkıya = düşman",
+     "b": "1632 m. 10: silahlı eşkıya düşman sayılır.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "1632 sayılı Askerî Ceza Kanunu’na göre askerî şahısların askerî olmayan suçlarına hangi kanun uygulanır?",
+     "o": [
+      "Askerî Ceza Kanunu",
+      "Türk Ceza Kanunu",
+      "TSK Disiplin Kanunu",
+      "İç Hizmet Kanunu",
+      "Kabahatler Kanunu"
+     ],
+     "a": 1,
+     "e": "1632 m. 2: askerî şahısların askerî olmayan suçları için Türk Ceza Kanunu hükümleri uygulanır.",
+     "l": 1,
+     "k": "1632 m. 2"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre aşağıdakilerden hangisi askerî şahıs sayılmaz?",
+     "o": [
+      "Uzman erbaş",
+      "Askerî öğrenci",
+      "MSB kadrosunda çalışan sivil memur",
+      "Sözleşmeli er",
+      "Emniyet Genel Müdürlüğünde görevli polis memuru"
+     ],
+     "a": 4,
+     "e": "1632 m. 3: askerî şahıslar subaylar, astsubaylar, MSB ve TSK kadro ve kuruluşunda çalışan sivil personel, uzman erbaş, sözleşmeli erbaş ve er, erbaş ve erler ile askerî öğrencilerdir. Polis memuru askerî şahıs değildir.",
+     "l": 1,
+     "k": "1632 m. 3"
+    },
+    {
+     "q": "İhtiyat askerî şahıslar hangi süre içinde Askerî Ceza Kanunu’na tabidir?",
+     "o": [
+      "Hiçbir zaman",
+      "Ömür boyu",
+      "Askerî hizmette bulundukları müddetçe",
+      "Yalnız savaşta",
+      "Yalnız terhislerinden sonraki bir yıl"
+     ],
+     "a": 2,
+     "e": "1632 m. 4: ihtiyat askerî şahıslar askerî hizmetlerde bulundukları müddetçe bu Kanun hükümlerine tabidir.",
+     "l": 1,
+     "k": "1632 m. 4"
+    },
+    {
+     "q": "Asker kişilerin yabancı ülkelerdeki Türk askerî birliklerinde işledikleri askerî suçlar hakkında hangisi doğrudur?",
+     "o": [
+      "Türk hukukuna göre yargılanamaz",
+      "Türkiye’de işlenmiş sayılır; yabancı ülkede hüküm verilse bile MSB talebiyle Türkiye’de yeniden yargılanır",
+      "Yalnız yabancı ülke mahkemesi yargılar",
+      "Uluslararası Ceza Mahkemesi yargılar",
+      "Yalnız disiplin cezası verilir"
+     ],
+     "a": 1,
+     "e": "1632 m. 5: bu suçlar Türkiye’de işlenmiş sayılır; yabancı ülkede hüküm verilmiş olsa bile MSB’nin talebiyle Türkiye’de yeniden muhakeme olunur ve infaz edilen ceza indirilir.",
+     "l": 2,
+     "k": "1632 m. 5"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre silahlı eşkıya hangi statüdedir?",
+     "o": [
+      "Sivil sayılır",
+      "Asker sayılır",
+      "Düşman sayılır",
+      "Harp esiri sayılır",
+      "Müttefik sayılır"
+     ],
+     "a": 2,
+     "e": "1632 m. 10: silahlı eşkıya düşman sayılır.",
+     "l": 1,
+     "k": "1632 m. 10"
+    },
+    {
+     "q": "Bir fiilin “toplu erbaş ve er karşısında” işlenmiş sayılması için amir ve fail dışında en az kaç askerî şahıs bulunmalıdır?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "12"
+     ],
+     "a": 2,
+     "e": "1632 m. 14: amir veya üst ile fail ve şeriklerden başka askerî hizmet maksadıyla toplanmış en az 7 askerî şahsın bulunması şarttır.",
+     "l": 2,
+     "k": "1632 m. 14"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre “kıta” kelimesi neyi kapsar?",
+     "o": [
+      "Yalnız tümen ve kolorduları",
+      "Subay komutasında bulunan her birliği",
+      "Yalnız kara kuvvetlerini",
+      "Yalnız gemileri",
+      "Askerlik şubelerini"
+     ],
+     "a": 1,
+     "e": "1632 m. 16: “ordu” kelimesi kara, deniz ve hava kuvvetlerini; “kıta” kelimesi subay kumandasında bulunan her birliği kapsar.",
+     "l": 2,
+     "k": "1632 m. 16"
+    },
+    {
+     "q": "1632 sayılı Kanun’da “seferberlikte” kaydıyla sınırlanan ceza hükümlerine ne ad verilir?",
+     "o": [
+      "Disiplin hükümleri",
+      "Harp hükümleri",
+      "Barış hükümleri",
+      "İdari hükümler",
+      "Geçici hükümler"
+     ],
+     "a": 1,
+     "e": "1632 m. 7: “seferberlikte” tabiriyle sınırlanan ceza hükümleri harp hükümleridir; genel ve kısmi seferberlik, kararla sıkıyönetim bölgeleri, fesat ve isyan gibi hâllerde uygulanır.",
+     "l": 2,
+     "k": "1632 m. 7"
+    },
+    {
+     "q": "2017 Anayasa değişikliğinden sonra barış zamanında asker kişilerin askerî suçlarına hangi yargı bakar?",
+     "o": [
+      "Askerî mahkemeler",
+      "Disiplin mahkemeleri",
+      "Adli yargı mahkemeleri",
+      "Danıştay",
+      "Anayasa Mahkemesi"
+     ],
+     "a": 2,
+     "e": "2017 Anayasa değişikliğiyle (Anayasa m. 145) askerî mahkemeler kaldırılmış, askerî suçlar adli yargıda görülür; yalnız savaş hâlinde asker kişilerin askerî suçları için askerî mahkemeler kurulabilir.",
+     "l": 2,
+     "k": "Anayasa m. 145"
+    },
+    {
+     "q": "1632 sayılı Kanun m. 66’ya göre kıtasından izinsiz olarak kaç günden fazla uzaklaşan askerî şahıs firar suçunu işlemiş olur?",
+     "o": [
+      "3",
+      "6",
+      "10",
+      "15",
+      "30"
+     ],
+     "a": 1,
+     "e": "1632 m. 66/1-a: kıtasından veya görev yerinden izinsiz olarak 6 günden fazla uzaklaşanlar bir yıldan üç yıla kadar hapisle cezalandırılır.",
+     "l": 1,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "Firar suçunun temel cezası nedir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Yalnız disiplin cezası",
+      "Adli para cezası"
+     ],
+     "a": 1,
+     "e": "1632 m. 66/1: firar eden askerî şahıslar bir yıldan üç yıla kadar hapsolunur.",
+     "l": 1,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi firarda hapis cezasının iki yıldan aşağı olamayacağı hâllerden biri değildir?",
+     "o": [
+      "Silah veya mühimmatla kaçmak",
+      "Hizmet yaparken kaçmak",
+      "Mükerrir olmak",
+      "Kaçarken nakil vasıtası götürmek",
+      "Kaçmadan önce amirine dilekçe vermek"
+     ],
+     "a": 4,
+     "e": "1632 m. 66/2: fail silah, mühimmat, teçhizat, nakil vasıtası veya ordu hizmetine tahsisli bir şeyi götürmüşse, hizmet yaparken kaçmışsa veya mükerrirse ceza iki yıldan aşağı olamaz.",
+     "l": 2,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "Seferberlikte firar suçundaki süreler nasıl değişir?",
+     "o": [
+      "İki katına çıkar",
+      "Değişmez",
+      "Yarıya indirilir",
+      "Bir güne iner",
+      "Kaldırılır"
+     ],
+     "a": 2,
+     "e": "1632 m. 66/3: seferberlikte bu maddede yazılı mehiller (süreler) yarıya indirilir.",
+     "l": 2,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "İzinli olduğu durumlar hariç, ülke sınırları dışında kaç günü geçiren asker kişi yabancı ülkeye kaçmış sayılır?",
+     "o": [
+      "1",
+      "3",
+      "6",
+      "10",
+      "15"
+     ],
+     "a": 1,
+     "e": "1632 m. 67/A: izinli olduğu durumlar hariç ülke sınırları dışında 3 günü geçirenler yabancı ülkeye kaçmış sayılır ve bir seneden beş seneye kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 67"
+    },
+    {
+     "q": "Seferberlik ve savaş hâlinde yabancı ülkeye kaçma suçundaki süre ne olur?",
+     "o": [
+      "Bir güne iner",
+      "Altı güne çıkar",
+      "Değişmez",
+      "İki güne iner",
+      "On güne çıkar"
+     ],
+     "a": 0,
+     "e": "1632 m. 67 son fıkra: seferberlik ve savaş hâlinde bu maddede yazılı mehil bir güne iner.",
+     "l": 3,
+     "k": "1632 m. 67"
+    },
+    {
+     "q": "Firar veya yabancı ülkeye kaçma süreleri dolmadan yakalanan asker kişiye hangi ceza verilir?",
+     "o": [
+      "Ceza verilmez",
+      "İki aydan altı aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıl hapis",
+      "Yalnız uyarma"
+     ],
+     "a": 1,
+     "e": "1632 m. 68: 66 ve 67. maddelerdeki süreler içinde yakalananlara iki aydan altı aya kadar hapis cezası verilir; silahla kaçma veya hizmet sırasında kaçmada gün unsuru aranmaz.",
+     "l": 2,
+     "k": "1632 m. 68"
+    },
+    {
+     "q": "Kaçtığından itibaren kaç hafta içinde kendiliğinden geri gelen kaçağın cezası yarısına kadar indirilir?",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 2,
+     "e": "1632 m. 73: kaçak, kaçtığından 6 hafta, seferberlikte 1 hafta içinde kendiliğinden geri gelirse cezası yarısına kadar indirilir.",
+     "l": 2,
+     "k": "1632 m. 73"
+    },
+    {
+     "q": "Barışta bakaya kalan bir yükümlü, idari para cezası kesinleştikten sonra dört ay içinde kendiliğinden gelirse hangi ceza öngörülür?",
+     "o": [
+      "Ceza verilmez",
+      "Altı aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıl hapis",
+      "Müebbet hapis"
+     ],
+     "a": 1,
+     "e": "1632 m. 63/1: dört ay içinde gelenler altı aya kadar, yakalananlar iki aydan altı aya kadar hapisle cezalandırılır; süre uzadıkça cezalar artar.",
+     "l": 3,
+     "k": "1632 m. 63"
+    },
+    {
+     "q": "Kendisini kasten askerliğe yaramayacak hâle getiren askerî şahsın temel cezası nedir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Bir yıldan beş yıla kadar hapis",
+      "Yalnız disiplin cezası",
+      "Adli para cezası",
+      "Ceza verilmez"
+     ],
+     "a": 1,
+     "e": "1632 m. 79/1: kendisini kasten sakatlayan veya askerliğe yaramayacak hâle getiren bir seneden beş seneye kadar hapisle cezalandırılır; seferberlikte ve düşman karşısında ceza ağırlaşır.",
+     "l": 2,
+     "k": "1632 m. 79"
+    },
+    {
+     "q": "Doğru olmadığını bildiği iddialarla şikâyette bulunan askerî şahsa hangi ceza verilir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıl hapis",
+      "Ceza verilmez",
+      "Yalnız kınama"
+     ],
+     "a": 0,
+     "e": "1632 m. 84/1: doğru olmadığını bildiği iddialarla şikâyete kalkışan üç aya kadar hapsolunur.",
+     "l": 2,
+     "k": "1632 m. 84"
+    },
+    {
+     "q": "Amire veya üste hizmet esnasında hakaret eden askerî şahsa verilecek ceza hangisidir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Üç aydan bir yıla kadar hapis",
+      "Altı aydan üç yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Adli para cezası"
+     ],
+     "a": 2,
+     "e": "1632 m. 85/1: amire veya üste hakaret üç aydan bir yıla kadar; hizmet esnasında veya hizmete ilişkin bir muameleden dolayı olursa altı aydan üç yıla kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 85"
+    },
+    {
+     "q": "Hizmete ilişkin emri hiç yapmayan asker kişinin cezası nedir?",
+     "o": [
+      "Bir aydan bir yıla kadar hapis",
+      "Üç aydan iki yıla kadar hapis",
+      "Beş yıl ağır hapis",
+      "Yalnız uyarma",
+      "Ceza verilmez"
+     ],
+     "a": 0,
+     "e": "1632 m. 87/1: hizmete ilişkin emri hiç yapmayanlar bir aydan bir yıla kadar; emri açıkça reddeden veya tekrar edilen emri yapmayanlar üç aydan iki yıla kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 87"
+    },
+    {
+     "q": "Emrin yerine getirilmesini söz veya fiille açıkça reddeden asker kişiye hangi ceza verilir?",
+     "o": [
+      "Bir aya kadar hapis",
+      "Üç aydan iki yıla kadar hapis",
+      "Bir yıldan beş yıla kadar hapis",
+      "Yalnız kınama",
+      "Adli para cezası"
+     ],
+     "a": 1,
+     "e": "1632 m. 87/1: emri açıkça reddeden veya emir tekrar edildiği hâlde yapmayanlar üç aydan iki yıla kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 87"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre “mukavemet” suçu nedir?",
+     "o": [
+      "Emri geç yapmak",
+      "Amiri zor ve tehditle hizmet emrini yapmaktan alıkoymaya veya bir muameleyi yapmaya zorlamaya kalkışmak",
+      "Amire yazılı hakaret etmek",
+      "İzinden geç dönmek",
+      "Nöbet yerinde uyumak"
+     ],
+     "a": 1,
+     "e": "1632 m. 90/1: bir amiri veya üstü zor ve tehdit ile hizmet emrini yapmaktan men etmeye veya hizmete ilişkin bir muameleyi yapmaya ya da yapmamaya zorlamaya kalkışan mukavemet suçunu işlemiş olur.",
+     "l": 2,
+     "k": "1632 m. 90"
+    },
+    {
+     "q": "Amire veya üste fiilen taarruz eden askerî şahsa (az vahim hâl dışında) verilecek hapis cezasının alt sınırı nedir?",
+     "o": [
+      "Bir ay",
+      "Altı ay",
+      "Bir yıl",
+      "Üç yıl",
+      "On yıl"
+     ],
+     "a": 3,
+     "e": "1632 m. 91/1: amire veya üste fiilen taarruz eden ya da taarruza teşebbüs eden üç seneden, az vahim hâllerde altı aydan aşağı olmamak üzere hapsolunur.",
+     "l": 3,
+     "k": "1632 m. 91"
+    },
+    {
+     "q": "Amir, askerî nizamlara aykırı davranarak astını tahrik eder ve ast hemen amire hakaret ederse astın cezası ne olur?",
+     "o": [
+      "Artırılır",
+      "Değişmez",
+      "Hafifletilir",
+      "Ölüm cezasına çevrilir",
+      "Kaldırılır ve amir cezalandırılmaz"
+     ],
+     "a": 2,
+     "e": "1632 m. 92: amir veya üst nizamlara aykırı muamele veya yetkisini aşma suretiyle astı tahrik eder ve ast hemen 84–91. maddelerdeki suçlardan birini işlerse astın cezası hafifletilir; tahrik eden amir de cezalandırılır.",
+     "l": 3,
+     "k": "1632 m. 92"
+    },
+    {
+     "q": "Astını döven veya onun başka askerlerce kötü muameleye uğramasına göz yuman amirin cezası nedir?",
+     "o": [
+      "Ceza verilmez",
+      "İki yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Yalnız uyarma",
+      "Müebbet hapis"
+     ],
+     "a": 1,
+     "e": "1632 m. 117/1: astını kasten itip kakan, döven, sağlığını bozan, hizmetini lüzumsuz zorlaştıran veya başkalarınca kötü muameleye uğramasına müsamaha eden amir veya üst iki yıla kadar hapsolunur.",
+     "l": 2,
+     "k": "1632 m. 117"
+    },
+    {
+     "q": "Hizmete ilişkin olarak kasten gerçeğe aykırı rapor düzenleyen askerî şahsın cezası nedir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Altı aydan üç yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Yalnız disiplin cezası",
+      "Ceza verilmez"
+     ],
+     "a": 1,
+     "e": "1632 m. 134/1: hizmete veya verilen bir göreve ilişkin kasten gerçeğe aykırı rapor, layiha veya resmî evrak düzenleyen ya da veren altı aydan üç seneye kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 134"
+    },
+    {
+     "q": "Siyasi bir partiye giren askerî şahsa (fiil daha ağır bir suç oluşturmuyorsa) hangi ceza verilir?",
+     "o": [
+      "Bir aydan beş yıla kadar hapis",
+      "Yalnız uyarma",
+      "Adli para cezası",
+      "On yıl hapis",
+      "Ceza verilmez"
+     ],
+     "a": 0,
+     "e": "1632 m. 148: siyasi partiye giren, siyasi amaçla toplantı yapan, nutuk veya demeç veren, siyasi beyanname hazırlayan askerî şahıslar bir aydan beş yıla kadar hapisle cezalandırılır; seferberlikte ceza iki katına çıkar.",
+     "l": 2,
+     "k": "1632 m. 148"
+    },
+    {
+     "q": "Kıta veya askerî kurumda uyuşturucu madde kullanan askerî şahıs hakkında hangi hükümler uygulanır?",
+     "o": [
+      "Yalnız disiplin hükümleri",
+      "Türk Ceza Kanunu’nun bu suçlara ilişkin hükümleri",
+      "Kabahatler Kanunu",
+      "İç Hizmet Kanunu",
+      "Hiçbir hüküm uygulanmaz"
+     ],
+     "a": 1,
+     "e": "1632 m. 149: kıta, karargâh veya askerî kurumlarda ya da görev sırasında uyuşturucu kullanma, bulundurma veya kullanmayı kolaylaştırma suçlarında TCK’nın ilgili hükümleri uygulanır.",
+     "l": 2,
+     "k": "1632 m. 149"
+    }
+   ]
   }
  ]
 }
