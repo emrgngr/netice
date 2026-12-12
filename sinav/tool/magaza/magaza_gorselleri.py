@@ -27,10 +27,10 @@ WHITE = (255, 255, 255)
 
 # (ekran, başlık TR, alt satır TR, başlık EN, alt satır EN)
 PHONE = [
-    ('tel_01_ana_gunduz', 'Sınavına her gün\nbir adım daha yaklaş', 'KPSS, YKS, LGS, YDS, ALES, DGS ve 60+ sınav',
-     'Get closer to your exam\nevery single day', 'KPSS, YKS, LGS, YDS, ALES, DGS and 60+ exams'),
-    ('tel_05_soru_gunduz', '15.000+ özgün soru', 'Her soruda açıklama ve dayanak',
-     '15,000+ original questions', 'Every answer explained, with its source'),
+    ('tel_01_ana_gunduz', 'Sınavına her gün\nbir adım daha yaklaş', 'KPSS, YKS, LGS, YDS, IELTS, SAT ve 180+ sınav',
+     'Get closer to your exam\nevery single day', 'KPSS, YKS, LGS, YDS, IELTS, SAT and 180+ exams'),
+    ('tel_05_soru_gunduz', '37.400+ soru', 'Her soruda açıklama ve dayanak',
+     '37,400+ questions', 'Every answer explained, with its source'),
     ('tel_03_konu_ozeti_gunduz', 'Konu özetleri\nve hap bilgiler', 'Sınavda çıkan her şey, kısa ve net',
      'Topic summaries\nand quick facts', 'Everything the exam asks, short and clear'),
     ('tel_06_sonuc_gunduz', 'Süreli denemeler,\nnet ve puan', 'Gerçek sınav gibi çöz, sonucunu hemen gör',
@@ -48,7 +48,7 @@ PHONE = [
 DESKTOP = [
     ('pc_01_ana_gunduz', 'Bilgisayarda da çalış', 'Windows ve Mac için Netice Sınav', 'Study on your computer too', 'Netice Sınav for Windows and Mac'),
     ('pc_03_konu_ozeti_gunduz', 'Konu özetleri ve hap bilgiler', 'Geniş ekranda iki bölmeli okuma', 'Topic summaries and quick facts', 'Two-pane reading on a big screen'),
-    ('pc_05_soru_gunduz', '15.000+ özgün soru', 'Her soruda açıklama ve dayanak', '15,000+ original questions', 'Every answer explained, with its source'),
+    ('pc_05_soru_gunduz', '37.400+ soru', 'Her soruda açıklama ve dayanak', '37,400+ questions', 'Every answer explained, with its source'),
     ('pc_06_sonuc_gunduz', 'Süreli denemeler', 'Net, puan ve konu konu analiz', 'Timed mock exams', 'Net score, points and topic analysis'),
     ('pc_70_guvenlik_merkezi_gunduz', 'Güvenlik ve Askerî bölümü', 'Polis, jandarma, sahil güvenlik ve TSK sınavları', 'Security and Military section', 'Police, gendarmerie, coast guard and armed forces exams'),
     ('pc_31_podcast_oynatici_gunduz', 'Podcast olarak dinle', 'Stüdyo sesiyle konu anlatımı', 'Listen as a podcast', 'Topics told in studio voices'),
@@ -252,8 +252,8 @@ def feature_graphic(lang, out):
     c.paste(ic, (60, 70), ic)
     d.text((230, 82), 'Netice Sınav', font=font('800ExtraBold', 52), fill=WHITE)
     d.text((232, 150), 'Oku. Çöz. Neticeyi gör.' if lang == 'tr' else 'Read. Solve. See the result.', font=font('600SemiBold', 26), fill=MINT)
-    lines = (['15.000+ özgün soru · 60+ sınav', 'Konu özeti · Hap bilgi · Deneme', 'Podcast · Düello · Güvenlik ve Askerî']
-             if lang == 'tr' else ['15,000+ original questions · 60+ exams', 'Summaries · Quick facts · Mock exams', 'Podcast · Duels · Security & Military'])
+    lines = (['37.400+ soru · 180+ sınav', 'Konu özeti · Hap bilgi · Deneme', 'Podcast · Düello · Güvenlik ve Askerî']
+             if lang == 'tr' else ['37,400+ questions · 180+ exams', 'Summaries · Quick facts · Mock exams', 'Podcast · Duels · Security & Military'])
     y = 268
     for ln in lines:
         d.ellipse([64, y + 11, 76, y + 23], fill=EMERALD)
