@@ -119,7 +119,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'sivil_savunma', ad: 'Sivil Savunma Kanunu', kisa: 'Sivil Savunma K.', no: 7126, tur: 1, tertip: 3, mid: '105097', metinTarihi: '2026-12-12', rg: '1958-06-13', konular: ['km_sivil_savunma']),
   Kanun(id: 'pasaport', ad: 'Pasaport Kanunu', kisa: 'Pasaport K.', no: 5682, tur: 1, tertip: 3, mid: '103414', metinTarihi: '2026-12-12', rg: '1950-07-24', konular: ['km_pasaport']),
   Kanun(id: 'yukk', ad: 'Yabancılar ve Uluslararası Koruma Kanunu', kisa: 'YUKK', no: 6458, tur: 1, tertip: 5, mid: '103119', metinTarihi: '2026-12-12', konular: ['km_yukk']),
-  Kanun(id: 'insan_ticareti', ad: 'İnsan Ticaretiyle Mücadele ve Mağdurların Korunması Hakkında Yönetmelik', kisa: 'İnsan Ticareti Yön.', no: 21459, tur: 7, tertip: 5, mid: '106984', metinTarihi: '2026-12-12', rg: '2016-03-17', konular: []),
+  Kanun(id: 'insan_ticareti', ad: 'İnsan Ticaretiyle Mücadele ve Mağdurların Korunması Hakkında Yönetmelik', kisa: 'İnsan Ticareti Yön.', no: 21459, tur: 7, tertip: 5, mid: '106984', metinTarihi: '2026-12-12', rg: '2016-03-17', konular: ['km_insan_ticareti']),
   Kanun(id: 'askeri_yasak', ad: 'Askeri Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu', kisa: 'Askerî Yasak Bölgeler K.', no: 2565, tur: 1, tertip: 5, mid: '104184', metinTarihi: '2026-12-12', rg: '1981-12-22', konular: []),
   Kanun(id: 'trafik_yonetmelik', ad: 'Karayolları Trafik Yönetmeliği', kisa: 'Trafik Yön.', no: 8182, tur: 7, tertip: 5, mid: '112999', metinTarihi: '2026-12-12', rg: '1997-07-18', konular: []),
   Kanun(id: 'karayolu_tasima', ad: 'Karayolu Taşıma Kanunu', kisa: 'Karayolu Taşıma K.', no: 4925, tur: 1, tertip: 5, mid: '103656', metinTarihi: '2026-12-12', konular: []),
