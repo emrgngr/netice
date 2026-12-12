@@ -77,7 +77,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'hmk', ad: 'Hukuk Muhakemeleri Kanunu', kisa: 'HMK', no: 6100, tur: 1, tertip: 5, konular: ['huk_usul']),
   Kanun(id: 'ttk', ad: 'Türk Ticaret Kanunu', kisa: 'TTK', no: 6102, tur: 1, tertip: 5, konular: ['huk_ticaret']),
   Kanun(id: 'iyuk', ad: 'İdari Yargılama Usulü Kanunu', kisa: 'İYUK', no: 2577, tur: 1, tertip: 5, konular: ['huk_idare', 'idare']),
-  Kanun(id: 'dmk', ad: 'Devlet Memurları Kanunu', kisa: 'DMK', no: 657, tur: 1, tertip: 5, mid: '102924', metinTarihi: '2026-12-12', konular: ['idare', 'huk_idare', 'mul_senaryo']),
+  Kanun(id: 'dmk', ad: 'Devlet Memurları Kanunu', kisa: 'DMK', no: 657, tur: 1, tertip: 5, mid: '102924', metinTarihi: '2026-12-12', konular: ['idare', 'huk_idare', 'mul_senaryo', 'km_dmk']),
   Kanun(id: 'pvsk', ad: 'Polis Vazife ve Salahiyet Kanunu', kisa: 'PVSK', no: 2559, tur: 1, tertip: 3, mid: '104573', metinTarihi: '2026-12-12', rg: '1934-07-14', konular: ['kol_yetki_kavram', 'kol_teskilat', 'mul_senaryo', 'km_pvsk']),
   Kanun(id: 'emniyet', ad: 'Emniyet Teşkilatı Kanunu', kisa: 'Emniyet Teşkilatı K.', no: 3201, tur: 1, tertip: 3, mid: '103124', metinTarihi: '2026-12-12', konular: ['kol_teskilat', 'km_emniyet_teskilat']),
   Kanun(id: 'jandarma', ad: 'Jandarma Teşkilat, Görev ve Yetkileri Kanunu', kisa: 'Jandarma K.', no: 2803, tur: 1, tertip: 5, mid: '102989', metinTarihi: '2026-12-12', konular: ['kol_teskilat', 'kol_yetki_kavram', 'ask_teskilat', 'km_jandarma']),
