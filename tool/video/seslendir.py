@@ -74,6 +74,13 @@ def main(lang):
         produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in scenes],
                 release='sinav-sesleri' if lang == 'tr' else f'sinav-sesleri-{lang}', check_credit=True)
         return
+    reels = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--reels=')), None)
+    if reels:
+        # Instagram Reels senaryoları (tool/reels/reels.py): tool/reels/<senaryo>_<dil>.json 'ses' satırları.
+        d = json.load(open(f'tool/reels/{reels}_{lang}.json', encoding='utf-8'))
+        produce(lang, [(f'reels_{reels}_{s["id"]}', s['metin'], f'build/reels/audio/{lang}/{reels}_{s["id"]}.mp3')
+                       for s in d['ses']], release='reels-sesleri', check_credit=True)
+        return
     if '--akademi' in sys.argv:
         # Netice Akademi (tool/video/akademi.py): uzun eğitim videosu.
         scenes = json.load(open(f'tool/video/akademi_{lang}.json', encoding='utf-8'))['sahneler']

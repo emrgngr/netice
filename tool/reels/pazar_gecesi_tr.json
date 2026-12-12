@@ -1,0 +1,31 @@
+{
+ "_not": "Reels 1: 'Pazar gecesi 23:47' (9:16, ~30 sn). tool/reels/reels.py <dil> pazar_gecesi. 'ses' satırları ElevenLabs ile seslendirilir (seslendir.py <dil> --reels=pazar_gecesi). Saat yazıları rakamla kalır, seslendirme metninde okunuşu yazılır.",
+ "ses": [
+  {"id": "gece", "metin": "Pazar gecesi. Saat yirmi üç kırk yedi. Masada yüz yirmi optik form."},
+  {"id": "telefon", "metin": "Ama bu kez kırmızı kalem yok. Telefon ve Netice var."},
+  {"id": "okut", "metin": "Kâğıdı kameraya tut. Okundu. Sıradaki."},
+  {"id": "bitti", "metin": "Yüz yirmi kâğıt okundu. Puanlar, analiz ve karneler hazır."},
+  {"id": "uyku", "metin": "Beş dakika. Gerisi uyku."},
+  {"id": "slogan", "metin": "Netice. Kâğıttan sonuca, saniyeler içinde."}
+ ],
+ "yazi": {
+  "gun": "Pazar gecesi",
+  "saat_bas": "23:47",
+  "saat_son": "23:52",
+  "masada": "Masada 120 optik form",
+  "yarin": "Sonuçlar yarın sabah bekleniyor",
+  "telefon": "Bu kez kırmızı kalem yok.",
+  "telefon2": "Telefon ve Netice var.",
+  "okut": "Kâğıdı kameraya tut.",
+  "okundu": "Okundu",
+  "sayac": "{n} / 120 okundu",
+  "bitti": "120 kâğıt okundu",
+  "bitti2": "Puanlar, analiz ve karneler hazır.",
+  "bes": "5 dakika.",
+  "uyku": "Gerisi uyku.",
+  "slogan": "Kâğıttan sonuca, saniyeler içinde.",
+  "magaza": "App Store · Google Play · Microsoft Store",
+  "site": "neticeoptik.com",
+  "ucretsiz": "Okumak her zaman ücretsiz"
+ }
+}
