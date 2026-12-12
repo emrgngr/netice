@@ -254,11 +254,11 @@ Trafiği tehlikeye düşürecek şekilde veya yasak yerde park etmiş araçlara 
 
 Kanun'un suç saydığı fiillerden dolayı ceza alan sürücülere her ceza için yönetmelikte belirlenen **ceza puanı** verilir. Bir yıl içinde **100 ceza puanını** dolduran sürücünün belgesi:
 
-- İlk seferde **2 ay**,
-- İkinci seferde **4 ay**,
-- Üçüncü seferde **süresiz** (eğitim ve psiko-teknik değerlendirmeyle yeniden almak üzere)
+- İlk seferde **2 ay** süreyle geri alınır ve sürücü eğitime tabi tutulur,
+- Aynı yıl ikinci seferde **4 ay** süreyle geri alınır; psiko-teknik değerlendirme ve psikiyatri muayenesinden sonra iade edilir,
+- Bir yıl içinde üçüncü seferde **süresiz olarak iptal edilir**.
 
-geri alınır. **Ölümlü** trafik kazasında **asli kusurlu** bulunan sürücünün belgesi ise **bir yıl** süreyle geri alınır.
+**Ölümlü** trafik kazasında **asli kusurlu** bulunan sürücünün belgesi ise **bir yıl** süreyle geri alınır.
 
 :::ornek Örnek 5 — Ödeme ve faiz
 Sürücüye 10.000 TL trafik idari para cezası tebliğ edilmiş, sürücü cezayı uzun süre ödememiştir. 2918 sayılı Kanun'a göre faiz eklenerek bulunacak tutar en çok kaç TL olabilir?
@@ -297,7 +297,7 @@ Polis ve jandarma personeli için Kanun'un pratik önemi şu noktalarda toplanı
 | Seyirde telefon? | 5.000 TL |
 | Emniyet kemeri? | 2.500 TL |
 | Ödeme süresi? | 1 ay; aylık %5, tutar en çok cezanın 2 katı |
-| 100 ceza puanı? | 2 ay → 4 ay → süresiz |
+| 100 ceza puanı? | 2 ay → 4 ay → süresiz iptal |
 | Bisiklet / e-skuter yaşı? | 11 / 15 |
 
 :::dayanak Kaynak ve dayanak

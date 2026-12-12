@@ -1003,6 +1003,504 @@
      "k": "4925 m. 33"
     }
    ]
+  },
+  {
+   "id": "km_trafik_yonetmelik",
+   "title": "Karayolları Trafik Yönetmeliği",
+   "minutes": 9,
+   "kaynak": "Karayolları Trafik Yönetmeliği (RG 18.07.1997/23053)",
+   "summary": [
+    [
+     "Trafik polisinin işaretleri (m. 25)",
+     "Trafik polisinin sağ ve sol kolu istikametinde kalan yollar trafiğe açık, ön ve arka cephesinde kalan yollar kapalıdır. Bir kol yukarıda diğeri aşağıda iken yol bütün yönlere kapalıdır (dikkat işareti): açık olan yol kapanacak, kapalı olan açılacaktır; kavşak içinde dönüş için bekleyen araçlar kavşağı terk eder. Hızlandırma işaretinde polis yan durup dirsekten kırdığı kolunu kaldırıp indirir; yavaşlatma işaretinde cephesi dönük durarak kolunu 45–90 derece arasında yavaşça sallar."
+    ],
+    [
+     "Sürücü belgesi sınıfları, yaşlar ve geçerlilik (m. 75–76, 87)",
+     "M moped; A1, A2, A motosiklet; B1 dört tekerlekli motosiklet; B otomobil ve kamyonet; C1 3.500–7.500 kg kamyon; C kamyon ve çekici; D1 minibüs; D minibüs ve otobüs; F traktör; G iş makinesi; K aday belgesi. Yaş: M, A1, B1 için 16; A2, B, BE, C1, C1E, F, G için 18; A için 20; C, CE, D1, D1E için 21; D, DE için 24. A için iki yıllık A2, C ve D grubu için en az B belgesi gerekir. Öğrenimde en az ilkokul aranır. M, A grubu, B, BE, F, G belgeleri 10 yıl; C ve D grubu belgeleri 5 yıl geçerlidir. Yenilemede 15 gün geçerli geçici belge verilebilir."
+    ],
+    [
+     "Hız, takip mesafesi ve dinlenme (m. 98, 100, 107)",
+     "Otomobilde yerleşim yeri içi 50, şehirlerarası çift yönlü yol 90, bölünmüş yol 110, otoyol 120 km/s; minibüs ve otobüste 50/80/90/100; kamyon ve çekicide 50/80/85/90. Asgari hız şehirlerarası yolda 15, otoyolda 40 km/s. Römorklu araçta azami hız aynı cins römorksuz araçtan 10 km/s düşüktür. İçişleri Bakanlığı otomobil hız sınırını 20 km/s’e kadar artırabilir. Takip mesafesi hızın en az yarısı kadar metre veya 2 saniyedir; tehlikeli madde taşıyan araç yerleşim yeri dışında en az 50 metre mesafe bırakır. Ticari şoför 24 saatte toplam 9, aralıksız 4,5 saatten fazla araç süremez; 4,5 saat sonunda en az 45 dakika mola verir; günlük 11 saat dinlenir."
+    ],
+    [
+     "Geçme, kavşak, duraklama ve park (m. 104, 109, 113, 115)",
+     "Görüşü yetersiz tepe ve dönemeçte, yaya ve okul geçidine yaklaşırken, kavşak ve demiryolu geçitlerinde, tek şeritli iki yönlü köprü ve tünellerde geçmek yasaktır. İşaretsiz kavşakta geçiş üstünlüğü olan araç, tramvay, ana yol, dönel kavşak içindeki araç önceliklidir; eşit kollarda soldaki araç sağdan gelene yol verir. Kavşaklara yerleşim yeri içinde 5, dışında 100 metre mesafede duraklamak yasaktır. Yangın musluğuna 5 metre, toplu taşıma durak levhasına 15 metre, köprü ve alt-üst geçitlere 10 metre içinde park edilemez."
+    ],
+    [
+     "Işıklar, yayalar ve koruyucu tertibat (m. 127, 138, 150)",
+     "Yerleşim yeri dışında gece uzağı gösteren ışık zorunludur; karşılaşmada, öndeki aracı izlerken ve gündüz sisli havada yakını gösteren ışık kullanılır. Yalnız park veya sis ışığıyla araç sürmek yasaktır. Yaya yolu yoksa yaya, gidiş yönüne göre sol bankette yürür; 100 metre içinde geçit veya kavşak yoksa en kısa doğrultuda karşıya geçebilir. 150 cm’den kısa ve 36 kg’ın altındaki çocuklar için çocuk bağlama sistemi zorunludur; sistemi olmayan araçta 3 yaş altı çocuk taşınamaz."
+    ],
+    [
+     "Kazalar ve ceza puanı (m. 154–156, 167)",
+     "Kazaya adli yönden genel zabıta, kaza tespit tutanağı için trafik zabıtası (polis veya jandarma) el koyar. Tutanak en az iki görevlice düzenlenir; hafif yaralanmalı veya hasarlı kazada tek görevli rapor şeklinde düzenleyebilir. TSK araçlarının karıştığı kazada askerî temsilci bulunması zorunludur. Tutanakta kusur oranı yazılmaz, yalnız kimin hangi kuralı ihlal ettiği belirtilir. Ceza puanları Emniyet Genel Müdürlüğü PolNet sistemine kaydedilir; bir yılda 100 puanı aşanın belgesi 2 ay, ikinci kez 4 ay geri alınır."
+    ]
+   ],
+   "mustKnow": [
+    "Polisin sağ-sol kolu yönündeki yollar açık, ön-arka cephesi kapalıdır (m. 25).",
+    "Bir kol yukarı bir kol aşağı: bütün yönlere kapalı, \"dikkat\" (m. 25).",
+    "Yaş: M-A1-B1 16; B 18; A 20; C-D1 21; D 24 (m. 76).",
+    "M, A, B, F, G belgeleri 10 yıl; C ve D grubu 5 yıl geçerli (m. 87).",
+    "Otomobil: 50 / 90 / 110 / 120 km/s (m. 100).",
+    "Asgari hız: şehirlerarası 15, otoyol 40 km/s (m. 100).",
+    "Takip mesafesi: hızın yarısı kadar metre veya 2 saniye (m. 107).",
+    "Ticari şoför: 24 saatte en çok 9 saat, aralıksız 4,5 saat; 45 dk mola (m. 98).",
+    "Kavşağa yerleşim içi 5 m, dışı 100 m içinde duraklama yasak (m. 113).",
+    "Tutanakta kusur oranı yazılmaz; en az iki görevli düzenler (m. 156)."
+   ],
+   "haps": [
+    {
+     "f": "50-90-110-120",
+     "b": "Otomobil: şehir içi 50, çift yönlü 90, bölünmüş 110, otoyol 120 km/s.",
+     "hot": true
+    },
+    {
+     "f": "Yarım hız kuralı",
+     "b": "Takip mesafesi = hızın yarısı kadar metre (90 km/s → 45 m) ya da 2 saniye.",
+     "hot": true
+    },
+    {
+     "f": "9 / 4,5 / 45",
+     "b": "Ticari şoför günde en çok 9 saat, aralıksız 4,5 saat sürer, 45 dakika mola verir.",
+     "hot": true
+    },
+    {
+     "f": "Dikkat işareti",
+     "b": "Polisin bir kolu yukarı, bir kolu aşağı: tüm yönler kapalı, yön değişecek.",
+     "hot": false
+    },
+    {
+     "f": "5 / 15 / 10 metre",
+     "b": "Yangın musluğu 5 m, durak levhası 15 m, köprü ve alt-üst geçit 10 m içinde park yasak.",
+     "hot": false
+    },
+    {
+     "f": "Kusur oranı yok",
+     "b": "Kaza tutanağında kusur oranı yazılmaz; yalnız ihlal edilen kural belirtilir.",
+     "hot": true
+    }
+   ],
+   "questions": [
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ne göre trafik polisinin duruş pozisyonuna göre hangi yöndeki yollar trafiğe kapalıdır?",
+     "o": [
+      "Sağ kol istikametindeki",
+      "Sol kol istikametindeki",
+      "Ön ve arka cephesindeki",
+      "Her yöndeki yollar açıktır",
+      "Yalnız sağ arka çaprazdaki"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 25: Polisin sağ ve sol kol istikametinde kalan yollar trafiğe açık, ön ve arka cephesinde kalan yollar ise trafiğe kapalıdır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 25"
+    },
+    {
+     "q": "Trafik polisinin bir kolu yukarıda, diğer kolu aşağıda iken verdiği işaretin anlamı hangisidir?",
+     "o": [
+      "Bütün yönler serbesttir",
+      "Yol bütün yönlere kapalıdır; açık yol kapanacak, kapalı yol açılacaktır",
+      "Yalnız sağa dönüş serbesttir",
+      "Trafiği hızlandır",
+      "Yayalar geçemez"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 25/b: Bu \"dikkat\" işaretidir; yol bütün yönlere kapalıdır, daha önce açık olan yol kapanacak, kapalı olan açılacaktır. Kavşak içinde dönüş için bekleyen araçlar kavşağı terk etmek zorundadır.",
+     "l": 2,
+     "k": "Trafik Yön. m. 25"
+    },
+    {
+     "q": "Trafik polisinin yavaşlatmak istediği yöne cephesi dönük durarak kolunu omuzdan kaldırıp 45–90 derece arasında yavaşça sallaması hangi anlama gelir?",
+     "o": [
+      "Trafiği hızlandırma",
+      "Trafiği yavaşlatma",
+      "Yolu açma",
+      "Dur",
+      "Sağa çek"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 25/d-2: Trafiği yavaşlatma işaretinde polis yavaşlatmak istediği yöne cephesi dönük durur, kolunu 45 ile 90 derece arasında yavaş yavaş sallar.",
+     "l": 2,
+     "k": "Trafik Yön. m. 25"
+    },
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ne göre otomobil ve kamyonet kullanacaklara hangi sınıf sürücü belgesi verilir?",
+     "o": [
+      "A2",
+      "B",
+      "C1",
+      "D1",
+      "F"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 75/e: B sınıfı sürücü belgesi otomobil ve kamyonet kullanacaklara verilir.",
+     "l": 1,
+     "k": "Trafik Yön. m. 75"
+    },
+    {
+     "q": "Minibüs kullanacaklara verilen ve otobüs kullanma yetkisi vermeyen sürücü belgesi sınıfı hangisidir?",
+     "o": [
+      "B",
+      "C1",
+      "D1",
+      "D",
+      "G"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 75: D1 sınıfı belge minibüs, D sınıfı belge minibüs ve otobüs kullanacaklara verilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 75"
+    },
+    {
+     "q": "İş makinesi türündeki motorlu araçları kullanacaklara hangi sınıf sürücü belgesi verilir?",
+     "o": [
+      "F",
+      "G",
+      "K",
+      "M",
+      "C"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 75/n: G sınıfı belge iş makinesi türündeki motorlu araçları kullanacaklara; F sınıfı ise lastik tekerlekli traktör kullanacaklara verilir.",
+     "l": 1,
+     "k": "Trafik Yön. m. 75"
+    },
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ne göre B sınıfı sürücü belgesi alacak kişinin en az kaç yaşını bitirmiş olması gerekir?",
+     "o": [
+      "16",
+      "17",
+      "18",
+      "20",
+      "21"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 76/a-2: A2, B, BE, C1, C1E, F ve G sınıfı sürücü belgesi alacakların 18 yaşını bitirmiş olmaları gerekir.",
+     "l": 1,
+     "k": "Trafik Yön. m. 76"
+    },
+    {
+     "q": "D sınıfı (otobüs) sürücü belgesi alacakların en az kaç yaşını bitirmiş olması gerekir?",
+     "o": [
+      "18",
+      "20",
+      "21",
+      "22",
+      "24"
+     ],
+     "a": 4,
+     "e": "Trafik Yön. m. 76/a-5: D ve DE sınıfı sürücü belgesi alacakların 24 yaşını bitirmiş olmaları gerekir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 76"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre C ve D sınıfı sürücü belgelerinin geçerlilik süresi kaç yıldır?",
+     "o": [
+      "2",
+      "5",
+      "10",
+      "15",
+      "Süresiz"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 87: M, A1, A2, A, B1, B, BE, F ve G sınıfı belgeler 10 yıl; C1, C1E, C, CE, D1, D1E, D ve DE sınıfı belgeler 5 yıl geçerlidir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 87"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre aksine işaret yoksa otomobilin bölünmüş yollarda azami hız sınırı kaç km/s’tir?",
+     "o": [
+      "90",
+      "100",
+      "110",
+      "120",
+      "130"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 100: Otomobil için bölünmüş yollarda azami hız 110 km/s’tir. Yerleşim yeri içinde 50 km/s, çift yönlü yolda 90 km/s, otoyolda 120 km/s uygulanır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre otobüslerin otoyoldaki azami hız sınırı kaç km/s’tir?",
+     "o": [
+      "80",
+      "90",
+      "100",
+      "110",
+      "120"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 100: Minibüs ve otobüste yerleşim yeri içi 50, çift yönlü yol 80, bölünmüş yol 90, otoyol 100 km/s’tir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Zorunlu hâller dışında otoyolu kullanan motorlu araçlar için asgari hız sınırı kaç km/s’tir?",
+     "o": [
+      "15",
+      "30",
+      "40",
+      "50",
+      "60"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 100: Şehirlerarası karayolunda asgari hız 15 km/s, otoyollarda ise 40 km/s’tir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Römorklu araçlarda azami hız sınırı, aynı cins römorksuz araçların sınırına göre nasıldır?",
+     "o": [
+      "Aynıdır",
+      "Saatte 10 km daha düşüktür",
+      "Saatte 20 km daha düşüktür",
+      "Yarısıdır",
+      "Saatte 10 km daha yüksektir"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 100/5: Römorklu veya yarı römorklu araçlarda azami hız, aynı cins römorksuz araçların sınırından saatte 10 km daha düşüktür.",
+     "l": 2,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre otomobiller için hız sınırını 20 km/s’e kadar artırmaya kim yetkilidir?",
+     "o": [
+      "Vali",
+      "İçişleri Bakanlığı",
+      "Karayolları Genel Müdürlüğü",
+      "İl trafik komisyonu",
+      "Emniyet Genel Müdürü"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 100: İçişleri Bakanlığı, Ulaştırma Bakanlığının görüşünü alarak yerleşim yeri dışındaki çift yönlü yollar, bölünmüş yollar ve otoyollarda otomobiller için hız sınırını 20 km/s’e kadar artırmaya yetkilidir.",
+     "l": 3,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Saatte 90 km hızla giden bir sürücünün öndeki aracı takip ederken bırakması gereken asgari mesafe kaç metredir?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "180"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 107: Takip mesafesi, aracın saatteki hızının en az yarısı kadar metredir; 90 km/s için 45 metre. Mesafe 2 saniyede katedilecek yol kadar da olabilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 107"
+    },
+    {
+     "q": "Tehlikeli madde taşıyan araç sürücüleri yerleşim birimleri dışında diğer araçları en az kaç metreden takip etmek zorundadır?",
+     "o": [
+      "20",
+      "30",
+      "50",
+      "100",
+      "150"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 107: Tehlikeli madde taşıyan araç sürücüleri yerleşim birimleri dışındaki karayollarında diğer araçları en az 50 metre mesafeden takip eder.",
+     "l": 2,
+     "k": "Trafik Yön. m. 107"
+    },
+    {
+     "q": "Ticari yük ve yolcu taşıyan şoförler 24 saatlik süre içinde toplam en çok kaç saat araç sürebilir?",
+     "o": [
+      "6",
+      "8",
+      "9",
+      "11",
+      "12"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 98/A: Bu şoförler 24 saatlik herhangi bir süre içinde toplam 9 saatten ve devamlı olarak 4,5 saatten fazla araç süremez.",
+     "l": 2,
+     "k": "Trafik Yön. m. 98"
+    },
+    {
+     "q": "Ticari şoför 4,5 saat aralıksız araç kullandıktan sonra istirahate çekilmiyorsa en az kaç dakika mola vermelidir?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "90"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 98/A: Sürekli 4,5 saatlik araç kullanma süresi sonunda en az 45 dakika mola zorunludur; bu mola en az 15 dakikalık parçalar hâlinde de kullanılabilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 98"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Trafik Yönetmeliği’ne göre önündeki aracı geçmenin yasak olduğu yerlerden biri değildir?",
+     "o": [
+      "Görüşü yetersiz tepe üstü",
+      "Yaya geçidine yaklaşırken",
+      "Demiryolu geçidine yaklaşırken",
+      "Tek şeritli iki yönlü köprü",
+      "Görüşü açık, geçme yasağı işareti olmayan düz yol"
+     ],
+     "a": 4,
+     "e": "Trafik Yön. m. 104: İşaretle yasaklanan yerler, görüşü yetersiz tepe ve dönemeçler, yaya ve okul geçitlerine yaklaşma, kavşak ve demiryolu geçitleri ile tek şeritli iki yönlü köprü ve tünellerde geçme yasaktır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 104"
+    },
+    {
+     "q": "Işıklı işaret, levha veya görevli bulunmayan ve kolları eşit yoğunlukta olan bir kavşakta iki motorlu araç karşılaşırsa hangisi geçiş hakkını verir?",
+     "o": [
+      "Sağdaki araç, soldan gelene",
+      "Soldaki araç, sağdan gelene",
+      "Büyük araç, küçük araca",
+      "Hızlı araç, yavaş araca",
+      "Kavşağa son giren, ilk girene"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 109/c-3: Kavşak kollarının yoğunluk farkı işaretle belirlenmemişse motorlu araçlardan soldaki, sağdan gelen araca geçiş hakkı verir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 109"
+    },
+    {
+     "q": "Dönel kavşağa gelen sürücü geçiş hakkını kime vermek zorundadır?",
+     "o": [
+      "Kavşağa giren diğer araçlara",
+      "Dönel kavşak içindeki araçlara",
+      "Sağdan gelenlere",
+      "Sadece toplu taşıma araçlarına",
+      "Hiç kimseye"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 109/b-6: Dönel kavşağa gelen sürücüler, dönel kavşak içindeki araçlara geçiş hakkı vermek zorundadır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 109"
+    },
+    {
+     "q": "Yerleşim birimleri dışında kavşak, tünel ve köprülere kaç metre mesafede duraklamak yasaktır?",
+     "o": [
+      "5",
+      "15",
+      "50",
+      "100",
+      "150"
+     ],
+     "a": 3,
+     "e": "Trafik Yön. m. 113/d: Kavşak, tünel, köprü ve bağlantı yollarına yerleşim birimleri içinde 5 metre, dışında 100 metre mesafede duraklamak yasaktır.",
+     "l": 2,
+     "k": "Trafik Yön. m. 113"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre belirlenmiş yangın musluklarına her iki yönden kaç metrelik mesafe içinde park edilemez?",
+     "o": [
+      "3",
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 115/A-4: Belirlenmiş yangın musluklarına her iki yönden 5 metrelik mesafe içinde park etmek yasaktır.",
+     "l": 2,
+     "k": "Trafik Yön. m. 115"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Trafik Yönetmeliği’ne göre yakını gösteren (kısa hüzmeli) ışıkların kullanılacağı hâllerden biri değildir?",
+     "o": [
+      "Karşılaşmalarda",
+      "Öndeki araç yakından izlenirken",
+      "Gündüz sisli havada",
+      "Aydınlatmanın yeterli olduğu kesimde",
+      "Yerleşim yeri dışında gece, karşıdan araç yokken ve aydınlatma yetersizken"
+     ],
+     "a": 4,
+     "e": "Trafik Yön. m. 127/a: Yerleşim birimleri dışında gece seyrederken uzağı gösteren ışıkların yakılması mecburidir; karşılaşma, yakın takip, aydınlatmanın yeterli olduğu kesim ve gündüz sisli hava kısa hüzmeli ışık hâlleridir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 127"
+    },
+    {
+     "q": "Yaya yolu bulunmayan ve her iki tarafında banket olan bir yolda yaya nerede yürümelidir?",
+     "o": [
+      "Taşıt yolunun ortasında",
+      "Kendi gidiş yönüne göre sol bankette",
+      "Kendi gidiş yönüne göre sağ bankette",
+      "Sağ şeridin üzerinde",
+      "İstediği yerde"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 138/a: Her iki tarafında banket bulunan yollarda yayalar kendi gidiş yönlerine göre sol bankette yürümek zorundadır; böylece karşıdan gelen aracı görebilirler.",
+     "l": 2,
+     "k": "Trafik Yön. m. 138"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre kaç metreye kadar mesafede yaya geçidi, okul geçidi veya kavşak bulunmayan yerlerde yaya, güvenliğini sağlayarak en kısa doğrultuda karşıya geçebilir?",
+     "o": [
+      "25",
+      "50",
+      "100",
+      "150",
+      "200"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 138/b: 100 metre kadar mesafede yaya geçidi, okul geçidi veya kavşak bulunmayan yerlerde yayalar trafiği engellemeden en kısa doğrultuda karşıya geçebilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 138"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre çocuk bağlama sistemi olmayan otomobillerde hangi yaşın altındaki çocuklar taşınamaz?",
+     "o": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "12"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 150: Çocuk bağlama sistemleri olmayan M1, M1G, N1, N1G, N2 ve N3 sınıfı araçlarda 3 yaşın altındaki çocuklar taşınamaz; 150 cm’den kısa ve 36 kg’ın altındaki çocuklar için çocuk bağlama sistemi zorunludur.",
+     "l": 2,
+     "k": "Trafik Yön. m. 150"
+    },
+    {
+     "q": "Trafik kazası tespit tutanağı düzenlenirken aşağıdakilerden hangisi yapılmaz?",
+     "o": [
+      "Kaza yerinin krokisi çizilir",
+      "Kimin hangi kuralı ihlal ettiği belirtilir",
+      "Taraflar için kusur oranı belirtilir",
+      "Ölü ve yaralılar yazılır",
+      "İz ve deliller belirtilir"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 156/a-3: Tutanak düzenleyenler taraflar için kusur oranı belirtmeksizin yalnız kazanın oluşumunda kimin hangi trafik kuralını ihlal ettiğini belirtir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 156"
+    },
+    {
+     "q": "Türk Silahlı Kuvvetlerine ait araçların karıştığı trafik kazalarında tutanak düzenlenirken hangisi zorunludur?",
+     "o": [
+      "Askerî savcının olay yerine gelmesi",
+      "Bir askerî temsilcinin bulundurulması",
+      "Tutanağı yalnız askerî inzibatın düzenlemesi",
+      "Valinin onayı",
+      "Tutanak düzenlenmemesi"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 156/a-2: Tutanaklar en az iki görevli tarafından düzenlenir; TSK’ya ait araçların karıştığı kazalarda bir askerî temsilcinin bulundurulması mecburidir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 156"
+    },
+    {
+     "q": "Sürücülere verilen ceza puanları hangi sisteme kaydedilir?",
+     "o": [
+      "MERNİS",
+      "UYAP",
+      "Emniyet Genel Müdürlüğü PolNet bilgi sistemi",
+      "e-Devlet",
+      "JASMEM"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 167: Ceza uygulanan sürücülere Ek-35 cetvelindeki ceza puanları verilir ve bu puanlar Emniyet Genel Müdürlüğü PolNet bilgi sistemine kaydedilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 167"
+    }
+   ]
   }
  ]
 }
