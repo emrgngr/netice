@@ -123,7 +123,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'askeri_yasak', ad: 'Askeri Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu', kisa: 'Askerî Yasak Bölgeler K.', no: 2565, tur: 1, tertip: 5, mid: '104184', metinTarihi: '2026-12-12', rg: '1981-12-22', konular: ['km_askeri_yasak']),
   Kanun(id: 'trafik_yonetmelik', ad: 'Karayolları Trafik Yönetmeliği', kisa: 'Trafik Yön.', no: 8182, tur: 7, tertip: 5, mid: '112999', metinTarihi: '2026-12-12', rg: '1997-07-18', konular: ['km_trafik_yonetmelik']),
   Kanun(id: 'karayolu_tasima', ad: 'Karayolu Taşıma Kanunu', kisa: 'Karayolu Taşıma K.', no: 4925, tur: 1, tertip: 5, mid: '103656', metinTarihi: '2026-12-12', konular: ['km_karayolu_tasima']),
-  Kanun(id: 'kolluk_disiplin', ad: 'Genel Kolluk Disiplin Hükümleri Hakkında Kanun', kisa: '7068 s. K.', no: 7068, tur: 1, tertip: 5, mid: '103907', metinTarihi: '2026-12-12', konular: []),
+  Kanun(id: 'kolluk_disiplin', ad: 'Genel Kolluk Disiplin Hükümleri Hakkında Kanun', kisa: '7068 s. K.', no: 7068, tur: 1, tertip: 5, mid: '103907', metinTarihi: '2026-12-12', konular: ['km_kolluk_disiplin']),
   Kanun(id: 'tsk_disiplin', ad: 'Türk Silahlı Kuvvetleri Disiplin Kanunu', kisa: 'TSK Disiplin K.', no: 6413, tur: 1, tertip: 5, mid: '102935', metinTarihi: '2026-12-12', rg: '2013-02-16', konular: []),
   Kanun(id: 'bilgi_edinme', ad: 'Bilgi Edinme Hakkı Kanunu', kisa: 'Bilgi Edinme K.', no: 4982, tur: 1, tertip: 5, mid: '103705', metinTarihi: '2026-12-12', rg: '2003-10-24', konular: []),
   Kanun(id: 'dilekce', ad: 'Dilekçe Hakkının Kullanılmasına Dair Kanun', kisa: 'Dilekçe K.', no: 3071, tur: 1, tertip: 5, mid: '104809', metinTarihi: '2026-12-12', rg: '1984-11-10', konular: []),
