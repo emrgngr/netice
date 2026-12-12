@@ -1,0 +1,1860 @@
+{
+ "id": "kmev_yonetmelik",
+ "name": "Kolluk Mevzuatı: Yönetmelikler",
+ "color": "0xFF0F766E",
+ "topics": [
+  {
+   "id": "km_adli_kolluk",
+   "title": "Adlî Kolluk Yönetmeliği",
+   "minutes": 10,
+   "kaynak": "Adlî Kolluk Yönetmeliği (RG 01.06.2005/25832)",
+   "summary": [
+    [
+     "Dayanak ve tanımlar (m. 1–3)",
+     "Yönetmelik CMK m. 167'ye dayanır; Adalet ve İçişleri Bakanları birlikte yürütür. Adlî kolluk sorumlusu: mahallin en büyük mülki idare amirince görevlendirilen adlî kolluk komutanı/amiri. En üst dereceli kolluk amiri: il/ilçe emniyet müdürü, il/ilçe jandarma komutanı, sahil güvenlik birlik komutanı, gümrük muhafaza kaçakçılık ve istihbarat müdürü. Gecikmesinde sakınca: derhal işlem yapılmazsa delil kaybı, şüphelinin kaçması veya kimliğinin saptanamaması ihtimali."
+    ],
+    [
+     "Görevlendirme ve genel esaslar (m. 4–5)",
+     "Adlî kolluk en az tam teşekküllü polis/jandarma karakolu, sahil güvenlik bot komutanlığı, gümrük muhafaza birimlerinin bulunduğu yerlerde görevlendirilir. Adlî kolluk bağlı olduğu teşkilatın parçasıdır; öncelikli görevi suçun işlenmesini önlemektir. Başsavcılık emirleri öncelikle adlî kolluk sorumlularına verir. Adlî görevi olmayan üstler soruşturmaya ilişkin emir veremez. Özlük hakları kendi teşkilatınca yürütülür."
+    ],
+    [
+     "Görev ve yetkiler (m. 6–7)",
+     "Soruşturma işlemleri savcının emriyle öncelikle adlî kolluğa yaptırılır. İhbar, el konulan olay, yakalanan kişi ve tedbirler derhal başsavcılığa ve en üst dereceli kolluk amirine bildirilir. Şüpheli ölüm veya kimliği belirsiz ölüde derhal başsavcılığa bildirim. Savcı emri yazılı, acelede sözlü; sözlü emir yazılı hâle getirilmesi beklenmeden yerine getirilir. Savcıya ulaşılamayan suçüstü ve gecikmesinde sakınca hâllerinde sulh ceza hâkimi tüm soruşturma işlemlerini yapabilir. Deliller lehe ve aleyhe toplanır, fezlekeyle savcıya sunulur. Olay yerinde engel olan önce sözlü uyarılır, sonra zorla uzaklaştırılır, ısrarda yakalanır. Diğer kolluk birimleri de gerektiğinde adlî kolluk görevi yapar."
+    ],
+    [
+     "Nitelik, eğitim, sertifika (m. 8–10)",
+     "Hizmet öncesi eğitimde TCK ve CMK'nın kolluğu ilgilendiren konuları; hizmet içi eğitimde göreve uygun alanlar. Talep hâlinde Adalet Bakanlığı eğitici görevlendirir; hizmet içi plânlamada Adalet Bakanlığı veya başsavcının görüşü alınır. Eğitimi başaranlara sertifika verilir; adlî görevlerde öncelikle sertifikalılar görevlendirilir."
+    ],
+    [
+     "Değerlendirme raporu ve denetim (m. 11–13)",
+     "Cumhuriyet başsavcıları her yıl sonunda adlî kolluk sorumluları hakkında değerlendirme raporu düzenleyip mülki idare amirlerine gönderir; rapor sicilde dikkate alınır. Birden fazla başsavcılık çevresinde çalışanlarda raporu birimin merkezinin bulunduğu yer başsavcısı düzenler. Savcılar adlî işlemleri her zaman denetler; nezarethaneleri, ifade odalarını, gözaltı sürelerini denetleyip deftere kaydeder."
+    ]
+   ],
+   "mustKnow": [
+    "Dayanak CMK m. 167; Adalet ve İçişleri Bakanları birlikte yürütür (m. 2, 15).",
+    "Adlî kolluk sorumlusunu mahallin en büyük mülki idare amiri görevlendirir (m. 3).",
+    "Adlî kolluğun öncelikli görevi suçun işlenmesini önlemektir (m. 5).",
+    "Adlî görevi olmayan üst, soruşturmaya ilişkin emir veremez (m. 5).",
+    "Bildirim: derhal Cumhuriyet başsavcılığına ve en üst dereceli kolluk amirine (m. 6).",
+    "Sözlü emir yazılıya dönüşmesi beklenmeden yerine getirilir (m. 6).",
+    "Savcıya ulaşılamazsa suçüstü/gecikmede sakınca hâlinde sulh ceza hâkimi (m. 6).",
+    "Lehe ve aleyhe deliller toplanır, fezlekeyle sunulur; hukuka aykırı delil fezlekede belirtilir (m. 6).",
+    "Sertifikalı personel adlî görevlerde önceliklidir (m. 10).",
+    "Değerlendirme raporunu yıl sonunda başsavcı düzenler, mülki amire gönderir (m. 11)."
+   ],
+   "haps": [
+    {
+     "f": "Adlî kolluk sorumlusunu kim görevlendirir?",
+     "b": "Mahallin en büyük mülki idare amiri (vali/kaymakam) (m. 3).",
+     "hot": true
+    },
+    {
+     "f": "Adlî kolluğun öncelikli görevi?",
+     "b": "Karşılaştığı suçun işlenmesini önlemek; bağlı olduğu teşkilatın parçasıdır (m. 5).",
+     "hot": true
+    },
+    {
+     "f": "Adlî kolluk kime bildirim yapar?",
+     "b": "İhbar, el konulan olay, yakalananlar ve tedbirler derhal Cumhuriyet başsavcılığına ve en üst dereceli kolluk amirine (m. 6).",
+     "hot": true
+    },
+    {
+     "f": "Savcının sözlü emri ne zaman uygulanır?",
+     "b": "Yazılı hâle getirilmesi beklenmeden, derhal (m. 6)."
+    },
+    {
+     "f": "Savcıya ulaşılamazsa?",
+     "b": "Suçüstü ve gecikmesinde sakınca hâllerinde sulh ceza hâkimi bütün soruşturma işlemlerini yapabilir (m. 6)."
+    },
+    {
+     "f": "Olay yerinde işleme engel olan kişi?",
+     "b": "Önce sözlü ikaz → uymazsa zorla uzaklaştırma → ısrarda yakalama (m. 6)."
+    },
+    {
+     "f": "Adlî kolluk değerlendirme raporu?",
+     "b": "Her yıl sonu Cumhuriyet başsavcısı düzenler, mülki idare amirine gönderir; sicilde dikkate alınır (m. 11).",
+     "hot": true
+    },
+    {
+     "f": "Gecikmesinde sakınca bulunan hâl?",
+     "b": "Derhal işlem yapılmazsa delillerin kaybolması, şüphelinin kaçması veya kimliğinin saptanamaması ihtimali (m. 3)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Adlî Kolluk Yönetmeliği hangi kanun hükmüne dayanılarak hazırlanmıştır?",
+     "o": [
+      "3201 sayılı Kanun m. 9",
+      "5271 sayılı CMK m. 167",
+      "2559 sayılı PVSK m. 2",
+      "5237 sayılı TCK m. 1",
+      "2803 sayılı Kanun m. 7"
+     ],
+     "a": 1,
+     "e": "M. 2: Yönetmelik 5271 sayılı CMK'nın 167. maddesine dayanılarak hazırlanmıştır.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 2"
+    },
+    {
+     "q": "Adlî Kolluk Yönetmeliği hükümlerini kim yürütür?",
+     "o": [
+      "Yalnız İçişleri Bakanı",
+      "Yalnız Adalet Bakanı",
+      "Adalet ve İçişleri Bakanları birlikte",
+      "Cumhurbaşkanı",
+      "Hâkimler ve Savcılar Kurulu"
+     ],
+     "a": 2,
+     "e": "M. 15: Yönetmelik hükümlerini Adalet ve İçişleri Bakanları birlikte yürütür.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 15"
+    },
+    {
+     "q": "Adlî Kolluk Yönetmeliği'ne göre adlî kolluk sorumlusunu kim görevlendirir?",
+     "o": [
+      "Cumhuriyet başsavcısı",
+      "Mahallin en büyük mülki idare amiri",
+      "Ağır ceza mahkemesi başkanı",
+      "İl emniyet müdürü",
+      "Adalet Bakanı"
+     ],
+     "a": 1,
+     "e": "M. 3: Adlî kolluk sorumlusu, mahallin en büyük mülki idare amiri tarafından görevlendirilen adlî kolluğun komutanı, amiri veya sorumlusudur.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 3"
+    },
+    {
+     "q": "Yönetmeliğe göre Jandarma Genel Komutanlığında 'en üst dereceli kolluk amiri' aşağıdakilerden hangisidir?",
+     "o": [
+      "Jandarma bölge komutanı",
+      "İl jandarma komutanı ile ilçe ve merkez ilçe jandarma komutanı",
+      "Jandarma karakol komutanı",
+      "Jandarma Genel Komutanı",
+      "Asayiş şube müdürü"
+     ],
+     "a": 1,
+     "e": "M. 3: JGK'da il jandarma komutanı, ilçe ve merkez ilçe jandarma komutanı en üst dereceli kolluk amiridir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 3"
+    },
+    {
+     "q": "Gümrük teşkilatında 'en üst dereceli kolluk amiri' olarak kim belirlenmiştir?",
+     "o": [
+      "Gümrük müdürü",
+      "Gümrük muhafaza kaçakçılık ve istihbarat müdürü",
+      "Bölge müdürü",
+      "Gümrük muayene memuru",
+      "Ticaret il müdürü"
+     ],
+     "a": 1,
+     "e": "M. 3: Gümrük ve Ticaret Bakanlığında gümrük muhafaza kaçakçılık ve istihbarat müdürü en üst dereceli kolluk amiridir.",
+     "l": 3,
+     "k": "Adlî Kolluk Yön. m. 3"
+    },
+    {
+     "q": "Yönetmelikte 'gecikmesinde sakınca bulunan hâl' tanımında sayılmayan ihtimal hangisidir?",
+     "o": [
+      "Delillerin kaybolması",
+      "Şüphelinin kaçması",
+      "Şüphelinin kimliğinin saptanamaması",
+      "Basında haber yapılması",
+      "Hiçbiri; hepsi sayılmıştır"
+     ],
+     "a": 3,
+     "e": "M. 3: Gecikmesinde sakınca; delillerin kaybolması, şüphelinin kaçması veya kimliğinin saptanamaması ihtimalidir. Basın haberi sayılmamıştır.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 3"
+    },
+    {
+     "q": "Yönetmeliğe göre 'soruşturma' evresi hangi aralığı kapsar?",
+     "o": [
+      "Suçun işlenmesinden hükme kadar",
+      "Suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar",
+      "İddianamenin kabulünden hükmün kesinleşmesine kadar",
+      "Gözaltından tutuklamaya kadar",
+      "İfade alınmasından fezlekeye kadar"
+     ],
+     "a": 1,
+     "e": "M. 3: Soruşturma, yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evredir.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 3"
+    },
+    {
+     "q": "Yönetmeliğe göre 'kovuşturma' evresi hangisidir?",
+     "o": [
+      "Suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar",
+      "İddianamenin kabulünden hükmün kesinleşmesine kadar",
+      "Hükümden infazın bitimine kadar",
+      "Yakalamadan tutuklamaya kadar",
+      "Olay yeri incelemesinden fezlekeye kadar"
+     ],
+     "a": 1,
+     "e": "M. 3: Kovuşturma, iddianamenin kabulü ile başlayıp hükmün kesinleşmesine kadar geçen evredir.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 3"
+    },
+    {
+     "q": "Emniyet Genel Müdürlüğünce adlî kolluk personeli en az hangi birimin bulunduğu yerlerde görevlendirilir?",
+     "o": [
+      "İl emniyet müdürlüğü",
+      "Tam teşekküllü bir polis karakolu",
+      "Polis noktası",
+      "İlçe emniyet müdürlüğü",
+      "Asayiş şube müdürlüğü"
+     ],
+     "a": 1,
+     "e": "M. 4/a: EGM'ce asgarî tam teşekküllü bir polis karakolu bulunan yerlerde adlî kolluk personeli görevlendirilir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 4"
+    },
+    {
+     "q": "Sahil Güvenlik Komutanlığınca adlî kolluk personeli en az hangi birimin bulunduğu yerlerde görevlendirilir?",
+     "o": [
+      "Sahil güvenlik bölge komutanlığı",
+      "Sahil güvenlik bot komutanlığı",
+      "Sahil güvenlik grup komutanlığı",
+      "Liman başkanlığı",
+      "Deniz kuvvetleri üssü"
+     ],
+     "a": 1,
+     "e": "M. 4/c: Asgarî sahil güvenlik bot komutanlıklarının bulunduğu yerlerde.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 4"
+    },
+    {
+     "q": "Yönetmeliğe göre adlî kolluğun öncelikli görevi nedir?",
+     "o": [
+      "Fezleke düzenlemek",
+      "Karşılaştığı suçun işlenmesini önlemek",
+      "Şüpheliyi gözaltına almak",
+      "Mahkeme kararlarını infaz etmek",
+      "İfade almak"
+     ],
+     "a": 1,
+     "e": "M. 5/a: Adlî kolluk bağlı olduğu kolluk teşkilatının bir parçası olup öncelikli görevi karşılaştığı suçun işlenmesini önlemektir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 5"
+    },
+    {
+     "q": "Cumhuriyet başsavcılığı adlî görevlere ilişkin emir ve talimatlarını öncelikle kime verir?",
+     "o": [
+      "Valiye",
+      "Adlî kolluk sorumlularına veya adlî kolluk görevi yapan birim amirlerine",
+      "Emniyet Genel Müdürüne",
+      "Her polis memuruna ayrı ayrı",
+      "Kaymakama"
+     ],
+     "a": 1,
+     "e": "M. 5/a: Başsavcılık emir ve talimatlarını öncelikle adlî kolluk sorumlularına veya adlî kolluk görevi ifa eden diğer birim amirlerine verir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 5"
+    },
+    {
+     "q": "Adlî görevi bulunmayan bir kolluk üstünün, yürütülen soruşturmayla ilgili adlî kolluk görevlisine emir vermesi hakkında doğru olan hangisidir?",
+     "o": [
+      "Her zaman emir verebilir",
+      "Vali onayıyla emir verebilir",
+      "Soruşturmaya ilişkin emir ve talimat veremez",
+      "Yalnız sözlü emir verebilir",
+      "Savcıya bilgi vermek şartıyla emir verebilir"
+     ],
+     "a": 2,
+     "e": "M. 5/a: Adlî kolluk görevlilerine adlî görevi bulunmayan üstleri tarafından yürütülen soruşturma ile ilgili emir ve talimat verilemez.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 5"
+    },
+    {
+     "q": "Adlî kolluk görevlilerinin özlük hakları kim tarafından yürütülür?",
+     "o": [
+      "Adalet Bakanlığı",
+      "Cumhuriyet başsavcılığı",
+      "Bağlı oldukları kolluk teşkilatı",
+      "Hâkimler ve Savcılar Kurulu",
+      "Valilik"
+     ],
+     "a": 2,
+     "e": "M. 5/b: Adlî kolluk görevlilerinin özlük hakları bağlı oldukları teşkilat tarafından yürütülür.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 5"
+    },
+    {
+     "q": "En üst dereceli kolluk amiri adlî olayları kime derhal bildirir?",
+     "o": [
+      "Mülki idare amirine",
+      "Bölge idare mahkemesine",
+      "Belediye başkanına",
+      "İl genel meclisine",
+      "Valilik hukuk işlerine"
+     ],
+     "a": 0,
+     "e": "M. 5/c: En üst dereceli kolluk amiri adlî olayları, kamu düzenini korumakla görevli mülki idare amirine derhal bildirir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 5"
+    },
+    {
+     "q": "Adlî kolluk görevlileri el koydukları olayları ve yakalanan kişileri kime derhal bildirir?",
+     "o": [
+      "Yalnız valiye",
+      "Cumhuriyet başsavcılığına ve en üst dereceli kolluk amirine",
+      "Sulh ceza hâkimine",
+      "Yalnız birim amirine",
+      "Ağır ceza mahkemesine"
+     ],
+     "a": 1,
+     "e": "M. 6: İhbar ve şikâyetler, el konulan olaylar, yakalananlar ve tedbirler derhal Cumhuriyet başsavcılığına ve en üst dereceli kolluk amirine bildirilir.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Bir ölümün doğal nedenlerle olmadığı kuşkusu varsa kolluk görevlisinin ilk yapması gereken nedir?",
+     "o": [
+      "Cesedi hastaneye kaldırmak",
+      "Durumu derhal Cumhuriyet başsavcılığına bildirmek",
+      "Ailesine teslim etmek",
+      "Belediyeye defin için haber vermek",
+      "Mülki amirden izin almak"
+     ],
+     "a": 1,
+     "e": "M. 6: Şüpheli ölüm veya kimliği belirlenemeyen ölü hâlinde kolluk derhal Cumhuriyet başsavcılığına bildirir ve savcının emriyle işlemlere başlar.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Cumhuriyet savcısının adlî kolluğa verdiği emrin şekli bakımından doğru olan hangisidir?",
+     "o": [
+      "Her zaman sözlüdür",
+      "Yazılıdır; acele hâllerde sözlü verilir",
+      "Yalnız elektronik ortamda verilir",
+      "Noter onaylı olmalıdır",
+      "Vali aracılığıyla iletilir"
+     ],
+     "a": 1,
+     "e": "M. 6: Savcı emirleri yazılı; acele hâllerde sözlü olarak verir.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Savcının acele hâlde verdiği sözlü emir karşısında kolluk görevlisi ne yapmalıdır?",
+     "o": [
+      "Yazılı hâle gelmesini beklemelidir",
+      "Amirinden onay almalıdır",
+      "Yazılı hâle getirilmesini beklemeden gereğini yerine getirmelidir",
+      "Emri reddetmelidir",
+      "Vali onayı istemelidir"
+     ],
+     "a": 2,
+     "e": "M. 6: Kolluk görevlisi emrin yazılı hâle getirilmesini beklemeden sözlü emrin gereğini yerine getirir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Suçüstü hâlinde Cumhuriyet savcısına ulaşılamıyorsa bütün soruşturma işlemlerini kim yapabilir?",
+     "o": [
+      "Vali",
+      "Sulh ceza hâkimi",
+      "En üst dereceli kolluk amiri",
+      "Asliye ceza hâkimi",
+      "Adlî kolluk sorumlusu"
+     ],
+     "a": 1,
+     "e": "M. 6: Suçüstü ve gecikmesinde sakınca bulunan hâllerde savcıya erişilemiyorsa veya olay savcının iş gücünü aşıyorsa sulh ceza hâkimi de bütün soruşturma işlemlerini yapabilir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Adlî kolluğun topladığı delilleri savcıya sunma biçimi hangisidir?",
+     "o": [
+      "İddianame",
+      "Fezleke",
+      "Tensip zaptı",
+      "Bilirkişi raporu",
+      "Gerekçeli karar"
+     ],
+     "a": 1,
+     "e": "M. 6: Adlî kolluk şüphelinin lehine ve aleyhine tüm delilleri toplar, muhafaza eder ve bir fezleke ile Cumhuriyet savcısına sunar.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Hukuka aykırı delil elde edildiği tespit edilirse adlî kolluk ne yapar?",
+     "o": [
+      "Delili imha eder",
+      "Fezlekede bu hususa yer verir",
+      "Delili sakladığı için soruşturmayı durdurur",
+      "Doğrudan mahkemeye bildirir",
+      "Hiçbir işlem yapmaz"
+     ],
+     "a": 1,
+     "e": "M. 6: Hukuka aykırı delil elde edildiğinin tespiti hâlinde fezlekede bu hususa da yer verilir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Olay yerinde işlemlere engel olan kişiye karşı uygulanacak sıralama hangisidir?",
+     "o": [
+      "Yakalama → uyarı → uzaklaştırma",
+      "Sözlü ikaz → zor kullanarak uzaklaştırma → ısrarda yakalama",
+      "Gözaltı → ifade → serbest bırakma",
+      "Uzaklaştırma → para cezası → yakalama",
+      "Doğrudan yakalama"
+     ],
+     "a": 1,
+     "e": "M. 6: Önce sözlü ikaz, uyulmazsa zor kullanarak olay yerinden uzaklaştırma, ısrar hâlinde yakalama.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 6"
+    },
+    {
+     "q": "Diğer kolluk birimleri hangi durumda adlî kolluk görevini yerine getirmekle yükümlüdür?",
+     "o": [
+      "Hiçbir durumda",
+      "Gerektiğinde veya Cumhuriyet savcısının talebi hâlinde",
+      "Yalnız vali emriyle",
+      "Yalnız sıkıyönetimde",
+      "Yalnız terör suçlarında"
+     ],
+     "a": 1,
+     "e": "M. 7: Gerektiğinde veya Cumhuriyet savcısının talebi hâlinde diğer kolluk birimleri de adlî kolluk görevini yerine getirmekle yükümlüdür.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 7"
+    },
+    {
+     "q": "Adlî kolluk hizmet öncesi eğitim müfredatında hangi kanunların konularına yer verilir?",
+     "o": [
+      "Medeni Kanun ve Borçlar Kanunu",
+      "Türk Ceza Kanunu ve Ceza Muhakemesi Kanunu",
+      "İş Kanunu ve SGK Kanunu",
+      "Vergi Usul Kanunu",
+      "Ticaret Kanunu"
+     ],
+     "a": 1,
+     "e": "M. 9/a: TCK'nın temel ilkeleri, ceza sorumluluğu, özel hükümler ile CMK ve diğer kanunlardaki soruşturma işlemlerinin hukuki çerçevesi yer alır.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 9"
+    },
+    {
+     "q": "Adlî kolluk eğitiminde talep hâlinde eğitici personeli hangi bakanlık görevlendirir?",
+     "o": [
+      "İçişleri Bakanlığı",
+      "Adalet Bakanlığı",
+      "Millî Eğitim Bakanlığı",
+      "Millî Savunma Bakanlığı",
+      "Ticaret Bakanlığı"
+     ],
+     "a": 1,
+     "e": "M. 9: Kolluğun bağlı olduğu Bakanlıkça talep edilmesi hâlinde Adalet Bakanlığı eğitici personel görevlendirir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 9"
+    },
+    {
+     "q": "Adlî kolluk eğitimini başarıyla bitiren personele ne verilir?",
+     "o": [
+      "Rütbe terfii",
+      "Sertifika",
+      "Para ödülü",
+      "Takdirname",
+      "Kıdem"
+     ],
+     "a": 1,
+     "e": "M. 10: Eğitimi başarı ile bitiren personele sertifika verilir; adlî görevlerde öncelikle sertifikalı personel görevlendirilir.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 10"
+    },
+    {
+     "q": "Adlî kolluk sorumluları hakkında değerlendirme raporunu kim, ne zaman düzenler?",
+     "o": [
+      "Vali, her yıl başında",
+      "Cumhuriyet başsavcısı, her yılın sonunda",
+      "Emniyet müdürü, altı ayda bir",
+      "Sulh ceza hâkimi, her soruşturma sonunda",
+      "Adalet Bakanı, iki yılda bir"
+     ],
+     "a": 1,
+     "e": "M. 11: Cumhuriyet başsavcıları her yılın sonunda adlî kolluk sorumluları hakkında değerlendirme raporu düzenler.",
+     "l": 1,
+     "k": "Adlî Kolluk Yön. m. 11"
+    },
+    {
+     "q": "Başsavcının düzenlediği değerlendirme raporu kime gönderilir?",
+     "o": [
+      "Hâkimler ve Savcılar Kuruluna",
+      "Mülki idare amirlerine",
+      "Emniyet Genel Müdürlüğüne",
+      "Adalet Bakanlığına",
+      "Personelin kendisine"
+     ],
+     "a": 1,
+     "e": "M. 11: Rapor mülki idare amirlerine gönderilir ve ilgilinin sicilinin düzenlenmesinde dikkate alınır.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 11"
+    },
+    {
+     "q": "Birden fazla başsavcılık çevresinde görev yapan adlî kolluk sorumlusunun raporunu kim düzenler?",
+     "o": [
+      "Her başsavcı ayrı rapor düzenler",
+      "Adlî kolluk biriminin merkezinin bulunduğu yer Cumhuriyet başsavcısı, diğerlerinin görüşünü alarak",
+      "Bölge adliye mahkemesi başsavcısı",
+      "Adalet Bakanlığı Ceza İşleri Genel Müdürü",
+      "Vali"
+     ],
+     "a": 1,
+     "e": "M. 11: Diğer yer başsavcılıklarının görüşü alınarak adlî kolluk biriminin merkezinin bulunduğu yer Cumhuriyet başsavcısı düzenler.",
+     "l": 3,
+     "k": "Adlî Kolluk Yön. m. 11"
+    },
+    {
+     "q": "Cumhuriyet savcılarının nezarethanelerle ilgili denetim sonucunu nereye kaydettiği yönetmelikte belirtilmiştir?",
+     "o": [
+      "Soruşturma dosyasına",
+      "Nezarethaneye alınanların kaydına ait deftere",
+      "UYAP'a",
+      "Valilik kayıtlarına",
+      "Kolluk personel siciline"
+     ],
+     "a": 1,
+     "e": "M. 13: Savcılar nezarethaneleri, ifade odalarını, gözaltı sürelerini denetler; sonucunu nezarethaneye alınanların kaydına ait deftere kaydeder.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 13"
+    },
+    {
+     "q": "Cumhuriyet savcısı adlî kolluk biriminde incelediği soruşturma evrakında eksik gördüğünde ne yapabilir?",
+     "o": [
+      "Yalnız disiplin soruşturması açabilir",
+      "Eksiklerin tamamlanmasını veya evrakın bulunduğu hâl üzere başsavcılığa intikalini emredebilir",
+      "Evrakı imha ettirebilir",
+      "Personeli görevden alabilir",
+      "Valiye şikâyet edebilir"
+     ],
+     "a": 1,
+     "e": "M. 13/b: Savcı eksiklerin ikmalini emredebileceği gibi evrakın bulunduğu hâl üzere başsavcılığa intikal ettirilmesi talimatını da verebilir.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 13"
+    },
+    {
+     "q": "Adlî kolluk birimlerinde çalışacak personelin uzmanlaşması için yönetmelikte öngörülen esas hangisidir?",
+     "o": [
+      "Her yıl başka birime atanmaları",
+      "Mümkün olduğunca aynı veya benzer görevlerde çalışmaları ve meslek içi kurslarla branşlaşmaları",
+      "Yurt dışı eğitimi zorunluluğu",
+      "Hukuk fakültesi mezunu olma şartı",
+      "Savcılık stajı"
+     ],
+     "a": 1,
+     "e": "M. 12: Personelin mümkün olduğunca aynı veya benzer görevlerde çalışması sağlanır; meslek içi kurslarla belirli branşlarda ihtisaslaşırlar.",
+     "l": 2,
+     "k": "Adlî Kolluk Yön. m. 12"
+    }
+   ]
+  },
+  {
+   "id": "km_gozalti",
+   "title": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği",
+   "minutes": 14,
+   "kaynak": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği (RG 01.06.2005/25832)",
+   "summary": [
+    [
+     "Kavramlar (m. 4)",
+     "Yakalama: gözaltı veya muhafazadan önce özgürlüğün geçici ve fiilen kısıtlanması. Gözaltı: yakalananın işlemleri tamamlanıncaya, hâkim önüne çıkarılana veya serbest bırakılana kadar kanuni süre içinde alıkonulması. Muhafaza altına alma: yetkili merci önüne çıkarılması gerekenlerin teslim alınana kadar alıkonulması. İfade: şüphelinin kolluk veya savcı tarafından dinlenmesi; sorgu: hâkim veya mahkeme tarafından. Bilgi alma: müşteki, mağdur ve şüpheli olmayanların dinlenmesi. Toplu suç: üç veya daha fazla kişi."
+    ],
+    [
+     "Yakalama yetkisi ve işlemi (m. 5–7)",
+     "Kolluk; suçüstü ve gecikmede sakıncalı hâllerde şüphelileri, emre itaatsizlik edenleri, mukavemet edenleri, kararlı kişileri, uyuşturucu kullananları, rezalet çıkaran sarhoşları, kaçak göçmenleri vb. yakalar. Kimliğini ispat edemeyen en çok 24 saat tutulabilir. Suçüstünde herkes geçici yakalama yapabilir. Yakalananın kaba üst araması yapılır; hakları yazılı, mümkün değilse sözlü derhal bildirilir; savcıya derhal bilgi; tutanak ve EK-A hak formu. Kaçma veya tehlike belirtisi varsa kelepçe."
+    ],
+    [
+     "Haber verme ve sağlık (m. 8–9)",
+     "Yakalama, gözaltı ve uzatma savcının emriyle gecikmeksizin bir yakına bildirilir; yabancıda yazılı itirazı yoksa konsolosluğa. Gözaltına alınacak veya zorla yakalanan kişi hekim kontrolünden geçirilir; yer değişikliği, uzatma, serbest bırakma ve sevkte yeniden rapor. Muayeneye götüren görevli ile ifade alan farklı olmalı. Rapor üç nüsha. İşkence bulgusu hekimce derhal savcıya bildirilir. Kadın, talebi hâlinde kadın hekimce muayene edilir."
+    ],
+    [
+     "Nezarethane (m. 10–12, 25)",
+     "Girişte usulünce arama (kadını kadın arar), kemer-kravat-ip alınır, eşya tutanakla emanete. Aynı suçla ilgili olanlar, hasımlar, kadın-erkek bir arada tutulmaz; çocuklar ayrı; zaruret dışında en çok 5 kişi. Saldırganlıkta önce sözle, sonra yeterli kuvvet. Nezarethane en az 7 m², 2,5 m yükseklik, duvarlar arası en az 2 m."
+    ],
+    [
+     "Gözaltı süresi (m. 13–18)",
+     "Yakalamadan itibaren 24 saat (en yakın hâkime gönderme için zorunlu süre hariç, o süre en çok 12 saat). Toplu suçlarda savcı her defasında 1 günü geçmemek üzere 3 gün uzatabilir (yazılı emir). Yakalanan, eşi, müdafi, kanuni temsilci, 1. ve 2. derece kan hısımı sulh ceza hâkimine başvurabilir. Yakalama emriyle yakalanan 24 saatte yetkili hâkime, olmazsa en yakın sulh ceza hâkimine. Serbest bırakılan, yeni ve yeterli delil ve savcı kararı olmadan aynı nedenle tekrar yakalanamaz."
+    ],
+    [
+     "Çocuklar (m. 19)",
+     "12 yaşını doldurmamış ve 15 yaşını doldurmamış sağır-dilsizler suç nedeniyle yakalanamaz; yalnız kimlik ve suç tespiti için, sonra serbest. 12–18 yaş: yakalanabilir, derhal başsavcılığa sevk, soruşturmayı savcı bizzat yapar, müdafi zorunlu, yetişkinlerden ayrı, kimlik gizli, mümkünse sivil görevli, kelepçe takılamaz."
+    ],
+    [
+     "Müdafi ve ifade (m. 20–24)",
+     "İfadede en çok 3 müdafi. 18 yaş altı, sağır-dilsiz, malul ve üst sınırı en az 5 yıl hapis gerektiren suçlarda talep aranmadan müdafi. Müdafiyle vekâletname aranmadan, başkalarının duyamayacağı ortamda görüşme. İfadede kimlik, isnat, haklar (susma, müdafi, delil toplanmasını isteme) bildirilir. Yasak yöntemlerle alınan ifade rıza olsa bile delil olamaz. Yeniden ifadeyi yalnız savcı alır."
+    ],
+    [
+     "Gizlilik, yer gösterme, eğitim (m. 27–34)",
+     "Masumiyet karinesi: gözaltındaki kişi basına teşhir edilemez. Yer göstermeyi savcı yaptırır; kolluk amiri yalnız CMK 250 kapsamı suçlarda. Görevli personel eğitimli olmalı; müfredat Adalet Bakanlığının görüşüyle. Yönetmeliği Adalet Bakanı yürütür; 1998 tarihli eski yönetmeliği kaldırdı."
+    ]
+   ],
+   "mustKnow": [
+    "Gözaltı süresi 24 saat; en yakın hâkime gönderme için zorunlu süre en çok 12 saat (m. 13, CMK 91).",
+    "Toplu suç: 3 veya daha fazla kişi; savcı yazılı emirle her defasında 1 gün, toplam 3 gün uzatır (m. 14).",
+    "Kimliğini ispat edemeyen en çok 24 saat tutulabilir (m. 5).",
+    "Haklar yazılı, olmazsa sözlü derhal bildirilir; EK-A hak formu (m. 6).",
+    "Yakına haber savcının emriyle gecikmeksizin; yabancıda konsolosluğa (yazılı itiraz yoksa) (m. 8).",
+    "Muayeneye götüren ile ifade alan görevli farklı olmalı (m. 9).",
+    "Nezarethanede en çok 5 kişi; 7 m², 2,5 m yükseklik (m. 11, 25).",
+    "12 yaş altı suç nedeniyle yakalanamaz; 12–18 yaş çocuklara kelepçe takılamaz (m. 19).",
+    "İfadede en çok 3 müdafi; üst sınırı en az 5 yıl hapis olan suçta zorunlu müdafi (m. 20).",
+    "Yasak yöntemle alınan ifade rızayla verilse bile delil olamaz; yeniden ifadeyi savcı alır (m. 24).",
+    "Yönetmeliği Adalet Bakanı yürütür (m. 34)."
+   ],
+   "haps": [
+    {
+     "f": "Gözaltı süresi?",
+     "b": "Yakalamadan itibaren 24 saat; en yakın hâkime gönderme süresi hariç (en çok 12 saat). Toplu suçta savcı 1'er günle 3 gün uzatır (m. 13–14).",
+     "hot": true
+    },
+    {
+     "f": "Toplu suç?",
+     "b": "Aralarında iştirak iradesi olmasa da 3 veya daha fazla kişi tarafından işlenen suç (m. 4).",
+     "hot": true
+    },
+    {
+     "f": "İfade ile sorgu farkı?",
+     "b": "İfade: şüphelinin kolluk veya savcı tarafından dinlenmesi. Sorgu: şüpheli/sanığın hâkim veya mahkemece dinlenmesi (m. 4).",
+     "hot": true
+    },
+    {
+     "f": "Kimliğini ispat edemeyen kişi?",
+     "b": "Aranan kişi olup olmadığı veya gerçek kimliği anlaşılıncaya kadar en çok 24 saat yakalanıp muhafaza edilebilir (m. 5)."
+    },
+    {
+     "f": "Çocuklara kelepçe?",
+     "b": "Takılamaz; zorunlu hâllerde kaçmayı ve tehlikeyi önleyecek başka tedbirler alınır (m. 19).",
+     "hot": true
+    },
+    {
+     "f": "Zorunlu müdafi hâlleri?",
+     "b": "18 yaş altı, sağır-dilsiz, kendini savunamayacak malul; üst sınırı en az 5 yıl hapis gerektiren suç (m. 20)."
+    },
+    {
+     "f": "Nezarethane ölçüleri?",
+     "b": "En az 7 m², 2,5 m yükseklik, duvarlar arası en az 2 m; doğal ışık ve havalandırma (m. 25)."
+    },
+    {
+     "f": "Gözaltına itiraz kimlerce?",
+     "b": "Yakalanan, müdafi, kanuni temsilci, eş, 1. veya 2. derece kan hısımı → sulh ceza hâkimi (m. 15)."
+    },
+    {
+     "f": "Yer gösterme kim yaptırır?",
+     "b": "Cumhuriyet savcısı; kolluk amiri yalnız CMK 250/1 kapsamı suçlarda (m. 28)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ne göre 'ifade alma' hangisidir?",
+     "o": [
+      "Şüphelinin hâkim tarafından dinlenmesi",
+      "Şüphelinin kolluk veya Cumhuriyet savcısı tarafından dinlenmesi",
+      "Tanığın mahkemede dinlenmesi",
+      "Müştekinin kollukta dinlenmesi",
+      "Sanığın duruşmada dinlenmesi"
+     ],
+     "a": 1,
+     "e": "M. 4: İfade alma, şüphelinin kolluk görevlileri veya Cumhuriyet savcısı tarafından soruşturma konusu suçla ilgili dinlenmesidir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 4"
+    },
+    {
+     "q": "Şüpheli veya sanığın hâkim ya da mahkeme tarafından dinlenmesine ne ad verilir?",
+     "o": [
+      "İfade",
+      "Sorgu",
+      "Bilgi alma",
+      "Beyan",
+      "Yüzleştirme"
+     ],
+     "a": 1,
+     "e": "M. 4: Sorgu, şüpheli veya sanığın hâkim veya mahkeme tarafından dinlenmesidir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 4"
+    },
+    {
+     "q": "Müşteki ve suçtan zarar görenin kollukta dinlenmesi yönetmelikte nasıl adlandırılır?",
+     "o": [
+      "İfade alma",
+      "Sorgu",
+      "Bilgi alma",
+      "Teşhis",
+      "Yer gösterme"
+     ],
+     "a": 2,
+     "e": "M. 4: Bilgi alma; müşteki, suçtan zarar gören ve şüphe altında olmayan kişilerin dinlenip tutanağa geçirilmesidir.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 4"
+    },
+    {
+     "q": "Yönetmeliğe göre 'toplu suç' kaç kişi tarafından işlenen suçtur?",
+     "o": [
+      "İki veya daha fazla",
+      "Üç veya daha fazla",
+      "Dört veya daha fazla",
+      "Beş veya daha fazla",
+      "On veya daha fazla"
+     ],
+     "a": 1,
+     "e": "M. 4: Toplu suç, aralarında iştirak iradesi bulunmasa da üç veya daha fazla kişi tarafından işlenen suçtur.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 4"
+    },
+    {
+     "q": "Kanunun yetki verdiği hâllerde yetkili merci önüne çıkarılması gereken kişilerin ilgili kurumlarca teslim alınana kadar alıkonulmasına ne denir?",
+     "o": [
+      "Gözaltı",
+      "Tutuklama",
+      "Muhafaza altına alma",
+      "Adli kontrol",
+      "Zorla getirme"
+     ],
+     "a": 2,
+     "e": "M. 4: Muhafaza altına alma tanımıdır.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 4"
+    },
+    {
+     "q": "Kimliğini ispat edemeyen kişi en çok ne kadar süreyle yakalanıp muhafaza altında tutulabilir?",
+     "o": [
+      "6 saat",
+      "12 saat",
+      "24 saat",
+      "48 saat",
+      "4 gün"
+     ],
+     "a": 2,
+     "e": "M. 5: Kimliğini ispat edemeyenler aranan kişilerden olup olmadıkları veya gerçek kimlikleri anlaşılıncaya kadar 24 saati geçmemek üzere yakalanıp muhafaza altına alınabilir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 5"
+    },
+    {
+     "q": "Herkes tarafından geçici yakalama yapılabilmesinin koşullarından biri hangisidir?",
+     "o": [
+      "Kişinin şüpheli görünmesi",
+      "Kişiye suçu işlerken rastlanması",
+      "Kişinin kimlik göstermemesi",
+      "Kişinin sabıkalı olması",
+      "Kişinin gece dolaşması"
+     ],
+     "a": 1,
+     "e": "M. 5: Kişiye suçu işlerken rastlanması veya suçüstü fiilden dolayı izlenen kişinin kaçma ihtimali ya da kimliğinin hemen belirlenememesi hâlinde herkes geçici yakalama yapabilir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 5"
+    },
+    {
+     "q": "Şikâyete bağlı bir suçta şikâyetten önce şüpheli yakalanırsa ne yapılır?",
+     "o": [
+      "Şüpheli derhal serbest bırakılır",
+      "Şikâyete yetkili kişiye, birden fazla ise en az birine yakalama bildirilir",
+      "Soruşturma düşer",
+      "Şikâyet aranmaz",
+      "Valiye bilgi verilir"
+     ],
+     "a": 1,
+     "e": "M. 5: CMK m. 90/3 uyarınca şikâyete yetkili olan kimseye, birden fazla ise hiç olmazsa birine yakalama bildirilir.",
+     "l": 3,
+     "k": "Yakalama Gözaltı Yön. m. 5"
+    },
+    {
+     "q": "Yakalanan kişinin kaçmasını ve zarar vermesini önlemek amacıyla yapılan arama hangisidir?",
+     "o": [
+      "Adli arama",
+      "Önleme araması",
+      "Kaba üst araması",
+      "Konut araması",
+      "Beden muayenesi"
+     ],
+     "a": 2,
+     "e": "M. 6: Yakalanan kişiye kaba üst araması yapılarak silah ve benzeri unsurlardan arındırılır.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 6"
+    },
+    {
+     "q": "Yakalanan kişiye hakları hangi şekilde bildirilir?",
+     "o": [
+      "Yalnız sözlü",
+      "Herhâlde yazılı, hemen mümkün değilse sözlü olarak derhal",
+      "Yalnız ifade sırasında",
+      "Savcılığa sevk edildiğinde",
+      "Yalnız müdafi geldiğinde"
+     ],
+     "a": 1,
+     "e": "M. 6: Yakalama sebebi, iddialar ve haklar herhâlde yazılı, hemen mümkün olmazsa sözlü olarak derhal bildirilir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 6"
+    },
+    {
+     "q": "Yakalanan kişiye haklarının bildirildiğini gösteren form hangisidir?",
+     "o": [
+      "EK-B Nezarethane Defteri",
+      "EK-A Yakalama ve Gözaltına Alma Tutanağı Şüpheli ve Sanık Hakları Formu",
+      "EK-C Sevk/Serbest Bırakma Tutanağı",
+      "EK-D İfade Tutanağı",
+      "Arama Tutanağı"
+     ],
+     "a": 1,
+     "e": "M. 6: EK-A formu tanzim edilerek imzalı bir örneği verilir.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 6"
+    },
+    {
+     "q": "Yakalanan kişiye hangi durumda kelepçe takılabilir?",
+     "o": [
+      "Her yakalamada",
+      "Kaçacağına veya hayat ve beden bütünlüğü bakımından tehlike arz ettiğine ilişkin belirti varsa",
+      "Yalnız ağır cezalık suçlarda",
+      "Savcı yazılı izin verirse",
+      "Kişi sabıkalıysa"
+     ],
+     "a": 1,
+     "e": "M. 7: Kaçacaklarına ya da kendisi veya başkalarının hayat ve beden bütünlükleri bakımından tehlike arz ettiğine ilişkin belirtilerin varlığında kelepçe takılabilir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 7"
+    },
+    {
+     "q": "Yakalanan yabancı uyruklu kişinin durumu hangi koşulda ülkesinin büyükelçilik veya konsolosluğuna bildirilir?",
+     "o": [
+      "Her durumda",
+      "Yazılı olarak karşı çıkmaması hâlinde",
+      "Yalnız kendi isterse sözlü olarak",
+      "Dışişleri Bakanlığı izin verirse",
+      "Hiçbir zaman"
+     ],
+     "a": 1,
+     "e": "M. 8: Yakalanan yabancı, yazılı olarak karşı çıkmazsa durumu ülkesinin büyükelçiliği veya konsolosluğuna haber verilir.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 8"
+    },
+    {
+     "q": "Gözaltına alınan kişiyi tıbbi muayeneye götüren görevli ile ilgili kural hangisidir?",
+     "o": [
+      "İfadeyi alan görevli olmalıdır",
+      "İfadeyi alan veya soruşturmayı yürüten görevliden farklı olmalıdır",
+      "Mutlaka amir olmalıdır",
+      "Mutlaka kadın görevli olmalıdır",
+      "Sağlık personeli olmalıdır"
+     ],
+     "a": 1,
+     "e": "M. 9: İfadeyi alan veya soruşturmayı yürüten kolluk görevlisi ile muayeneye götüren görevlinin farklı olması zorunludur; personel yetersizliği belgelendirilir.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 9"
+    },
+    {
+     "q": "Gözaltı hekim raporu kaç nüsha düzenlenir?",
+     "o": [
+      "Bir",
+      "İki",
+      "Üç",
+      "Dört",
+      "Beş"
+     ],
+     "a": 2,
+     "e": "M. 9: Hekim raporu üç nüsha hâlinde düzenlenir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 9"
+    },
+    {
+     "q": "Muayene sırasında işkence bulgusuna rastlayan hekim ne yapar?",
+     "o": [
+      "Raporu kolluğa teslim eder",
+      "Keyfiyeti derhal Cumhuriyet savcısına bildirir",
+      "Valiye bildirir",
+      "Hasta yakınına bildirir",
+      "Tabip odasına bildirir"
+     ],
+     "a": 1,
+     "e": "M. 9: TCK m. 94–96 suçlarına ilişkin bulguya rastlayan hekim derhal Cumhuriyet savcısına bildirir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 9"
+    },
+    {
+     "q": "Nezarethanede zaruri hâller dışında en fazla kaç kişi bir arada bulundurulabilir?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "8",
+      "10"
+     ],
+     "a": 2,
+     "e": "M. 11/b: Zarurî hâller dışında beşten fazla kişi bir arada bulundurulmaz.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 11"
+    },
+    {
+     "q": "Nezarethanede aşağıdakilerden hangisi bir arada tutulabilir?",
+     "o": [
+      "Aynı suçla ilgisi olanlar",
+      "Birbirine hasım olanlar",
+      "Kadın ve erkekler",
+      "Çocuk ve yetişkinler",
+      "Farklı suçlardan gözaltına alınan, birbirine hasım olmayan aynı cinsiyetten yetişkinler"
+     ],
+     "a": 4,
+     "e": "M. 11/a: Aynı suçla ilgili olanlar, hasımlar, kadın ve erkekler bir arada konulmaz; çocuklar yetişkinlerden ayrı tutulur.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 11"
+    },
+    {
+     "q": "Gözaltı süresi, en yakın hâkime gönderme için zorunlu süre hariç, yakalama anından itibaren ne kadardır?",
+     "o": [
+      "12 saat",
+      "24 saat",
+      "36 saat",
+      "48 saat",
+      "4 gün"
+     ],
+     "a": 1,
+     "e": "M. 13, CMK m. 91: Gözaltı süresi 24 saati geçemez.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 13; CMK m. 91"
+    },
+    {
+     "q": "Yakalama yerine en yakın hâkim veya mahkemeye gönderilme için zorunlu süre en fazla ne kadar olabilir?",
+     "o": [
+      "6 saat",
+      "8 saat",
+      "12 saat",
+      "24 saat",
+      "48 saat"
+     ],
+     "a": 2,
+     "e": "M. 13: Zorunlu süre on iki saatten fazla olamaz.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 13"
+    },
+    {
+     "q": "Toplu suçlarda Cumhuriyet savcısı gözaltı süresini nasıl uzatabilir?",
+     "o": [
+      "Sözlü emirle 7 gün",
+      "Yazılı emirle, her defasında 1 günü geçmemek üzere 3 gün",
+      "Hâkim kararıyla 15 gün",
+      "Yazılı emirle tek seferde 4 gün",
+      "Vali onayıyla 2 gün"
+     ],
+     "a": 1,
+     "e": "M. 14, CMK m. 91/3: Savcı yazılı emirle her defasında bir günü geçmemek üzere üç gün süreyle uzatabilir.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 14"
+    },
+    {
+     "q": "Gözaltına alma işlemine karşı başvuru mercii hangisidir?",
+     "o": [
+      "Asliye ceza mahkemesi",
+      "Sulh ceza hâkimi",
+      "Ağır ceza mahkemesi",
+      "İdare mahkemesi",
+      "Cumhuriyet başsavcısı"
+     ],
+     "a": 1,
+     "e": "M. 15: Yakalanan kişi ve yakınları hemen serbest bırakılmasını sağlamak için sulh ceza hâkimine başvurabilir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 15"
+    },
+    {
+     "q": "Gözaltı işlemine karşı sulh ceza hâkimine başvurabilecekler arasında sayılmayan hangisidir?",
+     "o": [
+      "Müdafi",
+      "Eşi",
+      "Birinci derece kan hısımı",
+      "İkinci derece kan hısımı",
+      "Komşusu"
+     ],
+     "a": 4,
+     "e": "M. 15: Yakalanan, müdafi, kanuni temsilci, eş ve 1. veya 2. derece kan hısımı başvurabilir; komşu sayılmamıştır.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 15"
+    },
+    {
+     "q": "Hâkim kararıyla verilen yakalama emri üzerine yakalanan kişi 24 saat içinde yetkili hâkim önüne çıkarılamıyorsa ne yapılır?",
+     "o": [
+      "Serbest bırakılır",
+      "Aynı süre içinde en yakın sulh ceza hâkimi önüne çıkarılır",
+      "48 saat daha gözaltında tutulur",
+      "Valiliğe teslim edilir",
+      "Cezaevine konur"
+     ],
+     "a": 1,
+     "e": "M. 16: Aynı süre içinde en yakın sulh ceza hâkimi önüne çıkarılır; serbest bırakılmazsa yetkili hâkime gönderilmek üzere tutuklanır.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 16"
+    },
+    {
+     "q": "İşlemleri biten gözaltındaki kişi ile ilgili doğru olan hangisidir?",
+     "o": [
+      "Gözaltı süresinin dolması beklenir",
+      "Süre dolması beklenmeksizin başsavcılığa derhal sevk edilir",
+      "Vali onayıyla serbest bırakılır",
+      "Bir gün daha bekletilir",
+      "Mahkemeye doğrudan götürülür"
+     ],
+     "a": 1,
+     "e": "M. 17: Gözaltı süreleri azami sürelerdir; işlemler bitince süre dolması beklenmeksizin başsavcılığa sevk edilir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 17"
+    },
+    {
+     "q": "Gözaltı süresi dolduğu için serbest bırakılan kişinin aynı fiil nedeniyle yeniden yakalanabilmesi için ne gerekir?",
+     "o": [
+      "Vali izni",
+      "Yeni ve yeterli delil ile Cumhuriyet savcısının kararı",
+      "Kolluk amirinin emri",
+      "Mağdurun yeni şikâyeti",
+      "Hiçbir koşulla yakalanamaz"
+     ],
+     "a": 1,
+     "e": "M. 18: Yeni ve yeterli delil elde edilmedikçe ve savcının kararı olmadıkça aynı nedenle yakalama uygulanamaz.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 18"
+    },
+    {
+     "q": "Fiili işlediğinde 11 yaşında olan çocuk hakkında kolluğun yapabileceği işlem hangisidir?",
+     "o": [
+      "Suç nedeniyle yakalayıp gözaltına almak",
+      "Yalnız kimlik ve suç tespiti için yakalayıp hemen serbest bırakmak",
+      "İfadesini müdafi olmadan almak",
+      "Nezarethanede tutmak",
+      "Kelepçe takarak savcılığa götürmek"
+     ],
+     "a": 1,
+     "e": "M. 19/a: 12 yaşını doldurmamış olanlar suç nedeniyle yakalanamaz; kimlik ve suç tespiti için yakalanıp kimlik tespitinden hemen sonra serbest bırakılır.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 19"
+    },
+    {
+     "q": "12–18 yaş arasındaki şüpheli çocukla ilgili hangisi yanlıştır?",
+     "o": [
+      "Müdafi hazır bulunmadan ifadesi alınamaz",
+      "Yetişkinlerden ayrı tutulur",
+      "Soruşturmayı Cumhuriyet savcısı bizzat yapar",
+      "Kimliği gizli tutulur",
+      "Zorunlu hâllerde rahatça kelepçe takılır"
+     ],
+     "a": 4,
+     "e": "M. 19/b-10: Çocuklara kelepçe ve benzeri aletler takılamaz; zorunlu hâllerde başka önlemler alınır.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 19"
+    },
+    {
+     "q": "Soruşturma evresinde ifade almada en çok kaç müdafi hazır bulunabilir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "Sınır yoktur"
+     ],
+     "a": 2,
+     "e": "M. 20–21: İfade almada en çok üç müdafi hazır bulunabilir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 20"
+    },
+    {
+     "q": "Talep aranmaksızın müdafi görevlendirilmesini gerektiren suç ölçütü hangisidir?",
+     "o": [
+      "Alt sınırı en az 2 yıl hapis",
+      "Üst sınırı en az 5 yıl hapis",
+      "Üst sınırı en az 10 yıl hapis",
+      "Ağırlaştırılmış müebbet",
+      "Adli para cezası"
+     ],
+     "a": 1,
+     "e": "M. 20: Üst sınırı en az beş yıl hapis cezasını gerektiren suçlarda talep aranmaksızın müdafi görevlendirilir.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 20"
+    },
+    {
+     "q": "Şüphelinin müdafiiyle görüşmesiyle ilgili doğru olan hangisidir?",
+     "o": [
+      "Vekâletname şarttır",
+      "Görüşme kolluk görevlisinin duyacağı ortamda yapılır",
+      "Vekâletname aranmaksızın her zaman, başkalarının duyamayacağı ortamda görüşür",
+      "Yazışmalar kolluk tarafından denetlenir",
+      "Görüşme yalnız ifadeden sonra yapılabilir"
+     ],
+     "a": 2,
+     "e": "M. 21: Şüpheli vekâletname aranmaksızın müdafi ile her zaman ve başkalarının duyamayacağı ortamda görüşebilir; yazışmaları denetlenemez.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 21"
+    },
+    {
+     "q": "İfade sırasında müdafiin yapamayacağı işlem hangisidir?",
+     "o": [
+      "Şüpheliye kanuni haklarını hatırlatmak",
+      "Hukuki yardımda bulunmak",
+      "Şüpheliye sorulan soruya onun yerine doğrudan cevap vermek",
+      "İfadede hazır bulunmak",
+      "Beyanının tutanağa geçirilmesini istemek"
+     ],
+     "a": 2,
+     "e": "M. 23/d: Müdafi şüpheliye sorulan soruya doğrudan cevap veremez, onun yerini aldığı izlenimi veren müdahalede bulunamaz.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 23"
+    },
+    {
+     "q": "Yasak usullerle alınan ve şüphelinin sonradan rıza gösterdiği ifadenin hukuki değeri nedir?",
+     "o": [
+      "Rıza ile geçerli hâle gelir",
+      "Rıza ile verilmiş olsa da delil olarak değerlendirilemez",
+      "Hâkim onayıyla delil olur",
+      "Yalnız lehe delil olur",
+      "Savcı takdirine bağlıdır"
+     ],
+     "a": 1,
+     "e": "M. 24: Yasak usullerle elde edilen ifadeler rıza ile verilmiş olsa da delil olarak değerlendirilemez.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 24"
+    },
+    {
+     "q": "Şüphelinin aynı olayla ilgili yeniden ifadesinin alınması gerekirse bu işlemi kim yapar?",
+     "o": [
+      "Aynı kolluk görevlisi",
+      "Başka bir kolluk görevlisi",
+      "Yalnız Cumhuriyet savcısı",
+      "Sulh ceza hâkimi",
+      "Kolluk amiri"
+     ],
+     "a": 2,
+     "e": "M. 24: Yeniden ifade alma ihtiyacında bu işlem ancak Cumhuriyet savcısı tarafından yapılabilir.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 24"
+    },
+    {
+     "q": "Nezarethanelerin en az taban alanı ne kadar olmalıdır?",
+     "o": [
+      "4 m²",
+      "5 m²",
+      "6 m²",
+      "7 m²",
+      "10 m²"
+     ],
+     "a": 3,
+     "e": "M. 25: Nezarethaneler en az 7 metrekare, 2,5 metre yükseklikte, duvarlar arası en az 2 metre olacak şekilde düzenlenir.",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 25"
+    },
+    {
+     "q": "Kolluk amiri hangi durumda şüpheliye yer gösterme işlemi yaptırabilir?",
+     "o": [
+      "Her suçta",
+      "Yalnız CMK m. 250/1 kapsamına giren suçlarda",
+      "Şüphelinin rızası varsa her suçta",
+      "Hiçbir zaman",
+      "Vali onayıyla"
+     ],
+     "a": 1,
+     "e": "M. 28: Yer göstermeyi savcı yaptırır; CMK 250/1 kapsamındaki suçlarda adlî kolluk amiri de yaptırabilir; bunlar dışında kolluk amirleri yaptıramaz.",
+     "l": 3,
+     "k": "Yakalama Gözaltı Yön. m. 28"
+    },
+    {
+     "q": "Soruşturmanın gizliliği ilkesine göre gözaltındaki kişi için yasak olmayan hangisidir?",
+     "o": [
+      "Basın önüne çıkarılması",
+      "Görüntülerinin alınarak teşhir edilmesi",
+      "Basınla soru-cevap görüştürülmesi",
+      "Ailesine gözaltına alındığının bildirilmesi",
+      "Suçlu olarak kamuoyuna duyurulması"
+     ],
+     "a": 3,
+     "e": "M. 27: Teşhir, basın önüne çıkarma, suçlu olarak duyurma yasaktır; yakınlara haber verme ise zorunludur (m. 8).",
+     "l": 1,
+     "k": "Yakalama Gözaltı Yön. m. 27"
+    },
+    {
+     "q": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ni kim yürütür?",
+     "o": [
+      "İçişleri Bakanı",
+      "Adalet Bakanı",
+      "Adalet ve İçişleri Bakanları birlikte",
+      "Emniyet Genel Müdürü",
+      "Cumhurbaşkanı"
+     ],
+     "a": 1,
+     "e": "M. 34: Yönetmelik hükümlerini Adalet Bakanı yürütür.",
+     "l": 2,
+     "k": "Yakalama Gözaltı Yön. m. 34"
+    }
+   ]
+  },
+  {
+   "id": "km_arama",
+   "title": "Adlî ve Önleme Aramaları Yönetmeliği",
+   "minutes": 14,
+   "kaynak": "Adlî ve Önleme Aramaları Yönetmeliği (RG 01.06.2005/25832)",
+   "summary": [
+    [
+     "Kavramlar (m. 4–6)",
+     "Gece vakti: güneşin batmasından 1 saat sonra başlayıp doğmasından 1 saat öncesine kadar. El koyma: rızaya rağmen zilyedin tasarruf yetkisinin kaldırılması; koruma altına alma: geçici alıkoyma. Mülki amir: vali (veya yetkilendirdiği yardımcısı), kaymakam. Adlî arama, suçun delillerini elde etmek ve şüpheliyi yakalamak için yapılan araştırmadır. Makul şüphe: hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphe; somut olgulara dayanmalı."
+    ],
+    [
+     "Adlî arama kararı (m. 7–10)",
+     "Karar hâkimin; gecikmede sakınca varsa savcının yazılı emri; savcıya ulaşılamazsa kolluk amirinin yazılı emri. Kolluk amiri konut, işyeri ve kamuya açık olmayan kapalı alanlarda arama emri veremez. Kolluk amiri emriyle yapılan arama derhal başsavcılığa bildirilir. 24 saat nöbetçi savcı. Kararsız arama: kaba üst araması, nezarethane öncesi arama, kaçanın takibi, gümrük, hukuka uygunluk sebepleri. Kamuya açık alanda olay yeri incelemesi kararsız. Tesadüfen elde edilen delil korunur, yeni emir istenir; hâkim onayı 24 saat içinde istenir, 48 saatte karar yoksa el koyma kalkar."
+    ],
+    [
+     "Özel aramalar (m. 13–17)",
+     "Avukat bürosu yalnız mahkeme kararıyla, savcı denetiminde ve baro temsilcisi hazır bulunarak aranır; itiraz edilen belge mühürlenip hâkime sunulur, 24 saatte karar. Askerî mahallerde arama savcının talep ve katılımıyla askerî makamlarca. Belgeleri inceleme yetkisi savcı ve hâkime aittir; kolluk yalnız bakabilir, şüphe varsa mühürler. Bilgisayarda el koyma sırasında tüm verilerin yedeği alınır, kopyası şüpheliye verilir."
+    ],
+    [
+     "Önleme araması (m. 18–20, 22–25)",
+     "Amaç: millî güvenlik ve kamu düzeni, suçun önlenmesi, yasak silah ve eşyanın tespiti. Karar hâkimin; gecikmede sakınca varsa mülki amirin yazılı emri. Yerler: toplantı ve gösteri alanları, halkın toplu bulunduğu yerler, okul-üniversite (rektör veya dekan talebiyle), umuma açık yerler, yurtlar, yerleşim yeri giriş-çıkışları, toplu taşıma, spor alanları, dernekler. Konut, yerleşim yeri ve kamuya açık olmayan özel işyerlerinde önleme araması yapılamaz. Kolluk talebini gerekçeleriyle mülki amire yazılı iletir. Kamu binası girişi, hava meydanı-liman X-ray, OHAL valisi emri gibi hâllerde ayrıca karar gerekmez."
+    ],
+    [
+     "Özel güvenlik ve dernekler (m. 21–23)",
+     "Özel güvenlik: duyarlı kapı, dedektör, X-ray, etkinliklerde kimlik sorma; afet ve imdatta görev alanındaki işyeri ve konutlara girme. Derneklere hâkim kararı veya gecikmede sakınca hâlinde mülki amirin yazılı emri olmadan girilemez; el koyma 24 saatte hâkim onayına, 48 saatte karar."
+    ],
+    [
+     "Durdurma ve kontrol (m. 27)",
+     "Durdurma için 'umma' derecesinde makul şüphe; keyfî ve sürekli durdurma yasak. Kişi kimliği dışındaki sorulara cevap vermek zorunda değildir. Giysi çıkarmadan yoklama; aynı cinsiyetten görevli; ilk durdurulan yerde, başka yere götürülmeden. El ile dıştan kontrol dışında üst ve aracın kapalı bölümlerinin aranması, mülki amirin görevlendirdiği kolluk amirinin yazılı (acelede sözlü) emriyle; karar 24 saatte hâkim onayına."
+    ],
+    [
+     "Arama usulü ve zamanı (m. 28–31)",
+     "Üst araması aynı cinsiyetten görevlice; özel kâğıtlar açılmaz, okunmaz. Giysi çıkartarak arama ancak makul şüphe ve başka yolu olmama hâlinde: en üst kolluk amiri bildirir, önce üst sonra alt giysiler. Konut araması: kapı çalınır, izin verme yetkisi olanla iletişim; direnişte kademeli güç. Sahip yoksa temsilci, hısım, birlikte oturan veya komşu hazır bulunur; avukatın katılması engellenemez. Konut ve kapalı yerlerde gece adlî arama yapılamaz; istisna: suçüstü, gecikmede sakınca, firari yakalama, gece açık umuma açık yerler. Önleme aramaları her zaman yapılabilir. Her arama kararı aksine hüküm yoksa bir kez arama yetkisi verir."
+    ]
+   ],
+   "mustKnow": [
+    "Gece vakti: gün batımından 1 saat sonra – gün doğumundan 1 saat önce (m. 4).",
+    "Adlî arama: hâkim → gecikmede sakınca savcı yazılı → savcıya ulaşılamazsa kolluk amiri yazılı (m. 7).",
+    "Kolluk amiri konut, işyeri ve kamuya açık olmayan kapalı alanda arama emri veremez (m. 7).",
+    "Önleme araması: hâkim → gecikmede sakınca mülki amir yazılı emri (m. 19).",
+    "Konut, yerleşim yeri ve kamuya açık olmayan özel işyerinde önleme araması yapılamaz (m. 19).",
+    "Hâkim kararsız el koyma 24 saatte hâkim onayına; 48 saatte karar yoksa kendiliğinden kalkar (m. 10, 22).",
+    "Avukat bürosu: mahkeme kararı + savcı + baro temsilcisi (m. 13).",
+    "Belge inceleme yetkisi savcı ve hâkimin; kolluk yalnız bakar ve mühürler (m. 16).",
+    "Durdurmada 'umma' derecesinde makul şüphe; kimlik dışı sorulara cevap zorunlu değil (m. 27).",
+    "Üst araması aynı cinsiyetten görevlice; başka yere götürülerek yapılamaz (m. 27–28).",
+    "Konutta gece adlî arama yasak; istisnalar suçüstü, gecikmede sakınca, firari, gece açık umuma açık yer (m. 31).",
+    "Yönetmeliği Adalet ve İçişleri Bakanları yürütür (m. 36)."
+   ],
+   "haps": [
+    {
+     "f": "Adlî aramada karar sırası?",
+     "b": "Hâkim kararı; gecikmede sakınca → savcının yazılı emri; savcıya ulaşılamazsa → kolluk amirinin yazılı emri (konut, işyeri, kapalı alan hariç) (m. 7).",
+     "hot": true
+    },
+    {
+     "f": "Önleme aramasında karar?",
+     "b": "Hâkim kararı; gecikmede sakınca → mülki amirin yazılı emri. Konut ve kamuya açık olmayan özel işyerinde yapılamaz (m. 19).",
+     "hot": true
+    },
+    {
+     "f": "Gece vakti?",
+     "b": "Güneşin batmasından 1 saat sonra başlar, doğmasından 1 saat önceye kadar sürer (m. 4).",
+     "hot": true
+    },
+    {
+     "f": "Kararsız el koyma süreleri?",
+     "b": "24 saat içinde hâkim onayına sunulur; hâkim 48 saat içinde karar vermezse el koyma kendiliğinden kalkar (m. 10).",
+     "hot": true
+    },
+    {
+     "f": "Avukat bürosunda arama?",
+     "b": "Mahkeme kararı, savcı denetimi, baro başkanı veya temsilcisi hazır; itiraz edilen belge mühürlenir, hâkim 24 saatte karar verir (m. 13)."
+    },
+    {
+     "f": "Makul şüphe?",
+     "b": "Hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphe; somut olgulara dayanmalı (m. 6). Durdurmada 'umma' derecesinde (m. 27)."
+    },
+    {
+     "f": "Konutta gece arama istisnaları?",
+     "b": "Suçüstü, gecikmesinde sakınca, firarinin yakalanması, gece açık umuma açık eğlence yerleri (m. 31)."
+    },
+    {
+     "f": "Aramada hazır bulunacaklar?",
+     "b": "Yer sahibi/zilyet; yoksa temsilci, ayırt etme gücü olan hısım, birlikte oturan veya komşu. Avukatın katılımı engellenemez (m. 30)."
+    },
+    {
+     "f": "Giysi çıkartarak arama?",
+     "b": "Makul şüphe + başka yolu yoksa; en üst kolluk amiri bildirir, aynı cinsiyetten görevli, önce üst sonra alt giysiler, bedene dokunmadan (m. 28)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Adlî ve Önleme Aramaları Yönetmeliği'ne göre 'gece vakti' nasıl tanımlanır?",
+     "o": [
+      "Güneşin batmasından doğmasına kadar",
+      "Güneşin batmasından bir saat sonra başlayıp doğmasından bir saat evvele kadar",
+      "Saat 22.00 ile 06.00 arası",
+      "Güneşin batmasından iki saat sonra başlayıp doğmasına kadar",
+      "Saat 20.00 ile 07.00 arası"
+     ],
+     "a": 1,
+     "e": "M. 4: Gece vakti, güneşin batmasından bir saat sonra başlayan ve doğmasından bir saat evvele kadar devam eden süredir.",
+     "l": 1,
+     "k": "Arama Yön. m. 4"
+    },
+    {
+     "q": "Yönetmeliğe göre illerde 'mülki amir' kimdir?",
+     "o": [
+      "Yalnız vali",
+      "Vali veya bu konuda yetkilendirdiği yardımcısı",
+      "İl emniyet müdürü",
+      "Belediye başkanı",
+      "Cumhuriyet başsavcısı"
+     ],
+     "a": 1,
+     "e": "M. 4: Mülki amir illerde vali veya bu konuda yetkilendirdiği yardımcısı, ilçelerde kaymakamdır.",
+     "l": 1,
+     "k": "Arama Yön. m. 4"
+    },
+    {
+     "q": "Bir eşya üzerinde rızası olmamasına rağmen zilyedin tasarruf yetkisinin kaldırılması işlemine ne denir?",
+     "o": [
+      "Koruma altına alma",
+      "El koyma",
+      "Müsadere",
+      "Haciz",
+      "Teslim"
+     ],
+     "a": 1,
+     "e": "M. 4: El koyma tanımıdır. Koruma altına alma ise eşyanın zilyedin kendiliğinden vermesi veya el konulana kadar geçici alıkonulmasıdır.",
+     "l": 1,
+     "k": "Arama Yön. m. 4"
+    },
+    {
+     "q": "Yönetmeliğe göre makul şüphe hangisidir?",
+     "o": [
+      "Kolluk görevlisinin kişisel kanaati",
+      "Hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphe",
+      "Kesin delil",
+      "İhbar yapılmış olması yeterlidir",
+      "Kişinin sabıkalı olması"
+     ],
+     "a": 1,
+     "e": "M. 6: Makul şüphe, hayatın akışına göre somut olaylar karşısında genellikle duyulan şüphedir; somut olgulara dayanmalı, ihbarı destekleyen emareler bulunmalıdır.",
+     "l": 1,
+     "k": "Arama Yön. m. 6"
+    },
+    {
+     "q": "Adlî aramaya karar verme yetkisi asıl olarak kime aittir?",
+     "o": [
+      "Cumhuriyet savcısına",
+      "Hâkime",
+      "Kolluk amirine",
+      "Mülki amire",
+      "Adalet Bakanına"
+     ],
+     "a": 1,
+     "e": "M. 7: Adlî aramaya karar vermek yetkisi hâkimindir.",
+     "l": 1,
+     "k": "Arama Yön. m. 7"
+    },
+    {
+     "q": "Gecikmesinde sakınca bulunan hâlde Cumhuriyet savcısına ulaşılamazsa adlî arama kimin emriyle yapılabilir?",
+     "o": [
+      "Vali",
+      "Kolluk amirinin yazılı emri",
+      "Kolluk amirinin sözlü emri",
+      "Sulh ceza hâkiminin sözlü izni",
+      "Muhtarın yazılı izni"
+     ],
+     "a": 1,
+     "e": "M. 7: Savcıya ulaşılamadığı hâllerde kolluk amirinin yazılı emriyle arama yapılabilir (konut, işyeri, kapalı alan hariç).",
+     "l": 1,
+     "k": "Arama Yön. m. 7"
+    },
+    {
+     "q": "Kolluk amirinin yazılı emriyle aşağıdaki yerlerden hangisinde adlî arama yapılabilir?",
+     "o": [
+      "Konut",
+      "İşyeri",
+      "Kamuya açık olmayan kapalı alan",
+      "Şüphelinin park hâlindeki aracı",
+      "Konutun eklentisi olan kapalı depo"
+     ],
+     "a": 3,
+     "e": "M. 7: Kolluk amirlerince konut, işyeri ve kamuya açık olmayan kapalı alanlarda arama kararı verilemez; araç bu kapsamda değildir.",
+     "l": 2,
+     "k": "Arama Yön. m. 7"
+    },
+    {
+     "q": "Savcıya ulaşılamadığı için kolluk amiri emriyle yapılan aramada ayrıca ne düzenlenir?",
+     "o": [
+      "Hiçbir belge düzenlenmez",
+      "Savcıya neden ulaşılamadığını ve hangi vasıtalarla arandığını belirten ayrıntılı tutanak",
+      "Valiliğe dilekçe",
+      "Basın açıklaması",
+      "Hâkime ihbarname"
+     ],
+     "a": 1,
+     "e": "M. 7: Savcıya neden ulaşılamadığı ve hangi vasıtalarla arandığını belirten ayrıntılı tutanak düzenlenip soruşturma evrakına eklenir.",
+     "l": 2,
+     "k": "Arama Yön. m. 7"
+    },
+    {
+     "q": "Arama talep, karar veya emrinde açıkça gösterilmesi gerekmeyen husus hangisidir?",
+     "o": [
+      "Aramanın nedenini oluşturan fiil",
+      "Aranacak kişi veya yer",
+      "Kararın geçerli olacağı süre",
+      "El konulup konulmayacağı",
+      "Aramayı yapacak görevlilerin medeni hâli"
+     ],
+     "a": 4,
+     "e": "M. 7: Fiil, aranacak kişi/yer/eşya, geçerlilik süresi ve el konulup konulmayacağı gösterilir.",
+     "l": 1,
+     "k": "Arama Yön. m. 7"
+    },
+    {
+     "q": "Cumhuriyet başsavcılıklarınca arama kararları için nöbetçi savcı hangi süreyle görevlendirilir?",
+     "o": [
+      "8 saat",
+      "12 saat",
+      "24 saat",
+      "48 saat",
+      "Bir hafta"
+     ],
+     "a": 2,
+     "e": "M. 7: Arama kararlarını vermek üzere yirmi dört saat süreyle nöbetçi Cumhuriyet savcısı görevlendirilir.",
+     "l": 2,
+     "k": "Arama Yön. m. 7"
+    },
+    {
+     "q": "Aşağıdakilerden hangisinde ayrıca arama emri veya kararı aranmaz?",
+     "o": [
+      "Şüphelinin konutunda delil araması",
+      "Gözaltına alınan kişinin nezarethaneye konmadan önceki üst araması",
+      "Avukat bürosunda arama",
+      "Derneklerde arama",
+      "Şüphelinin bilgisayarında arama"
+     ],
+     "a": 1,
+     "e": "M. 8/c: Gözaltına alınan kişinin nezarethaneye konmadan önce yapılan üst aramasında ayrıca karar aranmaz.",
+     "l": 1,
+     "k": "Arama Yön. m. 8"
+    },
+    {
+     "q": "Herkesin girip çıkabileceği kamuya açık alanda olay yeri incelemesi için ne gerekir?",
+     "o": [
+      "Hâkim kararı",
+      "Savcının yazılı emri",
+      "Kolluk amirinin yazılı emri",
+      "Emir veya karar gerekmez",
+      "Mülki amir onayı"
+     ],
+     "a": 3,
+     "e": "M. 9: Kamuya açık alanlarda olay yeri incelemesi için emir veya karar gerekmez.",
+     "l": 2,
+     "k": "Arama Yön. m. 9"
+    },
+    {
+     "q": "Usulüne uygun aramada kararda yer almayan başka bir suçun delili bulunursa ne yapılır?",
+     "o": [
+      "Delil olduğu yerde bırakılır",
+      "Delil koruma altına alınır, başsavcılığa derhal bildirilip yeni yazılı emir istenir",
+      "Delil imha edilir",
+      "Delile doğrudan el konulur, bildirim gerekmez",
+      "Arama durdurulur"
+     ],
+     "a": 1,
+     "e": "M. 10: Delil koruma altına alınır, başsavcılığa bildirilir ve el koyma için savcıdan yeni yazılı emir istenir.",
+     "l": 2,
+     "k": "Arama Yön. m. 10"
+    },
+    {
+     "q": "Hâkim kararı olmaksızın yapılan el koyma kaç saat içinde hâkim onayına sunulur?",
+     "o": [
+      "12",
+      "24",
+      "36",
+      "48",
+      "72"
+     ],
+     "a": 1,
+     "e": "M. 10: Hâkim kararı olmaksızın el koyma yirmi dört saat içinde görevli hâkimin onayına sunulur.",
+     "l": 1,
+     "k": "Arama Yön. m. 10"
+    },
+    {
+     "q": "Hâkim, kararsız yapılan el koymaya ilişkin kararını el koymadan itibaren kaç saat içinde açıklamazsa el koyma kendiliğinden kalkar?",
+     "o": [
+      "24",
+      "36",
+      "48",
+      "72",
+      "96"
+     ],
+     "a": 2,
+     "e": "M. 10: Hâkim kararını el koymadan itibaren kırk sekiz saat içinde açıklar; aksi hâlde el koyma kendiliğinden kalkar.",
+     "l": 1,
+     "k": "Arama Yön. m. 10"
+    },
+    {
+     "q": "Avukat bürolarında arama için gerekli koşullardan biri değildir?",
+     "o": [
+      "Mahkeme kararı",
+      "Cumhuriyet savcısının denetimi",
+      "Baro başkanı veya temsilcisinin hazır bulunması",
+      "Kararda belirtilen olayla ilgili olması",
+      "Mülki amirin yazılı izni"
+     ],
+     "a": 4,
+     "e": "M. 13: Avukat büroları ancak mahkeme kararıyla, olayla ilgili olarak, savcının denetiminde ve baro temsilcisi hazır bulunarak aranır; mülki amir izni gerekmez.",
+     "l": 2,
+     "k": "Arama Yön. m. 13"
+    },
+    {
+     "q": "Avukat bürosundaki aramada el konulan şeyin avukat-müvekkil ilişkisine ait olduğu ileri sürülürse ne yapılır?",
+     "o": [
+      "Belge derhal incelenir",
+      "Belge ayrı zarfa konup mühürlenir; soruşturmada sulh ceza hâkiminden karar istenir",
+      "Belge avukata iade edilir",
+      "Belge baroya teslim edilir",
+      "Belge imha edilir"
+     ],
+     "a": 1,
+     "e": "M. 13: Ayrı zarf veya pakete konup mühürlenir; soruşturma evresinde sulh ceza hâkiminden karar istenir, karar 24 saat içinde verilir.",
+     "l": 3,
+     "k": "Arama Yön. m. 13"
+    },
+    {
+     "q": "Askerî mahallerde arama nasıl yapılır?",
+     "o": [
+      "Kolluk tarafından doğrudan",
+      "Cumhuriyet savcısının talep ve katılımı ile askerî makamlar tarafından",
+      "Mülki amir emriyle jandarma tarafından",
+      "Askerî savcının tek başına emriyle",
+      "Yapılamaz"
+     ],
+     "a": 1,
+     "e": "M. 14: Askerî mahallerde arama, Cumhuriyet savcısının talep ve katılımı ile askerî makamlar tarafından yerine getirilir.",
+     "l": 2,
+     "k": "Arama Yön. m. 14"
+    },
+    {
+     "q": "Arama sırasında ele geçen belge ve kâğıtları inceleme yetkisi kime aittir?",
+     "o": [
+      "Kolluk görevlisine",
+      "Cumhuriyet savcısı ve hâkime",
+      "Kolluk amirine",
+      "Mülki amire",
+      "Bilirkişiye"
+     ],
+     "a": 1,
+     "e": "M. 16: İnceleme yetkisi savcı ve hâkime aittir; kolluk incelemeksizin bakabilir, şüphelenince ambalajlayıp mühürler.",
+     "l": 1,
+     "k": "Arama Yön. m. 16"
+    },
+    {
+     "q": "Bilgisayara el konulması sırasında yapılması gereken işlem hangisidir?",
+     "o": [
+      "Cihaz hemen imha edilir",
+      "Sistemdeki bütün verilerin yedeği alınır ve bir kopyası şüpheliye veya vekiline verilir",
+      "Yalnız ekran görüntüsü alınır",
+      "Cihaz üreticisine gönderilir",
+      "Veriler silinir"
+     ],
+     "a": 1,
+     "e": "M. 17: El koyma sırasında tüm verilerin yedeği alınır; yedekten bir kopya şüpheliye veya vekiline verilir.",
+     "l": 2,
+     "k": "Arama Yön. m. 17"
+    },
+    {
+     "q": "Önleme aramasında gecikmesinde sakınca bulunan hâllerde emir verme yetkisi kime aittir?",
+     "o": [
+      "Cumhuriyet savcısı",
+      "Kolluk amiri",
+      "Mülki amir",
+      "Sulh ceza hâkimi",
+      "İçişleri Bakanı"
+     ],
+     "a": 2,
+     "e": "M. 19: Önleme araması hâkim kararı veya gecikmesinde sakınca bulunan hâllerde mülki amirin yazılı emriyle yapılır.",
+     "l": 1,
+     "k": "Arama Yön. m. 19"
+    },
+    {
+     "q": "Aşağıdaki yerlerin hangisinde önleme araması yapılamaz?",
+     "o": [
+      "Toplu taşıma araçları",
+      "Yerleşim yeri giriş-çıkışları",
+      "Konut",
+      "Spor alanlarının çevresi",
+      "Halkın topluca bulunduğu yerler"
+     ],
+     "a": 2,
+     "e": "M. 19: Konutta, yerleşim yerinde ve kamuya açık olmayan özel işyerlerinde ve eklentilerinde önleme araması yapılamaz.",
+     "l": 1,
+     "k": "Arama Yön. m. 19"
+    },
+    {
+     "q": "Üniversite binalarında önleme araması yapılabilmesi için gereken koşul hangisidir?",
+     "o": [
+      "Öğrenci temsilcisinin izni",
+      "Rektörün, acele hâllerde dekanın kolluktan yardım istemesi",
+      "YÖK onayı",
+      "Valiliğin kendi kararı yeterlidir",
+      "Hiçbir zaman yapılamaz"
+     ],
+     "a": 1,
+     "e": "M. 19/d: Kurum imkânlarıyla önlenemeyecek olay olasılığında rektör, acele hâllerde dekan veya bağlı kuruluş yetkililerinin kolluktan yardım istemesi gerekir.",
+     "l": 2,
+     "k": "Arama Yön. m. 19"
+    },
+    {
+     "q": "Önleme araması için kolluk, gerekçeli talebini kime yazılı olarak iletir?",
+     "o": [
+      "Cumhuriyet savcısına",
+      "O yer mülki amirine",
+      "Sulh ceza hâkimine doğrudan",
+      "Emniyet Genel Müdürlüğüne",
+      "Valilik hukuk müşavirine"
+     ],
+     "a": 1,
+     "e": "M. 20: Kolluk, belirlemelerini önerilen yer ve zamanla birlikte gerekçeleriyle o yer mülki amirine yazılı olarak iletir; mülki amir uygun bulursa hâkimden karar ister.",
+     "l": 2,
+     "k": "Arama Yön. m. 20"
+    },
+    {
+     "q": "Önleme araması kararına karşı kanun yoluna kim başvurabilir?",
+     "o": [
+      "Kolluk amiri",
+      "Mülki amir",
+      "Cumhuriyet savcısı",
+      "Belediye başkanı",
+      "Baro"
+     ],
+     "a": 1,
+     "e": "M. 20: Hâkim tarafından verilen kararlar aleyhine mülki amir tarafından kanun yollarına başvurulabilir.",
+     "l": 3,
+     "k": "Arama Yön. m. 20"
+    },
+    {
+     "q": "Özel güvenlik görevlilerinin yetkileri arasında yer almayan hangisidir?",
+     "o": [
+      "Duyarlı kapıdan geçirme",
+      "Dedektörle üst kontrolü",
+      "Eşyayı X-ray cihazından geçirme",
+      "Konutta adlî arama",
+      "Afet hâlinde görev alanındaki işyerine girme"
+     ],
+     "a": 3,
+     "e": "M. 21: Özel güvenliğin yetkileri duyarlı kapı, dedektör, X-ray, kimlik sorma ve afet-imdatta girmedir; adlî arama yetkisi yoktur.",
+     "l": 1,
+     "k": "Arama Yön. m. 21"
+    },
+    {
+     "q": "Derneklerde arama için gecikmesinde sakınca hâlinde kimin yazılı emri gerekir?",
+     "o": [
+      "Savcının",
+      "Mülki amirin",
+      "Kolluk amirinin",
+      "Dernekler müdürünün",
+      "İçişleri Bakanının"
+     ],
+     "a": 1,
+     "e": "M. 22: Hâkim kararı veya gecikmesinde sakınca hâlinde mülki amirin yazılı emri olmadıkça derneğe girilemez, arama yapılamaz.",
+     "l": 2,
+     "k": "Arama Yön. m. 22"
+    },
+    {
+     "q": "Spor alanı turnike girişlerinde üst araması kim tarafından yapılabilir?",
+     "o": [
+      "Yalnız kulüp görevlileri",
+      "Kolluk tarafından veya kolluğun denetiminde özel güvenlik görevlilerince",
+      "Hakemler",
+      "Federasyon temsilcileri",
+      "Yalnız sağlık personeli"
+     ],
+     "a": 1,
+     "e": "M. 23: Hâkim kararı veya gecikmede sakınca hâlinde mülki amirin yazılı izniyle kolluk veya kolluğun denetiminde özel güvenlik üst araması yapar.",
+     "l": 2,
+     "k": "Arama Yön. m. 23"
+    },
+    {
+     "q": "Aşağıdaki aramalardan hangisi için ayrıca hâkim kararı veya emir gerekmez?",
+     "o": [
+      "Toplantı alanında önleme araması",
+      "Havalimanında yolcuların X-ray cihazından geçirilmesi",
+      "Derneklerde arama",
+      "Konutta adlî arama",
+      "Avukat bürosunda arama"
+     ],
+     "a": 1,
+     "e": "M. 25/b: Sivil hava meydanları, limanlar ve sınır kapılarında X-ray ve gerektiğinde üst-eşya araması için ayrıca karar gerekmez.",
+     "l": 2,
+     "k": "Arama Yön. m. 25"
+    },
+    {
+     "q": "Önleme aramasında suç unsuruna rastlanmazsa kişiye ne verilir?",
+     "o": [
+      "Hiçbir belge verilmez",
+      "Talebi hâlinde arama kararının tarih-sayısı, yer, saat ve kimlik bilgilerini içeren belge",
+      "İdari para cezası",
+      "Arama tutanağının tamamı zorunlu olarak",
+      "Özür yazısı"
+     ],
+     "a": 1,
+     "e": "M. 26: Suç unsuruna rastlanmazsa talep hâlinde karar/emir tarih ve sayısı, arama tarih-saati, yeri, aranan ve arayanın kimlik bilgilerini içeren belge verilir.",
+     "l": 2,
+     "k": "Arama Yön. m. 26"
+    },
+    {
+     "q": "Yönetmeliğe göre durdurma yetkisinin kullanılması için gereken şüphe derecesi hangisidir?",
+     "o": [
+      "Kuvvetli şüphe",
+      "Yeterli şüphe",
+      "'Umma' derecesinde makul şüphe",
+      "Kesin kanaat",
+      "Basit şüphe bile gerekmez"
+     ],
+     "a": 2,
+     "e": "M. 27: Durdurma yetkisinin kullanılabilmesi için 'umma' derecesinde makul şüphe bulunmalıdır.",
+     "l": 2,
+     "k": "Arama Yön. m. 27"
+    },
+    {
+     "q": "Durdurulan kişi hangi sorulara cevap vermekle yükümlüdür?",
+     "o": [
+      "Bütün sorulara",
+      "Yalnız kimliğine ilişkin sorulara",
+      "Hiçbir soruya",
+      "Nereye gittiğine ilişkin sorulara",
+      "Mesleğine ilişkin sorulara"
+     ],
+     "a": 1,
+     "e": "M. 27: Kişi, kimliğine ilişkin olanlar hariç sorulan sorulara cevap vermekle yükümlü değildir.",
+     "l": 1,
+     "k": "Arama Yön. m. 27"
+    },
+    {
+     "q": "Durdurma sonrası yoklama suretiyle kontrol ile ilgili hangisi yanlıştır?",
+     "o": [
+      "Giysiler çıkarılmadan yapılır",
+      "Kişinin cinsiyetinde bulunan görevlice yapılır",
+      "Kontrolün sebebi ilgiliye açıklanır",
+      "Kişi başka bir yere götürülerek kontrol edilir",
+      "Kişiye en az sıkıntı verecek şekilde yapılır"
+     ],
+     "a": 3,
+     "e": "M. 27/g: Kontrol ilk durdurulan yerde veya yakınında yapılır; başka yere götürülerek kontrol yapılamaz.",
+     "l": 2,
+     "k": "Arama Yön. m. 27"
+    },
+    {
+     "q": "Durdurmada el ile dıştan kontrol dışında aracın kapalı bölümlerinin aranması kimin emriyle yapılır?",
+     "o": [
+      "Görevli polis memurunun kendi kararıyla",
+      "Mülki amirin görevlendireceği kolluk amirinin yazılı (acelede sonradan yazıyla teyit edilecek sözlü) emriyle",
+      "Yalnız sulh ceza hâkimi kararıyla",
+      "Savcının sözlü izniyle",
+      "Araç sahibinin rızası olmadan hiçbir şekilde"
+     ],
+     "a": 1,
+     "e": "M. 27: Kişinin üstü, eşyası ve aracın kapalı bölümlerinin aranması mülki amirin görevlendireceği kolluk amirinin yazılı, acelede sözlü emriyle yapılabilir; karar 24 saatte hâkim onayına sunulur.",
+     "l": 3,
+     "k": "Arama Yön. m. 27; PVSK m. 4/A"
+    },
+    {
+     "q": "Giysiler çıkartılarak yapılacak üst aramasında doğru olan hangisidir?",
+     "o": [
+      "Karşı cinsten görevli yapabilir",
+      "Önce bedenin alt kısmındaki giysiler çıkartılır",
+      "Önce üst giysiler çıkartılır; alt giysiler, üst giysiler giyildikten sonra çıkartılır",
+      "Açık alanda yapılır",
+      "Bedene serbestçe dokunulabilir"
+     ],
+     "a": 2,
+     "e": "M. 28/c: Önce üst kısımdaki giysiler, sonra üst giysiler giyildikten sonra alt kısımdaki giysiler çıkarttırılır; aynı cinsiyetten görevli, kimse görmeden, bedene dokunmamaya özen.",
+     "l": 2,
+     "k": "Arama Yön. m. 28"
+    },
+    {
+     "q": "Üst araması sırasında rastlanan özel kâğıt ve zarflar hakkında doğru olan hangisidir?",
+     "o": [
+      "Açılıp okunur",
+      "Müsadereye tabi eşya ihtimali dışında açılmaz; açık olsa da yazılı bilgiler okunamaz",
+      "Fotokopisi alınır",
+      "Kişiye okutulur",
+      "Savcılığa okunmak üzere gönderilir"
+     ],
+     "a": 1,
+     "e": "M. 28: Özel kâğıt ve zarflar içinde müsadereye tabi eşya bulunma ihtimali dışında açılmaz; açıksa dahi yazılı bilgiler okunamaz.",
+     "l": 1,
+     "k": "Arama Yön. m. 28"
+    },
+    {
+     "q": "Boş bir aracın aranmasında ne yapılır?",
+     "o": [
+      "Araç çekiciyle götürülür",
+      "Arama yapıldığını ve tutanağın alınabileceği yeri belirten not bırakılır",
+      "Sahibine telefonla haber verilir",
+      "Hiçbir iz bırakılmaz",
+      "Araç mühürlenir"
+     ],
+     "a": 1,
+     "e": "M. 29: Boş araçların aranmasında arama yapıldığını belirten ve tutanak kopyasının alınabileceği yeri gösteren not bırakılır.",
+     "l": 2,
+     "k": "Arama Yön. m. 29"
+    },
+    {
+     "q": "Konut aramasında yer sahibi bulunmazsa aşağıdakilerden hangisi hazır bulundurulamaz?",
+     "o": [
+      "Temsilcisi",
+      "Ayırt etme gücüne sahip hısımı",
+      "Kendisiyle birlikte oturan kişi",
+      "Komşusu",
+      "Aramayı yapan kolluk görevlisinin yakını"
+     ],
+     "a": 4,
+     "e": "M. 30: Sahip yoksa temsilcisi, ayırt etme gücüne sahip hısımlarından biri, birlikte oturan veya komşusu hazır bulundurulur.",
+     "l": 1,
+     "k": "Arama Yön. m. 30"
+    },
+    {
+     "q": "Konutta gece adlî arama yapılabilecek hâllerden biri değildir?",
+     "o": [
+      "Suçüstü hâli",
+      "Gecikmesinde sakınca bulunan hâl",
+      "Firari hükümlünün yakalanması",
+      "Kolluk amirinin yazılı emri bulunması",
+      "Gece herkesin girip çıkabileceği umuma açık eğlence yeri"
+     ],
+     "a": 3,
+     "e": "M. 31: Konut ve kapalı yerlerde gece adlî arama yapılamaz ve kolluk amirinin yazılı emriyle de arama yapılamaz; istisnalar suçüstü, gecikmede sakınca, firari, gece açık umuma açık yerlerdir.",
+     "l": 2,
+     "k": "Arama Yön. m. 31"
+    },
+    {
+     "q": "Bir arama kararı, aksine hüküm içermiyorsa kaç kez arama yetkisi verir?",
+     "o": [
+      "Sınırsız",
+      "Bir kez",
+      "İki kez",
+      "Karar süresi boyunca her gün",
+      "Üç kez"
+     ],
+     "a": 1,
+     "e": "M. 31: Her arama kararı aksine bir hüküm içermiyorsa sadece bir kez arama yapma yetkisi verir.",
+     "l": 1,
+     "k": "Arama Yön. m. 31"
+    },
+    {
+     "q": "Önleme aramaları hangi zaman diliminde yapılabilir?",
+     "o": [
+      "Yalnız gündüz",
+      "Yalnız gece",
+      "Her zaman",
+      "Yalnız mesai saatlerinde",
+      "Yalnız hafta sonu"
+     ],
+     "a": 2,
+     "e": "M. 31: Önleme aramaları, denetimler ve kontroller her zaman yapılabilir.",
+     "l": 1,
+     "k": "Arama Yön. m. 31"
+    },
+    {
+     "q": "Adlî ve Önleme Aramaları Yönetmeliği'ni kim yürütür?",
+     "o": [
+      "İçişleri Bakanı",
+      "Adalet Bakanı",
+      "Adalet ve İçişleri Bakanları",
+      "Cumhurbaşkanı",
+      "Emniyet Genel Müdürü ve Jandarma Genel Komutanı"
+     ],
+     "a": 2,
+     "e": "M. 36: Yönetmelik hükümlerini Adalet ve İçişleri Bakanları yürütür.",
+     "l": 1,
+     "k": "Arama Yön. m. 36"
+    }
+   ]
+  }
+ ]
+}

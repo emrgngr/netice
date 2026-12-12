@@ -86,13 +86,50 @@ class Ag(unittest.TestCase):
         self.assertIn('bulunamadı', hata)
 
 
+class Bedesten(unittest.TestCase):
+    METIN = '<html><body><p>KANUN</p><p>Madde 1 - ' + 'Bu Kanunun amacı. ' * 40 + '</p></body></html>'
+
+    def test_mid_yoksa_denenmez(self):
+        self.assertEqual(izle.bedesten_getir({'id': 'x'}), (False, '', ''))
+
+    def test_metin(self):
+        import base64
+        govde = {}
+
+        def post(g):
+            govde.update(g)
+            return {'data': {'content': base64.b64encode(self.METIN.encode()).decode(), 'mimeType': 'text/html'}}
+        ok, metin, hata = izle.bedesten_getir({'mid': 123}, _post=post)
+        self.assertTrue(ok)
+        self.assertIn('Madde 1', metin)
+        self.assertEqual(govde['data'], {'documentType': 'MEVZUAT', 'id': '123'})
+
+    def test_hata(self):
+        def post(g):
+            raise OSError('zaman aşımı')
+        ok, _, hata = izle.bedesten_getir({'mid': 1}, _post=post)
+        self.assertFalse(ok)
+        self.assertIn('bedesten', hata)
+
+    def test_kaynak_degisimi_degisiklik_sayilmaz(self):
+        k = {'id': 'a', 'ad': 'A', 'no': 1, 'tur': 1, 'tertip': 5}
+        eski = {'hash': 'eski', 'son_degisim': None}
+        kayit, degisti = izle.guncelle(eski, k, True, 'yeni metin', '2026-12-14', kaynak='bedesten')
+        self.assertFalse(degisti)
+        self.assertEqual(kayit['kaynak'], 'bedesten')
+        kayit2, degisti2 = izle.guncelle(kayit, k, True, 'daha yeni metin', '2026-12-21', kaynak='bedesten')
+        self.assertTrue(degisti2)
+        self.assertEqual(kayit2['son_degisim'], '2026-12-21')
+
+
 class Kayit(unittest.TestCase):
     def test_kanunlar_json(self):
         ks = izle.kanunlari_oku()
         self.assertEqual(len({k['id'] for k in ks}), len(ks))
         for k in ks:
-            self.assertTrue(k['ad'] and isinstance(k['no'], int) and k['tur'] == 1 and k['tertip'] in (1, 2, 3, 4, 5))
-            self.assertTrue(k['konular'])
+            self.assertTrue(k['ad'] and isinstance(k['no'], int) and k['tur'] in (1, 3, 7, 21) and k['tertip'] in (1, 2, 3, 4, 5))
+            # Kolluk mevzuatı (mid'li) konusu yazılmadan da haftalık izlenir; diğerleri en az bir konuya bağlı olmalı.
+            self.assertTrue(k['konular'] or k.get('mid'))
 
     def test_dart_guncel(self):
         s = open(izle.DART, encoding='utf-8').read()

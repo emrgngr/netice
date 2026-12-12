@@ -73,6 +73,8 @@ class _TopicScreenState extends State<TopicScreen> {
         if (kanunlarOf(topic.id).isNotEmpty) ...[
           const SizedBox(height: 10),
           Align(alignment: Alignment.centerLeft, child: MevzuatLinkChip(topicId: topic.id)),
+          const SizedBox(height: 8),
+          KonuGuncellikSatiri(topicId: topic.id),
         ],
         // MEBİ (MEB'in ücretsiz platformu) ortaokul ve lise konularını kapsar:
         // LGS ve YKS hazırlananlara konuyu orada da çalışma kısayolu.
