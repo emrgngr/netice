@@ -596,7 +596,7 @@
  "tbk": {
   "ad": "Türk Borçlar Kanunu",
   "hash": "023ea3068c38ca0733307221b8ef5a1cfc69485a6cefe94e98df7b05cdf47ac9",
-  "hata": "URLError: <urlopen error timed out>",
+  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
   "son_degisim": null,
   "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
@@ -641,11 +641,11 @@
  "tmk": {
   "ad": "Türk Medeni Kanunu",
   "hash": "6c88277ca0a4723cf185f6a5a36abf4465ce6474341bf3f2bee09f72253d0e9c",
-  "kaynak": "mevzuat.gov.tr",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-12",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": true
+  "url_ok": false
  },
  "toplanti_gosteri": {
   "ad": "Toplantı ve Gösteri Yürüyüşleri Kanunu",
