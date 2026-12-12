@@ -477,12 +477,12 @@
      "ekran_pc": "pc_78_lgs_dersler",
      "baslik": "420+ mövzu, 37.400-dən çox sual",
      "maddeler": [
-      "17.100+ orijinal və 20.300+ açıq mənbəli sual",
-      "Müəllimlik: Akademiyaya Giriş İmtahanı və 25 sahə bilgisi branşı",
+      "17.100+ orijinal və 20.200+ açıq mənbəli sual",
+      "Müəllimlik: Akademiyaya Giriş İmtahanı və 25 ixtisas bilgisi sahəsi",
       "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "Xarici dil imtahanında 23 dil"
      ],
-     "metin": "Sual bankı otuz yeddi mini keçdi; on yeddi mindən çox orijinal sualın yanında açıq lisenziyalı mənbələrdən iyirmi mindən çox sual var. Liseylərə keçid sistemi üçün Fen Bilimleri, İnkılap Tarihi və Din Kültürü; müəllim namizədləri üçün Milli Təhsil Nazirliyinin Akademiyaya Giriş İmtahanı və iyirmi beş Müəllimlik Sahə Bilgisi Testi branşının hamısı gəldi. Xarici dil bilik səviyyəsini müəyyənləşdirmə imtahanında iyirmi üç dil var.",
+     "metin": "Sual bankı otuz yeddi mini keçdi; on yeddi mindən çox orijinal sualın yanında açıq lisenziyalı mənbələrdən iyirmi mindən çox sual var. LGS, yəni Liselərə Keçid Sistemi üçün Fen Bilimleri, İnkılap Tarihi və Din Kültürü; müəllim namizədləri üçün Milli Təhsil Nazirliyinin Akademiyaya Giriş İmtahanı və iyirmi beş Öğretmenlik Alan Bilgisi Testi ixtisasının hamısı gəldi. Xarici dil səviyyə müəyyənetmə imtahanında iyirmi üç dil var.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0fda56ba17"
+     "_kaynak": "07124912e4"
     },
     {
      "id": "d_ozet",
@@ -558,11 +558,11 @@
      "ekran_pc": "pc_80_konu_anlatimi",
      "baslik": "Ətraflı mövzu izahı",
      "maddeler": [
-      "345 mövzunun hamısında akademik, amma sadə izah",
-      "Bol həlli olan nümunə, fərqli sual tipləri",
-      "Hər bölmənin sonunda imtahan ipucu"
+      "422 mövzunun hamısında akademik, amma sadə izah",
+      "Çoxlu həlli nümunə, müxtəlif sual tipləri",
+      "Hər hissənin sonunda imtahan ipucu"
      ],
-     "metin": "Mövzu izahı bölməsində hər mövzu baştan sona, bölmə-bölmə izah olunur. Mündəricatdan istədiyin bölməyə keçirsən. Hər bölmədə həlli olan nümunələr və fərqli sual tipləri var; bölmə sonundakı imtahan ipucu mövzunun imtahanda necə verildiyini deyir.",
+     "metin": "Mövzu izahı bölməsində hər mövzu əvvəldən sona, hissə-hissə izah olunur. Mündəricatdan istədiyin hissəyə keçirsən. Hər hissədə həlli ilə nümunələr və müxtəlif sual tipləri var; hissənin sonundakı imtahan ipucu həmin mövzunun imtahanda necə çıxdığını deyir.",
      "isaretler": [
       {
        "kutu": [
@@ -571,8 +571,8 @@
         380,
         830
        ],
-       "kelime": "həlli olan",
-       "yazi": "Həlli olan nümunələr",
+       "kelime": "həlli ilə nümunələr",
+       "yazi": "Həlli nümunələr",
        "kutu_pc": [
         316,
         456,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "ab6af1a1b6"
+     "_kaynak": "c32a0d7d5d"
     },
     {
      "id": "d_mebi",
@@ -1006,11 +1006,11 @@
      "ekran": "tel_09_profil_rozetler",
      "baslik": "Nişanlarla motivasiya",
      "maddeler": [
-      "Seriya, sual və vaxt nişanları",
-      "Ən uzun seriyan və ümumi çalışman",
+      "Seriya, sual və müddət nişanları",
+      "Ən uzun seriyan və ümumi işləməyin",
       "Hesabsız profil"
      ],
-     "metin": "Profildə seriyanı, ən uzun seriyanı, həll etdiyin sualların sayını və ümumi çalışma vaxtını görürsən. Çalışdıqca yeni nişanlar açılır və hər nişan səni növbətisinə aparır.",
+     "metin": "Profildə seriyanı, ən uzun seriyanı, həll etdiyin sualların sayını və ümumi işləmə müddətini görürsən. İşlədikcə yeni nişanlar açılır və hər nişan səni növbətisinə aparır.",
      "isaretler": [
       {
        "kutu": [
@@ -1019,7 +1019,7 @@
         372,
         290
        ],
-       "kelime": "seriyanı,",
+       "kelime": "seriyanı",
        "yazi": "Sənin statistikan",
        "kutu_pc": [
         460,
@@ -1036,7 +1036,7 @@
         752
        ],
        "kelime": "nişanlar",
-       "yazi": "55 nişan",
+       "yazi": "166 nişan",
        "kutu_pc": [
         460,
         344,
@@ -1046,7 +1046,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ac9f487312"
+     "_kaynak": "ce71310c60"
     },
     {
      "id": "d_odak",

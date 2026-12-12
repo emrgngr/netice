@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "420+ Themen, über 37.400 Fragen",
+     "baslik": "Über 420 Themen, mehr als 37.400 Fragen",
      "maddeler": [
-      "17.100+ eigene und 20.300+ offen lizenzierte Fragen",
-      "Lehramt: Akademie-Aufnahmeprüfung und 25 Fachbereiche",
-      "LGS: Naturwissenschaften, Revolutionsgeschichte, Religionskunde",
-      "23 Sprachen im Fremdsprachentest"
+      "Über 17.100 Originalfragen und 20.200 Fragen aus offenen Quellen",
+      "Lehramt: Akademiye Giriş Sınavı und 25 Fachwissens-Fächer",
+      "LGS: Naturwissenschaften, Revolutionsgeschichte, Religionskultur",
+      "23 Sprachen in der Fremdsprachenprüfung"
      ],
-     "metin": "Der Fragenpool hat über siebenunddreißigtausend Fragen erreicht; neben über siebzehntausend eigenen Fragen gibt es über zwanzigtausend Fragen aus offen lizenzierten Quellen. Für die LGS kamen Naturwissenschaften, Revolutionsgeschichte und Religionskunde dazu; für angehende Lehrkräfte die Aufnahmeprüfung der Akademie des Bildungsministeriums MEB und alle fünfundzwanzig Fachwissenstests. Im Fremdsprachentest YDS gibt es dreiundzwanzig Sprachen.",
+     "metin": "Die Fragenbank hat die Marke von siebenunddreißigtausend überschritten: Neben über siebzehntausend Originalfragen gibt es mehr als zwanzigtausend Fragen aus offen lizenzierten Quellen. Für die LGS, die Aufnahmeprüfung für weiterführende Schulen, sind Naturwissenschaften, Revolutionsgeschichte und Religionskultur dabei. Für angehende Lehrkräfte gibt es die Akademiye Giriş Sınavı des Bildungsministeriums und alle fünfundzwanzig Fächer des Fachwissenstests für Lehrkräfte. Und in der Fremdsprachenprüfung YDS findest du dreiundzwanzig Sprachen.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0fda56ba17"
+     "_kaynak": "07124912e4"
     },
     {
      "id": "d_ozet",
@@ -558,11 +558,11 @@
      "ekran_pc": "pc_80_konu_anlatimi",
      "baslik": "Ausführliche Themenerklärung",
      "maddeler": [
-      "Bei allen 345 Themen: akademisch, aber schlicht",
+      "Alle 422 Themen: akademisch, aber verständlich",
       "Viele gelöste Beispiele, verschiedene Fragetypen",
       "Prüfungstipp am Ende jedes Abschnitts"
      ],
-     "metin": "Im Reiter Themenerklärung wird jedes Thema von Anfang bis Ende Abschnitt für Abschnitt erklärt. Über das Inhaltsverzeichnis springst du zu jedem Abschnitt. Jeder Abschnitt hat gelöste Beispiele und verschiedene Fragetypen; der Prüfungstipp am Ende sagt dir, wie das Thema in der Prüfung gefragt wird.",
+     "metin": "Im Reiter Themenerklärung wird jedes Thema von Anfang bis Ende Abschnitt für Abschnitt erklärt. Über das Inhaltsverzeichnis springst du zu dem Abschnitt, den du willst. In jedem Abschnitt gibt es gelöste Beispiele und verschiedene Fragetypen; der Prüfungstipp am Ende des Abschnitts verrät dir, wie das Thema in der Prüfung gefragt wird.",
      "isaretler": [
       {
        "kutu": [
@@ -571,7 +571,7 @@
         380,
         830
        ],
-       "kelime": "gelöste",
+       "kelime": "gelöste Beispiele",
        "yazi": "Gelöste Beispiele",
        "kutu_pc": [
         316,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "ab6af1a1b6"
+     "_kaynak": "c32a0d7d5d"
     },
     {
      "id": "d_mebi",
@@ -1007,10 +1007,10 @@
      "baslik": "Motivation durch Abzeichen",
      "maddeler": [
       "Abzeichen für Serie, Fragen und Zeit",
-      "Deine längste Serie und Gesamtlernzeit",
+      "Deine längste Serie und deine gesamte Lernzeit",
       "Profil ohne Konto"
      ],
-     "metin": "Im Profil siehst du deine Serie, deine längste Serie, die Zahl der gelösten Fragen und deine gesamte Lernzeit. Je mehr du lernst, desto mehr neue Abzeichen werden freigeschaltet, und jedes bringt dich zum nächsten.",
+     "metin": "Im Profil siehst du deine Serie, deine längste Serie, die Zahl der gelösten Fragen und deine gesamte Lernzeit. Je mehr du lernst, desto mehr neue Abzeichen schaltest du frei, und jedes Abzeichen bringt dich zum nächsten.",
      "isaretler": [
       {
        "kutu": [
@@ -1019,7 +1019,7 @@
         372,
         290
        ],
-       "kelime": "Serie,",
+       "kelime": "deine Serie",
        "yazi": "Deine Statistik",
        "kutu_pc": [
         460,
@@ -1036,7 +1036,7 @@
         752
        ],
        "kelime": "Abzeichen",
-       "yazi": "55 Abzeichen",
+       "yazi": "166 Abzeichen",
        "kutu_pc": [
         460,
         344,
@@ -1046,7 +1046,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ac9f487312"
+     "_kaynak": "ce71310c60"
     },
     {
      "id": "d_odak",

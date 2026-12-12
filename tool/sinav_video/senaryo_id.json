@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "420+ topik, lebih dari 37.400 soal",
+     "baslik": "420+ topik, 37.400+ soal",
      "maddeler": [
-      "17.100+ soal orisinal dan 20.300+ soal sumber terbuka",
-      "Guru: ujian masuk akademi dan 25 cabang bidang",
-      "LGS: IPA, Sejarah Revolusi, Agama dan Budi Pekerti",
+      "17.100+ soal orisinal dan 20.200+ soal sumber terbuka",
+      "Keguruan: Akademiye Giriş Sınavı dan 25 cabang bidang",
+      "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "23 bahasa di ujian bahasa asing"
      ],
-     "metin": "Bank soal sudah melewati tiga puluh tujuh ribu; selain lebih dari tujuh belas ribu soal orisinal, ada lebih dari dua puluh ribu soal dari sumber berlisensi terbuka. Untuk LGS ada IPA, Sejarah Revolusi, dan Agama dan Budi Pekerti; untuk calon guru ada ujian masuk akademi dari Kementerian Pendidikan dan seluruh dua puluh lima cabang tes bidang ÖABT. Di ujian YDS ada dua puluh tiga bahasa.",
+     "metin": "Bank soal kami sudah melewati tiga puluh tujuh ribu soal; selain lebih dari tujuh belas ribu soal orisinal, ada lebih dari dua puluh ribu soal dari sumber berlisensi terbuka. Untuk LGS, ujian masuk SMA, kini ada Fen Bilimleri, İnkılap Tarihi, dan Din Kültürü; untuk calon guru, ada Akademiye Giriş Sınavı dari MEB dan seluruh dua puluh lima cabang ÖABT. Di ujian penentu tingkat bahasa asing YDS, ada dua puluh tiga bahasa.",
      "isaretler": [
       {
        "kutu": [
@@ -491,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "IPA",
-       "yazi": "Baru: IPA",
+       "kelime": "Fen Bilimleri",
+       "yazi": "Baru: Fen Bilimleri",
        "kutu_pc": [
         440,
         160,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0fda56ba17"
+     "_kaynak": "07124912e4"
     },
     {
      "id": "d_ozet",
@@ -556,13 +556,13 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Penjelasan topik rinci",
+     "baslik": "Penjelasan materi mendetail",
      "maddeler": [
-      "Penjelasan akademis tapi sederhana di 345 topik",
-      "Banyak contoh pembahasan, beragam tipe soal",
+      "Penjelasan akademis tapi sederhana di seluruh 422 topik",
+      "Banyak contoh berpembahasan, beragam tipe soal",
       "Tips ujian di akhir tiap bagian"
      ],
-     "metin": "Di tab Penjelasan topik, setiap topik diuraikan dari awal sampai akhir, bagian demi bagian. Dari daftar isi kamu bisa loncat ke bagian mana pun. Tiap bagian punya contoh dengan pembahasan dan berbagai tipe soal; tips ujian di akhir bagian memberi tahu bagaimana topik itu ditanyakan di ujian.",
+     "metin": "Di tab penjelasan materi, setiap topik dijelaskan dari awal sampai akhir, bagian demi bagian. Dari daftar isi, kamu bisa langsung loncat ke bagian mana pun. Tiap bagian punya contoh berpembahasan dan beragam tipe soal; tips ujian di akhir bagian menunjukkan bagaimana topik itu keluar di ujian.",
      "isaretler": [
       {
        "kutu": [
@@ -571,8 +571,8 @@
         380,
         830
        ],
-       "kelime": "pembahasan",
-       "yazi": "Contoh dengan pembahasan",
+       "kelime": "contoh berpembahasan",
+       "yazi": "Contoh berpembahasan",
        "kutu_pc": [
         316,
         456,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "ab6af1a1b6"
+     "_kaynak": "c32a0d7d5d"
     },
     {
      "id": "d_mebi",
@@ -1006,11 +1006,11 @@
      "ekran": "tel_09_profil_rozetler",
      "baslik": "Semangat lewat lencana",
      "maddeler": [
-      "Lencana streak, soal, dan waktu",
-      "Streak terpanjang dan total belajarmu",
+      "Lencana seri, soal, dan durasi",
+      "Seri terpanjang dan total belajarmu",
       "Profil tanpa akun"
      ],
-     "metin": "Di profil, kamu bisa lihat streakmu, streak terpanjangmu, jumlah soal yang sudah kamu kerjakan, dan total waktu belajarmu. Makin rajin belajar, makin banyak lencana terbuka, dan tiap lencana membawamu ke lencana berikutnya.",
+     "metin": "Di profil, kamu bisa lihat seri harianmu, seri terpanjangmu, jumlah soal yang sudah kamu kerjakan, dan total waktu belajarmu. Makin rajin belajar, makin banyak lencana baru terbuka, dan tiap lencana membawamu ke lencana berikutnya.",
      "isaretler": [
       {
        "kutu": [
@@ -1019,7 +1019,7 @@
         372,
         290
        ],
-       "kelime": "streakmu,",
+       "kelime": "seri harianmu",
        "yazi": "Statistikmu",
        "kutu_pc": [
         460,
@@ -1036,7 +1036,7 @@
         752
        ],
        "kelime": "lencana",
-       "yazi": "55 lencana",
+       "yazi": "166 lencana",
        "kutu_pc": [
         460,
         344,
@@ -1046,7 +1046,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ac9f487312"
+     "_kaynak": "ce71310c60"
     },
     {
      "id": "d_odak",

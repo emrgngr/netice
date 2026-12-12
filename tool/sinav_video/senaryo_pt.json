@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "420+ tópicos, mais de 37.400 questões",
+     "baslik": "Mais de 420 temas, mais de 37.400 questões",
      "maddeler": [
-      "17.100+ originais e 20.300+ de fonte aberta",
-      "Magistério: Exame da Academia e 25 áreas de conhecimento",
-      "LGS: Ciências, História da Revolução, Religião e Cultura",
+      "Mais de 17.100 questões originais e 20.200 de fonte aberta",
+      "Magistério: exame da Academia e 25 áreas de conhecimento",
+      "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "23 idiomas no exame de língua estrangeira"
      ],
-     "metin": "O banco de questões passou de trinta e sete mil; além de mais de dezessete mil questões originais, há mais de vinte mil de fontes com licença aberta. Para o Sistema de Ingresso no Ensino Médio, chegaram Ciências, História da Revolução e Religião e Cultura; para futuros professores, o Exame de Ingresso na Academia do Ministério da Educação e todas as vinte e cinco áreas do Teste de Conhecimento da Área de Ensino. O exame de nível de língua estrangeira tem vinte e três idiomas.",
+     "metin": "O banco de questões passou de trinta e sete mil; além de mais de dezessete mil questões originais, há mais de vinte mil de fontes com licença aberta. Para o LGS, o exame de acesso ao ensino médio, chegaram Fen Bilimleri, İnkılap Tarihi e Din Kültürü; para quem quer ser professor, o exame de ingresso à Academia do Ministério da Educação e todas as vinte e cinco áreas do teste de Conhecimento da Área de Ensino. No exame de nível de língua estrangeira, são vinte e três idiomas.",
      "isaretler": [
       {
        "kutu": [
@@ -491,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "Ciências",
-       "yazi": "Novo: Ciências",
+       "kelime": "Fen Bilimleri",
+       "yazi": "Novo: Fen Bilimleri",
        "kutu_pc": [
         440,
         160,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0fda56ba17"
+     "_kaynak": "07124912e4"
     },
     {
      "id": "d_ozet",
@@ -556,13 +556,13 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Explicação detalhada do tópico",
+     "baslik": "Explicação detalhada do tema",
      "maddeler": [
-      "Explicação acadêmica, mas simples, nos 345 tópicos",
-      "Muitos exemplos resolvidos, vários tipos de questão",
+      "Explicação acadêmica, mas simples, em todos os 422 temas",
+      "Muitos exemplos resolvidos e tipos variados de questão",
       "Dica de prova no fim de cada seção"
      ],
-     "metin": "Na aba de explicações, cada tópico é explicado do começo ao fim, seção por seção. Pelo índice, você pula para a seção que quiser. Cada seção tem exemplos resolvidos e diferentes tipos de questão; a dica de prova no fim de cada seção mostra como aquele tópico costuma ser cobrado.",
+     "metin": "Na aba de explicação do tema, cada assunto é explicado do começo ao fim, seção por seção. Pelo índice, você pula para a seção que quiser. Cada seção traz exemplos resolvidos e diferentes tipos de questão; a dica de prova no final mostra como aquele tema cai no exame.",
      "isaretler": [
       {
        "kutu": [
@@ -571,7 +571,7 @@
         380,
         830
        ],
-       "kelime": "resolvidos",
+       "kelime": "exemplos resolvidos",
        "yazi": "Exemplos resolvidos",
        "kutu_pc": [
         316,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "ab6af1a1b6"
+     "_kaynak": "c32a0d7d5d"
     },
     {
      "id": "d_mebi",
@@ -1010,7 +1010,7 @@
       "Sua maior sequência e seu estudo total",
       "Perfil sem precisar de conta"
      ],
-     "metin": "No perfil, você vê sua sequência, sua maior sequência, o número de questões resolvidas e seu tempo total de estudo. Conforme você estuda, novas medalhas são liberadas, e cada uma te leva à próxima.",
+     "metin": "No perfil você vê sua sequência, sua maior sequência, o número de questões que resolveu e seu tempo total de estudo. Conforme você estuda, novas medalhas são desbloqueadas e cada uma te leva até a próxima.",
      "isaretler": [
       {
        "kutu": [
@@ -1019,7 +1019,7 @@
         372,
         290
        ],
-       "kelime": "sua sequência,",
+       "kelime": "sua sequência",
        "yazi": "Suas estatísticas",
        "kutu_pc": [
         460,
@@ -1036,7 +1036,7 @@
         752
        ],
        "kelime": "medalhas",
-       "yazi": "55 medalhas",
+       "yazi": "166 medalhas",
        "kutu_pc": [
         460,
         344,
@@ -1046,7 +1046,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ac9f487312"
+     "_kaynak": "ce71310c60"
     },
     {
      "id": "d_odak",

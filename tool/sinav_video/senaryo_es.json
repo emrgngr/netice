@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "420+ temas, más de 37.400 preguntas",
+     "baslik": "Más de 420 temas, más de 37.400 preguntas",
      "maddeler": [
-      "17.100+ originales y 20.300+ de fuente abierta",
-      "Docencia: examen de la Academia y 25 ramas de área",
+      "Más de 17.100 preguntas originales y más de 20.200 de fuentes abiertas",
+      "Docencia: examen de acceso a la Academia y 25 ramas de conocimientos de área",
       "LGS: Ciencias, Historia de la Revolución, Cultura Religiosa",
-      "23 idiomas en el examen de idiomas"
+      "23 idiomas en el examen de lenguas extranjeras"
      ],
-     "metin": "El banco de preguntas superó las treinta y siete mil; además de más de diecisiete mil preguntas originales, hay más de veinte mil de fuentes con licencia abierta. Para el LGS, el examen de ingreso a liceos, llegaron Ciencias, Historia de la Revolución y Cultura Religiosa; para docentes, el examen de ingreso a la Academia del Ministerio de Educación y las veinticinco ramas de la prueba de conocimiento de área. En el examen de nivel de idiomas hay veintitrés idiomas.",
+     "metin": "El banco de preguntas superó las treinta y siete mil: además de más de diecisiete mil preguntas originales, hay más de veinte mil de fuentes de licencia abierta. Para el LGS, el examen de ingreso a los liceos, llegaron Ciencias, Historia de la Revolución y Cultura Religiosa; para los futuros docentes, el examen de acceso a la Academia del Ministerio de Educación y las veinticinco ramas de la prueba de conocimientos de área ÖABT. Y en el examen de nivel de lenguas extranjeras hay veintitrés idiomas.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0fda56ba17"
+     "_kaynak": "07124912e4"
     },
     {
      "id": "d_ozet",
@@ -556,10 +556,10 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Explicación detallada del tema",
+     "baslik": "Explicación detallada de cada tema",
      "maddeler": [
-      "Explicación académica pero sencilla en los 345 temas",
-      "Muchos ejemplos resueltos, distintos tipos de preguntas",
+      "Explicación académica pero sencilla en los 422 temas",
+      "Muchos ejemplos resueltos y distintos tipos de preguntas",
       "Consejo de examen al final de cada sección"
      ],
      "metin": "En la pestaña de explicación de temas, cada tema se explica de principio a fin, sección por sección. Desde el índice saltas a la sección que quieras. Cada sección tiene ejemplos resueltos y distintos tipos de preguntas; el consejo de examen al final de cada sección te dice cómo se pregunta ese tema en el examen.",
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "ab6af1a1b6"
+     "_kaynak": "c32a0d7d5d"
     },
     {
      "id": "d_mebi",
@@ -1004,13 +1004,13 @@
      "id": "d_rozet",
      "tur": "ekran",
      "ekran": "tel_09_profil_rozetler",
-     "baslik": "Motivación con insignias",
+     "baslik": "Motívate con insignias",
      "maddeler": [
       "Insignias de racha, preguntas y tiempo",
       "Tu racha más larga y tu estudio total",
       "Perfil sin cuenta"
      ],
-     "metin": "En el perfil ves tu racha, tu racha más larga, la cantidad de preguntas que resolviste y tu tiempo total de estudio. Mientras estudias se desbloquean nuevas insignias, y cada una te impulsa hacia la siguiente.",
+     "metin": "En el perfil ves tu racha, tu racha más larga, la cantidad de preguntas que resolviste y tu tiempo total de estudio. Mientras estudias se desbloquean nuevas insignias, y cada insignia te lleva a la siguiente.",
      "isaretler": [
       {
        "kutu": [
@@ -1019,7 +1019,7 @@
         372,
         290
        ],
-       "kelime": "tu racha,",
+       "kelime": "tu racha",
        "yazi": "Tus estadísticas",
        "kutu_pc": [
         460,
@@ -1036,7 +1036,7 @@
         752
        ],
        "kelime": "insignias",
-       "yazi": "55 insignias",
+       "yazi": "166 insignias",
        "kutu_pc": [
         460,
         344,
@@ -1046,7 +1046,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ac9f487312"
+     "_kaynak": "ce71310c60"
     },
     {
      "id": "d_odak",

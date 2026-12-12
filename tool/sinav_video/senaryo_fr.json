@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "420+ sujets, plus de 37 400 questions",
+     "baslik": "Plus de 420 sujets, plus de 37 400 questions",
      "maddeler": [
-      "17 100+ questions originales, 20 300+ en sources ouvertes",
-      "Enseignement : examen d'accès à l'Académie et 25 matières",
-      "LGS : sciences, histoire de la Révolution, culture religieuse",
-      "23 langues à l'examen de langues"
+      "Plus de 17 100 questions originales et plus de 20 200 issues de sources ouvertes",
+      "Enseignement : examen d'accès à l'Académie et 25 matières disciplinaires",
+      "LGS : Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
+      "23 langues à l'examen de langues étrangères"
      ],
-     "metin": "La banque de questions dépasse trente-sept mille ; à côté de plus de dix-sept mille questions originales, il y a plus de vingt mille questions issues de sources sous licence ouverte. Pour le LGS, l'examen d'entrée au lycée, arrivent les sciences, l'histoire de la Révolution et la culture religieuse ; pour les futurs enseignants, l'examen d'accès à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires. À l'examen de niveau en langues étrangères, il y a vingt-trois langues.",
+     "metin": "La banque de questions dépasse trente-sept mille questions : en plus de plus de dix-sept mille questions originales, il y a plus de vingt mille questions issues de sources sous licence ouverte. Pour le LGS, l'examen d'entrée au lycée, voici Fen Bilimleri, İnkılap Tarihi et Din Kültürü ; pour les futurs enseignants, l'examen d'accès à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires. Et à l'examen de langues étrangères, il y a vingt-trois langues.",
      "isaretler": [
       {
        "kutu": [
@@ -491,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "les sciences",
-       "yazi": "Nouveau : sciences",
+       "kelime": "Fen Bilimleri",
+       "yazi": "Nouveau : Fen Bilimleri",
        "kutu_pc": [
         440,
         160,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0fda56ba17"
+     "_kaynak": "07124912e4"
     },
     {
      "id": "d_ozet",
@@ -556,13 +556,13 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Explication détaillée du sujet",
+     "baslik": "Des cours détaillés",
      "maddeler": [
-      "Un cours rigoureux mais simple sur les 345 sujets",
-      "Nombreux exemples corrigés, types de questions variés",
-      "Conseil d'examen à la fin de chaque section"
+      "422 sujets, tous expliqués de façon rigoureuse mais simple",
+      "Beaucoup d'exemples corrigés, différents types de questions",
+      "Un conseil d'examen à la fin de chaque section"
      ],
-     "metin": "Dans l'onglet Cours, chaque sujet est expliqué de bout en bout, section par section. Depuis le sommaire, tu sautes à la section de ton choix. Chaque section contient des exemples corrigés et différents types de questions ; le conseil d'examen en fin de section t'explique comment le sujet est posé à l'examen.",
+     "metin": "Dans l'onglet des cours, chaque sujet est expliqué de A à Z, section par section. Grâce au sommaire, tu peux sauter à la section que tu veux. Chaque section contient des exemples corrigés et différents types de questions ; le conseil d'examen en fin de section te dit comment ce sujet est posé à l'examen.",
      "isaretler": [
       {
        "kutu": [
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "ab6af1a1b6"
+     "_kaynak": "c32a0d7d5d"
     },
     {
      "id": "d_mebi",
@@ -1004,13 +1004,13 @@
      "id": "d_rozet",
      "tur": "ekran",
      "ekran": "tel_09_profil_rozetler",
-     "baslik": "Motivé par les badges",
+     "baslik": "Des badges pour rester motivé",
      "maddeler": [
-      "Badges de série, de questions et de temps",
-      "Ta plus longue série et ton travail total",
+      "Badges de série, de questions et de durée",
+      "Ta plus longue série et ton total d'étude",
       "Profil sans compte"
      ],
-     "metin": "Dans ton profil, tu vois ta série, ta plus longue série, ton nombre de questions résolues et ton temps total de travail. Plus tu travailles, plus de nouveaux badges se débloquent, et chaque badge te porte vers le suivant.",
+     "metin": "Dans le profil, tu vois ta série, ta plus longue série, le nombre de questions résolues et ton temps d'étude total. En étudiant, tu débloques de nouveaux badges, et chaque badge te porte vers le suivant.",
      "isaretler": [
       {
        "kutu": [
@@ -1036,7 +1036,7 @@
         752
        ],
        "kelime": "badges",
-       "yazi": "55 badges",
+       "yazi": "166 badges",
        "kutu_pc": [
         460,
         344,
@@ -1046,7 +1046,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ac9f487312"
+     "_kaynak": "ce71310c60"
     },
     {
      "id": "d_odak",

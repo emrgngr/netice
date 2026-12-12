@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "420+ argomenti, oltre 37.400 domande",
+     "baslik": "Oltre 420 argomenti, più di 37.400 domande",
      "maddeler": [
-      "17.100+ originali e 20.300+ open source",
-      "Insegnanti: esame Accademia e 25 materie",
-      "LGS: Scienze, Storia della Rivoluzione, Religione",
-      "23 lingue nell'esame di lingue"
+      "Oltre 17.100 domande originali e oltre 20.200 da fonti aperte",
+      "Insegnamento: esame di accesso all'Accademia e 25 materie disciplinari",
+      "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
+      "23 lingue nell'esame di lingue straniere"
      ],
-     "metin": "La banca dati ha superato le trentasettemila domande: oltre diciassettemila originali e più di ventimila da fonti con licenza aperta. Per l'LGS, l'esame di accesso ai licei, arrivano Scienze, Storia della Rivoluzione e Religione; per i futuri insegnanti, l'esame di accesso all'Accademia del Ministero dell'Istruzione e tutte le venticinque materie del test di conoscenza disciplinare. Nel test di lingue straniere ci sono ventitré lingue.",
+     "metin": "La banca dati ha superato le trentasettemila domande: oltre diciassettemila originali, più oltre ventimila da fonti con licenza aperta. Per l'LGS, l'esame di accesso ai licei, sono arrivate Fen Bilimleri, İnkılap Tarihi e Din Kültürü; per chi vuole insegnare, l'esame di accesso all'Accademia del Ministero dell'Istruzione e tutte le venticinque materie del test di conoscenza disciplinare. Nell'esame di lingue straniere ci sono ventitré lingue.",
      "isaretler": [
       {
        "kutu": [
@@ -491,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "Scienze",
-       "yazi": "Novità: Scienze",
+       "kelime": "Fen Bilimleri",
+       "yazi": "Novità: Fen Bilimleri",
        "kutu_pc": [
         440,
         160,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0fda56ba17"
+     "_kaynak": "07124912e4"
     },
     {
      "id": "d_ozet",
@@ -556,13 +556,13 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Spiegazione dettagliata",
+     "baslik": "Spiegazioni dettagliate",
      "maddeler": [
-      "Spiegazione accademica ma semplice in tutti i 345 argomenti",
-      "Tanti esempi svolti, vari tipi di domande",
-      "Consiglio d'esame a fine di ogni sezione"
+      "Tutti i 422 argomenti: spiegazione accurata ma semplice",
+      "Tanti esempi risolti, vari tipi di domande",
+      "Consiglio d'esame a fine sezione"
      ],
-     "metin": "Nella scheda Spiegazione ogni argomento è spiegato dall'inizio alla fine, sezione per sezione. Dall'indice salti alla sezione che vuoi. In ogni sezione trovi esempi svolti e vari tipi di domande; il consiglio d'esame a fine sezione ti dice come viene chiesto quell'argomento all'esame.",
+     "metin": "Nella scheda delle spiegazioni ogni argomento viene spiegato dall'inizio alla fine, sezione per sezione. Dall'indice salti dove vuoi. In ogni sezione trovi esempi risolti e diversi tipi di domande; il consiglio d'esame a fine sezione ti dice come quell'argomento viene chiesto all'esame.",
      "isaretler": [
       {
        "kutu": [
@@ -571,8 +571,8 @@
         380,
         830
        ],
-       "kelime": "esempi svolti",
-       "yazi": "Esempi svolti",
+       "kelime": "esempi risolti",
+       "yazi": "Esempi risolti",
        "kutu_pc": [
         316,
         456,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "ab6af1a1b6"
+     "_kaynak": "c32a0d7d5d"
     },
     {
      "id": "d_mebi",
@@ -1010,7 +1010,7 @@
       "La tua serie più lunga e lo studio totale",
       "Profilo senza account"
      ],
-     "metin": "Nel profilo vedi la tua serie, la serie più lunga, il numero di domande risolte e il tempo totale di studio. Studiando si sbloccano nuovi badge, e ogni badge ti porta verso il successivo.",
+     "metin": "Nel profilo vedi la tua serie, la tua serie più lunga, il numero di domande risolte e il tempo totale di studio. Studiando si sbloccano nuovi badge, e ognuno ti porta verso il successivo.",
      "isaretler": [
       {
        "kutu": [
@@ -1036,7 +1036,7 @@
         752
        ],
        "kelime": "badge",
-       "yazi": "55 badge",
+       "yazi": "166 badge",
        "kutu_pc": [
         460,
         344,
@@ -1046,7 +1046,7 @@
       }
      ],
      "ekran_pc": "pc_09_profil_rozetler",
-     "_kaynak": "ac9f487312"
+     "_kaynak": "ce71310c60"
     },
     {
      "id": "d_odak",
