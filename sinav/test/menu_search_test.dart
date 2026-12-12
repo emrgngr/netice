@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/content.dart';
+import 'package:netice_sinav/core/quick_answer.dart';
 import 'package:netice_sinav/core/search.dart';
 import 'package:netice_sinav/main.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
@@ -69,5 +70,35 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(SearchScreen), findsNothing);
     expect(find.text(topic.title), findsWidgets);
+  });
+
+  test('hızlı cevap: kolluk kavramı kaynağıyla bulunur, kısa sorguda yok', () {
+    final a = quickAnswer('ifade alma')!;
+    expect(a.topic.id, 'km_gozalti');
+    expect(a.main.heading, contains('İfade alma'));
+    expect(a.kanunlar, isNotEmpty);
+    expect(a.kanunlar.first.metinGunu, isNotNull);
+    expect(quickAnswer('gözaltı süresi')!.topic.id, 'km_gozalti');
+    expect(quickAnswer('bekçi çalışma süresi')!.topic.id, 'km_bekci');
+    expect(quickAnswer('ab'), isNull);
+    expect(quickAnswer('qwxz zzyq'), isNull);
+  });
+
+  testWidgets('hızlı cevap kartı: Konunun tamamı konuyu açar', (tester) async {
+    tester.view.physicalSize = const Size(1600, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(SinavApp(progress: demoProgress()));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(SearchBox));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'ifade alma');
+    await tester.pump();
+    expect(find.byType(QuickAnswerCard), findsOneWidget);
+    expect(find.textContaining('Resmî metne göre güncellendi'), findsOneWidget);
+    await tester.tap(find.text('Konunun tamamı'));
+    await tester.pumpAndSettle();
+    expect(find.byType(SearchScreen), findsNothing);
+    expect(find.textContaining('Yakalama, Gözaltına Alma'), findsWidgets);
   });
 }
