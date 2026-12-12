@@ -1332,6 +1332,26 @@
     "zh": "无法识别、未匹配和待检查的答题卡：完整表格可全屏打开并缩放。"
    }
   ],
+  "1.0.28": [
+   {
+    "ar": "الإعدادات › المظهر: يُختار الآن الوضع الليلي والنهاري عبر محدد من أربعة أقسام (تلقائي، النظام، نهار، ليل)؛ ويظهر شرح اختيارك أسفله مباشرة.",
+    "az": "Ayarlar › Görünüş: gecə və gündüz rejimi artıq dörd hissəli seçici ilə (Avtomatik, Sistem, Gündüz, Gecə) seçilir; seçimin izahı dərhal altında görünür.",
+    "de": "Einstellungen › Darstellung: Der Tag- und Nachtmodus wird jetzt mit einer vierteiligen Auswahl gewählt (Automatisch, System, Tag, Nacht); die Erklärung zur Auswahl steht direkt darunter.",
+    "en": "Settings › Appearance: night and day mode is now chosen with a four-part selector (Automatic, System, Day, Night); a description of your choice appears right below it.",
+    "es": "Ajustes › Apariencia: el modo día y noche ahora se elige con un selector de cuatro partes (Automático, Sistema, Día, Noche); la explicación de la opción aparece justo debajo.",
+    "fr": "Réglages › Apparence : le mode jour et nuit se choisit désormais avec un sélecteur en quatre parties (Automatique, Système, Jour, Nuit) ; l’explication du choix s’affiche juste en dessous.",
+    "hi": "सेटिंग्स › दिखावट: दिन और रात मोड अब चार भागों वाले चयनकर्ता (स्वचालित, सिस्टम, दिन, रात) से चुना जाता है; आपके चयन का विवरण ठीक नीचे दिखता है।",
+    "id": "Pengaturan › Tampilan: mode siang dan malam kini dipilih dengan pemilih empat bagian (Otomatis, Sistem, Siang, Malam); penjelasan pilihan tampil tepat di bawahnya.",
+    "it": "Impostazioni › Aspetto: la modalità giorno e notte ora si sceglie con un selettore a quattro parti (Automatico, Sistema, Giorno, Notte); la spiegazione della scelta appare subito sotto.",
+    "ja": "設定 › 表示：昼／夜モードは4つに分かれたセレクター（自動、システム、昼、夜）で選べるようになりました。選んだ項目の説明はすぐ下に表示されます。",
+    "ko": "설정 › 화면: 주간·야간 모드를 이제 네 칸 선택기(자동, 시스템, 주간, 야간)로 고릅니다. 선택한 항목의 설명이 바로 아래에 표시됩니다.",
+    "p": [],
+    "pt": "Configurações › Aparência: o modo dia e noite agora é escolhido com um seletor de quatro partes (Automático, Sistema, Dia, Noite); a explicação da escolha aparece logo abaixo.",
+    "ru": "Настройки › Внешний вид: дневной и ночной режим теперь выбирается переключателем из четырёх частей (Авто, Система, День, Ночь); пояснение к выбору показано сразу под ним.",
+    "tr": "Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.",
+    "zh": "设置 › 外观：日间和夜间模式现在通过四段式选择器选择（自动、系统、日间、夜间）；所选项的说明显示在其正下方。"
+   }
+  ],
   "1.0.3": [
    {
     "ar": "شاشة بدء أكثر سلاسة؛ ويفتح التطبيق بشكل أسرع.",
@@ -1763,5 +1783,5 @@
    }
   ]
  },
- "windows": "1.0.25"
+ "windows": "1.0.28"
 }
