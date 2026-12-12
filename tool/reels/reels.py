@@ -590,7 +590,7 @@ RES_S = RESULTS.resize((SW, int(SW * RESULTS.height / RESULTS.width)), Image.LAN
 
 def screen_results(u):
     s = Image.new('RGBA', (SW, SH), (245, 241, 232, 255))
-    off = int(ease(max(0, (u - 1.4) / 2.0)) * 110)
+    off = int(ease(max(0, (u - 1.4) / 2.0)) * 60)
     s.paste(RES_S, (0, 84 - off))
     ImageDraw.Draw(s).rectangle((0, 0, SW, max(0, 84 - off)), fill=(245, 241, 232))
     a = ease_out(u / 0.4)
@@ -746,9 +746,6 @@ def frame_at(t):
             d.line([(cx, cy), (cx + math.sin(ang) * 12, cy - math.cos(ang) * 12)], fill=GOLD, width=3)
     elif sc == 'bitti':
         caption_block(fr, [(T['bitti'], 58, 800, WHITE, 300), (T['bitti2'], 38, 600, SOFT, 384)], START['bitti'] + 0.1, t)
-    elif sc == 'isik':
-        a = ease((lt - 0.4) / 0.4)
-        put_text(fr, T['saat_son'], 80, 300, 170, 800, alpha=a, dy=int((1 - ease_out((lt - 0.4) / 0.4)) * 30))
 
     # ---------------------------------------------------------------- ışık kapanınca karanlık
     out = fr.convert('RGB')
@@ -760,6 +757,11 @@ def frame_at(t):
         fade = max(0.0, (lt - (DUR['isik'] - 0.5)) / 0.5) if sc == 'isik' else 0
         if fade > 0:
             out = Image.blend(out, Image.new('RGB', (W, H), (4, 7, 16)), min(1, fade))
+    if sc == 'isik':  # ışık sönse de saat yazısı parlak kalır
+        a = ease((lt - 0.4) / 0.4) * (1 - max(0.0, (lt - (DUR['isik'] - 0.4)) / 0.4))
+        o = out.convert('RGBA')
+        put_text(o, T['saat_son'], 80, 300, 170, 800, alpha=a, dy=int((1 - ease_out((lt - 0.4) / 0.4)) * 30))
+        out = o.convert('RGB')
     if sc == 'gece' and lt < 0.5:
         out = Image.blend(Image.new('RGB', (W, H), (0, 0, 0)), out, ease(lt / 0.5))
     return out
@@ -925,10 +927,13 @@ def main():
     nfr = int(TOTAL * FPS)
     p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                           '-r', str(FPS), '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21',
-                          '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-movflags', '+faststart',
+                          '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-movflags', '+faststart',
                           '-shortest', OUT], stdin=subprocess.PIPE)
+    rng = np.random.default_rng(11)
+    noise = [rng.normal(0, 1.6, (H, W, 1)).astype(np.float32) for _ in range(4)]  # koyu geçişlerde bantlaşmayı önler
     for i in range(nfr):
-        p.stdin.write(frame_at(i / FPS).tobytes())
+        arr = np.asarray(frame_at(i / FPS)).astype(np.float32) + noise[i % 4]
+        p.stdin.write(np.clip(arr, 0, 255).astype(np.uint8).tobytes())
         if i % 150 == 0:
             print(f'  kare {i}/{nfr}', flush=True)
     p.stdin.close()
