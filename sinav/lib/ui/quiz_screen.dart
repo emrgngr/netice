@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
@@ -12,6 +13,7 @@ import '../core/solve.dart';
 import 'solve_screen.dart';
 import 'community_screens.dart';
 import 'dayanak_ui.dart';
+import 'question_nav.dart';
 import 'report.dart';
 import 'scope.dart';
 import 'scratch.dart';
@@ -79,6 +81,22 @@ class _QuizScreenState extends State<QuizScreen> {
   Timer? timer;
   bool finished = false;
 
+  /// "Sonra dönmek için" işaretlenen sorular.
+  final Set<int> marked = {};
+  final PageController pages = PageController();
+
+  /// Her sorunun dersi; denemede birden çok ders varsa bölüm başlıkları için.
+  late final List<String>? subjects = () {
+    final s = [
+      for (final q in questions)
+        () {
+          final t = Content.topicOfQuestion(q.id);
+          return t == null ? tr('Diğer') : (Content.subjectOfTopic(t.id)?.name ?? tr('Diğer'));
+        }()
+    ];
+    return s.toSet().length > 1 ? s : null;
+  }();
+
   /// Soru üzerine karalama (soru başına ayrı).
   final Map<int, List<ScratchStroke>> scratch = {};
   bool drawing = false;
@@ -114,6 +132,7 @@ class _QuizScreenState extends State<QuizScreen> {
   @override
   void dispose() {
     timer?.cancel();
+    pages.dispose();
     super.dispose();
   }
 
@@ -198,6 +217,61 @@ class _QuizScreenState extends State<QuizScreen> {
     ));
   }
 
+  /// Soruya gider: komşu soruya kaydırarak, uzak soruya doğrudan.
+  void _go(int k) {
+    if (k < 0 || k >= questions.length || k == i) return;
+    final far = (k - i).abs() > 1;
+    setState(() => i = k);
+    if (!pages.hasClients) return;
+    if (far) {
+      pages.jumpToPage(k);
+    } else {
+      pages.animateToPage(k, duration: const Duration(milliseconds: 260), curve: Curves.easeOutCubic);
+    }
+  }
+
+  void _toggleMark() => setState(() => marked.contains(i) ? marked.remove(i) : marked.add(i));
+
+  QuestionNavData get _nav => QuestionNavData(
+        count: questions.length,
+        current: i,
+        answered: (k) => practice ? revealed.contains(k) : answers[k] != null,
+        marked: marked.contains,
+        result: (k) => practice && revealed.contains(k) ? answers[k] == questions[k].answer : null,
+        subjects: subjects,
+      );
+
+  void _openGrid() => QuestionGrid.showSheet(
+        context,
+        data: _nav,
+        onJump: _go,
+        onFinish: _confirmFinish,
+        finishLabel: practice ? tr('Bitir') : tr('Testi bitir'),
+      );
+
+  /// Bilgisayarda klavye: ← → soru değiştirir, A–E şık seçer.
+  KeyEventResult _onKey(FocusNode _, KeyEvent e) {
+    if (e is! KeyDownEvent || drawing) return KeyEventResult.ignored;
+    final k = e.logicalKey;
+    if (k == LogicalKeyboardKey.arrowRight) {
+      _go(i + 1);
+      return KeyEventResult.handled;
+    }
+    if (k == LogicalKeyboardKey.arrowLeft) {
+      _go(i - 1);
+      return KeyEventResult.handled;
+    }
+    final label = k.keyLabel.toUpperCase();
+    if (label.length == 1) {
+      final o = label.codeUnitAt(0) - 65;
+      if (o >= 0 && o < questions[i].options.length) {
+        _choose(o);
+        return KeyEventResult.handled;
+      }
+    }
+    return KeyEventResult.ignored;
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = context.c;
@@ -205,6 +279,57 @@ class _QuizScreenState extends State<QuizScreen> {
     final n = questions.length;
     final shown = practice && revealed.contains(i);
     final left = widget.timeLimit == null ? null : widget.timeLimit! - seconds;
+    final wide = MediaQuery.sizeOf(context).width >= 1100;
+    final nav = _nav;
+    final main = Column(children: [
+      QuestionStrip(data: nav, onJump: _go, onOpenGrid: wide ? null : _openGrid),
+      if (drawing)
+        ScratchToolbar(
+          pen: pen,
+          onPen: (v) => setState(() => pen = v),
+          onUndo: (scratch[i]?.isEmpty ?? true) ? null : () => setState(() => scratch[i]!.removeLast()),
+          onClear: (scratch[i]?.isEmpty ?? true) ? null : () => setState(() => scratch[i]!.clear()),
+          onClose: () => setState(() => drawing = false),
+        ),
+      Expanded(
+        // Soruyu sağa-sola kaydırarak geçiş (karalama açıkken kapalı).
+        child: PageView.builder(
+          controller: pages,
+          itemCount: n,
+          physics: drawing ? const NeverScrollableScrollPhysics() : const PageScrollPhysics(),
+          onPageChanged: (k) {
+            if (k != i) setState(() => i = k);
+          },
+          itemBuilder: (_, k) => _page(k),
+        ),
+      ),
+      Container(
+        padding: const EdgeInsets.fromLTRB(16, 10, 16, 14),
+        decoration: BoxDecoration(color: c.bg2, border: Border(top: BorderSide(color: c.line))),
+        child: SafeArea(
+          top: false,
+          child: Row(children: [
+            OutlinedButton(
+              onPressed: i == 0 ? null : () => _go(i - 1),
+              child: const Icon(Icons.chevron_left_rounded),
+            ),
+            const SizedBox(width: 10),
+            Expanded(
+              child: i == n - 1
+                  ? FilledButton(onPressed: _confirmFinish, child: Text(practice ? tr('Bitir') : tr('Testi bitir')))
+                  : FilledButton(
+                      onPressed: () => _go(i + 1),
+                      child: Text(practice && !shown ? tr('Boş geç') : tr('Sonraki')),
+                    ),
+            ),
+            if (!practice && i < n - 1) ...[
+              const SizedBox(width: 10),
+              OutlinedButton(onPressed: _confirmFinish, child: Text(tr('Bitir'))),
+            ],
+          ]),
+        ),
+      ),
+    ]);
     return Scaffold(
       appBar: AppBar(
         title: Text(widget.title, maxLines: 1, overflow: TextOverflow.ellipsis),
@@ -229,124 +354,95 @@ class _QuizScreenState extends State<QuizScreen> {
           ),
         ],
       ),
-      body: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 760),
-          child: Column(children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
-              child: SizedBox(
-                height: 38,
-                child: ListView.separated(
-                  scrollDirection: Axis.horizontal,
-                  itemCount: n,
-                  separatorBuilder: (_, _) => const SizedBox(width: 6),
-                  itemBuilder: (_, k) {
-                    final a = answers[k];
-                    Color bg = c.card;
-                    Color fg = c.sub;
-                    if (practice && revealed.contains(k)) {
-                      final ok = a == questions[k].answer;
-                      bg = ok ? c.em : c.bad;
-                      fg = Colors.white;
-                    } else if (a != null) {
-                      bg = c.accSoft;
-                      fg = c.accInk;
-                    }
-                    return InkWell(
-                      onTap: () => setState(() => i = k),
-                      borderRadius: BorderRadius.circular(12),
-                      child: Container(
-                        width: 38,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: bg,
-                          borderRadius: BorderRadius.circular(12),
-                          border: Border.all(color: k == i ? c.acc : c.line, width: k == i ? 2 : 1),
-                        ),
-                        child: Text('${k + 1}', style: TextStyle(fontWeight: FontWeight.w800, color: fg)),
-                      ),
-                    );
-                  },
+      body: Focus(
+        autofocus: true,
+        onKeyEvent: _onKey,
+        child: wide
+            ? Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+                Expanded(child: Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: main))),
+                // Geniş ekranda tüm sorular sağda hep açık.
+                Container(
+                  width: 340,
+                  decoration: BoxDecoration(color: c.bg2, border: Border(left: BorderSide(color: c.line))),
+                  child: QuestionGrid(data: nav, onJump: _go),
                 ),
+              ])
+            : Center(child: ConstrainedBox(constraints: const BoxConstraints(maxWidth: 760), child: main)),
+      ),
+    );
+  }
+
+  /// Bir sorunun sayfası (kaydırmalı geçişte her soru kendi sayfasında).
+  Widget _page(int k) {
+    final c = context.c;
+    final q = questions[k];
+    final shown = practice && revealed.contains(k);
+    final isMarked = marked.contains(k);
+    final markColor = c.dark ? const Color(0xFFFBBF24) : c.warn;
+    return SingleChildScrollView(
+      physics: drawing ? const NeverScrollableScrollPhysics() : null,
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
+      child: Stack(children: [
+        Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Row(children: [
+            Text(tr('Soru {0}', [k + 1]), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800)),
+            if (subjects != null) ...[
+              const SizedBox(width: 8),
+              Flexible(
+                child: Text('· ${subjects![k]}',
+                    maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontWeight: FontWeight.w700, fontSize: 13)),
               ),
-            ),
-            if (drawing)
-              ScratchToolbar(
-                pen: pen,
-                onPen: (v) => setState(() => pen = v),
-                onUndo: (scratch[i]?.isEmpty ?? true) ? null : () => setState(() => scratch[i]!.removeLast()),
-                onClear: (scratch[i]?.isEmpty ?? true) ? null : () => setState(() => scratch[i]!.clear()),
-                onClose: () => setState(() => drawing = false),
+            ],
+            const Spacer(),
+            TextButton.icon(
+              onPressed: k == i ? _toggleMark : null,
+              style: TextButton.styleFrom(
+                visualDensity: VisualDensity.compact,
+                foregroundColor: isMarked ? markColor : c.sub,
+                backgroundColor: isMarked ? c.warn.withValues(alpha: c.dark ? .22 : .14) : null,
+                padding: const EdgeInsets.symmetric(horizontal: 10),
               ),
-            Expanded(
-              child: SingleChildScrollView(
-                physics: drawing ? const NeverScrollableScrollPhysics() : null,
-                padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
-                child: Stack(children: [
-                  Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                Text(tr('Soru {0}', [i + 1]), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800)),
-                const SizedBox(height: 8),
-                Text(q.text, style: TextStyle(fontSize: 17, height: 1.5, fontWeight: FontWeight.w600, color: c.ink)),
-                const SizedBox(height: 18),
-                for (var o = 0; o < q.options.length; o++) ...[
-                  _Option(
-                    letter: String.fromCharCode(65 + o),
-                    text: q.options[o],
-                    selected: answers[i] == o,
-                    state: !shown ? null : (o == q.answer ? true : (answers[i] == o ? false : null)),
-                    out: practice && !shown && _eliminated(i).contains(o),
-                    onTap: () => _choose(o),
-                  ),
-                  const SizedBox(height: 10),
-                ],
-                if (practice && !shown) _HintBar(plan: _plan(i), level: hintLv[i] ?? 0, onHint: _hint, onPath: () => SolveScreen.open(context, q, null, knownChoice: false, hideAnswer: true)),
-                if (shown) ...[
-                  const SizedBox(height: 4),
-                  _Explanation(q: q, chosen: answers[i]),
-                ],
-                    const SizedBox(height: 80),
-                  ]),
-                  Positioned.fill(
-                    child: ScratchLayer(
-                      strokes: scratch.putIfAbsent(i, () => []),
-                      active: drawing,
-                      pen: pen,
-                      onChanged: () => setState(() {}),
-                    ),
-                  ),
-                ]),
-              ),
-            ),
-            Container(
-              padding: const EdgeInsets.fromLTRB(16, 10, 16, 14),
-              decoration: BoxDecoration(color: c.bg2, border: Border(top: BorderSide(color: c.line))),
-              child: SafeArea(
-                top: false,
-                child: Row(children: [
-                  OutlinedButton(
-                    onPressed: i == 0 ? null : () => setState(() => i--),
-                    child: const Icon(Icons.chevron_left_rounded),
-                  ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: i == n - 1
-                        ? FilledButton(onPressed: _confirmFinish, child: Text(practice ? tr('Bitir') : tr('Testi bitir')))
-                        : FilledButton(
-                            onPressed: () => setState(() => i++),
-                            child: Text(practice && !shown ? tr('Boş geç') : tr('Sonraki')),
-                          ),
-                  ),
-                  if (!practice && i < n - 1) ...[
-                    const SizedBox(width: 10),
-                    OutlinedButton(onPressed: _confirmFinish, child: Text(tr('Bitir'))),
-                  ],
-                ]),
-              ),
+              icon: Icon(isMarked ? Icons.bookmark_rounded : Icons.bookmark_border_rounded, size: 18),
+              label: Text(isMarked ? tr('İşaretli') : tr('İşaretle')),
             ),
           ]),
+          const SizedBox(height: 4),
+          Text(q.text, style: TextStyle(fontSize: 17, height: 1.5, fontWeight: FontWeight.w600, color: c.ink)),
+          const SizedBox(height: 18),
+          for (var o = 0; o < q.options.length; o++) ...[
+            _Option(
+              letter: String.fromCharCode(65 + o),
+              text: q.options[o],
+              selected: answers[k] == o,
+              state: !shown ? null : (o == q.answer ? true : (answers[k] == o ? false : null)),
+              out: practice && !shown && _eliminated(k).contains(o),
+              onTap: () {
+                if (k == i) _choose(o);
+              },
+            ),
+            const SizedBox(height: 10),
+          ],
+          if (practice && !shown)
+            _HintBar(
+                plan: _plan(k),
+                level: hintLv[k] ?? 0,
+                onHint: _hint,
+                onPath: () => SolveScreen.open(context, q, null, knownChoice: false, hideAnswer: true)),
+          if (shown) ...[
+            const SizedBox(height: 4),
+            _Explanation(q: q, chosen: answers[k]),
+          ],
+          const SizedBox(height: 80),
+        ]),
+        Positioned.fill(
+          child: ScratchLayer(
+            strokes: scratch.putIfAbsent(k, () => []),
+            active: drawing && k == i,
+            pen: pen,
+            onChanged: () => setState(() {}),
+          ),
         ),
-      ),
+      ]),
     );
   }
 }

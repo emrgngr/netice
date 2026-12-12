@@ -182,5 +182,17 @@ List<Question> mixedMock(String examId, int count, [math.Random? rnd]) {
       if (i < p.length && out.length < count) out.add(p[i]);
     }
   }
-  return out..shuffle(r);
+  out.shuffle(r);
+  // Gerçek sınavdaki gibi dersler sırayla (Türkçe 1–30, Matematik 31–60…); ders içinde karışık.
+  final order = <String, int>{
+    for (final (si, s) in Content.subjectsOf(examId).indexed)
+      for (final t in s.topics)
+        for (final q in t.questions) q.id: si,
+  };
+  final pos = {for (final (k, q) in out.indexed) q.id: k};
+  out.sort((a, b) {
+    final d = (order[a.id] ?? 1 << 20).compareTo(order[b.id] ?? 1 << 20);
+    return d != 0 ? d : pos[a.id]!.compareTo(pos[b.id]!);
+  });
+  return out;
 }
