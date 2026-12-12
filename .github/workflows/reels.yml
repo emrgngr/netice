@@ -77,3 +77,6 @@ jobs:
             gh release create reels-videolari --title "Netice Reels videoları" \
               --notes "Instagram Reels / dikey reklam videoları (tool/reels)." --prerelease --target "${{ github.sha }}"
           gh release upload reels-videolari build/reels/${sen}_${lang}.mp4 --clobber
+          # Seslendirmeler de (yerelde önizleme ve ince ayar için): reels-sesleri/<dil>_<senaryo>_<id>.mp3
+          for f in build/reels/audio/$lang/${sen}_*.mp3; do cp "$f" "build/reels/${lang}_$(basename "$f")"; \
+            gh release upload reels-sesleri "build/reels/${lang}_$(basename "$f")" --clobber || true; done

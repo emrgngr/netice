@@ -77,13 +77,33 @@ def ease_back(x):
 
 
 # ------------------------------------------------------------------ zamanlama
-def adur(i):
+def load_mp3(path):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+
+_VOA = {}
+
+
+def vo_audio(i):
+    """Seslendirme (baştaki ve sondaki sessizlik kırpılmış); yoksa None."""
+    if i in _VOA:
+        return _VOA[i]
     p = os.path.join(AUD, f'{SEN}_{i}.mp3')
-    if not os.path.exists(p):
-        return None
-    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p],
-                         capture_output=True, text=True).stdout.strip()
-    return float(out) if out else None
+    v = None
+    if os.path.exists(p):
+        v = load_mp3(p)
+        idx = np.nonzero(np.abs(v) > 0.012)[0]
+        if len(idx):
+            v = v[max(0, idx[0] - int(0.03 * SR)):min(len(v), idx[-1] + int(0.08 * SR))]
+    _VOA[i] = v
+    return v
+
+
+def adur(i):
+    v = vo_audio(i)
+    return None if v is None else len(v) / SR
 
 
 VO = {s['id']: s['metin'] for s in D['ses']}
@@ -92,13 +112,13 @@ HAS_VO = all(adur(k) for k in VO)
 
 # sahne: (ad, süre, seslendirme kimliği, sesin sahne içindeki başlangıcı)
 SC = [
-    ('gece', max(6.2, VODUR['gece'] + 1.6), 'gece', 0.6),
-    ('telefon', max(3.6, VODUR['telefon'] + 0.9), 'telefon', 0.5),
-    ('okut', 9.0, 'okut', 0.35),
-    ('bitti', max(3.8, VODUR['bitti'] + 0.7), 'bitti', 0.3),
-    ('isik', 2.4, None, 0),
-    ('uyku', max(2.8, VODUR['uyku'] + 0.9), 'uyku', 0.35),
-    ('son', max(4.2, VODUR['slogan'] + 1.8), 'slogan', 0.5),
+    ('gece', max(5.0, VODUR['gece'] + 1.0), 'gece', 0.5),
+    ('telefon', max(3.0, VODUR['telefon'] + 0.6), 'telefon', 0.4),
+    ('okut', 7.6, 'okut', 0.3),
+    ('bitti', max(3.2, VODUR['bitti'] + 0.5), 'bitti', 0.25),
+    ('isik', 2.0, None, 0),
+    ('uyku', max(2.4, VODUR['uyku'] + 0.6), 'uyku', 0.3),
+    ('son', max(3.6, VODUR['slogan'] + 1.2), 'slogan', 0.45),
 ]
 START = {}
 acc = 0.0
@@ -108,8 +128,8 @@ for name, dur, _, _ in SC:
 TOTAL = acc
 DUR = {n: d for n, d, _, _ in SC}
 SCAN_A = 3            # ayrıntılı gösterilen kâğıt sayısı
-SCAN_A_T = 1.55       # her birinin süresi
-LAMP_OFF = START['isik'] + 1.25
+SCAN_A_T = 1.4        # her birinin süresi
+LAMP_OFF = START['isik'] + 1.05
 
 
 def scene_at(t):
@@ -746,12 +766,6 @@ def frame_at(t):
 
 
 # ------------------------------------------------------------------ ses
-def load_mp3(path):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'],
-                         capture_output=True, check=True).stdout
-    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
-
-
 def env(n, a, r):
     t = np.arange(n) / SR
     return np.minimum(1, t / max(a, 1e-4)) * np.exp(-t / r)
@@ -876,10 +890,9 @@ def build_audio(path):
     for name, dur, vid, off in SC:
         if not vid:
             continue
-        p = os.path.join(AUD, f'{SEN}_{vid}.mp3')
-        if not os.path.exists(p):
+        v = vo_audio(vid)
+        if v is None:
             continue
-        v = load_mp3(p)
         at = START[name] + off
         add(mix, v, at, 1.0)
         i, j = int(at * SR), min(n, int(at * SR) + len(v))
