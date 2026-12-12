@@ -1,0 +1,291 @@
+{
+ "id": "gutenberg_es",
+ "name": "Lecturas clásicas (Project Gutenberg)",
+ "color": "0xFFB91C1C",
+ "topics": [
+  {
+   "id": "gut_es",
+   "title": "Comprensión lectora con textos clásicos: Cervantes, Lazarillo y Galdós",
+   "minutes": 8,
+   "kaynak": "Obras de dominio público (Cervantes, Lazarillo de Tormes, Pérez Galdós); textos de Project Gutenberg",
+   "summary": [
+    [
+     "Esta serie",
+     "Fragmentos originales del Quijote, del Lazarillo de Tormes y de Marianela, con preguntas de comprensión propias."
+    ],
+    [
+     "Preguntas de detalle",
+     "La respuesta está en el texto: busque la palabra clave y lea la frase completa."
+    ],
+    [
+     "Inferencia",
+     "Elija lo que el texto permite afirmar, no lo que solo parece probable."
+    ],
+    [
+     "Español antiguo",
+     "Formas como «della» (de ella), «mesmo» (mismo), «lantejas» (lentejas) se entienden por el contexto."
+    ],
+    [
+     "Vocabulario",
+     "«Hidalgo» (noble de clase baja), «hacienda» (bienes), «aceña» (molino de agua)."
+    ]
+   ],
+   "mustKnow": [
+    "Primero la pregunta, después el texto.",
+    "Cada respuesta correcta se demuestra con una frase del texto.",
+    "Las opciones falsas repiten palabras del texto con otro sentido.",
+    "El español de los siglos XVI y XVII tiene formas antiguas: deduzca por el contexto."
+   ],
+   "haps": [
+    {
+     "f": "¿Qué significa «hacienda» en el Quijote?",
+     "b": "Los bienes, el patrimonio de una persona.",
+     "id": "h_gut_es_1",
+     "hot": true
+    },
+    {
+     "f": "¿Qué es una aceña?",
+     "b": "Un molino de agua situado en un río.",
+     "id": "h_gut_es_2",
+     "hot": true
+    },
+    {
+     "f": "¿Qué es una pregunta de inferencia?",
+     "b": "La respuesta no está escrita literalmente, pero el texto la justifica.",
+     "id": "h_gut_es_3"
+    },
+    {
+     "f": "¿Qué significa «desatino»?",
+     "b": "Locura, falta de juicio.",
+     "id": "h_gut_es_4"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lantejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda. El resto della concluían sayo de velarte, calzas de velludo para las fiestas, con sus pantuflos de lo mesmo, y los días de entresemana se honraba con su vellorí de lo más fino. Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza, que así ensillaba el rocín como tomaba la podadera. Frisaba la edad de nuestro hidalgo con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro, gran madrugador y amigo de la caza.\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿Dónde vivía el hidalgo?",
+     "o": [
+      "En un lugar de la Mancha cuyo nombre el narrador no quiere recordar",
+      "En Madrid, cerca del palacio",
+      "En un pueblo de Andalucía",
+      "En una ciudad junto al mar",
+      "En Salamanca"
+     ],
+     "a": 0,
+     "e": "El texto empieza: «En un lugar de la Mancha, de cuyo nombre no quiero acordarme».",
+     "l": 1,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lantejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda. El resto della concluían sayo de velarte, calzas de velludo para las fiestas, con sus pantuflos de lo mesmo, y los días de entresemana se honraba con su vellorí de lo más fino. Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza, que así ensillaba el rocín como tomaba la podadera. Frisaba la edad de nuestro hidalgo con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro, gran madrugador y amigo de la caza.\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿En qué gastaba el hidalgo la mayor parte de su dinero?",
+     "o": [
+      "En la comida",
+      "En libros",
+      "En caballos",
+      "En viajes",
+      "En su casa"
+     ],
+     "a": 0,
+     "e": "La olla, el salpicón, los duelos y quebrantos, las lantejas y el palomino «consumían las tres partes de su hacienda».",
+     "l": 2,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lantejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda. El resto della concluían sayo de velarte, calzas de velludo para las fiestas, con sus pantuflos de lo mesmo, y los días de entresemana se honraba con su vellorí de lo más fino. Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza, que así ensillaba el rocín como tomaba la podadera. Frisaba la edad de nuestro hidalgo con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro, gran madrugador y amigo de la caza.\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿Quiénes vivían con el hidalgo?",
+     "o": [
+      "Una ama de más de cuarenta años, una sobrina de menos de veinte y un mozo",
+      "Su esposa y sus dos hijos",
+      "Su hermano y un criado",
+      "Solo un perro y un caballo",
+      "Un cura y un barbero"
+     ],
+     "a": 0,
+     "e": "«Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza».",
+     "l": 1,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo que vivía un hidalgo de los de lanza en astillero, adarga antigua, rocín flaco y galgo corredor. Una olla de algo más vaca que carnero, salpicón las más noches, duelos y quebrantos los sábados, lantejas los viernes, algún palomino de añadidura los domingos, consumían las tres partes de su hacienda. El resto della concluían sayo de velarte, calzas de velludo para las fiestas, con sus pantuflos de lo mesmo, y los días de entresemana se honraba con su vellorí de lo más fino. Tenía en su casa una ama que pasaba de los cuarenta, y una sobrina que no llegaba a los veinte, y un mozo de campo y plaza, que así ensillaba el rocín como tomaba la podadera. Frisaba la edad de nuestro hidalgo con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro, gran madrugador y amigo de la caza.\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿Cómo era físicamente el hidalgo?",
+     "o": [
+      "Fuerte, delgado y de cara seca, de unos cincuenta años",
+      "Gordo y bajo, de unos treinta años",
+      "Joven y elegante",
+      "Muy viejo y enfermo",
+      "Alto y rubio, de unos veinte años"
+     ],
+     "a": 0,
+     "e": "«Frisaba la edad ... con los cincuenta años; era de complexión recia, seco de carnes, enjuto de rostro».",
+     "l": 2,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEs, pues, de saber que este sobredicho hidalgo, los ratos que estaba ocioso, que eran los más del año, se daba a leer libros de caballerías, con tanta afición y gusto, que olvidó casi de todo punto el ejercicio de la caza, y aun la administración de su hacienda. Y llegó a tanto su curiosidad y desatino en esto, que vendió muchas hanegas de tierra de sembradura para comprar libros de caballerías en que leer, y así, llevó a su casa todos cuantos pudo haber dellos;\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿Qué hacía el hidalgo en sus ratos libres?",
+     "o": [
+      "Leía libros de caballerías.",
+      "Cazaba en el monte.",
+      "Trabajaba la tierra.",
+      "Escribía poesía.",
+      "Visitaba a sus vecinos."
+     ],
+     "a": 0,
+     "e": "«los ratos que estaba ocioso ... se daba a leer libros de caballerías».",
+     "l": 1,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEs, pues, de saber que este sobredicho hidalgo, los ratos que estaba ocioso, que eran los más del año, se daba a leer libros de caballerías, con tanta afición y gusto, que olvidó casi de todo punto el ejercicio de la caza, y aun la administración de su hacienda. Y llegó a tanto su curiosidad y desatino en esto, que vendió muchas hanegas de tierra de sembradura para comprar libros de caballerías en que leer, y así, llevó a su casa todos cuantos pudo haber dellos;\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿Qué olvidó el hidalgo por culpa de la lectura?",
+     "o": [
+      "La caza y la administración de su hacienda",
+      "A su familia",
+      "Su propio nombre",
+      "Leer y escribir",
+      "Sus deudas"
+     ],
+     "a": 0,
+     "e": "«olvidó casi de todo punto el ejercicio de la caza, y aun la administración de su hacienda».",
+     "l": 2,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEs, pues, de saber que este sobredicho hidalgo, los ratos que estaba ocioso, que eran los más del año, se daba a leer libros de caballerías, con tanta afición y gusto, que olvidó casi de todo punto el ejercicio de la caza, y aun la administración de su hacienda. Y llegó a tanto su curiosidad y desatino en esto, que vendió muchas hanegas de tierra de sembradura para comprar libros de caballerías en que leer, y así, llevó a su casa todos cuantos pudo haber dellos;\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿Qué hizo para comprar más libros?",
+     "o": [
+      "Vendió muchas hanegas de tierra de sembradura.",
+      "Vendió su caballo.",
+      "Pidió dinero a la sobrina.",
+      "Trabajó como escribano.",
+      "Robó libros en la ciudad."
+     ],
+     "a": 0,
+     "e": "«vendió muchas hanegas de tierra de sembradura para comprar libros de caballerías».",
+     "l": 2,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nEs, pues, de saber que este sobredicho hidalgo, los ratos que estaba ocioso, que eran los más del año, se daba a leer libros de caballerías, con tanta afición y gusto, que olvidó casi de todo punto el ejercicio de la caza, y aun la administración de su hacienda. Y llegó a tanto su curiosidad y desatino en esto, que vendió muchas hanegas de tierra de sembradura para comprar libros de caballerías en que leer, y así, llevó a su casa todos cuantos pudo haber dellos;\n\n— Miguel de Cervantes, Don Quijote de la Mancha (1605)\n\n¿Qué palabras del texto muestran que su afición era excesiva?",
+     "o": [
+      "«curiosidad y desatino»",
+      "«ratos que estaba ocioso»",
+      "«ejercicio de la caza»",
+      "«tierra de sembradura»",
+      "«todos cuantos pudo haber»"
+     ],
+     "a": 0,
+     "e": "«Desatino» significa locura o falta de juicio: «llegó a tanto su curiosidad y desatino».",
+     "l": 3,
+     "k": "Miguel de Cervantes, Don Quijote de la Mancha (1605), Primera parte, capítulo I; dominio público; Project Gutenberg #2000"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nSe puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche, en cuyo negro seno murieron poco a poco los últimos rumores de la tierra soñolienta, y el viajero siguió adelante en su camino, apresurando su paso a medida que avanzaba la noche. Iba por angosta vereda, de esas que sobre el césped traza el constante pisar de hombres y brutos, y subía sin cansancio por un cerro en cuyas vertientes se alzaban pintorescos grupos de guinderos, hayas y robles. (Ya se ve que estamos en el Norte de España.)\n\nEra un hombre de mediana edad, de complexión recia, buena talla, ancho de espaldas, resuelto de ademanes, firme de andadura, basto de facciones, de mirar osado y vivo, ligero a pesar de su regular obesidad, y (dígase de una vez aunque sea prematuro) excelente persona por doquiera que se le mirara. Vestía el traje propio de los señores acomodados que viajan en verano, con el redondo sombrerete, que debe a su fealdad el nombre de hongo, gemelos de campo pendientes de una correa, y grueso bastón que, entre paso y paso, le servía para apalear las zarzas cuando extendían sus ramas llenas de afiladas uñas para atraparle la ropa.\n\n— Benito Pérez Galdós, Marianela (1878)\n\n¿En qué momento del día empieza la acción?",
+     "o": [
+      "Al ponerse el sol, cuando llega la noche",
+      "Al amanecer",
+      "A mediodía",
+      "Por la mañana temprano",
+      "En plena noche cerrada desde el principio"
+     ],
+     "a": 0,
+     "e": "«Se puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche».",
+     "l": 1,
+     "k": "Benito Pérez Galdós, Marianela (1878), Capítulo I; dominio público; Project Gutenberg #17340"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nSe puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche, en cuyo negro seno murieron poco a poco los últimos rumores de la tierra soñolienta, y el viajero siguió adelante en su camino, apresurando su paso a medida que avanzaba la noche. Iba por angosta vereda, de esas que sobre el césped traza el constante pisar de hombres y brutos, y subía sin cansancio por un cerro en cuyas vertientes se alzaban pintorescos grupos de guinderos, hayas y robles. (Ya se ve que estamos en el Norte de España.)\n\nEra un hombre de mediana edad, de complexión recia, buena talla, ancho de espaldas, resuelto de ademanes, firme de andadura, basto de facciones, de mirar osado y vivo, ligero a pesar de su regular obesidad, y (dígase de una vez aunque sea prematuro) excelente persona por doquiera que se le mirara. Vestía el traje propio de los señores acomodados que viajan en verano, con el redondo sombrerete, que debe a su fealdad el nombre de hongo, gemelos de campo pendientes de una correa, y grueso bastón que, entre paso y paso, le servía para apalear las zarzas cuando extendían sus ramas llenas de afiladas uñas para atraparle la ropa.\n\n— Benito Pérez Galdós, Marianela (1878)\n\n¿Dónde ocurre la escena, según el narrador?",
+     "o": [
+      "En el norte de España",
+      "En el sur de España",
+      "En una ciudad grande",
+      "Junto al mar",
+      "En otro país"
+     ],
+     "a": 0,
+     "e": "El narrador lo dice entre paréntesis: «(Ya se ve que estamos en el Norte de España.)».",
+     "l": 1,
+     "k": "Benito Pérez Galdós, Marianela (1878), Capítulo I; dominio público; Project Gutenberg #17340"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nSe puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche, en cuyo negro seno murieron poco a poco los últimos rumores de la tierra soñolienta, y el viajero siguió adelante en su camino, apresurando su paso a medida que avanzaba la noche. Iba por angosta vereda, de esas que sobre el césped traza el constante pisar de hombres y brutos, y subía sin cansancio por un cerro en cuyas vertientes se alzaban pintorescos grupos de guinderos, hayas y robles. (Ya se ve que estamos en el Norte de España.)\n\nEra un hombre de mediana edad, de complexión recia, buena talla, ancho de espaldas, resuelto de ademanes, firme de andadura, basto de facciones, de mirar osado y vivo, ligero a pesar de su regular obesidad, y (dígase de una vez aunque sea prematuro) excelente persona por doquiera que se le mirara. Vestía el traje propio de los señores acomodados que viajan en verano, con el redondo sombrerete, que debe a su fealdad el nombre de hongo, gemelos de campo pendientes de una correa, y grueso bastón que, entre paso y paso, le servía para apalear las zarzas cuando extendían sus ramas llenas de afiladas uñas para atraparle la ropa.\n\n— Benito Pérez Galdós, Marianela (1878)\n\n¿Para qué usaba el viajero su bastón?",
+     "o": [
+      "Para apartar las zarzas que se le enganchaban en la ropa",
+      "Para apoyarse porque estaba cojo",
+      "Para defenderse de los lobos",
+      "Para medir el camino",
+      "Para llamar a la puerta"
+     ],
+     "a": 0,
+     "e": "Su grueso bastón le servía «para apalear las zarzas cuando extendían sus ramas ... para atraparle la ropa».",
+     "l": 2,
+     "k": "Benito Pérez Galdós, Marianela (1878), Capítulo I; dominio público; Project Gutenberg #17340"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nSe puso el sol. Tras el breve crepúsculo vino tranquila y oscura la noche, en cuyo negro seno murieron poco a poco los últimos rumores de la tierra soñolienta, y el viajero siguió adelante en su camino, apresurando su paso a medida que avanzaba la noche. Iba por angosta vereda, de esas que sobre el césped traza el constante pisar de hombres y brutos, y subía sin cansancio por un cerro en cuyas vertientes se alzaban pintorescos grupos de guinderos, hayas y robles. (Ya se ve que estamos en el Norte de España.)\n\nEra un hombre de mediana edad, de complexión recia, buena talla, ancho de espaldas, resuelto de ademanes, firme de andadura, basto de facciones, de mirar osado y vivo, ligero a pesar de su regular obesidad, y (dígase de una vez aunque sea prematuro) excelente persona por doquiera que se le mirara. Vestía el traje propio de los señores acomodados que viajan en verano, con el redondo sombrerete, que debe a su fealdad el nombre de hongo, gemelos de campo pendientes de una correa, y grueso bastón que, entre paso y paso, le servía para apalear las zarzas cuando extendían sus ramas llenas de afiladas uñas para atraparle la ropa.\n\n— Benito Pérez Galdós, Marianela (1878)\n\n¿Qué opinión tiene el narrador del viajero?",
+     "o": [
+      "Que es una excelente persona",
+      "Que es un hombre peligroso",
+      "Que es un hombre perezoso",
+      "Que es un hombre pobre",
+      "Que es un hombre triste"
+     ],
+     "a": 0,
+     "e": "Lo dice aunque «sea prematuro»: «excelente persona por doquiera que se le mirara».",
+     "l": 2,
+     "k": "Benito Pérez Galdós, Marianela (1878), Capítulo I; dominio público; Project Gutenberg #17340"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nPues sepa V.M. ante todas cosas que a mí llaman Lázaro de Tormes, hijo de Tomé González y de Antona Pérez, naturales de Tejares, aldea de Salamanca. Mi nacimiento fue dentro del río Tormes, por la cual causa tomé el sobrenombre, y fue desta manera. Mi padre, que Dios perdone, tenía cargo de proveer una molienda de una aceña, que está ribera de aquel río, en la cual fue molinero más de quince años; y estando mi madre una noche en la aceña, preñada de mí, tomóle el parto y parióme allí: de manera que con verdad puedo decir nacido en el río.\n\n— Anónimo, Lazarillo de Tormes (1554)\n\n¿Cómo se llama el narrador?",
+     "o": [
+      "Lázaro de Tormes",
+      "Tomé González",
+      "Antona Pérez",
+      "Pedro de Salamanca",
+      "Juan de Tejares"
+     ],
+     "a": 0,
+     "e": "«a mí llaman Lázaro de Tormes, hijo de Tomé González y de Antona Pérez».",
+     "l": 1,
+     "k": "Anónimo, Lazarillo de Tormes (1554), Tratado primero; dominio público; Project Gutenberg #320"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nPues sepa V.M. ante todas cosas que a mí llaman Lázaro de Tormes, hijo de Tomé González y de Antona Pérez, naturales de Tejares, aldea de Salamanca. Mi nacimiento fue dentro del río Tormes, por la cual causa tomé el sobrenombre, y fue desta manera. Mi padre, que Dios perdone, tenía cargo de proveer una molienda de una aceña, que está ribera de aquel río, en la cual fue molinero más de quince años; y estando mi madre una noche en la aceña, preñada de mí, tomóle el parto y parióme allí: de manera que con verdad puedo decir nacido en el río.\n\n— Anónimo, Lazarillo de Tormes (1554)\n\n¿Por qué lleva el sobrenombre «de Tormes»?",
+     "o": [
+      "Porque nació dentro del río Tormes.",
+      "Porque su padre era de Tormes.",
+      "Porque vivió en un castillo llamado Tormes.",
+      "Porque su madre se llamaba Tormes.",
+      "Porque así lo quiso el rey."
+     ],
+     "a": 0,
+     "e": "«Mi nacimiento fue dentro del río Tormes, por la cual causa tomé el sobrenombre».",
+     "l": 1,
+     "k": "Anónimo, Lazarillo de Tormes (1554), Tratado primero; dominio público; Project Gutenberg #320"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nPues sepa V.M. ante todas cosas que a mí llaman Lázaro de Tormes, hijo de Tomé González y de Antona Pérez, naturales de Tejares, aldea de Salamanca. Mi nacimiento fue dentro del río Tormes, por la cual causa tomé el sobrenombre, y fue desta manera. Mi padre, que Dios perdone, tenía cargo de proveer una molienda de una aceña, que está ribera de aquel río, en la cual fue molinero más de quince años; y estando mi madre una noche en la aceña, preñada de mí, tomóle el parto y parióme allí: de manera que con verdad puedo decir nacido en el río.\n\n— Anónimo, Lazarillo de Tormes (1554)\n\n¿Cuál era el oficio del padre?",
+     "o": [
+      "Era molinero en una aceña del río.",
+      "Era soldado.",
+      "Era pescador.",
+      "Era cura.",
+      "Era comerciante en Salamanca."
+     ],
+     "a": 0,
+     "e": "«tenía cargo de proveer una molienda de una aceña ... en la cual fue molinero más de quince años».",
+     "l": 2,
+     "k": "Anónimo, Lazarillo de Tormes (1554), Tratado primero; dominio público; Project Gutenberg #320"
+    },
+    {
+     "q": "Lea el texto y responda a la pregunta.\n\nPues sepa V.M. ante todas cosas que a mí llaman Lázaro de Tormes, hijo de Tomé González y de Antona Pérez, naturales de Tejares, aldea de Salamanca. Mi nacimiento fue dentro del río Tormes, por la cual causa tomé el sobrenombre, y fue desta manera. Mi padre, que Dios perdone, tenía cargo de proveer una molienda de una aceña, que está ribera de aquel río, en la cual fue molinero más de quince años; y estando mi madre una noche en la aceña, preñada de mí, tomóle el parto y parióme allí: de manera que con verdad puedo decir nacido en el río.\n\n— Anónimo, Lazarillo de Tormes (1554)\n\n¿Dónde estaba la madre cuando nació Lázaro?",
+     "o": [
+      "En la aceña, junto al río, una noche",
+      "En su casa de Salamanca",
+      "En la iglesia",
+      "En el camino a la ciudad",
+      "En casa de unos estudiantes"
+     ],
+     "a": 0,
+     "e": "«estando mi madre una noche en la aceña, preñada de mí, tomóle el parto y parióme allí».",
+     "l": 2,
+     "k": "Anónimo, Lazarillo de Tormes (1554), Tratado primero; dominio público; Project Gutenberg #320"
+    }
+   ]
+  }
+ ]
+}

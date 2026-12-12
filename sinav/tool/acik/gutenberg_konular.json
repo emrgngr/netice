@@ -1,0 +1,784 @@
+{
+ "_dil": {
+  "en": {
+   "intro": "Read the passage and answer the question.",
+   "pd": "public domain",
+   "bilgi_baslik": "What you will learn",
+   "ornek": "Example",
+   "ornek_tur": "reading",
+   "dogru": "The correct answer is {H}.",
+   "akilda": "Remember",
+   "dayanak_baslik": "Sources",
+   "ayni_parca": "(Use the passage in Example {N}.)"
+  },
+  "de": {
+   "intro": "Lesen Sie den Text und beantworten Sie die Frage.",
+   "pd": "gemeinfrei",
+   "bilgi_baslik": "Was Sie lernen",
+   "ornek": "Beispiel",
+   "ornek_tur": "Leseverstehen",
+   "dogru": "Richtig ist {H}.",
+   "akilda": "Merken Sie sich",
+   "dayanak_baslik": "Quellen",
+   "ayni_parca": "(Text wie in Beispiel {N}.)"
+  },
+  "fr": {
+   "intro": "Lisez le texte et répondez à la question.",
+   "pd": "domaine public",
+   "bilgi_baslik": "Ce que vous allez apprendre",
+   "ornek": "Exemple",
+   "ornek_tur": "compréhension écrite",
+   "dogru": "La bonne réponse est {H}.",
+   "akilda": "À retenir",
+   "dayanak_baslik": "Sources",
+   "ayni_parca": "(Même texte que dans l'exemple {N}.)"
+  },
+  "es": {
+   "intro": "Lea el texto y responda a la pregunta.",
+   "pd": "dominio público",
+   "bilgi_baslik": "Qué aprenderá",
+   "ornek": "Ejemplo",
+   "ornek_tur": "comprensión lectora",
+   "dogru": "La respuesta correcta es la {H}.",
+   "akilda": "Recuerde",
+   "dayanak_baslik": "Fuentes",
+   "ayni_parca": "(Mismo texto que en el ejemplo {N}.)"
+  }
+ },
+ "gut_en_fiction": {
+  "lang": "en",
+  "ders": "gutenberg_en",
+  "ders_adi": "Classic Reading Passages (Project Gutenberg)",
+  "renk": "0xFF6D28D9",
+  "title": "Reading classic fiction: openings of famous novels",
+  "kaynak": "Public-domain novels (Austen, Dickens, Carroll, Doyle, London, Alcott, Stevenson, Brontë, Melville); texts from Project Gutenberg",
+  "summary": [
+   [
+    "This set",
+    "Short passages from the openings of famous English-language novels, all in the public domain, with original comprehension questions."
+   ],
+   [
+    "Detail questions",
+    "The answer is stated in the text: find the key word of the question in the passage and read the sentence around it."
+   ],
+   [
+    "Inference questions",
+    "The answer is not stated directly; choose the option that the text supports, not the one that only sounds plausible."
+   ],
+   [
+    "Figurative language",
+    "Similes (\"solitary as an oyster\") and metaphors (\"a damp, drizzly November in my soul\") describe character and mood."
+   ],
+   [
+    "Vocabulary in context",
+    "Old or rare words (\"chidings\", \"the late\") can be guessed from the sentence around them."
+   ]
+  ],
+  "mustKnow": [
+   "Read the question first, then the passage.",
+   "Every correct answer can be proved with a line from the text.",
+   "Wrong options often use words from the passage with a changed meaning.",
+   "Tone: irony, humour, sadness are shown by word choice."
+  ],
+  "haps": [
+   {
+    "f": "What is an inference question?",
+    "b": "A question whose answer is implied, not stated; the text must still support it."
+   },
+   {
+    "f": "What is a simile?",
+    "b": "A comparison with \"like\" or \"as\": \"solitary as an oyster\"."
+   },
+   {
+    "f": "What does \"the late Irene Adler\" mean?",
+    "b": "Irene Adler, who has died."
+   },
+   {
+    "f": "How do you check an answer?",
+    "b": "Find the sentence in the passage that proves it."
+   }
+  ],
+  "anlatim": {
+   "bilgi": [
+    "How to read a literary passage for an exam",
+    "The main question types: detail, main idea, inference, vocabulary and tone",
+    "How to recognise figurative language and irony",
+    "How to deal with old-fashioned words in classic texts",
+    "How distractors are built and how to eliminate them",
+    "Worked examples from the openings of famous novels"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Classic fiction for reading practice",
+     "govde": [
+      "The passages in this topic are taken word for word from the openings of famous novels written in English between 1813 and 1903: Pride and Prejudice, A Christmas Carol, Alice's Adventures in Wonderland, The Adventures of Sherlock Holmes, The Call of the Wild, Little Women, Treasure Island, Jane Eyre and Moby-Dick. All of these books are in the public domain, so their text can be freely used; the copies used here come from Project Gutenberg, the oldest digital library of free e-books. The questions and explanations were written for this app.",
+      "Why read classic novels for exams such as IELTS, TOEFL, SAT, Cambridge or YDS? First, their sentences are long and carefully built, which trains the reading stamina those exams require. Second, the opening of a novel is designed to introduce a character, a place and a mood in a few lines, so it is perfect for questions about detail, inference and tone. Third, many exam passages, especially in the SAT, come from literature of exactly this period."
+     ]
+    },
+    {
+     "baslik": "A reading method",
+     "govde": [
+      "1. **Read the question first.** Know what you are looking for: a fact, a reason, the meaning of a word or the attitude of the narrator.",
+      "2. **Read the passage once for the general picture.** Who is speaking? Where and when are we? What is the mood?",
+      "3. **Locate the evidence.** Find the part of the text that answers the question and read the full sentence, plus the sentence before and after.",
+      "4. **Predict, then compare.** Put the answer in your own words before you look at the options.",
+      "5. **Eliminate with reasons.** An option is wrong if the text says something different, says nothing about it, or if it is true but does not answer the question.",
+      ":::dikkat Common mistake: the familiar words trap|Wrong options often repeat words from the passage but change the relationship between them. In Little Women, \"Father\" and \"fighting\" both appear in the text; an option saying that the father is fighting at home would use the right words but the wrong meaning. Always check the whole idea, not just the words."
+     ]
+    },
+    {
+     "baslik": "Question types in literary passages",
+     "govde": [
+      [
+       [
+        "Type",
+        "What it asks",
+        "How to answer"
+       ],
+       [
+        "Detail",
+        "A fact stated in the text",
+        "Find the key word and read the sentence"
+       ],
+       [
+        "Main idea",
+        "What the passage is mainly about",
+        "Ignore small details; look at the whole"
+       ],
+       [
+        "Inference",
+        "What the text suggests",
+        "Choose what the text supports, nothing more"
+       ],
+       [
+        "Vocabulary in context",
+        "The meaning of a word here",
+        "Replace the word with each option"
+       ],
+       [
+        "Tone and attitude",
+        "How the narrator feels or presents something",
+        "Look at adjectives and images"
+       ]
+      ],
+      "Figurative language is central in fiction. A **simile** compares with \"like\" or \"as\": Dickens calls Scrooge \"solitary as an oyster\", shut in his shell. A **metaphor** compares without \"like\": Melville's narrator feels \"a damp, drizzly November in my soul\", meaning a gloomy mood. **Irony** says one thing and means another: Austen's famous first sentence presents the hopes of mothers with unmarried daughters as \"a truth universally acknowledged\".",
+      "Classic novels also contain old-fashioned words and spellings: \"chidings\" (scoldings), \"the late\" (dead), \"save\" meaning \"except\", \"in want of\" meaning \"needing\". Do not stop at every unknown word. Usually the sentence explains it: if Jane Eyre's heart is \"saddened by the chidings of Bessie, the nurse\", chidings must be something unpleasant a nurse says to a child.",
+      ":::dikkat Common mistake: reading too much into the text|In inference questions the correct option is the one the text supports, not the most interesting interpretation. If an option needs information that is not in the passage, it is wrong, even if it is true about the novel as a whole."
+     ]
+    },
+    {
+     "baslik": "Worked examples",
+     "govde": [
+      "Try each example yourself before opening the solution."
+     ],
+     "ornekler": true
+    },
+    {
+     "baslik": "Exam preparation: strategies",
+     "govde": [
+      "In timed exams, spend about a third of your time reading the passage and two thirds answering. If a question is difficult, mark it and move on; detail questions are faster and worth the same points.",
+      "Build reading stamina: read one passage from this topic every day, then try to summarise it in one sentence without looking. Note one new word and one image (simile or metaphor) from each passage.",
+      "These passages are practice material, not official exam questions. Check the format of your exam on the official website of the exam provider."
+     ]
+    }
+   ],
+   "akilda": [
+    "Question first, then the passage.",
+    "Prove every answer with a line from the text.",
+    "Same words, different meaning: the most common trap.",
+    "Inference = what the text supports, nothing more."
+   ],
+   "dayanak": "Passages: Jane Austen, Pride and Prejudice (1813); Charles Dickens, A Christmas Carol (1843); Lewis Carroll, Alice's Adventures in Wonderland (1865); Arthur Conan Doyle, The Adventures of Sherlock Holmes (1892); Jack London, The Call of the Wild (1903); Louisa May Alcott, Little Women (1868); Robert Louis Stevenson, Treasure Island (1883); Charlotte Brontë, Jane Eyre (1847); Herman Melville, Moby-Dick (1851). All public domain; texts from Project Gutenberg (gutenberg.org), e-book numbers in each question's source line. Questions, explanations and lesson text written originally by Netice Sınav."
+  }
+ },
+ "gut_en_nonfiction": {
+  "lang": "en",
+  "ders": "gutenberg_en",
+  "ders_adi": "Classic Reading Passages (Project Gutenberg)",
+  "renk": "0xFF6D28D9",
+  "title": "Reading classic nonfiction: essays, science and memoirs",
+  "kaynak": "Public-domain nonfiction (Thoreau, Mill, Douglass, Darwin, Faraday, Franklin); texts from Project Gutenberg",
+  "summary": [
+   [
+    "This set",
+    "Passages from classic essays, science writing and memoirs, all in the public domain, with original comprehension questions."
+   ],
+   [
+    "Main idea and purpose",
+    "Nonfiction argues or explains: find the claim and the reason given for it."
+   ],
+   [
+    "Evidence",
+    "Scientific passages give observations; identify which observation supports which conclusion."
+   ],
+   [
+    "Metaphor in argument",
+    "Writers use images (\"bread of knowledge\", \"marrow of life\") to make abstract ideas concrete."
+   ],
+   [
+    "Old usage",
+    "\"Natural philosophy\" means science; \"warrant\" means justification."
+   ]
+  ],
+  "mustKnow": [
+   "Find the writer's claim and the reason for it.",
+   "Distinguish what the writer believes from what he reports others believe.",
+   "Words like \"only\", \"sole\", \"not sufficient\" define the argument.",
+   "Evidence questions: match the observation to the conclusion."
+  ],
+  "haps": [
+   {
+    "f": "What is Mill's harm principle?",
+    "b": "Power may be used over a person against his will only to prevent harm to others."
+   },
+   {
+    "f": "What does \"natural philosophy\" mean in older texts?",
+    "b": "Physical science."
+   },
+   {
+    "f": "What is a claim?",
+    "b": "The main point the writer wants you to accept."
+   },
+   {
+    "f": "How do you answer a purpose question?",
+    "b": "Ask why the writer included the sentence: to explain, to give an example, to contrast or to conclude."
+   }
+  ],
+  "anlatim": {
+   "bilgi": [
+    "How to read an argument or an explanation quickly and accurately",
+    "How to find the main claim, the reasons and the evidence",
+    "How qualifying words such as \"only\", \"sole\" and \"not sufficient\" change meaning",
+    "How writers use metaphors in nonfiction",
+    "How to handle old-fashioned scientific and philosophical vocabulary",
+    "Worked examples from Thoreau, Mill, Douglass, Darwin, Faraday and Franklin"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Classic nonfiction for reading practice",
+     "govde": [
+      "The passages in this topic come word for word from classic works of nonfiction: Henry David Thoreau's Walden (1854), John Stuart Mill's On Liberty (1859), the Narrative of the Life of Frederick Douglass (1845), Charles Darwin's The Voyage of the Beagle (1839), Michael Faraday's The Chemical History of a Candle (1861) and Benjamin Franklin's Autobiography. All are in the public domain; the copies used here come from Project Gutenberg. The questions were written for this app.",
+      "Academic reading in IELTS, TOEFL, SAT, GRE and YDS is mostly nonfiction: arguments, explanations and descriptions of research. These classic texts are demanding in a useful way: long sentences, careful qualifications and abstract vocabulary. If you can follow Mill's argument or Darwin's reasoning, modern academic passages will feel easier."
+     ]
+    },
+    {
+     "baslik": "Reading an argument",
+     "govde": [
+      "Most nonfiction passages answer one of three questions: **What is true?** (description), **Why?** (explanation) or **What should we think or do?** (argument). Identify which one you are reading in the first two sentences.",
+      "In an argument, find the **claim** (the main point), the **reasons** and any **limits**. Mill's claim is that society may use power over an individual \"to prevent harm to others\" and for no other purpose. His limit is sharp: the person's \"own good ... is not a sufficient warrant\". Qualifying words such as \"only\", \"sole\", \"not sufficient\", \"almost\" and \"in their degree\" carry the exact meaning of the claim; options that ignore them are usually wrong.",
+      "In scientific writing, connect **evidence** with **conclusion**. Darwin observes that every height on the Galapagos is \"crowned with its crater\" and the lava-streams are still distinct; from this he concludes that the islands are geologically young. A typical question asks which observation supports which conclusion.",
+      ":::dikkat Common mistake: confusing what the writer reports with what he believes|Writers often mention other people's views before answering them. Thoreau quotes the idea that the chief end of man is to \"glorify God and enjoy him forever\" only to say that most men accepted it \"somewhat hastily\". Ask: is this the writer's own view?"
+     ]
+    },
+    {
+     "baslik": "Metaphors and old vocabulary",
+     "govde": [
+      "Nonfiction writers use images to make abstract ideas concrete. Douglass calls learning \"that more valuable bread of knowledge\"; Thoreau wants to \"suck out all the marrow of life\"; Faraday calls the candle \"an open door\" to science. Questions ask what such an image means: translate it back into plain words.",
+      [
+       [
+        "Older word or phrase",
+        "Modern meaning"
+       ],
+       [
+        "natural philosophy",
+        "science (physics and chemistry)"
+       ],
+       [
+        "warrant",
+        "justification"
+       ],
+       [
+        "I purpose",
+        "I intend"
+       ],
+       [
+        "remonstrate",
+        "protest, argue against"
+       ],
+       [
+        "urchin",
+        "poor child"
+       ],
+       [
+        "rectitude",
+        "moral correctness"
+       ]
+      ],
+      ":::dikkat Common mistake: the true-but-irrelevant option|An option can be true according to the passage and still not answer the question. If the question asks why Douglass did not name the boys, \"they lived on Philpot Street\" may be in the text, but it is not the reason."
+     ]
+    },
+    {
+     "baslik": "Worked examples",
+     "govde": [
+      "Try each example yourself before opening the solution."
+     ],
+     "ornekler": true
+    },
+    {
+     "baslik": "Exam preparation: strategies",
+     "govde": [
+      "Underline the claim and circle qualifying words as you read. After each paragraph, write a four-word summary in the margin: this makes main-idea questions fast.",
+      "For vocabulary questions, replace the word with each option and read the sentence again: only one option keeps the meaning of the whole sentence.",
+      "These passages are practice material, not official exam questions. Check the format of your exam on the official website of the exam provider."
+     ]
+    }
+   ],
+   "akilda": [
+    "Claim, reasons, limits: find all three.",
+    "\"Only\", \"sole\", \"not sufficient\" decide the meaning.",
+    "Is it the writer's view or someone else's?",
+    "True is not enough: the option must answer the question."
+   ],
+   "dayanak": "Passages: Henry David Thoreau, Walden (1854); John Stuart Mill, On Liberty (1859); Frederick Douglass, Narrative of the Life of Frederick Douglass (1845); Charles Darwin, The Voyage of the Beagle (1839); Michael Faraday, The Chemical History of a Candle (1861); Benjamin Franklin, Autobiography (1791). All public domain; texts from Project Gutenberg (gutenberg.org). Questions, explanations and lesson text written originally by Netice Sınav."
+  }
+ },
+ "gut_de": {
+  "lang": "de",
+  "ders": "gutenberg_de",
+  "ders_adi": "Klassische Lesetexte (Project Gutenberg)",
+  "renk": "0xFF0F766E",
+  "title": "Leseverstehen mit klassischen Texten: Kafka und Storm",
+  "kaynak": "Gemeinfreie Erzählungen (Kafka, Storm); Texte von Project Gutenberg",
+  "summary": [
+   [
+    "Dieses Set",
+    "Originalauszüge aus Franz Kafkas „Die Verwandlung“ und Theodor Storms „Immensee“ mit eigenen Fragen zum Leseverstehen."
+   ],
+   [
+    "Detailfragen",
+    "Die Antwort steht im Text: Schlüsselwort suchen, ganzen Satz lesen."
+   ],
+   [
+    "Schlussfolgerungen",
+    "Wählen Sie die Antwort, die der Text stützt, nicht die, die nur plausibel klingt."
+   ],
+   [
+    "Satzbau",
+    "Lange Sätze: zuerst das konjugierte Verb und das Subjekt finden, dann die Nebensätze."
+   ],
+   [
+    "Wortschatz",
+    "Ältere Wörter wie „Spätherbstnachmittage“ (Dativ-e) oder „hinausfliegen“ (umgangssprachlich: entlassen werden) aus dem Kontext erschließen."
+   ]
+  ],
+  "mustKnow": [
+   "Erst die Frage, dann der Text.",
+   "Jede richtige Antwort lässt sich mit einer Textstelle belegen.",
+   "Falsche Optionen benutzen oft Wörter aus dem Text mit anderem Sinn.",
+   "In langen Sätzen zuerst Verb und Subjekt suchen."
+  ],
+  "haps": [
+   {
+    "f": "Was bedeutet „hinausfliegen“ umgangssprachlich?",
+    "b": "Entlassen werden, die Stelle verlieren."
+   },
+   {
+    "f": "Wie beginnt „Die Verwandlung“?",
+    "b": "Gregor Samsa erwacht und ist in ein Ungeziefer verwandelt."
+   },
+   {
+    "f": "Was ist eine Schlussfolgerungsfrage?",
+    "b": "Die Antwort steht nicht wörtlich im Text, wird aber von ihm gestützt."
+   },
+   {
+    "f": "Wie prüft man eine Antwort?",
+    "b": "Man sucht die Textstelle, die sie beweist."
+   }
+  ],
+  "anlatim": {
+   "bilgi": [
+    "Wie man einen literarischen Text für eine Prüfung liest",
+    "Die wichtigsten Fragetypen: Detail, Hauptaussage, Schlussfolgerung, Wortschatz",
+    "Wie man lange deutsche Sätze zerlegt",
+    "Wie man ältere oder seltene Wörter aus dem Kontext versteht",
+    "Wie falsche Antworten gebaut sind",
+    "Ausführliche Beispiele aus Kafka und Storm"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Klassische Texte als Leseübung",
+     "govde": [
+      "Die Texte in diesem Thema stammen wörtlich aus Franz Kafkas Erzählung „Die Verwandlung“ (1915) und Theodor Storms Novelle „Immensee“ (1849). Beide Werke sind gemeinfrei; die Textfassungen stammen von Project Gutenberg, der ältesten digitalen Bibliothek freier E-Books. Die Fragen und Erklärungen wurden für diese App geschrieben.",
+      "Warum klassische Literatur für Goethe-Zertifikat, telc, TestDaF, DSH oder ÖSD? Die Prüfungen verwenden zwar meist moderne Sachtexte, aber literarische Texte trainieren genau die Fähigkeiten, die überall gebraucht werden: lange Sätze verstehen, Details finden und zwischen den Zeilen lesen. Kafkas Stil ist dabei besonders nützlich: sehr klar, sachlich und genau, auch wenn das Erzählte unglaublich ist.",
+      "Die beiden Autoren zeigen zwei Seiten der deutschen Erzählprosa. Storm, ein Meister der Novelle aus Husum, arbeitet mit Stimmungen: Licht, Jahreszeit und kleine Gesten verraten die Gefühle der Figuren. Bei ihm lohnt es sich, auf Adjektive und Bilder zu achten („im Abendsonnendufte“, „die ganze verlorene Jugend“). Kafka dagegen beschreibt das Unmögliche im Ton eines Berichts. Gerade dieser Gegensatz zwischen nüchterner Sprache und absurdem Inhalt ist typisch für ihn und wird in Prüfungsfragen zur Wirkung eines Textes gern aufgegriffen. Achten Sie bei Kafka auf Gregors Gedanken in Anführungszeichen (» «): Sie zeigen, dass er sich mehr um Beruf, Chef und Zugverbindungen sorgt als um seinen neuen Körper."
+     ]
+    },
+    {
+     "baslik": "Eine Lesemethode",
+     "govde": [
+      "1. **Zuerst die Frage lesen.** Was wird gesucht: eine Tatsache, ein Grund, die Bedeutung eines Wortes, eine Haltung?",
+      "2. **Den Text einmal ganz lesen.** Wer handelt? Wo und wann? Welche Stimmung?",
+      "3. **Die Textstelle finden** und den ganzen Satz lesen, dazu den Satz davor und danach.",
+      "4. **Antwort vorhersagen**, dann mit den Optionen vergleichen.",
+      "5. **Begründet ausschließen:** Eine Option ist falsch, wenn der Text etwas anderes sagt, nichts dazu sagt oder wenn sie zwar stimmt, aber die Frage nicht beantwortet.",
+      "Lange deutsche Sätze zerlegt man am besten so: Suchen Sie zuerst das konjugierte Verb (im Hauptsatz an zweiter Stelle) und das Subjekt. Nebensätze, die mit „als“, „wenn“, „weil“, „denn“, „welche“ beginnen, enthalten Zusatzinformationen; ihr Verb steht am Ende. In Kafkas erstem Satz ist „Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte“ der Nebensatz; der Hauptsatz lautet „fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt“.",
+      ":::dikkat Häufiger Fehler: bekannte Wörter|Falsche Optionen wiederholen oft Wörter aus dem Text, verändern aber den Zusammenhang. Prüfen Sie immer die ganze Aussage, nicht nur einzelne Wörter."
+     ]
+    },
+    {
+     "baslik": "Fragetypen und Wortschatz",
+     "govde": [
+      [
+       [
+        "Fragetyp",
+        "Was gefragt wird",
+        "Wie man antwortet"
+       ],
+       [
+        "Detail",
+        "Eine Tatsache im Text",
+        "Schlüsselwort suchen, Satz lesen"
+       ],
+       [
+        "Hauptaussage",
+        "Worum es im Ganzen geht",
+        "Details beiseitelassen"
+       ],
+       [
+        "Schlussfolgerung",
+        "Was der Text andeutet",
+        "Nur was der Text stützt"
+       ],
+       [
+        "Wortschatz im Kontext",
+        "Bedeutung eines Wortes hier",
+        "Optionen einsetzen und prüfen"
+       ]
+      ],
+      "Ältere Texte enthalten Formen, die heute selten sind: das Dativ-e („An einem Spätherbstnachmittage“, „im Hause“), alte Schreibungen („schloß“ statt „schloss“) und Wörter wie „Diele“ (Flur), „Rohrstock“ (Spazierstock) oder „Schnallenschuhe“. Kafka benutzt auch Umgangssprache: „hinausfliegen“ heißt „entlassen werden“.",
+      ":::dikkat Häufiger Fehler: zu viel hineinlesen|Bei Schlussfolgerungsfragen ist die Option richtig, die der Text stützt, nicht die interessanteste Deutung. Wenn eine Option Wissen braucht, das nicht im Text steht, ist sie falsch."
+     ]
+    },
+    {
+     "baslik": "Beispiele mit Lösung",
+     "govde": [
+      "Lösen Sie jedes Beispiel zuerst selbst."
+     ],
+     "ornekler": true
+    },
+    {
+     "baslik": "Prüfungsvorbereitung",
+     "govde": [
+      "In der Prüfung: etwa ein Drittel der Zeit für das Lesen, zwei Drittel für die Aufgaben. Schwierige Aufgaben markieren und später zurückkehren.",
+      "Lesen Sie täglich einen Text aus diesem Thema und fassen Sie ihn in einem Satz zusammen. Notieren Sie ein neues Wort und eine typische Satzkonstruktion.",
+      "Typische Prüfungsaufgaben zum Leseverstehen sind Multiple-Choice-Fragen, Richtig/Falsch-Aufgaben und Zuordnungen von Überschriften. Bei Richtig/Falsch gilt dieselbe Regel wie hier: Nur was der Text ausdrücklich sagt oder eindeutig stützt, ist „richtig“. Bei Zuordnungen hilft die Methode der Hauptaussage: Fassen Sie jeden Abschnitt in wenigen Wörtern zusammen, bevor Sie die Überschriften lesen. Trainieren Sie außerdem das Lesetempo: Lesen Sie einen Text zuerst schnell (globales Lesen), dann gezielt die Stellen, nach denen gefragt wird (selektives Lesen), und nur bei schwierigen Fragen Wort für Wort (detailliertes Lesen).",
+      "Diese Texte sind Übungsmaterial, keine offiziellen Prüfungsaufgaben. Prüfen Sie das Format Ihrer Prüfung auf der offiziellen Website des Anbieters."
+     ]
+    }
+   ],
+   "akilda": [
+    "Erst die Frage, dann der Text.",
+    "Jede Antwort mit einer Textstelle belegen.",
+    "Gleiche Wörter, anderer Sinn: die häufigste Falle.",
+    "Lange Sätze: Verb und Subjekt zuerst."
+   ],
+   "dayanak": "Texte: Franz Kafka, Die Verwandlung (1915); Theodor Storm, Immensee (1849). Gemeinfrei; Textfassungen von Project Gutenberg (gutenberg.org). Fragen, Erklärungen und Lektionstext: eigene Texte von Netice Sınav."
+  }
+ },
+ "gut_fr": {
+  "lang": "fr",
+  "ders": "gutenberg_fr",
+  "ders_adi": "Textes classiques (Project Gutenberg)",
+  "renk": "0xFF1E3A8A",
+  "title": "Compréhension écrite avec des textes classiques : Verne et Hugo",
+  "kaynak": "Romans du domaine public (Verne, Hugo) ; textes de Project Gutenberg",
+  "summary": [
+   [
+    "Cette série",
+    "Extraits originaux de « Voyage au centre de la Terre » de Jules Verne et des « Misérables » de Victor Hugo, avec des questions de compréhension."
+   ],
+   [
+    "Questions de détail",
+    "La réponse est dans le texte : cherchez le mot-clé et lisez toute la phrase."
+   ],
+   [
+    "Inférence",
+    "Choisissez ce que le texte permet d'affirmer, pas ce qui semble seulement probable."
+   ],
+   [
+    "Dialogues",
+    "Dans les textes anciens, les répliques commencent par un tiret ; repérez qui parle."
+   ],
+   [
+    "Vocabulaire",
+    "Mots anciens ou rares : « cure » (paroisse), « bonhomme » (homme simple), « regagner » (retourner)."
+   ]
+  ],
+  "mustKnow": [
+   "D'abord la question, ensuite le texte.",
+   "Chaque bonne réponse se prouve par une phrase du texte.",
+   "Les mauvaises réponses reprennent souvent des mots du texte avec un autre sens.",
+   "Dans un dialogue, identifiez toujours qui parle."
+  ],
+  "haps": [
+   {
+    "f": "Que signifie « la cure » chez Hugo ?",
+    "b": "La paroisse dont s'occupe un curé."
+   },
+   {
+    "f": "Où habite le professeur Lidenbrock ?",
+    "b": "À Hambourg, König-strasse, numéro 19."
+   },
+   {
+    "f": "Qu'est-ce qu'une question d'inférence ?",
+    "b": "La réponse n'est pas écrite telle quelle mais le texte la justifie."
+   },
+   {
+    "f": "Comment vérifier une réponse ?",
+    "b": "Trouver la phrase du texte qui la prouve."
+   }
+  ],
+  "anlatim": {
+   "bilgi": [
+    "Lire un texte littéraire pour un examen",
+    "Les principaux types de questions : détail, idée principale, inférence, vocabulaire",
+    "Suivre un dialogue et identifier qui parle",
+    "Comprendre les mots anciens grâce au contexte",
+    "Reconnaître les distracteurs",
+    "Exemples corrigés tirés de Verne et de Hugo"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Des textes classiques pour s'entraîner",
+     "govde": [
+      "Les extraits de ce thème sont reproduits mot pour mot de « Voyage au centre de la Terre » de Jules Verne (1864) et du premier tome des « Misérables » de Victor Hugo (1862). Ces œuvres appartiennent au domaine public ; les textes proviennent de Project Gutenberg, la plus ancienne bibliothèque numérique de livres gratuits. Les questions et les explications ont été écrites pour cette application.",
+      "Pourquoi lire des classiques pour le DELF, le DALF, le TCF ou le TEF ? Ces examens utilisent surtout des textes modernes, mais la littérature entraîne les mêmes compétences : comprendre des phrases longues, repérer des détails et lire entre les lignes. Verne écrit dans une langue claire et vivante ; Hugo raconte avec précision et humour.",
+      "Les deux auteurs illustrent deux manières de raconter. Chez Verne, le narrateur, Axel, est un jeune homme qui observe son oncle avec ironie : il le décrit comme « le plus impatient des hommes » et s'amuse de ses colères. Les questions portent souvent sur ce regard du narrateur. Chez Hugo, le narrateur est extérieur et commente l'histoire (« ce qu'on dit des hommes tient souvent autant de place dans leur vie ... que ce qu'ils font ») ; la courte scène avec Napoléon montre comment une seule réplique peut révéler un caractère."
+     ]
+    },
+    {
+     "baslik": "Une méthode de lecture",
+     "govde": [
+      "1. **Lisez d'abord la question.** Que cherchez-vous : un fait, une raison, le sens d'un mot, une attitude ?",
+      "2. **Lisez le texte une fois en entier.** Qui parle ? Où, quand ? Quelle atmosphère ?",
+      "3. **Trouvez le passage utile** et lisez toute la phrase, avec la phrase d'avant et celle d'après.",
+      "4. **Formulez la réponse vous-même**, puis comparez avec les propositions.",
+      "5. **Éliminez avec une raison :** une proposition est fausse si le texte dit autre chose, ne dit rien à ce sujet, ou si elle est vraie mais ne répond pas à la question.",
+      "Dans les textes du XIXe siècle, les dialogues sont introduits par un tiret (—) et parfois par des guillemets « ». Chez Verne, Marthe et le neveu Axel parlent à tour de rôle : avant de répondre à une question sur une réplique, demandez-vous toujours qui la prononce.",
+      ":::dikkat Erreur fréquente : les mots connus|Les mauvaises réponses reprennent souvent des mots du texte (Saint-Michel, numéro 19, dîner) mais changent leur relation. Vérifiez toujours l'idée entière, pas seulement les mots."
+     ]
+    },
+    {
+     "baslik": "Types de questions et vocabulaire",
+     "govde": [
+      [
+       [
+        "Type",
+        "Ce qu'on demande",
+        "Comment répondre"
+       ],
+       [
+        "Détail",
+        "Un fait écrit dans le texte",
+        "Chercher le mot-clé, lire la phrase"
+       ],
+       [
+        "Idée principale",
+        "De quoi parle le texte",
+        "Laisser de côté les détails"
+       ],
+       [
+        "Inférence",
+        "Ce que le texte laisse entendre",
+        "Seulement ce que le texte justifie"
+       ],
+       [
+        "Vocabulaire",
+        "Le sens d'un mot ici",
+        "Remplacer le mot par chaque proposition"
+       ]
+      ],
+      "Les textes anciens contiennent des mots rares ou des sens vieillis : « la cure » (la paroisse d'un curé), « un bonhomme » (un homme simple), « solliciter » (demander une faveur), « regagner » (retourner à). Verne aime aussi l'humour savant : la cuisine de Marthe devient un « laboratoire culinaire ».",
+      ":::dikkat Erreur fréquente : trop interpréter|Pour une question d'inférence, la bonne réponse est celle que le texte permet d'affirmer, pas l'interprétation la plus originale. Si une proposition demande une information absente du texte, elle est fausse."
+     ]
+    },
+    {
+     "baslik": "Exemples corrigés",
+     "govde": [
+      "Essayez chaque exemple avant de lire la correction."
+     ],
+     "ornekler": true
+    },
+    {
+     "baslik": "Préparer l'examen",
+     "govde": [
+      "Pendant l'épreuve : environ un tiers du temps pour lire, deux tiers pour répondre. Marquez les questions difficiles et revenez-y à la fin.",
+      "Lisez chaque jour un texte de ce thème et résumez-le en une phrase. Notez un mot nouveau et une construction typique.",
+      "Au DELF et au TCF, la compréhension écrite comporte surtout des questions à choix multiple et des questions vrai/faux avec justification. Pour le vrai/faux, recopiez toujours la phrase exacte du texte qui prouve votre réponse : c'est la même démarche que dans ces exercices.",
+      "Ces textes sont un matériel d'entraînement, pas des sujets officiels. Vérifiez le format de votre examen sur le site officiel de l'organisme."
+     ]
+    }
+   ],
+   "akilda": [
+    "D'abord la question, ensuite le texte.",
+    "Chaque réponse se prouve par une phrase.",
+    "Mêmes mots, autre sens : le piège le plus fréquent.",
+    "Dans un dialogue : qui parle ?"
+   ],
+   "dayanak": "Textes : Jules Verne, Voyage au centre de la Terre (1864) ; Victor Hugo, Les Misérables, tome I : Fantine (1862). Domaine public ; textes de Project Gutenberg (gutenberg.org). Questions, explications et texte de la leçon : rédaction originale de Netice Sınav."
+  }
+ },
+ "gut_es": {
+  "lang": "es",
+  "ders": "gutenberg_es",
+  "ders_adi": "Lecturas clásicas (Project Gutenberg)",
+  "renk": "0xFFB91C1C",
+  "title": "Comprensión lectora con textos clásicos: Cervantes, Lazarillo y Galdós",
+  "kaynak": "Obras de dominio público (Cervantes, Lazarillo de Tormes, Pérez Galdós); textos de Project Gutenberg",
+  "summary": [
+   [
+    "Esta serie",
+    "Fragmentos originales del Quijote, del Lazarillo de Tormes y de Marianela, con preguntas de comprensión propias."
+   ],
+   [
+    "Preguntas de detalle",
+    "La respuesta está en el texto: busque la palabra clave y lea la frase completa."
+   ],
+   [
+    "Inferencia",
+    "Elija lo que el texto permite afirmar, no lo que solo parece probable."
+   ],
+   [
+    "Español antiguo",
+    "Formas como «della» (de ella), «mesmo» (mismo), «lantejas» (lentejas) se entienden por el contexto."
+   ],
+   [
+    "Vocabulario",
+    "«Hidalgo» (noble de clase baja), «hacienda» (bienes), «aceña» (molino de agua)."
+   ]
+  ],
+  "mustKnow": [
+   "Primero la pregunta, después el texto.",
+   "Cada respuesta correcta se demuestra con una frase del texto.",
+   "Las opciones falsas repiten palabras del texto con otro sentido.",
+   "El español de los siglos XVI y XVII tiene formas antiguas: deduzca por el contexto."
+  ],
+  "haps": [
+   {
+    "f": "¿Qué significa «hacienda» en el Quijote?",
+    "b": "Los bienes, el patrimonio de una persona."
+   },
+   {
+    "f": "¿Qué es una aceña?",
+    "b": "Un molino de agua situado en un río."
+   },
+   {
+    "f": "¿Qué es una pregunta de inferencia?",
+    "b": "La respuesta no está escrita literalmente, pero el texto la justifica."
+   },
+   {
+    "f": "¿Qué significa «desatino»?",
+    "b": "Locura, falta de juicio."
+   }
+  ],
+  "anlatim": {
+   "bilgi": [
+    "Cómo leer un texto literario en un examen",
+    "Los principales tipos de preguntas: detalle, idea principal, inferencia, vocabulario",
+    "Cómo entender formas antiguas del español",
+    "Cómo reconocer los distractores",
+    "Ejemplos resueltos del Quijote, el Lazarillo y Marianela"
+   ],
+   "bolumler": [
+    {
+     "baslik": "Textos clásicos para practicar",
+     "govde": [
+      "Los fragmentos de este tema se reproducen palabra por palabra de «Don Quijote de la Mancha» de Miguel de Cervantes (1605), del anónimo «Lazarillo de Tormes» (1554) y de «Marianela» de Benito Pérez Galdós (1878). Son obras de dominio público; los textos proceden de Project Gutenberg, la biblioteca digital de libros gratuitos más antigua. Las preguntas y las explicaciones se escribieron para esta aplicación.",
+      "¿Por qué leer clásicos para el DELE o el SIELE? Estos exámenes usan sobre todo textos actuales, pero la literatura entrena las mismas destrezas: entender frases largas, localizar detalles y leer entre líneas. El Quijote y el Lazarillo, además, son referencias culturales que cualquier hispanohablante reconoce.",
+      "Los tres textos muestran épocas muy distintas de la lengua. El Lazarillo (siglo XVI) es la primera novela picaresca: un narrador pobre cuenta su vida en primera persona y se dirige a «Vuestra Merced». El Quijote (siglo XVII) parodia los libros de caballerías: su protagonista lee tanto que «perdía el pobre caballero el juicio». Marianela (siglo XIX) es prosa realista, con descripciones detalladas del paisaje y de los personajes, y un narrador que comenta lo que cuenta («Ya se ve que estamos en el Norte de España»). Reconocer quién narra y con qué intención ayuda a responder preguntas sobre el tono y la actitud del autor."
+     ]
+    },
+    {
+     "baslik": "Un método de lectura",
+     "govde": [
+      "1. **Lea primero la pregunta.** ¿Qué busca: un dato, una causa, el sentido de una palabra, una actitud?",
+      "2. **Lea el texto una vez completo.** ¿Quién habla? ¿Dónde y cuándo? ¿Qué ambiente hay?",
+      "3. **Localice el pasaje** que responde y lea la frase entera, con la anterior y la siguiente.",
+      "4. **Formule la respuesta con sus palabras** y compárela con las opciones.",
+      "5. **Descarte con una razón:** una opción es falsa si el texto dice otra cosa, si no dice nada sobre ello o si es verdadera pero no responde a la pregunta.",
+      ":::dikkat Error frecuente: las palabras conocidas|Las opciones falsas repiten palabras del texto (caza, libros, hacienda) pero cambian la relación entre ellas. Compruebe siempre la idea completa, no solo las palabras."
+     ]
+    },
+    {
+     "baslik": "Tipos de preguntas y español antiguo",
+     "govde": [
+      [
+       [
+        "Tipo",
+        "Qué se pregunta",
+        "Cómo responder"
+       ],
+       [
+        "Detalle",
+        "Un dato escrito en el texto",
+        "Buscar la palabra clave y leer la frase"
+       ],
+       [
+        "Idea principal",
+        "De qué trata el texto",
+        "Dejar de lado los detalles"
+       ],
+       [
+        "Inferencia",
+        "Lo que el texto da a entender",
+        "Solo lo que el texto justifica"
+       ],
+       [
+        "Vocabulario",
+        "El sentido de una palabra aquí",
+        "Sustituir la palabra por cada opción"
+       ]
+      ],
+      "El español de los siglos XVI y XVII tiene formas antiguas: contracciones como «della» (de ella) y «dellos» (de ellos), «mesmo» (mismo), «lantejas» (lentejas), «recebía» (recibía), y pronombres pospuestos como «tomóle» (le tomó) o «parióme» (me parió). No se detenga en cada palabra: el contexto casi siempre aclara el sentido.",
+      [
+       [
+        "Forma antigua",
+        "Español actual"
+       ],
+       [
+        "della / dellos",
+        "de ella / de ellos"
+       ],
+       [
+        "mesmo",
+        "mismo"
+       ],
+       [
+        "tomóle",
+        "le tomó"
+       ],
+       [
+        "V.M. (Vuestra Merced)",
+        "usted"
+       ]
+      ],
+      ":::dikkat Error frecuente: interpretar demasiado|En las preguntas de inferencia, la respuesta correcta es la que el texto permite afirmar, no la interpretación más original. Si una opción necesita información que no está en el texto, es falsa."
+     ]
+    },
+    {
+     "baslik": "Ejemplos resueltos",
+     "govde": [
+      "Intente resolver cada ejemplo antes de ver la solución."
+     ],
+     "ornekler": true
+    },
+    {
+     "baslik": "Preparación para el examen",
+     "govde": [
+      "En la prueba: más o menos un tercio del tiempo para leer y dos tercios para responder. Marque las preguntas difíciles y vuelva a ellas al final.",
+      "Lea cada día un texto de este tema y resúmalo en una frase. Anote una palabra nueva y una construcción típica.",
+      "En el DELE, la prueba de comprensión de lectura combina preguntas de opción múltiple, textos con huecos y tareas de relacionar fragmentos con enunciados. La regla es siempre la misma: solo es correcto lo que el texto dice o permite afirmar con seguridad. Practique tres velocidades de lectura: una lectura rápida para la idea general, una lectura selectiva para encontrar el dato que pide la pregunta y una lectura detallada, palabra por palabra, solo para las preguntas difíciles. Así administrará mejor el tiempo del examen.",
+      "Estos textos son material de práctica, no tareas oficiales. Consulte el formato de su examen en la web oficial del organismo."
+     ]
+    }
+   ],
+   "akilda": [
+    "Primero la pregunta, después el texto.",
+    "Cada respuesta se demuestra con una frase.",
+    "Mismas palabras, otro sentido: la trampa más común.",
+    "Formas antiguas: deduzca por el contexto."
+   ],
+   "dayanak": "Textos: Miguel de Cervantes, Don Quijote de la Mancha (1605); Lazarillo de Tormes (1554, anónimo); Benito Pérez Galdós, Marianela (1878). Dominio público; textos de Project Gutenberg (gutenberg.org). Preguntas, explicaciones y texto de la lección: redacción original de Netice Sınav."
+  }
+ }
+}

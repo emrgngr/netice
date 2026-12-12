@@ -1,0 +1,1883 @@
+{
+ "id": "us_civics",
+ "name": "U.S. Citizenship Test: Civics (USCIS)",
+ "color": "0xFF1E3A8A",
+ "topics": [
+  {
+   "title": "American Government: principles, system, rights and responsibilities",
+   "minutes": 8,
+   "summary": [
+    [
+     "The test",
+     "In the 2025 civics test an officer asks up to 20 of the 128 official questions; you pass with 12 correct answers. Applicants who are 65 or older with 20 years as permanent residents study a shorter list."
+    ],
+    [
+     "Principles",
+     "The Constitution is the supreme law of the land. It begins with \"We the People\" (self-government), has 27 amendments, and the first ten are the Bill of Rights."
+    ],
+    [
+     "Three branches",
+     "Legislative (Congress: Senate and House), executive (the President, Vice President, Cabinet) and judicial (Supreme Court and federal courts). Checks and balances keep any branch from becoming too powerful."
+    ],
+    [
+     "Numbers",
+     "100 senators (2 per state, 6-year terms); 435 voting representatives (2-year terms, by population); the President serves 4-year terms, at most two (22nd Amendment); 9 Supreme Court justices serve for life."
+    ],
+    [
+     "Federalism",
+     "Powers not given to the federal government belong to the states or the people (10th Amendment). Only the federal government prints money and declares war; only states give driver's licenses and run schools."
+    ],
+    [
+     "Rights and duties",
+     "Everyone in the U.S. has freedom of speech, religion and assembly. Only citizens vote in federal elections, run for federal office and serve on juries. Paying taxes and registering for Selective Service (men 18–25) are required by law."
+    ]
+   ],
+   "mustKnow": [
+    "Supreme law: the Constitution; 27 amendments; first ten = Bill of Rights.",
+    "Congress = Senate (100, 6 years) + House (435, 2 years).",
+    "President: 4-year term, two terms maximum (22nd Amendment).",
+    "Supreme Court: 9 justices, life terms, 5 needed to decide a case.",
+    "10th Amendment: other powers belong to the states or the people.",
+    "Only citizens vote in federal elections and serve on juries."
+   ],
+   "haps": [
+    {
+     "f": "How many amendments does the Constitution have?",
+     "b": "Twenty-seven (27).",
+     "hot": true
+    },
+    {
+     "f": "How long is a senator's term? A representative's?",
+     "b": "Senator: 6 years. Representative: 2 years.",
+     "hot": true
+    },
+    {
+     "f": "Who becomes president if the president can no longer serve?",
+     "b": "The Vice President."
+    },
+    {
+     "f": "What does the President's Cabinet do?",
+     "b": "Advises the President."
+    },
+    {
+     "f": "Why does each state have two senators?",
+     "b": "Equal representation for small states (the Great Compromise)."
+    },
+    {
+     "f": "What is the purpose of the 10th Amendment?",
+     "b": "Powers not given to the federal government belong to the states or to the people."
+    }
+   ],
+   "id": "civics_government",
+   "kaynak": "USCIS 2025 Civics Test (Form M-1778), kamu malı",
+   "questions": [
+    {
+     "q": "What is the form of government of the United States?",
+     "o": [
+      "Republic",
+      "Constitutional monarchy",
+      "Direct democracy run by the states",
+      "Confederation of independent states",
+      "Parliamentary monarchy"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 1): Republic; Constitution-based federal republic; Representative democracy.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 1 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the supreme law of the land?",
+     "o": [
+      "The U.S. Constitution",
+      "The Declaration of Independence",
+      "The Bill of Rights",
+      "The Articles of Confederation",
+      "The Federalist Papers"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 2): (U.S.) Constitution. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 2 (Form M-1778), public domain"
+    },
+    {
+     "q": "Name one thing the U.S. Constitution does.",
+     "o": [
+      "Defines the powers of government",
+      "Declares war on Britain",
+      "Sets the federal income tax rate",
+      "Lists the 50 states and their capitals",
+      "Chooses the president"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 3): Forms the government; Defines powers of government; Defines the parts of government; Protects the rights of the people.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 3 (Form M-1778), public domain"
+    },
+    {
+     "q": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?",
+     "o": [
+      "Self-government (the people govern themselves)",
+      "The president speaks for the people",
+      "Only landowners can vote",
+      "The states rule over the people",
+      "The Supreme Court represents the people"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 4): Self-government; Popular sovereignty; Consent of the governed; People should govern themselves; (Example of) social contract.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 4 (Form M-1778), public domain"
+    },
+    {
+     "q": "How are changes made to the U.S. Constitution?",
+     "o": [
+      "Through amendments",
+      "By an order of the president",
+      "By a decision of the Supreme Court",
+      "By a vote of the state governors",
+      "By the Cabinet"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 5): Amendments; The amendment process.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 5 (Form M-1778), public domain"
+    },
+    {
+     "q": "What does the Bill of Rights protect?",
+     "o": [
+      "The basic rights of Americans",
+      "The powers of the president",
+      "The borders of the 13 colonies",
+      "The rights of the federal government over the states",
+      "The budget of Congress"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 6): (The basic) rights of Americans; (The basic) rights of people living in the United States.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 6 (Form M-1778), public domain"
+    },
+    {
+     "q": "How many amendments does the U.S. Constitution have?",
+     "o": [
+      "Twenty-seven (27)",
+      "Ten (10)",
+      "Thirteen (13)",
+      "Twenty-one (21)",
+      "Fifty (50)"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 7): Twenty-seven (27). This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 7 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why is the Declaration of Independence important?",
+     "o": [
+      "It says all people are created equal.",
+      "It created the three branches of government.",
+      "It ended the Civil War.",
+      "It gave women the right to vote.",
+      "It set up the Supreme Court."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 8): It says America is free from British control.; It says all people are created equal.; It identifies inherent rights.; It identifies individual freedoms..",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 8 (Form M-1778), public domain"
+    },
+    {
+     "q": "What founding document said the American colonies were free from Britain?",
+     "o": [
+      "The Declaration of Independence",
+      "The U.S. Constitution",
+      "The Bill of Rights",
+      "The Mayflower Compact",
+      "The Emancipation Proclamation"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 9): Declaration of Independence.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 9 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which pair names two important ideas from the Declaration of Independence and the U.S. Constitution?",
+     "o": [
+      "Liberty and equality",
+      "Monarchy and nobility",
+      "Taxation and tariffs",
+      "Slavery and segregation",
+      "Isolation and neutrality"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 10): Equality; Liberty; Social contract; Natural rights; Limited government; Self-government. Official wording: \"Name two important ideas from the Declaration of Independence and the U.S. Constitution.\"",
+     "l": 3,
+     "k": "USCIS 2025 Civics Test, question 10 (Form M-1778), public domain"
+    },
+    {
+     "q": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?",
+     "o": [
+      "The Declaration of Independence",
+      "The U.S. Constitution",
+      "The Bill of Rights",
+      "The Federalist Papers",
+      "The Gettysburg Address"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 11): Declaration of Independence.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 11 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the economic system of the United States?",
+     "o": [
+      "Capitalism (free market economy)",
+      "Communism",
+      "Feudalism",
+      "A planned state economy",
+      "Mercantilism"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 12): Capitalism; Free market economy. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 12 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the rule of law?",
+     "o": [
+      "No one is above the law.",
+      "The president can change any law.",
+      "Only citizens must obey the law.",
+      "Each state may ignore federal law.",
+      "Judges make laws for Congress."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 13): Everyone must follow the law.; Leaders must obey the law.; Government must obey the law.; No one is above the law..",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 13 (Form M-1778), public domain"
+    },
+    {
+     "q": "Many documents influenced the U.S. Constitution. Which of these is one of them?",
+     "o": [
+      "The Federalist Papers",
+      "The Gettysburg Address",
+      "The Emancipation Proclamation",
+      "The Monroe Doctrine",
+      "The Star-Spangled Banner"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 14): Declaration of Independence; Articles of Confederation; Federalist Papers; Anti-Federalist Papers; Virginia Declaration of Rights; Fundamental Orders of Connecticut; Mayflower Compact; Iroquois Great Law of Peace. Official wording: \"Many documents influenced the U.S. Constitution. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 14 (Form M-1778), public domain"
+    },
+    {
+     "q": "There are three branches of government. Why?",
+     "o": [
+      "So one part does not become too powerful",
+      "So the president can control Congress",
+      "Because there were three original states",
+      "To give each political party its own branch",
+      "Because the states asked for three governors"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 15): So one part does not become too powerful; Checks and balances; Separation of powers.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 15 (Form M-1778), public domain"
+    },
+    {
+     "q": "Name the three branches of government.",
+     "o": [
+      "Legislative, executive and judicial",
+      "Federal, state and local",
+      "Senate, House and Cabinet",
+      "President, Vice President and Speaker",
+      "Army, Navy and Air Force"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 16): Legislative, executive, and judicial; Congress, president, and the courts.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 16 (Form M-1778), public domain"
+    },
+    {
+     "q": "The President of the United States is in charge of which branch of government?",
+     "o": [
+      "The executive branch",
+      "The legislative branch",
+      "The judicial branch",
+      "The state branch",
+      "The military branch"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 17): Executive branch.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 17 (Form M-1778), public domain"
+    },
+    {
+     "q": "What part of the federal government writes laws?",
+     "o": [
+      "Congress (the legislative branch)",
+      "The Supreme Court",
+      "The President's Cabinet",
+      "The state governors",
+      "The Electoral College"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 18): (U.S.) Congress; (U.S. or national) legislature; Legislative branch.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 18 (Form M-1778), public domain"
+    },
+    {
+     "q": "What are the two parts of the U.S. Congress?",
+     "o": [
+      "The Senate and the House of Representatives",
+      "The Senate and the Supreme Court",
+      "The House and the Cabinet",
+      "The President and the Vice President",
+      "The Senate and the Electoral College"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 19): Senate and House (of Representatives).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 19 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which of these is a power of the U.S. Congress?",
+     "o": [
+      "Declares war",
+      "Vetoes bills",
+      "Appoints federal judges",
+      "Interprets the Constitution",
+      "Commands the military"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 20): Writes laws; Declares war; Makes the federal budget. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident). Official wording: \"Name one power of the U.S. Congress.\"",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 20 (Form M-1778), public domain"
+    },
+    {
+     "q": "How many U.S. senators are there?",
+     "o": [
+      "One hundred (100)",
+      "Fifty (50)",
+      "Four hundred thirty-five (435)",
+      "Two hundred (200)",
+      "Fifty-two (52)"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 21): One hundred (100).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 21 (Form M-1778), public domain"
+    },
+    {
+     "q": "How long is a term for a U.S. senator?",
+     "o": [
+      "Six (6) years",
+      "Two (2) years",
+      "Four (4) years",
+      "Eight (8) years",
+      "For life"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 22): Six (6) years.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 22 (Form M-1778), public domain"
+    },
+    {
+     "q": "How many voting members are in the House of Representatives?",
+     "o": [
+      "Four hundred thirty-five (435)",
+      "One hundred (100)",
+      "Fifty (50)",
+      "Five hundred thirty-eight (538)",
+      "Two hundred seventy (270)"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 24): Four hundred thirty-five (435).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 24 (Form M-1778), public domain"
+    },
+    {
+     "q": "How long is a term for a member of the House of Representatives?",
+     "o": [
+      "Two (2) years",
+      "Four (4) years",
+      "Six (6) years",
+      "One (1) year",
+      "Five (5) years"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 25): Two (2) years.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 25 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why do U.S. representatives serve shorter terms than U.S. senators?",
+     "o": [
+      "To more closely follow public opinion",
+      "Because they are younger than senators",
+      "Because the president chooses them",
+      "To save money on elections",
+      "Because the House has fewer members"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 26): To more closely follow public opinion.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 26 (Form M-1778), public domain"
+    },
+    {
+     "q": "How many senators does each state have?",
+     "o": [
+      "Two (2)",
+      "One (1)",
+      "Three (3)",
+      "It depends on the state's population",
+      "Four (4)"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 27): Two (2).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 27 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why does each state have two senators?",
+     "o": [
+      "Equal representation for small states (the Great Compromise)",
+      "Because there are two political parties",
+      "So each senator can represent half the state",
+      "Because the president needs two advisers per state",
+      "Because each state has two capitals"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 28): Equal representation (for small states); The Great Compromise (Connecticut Compromise).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 28 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the name of the Speaker of the House of Representatives now?",
+     "o": [
+      "Mike Johnson",
+      "Nancy Pelosi",
+      "Kevin McCarthy",
+      "Chuck Schumer",
+      "John Thune"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 30): Mike Johnson; Johnson; James Michael Johnson (birth name). This answer changes with elections and appointments; it is correct as of December 2026. Check uscis.gov/citizenship/testupdates before your interview. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 30 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who does a U.S. senator represent?",
+     "o": [
+      "The people of their state",
+      "The people of their congressional district",
+      "The president",
+      "Only the members of their party",
+      "All Americans equally"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 31): Citizens of their state; People of their state.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 31 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who elects U.S. senators?",
+     "o": [
+      "Citizens from their state",
+      "The state governor",
+      "The House of Representatives",
+      "The president",
+      "The Electoral College"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 32): Citizens from their state.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 32 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who does a member of the House of Representatives represent?",
+     "o": [
+      "The people in their congressional district",
+      "All the people of their state",
+      "Only the people who voted for them",
+      "The president",
+      "The state legislature"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 33): Citizens in their (congressional) district; Citizens in their district; People from their (congressional) district; People in their district.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 33 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who elects members of the House of Representatives?",
+     "o": [
+      "Citizens from their congressional district",
+      "The Senate",
+      "The state governor",
+      "The Supreme Court",
+      "The Electoral College"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 34): Citizens from their (congressional) district.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 34 (Form M-1778), public domain"
+    },
+    {
+     "q": "Some states have more representatives than other states. Why?",
+     "o": [
+      "Because of the state's population",
+      "Because of the state's land area",
+      "Because some states are older",
+      "Because the president decides",
+      "Because of the state's wealth"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 35): (Because of) the state’s population; (Because) they have more people; (Because) some states have more people.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 35 (Form M-1778), public domain"
+    },
+    {
+     "q": "The President of the United States is elected for how many years?",
+     "o": [
+      "Four (4) years",
+      "Two (2) years",
+      "Six (6) years",
+      "Eight (8) years",
+      "Five (5) years"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 36): Four (4) years. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 36 (Form M-1778), public domain"
+    },
+    {
+     "q": "The President of the United States can serve only two terms. Why?",
+     "o": [
+      "Because of the 22nd Amendment",
+      "Because of the 1st Amendment",
+      "Because the Supreme Court decided it in 1803",
+      "Because of the Bill of Rights",
+      "Because the Electoral College requires it"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 37): (Because of) the 22nd Amendment; To keep the president from becoming too powerful.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 37 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the name of the President of the United States now?",
+     "o": [
+      "Donald J. Trump",
+      "Joe Biden",
+      "JD Vance",
+      "Barack Obama",
+      "Mike Johnson"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 38): Donald J. Trump; Donald Trump; Trump. This answer changes with elections and appointments; it is correct as of December 2026. Check uscis.gov/citizenship/testupdates before your interview. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 38 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the name of the Vice President of the United States now?",
+     "o": [
+      "JD Vance",
+      "Kamala Harris",
+      "Mike Pence",
+      "Marco Rubio",
+      "Mike Johnson"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 39): JD Vance; Vance. This answer changes with elections and appointments; it is correct as of December 2026. Check uscis.gov/citizenship/testupdates before your interview. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 39 (Form M-1778), public domain"
+    },
+    {
+     "q": "If the president can no longer serve, who becomes president?",
+     "o": [
+      "The Vice President",
+      "The Speaker of the House",
+      "The Chief Justice",
+      "The Secretary of State",
+      "The oldest senator"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 40): The Vice President (of the United States).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 40 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which of these is a power of the president?",
+     "o": [
+      "Vetoes bills",
+      "Writes laws",
+      "Declares war",
+      "Decides if a law is constitutional",
+      "Prints paper money"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 41): Signs bills into law; Vetoes bills; Enforces laws; Commander in Chief (of the military); Chief diplomat; Appoints federal judges. Official wording: \"Name one power of the president.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 41 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who is Commander in Chief of the U.S. military?",
+     "o": [
+      "The President",
+      "The Vice President",
+      "The Secretary of Defense",
+      "The Speaker of the House",
+      "The Chief Justice"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 42): The President (of the United States).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 42 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who signs bills to become laws?",
+     "o": [
+      "The President",
+      "The Chief Justice",
+      "The Speaker of the House",
+      "The Vice President",
+      "The Secretary of State"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 43): The President (of the United States).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 43 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who vetoes bills?",
+     "o": [
+      "The President",
+      "The Supreme Court",
+      "The Vice President",
+      "The Speaker of the House",
+      "The Senate majority leader"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 44): The President (of the United States). This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 44 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who appoints federal judges?",
+     "o": [
+      "The President",
+      "The Senate majority leader",
+      "The Chief Justice",
+      "The state governors",
+      "The Speaker of the House"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 45): The President (of the United States).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 45 (Form M-1778), public domain"
+    },
+    {
+     "q": "The executive branch has many parts. Which of these is one of them?",
+     "o": [
+      "The Cabinet",
+      "The Senate",
+      "The Supreme Court",
+      "The House of Representatives",
+      "The state legislatures"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 46): President (of the United States); Cabinet; Federal departments and agencies. Official wording: \"The executive branch has many parts. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 46 (Form M-1778), public domain"
+    },
+    {
+     "q": "What does the President’s Cabinet do?",
+     "o": [
+      "Advises the President",
+      "Writes federal laws",
+      "Decides court cases",
+      "Elects the President",
+      "Approves treaties"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 47): Advises the President (of the United States).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 47 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which pair names two Cabinet-level positions?",
+     "o": [
+      "Secretary of State and Attorney General",
+      "Speaker of the House and Chief Justice",
+      "Senate majority leader and Speaker of the House",
+      "Chief Justice and Governor",
+      "Mayor of Washington, D.C. and Secretary of State"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 48): Attorney General; Secretary of Agriculture; Secretary of Commerce; Secretary of Education; Secretary of Energy; Secretary of Health and Human Services; Secretary of Homeland Security; Secretary of Housing and Urban Development; Secretary of the Interior; Secretary of Labor; Secretary of State; Secretary of Transportation; Secretary of the Treasury; Secretary of Veterans Affairs; Secretary of War (Defense); Vice-President; Administrator of the Environmental Protection Agency; Administrator of the Small Business Administration; Director of the Central Intelligence Agency; Director of the Office of Management and Budget; Director of National Intelligence; United States Trade Representative. Official wording: \"What are two Cabinet-level positions?\"",
+     "l": 3,
+     "k": "USCIS 2025 Civics Test, question 48 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why is the Electoral College important?",
+     "o": [
+      "It decides who is elected president.",
+      "It chooses the Supreme Court justices.",
+      "It writes the federal budget.",
+      "It decides how many senators each state has.",
+      "It approves amendments to the Constitution."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 49): It decides who is elected president.; It provides a compromise between the popular election of the president and congressional selection..",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 49 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is one part of the judicial branch?",
+     "o": [
+      "The Supreme Court",
+      "The Senate",
+      "The Cabinet",
+      "The Electoral College",
+      "The House of Representatives"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 50): Supreme Court; Federal Courts.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 50 (Form M-1778), public domain"
+    },
+    {
+     "q": "What does the judicial branch do?",
+     "o": [
+      "Decides if a law goes against the Constitution",
+      "Writes the federal budget",
+      "Signs bills into law",
+      "Commands the military",
+      "Elects senators"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 51): Reviews laws; Explains laws; Resolves disputes (disagreements) about the law; Decides if a law goes against the (U.S.) Constitution.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 51 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the highest court in the United States?",
+     "o": [
+      "The Supreme Court",
+      "The Court of Appeals",
+      "The Senate",
+      "The Federal District Court",
+      "The State Supreme Court of New York"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 52): Supreme Court. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 52 (Form M-1778), public domain"
+    },
+    {
+     "q": "How many seats are on the Supreme Court?",
+     "o": [
+      "Nine (9)",
+      "Seven (7)",
+      "Eleven (11)",
+      "Twelve (12)",
+      "Five (5)"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 53): Nine (9).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 53 (Form M-1778), public domain"
+    },
+    {
+     "q": "How many Supreme Court justices are usually needed to decide a case?",
+     "o": [
+      "Five (5)",
+      "Nine (9)",
+      "Three (3)",
+      "Six (6)",
+      "Seven (7)"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 54): Five (5).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 54 (Form M-1778), public domain"
+    },
+    {
+     "q": "How long do Supreme Court justices serve?",
+     "o": [
+      "For life (until retirement)",
+      "Four years",
+      "Six years",
+      "Ten years",
+      "Until the next president is elected"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 55): (For) life; Lifetime appointment; (Until) retirement.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 55 (Form M-1778), public domain"
+    },
+    {
+     "q": "Supreme Court justices serve for life. Why?",
+     "o": [
+      "To be independent of politics",
+      "To save the cost of new elections",
+      "Because the Constitution sets no age limit for voters",
+      "So the president can control the court",
+      "Because there are only nine justices"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 56): To be independent (of politics); To limit outside (political) influence.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 56 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who is the Chief Justice of the United States now?",
+     "o": [
+      "John Roberts",
+      "Clarence Thomas",
+      "Samuel Alito",
+      "Sonia Sotomayor",
+      "Ruth Bader Ginsburg"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 57): John Roberts; John G. Roberts, Jr.; Roberts. This answer changes with elections and appointments; it is correct as of December 2026. Check uscis.gov/citizenship/testupdates before your interview.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 57 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which power belongs only to the federal government?",
+     "o": [
+      "Print paper money",
+      "Give a driver's license",
+      "Provide schooling and education",
+      "Approve zoning and land use",
+      "Run local fire departments"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 58): Print paper money; Mint coins; Declare war; Create an army; Make treaties; Set foreign policy. Official wording: \"Name one power that is only for the federal government.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 58 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which power belongs only to the states?",
+     "o": [
+      "Give a driver's license",
+      "Print paper money",
+      "Declare war",
+      "Make treaties",
+      "Mint coins"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 59): Provide schooling and education; Provide protection (police); Provide safety (fire departments); Give a driver’s license; Approve zoning and land use. Official wording: \"Name one power that is only for the states.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 59 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the purpose of the 10th Amendment?",
+     "o": [
+      "Powers not given to the federal government belong to the states or to the people.",
+      "It gives women the right to vote.",
+      "It sets a two-term limit for the president.",
+      "It abolishes slavery.",
+      "It creates the income tax."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 60): (It states that the) powers not given to the federal government belong to the states or to the people..",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 60 (Form M-1778), public domain"
+    },
+    {
+     "q": "There are four amendments to the U.S. Constitution about who can vote. Which of these describes one of them?",
+     "o": [
+      "Citizens eighteen (18) and older can vote.",
+      "Only property owners can vote.",
+      "Citizens must pay a poll tax to vote.",
+      "Only men can vote in federal elections.",
+      "Citizens must pass a reading test to vote."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 63): Citizens eighteen (18) and older (can vote).; You don’t have to pay (a poll tax) to vote.; Any citizen can vote. (Women and men can vote.); A male citizen of any race (can vote).. Official wording: \"There are four amendments to the U.S. Constitution about who can vote. Describe one of them.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 63 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?",
+     "o": [
+      "U.S. citizens",
+      "All permanent residents",
+      "Anyone who pays taxes",
+      "Anyone over 18 living in the United States",
+      "Only people born in the United States"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 64): Citizens; Citizens of the United States; U.S. citizens.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 64 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which option names three rights of everyone living in the United States?",
+     "o": [
+      "Freedom of speech, freedom of religion and freedom of assembly",
+      "The right to vote, the right to a passport and the right to a pension",
+      "Freedom of speech, the right to vote and the right to run for federal office",
+      "The right to free housing, a job and a car",
+      "The right to serve on a jury, vote and hold a passport"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 65): Freedom of expression; Freedom of speech; Freedom of assembly; Freedom to petition the government; Freedom of religion; The right to bear arms. Official wording: \"What are three rights of everyone living in the United States?\"",
+     "l": 3,
+     "k": "USCIS 2025 Civics Test, question 65 (Form M-1778), public domain"
+    },
+    {
+     "q": "What do we show loyalty to when we say the Pledge of Allegiance?",
+     "o": [
+      "The United States (the flag)",
+      "The President",
+      "The state governor",
+      "Congress",
+      "The Constitution's authors"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 66): The United States; The flag. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 66 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which pair names two promises new citizens make in the Oath of Allegiance?",
+     "o": [
+      "Obey the laws of the United States and defend the Constitution",
+      "Vote in every election and join a political party",
+      "Live in the same state for ten years and own property",
+      "Speak only English and pay state taxes twice",
+      "Serve on the city council and learn the national anthem"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 67): Give up loyalty to other countries; Defend the (U.S.) Constitution; Obey the laws of the United States; Serve in the military (if needed); Serve (help, do important work for) the nation (if needed); Be loyal to the United States. Official wording: \"Name two promises that new citizens make in the Oath of Allegiance.\"",
+     "l": 3,
+     "k": "USCIS 2025 Civics Test, question 67 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which of these is one way people can become United States citizens?",
+     "o": [
+      "Naturalize",
+      "Buy property in the United States",
+      "Live in the United States for one year",
+      "Marry a person from another country",
+      "Pay federal taxes for two years"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 68): Be born in the United States, under the conditions set by the 14th Amendment; Naturalize; Derive citizenship (under conditions set by Congress). Official wording: \"How can people become United States citizens?\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 68 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which pair gives two examples of civic participation in the United States?",
+     "o": [
+      "Vote and join a community group",
+      "Pay a speeding ticket and renew a passport",
+      "Buy a house and open a bank account",
+      "Watch the news and travel abroad",
+      "Change jobs and move to another state"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 69): Vote; Run for office; Join a political party; Help with a campaign; Join a civic group; Join a community group; Give an elected official your opinion (on an issue); Contact elected officials; Support or oppose an issue or policy; Write to a newspaper. Official wording: \"What are two examples of civic participation in the United States?\"",
+     "l": 3,
+     "k": "USCIS 2025 Civics Test, question 69 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is one way Americans can serve their country?",
+     "o": [
+      "Serve in the military",
+      "Travel abroad",
+      "Buy American products only",
+      "Own a business",
+      "Learn a second language"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 70): Vote; Pay taxes; Obey the law; Serve in the military; Run for office; Work for local, state, or federal government.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 70 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why is it important to pay federal taxes?",
+     "o": [
+      "It is required by law.",
+      "It is optional for citizens.",
+      "It pays for state governors only.",
+      "It is required only for people born abroad.",
+      "It decides who can vote."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 71): Required by law; All people pay to fund the federal government; Required by the (U.S.) Constitution (16th Amendment); Civic duty.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 71 (Form M-1778), public domain"
+    },
+    {
+     "q": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.",
+     "o": [
+      "It is required by law.",
+      "It is how men become citizens.",
+      "It lets men vote at 18.",
+      "It replaces paying federal taxes.",
+      "It is needed to get a driver's license."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 72): Required by law; Civic duty; Makes the draft fair, if needed.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 72 (Form M-1778), public domain"
+    }
+   ]
+  },
+  {
+   "title": "American History, symbols and holidays",
+   "minutes": 8,
+   "summary": [
+    [
+     "Colonial period",
+     "American Indians lived in America before the Europeans. Colonists came for freedom, religious liberty and economic opportunity; Africans were taken and sold as slaves."
+    ],
+    [
+     "Independence",
+     "High taxes and taxation without representation led to the American Revolution. Thomas Jefferson wrote the Declaration of Independence, adopted on July 4, 1776."
+    ],
+    [
+     "The Constitution",
+     "Written in 1787; the Federalist Papers (Madison, Hamilton, Jay as \"Publius\") supported its passage. Washington was the first president."
+    ],
+    [
+     "The 1800s",
+     "Louisiana bought from France in 1803; the War of 1812, Mexican-American War, Civil War and Spanish-American War. Lincoln led the Union, issued the Emancipation Proclamation and delivered the Gettysburg Address. The Civil War ended slavery."
+    ],
+    [
+     "The 1900s and after",
+     "World War I, the Great Depression (from the 1929 crash), World War II under Franklin Roosevelt, the Cold War against the Soviet Union, Korea and Vietnam to stop communism, the civil rights movement (Martin Luther King, Jr.), the Gulf War, and the September 11, 2001 attacks."
+    ],
+    [
+     "Symbols and holidays",
+     "13 stripes for the original colonies, 50 stars for the states; the national anthem is \"The Star-Spangled Banner\"; \"E Pluribus Unum\" means \"Out of many, one\". Memorial Day honors those who died in military service; Veterans Day honors all who served."
+    ]
+   ],
+   "mustKnow": [
+    "Declaration of Independence: Jefferson, July 4, 1776.",
+    "Constitution written in 1787; Federalist Papers supported it.",
+    "Louisiana Territory bought from France in 1803.",
+    "Civil War: North vs South; ended slavery; Lincoln.",
+    "19th Amendment (1920): women vote; 15th (1870): men of any race.",
+    "Flag: 13 stripes (colonies), 50 stars (states)."
+   ],
+   "haps": [
+    {
+     "f": "When was the Declaration of Independence adopted?",
+     "b": "July 4, 1776.",
+     "hot": true
+    },
+    {
+     "f": "What territory did the U.S. buy from France in 1803?",
+     "b": "The Louisiana Territory.",
+     "hot": true
+    },
+    {
+     "f": "What did the Emancipation Proclamation do?",
+     "b": "Freed the slaves in the Confederate states."
+    },
+    {
+     "f": "When did all women get the right to vote?",
+     "b": "1920, with the 19th Amendment."
+    },
+    {
+     "f": "Who was president during the Great Depression and World War II?",
+     "b": "Franklin Roosevelt."
+    },
+    {
+     "f": "What does \"E Pluribus Unum\" mean?",
+     "b": "Out of many, one."
+    }
+   ],
+   "id": "civics_history",
+   "kaynak": "USCIS 2025 Civics Test (Form M-1778), kamu malı",
+   "questions": [
+    {
+     "q": "The colonists came to America for many reasons. Which of these is one?",
+     "o": [
+      "Religious freedom",
+      "To fight in the Civil War",
+      "To escape the Great Depression",
+      "To build the railroads in the West",
+      "To join the United Nations"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 73): Freedom; Political liberty; Religious freedom; Economic opportunity; Escape persecution. Official wording: \"The colonists came to America for many reasons. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 73 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who lived in America before the Europeans arrived?",
+     "o": [
+      "American Indians (Native Americans)",
+      "The Spanish",
+      "The French",
+      "The Dutch",
+      "The British"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 74): American Indians; Native Americans. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 74 (Form M-1778), public domain"
+    },
+    {
+     "q": "What group of people was taken and sold as slaves?",
+     "o": [
+      "Africans (people from Africa)",
+      "Native Americans",
+      "The Irish",
+      "The Chinese",
+      "The Germans"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 75): Africans; People from Africa.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 75 (Form M-1778), public domain"
+    },
+    {
+     "q": "What war did the Americans fight to win independence from Britain?",
+     "o": [
+      "The American Revolution (Revolutionary War)",
+      "The Civil War",
+      "The War of 1812",
+      "The French and Indian War",
+      "The Mexican-American War"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 76): American Revolution; The (American) Revolutionary War; War for (American) Independence.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 76 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which of these is one reason why the Americans declared independence from Britain?",
+     "o": [
+      "Taxation without representation",
+      "The attack on Pearl Harbor",
+      "The Louisiana Purchase",
+      "The end of slavery",
+      "The Great Depression"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 77): High taxes; Taxation without representation; British soldiers stayed in Americans’ houses (boarding, quartering); They did not have self-government; Boston Massacre; Boston Tea Party (Tea Act); Stamp Act; Sugar Act; Townshend Acts; Intolerable (Coercive) Acts. Official wording: \"Name one reason why the Americans declared independence from Britain.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 77 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who wrote the Declaration of Independence?",
+     "o": [
+      "Thomas Jefferson",
+      "George Washington",
+      "Abraham Lincoln",
+      "Benjamin Franklin",
+      "James Madison"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 78): (Thomas) Jefferson. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 78 (Form M-1778), public domain"
+    },
+    {
+     "q": "When was the Declaration of Independence adopted?",
+     "o": [
+      "July 4, 1776",
+      "September 17, 1787",
+      "July 4, 1789",
+      "December 15, 1791",
+      "April 19, 1775"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 79): July 4, 1776.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 79 (Form M-1778), public domain"
+    },
+    {
+     "q": "The American Revolution had many important events. Which of these is one?",
+     "o": [
+      "The Battle of Yorktown",
+      "The Battle of Gettysburg",
+      "The attack on Pearl Harbor",
+      "The Battle of Fort Sumter",
+      "Sherman's March"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 80): (Battle of) Bunker Hill; Declaration of Independence; Washington Crossing the Delaware (Battle of Trenton); (Battle of) Saratoga; Valley Forge (Encampment); (Battle of) Yorktown (British surrender at Yorktown). Official wording: \"The American Revolution had many important events. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 80 (Form M-1778), public domain"
+    },
+    {
+     "q": "There were 13 original states. Which of these was one of them?",
+     "o": [
+      "Virginia",
+      "Florida",
+      "Texas",
+      "California",
+      "Ohio"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 81): New Hampshire; Massachusetts; Rhode Island; Connecticut; New York; New Jersey; Pennsylvania; Delaware; Maryland; Virginia; North Carolina; South Carolina; Georgia. Official wording: \"There were 13 original states. Name five.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 81 (Form M-1778), public domain"
+    },
+    {
+     "q": "What founding document was written in 1787?",
+     "o": [
+      "The U.S. Constitution",
+      "The Declaration of Independence",
+      "The Bill of Rights",
+      "The Emancipation Proclamation",
+      "The Articles of Confederation"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 82): (U.S.) Constitution.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 82 (Form M-1778), public domain"
+    },
+    {
+     "q": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
+     "o": [
+      "James Madison",
+      "George Washington",
+      "Thomas Jefferson",
+      "Benjamin Franklin",
+      "John Adams"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 83): (James) Madison; (Alexander) Hamilton; (John) Jay; Publius.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 83 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why were the Federalist Papers important?",
+     "o": [
+      "They supported passing the U.S. Constitution.",
+      "They declared independence from Britain.",
+      "They ended slavery.",
+      "They created the Bill of Rights as law.",
+      "They started the Civil War."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 84): They helped people understand the (U.S.) Constitution.; They supported passing the (U.S.) Constitution..",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 84 (Form M-1778), public domain"
+    },
+    {
+     "q": "Benjamin Franklin is famous for many things. Which of these is one?",
+     "o": [
+      "First Postmaster General of the United States",
+      "First president of the United States",
+      "Writer of the Federalist Papers' first essay",
+      "President during the War of 1812",
+      "Leader of the Union Army"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 85): Founded the first free public libraries; First Postmaster General of the United States; Helped write the Declaration of Independence; Inventor; U.S. diplomat. Official wording: \"Benjamin Franklin is famous for many things. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 85 (Form M-1778), public domain"
+    },
+    {
+     "q": "George Washington is famous for many things. Which of these is one?",
+     "o": [
+      "First president of the United States",
+      "Writer of the Declaration of Independence",
+      "President during the Civil War",
+      "First Secretary of the Treasury",
+      "Inventor of the light bulb"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 86): “Father of Our Country”; First president of the United States; General of the Continental Army; President of the Constitutional Convention. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident). Official wording: \"George Washington is famous for many things. Name one.\"",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 86 (Form M-1778), public domain"
+    },
+    {
+     "q": "Thomas Jefferson is famous for many things. Which of these is one?",
+     "o": [
+      "Third president of the United States",
+      "First president of the United States",
+      "First Secretary of the Treasury",
+      "Leader of the Union during the Civil War",
+      "General of the Continental Army"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 87): Writer of the Declaration of Independence; Third president of the United States; Doubled the size of the United States (Louisiana Purchase); First Secretary of State; Founded the University of Virginia; Writer of the Virginia Statute on Religious Freedom. Official wording: \"Thomas Jefferson is famous for many things. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 87 (Form M-1778), public domain"
+    },
+    {
+     "q": "James Madison is famous for many things. Which of these is one?",
+     "o": [
+      "\"Father of the Constitution\"",
+      "\"Father of Our Country\"",
+      "First Postmaster General",
+      "16th president of the United States",
+      "General during World War II"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 88): “Father of the Constitution”; Fourth president of the United States; President during the War of 1812; One of the writers of the Federalist Papers. Official wording: \"James Madison is famous for many things. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 88 (Form M-1778), public domain"
+    },
+    {
+     "q": "Alexander Hamilton is famous for many things. Which of these is one?",
+     "o": [
+      "First Secretary of the Treasury",
+      "Third president of the United States",
+      "Writer of the Declaration of Independence",
+      "First Postmaster General",
+      "President during the War of 1812"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 89): First Secretary of the Treasury; One of the writers of the Federalist Papers; Helped establish the First Bank of the United States; Aide to General George Washington; Member of the Continental Congress. Official wording: \"Alexander Hamilton is famous for many things. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 89 (Form M-1778), public domain"
+    },
+    {
+     "q": "What territory did the United States buy from France in 1803?",
+     "o": [
+      "The Louisiana Territory",
+      "Alaska",
+      "Florida",
+      "Texas",
+      "Oregon Territory"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 90): Louisiana Territory; Louisiana.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 90 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which war did the United States fight in the 1800s?",
+     "o": [
+      "The War of 1812",
+      "World War I",
+      "The Korean War",
+      "The American Revolution",
+      "The Vietnam War"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 91): War of 1812; Mexican-American War; Civil War; Spanish-American War. Official wording: \"Name one war fought by the United States in the 1800s.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 91 (Form M-1778), public domain"
+    },
+    {
+     "q": "Name the U.S. war between the North and the South.",
+     "o": [
+      "The Civil War",
+      "The Revolutionary War",
+      "The War of 1812",
+      "The Mexican-American War",
+      "The Spanish-American War"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 92): The Civil War.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 92 (Form M-1778), public domain"
+    },
+    {
+     "q": "The Civil War had many important events. Which of these is one?",
+     "o": [
+      "The Battle of Gettysburg",
+      "The Battle of Bunker Hill",
+      "The Boston Tea Party",
+      "The Battle of Yorktown",
+      "Pearl Harbor"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 93): (Battle of) Fort Sumter; Emancipation Proclamation; (Battle of) Vicksburg; (Battle of) Gettysburg; Sherman’s March; (Surrender at) Appomattox; (Battle of) Antietam/Sharpsburg; Lincoln was assassinated.. Official wording: \"The Civil War had many important events. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 93 (Form M-1778), public domain"
+    },
+    {
+     "q": "Abraham Lincoln is famous for many things. Which of these is one?",
+     "o": [
+      "Delivered the Gettysburg Address",
+      "Wrote the Declaration of Independence",
+      "Bought Louisiana from France",
+      "Was the first president",
+      "Led the country in World War II"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 94): Freed the slaves (Emancipation Proclamation); Saved (or preserved) the Union; Led the United States during the Civil War; 16th president of the United States; Delivered the Gettysburg Address. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident). Official wording: \"Abraham Lincoln is famous for many things. Name one.\"",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 94 (Form M-1778), public domain"
+    },
+    {
+     "q": "What did the Emancipation Proclamation do?",
+     "o": [
+      "Freed slaves in the Confederate states",
+      "Gave women the right to vote",
+      "Ended the Revolutionary War",
+      "Created the Bill of Rights",
+      "Bought the Louisiana Territory"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 95): Freed the slaves; Freed slaves in the Confederacy; Freed slaves in the Confederate states; Freed slaves in most Southern states.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 95 (Form M-1778), public domain"
+    },
+    {
+     "q": "What U.S. war ended slavery?",
+     "o": [
+      "The Civil War",
+      "The Revolutionary War",
+      "The War of 1812",
+      "World War I",
+      "The Spanish-American War"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 96): The Civil War.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 96 (Form M-1778), public domain"
+    },
+    {
+     "q": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?",
+     "o": [
+      "The 14th Amendment",
+      "The 1st Amendment",
+      "The 10th Amendment",
+      "The 19th Amendment",
+      "The 22nd Amendment"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 97): 14th Amendment.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 97 (Form M-1778), public domain"
+    },
+    {
+     "q": "When did all men get the right to vote?",
+     "o": [
+      "With the 15th Amendment (1870)",
+      "With the 19th Amendment (1920)",
+      "In 1776",
+      "With the 26th Amendment (1971)",
+      "In 1787"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 98): After the Civil War; During Reconstruction; (With the) 15th Amendment; 1870.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 98 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which of these was a leader of the women's rights movement in the 1800s?",
+     "o": [
+      "Susan B. Anthony",
+      "Martha Washington",
+      "Eleanor Roosevelt",
+      "Rosa Parks",
+      "Betsy Ross"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 99): Susan B. Anthony; Elizabeth Cady Stanton; Sojourner Truth; Harriet Tubman; Lucretia Mott; Lucy Stone. Official wording: \"Name one leader of the women’s rights movement in the 1800s.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 99 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which war did the United States fight in the 1900s?",
+     "o": [
+      "World War II",
+      "The Civil War",
+      "The War of 1812",
+      "The Mexican-American War",
+      "The American Revolution"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 100): World War I; World War II; Korean War; Vietnam War; (Persian) Gulf War. Official wording: \"Name one war fought by the United States in the 1900s.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 100 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why did the United States enter World War I?",
+     "o": [
+      "Because Germany attacked U.S. civilian ships",
+      "Because Japan attacked Pearl Harbor",
+      "To stop the spread of communism",
+      "To force Iraq out of Kuwait",
+      "Because Britain attacked U.S. ships"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 101): Because Germany attacked U.S. (civilian) ships; To support the Allied Powers (England, France, Italy, and Russia); To oppose the Central Powers (Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 101 (Form M-1778), public domain"
+    },
+    {
+     "q": "When did all women get the right to vote?",
+     "o": [
+      "1920 (with the 19th Amendment)",
+      "1870 (with the 15th Amendment)",
+      "1776",
+      "1865",
+      "1971"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 102): 1920; After World War I; (With the) 19th Amendment.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 102 (Form M-1778), public domain"
+    },
+    {
+     "q": "What was the Great Depression?",
+     "o": [
+      "The longest economic recession in modern history",
+      "A war between the North and the South",
+      "A long drought in California",
+      "The fall of the Soviet Union",
+      "A period of rapid economic growth"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 103): Longest economic recession in modern history.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 103 (Form M-1778), public domain"
+    },
+    {
+     "q": "When did the Great Depression start?",
+     "o": [
+      "With the stock market crash of 1929",
+      "With the attack on Pearl Harbor in 1941",
+      "With the end of World War I in 1918",
+      "With the Louisiana Purchase in 1803",
+      "With the oil crisis of 1973"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 104): The Great Crash (1929); Stock market crash of 1929.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 104 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who was president during the Great Depression and World War II?",
+     "o": [
+      "Franklin Roosevelt",
+      "Theodore Roosevelt",
+      "Woodrow Wilson",
+      "Dwight Eisenhower",
+      "Herbert Hoover"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 105): (Franklin) Roosevelt.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 105 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why did the United States enter World War II?",
+     "o": [
+      "Japan attacked Pearl Harbor.",
+      "Germany sank U.S. civilian ships in 1917.",
+      "To stop the spread of communism",
+      "To force Iraq out of Kuwait",
+      "Mexico attacked Texas."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 106): (Bombing of) Pearl Harbor; Japanese attacked Pearl Harbor; To support the Allied Powers (England, France, and Russia); To oppose the Axis Powers (Germany, Italy, and Japan).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 106 (Form M-1778), public domain"
+    },
+    {
+     "q": "Dwight Eisenhower is famous for many things. Which of these is one?",
+     "o": [
+      "General during World War II",
+      "President during the Great Depression",
+      "Writer of the Federalist Papers",
+      "First Secretary of State",
+      "Leader of the civil rights movement"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 107): General during World War II; President at the end of (during) the Korean War; 34th president of the United States; Signed the Federal-Aid Highway Act of 1956 (Created the Interstate System). Official wording: \"Dwight Eisenhower is famous for many things. Name one.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 107 (Form M-1778), public domain"
+    },
+    {
+     "q": "Who was the United States’ main rival during the Cold War?",
+     "o": [
+      "The Soviet Union (USSR)",
+      "Germany",
+      "Japan",
+      "Mexico",
+      "Great Britain"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 108): Soviet Union; USSR; Russia.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 108 (Form M-1778), public domain"
+    },
+    {
+     "q": "During the Cold War, what was one main concern of the United States?",
+     "o": [
+      "Communism",
+      "The Great Depression",
+      "Slavery",
+      "British taxes",
+      "The Louisiana Purchase"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 109): Communism; Nuclear war.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 109 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why did the United States enter the Korean War?",
+     "o": [
+      "To stop the spread of communism",
+      "Because Japan attacked Pearl Harbor",
+      "To force Iraq out of Kuwait",
+      "Because Germany attacked U.S. ships",
+      "To win independence from Britain"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 110): To stop the spread of communism.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 110 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why did the United States enter the Vietnam War?",
+     "o": [
+      "To stop the spread of communism",
+      "To force Iraq out of Kuwait",
+      "Because Japan attacked Pearl Harbor",
+      "To support the Central Powers",
+      "To buy new territory from France"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 111): To stop the spread of communism.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 111 (Form M-1778), public domain"
+    },
+    {
+     "q": "What did the civil rights movement do?",
+     "o": [
+      "Fought to end racial discrimination",
+      "Fought for independence from Britain",
+      "Fought to give the states more power",
+      "Fought to end the Great Depression",
+      "Fought to lower federal taxes"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 112): Fought to end racial discrimination.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 112 (Form M-1778), public domain"
+    },
+    {
+     "q": "Martin Luther King, Jr. is famous for many things. Which of these is one?",
+     "o": [
+      "Fought for civil rights",
+      "Wrote the Declaration of Independence",
+      "Was the first president of the United States",
+      "Founded the first free public libraries",
+      "Led the Union Army in the Civil War"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 113): Fought for civil rights; Worked for equality for all Americans; Worked to ensure that people would “not be judged by the color of their skin, but by the content of their character”. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident). Official wording: \"Martin Luther King, Jr. is famous for many things. Name one.\"",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 113 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why did the United States enter the Persian Gulf War?",
+     "o": [
+      "To force the Iraqi military from Kuwait",
+      "To stop the spread of communism in Korea",
+      "Because Japan attacked Pearl Harbor",
+      "To support the Allied Powers in Europe",
+      "Because Germany attacked U.S. ships"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 114): To force the Iraqi military from Kuwait.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 114 (Form M-1778), public domain"
+    },
+    {
+     "q": "What major event happened on September 11, 2001 in the United States?",
+     "o": [
+      "Terrorists attacked the United States.",
+      "The stock market crashed.",
+      "The Civil War began.",
+      "Japan attacked Pearl Harbor.",
+      "Women got the right to vote."
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 115): Terrorists attacked the United States; Terrorists took over two planes and crashed them into the World Trade Center in New York City; Terrorists took over a plane and crashed into the Pentagon in Arlington, Virginia; Terrorists took over a plane originally aimed at Washington, D.C., and crashed in a field in Pennsylvania. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 115 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which was a U.S. military conflict after the September 11, 2001 attacks?",
+     "o": [
+      "The war in Afghanistan",
+      "The Korean War",
+      "The Vietnam War",
+      "World War II",
+      "The Spanish-American War"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 116): (Global) War on Terror; War in Afghanistan; War in Iraq. Official wording: \"Name one U.S. military conflict after the September 11, 2001 attacks.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 116 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which of these is an American Indian tribe in the United States?",
+     "o": [
+      "Cherokee",
+      "Aztec",
+      "Inca",
+      "Maya",
+      "Maori"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 117): Apache; Blackfeet; Cayuga; Cherokee; Cheyenne; Chippewa; Choctaw; Creek; Crow; Hopi; Huron; Inupiat; Lakota; Mohawk; Mohegan; Navajo; Oneida; Onondaga; Pueblo; Seminole; Seneca; Shawnee; Sioux; Teton; Tuscarora. Official wording: \"Name one American Indian tribe in the United States.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 117 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which of these is an example of an American innovation?",
+     "o": [
+      "The airplane",
+      "The printing press",
+      "Gunpowder",
+      "The compass",
+      "Paper"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 118): Light bulb; Automobile (cars, internal combustion engine); Skyscrapers; Airplane; Assembly line; Landing on the moon; Integrated circuit (IC). Official wording: \"Name one example of an American innovation.\"",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 118 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the capital of the United States?",
+     "o": [
+      "Washington, D.C.",
+      "New York City",
+      "Philadelphia",
+      "Boston",
+      "Los Angeles"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 119): Washington, D.C..",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 119 (Form M-1778), public domain"
+    },
+    {
+     "q": "Where is the Statue of Liberty?",
+     "o": [
+      "New York Harbor (Liberty Island)",
+      "Washington, D.C.",
+      "Boston Harbor",
+      "Philadelphia",
+      "San Francisco Bay"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 120): New York (Harbor); Liberty Island.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 120 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why does the flag have 13 stripes?",
+     "o": [
+      "Because there were 13 original colonies",
+      "Because there were 13 presidents before the Civil War",
+      "Because there are 13 amendments in the Bill of Rights",
+      "Because 13 states fought in the Civil War",
+      "Because the Constitution has 13 articles"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 121): (Because there were) 13 original colonies; (Because the stripes) represent the original colonies. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident).",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 121 (Form M-1778), public domain"
+    },
+    {
+     "q": "Why does the flag have 50 stars?",
+     "o": [
+      "One star for each state",
+      "One star for each president",
+      "One star for each amendment",
+      "One star for each original colony",
+      "One star for each war the country has fought"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 122): (Because there is) one star for each state; (Because) each star represents a state; (Because there are) 50 states.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 122 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is the name of the national anthem?",
+     "o": [
+      "The Star-Spangled Banner",
+      "America the Beautiful",
+      "God Bless America",
+      "My Country, 'Tis of Thee",
+      "Yankee Doodle"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 123): The Star-Spangled Banner.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 123 (Form M-1778), public domain"
+    },
+    {
+     "q": "The Nation’s first motto was “E Pluribus Unum.” What does that mean?",
+     "o": [
+      "Out of many, one",
+      "In God we trust",
+      "Liberty and justice for all",
+      "Government by the people",
+      "United we stand"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 124): Out of many, one; We all become one.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 124 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is Independence Day?",
+     "o": [
+      "A holiday to celebrate U.S. independence from Britain",
+      "A holiday to honor soldiers who died in military service",
+      "A holiday to honor people who served in the military",
+      "A holiday to celebrate the end of the Civil War",
+      "A holiday to celebrate the Constitution being signed"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 125): A holiday to celebrate U.S. independence (from Britain); The country’s birthday.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 125 (Form M-1778), public domain"
+    },
+    {
+     "q": "Which option names three national U.S. holidays?",
+     "o": [
+      "Memorial Day, Labor Day and Thanksgiving Day",
+      "Halloween, Valentine's Day and Mother's Day",
+      "Memorial Day, Halloween and Easter",
+      "Constitution Day, Flag Day and Valentine's Day",
+      "Labor Day, Mother's Day and Earth Day"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 126): New Year’s Day; Martin Luther King, Jr. Day; Presidents Day (Washington’s Birthday); Memorial Day; Juneteenth; Independence Day; Labor Day; Columbus Day; Veterans Day; Thanksgiving Day; Christmas Day. This question is on the special 65/20 list (applicants aged 65 or older with 20 or more years as a permanent resident). Official wording: \"Name three national U.S. holidays.\"",
+     "l": 1,
+     "k": "USCIS 2025 Civics Test, question 126 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is Memorial Day?",
+     "o": [
+      "A holiday to honor soldiers who died in military service",
+      "A holiday to honor all people who served in the military",
+      "A holiday to celebrate U.S. independence",
+      "A holiday to honor workers",
+      "A holiday to honor the first president"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 127): A holiday to honor soldiers who died in military service.",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 127 (Form M-1778), public domain"
+    },
+    {
+     "q": "What is Veterans Day?",
+     "o": [
+      "A holiday to honor people who have served in the U.S. military",
+      "A holiday to honor soldiers who died in military service only",
+      "A holiday to celebrate the end of the Civil War",
+      "A holiday to honor workers",
+      "A holiday to celebrate the Constitution"
+     ],
+     "a": 0,
+     "e": "Accepted answers on the official USCIS list (question 128): A holiday to honor people in the (U.S.) military; A holiday to honor people who have served (in the U.S. military).",
+     "l": 2,
+     "k": "USCIS 2025 Civics Test, question 128 (Form M-1778), public domain"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "tr": {
+  "bilgi_baslik": "Bu konuda neler öğreneceksiniz?",
+  "bilgi": [
+   "{DIL} ↔ Türkçe çeviri sorularını adım adım çözmeyi",
+   "Yüklem, zaman, olumsuzluk ve özne üzerinden seçenekleri elemeyi",
+   "{DIL} cümle yapısının Türkçeden ayrıldığı temel noktaları",
+   "Çeldiricilerin nasıl kurulduğunu ve onlara nasıl düşülmediğini",
+   "Gerçek cümle çiftlerinden alınmış çözümlü örnekleri",
+   "YDS, YÖKDİL ve YDT çeviri sorularına hazırlık stratejilerini"
+  ],
+  "s1_baslik": "Bu çalışma seti ve Tatoeba",
+  "s1": [
+   "Bu konudaki {ADET} soru, gönüllülerin oluşturduğu açık çok dilli cümle veritabanı **Tatoeba**'dan (tatoeba.org) alınan gerçek {DIL}–Türkçe cümle çiftleriyle hazırlandı. Tatoeba'daki cümleler Creative Commons Atıf 2.0 Fransa (CC BY 2.0 FR) lisansıyla paylaşılır; bu lisans, kaynağı ve katkıcıyı belirtmek şartıyla cümlelerin ticari uygulamalarda da kullanılmasına izin verir. Bu nedenle her sorunun altındaki dayanak satırında iki cümlenin Tatoeba numarası ve cümleyi ekleyen kişinin kullanıcı adı yazar.",
+   "Cümleler seçilirken en az bir tarafı o dilin anadili konuşanına ait olan, topluluktan olumsuz oy almamış ve 3–18 kelime (Çince ve Japoncada 4–30 karakter) uzunluğundaki çiftler tercih edildi. Sorular üç düzeye ayrıldı: kısa günlük cümleler (kolay), orta uzunlukta cümleler (orta) ve yan cümle, kip ya da birden çok zaman içeren uzun cümleler (zor). Soruların yarısında {DIL} cümlenin Türkçe karşılığını, yarısında Türkçe cümlenin {DIL} karşılığını bulursunuz.",
+   "Yanlış seçenekler uydurulmadı: her çeldirici, aynı veritabanındaki başka bir {DIL} ya da Türkçe cümledir. Bu yüzden her seçenek kendi içinde doğru ve doğal bir cümledir; sizden beklenen, dil bilgisi hatası aramak değil **anlam eşleştirmesi** yapmaktır. Bu, YDS ve YÖKDİL'deki çeviri sorularının mantığıyla aynıdır: orada da seçenekler genellikle dil bilgisi bakımından kusursuzdur ve fark, anlamın küçük bir parçasındadır."
+  ],
+  "s2_baslik": "Çeviri sorularında çözüm yolu",
+  "s2_liste": [
+   "1. **Cümleyi sonuna kadar okuyun.** Ana fiili, zamanı ve olumsuzluğu belirleyin.",
+   "2. **Anahtar öğeleri işaretleyin:** özne (kim?), yüklem (ne yapıyor?), nesne, zaman zarfı ve varsa sayı ya da ad.",
+   "3. **Seçeneklerde bu öğeleri arayın.** Özne, zaman ya da olumsuzluk tutmayan seçeneği hemen eleyin.",
+   "4. **Kalan seçenekleri karşılaştırın:** aynı kelimeleri taşıyan iki seçenek varsa farkı bulun; çoğu zaman tek kelimedir.",
+   "5. **Son kontrol:** seçtiğiniz cümleyi geri çevirdiğinizde soru cümlesindeki her bilgi yerinde mi?"
+  ],
+  "s2": [
+   "Bu sıralama ilk bakışta yavaş görünür; ama birkaç düzine soru sonra on beş saniyede yapılır hâle gelir. En önemli alışkanlık, seçeneklere bakmadan önce soru cümlesinin **iskeletini** zihninizde kurmaktır: \"Kim, ne zaman, ne yaptı (ya da yapmadı)?\" Seçeneklere iskeletsiz bakan öğrenci, tanıdık kelimeleri içeren ilk seçeneğe kapılır.",
+   "Türkçe → {DIL} sorularında işiniz biraz daha zordur, çünkü seçenekler yabancı dildedir. Burada önce tanıdığınız kelimeleri değil, **dil bilgisi işaretlerini** arayın: zaman ekleri ya da yardımcı fiiller, olumsuzluk sözcükleri, soru yapısı ve kişi ekleri. Bilmediğiniz bir kelime yüzünden takılmayın; diğer dört seçeneği eleyebiliyorsanız doğru cevaba ulaşırsınız.",
+   "Çeviride birebir kelime eşleşmesi aramayın. Tatoeba'daki çeviriler doğaldır: \"Wie geht's?\" \"Nasılsın?\" olarak, \"I'm starving\" \"Çok açım\" olarak çevrilir. Doğru seçenek, kelimeleri değil **anlamı** taşıyan seçenektir."
+  ],
+  "dikkat1_baslik": "Sık yapılan hata: tanıdık kelimeye kapılmak",
+  "dikkat1": "Çeldiriciler bilerek soru cümlesindeki kelimelerin bir kısmını taşır. \"Tom\" ve \"kitap\" kelimeleri geçen iki seçenekten biri \"Tom kitabı okudu\", diğeri \"Tom kitabı okumadı\" olabilir. Ortak kelime sayısı değil, yüklemin zamanı ve olumsuzluğu belirleyicidir.",
+  "s3_baslik": "{DIL} cümle yapısı: Türkçeden farklar",
+  "tablo_baslik": [
+   "{DIL}",
+   "Türkçe"
+  ],
+  "s4_baslik": "Çeldiriciler nasıl kurulur?",
+  "s4_liste": [
+   "- **Zaman farkı:** geçmiş yerine şimdiki ya da gelecek zaman.",
+   "- **Olumsuzluk farkı:** olumlu cümle yerine olumsuz cümle ya da tersi.",
+   "- **Özne veya kişi farkı:** \"ben\" yerine \"o\", tekil yerine çoğul.",
+   "- **Nesne veya yer farkı:** aynı fiil, farklı nesne (\"kitabı\" yerine \"mektubu\").",
+   "- **Kip farkı:** \"yapabilir\" yerine \"yapmalı\", \"istiyor\" yerine \"zorunda\".",
+   "- **Cümle türü farkı:** soru yerine düz cümle, emir yerine istek."
+  ],
+  "s4": [
+   "Bu setteki çeldiriciler, doğru cevaba kelime ve uzunluk bakımından en çok benzeyen başka cümleler arasından seçildi. Yani ortak kelimeleri olan, aynı konudan söz eden ama anlamı farklı cümlelerdir. Bu, gerçek sınavdaki \"yakın anlamlı\" çeldiricilere iyi bir hazırlıktır.",
+   "Bir çeldiriciyi elerken nedenini kendinize söyleyin: \"Bu seçenekte zaman geçmiş, soruda gelecek.\" Gerekçeli eleme, yanlış cevapları azaltır ve aynı hatayı tekrarlamanızı engeller. Yanlış yaptığınız soruların açıklamasını mutlaka okuyun: Türkçe → {DIL} sorularında açıklama, her çeldiricinin Türkçe anlamını da verir."
+  ],
+  "dikkat2_baslik": "Sık yapılan hata: özneyi tahmin etmek",
+  "dikkat2": "Pek çok dilde özne zamiri düşer ya da fiilin içinde gizlidir. Seçeneklerde \"ben/o/biz\" farkı varsa özneyi fiil ekinden, bağlamdan ya da tamlayıcılardan çıkarın; tahmin etmeyin. Türkçe cümlede de özne genellikle yüklemin kişi ekindedir: \"Gittik\" = \"biz gittik\".",
+  "s5_baslik": "Çözümlü örnekler",
+  "s5": "Aşağıdaki örnekler bu konunun soru havuzundan alınmıştır. Önce kendiniz çözün, sonra çözümü açın.",
+  "ornek": "Örnek",
+  "ornek_tur": "çeviri",
+  "dogru": "Doğru cevap {H}.",
+  "s6_baslik": "Özet tablo",
+  "ozet_baslik": [
+   "Adım",
+   "Ne yapılır?"
+  ],
+  "ozet": [
+   [
+    "İskelet",
+    "Kim, ne zaman, ne yaptı (ya da yapmadı)?"
+   ],
+   [
+    "Zaman",
+    "Yüklemin zamanı seçenekle aynı mı?"
+   ],
+   [
+    "Olumsuzluk",
+    "Olumlu/olumsuz uyumu var mı?"
+   ],
+   [
+    "Özne",
+    "Kişi ve sayı tutuyor mu?"
+   ],
+   [
+    "Ayrıntı",
+    "Sayı, yer, ad ve nesne doğru mu?"
+   ],
+   [
+    "Geri çeviri",
+    "Seçilen cevap soru cümlesindeki her bilgiyi taşıyor mu?"
+   ]
+  ],
+  "akilda_baslik": "Akılda kalsın",
+  "akilda": [
+   "Önce iskelet, sonra seçenekler.",
+   "Ortak kelime sayısı değil, zaman ve olumsuzluk belirleyicidir.",
+   "Doğal çeviri kelimeyi değil anlamı taşır.",
+   "Her elemenin gerekçesini kendinize söyleyin."
+  ],
+  "s7_baslik": "Sınava hazırlık: soru tipleri ve stratejiler",
+  "s7": [
+   "YDS, YÖKDİL ve YKS-YDT sınavlarında çeviri soruları iki yönlüdür: yabancı dilden Türkçeye ve Türkçeden yabancı dile. ÖSYM'nin YDS çeviri sorularındaki cümleler bu setteki cümlelerden genellikle daha uzun ve akademiktir; ama çözüm mantığı aynıdır. Kısa cümlelerde iskelet kurmayı otomatikleştiren öğrenci, uzun cümlelerde de ana yüklemi ve yan cümleleri hızla ayırır.",
+   "Günlük çalışma önerisi: her gün bu konudan 20 soru çözün ve yanlış yaptığınız soruların cümlelerini yanlış defterinize ekleyin. Bir hafta sonra aynı cümleleri seçeneklere bakmadan kendiniz çevirmeyi deneyin. Kısa süreli deneme sınavlarında çeviri sorularına soru başına en fazla 60–75 saniye ayırın; takıldığınız soruyu işaretleyip geçin ve sonra dönün.",
+   "Kelime bilgisini cümle içinde büyütün: bu setteki cümleler günlük hayatın en sık kalıplarını (izin isteme, öneri, şikâyet, plan, geçmiş anlatımı) içerir. Doğru cevabı bulduktan sonra cümlenin tamamını bir kez daha okuyun ve içindeki bir kalıbı (\"...-meli\", \"...-den beri\", \"keşke...\") not alın. Kalıp bilgisi, uzun sınav cümlelerinde ana fikri hızla yakalamanızı sağlar.",
+   "Bu set, sınavın resmî sorularından değil açık lisanslı gerçek cümlelerden oluşur. Sınav biçimini ve süresini her zaman ÖSYM'nin güncel kılavuzundan kontrol edin."
+  ],
+  "dayanak_baslik": "Kaynak ve dayanak",
+  "dayanak": "Cümle çiftleri: Tatoeba (tatoeba.org), Creative Commons Atıf 2.0 Fransa (CC BY 2.0 FR) lisansı; her sorunun dayanak satırında cümle numaraları ve katkıcı adları yer alır. Uyarlama: cümleler aynen alındı; çeldirici seçenekler aynı veritabanının başka cümleleridir, sorular uzunluğa göre üç düzeye ayrıldı. Konu anlatımı Netice Sınav tarafından özgün olarak yazılmıştır."
+ },
+ "en": {
+  "bilgi_baslik": "What you will learn",
+  "bilgi": [
+   "How to solve {DIL} ↔ English translation questions step by step",
+   "How to eliminate options using the verb, tense, negation and subject",
+   "The main ways {DIL} sentence structure differs from English",
+   "How distractors are built and how to avoid them",
+   "Worked examples taken from real sentence pairs",
+   "How to use this set to prepare for {DIL} proficiency exams"
+  ],
+  "s1_baslik": "This practice set and Tatoeba",
+  "s1": [
+   "The {ADET} questions in this topic are built from real {DIL}–English sentence pairs from **Tatoeba** (tatoeba.org), an open multilingual sentence database created by volunteers. Tatoeba sentences are shared under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR), which allows use in commercial apps as long as the source and contributors are credited. That is why the source line under every question gives the Tatoeba numbers of both sentences and the usernames of the contributors.",
+   "Pairs were selected when at least one side was written by a native speaker, the sentences had no negative community rating, and they were 3–18 words long (4–30 characters in Chinese and Japanese). Questions are grouped into three levels: short everyday sentences (easy), medium sentences (medium) and longer sentences with clauses, modals or several tenses (hard). In half of the questions you find the English meaning of a {DIL} sentence; in the other half you find the {DIL} version of an English sentence.",
+   "The wrong options are not invented: each distractor is another real sentence from the same database. Every option is therefore a correct, natural sentence in itself. Your task is not to spot grammar mistakes but to **match meaning**. This is exactly what reading and translation tasks in proficiency exams test: understanding precisely what a sentence says."
+  ],
+  "s2_baslik": "A method for translation questions",
+  "s2_liste": [
+   "1. **Read the whole sentence.** Identify the main verb, the tense and any negation.",
+   "2. **Mark the key elements:** subject (who?), verb (does what?), object, time expressions and any numbers or names.",
+   "3. **Look for these elements in the options.** Eliminate any option whose subject, tense or negation does not match.",
+   "4. **Compare the remaining options.** If two share most words, find the difference; it is often a single word.",
+   "5. **Final check:** translate your choice back. Is every piece of information from the question there?"
+  ],
+  "s2": [
+   "This routine looks slow at first, but after a few dozen questions it takes about fifteen seconds. The key habit is to build the **skeleton** of the sentence in your head before looking at the options: who did what, when, and was it positive or negative? Students who look at the options without a skeleton are drawn to the first option that contains familiar words.",
+   "English → {DIL} questions are harder because the options are in {DIL}. Look first for **grammatical signals** rather than vocabulary: tense endings or auxiliaries, negation words, question structure and person endings. Do not get stuck on an unknown word; if you can eliminate the other four options, you have the answer.",
+   "Do not expect word-for-word matches. Tatoeba translations are natural: \"Wie geht's?\" becomes \"How are you?\", not \"How goes it?\". The correct option carries the **meaning**, not the same words."
+  ],
+  "dikkat1_baslik": "Common mistake: choosing the familiar words",
+  "dikkat1": "Distractors deliberately share words with the question. Two options may both contain \"Tom\" and \"book\", but one says \"Tom read the book\" and the other \"Tom didn't read the book\". The number of shared words does not decide the answer; tense and negation do.",
+  "s3_baslik": "{DIL} sentence structure: key differences from English",
+  "tablo_baslik": [
+   "{DIL}",
+   "English"
+  ],
+  "s4_baslik": "How distractors are built",
+  "s4_liste": [
+   "- **Tense:** present or future instead of past.",
+   "- **Negation:** a negative sentence instead of a positive one, or the reverse.",
+   "- **Subject or person:** \"he\" instead of \"I\", plural instead of singular.",
+   "- **Object or place:** the same verb with a different object.",
+   "- **Modality:** \"can\" instead of \"must\", \"wants to\" instead of \"has to\".",
+   "- **Sentence type:** a statement instead of a question, a wish instead of a command."
+  ],
+  "s4": [
+   "The distractors in this set were chosen among the sentences most similar to the correct answer in vocabulary and length: they share words and often talk about the same situation, but their meaning is different. This trains you for the \"close meaning\" distractors found in real exams.",
+   "When you eliminate an option, say why: \"This option is in the past; the question is in the future.\" Reasoned elimination reduces mistakes and stops you from repeating them. Always read the explanation of questions you get wrong: in English → {DIL} questions the explanation gives the English meaning of every distractor."
+  ],
+  "dikkat2_baslik": "Common mistake: guessing the subject",
+  "dikkat2": "Many languages drop the subject pronoun or hide it in the verb ending. If the options differ in \"I / he / we\", work out the subject from the verb form, the context or possessives; do not guess.",
+  "s5_baslik": "Worked examples",
+  "s5": "The examples below come from this topic's question pool. Try them yourself first, then open the solution.",
+  "ornek": "Example",
+  "ornek_tur": "translation",
+  "dogru": "The correct answer is {H}.",
+  "s6_baslik": "Summary table",
+  "ozet_baslik": [
+   "Step",
+   "What to check"
+  ],
+  "ozet": [
+   [
+    "Skeleton",
+    "Who did what, when, positive or negative?"
+   ],
+   [
+    "Tense",
+    "Does the option have the same tense?"
+   ],
+   [
+    "Negation",
+    "Do positive and negative match?"
+   ],
+   [
+    "Subject",
+    "Do person and number match?"
+   ],
+   [
+    "Details",
+    "Are numbers, places, names and objects right?"
+   ],
+   [
+    "Back-translation",
+    "Does your choice carry every piece of information?"
+   ]
+  ],
+  "akilda_baslik": "Remember",
+  "akilda": [
+   "Skeleton first, options second.",
+   "Tense and negation decide, not the number of shared words.",
+   "A natural translation carries meaning, not words.",
+   "Give yourself a reason for every elimination."
+  ],
+  "s7_baslik": "Exam preparation: question types and strategies",
+  "s7": [
+   "Proficiency exams such as Goethe, telc, DELF, DELE, CILS, CELPE-Bras, TORFL, HSK, JLPT and TOPIK test reading comprehension of sentences and short texts rather than translation itself, but understanding sentences precisely is the foundation of every reading task. The short sentences in this set train the core skill: recognising tense, negation, modality and who does what, quickly and accurately.",
+   "Daily practice: solve 20 questions from this topic every day and add the sentences you got wrong to your mistakes notebook. A week later, try to translate the same sentences yourself before looking at the options. Read the {DIL} sentence aloud as well; it helps you remember useful everyday patterns.",
+   "Grow your vocabulary in context: these sentences cover the most frequent everyday patterns (asking permission, suggesting, complaining, planning, narrating the past). After you find the answer, read the full sentence once more and note one useful pattern (\"have to...\", \"since...\", \"I wish...\"). Knowing patterns helps you grasp the main idea of longer exam sentences quickly.",
+   "This set is made of real, openly licensed sentences, not official exam questions. Always check the current format and timing of your exam on the official website of the exam provider."
+  ],
+  "dayanak_baslik": "Sources",
+  "dayanak": "Sentence pairs: Tatoeba (tatoeba.org), Creative Commons Attribution 2.0 France (CC BY 2.0 FR); the source line of every question gives the sentence numbers and contributor usernames. Adaptation: sentences are used unchanged; the distractors are other sentences from the same database; questions are grouped into three levels by length. The lesson text was written originally by Netice Sınav."
+ }
+}

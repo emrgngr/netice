@@ -55,6 +55,26 @@ import 'arnavutca.g.dart';
 import 'beden_egitimi.g.dart';
 import 'bilisim.g.dart';
 import 'bosnakca.g.dart';
+import 'ceviri_almanca.g.dart';
+import 'ceviri_arapca.g.dart';
+import 'ceviri_bulgarca.g.dart';
+import 'ceviri_cince.g.dart';
+import 'ceviri_danimarkaca.g.dart';
+import 'ceviri_ermenice.g.dart';
+import 'ceviri_farsca.g.dart';
+import 'ceviri_fransizca.g.dart';
+import 'ceviri_gurcuce.g.dart';
+import 'ceviri_hollandaca.g.dart';
+import 'ceviri_ingilizce.g.dart';
+import 'ceviri_japonca.g.dart';
+import 'ceviri_korece.g.dart';
+import 'ceviri_lehce.g.dart';
+import 'ceviri_macarca.g.dart';
+import 'ceviri_portekizce.g.dart';
+import 'ceviri_rumence.g.dart';
+import 'ceviri_rusca.g.dart';
+import 'ceviri_ukraynaca.g.dart';
+import 'ceviri_yunanca.g.dart';
 import 'danimarkaca.g.dart';
 import 'deutsch.g.dart';
 import 'egitim_bilimleri.g.dart';
@@ -65,6 +85,10 @@ import 'gorsel_sanatlar.g.dart';
 import 'gre_verbal.g.dart';
 import 'gsm8k.g.dart';
 import 'gurcuce.g.dart';
+import 'gutenberg_de.g.dart';
+import 'gutenberg_en.g.dart';
+import 'gutenberg_es.g.dart';
+import 'gutenberg_fr.g.dart';
 import 'ielts.g.dart';
 import 'ihl_meslek.g.dart';
 import 'ileri_matematik.g.dart';
@@ -82,8 +106,18 @@ import 'sat_math.g.dart';
 import 'sat_rw.g.dart';
 import 'sinif_ogretmenligi.g.dart';
 import 'sirpca.g.dart';
+import 'tatoeba_cmn.g.dart';
+import 'tatoeba_deu.g.dart';
+import 'tatoeba_fra.g.dart';
+import 'tatoeba_ita.g.dart';
+import 'tatoeba_jpn.g.dart';
+import 'tatoeba_kor.g.dart';
+import 'tatoeba_por.g.dart';
+import 'tatoeba_rus.g.dart';
+import 'tatoeba_spa.g.dart';
 import 'toefl.g.dart';
 import 'ukraynaca.g.dart';
+import 'us_civics.g.dart';
 
 /// Uygulamadaki tüm dersler.
 const allSubjects = <Subject>[
@@ -142,6 +176,26 @@ const allSubjects = <Subject>[
   subject_beden_egitimi,
   subject_bilisim,
   subject_bosnakca,
+  subject_ceviri_almanca,
+  subject_ceviri_arapca,
+  subject_ceviri_bulgarca,
+  subject_ceviri_cince,
+  subject_ceviri_danimarkaca,
+  subject_ceviri_ermenice,
+  subject_ceviri_farsca,
+  subject_ceviri_fransizca,
+  subject_ceviri_gurcuce,
+  subject_ceviri_hollandaca,
+  subject_ceviri_ingilizce,
+  subject_ceviri_japonca,
+  subject_ceviri_korece,
+  subject_ceviri_lehce,
+  subject_ceviri_macarca,
+  subject_ceviri_portekizce,
+  subject_ceviri_rumence,
+  subject_ceviri_rusca,
+  subject_ceviri_ukraynaca,
+  subject_ceviri_yunanca,
   subject_danimarkaca,
   subject_deutsch,
   subject_egitim_bilimleri,
@@ -152,6 +206,10 @@ const allSubjects = <Subject>[
   subject_gre_verbal,
   subject_gsm8k,
   subject_gurcuce,
+  subject_gutenberg_de,
+  subject_gutenberg_en,
+  subject_gutenberg_es,
+  subject_gutenberg_fr,
   subject_ielts,
   subject_ihl_meslek,
   subject_ileri_matematik,
@@ -169,6 +227,16 @@ const allSubjects = <Subject>[
   subject_sat_rw,
   subject_sinif_ogretmenligi,
   subject_sirpca,
+  subject_tatoeba_cmn,
+  subject_tatoeba_deu,
+  subject_tatoeba_fra,
+  subject_tatoeba_ita,
+  subject_tatoeba_jpn,
+  subject_tatoeba_kor,
+  subject_tatoeba_por,
+  subject_tatoeba_rus,
+  subject_tatoeba_spa,
   subject_toefl,
   subject_ukraynaca,
+  subject_us_civics,
 ];
