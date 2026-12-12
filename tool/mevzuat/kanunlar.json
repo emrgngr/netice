@@ -23,7 +23,7 @@
   {"id": "bekci", "ad": "Çarşı ve Mahalle Bekçileri Kanunu", "kisa": "Bekçi K.", "no": 7245, "tur": 1, "tertip": 5, "konular": ["km_bekci"], "mid": "104178", "metin_tarihi": "2026-12-12", "rg": "2020-06-18"},
   {"id": "il_idaresi", "ad": "İl İdaresi Kanunu", "kisa": "İl İdaresi K.", "no": 5442, "tur": 1, "tertip": 3, "konular": ["km_il_idaresi"], "mid": "104572", "metin_tarihi": "2026-12-12", "rg": "1949-06-18"},
   {"id": "kolluk_gozetim", "ad": "Kolluk Gözetim Komisyonu Kurulması Hakkında Kanun", "kisa": "Kolluk Gözetim K.", "no": 6713, "tur": 1, "tertip": 5, "konular": ["km_kolluk_gozetim"], "mid": "104411", "metin_tarihi": "2026-12-12", "rg": "2016-05-20"},
-  {"id": "polis_akademisi", "ad": "Polis Yüksek Öğretim Kanunu", "kisa": "Polis Yüksek Öğretim K.", "no": 4652, "tur": 1, "tertip": 5, "konular": [], "mid": "103117", "metin_tarihi": "2026-12-12"},
+  {"id": "polis_akademisi", "ad": "Polis Yüksek Öğretim Kanunu", "kisa": "Polis Yüksek Öğretim K.", "no": 4652, "tur": 1, "tertip": 5, "konular": ["km_polis_akademisi"], "mid": "103117", "metin_tarihi": "2026-12-12"},
   {"id": "jsga", "ad": "Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği", "kisa": "JSGA Eğitim Yön.", "no": 23993, "tur": 7, "tertip": 5, "konular": [], "mid": "106292", "metin_tarihi": "2026-12-12", "rg": "2017-10-18"},
   {"id": "koy_kanunu", "ad": "Köy Kanunu", "kisa": "Köy K.", "no": 442, "tur": 1, "tertip": 3, "konular": [], "mid": "103115", "metin_tarihi": "2026-12-12", "rg": "1924-04-07"},
   {"id": "cocuk_koruma", "ad": "Çocuk Koruma Kanunu", "kisa": "Çocuk Koruma K.", "no": 5395, "tur": 1, "tertip": 5, "konular": ["km_cocuk_koruma"], "mid": "103904", "metin_tarihi": "2026-12-12"},
