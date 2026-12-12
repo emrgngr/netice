@@ -2473,6 +2473,491 @@
      "k": "7179 m. 39"
     }
    ]
+  },
+  {
+   "id": "km_uzman_erbas",
+   "title": "Uzman Erbaş Kanunu (3269)",
+   "minutes": 7,
+   "kaynak": "3269 sayılı Uzman Erbaş Kanunu (RG 25.03.1986/19058)",
+   "summary": [
+    [
+     "Amaç, tanımlar ve göreve alınma (m. 1–4)",
+     "Kanun, TSK erbaş kadrolarında devamlılık gerektiren teknik ve kritik görevlerde yetişmiş personel ihtiyacını karşılamak için uzman onbaşı ve uzman çavuşların temini, hizmet şartları, hakları ve astsubaylığa geçirilmelerini düzenler. Uzman onbaşı en az ilköğretim, uzman çavuş en az lise mezunudur (ya da ilköğretim mezunu olup çavuş rütbesiyle askerlik yapmıştır). Kadroları kuvvet komutanlıkları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı hazırlar, MSB veya İçişleri Bakanlığı onaylar. Askerliğini yapan veya terhis olanlar başvuru yılının 1 Ocak’ında 27 yaşını, en az üç yıl görev yapmış sözleşmeli erbaş ve erler 29 yaşını bitirmemiş olmalıdır."
+    ],
+    [
+     "Sözleşme, statü ve görev (m. 5–8/A)",
+     "İlk sözleşme iki yıldan az, beş yıldan fazla olamaz; sonraki sözleşmeler bir ila beş yıl süreyle yaş haddine kadar uzatılabilir; yaş haddini dolduranlar o yılın ağustosunda emekliye sevk edilir. Uzman erbaşlar onbaşı ve çavuş rütbesini taşıyan asker kişi sayılır; er ve emsal rütbedeki erbaşların üstüdür; askerî öğrencilerle astlık-üstlük ilişkileri yoktur; rütbenin geri alınması cezası uygulanmaz. Kadro görevleriyle birlikte İç Hizmet Kanunu’nda erbaşlara ait görevleri de yaparlar. Sicil yılı 2 Mayıs’tan 2 Mayıs’a kadardır; sicil tam notu 100, olumlu sicil için en az yüzde 60 gerekir."
+    ],
+    [
+     "Terfi, tedavi ve izin (m. 9–11)",
+     "Kademe ilerlemesi için kademede en az bir yıl ve olumlu sicil; derece yükselmesi için derecede en az üç yıl ve üçüncü kademede bir yıl gerekir. En az bir yıl başarılı hizmet eden uzman onbaşılar uzman çavuşluğa terfi eder. Hava değişimi ve istirahat toplamı son bir yılda üç ayı geçemez; geçenlerin ilişiği kesilir. Yıllık izin otuz gün (yol hariç), mazeret izni on beş güne kadardır; yakının ölümü ve eşin doğumunda on gün, kendisinin veya çocuğunun evlenmesinde yedi gün, afetlerde yılda otuz güne kadar izin verilir; devredilen izinle toplam altmış günü geçemez."
+    ],
+    [
+     "Sözleşmenin feshi ve astsubaylığa geçiş (m. 12–15)",
+     "İlk beş aylık intibak döneminde uyum sağlayamayan veya ayrılmak isteyenlerin sözleşmesi feshedilir. Görevde başarısız olanların ilişiği kesilir ve yedekte er kaynağına alınır. Yüz kızartıcı suçlar, firar, üste fiilen taarruz gibi suçlardan; taksirli suçlar hariç otuz günden fazla hürriyeti bağlayıcı cezadan mahkûm olanların, son bir yılda otuz gün oda hapsi veya sekiz disiplin cezası alanların, MSB’ce uygun görülmeyen yabancı evlilik yapanların sözleşmesi feshedilir; bir sözleşme yılında mazeretsiz toplam yedi gün göreve gelmeyen kendisinden istifade edilemeyen personel sayılır. İlişiği kesilen tekrar alınmaz. Kendi hesabına yükseköğretim mezunu, dört hizmet yılını tamamlamış ve sekizinci yılı bitirmemiş uzman erbaşlar sınavla astsubay çavuş olabilir; lise mezunları 25 yaş sınırıyla astsubay meslek yüksekokuluna girebilir. Astsubaylığa geçenlerin mecburi hizmeti on beş yıldır."
+    ]
+   ],
+   "mustKnow": [
+    "Uzman onbaşı: en az ilköğretim; uzman çavuş: en az lise (m. 3).",
+    "Başvuru: askerlik yapan/terhisli 27 yaş; sözleşmeli er (3 yıl görev) 29 yaş (m. 4).",
+    "İlk sözleşme 2–5 yıl; sonrakiler 1–5 yıl, yaş haddine kadar (m. 5).",
+    "Er ve emsal erbaşın üstü; askerî öğrencilerle astlık-üstlük yok (m. 6).",
+    "Sicil tam notu 100; olumlu sicil ≥ %60; sicil yılı 2 Mayıs (m. 8/A).",
+    "Hava değişimi + istirahat son 1 yılda 3 ayı geçerse ilişik kesilir (m. 10).",
+    "Yıllık izin 30 gün, mazeret 15 gün; devirle en fazla 60 gün (m. 11).",
+    "İntibak dönemi ilk 5 ay (m. 12).",
+    "Bir sözleşme yılında mazeretsiz 7 gün göreve gelmemek → fesih (m. 12/C).",
+    "Astsubaylığa geçenlerin mecburi hizmeti 15 yıl (m. 15)."
+   ],
+   "haps": [
+    {
+     "f": "27 / 29",
+     "b": "Askerliğini yapan veya terhisli adaylar 27, en az 3 yıl görev yapmış sözleşmeli erler 29 yaşını bitirmemiş olmalı.",
+     "hot": true
+    },
+    {
+     "f": "2–5 yıl",
+     "b": "İlk sözleşme en az 2, en fazla 5 yıl; sonraki sözleşmeler 1–5 yıl.",
+     "hot": true
+    },
+    {
+     "f": "5 ay intibak",
+     "b": "Sözleşmeden sonraki ilk 5 ay intibak dönemidir; uyum sağlayamayanın sözleşmesi feshedilir.",
+     "hot": true
+    },
+    {
+     "f": "Rütbe geri alınmaz",
+     "b": "Uzman erbaşlar hakkında rütbenin geri alınması fer’i cezası uygulanmaz.",
+     "hot": false
+    },
+    {
+     "f": "10 yıl → ruhsat",
+     "b": "En az 10 yıl görev yapıp ayrılan uzman erbaşa silah taşıma ruhsatı verilir.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "3269 sayılı Uzman Erbaş Kanunu’nun amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yedek subay yetiştirmek",
+      "Erbaş kadrolarında devamlılık gerektiren teknik ve kritik görevler için yetişmiş personel temin etmek",
+      "Askerî öğrencilerin eğitimini düzenlemek",
+      "Bedelli askerliği düzenlemek",
+      "Sivil memurların askerî görevlerini düzenlemek"
+     ],
+     "a": 1,
+     "e": "3269 m. 1: Kanun’un amacı TSK’nın erbaş kadrolarında devamlılık arz eden teknik ve kritik görevlerde yetişmiş personel ihtiyacını karşılamak için uzman onbaşı ve uzman çavuşların temini ve hizmet şartlarını düzenlemektir.",
+     "l": 1,
+     "k": "3269 m. 1"
+    },
+    {
+     "q": "Uzman onbaşı olabilmek için en az hangi öğrenim düzeyi aranır?",
+     "o": [
+      "Okur-yazar olmak",
+      "İlköğretim veya dengi okul mezunu olmak",
+      "Lise mezunu olmak",
+      "Ön lisans mezunu olmak",
+      "Lisans mezunu olmak"
+     ],
+     "a": 1,
+     "e": "3269 m. 3/b: uzman onbaşı, en az ilköğretim okulu veya dengi okul mezunu olup muvazzaflık hizmetinden sonra teknik ve kritik görevlerde istihdam edilendir.",
+     "l": 1,
+     "k": "3269 m. 3"
+    },
+    {
+     "q": "3269 sayılı Kanun’a göre “uzman erbaş” kavramı kimleri kapsar?",
+     "o": [
+      "Yalnız uzman çavuşları",
+      "Uzman çavuş ve uzman onbaşıları",
+      "Astsubayları",
+      "Sözleşmeli erleri",
+      "Yedek subayları"
+     ],
+     "a": 1,
+     "e": "3269 m. 3/c: uzman erbaş, bu Kanun hükümlerine göre istihdam edilen uzman çavuş ve uzman onbaşıları ifade eder.",
+     "l": 1,
+     "k": "3269 m. 3"
+    },
+    {
+     "q": "Askerliğini yapmakta olan veya terhis olan bir aday uzman erbaşlığa başvurabilmek için başvuru yılının 1 Ocak’ında kaç yaşını bitirmemiş olmalıdır?",
+     "o": [
+      "22",
+      "25",
+      "27",
+      "29",
+      "32"
+     ],
+     "a": 2,
+     "e": "3269 m. 4/a: muvazzaflık hizmetini yapmakta olan veya terhis olanlar, başvuru yılının ocak ayının ilk günü itibarıyla 27 yaşını bitirmemiş olmalıdır.",
+     "l": 2,
+     "k": "3269 m. 4"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerden uzman erbaşlığa başvuracakların en az kaç yıl görev yapmış olması gerekir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "3269 m. 4/b: sözleşmeli erbaş ve erlerden en az 3 yıl görev yapmış olanlar, 29 yaşını bitirmemiş olmak ve sıralı üç disiplin amirinden olumlu nitelik belgesi almak şartıyla başvurabilir.",
+     "l": 2,
+     "k": "3269 m. 4"
+    },
+    {
+     "q": "Uzman erbaşların ilk sözleşme süresi hakkında hangisi doğrudur?",
+     "o": [
+      "En az 1, en fazla 3 yıl",
+      "En az 2, en fazla 5 yıl",
+      "Tam 4 yıl",
+      "En az 5, en fazla 10 yıl",
+      "Süresiz"
+     ],
+     "a": 1,
+     "e": "3269 m. 5/1: uzman erbaşlar iki yıldan az, beş yıldan fazla olmamak şartıyla sözleşme yaparak göreve başlar; sonraki sözleşmeler bir ila beş yıl süreyle yaş haddine kadar uzatılabilir.",
+     "l": 1,
+     "k": "3269 m. 5"
+    },
+    {
+     "q": "Yaş haddini dolduran uzman erbaşlar hangi ay emekliye sevk edilir?",
+     "o": [
+      "Ocak",
+      "Mayıs",
+      "Haziran",
+      "Ağustos",
+      "Aralık"
+     ],
+     "a": 3,
+     "e": "3269 m. 5/1: uzman erbaşlar yaş haddini doldurdukları yılın ağustos ayı içinde emekliye sevk edilir.",
+     "l": 2,
+     "k": "3269 m. 5"
+    },
+    {
+     "q": "Uzman erbaşların 657 sayılı Kanun’un 92. maddesinden (memurluğa dönüş) yararlanabilmesi için en az kaç hizmet yılını tamamlaması gerekir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "3269 m. 5 son fıkra: uzman erbaşların 657 sayılı Kanun’un 92. maddesinden yararlanabilmeleri için en az 7 hizmet yılını tamamlamaları gerekir.",
+     "l": 3,
+     "k": "3269 m. 5"
+    },
+    {
+     "q": "Uzman erbaşların astlık-üstlük ilişkileri hakkında hangisi doğrudur?",
+     "o": [
+      "Astsubayların üstüdür",
+      "Er ve emsal rütbedeki erbaşların üstüdür; askerî öğrencilerle astlık-üstlük ilişkileri yoktur",
+      "Askerî öğrencilerin üstüdür",
+      "Erlerle eşittir",
+      "Subay adaylarının amiridir"
+     ],
+     "a": 1,
+     "e": "3269 m. 6: uzman erbaşlar onbaşı ve çavuş rütbesini taşıyan asker kişi sayılır, er ve emsal rütbedeki erbaşların üstüdür; askerî öğrenciler ile astlık-üstlük münasebetleri yoktur.",
+     "l": 2,
+     "k": "3269 m. 6"
+    },
+    {
+     "q": "Uzman erbaşlar hakkında hangi fer’i ceza uygulanmaz?",
+     "o": [
+      "Hapis",
+      "Rütbenin geri alınması",
+      "Adli para cezası",
+      "Kamu hizmetinden yasaklanma",
+      "Müsadere"
+     ],
+     "a": 1,
+     "e": "3269 m. 6/1: uzman erbaşlar hakkında rütbenin geri alınması fer’i cezası uygulanmaz.",
+     "l": 2,
+     "k": "3269 m. 6"
+    },
+    {
+     "q": "Uzman erbaşların görevleri hakkında hangisi doğrudur?",
+     "o": [
+      "Yalnız kadro görevlerini yaparlar",
+      "Kadro görevleriyle birlikte İç Hizmet Kanunu’nda erbaşlar için belirtilen görevleri de yaparlar",
+      "Yalnız eğitim verirler",
+      "Subay görevlerini yaparlar",
+      "Nöbet tutmazlar"
+     ],
+     "a": 1,
+     "e": "3269 m. 7: uzman erbaşlar istihdam edildikleri kadro görevleri ile beraber TSK İç Hizmet Kanunu’nda erbaşlar için belirtilen görevleri de yaparlar.",
+     "l": 1,
+     "k": "3269 m. 7"
+    },
+    {
+     "q": "Uzman erbaşların sicil yılı hangi tarihte başlar?",
+     "o": [
+      "1 Ocak",
+      "2 Mayıs",
+      "30 Ağustos",
+      "1 Eylül",
+      "31 Aralık"
+     ],
+     "a": 1,
+     "e": "3269 m. 8/A: uzman erbaşlar hakkında sicil yılı ilgili yılın 2 Mayıs tarihinden başlayıp bir sonraki yılın 2 Mayıs tarihine kadar olan süreyi kapsar.",
+     "l": 2,
+     "k": "3269 m. 8/A"
+    },
+    {
+     "q": "Uzman erbaşlarda sicilin olumlu sayılabilmesi için sicil notu, sicil tam notunun en az yüzde kaçı olmalıdır?",
+     "o": [
+      "50",
+      "60",
+      "70",
+      "80",
+      "90"
+     ],
+     "a": 1,
+     "e": "3269 m. 8/A: sicil tam notu 100’dür; sicilin olumlu olması için sicil notunun tam notun yüzde 60 ve daha yukarısı olması gerekir.",
+     "l": 2,
+     "k": "3269 m. 8/A"
+    },
+    {
+     "q": "Uzman erbaşın derece yükselmesi yapabilmesi için derecesi içinde en az kaç yıl çalışmış olması gerekir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "3269 m. 9/b: derece yükselmesi için derecesi içinde en az 3 yıl ve bu derecenin üçüncü kademesinde bir yıl çalışmış olmak, her kademede olumlu sicil almak gerekir.",
+     "l": 2,
+     "k": "3269 m. 9"
+    },
+    {
+     "q": "Uzman onbaşıların uzman çavuşluğa terfi edebilmesi için en az ne kadar hizmet etmesi gerekir?",
+     "o": [
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "3 yıl",
+      "5 yıl"
+     ],
+     "a": 1,
+     "e": "3269 m. 9: en az bir yıl hizmet ettikten sonra görevde başarılı olan uzman onbaşılar yönetmelikteki esaslara göre uzman çavuşluğa terfi ettirilir.",
+     "l": 2,
+     "k": "3269 m. 9"
+    },
+    {
+     "q": "Uzman erbaşların hava değişimi ve istirahat süreleri toplamı, son bir yıl içinde en fazla ne kadar olabilir?",
+     "o": [
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay",
+      "1 yıl"
+     ],
+     "a": 2,
+     "e": "3269 m. 10/1: hava değişimi ve istirahat süresinin toplamı, tedavi süresi hariç, son bir yıl içinde üç ayı geçemez; geçenlerin TSK ile ilişikleri kesilir.",
+     "l": 2,
+     "k": "3269 m. 10"
+    },
+    {
+     "q": "Uzman erbaşların barışta yıllık planlı izin süresi kaç gündür?",
+     "o": [
+      "15",
+      "20",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "3269 m. 11/1: uzman erbaşların barışta her yıl 30 gün yıllık planlı izin hakları vardır; yol süresi bu müddete dâhil değildir.",
+     "l": 1,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Uzman erbaşa, kendisinin veya çocuğunun evlenmesi hâlinde isteği üzerine kaç güne kadar mazeret izni verilir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "3269 m. 11/1-a: kendisinin veya çocuğunun evlenmesi hâlinde isteği üzerine 7 güne kadar, eşinin doğum yapması veya yakınlarının ölümünde on güne kadar mazeret izni verilir.",
+     "l": 1,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Yangın, deprem, su baskını gibi olağanüstü mazeretlerde uzman erbaşa bir yıl içinde kaç güne kadar mazeret izni verilebilir?",
+     "o": [
+      "7",
+      "10",
+      "15",
+      "30",
+      "60"
+     ],
+     "a": 3,
+     "e": "3269 m. 11/1-c: yangın, deprem, su baskını gibi olağanüstü bir mazeret nedeniyle bir yıl içinde 30 güne kadar mazeret izni verilebilir; mazeret izinleri yıllık izne mahsup edilmez.",
+     "l": 2,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Hizmet gereği kullanılamayan yıllık izinler ertelendiğinde toplam izin en fazla kaç günü geçemez?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "120"
+     ],
+     "a": 2,
+     "e": "3269 m. 11: hizmet gereği zorunlu nedenlerle kullanılamayan izinler ertesi yıla ertelenebilir; bu müddet hiçbir surette toplam 60 günü geçemez.",
+     "l": 2,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Uzman erbaşlarda sözleşmenin imzalanmasından sonraki intibak dönemi ne kadardır?",
+     "o": [
+      "1 ay",
+      "3 ay",
+      "5 ay",
+      "6 ay",
+      "1 yıl"
+     ],
+     "a": 2,
+     "e": "3269 m. 12/1: sözleşmenin imzalanmasından sonra ilk 5 aylık intibak dönemi içinde göreve intibak edemeyenler ile ayrılmak isteyenlerin sözleşmeleri feshedilir.",
+     "l": 1,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "İntibak dönemindeki bir uzman erbaş, en az iki disiplin amirinden toplam kaç disiplin cezası alırsa intibak edememiş sayılır?",
+     "o": [
+      "2",
+      "3",
+      "5",
+      "8",
+      "10"
+     ],
+     "a": 1,
+     "e": "3269 m. 12/A-b: ilk beş aylık intibak döneminde en az iki disiplin amirinden toplam 3 veya daha fazla disiplin cezası alanlar intibak edememiş sayılır.",
+     "l": 3,
+     "k": "3269 m. 12/A"
+    },
+    {
+     "q": "Görevde başarısız olduğu için TSK ile ilişiği kesilen uzman erbaşların durumu nedir?",
+     "o": [
+      "Astsubay olurlar",
+      "Yedekte er kaynağına alınırlar",
+      "Askerlikten muaf olurlar",
+      "Bedelli öderler",
+      "Sivil memur olurlar"
+     ],
+     "a": 1,
+     "e": "3269 m. 12/2: görevde başarısız olan veya kendilerinden istifade edilemeyeceği anlaşılan uzman erbaşların ilişikleri kesilir; bunlar yedekte er kaynağına alınır.",
+     "l": 2,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "Taksirli suçlar hariç olmak üzere kaç günden daha fazla süreli hürriyeti bağlayıcı cezaya mahkûm olan uzman erbaşın sözleşmesi feshedilir?",
+     "o": [
+      "7",
+      "15",
+      "30",
+      "60",
+      "90"
+     ],
+     "a": 2,
+     "e": "3269 m. 12/4-c: taksirli suçlar hariç olmak üzere diğer suçlardan 30 günden daha fazla süreli hürriyeti bağlayıcı bir cezaya mahkûm olanların sözleşmeleri feshedilir.",
+     "l": 2,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "Bir sözleşme yılı içinde mazeretsiz olarak toplam kaç gün ve daha uzun süre göreve gelmeyen uzman erbaş “kendisinden istifade edilemeyen” personel sayılır?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "3269 m. 12/C-e: mazeretsiz olarak bir sözleşme yılı içinde toplam 7 gün ve daha uzun süre göreve gelmeyenler kendisinden istifade edilemeyen personel sayılır ve sözleşmeleri feshedilir.",
+     "l": 2,
+     "k": "3269 m. 12/C"
+    },
+    {
+     "q": "Sözleşmesi feshedilerek TSK ile ilişiği kesilen bir uzman erbaş hakkında hangisi doğrudur?",
+     "o": [
+      "Bir yıl sonra yeniden başvurabilir",
+      "Her ne sebeple olursa olsun tekrar TSK’ya alınmaz",
+      "Yalnız jandarmaya başvurabilir",
+      "Af ile göreve döner",
+      "Astsubay olarak alınabilir"
+     ],
+     "a": 1,
+     "e": "3269 m. 12 son fıkra: her ne sebeple olursa olsun sözleşmesi feshedilerek TSK ile ilişiği kesilen uzman erbaşlar tekrar TSK’ya alınmaz.",
+     "l": 2,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "Uzman erbaşların zati tabanca taşımaları hakkında hangisi doğrudur?",
+     "o": [
+      "Hiçbir şekilde taşıyamazlar",
+      "İlk sözleşmelerinden sonra bedeli karşılığında edinip görevli olmadıkları zaman da göze görünmeyecek şekilde taşıyabilirler",
+      "Yalnız görevdeyken taşıyabilirler",
+      "Yalnız emekli olunca taşıyabilirler",
+      "Ancak astsubay olunca taşıyabilirler"
+     ],
+     "a": 1,
+     "e": "3269 m. 13: uzman erbaşlar ilk sözleşmelerini müteakip bedeli karşılığında zati tabanca edinebilir ve görevli olmadıkları zamanlarda da resmî veya sivil elbiseyle göze görünmeyecek şekilde taşıyabilir.",
+     "l": 2,
+     "k": "3269 m. 13"
+    },
+    {
+     "q": "Kendi hesabına yükseköğretim mezunu uzman erbaşlar sınavla doğrudan astsubay çavuşluğa geçebilmek için başvuru tarihinde hangi hizmet şartını taşımalıdır?",
+     "o": [
+      "En az 1 hizmet yılını tamamlamış olmak",
+      "4. hizmet yılını tamamlamış, 8. hizmet yılını bitirmemiş olmak",
+      "10 hizmet yılını tamamlamış olmak",
+      "15 hizmet yılını tamamlamış olmak",
+      "Hizmet şartı aranmaz"
+     ],
+     "a": 1,
+     "e": "3269 m. 15/a-3: başvuru tarihinde 4. hizmet yılını tamamlamış, 8. hizmet yılını bitirmemiş olmak gerekir; ayrıca sicil ortalamasının yüzde 90 ve üzeri olması aranır.",
+     "l": 3,
+     "k": "3269 m. 15"
+    },
+    {
+     "q": "Lise mezunu uzman erbaşların astsubay meslek yüksekokulu giriş sınavına başvurabilmesi için başvuru yılının 1 Ocak’ında kaç yaşını bitirmemiş olması gerekir?",
+     "o": [
+      "22",
+      "25",
+      "27",
+      "29",
+      "30"
+     ],
+     "a": 1,
+     "e": "3269 m. 15/b-4: astsubay meslek yüksekokulu giriş sınavına başvurulan yılın ocak ayının ilk günü itibarıyla 25 yaşını bitirmemiş olmak gerekir; ayrıca en az bir yıl uzman erbaş olarak hizmet şartı aranır.",
+     "l": 3,
+     "k": "3269 m. 15"
+    },
+    {
+     "q": "Uzman erbaşlıktan astsubaylığa geçirilenlerin mecburi hizmet süresi kaç yıldır?",
+     "o": [
+      "5",
+      "8",
+      "10",
+      "15",
+      "20"
+     ],
+     "a": 3,
+     "e": "3269 m. 15/4: astsubaylığa geçirilenlerin mecburi hizmet süresi ilk sözleşmelerinin onaylandığı tarihten itibaren 15 yıldır; uzman erbaşlıkta geçen süreler rütbe bekleme süresinden sayılmaz.",
+     "l": 2,
+     "k": "3269 m. 15"
+    }
+   ]
   }
  ]
 }
