@@ -282,40 +282,47 @@ class _SettingsScreenState extends State<SettingsScreen> {
             child: Padding(
               padding: const EdgeInsets.fromLTRB(16, 14, 16, 16),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                // Netice Sınav > Profil > Görünüm ile aynı düzen: başlık, dört
+                // bölmeli seçici (simgesiz, tam yuvarlak), altında açıklama.
                 Row(children: [
-                  const IconBadge(Icons.contrast_rounded, color: NColors.emerald),
-                  const SizedBox(width: 14),
-                  Expanded(
-                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      Text(tr('Gece ve gündüz modu'), style: const TextStyle(fontWeight: FontWeight.w700)),
-                      Text(
-                          switch (store.themeMode) {
-                            'system' => tr('Sistem: telefonun veya bilgisayarın koyu tema ayarına uyar'),
-                            'light' => tr('Her zaman gündüz görünümü'),
-                            'dark' => tr('Her zaman gece görünümü'),
-                            _ => tr('Otomatik: {0}–{1} arası gündüz, diğer saatlerde gece',
-                                [DayNight.hour(store.dayStartHour), DayNight.hour(store.nightStartHour)]),
-                          },
-                          style: TextStyle(fontSize: 13, color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6))),
-                    ]),
-                  ),
+                  Icon(Icons.dark_mode_outlined, color: NColors.on(context, NColors.emerald)),
+                  const SizedBox(width: 12),
+                  Expanded(child: Text(tr('Gece ve gündüz modu'), style: const TextStyle(fontWeight: FontWeight.w800))),
                 ]),
-                const SizedBox(height: 14),
+                const SizedBox(height: 12),
                 SizedBox(
                   width: double.infinity,
                   child: SegmentedButton<String>(
                     showSelectedIcon: false,
-                    style: ButtonStyle(visualDensity: VisualDensity.compact, padding: WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 4)), textStyle: WidgetStatePropertyAll(Theme.of(context).textTheme.labelLarge?.copyWith(fontSize: 13, fontWeight: FontWeight.w700))),
+                    style: ButtonStyle(
+                      minimumSize: const WidgetStatePropertyAll(Size(0, 48)),
+                      padding: const WidgetStatePropertyAll(EdgeInsets.symmetric(horizontal: 6)),
+                      shape: const WidgetStatePropertyAll(StadiumBorder()),
+                      textStyle: WidgetStatePropertyAll(Theme.of(context).textTheme.labelLarge?.copyWith(fontSize: 15, fontWeight: FontWeight.w600)),
+                    ),
                     segments: [
-                      ButtonSegment(value: 'auto', icon: const Icon(Icons.schedule_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Otomatik'), maxLines: 1, softWrap: false))),
-                      ButtonSegment(value: 'system', icon: const Icon(Icons.brightness_auto_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Sistem'), maxLines: 1, softWrap: false))),
-                      ButtonSegment(value: 'light', icon: const Icon(Icons.light_mode_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gündüz'), maxLines: 1, softWrap: false))),
-                      ButtonSegment(value: 'dark', icon: const Icon(Icons.dark_mode_rounded), label: FittedBox(fit: BoxFit.scaleDown, child: Text(tr('Gece'), maxLines: 1, softWrap: false))),
+                      for (final (value, label) in [
+                        ('auto', tr('Otomatik')),
+                        ('system', tr('Sistem')),
+                        ('light', tr('Gündüz')),
+                        ('dark', tr('Gece')),
+                      ])
+                        ButtonSegment(value: value, label: FittedBox(fit: BoxFit.scaleDown, child: Text(label, maxLines: 1, softWrap: false))),
                     ],
                     selected: {store.themeMode},
                     onSelectionChanged: (v) => store.setThemeMode(v.first),
                   ),
                 ),
+                const SizedBox(height: 10),
+                Text(
+                    switch (store.themeMode) {
+                      'system' => tr('Sistem: telefonun veya bilgisayarın koyu tema ayarına uyar'),
+                      'light' => tr('Her zaman gündüz görünümü'),
+                      'dark' => tr('Her zaman gece görünümü'),
+                      _ => tr('Otomatik: {0}–{1} arası gündüz, diğer saatlerde gece',
+                          [DayNight.hour(store.dayStartHour), DayNight.hour(store.nightStartHour)]),
+                    },
+                    style: TextStyle(fontSize: 13.5, color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.7))),
                 // Otomatik: gündüzün ve gecenin başladığı saat seçilebilir.
                 if (store.themeMode == 'auto') ...[
                   const SizedBox(height: 12),
