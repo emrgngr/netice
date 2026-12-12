@@ -43,6 +43,7 @@ IconData guideIcon(String name) => switch (name) {
       'gavel' => Icons.gavel_rounded,
       'settings' => Icons.tune_rounded,
       'route' => Icons.route_rounded,
+      'public' => Icons.public_rounded,
       _ => Icons.help_outline_rounded,
     };
 
