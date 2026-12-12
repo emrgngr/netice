@@ -1,0 +1,538 @@
+{
+ "id": "kmev_askeri",
+ "name": "Askerî Mevzuat",
+ "color": "0xFF3F6212",
+ "topics": [
+  {
+   "id": "km_tsk_disiplin",
+   "title": "Türk Silahlı Kuvvetleri Disiplin Kanunu (6413)",
+   "minutes": 7,
+   "kaynak": "6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu (RG 16.02.2013/28561)",
+   "summary": [
+    [
+     "Amaç, kapsam ve genel ilkeler (m. 1–6)",
+     "Kanun TSK’da etkin bir disiplin sistemi kurmayı amaçlar; askerî hâkimler hariç subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler, erbaş ve erler ile askerî öğrencileri kapsar. Jandarma ve Sahil Güvenlik personeli ise 7068 sayılı Genel Kolluk Disiplin Kanunu’na tabidir. Disiplinsizlik kasten veya taksirle işlenebilir; aynı fiile birden fazla disiplin cezası verilmez, birden fazla disiplinsizlik oluşursa ağır olanı verilir. Adli soruşturma disiplin soruşturmasını engellemez. Takdir hakkı ölçülü, adaletli ve gerekçeli kullanılır."
+    ],
+    [
+     "Disiplin amirleri (m. 7–10)",
+     "Disiplin amiri olmak için amir konumunda olmak, cezalandırılacak kişiden rütbe veya kıdemce büyük olmak ve subay, astsubay ile uzman erbaşa ceza verecekse sicil verme yetkisine sahip olmak gerekir. Disiplin soruşturması tek kişiyle veya en az üç kişilik heyetle yapılabilir. Üst disiplin amirleri; daha ağır ceza gerektiğinde, olaya bizzat şahit olduklarında, disiplinsizlik makamlarına karşı işlendiğinde, birden fazla birlikten kişi katıldığında veya alt amir cezasız bıraktığında yetki kullanabilir. Amirin ikaz ve eleştirisi disiplin cezası değildir."
+    ],
+    [
+     "Subay, astsubay, uzman erbaş ve sözleşmeli erbaş-erlere cezalar (m. 11–21)",
+     "Cezalar hafiften ağıra: uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi, Silahlı Kuvvetlerden ayırma. İlk dördünü disiplin amirleri; hizmet yerini terk etmeme ve oda hapsini disiplin kurulları ve amirler; ayırmayı yüksek disiplin kurulları verir. Hizmete kısmi süreli devam mesai sonrası günde üç saati ve saat 24.00’ü geçemez. Disiplin kurulu hizmet yerini terk etmemeyi dört ila on gün verir. Oda hapsi barışta yalnız karasuları dışındaki gemilerde uygulanır. İki yıl içinde aynı disiplinsizlik tekrarlanırsa bir derece ağır ceza verilir."
+    ],
+    [
+     "Askerî öğrenciler, erbaş ve erler (m. 22–27)",
+     "Askerî öğrencilere kınama ve izinsizlik (hafta sonu tatilinden yararlandırmama) verilir; öğrenci disiplin kurulu izinsizliği üç ila altı hafta sonu verir. Erbaş ve erlere izinsizlik, ilave hizmet yükleme (günde en fazla sekiz saat), oda hapsi ve hizmetten men verilir. Hizmetten men disiplin kurulunca 15 ila 30 gün verilir; uyuşturucu kullanan erbaş ve ere 20 ila 40 gün hizmetten men verilir. Hizmetten men ve oda hapsi askerlik süresine eklenir."
+    ],
+    [
+     "Tedbirler, kurullar, zamanaşımı ve itiraz (m. 28–44)",
+     "Geçici kontrol altına alma 24 saati geçemez; 12 saati aşarsa yakınlara ve üst amire bilgi verilir. Görevden uzaklaştırma 15 iş gününe kadar verilir, bir katı uzatılabilir, bakan onayıyla bir yıla kadar çıkabilir. Disiplin kurulu en az binbaşı rütbesinde başkan, meslekte beş yılını doldurmuş bir subay ve bir astsubaydan oluşur; her yıl aralıkta bir yıllığına görevlendirilir. Amir ceza veremez: öğrenmeden itibaren bir ay, her hâlde fiilden itibaren iki yıl. Savunma süresi iki iş gününden (yüksek disiplin kurulunda üç) az, beş iş gününden fazla olamaz. Amir cezasına iki iş günü, kurul kararına beş iş günü içinde itiraz edilir."
+    ]
+   ],
+   "mustKnow": [
+    "Kapsam: askerî hâkimler hariç TSK personeli ve askerî öğrenciler (m. 2).",
+    "Aynı fiile birden fazla disiplin cezası verilmez; ağır olan verilir (m. 4).",
+    "Adli soruşturma disiplin soruşturmasını engellemez (m. 5).",
+    "7 ceza: uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi, ayırma (m. 11).",
+    "Ayırma cezasını yüksek disiplin kurulları verir (m. 11, 13).",
+    "Hizmete kısmi süreli devam: günde 3 saat, en geç 24.00 (m. 12).",
+    "Erbaş ve er: izinsizlik, ilave hizmet yükleme, oda hapsi, hizmetten men (m. 25).",
+    "Disiplin kurulu: binbaşı başkan + subay + astsubay, 3 kişi (m. 33).",
+    "Zamanaşımı: amir 1 ay/2 yıl; kurul 6 ay/2 yıl (m. 39).",
+    "İtiraz: amir cezasına 2 iş günü, kurul kararına 5 iş günü (m. 41–42)."
+   ],
+   "haps": [
+    {
+     "f": "UKH-AHO-A",
+     "b": "Ceza sırası: Uyarma, Kınama, Hizmete kısmi süreli devam, Aylıktan kesme, Hizmet yerini terk etmeme, Oda hapsi, Ayırma.",
+     "hot": true
+    },
+    {
+     "f": "2 iş günü / 5 iş günü",
+     "b": "Disiplin amirinin cezasına 2, disiplin kurulu kararına 5 iş günü içinde itiraz edilir.",
+     "hot": true
+    },
+    {
+     "f": "1 ay – 2 yıl",
+     "b": "Amir, öğrenmeden itibaren 1 ay ve fiilden itibaren 2 yıl geçince ceza veremez.",
+     "hot": true
+    },
+    {
+     "f": "24 saat kontrol",
+     "b": "Geçici kontrol altına alma en fazla 24 saattir; 12 saati aşarsa yakınlara bilgi verilir.",
+     "hot": false
+    },
+    {
+     "f": "Askerî öğrenci: 2 ceza",
+     "b": "Askerî öğrencilere yalnız kınama ve izinsizlik cezası verilir.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "6413 sayılı TSK Disiplin Kanunu aşağıdakilerden hangisini kapsamaz?",
+     "o": [
+      "Subaylar",
+      "Uzman erbaşlar",
+      "Askerî öğrenciler",
+      "Askerî hâkimler",
+      "Erbaş ve erler"
+     ],
+     "a": 3,
+     "e": "6413 m. 2: Kanun askerî hâkimler hariç subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler, erbaş ve erler ile askerî öğrencileri kapsar.",
+     "l": 1,
+     "k": "6413 m. 2"
+    },
+    {
+     "q": "6413 sayılı Kanun’a göre bir fiilin birden fazla disiplinsizlik oluşturması hâlinde ne yapılır?",
+     "o": [
+      "Tüm cezalar ayrı ayrı verilir",
+      "Ağır olan disiplin cezası verilir",
+      "Hafif olan verilir",
+      "Ceza verilmez",
+      "Kurul karar verir"
+     ],
+     "a": 1,
+     "e": "6413 m. 4/3: bir fiilin birden fazla disiplinsizlik teşkil etmesi hâlinde ağır olan disiplin cezası verilir; m. 4/2: aynı fiile birden fazla disiplin cezası verilemez.",
+     "l": 1,
+     "k": "6413 m. 4"
+    },
+    {
+     "q": "Aynı fiil nedeniyle adli soruşturma yapılması disiplin işlemini nasıl etkiler?",
+     "o": [
+      "Disiplin işlemi durur",
+      "Adli soruşturma, disiplin soruşturması ve cezasını engellemez",
+      "Disiplin cezası verilemez",
+      "Ceza mahkemesi kararı beklenmek zorundadır",
+      "Disiplin cezası yarıya iner"
+     ],
+     "a": 1,
+     "e": "6413 m. 5: adli soruşturma veya kovuşturma, aynı fiil nedeniyle ayrıca disiplin soruşturması yapılmasını, ceza verilmesini ve yerine getirilmesini engellemez.",
+     "l": 2,
+     "k": "6413 m. 5"
+    },
+    {
+     "q": "Disiplin soruşturması heyetle yapılacaksa heyet en az kaç kişiden oluşur?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "a": 1,
+     "e": "6413 m. 7/2: disiplin soruşturmacısı olarak tek kişi veya en az 3 kişiden oluşan bir heyet görevlendirilebilir.",
+     "l": 2,
+     "k": "6413 m. 7"
+    },
+    {
+     "q": "Subaya disiplin cezası verecek disiplin amirinde aranmayan şart hangisidir?",
+     "o": [
+      "Amir konumunda olmak",
+      "Rütbe veya kıdemce büyük olmak",
+      "Sicil verme yetkisine sahip olmak",
+      "Hukuk fakültesi mezunu olmak",
+      "Hepsi aranır"
+     ],
+     "a": 3,
+     "e": "6413 m. 8/3: disiplin amiri olmak için amir konumunda olmak, rütbe veya kıdemce büyük olmak ve subay, astsubay, uzman erbaşa ceza verilecekse sicil verme yetkisine sahip olmak gerekir.",
+     "l": 2,
+     "k": "6413 m. 8"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi disiplin cezası sayılmaz?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Amirin maiyetini sözlü olarak ikaz etmesi",
+      "Aylıktan kesme",
+      "Oda hapsi"
+     ],
+     "a": 2,
+     "e": "6413 m. 10/1: amirin maiyetine hatalarını göstermesi, eleştirmesi, sözlü veya yazılı ikazı disiplin cezası sayılmaz.",
+     "l": 1,
+     "k": "6413 m. 10"
+    },
+    {
+     "q": "Subay ve astsubaylara verilebilecek disiplin cezalarından en ağırı hangisidir?",
+     "o": [
+      "Oda hapsi",
+      "Hizmet yerini terk etmeme",
+      "Silahlı Kuvvetlerden ayırma",
+      "Aylıktan kesme",
+      "Kınama"
+     ],
+     "a": 2,
+     "e": "6413 m. 11: ceza sıralaması uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi ve en ağır olarak Silahlı Kuvvetlerden ayırmadır.",
+     "l": 1,
+     "k": "6413 m. 11"
+    },
+    {
+     "q": "Silahlı Kuvvetlerden ayırma cezasını hangi merci verir?",
+     "o": [
+      "Disiplin amiri",
+      "Disiplin kurulu",
+      "Yüksek disiplin kurulu",
+      "Askerî mahkeme",
+      "Garnizon komutanı"
+     ],
+     "a": 2,
+     "e": "6413 m. 11/2 ve m. 13/2: Silahlı Kuvvetlerden ayırma cezası Millî Savunma Bakanlığı ve kuvvet komutanlıklarında oluşturulan yüksek disiplin kurulları tarafından verilir.",
+     "l": 1,
+     "k": "6413 m. 11, 13"
+    },
+    {
+     "q": "Hizmete kısmi süreli devam cezası mesai sonrasında günde en fazla kaç saat uygulanır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+     ],
+     "a": 2,
+     "e": "6413 m. 12/3: bu ceza mesai sonrasında günde 3 saati ve her hâlde saat 24.00’ü geçmeyecek şekilde yerine getirilir; tatil günlerinde uygulanmaz.",
+     "l": 2,
+     "k": "6413 m. 12"
+    },
+    {
+     "q": "Disiplin kurulları hizmet yerini terk etmeme cezasını kaç gün arasında verebilir?",
+     "o": [
+      "1–3 gün",
+      "4–10 gün",
+      "10–30 gün",
+      "15–30 gün",
+      "20–40 gün"
+     ],
+     "a": 1,
+     "e": "6413 m. 12/5: hizmet yerini terk etmeme cezası disiplin kurulları tarafından dört ila on güne kadar verilebilir.",
+     "l": 2,
+     "k": "6413 m. 12"
+    },
+    {
+     "q": "Barış zamanında subay ve astsubaylara oda hapsi cezası hangi durumda verilebilir?",
+     "o": [
+      "Her disiplinsizlikte",
+      "Yalnız Türk karasuları dışındaki gemilerde, orada işlenen ilgili disiplinsizlikler için",
+      "Yalnız tatbikatlarda",
+      "Garnizon dışında",
+      "Hiçbir zaman"
+     ],
+     "a": 1,
+     "e": "6413 m. 12/6-b: barış zamanında oda hapsi, Türk karasuları dışındaki gemilerde görev yapan personele orada işlenen ve hizmet yerini terk etmemeyi gerektiren disiplinsizlikler için gemi komutanınca verilebilir.",
+     "l": 3,
+     "k": "6413 m. 12"
+    },
+    {
+     "q": "Disiplinsizliğin işlendiği tarihten geriye doğru iki yıl içinde aynı disiplinsizlikten ceza almış personele ne yapılır?",
+     "o": [
+      "Aynı ceza verilir",
+      "Ayırma hariç bir derece ağır ceza verilir",
+      "Doğrudan ayırma cezası verilir",
+      "Ceza verilmez",
+      "İki kat ceza verilir"
+     ],
+     "a": 1,
+     "e": "6413 m. 14/1: iki yıl içinde aynı disiplinsizlikten ceza almış olma hâlinde Silahlı Kuvvetlerden ayırma hariç bir derece ağır ceza verilir.",
+     "l": 2,
+     "k": "6413 m. 14"
+    },
+    {
+     "q": "Disiplin amirleri hangi cezaları gerektiren disiplinsizliklerde ceza vermeyebilir?",
+     "o": [
+      "Oda hapsi ve ayırma",
+      "Uyarma, kınama ve hizmete kısmi süreli devam",
+      "Aylıktan kesme ve oda hapsi",
+      "Yalnız ayırma",
+      "Hiçbirinde"
+     ],
+     "a": 1,
+     "e": "6413 m. 14/3: disiplin amirleri uyarma, kınama ve hizmete kısmi süreli devam cezalarını gerektiren disiplinsizliklerde ceza vermeyebilir.",
+     "l": 2,
+     "k": "6413 m. 14"
+    },
+    {
+     "q": "Usulüne uygun verilen bir emir üzerine amirini alenen eleştirmek hangi disiplinsizliktir?",
+     "o": [
+      "Emre itaatsizlik",
+      "Emri mütalaa etmek",
+      "Amire saygısızlık",
+      "Tahrik",
+      "Hoşnutsuzluk yaratmak"
+     ],
+     "a": 1,
+     "e": "6413 m. 15/1-a: emri mütalaa etmek, emrin uygun olmadığı gibi gerekçelerle amiri alenen eleştirmek veya itirazda bulunmaktır ve uyarma cezasını gerektirir. Emrin kanunsuz olduğu kanaatini amire bildirmek disiplinsizlik değildir.",
+     "l": 2,
+     "k": "6413 m. 15"
+    },
+    {
+     "q": "Mesaiye özürsüz geç gelmek veya erken ayrılmak hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 0,
+     "e": "6413 m. 15/1-ç: mesai çizelgesine uymamak uyarma cezasını gerektiren disiplinsizliktir.",
+     "l": 1,
+     "k": "6413 m. 15"
+    },
+    {
+     "q": "Talebini askerî silsileye uymadan doğrudan üst amirlere iletmek hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Hizmete kısmi süreli devam",
+      "Aylıktan kesme",
+      "Oda hapsi"
+     ],
+     "a": 1,
+     "e": "6413 m. 16/1-ç: askerî silsileyi bozarak hareket etmek kınama cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 16"
+    },
+    {
+     "q": "Görev yerinden yirmi dört saati geçmeyecek şekilde kaçmak hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Hizmete kısmi süreli devam",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 2,
+     "e": "6413 m. 17/1-b: görev yerini 24 saati geçmeyecek şekilde izinsiz terk etmek hizmete kısmi süreli devam cezasını gerektirir. Yedi günü aşmayan kaçma ise hizmet yerini terk etmeme cezasıdır.",
+     "l": 2,
+     "k": "6413 m. 17"
+    },
+    {
+     "q": "Hastalığını abartarak veya olmayan bir rahatsızlığı varmış gibi göstererek mesaiden kaçmaya ne ad verilir?",
+     "o": [
+      "Temaruz",
+      "Firar",
+      "Tahrik",
+      "Ketumiyet",
+      "Mütalaa"
+     ],
+     "a": 0,
+     "e": "6413 m. 17/1-c: temaruz, hastalığını abartmak veya olmayan rahatsızlığı varmış gibi göstererek mesainin bir kısmına katılmamaktır; hizmete kısmi süreli devam cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 17"
+    },
+    {
+     "q": "Resmî üniformayla bara veya kumarhaneye girmek hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 2,
+     "e": "6413 m. 18/1-e: resmî üniforma ile genelev, kumarhane, meyhane, bar ve yasaklanmış yerlere girmek aylıktan kesme cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 18"
+    },
+    {
+     "q": "Askerî kimliğini veya görevine ilişkin konum bilgisini izinsiz sosyal medyada paylaşmak hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Silahlı Kuvvetlerden ayırma"
+     ],
+     "a": 3,
+     "e": "6413 m. 19/1-n (7517 sayılı Kanunla eklendi): askerî kimlik, görev veya faaliyetleri ile konum bilgisini izinsiz medya ve sosyal medyada yayınlamak hizmet yerini terk etmeme cezasını gerektirir.",
+     "l": 3,
+     "k": "6413 m. 19"
+    },
+    {
+     "q": "Göreve sarhoş gelmek hangi cezayı gerektiren disiplinsizliktir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 3,
+     "e": "6413 m. 19/1-ı: tıbbi raporla ispatlanmak veya gizlenemeyecek derecede olmak şartıyla göreve sarhoş gelmek hizmet yerini terk etmeme cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 19"
+    },
+    {
+     "q": "Kesintisiz olarak bir yıldan fazla firar hâlinde bulunmak hangi cezayı gerektirir?",
+     "o": [
+      "Hizmet yerini terk etmeme",
+      "Oda hapsi",
+      "Aylıktan kesme",
+      "Silahlı Kuvvetlerden ayırma",
+      "Kınama"
+     ],
+     "a": 3,
+     "e": "6413 m. 20/1-e: geçerli mazeret olmaksızın kesintisiz bir yıldan fazla izin tecavüzü veya firar, Silahlı Kuvvetlerden ayırma cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 20"
+    },
+    {
+     "q": "Askerî öğrencilere verilebilecek disiplin cezaları hangileridir?",
+     "o": [
+      "Uyarma ve kınama",
+      "Kınama ve izinsizlik",
+      "İzinsizlik ve oda hapsi",
+      "Kınama ve okuldan çıkarma",
+      "Aylıktan kesme ve kınama"
+     ],
+     "a": 1,
+     "e": "6413 m. 22: askerî öğrencilere ağırlık sırasına göre kınama ve izinsizlik cezaları verilebilir.",
+     "l": 1,
+     "k": "6413 m. 22"
+    },
+    {
+     "q": "Erbaş ve erlere verilebilecek cezalardan en ağırı hangisidir?",
+     "o": [
+      "İzinsizlik",
+      "İlave hizmet yükleme",
+      "Oda hapsi",
+      "Hizmetten men",
+      "Kınama"
+     ],
+     "a": 3,
+     "e": "6413 m. 25: erbaş ve erlere ağırlık sırasına göre izinsizlik, ilave hizmet yükleme, oda hapsi ve hizmetten men cezaları verilir.",
+     "l": 2,
+     "k": "6413 m. 25"
+    },
+    {
+     "q": "İlave hizmet yükleme cezasında erbaş ve er günde en fazla kaç saat görevlendirilebilir?",
+     "o": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 3,
+     "e": "6413 m. 26/2: ilave hizmet yükleme cezasında görevlendirme günde 8 saatten fazla olamaz.",
+     "l": 2,
+     "k": "6413 m. 26"
+    },
+    {
+     "q": "Disiplin kurulları erbaş ve erlere hizmetten men cezasını kaç gün arasında verir?",
+     "o": [
+      "4–10 gün",
+      "10–20 gün",
+      "15–30 gün",
+      "20–40 gün",
+      "30–60 gün"
+     ],
+     "a": 2,
+     "e": "6413 m. 26/4: hizmetten men cezası disiplin kurullarınca on beş günden az olmamak üzere otuz güne kadar verilir.",
+     "l": 2,
+     "k": "6413 m. 26"
+    },
+    {
+     "q": "Uyuşturucu kullanan ere disiplin kurulunca verilecek hizmetten men cezası kaç gün arasındadır?",
+     "o": [
+      "10–20 gün",
+      "15–30 gün",
+      "20–40 gün",
+      "30–60 gün",
+      "40–90 gün"
+     ],
+     "a": 2,
+     "e": "6413 ek m. 1: uyuşturucu veya uyarıcı madde kullanan erbaş ve erlere disiplin kurullarınca yirmi günden az olmamak üzere kırk güne kadar hizmetten men cezası verilir.",
+     "l": 3,
+     "k": "6413 ek m. 1"
+    },
+    {
+     "q": "Geçici olarak kontrol altına alma tedbiri en fazla ne kadar sürebilir?",
+     "o": [
+      "6 saat",
+      "12 saat",
+      "24 saat",
+      "48 saat",
+      "4 gün"
+     ],
+     "a": 2,
+     "e": "6413 m. 28/2: kontrol altında bulundurma 24 saati geçemez; 12 saati geçerse yakınlarına ve üst disiplin amirine bilgi verilir.",
+     "l": 2,
+     "k": "6413 m. 28"
+    },
+    {
+     "q": "Disiplin kurulunun başkanı en az hangi rütbede olmalıdır?",
+     "o": [
+      "Üsteğmen",
+      "Yüzbaşı",
+      "Binbaşı",
+      "Yarbay",
+      "Albay"
+     ],
+     "a": 2,
+     "e": "6413 m. 33/1: disiplin kurulu asgari binbaşı rütbesinde bir başkan ile meslekte beş yılını tamamlamış bir subay ve bir astsubaydan oluşur.",
+     "l": 2,
+     "k": "6413 m. 33"
+    },
+    {
+     "q": "Disiplin amiri, disiplinsizliği öğrendiği tarihten itibaren ne kadar süre geçince ceza veremez?",
+     "o": [
+      "On beş gün",
+      "Bir ay",
+      "Üç ay",
+      "Altı ay",
+      "Bir yıl"
+     ],
+     "a": 1,
+     "e": "6413 m. 39/1: disiplin amirleri öğrenmeden itibaren bir ay ve her hâlde fiilden itibaren iki yıl geçtikten sonra ceza veremez.",
+     "l": 2,
+     "k": "6413 m. 39"
+    },
+    {
+     "q": "Disiplin amiri tarafından verilen cezaya karşı itiraz süresi nedir?",
+     "o": [
+      "Tebliğden itibaren iki iş günü",
+      "Beş iş günü",
+      "Yedi gün",
+      "On beş gün",
+      "Otuz gün"
+     ],
+     "a": 0,
+     "e": "6413 m. 41/1: disiplin amirinin verdiği cezaya tebliğden itibaren iki iş günü içinde bir üst disiplin amirine yazılı itiraz edilir; üst amir üç iş günü içinde karar verir.",
+     "l": 2,
+     "k": "6413 m. 41"
+    },
+    {
+     "q": "Disiplin kurulu kararlarına karşı itiraz süresi nedir?",
+     "o": [
+      "İki iş günü",
+      "Üç iş günü",
+      "Beş iş günü",
+      "On iş günü",
+      "Otuz gün"
+     ],
+     "a": 2,
+     "e": "6413 m. 42/1: disiplin kurulu kararlarına tebliğinden itibaren beş iş günü içinde bir üst komutanlığın disiplin kuruluna iletilmek üzere itiraz edilebilir.",
+     "l": 2,
+     "k": "6413 m. 42"
+    },
+    {
+     "q": "6413 sayılı Kanun’a göre subaylara verilen hangi cezaya karşı iptal davası açılamaz?",
+     "o": [
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Kınama",
+      "Silahlı Kuvvetlerden ayırma",
+      "Oda hapsi"
+     ],
+     "a": 2,
+     "e": "6413 m. 43/1: subay, astsubay, uzman erbaş ve sözleşmeli erbaş-erlere verilen uyarma, kınama ve hizmete kısmi süreli devam cezaları ile askerî öğrenci, erbaş ve erlere verilen cezalar hariç diğer cezalara karşı iptal davası açılabilir.",
+     "l": 3,
+     "k": "6413 m. 43"
+    }
+   ]
+  }
+ ]
+}
