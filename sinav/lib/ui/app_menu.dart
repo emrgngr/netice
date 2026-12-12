@@ -14,6 +14,7 @@ import '../core/content.dart';
 import '../core/library.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
+import '../core/quick_answer.dart';
 import '../core/search.dart';
 import '../core/vocab.dart';
 import '../l10n/l10n.dart';
@@ -485,6 +486,7 @@ class _SearchScreenState extends State<SearchScreen> {
   late final _q = TextEditingController(text: widget.query);
   List<SearchEntry>? _index;
   List<SearchEntry> _results = const [];
+  QuickAnswer? _quick;
   int _sel = 0;
 
   @override
@@ -505,8 +507,10 @@ class _SearchScreenState extends State<SearchScreen> {
 
   void _run() {
     final r = runSearch(_index!, _q.text, perKind: 8, limit: 48);
+    final quick = quickAnswer(_q.text);
     setState(() {
       _results = r;
+      _quick = quick;
       _sel = 0;
     });
   }
@@ -515,6 +519,13 @@ class _SearchScreenState extends State<SearchScreen> {
     final o = widget.origin;
     Navigator.pop(context);
     if (o != null && o.mounted) openSearchResult(o, e);
+  }
+
+  /// Arama sayfasını kapatıp açan sayfada [go] çalıştırır.
+  void _go(void Function(BuildContext) go) {
+    final o = widget.origin;
+    Navigator.pop(context);
+    if (o != null && o.mounted) go(o);
   }
 
   KeyEventResult _key(FocusNode _, KeyEvent ev) {
@@ -619,7 +630,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   style: TextStyle(color: c.sub)),
               const SizedBox(height: 16),
               Wrap(spacing: 8, runSpacing: 8, children: [
-                for (final s in [tr('Anayasa'), tr('Paragraf'), tr('Podcast'), tr('Puan hesaplama'), tr('Sınav takvimi'), tr('Düello'), tr('Mülakat')])
+                for (final s in [tr('İfade alma'), tr('Gözaltı süresi'), tr('Anayasa'), tr('Paragraf'), tr('Podcast'), tr('Puan hesaplama'), tr('Sınav takvimi'), tr('Düello'), tr('Mülakat')])
                   ActionChip(
                     label: Text(s),
                     onPressed: () {
@@ -629,7 +640,7 @@ class _SearchScreenState extends State<SearchScreen> {
                   ),
               ]),
             ])
-          : _results.isEmpty
+          : _results.isEmpty && _quick == null
               ? Center(
                   child: Padding(
                     padding: const EdgeInsets.all(24),
@@ -637,7 +648,94 @@ class _SearchScreenState extends State<SearchScreen> {
                         textAlign: TextAlign.center, style: TextStyle(color: c.sub)),
                   ),
                 )
-              : ListView(padding: const EdgeInsets.fromLTRB(8, 0, 8, 24), children: rows),
+              : ListView(padding: const EdgeInsets.fromLTRB(8, 0, 8, 24), children: [
+                  if (_quick case final q?)
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(8, 12, 8, 4),
+                      child: QuickAnswerCard(
+                        answer: q,
+                        onTopic: () => _go((c) => _push(c, TopicScreen(topic: q.topic))),
+                        onQuiz: () => _go((c) {
+                          final qs = validQuestions(q.topic.questions);
+                          if (qs.isEmpty) return;
+                          _push(c, QuizScreen(title: q.topic.title, examId: ProgressScope.read(c).activeExam, questions: qs, mode: QuizMode.practice));
+                        }),
+                      ),
+                    ),
+                  ...rows,
+                ]),
+    );
+  }
+}
+
+
+/// Aramanın üstündeki "Hızlı cevap" kartı: kısa bilgi, dayanak, resmî metnin
+/// güncellik tarihi ve resmî kaynak bağlantısı; konuya ve sorulara geçiş.
+class QuickAnswerCard extends StatelessWidget {
+  final QuickAnswer answer;
+  final VoidCallback onTopic;
+  final VoidCallback onQuiz;
+  const QuickAnswerCard({super.key, required this.answer, required this.onTopic, required this.onQuiz});
+
+  static String _tarih(DateTime d) => '${d.day.toString().padLeft(2, '0')}.${d.month.toString().padLeft(2, '0')}.${d.year}';
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final a = answer;
+    final ks = a.kanunlar;
+    final kaynak = ks.isNotEmpty ? ks.map((k) => k.ad).join(', ') : (a.topic.source ?? a.topic.title);
+    final gun = ks.map((k) => k.metinGunu).whereType<DateTime>().fold<DateTime?>(null, (m, d) => m == null || d.isBefore(m) ? d : m);
+    Widget part(QuickPart p, {bool main = false}) => Padding(
+          padding: EdgeInsets.only(top: main ? 6 : 10),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(p.heading, style: TextStyle(color: c.ink, fontWeight: FontWeight.w800, fontSize: main ? 16 : 14)),
+            const SizedBox(height: 3),
+            Text(p.text, maxLines: main ? null : 3, overflow: main ? null : TextOverflow.ellipsis, style: TextStyle(color: main ? c.ink : c.sub, fontSize: main ? 14.5 : 13.5, height: 1.4)),
+          ]),
+        );
+    return SCard(
+      padding: const EdgeInsets.all(16),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Icon(Icons.bolt_rounded, color: c.accInk, size: 20),
+          const SizedBox(width: 6),
+          Text(tr('Hızlı cevap'), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800, fontSize: 13, letterSpacing: .4)),
+          const Spacer(),
+          Flexible(child: Text(a.topic.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(color: c.mute, fontSize: 12))),
+        ]),
+        part(a.main, main: true),
+        for (final p in a.more) part(p),
+        const SizedBox(height: 12),
+        Container(
+          width: double.infinity,
+          padding: const EdgeInsets.all(10),
+          decoration: BoxDecoration(color: c.bg2, borderRadius: BorderRadius.circular(12)),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr('Kaynak: {0}', [kaynak]), style: TextStyle(color: c.sub, fontSize: 12.5, fontWeight: FontWeight.w600)),
+            if (gun != null) ...[
+              const SizedBox(height: 2),
+              Text(tr('Resmî metne göre güncellendi: {0}', [_tarih(gun)]), style: TextStyle(color: c.sub, fontSize: 12.5)),
+            ],
+          ]),
+        ),
+        const SizedBox(height: 10),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          FilledButton.icon(
+            onPressed: onTopic,
+            style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
+            icon: const Icon(Icons.menu_book_outlined, size: 18),
+            label: Text(tr('Konunun tamamı')),
+          ),
+          OutlinedButton.icon(onPressed: onQuiz, icon: const Icon(Icons.quiz_outlined, size: 18), label: Text(tr('Soru çöz'))),
+          if (ks.isNotEmpty)
+            OutlinedButton.icon(
+              onPressed: () => ks.length == 1 ? openKanun(ks.first) : MevzuatScreen.open(context, topicId: a.topic.id),
+              icon: const Icon(Icons.gavel_rounded, size: 18),
+              label: Text(tr('Resmî metin')),
+            ),
+        ]),
+      ]),
     );
   }
 }
