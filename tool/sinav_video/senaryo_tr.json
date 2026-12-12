@@ -5,8 +5,8 @@
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "15.800+ SORU.\nTÜM SINAVLAR.",
-   "metin": "On beş bin sekiz yüzü aşkın soru, üç yüz kırk beş konu; tüm sınavlar tek uygulamada: Netice Sınav.",
+   "manset": "37.400+ SORU.\nTÜM SINAVLAR.",
+   "metin": "Otuz yedi bini aşkın soru, dört yüzü aşkın konu; Türkiye'nin ve dünyanın sınavları tek uygulamada: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -25,8 +25,7 @@
      ]
     }
    ],
-   "ekran_pc": "pc_00_ilk_acilis",
-   "rozet": "YENİ SÜRÜM 1.0.7"
+   "ekran_pc": "pc_00_ilk_acilis"
   },
   {
    "id": "k_ozet",
@@ -162,28 +161,44 @@
    ]
   },
   {
-   "id": "k_mevzuat",
+   "id": "k_dunya",
    "tur": "ekran",
-   "ekran": "tel_75_mevzuat_karti",
-   "ekran_pc": "pc_75_mevzuat_karti",
-   "manset": "MEVZUAT DEĞİŞTİ Mİ?\nHABERİN OLUR.",
+   "ekran": "tel_87_uluslararasi",
+   "ekran_pc": "pc_87_uluslararasi",
+   "manset": "DÜNYANIN SINAVLARI\nDA BURADA",
    "rozet": "YENİ",
-   "metin": "Mevzuat değişince kart çıkar, eskiyen sorular kendiliğinden kalkar.",
+   "metin": "Uluslararası dil ve üniversite sınavları da burada; seçtiğin dilin sınavları en başta.",
    "isaretler": [
     {
      "kutu": [
-      16,
-      94,
-      374,
-      382
+      18,
+      153,
+      372,
+      225
      ],
-     "kelime": "kart",
-     "yazi": "Mevzuat kartı",
+     "kelime": "Uluslararası",
+     "yazi": "180+ sınav",
      "kutu_pc": [
-      275,
-      95,
-      838,
-      308
+      241,
+      149,
+      1125,
+      222
+     ]
+    },
+    {
+     "kutu": [
+      18,
+      250,
+      372,
+      540
+     ],
+     "kelime": "dilin",
+     "yazi": "İngilizce yeterlik",
+     "kutu_pc": [
+      241,
+      282,
+      1125,
+      704
      ]
     }
    ]
@@ -222,7 +237,7 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. Kamu Personeli Seçme Sınavı'ndan Liselere Geçiş Sistemi'ne, Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan polis ve askerî sınavlara kadar; on beş bin sekiz yüzü aşkın özgün soruyla hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
+     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. Kamu Personeli Seçme Sınavı'ndan Liselere Geçiş Sistemi'ne, Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan polis ve askerî sınavlara, uluslararası dil ve üniversite sınavlarına kadar; otuz yedi bini aşkın soruyla hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
     },
     {
      "id": "d_vaat",
@@ -420,14 +435,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "345 konu, 15.800'den fazla soru",
+     "baslik": "420+ konu, 37.400'den fazla soru",
      "maddeler": [
-      "345 konuda 15.800'den fazla özgün soru",
+      "17.100+ özgün ve 20.300+ açık kaynaklı soru",
       "Öğretmenlik: Akademiye Giriş Sınavı ve 25 alan bilgisi branşı",
       "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "Yabancı dil sınavında 23 dil"
      ],
-     "metin": "Soru bankası on beş bin sekiz yüzü aştı; üç yüz kırk beş konunun hepsinde soru var. Liselere Geçiş Sistemi için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü; öğretmen adayları için Milli Eğitim Bakanlığı Akademiye Giriş Sınavı ve yirmi beş Öğretmenlik Alan Bilgisi Testi branşının tamamı geldi. Yabancı Dil Bilgisi Seviye Tespit Sınavı'nda yirmi üç dil var.",
+     "metin": "Soru bankası otuz yedi bini aştı; on yedi bini aşkın özgün sorunun yanında açık lisanslı kaynaklardan yirmi bini aşkın soru var. Liselere Geçiş Sistemi için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü; öğretmen adayları için Milli Eğitim Bakanlığı Akademiye Giriş Sınavı ve yirmi beş Öğretmenlik Alan Bilgisi Testi branşının tamamı geldi. Yabancı Dil Bilgisi Seviye Tespit Sınavı'nda yirmi üç dil var.",
      "isaretler": [
       {
        "kutu": [
@@ -670,6 +685,32 @@
       }
      ],
      "ekran_pc": "pc_07_deneme"
+    },
+    {
+     "id": "d_serit",
+     "tur": "ekran",
+     "ekran": "tel_58_soru_seridi",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "Soru şeridi ve işaretleme",
+     "maddeler": [
+      "Cevaplı yeşil, boş gri, işaretli turuncu",
+      "Emin olmadığın soruyu işaretle",
+      "Kaydırarak ya da klavyeyle soru değiştir"
+     ],
+     "metin": "Denemede üstteki soru şeridi seninle birlikte ilerler. Cevapladığın sorular yeşil, boşlar gri görünür. Emin olmadığın soruyu işaretle, sonra dönüp bak. Sorular arasında kaydırarak geçebilirsin; bilgisayarda ok tuşları ve şık harfleri de çalışır."
+    },
+    {
+     "id": "d_tum_sorular",
+     "tur": "ekran",
+     "ekran": "tel_59_tum_sorular",
+     "ekran_pc": "pc_58_soru_seridi",
+     "baslik": "Tüm sorular paneli",
+     "maddeler": [
+      "Bütün sorular ders ders",
+      "Boş, işaretli, cevaplı süzgeci",
+      "Numaraya dokun, o soruya git"
+     ],
+     "metin": "Tüm sorular paneli denemenin bütün sorularını ders ders gösterir. Boş, işaretli ya da cevaplı süzgeciyle aradığın soruyu bul, numarasına dokun ve o soruya git. Bilgisayarda bu panel sağda hep açık durur."
     },
     {
      "id": "d_sonuc",
@@ -1598,6 +1639,51 @@
    ]
   },
   {
+   "id": "sinavlar",
+   "baslik": "Ulusal ve uluslararası sınavlar",
+   "sahneler": [
+    {
+     "id": "d_sinav_liste",
+     "tur": "ekran",
+     "ekran": "tel_86_sinav_listesi",
+     "ekran_pc": "pc_86_sinav_listesi",
+     "baslik": "Sınavlarım",
+     "maddeler": [
+      "Ulusal sınavlar: seçtiğin dilin ülkesi",
+      "Uluslararası sınavlar",
+      "Diğer ülkelerin sınavları"
+     ],
+     "metin": "Sınavlarım listesi üç başlıkta toplanır: ulusal sınavlar, uluslararası sınavlar ve diğer ülkelerin sınavları. Ulusal sınavlar uygulamanın diline göre değişir; Türkçede Türkiye'nin sınavları en başta görünür. Kutucukla sınav ekle, karta dokunarak ana sınavını seç."
+    },
+    {
+     "id": "d_sinav_dunya",
+     "tur": "ekran",
+     "ekran": "tel_87_uluslararasi",
+     "ekran_pc": "pc_87_uluslararasi",
+     "baslik": "Uluslararası sınavlar",
+     "maddeler": [
+      "İngilizce yeterlik, yurt dışı üniversite",
+      "Almanca, Fransızca, İspanyolca, Asya dilleri",
+      "Sorular sınavın kendi dilinde"
+     ],
+     "metin": "Uluslararası sınavlarda İngilizce yeterlik sınavları, yurt dışı üniversite ve lisansüstü sınavları, Almanca, Fransızca, İspanyolca, Çince, Japonca ve Korece dil sınavları var. Sorular sınavın kendi dilindedir. Ülke ülke diğer sınavlar da ayrı başlıkta."
+    },
+    {
+     "id": "d_acik_kaynak",
+     "tur": "ekran",
+     "ekran": "tel_88_acik_kaynaklar",
+     "ekran_pc": "pc_88_acik_kaynaklar",
+     "baslik": "Açık kaynaklar ve lisanslar",
+     "maddeler": [
+      "Matematik problemleri, çeviri cümleleri",
+      "Vatandaşlık soruları, telifsiz edebî metinler",
+      "Her soruda kaynak ve lisans"
+     ],
+     "metin": "On yedi bini aşkın soru bizim yazdığımız özgün sorulardır. Bunlara ticari kullanıma izin veren açık lisanslı kaynaklardan matematik problemleri, yirmi dilde çeviri cümleleri, Amerikan vatandaşlık soruları ve telifsiz edebî metinler eklendi. Her soruda kaynak ve lisans yazar."
+    }
+   ]
+  },
+  {
    "id": "topluluk",
    "baslik": "Lig, Türkiye geneli deneme ve gruplar",
    "sahneler": [
@@ -1737,7 +1823,7 @@
  "_ui": {
   "bolum": "BÖLÜM {0}",
   "kapak_alt": "Tanıtım ve kullanım rehberi",
-  "kapak_rozet": "15.800+ ÖZGÜN SORU",
+  "kapak_rozet": "37.400+ SORU",
   "slogan": "Oku. Çöz. Neticeyi gör.",
   "maddeler": [
    "Ücretsiz indir",

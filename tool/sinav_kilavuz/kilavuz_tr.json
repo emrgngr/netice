@@ -11,11 +11,11 @@
     {
      "baslik": "İlk açılış: sınavını seç",
      "adimlar": [
-      "Uygulamayı ilk açtığında hazırlandığın sınavı seç: KPSS, YKS, YDS, ALES, DGS, LGS, ehliyet, TUS ve daha fazlası.",
+      "Uygulamayı ilk açtığında hazırlandığın sınavı seç: KPSS, YKS, YDS, ALES, DGS, LGS, ehliyet, TUS, IELTS, TOEFL, SAT ve 180'i aşkın sınav.",
       "Birden çok sınava hazırlanıyorsan hepsini ekleyebilirsin; aralarında ana sayfanın üstünden geçiş yaparsın.",
       "Hesap açman gerekmez. Çalışma verilerin yalnız senin cihazında kalır."
      ],
-     "ipucu": "Sınavlarını sonradan Profil > Sınavlarım bölümünden ekleyip çıkarabilirsin.",
+     "ipucu": "Sınavlarını sonradan menüdeki Sınavlarım bölümünden ekleyip çıkarabilirsin.",
      "ekran": "tel_00_ilk_acilis"
     },
     {
@@ -37,6 +37,51 @@
      ],
      "ipucu": "Paket otobüste, kuyrukta ya da ders arasında bitecek kadar kısadır.",
      "ekran": "tel_10_gunluk_paket"
+    }
+   ]
+  },
+  {
+   "id": "sinavlar",
+   "simge": "public",
+   "baslik": "Ulusal ve uluslararası sınavlar",
+   "giris": "Türkiye'nin sınavları, dünyanın dil ve üniversite sınavları ve başka ülkelerin sınavları tek listede.",
+   "video": "sinavlar",
+   "konular": [
+    {
+     "baslik": "Sınavlarım: ulusal ve uluslararası",
+     "adimlar": [
+      "Menüden Sınavlarım bölümünü aç. Sınavlar üç başlıkta toplanır: Ulusal sınavlar, Uluslararası sınavlar ve Diğer ülkelerin sınavları.",
+      "Ulusal sınavlar uygulamanın diline göre değişir: Türkçede Türkiye'nin sınavları, Almancada Almanya'nınkiler en başta görünür.",
+      "Kutucukla sınav ekle ya da çıkar. Karta dokunduğun sınav ana sınavın olur ve ana sayfada öne gelir."
+     ],
+     "ipucu": "Menüde de Ulusal sınavlar ve Uluslararası sınavlar başlıkları var; bir gruba dokununca liste o gruptan açılır.",
+     "ekran": "tel_86_sinav_listesi"
+    },
+    {
+     "baslik": "Uluslararası sınavlar",
+     "adimlar": [
+      "Uluslararası sınavlar başlığında IELTS, TOEFL, PTE, Duolingo, Cambridge, TOEIC, SAT, ACT, GRE, GMAT, Goethe, DELF, DELE, HSK, JLPT, TOPIK ve daha fazlası var.",
+      "Seçtiğin uygulama diliyle ilgili sınavlar en başta görünür.",
+      "Bu sınavların soruları sınavın kendi dilindedir: IELTS İngilizce, Goethe Almanca. İçeriği henüz hazır olmayan sınavlarda İçerik yakında yazar."
+     ],
+     "ekran": "tel_87_uluslararasi"
+    },
+    {
+     "baslik": "Diğer ülkelerin sınavları",
+     "adimlar": [
+      "Diğer ülkelerin sınavları başlığında sınavlar ülke ülke sıralanır: ABD, Birleşik Krallık, Almanya, Azerbaycan ve daha fazlası.",
+      "Ülkeye dokun; o ülkenin sınavları açılır, istediğini ekle.",
+      "Yurt dışında okumak, çalışmak ya da vatandaşlık sınavına girmek istiyorsan buradan başla."
+     ]
+    },
+    {
+     "baslik": "Açık kaynaklar ve lisanslar",
+     "adimlar": [
+      "17.000'i aşkın soru bizim yazdığımız özgün sorulardır. Soru sayısını artırmak için ticari kullanıma izin veren açık lisanslı kaynaklardan 20.000'i aşkın soru eklendi.",
+      "GSM8K matematik problemleri, Tatoeba çeviri cümleleri, ABD vatandaşlık sınavı soruları ve Gutenberg'in telifsiz edebî metinleri bunlardandır.",
+      "Bu sorularda dayanak satırında kaynak ve lisans yazar. Menüden Açık kaynaklar ve lisanslar sayfasını açıp kaynakları ve lisans metinlerini görebilirsin."
+     ],
+     "ekran": "tel_88_acik_kaynaklar"
     }
    ]
   },
@@ -109,10 +154,29 @@
      "baslik": "Süreli deneme",
      "adimlar": [
       "Alttaki Deneme sekmesine dokun.",
-      "Karma deneme ya da ders testi seç. Süre, gerçek sınavdaki soru başına süreye göre ayarlanır.",
+      "Karma deneme ya da ders testi seç. Süre, gerçek sınavdaki soru başına süreye göre ayarlanır; karma denemede sorular ders ders sıralanır.",
       "Cevaplar deneme bitince görünür; netin otomatik hesaplanır."
      ],
      "ekran": "tel_07_deneme"
+    },
+    {
+     "baslik": "Soru şeridi, işaretleme ve kaydırma",
+     "adimlar": [
+      "Üstteki soru şeridi kaydığın soruyla birlikte ilerler. Cevapladığın sorular yeşil, boşlar gri, işaretlediklerin turuncu görünür; bulunduğun soru çerçevelidir.",
+      "Emin olmadığın soruyu İşaretle düğmesiyle işaretle; sonra dönüp bakarsın.",
+      "Sorular arasında sağa sola kaydırarak geçebilirsin. Bilgisayarda ← → tuşları soru değiştirir, A–E tuşları şık seçer."
+     ],
+     "ekran": "tel_58_soru_seridi"
+    },
+    {
+     "baslik": "Tüm sorular paneli",
+     "adimlar": [
+      "Tüm sorular düğmesine dokun; denemenin bütün soruları ders ders gruplanmış hâlde açılır.",
+      "Tümü, Boş, İşaretli ya da Cevaplı süzgeciyle yalnız istediğin soruları gör.",
+      "Bir numaraya dokununca o soruya gidersin. Geniş ekranda panel sağda hep açık durur."
+     ],
+     "ipucu": "Deneme bitmeden Boş süzgecine bakarak cevaplamadığın soru kalmadığından emin ol.",
+     "ekran": "tel_59_tum_sorular"
     },
     {
      "baslik": "Sonuç ve ders ders analiz",
@@ -571,14 +635,16 @@
   {"k": "Genel", "s": "Hesap açmam gerekiyor mu?", "c": "Hayır. Hesap gerekmez. Çalışma verilerin yalnız senin cihazında tutulur."},
   {"k": "Genel", "s": "Hangi cihazlarda çalışır?", "c": "Android telefon ve tablet, iPhone ve iPad, Windows bilgisayar ve Mac."},
   {"k": "Genel", "s": "İnternet gerekir mi?", "c": "Konular, sorular, denemeler ve podcast internetsiz çalışır. Yapay zekâ özellikleri, lig, Türkiye geneli deneme, gruplar ve videolar için internet gerekir."},
-  {"k": "Genel", "s": "Netice Sınav'ı benzer uygulamalardan ayıran ne?", "c": "Benzer uygulamalarda olan konu anlatımı, soru bankası, süreli deneme, yapay zekâ açıklaması, fotoğraftan soru, akıllı kartlar, düello ve lig Netice Sınav'da da var. Bunlara ek olarak tüm sınavlar tek uygulamadadır; internetsiz ve hesapsız çalışır, kendi notundan podcast ve soru üretir, mevzuat değişince uyarır, polis ve asker adaylarına fiziki yeterlilik ve mülakat provası sunar; telefon, tablet ve bilgisayarda 15 dilde kullanılır. Yardım › Videolar'daki \"Neden Netice Sınav?\" videosunda karşılaştırma tablosu var."},
-  {"k": "Çalışma", "s": "Sorular nereden geliyor?", "c": "Sorular bizim yazdığımız özgün sorulardır; resmî kaynaklara dayanır ve denetlenir. ÖSYM ve MEB'in çıkmış soruları kopyalanmaz, kendi sayfalarında açılır."},
+  {"k": "Genel", "s": "Netice Sınav'ı benzer uygulamalardan ayıran ne?", "c": "Benzer uygulamalarda olan konu anlatımı, soru bankası, süreli deneme, yapay zekâ açıklaması, fotoğraftan soru, akıllı kartlar, düello ve lig Netice Sınav'da da var. Bunlara ek olarak Türkiye'nin ve dünyanın 180'i aşkın sınavı tek uygulamadadır; internetsiz ve hesapsız çalışır, kendi notundan podcast ve soru üretir, mevzuat değişince uyarır, polis ve asker adaylarına fiziki yeterlilik ve mülakat provası sunar; telefon, tablet ve bilgisayarda 15 dilde kullanılır. Yardım › Videolar'daki \"Neden Netice Sınav?\" videosunda karşılaştırma tablosu var."},
+  {"k": "Çalışma", "s": "Sorular nereden geliyor?", "c": "17.000'i aşkın soru bizim yazdığımız özgün sorulardır; resmî kaynaklara dayanır ve denetlenir. Bunlara ticari kullanıma izin veren açık lisanslı kaynaklardan 20.000'i aşkın soru eklendi (GSM8K, Tatoeba, ABD vatandaşlık sınavı, Gutenberg); bu sorularda kaynak ve lisans yazar, hepsi Açık kaynaklar ve lisanslar sayfasındadır. ÖSYM ve MEB'in çıkmış soruları kopyalanmaz, kendi sayfalarında açılır."},
   {"k": "Çalışma", "s": "Hatalı bir soru buldum, ne yapmalıyım?", "c": "Sorunun sağ üstündeki bayrağa dokun ve kısaca yaz. Bildirdiklerin Bildirdiklerim bölümünde görünür."},
   {"k": "Çalışma", "s": "Sınav tarihim değişti, nasıl düzeltirim?", "c": "Profil > Sınavlarım bölümünde sınav tarihine dokun ve yeni tarihi seç. Kendi girdiğin tarih resmî tarihin önüne geçer."},
-  {"k": "Çalışma", "s": "Birden fazla sınava hazırlanabilir miyim?", "c": "Evet. Profil > Sınavlarım bölümünden istediğin kadar sınav ekle; ana sayfanın üstünden aralarında geçiş yap."},
+  {"k": "Çalışma", "s": "Birden fazla sınava hazırlanabilir miyim?", "c": "Evet. Menüdeki Sınavlarım bölümünden istediğin kadar sınav ekle; ana sayfanın üstünden aralarında geçiş yap."},
+  {"k": "Çalışma", "s": "Yurt dışı sınavlarına da hazırlanabilir miyim?", "c": "Evet. Sınavlarım'daki Uluslararası sınavlar başlığında IELTS, TOEFL, SAT, GRE, GMAT, Goethe ve benzeri sınavlar, Diğer ülkelerin sınavları başlığında ülke ülke sınavlar var. İçeriği hazır olmayan sınavlarda İçerik yakında yazar."},
+  {"k": "Çalışma", "s": "Denemede bir soruyu sonra bakmak için nasıl ayırırım?", "c": "Sorunun üstündeki İşaretle düğmesine dokun. İşaretli sorular şeritte turuncu görünür; Tüm sorular panelinde İşaretli süzgeciyle hepsini bir arada bulursun."},
   {"k": "Çalışma", "s": "Çözüm yolu internetsiz çalışır mı?", "c": "Evet. Soru türü, yöntem, ipuçları, adım adım çözüm, konu bilgileri, benzer sorular ve hata türü internetsiz çalışır. Yalnız yapay zekâ öğretmen anlatımı internet ister; bir kez gelen anlatım Çözüm defterinde saklanır."},
   {"k": "Çalışma", "s": "Yapay zekâ öğretmen hakkımı harcar mı?", "c": "Her yeni anlatım bir hak, Derin çözüm (Pro) iki hak kullanır. Çözüm defterinden yeniden açtığın ve daha önce başka öğrencilerin istediği hazır çözümler hak harcamaz."},
-  {"k": "Ayarlar", "s": "Uygulamanın dilini nasıl değiştiririm?", "c": "Profil > Ayarlar > Dil. Menüler 15 dilde görünür; ders içerikleri Türkçedir."},
+  {"k": "Ayarlar", "s": "Uygulamanın dilini nasıl değiştiririm?", "c": "Profil > Ayarlar > Dil. Menüler 15 dilde görünür. Türkiye sınavlarının içerikleri Türkçedir; uluslararası sınavların soruları sınavın kendi dilindedir (IELTS İngilizce, Goethe Almanca)."},
   {"k": "Ayarlar", "s": "Yazılar küçük, nasıl büyütürüm?", "c": "Profil > Ayarlar > Yazı boyutu ya da menüden Okuma ve ses."},
   {"k": "Ayarlar", "s": "Gece görünümünü nasıl açarım?", "c": "Profil > Ayarlar > Görünüm bölümünden Gece'yi seç. Otomatik seçilirse akşam kendiliğinden gece görünümüne geçer."},
   {"k": "Destek", "s": "Videoları ve kılavuzu paylaşabilir miyim?", "c": "Evet. Kılavuz bölümlerindeki Videoyu paylaş düğmesiyle videoyu, Kılavuzu paylaş düğmesiyle PDF'i WhatsApp, Instagram ya da e-postayla gönderebilirsin."},

@@ -52,6 +52,9 @@ import 'package:netice_sinav/core/updates.dart';
 import 'package:netice_sinav/ui/security_screen.dart';
 import 'package:netice_sinav/ui/update_ui.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
+import 'package:netice_sinav/ui/exam_picker.dart';
+import 'package:netice_sinav/ui/tests_screen.dart';
+import 'dart:math' as math;
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 
@@ -547,6 +550,63 @@ void main() {
         });
         await shot(tester, app(p, night, const HelpScreen(initialTab: 1)), size, '${d}_91_videolar_$m');
         await shot(tester, app(p, night, const HelpScreen(initialTab: 2)), size, '${d}_92_sss_$m');
+      }
+    }
+    debugDisableShadows = true;
+  });
+
+  // 1.0.8+ yenilikleri (kılavuz ve rehber videoları): ulusal/uluslararası sınav listesi,
+  // açık kaynaklar ve lisanslar, deneme soru şeridi ve Tüm sorular paneli.
+  testWidgets('dunya ve serit', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (c) async => Directory.systemTemp.createTempSync('ek').path);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    final exam = Content.exam('kpss_lisans');
+    final qs = mixedMock(exam.id, exam.questionCount, math.Random(7));
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
+        final p = demoProgress();
+        for (final (focus, n) in [(null, '86_sinav_listesi'), ('uluslararasi', '87_uluslararasi')]) {
+          await shot(tester, app(p, night, Builder(builder: (c) => Scaffold(body: Center(child: TextButton(onPressed: () => ExamPicker.open(c, focus: focus), child: const Text('aç')))))),
+              size, '${d}_${n}_$m', then: () async {
+            await tester.tap(find.text('aç'));
+            for (var i = 0; i < 12; i++) {
+              await tester.pump(const Duration(milliseconds: 100));
+            }
+          });
+        }
+        await shot(tester, app(p, night, const OpenSourcesScreen()), size, '${d}_88_acik_kaynaklar_$m');
+        Future<void> coz() async {
+          for (var k = 0; k < 8; k++) {
+            if (k != 3) {
+              await tester.tap(find.text(String.fromCharCode(65 + (k % 4))).first);
+              await tester.pump();
+            }
+            final mark = find.text(tr('İşaretle'));
+            if ((k == 2 || k == 3) && mark.evaluate().isNotEmpty) {
+              await tester.tap(mark.first);
+              await tester.pump();
+            }
+            await tester.tap(find.text(tr('Sonraki')).first);
+            for (var i = 0; i < 8; i++) {
+              await tester.pump(const Duration(milliseconds: 100));
+            }
+          }
+        }
+        Widget quiz() => app(p, night, QuizScreen(title: tr('{0} karma deneme', [exam.name]), examId: exam.id, questions: qs, mode: QuizMode.exam, timeLimit: exam.minutes * 60));
+        await shot(tester, quiz(), size, '${d}_58_soru_seridi_$m', then: coz);
+        if (d == 'tel') {
+          await shot(tester, quiz(), size, '${d}_59_tum_sorular_$m', then: () async {
+            await coz();
+            await tester.tap(find.text(tr('Tüm sorular')).first);
+            for (var i = 0; i < 8; i++) {
+              await tester.pump(const Duration(milliseconds: 100));
+            }
+          });
+        }
       }
     }
     debugDisableShadows = true;
