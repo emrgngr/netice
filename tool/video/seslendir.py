@@ -53,6 +53,33 @@ def api(path, body=None):
             time.sleep(wait)
 
 
+GOOGLE_LOC = {'tr': 'tr-TR', 'en': 'en-US', 'de': 'de-DE', 'fr': 'fr-FR', 'es': 'es-ES', 'it': 'it-IT', 'pt': 'pt-BR',
+              'ru': 'ru-RU', 'ar': 'ar-XA', 'hi': 'hi-IN', 'id': 'id-ID', 'ja': 'ja-JP', 'ko': 'ko-KR', 'zh': 'cmn-CN',
+              'az': 'tr-TR'}
+
+
+def google_tts(lang, text):
+    """Google Cloud TTS Chirp 3 HD (ElevenLabs kredisi bitince yedek). GOOGLE_TTS_KEY gerekir;
+    ses GOOGLE_TTS_VOICE (varsayılan Charon)."""
+    import base64
+    loc = GOOGLE_LOC.get(lang, 'en-US')
+    body = {'input': {'text': text},
+            'voice': {'languageCode': loc, 'name': f"{loc}-Chirp3-HD-{os.environ.get('GOOGLE_TTS_VOICE', 'Charon')}"},
+            'audioConfig': {'audioEncoding': 'MP3', 'speakingRate': 0.96, 'sampleRateHertz': 44100}}
+    for attempt in range(5):
+        req = urllib.request.Request('https://texttospeech.googleapis.com/v1/text:synthesize',
+                                     data=json.dumps(body).encode(),
+                                     headers={'x-goog-api-key': os.environ['GOOGLE_TTS_KEY'], 'Content-Type': 'application/json'})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return base64.b64decode(json.loads(r.read())['audioContent'])
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
+                print('Google TTS yanıtı:', e.read().decode()[:400])
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
 def voice_id():
     if os.environ.get('ELEVENLABS_VOICE_ID'):
         return os.environ['ELEVENLABS_VOICE_ID']
@@ -78,8 +105,18 @@ def main(lang):
     if reels:
         # Instagram Reels senaryoları (tool/reels/reels.py): tool/reels/<senaryo>_<dil>.json 'ses' satırları.
         d = json.load(open(f'tool/reels/{reels}_{lang}.json', encoding='utf-8'))
-        produce(lang, [(f'reels_{reels}_{s["id"]}', s['metin'], f'build/reels/audio/{lang}/{reels}_{s["id"]}.mp3')
-                       for s in d['ses']], release='reels-sesleri', check_credit=True)
+        jobs = [(f'reels_{reels}_{s["id"]}', s['metin'], f'build/reels/audio/{lang}/{reels}_{s["id"]}.mp3')
+                for s in d['ses']]
+        # Önce ElevenLabs; kredi yetmezse (3 koduyla çıkış) GOOGLE_TTS_KEY varsa Google Chirp 3 HD.
+        if os.environ.get('REELS_SES') != 'google':
+            try:
+                produce(lang, jobs, release='reels-sesleri', check_credit=True)
+                return
+            except SystemExit as e:
+                if e.code != 3 or not os.environ.get('GOOGLE_TTS_KEY'):
+                    raise
+                print('ElevenLabs kredisi yetmedi: Google Chirp 3 HD ile seslendiriliyor')
+        produce(lang, jobs, release='reels-sesleri', google=True)
         return
     if '--akademi' in sys.argv:
         # Netice Akademi (tool/video/akademi.py): uzun eğitim videosu.
@@ -142,7 +179,7 @@ def credit_left():
         return None
 
 
-def produce(lang, jobs, release=RELEASE, check_credit=False):
+def produce(lang, jobs, release=RELEASE, check_credit=False, google=False):
     """check_credit: önce önbellektekiler indirilir; eksiklerin karakter toplamı
     kalan krediden fazlaysa hiç ses üretilmeden 3 koduyla çıkılır (yarım video olmasın)."""
     if not jobs:
@@ -185,6 +222,13 @@ def produce(lang, jobs, release=RELEASE, check_credit=False):
     if not missing:
         return
     need = sum(len(t) for _, t, _, _ in missing)
+    if google:
+        # Google sesi önbelleğe alınmaz (ücretsiz kotada, her çalışmada yeniden üretilir).
+        for k, text, out, asset in missing:
+            with open(out, 'wb') as f:
+                f.write(google_tts(lang, text))
+            print('Google ile üretildi:', k)
+        return
     if not os.environ.get('ELEVENLABS_API_KEY'):
         sys.exit(f'{len(missing)} ses yok ve ELEVENLABS_API_KEY tanımlı değil')
     left = credit_left()
