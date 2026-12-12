@@ -17,6 +17,7 @@ import 'kmev_teskilat.g.dart';
 import 'kmev_yonetmelik.g.dart';
 import 'kmev_ceza.g.dart';
 import 'kmev_kamu.g.dart';
+import 'kmev_yabanci.g.dart';
 import 'askeri.g.dart';
 import 'misyon.g.dart';
 import 'mulakat.g.dart';
@@ -142,6 +143,7 @@ const allSubjects = <Subject>[
   subject_kmev_yonetmelik,
   subject_kmev_ceza,
   subject_kmev_kamu,
+  subject_kmev_yabanci,
   subject_askeri,
   subject_misyon,
   subject_mulakat,
