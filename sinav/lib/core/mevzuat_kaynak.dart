@@ -108,7 +108,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'terorle_mucadele', ad: 'Terörle Mücadele Kanunu', kisa: 'TMK (Terör)', no: 3713, tur: 1, tertip: 5, mid: '102981', metinTarihi: '2026-12-12', rg: '1991-04-12', konular: ['km_terorle_mucadele']),
   Kanun(id: 'teror_finansman', ad: 'Terörizmin Finansmanının Önlenmesi Hakkında Kanun', kisa: 'Terör Finansmanı K.', no: 6415, tur: 1, tertip: 5, mid: '104356', metinTarihi: '2026-12-12', rg: '2013-02-16', konular: ['km_teror_finansman']),
   Kanun(id: 'silah', ad: 'Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun', kisa: '6136 s. K.', no: 6136, tur: 1, tertip: 3, mid: '103126', metinTarihi: '2026-12-12', konular: ['km_silah']),
-  Kanun(id: 'ohal', ad: 'Olağanüstü Hal Kanunu', kisa: 'OHAL K.', no: 2935, tur: 1, tertip: 5, mid: '102919', metinTarihi: '2026-12-12', rg: '1983-10-27', konular: []),
+  Kanun(id: 'ohal', ad: 'Olağanüstü Hal Kanunu', kisa: 'OHAL K.', no: 2935, tur: 1, tertip: 5, mid: '102919', metinTarihi: '2026-12-12', rg: '1983-10-27', konular: ['km_ohal']),
   Kanun(id: 'sporda_siddet', ad: 'Sporda Şiddet ve Düzensizliğin Önlenmesine Dair Kanun', kisa: '6222 s. K.', no: 6222, tur: 1, tertip: 5, mid: '103798', metinTarihi: '2026-12-12', rg: '2011-04-14', konular: []),
   Kanun(id: 'zilyetlik', ad: 'Taşınmaz Mal Zilyedliğine Yapılan Tecavüzlerin Önlenmesi Hakkında Kanun', kisa: '3091 s. K.', no: 3091, tur: 1, tertip: 5, mid: '104801', metinTarihi: '2026-12-12', rg: '1984-12-15', konular: []),
   Kanun(id: 'kimlik_bildirme', ad: 'Kimlik Bildirme Kanunu', kisa: 'Kimlik Bildirme K.', no: 1774, tur: 1, tertip: 5, mid: '104580', metinTarihi: '2026-12-12', konular: []),
