@@ -533,6 +533,495 @@
      "k": "6413 m. 43"
     }
    ]
+  },
+  {
+   "id": "km_tsk_personel",
+   "title": "Türk Silahlı Kuvvetleri Personel Kanunu (926)",
+   "minutes": 7,
+   "kaynak": "926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu (RG 10.08.1967/12670)",
+   "summary": [
+    [
+     "Kapsam, amaç ve temel kavramlar (m. 1–3)",
+     "Kanun TSK’ya mensup subay ve astsubaylara uygulanır; diğer asker ve sivil personel kendi özel kanunlarına tabidir. Subay ve astsubayların yetiştirilmesini, sınıflandırılmasını, görev ve yükümlülüklerini, terfi ve taltiflerini ve özlük haklarını düzenler. Rütbe: kazanılan askerî unvan; nasıp: ilk subaylık veya astsubaylıkta ve terfide yeni rütbenin bekleme süresinin başladığı tarih; kıdem: rütbede geçen hizmet süresi veya aynı nasıplılar arasındaki sıra; terfi yılı: 30 Ağustos’tan ertesi yılın 30 Ağustos’una kadar geçen süre. Sicil tam notu yüzdür."
+    ],
+    [
+     "Genel haklar ve yükümlülükler (m. 5–10, 112–116)",
+     "Subay ve astsubaylar mal bildiriminde bulunur. Kanunda yazılı hâller dışında subaylığa ve astsubaylığa son verilemez, aylık ve hakları elinden alınamaz. Emeklilik ocak, şubat, temmuz veya ağustos aylarında istenebilir. Muvazzaf subay ve astsubaylar nasıptan itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez; yabancı uyruklu kişiyle Bakanlıkça uygun görülmeyen evlilik yapan veya Türk vatandaşlığını kaybedenler istifa etmiş sayılır. İstifa hakkını kazananlar ocak ve şubat aylarında istifa isteyebilir."
+    ],
+    [
+     "Subay rütbeleri ve bekleme süreleri (m. 29–32)",
+     "Subay rütbeleri: asteğmen, teğmen, üsteğmen, yüzbaşı, binbaşı, yarbay, albay, tuğgeneral-tuğamiral, tümgeneral-tümamiral, korgeneral-koramiral, orgeneral-oramiral, mareşal-büyükamiral. Mareşal ve büyükamirallik savaşta olağanüstü yararlık gösteren orgeneral ve oramirallere kanunla verilir. Normal bekleme süreleri: asteğmen 8 ay, teğmen 3, üsteğmen 6, yüzbaşı 6, binbaşı 5, yarbay 3, albay 5, generaller 4’er yıl; Cumhurbaşkanı kararıyla değiştirilebilir. Üstün başarı kıdemi alan üsteğmen, yüzbaşı ve binbaşının bekleme süresi bir yıl eksiktir."
+    ],
+    [
+     "Nasıp, kıdem ve dış kaynak (m. 14, 34–37)",
+     "Subaylığa nasıp Millî Savunma Bakanının onayıyla yapılır. Harp okullarını bitirenler o yılın 30 Ağustos’unda teğmen, yedek subay okullarını bitirenler bitirdikleri tarihten geçerli asteğmen nasbedilir. Dört yıllık fakülte mezunları 27 yaşını (lisansüstü 32, uzman tabip 35) bitirmemek şartıyla muvazzaf subay olabilir; bir yıl deneme süresine tabidir. Aynı rütbe ve nasıplılarda kıdem sırası önce harp okulu, sonra TSK adına fakülte mezunu, sonra askerlik sırasında subay olanlar şeklindedir; şartlar eşitse kara, deniz, hava sırası uygulanır."
+    ],
+    [
+     "Astsubaylar ve izinler (m. 77–78, 125–131)",
+     "Astsubay rütbeleri: astsubay astçavuş, astsubay çavuş, kıdemli çavuş, üstçavuş, kıdemli üstçavuş, başçavuş, kıdemli başçavuş. Bekleme süreleri: astçavuş 8 ay, çavuş ve kıdemli çavuş 3’er yıl, diğerleri 6’şar yıl. Subay ve astsubayların barışta yılda 30 gün yıllık izni (yol hariç) ve 15 güne kadar mazeret izni vardır; kullanılmayan izin ertesi yıla devredilebilir, toplam 60 günü geçemez. Kadın personele doğumdan önce 8, sonra 16 hafta olmak üzere 24 hafta aylıklı izin verilir; geçici hastalıklarda sıhhi izin fiilen iki yılı geçemez."
+    ]
+   ],
+   "mustKnow": [
+    "Kapsam: TSK subay ve astsubayları; diğer personel kendi kanununa tabi (m. 1).",
+    "Terfi yılı 30 Ağustos’tan 30 Ağustos’a (m. 3).",
+    "Harp okulu mezunu 30 Ağustos’ta teğmen nasbedilir (m. 35).",
+    "Subaylığa nasıp Millî Savunma Bakanı onayıyla (m. 34).",
+    "Bekleme: asteğmen 8 ay, teğmen 3, üsteğmen 6, yüzbaşı 6, binbaşı 5, yarbay 3, albay 5, generaller 4 yıl (m. 30).",
+    "Mareşal/büyükamiral: savaşta olağanüstü yararlık, kanunla (m. 29).",
+    "Astsubay: astçavuş 8 ay, çavuş 3, kıdemli çavuş 3, üstçavuştan itibaren 6 yıl (m. 78).",
+    "İstifa yükümlülüğü: fiilen 15 yıl (m. 112).",
+    "Emeklilik ayları: ocak, şubat, temmuz, ağustos; istifa ayları ocak, şubat (m. 8, 116).",
+    "Yıllık izin 30 gün + mazeret 15 gün; devir toplam 60 günü geçemez (m. 125, 129)."
+   ],
+   "haps": [
+    {
+     "f": "30 Ağustos",
+     "b": "Terfi yılı 30 Ağustos’ta başlar; harp okulu mezunları 30 Ağustos’ta teğmen olur.",
+     "hot": true
+    },
+    {
+     "f": "8 ay – 3 – 6 – 6 – 5 – 3 – 5 – 4",
+     "b": "Asteğmen 8 ay, teğmen 3, üsteğmen 6, yüzbaşı 6, binbaşı 5, yarbay 3, albay 5, generaller 4 yıl.",
+     "hot": true
+    },
+    {
+     "f": "15 yıl",
+     "b": "Muvazzaf subay ve astsubay nasıptan itibaren fiilen 15 yıl hizmet etmeden istifa edemez.",
+     "hot": true
+    },
+    {
+     "f": "Ocak-Şubat-Temmuz-Ağustos",
+     "b": "Emeklilik bu dört ayda istenir; istifa yalnız ocak ve şubatta.",
+     "hot": false
+    },
+    {
+     "f": "24 hafta",
+     "b": "Kadın personele doğum öncesi 8, sonrası 16 hafta aylıklı izin.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "926 sayılı TSK Personel Kanunu kimlere uygulanır?",
+     "o": [
+      "Tüm askerî ve sivil personele",
+      "TSK’ya mensup subay ve astsubaylara",
+      "Yalnız generallere",
+      "Erbaş ve erlere",
+      "Askerî öğrencilere"
+     ],
+     "a": 1,
+     "e": "926 m. 1: Kanun TSK’ya mensup subaylar ve astsubaylara uygulanır; diğer asker ve sivil kişiler kendi özel kanunlarına tabidir.",
+     "l": 1,
+     "k": "926 m. 1"
+    },
+    {
+     "q": "926 sayılı Kanun’a göre “nasıp” neyi ifade eder?",
+     "o": [
+      "Askerî unvanı",
+      "İlk subaylık veya astsubaylıkta ve terfide yeni rütbenin normal bekleme süresinin başlama tarihini",
+      "Maaş artışını",
+      "Sicil notunu",
+      "Görev yerini"
+     ],
+     "a": 1,
+     "e": "926 m. 3/b: nasıp, ilk subaylığa, astsubaylığa ve terfide yeni rütbenin normal bekleme süresinin başlama tarihidir.",
+     "l": 1,
+     "k": "926 m. 3"
+    },
+    {
+     "q": "926 sayılı Kanun’a göre terfi yılı hangi tarihte başlar?",
+     "o": [
+      "1 Ocak",
+      "23 Nisan",
+      "19 Mayıs",
+      "30 Ağustos",
+      "29 Ekim"
+     ],
+     "a": 3,
+     "e": "926 m. 3/g: terfi yılı her yılın 30 Ağustos tarihinden başlayıp ertesi yılın 30 Ağustos tarihine kadar geçen süredir.",
+     "l": 1,
+     "k": "926 m. 3"
+    },
+    {
+     "q": "926 sayılı Kanun’a göre sicil tam notu kaçtır?",
+     "o": [
+      "10",
+      "50",
+      "70",
+      "100",
+      "120"
+     ],
+     "a": 3,
+     "e": "926 m. 3/r: sicil tam notu 100’dür.",
+     "l": 2,
+     "k": "926 m. 3"
+    },
+    {
+     "q": "Mareşal ve büyükamiral rütbeleri hakkında hangisi doğrudur?",
+     "o": [
+      "Genelkurmay Başkanına otomatik verilir",
+      "Savaşta olağanüstü yararlığı görülen orgeneral veya oramirallere kanunla verilir",
+      "YAŞ kararıyla verilir",
+      "Barışta da verilebilir",
+      "Yalnız Kara Kuvvetlerinde vardır"
+     ],
+     "a": 1,
+     "e": "926 m. 29: mareşal ve büyükamirallik rütbeleri savaşta olağanüstü yararlıkları görülen hayattaki veya ölmüş orgeneral veya oramirallere kanunla verilir.",
+     "l": 2,
+     "k": "926 m. 29"
+    },
+    {
+     "q": "Teğmen rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "926 m. 30: teğmen rütbesinde normal bekleme süresi 3 yıldır.",
+     "l": 1,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Yüzbaşı rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 3,
+     "e": "926 m. 30: üsteğmen ve yüzbaşı rütbelerinde normal bekleme süresi 6 yıldır.",
+     "l": 1,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Yarbay rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "926 m. 30: yarbay rütbesinde normal bekleme süresi 3 yıldır; binbaşı ve albayda 5 yıldır.",
+     "l": 2,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Asteğmen rütbesinde normal bekleme süresi ne kadardır?",
+     "o": [
+      "6 ay",
+      "8 ay",
+      "9 ay",
+      "11 ay",
+      "1 yıl"
+     ],
+     "a": 1,
+     "e": "926 m. 30: asteğmen rütbesinde normal bekleme süresi 8 aydır (4917 sayılı Kanunla).",
+     "l": 2,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "General ve amiral rütbelerinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 2,
+     "e": "926 m. 30: tuğgeneral, tümgeneral, korgeneral ve orgeneral rütbelerinde normal bekleme süresi 4 yıldır.",
+     "l": 2,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Üstün başarı kıdemi alan bir yüzbaşının normal bekleme süresi nasıl değişir?",
+     "o": [
+      "Değişmez",
+      "Bir yıl eksiktir",
+      "İki yıl eksiktir",
+      "Yarıya iner",
+      "Bir yıl artar"
+     ],
+     "a": 1,
+     "e": "926 m. 31/c: üstün başarı kıdemi alan üsteğmen, yüzbaşı ve binbaşıların normal bekleme süreleri bir yıl eksiktir.",
+     "l": 2,
+     "k": "926 m. 31"
+    },
+    {
+     "q": "Savaşa katılanlar için normal bekleme süreleri nasıl indirilebilir?",
+     "o": [
+      "Cumhurbaşkanı kararıyla yarısına kadar",
+      "YAŞ kararıyla üçte bir",
+      "Bakan onayıyla tamamen",
+      "Kanunla iki yıl",
+      "İndirilemez"
+     ],
+     "a": 0,
+     "e": "926 m. 31/b: savaşta veya uluslararası taahhütler gereği savaşlara katılanlar için Cumhurbaşkanı kararıyla normal bekleme süreleri yarısına kadar indirilebilir.",
+     "l": 3,
+     "k": "926 m. 31"
+    },
+    {
+     "q": "Subaylığa nasıp kimin onayıyla yapılır?",
+     "o": [
+      "Cumhurbaşkanı",
+      "Genelkurmay Başkanı",
+      "Millî Savunma Bakanı",
+      "Kuvvet komutanı",
+      "YAŞ"
+     ],
+     "a": 2,
+     "e": "926 m. 34: subaylığa nasıp Millî Savunma Bakanının onayı ile yapılır.",
+     "l": 2,
+     "k": "926 m. 34"
+    },
+    {
+     "q": "Harp okullarını bitirenler kural olarak ne zaman teğmenliğe nasbedilir?",
+     "o": [
+      "Mezuniyet gününde",
+      "O yılın 30 Ağustos’unda",
+      "1 Eylül’de",
+      "29 Ekim’de",
+      "Ertesi yılın başında"
+     ],
+     "a": 1,
+     "e": "926 m. 35/a: harp okullarını bitirenler istisnalar saklı kalmak üzere o yılın 30 Ağustos’unda teğmenliğe nasbedilir.",
+     "l": 1,
+     "k": "926 m. 35"
+    },
+    {
+     "q": "Yedek subay okullarını bitirenler hangi rütbeye nasbedilir?",
+     "o": [
+      "Teğmen",
+      "Asteğmen",
+      "Üsteğmen",
+      "Astsubay çavuş",
+      "Uzman çavuş"
+     ],
+     "a": 1,
+     "e": "926 m. 35/b: yedek subay okullarını bitirenler bitirdikleri tarihten geçerli olmak üzere asteğmen nasbedilir.",
+     "l": 1,
+     "k": "926 m. 35"
+    },
+    {
+     "q": "Dört yıllık fakülte mezunu bir adayın muvazzaf subay olabilmesi için başvuru yılının 1 Ocak tarihi itibarıyla bitirmemesi gereken yaş kaçtır?",
+     "o": [
+      "25",
+      "27",
+      "30",
+      "32",
+      "35"
+     ],
+     "a": 1,
+     "e": "926 m. 14: en az dört yıllık fakülte veya yüksekokul mezunları 27 yaşını, lisansüstü öğrenim yapanlar 32 yaşını, uzman tabipler 35 yaşını bitirmemiş olmalıdır.",
+     "l": 2,
+     "k": "926 m. 14"
+    },
+    {
+     "q": "Fakülte mezunu olarak muvazzaf subay nasbedilenler ne kadar deneme süresine tabidir?",
+     "o": [
+      "Altı ay",
+      "Bir yıl",
+      "İki yıl",
+      "Üç yıl",
+      "Deneme süresi yoktur"
+     ],
+     "a": 1,
+     "e": "926 m. 14: bu şekilde subay nasbedilenler askerî eğitimden sonra atandıkları görevlerde bir yıllık deneme (adaylık) süresine tabidir; doğrudan Özel Kuvvetler Komutanlığı için iki yıldır.",
+     "l": 2,
+     "k": "926 m. 14"
+    },
+    {
+     "q": "Aynı rütbe ve nasıplı, farklı kaynaklardan gelen subaylardan en kıdemlisi hangisidir?",
+     "o": [
+      "Yedek subay",
+      "Sözleşmeli subay",
+      "Harp okulu mezunu subay",
+      "Astsubaylıktan subay olan",
+      "Sivil kaynaktan subay olan"
+     ],
+     "a": 2,
+     "e": "926 m. 37/b-2: kıdem sırasında önce harp okulu mezunları, sonra TSK adına fakültede yetişenler gelir; yedek subaylar en sondadır.",
+     "l": 2,
+     "k": "926 m. 37"
+    },
+    {
+     "q": "Her şeyi eşit olan farklı kuvvetlerdeki aynı rütbe ve nasıplı subaylar arasında kıdem sırası nasıldır?",
+     "o": [
+      "Hava, deniz, kara",
+      "Kara, deniz, hava",
+      "Deniz, kara, hava",
+      "Kura ile",
+      "Yaşa göre"
+     ],
+     "a": 1,
+     "e": "926 m. 37/d-3: bütün şartların aynı olması hâlinde mensup bulunulan kuvvete göre sırasıyla kara, deniz, hava diğerlerine göre kıdemlidir.",
+     "l": 3,
+     "k": "926 m. 37"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi astsubay rütbelerinden biri değildir?",
+     "o": [
+      "Astsubay astçavuş",
+      "Kıdemli çavuş",
+      "Üstçavuş",
+      "Uzman çavuş",
+      "Kıdemli başçavuş"
+     ],
+     "a": 3,
+     "e": "926 m. 77: astsubay rütbeleri astçavuş, çavuş, kıdemli çavuş, üstçavuş, kıdemli üstçavuş, başçavuş ve kıdemli başçavuştur. Uzman çavuş uzman erbaş rütbesidir.",
+     "l": 2,
+     "k": "926 m. 77"
+    },
+    {
+     "q": "Astsubay kıdemli çavuş rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "926 m. 78: astsubay çavuş ve kıdemli çavuş rütbelerinde normal bekleme süresi 3 yıldır; üstçavuştan itibaren 6 yıldır.",
+     "l": 2,
+     "k": "926 m. 78"
+    },
+    {
+     "q": "Astsubay başçavuş rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "a": 3,
+     "e": "926 m. 78: astsubay üstçavuş, kıdemli üstçavuş, başçavuş ve kıdemli başçavuş rütbelerinde normal bekleme süresi 6 yıldır.",
+     "l": 2,
+     "k": "926 m. 78"
+    },
+    {
+     "q": "Muvazzaf subay ve astsubaylar nasıp tarihinden itibaren fiilen kaç yıl hizmet etmedikçe istifa edemez?",
+     "o": [
+      "10",
+      "12",
+      "15",
+      "20",
+      "25"
+     ],
+     "a": 2,
+     "e": "926 m. 112: muvazzaf subay ve astsubaylar nasbedildikleri tarihten itibaren fiilen 15 yıl hizmet etmedikçe istifa edemez.",
+     "l": 2,
+     "k": "926 m. 112"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi subay ve astsubayın istifa etmiş sayılacağı hâllerdendir?",
+     "o": [
+      "Evlenmek",
+      "Yabancı uyruklu kişiyle Bakanlıkça uygun görülmeyen evlilik yapmak",
+      "Lisansüstü eğitime başlamak",
+      "Tayin istemek",
+      "Yurt dışına tatile gitmek"
+     ],
+     "a": 1,
+     "e": "926 m. 112: yabancı uyruklu kişilerle yaptıkları evlilik Bakanlıkça uygun görülmeyenler ile Türk vatandaşlığını kaybedenler istifa etmiş sayılır.",
+     "l": 2,
+     "k": "926 m. 112"
+    },
+    {
+     "q": "Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini hangi aylarda isteyebilir?",
+     "o": [
+      "Yalnız ağustos",
+      "Ocak, şubat, temmuz veya ağustos",
+      "Her ay",
+      "Mart ve nisan",
+      "Eylül ve ekim"
+     ],
+     "a": 1,
+     "e": "926 m. 8: emeklilik hakkını kazananlar emekliliklerini ocak, şubat, temmuz veya ağustos aylarında isteyebilir; diğer aylarda ancak komutanın uygun görmesiyle kabul edilir.",
+     "l": 2,
+     "k": "926 m. 8"
+    },
+    {
+     "q": "İstifa hakkını kazanan subay ve astsubaylar istifalarını hangi aylarda isteyebilir?",
+     "o": [
+      "Ocak ve şubat",
+      "Temmuz ve ağustos",
+      "Her ay",
+      "Haziran",
+      "Aralık"
+     ],
+     "a": 0,
+     "e": "926 m. 116: yükümlülüklerini bitirerek istifa hakkını kazananlar istifalarını ocak ve şubat aylarında isteyebilir; istifanın kabulü bir aydan fazla geciktirilemez.",
+     "l": 2,
+     "k": "926 m. 116"
+    },
+    {
+     "q": "Subay ve astsubayların barışta yıllık planlı izin süresi kaç gündür?",
+     "o": [
+      "15",
+      "20",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "926 m. 125: subay ve astsubayların barışta her yıl 30 gün yıllık planlı izin hakları vardır; yol bu süreye dahil değildir.",
+     "l": 1,
+     "k": "926 m. 125"
+    },
+    {
+     "q": "Kullanılamayan yıllık izinler ertesi yıla devredildiğinde toplam izin en fazla kaç günü geçemez?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "120"
+     ],
+     "a": 2,
+     "e": "926 m. 129: zorunlu nedenlerle kullanılamayan izinler müteakip yıl verilebilir; bu müddet toplam 60 günü geçemez.",
+     "l": 2,
+     "k": "926 m. 129"
+    },
+    {
+     "q": "Kadın subay ve astsubaylara doğum nedeniyle toplam kaç hafta aylıklı izin verilir?",
+     "o": [
+      "16",
+      "20",
+      "24",
+      "26",
+      "32"
+     ],
+     "a": 2,
+     "e": "926 m. 128/d: doğumdan önce 8 ve doğumdan sonra 16 hafta olmak üzere toplam 24 hafta aylıklı izin verilir; çoğul gebelikte doğum öncesine 2 hafta eklenir.",
+     "l": 2,
+     "k": "926 m. 128"
+    },
+    {
+     "q": "Kendisinin veya çocuğunun evlenmesi hâlinde subaya isteği üzerine kaç güne kadar mazeret izni verilir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "926 m. 126/a: kendisinin veya çocuğunun evlenmesi hâlinde isteği üzerine 7 güne kadar mazeret izni verilir; eşin doğumu, eş, çocuk, anne, baba veya kardeşin ölümünde 10 güne kadardır.",
+     "l": 2,
+     "k": "926 m. 126"
+    }
+   ]
   }
  ]
 }
