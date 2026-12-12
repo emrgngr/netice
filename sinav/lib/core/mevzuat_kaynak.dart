@@ -132,7 +132,7 @@ const kanunlar = <Kanun>[
   Kanun(id: 'emniyet_rutbe', ad: 'Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik', kisa: 'Rütbe Terfi Yön.', no: 20157685, tur: 3, tertip: 5, mid: '103018', metinTarihi: '2026-12-12', rg: '2015-05-10', konular: ['km_emniyet_rutbe']),
   Kanun(id: 'mal_bildirimi', ad: 'Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu', kisa: '3628 s. K.', no: 3628, tur: 1, tertip: 5, mid: '103467', metinTarihi: '2026-12-12', rg: '1990-05-04', konular: ['km_mal_bildirimi']),
   Kanun(id: 'ic_hizmet', ad: 'Türk Silahlı Kuvvetleri İç Hizmet Kanunu', kisa: 'İç Hizmet K.', no: 211, tur: 1, tertip: 4, mid: '102987', metinTarihi: '2026-12-12', konular: ['km_ic_hizmet']),
-  Kanun(id: 'askeralma', ad: 'Askeralma Kanunu', kisa: 'Askeralma K.', no: 7179, tur: 1, tertip: 5, mid: '103424', metinTarihi: '2026-12-12', konular: []),
+  Kanun(id: 'askeralma', ad: 'Askeralma Kanunu', kisa: 'Askeralma K.', no: 7179, tur: 1, tertip: 5, mid: '103424', metinTarihi: '2026-12-12', konular: ['km_askeralma']),
   Kanun(id: 'uzman_erbas', ad: 'Uzman Erbaş Kanunu', kisa: 'Uzman Erbaş K.', no: 3269, tur: 1, tertip: 5, mid: '102952', metinTarihi: '2026-12-12', konular: []),
   Kanun(id: 'ic_hizmet_yonetmelik', ad: 'Türk Silahlı Kuvvetleri İç Hizmet Yönetmeliği', kisa: 'İç Hizmet Yön.', no: 5905, tur: 7, tertip: 5, mid: '113515', metinTarihi: '2026-12-12', rg: '1961-09-06', konular: []),
   Kanun(id: 'sozlesmeli_er', ad: 'Sözleşmeli Erbaş ve Erler Kanunu', kisa: 'Sözleşmeli Er K.', no: 6191, tur: 1, tertip: 5, mid: '103348', metinTarihi: '2026-12-12', konular: []),
