@@ -248,9 +248,14 @@ class _AdSlotState extends State<AdSlot> {
             ],
           ),
         );
+    // heightFactor: 1 → alan yalnız reklam kadar yer kaplar. Yoksa
+    // Scaffold.bottomNavigationBar içinde (yükseklik sınırı gevşek) Center
+    // tüm ekran yüksekliğine yayılır ve reklam sayfanın tamamını kapatır
+    // (geniş ekranda sınav sayfasındaki "Okut" düğmesi dahil).
     return Padding(
       padding: widget.padding,
       child: Center(
+        heightFactor: 1,
         child: ConstrainedBox(
           constraints: BoxConstraints(maxWidth: banner ? 728 : 720),
           child: Column(
@@ -285,9 +290,14 @@ class _AdSlotState extends State<AdSlot> {
 
   Widget _frame(Widget box) {
     final banner = widget.format == AdFormat.banner;
+    // heightFactor: 1 → alan yalnız reklam kadar yer kaplar. Yoksa
+    // Scaffold.bottomNavigationBar içinde (yükseklik sınırı gevşek) Center
+    // tüm ekran yüksekliğine yayılır ve reklam sayfanın tamamını kapatır
+    // (geniş ekranda sınav sayfasındaki "Okut" düğmesi dahil).
     return Padding(
       padding: widget.padding,
       child: Center(
+        heightFactor: 1,
         child: ConstrainedBox(
           constraints: BoxConstraints(maxWidth: banner ? 728 : 720),
           child: ClipRRect(borderRadius: BorderRadius.circular(banner ? 10 : 18), child: box),
