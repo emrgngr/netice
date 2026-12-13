@@ -29,3 +29,13 @@ uygulamadaki "Örnek raporlar" ekranıyla aynıdır (`lib/ui/sample_reports.dart
 sayfaları `img/raporlar/<dil>/` altına JPG olarak koyar; her dil sayfası kendi görsellerini
 gösterir. `img/raporlar/*.jpg` Türkçe görsellerdir ve bu adım çalışmazsa yedek olarak kalır.
 Yalnız bir ülkeye ait kartlara `data-yalniz="tr"` yazılır (ör. e-Okul); diğer dillerde kaldırılır.
+
+## Ekranlar sayfası
+
+`ekranlar.html` iki uygulamanın (Netice ve Netice Sınav) telefon ve bilgisayar ekranlarını, gündüz ve gece
+görünümünde gösterir; üstteki seçimlerle değişir, görsele dokununca büyür. Liste tek yerdedir:
+`tool/site/ekranlar.json`. Listeyi değiştirince `python3 tool/site/ekranlar.py html` sayfadaki galeriyi yeniden yazar.
+Görseller uygulamaların kendi ekran araçlarıyla alınır: `site-ekranlar.yml` 15 dilde
+(`tool/masaustu_tum_sayfalar_test.dart`, `sinav/tool/ekranlar_test.dart`) üretip "site-ekranlar" sürümüne
+`ekranlar_<dil>.zip` olarak koyar ve siteyi yeniden yayınlar (her pazartesi de kendiliğinden çalışır).
+`img/ekranlar/*.jpg` Türkçe görsellerdir ve sürüm yoksa yedek olarak kalır.

@@ -1,0 +1,97 @@
+# Sitenin "Ekranlar" sayfası (web-sitesi/ekranlar.html) için iki uygulamanın ekran görüntüleri, 15 dilde.
+# Görseller uygulamaların kendi ekran araçlarıyla alınır, böylece her sürümde günceldir:
+#   Netice:       tool/masaustu_tum_sayfalar_test.dart (telefon + bilgisayar, gündüz + gece)
+#   Netice Sınav: sinav/tool/ekranlar_test.dart (ekranlar, güvenlik, dunya ve serit, kolluk)
+# Liste: tool/site/ekranlar.json; JPG'ye çevirme: tool/site/ekranlar.py.
+# Çıktı: 'site-ekranlar' sürümünde ekranlar_<dil>.zip; bitince web-sitesi.yml aynı dalda yeniden çalışır.
+name: Site ekranları
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'   # her pazartesi (uygulama değişiklikleri haftalık yansır)
+  push:
+    branches: [ilk-surum, main]
+    paths:
+      - 'tool/site/ekranlar.json'
+      - 'tool/site/ekranlar.py'
+      - 'tool/masaustu_tum_sayfalar_test.dart'
+      - 'sinav/tool/ekranlar_test.dart'
+      - '.github/workflows/site-ekranlar.yml'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: site-ekranlar-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ekran:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        dil: [tr, en, de, fr, es, it, pt, ru, ar, az, zh, ja, ko, hi, id]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: |
+          for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq -o Acquire::Retries=5 fonts-noto-color-emoji >/dev/null && break; sleep 15; done
+          pip install --quiet pillow
+      - name: Netice ekranları
+        run: |
+          flutter pub get
+          ADLAR=$(python3 tool/site/ekranlar.py adlar)
+          for P in false true; do
+            flutter test tool/masaustu_tum_sayfalar_test.dart --dart-define=ONLY=$ADLAR --dart-define=NOSCROLL=true \
+              --dart-define=THEMES=light,dark --dart-define=PHONE=$P --dart-define=LANG_SHOT=${{ matrix.dil }} \
+              || echo "::warning::Netice ekranlarında sorun (PHONE=$P); eksikler aşağıda listelenir."
+          done
+      - name: Netice Sınav ekranları
+        working-directory: sinav
+        run: |
+          flutter pub get
+          flutter test tool/ekranlar_test.dart --dart-define=DIL=${{ matrix.dil }} --name '^(ekranlar|güvenlik|dunya ve serit|kolluk)$' \
+            || echo "::warning::Netice Sınav ekranlarında sorun; eksikler aşağıda listelenir."
+      - name: Site görselleri
+        run: |
+          EKSIK_OLUR=1 python3 tool/site/ekranlar.py gorsel build/ekranlar_site ${{ matrix.dil }}
+          cd build/ekranlar_site/img/ekranlar
+          [ "${{ matrix.dil }}" = tr ] || cd ${{ matrix.dil }}
+          zip -q -9 "$GITHUB_WORKSPACE/ekranlar_${{ matrix.dil }}.zip" *.jpg
+          ls | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ekranlar_${{ matrix.dil }}
+          path: ekranlar_${{ matrix.dil }}.zip
+          retention-days: 3
+
+  yukle:
+    needs: ekran
+    if: always() && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          path: build/ek
+          merge-multiple: true
+      - name: 'site-ekranlar sürümüne yükle'
+        run: |
+          ls -la build/ek
+          ls build/ek/*.zip >/dev/null 2>&1 || { echo "::error::Hiç ekran üretilmedi."; exit 1; }
+          gh release view site-ekranlar >/dev/null 2>&1 || gh release create site-ekranlar --title "Site ekranları" \
+            --notes "Sitenin Ekranlar sayfası için 15 dilde ekran görüntüleri (site-ekranlar.yml üretir)." --latest=false
+          gh release upload site-ekranlar build/ek/*.zip --clobber
+      - name: Siteyi yeniden yayınla
+        run: gh workflow run web-sitesi.yml --ref "${{ github.ref_name }}" || echo "::warning::web-sitesi.yml başlatılamadı; elle çalıştırın."

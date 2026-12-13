@@ -1,0 +1,67 @@
+{
+  "_aciklama": "Sitenin Ekranlar sayfası (web-sitesi/ekranlar.html) görsel listesi. tel/pc: ekran aracındaki adı (yoksa o cihazda gösterilmez). Netice: tool/masaustu_tum_sayfalar_test.dart sayfa adı; Netice Sınav: sinav/tool/ekranlar_test.dart dosya adının ortası (tel_<ad>_gunduz). Değiştirince: python3 tool/site/ekranlar.py html",
+  "urunler": [
+    {"id": "netice", "ad": "Netice", "gruplar": [
+      {"id": "okuma", "baslik": "Kâğıt okuma ve sonuçlar", "aciklama": "Optik formu telefonla ya da tarayıcıyla okutun; sonuçlar saniyeler içinde hazır.", "ekranlar": [
+        {"ad": "ana", "tel": "ana_sayfa", "pc": "pano", "baslik": "Ana sayfa", "aciklama": "Okut düğmesi, son sınavlar ve kazandığınız zaman tek bakışta."},
+        {"ad": "okut", "tel": "okut", "pc": "okut", "baslik": "Kâğıt okut", "aciklama": "Fotoğraf, taranmış PDF ya da telefondan aktarma; çok sayfalı PDF tek seferde okunur."},
+        {"ad": "sonuclar", "tel": "sonuclar", "pc": "sonuclar", "baslik": "Sınav sonuçları", "aciklama": "Sınıf ortalaması, puan dağılımı ve her öğrencinin doğru, yanlış, boş sayısı."}
+      ]},
+      {"id": "analiz", "baslik": "Analiz ve raporlar", "aciklama": "Soru soru, öğrenci öğrenci, şube şube analiz; tek dokunuşla rapor.", "ekranlar": [
+        {"ad": "analiz", "tel": "analiz", "pc": "analiz", "baslik": "Sınav analizi", "aciklama": "Güvenirlik, ayırt edicilik ve 20'yi aşkın rapor tek ekranda."},
+        {"ad": "genel_analiz", "tel": "genel_analiz", "pc": "genel_analiz", "baslik": "Genel analiz", "aciklama": "Tüm sınıflar ve sınavlar bir arada; döneme ve sınıfa göre süzün."},
+        {"ad": "ogrenci", "tel": "ogrenci", "pc": "ogrenci", "baslik": "Öğrenci gelişimi", "aciklama": "Gelişim grafiği, kişisel hedef ve otomatik gelişim notu."},
+        {"ad": "sube", "tel": "sube_karsilastirma", "pc": "sube_karsilastirma", "baslik": "Şube karşılaştırması", "aciklama": "Şubeleri ortalama, geçme oranı ve dengeye göre yan yana görün."},
+        {"ad": "kazanim", "tel": "kazanim", "pc": "kazanim", "baslik": "Ustalık takibi", "aciklama": "Her kazanımda kim öğrendi, kim gelişiyor; unutulana tekrar testi."}
+      ]},
+      {"id": "soru", "baslik": "Soru bankası, not ve kitapçık", "aciklama": "Kaynakçalı ders notundan soruya, kitapçıktan optik forma tek yolda.", "ekranlar": [
+        {"ad": "konudan_sinava", "tel": "konudan_sinava", "pc": "konudan_sinava", "baslik": "Konudan sınava", "aciklama": "Not, soru, kitapçık, optik form, okuma ve analiz: altı adım tek yolda."},
+        {"ad": "yz_not", "tel": "yz_not", "pc": "yz_not", "baslik": "Yapay zekâyla not", "aciklama": "Konu anlatımı, özet, hap bilgi ya da çalışma kâğıdı; kaynakçasıyla, sizin adınızla."},
+        {"ad": "kutuphane", "tel": "kutuphane_1", "pc": "kutuphane_1", "baslik": "Soru bankası", "aciklama": "Sorular, notlar, kitapçıklar ve sunumlar; zorluk ve konuya göre süzün."},
+        {"ad": "kitapcik", "tel": "kitapcik", "pc": "kitapcik", "baslik": "Kitapçık hazırla", "aciklama": "Bankadan ya da otomatik seçin; kolay, orta, zor dengesi göz önünde."}
+      ]},
+      {"id": "sinif", "baslik": "Sınıfta ve veliyle", "aciklama": "Kâğıtsız sınav, yarışma ve veli bilgilendirme; internet gerekmez.", "ekranlar": [
+        {"ad": "yarisma", "tel": "yarisma", "pc": "yarisma", "baslik": "Yarışma başlat", "aciklama": "Öğrenciler uygulama kurmadan karekodla katılır; sıralama canlı güncellenir."},
+        {"ad": "ekrandan_sinav", "tel": "ekrandan_sinav", "pc": "ekrandan_sinav", "baslik": "Ekrandan sınav", "aciklama": "Kâğıtsız, internetsiz sınav: aynı Wi-Fi ağında telefon ya da tabletten."},
+        {"ad": "veli", "tel": "veli", "pc": "veli", "baslik": "Velilere toplu gönder", "aciklama": "Karneleri WhatsApp, SMS ya da e-postayla sırayla gönderin."},
+        {"ad": "sonuc_karekod", "tel": "sonuc_yayinla", "pc": "sonuc_yayinla", "baslik": "Sonuçlarım karekodu", "aciklama": "Her öğrenci kendi sonucunu şifreli karekodla, sunucusuz açar."},
+        {"ad": "donem", "tel": "donem", "pc": "donem", "baslik": "Dönem sonu raporu", "aciklama": "Sınav ağırlıklarıyla dönem notu, not çizelgesi ve kazanım karneleri."}
+      ]}
+    ]},
+    {"id": "sinav", "ad": "Netice Sınav", "gruplar": [
+      {"id": "kolluk", "vitrin": true, "baslik": "Kolluk rehberi: sahada kaynaklı cevap", "aciklama": "İfade alma, gözaltı, silah ruhsatı, arama… Polis, jandarma ve askerî personel için 76 mevzuat konusu, 2.226 soru ve 447 hap bilgi; her cevabın altında resmî kaynak ve güncelleme tarihi.", "ekranlar": [
+        {"ad": "hizli_cevap", "tel": "93_hizli_cevap", "pc": "93_hizli_cevap", "baslik": "Hızlı cevap: ifade alma", "aciklama": "Aramaya yazın; kısa cevap, dayanak maddesi ve resmî metin bağlantısı en üstte."},
+        {"ad": "hizli_cevap_ruhsat", "tel": "94_hizli_cevap_ruhsat", "pc": "94_hizli_cevap_ruhsat", "baslik": "Hızlı cevap: silah ruhsatı", "aciklama": "Taşınamayacak yerler, süreler, cezalar; kanun maddesiyle birlikte."},
+        {"ad": "kolluk_konu", "tel": "95_kolluk_konu", "pc": "95_kolluk_konu", "baslik": "Mevzuat konusu", "aciklama": "Madde madde anlatım, hap bilgi ve sorular; resmî metne göre güncellendiği tarih yazılı."},
+        {"ad": "guvenlik", "tel": "70_guvenlik_merkezi", "pc": "70_guvenlik_merkezi", "baslik": "Güvenlik ve Askerî merkezi", "aciklama": "Fiziki yeterlilik, mülakat provası, nöbet modu, terfi takvimi ve güncel mevzuat."},
+        {"ad": "kronometre", "tel": "72_kronometre", "pc": "72_kronometre", "baslik": "Fiziki yeterlilik", "aciklama": "Parkur ve koşu kronometresi, hedef süre ve gelişim grafiği."},
+        {"ad": "mulakat", "tel": "73_mulakat_provasi", "pc": "73_mulakat_provasi", "baslik": "Mülakat provası", "aciklama": "Sesli soru, düşünme ve cevap süresi, STAR yöntemiyle ipuçları."},
+        {"ad": "mevzuat", "tel": "75_mevzuat_karti", "pc": "75_mevzuat_karti", "baslik": "Mevzuat değişti kartı", "aciklama": "Bir kanun değişince ana sayfada bilgi kartı çıkar; ilgili konular güncellenir."}
+      ]},
+      {"id": "calis", "baslik": "Çalış", "aciklama": "Ayrıntılı konu anlatımı, hap bilgi kartları ve podcast.", "ekranlar": [
+        {"ad": "ana", "tel": "01_ana", "pc": "01_ana", "baslik": "Ana sayfa", "aciklama": "Sınava geri sayım, günlük hedef, seri ve zayıf konu radarı."},
+        {"ad": "konu_anlatimi", "tel": "80_konu_anlatimi", "pc": "80_konu_anlatimi", "baslik": "Konu anlatımı", "aciklama": "İçindekiler, kısa özet ve önemli yerleri vurgulanmış ayrıntılı anlatım."},
+        {"ad": "hap", "tel": "04_hap_bilgi", "pc": "04_hap_bilgi", "baslik": "Hap bilgi kartları", "aciklama": "Dokun, çevir: Biliyorum ya da Tekrar et."},
+        {"ad": "podcast", "tel": "31_podcast_oynatici", "pc": "31_podcast_oynatici", "baslik": "Konuyu dinle", "aciklama": "İki sunuculu podcast, uyku zamanlayıcı ve kilit ekranından kontrol."},
+        {"ad": "konu_haritasi", "tel": "45_konu_haritasi", "pc": "45_konu_haritasi", "baslik": "Konu haritası", "aciklama": "Konuları oku, hap bilgileri bak, soruları doğru çöz: bölge bölge fethet."}
+      ]},
+      {"id": "coz", "baslik": "Çöz", "aciklama": "Her soruda açıklama ve dayanak; süreli denemeler ve adım adım çözüm.", "ekranlar": [
+        {"ad": "soru", "tel": "05_soru", "pc": "05_soru", "baslik": "Soru çöz", "aciklama": "Cevabı hemen gör, açıklamasını ve dayanağını oku."},
+        {"ad": "deneme", "tel": "58_soru_seridi", "pc": "58_soru_seridi", "baslik": "Süreli deneme", "aciklama": "Soru şeridi, işaretleme ve Tüm sorular paneli."},
+        {"ad": "sonuc", "tel": "06_sonuc", "pc": "06_sonuc", "baslik": "Net ve puan", "aciklama": "Ders ders net, başarı yüzdesi ve çözüm listesi."},
+        {"ad": "cozum_yolu", "tel": "51_cozum_yolu", "pc": "51_cozum_yolu", "baslik": "Çözüm yolu", "aciklama": "Anla, ipucu, dene, çöz: adım adım yöntem ve hata türü."},
+        {"ad": "defter", "tel": "08_defter", "pc": "08_defter", "baslik": "Yanlış defteri", "aciklama": "Yanlış soruları ve tekrar kartlarını tek yerde toplar."}
+      ]},
+      {"id": "sinavlar", "baslik": "Sınavlar", "aciklama": "KPSS'den IELTS'e 180'i aşkın ulusal ve uluslararası sınav.", "ekranlar": [
+        {"ad": "uluslararasi", "tel": "87_uluslararasi", "pc": null, "baslik": "Uluslararası sınavlar", "aciklama": "IELTS, TOEFL, PTE, SAT, Goethe, DELF ve diğerleri."},
+        {"ad": "takvim", "tel": "85_resmi_takvim", "pc": "85_resmi_takvim", "baslik": "Sınav takvimi", "aciklama": "Sınav ve başvuru tarihleri, takvime ekleme ve akıllı hatırlatıcı."},
+        {"ad": "sinav_gunu", "tel": "12_sinav_gunu", "pc": "12_sinav_gunu", "baslik": "Sınav günü", "aciklama": "Geri sayım ve sınava götürülecekler listesi."}
+      ]},
+      {"id": "yaris", "baslik": "Yarış", "aciklama": "Arkadaşınla düello, haftalık lig ve rozetler.", "ekranlar": [
+        {"ad": "duello", "tel": "11_duello", "pc": "11_duello", "baslik": "Düello", "aciklama": "Kodu paylaş, aynı 10 soruyu çözün; çok doğru yapan kazanır."},
+        {"ad": "lig", "tel": "61_lig", "pc": "61_lig", "baslik": "Haftalık lig", "aciklama": "Bronzdan elmasa: her hafta puanınla yüksel."},
+        {"ad": "profil", "tel": "09_profil_rozetler", "pc": "09_profil_rozetler", "baslik": "Profil ve rozetler", "aciklama": "Seri, çözülen soru, çalışma saati ve rozetler."}
+      ]}
+    ]}
+  ]
+}
