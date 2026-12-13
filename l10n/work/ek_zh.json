@@ -4606,5 +4606,9 @@
 "{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "已将{0}张答题卡分配给学号仅差一位的学生。它们在结果中带有\"请检查\"提示。",
 "Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "未扫描答题卡：如果其他班级的答题卡被扫描到本班考试中，现在会提示，并可用\"移至班级\"放到正确班级；学号有一位识别错误的答题卡匹配更准确。",
 "Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "无法识别、未匹配和待检查的答题卡：完整表格可全屏打开并缩放。",
-"Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.": "设置 › 外观：日间和夜间模式现在通过四段式选择器选择（自动、系统、日间、夜间）；所选项的说明显示在其正下方。"
+"Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.": "设置 › 外观：日间和夜间模式现在通过四段式选择器选择（自动、系统、日间、夜间）；所选项的说明显示在其正下方。",
+"Bu numara öğrenci listesinde {0} sınıfta kayıtlı: {1}. Aynı öğrenci iki kez eklenmiş olabilir; asıl sınıfına taşıyın ve listedeki fazla kaydı silin.": "此学号在学生名单中登记于{0}个班级：{1}。可能同一学生被添加了两次；请将答题卡移至正确班级，并删除名单中多余的记录。",
+"Bu numaralı kâğıtlar hangi sınıfa ait olduğu bilinmediği için yerleştirilemez. Öğrencinin asıl sınıfını Öğrenciler bölümünde bırakıp fazla kaydı silin; kâğıdı da asıl sınıfına taşıyın.": "带有这些学号的答题卡无法分配，因为不知道属于哪个班级。请在\"学生\"中保留该学生的正确班级、删除多余记录，然后将答题卡移至该班级。",
+"{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.": "学号{0}在学生名单中登记于{1}个班级：{2}。可能同一学生被添加了两次；请选择其正确班级并删除多余记录。",
+"Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı": "学生名单中同一学号登记在多个班级"
 }

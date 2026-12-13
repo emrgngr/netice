@@ -508,7 +508,14 @@ String unplacedReason(AppStore store, Sheet s, List<Exam> group) {
   final read = s.readNumber;
   final classes = store.classesWithNumber(group, read);
   if (classes.length > 1) {
-    return tr('{0} numarası birden çok sınıfta var: {1}', [read, classes.join(', ')]);
+    final n = int.tryParse(read ?? '');
+    final who = [
+      for (final e in group)
+        for (final st in store.studentsOf(e.className))
+          if (int.tryParse(st.number) == n) '${e.className} (${st.fullName})',
+    ];
+    return tr('{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.',
+        [read, who.length, who.join(', ')]);
   }
   if (read == null) return tr('Öğrenci numarası alanı boş ya da okunamadı');
   if (read.contains('?')) return tr('Öğrenci numarasının bazı haneleri okunamadı: {0}', [read.replaceAll('?', '•')]);

@@ -451,7 +451,12 @@ String unmatchedReason(AppStore store, Sheet s) {
   if (owner != null) {
     return tr('Öğrenci numarası alanı: bu numara {0} adlı öğrencinin kâğıdında da var', [owner.fullName]);
   }
-  final elsewhere = store.ownerElsewhere(s);
+  final owners = store.ownersElsewhere(s);
+  if (owners.length > 1) {
+    return tr('{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.',
+        [s.readNumber, owners.length, owners.map((o) => '${o.className} (${o.fullName})').join(', ')]);
+  }
+  final elsewhere = owners.length == 1 ? owners.first : null;
   if (elsewhere != null) {
     final exam = store.examById(s.examId);
     return tr('Bu kâğıt {0} sınıfındaki {1} adlı öğrencinin; {2} sınıfının sınavına okutulmuş',

@@ -232,6 +232,21 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
           tr('Okunamayan kâğıtlar burada görüntüsüyle saklanır: yeniden okutabilir ya da cevaplarını elle girebilirsiniz. Kontrol bekleyen kâğıtlar ve kâğıdı okutulmayan öğrenciler de sınıf ve derse göre listelenir.'),
           style: t.textTheme.bodySmall,
         ),
+        // Aynı numara birden çok sınıfta kayıtlıysa o numaralı kâğıtlar hiçbir
+        // sınıfa yerleştirilemez: öğretmen listeyi düzeltsin diye açıkça söylenir.
+        if (store.duplicateNumbers() case final dups when dups.isNotEmpty)
+          Card(
+            margin: const EdgeInsets.only(top: 10),
+            color: NColors.coral.withValues(alpha: 0.10),
+            child: ListTile(
+              leading: Icon(Icons.warning_amber_rounded, color: NColors.readable(NColors.coral, dark: t.brightness == Brightness.dark)),
+              title: Text(tr('Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı'), style: const TextStyle(fontWeight: FontWeight.w800)),
+              subtitle: Text([
+                for (final e in dups.entries) '${e.key}: ${e.value.map((x) => '${x.className} (${x.fullName})').join(', ')}',
+                tr('Bu numaralı kâğıtlar hangi sınıfa ait olduğu bilinmediği için yerleştirilemez. Öğrencinin asıl sınıfını Öğrenciler bölümünde bırakıp fazla kaydı silin; kâğıdı da asıl sınıfına taşıyın.'),
+              ].join('\n')),
+            ),
+          ),
         const SizedBox(height: 10),
         Wrap(spacing: 10, runSpacing: 10, crossAxisAlignment: WrapCrossAlignment.center, children: [
           SegmentedButton<bool>(
@@ -1035,7 +1050,7 @@ class _MissingStudentSheet extends StatelessWidget {
     // Numarası bu öğrenciye en yakın kâğıt en üstte.
     final ranked = [
       for (final sh in unmatched)
-        (sh, store.ownerElsewhere(sh) != null || sh.readNumber == null ? null : AppStore.numberDistance(sh.readNumber!, student.number)),
+        (sh, store.ownersElsewhere(sh).isNotEmpty || sh.readNumber == null ? null : AppStore.numberDistance(sh.readNumber!, student.number)),
     ]..sort((a, b) => (a.$2 ?? 99).compareTo(b.$2 ?? 99));
     final has = store.sheetsOf(exam.id).any((x) => x.studentId == student.id);
     final muted = t.colorScheme.onSurface.withValues(alpha: 0.62);
@@ -1185,9 +1200,12 @@ class _UnmatchedCard extends StatelessWidget {
     final dark = t.brightness == Brightness.dark;
     final f = store.sheetImageFile(sheet);
     final read = sheet.readNumber;
-    final owner = store.ownerElsewhere(sheet);
+    final owners = store.ownersElsewhere(sheet);
+    final owner = owners.length == 1 ? owners.first : null;
     final title = read == null ? tr('Numara okunamadı') : tr('Okunan no: {0}', [read.replaceAll('?', '•')]);
     final hint = switch (distance) {
+      _ when owners.length > 1 => tr('Bu numara öğrenci listesinde {0} sınıfta kayıtlı: {1}. Aynı öğrenci iki kez eklenmiş olabilir; asıl sınıfına taşıyın ve listedeki fazla kaydı silin.',
+          [owners.length, owners.map((o) => '${o.className} (${o.fullName})').join(', ')]),
       _ when owner != null => tr('Bu kâğıt {0} sınıfındaki {1} adlı öğrencinin; {2} sınıfının sınavına okutulmuş',
           [owner.className, owner.fullName, exam.className.isEmpty ? '–' : exam.className]),
       null => read == null ? tr('Formda numara okunamadı') : tr('Numara bu öğrencininkiyle karşılaştırılamadı'),
@@ -1195,15 +1213,14 @@ class _UnmatchedCard extends StatelessWidget {
       1 => tr('Bu öğrencinin numarasından yalnız 1 rakam farklı'),
       final d => tr('Bu öğrencinin numarasından {0} rakam farklı', [d]),
     };
-    final hintColor = owner != null
+    final hintColor = owners.isNotEmpty
         ? NColors.readable(NColors.coral, dark: dark)
         : distance != null && distance! <= 1
             ? NColors.readable(NColors.emerald, dark: dark)
             : t.colorScheme.onSurface.withValues(alpha: 0.62);
     // Kâğıdı asıl sahibinin sınıfının (aynı) sınavına taşır; o sınıf için bu
     // sınav yoksa aynı cevap anahtarıyla açılır.
-    void moveToOwner() {
-      final o = owner!;
+    void moveToOwner(Student o) {
       final had = store.exams.where((e) => e.className == o.className && (e.id == exam.id || (exam.commonId != null && e.commonId == exam.commonId))).firstOrNull;
       if (had != null && store.sheetsOf(had.id).any((x) => x.studentId == o.id)) {
         toast(context, tr('{0} adlı öğrencinin bu sınavda zaten bir kâğıdı var. Kâğıdı Kontrol bekleyen kâğıtlardan açıp karar verin.', [o.fullName]));
@@ -1285,14 +1302,14 @@ class _UnmatchedCard extends StatelessWidget {
                     icon: const Icon(Icons.fullscreen_rounded, size: 18),
                     label: Text(tr('Formu tam gör')),
                   ),
-                  if (owner != null)
+                  for (final o in owners)
                     FilledButton.icon(
                       style: FilledButton.styleFrom(backgroundColor: NColors.buttonBg(dark), foregroundColor: NColors.buttonFg(dark)),
-                      onPressed: moveToOwner,
+                      onPressed: () => moveToOwner(o),
                       icon: const Icon(Icons.drive_file_move_outline, size: 18),
-                      label: Text(tr('{0} sınıfına taşı', [owner.className])),
-                    )
-                  else
+                      label: Text(tr('{0} sınıfına taşı', [o.className])),
+                    ),
+                  if (owners.isEmpty)
                     FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: NColors.buttonBg(dark), foregroundColor: NColors.buttonFg(dark)),
                       onPressed: onAssign,
