@@ -1,7 +1,7 @@
 name: Mağaza sürümünü denetle
 
 # Uygulamadaki "Yeni sürüm hazır" kartı reklamlar dalındaki surum/surum.json
-# dosyasını okur. Bu iş akışı birkaç saatte bir App Store, Mac App Store ve
+# (Netice Sınav: surum/sinav.json) dosyasını okur. Bu iş akışı birkaç saatte bir App Store, Mac App Store ve
 # Microsoft Store'daki yayımlanmış sürüme bakar; mağaza yeni sürümü onaylayıp
 # yayımlayınca dosyayı kendiliğinden günceller. Elle bir şey yapmak gerekmez.
 # Android'de Google Play'in kendi güncelleme denetimi cihazda çalışır.
@@ -36,11 +36,19 @@ jobs:
         env:
           MS_STORE_ID: ${{ vars.MS_STORE_ID }}
         run: python3 kaynak/tool/surum_denetle.py kaynak d/surum/surum.json
+      - name: Netice Sınav için de bak, sinav.json yaz
+        env:
+          SINAV_MS_STORE_ID: ${{ vars.SINAV_MS_STORE_ID }}
+        run: |
+          if [ -f kaynak/sinav/lib/core/updates.dart ] && grep -q -- '--uygulama' kaynak/tool/surum_denetle.py; then
+            python3 kaynak/tool/surum_denetle.py kaynak d/surum/sinav.json --uygulama sinav
+          fi
       - name: Gönder
         working-directory: d
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add surum/surum.json
+          if [ -f surum/sinav.json ]; then git add surum/sinav.json; fi
           git commit -q -m "Mağaza sürümü güncellendi" || { echo "değişiklik yok"; exit 0; }
           git push -q origin HEAD:reklamlar
