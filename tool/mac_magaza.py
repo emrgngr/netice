@@ -63,7 +63,7 @@ GİZLİLİK ÖNCE GELİR
 • İsterseniz kendi Google Drive hesabınıza yedekleyebilirsiniz.
 
 NETİCE PRO
-Okuma, soru bankası ve temel raporlar ücretsizdir. İlk 14 gün bütün Pro özellikleri açıktır. Pro aboneliği yakında App Store'da. Okullar ve kurumlar için kurum lisansı mevcuttur.
+Okuma, soru bankası ve temel raporlar ücretsizdir. İlk 14 gün bütün Pro özellikleri açıktır. Pro aboneliği App Store'dan alınabilir. Okullar ve kurumlar için kurum lisansı mevcuttur.
 
 15 dilde kullanılabilir.
 Sorularınız için: info@neticeoptik.com""",
@@ -108,7 +108,7 @@ PRIVACY FIRST
 • Optionally back up to your own Google Drive.
 
 NETICE PRO
-Scanning, the question bank and basic reports are free. All Pro features are open for the first 14 days. The Pro subscription is coming soon to the App Store. Institution licences are available for schools.
+Scanning, the question bank and basic reports are free. All Pro features are open for the first 14 days. The Pro subscription is available on the App Store. Institution licences are available for schools.
 
 Available in 15 languages.
 Contact: info@neticeoptik.com""",
