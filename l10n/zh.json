@@ -5685,6 +5685,14 @@
 "Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "未扫描答题卡：如果其他班级的答题卡被扫描到本班考试中，现在会提示，并可用\"移至班级\"放到正确班级；学号有一位识别错误的答题卡匹配更准确。",
 "Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "无法识别、未匹配和待检查的答题卡：完整表格可全屏打开并缩放。",
 "Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.": "设置 › 外观：日间和夜间模式现在通过四段式选择器选择（自动、系统、日间、夜间）；所选项的说明显示在其正下方。",
+"Bu numara öğrenci listesinde {0} sınıfta kayıtlı: {1}. Aynı öğrenci iki kez eklenmiş olabilir; asıl sınıfına taşıyın ve listedeki fazla kaydı silin.": "此学号在学生名单中登记于{0}个班级：{1}。可能同一学生被添加了两次；请将答题卡移至正确班级，并删除名单中多余的记录。",
+"Bu numaralı kâğıtlar hangi sınıfa ait olduğu bilinmediği için yerleştirilemez. Öğrencinin asıl sınıfını Öğrenciler bölümünde bırakıp fazla kaydı silin; kâğıdı da asıl sınıfına taşıyın.": "带有这些学号的答题卡无法分配，因为不知道属于哪个班级。请在\"学生\"中保留该学生的正确班级、删除多余记录，然后将答题卡移至该班级。",
+"{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.": "学号{0}在学生名单中登记于{1}个班级：{2}。可能同一学生被添加了两次；请选择其正确班级并删除多余记录。",
+"Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı": "学生名单中同一学号登记在多个班级",
+"Windows: program açılırken pencere hemen görünür; açılış daha hızlı ve akıcı.": "Windows：启动时窗口立即显示；启动更快更流畅。",
+"Açılış animasyonunu beklemek istemezseniz tıklayarak ya da bir tuşa basarak geçebilirsiniz.": "不想等待开场动画？点击或按任意键即可跳过。",
+"Eşleşmeyen kâğıt: öğrenci numarası birden çok sınıfta kayıtlıysa nedeni ve kayıtlı olduğu sınıflar söylenir.": "未匹配的答题卡：如果学号在多个班级中登记，会显示原因和这些班级。",
+"Alttaki şerit reklam artık sayfayı ve Okut düğmesini kapatmaz.": "底部横幅广告不再遮挡页面和“扫描”按钮。",
 "Adım adım çözüm": "分步解答",
 "Tüm menü: telefonda ana sayfanın sol üstünde, bilgisayarda yan menünün altında. Uygulamadaki her bölüm gruplu tek listede, menünün içinde arama.": "全部菜单：手机上位于主页左上角，电脑上位于侧边菜单底部。应用的所有部分集中在一个分组列表中，菜单内可搜索。",
 "Ders notundan sunum: internetsiz sunum daha düzgün (yıllar, kısaltmalar ve tekrarlar düzeldi), taşan maddeler sığar; taranmış PDF'lerden de yapay zekâ ile sunum hazırlanır.": "从课堂笔记生成演示文稿：离线演示更规整（年份、缩写和重复问题已修复），长条目可完整显示；扫描版 PDF 也能用 AI 生成演示文稿。",
@@ -5810,9 +5818,5 @@
 "Tek föy en çok {0} sayfa olabilir. Föye girecek bölümleri (ör. kanunun belirli maddelerini) seçin; kalanını ayrı föy olarak hazırlayabilirsiniz.": "一份练习单最多 {0} 页。请选择要包含的部分（例如法律的特定条款）；其余部分可另做一份练习单。",
 "Yine de tamamını hazırla": "仍然全部生成",
 "Çok uzun belgeler hazırlanırken cihaz yavaşlayabilir. Yalnız çalışacağınız bölümleri seçmeniz önerilir.": "生成很长的文档时设备可能变慢。建议只选择要学习的部分。",
-"≈ {0} sayfa": "≈ {0} 页",
-"Bu numara öğrenci listesinde {0} sınıfta kayıtlı: {1}. Aynı öğrenci iki kez eklenmiş olabilir; asıl sınıfına taşıyın ve listedeki fazla kaydı silin.": "此学号在学生名单中登记于{0}个班级：{1}。可能同一学生被添加了两次；请将答题卡移至正确班级，并删除名单中多余的记录。",
-"Bu numaralı kâğıtlar hangi sınıfa ait olduğu bilinmediği için yerleştirilemez. Öğrencinin asıl sınıfını Öğrenciler bölümünde bırakıp fazla kaydı silin; kâğıdı da asıl sınıfına taşıyın.": "带有这些学号的答题卡无法分配，因为不知道属于哪个班级。请在\"学生\"中保留该学生的正确班级、删除多余记录，然后将答题卡移至该班级。",
-"{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.": "学号{0}在学生名单中登记于{1}个班级：{2}。可能同一学生被添加了两次；请选择其正确班级并删除多余记录。",
-"Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı": "学生名单中同一学号登记在多个班级"
+"≈ {0} sayfa": "≈ {0} 页"
 }

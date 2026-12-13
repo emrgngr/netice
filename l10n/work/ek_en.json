@@ -4610,5 +4610,9 @@
 "Bu numara öğrenci listesinde {0} sınıfta kayıtlı: {1}. Aynı öğrenci iki kez eklenmiş olabilir; asıl sınıfına taşıyın ve listedeki fazla kaydı silin.": "This number is registered in {0} classes in the student list: {1}. The same student may have been added twice; move the sheet to the real class and delete the extra record from the list.",
 "Bu numaralı kâğıtlar hangi sınıfa ait olduğu bilinmediği için yerleştirilemez. Öğrencinin asıl sınıfını Öğrenciler bölümünde bırakıp fazla kaydı silin; kâğıdı da asıl sınıfına taşıyın.": "Sheets with these numbers cannot be placed because it is unknown which class they belong to. Keep the student in the real class under Students and delete the extra record; then move the sheet to that class.",
 "{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.": "Number {0} is registered in {1} classes in the student list: {2}. The same student may have been added twice; choose the student's real class and delete the extra record from the list.",
-"Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı": "The same number is registered in more than one class in the student list"
+"Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı": "The same number is registered in more than one class in the student list",
+"Windows: program açılırken pencere hemen görünür; açılış daha hızlı ve akıcı.": "Windows: the window appears right away on launch; startup is faster and smoother.",
+"Açılış animasyonunu beklemek istemezseniz tıklayarak ya da bir tuşa basarak geçebilirsiniz.": "Don't want to wait for the opening animation? Click or press any key to skip it.",
+"Eşleşmeyen kâğıt: öğrenci numarası birden çok sınıfta kayıtlıysa nedeni ve kayıtlı olduğu sınıflar söylenir.": "Unmatched sheet: if a student number is registered in more than one class, the reason and those classes are shown.",
+"Alttaki şerit reklam artık sayfayı ve Okut düğmesini kapatmaz.": "The banner ad at the bottom no longer covers the page or the Scan button."
 }

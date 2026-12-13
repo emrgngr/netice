@@ -50,6 +50,12 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.29', [
+        ReleaseItem(tr('Windows: program açılırken pencere hemen görünür; açılış daha hızlı ve akıcı.'), {'windows'}),
+        ReleaseItem(tr('Açılış animasyonunu beklemek istemezseniz tıklayarak ya da bir tuşa basarak geçebilirsiniz.')),
+        ReleaseItem(tr('Eşleşmeyen kâğıt: öğrenci numarası birden çok sınıfta kayıtlıysa nedeni ve kayıtlı olduğu sınıflar söylenir.')),
+        ReleaseItem(tr('Alttaki şerit reklam artık sayfayı ve Okut düğmesini kapatmaz.'), {'windows', 'macos'}),
+      ]),
       ReleaseNote('1.0.28', [
         ReleaseItem(tr('Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.')),
       ]),
