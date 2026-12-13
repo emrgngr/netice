@@ -200,10 +200,14 @@ class _PickerSheetState extends State<_PickerSheet> {
   }
 }
 
-/// Sınav kartındaki alt satır: açıklama, soru sayısı, süre.
-String examLine(Exam e) => e.prep
-    ? tr('{0} · deneme: {1} soru · {2} dk', [tr(e.detail), e.questionCount, e.minutes])
-    : tr('{0} · {1} soru · {2} dk', [tr(e.detail), e.questionCount, e.minutes]);
+/// Sınav kartındaki alt satır: açıklama, soru bankası, deneme uzunluğu, süre.
+/// "50 soru" tek bir denemenin uzunluğudur; havuzun kendisi ayrıca gösterilir.
+String examLine(Exam e) {
+  final bank = Content.questionCount(e.id);
+  final mock = tr('deneme: {0} soru · {1} dk', [e.questionCount, e.minutes]);
+  if (bank == 0) return '${tr(e.detail)} · $mock';
+  return '${tr(e.detail)} · ${tr('{0} soruluk banka', [fmtInt(bank)])} · $mock';
+}
 
 IconData sectionIcon(String key) => switch (key) {
       'ulusal' => Icons.flag_rounded,
