@@ -16,7 +16,9 @@ Yenilik maddeleri lib/core/updates.dart içindeki releaseNotes() listesinden,
 çevirileri l10n/<dil>.json dosyalarından alınır; eski sürümdeki uygulama
 yeni sürümün yeniliklerini bu dosyadan okur.
 
-Kullanım: surum_denetle.py <depo kökü> <surum.json yolu>
+Kullanım: surum_denetle.py <depo kökü> <surum.json yolu> [--uygulama sinav]
+--uygulama sinav: Netice Sınav için (com.netice.sinav, sinav/ klasörü,
+surum/sinav.json). Windows için Store kimliği SINAV_MS_STORE_ID değişkeninden.
 Sürüm yalnız ileri gider; mağazadan okunamayan platform olduğu gibi kalır.
 """
 import json
@@ -27,6 +29,8 @@ import urllib.request
 
 APP_ID = '6838423827'
 BUNDLE_ID = 'com.netice.netice'
+# Netice Sınav ise main() bunları değiştirir.
+SINAV = False
 UA = {'User-Agent': 'Mozilla/5.0 (surum-denetle)'}
 
 
@@ -75,9 +79,11 @@ def apple(entity=None):
 
 
 def ms_store_id(root):
-    sid = os.environ.get('MS_STORE_ID', '').strip()
+    sid = os.environ.get('SINAV_MS_STORE_ID' if SINAV else 'MS_STORE_ID', '').strip()
     if sid:
         return sid
+    if SINAV:
+        return None
     try:
         legal = open(os.path.join(root, 'lib/core/legal.dart'), encoding='utf-8').read()
     except OSError:
@@ -113,7 +119,8 @@ def dart_str(s):
 
 def release_notes(root):
     """updates.dart → [(sürüm, [(metin, [platform…])])]."""
-    src = open(os.path.join(root, 'lib/core/updates.dart'), encoding='utf-8').read()
+    rel = 'sinav/lib/core/updates.dart' if SINAV else 'lib/core/updates.dart'
+    src = open(os.path.join(root, rel), encoding='utf-8').read()
     body = src[src.index('List<ReleaseNote> releaseNotes()'):]
     body = body[:body.index('];\n')]
     out = []
@@ -128,7 +135,7 @@ def release_notes(root):
 
 
 def translations(root):
-    d = os.path.join(root, 'l10n')
+    d = os.path.join(root, 'sinav/assets/l10n' if SINAV else 'l10n')
     out = {}
     for f in sorted(os.listdir(d)):
         if f.endswith('.json') and not f.startswith('_'):
@@ -140,7 +147,14 @@ def translations(root):
 
 
 def main():
-    root, path = sys.argv[1], sys.argv[2]
+    global SINAV, BUNDLE_ID
+    args = sys.argv[1:]
+    if '--uygulama' in args:
+        i = args.index('--uygulama')
+        if args[i + 1] == 'sinav':
+            SINAV, BUNDLE_ID = True, 'com.netice.sinav'
+        del args[i:i + 2]
+    root, path = args[0], args[1]
     try:
         data = json.load(open(path, encoding='utf-8'))
     except (OSError, ValueError):

@@ -5,6 +5,7 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart' show WidgetsBinding, WidgetsBindingObserver, AppLifecycleState;
 import 'package:http/http.dart' as http;
+import 'package:in_app_update/in_app_update.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../l10n/l10n.dart';
@@ -145,6 +146,10 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
   /// Mağazadaki en yeni sürüm (bu platform için); bilinmiyorsa null.
   String? latest;
 
+  /// Android: Google Play "güncelleme var" dedi (sürüm adı bilinmese de).
+  /// Değer Play'deki sürüm kodudur.
+  int? playVersionCode;
+
   /// Sürüm dosyasında verilen mağaza bağlantıları ("linkler": {"ios": "https://…"}).
   Map<String, String> links = const {};
 
@@ -155,13 +160,22 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
   Map<String, List<ReleaseItem>> get remoteNotes => _debugNotes ?? parseRemoteNotes(_rawNotes, L10n.code);
 
   /// Testler ve önizleme için.
-  void debugSetLatest(String? v, {Map<String, List<ReleaseItem>>? notes}) {
+  void debugSetLatest(String? v, {int? playCode, Map<String, List<ReleaseItem>>? notes}) {
     latest = v;
+    playVersionCode = playCode;
     _debugNotes = notes;
     notifyListeners();
   }
 
-  bool get updateAvailable => latest != null && compareVersions(latest!, appVersion) > 0;
+  bool get _newerKnown => latest != null && compareVersions(latest!, appVersion) > 0;
+
+  bool get updateAvailable => _newerKnown || playVersionCode != null;
+
+  /// Kartta gösterilen sürüm adı; Android'de Play adı vermezse null.
+  String? get latestLabel => _newerKnown ? latest : null;
+
+  /// Kullanıcı kartı kapatınca saklanan anahtar: bir sonraki sürümde kart yine çıkar.
+  String? get dismissKey => latestLabel ?? (playVersionCode != null ? 'play:$playVersionCode' : null);
 
   /// Bu cihazdaki sürümden sonra gelen yenilikler (en yeni önce, bu platform için).
   List<ReleaseItem> get pendingNotes {
@@ -169,7 +183,7 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
     final versions = remoteNotes.keys.toList()..sort((a, b) => compareVersions(b, a));
     for (final v in versions) {
       if (compareVersions(v, appVersion) <= 0) continue;
-      if (latest != null && compareVersions(v, latest!) > 0) continue;
+      if (latestLabel != null && compareVersions(v, latestLabel!) > 0) continue;
       out.addAll(remoteNotes[v]!.where((i) => i.forThisPlatform));
     }
     return out;
@@ -182,7 +196,15 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
     return currentPlatform == 'android' ? playStoreUrl : websiteUrl;
   }
 
+  /// "Güncelle" düğmesi. Android'de Google Play güncellemeyi uygulamanın
+  /// içinde yapar (mağazaya gitmeden); olmazsa mağaza sayfası açılır.
   Future<void> startUpdate() async {
+    if (!kIsWeb && Platform.isAndroid && playVersionCode != null) {
+      try {
+        final r = await InAppUpdate.performImmediateUpdate();
+        if (r != AppUpdateResult.inAppUpdateFailed) return;
+      } catch (_) {}
+    }
     try {
       await launchUrl(Uri.parse(updateUrl), mode: LaunchMode.externalApplication);
     } catch (_) {}
@@ -201,7 +223,7 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
     }
     if (_lastCheck != null && DateTime.now().difference(_lastCheck!) < const Duration(hours: 1)) return;
     _lastCheck = DateTime.now();
-    await _checkFeed();
+    await Future.wait([_checkFeed(), if (!kIsWeb && Platform.isAndroid) _checkPlay()]);
     notifyListeners();
   }
 
@@ -234,6 +256,19 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
       SinavPro.instance.remoteSales = ps == true || (ps is Map && ps[currentPlatform] == true);
     } catch (_) {
       // İnternet yok: kart gösterilmez.
+    }
+  }
+
+  /// Google Play'in kendi denetimi: mağaza sürümü onaylayıp yayımladığı an
+  /// "güncelleme var" der. Play'den kurulmamış uygulamada hata verir, atlanır.
+  Future<void> _checkPlay() async {
+    try {
+      final info = await InAppUpdate.checkForUpdate().timeout(const Duration(seconds: 10));
+      playVersionCode = info.updateAvailability == UpdateAvailability.updateAvailable && info.immediateUpdateAllowed
+          ? info.availableVersionCode ?? 0
+          : null;
+    } catch (_) {
+      playVersionCode = null;
     }
   }
 }

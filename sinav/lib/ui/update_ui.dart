@@ -139,7 +139,7 @@ class UpdateBanner extends StatelessWidget {
         builder: (context, _) {
           final u = UpdateService.instance;
           final p = ProgressScope.of(context);
-          final v = u.latest;
+          final v = u.dismissKey;
           if (!u.updateAvailable || v == null || p.dismissedUpdate == v) return const SizedBox.shrink();
           final c = context.c;
           final notes = u.pendingNotes;
@@ -149,7 +149,7 @@ class UpdateBanner extends StatelessWidget {
             child: _InfoCard(
               colors: [c.btn, Color.lerp(c.btn, Colors.black, .18)!],
               icon: Icons.system_update_rounded,
-              title: tr('Yeni sürüm hazır: {0}', [v]),
+              title: u.latestLabel != null ? tr('Yeni sürüm hazır: {0}', [u.latestLabel!]) : tr('Yeni sürüm hazır'),
               text: tr('Mağazadan güncelleyin. Verileriniz olduğu gibi kalır.'),
               extra: [
                 if (shown.isNotEmpty) ...[
