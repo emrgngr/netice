@@ -539,3 +539,54 @@ footer .sosyal .s-x { background: #000; box-shadow: inset 0 0 0 1px rgba(255,255
 .cerez button { font: 600 14px var(--body); border-radius: 10px; padding: 9px 16px; cursor: pointer; border: 1px solid var(--line);
   background: transparent; color: var(--fg); }
 .cerez button[data-cerez="evet"] { background: var(--mint-fill); border-color: var(--mint-fill); color: #fff; }
+
+/* Ekranlar sayfası (ekranlar.html): uygulama / cihaz / görünüm seçimi, gruplu galeri, büyütme. */
+.ek-vitrin-kart { display: grid; gap: 6px; text-decoration: none; color: #fff; margin: 0 0 22px; padding: 20px 22px; border-radius: 22px;
+  background: radial-gradient(circle at 92% 10%, rgba(16,185,129,.35), transparent 45%), linear-gradient(135deg, #0F1B3D, #1E2E60); box-shadow: var(--shadow); max-width: 760px; transition: transform .15s; }
+.ek-vitrin-kart:hover { transform: translateY(-2px); }
+.ek-vitrin-kart strong { font-family: var(--display); font-size: clamp(1.15rem, 2.4vw, 1.45rem); line-height: 1.25; }
+.ek-vitrin-kart span { color: #C9D3EE; font-size: .97rem; }
+.ek-vitrin-kart .ek-rozet { justify-self: start; background: var(--mint-fill); color: #fff; font-weight: 700; font-size: .78rem; padding: 3px 10px; border-radius: 999px; letter-spacing: .02em; }
+.ek-vitrin-kart .ek-git { color: #6EE7B7; font-weight: 700; }
+.ek-secimler { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
+.ek-secim { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--chip); border: 1px solid var(--line); }
+.ek-secim button { border: 0; background: transparent; color: var(--fg); font: 600 .95rem var(--body); padding: 8px 16px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.ek-secim button[aria-pressed="true"] { background: var(--mint-fill); color: #fff; box-shadow: 0 6px 16px -8px rgba(5,150,105,.8); }
+.ek-secim.buyuk { border-radius: 20px; }
+.ek-secim.buyuk button { border-radius: 16px; padding: 8px 16px 8px 10px; text-align: left; }
+.ek-secim.buyuk img { width: 28px; height: 28px; border-radius: 8px; }
+.ek-secim.buyuk span { display: grid; line-height: 1.2; }
+.ek-secim.buyuk small { font-weight: 500; font-size: .76rem; opacity: .8; }
+.ek-gruplar[hidden], .ek-urun[hidden] { display: none; }
+.ek-gruplar .chip { text-decoration: none; }
+.ek-gruplar .chip.vitrin { background: var(--mint-fill); color: #fff; }
+.ek-grid { display: grid; gap: 28px 22px; grid-template-columns: repeat(auto-fill, minmax(min(44%, 210px), 1fr)); }
+@media (max-width: 640px) { .ek-grid { gap: 22px 14px; } .ek-kare { border-width: 5px; border-radius: 22px; } .ek-kare img { border-radius: 17px; } .ek figcaption span { font-size: .85rem; } }
+[data-ek-cihaz="pc"] .ek-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 34px 26px; }
+.ek { margin: 0; display: grid; gap: 12px; align-content: start; }
+.ek[hidden] { display: none; }
+.ek-kare { display: block; overflow: hidden; background: #0F1B3D; border: 7px solid #0F1B3D; border-radius: 30px; box-shadow: var(--shadow); transition: transform .18s ease, box-shadow .18s ease; }
+.ek-kare img { width: 100%; height: auto; aspect-ratio: 540 / 1169; object-fit: cover; object-position: top; border-radius: 23px; background: var(--surface); }
+[data-ek-cihaz="pc"] .ek-kare { border-width: 18px 6px 6px; border-radius: 14px; position: relative; }
+[data-ek-cihaz="pc"] .ek-kare::before { content: ""; position: absolute; top: -12px; left: 8px; width: 34px; height: 6px; border-radius: 3px;
+  background: radial-gradient(circle, #FF5F57 2.6px, transparent 3px) 0 0/12px 6px repeat-x; }
+[data-ek-cihaz="pc"] .ek-kare img { aspect-ratio: 1440 / 900; border-radius: 6px; }
+.ek-kare:hover { transform: translateY(-3px); box-shadow: 0 26px 60px -26px rgba(15,27,61,.55); }
+.ek figcaption { display: grid; gap: 2px; }
+.ek figcaption strong { font-family: var(--display); font-size: 1.02rem; }
+.ek figcaption span { color: var(--muted); font-size: .92rem; line-height: 1.45; }
+.band.dark .ek figcaption span { color: var(--band-muted); }
+.band.dark .ek-kare { border-color: #23305A; background: #23305A; }
+.ek-vitrin { background: radial-gradient(circle at 85% 0%, rgba(16,185,129,.22), transparent 40%), var(--band); }
+.ek-vitrin .eyebrow { color: #6EE7B7; }
+.ek-not { margin-top: 10px; display: inline-block; padding: 8px 14px; border-radius: 12px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); color: var(--band-fg); font-size: .9rem; }
+.ek-not::before { content: "ⓘ "; color: #6EE7B7; font-weight: 700; }
+dialog.ek-buyut { max-width: min(1280px, 96vw); overflow: visible; }
+.ek-sahne { display: flex; align-items: center; gap: 10px; }
+.ek-sahne img { max-height: 82vh; width: auto; max-width: calc(96vw - 120px); margin: 0 auto; background: transparent; }
+.ek-ok { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: #0F1B3D; font-size: 30px; line-height: 1; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+.ek-yazi { color: #F1F5FF; text-align: center; margin-top: 12px; display: grid; gap: 2px; }
+.ek-yazi span { color: #C9D3EE; font-size: .95rem; }
+@media (max-width: 640px) { .ek-ok { width: 38px; height: 38px; font-size: 24px; } .ek-sahne img { max-width: calc(96vw - 96px); } .ek-secim button { padding: 7px 12px; } }
+.ek-not-acik { font-size: .92rem; color: var(--muted); padding: 10px 14px; border-radius: 12px; background: var(--chip); border: 1px solid var(--line); }
+.ek-not-acik::before { content: "ⓘ "; color: var(--mint-fill); font-weight: 700; }

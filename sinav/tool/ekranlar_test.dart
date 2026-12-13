@@ -612,6 +612,35 @@ void main() {
     debugDisableShadows = true;
   });
 
+  // Kolluk rehberi (site Ekranlar galerisi): aramada kaynaklı "Hızlı cevap" kartı ve mevzuat konusu.
+  testWidgets('kolluk', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    final konu = Content.topic('km_gozalti');
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
+        final p = demoProgress();
+        // Arama, uygulamadaki gibi bir sayfanın üstüne açılır (geri tuşu görünür).
+        for (final (q, n) in const [('ifade alma', '93_hizli_cevap'), ('silah ruhsatı', '94_hizli_cevap_ruhsat')]) {
+          await shot(tester, app(p, night, Builder(builder: (c) => Scaffold(body: Center(child: TextButton(onPressed: () => SearchScreen.open(c, query: q), child: const Text('aç')))))),
+              size, '${d}_${n}_$m', then: () async {
+            await tester.tap(find.text('aç'));
+            for (var i = 0; i < 12; i++) {
+              await tester.pump(const Duration(milliseconds: 100));
+            }
+            FocusManager.instance.primaryFocus?.unfocus();
+            await tester.pump(const Duration(milliseconds: 300));
+          });
+        }
+        if (konu != null) await shot(tester, app(p, night, TopicScreen(topic: konu)), size, '${d}_95_kolluk_konu_$m');
+      }
+    }
+    debugDisableShadows = true;
+  });
+
   testWidgets('topluluk', (tester) async {
     debugDisableShadows = false;
     await tester.runAsync(loadFonts);

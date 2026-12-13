@@ -79,7 +79,12 @@ void main() {
     const themes = String.fromEnvironment('THEMES', defaultValue: 'light');
     const only = String.fromEnvironment('ONLY');
     const phone = bool.fromEnvironment('PHONE');
-    const out = phone ? 'tel_${String.fromEnvironment('LANG_SHOT', defaultValue: 'tr')}' : 'tum';
+    // Bilgisayar: Türkçe build/screenshots/tum/, diğer diller tum_<dil>/ (site Ekranlar galerisi).
+    const out = phone
+        ? 'tel_${String.fromEnvironment('LANG_SHOT', defaultValue: 'tr')}'
+        : String.fromEnvironment('LANG_SHOT', defaultValue: 'tr') == 'tr'
+            ? 'tum'
+            : 'tum_${String.fromEnvironment('LANG_SHOT')}';
     const size = phone ? Size(412, 892) : Size(1440, 900);
     debugDisableShadows = false;
     const lang = String.fromEnvironment('LANG_SHOT', defaultValue: 'tr');
@@ -103,6 +108,7 @@ void main() {
     });
     // ad -> (sayfa, açılacak sekme)
     final pages = <String, (Widget Function(), int)>{
+      if (!phone) 'pano': (() => const HomeScreen(), 0),
       if (phone) ...{
         'ana_sayfa': (() => const HomeScreen(previewTab: 0), 0),
         'siniflar': (() => const HomeScreen(previewTab: 1), 0),

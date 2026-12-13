@@ -195,3 +195,76 @@
     b.addEventListener('click', function (e) { e.preventDefault(); goster(); });
   });
 })();
+
+// Ekranlar sayfası: uygulama (Netice / Netice Sınav), cihaz (telefon / bilgisayar) ve görünüm (gündüz / gece) seçimi,
+// görsele dokununca büyük görünüm (önceki / sonraki, ok tuşları). Seçim adreste kalır (?urun=sinav&cihaz=pc&tema=gece).
+(function () {
+  var main = document.querySelector('[data-urun]') && document.querySelector('main');
+  if (!main || !document.querySelector('.ek-grid')) return;
+  var q = new URLSearchParams(location.search);
+  var durum = { urun: q.get('urun') || 'netice', cihaz: q.get('cihaz') || 'tel', tema: q.get('tema') || 'gunduz' };
+  if (/^#sinav-/.test(location.hash)) durum.urun = 'sinav';
+  if (/^#netice-/.test(location.hash)) durum.urun = 'netice';
+  function dosya(u) { return u.replace(/_(tel|pc)_(gunduz|gece)_/, '_' + durum.cihaz + '_' + durum.tema + '_'); }
+  function uygula(kaydet) {
+    main.setAttribute('data-ek-cihaz', durum.cihaz);
+    ['urun', 'cihaz', 'tema'].forEach(function (k) {
+      document.querySelectorAll('[data-' + k + ']').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-' + k) === durum[k])); });
+    });
+    document.querySelectorAll('[data-urun-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-urun-panel') !== durum.urun; });
+    document.querySelectorAll('.ek').forEach(function (f) {
+      var var_ = (f.getAttribute('data-cihazlar') || '').split(' ').indexOf(durum.cihaz) >= 0;
+      f.hidden = !var_;
+      if (!var_) return;
+      var a = f.querySelector('a'), im = f.querySelector('img');
+      a.setAttribute('href', dosya(a.getAttribute('href')));
+      im.setAttribute('src', dosya(im.getAttribute('src')));
+      if (durum.cihaz === 'pc') { im.width = 1440; im.height = 900; } else { im.width = 540; im.height = 1169; }
+    });
+    if (kaydet && history.replaceState) {
+      var p = new URLSearchParams(location.search);
+      p.set('urun', durum.urun); p.set('cihaz', durum.cihaz); p.set('tema', durum.tema);
+      history.replaceState(null, '', location.pathname + '?' + p.toString() + location.hash);
+    }
+  }
+  ['urun', 'cihaz', 'tema'].forEach(function (k) {
+    document.querySelectorAll('button[data-' + k + ']').forEach(function (b) {
+      b.addEventListener('click', function () { durum[k] = b.getAttribute('data-' + k); uygula(true); });
+    });
+  });
+  document.querySelectorAll('[data-urun-git]').forEach(function (a) {
+    a.addEventListener('click', function () { durum.urun = a.getAttribute('data-urun-git'); uygula(true); });
+  });
+  uygula(false);
+  if (location.hash) { var h = document.querySelector(location.hash); if (h) setTimeout(function () { h.scrollIntoView(); }, 60); }
+
+  var dlg = document.getElementById('ek-buyut');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  var big = dlg.querySelector('img'), bas = dlg.querySelector('.ek-yazi strong'), yazi = dlg.querySelector('.ek-yazi span');
+  var liste = [], sira = 0;
+  function goster(i) {
+    sira = (i + liste.length) % liste.length;
+    var f = liste[sira], im = f.querySelector('img');
+    big.src = f.querySelector('a').getAttribute('href');
+    big.alt = im.alt;
+    bas.textContent = f.querySelector('figcaption strong').textContent;
+    yazi.textContent = f.querySelector('figcaption span').textContent;
+  }
+  document.querySelectorAll('[data-ekran]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      liste = Array.prototype.filter.call(document.querySelectorAll('.ek-urun:not([hidden]) .ek:not([hidden])'), function () { return true; });
+      goster(liste.indexOf(a.parentNode));
+      dlg.showModal();
+    });
+  });
+  dlg.querySelector('.onceki').addEventListener('click', function () { goster(sira - 1); });
+  dlg.querySelector('.sonraki').addEventListener('click', function () { goster(sira + 1); });
+  dlg.querySelector('.kapat').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('keydown', function (e) {
+    var rtl = document.documentElement.dir === 'rtl';
+    if (e.key === 'ArrowRight') goster(sira + (rtl ? -1 : 1));
+    if (e.key === 'ArrowLeft') goster(sira + (rtl ? 1 : -1));
+  });
+})();

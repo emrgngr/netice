@@ -17,6 +17,7 @@ Sitenin asıl metni Türkçedir (web-sitesi/*.html). Bu betik:
 
 Örnek belgeler: <çıktı>/img/raporlar/<dil>/<ad>.jpg ve <çıktı>/belgeler/<dil>/<ad>.pdf varsa
 o dilin sayfası onları gösterir (tool/site/ornek_raporlar.sh); yoksa Türkçeleri kalır.
+Ekranlar: <çıktı>/img/ekranlar/<dil>/<ad>.jpg varsa (tool/site/ekranlar.py) o dilin ekranları gösterilir.
 Kılavuz: <çıktı>/kilavuz/Netice_Kullanim_Kilavuzu_<dil>.pdf (kilavuz-pdf.yml sürümünden).
 
 Videolar: <çıktı>/video/<dil>/egitim.mp4, telefon.mp4, bilgisayar.mp4 ve yarisma.mp4 (ve .jpg kapakları)
@@ -441,8 +442,9 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
     for el in soup.find_all(True):
         for a in ('src', 'href', 'data-paylas'):
             v = el.get(a) or ''
-            # img/raporlar/<ad>.jpg ve belgeler/<ad>.pdf|docx|csv: o dilin klasörü varsa onu kullan.
-            m = re.search(r'(img/raporlar|belgeler)/([\w-]+\.\w+)$', v)
+            # img/raporlar/<ad>.jpg, img/ekranlar/<ad>.jpg (ekranlar.py) ve belgeler/<ad>.pdf|docx|csv:
+            # o dilin klasörü varsa onu kullan.
+            m = re.search(r'(img/raporlar|img/ekranlar|belgeler)/([\w-]+\.\w+)$', v)
             if m and os.path.exists(os.path.join(cikti, m.group(1), dil, m.group(2))):
                 el[a] = f'{kok}{m.group(1)}/{dil}/{m.group(2)}'
             # Kullanım kılavuzu: kilavuz-pdf sürümünden indirilen o dilin PDF'i ve kapağı;
