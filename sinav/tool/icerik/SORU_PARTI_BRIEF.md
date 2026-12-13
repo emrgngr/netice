@@ -1,0 +1,49 @@
+# Yazar görevi: Netice Sınav soru partisi (mevcut konulara yeni soru)
+
+Çalışma klasörü: /home/user/netice/sinav (Flutter uygulaması "Netice Sınav", sınav hazırlığı).
+Hedef: her konuda 500–1.000 özgün soru (kullanıcı isteği). Sen bir partisini yazıyorsun.
+
+## Ne yazacaksın
+Sana verilen her KONU için `content/ek/<konu_id>__<parti>.json` dosyası (parti adı görevde yazar):
+```
+{"<konu_id>": {"questions": [
+  {"q": "soru kökü", "o": ["A şıkkı","B","C","D","E"], "a": 0-4, "e": "gerekçeli açıklama", "l": 1|2|3}
+]}}
+```
+- Önce konunun mevcut sorularını, özetini (`summary`, `mustKnow`) ve varsa anlatımını oku:
+  `content/kaynak/<ders>.json` ve `assets/anlatim/<konu_id>.md`. Mevcut soruları TEKRARLAMA, yeni alt başlıklar ve açılar bul.
+- Her soruda TAM 5 farklı şık; doğru cevap yeri (a) A–E arasında dengeli (aynı harf üst üste 3'ten fazla değil).
+- Zorluk l: 1 kolay, 2 orta, 3 zor; yaklaşık 1/3'er.
+- Açıklama (e) öğretici: doğru neden doğru, en güçlü çeldirici neden yanlış. Sayısal sorularda sonuç sayısı açıklamada geçsin.
+- `id` alanı YAZMA. Başka dosyaya dokunma, git çalıştırma, `uret.py` ve `ek.py birlestir` ÇALIŞTIRMA.
+
+## Soru türleri (ÇEŞİTLENDİR, tek kalıp olmasın)
+- **Kurgusal olay / vaka soruları (kullanıcının özel isteği, kolluk/askerî/hukuk konularında soruların en az yarısı):**
+  Uydurma kişi ve yer adlarıyla kısa bir olay anlat ("Gece devriyesindeki polis memuru Kerem, ... gördü. ...
+  Bu durumda yapılması gereken işlem aşağıdakilerden hangisidir?"). Olay gerçekçi, kısa (2–5 cümle), tek doğru cevaplı olsun.
+  Gerçek kişi, gerçek dava ya da gerçek olay KULLANMA.
+- Tanım/kavram, "hangisi yanlıştır/değildir", öncüllü (I, II, III — öncülleri ayrı satırlarda `\n` ile), eşleştirme,
+  sıralama, yorum/çıkarım, tablo/veri yorumu (metinle), işlem gerektiren sorular.
+
+## Doğruluk ve telif
+- Açık kaynaklardaki (kanun metinleri, resmî yönetmelikler, açık ders kitapları, ansiklopedik bilgi) BİLGİYE dayan,
+  ama soruları tamamen kendin yaz. ÖSYM, MEB, yayınevi ya da kurs sorularını KOPYALAMA, uyarlama da.
+- Emin olmadığın madde numarası, tarih, rakam, süre yazma. Madde numarası yerine kuralın kendisini sor.
+- Türkçe TDK yazımına uygun; yabancı dil derslerinde soru o dilin sınav biçiminde.
+- Aynı soru kökünü kalıp değiştirip çoğaltma (yalnız isim/sayı değiştirerek "yeni" soru yapma); her soru ayrı bir bilgiyi ölçsün.
+
+## Yazma yöntemi
+Bağlamını korumak için 20–40 soruluk parçalar halinde yaz: soruları bir Python betiğinde liste olarak tutup
+`json.dump(..., ensure_ascii=False, indent=1)` ile dosyaya yaz; her parçadan sonra dosyayı genişlet.
+Betiklerini yalnız kendine ait bir klasörde tut: `/tmp/yazar_<parti>_<konu_id>/`.
+
+## Denetim (bitirmeden önce hatasız geçmeli)
+```
+cd /home/user/netice/sinav
+python3 tool/icerik/ek.py denetle content/ek/<konu_id>__<parti>.json
+```
+"bu soru metni zaten var" hatasında o soruyu yeniden yaz. Hata kalmayana kadar düzelt.
+
+## Bitince
+Kısa rapor: dosyalar, her konunun yeni soru sayısı, vaka sorusu oranı, denetim sonucu (TAMAM/HATA),
+emin olamadığın noktalar.
