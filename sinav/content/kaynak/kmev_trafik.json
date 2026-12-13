@@ -1,0 +1,1506 @@
+{
+ "id": "kmev_trafik",
+ "name": "Kolluk Mevzuatı: Trafik",
+ "color": "0xFF854D0E",
+ "topics": [
+  {
+   "id": "km_ktk",
+   "title": "Karayolları Trafik Kanunu (2918)",
+   "minutes": 12,
+   "kaynak": "2918 sayılı Karayolları Trafik Kanunu (RG 18.10.1983/18195; 7574 sayılı Kanunla 2026 değişiklikleri işlenmiş)",
+   "summary": [
+    [
+     "Görevli kuruluşlar ve trafik zabıtası (m. 5–6, 83, 114)",
+     "Araç, belge ve sürücü denetimi, duran ve akan trafiğin düzenlenmesi, kaza tespit tutanağı, trafik suçu tutanağı, tescil ve sürücü belgesi işleri İçişleri Bakanlığının görevidir. Trafik zabıtası görevi sırasında acil ve zorunlu hâllerde genel zabıta görevi de yapabilir; mülki amirler emniyet ve asayiş bakımından zorunlu hâller dışında trafik zabıtasına genel zabıta görevi veremez. Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde genel zabıta (polis, jandarma) trafiği düzenler ve trafik suçlarına el koyar. Kazaya adli yönden mahallî genel zabıta, kaza tespit tutanağı için trafik zabıtası el koyar. Tutanakları yetki sınırları içinde EGM ve JGK personeli ile Ulaştırma ve Karayolları birimlerinin yetkili personeli düzenler; tutanağa açık kimlik yerine personel tanıtım numarası yazılır."
+    ],
+    [
+     "Sürücü belgesi (m. 36–41)",
+     "Motorlu aracı sürücü belgesi olmadan sürmek ve sürdürmek yasaktır. Belgesiz sürene 40.000 TL; belgesi geçici geri alınmış veya iptal edilmişken sürene 200.000 TL idari para cezası; sürmesine izin veren işletene 40.000 TL verilir. Bisiklet için 11, elektrikli bisiklet ve elektrikli skuter için 15, motorsuz taşıt ve hayvan sürücüleri için 13 yaşını bitirmiş olmak gerekir. Sürücü adayında yaş, en az ilkokul eğitimi, sağlık şartı, kurs ve sınav başarısı ve TCK m. 188, 190, 191 ile bazı kaçakçılık ve silah suçlarından mahkûmiyet olmaması aranır."
+    ],
+    [
+     "Kurallara uyma sırası, alkol ve hız (m. 47–51)",
+     "Yol kullananlar sırasıyla trafik zabıtasının işaretlerine, trafik ışıklarına, levha ve yer işaretlerine ve diğer kurallara uyar. Dur ikazına uymayıp kaçana 200.000 TL ceza, sürücü belgesi ve araç 60 gün. Hususi otomobilde 0,50, diğer araçlarda 0,20 promilin üzerinde alkollü araç kullanmaya ilk defada 25.000 TL ve belge 6 ay; beş yıl içinde ikinci defada 50.000 TL ve 2 yıl; üçüncü ve sonrasında 150.000 TL ve 5 yıl. 1,00 promilin üzerinde ayrıca TCK m. 179/3 uygulanır. Uyuşturucu alan sürücüye 150.000 TL ve belge iptali; ölçüm yaptırmayana 150.000 TL ve 5 yıl geri alma. Kazaya karışan sürücünün muayenesi zorunludur. Hız ihlalinde cezalar kademelidir; yerleşim yerinde 46 km/s üzeri, dışında 51 km/s üzeri aşımda belge 30, 60, 90 gün geri alınır. Radar tespit cihazı bulundurmak yasaktır."
+    ],
+    [
+     "Geçiş üstünlüğü ve kazalar (m. 71, 81–84)",
+     "Geçiş üstünlüğü sırası: cankurtaran, itfaiye ve orman yangını araçları, hükümlü veya sanığı takip eden ya da acele olay yerine giden zabıta araçları, trafik görevlileri, afet araçları, üst makam araçları. Hak duyulur ve görünür işaret verilerek kullanılır; zorunluluk yokken kullanan sürücüye 46.000 TL ceza verilir. Kazaya karışanlar durur, tedbir alır, kaza yerini değiştirmez, kimlik ve belgelerini gösterir, kazayı bildirir ve izinsiz ayrılmaz. Yalnız maddi hasarlı kazada taraflar yazılı anlaşarak ayrılabilir. Ölümlü veya yaralanmalı kazada izinsiz ayrılana 1–3 yıl hapis ve 2 yıl belge geri alma. Kırmızı ışıkta geçme, arkadan çarpma, geçme yasağında geçme, şeride tecavüz, kavşakta geçiş önceliğine uymama gibi hâllerde sürücü asli kusurludur."
+    ],
+    [
+     "Yaptırımların uygulanması ve ceza puanı (m. 112–118)",
+     "Sürücü belgesinin geri alınması ve iptaline kural olarak sulh ceza mahkemesi karar verir; hız ihlali ve 100 ceza puanı nedeniyle geri almaya trafik görevlileri yetkilidir. Para cezası tebliğden itibaren bir ay içinde ödenir; ödenmezse her ay %5 gecikme uygulanır, toplam cezanın iki katını geçemez. Tutanağı düzenleyen personel tahsilat yapamaz. Sürücüsü tespit edilemeyen araca plakaya göre tutanak düzenlenir. Bir yıl içinde 100 ceza puanını dolduranın belgesi 2 ay geri alınır ve eğitime tabi tutulur; aynı yıl ikinci defada 4 ay ve psiko-teknik değerlendirme; üçüncü defada belge süresiz iptal edilir. Ölümlü kazaya asli kusurla sebep olanın belgesi 1 yıl geri alınır."
+    ]
+   ],
+   "mustKnow": [
+    "Trafik zabıtasına mülki amir ancak emniyet-asayiş zorunluluğunda genel zabıta görevi verebilir (m. 6).",
+    "Trafik zabıtası olmayan yerde genel zabıta trafiği düzenler ve suçlara el koyar (m. 6).",
+    "Kaza: adli yönden genel zabıta; kaza tespit tutanağı trafik zabıtası (m. 83).",
+    "Uyma sırası: zabıta işareti → ışıklar → levha ve yer işaretleri → diğer kurallar (m. 47).",
+    "Dur ikazına uymayıp kaçma: 200.000 TL; belge ve araç 60 gün (m. 47).",
+    "Alkol sınırı: hususi otomobil 0,50; diğer araçlar 0,20 promil; ilk ihlal 6 ay (m. 48).",
+    "1,00 promil üzeri: ayrıca TCK m. 179/3 (m. 48).",
+    "Uyuşturucu: 150.000 TL + belge iptali; ölçüm yaptırmamak: 150.000 TL + 5 yıl (m. 48).",
+    "Geçiş üstünlüğü sırası: cankurtaran → itfaiye → zabıta → trafik görevlisi → afet → üst makam (m. 71).",
+    "Ölümlü/yaralanmalı kazada izinsiz ayrılma: 1–3 yıl hapis + belge 2 yıl (m. 81).",
+    "Asli kusur: kırmızı ışık, arkadan çarpma, geçme yasağı, şerit tecavüzü, kavşak önceliği (m. 84).",
+    "Para cezası 1 ay içinde; aylık %5; en çok cezanın iki katı (m. 115).",
+    "100 ceza puanı: 2 ay; ikinci 4 ay; üçüncü süresiz iptal (m. 118).",
+    "Ölümlü kazada asli kusurlu sürücünün belgesi 1 yıl geri alınır (m. 118)."
+   ],
+   "haps": [
+    {
+     "f": "0,50 / 0,20",
+     "b": "Alkol sınırı hususi otomobilde 0,50, diğer araçlarda 0,20 promil.",
+     "hot": true
+    },
+    {
+     "f": "6 ay – 2 yıl – 5 yıl",
+     "b": "Alkollü sürüşte belge geri alma: ilk 6 ay, beş yıl içinde ikinci 2 yıl, sonrakiler 5’er yıl.",
+     "hot": true
+    },
+    {
+     "f": "100 puan",
+     "b": "Bir yılda 100 ceza puanı: 2 ay; ikinci kez 4 ay; üçüncü kez süresiz iptal.",
+     "hot": true
+    },
+    {
+     "f": "Önce zabıta",
+     "b": "Uyma sırası: zabıta → ışık → levha → diğer kurallar.",
+     "hot": true
+    },
+    {
+     "f": "1–3 yıl",
+     "b": "Ölümlü veya yaralanmalı kazada izinsiz kaçan sürücüye hapis.",
+     "hot": false
+    },
+    {
+     "f": "Asli kusur 12",
+     "b": "Kırmızı ışık, arkadan çarpma, şerit tecavüzü gibi 12 hâl asli kusurdur.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "2918 sayılı Kanun’a göre mülki idare amirleri trafik zabıtasına hangi durumda genel zabıta görevi verebilir?",
+     "o": [
+      "Hiçbir durumda veremez",
+      "Emniyet ve asayiş bakımından zorunlu görülen hâllerde",
+      "Bayram ve tatillerde",
+      "Vali onayı bulunan her durumda",
+      "Trafik yoğunluğu olmadığında"
+     ],
+     "a": 1,
+     "e": "2918 m. 6/a: Mülki idare amirlerince emniyet ve asayiş bakımından zorunlu görülen hâller dışında trafik zabıtasına genel zabıta görevi verilemez.",
+     "l": 2,
+     "k": "2918 m. 6"
+    },
+    {
+     "q": "Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde trafiği düzenleme ve trafik suçlarına el koyma görevi kime aittir?",
+     "o": [
+      "Belediye zabıtasına",
+      "Özel güvenliğe",
+      "Sorumluluk bölgesine göre genel zabıtaya",
+      "Karayolları Genel Müdürlüğüne",
+      "Muhtarlığa"
+     ],
+     "a": 2,
+     "e": "2918 m. 6/b: Trafik zabıtasının bulunmadığı veya yeterli olmadığı yerlerde sorumluluk bölgesine göre genel zabıta trafiği düzenlemeye ve trafik suçlarına el koymaya görevli ve yetkilidir.",
+     "l": 1,
+     "k": "2918 m. 6"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre karayollarından faydalananların uymak zorunda olduğu sıralamada ilk sırada ne vardır?",
+     "o": [
+      "Trafik ışıkları",
+      "Trafik işaret levhaları",
+      "Yer işaretlemeleri",
+      "Trafik zabıtasının uyarı ve işaretleri",
+      "Yönetmelikteki diğer kurallar"
+     ],
+     "a": 3,
+     "e": "2918 m. 47/1: Sıralama trafik zabıtası veya yetkili kişilerin uyarı ve işaretleri, trafik ışıkları, levha-cihaz-yer işaretlemeleri ve diğer kurallardır.",
+     "l": 1,
+     "k": "2918 m. 47"
+    },
+    {
+     "q": "Denetimde zabıtanın dur ikazına uymayarak kaçan sürücü hakkında 2918 sayılı Kanun’a göre hangi yaptırım uygulanır?",
+     "o": [
+      "Yalnız uyarı",
+      "200.000 TL idari para cezası; sürücü belgesi ve araç 60 gün",
+      "5.000 TL ceza",
+      "Belge 6 ay geri alınır",
+      "Aracı müsadere edilir"
+     ],
+     "a": 1,
+     "e": "2918 m. 47 (7574 sayılı Kanunla eklenen fıkra): Dur ikazına uymayarak kaçanlara 200.000 TL idari para cezası uygulanır, sürücü belgesi 60 gün geri alınır ve araç 60 gün trafikten menedilir.",
+     "l": 2,
+     "k": "2918 m. 47"
+    },
+    {
+     "q": "Sürücü belgesi olmadan motorlu araç kullanan kişiye 2918 sayılı Kanun’a göre kaç TL idari para cezası verilir?",
+     "o": [
+      "5.000",
+      "20.000",
+      "40.000",
+      "100.000",
+      "200.000"
+     ],
+     "a": 2,
+     "e": "2918 m. 36/3-a: Sürücü belgesi sahibi olmadan motorlu araç kullananlara 40.000 TL idari para cezası verilir; sürmesine izin veren işletene de 40.000 TL verilir.",
+     "l": 2,
+     "k": "2918 m. 36"
+    },
+    {
+     "q": "Sürücü belgesi geçici olarak geri alınmışken motorlu araç kullanan kişiye kaç TL idari para cezası verilir?",
+     "o": [
+      "25.000",
+      "40.000",
+      "100.000",
+      "150.000",
+      "200.000"
+     ],
+     "a": 4,
+     "e": "2918 m. 36/3-b: Sürücü belgesi geçici olarak ya da tedbiren geri alındığı hâlde motorlu araç kullananlara 200.000 TL idari para cezası verilir.",
+     "l": 2,
+     "k": "2918 m. 36"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre elektrikli skuter kullanacak kişinin en az kaç yaşını bitirmiş olması gerekir?",
+     "o": [
+      "11",
+      "13",
+      "15",
+      "16",
+      "18"
+     ],
+     "a": 2,
+     "e": "2918 m. 37: Elektrikli bisiklet ve elektrikli skuter kullananların 15 yaşını bitirmiş olması zorunludur. Bisiklette sınır 11; motorsuz taşıt ve hayvan sürücülerinde 13 yaştır.",
+     "l": 2,
+     "k": "2918 m. 37"
+    },
+    {
+     "q": "Hususi otomobil sürücüleri için alkollü araç kullanma yasağında esas alınan promil sınırı nedir?",
+     "o": [
+      "0,00",
+      "0,20",
+      "0,50",
+      "1,00",
+      "1,50"
+     ],
+     "a": 2,
+     "e": "2918 m. 48/5: 0,50 promilin üzerinde alkollü olarak araç kullananlara ceza verilir; hususi otomobil dışındaki araçlarda alt sınır 0,20 promildir.",
+     "l": 1,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Hususi otomobil dışındaki araç sürücüleri için alkol sınırı kaç promildir?",
+     "o": [
+      "0,00",
+      "0,20",
+      "0,50",
+      "0,80",
+      "1,00"
+     ],
+     "a": 1,
+     "e": "2918 m. 48/5: Hususi otomobil dışındaki araçları alkollü kullanan sürücüler bakımından promil alt sınırı 0,21 olarak uygulanır; yani 0,20 promilin üzeri yasaktır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "İlk defa 0,50 promilin üzerinde alkollü otomobil kullanan sürücünün sürücü belgesi kaç ay geri alınır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "12"
+     ],
+     "a": 3,
+     "e": "2918 m. 48/5: 0,50 promilin üzerinde alkollü araç kullanan sürücülere 25.000 TL idari para cezası verilir ve sürücü belgesi 6 ay süreyle geri alınır.",
+     "l": 1,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Beş yıl içinde ikinci defa alkollü araç kullandığı tespit edilen sürücünün belgesi ne kadar süreyle geri alınır?",
+     "o": [
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "5 yıl",
+      "Süresiz"
+     ],
+     "a": 2,
+     "e": "2918 m. 48/5: İkinci defasında 50.000 TL idari para cezası verilir ve sürücü belgesi 2 yıl süreyle geri alınır; üç ve fazlasında 150.000 TL ve her seferinde 5 yıl.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Kaç promilin üzerinde alkollü olduğu tespit edilen sürücü hakkında ayrıca TCK m. 179/3 hükümleri uygulanır?",
+     "o": [
+      "0,20",
+      "0,50",
+      "0,80",
+      "1,00",
+      "1,50"
+     ],
+     "a": 3,
+     "e": "2918 m. 48/6: 1,00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca TCK m. 179/3 (trafik güvenliğini tehlikeye sokma) uygulanır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Uyuşturucu veya uyarıcı madde aldığı tespit edilen sürücü hakkında 2918 sayılı Kanun’a göre ne yapılır?",
+     "o": [
+      "Belge 6 ay geri alınır",
+      "150.000 TL idari para cezası verilir ve sürücü belgesi iptal edilir",
+      "Yalnız uyarılır",
+      "Belge 30 gün geri alınır",
+      "Yalnız adli işlem yapılır"
+     ],
+     "a": 1,
+     "e": "2918 m. 48/8: Uyuşturucu veya uyarıcı madde aldığı tespit edilen sürücülere 150.000 TL idari para cezası uygulanır ve sürücü belgesi iptal edilir; ayrıca TCK hükümleri uygulanır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Kolluğun alkol veya uyuşturucu ölçümünü yaptırmayan sürücü hakkında hangi yaptırım uygulanır?",
+     "o": [
+      "Uyarı verilir",
+      "25.000 TL ve belge 6 ay",
+      "150.000 TL ve belge 5 yıl geri alınır",
+      "Belge iptal edilir, para cezası yoktur",
+      "Yalnız aracı bağlanır"
+     ],
+     "a": 2,
+     "e": "2918 m. 48/9: Ölçüm yaptırmayan sürücülere 150.000 TL idari para cezası verilir ve sürücü belgesi 5 yıl süreyle geri alınır.",
+     "l": 2,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Yaralanmalı bir trafik kazasına karışan sürücü teknik cihazla ölçüme itiraz ederse ne yapılır?",
+     "o": [
+      "Ölçüm yapılmaz",
+      "Sürücü en yakın adli tıp kurumuna, adli tabipliğe veya sağlık kuruluşuna götürülerek kan, tükürük veya idrar örneği alınır",
+      "Sürücü serbest bırakılır",
+      "Yalnız tutanak tutulur",
+      "Sürücüden yazılı beyan alınır"
+     ],
+     "a": 1,
+     "e": "2918 m. 48/3: Yaralanmalı veya ölümlü kazaya karışanların muayenesi zorunludur; cihaz ölçümüne itiraz eden sürücüler en yakın adli tıp kurumuna, adli tabipliğe veya sağlık kuruluşuna götürülerek örnek alınır (CMK m. 75 uygulanır).",
+     "l": 3,
+     "k": "2918 m. 48"
+    },
+    {
+     "q": "Yerleşim yeri içinde hız sınırını kaç km/s aşan sürücünün sürücü belgesi ilk olarak 30 gün geri alınır?",
+     "o": [
+      "21–25",
+      "26–35",
+      "36–45",
+      "46–55",
+      "66 ve üzeri"
+     ],
+     "a": 3,
+     "e": "2918 m. 51 (2026 değişikliği): Yerleşim yeri içinde 46–55 km/s aşanların belgesi 30 gün, 56–65 km/s aşanların 60 gün, 66 km/s ve fazlası aşanların 90 gün geri alınır.",
+     "l": 3,
+     "k": "2918 m. 51"
+    },
+    {
+     "q": "Hız tespit cihazlarının yerini tespit eden veya sürücüyü uyaran cihazlar hakkında 2918 sayılı Kanun ne öngörür?",
+     "o": [
+      "Serbesttir",
+      "İmali, ithali ve araçlarda bulundurulması yasaktır",
+      "Yalnız ticari araçlarda yasaktır",
+      "Belediye izniyle kullanılabilir",
+      "Yalnız otoyolda yasaktır"
+     ],
+     "a": 1,
+     "e": "2918 m. 51: Hız ölçen cihazların yerini tespit veya sürücüyü ikaz eden cihazların imali, ithali ve araçlarda bulundurulması yasaktır; cihazlara mülki amir el koyar.",
+     "l": 2,
+     "k": "2918 m. 51"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre geçiş üstünlüğüne sahip araçlar arasında öncelik sırası hangisinde doğru verilmiştir?",
+     "o": [
+      "İtfaiye – cankurtaran – zabıta",
+      "Cankurtaran – itfaiye – zabıta",
+      "Zabıta – cankurtaran – itfaiye",
+      "Üst makam araçları – cankurtaran – itfaiye",
+      "Afet araçları – zabıta – itfaiye"
+     ],
+     "a": 1,
+     "e": "2918 m. 71: Sıra; cankurtaran ve acil hasta taşıyan araçlar, itfaiye ve orman yangını araçları, hükümlü/sanık takip eden veya acele olay yerine giden zabıta araçları, trafik görevlileri, afet araçları, üst makam araçları şeklindedir.",
+     "l": 2,
+     "k": "2918 m. 71"
+    },
+    {
+     "q": "Zorunluluk olmadığı hâlde geçiş üstünlüğü hakkını kullanan sürücüye kaç TL idari para cezası uygulanır?",
+     "o": [
+      "5.000",
+      "10.000",
+      "25.000",
+      "46.000",
+      "100.000"
+     ],
+     "a": 3,
+     "e": "2918 m. 71: Zorunluluk olmadığı hâlde geçiş üstünlüğü hakkını kullanan sürücülere 46.000 TL idari para cezası uygulanır.",
+     "l": 3,
+     "k": "2918 m. 71"
+    },
+    {
+     "q": "Seyir hâlinde cep telefonu kullanan sürücüye ilk ihlalde kaç TL idari para cezası uygulanır?",
+     "o": [
+      "1.000",
+      "2.500",
+      "5.000",
+      "10.000",
+      "21.000"
+     ],
+     "a": 2,
+     "e": "2918 m. 73/2 (2026 değişikliği): Seyir hâlinde cep ve araç telefonu ile benzer cihazları kullanan sürücülere 5.000 TL idari para cezası uygulanır.",
+     "l": 2,
+     "k": "2918 m. 73"
+    },
+    {
+     "q": "Emniyet kemeri takmayan sürücüye veya yolcuya kaç TL idari para cezası uygulanır?",
+     "o": [
+      "1.000",
+      "2.500",
+      "5.000",
+      "10.000",
+      "25.000"
+     ],
+     "a": 1,
+     "e": "2918 m. 78 (2026 değişikliği): Emniyet kemeri kuralını ihlal eden sürücülere/yolculara 2.500 TL idari para cezası uygulanır; sürücü bir yılda dört ve daha fazla ihlal ederse belgesi her seferinde 30 gün geri alınır.",
+     "l": 2,
+     "k": "2918 m. 78"
+    },
+    {
+     "q": "Ölümlü veya yaralanmalı trafik kazasında zabıtanın iznini almadan zaruret dışında olay yerinden ayrılan sürücüye hangi ceza verilir?",
+     "o": [
+      "Yalnız idari para cezası",
+      "3 aydan 1 yıla kadar hapis",
+      "1 yıldan 3 yıla kadar hapis",
+      "2 yıldan 5 yıla kadar hapis",
+      "Uyarı"
+     ],
+     "a": 2,
+     "e": "2918 m. 81/3 (2026 değişikliği): Bu sürücülere 1 yıldan 3 yıla kadar hapis cezası verilir ve sürücü belgesi 2 yıl süreyle geri alınır.",
+     "l": 2,
+     "k": "2918 m. 81"
+    },
+    {
+     "q": "Yalnız maddi hasarlı bir trafik kazasında taraflar kaza yerinden nasıl ayrılabilir?",
+     "o": [
+      "Hiçbir şekilde ayrılamaz",
+      "Zabıtanın gelmesine gerek görmezlerse bunu aralarında yazılı olarak saptayarak ayrılabilirler",
+      "Sigorta şirketi izin verirse",
+      "Yalnız gündüz saatlerinde",
+      "Muhtar onayıyla"
+     ],
+     "a": 1,
+     "e": "2918 m. 81/2: Yalnız maddi hasarlı kazalarda kazaya dahil kişilerin tümü yetkili kişinin gelmesine lüzum görmezlerse bunu aralarında yazılı olarak saptayarak kaza yerinden ayrılabilirler.",
+     "l": 1,
+     "k": "2918 m. 81"
+    },
+    {
+     "q": "Trafik kazalarına adli yönden hangi birim el koyar?",
+     "o": [
+      "Trafik zabıtası",
+      "Mahallî genel zabıta",
+      "Karayolları Genel Müdürlüğü",
+      "Sigorta şirketi",
+      "Belediye zabıtası"
+     ],
+     "a": 1,
+     "e": "2918 m. 83: Trafik kazalarına adli yönden gereği yapılmak üzere mahallî genel zabıtaca, kaza tespit tutanağı düzenlemek üzere trafik zabıtasınca el konulur.",
+     "l": 2,
+     "k": "2918 m. 83"
+    },
+    {
+     "q": "Trafik zabıtasının bulunmadığı bir karayolunda meydana gelen kazada trafik kaza tespit tutanağını kim düzenler?",
+     "o": [
+      "Sürücüler",
+      "Mahallî genel zabıta",
+      "Cumhuriyet savcısı",
+      "Belediye",
+      "Sigorta eksperi"
+     ],
+     "a": 1,
+     "e": "2918 m. 83/2: Trafik zabıtasının görevli olmadığı veya bulunmadığı yerlerde tutanak mahallî genel zabıtaca düzenlenir ve bir örneği trafik zabıtasına gönderilir.",
+     "l": 2,
+     "k": "2918 m. 83"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 2918 sayılı Kanun’a göre sürücüyü asli kusurlu sayan hâllerden biri değildir?",
+     "o": [
+      "Kırmızı ışıkta geçme",
+      "Arkadan çarpma",
+      "Şeride tecavüz etme",
+      "Kavşaklarda geçiş önceliğine uymama",
+      "Gece farların kısa huzmeye alınmaması"
+     ],
+     "a": 4,
+     "e": "2918 m. 84 asli kusur hâllerini sayar: kırmızı ışık, taşıt giremez yola girme, karşı şeride girme, arkadan çarpma, geçme yasağında geçme, yanlış doğrultu değiştirme, şeride tecavüz, kavşak ve dar yolda önceliğe uymama, manevra kuralları, yol dışında park ve park hâlindeki araca çarpma. Far kullanımı bunlardan değildir.",
+     "l": 2,
+     "k": "2918 m. 84"
+    },
+    {
+     "q": "Trafik suçu tutanaklarını kimler düzenler?",
+     "o": [
+      "Yalnız Emniyet Genel Müdürlüğü personeli",
+      "Yetki sınırları içinde EGM ve JGK personeli ile Ulaştırma ve Karayolları birimlerinin yetkili personeli",
+      "Belediye zabıtası",
+      "Sulh ceza hâkimi",
+      "Muhtarlar"
+     ],
+     "a": 1,
+     "e": "2918 m. 114/1: Trafik suçlarını işleyenler hakkında yetki sınırları içinde EGM ve JGK personeli ile Ulaştırma ve Altyapı Bakanlığının ve Karayolları Genel Müdürlüğünün yetkili personelince tutanak düzenlenir.",
+     "l": 2,
+     "k": "2918 m. 114"
+    },
+    {
+     "q": "Trafik idari para cezası karar tutanaklarına, düzenleyen personelin açık kimliği yerine ne yazılır?",
+     "o": [
+      "Sicil numarası",
+      "Personel tanıtım numarası",
+      "T.C. kimlik numarası",
+      "Rütbesi",
+      "Hiçbir bilgi yazılmaz"
+     ],
+     "a": 1,
+     "e": "2918 m. 114 (2026 eki): Tutanaklara görevli ve yetkili personelin açık kimliği yerine personel tanıtım numarası yazılır.",
+     "l": 2,
+     "k": "2918 m. 114"
+    },
+    {
+     "q": "Trafik idari para cezası tebliğden itibaren ne kadar sürede ödenmelidir?",
+     "o": [
+      "15 gün",
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay"
+     ],
+     "a": 1,
+     "e": "2918 m. 115/1: Ödeme derhâl yapılmazsa para cezası tutanağın tebliğ tarihinden itibaren bir ay içinde ödenir; ödenmezse her ay %5 faiz uygulanır, tutar cezanın iki katını geçemez.",
+     "l": 1,
+     "k": "2918 m. 115"
+    },
+    {
+     "q": "Trafik idari para cezası karar tutanağı düzenleyen personel hakkında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Cezayı nakden tahsil eder",
+      "Trafik idari para cezası tahsilatı yapamaz",
+      "Cezayı yarıya indirebilir",
+      "Cezayı erteleyebilir",
+      "Kredi kartıyla tahsil etmek zorundadır"
+     ],
+     "a": 1,
+     "e": "2918 m. 115: Tutanak düzenlemeyle yetkilendirilen personel tarafından trafik idari para cezası tahsilatı yapılamaz.",
+     "l": 2,
+     "k": "2918 m. 115"
+    },
+    {
+     "q": "Yasak yere park etmiş ve sürücüsü tespit edilemeyen araç hakkında nasıl işlem yapılır?",
+     "o": [
+      "İşlem yapılmaz",
+      "Tescil plakasına göre ceza tutanağı düzenlenir",
+      "Araç müsadere edilir",
+      "Sürücü bulunana kadar beklenir",
+      "Muhtara bildirilir"
+     ],
+     "a": 1,
+     "e": "2918 m. 116/1: Yasaklanmış yerlerde park etmiş ve sürücüsü tespit edilemeyen araçlara tescil plakalarına göre ceza veya suç tutanağı düzenlenir.",
+     "l": 1,
+     "k": "2918 m. 116"
+    },
+    {
+     "q": "Bir yıl içinde 100 ceza puanını ilk kez dolduran sürücünün belgesi ne kadar süreyle geri alınır?",
+     "o": [
+      "15 gün",
+      "1 ay",
+      "2 ay",
+      "4 ay",
+      "6 ay"
+     ],
+     "a": 2,
+     "e": "2918 m. 118/2: Bir yıl içinde toplam 100 ceza puanını dolduranların belgeleri 2 ay geri alınır ve eğitime tabi tutulurlar; aynı yıl ikinci defada 4 ay; üçüncü defada süresiz iptal.",
+     "l": 1,
+     "k": "2918 m. 118"
+    },
+    {
+     "q": "Bir yıl içinde üç defa 100 ceza puanını dolduran sürücünün belgesi hakkında ne yapılır?",
+     "o": [
+      "2 ay geri alınır",
+      "4 ay geri alınır",
+      "1 yıl geri alınır",
+      "Süresiz olarak iptal edilir",
+      "Yalnız eğitim verilir"
+     ],
+     "a": 3,
+     "e": "2918 m. 118/4: Bir yıl içinde üç defa 100 ceza puanını dolduran sürücülerin sürücü belgeleri süresiz olarak iptal edilir.",
+     "l": 2,
+     "k": "2918 m. 118"
+    },
+    {
+     "q": "Ölümle sonuçlanan trafik kazasına asli kusurlu olarak sebep olan sürücünün belgesi ne kadar süreyle geri alınır?",
+     "o": [
+      "2 ay",
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "5 yıl"
+     ],
+     "a": 2,
+     "e": "2918 m. 118/5: Ölümle sonuçlanan trafik kazalarına asli kusurlu olarak sebebiyet veren sürücülerin sürücü belgeleri 1 yıl süre ile geri alınır.",
+     "l": 2,
+     "k": "2918 m. 118"
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre görevlilerin yetkilendirildiği hâller dışında sürücü belgelerinin geri alınmasına ve iptaline hangi mahkeme karar verir?",
+     "o": [
+      "Asliye ceza mahkemesi",
+      "Sulh ceza mahkemesi",
+      "İdare mahkemesi",
+      "Sulh hukuk mahkemesi",
+      "Ağır ceza mahkemesi"
+     ],
+     "a": 1,
+     "e": "2918 m. 112/1: Görevlilerin ve trafik tescil kuruluşlarının yetkilendirildiği hâller hariç, sürücü belgelerinin geri alınmasına ve iptaline sulh ceza mahkemeleri karar verir.",
+     "l": 2,
+     "k": "2918 m. 112"
+    }
+   ]
+  },
+  {
+   "id": "km_karayolu_tasima",
+   "title": "Karayolu Taşıma Kanunu (4925)",
+   "minutes": 7,
+   "kaynak": "4925 sayılı Karayolu Taşıma Kanunu (RG 19.07.2003/25173)",
+   "summary": [
+    [
+     "Amaç, kapsam ve tanımlar (m. 1–3)",
+     "Kanun kamuya açık karayolunda motorlu taşıtlarla yapılan ticari yolcu ve eşya taşımalarını, taşımacıları, acenteleri, taşıma işleri komisyoncularını, nakliyat ambarı ve kargo işletmecilerini düzenler. Özel otomobil ve römorklarıyla yapılan taşımalar, kamu kurumlarının otomobilleri, Türk Silahlı Kuvvetleri, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğüne ait taşıtlar ile traktörle çekilen römorklar Kanun dışındadır. İl sınırları içi ve 100 km’ye kadar şehirlerarası taşımaların düzenlenmesi valiliklere, belediye sınırları içi taşımalar belediyelere bırakılabilir. Kargo tek parçada en fazla 100 kg olan küçük parça eşyadır. Düzenli sefer belirli zaman ve ücret tarifesine göre, arızi sefer kapalı kapı veya tek yönü boş seferdir."
+    ],
+    [
+     "Yetki belgesi ve taşımacının yükümlülükleri (m. 4–11)",
+     "Taşımacılık, acentelik, komisyonculuk, nakliyat ambarı ve kargo işletmeciliği için Bakanlıktan yetki belgesi zorunludur; mesleki saygınlık, mali yeterlilik ve mesleki yeterlilik aranır. Ticari araç şoförleri sürücü mesleki yeterlilik belgesi almak zorundadır. Taşımacıya taşıt belgesi ve her taşıt için taşıt kartı verilir. Yolcu taşıması biletsiz, eşya taşıması taşıma senetsiz yapılamaz. Taşımacı acentesinin işlemlerinden müteselsilen sorumludur. Taşımacı şoförlerinin ceza puanını yılda en az iki kez Emniyet Genel Müdürlüğünden öğrenmek zorundadır. Yolcu taşımacılığında komisyonculuk yapılamaz. Ücret tarifeleri Bakanlığa bildirilir; zaman tarifeleri Bakanlık onayıyla yürürlüğe girer."
+    ],
+    [
+     "Uluslararası taşımalar ve yasak hâller (m. 12–16)",
+     "Uluslararası taşıma transit, Türkiye’den diğer ülkelere, diğer ülkelerden Türkiye’ye ve Türkiye’ye başka yolla gelip karayoluyla üçüncü ülkelere yapılan taşımaları kapsar. Yabancı plakalı taşıtlar Türkiye sınırları içinde iki nokta arasında taşıma yapamaz. Zorunlu hâllerde sınır mülki idare amirinin izni dışında yolcu ve eşya sınır kapılarına taşınamaz, aktarma ve depolama yapılamaz, yolcular sınır kapısından yaya geçip başka taşıta binemez. Yabancı plakalı araçlardan geçiş ücreti alınır."
+    ],
+    [
+     "İdari para cezaları ve denetim (m. 26–27)",
+     "Yetki belgesiz faaliyet 17.000–170.000 TL; taşıtı belgeye kaydettirmeden kullanma 8.500–85.000 TL; başka taşımacının faaliyetini engelleme ve acentenin kendi hesabına taşıma yapması 25.000–250.000 TL; yabancı plakalı taşıtın iki nokta arası taşıması ve izinsiz taşıma 5.000–500.000 TL; terminal dışında yolcu indirip bindirme 5.000–50.000 TL; mesleki yeterlilik belgesiz şoför 3.500–35.000 TL; denetimde belge ibraz etmeme 3.000–30.000 TL. Bazı cezalarda 48 saat, mesleki yeterlilikte 3 ay geçmeden aynı kabahate ikinci ceza verilmez; aynı takvim yılında üçüncü tekrarda ceza bir kat artırılır. Cezalar tebliğden itibaren bir ay içinde ödenir; yabancı plakalı taşıtın cezası tahsil edilmeden ülkeyi terk etmesine izin verilmez. Cezaları Bakanlık personeli, trafik polisi ve zabıtası, trafik polisinin görev alanı dışında rütbeli jandarma personeli, sınır kapılarında gümrük muhafaza ve muayene memurları, terminallerde belediye zabıtası uygular."
+    ],
+    [
+     "Terminal ve yönetmelikler (m. 32–35)",
+     "Düzenli seferli yolcu taşımalarında kalkış ve varışın terminalden yapılması esastır; önceden belirlenen ara duraklarda da yolcu indirilip bindirilebilir. Yolcu taşımacıları en az bir terminale sahip olmak veya kullanma hakkını haiz olmak zorundadır; eşya taşımacılığında terminal zorunluluğu yoktur. Yetki belgesi yenilenmesinde ve zayiinde ücretin %15’i alınır. Bakanlık bazı görevlerini TOBB, TESK ve kamu kurumlarına protokolle en az 1, en fazla 5 yıl için devredebilir; ceza uygulama yetkisi devredilemez."
+    ]
+   ],
+   "mustKnow": [
+    "TSK, Jandarma, Sahil Güvenlik ve EGM taşıtlarıyla yapılan taşımalar Kanun dışındadır (m. 2).",
+    "Kargo: tek parçada en fazla 100 kg (m. 3).",
+    "Taşıma işleri için Ulaştırma Bakanlığından yetki belgesi zorunludur (m. 5).",
+    "Yolcu taşıması biletsiz, eşya taşıması taşıma senetsiz yapılamaz (m. 6).",
+    "Taşımacı şoförlerin ceza puanını yılda en az iki kez EGM’den öğrenir (m. 7).",
+    "Yolcu taşımacılığında komisyonculuk yapılamaz (m. 10).",
+    "Yabancı plakalı taşıt Türkiye içinde iki nokta arasında taşıma yapamaz (m. 13).",
+    "Yetki belgesiz faaliyet: 17.000–170.000 TL (m. 26).",
+    "Trafik polisinin görev alanı dışında cezayı rütbeli jandarma uygular (m. 27).",
+    "Düzenli seferde kalkış ve varış terminalden yapılır (m. 32)."
+   ],
+   "haps": [
+    {
+     "f": "Yetki belgesi",
+     "b": "Taşımacılık, acentelik, komisyonculuk, ambar ve kargo işletmeciliği Bakanlıktan yetki belgesine bağlıdır.",
+     "hot": true
+    },
+    {
+     "f": "100 kg",
+     "b": "Kargo tek parçada en fazla 100 kilogramdır.",
+     "hot": false
+    },
+    {
+     "f": "Kolluk taşıtları kapsam dışı",
+     "b": "TSK, Jandarma, Sahil Güvenlik ve EGM taşıtlarıyla yapılan taşımalar 4925’e tabi değildir.",
+     "hot": true
+    },
+    {
+     "f": "Rütbeli jandarma",
+     "b": "Trafik polisinin görev alanı dışında 4925 cezalarını rütbeli jandarma uygular.",
+     "hot": true
+    },
+    {
+     "f": "İki nokta yasağı",
+     "b": "Yabancı plakalı taşıt Türkiye’de iki nokta arasında taşıma yapamaz (kabotaj yasağı).",
+     "hot": true
+    }
+   ],
+   "questions": [
+    {
+     "q": "4925 sayılı Karayolu Taşıma Kanunu’na göre aşağıdakilerden hangisiyle yapılan taşımalar Kanun’un kapsamı dışındadır?",
+     "o": [
+      "Şehirlerarası otobüs",
+      "Kargo işletmesi kamyoneti",
+      "Emniyet Genel Müdürlüğüne ait motorlu taşıt",
+      "Nakliyat ambarı kamyonu",
+      "Uluslararası tır"
+     ],
+     "a": 2,
+     "e": "4925 m. 2/2: Özel otomobiller, kamu kurumlarının otomobilleri, TSK, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı ve Emniyet Genel Müdürlüğüne ait taşıtlarla yapılan taşımalar Kanun’a tabi değildir.",
+     "l": 1,
+     "k": "4925 m. 2"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre il sınırları içindeki taşımalar ile kaç kilometreye kadar olan şehirlerarası taşımaların düzenlenmesi valiliklere bırakılabilir?",
+     "o": [
+      "50",
+      "75",
+      "100",
+      "150",
+      "200"
+     ],
+     "a": 2,
+     "e": "4925 m. 2/3: İl sınırları içindeki taşımalar ile 100 km’ye kadar olan şehirlerarası taşımaların düzenlenmesi il ve ilçe trafik komisyonlarıyla işbirliği yapılarak valiliklere bırakılabilir.",
+     "l": 2,
+     "k": "4925 m. 2"
+    },
+    {
+     "q": "4925 sayılı Kanun’daki tanıma göre kargo, tek parçada en fazla kaç kilogramı geçmeyen parça eşyadır?",
+     "o": [
+      "30",
+      "50",
+      "100",
+      "150",
+      "250"
+     ],
+     "a": 2,
+     "e": "4925 m. 3: Kargo, tek parçada en fazla 100 kilogramı geçmeyen, genellikle ambalaj ve kap içindeki küçük boyutlu koli, sandık, paket gibi parça eşyadır.",
+     "l": 1,
+     "k": "4925 m. 3"
+    },
+    {
+     "q": "Aynı taşıtla bütün güzergâh boyunca aynı yolcu grubunun taşınıp kalkış noktasına geri getirildiği kapalı kapı seferlerine 4925 sayılı Kanun’da ne ad verilir?",
+     "o": [
+      "Düzenli sefer",
+      "Arızi sefer",
+      "Mekik sefer",
+      "Transit sefer",
+      "Ek sefer"
+     ],
+     "a": 1,
+     "e": "4925 m. 3: Arızi sefer; aynı taşıtla aynı yolcu grubunun taşınıp kalkış noktasına getirildiği kapalı kapı seferleri ile gidişi dolu dönüşü boş veya gidişi boş dönüşü dolu seferlerdir.",
+     "l": 2,
+     "k": "4925 m. 3"
+    },
+    {
+     "q": "Belirli zaman ve ücret tarifesine göre tespit edilmiş güzergâhta önceden açıklanmış yerleşim birimleri arasında yapılan taşımaya ne denir?",
+     "o": [
+      "Arızi sefer",
+      "Mekik sefer",
+      "Düzenli sefer",
+      "Parça başına taşıma",
+      "Uluslararası taşıma"
+     ],
+     "a": 2,
+     "e": "4925 m. 3: Düzenli sefer, belirli zaman ve ücret tarifesine göre tespit edilmiş güzergâhta önceden açıklanmış yerleşme birimleri arasında yapılan taşımadır.",
+     "l": 1,
+     "k": "4925 m. 3"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre taşımacılık, acentelik ve kargo işletmeciliği yapabilmek için hangi belge zorunludur?",
+     "o": [
+      "Belediye ruhsatı",
+      "Bakanlıktan alınan yetki belgesi",
+      "Valilik izni",
+      "Ticaret odası kaydı yeterlidir",
+      "Emniyet müdürlüğü onayı"
+     ],
+     "a": 1,
+     "e": "4925 m. 5/1: Taşımacılık, acentelik, taşıma işleri komisyonculuğu, nakliyat ambarı ve kargo işletmeciliği için Bakanlıktan yetki belgesi alınması zorunludur.",
+     "l": 1,
+     "k": "4925 m. 5"
+    },
+    {
+     "q": "Yetki belgesi alabilmek için taşıma işleri işletmecisinde aranan şartlar arasında aşağıdakilerden hangisi yoktur?",
+     "o": [
+      "Mesleki saygınlık",
+      "Mali yeterlilik",
+      "Mesleki yeterlilik",
+      "Üniversite mezuniyeti",
+      "Hepsi aranır, fark yoktur"
+     ],
+     "a": 3,
+     "e": "4925 m. 5/2: Yetki belgesi için mesleki saygınlık, mali yeterlilik ve mesleki yeterlilik aranır; Kanun üniversite mezuniyeti şartı koymaz.",
+     "l": 2,
+     "k": "4925 m. 5"
+    },
+    {
+     "q": "Taşımacının taşıt belgesinde kayıtlı her taşıt için düzenlenen ve taşıtta bulunması gereken belge hangisidir?",
+     "o": [
+      "Taşıt kartı",
+      "Ruhsat eki",
+      "Sefer izni",
+      "Taşıma senedi",
+      "Yolcu listesi"
+     ],
+     "a": 0,
+     "e": "4925 m. 5/3: Taşımacılara yetki belgesinden ayrı olarak taşıt belgesi ile taşıt belgesinde kayıtlı her taşıt için düzenlenen ve taşıtta bulunması gereken taşıt kartı verilir.",
+     "l": 2,
+     "k": "4925 m. 5"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre yolcu ve eşya taşımaları hakkında hangisi doğrudur?",
+     "o": [
+      "Yolcu taşıması biletsiz yapılabilir",
+      "Eşya taşıması senetsiz yapılabilir",
+      "Yolcu taşıması biletsiz veya sözleşmesiz, eşya taşıması taşıma senetsiz yapılamaz",
+      "Yalnız uluslararası taşımada bilet gerekir",
+      "Bilet yalnız istek üzerine verilir"
+     ],
+     "a": 2,
+     "e": "4925 m. 6/1: Yolcu taşımaları biletsiz veya taşıma sözleşmesiz, eşya taşımaları taşıma senetsiz yapılamaz.",
+     "l": 1,
+     "k": "4925 m. 6"
+    },
+    {
+     "q": "Taşımacı, acentesinin acentelik sıfatıyla yaptığı işlemlerden nasıl sorumludur?",
+     "o": [
+      "Hiç sorumlu değildir",
+      "Yalnız kusuru varsa sorumludur",
+      "Müteselsilen sorumludur",
+      "Yarı yarıya sorumludur",
+      "Yalnız ceza davasında sorumludur"
+     ],
+     "a": 2,
+     "e": "4925 m. 6/2: Taşımacı, acentesinin acentelik sıfatıyla yaptığı bu Kanun kapsamındaki faaliyet ve işlemlerden müteselsilen sorumludur.",
+     "l": 2,
+     "k": "4925 m. 6"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre taşımacılar şoförlerinin ceza puanı durumunu yılda en az kaç kez Emniyet Genel Müdürlüğünden öğrenmek zorundadır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 1,
+     "e": "4925 m. 7/6: Taşımacılar altışar aylık süreyle yılda en az 2 kez şoförlerinin ceza puanı durumunu Emniyet Genel Müdürlüğünden öğrenmek ve gerekli tedbirleri almak zorundadır.",
+     "l": 2,
+     "k": "4925 m. 7"
+    },
+    {
+     "q": "Yol kapanması gibi beklenmeyen sebeplerle taşıma devam edemiyorsa taşımacının yükümlülüğü hangisidir?",
+     "o": [
+      "Yolcuyu olduğu yerde bırakır",
+      "Mümkünse başka güzergâhla taşımayı tamamlar; değilse yolcunun dilediği yere götürür veya hareket noktasına geri getirir",
+      "Ek ücret alarak devam eder",
+      "Bileti iptal edip parayı iade etmez",
+      "Yolcuyu en yakın karakola teslim eder"
+     ],
+     "a": 1,
+     "e": "4925 m. 7/3–4: Taşımacı imkân varsa başka güzergâhla taşımayı tamamlar, aksi hâlde yolcuyu güzergâh üzerinde dilediği yere götürür veya hareket noktasına geri getirir; ek ödeme isteyemez.",
+     "l": 2,
+     "k": "4925 m. 7"
+    },
+    {
+     "q": "Eşyanın cinsi, miktarı ve niteliklerinin yanlış bildirilmesinden doğan sorumluluk 4925 sayılı Kanun’a göre kime aittir?",
+     "o": [
+      "Taşımacıya",
+      "Gönderene",
+      "Gönderilene",
+      "Acenteye",
+      "Şoföre"
+     ],
+     "a": 1,
+     "e": "4925 m. 8: Gönderen eşyanın varış noktası, cinsi, miktarı ve niteliklerini tam ve doğru bildirmek zorundadır; yanlış ve eksik bildirmelerden doğan sorumluluk gönderene aittir. Taşımacı ihbar veya şüphe hâlinde eşyayı görevlilerin huzurunda kontrol ettirebilir.",
+     "l": 1,
+     "k": "4925 m. 8"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre hangi taşımacılık türünde komisyonculuk yapılamaz?",
+     "o": [
+      "Eşya taşımacılığı",
+      "Yolcu taşımacılığı",
+      "Kargo",
+      "Uluslararası eşya",
+      "Nakliyat ambarı"
+     ],
+     "a": 1,
+     "e": "4925 m. 10/3: Yolcu taşımacılığında komisyonculuk yapılamaz.",
+     "l": 1,
+     "k": "4925 m. 10"
+    },
+    {
+     "q": "Düzenli taşımalarda zaman tarifeleri hakkında hangisi doğrudur?",
+     "o": [
+      "Taşımacı hazırlar, Bakanlık onayıyla yürürlüğe girer",
+      "Valilik hazırlar",
+      "Belediye meclisi onaylar",
+      "Tarife zorunlu değildir",
+      "Emniyet müdürlüğü onaylar"
+     ],
+     "a": 0,
+     "e": "4925 m. 11: Düzenli yolcu ve eşya taşımaları zaman tarifesine tabidir; taşımacılarca hazırlanan zaman tarifeleri Bakanlıkça onaylandıktan sonra yürürlüğe girer. Ücret tarifeleri ise Bakanlığa bildirilir.",
+     "l": 2,
+     "k": "4925 m. 11"
+    },
+    {
+     "q": "Yabancı plakalı taşıtlar için 4925 sayılı Kanun’da öngörülen yasak hangisidir?",
+     "o": [
+      "Türkiye’ye hiç giremezler",
+      "Türkiye sınırları içinde iki nokta arasında taşıma yapamazlar",
+      "Yalnız gece seyredebilirler",
+      "Otoyol kullanamazlar",
+      "Transit geçemezler"
+     ],
+     "a": 1,
+     "e": "4925 m. 13/5: Yabancı plakalı taşıtlar Türkiye sınırları dâhilindeki iki nokta arasında taşıma yapamazlar.",
+     "l": 1,
+     "k": "4925 m. 13"
+    },
+    {
+     "q": "Zorunlu hâllerde yolcu ve eşyanın sınır kapılarına taşınmasına, aktarma yapılmasına izin verme yetkisi kime aittir?",
+     "o": [
+      "Gümrük müdürüne",
+      "Sınır mülki idare amirine",
+      "Ulaştırma Bakanına",
+      "Jandarma komutanına",
+      "Belediye başkanına"
+     ],
+     "a": 1,
+     "e": "4925 m. 14: Zorunlu hâllerde sınır mülki idare amirince verilecek izin dışında yolcu ve eşya sınır kapılarına taşınamaz, aktarma ve depolama yapılamaz, yolcular sınır kapısından yaya geçip başka taşıta binemez.",
+     "l": 2,
+     "k": "4925 m. 14"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre yabancı plakalı araçlardan alınan geçiş ücretlerini tespit etmeye, artırmaya veya kaldırmaya kim yetkilidir?",
+     "o": [
+      "Cumhurbaşkanı",
+      "Bakanlık",
+      "Valilik",
+      "Karayolları Genel Müdürlüğü",
+      "Gümrük idaresi"
+     ],
+     "a": 1,
+     "e": "4925 m. 16: Yabancı plakalı araçlardan geçiş ücretleri alınır; Bakanlık bu ücretleri tespit etmeye, artırmaya, indirmeye veya kaldırmaya yetkilidir.",
+     "l": 2,
+     "k": "4925 m. 16"
+    },
+    {
+     "q": "Yetki belgesi almadan taşımacılık faaliyetinde bulunana 4925 sayılı Kanun’a göre hangi aralıkta idari para cezası verilir?",
+     "o": [
+      "3.000–30.000 TL",
+      "5.000–50.000 TL",
+      "8.500–85.000 TL",
+      "17.000–170.000 TL",
+      "25.000–250.000 TL"
+     ],
+     "a": 3,
+     "e": "4925 m. 26/1-a (7546 sayılı Kanunla değişik): Yetki belgesi almadan veya belge kapsamına uymayan faaliyette bulunanlara 17.000 TL’den 170.000 TL’ye kadar idari para cezası verilir.",
+     "l": 2,
+     "k": "4925 m. 26"
+    },
+    {
+     "q": "Yabancı plakalı taşıtın Türkiye içinde iki nokta arasında taşıma yapması hâlinde taşıt sahibine veya şoförüne verilecek idari para cezasının üst sınırı kaç TL’dir?",
+     "o": [
+      "50.000",
+      "85.000",
+      "170.000",
+      "250.000",
+      "500.000"
+     ],
+     "a": 4,
+     "e": "4925 m. 26/1-ı: Yabancı plakalı taşıtların iki nokta arasında taşıma yapması veya izinsiz taşıma gibi hâllerde taşıt sahibine veya şoförüne 5.000 TL’den 500.000 TL’ye kadar idari para cezası verilir.",
+     "l": 3,
+     "k": "4925 m. 26"
+    },
+    {
+     "q": "Düzenli seferli yolcu taşımacısının terminal ve ara durak dışında yolcu indirip bindirmesinin yaptırımı hangisidir?",
+     "o": [
+      "Uyarı",
+      "5.000–50.000 TL idari para cezası",
+      "Yetki belgesinin iptali",
+      "Hapis cezası",
+      "Taşıtın müsaderesi"
+     ],
+     "a": 1,
+     "e": "4925 m. 26/1-j: 32. maddeye aykırı olarak terminal ve ara durak dışında yolcu indirip bindiren taşımacılara 5.000 TL’den 50.000 TL’ye kadar idari para cezası verilir.",
+     "l": 2,
+     "k": "4925 m. 26, 32"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre trafik polisinin görev alanı dışında kalan yerlerde idari para cezalarını kim uygular?",
+     "o": [
+      "Köy muhtarı",
+      "Rütbeli jandarma personeli",
+      "Belediye zabıtası",
+      "Karayolları personeli",
+      "Özel güvenlik görevlisi"
+     ],
+     "a": 1,
+     "e": "4925 m. 27: Cezaları Bakanlık personeli, trafik polisi ve zabıtası, trafik polisinin görev alanı dışında rütbeli jandarma personeli, sınır kapılarında gümrük muhafaza ve muayene memurları, terminallerde belediye zabıtası uygular.",
+     "l": 2,
+     "k": "4925 m. 27"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre terminallerde idari para cezası uygulamaya yetkili görevli hangisidir?",
+     "o": [
+      "Terminal işletmecisi",
+      "Belediye zabıtası",
+      "Otobüs firması yetkilisi",
+      "Muhtar",
+      "Özel güvenlik"
+     ],
+     "a": 1,
+     "e": "4925 m. 27/1: Terminallerde görevli belediye zabıtası da bu Kanun’daki idari para cezalarını uygulamaya yetkilidir.",
+     "l": 2,
+     "k": "4925 m. 27"
+    },
+    {
+     "q": "Yabancı plakalı taşıta 4925 sayılı Kanun kapsamında verilen idari para cezası ödenmezse ne olur?",
+     "o": [
+      "Ceza silinir",
+      "Ceza tahsil edilmeden taşıtın ülkeyi terk etmesine izin verilmez",
+      "Ceza yarıya iner",
+      "Yalnız uyarı yapılır",
+      "Ceza bir sonraki yıla ertelenir"
+     ],
+     "a": 1,
+     "e": "4925 m. 26 (7491 sayılı Kanunla eklenen fıkra): Yabancı plakalı taşıt için verilen cezalar tebligat şartı aranmadan sürücü bilgilendirilerek tahsil edilir; ceza tahsil edilmeden taşıtın ülkeyi terk etmesine izin verilmez.",
+     "l": 2,
+     "k": "4925 m. 26"
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre yolcu taşımacıları terminal bakımından neyle yükümlüdür?",
+     "o": [
+      "Terminal zorunluluğu yoktur",
+      "En az bir yolcu terminaline sahip olmak veya kullanma hakkını haiz olmak",
+      "Her ilde terminal kurmak",
+      "Yalnız belediye terminalini kullanmak",
+      "Terminal yalnız eşya taşımacılarında zorunludur"
+     ],
+     "a": 1,
+     "e": "4925 m. 32/2: Yolcu taşımacılarının en az bir yolcu terminaline bağımsız veya birlikte sahip olmaları ya da kullanma hakkını haiz olmaları zorunludur; eşya taşımacılığında terminal zorunluluğu aranmaz.",
+     "l": 2,
+     "k": "4925 m. 32"
+    },
+    {
+     "q": "Yetki belgesinin yenilenmesinde ve zayii hâlinde belge ücretinin yüzde kaçı alınır?",
+     "o": [
+      "5",
+      "10",
+      "15",
+      "25",
+      "50"
+     ],
+     "a": 2,
+     "e": "4925 m. 33/1: Yetki belgesinin yenilenmesinde ve zayiinde ücretin %15’i alınır; unvan ve adres değişikliği gibi nedenlerle süresi bitmeden yenilenen belgelerden ücret alınmaz.",
+     "l": 2,
+     "k": "4925 m. 33"
+    }
+   ]
+  },
+  {
+   "id": "km_trafik_yonetmelik",
+   "title": "Karayolları Trafik Yönetmeliği",
+   "minutes": 9,
+   "kaynak": "Karayolları Trafik Yönetmeliği (RG 18.07.1997/23053)",
+   "summary": [
+    [
+     "Trafik polisinin işaretleri (m. 25)",
+     "Trafik polisinin sağ ve sol kolu istikametinde kalan yollar trafiğe açık, ön ve arka cephesinde kalan yollar kapalıdır. Bir kol yukarıda diğeri aşağıda iken yol bütün yönlere kapalıdır (dikkat işareti): açık olan yol kapanacak, kapalı olan açılacaktır; kavşak içinde dönüş için bekleyen araçlar kavşağı terk eder. Hızlandırma işaretinde polis yan durup dirsekten kırdığı kolunu kaldırıp indirir; yavaşlatma işaretinde cephesi dönük durarak kolunu 45–90 derece arasında yavaşça sallar."
+    ],
+    [
+     "Sürücü belgesi sınıfları, yaşlar ve geçerlilik (m. 75–76, 87)",
+     "M moped; A1, A2, A motosiklet; B1 dört tekerlekli motosiklet; B otomobil ve kamyonet; C1 3.500–7.500 kg kamyon; C kamyon ve çekici; D1 minibüs; D minibüs ve otobüs; F traktör; G iş makinesi; K aday belgesi. Yaş: M, A1, B1 için 16; A2, B, BE, C1, C1E, F, G için 18; A için 20; C, CE, D1, D1E için 21; D, DE için 24. A için iki yıllık A2, C ve D grubu için en az B belgesi gerekir. Öğrenimde en az ilkokul aranır. M, A grubu, B, BE, F, G belgeleri 10 yıl; C ve D grubu belgeleri 5 yıl geçerlidir. Yenilemede 15 gün geçerli geçici belge verilebilir."
+    ],
+    [
+     "Hız, takip mesafesi ve dinlenme (m. 98, 100, 107)",
+     "Otomobilde yerleşim yeri içi 50, şehirlerarası çift yönlü yol 90, bölünmüş yol 110, otoyol 120 km/s; minibüs ve otobüste 50/80/90/100; kamyon ve çekicide 50/80/85/90. Asgari hız şehirlerarası yolda 15, otoyolda 40 km/s. Römorklu araçta azami hız aynı cins römorksuz araçtan 10 km/s düşüktür. İçişleri Bakanlığı otomobil hız sınırını 20 km/s’e kadar artırabilir. Takip mesafesi hızın en az yarısı kadar metre veya 2 saniyedir; tehlikeli madde taşıyan araç yerleşim yeri dışında en az 50 metre mesafe bırakır. Ticari şoför 24 saatte toplam 9, aralıksız 4,5 saatten fazla araç süremez; 4,5 saat sonunda en az 45 dakika mola verir; günlük 11 saat dinlenir."
+    ],
+    [
+     "Geçme, kavşak, duraklama ve park (m. 104, 109, 113, 115)",
+     "Görüşü yetersiz tepe ve dönemeçte, yaya ve okul geçidine yaklaşırken, kavşak ve demiryolu geçitlerinde, tek şeritli iki yönlü köprü ve tünellerde geçmek yasaktır. İşaretsiz kavşakta geçiş üstünlüğü olan araç, tramvay, ana yol, dönel kavşak içindeki araç önceliklidir; eşit kollarda soldaki araç sağdan gelene yol verir. Kavşaklara yerleşim yeri içinde 5, dışında 100 metre mesafede duraklamak yasaktır. Yangın musluğuna 5 metre, toplu taşıma durak levhasına 15 metre, köprü ve alt-üst geçitlere 10 metre içinde park edilemez."
+    ],
+    [
+     "Işıklar, yayalar ve koruyucu tertibat (m. 127, 138, 150)",
+     "Yerleşim yeri dışında gece uzağı gösteren ışık zorunludur; karşılaşmada, öndeki aracı izlerken ve gündüz sisli havada yakını gösteren ışık kullanılır. Yalnız park veya sis ışığıyla araç sürmek yasaktır. Yaya yolu yoksa yaya, gidiş yönüne göre sol bankette yürür; 100 metre içinde geçit veya kavşak yoksa en kısa doğrultuda karşıya geçebilir. 150 cm’den kısa ve 36 kg’ın altındaki çocuklar için çocuk bağlama sistemi zorunludur; sistemi olmayan araçta 3 yaş altı çocuk taşınamaz."
+    ],
+    [
+     "Kazalar ve ceza puanı (m. 154–156, 167)",
+     "Kazaya adli yönden genel zabıta, kaza tespit tutanağı için trafik zabıtası (polis veya jandarma) el koyar. Tutanak en az iki görevlice düzenlenir; hafif yaralanmalı veya hasarlı kazada tek görevli rapor şeklinde düzenleyebilir. TSK araçlarının karıştığı kazada askerî temsilci bulunması zorunludur. Tutanakta kusur oranı yazılmaz, yalnız kimin hangi kuralı ihlal ettiği belirtilir. Ceza puanları Emniyet Genel Müdürlüğü PolNet sistemine kaydedilir; bir yılda 100 puanı aşanın belgesi 2 ay, ikinci kez 4 ay geri alınır."
+    ]
+   ],
+   "mustKnow": [
+    "Polisin sağ-sol kolu yönündeki yollar açık, ön-arka cephesi kapalıdır (m. 25).",
+    "Bir kol yukarı bir kol aşağı: bütün yönlere kapalı, \"dikkat\" (m. 25).",
+    "Yaş: M-A1-B1 16; B 18; A 20; C-D1 21; D 24 (m. 76).",
+    "M, A, B, F, G belgeleri 10 yıl; C ve D grubu 5 yıl geçerli (m. 87).",
+    "Otomobil: 50 / 90 / 110 / 120 km/s (m. 100).",
+    "Asgari hız: şehirlerarası 15, otoyol 40 km/s (m. 100).",
+    "Takip mesafesi: hızın yarısı kadar metre veya 2 saniye (m. 107).",
+    "Ticari şoför: 24 saatte en çok 9 saat, aralıksız 4,5 saat; 45 dk mola (m. 98).",
+    "Kavşağa yerleşim içi 5 m, dışı 100 m içinde duraklama yasak (m. 113).",
+    "Tutanakta kusur oranı yazılmaz; en az iki görevli düzenler (m. 156)."
+   ],
+   "haps": [
+    {
+     "f": "50-90-110-120",
+     "b": "Otomobil: şehir içi 50, çift yönlü 90, bölünmüş 110, otoyol 120 km/s.",
+     "hot": true
+    },
+    {
+     "f": "Yarım hız kuralı",
+     "b": "Takip mesafesi = hızın yarısı kadar metre (90 km/s → 45 m) ya da 2 saniye.",
+     "hot": true
+    },
+    {
+     "f": "9 / 4,5 / 45",
+     "b": "Ticari şoför günde en çok 9 saat, aralıksız 4,5 saat sürer, 45 dakika mola verir.",
+     "hot": true
+    },
+    {
+     "f": "Dikkat işareti",
+     "b": "Polisin bir kolu yukarı, bir kolu aşağı: tüm yönler kapalı, yön değişecek.",
+     "hot": false
+    },
+    {
+     "f": "5 / 15 / 10 metre",
+     "b": "Yangın musluğu 5 m, durak levhası 15 m, köprü ve alt-üst geçit 10 m içinde park yasak.",
+     "hot": false
+    },
+    {
+     "f": "Kusur oranı yok",
+     "b": "Kaza tutanağında kusur oranı yazılmaz; yalnız ihlal edilen kural belirtilir.",
+     "hot": true
+    }
+   ],
+   "questions": [
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ne göre trafik polisinin duruş pozisyonuna göre hangi yöndeki yollar trafiğe kapalıdır?",
+     "o": [
+      "Sağ kol istikametindeki",
+      "Sol kol istikametindeki",
+      "Ön ve arka cephesindeki",
+      "Her yöndeki yollar açıktır",
+      "Yalnız sağ arka çaprazdaki"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 25: Polisin sağ ve sol kol istikametinde kalan yollar trafiğe açık, ön ve arka cephesinde kalan yollar ise trafiğe kapalıdır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 25"
+    },
+    {
+     "q": "Trafik polisinin bir kolu yukarıda, diğer kolu aşağıda iken verdiği işaretin anlamı hangisidir?",
+     "o": [
+      "Bütün yönler serbesttir",
+      "Yol bütün yönlere kapalıdır; açık yol kapanacak, kapalı yol açılacaktır",
+      "Yalnız sağa dönüş serbesttir",
+      "Trafiği hızlandır",
+      "Yayalar geçemez"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 25/b: Bu \"dikkat\" işaretidir; yol bütün yönlere kapalıdır, daha önce açık olan yol kapanacak, kapalı olan açılacaktır. Kavşak içinde dönüş için bekleyen araçlar kavşağı terk etmek zorundadır.",
+     "l": 2,
+     "k": "Trafik Yön. m. 25"
+    },
+    {
+     "q": "Trafik polisinin yavaşlatmak istediği yöne cephesi dönük durarak kolunu omuzdan kaldırıp 45–90 derece arasında yavaşça sallaması hangi anlama gelir?",
+     "o": [
+      "Trafiği hızlandırma",
+      "Trafiği yavaşlatma",
+      "Yolu açma",
+      "Dur",
+      "Sağa çek"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 25/d-2: Trafiği yavaşlatma işaretinde polis yavaşlatmak istediği yöne cephesi dönük durur, kolunu 45 ile 90 derece arasında yavaş yavaş sallar.",
+     "l": 2,
+     "k": "Trafik Yön. m. 25"
+    },
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ne göre otomobil ve kamyonet kullanacaklara hangi sınıf sürücü belgesi verilir?",
+     "o": [
+      "A2",
+      "B",
+      "C1",
+      "D1",
+      "F"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 75/e: B sınıfı sürücü belgesi otomobil ve kamyonet kullanacaklara verilir.",
+     "l": 1,
+     "k": "Trafik Yön. m. 75"
+    },
+    {
+     "q": "Minibüs kullanacaklara verilen ve otobüs kullanma yetkisi vermeyen sürücü belgesi sınıfı hangisidir?",
+     "o": [
+      "B",
+      "C1",
+      "D1",
+      "D",
+      "G"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 75: D1 sınıfı belge minibüs, D sınıfı belge minibüs ve otobüs kullanacaklara verilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 75"
+    },
+    {
+     "q": "İş makinesi türündeki motorlu araçları kullanacaklara hangi sınıf sürücü belgesi verilir?",
+     "o": [
+      "F",
+      "G",
+      "K",
+      "M",
+      "C"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 75/n: G sınıfı belge iş makinesi türündeki motorlu araçları kullanacaklara; F sınıfı ise lastik tekerlekli traktör kullanacaklara verilir.",
+     "l": 1,
+     "k": "Trafik Yön. m. 75"
+    },
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ne göre B sınıfı sürücü belgesi alacak kişinin en az kaç yaşını bitirmiş olması gerekir?",
+     "o": [
+      "16",
+      "17",
+      "18",
+      "20",
+      "21"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 76/a-2: A2, B, BE, C1, C1E, F ve G sınıfı sürücü belgesi alacakların 18 yaşını bitirmiş olmaları gerekir.",
+     "l": 1,
+     "k": "Trafik Yön. m. 76"
+    },
+    {
+     "q": "D sınıfı (otobüs) sürücü belgesi alacakların en az kaç yaşını bitirmiş olması gerekir?",
+     "o": [
+      "18",
+      "20",
+      "21",
+      "22",
+      "24"
+     ],
+     "a": 4,
+     "e": "Trafik Yön. m. 76/a-5: D ve DE sınıfı sürücü belgesi alacakların 24 yaşını bitirmiş olmaları gerekir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 76"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre C ve D sınıfı sürücü belgelerinin geçerlilik süresi kaç yıldır?",
+     "o": [
+      "2",
+      "5",
+      "10",
+      "15",
+      "Süresiz"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 87: M, A1, A2, A, B1, B, BE, F ve G sınıfı belgeler 10 yıl; C1, C1E, C, CE, D1, D1E, D ve DE sınıfı belgeler 5 yıl geçerlidir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 87"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre aksine işaret yoksa otomobilin bölünmüş yollarda azami hız sınırı kaç km/s’tir?",
+     "o": [
+      "90",
+      "100",
+      "110",
+      "120",
+      "130"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 100: Otomobil için bölünmüş yollarda azami hız 110 km/s’tir. Yerleşim yeri içinde 50 km/s, çift yönlü yolda 90 km/s, otoyolda 120 km/s uygulanır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre otobüslerin otoyoldaki azami hız sınırı kaç km/s’tir?",
+     "o": [
+      "80",
+      "90",
+      "100",
+      "110",
+      "120"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 100: Minibüs ve otobüste yerleşim yeri içi 50, çift yönlü yol 80, bölünmüş yol 90, otoyol 100 km/s’tir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Zorunlu hâller dışında otoyolu kullanan motorlu araçlar için asgari hız sınırı kaç km/s’tir?",
+     "o": [
+      "15",
+      "30",
+      "40",
+      "50",
+      "60"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 100: Şehirlerarası karayolunda asgari hız 15 km/s, otoyollarda ise 40 km/s’tir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Römorklu araçlarda azami hız sınırı, aynı cins römorksuz araçların sınırına göre nasıldır?",
+     "o": [
+      "Aynıdır",
+      "Saatte 10 km daha düşüktür",
+      "Saatte 20 km daha düşüktür",
+      "Yarısıdır",
+      "Saatte 10 km daha yüksektir"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 100/5: Römorklu veya yarı römorklu araçlarda azami hız, aynı cins römorksuz araçların sınırından saatte 10 km daha düşüktür.",
+     "l": 2,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre otomobiller için hız sınırını 20 km/s’e kadar artırmaya kim yetkilidir?",
+     "o": [
+      "Vali",
+      "İçişleri Bakanlığı",
+      "Karayolları Genel Müdürlüğü",
+      "İl trafik komisyonu",
+      "Emniyet Genel Müdürü"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 100: İçişleri Bakanlığı, Ulaştırma Bakanlığının görüşünü alarak yerleşim yeri dışındaki çift yönlü yollar, bölünmüş yollar ve otoyollarda otomobiller için hız sınırını 20 km/s’e kadar artırmaya yetkilidir.",
+     "l": 3,
+     "k": "Trafik Yön. m. 100"
+    },
+    {
+     "q": "Saatte 90 km hızla giden bir sürücünün öndeki aracı takip ederken bırakması gereken asgari mesafe kaç metredir?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "180"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 107: Takip mesafesi, aracın saatteki hızının en az yarısı kadar metredir; 90 km/s için 45 metre. Mesafe 2 saniyede katedilecek yol kadar da olabilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 107"
+    },
+    {
+     "q": "Tehlikeli madde taşıyan araç sürücüleri yerleşim birimleri dışında diğer araçları en az kaç metreden takip etmek zorundadır?",
+     "o": [
+      "20",
+      "30",
+      "50",
+      "100",
+      "150"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 107: Tehlikeli madde taşıyan araç sürücüleri yerleşim birimleri dışındaki karayollarında diğer araçları en az 50 metre mesafeden takip eder.",
+     "l": 2,
+     "k": "Trafik Yön. m. 107"
+    },
+    {
+     "q": "Ticari yük ve yolcu taşıyan şoförler 24 saatlik süre içinde toplam en çok kaç saat araç sürebilir?",
+     "o": [
+      "6",
+      "8",
+      "9",
+      "11",
+      "12"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 98/A: Bu şoförler 24 saatlik herhangi bir süre içinde toplam 9 saatten ve devamlı olarak 4,5 saatten fazla araç süremez.",
+     "l": 2,
+     "k": "Trafik Yön. m. 98"
+    },
+    {
+     "q": "Ticari şoför 4,5 saat aralıksız araç kullandıktan sonra istirahate çekilmiyorsa en az kaç dakika mola vermelidir?",
+     "o": [
+      "15",
+      "30",
+      "45",
+      "60",
+      "90"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 98/A: Sürekli 4,5 saatlik araç kullanma süresi sonunda en az 45 dakika mola zorunludur; bu mola en az 15 dakikalık parçalar hâlinde de kullanılabilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 98"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Trafik Yönetmeliği’ne göre önündeki aracı geçmenin yasak olduğu yerlerden biri değildir?",
+     "o": [
+      "Görüşü yetersiz tepe üstü",
+      "Yaya geçidine yaklaşırken",
+      "Demiryolu geçidine yaklaşırken",
+      "Tek şeritli iki yönlü köprü",
+      "Görüşü açık, geçme yasağı işareti olmayan düz yol"
+     ],
+     "a": 4,
+     "e": "Trafik Yön. m. 104: İşaretle yasaklanan yerler, görüşü yetersiz tepe ve dönemeçler, yaya ve okul geçitlerine yaklaşma, kavşak ve demiryolu geçitleri ile tek şeritli iki yönlü köprü ve tünellerde geçme yasaktır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 104"
+    },
+    {
+     "q": "Işıklı işaret, levha veya görevli bulunmayan ve kolları eşit yoğunlukta olan bir kavşakta iki motorlu araç karşılaşırsa hangisi geçiş hakkını verir?",
+     "o": [
+      "Sağdaki araç, soldan gelene",
+      "Soldaki araç, sağdan gelene",
+      "Büyük araç, küçük araca",
+      "Hızlı araç, yavaş araca",
+      "Kavşağa son giren, ilk girene"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 109/c-3: Kavşak kollarının yoğunluk farkı işaretle belirlenmemişse motorlu araçlardan soldaki, sağdan gelen araca geçiş hakkı verir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 109"
+    },
+    {
+     "q": "Dönel kavşağa gelen sürücü geçiş hakkını kime vermek zorundadır?",
+     "o": [
+      "Kavşağa giren diğer araçlara",
+      "Dönel kavşak içindeki araçlara",
+      "Sağdan gelenlere",
+      "Sadece toplu taşıma araçlarına",
+      "Hiç kimseye"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 109/b-6: Dönel kavşağa gelen sürücüler, dönel kavşak içindeki araçlara geçiş hakkı vermek zorundadır.",
+     "l": 1,
+     "k": "Trafik Yön. m. 109"
+    },
+    {
+     "q": "Yerleşim birimleri dışında kavşak, tünel ve köprülere kaç metre mesafede duraklamak yasaktır?",
+     "o": [
+      "5",
+      "15",
+      "50",
+      "100",
+      "150"
+     ],
+     "a": 3,
+     "e": "Trafik Yön. m. 113/d: Kavşak, tünel, köprü ve bağlantı yollarına yerleşim birimleri içinde 5 metre, dışında 100 metre mesafede duraklamak yasaktır.",
+     "l": 2,
+     "k": "Trafik Yön. m. 113"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre belirlenmiş yangın musluklarına her iki yönden kaç metrelik mesafe içinde park edilemez?",
+     "o": [
+      "3",
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 115/A-4: Belirlenmiş yangın musluklarına her iki yönden 5 metrelik mesafe içinde park etmek yasaktır.",
+     "l": 2,
+     "k": "Trafik Yön. m. 115"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Trafik Yönetmeliği’ne göre yakını gösteren (kısa hüzmeli) ışıkların kullanılacağı hâllerden biri değildir?",
+     "o": [
+      "Karşılaşmalarda",
+      "Öndeki araç yakından izlenirken",
+      "Gündüz sisli havada",
+      "Aydınlatmanın yeterli olduğu kesimde",
+      "Yerleşim yeri dışında gece, karşıdan araç yokken ve aydınlatma yetersizken"
+     ],
+     "a": 4,
+     "e": "Trafik Yön. m. 127/a: Yerleşim birimleri dışında gece seyrederken uzağı gösteren ışıkların yakılması mecburidir; karşılaşma, yakın takip, aydınlatmanın yeterli olduğu kesim ve gündüz sisli hava kısa hüzmeli ışık hâlleridir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 127"
+    },
+    {
+     "q": "Yaya yolu bulunmayan ve her iki tarafında banket olan bir yolda yaya nerede yürümelidir?",
+     "o": [
+      "Taşıt yolunun ortasında",
+      "Kendi gidiş yönüne göre sol bankette",
+      "Kendi gidiş yönüne göre sağ bankette",
+      "Sağ şeridin üzerinde",
+      "İstediği yerde"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 138/a: Her iki tarafında banket bulunan yollarda yayalar kendi gidiş yönlerine göre sol bankette yürümek zorundadır; böylece karşıdan gelen aracı görebilirler.",
+     "l": 2,
+     "k": "Trafik Yön. m. 138"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre kaç metreye kadar mesafede yaya geçidi, okul geçidi veya kavşak bulunmayan yerlerde yaya, güvenliğini sağlayarak en kısa doğrultuda karşıya geçebilir?",
+     "o": [
+      "25",
+      "50",
+      "100",
+      "150",
+      "200"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 138/b: 100 metre kadar mesafede yaya geçidi, okul geçidi veya kavşak bulunmayan yerlerde yayalar trafiği engellemeden en kısa doğrultuda karşıya geçebilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 138"
+    },
+    {
+     "q": "Trafik Yönetmeliği’ne göre çocuk bağlama sistemi olmayan otomobillerde hangi yaşın altındaki çocuklar taşınamaz?",
+     "o": [
+      "2",
+      "3",
+      "5",
+      "7",
+      "12"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 150: Çocuk bağlama sistemleri olmayan M1, M1G, N1, N1G, N2 ve N3 sınıfı araçlarda 3 yaşın altındaki çocuklar taşınamaz; 150 cm’den kısa ve 36 kg’ın altındaki çocuklar için çocuk bağlama sistemi zorunludur.",
+     "l": 2,
+     "k": "Trafik Yön. m. 150"
+    },
+    {
+     "q": "Trafik kazası tespit tutanağı düzenlenirken aşağıdakilerden hangisi yapılmaz?",
+     "o": [
+      "Kaza yerinin krokisi çizilir",
+      "Kimin hangi kuralı ihlal ettiği belirtilir",
+      "Taraflar için kusur oranı belirtilir",
+      "Ölü ve yaralılar yazılır",
+      "İz ve deliller belirtilir"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 156/a-3: Tutanak düzenleyenler taraflar için kusur oranı belirtmeksizin yalnız kazanın oluşumunda kimin hangi trafik kuralını ihlal ettiğini belirtir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 156"
+    },
+    {
+     "q": "Türk Silahlı Kuvvetlerine ait araçların karıştığı trafik kazalarında tutanak düzenlenirken hangisi zorunludur?",
+     "o": [
+      "Askerî savcının olay yerine gelmesi",
+      "Bir askerî temsilcinin bulundurulması",
+      "Tutanağı yalnız askerî inzibatın düzenlemesi",
+      "Valinin onayı",
+      "Tutanak düzenlenmemesi"
+     ],
+     "a": 1,
+     "e": "Trafik Yön. m. 156/a-2: Tutanaklar en az iki görevli tarafından düzenlenir; TSK’ya ait araçların karıştığı kazalarda bir askerî temsilcinin bulundurulması mecburidir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 156"
+    },
+    {
+     "q": "Sürücülere verilen ceza puanları hangi sisteme kaydedilir?",
+     "o": [
+      "MERNİS",
+      "UYAP",
+      "Emniyet Genel Müdürlüğü PolNet bilgi sistemi",
+      "e-Devlet",
+      "JASMEM"
+     ],
+     "a": 2,
+     "e": "Trafik Yön. m. 167: Ceza uygulanan sürücülere Ek-35 cetvelindeki ceza puanları verilir ve bu puanlar Emniyet Genel Müdürlüğü PolNet bilgi sistemine kaydedilir.",
+     "l": 2,
+     "k": "Trafik Yön. m. 167"
+    }
+   ]
+  }
+ ]
+}

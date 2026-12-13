@@ -1,0 +1,3434 @@
+{
+ "id": "kmev_askeri",
+ "name": "Askerî Mevzuat",
+ "color": "0xFF3F6212",
+ "topics": [
+  {
+   "id": "km_tsk_disiplin",
+   "title": "Türk Silahlı Kuvvetleri Disiplin Kanunu (6413)",
+   "minutes": 7,
+   "kaynak": "6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu (RG 16.02.2013/28561)",
+   "summary": [
+    [
+     "Amaç, kapsam ve genel ilkeler (m. 1–6)",
+     "Kanun TSK’da etkin bir disiplin sistemi kurmayı amaçlar; askerî hâkimler hariç subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler, erbaş ve erler ile askerî öğrencileri kapsar. Jandarma ve Sahil Güvenlik personeli ise 7068 sayılı Genel Kolluk Disiplin Kanunu’na tabidir. Disiplinsizlik kasten veya taksirle işlenebilir; aynı fiile birden fazla disiplin cezası verilmez, birden fazla disiplinsizlik oluşursa ağır olanı verilir. Adli soruşturma disiplin soruşturmasını engellemez. Takdir hakkı ölçülü, adaletli ve gerekçeli kullanılır."
+    ],
+    [
+     "Disiplin amirleri (m. 7–10)",
+     "Disiplin amiri olmak için amir konumunda olmak, cezalandırılacak kişiden rütbe veya kıdemce büyük olmak ve subay, astsubay ile uzman erbaşa ceza verecekse sicil verme yetkisine sahip olmak gerekir. Disiplin soruşturması tek kişiyle veya en az üç kişilik heyetle yapılabilir. Üst disiplin amirleri; daha ağır ceza gerektiğinde, olaya bizzat şahit olduklarında, disiplinsizlik makamlarına karşı işlendiğinde, birden fazla birlikten kişi katıldığında veya alt amir cezasız bıraktığında yetki kullanabilir. Amirin ikaz ve eleştirisi disiplin cezası değildir."
+    ],
+    [
+     "Subay, astsubay, uzman erbaş ve sözleşmeli erbaş-erlere cezalar (m. 11–21)",
+     "Cezalar hafiften ağıra: uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi, Silahlı Kuvvetlerden ayırma. İlk dördünü disiplin amirleri; hizmet yerini terk etmeme ve oda hapsini disiplin kurulları ve amirler; ayırmayı yüksek disiplin kurulları verir. Hizmete kısmi süreli devam mesai sonrası günde üç saati ve saat 24.00’ü geçemez. Disiplin kurulu hizmet yerini terk etmemeyi dört ila on gün verir. Oda hapsi barışta yalnız karasuları dışındaki gemilerde uygulanır. İki yıl içinde aynı disiplinsizlik tekrarlanırsa bir derece ağır ceza verilir."
+    ],
+    [
+     "Askerî öğrenciler, erbaş ve erler (m. 22–27)",
+     "Askerî öğrencilere kınama ve izinsizlik (hafta sonu tatilinden yararlandırmama) verilir; öğrenci disiplin kurulu izinsizliği üç ila altı hafta sonu verir. Erbaş ve erlere izinsizlik, ilave hizmet yükleme (günde en fazla sekiz saat), oda hapsi ve hizmetten men verilir. Hizmetten men disiplin kurulunca 15 ila 30 gün verilir; uyuşturucu kullanan erbaş ve ere 20 ila 40 gün hizmetten men verilir. Hizmetten men ve oda hapsi askerlik süresine eklenir."
+    ],
+    [
+     "Tedbirler, kurullar, zamanaşımı ve itiraz (m. 28–44)",
+     "Geçici kontrol altına alma 24 saati geçemez; 12 saati aşarsa yakınlara ve üst amire bilgi verilir. Görevden uzaklaştırma 15 iş gününe kadar verilir, bir katı uzatılabilir, bakan onayıyla bir yıla kadar çıkabilir. Disiplin kurulu en az binbaşı rütbesinde başkan, meslekte beş yılını doldurmuş bir subay ve bir astsubaydan oluşur; her yıl aralıkta bir yıllığına görevlendirilir. Amir ceza veremez: öğrenmeden itibaren bir ay, her hâlde fiilden itibaren iki yıl. Savunma süresi iki iş gününden (yüksek disiplin kurulunda üç) az, beş iş gününden fazla olamaz. Amir cezasına iki iş günü, kurul kararına beş iş günü içinde itiraz edilir."
+    ]
+   ],
+   "mustKnow": [
+    "Kapsam: askerî hâkimler hariç TSK personeli ve askerî öğrenciler (m. 2).",
+    "Aynı fiile birden fazla disiplin cezası verilmez; ağır olan verilir (m. 4).",
+    "Adli soruşturma disiplin soruşturmasını engellemez (m. 5).",
+    "7 ceza: uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi, ayırma (m. 11).",
+    "Ayırma cezasını yüksek disiplin kurulları verir (m. 11, 13).",
+    "Hizmete kısmi süreli devam: günde 3 saat, en geç 24.00 (m. 12).",
+    "Erbaş ve er: izinsizlik, ilave hizmet yükleme, oda hapsi, hizmetten men (m. 25).",
+    "Disiplin kurulu: binbaşı başkan + subay + astsubay, 3 kişi (m. 33).",
+    "Zamanaşımı: amir 1 ay/2 yıl; kurul 6 ay/2 yıl (m. 39).",
+    "İtiraz: amir cezasına 2 iş günü, kurul kararına 5 iş günü (m. 41–42)."
+   ],
+   "haps": [
+    {
+     "f": "UKH-AHO-A",
+     "b": "Ceza sırası: Uyarma, Kınama, Hizmete kısmi süreli devam, Aylıktan kesme, Hizmet yerini terk etmeme, Oda hapsi, Ayırma.",
+     "hot": true
+    },
+    {
+     "f": "2 iş günü / 5 iş günü",
+     "b": "Disiplin amirinin cezasına 2, disiplin kurulu kararına 5 iş günü içinde itiraz edilir.",
+     "hot": true
+    },
+    {
+     "f": "1 ay – 2 yıl",
+     "b": "Amir, öğrenmeden itibaren 1 ay ve fiilden itibaren 2 yıl geçince ceza veremez.",
+     "hot": true
+    },
+    {
+     "f": "24 saat kontrol",
+     "b": "Geçici kontrol altına alma en fazla 24 saattir; 12 saati aşarsa yakınlara bilgi verilir.",
+     "hot": false
+    },
+    {
+     "f": "Askerî öğrenci: 2 ceza",
+     "b": "Askerî öğrencilere yalnız kınama ve izinsizlik cezası verilir.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "6413 sayılı TSK Disiplin Kanunu aşağıdakilerden hangisini kapsamaz?",
+     "o": [
+      "Subaylar",
+      "Uzman erbaşlar",
+      "Askerî öğrenciler",
+      "Askerî hâkimler",
+      "Erbaş ve erler"
+     ],
+     "a": 3,
+     "e": "6413 m. 2: Kanun askerî hâkimler hariç subay, astsubay, uzman erbaş, sözleşmeli erbaş ve erler, erbaş ve erler ile askerî öğrencileri kapsar.",
+     "l": 1,
+     "k": "6413 m. 2"
+    },
+    {
+     "q": "6413 sayılı Kanun’a göre bir fiilin birden fazla disiplinsizlik oluşturması hâlinde ne yapılır?",
+     "o": [
+      "Tüm cezalar ayrı ayrı verilir",
+      "Ağır olan disiplin cezası verilir",
+      "Hafif olan verilir",
+      "Ceza verilmez",
+      "Kurul karar verir"
+     ],
+     "a": 1,
+     "e": "6413 m. 4/3: bir fiilin birden fazla disiplinsizlik teşkil etmesi hâlinde ağır olan disiplin cezası verilir; m. 4/2: aynı fiile birden fazla disiplin cezası verilemez.",
+     "l": 1,
+     "k": "6413 m. 4"
+    },
+    {
+     "q": "Aynı fiil nedeniyle adli soruşturma yapılması disiplin işlemini nasıl etkiler?",
+     "o": [
+      "Disiplin işlemi durur",
+      "Adli soruşturma, disiplin soruşturması ve cezasını engellemez",
+      "Disiplin cezası verilemez",
+      "Ceza mahkemesi kararı beklenmek zorundadır",
+      "Disiplin cezası yarıya iner"
+     ],
+     "a": 1,
+     "e": "6413 m. 5: adli soruşturma veya kovuşturma, aynı fiil nedeniyle ayrıca disiplin soruşturması yapılmasını, ceza verilmesini ve yerine getirilmesini engellemez.",
+     "l": 2,
+     "k": "6413 m. 5"
+    },
+    {
+     "q": "Disiplin soruşturması heyetle yapılacaksa heyet en az kaç kişiden oluşur?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+     ],
+     "a": 1,
+     "e": "6413 m. 7/2: disiplin soruşturmacısı olarak tek kişi veya en az 3 kişiden oluşan bir heyet görevlendirilebilir.",
+     "l": 2,
+     "k": "6413 m. 7"
+    },
+    {
+     "q": "Subaya disiplin cezası verecek disiplin amirinde aranmayan şart hangisidir?",
+     "o": [
+      "Amir konumunda olmak",
+      "Rütbe veya kıdemce büyük olmak",
+      "Sicil verme yetkisine sahip olmak",
+      "Hukuk fakültesi mezunu olmak",
+      "Hepsi aranır"
+     ],
+     "a": 3,
+     "e": "6413 m. 8/3: disiplin amiri olmak için amir konumunda olmak, rütbe veya kıdemce büyük olmak ve subay, astsubay, uzman erbaşa ceza verilecekse sicil verme yetkisine sahip olmak gerekir.",
+     "l": 2,
+     "k": "6413 m. 8"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi disiplin cezası sayılmaz?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Amirin maiyetini sözlü olarak ikaz etmesi",
+      "Aylıktan kesme",
+      "Oda hapsi"
+     ],
+     "a": 2,
+     "e": "6413 m. 10/1: amirin maiyetine hatalarını göstermesi, eleştirmesi, sözlü veya yazılı ikazı disiplin cezası sayılmaz.",
+     "l": 1,
+     "k": "6413 m. 10"
+    },
+    {
+     "q": "Subay ve astsubaylara verilebilecek disiplin cezalarından en ağırı hangisidir?",
+     "o": [
+      "Oda hapsi",
+      "Hizmet yerini terk etmeme",
+      "Silahlı Kuvvetlerden ayırma",
+      "Aylıktan kesme",
+      "Kınama"
+     ],
+     "a": 2,
+     "e": "6413 m. 11: ceza sıralaması uyarma, kınama, hizmete kısmi süreli devam, aylıktan kesme, hizmet yerini terk etmeme, oda hapsi ve en ağır olarak Silahlı Kuvvetlerden ayırmadır.",
+     "l": 1,
+     "k": "6413 m. 11"
+    },
+    {
+     "q": "Silahlı Kuvvetlerden ayırma cezasını hangi merci verir?",
+     "o": [
+      "Disiplin amiri",
+      "Disiplin kurulu",
+      "Yüksek disiplin kurulu",
+      "Askerî mahkeme",
+      "Garnizon komutanı"
+     ],
+     "a": 2,
+     "e": "6413 m. 11/2 ve m. 13/2: Silahlı Kuvvetlerden ayırma cezası Millî Savunma Bakanlığı ve kuvvet komutanlıklarında oluşturulan yüksek disiplin kurulları tarafından verilir.",
+     "l": 1,
+     "k": "6413 m. 11, 13"
+    },
+    {
+     "q": "Hizmete kısmi süreli devam cezası mesai sonrasında günde en fazla kaç saat uygulanır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "8"
+     ],
+     "a": 2,
+     "e": "6413 m. 12/3: bu ceza mesai sonrasında günde 3 saati ve her hâlde saat 24.00’ü geçmeyecek şekilde yerine getirilir; tatil günlerinde uygulanmaz.",
+     "l": 2,
+     "k": "6413 m. 12"
+    },
+    {
+     "q": "Disiplin kurulları hizmet yerini terk etmeme cezasını kaç gün arasında verebilir?",
+     "o": [
+      "1–3 gün",
+      "4–10 gün",
+      "10–30 gün",
+      "15–30 gün",
+      "20–40 gün"
+     ],
+     "a": 1,
+     "e": "6413 m. 12/5: hizmet yerini terk etmeme cezası disiplin kurulları tarafından dört ila on güne kadar verilebilir.",
+     "l": 2,
+     "k": "6413 m. 12"
+    },
+    {
+     "q": "Barış zamanında subay ve astsubaylara oda hapsi cezası hangi durumda verilebilir?",
+     "o": [
+      "Her disiplinsizlikte",
+      "Yalnız Türk karasuları dışındaki gemilerde, orada işlenen ilgili disiplinsizlikler için",
+      "Yalnız tatbikatlarda",
+      "Garnizon dışında",
+      "Hiçbir zaman"
+     ],
+     "a": 1,
+     "e": "6413 m. 12/6-b: barış zamanında oda hapsi, Türk karasuları dışındaki gemilerde görev yapan personele orada işlenen ve hizmet yerini terk etmemeyi gerektiren disiplinsizlikler için gemi komutanınca verilebilir.",
+     "l": 3,
+     "k": "6413 m. 12"
+    },
+    {
+     "q": "Disiplinsizliğin işlendiği tarihten geriye doğru iki yıl içinde aynı disiplinsizlikten ceza almış personele ne yapılır?",
+     "o": [
+      "Aynı ceza verilir",
+      "Ayırma hariç bir derece ağır ceza verilir",
+      "Doğrudan ayırma cezası verilir",
+      "Ceza verilmez",
+      "İki kat ceza verilir"
+     ],
+     "a": 1,
+     "e": "6413 m. 14/1: iki yıl içinde aynı disiplinsizlikten ceza almış olma hâlinde Silahlı Kuvvetlerden ayırma hariç bir derece ağır ceza verilir.",
+     "l": 2,
+     "k": "6413 m. 14"
+    },
+    {
+     "q": "Disiplin amirleri hangi cezaları gerektiren disiplinsizliklerde ceza vermeyebilir?",
+     "o": [
+      "Oda hapsi ve ayırma",
+      "Uyarma, kınama ve hizmete kısmi süreli devam",
+      "Aylıktan kesme ve oda hapsi",
+      "Yalnız ayırma",
+      "Hiçbirinde"
+     ],
+     "a": 1,
+     "e": "6413 m. 14/3: disiplin amirleri uyarma, kınama ve hizmete kısmi süreli devam cezalarını gerektiren disiplinsizliklerde ceza vermeyebilir.",
+     "l": 2,
+     "k": "6413 m. 14"
+    },
+    {
+     "q": "Usulüne uygun verilen bir emir üzerine amirini alenen eleştirmek hangi disiplinsizliktir?",
+     "o": [
+      "Emre itaatsizlik",
+      "Emri mütalaa etmek",
+      "Amire saygısızlık",
+      "Tahrik",
+      "Hoşnutsuzluk yaratmak"
+     ],
+     "a": 1,
+     "e": "6413 m. 15/1-a: emri mütalaa etmek, emrin uygun olmadığı gibi gerekçelerle amiri alenen eleştirmek veya itirazda bulunmaktır ve uyarma cezasını gerektirir. Emrin kanunsuz olduğu kanaatini amire bildirmek disiplinsizlik değildir.",
+     "l": 2,
+     "k": "6413 m. 15"
+    },
+    {
+     "q": "Mesaiye özürsüz geç gelmek veya erken ayrılmak hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 0,
+     "e": "6413 m. 15/1-ç: mesai çizelgesine uymamak uyarma cezasını gerektiren disiplinsizliktir.",
+     "l": 1,
+     "k": "6413 m. 15"
+    },
+    {
+     "q": "Talebini askerî silsileye uymadan doğrudan üst amirlere iletmek hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Hizmete kısmi süreli devam",
+      "Aylıktan kesme",
+      "Oda hapsi"
+     ],
+     "a": 1,
+     "e": "6413 m. 16/1-ç: askerî silsileyi bozarak hareket etmek kınama cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 16"
+    },
+    {
+     "q": "Görev yerinden yirmi dört saati geçmeyecek şekilde kaçmak hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Hizmete kısmi süreli devam",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 2,
+     "e": "6413 m. 17/1-b: görev yerini 24 saati geçmeyecek şekilde izinsiz terk etmek hizmete kısmi süreli devam cezasını gerektirir. Yedi günü aşmayan kaçma ise hizmet yerini terk etmeme cezasıdır.",
+     "l": 2,
+     "k": "6413 m. 17"
+    },
+    {
+     "q": "Hastalığını abartarak veya olmayan bir rahatsızlığı varmış gibi göstererek mesaiden kaçmaya ne ad verilir?",
+     "o": [
+      "Temaruz",
+      "Firar",
+      "Tahrik",
+      "Ketumiyet",
+      "Mütalaa"
+     ],
+     "a": 0,
+     "e": "6413 m. 17/1-c: temaruz, hastalığını abartmak veya olmayan rahatsızlığı varmış gibi göstererek mesainin bir kısmına katılmamaktır; hizmete kısmi süreli devam cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 17"
+    },
+    {
+     "q": "Resmî üniformayla bara veya kumarhaneye girmek hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 2,
+     "e": "6413 m. 18/1-e: resmî üniforma ile genelev, kumarhane, meyhane, bar ve yasaklanmış yerlere girmek aylıktan kesme cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 18"
+    },
+    {
+     "q": "Askerî kimliğini veya görevine ilişkin konum bilgisini izinsiz sosyal medyada paylaşmak hangi cezayı gerektirir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Silahlı Kuvvetlerden ayırma"
+     ],
+     "a": 3,
+     "e": "6413 m. 19/1-n (7517 sayılı Kanunla eklendi): askerî kimlik, görev veya faaliyetleri ile konum bilgisini izinsiz medya ve sosyal medyada yayınlamak hizmet yerini terk etmeme cezasını gerektirir.",
+     "l": 3,
+     "k": "6413 m. 19"
+    },
+    {
+     "q": "Göreve sarhoş gelmek hangi cezayı gerektiren disiplinsizliktir?",
+     "o": [
+      "Uyarma",
+      "Kınama",
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Ayırma"
+     ],
+     "a": 3,
+     "e": "6413 m. 19/1-ı: tıbbi raporla ispatlanmak veya gizlenemeyecek derecede olmak şartıyla göreve sarhoş gelmek hizmet yerini terk etmeme cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 19"
+    },
+    {
+     "q": "Kesintisiz olarak bir yıldan fazla firar hâlinde bulunmak hangi cezayı gerektirir?",
+     "o": [
+      "Hizmet yerini terk etmeme",
+      "Oda hapsi",
+      "Aylıktan kesme",
+      "Silahlı Kuvvetlerden ayırma",
+      "Kınama"
+     ],
+     "a": 3,
+     "e": "6413 m. 20/1-e: geçerli mazeret olmaksızın kesintisiz bir yıldan fazla izin tecavüzü veya firar, Silahlı Kuvvetlerden ayırma cezasını gerektirir.",
+     "l": 2,
+     "k": "6413 m. 20"
+    },
+    {
+     "q": "Askerî öğrencilere verilebilecek disiplin cezaları hangileridir?",
+     "o": [
+      "Uyarma ve kınama",
+      "Kınama ve izinsizlik",
+      "İzinsizlik ve oda hapsi",
+      "Kınama ve okuldan çıkarma",
+      "Aylıktan kesme ve kınama"
+     ],
+     "a": 1,
+     "e": "6413 m. 22: askerî öğrencilere ağırlık sırasına göre kınama ve izinsizlik cezaları verilebilir.",
+     "l": 1,
+     "k": "6413 m. 22"
+    },
+    {
+     "q": "Erbaş ve erlere verilebilecek cezalardan en ağırı hangisidir?",
+     "o": [
+      "İzinsizlik",
+      "İlave hizmet yükleme",
+      "Oda hapsi",
+      "Hizmetten men",
+      "Kınama"
+     ],
+     "a": 3,
+     "e": "6413 m. 25: erbaş ve erlere ağırlık sırasına göre izinsizlik, ilave hizmet yükleme, oda hapsi ve hizmetten men cezaları verilir.",
+     "l": 2,
+     "k": "6413 m. 25"
+    },
+    {
+     "q": "İlave hizmet yükleme cezasında erbaş ve er günde en fazla kaç saat görevlendirilebilir?",
+     "o": [
+      "3",
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 3,
+     "e": "6413 m. 26/2: ilave hizmet yükleme cezasında görevlendirme günde 8 saatten fazla olamaz.",
+     "l": 2,
+     "k": "6413 m. 26"
+    },
+    {
+     "q": "Disiplin kurulları erbaş ve erlere hizmetten men cezasını kaç gün arasında verir?",
+     "o": [
+      "4–10 gün",
+      "10–20 gün",
+      "15–30 gün",
+      "20–40 gün",
+      "30–60 gün"
+     ],
+     "a": 2,
+     "e": "6413 m. 26/4: hizmetten men cezası disiplin kurullarınca on beş günden az olmamak üzere otuz güne kadar verilir.",
+     "l": 2,
+     "k": "6413 m. 26"
+    },
+    {
+     "q": "Uyuşturucu kullanan ere disiplin kurulunca verilecek hizmetten men cezası kaç gün arasındadır?",
+     "o": [
+      "10–20 gün",
+      "15–30 gün",
+      "20–40 gün",
+      "30–60 gün",
+      "40–90 gün"
+     ],
+     "a": 2,
+     "e": "6413 ek m. 1: uyuşturucu veya uyarıcı madde kullanan erbaş ve erlere disiplin kurullarınca yirmi günden az olmamak üzere kırk güne kadar hizmetten men cezası verilir.",
+     "l": 3,
+     "k": "6413 ek m. 1"
+    },
+    {
+     "q": "Geçici olarak kontrol altına alma tedbiri en fazla ne kadar sürebilir?",
+     "o": [
+      "6 saat",
+      "12 saat",
+      "24 saat",
+      "48 saat",
+      "4 gün"
+     ],
+     "a": 2,
+     "e": "6413 m. 28/2: kontrol altında bulundurma 24 saati geçemez; 12 saati geçerse yakınlarına ve üst disiplin amirine bilgi verilir.",
+     "l": 2,
+     "k": "6413 m. 28"
+    },
+    {
+     "q": "Disiplin kurulunun başkanı en az hangi rütbede olmalıdır?",
+     "o": [
+      "Üsteğmen",
+      "Yüzbaşı",
+      "Binbaşı",
+      "Yarbay",
+      "Albay"
+     ],
+     "a": 2,
+     "e": "6413 m. 33/1: disiplin kurulu asgari binbaşı rütbesinde bir başkan ile meslekte beş yılını tamamlamış bir subay ve bir astsubaydan oluşur.",
+     "l": 2,
+     "k": "6413 m. 33"
+    },
+    {
+     "q": "Disiplin amiri, disiplinsizliği öğrendiği tarihten itibaren ne kadar süre geçince ceza veremez?",
+     "o": [
+      "On beş gün",
+      "Bir ay",
+      "Üç ay",
+      "Altı ay",
+      "Bir yıl"
+     ],
+     "a": 1,
+     "e": "6413 m. 39/1: disiplin amirleri öğrenmeden itibaren bir ay ve her hâlde fiilden itibaren iki yıl geçtikten sonra ceza veremez.",
+     "l": 2,
+     "k": "6413 m. 39"
+    },
+    {
+     "q": "Disiplin amiri tarafından verilen cezaya karşı itiraz süresi nedir?",
+     "o": [
+      "Tebliğden itibaren iki iş günü",
+      "Beş iş günü",
+      "Yedi gün",
+      "On beş gün",
+      "Otuz gün"
+     ],
+     "a": 0,
+     "e": "6413 m. 41/1: disiplin amirinin verdiği cezaya tebliğden itibaren iki iş günü içinde bir üst disiplin amirine yazılı itiraz edilir; üst amir üç iş günü içinde karar verir.",
+     "l": 2,
+     "k": "6413 m. 41"
+    },
+    {
+     "q": "Disiplin kurulu kararlarına karşı itiraz süresi nedir?",
+     "o": [
+      "İki iş günü",
+      "Üç iş günü",
+      "Beş iş günü",
+      "On iş günü",
+      "Otuz gün"
+     ],
+     "a": 2,
+     "e": "6413 m. 42/1: disiplin kurulu kararlarına tebliğinden itibaren beş iş günü içinde bir üst komutanlığın disiplin kuruluna iletilmek üzere itiraz edilebilir.",
+     "l": 2,
+     "k": "6413 m. 42"
+    },
+    {
+     "q": "6413 sayılı Kanun’a göre subaylara verilen hangi cezaya karşı iptal davası açılamaz?",
+     "o": [
+      "Aylıktan kesme",
+      "Hizmet yerini terk etmeme",
+      "Kınama",
+      "Silahlı Kuvvetlerden ayırma",
+      "Oda hapsi"
+     ],
+     "a": 2,
+     "e": "6413 m. 43/1: subay, astsubay, uzman erbaş ve sözleşmeli erbaş-erlere verilen uyarma, kınama ve hizmete kısmi süreli devam cezaları ile askerî öğrenci, erbaş ve erlere verilen cezalar hariç diğer cezalara karşı iptal davası açılabilir.",
+     "l": 3,
+     "k": "6413 m. 43"
+    }
+   ]
+  },
+  {
+   "id": "km_tsk_personel",
+   "title": "Türk Silahlı Kuvvetleri Personel Kanunu (926)",
+   "minutes": 7,
+   "kaynak": "926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu (RG 10.08.1967/12670)",
+   "summary": [
+    [
+     "Kapsam, amaç ve temel kavramlar (m. 1–3)",
+     "Kanun TSK’ya mensup subay ve astsubaylara uygulanır; diğer asker ve sivil personel kendi özel kanunlarına tabidir. Subay ve astsubayların yetiştirilmesini, sınıflandırılmasını, görev ve yükümlülüklerini, terfi ve taltiflerini ve özlük haklarını düzenler. Rütbe: kazanılan askerî unvan; nasıp: ilk subaylık veya astsubaylıkta ve terfide yeni rütbenin bekleme süresinin başladığı tarih; kıdem: rütbede geçen hizmet süresi veya aynı nasıplılar arasındaki sıra; terfi yılı: 30 Ağustos’tan ertesi yılın 30 Ağustos’una kadar geçen süre. Sicil tam notu yüzdür."
+    ],
+    [
+     "Genel haklar ve yükümlülükler (m. 5–10, 112–116)",
+     "Subay ve astsubaylar mal bildiriminde bulunur. Kanunda yazılı hâller dışında subaylığa ve astsubaylığa son verilemez, aylık ve hakları elinden alınamaz. Emeklilik ocak, şubat, temmuz veya ağustos aylarında istenebilir. Muvazzaf subay ve astsubaylar nasıptan itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez; yabancı uyruklu kişiyle Bakanlıkça uygun görülmeyen evlilik yapan veya Türk vatandaşlığını kaybedenler istifa etmiş sayılır. İstifa hakkını kazananlar ocak ve şubat aylarında istifa isteyebilir."
+    ],
+    [
+     "Subay rütbeleri ve bekleme süreleri (m. 29–32)",
+     "Subay rütbeleri: asteğmen, teğmen, üsteğmen, yüzbaşı, binbaşı, yarbay, albay, tuğgeneral-tuğamiral, tümgeneral-tümamiral, korgeneral-koramiral, orgeneral-oramiral, mareşal-büyükamiral. Mareşal ve büyükamirallik savaşta olağanüstü yararlık gösteren orgeneral ve oramirallere kanunla verilir. Normal bekleme süreleri: asteğmen 8 ay, teğmen 3, üsteğmen 6, yüzbaşı 6, binbaşı 5, yarbay 3, albay 5, generaller 4’er yıl; Cumhurbaşkanı kararıyla değiştirilebilir. Üstün başarı kıdemi alan üsteğmen, yüzbaşı ve binbaşının bekleme süresi bir yıl eksiktir."
+    ],
+    [
+     "Nasıp, kıdem ve dış kaynak (m. 14, 34–37)",
+     "Subaylığa nasıp Millî Savunma Bakanının onayıyla yapılır. Harp okullarını bitirenler o yılın 30 Ağustos’unda teğmen, yedek subay okullarını bitirenler bitirdikleri tarihten geçerli asteğmen nasbedilir. Dört yıllık fakülte mezunları 27 yaşını (lisansüstü 32, uzman tabip 35) bitirmemek şartıyla muvazzaf subay olabilir; bir yıl deneme süresine tabidir. Aynı rütbe ve nasıplılarda kıdem sırası önce harp okulu, sonra TSK adına fakülte mezunu, sonra askerlik sırasında subay olanlar şeklindedir; şartlar eşitse kara, deniz, hava sırası uygulanır."
+    ],
+    [
+     "Astsubaylar ve izinler (m. 77–78, 125–131)",
+     "Astsubay rütbeleri: astsubay astçavuş, astsubay çavuş, kıdemli çavuş, üstçavuş, kıdemli üstçavuş, başçavuş, kıdemli başçavuş. Bekleme süreleri: astçavuş 8 ay, çavuş ve kıdemli çavuş 3’er yıl, diğerleri 6’şar yıl. Subay ve astsubayların barışta yılda 30 gün yıllık izni (yol hariç) ve 15 güne kadar mazeret izni vardır; kullanılmayan izin ertesi yıla devredilebilir, toplam 60 günü geçemez. Kadın personele doğumdan önce 8, sonra 16 hafta olmak üzere 24 hafta aylıklı izin verilir; geçici hastalıklarda sıhhi izin fiilen iki yılı geçemez."
+    ]
+   ],
+   "mustKnow": [
+    "Kapsam: TSK subay ve astsubayları; diğer personel kendi kanununa tabi (m. 1).",
+    "Terfi yılı 30 Ağustos’tan 30 Ağustos’a (m. 3).",
+    "Harp okulu mezunu 30 Ağustos’ta teğmen nasbedilir (m. 35).",
+    "Subaylığa nasıp Millî Savunma Bakanı onayıyla (m. 34).",
+    "Bekleme: asteğmen 8 ay, teğmen 3, üsteğmen 6, yüzbaşı 6, binbaşı 5, yarbay 3, albay 5, generaller 4 yıl (m. 30).",
+    "Mareşal/büyükamiral: savaşta olağanüstü yararlık, kanunla (m. 29).",
+    "Astsubay: astçavuş 8 ay, çavuş 3, kıdemli çavuş 3, üstçavuştan itibaren 6 yıl (m. 78).",
+    "İstifa yükümlülüğü: fiilen 15 yıl (m. 112).",
+    "Emeklilik ayları: ocak, şubat, temmuz, ağustos; istifa ayları ocak, şubat (m. 8, 116).",
+    "Yıllık izin 30 gün + mazeret 15 gün; devir toplam 60 günü geçemez (m. 125, 129)."
+   ],
+   "haps": [
+    {
+     "f": "30 Ağustos",
+     "b": "Terfi yılı 30 Ağustos’ta başlar; harp okulu mezunları 30 Ağustos’ta teğmen olur.",
+     "hot": true
+    },
+    {
+     "f": "8 ay – 3 – 6 – 6 – 5 – 3 – 5 – 4",
+     "b": "Asteğmen 8 ay, teğmen 3, üsteğmen 6, yüzbaşı 6, binbaşı 5, yarbay 3, albay 5, generaller 4 yıl.",
+     "hot": true
+    },
+    {
+     "f": "15 yıl",
+     "b": "Muvazzaf subay ve astsubay nasıptan itibaren fiilen 15 yıl hizmet etmeden istifa edemez.",
+     "hot": true
+    },
+    {
+     "f": "Ocak-Şubat-Temmuz-Ağustos",
+     "b": "Emeklilik bu dört ayda istenir; istifa yalnız ocak ve şubatta.",
+     "hot": false
+    },
+    {
+     "f": "24 hafta",
+     "b": "Kadın personele doğum öncesi 8, sonrası 16 hafta aylıklı izin.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "926 sayılı TSK Personel Kanunu kimlere uygulanır?",
+     "o": [
+      "Tüm askerî ve sivil personele",
+      "TSK’ya mensup subay ve astsubaylara",
+      "Yalnız generallere",
+      "Erbaş ve erlere",
+      "Askerî öğrencilere"
+     ],
+     "a": 1,
+     "e": "926 m. 1: Kanun TSK’ya mensup subaylar ve astsubaylara uygulanır; diğer asker ve sivil kişiler kendi özel kanunlarına tabidir.",
+     "l": 1,
+     "k": "926 m. 1"
+    },
+    {
+     "q": "926 sayılı Kanun’a göre “nasıp” neyi ifade eder?",
+     "o": [
+      "Askerî unvanı",
+      "İlk subaylık veya astsubaylıkta ve terfide yeni rütbenin normal bekleme süresinin başlama tarihini",
+      "Maaş artışını",
+      "Sicil notunu",
+      "Görev yerini"
+     ],
+     "a": 1,
+     "e": "926 m. 3/b: nasıp, ilk subaylığa, astsubaylığa ve terfide yeni rütbenin normal bekleme süresinin başlama tarihidir.",
+     "l": 1,
+     "k": "926 m. 3"
+    },
+    {
+     "q": "926 sayılı Kanun’a göre terfi yılı hangi tarihte başlar?",
+     "o": [
+      "1 Ocak",
+      "23 Nisan",
+      "19 Mayıs",
+      "30 Ağustos",
+      "29 Ekim"
+     ],
+     "a": 3,
+     "e": "926 m. 3/g: terfi yılı her yılın 30 Ağustos tarihinden başlayıp ertesi yılın 30 Ağustos tarihine kadar geçen süredir.",
+     "l": 1,
+     "k": "926 m. 3"
+    },
+    {
+     "q": "926 sayılı Kanun’a göre sicil tam notu kaçtır?",
+     "o": [
+      "10",
+      "50",
+      "70",
+      "100",
+      "120"
+     ],
+     "a": 3,
+     "e": "926 m. 3/r: sicil tam notu 100’dür.",
+     "l": 2,
+     "k": "926 m. 3"
+    },
+    {
+     "q": "Mareşal ve büyükamiral rütbeleri hakkında hangisi doğrudur?",
+     "o": [
+      "Genelkurmay Başkanına otomatik verilir",
+      "Savaşta olağanüstü yararlığı görülen orgeneral veya oramirallere kanunla verilir",
+      "YAŞ kararıyla verilir",
+      "Barışta da verilebilir",
+      "Yalnız Kara Kuvvetlerinde vardır"
+     ],
+     "a": 1,
+     "e": "926 m. 29: mareşal ve büyükamirallik rütbeleri savaşta olağanüstü yararlıkları görülen hayattaki veya ölmüş orgeneral veya oramirallere kanunla verilir.",
+     "l": 2,
+     "k": "926 m. 29"
+    },
+    {
+     "q": "Teğmen rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "926 m. 30: teğmen rütbesinde normal bekleme süresi 3 yıldır.",
+     "l": 1,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Yüzbaşı rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 3,
+     "e": "926 m. 30: üsteğmen ve yüzbaşı rütbelerinde normal bekleme süresi 6 yıldır.",
+     "l": 1,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Yarbay rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "926 m. 30: yarbay rütbesinde normal bekleme süresi 3 yıldır; binbaşı ve albayda 5 yıldır.",
+     "l": 2,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Asteğmen rütbesinde normal bekleme süresi ne kadardır?",
+     "o": [
+      "6 ay",
+      "8 ay",
+      "9 ay",
+      "11 ay",
+      "1 yıl"
+     ],
+     "a": 1,
+     "e": "926 m. 30: asteğmen rütbesinde normal bekleme süresi 8 aydır (4917 sayılı Kanunla).",
+     "l": 2,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "General ve amiral rütbelerinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 2,
+     "e": "926 m. 30: tuğgeneral, tümgeneral, korgeneral ve orgeneral rütbelerinde normal bekleme süresi 4 yıldır.",
+     "l": 2,
+     "k": "926 m. 30"
+    },
+    {
+     "q": "Üstün başarı kıdemi alan bir yüzbaşının normal bekleme süresi nasıl değişir?",
+     "o": [
+      "Değişmez",
+      "Bir yıl eksiktir",
+      "İki yıl eksiktir",
+      "Yarıya iner",
+      "Bir yıl artar"
+     ],
+     "a": 1,
+     "e": "926 m. 31/c: üstün başarı kıdemi alan üsteğmen, yüzbaşı ve binbaşıların normal bekleme süreleri bir yıl eksiktir.",
+     "l": 2,
+     "k": "926 m. 31"
+    },
+    {
+     "q": "Savaşa katılanlar için normal bekleme süreleri nasıl indirilebilir?",
+     "o": [
+      "Cumhurbaşkanı kararıyla yarısına kadar",
+      "YAŞ kararıyla üçte bir",
+      "Bakan onayıyla tamamen",
+      "Kanunla iki yıl",
+      "İndirilemez"
+     ],
+     "a": 0,
+     "e": "926 m. 31/b: savaşta veya uluslararası taahhütler gereği savaşlara katılanlar için Cumhurbaşkanı kararıyla normal bekleme süreleri yarısına kadar indirilebilir.",
+     "l": 3,
+     "k": "926 m. 31"
+    },
+    {
+     "q": "Subaylığa nasıp kimin onayıyla yapılır?",
+     "o": [
+      "Cumhurbaşkanı",
+      "Genelkurmay Başkanı",
+      "Millî Savunma Bakanı",
+      "Kuvvet komutanı",
+      "YAŞ"
+     ],
+     "a": 2,
+     "e": "926 m. 34: subaylığa nasıp Millî Savunma Bakanının onayı ile yapılır.",
+     "l": 2,
+     "k": "926 m. 34"
+    },
+    {
+     "q": "Harp okullarını bitirenler kural olarak ne zaman teğmenliğe nasbedilir?",
+     "o": [
+      "Mezuniyet gününde",
+      "O yılın 30 Ağustos’unda",
+      "1 Eylül’de",
+      "29 Ekim’de",
+      "Ertesi yılın başında"
+     ],
+     "a": 1,
+     "e": "926 m. 35/a: harp okullarını bitirenler istisnalar saklı kalmak üzere o yılın 30 Ağustos’unda teğmenliğe nasbedilir.",
+     "l": 1,
+     "k": "926 m. 35"
+    },
+    {
+     "q": "Yedek subay okullarını bitirenler hangi rütbeye nasbedilir?",
+     "o": [
+      "Teğmen",
+      "Asteğmen",
+      "Üsteğmen",
+      "Astsubay çavuş",
+      "Uzman çavuş"
+     ],
+     "a": 1,
+     "e": "926 m. 35/b: yedek subay okullarını bitirenler bitirdikleri tarihten geçerli olmak üzere asteğmen nasbedilir.",
+     "l": 1,
+     "k": "926 m. 35"
+    },
+    {
+     "q": "Dört yıllık fakülte mezunu bir adayın muvazzaf subay olabilmesi için başvuru yılının 1 Ocak tarihi itibarıyla bitirmemesi gereken yaş kaçtır?",
+     "o": [
+      "25",
+      "27",
+      "30",
+      "32",
+      "35"
+     ],
+     "a": 1,
+     "e": "926 m. 14: en az dört yıllık fakülte veya yüksekokul mezunları 27 yaşını, lisansüstü öğrenim yapanlar 32 yaşını, uzman tabipler 35 yaşını bitirmemiş olmalıdır.",
+     "l": 2,
+     "k": "926 m. 14"
+    },
+    {
+     "q": "Fakülte mezunu olarak muvazzaf subay nasbedilenler ne kadar deneme süresine tabidir?",
+     "o": [
+      "Altı ay",
+      "Bir yıl",
+      "İki yıl",
+      "Üç yıl",
+      "Deneme süresi yoktur"
+     ],
+     "a": 1,
+     "e": "926 m. 14: bu şekilde subay nasbedilenler askerî eğitimden sonra atandıkları görevlerde bir yıllık deneme (adaylık) süresine tabidir; doğrudan Özel Kuvvetler Komutanlığı için iki yıldır.",
+     "l": 2,
+     "k": "926 m. 14"
+    },
+    {
+     "q": "Aynı rütbe ve nasıplı, farklı kaynaklardan gelen subaylardan en kıdemlisi hangisidir?",
+     "o": [
+      "Yedek subay",
+      "Sözleşmeli subay",
+      "Harp okulu mezunu subay",
+      "Astsubaylıktan subay olan",
+      "Sivil kaynaktan subay olan"
+     ],
+     "a": 2,
+     "e": "926 m. 37/b-2: kıdem sırasında önce harp okulu mezunları, sonra TSK adına fakültede yetişenler gelir; yedek subaylar en sondadır.",
+     "l": 2,
+     "k": "926 m. 37"
+    },
+    {
+     "q": "Her şeyi eşit olan farklı kuvvetlerdeki aynı rütbe ve nasıplı subaylar arasında kıdem sırası nasıldır?",
+     "o": [
+      "Hava, deniz, kara",
+      "Kara, deniz, hava",
+      "Deniz, kara, hava",
+      "Kura ile",
+      "Yaşa göre"
+     ],
+     "a": 1,
+     "e": "926 m. 37/d-3: bütün şartların aynı olması hâlinde mensup bulunulan kuvvete göre sırasıyla kara, deniz, hava diğerlerine göre kıdemlidir.",
+     "l": 3,
+     "k": "926 m. 37"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi astsubay rütbelerinden biri değildir?",
+     "o": [
+      "Astsubay astçavuş",
+      "Kıdemli çavuş",
+      "Üstçavuş",
+      "Uzman çavuş",
+      "Kıdemli başçavuş"
+     ],
+     "a": 3,
+     "e": "926 m. 77: astsubay rütbeleri astçavuş, çavuş, kıdemli çavuş, üstçavuş, kıdemli üstçavuş, başçavuş ve kıdemli başçavuştur. Uzman çavuş uzman erbaş rütbesidir.",
+     "l": 2,
+     "k": "926 m. 77"
+    },
+    {
+     "q": "Astsubay kıdemli çavuş rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 1,
+     "e": "926 m. 78: astsubay çavuş ve kıdemli çavuş rütbelerinde normal bekleme süresi 3 yıldır; üstçavuştan itibaren 6 yıldır.",
+     "l": 2,
+     "k": "926 m. 78"
+    },
+    {
+     "q": "Astsubay başçavuş rütbesinde normal bekleme süresi kaç yıldır?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "a": 3,
+     "e": "926 m. 78: astsubay üstçavuş, kıdemli üstçavuş, başçavuş ve kıdemli başçavuş rütbelerinde normal bekleme süresi 6 yıldır.",
+     "l": 2,
+     "k": "926 m. 78"
+    },
+    {
+     "q": "Muvazzaf subay ve astsubaylar nasıp tarihinden itibaren fiilen kaç yıl hizmet etmedikçe istifa edemez?",
+     "o": [
+      "10",
+      "12",
+      "15",
+      "20",
+      "25"
+     ],
+     "a": 2,
+     "e": "926 m. 112: muvazzaf subay ve astsubaylar nasbedildikleri tarihten itibaren fiilen 15 yıl hizmet etmedikçe istifa edemez.",
+     "l": 2,
+     "k": "926 m. 112"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi subay ve astsubayın istifa etmiş sayılacağı hâllerdendir?",
+     "o": [
+      "Evlenmek",
+      "Yabancı uyruklu kişiyle Bakanlıkça uygun görülmeyen evlilik yapmak",
+      "Lisansüstü eğitime başlamak",
+      "Tayin istemek",
+      "Yurt dışına tatile gitmek"
+     ],
+     "a": 1,
+     "e": "926 m. 112: yabancı uyruklu kişilerle yaptıkları evlilik Bakanlıkça uygun görülmeyenler ile Türk vatandaşlığını kaybedenler istifa etmiş sayılır.",
+     "l": 2,
+     "k": "926 m. 112"
+    },
+    {
+     "q": "Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini hangi aylarda isteyebilir?",
+     "o": [
+      "Yalnız ağustos",
+      "Ocak, şubat, temmuz veya ağustos",
+      "Her ay",
+      "Mart ve nisan",
+      "Eylül ve ekim"
+     ],
+     "a": 1,
+     "e": "926 m. 8: emeklilik hakkını kazananlar emekliliklerini ocak, şubat, temmuz veya ağustos aylarında isteyebilir; diğer aylarda ancak komutanın uygun görmesiyle kabul edilir.",
+     "l": 2,
+     "k": "926 m. 8"
+    },
+    {
+     "q": "İstifa hakkını kazanan subay ve astsubaylar istifalarını hangi aylarda isteyebilir?",
+     "o": [
+      "Ocak ve şubat",
+      "Temmuz ve ağustos",
+      "Her ay",
+      "Haziran",
+      "Aralık"
+     ],
+     "a": 0,
+     "e": "926 m. 116: yükümlülüklerini bitirerek istifa hakkını kazananlar istifalarını ocak ve şubat aylarında isteyebilir; istifanın kabulü bir aydan fazla geciktirilemez.",
+     "l": 2,
+     "k": "926 m. 116"
+    },
+    {
+     "q": "Subay ve astsubayların barışta yıllık planlı izin süresi kaç gündür?",
+     "o": [
+      "15",
+      "20",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "926 m. 125: subay ve astsubayların barışta her yıl 30 gün yıllık planlı izin hakları vardır; yol bu süreye dahil değildir.",
+     "l": 1,
+     "k": "926 m. 125"
+    },
+    {
+     "q": "Kullanılamayan yıllık izinler ertesi yıla devredildiğinde toplam izin en fazla kaç günü geçemez?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "120"
+     ],
+     "a": 2,
+     "e": "926 m. 129: zorunlu nedenlerle kullanılamayan izinler müteakip yıl verilebilir; bu müddet toplam 60 günü geçemez.",
+     "l": 2,
+     "k": "926 m. 129"
+    },
+    {
+     "q": "Kadın subay ve astsubaylara doğum nedeniyle toplam kaç hafta aylıklı izin verilir?",
+     "o": [
+      "16",
+      "20",
+      "24",
+      "26",
+      "32"
+     ],
+     "a": 2,
+     "e": "926 m. 128/d: doğumdan önce 8 ve doğumdan sonra 16 hafta olmak üzere toplam 24 hafta aylıklı izin verilir; çoğul gebelikte doğum öncesine 2 hafta eklenir.",
+     "l": 2,
+     "k": "926 m. 128"
+    },
+    {
+     "q": "Kendisinin veya çocuğunun evlenmesi hâlinde subaya isteği üzerine kaç güne kadar mazeret izni verilir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "926 m. 126/a: kendisinin veya çocuğunun evlenmesi hâlinde isteği üzerine 7 güne kadar mazeret izni verilir; eşin doğumu, eş, çocuk, anne, baba veya kardeşin ölümünde 10 güne kadardır.",
+     "l": 2,
+     "k": "926 m. 126"
+    }
+   ]
+  },
+  {
+   "id": "km_ic_hizmet",
+   "title": "Türk Silahlı Kuvvetleri İç Hizmet Kanunu (211)",
+   "minutes": 7,
+   "kaynak": "211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu (RG 09.01.1961/10702)",
+   "summary": [
+    [
+     "Temel tanımlar ve rütbeler (m. 1–12)",
+     "TSK; Kara, Deniz ve Hava Kuvvetleri subay, askerî memur, astsubay, erbaş ve erleri ile askerî öğrencilerden oluşan, seferde ihtiyatlarla ikmal edilen silahlı Devlet kuvvetidir. Askerlik harp sanatını öğrenmek ve yapmak mükellefiyetidir. Er rütbesiz askerdir; sözleşmeli erler de er sayılır. Erbaş onbaşı ve çavuştur; uzman ve sözleşmeli çavuş ve onbaşılar da erbaş sayılır. Subay asteğmenden mareşala kadar rütbedeki askerdir; binbaşı, yarbay ve albay üst subaydır. Amir makam ve memuriyet itibarıyla emretme yetkisi olan kişidir; emri altındakilere maiyet denir. Üst ise rütbe veya kıdem büyüklüğünü gösterir. Kıta taktik ve idari birlikleri kapsar; askerî kurum okul, orduevi, tersane, askerlik şubesi gibi tesislerdir."
+    ],
+    [
+     "Disiplin, ast ve amirin görevleri, emir (m. 13–24)",
+     "Disiplin; kanunlara, nizamlara ve amirlere mutlak itaat ve astın ve üstün hukukuna riayettir; askerliğin temeli disiplindir. Ast, amirine mutlak itaate mecburdur; emri değiştiremez, haddini aşamaz; icradan doğan sorumluluk emri verene aittir. Amir hizmetle ilgisi olmayan emir veremez, astından menfaat isteyemez, hediyesini kabul edemez, borç alamaz. Ast emri ancak şartlar emri yapılamaz hâle getirmiş, büyük tehlike doğacak ve yeni emir almaya zaman yoksa sorumluluğu üstlenerek değiştirebilir. Emirler kural olarak silsile ile verilir; acele hâllerde atlanan kademelere bilgi verilir. Daha büyük amirden aykırı ikinci emir gelirse önceki emir bildirilir; ısrar edilirse büyük amirin emri yapılır."
+    ],
+    [
+     "Müracaat, şikâyet, izin, kıyafet ve siyasi yasak (m. 25–44)",
+     "Müracaat ve şikâyet sözlü veya yazılı olarak en yakın amirden başlayarak silsile yoluyla yapılır; sonuç en geç bir ay içinde bildirilir. Toplu müracaat ve toplu şikâyet yasaktır. Şikâyet edilecek amir atlanarak bir üst amire başvurulur; şikâyet reddedilirse şikâyetçiye bu yüzden ceza verilmez. Hizmette üniforma zorunludur; üniforma ile bar, genelev, meyhane ve benzeri yerlere girilemez. Subay ve astsubaylar hizmet dışında zati tabancalarını göze görünmeyecek şekilde taşıyabilir. Her asker and içer; sancak şeref timsalidir ve terk edilemez. TSK mensupları siyasi faaliyette bulunamaz, siyasi parti ve derneklere giremez; MSB’nin yayımladığı siyasi olmayan derneklere ve spor kulüplerinin faal olmayan üyeliğine girebilir."
+    ],
+    [
+     "Garnizon, kışla, yoklama, önleme araması (m. 45–56/B)",
+     "Garnizon, içinde veya civarında kıta, karargâh veya askerî kurum bulunan meskûn yerdir; garnizon komutanı garnizondaki bütün kıta ve kurumların disiplin amiridir. Kışla askerin barındığı bina ve araziler olup gemiler de kışla sayılır; konak meskûn yerde, ordugâh açıkta geçici yerleşmedir. Kıta, karargâh ve kurumlarda sabah, akşam ve gece olmak üzere günde üç yoklama yapılır. Askerî mahallerde önleme araması sulh ceza hâkimi kararı ya da gecikmede sakınca varsa komutanın yazılı emriyle yapılır; emir 24 saat içinde hâkim onayına sunulur. Konutta önleme araması yapılamaz."
+    ],
+    [
+     "Nöbet, karakol, geçici yakalama, silah kullanma ve inzibat (m. 76–97)",
+     "Karakol, emniyet, muhafaza, disiplin ve gözetleme için konulan, bir amir emrindeki silahlı askerlerdir; karakol nöbetçisi silahlı tek veya çift er ya da erbaştır; devriye bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir. Karakol, nöbetçi ve devriyeler suçüstünde her şahsı, korudukları kişi ve eşyayı korumak, kendilerine saldıranı durdurmak ve izinsiz kıta dışında görülen askeri yakalamak için asker veya sivil herkesi geçici yakalayabilir; adli sebep yoksa en geç ertesi gün serbest bırakılır. Silah kullanmada başka çare kalmaması şarttır; ateş son çaredir: önce havaya ihtar, sonra ayağa, saldırı sürerse hedef gözetmeksizin ateş edilir. Ağır cezalık suçüstünde subayları dahi herkes yakalayabilir."
+    ]
+   ],
+   "mustKnow": [
+    "Askerlik: harp sanatını öğrenmek ve yapmak mükellefiyeti (m. 2).",
+    "Amir: makam ve memuriyet itibarıyla emretme yetkisi; üst: rütbe veya kıdem büyüklüğü (m. 9–10).",
+    "Disiplin: kanunlara, nizamlara, amirlere mutlak itaat; askerliğin temeli (m. 13).",
+    "İcradan doğan sorumluluk emri verene aittir (m. 14).",
+    "Amir astından hediye kabul edemez, borç alamaz (m. 16).",
+    "Müracaat ve şikâyet silsile yoluyla; sonuç en geç 1 ay içinde bildirilir (m. 25, 30).",
+    "Toplu müracaat ve toplu şikâyet yasaktır (m. 25, 28).",
+    "Günde 3 yoklama: sabah, akşam, gece (m. 55).",
+    "Geçici yakalanan, adli sebep yoksa en geç ertesi gün bırakılır (m. 82).",
+    "Ateş son çare: havaya ihtar → ayağa → hedef gözetmeksizin (m. 87).",
+    "TSK mensupları siyasi faaliyette bulunamaz (m. 43)."
+   ],
+   "haps": [
+    {
+     "f": "Amir ≠ üst",
+     "b": "Amir makamdan doğan emretme yetkisidir; üst yalnız rütbe veya kıdem büyüklüğünü gösterir.",
+     "hot": true
+    },
+    {
+     "f": "Sorumluluk emri verende",
+     "b": "Ast emri vaktinde yapar, değiştiremez; icradan doğan sorumluluk emri veren amire aittir.",
+     "hot": true
+    },
+    {
+     "f": "1 ay",
+     "b": "Müracaat ve şikâyetin sonucu hiçbir hâlde bir ayı geçmeden bildirilir.",
+     "hot": true
+    },
+    {
+     "f": "Hava – ayak – hedef",
+     "b": "Ateş sırası: önce havaya ihtar ateşi, sonra ayağa, saldırı sürerse hedef gözetmeksizin.",
+     "hot": true
+    },
+    {
+     "f": "3 yoklama",
+     "b": "Kıtalarda sabah, akşam ve gece olmak üzere günde üç yoklama yapılır.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "211 sayılı İç Hizmet Kanunu’na göre “askerlik” nasıl tanımlanır?",
+     "o": [
+      "Vatan savunması için silah taşıma hakkı",
+      "Harp sanatını öğrenmek ve yapmak mükellefiyeti",
+      "Devlete karşı mali bir yükümlülük",
+      "Kamu düzenini koruma görevi",
+      "Sınır güvenliğini sağlama hizmeti"
+     ],
+     "a": 1,
+     "e": "211 m. 2: askerlik, harp sanatını öğrenmek ve yapmak mükellefiyetidir.",
+     "l": 1,
+     "k": "211 m. 2"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre sözleşmeli erlerin statüsü nedir?",
+     "o": [
+      "Astsubay sayılır",
+      "Askerî memur sayılır",
+      "Er sayılır",
+      "Sivil personel sayılır",
+      "Erbaş sayılır"
+     ],
+     "a": 2,
+     "e": "211 m. 3/a-1: er, ihtiyaçları Devlet tarafından karşılanan rütbesiz askerdir; sözleşmeli erler de bu Kanun’a göre er sayılır.",
+     "l": 1,
+     "k": "211 m. 3"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre aşağıdakilerden hangisi erbaş rütbesidir?",
+     "o": [
+      "Astsubay astçavuş",
+      "Onbaşı",
+      "Asteğmen",
+      "Astsubay çavuş",
+      "Teğmen"
+     ],
+     "a": 1,
+     "e": "211 m. 3/b: erbaş rütbeleri onbaşı ve çavuştur. Astsubay astçavuş ve astsubay çavuş astsubay rütbeleridir.",
+     "l": 1,
+     "k": "211 m. 3"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre “üst subay” rütbeleri hangileridir?",
+     "o": [
+      "Teğmen, üsteğmen, yüzbaşı",
+      "Yüzbaşı, binbaşı, yarbay",
+      "Binbaşı, yarbay, albay",
+      "Albay, tuğgeneral, tümgeneral",
+      "Asteğmen, teğmen, üsteğmen"
+     ],
+     "a": 2,
+     "e": "211 m. 3/b-4: binbaşı, yarbay ve albay üst subaylardır; tuğgeneralden itibaren general veya amiral rütbeleri gelir.",
+     "l": 1,
+     "k": "211 m. 3"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre “amir” kavramı hangisidir?",
+     "o": [
+      "Rütbe veya kıdemce büyük olan kişi",
+      "Makam ve memuriyet itibarıyla emretme yetkisine sahip kişi",
+      "En kıdemli astsubay",
+      "Garnizondaki en yaşlı subay",
+      "Sicil veren her personel"
+     ],
+     "a": 1,
+     "e": "211 m. 9: amir, makam ve memuriyet itibarıyla emretmek yetkisini haiz kimsedir; emri altındakilere maiyet denir. Rütbe veya kıdem büyüklüğü ise “üst” kavramıdır (m. 10).",
+     "l": 1,
+     "k": "211 m. 9–10"
+    },
+    {
+     "q": "Bir amirin emri altında bulunanlara ne ad verilir?",
+     "o": [
+      "Kıta",
+      "Maiyet",
+      "Karargâh",
+      "Silsile",
+      "Nizam"
+     ],
+     "a": 1,
+     "e": "211 m. 9: amirin emri altındakilere maiyet denir.",
+     "l": 1,
+     "k": "211 m. 9"
+    },
+    {
+     "q": "Okul, orduevi, tersane ve askerlik şubesi gibi tesisler 211 sayılı Kanun’a göre hangi kavram içinde yer alır?",
+     "o": [
+      "Kıta",
+      "Karargâh",
+      "Askerî kurum",
+      "Garnizon",
+      "Ordugâh"
+     ],
+     "a": 2,
+     "e": "211 m. 12/c: kıta ve karargâh dışında kalan okul, orduevi, dikimevi, fabrika, tersane, askerlik şubesi, ikmal merkezi ve depo gibi tesisler askerî kurumdur.",
+     "l": 1,
+     "k": "211 m. 12"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre disiplinin tanımı hangisidir?",
+     "o": [
+      "Amirlerin takdir yetkisi",
+      "Kanunlara, nizamlara ve amirlere mutlak itaat ile astın ve üstün hukukuna riayet",
+      "Yalnız cezaların uygulanması",
+      "Kışla düzenine uyum",
+      "Sicil notlarının yüksek olması"
+     ],
+     "a": 1,
+     "e": "211 m. 13: disiplin, kanunlara, nizamlara ve amirlere mutlak bir itaat ve astın ve üstünün hukukuna riayettir; askerliğin temeli disiplindir.",
+     "l": 1,
+     "k": "211 m. 13"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre emrin icrasından doğan sorumluluk kime aittir?",
+     "o": [
+      "Emri yapan asta",
+      "Emri verene",
+      "Garnizon komutanına",
+      "Ast ile amire eşit olarak",
+      "Disiplin kuruluna"
+     ],
+     "a": 1,
+     "e": "211 m. 14/2: ast, aldığı emri vaktinde yapar ve değiştiremez; icradan doğacak sorumluluk emri verene aittir.",
+     "l": 1,
+     "k": "211 m. 14"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre aşağıdakilerden hangisi amirin yasaklarından biri değildir?",
+     "o": [
+      "Hizmetle ilgisi olmayan emir vermek",
+      "Astından hediye kabul etmek",
+      "Astından borç almak",
+      "Maiyetinin sağlık durumunu gözetmek",
+      "Astından özel menfaat istemek"
+     ],
+     "a": 3,
+     "e": "211 m. 16–17: amir hizmetle ilgisi olmayan emir veremez, astından menfaat isteyemez, hediyesini kabul edemez, borç alamaz; maiyetin ahlaki, ruhi ve bedeni hâllerini gözetmek ise amirin görevidir.",
+     "l": 1,
+     "k": "211 m. 16–17"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre ast, aldığı emri hangi durumda kendi sorumluluğunu üstlenerek değiştirebilir?",
+     "o": [
+      "Emri beğenmediğinde",
+      "Şartlar emri yapılamaz hâle getirmiş, büyük tehlike doğacak ve yeni emir almaya zaman yoksa",
+      "Emri yazılı almadığında",
+      "Daha kıdemli bir arkadaşı önerdiğinde",
+      "Hiçbir durumda değiştiremez"
+     ],
+     "a": 1,
+     "e": "211 m. 20: şartlar emri yapılamaz hâle getirmiş, bilinmeyen sebepler ortaya çıkmış veya emrin yapılması büyük tehlike doğuracaksa ve yeni emir almaya zaman yoksa ast sorumluluğu üstlenip emri değiştirerek yapabilir ve ilk fırsatta amire bilgi verir.",
+     "l": 3,
+     "k": "211 m. 20"
+    },
+    {
+     "q": "Acele ve zaruri hâllerde silsile atlanarak emir verilirse ne yapılır?",
+     "o": [
+      "Emir geçersiz olur",
+      "Amir atlanmış kademelere en kısa zamanda bilgi verir; emri alan ast da kendi amirini haberdar eder",
+      "Emir ancak yazılı ise geçerlidir",
+      "Emri alan ast emri reddeder",
+      "Disiplin soruşturması açılır"
+     ],
+     "a": 1,
+     "e": "211 m. 21: emirler kural olarak silsileyle verilir; acele ve zaruri hâllerde bu sıraya uyulmadan da verilebilir, amir atlanan kademelere bilgi verir, emri alan ast da kendi amirini haberdar eder.",
+     "l": 2,
+     "k": "211 m. 21"
+    },
+    {
+     "q": "Bir emir yapılırken daha büyük bir amirden öncekine aykırı ikinci emir gelirse ne yapılır?",
+     "o": [
+      "İlk emir yapılır",
+      "İkinci emri veren amire önceki emir bildirilir; ısrar ederse onun emri yapılır",
+      "İki emir de yapılmaz",
+      "Astlar oylama yapar",
+      "Garnizon komutanına sorulur"
+     ],
+     "a": 1,
+     "e": "211 m. 22: ikinci emri veren amire önceki emir bildirilir; ikinci amir ısrar ederse onun emri yapılır ve birinci amire bilgi verilir.",
+     "l": 2,
+     "k": "211 m. 22"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre müracaat ve şikâyetlerin sonucu en geç ne kadar sürede bildirilmelidir?",
+     "o": [
+      "15 gün",
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay"
+     ],
+     "a": 1,
+     "e": "211 m. 25 ve 30: müracaat ve şikâyetler karara bağlanarak sonucu en kısa zamanda bildirilir; bu süre hiçbir hâlde 1 ayı geçemez.",
+     "l": 1,
+     "k": "211 m. 25, 30"
+    },
+    {
+     "q": "Bir asker, en yakın amirinden şikâyetçi ise şikâyetini kime yapar?",
+     "o": [
+      "Doğrudan Millî Savunma Bakanına",
+      "Şikâyet edilen amirin bir derece üstündeki amire",
+      "Cumhuriyet savcısına",
+      "Arkadaşlarıyla birlikte toplu olarak kışla komutanına",
+      "Şikâyet edemez"
+     ],
+     "a": 1,
+     "e": "211 m. 27: şikâyet en yakın amire yapılır; bu amirden şikâyet edilecekse bir derece üstündeki amire yapılır ve şikâyet edilen her amir geçilir.",
+     "l": 2,
+     "k": "211 m. 27"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre aynı olaydan etkilenen birden fazla asker şikâyet hakkını nasıl kullanır?",
+     "o": [
+      "Toplu dilekçeyle",
+      "Bir temsilci seçerek",
+      "Her biri ayrı ayrı ve yalnız başına",
+      "Sözlü toplu başvuruyla",
+      "Hiçbiri şikâyet edemez"
+     ],
+     "a": 2,
+     "e": "211 m. 28: toplu şikâyet yasaktır; aynı olay birden fazla kişinin şikâyetine konu olursa her biri ayrı ayrı ve yalnız başına şikâyet hakkını kullanabilir.",
+     "l": 2,
+     "k": "211 m. 28"
+    },
+    {
+     "q": "Şikâyeti reddedilen askerin durumu hakkında hangisi doğrudur?",
+     "o": [
+      "Mutlaka disiplin cezası alır",
+      "Bu yüzden ceza verilmez; ancak şikâyet ederken suç veya disiplinsizlik işlemişse ayrıca sorumlu olur",
+      "Şikâyet hakkını kaybeder",
+      "Başka birliğe atanır",
+      "Sicil notu düşürülür"
+     ],
+     "a": 1,
+     "e": "211 m. 29: şikâyet reddedildiği takdirde şikâyetçiye bu yüzden ceza verilmez; şikâyet ederken suç veya disiplin tecavüzü işlemişse ayrıca sorumlu olur.",
+     "l": 2,
+     "k": "211 m. 29"
+    },
+    {
+     "q": "Karargâh ve kurumlarda günlük görev süresi en az kaç saattir?",
+     "o": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 2,
+     "e": "211 m. 33/b: kıtalarda mesai kalk borusuyla başlar, gece yoklamasından sonra biter; karargâh ve kurumlarda günlük görev süresi en az 6 saattir.",
+     "l": 2,
+     "k": "211 m. 33"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre askerlerin üniforma ile giremeyeceği yerler arasında hangisi sayılmıştır?",
+     "o": [
+      "Kütüphane",
+      "Hastane",
+      "Meyhane",
+      "Cami",
+      "Spor salonu"
+     ],
+     "a": 2,
+     "e": "211 m. 34/a: barlar, genelevler, meyhaneler ile bunlara benzer yerlere askerler üniforma ile giremez.",
+     "l": 1,
+     "k": "211 m. 34"
+    },
+    {
+     "q": "Subay ve astsubayların zati tabancalarını taşımaları hakkında hangisi doğrudur?",
+     "o": [
+      "Hizmet dışında taşıyamazlar",
+      "Yalnız üniformalı iken taşıyabilirler",
+      "Hizmet dışında da resmî veya sivil elbiseyle göze görünmeyecek şekilde taşıyabilirler",
+      "Yalnız garnizon komutanının izniyle taşıyabilirler",
+      "Açıkta görünür şekilde taşımak zorundadırlar"
+     ],
+     "a": 2,
+     "e": "211 m. 34/c: subay ve astsubaylar hizmet dışında da resmî veya sivil elbise ile zati tabancalarını göze görünmeyecek şekilde taşıyabilir.",
+     "l": 2,
+     "k": "211 m. 34"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre “Silahlı Kuvvetlerin şeref timsali” nedir?",
+     "o": [
+      "Üniforma",
+      "Rütbe işareti",
+      "Sancak",
+      "Askerî kimlik kartı",
+      "Madalya"
+     ],
+     "a": 2,
+     "e": "211 m. 38: sancak Silahlı Kuvvetlerin şeref timsalidir; hiçbir sebep ve bahaneyle terk edilemez.",
+     "l": 1,
+     "k": "211 m. 38"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre TSK mensuplarının hangisini yapması serbesttir?",
+     "o": [
+      "Siyasi partiye üye olmak",
+      "Siyasi toplantıda nutuk vermek",
+      "MSB’nin adlarını yayımladığı siyasi olmayan derneklere üye olmak",
+      "Siyasi gösteriye katılmak",
+      "Siyasi amaçla yazı yazmak"
+     ],
+     "a": 2,
+     "e": "211 m. 43: TSK mensupları siyasi faaliyette bulunamaz; MSB’ce adları yayımlanan siyasi olmayan derneklere ve spor kulüplerinin faal olmayan üyeliklerine girebilir, durumu MSB’ye bildirir.",
+     "l": 2,
+     "k": "211 m. 43"
+    },
+    {
+     "q": "Garnizondaki bütün kıta ve askerî kurumların disiplin amiri kimdir?",
+     "o": [
+      "Kışla subayı",
+      "Garnizon komutanı",
+      "Nöbetçi amiri",
+      "Merkez komutanı",
+      "İnzibat astsubayı"
+     ],
+     "a": 1,
+     "e": "211 m. 47: garnizon komutanı garnizona dâhil bütün kıta ve askerî kurumların disiplin amiridir.",
+     "l": 1,
+     "k": "211 m. 47"
+    },
+    {
+     "q": "Askerlerin geçici bir süre açıkta çadır, baraka veya zeminliklerde yerleştirildiği sahaya ne ad verilir?",
+     "o": [
+      "Konak",
+      "Kışla",
+      "Ordugâh",
+      "Garnizon",
+      "Karargâh"
+     ],
+     "a": 2,
+     "e": "211 m. 51: ordugâh, askerlerin geçici bir süre açıkta çadır, baraka veya zeminliklerde yerleştirildiği sahadır; konak ise meskûn yerlerde geçici yerleşmedir.",
+     "l": 2,
+     "k": "211 m. 51"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre kıta, karargâh ve kurumlarda günde kaç defa yoklama yapılır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "211 m. 55: sabah, akşam ve gece olmak üzere günde 3 defa yoklama yapılır; kesin lüzum hâlinde kışla komutanının emriyle ayrıca yoklama yapılabilir.",
+     "l": 1,
+     "k": "211 m. 55–56"
+    },
+    {
+     "q": "Askerî mahallerde gecikmesinde sakınca bulunan hâlde komutanın yazılı emriyle yapılan önleme araması kaç saat içinde hâkim onayına sunulur?",
+     "o": [
+      "12",
+      "24",
+      "48",
+      "72",
+      "96"
+     ],
+     "a": 1,
+     "e": "211 m. 56/A: gecikmesinde sakınca bulunan hâllerde askerî birlik komutanının yazılı emri, 24 saat içinde görevli hâkimin onayına sunulmak şartıyla önleme araması yapılabilir; konutta önleme araması yapılamaz.",
+     "l": 2,
+     "k": "211 m. 56/A"
+    },
+    {
+     "q": "211 sayılı Kanun’a göre “devriye” nedir?",
+     "o": [
+      "Tek başına sabit bir noktada bekleyen silahsız er",
+      "Belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı asker",
+      "Kışla binalarından sorumlu subay",
+      "Harekete hazır bekleyen bütün kuvvet",
+      "Garnizondaki inzibat birliği"
+     ],
+     "a": 1,
+     "e": "211 m. 78/c: devriye, hazarda ve seferde belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir.",
+     "l": 1,
+     "k": "211 m. 78"
+    },
+    {
+     "q": "Karakol nöbetçisi tarafından geçici olarak yakalanan kişi, adli takibat sebebi yoksa en geç ne zaman serbest bırakılır?",
+     "o": [
+      "Aynı gün akşam",
+      "Yakalandığının ertesi günü",
+      "48 saat sonra",
+      "3 gün sonra",
+      "Garnizon komutanı karar verene kadar tutulur"
+     ],
+     "a": 1,
+     "e": "211 m. 82: geçici yakalananlar adli takibatı gerektiren sebep varsa yetkili askerî veya adli makamlara teslim edilir; aksi hâlde en geç yakalandığının ertesi günü serbest bırakılır.",
+     "l": 2,
+     "k": "211 m. 82"
+    },
+    {
+     "q": "211 sayılı Kanun m. 87’ye göre ateş ederek silah kullanmada izlenecek sıra hangisidir?",
+     "o": [
+      "Hedef gözetmeksizin – ayağa – havaya",
+      "Havaya ihtar – ayağa – hedef gözetmeksizin",
+      "Ayağa – havaya – hedef gözetmeksizin",
+      "Doğrudan hedefe",
+      "Havaya – hedef gözetmeksizin – ayağa"
+     ],
+     "a": 1,
+     "e": "211 m. 87/III-2: silah kullanmak mutlaka ateş etmek değildir; ateş son çaredir. Önce havaya ihtar ateşi, sonra ayağa doğru ateş edilir; saldırı veya tehlikeli tehdit sürerse hedef gözetilmeksizin ateş edilir.",
+     "l": 2,
+     "k": "211 m. 87"
+    },
+    {
+     "q": "Ağır cezayı gerektiren suçüstü hâlinde subay, askerî memur ve astsubayları kim yakalayabilir?",
+     "o": [
+      "Yalnız üst rütbedeki inzibat subayı",
+      "Yalnız garnizon komutanı",
+      "Askerî inzibatlar, polisler, jandarmalar ve herkes",
+      "Yalnız Cumhuriyet savcısı",
+      "Hiç kimse yakalayamaz"
+     ],
+     "a": 2,
+     "e": "211 m. 92/c: ağır cezayı gerektiren suçüstü hâlinde subayları, askerî memurları ve astsubayları dahi yakalamaya askerî inzibatlar, polisler, jandarmalar ve herkes yetkilidir.",
+     "l": 2,
+     "k": "211 m. 92"
+    }
+   ]
+  },
+  {
+   "id": "km_askeri_ceza",
+   "title": "Askerî Ceza Kanunu (1632)",
+   "minutes": 7,
+   "kaynak": "1632 sayılı Askerî Ceza Kanunu (RG 15.06.1930/1520)",
+   "summary": [
+    [
+     "Genel hükümler ve kavramlar (m. 1–17)",
+     "TCK’nın genel esasları, Kanun’da aksi yazılı değilse askerî suçlara da uygulanır; askerî şahısların askerî olmayan suçlarına TCK uygulanır. Askerî şahıslar: subaylar, astsubaylar, MSB ve TSK’da çalışan sivil personel, uzman erbaş, sözleşmeli erbaş ve er, erbaş ve erler ile askerî öğrencilerdir; ihtiyatlar askerî hizmette bulundukları sürece Kanun’a tabidir. Yabancı ülkede Türk askerî birliğinde işlenen askerî suçlar Türkiye’de işlenmiş sayılır, MSB talebiyle yeniden yargılanır. Harp hükümleri seferberlik, sıkıyönetim ve isyan gibi hâllerde uygulanır. Silahlı eşkıya düşman sayılır. Toplu asker karşısı için amir ve fail dışında hizmet amacıyla toplanmış en az yedi asker gerekir. 2017 Anayasa değişikliğiyle askerî mahkemeler kaldırılmış, askerî suçlar adli yargıda görülür; savaş hâlinde askerî mahkeme kurulabilir."
+    ],
+    [
+     "Askerlik yükümlülüğünden kaçma ve firar (m. 63–79)",
+     "Barışta yoklama kaçağı, bakaya ve sevk edildiği birliğe katılmayanlar, idari para cezası kesinleştikten sonra dört ay içinde gelirlerse altı aya kadar, yakalanırlarsa iki aydan altı aya kadar hapisle cezalandırılır; süre uzadıkça ceza artar. Firar: kıtasından izinsiz altı günden fazla uzaklaşan veya izinden altı gün içinde dönmeyen bir yıldan üç yıla kadar hapis alır; silahla kaçma, hizmet sırasında kaçma ve mükerrirlikte ceza iki yıldan az olamaz; seferberlikte süreler yarıya iner. Yurt dışında izinsiz üç günü geçiren yabancı ülkeye kaçmış sayılır (bir yıldan beş yıla kadar). Süre içinde yakalananlara iki aydan altı aya kadar hapis verilir. Altı hafta (seferberlikte bir hafta) içinde kendiliğinden dönen kaçağın cezası yarısına kadar indirilir. Kendini askerliğe yaramaz hâle getiren bir yıldan beş yıla kadar hapis alır."
+    ],
+    [
+     "İtaat ve disipline karşı suçlar (m. 84–118)",
+     "Bilerek asılsız şikâyette bulunan üç aya kadar hapis alır. Amire veya üste hakaret üç aydan bir yıla, hizmet sırasında altı aydan üç yıla kadar hapisle cezalandırılır. Hizmete ilişkin emri hiç yapmayan bir aydan bir yıla, emri açıkça reddeden veya tekrarlanan emri yapmayan üç aydan iki yıla kadar hapis alır; toplu asker karşısında, silahlı iken veya hizmetten sıyrılmak için itaatsizlikte ceza ağırlaşır. Mukavemet, amiri zor ve tehditle emri yapmaktan alıkoymaya kalkışmaktır. Amire fiilen taarruz üç yıldan az olmamak üzere hapisle cezalandırılır. Amir astını tahrik ederse astın cezası hafifletilir. Astını döven veya ona kötü muamele eden amir iki yıla kadar hapis alır."
+    ],
+    [
+     "Hizmete ilişkin diğer suçlar ve siyasi yasak (m. 121–149)",
+     "Hizmete ilişkin kasten gerçeğe aykırı rapor veya resmî evrak düzenleyen altı aydan üç yıla kadar hapis alır. Askerî şahıslardan siyasi partiye giren, siyasi amaçla toplantı yapan, nutuk ve demeç veren, siyasi beyanname hazırlayan bir aydan beş yıla kadar hapisle cezalandırılır; seferberlikte ceza iki katıdır. Kıta, karargâh veya askerî kurumlarda ya da görev sırasında uyuşturucu kullanma veya kullanmayı kolaylaştırma suçlarında TCK hükümleri uygulanır. Disiplin hükümleri 2013’te 6413 sayılı Kanun’a taşınmıştır. Ölüm cezası 2004’te kaldırılmış, yerine ağırlaştırılmış müebbet hapis uygulanır."
+    ]
+   ],
+   "mustKnow": [
+    "Askerî olmayan suçlara TCK uygulanır (m. 2).",
+    "MSB ve TSK sivil personeli de askerî şahıs sayılır (m. 3).",
+    "Silahlı eşkıya düşman sayılır (m. 10).",
+    "Toplu asker karşısı: en az 7 asker (m. 14).",
+    "Firar: izinsiz 6 günden fazla uzaklaşma; 1–3 yıl hapis (m. 66).",
+    "Yabancı ülkeye kaçma: yurt dışında izinsiz 3 günü geçirme; 1–5 yıl (m. 67).",
+    "Süre içinde yakalanana 2–6 ay hapis (m. 68).",
+    "6 hafta (seferberlikte 1 hafta) içinde dönen kaçağın cezası yarısına kadar iner (m. 73).",
+    "Emri hiç yapmama 1 ay–1 yıl; açıkça reddetme 3 ay–2 yıl (m. 87).",
+    "Siyasi faaliyet suçu 1 ay–5 yıl; seferberlikte 2 kat (m. 148).",
+    "2017’den beri askerî suçlar adli yargıda görülür; savaşta askerî mahkeme kurulabilir."
+   ],
+   "haps": [
+    {
+     "f": "6 gün → firar",
+     "b": "Kıtasından izinsiz altı günden fazla uzaklaşan ya da izinden altı gün içinde dönmeyen firar etmiş olur.",
+     "hot": true
+    },
+    {
+     "f": "Yurt dışı: 3 gün",
+     "b": "İzinsiz yurt dışında üç günü geçiren yabancı ülkeye kaçmış sayılır; seferberlikte süre bir güne iner.",
+     "hot": true
+    },
+    {
+     "f": "6 hafta pişmanlık",
+     "b": "Altı hafta içinde (seferberlikte bir hafta) kendiliğinden dönen kaçağın cezası yarısına kadar indirilir.",
+     "hot": true
+    },
+    {
+     "f": "7 asker = toplu",
+     "b": "Toplu asker karşısında sayılmak için amir ve fail dışında en az yedi askerî şahıs gerekir.",
+     "hot": false
+    },
+    {
+     "f": "Eşkıya = düşman",
+     "b": "1632 m. 10: silahlı eşkıya düşman sayılır.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "1632 sayılı Askerî Ceza Kanunu’na göre askerî şahısların askerî olmayan suçlarına hangi kanun uygulanır?",
+     "o": [
+      "Askerî Ceza Kanunu",
+      "Türk Ceza Kanunu",
+      "TSK Disiplin Kanunu",
+      "İç Hizmet Kanunu",
+      "Kabahatler Kanunu"
+     ],
+     "a": 1,
+     "e": "1632 m. 2: askerî şahısların askerî olmayan suçları için Türk Ceza Kanunu hükümleri uygulanır.",
+     "l": 1,
+     "k": "1632 m. 2"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre aşağıdakilerden hangisi askerî şahıs sayılmaz?",
+     "o": [
+      "Uzman erbaş",
+      "Askerî öğrenci",
+      "MSB kadrosunda çalışan sivil memur",
+      "Sözleşmeli er",
+      "Emniyet Genel Müdürlüğünde görevli polis memuru"
+     ],
+     "a": 4,
+     "e": "1632 m. 3: askerî şahıslar subaylar, astsubaylar, MSB ve TSK kadro ve kuruluşunda çalışan sivil personel, uzman erbaş, sözleşmeli erbaş ve er, erbaş ve erler ile askerî öğrencilerdir. Polis memuru askerî şahıs değildir.",
+     "l": 1,
+     "k": "1632 m. 3"
+    },
+    {
+     "q": "İhtiyat askerî şahıslar hangi süre içinde Askerî Ceza Kanunu’na tabidir?",
+     "o": [
+      "Hiçbir zaman",
+      "Ömür boyu",
+      "Askerî hizmette bulundukları müddetçe",
+      "Yalnız savaşta",
+      "Yalnız terhislerinden sonraki bir yıl"
+     ],
+     "a": 2,
+     "e": "1632 m. 4: ihtiyat askerî şahıslar askerî hizmetlerde bulundukları müddetçe bu Kanun hükümlerine tabidir.",
+     "l": 1,
+     "k": "1632 m. 4"
+    },
+    {
+     "q": "Asker kişilerin yabancı ülkelerdeki Türk askerî birliklerinde işledikleri askerî suçlar hakkında hangisi doğrudur?",
+     "o": [
+      "Türk hukukuna göre yargılanamaz",
+      "Türkiye’de işlenmiş sayılır; yabancı ülkede hüküm verilse bile MSB talebiyle Türkiye’de yeniden yargılanır",
+      "Yalnız yabancı ülke mahkemesi yargılar",
+      "Uluslararası Ceza Mahkemesi yargılar",
+      "Yalnız disiplin cezası verilir"
+     ],
+     "a": 1,
+     "e": "1632 m. 5: bu suçlar Türkiye’de işlenmiş sayılır; yabancı ülkede hüküm verilmiş olsa bile MSB’nin talebiyle Türkiye’de yeniden muhakeme olunur ve infaz edilen ceza indirilir.",
+     "l": 2,
+     "k": "1632 m. 5"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre silahlı eşkıya hangi statüdedir?",
+     "o": [
+      "Sivil sayılır",
+      "Asker sayılır",
+      "Düşman sayılır",
+      "Harp esiri sayılır",
+      "Müttefik sayılır"
+     ],
+     "a": 2,
+     "e": "1632 m. 10: silahlı eşkıya düşman sayılır.",
+     "l": 1,
+     "k": "1632 m. 10"
+    },
+    {
+     "q": "Bir fiilin “toplu erbaş ve er karşısında” işlenmiş sayılması için amir ve fail dışında en az kaç askerî şahıs bulunmalıdır?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "12"
+     ],
+     "a": 2,
+     "e": "1632 m. 14: amir veya üst ile fail ve şeriklerden başka askerî hizmet maksadıyla toplanmış en az 7 askerî şahsın bulunması şarttır.",
+     "l": 2,
+     "k": "1632 m. 14"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre “kıta” kelimesi neyi kapsar?",
+     "o": [
+      "Yalnız tümen ve kolorduları",
+      "Subay komutasında bulunan her birliği",
+      "Yalnız kara kuvvetlerini",
+      "Yalnız gemileri",
+      "Askerlik şubelerini"
+     ],
+     "a": 1,
+     "e": "1632 m. 16: “ordu” kelimesi kara, deniz ve hava kuvvetlerini; “kıta” kelimesi subay kumandasında bulunan her birliği kapsar.",
+     "l": 2,
+     "k": "1632 m. 16"
+    },
+    {
+     "q": "1632 sayılı Kanun’da “seferberlikte” kaydıyla sınırlanan ceza hükümlerine ne ad verilir?",
+     "o": [
+      "Disiplin hükümleri",
+      "Harp hükümleri",
+      "Barış hükümleri",
+      "İdari hükümler",
+      "Geçici hükümler"
+     ],
+     "a": 1,
+     "e": "1632 m. 7: “seferberlikte” tabiriyle sınırlanan ceza hükümleri harp hükümleridir; genel ve kısmi seferberlik, kararla sıkıyönetim bölgeleri, fesat ve isyan gibi hâllerde uygulanır.",
+     "l": 2,
+     "k": "1632 m. 7"
+    },
+    {
+     "q": "2017 Anayasa değişikliğinden sonra barış zamanında asker kişilerin askerî suçlarına hangi yargı bakar?",
+     "o": [
+      "Askerî mahkemeler",
+      "Disiplin mahkemeleri",
+      "Adli yargı mahkemeleri",
+      "Danıştay",
+      "Anayasa Mahkemesi"
+     ],
+     "a": 2,
+     "e": "2017 Anayasa değişikliğiyle (Anayasa m. 145) askerî mahkemeler kaldırılmış, askerî suçlar adli yargıda görülür; yalnız savaş hâlinde asker kişilerin askerî suçları için askerî mahkemeler kurulabilir.",
+     "l": 2,
+     "k": "Anayasa m. 145"
+    },
+    {
+     "q": "1632 sayılı Kanun m. 66’ya göre kıtasından izinsiz olarak kaç günden fazla uzaklaşan askerî şahıs firar suçunu işlemiş olur?",
+     "o": [
+      "3",
+      "6",
+      "10",
+      "15",
+      "30"
+     ],
+     "a": 1,
+     "e": "1632 m. 66/1-a: kıtasından veya görev yerinden izinsiz olarak 6 günden fazla uzaklaşanlar bir yıldan üç yıla kadar hapisle cezalandırılır.",
+     "l": 1,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "Firar suçunun temel cezası nedir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Yalnız disiplin cezası",
+      "Adli para cezası"
+     ],
+     "a": 1,
+     "e": "1632 m. 66/1: firar eden askerî şahıslar bir yıldan üç yıla kadar hapsolunur.",
+     "l": 1,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi firarda hapis cezasının iki yıldan aşağı olamayacağı hâllerden biri değildir?",
+     "o": [
+      "Silah veya mühimmatla kaçmak",
+      "Hizmet yaparken kaçmak",
+      "Mükerrir olmak",
+      "Kaçarken nakil vasıtası götürmek",
+      "Kaçmadan önce amirine dilekçe vermek"
+     ],
+     "a": 4,
+     "e": "1632 m. 66/2: fail silah, mühimmat, teçhizat, nakil vasıtası veya ordu hizmetine tahsisli bir şeyi götürmüşse, hizmet yaparken kaçmışsa veya mükerrirse ceza iki yıldan aşağı olamaz.",
+     "l": 2,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "Seferberlikte firar suçundaki süreler nasıl değişir?",
+     "o": [
+      "İki katına çıkar",
+      "Değişmez",
+      "Yarıya indirilir",
+      "Bir güne iner",
+      "Kaldırılır"
+     ],
+     "a": 2,
+     "e": "1632 m. 66/3: seferberlikte bu maddede yazılı mehiller (süreler) yarıya indirilir.",
+     "l": 2,
+     "k": "1632 m. 66"
+    },
+    {
+     "q": "İzinli olduğu durumlar hariç, ülke sınırları dışında kaç günü geçiren asker kişi yabancı ülkeye kaçmış sayılır?",
+     "o": [
+      "1",
+      "3",
+      "6",
+      "10",
+      "15"
+     ],
+     "a": 1,
+     "e": "1632 m. 67/A: izinli olduğu durumlar hariç ülke sınırları dışında 3 günü geçirenler yabancı ülkeye kaçmış sayılır ve bir seneden beş seneye kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 67"
+    },
+    {
+     "q": "Seferberlik ve savaş hâlinde yabancı ülkeye kaçma suçundaki süre ne olur?",
+     "o": [
+      "Bir güne iner",
+      "Altı güne çıkar",
+      "Değişmez",
+      "İki güne iner",
+      "On güne çıkar"
+     ],
+     "a": 0,
+     "e": "1632 m. 67 son fıkra: seferberlik ve savaş hâlinde bu maddede yazılı mehil bir güne iner.",
+     "l": 3,
+     "k": "1632 m. 67"
+    },
+    {
+     "q": "Firar veya yabancı ülkeye kaçma süreleri dolmadan yakalanan asker kişiye hangi ceza verilir?",
+     "o": [
+      "Ceza verilmez",
+      "İki aydan altı aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıl hapis",
+      "Yalnız uyarma"
+     ],
+     "a": 1,
+     "e": "1632 m. 68: 66 ve 67. maddelerdeki süreler içinde yakalananlara iki aydan altı aya kadar hapis cezası verilir; silahla kaçma veya hizmet sırasında kaçmada gün unsuru aranmaz.",
+     "l": 2,
+     "k": "1632 m. 68"
+    },
+    {
+     "q": "Kaçtığından itibaren kaç hafta içinde kendiliğinden geri gelen kaçağın cezası yarısına kadar indirilir?",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "a": 2,
+     "e": "1632 m. 73: kaçak, kaçtığından 6 hafta, seferberlikte 1 hafta içinde kendiliğinden geri gelirse cezası yarısına kadar indirilir.",
+     "l": 2,
+     "k": "1632 m. 73"
+    },
+    {
+     "q": "Barışta bakaya kalan bir yükümlü, idari para cezası kesinleştikten sonra dört ay içinde kendiliğinden gelirse hangi ceza öngörülür?",
+     "o": [
+      "Ceza verilmez",
+      "Altı aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıl hapis",
+      "Müebbet hapis"
+     ],
+     "a": 1,
+     "e": "1632 m. 63/1: dört ay içinde gelenler altı aya kadar, yakalananlar iki aydan altı aya kadar hapisle cezalandırılır; süre uzadıkça cezalar artar.",
+     "l": 3,
+     "k": "1632 m. 63"
+    },
+    {
+     "q": "Kendisini kasten askerliğe yaramayacak hâle getiren askerî şahsın temel cezası nedir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Bir yıldan beş yıla kadar hapis",
+      "Yalnız disiplin cezası",
+      "Adli para cezası",
+      "Ceza verilmez"
+     ],
+     "a": 1,
+     "e": "1632 m. 79/1: kendisini kasten sakatlayan veya askerliğe yaramayacak hâle getiren bir seneden beş seneye kadar hapisle cezalandırılır; seferberlikte ve düşman karşısında ceza ağırlaşır.",
+     "l": 2,
+     "k": "1632 m. 79"
+    },
+    {
+     "q": "Doğru olmadığını bildiği iddialarla şikâyette bulunan askerî şahsa hangi ceza verilir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Bir yıldan üç yıla kadar hapis",
+      "Beş yıl hapis",
+      "Ceza verilmez",
+      "Yalnız kınama"
+     ],
+     "a": 0,
+     "e": "1632 m. 84/1: doğru olmadığını bildiği iddialarla şikâyete kalkışan üç aya kadar hapsolunur.",
+     "l": 2,
+     "k": "1632 m. 84"
+    },
+    {
+     "q": "Amire veya üste hizmet esnasında hakaret eden askerî şahsa verilecek ceza hangisidir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Üç aydan bir yıla kadar hapis",
+      "Altı aydan üç yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Adli para cezası"
+     ],
+     "a": 2,
+     "e": "1632 m. 85/1: amire veya üste hakaret üç aydan bir yıla kadar; hizmet esnasında veya hizmete ilişkin bir muameleden dolayı olursa altı aydan üç yıla kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 85"
+    },
+    {
+     "q": "Hizmete ilişkin emri hiç yapmayan asker kişinin cezası nedir?",
+     "o": [
+      "Bir aydan bir yıla kadar hapis",
+      "Üç aydan iki yıla kadar hapis",
+      "Beş yıl ağır hapis",
+      "Yalnız uyarma",
+      "Ceza verilmez"
+     ],
+     "a": 0,
+     "e": "1632 m. 87/1: hizmete ilişkin emri hiç yapmayanlar bir aydan bir yıla kadar; emri açıkça reddeden veya tekrar edilen emri yapmayanlar üç aydan iki yıla kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 87"
+    },
+    {
+     "q": "Emrin yerine getirilmesini söz veya fiille açıkça reddeden asker kişiye hangi ceza verilir?",
+     "o": [
+      "Bir aya kadar hapis",
+      "Üç aydan iki yıla kadar hapis",
+      "Bir yıldan beş yıla kadar hapis",
+      "Yalnız kınama",
+      "Adli para cezası"
+     ],
+     "a": 1,
+     "e": "1632 m. 87/1: emri açıkça reddeden veya emir tekrar edildiği hâlde yapmayanlar üç aydan iki yıla kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 87"
+    },
+    {
+     "q": "1632 sayılı Kanun’a göre “mukavemet” suçu nedir?",
+     "o": [
+      "Emri geç yapmak",
+      "Amiri zor ve tehditle hizmet emrini yapmaktan alıkoymaya veya bir muameleyi yapmaya zorlamaya kalkışmak",
+      "Amire yazılı hakaret etmek",
+      "İzinden geç dönmek",
+      "Nöbet yerinde uyumak"
+     ],
+     "a": 1,
+     "e": "1632 m. 90/1: bir amiri veya üstü zor ve tehdit ile hizmet emrini yapmaktan men etmeye veya hizmete ilişkin bir muameleyi yapmaya ya da yapmamaya zorlamaya kalkışan mukavemet suçunu işlemiş olur.",
+     "l": 2,
+     "k": "1632 m. 90"
+    },
+    {
+     "q": "Amire veya üste fiilen taarruz eden askerî şahsa (az vahim hâl dışında) verilecek hapis cezasının alt sınırı nedir?",
+     "o": [
+      "Bir ay",
+      "Altı ay",
+      "Bir yıl",
+      "Üç yıl",
+      "On yıl"
+     ],
+     "a": 3,
+     "e": "1632 m. 91/1: amire veya üste fiilen taarruz eden ya da taarruza teşebbüs eden üç seneden, az vahim hâllerde altı aydan aşağı olmamak üzere hapsolunur.",
+     "l": 3,
+     "k": "1632 m. 91"
+    },
+    {
+     "q": "Amir, askerî nizamlara aykırı davranarak astını tahrik eder ve ast hemen amire hakaret ederse astın cezası ne olur?",
+     "o": [
+      "Artırılır",
+      "Değişmez",
+      "Hafifletilir",
+      "Ölüm cezasına çevrilir",
+      "Kaldırılır ve amir cezalandırılmaz"
+     ],
+     "a": 2,
+     "e": "1632 m. 92: amir veya üst nizamlara aykırı muamele veya yetkisini aşma suretiyle astı tahrik eder ve ast hemen 84–91. maddelerdeki suçlardan birini işlerse astın cezası hafifletilir; tahrik eden amir de cezalandırılır.",
+     "l": 3,
+     "k": "1632 m. 92"
+    },
+    {
+     "q": "Astını döven veya onun başka askerlerce kötü muameleye uğramasına göz yuman amirin cezası nedir?",
+     "o": [
+      "Ceza verilmez",
+      "İki yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Yalnız uyarma",
+      "Müebbet hapis"
+     ],
+     "a": 1,
+     "e": "1632 m. 117/1: astını kasten itip kakan, döven, sağlığını bozan, hizmetini lüzumsuz zorlaştıran veya başkalarınca kötü muameleye uğramasına müsamaha eden amir veya üst iki yıla kadar hapsolunur.",
+     "l": 2,
+     "k": "1632 m. 117"
+    },
+    {
+     "q": "Hizmete ilişkin olarak kasten gerçeğe aykırı rapor düzenleyen askerî şahsın cezası nedir?",
+     "o": [
+      "Üç aya kadar hapis",
+      "Altı aydan üç yıla kadar hapis",
+      "Beş yıldan on yıla kadar hapis",
+      "Yalnız disiplin cezası",
+      "Ceza verilmez"
+     ],
+     "a": 1,
+     "e": "1632 m. 134/1: hizmete veya verilen bir göreve ilişkin kasten gerçeğe aykırı rapor, layiha veya resmî evrak düzenleyen ya da veren altı aydan üç seneye kadar hapisle cezalandırılır.",
+     "l": 2,
+     "k": "1632 m. 134"
+    },
+    {
+     "q": "Siyasi bir partiye giren askerî şahsa (fiil daha ağır bir suç oluşturmuyorsa) hangi ceza verilir?",
+     "o": [
+      "Bir aydan beş yıla kadar hapis",
+      "Yalnız uyarma",
+      "Adli para cezası",
+      "On yıl hapis",
+      "Ceza verilmez"
+     ],
+     "a": 0,
+     "e": "1632 m. 148: siyasi partiye giren, siyasi amaçla toplantı yapan, nutuk veya demeç veren, siyasi beyanname hazırlayan askerî şahıslar bir aydan beş yıla kadar hapisle cezalandırılır; seferberlikte ceza iki katına çıkar.",
+     "l": 2,
+     "k": "1632 m. 148"
+    },
+    {
+     "q": "Kıta veya askerî kurumda uyuşturucu madde kullanan askerî şahıs hakkında hangi hükümler uygulanır?",
+     "o": [
+      "Yalnız disiplin hükümleri",
+      "Türk Ceza Kanunu’nun bu suçlara ilişkin hükümleri",
+      "Kabahatler Kanunu",
+      "İç Hizmet Kanunu",
+      "Hiçbir hüküm uygulanmaz"
+     ],
+     "a": 1,
+     "e": "1632 m. 149: kıta, karargâh veya askerî kurumlarda ya da görev sırasında uyuşturucu kullanma, bulundurma veya kullanmayı kolaylaştırma suçlarında TCK’nın ilgili hükümleri uygulanır.",
+     "l": 2,
+     "k": "1632 m. 149"
+    }
+   ]
+  },
+  {
+   "id": "km_askeralma",
+   "title": "Askeralma Kanunu (7179)",
+   "minutes": 7,
+   "kaynak": "7179 sayılı Askeralma Kanunu (RG 26.06.2019/30813)",
+   "summary": [
+    [
+     "Amaç, kapsam ve temel kavramlar (m. 1–3)",
+     "Kanun, yükümlülük esasına göre silahaltına alınacakların yoklama, sınıflandırma, celp, sevk, erteleme, muafiyet ve cezalı yükümlülere ilişkin işlemlerini düzenler ve 1111 sayılı Askerlik Kanunu ile 1076 sayılı Kanun’un yerini almıştır. Türkiye Cumhuriyeti vatandaşı her erkeğe uygulanır. Askerlik çağı 20 yaşına girilen yılın 1 Ocak’ından 41 yaşına girilen yılın 1 Ocak’ına kadardır. Yoklama kaçağı yoklama yılında yoklamasını yaptırmayan; saklı 20 yaşına girdiği hâlde nüfusa yazılmayan; bakaya sevkini yaptırmayan veya birliğine katılmayan; geç iltihak bakayası yol süresi dışında katılan kişidir. Firar izinsiz altı günden fazla uzaklaşmadır."
+    ],
+    [
+     "Yükümlülük, askerlik çağı ve hizmet süresi (m. 4–5)",
+     "Her erkek vatandaş askerlik yapmaya mecburdur; hizmet yedek subay, yedek astsubay, erbaş ve er olarak yapılır; işlemleri MSB yürütür. Askerlik çağı yoklama, muvazzaflık ve yedeklik dönemlerinden oluşur. Hizmet süresi erbaş ve erler için altı ay, yedek subay ve yedek astsubaylar için on iki aydır; Cumhurbaşkanı bir katına kadar artırabilir veya yarısına kadar azaltabilir, ancak süre altı aydan az olamaz. İstekli erbaş ve erler terhis tarihinden itibaren altı ay daha hizmete devam edebilir. Hizmet sevk belgesindeki tarihte başlar. Askerlik çağı Cumhurbaşkanınca beş yıla kadar uzatılabilir veya kısaltılabilir."
+    ],
+    [
+     "Bedelli askerlik, emniyet ve jandarma mensupları (m. 9–12)",
+     "İstekli ve elverişli yükümlüler, 300.000 gösterge rakamının memur aylık katsayısıyla çarpımı kadar bedeli peşin öder ve bir aylık temel askerlik eğitimini tamamlarsa askerliğini yapmış sayılır; istekli fazla ise kura çekilir; seferberlik ve savaşta uygulanmaz. Emniyet Hizmetleri Sınıfı personeli, polis eğitim kurumu öğrencileri ve bu kurumların sınavını kazananların askerlik işlemleri ertelenir; Emniyet Hizmetleri Sınıfında on yıl hizmeti tamamlayanlar askerliğini yapmış sayılır; on yıl dolmadan ayrılan askerlik yapar. Jandarma ve Sahil Güvenlik Akademisi ile bu teşkilatlar adına okuyanların askerlik işlemleri de ertelenir."
+    ],
+    [
+     "Erteleme, mazeret ve kaçaklara idari para cezası (m. 20–26)",
+     "Lise öğrencileri 22, yükseköğretim öğrencileri 28 yaşını tamamladıkları yılın sonuna kadar ertelenir. Dört yıllık mezunlar istekleri hâlinde iki yıl, yüksek lisans bitirenler bir yıl erteleme alabilir (32 yaş sınırı); doktora ve ihtisasta 35 yaşa kadar erteleme yapılabilir. İki oğlundan biri askerdeyken diğeri anne veya babanın talebiyle ertelenir; TBMM üyelerinin askerliği üyelik bitene kadar ertelenir. Sevk mazeretleri: tutukluluk, istirahat, yakınların ağır hastalığı, 15 gün içinde yakının ölümü veya evlenme, 2 ay içinde çocuğun doğması. Barışta kaçaklara kaçak kalınan gün sayısı kadar idari para cezası verilir; yakalananların günlük cezası kendiliğinden gelenlerin iki katıdır; cezayı askerlik şubesi başkanı verir; tebliğden itibaren bir ayda ödenir. Ceza kesinleştikten sonra fiil tekrarlanırsa suç dosyası Cumhuriyet başsavcılığına gönderilir."
+    ],
+    [
+     "İzin, yurt dışı ve dövizle askerlik (m. 28, 38–44)",
+     "Erbaş ve erlere hizmetin her ayı için bir gün izin verilir; üstün başarılılara üç güne kadar, eşi doğum yapan veya yakını vefat edenlere ilave on gün izin verilir; izinler hizmetten sayılır. Yurt dışında çalışma veya oturma izniyle bulunanların askerliği 35 yaşını tamamladıkları yılın sonuna kadar ertelenebilir. Yurt dışında en az üç yıl fiilen çalışanlar bedelini döviz olarak ödeyip uzaktan eğitim alırsa askerliğini yapmış sayılır. KKTC’de zorunlu askerlik yapanlar askerliğini yapmış sayılır."
+    ]
+   ],
+   "mustKnow": [
+    "Askerlik çağı: 20 yaşa girilen yılın 1 Ocak’ı – 41 yaşa girilen yılın 1 Ocak’ı (m. 3).",
+    "Üç dönem: yoklama, muvazzaflık, yedeklik (m. 5).",
+    "Hizmet: er-erbaş 6 ay, yedek subay-astsubay 12 ay; 6 aydan az olamaz (m. 5).",
+    "Bedelli: 300.000 gösterge × katsayı + 1 ay temel eğitim (m. 9).",
+    "Emniyet Hizmetleri Sınıfında 10 yıl → askerlik yapılmış sayılır (m. 11).",
+    "Öğrenci ertelemesi: lise 22, yükseköğretim 28 yaş (m. 20).",
+    "Yakalanan kaçağın günlük idari para cezası kendiliğinden gelenin 2 katı (m. 24).",
+    "İdari para cezasını askerlik şubesi başkanı verir; 1 ay içinde ödenir (m. 24).",
+    "Her ay için 1 gün izin; eşi doğum/yakın vefatında ilave 10 gün (m. 28).",
+    "Dövizle askerlik: yurt dışında en az 3 yıl fiilî çalışma (m. 39)."
+   ],
+   "haps": [
+    {
+     "f": "20 → 41",
+     "b": "Askerlik çağı 20 yaşa girilen yılın başında başlar, 41 yaşa girilen yılın başında biter.",
+     "hot": true
+    },
+    {
+     "f": "6 ay / 12 ay",
+     "b": "Er ve erbaş 6 ay, yedek subay ve yedek astsubay 12 ay hizmet eder.",
+     "hot": true
+    },
+    {
+     "f": "Polis: 10 yıl",
+     "b": "Emniyet Hizmetleri Sınıfında 10 yıl çalışan askerlik yapmış sayılır; o güne kadar ertelenir.",
+     "hot": true
+    },
+    {
+     "f": "Kaçak türleri",
+     "b": "Yoklama kaçağı: yoklamaya gelmeyen. Saklı: nüfusa yazılmayan. Bakaya: sevke gitmeyen. Geç iltihak: yol süresinden sonra katılan.",
+     "hot": true
+    },
+    {
+     "f": "5 / 10",
+     "b": "Kendiliğinden gelen kaçak günlük 5 TL, yakalanan 10 TL esasıyla cezalandırılır (yeniden değerleme oranıyla güncellenir).",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "7179 sayılı Askeralma Kanunu kimlere uygulanır?",
+     "o": [
+      "Türkiye’de yaşayan herkese",
+      "Türkiye Cumhuriyeti vatandaşı olan her erkeğe",
+      "Yalnız üniversite mezunlarına",
+      "Yalnız 18 yaşından büyük kadın ve erkeklere",
+      "Yalnız gönüllülere"
+     ],
+     "a": 1,
+     "e": "7179 m. 2 ve 4: Kanun Türkiye Cumhuriyeti vatandaşı olan her erkek için uygulanır ve her erkek vatandaş askerlik hizmeti yapmaya mecburdur.",
+     "l": 1,
+     "k": "7179 m. 2, 4"
+    },
+    {
+     "q": "7179 sayılı Kanun’a göre askerlik çağı ne zaman başlar?",
+     "o": [
+      "18 yaşın doldurulduğu gün",
+      "19 yaşına girilen yılın 1 Ocak’ı",
+      "20 yaşına girilen yılın 1 Ocak’ı",
+      "21 yaşın doldurulduğu gün",
+      "Lise mezuniyeti tarihi"
+     ],
+     "a": 2,
+     "e": "7179 m. 3/a: askerlik çağı, nüfus kayıtlarına göre her erkeğin 20 yaşına girdiği yılın ocak ayının birinci gününden başlar ve 41 yaşına girdiği yılın ocak ayının birinci gününde biter.",
+     "l": 1,
+     "k": "7179 m. 3"
+    },
+    {
+     "q": "Askerlik çağı 7179 sayılı Kanun’a göre hangi dönemlerden oluşur?",
+     "o": [
+      "Yoklama, muvazzaflık, yedeklik",
+      "Celp, sevk, terhis",
+      "Eğitim, görev, izin",
+      "Erteleme, muafiyet, terhis",
+      "Barış, seferberlik, savaş"
+     ],
+     "a": 0,
+     "e": "7179 m. 5/1: askerlik çağı yoklama, muvazzaflık ve yedeklik olmak üzere üç döneme ayrılır.",
+     "l": 1,
+     "k": "7179 m. 5"
+    },
+    {
+     "q": "Erbaş ve erler için askerlik hizmet süresi kaç aydır?",
+     "o": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "15"
+     ],
+     "a": 1,
+     "e": "7179 m. 5/2: hizmet süresi erbaş ve erler için 6 ay, yedek subay ve yedek astsubaylar için on iki aydır.",
+     "l": 1,
+     "k": "7179 m. 5"
+    },
+    {
+     "q": "Yedek subay ve yedek astsubaylar için hizmet süresi kaç aydır?",
+     "o": [
+      "6",
+      "9",
+      "12",
+      "18",
+      "24"
+     ],
+     "a": 2,
+     "e": "7179 m. 5/2: yedek subay ve yedek astsubayların hizmet süresi 12 aydır; erbaş ve erler için altı aydır.",
+     "l": 1,
+     "k": "7179 m. 5"
+    },
+    {
+     "q": "Cumhurbaşkanının hizmet sürelerini değiştirme yetkisi hakkında hangisi doğrudur?",
+     "o": [
+      "Süreleri dilediği kadar artırabilir",
+      "Bir katına kadar artırabilir veya yarısına kadar azaltabilir; ancak süre altı aydan az olamaz",
+      "Süreleri değiştiremez, yalnız TBMM değiştirir",
+      "Yalnız savaşta değiştirebilir",
+      "Süreleri üç aya indirebilir"
+     ],
+     "a": 1,
+     "e": "7179 m. 5/2: Cumhurbaşkanı hizmet sürelerini ihtiyaca göre bir katına kadar artırmaya veya yarısına kadar azaltmaya karar verebilir; bu şekilde belirlenen süre altı aydan az olamaz.",
+     "l": 2,
+     "k": "7179 m. 5"
+    },
+    {
+     "q": "Askerlik çağı Cumhurbaşkanınca en fazla ne kadar uzatılabilir veya kısaltılabilir?",
+     "o": [
+      "1 yıl",
+      "2 yıl",
+      "3 yıl",
+      "5 yıl",
+      "10 yıl"
+     ],
+     "a": 3,
+     "e": "7179 m. 5/10: askerlik çağı Cumhurbaşkanınca 5 yıla kadar uzatılabilir veya kısaltılabilir.",
+     "l": 2,
+     "k": "7179 m. 5"
+    },
+    {
+     "q": "Askerlik hizmeti hangi tarihte başlar?",
+     "o": [
+      "Yoklama tarihinde",
+      "Askere ilk sevk sırasında verilen sevk belgesinde yazılı sevk tarihinde",
+      "Birliğe katılınan gün",
+      "Yemin töreni günü",
+      "Askerlik şubesine başvuru günü"
+     ],
+     "a": 1,
+     "e": "7179 m. 5/9: askerlik hizmeti, askere ilk sevk sırasında verilen sevk belgesinde yazılı sevk tarihinde başlar.",
+     "l": 2,
+     "k": "7179 m. 5"
+    },
+    {
+     "q": "7179 sayılı Kanun’a göre “bakaya” kimdir?",
+     "o": [
+      "Yoklamasını yaptırmayan",
+      "20 yaşına girdiği hâlde nüfusa yazılmamış olan",
+      "Sevke tabi olduğu hâlde sevkini yaptırmayan veya sevk edildiği birliğe katılmayan",
+      "Yol süresinden sonra birliğine katılan",
+      "Askerlikten muaf olan"
+     ],
+     "a": 2,
+     "e": "7179 m. 3/d ve 21: bakaya, sevke tabi olduğu hâlde sevkini yaptırmayan ve sevk edildiği birliğe katılmayandır.",
+     "l": 1,
+     "k": "7179 m. 3, 21"
+    },
+    {
+     "q": "20 yaşına girmiş olduğu hâlde ismini nüfus kayıtlarına geçirmemiş kişiye ne ad verilir?",
+     "o": [
+      "Bakaya",
+      "Saklı",
+      "Yoklama kaçağı",
+      "Firari",
+      "Geç iltihak bakayası"
+     ],
+     "a": 1,
+     "e": "7179 m. 3/t: 20 yaşına girmiş oldukları hâlde isimlerini nüfus kayıtlarına geçirmemiş bulunanlara saklı denir.",
+     "l": 1,
+     "k": "7179 m. 3"
+    },
+    {
+     "q": "Tabi olduğu yoklama yılı içinde yoklamasını yaptırmayan yükümlü hangi statüdedir?",
+     "o": [
+      "Yoklama kaçağı",
+      "Saklı",
+      "Bakaya",
+      "Noksan hizmetli",
+      "Geç iltihak bakayası"
+     ],
+     "a": 0,
+     "e": "7179 m. 3/ii ve 21/1-a: tabi olduğu yoklama yılı içinde yoklamasını yaptırmayanlar yoklama kaçağıdır.",
+     "l": 1,
+     "k": "7179 m. 3, 21"
+    },
+    {
+     "q": "Sevkini yaptırdığı hâlde kendisine tanınan yol süresi dışında birliğine katılan kişi hangi statüdedir?",
+     "o": [
+      "Firari",
+      "Saklı",
+      "Geç iltihak bakayası",
+      "Yoklama kaçağı",
+      "Muaf"
+     ],
+     "a": 2,
+     "e": "7179 m. 3/l: sevkini yaptırdığı hâlde kendisine tanınan yol süresi dışında birliğine katılanlar geç iltihak bakayasıdır.",
+     "l": 1,
+     "k": "7179 m. 3"
+    },
+    {
+     "q": "Bedelli askerlikten yararlanan yükümlü, bedeli ödemenin yanında ne kadar süreli temel askerlik eğitimini tamamlamalıdır?",
+     "o": [
+      "1 hafta",
+      "21 gün",
+      "1 ay",
+      "3 ay",
+      "6 ay"
+     ],
+     "a": 2,
+     "e": "7179 m. 9/1: bedel tutarını peşin ödeyen ve 1 aylık temel askerlik eğitimini tamamlayanlar askerlik hizmetini yerine getirmiş sayılır.",
+     "l": 1,
+     "k": "7179 m. 9"
+    },
+    {
+     "q": "Bedelli askerlik tutarı hangi gösterge rakamı esas alınarak hesaplanır?",
+     "o": [
+      "100.000",
+      "150.000",
+      "240.000",
+      "300.000",
+      "500.000"
+     ],
+     "a": 3,
+     "e": "7179 m. 9/1: bedel, 300.000 gösterge rakamının ödemenin yapıldığı gün geçerli memur aylık katsayısı ile çarpımı sonucu bulunur.",
+     "l": 2,
+     "k": "7179 m. 9"
+    },
+    {
+     "q": "Bedelli askerlik için başvuranların sayısı belirlenen sayıdan fazla olursa ne yapılır?",
+     "o": [
+      "Başvuru sırasına göre alınır",
+      "Kura ile seçilir",
+      "Yaşı büyük olanlar seçilir",
+      "Bedel artırılır",
+      "Hepsi kabul edilir"
+     ],
+     "a": 1,
+     "e": "7179 m. 9/2: istekli sayısı belirlenen sayıdan fazla ise bedelli askerlikten yararlanacaklar kura ile seçilir.",
+     "l": 2,
+     "k": "7179 m. 9"
+    },
+    {
+     "q": "Seferberlik ve savaş hâlinde bedelli askerlik hükümleri hakkında hangisi doğrudur?",
+     "o": [
+      "Uygulanmaz",
+      "Bedel iki katına çıkar",
+      "Yalnız yedek subaylara uygulanır",
+      "Süre uzatılarak uygulanır",
+      "Kurasız uygulanır"
+     ],
+     "a": 0,
+     "e": "7179 m. 9/8: seferberlik ve savaş hâlinde bedelli askerlik hükümleri uygulanmaz.",
+     "l": 1,
+     "k": "7179 m. 9"
+    },
+    {
+     "q": "Emniyet Hizmetleri Sınıfı personeli kaç yıllık hizmeti tamamlayınca askerlik hizmetini yerine getirmiş sayılır?",
+     "o": [
+      "5",
+      "8",
+      "10",
+      "12",
+      "15"
+     ],
+     "a": 2,
+     "e": "7179 m. 11/2: Emniyet Hizmetleri Sınıfında 10 yıllık hizmet süresini tamamlayanlar askerlik hizmetini yerine getirmiş sayılır.",
+     "l": 1,
+     "k": "7179 m. 11"
+    },
+    {
+     "q": "Emniyet Hizmetleri Sınıfı personeli için on yıllık süre ne zaman başlar?",
+     "o": [
+      "Polis okulunun giriş sınavını kazandığı gün",
+      "Eğitim kurumundan mezun olarak fiilen göreve başladığı tarihte",
+      "18 yaşını doldurduğu gün",
+      "Askerlik çağına girdiği yıl",
+      "Kadroya atandığı yılın 1 Ocak’ında"
+     ],
+     "a": 1,
+     "e": "7179 m. 11/3: on yıllık süre, polis eğitim ve öğretim kurumlarından mezun olarak fiilen göreve başlanılan tarihte başlar.",
+     "l": 2,
+     "k": "7179 m. 11"
+    },
+    {
+     "q": "Polis memuru olarak yedinci hizmet yılında meslekten ayrılan ve askerlik yapmamış bir kişinin durumu nedir?",
+     "o": [
+      "Askerlik yapmış sayılır",
+      "Askerliği 10 yıl daha ertelenir",
+      "Bu Kanun hükümlerine göre askerlik hizmetini yerine getirir",
+      "Bedelli askerlik yapmak zorundadır",
+      "Askerlikten muaf olur"
+     ],
+     "a": 2,
+     "e": "7179 m. 11/3: on yıllık süreyi tamamlamadan herhangi bir nedenle Emniyet Hizmetleri Sınıfından ayrılan, başka kuruma nakledilen veya meslekten ilişiği kesilen personel bu Kanun hükümlerine göre askerlik hizmetini yerine getirir.",
+     "l": 2,
+     "k": "7179 m. 11"
+    },
+    {
+     "q": "Jandarma ve Sahil Güvenlik Akademisi öğrencilerinin askerlik işlemleri hakkında hangisi doğrudur?",
+     "o": [
+      "Derhâl sevk edilirler",
+      "Askerlik işlemleri ertelenir",
+      "Askerlikten muaftırlar",
+      "Bedelli yapmak zorundadırlar",
+      "Yalnız yaz tatilinde askerlik yaparlar"
+     ],
+     "a": 1,
+     "e": "7179 m. 12/1: Jandarma ve Sahil Güvenlik Akademisinde veya bu teşkilatlar adına öğrenim görenler ile giriş sınavlarını kazananlardan askerlik yapmamış olanların her türlü askerlik işlemleri ertelenir.",
+     "l": 1,
+     "k": "7179 m. 12"
+    },
+    {
+     "q": "Yükseköğretim kurumunda okuyan öğrencilerin askerliği en geç kaç yaşını tamamladıkları yılın sonuna kadar ertelenebilir?",
+     "o": [
+      "22",
+      "25",
+      "28",
+      "30",
+      "32"
+     ],
+     "a": 2,
+     "e": "7179 m. 20/2: lise ve dengi okullarda okuyanlar 22, fakülte, yüksekokul ve meslek yüksekokullarında okuyanlar 28 yaşını tamamladıkları yılın sonuna kadar ertelenir.",
+     "l": 2,
+     "k": "7179 m. 20"
+    },
+    {
+     "q": "Dört yıllık yükseköğretim kurumundan mezun olan yükümlünün askerliği isteği hâlinde ne kadar ertelenebilir?",
+     "o": [
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "3 yıl",
+      "5 yıl"
+     ],
+     "a": 2,
+     "e": "7179 m. 20/3-b: dört yıl ve daha uzun süreli yükseköğretim mezunlarının askerliği istekleri hâlinde 2 yıla, yüksek lisans bitirenlerinki 1 yıla kadar ertelenir; 32 yaş sınırı vardır.",
+     "l": 2,
+     "k": "7179 m. 20"
+    },
+    {
+     "q": "Savaş zamanı hariç, bir annenin iki oğlundan biri askerdeyken diğer oğlunun askerliği hangi durumda ertelenir?",
+     "o": [
+      "Hiçbir durumda ertelenmez",
+      "Anne veya babanın talebi üzerine, askerdeki oğul hizmetini bitirinceye kadar",
+      "Askerlik şubesinin re’sen kararıyla 5 yıl",
+      "Yalnız diğer oğul öğrenciyse",
+      "Diğer oğul bedelli öderse"
+     ],
+     "a": 1,
+     "e": "7179 m. 20/6: bir baba veya ananın iki oğlundan biri askerdeyken diğer oğlunun askerlik işlemleri, baba veya ananın talebi üzerine oğullarından biri muvazzaf askerlik hizmetini bitirinceye kadar ertelenir.",
+     "l": 2,
+     "k": "7179 m. 20"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 7179 sayılı Kanun m. 23’te sayılan sevke ilişkin mazeretlerden biri değildir?",
+     "o": [
+      "Kendisinin tutukluluğu",
+      "Sevkten önceki veya sonraki on beş gün içinde kendisinin evlenmesi",
+      "Sevkten önceki veya sonraki iki ay içinde çocuğunun doğması",
+      "Sevkten önceki on beş gün içinde kardeşinin ölümü",
+      "Yurt dışında tatilde bulunması"
+     ],
+     "a": 4,
+     "e": "7179 m. 23/1: tutukluluk, istirahat gerektiren hastalık, yakınların hayati tehlike içeren hastalığı, 15 gün içinde yakının ölümü veya evlenme ve 2 ay içinde çocuğun doğması sevk mazeretidir; tatil mazeret değildir.",
+     "l": 2,
+     "k": "7179 m. 23"
+    },
+    {
+     "q": "Barışta yoklama kaçağı ve bakayalara uygulanan ilk yaptırım nedir?",
+     "o": [
+      "Hapis cezası",
+      "Kaçak kalınan gün süresi kadar idari para cezası",
+      "Askerlikten muafiyet",
+      "Vatandaşlıktan çıkarma",
+      "Yalnız uyarı"
+     ],
+     "a": 1,
+     "e": "7179 m. 24/1: barışta kabul edilebilir özrü olmayanlar kaçak kaldıkları gün süresi kadar idari para cezası ile cezalandırılır; ceza kesinleştikten sonra fiil tekrarlanırsa suç dosyası Cumhuriyet başsavcılığına gönderilir.",
+     "l": 2,
+     "k": "7179 m. 24"
+    },
+    {
+     "q": "7179 sayılı Kanun m. 24’e göre yakalanan kaçağın günlük idari para cezası, kendiliğinden gelenin günlük cezasının kaç katıdır?",
+     "o": [
+      "Aynıdır",
+      "2 katı",
+      "3 katı",
+      "5 katı",
+      "10 katı"
+     ],
+     "a": 1,
+     "e": "7179 m. 24/1: kendiliğinden gelenler her gün karşılığı 5 TL, yakalananlar her gün karşılığı 10 TL esasıyla cezalandırılır; yani yakalananın cezası 2 katıdır (tutarlar yeniden değerleme oranıyla güncellenir).",
+     "l": 2,
+     "k": "7179 m. 24"
+    },
+    {
+     "q": "Kolluk kuvvetlerince askerlik şubesine getirilen yoklama kaçağına idari para cezası vermeye yetkili makam kimdir?",
+     "o": [
+      "Vali",
+      "Kaymakam",
+      "Getirildiği askerlik şubesi başkanı",
+      "Cumhuriyet savcısı",
+      "Garnizon komutanı"
+     ],
+     "a": 2,
+     "e": "7179 m. 24/3: kolluk kuvvetleri tarafından getirilen yükümlüler için getirildiği askerlik şubesi başkanı idari para cezası vermeye yetkilidir; ceza tebliğden itibaren bir ay içinde ödenir.",
+     "l": 2,
+     "k": "7179 m. 24"
+    },
+    {
+     "q": "Erbaş ve erlere muvazzaflık hizmetinin her ayı için kaç gün izin verilir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "10"
+     ],
+     "a": 0,
+     "e": "7179 m. 28/1: erbaş ve erlere muvazzaflık hizmetinin her ayı için 1 gün izin verilir; eşi doğum yapan veya yakını vefat edenlere ilave on gün izin verilir.",
+     "l": 1,
+     "k": "7179 m. 28"
+    },
+    {
+     "q": "Yurt dışında çalışan bir yükümlünün dövizle askerlikten yararlanabilmesi için yabancı ülkede en az kaç yıl fiilen çalışmış olması gerekir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "7"
+     ],
+     "a": 2,
+     "e": "7179 m. 39/1-a: yurt içinde geçirilen süreler hariç en az 3 yıl süreyle fiilen çalışanlar, bedeli döviz olarak ödeyip uzaktan eğitimi alırsa askerlik hizmetini yerine getirmiş sayılır.",
+     "l": 2,
+     "k": "7179 m. 39"
+    }
+   ]
+  },
+  {
+   "id": "km_uzman_erbas",
+   "title": "Uzman Erbaş Kanunu (3269)",
+   "minutes": 7,
+   "kaynak": "3269 sayılı Uzman Erbaş Kanunu (RG 25.03.1986/19058)",
+   "summary": [
+    [
+     "Amaç, tanımlar ve göreve alınma (m. 1–4)",
+     "Kanun, TSK erbaş kadrolarında devamlılık gerektiren teknik ve kritik görevlerde yetişmiş personel ihtiyacını karşılamak için uzman onbaşı ve uzman çavuşların temini, hizmet şartları, hakları ve astsubaylığa geçirilmelerini düzenler. Uzman onbaşı en az ilköğretim, uzman çavuş en az lise mezunudur (ya da ilköğretim mezunu olup çavuş rütbesiyle askerlik yapmıştır). Kadroları kuvvet komutanlıkları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı hazırlar, MSB veya İçişleri Bakanlığı onaylar. Askerliğini yapan veya terhis olanlar başvuru yılının 1 Ocak’ında 27 yaşını, en az üç yıl görev yapmış sözleşmeli erbaş ve erler 29 yaşını bitirmemiş olmalıdır."
+    ],
+    [
+     "Sözleşme, statü ve görev (m. 5–8/A)",
+     "İlk sözleşme iki yıldan az, beş yıldan fazla olamaz; sonraki sözleşmeler bir ila beş yıl süreyle yaş haddine kadar uzatılabilir; yaş haddini dolduranlar o yılın ağustosunda emekliye sevk edilir. Uzman erbaşlar onbaşı ve çavuş rütbesini taşıyan asker kişi sayılır; er ve emsal rütbedeki erbaşların üstüdür; askerî öğrencilerle astlık-üstlük ilişkileri yoktur; rütbenin geri alınması cezası uygulanmaz. Kadro görevleriyle birlikte İç Hizmet Kanunu’nda erbaşlara ait görevleri de yaparlar. Sicil yılı 2 Mayıs’tan 2 Mayıs’a kadardır; sicil tam notu 100, olumlu sicil için en az yüzde 60 gerekir."
+    ],
+    [
+     "Terfi, tedavi ve izin (m. 9–11)",
+     "Kademe ilerlemesi için kademede en az bir yıl ve olumlu sicil; derece yükselmesi için derecede en az üç yıl ve üçüncü kademede bir yıl gerekir. En az bir yıl başarılı hizmet eden uzman onbaşılar uzman çavuşluğa terfi eder. Hava değişimi ve istirahat toplamı son bir yılda üç ayı geçemez; geçenlerin ilişiği kesilir. Yıllık izin otuz gün (yol hariç), mazeret izni on beş güne kadardır; yakının ölümü ve eşin doğumunda on gün, kendisinin veya çocuğunun evlenmesinde yedi gün, afetlerde yılda otuz güne kadar izin verilir; devredilen izinle toplam altmış günü geçemez."
+    ],
+    [
+     "Sözleşmenin feshi ve astsubaylığa geçiş (m. 12–15)",
+     "İlk beş aylık intibak döneminde uyum sağlayamayan veya ayrılmak isteyenlerin sözleşmesi feshedilir. Görevde başarısız olanların ilişiği kesilir ve yedekte er kaynağına alınır. Yüz kızartıcı suçlar, firar, üste fiilen taarruz gibi suçlardan; taksirli suçlar hariç otuz günden fazla hürriyeti bağlayıcı cezadan mahkûm olanların, son bir yılda otuz gün oda hapsi veya sekiz disiplin cezası alanların, MSB’ce uygun görülmeyen yabancı evlilik yapanların sözleşmesi feshedilir; bir sözleşme yılında mazeretsiz toplam yedi gün göreve gelmeyen kendisinden istifade edilemeyen personel sayılır. İlişiği kesilen tekrar alınmaz. Kendi hesabına yükseköğretim mezunu, dört hizmet yılını tamamlamış ve sekizinci yılı bitirmemiş uzman erbaşlar sınavla astsubay çavuş olabilir; lise mezunları 25 yaş sınırıyla astsubay meslek yüksekokuluna girebilir. Astsubaylığa geçenlerin mecburi hizmeti on beş yıldır."
+    ]
+   ],
+   "mustKnow": [
+    "Uzman onbaşı: en az ilköğretim; uzman çavuş: en az lise (m. 3).",
+    "Başvuru: askerlik yapan/terhisli 27 yaş; sözleşmeli er (3 yıl görev) 29 yaş (m. 4).",
+    "İlk sözleşme 2–5 yıl; sonrakiler 1–5 yıl, yaş haddine kadar (m. 5).",
+    "Er ve emsal erbaşın üstü; askerî öğrencilerle astlık-üstlük yok (m. 6).",
+    "Sicil tam notu 100; olumlu sicil ≥ %60; sicil yılı 2 Mayıs (m. 8/A).",
+    "Hava değişimi + istirahat son 1 yılda 3 ayı geçerse ilişik kesilir (m. 10).",
+    "Yıllık izin 30 gün, mazeret 15 gün; devirle en fazla 60 gün (m. 11).",
+    "İntibak dönemi ilk 5 ay (m. 12).",
+    "Bir sözleşme yılında mazeretsiz 7 gün göreve gelmemek → fesih (m. 12/C).",
+    "Astsubaylığa geçenlerin mecburi hizmeti 15 yıl (m. 15)."
+   ],
+   "haps": [
+    {
+     "f": "27 / 29",
+     "b": "Askerliğini yapan veya terhisli adaylar 27, en az 3 yıl görev yapmış sözleşmeli erler 29 yaşını bitirmemiş olmalı.",
+     "hot": true
+    },
+    {
+     "f": "2–5 yıl",
+     "b": "İlk sözleşme en az 2, en fazla 5 yıl; sonraki sözleşmeler 1–5 yıl.",
+     "hot": true
+    },
+    {
+     "f": "5 ay intibak",
+     "b": "Sözleşmeden sonraki ilk 5 ay intibak dönemidir; uyum sağlayamayanın sözleşmesi feshedilir.",
+     "hot": true
+    },
+    {
+     "f": "Rütbe geri alınmaz",
+     "b": "Uzman erbaşlar hakkında rütbenin geri alınması fer’i cezası uygulanmaz.",
+     "hot": false
+    },
+    {
+     "f": "10 yıl → ruhsat",
+     "b": "En az 10 yıl görev yapıp ayrılan uzman erbaşa silah taşıma ruhsatı verilir.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "3269 sayılı Uzman Erbaş Kanunu’nun amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yedek subay yetiştirmek",
+      "Erbaş kadrolarında devamlılık gerektiren teknik ve kritik görevler için yetişmiş personel temin etmek",
+      "Askerî öğrencilerin eğitimini düzenlemek",
+      "Bedelli askerliği düzenlemek",
+      "Sivil memurların askerî görevlerini düzenlemek"
+     ],
+     "a": 1,
+     "e": "3269 m. 1: Kanun’un amacı TSK’nın erbaş kadrolarında devamlılık arz eden teknik ve kritik görevlerde yetişmiş personel ihtiyacını karşılamak için uzman onbaşı ve uzman çavuşların temini ve hizmet şartlarını düzenlemektir.",
+     "l": 1,
+     "k": "3269 m. 1"
+    },
+    {
+     "q": "Uzman onbaşı olabilmek için en az hangi öğrenim düzeyi aranır?",
+     "o": [
+      "Okur-yazar olmak",
+      "İlköğretim veya dengi okul mezunu olmak",
+      "Lise mezunu olmak",
+      "Ön lisans mezunu olmak",
+      "Lisans mezunu olmak"
+     ],
+     "a": 1,
+     "e": "3269 m. 3/b: uzman onbaşı, en az ilköğretim okulu veya dengi okul mezunu olup muvazzaflık hizmetinden sonra teknik ve kritik görevlerde istihdam edilendir.",
+     "l": 1,
+     "k": "3269 m. 3"
+    },
+    {
+     "q": "3269 sayılı Kanun’a göre “uzman erbaş” kavramı kimleri kapsar?",
+     "o": [
+      "Yalnız uzman çavuşları",
+      "Uzman çavuş ve uzman onbaşıları",
+      "Astsubayları",
+      "Sözleşmeli erleri",
+      "Yedek subayları"
+     ],
+     "a": 1,
+     "e": "3269 m. 3/c: uzman erbaş, bu Kanun hükümlerine göre istihdam edilen uzman çavuş ve uzman onbaşıları ifade eder.",
+     "l": 1,
+     "k": "3269 m. 3"
+    },
+    {
+     "q": "Askerliğini yapmakta olan veya terhis olan bir aday uzman erbaşlığa başvurabilmek için başvuru yılının 1 Ocak’ında kaç yaşını bitirmemiş olmalıdır?",
+     "o": [
+      "22",
+      "25",
+      "27",
+      "29",
+      "32"
+     ],
+     "a": 2,
+     "e": "3269 m. 4/a: muvazzaflık hizmetini yapmakta olan veya terhis olanlar, başvuru yılının ocak ayının ilk günü itibarıyla 27 yaşını bitirmemiş olmalıdır.",
+     "l": 2,
+     "k": "3269 m. 4"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerden uzman erbaşlığa başvuracakların en az kaç yıl görev yapmış olması gerekir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "3269 m. 4/b: sözleşmeli erbaş ve erlerden en az 3 yıl görev yapmış olanlar, 29 yaşını bitirmemiş olmak ve sıralı üç disiplin amirinden olumlu nitelik belgesi almak şartıyla başvurabilir.",
+     "l": 2,
+     "k": "3269 m. 4"
+    },
+    {
+     "q": "Uzman erbaşların ilk sözleşme süresi hakkında hangisi doğrudur?",
+     "o": [
+      "En az 1, en fazla 3 yıl",
+      "En az 2, en fazla 5 yıl",
+      "Tam 4 yıl",
+      "En az 5, en fazla 10 yıl",
+      "Süresiz"
+     ],
+     "a": 1,
+     "e": "3269 m. 5/1: uzman erbaşlar iki yıldan az, beş yıldan fazla olmamak şartıyla sözleşme yaparak göreve başlar; sonraki sözleşmeler bir ila beş yıl süreyle yaş haddine kadar uzatılabilir.",
+     "l": 1,
+     "k": "3269 m. 5"
+    },
+    {
+     "q": "Yaş haddini dolduran uzman erbaşlar hangi ay emekliye sevk edilir?",
+     "o": [
+      "Ocak",
+      "Mayıs",
+      "Haziran",
+      "Ağustos",
+      "Aralık"
+     ],
+     "a": 3,
+     "e": "3269 m. 5/1: uzman erbaşlar yaş haddini doldurdukları yılın ağustos ayı içinde emekliye sevk edilir.",
+     "l": 2,
+     "k": "3269 m. 5"
+    },
+    {
+     "q": "Uzman erbaşların 657 sayılı Kanun’un 92. maddesinden (memurluğa dönüş) yararlanabilmesi için en az kaç hizmet yılını tamamlaması gerekir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "3269 m. 5 son fıkra: uzman erbaşların 657 sayılı Kanun’un 92. maddesinden yararlanabilmeleri için en az 7 hizmet yılını tamamlamaları gerekir.",
+     "l": 3,
+     "k": "3269 m. 5"
+    },
+    {
+     "q": "Uzman erbaşların astlık-üstlük ilişkileri hakkında hangisi doğrudur?",
+     "o": [
+      "Astsubayların üstüdür",
+      "Er ve emsal rütbedeki erbaşların üstüdür; askerî öğrencilerle astlık-üstlük ilişkileri yoktur",
+      "Askerî öğrencilerin üstüdür",
+      "Erlerle eşittir",
+      "Subay adaylarının amiridir"
+     ],
+     "a": 1,
+     "e": "3269 m. 6: uzman erbaşlar onbaşı ve çavuş rütbesini taşıyan asker kişi sayılır, er ve emsal rütbedeki erbaşların üstüdür; askerî öğrenciler ile astlık-üstlük münasebetleri yoktur.",
+     "l": 2,
+     "k": "3269 m. 6"
+    },
+    {
+     "q": "Uzman erbaşlar hakkında hangi fer’i ceza uygulanmaz?",
+     "o": [
+      "Hapis",
+      "Rütbenin geri alınması",
+      "Adli para cezası",
+      "Kamu hizmetinden yasaklanma",
+      "Müsadere"
+     ],
+     "a": 1,
+     "e": "3269 m. 6/1: uzman erbaşlar hakkında rütbenin geri alınması fer’i cezası uygulanmaz.",
+     "l": 2,
+     "k": "3269 m. 6"
+    },
+    {
+     "q": "Uzman erbaşların görevleri hakkında hangisi doğrudur?",
+     "o": [
+      "Yalnız kadro görevlerini yaparlar",
+      "Kadro görevleriyle birlikte İç Hizmet Kanunu’nda erbaşlar için belirtilen görevleri de yaparlar",
+      "Yalnız eğitim verirler",
+      "Subay görevlerini yaparlar",
+      "Nöbet tutmazlar"
+     ],
+     "a": 1,
+     "e": "3269 m. 7: uzman erbaşlar istihdam edildikleri kadro görevleri ile beraber TSK İç Hizmet Kanunu’nda erbaşlar için belirtilen görevleri de yaparlar.",
+     "l": 1,
+     "k": "3269 m. 7"
+    },
+    {
+     "q": "Uzman erbaşların sicil yılı hangi tarihte başlar?",
+     "o": [
+      "1 Ocak",
+      "2 Mayıs",
+      "30 Ağustos",
+      "1 Eylül",
+      "31 Aralık"
+     ],
+     "a": 1,
+     "e": "3269 m. 8/A: uzman erbaşlar hakkında sicil yılı ilgili yılın 2 Mayıs tarihinden başlayıp bir sonraki yılın 2 Mayıs tarihine kadar olan süreyi kapsar.",
+     "l": 2,
+     "k": "3269 m. 8/A"
+    },
+    {
+     "q": "Uzman erbaşlarda sicilin olumlu sayılabilmesi için sicil notu, sicil tam notunun en az yüzde kaçı olmalıdır?",
+     "o": [
+      "50",
+      "60",
+      "70",
+      "80",
+      "90"
+     ],
+     "a": 1,
+     "e": "3269 m. 8/A: sicil tam notu 100’dür; sicilin olumlu olması için sicil notunun tam notun yüzde 60 ve daha yukarısı olması gerekir.",
+     "l": 2,
+     "k": "3269 m. 8/A"
+    },
+    {
+     "q": "Uzman erbaşın derece yükselmesi yapabilmesi için derecesi içinde en az kaç yıl çalışmış olması gerekir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "3269 m. 9/b: derece yükselmesi için derecesi içinde en az 3 yıl ve bu derecenin üçüncü kademesinde bir yıl çalışmış olmak, her kademede olumlu sicil almak gerekir.",
+     "l": 2,
+     "k": "3269 m. 9"
+    },
+    {
+     "q": "Uzman onbaşıların uzman çavuşluğa terfi edebilmesi için en az ne kadar hizmet etmesi gerekir?",
+     "o": [
+      "6 ay",
+      "1 yıl",
+      "2 yıl",
+      "3 yıl",
+      "5 yıl"
+     ],
+     "a": 1,
+     "e": "3269 m. 9: en az bir yıl hizmet ettikten sonra görevde başarılı olan uzman onbaşılar yönetmelikteki esaslara göre uzman çavuşluğa terfi ettirilir.",
+     "l": 2,
+     "k": "3269 m. 9"
+    },
+    {
+     "q": "Uzman erbaşların hava değişimi ve istirahat süreleri toplamı, son bir yıl içinde en fazla ne kadar olabilir?",
+     "o": [
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay",
+      "1 yıl"
+     ],
+     "a": 2,
+     "e": "3269 m. 10/1: hava değişimi ve istirahat süresinin toplamı, tedavi süresi hariç, son bir yıl içinde üç ayı geçemez; geçenlerin TSK ile ilişikleri kesilir.",
+     "l": 2,
+     "k": "3269 m. 10"
+    },
+    {
+     "q": "Uzman erbaşların barışta yıllık planlı izin süresi kaç gündür?",
+     "o": [
+      "15",
+      "20",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "3269 m. 11/1: uzman erbaşların barışta her yıl 30 gün yıllık planlı izin hakları vardır; yol süresi bu müddete dâhil değildir.",
+     "l": 1,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Uzman erbaşa, kendisinin veya çocuğunun evlenmesi hâlinde isteği üzerine kaç güne kadar mazeret izni verilir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "3269 m. 11/1-a: kendisinin veya çocuğunun evlenmesi hâlinde isteği üzerine 7 güne kadar, eşinin doğum yapması veya yakınlarının ölümünde on güne kadar mazeret izni verilir.",
+     "l": 1,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Yangın, deprem, su baskını gibi olağanüstü mazeretlerde uzman erbaşa bir yıl içinde kaç güne kadar mazeret izni verilebilir?",
+     "o": [
+      "7",
+      "10",
+      "15",
+      "30",
+      "60"
+     ],
+     "a": 3,
+     "e": "3269 m. 11/1-c: yangın, deprem, su baskını gibi olağanüstü bir mazeret nedeniyle bir yıl içinde 30 güne kadar mazeret izni verilebilir; mazeret izinleri yıllık izne mahsup edilmez.",
+     "l": 2,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Hizmet gereği kullanılamayan yıllık izinler ertelendiğinde toplam izin en fazla kaç günü geçemez?",
+     "o": [
+      "30",
+      "45",
+      "60",
+      "90",
+      "120"
+     ],
+     "a": 2,
+     "e": "3269 m. 11: hizmet gereği zorunlu nedenlerle kullanılamayan izinler ertesi yıla ertelenebilir; bu müddet hiçbir surette toplam 60 günü geçemez.",
+     "l": 2,
+     "k": "3269 m. 11"
+    },
+    {
+     "q": "Uzman erbaşlarda sözleşmenin imzalanmasından sonraki intibak dönemi ne kadardır?",
+     "o": [
+      "1 ay",
+      "3 ay",
+      "5 ay",
+      "6 ay",
+      "1 yıl"
+     ],
+     "a": 2,
+     "e": "3269 m. 12/1: sözleşmenin imzalanmasından sonra ilk 5 aylık intibak dönemi içinde göreve intibak edemeyenler ile ayrılmak isteyenlerin sözleşmeleri feshedilir.",
+     "l": 1,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "İntibak dönemindeki bir uzman erbaş, en az iki disiplin amirinden toplam kaç disiplin cezası alırsa intibak edememiş sayılır?",
+     "o": [
+      "2",
+      "3",
+      "5",
+      "8",
+      "10"
+     ],
+     "a": 1,
+     "e": "3269 m. 12/A-b: ilk beş aylık intibak döneminde en az iki disiplin amirinden toplam 3 veya daha fazla disiplin cezası alanlar intibak edememiş sayılır.",
+     "l": 3,
+     "k": "3269 m. 12/A"
+    },
+    {
+     "q": "Görevde başarısız olduğu için TSK ile ilişiği kesilen uzman erbaşların durumu nedir?",
+     "o": [
+      "Astsubay olurlar",
+      "Yedekte er kaynağına alınırlar",
+      "Askerlikten muaf olurlar",
+      "Bedelli öderler",
+      "Sivil memur olurlar"
+     ],
+     "a": 1,
+     "e": "3269 m. 12/2: görevde başarısız olan veya kendilerinden istifade edilemeyeceği anlaşılan uzman erbaşların ilişikleri kesilir; bunlar yedekte er kaynağına alınır.",
+     "l": 2,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "Taksirli suçlar hariç olmak üzere kaç günden daha fazla süreli hürriyeti bağlayıcı cezaya mahkûm olan uzman erbaşın sözleşmesi feshedilir?",
+     "o": [
+      "7",
+      "15",
+      "30",
+      "60",
+      "90"
+     ],
+     "a": 2,
+     "e": "3269 m. 12/4-c: taksirli suçlar hariç olmak üzere diğer suçlardan 30 günden daha fazla süreli hürriyeti bağlayıcı bir cezaya mahkûm olanların sözleşmeleri feshedilir.",
+     "l": 2,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "Bir sözleşme yılı içinde mazeretsiz olarak toplam kaç gün ve daha uzun süre göreve gelmeyen uzman erbaş “kendisinden istifade edilemeyen” personel sayılır?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "3269 m. 12/C-e: mazeretsiz olarak bir sözleşme yılı içinde toplam 7 gün ve daha uzun süre göreve gelmeyenler kendisinden istifade edilemeyen personel sayılır ve sözleşmeleri feshedilir.",
+     "l": 2,
+     "k": "3269 m. 12/C"
+    },
+    {
+     "q": "Sözleşmesi feshedilerek TSK ile ilişiği kesilen bir uzman erbaş hakkında hangisi doğrudur?",
+     "o": [
+      "Bir yıl sonra yeniden başvurabilir",
+      "Her ne sebeple olursa olsun tekrar TSK’ya alınmaz",
+      "Yalnız jandarmaya başvurabilir",
+      "Af ile göreve döner",
+      "Astsubay olarak alınabilir"
+     ],
+     "a": 1,
+     "e": "3269 m. 12 son fıkra: her ne sebeple olursa olsun sözleşmesi feshedilerek TSK ile ilişiği kesilen uzman erbaşlar tekrar TSK’ya alınmaz.",
+     "l": 2,
+     "k": "3269 m. 12"
+    },
+    {
+     "q": "Uzman erbaşların zati tabanca taşımaları hakkında hangisi doğrudur?",
+     "o": [
+      "Hiçbir şekilde taşıyamazlar",
+      "İlk sözleşmelerinden sonra bedeli karşılığında edinip görevli olmadıkları zaman da göze görünmeyecek şekilde taşıyabilirler",
+      "Yalnız görevdeyken taşıyabilirler",
+      "Yalnız emekli olunca taşıyabilirler",
+      "Ancak astsubay olunca taşıyabilirler"
+     ],
+     "a": 1,
+     "e": "3269 m. 13: uzman erbaşlar ilk sözleşmelerini müteakip bedeli karşılığında zati tabanca edinebilir ve görevli olmadıkları zamanlarda da resmî veya sivil elbiseyle göze görünmeyecek şekilde taşıyabilir.",
+     "l": 2,
+     "k": "3269 m. 13"
+    },
+    {
+     "q": "Kendi hesabına yükseköğretim mezunu uzman erbaşlar sınavla doğrudan astsubay çavuşluğa geçebilmek için başvuru tarihinde hangi hizmet şartını taşımalıdır?",
+     "o": [
+      "En az 1 hizmet yılını tamamlamış olmak",
+      "4. hizmet yılını tamamlamış, 8. hizmet yılını bitirmemiş olmak",
+      "10 hizmet yılını tamamlamış olmak",
+      "15 hizmet yılını tamamlamış olmak",
+      "Hizmet şartı aranmaz"
+     ],
+     "a": 1,
+     "e": "3269 m. 15/a-3: başvuru tarihinde 4. hizmet yılını tamamlamış, 8. hizmet yılını bitirmemiş olmak gerekir; ayrıca sicil ortalamasının yüzde 90 ve üzeri olması aranır.",
+     "l": 3,
+     "k": "3269 m. 15"
+    },
+    {
+     "q": "Lise mezunu uzman erbaşların astsubay meslek yüksekokulu giriş sınavına başvurabilmesi için başvuru yılının 1 Ocak’ında kaç yaşını bitirmemiş olması gerekir?",
+     "o": [
+      "22",
+      "25",
+      "27",
+      "29",
+      "30"
+     ],
+     "a": 1,
+     "e": "3269 m. 15/b-4: astsubay meslek yüksekokulu giriş sınavına başvurulan yılın ocak ayının ilk günü itibarıyla 25 yaşını bitirmemiş olmak gerekir; ayrıca en az bir yıl uzman erbaş olarak hizmet şartı aranır.",
+     "l": 3,
+     "k": "3269 m. 15"
+    },
+    {
+     "q": "Uzman erbaşlıktan astsubaylığa geçirilenlerin mecburi hizmet süresi kaç yıldır?",
+     "o": [
+      "5",
+      "8",
+      "10",
+      "15",
+      "20"
+     ],
+     "a": 3,
+     "e": "3269 m. 15/4: astsubaylığa geçirilenlerin mecburi hizmet süresi ilk sözleşmelerinin onaylandığı tarihten itibaren 15 yıldır; uzman erbaşlıkta geçen süreler rütbe bekleme süresinden sayılmaz.",
+     "l": 2,
+     "k": "3269 m. 15"
+    }
+   ]
+  },
+  {
+   "id": "km_sozlesmeli_er",
+   "title": "Sözleşmeli Erbaş ve Er Kanunu (6191)",
+   "minutes": 7,
+   "kaynak": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu (RG 22.03.2011/27882)",
+   "summary": [
+    [
+     "Amaç, tanımlar ve kaynak (m. 1–3)",
+     "Kanun, MSB veya İçişleri Bakanlığınca gerekli görülen erbaş ve er kadrolarında kritik görevler için sözleşmeli erbaş ve erlerin temini, yetiştirilmesi, hizmet şartları, hakları, ayrılmaları ve uzman erbaşlığa geçirilmelerini düzenler; TSK, Jandarma ve Sahil Güvenlikte uygulanır. Ön sözleşme askerî eğitime alınmayı, sözleşme ise eğitimi başaranlarla yapılan hizmet yükümlülüğünü kapsar. Kaynak: askerliğini yapmış, en az ilköğretim mezunu ve 25 yaşını bitirmemiş olanlar ile askerliğini yapmamış, en az ortaöğretim mezunu, 20 yaşından gün almış ve 25 yaşını bitirmemiş olanlar. Askerî okullardan ve TSK’dan ilişiği kesilenler alınmaz. Taksirli suçlar hariç bir ay veya daha fazla hapis cezası alanlar sözleşmeli er olamaz."
+    ],
+    [
+     "Sözleşme süresi, statü ve terfi (m. 4–5)",
+     "Askerî eğitimi başaranlarla en az üç, en fazla dört yıllık ilk sözleşme yapılır; sonraki sözleşmeler bir ila üç yıl süreyle toplam yedi yıllık hizmet sonuna kadar uzatılabilir. Seferberlik, savaş veya terörle mücadele zorunluluğunda sözleşmeler Genelkurmay Başkanının onayıyla uzatılabilir. Sözleşmeli erbaş ve erler asker kişidir; sözleşmeli erbaşlar emsal rütbedeki yükümlü erbaşların üstü, uzman erbaşların astıdır; rütbenin geri alınması uygulanmaz. Sözleşmeli erlikte en az iki yıl tamamlayan sözleşmeli onbaşılığa, onbaşılıkta en az iki yıl tamamlayan sözleşmeli çavuşluğa geçirilir. Sözleşme bitiminden en az üç ay önce yenileme bildirimi yapılmazsa sözleşme kendiliğinden sona erer; tek taraflı fesih yapılamaz."
+    ],
+    [
+     "Sözleşmenin feshi (m. 6–6/B)",
+     "Ön sözleşme; eğitimde başarısızlık veya disiplinsizlik, sağlık kurulu kararı, şartların kaybı, askerî eğitimin üçte birine katılmama ve olumsuz güvenlik soruşturması hâllerinde feshedilir. Sözleşme; disiplinsizlik ve ahlaki durum, görevde başarısızlık veya kendisinden istifade edilememe, son bir yılda otuz gün oda hapsi ya da sekiz disiplin cezası, yasa dışı siyasi ve bölücü faaliyet, uygun görülmeyen yabancı evlilik, doksan günden fazla tutukluluk, olumsuz güvenlik soruşturması ve terör örgütleriyle irtibat hâllerinde feshedilir. Hava değişimi ve istirahat toplamı son bir yılda üç ayı geçerse sözleşme feshedilir. Bir sözleşme yılında mazeretsiz toplam yedi gün göreve gelmeyen kendisinden istifade edilemeyen personeldir."
+    ],
+    [
+     "Haklar, izinler ve kamu istihdamı (m. 7–8, Ek m. 1)",
+     "Sözleşmeli erbaş ve erler ön sözleşmeyle birlikte 5510 sayılı Kanun’un 4/1-c bendi kapsamında sigortalı sayılır. Adaylara birinci yıl ücretinin üçte ikisi ödenir. Ücret 15.330 gösterge rakamı üzerinden hesaplanır; komando birliklerinde yüzde sekiz artırılır. Yıllık izin otuz gün (yol hariç), mazeret izni on beş güne kadardır; yakının ölümü ve eşin doğumunda on gün, kendisinin evlenmesinde yedi gün, afette yılda otuz güne kadar izin verilir. Silahları kadro silahıdır; kışlada iskân edilirler, mesai sonrası izinle ayrılabilirler. En az yedi hizmet yılını doldurarak ayrılan ve 41 yaşını doldurmamış olanlar için kamu kurumlarının infaz koruma memuru, bekçi, orman muhafaza memuru gibi kadrolarında kontenjanın yüzde onu ayrılır."
+    ]
+   ],
+   "mustKnow": [
+    "Kaynak: askerliğini yapmış (ilköğretim, 25 yaş) veya yapmamış (ortaöğretim, 20–25 yaş) (m. 3).",
+    "İlk sözleşme en az 3, en fazla 4 yıl; sonrakiler 1–3 yıl; toplam 7 yıl (m. 4).",
+    "Sözleşmeli erbaş: yükümlü erbaşın üstü, uzman erbaşın astı (m. 4).",
+    "Er → onbaşı → çavuş: her rütbede en az 2 yıl (m. 5).",
+    "Yenileme bildirimi sözleşme bitiminden en az 3 ay önce (m. 5).",
+    "Ön sözleşme: askerî eğitimin üçte birine katılmayan → fesih (m. 6).",
+    "Hava değişimi + istirahat son 1 yılda 3 ayı geçerse fesih (m. 6/8).",
+    "Adaylara birinci yıl ücretinin üçte ikisi ödenir (m. 7).",
+    "Yıllık izin 30 gün; evlenme 7 gün; ölüm ve eşin doğumu 10 gün (m. 8).",
+    "7 yıl hizmet + 41 yaş: kamu kadrolarında %10 kontenjan (Ek m. 1)."
+   ],
+   "haps": [
+    {
+     "f": "3–4 / 1–3 / 7",
+     "b": "İlk sözleşme 3–4 yıl, sonrakiler 1–3 yıl, toplam hizmet en fazla 7 yıl.",
+     "hot": true
+    },
+    {
+     "f": "2 + 2",
+     "b": "Sözleşmeli erlikte 2 yıl → onbaşı; onbaşılıkta 2 yıl → çavuş.",
+     "hot": true
+    },
+    {
+     "f": "Üstü – astı",
+     "b": "Sözleşmeli erbaş, yükümlü erbaşın üstü; uzman erbaşın astıdır.",
+     "hot": true
+    },
+    {
+     "f": "3 ay önce",
+     "b": "Sözleşme bitiminden en az 3 ay önce yazılı yenileme bildirimi yapılmazsa sözleşme kendiliğinden sona erer.",
+     "hot": false
+    },
+    {
+     "f": "%10 kontenjan",
+     "b": "7 yıl çalışıp ayrılanlara bekçi, infaz koruma gibi kadrolarda alımların yüzde onu ayrılır.",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "6191 sayılı Kanun aşağıdaki kurumlardan hangisinde uygulanmaz?",
+     "o": [
+      "Kara Kuvvetleri Komutanlığı",
+      "Jandarma Genel Komutanlığı",
+      "Sahil Güvenlik Komutanlığı",
+      "Deniz Kuvvetleri Komutanlığı",
+      "Emniyet Genel Müdürlüğü"
+     ],
+     "a": 4,
+     "e": "6191 m. 1–2: Kanun, MSB veya İçişleri Bakanlığınca gerekli görülen erbaş ve er kadrolarında, TSK (Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı dâhil) birlik ve kurumlarında istihdam edilecek sözleşmeli erbaş ve erleri kapsar; Emniyet Genel Müdürlüğü kapsam dışındadır.",
+     "l": 1,
+     "k": "6191 m. 1–2"
+    },
+    {
+     "q": "6191 sayılı Kanun’a göre “ön sözleşme” neyi kapsar?",
+     "o": [
+      "Emeklilik dönemini",
+      "Askerî eğitimin başlangıcından sözleşme yapılıncaya kadar geçen süreyi",
+      "Yedeklik dönemini",
+      "Sözleşmenin yenilenme dönemini",
+      "Uzman erbaşlığa geçiş sürecini"
+     ],
+     "a": 1,
+     "e": "6191 m. 2/b: ön sözleşme, sözleşmeli er adaylarının askerî eğitime alınmaları konusunda yapılan ve askerî eğitim başlangıcından sözleşme yapılıncaya kadar geçecek süreyi kapsayan sözleşmedir.",
+     "l": 1,
+     "k": "6191 m. 2"
+    },
+    {
+     "q": "Askerlik hizmetini erbaş ve er olarak tamamlamış adayların sözleşmeli erliğe başvurabilmesi için en az hangi öğrenim düzeyi aranır?",
+     "o": [
+      "Okur-yazarlık",
+      "İlköğretim",
+      "Ortaöğretim",
+      "Ön lisans",
+      "Lisans"
+     ],
+     "a": 1,
+     "e": "6191 m. 3/1-a: en az ilköğretim veya dengi okul mezunu olup askerlik hizmetini erbaş ve er olarak tamamlamış ve başvuru yılının 1 Ocak’ında 25 yaşını bitirmemiş olanlar kaynak teşkil eder.",
+     "l": 2,
+     "k": "6191 m. 3"
+    },
+    {
+     "q": "Askerlik hizmetine başlamamış bir adayın sözleşmeli erliğe başvurabilmesi için yaş şartı nedir?",
+     "o": [
+      "18–22 yaş",
+      "20 yaşından gün almış ve 25 yaşını bitirmemiş olmak",
+      "25–30 yaş",
+      "27 yaşını bitirmemiş olmak",
+      "Yaş şartı yoktur"
+     ],
+     "a": 1,
+     "e": "6191 m. 3/1-b: en az ortaöğretim mezunu olup askerliğe başlamamış veya tamamlamamış olanlardan, başvuru yılının 1 Ocak’ında 20 yaşından gün almış ve 25 yaşını bitirmemiş olanlar başvurabilir.",
+     "l": 2,
+     "k": "6191 m. 3"
+    },
+    {
+     "q": "Askerî okullardan ilişiği kesilmiş bir kişinin sözleşmeli erliğe başvurusu hakkında hangisi doğrudur?",
+     "o": [
+      "Öncelikli alınır",
+      "Her ne sebeple olursa olsun sözleşmeli er olarak alınmaz",
+      "Bir yıl bekledikten sonra alınır",
+      "Sınavsız alınır",
+      "Yalnız jandarmaya alınır"
+     ],
+     "a": 1,
+     "e": "6191 m. 3/2: askerî okullardan ve TSK’dan her ne sebeple olursa olsun ilişikleri kesilen personel sözleşmeli er olarak alınmaz.",
+     "l": 1,
+     "k": "6191 m. 3"
+    },
+    {
+     "q": "Taksirli suçlar hariç olmak üzere bir suçtan en az ne kadar hapis cezası alanlar sözleşmeli er olamaz?",
+     "o": [
+      "1 gün",
+      "1 ay",
+      "6 ay",
+      "1 yıl",
+      "2 yıl"
+     ],
+     "a": 1,
+     "e": "6191 m. 3/3-e: taksirli suçlar hariç olmak üzere bir suçtan bir ay veya daha fazla hapis cezası ile mahkûm olmamak şartı aranır.",
+     "l": 2,
+     "k": "6191 m. 3"
+    },
+    {
+     "q": "Askerî eğitimi başarıyla tamamlayan sözleşmeli er adaylarıyla yapılan ilk sözleşmenin süresi nedir?",
+     "o": [
+      "En az 1, en fazla 2 yıl",
+      "En az 2, en fazla 5 yıl",
+      "En az 3, en fazla 4 yıl",
+      "Tam 5 yıl",
+      "Süresiz"
+     ],
+     "a": 2,
+     "e": "6191 m. 4/1: askerî eğitimi başarıyla tamamlayanlarla dört yıldan fazla olmamak kaydıyla en az üç yıllık sözleşme yapılır.",
+     "l": 1,
+     "k": "6191 m. 4"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerin müteakip sözleşmeleri en fazla hangi süreye kadar uzatılabilir?",
+     "o": [
+      "5 yıllık hizmet süresi",
+      "7 yıllık hizmet süresi",
+      "10 yıllık hizmet süresi",
+      "15 yıllık hizmet süresi",
+      "Yaş haddine kadar"
+     ],
+     "a": 1,
+     "e": "6191 m. 4/1: müteakip sözleşmeler bir yıldan az, üç yıldan fazla olmamak şartıyla azami yedi yıllık hizmet süresi sonuna kadar uzatılabilir.",
+     "l": 2,
+     "k": "6191 m. 4"
+    },
+    {
+     "q": "Seferberlik, savaş veya terörle mücadele zorunluluğunda sözleşmeli erlerin sözleşmeleri kimin onayıyla uzatılabilir?",
+     "o": [
+      "Cumhurbaşkanı",
+      "Genelkurmay Başkanı",
+      "Vali",
+      "İçişleri Bakanı",
+      "Tugay komutanı"
+     ],
+     "a": 1,
+     "e": "6191 m. 4/2: bu hâllerde sözleşme süreleri talebe ve yaş haddine bakılmaksızın kuvvet komutanı, Jandarma Genel Komutanı veya Sahil Güvenlik Komutanının istemiyle, durum devam ettikçe Genelkurmay Başkanının onayıyla uzatılabilir.",
+     "l": 2,
+     "k": "6191 m. 4"
+    },
+    {
+     "q": "Sözleşmeli erbaşların astlık-üstlük ilişkisi hakkında hangisi doğrudur?",
+     "o": [
+      "Uzman erbaşların üstüdür",
+      "Muvazzaflık hizmetindeki emsal rütbeli erbaşların üstü, emsal rütbeli uzman erbaşların astıdır",
+      "Astsubayların üstüdür",
+      "Tüm erbaşlarla eşittir",
+      "Askerî öğrencilerin amiridir"
+     ],
+     "a": 1,
+     "e": "6191 m. 4/3: sözleşmeli erbaş ve erler asker kişi sayılır; sözleşmeli erbaşlar muvazzaflık hizmetindeki emsal rütbeli erbaşların üstü, emsal rütbeli uzman erbaşların astıdır.",
+     "l": 2,
+     "k": "6191 m. 4"
+    },
+    {
+     "q": "Sözleşmeli erbaşlar hakkında hangi fer’i ceza uygulanmaz?",
+     "o": [
+      "Hapis",
+      "Rütbenin geri alınması",
+      "Adli para cezası",
+      "Müsadere",
+      "Kamu hizmetinden yasaklanma"
+     ],
+     "a": 1,
+     "e": "6191 m. 4/3: sözleşmeli erbaşlar hakkında rütbenin geri alınması fer’i cezası uygulanmaz.",
+     "l": 2,
+     "k": "6191 m. 4"
+    },
+    {
+     "q": "Sözleşmeli erlikte en az kaç yılını tamamlayanlar sözleşmeli onbaşılığa geçirilebilir?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "e": "6191 m. 5/1: sözleşmeli erlikte en az 2 yılını tamamlayanlar kadro ve liyakat uygunsa sözleşmeli onbaşılığa; onbaşılıkta en az iki yılını tamamlayanlar sözleşmeli çavuşluğa geçirilir.",
+     "l": 1,
+     "k": "6191 m. 5"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erler sözleşmeyi yenileyeceklerine dair yazılı bildirimi sözleşme bitiminden en az ne kadar önce yapmalıdır?",
+     "o": [
+      "15 gün",
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay"
+     ],
+     "a": 3,
+     "e": "6191 m. 5/2: her sözleşme süresinin sona erme tarihinden en az üç ay önce yenileme bildirimi yapılmazsa sözleşme kendiliğinden sona erer.",
+     "l": 2,
+     "k": "6191 m. 5"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerin sözleşmelerini tek taraflı feshetmeleri hakkında hangisi doğrudur?",
+     "o": [
+      "Her zaman feshedebilirler",
+      "Sözleşme süreleri sona ermeden tek taraflı olarak feshedemezler",
+      "Bir ay önceden bildirerek feshedebilirler",
+      "Yalnız ilk yıl feshedebilirler",
+      "Vali onayıyla feshedebilirler"
+     ],
+     "a": 1,
+     "e": "6191 m. 5/3: sözleşmeli erbaş ve erler sözleşme süreleri sona ermeden sözleşmelerini tek taraflı olarak feshedemez; ilk sözleşmeden sonraki sözleşmelerde uygun görülen talepler üzerine idarece fesih yapılabilir.",
+     "l": 2,
+     "k": "6191 m. 5"
+    },
+    {
+     "q": "Sözleşmeli er adayının ön sözleşmesi, askerî eğitimin ne kadarına katılmaması hâlinde feshedilir?",
+     "o": [
+      "Dörtte biri",
+      "Üçte biri",
+      "Yarısı",
+      "Tamamı",
+      "Onda biri"
+     ],
+     "a": 1,
+     "e": "6191 m. 6/1-ç: askerî eğitimin üçte birine katılmayan sözleşmeli er adayının ön sözleşmesi feshedilir; görev nedeniyle kaza veya saldırı sonucu katılamayanlar bir kez sonraki eğitime planlanır.",
+     "l": 2,
+     "k": "6191 m. 6"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve er hakkında son bir yıl içinde toplam kaç gün oda hapsi veya hizmet yerini terk etmeme cezası verilmişse sözleşmesi feshedilir?",
+     "o": [
+      "10",
+      "15",
+      "20",
+      "30",
+      "60"
+     ],
+     "a": 3,
+     "e": "6191 m. 6/4-c: kararın kesinleştiği tarihten geriye doğru son bir yıl içinde toplamda 30 gün ve daha fazla oda hapsi veya hizmet yerini terk etmeme cezasına mahkûm olanların sözleşmesi feshedilir.",
+     "l": 2,
+     "k": "6191 m. 6"
+    },
+    {
+     "q": "Son bir yıl içinde en az iki disiplin amirinden toplam kaç defa disiplin cezası alan sözleşmeli erin sözleşmesi feshedilir?",
+     "o": [
+      "3",
+      "5",
+      "8",
+      "10",
+      "12"
+     ],
+     "a": 2,
+     "e": "6191 m. 6/4-c: en son aldığı disiplin cezasından geriye doğru son bir yıl içinde en az iki disiplin amirinden toplam 8 defa veya daha fazla disiplin cezası alanların sözleşmesi feshedilir.",
+     "l": 2,
+     "k": "6191 m. 6"
+    },
+    {
+     "q": "Herhangi bir suç sebebiyle kaç günden fazla tutuklu kalan sözleşmeli erbaş ve erin sözleşmesi feshedilir?",
+     "o": [
+      "15",
+      "30",
+      "60",
+      "90",
+      "180"
+     ],
+     "a": 3,
+     "e": "6191 m. 6/4-ğ: herhangi bir suç sebebiyle 90 günden fazla tutuklu kalanların sözleşmesi feshedilir.",
+     "l": 2,
+     "k": "6191 m. 6"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerin hava değişimi ve istirahat süreleri toplamı, son bir yıl içinde ne kadarı geçerse sözleşmeleri feshedilir?",
+     "o": [
+      "1 ay",
+      "2 ay",
+      "3 ay",
+      "6 ay",
+      "1 yıl"
+     ],
+     "a": 2,
+     "e": "6191 m. 6/8: görev kaynaklı yaralanma ve uzun süreli tedavi gerektiren hastalıklar hariç, hava değişimi ve istirahat toplamı son bir yıl içinde üç ayı geçenlerin sözleşmeleri feshedilir.",
+     "l": 2,
+     "k": "6191 m. 6"
+    },
+    {
+     "q": "Askerlik hizmetini tamamlamış olup sözleşmesi feshedilerek ilişiği kesilen sözleşmeli erlerin durumu nedir?",
+     "o": [
+      "Askerlikten muaf olur",
+      "Yedekte erbaş ve er kaynağına alınır",
+      "Uzman erbaş olur",
+      "Yeniden askerlik yapar",
+      "Bedelli öder"
+     ],
+     "a": 1,
+     "e": "6191 m. 6/5: askerlik hizmetini tamamlayanlar ile tamamlamış sayılanlardan sözleşmesi feshedilerek ilişiği kesilenler yedekte erbaş ve er kaynağına alınır.",
+     "l": 2,
+     "k": "6191 m. 6"
+    },
+    {
+     "q": "Bir sözleşme yılı içinde mazeretsiz olarak toplam kaç gün ve daha uzun süre göreve gelmeyen sözleşmeli er “kendisinden istifade edilemeyen” personel sayılır?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "6191 m. 6/B-e: mazeretsiz olarak bir sözleşme yılı içinde toplam 7 gün ve daha uzun süre göreve gelmeyenler kendisinden istifade edilemeyen personel sayılır ve sözleşmeleri feshedilir.",
+     "l": 2,
+     "k": "6191 m. 6/B"
+    },
+    {
+     "q": "Sözleşmeli er adaylarına ön sözleşme döneminde ne kadar aylık ücret ödenir?",
+     "o": [
+      "Sözleşmeli erlerin birinci yıl ücretinin tamamı",
+      "Sözleşmeli erlerin birinci yıl ücretinin üçte ikisi",
+      "Asgari ücretin yarısı",
+      "Harçlık dışında ödeme yapılmaz",
+      "Uzman çavuş aylığı"
+     ],
+     "a": 1,
+     "e": "6191 m. 7/2: sözleşmeli er adaylarına sözleşmeli erlerin birinci hizmet yılı için öngörülen ücretin üçte ikisi oranında aylık ücret ödenir; ödemeler her ayın başında peşin yapılır.",
+     "l": 2,
+     "k": "6191 m. 7"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerin sosyal güvenlik durumu nedir?",
+     "o": [
+      "Sigortasızdırlar",
+      "Ön sözleşmeyle birlikte 5510 sayılı Kanun’un 4/1-c bendi kapsamında sigortalı sayılırlar",
+      "Yalnız sözleşmeden sonra 4/1-a kapsamında sigortalıdır",
+      "Özel sigorta yaptırmak zorundadırlar",
+      "Askerlik süresince sigortalı sayılmazlar"
+     ],
+     "a": 1,
+     "e": "6191 m. 7/1: sözleşmeli er adayları ile sözleşmeli erbaş ve erler ön sözleşme yapılmasıyla birlikte 5510 sayılı Kanun’un 4/1-c bendi kapsamında sigortalı sayılır.",
+     "l": 2,
+     "k": "6191 m. 7"
+    },
+    {
+     "q": "Komando birliklerinde görevli sözleşmeli erbaş ve erlerin ücretine esas oran yüzde kaç artırılır?",
+     "o": [
+      "3",
+      "5",
+      "8",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "6191 m. 7/3: cetveldeki oran komando birliklerinde görevli sözleşmeli erbaş ve erlere yüzde 8 oranında; Amfibi Deniz Piyade Tugayında yüzde beş, sınır birliklerinde, gemide ve yüzer birliklerde yüzde üç artırılır.",
+     "l": 3,
+     "k": "6191 m. 7"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerin barışta yıllık planlı izin süresi kaç gündür?",
+     "o": [
+      "15",
+      "20",
+      "30",
+      "45",
+      "60"
+     ],
+     "a": 2,
+     "e": "6191 m. 8/5: sözleşmeli erbaş ve erlerin barışta her yıl 30 gün yıllık planlı izin hakkı vardır; yol süresi bu müddete dâhil değildir.",
+     "l": 1,
+     "k": "6191 m. 8"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve ere kendisinin evlenmesi hâlinde kaç gün mazeret izni verilir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "6191 m. 8/5-a: ana, baba, eş, çocuk ve kardeşlerinin ölümünde on gün, kendisinin evlenmesi hâlinde 7 gün, eşinin doğum yapması hâlinde on gün mazeret izni verilir.",
+     "l": 1,
+     "k": "6191 m. 8"
+    },
+    {
+     "q": "Sözleşmeli erbaş ve erlerin silahları hakkında hangisi doğrudur?",
+     "o": [
+      "Zati silah edinmek zorundadırlar",
+      "Silahları kadro silahıdır",
+      "Silah taşımazlar",
+      "Yalnız tabanca taşırlar",
+      "Silahlarını kendileri satın alır"
+     ],
+     "a": 1,
+     "e": "6191 m. 8/7: sözleşmeli erbaş ve erlerin silahları kadro silahıdır.",
+     "l": 1,
+     "k": "6191 m. 8"
+    },
+    {
+     "q": "Ek madde 1’e göre kamu kurumlarındaki bekçi, infaz ve koruma memuru gibi kadrolara başvurabilmek için sözleşmeli erbaş ve er olarak en az kaç hizmet yılı doldurulmuş olmalıdır?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 2,
+     "e": "6191 ek m. 1/1: sözleşmeli erbaş ve er olarak en az 7 hizmet yılını doldurarak ayrılanlardan nitelik belgesi olumlu olan ve 41 yaşını doldurmamış olanlar bu kadrolara başvurabilir.",
+     "l": 2,
+     "k": "6191 Ek m. 1"
+    },
+    {
+     "q": "Ek madde 1 kapsamında kamu kurumları ilgili unvanlardaki alımlarında toplam kontenjanın yüzde kaçını sözleşmeli erbaş ve erlerden ayırmak zorundadır?",
+     "o": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25"
+     ],
+     "a": 1,
+     "e": "6191 ek m. 1/3: kamu kurum ve kuruluşları ilgili unvanlarda yapacağı alımlarda toplam kontenjan ve atama izinlerinin yüzde 10’unu bu madde kapsamında ayırmak zorundadır.",
+     "l": 3,
+     "k": "6191 Ek m. 1"
+    }
+   ]
+  }
+ ]
+}
