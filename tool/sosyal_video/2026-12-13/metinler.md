@@ -116,3 +116,82 @@ Point your phone, and Netice grades every bubble sheet in seconds, with scores a
 Keep your time to yourself. 💚
 👉 neticeoptik.com
 #teachers #edtech #OMR
+
+---------------------------------------------------------------------
+## VİDEO 4 – "Sınavları değil, zamanı kazanın!" (Türkçe, çay)
+
+### YouTube Shorts başlık
+Kâğıtları Netice okusun, siz çayınızı için ☕ Sınavları değil, zamanı kazanın! #Shorts
+
+### YouTube açıklama
+Kırmızı kalemle tek tek okumak yerine optik formları telefonla okutun.
+Netice cevapları saniyeler içinde okur, notları hesaplar; puan dağılımı ve öğrenci sıralaması hazır. Siz de çayınızın tadını çıkarın.
+Sınavları değil, zamanı kazanın!
+
+📲 Ücretsiz indirin: https://www.neticeoptik.com
+✅ Kayıt gerekmez, verileriniz cihazınızda.
+📧 info@neticeoptik.com
+
+#netice #optikokuyucu #öğretmen #sınav #eğitim #Shorts
+
+### Instagram / Facebook Reels metni
+Kırmızı kalem mi, Netice mi? 🖍️📱
+
+Optik formları telefonla okut; cevaplar saniyeler içinde okunsun, notlar hesaplansın, sınıf analizi hazır olsun. ✅
+Sen de çayının tadını çıkar. ☕
+
+Sınavları değil, zamanı kazanın! 💚
+
+📲 Ücretsiz indir: www.neticeoptik.com
+🔒 Kayıt gerekmez, verilerin cihazında kalır.
+
+#netice #neticeoptik #optikokuyucu #optikform #öğretmen #öğretmenler #öğretmenhayatı #sınav #deneme #quiz #ölçmedeğerlendirme #eğitim #eğitimteknolojileri #çaykeyfi #zamanyönetimi
+
+### X (Twitter)
+Kırmızı kalem mi, Netice mi? 🖍️📱
+Optik formları telefonla okut, notlar ve analiz hazır. Sen de çayının tadını çıkar. ☕
+Sınavları değil, zamanı kazanın! 💚
+👉 neticeoptik.com
+#öğretmen #optikokuyucu #sınav
+
+---------------------------------------------------------------------
+## VİDEO 5 – "Red Pen vs Netice Optik" (İngilizce)
+
+### YouTube Shorts title
+Red Pen vs Netice Optik ☕ Enjoy your tea, save your time | OMR #Shorts
+
+### YouTube description
+Red pen or Netice Optik?
+Scan bubble sheets with your phone and Netice grades them in seconds, with scores, charts and class analysis ready.
+Enjoy your tea. Save your time!
+Don't race against time. Win it back!
+
+📲 Free download: https://www.neticeoptik.com
+✅ No sign-up needed, your data stays on your device.
+🌍 Available in 15 languages.
+📧 info@neticeoptik.com
+
+#netice #omr #teachers #edtech #grading #Shorts
+
+### Instagram / Facebook Reels caption
+Red pen 🖍️ vs Netice Optik 📱
+
+Scan answer sheets with your phone and Netice grades them in seconds: scores, charts and class analysis, ready. ✅
+Enjoy your tea. Save your time! ☕
+
+Don't race against time. Win it back! 💚
+
+📲 Free download: www.neticeoptik.com
+🔒 No sign-up, your data stays on your device. 🌍 15 languages.
+
+🇹🇷 Kırmızı kalemi bırakın, zamanı geri kazanın.
+
+#netice #neticeoptik #omr #bubblesheet #answersheet #grading #teachers #teacherlife #teachersofinstagram #edtech #education #quiz #exam #classroom #teachertools
+
+### X (Twitter)
+Red pen 🖍️ vs Netice Optik 📱
+Scan answer sheets with your phone; scores and class analysis in seconds. ✅
+Enjoy your tea. Save your time! ☕
+Don't race against time. Win it back! 💚
+👉 neticeoptik.com
+#teachers #edtech #OMR
