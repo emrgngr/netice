@@ -596,7 +596,7 @@
  "tbk": {
   "ad": "Türk Borçlar Kanunu",
   "hash": "023ea3068c38ca0733307221b8ef5a1cfc69485a6cefe94e98df7b05cdf47ac9",
-  "hata": "URLError: <urlopen error timed out>",
+  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
   "son_degisim": null,
   "son_kontrol": "2026-12-13",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
