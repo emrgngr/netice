@@ -34,12 +34,28 @@ class SystemProxy {
       // Kayıt okunamazsa doğrudan bağlanılır.
     }
     try {
-      final pem = (await rootBundle.load('assets/certs/mozilla_roots.pem')).buffer.asUint8List();
-      _context = contextWithRoots(utf8.decode(pem));
+      // Sertifikalar burada yalnız okunur; ~150 sertifikanın işlenmesi ilk
+      // bağlantıya bırakılır (açılış animasyonu sırasında ana iş parçacığı
+      // meşgul olmasın).
+      _pem = utf8.decode((await rootBundle.load('assets/certs/mozilla_roots.pem')).buffer.asUint8List());
     } catch (_) {
       // Liste okunamazsa yalnız Windows'un kökleri kullanılır.
     }
     HttpOverrides.global = _ProxyOverrides();
+  }
+
+  static String? _pem;
+
+  /// İlk bağlantıda bir kez hazırlanır.
+  static SecurityContext? get _rootContext {
+    final pem = _pem;
+    if (_context == null && pem != null) {
+      _pem = null;
+      try {
+        _context = contextWithRoots(pem);
+      } catch (_) {}
+    }
+    return _context;
   }
 
   /// Sistemin köklerine [pem] içindeki kök sertifikaları ekler. Zaten kurulu
@@ -106,5 +122,5 @@ class SystemProxy {
 class _ProxyOverrides extends HttpOverrides {
   @override
   HttpClient createHttpClient(SecurityContext? context) =>
-      super.createHttpClient(context ?? SystemProxy._context)..findProxy = SystemProxy.findProxy;
+      super.createHttpClient(context ?? SystemProxy._rootContext)..findProxy = SystemProxy.findProxy;
 }

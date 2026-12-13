@@ -39,6 +39,12 @@ bool FlutterWindow::OnCreate() {
     return false;
   }
 
+  // Pencere hemen gösterilir: program, Flutter motoru ve ilk kare hazırlanırken
+  // (özellikle bilgisayar yeni açıldığında birkaç saniye sürebilir) ekranda
+  // hiçbir şey görünmüyordu. Zemin açılış animasyonunun rengindedir.
+  Show();
+  UpdateWindow(GetHandle());
+
   RECT frame = GetClientArea();
 
   // The size here must match the window dimensions to avoid unnecessary surface
