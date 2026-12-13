@@ -219,6 +219,11 @@
       var a = f.querySelector('a'), im = f.querySelector('img');
       a.setAttribute('href', dosya(a.getAttribute('href')));
       im.setAttribute('src', dosya(im.getAttribute('src')));
+      // O dilde bu ekran yoksa Türkçesi gösterilir (img/ekranlar/<dil>/ad.jpg → img/ekranlar/ad.jpg).
+      im.onerror = function () {
+        var t = im.getAttribute('src').replace(/img\/ekranlar\/[a-z]{2}\//, 'img/ekranlar/');
+        if (t !== im.getAttribute('src')) { im.setAttribute('src', t); a.setAttribute('href', t); }
+      };
       if (durum.cihaz === 'pc') { im.width = 1440; im.height = 900; } else { im.width = 540; im.height = 1169; }
     });
     if (kaydet && history.replaceState) {
