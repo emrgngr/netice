@@ -12,9 +12,9 @@ const appVersion = '1.0.28';
 /// metinlerde iletişim satırı gösterilmez.
 const contactEmail = 'info@neticeoptik.com';
 
-/// Mağaza bağlantıları. Uygulama yayımlanınca [storePublished] true yapılır;
-/// o zamana kadar paylaşım metni bağlantısız gider, yıldızlar uygulamada kalır.
-const storePublished = false;
+/// Google Play'de herkese açık yayında (2026-12-13): Android'de "Yıldız ver"
+/// doğrudan Play'deki Netice sayfasını açar.
+const storePublished = true;
 const androidPackage = 'com.netice.netice';
 /// App Store'da yayımlanınca doldurulur (ör. https://apps.apple.com/app/id123…).
 const appStoreUrl = 'https://apps.apple.com/app/id6838423827';
@@ -26,8 +26,8 @@ const appStoreLive = true;
 /// Mac App Store sürümü 2026-12-08'de yayına girdi: Mac rozeti ve Mac'te
 /// "Yıldız ver" App Store sayfasına gider.
 const macAppStoreLive = true;
-/// Google Play bağlantısı uygulamada ve belgelerde etkin (kapalı testteyken
-/// test kullanıcıları açabilir; herkese açılınca da aynı adres).
+/// Google Play bağlantısı uygulamada ve belgelerde etkin (2026-12-13'ten
+/// beri herkese açık yayında).
 const playStoreLive = true;
 String get appStoreLink => appStoreUrl.isNotEmpty ? appStoreUrl : 'https://apps.apple.com/app/id6838423827';
 /// App Store'da doğrudan "Değerlendir" (yorum yaz) sayfası.
