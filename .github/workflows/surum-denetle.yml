@@ -49,6 +49,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add surum/surum.json
-          [ -f surum/sinav.json ] && git add surum/sinav.json
+          if [ -f surum/sinav.json ]; then git add surum/sinav.json; fi
           git commit -q -m "Mağaza sürümü güncellendi" || { echo "değişiklik yok"; exit 0; }
           git push -q origin HEAD:reklamlar
