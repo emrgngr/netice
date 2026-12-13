@@ -105,4 +105,22 @@ void main() {
     final s3 = Sheet(examId: 'e', studentId: null, answers: const [], readNumber: '0023330197');
     expect(AppStore.mutualNear([s1, s3], [(e, resul), (e, zulkuf)]), isNull);
   });
+
+  test('aynı numara iki sınıfta kayıtlı: iki sahip de bulunur, tekrar listesi', () {
+    final a = exam('a', 'A', common: 'c'), h = exam('h', 'H', common: 'c'), d = exam('d', 'D', common: 'c');
+    final s = AppStore()
+      ..exams.addAll([a, h, d])
+      ..students.addAll(const [
+        Student(id: 'm1', firstName: 'Metin', lastName: 'BAYKAL', number: '23330132', className: 'H'),
+        Student(id: 'm2', firstName: 'METİN', lastName: 'BAYKAL', number: '23330132', className: 'D'),
+        resul,
+      ]);
+    final sh = Sheet(examId: 'a', studentId: null, answers: const [], readNumber: '0023330132', unplaced: true);
+    s.sheets.add(sh);
+    expect(s.ownersElsewhere(sh).map((x) => x.className), ['D', 'H']);
+    expect(s.ownerElsewhere(sh), isNull);
+    expect(s.duplicateNumbers().keys, [23330132]);
+    // Tek sahip olsaydı yeniden eşleştirme taşırdı; iki sahipte dokunulmaz.
+    expect(s.rematchAll(), 0);
+  });
 }

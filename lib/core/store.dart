@@ -2106,14 +2106,34 @@ class AppStore extends ChangeNotifier {
   /// sınıftaki tek öğrenciye aitse o öğrenci (kâğıt başka sınıfın sınavına
   /// okutulmuş). Numaralar karşılaştırılırken baştaki sıfırlar yok sayılır.
   Student? ownerElsewhere(Sheet sheet) {
+    final hits = ownersElsewhere(sheet);
+    return hits.length == 1 ? hits.first : null;
+  }
+
+  /// Okunan numarası tam olarak tutan, başka sınıflardaki bütün öğrenciler.
+  /// Birden çoksa aynı numara öğrenci listesinde iki (ya da daha çok) sınıfta
+  /// kayıtlıdır (çoğu zaman aynı öğrenci iki kez eklenmiştir).
+  List<Student> ownersElsewhere(Sheet sheet) {
     final read = sheet.readNumber;
     final exam = examById(sheet.examId);
-    if (read == null || read.contains('?') || exam == null) return null;
+    if (read == null || read.contains('?') || exam == null) return const [];
     final n = int.tryParse(read);
-    if (n == null) return null;
+    if (n == null) return const [];
     final mine = groupKey(exam.className);
-    final hits = students.where((x) => int.tryParse(x.number) == n && groupKey(x.className) != mine).toList();
-    return hits.length == 1 ? hits.first : null;
+    return students.where((x) => int.tryParse(x.number) == n && groupKey(x.className) != mine).toList()
+      ..sort((a, b) => compareClassNames(a.className, b.className));
+  }
+
+  /// Aynı numarayla birden çok sınıfta kayıtlı öğrenciler (numara → kayıtlar).
+  Map<int, List<Student>> duplicateNumbers() {
+    final by = <int, List<Student>>{};
+    for (final s in students) {
+      final n = int.tryParse(s.number);
+      if (n == null || n == 0) continue;
+      by.putIfAbsent(n, () => []).add(s);
+    }
+    by.removeWhere((_, v) => v.map((x) => groupKey(x.className)).toSet().length < 2);
+    return by;
   }
 
   /// Bu sınavda kâğıdı okutulmamış öğrenciler.

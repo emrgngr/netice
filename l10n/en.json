@@ -5810,5 +5810,9 @@
 "Tek föy en çok {0} sayfa olabilir. Föye girecek bölümleri (ör. kanunun belirli maddelerini) seçin; kalanını ayrı föy olarak hazırlayabilirsiniz.": "A single worksheet can have at most {0} pages. Choose the sections to include (e.g. specific articles of a law); you can prepare the rest as a separate worksheet.",
 "Yine de tamamını hazırla": "Prepare all of it anyway",
 "Çok uzun belgeler hazırlanırken cihaz yavaşlayabilir. Yalnız çalışacağınız bölümleri seçmeniz önerilir.": "The device may slow down while very long documents are prepared. Choosing only the sections you will study is recommended.",
-"≈ {0} sayfa": "≈ {0} pages"
+"≈ {0} sayfa": "≈ {0} pages",
+"Bu numara öğrenci listesinde {0} sınıfta kayıtlı: {1}. Aynı öğrenci iki kez eklenmiş olabilir; asıl sınıfına taşıyın ve listedeki fazla kaydı silin.": "This number is registered in {0} classes in the student list: {1}. The same student may have been added twice; move the sheet to the real class and delete the extra record from the list.",
+"Bu numaralı kâğıtlar hangi sınıfa ait olduğu bilinmediği için yerleştirilemez. Öğrencinin asıl sınıfını Öğrenciler bölümünde bırakıp fazla kaydı silin; kâğıdı da asıl sınıfına taşıyın.": "Sheets with these numbers cannot be placed because it is unknown which class they belong to. Keep the student in the real class under Students and delete the extra record; then move the sheet to that class.",
+"{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.": "Number {0} is registered in {1} classes in the student list: {2}. The same student may have been added twice; choose the student's real class and delete the extra record from the list.",
+"Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı": "The same number is registered in more than one class in the student list"
 }

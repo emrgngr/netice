@@ -4606,5 +4606,9 @@
 "{0} kâğıt, numarası tek rakam farkla uyan öğrenciye verildi. Sonuçlarda \"lütfen kontrol edin\" notuyla görünür.": "{0}枚の用紙を番号が1桁違いの生徒に割り当てました。結果に「確認してください」と表示されます。",
 "Okutulmayan kâğıt: başka sınıfın kâğıdı bu sınıfın sınavına okutulduysa artık söylenir ve \"sınıfına taşı\" ile doğru sınıfa geçer; numarası bir rakam farklı okunan kâğıtlar daha iyi eşleşir.": "未読み取りの用紙：他クラスの用紙がこのクラスの試験に読み取られた場合、そのことが表示され、「クラスへ移動」で正しいクラスに移せます。番号が1桁誤って読まれた用紙もより正確に照合されます。",
 "Okunamayan, eşleşmeyen ve kontrol bekleyen kâğıtlarda optik formun tamamı tam ekran açılır ve yakınlaştırılabilir.": "読み取れない用紙、照合できない用紙、確認待ちの用紙：用紙全体を全画面で開いて拡大できます。",
-"Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.": "設定 › 表示：昼／夜モードは4つに分かれたセレクター（自動、システム、昼、夜）で選べるようになりました。選んだ項目の説明はすぐ下に表示されます。"
+"Ayarlar › Görünüm: gece ve gündüz modu artık dört bölmeli seçiciyle (Otomatik, Sistem, Gündüz, Gece) seçilir; seçimin açıklaması hemen altında görünür.": "設定 › 表示：昼／夜モードは4つに分かれたセレクター（自動、システム、昼、夜）で選べるようになりました。選んだ項目の説明はすぐ下に表示されます。",
+"Bu numara öğrenci listesinde {0} sınıfta kayıtlı: {1}. Aynı öğrenci iki kez eklenmiş olabilir; asıl sınıfına taşıyın ve listedeki fazla kaydı silin.": "この番号は生徒名簿の{0}クラスに登録されています：{1}。同じ生徒が二重に追加された可能性があります。用紙を正しいクラスに移し、名簿の余分な記録を削除してください。",
+"Bu numaralı kâğıtlar hangi sınıfa ait olduğu bilinmediği için yerleştirilemez. Öğrencinin asıl sınıfını Öğrenciler bölümünde bırakıp fazla kaydı silin; kâğıdı da asıl sınıfına taşıyın.": "これらの番号の用紙はどのクラスのものか分からないため振り分けられません。「生徒」で正しいクラスの記録を残して余分な記録を削除し、用紙をそのクラスに移してください。",
+"{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.": "番号{0}は生徒名簿の{1}クラスに登録されています：{2}。同じ生徒が二重に追加された可能性があります。正しいクラスを選び、余分な記録を削除してください。",
+"Öğrenci listesinde aynı numara birden çok sınıfta kayıtlı": "生徒名簿で同じ番号が複数のクラスに登録されています"
 }
