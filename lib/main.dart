@@ -38,10 +38,18 @@ void main() {
     // Ağır işler açılış animasyonu bitince başlar; animasyon sırasında ana
     // iş parçacığı boş kalsın, logo takılmadan oynasın.
     await SplashScreen.finished.timeout(const Duration(seconds: 6), onTimeout: () {});
-    BankStore.instance.load();
-    CloudService.instance.attach(store);
-    AdAdmin.instance.load();
+    // Ana sayfaya geçiş (0,6 sn) akıcı olsun diye işler geçişten sonra ve
+    // aralıklı başlar; hepsi aynı anda başlayınca ilk ana sayfa kareleri takılıyordu.
+    // Reklamlar önce (ana sayfada hemen görünür; önce cihazdaki kopya okunur).
     AdService.instance.refresh();
+    const gap = Duration(milliseconds: 250);
+    await Future<void>.delayed(const Duration(milliseconds: 700));
+    BankStore.instance.load();
+    await Future<void>.delayed(gap);
+    AdAdmin.instance.load();
+    await Future<void>.delayed(gap);
+    CloudService.instance.attach(store);
+    await Future<void>.delayed(gap);
     UpdateService.instance.check();
   });
 }

@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/scheduler.dart';
+import 'package:flutter/services.dart' show KeyDownEvent;
 import 'package:material_ui/material_ui.dart';
 
 import '../core/store.dart';
@@ -91,7 +92,10 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   /// maske, onay çizgisi) görünmeyecek kadar soluk bir kez çizilir. Böylece
   /// ekran kartı bunları animasyon başlamadan hazırlar; aksi hâlde her yeni
   /// efekt ilk göründüğü anda kısa bir takılma yapıyordu (özellikle Windows).
-  bool _warm = true;
+  ///
+  /// İlk karede yapılmaz: Windows'ta pencerenin içeriği ilk kare çizilince
+  /// görünür; ısıtma ilk kareye binince program daha geç açılıyordu.
+  bool _warm = false;
 
   /// Ön ısıtmada çizilen anlar.
   List<double> get _warmTimes =>
@@ -112,6 +116,11 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   /// sonra başlar. Önceden süre, program daha açılırken işlemeye başlıyordu;
   /// ilk ağır kareler atlanınca logo kesik kesik görünüyordu.
   Future<void> _start() async {
+    // İlk kare yalnız zemin ve sahnenin ilk anıyla hafif çizilir; ısıtma
+    // ondan sonraki karelerde yapılır.
+    await SchedulerBinding.instance.endOfFrame;
+    if (!mounted) return;
+    setState(() => _warm = true);
     await SchedulerBinding.instance.endOfFrame;
     await SchedulerBinding.instance.endOfFrame;
     if (!mounted) return;
@@ -129,20 +138,37 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
     if (!mounted) return;
     _c.forward(from: SplashScreen._resumeAt).whenComplete(() {
       if (!mounted || _c.value < 1) return;
-      SplashScreen.played = true;
-      SplashScreen._resumeAt = 0;
-      if (!SplashScreen._finished.isCompleted) SplashScreen._finished.complete();
-      Navigator.of(context).pushReplacement(PageRouteBuilder(
-        transitionDuration: const Duration(milliseconds: 600),
-        pageBuilder: (_, _, _) => widget.next,
-        transitionsBuilder: (_, a, _, child) => FadeTransition(
-          opacity: CurvedAnimation(parent: a, curve: Curves.easeOut),
-          child: ScaleTransition(
-              scale: Tween(begin: 1.04, end: 1.0).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)),
-              child: child),
-        ),
-      ));
+      _open();
     });
+  }
+
+  bool _opened = false;
+
+  /// Ana sayfaya geçer (animasyon bitince ya da tıklayıp/tuşa basıp geçince).
+  void _open() {
+    if (_opened || !mounted) return;
+    _opened = true;
+    SplashScreen.played = true;
+    SplashScreen._resumeAt = 0;
+    if (!SplashScreen._finished.isCompleted) SplashScreen._finished.complete();
+    Navigator.of(context).pushReplacement(PageRouteBuilder(
+      transitionDuration: const Duration(milliseconds: 600),
+      pageBuilder: (_, _, _) => widget.next,
+      transitionsBuilder: (_, a, _, child) => FadeTransition(
+        opacity: CurvedAnimation(parent: a, curve: Curves.easeOut),
+        child: ScaleTransition(
+            scale: Tween(begin: 1.04, end: 1.0).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)),
+            child: child),
+      ),
+    ));
+  }
+
+  /// Açılışı beklemek istemeyen tıklayıp ya da bir tuşa basıp geçebilir
+  /// (animasyon başladıktan sonra; veri yüklenmeden ana sayfa açılmasın).
+  void _skip() {
+    if (widget.freezeAt != null || !_c.isAnimating) return;
+    _c.stop();
+    _open();
   }
 
   static bool _soundStarted = false;
@@ -173,7 +199,17 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
   Widget build(BuildContext context) {
     final p = _night ? _Palette.night : _Palette.day;
     final ink = p.ink;
-    return Scaffold(
+    return Focus(
+      autofocus: true,
+      onKeyEvent: (_, e) {
+        if (e is! KeyDownEvent) return KeyEventResult.ignored;
+        _skip();
+        return KeyEventResult.handled;
+      },
+      child: GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: _skip,
+      child: Scaffold(
       backgroundColor: p.bg.first,
       body: AnimatedBuilder(
         animation: _c,
@@ -187,6 +223,8 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
             for (final w in _warmTimes)
               IgnorePointer(child: Opacity(opacity: 0.01, child: _scene(w, p, ink))),
         ]),
+      ),
+      ),
       ),
     );
   }
