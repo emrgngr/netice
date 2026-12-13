@@ -1,7 +1,7 @@
 # Sitenin "Ekranlar" sayfası (web-sitesi/ekranlar.html) için iki uygulamanın ekran görüntüleri, 15 dilde.
 # Görseller uygulamaların kendi ekran araçlarıyla alınır, böylece her sürümde günceldir:
 #   Netice:       tool/masaustu_tum_sayfalar_test.dart (telefon + bilgisayar, gündüz + gece)
-#   Netice Sınav: sinav/tool/ekranlar_test.dart (ekranlar, güvenlik, dunya ve serit, kolluk)
+#   Netice Sınav: sinav/tool/ekranlar_test.dart (ekranlar, araçlar, yenilikler, topluluk, güvenlik, dunya ve serit, kolluk)
 # Liste: tool/site/ekranlar.json; JPG'ye çevirme: tool/site/ekranlar.py.
 # Çıktı: 'site-ekranlar' sürümünde ekranlar_<dil>.zip; bitince web-sitesi.yml aynı dalda yeniden çalışır.
 name: Site ekranları
@@ -59,7 +59,7 @@ jobs:
         working-directory: sinav
         run: |
           flutter pub get
-          flutter test tool/ekranlar_test.dart --dart-define=DIL=${{ matrix.dil }} --name '^(ekranlar|güvenlik|dunya ve serit|kolluk)$' \
+          flutter test tool/ekranlar_test.dart --dart-define=DIL=${{ matrix.dil }} --name '^(ekranlar|araçlar|yenilikler|topluluk|güvenlik|dunya ve serit|kolluk)$' \
             || echo "::warning::Netice Sınav ekranlarında sorun; eksikler aşağıda listelenir."
       - name: Site görselleri
         run: |
