@@ -1352,6 +1352,85 @@
     "zh": "设置 › 外观：日间和夜间模式现在通过四段式选择器选择（自动、系统、日间、夜间）；所选项的说明显示在其正下方。"
    }
   ],
+  "1.0.29": [
+   {
+    "ar": "ويندوز: تظهر النافذة فور التشغيل، والبدء أسرع وأكثر سلاسة.",
+    "az": "Windows: proqram açılarkən pəncərə dərhal görünür; açılış daha sürətli və axıcıdır.",
+    "de": "Windows: Das Fenster erscheint beim Start sofort; der Start ist schneller und flüssiger.",
+    "en": "Windows: the window appears right away on launch; startup is faster and smoother.",
+    "es": "Windows: la ventana aparece de inmediato al abrir; el inicio es más rápido y fluido.",
+    "fr": "Windows : la fenêtre apparaît immédiatement au lancement ; le démarrage est plus rapide et plus fluide.",
+    "hi": "Windows: खोलते ही विंडो तुरंत दिखती है; शुरुआत तेज़ और सहज है।",
+    "id": "Windows: jendela langsung muncul saat dibuka; pembukaan lebih cepat dan lancar.",
+    "it": "Windows: la finestra compare subito all'avvio; l'avvio è più veloce e fluido.",
+    "ja": "Windows：起動時にウィンドウがすぐに表示され、起動がより速く滑らかになりました。",
+    "ko": "Windows: 실행 시 창이 바로 나타나며 시작이 더 빠르고 부드러워졌습니다.",
+    "p": [
+     "windows"
+    ],
+    "pt": "Windows: a janela aparece imediatamente ao abrir; a inicialização está mais rápida e fluida.",
+    "ru": "Windows: окно появляется сразу при запуске; запуск стал быстрее и плавнее.",
+    "tr": "Windows: program açılırken pencere hemen görünür; açılış daha hızlı ve akıcı.",
+    "zh": "Windows：启动时窗口立即显示；启动更快更流畅。"
+   },
+   {
+    "ar": "لا تريد انتظار الرسوم المتحركة الافتتاحية؟ انقر أو اضغط أي مفتاح لتخطيها.",
+    "az": "Açılış animasiyasını gözləmək istəmirsinizsə, klikləyərək və ya istənilən düyməni basaraq keçə bilərsiniz.",
+    "de": "Sie möchten nicht auf die Startanimation warten? Klicken Sie oder drücken Sie eine beliebige Taste, um sie zu überspringen.",
+    "en": "Don't want to wait for the opening animation? Click or press any key to skip it.",
+    "es": "¿No quiere esperar la animación de inicio? Haga clic o pulse cualquier tecla para omitirla.",
+    "fr": "Vous ne voulez pas attendre l'animation d'ouverture ? Cliquez ou appuyez sur une touche pour la passer.",
+    "hi": "शुरुआती एनिमेशन का इंतज़ार नहीं करना? छोड़ने के लिए क्लिक करें या कोई भी कुंजी दबाएँ।",
+    "id": "Tidak ingin menunggu animasi pembuka? Klik atau tekan tombol apa saja untuk melewatinya.",
+    "it": "Non vuoi aspettare l'animazione iniziale? Fai clic o premi un tasto qualsiasi per saltarla.",
+    "ja": "オープニングアニメーションを待ちたくない場合は、クリックするか任意のキーを押すとスキップできます。",
+    "ko": "시작 애니메이션을 기다리기 싫다면 클릭하거나 아무 키나 눌러 건너뛸 수 있습니다.",
+    "p": [],
+    "pt": "Não quer esperar a animação de abertura? Clique ou pressione qualquer tecla para pular.",
+    "ru": "Не хотите ждать заставку? Щёлкните или нажмите любую клавишу, чтобы пропустить её.",
+    "tr": "Açılış animasyonunu beklemek istemezseniz tıklayarak ya da bir tuşa basarak geçebilirsiniz.",
+    "zh": "不想等待开场动画？点击或按任意键即可跳过。"
+   },
+   {
+    "ar": "ورقة غير مطابقة: إذا كان رقم الطالب مسجلًا في أكثر من صف، يُعرض السبب وتلك الصفوف.",
+    "az": "Uyğun gəlməyən vərəq: şagird nömrəsi bir neçə sinifdə qeydiyyatdadırsa, səbəbi və həmin siniflər göstərilir.",
+    "de": "Nicht zugeordneter Bogen: Ist eine Schülernummer in mehreren Klassen registriert, werden der Grund und diese Klassen angezeigt.",
+    "en": "Unmatched sheet: if a student number is registered in more than one class, the reason and those classes are shown.",
+    "es": "Hoja sin coincidencia: si un número de estudiante está registrado en más de una clase, se indican el motivo y esas clases.",
+    "fr": "Feuille non associée : si un numéro d'élève est enregistré dans plusieurs classes, la raison et ces classes sont indiquées.",
+    "hi": "मेल न खाने वाली शीट: यदि छात्र संख्या एक से अधिक कक्षाओं में दर्ज है, तो कारण और वे कक्षाएँ दिखाई जाती हैं।",
+    "id": "Lembar tidak cocok: jika nomor siswa terdaftar di lebih dari satu kelas, alasannya dan kelas-kelas tersebut ditampilkan.",
+    "it": "Foglio non abbinato: se un numero di studente è registrato in più classi, vengono indicati il motivo e quelle classi.",
+    "ja": "一致しない用紙：生徒番号が複数のクラスに登録されている場合、その理由とクラスが表示されます。",
+    "ko": "일치하지 않는 답안지: 학생 번호가 여러 반에 등록되어 있으면 그 이유와 해당 반이 표시됩니다.",
+    "p": [],
+    "pt": "Folha sem correspondência: se um número de aluno estiver registrado em mais de uma turma, o motivo e essas turmas são mostrados.",
+    "ru": "Несопоставленный бланк: если номер ученика зарегистрирован в нескольких классах, показываются причина и эти классы.",
+    "tr": "Eşleşmeyen kâğıt: öğrenci numarası birden çok sınıfta kayıtlıysa nedeni ve kayıtlı olduğu sınıflar söylenir.",
+    "zh": "未匹配的答题卡：如果学号在多个班级中登记，会显示原因和这些班级。"
+   },
+   {
+    "ar": "لم يعد الإعلان الشريطي في الأسفل يغطي الصفحة أو زر المسح.",
+    "az": "Aşağıdakı zolaq reklam artıq səhifəni və Oxut düyməsini örtmür.",
+    "de": "Die Bannerwerbung unten verdeckt die Seite und die Scannen-Schaltfläche nicht mehr.",
+    "en": "The banner ad at the bottom no longer covers the page or the Scan button.",
+    "es": "El anuncio de banda inferior ya no cubre la página ni el botón Escanear.",
+    "fr": "La bannière publicitaire en bas ne couvre plus la page ni le bouton Scanner.",
+    "hi": "नीचे का बैनर विज्ञापन अब पेज और स्कैन बटन को नहीं ढकता।",
+    "id": "Iklan banner di bawah tidak lagi menutupi halaman atau tombol Pindai.",
+    "it": "Il banner pubblicitario in basso non copre più la pagina né il pulsante Scansiona.",
+    "ja": "下部のバナー広告がページや「読み取り」ボタンを覆わなくなりました。",
+    "ko": "하단 배너 광고가 더 이상 페이지와 스캔 버튼을 가리지 않습니다.",
+    "p": [
+     "windows",
+     "macos"
+    ],
+    "pt": "O anúncio em faixa na parte inferior não cobre mais a página nem o botão Escanear.",
+    "ru": "Рекламная полоса внизу больше не закрывает страницу и кнопку «Сканировать».",
+    "tr": "Alttaki şerit reklam artık sayfayı ve Okut düğmesini kapatmaz.",
+    "zh": "底部横幅广告不再遮挡页面和“扫描”按钮。"
+   }
+  ],
   "1.0.3": [
    {
     "ar": "شاشة بدء أكثر سلاسة؛ ويفتح التطبيق بشكل أسرع.",
@@ -1783,5 +1862,5 @@
    }
   ]
  },
- "windows": "1.0.28"
+ "windows": "1.0.29"
 }
