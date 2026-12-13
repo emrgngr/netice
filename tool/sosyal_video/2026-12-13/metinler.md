@@ -195,3 +195,80 @@ Enjoy your tea. Save your time! ☕
 Don't race against time. Win it back! 💚
 👉 neticeoptik.com
 #teachers #edtech #OMR
+
+---------------------------------------------------------------------
+## VİDEO 6 – "Gelecek cebinizde!" (Türkçe, eski optik okuyucu makinesi → telefon)
+
+### YouTube Shorts başlık
+Optik okuyucu makinesi tarihe karışıyor 📱 Gelecek cebinizde! | Netice #Shorts
+
+### YouTube açıklama
+Kocaman optik okuyucu makineleri, kâğıt yığınları ve saatlerce bekleme…
+Artık optik formları telefonunuzla okutun. Netice cevapları saniyeler içinde okur, notları hesaplar, puan dağılımını ve öğrenci sıralamasını gösterir.
+Gelecek cebinizde!
+
+📲 Ücretsiz indirin: https://www.neticeoptik.com
+✅ Kayıt gerekmez, verileriniz cihazınızda.
+📧 info@neticeoptik.com
+
+#netice #optikokuyucu #öğretmen #sınav #eğitim #Shorts
+
+### Instagram / Facebook Reels metni
+Dün: kocaman optik okuyucu makinesi ve kâğıt yığınları. 📠
+Bugün: telefonun kamerası. 📱
+
+Netice optik formları saniyeler içinde okur; notlar, puan dağılımı ve sınıf analizi tek ekranda. ✅
+
+Gelecek cebinizde! 💚
+
+📲 Ücretsiz indir: www.neticeoptik.com
+🔒 Kayıt gerekmez, verilerin cihazında kalır.
+
+#netice #neticeoptik #optikokuyucu #optikform #öğretmen #öğretmenler #öğretmenhayatı #sınav #deneme #quiz #ölçmedeğerlendirme #eğitim #eğitimteknolojileri #okul #teknoloji
+
+### X (Twitter)
+Dün: kocaman optik okuyucu makinesi. 📠 Bugün: telefonun kamerası. 📱
+Netice optik formları saniyeler içinde okur, notlar ve analiz hazır. ✅
+Gelecek cebinizde! 💚
+👉 neticeoptik.com
+#öğretmen #optikokuyucu #eğitim
+
+---------------------------------------------------------------------
+## VİDEO 7 – "The future is in your pocket!" (İngilizce)
+
+### YouTube Shorts title
+No more OMR machines 📱 The future is in your pocket | Netice Optik #Shorts
+
+### YouTube description
+Bulky OMR machines, piles of paper and hours of waiting…
+Now scan answer sheets with your phone. Netice reads every bubble in seconds and shows scores, charts and student rankings.
+The future is in your pocket!
+
+📲 Free download: https://www.neticeoptik.com
+✅ No sign-up needed, your data stays on your device.
+🌍 Available in 15 languages.
+📧 info@neticeoptik.com
+
+#netice #omr #teachers #edtech #grading #Shorts
+
+### Instagram / Facebook Reels caption
+Yesterday: a bulky OMR machine and piles of paper. 📠
+Today: your phone's camera. 📱
+
+Netice reads answer sheets in seconds: scores, charts and class analysis on one screen. ✅
+
+The future is in your pocket! 💚
+
+📲 Free download: www.neticeoptik.com
+🔒 No sign-up, your data stays on your device. 🌍 15 languages.
+
+🇹🇷 Gelecek cebinizde!
+
+#netice #neticeoptik #omr #omrscanner #bubblesheet #answersheet #grading #teachers #teacherlife #teachersofinstagram #edtech #education #exam #classroom #teachertools
+
+### X (Twitter)
+Yesterday: a bulky OMR machine. 📠 Today: your phone's camera. 📱
+Netice reads answer sheets in seconds, with scores and class analysis ready. ✅
+The future is in your pocket! 💚
+👉 neticeoptik.com
+#teachers #edtech #OMR
