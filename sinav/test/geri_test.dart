@@ -80,7 +80,8 @@ void main() {
     expect(nav.canPop(), isFalse);
 
     await openMenu(t, 'Kullanım kılavuzu');
-    await t.pump(const Duration(milliseconds: 500));
+    // BackNav aynı basışın yankısını 450 ms (gerçek saat) içinde yok sayar.
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 600)));
     await t.sendKeyDownEvent(LogicalKeyboardKey.altLeft);
     await t.sendKeyEvent(LogicalKeyboardKey.arrowLeft);
     await t.sendKeyUpEvent(LogicalKeyboardKey.altLeft);
