@@ -211,6 +211,20 @@ class Progress extends ChangeNotifier {
   /// Açılış sesi çeşidi: enerjik (varsayılan), sinematik, piyano, kristal, enerjik, klasik.
   String splashTune = 'enerjik';
 
+  /// Süreli testlerde süre uyarıları (TimeAlerts): açık/kapalı, ses, titreşim,
+  /// melodi teması, ses düzeyi, ara uyarılar (kalan sn), yarı süre, son
+  /// saniyelerde tık ve süre doldu melodisi.
+  bool timeAlertOn = true;
+  bool timeAlertSound = true;
+  bool timeAlertVibrate = true;
+  String timeAlertTheme = 'kristal';
+  double timeAlertVolume = .85;
+  Set<int> timeAlertMarks = {600, 300, 60};
+  bool timeAlertHalf = false;
+  bool timeAlertTicks = false;
+  int timeAlertTickFrom = 10;
+  bool timeAlertEnd = true;
+
   /// Rastgele cihaz kimliği: yalnız yapay zekâ kotası için (kişisel bilgi değil).
   String deviceId = '';
 
@@ -518,6 +532,31 @@ class Progress extends ChangeNotifier {
 
   void markMock(String key) {
     mockWeeks.add(key);
+    _changed();
+  }
+
+  void setTimeAlerts({
+    bool? on,
+    bool? sound,
+    bool? vibrate,
+    String? theme,
+    double? volume,
+    Set<int>? marks,
+    bool? half,
+    bool? ticks,
+    int? tickFrom,
+    bool? end,
+  }) {
+    if (on != null) timeAlertOn = on;
+    if (sound != null) timeAlertSound = sound;
+    if (vibrate != null) timeAlertVibrate = vibrate;
+    if (theme != null) timeAlertTheme = theme;
+    if (volume != null) timeAlertVolume = volume;
+    if (marks != null) timeAlertMarks = {...marks};
+    if (half != null) timeAlertHalf = half;
+    if (ticks != null) timeAlertTicks = ticks;
+    if (tickFrom != null) timeAlertTickFrom = tickFrom;
+    if (end != null) timeAlertEnd = end;
     _changed();
   }
 
@@ -876,6 +915,18 @@ class Progress extends ChangeNotifier {
         'prefs': prefs,
         'splashSound': splashSound,
         'splashTune3': splashTune,
+        'timeAlert': {
+          'on': timeAlertOn,
+          'sound': timeAlertSound,
+          'vib': timeAlertVibrate,
+          'theme': timeAlertTheme,
+          'vol': timeAlertVolume,
+          'marks': timeAlertMarks.toList()..sort(),
+          'half': timeAlertHalf,
+          'ticks': timeAlertTicks,
+          'tickFrom': timeAlertTickFrom,
+          'end': timeAlertEnd,
+        },
         'aiPlan': aiPlan,
         'exams': exams,
         'active': activeExam,
@@ -957,6 +1008,17 @@ class Progress extends ChangeNotifier {
     splashSound = m['splashSound'] != false;
     // Eski sürümlerin kaydettiği varsayılan okunmaz (anahtar değişti): herkes Enerjik ile başlar.
     splashTune = splashTunes.contains(m['splashTune3']) ? m['splashTune3'] as String : 'enerjik';
+    final ta = m['timeAlert'] is Map ? m['timeAlert'] as Map : const {};
+    timeAlertOn = ta['on'] != false;
+    timeAlertSound = ta['sound'] != false;
+    timeAlertVibrate = ta['vib'] != false;
+    timeAlertTheme = '${ta['theme'] ?? 'kristal'}';
+    timeAlertVolume = ((ta['vol'] as num?)?.toDouble() ?? .85).clamp(.1, 1).toDouble();
+    timeAlertMarks = ta['marks'] is List ? {for (final v in ta['marks'] as List) (v as num).toInt()} : {600, 300, 60};
+    timeAlertHalf = ta['half'] == true;
+    timeAlertTicks = ta['ticks'] == true;
+    timeAlertTickFrom = ((ta['tickFrom'] as num?)?.toInt() ?? 10).clamp(3, 30).toInt();
+    timeAlertEnd = ta['end'] != false;
     aiPlan = '${m['aiPlan'] ?? ''}';
     exams = strs(m['exams']);
     activeExam = '${m['active'] ?? 'kpss_lisans'}';

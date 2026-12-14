@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/community.dart';
 import '../core/progress.dart';
+import '../core/time_alerts.dart';
 import 'community_screens.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -156,6 +157,8 @@ class _FocusScreenState extends State<FocusScreen> {
       });
       if (left <= 0) {
         timer?.cancel();
+        // Çalışma bitti → "süre doldu" melodisi; mola bitti → ara uyarı.
+        TimeAlerts.cue(ProgressScope.read(context), onBreak ? 'uyari' : 'bitti');
         _credit();
         setState(() {
           running = false;
