@@ -61,13 +61,11 @@ class DesktopSidebar extends StatelessWidget {
 
   static const _bgTop = Color(0xFF14224A);
   static const _bgBottom = Color(0xFF0B1430);
-  static const _textDark = Color(0xFFD3DAF0);
-  static const _mutedDark = Color(0xFF8C97BD);
 
   /// Açık renk yan menüde (bazı tasarım yönleri) yazılar koyu olur.
   static bool _light(BuildContext c) => NDesign.sideIsLight(Theme.of(c).brightness == Brightness.dark);
-  static Color _text(BuildContext c) => _light(c) ? const Color(0xFF3A4566) : _textDark;
-  static Color _muted(BuildContext c) => _light(c) ? const Color(0xFF8A93AD) : _mutedDark;
+  static Color _text(BuildContext c) => _light(c) ? const Color(0xFF3A4566) : NDesign.current.sideText;
+  static Color _muted(BuildContext c) => _light(c) ? const Color(0xFF8A93AD) : NDesign.current.sideMuted;
   static Color _title(BuildContext c) => _light(c) ? NColors.ink : Colors.white;
 
   @override
@@ -84,7 +82,7 @@ class DesktopSidebar extends StatelessWidget {
       decoration: BoxDecoration(
         borderRadius: floating ? r : null,
         boxShadow: [
-          if (floating && !dark) BoxShadow(color: const Color(0xFF3B4BC8).withValues(alpha: 0.10), blurRadius: 30, offset: const Offset(0, 10)),
+          if (floating && !dark) BoxShadow(color: NDesign.current.shadowTint.withValues(alpha: 0.14), blurRadius: 30, offset: const Offset(0, 10)),
         ],
         gradient: LinearGradient(
           begin: Alignment.topCenter,
@@ -94,9 +92,9 @@ class DesktopSidebar extends StatelessWidget {
               : (dark ? NDesign.current.sideDark : NDesign.current.side),
         ),
         border: floating
-            ? (dark ? Border.all(color: const Color(0xFF232C55)) : null)
+            ? (dark ? Border.all(color: NDesign.current.outlineDark) : null)
             : dark
-            ? const BorderDirectional(end: BorderSide(color: Color(0xFF1E2A52)))
+            ? BorderDirectional(end: BorderSide(color: NDesign.current.outlineDark))
             : (_light(context) && !floating ? BorderDirectional(end: BorderSide(color: NDesign.current.outline)) : null),
       ),
       child: SafeArea(
