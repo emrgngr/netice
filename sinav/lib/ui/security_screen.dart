@@ -17,6 +17,7 @@ import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import 'kolluk_rehber_screen.dart';
 import 'mevzuat_screen.dart';
 import 'word_games_screen.dart' show Speaker;
 
@@ -59,6 +60,25 @@ class SecurityScreen extends StatelessWidget {
                 ),
               ]),
             ),
+          ]),
+        ),
+        const SizedBox(height: 12),
+        SCard(
+          key: const ValueKey('kolluk-rehberi-karti'),
+          color: c.btn,
+          onTap: () => push(const KollukRehberiScreen()),
+          child: Row(children: [
+            const Icon(Icons.local_police_outlined, color: Colors.white, size: 32),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Kolluk rehberi'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 17)),
+                const SizedBox(height: 3),
+                Text(tr('Görevine göre çalışma yolu, saha kartları, süreler ve sayılar, 8 mevzuat bölümü ve resmî metinler'),
+                    style: const TextStyle(color: Colors.white, height: 1.35, fontSize: 13.5)),
+              ]),
+            ),
+            const Icon(Icons.chevron_right_rounded, color: Colors.white),
           ]),
         ),
         const SizedBox(height: 12),

@@ -25,6 +25,7 @@ import 'collection_screen.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
 import 'scope.dart';
+import 'kolluk_rehber_screen.dart';
 import 'security_screen.dart';
 import 'shell.dart';
 import 'theme.dart';
@@ -371,6 +372,7 @@ class _QuickGrid extends StatelessWidget {
     void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
     final examId = p.activeExam;
     final items = [
+      if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.local_police_outlined, label: tr('Kolluk\nrehberi'), onTap: () => push(const KollukRehberiScreen())),
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.shield_outlined, label: tr('Güvenlik\nmerkezi'), onTap: () => push(const SecurityScreen())),
       QuickTile(icon: Icons.menu_book_outlined, label: tr('Konu\nözetleri'), onTap: () => Shell.go(context, 1)),
       QuickTile(icon: Icons.medication_outlined, label: tr('Hap\nbilgi'), onTap: () => push(HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId)))),
