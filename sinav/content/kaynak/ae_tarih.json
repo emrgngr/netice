@@ -1121,6 +1121,396 @@
      "a": 0,
      "e": "Öğrencilerin tarih bilgisi anlayışı çoğu zaman 'tek doğru' görüşünden 'her şey görüştür' göreceliğine geçer. Daha gelişmiş anlayışta yorumların çoğulluğu kabul edilir ama yorumlar kanıta dayanma, kaynakları açıklama gücü ve tutarlılık gibi ölçütlerle değerlendirilir.",
      "l": 3
+    },
+    {
+     "q": "MÖ 3500 yılının başından MS 2000 yılının başına kadar kaç yıl geçmiştir? (Takvimde 0 yılı bulunmadığı dikkate alınacaktır.)",
+     "o": [
+      "5500",
+      "5501",
+      "5499",
+      "1500",
+      "1499"
+     ],
+     "a": 2,
+     "e": "MÖ 3500'den MÖ 1'in sonuna kadar 3500 yıl, MS 1'in başından MS 2000'in başına kadar 1999 yıl geçer: 3500 + 1999 = 5499. Sıfır yılı olmadığı için iki sayının doğrudan toplanması (5500) bir yıl fazla sonuç verir; çıkarma yapmak (1500) MÖ tarihlerin geriye doğru sayıldığını gözden kaçırmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Kemal 'MÖ 753 yılı, 753'ün yüzlerini alırsak MÖ 7. yüzyıldır.' diyor. Öğretmenin düzeltmesi hangisi olmalıdır?",
+     "o": [
+      "MÖ 753, MÖ 7. yüzyıla aittir; hesap doğrudur.",
+      "MÖ 753, MÖ 6. yüzyıla aittir; MÖ'de bir çıkarılır.",
+      "MÖ 753, MS 8. yüzyıla aittir; işaret önemsizdir.",
+      "MÖ tarihler yüzyıllara ayrılamaz.",
+      "MÖ 753, MÖ 8. yüzyıldadır."
+     ],
+     "a": 4,
+     "e": "Yüzyıl bulunurken yılın yüzler basamağına bir eklenir (753 → 7 + 1 = 8); MÖ 8. yüzyıl MÖ 800 ile MÖ 701 arasını kapsar. MÖ'de yıllar geriye doğru sayıldığından MÖ 800 bu yüzyılın başı, MÖ 701 sonudur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Leyla, Hicri 1300 tarihli bir vakıf belgesini Miladi takvime çevirmek için 1300'e 622 ekleyip belgenin 1922 tarihli olduğunu söylüyor. Öğretmenin açıklaması hangisi olmalıdır?",
+     "o": [
+      "Hicri takvim güneş yılına dayandığı için hesap tamamen doğrudur.",
+      "Hicri yıl daha kısadır; yalnız 622 eklemek yanlıştır.",
+      "Hicri tarihler Miladi takvime hiçbir yolla çevrilemez.",
+      "622 yerine 1071 eklenmesi gerekirdi.",
+      "Hicri takvim Miladi takvimden her yıl bir gün uzundur."
+     ],
+     "a": 1,
+     "e": "Hicri takvim yaklaşık 354 günlük ay yılına dayanır; Miladi yıldan yaklaşık 11 gün kısa olduğundan yüzyıllar içinde fark büyür. Bu yüzden yalnız 622 eklemek gerçek tarihten (Hicri 1300 ≈ 1882-83) yaklaşık 40 yıl ileri bir sonuç verir; çevirme tablolarının ya da dönüşüm formüllerinin kullanılması gerekir.",
+     "l": 3
+    },
+    {
+     "q": "MÖ 2. binyıl aşağıdaki yıl aralıklarından hangisini kapsar?",
+     "o": [
+      "MÖ 1000 – MÖ 1",
+      "MÖ 2999 – MÖ 2000",
+      "MS 1001 – MS 2000",
+      "MÖ 2100 – MÖ 2001",
+      "MÖ 2000 – MÖ 1001"
+     ],
+     "a": 4,
+     "e": "Binyıl, bin yıllık dönemdir. MÖ 1. binyıl MÖ 1000–MÖ 1, MÖ 2. binyıl ise MÖ 2000–MÖ 1001 yıllarını kapsar; MÖ'de sayılar geriye doğru büyüdüğü için başlangıç yılı büyük sayıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Selin 'Orta Çağ dünyanın her yerinde aynı yıl başlamış ve aynı yıl bitmiştir; çünkü kitapta öyle yazıyor.' diyor. Öğretmenin vurgulaması gereken düşünce hangisidir?",
+     "o": [
+      "Çağların başlangıç ve bitiş tarihleri doğada kesin olarak bulunur.",
+      "Orta Çağ yalnız Asya'da yaşanmış bir dönemdir.",
+      "Çağ ayrımları yalnız savaşların tarihlerine göre yapılır.",
+      "Çağ ayrımları tarihçilerin yaptığı dönemlendirmelerdir.",
+      "Dönemlendirme yapmak tarih biliminde yasaktır."
+     ],
+     "a": 3,
+     "e": "Çağlara ayırma (dönemlendirme), geçmişi anlamayı kolaylaştırmak için tarihçilerin yaptığı bir düzenlemedir; seçilen dönüm noktaları büyük ölçüde Avrupa tarihine dayanır ve başka toplumlar için aynı anlamı taşımayabilir. Bu farkındalık tarihsel bilginin kurgulanmış niteliğini görmeyi sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Tülay Hanım, Portekizli denizcilerin Ümit Burnu'nu dolaşan deniz yolunu Osmanlı ekonomisini zayıflatmak amacıyla açmadığını, ancak bu yolun zamanla Akdeniz ticaret yollarının önemini azalttığını anlatıyor. Öğretmenin vurguladığı tarihsel düşünme kavramı hangisidir?",
+     "o": [
+      "Niyet edilmemiş sonuçlar",
+      "Kronolojik sıralama",
+      "Anakronizm ve şimdicilik",
+      "Kişisel tanıklık ve hatırat",
+      "Takvim dönüşümü"
+     ],
+     "a": 0,
+     "e": "Tarihsel aktörlerin amaçlamadığı ama eylemlerinin yol açtığı uzun vadeli etkiler 'niyet edilmemiş sonuçlar' olarak ele alınır; neden-sonuç düşünmesinin önemli bir boyutudur. Bu kavram, sonuçlara bakarak aktörlere geriye dönük niyet yükleme hatasını önler.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Engin Bey, Cumhuriyet'in ilk on yılında hukuk ve yazı alanındaki düzenlemelerin hızla yapıldığını, ancak kırsaldaki gündelik yaşamın (beslenme, tarım teknikleri, giyim) çok daha yavaş değiştiğini gösteren kaynaklar inceletiyor. Öğretmenin öğrencilere kazandırmak istediği anlayış hangisidir?",
+     "o": [
+      "Değişim her alanda aynı anda ve aynı hızda gerçekleşir.",
+      "Değişimin hızı alanlara ve kesimlere göre farklıdır.",
+      "Kırsal yaşam hiçbir dönemde değişmemiştir.",
+      "Hukuki düzenlemeler gündelik yaşamı hiç etkilemez.",
+      "Değişim yalnız büyük kentlerde görülebilir."
+     ],
+     "a": 1,
+     "e": "Değişim ve süreklilik kavramı, aynı dönemde bazı alanların hızla değişirken bazılarının sürekliliğini koruyabildiğini ve değişimin farklı toplumsal kesimlerde farklı hızlarda yaşandığını kavratmayı amaçlar. Kırsal yaşamın hiç değişmediği ya da değişimin her alanda eş zamanlı olduğu düşünceleri aşırı genellemelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arda, 17. yüzyıla ait bir tereke (miras) kaydını inceleyerek dönemin bir kent evinde hangi eşyaların kullanıldığını, bakır kapların ve kumaşların yaygınlığını çıkarıyor. Kayıt aslında mirasın paylaştırılması amacıyla tutulmuştur. Arda'nın kaynağı kullanma biçimi hangi kavramla açıklanır?",
+     "o": [
+      "Kaynağı ikincil kaynak olarak sınıflama",
+      "Kaynaktaki bilgiyi ezberleme",
+      "Kaynağın yalnız yazarına odaklanma",
+      "Kaynağı anakronik biçimde okuma",
+      "Amaçlanmamış tanıklıktan yararlanma"
+     ],
+     "a": 4,
+     "e": "Kaynaklar, üretiliş amaçlarının dışında kalan konularda da bilgi verebilir; tereke kaydı miras paylaşımı için tutulmuş olsa da gündelik yaşam ve maddi kültür hakkında amaçlanmamış (istemsiz) bir tanıklık sunar. Bu, kaynağı 'kanıt' olarak kullanmanın temel örneklerindendir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Doruk 'Tarih zaten yorumdur; her yorum eşit derecede doğrudur, bu yüzden hangi kitabı okuduğumuzun önemi yok.' diyor. Öğretmenin vereceği en uygun yanıt hangisidir?",
+     "o": [
+      "Tarihte tek bir doğru yorum vardır, diğerleri tamamen yanlıştır.",
+      "Her yorum eşit derecede geçerlidir; seçim kişisel zevke kalmıştır.",
+      "Yorumlar yalnız yazarlarının ününe göre değerlendirilir.",
+      "Yorumlar kanıtla desteklenme derecesine göre tartılır.",
+      "En yeni yazılmış yorum her zaman en doğru olandır."
+     ],
+     "a": 3,
+     "e": "Tarih yoruma açık olsa da her yorum eşit değildir; yorumlar kanıtın niteliği ve miktarı, kaynakların eleştirel kullanımı ve tutarlılık bakımından değerlendirilir. Bu yanıt hem 'tek doğru' anlayışını hem de aşırı göreceliği reddeder.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Melike Hanım derste iki soru soruyor: (1) 'Malazgirt Savaşı hangi yıl yapıldı?' (2) 'Malazgirt Savaşı'nın sonuçları Anadolu'nun sonraki yüzyıllarını nasıl etkilemiş olabilir?' Bu sorular sırasıyla hangi türdendir?",
+     "o": [
+      "Yakınsak – ıraksak",
+      "Iraksak – yakınsak",
+      "Iraksak – ıraksak",
+      "Yakınsak – yakınsak",
+      "Yönlendirici – kapalı"
+     ],
+     "a": 0,
+     "e": "Tek ve kesin yanıtı olan, hatırlamaya dayalı sorular yakınsak (kapalı) sorulardır; birden çok yanıta açık, yorum ve akıl yürütme gerektiren sorular ıraksak (açık uçlu) sorulardır. Tarih derslerinde ıraksak sorular üst düzey düşünmeyi destekler.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hakan Bey, Osmanlı tımar sistemi ile Avrupa feodalitesini öğrencilere iki sütunlu bir tabloda karşılaştırtıyor. Öğrencilerin tabloya yazdığı aşağıdaki karşılaştırmalardan hangisi doğrudur?",
+     "o": [
+      "Tımarda toprak devletin, feodalitede senyörün elindeydi.",
+      "Tımarda toprağın mülkiyeti sipahiye aitti ve miras kalırdı.",
+      "Feodalitede merkezî otorite tımara göre daha güçlüydü.",
+      "Tımar sistemi yalnız Avrupa'da, feodalite yalnız Anadolu'da görüldü.",
+      "Tımar ve feodalite her bakımdan aynı sistemlerdir."
+     ],
+     "a": 0,
+     "e": "Tımar sisteminde toprağın mülkiyeti devlete (miri) aittir; sipahiye yalnız vergi gelirini toplama hakkı verilir ve görev karşılığıdır. Feodalitede ise toprak senyörün elindedir ve merkezî otorite zayıftır. Benzer görünen kavramları karşılaştırmak kavram yanılgılarını önler.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler bir müzede Selçuklu dönemine ait sikkeleri inceliyor; sikkelerin üzerindeki yazı, unvan ve tarihlerden yararlanarak dönemin hükümdarları hakkında bilgi topluyor. Öğrencilerin yararlandığı tarihe yardımcı bilim dalı hangisidir?",
+     "o": [
+      "Epigrafi",
+      "Paleografi",
+      "Antropoloji",
+      "Diplomatik",
+      "Nümizmatik"
+     ],
+     "a": 4,
+     "e": "Sikke ve madalyaları inceleyen bilim dalı nümizmatiktir. Epigrafi taş, metal gibi sert malzemeler üzerindeki yazıları (kitabe), paleografi eski yazıları, diplomatik ise belgelerin biçim ve dil özelliklerini inceler.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki öğrenci sorularından hangisi kaynak toplanarak yanıtlanabilecek bir tarihsel araştırma sorusudur?",
+     "o": [
+      "Tarih neden bu kadar sıkıcı bir derstir?",
+      "Geçmişte yaşamak bugünkünden daha mı güzeldi?",
+      "Hangi padişah en iyi insandı?",
+      "1950'lerde ilçemize göçenler neden burayı seçti?",
+      "Tarihte hiç hata yapılmasaydı dünya nasıl olurdu?"
+     ],
+     "a": 3,
+     "e": "İyi bir tarihsel araştırma sorusu belirli bir zaman ve yer içerir, açık uçludur ve kaynaklardan (nüfus kayıtları, sözlü tarih, fotoğraflar) elde edilecek kanıtlarla yanıtlanabilir. Değer yargısı içeren ('en iyi insan') ya da varsayımsal sorular kanıtla yanıtlanamaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Zeynep, 1919 tarihli bir gazete haberini yorumlarken önce dönemin işgal koşullarını, sansür uygulamalarını ve gazetenin hangi çevreye seslendiğini araştırıyor; haberi bu koşullar içinde değerlendiriyor. Zeynep'in kullandığı kaynak okuma stratejisi hangisidir?",
+     "o": [
+      "Ezberleme",
+      "Yalnız yazarı belirleme",
+      "Bağlamlama",
+      "Kronolojik sıralama",
+      "Özetleme"
+     ],
+     "a": 2,
+     "e": "Bir kaynağı üretildiği dönemin siyasi, toplumsal ve kültürel koşulları içine yerleştirerek okumak bağlamlamadır (contextualization); tarihçilerin kaynak okurken kullandığı temel stratejilerdendir. Yalnız yazarı ve tarihi belirlemek kaynağa bakma aşamasıdır; bağlamlama bunun ötesine geçer.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Yusuf 'Osmanlı yöneticileri I. Dünya Savaşı'na neden girdi? Kaybedeceklerini bilmiyorlar mıydı?' diye soruyor. Öğretmenin bu soruyu ele alırken öğrenciye kazandırması gereken bakış açısı hangisidir?",
+     "o": [
+      "Aktörler sonucu bilmiyordu; karar kendi koşullarında anlaşılmalı.",
+      "Yöneticiler sonucu kesin olarak biliyordu ama yine de savaşa girdi.",
+      "Savaşın sonucu önceden belli olduğu için karar tamamen anlamsızdır.",
+      "Tarihî kararları bugünkü bilgilerimize göre yargılamak en doğru yoldur.",
+      "Bu tür sorular tarih dersinde sorulmamalıdır."
+     ],
+     "a": 0,
+     "e": "Bugün bildiğimiz sonuçları geçmişteki insanlar bilmiyordu; kararları o dönemdeki bilgi, seçenek ve beklentiler içinde anlaşılmalıdır. Sonradan bilme (geriye dönük bakış) yanılgısını aşmak tarihsel empati ve bağlamsal düşünmenin parçasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Recep Bey öğrencilere Hunlar, Göktürkler ve Karahanlılarda taht kavgalarını anlatan kaynaklar veriyor; öğrenciler örnekleri karşılaştırıp 'Eski Türk devletlerinde ülkenin hanedanın ortak malı sayılması, taht kavgalarına ve devletlerin bölünmesine yol açmıştır.' sonucuna varıyor. Öğrencilerin yaptığı zihinsel işlem hangisidir?",
+     "o": [
+      "Tek bir olayı ezberleme",
+      "Anakronizm yapma",
+      "Örneklerden genelleme yapma",
+      "Bir kaynağı birebir kopyalama",
+      "Kronolojik hata yapma"
+     ],
+     "a": 2,
+     "e": "Birden çok örneği karşılaştırarak ortak özelliklere dayalı genel bir yargıya ulaşmak genelleme yapmadır (tümevarım). Tarih öğretiminde genellemeler kanıtlarla desteklenmeli ve istisnalara açık tutulmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nesrin Hanım, 19. yüzyılda Osmanlı Tanzimat reformları ile Japonya'daki Meiji modernleşmesini karşılaştıran bir etkinlik yapıyor; öğrenciler iki ülkenin benzer ve farklı yönlerini tablolaştırıyor. Bu etkinliğin temel amacı nedir?",
+     "o": [
+      "İki ülkenin padişah ve imparator adlarını ezberleme",
+      "Hangi ülkenin daha üstün olduğuna karar verme",
+      "Yalnız Japonya tarihini ayrıntılı öğrenme",
+      "Olayları tarihlerine göre sıralamayı öğrenme",
+      "Bağlamın benzer süreçlere etkisini görme"
+     ],
+     "a": 4,
+     "e": "Karşılaştırmalı tarih, benzer görünen süreçleri (modernleşme) farklı toplumsal, siyasi ve ekonomik bağlamlarda inceleyerek ortak ve özgün yönleri ortaya çıkarır. Amaç üstünlük yarışı değil, bağlamın sonuçlar üzerindeki etkisini anlamaktır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kenan Bey, sınıfta toplumda tartışmalı olan bir tarihî konuyu ele alacak. Tartışmalı konuların öğretimiyle ilgili aşağıdaki tutumlardan hangisi en uygundur?",
+     "o": [
+      "Yalnız kendi görüşünü anlatıp öğrencilerden bu görüşü benimsemelerini istemek",
+      "Farklı görüşleri kanıtlarıyla sunup tartıştırmak",
+      "Tartışmalı konuları hiç işlemeden geçmek",
+      "Konuyu yalnız tek bir kaynaktan okutmak",
+      "Öğrencilerin kanıt göstermeden fikir yarıştırmasını teşvik etmek"
+     ],
+     "a": 1,
+     "e": "Tartışmalı konularda öğretmen dengeli bir yaklaşımla farklı bakış açılarını ve bunları destekleyen kanıtları sunmalı, öğrencilerin kanıta dayalı ve saygılı biçimde değerlendirme yapmasını sağlamalıdır. Kendi görüşünü dayatmak ya da konudan kaçmak eleştirel düşünmeyi engeller.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ayşe Hanım, 18. yüzyılda Anadolu'daki bir köyün bir yılını; köylülerin mahkeme kayıtlarındaki anlaşmazlıklarını, evliliklerini ve ürün borçlarını ayrıntılı biçimde inceletiyor; amaç küçük bir ölçekten dönemin toplumsal yapısına dair çıkarımlar yapmaktır. Bu yaklaşım hangisidir?",
+     "o": [
+      "Siyasi tarih",
+      "Askerî tarih",
+      "Hanedan tarihi",
+      "Mikro tarih",
+      "Kronoloji ezberi"
+     ],
+     "a": 3,
+     "e": "Mikro tarih, bir köy, aile ya da birey gibi küçük bir birimi yoğun biçimde inceleyerek daha geniş toplumsal yapı ve zihniyetler hakkında çıkarımlar yapmayı amaçlar. Hanedan ve siyasi tarih ise yönetici seçkinlere ve devlet olaylarına odaklanır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Bülent Bey, Oğuz Kağan Destanı'ndan bir bölümü tarih dersinde kaynak olarak kullanıyor. Öğrencilere destanın kaynak değeriyle ilgili vereceği en doğru yönlendirme hangisidir?",
+     "o": [
+      "Destandaki her olay belgelerle kanıtlanmış kesin bilgidir.",
+      "Destanlar hiçbir koşulda tarihî kaynak olarak kullanılamaz.",
+      "Destan, olaylardan çok toplumun değer ve zihniyetine ışık tutar.",
+      "Destan yalnız bir yazarın kişisel hayal ürünüdür, toplumla ilgisi yoktur.",
+      "Destan yalnız kesin tarih ve yer bilgisi sağlamak için kullanılır."
+     ],
+     "a": 2,
+     "e": "Destanlar sözlü kültürden gelen, toplumun ortak belleğini, değerlerini, devlet ve kahramanlık anlayışını yansıtan ürünlerdir; zihniyet tarihine kaynak olurlar. Ancak olayların kronolojisi ve ayrıntıları için diğer kaynaklarla karşılaştırılmadan kesin bilgi olarak kullanılmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Taner Bey, Akdeniz'in coğrafi koşullarının (iklim, deniz yolları, dağlık kıyılar) yüzyıllar boyunca bölgedeki ticaret, tarım ve yaşam biçimlerini nasıl şekillendirdiğini inceletiyor; tek tek olaylardan çok yavaş değişen yapılar üzerinde duruyor. Bu yaklaşım hangi tarih yazımı anlayışıyla ilişkilidir?",
+     "o": [
+      "Yalnız savaşlara odaklanan askerî tarih",
+      "Hükümdar biyografilerine dayalı anlatı",
+      "Olayları yalnız yıl sırasıyla dizen kronik",
+      "Tek nedenli siyasi tarih anlayışı",
+      "Annales okulunun uzun süre anlayışı"
+     ],
+     "a": 4,
+     "e": "Annales okulu (özellikle Braudel), coğrafya, iklim ve ekonomik yapılar gibi çok yavaş değişen etkenlerin 'uzun süre' içindeki etkisini öne çıkarmış, olay merkezli siyasi tarihe alternatif sunmuştur. Kronik ve hükümdar merkezli anlatılar bu yaklaşımın eleştirdiği geleneksel biçimlerdir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Funda Hanım 1929 Dünya Ekonomik Bunalımı'nı işlerken öğrencilere ilçelerinde o yıllarda yayımlanan yerel bir gazeteden ürün fiyatlarının düşüşünü ve köylülerin borç sorunlarını anlatan haberler okutuyor. Bu uygulamanın temel amacı nedir?",
+     "o": [
+      "Yerel gazetelerin dünya olaylarını hiç yansıtmadığını göstermek",
+      "Bunalımın yalnız büyük sanayi ülkelerini etkilediğini kanıtlamak",
+      "Küresel bir olayın yerel etkilerini görünür kılmak",
+      "Öğrencilerin gazete yazı karakterlerini incelemesini sağlamak",
+      "Bunalımın başlangıç tarihini ezberletmek"
+     ],
+     "a": 2,
+     "e": "Küresel ölçekteki bir olayın öğrencinin kendi yöresindeki somut etkileriyle ilişkilendirilmesi, olayı anlamlı ve yakın kılar; yerel-ulusal-küresel ölçekler arasında bağlantı kurmayı öğretir. Yerel kaynaklar bunalımın tarım üreticilerini de derinden etkilediğini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Serdar Bey 'Osmanlı Devleti'nin gerilemesi' ünitesini 'Bir imparatorluk neden zayıflar?' büyük sorusu etrafında düzenliyor; her ders bu soruya yeni kanıtlar ekleyerek ilerliyor ve ünite sonunda öğrenciler kendi yanıtlarını yazıyor. Bu düzenlemenin temel yararı nedir?",
+     "o": [
+      "Öğrenmeyi anlamlı bir soru çevresinde bütünleştirmesi",
+      "Ünitedeki bilgilerin birbirinden bağımsız ezberlenmesi",
+      "Öğretmenin ders hazırlığını tamamen ortadan kaldırması",
+      "Öğrencilerin hiç kaynak okumasına gerek kalmaması",
+      "Ünitenin yalnız tarih sıralamasına indirgenmesi"
+     ],
+     "a": 0,
+     "e": "Ünitenin temel (anahtar) bir soru etrafında düzenlenmesi bilgileri parçalar hâlinde ezberlemek yerine anlamlı bir soruyu yanıtlamak için kullanmayı sağlar; öğrenciler kanıt biriktirip kendi açıklamalarını geliştirir. Bu yaklaşım öğrencinin dersi anlamlı bulmasını destekler.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Gizem Hanım öğrencilerden 29 Ekim 1923 tarihli bir gazetenin ilk sayfasını hazırlamalarını istiyor ve 'Sayfanızda o gün henüz bilinmeyen olaylar, o dönemde kullanılmayan araçlar ya da sözcükler bulunmamalı.' uyarısını yapıyor. Öğretmenin bu uyarıyla önlemek istediği hata hangisidir?",
+     "o": [
+      "Kronolojik sıralama",
+      "Kanıt kullanma",
+      "Tarihsel empati",
+      "Anakronizm",
+      "Neden-sonuç ilişkisi"
+     ],
+     "a": 3,
+     "e": "Bir olguyu ait olmadığı zamana yerleştirmek anakronizmdir; örneğin 1923 gazetesinde sonraki yıllarda yaşanan olaylardan söz etmek ya da dönemde bulunmayan araçlara yer vermek. Dönem gazetesi hazırlama etkinliği bağlamsal düşünmeyi destekler.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Bora, Osmanlı belgelerinde geçen 'millet' sözcüğünü bugünkü 'ulus' anlamıyla okuyarak 'Osmanlı'da her etnik grup ayrı bir millet sayılıyordu.' diyor. Öğretmenin vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Sözcüklerin anlamı tarih boyunca hiç değişmez.",
+      "'Millet' burada dinî topluluk anlamındadır.",
+      "Osmanlı belgelerinde 'millet' sözcüğü hiç kullanılmamıştır.",
+      "'Millet' Osmanlı'da yalnız askerî birlikleri ifade ederdi.",
+      "'Millet' sözcüğü yalnız Cumhuriyet döneminde kullanılmıştır."
+     ],
+     "a": 1,
+     "e": "Osmanlı yönetiminde 'millet' ağırlıklı olarak dinî-mezhepsel toplulukları (Müslüman, Rum Ortodoks, Ermeni, Yahudi vb.) ifade ederdi; bugünkü 'ulus' anlamı daha sonra yaygınlaşmıştır. Tarihsel kavramları dönemin anlamıyla okumak şimdicilik ve anakronizmi önler.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Ceyda, bir savaş sırasında yayımlanmış ve düşman tarafı aşağılayan bir propaganda broşürünü 'Bu kaynak taraflı olduğu için hiçbir işe yaramaz, çöpe atılmalı.' diye değerlendiriyor. Öğretmenin vereceği en uygun yanıt hangisidir?",
+     "o": [
+      "Taraflı kaynaklar tarih araştırmasında hiçbir koşulda kullanılmaz.",
+      "Broşürdeki bütün bilgiler doğru olduğu için doğrudan kabul edilmelidir.",
+      "Taraflı kaynak, üreticisinin amacına kanıttır.",
+      "Yalnız tarafsız kaynaklar tarihî kaynak sayılabilir.",
+      "Kaynağın taraflı olup olmadığı tarihçiyi ilgilendirmez."
+     ],
+     "a": 2,
+     "e": "Her kaynak bir bakış açısı taşır; propaganda broşürü olaylar hakkında güvenilir olmayabilir, ancak üreticisinin amacını, hedef kitlesini ve dönemin propaganda dilini incelemek için güçlü bir kanıttır. Önemli olan kaynağa hangi soruyu sorduğumuzdur.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Yıldız Hanım, programdaki tüm konuları yüzeysel biçimde yetiştirmek yerine az sayıda konuyu kaynaklar ve tartışmalarla derinlemesine işlemeyi, diğer konuları ise kısa bağlantılarla vermeyi tercih ediyor. Bu tercihin tarih öğretimine en önemli katkısı nedir?",
+     "o": [
+      "Öğrencilerin daha çok tarih ve ad ezberlemesi",
+      "Tarihsel düşünmenin derinleşmesi",
+      "Ders kitabının hiç kullanılmaması",
+      "Sınavlarda yalnız bilgi sorularının sorulması",
+      "Konuların birbirinden tamamen kopuk öğrenilmesi"
+     ],
+     "a": 1,
+     "e": "Kapsamı daraltıp derinliği artırmak (az ama derin), öğrencilere kaynak inceleme, kanıt kullanma ve yorum gibi becerileri gerçek bağlamlarda uygulama fırsatı verir. Yüzeysel kapsama ise bilgilerin ezberlenip unutulmasına yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Tarık Bey ünitenin başında tahtaya üç sütunlu bir tablo çiziyor: 'Ne biliyorum?', 'Ne öğrenmek istiyorum?', 'Ne öğrendim?'. Öğrenciler ilk iki sütunu ünite başında, son sütunu ünite sonunda dolduruyor. Bu teknik hangisidir?",
+     "o": [
+      "Bil-İste-Öğren",
+      "Kavram haritası",
+      "Zaman şeridi",
+      "Balık kılçığı",
+      "Venn şeması"
+     ],
+     "a": 0,
+     "e": "Bil-İste-Öğren (BİÖ/KWL) tablosu, öğrencilerin ön bilgilerini harekete geçirir, merak ettikleri soruları belirlemelerini sağlar ve ünite sonunda öğrendiklerini fark ettirerek üstbilişsel farkındalık kazandırır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ercan Bey, İpek Yolu konusunu işlerken öğrencilerden güzergâh üzerindeki dağları, çölleri ve geçitleri bir haritada işaretlemelerini, kervansarayların neden belirli aralıklarla kurulduğunu tartışmalarını istiyor. Bu etkinlik en çok neyi amaçlar?",
+     "o": [
+      "Yalnız kervansaray adlarını ezberlemeyi",
+      "Harita boyama becerisini puanlamayı",
+      "İpek Yolu'nun tarihini tek bir tarihe indirgemeyi",
+      "Tarih ile coğrafya arasında ilişki kurmayı",
+      "Ticaret yollarını yalnız günümüz sınırlarıyla göstermeyi"
+     ],
+     "a": 3,
+     "e": "Doğal koşulların (çöller, geçitler, su kaynakları) ticaret yollarının güzergâhını ve kervansarayların yerini nasıl belirlediğini incelemek tarih ile coğrafyayı ilişkilendirir. Disiplinlerarası bu yaklaşım tarihsel olayların mekânsal boyutunu anlamayı sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nur Hanım, Tanzimat döneminde yaşamış bir Osmanlı bürokratının hayatını; aldığı eğitim, öğrendiği yabancı dil, Avrupa'daki görevleri ve döndükten sonra yaptıkları üzerinden inceletiyor; öğrencilerden bu yaşam öyküsünün dönemin değişimlerini nasıl yansıttığını yazmalarını istiyor. Bu yaklaşımın temel yararı hangisidir?",
+     "o": [
+      "Tarihin yalnız büyük kişilerin iradesiyle yapıldığını göstermesi",
+      "Bireyin yaşamı üzerinden dönemin yapısını somutlaştırması",
+      "Öğrencilerin bu kişiyi kahraman olarak benimsemesini sağlaması",
+      "Dönemin diğer toplumsal kesimlerini incelemeyi gereksiz kılması",
+      "Kişinin doğum ve ölüm tarihlerini ezberletmesi"
+     ],
+     "a": 1,
+     "e": "Biyografi, soyut dönem özelliklerini (modernleşme, eğitim reformları, Avrupa ile ilişkiler) bir insanın yaşamı üzerinden somutlaştırır ve öğrencinin ilgisini çeker. Ancak birey dönemin bağlamı içinde ele alınmalı, tarih yalnız büyük kişilerin eseri gibi sunulmamalıdır.",
+     "l": 2
     }
    ]
   },
@@ -2241,6 +2631,396 @@
      ],
      "a": 1,
      "e": "Sergi tasarlamak öğrenciyi küratör rolüne sokar: Hangi nesnelerin seçileceği, nasıl açıklanacağı ve hangi sırayla sunulacağı kararları yorum gerektirir. Böylece öğrenci müzelerdeki ve ders kitaplarındaki anlatıların da seçim ve yorum içerdiğini fark eder.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Selma Hanım, 1930'larda bir mitingde çekilmiş, kalabalık ve coşkulu bir topluluğu gösteren fotoğrafı öğrencilere inceletiyor. Öğrencilerin bu fotoğrafı kaynak olarak değerlendirirken soracağı en işlevsel soru hangisidir?",
+     "o": [
+      "Fotoğraftaki insanların hepsinin adları nelerdir?",
+      "Fotoğraf neden renkli değil de siyah-beyazdır?",
+      "Fotoğraf makinesinin markası ve modeli neydi?",
+      "Kadraj dışında ne kalmış olabilir?",
+      "Bu fotoğraf bugün çekilseydi kaç kişi beğenirdi?"
+     ],
+     "a": 3,
+     "e": "Fotoğraf gerçeğin bir kesitidir; fotoğrafçının seçtiği açı, an ve kadraj izleyicinin algısını yönlendirir. Kadraj dışında kalanı sorgulamak, fotoğrafın amacını ve bakış açısını eleştirel biçimde değerlendirmeyi sağlar. Makine markası ya da renk tercihi tarihsel yorum için belirleyici değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler Cumhuriyet'in ilk yıllarında yapılan iki nüfus sayımının okuryazarlık verilerini karşılaştırıp 'Okuryazarlık oranı şu kadar arttı.' sonucuna ulaşmak istiyor. Öğretmenin uyarması gereken en önemli nokta hangisidir?",
+     "o": [
+      "Sayısal veriler tarih derslerinde hiçbir zaman kullanılmamalıdır.",
+      "Resmî istatistikler her zaman tam ve hatasız kabul edilmelidir.",
+      "Yalnız son sayımın verisi kullanılmalı, eskisi yok sayılmalıdır.",
+      "İstatistikler ancak grafiğe dönüştürüldüğünde kaynak sayılır.",
+      "İki sayımda 'okuryazar' tanımı aynı mıdır?"
+     ],
+     "a": 4,
+     "e": "İstatistiksel kaynaklar karşılaştırılırken kavramların tanımı, kategoriler ve sayım yöntemi değişmiş olabilir; örneğin hangi alfabede okuma yazmanın sayıldığı sonuçları etkiler. Resmî istatistikler de eleştirel olarak değerlendirilmelidir; sayısal veriler tarih öğretiminde değerli kaynaklardır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Halil Bey, I. Dünya Savaşı sırasında cepheden ailesine mektup yazan bir askerin mektubunu sınıfta inceletiyor. Öğrencilerin bu kaynakla ilgili yapacağı değerlendirmelerden hangisi en isabetlidir?",
+     "o": [
+      "Mektup resmî bir belge olduğu için savaşın bütün askerî ayrıntılarını eksiksiz içerir.",
+      "Mektup ikincil kaynaktır, çünkü savaştan çok sonra bir tarihçi tarafından yazılmıştır.",
+      "Mektup kişisel olduğu için tarihî kaynak olarak hiçbir değer taşımaz.",
+      "Mektuptaki her bilgi diğer kaynaklara gerek kalmadan doğru kabul edilmelidir.",
+      "Duyguları yansıtır; ancak sansür içeriği etkilemiş olabilir."
+     ],
+     "a": 4,
+     "e": "Cepheden yazılan mektuplar savaşın gündelik yaşamını ve duygularını yansıtan birincil kaynaklardır. Ancak askerî yazışmalarda sansür uygulanabildiği, yazarın aileyi kaygılandırmamak için bazı şeyleri gizleyebileceği dikkate alınmalıdır. Kişisel kaynaklar tarihî değer taşır ama diğer kaynaklarla karşılaştırılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kaan Bey öğrencilerini bir höyükteki kazı alanına götürüyor; kazı görevlisi üst üste yığılmış farklı yerleşim tabakalarını gösteriyor. Öğrencilerin tabakaların göreceli yaşıyla ilgili çıkarması gereken temel ilke hangisidir?",
+     "o": [
+      "Bozulmamış dizilimde alttaki tabaka daha eskidir.",
+      "Üstteki tabaka her zaman en eski yerleşime aittir.",
+      "Tabakaların sırası yaşları hakkında hiçbir bilgi vermez.",
+      "Kalın tabakalar her zaman ince tabakalardan eskidir.",
+      "Tüm tabakalar aynı dönemde oluşmuş olmalıdır."
+     ],
+     "a": 0,
+     "e": "Tabakalanma (stratigrafi) ilkesine göre bozulmamış bir dizilimde alttaki tabakalar önce, üsttekiler sonra oluşmuştur; bu yüzden alttaki daha eskidir. Tabaka kalınlığı yaş göstergesi değildir; yerleşimin süresi ya da yoğunluğuyla ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler bir kentte yaşanan yangını anlatan iki kaynağı karşılaştırıyor: Birincisi yangın gününü, yangından sorumlu tutulma kaygısı taşıyan mahalle yöneticisinin aynı gün yazdığı rapor; ikincisi olaydan elli yıl sonra yerel bir tarihçinin farklı tanıklıkları ve kayıtları karşılaştırarak yazdığı inceleme. Öğretmenin bu karşılaştırmadan çıkarmalarını istediği sonuç hangisidir?",
+     "o": [
+      "Olay günü yazılan kaynak her zaman en güvenilir olandır.",
+      "Olaya yakınlık tek başına güvenilirlik ölçütü değildir.",
+      "Sonradan yazılan kaynaklar her zaman güvenilmezdir.",
+      "İki kaynaktan yalnız daha kısa olanı dikkate alınmalıdır.",
+      "Yönetici raporu resmî olduğu için sorgulanamaz."
+     ],
+     "a": 1,
+     "e": "Birincil kaynaklar olaya yakınlık sağlar, ancak yazarın çıkarı ve amacı (burada sorumluluktan kaçınma kaygısı) içeriği etkileyebilir. Sonradan yazılmış ama kaynakları karşılaştıran bir inceleme bazı açılardan daha dengeli olabilir. Güvenilirlik; yakınlık, yazarın konumu, amacı ve diğer kaynaklarla tutarlılık birlikte değerlendirilerek belirlenir.",
+     "l": 3
+    },
+    {
+     "q": "Sözlü tarih görüşmesi yapan öğrenci Ece'ye görüştüğü kişi, anlattıklarının bir bölümünün yayımlanmasını istemediğini sonradan bildiriyor. Öğretmenin Ece'ye vereceği doğru yönerge hangisidir?",
+     "o": [
+      "Kayıt yapıldığı için o bölümü yine de yayımlamak",
+      "Kişinin adını değiştirerek bölümü izin almadan kullanmak",
+      "Bölümü özetleyip kişiye haber vermeden yayımlamak",
+      "O bölümü çalışmadan çıkarıp kişinin isteğine uymak",
+      "Kaydı tamamen silip başka hiçbir bilgiyi kullanmamak"
+     ],
+     "a": 3,
+     "e": "Sözlü tarihte görüşülen kişinin onayı ve kendi anlatımı üzerindeki söz hakkı temel etik ilkedir; paylaşılmasını istemediği bölüm çıkarılmalıdır. Ad değiştirmek ya da özetlemek onayın yerini tutmaz. Kişinin izin verdiği diğer bölümler kullanılmaya devam edebilir.",
+     "l": 1
+    },
+    {
+     "q": "Okulunun yakınında müze bulunmayan öğretmen Nihan Hanım, öğrencileriyle bir müzenin çevrimiçi sanal turunu yapıyor; öğrenciler eserleri yakınlaştırıp etiket bilgilerini inceliyor. Bu uygulamanın en önemli yararı nedir?",
+     "o": [
+      "Ulaşılamayan müze koleksiyonlarına erişim sağlaması",
+      "Gerçek müze ziyaretinin değerini tamamen ortadan kaldırması",
+      "Öğrencilerin eserlere dokunarak inceleme yapmasını sağlaması",
+      "Müze eğitiminde öğretmen rehberliğini gereksiz kılması",
+      "Eserlerin gerçek boyut ve dokusunu birebir yansıtması"
+     ],
+     "a": 0,
+     "e": "Sanal müze turları uzaktaki koleksiyonlara erişim imkânı verir ve eserleri yakınlaştırarak incelemeyi sağlar. Ancak gerçek ziyaretteki boyut, doku ve mekân deneyiminin yerini tam tutmaz; öğretmenin hazırladığı görev ve sorular yine gereklidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Burak Bey öğrencileriyle kentin eski çarşısında yürüyor; öğrenciler dar ve dolambaçlı sokakları, 1930'larda açılmış geniş ve düz caddelerle karşılaştırıyor. Bu gözlemden çıkarılabilecek en uygun tarihsel yorum hangisidir?",
+     "o": [
+      "Dar sokaklar kentin hiç planlanmadığını ve yöneticisiz olduğunu kanıtlar.",
+      "Geniş caddeler kentin tamamının aynı dönemde kurulduğunu gösterir.",
+      "Kentin farklı dönemlerdeki planlama anlayışları dokuda iz bırakmıştır.",
+      "Sokak genişliklerinin tarihle hiçbir ilişkisi yoktur.",
+      "Eski çarşı bölümü yalnız yakın zamanda yapılmış bir dekordur."
+     ],
+     "a": 2,
+     "e": "Kent dokusu bir tarihî kaynak gibi okunabilir: Eski çarşının organik sokak dokusu ile Cumhuriyet dönemi imar anlayışıyla açılan düz caddeler, farklı dönemlerin ihtiyaç ve planlama anlayışlarını yansıtır. Dar sokaklar 'plansızlık' değil, döneminin koşullarına göre gelişmiş bir düzen olarak yorumlanmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Defne Hanım, öğrencilerinden bir müzenin küratörleri olduklarını hayal etmelerini; 'Cumhuriyet'in ilk yıllarında okul hayatı' sergisi için nesne seçip etiket metinleri yazmalarını ve sergiyi 'müze yönetimine' savunmalarını istiyor. Bu drama tekniği hangisidir?",
+     "o": [
+      "Donuk imge",
+      "Vicdan koridoru",
+      "Uzman maskesi",
+      "Düşünce izleme",
+      "Pandomim"
+     ],
+     "a": 2,
+     "e": "Uzman maskesi (mantle of the expert) tekniğinde öğrenciler bir uzman ekibin rolüne girerek gerçekçi bir görevi yürütür; bu rol, bilgiyi araştırma ve kullanma sorumluluğu yükler. Donuk imge hareketsiz sahne, vicdan koridoru bir karar anındaki karşıt sesler, düşünce izleme ise rolün iç sesinin seslendirilmesidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Orhan Bey, drama etkinliğinde kendisi bir 19. yüzyıl köy muhtarı rolüne giriyor ve öğrencilerle köylüler olarak konuşup onları yeni vergi düzenlemesi hakkında karar almaya yönlendiriyor. Öğretmenin kullandığı teknik hangisidir?",
+     "o": [
+      "Donuk imge",
+      "Rolde öğretmen",
+      "Düz anlatım",
+      "Pandomim",
+      "Gösteri deneyi"
+     ],
+     "a": 1,
+     "e": "Rolde öğretmen tekniğinde öğretmen bir karaktere bürünerek dramanın içinden etkinliği yönlendirir, gerilim yaratır ve öğrencilerin düşünmesini derinleştirir. Bu sırada öğretmen otorite olarak değil, kurgunun bir parçası olarak öğrencilerle etkileşir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Selin Hanım, 1960'larda çekilmiş ve Osmanlı'nın kuruluş dönemini anlatan bir sinema filmini derste kullanıyor ve öğrencilerden filmin hangi dönemin bakış açısını yansıttığını tartışmalarını istiyor. Öğretmenin vurgulamak istediği düşünce hangisidir?",
+     "o": [
+      "Film anlattığı dönemin birebir ve tarafsız bir kaydıdır.",
+      "Film, yapıldığı dönemin bakışına da kaynaktır.",
+      "Tarih filmleri hiçbir koşulda derste kullanılmamalıdır.",
+      "Film yalnız oyunculuğu bakımından değerlendirilmelidir.",
+      "Eski filmler yeni filmlere göre her zaman daha doğrudur."
+     ],
+     "a": 1,
+     "e": "Tarih filmleri anlattıkları dönemden çok, yapıldıkları dönemin bakış açısını, ideallerini ve kaygılarını yansıtabilir; bu yüzden ikili bir kaynak değeri taşır. Film anlattığı dönemin kaydı değildir; eleştirel biçimde ve diğer kaynaklarla karşılaştırılarak kullanılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler 16. yüzyılda bir Osmanlı haritacısının çizdiği bir Akdeniz haritası ile bugünkü bir tarih atlasındaki '16. yüzyılda Osmanlı Devleti' haritasını karşılaştırıyor. Bu iki haritanın kaynak türüyle ilgili doğru değerlendirme hangisidir?",
+     "o": [
+      "İkisi de 16. yüzyılı gösterdiği için birincil kaynaktır.",
+      "İkisi de harita olduğu için kaynak sayılmaz.",
+      "Atlas haritası birincil, 16. yüzyıl haritası ikincil kaynaktır.",
+      "Eski harita güncel olmadığı için kaynak değeri taşımaz.",
+      "Eski harita birincil, atlas haritası ikincildir."
+     ],
+     "a": 4,
+     "e": "Dönemin haritacısının çizdiği harita, o dönemin coğrafi bilgisini ve dünya görüşünü yansıtan birincil kaynaktır. Bugünkü atlas haritası ise tarihçilerin araştırmalarına dayanan sonradan yapılmış bir yorum olduğu için ikincil kaynaktır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Engin Bey, Cumhuriyet'in ilk yıllarında basılan posta pullarını inceletiyor; pullarda demiryolları, fabrikalar, tarım ve eğitim imgelerinin öne çıktığını gören öğrencilerden bir çıkarım yapmalarını istiyor. Öğrencilerin yapacağı en uygun çıkarım hangisidir?",
+     "o": [
+      "O dönemde ülkede hiç tarım yapılmıyordu.",
+      "Devlet kalkınma imgesini öne çıkarmak istemiştir.",
+      "Pullar yalnız süsleme amacıyla basılmış, mesaj taşımaz.",
+      "Pullardaki her yapı o yıl tamamlanmış durumdaydı.",
+      "Posta hizmetleri dönemin en önemli sanayi koluydu."
+     ],
+     "a": 1,
+     "e": "Pullar, paralar ve resmî afişler gibi devletin ürettiği görseller, devletin kendini nasıl sunmak istediğini yansıtır. İmgelerin seçimi kalkınma ve modernleşme mesajı taşır; ancak pullardaki her yapının o anda tamamlanmış olduğu sonucu kanıtla desteklenmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Tunç, ödevi için yalnız açık erişimli bir çevrimiçi ansiklopedideki bir maddeyi kopyalayıp kaynak olarak gösteriyor. Öğretmenin yapacağı en uygun yönlendirme hangisidir?",
+     "o": [
+      "Ansiklopedideki bilgiyi hiç sorgulamadan kullanmasına izin vermek",
+      "Çevrimiçi kaynakların tamamının yasak olduğunu söylemek",
+      "Ödevi yalnız yazı uzunluğuna göre puanlamak",
+      "Maddeyi kelime değiştirerek yeniden yazmasını istemek",
+      "Maddenin dayandığı kaynakları bulup onları incelemesini istemek"
+     ],
+     "a": 4,
+     "e": "Açık ansiklopediler başlangıç için yararlı olabilir; ancak öğrenci maddenin kaynakçasındaki asıl kaynaklara ulaşıp onları değerlendirmeli ve bilgiyi doğrulamalıdır. Kelime değiştirerek yeniden yazmak kaynak kullanımı ve özgünlük sorununu çözmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Gönül Hanım 'Kurtuluş Savaşı' konulu bir drama etkinliği sırasında, öğrencilerin rollerine uygun gerekçeler üretip üretmediğini, iş birliğini ve dönemin koşullarını yansıtıp yansıtmadığını kısa notlarla kaydediyor. Öğretmenin kullandığı ölçme aracı hangisidir?",
+     "o": [
+      "Çoktan seçmeli başarı testi",
+      "Boşluk doldurma testi",
+      "Gözlem formuna anekdot kaydı",
+      "Doğru-yanlış testi",
+      "Eşleştirme testi"
+     ],
+     "a": 2,
+     "e": "Drama gibi süreç odaklı etkinliklerde öğrenci davranışlarının o anda gözlenip kısa notlarla kaydedilmesi (anekdot kaydı, gözlem formu) uygun ölçme yoludur. Kâğıt-kalem testleri etkinlik sırasındaki performansı yakalayamaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Pelin Hanım, öğrencilerin üç sorulu açık uçlu tarih sınavını okurken önceki yanıtların ve öğrenci adlarının puanlamayı etkilemesini önlemek istiyor. Bu amaçla en uygun uygulama hangisidir?",
+     "o": [
+      "Her öğrencinin kâğıdını tek seferde baştan sona puanlamak",
+      "Önce en başarılı bildiği öğrencilerin kâğıtlarını okumak",
+      "Adları kapatıp soru soru puanlamak",
+      "Yanıt anahtarı kullanmadan genel izlenime göre not vermek",
+      "Kâğıtları yalnız yazı güzelliğine göre puanlamak"
+     ],
+     "a": 2,
+     "e": "Öğrenci adını görmek ve aynı kâğıttaki önceki yanıtlar sonraki puanları etkileyebilir (hale etkisi). Adların kapatılması ve bir sorunun tüm kâğıtlarda sırayla, bir yanıt anahtarı ya da dereceli puanlama anahtarıyla puanlanması puanlayıcı tutarlılığını artırır.",
+     "l": 3
+    },
+    {
+     "q": "Mahallelerinin tarihini araştıran öğrenciler, komşularının adlarını, adreslerini ve aile içi anlaşmazlıklarını ayrıntılarıyla içeren bir internet sayfası hazırlamak istiyor. Öğretmenin vereceği doğru yönlendirme hangisidir?",
+     "o": [
+      "Yerel tarih çalışmasında her bilgi sınırsız paylaşılabilir.",
+      "Komşuların bilgisi olmadan bütün ayrıntılar yayımlanmalıdır.",
+      "Yerel tarih çalışmalarında kişilerle hiç görüşülmemelidir.",
+      "Kişisel bilgi ancak izinle paylaşılmalıdır.",
+      "Yalnız ünlü kişilerin bilgileri izinsiz paylaşılabilir."
+     ],
+     "a": 3,
+     "e": "Yerel tarih ve sözlü tarih çalışmalarında kişilerin mahremiyeti ve kişisel verileri korunmalıdır; paylaşım için açık izin alınmalı ve yalnız çalışmanın amacına hizmet eden bilgiler kullanılmalıdır. Aile içi anlaşmazlıklar gibi özel bilgiler yayımlanmamalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler ilçelerinde geleneksel bakırcılık zanaatını sürdüren bir ustayla görüşüyor; ustanın bilgisini, tekniklerini ve atölyedeki gelenekleri kaydediyor. Öğrencilerin belgelediği miras türü hangisidir?",
+     "o": [
+      "Yalnız taşınmaz kültür varlığı",
+      "Yalnız arkeolojik buluntu",
+      "Doğal miras alanı",
+      "Yalnız arşiv belgesi",
+      "Somut olmayan kültürel miras"
+     ],
+     "a": 4,
+     "e": "Geleneksel el sanatlarına ilişkin bilgi ve beceriler, sözlü gelenekler, ritüeller ve gösteriler somut olmayan kültürel miras kapsamındadır. Ustanın ürettiği bakır kaplar somut nesnelerdir, ancak zanaat bilgisinin kendisi somut olmayan mirastır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Arif Bey öğrencilerinden okulun 50. yılında açılmak üzere bir zaman kapsülü hazırlamalarını istiyor ve 'Gelecekteki tarihçiler bizi anlamak için neye ihtiyaç duyar? Neyi koyarsak bizi yanlış tanırlar?' diye soruyor. Etkinlik en çok hangi anlayışı geliştirir?",
+     "o": [
+      "Tarihî nesnelerin her zaman tesadüfen korunduğunu kabul etme",
+      "Bugünün tarihle hiçbir ilişkisi olmadığını düşünme",
+      "Geçmişin tamamının kaynaklarla eksiksiz bilinebildiğini düşünme",
+      "Zaman kapsülünün yalnız eğlence amacı taşıdığını kavrama",
+      "Kaynakların seçilerek üretildiğini ve korunduğunu fark etme"
+     ],
+     "a": 4,
+     "e": "Zaman kapsülü hazırlarken öğrenciler neyin saklanıp neyin dışarıda bırakılacağına karar verir; bu da tarihçilerin elindeki kaynakların seçici biçimde üretilip korunduğunu ve geçmişin eksik temsil edildiğini fark ettirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Selçuk Bey, öğrencilerden ilçelerindeki eski bir köprünün tarihini, köprüyü kullananlarla yaptıkları görüşmeler ve arşiv fotoğraflarıyla anlatan kısa bir sesli yayın (podcast) hazırlamalarını istiyor. Bu performans görevinin değerlendirilmesinde en uygun araç hangisidir?",
+     "o": [
+      "Yalnız yayının süresine bakarak verilen not",
+      "Öğretmenin yayını dinlemeden verdiği genel izlenim",
+      "Yalnız ses kalitesine göre yapılan puanlama",
+      "Önceden paylaşılan dereceli puanlama anahtarı",
+      "Dinleyici sayısına göre yapılan sıralama"
+     ],
+     "a": 3,
+     "e": "Ürün odaklı performans görevleri; kaynak kullanımı, tarihsel doğruluk, kanıta dayalı anlatım ve sunum gibi ölçütleri içeren, öğrencilerle önceden paylaşılmış dereceli puanlama anahtarıyla değerlendirilmelidir. Süre, ses kalitesi ya da dinlenme sayısı tarihsel öğrenmeyi yansıtmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler bir kasabanın 17. yüzyıldaki pazarını anlatan bir seyahatname bölümü ile aynı yıllara ait kadı sicilindeki narh (fiyat) kayıtlarını karşılaştırıyor; seyahatnamede abartılı görünen bazı bilgilerin sicille desteklenmediğini fark ediyor. Öğrencilerin kullandığı kaynak çalışması stratejisi hangisidir?",
+     "o": [
+      "Tek bir kaynağı ezberleme",
+      "Kaynakları tarihine göre sıralama",
+      "Kaynağın yalnız dilini inceleme",
+      "Kaynakları birbiriyle doğrulama",
+      "Kaynağı özetleyip bırakma"
+     ],
+     "a": 3,
+     "e": "Bir kaynaktaki bilgiyi başka kaynaklarla karşılaştırarak desteklenip desteklenmediğini sınamak doğrulamadır (corroboration). Farklı türdeki kaynakları birlikte kullanmak, tek bir kaynağın abartı ya da eksikliklerini fark etmeyi sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Bir tarihçinin 1980'lerde yazdığı ve Lale Devri'ni yorumlayan kitabı, öğretmen Kevser Hanım'ın sınıfında iki farklı araştırma için kullanılıyor: Birinci grup Lale Devri'ni, ikinci grup ise 1980'lerde Osmanlı tarihinin nasıl yazıldığını araştırıyor. Kitabın kaynak türüyle ilgili doğru değerlendirme hangisidir?",
+     "o": [
+      "Birinci grup için ikincil, ikinci için birincildir.",
+      "Her iki grup için de birincil kaynaktır.",
+      "Her iki grup için de ikincil kaynaktır.",
+      "Birinci grup için birincil, ikinci grup için ikincil kaynaktır.",
+      "Basılı kitap olduğu için hiçbir grup için kaynak sayılmaz."
+     ],
+     "a": 0,
+     "e": "Bir kaynağın birincil ya da ikincil olması sorulan soruya göre değişir. Kitap Lale Devri için sonradan yapılmış bir yorumdur (ikincil); ancak 1980'lerin tarih yazımını inceleyen grup için o dönemin tarihçisinin bakışını doğrudan yansıtan birincil bir kaynaktır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Emel Hanım, 1940'lara ait bir ilkokul karnesini öğrencilere inceletiyor. Öğrencilerin bu kaynaktan çıkarabileceği en uygun bilgi hangisidir?",
+     "o": [
+      "Öğrencinin yetişkinlikte hangi mesleği seçtiği",
+      "Dönemin okutulan dersleri ve not verme biçimi",
+      "Ülkenin o yılki dış politika kararları",
+      "Okulun bulunduğu ildeki bütün öğrencilerin başarısı",
+      "Öğretmenin kişisel düşünceleri ve ailesi"
+     ],
+     "a": 1,
+     "e": "Karne, dönemin ders adlarını, not ölçeğini ve okul düzenini gösteren gündelik bir belgedir. Tek bir karneden bütün ilin başarısı ya da dış politika gibi geniş sonuçlar çıkarılamaz; kaynağın sınırları içinde kalan çıkarımlar yapılmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Recai Bey, öğrencilerin evden getirdiği eski radyo, dikiş makinesi, el yazması mektup gibi eşyalarla sınıfta küçük bir müze kuruyor ve her öğrenciden getirdiği nesne için bir müze etiketi hazırlamasını istiyor. Etikette yer alması en gerekli bilgiler hangisidir?",
+     "o": [
+      "Yalnız nesnenin bugünkü satış fiyatı",
+      "Yalnız nesneyi getiren öğrencinin karne notu",
+      "Nesnenin adı, tarihi, kullanım amacı ve kaynağı",
+      "Nesnenin renginin öğrenciye hissettirdikleri",
+      "Nesnenin en çok kimin hoşuna gittiği"
+     ],
+     "a": 2,
+     "e": "Müze etiketi (künye) nesnenin ne olduğunu, hangi döneme ait olduğunu, ne için kullanıldığını ve nereden geldiğini kısaca bildirir. Sınıf müzesi, öğrencilerin nesneleri tarihî kaynak olarak tanımlamayı ve sunmayı öğrenmesini sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hacer Hanım, bir Osmanlı çarşı resmini öğrencilere gösterip üç sütunlu bir tablo doldurtuyor: 'Ne görüyorum?', 'Bundan ne çıkarıyorum?', 'Neyi merak ediyorum?'. Bu tablonun temel amacı nedir?",
+     "o": [
+      "Resmin ressamını ve tarihini ezberlemek",
+      "Resmin renklerini en doğru biçimde kopyalamak",
+      "Resmi tek bir doğru yoruma bağlamak",
+      "Gözlemi çıkarımdan ayırıp yeni sorular üretmek",
+      "Resmin satış değerini tahmin etmek"
+     ],
+     "a": 3,
+     "e": "Görsel kaynak incelemesinde doğrudan görülen ile ondan yapılan yorumu ayırmak, kanıta dayalı akıl yürütmenin temelidir; merak edilen sorular ise başka kaynaklara yönelmeyi sağlar. Etkinlik tek doğru yorumu değil, gerekçeli çıkarımları teşvik eder.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ayla Hanım, 19. yüzyıl sonunda bir fotoğraf stüdyosunda çekilmiş, yöresel kıyafetli bir köylü ailesini gösteren fotoğrafı inceletiyor. Öğrenci Kerem 'Bu fotoğraf köylülerin gündelik yaşamını olduğu gibi gösteriyor.' diyor. Öğretmenin dikkat çekmesi gereken nokta hangisidir?",
+     "o": [
+      "Stüdyo fotoğrafı sahnelenmiş olabilir.",
+      "Eski fotoğraflar her zaman anı birebir ve tarafsız biçimde kaydeder.",
+      "Fotoğraflar tarihî kaynak olarak hiçbir zaman kullanılamaz.",
+      "Fotoğraf siyah-beyaz olduğu için bilgi değeri taşımaz.",
+      "Fotoğraftaki kıyafetler kesinlikle her gün giyilen kıyafetlerdir."
+     ],
+     "a": 0,
+     "e": "Dönemin stüdyo fotoğraflarında poz, kıyafet ve dekor fotoğrafçı ya da müşteri tarafından seçilir; bazen kostümler stüdyoda sağlanırdı. Bu yüzden fotoğraf gündelik yaşamı değil, kurgulanmış bir imgeyi yansıtabilir. Görsel kaynakların üretim koşullarını sorgulamak gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ümit Bey, 'II. Meşrutiyet'in ilanı' canlandırması bittikten sonra öğrencilerden rollerinden çıkmalarını, ardından 'Rolünüzdeki kişi neler hissetti? Bu tutumu hangi kanıtlara dayandırdınız?' sorularıyla çember hâlinde konuşmalarını istiyor. Bu aşamanın dramadaki işlevi nedir?",
+     "o": [
+      "Deneyimi tartışarak tarihsel bilgiye dönüştürme",
+      "Öğrencileri yalnız oyunculuklarına göre sıralama",
+      "Canlandırmayı aynen tekrarlamaya hazırlık yapma",
+      "Dersin kalan süresini serbest zaman olarak kullanma",
+      "Öğrencilere kostümlerini toplatma"
+     ],
+     "a": 0,
+     "e": "Dramanın değerlendirme (tartışma) aşaması, rolde yaşanan deneyimin sorgulanmasını, kanıtlarla ilişkilendirilmesini ve tarihsel kavrayışa dönüşmesini sağlar. Rolden çıkma, öğrencinin kendi bakışıyla rolün bakışını ayırmasına yardımcı olur.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler 1923–1950 yılları arasında okul ve öğrenci sayılarındaki artışı gösteren bir grafiği inceliyor. Öğrenci Nil 'Bu artışın tek nedeni harf devrimidir.' diyor. Öğretmenin bu yoruma ilişkin yönlendirmesi hangisi olmalıdır?",
+     "o": [
+      "Grafik tek nedeni kesin olarak kanıtladığı için yorum doğrudur.",
+      "Grafikteki sayılar tarih dersinde yorumlanmamalıdır.",
+      "Grafik artışı gösterir; nedenleri için başka kaynaklar gerekir.",
+      "Artış olmadığı için grafik yanlış çizilmiştir.",
+      "Grafik yalnız matematik dersinde kullanılabilecek bir kaynaktır."
+     ],
+     "a": 2,
+     "e": "Nicel veriler bir eğilimi gösterir, ancak nedenleri tek başına açıklamaz; nüfus artışı, okul yapımı, öğretmen yetiştirme ve harf devrimi gibi birçok etken birlikte rol oynamış olabilir. Öğrenci verinin gösterdiğiyle kendi çıkarımını ayırmalı ve nedenleri başka kaynaklarla desteklemelidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen İlknur Hanım, 19. yüzyılda Osmanlı'da bir kişinin başka bir şehre yolculuk edebilmesi için yetkililerden aldığı mürur tezkeresini (yol izin belgesi) öğrencilere inceletiyor. Öğrencilerin bu belgeden çıkarabileceği en uygun bilgi hangisidir?",
+     "o": [
+      "Devletin iç yolculukları denetlediği",
+      "Dönemde ülke içinde hiçbir yolculuk yapılmadığı",
+      "Belgenin bir kişinin bütün hayat öyküsünü anlattığı",
+      "Dönemde demiryolunun ülkenin her yerine ulaştığı",
+      "Belgenin yalnız yabancı ülkelere gidişte kullanıldığı"
+     ],
+     "a": 0,
+     "e": "Mürur tezkeresi, ülke içinde bir yerden başka bir yere gidişte kişilerin taşıdığı izin belgesiydi; bu belge devletin iç göç ve yolculukları denetleme ve kayıt altına alma çabasını gösterir. Tek bir belgeden kişinin tüm yaşamı ya da ulaşım altyapısı hakkında genelleme yapılamaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hasan Bey, öğrencilere bir kadı sicili kaydının sadeleştirilmiş metnine dayanan açık uçlu bir soru soracak. Puanlamanın tutarlı olması için sınavdan önce yapması gereken en önemli hazırlık hangisidir?",
+     "o": [
+      "Soruyu öğrencilere önceden yanıtıyla birlikte dağıtmak",
+      "Beklenen yanıt öğelerini içeren puanlama yönergesi hazırlamak",
+      "Yanıtları yalnız uzunluklarına göre puanlamaya karar vermek",
+      "Sınavdan sonra puanlama ölçütlerini kâğıtlara bakarak belirlemek",
+      "Soruyu çoktan seçmeli hâle getirip kaynağı çıkarmak"
+     ],
+     "a": 1,
+     "e": "Açık uçlu maddelerde, kabul edilebilir yanıt öğelerini ve her öğenin puan değerini gösteren bir yönergenin önceden hazırlanması puanlayıcı tutarlılığını ve nesnelliği artırır. Ölçütleri kâğıtları okuduktan sonra belirlemek ya da uzunluğa göre puanlamak tutarsızlığa yol açar.",
      "l": 2
     }
    ]

@@ -1056,6 +1056,396 @@
      "a": 4,
      "e": "İşbirlikli öğrenmede olumlu bağımlılık, bireysel sorumluluk, yüz yüze etkileşim, sosyal beceriler ve grup sürecinin değerlendirilmesi temel öğelerdir. Notu yalnızca en başarılı öğrenciye göre vermek bireysel sorumluluğu ortadan kaldırır ve diğerlerinin 'otostop' çekmesine yol açar.",
      "l": 3
+    },
+    {
+     "q": "Öğrenci Efe 'Uçan her hayvan kuştur.' düşüncesindeyken yarasanın memeli olduğunu, yavrusunu emzirdiğini öğreniyor ve 'Demek ki uçabilmek kuş olmanın ölçütü değil.' diyerek sınıflama ölçütlerini yeniden düzenliyor. Piaget'ye göre Efe'nin yaşadığı süreç hangisidir?",
+     "o": [
+      "Özümseme yoluyla bilgiyi mevcut şemaya ekleme",
+      "Nesne sürekliliği kazanma",
+      "Benmerkezci düşünceden kurtulmaya başlama",
+      "Uyma (düzenleme)",
+      "Korunum ilkesini kazanma"
+     ],
+     "a": 3,
+     "e": "Yeni bilgi mevcut şemaya uymadığında şemanın değiştirilmesi uymadır (düzenleme). Efe 'uçan = kuş' şemasını yarasa bilgisiyle değiştirmiştir. Özümsemede yeni bilgi mevcut şemayı değiştirmeden ona eklenirdi.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gülşen Hanım 'Madde ve Isı' ünitesine başlarken öğrencilere ünitedeki ana kavramların birbiriyle ilişkisini gösteren genel bir çerçeve sunuyor ve yeni bilgilerin bu çerçeveye nasıl yerleşeceğini açıklıyor. Bu uygulama Ausubel'in hangi önerisine dayanır?",
+     "o": [
+      "Buluş yoluyla öğrenme ve keşif etkinlikleri",
+      "Yakınsak gelişim alanında iskele kurma",
+      "Edimsel koşullanma ile pekiştirme",
+      "Ön düzenleyici kullanımı",
+      "Programlı öğretimle küçük adımlar"
+     ],
+     "a": 3,
+     "e": "Ausubel'in anlamlı öğrenme kuramında ön düzenleyici, yeni öğrenilecek bilgiyi öğrencinin bilişsel yapısına bağlayan, daha genel ve kapsayıcı bir giriş çerçevesidir. Buluş yoluyla öğrenme Bruner'e, iskele kurma Vygotsky'nin yaklaşımına dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Canlıların sınıflandırılması konusu 5. sınıfta basit gruplarla, 6. ve 7. sınıflarda daha ayrıntılı ölçütlerle yeniden ele alınıyor. Programdaki bu düzenleme hangi ilkeye örnektir?",
+     "o": [
+      "Doğrusal program anlayışıyla her konunun yalnız bir kez işlenmesi",
+      "Konu merkezli ezber",
+      "Sarmal program",
+      "Tek seferlik proje",
+      "Gösterip yaptırma"
+     ],
+     "a": 2,
+     "e": "Bruner'in önerdiği sarmal programda aynı kavramlar farklı sınıf düzeylerinde giderek artan derinlik ve karmaşıklıkla yeniden ele alınır. Doğrusal düzenlemede ise bir konu bir kez işlenip geçilir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Sevgi Hanım 'canlı' kavramını öğretirken öğrencilere ateşin büyüdüğünü, hareket ettiğini ve oksijen kullandığını hatırlatıp 'Ateş canlı mıdır?' diye soruyor. Öğretmenin bu örneği seçmesinin amacı nedir?",
+     "o": [
+      "Öğrencilere canlı kavramının en tipik örneğini göstermek",
+      "Ayırt edici özellikleri sınatan bir 'örnek olmayan' sunmak",
+      "Konuyu daha eğlenceli hâle getirmek için yalnız ilgi çekmek",
+      "Canlı kavramının tanımını ezberletmek için tekrar yaptırmak",
+      "Ateşin bazı koşullarda canlı sayılabileceğini kanıtlamak"
+     ],
+     "a": 1,
+     "e": "Kavram öğretiminde kavramın bazı özelliklerini taşıyan ama kavrama ait olmayan 'örnek olmayan'lar, öğrencinin ayırt edici özellikleri (hücreden oluşma, üreme, kalıtım vb.) fark etmesini sağlar. Tipik örnek sunmak ya da ezberletmek bu sınamayı sağlamaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki öğrenci sorularından hangisi sınıf ortamında deneyle araştırılabilir bir sorudur?",
+     "o": [
+      "Bitkiler neden dünyada var olmak zorundadır?",
+      "Doğadaki en güzel çiçek hangisidir ve neden en güzeldir?",
+      "Bitkiler acı hisseder mi ve bundan mutsuz olurlar mı?",
+      "Hangi renk ışık altında fasulye fideleri daha hızlı uzar?",
+      "Bitkilerin olmadığı bir gezegende hayat nasıl olurdu?"
+     ],
+     "a": 3,
+     "e": "Araştırılabilir soru değiştirilecek (ışık rengi) ve ölçülecek (fide boyu) değişkenleri içerir ve kanıt toplanarak yanıtlanabilir. 'En güzel' gibi değer yargıları, 'zorunda olmak' gibi amaç sorguları ve varsayımsal dünya soruları deneyle yanıtlanamaz.",
+     "l": 1
+    },
+    {
+     "q": "Güneş fırını tasarlayan gruplar fırınlarını sınıyor: Birinci grup fırınını öğlen güneşte, ikinci grup ikindi gölgeye yakın bir yerde, üçüncü grup farklı miktarda suyla deniyor. Öğretmen hangi fırının daha iyi olduğuna karar verilemeyeceğini söylüyor. Öğretmenin önerisi ne olmalıdır?",
+     "o": [
+      "Her grubun kendi koşullarında elde ettiği en yüksek sıcaklığı esas almak",
+      "Fırınları yalnız dış görünüşlerine göre puanlayıp birinciyi seçmek",
+      "Tüm fırınları aynı anda, aynı yerde ve aynı miktarda suyla sınamak",
+      "En pahalı malzemeyle yapılan fırını en iyi tasarım kabul etmek",
+      "Sınamayı bırakıp tasarımları sınıfta sözlü olarak tartıştırmak"
+     ],
+     "a": 2,
+     "e": "Mühendislik tasarım sürecinde prototipler adil bir testle karşılaştırılmalıdır; tasarım dışındaki tüm koşullar (zaman, yer, su miktarı) aynı tutulmalıdır. Farklı koşullardaki sonuçlar karşılaştırılamaz; görünüş ya da maliyet tek başına performans ölçütü değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Kübra 'Burçlar da bilimdir; çünkü gazetelerde her gün yazıyor ve birçok kişi kendi burç yorumunun doğru çıktığını söylüyor.' diyor. Öğretmenin bilim ile bilim dışı iddiaları ayırt ettirmek için vurgulaması gereken ölçüt hangisidir?",
+     "o": [
+      "Bir iddiaya inanan kişi sayısı çoksa iddia bilimseldir.",
+      "Bilimsel iddialar sınanabilir ve yanlışlanabilir olmalıdır.",
+      "Gazetelerde ve dergilerde yer alan her bilgi bilimseldir.",
+      "Kişisel deneyimler bilimsel kanıtın en güçlü türüdür.",
+      "Bilimsel iddialar hiçbir zaman değişmeyen kesin bilgilerdir."
+     ],
+     "a": 1,
+     "e": "Bir iddianın bilimsel sayılması için kanıtla sınanabilir ve yanlışlanabilir olması gerekir; burç yorumları genel ve her duruma uyan ifadelerle yanlışlanmaktan kaçar. İnanan sayısı, yayımlanma yeri ya da kişisel tanıklık bilimsellik ölçütü değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bilim ile teknoloji arasındaki ilişkiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bilim ve teknoloji aynı anlama gelir, farklı adlarla anılır.",
+      "Teknoloji yalnız bilgisayar, telefon ve benzeri elektronik araçlardan oluşur.",
+      "Teknolojideki gelişmeler bilimsel çalışmaları hiç etkilemez.",
+      "Bilim doğayı anlamaya, teknoloji problem çözmeye yöneliktir.",
+      "Bilimsel bilgi üretmek için teknolojiye hiç gerek yoktur."
+     ],
+     "a": 3,
+     "e": "Bilim doğal dünyayı açıklamaya, teknoloji ise insan ihtiyaçlarını karşılamak için ürün ve süreç geliştirmeye yöneliktir; ikisi birbirini besler (ör. mikroskop biyolojiyi ilerletmiştir). Teknoloji yalnız elektronik araçlar değildir; kalem ve makas da teknolojidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler bir topu aynı yükseklikten bırakıp ilk sekme yüksekliğini ölçüyor. Öğretmen her grubun ölçümü yalnız bir kez değil, üç kez yapıp ortalamasını almasını istiyor. Bu yönergenin amacı nedir?",
+     "o": [
+      "Deneyi uzatarak ders süresinin tamamını doldurmak",
+      "Bağımsız değişkeni her denemede farklı biçimde değiştirmek",
+      "Öğrencilerin hipotezini kesin olarak kanıtlamış olmak",
+      "Grafik çizmeye gerek kalmayacak kadar çok veri toplamak",
+      "Ölçüm hatalarının etkisini azaltıp güvenirliği artırmak"
+     ],
+     "a": 4,
+     "e": "Tekrarlanan ölçümler rastgele ölçüm hatalarının etkisini azaltır; ortalama daha güvenilir bir değer verir. Tekrar ölçüm hipotezi kesin olarak kanıtlamaz ve bağımsız değişken tekrarlarda aynı tutulmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ali Bey, derişik bir asitle metal arasındaki tepkimeyi öğrencilerin güvenliği nedeniyle kendisi masada yapıyor; öğrenciler önce sonucu tahmin ediyor, ardından gözlemlerini kaydediyor. Bu uygulama hangi laboratuvar yöntemidir?",
+     "o": [
+      "Gösteri deneyi",
+      "Açık sorgulama",
+      "Proje tabanlı deney",
+      "Bireysel deney",
+      "Grupla yapılan keşif"
+     ],
+     "a": 0,
+     "e": "Tehlikeli, pahalı ya da tek düzenekle yapılabilen deneyler öğretmen tarafından gösteri deneyi olarak yapılır; öğrencilerin tahmin edip gözlem kaydetmesi gösteriyi etkinleştirir. Açık sorgulamada soruyu ve yöntemi öğrenci belirler.",
+     "l": 1
+    },
+    {
+     "q": "Bir kimyasal şişenin etiketinde, kırmızı çerçeveli elmas içinde bir el ile metal yüzeye damlayan sıvının aşındırdığı resmedilmiş bir sembol bulunuyor. Öğretmen bu sembolle ilgili öğrencilere ne söylemelidir?",
+     "o": [
+      "Madde yanıcıdır; açık alevden uzak tutulması yeterlidir.",
+      "Madde patlayıcıdır; yalnız darbeden korunması gerekir.",
+      "Madde aşındırıcıdır; deri ve gözle temastan kaçınılmalıdır.",
+      "Madde çevre için zararlıdır ama insana hiçbir etkisi yoktur.",
+      "Madde basınçlı gazdır; yalnız ısıdan uzak tutulmalıdır."
+     ],
+     "a": 2,
+     "e": "El ve metal yüzeyi aşındıran sıvı damlaları gösteren piktogram aşındırıcı (korozif) maddeyi belirtir; eldiven, gözlük ve önlük kullanılmalıdır. Alev sembolü yanıcı, patlayan bomba sembolü patlayıcı maddeleri gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Deney sırasında bir öğrencinin elinden düşen beher kırılıyor. Öğretmenin öğrencilere vereceği doğru yönerge hangisidir?",
+     "o": [
+      "Kırıkları elle toplamadan faraşla alıp ayrı bir kutuya koymak",
+      "Kırıkları çıplak elle hızla toplayıp sınıftaki çöp kutusuna atmak",
+      "Büyük parçaları toplayıp küçük kırıkları yerde bırakmak",
+      "Kırıkları lavaboya atıp üzerine bol su akıtmak",
+      "Kırıkların üzerini kâğıtla örtüp deneye devam etmek"
+     ],
+     "a": 0,
+     "e": "Cam kırıkları elle toplanmaz; süpürge ve faraşla alınıp etiketli, delinmez bir cam atık kutusuna konur. Normal çöpe atmak temizlik görevlisinin yaralanmasına, lavaboya atmak tesisatın tıkanmasına yol açar.",
+     "l": 1
+    },
+    {
+     "q": "Deney sonunda öğrenciler artan kimyasal çözeltilerini ne yapacaklarını soruyor. Öğretmenin doğru yanıtı hangisidir?",
+     "o": [
+      "Çözeltiler bol suyla lavaboya dökülerek seyreltilmelidir.",
+      "Kalan çözeltiler tekrar kullanılmak üzere stok şişesine dökülmelidir.",
+      "Çözeltiler pencereden dışarıya, toprağa dökülmelidir.",
+      "Her öğrenci kalan çözeltiyi evine götürüp atmalıdır.",
+      "Öğretmenin gösterdiği etiketli atık kabında toplanmalıdır."
+     ],
+     "a": 4,
+     "e": "Kimyasal atıklar türlerine göre etiketlenmiş atık kaplarında toplanır ve uygun biçimde bertaraf edilir. Lavaboya dökmek çevreyi kirletir; kullanılmış çözeltiyi stok şişesine geri dökmek stoğu kirletir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Eda Hanım derse çatlamış kuru bir toprak fotoğrafıyla başlıyor ve öğrencilerden sırasıyla 'Ne görüyorsunuz?', 'Ne düşünüyorsunuz?', 'Neyi merak ediyorsunuz?' sorularını yanıtlamalarını istiyor. Bu teknik aşağıdakilerden hangisidir?",
+     "o": [
+      "Tahmin-Gözlem-Açıklama",
+      "Bil-İste-Öğren tablosu",
+      "Gör-Düşün-Merak et",
+      "Kavram karikatürü",
+      "Altı şapkalı düşünme"
+     ],
+     "a": 2,
+     "e": "Gör-Düşün-Merak et, gözlemi yorumdan ayırmayı ve merak sorularını ortaya çıkarmayı amaçlayan, düşünmeyi görünür kılan bir rutindir. Tahmin-Gözlem-Açıklama'da önce bir olayın sonucunu tahmin etmek gerekir; bu etkinlikte ise tahmin istenmemektedir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Mert'in açıklaması şöyledir: 'Siyah tişört daha çok ısınır (iddia). Güneşte 20 dakika bekleyen siyah tişörtün altındaki termometre 38 °C, beyazınki 31 °C gösterdi (kanıt).' İddia-Kanıt-Gerekçe çerçevesine göre Mert'in açıklamasında eksik olan öğe nedir?",
+     "o": [
+      "Deneyde ölçülen sayısal veriler",
+      "Açık ve anlaşılır bir iddia cümlesi",
+      "Deneyin nerede yapıldığına ilişkin bilgi",
+      "Karşılaştırma yapılan ikinci renk",
+      "Kanıtı iddiaya bağlayan ilke"
+     ],
+     "a": 4,
+     "e": "Mert iddia ve sayısal kanıt sunmuş, ancak kanıtın neden iddiayı desteklediğini açıklayan bilimsel ilkeyi (koyu renkli yüzeylerin ışığı daha çok soğurması) yazmamıştır. Bu bağlantı gerekçedir (reasoning). Açıklamada sayısal veri ve karşılaştırma zaten vardır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burcu Hanım öğrencilerin hazırladığı kavram haritalarını Novak ve Gowin'in önerdiği puanlama mantığıyla değerlendiriyor. Bu yaklaşımda aşağıdaki öğelerden hangisi, kavramlar arası bütünleştirmeyi gösterdiği için en yüksek puanla ödüllendirilir?",
+     "o": [
+      "Her geçerli önerme (iki kavram ve bağlantı sözcüğü)",
+      "Farklı bölümleri bağlayan geçerli çapraz bağlantılar",
+      "Haritada verilen her somut örnek",
+      "Haritada kullanılan renklerin çeşitliliği",
+      "Haritanın kâğıda sığacak biçimde düzenlenmesi"
+     ],
+     "a": 1,
+     "e": "Novak ve Gowin'in puanlamasında geçerli önermeler ve örnekler düşük, hiyerarşi düzeyleri orta, haritanın farklı bölümlerini anlamlı biçimde ilişkilendiren çapraz bağlantılar ise en yüksek puanla değerlendirilir; çünkü bütünleştirici ve yaratıcı düşünmeyi gösterir. Renk ve düzen puanlanmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Kenan Bey'in sınıfında öğrenci Deniz basit elektrik devresi etkinliğini diğerlerinden çok önce bitirip sıkılıyor. Farklılaştırılmış öğretim anlayışına göre öğretmenin yapması gereken en uygun uygulama hangisidir?",
+     "o": [
+      "Deniz'e daha karmaşık bir devre tasarlama görevi vermek",
+      "Deniz'e aynı devreyi on kez daha kurmasını söyleyerek süreyi doldurmak",
+      "Deniz'den diğer öğrencilerin devrelerini onların yerine kurmasını istemek",
+      "Deniz'e bir sonraki ünitenin tanımlarını defterine yazmasını söylemek",
+      "Deniz'in ders bitene kadar sessizce oturmasını beklemek"
+     ],
+     "a": 0,
+     "e": "Farklılaştırma, öğrencinin hazırbulunuşluğuna uygun derinlikte ve üst düzey düşünme gerektiren görevler sunmayı (zenginleştirme) gerektirir. Aynı işi tekrarlatmak ya da yazı işi vermek nicel yük artırır, öğrenmeyi derinleştirmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hülya Hanım'ın sınıfındaki görme yetersizliği olan öğrenci Ayşe, 'Ay'ın evreleri' etkinliğine katılacak. Öğretmenin yapacağı en uygun uyarlama hangisidir?",
+     "o": [
+      "Ayşe'nin bu etkinliğe katılmasına gerek olmadığını söyleyip başka bir iş vermek",
+      "Ayşe'den yalnız arkadaşlarının yaptığı etkinliği dinlemesini istemek",
+      "Ayşe için evrelerin adlarını yazdığı bir listeyi ezberleme görevi vermek",
+      "Kabartmalı model ve sesli betimlemeyle dokunarak keşfettirmek",
+      "Ayşe'ye etkinliğin yalnız sonunda kısa bir özet okumak"
+     ],
+     "a": 3,
+     "e": "Kaynaştırma uygulamalarında öğrenci etkinlikten çıkarılmaz; amaç aynı kazanıma farklı duyu kanallarıyla ulaştırmaktır. Kabartmalı modeller ve sesli betimleme Ayşe'nin evreleri etkin biçimde keşfetmesini sağlar; yalnız dinleme ya da ezber etkin katılım sağlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Taner Bey öğrencisiyle şu konuşmayı yapıyor: 'Ağır cisim daha hızlı düşer diyorsun. Bir taşı ipe bağlı hafif bir taşla birleştirsek, hafif taş ağırı yavaşlatır mı?' – 'Evet.' – 'Peki ikisi birlikte daha ağır bir cisim olmaz mı?' Öğrenci çelişkiyi fark ediyor. Öğretmenin kullandığı yöntem hangisidir?",
+     "o": [
+      "Düz anlatım",
+      "Gösterip yaptırma",
+      "Programlı öğretim",
+      "Beyin fırtınası",
+      "Sokratik sorgulama"
+     ],
+     "a": 4,
+     "e": "Ardışık sorularla öğrencinin kendi düşüncesindeki çelişkiyi fark etmesini sağlamak Sokratik sorgulamadır; öğretmen yanıtı vermez, sorgulatır. Beyin fırtınasında eleştirisiz çok sayıda fikir üretilir; düz anlatımda bilgi doğrudan aktarılır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gül Hanım soru sorduktan hemen sonra, yaklaşık bir saniye içinde yanıt gelmeyince soruyu kendisi yanıtlıyor ya da başka öğrenciye geçiyor. Bu durumda öğrencilerin yanıtlarının niteliğini artırmak için en etkili değişiklik hangisidir?",
+     "o": [
+      "Soruları daha hızlı ve art arda sıralayarak sormak",
+      "Sorudan sonra birkaç saniye beklemek",
+      "Yalnız parmak kaldıran öğrencilere söz hakkı vermek",
+      "Soruların yanıtlarını önceden tahtaya yazmak",
+      "Soru sormayı bırakıp yalnız anlatım yapmak"
+     ],
+     "a": 1,
+     "e": "Araştırmalar, öğretmenin soru sorduktan sonra birkaç saniye beklemesinin yanıtların uzunluğunu, gerekçe içeren yanıtları ve katılan öğrenci sayısını artırdığını göstermektedir. Hızlı soru dizileri öğrenciye düşünme zamanı bırakmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Mustafa Bey, sınıfa getirdiği karışık düğmeleri öğrencilerden önce delik sayısına, sonra her grubu renge göre alt gruplara ayırmalarını istiyor. Bu etkinlik hangi bilimsel süreç becerisini doğrudan geliştirir?",
+     "o": [
+      "Hipotez kurma",
+      "Sınıflama",
+      "Değişkenleri kontrol etme",
+      "Veri yorumlama",
+      "Deney tasarlama"
+     ],
+     "a": 1,
+     "e": "Nesneleri gözlenebilir özelliklerine göre gruplara ve alt gruplara ayırmak sınıflama becerisidir. Etkinlikte değişken değiştirilmediği ve hipotez sınanmadığı için diğer beceriler hedeflenmemektedir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Pınar Hanım ünitesine okul çevresindeki plastik atık sorunuyla başlıyor; öğrenciler plastiğin özelliklerini, geri dönüşüm teknolojilerini, atığın canlılara etkisini ve belediyenin uygulamalarını inceleyip okul için öneri geliştiriyor. Bu yaklaşım hangisidir?",
+     "o": [
+      "Doğrulama düzeyinde laboratuvar yaklaşımı",
+      "Davranışçı programlı öğretim yaklaşımı",
+      "Bilim-teknoloji-toplum-çevre yaklaşımı",
+      "Konuyu tanımlarla başlatan geleneksel yaklaşım",
+      "Ezbere dayalı soru-cevap yaklaşımı"
+     ],
+     "a": 2,
+     "e": "Bilim-teknoloji-toplum-çevre (BTTÇ) yaklaşımı, öğrencinin yakın çevresindeki gerçek bir sorundan yola çıkarak bilimin teknoloji, toplum ve çevreyle etkileşimini inceler ve karar vermeyi hedefler. Doğrulama yaklaşımında sonucu bilinen bir deney tekrarlanır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hasan Bey, öğrencilerinden konuyla ilgili kısa bir videoyu evde izleyip notlar almalarını, sınıfta ise sürenin büyük bölümünü deney, problem çözme ve tartışmaya ayırmayı planlıyor. Bu model aşağıdakilerden hangisidir?",
+     "o": [
+      "Ters yüz edilmiş sınıf",
+      "Düz anlatıma dayalı sınıf",
+      "Uzaktan eğitim",
+      "Birleştirilmiş sınıf",
+      "Açık sorgulama"
+     ],
+     "a": 0,
+     "e": "Bilgi aktarımının evde video ile yapılıp sınıf süresinin etkin öğrenme etkinliklerine ayrıldığı model ters yüz edilmiş (flipped) sınıftır. Birleştirilmiş sınıf, farklı sınıf düzeylerindeki öğrencilerin aynı derslikte öğrenim görmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler tohumların çimlenmesinde suyun etkisini araştırıyor: Bir grup tohum ıslak pamukta, diğer grup kuru pamukta bekletiliyor; geri kalan tüm koşullar aynı tutuluyor. Kuru pamuktaki grubun bu deneydeki işlevi nedir?",
+     "o": [
+      "Deneyin bağımlı değişkeni olmak",
+      "Karşılaştırma ölçütü olan kontrol grubu olmak",
+      "Deneyde sabit tutulan bir değişken olmak",
+      "Hipotezi önceden kanıtlamış olmak",
+      "Deneye gereksiz yere eklenmiş bir grup olmak"
+     ],
+     "a": 1,
+     "e": "Kuru pamuktaki tohumlar, bağımsız değişkenin (su) uygulanmadığı kontrol grubudur; deney grubundaki sonucun suya bağlı olup olmadığını anlamak için karşılaştırma ölçütü sağlar. Bağımlı değişken çimlenmedir; kontrol grubu ile sabit tutulan değişken farklı kavramlardır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler önce maddenin tanecikli modeline ilişkin bir çizim yapıyor; ardından bir parfüm şişesinin açıldığı deneyi gözlemleyip modellerinin bu gözlemi açıklayıp açıklamadığını tartışıyor ve modellerini yeniden çiziyor. Bu süreç hangi yaklaşımı yansıtır?",
+     "o": [
+      "Model tabanlı öğrenme",
+      "Doğrulama düzeyinde sorgulama ve sonucun bilinmesi",
+      "Gösterip yaptırma yöntemiyle beceri kazandırma",
+      "Programlı öğretimle küçük adımlarla ilerleme",
+      "Düz anlatımla kavram tanımı verme"
+     ],
+     "a": 0,
+     "e": "Model tabanlı öğrenmede öğrenciler bir model oluşturur, onu yeni gözlemlerle sınar ve yetersiz kaldığı noktalarda modeli düzeltir; bu döngü bilimsel modellerin nasıl geliştiğini yansıtır. Doğrulama düzeyinde ise sonuç önceden bilinir ve model düzeltme yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Selim Bey öğrencilere farklı maddelerin mıknatısla etkileşimine ilişkin birçok örnek gösteriyor; öğrenciler örnekleri inceleyip 'Demir, nikel ve kobalt içeren maddeler mıknatısa çekilir.' genellemesine ulaşıyor. Öğretmenin izlediği strateji hangisidir?",
+     "o": [
+      "Tümdengelim",
+      "Analoji kurma",
+      "Tümevarım",
+      "Ezberleme",
+      "Düz anlatım"
+     ],
+     "a": 2,
+     "e": "Özel örneklerden genel bir kurala ulaşmak tümevarımdır. Tümdengelimde önce genel kural verilir, ardından özel örneklere uygulanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nermin Hanım öğrencilerinden her dersin sonunda 'Bugün ne öğrendim?', 'Neyi anlamakta zorlandım?', 'Bunu nasıl çözebilirim?' sorularını yanıtladıkları bir fen günlüğü tutmalarını istiyor. Bu uygulama öncelikle neyi geliştirir?",
+     "o": [
+      "Psikomotor el becerilerini",
+      "Hız ve dakiklik becerisini",
+      "Yalnız yazım kurallarına hâkimiyeti",
+      "Ezber kapasitesini",
+      "Üstbilişsel farkındalığı"
+     ],
+     "a": 4,
+     "e": "Öğrencinin kendi öğrenmesini izlemesi, güçlüklerini fark etmesi ve çözüm planlaması üstbilişsel (bilişötesi) farkındalıktır. Öğrenme günlükleri bu yansıtıcı düşünmeyi destekler; amaç yazım ya da ezber değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Osman Bey evde hazırlanacak 'güneş sistemi modeli' ödevlerinin bazılarının velilerce yapıldığını fark ediyor. Ödevin öğrenci öğrenmesini yansıtması için en uygun düzenleme hangisidir?",
+     "o": [
+      "En gösterişli modeli yapan öğrenciye en yüksek notun verilmesi",
+      "Ödevin yalnız teslim tarihine uyulup uyulmadığına göre puanlanması",
+      "Velilerin yardımının yasaklandığını yazılı olarak duyurmakla yetinilmesi",
+      "Modelin kullanılan malzemenin pahalılığına göre değerlendirilmesi",
+      "Modelin sınıfta, süreç gözlenerek hazırlatılması"
+     ],
+     "a": 4,
+     "e": "Performans görevlerinde ürün kadar süreç de değerlendirilmelidir; görevin sınıfta yapılması ve öğrenciye modelini açıklatan sorular sorulması, ürünün öğrenciye ait olmasını ve öğrenmeyi yansıtmasını sağlar. Gösteriş ya da maliyet öğrenme ölçütü değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler sarkaç salınım süresini beş kez ölçüyor: 2,1 s; 2,0 s; 2,2 s; 4,5 s; 2,1 s. Bir öğrenci 'Ortalamayı alalım, 2,58 s çıkar.' diyor. Öğretmenin yapması gereken en uygun yönlendirme hangisidir?",
+     "o": [
+      "Tüm değerlerin ortalamasını sonuç olarak kabul etmek",
+      "Aykırı değeri hiç kaydetmeden gizlice silmelerini söylemek",
+      "Yalnız en büyük değeri doğru sonuç kabul etmek",
+      "Aykırı ölçümün nedenini tartışıp ölçümü tekrarlatmak",
+      "Deneyi tamamen geçersiz sayıp başka bir konuya geçmek"
+     ],
+     "a": 3,
+     "e": "4,5 s diğer ölçümlerden belirgin biçimde farklı olan aykırı bir değerdir; muhtemelen sayma ya da zamanlama hatasından kaynaklanır. Bilimsel uygulamada aykırı değerin nedeni tartışılır, ölçüm tekrarlanır ve karar raporda belirtilir. Tüm değerlerin ortalaması (2,58 s) aykırı değer yüzünden yanıltıcıdır; veri gizlice silinmemelidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Yasemin Hanım, grupların hazırladığı posterleri sınıfın duvarlarına asıyor; öğrenciler gruplar hâlinde posterlerin önünde dolaşıp yapışkan notlarla soru ve önerilerini bırakıyor. Bu teknik aşağıdakilerden hangisidir?",
+     "o": [
+      "Galeri yürüyüşü",
+      "Münazara",
+      "Akvaryum tartışması",
+      "Rol oynama",
+      "Görüşme"
+     ],
+     "a": 0,
+     "e": "Grup ürünlerinin sergilendiği ve diğer öğrencilerin dolaşarak geri bildirim bıraktığı teknik galeri yürüyüşüdür; akran değerlendirmesini ve fikir paylaşımını destekler. Akvaryum tartışmasında bir grup ortada tartışırken diğerleri çevrede gözlem yapar.",
+     "l": 1
     }
    ]
   },
@@ -2086,6 +2476,396 @@
      "a": 2,
      "e": "Cümle tamamlama gibi açık uçlu araçlar öğrencinin kendi ifadesini ortaya çıkarır ve beklenmedik yanılgıları da gösterebilir; dezavantajı cevapların sınıflandırılmasının zaman almasıdır.",
      "l": 2
+    },
+    {
+     "q": "Öğrenci Elif, Dünya küresi üzerinde Avustralya'yı göstererek 'Buradaki insanlar baş aşağı durduğu için aşağı, uzaya düşmeleri gerekir.' diyor. Öğretmenin bu yanılgıyı gidermek için yapacağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Avustralya'nın başkentini ve nüfusunu araştırıp sınıfta sunmalarını istemek",
+      "Haritada Avustralya'nın Türkiye'ye uzaklığını cetvelle ölçtürmek",
+      "Küredeki figürler için 'aşağı' yönünü merkeze doğru çizdirmek",
+      "Kürenin dönme eksenini gösterip gece-gündüz oluşumunu anlatmak",
+      "Avustralya'da yaşayan hayvanların fotoğraflarını sınıfta incelemek"
+     ],
+     "a": 2,
+     "e": "Öğrenci 'aşağı' yönünü evrende sabit, mutlak bir yön olarak düşünmektedir. Kütle çekimi her yerde Dünya'nın merkezine doğrudur; figürler için 'aşağı' oklarının merkeze yöneldiğini görmek bu düşünceyle çelişen somut bir model sunar. Diğer etkinlikler yanılgıyı hedef almaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Selim 'Güneş sabah doğudan doğar, gün boyu gökyüzünde yürür ve akşam batıda batar; yani Güneş Dünya'nın çevresinde döner.' diyor. Bu yanılgının en olası kaynağı hangisidir?",
+     "o": [
+      "Ders kitaplarındaki ölçekli güneş sistemi çizimleri",
+      "Öğretmenin derste yaptığı ölçekli model gösterimi",
+      "Teleskopla yapılan gökyüzü gözlemleri",
+      "Uzay ajanslarının yayımladığı uydu fotoğrafları",
+      "Gözlem ve 'Güneş doğdu' gibi dil kullanımı"
+     ],
+     "a": 4,
+     "e": "Güneş'in gökyüzündeki görünür hareketi doğrudan gözlemlenir ve günlük dil de bu gözlemi 'doğmak, batmak' gibi sözcüklerle pekiştirir; bu yüzden yanılgı çok yaygındır. Görünür hareket Dünya'nın kendi ekseni çevresinde dönmesinden kaynaklanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Rana 'Ay yalnız geceleri gökyüzündedir; gündüz Ay görünmez.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için yaptıracağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Ay'ın Dünya'ya uzaklığını gösteren bir tabloyu ezberletmek",
+      "Bir ay boyunca Ay gözlem takvimi tutturmak",
+      "Ay'a giden astronotların fotoğraflarını panoya asmak",
+      "Ay'ın yüzeyindeki kraterlerin adlarını araştırtmak",
+      "Ay tutulmasının nasıl oluştuğunu anlatan bir video izletmek"
+     ],
+     "a": 1,
+     "e": "Ay, evresine bağlı olarak öğleden önce ya da öğleden sonra da gökyüzünde görülebilir. Öğrencinin bir ay boyunca kendi gözlemlerini kaydetmesi, gündüz görülen Ay'ı fark etmesini sağlayarak yanılgıyla çelişen kişisel bir kanıt sunar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Doğa 'Ay her ay bir kez Güneş ile Dünya arasına girdiğine göre her ay Güneş tutulması olması gerekir.' diyor. Öğretmenin bu düşünceyi düzeltmek için vurgulaması gereken bilgi hangisidir?",
+     "o": [
+      "Ay her ay Dünya'nın gölgesine girdiği için Güneş'i örtemez.",
+      "Ay'ın çapı Güneş'inkinden büyük olduğu için tutulma olmaz.",
+      "Güneş tutulması yalnız kış aylarında gerçekleşebilir.",
+      "Ay'ın yörünge düzlemi biraz eğiktir.",
+      "Güneş tutulması yalnız dolunay evresinde olur."
+     ],
+     "a": 3,
+     "e": "Ay'ın yörünge düzlemi Dünya'nın yörünge düzlemine göre küçük bir açıyla eğik olduğundan, yeni ay evrelerinin çoğunda Ay, Güneş-Dünya doğrultusunun biraz üstünden ya da altından geçer. Tutulma yalnız Ay yeni ay evresinde düğüm noktalarına yakın olduğunda gerçekleşir. Güneş tutulması dolunayda değil yeni ayda olur.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Kuzey 'Güneş bir yıldız değildir; yıldızlar küçük ve sönük, Güneş ise kocaman ve çok parlak.' diyor. Öğretmenin vurgulaması gereken bilgi hangisidir?",
+     "o": [
+      "Güneş yıldızlardan farklı olarak kendi ışığını üretmez.",
+      "Yıldızların hepsi Güneş'ten küçük ve daha az parlaktır.",
+      "Güneş bir gezegendir ve yıldızlar onun uydularıdır.",
+      "Yıldızlar yalnız gece ışık yayar, Güneş ise yalnız gündüz.",
+      "Güneş bir yıldızdır; bize çok yakındır."
+     ],
+     "a": 4,
+     "e": "Güneş, kendi ışığını üreten orta büyüklükte bir yıldızdır. Diğer yıldızlar çok uzak oldukları için küçük ve sönük görünür; bunların birçoğu Güneş'ten büyük ve parlaktır. Görünür parlaklık uzaklığa bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Ders kitabındaki güneş sistemi çiziminde gezegenler birbirine yakın ve Güneş'e göre oldukça büyük çizilmiş. Öğrencilerin çoğu gezegenlerin birbirine çok yakın olduğunu düşünüyor. Öğretmenin yapacağı en etkili etkinlik hangisidir?",
+     "o": [
+      "Ders kitabındaki çizimi daha büyük bir kâğıda aynen kopyalatmak",
+      "Gezegenlerin adlarını Güneş'e yakınlık sırasıyla ezberletmek",
+      "Bahçede ölçekli bir güneş sistemi yürüyüşü yaptırmak",
+      "Gezegenleri renklerine göre sınıflandıran bir poster hazırlatmak",
+      "Gezegenlerin uydularının sayısını araştırıp tabloya yazdırmak"
+     ],
+     "a": 2,
+     "e": "Sayfaya sığdırma kaygısıyla ölçeksiz yapılan çizimler, gezegenler arası uzaklıkların küçük olduğu yanılgısına yol açar. Ölçekli bir yürüyüş modeli, uzaklıkların gezegen boyutlarına göre ne kadar büyük olduğunu bedensel deneyimle gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci İpek 'Gökyüzünde gördüğümüz parlak noktaların hepsi yıldızdır; Venüs de bir yıldızdır, ona çoban yıldızı denir.' diyor. Öğretmenin yapacağı en doğru açıklama hangisidir?",
+     "o": [
+      "Venüs bir yıldızdır, ancak Güneş'ten daha küçük bir yıldızdır.",
+      "Venüs, Güneş ışığını yansıtan bir gezegendir.",
+      "Venüs kendi ışığını üreten, Dünya'ya en yakın yıldızdır.",
+      "Venüs bir uydudur ve Dünya'nın çevresinde dolanır.",
+      "Venüs bir kuyrukluyıldızdır ve yalnız sabahları görünür."
+     ],
+     "a": 1,
+     "e": "'Çoban yıldızı' adı günlük dilde yerleşmiş olsa da Venüs bir gezegendir; parlaklığı Güneş ışığını yansıtması ve Dünya'ya yakın olmasındandır. Yıldızlar kendi ışığını üretir. Günlük dildeki adlandırmalar yanılgı kaynağıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Berk gece gökyüzünde parlak bir çizgi gördüğünü ve 'Bir yıldız kaydı, gökyüzünden düştü.' dediğini anlatıyor. Öğretmenin vereceği doğru açıklama hangisidir?",
+     "o": [
+      "Gördüğü şey yerinden kopup Dünya'ya düşen gerçek bir yıldızdır.",
+      "Gördüğü şey Ay'dan kopan bir parçanın yere düşmesidir.",
+      "Atmosfere girip ısınarak parlayan bir göktaşıdır.",
+      "Gördüğü şey yıldızların her gece yer değiştirmesinin bir sonucudur.",
+      "Gördüğü şey Güneş'ten fırlayan bir ateş topudur."
+     ],
+     "a": 2,
+     "e": "'Kayan yıldız' adıyla bilinen olay, küçük gök cisimlerinin (meteorların) atmosfere yüksek hızla girip ısınarak parlamasıdır; yıldızla ilgisi yoktur. Yıldızlar Güneş gibi çok büyük gök cisimleridir ve Dünya'ya 'düşemez'.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ceren 'Bulutlar sünger gibidir; suyu emer, çok dolunca da sıkılır ve yağmur yağar.' diyor. Öğretmenin bu yanılgıyı gidermek için vurgulaması gereken süreç hangisidir?",
+     "o": [
+      "Buluttaki küçük damlacıkların birleşip ağırlaşarak düşmesi",
+      "Bulutların rüzgârla birbirine çarpıp sıkışarak suyu dışarı atması",
+      "Bulutların Güneş ışığıyla ısınıp içindeki suyu kaynatması",
+      "Bulutların gece soğuyunca donup buz parçası olarak düşmesi",
+      "Bulutların içindeki havanın aniden yok olup suyun açığa çıkması"
+     ],
+     "a": 0,
+     "e": "Bulutlar havada asılı duran çok küçük su damlacıkları ve buz kristallerinden oluşur; damlacıklar birleşerek büyür ve hava akımlarının taşıyamayacağı ağırlığa ulaşınca yağış olarak düşer. 'Süngerin sıkılması' benzetmesi yağışı mekanik bir sıkışma gibi gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Aylin 'Rüzgâr, ağaçlar dallarını salladığı için oluşur; ağaçlar olmasa rüzgâr da olmazdı.' diyor. Öğrencinin düşüncesindeki hata hangisidir?",
+     "o": [
+      "Rüzgârın hızını yanlış hesaplamıştır.",
+      "Ağaçların türünü yanlış belirlemiştir.",
+      "Neden ile sonucu yer değiştirmiştir.",
+      "Rüzgârın yönünü yanlış gözlemlemiştir.",
+      "Ağaç ile çalıyı birbirine karıştırmıştır."
+     ],
+     "a": 2,
+     "e": "Öğrenci birlikte gözlenen iki olaydan sonucu (dalların sallanması) neden olarak görmektedir. Rüzgâr, basınç farklarından kaynaklanan hava hareketidir; dallar rüzgâr nedeniyle sallanır. Ağaçsız çöllerde ve denizlerde de güçlü rüzgârlar eser.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Umay 'Ölen her canlı zamanla fosile dönüşür; dinozorların hepsinin fosili bulunur.' diyor. Öğretmenin bu yanılgıyı düzeltmek için vurgulaması gereken bilgi hangisidir?",
+     "o": [
+      "Fosiller yalnız deniz canlılarından oluşur, kara canlıları fosil olmaz.",
+      "Fosilleşme birkaç gün içinde tamamlanan hızlı bir süreçtir.",
+      "Fosiller yalnız canlının yumuşak dokularının korunmasıyla oluşur.",
+      "Fosilleşme özel koşul ister; çok az canlı fosil olur.",
+      "Yalnız bugün yaşayan canlıların fosilleri bulunabilir."
+     ],
+     "a": 3,
+     "e": "Ölen canlıların büyük çoğunluğu ayrıştırıcılarca parçalanır; fosilleşme için kalıntının hızla tortuyla örtülmesi, oksijensiz ortam gibi özel koşullar gerekir. Bu yüzden fosil kaydı eksiktir. Fosiller çoğunlukla sert kısımlardan oluşur; kara canlıları da fosilleşebilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Melek Hanım'ın sınıfında öğrenci Kaan, kelebek ile tırtılın resimlerine bakarak 'Bunlar tamamen farklı iki hayvandır.' diyor. Öğretmenin bu yanılgıyı gidermek için yapacağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Kelebek türlerinin adlarını ve renklerini ezberletmek",
+      "Tırtılların zararlı olduğunu anlatan bir metin okutmak",
+      "Kelebeklerin kanat desenlerini boyama sayfasına çizdirmek",
+      "Kelebek ve arıyı karşılaştıran bir tablo doldurtmak",
+      "Tırtılın kelebeğe dönüşümünü sınıfta gözletmek"
+     ],
+     "a": 4,
+     "e": "Tam başkalaşım (metamorfoz) geçiren canlılarda larva ile ergin birbirine hiç benzemez. Öğrencilerin yaşam döngüsünü kendi gözleriyle izlemesi, tırtıl ile kelebeğin aynı canlının farklı evreleri olduğunu doğrudan gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Emir 'İnsan hayvan değildir; hayvanlar konuşamaz, düşünemez, ev yapamaz.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için yapacağı en uygun etkinlik hangisidir?",
+     "o": [
+      "İnsanların yaptığı icatların listesini hazırlatmak",
+      "Evcil hayvanların bakımıyla ilgili bir sunum hazırlatmak",
+      "Hayvanların insanlara yararlarını anlatan bir metin okutmak",
+      "Ormandaki yabani hayvanların fotoğraflarını panoya astırmak",
+      "İnsanı memelilerle bilimsel ölçütlere göre karşılaştırtmak"
+     ],
+     "a": 4,
+     "e": "Öğrenci sınıflandırmayı bilimsel ölçütlere (vücut yapısı, beslenme, üreme, memeli özellikleri) değil, günlük anlamdaki 'hayvan' sözcüğüne göre yapmaktadır. Bilimsel ölçütlerle karşılaştırma, insanın kıllı vücut, akciğer solunumu ve yavrusunu sütle besleme gibi özellikleriyle memeliler grubunda yer aldığını gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Defne 'Bitkiler suyu yapraklarıyla alır; kökler yalnız bitkinin devrilmemesini sağlar.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için yaptıracağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Boyalı suya konan kereviz sapını gözletmek",
+      "Yaprakların biçimlerine göre bitkileri sınıflandırtmak",
+      "Bitkinin bölümlerinin adlarını bir şemaya yazdırmak",
+      "Saksı bitkisinin yapraklarını her gün nemli bezle sildirmek",
+      "Kökleri olmayan yapay bir bitkiyi sınıfta sergiletmek"
+     ],
+     "a": 0,
+     "e": "Boyalı suya konan kereviz ya da beyaz çiçeğin damarlarında boyanın yükselmesi, suyun alttan alınıp iletim demetleriyle yukarı taşındığını gösterir. Kökler emici tüyleriyle su ve mineral alır. Diğer etkinlikler yanılgıyla çelişen bir kanıt sunmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Nisa 'Tohumların çimlenmesi için mutlaka ışık gerekir; karanlıkta tohum çimlenmez.' diyor. Öğretmenin önereceği en uygun araştırma hangisidir?",
+     "o": [
+      "Tohumları kuru kumda bekletip hangisinin daha önce çimlendiğini gözlemek",
+      "Özdeş tohumları ışıkta ve karanlıkta çimlendirip karşılaştırmak",
+      "Farklı bitkilerin tohumlarını büyüklüklerine göre sıralamak",
+      "Çimlenmiş bir fideyi ışıktan alıp yapraklarını incelemek",
+      "Ders kitabındaki çimlenme koşulları listesini okumak"
+     ],
+     "a": 1,
+     "e": "Işığın tek değişken olduğu kontrollü bir karşılaştırma, birçok tohumun (ör. fasulye) karanlıkta da çimlendiğini gösterir; çimlenme için çoğu tohumda su, uygun sıcaklık ve oksijen yeterlidir. Kuru kumda su değişkeni değişir; okuma etkinliği öğrencinin kendi kanıtını üretmesini sağlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Mert 'Kolumu bükerken pazı kası kolumu iter, düzeltirken de aynı kas geri çeker.' diyor. Öğretmenin bu yanılgıyı düzeltmek için kullanacağı en uygun model hangisidir?",
+     "o": [
+      "Kol kemiklerinin adlarının yazılı olduğu bir iskelet posteri",
+      "Kasların renklerini gösteren boyama sayfası",
+      "Lastik bantlı, karşıt kas çiftli karton kol modeli",
+      "Kalp kasının kasılmasını gösteren bir animasyon",
+      "Kemiklerin yapısını gösteren bir kesit fotoğrafı"
+     ],
+     "a": 2,
+     "e": "İskelet kasları yalnız kasılarak çeker, itemez; bu yüzden eklemler karşıt (antagonist) kas çiftleriyle hareket eder: pazı kası kasılınca kol bükülür, arka kol kası kasılınca kol düzelir. Karton ve lastik bant modeli bu iki yönlü çekişi somut olarak gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arda 'Kan kalpten çıkıp organlara gider ve orada biter; kalp her seferinde yeni kan üretir.' diyor. Öğretmenin vurgulaması gereken temel bilgi hangisidir?",
+     "o": [
+      "Kan, kapalı damarlarda dolaşıp kalbe döner.",
+      "Kalp, vücuttaki kanın tamamını her atışta yeniden üretir.",
+      "Kan yalnız akciğer ile kalp arasında dolaşır.",
+      "Organlara giden kan orada emilerek tamamen tükenir.",
+      "Toplardamarlar kanı organlardan dışarıya atar."
+     ],
+     "a": 0,
+     "e": "İnsanda dolaşım kapalıdır: kan atardamarlarla organlara gider, kılcallarda madde alışverişi yapar ve toplardamarlarla kalbe döner. Kan hücreleri kalpte değil kemik iliğinde üretilir; kan organlarda tükenmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Zeynep 'Yalnız aynalar ışığı yansıtır; duvar, kâğıt ya da tahta ışığı yansıtmaz.' diyor. Öğretmenin yapacağı en uygun açıklama hangisidir?",
+     "o": [
+      "Duvar ve kâğıt ışığı tamamen soğurur, hiç yansıtmaz.",
+      "Işık yalnız parlak metal yüzeylerden yansıyabilir.",
+      "Duvarı görebilmemiz duvarın kendi ışığını üretmesindendir.",
+      "Pürüzlü yüzeyler de ışığı dağınık yansıtır.",
+      "Kâğıt ve tahta ışığı yalnız kırarak geçirir."
+     ],
+     "a": 3,
+     "e": "Kendi ışığı olmayan cisimleri, üzerlerine düşen ışığı gözümüze yansıttıkları için görürüz. Ayna gibi düzgün yüzeyler düzgün, kâğıt ve duvar gibi pürüzlü yüzeyler dağınık yansıma yapar. Hiç yansıtmayan bir cisim görülemezdi.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Ece 'Bir mumu ikiye bölersek küçük parçanın yoğunluğu da büyük parçanınkinin yarısı olur.' diyor. Öğretmenin bu yanılgıyı gidermek için yaptıracağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Mum parçalarını eritip yeniden dondurarak biçimlerini değiştirmek",
+      "Mumun yanarken ne kadar ışık verdiğini gözlemlemek",
+      "Mumu farklı renklere boyayıp kütlelerini tartmak",
+      "Yoğunluk formülünü tahtaya yazıp ezberletmek",
+      "Farklı parçaların kütle/hacim oranını karşılaştırmak"
+     ],
+     "a": 4,
+     "e": "Yoğunluk kütlenin hacme oranıdır ve madde miktarından bağımsızdır; mum ikiye bölündüğünde kütle ve hacim birlikte yarıya iner, oran değişmez. Farklı büyüklükteki parçaların ölçülüp oranlarının hesaplanması bu ayırt edici özelliği kanıtlarıyla gösterir. Formülü ezberlemek kavrayış sağlamaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Kerem 'Uzayda yerçekimi olmadığı için Ay, Dünya'nın çekimine hiç girmez; kendi kendine dolanır.' diyor. Öğretmenin vurgulaması gereken bilgi hangisidir?",
+     "o": [
+      "Ay, Güneş'in itme kuvveti nedeniyle Dünya'nın çevresinde döner.",
+      "Ay'ı yörüngede Dünya'nın çekimi tutar.",
+      "Ay, atmosferdeki rüzgârlar sayesinde yörüngesinde kalır.",
+      "Ay, Dünya'nın manyetik alanına yapıştığı için uzaklaşmaz.",
+      "Ay'ın yörüngesinde kalmasının hiçbir fiziksel nedeni yoktur."
+     ],
+     "a": 1,
+     "e": "Kütle çekimi uzayda da etkilidir ve uzaklıkla azalsa da sıfırlanmaz; Dünya'nın Ay'a uyguladığı çekim, Ay'ın düz bir doğrultuda uzaklaşmasını engelleyerek onu yörüngede tutar. Uzayda atmosfer ve rüzgâr yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Furkan 'Öğle vakti Güneş her yerde tam tepemizdedir; Ankara'da da yazın öğlen dik bir çubuğun hiç gölgesi oluşmaz.' diyor. Öğretmenin bu düşünceyi sınamak için önereceği etkinlik ve beklenen sonuç hangisidir?",
+     "o": [
+      "Öğle vakti çubuğun gölgesini ölçmek; Türkiye'de gölge hiç sıfırlanmaz.",
+      "Öğle vakti termometreyle sıcaklığı ölçmek; sıcaklık en yüksek değerine ulaştığında gölge de kaybolur.",
+      "Sabah ve akşam gölgesini ölçmek; iki gölgenin eşit olduğu anda Güneş'in tam tepede olduğu anlaşılır.",
+      "Gece Ay ışığında çubuğun gölgesine bakmak; Ay'ın gölgesi Güneş'inkiyle aynı olur.",
+      "Bulutlu bir günde gölgeyi ölçmek; gölge oluşmadığı için Güneş'in tepede olduğu kanıtlanır."
+     ],
+     "a": 0,
+     "e": "Güneş ışınları öğle vakti yalnız dönenceler arasında, yılın belirli günlerinde dik gelir. Türkiye dönencenin kuzeyinde olduğundan öğle vakti bile dik bir çubuğun gölgesi hiçbir gün sıfır olmaz; en kısa gölge yaz gündönümünde görülür. Gölge ölçümü öğrencinin kendi kanıtını üretmesini sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Cansu 'Kayaçlar hiç değişmez; dağlar ve taşlar dünya kurulduğundan beri aynıdır.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanacağı en uygun örnek hangisidir?",
+     "o": [
+      "Mermerin mutfak tezgâhlarında kullanılması",
+      "Eski mezar taşı yazılarının aşınıp silinmesi",
+      "Kayaçların renklerine göre koleksiyon hazırlanması",
+      "Granitin sert bir kayaç olarak bilinmesi",
+      "Taşların ağırlıklarının terazide tartılması"
+     ],
+     "a": 1,
+     "e": "Yüzlerce yıllık taşlardaki yazıların silikleşmesi, kayaçların ayrışma ve aşınmayla sürekli değiştiğinin gözlenebilir bir kanıtıdır. Kayaç döngüsünde kayaçlar çok uzun sürede birbirine dönüşür. Diğer seçenekler değişimle ilgili bir kanıt sunmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Toprak 'Yıldızlar kendi kendine yanıp sönerek göz kırpar; bu onların doğal özelliğidir.' diyor. Öğretmenin yapacağı doğru açıklama hangisidir?",
+     "o": [
+      "Işığın atmosferde sürekli kırılması titreşme görüntüsü verir.",
+      "Yıldızlar her saniye sönüp yeniden yanan küçük ateş topları olduğu için böyle görünür.",
+      "Yıldızların önünden sürekli kuşlar ve bulutlar geçtiği için yanıp sönerler.",
+      "Gözümüz yıldızlara bakarken yorulduğu için ışığı kesik kesik algılarız.",
+      "Yıldızlar yalnız Ay'ın ışığını yansıttıkları için titrek görünürler."
+     ],
+     "a": 0,
+     "e": "Yıldızların titrek görünmesi, ışığın sıcaklık ve yoğunluğu sürekli değişen atmosfer katmanlarından geçerken farklı kırılmasından kaynaklanır; atmosferin dışından bakan teleskoplar bu titremeyi görmez. Yıldızlar kendi ışığını üreten çok büyük gök cisimleridir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arya 'Ay'ın bize hep dönük olmayan arka yüzü karanlık taraftır; oraya hiç Güneş ışığı düşmez.' diyor. Öğretmenin vereceği doğru açıklama hangisidir?",
+     "o": [
+      "Arka yüz sürekli Dünya'nın gölgesinde kaldığı için hiç ışık almaz.",
+      "Ay kendi ekseni çevresinde dönmediği için arka yüzü hiç aydınlanmaz.",
+      "Arka yüzdeki kraterler Güneş ışığını tamamen soğurur.",
+      "Arka yüzü de Güneş'ten ışık alır; yalnız Dünya'dan görülemez.",
+      "Arka yüz, Ay'ın kendi ışığını ürettiği bölgedir."
+     ],
+     "a": 3,
+     "e": "Ay'ın kendi ekseni çevresindeki dönüşü ile Dünya çevresindeki dolanımı eşit sürdüğünden Dünya'dan hep aynı yüzü görülür. Arka yüz de evrelere göre Güneş ışığı alır; örneğin yeni ay evresinde arka yüz tamamen aydınlıktır. 'Karanlık yüz' adı 'görünmeyen' anlamında kullanılmış ve yanılgıya yol açmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Vosniadou ve Brewer'ın çalışmalarından esinlenerek öğrencilerin Dünya'nın şekline ilişkin zihinsel modellerini belirlemek istiyor. Aşağıdaki sorulardan hangisi öğrencinin ezberlenmiş bilgisini değil, zihinsel modelini ortaya çıkarmaya en uygundur?",
+     "o": [
+      "'Dünya'nın şekli nedir?'",
+      "'Dünya yuvarlak mıdır, düz müdür?'",
+      "'Ders kitabında Dünya nasıl çizilmiş?'",
+      "'Dünya'nın çevresinde hangi gök cismi dolanır?'",
+      "'Günlerce dümdüz yürüsen sonunda nereye varırsın?'"
+     ],
+     "a": 4,
+     "e": "Doğrudan 'Dünya'nın şekli nedir?' sorusu öğrenciye ezberlediği 'yuvarlak' yanıtını verdirir. Öğrencinin doğrudan öğrenmediği bir durum hakkında çıkarım yapmasını gerektiren üretici (generative) sorular, Dünya'yı düz bir disk ya da içi boş küre olarak düşünen sentetik modelleri ortaya çıkarır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Aras derste 'Gece ve gündüz Dünya'nın kendi ekseni çevresinde dönmesiyle oluşur.' diye doğru yanıt veriyor; ancak evde kardeşine 'Güneş akşam dağların arkasına gidip uyur.' diye anlatıyor. Bu durum en iyi hangisiyle açıklanır?",
+     "o": [
+      "Öğrenci konuyu bütünüyle kavramış, kardeşiyle yalnız şaka yapmaktadır.",
+      "Öğrencinin ezberlediği bilimsel açıklama tamamen yanlıştır.",
+      "Öğrencide yanılgı olduğunu göstermez; bu yalnız bilgi eksikliğidir.",
+      "Okul bilgisi ile günlük bilgi ayrı tutulmuştur.",
+      "Kardeşi küçük olduğu için Aras bilimsel bilgiyi doğru biçimde basitleştirmiştir."
+     ],
+     "a": 3,
+     "e": "Bilimsel bilgi yalnız okul bağlamında kullanılıp günlük yaşamda eski açıklamaya dönülmesi, kavramın bütünleşmediğini (bölmelendiğini) gösterir; gerçek kavramsal değişim bilginin farklı bağlamlarda kullanılmasıyla anlaşılır. 'Güneş uyur' açıklaması bir basitleştirme değil, bilimsel olmayan bir açıklamadır.",
+     "l": 3
+    },
+    {
+     "q": "Hewson'a göre öğrenci yeni bir olguyu mevcut kavramlarıyla açıklayabildiğinde kavramlarını değiştirmeden genişletir; mevcut kavramlar yetersiz kaldığında ise onları yenileriyle değiştirir. Bu iki süreç sırasıyla hangi kavramlarla adlandırılır?",
+     "o": [
+      "Kavramsal değiş tokuş – kavramsal yakalama",
+      "Kavramsal yakalama – kavramsal değiş tokuş",
+      "Bilişsel çatışma – özümseme",
+      "Uyma – ön düzenleyici",
+      "Hoşnutsuzluk – verimlilik"
+     ],
+     "a": 1,
+     "e": "Hewson'un ayrımında mevcut kavramların genişletilerek yeni olguyu kapsaması kavramsal yakalama (Posner'in özümsemesine yakın), yetersiz kalan kavramın yenisiyle değiştirilmesi kavramsal değiş tokuştur (uymaya yakın). Hoşnutsuzluk ve verimlilik Posner modelindeki koşullardır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Buse Hanım, Mazur'un akran öğretimi yöntemini uyguluyor: Kavramsal bir soru soruyor, öğrenciler bireysel olarak yanıtlıyor; doğru yanıt oranı düşük çıkınca öğrencileri ikişerli tartışmaya yönlendirip soruyu yeniden oylatıyor. Bu uygulamanın kavram yanılgılarını gidermedeki temel gerekçesi nedir?",
+     "o": [
+      "Öğretmenin doğru yanıtı tartışmadan önce tahtaya yazması",
+      "Öğrencilerin yanıtlarını not kaygısıyla daha dikkatli işaretlemesi",
+      "Tartışmanın dersin süresini doldurarak anlatımı kısaltması",
+      "Akranların tartışırken gerekçelerini sınaması",
+      "İlk oylamada çoğunluğun verdiği yanıtın doğru kabul edilmesi"
+     ],
+     "a": 3,
+     "e": "Akran öğretiminde öğrenciler birbirlerine gerekçelerini açıklayıp karşı görüşleri sınar; yakın düzeydeki akranın açıklaması çoğu zaman yanılgıyı fark etmeyi kolaylaştırır. İkinci oylamada doğru yanıt oranının artması bu tartışmanın etkisini gösterir. Çoğunluk yanıtı doğruluk ölçütü değildir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Yıldız Hanım 'canlı-cansız' kavramına ilişkin yanılgıları belirlemek için öğrencilere tek tek bulut, tohum, ateş, mantar ve robot kartları gösteriyor; her kart için 'Bu canlı mı? Neden öyle düşünüyorsun?' diye sorup yanıtları kaydediyor. Kullanılan tanılama tekniği hangisidir?",
+     "o": [
+      "Örnekler üzerinden görüşme",
+      "Yapılandırılmış grid",
+      "Kelime ilişkilendirme testi",
+      "Kavram haritası",
+      "Çoktan seçmeli başarı testi"
+     ],
+     "a": 0,
+     "e": "Örnekler üzerinden görüşme (interview-about-instances) tekniğinde öğrenciye bir dizi örnek resim ya da kart gösterilir ve her biri için kavramla ilişkisi gerekçesiyle sorulur; böylece öğrencinin kavramı hangi ölçütlerle kullandığı ortaya çıkar. Kelime ilişkilendirmede ise öğrenci verilen anahtar kavramın çağrıştırdığı sözcükleri yazar.",
+     "l": 2
+    },
+    {
+     "q": "Kavram yanılgılarıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Yanılgılar yalnız düşük başarılı öğrencilerde görülür ve kısa sürede kendiliğinden kaybolur.",
+      "Bir yanılgıyı gidermek için doğru tanımı tahtaya yazmak her zaman yeterlidir.",
+      "Yanılgılar tutarlıdır ve doğru bilginin yalnız tekrarıyla kolayca değişmez.",
+      "Yanılgıların kaynağı yalnız öğretmenin derste yaptığı hatalardır.",
+      "Öğrencinin emin olmadan verdiği her yanlış yanıt bir kavram yanılgısıdır."
+     ],
+     "a": 2,
+     "e": "Kavram yanılgıları öğrencinin deneyimleriyle oluşmuş, kendi içinde tutarlı ve değişime dirençli açıklamalardır; başarılı öğrencilerde de görülür ve doğru bilgiyi yalnız tekrarlamak onları değiştirmez. Emin olmadan verilen yanlış yanıt daha çok bilgi eksikliğine işaret eder; yanılgının kaynakları günlük dil, gözlem, ders kitabı gibi çok çeşitlidir.",
+     "l": 1
     }
    ]
   }

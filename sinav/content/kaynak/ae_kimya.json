@@ -1056,6 +1056,396 @@
      "a": 1,
      "e": "Birim çarpanları (faktör-etiket) yöntemi, her adımda hangi niceliğin hangi niceliğe dönüştürüldüğünü gösterir; mol oranı denkleştirilmiş denklemden gelir. Böylece öğrenci işlemi ezberlenmiş bir sıra değil, anlamlı dönüşümler zinciri olarak görür. Yöntem mol kavramının ve denkleştirilmiş denklemin yerini almaz, onları kullanır.",
      "l": 3
+    },
+    {
+     "q": "Öğretmen Gamze Hanım'ın kimya dersinde dört kişilik gruplarda her öğrencinin bir rolü var: yönetici, kayıt tutucu, sözcü ve strateji çözümleyicisi. Gruplar önce bir model ya da veri tablosunu inceliyor, ardından sırasıyla keşfetme, kavram oluşturma ve uygulama sorularını yanıtlıyor; öğretmen doğrudan anlatım yapmıyor. Bu yaklaşım hangisidir?",
+     "o": [
+      "Doğrudan öğretim",
+      "Mikro ölçekli laboratuvar",
+      "Programlı öğretim",
+      "Süreç odaklı rehberli sorgulamaya dayalı öğrenme (POGIL)",
+      "Sunuş yoluyla öğretim ve ardından bireysel alıştırma"
+     ],
+     "a": 3,
+     "e": "POGIL'de öğrenciler rol dağılımı yapılmış küçük gruplarda, öğrenme halkasına göre sıralanmış soruların rehberliğinde kavramları kendileri oluşturur; öğretmen kolaylaştırıcıdır. Rollerin amacı hem içerik öğrenimini hem de iletişim, yönetim ve üstbiliş gibi süreç becerilerini geliştirmektir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hilal Hanım, 6,02 × 10²³ sayısının büyüklüğünü kavratmak için öğrencilere 'Bir mol kum tanesi Türkiye'nin yüzeyini kaç metre kalınlığında örterdi?' gibi bir tahmin sorusu soruyor. Bu etkinliğin temel amacı hangisidir?",
+     "o": [
+      "Mol kütlesini hesaplatmak",
+      "Avogadro sayısının ne kadar büyük olduğunu somut bir ölçekle hissettirmek",
+      "Kumun kimyasal yapısını öğretmek",
+      "Avogadro sayısını ezberletmek",
+      "Mol kavramının yalnızca katılar için kullanıldığını göstermek ve gazları konunun dışında bırakmak"
+     ],
+     "a": 1,
+     "e": "Avogadro sayısı günlük deneyimin çok ötesinde bir büyüklüktür; tanıdık nesnelerle yapılan büyüklük mertebesi tahminleri bu sayının anlamını somutlaştırır ve taneciklerin ne kadar küçük olduğunu fark ettirir. Mol katı, sıvı ve gaz tüm maddeler için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Recep Bey öğrencilere üzerlerinde tepkime denklemleri yazılı kartlar dağıtıyor ve gruplardan kartları kendi belirledikleri ölçütlere göre (yanma, sentez, ayrışma, yer değiştirme vb.) sınıflandırmalarını, sonra gruplar arasında karşılaştırmalarını istiyor. Bu etkinlik öncelikle neyi amaçlar?",
+     "o": [
+      "Tepkime denklemlerini ezberletmeyi",
+      "Laboratuvar güvenliği kurallarını öğretmeyi",
+      "Mol hesaplamalarını hızlandırmayı",
+      "Her tepkime türü için tek bir örneğin bilinmesinin yeterli olduğunu göstermeyi",
+      "Tepkime türlerinin ortak özelliklerini öğrencilerin kendilerinin fark etmesini"
+     ],
+     "a": 4,
+     "e": "Kart sınıflama etkinliği, öğrencilerin örnekler arasındaki ortak yapısal özellikleri kendileri bularak sınıflama ölçütleri oluşturmasını sağlar. Gruplar arası karşılaştırma farklı ölçütleri tartışmaya açar ve kavramsal ayrımları netleştirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Yaşar Bey 'Asitler ve bazlar' ünitesini, öğrencilerin okul bahçesindeki farklı noktalardan toprak örnekleri alıp pH'larını ölçtükleri, sonuçları bitki türleriyle ilişkilendirdikleri ve okul yönetimine dikim önerisi sundukları birkaç haftalık bir çalışmayla işliyor. Bu uygulama hangi yaklaşıma örnektir?",
+     "o": [
+      "Doğrulama laboratuvarı",
+      "Sunuş yoluyla öğretim",
+      "Proje tabanlı öğrenme",
+      "Programlı öğretim",
+      "Tek ders saatinde tamamlanan gösteri deneyi ve soru-cevap"
+     ],
+     "a": 2,
+     "e": "Proje tabanlı öğrenmede öğrenciler gerçek bir soruna yönelik, zamana yayılmış bir çalışmada veri toplar, analiz eder ve somut bir ürün (öneri raporu) ortaya koyar. Kimya kavramları (pH) projenin ihtiyacı doğrultusunda anlamlandırılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Selim Bey kimyasal denge problemlerinde öğrencilerin hangi derişimin neye karşılık geldiğini karıştırdığını görüyor ve her problemde 'Başlangıç – Değişim – Denge' satırlarından oluşan bir tablo doldurmalarını istiyor. Bu uygulamanın temel yararı hangisidir?",
+     "o": [
+      "Denge sabitini ezberlemeyi kolaylaştırması",
+      "Tanecik düzeyindeki anlamayı gereksiz kılması",
+      "Problemdeki nicel bilgileri düzenleyerek çalışma belleği yükünü azaltması",
+      "Problemin sonucunu doğrudan vermesi",
+      "Denge tepkimelerinde katsayıların hiçbir öneminin olmadığını göstermesi"
+     ],
+     "a": 2,
+     "e": "Başlangıç-değişim-denge tablosu, verilen ve istenen nicelikleri düzenli bir yapıya yerleştirerek stokiyometrik ilişkiyi (katsayılara göre değişim) görünür kılar ve çalışma belleği yükünü azaltır. Tablo sonucu vermez; katsayılar tablonun değişim satırında belirleyicidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hande Hanım atomun yapısını bir güneş sistemine benzetiyor: hedef kavramı tanıtıyor, öğrencilere güneş sistemini hatırlatıyor, benzer özellikleri belirleyip eşleştiriyor ve sonuca geçiyor. Glynn'in Analojilerle Öğretim (TWA) modeline göre öğretmenin atladığı kritik adım hangisidir?",
+     "o": [
+      "Analojinin bozulduğu (benzemediği) noktaları belirtmek",
+      "Hedef kavramı tanıtmak",
+      "Kaynak (analog) kavramı hatırlatmak",
+      "Benzer özellikleri belirlemek",
+      "Benzer özellikleri hedef ile kaynak arasında eşleştirmek ve görselleştirmek"
+     ],
+     "a": 0,
+     "e": "TWA modelinin adımları: hedefi tanıtma, kaynağı hatırlatma, benzer özellikleri belirleme, eşleştirme, analojinin bozulduğu yerleri belirtme ve sonuç çıkarmadır. Güneş sistemi analojisinde elektronların belirli yörüngelerde dolanması gibi yanlış çıkarımlar, bozulma noktaları tartışılmazsa yanılgıya dönüşür.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burak Bey molekül geometrisi konusunda öğrencilere bilgisayarda molekülleri üç boyutlu olarak döndürüp inceleyebilecekleri bir görselleştirme yazılımı kullandırıyor. Bu uygulamanın temel katkısı hangisidir?",
+     "o": [
+      "Molekül kütlesini hesaplaması",
+      "Tepkime denklemlerini denkleştirmesi",
+      "Laboratuvar deneylerini gereksiz kılması",
+      "Lewis yapılarının çizilmesini tamamen gereksiz hâle getirip sembolik düzeyi dışlaması",
+      "Molekülün uzaydaki biçimini ve bağ açılarını görselleştirmeyi kolaylaştırması"
+     ],
+     "a": 4,
+     "e": "Kâğıt üzerindeki iki boyutlu çizimler molekülün üç boyutlu yapısını kavramayı zorlaştırır. Döndürülebilir 3B modeller uzamsal görselleştirmeyi destekler ve Lewis yapısı, VSEPR ve geometri arasında bağ kurmaya yardım eder; sembolik temsillerin yerine değil yanında kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Seda Hanım 'Karışımlar' konusuna ebru sanatıyla başlıyor; öğrenciler suyun yüzeyinde boyaların neden dağılmadan kaldığını, kitre ve öd gibi katkıların ne işe yaradığını tartışıyor. Bu girişin temel işlevi hangisidir?",
+     "o": [
+      "Konuyu yalnızca sanat dersine bırakmak",
+      "Kimya kavramlarını kültürel ve sanatsal bir bağlamla ilişkilendirmek",
+      "Kimyasal formülleri ezberletmek",
+      "Laboratuvar güvenliği kurallarını öğretmek",
+      "Öğrencilerin dikkatini konudan uzaklaştırıp yalnızca eğlenceli bir etkinlik sunmak"
+     ],
+     "a": 1,
+     "e": "Gündelik ve kültürel bağlamlar (ebru gibi) karışım, yüzey gerilimi ve çözünürlük gibi kavramları öğrencinin tanıdığı bir durumla ilişkilendirir ve öğrenmeyi anlamlı kılar. Bağlam, kimya kavramlarına ihtiyaç doğuran bir başlangıç noktasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ayten Hanım pembe renkli kobalt(II) klorür çözeltisini ısıtmadan önce öğrencilerden ne olacağını gerekçeleriyle yazmalarını istiyor; çözelti ısıtılınca maviye dönüyor, soğutulunca yeniden pembeleşiyor. Öğrenciler ardından gözlemle tahminlerini karşılaştırıyor. Bu etkinlik hangi stratejiyle ve hangi kavramı öğretmek için kullanılmaktadır?",
+     "o": [
+      "Kavram haritası; kimyasal bağlar",
+      "Düz anlatım; atom modelleri",
+      "Yapılandırılmış grid; mol kavramı",
+      "Tahmin-Gözlem-Açıklama; sıcaklığın denge konumuna etkisi",
+      "Gösteri deneyi; ısıtmayla geri dönüşsüz bir kimyasal değişimin gerçekleşmesi"
+     ],
+     "a": 3,
+     "e": "Renk değişiminin ısıtma ve soğutmayla tersine dönmesi, dengenin sıcaklıkla kaydığını gösterir; mavi kompleks yönündeki tepkime endotermik olduğundan ısıtma dengeyi bu yöne iter. Önce tahmin, sonra gözlem ve açıklama sıralaması TGA stratejisidir; değişimin tersinir olduğu açıkça görülmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Kozma ve Russell'ın kimyasal temsillere ilişkin uzman-acemi çalışmasına göre, kendilerine çeşitli grafikler, denklemler, animasyonlar ve video kayıtları verilip bunları gruplamaları istenen acemi öğrenciler ile uzman kimyacılar arasındaki temel fark hangisidir?",
+     "o": [
+      "Uzmanlar yüzey özelliklerine, acemiler kavrama göre gruplar.",
+      "İki grup da yalnızca temsil türüne göre gruplar.",
+      "Acemiler temsiller arasında daha kolay geçiş yapar.",
+      "Acemiler yüzey özelliklerine, uzmanlar altta yatan kimyasal kavrama göre gruplar.",
+      "Uzmanlar yalnızca sembolik temsilleri kullanır ve görsel temsilleri tümüyle gruplamaz."
+     ],
+     "a": 3,
+     "e": "Kozma ve Russell, acemilerin temsilleri aynı türde olup olmamalarına (ör. hepsi grafik) göre, uzmanların ise aynı kimyasal olguyu gösterip göstermediklerine göre grupladığını bulmuştur. Uzmanlar farklı temsiller arasında rahatça geçiş yapabilir; acemiler tek temsile bağlı kalma eğilimindedir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ozan Bey gazların davranışını öğretirken öğrencilerden önce şırıngadaki havanın sıkıştırılmasını açıklayan bir tanecik modeli çizmelerini, ardından modeli sıcak-soğuk su deneyiyle sınayıp gerekirse revize etmelerini ve son olarak modeli yeni bir durumu açıklamak için kullanmalarını istiyor. Bu yaklaşım hangisidir?",
+     "o": [
+      "Doğrulama laboratuvarı",
+      "Model tabanlı öğrenme",
+      "Düz anlatım",
+      "Kavram karikatürü",
+      "Programlı öğretim ve tekrar alıştırmaları"
+     ],
+     "a": 1,
+     "e": "Model tabanlı öğrenmede öğrenciler bir olguyu açıklayan modeli kendileri oluşturur, veriyle sınar, revize eder ve yeni durumlara uygular. Böylece modellerin geçici, sınanabilir ve geliştirilebilir doğası da öğrenilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler kırmızı lahana suyu ile farklı ev ürünlerinin asitliğini araştırırken her tüpteki renk değişimini kaydediyor. Öğretmen Nilay Hanım ayrıca bir tüpe yalnızca saf su ve lahana suyu koyduruyor. Bu tüpün deneydeki işlevi hangisidir?",
+     "o": [
+      "Deneyin bağımsız değişkeni olmak",
+      "Asidik ortamı göstermek",
+      "Bazik ortamı göstermek",
+      "Lahana suyunun derişimini artırmak ve diğer tüplerdeki rengi koyulaştırmak",
+      "Renk değişimlerinin karşılaştırılacağı tanık (kontrol) örneği olmak"
+     ],
+     "a": 4,
+     "e": "Tanık (kontrol) örnek, test edilen etkenin bulunmadığı durumdur; diğer tüplerdeki renk değişimlerinin ürünlerden kaynaklandığını gösterebilmek için başvuru noktası sağlar. Saf su yaklaşık nötr olduğundan indikatörün kendi rengini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kemal Bey 'Asit yağmurları' konusunda öğrencilere şehirdeki hava kalitesi izleme istasyonlarının son bir yıllık kükürt dioksit ve azot oksit verilerini veriyor; öğrenciler mevsimsel değişimleri grafikle gösterip ısınma ve trafikle ilişkilendiriyor. Bu uygulamanın öne çıkan katkısı hangisidir?",
+     "o": [
+      "Kimya bilgisini gerçek verilerle yorumlayarak bilimsel okuryazarlığı geliştirmesi",
+      "Kimyasal denklemlerin ezberlenmesini sağlaması",
+      "Laboratuvar becerisini doğrudan geliştirmesi",
+      "Öğrencilerin istatistik bilgisini değerlendirmesi",
+      "Asit yağmurunun yalnızca doğal süreçlerden kaynaklandığını kanıtlayıp insan etkisini dışlaması"
+     ],
+     "a": 0,
+     "e": "Gerçek çevresel verilerle çalışmak, kimyasal kavramları (oksitlerin asitliği) toplumsal ve çevresel sorunlarla ilişkilendirir; veriyi yorumlama, grafikle temsil etme ve kanıta dayalı akıl yürütme becerilerini geliştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Emel Hanım su döngüsünü işledikten sonra öğrencilerinden 'Bir su molekülünün denizden buluta, yağmurla toprağa ve bitkiye uzanan yolculuğunu' birinci ağızdan bir öykü olarak yazmalarını ve her aşamada moleküle neler olduğunu tanecik düzeyinde anlatmalarını istiyor. Bu etkinlik hangi tekniktir?",
+     "o": [
+      "Yapılandırılmış grid",
+      "Tanılayıcı dallanmış ağaç",
+      "Yaratıcı yazma ile kavramları yeniden ifade etme",
+      "Kavram karikatürü",
+      "Çoktan seçmeli test ile düzey belirleme ve puanlama"
+     ],
+     "a": 2,
+     "e": "Yaratıcı yazma etkinlikleri, öğrencinin kavramları kendi diliyle yeniden ifade etmesini ve süreçleri bütüncül olarak düşünmesini sağlar. Tanecik düzeyinde anlatım istenmesi, öykünün aynı zamanda kavramsal anlamayı ortaya koymasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ali sirkedeki asetik asit derişimini belirlemek için büreti yalnızca saf suyla yıkayıp kurulamadan NaOH çözeltisiyle dolduruyor ve titrasyonu yapıyor. Öğretmen Tuncay Bey sonucun nasıl etkileneceğini öğrencilere tartıştırıyor. Doğru değerlendirme hangisidir?",
+     "o": [
+      "NaOH derişir, daha az hacim harcanır; asit derişimi düşük bulunur.",
+      "Sonuç değişmez; saf su derişimi etkilemez.",
+      "NaOH seyrelir, daha az hacim harcanır; asit derişimi düşük bulunur.",
+      "Büretteki su yalnızca indikatörün rengini etkiler, harcanan hacmi ve derişim hesabını hiç etkilemez.",
+      "NaOH seyrelir, daha fazla hacim harcanır; asit derişimi gerçeğinden yüksek bulunur."
+     ],
+     "a": 4,
+     "e": "Büretteki su damlaları NaOH çözeltisini seyreltir; dönüm noktasına ulaşmak için daha fazla hacim gerekir. Hesapta derişimi bilinen (seyreltilmemiş) değer kullanıldığından asitle tepkimeye giren baz miktarı büyük hesaplanır ve asit derişimi yüksek bulunur. Bu nedenle büret, kullanılacak çözeltiyle birkaç kez çalkalanmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Seçil Hanım öğrencilerden bir standart çözeltinin tam olarak 25,00 mL'sini erlene aktarmalarını istiyor. Öğrenci Defne dereceli silindir almaya gidiyor. Öğretmenin önermesi gereken en uygun cam malzeme hangisidir?",
+     "o": [
+      "Beher",
+      "Erlen",
+      "Tam hacimli (hacim) pipet",
+      "Dereceli silindir",
+      "Huni ve süzgeç kâğıdı ile birlikte kullanılan cam baget"
+     ],
+     "a": 2,
+     "e": "Tam hacimli pipetler belirli bir hacmi yüksek hassasiyetle aktarmak için tasarlanmıştır; 25,00 mL gibi iki ondalık basamakla belirtilen hacimler için uygundur. Dereceli silindir daha düşük hassasiyetlidir; beher ve erlen ise hacim ölçmek için kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nazlı Hanım öğrencilere molekül modeli setleri dağıtıp C₄H₁₀ formülüne uyan tüm farklı yapıları kurmalarını istiyor. Öğrenciler düz zincirli ve dallanmış iki farklı yapı kuruyor ve bazı 'farklı' sandıkları yapıların döndürülünce aynı olduğunu fark ediyor. Bu etkinliğin temel amacı hangisidir?",
+     "o": [
+      "İzomerlik kavramını somut modellerle keşfettirmek",
+      "Mol kütlesini hesaplatmak",
+      "Tepkime hızını ölçtürmek",
+      "Adlandırma kurallarını ezberletmek",
+      "Molekül formülü aynı olan maddelerin her zaman aynı özellikleri gösterdiğini kanıtlamak"
+     ],
+     "a": 0,
+     "e": "Aynı molekül formülüne sahip farklı yapılar (bütan ve 2-metilpropan) izomerlerdir. Modelleri döndürerek aynı yapıyı farklı sanmanın önüne geçmek de uzamsal düşünmeyi geliştirir. İzomerlerin fiziksel ve kimyasal özellikleri farklı olabilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kenan Bey elektrokimyaya başlarken öğrencilerden bir limona çinko ve bakır levha batırıp uçlarını voltmetreye bağlamalarını, ardından iki bakır levhayla aynı denemeyi yapmalarını istiyor. İkinci denemenin öğretimsel amacı hangisidir?",
+     "o": [
+      "Limonun asitliğini ölçmek",
+      "Bakırın limonla tepkimeye girmediğini kanıtlamak",
+      "Voltmetrenin bozuk olup olmadığını denetlemek",
+      "Pil oluşması için farklı iki metal gerektiğini fark ettirmek",
+      "İki aynı metalle daha büyük bir gerilim elde edileceğini göstermek ve pil gücünü artırmak"
+     ],
+     "a": 3,
+     "e": "Galvanik hücrede gerilim, iki elektrodun yükseltgenme-indirgenme eğilimleri arasındaki farktan doğar. İki bakır levhayla ölçülen gerilim yaklaşık sıfırdır; bu karşılaştırma farklı metallerin gerekliliğini öğrencinin kendisinin bulmasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Gönül Hanım öğrencilere kırmızı lahanayı kaynatıp elde ettikleri mor sıvıyla sirke, limon suyu, karbonatlı su ve sabunlu su örneklerini test ettiriyor; öğrenciler renklerin pembeden yeşile kadar değiştiğini görüyor. Bu etkinliğin öne çıkan öğretimsel değeri hangisidir?",
+     "o": [
+      "Tehlikeli derişik asitlerle çalışma deneyimi kazandırması",
+      "Günlük malzemelerle doğal indikatör hazırlayıp asit-baz kavramını somutlaştırması",
+      "pH değerlerini tam olarak hesaplatması",
+      "Lahananın besin değerini öğretmesi",
+      "Asitlerin ve bazların yalnızca laboratuvarda bulunan özel maddeler olduğunu göstermesi"
+     ],
+     "a": 1,
+     "e": "Kırmızı lahanadaki antosiyanin pigmentleri ortamın asitliğine göre renk değiştirir; asidik ortamda pembe-kırmızı, bazik ortamda yeşil-sarı tonlar oluşur. Ev malzemeleriyle yapılan bu etkinlik asit-baz kavramını güvenli ve gündelik yaşamla ilişkili biçimde somutlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Zafer Bey öğrencilere metallerin havada ısıtılınca kütlesinin arttığını gösteren tarihsel ölçümleri ve bu olgunun 'yanan madde flojiston kaybeder' görüşüyle nasıl çeliştiğini tartıştırıyor. Bu tarihsel vaka çalışmasının temel amacı hangisidir?",
+     "o": [
+      "Bilimsel kuramların yeni kanıtlar karşısında değişebildiğini göstermek",
+      "Flojiston kuramının bugün de geçerli olduğunu öğretmek",
+      "Bilim insanlarının hiç hata yapmadığını göstermek",
+      "Yanma tepkimelerinin denklemlerini ezberletmek",
+      "Bilimsel bilginin yalnızca otoritelerin onayıyla değiştiğini ve kanıtların önemsiz olduğunu göstermek"
+     ],
+     "a": 0,
+     "e": "Flojiston kuramına göre yanmada madde bir şey kaybetmeli, kütle azalmalıydı; oysa metallerin kütlesinin arttığı ölçüldü. Bu çelişki, Lavoisier'in oksijen kuramının kabulüne giden süreçte önemli rol oynamıştır. Vaka, bilimin doğasının değişebilirlik ve kanıta dayanma yönlerini gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Pelin Hanım öğrencilere piyasada satılan tek kullanımlık el ısıtıcılarını veriyor; öğrenciler paketin içindeki demir tozu, tuz ve aktif karbon gibi bileşenleri inceleyip ısıtıcının nasıl çalıştığını açıklamaya ve daha uzun süre ısı veren bir tasarım önermeye çalışıyor. Bu etkinliğin özelliği hangisidir?",
+     "o": [
+      "Yalnızca ürünün fiyatını karşılaştırma",
+      "Tepkime denklemini ezberleme",
+      "Laboratuvar güvenliğini ihmal etme",
+      "Günlük bir ürünü tersine inceleyerek kimyasal ilkeleri keşfetme ve tasarıma uygulama",
+      "Ürünün kimyasal içeriği bilinmeden yalnızca dış görünüşüne göre değerlendirme yapma"
+     ],
+     "a": 3,
+     "e": "Öğrenciler ürünü bileşenlerine ayırarak demirin yükseltgenmesinin ısı veren (ekzotermik) bir tepkime olduğunu, tuz ve aktif karbonun tepkimeyi hızlandırdığını keşfeder. Bu tür tersine inceleme etkinlikleri kimyayı gündelik teknolojiyle ilişkilendirir ve tasarım düşüncesini geliştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nermin Hanım biyokimyasal tepkimeler konusuna, ekmek hamurunun mayalanırken neden kabardığını sorarak başlıyor ve öğrencilerin evdeki gözlemlerini paylaşmalarını istiyor. Bu giriş en çok hangi amaca hizmet eder?",
+     "o": [
+      "Öğrencilerin ön bilgisini not vermek için ölçmek",
+      "Konuyu öğrencilerin gündelik deneyimiyle ilişkilendirerek ilgi uyandırmak",
+      "Ekmek tarifini öğretmek",
+      "Kimya dersini ev ekonomisi dersine dönüştürmek",
+      "Mayalanmanın fiziksel bir değişim olduğunu doğrudan kanıtlamak"
+     ],
+     "a": 1,
+     "e": "Gündelik bir gözlemle başlamak, öğrencinin konuyla bağ kurmasını sağlar; mayanın şekeri fermente ederek karbon dioksit oluşturması hamurun kabarmasını açıklar. Mayalanma kimyasal (biyokimyasal) bir değişimdir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler sabit basınçta bir gaz örneğinin hacmini farklı Celsius sıcaklıklarında ölçüp hacim-sıcaklık grafiği çiziyor; öğretmen Can Bey doğruyu hacmin sıfır olacağı noktaya kadar uzatmalarını istiyor. Öğrenciler doğrunun yaklaşık −273 °C'de ekseni kestiğini buluyor. Bu etkinliğin temel amacı hangisidir?",
+     "o": [
+      "Gazların −273 °C'de sıvılaşmadığını kanıtlamak",
+      "Hacmin sıcaklıktan bağımsız olduğunu göstermek",
+      "Basıncın sıcaklıkla azaldığını göstermek",
+      "Gazın −273 °C'de gerçekten sıfır hacme ulaştığını deneysel olarak doğrudan ölçmek",
+      "Veriden ekstrapolasyonla mutlak sıfır kavramına ve Kelvin ölçeğine ulaşmak"
+     ],
+     "a": 4,
+     "e": "Hacim-sıcaklık doğrusunun uzatılması, ideal gaz davranışının öngördüğü en düşük sıcaklığa (mutlak sıfır) işaret eder ve Kelvin ölçeğinin anlamını kavratır. Bu bir ekstrapolasyondur; gerçek gazlar bu sıcaklığa ulaşmadan sıvılaşır, sıfır hacim doğrudan ölçülmez.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Aylin Hanım öğrencilere NaCl – sodyum klorür, MgO – magnezyum oksit, CaCl₂ – kalsiyum klorür, K₂S – potasyum sülfür gibi on bileşiğin formül ve adını veriyor; kuralı söylemeden öğrencilerden iyonik bileşiklerin nasıl adlandırıldığını bulmalarını istiyor. Bu uygulamada kullanılan akıl yürütme ve yöntem hangisidir?",
+     "o": [
+      "Kuraldan örneğe giden tümdengelimsel sunuş",
+      "Analojiyle öğretim",
+      "Örneklerden kurala giden tümevarımsal buluş",
+      "Kavram karikatürüyle tartışma",
+      "Ezber kartlarıyla tekrar ve yalnızca kuralı okuyup uygulama"
+     ],
+     "a": 2,
+     "e": "Öğrencilerin çok sayıda örnekten ortak örüntüyü (önce katyon, sonra anyonun '-ür' ekli adı) çıkarması tümevarımsal buluştur. Kuralı önce verip sonra örneklerle uygulatmak tümdengelimsel sunuş olurdu.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Burcu Hanım asit-baz titrasyonunda öğrencilerden her eklenen baz hacmine karşılık ölçtükleri pH değerlerini bir hesap tablosuna girip grafik çizmelerini istiyor. Öğrencilerin eşdeğerlik noktasını grafikte en iyi hangi ölçütle belirlemesi beklenir?",
+     "o": [
+      "pH'ın 7'ye eşit olduğu her noktayla",
+      "Eğrinin başlangıç noktasıyla",
+      "Eğrinin en dik olduğu (pH'ın en hızlı değiştiği) noktayla",
+      "Eğrinin en düz bölgesinin ortasıyla",
+      "Eklenen baz hacminin titrasyonun yarısına ulaştığı ve pH'ın en düşük olduğu noktayla"
+     ],
+     "a": 2,
+     "e": "Eşdeğerlik noktası titrasyon eğrisinin büküm noktasıdır; burada küçük bir baz eklemesi pH'ı en hızlı değiştirir. Zayıf asit-güçlü baz titrasyonlarında eşdeğerlik noktasında pH 7'den büyük olduğundan 'pH = 7' ölçütü her durumda doğru değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci grubu derişimin tepkime hızına etkisini incelemek için birinci tüpe 1 M HCl ile 2 cm'lik magnezyum şerit, ikinci tüpe 2 M HCl ile aynı kütlede magnezyum tozu koyuyor ve ikinci tüpteki hızlı gaz çıkışını derişime bağlıyor. Öğretmenin gruba yönelteceği en uygun eleştiri hangisidir?",
+     "o": [
+      "İki değişken birlikte değiştiği için sonuç yalnızca derişime bağlanamaz.",
+      "Deney doğru tasarlanmıştır; sonuç derişime bağlanabilir.",
+      "Magnezyum yerine çinko kullanılmalıdır.",
+      "Asit hacmi artırılırsa sonuç değişmez.",
+      "Toz kullanılması yüzey alanını azalttığı için tepkimeyi yavaşlatmıştır ve sonuç tersine dönmelidir."
+     ],
+     "a": 0,
+     "e": "Derişimin etkisini sınamak için yalnızca derişim değiştirilmeli; metal biçimi (yüzey alanı), kütle, asit hacmi ve sıcaklık sabit tutulmalıdır. Grup hem derişimi hem yüzey alanını değiştirdiğinden hızdaki artışın hangi etkenden kaynaklandığı ayırt edilemez. Toz, yüzey alanını artırır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Fatih Bey tepkime hızını çarpışma kuramıyla açıklamak için iki boyutlu bir bilgisayar simülasyonu kullanıyor. Simülasyonda tanecikler gerçeğe göre çok büyük, sayıca az ve renkli çiziliyor. Öğretmenin simülasyonla ilgili yapması gereken en önemli şey hangisidir?",
+     "o": [
+      "Simülasyonu gerçeğin birebir kopyası olarak sunmak",
+      "Simülasyon yerine yalnızca denklem yazdırmak",
+      "Taneciklerin gerçekten renkli olduğunu söylemek",
+      "Öğrencilerin simülasyonla serbestçe oynamasına izin verip hiçbir yönlendirme yapmamak",
+      "Modelin basitleştirmelerini ve sınırlılıklarını öğrencilerle açıkça tartışmak"
+     ],
+     "a": 4,
+     "e": "Simülasyonlar tanecik düzeyini görünür kılar; ancak boyut, sayı, renk ve iki boyutluluk gibi basitleştirmeler yanılgılara (taneciklerin renkli olması, aralarında az tanecik bulunması) yol açabilir. Modelin neyi temsil edip neyi temsil etmediği açıkça tartışılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Mahaffy, Johnstone'un kimya öğretimindeki üç düzeyli üçgenine (makroskobik, tanecik, sembolik) dördüncü bir boyut ekleyerek bir dörtyüzlü (tetrahedral) model önermiştir. Eklenen bu boyut hangisidir?",
+     "o": [
+      "Matematiksel boyut",
+      "İnsan boyutu (kimyanın birey, toplum ve çevreyle ilişkisi)",
+      "Laboratuvar güvenliği boyutu",
+      "Tarihsel kronoloji boyutu",
+      "Yalnızca sınav başarısını ölçen değerlendirme boyutu"
+     ],
+     "a": 1,
+     "e": "Mahaffy'nin dörtyüzlü modeli, makroskobik, tanecik ve sembolik düzeylerin üzerine 'insan unsuru'nu ekler: Kimyanın gündelik yaşam, toplum, çevre, tarih ve etik bağlamlarıyla ilişkilendirilmesi. Bu boyut bağlam temelli öğretimle de uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Kübra molekül modeli setindeki kırmızı topları göstererek 'Oksijen atomları kırmızı renklidir, karbon atomları da siyahtır.' diyor. Öğretmenin vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Kübra'nın haklı olduğu",
+      "Atomların renklerinin elementin adına göre belirlendiği",
+      "Atomların renginin sıcaklıkla değiştiği",
+      "Model renklerinin ayırt etmek için seçilmiş uzlaşımlar olduğu",
+      "Modeldeki renklerin atomların gerçek renklerini gösterdiği ve her elementin bir rengi olduğu"
+     ],
+     "a": 3,
+     "e": "Molekül modellerindeki renkler (karbon siyah, oksijen kırmızı, hidrojen beyaz gibi) atomları birbirinden ayırt etmek için kullanılan uzlaşımsal kodlardır; tek tek atomların rengi yoktur. Renk, çok sayıda taneciğin ışıkla etkileşiminden doğan makroskobik bir özelliktir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Melek Hanım çözünme sırasındaki enerji değişimini, sporcuların kullandığı ve sıkılınca soğuyan tek kullanımlık soğuk kompres paketiyle başlatıyor; öğrenciler paketi sıkıp elleriyle soğumayı hissediyor. Bu girişin temel katkısı hangisidir?",
+     "o": [
+      "Paketin içeriğini ezberletmesi",
+      "İlk yardım eğitimi vermesi",
+      "Ekzotermik tepkimeleri tanıtması",
+      "Endotermik çözünmeyi doğrudan deneyimle ilişkilendirmesi",
+      "Çözünmenin hiçbir zaman enerji değişimi içermediğini göstermesi"
+     ],
+     "a": 3,
+     "e": "Soğuk kompres paketlerinde bir tuzun (ör. amonyum nitrat) suda çözünmesi ortamdan ısı alır; bu endotermik bir süreçtir. Öğrencinin bu değişimi bizzat hissetmesi, enerji değişimi kavramını somut bir deneyime bağlar.",
+     "l": 1
     }
    ]
   },
@@ -2115,6 +2505,396 @@
      ],
      "a": 3,
      "e": "Çözünmede tuzun iyonları su molekülleri arasına dağılır ama yeni bir madde oluşmaz; bu fiziksel bir değişimdir. Buharlaştırmayla tuzun aynı özellikleriyle geri kazanılması bunu gösterir. Süzme ise çözünmüş tuzu ayıramadığı için 'tuz yok oldu' düşüncesini güçlendirebilir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Tarık 'Kimyasal tepkimelerde kütle korunduğuna göre hacim de korunur; N₂(g) + 3H₂(g) → 2NH₃(g) tepkimesinde aynı koşullarda 4 litre gaz tepkimeye girerse 4 litre gaz oluşur.' diyor. Doğru değerlendirme hangisidir?",
+     "o": [
+      "Tarık haklıdır; hacim de her zaman korunur.",
+      "Kütle korunur ama gaz hacmi korunmaz; aynı koşullarda 4 L gazdan 2 L NH₃ oluşur.",
+      "Kütle de hacim de korunmaz.",
+      "Hacim korunur ama kütle korunmaz.",
+      "Gaz hacmi tepkime sonunda artar; 4 L gazdan 8 L ürün oluşur."
+     ],
+     "a": 1,
+     "e": "Aynı sıcaklık ve basınçta gaz hacimleri mol sayılarıyla orantılıdır. Denkleme göre 4 mol gaz (1 + 3) 2 mol gaza dönüşür; bu nedenle hacim yarıya iner. Korunan nicelik kütle ve atom sayısıdır, toplam hacim ya da mol sayısı değil.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Simge '2H₂ + O₂ → 2H₂O denkleminde hidrojenin katsayısı 2, oksijeninki 1 olduğuna göre tepkimeye giren hidrojenin kütlesi oksijeninkinin iki katıdır.' diyor. Simge'nin yanılgısı hangisidir?",
+     "o": [
+      "Denklemi yanlış denkleştirmesi",
+      "Oksijenin iki atomlu olduğunu unutması",
+      "Suyun formülünü yanlış yazması",
+      "Katsayıların hacim oranını değil sıcaklık oranını gösterdiğini düşünmesi",
+      "Katsayıları mol (tanecik) oranı yerine kütle oranı sanması"
+     ],
+     "a": 4,
+     "e": "Denklem katsayıları mol (ve tanecik) oranlarını gösterir. 2 mol H₂ 4 g, 1 mol O₂ ise 32 g'dır; kütlece oksijen hidrojenin 8 katıdır. Kütle oranı için katsayılar mol kütleleriyle çarpılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Doğa 'Bir tepkimede kütlesi en az olan madde her zaman sınırlayıcı bileşendir.' diyor ve 2H₂ + O₂ → 2H₂O tepkimesinde 4 g H₂ ile 16 g O₂ karıştırıldığında H₂'yi sınırlayıcı ilan ediyor. Doğru değerlendirme hangisidir?",
+     "o": [
+      "Doğa haklıdır; H₂ sınırlayıcıdır.",
+      "İki madde de tamamen tükenir.",
+      "Mol sayılarına bakılmalıdır; 2 mol H₂ için 1 mol O₂ gerekir, 0,5 mol O₂ olduğundan O₂ sınırlayıcıdır.",
+      "Sınırlayıcı bileşen her zaman oksijendir.",
+      "Kütlesi fazla olan madde her zaman sınırlayıcıdır; bu yüzden O₂ sınırlayıcıdır ve hesap yapmaya gerek yoktur."
+     ],
+     "a": 2,
+     "e": "4 g H₂ = 2 mol, 16 g O₂ = 0,5 mol'dür. 2 mol H₂'nin tükenmesi için 1 mol O₂ gerekir; yalnızca 0,5 mol olduğundan O₂ önce tükenir ve sınırlayıcıdır. Sınırlayıcı bileşen kütleye göre değil, mol oranı ve denklem katsayılarına göre belirlenir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Kerem bir çöktürme deneyinde yüzde verimi %112 bulup 'Deneyimiz çok başarılı oldu, beklenenden fazla ürün elde ettik.' diyor. Öğretmenin bu yoruma vereceği en uygun yanıt hangisidir?",
+     "o": [
+      "Kerem haklıdır; yüksek verim iyi tekniğin göstergesidir.",
+      "Kütlenin korunumu bu deneyde geçerli değildir.",
+      "Verim %100'ü aşamaz; ürün tam kurutulmamış ya da safsızlık içeriyor olabilir.",
+      "Teorik verim yanlış hesaplanmış olamaz.",
+      "Verim %100'ü aşabilir; tepkime sırasında ortamdan yeni atomlar oluşabilir."
+     ],
+     "a": 2,
+     "e": "Kütlenin korunumu nedeniyle gerçek verim teorik verimi aşamaz. %100'ün üzerindeki sonuç ürünün nemli olması, başka maddelerle kirlenmesi ya da tartım ve hesap hataları gibi deneysel sorunlara işaret eder. Atomlar tepkimede oluşmaz ya da yok olmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Nehir bir bardak suya şeker eklerken 'Ne kadar çok karıştırırsam suda o kadar çok şeker çözünür.' diyor. Öğretmenin vurgulaması gereken ayrım hangisidir?",
+     "o": [
+      "Karıştırma çözünme hızını artırır, belirli sıcaklıktaki çözünürlüğü değiştirmez.",
+      "Karıştırma çözünürlüğü sınırsız artırır.",
+      "Karıştırma çözünmeyi yavaşlatır.",
+      "Çözünürlük yalnızca karıştırma süresine bağlıdır.",
+      "Karıştırma hem çözünme hızını hem de çözünürlüğü aynı oranda artırır ve sınırsızdır."
+     ],
+     "a": 0,
+     "e": "Çözünürlük, belirli sıcaklıkta belirli miktar çözücüde çözünebilecek en fazla madde miktarıdır ve karıştırmayla değişmez. Karıştırma yalnızca bu sınıra daha çabuk ulaşılmasını sağlar. Doymuş çözeltide ne kadar karıştırılırsa karıştırılsın fazla şeker dipte kalır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Selim 'Sıcak suda her şey daha çok çözünür; ılınmış gazozdaki gaz da bu yüzden daha çok çözünür.' diyor. Öğretmenin bu genellemeyi çürütmek için kullanabileceği en uygun gözlem hangisidir?",
+     "o": [
+      "Sıcak çayda şekerin daha hızlı çözünmesi",
+      "Soğuk suda tuzun çözünmesi",
+      "Gazozun kapağı kapalıyken gaz çıkmaması",
+      "Sıcak suda tuzun çözünürlüğünün çok az değişmesini gösterip genellemeyi doğrulamak",
+      "Ilık gazozun açıldığında soğuk gazozdan daha çok köpürüp gazını kaybetmesi"
+     ],
+     "a": 4,
+     "e": "Gazların sudaki çözünürlüğü sıcaklık arttıkça azalır; bu nedenle ılık gazoz açıldığında çözünmüş karbon dioksit daha hızlı ayrılır. Katıların çoğunda çözünürlük sıcaklıkla artar; Selim bu durumu gazlara da genellemektedir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Emel makarna suyuna tuz ekleyen annesinin 'Tuz atınca su daha çabuk kaynar.' dediğini anlatıyor. Kimyasal açıdan doğru açıklama hangisidir?",
+     "o": [
+      "Tuz suyun kaynama noktasını düşürür.",
+      "Tuz suyun kaynama noktasını biraz yükseltir; daha çabuk kaynatmaz.",
+      "Tuz suyun kaynama noktasını hiç etkilemez.",
+      "Tuz suyu kimyasal olarak ayrıştırır.",
+      "Tuz suyun ısıyı daha hızlı almasını sağlayıp kaynama noktasını önemli ölçüde düşürür."
+     ],
+     "a": 1,
+     "e": "Uçucu olmayan bir madde çözündüğünde çözeltinin buhar basıncı düşer ve kaynama noktası yükselir. Mutfaktaki tuz miktarında bu artış çok küçüktür; ancak yönü yükselme yönündedir, suyun daha çabuk kaynaması beklenmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ahmet 'Kışın yollara tuz serpilmesi, tuzun buzu ısıtmasından kaynaklanır.' diyor. Öğretmenin bu yanılgıyı gidermek için vurgulaması gereken açıklama hangisidir?",
+     "o": [
+      "Tuz buzla ekzotermik tepkimeye girip ısı açığa çıkarır.",
+      "Tuz buzun donma noktasını yükseltir.",
+      "Tuz buzu kimyasal olarak hidrojen ve oksijene ayırır.",
+      "Tuz donma noktasını düşürür; buz 0 °C'nin altında da erir hâle gelir.",
+      "Tuz güneş ışığını soğurarak buzu doğrudan ısıtır ve bu sayede erimeyi sağlar."
+     ],
+     "a": 3,
+     "e": "Tuz suda çözündüğünde çözeltinin donma noktası saf suyunkinden düşer; böylece hava sıcaklığı 0 °C'nin biraz altında olsa da buz sıvı tuzlu suya dönüşür. Tuz buzu ısıtmaz; hatta erime sırasında ortamdan ısı alınır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Leyla 'Kovalent bağda elektronlar her zaman iki atom arasında eşit paylaşılır.' diyor. Öğretmenin bu genellemeyi çürütmek için kullanabileceği en uygun örnek hangisidir?",
+     "o": [
+      "H₂ molekülünde elektronların eşit paylaşılması",
+      "Cl₂ molekülünde bağın apolar olması",
+      "NaCl'de elektron aktarımı olması",
+      "HCl molekülünde bağ elektronlarının klora daha yakın olması",
+      "O₂ molekülündeki çift bağın iki oksijen atomu arasında eşit paylaşılması"
+     ],
+     "a": 3,
+     "e": "Elektronegatiflikleri farklı atomlar arasındaki kovalent bağda ortaklanan elektronlar elektronegatifliği büyük atoma daha yakın bulunur; bu polar kovalent bağdır (HCl). H₂, Cl₂ ve O₂ eşit paylaşım örnekleridir, genellemeyi destekler; NaCl ise iyonik bağdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Furkan 'Bütün moleküllerde merkez atom çevresinde mutlaka sekiz elektron bulunur; oktet kuralı istisnasızdır.' diyor. Öğretmenin bu genellemeyi sorgulatmak için kullanabileceği en uygun örnek hangisidir?",
+     "o": [
+      "CH₄'te karbonun çevresinde sekiz elektron bulunması",
+      "BF₃'te borun çevresinde altı, PCl₅'te fosforun çevresinde on elektron bulunması",
+      "H₂O'da oksijenin çevresinde sekiz elektron bulunması",
+      "NH₃'te azotun çevresinde sekiz elektron bulunması",
+      "CO₂'de karbonun iki çift bağla sekiz elektrona ulaşması ve tüm moleküllerin buna uyması"
+     ],
+     "a": 1,
+     "e": "Oktet kuralı birçok molekülü açıklayan yararlı bir genellemedir ama istisnaları vardır: BF₃'te bor 6 elektronla (eksik oktet), PCl₅'te fosfor 10 elektronla (genişlemiş oktet) bulunur. CH₄, H₂O, NH₃ ve CO₂ kurala uyan örneklerdir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Zeynep 'Bir olayda gaz çıkışı gözleniyorsa bu kesinlikle kimyasal bir değişimdir.' diyor. Öğretmenin bu genellemeyi çürütmek için kullanabileceği en uygun örnek hangisidir?",
+     "o": [
+      "Karbonatın sirkeyle köpürmesi",
+      "Magnezyumun asitte gaz çıkarması",
+      "Mayanın şekerle gaz üretmesi",
+      "Odunun yanarken duman ve gaz çıkarması ve bunun yeni madde oluşumunu göstermesi",
+      "Kaynayan suda kabarcık oluşması ya da gazoz açılınca köpürmesi"
+     ],
+     "a": 4,
+     "e": "Kaynamada su buharı, gazozda ise çözünmüş karbon dioksit ortaya çıkar; yeni madde oluşmaz, bu olaylar fizikseldir. Karbonat-sirke, magnezyum-asit, maya ve yanma yeni madde oluşan kimyasal değişimlerdir ve genellemeyi destekler. Kimyasal değişimin ölçütü yeni madde oluşumudur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Tuna 'Fiziksel değişimler her zaman geri döndürülebilir, kimyasal değişimler ise asla geri döndürülemez.' diyor. Öğretmenin bu ayrım ölçütünü sorgulatmak için kullanabileceği en uygun örnek çifti hangisidir?",
+     "o": [
+      "Camın kırılması (fiziksel ama zor geri döner) ve kobalt klorür dengesinin renk değişimi (kimyasal ama tersinir)",
+      "Buzun erimesi ve suyun donması",
+      "Şekerin yanması ve kâğıdın yanması",
+      "Tuzun çözünmesi ve suyun buharlaşması",
+      "Demirin paslanması ve yumurtanın pişmesi; ikisi de kimyasal ve geri döndürülemez olduğu için Tuna'yı tamamen destekler"
+     ],
+     "a": 0,
+     "e": "Geri döndürülebilirlik fiziksel ve kimyasal değişimi ayırmada güvenilir bir ölçüt değildir: Kırılan cam fiziksel değiştiği hâlde kolayca eski hâline getirilemez; birçok kimyasal tepkime ise tersinirdir. Temel ölçüt maddenin kimliğinin (bileşiminin) değişip değişmediğidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Eda market rafındaki 'doğal kaynak suyu' etiketini göstererek 'Bu su saf bir maddedir, çünkü içine hiçbir şey katılmamış.' diyor. Öğretmenin vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Eda haklıdır; doğal olan her şey saf maddedir.",
+      "Kaynak suyu bir elementtir.",
+      "Kaynak suyu çözünmüş mineraller içeren bir karışımdır; kimyada saf madde tek tür taneciktir.",
+      "Kaynak suyu bir bileşiktir; içinde başka madde yoktur.",
+      "Kaynak suyu saf maddedir; çünkü etiketinde yalnızca su yazdığı için içinde başka tanecik bulunamaz."
+     ],
+     "a": 2,
+     "e": "Kimyada saf madde tek tür tanecikten oluşan ve belirli özellikleri olan maddedir. Kaynak suyu çözünmüş mineral iyonları içeren homojen bir karışımdır. Günlük dildeki 'saf' (katkısız, doğal) ile kimyasal anlamdaki 'saf madde' farklıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ozan 'O₂ bir bileşiktir, çünkü iki atomdan oluşan bir moleküldür.' diyor. Öğretmenin bu yanılgıyı gidermek için vurgulaması gereken ayrım hangisidir?",
+     "o": [
+      "Her molekül bir bileşiktir.",
+      "Bileşikler yalnızca iyonlardan oluşur.",
+      "O₂ bir karışımdır.",
+      "Bir maddenin bileşik olması için en az iki atom içermesi yeterlidir; atomların türü önemli değildir.",
+      "Bileşik farklı element atomlarından oluşur; O₂ aynı tür atomlardan oluşan element molekülüdür."
+     ],
+     "a": 4,
+     "e": "Molekül, iki ya da daha fazla atomun bağlanmasıyla oluşan taneciktir; atomlar aynı elemente ait olabilir (O₂, N₂) ya da farklı elementlere (H₂O, CO₂). Bileşik ise en az iki farklı elementin belirli oranda birleşmesiyle oluşur. Her bileşik molekül değildir, her molekül de bileşik değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Hakan periyodik tabloda klorun atom kütlesini 35,5 görünce 'Bir atomda yarım proton ya da yarım nötron olamaz; bu değer yanlış yazılmış.' diyor. Öğretmenin açıklaması hangisi olmalıdır?",
+     "o": [
+      "Hakan haklıdır; değer 35 olmalıdır.",
+      "Klor atomunda yarım nötron bulunur.",
+      "Değer, klorun doğadaki izotoplarının bolluklarına göre ağırlıklı ortalamasıdır.",
+      "Değer, klorun kütle numarasıdır.",
+      "Değer, klor atomunun elektronlarının kütlesinin de eklenmesiyle oluşan bir kütle numarasıdır."
+     ],
+     "a": 2,
+     "e": "Periyodik tablodaki atom kütlesi, elementin izotoplarının (klor için yaklaşık %75 ³⁵Cl ve %25 ³⁷Cl) doğal bolluklarına göre ağırlıklı ortalamasıdır; bu yüzden tam sayı çıkmaz. Kütle numarası ise tek bir atomdaki proton ve nötron sayısı toplamıdır ve tam sayıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Murat 'Demirin paslanması için yalnızca hava yeterlidir; su gerekmez.' diyor. Öğretmenin bu düşünceyi sınatmak için kurduracağı en uygun deney düzeneği hangisidir?",
+     "o": [
+      "Kuru havalı (kurutucu içeren), kaynatılmış suyun altında ve nemli havalı üç tüpe çivi koymak",
+      "Tek bir çiviyi açık havada bırakmak",
+      "Çiviyi tuzlu suya tamamen batırmak",
+      "Çiviyi zımparalayıp parlatmak",
+      "Çiviyi yalnızca kuru havaya koyup paslanmadığını görünce Murat'ın haklı olduğunu kabul etmek"
+     ],
+     "a": 0,
+     "e": "Kontrollü karşılaştırmada nemli havadaki çivi paslanır; kurutucu içeren kuru havadaki ve havası alınmış (kaynatılmış) suyun altındaki çiviler belirgin biçimde paslanmaz. Bu, paslanmanın hem oksijen hem su gerektirdiğini gösterir. Tek tüplü deneyler değişkenleri ayırt edemez.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Gül 'Şekerli suyu birkaç gün bekletirsek şeker yavaş yavaş dibe çöker.' diyor. Öğretmenin bu yanılgıyı ele alırken vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Gül haklıdır; çözeltiler zamanla ayrışır.",
+      "Şeker zamanla buharlaşarak kaybolur.",
+      "Şeker zamanla kimyasal olarak suya dönüşür.",
+      "Çözelti homojendir; çözünmüş şeker tanecikleri bekletmekle dibe çökmez.",
+      "Çözelti heterojendir; şeker tanecikleri sıvıda asılı kaldığı için bir süre sonra mutlaka çöker."
+     ],
+     "a": 3,
+     "e": "Çözeltiler tanecik düzeyinde homojen karışımlardır; çözünmüş tanecikler su molekülleriyle etkileşim içinde dağılmış durumdadır ve bekletmekle çökmez. Kapalı kapta tadının her yerde aynı kalması bu durumu destekler. Süspansiyonlarda ise katı tanecikler zamanla çöker.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Recep 'Bir mol gaz her koşulda 22,4 litre hacim kaplar.' diyor ve 25 °C ile 1 atm'deki gaz problemlerinde de bu değeri kullanıyor. Öğretmenin vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Recep haklıdır; molar hacim hiçbir koşulda değişmez.",
+      "22,4 L değeri ideal gazın 0 °C ve 1 atm koşuluna aittir; hacim sıcaklık ve basınca bağlıdır.",
+      "Bir mol gaz her koşulda 24,5 L hacim kaplar.",
+      "Molar hacim gazın türüne göre çok farklıdır.",
+      "22,4 L değeri yalnızca hidrojen gazı için geçerlidir; diğer gazlar daha büyük hacim kaplar."
+     ],
+     "a": 1,
+     "e": "İdeal davranış gösteren bir gazın bir molü 0 °C ve 1 atm'de yaklaşık 22,4 L hacim kaplar. Sıcaklık arttıkça hacim de artar; 25 °C ve 1 atm'de yaklaşık 24,5 L olur. Koşullar belirtilmeden tek bir değer kullanmak yanlış sonuçlar verir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Begüm 'Yükseltgenme, bir maddenin oksijenle birleşmesidir; oksijen yoksa yükseltgenme de olmaz.' diyor ve Zn + Cu²⁺ → Zn²⁺ + Cu tepkimesinde yükseltgenme olmadığını söylüyor. Öğretmenin açıklaması hangisi olmalıdır?",
+     "o": [
+      "Yükseltgenme elektron kaybıdır; bu tepkimede çinko elektron vererek yükseltgenir.",
+      "Begüm haklıdır; bu bir yükseltgenme-indirgenme tepkimesi değildir.",
+      "Bu tepkimede bakır yükseltgenir.",
+      "Yükseltgenme yalnızca yanma tepkimelerinde görülür.",
+      "Yükseltgenme elektron kazanmaktır; bu tepkimede çinko elektron alarak yükseltgenir."
+     ],
+     "a": 0,
+     "e": "Yükseltgenme kavramı tarihsel olarak oksijenle birleşmeyi anlatsa da günümüzde elektron kaybı (yükseltgenme basamağının artması) olarak tanımlanır. Zn → Zn²⁺ + 2e⁻ yükseltgenme, Cu²⁺ + 2e⁻ → Cu indirgenmedir; oksijen gerekmez.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Defne 'Sınıfın bir köşesinde açılan parfümün kokusunu diğer köşede duyabilmemiz için mutlaka rüzgâr ya da hava akımı olması gerekir; durgun havada koku yayılmaz.' diyor. Öğretmenin bu düşünceyi sınatmak için yapabileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Pencereyi açıp kokunun daha hızlı yayılmasını göstermek",
+      "Parfümü ısıtıp buharlaştırmak",
+      "Kokunun yalnızca burnumuzla algılandığını söylemek",
+      "Durgun sudaki mürekkep damlasının zamanla tüm suya yayılmasını gözletmek",
+      "Vantilatör çalıştırarak kokunun yalnızca hava akımıyla taşındığını doğrulamak"
+     ],
+     "a": 3,
+     "e": "Taneciklerin kendi rastgele hareketleriyle derişimin yüksek olduğu yerden düşük olduğu yere yayılması difüzyondur; hava akımı olmasa da gerçekleşir. Durgun suda mürekkebin yayılması bunu gösterir. Pencere ya da vantilatör örnekleri yalnızca akımın etkisini gösterir ve yanılgıyı destekler.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Kaan 'Katılardaki tanecikler hiç hareket etmez; yalnızca sıvı ve gaz tanecikleri hareket eder.' diyor. Öğretmenin vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Kaan haklıdır; katılarda tanecik hareketi yoktur.",
+      "Katılardaki tanecikler de bulundukları konum çevresinde titreşim hareketi yapar.",
+      "Katı tanecikleri sıvılardan daha hızlı hareket eder.",
+      "Katı tanecikleri yalnızca öteleme hareketi yapar.",
+      "Katı tanecikleri yalnızca ısıtıldığında hareket eder, oda sıcaklığında tamamen durgundur."
+     ],
+     "a": 1,
+     "e": "Katılarda tanecikler belirli konumlarda düzenli dizilmiştir ve bu konumlar çevresinde titreşir; sıcaklık arttıkça titreşim artar. Tanecik hareketi yalnızca mutlak sıfırda en aza iner; oda sıcaklığında katı tanecikleri durgun değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Hülya top-çubuk modeliyle su molekülünü inceledikten sonra 'Atomlar arasındaki bağlar küçük çubuklar gibi katı nesnelerdir; bağ kırılınca çubuk kırılır.' diyor. Öğretmenin vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Hülya haklıdır; bağlar madde parçacıklarıdır.",
+      "Bağlar atomların içindeki çekirdeklerdir.",
+      "Bağlar yalnızca iyonik bileşiklerde vardır.",
+      "Bağlar atomları bir arada tutan ve kendi kütlesi olan küçük çubuk biçimli taneciklerdir.",
+      "Kimyasal bağ nesne değil, atomlar arasındaki elektrostatik etkileşimdir; çubuk bunun temsilidir."
+     ],
+     "a": 4,
+     "e": "Kimyasal bağ, çekirdekler ile elektronlar arasındaki elektrostatik çekim etkileşimidir; ayrı bir nesne değildir. Modeldeki çubuklar yalnızca atomların hangi atomlarla bağlı olduğunu ve geometriyi göstermek için kullanılan temsillerdir. Modelin sınırlılıkları açıkça tartışılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Selin 'Yapısında hidrojen bulunan her molekül hidrojen bağı yapar; bu yüzden metan (CH₄) molekülleri arasında da hidrojen bağı vardır.' diyor. Doğru açıklama hangisidir?",
+     "o": [
+      "Selin haklıdır; CH₄ hidrojen bağı yapar.",
+      "Hidrojen bağı yalnızca iyonik bileşiklerde oluşur.",
+      "Hidrojen bağı için H'nin F, O ya da N'ye bağlı olması gerekir; CH₄'te bu koşul yoktur.",
+      "Hidrojen bağı molekül içindeki C–H bağıdır.",
+      "Hidrojen bağı için molekülde en az dört hidrojen atomu bulunması yeterlidir; bu yüzden CH₄ hidrojen bağı yapar."
+     ],
+     "a": 2,
+     "e": "Hidrojen bağı, elektronegatifliği yüksek F, O ya da N atomuna bağlı hidrojen ile komşu moleküldeki bu atomların ortaklanmamış elektron çifti arasındaki güçlü dipol etkileşimidir. C–H bağı yeterince polar olmadığından metan molekülleri arasında yalnızca zayıf London kuvvetleri bulunur.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arda 'Denge sabiti K'si çok büyük olan bir tepkime çok hızlı gerçekleşir.' diyor. Öğretmenin bu düşünceye vereceği en uygun yanıt hangisidir?",
+     "o": [
+      "Arda haklıdır; K büyüdükçe hız artar.",
+      "K büyükse tepkime hiç gerçekleşmez.",
+      "K dengenin konumunu gösterir, hızı göstermez; K'si büyük bir tepkime çok yavaş olabilir.",
+      "K ile hız her zaman ters orantılıdır.",
+      "K büyükse aktivasyon enerjisi sıfırdır ve tepkime bu nedenle anında gerçekleşir."
+     ],
+     "a": 2,
+     "e": "Denge sabiti termodinamik bir büyüklüktür ve dengede ürünlerin mi girenlerin mi baskın olduğunu gösterir; tepkimenin ne kadar hızlı dengeye ulaşacağını ise aktivasyon enerjisi ve kinetik belirler. Örneğin elmasın grafite dönüşümü termodinamik olarak elverişli olduğu hâlde son derece yavaştır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Hande 'Dengedeki bir sisteme ürün eklenirse denge girenler yönüne kayar; bu sırada denge sabitinin değeri de değişir.' diyor. Hande'nin ifadesinin hangi kısmı yanlıştır ve neden?",
+     "o": [
+      "İkinci kısım; derişim değişimi K'yi değiştirmez, K yalnızca sıcaklıkla değişir.",
+      "Birinci kısım; ürün eklenince denge ürünler yönüne kayar.",
+      "İki kısım da yanlıştır.",
+      "İki kısım da doğrudur.",
+      "İkinci kısım; çünkü K yalnızca katalizör eklendiğinde değişir, sıcaklık K'yi hiçbir biçimde etkilemez."
+     ],
+     "a": 0,
+     "e": "Ürün eklendiğinde tepkime oranı Q, K'den büyük olur ve denge girenler yönüne kayar; bu doğrudur. Ancak yeni dengede derişimler oranı yine aynı K değerini verir; K yalnızca sıcaklıkla değişir. Katalizör ne dengenin konumunu ne de K'yi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Taylan 'Kendiliğinden gerçekleşen her olayda sistemin düzensizliği (entropisi) artar.' diyor. Öğretmenin bu genellemeyi sorgulatmak için kullanabileceği en uygun örnek hangisidir?",
+     "o": [
+      "Buzun oda sıcaklığında erimesi",
+      "Parfümün odaya yayılması",
+      "Tuzun suda çözünmesi",
+      "Suyun oda sıcaklığında buharlaşması ve bu sırada sistemin entropisinin artması",
+      "−10 °C'deki ortamda aşırı soğumuş suyun kendiliğinden donması"
+     ],
+     "a": 4,
+     "e": "Su donarken sistemin entropisi azalır; buna karşın 0 °C'nin altında donma kendiliğinden gerçekleşir, çünkü açığa çıkan ısı çevrenin entropisini daha fazla artırır. Kendiliğindenlik ölçütü sistem + çevrenin toplam entropisidir (ya da sabit sıcaklık ve basınçta Gibbs enerjisi). Diğer örnekler genellemeyi destekler.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Nur 'Tampon çözeltiye asit ya da baz eklendiğinde pH hiç değişmez.' diyor. Öğretmenin açıklaması hangisi olmalıdır?",
+     "o": [
+      "Nur haklıdır; tampon pH'ı sabit tutar.",
+      "Tampon pH değişimini sınırlar; az eklemede pH çok az değişir, kapasite aşılınca belirgin değişir.",
+      "Tampon çözeltiler pH'ı her eklemede ters yönde değiştirir.",
+      "Tampon çözeltiler yalnızca baz eklenince çalışır.",
+      "Tampon çözeltinin pH'ı asit eklendikçe sürekli artar; bu nedenle tampon pH'ı hiçbir koşulda korumaz."
+     ],
+     "a": 1,
+     "e": "Tampon, zayıf asit ve eşlenik bazının birlikte bulunmasıyla eklenen H⁺ ya da OH⁻ iyonlarını büyük ölçüde tepkimeye sokar; pH değişir ama değişim küçüktür. Eklenen asit ya da baz miktarı tamponun kapasitesini aştığında pH hızla değişir. 'Hiç değişmez' ifadesi tamponun sınırlı kapasitesini göz ardı eder.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci İpek ağzı kapalı bir kavanozdaki suyun birkaç gün sonra azaldığını ve kapağın iç yüzeyinde damlacıklar oluştuğunu görüyor; buna rağmen 'Buharlaşan su yok olur.' diyor. Öğretmenin İpek'e yönelteceği en uygun soru hangisidir?",
+     "o": [
+      "'Su neden mavi görünüyor?'",
+      "'Kavanozun ağzı neden kapalı?'",
+      "'Su hangi sıcaklıkta kaynar?'",
+      "'Kapağın altındaki damlacıklar nereden geldi?'",
+      "'Kavanozdaki su miktarı neden hiç değişmiyor ve kapak neden kuru kalıyor?'"
+     ],
+     "a": 3,
+     "e": "Kapaktaki damlacıklar buharlaşan suyun gaz hâlinde kavanozda kaldığını ve yeniden yoğuştuğunu gösterir; su yok olmamış, hâl değiştirmiştir. Kapalı kapta toplam kütle değişmez; bu gözlem maddenin korunumunu sorgulatmak için uygundur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Cemre yanan bir mumu izlerken 'Mumda yanan şey fitildir; mum sadece fitili tutan bir desenktir.' diyor. Öğretmenin bu düşünceyi sorgulatmak için yapabileceği en uygun gösteri hangisidir?",
+     "o": [
+      "Mumu suya batırıp söndürmek",
+      "Fitili makasla kısaltmak",
+      "Mumun rengini değiştirmek",
+      "Söndürülen mumun dumanını uzaktan yakıp alevin fitile inmesini göstermek",
+      "Fitili mumdan ayırıp tek başına yakarak mumun hiçbir rolü olmadığını göstermek"
+     ],
+     "a": 3,
+     "e": "Söndürülen mumdan yükselen duman, buharlaşmış ve yoğuşmaya başlamış mum (parafin) buharıdır; yakıldığında alev bu buhar boyunca fitile iner. Bu gösteri yanan maddenin buharlaşan mum olduğunu, fitilin ise erimiş mumu yukarı taşıdığını gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Serkan Bey ölçülü silindire 50 mL su ve 50 mL etil alkol koyup karıştırıyor. Öğrenci Büşra karışımın hacminin tam 100 mL olacağını tahmin ediyor; ancak karışım 100 mL'den biraz az çıkıyor. Bu gözlemin en iyi açıklaması hangisidir?",
+     "o": [
+      "Alkol karıştırılınca tamamen buharlaşır.",
+      "Farklı büyüklükteki tanecikler birbirlerinin arasındaki boşluklara yerleşir.",
+      "Su ile alkol tepkimeye girip gaz oluşturur.",
+      "Ölçülü silindir hatalı ölçüm yapmaktadır.",
+      "Karışımda tanecikler küçülür ve kütle de azalarak 100 g'ın altına düşer."
+     ],
+     "a": 1,
+     "e": "Su ve alkol molekülleri arasındaki etkileşimler ve farklı tanecik boyutları nedeniyle tanecikler birbirlerinin arasındaki boşluklara yerleşir; toplam hacim bileşenlerin hacimleri toplamından küçük olur. Kütle ise korunur. Bu gözlem tanecikler arasında boşluk olduğunu destekler.",
      "l": 1
     }
    ]

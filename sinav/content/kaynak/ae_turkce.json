@@ -1125,6 +1125,448 @@
      "a": 3,
      "e": "Bütünlük ilkesi metnin ve dil becerilerinin bir bütün olarak ele alınmasını gerektirir; metin önce bütün olarak okunup anlamlandırılmalı, ayrıntılar bu bütün içinde incelenmelidir. Metnin yalnız parçalarla ve kelime-ek düzeyinde işlenmesi öğrencinin metnin bütün anlamına ulaşmasını engeller.",
      "l": 2
+    },
+    {
+     "q": "Öğretmen Nalan Hanım, 7. sınıfta okuduğunu anlama sınavı için 40 öğrenciye uyguladığı bir maddeyi 30 öğrencinin doğru cevapladığını görüyor. Bu maddenin güçlük indeksi (p) kaçtır?",
+     "o": [
+      "0,30",
+      "0,25",
+      "0,75",
+      "0,40",
+      "0,57"
+     ],
+     "a": 2,
+     "e": "Madde güçlük indeksi, maddeyi doğru cevaplayanların sayısının toplam cevaplayan sayısına oranıdır: p = 30 / 40 = 0,75. p büyüdükçe madde kolaylaşır; 0,75 orta-kolay bir maddeyi gösterir. 0,25 yanlış cevaplayanların oranıdır, güçlük değil.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Tamer Bey, bir anlama sorusunun ayırt ediciliğini hesaplıyor. Puanlarına göre sıralanan sınıftan üst gruptaki 20 öğrencinin 16'sı, alt gruptaki 20 öğrencinin 6'sı maddeyi doğru cevaplamıştır. Maddenin ayırt edicilik indeksi (r) kaçtır?",
+     "o": [
+      "0,50",
+      "0,55",
+      "0,80",
+      "0,30",
+      "0,10"
+     ],
+     "a": 0,
+     "e": "Ayırt edicilik indeksi, üst ve alt grupta doğru cevaplayanların farkının bir grubun mevcuduna bölünmesiyle bulunur: r = (16 − 6) / 20 = 0,50. Bu değer maddenin başarılı ve başarısız öğrencileri çok iyi ayırdığını gösterir. 0,55 güçlük indeksidir: (16 + 6) / 40 = 0,55; ayırt edicilikle karıştırılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Figen Hanım, okuma sınavındaki bir soruyu, metni hiç okumamış bir başka şube öğrencisine de çözdürüyor; öğrenci yalnız genel kültürüyle doğru cevabı buluyor. Bu durum sorunun hangi niteliğinin zayıf olduğunu gösterir?",
+     "o": [
+      "Kullanışlılığının, yani uygulama ve puanlama kolaylığının",
+      "Puanlamadaki nesnelliğinin ve kararlılığının",
+      "Güçlük düzeyinin öğrenciye görelik ölçütünün",
+      "Şık sayısının şans başarısını azaltma gücünün",
+      "Metne bağımlılığının ve dolayısıyla geçerliğinin"
+     ],
+     "a": 4,
+     "e": "Okuduğunu anlama sorusu metni okumadan cevaplanabiliyorsa anlama becerisini değil ön bilgiyi ölçüyor demektir; soru metne bağımlı değildir ve ölçmek istediği şeyi ölçmediği için geçerliği düşüktür. Puanlama nesnelliği çoktan seçmeli maddede sorun değildir; sorun ne ölçüldüğüyle ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Rıza Bey, kompozisyonları sırayla okurken çok başarılı bir kâğıttan hemen sonra gelen ortalama bir kâğıda olması gerekenden düşük puan verdiğini fark ediyor. Bu puanlama hatasının adı nedir?",
+     "o": [
+      "Cömertlik hatası",
+      "Sıra (karşıtlık) etkisi",
+      "Merkezî eğilim hatası",
+      "Mantıksal hata",
+      "Hâle etkisi (genel izlenim hatası)"
+     ],
+     "a": 1,
+     "e": "Bir kâğıdın puanının kendinden önce okunan kâğıdın niteliğinden etkilenmesi sıra ya da karşıtlık etkisidir. Hâle etkisi öğrencinin kendisine dair genel izlenimin puana karışmasıdır; burada etki öğrenciden değil önceki kâğıttan gelir. Önlem: rubrikle puanlamak ve kâğıtları karıştırıp her ölçütü ayrı turda okumak.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hacer Hanım, öğrencilerinin konuşma performanslarını beş düzeyli bir ölçekle puanlıyor; ancak neredeyse herkese 3 veriyor, çok iyi ya da çok zayıf düzeyleri hiç kullanmıyor. Bu durum hangi puanlayıcı hatasıdır?",
+     "o": [
+      "Cömertlik hatası",
+      "Sıra etkisi",
+      "Katılık hatası",
+      "Merkezî eğilim hatası",
+      "Yakınlık hatası"
+     ],
+     "a": 3,
+     "e": "Puanlayıcının uç düzeylerden kaçınıp puanları ortada toplaması merkezî eğilim hatasıdır; öğrenciler arasındaki gerçek farklar görünmez olur. Cömertlik hatasında puanlar sistematik olarak yüksek, katılık hatasında düşük toplanır. Düzey betimleyicileri açık bir rubrik ve örnek ürünler bu hatayı azaltır.",
+     "l": 2
+    },
+    {
+     "q": "Bir yazılı anlatım sınavında öğretmen öğrencilere üç ayrı konu verip 'Birini seçerek yazınız.' diyor. Ölçme açısından bu uygulamanın en önemli sakıncası aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencinin yazma kaygısı artar ve yazma süresi uzar.",
+      "Kâğıtları okuma süresi kısaldığı için öğretmen puanlamayı aceleye getirir ve dikkati dağılır.",
+      "Öğrencilerin yazım ve noktalama hataları görünmez olur.",
+      "Farklı konuları yazan öğrencilerin puanlarının karşılaştırılabilirliği azalır.",
+      "Sınavın kapsam geçerliği gereğinden fazla yükselir."
+     ],
+     "a": 3,
+     "e": "Konular güçlük ve öğrencinin ilgisi bakımından eşit olmadığından, farklı konuları seçen öğrenciler aslında farklı sınavlara girmiş olur; puanlar karşılaştırılabilir olmaktan çıkar, güvenirlik ve adalet zedelenir. Seçmeli konu kaygıyı artırmaz, aksine azaltabilir; sorun ölçmenin tutarlılığındadır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Selvi Hanım, okuma sınavında 'Metnin ana fikrini yazınız.' sorusunda içerik doğru olduğu hâlde yazım yanlışı yapan öğrencilerden puan kırıyor. Bu uygulama en çok hangi ölçme niteliğini zedeler?",
+     "o": [
+      "Kullanışlılığı; çünkü puanlama süresi gereksiz yere uzamıştır.",
+      "Geçerliği; çünkü anlamayı ölçen soruya ilgisiz bir beceri karışmıştır.",
+      "Ayırt ediciliği; çünkü bütün öğrenciler bu sorudan aynı puanı almış ve fark kalmamıştır.",
+      "Güçlük düzeyini; çünkü soru herkes için kolaylaşmıştır.",
+      "Kapsamı; çünkü kazanımların sayısı artmıştır."
+     ],
+     "a": 1,
+     "e": "Soru okuduğunu anlamayı ölçmek için yazılmıştır; yazım becerisinin puana karışması, ölçülen özelliğe ilgisiz bir değişkenin eklenmesidir ve geçerliği düşürür. Yazım ayrı bir ölçütle, ayrı puanlanabilir. Ayırt edicilik ya da güçlük bu uygulamanın doğrudan sonucu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Eşleştirme türünde bir madde hazırlayan öğretmen, sol sütuna beş yazar, sağ sütuna da tam beş eser yazıyor. Ölçme uzmanı bu maddenin değiştirilmesini öneriyor. Önerinin gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Son eşleştirme bilinmeden yapılabilir; seçenek sayısı öncülden fazla olmalıdır.",
+      "Eşleştirme maddelerinde öncüller her zaman sağ sütunda, seçenekler ise sol sütunda yer almalıdır.",
+      "Eşleştirme maddesinde en az on öncül bulunması zorunludur.",
+      "Yazar-eser bilgisi eşleştirme maddesiyle hiçbir biçimde ölçülemez.",
+      "Sağ sütundaki ifadeler sol sütundakilerden daha uzun olmalıdır."
+     ],
+     "a": 0,
+     "e": "Öncül ve seçenek sayısı eşit olduğunda öğrenci dört eşleştirmeyi yaptıktan sonra sonuncuyu bilmeden doğru yapar; şans başarısı artar. Bu yüzden seçenek sayısı öncül sayısından fazla tutulur ya da bir seçeneğin birden çok kez kullanılabileceği belirtilir. Diğer ifadeler eşleştirme maddesi için geçerli kurallar değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir sınavda 20 doğru-yanlış maddesi bulunmaktadır. Hiçbir maddeyi bilmeyen bir öğrencinin yalnız tahminle doğru cevaplaması beklenen madde sayısı kaçtır?",
+     "o": [
+      "5",
+      "4",
+      "20",
+      "0",
+      "10"
+     ],
+     "a": 4,
+     "e": "Doğru-yanlış maddesinde iki seçenek vardır; tahminle doğru cevaplama olasılığı 1/2'dir. Beklenen doğru sayısı 20 × 1/2 = 10 olur. Bu yüksek şans başarısı doğru-yanlış maddelerinin en önemli sınırlılığıdır. 4, beş seçenekli çoktan seçmeli madde için beklenen değerdir (20 × 1/5).",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Burçin Hanım, aynı hikâyeyi okuyan sınıfında bazı öğrencilere metindeki olay sırasını resimlerle düzenleme, bazılarına olayları tabloda sıralama, ileri düzeydekilere de olayları başka bir kahramanın gözünden yeniden yazma görevi veriyor. Öğretmenin bu uygulaması aşağıdakilerden hangisidir?",
+     "o": [
+      "Programlı öğretim",
+      "Tam öğrenme modeli",
+      "Farklılaştırılmış öğretim",
+      "Düz anlatım",
+      "Gösterip yaptırma"
+     ],
+     "a": 2,
+     "e": "Aynı kazanım ve metin üzerinde, öğrencilerin hazırbulunuşluk düzeyine göre farklı karmaşıklıkta görevler vermek farklılaştırılmış öğretimdir. Tam öğrenmede herkes aynı hedefe ulaştırılır ve eksik kalanlara düzeltici öğretim yapılır; görevlerin baştan düzeye göre çeşitlendirilmesi onun ayırt edici özelliği değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Engin Bey, ünite sonunda yaptığı kısa testte 'Metindeki örtülü anlamı bulur.' kazanımına ulaşamayan öğrencileri belirliyor; bu öğrencilerle yeni örnek metinlerle ek çalışma yapıp onlara ikinci bir test uyguluyor, ardından tüm sınıfla yeni üniteye geçiyor. Bu yaklaşım hangi modelle en çok örtüşür?",
+     "o": [
+      "Ausubel'in sunuş yoluyla öğretimi",
+      "Bloom'un tam öğrenme modeli",
+      "Bruner'in buluş yoluyla öğretimi",
+      "Gagné'nin öğretim etkinlikleri",
+      "Kolb'un deneyimsel öğrenmesi"
+     ],
+     "a": 1,
+     "e": "Tam öğrenme modelinde ünite sonunda biçimlendirici test yapılır, hedefe ulaşamayanlara düzeltici (ek) öğretim verilir ve ikinci bir testle öğrenme denetlendikten sonra yeni üniteye geçilir. Öğretmenin döngüsü tam olarak budur. Buluş yoluyla öğretim, öğrencinin kuralı kendisinin keşfetmesine dayanır; eksik giderme döngüsü içermez.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Yasin Bey, 'Haber metinleri' ünitesine başlarken öğrencilere önce haberin genel yapısını (başlık, spot, giriş, gelişme) gösteren bir şema sunuyor ve sonraki derslerde her bölümü ayrıntılı işliyor. Öğretmenin başta sunduğu şema Ausubel'in kuramında hangi kavrama karşılık gelir?",
+     "o": [
+      "Bilişsel çatışma",
+      "Yakınsal gelişim alanı",
+      "Yönlendirilmiş buluş",
+      "Sesli düşünme",
+      "Ön örgütleyici"
+     ],
+     "a": 4,
+     "e": "Ausubel'e göre yeni bilgiyi öğrenmeden önce verilen, onu kapsayan genel çerçeve ön örgütleyicidir; yeni ayrıntılar bu çerçeveye bağlanarak anlamlı öğrenme sağlanır. Bilişsel çatışma, mevcut bilgiyle çelişen bir durum yaratarak düşünmeyi tetiklemektir; burada amaç çelişki değil çerçeve sunmaktır.",
+     "l": 2
+    },
+    {
+     "q": "5E öğrenme modelini kullanan öğretmen Tuğba Hanım, öğrencilerin şiirdeki ahenk unsurlarını kendi gözlemleriyle bulmasından sonra 'redif' ve 'kafiye' terimlerini açıklıyor ve öğrencilerin bulduklarını bu terimlerle adlandırıyor. Öğretmen modelin hangi aşamasındadır?",
+     "o": [
+      "Giriş (dikkat çekme)",
+      "Keşfetme",
+      "Açıklama",
+      "Derinleştirme",
+      "Değerlendirme"
+     ],
+     "a": 2,
+     "e": "5E modelinde keşfetme aşamasında öğrenci gözlem yapar; açıklama aşamasında öğrenci bulduklarını ifade eder, öğretmen kavramları ve terimleri netleştirir. Terimlerin öğrenci bulgularıyla ilişkilendirilmesi bu aşamaya özgüdür. Derinleştirme ise kavramın yeni bir duruma uygulanmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Sevgi Hanım, kısa bir anı metnini ders öncesinde öğrencilerin evde izleyeceği bir videoyla anlatıyor; sınıf saatini ise öğrencilerin kendi anılarını yazdıkları ve birbirlerine geri bildirim verdikleri bir atölyeye ayırıyor. Bu uygulama aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Ters yüz edilmiş sınıf",
+      "Uzaktan eşzamanlı öğretim",
+      "Programlı öğretim",
+      "İstasyon tekniği",
+      "Mikro öğretim"
+     ],
+     "a": 0,
+     "e": "Ters yüz sınıfta kuramsal anlatım (çoğunlukla video) sınıf dışına alınır; sınıf saati uygulama, tartışma ve geri bildirime ayrılır. Öğretmenin yaptığı tam olarak budur. Programlı öğretim küçük adımlı, anında dönütlü bireysel materyallere dayanır; sınıf içi atölye düzeni içermez.",
+     "l": 1
+    },
+    {
+     "q": "Ateşman'ın Türkçe için uyarladığı okunabilirlik formülünde aşağıdaki değişkenlerden hangileri kullanılır?",
+     "o": [
+      "Metindeki görsel sayısı ve paragraf sayısı",
+      "Yabancı kökenli sözcük oranı ve metindeki noktalama işaretlerinin sayısı",
+      "Metnin konusu ve okurun yaşı",
+      "Sözcüklerin ortalama hece sayısı ve cümlelerin ortalama sözcük sayısı",
+      "Fiil sayısı ve sıfat sayısı"
+     ],
+     "a": 3,
+     "e": "Ateşman formülü Flesch'in okuma kolaylığı formülünün Türkçeye uyarlamasıdır; sözcük uzunluğunu (ortalama hece sayısı) ve cümle uzunluğunu (ortalama sözcük sayısı) kullanır. Sözcükler ve cümleler uzadıkça puan düşer, metin zorlaşır. Formül içerik, görsel ya da okur özelliklerini hesaba katmaz; bu da onun sınırlılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Kübra Hanım'ın sınıfına Suriye'den gelen ve Türkçeyi yeni öğrenen bir öğrenci katılmıştır. Öğrenci derste söylenenlerin çoğunu anlayamamaktadır. Öğretmenin ilk olarak yapması en uygun uygulama aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrenciden sınıfın geri kalanıyla aynı metinleri sesli okumasını beklemek",
+      "Öğrenciyi Türkçeyi yeterince öğrenene kadar sınıf içi bütün etkinliklerden muaf tutmak",
+      "Öğrenciye dil bilgisi kurallarını terimleriyle ezberletmek",
+      "Öğrenciyle yalnızca yazılı yönergelerle iletişim kurmak",
+      "Görsel, jest ve somut nesnelerle desteklenen temel sözcük etkinlikleri hazırlamak"
+     ],
+     "a": 4,
+     "e": "Türkçeyi ikinci dil olarak öğrenen öğrenci için anlaşılır girdi gerekir: Görsel, jest ve nesnelerle desteklenen, gündelik temel sözcüklerden başlayan etkinlikler hem anlamayı hem sınıfa katılımı sağlar. Etkinliklerden muaf tutmak dil gelişimini ve sosyal uyumu engeller; terim ezberi bu düzeyde işlevsizdir.",
+     "l": 1
+    },
+    {
+     "q": "Okuma güçlüğü tanısı almış ve bireyselleştirilmiş eğitim programı (BEP) uygulanan bir öğrenci için Türkçe öğretmeninin yapacağı uyarlamalardan hangisi uygun DEĞİLDİR?",
+     "o": [
+      "Metinleri kısaltıp büyük puntoyla ve geniş satır aralığıyla vermek",
+      "Sınavlarda ek süre tanımak ve gerektiğinde soruları öğrenciye sesli olarak okumak",
+      "Öğrencinin kazanımlarını sınıftan tamamen ayırıp Türkçe derslerine hiç katmamak",
+      "Yönergeleri kısa adımlara bölerek vermek",
+      "Başarısını kendi önceki performansıyla karşılaştırmak"
+     ],
+     "a": 2,
+     "e": "BEP, öğrencinin sınıf içinde, uyarlanmış kazanım, materyal ve değerlendirmeyle eğitime katılmasını amaçlar. Öğrenciyi derslerden tümüyle uzaklaştırmak kaynaştırmanın amacına aykırıdır. Materyal uyarlaması, ek süre, yönergeleri bölme ve bireysel gelişime dayalı değerlendirme uygun uyarlamalardır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Gülay Hanım, öğrencilerinin dönem sonu notunu verirken 'Sınıf ortalamasının üstündekilere 5, ortalamadakilere 3, altındakilere 1' biçiminde bir yol izliyor. Bu değerlendirme yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mutlak (ölçüt dayanaklı) değerlendirme",
+      "Tanılayıcı değerlendirme",
+      "Öz değerlendirme",
+      "Bağıl (norma dayalı) değerlendirme",
+      "Süreç değerlendirmesi"
+     ],
+     "a": 3,
+     "e": "Öğrencinin başarısını grubun ortalamasına, yani diğer öğrencilerin performansına göre yorumlamak bağıl değerlendirmedir. Mutlak değerlendirmede ise önceden belirlenen ölçüte (kazanıma) ulaşılıp ulaşılmadığına bakılır; grubun durumu sonucu değiştirmez. Kazanım temelli programlar mutlak değerlendirmeyi esas alır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Metin Bey, 'Okuma hızı' olarak her öğrencinin dakikada okuduğu doğru sözcük sayısını kaydediyor. Bu veri hangi ölçek türündedir?",
+     "o": [
+      "Sınıflama ölçeği",
+      "Oranlı ölçek",
+      "Sıralama ölçeği",
+      "Eşit aralıklı ölçek",
+      "Nitel betimleme ölçeği"
+     ],
+     "a": 1,
+     "e": "Dakikadaki doğru sözcük sayısı gerçek (mutlak) sıfır noktası olan bir ölçümdür: 0 sözcük, hiç okumamak demektir ve 80 sözcük okuyan 40 sözcük okuyanın iki katı okumuştur denebilir. Bu oranlı ölçeğin özelliğidir. Eşit aralıklı ölçekte sıfır keyfîdir ve oran yorumu yapılamaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Halit Bey, sınıfında okuma güçlüğü olan Mert'in tek başına özetleyemediği bir metni, kendisi birkaç yönlendirici soru sorduğunda özetleyebildiğini görüyor. Vygotsky'ye göre Mert'in bu durumu neyi gösterir?",
+     "o": [
+      "Özetleme becerisinin yakınsal gelişim alanında olduğunu",
+      "Özetleme becerisini tamamen kazanmış olduğunu",
+      "Özetleme için gelişimsel olarak hazır olmadığını",
+      "Öğretmenin yönlendirmesine kalıcı olarak bağımlı hâle geldiğini",
+      "Metnin okunabilirlik düzeyinin çok düşük olduğunu"
+     ],
+     "a": 0,
+     "e": "Öğrencinin tek başına yapamadığı ama yetişkin desteğiyle yapabildiği beceriler yakınsal gelişim alanındadır; öğretim tam bu alanı hedeflemelidir. Destek zamanla azaltılarak (iskele kurma) beceri bağımsız hâle getirilir. Beceri henüz bağımsız olmadığı için 'tamamen kazanılmış' denemez; destekle başarıldığı için de 'hazır değil' yorumu yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe öğretmeni Didem Hanım, fen bilimleri öğretmeniyle iş birliği yapıyor: Öğrenciler fen dersinde yaptıkları bitki büyütme deneyinin aşamalarını Türkçe dersinde süreç bildiren bir metin olarak yazıyor. Bu uygulama programın hangi ilkesine en uygundur?",
+     "o": [
+      "Disiplinlerarası ilişkilendirme",
+      "Tümdengelimli kural öğretimi ilkesi",
+      "Ekonomiklik",
+      "Kolaydan zora",
+      "Aşamalı ezber"
+     ],
+     "a": 0,
+     "e": "Bir dersteki konu ya da deneyimin başka bir derste beceri geliştirmek için kullanılması disiplinlerarası ilişkilendirmedir; Türkçe öğretim programı diğer derslerle ilişki kurmayı açıkça önerir. Burada yazma becerisi fen bilgisiyle bütünleşmiştir. Tümdengelim kuraldan örneğe gitmektir ve etkinlikle ilgisi yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Çoklu zekâ kuramını dikkate alan öğretmen Ozan Bey, bir şiiri öğrencilerden bir ezgiye uyarlayarak seslendirmelerini istiyor. Bu etkinlik öncelikle hangi zekâ alanına hitap eder?",
+     "o": [
+      "Mantıksal-matematiksel",
+      "Bedensel-kinestetik",
+      "Doğacı",
+      "Müziksel-ritmik",
+      "İçsel"
+     ],
+     "a": 3,
+     "e": "Şiiri bir ezgiye uyarlamak ritim, melodi ve ses örüntülerine duyarlılık gerektirir; bu Gardner'ın müziksel-ritmik zekâ alanıdır. Etkinlik sözel-dilsel zekâyı da işe koşar, ancak seçeneklerde öne çıkan ayırt edici alan müziksel zekâdır. Bedensel-kinestetik zekâ hareket ve beden kullanımına dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Arzu Hanım hazırladığı dereceli puanlama anahtarında 'Giriş paragrafı: İyi – Orta – Kötü' düzeylerini herhangi bir açıklama yazmadan kullanıyor. Meslektaşının bu rubrik için yapacağı en yerinde eleştiri aşağıdakilerden hangisidir?",
+     "o": [
+      "Rubrikte ölçüt sayısı ikiden fazla olduğu için öğretmen açısından kullanışsız ve zaman alıcıdır.",
+      "Düzeyler gözlenebilir biçimde betimlenmediği için puanlayıcılar arası tutarlılık düşer.",
+      "Giriş paragrafı yazma becerisinin ölçütü olamaz.",
+      "Üç düzeyli rubrikler yalnızca ilkokulda kullanılabilir.",
+      "Rubrik yerine çoktan seçmeli test kullanılmalıdır."
+     ],
+     "a": 1,
+     "e": "Rubriğin gücü her düzeyin gözlenebilir davranışlarla betimlenmesinden gelir (ör. 'Konuyu ve amacı açıkça tanıtır, okurun ilgisini çeken bir girişle başlar.'). Yalnız 'iyi, orta, kötü' gibi etiketler her puanlayıcının farklı yorumlamasına yol açar ve güvenirliği düşürür. Düzey sayısı ya da sınıf düzeyi asıl sorun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe dersinde verilen ev ödevleriyle ilgili aşağıdaki öğretmen davranışlarından hangisi uygun DEĞİLDİR?",
+     "o": [
+      "Ödevi işlenen kazanımla doğrudan ilişkilendirmek",
+      "Ödevin amacını ve değerlendirme ölçütlerini öğrencilere ödevi vermeden önce açıklamak",
+      "Ödevi velinin yapabileceği güçlükte hazırlayıp sınıfta hiç kontrol etmemek",
+      "Ödevlere dönüt verip sınıfta paylaşım yapmak",
+      "Ödev süresini öğrencinin yaşına göre ayarlamak"
+     ],
+     "a": 2,
+     "e": "Ödev kazanımla ilişkili, öğrencinin kendi başına yapabileceği düzeyde olmalı ve dönütle değerlendirilmelidir. Veli yardımı olmadan yapılamayan ve kontrol edilmeyen ödev öğrenmeye katkı sağlamaz, öğrenciler arasında eşitsizlik yaratır. Diğer davranışlar etkili ödev ilkeleridir.",
+     "l": 1
+    },
+    {
+     "q": "Türkçe öğretim programının temel ögeleri aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+     "o": [
+      "Dil bilgisi, edebiyat, yazım kuralları, noktalama",
+      "Ders kitabı, öğrenci çalışma kitabı, öğretmen kılavuzu ve yazılı sınavlar",
+      "Okuma, yazma, dil bilgisi, edebiyat tarihi",
+      "Sınıf, okul, aile, çevre",
+      "Kazanımlar, içerik, öğrenme-öğretme süreçleri, ölçme ve değerlendirme"
+     ],
+     "a": 4,
+     "e": "Bir öğretim programı hedef (kazanım), içerik, öğrenme-öğretme süreci ve ölçme-değerlendirme ögelerinden oluşur; bu dört öge birbiriyle uyumlu olmalıdır. Ders kitabı ve çalışma kitabı programın kendisi değil, onun uygulanmasında kullanılan materyallerdir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Kenan Bey, 'Metindeki söz sanatlarını tespit eder.' kazanımını işledikten sonra sınavda öğrencilerden 'Kişileştirmenin tanımını yazınız.' sorusunu soruyor. Bu soruyla ilgili en doğru değerlendirme hangisidir?",
+     "o": [
+      "Soru kazanımı tam olarak ölçtüğü için değiştirilmemelidir.",
+      "Soru, kazanımın çok üstünde, yaratma düzeyinde özgün bir ürün ortaya koymayı gerektirir.",
+      "Soru kazanımın gerektirdiği tespit etme davranışını değil, tanımı hatırlamayı ölçer.",
+      "Kazanım söz sanatlarını değil anlatım biçimlerini kapsar.",
+      "Soru yalnızca dinleme becerisini ölçer."
+     ],
+     "a": 2,
+     "e": "Kazanımın fiili 'tespit eder'dir; öğrencinin bir metinde söz sanatını bulup ayırt etmesi beklenir. Tanım istemek hatırlama düzeyinde kalır ve kazanım ile ölçme arasındaki uyumu bozar. Uygun soru, öğrenciye yeni bir metin verip kişileştirme içeren ifadeyi buldurmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Pınar Hanım, öğrencilerinin yazdığı mektupları değerlendirirken önce kendi puanlarını veriyor, sonra öğrencilerden aynı rubrikle kendi mektuplarını puanlamalarını istiyor ve iki puan arasındaki farkları öğrencilerle tek tek konuşuyor. Bu uygulamanın öğrenciye en önemli katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğretmenin dönem boyunca puanlama yükünü tamamen ortadan kaldırması",
+      "Öğrencilerin notlarını kendiliğinden yükseltmesi",
+      "Sınıfta rekabet ortamını güçlendirmesi",
+      "Yazım kurallarının ezberlenmesini sağlaması",
+      "Ölçütleri içselleştirip kendi ürününü değerlendirebilmesi"
+     ],
+     "a": 4,
+     "e": "Öz değerlendirmenin öğretmen değerlendirmesiyle karşılaştırılması, öğrencinin ölçütleri anlamasını ve kendi ürününü bu ölçütlerle görmesini sağlar; bu üstbilişsel bir kazanımdır. Öğretmen yine puanlama yapmaktadır, yükü kalkmaz; amaç notu yükseltmek ya da rekabet değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Sibel Hanım, öğrencilerinin dinleme becerisini ölçmek için hazırladığı 10 maddelik testin güvenirliğini düşük buluyor. Testin güvenirliğini artırmak için yapabileceği en uygun düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Aynı kazanımları ölçen nitelikli madde sayısını artırmak",
+      "Sınav süresini yarıya indirmek",
+      "Maddelerin hepsini çok kolay hâle getirmek",
+      "Puanlamayı her öğretmenin kendi belirlediği farklı ölçütlerle yapması",
+      "Dinleme metnini her sınıfta farklı hızda okumak"
+     ],
+     "a": 0,
+     "e": "Ölçülen özelliği temsil eden nitelikli madde sayısı arttıkça şansın ve tesadüfi hataların etkisi azalır, güvenirlik yükselir. Bütün maddeleri çok kolaylaştırmak puanların dağılımını daraltır ve güvenirliği düşürür; farklı ölçütler ve farklı okuma hızı da tutarlılığı bozar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aydın Bey, 'Atasözü ve deyimlerin metne katkısını belirler.' kazanımı için öğrencilerden dönem boyunca okudukları metinlerdeki atasözü ve deyimleri bağlamlarıyla birlikte bir deftere kaydetmelerini istiyor ve defterleri dönem sonunda inceliyor. Bu ölçme aracı en çok hangisine örnektir?",
+     "o": [
+      "Kısa cevaplı yazılı yoklama",
+      "Kontrol listesiyle tek derste yapılan anlık gözlem",
+      "Standart başarı testi",
+      "Ürün dosyasına dayalı süreç değerlendirmesi",
+      "Akran değerlendirme formu"
+     ],
+     "a": 3,
+     "e": "Öğrencinin dönem boyunca biriktirdiği ürünlerin bir arada incelenmesi, gelişimi ve süreci görmeye dayalı bir ürün dosyası (portfolyo) değerlendirmesidir. Kısa cevaplı yoklama tek bir anı ölçer; kontrol listesi davranışın o anda varlığını kaydeder.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe öğretiminde 'etkin katılım' ilkesine en uygun öğretmen davranışı aşağıdakilerden hangisidir?",
+     "o": [
+      "Metnin özetini öğretmenin anlatıp öğrencilerin dinlemesini sağlamak",
+      "Okunan metindeki sorunu öğrencilerin tartışıp kendi çözüm önerilerini yazdırmak",
+      "Metni öğretmenin okuyup soruları da kendisinin cevaplaması",
+      "Öğrencilere metindeki kelimelerin anlamlarını dikte ettirmek",
+      "Ders boyunca yalnızca öğretmenin sunu yapması"
+     ],
+     "a": 1,
+     "e": "Etkin katılım ilkesi öğrencinin öğrenme sürecinde düşünen, konuşan, yazan özne olmasını ister. Tartışma ve çözüm önerisi yazma öğrenciyi zihinsel ve dilsel olarak sürece katar. Diğer seçeneklerde öğrenci yalnız dinleyen ya da not alan konumundadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Kadriye Hanım, 'Dinlediklerinde/izlediklerinde geçen, bilmediği kelimelerin anlamını tahmin eder.' kazanımını ölçmek için öğrencilerine bir sözlük sayfası verip kelime anlamlarını kopyalatıyor. Bu ölçme uygulamasının temel sorunu nedir?",
+     "o": [
+      "Sözlük kullanımı öğrencinin yaşına uygun değildir.",
+      "Ölçme durumu dinleme bağlamını ve tahmin etme davranışını içermemektedir.",
+      "Uygulama aşırı uzun sürdüğü için kullanışsızdır.",
+      "Kelime öğretimi Türkçe programının kapsamında yer almaz.",
+      "Ölçme sonucu öğrencilerin hepsinin başarısız olmasına yol açar."
+     ],
+     "a": 1,
+     "e": "Kazanım dinleme sırasında bağlamdan tahmin etmeyi ister. Sözlükten kopyalama ne dinleme bağlamını ne de tahmin davranışını içerir; ölçme kazanımla örtüşmediği için geçerliği yoktur. Uygun yol, kısa bir dinleme metni sunup bilinmeyen sözcüğün anlamını bağlam ipuçlarından buldurmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Tülin Hanım, ünite boyunca her dersin sonunda öğrencilerinden kâğıda 'Bugün öğrendiğim en önemli şey' ve 'Hâlâ kafamı karıştıran nokta' başlıklarıyla iki cümle yazmalarını istiyor ve bir sonraki dersi bu yanıtlara göre planlıyor. Bu kartların işlevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Dönem sonunda not vermeye yönelik düzey belirleme",
+      "Öğrencileri başarı sırasına koymaya yönelik bağıl değerlendirme",
+      "Programın genel etkililiğini ölçen program değerlendirmesi",
+      "Öğrenmeyi izleyip öğretimi düzenlemeye yönelik biçimlendirici değerlendirme",
+      "Öğrencinin ön bilgisini ünite öncesinde yoklayan tanılama"
+     ],
+     "a": 3,
+     "e": "Ders sonundaki bu çıkış kartları öğretmene öğrenmenin nerede aksadığını gösterir ve öğretim buna göre düzenlenir; bu biçimlendirici değerlendirmenin özüdür. Kartlar ünite boyunca kullanıldığı için ünite öncesindeki tanılamayla, not vermediği için de düzey belirlemeyle karıştırılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 6. sınıfta sınıfı dörder kişilik gruplara ayırıyor ve her gruptan bir öğrencinin 'sözcü', birinin 'zaman tutucu', birinin 'yazıcı', birinin de 'denetleyici' olmasını istiyor. Rollerin dağıtılmasının işbirlikli öğrenme açısından temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Grup içinde rekabeti artırmak",
+      "Öğretmenin gözlem yükünü ortadan kaldırmak",
+      "Grubun yalnızca en başarılı üyesinin çalışmasını sağlamak",
+      "Grupları başarı sırasına koymak",
+      "Olumlu bağımlılığı ve bireysel sorumluluğu sağlamak"
+     ],
+     "a": 4,
+     "e": "İşbirlikli öğrenmede her üyeye işlevsel bir rol verilmesi, grubun başarısının herkesin katkısına bağlı olmasını (olumlu bağımlılık) ve her öğrencinin kendi payından sorumlu tutulmasını sağlar. Böylece işi yalnız bir öğrencinin üstlenmesi engellenir. Rekabet işbirlikli öğrenmenin amacı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nevin Hanım, 'Ön bilgilerini kullanarak okuduğu metni yorumlar.' kazanımıyla ilgili olarak aşağıdaki üç yorumu inceliyor:\nI. Öğrenci, metindeki köy düğününü kendi katıldığı bir düğünle karşılaştırıyor.\nII. Öğrenci, metnin ilk cümlesini kelimesi kelimesine tekrar ediyor.\nIII. Öğrenci, kahramanın kararını kendi deneyimlerine dayanarak eleştiriyor.\nBu yorumlardan hangileri kazanımın beklentisini karşılar?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve III",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "Kazanım, öğrencinin ön bilgisini ve yaşantısını metinle ilişkilendirerek yorum yapmasını ister. Metindeki düğünü kendi deneyimiyle karşılaştırmak (I) ve kahramanın kararını kendi yaşantısına dayanarak eleştirmek (III) bunun örnekleridir. Bir cümleyi aynen tekrar etmek (II) yorum değil hatırlamadır.",
+     "l": 3
     }
    ]
   },
@@ -2250,6 +2692,448 @@
      "a": 0,
      "e": "Konuşmada vurgu, cümlede hangi bilginin önemli olduğunu belirler: \"Ali\" vurgulandığında okuyanın kim olduğu, \"kitabı\" vurgulandığında neyin okunduğu öne çıkar. Bu etkinlik, öğrencilerin konuşmada ve sesli okumada vurgu ile tonlamayı anlama uygun kullanmasını destekler; vurgu kelimelerin yazımını değiştirmez.",
      "l": 2
+    },
+    {
+     "q": "Öğretmen Arif Bey, 8. sınıf öğrencilerine bir konferans dinletirken defter sayfasını üçe bölmelerini istiyor: Sağ geniş sütuna dinlerken notlar, sol dar sütuna bu notlarla ilgili anahtar sözcük ve sorular, sayfanın altına da kısa bir özet yazılacaktır. Öğretmenin öğrettiği not alma biçimi hangisidir?",
+     "o": [
+      "Zihin haritası",
+      "Venn şeması",
+      "Cornell not alma sistemi",
+      "Balık kılçığı",
+      "Zaman şeridi (kronolojik çizelge)"
+     ],
+     "a": 2,
+     "e": "Sayfanın not sütunu, ipucu (anahtar sözcük/soru) sütunu ve alt özet bölümü olarak bölündüğü yapı Cornell not alma sistemidir; dinleme sırasında not, sonrasında ipucu ve özet yazılarak öğrenilen pekiştirilir. Zihin haritası merkezden dallanan görsel bir yapıdır, sayfayı sütunlara bölmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Sena Hanım, ders kitabındaki bir bilgilendirici bölüm için öğrencilere şu sırayı izletiyor: Başlık ve görsellere göz atma, başlıkları soruya dönüştürme, okuma, okuduğunu kitaba bakmadan anlatma ve sonunda tekrar gözden geçirme. Bu sıra hangi okuma stratejisidir?",
+     "o": [
+      "SQ3R (Gözden geçir-Sor-Oku-Anlat-Tekrar et)",
+      "Karşılıklı öğretim (dönüşümlü strateji rolleri)",
+      "Okuyucu tiyatrosu",
+      "Koro hâlinde okuma",
+      "Tarama"
+     ],
+     "a": 0,
+     "e": "SQ3R stratejisinin aşamaları göz atma (survey), soru sorma (question), okuma (read), okuduğunu anlatma (recite) ve tekrar etme (review) biçimindedir; özellikle ders kitabı türündeki bilgilendirici metinlerde kullanılır. Karşılıklı öğretimde ise tahmin, soru sorma, açıklığa kavuşturma ve özetleme rolleri öğrenciler arasında dönüşümlü üstlenilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Cihan Bey, bir hikâyeyi bölümler hâlinde okutuyor; her bölümün sonunda durup öğrencilerden 'Sonra ne olacak, neden böyle düşünüyorsun?' diye tahmin istiyor, sonraki bölümü okuyunca tahminlerin doğrulanıp doğrulanmadığını tartışıyor. Bu uygulama aşağıdakilerden hangisidir?",
+     "o": [
+      "Hızlı okuma",
+      "Seçici dinleme",
+      "Göz gezdirerek okuma ve ardından özetleme",
+      "Serbest yazma",
+      "Yönlendirilmiş okuma-düşünme etkinliği"
+     ],
+     "a": 4,
+     "e": "Metnin parçalara bölünüp her durakta tahmin, okuma ve tahmini kanıtla doğrulama döngüsünün işletilmesi yönlendirilmiş okuma-düşünme etkinliğidir (DR-TA). Amaç okurun metinle etkin etkileşimi ve çıkarım yapmasıdır. Göz gezdirme metnin genel yapısını hızlıca görmeye yöneliktir, tahmin döngüsü içermez.",
+     "l": 2
+    },
+    {
+     "q": "Soru-cevap ilişkileri (QAR) stratejisine göre cevabı metinde tek bir cümlede açıkça yer alan soru hangi türdendir?",
+     "o": [
+      "Düşün ve ara",
+      "Tam orada",
+      "Yazar ve ben",
+      "Kendi başıma",
+      "Metin ve dünya"
+     ],
+     "a": 1,
+     "e": "QAR sınıflamasında cevabı metinde açıkça ve tek yerde bulunan sorular 'tam orada' türündendir. 'Düşün ve ara' sorularında cevap metnin farklı yerlerindeki bilgilerin birleştirilmesiyle bulunur; 'yazar ve ben' metin ile okurun ön bilgisinin birleşimini, 'kendi başıma' ise yalnız okurun deneyimini gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Lale Hanım okuma sonrasında 'Kahramanın yaşadığı yalnızlığı sen de yaşadın mı? Sen olsan ne yapardın?' sorusunu soruyor. Bu soru QAR sınıflamasında hangi türe girer?",
+     "o": [
+      "Tam orada",
+      "Düşün ve ara",
+      "Metin içi sözcük sorusu",
+      "Kendi başıma",
+      "Yazar ve ben"
+     ],
+     "a": 3,
+     "e": "Soru metni okumadan da yanıtlanabilecek, tamamen okurun kendi deneyimine ve görüşüne dayanan bir sorudur; bu 'kendi başıma' türüdür. 'Yazar ve ben' sorularında metindeki bilgi ile okurun ön bilgisi birlikte kullanılır; burada metindeki bilgiye dayanma zorunluluğu yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gaye Hanım 'göç' kavramını öğretirken tahtaya dört bölmeli bir kart çiziyor: tanım, temel özellikler, örnekler (kuşların göçü, köyden kente göç) ve örnek olmayanlar (tatile gitmek). Kullanılan sözcük öğretim aracı hangisidir?",
+     "o": [
+      "Hikâye haritası",
+      "Balık kılçığı diyagramı",
+      "KWL tablosu",
+      "Frayer modeli",
+      "Zaman çizelgesi"
+     ],
+     "a": 3,
+     "e": "Frayer modeli bir kavramı tanım, özellikler, örnekler ve örnek olmayanlar bölmeleriyle çalışır; özellikle örnek olmayanlar kavramın sınırlarını netleştirir. KWL tablosu okuma öncesi ve sonrası bilgi durumunu izler, kavramın ayırt edici özelliklerine odaklanmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Bora Bey, 'Kutup bölgeleri' metnini okutmadan önce öğrencilere 'Penguenler Kuzey Kutbu'nda yaşar. (Katılıyorum/Katılmıyorum)' gibi beş ifade veriyor; öğrenciler okuma sonrasında aynı ifadelere metne dayanarak yeniden karar veriyor. Bu aracın adı nedir?",
+     "o": [
+      "Anlam (kavram) haritası",
+      "Beklenti rehberi",
+      "Okuma günlüğü",
+      "Cloze testi",
+      "Hikâye haritası"
+     ],
+     "a": 1,
+     "e": "Okuma öncesi tartışmalı ya da yanlış kanılar içeren ifadelere öğrencinin karar verdiği, okuma sonrası kararını metinden kanıtla gözden geçirdiği araç beklenti (tahmin) rehberidir; ön bilgiyi harekete geçirir ve yanlış kavramaları görünür kılar. Cloze testi sözcük silinmiş metni tamamlatmaya dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Seçil Hanım, sınıfta her gün belirli bir saatte herkesin (öğretmen dâhil) elindeki işi bırakıp kendi seçtiği kitabı 15 dakika sessizce okuduğu bir uygulama başlatıyor; okunanlarla ilgili not ya da sınav yapmıyor. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Okuma alışkanlığını ve okumaktan zevk almayı geliştirmek",
+      "Okuma hızını sınav yoluyla ölçmek",
+      "Dil bilgisi kurallarını pekiştirmek",
+      "Sesli okuma hatalarını belirlemek",
+      "Öğrencileri bir ayda okudukları toplam sayfa sayısına göre sıralamak"
+     ],
+     "a": 0,
+     "e": "Serbest ve sürekli sessiz okuma uygulamalarında öğrenci kitabını kendisi seçer, öğretmen de okuyarak model olur ve okumaya not ya da sınav bağlanmaz; amaç okumayı keyifli bir alışkanlığa dönüştürmektir. Sınav, sayfa sayısıyla yarıştırma gibi dışsal baskılar bu amacı zayıflatır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Emel Hanım, 1. sınıfta büyük boy bir resimli kitabı herkesin görebileceği biçimde tutup parmağıyla satırları izleyerek okuyor; tekrar eden bölümlerde öğrenciler de okumaya katılıyor. Bu uygulamanın adı nedir?",
+     "o": [
+      "Bağımsız okuma",
+      "Sessiz okuma",
+      "Göz gezdirme",
+      "Eleştirel okuma çalışması",
+      "Paylaşılan okuma"
+     ],
+     "a": 4,
+     "e": "Öğretmenin büyük boy kitapla, metni görünür kılarak model okuma yaptığı ve öğrencilerin özellikle tekrarlı bölümlerde okumaya katıldığı uygulama paylaşılan okumadır; yazı-ses ilişkisi, okuma yönü ve akıcılık modellenir. Bağımsız okumada öğrenci metni tek başına okur.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Cenk Bey, öğrencisi Kaan'ın sınıf önündeki konuşmasını dinlerken sık sık 'ııı', 'şey', 'yani' gibi dolgu ifadeleri kullandığını ve uzun duraklamalar yaptığını not ediyor. Bu gözlem konuşmanın hangi boyutuna ilişkindir?",
+     "o": [
+      "Söz varlığının zenginliği",
+      "Konuya bağlılık",
+      "Akıcılık",
+      "Kaynak gösterme",
+      "Beden dilinin uygunluğu"
+     ],
+     "a": 2,
+     "e": "Konuşmanın kesintisiz, gereksiz duraklama ve dolgu ifadesi olmadan sürdürülmesi akıcılıkla ilgilidir. Dolgu ifadeleri çoğunlukla hazırlık eksikliği ya da kaygının işaretidir; önceden plan yapma ve kısa konuşmalarla prova bu boyutu güçlendirir. Konuya bağlılık içeriğin konudan sapmamasıyla ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hüsnü Bey, öğrencilerinin boğumlama (artikülasyon) sorunları için 'Şu köşe yaz köşesi, şu köşe kış köşesi...' gibi metinleri önce yavaş, sonra giderek hızlanarak söyletiyor. Bu etkinlik konuşma eğitiminde öncelikle neyi geliştirir?",
+     "o": [
+      "Konuşmanın içerik düzenini",
+      "Diksiyon ve sesleri doğru çıkarma becerisini",
+      "Dinleyiciye uygun konu seçimini",
+      "Kaynak kullanımını",
+      "Hazırlıksız konuşmada sınıf önüne çıkma cesaretini"
+     ],
+     "a": 1,
+     "e": "Tekerlemeler benzer seslerin art arda gelmesiyle boğumlama organlarını çalıştırır; sesleri açık ve doğru çıkarma, yani diksiyon becerisini geliştirir. Etkinlik içerik düzeni ya da kaynak kullanımıyla ilgili değildir; metin hazır verildiği için hazırlıksız konuşmayı da hedeflemez.",
+     "l": 1
+    },
+    {
+     "q": "Bir sınıf tartışmasında öğrenci Ecem, arkadaşı Burak'ın görüşünü dinlerken onun sürekli sesini yükselttiğini fark edip 'Bağırıyor, demek ki haksız.' diye düşünüyor ve söylediklerinin içeriğine odaklanmıyor. Ecem'in yaşadığı durum dinlemeyi engelleyen hangi etkendir?",
+     "o": [
+      "Fiziksel çevredeki gürültü",
+      "Dinleme amacının açıkça belirlenmiş olması",
+      "Konunun dinleyiciye fazla tanıdık gelmesi",
+      "Dinleyicinin not alması",
+      "İletiyi değil konuşanın tavrını yargılamak"
+     ],
+     "a": 4,
+     "e": "Ecem, konuşmacının ses tonuna ve tavrına takılıp iletinin içeriğini değerlendirmemektedir; dinleyicinin önyargıyla konuşanı yargılaması dinlemenin en sık görülen engellerindendir. Eleştirel dinleme konuşanın tavrından çok görüşün gerekçe ve kanıtlarını değerlendirmeyi gerektirir. Gürültü fiziksel bir engeldir, burada söz konusu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nermin Hanım, sınıf tartışmasından önce öğrencilerle 'Söz almak için el kaldırırız.', 'Arkadaşımızın sözünü kesmeyiz.', 'Görüşe karşı çıkarız, kişiye değil.' kurallarını birlikte belirleyip panoya asıyor. Bu çalışma öncelikle hangi becerinin gelişimine hizmet eder?",
+     "o": [
+      "Okuma hızının artırılması",
+      "Yazım kurallarının öğrenilmesi",
+      "Konuşma ve dinleme kurallarına uyma (iletişim adabı)",
+      "Sözcük türlerinin ayırt edilmesi",
+      "Bilgilendirici metin yazarken paragraf düzenini kurma"
+     ],
+     "a": 2,
+     "e": "Tartışmada söz alma, sözü kesmeme ve kişiyi değil görüşü eleştirme, konuşma ve dinleme kurallarını (iletişim adabını) hedefler. Kuralların öğrencilerle birlikte belirlenmesi onları sahiplenmelerini sağlar. Diğer seçenekler okuma ve yazma alanına aittir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ilgın Hanım, öğrencilerine okul müdürlüğüne kütüphane saatlerinin uzatılması için bir dilekçe yazdırıyor. Bir öğrenci dilekçesini 'Gereğini rica ederim.' diye bitiriyor. Öğretmenin yapacağı en doğru düzeltme aşağıdakilerden hangisidir?",
+     "o": [
+      "Üst makama yazıldığı için 'Gereğini arz ederim.' kullanılmalıdır.",
+      "Dilekçeler hiçbir kalıp ifadeyle bitirilmemelidir.",
+      "Dilekçenin sonunda yalnızca 'Saygılarımla' yazıp imza atmak yeterli ve doğrudur.",
+      "Dilekçe ünlem işaretiyle bitirilmelidir.",
+      "'Gereğini emrederim.' kalıbı daha uygundur."
+     ],
+     "a": 0,
+     "e": "Resmî yazışma geleneğinde üst makama yazılan dilekçe 'arz ederim', ast makama yazılan yazı 'rica ederim' ile bitirilir. Öğrenci okul müdürlüğüne, yani üst makama yazdığı için 'Gereğini arz ederim.' kalıbını kullanmalıdır. Dilekçe resmî bir türdür; kalıp ifadesiz bırakılmaz ve ünlemle bitirilmez.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Rabia Hanım, öğrencilerin yazdığı bir bilgilendirici paragrafta ana düşünce cümlesinin hiç yer almadığını, cümlelerin yalnız ayrıntı verdiğini görüyor. Öğretmenin öğrenciye vereceği en uygun dönüt aşağıdakilerden hangisidir?",
+     "o": [
+      "'Paragrafı daha uzun yazman gerekiyor.'",
+      "'Cümlelerindeki yazım yanlışlarını düzelt.'",
+      "'Daha süslü sözcükler kullan.'",
+      "'Paragrafın ne anlattığını bir cümleyle başa yaz, diğer cümleler onu desteklesin.'",
+      "'Paragrafı tamamen sil, daha kolay ve daha çok bildiğin başka bir konu seçerek baştan yaz.'"
+     ],
+     "a": 3,
+     "e": "Sorun yapısaldır: Paragrafın odak noktasını belirten ana düşünce cümlesi eksiktir. Öğrenciye bu cümleyi kurmasını ve diğer cümleleri onu destekleyecek biçimde düzenlemesini söylemek doğrudan sorunu hedefler. Uzunluk, yazım ya da süslü sözcük önerileri sorunun kaynağına yönelmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Tarkan Bey, öğrencilerin yazdığı betimleyici metinlerin 'Bahçe çok güzeldi.' gibi genel yargılarla dolu olduğunu görüyor. Bu metinleri geliştirmek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilere betimlemenin tanımını ezberletmek",
+      "Metni yarıya indirerek kısaltmalarını istemek",
+      "Yalnızca noktalama hatalarını işaretlemek",
+      "Betimleme yerine olayları zaman sırasıyla anlatan öyküleyici bir metin yazdırmak",
+      "Bahçeyi beş duyuya göre tabloya not alıp yeniden yazdırmak"
+     ],
+     "a": 4,
+     "e": "Betimlemeyi canlı kılan, genel yargı yerine duyusal ayrıntılardır. Duyulara göre gözlem tablosu öğrencinin somut ayrıntı toplamasını sağlar; bu ayrıntılarla yeniden yazma metni 'göstermeye' dönüştürür. Tanımı ezberlemek ya da metni kısaltmak sorunu çözmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Eylül Hanım, yaratıcı yazma çalışmasında öğrencilere 'Bir sabah uyandığında okulundaki bütün saatlerin durduğunu fark etseydin ne olurdu?' sorusunu yöneltip bu durumdan bir hikâye yazdırıyor. Bu teknik aşağıdakilerden hangisidir?",
+     "o": [
+      "Kontrollü yazma (boşluk doldurma ve cümle tamamlama)",
+      "Dikte",
+      "'Ya ... olsaydı?' (varsayımsal durum) tekniği",
+      "Metni özetleme",
+      "Kopya etme"
+     ],
+     "a": 2,
+     "e": "Öğrenciye olağan dışı bir varsayım sunup bu varsayımın sonuçlarını hayal ettirmek 'Ya ... olsaydı?' tekniğidir; hayal gücünü ve kurgu oluşturma becerisini geliştirir. Kontrollü yazmada ise cümle kalıpları ya da boşluklarla öğrencinin yazısı sınırlandırılır.",
+     "l": 1
+    },
+    {
+     "q": "Bir yazma değerlendirme modelinde 'fikir ve içerik, düzen, ses (yazarın kişisel üslubu), sözcük seçimi, cümle akıcılığı ve yazım kuralları' ölçütleri yer almaktadır. Öğretmen bir öğrencinin metnini 'Yazı doğru ama sanki herkes yazmış gibi; senin bakışın, duyguların görünmüyor.' diye değerlendiriyorsa hangi ölçütü işaret etmektedir?",
+     "o": [
+      "Yazım kuralları",
+      "Düzen",
+      "Cümle akıcılığı ve çeşitliliği",
+      "Ses (yazarın kişisel üslubu)",
+      "Sözcük sayısı"
+     ],
+     "a": 3,
+     "e": "Altı özellikli yazma modelinde 'ses' ölçütü, yazarın kişiliğinin, tutumunun ve duygusunun metne yansımasıdır. Öğretmenin 'senin bakışın görünmüyor' demesi bu ölçüte dairdir. Metin 'doğru' olduğu için yazım kurallarında sorun yoktur; düzen ise fikirlerin mantıklı sıralanmasıyla ilgilidir.",
+     "l": 3
+    },
+    {
+     "q": "Dört dizeli, genellikle yedi heceli, çoğunlukla 'aaxa' biçiminde uyaklanan, ilk iki dizesi çoğu zaman doldurma, asıl duygunun son iki dizede verildiği anonim halk şiiri türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Ninni",
+      "Mani",
+      "Destan",
+      "Koşma",
+      "Tekerleme"
+     ],
+     "a": 1,
+     "e": "Mani dört dizeli, çoğunlukla yedi heceli ve 'aaxa' uyaklı anonim halk şiiridir; ilk dizeler hazırlık niteliğinde, asıl anlam son dizelerdedir. Koşma aşık edebiyatına ait, genellikle on bir heceli ve birden çok dörtlükten oluşan bir türdür. Ninni de anonimdir ama bebeği uyutmak amacıyla ezgiyle söylenir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Banu Hanım, 3. sınıf için seçtiği bir masal kitabında ayrıntılı ve kanlı şiddet sahnelerinin bulunduğunu, kötü karakterin cezalandırılmasının uzun uzun anlatıldığını fark ediyor. Kitapla ilgili en doğru karar hangisidir?",
+     "o": [
+      "Çocuğa zarar verebileceği için yaşa uygun bir uyarlama seçmek",
+      "Masal türünde her türlü şiddet uygun olduğu için kitabı olduğu gibi okutmak",
+      "Kitabı okutup yalnızca sonunu değiştirmek",
+      "Kitabı okutmayıp masal türünü programdan çıkarmak",
+      "Kitabı yalnızca başarılı öğrencilere vermek"
+     ],
+     "a": 0,
+     "e": "Çocuk edebiyatında içerik seçimi çocuğun duygusal ve gelişimsel özelliklerine uygun olmalıdır; ayrıntılı, kanlı şiddet korku ve kaygı yaratabilir. Masal türü değerli olduğu için türü dışlamak yerine aynı masalın yaşa uygun bir uyarlaması tercih edilmelidir. Yalnız sonu değiştirmek sorunlu sahneleri ortadan kaldırmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kadir Bey, 6. sınıf öğrencilerine ana karakteri ailesinin ekonomik sıkıntılarıyla baş etmeye çalışan bir çocuk olan gerçekçi bir roman okutuyor. Bu tür eserlerin çocuk okura en önemli katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Gerçek yaşamdaki sorunlarla özdeşleşip bunlarla baş etme yollarını görmesi",
+      "Olağanüstü varlıklar aracılığıyla hayal gücünü geliştirmesi",
+      "Kalıp başlangıç ve bitişleri tanıması",
+      "Ses tekrarlarıyla dilin ritmini fark etmesi",
+      "Tarihî olayların kronolojisini ve önemli tarihleri ayrıntılı biçimde ezberlemesi"
+     ],
+     "a": 0,
+     "e": "Gerçekçi çocuk romanları çocuğun kendi hayatına benzeyen sorunları (aile, arkadaşlık, yoksulluk) işler; okur kahramanla özdeşleşir ve sorunlarla baş etme yollarını görür, empati geliştirir. Olağanüstü varlıklar fantastik türün, kalıp başlangıçlar masalın, ses tekrarları tekerlemenin özelliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hande Hanım, okumaya ilgisi düşük 7. sınıf öğrencileri için resimlerin, konuşma balonlarının ve kare düzeninin anlatının taşıyıcısı olduğu bir kitap seçiyor. Seçilen tür aşağıdakilerden hangisidir?",
+     "o": [
+      "Fabl",
+      "Resimli biyografi (yaşam öyküsü)",
+      "Deneme",
+      "Çizgi roman (grafik roman)",
+      "Ninni"
+     ],
+     "a": 3,
+     "e": "Anlatının karelere bölünmüş resimler ve konuşma balonlarıyla taşındığı tür çizgi roman ya da grafik romandır; görsel destek, okumaya isteksiz okurların motivasyonunu ve görsel okuma becerisini artırır. Fabl hayvanların konuşturulduğu ders verici kısa anlatıdır; biçimi değil içeriği tanımlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Sinan Bey, öğrencilerinin sunum slaytlarında paragraflar dolusu yazı olduğunu ve öğrencilerin sunum boyunca yalnız slayttan okuduğunu gözlemliyor. Öğretmenin önereceği en uygun düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Yazı puntosunu küçültüp her slayta daha çok bilgi ve ayrıntı sığdırmak",
+      "Slaytta anahtar sözcük ve görsel kullanıp açıklamayı sözlü yapmak",
+      "Sunumu tamamen ezberleyip slayt kullanmamak",
+      "Her slayta en az iki paragraf eklemek",
+      "Sunum sırasında dinleyicilere sırtını dönmek"
+     ],
+     "a": 1,
+     "e": "Etkili sunuda slayt konuşmanın destekleyicisidir: Anahtar sözcük, grafik ve görselle sınırlı tutulur, açıklama sözlü yapılır; böylece konuşmacı dinleyiciyle göz teması kurar. Slaytı yazıyla doldurmak dinleyicinin dikkatini böler ve konuşmayı okumaya dönüştürür.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Aslan Bey, 5. sınıf öğrencilerine yazdıkları bir öyküyü sınıfın yaptığı bir kitapçıkta toplatıp okul kütüphanesine koyuyor. Bu uygulama süreç temelli yazmada öncelikle neye hizmet eder?",
+     "o": [
+      "Yazım yanlışlarını tek tek düzeltmeye",
+      "Taslak yazmayı gereksiz kılmaya",
+      "Gerçek bir okur kitlesi oluşturarak yazma motivasyonunu artırmaya",
+      "Öğrencileri yazılarının niteliğine göre sınıf içinde başarı sırasına koymaya",
+      "Dil bilgisi kurallarını ezberletmeye"
+     ],
+     "a": 2,
+     "e": "Yayımlama (paylaşma) aşaması öğrencinin yazısının sınıf dışında gerçek okurlara ulaşmasını sağlar; yazmanın bir amacı ve okuru olduğunu hissettirerek motivasyonu artırır. Düzeltme ayrı bir aşamadır ve yayımlamadan önce yapılır; yayımlama taslak aşamasını gereksiz kılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ferda Hanım, öğrencilerine bir infografikte (bilgi grafiği) yer alan 'Türkiye'de kişi başı günlük su tüketimi' verilerini okutup verilerden yola çıkarak kısa bir yorum paragrafı yazdırıyor. Bu etkinlik hangi beceriyi bütünleşik biçimde geliştirir?",
+     "o": [
+      "Yalnızca dinleme becerisini",
+      "Yalnızca sesli okumada akıcılığı ve hızı",
+      "Diksiyonu",
+      "Ezberleme becerisini",
+      "Görsel okuma ile yazma becerisini"
+     ],
+     "a": 4,
+     "e": "İnfografik görsel, sayısal ve sözel ögeleri bir arada sunar; öğrencinin bunu çözümlemesi görsel okuma, elde ettiği bilgiyi yorum paragrafına dönüştürmesi ise yazma becerisidir. Etkinlik dinleme ya da sesli okuma içermez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Yeliz Hanım öğrencilerine şu soruyu soruyor: '\"Geçmiş olsun\", \"Kolay gelsin\", \"Ellerinize sağlık\" gibi ifadeleri hangi durumlarda kullanırız?' Bu etkinlik söz varlığı öğretiminde öncelikle neyi amaçlar?",
+     "o": [
+      "Eş sesli sözcüklerin ayırt edilmesini",
+      "Yapım eklerinin işlevini",
+      "Kalıp sözlerin uygun iletişim bağlamında kullanılmasını",
+      "Sözcüklerin hece sayısını",
+      "Yabancı kökenli sözcüklerin Türkçe karşılıklarını bulmayı"
+     ],
+     "a": 2,
+     "e": "'Geçmiş olsun, kolay gelsin, ellerinize sağlık' gibi ifadeler belirli durumlarda kullanılan kalıp sözlerdir; doğru yerde kullanılmaları Türkçenin kültürel ve iletişimsel boyutunun bir parçasıdır. Etkinlik ifadelerin işlevine ve bağlamına odaklanır, sözcüklerin yapısına değil.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Fikret Bey 'bakmak' ve 'görmek' fiillerinin farkını sezdirmek için öğrencilerine 'Pencereden dışarı baktım ama kimseyi göremedim.' cümlesini tartıştırıyor. Bu çalışmanın asıl amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sözcüklerin eş sesli olduğunu göstermek",
+      "Fiillerin zaman ve kişi çekim eklerini tablo hâlinde ezberletmek",
+      "Cümlenin ögelerini buldurmak",
+      "Zıt anlamlı sözcükleri listeletmek",
+      "Anlamca yakın sözcüklerin farkını bağlamda sezdirmek"
+     ],
+     "a": 4,
+     "e": "'Bakmak' bilinçli bir yöneltme eylemi, 'görmek' ise algılamanın sonucudur; cümle iki eylemin farklı olduğunu açıkça gösterir. Anlamca yakın sözcüklerin bağlamda karşılaştırılması söz varlığını derinleştirir ve doğru sözcük seçimini destekler. Sözcükler eş sesli ya da zıt anlamlı değildir.",
+     "l": 3
+    },
+    {
+     "q": "Okuma güçlüğü yaşayan öğrencilerine destek vermek isteyen öğretmen Mine Hanım aşağıdaki uygulamaları planlıyor:\nI. Metni dinletirken öğrencinin yazılı metni de izlemesini sağlamak\nII. Öğrencinin okuma düzeyine uygun kısa metinlerle başlamak\nIII. Öğrenciyi her derste sınıf önünde, hazırlıksız uzun metin okumaya zorlamak\nBu uygulamalardan hangileri uygundur?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 0,
+     "e": "Metni dinlerken yazılı hâlini izlemek ses-yazı eşleşmesini ve akıcılığı destekler (I); düzeye uygun kısa metinler başarı duygusu ve kademeli ilerleme sağlar (II). Hazırlıksız, uzun ve sınıf önünde zorunlu okuma ise kaygıyı artırır ve okumaya karşı olumsuz tutum oluşturur (III).",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, öğrencisi Duygu'nun okuma sırasında 'Bu paragrafı anlamadım ama devam edeyim.' diyerek hiç geri dönmeden okumayı sürdürdüğünü görüyor. Duygu'nun hangi alanda desteğe ihtiyacı vardır?",
+     "o": [
+      "Okuma hızı",
+      "Harf-ses eşleştirme",
+      "El yazısı",
+      "Anlamayı izleme ve onarma stratejileri",
+      "Sesli okumada vurgu, tonlama ve duraklama"
+     ],
+     "a": 3,
+     "e": "Anlamadığını fark edip buna rağmen bir şey yapmaması, Duygu'nun anlamayı izleyip onaramadığını gösterir. Anlamadığı yerde yavaşlama, geri dönüp yeniden okuma, bilinmeyen sözcüğü bağlamdan çözme gibi üstbilişsel stratejilerin öğretilmesi gerekir. Sorun hızda ya da harf tanımada değil, anlamanın denetimindedir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burak Bey, öğrencisinin yazısında şu cümleyi görüyor: 'Kitabı okudum, çünkü kitap ilginç değildi.' Öğretmenin öğrenciyle üzerinde durması gereken temel sorun hangisidir?",
+     "o": [
+      "Cümlede yüklemin bulunmaması",
+      "Bağlacın kurduğu neden-sonuç ilişkisinin anlamla çelişmesi",
+      "Sözcüklerin yazımının yanlış olması",
+      "Cümlenin devrik olması",
+      "Cümlede anlama katkısı olmayan gereksiz bir sözcüğün bulunması"
+     ],
+     "a": 1,
+     "e": "'Çünkü' bağlacı bir gerekçe bildirir; ancak 'kitabın ilginç olmaması' okumanın gerekçesi olamaz. Cümlede mantıksal bir tutarsızlık vardır ve doğru bağlaç (örneğin 'ama', 'hâlbuki') seçilmelidir. Cümlede yüklem vardır, devrik değildir; yazım yanlışı da yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi çocuk edebiyatı ürünlerinde 'çocuğa görelik' ilkesine AYKIRIDIR?",
+     "o": [
+      "Kahramanın çocuğun yaşına yakın olması",
+      "Uzun öğütlerle çocuğa doğrudan ders vermeye çalışmak",
+      "Dilin sade ve anlaşılır olması",
+      "Resimlerin metni destekleyip zenginleştirmesi",
+      "Konunun çocuğun ilgi alanlarına ve yaşantısına uygun olarak seçilmesi"
+     ],
+     "a": 1,
+     "e": "Çocuğa görelik, eserin çocuğun dil, duygu ve düşünce dünyasına uygun olmasıdır. Uzun öğütlerle doğrudan ders vermek (didaktiklik) eserin estetik değerini ve çocuğun okuma zevkini zayıflatır. Kahramanın yaşça yakınlığı, sade dil, destekleyici resimler ve ilgi alanına uygun konu bu ilkenin gerekleridir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Pelin Hanım öğrencilerinden dinledikleri bir masalı olayların sırasını koruyarak ve kendi sözleriyle anlatmalarını, ardından masaldaki karakterlerden birinin ağzından kısa bir mektup yazmalarını istiyor. Bu ardışık etkinliklerde hangi beceriler sırasıyla işe koşulmuştur?",
+     "o": [
+      "Okuma, yazma ve görsel okuma",
+      "Yalnızca yazma",
+      "Okuma ve görsel okuma",
+      "Dinleme, konuşma ve yazma",
+      "Konuşma ve okuma"
+     ],
+     "a": 3,
+     "e": "Öğrenciler önce masalı dinlemiş, sonra kendi sözleriyle anlatmış (konuşma), en sonunda da karakterin ağzından mektup yazmıştır. Bu, dil becerilerinin bütünleşik kullanıldığı bir etkinlik dizisidir. Etkinlikte metin okunmadığı için okuma becerisi doğrudan yer almaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Selda Hanım, 4. sınıf öğrencilerine bir öğrencinin okuldaki zor bir gününü kendi ağzından anlattığı bir hikâyeyi okutup 'Bu hikâyeyi kim anlatıyor? Anlatıcı her şeyi biliyor mu?' sorularını soruyor. Öğretmen öğrencilere hangi öğenin farkındalığını kazandırmaya çalışmaktadır?",
+     "o": [
+      "Hikâyenin uyak düzeni",
+      "Metnin okunabilirlik düzeyi",
+      "Kahramanın fiziksel betimlemesi",
+      "Hikâyenin yayımlanma tarihi",
+      "Anlatıcı ve bakış açısı"
+     ],
+     "a": 4,
+     "e": "Hikâyeyi kimin anlattığı ve anlatıcının neleri bilebileceği, anlatıcı ve bakış açısı öğesiyle ilgilidir. Birinci kişi anlatıcı yalnız kendi gördüklerini ve hissettiklerini aktarabilir. Uyak düzeni şiire, okunabilirlik ise metnin güçlüğüne ilişkin bir kavramdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hakan Bey, öğrencilerinden bir hayvan barınağını ziyaret ettikten sonra barınağın ihtiyaçlarını anlatan bir afiş ve okul radyosu için kısa bir duyuru metni hazırlamalarını istiyor. Bu etkinliğin dil becerileri öğretimi açısından en güçlü yanı hangisidir?",
+     "o": [
+      "Öğrencilere yalnızca yazım kuralı alıştırması yaptırması",
+      "Ölçme-değerlendirmeyi gereksiz kılması",
+      "Yazmayı gerçek bir amaca ve okur-dinleyici kitlesine bağlaması",
+      "Dil becerilerini birbirinden ayrı tutması",
+      "Öğrencilerin metin türü seçme özgürlüğünü tamamen ortadan kaldırması"
+     ],
+     "a": 2,
+     "e": "Afiş ve duyuru metni gerçek bir ihtiyaca yanıt verir ve gerçek okur-dinleyicilere ulaşır; amaç ve hedef kitle bilinci yazının dilini ve biçimini belirler. Etkinlik becerileri ayırmaz, aksine gözlem, konuşma ve yazmayı birleştirir; ölçmeyi de gereksiz kılmaz.",
+     "l": 3
     }
    ]
   }

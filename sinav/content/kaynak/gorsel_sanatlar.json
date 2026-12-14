@@ -1450,6 +1450,578 @@
      "a": 3,
      "e": "Matisse düz renk alanları ve dekoratif desenlerle resmin iki boyutlu yüzeyini vurgular; derinlik yanılsaması bilinçli olarak sınırlıdır. Bu, Rönesans'ın pencere benzeri derin mekânının karşıtıdır.",
      "l": 2
+    },
+    {
+     "q": "Matbaada camgöbeği (cyan) ve sarı mürekkepler aynı noktaya üst üste basıldığında kâğıtta hangi renk görülür?",
+     "o": [
+      "Kırmızı",
+      "Yeşil",
+      "Mor-mavi",
+      "Turuncu",
+      "Beyaz"
+     ],
+     "a": 1,
+     "e": "Çıkarmalı karışımda camgöbeği kırmızıyı, sarı maviyi soğurur; geriye yalnız yeşil yansır. Mor-mavi, camgöbeği ile eflatunun (magenta) üst üste basılmasından doğar.",
+     "l": 2
+    },
+    {
+     "q": "Bir sahnede yalnız yeşil ve mavi ışık kaynakları beyaz bir perde üzerinde üst üste düşürülürse perdede hangi renk oluşur?",
+     "o": [
+      "Sarı",
+      "Eflatun (magenta)",
+      "Koyu kahverengi",
+      "Siyah",
+      "Camgöbeği (cyan)"
+     ],
+     "a": 4,
+     "e": "Eklemeli (ışık) karışımda yeşil + mavi = camgöbeği, kırmızı + mavi = eflatun, kırmızı + yeşil = sarıdır. Işıklar üst üste geldikçe renk açılır; koyulaşma pigment karışımına özgüdür.",
+     "l": 2
+    },
+    {
+     "q": "Itten'in 12'li renk çemberinde ana, ara ve üçüncül renklerin sayısı sırasıyla hangisidir?",
+     "o": [
+      "3 – 6 – 3",
+      "4 – 4 – 4",
+      "3 – 3 – 3 ve 3 nötr renk",
+      "3 – 3 – 6",
+      "2 – 4 – 6"
+     ],
+     "a": 3,
+     "e": "Çemberde 3 ana (kırmızı, sarı, mavi), bunların ikili karışımıyla 3 ara renk ve her ana rengin komşu ara renkle karışımıyla 6 üçüncül renk bulunur; 3 + 3 + 6 = 12.",
+     "l": 1
+    },
+    {
+     "q": "Saf renkler en doygun hâlleriyle yan yana konduğunda, beyaz ve siyah eklenmeden en açık değerli görünen renk ile en koyu değerli görünen renk hangileridir?",
+     "o": [
+      "Kırmızı en açık, yeşil en koyu",
+      "Turuncu en açık, mavi en koyu",
+      "Sarı en açık, mor en koyu",
+      "Yeşil en açık, kırmızı en koyu",
+      "Mavi en açık, sarı en koyu"
+     ],
+     "a": 2,
+     "e": "Saf renklerin kendi doğal değerleri farklıdır: sarı çemberin en açık, mor en koyu rengidir. Bu yüzden sarı-mor çifti aynı zamanda güçlü bir açık-koyu kontrastı da verir.",
+     "l": 2
+    },
+    {
+     "q": "Ressam Leyla yalnız açık değerleri (beyaza yakın pastel tonları) kullanarak sisli bir sabahı resmetmiş, resimde koyu alan neredeyse hiç bırakmamıştır. Bu değer düzenine ne ad verilir?",
+     "o": [
+      "Yüksek anahtar (high key) düzen",
+      "Düşük anahtar (low key) düzen",
+      "Tam değer aralıklı düzen",
+      "Tamamlayıcı renk düzeni",
+      "Akromatik ve tek renkli (monokrom) düzen"
+     ],
+     "a": 0,
+     "e": "Değer ölçeğinin açık ucunda kalan resimlere yüksek anahtar, koyu ucunda kalanlara düşük anahtar denir. Yüksek anahtar hafiflik, sis, dinginlik etkisi; düşük anahtar gizem ve ağırlık etkisi verir.",
+     "l": 2
+    },
+    {
+     "q": "Bir resimde değerlerin büyük bölümü koyu tonlarda tutulmuş, yalnız bir mum alevinin çevresi açık bırakılmıştır. Bu düzen izleyicide en çok hangi etkiyi uyandırır?",
+     "o": [
+      "Ferah, havadar ve neşeli bir gündüz",
+      "Gizemli, ağır ve dramatik bir atmosfer",
+      "Belirsiz bir odakla dağınık bir görünüm",
+      "Renklerin doygunluğunun artmış olması",
+      "Derinliğin tamamen ortadan kalkması"
+     ],
+     "a": 1,
+     "e": "Düşük anahtarlı (koyu ağırlıklı) düzenlerde küçük açık alan güçlü bir odak olur ve atmosfer dramatikleşir. Ferahlık etkisi ise açık değerlerin egemen olduğu yüksek anahtarlı resimlerde görülür.",
+     "l": 1
+    },
+    {
+     "q": "Bir duvar resminde mermer sütunlar, açık bir pencere ve rafta duran kitaplar o kadar gerçekçi boyanmıştır ki izleyici onları gerçek sanmaktadır. Bu göz yanıltıcı anlatım hangi terimle anılır?",
+     "o": [
+      "Trompe-l'œil (göz yanıltma)",
+      "Sfumato",
+      "Anamorfoz (çarpık perspektif)",
+      "Frottaj",
+      "Pentimento"
+     ],
+     "a": 0,
+     "e": "Trompe-l'œil, boyanmış yüzeyde gerçek nesne ve mekân izlenimi yaratan göz yanıltıcı tekniktir. Anamorfoz ise imgenin yalnız belirli bir açıdan ya da aynayla doğru görünecek biçimde çarpıtılmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Desen dersinde öğretmen, bir sürahiyi çizen öğrencilere önce çok hafif çizgilerle eksen, elips ve oran çizgileri atmalarını, sonra bunların üzerinden kesin hatları çizmelerini istiyor. Öğretmenin önerdiği hafif çizgilerin işlevi nedir?",
+     "o": [
+      "Nesnenin yüzey dokusunu ve gölgesini gösteren tarama çizgileri olmak",
+      "Gölgeli bölgeleri koyulaştıran kontur çizgileri olmak",
+      "Resme hareket katan ima edilmiş çizgiler olmak",
+      "Biçimin iskeletini kuran yapı (konstrüksiyon) çizgileri olmak",
+      "Kaçış noktasını belirleyen ufuk çizgileri olmak"
+     ],
+     "a": 3,
+     "e": "Yapı çizgileri nesnenin eksenini, oranlarını ve perspektif biçimini kurmaya yarar; çizim ilerledikçe silinir ya da kesin hatların altında kalır. Tarama ise değer ve doku vermek için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Bir illüstratör aynı mürekkep çizgisini nesnenin ışık alan kenarında incelterek, gölgede kalan kenarında kalınlaştırarak çiziyor. Çizgi kalınlığının bu biçimde değiştirilmesi resme ne kazandırır?",
+     "o": [
+      "Renklerin optik karışımla çoğalması",
+      "Simetrik ve durağan bir denge",
+      "Atmosferik perspektifle uzaklık ve soluklaşma etkisi",
+      "Yalnız düz ve dekoratif bir yüzey",
+      "Tek başına çizgiyle hacim ve ışık yönü duygusu"
+     ],
+     "a": 4,
+     "e": "Değişken kalınlıklı (modüle) çizgi, ışığın geldiği yönü ve formun dönüşünü sezdirir; böylece gölgelendirme yapılmadan da hacim etkisi elde edilir.",
+     "l": 3
+    },
+    {
+     "q": "Kâğıttan kesilmiş tek renkli bir figürde iç ayrıntı bulunmamakta, figür yalnız dış sınırıyla ve içi dolu biçimde tanınmaktadır. Bu anlatım biçimine ne ad verilir?",
+     "o": [
+      "Kontur çizimi",
+      "Grisaille",
+      "Siluet",
+      "Kolaj",
+      "Kroki"
+     ],
+     "a": 2,
+     "e": "Siluet, nesnenin yalnız dış biçimini içi tek renkle dolu olarak gösterir. Kontur çiziminde ise dış hat yalnız çizgiyle verilir, iç boş kalır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrencinin resminde masa, vazo ve arkadaki pencere görülmektedir. Öğretmen bu üç öğenin bulunduğu derinlik katmanlarını sorarak resmin mekân düzenini incelettiriyor. Öğretmenin işlettiği kavram hangisidir?",
+     "o": [
+      "Figür ile zemin arasındaki tersinebilirlik",
+      "Tamamlayıcı renk çiftlerinin dağılımı",
+      "Altın oranın kenarlara uygulanması",
+      "Işınsal dengenin merkez noktası",
+      "Ön plan – orta plan – arka plan ayrımı"
+     ],
+     "a": 4,
+     "e": "Resimsel mekân genellikle izleyiciye en yakın ön plan, ortadaki orta plan ve en uzaktaki arka plan olarak çözümlenir; derinlik bu katmanların örtüşme, boyut ve renkle ayrılmasıyla kurulur.",
+     "l": 1
+    },
+    {
+     "q": "Heykel ve mimarlık ile resim arasında 'mekân' bakımından temel fark aşağıdakilerden hangisidir?",
+     "o": [
+      "Resim gerçek mekân kullanır; heykel ve mimarlık mekânı yalnız yanılsama yoluyla gösterir.",
+      "Heykel ve mimarlık gerçek üç boyutlu mekân kullanır; resim mekânı yanılsamayla gösterir.",
+      "Mekân yalnız mimarlıkta bulunan bir elemandır; heykel ve resim mekân içermez.",
+      "Üç sanat dalında da mekân yalnız negatif alan olarak tanımlanır ve aynı biçimde algılanır.",
+      "Mekân kavramı yalnız soyut resimde vardır, figüratif yapıtlarda yer almaz."
+     ],
+     "a": 1,
+     "e": "Heykel ve mimarlık izleyicinin çevresinde dolaşabildiği gerçek hacim ve boşluklarla çalışır; iki boyutlu resim ise derinliği perspektif, örtüşme, renk gibi yollarla yanılsama olarak üretir.",
+     "l": 2
+    },
+    {
+     "q": "Goethe'nin 'Renk Öğretisi' adlı çalışmasının Newton'ın renk açıklamasından ayrılan temel yönü nedir?",
+     "o": [
+      "Beyaz ışığın prizmada renk tayfına ayrıştığını ilk kez deneyle kanıtlaması",
+      "Renkleri dalga boylarına göre matematiksel olarak sıralaması",
+      "Pigment karışımını tümüyle reddedip yalnız ışık karışımını incelemesi",
+      "Rengi fiziksel ölçümden çok gözün ve algının deneyimi olarak ele alması",
+      "Renk çemberini kaldırarak yerine doğrusal bir ölçek koyması"
+     ],
+     "a": 3,
+     "e": "Goethe, rengin algısal ve psikolojik yanını (ardıl imgeler, renklerin duygusal etkisi) öne çıkarmış ve Newton'ın yalnız fiziksel açıklamasına karşı çıkmıştır. Prizma deneyi ise Newton'a aittir.",
+     "l": 3
+    },
+    {
+     "q": "Empresyonist bir ressam karla kaplı bir sokağın gölgelerini siyah ya da gri yerine mor ve mavi tonlarla boyamıştır. Bu tercihin renk kuramı bakımından açıklaması hangisidir?",
+     "o": [
+      "Gölgeler her koşulda ve her ışıkta nesnenin lokal renginin daha koyu bir tonu olarak görünür.",
+      "Mor ve mavi akromatik renkler olduğu için griyle aynı etkiyi verir.",
+      "Gölgeler çevredeki ışığın ve tamamlayıcı renklerin etkisiyle renkli algılanır.",
+      "Siyah pigment o dönemde üretilmediği için ressamlar onu kullanamamıştır.",
+      "Kar beyaz olduğu için gölgesi her zaman sarı ve turuncu görünmelidir."
+     ],
+     "a": 2,
+     "e": "Empresyonistler gölgenin renksiz olmadığını, gökyüzünün mavisini yansıttığını ve ışığın (sarı-turuncu güneş) tamamlayıcısına kaydığını gözlemlemiştir. Mor ve mavi kromatik renklerdir, akromatik değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir nesnenin, ışık ve çevre etkisi düşünülmeden 'kendi rengi' olarak bilinen rengine (domatesin kırmızısı, yaprağın yeşili gibi) ne ad verilir?",
+     "o": [
+      "Lokal (yerel) renk",
+      "Ardıl renk",
+      "Tamamlayıcı renk",
+      "Kırık renk",
+      "Atmosferik (uzaklıkla değişen) renk"
+     ],
+     "a": 0,
+     "e": "Lokal renk nesneye ait kabul edilen renktir. Gerçek görünüşte bu renk ışığın rengi, uzaklık ve çevredeki yansımalarla değişir; empresyonistler bu görünen renge yönelmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Bir logo tasarımında sol yarı ile sağ yarı neredeyse aynı yerleşime sahiptir; ancak sol tarafta bir kuş, sağ tarafta aynı büyüklükte bir yaprak bulunmaktadır. Bu denge türü en doğru nasıl adlandırılır?",
+     "o": [
+      "Işınsal denge",
+      "Tam (ayna) simetri",
+      "Kristalografik denge",
+      "Yaklaşık simetri",
+      "Dengesizlik"
+     ],
+     "a": 3,
+     "e": "Yaklaşık simetride iki yarı benzer ağırlık ve yerleşime sahiptir ama öğeler birebir aynı değildir. Tam simetride iki yarı birbirinin ayna görüntüsüdür.",
+     "l": 2
+    },
+    {
+     "q": "Bir afişte on iki küçük figür sağ tarafta sık bir grup oluşturmuş, tek bir figür ise sol tarafta geniş bir boşluğun ortasında yalnız bırakılmıştır. Gözün ilk olarak yalnız figüre gitmesi hangi vurgu yolu ile sağlanmıştır?",
+     "o": [
+      "Renk zıtlığı",
+      "Yönlendirici çizgiler",
+      "Yalnızlaştırma (izolasyon)",
+      "Doku zıtlığı",
+      "Ölçek büyütmesi (figürün iri çizilmesi)"
+     ],
+     "a": 2,
+     "e": "Öğeyi diğerlerinden uzaklaştırıp boşlukla çevrelemek onu odak hâline getirir. Burada figürler aynı renk ve boyutta olduğundan vurgu renk ya da ölçekle değil, konumla sağlanmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Bir resimde nehir, yol ve tepe çizgileri dalgalı ve kesintisiz kıvrımlar hâlinde yinelenerek gözün yumuşakça akmasını sağlıyor. Bu ritim türü hangisidir?",
+     "o": [
+      "Düzenli (tekdüze) ritim",
+      "Akıcı (dalgalı) ritim",
+      "Değişken (almaşık) ritim",
+      "Kesik (staccato) ritim",
+      "Işınsal ritim"
+     ],
+     "a": 1,
+     "e": "Akıcı ritimde tekrar eden öğeler organik, kıvrımlı ve sürekli bir hareketle birbirine bağlanır. Düzenli ritimde ise aynı öğe aynı aralıkla, değişmeden yinelenir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki örneklerden hangisinde hareket gerçekten (fiziksel olarak) vardır, yalnız ima edilmemiştir?",
+     "o": [
+      "Bulanık çekilmiş koşan bir atlet fotoğrafı",
+      "Rüzgârda savrulan saçları gösteren bir portre",
+      "Diyagonal çizgilerle kurulmuş bir fırtına resmi",
+      "Ardışık konumları yinelenen fütürist bir figür",
+      "Hava akımıyla parçaları dönen asılı bir heykel"
+     ],
+     "a": 4,
+     "e": "Kinetik yapıtlarda (ör. hareketli mobiller) hareket gerçektir. Bulanıklık, diyagonal ve yinelenen konumlar iki boyutlu yüzeyde hareket izlenimi yaratan ima edilmiş hareket yollarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir karikatürist, siyasetçinin kulaklarını ve burnunu bedenine göre birkaç kat büyük çizerek kişiliğini hicvediyor. Bu uygulama hangi kavramla açıklanır?",
+     "o": [
+      "Anlatım amacıyla oranın bilinçli olarak abartılması",
+      "İdeal oranların kanonla sabitlenmesi",
+      "Hiyerarşik ölçekle kişinin toplumsal öneminin gösterilmesi",
+      "Altın oranın yüz ölçülerine uygulanması",
+      "Atmosferik perspektifle uzaklık verilmesi"
+     ],
+     "a": 0,
+     "e": "Karikatür ve dışavurumcu anlatımda oranlar gerçekçilikten uzaklaştırılarak bir özellik vurgulanır. Hiyerarşik ölçek ise kişinin toplumsal önemine göre büyüklüğün belirlenmesidir; burada amaç hicivdir.",
+     "l": 1
+    },
+    {
+     "q": "Masanın üzerindeki dairesel bir tabak, göz hizasından yukarı doğru uzaklaştırılıp göz hizasına yaklaştırıldığında perspektif çiziminde nasıl görünür?",
+     "o": [
+      "Elips giderek genişler; göz hizasında tam bir daire olur.",
+      "Tabak her konumda tam bir daire olarak çizilir.",
+      "Elips yalnız yatay değil dikey olarak uzar.",
+      "Tabak göz hizasında üçgen biçiminde görünür.",
+      "Elips giderek daralır; göz hizasında düz bir çizgiye dönüşür."
+     ],
+     "a": 4,
+     "e": "Yatay bir daire göz hizasından uzaklaştıkça (aşağıda ya da yukarıda) daha açık bir elips, göz hizasına yaklaştıkça daha basık bir elips olarak görünür; tam göz hizasında yalnızca bir çizgi kalır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci bir silindirin perspektif çiziminde alttaki elipsi üstteki elipsle aynı basıklıkta çizmiş. Silindir göz hizasının altında durduğuna göre öğretmenin uyarısı ne olmalıdır?",
+     "o": [
+      "Alt elips üsttekinden daha basık çizilmelidir.",
+      "İki elips de tam daire olarak çizilmelidir.",
+      "Alt elips hiç çizilmemeli, düz çizgiyle kapatılmalıdır.",
+      "Göz hizasından daha uzak olan alt elips daha açık (yuvarlak) çizilmelidir.",
+      "Elipslerin basıklığı göz hizasından bağımsızdır, uyarıya gerek yoktur."
+     ],
+     "a": 3,
+     "e": "Göz hizasının altındaki silindirde alt taban göz hizasından daha uzaktadır; bu yüzden daha açık bir elips olarak görünür. Üst taban göz hizasına daha yakın olduğundan daha basıktır.",
+     "l": 3
+    },
+    {
+     "q": "Raffaello'nun Meryem ve çocuk resimlerinde sık görülen, figür grubunun tabanı geniş, tepesi baş hizasında daralan sağlam bir biçim içinde toplanmasıyla kurulan kompozisyon hangisidir?",
+     "o": [
+      "Diyagonal kompozisyon",
+      "Piramidal (üçgen) kompozisyon",
+      "S kompozisyon",
+      "Yaygın (allover) ve odaksız kompozisyon",
+      "Açık kompozisyon"
+     ],
+     "a": 1,
+     "e": "Yüksek Rönesans'ın tipik şeması olan piramidal kompozisyon denge, kararlılık ve dinginlik etkisi verir. Diyagonal kompozisyon ise Barok'un hareketli, dinamik düzenidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir manzara fotoğrafında ön plandan başlayan bir dere, kadrajda kıvrılarak arka plandaki dağlara kadar uzanıyor. Gözü yumuşak bir kıvrımla derinliğe taşıyan bu düzen hangi kompozisyon şemasına örnektir?",
+     "o": [
+      "S kompozisyon",
+      "Merkezî kompozisyon",
+      "Piramidal kompozisyon",
+      "Simetrik kompozisyon",
+      "Kapalı dairesel kompozisyon"
+     ],
+     "a": 0,
+     "e": "S kompozisyonda bir yol, nehir ya da figür dizisi S harfi gibi kıvrılarak gözü ön plandan arka plana zarifçe taşır. Merkezî kompozisyon ise ana öğeyi tam ortaya yerleştirir.",
+     "l": 1
+    },
+    {
+     "q": "Bir resimde figürlerin konturları belirsizleşmiş, biçimler ışık ve renk lekeleriyle birbirine karışmış, göz tek tek nesnelerden çok yüzeyin bütününe yönelmektedir. Wölfflin'in kavram çiftlerine göre bu resim hangi niteliği taşır?",
+     "o": [
+      "Çizgisel (linear)",
+      "Kapalı form",
+      "Resimsel (malerisch)",
+      "Mutlak açıklık",
+      "Düzlemsel (yüzeysel) form"
+     ],
+     "a": 2,
+     "e": "Wölfflin'e göre çizgisel üslupta biçimler net konturlarla ayrılır (Rönesans); resimsel üslupta sınırlar erir, ışık ve leke egemen olur (Barok). Betimlenen resim ikinci gruba girer.",
+     "l": 3
+    },
+    {
+     "q": "Bir trafik işaretinde birbirini kesen iki çizgiden oluşan bir X biçimi, izleyicinin gözünde iki ayrı köşeli 'V' biçimi olarak değil, iki düz çizgi olarak algılanmaktadır. Bu algıyı açıklayan Gestalt ilkesi hangisidir?",
+     "o": [
+      "Süreklilik (iyi devamlılık)",
+      "Kapalılık",
+      "Benzerlik",
+      "Yakınlık",
+      "Ortak yazgı (ortak hareket)"
+     ],
+     "a": 0,
+     "e": "Süreklilik ilkesine göre göz, yönünü koruyan kesintisiz çizgileri tek bir bütün olarak izler; bu yüzden kesişen çizgiler kırık parçalar yerine iki düz çizgi olarak görülür.",
+     "l": 2
+    },
+    {
+     "q": "Karmaşık bir görüntüye bakan izleyicinin onu mümkün olan en yalın, düzenli ve simetrik biçimde algılama eğilimi Gestalt kuramında hangi ilkeyle anılır?",
+     "o": [
+      "Figür-zemin ilişkisinin tersinmesi",
+      "Ortak yazgı",
+      "Basitlik (Prägnanz, iyi biçim)",
+      "Yakınlık",
+      "Eşzamanlı kontrast"
+     ],
+     "a": 2,
+     "e": "Prägnanz ilkesi, algının olabildiğince basit ve düzenli bir biçim üretme eğilimidir; örneğin üst üste binmiş şekiller karmaşık tek bir biçim yerine birkaç basit geometrik biçim olarak görülür.",
+     "l": 3
+    },
+    {
+     "q": "Figür-zemin ilişkisinde, aşağıdakilerden hangisi bir alanın 'figür' olarak algılanma olasılığını artırır?",
+     "o": [
+      "Alanın çok geniş ve çerçeveye kadar yayılmış olması",
+      "Alanın çevresiyle aynı renk ve değerde olması",
+      "Alanın sınırlarının belirsiz ve dağınık olması",
+      "Alanın resmin kenarına itilmiş olması",
+      "Alanın küçük, kapalı ve sınırları belirgin olması"
+     ],
+     "a": 4,
+     "e": "Göz küçük, kapalı, simetrik ve çevresinden ayrışan alanları figür; geniş, sınırsız ve geri çekilen alanları zemin olarak algılar.",
+     "l": 2
+    },
+    {
+     "q": "Japon sanat ve tasarım geleneğinde açık ve koyu alanların uyumlu dengesini ifade eden, resim öncesinde değer düzenini belirlemek için yapılan küçük siyah-beyaz eskizlerde de kullanılan kavram hangisidir?",
+     "o": [
+      "Ukiyo-e",
+      "Sumi-e",
+      "Wabi-sabi",
+      "Notan",
+      "Ikebana"
+     ],
+     "a": 3,
+     "e": "Notan açık-koyu (pozitif-negatif) alanların dengesi demektir. Ukiyo-e bir baskı resim türü, sumi-e mürekkep resmi, wabi-sabi kusurlu ve geçici olanın estetiği, ikebana çiçek düzenlemesidir.",
+     "l": 3
+    },
+    {
+     "q": "Aynı resimde zımpara kâğıdı yapıştırılmış pürüzlü bir alan ile cam gibi parlak, cilalı bir alanın yan yana getirilmesi hangi tasarım ilkesinin uygulanmasıdır?",
+     "o": [
+      "Renk özü (saf renk) kontrastı",
+      "Doku zıtlığı (kontrastı)",
+      "Işınsal denge",
+      "Koram (kademelenme)",
+      "Düzenli ritim"
+     ],
+     "a": 1,
+     "e": "Zıtlık yalnız renk ve değerle değil, doku, boyut ve biçimle de kurulabilir. Burada iki yüzeyin pürüzlü-pürüzsüz farkı vurgulandığı için doku zıtlığı söz konusudur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci kolajında farklı dergi sayfalarından kestiği birbirinden çok farklı parçaları kullanmış, ama hepsini aynı mavi-turuncu ikilisiyle sınırlandırarak çalışmasını bütünleştirmiştir. Burada birlik hangi yolla sağlanmıştır?",
+     "o": [
+      "Tüm parçaların aynı boyutta kesilmesi",
+      "Parçaların tam simetrik dizilmesi",
+      "Tek kaçış noktalı perspektif kullanılması",
+      "Ayrıntıların tamamen silinmesi",
+      "Ortak bir renk düzeninin tekrarı"
+     ],
+     "a": 4,
+     "e": "Çeşitli öğeler, yinelenen ortak bir renk, biçim ya da doku ile bağlanarak bütünlük kazanır. Parçalar zaten farklı boyut ve içeriktedir; onları birleştiren ortak renk ikilisidir.",
+     "l": 1
+    },
+    {
+     "q": "Batı kültürlerinde beyaz genellikle saflık ve düğünle ilişkilendirilirken bazı Doğu Asya kültürlerinde yas rengi olarak kullanılmıştır. Bu durum renk konusunda hangi sonuca destek olur?",
+     "o": [
+      "Rengin fiziksel dalga boyu kültüre göre değişir.",
+      "Beyaz yalnız ışık karışımında elde edildiği için anlamı belirsizdir.",
+      "Renklerin simgesel anlamları kültüre göre değişebilir.",
+      "Renk anlamları evrenseldir, her toplumda aynıdır.",
+      "Beyazın psikolojik etkisi yalnız doygunluğuna bağlıdır."
+     ],
+     "a": 2,
+     "e": "Renk simgeciliği öğrenilmiş ve kültürel bir anlam katmanıdır; aynı renk farklı toplumlarda farklı çağrışımlar taşıyabilir. Fiziksel özellikleri ise kültürden bağımsızdır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki renk üçlülerinden hangisi pigment renk çemberinde komşu (analog) bir uyum oluşturur?",
+     "o": [
+      "Kırmızı, sarı, mavi",
+      "Mavi, turuncu, sarı-yeşil",
+      "Turuncu, yeşil, mor",
+      "Mavi, mavi-mor, mor",
+      "Sarı, mor, kırmızı-turuncu"
+     ],
+     "a": 3,
+     "e": "Analog uyum çemberde yan yana duran renklerden oluşur: mavi, mavi-mor ve mor bitişiktir. Kırmızı-sarı-mavi ana renk üçlüsü (triadik), turuncu-yeşil-mor ise ara renk üçlüsüdür.",
+     "l": 1
+    },
+    {
+     "q": "Kırmızı için bölünmüş tamamlayıcı uyum kurmak isteyen bir öğrencinin kırmızının yanına seçmesi gereken iki renk hangileridir?",
+     "o": [
+      "Sarı-yeşil ve mavi-yeşil",
+      "Turuncu ve mor",
+      "Yeşil ve mavi",
+      "Sarı ve mavi",
+      "Kırmızı-mor ve kırmızı-turuncu"
+     ],
+     "a": 0,
+     "e": "Bölünmüş tamamlayıcıda rengin tam karşısındaki tamamlayıcı (yeşil) yerine onun iki komşusu alınır: sarı-yeşil ve mavi-yeşil. Kırmızı-mor ve kırmızı-turuncu kırmızının analog komşularıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir ressam resmin bütününde soğuk mavi-yeşil tonlar kullanırken izleyicinin gözünü bir figüre çekmek için o figürün yalnız atkısını sıcak, doygun bir turuncuyla boyuyor. Bu uygulamada birlikte kullanılan iki ilke hangileridir?",
+     "o": [
+      "Ritim ve koram",
+      "Vurgu ve renk zıtlığı",
+      "Simetri ve tekrar",
+      "Oran ve ölçek",
+      "Birlik ve tekdüzelik (monotonluk)"
+     ],
+     "a": 1,
+     "e": "Soğuk bir bütün içinde küçük sıcak ve doygun bir alan, sıcak-soğuk ve tamamlayıcı zıtlıkla güçlü bir odak (vurgu) yaratır. Ritim ve koram tekrara ve kademeli değişime dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci şu değerlendirmeyi yapıyor: 'Bu resimde tek kaçış noktası var ve resmin tam ortasında; bütün çizgiler oraya gidiyor ve oradaki figür hemen fark ediliyor.' Öğrencinin işaret ettiği durum hangi ilkeyi destekler?",
+     "o": [
+      "Perspektif çizgilerinin yönlendirmesiyle merkezî vurgu sağlanması",
+      "Asimetrik dengenin farklı görsel ağırlıkların eşitlenmesiyle kurulması",
+      "Hava perspektifiyle uzaklığın soluklaştırılması",
+      "Figür-zemin ilişkisinin tersine çevrilmesi",
+      "Ritmin değişken aralıklarla kurulması"
+     ],
+     "a": 0,
+     "e": "Kaçış noktasına yönelen çizgiler, oraya yerleştirilen öğeyi kendiliğinden odak yapar; bu, merkezî kompozisyonla vurgu sağlamanın etkili bir yoludur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi doğrusal perspektifte 'ufuk çizgisi' için doğrudur?",
+     "o": [
+      "Her resimde kâğıdın tam ortasından geçmek zorundadır.",
+      "Çizenin göz yüksekliğine göre konumu değişir; göz yükseldikçe resimde yukarı çıkar.",
+      "Yalnızca deniz ve kara manzaralarında bulunur, iç mekânda bulunmaz.",
+      "Kaçış noktaları ufuk çizgisinin her zaman çok altında yer alır.",
+      "Ufuk çizgisi yalnız kuşbakışı çizimlerde dikey olarak çizilir."
+     ],
+     "a": 1,
+     "e": "Ufuk çizgisi göz hizasıdır; iç mekânda da vardır, görünür olmasa bile çizimi düzenler. Yatay paralel çizgilerin kaçış noktaları bu çizgi üzerindedir.",
+     "l": 1
+    },
+    {
+     "q": "Bir resimde iki ağaç aynı büyüklükte çizilmiş, ama birinin dalları ayrıntılı ve keskin, diğerininki bulanık ve soluk mavi-gri tonlarda verilmiştir. İzleyicinin bulanık ağacı daha uzakta algılamasının nedeni nedir?",
+     "o": [
+      "Bulanık ağaç doğrusal perspektife göre kaçış noktasında yer alır.",
+      "Mavi-gri tonlar sıcak renkler olduğu için geri çekilir.",
+      "Örtüşme nedeniyle bulanık ağaç diğerinin arkasında kalmıştır.",
+      "Ayrıntının ve kontrastın azalması hava perspektifinin uzaklık ipucudur.",
+      "Ağaçların boyları farklı olduğu için ölçek farkı oluşmuştur."
+     ],
+     "a": 3,
+     "e": "Burada boyut ve örtüşme ipuçları yoktur; derinlik yalnız ayrıntı, kontrast ve renk doygunluğunun azalmasıyla (atmosferik perspektif) sağlanmıştır. Mavi-gri soğuk tonlardır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki ifadelerden hangisi 'biçim' (shape) ile ilgili yanlıştır?",
+     "o": [
+      "Biçim iki boyutlu, en ve boydan oluşan bir alandır.",
+      "Biçimler geometrik ya da organik olabilir.",
+      "Bir renk lekesinin sınırı da bir biçim tanımlayabilir.",
+      "Negatif alanlar da kendi biçimlerine sahiptir.",
+      "Biçim yalnız çizgiyle kuşatılarak oluşturulabilir; renk ya da değer farkıyla oluşmaz."
+     ],
+     "a": 4,
+     "e": "Biçim bir kontur çizgisiyle olduğu kadar, çevresinden ayrılan renk, değer ya da doku alanıyla da tanımlanır. Bu yüzden yalnız çizgiyle oluşabileceği yargısı yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "I. Eklemeli karışımda üç ana ışık rengi eşit yoğunlukta birleşince beyaz elde edilir.\nII. Pigmentte üç ana renk birbirine karıştırıldıkça renk açılır ve parlaklaşır.\nIII. Matbaada siyah (K) mürekkep kullanılmasının nedenlerinden biri CMY karışımının saf ve derin bir siyah vermemesidir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 2,
+     "e": "Işık karışımı açılarak beyaza, pigment karışımı koyulaşarak koyu kahve-griye gider; bu yüzden II yanlıştır. CMY üst üste basıldığında genellikle tam siyah değil koyu kahverengimsi bir ton çıkar; K bunu giderir.",
+     "l": 2
+    },
+    {
+     "q": "Bir ressam aynı mor tonunu resmin bir yerinde kırmızı-turuncu alanın yanına, başka bir yerinde mavi-yeşil alanın yanına koymuştur. İzleyici ilk morun soğuk, ikincisinin daha sıcak göründüğünü söylüyor. Bu gözlem hangi sonuca destek olur?",
+     "o": [
+      "Mor her koşulda sıcak bir renktir, algı yanılmaktadır.",
+      "Mor her koşulda soğuk bir renktir, ikinci alan yanlış boyanmıştır.",
+      "Renk sıcaklığı yalnız rengin değerine bağlıdır, komşu renkle ilgisi yoktur.",
+      "Bir rengin sıcaklığı-soğukluğu, yanındaki renklere göre görecelidir.",
+      "Sıcak-soğuk ayrımı yalnız ışık karışımında geçerlidir, pigmentte geçerli değildir."
+     ],
+     "a": 3,
+     "e": "Mor ve yeşil gibi sıcak-soğuk sınırındaki renkler, komşu renklere göre farklı algılanır: sıcak bir rengin yanında soğuk, soğuk bir rengin yanında sıcak görünür. Bu, Itten'in sıcak-soğuk kontrastının göreli yanıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci aynı deniz manzarasını bir kez geniş yatay bir kâğıda, bir kez dar ve uzun dikey bir kâğıda yapıyor. Öğretmen format seçiminin anlatımı etkilediğini söylüyor. Aşağıdakilerden hangisi bu etkiyi doğru açıklar?",
+     "o": [
+      "Format yalnız sergileme kolaylığıyla ilgilidir, anlatımı etkilemez.",
+      "Yatay format genişlik ve dinginlik, dikey format yükselme ve gerilim duygusunu güçlendirir.",
+      "Dikey format her zaman manzara, yatay format her zaman portre için zorunludur.",
+      "Yatay format derinliği yok eder, dikey format ise her zaman tek kaçış noktası gerektirir.",
+      "Format değişince renklerin tonu ve doygunluğu kendiliğinden değişir."
+     ],
+     "a": 1,
+     "e": "Resim alanının oranı da bir kompozisyon kararıdır: yatay dikdörtgen ufuk çizgisiyle uyumlu olarak yayılma ve dinginlik, dikey dikdörtgen ise yükselme, hareket ve gerilim duygusunu destekler.",
+     "l": 2
+    },
+    {
+     "q": "Bir sahne ışıkçısı sarı ışık ile mavi ışığı beyaz bir perdede uygun yoğunlukta üst üste düşürüyor. Perdede ne görülür ve bu hangi kavramla açıklanır?",
+     "o": [
+      "Yeşil bir ışık; pigmentte olduğu gibi sarı ve mavi yeşil verir.",
+      "Koyu gri bir ışık; tamamlayıcılar birbirini söndürür.",
+      "Beyaza yakın bir ışık; ışıkta tamamlayıcı renkler birleşince beyaz oluşur.",
+      "Kırmızı bir ışık; iki renk birbirinin dalga boyunu değiştirir.",
+      "Mor bir ışık; mavi baskın gelerek sarıyı örter."
+     ],
+     "a": 2,
+     "e": "Eklemeli karışımda sarı ışık (kırmızı + yeşil) ile mavi ışık birleşince üç ana ışık rengi tamamlanır ve beyaz elde edilir. Sarı + mavi = yeşil sonucu pigment (çıkarmalı) karışımına özgüdür.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci natürmort çizerken bir çıplak ampulü nesnelere çok yakın, bir başka çalışmada ise geniş bir pencereden gelen yaygın gün ışığını kullanıyor. İlk düzende gölgelerin kenarları keskin, ikincisinde yumuşaktır. Bu farkın nedeni hangisidir?",
+     "o": [
+      "Küçük ve noktasal ışık kaynağı keskin, geniş ve yaygın ışık kaynağı yumuşak kenarlı gölge verir.",
+      "Ampulün ışığı sıcak, gün ışığı soğuk renkli olduğu için gölge kenarları değişir.",
+      "Nesneler ampule yakın olduğunda gölge hiç oluşmaz, yalnız yansıyan ışık kalır.",
+      "Gölgenin keskinliği yalnız çizim kaleminin sertliğine bağlıdır.",
+      "Pencere ışığı nesneden yansıdığı için gölgeleri tamamen yok eder."
+     ],
+     "a": 0,
+     "e": "Gölge kenarının sertliği ışık kaynağının görünür büyüklüğüne bağlıdır: küçük ve yakın noktasal kaynaklar sert, geniş ve yaygın kaynaklar (bulutlu gök, büyük pencere) yarı gölgeli yumuşak kenarlar oluşturur.",
+     "l": 3
     }
    ]
   },
@@ -2900,6 +3472,578 @@
      "a": 0,
      "e": "Minimalizm, endüstriyel malzeme, seri tekrar ve kişisel ifadeden arınmış 'özgül nesneler' ile tanınır; Judd'ın kutuları ve Andre'nin zemine dizilmiş tuğla ya da metal plakaları tipik örneklerdir. Arte Povera da sıradan malzeme kullanır ancak doğal ve 'yoksul' malzemelerle şiirsel, anlatısal bir yön taşır.",
      "l": 3
+    },
+    {
+     "q": "Şanlıurfa yakınlarında T biçimli dev dikilitaşları ve bu taşlar üzerindeki tilki, yaban domuzu, yılan gibi hayvan kabartmalarıyla tanınan; tarımın yaygınlaşmasından önce avcı-toplayıcı topluluklarca yapıldığı düşünülen anıtsal yapı topluluğu hangisidir?",
+     "o": [
+      "Çatalhöyük",
+      "Stonehenge",
+      "Göbeklitepe",
+      "Lascaux",
+      "Hattuşa (Boğazköy) yerleşimi"
+     ],
+     "a": 2,
+     "e": "Göbeklitepe, T biçimli dikilitaşları ve hayvan kabartmalarıyla anıtsal yapıların tarım öncesinde de yapılabildiğini gösterdiği için önemlidir. Çatalhöyük ise evleri ve duvar resimleriyle tanınan bir Neolitik yerleşimdir.",
+     "l": 2
+    },
+    {
+     "q": "Bir arkeolog şu notları alıyor: 'Evler bitişik, sokak yok; içeri damdaki açıklıklardan giriliyor. Duvarlarda av sahneleri ve geometrik resimler, bazı odalarda sıvalı boğa başları ve boynuzlar var.' Betimlenen Neolitik yerleşim hangisidir?",
+     "o": [
+      "Göbeklitepe",
+      "Knossos Sarayı",
+      "Altamira Mağarası",
+      "Çatalhöyük",
+      "Pompeii kenti (Vezüv eteğinde)"
+     ],
+     "a": 3,
+     "e": "Bitişik evler, damdan giriş, duvar resimleri ve boğa başlarıyla bezeli odalar Konya yakınındaki Çatalhöyük'ün tipik özellikleridir. Göbeklitepe bir konut yerleşimi değil, dikilitaşlı anıtsal yapılar topluluğudur.",
+     "l": 1
+    },
+    {
+     "q": "Mısırlı sanatçıların insan figürünü çizmeden önce yüzeye kareli bir ızgara çizip bedenin her bölümünü belirli sayıda kareye yerleştirmeleri hangi amaca hizmet eder?",
+     "o": [
+      "Perspektifle derinlik yanılsaması yaratıp mekânı genişletmek",
+      "Figürlerin yüzyıllar boyunca aynı kurallı oranlarla (kanon) çizilmesini sağlamak",
+      "Işık-gölgeyle figürlere hacim ve ağırlık kazandırmak",
+      "Her figüre ayrı ve kişisel bir oran sistemi vermek",
+      "Duvar resimlerinin yaş sıvada hızlı bitirilmesini sağlamak"
+     ],
+     "a": 1,
+     "e": "Mısır sanatı değişmezlik ve süreklilik kaygısı taşır; ızgara sistemi oranları standartlaştırarak figürlerin kurallı biçimde yinelenmesini sağlar. Perspektif ve ışık-gölge Mısır sanatının araçları değildir.",
+     "l": 2
+    },
+    {
+     "q": "Girit'te bulunan, labirent gibi çok odalı bir saray ile duvarlarında boğanın üzerinden atlayan genç figürleri gösteren canlı renkli fresklerle tanınan Ege uygarlığı hangisidir?",
+     "o": [
+      "Miken uygarlığı",
+      "Kiklad uygarlığı",
+      "Etrüsk uygarlığı",
+      "Asur uygarlığı (Ninova sarayları)",
+      "Minos uygarlığı"
+     ],
+     "a": 4,
+     "e": "Knossos Sarayı ve boğa sıçrama freski Minos (Girit) uygarlığına aittir. Miken uygarlığı ise kalın surları ve Aslanlı Kapı'sıyla tanınan, Yunanistan anakarasındaki uygarlıktır.",
+     "l": 2
+    },
+    {
+     "q": "Kaidesi olmadan doğrudan basamağa oturan, yivli gövdeli ve yastık biçimli sade bir başlıkla biten sütun düzeni hangisidir?",
+     "o": [
+      "Dor düzeni",
+      "İon düzeni",
+      "Korint düzeni",
+      "Toskana düzeni",
+      "Kompozit (karma) düzen"
+     ],
+     "a": 0,
+     "e": "Dor sütunu kaidesizdir ve başlığı yalın bir yastık (ekinus) ile kare tabladan oluşur. İon başlığında volütler (sarmallar), Korint başlığında akantus yaprakları bulunur.",
+     "l": 1
+    },
+    {
+     "q": "Klasik dönemde Myron'a atfedilen, bir atletin diski fırlatmadan hemen önceki gergin anını, gövdesini bükmüş ve kolunu geriye uzatmış biçimde gösteren heykel hangisidir?",
+     "o": [
+      "Doryphoros (Mızrak Taşıyan)",
+      "Diskobolos (Disk Atan)",
+      "Laokoon ve Oğulları",
+      "Semadirek Nike'si",
+      "Anavysos Kourosu (Arkaik dönem)"
+     ],
+     "a": 1,
+     "e": "Diskobolos hareketin doruğundan hemen önceki anı dengeli bir kompozisyonla dondurur. Doryphoros Poliklitos'un kanonunu ve kontrapostunu gösteren yürüyen bir mızrakçıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bugün Berlin'deki bir müzede sergilenen, Bergama'dan götürülmüş, tanrılarla devlerin savaşını (Gigantomakhia) çok hareketli ve dramatik figürlerle anlatan büyük frizli yapı hangisidir?",
+     "o": [
+      "Bergama Zeus Sunağı",
+      "Atina'daki Parthenon",
+      "Efes'teki Artemis Tapınağı",
+      "Halikarnas Mozolesi",
+      "Roma'daki Barış Sunağı (Ara Pacis)"
+     ],
+     "a": 0,
+     "e": "Bergama Zeus Sunağı'nın frizi Helenistik heykelin dram, hareket ve güçlü duygu anlatımının en ünlü örneklerindendir. Ara Pacis ise Augustus dönemi Roma'sının daha ölçülü ve törensel bir anıtıdır.",
+     "l": 2
+    },
+    {
+     "q": "Güney Fransa'da üç katlı kemer dizileriyle bir vadiyi aşan ve kente su taşıyan Roma yapısı Pont du Gard, Roma mühendisliğinin hangi yapı türüne örnektir?",
+     "o": [
+      "Zafer takı",
+      "Bazilika",
+      "Su kemeri (akuadükt)",
+      "Amfitiyatro",
+      "Hamam (terma) kompleksi"
+     ],
+     "a": 2,
+     "e": "Roma'nın kemer tekniği su kemerlerinde suyu eğimle uzak mesafelere taşımak için kullanılmıştır. Zafer takları ise askerî zaferleri anmak için yapılan tek ya da üç açıklıklı anıtsal kapılardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir sanat tarihi kitabında şöyle yazıyor: 'Bu kentin duvar resimleri, MS 79'daki yanardağ patlamasıyla küller altında kaldığı için şaşırtıcı biçimde korunmuştur; evlerin duvarlarında mimari yanılsamalar ve mitolojik sahneler görülür.' Söz edilen kent hangisidir?",
+     "o": [
+      "Ravenna",
+      "Atina",
+      "Bergama",
+      "Ostia (Roma liman kenti)",
+      "Pompeii"
+     ],
+     "a": 4,
+     "e": "Vezüv'ün MS 79 patlaması Pompeii ve Herculaneum'u küllerle örtmüş, Roma duvar resmini günümüze taşımıştır. Ravenna Bizans mozaikleriyle tanınır.",
+     "l": 1
+    },
+    {
+     "q": "İmparator Justinianus döneminde yapılan Ayasofya'nın mimarları olarak bilinen iki isim hangileridir?",
+     "o": [
+      "Mimar Sinan ve Davud Ağa",
+      "Brunelleschi ve Alberti",
+      "İktinos ve Kallikrates",
+      "Trallesli Anthemios ve Miletli İsidoros",
+      "Vitruvius ve Apollodoros (Şamlı)"
+     ],
+     "a": 3,
+     "e": "Ayasofya'yı 6. yüzyılda matematikçi-mimarlar Anthemios ve İsidoros tasarlamıştır. İktinos ve Kallikrates Parthenon'un mimarlarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Erken Hristiyan döneminde kiliselerin planı için Roma'nın kamu yapılarından alınan; uzun bir orta nef, iki yanında yan nefler ve bir ucunda yarım daire biçimli apsis bulunan yapı tipi hangisidir?",
+     "o": [
+      "Merkezî kubbeli plan",
+      "Dört eyvanlı avlu planı",
+      "Peristil avlulu ev planı",
+      "Ziggurat (basamaklı kule) planı",
+      "Bazilika planı"
+     ],
+     "a": 4,
+     "e": "Roma'da mahkeme ve toplantı salonu olarak kullanılan bazilika, Hristiyanlığın serbest kalmasıyla kilise planına dönüşmüştür. Dört eyvanlı plan Selçuklu medrese ve camilerine özgüdür.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 9. yüzyıl başlarına tarihlenen bir İncil el yazmasında, sayfaları birbirine dolanan şeritler, kıvrık hayvan figürleri ve yoğun geçme süslemelerle kaplanmış büyük baş harfler görüyor. Bu ünlü İrlanda el yazması hangisidir?",
+     "o": [
+      "Kells Kitabı (Book of Kells)",
+      "Bayeux Duvar Halısı",
+      "Kitab-ı Bahriye",
+      "Gutenberg İncil'i",
+      "Dükün Çok Zengin Saatler Kitabı"
+     ],
+     "a": 0,
+     "e": "Kells Kitabı, Kelt ve Anglo-Sakson geçme süslemeleriyle Orta Çağ kitap sanatının başyapıtlarındandır. Gutenberg İncil'i ise el yazması değil, hareketli harflerle basılmış bir kitaptır.",
+     "l": 3
+    },
+    {
+     "q": "Floransa Katedrali'nin kubbesini, geleneksel ahşap destek iskelesi kullanmadan, iç içe iki kabuktan oluşan bir yapı olarak tasarlayıp tamamlayan mimar kimdir?",
+     "o": [
+      "Leon Battista Alberti",
+      "Donato Bramante",
+      "Filippo Brunelleschi",
+      "Andrea Palladio",
+      "Michelangelo Buonarroti"
+     ],
+     "a": 2,
+     "e": "Brunelleschi'nin kubbesi çift kabuk ve tuğla örgü düzeniyle iskelesiz yükselmiş, Erken Rönesans mühendisliğinin simgesi olmuştur. Bramante ise Roma'daki Aziz Petrus Bazilikası'nın ilk tasarımcısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Vatikan'daki Aziz Petrus Bazilikası'nda bulunan; genç görünümlü Meryem'in kucağında ölü İsa'yı tuttuğu, mermerden piramidal bir grup heykel ve sanatçısının imzasını taşıyan tek yapıt olarak bilinen eser hangisidir?",
+     "o": [
+      "Donatello'nun Davut'u",
+      "Michelangelo'nun Pietà'sı",
+      "Bernini'nin Azize Teresa'sı",
+      "Canova'nın Aşk ve Psykhe'si",
+      "Ghiberti'nin Cennet Kapıları (pano)"
+     ],
+     "a": 1,
+     "e": "Michelangelo'nun Pietà'sı, Meryem'in göğsündeki kuşakta sanatçının imzasını taşır. Bernini'nin Azize Teresa'nın Vecdi ise Barok döneme ait, Roma'daki bir şapelde bulunan bir yapıttır.",
+     "l": 2
+    },
+    {
+     "q": "Venedik okulunun önde gelen ressamı olan, renk ve yağlıboyanın dokusal olanaklarını öne çıkaran, 'Urbino Venüsü' ile tanınan sanatçı kimdir?",
+     "o": [
+      "Botticelli",
+      "Mantegna",
+      "Piero della Francesca",
+      "Tiziano",
+      "Andrea del Verrocchio (Floransa)"
+     ],
+     "a": 3,
+     "e": "Tiziano, Venedik'in renge (colorito) dayalı geleneğinin temsilcisidir; Urbino Venüsü uzanan çıplak figür geleneğini etkilemiştir. Botticelli ve Verrocchio Floransa'nın çizgiye dayalı geleneğindendir.",
+     "l": 2
+    },
+    {
+     "q": "Kuzey Rönesansı'nın başyapıtlarından sayılan, çok panelli yapısıyla 'Kutsal Kuzuya Tapınma' sahnesini içeren ve Gent'teki bir katedralde bulunan sunak panosu hangi sanatçıyla ilişkilendirilir?",
+     "o": [
+      "Hieronymus Bosch",
+      "Albrecht Dürer",
+      "Hubert ve Jan van Eyck kardeşler",
+      "Pieter Bruegel",
+      "Hans Holbein (Genç Holbein)"
+     ],
+     "a": 2,
+     "e": "Gent Sunak Panosu van Eyck kardeşlere atfedilir ve yağlıboyanın parlak, ayrıntılı olanaklarını gösterir. Bosch ise Dünyevi Zevkler Bahçesi gibi düşsel triptikleriyle tanınır.",
+     "l": 3
+    },
+    {
+     "q": "Bir hastane manastırı için yapılmış, İsa'nın çarmıhtaki bedenini yaralarla kaplı, kıvranan ellerle ve son derece acı verici bir gerçekçilikle gösteren Isenheim Sunağı hangi Alman ressamın eseridir?",
+     "o": [
+      "Matthias Grünewald",
+      "Albrecht Dürer",
+      "Lucas Cranach",
+      "Jan van Eyck",
+      "Rogier van der Weyden (Flaman)"
+     ],
+     "a": 0,
+     "e": "Grünewald'ın Isenheim Sunağı, hastalıklardan acı çeken hastalara İsa'nın acısıyla özdeşleşme olanağı sunmak amacıyla yoğun bir anlatımcılıkla yapılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Bir rehber, Roma'da bir bazilikanın önündeki geniş meydanı iki kol gibi saran büyük sütunlu revakların, kiliseye gelen inananları 'kucaklayan anne kolları' gibi tasarlandığını anlatıyor. Bu revakları tasarlayan Barok sanatçı kimdir?",
+     "o": [
+      "Francesco Borromini",
+      "Michelangelo Buonarroti",
+      "Donato Bramante",
+      "Gian Lorenzo Bernini",
+      "Carlo Maderno (cephe mimarı)"
+     ],
+     "a": 3,
+     "e": "Aziz Petrus Meydanı'nın eliptik revakları Bernini'nindir. Michelangelo bazilikanın kubbesini tasarlamış, Maderno ise cepheyi tamamlamıştır.",
+     "l": 3
+    },
+    {
+     "q": "Barok sanatın dramatik, duygulara seslenen ve izleyiciyi etkilemeyi amaçlayan diline ilişkin aşağıdaki yorumlardan hangisi tarihsel bağlamı en doğru açıklar?",
+     "o": [
+      "Barok yalnız Protestan ülkelerde ortaya çıkmış, kilise imgelere karşı çıkmıştır.",
+      "Katolik Kilisesi Karşı Reform döneminde inancı güçlendirmek için etkileyici imgeleri desteklemiştir.",
+      "Barok, sanayi devrimi sonrası makine estetiğini yansıtmak için doğmuştur.",
+      "Barok sanatçılar dini konuları tamamen bırakıp yalnız soyut resme yönelmiştir.",
+      "Barok, fotoğrafın icadına tepki olarak duyguyu öne çıkaran bir akım olarak doğmuştur."
+     ],
+     "a": 1,
+     "e": "Trento Konsili sonrası Katolik Kilisesi, inananları duygusal olarak etkileyen açık ve dramatik imgeleri teşvik etmiştir. Protestan Hollanda'da ise Barok, gündelik yaşam ve natürmort gibi dünyevi türlerde gelişmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Paris yakınlarında XIV. Louis için genişletilen, simetrik bahçeleri ve 'Aynalı Galeri'siyle mutlak monarşinin gösterişini simgeleyen saray hangisidir?",
+     "o": [
+      "Louvre Piramidi",
+      "Escorial Sarayı",
+      "Schönbrunn Sarayı",
+      "Buckingham Sarayı (Londra)",
+      "Versailles Sarayı"
+     ],
+     "a": 4,
+     "e": "Versailles, kralın gücünü mimari, bahçe düzenlemesi ve iç süslemeyle sergileyen bir saray kompleksidir. Escorial İspanya'da, Schönbrunn Viyana'da bulunur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci, Antik Roma tarihinden alınmış bir sahnede üç kardeşin kılıçlarını uzatan babalarının önünde kollarını kaldırarak yemin ettiği, sert çizgiler ve sade arka planla kurulmuş bir resmi inceliyor. Bu resim hangi akımın erdem ve fedakârlık idealini yansıtır?",
+     "o": [
+      "Rokoko",
+      "Romantizm",
+      "Empresyonizm",
+      "Neoklasisizm",
+      "Maniyerizm (geç Rönesans)"
+     ],
+     "a": 3,
+     "e": "Horatiusların Yemini (David) yurt için fedakârlığı, Antik Roma erdemini ve net çizgisel düzeni öne çıkaran Neoklasik bir yapıttır. Rokoko ise hafif, pastel ve aristokrat eğlencelerine yönelir.",
+     "l": 2
+    },
+    {
+     "q": "Mermerden pürüzsüz yüzeylerle ve Antik çağ idealleriyle yapılmış 'Aşk ve Psykhe' gibi heykelleriyle Neoklasik heykelin en önemli temsilcisi sayılan İtalyan sanatçı kimdir?",
+     "o": [
+      "Auguste Rodin",
+      "Gian Lorenzo Bernini",
+      "Antonio Canova",
+      "Donatello",
+      "Bertel Thorvaldsen (Danimarkalı)"
+     ],
+     "a": 2,
+     "e": "Canova Neoklasik heykelin önde gelen adıdır. Rodin 19. yüzyıl sonunda yüzeyi işlenmiş, duygulu ve modern heykele yönelmiş; Bernini ise Barok dönemin heykeltıraşıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci, buhar ve yağmur içinde bir köprüden geçen lokomotifin ışık ve renk girdapları içinde neredeyse çözüldüğü bir İngiliz resmini inceliyor. Doğanın gücünü ve atmosferi öne çıkaran bu romantik ressam kimdir?",
+     "o": [
+      "John Constable",
+      "William Turner",
+      "Thomas Gainsborough",
+      "Dante Gabriel Rossetti",
+      "Joshua Reynolds (portreci)"
+     ],
+     "a": 1,
+     "e": "Turner'ın 'Yağmur, Buhar ve Hız' resmi ışık, atmosfer ve hareketin neredeyse soyut bir renk çözülmesiyle verildiği romantik bir yapıttır. Constable ise İngiliz kırsalını daha sakin ve gözleme dayalı biçimde resmetmiştir.",
+     "l": 2
+    },
+    {
+     "q": "19. yüzyıl ortasında İngiltere'de kurulan; Raffaello öncesi İtalyan resminin sadeliğine ve doğaya bağlılığına dönmeyi savunan, parlak renkler ve ayrıntılı işçilikle edebî ve dinî konuları işleyen topluluk hangisidir?",
+     "o": [
+      "Nabiler Topluluğu",
+      "Die Brücke Grubu",
+      "Barbizon Okulu",
+      "Viyana Ayrılıkçıları (Secession)",
+      "Prerafaelit Kardeşliği"
+     ],
+     "a": 4,
+     "e": "Prerafaelitler (Rossetti, Millais, Hunt) Raffaello sonrası akademik kurallara karşı çıkmıştır. Barbizon Okulu ise Fransa'da açık havada manzara resmine yönelen ressamlardır.",
+     "l": 3
+    },
+    {
+     "q": "Ressam Ayla'nın sınıfa gösterdiği bir Empresyonist resimde açık havada bir dans bahçesinde eğlenen kalabalık, ağaç yapraklarından süzülen ışık lekeleriyle ve mutlu bir havada resmedilmiştir. Bu tür bir sahne için Empresyonizme özgü yaklaşım hangisidir?",
+     "o": [
+      "Modern kentlilerin gündelik eğlencelerini anlık ışık etkileriyle yakalamak",
+      "Antik mitolojiyi kesin konturlarla ahlaki bir derse dönüştürmek",
+      "Kutsal metinlerden sahneleri altın zemin üzerinde göstermek",
+      "Biçimleri geometrik düzlemlere ayırıp çok yönlü bakış kurmak",
+      "Bilinçaltı imgelerini gerçeküstü birleşimlerle düşsel biçimde sunmak"
+     ],
+     "a": 0,
+     "e": "Empresyonistler kent yaşamını, eğlenceleri ve doğayı açık havada, ışığın anlık etkisiyle resmetmiştir. Geometrik düzlemlere ayırma Kübizm'e, bilinçaltı imgeleri Sürrealizm'e özgüdür.",
+     "l": 1
+    },
+    {
+     "q": "Post-empresyonist bir ressam Bretanya'da ve ardından Tahiti'de çalışmış; koyu konturlarla çevrili düz renk alanları ve simgesel, 'ilkel' olana duyduğu ilgiyle Fovizm ve Sembolizm'i etkilemiştir. Bu ressam kimdir?",
+     "o": [
+      "Paul Cézanne",
+      "Georges Seurat",
+      "Henri Rousseau",
+      "Henri de Toulouse-Lautrec",
+      "Paul Gauguin"
+     ],
+     "a": 4,
+     "e": "Gauguin'in Pont-Aven ve Tahiti dönemleri düz renk alanları ve simgecilikle tanınır. Cézanne doğayı geometrik yapılara indirgeyerek Kübizm'e, Seurat noktacılıkla bilimsel renk kuramına yönelmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Başlangıçta Dante'nin 'Cehennem'inden esinlenen büyük bir kapı tasarımının parçası olarak düşünülen, çenesini eline dayamış derin düşünceli çıplak erkek figürü hangi heykeltıraşın eseridir?",
+     "o": [
+      "Antonio Canova",
+      "Auguste Rodin",
+      "Constantin Brancusi",
+      "Aristide Maillol",
+      "Edgar Degas (balerin heykelleri)"
+     ],
+     "a": 1,
+     "e": "Düşünen Adam, Rodin'in 'Cehennem Kapısı' projesinden doğmuştur. Rodin, yüzeyde parmak izlerini ve işçiliği bırakarak heykelde modern anlatımın öncüsü olmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Barselona'da yapımı ölümünden sonra da sürdürülen Sagrada Família kilisesiyle tanınan, doğadan esinlenen organik ve kıvrımlı biçimleri mimariye taşıyan Art Nouveau (Modernisme) mimarı kimdir?",
+     "o": [
+      "Le Corbusier",
+      "Frank Lloyd Wright",
+      "Antoni Gaudí",
+      "Walter Gropius",
+      "Victor Horta (Brüksel)"
+     ],
+     "a": 2,
+     "e": "Gaudí Katalan Art Nouveau'sunun simgesidir. Le Corbusier ve Gropius ise 20. yüzyıl modernist, işlevselci mimarlığın temsilcileridir.",
+     "l": 1
+    },
+    {
+     "q": "Ekspresyonist Die Brücke grubunun kurucularından olan, Berlin sokaklarındaki kalabalıkları sivri, açılı biçimler ve keskin renklerle gergin bir atmosfer içinde resmeden sanatçı kimdir?",
+     "o": [
+      "Ernst Ludwig Kirchner",
+      "Franz Marc",
+      "Wassily Kandinsky",
+      "Paul Klee",
+      "August Macke (Der Blaue Reiter)"
+     ],
+     "a": 0,
+     "e": "Kirchner Dresden'de kurulan Die Brücke grubunun önde gelen adıdır. Franz Marc, Kandinsky ve Macke ise Münih'teki Der Blaue Reiter çevresindendir.",
+     "l": 3
+    },
+    {
+     "q": "Bir sanat öğrencisi, nesnelerin pek çok küçük yüzeye bölündüğü, renklerin neredeyse yalnız kahverengi, gri ve okr tonlarıyla sınırlı tutulduğu ve konunun zor seçildiği bir Picasso-Braque resmini inceliyor. Bu resim kübizmin hangi evresine aittir?",
+     "o": [
+      "Sentetik kübizm",
+      "Orfizm",
+      "Pürizm",
+      "Analitik kübizm",
+      "Kübo-fütürizm (Rus)"
+     ],
+     "a": 3,
+     "e": "Analitik evrede nesneler çok sayıda faset hâlinde çözümlenir ve renk büyük ölçüde sınırlanır. Sentetik evrede ise kolaj, daha geniş düz renk alanları ve hazır malzemeler kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Rus Konstrüktivizmi'nin simgesi olan, demir ve camdan dev bir sarmal kule biçiminde tasarlanan, ancak hiçbir zaman inşa edilemeyen 'III. Enternasyonal Anıtı' projesi hangi sanatçıya aittir?",
+     "o": [
+      "Kazimir Malevich",
+      "El Lissitzky",
+      "Naum Gabo",
+      "Aleksandr Rodçenko (fotoğrafçı)",
+      "Vladimir Tatlin"
+     ],
+     "a": 4,
+     "e": "Tatlin'in anıt projesi sanatı mühendislik ve toplumsal amaçla birleştiren Konstrüktivist idealin simgesidir. Malevich ise Süprematizm'in kurucusudur.",
+     "l": 3
+    },
+    {
+     "q": "Dada akımının Birinci Dünya Savaşı sırasında doğduğu ve sanatçıların sesli şiir okumaları, gösteriler düzenlediği 'Cabaret Voltaire' hangi kentte bulunuyordu?",
+     "o": [
+      "Zürih",
+      "Paris",
+      "Viyana",
+      "Milano",
+      "New York (Manhattan)"
+     ],
+     "a": 0,
+     "e": "Dada, savaşın anlamsızlığına tepki olarak tarafsız İsviçre'nin Zürih kentinde 1916'da Cabaret Voltaire'de doğmuş, daha sonra Berlin, Paris ve New York'a yayılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Bir resimde boş ve ıssız bir İtalyan meydanında uzun gölgeler, kemerli yapılar, uzakta küçük bir tren ve bir heykel görülmektedir; sahne gizemli ve tekinsiz bir sessizlik içindedir. Sürrealistleri etkileyen 'metafizik resmin' bu temsilcisi kimdir?",
+     "o": [
+      "Joan Miró",
+      "Giorgio de Chirico",
+      "Yves Tanguy",
+      "Max Ernst",
+      "Umberto Boccioni (Fütürist)"
+     ],
+     "a": 1,
+     "e": "De Chirico'nun metafizik resimleri, gerçek mekânları rüya gibi tekinsiz bir atmosfere dönüştürerek Sürrealizm'e öncülük etmiştir. Boccioni ise hız ve hareketi öne çıkaran bir Fütürist'tir.",
+     "l": 3
+    },
+    {
+     "q": "Büyük tuvallerinde birbirinin üzerinde yüzer gibi duran, kenarları yumuşak, geniş ve dikdörtgen renk alanlarıyla izleyicide derin bir tefekkür duygusu uyandırmayı amaçlayan Soyut Ekspresyonist ressam kimdir?",
+     "o": [
+      "Jackson Pollock",
+      "Willem de Kooning",
+      "Mark Rothko",
+      "Roy Lichtenstein",
+      "Frank Stella (Minimalist)"
+     ],
+     "a": 2,
+     "e": "Rothko, Soyut Ekspresyonizm'in 'renk alanı' kanadının temsilcisidir. Pollock ve de Kooning ise hareketli fırça ya da damlatma izine dayanan 'aksiyon resmi' kanadındadır.",
+     "l": 1
+    },
+    {
+     "q": "Bir sergide izleyiciler, siyah-beyaz dalgalı çizgilerden oluşan bir resmin önünde durunca yüzeyin titreştiğini, kabarıp çöktüğünü hissediyor; oysa resim tamamen düzdür. Bu yapıt hangi akıma örnektir?",
+     "o": [
+      "Pop Art",
+      "Minimalizm",
+      "Arte Povera",
+      "Op Art (optik sanat)",
+      "Kavramsal sanat (dil temelli)"
+     ],
+     "a": 3,
+     "e": "Op Art (Bridget Riley, Victor Vasarely) göz yanılsamalarını kullanarak durağan yüzeyde hareket ve titreşim algısı üretir. Minimalizm ise yanılsamadan kaçınan yalın, endüstriyel biçimlerle çalışır.",
+     "l": 1
+    },
+    {
+     "q": "1965'te bir galeride yüzünü bal ve altın varakla kaplayıp kucağındaki ölü bir tavşana sergideki resimleri fısıldayarak 'anlatan' ve sanatın toplumsal iyileştirici gücüne inanan Fluxus sanatçısı kimdir?",
+     "o": [
+      "Marina Abramović",
+      "Nam June Paik",
+      "Joseph Beuys",
+      "Yves Klein",
+      "Allan Kaprow (hepening)"
+     ],
+     "a": 2,
+     "e": "Bu performans Beuys'un tanınmış eylemlerindendir; Beuys 'toplumsal heykel' kavramıyla herkesin yaratıcı olabileceğini savunmuştur. Paik de Fluxus'tandır ama video sanatıyla tanınır.",
+     "l": 3
+    },
+    {
+     "q": "Sanatçı çift Christo ve Jeanne-Claude'un Berlin'deki Reichstag binasını ya da Paris'teki Pont Neuf köprüsünü kumaşla tümüyle paketlemesi gibi geçici ve büyük ölçekli projeleri hangi yaklaşımla ilişkilendirilir?",
+     "o": [
+      "Çevresel (yeryüzü) sanatı ve geçici yerleştirme",
+      "Hiperrealist resim ve heykel",
+      "Analitik kübizm ve kolaj",
+      "Akademik tarih resmi geleneği",
+      "Op Art'ın optik yanılsama araştırması"
+     ],
+     "a": 0,
+     "e": "Christo ve Jeanne-Claude'un projeleri tanıdık yapı ve peyzajları geçici olarak örterek onları yeniden görmemizi sağlar; çevresel sanat ve Land Art bağlamında değerlendirilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir müzede öğrenciler, yaşlı bir turist çiftini öyle gerçekçi biçimde yapılmış heykeller önünde şaşırıyor ki, birkaç kişi onları gerçek ziyaretçi sanıp yol veriyor. Polyester reçine, gerçek giysiler ve aksesuarlarla yapılan bu tür yapıtlar hangi akıma örnektir?",
+     "o": [
+      "Minimalizm",
+      "Soyut ekspresyonizm",
+      "Sürrealizm",
+      "Fütürizm (hareket estetiği)",
+      "Hiperrealizm"
+     ],
+     "a": 4,
+     "e": "Hiperrealist heykeltıraşlar (ör. Duane Hanson) gerçek boyutta, gerçek giysili figürlerle gündelik insanı yanılsama düzeyinde yeniden üretir. Minimalizm ise figürden ve anlatıdan kaçınır.",
+     "l": 1
+    },
+    {
+     "q": "1970'lerde Judy Chicago'nun tarih boyunca adı unutulan kadınlar için üçgen biçimli büyük bir masa kurup her birine işlemeli örtü ve tabak hazırladığı 'The Dinner Party' yerleştirmesi hangi yaklaşımın simge yapıtlarındandır?",
+     "o": [
+      "Pop Art",
+      "Feminist sanat",
+      "Op Art",
+      "Arte Povera",
+      "Neo-plastisizm (De Stijl)"
+     ],
+     "a": 1,
+     "e": "The Dinner Party, kadınların tarihteki görünmezliğini sorgulayan ve 'kadın işi' sayılan zanaatleri sanat bağlamına taşıyan feminist sanatın temel yapıtlarındandır.",
+     "l": 3
+    },
+    {
+     "q": "1960'ların sonunda İtalya'da ortaya çıkan; toprak, odun, kömür, paçavra gibi sıradan ve 'değersiz' malzemelerle tüketim toplumunu ve sanat piyasasını eleştiren akım hangisidir?",
+     "o": [
+      "Fütürizm",
+      "Metafizik resim",
+      "Transavanguardia",
+      "Arte Povera",
+      "Novecento (İtalyan geri dönüş)"
+     ],
+     "a": 3,
+     "e": "Arte Povera 'yoksul sanat' anlamına gelir ve sade, doğal ya da atık malzemeleri kullanır. Fütürizm ise 20. yüzyıl başında hız ve makineyi yücelten İtalyan akımıdır.",
+     "l": 2
+    },
+    {
+     "q": "1980'lerde Almanya'da Anselm Kiefer ve Georg Baselitz gibi sanatçıların büyük boyutlu, kalın dokulu, figürü ve tarihsel belleği yeniden resme taşıyan çalışmaları hangi eğilim içinde değerlendirilir?",
+     "o": [
+      "Yeni dışavurumculuk (Neo-ekspresyonizm)",
+      "Minimalizm",
+      "Op Art",
+      "Kavramsal sanat",
+      "Pürizm (Le Corbusier ve Ozenfant)"
+     ],
+     "a": 0,
+     "e": "Neo-ekspresyonizm 1970'lerin kavramsal ve minimalist soğukluğuna tepki olarak boyanın, figürün ve duygunun geri dönüşünü temsil eder.",
+     "l": 3
+    },
+    {
+     "q": "1980'lerde New York'ta sokak duvarlarından galerilere geçen, grafiti kökenli, sözcük, simge ve taç motifleriyle dolu resimleriyle tanınan sanatçı kimdir?",
+     "o": [
+      "Mark Rothko",
+      "Donald Judd",
+      "Jasper Johns",
+      "Chuck Close (portreci)",
+      "Jean-Michel Basquiat"
+     ],
+     "a": 4,
+     "e": "Basquiat grafiti ve sokak kültürünü ırk, kimlik ve tarih eleştirisiyle birleştirmiştir. Jasper Johns ise 1950'lerde bayrak ve hedef gibi tanıdık simgeleri resmeden bir öncü pop sanatçısıdır.",
+     "l": 2
+    },
+    {
+     "q": "I. Paleolitik mağara resimlerinde en sık işlenen konu hayvanlardır.\nII. Gotik katedrallerde sivri kemer ve kaburgalı tonoz yükü belirli noktalara toplayarak duvarların incelmesine olanak verir.\nIII. Empresyonistler gölgeleri yalnız siyah ve kahverengiyle boyamayı ilke edinmiştir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I ve II",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Mağara resimlerinde bizon, at, geyik gibi hayvanlar egemendir; Gotik taşıyıcı sistem yükü toplayarak geniş vitraylara yer açar. Empresyonistler ise gölgeleri renkli (mor, mavi) boyamıştır; III yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki akım-sanatçı eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Maniyerizm – Parmigianino",
+      "Romantizm – Jacques-Louis David",
+      "Rokoko – Jean-Honoré Fragonard",
+      "Realizm – Gustave Courbet",
+      "Sentetik kübizm – Juan Gris"
+     ],
+     "a": 1,
+     "e": "David, Neoklasisizm'in önderidir; Romantizm'in temsilcileri arasında Delacroix, Géricault ve Friedrich sayılır. Diğer eşleştirmeler doğrudur.",
+     "l": 2
     }
    ]
   },
@@ -4349,6 +5493,578 @@
      ],
      "a": 0,
      "e": "Hünkâr mahfili, selâtin camilerinde padişahın namaz kılması için ayrılmış yükseltilmiş ve korunaklı bölümdür. Son cemaat yeri ise caminin girişindeki revaklı bölümdür.",
+     "l": 1
+    },
+    {
+     "q": "Küçük boyutlarda bile okunaklı olması nedeniyle Osmanlı'da Kur'an-ı Kerim nüshalarının (mushafların) ve kitapların yazımında en yaygın kullanılan yazı türü hangisidir?",
+     "o": [
+      "Nesih",
+      "Celî sülüs",
+      "Kûfî",
+      "Siyakat",
+      "Celî divanî (ferman yazısı)"
+     ],
+     "a": 0,
+     "e": "Nesih harfleri küçük ve açık olduğu için kitap ve mushaf yazısının temelidir. Celî sülüs büyük boyutlu levha ve yapı yazıtlarında, siyakat ise mali kayıtlarda kullanılmıştır.",
+     "l": 1
+    },
+    {
+     "q": "Osmanlı devlet kayıtlarında, özellikle mali defterlerde kullanılan; harfleri kısaltılmış, noktasız ve kolay okunamayacak biçimde yazılarak sahteciliği zorlaştıran yazı türü hangisidir?",
+     "o": [
+      "Nesih",
+      "Siyakat",
+      "Ta'lik",
+      "Muhakkak",
+      "Reyhânî (aklâm-ı sitte)"
+     ],
+     "a": 1,
+     "e": "Siyakat, rakam ve sözcüklerin özel kısaltmalarla yazıldığı, yalnız uzman kâtiplerin okuyabildiği bir defter yazısıdır. Muhakkak ve reyhânî ise aklâm-ı sitteden olan sanatsal yazılardır.",
+     "l": 3
+    },
+    {
+     "q": "Osmanlı'da ferman, berat ve resmî belgelerin yazımı için geliştirilen; harfleri yuvarlak, sık ve iç içe geçen, satırları yukarı doğru kıvrılan yazı türü hangisidir?",
+     "o": [
+      "Nesih",
+      "Kûfî",
+      "Rik'a",
+      "Divanî",
+      "Muhakkak (aklâm-ı sitte)"
+     ],
+     "a": 3,
+     "e": "Divanî, adını Divan-ı Hümayun yazışmalarından alır; sık ve iç içe harfleri sonradan araya ekleme yapılmasını zorlaştırır. Rik'a ise gündelik ve hızlı yazışmalar için geliştirilmiş sade bir yazıdır.",
+     "l": 2
+    },
+    {
+     "q": "İran'da gelişip Osmanlı'ya geçen, harflerin sağdan sola eğik ve 'asılı' gibi durduğu, özellikle Farsça ve Türkçe şiir yazımında kullanılan yazı türü hangisidir?",
+     "o": [
+      "Sülüs",
+      "Kûfî",
+      "Ta'lik (nesta'lik)",
+      "Divanî",
+      "Nesih (kitap yazısı)"
+     ],
+     "a": 2,
+     "e": "Ta'lik, 'asma, asılı' anlamına gelir; harflerin eğik ve akıcı duruşuyla şiir yazısı olarak sevilmiştir. Osmanlı'da Yesârî Mehmed Esad Efendi bu yazıda ekol kurmuştur.",
+     "l": 2
+    },
+    {
+     "q": "Celî sülüs yazısına resimsel bir anıtsallık kazandıran, tuğra yazımına da son klasik biçimini verdiği kabul edilen 18-19. yüzyıl Osmanlı hattatı kimdir?",
+     "o": [
+      "Şeyh Hamdullah",
+      "İbn Mukle",
+      "Ahmed Karahisârî",
+      "Yâkût el-Müsta'sımî (Abbasi)",
+      "Mustafa Râkım"
+     ],
+     "a": 4,
+     "e": "Mustafa Râkım celî sülüs ve tuğrada zirve sayılır. Şeyh Hamdullah Osmanlı ekolünün kurucusu, İbn Mukle nispet usulünün kurucusu, Yâkût ise Abbasi döneminin hattatıdır.",
+     "l": 2
+    },
+    {
+     "q": "Hat atölyesinde öğretmen, mürekkep hokkasının içine konan ve kalemin fazla mürekkep almasını önleyip ucun eşit ıslanmasını sağlayan ham ipek liflerini gösteriyor. Bu malzemeye ne ad verilir?",
+     "o": [
+      "Makta",
+      "Lika",
+      "Ahar",
+      "Kâğıt mühresi",
+      "Kalemtıraş (kalem bıçağı)"
+     ],
+     "a": 1,
+     "e": "Lika, hokkadaki mürekkebi emen ipek liflerdir. Makta kalem ucunun kesildiği altlık, ahar kâğıdı mürekkebe hazırlayan kaplama, mühre ise aharlı kâğıdı parlatan araçtır.",
+     "l": 3
+    },
+    {
+     "q": "Bir hat levhasında en üstte büyük harflerle sülüs bir satır, altında birkaç satır küçük nesih yazı ve satırların yanlarında boşlukları dolduran tezhipli bölümler bulunmaktadır. Bu klasik levha düzenine ne ad verilir?",
+     "o": [
+      "Kıt'a",
+      "Tuğra",
+      "Hilye",
+      "Müsenna",
+      "Murakka (albüm)"
+     ],
+     "a": 0,
+     "e": "Kıt'a, genellikle sülüs-nesih ya da ta'lik yazıyla yazılmış küçük boyutlu levha biçimidir. Murakka ise kıt'a ve resimlerin bir araya getirildiği albümdür.",
+     "l": 3
+    },
+    {
+     "q": "Tezhip sanatında altının sulandırılarak fırçayla ince ve serbest biçimde çiçek, yaprak ve dal motifleri olarak uygulandığı, sayfa kenarlarında sıkça görülen süsleme türü hangisidir?",
+     "o": [
+      "Kündekâri",
+      "Zencerek",
+      "Şemse",
+      "Halkâr",
+      "Kat'ı (kâğıt oyma)"
+     ],
+     "a": 3,
+     "e": "Halkâr, altınla yapılan serbest ve gölgesiz bitkisel bezemedir. Zencerek zincir biçimli bordür, şemse güneş biçimli merkez madalyon, kündekâri ise ahşap geçme tekniğidir.",
+     "l": 2
+    },
+    {
+     "q": "Kanuni döneminde saray nakkaşhanesinin başında bulunan; uzun, tırtıllı ve kıvrık 'saz yaprakları' ile hayalî çiçekler ve ejderhalardan oluşan 'saz yolu' üslubunu geliştiren sanatçı kimdir?",
+     "o": [
+      "Kara Memi",
+      "Levnî",
+      "Matrakçı Nasuh",
+      "Nakkaş Osman (minyatür)",
+      "Şahkulu"
+     ],
+     "a": 4,
+     "e": "Saz yolu, Şahkulu'nun mürekkep çizimleriyle özdeşleşmiştir. Onun öğrencisi Kara Memi ise lale, karanfil, sümbül gibi doğaya yakın çiçeklerle natüralist üslubu geliştirmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Kitap ciltlerinin ve tezhipli sayfaların ortasında yer alan, güneşi simgeleyen oval ya da yuvarlak, çoğunlukla iki ucunda küçük sarkıtları (salbek) bulunan merkezî madalyon motifine ne ad verilir?",
+     "o": [
+      "Köşebent",
+      "Mıklep",
+      "Şemse",
+      "Tığ",
+      "Penç (çiçek motifi)"
+     ],
+     "a": 2,
+     "e": "Şemse 'güneş' anlamına gelir; cilt ve tezhipte kompozisyonun merkezidir. Köşebent köşeleri dolduran çeyrek motif, tığ ise tezhibin dışına uzanan ince ışın çizgileridir.",
+     "l": 1
+    },
+    {
+     "q": "Geleneksel bir Osmanlı cildinde arka kapağa bağlı olup kitabın ön kenarını kapatarak ön kapağın altına giren beşgen biçimli kapak parçasına ne ad verilir?",
+     "o": [
+      "Şiraze",
+      "Mıklep",
+      "Sertap",
+      "Köşebent",
+      "Salbek (şemse ucu)"
+     ],
+     "a": 1,
+     "e": "Mıklep, kitap kapağının dilidir; sayfaları korur ve okunan yeri işaretlemeye de yarar. Sertap, mıklebi arka kapağa bağlayan bölümdür; şiraze ise sayfa bloğunun üst ve alt kenarındaki örgüdür.",
+     "l": 3
+    },
+    {
+     "q": "1582'de İstanbul'da yapılan şehzade sünnet düğününü, Atmeydanı'ndan geçen esnaf alaylarıyla günlerce süren şenlikleri anlatan ve Nakkaş Osman'ın atölyesince resimlenen eser türü hangisidir?",
+     "o": [
+      "Şehnâme",
+      "Hünernâme",
+      "Siyer-i Nebî",
+      "Menâzilnâme (konak resimleri)",
+      "Surnâme"
+     ],
+     "a": 4,
+     "e": "Surnâmeler saray şenliklerini anlatır; 1582 şenliğini konu alan Surnâme-i Hümayun bu türün en zengin örneklerindendir. Hünernâme ise padişahların hünerlerini ve seferlerini anlatan eserdir.",
+     "l": 2
+    },
+    {
+     "q": "Bir minyatürde padişah tahtında diğer bütün figürlerden belirgin biçimde büyük çizilmiş, vezirler ve askerler daha küçük boyutlarda sıralanmıştır. Bu durumun minyatür sanatındaki açıklaması hangisidir?",
+     "o": [
+      "Figürlerin boyutu uzaklığa değil, kişinin önemine göre belirlenmiştir.",
+      "Padişah izleyiciye en yakın konumda olduğu için büyük görünmektedir.",
+      "Minyatürcü doğrusal perspektif kurallarını kusursuz biçimde uygulamıştır.",
+      "Küçük figürler hava perspektifi gereği soluk ve küçük çizilmiştir.",
+      "Nakkaş, padişahı kısaltım tekniğiyle öne çıkarmayı amaçlamıştır."
+     ],
+     "a": 0,
+     "e": "Minyatürde hiyerarşik ölçek kullanılır: boyut mekândaki uzaklığı değil, toplumsal önemi gösterir. Doğrusal ve hava perspektifi minyatürün temel anlatım araçları değildir.",
+     "l": 1
+    },
+    {
+     "q": "Hatip Mehmed Efendi'nin adıyla anılan; zemindeki boyaların üzerine damlatılan renklerin ince bir uçla çekilerek yürek, yaprak, çiçek benzeri düzenli motiflere dönüştürüldüğü ebru türü hangisidir?",
+     "o": [
+      "Battal ebru",
+      "Gelgit ebrusu",
+      "Hatip ebrusu",
+      "Akkâse",
+      "Şal ebrusu (kıvrık desenli)"
+     ],
+     "a": 2,
+     "e": "Hatip ebrusunda zemin (genellikle battal) üzerine konan damlalar biz ile biçimlendirilerek simetrik motifler elde edilir. Battal ebru ise boyaların serpildiği hâliyle alınan temel türdür.",
+     "l": 3
+    },
+    {
+     "q": "Anadolu Selçuklu döneminde Kubadabad Sarayı ve Konya kazılarında bulunan; sırın üzerine çok renkli boyalarla figürler yapılıp ikinci kez düşük ısıda pişirilen lüks seramik tekniği hangisidir?",
+     "o": [
+      "Sır altı tekniği",
+      "Renkli sır (cuerda seca) tekniği",
+      "Sgraffito tekniği",
+      "Minai (sır üstü) tekniği",
+      "Mozaik çini (kesme) tekniği"
+     ],
+     "a": 3,
+     "e": "Minai tekniğinde boyalar sırın üzerine uygulanır ve ikinci bir pişirimle sabitlenir; çok renkli figürlü sahneler mümkün olur. Sır altında ise desen sırdan önce gövdeye boyanır.",
+     "l": 3
+    },
+    {
+     "q": "19. yüzyılda yaygınlaşan; kahverengi, sarı ve yeşil tonlarda, gemi, köşk, hayvan gibi naif ve halk sanatı tadındaki betimlemeleriyle tanınan Anadolu seramik geleneği hangi kentle özdeşleşmiştir?",
+     "o": [
+      "İznik",
+      "Hereke",
+      "Çanakkale",
+      "Uşak",
+      "Konya (Selçuklu sarayı)"
+     ],
+     "a": 2,
+     "e": "Çanakkale seramikleri saray üslubundan uzak, serbest ve halk sanatı karakterli bir geleneği temsil eder. İznik ise 16. yüzyılın saray çinilerinin merkezidir.",
+     "l": 3
+    },
+    {
+     "q": "Anadolu kilimlerinde sıkça görülen, ortasında nokta bulunan baklava ya da üçgen biçimli, kötü bakıştan korunmayı simgeleyen motif hangisidir?",
+     "o": [
+      "Göz (nazarlık) motifi",
+      "Eli belinde",
+      "Koçboynuzu",
+      "Su yolu",
+      "Hayat ağacı (ölümsüzlük)"
+     ],
+     "a": 0,
+     "e": "Göz ve nazarlık motifleri kötü bakışı geri çevirme inancını yansıtır. Eli belinde kadınlık ve bereketi, koçboynuzu güç ve erkekliği simgeler.",
+     "l": 1
+    },
+    {
+     "q": "Taç kapılarındaki son derece yoğun, kabartma derinliği çok yüksek ve neredeyse barok bir taşkınlık gösteren bitkisel-geometrik bezemeleriyle UNESCO Dünya Mirası Listesi'ne alınan Selçuklu dönemi yapı topluluğu hangisidir?",
+     "o": [
+      "Konya Alaeddin Camii",
+      "Sivas Gök Medrese",
+      "Kayseri Gevher Nesibe Şifahanesi",
+      "Erzurum Çifte Minareli Medrese",
+      "Divriği Ulu Camii ve Darüşşifası"
+     ],
+     "a": 4,
+     "e": "Divriği Ulu Camii ve Darüşşifası, cami ile şifahanenin bir arada yapıldığı ve taş işçiliğinin doruğuna ulaştığı bir yapı topluluğudur; 1985'te UNESCO listesine girmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Konya'daki İnce Minareli Medrese ile Sivas'taki Gök Medrese avlu düzeni bakımından karşılaştırıldığında hangisi doğrudur?",
+     "o": [
+      "İki medrese de kapalı avlulu olup ortada büyük birer kubbe taşır.",
+      "İnce Minareli Medrese kubbeli (kapalı avlulu), Gök Medrese açık avlulu bir medresedir.",
+      "İnce Minareli Medrese açık avlulu, Gök Medrese kubbeli bir medresedir.",
+      "İki medrese de açık avlulu ve dört eyvanlı kervansaray planındadır.",
+      "İki yapı da medrese değil, Beylikler dönemi ulu camisidir."
+     ],
+     "a": 1,
+     "e": "Anadolu Selçuklu medreseleri kapalı (kubbeli) ve açık avlulu olarak iki tipe ayrılır: İnce Minareli ve Karatay kubbeli, Sivas Gök Medrese ise açık avlulu tipin örneğidir.",
+     "l": 3
+    },
+    {
+     "q": "Erken Osmanlı döneminde Bursa'da yaygınlaşan; orta eksende iki kubbeli bir mekân ve bunun iki yanında yolcuların ve dervişlerin konakladığı tabhane odaları bulunan yapı tipi hangi adla anılır?",
+     "o": [
+      "Çok ayaklı ulu cami",
+      "Tek kubbeli cami",
+      "Merkezî kubbeli selatin camisi",
+      "Zaviyeli (ters T planlı) cami",
+      "Dört eyvanlı açık avlulu medrese"
+     ],
+     "a": 3,
+     "e": "Bursa tipi ya da zaviyeli camilerde namaz mekânı ile tabhane işlevleri bir aradadır (ör. Bursa Yeşil Camii). Çok ayaklı ulu cami ise Bursa Ulu Camii'nde görülen eş kubbeli tiptir.",
+     "l": 2
+    },
+    {
+     "q": "Geleneksel Türk sanatında 'çini' terimi genellikle 'seramik kap' kavramından hangi yönüyle ayrılır?",
+     "o": [
+      "Çini yalnız pişirilmeden kullanılan, sırsız ve kurutulmuş topraktan yapılan bir malzemedir.",
+      "Çini yalnızca metal levha üzerine mine uygulanarak yapılan bir süsleme tekniğidir.",
+      "Çini yalnız cam hamurundan üfleme yoluyla biçimlendirilen kaplardır.",
+      "Çini, kumaş üzerine kalıpla basılan desenli bir dokuma türüdür.",
+      "Çini, çoğunlukla yapıların duvar ve yüzeylerini kaplamak için üretilen sırlı levhaları (karoları) anlatır."
+     ],
+     "a": 4,
+     "e": "Türk sanatında çini, mimariyi süsleyen sırlı kaplama levhalarıdır; tabak, vazo, kase gibi kaplar ise seramik (çanak-çömlek) olarak anılır. Her ikisi de pişmiş topraktan yapılıp sırlanabilir.",
+     "l": 1
+    },
+    {
+     "q": "Mimar Sinan'ın yaşamını ve yaptığı yapıların listesini, Sinan'ın anlatımlarına dayanarak kaleme alan 'Tezkiretü'l-Bünyan' adlı eserin yazarı kimdir?",
+     "o": [
+      "Sai Mustafa Çelebi",
+      "Evliya Çelebi",
+      "Kâtip Çelebi",
+      "Seyyid Lokman",
+      "Matrakçı Nasuh (tarihçi)"
+     ],
+     "a": 0,
+     "e": "Sai Mustafa Çelebi, Sinan'ın arkadaşı olan bir şair-nakkaştır ve Sinan'ın yapılarını tezkirelerde kaydetmiştir. Seyyid Lokman ise şehnâmeci olarak padişah şemâilnâmesinin metnini yazmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Topkapı Sarayı'nın Bâb-ı Hümâyun kapısı önünde, 1728'de yaptırılan; her yüzü çinili, kabartma çiçek ve meyve motifleriyle süslü, geniş saçaklı meydan çeşmesi hangi döneme ve kime aittir?",
+     "o": [
+      "Klasik dönem – Kanuni Çeşmesi",
+      "Ampir dönemi – II. Mahmud Çeşmesi",
+      "Erken Osmanlı – Orhan Gazi Çeşmesi",
+      "Lale Devri – III. Ahmed Çeşmesi",
+      "Eklektik dönem – Alman Çeşmesi (Sultanahmet)"
+     ],
+     "a": 3,
+     "e": "III. Ahmed Çeşmesi, Lale Devri'nin çiçekli, zarif ve Batı etkisine açılan süsleme anlayışını yansıtır. Alman Çeşmesi ise 19. yüzyıl sonunda Sultanahmet'e yapılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "II. Mahmud döneminde Tophane'de yapılan, Napolyon dönemi Fransız üslubunun etkisiyle meşale, çelenk ve sütun gibi öğeler kullanan, ince uzun minareli Nusretiye Camii hangi üslubun örneğidir?",
+     "o": [
+      "Osmanlı Barok'u",
+      "Klasik Osmanlı üslubu",
+      "Osmanlı Ampir üslubu",
+      "Birinci Ulusal Mimarlık",
+      "Selçuklu taç kapı geleneği"
+     ],
+     "a": 2,
+     "e": "Nusretiye Camii, Kirkor Balyan'ın eseri olup Osmanlı'da Ampir üslubunun en bilinen yapısıdır. Barok ise daha önce 18. yüzyıl ortasında Nuruosmaniye ile görülür.",
+     "l": 3
+    },
+    {
+     "q": "Geleneksel Türk evinin sofa, eyvan, geniş saçak ve modüler pencere düzenini modern yapılara uyarlayan, İkinci Ulusal Mimarlık döneminin önde gelen mimarı kimdir?",
+     "o": [
+      "Vedat Tek",
+      "Sedad Hakkı Eldem",
+      "Mimar Kemaleddin",
+      "Kirkor Balyan",
+      "Davud Ağa (Klasik dönem)"
+     ],
+     "a": 1,
+     "e": "Sedad Hakkı Eldem, 'Türk evi' araştırmalarıyla tanınır ve II. Ulusal Mimarlık akımının kuramcısıdır. Vedat Tek ve Mimar Kemaleddin ise I. Ulusal Mimarlık hareketinin öncüleridir.",
+     "l": 3
+    },
+    {
+     "q": "Osmanlı ve Selçuklu yapılarında kare bir mekândan kubbe tabanına geçişte kullanılan, yan yana dizilmiş üçgen yüzeylerin yelpaze gibi açılmasıyla oluşan ve 'Türk üçgeni' adıyla da bilinen geçiş öğesi hangisidir?",
+     "o": [
+      "Pandantif",
+      "Tromp",
+      "Mukarnas kavsara",
+      "Kasnak (kubbe gövdesi)",
+      "Prizmatik üçgenler (Türk üçgeni)"
+     ],
+     "a": 4,
+     "e": "Türk üçgenleri kubbe geçişini kırık üçgen yüzeylerle sağlar. Pandantif küresel üçgen, tromp ise köşeye yerleştirilen yarım koni biçimli bir geçiş öğesidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir cami gezisinde öğrenciler, avlunun ortasında namaz öncesi abdest almak için kullanılan, çevresinde musluklar bulunan ve çoğu zaman üstü sundurma ya da kubbeyle örtülü yapıyı görüyor. Bu yapıya ne ad verilir?",
+     "o": [
+      "Şadırvan",
+      "Sebil",
+      "Mihrap",
+      "Son cemaat yeri",
+      "Hünkâr mahfili (padişah bölümü)"
+     ],
+     "a": 0,
+     "e": "Şadırvan avluda abdest için yapılan çeşmeli yapıdır. Sebil ise yoldan geçenlere su ya da şerbet dağıtmak için yapılan pencereli yapıdır.",
+     "l": 1
+    },
+    {
+     "q": "Klasik bir Osmanlı hamamında, yıkanmanın yapıldığı göbek taşının bulunduğu en sıcak bölüme ne ad verilir?",
+     "o": [
+      "Soğukluk",
+      "Ilıklık",
+      "Sıcaklık",
+      "Külhan",
+      "Camekân (soyunmalık)"
+     ],
+     "a": 2,
+     "e": "Hamam genellikle soğukluk (soyunma), ılıklık (geçiş) ve sıcaklık (yıkanma) bölümlerinden oluşur; külhan ise suyu ve zemini ısıtan ocak bölümüdür.",
+     "l": 1
+    },
+    {
+     "q": "Hat örnekleri, minyatürler, karakalem çizimler ve ebruların bir araya getirilip ciltlenmesiyle oluşturulan, saray kütüphanelerinde değerli koleksiyonlar olarak saklanan albümlere ne ad verilir?",
+     "o": [
+      "Divan",
+      "Şehnâme",
+      "Hilye",
+      "Murakka",
+      "Menakıbnâme (yaşam öyküsü)"
+     ],
+     "a": 3,
+     "e": "Murakka, farklı sanatçıların yapıtlarını bir araya toplayan albümdür. Şehnâme ve menakıbnâme metne dayalı resimli eserlerdir.",
+     "l": 3
+    },
+    {
+     "q": "Bakır bir nesnenin yüzeyine altın ile cıvanın karıştırılmasıyla elde edilen bir alaşım sürülüp ısıtılarak cıvanın buharlaştırıldığı ve nesnenin altın parlaklığı kazandığı Osmanlı maden işçiliği tekniği hangisidir?",
+     "o": [
+      "Telkari",
+      "Tombak",
+      "Savat",
+      "Kakma",
+      "Kalem işi (duvar boyası)"
+     ],
+     "a": 1,
+     "e": "Tombak, yaldızlı bakır işidir; ibrik, buhurdan, sahan gibi eşyalarda kullanılmıştır. Telkari ince tellerle dantel görünümlü işler, savat ise gümüş üzerine siyah alaşım dolgu tekniğidir.",
+     "l": 2
+    },
+    {
+     "q": "İtalyan ressam Fausto Zonaro, 19. yüzyıl sonunda Osmanlı sarayında hangi görevle anılır?",
+     "o": [
+      "Sanayi-i Nefise Mektebi'nin kurucu müdürü olmuştur.",
+      "Fatih Sultan Mehmed'in portresini Venedik'ten gelerek yapmıştır.",
+      "Selimiye Camii'nin kalem işlerini tasarlamıştır.",
+      "D Grubu'nun kurucu ve kuramcısı olarak yer almıştır.",
+      "II. Abdülhamid döneminde saray ressamı olarak çalışmıştır."
+     ],
+     "a": 4,
+     "e": "Zonaro, II. Abdülhamid'in saray ressamı (Ressam-ı Hazret-i Şehriyari) olarak İstanbul sahnelerini ve tarihî olayları resmetmiştir. Fatih'in portresi Gentile Bellini'ye, Sanayi-i Nefise'nin kuruculuğu Osman Hamdi'ye aittir.",
+     "l": 3
+    },
+    {
+     "q": "1914 Kuşağı'nın önde gelen adı olan ve Mevlevi semazenlerini konu alan dizisiyle de tanınan; izlenimci bir fırça anlayışıyla çalışan, Güzel Sanatlar Akademisi'nde uzun yıllar hocalık yapan ressam kimdir?",
+     "o": [
+      "Osman Hamdi Bey",
+      "İbrahim Çallı",
+      "Nurullah Berk",
+      "Bedri Rahmi Eyüboğlu",
+      "Şeker Ahmed Paşa (asker ressam)"
+     ],
+     "a": 1,
+     "e": "Çallı, kendi adıyla da anılan 1914 Kuşağı'nın önderidir; Mevleviler dizisi geleneksel bir konuyu izlenimci renk ve ışıkla yorumlar. Nurullah Berk ise D Grubu'ndandır.",
+     "l": 2
+    },
+    {
+     "q": "1933'te kurulan D Grubu'nun adını Latin alfabesindeki 'D' harfinden alması nasıl açıklanır?",
+     "o": [
+      "Grubun kurucularının adlarının hepsinin D harfiyle başlamasıyla",
+      "Dada akımına bağlılıklarını göstermek istemeleriyle",
+      "Kendinden önceki sanatçı topluluklarından sonra kurulan dördüncü topluluk olmasıyla",
+      "Grubun yalnız dört sanatçıdan oluşmasıyla",
+      "Desen (D) dersinin akademide kaldırılmasını protesto etmeleriyle"
+     ],
+     "a": 2,
+     "e": "D Grubu, Türkiye'de kurulan dördüncü sanatçı birliği olduğu için alfabenin dördüncü harfini ad olarak seçmiştir. Grup kübizm ve konstrüktivizm etkisinde çağdaş bir resim dili savunmuştur.",
+     "l": 3
+    },
+    {
+     "q": "I. Osmanlı Barok'u – Nuruosmaniye Camii\nII. Ampir – Nusretiye Camii\nIII. Eklektik – Dolmabahçe Sarayı\nIV. I. Ulusal Mimarlık – Selimiye Camii\nYukarıdaki üslup-yapı eşleştirmelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve IV",
+      "II ve IV",
+      "I, II, III ve IV"
+     ],
+     "a": 0,
+     "e": "Nuruosmaniye Barok, Nusretiye Ampir, Dolmabahçe Eklektik üslubun örneğidir. Selimiye ise Sinan'ın 16. yüzyıldaki ustalık eseri olup Klasik dönemdendir; IV yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci şu notu alıyor: 'Bu ressam 1920'lerin sonunda Almanya'da eğitim gördü; dönüşte 1914 Kuşağı'nın izlenimci üslubuna karşı çıkan, daha yapısal ve dışavurumcu bir resim dili savunan bir topluluğa katıldı.' Notta betimlenen ressam için en olası topluluk hangisidir?",
+     "o": [
+      "Osmanlı Ressamlar Cemiyeti",
+      "Yeniler Grubu",
+      "On'lar Grubu",
+      "Müstakil Ressamlar ve Heykeltıraşlar Birliği",
+      "Asker ressamlar kuşağı (Mühendishâne)"
+     ],
+     "a": 3,
+     "e": "Müstakiller (1929) izlenimciliğe tepki olarak kurulmuş, üyelerinin bir bölümü Almanya'da eğitim almıştır. Yeniler 1940'larda toplumsal gerçekçiliğe, On'lar ise yerel motiflere yönelmiştir.",
+     "l": 2
+    },
+    {
+     "q": "Çağdaş Türk sanatının uluslararası buluşma noktalarından biri olan ve ilk kez 1987'de düzenlenen etkinlik hangisidir?",
+     "o": [
+      "Venedik Bienali",
+      "Devlet Resim ve Heykel Sergisi",
+      "Galatasaray Sergileri",
+      "Documenta (Kassel)",
+      "İstanbul Bienali"
+     ],
+     "a": 4,
+     "e": "İstanbul Bienali 1987'de başlamış, çağdaş sanatın kavramsal ve yerleştirme odaklı yönelimlerinin Türkiye'de görünür olmasını sağlamıştır. Galatasaray Sergileri ise 20. yüzyıl başında 1914 Kuşağı'nın sergileridir.",
+     "l": 1
+    },
+    {
+     "q": "Video ve film yerleştirmeleriyle kimlik, bellek ve anlatı konularını işleyen, birden çok ekranlı yerleştirmeleriyle uluslararası alanda tanınan çağdaş Türk sanatçı kimdir?",
+     "o": [
+      "Kutluğ Ataman",
+      "Hoca Ali Rıza",
+      "Cemal Tollu",
+      "İbrahim Çallı",
+      "Hikmet Onat (1914 Kuşağı)"
+     ],
+     "a": 0,
+     "e": "Kutluğ Ataman video ve çok kanallı yerleştirmeleriyle tanınan çağdaş bir sanatçıdır. Diğer seçenekler 19. yüzyıl sonu ve 20. yüzyıl başı resim geleneğinden adlardır.",
+     "l": 1
+    },
+    {
+     "q": "Bir müze rehberi şöyle anlatıyor: 'Bu levhada harfler belirli bir ölçüye göre yazılmıştır; elif harfinin boyu kalem ucunun bıraktığı eşkenar dörtgen noktaların sayısıyla belirlenir, diğer harfler de elife göre oranlanır.' Rehberin anlattığı kural hat sanatında hangi kavramla anılır?",
+     "o": [
+      "İstif düzeni",
+      "Müsenna (aynalı) yazı",
+      "Nispet (nokta ölçüsü) usulü",
+      "İcazet geleneği",
+      "Ahar ve mühre işlemi"
+     ],
+     "a": 2,
+     "e": "Nispet usulünde harflerin boyutu kalem noktasıyla ölçülür ve elif temel birim olarak alınır. İstif ise harflerin satır üzerinde iç içe ve üst üste düzenlenmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir minyatür öğretmeni öğrencilerine şunu söylüyor: 'Bu resimde aynı sahnede bir kalenin içi de dışı da, hem duvarın önü hem arkası görünüyor; nakkaş bize yapıyı tek bir noktadan değil, olayı en iyi anlatacak açılardan gösteriyor.' Öğretmenin vurguladığı minyatür özelliği hangisidir?",
+     "o": [
+      "Tek kaçış noktalı perspektifle derinlik kurulması",
+      "Çoklu bakış açısıyla olayın bütünüyle anlatılması",
+      "Işık-gölge ile figürlere hacim verilmesi",
+      "Hava perspektifiyle uzaklığın soluklaştırılması",
+      "Sfumato ile konturların yumuşatılması ve eritilmesi"
+     ],
+     "a": 1,
+     "e": "Minyatür, gerçekçi görünümden çok anlatının açıklığını amaçlar; bu nedenle mekân aynı anda farklı açılardan gösterilir. Perspektif ve ışık-gölge Batı resim geleneğine özgü araçlardır.",
+     "l": 1
+    },
+    {
+     "q": "Tezhipte adını Orta Asya'daki Hıtay (Kuzey Çin) bölgesinden aldığı kabul edilen; çiçek, yaprak, tomurcuk ve goncaların yandan ya da üstten görünüşlerinin stilize edilmesiyle oluşan motif grubu hangisidir?",
+     "o": [
+      "Rûmî",
+      "Bulut",
+      "Geometrik geçme (girih)",
+      "Hatâyî",
+      "Zencerek (zincir bordür)"
+     ],
+     "a": 3,
+     "e": "Hatâyî grubu bitkisel kökenlidir ve penç, gonca, yaprak gibi öğeleri kapsar. Rûmî ise hayvan figürlerinin (kanat, kıvrım) stilize edilmesinden doğan motif grubudur.",
+     "l": 2
+    },
+    {
+     "q": "Anadolu'da düğümlü halı ile düz dokuma (kilim) arasındaki temel teknik fark aşağıdakilerden hangisidir?",
+     "o": [
+      "Kilimde her sırada düğüm atılır; halıda ise düğüm hiç kullanılmaz ve yüzey düz kalır.",
+      "Halıda çözgülere bağlanan ilmeklerle hav oluşur; kilimde desen atkı ipliklerinin dokunmasıyla yüzeyde, havsız biçimde oluşur.",
+      "Halı yalnız pamuktan, kilim yalnız ipekten dokunur; teknikleri aynıdır.",
+      "Halı dikey, kilim yalnız yatay tezgâhta dokunur ve bu tek farktır.",
+      "Kilim baskı kalıbıyla, halı ise boyama yoluyla desenlendirilir."
+     ],
+     "a": 1,
+     "e": "Halı ilmek atılarak hav (tüylü yüzey) oluşturur; kilim ise düz dokumadır, desen atkıların çözgüler arasından geçirilmesiyle yapılır. Dokuma tezgâhı türü temel ayrım değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci, Osmanlı minyatüründe 18. yüzyılda yaşanan değişimi şöyle açıklıyor: 'Kalabalık tören sahnelerinin yanında tek figürlü kıyafet resimleri çoğaldı, bazı resimlerde gölgelendirme ve derinlik denemeleri görülmeye başlandı.' Bu değişim en çok hangi etkenle ilişkilendirilebilir?",
+     "o": [
+      "Selçuklu döneminde figürlü çinilerin yaygınlaşması",
+      "Kanuni döneminde saz yolu üslubunun doğuşu",
+      "Cumhuriyet döneminde Güzel Sanatlar Akademisi'nin kurulması",
+      "Abbasi döneminde aklâm-ı sittenin kurallaşması ve yayılması",
+      "Lale Devri'nde Batı'yla artan kültürel temas ve saray zevkindeki değişim"
+     ],
+     "a": 4,
+     "e": "Lale Devri'nde Avrupa ile ilişkilerin artması, Levnî gibi nakkaşların tek figürlü resimleri ve Batı'dan gelen derinlik-gölge denemeleri minyatürde yeni bir anlayış doğurmuştur.",
+     "l": 3
+    },
+    {
+     "q": "Osmanlı hat, tezhip ve minyatür sanatçılarıyla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Matrakçı Nasuh – topografik şehir minyatürleri",
+      "Levnî – Surnâme-i Vehbî",
+      "Kara Memi – topografik şehir minyatürleri",
+      "Hafız Osman – hilye düzeni",
+      "Şeyh Hamdullah – Osmanlı hat ekolü"
+     ],
+     "a": 2,
+     "e": "Kara Memi tezhipte natüralist çiçek üslubunu geliştiren nakkaştır; topografik şehir minyatürleri Matrakçı Nasuh'a aittir. Diğer eşleştirmeler doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "Bir caminin girişinde, ana ibadet mekânının önünde yer alan, geç gelenlerin namaz kıldığı ve genellikle revaklı ve kubbelerle örtülü bölüme ne ad verilir?",
+     "o": [
+      "Son cemaat yeri",
+      "Mahfil",
+      "Harim",
+      "Şadırvan avlusu",
+      "Mihrap nişi (kıble duvarı)"
+     ],
+     "a": 0,
+     "e": "Son cemaat yeri cami girişindeki revaklı bölümdür. Harim ise caminin asıl ibadet mekânıdır; mahfil iç mekânda yükseltilmiş özel bölümdür.",
      "l": 1
     }
    ]
@@ -5800,6 +7516,578 @@
      "a": 3,
      "e": "Schopenhauer'a göre dünya kör bir istemin görünüşüdür; estetik seyir insanı bu istekten geçici olarak kurtarır. Müzik, idealar aracılığıyla değil istemi doğrudan yansıttığı için sanatların en yükseğidir. Danto ise sanatı kuram ve sanat dünyası bağlamıyla açıklar.",
      "l": 2
+    },
+    {
+     "q": "Resim dersinde öğrenci Arda, kuru pastelin aksine toz bırakmayan, bağlayıcısında yağ ve mum bulunan, kalın katman yapılınca üstü sivri bir uçla kazınarak alttaki renk açığa çıkarılabilen bir malzeme kullanıyor. Bu malzeme hangisidir?",
+     "o": [
+      "Yağlı pastel",
+      "Kuru (toz) pastel",
+      "Füzen (kömür kalem)",
+      "Suluboya kalemi",
+      "Kurşun kalem (grafit, yumuşak uçlu)"
+     ],
+     "a": 0,
+     "e": "Yağlı pastel yağ ve mumla bağlandığı için tozumaz, fiksatife gerek duymaz ve katmanlar kazınarak (sgraffito) alttaki renk gösterilebilir. Kuru pastel ise kolayca dağılan toz bırakır.",
+     "l": 1
+    },
+    {
+     "q": "Desen atölyesinde öğretmen, füzenle çalışılmış bir çizimde ışık alan bölgeleri yeniden açmak için yoğrulup istenen biçime sokulabilen, kâğıdı yıpratmadan pigmenti üzerine çeken bir silgi öneriyor. Bu silgi hangisidir?",
+     "o": [
+      "Plastik (vinil) silgi",
+      "Mürekkep silgisi",
+      "Zımpara blok",
+      "Hamur silgi",
+      "Islak sünger (suluboya için)"
+     ],
+     "a": 3,
+     "e": "Hamur silgi yoğrulabilir ve bastırılarak füzen ya da grafit tozunu kaldırır; desen içinde ışık 'çizmeye' yarar. Plastik silgi sürtünerek siler ve yumuşak malzemelerde lekelenmeye yol açabilir.",
+     "l": 1
+    },
+    {
+     "q": "Çini mürekkebinin farklı oranlarda suyla inceltilerek fırçayla açıktan koyuya tonlar elde edildiği, tek renkli ve suluboyaya benzer anlatıma ne ad verilir?",
+     "o": [
+      "Empasto",
+      "Lazür (glaze)",
+      "Grisaille (yağlıboya)",
+      "Frottaj (sürtme ile dokulama)",
+      "Lavi (mürekkep lavisi)"
+     ],
+     "a": 4,
+     "e": "Lavi, mürekkebin seyreltilmesiyle yapılan tonlu, şeffaf çalışmadır. Grisaille yağlıboyada gri tonlarla yapılan alt boyamadır; empasto ise kalın boya uygulamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yağlıboya ve akrilikte genellikle sert domuz kılı fırçalar tercih edilirken suluboyada samur gibi yumuşak ve su tutucu fırçaların seçilmesinin nedeni nedir?",
+     "o": [
+      "Suluboyada boya çok kalın olduğu için yumuşak fırça daha fazla boya taşır.",
+      "Domuz kılı suluboya ile kimyasal tepkimeye girip rengi bozar.",
+      "Suluboyada fırçanın bol su tutup ucunu koruması ve boyayı yumuşakça bırakması gerekir.",
+      "Suluboya kâğıdı sert kıllı fırçayla boyandığında pigment kâğıdın liflerine hiç tutunmaz ve akar.",
+      "Yumuşak fırçalar yalnız yağlı boyaların inceltilmesinde kullanılabilir."
+     ],
+     "a": 2,
+     "e": "Suluboya akışkan ve şeffaftır; samur gibi fırçalar suyu tutar, sivri ucunu korur ve boyayı eşit bırakır. Sert kıl fırça ise yoğun yağlıboyayı tuvalde hareket ettirmeye uygundur.",
+     "l": 2
+    },
+    {
+     "q": "Sanatçı Selin, kent duvarlarına üst üste yapıştırılmış eski afişleri katman katman yırtıp kazıyarak alttaki parçaları açığa çıkarıyor ve bu yüzeyi bir yapıt olarak sunuyor. Kolajın tersine ekleme yerine eksiltmeye dayanan bu teknik hangisidir?",
+     "o": [
+      "Asamblaj",
+      "Dekolaj",
+      "Fotomontaj",
+      "Papier collé",
+      "Frottaj (sürtme)"
+     ],
+     "a": 1,
+     "e": "Dekolaj, yapıştırılmış katmanların yırtılması ya da kesilmesiyle görüntü oluşturur. Papier collé ise renkli ya da desenli kâğıt parçalarının yüzeye yapıştırılmasıdır; ekleme mantığına dayanır.",
+     "l": 2
+    },
+    {
+     "q": "İlkokulda öğretmen, öğrencilerin ikiye kesilmiş patatesin düz yüzüne bir yıldız biçimi oyduktan sonra boyayıp kâğıda bastırmasını istiyor. Bu etkinlik hangi baskı grubuna girer?",
+     "o": [
+      "Çukur baskı",
+      "Düz baskı",
+      "Yüksek baskı",
+      "Şablon baskı",
+      "Dijital (mürekkep püskürtmeli) baskı"
+     ],
+     "a": 2,
+     "e": "Oyulmayan çıkıntılı yüzeyin boyayı alıp kâğıda aktardığı her yöntem yüksek baskıdır; patates, linol ve ağaç baskı bu gruptadır. Çukur baskıda mürekkep oyulan çukurlarda kalır.",
+     "l": 1
+    },
+    {
+     "q": "Çukur baskı atölyesinde öğrenci Defne, mürekkebi levhaya sürdükten sonra yüzeyi tarlatanla (seyrek dokulu kumaş) siliyor, ardından nemlendirilmiş kâğıdı levhanın üzerine koyup yüksek basınçlı bir presten geçiriyor. Bu işlemler neden gereklidir?",
+     "o": [
+      "Mürekkebin yalnız çıkıntılı yüzeylerde kalmasını ve kâğıdın kuru kalarak preste yırtılıp bozulmamasını sağlamak",
+      "Levhadaki yağlı çizimlerin suyu itmesini ve boş alanların mürekkebi tutmasını sağlamak",
+      "Mürekkebin ipek elekten geçirilip şablonla kâğıda aktarılmasını sağlamak",
+      "Baskının ters değil düz çıkmasını sağlamak için görüntüyü ikinci kez aynalamak",
+      "Mürekkebin yalnız çukurlarda kalmasını ve nemli kâğıdın basınçla çukurlara girip mürekkebi almasını sağlamak"
+     ],
+     "a": 4,
+     "e": "Çukur baskıda yüzey silinir ve mürekkep yalnız çukurlarda kalır; nemli kâğıt yüksek basınçla çukurlara girer. Yağ-su itişmesi litografiye, elekten geçirme serigrafiye özgüdür.",
+     "l": 2
+    },
+    {
+     "q": "Bir baskının altında edisyon numarası yerine 'A.P.' (Artist's Proof) ibaresi bulunmaktadır. Bu ibare neyi gösterir?",
+     "o": [
+      "Baskının yetkisiz bir kopya ya da sahte olduğunu gösteren uyarı ibaresi olduğunu",
+      "Edisyonun dışında sanatçıya ayrılan sınırlı sayıdaki kopyalardan biri olduğunu",
+      "Kalıbın bozulduğunu ve baskının kusurlu sayıldığını",
+      "Baskının fotoğraf yoluyla çoğaltıldığını",
+      "Baskının edisyonun ilk ve en değerli numarası olduğunu"
+     ],
+     "a": 1,
+     "e": "A.P., sanatçı kopyasıdır; numaralı edisyonun dışında, genellikle edisyonun küçük bir oranı kadar basılır. Edisyon numarası (ör. 12/40) ise baskının sırasını ve toplam sayısını gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Burin (çelik oyma kalemi) ile metal levhaya doğrudan oyma yapılan gravür tekniği ile kuru kazı arasındaki fark hangisidir?",
+     "o": [
+      "Burin metali talaş olarak kaldırıp temiz, keskin bir çizgi açar; kuru kazıda kenarda çapak kalır ve çizgi kadifemsi basar.",
+      "Burin tekniğinde levha asitte bekletilir; kuru kazıda asit kullanılmaz.",
+      "Burin yalnız ahşapta, kuru kazı yalnız taşta kullanılabilen bir yöntemdir.",
+      "İki teknik de düz baskıdır; fark yalnız mürekkebin rengindedir.",
+      "Kuru kazıda levha önce reçine tozuyla kaplanıp ısıtılır; burinde ise yüzey baştan pürüzlendirilip tamamen siyah basılır."
+     ],
+     "a": 0,
+     "e": "Burinle oymada metal kesilip talaş hâlinde çıkar ve çizgi net olur; kuru kazıda çizginin kenarında kalan çapak mürekkebi tutarak yumuşak, buğulu bir çizgi verir. İkisinde de asit kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Seramik atölyesinde öğrenci Ece, sırlı vazosunu kızgın hâlde fırından maşayla çıkarıp talaş dolu bir kaba koyuyor; talaş alev alınca kabın kapağını kapatıyor. Sonuçta sırda çatlaklar ve metalik yansımalar oluşuyor. Ece hangi tekniği uygulamıştır?",
+     "o": [
+      "Bisküvi pişirimi",
+      "Sır altı boyama",
+      "Döküm (alçı kalıp) yöntemi",
+      "Raku pişirimi",
+      "Engob (astar) uygulaması"
+     ],
+     "a": 3,
+     "e": "Raku, Japon kökenli bir pişirimdir; kızgın parçanın yanıcı malzemeyle kapatılması indirgen bir ortam yaratarak çatlak sır ve metalik etkiler verir. Bisküvi pişirimi sırsız ilk pişirimdir.",
+     "l": 2
+    },
+    {
+     "q": "Seramikte biçimlendirilip tamamen kurutulan parçanın sırlanmadan önce yapılan ilk pişirimine ne ad verilir ve bu pişirimin amacı nedir?",
+     "o": [
+      "Sır pişirimi; yüzeyde parlak ve cam gibi bir kaplama oluşturmak",
+      "Bisküvi pişirimi; parçayı sertleştirip sır alabilecek, gözenekli ve sağlam bir hâle getirmek",
+      "Raku pişirimi; parçayı kızgın hâlde dumanla karartmak",
+      "Deri sertliği; parçayı kesilebilir ve oyulabilir bir kıvama getirmek",
+      "Engob pişirimi; renkli sıvı çamur astarını parçanın yüzeyine kalıcı ve parlak biçimde yapıştırıp sırlamak"
+     ],
+     "a": 1,
+     "e": "Bisküvi pişirimi çamuru seramiğe dönüştürür; parça artık suda dağılmaz ama sırı emebilecek gözenekliliktedir. Sır pişirimi bunun ardından gelir.",
+     "l": 1
+    },
+    {
+     "q": "Seramik atölyesinde öğrenciler çamuru avuç içinde top yapıp başparmakla ortasını bastırarak ve kenarları döndürerek sıkıştırıp küçük bir kase biçimlendiriyor. Bu yönteme ne ad verilir?",
+     "o": [
+      "Fitil (sucuk) yöntemi",
+      "Plaka yöntemi",
+      "Çark yöntemi",
+      "Döküm (sıvı çamurla alçı kalıp) yöntemi",
+      "Çimdik (sıkıştırma) yöntemi"
+     ],
+     "a": 4,
+     "e": "Çimdik yöntemi en temel elle biçimlendirme tekniğidir ve küçük yaş grupları için uygundur. Fitil yönteminde çamur silindirler üst üste sarılır.",
+     "l": 1
+    },
+    {
+     "q": "Bir seramik atölyesi aynı fincan biçiminden yüzlerce eş parça üretmek için alçı kalıplara sıvı çamur döküyor; alçı suyu emince kalıp duvarında çamur tabakası oluşuyor, fazla çamur boşaltılıyor. Bu yöntem hangisidir?",
+     "o": [
+      "Döküm (sıvı çamurla kalıba döküm)",
+      "Çimdik yöntemi",
+      "Fitil yöntemi",
+      "Kayıp mum döküm",
+      "Plaka (merdaneyle açılmış levha) yöntemi"
+     ],
+     "a": 0,
+     "e": "Seramik dökümde alçı kalıp sıvı çamurun suyunu emer ve iç yüzeyde eşit kalınlıkta bir cidar oluşur; seri üretime uygundur. Kayıp mum ise metal (bronz) dökümde kullanılan yöntemdir.",
+     "l": 2
+    },
+    {
+     "q": "Bir fotoğrafçı aynı manzarayı önce geniş açı, sonra uzun odaklı (telefoto) bir objektifle çekiyor. Telefoto çekimde uzaktaki dağların öndeki ağaçlara çok yakınmış gibi göründüğünü fark ediyor. Bu etkinin adı ve nedeni hangisidir?",
+     "o": [
+      "Alan derinliği artışı; diyafram kendiliğinden kapandığı için her şey net görünür",
+      "Hareket bulanıklığı; uzun objektif enstantaneyi yavaşlattığı için plânlar birbirine karışır",
+      "Perspektif sıkışması; dar görüş açısı nedeniyle plânlar arasındaki uzaklık az algılanır",
+      "Gren artışı; telefoto objektif ISO değerini yükselttiği için ayrıntılar kaybolur",
+      "Beyaz dengesi kayması; uzun objektif renkleri maviye kaydırdığı için mesafe kısalır"
+     ],
+     "a": 2,
+     "e": "Telefoto objektif sahnenin küçük bir bölümünü büyütür; uzak ve yakın plânlar benzer boyutlarda görününce aradaki mesafe sıkışmış algılanır. Geniş açı ise derinliği abartır.",
+     "l": 3
+    },
+    {
+     "q": "Akşam saatlerinde akkor ampul ışığında çekilen fotoğrafların turuncu-sarı, gölgede çekilenlerin ise mavimsi çıktığını gören öğrenciye öğretmen hangi ayarı önermelidir?",
+     "o": [
+      "ISO değerini en yüksek düzeye çıkarıp diyaframı kapatmak",
+      "Enstantane hızını yarıya düşürüp tripod kullanmak",
+      "Odak uzaklığını değiştirip daha geniş açılı ve daha parlak bir objektif takmak",
+      "Beyaz dengesini ışık kaynağının renk sıcaklığına göre ayarlamak",
+      "Görüntüyü RGB yerine CMYK renk kipine dönüştürmek"
+     ],
+     "a": 3,
+     "e": "Işık kaynaklarının renk sıcaklığı farklıdır (ampul sıcak, gölge soğuk); beyaz dengesi beyaz nesnelerin beyaz görünmesini sağlayarak renk kaymalarını düzeltir. ISO ve enstantane pozlamayı etkiler, renk dengesini değil.",
+     "l": 2
+    },
+    {
+     "q": "Bir fotoğrafçı diyaframı f/8'den f/5,6'ya açıyor ve enstantane hızı ile ISO'yu değiştirmiyor. Sensöre ulaşan ışık miktarı nasıl değişir?",
+     "o": [
+      "Yaklaşık iki katına çıkar.",
+      "Yarıya iner.",
+      "Değişmez.",
+      "Dört katına çıkar.",
+      "Yaklaşık üçte birine düşer."
+     ],
+     "a": 0,
+     "e": "Diyafram ölçeğinde her tam durak (f/8 → f/5,6) açıklık alanını yaklaşık iki katına çıkarır; diğer ayarlar sabitse sensöre ulaşan ışık yaklaşık iki katına çıkar. f sayısı küçüldükçe açıklık büyür.",
+     "l": 3
+    },
+    {
+     "q": "Grafik tasarım öğrencisi Mert, logosundaki 'AV' harf çiftinin arasında diğer harflere göre fazla boşluk kaldığını görüp yalnız bu ikili arasındaki boşluğu daraltıyor. Bu ayar tipografide hangi terimle anılır?",
+     "o": [
+      "Leading (satır aralığı)",
+      "Tracking (genel harf aralığı)",
+      "Hizalama (yaslama)",
+      "Font ağırlığı (kalınlık)",
+      "Kerning (harf çifti aralığı)"
+     ],
+     "a": 4,
+     "e": "Kerning yalnız belirli harf çiftleri arasındaki boşluğu düzeltir. Tracking bir sözcük ya da paragrafın tüm harf aralıklarını birlikte değiştirir; leading ise satırlar arasındaki dikey boşluktur.",
+     "l": 2
+    },
+    {
+     "q": "Bir dergi tasarımcısı her sayfada başlık, görsel ve metin bloklarını önceden belirlenmiş sütun ve kenar boşluklarına göre yerleştirerek tüm sayfalarda tutarlılık sağlıyor. Tasarımcının kullandığı düzenleme aracı hangisidir?",
+     "o": [
+      "Altın oran spirali (Fibonacci eğrisi)",
+      "Renk çemberi",
+      "Izgara (grid) sistemi",
+      "Vektör çizim yolu",
+      "Ardıl imge düzeni"
+     ],
+     "a": 2,
+     "e": "Izgara sistemi sayfayı sütun ve modüllere bölerek öğelerin tutarlı ve okunaklı biçimde yerleşmesini sağlar; çok sayfalı yayınlarda birliği korur.",
+     "l": 1
+    },
+    {
+     "q": "Grafik tasarım öğrencisi Zeynep'in elinde 3000 × 2000 piksellik bir fotoğraf vardır. Matbaa baskı için 300 dpi (inç başına nokta) istediğine göre bu fotoğraf kalite kaybı olmadan en fazla hangi boyutta basılabilir?",
+     "o": [
+      "Yaklaşık 30 × 20 inç",
+      "Yaklaşık 10 × 6,7 inç",
+      "Yaklaşık 3 × 2 inç",
+      "Yaklaşık 100 × 67 inç",
+      "Yaklaşık 1 × 0,7 inç"
+     ],
+     "a": 1,
+     "e": "Baskı boyutu = piksel sayısı ÷ dpi: 3000 ÷ 300 = 10 inç, 2000 ÷ 300 ≈ 6,7 inç. Bu yüzden fotoğraf yaklaşık 10 × 6,7 inç boyutunda 300 dpi kalitede basılabilir; daha büyük baskıda çözünürlük düşer.",
+     "l": 3
+    },
+    {
+     "q": "Kant'ın yüce kavramı ile ilgili şu iki örnek veriliyor: Uçsuz bucaksız bir yıldızlı gök ve kıyıyı döven korkunç bir fırtına. Kant'ın ayrımına göre bu örnekler sırasıyla hangi yüce türlerine karşılık gelir?",
+     "o": [
+      "Dinamik yüce – matematiksel yüce",
+      "Serbest güzellik – bağımlı güzellik",
+      "Hoş olan – güzel olan",
+      "Matematiksel yüce – dinamik yüce",
+      "Trajik yüce – komik yüce"
+     ],
+     "a": 3,
+     "e": "Kant'a göre matematiksel yüce ölçülemez büyüklük karşısında, dinamik yüce ise doğanın ezici gücü karşısında duyulur. Her ikisinde de akıl, duyuların aşıldığı yerde kendi üstünlüğünü fark eder.",
+     "l": 3
+    },
+    {
+     "q": "Kant'a göre 'Bu şarap bana hoş geliyor.' yargısı ile 'Bu resim güzeldir.' yargısı arasındaki temel fark hangisidir?",
+     "o": [
+      "İki yargı da tamamen kişisel olup kimseden onay beklemez.",
+      "Hoşa gitme kavramlarla kanıtlanabilen nesnel bir yargıdır; güzellik yargısı ise hiçbir zaman evrensellik taşımaz.",
+      "Güzellik yargısı yararlılığa, hoşa gitme ise ahlaki iyiliğe dayanır.",
+      "Her iki yargı da nesnenin kavramından mantıksal olarak çıkarılır.",
+      "Hoşa gitme kişisel duyusal hazdır; güzellik yargısı ise herkesin onayını bekleyen bir evrensellik iddiası taşır."
+     ],
+     "a": 4,
+     "e": "Kant hoş olanı duyusal ve kişisel sayar; güzellik yargısı ise kavrama dayanmasa da herkesin paylaşması gerektiği iddiasıyla dile getirilir (öznel evrensellik).",
+     "l": 2
+    },
+    {
+     "q": "Kant'ın 'serbest güzellik' ile 'bağımlı (bağlı) güzellik' ayrımına göre aşağıdakilerden hangisi bağımlı güzelliğe örnektir?",
+     "o": [
+      "Bir çiçeğin, bitkinin ne işe yaradığı hiç düşünülmeden beğenilen renk ve biçimi",
+      "Duvar kâğıdındaki anlamsız kıvrımlı süslemenin güzelliği",
+      "Sözsüz bir müzik parçasındaki ezgi çizgisinin güzelliği",
+      "Bir sarayın ya da kilisenin işlevine uygun düzenlenmiş güzelliği",
+      "Bir kuşun tüylerindeki renklerin kendi başına beğenilmesi"
+     ],
+     "a": 3,
+     "e": "Serbest güzellik nesnenin ne olması gerektiği kavramına bağlı değildir (çiçek, süsleme). Bağımlı güzellikte nesnenin amacı ve kavramı yargıya karışır; yapılar gibi işlevi olan nesneler buna örnektir.",
+     "l": 3
+    },
+    {
+     "q": "Kant'ın sanat kuramında 'sanata kuralı veren doğuştan yetenek' olarak tanımlanan, öğrenilemeyen ve özgün (örnek olabilecek) yapıtlar ortaya koyan yeti hangisidir?",
+     "o": [
+      "Beğeni",
+      "Mimesis",
+      "Deha",
+      "Katarsis",
+      "Yüce (sublime)"
+     ],
+     "a": 2,
+     "e": "Kant'a göre güzel sanat ancak dehayla üretilir; deha kurallarla öğretilemez ama yapıtları başkalarına örnek olur. Beğeni ise güzeli yargılama yetisidir, üretme yetisi değildir.",
+     "l": 3
+    },
+    {
+     "q": "Güzelliği 'çeşitlilik içinde birlik' (uniformity amidst variety) olarak tanımlayan ve insanda güzeli algılayan özel bir 'iç duyu' bulunduğunu savunan 18. yüzyıl İngiliz-İrlandalı düşünür kimdir?",
+     "o": [
+      "Edmund Burke",
+      "Francis Hutcheson",
+      "David Hume",
+      "Alexander Baumgarten",
+      "Gotthold Ephraim Lessing (Laokoon)"
+     ],
+     "a": 1,
+     "e": "Hutcheson güzelliği çeşitlilik ile birliğin oranına bağlamış ve güzeli algılayan bir iç duyudan söz etmiştir. Burke ise yüce ile güzel üzerine çalışmasıyla tanınır.",
+     "l": 3
+    },
+    {
+     "q": "Lessing'in 'Laokoon' adlı denemesinde resim-heykel ile şiir arasında yaptığı temel ayrım hangisidir?",
+     "o": [
+      "Resim ve heykel mekânda yan yana duran biçimleri, şiir zaman içinde birbirini izleyen eylemleri anlatmaya uygundur.",
+      "Resim ve heykel zaman içinde akan eylemleri, şiir ise mekânda yan yana duran biçimleri anlatmaya daha uygundur.",
+      "Resim ile şiir aynı araçları kullandığından aralarında hiçbir fark yoktur.",
+      "Şiir yalnız güzeli, resim yalnız çirkini konu alabilir ve bu kesin bir kuraldır.",
+      "Heykel yalnız tanrıları, şiir yalnız insanları betimlemelidir."
+     ],
+     "a": 0,
+     "e": "Lessing, Horatius'un 'Ut pictura poesis' (şiir resim gibidir) anlayışını sorgulayarak sanatların kendi araçlarının sınırlarına dikkat çekmiştir: görsel sanatlar mekân, şiir zaman sanatıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aristoteles'in Poetika'sında şiirin (tragedyanın) tarihten 'daha felsefi' olduğunu söylemesinin gerekçesi hangisidir?",
+     "o": [
+      "Şiir gerçekten olmuş olayları tarihçilerden daha doğru, ayrıntılı ve tarafsız biçimde kaydeder.",
+      "Tarih yalnız mitolojik olayları, şiir yalnız gerçek olayları anlatır.",
+      "Şiir idealar dünyasının doğrudan bir kopyasıdır, tarih değildir.",
+      "Tarih olmuş olanı tek tek anlatırken şiir olabilecek olanı, yani tümel olanı dile getirir.",
+      "Tarih yazımı katarsis yaratırken şiir hiçbir duygu uyandırmaz."
+     ],
+     "a": 3,
+     "e": "Aristoteles'e göre tarihçi olanı, şair olabilecek olanı anlatır; şiir tikel olaylar üzerinden tümel olana yöneldiği için daha felsefidir. Bu, sanatın taklidini bilgi değeri taşıyan bir etkinlik sayar.",
+     "l": 3
+    },
+    {
+     "q": "Platon'un 'İon' diyaloğunda rapsodosların ve şairlerin yapıtlarını bilgi ve ustalıkla değil, Musalardan gelen bir esin ve kendinden geçme hâliyle ortaya koydukları ileri sürülür. Bu görüş sanatçı hakkında hangi sonucu destekler?",
+     "o": [
+      "Sanatçı ne yaptığını akılla açıklayabilen bir bilgi sahibi değil, tanrısal esinle konuşan biridir.",
+      "Sanatçı en yüksek bilgiye sahip olduğu için filozoflarla birlikte ideal devleti yönetmelidir.",
+      "Sanat yapıtı yalnız teknik kuralların öğrenilmesiyle ortaya çıkar.",
+      "Sanatçı doğayı taklit etmediği için yapıtı her zaman hakikatin kendisidir.",
+      "Sanat, toplumsal yarar sağladığı ölçüde değerli bir zanaattir."
+     ],
+     "a": 0,
+     "e": "İon'da şair, mıknatısa bağlı halkalar gibi esinin zincirinde yer alır; ne yaptığını bilgiyle açıklayamaz. Bu, Platon'un sanatçıya bilgi değil esin atfeden yaklaşımını gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Bir düşünüre göre gerçek sanat, sanatçının belirsiz bir duyguyu ifade ederek onu açıklığa kavuşturduğu bir süreçtir; önceden planlanmış bir sonucu belirli tekniklerle üretmek ise sanat değil zanaattir. Bu ayrım hangi düşünüre aittir?",
+     "o": [
+      "Clive Bell",
+      "George Dickie",
+      "Arthur Danto",
+      "Leo Tolstoy (bulaştırma)",
+      "R. G. Collingwood"
+     ],
+     "a": 4,
+     "e": "Collingwood 'Sanatın İlkeleri'nde sanatı duygunun ifadesi olarak tanımlar ve önceden belirlenmiş amaca yönelik üretim olan zanaattan ayırır. Tolstoy ise duygunun izleyiciye bulaştırılmasını ölçüt alır.",
+     "l": 3
+    },
+    {
+     "q": "19. yüzyılda bazı yazar ve sanatçıların savunduğu 'sanat için sanat' (l'art pour l'art) anlayışı aşağıdakilerden hangisini öne sürer?",
+     "o": [
+      "Sanat yalnızca toplumsal sorunları çözmek ve halkı ahlaki açıdan eğitmek için yapılmalıdır.",
+      "Sanatın değeri ahlaki, siyasal ya da toplumsal bir yarara değil, kendi estetik niteliğine bağlıdır.",
+      "Sanat yapıtının değeri piyasadaki satış fiyatıyla ölçülür.",
+      "Sanat, devletin ideolojisini halka aktarmanın aracıdır.",
+      "Sanatçı yalnız dinî konuları işlediğinde gerçek sanat yapar."
+     ],
+     "a": 1,
+     "e": "'Sanat için sanat' sanatın özerkliğini savunur ve onu araçsalcı (yararcı) yaklaşımlara karşı konumlandırır. Toplumsal yarar ölçütü ise araçsalcı kurama özgüdür.",
+     "l": 1
+    },
+    {
+     "q": "Bir eleştirmen bir ressamın yapıtlarını, ressamın çocukluğundaki kayıplar, bastırılmış arzuları ve bilinçdışı korkuları üzerinden yorumluyor. Bu eleştiri yaklaşımı hangisidir?",
+     "o": [
+      "Biçimci eleştiri",
+      "Feminist eleştiri",
+      "Psikanalitik eleştiri",
+      "İkonografik çözümleme",
+      "Kurumsal kuram (sanat dünyası)"
+     ],
+     "a": 2,
+     "e": "Psikanalitik eleştiri Freud ve ardılların kavramlarıyla yapıtı sanatçının bilinçdışının ifadesi olarak okur. Biçimci eleştiri ise yalnız yapıtın biçimsel öğelerine odaklanır.",
+     "l": 1
+    },
+    {
+     "q": "Bir eleştirmen bir reklam fotoğrafını incelerken 'Görüntüdeki domates, biber ve makarna öncelikle birer yiyecektir; ancak birlikte ve kırmızı-yeşil-beyaz renkleriyle 'İtalyanlık' çağrışımı yaratırlar.' diyor. Eleştirmenin kullandığı düz anlam – yan anlam ayrımı hangi yaklaşıma özgüdür?",
+     "o": [
+      "Feldman'ın betimleme aşaması",
+      "Göstergebilimsel (semiyotik) çözümleme",
+      "Biçimci anlamlı biçim yaklaşımı",
+      "Kurumsal sanat kuramı",
+      "Taklit (mimesis) kuramı"
+     ],
+     "a": 1,
+     "e": "Göstergebilim (ör. Roland Barthes) görüntüdeki göstergelerin düz anlamını (denotasyon) ve kültürel çağrışımlarını (konotasyon) çözümler. Feldman'ın betimleme aşaması ise yorum yapmadan görüleni sıralar.",
+     "l": 3
+    },
+    {
+     "q": "'Bir metnin anlamı yazarının niyetiyle sınırlı değildir; anlam okurun okuma sürecinde oluşur.' görüşünü 'Yazarın Ölümü' adlı denemesiyle öne çıkaran düşünür kimdir?",
+     "o": [
+      "Erwin Panofsky",
+      "Clive Bell",
+      "Roland Barthes",
+      "Benedetto Croce",
+      "Edmund Feldman (eleştiri modeli)"
+     ],
+     "a": 2,
+     "e": "Barthes, yorumun merkezini yazardan okura kaydırmıştır; bu yaklaşım görsel sanatlarda da izleyicinin anlam kurmadaki rolünü vurgular. Croce ise asıl yapıtın sanatçının zihnindeki sezgi olduğunu savunur.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci şöyle diyor: 'Bu tablo bana hiçbir şey ifade etmiyor, demek ki kötü bir tablo.' Öğretmen bu yargının estetik açıdan sorunlu olduğunu söylüyor. Öğretmenin itirazı en çok hangi ayrıma dayanır?",
+     "o": [
+      "Tempera ile yağlıboya arasındaki teknik ayrım",
+      "Yüksek baskı ile çukur baskı arasındaki ayrım",
+      "Analitik ile sentetik kübizm arasındaki ayrım",
+      "Kişisel beğeni ile gerekçelendirilmiş estetik değerlendirme arasındaki ayrım",
+      "Akıcılık ile esneklik arasındaki Guilford'a dayalı yaratıcılık ayrımı"
+     ],
+     "a": 3,
+     "e": "Bir yapıtı sevmemek kişisel bir tepkidir; onu değerlendirmek ise ölçütlere ve gerekçelere dayanır. Öğrenci 'bana göre' yargısını yapıtın genel değeri hakkında bir hükme dönüştürmektedir.",
+     "l": 1
+    },
+    {
+     "q": "I. Platon sanatı taklidin taklidi sayarak hakikatten uzak görür.\nII. Aristoteles taklidi insan doğasına uygun bir öğrenme yolu olarak değerlendirir.\nIII. Croce'ye göre sanat yapıtının asıl varlığı fiziksel nesnede değil, sezgi-ifadede bulunur.\nIV. Clive Bell'e göre resmin değeri anlattığı tarihsel olayın önemine bağlıdır.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "I ve IV",
+      "II ve IV",
+      "Yalnız III",
+      "I, II, III ve IV",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Bell'e göre değer konudan değil 'anlamlı biçim'den gelir; IV bu yüzden yanlıştır. Diğer üç ifade düşünürlerin görüşlerini doğru yansıtır.",
+     "l": 2
+    },
+    {
+     "q": "Edmund Burke'ün güzel ile yüceyi karşılaştırmasına göre aşağıdaki nitelik gruplarından hangisi 'yüce' ile ilişkilidir?",
+     "o": [
+      "Büyüklük, karanlık, belirsizlik ve korkuya yakın bir hayret",
+      "Küçüklük, düzgünlük, narinlik ve tatlı bir hoşlanma",
+      "Oran, simetri, parlaklık ve bütünlük",
+      "Yararlılık, işlevsellik ve kullanım kolaylığı",
+      "Düzen, ölçülülük ve gündelik alışkanlık duygusu"
+     ],
+     "a": 0,
+     "e": "Burke'e göre güzel küçük, düzgün, yumuşak ve narindir; sevgiye benzer bir haz verir. Yüce ise büyüklük, güç, karanlık ve belirsizlikle bağlantılıdır ve korkuya yakın bir hayret uyandırır.",
+     "l": 2
+    },
+    {
+     "q": "Sınıfta iki öğrenci tartışıyor. Ece: 'Bir yapıtı yargılamak için sanatçının ne demek istediğini bilmeliyiz.' Kerem: 'Hayır, sanatçının niyeti yapıtta görünmüyorsa önemsizdir; yalnız yapıtın kendisine bakmalıyız.' Kerem'in tutumu hangi yaklaşıma daha yakındır?",
+     "o": [
+      "Yapıtı sanatçının yaşam öyküsüyle açıklayan biyografik yaklaşım",
+      "Yapıtın kendi biçimsel niteliklerine odaklanan biçimci yaklaşım",
+      "Yapıtı toplumsal sınıf ilişkileriyle açıklayan Marksist yaklaşım",
+      "Yapıtı yalnız piyasa değeriyle ölçen ekonomik yaklaşım",
+      "Yapıtı kurumların onayına bağlayan kurumsal yaklaşım"
+     ],
+     "a": 1,
+     "e": "Kerem, sanatçı niyetini dışarıda bırakıp yalnız yapıtta görüleni ölçüt alıyor; bu biçimci (yapıt merkezli) eleştiriye yakındır. Ece'nin tutumu ise niyetçi ve biyografik okumalara yakındır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sanat felsefesi dersinde öğretmen, Rönesans'tan önce 'sanat' sözcüğünün (Yunanca tekhne, Latince ars) bugünkünden farklı bir anlam taşıdığını söylüyor. Bu farkı en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Sözcük, marangozluktan hekimliğe kadar kurallı her türlü ustalık ve beceriyi kapsıyordu.",
+      "Sözcük yalnız yağlıboya resmi anlatmak için kullanılıyordu.",
+      "Sözcük yalnız tanrıların yaptığı işler için kullanılıyor, insan işlerine uygulanmıyordu.",
+      "Sözcük yalnız müzik ve şiiri anlatıyor, görsel sanatları kapsamıyordu.",
+      "Sözcük yalnız müzelerde ve saray koleksiyonlarında sergilenen değerli nesneler için kullanılıyordu."
+     ],
+     "a": 0,
+     "e": "Antik ve Orta Çağ'da tekhne/ars, kurallara dayalı her üretim becerisini anlatıyordu. 'Güzel sanatlar' kavramının ayrı bir grup olarak belirginleşmesi daha sonraki yüzyıllarda gerçekleşmiştir.",
+     "l": 3
+    },
+    {
+     "q": "Bir çağdaş sanat sergisinde izleyiciler, sanatçının yalnız yazılı talimatlarından oluşan bir yapıtla karşılaşıyor; talimatları başka kişiler uygulayarak duvar çizimini gerçekleştiriyor. Bu yapıt sanatın hangi yönünü öne çıkarır?",
+     "o": [
+      "Sanatçının el becerisinin yapıtın tek değer ölçütü olduğunu",
+      "Yapıtın biricikliğinin ve dokunulmazlığının her şeyden önce geldiğini",
+      "Fikrin, sanatçının elinden çıkan fiziksel nesneden daha önemli olduğunu",
+      "Resmin mutlaka geleneksel yağlıboyayla ve tuval üzerine, sanatçının kendi eliyle yapılması gerektiğini",
+      "Sanatın yalnız doğayı en ayrıntılı biçimde taklit etmesi gerektiğini"
+     ],
+     "a": 2,
+     "e": "Kavramsal sanatta düşünce yapıtın özüdür; uygulama başkalarınca yapılabilir. Bu yaklaşım el becerisi ve biricik nesne ölçütlerini sorgular.",
+     "l": 2
+    },
+    {
+     "q": "Sanat felsefesi dersinde öğretmen 'Yapıtı yorumlarken izleyicinin onu kendi kültürel bilgi birikimi ve yaşantısıyla yeniden anlamlandırması kaçınılmazdır; anlam, yapıt ile izleyici arasındaki karşılaşmada ortaya çıkar.' diyor. Bu görüşle en uyumlu öğrenci davranışı hangisidir?",
+     "o": [
+      "Resmin tek doğru anlamını öğretmenden öğrenip ezberlemek",
+      "Sanatçının adını öğrenince yorum yapmayı gereksiz görmek",
+      "Resmin yalnız boyutlarını ve tarihini not etmekle yetinmek",
+      "Aynı resim için sınıftaki farklı yorumları gerekçeleriyle dinleyip karşılaştırmak",
+      "Yorum yapmadan önce resmin satış fiyatını araştırmak"
+     ],
+     "a": 3,
+     "e": "Görüş, anlamın izleyiciyle birlikte kurulduğunu söyler; bu nedenle farklı yorumların gerekçeleriyle tartışılması bu anlayışla en uyumlu davranıştır. Tek doğru anlam aramak bu yaklaşıma aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci Feldman modelini kullanarak bir resim hakkında şunları söylüyor: 'Bu resim, kentte yalnızlığı etkileyici biçimde anlatıyor; renk ve kompozisyon bu anlatımı güçlü biçimde destekliyor, bu yüzden başarılı bir yapıt.' Öğrencinin bu son cümlesi Feldman modelinin hangi aşamasına aittir?",
+     "o": [
+      "Betimleme",
+      "Çözümleme",
+      "Yorumlama",
+      "Ön-ikonografik betimleme",
+      "Yargı (değerlendirme)"
+     ],
+     "a": 4,
+     "e": "Yapıtın başarılı olup olmadığına gerekçeli bir hüküm vermek yargı aşamasıdır. Yalnız ne anlattığını söylemek yorumlama, renk ve kompozisyonun düzenini incelemek ise çözümleme olurdu.",
+     "l": 1
+    },
+    {
+     "q": "Bir heykeltıraş kil modelinden çok sayıda alçı kopya almak için modeli birbirine geçen parçalı bir kalıpla çevreliyor; kalıp parçaları modelden zarar görmeden ayrılabiliyor ve yeniden kullanılabiliyor. Bu kalıp türü hangisidir?",
+     "o": [
+      "Kayıp (tek kullanımlık) kalıp",
+      "Kayıp mum döküm",
+      "Oyma kalıp (linol)",
+      "Parçalı kalıp",
+      "Serigrafi şablonu"
+     ],
+     "a": 3,
+     "e": "Parçalı kalıp birden çok parçadan oluşur ve sökülerek yeniden kullanılabilir; çoğaltmaya uygundur. Kayıp kalıp ise döküm alındıktan sonra kırılarak yok edildiği için tek kullanımlıktır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki malzeme-teknik eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Enkostik – sıcak balmumu",
+      "Tempera – yumurta sarısı",
+      "Litografi – metal levhanın asitle oyulması",
+      "Serigrafi – ipek ya da sentetik elek",
+      "Buon fresco – yaş kireç sıva"
+     ],
+     "a": 2,
+     "e": "Litografi düz baskıdır; kireçtaşı ya da özel levha üzerinde yağ-su itişmesine dayanır. Metalin asitle oyulması ofort (asitle oyma) tekniğine aittir.",
+     "l": 1
+    },
+    {
+     "q": "Suluboya dersinde öğrenci Kaan, fırçasını neredeyse kurutup çok az boyayla pürüzlü kâğıdın üzerinden hızla geçiriyor; boya yalnız kâğıdın çıkıntılarına tutunarak kesik kesik, dokulu bir iz bırakıyor. Bu teknik hangisidir?",
+     "o": [
+      "Yaş üstüne yaş tekniği",
+      "Kuru fırça tekniği",
+      "Maskeleme sıvısı kullanımı",
+      "Lazür (şeffaf katman)",
+      "Düz renk (eşit ton) sürme tekniği"
+     ],
+     "a": 1,
+     "e": "Kuru fırça az boya ve az suyla çalışır; boya yalnız kâğıt dokusunun çıkıntılarında kalır ve ağaç kabuğu, su parıltısı gibi dokular verir. Yaş üstüne yaşta ise boya ıslak kâğıtta yayılır.",
+     "l": 1
+    },
+    {
+     "q": "Yağlıboya resmini bitiren öğrenci Irmak aynı gün resmin üzerine koruyucu son vernik sürmek istiyor. Öğretmeninin uyarısının gerekçesi hangisidir?",
+     "o": [
+      "Yağlıboya resimlere hiçbir koşulda vernik sürülmez, vernik yalnız suluboyada kullanılır.",
+      "Vernik boyanın rengini değiştirmediği için hiçbir koruma işlevi görmez.",
+      "Vernik ancak resim tuvalden çıkarılıp kâğıda aktarıldığında sürülebilir.",
+      "Son vernik yalnız tuvalin arka yüzüne, nemden korumak için sürülür.",
+      "Son vernik, boya katmanları tamamen kuruduktan sonra sürülmelidir; aksi hâlde yüzey bozulabilir."
+     ],
+     "a": 4,
+     "e": "Yağlıboya oksitlenerek ve uzun sürede kurur; erken sürülen vernik yaş katmanla karışıp yüzeyi bulandırabilir ya da çatlatabilir. Son vernik yüzeyi kir ve nemden korur, renk doygunluğunu da dengeler.",
+     "l": 2
     }
    ]
   },
@@ -7249,6 +9537,578 @@
      ],
      "a": 1,
      "e": "Örtük ya da gizli program, yazılı programda yer almadığı hâlde öğretmen tutumları, okul kültürü ve ödüllendirme biçimleriyle öğrencilere aktarılan değer ve tutumlardır; burada öğrenciler 'risk almamayı' öğrenmiştir. Sıfır program ise programda hiç yer verilmeyen, öğretilmeyen içerikleri anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Yedi yaşındaki Efe, evini çizerken dış duvarları çizmiş ama içerideki odaları, masada yemek yiyen ailesini ve yatağındaki kardeşini de duvarın 'içinden görünecek' biçimde resmetmiştir. Lowenfeld'e göre bu özellik ve ait olduğu dönem hangisidir?",
+     "o": [
+      "Katlama (devrilme) – karalama dönemi",
+      "Röntgen (X-ışını) resmi – şematik dönem",
+      "Örtüşme – gerçekçiliğin başlangıcı",
+      "Görsel tip anlatım – karar dönemi",
+      "Hava perspektifi – sözde gerçekçilik dönemi"
+     ],
+     "a": 1,
+     "e": "Şematik dönemde çocuk dışarıdan görülemeyen ama kendisi için önemli olan iç mekânı da gösterir; buna röntgen resmi denir. Örtüşme ise nesnelerin birbirini kapatmasıdır ve daha sonraki dönemde görülür.",
+     "l": 1
+    },
+    {
+     "q": "Viktor Lowenfeld'in çocuk resminin gelişimini yaratıcı ve zihinsel büyümeyle birlikte ele aldığı, sanat eğitimi alanında çok etkili olan kitabının adı hangisidir?",
+     "o": [
+      "Yaratıcı ve Zihinsel Gelişim (Creative and Mental Growth)",
+      "Sanat Yoluyla Eğitim (Education Through Art)",
+      "Sanat ve Görsel Algı: Yaratıcı Gözün Psikolojisi (Art and Visual Perception)",
+      "Sanat Deneyim Olarak (Art as Experience)",
+      "Renk Sanatı (Itten'in renk kitabı)"
+     ],
+     "a": 0,
+     "e": "Creative and Mental Growth, Lowenfeld'in gelişim evrelerini anlattığı temel eserdir. Sanat Yoluyla Eğitim Herbert Read'in, Sanat ve Görsel Algı Arnheim'ın, Sanat Deneyim Olarak Dewey'nin eseridir.",
+     "l": 2
+    },
+    {
+     "q": "Lowenfeld, sanat eğitiminin çocuğun gelişimine katkısını birkaç boyutta ele alır. Aşağıdakilerden hangisi bu boyutlar arasında yer almaz?",
+     "o": [
+      "Duygusal gelişim",
+      "Algısal gelişim",
+      "Sosyal gelişim",
+      "Estetik ve yaratıcı gelişim",
+      "Ekonomik gelişim"
+     ],
+     "a": 4,
+     "e": "Lowenfeld çocuk resminde zihinsel, duygusal, sosyal, algısal, fiziksel, estetik ve yaratıcı gelişimin izlerini arar. Ekonomik gelişim bu boyutlar arasında yer almaz.",
+     "l": 3
+    },
+    {
+     "q": "Rhoda Kellogg'a göre çocuk resminin gelişim evrelerinin doğru sıralaması aşağıdakilerden hangisidir?",
+     "o": [
+      "Biçim – yerleştirme – resimsel – tasarım",
+      "Resimsel – tasarım – biçim – yerleştirme",
+      "Yerleştirme – biçim – tasarım – resimsel",
+      "Tasarım – yerleştirme – biçim – resimsel",
+      "Yerleştirme – resimsel – biçim – tasarım"
+     ],
+     "a": 2,
+     "e": "Kellogg'a göre çocuk önce karalamalarını kâğıdın belirli yerlerine yerleştirir, sonra kapalı biçimler (diyagramlar) çizer, ardından bunları birleştirerek tasarımlar yapar ve en son tanınabilir resimsel imgelere ulaşır.",
+     "l": 2
+    },
+    {
+     "q": "Kellogg'un çalışmalarında çok farklı ülkelerden çocukların karalamalarında benzer temel biçimlerin ve benzer gelişim sırasının görülmesi hangi sonuca destek olur?",
+     "o": [
+      "Çocuk resmi tamamen yetişkin modellerinin taklidiyle gelişir.",
+      "Karalamalar yalnız sanat eğitimi alan çocuklarda görülür.",
+      "Her kültürde çocuk resmi o kültürün sanat geleneğine göre bambaşka ve birbirine benzemeyen aşamalardan geçer.",
+      "Erken çocukluk resminin gelişiminde kültürden büyük ölçüde bağımsız evrensel örüntüler bulunur.",
+      "Karalama dönemi çocuk okula başladıktan sonra ortaya çıkar."
+     ],
+     "a": 3,
+     "e": "Kellogg binlerce çocuk resmini inceleyerek karalama biçimlerinin ve gelişim sırasının kültürler arasında şaşırtıcı biçimde benzediğini göstermiştir. Bu, öğretimle değil gelişimle ortaya çıkan evrensel örüntülere işaret eder.",
+     "l": 2
+    },
+    {
+     "q": "Dört yaşındaki Ada'nın resimlerinde içi artı işaretiyle bölünmüş daireler, ortak merkezli halkalar ve dairenin çevresine yayılan çizgiler sık görülmektedir. Kellogg'a göre insan figürüne geçişten hemen önce sık görülen bu dengeli, merkezli biçimlere ne ad verilir?",
+     "o": [
+      "Mandala ve güneş biçimleri",
+      "Taban çizgisi ve gök şeridi",
+      "Röntgen ve katlama resmi",
+      "Kontur ve siluet çizimi",
+      "Örtüşme ve kısaltım çizimi"
+     ],
+     "a": 0,
+     "e": "Kellogg'a göre mandala (bölünmüş daire) ve güneş (ışınlı daire) biçimleri çocuğun insan figürünü çizmeye yaklaştığını gösterir; ilk figürler çoğu kez bu ışınlı dairelerden türer.",
+     "l": 2
+    },
+    {
+     "q": "Luquet'nin çocuk resmi evrelerinden 'görsel gerçekçilik' evresinin belirgin özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Çocuğun nesneyi bildiği tüm parçalarıyla, görünmese de çizmesi",
+      "Çocuğun karalamalarına rastlantıyla benzerlik bulup ad vermesi",
+      "Çocuğun nesneyi belirli bir bakış noktasından gerçekte göründüğü gibi çizmeye çalışması",
+      "Çocuğun figürün parçalarını doğru çizip birbirinden kopuk ve dağınık biçimde kâğıda yerleştirmesi",
+      "Çocuğun yalnız duygusal önem taşıyan parçaları büyük çizmesi"
+     ],
+     "a": 2,
+     "e": "Görsel gerçekçilikte çocuk örtüşme, perspektif ve tek bakış açısını kullanarak gördüğünü çizer. Bildiği her şeyi çizmesi ise zihinsel (entelektüel) gerçekçilik evresine aittir.",
+     "l": 1
+    },
+    {
+     "q": "Beş yaşındaki Defne'nin resminde güneşin gözleri ve gülen bir ağzı vardır; bulutlar da kaşlarını çatmıştır. Bu durum Piaget'nin işlem öncesi dönem düşünce özelliklerinden hangisiyle açıklanabilir?",
+     "o": [
+      "Korunum ilkesini kazanma",
+      "Soyut ve varsayımsal düşünme",
+      "Tersine çevrilebilir düşünme",
+      "Cansız varlıklara canlılık yükleme (animizm)",
+      "Sınıflama ve sıralama becerisi (somut işlemler)"
+     ],
+     "a": 3,
+     "e": "İşlem öncesi dönemde çocuk cansız varlıklara duygu ve niyet yükler; resimlerde gülen güneş, ağlayan bulut bu animizmin yansımasıdır. Korunum ve tersine çevirme somut işlemler dönemine aittir.",
+     "l": 2
+    },
+    {
+     "q": "Elliot Eisner'in program planlamasında önerdiği 'ifadeci (dışavurumcu) hedef' ya da 'ifadeci çıktı' kavramının özelliği hangisidir?",
+     "o": [
+      "Öğrencinin ders sonunda gözlenebilir ve ölçülebilir tek bir davranışı önceden belirlenen ölçütlere göre kusursuz biçimde göstermesini istemek",
+      "Önceden kesin bir ürün tanımlamadan, öğrencinin keşfedip kişisel sonuçlara ulaşabileceği açık uçlu bir karşılaşma belirlemek",
+      "Tüm öğrencilerin aynı ürünü aynı tekniği izleyerek eşit sürede üretmesini zorunlu kılmak",
+      "Yalnız sanat tarihi bilgisini çoktan seçmeli testle ölçmeyi hedef olarak belirlemek",
+      "Programın öğretmeyerek dışarıda bıraktığı içerikleri listeleyip planlamak"
+     ],
+     "a": 1,
+     "e": "Eisner, davranışsal hedeflerin sanatta yetersiz kalabileceğini, açık uçlu etkinliklerde beklenmedik ve kişisel öğrenmelerin değerli olduğunu savunur. Programın öğretmediği içerik ise 'sıfır program'dır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen 'Yaratıcı kendini ifade' yaklaşımını benimseyen meslektaşıyla DBAE'yi benimseyen meslektaşını karşılaştırıyor. Aşağıdaki ifadelerden hangisi bu iki yaklaşım arasındaki farkı doğru gösterir?",
+     "o": [
+      "İlki sanat tarihini ve eleştiriyi merkeze alıp çocuğun serbest anlatımını sınırlar; DBAE ise yalnız çocuğun serbest uygulamasına dayanır ve hiçbir içerik planlamaz.",
+      "İki yaklaşım da yalnız ürünün teknik kusursuzluğunu değerlendirir ve süreç ile ilgilenmez.",
+      "İlki yalnız lise düzeyinde, DBAE ise yalnız okul öncesinde uygulanabilen bir yaklaşımdır.",
+      "İki yaklaşım da kalıp resim ve boyama kitaplarını temel öğretim aracı olarak önerir.",
+      "İlki çocuğun özgür anlatımını önceler ve öğretmeni kolaylaştırıcı görür; DBAE sanatı tarih, eleştiri ve estetikle birlikte planlı bir içerik olarak öğretir."
+     ],
+     "a": 4,
+     "e": "Yaratıcı kendini ifade yaklaşımı (Lowenfeld, Cizek çizgisi) çocuğun doğal yaratıcılığına müdahaleyi en aza indirir. DBAE ise buna tepki olarak sanatı dört disiplinle sistemli biçimde öğretmeyi önerir.",
+     "l": 3
+    },
+    {
+     "q": "Görsel sanatlar öğretmeni Leyla Hanım, öğrencilerinden bir ünlü tablodaki figürü alıp güncel bir reklam görüntüsüyle yan yana koyarak yeni bir anlam üretmelerini istiyor. Olivia Gude'nin postmodern sanat eğitimi ilkelerinden hangileri bu etkinlikte öne çıkar?",
+     "o": [
+      "Taban çizgisi ve gök şeridi",
+      "Kör kontur ve jest çizimi",
+      "Simetrik denge ve düzenli ritim",
+      "Alıntılama (apropriasyon) ve yan yana koyma",
+      "Akıcılık, esneklik ve özgünlük (Guilford'ın boyutları)"
+     ],
+     "a": 3,
+     "e": "Gude'nin ilkeleri arasında var olan imgeleri alıntılama, beklenmedik imgeleri yan yana koyma, katmanlama ve yeniden bağlamlama yer alır. Etkinlik bu ilkelerle çağdaş sanatın yöntemlerini sınıfa taşır.",
+     "l": 3
+    },
+    {
+     "q": "Bir ortaokulda sanat sınıfı resim, kil, baskı, kolaj ve dijital tasarım köşelerine ayrılmış; öğrenciler çalışacakları konu ve malzemeyi kendileri seçiyor, öğretmen kısa tanıtımlar yapıp bireysel rehberlik ediyor. 'Öğrenci sanatçıdır' anlayışına dayanan bu yaklaşım hangisidir?",
+     "o": [
+      "Seçim temelli sanat eğitimi (Teaching for Artistic Behavior – TAB)",
+      "Disipline Dayalı Sanat Eğitimi (DBAE)",
+      "Gösterip yaptırmaya dayalı kopya öğretimi",
+      "Kalıp resim ve boyama kitabı yaklaşımı",
+      "Ezbere dayalı, kronolojik sanat tarihi öğretimi ve yazılı sınavlar"
+     ],
+     "a": 0,
+     "e": "TAB yaklaşımında sınıf bir stüdyo gibi düzenlenir; öğrenciler fikirlerini, malzemelerini ve yöntemlerini seçerek sanatçı davranışları geliştirir. DBAE ise dört disiplini bütünleştiren planlı bir içerik yaklaşımıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, öğrencisinin çalışma sırasında aynı kompozisyon için beş farklı eskiz yaptığını, beğenmediği bölümleri yeniden denediğini ve zorlandığı hâlde vazgeçmediğini gözlemliyor. Hetland ve arkadaşlarının 'stüdyo düşünme alışkanlıkları' bakımından bu davranış en çok hangisiyle ilgilidir?",
+     "o": [
+      "Sanat dünyasını anlama",
+      "Uğraşma ve sebat etme (engage & persist)",
+      "Gözlem yapma",
+      "İfade etme",
+      "Zanaat geliştirme (teknik ve malzeme bilgisi)"
+     ],
+     "a": 1,
+     "e": "Stüdyo düşünme alışkanlıkları arasında yer alan uğraşma ve sebat etme, öğrencinin bir sorunla uzun süre ilgilenip zorluğa rağmen sürdürmesidir. Gözlem ise dikkatle bakıp görme becerisidir.",
+     "l": 3
+    },
+    {
+     "q": "2018 Görsel Sanatlar dersi öğretim programının öğrenme alanları düşünüldüğünde 'Öğrenci, bir sanat eserinin neden değerli olduğuna ilişkin gerekçeli görüş bildirir.' kazanımı hangi öğrenme alanına girer?",
+     "o": [
+      "Görsel İletişim ve Biçimlendirme",
+      "Kültürel Miras",
+      "Sanat Eleştirisi ve Estetik",
+      "Müze Eğitimi",
+      "Sanat Tarihi ve Arkeoloji"
+     ],
+     "a": 2,
+     "e": "Yapıtın değeri hakkında gerekçeli yargıya varmak eleştiri ve estetik alanının konusudur. Görsel İletişim ve Biçimlendirme uygulama ve tasarım becerilerini, Kültürel Miras ise kültürel ürünlerin tanınmasını kapsar.",
+     "l": 1
+    },
+    {
+     "q": "'Öğrenci, yaşadığı yerdeki tarihî yapıların süsleme özelliklerini inceleyerek koruma bilinci geliştirir.' kazanımı Görsel Sanatlar programının hangi öğrenme alanıyla en çok ilişkilidir?",
+     "o": [
+      "Görsel İletişim ve Biçimlendirme",
+      "Sanat Eleştirisi ve Estetik",
+      "Dijital Tasarım",
+      "Bilim ve Teknoloji",
+      "Kültürel Miras"
+     ],
+     "a": 4,
+     "e": "Tarihî yapıların, geleneksel sanatların ve kültürel ürünlerin tanınması ve korunması Kültürel Miras öğrenme alanının konusudur.",
+     "l": 1
+    },
+    {
+     "q": "Görsel sanatlar öğretmeni Murat Bey'in planladığı 'Öğrenci, iki boyutlu çalışmasında derinlik oluşturmak için örtüşme ve boyut farkını kullanır.' kazanımı hangi öğrenme alanına aittir?",
+     "o": [
+      "Kültürel Miras",
+      "Görsel İletişim ve Biçimlendirme",
+      "Sanat Eleştirisi ve Estetik",
+      "Müzik ve Ritim",
+      "Sanat Tarihi ve Müze Eğitimi Alanı"
+     ],
+     "a": 1,
+     "e": "Sanatın elemanlarını ve tasarım ilkelerini kullanarak ürün oluşturma Görsel İletişim ve Biçimlendirme öğrenme alanında yer alır.",
+     "l": 1
+    },
+    {
+     "q": "Seramik atölyesinde çalışan öğretmen Ayla Hanım, dersten sonra masalardaki kurumuş kil artıklarını kuru fırçayla süpürmek yerine nemli bezle silmeyi kural hâline getirmiştir. Bu kuralın temel gerekçesi nedir?",
+     "o": [
+      "Kil artıklarının masada daha hızlı kurumasını sağlamak",
+      "Masaların parlak görünmesini sağlayıp öğrencileri motive etmek",
+      "Kilin yeniden kullanılmasını tamamen engellemek",
+      "Atölyede sır ve boya kullanımını gereksiz kılmak",
+      "Kuru kil tozunun havaya karışıp solunmasını önlemek"
+     ],
+     "a": 4,
+     "e": "Kuru kil tozu ince silika parçacıkları içerir ve solunduğunda zararlı olabilir; bu nedenle atölyede ıslak temizlik yöntemleri önerilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, ilkokul öğrencileri için sınıfa alacağı boya ve malzemeleri seçerken aşağıdakilerden hangisine öncelik vermelidir?",
+     "o": [
+      "Yalnız profesyonel sanatçıların kullandığı en pahalı ve en yoğun pigmentli boyalar",
+      "Çözücüyle temizlenmesi gereken, güçlü kokulu ve hızlı kuruyan sprey boyalar",
+      "Çocuklar için uygunluğu belirtilmiş, zehirli madde içermeyen ve kolay temizlenebilen malzemeler",
+      "Kurşun ve kadmiyum gibi ağır metaller içerse bile en parlak ve en doygun renkli boyalar",
+      "Yalnız tek bir rengin farklı tonlarından oluşan sınırlı bir boya seti"
+     ],
+     "a": 2,
+     "e": "Küçük yaş grubunda güvenlik önceliklidir; ağız-el teması sık olduğu için toksik olmayan, suyla temizlenebilen malzemeler seçilmelidir. Güçlü çözücüler ve ağır metalli pigmentler bu yaş için uygun değildir.",
+     "l": 1
+    },
+    {
+     "q": "Görsel sanatlar öğretmeni Selim Bey, kısıtlı bütçesi nedeniyle öğrencilerden evlerindeki karton kutu, şişe kapağı, kumaş parçası gibi atık malzemeleri getirmelerini ve bunlarla heykel yapmalarını istiyor. Bu uygulamanın öğrencilere sağlayabileceği en önemli ek kazanım hangisidir?",
+     "o": [
+      "Pahalı malzemeleri kullanma alışkanlığı ve tüketimi artırma",
+      "Tek bir tekniğin kusursuz biçimde ezberlenmesi ve tekrar edilmesi",
+      "Yalnız iki boyutlu çalışmalarda ustalaşma ve heykelden uzaklaşma",
+      "Malzemeyi yeniden değerlendirme yoluyla çevre bilinci ve yaratıcı problem çözme",
+      "Kopya çizimle teknik becerinin hızlıca geliştirilmesi"
+     ],
+     "a": 3,
+     "e": "Atık malzemelerle çalışmak hem sürdürülebilirlik bilinci kazandırır hem de sıradan nesnelere yeni işlevler yükleyerek yaratıcı düşünmeyi destekler; çağdaş sanattaki asamblaj uygulamalarıyla da ilişkilidir.",
+     "l": 1
+    },
+    {
+     "q": "Dönem sonunda öğretmen, her öğrenciden sergide yer alacak çalışmasının yanına 'Ne yapmak istedim, hangi malzemeyi neden seçtim, çalışmam neyi anlatıyor?' sorularını yanıtlayan kısa bir metin yazmasını istiyor. Bu metne ne ad verilir?",
+     "o": [
+      "Sanatçı beyanı (sanatçı açıklaması)",
+      "Kontrol listesi",
+      "Anekdot kaydı",
+      "Analitik rubrik",
+      "Tanılayıcı test (dönem başı ön test)"
+     ],
+     "a": 0,
+     "e": "Sanatçı beyanı, üreticinin amacını, sürecini ve yapıtın anlamını kendi sözcükleriyle açıkladığı metindir; öğrencinin düşüncesini görünür kılar ve yansıtıcı düşünmeyi destekler.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen dönem sonu sergisini kendisi düzenlemek yerine bir öğrenci grubuna seçki yapma, yapıtları gruplama, etiket ve tanıtım metni yazma görevlerini veriyor. Bu uygulama öğrencilere öncelikle hangi deneyimi kazandırır?",
+     "o": [
+      "Kil heykelde fitil yöntemini uygulama ve sırlama deneyimi",
+      "Ölçme sonuçlarını not ortalamasına dönüştürme deneyimi",
+      "Yalnız kendi yapıtını sergileyip başkalarınınkini dışarıda bırakma",
+      "Küratörlük ve sergileme sürecini deneyimleyerek sanat dünyasının işleyişini anlama",
+      "Sergileme işini tümüyle okul yönetimine bırakma alışkanlığı"
+     ],
+     "a": 3,
+     "e": "Öğrencilerin sergi kurgulaması seçme, gerekçelendirme, izleyiciyle iletişim ve sanat kurumlarının işleyişi hakkında deneyim kazandırır; bu, 'sanat dünyasını anlama' becerisiyle de ilişkilidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir müze eğitimcisi, 45 dakikalık okul ziyaretinde öğrencileri bütün salonlardan hızla geçirmek yerine yalnız üç yapıtın önünde uzun süre durup tartışma yapmayı planlıyor. Bu tercihin gerekçesi en doğru hangisidir?",
+     "o": [
+      "Müzelerin okul gruplarına yalnız üç salonu açma zorunluluğu",
+      "Az sayıda yapıtı derinlemesine incelemenin, çok sayıda yapıtı yüzeysel görmekten daha kalıcı öğrenme sağlaması",
+      "Öğrencilerin sanat yapıtlarına bakmaktan çabuk sıkıldığı varsayımı",
+      "Rehberin diğer salonlardaki yapıtlar hakkında bilgisinin olmaması",
+      "Müze gezisinin yalnızca bir eğlence etkinliği sayılması ve hiçbir öğrenme amacı taşımaması gerektiği"
+     ],
+     "a": 1,
+     "e": "Müze eğitiminde nicelikten çok nitelik önemlidir; seçilmiş birkaç yapıt üzerinde gözlem, tartışma ve yorumla kurulan etkin öğrenme daha kalıcıdır.",
+     "l": 2
+    },
+    {
+     "q": "George Hein'in 'yapılandırmacı müze' anlayışına göre müze eğitiminde aşağıdakilerden hangisi önceliklidir?",
+     "o": [
+      "Ziyaretçinin kendi deneyim ve bilgisiyle bağ kurarak kişisel anlam oluşturmasına olanak tanımak",
+      "Ziyaretçiye uzmanların belirlediği tek doğru yorumu eksiksiz aktarmak",
+      "Yapıtların yalnız kronolojik bilgilerini etiketlerde ezberletmek",
+      "Ziyaretçinin yapıtlarla etkileşimini en aza indirip yalnız izlemesini sağlamak",
+      "Müze koleksiyonunu yalnız uzman araştırmacılara açık tutmak"
+     ],
+     "a": 0,
+     "e": "Yapılandırmacı müze ziyaretçiyi etkin bir anlam kurucu olarak görür; farklı giriş noktaları, etkileşimli etkinlikler ve önceki bilgilerle bağ kurmayı destekler. Tek doğru yorumu aktarmak didaktik müze anlayışına uyar.",
+     "l": 3
+    },
+    {
+     "q": "İşitme yetersizliği olan bir öğrencinin bulunduğu sınıfta öğretmen yeni bir baskı tekniğini anlatacaktır. Bu öğrencinin derse etkin katılımı için en uygun düzenleme hangisidir?",
+     "o": [
+      "Anlatımı yalnız sözlü yapıp öğrencinin arkadaşlarından dinleyerek öğrenmesini beklemek",
+      "Öğrenciyi baskı etkinliğinden muaf tutup başka bir ödev vermek",
+      "Sınıfta müzik açarak öğrencinin dikkatini artırmaya çalışmak",
+      "Öğrenciden yalnız sanat tarihi kitabından okuma yapmasını istemek, onu baskı uygulamasına hiç katmamak ve sonunda ayrı bir sınav yapmak",
+      "Adımları görsel olarak göstermek, yazılı-resimli yönerge kartları kullanmak ve öğrencinin yüzünü görebileceği konumda konuşmak"
+     ],
+     "a": 4,
+     "e": "İşitme yetersizliğinde görsel kanallar öne çıkarılmalıdır: gösterip yaptırma, görsel yönergeler ve dudak okumayı kolaylaştıran konumlanma katılımı destekler. Öğrenciyi etkinlikten ayırmak kaynaştırma ilkesine aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "İnce motor becerilerinde güçlük yaşayan bir öğrenci fırça ve kalemi tutmakta zorlanmakta, kâğıdı da masada sabit tutamamaktadır. Öğretmenin yapacağı en uygun uyarlama hangisidir?",
+     "o": [
+      "Öğrenciden diğerleri kadar ince ve ayrıntılı çizim yapmasını ısrarla istemek",
+      "Öğrenciyi uygulamalı etkinliklerden tamamen çıkarmak",
+      "Kalın saplı fırça ve kalemler sağlamak, kâğıdı masaya bantla sabitlemek",
+      "Öğrencinin yerine çizimi öğretmenin kendisinin yapması",
+      "Öğrenciye yalnız kalıp resim boyatıp sınırlı tutmak"
+     ],
+     "a": 2,
+     "e": "Araç ve ortam uyarlamaları (kalın sap, sabitlenmiş kâğıt, büyük yüzey) öğrencinin bağımsız üretimini destekler. Öğrencinin yerine yapmak ya da onu dışlamak öğrenmeyi engeller.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 'Van Gogh' ünitesinde iki farklı etkinlik düşünüyor: Birincisinde öğrenciler 'Yıldızlı Gece'yi mümkün olduğunca birebir kopyalayacak; ikincisinde Van Gogh'un fırça vuruşlarını ve renk anlayışını inceleyip kendi mahallelerinin gece manzarasını yapacaklar. İkinci etkinliğin üstünlüğü hangisidir?",
+     "o": [
+      "Sanatçının yöntemini anlayıp kişisel bir konuya uygulayarak özgün üretimi desteklemesi",
+      "Öğrencilerin teknik hatalarını tamamen ortadan kaldırması",
+      "Bütün öğrencilerin birbirinin aynısı ürünler ortaya koymasını sağlaması",
+      "Sanat tarihi bilgisini gereksiz kılması ve yalnız uygulamaya yönelmesi",
+      "Değerlendirmede rubrik kullanılmasını gereksiz hâle getirmesi"
+     ],
+     "a": 0,
+     "e": "Esinlenme temelli etkinlik, sanatçının dilini anlamayı kişisel anlatımla birleştirir; birebir kopya ise teknik gözlem sağlasa da özgün düşünmeyi sınırlar.",
+     "l": 2
+    },
+    {
+     "q": "Görsel sanatlar ve matematik öğretmenleri birlikte, M. C. Escher'in birbirine boşluksuz geçen kuş ve balık figürlerinden yola çıkarak öğrencilere bir şeklin kaydırma ve döndürme ile yüzeyi kaplamasını öğretiyor. Etkinliğin dayandığı kavram hangisidir?",
+     "o": [
+      "Hava perspektifi",
+      "Sfumato",
+      "Mozaikleme (döşeme, tesselasyon)",
+      "Kayıp mum döküm",
+      "Ardıl imge (tamamlayıcı renk yanılsaması)"
+     ],
+     "a": 2,
+     "e": "Tesselasyon, biçimlerin boşluk ve üst üste binme olmadan yüzeyi kaplamasıdır; Escher bu ilkeyi figürlü desenlerle kullanmıştır. Etkinlik sanat ile matematiği (simetri, dönüşümler) bütünleştirir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci, görsel sanatlar ödevi için bir yapay zekâ uygulamasıyla ürettiği görseli kendi elinden çıkmış bir çizim gibi teslim etmiştir. Öğretmenin bu duruma yaklaşımında en uygun ilke hangisidir?",
+     "o": [
+      "Dijital araçların sanat eğitiminde hiçbir koşulda kullanılamayacağını ilan etmek",
+      "Ürün güzel olduğu için kaynağını sormadan en yüksek notu vermek",
+      "Öğrenciyi sınıf önünde teşhir ederek diğerlerine örnek göstermek",
+      "Kullanılan aracın açıkça belirtilmesini ve sürecin (eskiz, deneme, düzenleme) belgelenmesini istemek",
+      "Bundan sonra yalnız kalıp resim boyatarak ve dijital araçları yasaklayarak benzer durumları tümüyle önlemek"
+     ],
+     "a": 3,
+     "e": "Dijital ve yapay zekâ araçları öğrenme sürecinde kullanılabilir; ancak akademik dürüstlük gereği aracın belirtilmesi ve öğrencinin kendi katkısını gösteren süreç belgeleri istenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Görsel sanatlar öğretmeni Kerem Bey, öğrencilerden aynı saksı bitkisini önce bakmadan hafızadan, ardından gözlemleyerek çizmelerini istiyor; sonra iki çizimi karşılaştırtıyor. Bu etkinliğin temel amacı nedir?",
+     "o": [
+      "Hafızadan çizimin her zaman daha başarılı olduğunu kanıtlamak",
+      "Öğrencilerin bildiğini sandığı şema ile gerçekte gördüğü arasındaki farkı fark etmesini sağlamak",
+      "Öğrencileri yalnız tek bir çizim türüne yönlendirmek",
+      "Çizimleri karşılaştırarak öğrencileri birbirleriyle yarıştırmak",
+      "Bitkilerin biyolojik sınıflandırmasını öğretmek"
+     ],
+     "a": 1,
+     "e": "Hafızadan çizim çoğu kez basmakalıp şemalar üretir; gözlem çizimi ise biçim, oran ve ayrıntıya dikkati artırır. Karşılaştırma, öğrencinin algısının farkına varmasını sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Lowenfeld'in görüşlerine dayanan bir öğretmen, okuldaki resim yarışmalarında çocukların resimlerinin sıralanıp ödüllendirilmesine karşı çıkıyor. Bu tutumun gerekçesi en doğru hangisidir?",
+     "o": [
+      "Çocuk resimlerinin hiçbir estetik değer taşımadığı, yalnız yetişkin sanatçıların yapıtlarının değerlendirilebileceği düşüncesi",
+      "Yarışmaların yalnız sanat tarihi bilgisini ölçtüğü düşüncesi",
+      "Çocukların yalnız grup hâlinde resim yapabileceği düşüncesi",
+      "Ödüllerin çocukların teknik becerisini her zaman artırdığı düşüncesi",
+      "Yarışma ve kıyaslamanın çocuğun kendine güvenini ve özgün anlatımını zedeleyebileceği düşüncesi"
+     ],
+     "a": 4,
+     "e": "Lowenfeld, çocuk resmini gelişimin bir ifadesi olarak görür; dış ölçütlerle kıyaslama ve sıralama çocuğun kendini ifade etme isteğini ve özgüvenini sarsabilir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, okul bahçesindeki ağaçların mevsimlik değişimini fotoğraflatıyor, öğrencilerden yaprak ve dallarla doğada geçici yerleştirmeler yaptırıp bunları belgeletiyor. Bu etkinlikler hangi çağdaş sanat eğitimi yönelimiyle en çok ilişkilidir?",
+     "o": [
+      "Disipline dayalı sanat eğitiminin yalnız sanat tarihi boyutu",
+      "Kalıp resimle beceri kazandırma yaklaşımı",
+      "Akademik desen ve canlı model eğitimi",
+      "Ekolojik (çevre temelli) sanat eğitimi",
+      "Yalnız müze ziyaretine dayalı sanat eğitimi"
+     ],
+     "a": 3,
+     "e": "Ekolojik sanat eğitimi, doğayla etkileşimi, çevre duyarlılığını ve yerel ekosistemi sanatsal üretimin merkezine alır; geçici doğa yerleştirmeleri Land Art uygulamalarıyla da bağlantılıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sanat eğitimcisi, kendi sınıf uygulamalarını hem bir sanatçı hem bir öğretmen hem de bir araştırmacı olarak inceliyor; çizimleri, fotoğrafları ve yazılarıyla bu süreci belgeleyip araştırma verisi olarak kullanıyor. Bu yaklaşım hangisidir?",
+     "o": [
+      "Deneysel desen ve kontrol grubu çalışması",
+      "Sanat temelli araştırma (a/r/tografi)",
+      "Yalnız nicel anket araştırması",
+      "Tanılayıcı değerlendirme",
+      "Kesitsel gelişim araştırması (yaş grupları)"
+     ],
+     "a": 1,
+     "e": "A/r/tografi, sanatçı (artist), araştırmacı (researcher) ve öğretmen (teacher) kimliklerini birleştiren, sanatsal üretimi bilgi üretme yolu olarak kullanan nitel bir araştırma yaklaşımıdır.",
+     "l": 3
+    },
+    {
+     "q": "Ergenlik çağındaki öğrencilerinin 'Ben resim yapamam' diyerek etkinliklere katılmadığını gören bir öğretmen için aşağıdakilerden hangisi en uygun stratejidir?",
+     "o": [
+      "Fotoğraf, dijital tasarım, kolaj gibi gerçekçi çizim becerisine bağımlı olmayan anlatım yolları sunmak",
+      "Öğrencileri yalnız gerçekçi portre çizimine zorlayarak ısrarla çalıştırmak",
+      "Resim yapamadığını söyleyen öğrencilere düşük not vererek onları daha çok çalışmaya ve gerçekçi çizime yöneltmeye çalışmak",
+      "Etkinlikleri tümüyle kaldırıp yalnız yazılı sınav yapmak",
+      "Öğrencilerin çalışmalarını sınıf önünde karşılaştırıp yarıştırmak"
+     ],
+     "a": 0,
+     "e": "Ergenlikte öğrencinin eleştirel bilinci artar ve gerçekçi çizim başaramayınca geri çekilebilir. Farklı medya ve anlatım yolları, öğrencinin kendini ifade etmesine olanak verirken özgüvenini korur.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerin yaptığı çalışmaları değerlendirirken 'Bu dönem başındaki çalışmana göre renk geçişlerinde çok ilerlemişsin.' diyerek öğrenciyi başkalarıyla değil kendi önceki performansıyla karşılaştırıyor. Bu değerlendirme anlayışı hangisidir?",
+     "o": [
+      "Norm dayanaklı (sınıf ortalamasına ve sıralamaya göre) değerlendirme",
+      "Yalnız ürüne dayalı tek seferlik değerlendirme",
+      "Bireysel gelişimi esas alan (öz-gönderimli) değerlendirme",
+      "Akran değerlendirmesi",
+      "Standart test sonuçlarına dayalı sıralama"
+     ],
+     "a": 2,
+     "e": "Görsel sanatlarda öğrencinin kendi gelişim çizgisini izlemek motivasyonu korur ve süreç odaklıdır. Norm dayanaklı değerlendirme ise öğrenciyi grubun ortalamasına göre konumlandırır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi görsel sanatlar dersinde portfolyo değerlendirmesinin bir sınırlılığı sayılabilir?",
+     "o": [
+      "Öğrencinin gelişimini zaman içinde gösterememesi",
+      "Süreçteki eskiz ve denemeleri hiçbir biçimde içerememesi",
+      "Öğrencinin kendi çalışmasını yansıtmasına olanak vermemesi",
+      "Yalnız çoktan seçmeli soruları içerebilmesi",
+      "Değerlendirmesinin zaman alması ve ölçütler net değilse puanlamanın öznelleşebilmesi"
+     ],
+     "a": 4,
+     "e": "Portfolyo gelişimi ve süreci gösterme, öz değerlendirmeyi destekleme gibi güçlü yönlere sahiptir. Sınırlılığı ise incelemenin zaman alması ve açık ölçütler yoksa güvenirliğin düşebilmesidir.",
+     "l": 3
+    },
+    {
+     "q": "Görsel sanatlar öğretmeni Hande Hanım, 'Portre' ünitesinin sonunda öğrencilerden yalnız bir yüz çizmelerini değil, portrenin kime ait olduğunu, hangi duyguyu yansıttığını ve hangi sanatçılardan esinlendiklerini açıklamalarını istiyor. Bu uygulama DBAE açısından nasıl değerlendirilir?",
+     "o": [
+      "Yalnız uygulamaya dayandığı için DBAE ile tamamen çelişir.",
+      "Yalnız sanat tarihi bilgisini ölçtüğü için DBAE'nin uygulama ve üretim boyutunu tümüyle dışarıda bırakır.",
+      "Kalıp resim yaklaşımına dayandığı için DBAE'nin ilkelerine aykırıdır.",
+      "Üretimi sanat tarihi, eleştiri ve estetik boyutlarıyla bütünleştirdiği için DBAE ile uyumludur.",
+      "Yalnız müze eğitimine yönelik olduğu için DBAE ile ilgisizdir."
+     ],
+     "a": 3,
+     "e": "Öğrenci hem üretmekte hem yapıtını yorumlayıp gerekçelendirmekte hem de sanatçılarla ilişki kurmaktadır; bu dört disiplinin birlikte işlenmesi DBAE'nin temel önerisidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, okulun bulunduğu mahallede yaşayan bir çini ustasını, bir hattatı ve bir grafik tasarımcıyı derslere davet ederek öğrencilerle buluşturuyor. Bu uygulamanın öğrencilere en önemli katkısı hangisidir?",
+     "o": [
+      "Sınıf içi ölçme-değerlendirme etkinliklerinin tümüyle kaldırılması",
+      "Öğrencilerin yalnız tek bir sanat dalına yönlendirilmesi",
+      "Sanatın ve sanat mesleklerinin yaşamın içindeki çeşitliliğini doğrudan tanımaları",
+      "Ders programındaki kazanımların gereksiz hâle gelmesi",
+      "Öğrencilerin ustaların yapıtlarını birebir kopyalamaya zorlanması"
+     ],
+     "a": 2,
+     "e": "Uygulayıcı sanatçılarla buluşmalar sanatın meslek ve yaşam boyutunu görünür kılar, kültürel mirası ve çağdaş üretimi birlikte tanıtır.",
+     "l": 1
+    },
+    {
+     "q": "Görsel sanatlar öğretmeni Esra Hanım, öğrencilerinden sınıfa getirdikleri karton kutuları kullanarak gerçek boyutlu bir 'hayal şehir' maketi kurmalarını istiyor; öğrenciler planlama, görev paylaşımı ve uygulamayı birlikte yürütüyor. Bu etkinlik en çok hangi öğrenme yaklaşımına dayanır?",
+     "o": [
+      "Düz anlatım ve not tutma",
+      "İşbirlikli ve proje tabanlı öğrenme",
+      "Bireysel ezber ve tekrar",
+      "Kopya çizime dayalı beceri öğretimi",
+      "Yalnız sanat tarihi okumasına dayalı öğrenme"
+     ],
+     "a": 1,
+     "e": "Uzun süreli, ortak bir ürüne yönelik ve görev paylaşımına dayanan çalışma işbirlikli öğrenme ile proje tabanlı öğrenmenin özelliklerini taşır.",
+     "l": 1
+    },
+    {
+     "q": "I. Şematik dönemde çocuk aynı nesne için tekrar tekrar kullandığı şemalar geliştirir.\nII. Kellogg'a göre insan figürü karalama gelişiminin ilk aşamasında ortaya çıkar.\nIII. Luquet'ye göre zihinsel gerçekçilikte çocuk nesnenin görünmeyen parçalarını da çizebilir.\nYukarıdaki ifadelerden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III",
+      "I, II ve III",
+      "I ve III"
+     ],
+     "a": 4,
+     "e": "Kellogg'a göre insan figürü karalamaların yerleştirme, biçim ve tasarım evrelerinden sonra, resimsel evrede ortaya çıkar; II yanlıştır. I ve III kuramların temel özelliklerini doğru verir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki kuramcı-kavram eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "Rhoda Kellogg – Görsel ve haptik tip",
+      "Viktor Lowenfeld – Şematik dönem",
+      "Georges-Henri Luquet – Zihinsel gerçekçilik",
+      "Elliot Eisner – Sıfır (boş) program",
+      "Franz Cizek – Çocuk sanatına özgür ifade olarak değer verme"
+     ],
+     "a": 0,
+     "e": "Görsel ve haptik tip ayrımı Lowenfeld'e aittir; Kellogg ise karalama türleri, diyagramlar, mandala ve yerleştirme örüntüleriyle tanınır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sanat öğretmeni şöyle düşünüyor: 'Bir sanat yapıtını öğrencilerime yalnız güzel olduğu için değil, onu üreten toplumu, kimin için ve neden yapıldığını anlamak için de göstermeliyim.' Bu düşünce en çok hangi yaklaşımla uyumludur?",
+     "o": [
+      "Yapıtı yalnız biçimsel öğeleriyle inceleyen saf biçimci yaklaşım",
+      "Çocuğun öğretmenden hiçbir yönlendirme almadan, yalnız kendi iç dünyasından resim yapmasına dayanan yaklaşım",
+      "Yalnız teknik becerinin ölçüldüğü akademik desen yaklaşımı",
+      "Sanatı kültürel ve toplumsal bağlamı içinde ele alan görsel kültür yaklaşımı",
+      "Sanat yapıtının yalnız piyasa değerine odaklanan ekonomik yaklaşım"
+     ],
+     "a": 3,
+     "e": "Görsel kültür eğitimi imgeleri üretildikleri toplumsal, tarihsel ve ekonomik bağlamla birlikte ele alır; kim için, neden ve nasıl üretildiklerini sorgular.",
+     "l": 1
+    },
+    {
+     "q": "Görsel sanatlar öğretmeni Can Bey, öğrencilerinden bir ay boyunca her gün beş dakika çevrelerinden bir nesneyi gözlemleyerek çizdikleri bir defter tutmalarını istiyor. Bu uygulamanın en temel kazanımı hangisidir?",
+     "o": [
+      "Düzenli pratikle gözlem ve çizim becerisinin, görsel dikkatin gelişmesi",
+      "Sanat tarihi dönemlerinin kronolojik olarak ezberlenmesi",
+      "Renk çemberinin yalnız kuramsal olarak öğrenilmesi",
+      "Öğrencilerin sınavda daha yüksek puan almak için yarışması",
+      "Öğrencilerin yalnız hafızadan şema çizmeye alışması"
+     ],
+     "a": 0,
+     "e": "Kısa ama düzenli gözlem çizimi bakma ve görme alışkanlığını, oran ve biçim duyarlılığını geliştirir. Hafızadan şema çizimine alışma ise gözlemin tam tersidir.",
+     "l": 1
+    },
+    {
+     "q": "Project Zero ile bir sınav kuruluşunun birlikte geliştirdiği ARTS PROPEL yaklaşımında sanat öğreniminin birbirine bağlı üç bileşeni hangileridir?",
+     "o": [
+      "Karalama, şema ve gerçekçilik",
+      "Üretim, algılama ve yansıtma (düşünme)",
+      "Betimleme, çözümleme ve yargı",
+      "Akıcılık, esneklik ve özgünlük",
+      "Hazırlık, kuluçka ve aydınlanma evreleri"
+     ],
+     "a": 1,
+     "e": "ARTS PROPEL, öğrencinin sanat üretmesini (production), yapıtları dikkatle algılamasını (perception) ve kendi süreci üzerine düşünmesini (reflection) birlikte ele alır; portfolyo ve proje uygulamalarıyla bilinir.",
+     "l": 3
+    },
+    {
+     "q": "Okul öncesi öğretmeni Nil Hanım, çocuklara örnek bir ürün göstermeden boya, köpük, sünger ve farklı fırçalar veriyor; çocukların malzemeyle oynayıp ne bulduklarını gözlüyor ve sonuçta birbirine benzemeyen ürünler ortaya çıkıyor. Bu yaklaşım hangisidir?",
+     "o": [
+      "Ürün odaklı, tek örneğe göre yaptırılan etkinlik",
+      "Kalıp resim boyatma etkinliği",
+      "Gösterip birebir aynısını yaptırma etkinliği",
+      "Akademik natürmort çizim etkinliği",
+      "Süreç odaklı (süreç sanatı) etkinlik"
+     ],
+     "a": 4,
+     "e": "Süreç sanatında amaç bitmiş ürünün bir örneğe benzemesi değil, keşif, deneme ve duyusal deneyimdir; bu nedenle ürünler birbirinden farklı olur. Ürün odaklı etkinlikte herkes örneğin benzerini yapar.",
      "l": 3
     }
    ]
