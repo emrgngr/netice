@@ -102,8 +102,19 @@ class AppStore extends ChangeNotifier {
   /// Masaüstü sınav listesinin düzeni: 'list' (tarih sırası), 'class' (sınıf sınıf), 'subject' (ders ders).
   String examGrouping = 'list';
 
-  /// Ana sayfadaki "Son sınavlar": 'all' (hepsi tek tek) ya da 'subject' (ders kartları, içine girince şubeler).
+  /// Ana sayfadaki "Son sınavlar": 'all' (hepsi tek tek), 'class' (sınıf kartları, içine girince dersler)
+  /// ya da 'subject' (ders kartları, içine girince şubeler).
   String homeExamView = 'all';
+
+  /// Ana sayfa "Son sınavlar" tercihleri: sıralama, durum, zaman aralığı, gösterilecek sayı.
+  /// Sıralama: newest, oldest, name, class, avgHigh, avgLow, review, progress.
+  String homeExamSort = 'newest';
+  /// Durum: any, results, empty, review, incomplete, complete.
+  String homeExamStatus = 'any';
+  /// Zaman: any, today, week, month, quarter, year.
+  String homeExamPeriod = 'any';
+  /// İlk açılışta gösterilen kart sayısı (0 = hepsi).
+  int homeExamLimit = 12;
 
   /// Uyarı sesi: 'alcalan', 'cift' veya 'tok'.
   String errorMelody = 'alcalan';
@@ -530,6 +541,10 @@ class AppStore extends ChangeNotifier {
         if (bankCompact) 'bankCompact': true,
         if (examGrouping != 'list') 'examGrouping': examGrouping,
         if (homeExamView != 'all') 'homeExamView': homeExamView,
+        if (homeExamSort != 'newest') 'homeExamSort': homeExamSort,
+        if (homeExamStatus != 'any') 'homeExamStatus': homeExamStatus,
+        if (homeExamPeriod != 'any') 'homeExamPeriod': homeExamPeriod,
+        if (homeExamLimit != 12) 'homeExamLimit': homeExamLimit,
         'errorMelody': errorMelody,
         'scanVibrate': scanVibrate,
         'docBadges': docBadges.toJson(),
@@ -637,6 +652,10 @@ class AppStore extends ChangeNotifier {
     bankCompact = j['bankCompact'] as bool? ?? false;
     examGrouping = j['examGrouping'] as String? ?? examGrouping;
     homeExamView = j['homeExamView'] as String? ?? homeExamView;
+    homeExamSort = j['homeExamSort'] as String? ?? homeExamSort;
+    homeExamStatus = j['homeExamStatus'] as String? ?? homeExamStatus;
+    homeExamPeriod = j['homeExamPeriod'] as String? ?? homeExamPeriod;
+    homeExamLimit = (j['homeExamLimit'] as num?)?.toInt() ?? homeExamLimit;
     errorMelody = j['errorMelody'] as String? ?? errorMelody;
     scanVibrate = j['scanVibrate'] as bool? ?? scanVibrate;
     if (j['docBadges'] is Map) docBadges = DocBadgePrefs.fromJson(Map<String, dynamic>.from(j['docBadges'] as Map));
@@ -860,6 +879,15 @@ class AppStore extends ChangeNotifier {
 
   void setHomeExamView(String v) {
     homeExamView = v;
+    _changed();
+  }
+
+  /// Ana sayfa "Son sınavlar" tercihlerinden birini değiştirir (null olanlar aynen kalır).
+  void setHomeExamPrefs({String? sort, String? status, String? period, int? limit}) {
+    if (sort != null) homeExamSort = sort;
+    if (status != null) homeExamStatus = status;
+    if (period != null) homeExamPeriod = period;
+    if (limit != null) homeExamLimit = limit;
     _changed();
   }
 
