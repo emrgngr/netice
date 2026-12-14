@@ -2636,6 +2636,526 @@
      "a": 4,
      "e": "Fonksiyon 100 + 99 + ... + 1 + 0 toplamını hesaplar: n(n + 1)/2 = 100 × 101 / 2 = 5050. 4950, 1'den 99'a kadar olan toplamdır.",
      "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\ns = \"PYTHON\"\nprint(s[::-2])",
+     "o": [
+      "NHY",
+      "PTO",
+      "NOHTYP",
+      "YHN",
+      "OTP"
+     ],
+     "a": 0,
+     "e": "s[::-2] dizgenin sonundan başlayıp ikişer adım geriye gider: indeks 5 (N), 3 (H), 1 (Y). Sonuç NHY olur. PTO ise s[::2] ile elde edilir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\na = [[0] * 2] * 2\na[0][0] = 1\nprint(a)",
+     "o": [
+      "[[1, 0], [1, 0]]",
+      "[[1, 0], [0, 0]]",
+      "[[1, 1], [0, 0]]",
+      "[[1, 0], [1, 0], [0, 0]]",
+      "TypeError hatası"
+     ],
+     "a": 0,
+     "e": "[[0] * 2] * 2 ifadesi aynı iç listeye iki başvuru oluşturur; iç listelerden birini değiştirmek ikisini de değiştirir. Bu nedenle çıktı [[1, 0], [1, 0]] olur. Bağımsız satırlar için [[0] * 2 for _ in range(2)] kullanılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\ndef ekle(x, L=[]):\n    L.append(x)\n    return L\n\nekle(1)\nprint(ekle(2))",
+     "o": [
+      "[2]",
+      "[1]",
+      "[2, 1]",
+      "[1, 2]",
+      "[]"
+     ],
+     "a": 3,
+     "e": "Python'da varsayılan parametre değerleri fonksiyon tanımlanırken bir kez oluşturulur. L listesi çağrılar arasında paylaşıldığından ikinci çağrıda liste [1, 2] olur. Bu nedenle değiştirilebilir nesneler varsayılan değer olarak kullanılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nprint(bool(\"False\"), bool(\"\"), bool(0.0))",
+     "o": [
+      "False False False",
+      "True False False",
+      "False True False",
+      "True True False",
+      "True False True"
+     ],
+     "a": 1,
+     "e": "Boş olmayan her dizge True kabul edilir; \"False\" dizgesi de boş olmadığı için True'dur. Boş dizge ve 0.0 ise False değerlidir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nprint(len({1, 2, 2, 3, 3, 3}))",
+     "o": [
+      "6",
+      "1",
+      "5",
+      "3",
+      "TypeError hatası"
+     ],
+     "a": 3,
+     "e": "Küme (set) yinelenen elemanları tutmaz; {1, 2, 2, 3, 3, 3} kümesi {1, 2, 3} olur ve uzunluğu 3'tür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nx = 5\ndef f():\n    global x\n    x = x * 2\nf()\nf()\nprint(x)",
+     "o": [
+      "5",
+      "20",
+      "10",
+      "25",
+      "40"
+     ],
+     "a": 1,
+     "e": "global anahtar sözcüğü fonksiyon içindeki x'in genel (global) değişken olduğunu belirtir. İlk çağrıda x 10, ikinci çağrıda 20 olur. Çıktı 20'dir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\ndef r(n):\n    if n == 0:\n        return 0\n    return n % 2 + r(n // 2)\n\nprint(r(13))",
+     "o": [
+      "4",
+      "3",
+      "6",
+      "1",
+      "13"
+     ],
+     "a": 1,
+     "e": "Fonksiyon her adımda sayının ikilik tabandaki son bitini (n % 2) ekleyip sayıyı ikiye böler; yani ikilik gösterimdeki 1'leri sayar. 13 = 1101₂ olduğundan sonuç 3'tür.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nfor i in range(1, 6):\n    if i % 4 == 0:\n        print(\"bulundu\", i)\n        break\nelse:\n    print(\"yok\")",
+     "o": [
+      "yok",
+      "bulundu 4\nyok",
+      "bulundu 4\nbulundu 5",
+      "bulundu 4",
+      "Hiçbir şey yazılmaz."
+     ],
+     "a": 3,
+     "e": "Python'da for döngüsünün else bloğu yalnızca döngü break ile kesilmeden tamamlanırsa çalışır. i = 4'te koşul sağlanır, \"bulundu 4\" yazılır ve break ile çıkıldığından else bloğu çalışmaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nprint([[i * j for j in range(3)] for i in range(2)])",
+     "o": [
+      "[[0, 1, 2], [0, 0, 0]]",
+      "[[0, 0], [0, 1], [0, 2]]",
+      "[0, 0, 0, 0, 1, 2]",
+      "[[1, 2, 3], [2, 4, 6]]",
+      "[[0, 0, 0], [0, 1, 2]]"
+     ],
+     "a": 4,
+     "e": "Dış kavrama i = 0 ve i = 1 için satır üretir; iç kavrama her satırda j = 0, 1, 2 için i * j değerlerini hesaplar. i = 0 satırı [0, 0, 0], i = 1 satırı [0, 1, 2] olur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\npi = 3.14159\nprint(f\"{pi:.2f}\")",
+     "o": [
+      "3.14",
+      "3.1",
+      "3.142",
+      "3.15",
+      "3"
+     ],
+     "a": 0,
+     "e": ":.2f biçimlendirmesi sayıyı virgülden sonra iki basamak olacak biçimde yuvarlar; 3.14159 → 3.14 olur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nprint(sorted([\"elma\", \"Armut\", \"kiraz\", \"Ayva\"]))",
+     "o": [
+      "['Armut', 'Ayva', 'kiraz', 'elma']",
+      "['elma', 'kiraz', 'Armut', 'Ayva']",
+      "['Armut', 'Ayva', 'elma', 'kiraz']",
+      "['Ayva', 'Armut', 'elma', 'kiraz']",
+      "['kiraz', 'elma', 'Ayva', 'Armut']"
+     ],
+     "a": 2,
+     "e": "sorted dizgeleri karakter kodlarına göre sıralar; büyük harflerin kodları küçük harflerden küçüktür. Bu yüzden 'Armut' ve 'Ayva' önce, ardından 'elma' ve 'kiraz' gelir. 'Armut' ile 'Ayva' ikinci harfe göre (r < y) sıralanır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nprint(max(\"bilgisayar\"))",
+     "o": [
+      "b",
+      "s",
+      "r",
+      "y",
+      "bilgisayar"
+     ],
+     "a": 3,
+     "e": "max bir dizgede karakter kodu en büyük olan karakteri döndürür. 'bilgisayar' içindeki harflerden alfabede en sonda olan ve kodu en büyük olan 'y'dir.",
+     "l": 1
+    },
+    {
+     "q": "Python'da int(\"12a\") ifadesi çalıştırıldığında aşağıdakilerden hangisi gerçekleşir?",
+     "o": [
+      "Sonuç 12 olur.",
+      "ValueError hatası oluşur.",
+      "Sonuç \"12a\" dizgesi olur.",
+      "TypeError hatası oluşur.",
+      "Sonuç 0 olur."
+     ],
+     "a": 1,
+     "e": "int() fonksiyonu yalnızca geçerli bir tam sayı gösterimini dönüştürebilir; \"12a\" geçerli bir sayı olmadığından değer uygunsuzluğu nedeniyle ValueError oluşur. TypeError ise tür uyumsuzluğunda (ör. int([1])) görülür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nkelimeler = [\"bilgi\", \"ag\", \"veritabani\", \"kod\"]\nprint(sorted(kelimeler, key=len))",
+     "o": [
+      "['ag', 'bilgi', 'kod', 'veritabani']",
+      "['veritabani', 'bilgi', 'kod', 'ag']",
+      "['bilgi', 'ag', 'veritabani', 'kod']",
+      "['ag', 'kod', 'bilgi', 'veritabani']",
+      "[2, 3, 5, 10]"
+     ],
+     "a": 3,
+     "e": "key=len parametresi elemanları uzunluklarına göre sıralar: ag (2), kod (3), bilgi (5), veritabani (10). Fonksiyon uzunlukları değil elemanların kendisini döndürür.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nprint(list(zip([1, 2, 3], \"ab\")))",
+     "o": [
+      "[(1, 'a'), (2, 'b'), (3, None)]",
+      "[(1, 'a'), (2, 'b')]",
+      "[1, 'a', 2, 'b']",
+      "[(1, 2, 3), ('a', 'b')]",
+      "Hata oluşur; uzunluklar farklıdır."
+     ],
+     "a": 1,
+     "e": "zip elemanları sırayla eşler ve en kısa dizi bittiğinde durur. \"ab\" iki karakterli olduğundan yalnızca iki demet üretilir: [(1, 'a'), (2, 'b')].",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nfor i, h in enumerate(\"ab\", 1):\n    print(i, h)",
+     "o": [
+      "0 a\n1 b",
+      "a 1\nb 2",
+      "1 a 2 b",
+      "TypeError hatası",
+      "1 a\n2 b"
+     ],
+     "a": 4,
+     "e": "enumerate ikinci parametre olarak verilen değerden saymaya başlar; burada sayaç 1'den başladığı için çıktı önce \"1 a\", sonra \"2 b\" olur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki C kodunun çıktısı nedir?\nint i;\nint main(){\n  for (i = 0; i < 5; i++);\n  printf(\"%d\", i);\n  return 0;\n}",
+     "o": [
+      "0",
+      "4",
+      "5",
+      "01234",
+      "6"
+     ],
+     "a": 2,
+     "e": "for satırının sonundaki noktalı virgül döngü gövdesini boş bırakır; döngü i = 5 olana kadar hiçbir şey yapmadan döner. Ardından printf bir kez çalışır ve 5 yazar.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki C kodunun çıktısı nedir?\nint main(){\n  printf(\"%d\", 7 / 2 * 2);\n  return 0;\n}",
+     "o": [
+      "6",
+      "7",
+      "1",
+      "3",
+      "14"
+     ],
+     "a": 0,
+     "e": "C'de iki tam sayının bölümü tam sayıdır: 7 / 2 = 3. Aynı öncelikteki işlemler soldan sağa yapıldığından 3 * 2 = 6 olur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki C kodunun çıktısı nedir? ('A' karakterinin ASCII kodu 65'tir.)\nint main(){\n  char ch = 'A' + 2;\n  printf(\"%c %d\", ch, ch);\n  return 0;\n}",
+     "o": [
+      "C 67",
+      "A 65",
+      "C 65",
+      "B 66",
+      "A2 67"
+     ],
+     "a": 0,
+     "e": "Karakterler C'de tam sayı kodlarıyla tutulur; 'A' + 2 = 65 + 2 = 67, yani 'C' karakteridir. %c karakteri, %d ise sayısal kodu yazdırır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki C kodunun çıktısı nedir?\nint main(){\n  int a = 1, b = 0;\n  if (a > 0 || b++ > 0) a = 5;\n  printf(\"%d %d\", a, b);\n  return 0;\n}",
+     "o": [
+      "5 1",
+      "1 0",
+      "1 1",
+      "5 0",
+      "Derleme hatası"
+     ],
+     "a": 3,
+     "e": "|| işlecinde sol taraf doğruysa sağ taraf hiç değerlendirilmez (kısa devre). a > 0 doğru olduğundan b++ çalışmaz; b 0 kalır, a ise 5 olur.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki C kodunun çıktısı nedir?\nint main(){\n  int a = 5;\n  int *p = &a;\n  *p = *p + 3;\n  printf(\"%d\", a);\n  return 0;\n}",
+     "o": [
+      "5",
+      "3",
+      "8",
+      "Bellek adresi",
+      "0"
+     ],
+     "a": 2,
+     "e": "p işaretçisi a'nın adresini tutar; *p üzerinden yapılan değişiklik doğrudan a'yı etkiler. a = 5 + 3 = 8 olur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki C kodunun çıktısı nedir?\nvoid artir(int d[], int n){\n  for (int i = 0; i < n; i++) d[i]++;\n}\nint main(){\n  int a[3] = {1, 2, 3};\n  artir(a, 3);\n  printf(\"%d\", a[0] + a[1] + a[2]);\n  return 0;\n}",
+     "o": [
+      "9",
+      "6",
+      "3",
+      "7",
+      "12"
+     ],
+     "a": 0,
+     "e": "C'de diziler fonksiyona ilk elemanın adresiyle aktarılır; fonksiyondaki değişiklik özgün diziyi etkiler. Dizi {2, 3, 4} olur ve toplam 9'dur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Java kodunun çıktısı nedir?\npublic class Main {\n  public static void main(String[] args) {\n    int[] a = new int[3];\n    boolean[] b = new boolean[2];\n    System.out.println(a[1] + \" \" + b[0]);\n  }\n}",
+     "o": [
+      "null null",
+      "0 true",
+      "Derleme hatası",
+      "0 false",
+      "1 false"
+     ],
+     "a": 3,
+     "e": "Java'da new ile oluşturulan dizilerin elemanları varsayılan değerlerle doldurulur: int için 0, boolean için false, nesne başvuruları için null.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nclass Nokta:\n    def __init__(self, x, y):\n        self.x, self.y = x, y\n    def __str__(self):\n        return f\"({self.x}, {self.y})\"\n\nprint(Nokta(2, 5))",
+     "o": [
+      "<__main__.Nokta object>",
+      "(2, 5)",
+      "Nokta(2, 5)",
+      "2 5",
+      "Hata oluşur."
+     ],
+     "a": 1,
+     "e": "print bir nesneyi yazdırırken nesnenin __str__ yöntemini çağırır. Yöntem \"(2, 5)\" döndürdüğü için çıktı (2, 5) olur; __str__ tanımlanmasaydı nesnenin bellek gösterimi yazılırdı.",
+     "l": 2
+    },
+    {
+     "q": "Bir akış şemasında kullanıcıdan veri alma ya da ekrana sonuç yazdırma işlemleri hangi sembolle gösterilir?",
+     "o": [
+      "Dikdörtgen",
+      "Eşkenar dörtgen",
+      "Elips (oval)",
+      "Altıgen",
+      "Paralelkenar"
+     ],
+     "a": 4,
+     "e": "Akış şemalarında giriş/çıkış işlemleri paralelkenarla, işlemler dikdörtgenle, kararlar eşkenar dörtgenle, başlangıç ve bitiş ise elips (oval) ile gösterilir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki sözde kodun çıktısı nedir? (+ dizge birleştirme, div tam bölme)\nn ← 11\nsonuc ← \"\"\nn > 0 olduğu sürece:\n    sonuc ← (n mod 2) + sonuc\n    n ← n div 2\nyaz sonuc",
+     "o": [
+      "1101",
+      "1011",
+      "11",
+      "0111",
+      "1001"
+     ],
+     "a": 1,
+     "e": "Algoritma kalanları sonucun önüne ekleyerek sayıyı ikilik tabana çevirir: 11 → 1, 5 → 1, 2 → 0, 1 → 1; kalanlar önden eklendiğinden sonuç 1011 olur. Kalanlar sona eklenseydi 1101 (ters sıra) elde edilirdi.",
+     "l": 2
+    },
+    {
+     "q": "Python'da bir fonksiyonun içinde tanımlanan yerel bir değişkenle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Program boyunca bellekte kalır ve her yerden erişilebilir.",
+      "Diğer fonksiyonlar tarafından adıyla doğrudan okunabilir.",
+      "Fonksiyonun çalışması bittiğinde yok olur.",
+      "Yalnızca sabit (değişmez) değer alabilir.",
+      "Global değişkenle aynı adı taşıyamaz."
+     ],
+     "a": 2,
+     "e": "Yerel değişkenin kapsamı tanımlandığı fonksiyonla sınırlıdır ve ömrü fonksiyonun çalışma süresi kadardır. Aynı adlı global değişken bulunabilir; yerel değişken onu fonksiyon içinde gölgeler.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nprint(int(3.99), int(-3.99), round(2.5), round(3.5))",
+     "o": [
+      "4 -4 3 4",
+      "3 -4 3 4",
+      "3 -3 2 4",
+      "3 -3 3 4",
+      "3 -3 2.0 4.0"
+     ],
+     "a": 2,
+     "e": "int() ondalık kısmı atarak sıfıra doğru keser: 3, -3. Python 3'teki round() tam yarıdaki değerleri en yakın çift sayıya yuvarlar (bankacı yuvarlaması): round(2.5) = 2, round(3.5) = 4.",
+     "l": 3
+    },
+    {
+     "q": "Şelale (waterfall) yazılım geliştirme modelinin aşamaları doğru sırayla hangisinde verilmiştir?",
+     "o": [
+      "Tasarım – gereksinim analizi – test – kodlama – bakım",
+      "Kodlama – test – gereksinim analizi – tasarım – bakım",
+      "Gereksinim analizi – kodlama – tasarım – bakım – test",
+      "Test – tasarım – kodlama – gereksinim analizi – bakım",
+      "Gereksinim analizi – tasarım – kodlama – test – bakım"
+     ],
+     "a": 4,
+     "e": "Şelale modelinde aşamalar doğrusal olarak ilerler ve bir aşama bitmeden sonrakine geçilmez: gereksinimler belirlenir, sistem tasarlanır, kodlanır, test edilir ve kullanıma alınıp bakımı yapılır. Gereksinimlerin sık değiştiği projelerde çevik yöntemler daha uygundur.",
+     "l": 1
+    },
+    {
+     "q": "Bir okul uygulamasına yeni bir 'devamsızlık raporu' özelliği eklendikten sonra yazılım ekibi, daha önce sorunsuz çalışan not girişi ve ders programı özelliklerinin bozulmadığından emin olmak için önceki testleri yeniden çalıştırmıştır. Bu test türü hangisidir?",
+     "o": [
+      "Regresyon testi",
+      "Birim testi",
+      "Kabul testi",
+      "Yük (performans) testi",
+      "Alfa testi"
+     ],
+     "a": 0,
+     "e": "Regresyon testi, yapılan değişikliklerin daha önce çalışan işlevleri bozmadığını doğrulamak için önceki testlerin yeniden çalıştırılmasıdır. Kabul testi ise yazılımın kullanıcı gereksinimlerini karşılayıp karşılamadığını müşteri gözüyle sınar.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Python kodu çalıştırıldığında hangi hata türü oluşur?\nif 5 > 3:\nprint(\"büyük\")",
+     "o": [
+      "NameError",
+      "IndentationError",
+      "ZeroDivisionError",
+      "TypeError",
+      "IndexError"
+     ],
+     "a": 1,
+     "e": "Python'da kod blokları girintiyle belirlenir; if satırından sonraki komut girintili yazılmadığı için IndentationError oluşur. NameError tanımsız bir ad kullanıldığında görülür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\ndef f(n):\n    if n <= 0:\n        return 0\n    return n + f(n - 2)\n\nprint(f(7))",
+     "o": [
+      "28",
+      "12",
+      "16",
+      "7",
+      "15"
+     ],
+     "a": 2,
+     "e": "f(7) = 7 + f(5) = 7 + 5 + f(3) = 7 + 5 + 3 + f(1) = 7 + 5 + 3 + 1 + f(−1) = 16. n ≤ 0 olduğunda özyineleme durur.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\ns = \"kalemlik\"\nprint(s.find(\"e\"), s.count(\"l\"), s.find(\"z\"))",
+     "o": [
+      "4 2 -1",
+      "3 2 0",
+      "3 2 -1",
+      "3 1 -1",
+      "2 2 None"
+     ],
+     "a": 2,
+     "e": "find aranan alt dizgenin ilk indeksini döndürür; 'e' 3. indekstedir. count 'l' harfinin 2 kez geçtiğini verir. Bulunamayan alt dizge için find −1 döndürür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\na = [1, 2, 3, 4]\na.pop(1)\na.pop()\nprint(a)",
+     "o": [
+      "[1, 2]",
+      "[2, 3]",
+      "[3, 4]",
+      "[1, 3, 4]",
+      "[1, 3]"
+     ],
+     "a": 4,
+     "e": "pop(1) indeks 1'deki 2'yi çıkarır ve liste [1, 3, 4] olur; parametresiz pop() son elemanı (4) çıkarır. Sonuç [1, 3]'tür.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nd = {\"ali\": 70, \"can\": 95, \"ece\": 85}\nen = max(d, key=d.get)\nprint(en, d[en])",
+     "o": [
+      "ece 85",
+      "ali 70",
+      "can 85",
+      "can 95",
+      "('can', 95)"
+     ],
+     "a": 3,
+     "e": "max(d, key=d.get) anahtarları değerlerine göre karşılaştırır ve değeri en büyük olan anahtarı döndürür: \"can\" (95). key verilmeseydi anahtarlar alfabetik karşılaştırılır ve \"ece\" seçilirdi.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nx = 10\ny = 3\nx, y = y, x % y\nprint(x, y)",
+     "o": [
+      "3 0",
+      "3 1",
+      "10 1",
+      "1 3",
+      "3 3"
+     ],
+     "a": 1,
+     "e": "Çoklu atamada sağ taraftaki ifadeler önce eski değerlerle hesaplanır: (y, x % y) = (3, 10 % 3) = (3, 1). Sonra x = 3, y = 1 atanır.",
+     "l": 3
+    },
+    {
+     "q": "Değişkenlerin türünün derleme sırasında belirlendiği ve tür uyumsuzluklarının program çalıştırılmadan önce yakalandığı tür sistemine ne ad verilir?",
+     "o": [
+      "Dinamik tür denetimi",
+      "Zayıf tür denetimi",
+      "Örtük tür dönüşümü",
+      "Statik tür denetimi",
+      "Ördek tipleme"
+     ],
+     "a": 3,
+     "e": "Statik tür denetiminde (ör. Java, C) değişken türleri derleme zamanında bilinir ve hatalar çalıştırmadan önce yakalanır. Dinamik tür denetiminde (ör. Python) türler çalışma zamanında belirlenir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\ntoplam = 0\nfor i in range(3):\n    for j in range(i, 3):\n        toplam += j\nprint(toplam)",
+     "o": [
+      "9",
+      "6",
+      "5",
+      "8",
+      "12"
+     ],
+     "a": 3,
+     "e": "i = 0 için j = 0, 1, 2 (toplam 3); i = 1 için j = 1, 2 (toplam 3); i = 2 için j = 2 (toplam 2). Genel toplam 3 + 3 + 2 = 8'dir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\ndef say(*degerler):\n    return len(degerler), sum(degerler)\n\nprint(say(4, 1, 7))",
+     "o": [
+      "(3, 12)",
+      "(1, 12)",
+      "3 12",
+      "(3, 7)",
+      "[4, 1, 7]"
+     ],
+     "a": 0,
+     "e": "*degerler parametresi gelen tüm konumsal argümanları bir demette toplar: (4, 1, 7). len 3, sum 12 olur ve fonksiyon iki değeri demet olarak döndürdüğü için çıktı (3, 12) biçimindedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki Python kodunun çıktısı nedir?\nstok = {\"kalem\": 12, \"silgi\": 0}\nprint(stok.get(\"defter\", -1), stok.get(\"silgi\", 5))",
+     "o": [
+      "-1 5",
+      "None 0",
+      "KeyError hatası",
+      "0 5",
+      "-1 0"
+     ],
+     "a": 4,
+     "e": "get(anahtar, varsayılan) anahtar sözlükte yoksa varsayılan değeri döndürür: \"defter\" olmadığı için -1. \"silgi\" anahtarı vardır ve değeri 0'dır; varsayılan değer yalnızca anahtar yoksa kullanılır.",
+     "l": 2
     }
    ]
   },

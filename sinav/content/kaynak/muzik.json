@@ -1449,6 +1449,630 @@
      "a": 4,
      "e": "Majör dizi T-T-Y-T-T-T-Y yapısındadır; yarım sesler 3–4 ve 7–8. dereceler arasındadır. Do majörde bunlar doğal yarım sesler olan Mi–Fa ve Si–Do'dur. 2–3 ve 5–6 doğal minörün yarım ses yerleridir.",
      "l": 1
+    },
+    {
+     "q": "Öğretmen Selin, beşliler çemberini anlatırken Do sesinden başlayıp her adımda bir tam beşli çıkarak (Do–Sol–Re–La…) ilerliyor. Yazımda diyezler kullanılırsa on ikinci adımda hangi sese ulaşılır?",
+     "o": [
+      "Si# (enarmonik olarak Do)",
+      "Do# (enarmonik olarak Re♭)",
+      "Sol# (enarmonik olarak La♭)",
+      "Fa# (enarmonik olarak Sol♭)",
+      "Mi# (enarmonik olarak Fa)"
+     ],
+     "a": 0,
+     "e": "Do–Sol–Re–La–Mi–Si–Fa#–Do#–Sol#–Re#–La#–Mi#–Si# dizisinde on iki adımın sonunda Si#'e ulaşılır. Eşit tamperamanda Si# Do ile aynı tuştur; yani on iki tam beşli on iki yarım sesin tümünü dolaşıp başlangıç sesine döner. Bu nedenle çember 'kapanır'.",
+     "l": 3
+    },
+    {
+     "q": "Keman öğrencisi Arda, çift ses çalışmasında Do# sesi ile onun üzerindeki Si sesini birlikte çalıyor. Bu iki ses arasındaki çıkıcı aralık hangisidir?",
+     "o": [
+      "Artık altılı",
+      "Büyük altılı",
+      "Küçük yedili",
+      "Büyük yedili",
+      "Eksik yedili"
+     ],
+     "a": 2,
+     "e": "Do#'den Si'ye yedi nota adı vardır (Do-Re-Mi-Fa-Sol-La-Si), yani aralık yedilidir. Do#–Si arası 10 yarım ses olduğundan küçük yedilidir. Do–Si büyük yedili (11 yarım ses) olsa da alt sesin yarım ses tizleşmesi aralığı daraltır.",
+     "l": 2
+    },
+    {
+     "q": "Mi♭ sesinden Re sesine çıkan aralık aşağıdakilerden hangisidir?",
+     "o": [
+      "Eksik sekizli",
+      "Artık altılı",
+      "Küçük ikili",
+      "Büyük yedili",
+      "Küçük yedili"
+     ],
+     "a": 3,
+     "e": "Mi♭–Re arasında yedi nota adı (Mi-Fa-Sol-La-Si-Do-Re) ve 11 yarım ses bulunduğu için aralık büyük yedilidir. Aynı iki ses Re'den Mi♭'e çıkıcı olarak düşünülseydi küçük ikili olurdu; bu, büyük yedilinin çevrimidir.",
+     "l": 2
+    },
+    {
+     "q": "Armoni dersinde öğrenci Defne, Sol# ile Fa arasındaki çıkıcı aralığı 'büyük altılı' olarak yazıyor. Öğretmeninin yapacağı doğru düzeltme hangisidir?",
+     "o": [
+      "Aralık doğru adlandırılmıştır, çünkü 9 yarım ses içeren her aralık büyük altılıdır.",
+      "Nota adları yedili olduğu için aralık eksik yedilidir.",
+      "Aralık tam sekizlidir.",
+      "Aralık artık altılıdır.",
+      "Aralık küçük yedilidir."
+     ],
+     "a": 1,
+     "e": "Sol#'ten Fa'ya Sol-La-Si-Do-Re-Mi-Fa olmak üzere yedi nota adı vardır; aralık yedilidir. Arada 9 yarım ses bulunur; küçük yedili 10 yarım ses olduğundan bu aralık eksik yedilidir. Büyük altılı da 9 yarım ses içerir; ses aynı duyulsa da (enarmonik) yazım adı farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "Armoni ödevinde öğrenci Kerem, Re sesinin üzerine Mi# yazıp bu aralığı 'küçük üçlü' olarak adlandırıyor. Re ile Mi# arasındaki çıkıcı aralığın doğru adı hangisidir?",
+     "o": [
+      "Eksik üçlü",
+      "Büyük ikili",
+      "Tam dörtlü (iki tam bir yarım)",
+      "Küçük üçlü",
+      "Artık ikili"
+     ],
+     "a": 4,
+     "e": "Re'den Mi'ye nota adı farkı ikilidir; Re–Mi# arası 3 yarım ses olduğundan (büyük ikiliden bir yarım ses geniş) artık ikilidir. Re–Fa da 3 yarım ses içerir ve küçük üçlüdür; ikisi enarmonik olarak aynı duyulur ama yazımları farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "Koro şefi Bora, piyanoda Do sesi ile bir oktav üstündeki Re sesini birlikte çalarak koristlere bileşik aralıkları tanıtıyor. Bu bileşik aralığın adı nedir?",
+     "o": [
+      "Büyük onlu (oktav ve üçlü)",
+      "Küçük dokuzlu",
+      "Büyük dokuzlu",
+      "Tam onbirli",
+      "Büyük ikili"
+     ],
+     "a": 2,
+     "e": "Do'dan bir oktav yukarıdaki Re'ye aralık, oktav (sekizli) ile büyük ikilinin toplamıdır: 8 + 2 − 1 = 9, yani dokuzludur. 14 yarım ses içerdiği için büyük dokuzludur. Bileşik aralıklarda basit aralığın numarasına 7 eklenir.",
+     "l": 2
+    },
+    {
+     "q": "Büyük altılı aralığı kaç yarım ses içerir?",
+     "o": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+     ],
+     "a": 2,
+     "e": "Büyük altılı 9 yarım ses içerir (örneğin Do–La). Küçük altılı 8, küçük yedili 10, tam beşli 7 yarım sestir.",
+     "l": 1
+    },
+    {
+     "q": "Geleneksel armoni anlayışında aşağıdaki aralıklardan hangisi eksik (yetkin olmayan) konsonans olarak sınıflandırılır?",
+     "o": [
+      "Büyük üçlü",
+      "Tam sekizli",
+      "Tam beşli",
+      "Büyük yedili",
+      "Küçük ikili"
+     ],
+     "a": 0,
+     "e": "Üçlü ve altılılar (büyük ve küçük) eksik konsonans, tam birli, beşli ve sekizli tam (yetkin) konsonans sayılır. İkili ve yedililer ile artık-eksik aralıklar disonanstır. Tam dörtlü ise bağlama göre disonans ya da konsonans olarak ele alınabilir.",
+     "l": 2
+    },
+    {
+     "q": "Aralıkların çevrimiyle ilgili aşağıdaki genellemelerden hangisi yanlıştır?",
+     "o": [
+      "Aralık numarası ile çevriminin numarası toplandığında 9 eder.",
+      "Tam aralıklar çevrildiğinde artık aralık olur.",
+      "Büyük aralıklar çevrildiğinde küçük olur.",
+      "Küçük aralıklar çevrildiğinde büyük olur.",
+      "Artık aralıklar çevrildiğinde eksik olur."
+     ],
+     "a": 1,
+     "e": "Tam aralıklar çevrildiğinde yine tam kalır (tam dörtlü ↔ tam beşli, tam birli ↔ tam sekizli). Numara toplamının 9 olması, büyük-küçük ve artık-eksik niteliklerinin yer değiştirmesi kuralları doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Ukulele dersinde öğretmen Nehir, öğrencilerine Mi – Sol# – Si seslerinden oluşan bir akor gösteriyor. Bu üç sesli akorun türü hangisidir?",
+     "o": [
+      "Minör (küçük) akor",
+      "Dominant yedili akor",
+      "Artık akor",
+      "Majör (büyük) akor",
+      "Eksik akor"
+     ],
+     "a": 3,
+     "e": "Kök ses Mi ile Sol# arası büyük üçlü (4 yarım ses), Mi ile Si arası tam beşlidir (7 yarım ses); bu yapı majör akordur. Minör akorda alttaki üçlü küçük üçlü olurdu (Mi–Sol–Si).",
+     "l": 1
+    },
+    {
+     "q": "Re – Fa – La♭ seslerinden oluşan akorun türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Yarı eksik yedili akor",
+      "Artık akor",
+      "Minör akor",
+      "Majör akor",
+      "Eksik akor"
+     ],
+     "a": 4,
+     "e": "Re–Fa küçük üçlü (3 yarım ses), Re–La♭ eksik beşlidir (6 yarım ses); iki küçük üçlünün üst üste dizilmesiyle oluşan bu akor eksik akordur. Re–Fa–La olsaydı minör akor olurdu.",
+     "l": 2
+    },
+    {
+     "q": "Sol – Si♭ – Re – Fa seslerinden oluşan dört sesli akorun türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Eksik yedili akor",
+      "Yarı eksik yedili akor",
+      "Dominant yedili akor",
+      "Majör yedili akor",
+      "Minör yedili akor"
+     ],
+     "a": 4,
+     "e": "Sol–Si♭ küçük üçlü, Sol–Re tam beşli, Sol–Fa küçük yedilidir: minör üç sesliye küçük yedili eklenmiştir, bu yapı minör yedili akordur. Dominant yedili akorda alttaki üçlü büyük olurdu (Sol–Si–Re–Fa).",
+     "l": 2
+    },
+    {
+     "q": "Caz atölyesinde öğrenci Alp, Do – Mi – Sol – Si seslerinden oluşan akoru çalıyor. Bu akorun adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Artık akor",
+      "Majör yedili akor",
+      "Dominant yedili akor",
+      "Eksik yedili akor",
+      "Minör yedili akor"
+     ],
+     "a": 1,
+     "e": "Do–Mi büyük üçlü, Do–Sol tam beşli, Do–Si büyük yedilidir: majör üç sesliye büyük yedili eklenmiştir. Dominant yedili akorda yedili küçük olurdu (Do–Mi–Sol–Si♭).",
+     "l": 2
+    },
+    {
+     "q": "Si – Re – Fa – La♭ seslerinden oluşan ve üst üste üç küçük üçlüden kurulan akor aşağıdakilerden hangisidir?",
+     "o": [
+      "Dominant yedili akor",
+      "Yarı eksik yedili akor",
+      "Majör yedili akor",
+      "Eksik yedili akor",
+      "Minör yedili akor"
+     ],
+     "a": 3,
+     "e": "Si–Re, Re–Fa ve Fa–La♭ aralıklarının her biri küçük üçlüdür; kökten yedili sese (Si–La♭) eksik yedili aralığı oluşur. Bu nedenle akor eksik yedilidir. Si–Re–Fa–La'da yedili küçük olduğu için yarı eksik yedili akor oluşur.",
+     "l": 3
+    },
+    {
+     "q": "Do majör tonunda alt dominant akoruna (IV) giden ikincil dominant yedili akor (V7/IV) hangi seslerden oluşur?",
+     "o": [
+      "Do – Mi – Sol – Si♭",
+      "Do – Mi – Sol – Si",
+      "Fa – La – Do – Mi♭",
+      "Re – Fa# – La – Do",
+      "Sol – Si – Re – Fa"
+     ],
+     "a": 0,
+     "e": "IV derece Fa majör akorudur; Fa'nın dominantı Do'dur. Do üzerine kurulan dominant yedili akor Do–Mi–Sol–Si♭'dir. Si♭ sesi, akorun Fa'ya yönelmesini sağlayan yabancı sestir. Re–Fa#–La–Do ise V/V, yani Sol'e giden ikincil dominanttır.",
+     "l": 3
+    },
+    {
+     "q": "La minör tonunda armonik minör dizisi kullanılarak kurulan dominant yedili akor (V7) hangi seslerden oluşur?",
+     "o": [
+      "Mi – Sol# – Si – Re#",
+      "Mi – Sol – Si – Re",
+      "La – Do – Mi – Sol",
+      "Mi – Sol# – Si – Re",
+      "Sol# – Si – Re – Fa"
+     ],
+     "a": 3,
+     "e": "La armonik minörde yedinci derece Sol#'tir. V derece Mi üzerine kurulduğunda Mi–Sol#–Si (majör) akoru, yedili eklendiğinde Mi–Sol#–Si–Re dominant yedili akoru oluşur. Doğal minörde Sol yeden olmadığı için Mi–Sol–Si–Re minör yedili olur ve toniğe çekim zayıflar.",
+     "l": 2
+    },
+    {
+     "q": "Gitar eşliği hazırlayan öğretmen Can, Re majör tonundaki bir şarkıda IV derece akorunu kullanmak istiyor. Bu akorun sesleri hangisidir?",
+     "o": [
+      "Mi – Sol – Si",
+      "Sol – Si♭ – Re",
+      "La – Do# – Mi",
+      "Fa# – La – Do#",
+      "Sol – Si – Re"
+     ],
+     "a": 4,
+     "e": "Re majör dizisi Re–Mi–Fa#–Sol–La–Si–Do#'tir; dördüncü derece Sol'dür. Sol üzerine dizi sesleriyle kurulan akor Sol–Si–Re majör akorudur. La–Do#–Mi dominant (V) akordur.",
+     "l": 1
+    },
+    {
+     "q": "Si♭ majör tonunda ii derece akoru hangi seslerden oluşur ve türü nedir?",
+     "o": [
+      "Do – Mi♭ – Sol♭; eksik akor",
+      "Fa – La – Do; majör akor",
+      "Do – Mi♭ – Sol; minör akor",
+      "Do – Mi – Sol; majör akor",
+      "Re – Fa – La; minör akor"
+     ],
+     "a": 2,
+     "e": "Si♭ majör dizisi Si♭–Do–Re–Mi♭–Fa–Sol–La'dır; ikinci derece Do'dur. Do üzerine kurulan Do–Mi♭–Sol akorunda Do–Mi♭ küçük üçlü, Do–Sol tam beşli olduğundan akor minördür. Majör tonlarda ii, iii ve vi dereceleri minör akordur.",
+     "l": 1
+    },
+    {
+     "q": "Majör tonlarda yedinci derece (vii) üzerine dizi sesleriyle kurulan üç sesli akorun türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Majör akor",
+      "Eksik akor",
+      "Minör akor",
+      "Dominant yedili akor",
+      "Artık akor"
+     ],
+     "a": 1,
+     "e": "Örneğin Do majörde vii derece Si–Re–Fa'dır: Si–Re küçük üçlü, Si–Fa eksik beşli olduğundan akor eksiktir. Bu akor dominant işlevlidir ve genellikle toniğe çözülür.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Zeynep'in çalışacağı bir eserin donanımında dört diyez bulunmaktadır. Bu donanımı kullanan majör ton ve ilgili minörü hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "Mi majör – Do# minör",
+      "Si majör – Sol# minör",
+      "Fa# majör – Re# minör",
+      "Re majör – Si minör",
+      "La majör – Fa# minör"
+     ],
+     "a": 0,
+     "e": "Diyezler Fa-Do-Sol-Re sırasıyla eklenir; dört diyezli (Fa#, Do#, Sol#, Re#) majör ton Mi majördür. İlgili minör, majörün altıncı derecesi olan Do# minördür. La majör üç, Si majör beş diyezlidir.",
+     "l": 2
+    },
+    {
+     "q": "Bemollü donanımda bemoller belirli bir sırayla yazılır. Soldan sağa beşinci sırada yazılan bemol hangisidir?",
+     "o": [
+      "Sol♭",
+      "La♭",
+      "Re♭",
+      "Fa♭",
+      "Do♭"
+     ],
+     "a": 0,
+     "e": "Bemollerin sırası Si♭–Mi♭–La♭–Re♭–Sol♭–Do♭–Fa♭ biçimindedir; beşinci bemol Sol♭'dür. Bu sıra diyezlerin sırasının (Fa–Do–Sol–Re–La–Mi–Si) tersidir.",
+     "l": 2
+    },
+    {
+     "q": "Do majör ile Do minör gibi başlangıç sesi (toniği) aynı olan, ancak donanımları farklı olan tonlara ne ad verilir?",
+     "o": [
+      "İlgili (relatif) tonlar",
+      "Dominant tonlar",
+      "Enarmonik tonlar",
+      "Komşu (yakın) tonlar",
+      "Paralel tonlar"
+     ],
+     "a": 4,
+     "e": "Aynı toniği paylaşan majör ve minör tonlar paralel tonlardır (Do majör – Do minör). İlgili tonlar ise aynı donanımı paylaşır (Do majör – La minör). Enarmonik tonlar farklı yazılıp aynı duyulan tonlardır (Fa# majör – Sol♭ majör).",
+     "l": 1
+    },
+    {
+     "q": "Doğaçlama dersinde öğretmen Ece, öğrencilerinden Sol sesinden başlayan Dor modunda bir ezgi yazmalarını istiyor. Bu modun dizisi hangi değiştirme işaretini gerektirir?",
+     "o": [
+      "Yalnız Fa#",
+      "Si♭ ve Mi♭",
+      "Yalnız Si♭",
+      "Hiçbir değiştirme işareti gerekmez",
+      "Fa# ve Do#"
+     ],
+     "a": 2,
+     "e": "Dor modu küçük üçlü, büyük altılı ve küçük yedili içerir. Sol'den kurulduğunda Sol–La–Si♭–Do–Re–Mi–Fa olur; yalnız Si♭ gerekir. Si♭ ve Mi♭ birlikte kullanılsaydı Sol doğal minör (Eolyen) dizisi elde edilirdi.",
+     "l": 3
+    },
+    {
+     "q": "Piyanoda beyaz tuşlarla Si'den Si'ye çalınan, toniğe göre eksik beşli içerdiği için kararlı bir tonik akoru oluşturmayan kilise modu hangisidir?",
+     "o": [
+      "Lidya",
+      "İyonyen",
+      "Miksolidya (yedincisi pes majör)",
+      "Lokriyen",
+      "Eolyen"
+     ],
+     "a": 3,
+     "e": "Si'den Si'ye beyaz tuşlar Lokriyen modunu verir: Si–Fa aralığı eksik beşli olduğundan tonik üzerine kararlı bir majör ya da minör akor kurulamaz. Eolyen La'dan (doğal minör), İyonyen Do'dan (majör) başlar.",
+     "l": 2
+    },
+    {
+     "q": "Gitar dersinde öğretmen Kaan, öğrencilerine La minör pentatonik diziyi gösteriyor. Bu dizinin sesleri aşağıdakilerden hangisidir?",
+     "o": [
+      "La – Si – Do – Mi – Fa",
+      "La – Do – Re – Mi – Sol",
+      "La – Si – Re – Mi – Fa#",
+      "La – Do# – Mi – Fa# – Sol",
+      "La – Do – Re – Fa – Sol"
+     ],
+     "a": 1,
+     "e": "Minör pentatonik dizi, doğal minörün ikinci ve altıncı dereceleri çıkarılarak elde edilir: La–Do–Re–Mi–Sol. Bu ses kümesi Do majör pentatonikle (Do–Re–Mi–Sol–La) aynı sesleri paylaşır.",
+     "l": 2
+    },
+    {
+     "q": "Caz ve blues müziğinde sıkça kullanılan blues dizisi, minör pentatonik diziye hangi sesin eklenmesiyle elde edilir?",
+     "o": [
+      "Eksik beşli (♭5) sesi",
+      "Tam dörtlü sesinin çıkarılması",
+      "Büyük yedili sesi",
+      "Büyük üçlü yerine küçük ikili",
+      "Artık ikili sesi"
+     ],
+     "a": 0,
+     "e": "Blues dizisi minör pentatonik diziye eksik beşli (blue note) eklenerek oluşturulur; La'dan kurulduğunda La–Do–Re–Mi♭–Mi–Sol olur. Bu ses, dizinin karakteristik 'mavi' rengini verir.",
+     "l": 3
+    },
+    {
+     "q": "Çift noktalı bir dörtlük nota kaç onaltılık nota değerindedir?",
+     "o": [
+      "3",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "a": 3,
+     "e": "Dörtlük nota 4 onaltılıktır; ilk nokta notanın yarısını (2 onaltılık), ikinci nokta ilk noktanın yarısını (1 onaltılık) ekler. Toplam 4 + 2 + 1 = 7 onaltılık eder. 6 sayısı tek noktalı dörtlüğün değeridir.",
+     "l": 3
+    },
+    {
+     "q": "12/8'lik ölçü aşağıdaki seçeneklerden hangisinde doğru nitelendirilmiştir?",
+     "o": [
+      "Aksak ölçü; vuruşlar eşit değildir",
+      "Basit ikili ölçü; her vuruş ikilik",
+      "Basit dörtlü ölçü; her vuruş dörtlük",
+      "Bileşik üçlü ölçü; her vuruş noktalı ikilik",
+      "Bileşik dörtlü; vuruş noktalı dörtlük"
+     ],
+     "a": 4,
+     "e": "12/8'de on iki sekizlik üçerli gruplar hâlinde dört vuruş oluşturur; her vuruş noktalı dörtlük değerindedir. Bu nedenle bileşik dörtlü ölçüdür. 9/8 bileşik üçlü, 6/8 bileşik ikili ölçüdür.",
+     "l": 1
+    },
+    {
+     "q": "6/8'lik bir ölçüde bir vuruşun (noktalı dörtlük) eşit iki parçaya bölünmesiyle elde edilen düzensiz grup aşağıdakilerden hangisidir?",
+     "o": [
+      "Triole",
+      "Senkop",
+      "Duole",
+      "Sekstole",
+      "Kintole"
+     ],
+     "a": 2,
+     "e": "Bileşik ölçülerde vuruş doğal olarak üçe bölünür; ikiye bölünmesi gerektiğinde duole kullanılır. Basit ölçülerde ise vuruşun üçe bölünmesi triole ile gösterilir. Senkop düzensiz grup değil, vurgunun kaymasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Okul orkestrasını yöneten öğretmen Elif, 4/4'lük bir parçanın 8 ölçülük girişini metronom işaretine göre (dörtlük = 120) çaldırıyor. Bu giriş kaç saniye sürer?",
+     "o": [
+      "8",
+      "16",
+      "24",
+      "32",
+      "64"
+     ],
+     "a": 1,
+     "e": "8 ölçü × 4 vuruş = 32 vuruştur. Dakikada 120 vuruşta her vuruş 0,5 saniye sürer; 32 × 0,5 = 16 saniye. 32 sayısı vuruş sayısıdır, süre değildir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki gürlük terimleri en hafiften en güçlüye doğru hangi seçenekte doğru sıralanmıştır?",
+     "o": [
+      "ff – f – mf – mp – p – pp",
+      "mp – mf – p – pp – f – ff",
+      "p – pp – mf – mp – f – ff",
+      "pp – mp – p – f – mf – ff",
+      "pp – p – mp – mf – f – ff"
+     ],
+     "a": 4,
+     "e": "pianissimo (çok hafif), piano (hafif), mezzo piano (orta hafif), mezzo forte (orta güçlü), forte (güçlü) ve fortissimo (çok güçlü) sırası en hafiften en güçlüye doğrudur. 'mezzo' eki her iki yönde de ortaya yakınlığı anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Piyano öğrencisi Mina'nın notasında bir notanın üzerinde 'tr' işareti bulunmaktadır. Bu işaret nasıl seslendirilir?",
+     "o": [
+      "Nota ile üst komşusu hızla değiştirilerek",
+      "Nota bir oktav tizde çalınarak",
+      "Notadan alt komşu sese bir kez inilip dönülerek",
+      "Nota hiç çalınmadan susularak",
+      "Nota tek ve kısa bir vuruşla, kesik çalınarak"
+     ],
+     "a": 0,
+     "e": "Tril (tr), yazılı nota ile üst komşu sesin hızla ve sürekli değiştirilmesidir. Asıl notadan alt komşu sese bir kez inip dönmek mordandır; notanın kısa ve kesik çalınması ise staccatodur.",
+     "l": 1
+    },
+    {
+     "q": "İki sesli bir alıştırmada üst ses aynı perdede kalırken alt sesin yukarı ya da aşağı hareket etmesine ne ad verilir?",
+     "o": [
+      "Karşıt hareket",
+      "Paralel hareket",
+      "Eğik hareket",
+      "Benzer hareket",
+      "Doğrusal hareket"
+     ],
+     "a": 2,
+     "e": "Seslerden biri yerinde kalırken diğerinin hareket etmesi eğik harekettir. Paralel harekette iki ses aynı aralığı koruyarak aynı yöne, benzer harekette aynı yöne ama farklı aralıklarla, karşıt harekette zıt yönlere gider.",
+     "l": 1
+    },
+    {
+     "q": "Dört sesli armoni ödevinde öğrenci Yusuf, dominant akorundan (V) toniğe (I) geçerken soprano partisindeki yeden sesini (yedinci derece) toniğe değil aşağı doğru altıncı dereceye götürüyor. Öğretmenin uyarısı en çok hangi kurala dayanır?",
+     "o": [
+      "Yeden sesi her zaman ikilenmelidir.",
+      "Dış seste yeden toniğe yükselerek çözülmelidir.",
+      "V–I geçişinde bütün sesler paralel beşli oluşturmalıdır.",
+      "Yeden sesi hiçbir zaman sopranoda yazılmaz.",
+      "Yeden sesi her durumda bir oktav atlamalıdır."
+     ],
+     "a": 1,
+     "e": "Yeden sesi toniğe yarım ses uzaklıkta olduğu için güçlü bir çekim yaratır; özellikle dış seslerde (soprano) yukarı doğru toniğe çözülmesi beklenir. Yeden sesinin ikilenmesi ise paralel sekizlilere yol açabileceğinden kaçınılan bir uygulamadır.",
+     "l": 3
+    },
+    {
+     "q": "Dört sesli armonide kök konumdaki majör bir akorda dört partiyi oluşturmak için en sık ikilenen ses hangisidir?",
+     "o": [
+      "Akorun yedilisi",
+      "Akorun beşlisinin yarım ses tizi",
+      "Akorun üçlüsü",
+      "Akorun kök sesi",
+      "Yeden sesi"
+     ],
+     "a": 3,
+     "e": "Kök konumdaki akorlarda ikilenmesi en doğal ses kök sestir; bu, akorun işlevini güçlendirir. Majör akorda üçlünün (özellikle yeden ise) ikilenmesinden genellikle kaçınılır. Yedili ses bir disonanstır ve ikilenmez.",
+     "l": 2
+    },
+    {
+     "q": "Minör tonda iv derece akorunun birinci çevriminden (iv6) dominant akoruna (V) giderek basın yarım ses inmesiyle oluşan yarım kadans türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Frig kadansı",
+      "Plagal kadans",
+      "Aldatıcı kadans",
+      "Tam (otantik) kadans",
+      "Pikardi kadansı"
+     ],
+     "a": 0,
+     "e": "Frig kadansında bas, iv6 akorundan V akoruna altıncı dereceden beşinci dereceye yarım ses iner (La minörde Fa–Mi). Bu iniş Frig modunun karakteristik yarım ses inişini andırdığı için bu adı alır. Dominantta durduğu için bir yarım kadanstır.",
+     "l": 3
+    },
+    {
+     "q": "Do majörden Sol majöre geçen bir eserde, her iki tonda da bulunan La minör akorunun (Do majörde vi, Sol majörde ii) geçiş noktası olarak kullanılmasına ne ad verilir?",
+     "o": [
+      "Enarmonik değişim (sesin yeniden yazımıyla)",
+      "Kromatik değişim",
+      "Ortak (pivot) akorla değişim",
+      "Pikardi üçlüsü",
+      "Ani (doğrudan) değişim"
+     ],
+     "a": 2,
+     "e": "Ortak akorla (diyatonik) değişimde iki tonda da yer alan bir akor köprü görevi görür; önce eski tonda bir işlevle duyulur, sonra yeni tonda başka bir işlevle yorumlanır. Ani değişimde böyle bir hazırlık yapılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Barok bir eserin sürekli bas partisini çalan öğrenci Ece, bas notasının altında '4/2' şifresini görüyor. Bu şifre dominant yedili akorun hangi konumunu gösterir?",
+     "o": [
+      "Akorun çevrimsiz üç sesli biçimi",
+      "Kök konum; basta kök ses vardır",
+      "İkinci çevrim; basta beşli vardır",
+      "Üçüncü çevrim; basta yedili",
+      "Birinci çevrim; basta üçlü vardır"
+     ],
+     "a": 3,
+     "e": "Yedili akorların çevrim şifreleri 7 (kök konum), 6/5 (birinci çevrim), 4/3 (ikinci çevrim) ve 4/2 (üçüncü çevrim) biçimindedir. 4/2 konumunda basta akorun yedilisi bulunur ve bu ses genellikle aşağı doğru çözülür.",
+     "l": 3
+    },
+    {
+     "q": "Fa anahtarıyla yazılmış dizekte dördüncü çizgi üzerindeki nota hangisidir?",
+     "o": [
+      "Sol",
+      "Fa",
+      "La",
+      "Re",
+      "Do"
+     ],
+     "a": 1,
+     "e": "Fa anahtarı adını, iki noktası arasında kalan dördüncü çizgiye Fa sesini yerleştirmesinden alır. Bu anahtarda çizgiler aşağıdan yukarıya Sol–Si–Re–Fa–La'dır.",
+     "l": 1
+    },
+    {
+     "q": "Akort ayarı yapan öğretmen Rıza, La sesinin frekansını 440 Hz alarak üzerindeki saf (doğal) tam beşlinin frekansını 3:2 oranıyla hesaplıyor. Elde edilecek değer kaç Hz'dir?",
+     "o": [
+      "293",
+      "550",
+      "586",
+      "660",
+      "880"
+     ],
+     "a": 3,
+     "e": "Saf tam beşli 3:2 frekans oranına sahiptir: 440 × 3/2 = 660 Hz. 880 Hz bir oktav üstüdür (2:1). Eşit tamperamanda beşli bu saf değerden çok az pestir.",
+     "l": 2
+    },
+    {
+     "q": "Do temel sesinin doğuşkan (harmonik) serisinde, temel ses birinci doğuşkan sayıldığında beşinci doğuşkan hangi sestir?",
+     "o": [
+      "İki oktav üstteki Do",
+      "İki oktav üstteki Sol",
+      "Bir oktav üstteki Sol",
+      "Bir oktav üstteki Mi",
+      "İki oktav üstteki Mi"
+     ],
+     "a": 4,
+     "e": "Do'nun doğuşkan serisi: 1. Do, 2. bir oktav üstteki Do, 3. Sol, 4. iki oktav üstteki Do, 5. iki oktav üstteki Mi, 6. Sol şeklinde ilerler. Beşinci doğuşkan, temel sesin frekansının beş katıdır ve majör akorun üçlüsünü verir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki çalgılardan hangisi yazıldığı yükseklikte duyulan (aktarımsız, 'Do çalgısı' olarak adlandırılan) bir çalgıdır?",
+     "o": [
+      "Obua",
+      "Si♭ klarnet",
+      "Si♭ trompet",
+      "Fa korno",
+      "Mi♭ alto saksofon"
+     ],
+     "a": 0,
+     "e": "Obua, flüt ve keman gibi çalgılar yazıldığı perdede duyulur. Si♭ klarnet ve trompet yazılandan büyük ikili pes, Fa korno tam beşli pes, Mi♭ alto saksofon büyük altılı pes duyulur; bunlar aktarımlı (transpoze) çalgılardır.",
+     "l": 2
+    },
+    {
+     "q": "Blok flüt öğrencisi Ayşe, aynı ölçüde önce Fa# olarak çaldığı notanın bir sonraki Fa'sının önünde ♮ işaretini görüyor. Bu işaret nasıl yorumlanmalıdır?",
+     "o": [
+      "Nota iki yarım ses tizleştirilir.",
+      "Önceki değiştirme kaldırılır, nota doğal Fa çalınır.",
+      "Nota çalınmadan susulur ve sonraki ölçüye geçilir.",
+      "Nota bir oktav tiz çalınır.",
+      "Notanın süresi iki katına çıkarılır."
+     ],
+     "a": 1,
+     "e": "Natürel (bekar) işareti, donanımdan ya da aynı ölçüdeki önceki rastlantısal işaretten gelen diyez veya bemolü geçersiz kılar; nota doğal hâliyle seslendirilir. İki yarım ses tizleştirme çift diyezle gösterilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir ezgide yapı bakımından birbirine bağlı notaların üzerine çizilen eğri çizginin (ses bağı, legato bağı) uzatma bağından farkı aşağıdakilerden hangisidir?",
+     "o": [
+      "Notaların bir oktav tizde çalınmasını gösterir.",
+      "Notaların kesik ve kısa çalınmasını gösterir.",
+      "Farklı perdeleri bağlar, akıcı çalmayı gösterir.",
+      "Notaların hiç çalınmamasını gösterir.",
+      "Yalnız aynı yükseklikteki iki notayı bağlayıp sürelerini toplar."
+     ],
+     "a": 2,
+     "e": "Ses bağı (legato bağı) farklı perdelerdeki notaları birbirine bağlar ve aralarında kesinti olmadan, akıcı biçimde seslendirilmelerini ister. Uzatma bağı ise aynı yükseklikteki iki notayı bağlayarak sürelerini toplar; ikinci nota yeniden çalınmaz.",
+     "l": 1
+    },
+    {
+     "q": "Okul bandosunu yöneten öğretmen Ozan, Mi♭ majör tonundaki bir marşın bitişinden önce dominant (V) akorunu yazacak. Bu akorun sesleri hangisidir?",
+     "o": [
+      "Si♭ – Re♭ – Fa",
+      "Si – Re# – Fa#",
+      "La♭ – Do – Mi♭",
+      "Sol – Si♭ – Re",
+      "Si♭ – Re – Fa"
+     ],
+     "a": 4,
+     "e": "Mi♭ majör dizisi Mi♭–Fa–Sol–La♭–Si♭–Do–Re'dir; beşinci derece Si♭'dir. Si♭ üzerine dizi sesleriyle kurulan Si♭–Re–Fa majör akoru dominanttır. La♭–Do–Mi♭ alt dominant (IV) akordur.",
+     "l": 2
+    },
+    {
+     "q": "Keman öğrencisi Elçin, Do minör tonunda doğal minör dizisini çalışıyor. Bu dizinin altıncı ve yedinci dereceleri hangi seslerdir?",
+     "o": [
+      "La♭ ve Si♭",
+      "La ve Si",
+      "La ve Si♭",
+      "Sol ve La♭ (beşinci ve altıncı)",
+      "La♭ ve Si"
+     ],
+     "a": 0,
+     "e": "Do doğal minör dizisi Do–Re–Mi♭–Fa–Sol–La♭–Si♭'dir; altıncı ve yedinci dereceler La♭ ve Si♭'dir. Armonik minörde yedinci derece Si'ye, melodik minörün çıkışında altıncı ve yedinci dereceler La ve Si'ye yükselir.",
+     "l": 2
+    },
+    {
+     "q": "Koro öğretmeni Gül, öğrencilerine aralık işitme çalışmasında 'Bir şarkının ilk iki sesi gibi' örneklerle aralıkları tanıtıyor. Kulakla aralık tanımada en çok güçlük çekilen aralıklardan olan ve 6 yarım ses içeren aralık hangisidir?",
+     "o": [
+      "Tam sekizli",
+      "Tam beşli",
+      "Artık dörtlü (triton)",
+      "Büyük üçlü",
+      "Küçük ikili (en dar diyatonik aralık)"
+     ],
+     "a": 2,
+     "e": "Artık dörtlü ya da eksik beşli olarak yazılan 6 yarım seslik aralık 'triton' olarak da adlandırılır; oktavı tam ikiye böler ve kararsız, gergin tınısıyla bilinir. Tam beşli 7, büyük üçlü 4, küçük ikili 1 yarım sestir.",
+     "l": 2
+    },
+    {
+     "q": "İşlevsel armonide Do majör tonundaki La minör akoru (vi) genellikle hangi işlev grubunda değerlendirilir ve aldatıcı kadansta hangi akorun yerini alır?",
+     "o": [
+      "Alt dominant işlevli; IV'ün yerine her kadansta zorunlu olarak kullanılır.",
+      "Hiçbir işlev grubuna girmez, yalnız modülasyonda kullanılır.",
+      "Dominant işlevli; I'den sonra V'in yerini alır.",
+      "Dominant işlevli; yeden sesi içerdiği için toniğe çözülür.",
+      "Tonik işlevli; V'ten sonra I'in yerini alır."
+     ],
+     "a": 4,
+     "e": "vi derece akoru tonikle iki ortak ses paylaştığı (La–Do–Mi ile Do–Mi–Sol) için tonik işlevli kabul edilir; aldatıcı kadansta V'ten sonra beklenen I yerine gelir. Do majörde yeden sesi (Si) bu akorda bulunmaz.",
+     "l": 2
     }
    ]
   },
@@ -2893,6 +3517,630 @@
      ],
      "a": 0,
      "e": "Dengeli cümle yapısı, homofonik doku, basso continuonun ortadan kalkması ve dört bölümlü senfoni Klasik dönemin (yaklaşık 1750-1820) tipik özellikleridir; klarnet de bu dönemde orkestraya yerleşmiştir. Barok'ta sürekli bas temel öğedir; Rönesans ve Orta Çağ'da senfoni türü yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Gregoryen ilahileri adını, geleneksel anlatıya göre kilise ezgilerinin derlenip düzenlenmesiyle ilişkilendirilen hangi kişiden alır?",
+     "o": [
+      "Martin Luther",
+      "Hildegard von Bingen",
+      "Papa I. Gregorius",
+      "Guillaume de Machaut",
+      "Guido d'Arezzo"
+     ],
+     "a": 2,
+     "e": "Gregoryen ilahileri, geleneğe göre ezgilerin düzenlenmesini başlattığı kabul edilen Papa I. Gregorius'un adıyla anılır; bugünkü repertuvarın büyük kısmı aslında sonraki yüzyıllarda biçimlenmiştir. Guido d'Arezzo nota yazımı ve solfej heceleriyle tanınır.",
+     "l": 1
+    },
+    {
+     "q": "14. yüzyılda yeni nota değerleri ve ritim olanaklarını savunan ve döneme adını veren 'Ars Nova' adlı kuramsal incelemenin yazarı olarak bilinen besteci-kuramcı kimdir?",
+     "o": [
+      "Giovanni Pierluigi da Palestrina",
+      "Pérotin",
+      "Johannes Ockeghem",
+      "Philippe de Vitry",
+      "Guillaume Dufay"
+     ],
+     "a": 3,
+     "e": "'Ars Nova' (Yeni Sanat) incelemesi Philippe de Vitry'ye atfedilir; bu kavram 13. yüzyılın 'Ars Antiqua'sından ayrılan yeni ritim anlayışını anlatır. Pérotin Notre Dame okulunun, Dufay ve Ockeghem 15. yüzyılın bestecileridir.",
+     "l": 3
+    },
+    {
+     "q": "Notre Dame okulu bestecilerinin organumlarında ritmin belirli uzun-kısa kalıplarının yinelenmesiyle düzenlendiği sisteme ne ad verilir?",
+     "o": [
+      "Hemiola",
+      "Basso continuo",
+      "İzoritmi",
+      "Ritornello",
+      "Ritmik modlar"
+     ],
+     "a": 4,
+     "e": "Ritmik modlar, uzun ve kısa değerlerin şiir ölçülerine benzer kalıplar hâlinde yinelendiği sistemdir ve Notre Dame okulunda (12-13. yüzyıl) kullanılmıştır. İzoritmi ise 14. yüzyılda motetlerde talea ve color yinelemesine dayanan ileri bir tekniktir.",
+     "l": 3
+    },
+    {
+     "q": "Orta Çağ müziği sunumu hazırlayan öğrenci Ece, trubadurların kuzeydeki karşılığı olan ve eski Fransızca (langue d'oïl) şarkılar söyleyen şair-müzisyenleri anlatacaktır. Bu sanatçılara ne ad verilir?",
+     "o": [
+      "Truverler",
+      "Kastratolar",
+      "Minnesingerler",
+      "Kantorlar",
+      "Meistersingerler"
+     ],
+     "a": 0,
+     "e": "Truverler Kuzey Fransa'da, trubadurlar ise Güney Fransa'da Oksitanca ile yazıp söyleyen şair-müzisyenlerdir. Minnesingerler Almanca konuşulan bölgelerdeki karşılıklarıdır; kantor kilise müziği yöneticisidir.",
+     "l": 2
+    },
+    {
+     "q": "Orta Çağ'da Almanca konuşulan bölgelerde saray aşkını konu alan şarkılar söyleyen şövalye kökenli şair-müzisyenlere ne ad verilir?",
+     "o": [
+      "Trubadur",
+      "Minnesinger",
+      "Truver",
+      "Kastrato",
+      "Jongleur (gezgin çalgıcı)"
+     ],
+     "a": 1,
+     "e": "Minnesingerler (Minne: saray aşkı) Almanca konuşulan bölgelerin şövalye şair-müzisyenleridir. Trubadur ve truverler Fransa'da, jonglörler ise gezgin eğlendirici ve çalgıcılardır.",
+     "l": 2
+    },
+    {
+     "q": "13. yüzyılda organumun belirli bölümlerinde üst seslere yeni metinler eklenmesiyle ortaya çıkan ve adını Fransızca 'sözcük' anlamına gelen bir kelimeden aldığı düşünülen çok sesli vokal tür hangisidir?",
+     "o": [
+      "Lied",
+      "Motet",
+      "Oratoryo",
+      "Madrigal",
+      "Kantat"
+     ],
+     "a": 1,
+     "e": "Motet, Notre Dame organumlarının clausula bölümlerindeki üst seslere metin (mot) eklenmesiyle doğmuş; zamanla farklı seslerde farklı metinlerin aynı anda söylendiği bir türe dönüşmüştür. Madrigal Rönesans'ın laik şiire dayalı türüdür.",
+     "l": 3
+    },
+    {
+     "q": "Rönesans müziğini işleyen öğretmen Zeynep, 15. yüzyılda kuzey Fransa ve bugünkü Belçika-Hollanda bölgesinden yetişip Avrupa'ya yayılan çok sesli müzik geleneğinin temsilcilerini sıralıyor. Aşağıdakilerden hangisi bu geleneğin (Franko-Flaman okulu) temsilcileri olarak birlikte verilmiştir?",
+     "o": [
+      "Léonin, Pérotin ve Guillaume de Machaut",
+      "Debussy, Ravel, Satie",
+      "Dufay, Ockeghem, Josquin des Prez",
+      "Bach, Handel, Telemann",
+      "Haydn, Mozart, Beethoven"
+     ],
+     "a": 2,
+     "e": "Dufay, Ockeghem ve Josquin des Prez Franko-Flaman okulunun önde gelen bestecileridir; taklitli polifoniyi geliştirmişlerdir. Bach, Handel ve Telemann Barok; Haydn, Mozart ve Beethoven Klasik dönem bestecileridir. Léonin ve Pérotin Notre Dame okuluna aittir.",
+     "l": 2
+    },
+    {
+     "q": "Rönesans meslerinde önceden var olan bir ezginin (çoğunlukla Gregoryen ilahisi ya da halk şarkısı) genellikle tenor partisinde uzun değerlerle yerleştirilip tüm bölümlerin buna dayandırılmasına ne ad verilir?",
+     "o": [
+      "Ritornello",
+      "Leitmotiv",
+      "Basso continuo (sürekli bas)",
+      "Sprechstimme",
+      "Cantus firmus tekniği"
+     ],
+     "a": 4,
+     "e": "Cantus firmus (sabit ezgi) mesinde önceden var olan bir ezgi bir partide, çoğunlukla tenorda, uzun değerlerle sunulur ve diğer sesler bunun çevresinde örülür. Leitmotiv Wagner operalarında, Sprechstimme 20. yüzyılda kullanılan bir tekniktir.",
+     "l": 2
+    },
+    {
+     "q": "Var olan bir çok sesli eserin (örneğin bir motet ya da şansonun) yalnız tek bir ezgisi değil, birden çok sesi ve dokusu kullanılarak yeni bir mes bestelenmesine ne ad verilir?",
+     "o": [
+      "Parodi (taklit) mes",
+      "Requiem",
+      "Gregoryen mes",
+      "Oratoryo",
+      "Cantus firmus mesi (tek ezgiye dayalı)"
+     ],
+     "a": 0,
+     "e": "Parodi mesinde kaynak eserin çok sesli dokusunun bütünü malzeme olarak kullanılır; özellikle 16. yüzyılda yaygınlaşmıştır. Cantus firmus mesinde ise yalnız tek bir ezgi temel alınır.",
+     "l": 3
+    },
+    {
+     "q": "Bir Rönesans madrigalini inceleyen öğrenci Kaan, 'göğe yükselir' sözcüklerinde ezginin tize çıktığını, 'iç çekiş' sözcüğünde ise ezginin aralarla bölündüğünü fark ediyor. Söz anlamının müzikle resmedildiği bu tekniğe ne ad verilir?",
+     "o": [
+      "İzoritmi",
+      "Hemiola",
+      "Organum",
+      "Söz resmi (madrigalizm)",
+      "Basso ostinato (yinelenen bas)"
+     ],
+     "a": 3,
+     "e": "Madrigallerde sözcüklerin anlamının ezgi, ritim ve armoniyle doğrudan betimlenmesine söz resmi (madrigalizm) denir; örneğin yükselme sözcüğünde çıkıcı ezgi, ölüm sözcüğünde disonans kullanılır. Hemiola ritmik vurgu kaymasıdır.",
+     "l": 2
+    },
+    {
+     "q": "İngiliz Rönesans bestecisi Thomas Tallis'in, kırk ayrı vokal partiden oluşan ve olağanüstü geniş dokusuyla tanınan motetinin adı aşağıdakilerden hangisidir?",
+     "o": [
+      "Messe de Nostre Dame",
+      "Missa Papae Marcelli",
+      "Ave Maria... virgo serena",
+      "Ordo Virtutum",
+      "Spem in alium"
+     ],
+     "a": 4,
+     "e": "'Spem in alium' kırk sesli yapısıyla Rönesans çok sesliliğinin en çarpıcı örneklerindendir. Missa Papae Marcelli Palestrina'nın, Messe de Nostre Dame Machaut'nun, Ordo Virtutum Hildegard von Bingen'in eseridir.",
+     "l": 3
+    },
+    {
+     "q": "Rönesans topluluk kaydı dinleten öğretmen Mert, öğrencilerine perdeli klavyesi olan, yayla çalınan, küçük boyları bile dizler arasında ya da bacak üzerinde dik tutulan yaylı çalgı ailesini tanıtıyor. Bu çalgı ailesi hangisidir?",
+     "o": [
+      "Keman ailesi (perdesiz klavyeli)",
+      "Klavsen ailesi",
+      "Viyol (viola da gamba) ailesi",
+      "Lavta ailesi",
+      "Arp ailesi"
+     ],
+     "a": 2,
+     "e": "Viyoller (viola da gamba) Rönesans ve Barok dönemde yaygın, perdeli, yayla çalınan ve dik tutulan yaylı çalgılardır. Keman ailesinin klavyesi perdesizdir; lavta ise mızrapla ya da parmakla çalınan telli bir çalgıdır.",
+     "l": 2
+    },
+    {
+     "q": "17. yüzyılın başında Mantova sarayında sahnelenen ve günümüz repertuvarında hâlâ yer alan en erken operalardan biri sayılan 'L'Orfeo' hangi bestecinin eseridir?",
+     "o": [
+      "Claudio Monteverdi",
+      "Antonio Vivaldi",
+      "Henry Purcell",
+      "Jacopo Peri",
+      "Christoph Willibald Gluck"
+     ],
+     "a": 0,
+     "e": "'L'Orfeo' Monteverdi'nin eseridir ve resitatif, arya, koro ve zengin çalgı kullanımıyla erken operanın en önemli örneklerindendir. Gluck da aynı mitosu işleyen bir opera yazmıştır, ancak 18. yüzyılda. Peri Floransa'daki ilk opera denemeleriyle anılır.",
+     "l": 2
+    },
+    {
+     "q": "Barok dönem sunumu hazırlayan öğrenci Yağmur, uzun yıllar Venedik'teki bir kız yetimhanesinin (Ospedale della Pietà) müzik eğitimini yöneten ve saç renginden dolayı 'Kızıl Rahip' olarak anılan besteciyi anlatıyor. Bu besteci kimdir?",
+     "o": [
+      "Arcangelo Corelli",
+      "Antonio Vivaldi",
+      "Giovanni Gabrieli",
+      "Claudio Monteverdi",
+      "Domenico Scarlatti"
+     ],
+     "a": 1,
+     "e": "Vivaldi rahip olarak yetiştirilmiş, kızıl saçları nedeniyle 'il Prete Rosso' diye anılmış ve Pietà'nın öğrencileri için çok sayıda konçerto yazmıştır. Corelli trio sonat ve concerto grosso, Scarlatti klavsen sonatları, Gabrieli Venedik çok koroluk müziğiyle tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Uzun süre Londra'da İtalyan operaları besteleyen, bu türe ilginin azalmasıyla birlikte İngilizce oratoryolara yönelerek büyük başarı kazanan Alman doğumlu Barok besteci kimdir?",
+     "o": [
+      "Henry Purcell",
+      "Georg Philipp Telemann",
+      "Johann Sebastian Bach",
+      "G. F. Handel",
+      "Jean-Baptiste Lully"
+     ],
+     "a": 3,
+     "e": "Handel Londra'da önce İtalyan opera serialarıyla tanınmış, ardından İngilizce oratoryolarla (Mesih bunlardan biridir) büyük başarı kazanmıştır. Bach ömrünü Almanya'da geçirmiştir; Purcell İngiliz, Lully Fransız sarayına bağlı bir bestecidir.",
+     "l": 2
+    },
+    {
+     "q": "Klavsen için yazılmış, bir arya ile onu izleyen otuz çeşitlemeden oluşan ve sonunda aryanın yinelendiği ünlü eser aşağıdakilerden hangisidir?",
+     "o": [
+      "Brandenburg Konçertoları – J. S. Bach",
+      "Dört Mevsim – Vivaldi",
+      "Goldberg Çeşitlemeleri – J. S. Bach",
+      "İyi Düzenlenmiş Klavye – J. S. Bach",
+      "Su Müziği – Handel"
+     ],
+     "a": 2,
+     "e": "Goldberg Çeşitlemeleri, bir aryanın bas yapısına dayanan otuz çeşitleme ve sonda aryanın yinelenmesinden oluşur. İyi Düzenlenmiş Klavye prelüd ve füglerden, Brandenburg Konçertoları ise farklı çalgı gruplarına yazılmış konçertolardan oluşur.",
+     "l": 2
+    },
+    {
+     "q": "Barok'tan Klasik döneme geçişte, ani duygu değişimlerini ve kişisel ifadeyi öne çıkaran 'duyarlı üslup' (Empfindsamer Stil) ile en çok anılan besteci kimdir?",
+     "o": [
+      "Claudio Monteverdi",
+      "C. P. E. Bach",
+      "Arnold Schoenberg",
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi"
+     ],
+     "a": 1,
+     "e": "J. S. Bach'ın oğlu C. P. E. Bach, özellikle klavye eserlerinde beklenmedik armoniler, ani dinamik ve duygu değişimleriyle duyarlı üslubun temsilcisidir; Haydn ve Mozart'ı etkilemiştir. Babası Barok kontrpuanın doruk ismidir.",
+     "l": 3
+    },
+    {
+     "q": "J. S. Bach'ın oğullarından, uzun süre Londra'da yaşadığı için 'Londra Bach'ı' olarak anılan ve çocukluk çağındaki Mozart'ı etkilediği bilinen besteci kimdir?",
+     "o": [
+      "Johann Christoph Friedrich Bach",
+      "Johann Sebastian Bach",
+      "Carl Philipp Emanuel Bach",
+      "Johann Christian Bach",
+      "Wilhelm Friedemann Bach"
+     ],
+     "a": 3,
+     "e": "Johann Christian Bach Londra'da çalışmış, galant üslubun önemli temsilcilerinden olmuş ve küçük Mozart'ın Londra ziyaretinde onunla tanışarak üslubunu etkilemiştir. C. P. E. Bach ise Berlin ve Hamburg'da çalışmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Okul törenleri için ulusal marşları araştıran öğrenci Selin, Haydn'ın bir yaylı dörtlüsünün ağır bölümünde çeşitlemelerle işlenen ve bugün Almanya'nın ulusal marşında kullanılan ezgiyi buluyor. Bu eser hangi adla tanınır?",
+     "o": [
+      "Saat Senfonisi",
+      "Veda Senfonisi (Fa# minör)",
+      "Kuş Dörtlüsü",
+      "Sürpriz Senfonisi",
+      "İmparator Dörtlüsü"
+     ],
+     "a": 4,
+     "e": "Haydn'ın 'İmparator' adıyla bilinen yaylı dörtlüsünün ağır bölümü, onun imparator için yazdığı bir marş ezgisi üzerine çeşitlemelerdir; bu ezgi bugün Almanya'nın ulusal marşında kullanılmaktadır. Sürpriz ve Veda senfoni, dörtlü değildir.",
+     "l": 2
+    },
+    {
+     "q": "Mozart'ın ölümü nedeniyle yarım kalan ve büyük ölçüde öğrencisi Franz Xaver Süssmayr tarafından tamamlanan eseri aşağıdakilerden hangisidir?",
+     "o": [
+      "Requiem (Re minör)",
+      "Sihirli Flüt",
+      "Figaro'nun Düğünü",
+      "Küçük Bir Gece Müziği",
+      "Jüpiter Senfonisi"
+     ],
+     "a": 0,
+     "e": "Mozart Re minör Requiem'i bitiremeden ölmüş; eser eşi Constanze'nin isteğiyle öğrencisi Süssmayr tarafından tamamlanmıştır. Sihirli Flüt ve Figaro'nun Düğünü tamamlanmış operalardır.",
+     "l": 2
+    },
+    {
+     "q": "Piyano öğrencisi Arda'nın okul konserinde çalacağı, mehter müziğinin etkisini yansıtan ve Mozart'ın La majör piyano sonatının son bölümü olan ünlü parça hangisidir?",
+     "o": [
+      "Küçük Bir Gece Müziği",
+      "Atina Harabeleri Uvertürü – Beethoven",
+      "Saraydan Kız Kaçırma Uvertürü",
+      "Für Elise",
+      "Rondo alla turca"
+     ],
+     "a": 4,
+     "e": "Mozart'ın La majör piyano sonatının son bölümü 'alla turca' başlığını taşır ve mehterin canlı, vurgulu karakterini Batı piyano diline yansıtır. Saraydan Kız Kaçırma, Mozart'ın Türk temalı bir operasıdır; sonat bölümü değildir.",
+     "l": 2
+    },
+    {
+     "q": "Beethoven'ın tamamladığı tek opera aşağıdakilerden hangisidir?",
+     "o": [
+      "Der Freischütz",
+      "Don Giovanni",
+      "Fidelio",
+      "Orfeo ve Euridice",
+      "Sihirli Flüt"
+     ],
+     "a": 2,
+     "e": "Fidelio, Beethoven'ın özgürlük ve sadakat temalarını işleyen tek operasıdır. Sihirli Flüt ve Don Giovanni Mozart'ın, Der Freischütz Weber'in, Orfeo ve Euridice Gluck'un eseridir.",
+     "l": 1
+    },
+    {
+     "q": "Beethoven'ın Do# minör piyano sonatı (No. 14) yaygın olarak 'Ay Işığı' adıyla bilinir. Bu adla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ad besteciye ait değildir; sonradan bir eleştirmenin benzetmesiyle yaygınlaşmıştır.",
+      "Eser orkestra için yazılmış bir senfonik şiirdir.",
+      "Beethoven eseri bir ay tutulmasını betimlemek için yazmış ve adını kendisi koymuştur.",
+      "Ad, eserin bir opera sahnesinden alınmasından kaynaklanır.",
+      "Ad, eserin yalnız gece konserlerinde çalınmasının zorunlu olmasından gelir."
+     ],
+     "a": 0,
+     "e": "'Ay Işığı' adı Beethoven'a ait değildir; ölümünden sonra şair-eleştirmen Ludwig Rellstab'ın ilk bölümü bir göl üzerindeki ay ışığına benzetmesiyle yaygınlaşmıştır. Eser bir piyano sonatıdır, orkestra eseri değildir.",
+     "l": 3
+    },
+    {
+     "q": "Schubert'in iki bölümü tamamlanmış, diğer bölümleri bitirilmemiş Si minör senfonisi hangi adla tanınır?",
+     "o": [
+      "Pastoral Senfoni",
+      "Bitmemiş Senfoni",
+      "Yeni Dünya Senfonisi",
+      "Fantastik Senfoni",
+      "Kahramanlık (Eroica) Senfonisi"
+     ],
+     "a": 1,
+     "e": "Schubert'in Si minör senfonisi yalnız iki bölümü tamamlandığı için 'Bitmemiş' adıyla anılır. Pastoral ve Eroica Beethoven'ın, Yeni Dünya Dvořák'ın, Fantastik Senfoni Berlioz'un eseridir.",
+     "l": 1
+    },
+    {
+     "q": "Alman halk masallarından beslenen orman, avcılar ve doğaüstü güçleri işleyen, Alman Romantik operasının öncüsü sayılan 'Der Freischütz' hangi bestecinin eseridir?",
+     "o": [
+      "Richard Wagner",
+      "Robert Schumann",
+      "Felix Mendelssohn Bartholdy",
+      "Carl Maria von Weber",
+      "Ludwig van Beethoven"
+     ],
+     "a": 3,
+     "e": "Weber'in Der Freischütz'ü Almanca, halk ezgilerinden beslenen ve doğaüstü öğeler içeren yapısıyla Alman Romantik operasının temel eserlerindendir; Wagner'i de etkilemiştir. Rossini İtalyan operasıyla tanınır.",
+     "l": 2
+    },
+    {
+     "q": "Okul korosunun opera kulübünde öğretmen Burcu, 'güzel şarkı söyleme' anlamına gelen, uzun ve süslü ezgileri, nefes denetimi ve ses güzelliğini öne çıkaran 19. yüzyıl başı İtalyan opera anlayışını tanıtıyor. Bu anlayış ve temsilcileri hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Bel canto – Rossini, Bellini, Donizetti",
+      "Gesamtkunstwerk – Wagner, Liszt, Strauss",
+      "Ars Nova – Machaut, Vitry, Landini",
+      "Verismo – Mascagni, Leoncavallo, Puccini",
+      "Singspiel – Mozart, Weber, Beethoven"
+     ],
+     "a": 0,
+     "e": "Bel canto operası ses güzelliğine, virtüöz süslemeye ve legato şarkı söylemeye dayanır; Rossini, Bellini ve Donizetti başlıca temsilcileridir. Verismo ise 19. yüzyıl sonunda gündelik yaşamın sert gerçekliğini işleyen akımdır.",
+     "l": 2
+    },
+    {
+     "q": "'La Bohème', 'Tosca' ve 'Madama Butterfly' operalarının bestecisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Richard Wagner",
+      "Georges Bizet",
+      "Giacomo Puccini",
+      "Giuseppe Verdi",
+      "Gioachino Rossini"
+     ],
+     "a": 2,
+     "e": "Bu üç opera Puccini'nindir; güçlü ezgileri ve dramatik etkileriyle İtalyan operasının en çok seslendirilen örnekleri arasındadır. Verdi Aida, Rigoletto ve La Traviata ile; Bizet Carmen ile tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 19. yüzyılda Rus ulusal müziğini geliştirmeyi amaçlayan 'Rus Beşleri' (Güçlü Topluluk) arasında yer almaz?",
+     "o": [
+      "Aleksandr Borodin",
+      "Pyotr İlyiç Çaykovski",
+      "Modest Mussorgsky",
+      "Mili Balakirev",
+      "Nikolay Rimsky-Korsakov"
+     ],
+     "a": 1,
+     "e": "Rus Beşleri; Balakirev, Cui, Mussorgsky, Rimsky-Korsakov ve Borodin'den oluşur. Çaykovski Rus besteci olmakla birlikte Batı Avrupa geleneğine daha yakın görülür ve bu grubun üyesi değildir.",
+     "l": 2
+    },
+    {
+     "q": "Disiplinlerarası bir etkinlikte edebiyat öğretmeniyle çalışan müzik öğretmeni Aslı, 'Binbir Gece Masalları'ndan esinlenen ve solo kemanın anlatıcı kadını simgelediği senfonik süiti dinletiyor. Eser ve bestecisi hangisidir?",
+     "o": [
+      "Bolero – Ravel",
+      "Bir Sergiden Tablolar – Mussorgsky",
+      "Moldau – Smetana",
+      "Şehrazat – Rimsky-Korsakov",
+      "Gezegenler – Holst"
+     ],
+     "a": 3,
+     "e": "Rimsky-Korsakov'un Şehrazat süitinde solo keman masalları anlatan Şehrazat'ı simgeler; eser parlak orkestrasyonuyla tanınır. Rimsky-Korsakov aynı zamanda Rus Beşleri'nin üyesidir.",
+     "l": 1
+    },
+    {
+     "q": "İlkokul öğrencilerine dinleme etkinliği hazırlayan öğretmen Nur, Ibsen'in oyunu için yazılmış sahne müziğinden 'Dağ Kralının Sarayında' bölümünü dinletiyor. Bu müziğin bestecisi ve ülkesi hangisidir?",
+     "o": [
+      "Edward Elgar – İngiltere",
+      "Bedřich Smetana – Çekya",
+      "Jean Sibelius – Finlandiya",
+      "Antonín Dvořák – Çekya",
+      "Edvard Grieg – Norveç"
+     ],
+     "a": 4,
+     "e": "'Dağ Kralının Sarayında' Grieg'in Peer Gynt sahne müziğinin bir bölümüdür ve giderek hızlanan, güçlenen yapısıyla çocukların ilgisini çeker. Grieg Norveç ulusal okulunun en önemli bestecisidir.",
+     "l": 1
+    },
+    {
+     "q": "Ülkesinin bağımsızlık duygularıyla özdeşleşen 'Finlandia' adlı senfonik şiirin bestecisi kimdir?",
+     "o": [
+      "Mihail Glinka",
+      "Jean Sibelius",
+      "Carl Nielsen",
+      "Edvard Grieg",
+      "Bedřich Smetana"
+     ],
+     "a": 1,
+     "e": "Finlandia, Jean Sibelius'un eseridir ve Fin ulusal kimliğinin simgelerinden biri hâline gelmiştir. Grieg Norveçli, Nielsen Danimarkalı, Smetana Çek, Glinka Rus bestecidir.",
+     "l": 1
+    },
+    {
+     "q": "Her biri bir arkadaşının müzikal portresi olan ve teması üzerinde 'gizemli' bir yapı bulunduğu ileri sürülen 'Enigma Çeşitlemeleri' hangi İngiliz bestecinin eseridir?",
+     "o": [
+      "Ralph Vaughan Williams",
+      "Henry Purcell",
+      "Edward Elgar",
+      "Gustav Holst",
+      "Benjamin Britten"
+     ],
+     "a": 2,
+     "e": "Enigma Çeşitlemeleri Elgar'ındır; her çeşitleme bestecinin çevresinden birini betimler. Britten Gençler İçin Orkestra Rehberi, Holst Gezegenler süiti ile tanınır; Purcell Barok dönem bestecisidir.",
+     "l": 2
+    },
+    {
+     "q": "'Vals kralı' olarak anılan ve 'Güzel Mavi Tuna' valsiyle tanınan Viyanalı besteci kimdir?",
+     "o": [
+      "Gustav Mahler",
+      "Franz Schubert",
+      "Wolfgang Amadeus Mozart",
+      "Richard Strauss",
+      "Johann Strauss II (oğul)"
+     ],
+     "a": 4,
+     "e": "'Güzel Mavi Tuna' Johann Strauss II'nin (oğul) en ünlü valsidir. Richard Strauss soyadı aynı olmakla birlikte farklı bir Alman bestecidir ve senfonik şiirleri ile operalarıyla tanınır; sık karıştırılır.",
+     "l": 1
+    },
+    {
+     "q": "19. yüzyılın en önemli piyanistlerinden biri olan, kendisi de besteci olan ve eşi Robert Schumann'ın eserlerinin yaygınlaşmasında büyük rol oynayan müzisyen kimdir?",
+     "o": [
+      "Cécile Chaminade",
+      "Fanny Mendelssohn",
+      "Hildegard von Bingen",
+      "Clara Schumann",
+      "Nadia Boulanger"
+     ],
+     "a": 3,
+     "e": "Clara Schumann döneminin en ünlü konser piyanistlerinden biridir; besteci olarak da eserler vermiş, Robert Schumann ve Brahms'ın eserlerinin tanınmasına katkı sağlamıştır. Hildegard Orta Çağ'da, Nadia Boulanger 20. yüzyılda yaşamıştır.",
+     "l": 2
+    },
+    {
+     "q": "Dinleme etkinliğinde öğretmen Hakan, Mallarmé'nin şiirinden esinlenen, solo flütün kromatik ve süzülen bir ezgisiyle açılan ve izlenimci müziğin başlangıç eserlerinden sayılan orkestra eserini dinletiyor. Bu eser hangisidir?",
+     "o": [
+      "Kır Tanrısının Öğleden Sonrası – Debussy",
+      "Gezegenler – Holst",
+      "Bolero – Ravel",
+      "Pierrot Lunaire – Arnold Schoenberg",
+      "Bir Sergiden Tablolar – Mussorgsky"
+     ],
+     "a": 0,
+     "e": "Debussy'nin 'Bir Kır Tanrısının Öğleden Sonrasına Prelüd' adlı eseri solo flütün belirsiz tonlu ezgisiyle açılır; renk, atmosfer ve serbest biçim anlayışıyla izlenimciliğin simgesi olmuştur. Bahar Ayini sert ritimleriyle bambaşka bir estetiğe sahiptir.",
+     "l": 2
+    },
+    {
+     "q": "20. yüzyılın başında Paris'te Erik Satie ve Jean Cocteau'nun etkisinde, Romantik ve izlenimci aşırılıklara karşı yalın ve günlük yaşama yakın bir müzik savunan genç besteciler grubuna ne ad verilir? Poulenc, Milhaud ve Honegger bu grubun üyeleridir.",
+     "o": [
+      "Rus Beşleri",
+      "İkinci Viyana Okulu",
+      "Mannheim Okulu",
+      "Notre Dame Okulu",
+      "Altılar (Les Six)"
+     ],
+     "a": 4,
+     "e": "Altılar (Les Six) Poulenc, Milhaud, Honegger, Auric, Durey ve Tailleferre'den oluşur. İkinci Viyana Okulu Schoenberg ve öğrencilerini, Mannheim Okulu 18. yüzyıl orkestra geleneğini anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Stravinsky'nin 18. yüzyıl İtalyan müziğinden alınan malzemeyle yazdığı 'Pulcinella' balesinde görülen, Barok ve Klasik biçimlere ve dengeye 20. yüzyıl armoni ve ritim anlayışıyla dönme eğilimi hangi akımdır?",
+     "o": [
+      "Minimalizm",
+      "İzlenimcilik",
+      "Dışavurumculuk",
+      "Neoklasisizm",
+      "Verismo"
+     ],
+     "a": 3,
+     "e": "Neoklasisizm, Birinci Dünya Savaşı sonrasında eski biçimlere, açık dokuya ve dengeye dönüşü savunur; Stravinsky'nin Pulcinella'sı bu akımın simge eserlerindendir. Dışavurumculuk Schoenberg ve çevresinin yoğun, atonal anlatımıdır.",
+     "l": 2
+    },
+    {
+     "q": "Çağdaş müzik atölyesinde öğretmen Burak, piyanoda sağ eliyle Do majör, sol eliyle aynı anda Fa# majör akorları çalarak iki farklı tonun birlikte duyulmasını gösteriyor. 20. yüzyılda Milhaud gibi bestecilerin kullandığı bu tekniğe ne ad verilir?",
+     "o": [
+      "Modalite",
+      "Politonalite",
+      "Heterofoni",
+      "Dodekafoni (on iki ton)",
+      "Atonalite"
+     ],
+     "a": 1,
+     "e": "Politonalite (çok tonluluk) iki ya da daha fazla tonun aynı anda kullanılmasıdır; Do majör ile Fa# majörün birlikte çalınması bunun bilinen bir örneğidir. Atonalitede ise ton merkezi bulunmaz; heterofoni aynı ezginin farklı süslemelerle eş zamanlı seslendirilmesidir.",
+     "l": 3
+    },
+    {
+     "q": "İkinci Dünya Savaşı sırasında kuşatma altındaki bir şehirde yazılan ve o şehrin adıyla anılan 7. Senfoni hangi bestecinin eseridir?",
+     "o": [
+      "İgor Stravinsky",
+      "Sergey Prokofyev",
+      "Dmitri Şostakoviç",
+      "Pyotr İlyiç Çaykovski",
+      "Sergey Rahmaninov"
+     ],
+     "a": 2,
+     "e": "Şostakoviç'in 7. Senfonisi 'Leningrad' adıyla bilinir ve savaş yıllarında direnişin simgesi olmuştur. Çaykovski 19. yüzyılda yaşamıştır; Rahmaninov ve Stravinsky Sovyetler dışında yaşamlarını sürdürmüştür.",
+     "l": 2
+    },
+    {
+     "q": "Okul konserine hazırlanan öğretmen Arzu, Mars, Venüs ve Jüpiter gibi bölümlerden oluşan, her bölümün bir gezegenin astrolojik karakterini yansıttığı orkestra süitini programa alıyor. Bu süitin bestecisi kimdir?",
+     "o": [
+      "Gustav Holst",
+      "Edward Elgar",
+      "Gustav Mahler",
+      "Maurice Ravel",
+      "Benjamin Britten"
+     ],
+     "a": 0,
+     "e": "'Gezegenler' süiti İngiliz besteci Gustav Holst'undur; Mars savaş getiren, Venüs barış getiren gibi alt başlıklar taşır. Mahler senfonileri ve şarkı döngüleriyle, Ravel Bolero ve orkestrasyonuyla tanınır.",
+     "l": 1
+    },
+    {
+     "q": "Geç Romantik üslubu 20. yüzyılda sürdüren, güçlü bir piyanist olan ve özellikle 2. Piyano Konçertosu ile tanınan Rus besteci kimdir?",
+     "o": [
+      "Nikolay Rimsky-Korsakov",
+      "Arnold Schoenberg",
+      "Erik Satie",
+      "Sergey Rahmaninov",
+      "Anton Webern"
+     ],
+     "a": 3,
+     "e": "Rahmaninov geniş ezgileri ve zengin armonileriyle geç Romantik geleneği 20. yüzyılda sürdürmüştür; 2. Piyano Konçertosu en çok seslendirilen eserlerindendir. Schoenberg ve Webern on iki ton, Cage deneysel müzikle anılır.",
+     "l": 1
+    },
+    {
+     "q": "Caz, blues ve spiritüel öğelerini opera türüyle birleştiren, Afro-Amerikan bir topluluğun yaşamını anlatan 'Porgy and Bess' hangi bestecinin eseridir?",
+     "o": [
+      "Aaron Copland",
+      "Scott Joplin",
+      "Leonard Bernstein",
+      "Duke Ellington",
+      "George Gershwin"
+     ],
+     "a": 4,
+     "e": "Porgy and Bess, Gershwin'in caz ve halk öğelerini operaya taşıdığı eseridir; 'Summertime' aryası bu eserdendir. Bernstein West Side Story ile, Copland Amerikan halk ezgilerine dayanan baleleriyle tanınır.",
+     "l": 2
+    },
+    {
+     "q": "Bir Shaker ilahisinin ('Simple Gifts') çeşitlemelerle işlendiği ve Amerikan kırsal yaşamını betimleyen 'Appalachian Spring' (Appalaş Baharı) balesinin bestecisi kimdir?",
+     "o": [
+      "Leonard Bernstein",
+      "Aaron Copland",
+      "Philip Glass",
+      "Charles Ives",
+      "George Gershwin"
+     ],
+     "a": 1,
+     "e": "Appalachian Spring, Copland'ın Amerikan halk ezgilerinden yararlanan, açık armonili 'Amerikan' üslubunun simge eseridir. Philip Glass minimalizmle, Charles Ives deneysel ve çok katmanlı eserleriyle tanınır.",
+     "l": 3
+    },
+    {
+     "q": "Estonyalı besteci Arvo Pärt'ın, bir ezgi sesinin bir üç sesli akorun sesleriyle çan sesini andırır biçimde eşlik edildiği yalın kompozisyon tekniğine ne ad verilir?",
+     "o": [
+      "Tintinnabuli",
+      "Dodekafoni",
+      "Musique concrète",
+      "Aleatorik müzik",
+      "Sprechstimme"
+     ],
+     "a": 0,
+     "e": "Tintinnabuli (Latince 'küçük çanlar') tekniğinde bir ses ezgiyi yürütürken diğeri yalnız tonik üç sesli akorun seslerini kullanır; sonuç sade, dingin ve çanları andıran bir dokudur. Dodekafoni on iki ton tekniğidir; musique concrète kaydedilmiş seslerle çalışır.",
+     "l": 3
+    },
+    {
+     "q": "Müzikal eğlenceden çok toplumsal işlevi öne çıkaran, amatörlerin, öğrencilerin ve topluluk etkinliklerinin kullanımı için yazılan 'kullanım müziği' (Gebrauchsmusik) kavramıyla anılan Alman besteci kimdir?",
+     "o": [
+      "Richard Wagner",
+      "Anton Webern",
+      "Paul Hindemith",
+      "Karlheinz Stockhausen",
+      "Johannes Brahms"
+     ],
+     "a": 2,
+     "e": "Hindemith amatör çalıcılar ve eğitim için yazılan işlevsel müzik anlayışıyla tanınır; Türkiye'deki müzik eğitimi kurumlarının yapılanmasına da danışmanlık yapmıştır. Stockhausen elektronik ve deneysel müziğin öncülerindendir.",
+     "l": 3
+    },
+    {
+     "q": "Müzik tarihi dersinde öğretmen Serap, öğrencilerden bestecileri dönemlerine göre eşleştirmelerini istiyor. Aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Joseph Haydn – Klasik dönem",
+      "Johann Sebastian Bach – Klasik dönem",
+      "Claude Debussy – 20. yüzyıl / izlenimcilik",
+      "Frédéric Chopin – Romantik dönem",
+      "Josquin des Prez – Rönesans"
+     ],
+     "a": 1,
+     "e": "J. S. Bach Barok dönemin bestecisidir; ölüm yılı (1750) Barok'un sonu olarak kabul edilir. Josquin Rönesans, Haydn Klasik, Chopin Romantik dönemin; Debussy ise 19. yüzyıl sonu-20. yüzyıl başında izlenimciliğin temsilcisidir.",
+     "l": 1
+    },
+    {
+     "q": "Opera dinleme etkinliğinde öğretmen Kerem, Beethoven'ın Fidelio, Weber'in Der Freischütz ve Mozart'ın Sihirli Flüt operalarında ortak olan, şarkılar arasında konuşmalı bölümlerin bulunduğu Almanca opera türünü anlatıyor. Bu tür aşağıdakilerden hangisidir?",
+     "o": [
+      "Singspiel",
+      "Opera buffa",
+      "Verismo",
+      "Opera seria",
+      "Oratoryo"
+     ],
+     "a": 0,
+     "e": "Singspiel, Almanca söylenen ve müzikli bölümler arasında konuşmalı diyaloglar bulunan opera türüdür; Sihirli Flüt, Fidelio ve Der Freischütz bu geleneğe yakın eserlerdir. Opera seria ciddi konulu, resitatifli İtalyan operasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Müzik öğretmeni Funda, panoya 'Viyana Klasikleri' başlığıyla Klasik dönemin üç büyük bestecisinin resimlerini asacaktır. Aşağıdakilerden hangisi bu üç besteciyi doğru olarak verir?",
+     "o": [
+      "Schubert, Schumann, Brahms",
+      "Monteverdi, Purcell, Lully",
+      "Wagner, Verdi, Puccini",
+      "Haydn, Mozart, Beethoven",
+      "Bach, Handel, Vivaldi"
+     ],
+     "a": 3,
+     "e": "Viyana Klasikleri olarak anılan üç besteci Haydn, Mozart ve Beethoven'dır; üçü de yaşamlarının önemli bir kısmını Viyana'da geçirmiştir. Bach, Handel ve Vivaldi Barok; Schubert, Schumann ve Brahms Romantik dönem bestecileridir.",
      "l": 1
     }
    ]
@@ -4343,6 +5591,630 @@
      "a": 2,
      "e": "Ağır semai, aksak semai (10/4) usulüyle bestelenen ağır karakterli sözlü formdur; fasılda bestelerden sonra yer alır. Yürük semai ise altı zamanlı, hareketli bir sözlü formdur ve şarkılardan sonra okunur.",
      "l": 3
+    },
+    {
+     "q": "Arel-Ezgi-Uzdilek sisteminde 'büyük mücennep' aralığı kaç komadır?",
+     "o": [
+      "4",
+      "5",
+      "8",
+      "9",
+      "12"
+     ],
+     "a": 2,
+     "e": "Bu sistemde aralıklar koma sayısıyla adlandırılır: bakiye 4 koma, küçük mücennep 5 koma, büyük mücennep 8 koma ve tanini 9 komadır. Büyük mücennep tam sesten (tanini) bir koma küçüktür.",
+     "l": 2
+    },
+    {
+     "q": "Türk müziği kuramında yaygın olarak tam sesin 9 komaya bölündüğü kabul edilir. Buna göre bir tanini, bir tanini ve bir bakiyeden oluşan tam dörtlü aralığı kaç komadır?",
+     "o": [
+      "13",
+      "18",
+      "22",
+      "27",
+      "31"
+     ],
+     "a": 2,
+     "e": "Tam dörtlü = tanini (9) + tanini (9) + bakiye (4) = 22 komadır. Buna bir tanini daha eklenirse tam beşli (31 koma) elde edilir; 18 ise yalnız iki tanininin toplamıdır.",
+     "l": 3
+    },
+    {
+     "q": "Rast dörtlüsünün aralık yapısı aşağıdan yukarıya doğru hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Büyük mücennep – küçük mücennep – tanini",
+      "Küçük mücennep – artık ikili – küçük mücennep",
+      "Tanini – bakiye – tanini",
+      "Tanini – büyük mücennep – küçük mücennep",
+      "Bakiye – tanini – tanini"
+     ],
+     "a": 3,
+     "e": "Rast dörtlüsü tanini (9), büyük mücennep (8) ve küçük mücennep (5) aralıklarından oluşur; toplam 22 koma, yani tam dörtlüdür. Bakiye–tanini–tanini kürdî, tanini–bakiye–tanini bûselik, büyük mücennep–küçük mücennep–tanini uşşak dörtlüsünün yapısıdır.",
+     "l": 3
+    },
+    {
+     "q": "Batı müziği eğitimi almış öğrenci Deniz, durağı dügâh (La) olan ve dizisi kulağına La doğal minör dizisine çok benzeyen bir makamla tanışıyor. Bu makam aşağıdakilerden hangisidir?",
+     "o": [
+      "Mâhur",
+      "Bûselik",
+      "Segâh",
+      "Rast",
+      "Hicaz (artık ikilili)"
+     ],
+     "a": 1,
+     "e": "Bûselik makamı dügâh perdesindeki bûselik beşlisi ile hüseynî perdesindeki kürdî dörtlüsünden oluşur; ses dizisi Batı'daki La doğal minöre en çok benzeyen makamdır. Rast ve Mâhur'un durağı rast (Sol) perdesidir; Hicaz artık ikili aralığıyla ayrılır.",
+     "l": 3
+    },
+    {
+     "q": "Hicaz makamıyla ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+     "o": [
+      "Dizisinde hiç artık ikili aralığı bulunmaz.",
+      "Dizisi yalnız tam seslerden oluşur.",
+      "Durağı rast, güçlüsü gerdaniye perdesidir.",
+      "Durağı segâh, güçlüsü hüseynî perdesidir.",
+      "Durağı dügâh, güçlüsü nevâ perdesidir."
+     ],
+     "a": 4,
+     "e": "Hicaz makamı dügâh perdesinde hicaz dörtlüsü ve nevâ perdesinde rast beşlisinden oluşur; durağı dügâh, güçlüsü nevâdır. Hicaz dörtlüsünün ortasındaki artık ikili aralık makama karakteristik rengini verir.",
+     "l": 2
+    },
+    {
+     "q": "Usul vuruşlarının, temel düm-tek kalıbı korunarak ek ve süsleyici vuruşlarla doldurulup zenginleştirilmesine ne ad verilir?",
+     "o": [
+      "Velvele",
+      "Geçki",
+      "Seyir",
+      "Taksim",
+      "Terennüm"
+     ],
+     "a": 0,
+     "e": "Velveleli usulde temel vuruşlar korunur, aralara süsleyici vuruşlar eklenir; özellikle hareketli eserlerde usulü daha canlı duyurur. Seyir makamın ezgi hareketidir; terennüm anlamsız hecelerle yapılan söz dolgusudur.",
+     "l": 3
+    },
+    {
+     "q": "Makam ezgilerinde durak perdesinden sonra en önemli perde olan ve genellikle asma kararların yapıldığı perdeye ne ad verilir?",
+     "o": [
+      "Güçlü",
+      "Giriş perdesi",
+      "Teslim",
+      "Terennüm",
+      "Yeden"
+     ],
+     "a": 0,
+     "e": "Güçlü, makamın ikinci önemli perdesidir; dizinin dörtlü ve beşlilerinin birleştiği noktada bulunur ve asma kararlar çoğunlukla burada yapılır. Yeden durağın hemen altındaki, ezgiyi durağa çeken perdedir.",
+     "l": 1
+    },
+    {
+     "q": "Bir neyzen aynı eseri farklı boylardaki neylerle (örneğin mansur, kız, şah) seslendirdiğinde eserin farklı yükseklik düzeylerinde duyulmasını açıklayan Türk müziği kavramı aşağıdakilerden hangisidir?",
+     "o": [
+      "Seyir",
+      "Usul",
+      "Terennüm",
+      "Geçki",
+      "Ahenk"
+     ],
+     "a": 4,
+     "e": "Ahenk, Türk müziğinde akort düzeyini anlatır; ney boylarına göre adlandırılan ahenklerde eser yazıldığı biçimde okunur ama farklı yükseklikte duyulur. Bolahenk temel ahenk olarak bilinir. Geçki ise eser içinde başka makama geçiştir.",
+     "l": 3
+    },
+    {
+     "q": "Türk müziğinde bir perdenin bir oktav pesteki karşılığını ve bir oktav tizdeki karşılığını belirtmek için perde adının önüne getirilen sözcükler hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Pes oktav: tiz – Tiz oktav: kaba",
+      "Pes: kaba – Tiz: tiz",
+      "Pes oktav: nim – Tiz oktav: kaba",
+      "Pes oktav: kaba – Tiz oktav: nim",
+      "Pes oktav: zir – Tiz oktav: bam"
+     ],
+     "a": 1,
+     "e": "Bir perdenin pes oktavı 'kaba' (kaba çârgâh gibi), tiz oktavı 'tiz' (tiz segâh gibi) önekiyle anılır. 'Nim' ise yarım anlamında kullanılır ve aradaki bazı perdeleri adlandırır (nim hicaz gibi).",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Türk sanat müziğinde sözlü değil, çalgı için bestelenen (saz eseri) bir formdur?",
+     "o": [
+      "Kâr",
+      "Yürük semai",
+      "Ağır semai",
+      "Sirto",
+      "Şarkı"
+     ],
+     "a": 3,
+     "e": "Sirto Rumeli kökenli, hareketli bir saz eseri formudur ve fasıllarda genellikle sona doğru çalınır. Şarkı, kâr, ağır semai ve yürük semai sözlü formlardır.",
+     "l": 2
+    },
+    {
+     "q": "Kâr formunun, güftesinde makam adlarının geçtiği ve her makam adı söylendiğinde ezginin o makama geçtiği özel türüne ne ad verilir?",
+     "o": [
+      "Peşrev",
+      "Saz semaisi",
+      "Taksim",
+      "Kâr-ı nâtık",
+      "Kâr-ı muhammes"
+     ],
+     "a": 3,
+     "e": "Kâr-ı nâtık, güftesindeki makam adlarıyla birlikte ezginin o makamlara geçtiği, besteci ve icracıdan büyük ustalık isteyen bir kâr türüdür. Peşrev ve saz semaisi sözsüz saz eserleridir.",
+     "l": 3
+    },
+    {
+     "q": "Türk dinî musikisinde bayram ve kandil gibi günlerde okunan, Hz. Muhammed'in doğumunu anlatan ve Süleyman Çelebi'nin 'Vesîletü'n-Necât' adlı eserine dayanan tür hangisidir?",
+     "o": [
+      "Mevlit",
+      "Bozlak",
+      "Mevlevi ayini",
+      "Kâr",
+      "Köçekçe"
+     ],
+     "a": 0,
+     "e": "Mevlit, Süleyman Çelebi'nin Vesîletü'n-Necât adlı manzum eserinin farklı makamlarda okunmasıyla icra edilir. Mevlevi ayini semâ töreninin müziğidir; bozlak ise Orta Anadolu'ya özgü bir uzun hava türüdür.",
+     "l": 2
+    },
+    {
+     "q": "Alevi-Bektaşi geleneğinde cem töreninde bağlama ve deyişler eşliğinde, belirli figürlerle dönülerek yapılan ritüel hareketin adı nedir?",
+     "o": [
+      "Karşılama",
+      "Horon",
+      "Halay",
+      "Zeybek",
+      "Semah"
+     ],
+     "a": 4,
+     "e": "Semah, cem töreninin bir parçası olarak müzik eşliğinde yapılan dinî-ritüel harekettir ve 'turna semahı' gibi farklı türleri vardır. Horon Karadeniz'e, zeybek Ege'ye, halay Doğu ve Güneydoğu Anadolu'ya özgü halk oyunlarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Alevi-Bektaşi geleneğinde dinî-tasavvufi içerikli şiirlerin bağlama eşliğinde okunmasıyla oluşan ezgi türlerine verilen adlar hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "Kâr ve beste",
+      "Nefes ve deyiş",
+      "Peşrev ve longa",
+      "Horon ve sirto",
+      "Köçekçe ve kanto"
+     ],
+     "a": 1,
+     "e": "Nefes ve deyiş, Alevi-Bektaşi geleneğinde tasavvufi öğütler içeren ve bağlama eşliğinde okunan ezgilerdir. Peşrev ve longa saz eserleri, kâr ve beste klasik Türk müziğinin büyük sözlü formlarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Müzik öğretmeni Selma, Sivas'ın Şarkışla ilçesinden yetişen, çocukluğunda görme yeteneğini yitiren ve 'Uzun İnce Bir Yoldayım' deyişiyle tanınan halk ozanını tanıtıyor. Bu ozan kimdir?",
+     "o": [
+      "Dadaloğlu",
+      "Yunus Emre",
+      "Âşık Veysel",
+      "Pir Sultan Abdal",
+      "Karacaoğlan"
+     ],
+     "a": 2,
+     "e": "Âşık Veysel (Şatıroğlu) 20. yüzyılın en tanınmış halk ozanlarındandır; 'Uzun İnce Bir Yoldayım' ve 'Dostlar Beni Hatırlasın' en çok bilinen eserleri arasındadır. Karacaoğlan, Pir Sultan Abdal, Yunus Emre ve Dadaloğlu daha önceki yüzyıllarda yaşamıştır.",
+     "l": 1
+    },
+    {
+     "q": "Kırşehir yöresinin abdal geleneğinden yetişen ve özellikle bozlak türündeki yorumlarıyla 'bozlağın ustası' olarak anılan halk müziği sanatçısı kimdir?",
+     "o": [
+      "Âşık Veysel",
+      "Muzaffer Sarısözen",
+      "Ahmed Adnan Saygun",
+      "Tanburi Cemil Bey",
+      "Neşet Ertaş"
+     ],
+     "a": 4,
+     "e": "Neşet Ertaş, Kırşehir-Orta Anadolu abdal geleneğinin ve bozlak türünün en önemli temsilcilerindendir. Muzaffer Sarısözen derlemeci ve eğitimci, Saygun besteci, Tanburi Cemil Bey klasik Türk müziği icracısıdır.",
+     "l": 2
+    },
+    {
+     "q": "14. yüzyılın sonu ve 15. yüzyılın başında yaşamış, hem besteci hem de 'Câmiu'l-Elhân' gibi eserleriyle makam ve usul kuramını ele almış müzik nazariyatçısı kimdir?",
+     "o": [
+      "Abdülkadir Merâgî",
+      "Hacı Ârif Bey",
+      "Hamparsum Limonciyan",
+      "Tanburi Cemil Bey",
+      "Zekâi Dede"
+     ],
+     "a": 0,
+     "e": "Abdülkadir Merâgî, İslam-Türk müzik kuramının en önemli isimlerinden biridir; Câmiu'l-Elhân gibi eserlerinde makam, aralık ve usul konularını işlemiştir. Hacı Ârif Bey 19. yüzyıl şarkı bestecisi, Hamparsum ise nota sistemiyle tanınan bir müzisyendir.",
+     "l": 3
+    },
+    {
+     "q": "Çalgı tanıtım etkinliğinde öğretmen Burak, yamuk biçimli gövdesi olan ancak telleri mızrapla değil, iki ince tokmakla vurularak çalınan telli çalgıyı gösteriyor. Bu çalgı hangisidir?",
+     "o": [
+      "Bağlama",
+      "Kanun",
+      "Santur",
+      "Tanbur",
+      "Ud"
+     ],
+     "a": 2,
+     "e": "Santur yamuk gövdeli bir telli çalgıdır ve teller iki ince tokmakla vurularak seslendirilir. Kanunun gövdesi de yamuk biçimlidir, ancak teller parmaklara takılan mızraplarla çekilerek çalınır.",
+     "l": 2
+    },
+    {
+     "q": "Kanun çalan öğrenci Yeliz, bir makama geçerken tellerin uç kısmındaki küçük metal parçaları kaldırıp indirerek bazı perdeleri koma düzeyinde değiştiriyor. Bu parçalara ne ad verilir?",
+     "o": [
+      "Perde bağı",
+      "Mızrap",
+      "Tezene",
+      "Mandal",
+      "Burgu"
+     ],
+     "a": 3,
+     "e": "Kanunda mandallar, teli kısaltıp uzatarak perdeyi küçük aralıklarla değiştirmeye yarar; bu sayede makam geçişlerinde koma farkları ayarlanır. Mızrap tellerin çekilmesini sağlayan parça, burgu tellerin akort edildiği kulaktır.",
+     "l": 2
+    },
+    {
+     "q": "Bağlama dersinde öğretmen Hasan, öğrencilerine tezene kullanmadan, sağ ve sol elin parmaklarıyla tellere vurarak ve tellerin üzerinde parmakları kaydırarak çalınan tekniği gösteriyor. Bu teknik hangisidir?",
+     "o": [
+      "Arpej",
+      "Şelpe",
+      "Glissando",
+      "Pizzicato",
+      "Tezene vuruşu"
+     ],
+     "a": 1,
+     "e": "Şelpe, bağlamanın tezenesiz, parmaklarla vurularak ve çekilerek çalındığı geleneksel bir tekniktir; özellikle bazı yörelerde ve Alevi-Bektaşi geleneğinde yaygındır. Pizzicato Batı yaylı çalgılarında telin parmakla çekilmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Bağlama öğrencisi Emre, öğretmeninin bazı perdelerin yerini sap üzerinde hafifçe kaydırarak ayarladığını görüyor. Bu durum bağlamanın hangi yapısal özelliğiyle açıklanır?",
+     "o": [
+      "Bağlamanın yayla çalınan bir çalgı olması",
+      "Perdelerin sapa bağlı ve ayarlanabilir olması",
+      "Perdelerin yalnız beyaz tuşlarla belirlenmesi",
+      "Bağlamanın perdesiz bir çalgı olması",
+      "Perdelerin sapa sabit metal çubuklarla gömülmüş olması"
+     ],
+     "a": 1,
+     "e": "Bağlama perdeleri sapa (genellikle misina ile) bağlanır; bu sayede yerleri kaydırılarak koma perdeleri de dâhil olmak üzere ayarlanabilir. Klasik gitardaki gibi sabit metal perdeler bulunmaz.",
+     "l": 2
+    },
+    {
+     "q": "Okul gösterisi için halk oyunu hazırlayan öğretmen Nail, öğrencilerine iki ucu da açık, tahtadan yapılmış, ağızlığı olmayan ve borunun kenarından eğik üflenerek çalınan, çobanlarla özdeşleşmiş halk çalgısını tanıtıyor. Bu çalgı hangisidir?",
+     "o": [
+      "Mey",
+      "Tulum",
+      "Kaval",
+      "Sipsi (tek dilli)",
+      "Zurna"
+     ],
+     "a": 2,
+     "e": "Kaval, ağızlığı bulunmayan, iki ucu açık ve kenarından üflenen bir halk çalgısıdır. Zurna ve mey çift kamışlı, sipsi tek dilli, tulum ise hava torbalı çalgılardır.",
+     "l": 1
+    },
+    {
+     "q": "Mehter müziğini işleyen öğretmen Bülent, mehter takımının çalgılarını sıralıyor. Aşağıdakilerden hangisi geleneksel mehter takımında kullanılan çalgılardan biri değildir?",
+     "o": [
+      "Kös",
+      "Zil",
+      "Zurna",
+      "Nakkare",
+      "Ney"
+     ],
+     "a": 4,
+     "e": "Mehter takımında zurna, boru gibi gür sesli üflemeliler ile kös, davul, nakkare, zil gibi vurmalı çalgılar kullanılır; açık havada güçlü ses gerekir. Ney yumuşak tınısıyla tekke ve klasik Türk müziği çalgısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Ege yöresinin zeybek oyunlarında oyunu yöneten, ağırbaşlı figürlerle öne çıkan kişi ile ona eşlik eden genç oyuncular hangi adlarla anılır?",
+     "o": [
+      "Dede – derviş",
+      "Halaybaşı – yedek",
+      "Horoncu – kemençeci",
+      "Efe – kızan",
+      "Âşık – çırak"
+     ],
+     "a": 3,
+     "e": "Zeybek geleneğinde topluluğun önderine efe, efeye bağlı gençlere kızan denir; oyunlar ağır, ağırbaşlı ve gösterişli figürlerle oynanır. Halaybaşı halay oyunlarında öndeki oyuncudur.",
+     "l": 2
+    },
+    {
+     "q": "Türkü öğretimi yapan öğretmen Leyla, öğrencilere bir türkünün her kıtasından sonra aynı sözlerle ve aynı ezgiyle yinelenen bölümün adını soruyor. Doğru yanıt hangisidir?",
+     "o": [
+      "Bağlantı (nakarat)",
+      "Hane",
+      "Taksim (usulsüz doğaçlama)",
+      "Meyan",
+      "Teslim"
+     ],
+     "a": 0,
+     "e": "Türkülerde kıtalardan (bentlerden) sonra yinelenen ortak bölüme bağlantı ya da nakarat denir. Meyan şarkı formunda ezginin tize çıktığı bölüm, teslim peşrev ve saz semaisinde yinelenen bölüm, hane ise bu formların bölümleridir.",
+     "l": 1
+    },
+    {
+     "q": "TRT halk müziği repertuvarındaki bir türkünün künyesinde 'kaynak kişi', 'derleyen' ve 'notaya alan' bilgilerine yer verilmektedir. 'Kaynak kişi' aşağıdakilerden hangisidir?",
+     "o": [
+      "Türküyü notaya alan kişi",
+      "Türküyü çok sesli olarak düzenleyen besteci",
+      "Türkünün plak ya da kaset yapımcısı",
+      "Türküyü radyo ya da stüdyoda ilk kez seslendiren ve yaygınlaştıran profesyonel sanatçı",
+      "Türkünün kendisinden derlendiği kişi"
+     ],
+     "a": 4,
+     "e": "Kaynak kişi, türküyü geleneğin içinden bilen ve derlemecinin türküyü kendisinden kaydettiği kişidir. Derleyen kaydı yapan araştırmacı, notaya alan ise ezgiyi yazıya geçiren kişidir; bu üç rol farklı kişilere ait olabilir.",
+     "l": 2
+    },
+    {
+     "q": "Halk müziğinde 'Kerem ayağı', 'Garip ayağı' gibi adlandırmalarda kullanılan 'ayak' kavramı aşağıdakilerden hangisini anlatır?",
+     "o": [
+      "Bağlamanın sapındaki bir parçayı",
+      "Halk oyunlarında yalnız ayakla yapılan figürleri ve adım düzenini",
+      "Makama yakın biçimde dizi ve ezgi yapısını",
+      "Türkünün son dizesindeki kafiyeyi",
+      "Davulun çalındığı tokmağı"
+     ],
+     "a": 2,
+     "e": "Halk müziğinde 'ayak', ezginin dayandığı dizi ve seyir özelliklerini anlatır ve sanat müziğindeki makam kavramına yakın bir anlam taşır. Kerem ayağı ve Garip ayağı bu adlandırmanın bilinen örnekleridir.",
+     "l": 3
+    },
+    {
+     "q": "Ölen bir kişinin ardından onun yaşamını ve duyulan acıyı anlatan, çoğunlukla kadınlar tarafından yakılan halk ezgisi türüne ne ad verilir?",
+     "o": [
+      "Ağıt",
+      "Mani",
+      "Horon",
+      "Ninni",
+      "Destan"
+     ],
+     "a": 0,
+     "e": "Ağıt, ölüm ya da büyük acılar karşısında yakılan ezgili sözlü anlatımdır. Ninni çocuk uyutmak için söylenir; destan bir olayı ya da kahramanlığı anlatan uzun anlatı şiiridir.",
+     "l": 1
+    },
+    {
+     "q": "Doğal afet, savaş, eşkıyalık ya da önemli bir toplumsal olayı ayrıntılı biçimde anlatan, çok sayıda kıtadan oluşan ve âşıklar tarafından sazla okunan halk şiiri-ezgi türü hangisidir?",
+     "o": [
+      "Mani",
+      "Destan",
+      "Hoyrat",
+      "Ninni",
+      "Bozlak (uzun hava)"
+     ],
+     "a": 1,
+     "e": "Destan, bir olayı ya da kahramanlığı uzun ve olay örgüsüne dayalı biçimde anlatır. Hoyrat ve bozlak uzun hava türleridir; mani ise dört dizelik, çoğunlukla yedi heceli kısa bir türdür.",
+     "l": 2
+    },
+    {
+     "q": "Âşıklık geleneğinde, kişinin rüyasında bir pir ya da sevgili elinden içtiği kutsal içecekle ozanlık yeteneği kazandığına inanılan âşıklara ne ad verilir?",
+     "o": [
+      "Mehterbaşı",
+      "Divan şairi",
+      "Kalem şuarası",
+      "Badeli âşık",
+      "Usta malı söyleyen âşık"
+     ],
+     "a": 3,
+     "e": "Badeli âşık, geleneğe göre rüyada bade içerek âşıklık yeteneği kazandığına inanılan ozandır. Usta malı söyleyen âşık, başka ustaların eserlerini okuyan kişidir; divan şairi ise klasik edebiyat geleneğine aittir.",
+     "l": 3
+    },
+    {
+     "q": "Fasıl topluluğuyla çalışan öğretmen Kenan, iki zamanlı ve 'düm-tek' biçiminde vurulan en küçük usullerden birini öğrencilerine öğretiyor. Bu usul aşağıdakilerden hangisidir?",
+     "o": [
+      "Semai",
+      "Aksak",
+      "Nim sofyan",
+      "Devr-i hindî",
+      "Sofyan"
+     ],
+     "a": 2,
+     "e": "Nim sofyan iki zamanlıdır ve 'düm-tek' biçiminde vurulur. Sofyan dört, semai üç, devr-i hindî yedi, aksak dokuz zamanlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Klasik Türk müziğinin yüzyıllar boyunca yazılı notadan çok usta-öğrenci ilişkisi içinde, eserin ustadan dinlenip tekrarlanarak öğrenilmesi yoluyla aktarılmasına ne ad verilir?",
+     "o": [
+      "Terennüm",
+      "Meşk",
+      "Taksim",
+      "Teslim",
+      "Geçki"
+     ],
+     "a": 1,
+     "e": "Meşk, eserlerin ustadan kulakla dinlenip usul vurularak tekrar edilmesiyle öğrenildiği geleneksel aktarım yöntemidir. Bu yöntemle hem eser hem de icra üslubu kuşaktan kuşağa geçer. Taksim, usulsüz doğaçlama çalgı icrasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Türk sanat müziğinde bir eserin sözlerine 'güfte' denir. Güftenin üzerine yapılan ezgiye ve bunu yapan kişiye verilen adlar hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Fasıl – hanende",
+      "Taksim – hafız ve müezzin",
+      "Usul – kudümzen",
+      "Meşk – neyzen",
+      "Beste – bestekâr"
+     ],
+     "a": 4,
+     "e": "Güfte şiir metnidir; bu metne yapılan ezgi beste, besteyi yapan kişi bestekârdır. Hanende sözlü eserleri okuyan kişi, kudümzen kudüm çalan, neyzen ney çalan müzisyendir.",
+     "l": 1
+    },
+    {
+     "q": "Bir fasıl heyetinde sözlü eserleri okuyan ses sanatçısı ile çalgı çalan müzisyene verilen geleneksel adlar hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Hanende – sazende",
+      "Neyzen – kudümzen",
+      "Sazende – hanende",
+      "Bestekâr – güfteci",
+      "Hafız – müezzin"
+     ],
+     "a": 0,
+     "e": "Hanende sözlü eserleri okuyan, sazende ise çalgı çalan müzisyendir. Bestekâr besteyi yapan, neyzen ney çalan, kudümzen kudüm çalan kişidir.",
+     "l": 1
+    },
+    {
+     "q": "Türk müziği dersinde öğretmen Ali, Osmanlı döneminde kullanılan, çerçeveli, ayakta ya da dizde tutularak parmakla çalınan ve bugünkü arpa benzeyen tarihî telli çalgının adını soruyor. Bu çalgı hangisidir?",
+     "o": [
+      "Rebap",
+      "Ud",
+      "Kanun",
+      "Çeng",
+      "Santur"
+     ],
+     "a": 3,
+     "e": "Çeng, Osmanlı ve daha önceki dönemlerde kullanılmış, arp ailesine benzeyen telli bir çalgıdır. Kanun ve santur yamuk gövdeli, rebap yaylı, ud kısa saplı ve perdesiz bir telli çalgıdır.",
+     "l": 3
+    },
+    {
+     "q": "Türk müziği nazariyatında 'basit makam' kavramı aşağıdakilerden hangisiyle doğru tanımlanır?",
+     "o": [
+      "Yalnız sözlü eserlerde kullanılan makam",
+      "Usulü olmayan, serbest ritimli makam",
+      "Bir dörtlü ile bir beşlinin birleşmesinden oluşan makam",
+      "Yalnız tek bir dörtlüden oluşan makam",
+      "Birden fazla makamın dizi ve seyir özelliklerinin birleşmesiyle oluşan makam"
+     ],
+     "a": 2,
+     "e": "Arel-Ezgi-Uzdilek sınıflamasında basit makamlar bir dörtlü ile bir beşlinin birleşmesinden oluşur (Rast, Uşşak, Bûselik gibi). İki ya da daha fazla makamın birleşmesinden oluşanlar birleşik makamlardır; şed makamlar ise başka perdeye taşınmış makamlardır.",
+     "l": 3
+    },
+    {
+     "q": "Tasavvuf müziği dinleten öğretmen Ceren, öğrencilerine tekke müziğinde zikir sırasında usul tutmak için kullanılan, büyük çerçeveli, tek yüzü deri kaplı ve zilsiz vurmalı çalgıyı gösteriyor. Bu çalgı hangisidir?",
+     "o": [
+      "Def",
+      "Nakkare",
+      "Darbuka",
+      "Kös",
+      "Bendir"
+     ],
+     "a": 4,
+     "e": "Bendir büyük çerçeveli, zilsiz ve tek yüzü deri kaplı bir vurmalı çalgıdır; tekke müziğinde usul tutmak için kullanılır. Def çerçevesinde zilli halkalar bulunan çalgıdır; kös ve nakkare mehter takımının vurmalılarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Ege'nin zeybek havaları gibi belirli bir usule bağlı olarak çalınan halk ezgileri kırık hava sınıfında yer alır. Aşağıdakilerden hangisi de kırık hava sınıfındadır?",
+     "o": [
+      "Horon",
+      "Divan",
+      "Gurbet havası",
+      "Bozlak",
+      "Hoyrat"
+     ],
+     "a": 0,
+     "e": "Zeybek ve horon gibi oyun havaları belirli bir ritim düzeniyle çalınır ve kırık hava sınıfında yer alır. Bozlak, hoyrat ve divan ise serbest ritimli uzun hava türleridir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Ebru, öğrencilerine Mevlevi ayini sırasında dönerek semâ eden dervişlere ve bu dervişlerin yönetimine ilişkin kavramları anlatıyor. Semâ eden dervişe ne ad verilir?",
+     "o": [
+      "Kudümzen",
+      "Semazen",
+      "Sazende",
+      "Hanende",
+      "Neyzen"
+     ],
+     "a": 1,
+     "e": "Semâ eden dervişe semazen denir. Kudümzen kudüm, neyzen ney çalan müzisyendir; hanende sözlü eserleri okuyan kişidir.",
+     "l": 1
+    },
+    {
+     "q": "Batı notasıyla Türk müziği yazımında kürdî perdesi Si notasına konan bakiye bemol işaretiyle gösterilir. Bu işaret sesi kaç koma peslendirir?",
+     "o": [
+      "1",
+      "4",
+      "5",
+      "8",
+      "9"
+     ],
+     "a": 1,
+     "e": "Bakiye bemol işareti sesi 4 koma peslendirir; kürdî perdesi bu şekilde Si'nin 4 koma pesi olarak yazılır. Koma bemol 1, küçük mücennep bemol 5, büyük mücennep bemol 8 koma peslendirir.",
+     "l": 3
+    },
+    {
+     "q": "Fasıl dinleten öğretmen Gökhan, öğrencilerine faslın tümünün tek bir ortak özelliğe göre düzenlendiğini hatırlatıyor. Klasik fasılda seslendirilen eserlerin ortak özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Hepsinin sözsüz olması",
+      "Hepsinin aynı usulde olması",
+      "Hepsinin aynı besteciye ait olması",
+      "Hepsinin aynı makamda olması",
+      "Hepsinin aynı yüzyılda bestelenmiş olması"
+     ],
+     "a": 3,
+     "e": "Klasik fasılda peşrevden saz semaisine kadar seslendirilen saz ve söz eserlerinin hepsi aynı makamdadır; usuller ise eserlere göre değişir ve genellikle ağırdan hafife doğru sıralanır. Eserler farklı bestecilere ait olabilir.",
+     "l": 1
+    },
+    {
+     "q": "Türk halk müziğinde dört dizelik, genellikle yedi heceli, ilk dizeleri çoğu zaman hazırlık niteliğinde olup asıl anlamı son dizelerde veren ve hoyrat gibi türlerde de ezgiye konan halk şiiri biçimi hangisidir?",
+     "o": [
+      "Koşma",
+      "Destan",
+      "Mani",
+      "Semai",
+      "Divan"
+     ],
+     "a": 2,
+     "e": "Mani dört dizelik, çoğunlukla yedi heceli kısa bir halk şiiri biçimidir; hoyratlar da çoğu zaman mani biçimindeki sözlerle okunur. Destan uzun anlatı şiiri, koşma ise genellikle on bir heceli, daha uzun bir âşık şiiri biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Okul korosuyla bir türkü çalışan öğretmen Melike, öğrencilere kaynak kişinin kaydını dinleterek bir yörenin kendine özgü söyleyiş, süsleme ve çalış biçimini fark ettirmek istiyor. Halk müziğinde bu yöresel üsluba ne ad verilir?",
+     "o": [
+      "Tavır",
+      "Ahenk",
+      "Seyir",
+      "Usul",
+      "Meşk"
+     ],
+     "a": 0,
+     "e": "Tavır, bir yörenin ya da icracının kendine özgü söyleyiş, süsleme ve çalış üslubudur; halk ezgileri bu tavra uygun seslendirildiğinde özgünlüğünü korur. Ahenk akort düzeyi, meşk geleneksel aktarım yöntemi, seyir makamın ezgi hareketidir.",
+     "l": 2
+    },
+    {
+     "q": "Türk müziğinde aynı ezginin farklı çalgılar tarafından, her çalgının kendi süslemeleriyle eş zamanlı olarak seslendirilmesinden doğan dokuya ne ad verilir?",
+     "o": [
+      "Polifoni",
+      "Kontrpuan (karşı ezgi)",
+      "Monofoni",
+      "Homofoni",
+      "Heterofoni"
+     ],
+     "a": 4,
+     "e": "Heterofonide aynı ezgi birden çok çalgı ya da ses tarafından, her biri küçük farklılıklar ve süslemeler ekleyerek aynı anda seslendirilir; geleneksel Türk müziği topluluklarının tipik dokusudur. Polifoni bağımsız ezgilerin birlikte yürümesidir.",
+     "l": 2
+    },
+    {
+     "q": "Uşşak dörtlüsünün aralık yapısı aşağıdan yukarıya doğru hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Küçük mücennep – tanini – büyük mücennep",
+      "Tanini – büyük mücennep – küçük mücennep",
+      "Tanini – bakiye – tanini",
+      "Büyük mücennep – küçük mücennep – tanini",
+      "Bakiye – tanini – tanini"
+     ],
+     "a": 3,
+     "e": "Uşşak dörtlüsü dügâh perdesinden kurulduğunda dügâh–segâh büyük mücennep (8), segâh–çârgâh küçük mücennep (5), çârgâh–nevâ tanini (9) aralığıdır; toplam 22 koma eder. Tanini–büyük mücennep–küçük mücennep rast dörtlüsünün yapısıdır.",
+     "l": 3
+    },
+    {
+     "q": "Doğu ve Güneydoğu Anadolu halaylarında oyunu yöneten, sıranın en başında elinde mendil sallayarak figürleri belirleyen kişiye ne ad verilir?",
+     "o": [
+      "Halaybaşı",
+      "Mehterbaşı",
+      "Semazen",
+      "Kızan",
+      "Efe"
+     ],
+     "a": 0,
+     "e": "Halaybaşı halay sırasının başında yer alır, mendil sallayarak figür değişimlerini ve oyunun temposunu yönetir. Efe ve kızan zeybek oyunlarına, mehterbaşı mehter takımına, semazen Mevlevi semâsına ilişkin adlardır.",
+     "l": 1
+    },
+    {
+     "q": "Klasik Türk müziğinde hanendenin bir usule bağlı olmadan, bir şiiri makam içinde doğaçlama olarak okuması ne ad alır?",
+     "o": [
+      "Saz semaisi",
+      "Şarkı",
+      "Kâr",
+      "Peşrev",
+      "Gazel"
+     ],
+     "a": 4,
+     "e": "Gazel okumak, sözlü bir taksim gibidir: hanende usulsüz biçimde makamın seyrine uyarak bir şiiri doğaçlama okur. Kâr ve şarkı usullü sözlü formlardır; peşrev ve saz semaisi saz eserleridir.",
+     "l": 2
+    },
+    {
+     "q": "Klasik Türk müziğinde ud, kanun, ney, tanbur ve kemençe gibi çalgılarla bir hanendeden oluşan küçük, oda müziği niteliğindeki geleneksel topluluğa ne ad verilir?",
+     "o": [
+      "Bando",
+      "Senfoni orkestrası",
+      "Mehter takımı",
+      "İnce saz heyeti",
+      "Kaba saz topluluğu"
+     ],
+     "a": 3,
+     "e": "İnce saz heyeti klasik Türk müziğinin incelikli, oda müziği niteliğindeki çalgı topluluğudur. Mehter takımı ve kaba saz (davul-zurna gibi) toplulukları açık havaya uygun gür sesli çalgılardan oluşur.",
+     "l": 1
     }
    ]
   },
@@ -5792,6 +7664,617 @@
      "a": 3,
      "e": "Koloratur soprano, çok tiz bölgeye uzanan ve hızlı süslemeleri (koloratur) çeviklikle söyleyebilen soprano türüdür; Gece Kraliçesi aryası bu ses türünün simgesel örneğidir. Mezzosoprano ve kontralto daha pes kadın sesleridir; bariton ve bas erkek sesleridir.",
      "l": 3
+    },
+    {
+     "q": "Aşağıdaki orkestra çalgılarından hangisi tek kamışla seslendirilir?",
+     "o": [
+      "Flüt",
+      "Klarnet",
+      "İngiliz kornosu",
+      "Obua",
+      "Fagot"
+     ],
+     "a": 1,
+     "e": "Klarnetin ağızlığına tek bir kamış bağlanır ve bu kamış ağızlığa karşı titreşir; saksofon da tek kamışlıdır. Obua, fagot ve İngiliz kornosu çift kamışlıdır; flüt ise kamışsızdır, ses üflenen havanın bir kenara çarpmasıyla oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Tahta üflemeliler grubunda yer almasına karşın kamış kullanmayan, sesi üflenen havanın ağızlık deliğinin kenarına çarpmasıyla oluşan çalgı hangisidir?",
+     "o": [
+      "Saksofon",
+      "Obua",
+      "Fagot",
+      "Klarnet",
+      "Flüt"
+     ],
+     "a": 4,
+     "e": "Flütte kamış yoktur; çalgıcı havayı ağızlık deliğinin kenarına yönlendirir ve hava sütunu titreşir. Klarnet ve saksofon tek kamışlı, obua ve fagot çift kamışlıdır. Flütün günümüzde çoğunlukla metalden yapılması onu tahta üflemeliler grubundan çıkarmaz.",
+     "l": 1
+    },
+    {
+     "q": "Tahta üflemeliler grubunun pes partilerini üstlenen, çift kamışlı, uzun borusu kendi üzerine katlanmış ve kamışı kıvrık ince bir metal boruya takılan çalgı hangisidir?",
+     "o": [
+      "Fagot",
+      "Obua",
+      "İngiliz kornosu",
+      "Bas klarnet",
+      "Pikolo"
+     ],
+     "a": 0,
+     "e": "Fagot çift kamışlıdır; uzun borusu ikiye katlanmıştır ve kamış, S biçiminde kıvrık metal bir boruya takılır. İngiliz kornosu da çift kamışlıdır ama alto bölgede çalar; bas klarnet tek kamışlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Okul bandosunu tanıtan öğretmen Ece, borusu daire biçiminde sarılmış, geniş ağızlı kalağı arkaya dönük olan ve çalgıcının sağ elini kalağın içine yerleştirdiği bakır üflemeli çalgıyı gösteriyor. Bu çalgı hangisidir?",
+     "o": [
+      "Trombon",
+      "Kornet",
+      "Korno",
+      "Trompet",
+      "Tuba"
+     ],
+     "a": 2,
+     "e": "Kornonun borusu dairesel sarılıdır, kalağı arkaya bakar ve sağ el kalağın içinde tutularak hem çalgı desteklenir hem de ton rengi ve perde ayarlanır. Trombon sürgülü, tuba en pes bakır üflemelidir.",
+     "l": 2
+    },
+    {
+     "q": "Senfoni orkestrasının bakır üflemeliler grubunda genellikle en tiz partiyi çalan, pistonlu çalgı aşağıdakilerden hangisidir?",
+     "o": [
+      "Trombon",
+      "Tuba",
+      "Bariton",
+      "Trompet",
+      "Korno"
+     ],
+     "a": 3,
+     "e": "Trompet bakır üflemelilerin en tiz sesli, parlak tınılı üyesidir ve pistonlarla perde değiştirir. Tuba en pes, trombon sürgülü, korno ise yumuşak tınılı orta bölge bakır üflemelisidir.",
+     "l": 1
+    },
+    {
+     "q": "Bando dersinde öğretmen Kaan, saksofonun 19. yüzyılda kendi adını taşıyan bir çalgı yapımcısı tarafından geliştirildiğini anlatıyor. Bu kişi kimdir?",
+     "o": [
+      "Bartolomeo Cristofori",
+      "Theobald Boehm",
+      "Adolphe Sax",
+      "Antonio Stradivari",
+      "Johann Christoph Denner"
+     ],
+     "a": 2,
+     "e": "Saksofon, Belçikalı çalgı yapımcısı Adolphe Sax tarafından geliştirilmiştir. Cristofori piyanonun, Denner klarnetin geliştirilmesiyle; Boehm flüt mekanizmasıyla; Stradivari keman yapımıyla anılır.",
+     "l": 2
+    },
+    {
+     "q": "Okul orkestrasında trampet çalan öğrenci Deniz, çalgısının alt derisine gerilmiş ince metal telleri gevşetince sesin 'tok' bir davul sesine dönüştüğünü fark ediyor. Trampete karakteristik 'cızırtılı' tınısını veren bu teller hangi işleve sahiptir?",
+     "o": [
+      "Çalgının sesini bir oktav tizleştirmek",
+      "Alt deriye temas ederek vuruşla titreşip hışırtılı bir ses katmak",
+      "Derinin yırtılmasını önlemek",
+      "Çalgının belirli bir perdeye akort edilmesini sağlamak",
+      "Çalgının sesini tamamen kesmek"
+     ],
+     "a": 1,
+     "e": "Trampetin alt derisine temas eden teller (kordlar), deri titreştiğinde ona çarparak keskin, hışırtılı tınıyı oluşturur; gevşetildiklerinde trampet tom benzeri tok bir ses verir. Trampet belirli bir perde veren bir çalgı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Metal çubuklarının altındaki tüplerde motorla dönen pervaneler sayesinde titreşimli (vibrato etkili) bir ses elde edilebilen, belirli perde veren vurmalı çalgı hangisidir?",
+     "o": [
+      "Timpani",
+      "Üçgen",
+      "Kastanyet",
+      "Ksilofon",
+      "Vibrafon"
+     ],
+     "a": 4,
+     "e": "Vibrafonun metal çubuklarının altındaki rezonatör tüplerde dönen pervaneler sese dalgalı bir titreşim katar; ayrıca sesleri uzatan bir pedalı vardır. Ksilofonun çubukları tahtadandır; üçgen ve kastanyet belirli perde vermez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki vurmalı çalgılardan hangisi belirli bir ses yüksekliği (perde) vermez?",
+     "o": [
+      "Üçgen",
+      "Glockenspiel",
+      "Vibrafon",
+      "Ksilofon",
+      "Timpani"
+     ],
+     "a": 0,
+     "e": "Üçgen metal bir çubuğun bükülmesiyle yapılır ve belirli bir perde vermez; ritim ve renk için kullanılır. Timpani akort edilebilir, ksilofon, glockenspiel ve vibrafon ise ezgi çalınabilen çalgılardır.",
+     "l": 1
+    },
+    {
+     "q": "Piyano öğrencisi Berk'in notasında 'una corda' ifadesi ve sol pedal kullanımı isteniyor. Sol pedala basıldığında piyanoda ne olur?",
+     "o": [
+      "Piyanonun sesi bir oktav tizleşir.",
+      "Tüm sönümleyiciler kalkar ve sesler uzar.",
+      "Yalnız basılı tutulan tuşların sesleri uzatılır.",
+      "Çekiçler kayarak daha az tele vurur, ses daha yumuşak ve hafif tınılı olur.",
+      "Teller arasına metal bir parça girerek ses kesilir."
+     ],
+     "a": 3,
+     "e": "Kuyruklu piyanoda sol pedal (una corda) çekiç mekanizmasını kaydırır; çekiçler bir perde için gerilmiş tellerin daha azına vurur ve ses daha yumuşak, farklı tınılı olur. Tüm sesleri uzatan sağ pedal, yalnız basılı tuşları uzatan ise orta (sostenuto) pedaldır.",
+     "l": 3
+    },
+    {
+     "q": "Org çalgısının piyanodan ayrılan özelliklerinden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Seslerin çekiçlerin tellere vurmasıyla oluşması",
+      "Elle çalınan klavyelerin yanında ayakla çalınan bir pedal klavyesinin bulunması",
+      "Hornbostel-Sachs sınıflamasında kordofon olması",
+      "Seslerinin tuşa basma gücüyle gürleşip hafiflemesi",
+      "Tek bir klavyesinin ve tek bir tınısının bulunması"
+     ],
+     "a": 1,
+     "e": "Org birden çok el klavyesine ve ayakla çalınan pedal klavyesine sahiptir; sesler borulardan geçen havayla oluşur ve register düğmeleriyle farklı tınılar seçilir. Çekiçle tellere vurulması piyanoya özgüdür.",
+     "l": 2
+    },
+    {
+     "q": "Keman yapımını anlatan öğretmen Rüya, kemanın içinde köprünün yakınında, üst kapak ile alt kapak arasına sıkıştırılmış ve titreşimi iletip gövdeyi destekleyen küçük ahşap çubuğu gösteriyor. Bu parçaya ne ad verilir?",
+     "o": [
+      "Burgu",
+      "Tel tutucu",
+      "Ses direği (ruh)",
+      "Eşik (köprü)",
+      "Çene yastığı"
+     ],
+     "a": 2,
+     "e": "Ses direği (ruh), üst ve alt kapak arasına yapıştırılmadan sıkıştırılan küçük bir çubuktur; titreşimi kapaklar arasında iletir ve çalgının tınısını belirgin biçimde etkiler. Eşik (köprü) tellerin üzerinden geçtiği dış parçadır; burgular telleri akort eder.",
+     "l": 3
+    },
+    {
+     "q": "Keman dersinde öğretmen Ayla, öğrencisine yayın kıllarının tellere tutunarak ses üretebilmesi için kıllara düzenli olarak sürülmesi gereken maddeyi gösteriyor. Bu madde hangisidir?",
+     "o": [
+      "Reçine (kolofan)",
+      "Su",
+      "Talk pudrası",
+      "Balmumu cilası",
+      "Yağ"
+     ],
+     "a": 0,
+     "e": "Yay kıllarına sürülen reçine (kolofan) sürtünmeyi artırır; böylece kıllar teli tutup bırakarak titreştirebilir. Reçinesiz yay tel üzerinde kayar ve ses vermez. Yağ ise sürtünmeyi azaltacağı için zararlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Yaylı çalgı partisinde yayın teli çok hızlı biçimde ileri-geri hareket ettirerek aynı notanın titrek bir etkiyle yinelenmesini isteyen teknik hangisidir?",
+     "o": [
+      "Col legno",
+      "Arco",
+      "Pizzicato",
+      "Glissando",
+      "Tremolo"
+     ],
+     "a": 4,
+     "e": "Yay tremolosunda aynı nota yayın çok hızlı gidip gelmesiyle yinelenir ve heyecan, gerilim etkisi verir. Pizzicato telin parmakla çekilmesi, col legno yayın tahtasıyla çalma, glissando ise sesler arasında kaydırmadır.",
+     "l": 2
+    },
+    {
+     "q": "Orkestra şefi Murat, yaylılardan ürkütücü ve camsı bir tını elde etmek için yayı köprünün hemen yanına yakın çekmelerini istiyor. Partisyonda bu istek hangi terimle gösterilir?",
+     "o": [
+      "Pizzicato",
+      "Con sordino",
+      "Sul tasto",
+      "Sul ponticello",
+      "Col legno"
+     ],
+     "a": 3,
+     "e": "Sul ponticello yayın köprüye çok yakın çekilmesidir ve üst doğuşkanları öne çıkararak sert, camsı bir tını verir. Sul tasto ise yayın klavyenin üzerinde çekilmesidir ve yumuşak, buğulu bir ses verir.",
+     "l": 3
+    },
+    {
+     "q": "Yaylı çalgılarda yayın tele bırakılıp hafifçe zıplatılarak kısa, kesik ve hafif notalar elde edildiği teknik hangisidir?",
+     "o": [
+      "Tremolo",
+      "Con sordino",
+      "Sul tasto",
+      "Spiccato",
+      "Legato"
+     ],
+     "a": 3,
+     "e": "Spiccato'da yay tel üzerinde kontrollü biçimde zıplatılır ve notalar kısa, hafif ve ayrık duyulur. Legato notaların bağlı ve kesintisiz çalınmasıdır; con sordino sürdinle çalmayı anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Flüt öğretmeni Sevgi, öğrencisine çok hızlı ve kesik notaları seslendirebilmesi için 'tu-ku tu-ku' hecelerine benzer dil hareketlerinin dönüşümlü kullanıldığı tekniği öğretiyor. Bu tekniğe ne ad verilir?",
+     "o": [
+      "Çift dil (double tonguing)",
+      "Vibrato",
+      "Glissando",
+      "Flatterzunge'siz legato",
+      "Dairesel soluk"
+     ],
+     "a": 0,
+     "e": "Çift dil tekniğinde dilin ön ve arka kısmı ('tu' ve 'ku') dönüşümlü kullanılarak tek dil hızının ötesinde hızlı ve kesik notalar elde edilir. Dairesel soluk, burundan nefes alınırken yanaklarda biriken havayla kesintisiz üflemektir.",
+     "l": 3
+    },
+    {
+     "q": "Okul orkestrası provasında viyola partisinde 'div.' (divisi) kısaltmasını gören öğrencilerin ne yapması gerekir?",
+     "o": [
+      "Tüm grup bu bölümde susar.",
+      "Grup ikiye ayrılarak üst ve alt notaları farklı çalgıcılar çalar.",
+      "Notalar yay yerine parmakla çekilerek çalınır.",
+      "Tüm grup aynı notaları birlikte ve bir oktav tiz çalar.",
+      "Bölüm yalnız grubun ilk sandalyesindeki çalgıcı tarafından çalınır."
+     ],
+     "a": 1,
+     "e": "Divisi, aynı partideki çok sesli yazımın grup içinde bölünerek çalınmasını ister; örneğin üst nota bir yarıya, alt nota öbür yarıya düşer. Tek çalgıcının çalması 'solo', yeniden tüm grubun birlikte çalması 'unis.' ya da 'tutti' ile gösterilir.",
+     "l": 2
+    },
+    {
+     "q": "Konser hazırlığında öğretmen Can, şefin önünde duran ve tüm çalgı ve ses partilerini alt alta gösteren nota ile her çalgıcının önündeki yalnız kendi partisini içeren notayı ayırt ediyor. Bunlara verilen adlar hangi seçenekte doğru sıralanmıştır?",
+     "o": [
+      "Parti – partisyon",
+      "Partisyon – libretto",
+      "Partisyon – parti",
+      "Etüt – parti",
+      "Libretto – partisyon"
+     ],
+     "a": 2,
+     "e": "Partisyon (partitur), tüm partileri alt alta gösteren şef notasıdır; parti ise yalnız bir çalgı ya da sesin notasıdır. Libretto bir operanın söz metnidir.",
+     "l": 1
+    },
+    {
+     "q": "Erkek seslerinde tenor ile bas arasında yer alan ses türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Kontrtenor",
+      "Kontralto",
+      "Mezzosoprano",
+      "Soprano",
+      "Bariton"
+     ],
+     "a": 4,
+     "e": "Erkek sesleri tizden pese tenor, bariton ve bas olarak sınıflandırılır; bariton ikisinin arasındadır. Kontrtenor falset tekniğiyle alto bölgesinde söyleyen erkek sesidir; mezzosoprano ve kontralto kadın sesleridir.",
+     "l": 1
+    },
+    {
+     "q": "Koro şefi Hande, bir eserin soprano partisinin ses alanı geniş olmasa da ezginin sürekli tiz bölgede dolaştığını ve koristleri yorduğunu belirtiyor. Bir eserde ezginin en çok yoğunlaştığı ses bölgesine ne ad verilir?",
+     "o": [
+      "Diksiyon",
+      "Rezonans",
+      "Vibrato",
+      "Ses alanı (ambitus)",
+      "Tessitura"
+     ],
+     "a": 4,
+     "e": "Tessitura, bir partinin en çok kullandığı ve yoğunlaştığı ses bölgesidir; ses alanı ise en pes ile en tiz ses arasındaki toplam aralıktır. Ses alanı uygun olsa bile tessitura sürekli tizde kalırsa ses yorulur.",
+     "l": 3
+    },
+    {
+     "q": "Şan dersinde öğrencinin göğüs sesinden kafa sesine geçerken sesinde kırılma ya da renk değişimi yaşadığı geçiş bölgesine ne ad verilir?",
+     "o": [
+      "Tessitura",
+      "Pasaj (passaggio)",
+      "Falset",
+      "Diksiyon",
+      "Kolorato"
+     ],
+     "a": 1,
+     "e": "Pasaj (passaggio), ses kayıtları (register) arasındaki geçiş bölgesidir; doğru teknikle çalışıldığında geçiş fark edilmeden yapılabilir. Falset, özellikle erkek seslerinde kullanılan hafif, tiz kafa sesidir.",
+     "l": 3
+    },
+    {
+     "q": "Hızlı tempoda 5/8'lik bir eseri yöneten koro şefi Ozan, her sekizliği ayrı göstermek yerine ölçüyü 2+3 gruplamasına göre iki vuruşla yönetiyor. Bu yönetimde vuruşların özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "İkinci vuruş birinciden daha uzun sürer.",
+      "Ölçü beş eşit vuruşla gösterilmek zorundadır.",
+      "Birinci vuruş ikinciden daha uzun sürer.",
+      "İki vuruş tam olarak eşit uzunluktadır.",
+      "Vuruşlar yalnız sol elle verilir."
+     ],
+     "a": 0,
+     "e": "5/8'lik ölçü 2+3 gruplandığında ilk vuruş iki, ikinci vuruş üç sekizlik sürer; dolayısıyla ikinci vuruş daha uzundur. Bu asimetrik yapı aksak ölçülerin özelliğidir; şef vuruş sürelerini buna göre ayarlar.",
+     "l": 3
+    },
+    {
+     "q": "Katolik mesinin değişmeyen (ordinarium) bölümlerinin geleneksel sırası aşağıdakilerden hangisidir?",
+     "o": [
+      "Gloria – Kyrie – Sanctus – Credo – Agnus Dei",
+      "Credo – Kyrie – Gloria – Agnus Dei – Sanctus",
+      "Agnus Dei – Sanctus – Credo – Gloria – Kyrie",
+      "Kyrie – Gloria – Credo – Sanctus – Agnus Dei",
+      "Kyrie – Credo – Gloria – Agnus Dei – Sanctus"
+     ],
+     "a": 3,
+     "e": "Ordinarium bölümleri Kyrie, Gloria, Credo, Sanctus (Benedictus ile) ve Agnus Dei sırasıyla yer alır. Besteciler mes bestelerken bu sırayı izler; Requiem gibi özel meslerde bazı bölümler değişebilir.",
+     "l": 3
+    },
+    {
+     "q": "Klavye için yazılan, parmak tekniğini ve ustalığı sergileyen hızlı pasajlar içeren, serbest yapılı ve Barok dönemde özellikle org için yaygın olan çalgısal türe ne ad verilir?",
+     "o": [
+      "Lied",
+      "Menuet",
+      "Tokata",
+      "Kantat",
+      "Rondo"
+     ],
+     "a": 2,
+     "e": "Tokata (toccata) adı 'dokunmak' anlamındaki İtalyanca sözcükten gelir; virtüöz klavye tekniğini öne çıkaran serbest yapılı bir türdür. Menuet bir dans, lied ses ve piyano için şarkı, kantat ise vokal-çalgısal bir türdür.",
+     "l": 2
+    },
+    {
+     "q": "Piyano öğrencisi Elif, J. S. Bach'ın öğretim amaçlı yazdığı, iki sesin birbirini taklit ederek ilerlediği kısa klavye eserlerini çalışıyor. Bu eserlerin tür adı nedir?",
+     "o": [
+      "Envansiyon",
+      "Opera",
+      "Rapsodi",
+      "Senfonik şiir",
+      "Senfoni"
+     ],
+     "a": 0,
+     "e": "Bach'ın iki sesli envansiyonları (ve üç sesli sinfonia'ları) klavye öğrencilerine kontrpuanı ve bağımsız el kullanımını öğretmek için yazılmıştır. Senfonik şiir ve rapsodi orkestra türleridir.",
+     "l": 2
+    },
+    {
+     "q": "Klasik dönemde açık havada ya da toplantılarda dinlenmek üzere yazılan, çoğunlukla çok bölümlü ve hafif, eğlendirici karakterli çalgısal türler hangi seçenekte birlikte verilmiştir?",
+     "o": [
+      "Oratoryo ve kantat",
+      "Divertimento ve serenat",
+      "Füg ve kanon",
+      "Requiem ve mes",
+      "Opera ve operet"
+     ],
+     "a": 1,
+     "e": "Divertimento ve serenat, Klasik dönemde eğlence ve toplantı ortamları için yazılan hafif karakterli, çok bölümlü çalgısal türlerdir; Mozart'ın 'Küçük Bir Gece Müziği' bir serenattır. Requiem ve mes dinî türlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Okul müzikali hazırlayan öğretmen Sena, konuşmalı oyun bölümlerinin, şarkıların ve dansların bir arada bulunduğu, popüler müzik öğeleriyle yazılan sahne türünü öğrencilerine anlatıyor. Bu tür aşağıdakilerden hangisidir?",
+     "o": [
+      "Mes",
+      "Oratoryo",
+      "Müzikal",
+      "Kantat",
+      "Requiem"
+     ],
+     "a": 2,
+     "e": "Müzikal; konuşma, şarkı ve dansı bir arada kullanan, popüler müzik dilinden yararlanan bir sahne türüdür. Oratoryo, kantat, mes ve requiem sahnelenmeyen ya da dinsel içerikli vokal türlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Popüler şarkılarda ve caz standartlarında sık görülen, 8'er ölçülük dört bölmeden oluşan ve üçüncü bölmenin farklı bir köprü işlevi gördüğü yapı hangi harf şemasıyla gösterilir?",
+     "o": [
+      "A A A A",
+      "A B A B A B",
+      "A B",
+      "A A B A",
+      "A B A C A"
+     ],
+     "a": 3,
+     "e": "32 ölçülük şarkı formu olarak da bilinen A A B A yapısında ana bölme iki kez sunulur, farklı bir B bölmesi (köprü) gelir ve ana bölme yeniden duyulur. A B A C A rondo, A A A A ise kıtalı şarkı yapısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sonat formundaki bir eserin serim bölmesinde birinci temadan ikinci temaya geçerken tonu değiştirerek ikinci temaya hazırlık yapan bölüme ne ad verilir?",
+     "o": [
+      "Gelişme",
+      "Koda",
+      "Kadans (solo)",
+      "Ritornello",
+      "Köprü (geçiş)"
+     ],
+     "a": 4,
+     "e": "Köprü (geçiş) bölümü birinci temanın tonundan ikinci temanın tonuna modülasyon yaparak iki temayı birbirine bağlar. Koda eserin sonundaki bitiş bölümü, gelişme ise temaların işlendiği orta bölmedir.",
+     "l": 2
+    },
+    {
+     "q": "Do majör tonundaki Klasik bir sonat formu bölümünü inceleyen öğrenci Selin, serimde Sol majörde duyulan ikinci temanın yeniden serimde hangi tonda geleceğini soruyor. Doğru yanıt aşağıdakilerden hangisidir?",
+     "o": [
+      "Sol majör (dominant ton)",
+      "Fa majör (alt dominant ton)",
+      "Mi minör",
+      "La minör (ilgili minör)",
+      "Do majör (ana ton)"
+     ],
+     "a": 4,
+     "e": "Yeniden serimde ikinci tema da ana tonda (tonik) sunulur; böylece serimde kurulan ton karşıtlığı çözülür ve eser ana tonda dengeye kavuşur. Serimde ise majör eserlerde ikinci tema genellikle dominant tondadır.",
+     "l": 3
+    },
+    {
+     "q": "Klasik dönem solo konçertolarının ilk bölümünde görülen, temaların önce orkestra tarafından ana tonda sunulduğu, ardından solistle birlikte yeniden sunulup ton değiştirdiği yapıya ne ad verilir?",
+     "o": [
+      "Çift serim",
+      "Da capo arya",
+      "Kanon",
+      "Üç bölmeli şarkı formu",
+      "Ritornello"
+     ],
+     "a": 0,
+     "e": "Klasik konçertonun ilk bölümünde 'çift serim' görülür: önce orkestra serimi (genellikle ana tonda), ardından solist ve orkestranın birlikte sunduğu ikinci serim gelir. Ritornello daha çok Barok konçertoya özgüdür.",
+     "l": 3
+    },
+    {
+     "q": "A B A C A B A şemasıyla gösterilen bir form aşağıdakilerden hangisidir?",
+     "o": [
+      "Üç bölmeli form",
+      "İki bölmeli form",
+      "Yedi bölmeli rondo",
+      "Tema ve çeşitlemeler",
+      "Kanon"
+     ],
+     "a": 2,
+     "e": "Ana temanın (A) farklı bölmelerle (B ve C) dönüşümlü olarak geri gelmesi rondo formunu oluşturur; A B A C A B A şeması yedi bölmeli rondoyu gösterir. Üç bölmeli form A B A, iki bölmeli form A B biçimindedir.",
+     "l": 2
+    },
+    {
+     "q": "Bir tema ve çeşitlemeler dinleme etkinliğinde öğretmen Yasin, üçüncü çeşitlemede ezginin aynı kaldığını ancak majör yerine minör tonda, daha yavaş ve hüzünlü duyulduğunu belirtiyor. Bu çeşitlemede temanın hangi öğesi değiştirilmiştir?",
+     "o": [
+      "Ezgi tamamen değiştirilmiştir",
+      "Formun bölüm sayısı",
+      "Yalnız ritim",
+      "Tonalite (mod) ve tempo",
+      "Yalnız çalgılama"
+     ],
+     "a": 3,
+     "e": "Çeşitlemelerde temanın ezgisi, ritmi, armonisi, tonalitesi, temposu ya da çalgılaması değiştirilebilir. Bu örnekte ezgi tanınabilir kalmış, ancak majör-minör değişimi (mod) ve tempo değişimiyle karakter dönüşmüştür.",
+     "l": 1
+    },
+    {
+     "q": "Sahne müziği için yazılan, bir operanın iki perdesi arasında çalınan kısa çalgısal bölüme ne ad verilir?",
+     "o": [
+      "Arya",
+      "İntermezzo",
+      "Uvertür",
+      "Koda",
+      "Resitatif"
+     ],
+     "a": 1,
+     "e": "İntermezzo, opera ya da sahne eserinde perdeler ya da sahneler arasında çalınan kısa çalgısal bölümdür. Uvertür eserin başında perde açılmadan önce çalınır; arya ve resitatif vokal bölümlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Opera dinleten öğretmen Selim, iki şarkıcının aynı anda ya da karşılıklı olarak söylediği bölümü öğrencilerine tanıtıyor. Bu bölüme ne ad verilir?",
+     "o": [
+      "Düet",
+      "Libretto",
+      "Uvertür",
+      "Arya",
+      "Resitatif"
+     ],
+     "a": 0,
+     "e": "Düet iki şarkıcının birlikte söylediği bölümdür; üç kişi için tersetto (trio), daha fazlası için ansambl terimleri kullanılır. Arya tek kişinin duygularını işleyen şarkı, resitatif konuşmaya yakın anlatım bölümüdür.",
+     "l": 1
+    },
+    {
+     "q": "Bir besteci tarafından bir füg öncesinde çalınmak üzere yazılan ya da bağımsız olarak kısa, serbest yapılı bir giriş parçası niteliği taşıyan çalgısal türe ne ad verilir?",
+     "o": [
+      "Koda",
+      "Requiem",
+      "Prelüd",
+      "Kantat",
+      "Kadans"
+     ],
+     "a": 2,
+     "e": "Prelüd (prelüdyum) başlangıçta bir esere giriş olarak yazılmış kısa, serbest yapılı bir parçadır; Barok'ta füglerle çift oluşturmuş, Romantik dönemde bağımsız bir piyano türü olarak da gelişmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Belirli bir biçim kalıbına bağlı kalmadan bestecinin hayal gücüne göre serbestçe gelişen çalgısal türe ne ad verilir?",
+     "o": [
+      "Kanon",
+      "Füg",
+      "Rondo",
+      "Sonat formu",
+      "Fantezi"
+     ],
+     "a": 4,
+     "e": "Fantezi (fantasia) serbest yapılı, doğaçlamaya yakın bir türdür. Rondo, sonat formu, füg ve kanon belirli yapı kurallarına dayanan biçimlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Okul orkestrasını Klasik dönem senfonisine göre düzenlemek isteyen öğretmen Melis için aşağıdaki çalgı kadrolarından hangisi Klasik dönem senfoni orkestrasına en uygundur?",
+     "o": [
+      "Sekizer korno, dört tuba, saksofonlar ve geniş vurmalılar",
+      "Yaylılar; ikişer flüt, obua, fagot ve korno; gerektiğinde klarnet, trompet ve timpani",
+      "Yalnız elektronik çalgılar ve synthesizer",
+      "Yalnız yaylılar ve sürekli bas için klavsen",
+      "Yalnız bakır üflemeliler ve vurmalılar"
+     ],
+     "a": 1,
+     "e": "Klasik dönem orkestrası yaylı grubun yanında genellikle ikişerli tahta üflemeliler, kornolar ve bazen trompet-timpaniden oluşur. Romantik dönemde orkestra genişlemiş, tuba ve büyük vurmalı grup eklenmiştir; yalnız yaylı ve klavsen ise Barok dönem kadrosunu andırır.",
+     "l": 3
+    },
+    {
+     "q": "Klasik gitar ile çelik telli akustik gitar arasındaki temel farklardan biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Akustik gitar perdesizdir.",
+      "Akustik gitarda yalnız dört tel bulunur.",
+      "Klasik gitarın teli yoktur, ses elektronik devrelerle üretilir.",
+      "Klasik gitarda naylon teller kullanılır ve sapı daha geniştir.",
+      "Klasik gitar yayla çalınır."
+     ],
+     "a": 3,
+     "e": "Klasik gitarda naylon teller ve daha geniş bir sap bulunur; tınısı daha yumuşaktır. Çelik telli akustik gitarın tınısı daha parlak ve güçlüdür. İkisi de perdeli, altı telli ve parmak ya da penayla çalınan çalgılardır.",
+     "l": 1
+    },
+    {
+     "q": "Gitar kulübünde öğretmen Ozan, öğrencilerinin aynı akor kalıplarını kullanarak bir şarkıyı daha tiz bir tonda çalabilmeleri için sapın belirli bir perdesine tüm telleri bastıran bir aparat takıyor. Bu aparata ne ad verilir?",
+     "o": [
+      "Pena",
+      "Metronom",
+      "Diyapazon",
+      "Kapo",
+      "Sürdin"
+     ],
+     "a": 3,
+     "e": "Kapo, gitarın sapına takılarak tüm telleri belirli bir perdede bastırır; böylece aynı akor kalıplarıyla daha tiz bir tonda çalınabilir (aktarım). Sürdin sesi kısan aparat, diyapazon akort sesi veren çatal, pena ise tellere vurmak için kullanılan küçük parçadır.",
+     "l": 2
+    },
+    {
+     "q": "Bir fügün başında yalnız tek bir ses tarafından sunulan ve füg boyunca farklı seslerde ve tonlarda yeniden duyulan ana ezgiye ne ad verilir?",
+     "o": [
+      "Stretto",
+      "Karşı konu",
+      "Koda",
+      "Ara bölüm",
+      "Konu (özne)"
+     ],
+     "a": 4,
+     "e": "Füg, konu (özne) adı verilen ana ezginin tek bir seste sunulmasıyla başlar; diğer sesler bu konuyu sırasıyla taklit eder. Karşı konu konuya eşlik eden ezgi, ara bölüm konunun tam duyulmadığı geçiş bölümü, stretto ise girişlerin üst üste bindiği bölümdür.",
+     "l": 1
+    },
+    {
+     "q": "Opera sanatçısı adaylarıyla çalışan öğretmen Lale, Romantik dönem operalarında dramatik ve güçlü bir sesle orkestranın üzerine çıkabilen, kahramanlık rollerine uygun tenor ses türünden söz ediyor. Bu ses türü hangi adla anılır?",
+     "o": [
+      "Kolorato soprano",
+      "Dramatik tenor",
+      "Lirik soprano",
+      "Basso buffo",
+      "Kontrtenor"
+     ],
+     "a": 1,
+     "e": "Dramatik tenor güçlü, koyu tınılı ve orkestrayı aşabilen bir tenor türüdür; daha hafif ve parlak tenor sesine lirik tenor denir. Kontrtenor falset tekniğini kullanan erkek sesi, kolorato soprano ise süslemeli tiz pasajlara uygun kadın sesidir.",
+     "l": 2
+    },
+    {
+     "q": "Bir koro eserinin partisyonunda ezginin bir süre sopranoda, sonra altoda, ardından tenorda duyulduğu; diğer partilerin ise ona eşlik ettiği görülüyor. Bu durum koro yazımında neyi gösterir?",
+     "o": [
+      "Ana ezginin partiler arasında el değiştirdiğini",
+      "Eserin yalnız çalgılar için yazıldığını",
+      "Eserin tek sesli olduğunu",
+      "Eserde hiç eşlik bulunmadığını",
+      "Tüm partilerin her zaman aynı ezgiyi söylediğini"
+     ],
+     "a": 0,
+     "e": "Çok sesli koro yazımında ana ezgi farklı partilere aktarılabilir; bu hem dokuyu çeşitlendirir hem de her partiye ezgi söyleme fırsatı verir. Diğer partiler bu sırada eşlik eder.",
+     "l": 1
+    },
+    {
+     "q": "Okul korosu yöneten öğretmen Kemal, bir eserin başında partisyonda 'a cappella' ifadesini görüyor. Bu ifade eserin nasıl seslendirileceğini anlatır?",
+     "o": [
+      "Yalnız çalgılarla, şarkı söylenmeden",
+      "Yalnız erkek sesleriyle",
+      "Çalgı eşliği olmadan yalnız seslerle",
+      "Yalnız piyano eşliğiyle",
+      "Yalnız tek bir solistle"
+     ],
+     "a": 2,
+     "e": "A cappella, koro ya da vokal topluluğun hiçbir çalgı eşliği olmadan söylemesidir. Bu durumda doğru entonasyon ve partiler arası denge daha da önemli hâle gelir.",
+     "l": 1
+    },
+    {
+     "q": "Bir orkestra eserinde ana temanın önce yaylılarda, sonra tahta üflemelilerde, ardından tüm orkestrada duyulması; tınının bu yolla değiştirilmesi aşağıdaki kavramlardan hangisiyle ilgilidir?",
+     "o": [
+      "Transpozisyon",
+      "Solmizasyon",
+      "Kontrpuan",
+      "Orkestrasyon",
+      "Diksiyon"
+     ],
+     "a": 3,
+     "e": "Orkestrasyon, müziğin orkestra çalgılarına dağıtılması ve çalgı renklerinin bilinçli kullanılmasıdır. Transpozisyon bir ezginin başka bir yüksekliğe aktarılması, solmizasyon ise seslerin hecelerle adlandırılmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sonat formunun gelişme bölmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Gelişme her zaman eserin ilk bölmesidir.",
+      "Temalar ilk kez ve ana tonda sunulur.",
+      "Temalar parçalanıp farklı tonlarda işlenir ve gerilim artırılır.",
+      "Eser yalnız ana tonda ve değişmeden yinelenir.",
+      "Bu bölmede hiç tema malzemesi kullanılmaz, yalnız akorlar çalınır."
+     ],
+     "a": 2,
+     "e": "Gelişme bölmesinde serimdeki temalar parçalanır, dönüştürülür ve farklı tonlarda işlenir; modülasyonlarla gerilim artar ve yeniden serime hazırlanılır. Temaların ilk kez sunulduğu yer serimdir.",
+     "l": 2
     }
    ]
   },
