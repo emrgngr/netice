@@ -3735,5 +3735,9 @@
 "Sol üst köşe": "왼쪽 위 모서리",
 "bulunamadı": "찾지 못함",
 "bulundu": "찾음",
-"Ölçülen:": "측정값:"
+"Ölçülen:": "측정값:",
+"Cevaplar bu sınavın anahtarına uymuyor ({0}/{1} doğru), \"{2}\" sınavının anahtarına uyuyor ({3} doğru): öğrenci bu formu başka bir derste doldurmuş ya da kâğıt başka dersin destesine karışmış olabilir.": "답안이 이 시험의 정답과 맞지 않습니다 ({0}/{1} 정답). \"{2}\" 시험의 정답과는 맞습니다 ({3} 정답). 학생이 이 양식을 다른 수업에서 작성했거나 답안지가 다른 수업의 답안지와 섞였을 수 있습니다.",
+"Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.": "답안지가 없는 학생 중 번호가 매우 가까운 학생: {0}. 번호를 잘못 마킹했을 수 있으니 양식의 이름을 확인하세요.",
+"Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.": "답안지에 {0} 문제지가 표시되어 있지만, 답안은 {1} 문제지의 정답과 훨씬 더 잘 맞습니다. {1} 문제지 기준으로 채점했습니다. 학생이 어떤 문제지를 사용했는지 확인하세요.",
+"Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "번호가 왼쪽으로 맞춰져 마킹되었습니다(앞의 0은 적히지 않았습니다). 답안지가 없는 학생의 번호는 이 숫자로 시작합니다 · 확인해 주세요."
 }

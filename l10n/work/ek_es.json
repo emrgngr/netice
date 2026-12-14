@@ -4661,5 +4661,9 @@
 "Sol üst köşe": "Esquina superior izquierda",
 "bulunamadı": "no encontrada",
 "bulundu": "encontrada",
-"Ölçülen:": "Medido:"
+"Ölçülen:": "Medido:",
+"Cevaplar bu sınavın anahtarına uymuyor ({0}/{1} doğru), \"{2}\" sınavının anahtarına uyuyor ({3} doğru): öğrenci bu formu başka bir derste doldurmuş ya da kâğıt başka dersin destesine karışmış olabilir.": "Las respuestas no coinciden con la clave de este examen ({0}/{1} correctas), pero coinciden con la clave del examen \"{2}\" ({3} correctas): es posible que el alumno haya llenado este formulario en otra materia o que la hoja se haya mezclado con el lote de otra materia.",
+"Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.": "Alumno cuya hoja no llegó y cuyo número es muy parecido: {0}. Es posible que haya codificado mal su número; revise el nombre en el formulario.",
+"Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.": "En la hoja está marcado el folleto {0}, pero las respuestas coinciden mucho mejor con la clave del folleto {1}. Se calificó con el folleto {1}; revise qué folleto de preguntas usó el alumno.",
+"Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "El número fue codificado alineado a la izquierda (no se escribieron los ceros iniciales); el número del alumno cuya hoja no llegó empieza con estas cifras · por favor revise"
 }
