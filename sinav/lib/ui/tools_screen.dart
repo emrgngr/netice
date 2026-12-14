@@ -16,6 +16,7 @@ import 'score_screen.dart';
 import 'splash_screen.dart';
 import 'scope.dart';
 import 'kolluk_rehber_screen.dart';
+import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'share_card.dart';
 import 'theme.dart';
@@ -65,6 +66,7 @@ class ToolsScreen extends StatelessWidget {
     final lang = Vocab.forExam(p.activeExam);
     final items = <(IconData, String, String, VoidCallback)>[
       (Icons.diversity_3_rounded, tr('Topluluk'), tr('Lig, Türkiye geneli deneme, gruplar'), () => push(const CommunityScreen())),
+      (Icons.local_police_rounded, tr('Netice Kolluk'), tr('Kolluk mevzuatı, ders anlatımı, hap bilgi, soru bankası, sözlük'), () => push(const NeticeKollukScreen())),
       (Icons.shield_outlined, tr('Güvenlik ve Askerî'), tr('Fiziki yeterlilik, mülakat, nöbet modu, terfi takvimi'), () => push(const SecurityScreen())),
       (Icons.local_police_outlined, tr('Kolluk rehberi'), tr('Görevine göre mevzuat, saha kartları, süreler, resmî metin'), () => push(const KollukRehberiScreen())),
       (Icons.gavel_rounded, tr('Güncel mevzuat'), tr('Kanunların resmî metni: mevzuat.gov.tr'), () => push(const MevzuatScreen())),

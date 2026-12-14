@@ -1,0 +1,94 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/core/kolluk_rehber.dart';
+import 'package:netice_sinav/core/kolluk_sozluk.dart';
+import 'package:netice_sinav/core/progress.dart';
+import 'package:netice_sinav/ui/netice_kolluk_screen.dart';
+import 'package:netice_sinav/ui/quiz_screen.dart';
+import 'package:netice_sinav/ui/scope.dart';
+import 'package:netice_sinav/ui/theme.dart';
+
+import 'demo.dart';
+
+Widget _app(Progress p, Widget home, {bool dark = false}) => ProgressScope(
+      progress: p,
+      child: MaterialApp(theme: buildTheme(dark ? SinavColors.night : SinavColors.day), home: home),
+    );
+
+Future<void> _sekme(WidgetTester tester, KollukSekme s) async {
+  DefaultTabController.of(tester.element(find.byType(TabBarView))).animateTo(s.index);
+  await tester.pumpAndSettle();
+}
+
+void main() {
+  test('sözlük: tekil terimler, geçerli alan ve dayanak', () {
+    final terimler = kollukSozluk.map((t) => t.terim).toList();
+    expect(terimler.toSet().length, terimler.length, reason: 'aynı terim iki kez');
+    expect(kollukSozluk.map((t) => t.id).toSet().length, kollukSozluk.length);
+    for (final t in kollukSozluk) {
+      expect(kollukSozlukAlanlari, contains(t.alan), reason: t.terim);
+      expect(t.tanim.trim(), isNotEmpty);
+      expect(t.dayanak.trim(), isNotEmpty, reason: t.terim);
+      expect(t.tanim.contains('POMEM') || t.terim.contains('POMEM'), isFalse);
+    }
+    for (final a in kollukSozlukAlanlari) {
+      expect(kollukSozluk.where((t) => t.alan == a).length, greaterThanOrEqualTo(3), reason: a);
+    }
+  });
+
+  test('sözlük testi ve kanun numarası testi doğru cevaplı, şıkları tekil', () {
+    for (var seed = 0; seed < 20; seed++) {
+      final qs = [...kollukSozlukTesti(20, seed: seed), ...kanunNumarasiTesti(kollukNumaraliKanunlar(kollukKanunlari), 20, seed: seed)];
+      expect(qs.length, 40);
+      for (final q in qs) {
+        expect(q.options.length, 4, reason: q.text);
+        expect(q.options.toSet().length, 4, reason: q.text);
+        expect(q.answer, inInclusiveRange(0, 3));
+      }
+    }
+    // Sözlük testinde doğru şık tanımın terimi.
+    final q = kollukSozlukTesti(1, seed: 1).single;
+    final t = kollukSozluk.firstWhere((t) => q.text.contains(t.tanim));
+    expect(q.options[q.answer], t.terim);
+  });
+
+  testWidgets('Netice Kolluk: yedi sekme açılır, testler başlar', (tester) async {
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 2.6;
+    addTearDown(tester.view.reset);
+    final p = demoProgress()..setActiveExam('guv_polis_akademisi');
+    await tester.pumpWidget(_app(p, const NeticeKollukScreen()));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('netice-kolluk-hero')), findsOneWidget);
+    expect(find.textContaining('POMEM'), findsNothing);
+
+    for (final s in KollukSekme.values) {
+      await _sekme(tester, s);
+      expect(tester.takeException(), isNull, reason: s.name);
+    }
+
+    // Sözlükte arama.
+    await _sekme(tester, KollukSekme.sozluk);
+    await tester.enterText(find.byKey(const ValueKey('kolluk-sozluk-ara')), 'suçüstü');
+    await tester.pumpAndSettle();
+    expect(find.text('Suçüstü'), findsOneWidget);
+
+    // Soru bankası: kanun numarası testi açılır.
+    await _sekme(tester, KollukSekme.soru);
+    await tester.tap(find.byKey(const ValueKey('kanun-no-testi')));
+    await tester.pumpAndSettle();
+    expect(find.byType(QuizScreen), findsOneWidget);
+  });
+
+  testWidgets('Netice Kolluk gece görünümünde ve dar ekranda taşmadan açılır', (tester) async {
+    tester.view.physicalSize = const Size(360 * 3, 740 * 3);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(_app(demoProgress(), const NeticeKollukScreen(), dark: true));
+    await tester.pumpAndSettle();
+    for (final s in KollukSekme.values) {
+      await _sekme(tester, s);
+      expect(tester.takeException(), isNull, reason: s.name);
+    }
+  });
+}
