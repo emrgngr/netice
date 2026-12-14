@@ -33,7 +33,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 HERE = os.path.dirname(os.path.abspath(__file__))
 LISANS = 'CC BY 2.0 FR'
 ADRES = 'tatoeba.org'
-SINIR = 400  # ders başına en çok soru
+SINIR = 1000  # ders başına en çok soru (2026-12: 400 → 1000; eski sorular yerinde kalır)
 CJK = {'cmn', 'jpn'}
 
 DILLER = json.load(open(os.path.join(HERE, 'tatoeba_diller.json'), encoding='utf-8'))
@@ -333,6 +333,13 @@ def main(d):
             items, trans = build_pairs(d, pivot, code, meta, cache)
             tid = f'tat_{code}_{"tr" if pivot == "tur" else "en"}'
             qs = make_questions(items, trans, pivot, code, info, tid)
+            # Önceki sürümün soruları aynı sırada başta kalır (kimlikler sıraya göre verilir,
+            # kullanıcıların ilerleme kayıtları bozulmasın); yeniler sona eklenir.
+            old_path = os.path.join(ROOT, 'content', 'kaynak', sid + '.json')
+            if os.path.exists(old_path):
+                old = [q for t in json.load(open(old_path, encoding='utf-8'))['topics'] for q in t.get('questions', [])]
+                seen = {q['q'].strip().lower() for q in old}
+                qs = (old + [q for q in qs if q['q'].strip().lower() not in seen])[:max(SINIR, len(old))]
             if pivot == 'tur':
                 name = f'{info["tr"]} çeviri (Tatoeba)'
                 title = f'{info["tr"]} ↔ Türkçe çeviri cümleleri'
