@@ -21,7 +21,7 @@ String _tarih(DateTime d) => '${d.day.toString().padLeft(2, '0')}.${d.month.toSt
 
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
 
-void _quiz(BuildContext context, String title, List<Question> qs, {QuizMode mode = QuizMode.practice, int? timeLimit}) {
+void kollukQuiz(BuildContext context, String title, List<Question> qs, {QuizMode mode = QuizMode.practice, int? timeLimit}) {
   if (qs.isEmpty) {
     ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('Bu bölümde henüz soru yok.'))));
     return;
@@ -224,7 +224,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
           ] else
             ..._sonuclar(context, sorgu),
           SectionTitle(tr('Görevine göre çalışma yolu')),
-          _RolKarti(rol: rol),
+          KollukRolKarti(rol: rol),
           const SizedBox(height: 10),
           Wrap(spacing: 8, runSpacing: 8, children: [
             for (final r in kollukRolleri)
@@ -250,7 +250,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
               FeatureTile(
                 icon: sahaSimge(k.id),
                 title: sahaAdi(k.id),
-                text: k.konular.map((t) => _kisaKonu(t)).join(' · '),
+                text: k.konular.map((t) => kisaKonu(t)).join(' · '),
                 textLines: 2,
                 trailing: tr('{0} bilgi', [k.bolumler.length]),
                 onTap: () => _push(context, SahaKartiScreen(kart: k)),
@@ -258,7 +258,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
           ]),
           SectionTitle(tr('Mevzuat bölümleri')),
           TileGrid(children: [
-            for (final s in [...kollukMevzuat, ...kollukMeslek]) _DersTile(s: s),
+            for (final s in [...kollukMevzuat, ...kollukMeslek]) KollukDersTile(s: s),
           ]),
           SectionTitle(tr('Çalışma araçları')),
           TileGrid(children: [
@@ -266,13 +266,13 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
               icon: Icons.shuffle_rounded,
               title: tr('Karma kolluk testi'),
               text: tr('Tüm mevzuattan 20 soru; her sorudan sonra açıklama'),
-              onTap: () => _quiz(context, tr('Karma kolluk testi'), kollukKarma(kollukMevzuatKonulari, 20)),
+              onTap: () => kollukQuiz(context, tr('Karma kolluk testi'), kollukKarma(kollukMevzuatKonulari, 20)),
             ),
             FeatureTile(
               icon: Icons.timer_outlined,
               title: tr('Kolluk sınav provası'),
               text: tr('50 soru, 60 dakika; sonuçta net ve konu konu analiz'),
-              onTap: () => _quiz(context, tr('Kolluk sınav provası'), kollukKarma(kollukMevzuatKonulari, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+              onTap: () => kollukQuiz(context, tr('Kolluk sınav provası'), kollukKarma(kollukMevzuatKonulari, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
             ),
             FeatureTile(
               icon: Icons.local_fire_department_outlined,
@@ -297,7 +297,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
             ),
           ]),
           SectionTitle(tr('Mevzuat güncelliği')),
-          _Guncellik(),
+          KollukGuncellik(),
           const SizedBox(height: 14),
           Text(tr('Bilgiler resmî metne dayanır; kesin işlem için bağlantıdaki güncel metne bakın. Netice Sınav resmî bir kurumla bağlantılı değildir.'),
               style: TextStyle(color: c.mute, fontSize: 12, height: 1.4)),
@@ -316,7 +316,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
         QuickAnswerCard(
           answer: qa,
           onTopic: () => _push(context, TopicScreen(topic: qa.topic)),
-          onQuiz: () => _quiz(context, qa.topic.title, validQuestions(qa.topic.questions)),
+          onQuiz: () => kollukQuiz(context, qa.topic.title, validQuestions(qa.topic.questions)),
         ),
       if (bulunan.isNotEmpty) ...[
         SectionTitle(tr('Konular')),
@@ -332,7 +332,7 @@ class _KollukRehberiScreenState extends State<KollukRehberiScreen> {
 }
 
 /// "Polis Vazife ve Salahiyet Kanunu (2559)" → "2559" gibi kısa ad yoksa başlık.
-String _kisaKonu(Topic t) {
+String kisaKonu(Topic t) {
   final m = RegExp(r'\((\d{3,4})\)').firstMatch(t.title);
   if (m != null) return m.group(1)!;
   final ks = kanunlarOf(t.id);
@@ -394,9 +394,9 @@ class _Hero extends StatelessWidget {
   }
 }
 
-class _RolKarti extends StatelessWidget {
+class KollukRolKarti extends StatelessWidget {
   final KollukRol rol;
-  const _RolKarti({required this.rol});
+  const KollukRolKarti({super.key, required this.rol});
 
   @override
   Widget build(BuildContext context) {
@@ -429,9 +429,9 @@ class _RolKarti extends StatelessWidget {
   }
 }
 
-class _DersTile extends StatelessWidget {
+class KollukDersTile extends StatelessWidget {
   final Subject s;
-  const _DersTile({required this.s});
+  const KollukDersTile({super.key, required this.s});
 
   @override
   Widget build(BuildContext context) {
@@ -449,7 +449,9 @@ class _DersTile extends StatelessWidget {
   }
 }
 
-class _Guncellik extends StatelessWidget {
+class KollukGuncellik extends StatelessWidget {
+  const KollukGuncellik({super.key});
+
   @override
   Widget build(BuildContext context) {
     final c = context.c;
@@ -556,7 +558,7 @@ class KollukKonuKarti extends StatelessWidget {
               ),
             OutlinedButton.icon(
               style: OutlinedButton.styleFrom(minimumSize: const Size(48, 40)),
-              onPressed: () => _quiz(context, t.title, validQuestions(t.questions)),
+              onPressed: () => kollukQuiz(context, t.title, validQuestions(t.questions)),
               icon: const Icon(Icons.quiz_outlined, size: 18),
               label: Text(tr('Soru çöz')),
             ),
@@ -627,15 +629,15 @@ class KollukRolScreen extends StatelessWidget {
               style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
               onPressed: () => _push(context, TopicScreen(topic: sonraki)),
               icon: const Icon(Icons.play_arrow_rounded),
-              label: Text(tr('Sıradaki konu: {0}', [_kisaKonu(sonraki)])),
+              label: Text(tr('Sıradaki konu: {0}', [kisaKonu(sonraki)])),
             ),
           OutlinedButton.icon(
-            onPressed: () => _quiz(context, tr('{0}: karma test', [rolAdi(rol.id)]), kollukKarma(hepsi, 20)),
+            onPressed: () => kollukQuiz(context, tr('{0}: karma test', [rolAdi(rol.id)]), kollukKarma(hepsi, 20)),
             icon: const Icon(Icons.shuffle_rounded),
             label: Text(tr('Bu yoldan 20 soru')),
           ),
           OutlinedButton.icon(
-            onPressed: () => _quiz(context, tr('{0}: sınav provası', [rolAdi(rol.id)]), kollukKarma(hepsi, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+            onPressed: () => kollukQuiz(context, tr('{0}: sınav provası', [rolAdi(rol.id)]), kollukKarma(hepsi, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
             icon: const Icon(Icons.timer_outlined),
             label: Text(tr('50 soruluk prova')),
           ),
@@ -696,7 +698,7 @@ class KollukDersScreen extends StatelessWidget {
         Wrap(spacing: 8, runSpacing: 8, children: [
           FilledButton.icon(
             style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
-            onPressed: () => _quiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
+            onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
             icon: const Icon(Icons.shuffle_rounded),
             label: Text(tr('Bu bölümden 20 soru')),
           ),
@@ -776,7 +778,7 @@ class SahaKartiScreen extends StatelessWidget {
             const SizedBox(height: 10),
             FilledButton.icon(
               style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
-              onPressed: () => _quiz(context, sahaAdi(kart.id), kollukKarma(konular, 15)),
+              onPressed: () => kollukQuiz(context, sahaAdi(kart.id), kollukKarma(konular, 15)),
               icon: const Icon(Icons.quiz_outlined),
               label: Text(tr('15 soru çöz')),
             ),

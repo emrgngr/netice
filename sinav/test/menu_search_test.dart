@@ -33,7 +33,11 @@ void main() {
     await tester.tap(find.byType(MenuButton));
     await tester.pumpAndSettle();
     expect(find.text('ANA BÖLÜMLER'), findsOneWidget);
-    expect(find.text('Günlük 5 dakika'), findsOneWidget);
+    // Üç ana kategori menünün başında.
+    expect(find.text('SINAV KATEGORİLERİ'), findsOneWidget);
+    expect(find.byKey(const ValueKey('kat-ulusal')), findsOneWidget);
+    expect(find.byKey(const ValueKey('kat-uluslararasi')), findsOneWidget);
+    expect(find.byKey(const ValueKey('kat-kolluk')), findsOneWidget);
 
     await tester.enterText(find.widgetWithText(TextField, 'Menüde ara'), 'kronometre');
     await tester.pumpAndSettle();
