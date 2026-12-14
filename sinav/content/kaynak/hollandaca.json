@@ -471,6 +471,370 @@
      "a": 0,
      "e": "Kökü 't kofschip ünsüzlerinden biriyle (k) biten zayıf fiil -t alır: gewerkt.",
      "l": 2
+    },
+    {
+     "q": "Het ___ politiebureau is gisteren officieel geopend.",
+     "o": [
+      "nieuwes",
+      "nieuwen",
+      "nieuwe",
+      "nieuw",
+      "nieuwer"
+     ],
+     "a": 2,
+     "e": "Belirli artikelden (het) sonra sıfat -e alır: het nieuwe politiebureau. Ek almayan biçim yalnız 'een + het-sözcüğü' yapısında kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Hollandaca'da küçültme ekli (-je) isimler hangi belirli artikeli alır?",
+     "o": [
+      "den",
+      "des",
+      "der",
+      "de",
+      "het"
+     ],
+     "a": 4,
+     "e": "Küçültme ekli isimlerin tamamı het-sözcüğüdür: de tafel → het tafeltje.",
+     "l": 1
+    },
+    {
+     "q": "Er staan drie ___ voor de deur van het gemeentehuis.",
+     "o": [
+      "agenter",
+      "agents",
+      "agentes",
+      "agenten",
+      "agent"
+     ],
+     "a": 3,
+     "e": "agent (polis memuru) çoğulunu -en ile yapar: agenten.",
+     "l": 1
+    },
+    {
+     "q": "Mijn twee ___ wonen allebei in Utrecht. (oom)",
+     "o": [
+      "ooms",
+      "oom",
+      "oomen",
+      "oomes",
+      "oomer"
+     ],
+     "a": 0,
+     "e": "oom kelimesi çoğulunu -s ile yapar: ooms. -en eki bu kelimede kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Je ___ hier niet parkeren, dat is verboden.",
+     "o": [
+      "magt",
+      "mag",
+      "gemogen",
+      "mogt",
+      "mogen"
+     ],
+     "a": 1,
+     "e": "mogen (izinli olmak) düzensizdir: ik/je/hij mag. Tekil kişilerde -t eki almaz.",
+     "l": 1
+    },
+    {
+     "q": "De dief ___ via het keukenraam ontsnapt.",
+     "o": [
+      "wordt",
+      "zijn",
+      "is",
+      "hebben",
+      "heeft"
+     ],
+     "a": 2,
+     "e": "ontsnappen (kaçmak) bir yer/durum değişikliği bildirir; voltooide tijd'da zijn ile kurulur: is ontsnapt.",
+     "l": 2
+    },
+    {
+     "q": "Ik heb gisteren mijn sleutels ___. (verliezen)",
+     "o": [
+      "verloren",
+      "geverliezen",
+      "verloor",
+      "verliest",
+      "verliesd"
+     ],
+     "a": 0,
+     "e": "verliezen düzensizdir; ver- önekli fiiller ge- almaz: verloren.",
+     "l": 2
+    },
+    {
+     "q": "Gisteren ___ ik een brief van de gemeente. (krijgen)",
+     "o": [
+      "krijgt",
+      "kregen",
+      "gekregen",
+      "krijgde",
+      "kreeg"
+     ],
+     "a": 4,
+     "e": "krijgen düzensizdir: verleden tijd tekil kreeg, çoğul kregen. 'krijgde' düzenli gibi kurulmuş yanlış biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "Vorige week ___ mijn vader elke dag tot laat. (werken)",
+     "o": [
+      "gewerkt",
+      "werkde",
+      "werkten",
+      "werkte",
+      "werken"
+     ],
+     "a": 3,
+     "e": "Düzenli fiillerde kök sesi 't kofschip' harflerinden biriyle (k) bitiyorsa geçmiş eki -te olur: werkte. Özne tekil olduğu için werkten değil.",
+     "l": 2
+    },
+    {
+     "q": "Wij hebben vorig jaar veel ___. (reizen)",
+     "o": [
+      "reisden",
+      "gereisd",
+      "reizen",
+      "gereist",
+      "gereizen"
+     ],
+     "a": 1,
+     "e": "reizen'in kökü reis- olsa da mastardaki z sesine bakılır; 't kofschip' dışında kaldığı için ortaç -d ile biter: gereisd.",
+     "l": 3
+    },
+    {
+     "q": "Ik weet niet precies wanneer hij ___. (terugkomen)",
+     "o": [
+      "terugkomt",
+      "teruggekomt",
+      "terug komt",
+      "komt terug",
+      "terugkomen"
+     ],
+     "a": 0,
+     "e": "Yan cümlede ayrılabilen fiil sona gelir ve bitişik yazılır: wanneer hij terugkomt.",
+     "l": 3
+    },
+    {
+     "q": "Morgen ___ ik naar het gemeentehuis.",
+     "o": [
+      "gegaan",
+      "ga",
+      "gaan",
+      "gaa",
+      "gaat"
+     ],
+     "a": 1,
+     "e": "Cümle zarfla başlayınca fiil ikinci sıraya geçer (inversie); ik ile gaan → ga.",
+     "l": 1
+    },
+    {
+     "q": "Wanneer ___ je jarig?",
+     "o": [
+      "bent",
+      "zijn",
+      "wezen",
+      "is",
+      "ben"
+     ],
+     "a": 4,
+     "e": "jij/je fiilden sonra gelince fiil -t ekini kaybeder; zijn fiilinde 'ben je' biçimi kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Ik heb ___ gisteren in de stad gezien. (onu – kadın)",
+     "o": [
+      "hem",
+      "zij",
+      "zijn",
+      "haar",
+      "hun"
+     ],
+     "a": 3,
+     "e": "Kadın için nesne zamiri haar'dır; zij özne biçimidir, hem erkek için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Ik voel ___ vandaag niet zo goed. (Bugün kendimi pek iyi hissetmiyorum.)",
+     "o": [
+      "mijn",
+      "ik",
+      "me",
+      "ons",
+      "zich"
+     ],
+     "a": 2,
+     "e": "Dönüşlü fiillerde ik için dönüşlü zamir me (vurgulu: mij) olur. zich yalnız üçüncü kişi ve u için kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Deze straat is veel ___ dan de vorige.",
+     "o": [
+      "smaller",
+      "smaler",
+      "meer smal",
+      "smalste",
+      "smallere"
+     ],
+     "a": 0,
+     "e": "Karşılaştırma -er ekiyle yapılır; kısa ünlüden sonra ünsüz ikizleşir: smal → smaller.",
+     "l": 3
+    },
+    {
+     "q": "Volgens de rechercheur is dit de ___ oplossing.",
+     "o": [
+      "best",
+      "meest goede",
+      "beste",
+      "goedste",
+      "goeder"
+     ],
+     "a": 2,
+     "e": "goed düzensizdir: goed – beter – best. Belirli artikelden sonra sıfat -e alır: de beste oplossing.",
+     "l": 2
+    },
+    {
+     "q": "Mijn buurman is ___ politieagent, maar brandweerman.",
+     "o": [
+      "nooit niet",
+      "niets",
+      "niet",
+      "geen",
+      "nee"
+     ],
+     "a": 3,
+     "e": "Belirsiz artikelli ya da artikelsiz bir isim olumsuzlanırken geen kullanılır: hij is geen politieagent.",
+     "l": 1
+    },
+    {
+     "q": "Hoeveel kinderen heb je? — Ik heb ___ twee.",
+     "o": [
+      "daar",
+      "het",
+      "hun",
+      "ze",
+      "er"
+     ],
+     "a": 4,
+     "e": "Sayıdan sonra tekrar edilmeyen isim için er kullanılır: ik heb er twee.",
+     "l": 3
+    },
+    {
+     "q": "De verdachte ___ gisteren in Rotterdam gearresteerd.",
+     "o": [
+      "worden",
+      "werd",
+      "geworden",
+      "werden",
+      "wordt"
+     ],
+     "a": 1,
+     "e": "Geçmişteki edilgen eylem werden'in verleden tijd'i ile kurulur; tekil özne → werd. 'gisteren' şimdiki zamanla uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Het is verboden om hier ___.",
+     "o": [
+      "gerookt",
+      "roken",
+      "te gerookt",
+      "te roken",
+      "rookt"
+     ],
+     "a": 3,
+     "e": "om ... te + mastar yapısında mastardan önce te gelir: om hier te roken.",
+     "l": 2
+    },
+    {
+     "q": "Hij ging naar het politiebureau ___ aangifte te doen.",
+     "o": [
+      "om",
+      "dat",
+      "omdat",
+      "voor",
+      "door"
+     ],
+     "a": 0,
+     "e": "Amaç om ... te + mastar ile bildirilir: om aangifte te doen. 'omdat' sebep bildirir ve yan cümle ister.",
+     "l": 2
+    },
+    {
+     "q": "We zien elkaar ___ zaterdag bij het station.",
+     "o": [
+      "naast",
+      "op",
+      "om",
+      "aan",
+      "in"
+     ],
+     "a": 1,
+     "e": "Haftanın günleri op ile kullanılır: op zaterdag. om saatler için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Dat is het huis ___ ik geboren ben.",
+     "o": [
+      "die",
+      "wie",
+      "waar",
+      "wat",
+      "dat"
+     ],
+     "a": 2,
+     "e": "Yer bildiren ilgi cümlesi waar ile kurulur (= waarin). 'dat' burada nesne/özne yerini tutardı ama cümlede boş yer yoktur.",
+     "l": 2
+    },
+    {
+     "q": "De man met ___ ik sprak, is rechercheur.",
+     "o": [
+      "dat",
+      "waar",
+      "die",
+      "wat",
+      "wie"
+     ],
+     "a": 4,
+     "e": "Edattan sonra kişi bildiren ilgi zamiri wie'dir: met wie. die edattan sonra kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Is dit ___ fiets? Hij staat voor de ingang.",
+     "o": [
+      "jouw",
+      "jijzelf",
+      "jou",
+      "jij",
+      "jouwe"
+     ],
+     "a": 0,
+     "e": "İyelik sıfatı jouw'dur (vurgusuz je). jou nesne zamiri, jij özne zamiridir.",
+     "l": 1
+    },
+    {
+     "q": "Ik ___ je morgen na het werk bellen.",
+     "o": [
+      "zult",
+      "zullen",
+      "zal",
+      "gezald",
+      "zalt"
+     ],
+     "a": 2,
+     "e": "Gelecek zaman yardımcı fiili zullen: ik zal, jij zult/zal, wij zullen.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde kelime sırası doğrudur?",
+     "o": [
+      "Omdat het regende, we binnen bleven.",
+      "Omdat het regende, we bleven binnen.",
+      "Omdat het regende, bleven binnen we.",
+      "Omdat het regende, bleven we binnen.",
+      "Omdat regende het, bleven we binnen."
+     ],
+     "a": 3,
+     "e": "Yan cümle başa gelince ana cümlenin fiili hemen arkasından gelir (bleven), sonra özne (we).",
+     "l": 3
     }
    ]
   },
@@ -932,6 +1296,370 @@
      "a": 2,
      "e": "Hoe gaat het? = Nasılsın?, Nasıl gidiyor?",
      "l": 1
+    },
+    {
+     "q": "“aangifte doen” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "suç duyurusunda bulunmak",
+      "özür dilemek",
+      "vergi beyannamesi vermek",
+      "dava açmak, mahkemeye başvurmak",
+      "tanıklık yapmak"
+     ],
+     "a": 0,
+     "e": "aangifte doen (bij de politie) 'polise suç duyurusunda bulunmak, bildirmek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“de verdachte” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "mağdur",
+      "hâkim",
+      "şüpheli",
+      "olay yeri",
+      "tanık"
+     ],
+     "a": 2,
+     "e": "verdachte 'şüpheli'dir; tanık getuige, mağdur slachtoffer'dir.",
+     "l": 1
+    },
+    {
+     "q": "“het rijbewijs” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "trafik işareti",
+      "araç ruhsatı",
+      "kimlik kartı",
+      "park cezası",
+      "sürücü belgesi"
+     ],
+     "a": 4,
+     "e": "rijbewijs 'sürücü belgesi'dir: rijden (sürmek) + bewijs (belge).",
+     "l": 1
+    },
+    {
+     "q": "“de gemeente” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "devlet dairesi müdürü",
+      "belediye",
+      "mahkeme",
+      "bakanlık",
+      "valilik"
+     ],
+     "a": 1,
+     "e": "gemeente 'belediye, ilçe yönetimi' demektir; gemeentehuis belediye binasıdır.",
+     "l": 2
+    },
+    {
+     "q": "“de boete” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "fatura",
+      "vergi",
+      "kira",
+      "para cezası",
+      "harç, başvuru ücreti"
+     ],
+     "a": 3,
+     "e": "boete 'para cezası'dır: een boete krijgen = ceza yemek.",
+     "l": 2
+    },
+    {
+     "q": "“de getuige” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sanık",
+      "avukat",
+      "tanık",
+      "savcı",
+      "zabıt kâtibi"
+     ],
+     "a": 2,
+     "e": "getuige 'tanık'tır; avukat advocaat, savcı officier van justitie'dir.",
+     "l": 2
+    },
+    {
+     "q": "“de rechter” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hâkim",
+      "sağ taraf",
+      "avukat",
+      "belediye başkanı",
+      "polis şefi"
+     ],
+     "a": 0,
+     "e": "rechter 'hâkim'dir; 'rechts' sağ taraf demektir.",
+     "l": 2
+    },
+    {
+     "q": "“stelen” fiilinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "satmak",
+      "çalmak",
+      "saklamak",
+      "koymak",
+      "sormak, öğrenmek"
+     ],
+     "a": 1,
+     "e": "stelen 'çalmak' (hırsızlık) demektir; dief 'hırsız'dır. Koymak zetten'dir.",
+     "l": 1
+    },
+    {
+     "q": "“de gevangenis” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "karakol",
+      "ceza",
+      "mahkeme salonu",
+      "sınır kapısı",
+      "hapishane"
+     ],
+     "a": 4,
+     "e": "gevangenis 'hapishane'dir; gevangene 'mahkûm' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“de grens” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "liman",
+      "köprü",
+      "gümrük vergisi",
+      "sınır",
+      "kıyı"
+     ],
+     "a": 3,
+     "e": "grens 'sınır'dır; gümrük douane'dır.",
+     "l": 1
+    },
+    {
+     "q": "“gevaarlijk” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ilginç, dikkat çekici",
+      "yasak",
+      "tehlikeli",
+      "gerekli",
+      "güvenli"
+     ],
+     "a": 2,
+     "e": "gevaar 'tehlike', gevaarlijk 'tehlikeli' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“verplicht” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "serbest",
+      "zorunlu",
+      "yasak",
+      "ücretsiz",
+      "isteğe bağlı"
+     ],
+     "a": 1,
+     "e": "verplicht 'zorunlu'dur: een verplichte cursus = zorunlu kurs.",
+     "l": 3
+    },
+    {
+     "q": "“onmiddellijk” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "derhal",
+      "yavaşça",
+      "ara sıra, bazen",
+      "nadiren",
+      "sonunda"
+     ],
+     "a": 0,
+     "e": "onmiddellijk 'hemen, derhal' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“inmiddels” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "aynı şekilde, benzer olarak",
+      "yine de",
+      "ortada",
+      "bu yüzden",
+      "bu arada, şimdiye kadar"
+     ],
+     "a": 4,
+     "e": "inmiddels 'bu arada, şimdiye kadar, artık' demektir: hij is inmiddels thuis.",
+     "l": 3
+    },
+    {
+     "q": "“ongeveer” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "asla",
+      "hemen",
+      "tam olarak",
+      "yaklaşık",
+      "kesinlikle, mutlaka"
+     ],
+     "a": 3,
+     "e": "ongeveer 'yaklaşık, aşağı yukarı' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“meestal” kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "belki",
+      "hiçbir zaman",
+      "genellikle",
+      "en fazla",
+      "en azından, hiç olmazsa"
+     ],
+     "a": 2,
+     "e": "meestal 'çoğunlukla, genellikle' demektir; 'en fazla' hoogstens'tir.",
+     "l": 3
+    },
+    {
+     "q": "“bang zijn voor” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "-e kızmak",
+      "-den korkmak",
+      "-i özlemek",
+      "-e güvenmek",
+      "-den hoşlanmak, sevmek"
+     ],
+     "a": 1,
+     "e": "bang zijn voor 'bir şeyden korkmak' demektir: ik ben bang voor honden.",
+     "l": 3
+    },
+    {
+     "q": "“zin hebben in” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "canı istemek",
+      "acele etmek, telaşlanmak",
+      "cümle kurmak",
+      "anlamı olmak",
+      "haklı olmak"
+     ],
+     "a": 0,
+     "e": "zin hebben in 'canı istemek' demektir: ik heb zin in koffie. zin ayrıca 'cümle' anlamına gelse de bu kalıpta kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "“Het lukt me niet.” cümlesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bunu yapmak istemiyorum.",
+      "Şansım yok.",
+      "Bana bakmıyor.",
+      "Başaramıyorum.",
+      "Hoşuma gitmiyor."
+     ],
+     "a": 3,
+     "e": "lukken 'başarmak, becermek' anlamında kişisiz kullanılır: het lukt me niet = başaramıyorum.",
+     "l": 3
+    },
+    {
+     "q": "“vroeg” (erken) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "langzaam",
+      "kort",
+      "snel",
+      "lang",
+      "laat"
+     ],
+     "a": 4,
+     "e": "vroeg 'erken', laat 'geç' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“open” (açık) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "licht",
+      "leeg",
+      "donker",
+      "dicht",
+      "vol"
+     ],
+     "a": 3,
+     "e": "open 'açık', dicht 'kapalı' demektir: de winkel is dicht.",
+     "l": 1
+    },
+    {
+     "q": "“licht” (hafif) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "breed",
+      "donker",
+      "zwaar",
+      "moeilijk",
+      "groot"
+     ],
+     "a": 2,
+     "e": "licht hem 'hafif' hem 'aydınlık' anlamına gelir; 'hafif'in zıddı zwaar (ağır), 'aydınlık'ın zıddı donker'dir.",
+     "l": 2
+    },
+    {
+     "q": "‘kaza’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "ongeluk",
+      "verkeer",
+      "brand",
+      "geluk",
+      "schade"
+     ],
+     "a": 0,
+     "e": "ongeluk 'kaza'dır; geluk 'mutluluk, şans' demektir.",
+     "l": 2
+    },
+    {
+     "q": "‘hırsız’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "diefstal",
+      "agent",
+      "getuige",
+      "dader",
+      "dief"
+     ],
+     "a": 4,
+     "e": "dief 'hırsız'dır; diefstal 'hırsızlık' (eylem) demektir.",
+     "l": 1
+    },
+    {
+     "q": "‘mahkeme’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "advocaat",
+      "rechtbank",
+      "gemeente",
+      "rechter",
+      "gevangenis"
+     ],
+     "a": 1,
+     "e": "rechtbank 'mahkeme'dir; rechter 'hâkim'dir.",
+     "l": 2
+    },
+    {
+     "q": "‘izin’ kelimesinin Hollandaca karşılığı hangisidir?",
+     "o": [
+      "beslissing",
+      "uitnodiging",
+      "toestemming",
+      "verbod",
+      "aanvraag"
+     ],
+     "a": 2,
+     "e": "toestemming 'izin'dir; verbod 'yasak', aanvraag 'başvuru' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Pas op!” ifadesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "Geç bakalım!",
+      "Biraz acele et!",
+      "Bekle!",
+      "Dikkat et!",
+      "Yukarı çık!"
+     ],
+     "a": 3,
+     "e": "oppassen 'dikkat etmek' demektir: Pas op! = Dikkat et!",
+     "l": 1
+    },
+    {
+     "q": "“Sterkte!” ifadesi hangi durumda söylenir?",
+     "o": [
+      "Spor salonuna giden birine",
+      "Zor durumdaki birine güç dilerken",
+      "Bir yarışmayı kazanana",
+      "Sabah uyanınca",
+      "Yemeğe başlarken"
+     ],
+     "a": 1,
+     "e": "Sterkte! 'Allah sabır versin, güç dilerim' anlamında, hastalık ya da yas gibi zor durumlarda söylenir.",
+     "l": 3
     }
    ]
   },
@@ -1519,6 +2247,370 @@
      "a": 1,
      "e": "alleen hij = yalnızca o; alleen deze vraag ise 'yalnızca bu soru' demektir.",
      "l": 3
+    },
+    {
+     "q": "“De agent vroeg om mijn identiteitsbewijs.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Polis memuru kimliğini bana gösterdi.",
+      "Kimlik belgemi kaybettiğimi polise bildirdim.",
+      "Polis memuru kimlik belgemi geri verdi.",
+      "Polis memuru kimlik belgemi istedi.",
+      "Polis memuruna kimlik belgemi sordum."
+     ],
+     "a": 3,
+     "e": "vragen om 'bir şeyi istemek' demektir; özne de agent'tir.",
+     "l": 1
+    },
+    {
+     "q": "“Na het ongeluk werd de weg twee uur afgesloten.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kazadan sonra yol iki saat kapatıldı.",
+      "Kazadan iki saat önce yol kapatılmıştı.",
+      "Kaza yüzünden yolda iki saat yürümek zorunda kaldık.",
+      "Kazadan sonra yol iki saat içinde açıldı.",
+      "Yol kapalı olduğu için kaza meydana geldi."
+     ],
+     "a": 0,
+     "e": "na 'sonra', werd afgesloten 'kapatıldı' (edilgen geçmiş), twee uur 'iki saat (boyunca)' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Ik had de deur op slot gedaan voordat ik wegging.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kapıyı kilitlemeden evden çıkmıştım.",
+      "Çıkmadan önce kapıyı açık bırakmıştım.",
+      "Çıktıktan sonra kapıyı kilitlemeyi unuttum.",
+      "Kapı kilitli olduğu için çıkamadım.",
+      "Çıkmadan önce kapıyı kilitlemiştim."
+     ],
+     "a": 4,
+     "e": "op slot doen 'kilitlemek', had ... gedaan 'yapmıştım', voordat '-meden önce' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Kunt u dit formulier invullen en ondertekenen?” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu formu sizin yerinize doldurabilir miyim?",
+      "Bu formu doldurmama yardım eder misiniz?",
+      "Bu formu doldurup imzalayabilir misiniz?",
+      "Bu formu nereden alabilirim?",
+      "Bu formu imzalamadan teslim etmeyin."
+     ],
+     "a": 2,
+     "e": "invullen 'doldurmak', ondertekenen 'imzalamak' demektir; kunt u 'yapabilir misiniz' anlamında kibar ricadır.",
+     "l": 1
+    },
+    {
+     "q": "“Niemand weet waar de verdachte zich verstopt.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Şüpheli kimseye nerede olduğunu söylemedi.",
+      "Şüphelinin nerede saklandığını kimse bilmiyor.",
+      "Şüpheli saklandığı yerde yakalandı.",
+      "Şüpheli, nerede saklanacağını bilmiyor.",
+      "Herkes şüphelinin nerede olduğunu biliyor."
+     ],
+     "a": 1,
+     "e": "niemand 'hiç kimse', zich verstoppen 'saklanmak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Hij zou komen, maar hij is ziek geworden.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hasta olduğu için gelmek istedi.",
+      "Hasta olsa da gelecek.",
+      "Geldi ama sonra hastalandı.",
+      "Gelecekti ama hastalandı.",
+      "Gelseydi hastalanmazdı."
+     ],
+     "a": 3,
+     "e": "zou komen 'gelecekti' (geçmişteki plan), ziek worden 'hastalanmak' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Fietsen is in dit park niet toegestaan.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu parkta bisiklet kiralanabilir.",
+      "Bu parkta yalnız bisiklet sürülebilir.",
+      "Bu parkta bisiklete binmeye izin verilmez.",
+      "Bu parka bisikletle gelmek zorunludur.",
+      "Bu parkta bisiklet park etmek ücretsizdir."
+     ],
+     "a": 2,
+     "e": "toegestaan 'izin verilmiş' demektir; niet toegestaan 'izin verilmez'dir.",
+     "l": 2
+    },
+    {
+     "q": "“Ik ben het helemaal met je eens.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Sana tamamen katılıyorum.",
+      "Seninle tamamen yalnızım.",
+      "Sana bir kez daha soruyorum.",
+      "Seninle hiç aynı fikirde değilim.",
+      "Seninle her şeyi konuştum."
+     ],
+     "a": 0,
+     "e": "het eens zijn met 'biriyle aynı fikirde olmak' demektir; helemaal 'tamamen'dir.",
+     "l": 2
+    },
+    {
+     "q": "“De burgemeester heeft een nieuwe brug laten bouwen.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Belediye başkanı yeni köprüyü kendisi inşa etti.",
+      "Belediye başkanı yeni köprüyü açmayı unuttu.",
+      "Belediye başkanı köprünün yıkılmasına izin verdi.",
+      "Yeni köprü belediye başkanının adını taşıyor.",
+      "Belediye başkanı yeni bir köprü yaptırdı."
+     ],
+     "a": 4,
+     "e": "laten + mastar 'yaptırmak' anlamı verir: laten bouwen = inşa ettirmek.",
+     "l": 3
+    },
+    {
+     "q": "“Ik heb geen idee hoe laat het is.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Saati sana kimin söylediğini bilmiyorum.",
+      "Saatin kaç olduğu hakkında hiçbir fikrim yok.",
+      "Geç kaldığım için hiçbir fikrim yok.",
+      "Saat kaçta geleceğini bilmiyorum.",
+      "Çok geç olduğunu düşünmüyorum."
+     ],
+     "a": 1,
+     "e": "hoe laat het is 'saatin kaç olduğu' demektir; laat burada 'geç' anlamında değildir.",
+     "l": 2
+    },
+    {
+     "q": "“Bel 112 als er brand is.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Yangın olmadığı hâlde 112 arandı.",
+      "112'yi aramadan yangını söndürün.",
+      "Yangın çıkınca 112 sizi arar.",
+      "Yangından sonra 112'ye mektup yazın.",
+      "Yangın olursa 112'yi arayın."
+     ],
+     "a": 4,
+     "e": "bel emir kipidir (arayın), als 'eğer, -se', brand 'yangın' demektir; numara 112'dir.",
+     "l": 1
+    },
+    {
+     "q": "“Mijn zus woont sinds kort in Rotterdam.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Kız kardeşim uzun zamandır Rotterdam'da yaşıyor.",
+      "Kız kardeşim kısa bir süredir Rotterdam'da yaşıyor.",
+      "Kız kardeşim kısa süreliğine Rotterdam'a gitti.",
+      "Kız kardeşim yakında Rotterdam'a taşınacak, ev arıyor.",
+      "Kız kardeşim Rotterdam'dan yeni taşındı."
+     ],
+     "a": 1,
+     "e": "sinds kort 'kısa bir süredir, yakın zamandan beri' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Het pakket is gisteren bezorgd.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Paket yarın teslim edilecek.",
+      "Paket henüz teslim edilmedi, yolda.",
+      "Paket dün teslim edildi.",
+      "Paket dün kayboldu.",
+      "Paketi dün postaya verdim."
+     ],
+     "a": 2,
+     "e": "bezorgen 'teslim etmek'tir; is bezorgd 'teslim edildi' (edilgen) demektir.",
+     "l": 1
+    },
+    {
+     "q": "“We hadden beter de trein kunnen nemen.” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Treni tercih etseydik daha iyi olurdu.",
+      "Trenle gitmek daha iyi olacak.",
+      "Treni kaçırdığımız için geç kaldık.",
+      "Trenle gittiğimiz için her şey yolunda gitti.",
+      "Tren yerine otobüse binmek daha iyiydi."
+     ],
+     "a": 0,
+     "e": "hadden ... kunnen nemen geçmişe dönük gerçekleşmemiş olasılığı bildirir: alabilirdik / alsaydık daha iyiydi.",
+     "l": 3
+    },
+    {
+     "q": "“Bisikletim dün gece çalındı.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Mijn fiets wordt morgen gestolen.",
+      "Ik heb mijn fiets gisternacht gevonden.",
+      "Mijn fiets stond gisternacht nog voor de deur.",
+      "Mijn fiets is gisternacht gestolen.",
+      "Ik heb gisternacht een fiets gestolen."
+     ],
+     "a": 3,
+     "e": "Edilgen geçmiş: is + gestolen. 'Ik heb ... gestolen' 'ben çaldım' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Polise hemen haber vermeliyiz.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "We hoeven de politie niet te waarschuwen.",
+      "We hebben de politie meteen gewaarschuwd.",
+      "We moeten de politie meteen waarschuwen.",
+      "De politie moet ons meteen waarschuwen.",
+      "Waarom heeft niemand de politie gebeld?"
+     ],
+     "a": 2,
+     "e": "moeten 'zorunda olmak', waarschuwen 'haber vermek, uyarmak', meteen 'hemen' demektir; özne we'dir.",
+     "l": 2
+    },
+    {
+     "q": "“Ehliyetimi evde unuttum.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Ik heb thuis een nieuw rijbewijs gekregen.",
+      "Mijn rijbewijs ligt niet thuis.",
+      "Ik ben mijn rijbewijs op straat verloren.",
+      "Vergeet je rijbewijs niet thuis!",
+      "Ik ben mijn rijbewijs thuis vergeten."
+     ],
+     "a": 4,
+     "e": "vergeten 'unutmak'tır; bir şeyi yanına almayı unutmak anlamında zijn ile kullanılır: ik ben ... vergeten.",
+     "l": 2
+    },
+    {
+     "q": "“Belediye binası saat beşte kapanır.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Het gemeentehuis sluit om vijf uur.",
+      "Het gemeentehuis gaat om vijf uur open.",
+      "Het gemeentehuis sluit over vijf uur.",
+      "Het gemeentehuis is vijf uur lang gesloten.",
+      "Het gemeentehuis was om vijf uur nog open."
+     ],
+     "a": 0,
+     "e": "om vijf uur 'saat beşte' demektir; over vijf uur 'beş saat sonra' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "“Bu otobüs merkeze gidiyor mu?” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Hoe laat vertrekt de bus naar het centrum?",
+      "Komt deze bus uit het centrum?",
+      "Waar is de bus naar het centrum?",
+      "Gaat deze bus naar het centrum?",
+      "Deze bus gaat niet naar het centrum."
+     ],
+     "a": 3,
+     "e": "Evet-hayır sorusunda fiil başa gelir: Gaat deze bus ...?",
+     "l": 1
+    },
+    {
+     "q": "“Hiç kimse kazayı görmedi.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Niemand heeft het ongeluk veroorzaakt.",
+      "Niemand heeft het ongeluk gezien.",
+      "Heeft iemand het ongeluk gezien?",
+      "Het ongeluk heeft niemand gezien.",
+      "Iedereen heeft het ongeluk gezien."
+     ],
+     "a": 1,
+     "e": "niemand 'hiç kimse'dir ve cümlenin öznesidir; zien'in ortacı gezien'dir.",
+     "l": 1
+    },
+    {
+     "q": "“Yarın çalışmak zorunda değilim.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Ik ga morgen werken.",
+      "Ik kan morgen niet werken.",
+      "Ik hoef morgen niet te werken.",
+      "Ik mag morgen niet werken.",
+      "Ik wil morgen niet werken."
+     ],
+     "a": 2,
+     "e": "'zorunda olmamak' niet hoeven te + mastar ile verilir. 'kan niet' yapamamayı, 'mag niet' yasağı, 'wil niet' istememeyi bildirir.",
+     "l": 3
+    },
+    {
+     "q": "“Tanık, adamı tanıdığını söyledi.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "De getuige vroeg of de man hem kende.",
+      "De man zei dat hij de getuige kende.",
+      "De getuige zei dat hij de man niet kende.",
+      "De getuige zei dat hij de man kende.",
+      "De getuige kende de man die het zei."
+     ],
+     "a": 3,
+     "e": "Özne de getuige'dir; dat'lı yan cümlede fiil sona gelir: dat hij de man kende.",
+     "l": 2
+    },
+    {
+     "q": "“Yeni bir pasaport için başvurmam gerekiyor.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Mijn nieuwe paspoort is verlopen.",
+      "Ik heb een nieuw paspoort gekregen.",
+      "Kunt u mijn paspoort verlengen?",
+      "Ik hoef geen nieuw paspoort aan te vragen.",
+      "Ik moet een nieuw paspoort aanvragen."
+     ],
+     "a": 4,
+     "e": "aanvragen 'başvurmak', moeten 'gerekmek' demektir; paspoort het-sözcüğü olduğu için een nieuw paspoort.",
+     "l": 2
+    },
+    {
+     "q": "“Hava kötü olmasına rağmen yürüyüşe çıktık.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Het was mooi weer, dus we zijn gaan wandelen.",
+      "Hoewel het slecht weer was, zijn we gaan wandelen.",
+      "Hoewel het mooi weer was, bleven we binnen.",
+      "Als het slecht weer is, gaan we niet wandelen.",
+      "Omdat het slecht weer was, zijn we thuisgebleven."
+     ],
+     "a": 1,
+     "e": "hoewel '-e rağmen' anlamındadır; omdat sebep bildirir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu sokakta park etmek yasaktır.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Parkeren is in deze straat verboden.",
+      "Deze straat is verboden voor fietsers.",
+      "In deze straat is geen parkeergarage.",
+      "Parkeren is in deze straat gratis.",
+      "In deze straat mag je overal parkeren."
+     ],
+     "a": 0,
+     "e": "verboden 'yasak' demektir; mastar (parkeren) özne olarak kullanılabilir.",
+     "l": 1
+    },
+    {
+     "q": "“Ne zamandır burada bekliyorsunuz?” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Hoe laat komt u hier?",
+      "Hoelang wacht u hier al?",
+      "Hoelang moet ik hier wachten?",
+      "Wacht u hier op iemand?",
+      "Waarom wacht u hier?"
+     ],
+     "a": 1,
+     "e": "'ne zamandır' hoelang ... al ile sorulur; süren eylem için şimdiki zaman kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "“Keşke daha fazla zamanım olsaydı.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "Ik had geen tijd meer.",
+      "Ik wil meer tijd voor jou.",
+      "Ik wou dat ik meer tijd had.",
+      "Ik heb gelukkig meer tijd.",
+      "Had ik maar minder werk gehad."
+     ],
+     "a": 2,
+     "e": "'keşke' ik wou dat + geçmiş zaman (had) ile verilir.",
+     "l": 3
+    },
+    {
+     "q": "“Şüpheli, polis gelmeden önce kaçtı.” cümlesinin en uygun Hollandaca karşılığı hangisidir?",
+     "o": [
+      "De politie kwam voordat de verdachte vluchtte.",
+      "De politie liet de verdachte vluchten.",
+      "De verdachte wachtte tot de politie kwam.",
+      "De verdachte vluchtte voordat de politie kwam.",
+      "De verdachte vluchtte nadat de politie kwam."
+     ],
+     "a": 3,
+     "e": "voordat '-meden önce', nadat '-dikten sonra' demektir; vluchten 'kaçmak'tır.",
+     "l": 2
     }
    ]
   }

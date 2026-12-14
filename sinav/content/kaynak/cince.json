@@ -471,6 +471,396 @@
      "a": 4,
      "e": "En üstünlük 最 (zuì) ile yapılır: 最高 = en uzun.",
      "l": 1
+    },
+    {
+     "q": "我___北京大学学习汉语。",
+     "o": [
+      "给",
+      "从",
+      "对",
+      "被",
+      "在"
+     ],
+     "a": 4,
+     "e": "Eylemin yapıldığı yer fiilden önce 在 + yer ile verilir: 在北京大学学习 = Pekin Üniversitesi'nde okumak.",
+     "l": 1
+    },
+    {
+     "q": "他昨天晚上___我打了一个电话。",
+     "o": [
+      "把",
+      "被",
+      "给",
+      "在",
+      "对"
+     ],
+     "a": 2,
+     "e": "Telefonla aramada aranan kişi 给 ile verilir: 给我打电话 = beni aradı.",
+     "l": 2
+    },
+    {
+     "q": "周末我常常___朋友一起去看电影。",
+     "o": [
+      "跟",
+      "离",
+      "被",
+      "对",
+      "把"
+     ],
+     "a": 0,
+     "e": "Birliktelik 跟/和 … 一起 kalıbıyla kurulur: 跟朋友一起 = arkadaşlarımla birlikte.",
+     "l": 1
+    },
+    {
+     "q": "我们八点___学校出发。（Saat sekizde okuldan yola çıkıyoruz.）",
+     "o": [
+      "离",
+      "给",
+      "从",
+      "对",
+      "被"
+     ],
+     "a": 2,
+     "e": "Hareketin başlangıç noktası 从 ile verilir: 从学校出发. 离 yalnızca iki nokta arasındaki uzaklığı anlatır.",
+     "l": 2
+    },
+    {
+     "q": "这件衣服太贵___，我不买。",
+     "o": [
+      "了",
+      "的",
+      "吗",
+      "着",
+      "过"
+     ],
+     "a": 0,
+     "e": "太 + sıfat + 了 'fazla, aşırı' anlamı verir: 太贵了 = çok pahalı.",
+     "l": 1
+    },
+    {
+     "q": "你想喝茶___喝咖啡？",
+     "o": [
+      "所以",
+      "或者",
+      "但是",
+      "还是",
+      "而且"
+     ],
+     "a": 3,
+     "e": "Seçmeli soru cümlelerinde 'yoksa' anlamında 还是 kullanılır. 或者 'ya da' anlamıyla düz cümlelerde yer alır.",
+     "l": 3
+    },
+    {
+     "q": "我们可以坐公共汽车去，___坐地铁去。",
+     "o": [
+      "或者",
+      "虽然",
+      "还是",
+      "所以",
+      "因为"
+     ],
+     "a": 0,
+     "e": "Soru olmayan cümlede seçenek bildiren 'ya da' 或者 ile verilir; 还是 seçmeli soru içindir.",
+     "l": 3
+    },
+    {
+     "q": "明天___下雨，你带上伞吧。（Yarın yağmur yağabilir.）",
+     "o": [
+      "可能",
+      "刚才",
+      "从来",
+      "已经",
+      "正在"
+     ],
+     "a": 0,
+     "e": "可能 'muhtemelen, olabilir' anlamında olasılık bildirir. 已经 ve 刚才 geçmişe, 正在 şu ana ait sözcüklerdir.",
+     "l": 1
+    },
+    {
+     "q": "这里___抽烟吗？（Burada sigara içilebilir mi?）",
+     "o": [
+      "得",
+      "要",
+      "想",
+      "会",
+      "可以"
+     ],
+     "a": 4,
+     "e": "İzin sorarken 可以 kullanılır: 这里可以抽烟吗? 会 öğrenilmiş beceri, 想 istek bildirir.",
+     "l": 2
+    },
+    {
+     "q": "他___说三种语言。（Üç dil konuşmayı biliyor.）",
+     "o": [
+      "在",
+      "得",
+      "会",
+      "想",
+      "要"
+     ],
+     "a": 2,
+     "e": "Öğrenilerek kazanılmış beceri 会 ile anlatılır: 会说三种语言. 想 'istemek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "我做___作业了，可以出去玩儿吗？",
+     "o": [
+      "在",
+      "过",
+      "起",
+      "完",
+      "着"
+     ],
+     "a": 3,
+     "e": "Sonuç tümleci 完 eylemin bittiğini gösterir: 做完作业了 = ödevi bitirdim.",
+     "l": 2
+    },
+    {
+     "q": "老师走___教室来了。（Öğretmen sınıfa girdi.）",
+     "o": [
+      "出",
+      "下",
+      "上",
+      "开",
+      "进"
+     ],
+     "a": 4,
+     "e": "Yön tümleci 进 'içeri' demektir: 走进教室来 = sınıfa (içeri) girdi. 出 tam tersi olan 'dışarı' yönüdür.",
+     "l": 3
+    },
+    {
+     "q": "___说话了，孩子在睡觉。",
+     "o": [
+      "别",
+      "都",
+      "再",
+      "没",
+      "还"
+     ],
+     "a": 0,
+     "e": "Olumsuz emir 别 ile yapılır: 别说话了 = konuşmayın artık. 没 geçmişteki olumsuzluk içindir.",
+     "l": 2
+    },
+    {
+     "q": "今天___冷，多穿点儿衣服吧。（Bugün biraz soğuk.）",
+     "o": [
+      "几个",
+      "一些",
+      "多少",
+      "有点儿",
+      "一点儿"
+     ],
+     "a": 3,
+     "e": "Sıfattan önce gelen 'biraz' 有点儿 ile verilir: 有点儿冷. 一点儿 sıfattan sonra gelir (冷一点儿).",
+     "l": 3
+    },
+    {
+     "q": "这件衣服比那件贵___。",
+     "o": [
+      "非常",
+      "有点儿",
+      "一点儿",
+      "很",
+      "太"
+     ],
+     "a": 2,
+     "e": "比 cümlesinde fark sıfattan sonra 一点儿 ile verilir; 很, 非常, 太 gibi derece zarfları 比 yapısında kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "天气___冷了。（Hava gittikçe soğuyor.）",
+     "o": [
+      "一点儿",
+      "有时候",
+      "越来越",
+      "一边",
+      "常常"
+     ],
+     "a": 2,
+     "e": "越来越 + sıfat 'gittikçe daha …' anlamı verir: 越来越冷了.",
+     "l": 1
+    },
+    {
+     "q": "他___吃饭一边看电视。",
+     "o": [
+      "一起",
+      "一下",
+      "一直",
+      "一边",
+      "一定"
+     ],
+     "a": 3,
+     "e": "一边…一边… iki eylemin aynı anda yapıldığını bildirir: 一边吃饭一边看电视 = yemek yerken televizyon izlemek.",
+     "l": 1
+    },
+    {
+     "q": "火车___开了，快上车吧！",
+     "o": [
+      "正在",
+      "已经",
+      "曾经",
+      "刚才",
+      "快要"
+     ],
+     "a": 4,
+     "e": "快要…了 bir şeyin olmak üzere olduğunu bildirir: tren kalkmak üzere. 已经开了 trenin kalktığını söyler ve 快上车 ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "今天太晚了，你明天___来吧。",
+     "o": [
+      "又",
+      "都",
+      "刚",
+      "再",
+      "曾"
+     ],
+     "a": 3,
+     "e": "Gelecekte tekrarlanacak eylem için 再 kullanılır; 又 geçmişte gerçekleşmiş tekrarı anlatır.",
+     "l": 3
+    },
+    {
+     "q": "他十点___起床，所以迟到了。",
+     "o": [
+      "再",
+      "就",
+      "都",
+      "又",
+      "才"
+     ],
+     "a": 4,
+     "e": "才 eylemin beklenenden geç olduğunu vurgular: 十点才起床 = ancak saat onda kalktı. 就 erkenlik bildirir.",
+     "l": 3
+    },
+    {
+     "q": "我家门口停着一___汽车。",
+     "o": [
+      "只",
+      "本",
+      "条",
+      "张",
+      "辆"
+     ],
+     "a": 4,
+     "e": "Taşıtlar 辆 (liàng) ile sayılır: 一辆汽车. 张 kâğıt ve masa, 只 bazı hayvanlar içindir.",
+     "l": 1
+    },
+    {
+     "q": "请给我一___纸。",
+     "o": [
+      "辆",
+      "张",
+      "件",
+      "本",
+      "位"
+     ],
+     "a": 1,
+     "e": "Yassı nesneler (kâğıt, bilet, masa) 张 (zhāng) ile sayılır: 一张纸.",
+     "l": 1
+    },
+    {
+     "q": "我昨天买___那本书很有意思。",
+     "o": [
+      "过",
+      "了",
+      "的",
+      "得",
+      "地"
+     ],
+     "a": 2,
+     "e": "İsmi niteleyen yan cümle 的 ile isme bağlanır: 我昨天买的那本书 = dün aldığım o kitap.",
+     "l": 2
+    },
+    {
+     "q": "你___去机场？（Havalimanına nasıl gideceksin?）",
+     "o": [
+      "谁",
+      "怎么",
+      "哪儿",
+      "几",
+      "什么"
+     ],
+     "a": 1,
+     "e": "Yöntem sorusu 怎么 + fiil ile kurulur: 怎么去 = nasıl gidilir.",
+     "l": 1
+    },
+    {
+     "q": "___你昨天没来上课？——因为我病了。",
+     "o": [
+      "什么时候",
+      "为什么",
+      "多少",
+      "怎么样",
+      "在哪儿"
+     ],
+     "a": 1,
+     "e": "Cevap 因为 (çünkü) ile başladığına göre soru sebep sorar: 为什么 = neden.",
+     "l": 1
+    },
+    {
+     "q": "Zaman ve yer ifadelerinin yeri bakımından aşağıdaki Çince cümlelerden hangisi doğru kurulmuştur?",
+     "o": [
+      "他跑步在公园每天早上。",
+      "在公园他跑步每天早上。",
+      "他在公园跑步每天早上。",
+      "他每天早上在公园跑步。",
+      "每天早上他跑步在公园。"
+     ],
+     "a": 3,
+     "e": "Çincede zaman ve yer ifadeleri fiilden önce gelir: özne + zaman + yer + fiil.",
+     "l": 2
+    },
+    {
+     "q": "我学了___汉语。（İki yıl Çince öğrendim.）",
+     "o": [
+      "年两",
+      "两年",
+      "二年",
+      "两个年",
+      "二个年"
+     ],
+     "a": 1,
+     "e": "年 sayı sözcüğü almadan sayıya bağlanır ve 'iki' için 两 kullanılır: 两年. 二年 'ikinci yıl, ikinci sınıf' anlamı verir.",
+     "l": 3
+    },
+    {
+     "q": "___你不舒服，就回家休息吧。",
+     "o": [
+      "既然",
+      "虽然",
+      "除了",
+      "不但",
+      "即使"
+     ],
+     "a": 0,
+     "e": "既然…就 'madem ki … o hâlde' demektir. 虽然 karşıtlık bildirir ve 但是 ile eşleşir.",
+     "l": 3
+    },
+    {
+     "q": "即使明天下雨，我们___要去。",
+     "o": [
+      "而",
+      "也",
+      "但",
+      "才",
+      "就"
+     ],
+     "a": 1,
+     "e": "即使…也 '… olsa bile' kalıbıdır: yağmur yağsa bile gideceğiz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki 把 cümlelerinden hangisi doğrudur?",
+     "o": [
+      "我把作业做了完。",
+      "我把作业做完了。",
+      "我做完把作业了。",
+      "我把作业没做完。",
+      "我把作业做。"
+     ],
+     "a": 1,
+     "e": "把 yapısında fiil yalın kalamaz, ardından tümleç ya da 了 gelir; olumsuzluk 把'dan önce yer alır (没把作业做完).",
+     "l": 3
     }
    ]
   },
@@ -932,6 +1322,396 @@
      "a": 0,
      "e": "对不起 = özür dilerim; cevabı genellikle 没关系 (önemli değil) olur.",
      "l": 1
+    },
+    {
+     "q": "“法院” (fǎyuàn) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "karakol",
+      "hastane",
+      "üniversite",
+      "belediye",
+      "mahkeme"
+     ],
+     "a": 4,
+     "e": "法院 = mahkeme. 医院 (yīyuàn) hastane demektir; iki sözcük 院 karakterini paylaşır.",
+     "l": 2
+    },
+    {
+     "q": "“律师” (lǜshī) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "savcı",
+      "doktor",
+      "avukat",
+      "hâkim",
+      "öğretmen"
+     ],
+     "a": 2,
+     "e": "律师 = avukat. 老师 öğretmen, 医生 doktor demektir.",
+     "l": 2
+    },
+    {
+     "q": "“士兵” (shìbīng) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "asker",
+      "pilot",
+      "bekçi",
+      "itfaiyeci",
+      "polis"
+     ],
+     "a": 0,
+     "e": "士兵 = asker; polis 警察 (jǐngchá) olur.",
+     "l": 1
+    },
+    {
+     "q": "“犯罪” (fànzuì) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "ceza",
+      "tanık",
+      "suç (işlemek)",
+      "delil",
+      "mahkeme"
+     ],
+     "a": 2,
+     "e": "犯罪 = suç, suç işlemek. Delil 证据 (zhèngjù) olur.",
+     "l": 2
+    },
+    {
+     "q": "“证据” (zhèngjù) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "delil, kanıt",
+      "tanık, şahit",
+      "ifade, beyan",
+      "ceza, hüküm",
+      "suç, kabahat"
+     ],
+     "a": 0,
+     "e": "证据 = delil, kanıt. Tanık 证人 (zhèngrén) olur.",
+     "l": 3
+    },
+    {
+     "q": "“和平” (hépíng) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sınır",
+      "savaş",
+      "bayrak",
+      "barış",
+      "zafer"
+     ],
+     "a": 3,
+     "e": "和平 = barış; savaş 战争 (zhànzhēng) olur.",
+     "l": 1
+    },
+    {
+     "q": "“选举” (xuǎnjǔ) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "seçim",
+      "anayasa",
+      "vergi",
+      "nüfus",
+      "meclis"
+     ],
+     "a": 0,
+     "e": "选举 = seçim. 选 'seçmek' anlamındaki karakterden gelir.",
+     "l": 2
+    },
+    {
+     "q": "“人口” (rénkǒu) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "nüfus",
+      "kapı",
+      "giriş",
+      "ağız",
+      "insan hakları"
+     ],
+     "a": 0,
+     "e": "人口 karakter karakter 'insan + ağız' olsa da 'nüfus' demektir. Giriş 入口 (rùkǒu) olur.",
+     "l": 3
+    },
+    {
+     "q": "“污染” (wūrǎn) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "hava",
+      "doğa",
+      "iklim",
+      "temizlik",
+      "kirlilik"
+     ],
+     "a": 4,
+     "e": "污染 = kirlilik; 环境污染 çevre kirliliği demektir.",
+     "l": 2
+    },
+    {
+     "q": "“文化” (wénhuà) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "sanat",
+      "dil bilgisi",
+      "kültür",
+      "tarih",
+      "edebiyat"
+     ],
+     "a": 2,
+     "e": "文化 = kültür. Tarih 历史, edebiyat 文学 olur.",
+     "l": 2
+    },
+    {
+     "q": "“邻居” (línjū) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "misafir",
+      "arkadaş",
+      "ev sahibi",
+      "komşu",
+      "akraba"
+     ],
+     "a": 3,
+     "e": "邻居 = komşu; arkadaş 朋友 (péngyou) olur.",
+     "l": 2
+    },
+    {
+     "q": "“银行” (yínháng) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "postane",
+      "otel",
+      "market",
+      "lokanta",
+      "banka"
+     ],
+     "a": 4,
+     "e": "银行 = banka (银 'gümüş'). Postane 邮局 (yóujú) olur.",
+     "l": 1
+    },
+    {
+     "q": "“地铁” (dìtiě) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "metro",
+      "taksi",
+      "tramvay",
+      "tren",
+      "otobüs"
+     ],
+     "a": 0,
+     "e": "地铁 'yer altı demiryolu', yani metrodur. Tren 火车 (huǒchē) olur.",
+     "l": 1
+    },
+    {
+     "q": "“考试” (kǎoshì) kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "okul",
+      "ders",
+      "not",
+      "sınav",
+      "ödev"
+     ],
+     "a": 3,
+     "e": "考试 = sınav. Ödev 作业 (zuòyè) olur.",
+     "l": 1
+    },
+    {
+     "q": "‘doktor’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "老师",
+      "病人",
+      "医生",
+      "护士",
+      "律师"
+     ],
+     "a": 2,
+     "e": "医生 (yīshēng) = doktor. 病人 hasta, 护士 hemşire demektir.",
+     "l": 1
+    },
+    {
+     "q": "‘istasyon’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "饭馆",
+      "商店",
+      "车站",
+      "机场",
+      "公园"
+     ],
+     "a": 2,
+     "e": "车站 (chēzhàn) = istasyon, durak. 机场 havaalanıdır.",
+     "l": 1
+    },
+    {
+     "q": "‘cep telefonu’ kelimesinin Çince karşılığı hangisidir?",
+     "o": [
+      "电脑",
+      "相机",
+      "电视",
+      "手机",
+      "手表"
+     ],
+     "a": 3,
+     "e": "手机 (shǒujī) = cep telefonu. 手表 kol saati, 电脑 bilgisayardır.",
+     "l": 1
+    },
+    {
+     "q": "“远” (yuǎn, uzak) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "快",
+      "长",
+      "慢",
+      "高",
+      "近"
+     ],
+     "a": 4,
+     "e": "远 (uzak) ↔ 近 (jìn, yakın).",
+     "l": 1
+    },
+    {
+     "q": "“快” (kuài, hızlı) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "近",
+      "小",
+      "少",
+      "慢",
+      "矮"
+     ],
+     "a": 3,
+     "e": "快 (hızlı) ↔ 慢 (màn, yavaş).",
+     "l": 2
+    },
+    {
+     "q": "“新” (xīn, yeni) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "坏",
+      "晚",
+      "低",
+      "早",
+      "旧"
+     ],
+     "a": 4,
+     "e": "Eşyalar için 新 (yeni) ↔ 旧 (jiù, eski). 早 (erken) ↔ 晚 (geç), 好 (iyi) ↔ 坏 (kötü) ayrı zıtlıklardır.",
+     "l": 3
+    },
+    {
+     "q": "“冷” (lěng, soğuk) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "暗",
+      "冰",
+      "干",
+      "凉",
+      "热"
+     ],
+     "a": 4,
+     "e": "冷 (soğuk) ↔ 热 (rè, sıcak). 凉 'serin' demektir ve 冷'a yakın anlamlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Biri size “对不起” dediğinde verilecek en uygun karşılık hangisidir?",
+     "o": [
+      "再见",
+      "没关系",
+      "谢谢",
+      "不客气",
+      "请问"
+     ],
+     "a": 1,
+     "e": "对不起 (özür dilerim) cümlesine 没关系 (méi guānxi, önemli değil) diye karşılık verilir. 不客气 teşekküre verilen cevaptır.",
+     "l": 2
+    },
+    {
+     "q": "“认识你很高兴” ifadesinin anlamı hangisidir?",
+     "o": [
+      "Seninle tanışmak istiyorum.",
+      "Seni uzun zamandır tanıyorum.",
+      "Tanıştığımıza memnun oldum.",
+      "Seni tanıyor muyum?",
+      "Bugün kendimi çok mutlu hissediyorum."
+     ],
+     "a": 2,
+     "e": "认识 'tanımak', 高兴 'memnun' demektir: 认识你很高兴 = tanıştığımıza memnun oldum.",
+     "l": 2
+    },
+    {
+     "q": "“生日快乐” ifadesi hangi durumda söylenir?",
+     "o": [
+      "Yemeğe başlarken",
+      "Birinin doğum gününü kutlarken",
+      "Bir sınavı kazanana",
+      "Biri hastalanınca",
+      "Yeni yılı kutlarken"
+     ],
+     "a": 1,
+     "e": "生日 'doğum günü', 快乐 'mutlu': 生日快乐 = doğum günün kutlu olsun. Yeni yıl için 新年快乐 denir.",
+     "l": 1
+    },
+    {
+     "q": "“好久不见” (hǎojiǔ bú jiàn) ifadesinin anlamı hangisidir?",
+     "o": [
+      "Yakında görüşürüz.",
+      "Uzun zamandır görüşemedik.",
+      "Uzun süre burada kalacağım.",
+      "Bir daha görüşmeyelim.",
+      "Seni hiç görmedim."
+     ],
+     "a": 1,
+     "e": "好久 'uzun süre', 不见 'görmemek': 好久不见 uzun aradan sonra karşılaşınca söylenir.",
+     "l": 2
+    },
+    {
+     "q": "Mağazaya giren müşteriye söylenen “欢迎光临” ifadesinin anlamı hangisidir?",
+     "o": [
+      "Kolay gelsin.",
+      "Tekrar bekleriz.",
+      "Güle güle.",
+      "Hoş geldiniz.",
+      "Afiyet olsun."
+     ],
+     "a": 3,
+     "e": "欢迎 'hoş geldiniz' demektir; 欢迎光临 dükkân ve lokantalarda müşteriyi karşılamak için kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "“十万” kaç eder?",
+     "o": [
+      "10.000.000",
+      "100.000",
+      "1.000",
+      "10.000",
+      "1.000.000"
+     ],
+     "a": 1,
+     "e": "万 on bin demektir; 十万 = 10 × 10.000 = 100.000.",
+     "l": 3
+    },
+    {
+     "q": "“两万五千” kaç eder?",
+     "o": [
+      "25.000",
+      "2.500",
+      "2.050",
+      "205.000",
+      "250.000"
+     ],
+     "a": 0,
+     "e": "两万 = 20.000, 五千 = 5.000; toplam 25.000.",
+     "l": 3
+    },
+    {
+     "q": "“星期三” hangi gündür?",
+     "o": [
+      "pazar",
+      "çarşamba",
+      "cumartesi",
+      "perşembe",
+      "salı"
+     ],
+     "a": 1,
+     "e": "星期一 pazartesi, 星期二 salı, 星期三 çarşambadır. Pazar 星期天/星期日 olur.",
+     "l": 2
+    },
+    {
+     "q": "Mağaza vitrinindeki “打八折” yazısı ne anlama gelir?",
+     "o": [
+      "Saat 8'de kapanır",
+      "%20 indirim",
+      "8 ürün alana hediye",
+      "8 lira indirim",
+      "%80 indirim"
+     ],
+     "a": 1,
+     "e": "打折 'indirim yapmak'tır; 八折 fiyatın %80'inin ödendiğini, yani %20 indirimi gösterir.",
+     "l": 3
     }
    ]
   },
@@ -1519,6 +2299,396 @@
      "a": 1,
      "e": "已经…了 süre bildirir: geleli iki yıl oldu; 两次 iki kez demektir.",
      "l": 3
+    },
+    {
+     "q": "“我把钥匙忘在家里了。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Anahtarı eve götürmeyi unuttum.",
+      "Anahtarı evde buldum.",
+      "Anahtarımı yolda kaybettim.",
+      "Evin anahtarını bana verdi.",
+      "Anahtarı evde unuttum."
+     ],
+     "a": 4,
+     "e": "把 nesneyi öne alır; 忘在家里 'evde unutmak' demektir: eşya evde kalmıştır.",
+     "l": 2
+    },
+    {
+     "q": "“他每天坚持跑步一个小时。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Her gün saat birde koşuya çıkıyor.",
+      "Bir saat koştuktan sonra dinlendi.",
+      "Her gün bir saat koşmayı sürdürüyor.",
+      "Haftada bir saat koşuyor.",
+      "Her gün bir saat yürüyüş yapıyor."
+     ],
+     "a": 2,
+     "e": "一个小时 'bir saat (süre)' demektir; saat birde 一点 olurdu. 坚持 'sürdürmek, ısrarla devam etmek'tir.",
+     "l": 2
+    },
+    {
+     "q": "“这家饭馆的菜又便宜又好吃。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu lokantanın yemekleri hem ucuz hem lezzetli.",
+      "Bu lokantanın yemekleri eskiden ucuzdu.",
+      "Bu lokantanın yemekleri ucuz ama tatsız.",
+      "Bu lokanta ucuz olduğu için hep kalabalık.",
+      "Bu lokantanın yemekleri pahalı ama lezzetli."
+     ],
+     "a": 0,
+     "e": "又…又… iki özelliği birlikte bildirir: 便宜 ucuz, 好吃 lezzetli.",
+     "l": 1
+    },
+    {
+     "q": "“会议推迟到下星期一了。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Toplantı bu pazartesi yapıldı.",
+      "Toplantı geçen pazartesiye kadar sürdü.",
+      "Toplantı gelecek pazartesiye ertelendi.",
+      "Toplantı gelecek pazartesi iptal edildi.",
+      "Toplantı gelecek pazar gününe ertelendi."
+     ],
+     "a": 2,
+     "e": "推迟 'ertelemek', 下星期一 'gelecek pazartesi' demektir. Pazar 星期天 olurdu.",
+     "l": 2
+    },
+    {
+     "q": "“我们应该遵守交通规则。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Trafik kurallarına uymalıyız.",
+      "Trafik kurallarını değiştirmeliyiz.",
+      "Trafik kurallarını öğrenmek istiyoruz.",
+      "Trafik kurallarına uymak zorunda değiliz.",
+      "Trafik kuralları çok katıdır."
+     ],
+     "a": 0,
+     "e": "应该 'meli/malı', 遵守 'uymak', 交通规则 'trafik kuralları' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“火车快要到站了。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Tren istasyona hiç varmadı.",
+      "Tren istasyona yeni vardı.",
+      "Tren istasyona hızla gitti.",
+      "Tren istasyona varmak üzere.",
+      "Tren istasyondan yeni kalktı."
+     ],
+     "a": 3,
+     "e": "快要…了 'olmak üzere' demektir; buradaki 快 'hızlı' anlamında değildir.",
+     "l": 2
+    },
+    {
+     "q": "“这次考试他考得比上次好。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu sınavda geçen seferkinden daha iyi sonuç aldı.",
+      "Bu sınav geçen seferkinden daha zordu.",
+      "Bu sınavda geçen seferki kadar iyi değildi.",
+      "Bu sınava geçen seferden daha çok çalıştı.",
+      "Geçen sınavda bu seferkinden çok daha başarılıydı."
+     ],
+     "a": 0,
+     "e": "A 比 B 好: A, B'den daha iyi. 考得好 sınavda iyi sonuç almaktır; karşılaştırılan bu sınav ile geçen sınavdır.",
+     "l": 2
+    },
+    {
+     "q": "“我对历史很感兴趣。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Tarihe çok ilgi duyuyorum.",
+      "Tarihi pek iyi bilmiyorum.",
+      "O, tarihe ilgi duymaya başladı.",
+      "Tarih bana çok sıkıcı geliyor.",
+      "Ben bir tarih öğretmeniyim."
+     ],
+     "a": 0,
+     "e": "对…感兴趣 '…-e ilgi duymak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“小偷被警察抓住了。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Hırsız polise kendisi teslim oldu.",
+      "Hırsız polisten kaçmayı başardı.",
+      "Polis hâlâ hırsızı arıyor.",
+      "Polis hırsız tarafından yakalandı.",
+      "Hırsız polis tarafından yakalandı."
+     ],
+     "a": 4,
+     "e": "被 edilgen yapıdır: 小偷被警察抓住了 = hırsız polis tarafından yakalandı. Eylemi yapan 被'dan sonra gelir.",
+     "l": 2
+    },
+    {
+     "q": "“你应该多喝水，少喝咖啡。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Çok su içtiğin için kahve içme.",
+      "Kahve yerine çay içmeye başlamalısın.",
+      "Daha çok su, daha az kahve içmelisin.",
+      "Suyu da kahveyi de az içmelisin.",
+      "Daha çok kahve, daha az su içmelisin."
+     ],
+     "a": 2,
+     "e": "Fiilden önce 多 'daha çok', 少 'daha az' anlamı verir: 多喝水 = daha çok su iç.",
+     "l": 2
+    },
+    {
+     "q": "“他是从上海来的。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "O, Şanghay'dan geçerek geldi.",
+      "O, Şanghay'da yaşıyor.",
+      "O, Şanghay'a gidecek.",
+      "O, Şanghay'dan geldi.",
+      "O, Şanghay'a gitti."
+     ],
+     "a": 3,
+     "e": "是…的 geçmiş bir olayın ayrıntısını (burada nereden geldiğini) vurgular; 从 'den' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“我等了他半个小时，他还没来。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Onu yarım saat bekledim, sonunda geldi.",
+      "Saat yarımda onu bekliyordum.",
+      "O beni yarım saat bekledi.",
+      "Onu bir buçuk saat bekledim, hâlâ gelmedi.",
+      "Onu yarım saat bekledim, hâlâ gelmedi."
+     ],
+     "a": 4,
+     "e": "半个小时 'yarım saat'; 还没来 'henüz gelmedi' demektir. Bir buçuk saat 一个半小时 olurdu.",
+     "l": 2
+    },
+    {
+     "q": "“请你说慢一点儿。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Lütfen biraz daha yavaş konuşun.",
+      "Lütfen biraz bekleyin.",
+      "Lütfen daha az konuşun.",
+      "Lütfen biraz daha hızlı konuşun.",
+      "Lütfen biraz daha yüksek sesle konuşun."
+     ],
+     "a": 0,
+     "e": "慢一点儿 'biraz daha yavaş' demektir; hızlı 快, yüksek sesle 大声 olurdu.",
+     "l": 1
+    },
+    {
+     "q": "“这个问题连老师都不知道。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Bu soruyu öğretmene sormadık.",
+      "Bu sorunun cevabını öğretmen de öğrenciler de biliyor.",
+      "Bu soruyu öğretmen sordu.",
+      "Bu sorunun cevabını öğretmen bile bilmiyor.",
+      "Bu sorunun cevabını yalnızca öğretmen biliyor."
+     ],
+     "a": 3,
+     "e": "连…都 '… bile' demektir; 不知道 olumsuzdur: öğretmen bile bilmiyor.",
+     "l": 3
+    },
+    {
+     "q": "“我们公司有两百多个员工。” cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Şirketimizde iki yüzden az çalışan var.",
+      "Şirketimizde iki binden fazla çalışan var.",
+      "Şirketimizde iki yüzü aşkın çalışan var.",
+      "Şirketimizde yaklaşık yirmi çalışan var.",
+      "Şirketimiz iki yüz yeni çalışanı işe aldı."
+     ],
+     "a": 2,
+     "e": "两百 = iki yüz; sayıdan sonra 多 'küsur, fazlası' anlamı verir. İki bin 两千 olurdu.",
+     "l": 3
+    },
+    {
+     "q": "“Bu filmi daha önce izlemedim.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "这部电影我还要再看一次。",
+      "这部电影我不想看。",
+      "这部电影我以前没看过。",
+      "这部电影我以前看过。",
+      "这部电影我正在看。"
+     ],
+     "a": 2,
+     "e": "Deneyimin olumsuzu 没…过 ile kurulur: 以前没看过 = daha önce izlemedim.",
+     "l": 2
+    },
+    {
+     "q": "“Yarın saat sekizde okulun kapısında buluşalım.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "昨天八点我们在学校门口见了。",
+      "明天我们八个人在学校门口见吧。",
+      "明天八号我们在学校门口见吧。",
+      "明天八点我们在学校门口见吧。",
+      "明天八点我们在公园门口见吧。"
+     ],
+     "a": 3,
+     "e": "八点 saat sekiz, 八号 ayın sekizi demektir. 吧 öneri bildirir: buluşalım.",
+     "l": 2
+    },
+    {
+     "q": "“Bu oda o oda kadar temiz değil.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "那个房间没有这个房间干净。",
+      "这个房间比那个房间干净。",
+      "这个房间和那个房间都不干净。",
+      "这个房间跟那个房间一样干净。",
+      "这个房间没有那个房间干净。"
+     ],
+     "a": 4,
+     "e": "A 没有 B + sıfat 'A, B kadar … değil' demektir; sıra değişirse anlam tersine döner.",
+     "l": 3
+    },
+    {
+     "q": "“Pencereyi kim açtı?” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "谁把窗户关上了？",
+      "你为什么把窗户打开了？",
+      "窗户是什么时候打开的？",
+      "谁把窗户打开了？",
+      "谁让你别开窗户？"
+     ],
+     "a": 3,
+     "e": "打开 'açmak', 关上 'kapatmak' demektir; 谁 'kim' sorusu özne yerinde durur.",
+     "l": 1
+    },
+    {
+     "q": "“Her gün işe metroyla gidiyorum.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "我每天走路去上班。",
+      "我每天坐公共汽车去上班。",
+      "我每天坐地铁回家。",
+      "我昨天坐地铁去上班了。",
+      "我每天坐地铁去上班。"
+     ],
+     "a": 4,
+     "e": "坐 + taşıt 'ile gitmek' demektir: 坐地铁 = metroyla. 公共汽车 otobüstür.",
+     "l": 1
+    },
+    {
+     "q": "“Yağmur yağmaya başladı.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "昨天下了雨。",
+      "快要下雨了。",
+      "今天没下雨。",
+      "雨停了。",
+      "开始下雨了。"
+     ],
+     "a": 4,
+     "e": "开始 'başlamak', 下雨 'yağmur yağmak' demektir. 雨停了 yağmurun durduğunu, 快要下雨了 yağmak üzere olduğunu bildirir.",
+     "l": 1
+    },
+    {
+     "q": "“Bu kitabı bitirmem bir hafta sürdü.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "我一个星期以前看完了这本书。",
+      "我用了一个星期才看完这本书。",
+      "这本书我看了一个月才看完。",
+      "我打算用一个星期看完这本书。",
+      "我还没看完这本书，太难了。"
+     ],
+     "a": 1,
+     "e": "用了一个星期 'bir hafta harcadım'; 才 işin ancak bu sürede bittiğini vurgular. 一个星期以前 'bir hafta önce' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Lütfen içeri girmeden önce ayakkabılarınızı çıkarın.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "请在出门以前把鞋脱下来。",
+      "进门以前不用脱鞋。",
+      "请在进门以前把鞋脱下来。",
+      "请在进门以前把鞋穿上。",
+      "请在进门以后把鞋脱下来。"
+     ],
+     "a": 2,
+     "e": "以前 'önce', 以后 'sonra'; 脱 'çıkarmak', 穿 'giymek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Hastanedeki doktorlar çok sabırlı.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "医院里的医生都很忙。",
+      "医院里的医生很有耐心。",
+      "医院里的医生没有耐心。",
+      "那个医生在医院工作了很多年。",
+      "医院里的护士很有耐心。"
+     ],
+     "a": 1,
+     "e": "有耐心 'sabırlı' demektir; 护士 hemşire, 医生 doktordur.",
+     "l": 2
+    },
+    {
+     "q": "“Yangın çıkınca herkes binayı terk etti.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "发生火灾的时候，没有人离开大楼。",
+      "发生火灾的时候，大家都离开了大楼。",
+      "发生地震的时候，大家都离开了大楼。",
+      "发生火灾以前，大家都离开了大楼。",
+      "大楼着火以后，大家都回来了。"
+     ],
+     "a": 1,
+     "e": "…的时候 '…iken, …ınca'; 火灾 yangın, 地震 deprem demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Toplantıya yalnızca üç kişi katıldı.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "会议只开了三个小时。",
+      "至少有三个人参加了会议。",
+      "有三个人没参加会议。",
+      "只有三个人参加了会议。",
+      "三个人都参加了会议。"
+     ],
+     "a": 3,
+     "e": "只有 + sayı 'yalnızca' anlamı verir. 至少 'en az' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Sınav sandığım kadar zor değildi.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "考试太难了，我没考好。",
+      "考试没有我想的那么难。",
+      "考试比我想的难多了。",
+      "考试跟我想的一样难。",
+      "我觉得考试会很难。"
+     ],
+     "a": 1,
+     "e": "没有…那么 + sıfat '… kadar … değil' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Bu mektubu ona verir misin?” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "你能把这封信交给他吗？",
+      "你能把这封信寄给我吗？",
+      "这封信是他写给你的吗？",
+      "你能帮他写这封信吗？",
+      "他把这封信交给你了吗？"
+     ],
+     "a": 0,
+     "e": "把这封信交给他 'bu mektubu ona teslim etmek' demektir; 能…吗 rica sorusudur.",
+     "l": 2
+    },
+    {
+     "q": "“Hiç kimse ona inanmadı.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "只有我相信他。",
+      "没有人相信他。",
+      "有人不相信他。",
+      "他谁都不相信。",
+      "大家都相信他。"
+     ],
+     "a": 1,
+     "e": "没有人 'hiç kimse' demektir. 他谁都不相信 'o kimseye inanmıyor' anlamına gelir; özne değişmiştir.",
+     "l": 3
+    },
+    {
+     "q": "“Kapıyı kilitlemeyi unutma.” cümlesinin en uygun Çince karşılığı hangisidir?",
+     "o": [
+      "别锁门。",
+      "别忘了锁门。",
+      "你锁门了吗？",
+      "我忘了锁门。",
+      "别忘了开门。"
+     ],
+     "a": 1,
+     "e": "别忘了 'unutma' demektir; 锁门 kapıyı kilitlemek, 开门 kapıyı açmaktır.",
+     "l": 1
     }
    ]
   }

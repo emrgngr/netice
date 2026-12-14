@@ -511,6 +511,370 @@
      "a": 2,
      "e": "Sıfatla nitelenen meslek/durum isminde belirsiz artikel gerekir; étudiante dişil → une.",
      "l": 1
+    },
+    {
+     "q": "La police a besoin ---- votre témoignage.",
+     "o": [
+      "avec",
+      "des",
+      "du",
+      "de",
+      "à"
+     ],
+     "a": 3,
+     "e": "avoir besoin de kalıbında de + iyelik sıfatı gelir: besoin de votre témoignage. 'du' de + le birleşimidir; iyelik sıfatından önce artikel olmaz.",
+     "l": 1
+    },
+    {
+     "q": "Il y a ---- monde devant la mairie ce matin.",
+     "o": [
+      "des",
+      "aucun",
+      "le",
+      "de",
+      "du"
+     ],
+     "a": 4,
+     "e": "'Il y a du monde' kalıbında monde sayılamayan 'kalabalık' anlamındadır ve kısmî artikel du alır. 'de' yalnız olumsuz cümlede ya da miktar zarfından sonra gelir.",
+     "l": 2
+    },
+    {
+     "q": "Tu as eu ---- chance de trouver une place de parking.",
+     "o": [
+      "du",
+      "de la",
+      "des",
+      "le",
+      "aucune"
+     ],
+     "a": 1,
+     "e": "chance dişil bir isimdir; 'şans sahibi olmak' anlamında kısmî artikelle kullanılır: avoir de la chance. 'du' eril isimler içindir.",
+     "l": 2
+    },
+    {
+     "q": "Cette année, elle passe ses vacances ---- Portugal.",
+     "o": [
+      "aux",
+      "à",
+      "au",
+      "en",
+      "dans le"
+     ],
+     "a": 2,
+     "e": "Eril ülke adlarıyla 'de/e' anlamı 'au' ile verilir: au Portugal. 'en' dişil ülkeler (en France) içindir.",
+     "l": 2
+    },
+    {
+     "q": "Mon collègue est rentré ---- Mexique hier soir.",
+     "o": [
+      "du",
+      "de",
+      "d'",
+      "au",
+      "des"
+     ],
+     "a": 0,
+     "e": "'-den' anlamında eril ülke adından önce de + le = du kullanılır: rentrer du Mexique. 'de' artikelsiz dişil ülkelerde (de France) kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Tu as besoin de ce dossier ? — Oui, j'---- ai besoin tout de suite.",
+     "o": [
+      "lui",
+      "en",
+      "leur",
+      "y",
+      "le"
+     ],
+     "a": 1,
+     "e": "de ile kurulan tümleç (besoin de ce dossier) 'en' zamiriyle karşılanır. 'y' à ile kurulan tümleçlerin yerini tutar.",
+     "l": 3
+    },
+    {
+     "q": "Tu t'intéresses à la politique ? — Oui, je m'---- intéresse beaucoup.",
+     "o": [
+      "la",
+      "en",
+      "lui",
+      "y",
+      "leur"
+     ],
+     "a": 3,
+     "e": "s'intéresser à + şey → y: je m'y intéresse. Kişi olsaydı 'à elle/à lui' denirdi; 'en' de ile kurulan tümleçler içindir.",
+     "l": 2
+    },
+    {
+     "q": "Il a montré la photo aux policiers ? — Oui, il ---- a montrée.",
+     "o": [
+      "la lui",
+      "leur la",
+      "les leur",
+      "leur les",
+      "la leur"
+     ],
+     "a": 4,
+     "e": "Üçüncü kişi zamirlerinde sıra: doğrudan nesne (la) + dolaylı nesne (leur) → il la leur a montrée. aux policiers çoğul olduğu için 'lui' değil 'leur' gelir.",
+     "l": 3
+    },
+    {
+     "q": "C'est ---- qui avons appelé la police.",
+     "o": [
+      "eux",
+      "on",
+      "nous",
+      "lui",
+      "vous"
+     ],
+     "a": 2,
+     "e": "'C'est ... qui' yapısında fiil vurgulanan zamire uyar; 'avons' birinci çoğul kişidir → c'est nous qui avons appelé.",
+     "l": 2
+    },
+    {
+     "q": "---- amie Julie travaille à la préfecture.",
+     "o": [
+      "Mon",
+      "Mienne",
+      "Ma",
+      "Mien",
+      "Mes"
+     ],
+     "a": 0,
+     "e": "Ünlüyle başlayan dişil isimlerden önce ses uyumu için ma yerine mon kullanılır: mon amie.",
+     "l": 2
+    },
+    {
+     "q": "Quel manteau préfères-tu ? — ---- qui est dans la vitrine.",
+     "o": [
+      "Celle",
+      "Ceux",
+      "Celles",
+      "Celui",
+      "Cela"
+     ],
+     "a": 3,
+     "e": "manteau eril tekildir; işaret zamiri celui olur. 'Celle' dişil tekil, 'Ceux' eril çoğuldur.",
+     "l": 1
+    },
+    {
+     "q": "Ce n'est pas mon passeport, c'est ----.",
+     "o": [
+      "tienne",
+      "le tien",
+      "les tiens",
+      "ton",
+      "la tienne"
+     ],
+     "a": 1,
+     "e": "İyelik zamiri yerini tuttuğu ismin cinsiyetine uyar; passeport eril → le tien. 'ton' iyelik sıfatıdır, ismin önünde kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "---- candidat doit présenter sa convocation à l'entrée.",
+     "o": [
+      "Plusieurs",
+      "Tous",
+      "Chaque",
+      "Chacun",
+      "Quelques"
+     ],
+     "a": 2,
+     "e": "İsimden önce 'her' anlamında belgisiz sıfat chaque kullanılır. 'Chacun' zamirdir, isimle birlikte kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "---- les témoins ont été convoqués au tribunal.",
+     "o": [
+      "Toute",
+      "Tout",
+      "Chaque",
+      "Toutes",
+      "Tous"
+     ],
+     "a": 4,
+     "e": "témoins eril çoğuldur → tous les témoins. 'Chaque' tekil isimle kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Le bureau de poste est fermé ---- dimanche.",
+     "o": [
+      "le",
+      "au",
+      "en",
+      "à",
+      "pendant"
+     ],
+     "a": 0,
+     "e": "Her hafta tekrar eden günler belirli artikelle anlatılır: le dimanche = pazar günleri. 'au dimanche' kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "---- hiver, il neige souvent dans les Alpes.",
+     "o": [
+      "Dans le",
+      "À",
+      "En",
+      "Par",
+      "Au"
+     ],
+     "a": 2,
+     "e": "Mevsimlerde en été, en automne, en hiver denir; yalnız ilkbahar 'au printemps' ile kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Tous les jours, je vais au travail ---- pied.",
+     "o": [
+      "avec",
+      "à",
+      "de",
+      "en",
+      "par"
+     ],
+     "a": 1,
+     "e": "Yürüyerek gitmek 'à pied' ile anlatılır; araçla gidişte genellikle en kullanılır (en voiture, en bus).",
+     "l": 1
+    },
+    {
+     "q": "C'est elle qui court ---- vite de toute l'équipe.",
+     "o": [
+      "le plus",
+      "la meilleure",
+      "plus",
+      "le mieux",
+      "la plus"
+     ],
+     "a": 0,
+     "e": "Zarfın en üstünlük derecesi her zaman değişmez 'le plus' ile kurulur; özne dişil olsa da 'la plus' denmez.",
+     "l": 3
+    },
+    {
+     "q": "Ils habitent dans un ---- appartement près du port.",
+     "o": [
+      "beaux",
+      "beau",
+      "belle",
+      "bel",
+      "bels"
+     ],
+     "a": 3,
+     "e": "beau, ünlüyle başlayan eril tekil isimden önce 'bel' olur: un bel appartement.",
+     "l": 2
+    },
+    {
+     "q": "Cette loi est encore très ---- .",
+     "o": [
+      "nouveaux",
+      "nouvel",
+      "nouvellement",
+      "nouveau",
+      "nouvelle"
+     ],
+     "a": 4,
+     "e": "loi dişil tekildir → nouvelle. 'nouvel' yalnız ünlüyle başlayan eril isimden önce kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Il a attendu ---- deux heures au commissariat.",
+     "o": [
+      "depuis",
+      "il y a",
+      "dans",
+      "pendant",
+      "jusqu'à ce que"
+     ],
+     "a": 3,
+     "e": "Geçmişte tamamlanmış bir sürenin uzunluğu pendant ile verilir. 'depuis' hâlâ süren durum için şimdiki zamanla kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Le prochain train pour Lyon part ---- dix minutes.",
+     "o": [
+      "pendant que",
+      "en",
+      "dans",
+      "depuis",
+      "il y a"
+     ],
+     "a": 2,
+     "e": "Şimdiden itibaren gelecekteki bir zaman noktası dans ile verilir: dix minutes sonra. 'en dix minutes' bir işin ne kadar sürede yapıldığını anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Pendant l'interrogatoire, le suspect n'a fait ---- déclaration.",
+     "o": [
+      "personne",
+      "rien",
+      "nulle part",
+      "aucun",
+      "aucune"
+     ],
+     "a": 4,
+     "e": "ne ... aucun(e) 'hiçbir' anlamındadır ve isme uyar; déclaration dişil → aucune.",
+     "l": 3
+    },
+    {
+     "q": "Indiquez ---- adresse complète sur le formulaire.",
+     "o": [
+      "ton",
+      "votre",
+      "vôtre",
+      "le vôtre",
+      "vos"
+     ],
+     "a": 1,
+     "e": "Indiquez emri vous kişisindedir; tekil isimden önce iyelik sıfatı votre olur. 'vôtre' şapkalı yazımı zamirdir (le vôtre).",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki cümlelerden hangisinde artikel kullanımı yanlıştır?",
+     "o": [
+      "Il est un policier.",
+      "J'aime les pommes.",
+      "Je n'ai pas de frères.",
+      "Il est médecin.",
+      "Elle boit du thé."
+     ],
+     "a": 0,
+     "e": "être fiilinden sonra meslek artikelsiz söylenir (Il est policier) ya da 'C'est un policier' yapısı kullanılır; 'Il est un policier' yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Tu sais que le musée est fermé aujourd'hui ? — Oui, je ---- sais.",
+     "o": [
+      "en",
+      "le",
+      "la",
+      "y",
+      "lui"
+     ],
+     "a": 1,
+     "e": "Bütün bir cümlenin yerini tutan nötr zamir 'le'dir: je le sais (bunu biliyorum).",
+     "l": 3
+    },
+    {
+     "q": "Tu penses souvent à ton grand-père ? — Oui, je pense souvent ----.",
+     "o": [
+      "en",
+      "y",
+      "le",
+      "à lui",
+      "lui"
+     ],
+     "a": 3,
+     "e": "penser à + kişi fiilin önüne lui olarak gelmez; vurgulu zamirle 'à lui' denir. 'y' şeyler için kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "L'agent a raccompagné l'enfant perdu ---- ses parents.",
+     "o": [
+      "en",
+      "à",
+      "sur",
+      "dans",
+      "chez"
+     ],
+     "a": 4,
+     "e": "Birinin evine/yanına götürmek chez + kişi ile anlatılır: chez ses parents.",
+     "l": 1
     }
    ]
   },
@@ -1021,6 +1385,370 @@
      "a": 1,
      "e": "Gerçek şartta si'den sonra présent gelir; si + futur kullanılmaz.",
      "l": 2
+    },
+    {
+     "q": "Les policières ---- arrivées rapidement sur les lieux.",
+     "o": [
+      "ont",
+      "a",
+      "sont",
+      "avons",
+      "est"
+     ],
+     "a": 2,
+     "e": "arriver, passé composé'de être alır; özne dişil çoğul olduğundan sont arrivées. 'ont' avoir yardımcı fiilidir.",
+     "l": 1
+    },
+    {
+     "q": "Quand le cambrioleur est entré, toute la famille ----.",
+     "o": [
+      "dormait",
+      "a dormi",
+      "dormira",
+      "dort",
+      "dormirait"
+     ],
+     "a": 0,
+     "e": "Geçmişte başka bir olay olurken süren arka plan durumu imparfait ile verilir: dormait. 'a dormi' tamamlanmış olaydır.",
+     "l": 1
+    },
+    {
+     "q": "Le témoin a déclaré qu'il ---- le suspect la veille.",
+     "o": [
+      "aura vu",
+      "avait vu",
+      "voie",
+      "verrait",
+      "verra"
+     ],
+     "a": 1,
+     "e": "Geçmişteki bir sözden daha önce olan olay plus-que-parfait ile verilir: avait vu. 'la veille' (bir gün önce) de bunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Demain, nous ---- nos documents à la préfecture.",
+     "o": [
+      "envoyions",
+      "envoyâmes",
+      "envoierons",
+      "envoyerons",
+      "enverrons"
+     ],
+     "a": 4,
+     "e": "envoyer'ın gelecek zaman kökü düzensizdir: enverr- → nous enverrons. 'envoyerons' düzenli gibi kurulmuş yanlış biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Si tu avais pris ton parapluie, tu ne ---- pas mouillé maintenant.",
+     "o": [
+      "seras",
+      "étais",
+      "sois",
+      "serais",
+      "aurais"
+     ],
+     "a": 3,
+     "e": "Karışık koşul: geçmiş koşul (plus-que-parfait) + şimdiki sonuç (conditionnel présent) → tu ne serais pas mouillé. 'mouillé' sıfat olarak être ile kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Si vous perdez votre passeport, ---- immédiatement le consulat.",
+     "o": [
+      "contacté",
+      "contactâtes",
+      "contactez",
+      "contactiez",
+      "contacteriez"
+     ],
+     "a": 2,
+     "e": "Si + présent yapısından sonra ana cümlede emir kipi kullanılabilir: contactez. 'contacteriez' conditionnel'dir ve si + imparfait ister.",
+     "l": 2
+    },
+    {
+     "q": "Je te prête ma voiture à condition que tu ---- prudent.",
+     "o": [
+      "étais",
+      "serais",
+      "es",
+      "seras",
+      "sois"
+     ],
+     "a": 4,
+     "e": "à condition que subjonctif ister; être'in tu için subjonctif biçimi 'sois'dur.",
+     "l": 2
+    },
+    {
+     "q": "Il faut que vous ---- ce formulaire avant midi.",
+     "o": [
+      "remplissiez",
+      "rempliriez",
+      "remplirez",
+      "remplissez",
+      "remplies"
+     ],
+     "a": 0,
+     "e": "il faut que subjonctif ister; remplir → que vous remplissiez. 'remplissez' indicatif présent'tir.",
+     "l": 2
+    },
+    {
+     "q": "Je souhaite sincèrement que tu ---- mieux.",
+     "o": [
+      "aille",
+      "iras",
+      "vas",
+      "ailles",
+      "allais"
+     ],
+     "a": 3,
+     "e": "souhaiter que subjonctif ister; aller'ın tu biçimi 'ailles'dir. 'aille' je/il biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "J'espère qu'il ---- beau demain pour la cérémonie.",
+     "o": [
+      "fasse",
+      "fera",
+      "faire",
+      "faisait",
+      "fît"
+     ],
+     "a": 1,
+     "e": "espérer olumlu kullanıldığında subjonctif değil indicatif ister; demain nedeniyle futur → il fera beau.",
+     "l": 3
+    },
+    {
+     "q": "Le nouveau commissariat ---- l'année prochaine.",
+     "o": [
+      "avait été inauguré",
+      "a été inauguré",
+      "sera inauguré",
+      "fut inauguré",
+      "était inauguré"
+     ],
+     "a": 2,
+     "e": "l'année prochaine gelecek zaman ister; edilgen futur: sera + participe passé.",
+     "l": 1
+    },
+    {
+     "q": "Le voleur a été arrêté ---- deux agents en civil.",
+     "o": [
+      "de",
+      "par",
+      "pour",
+      "auprès de",
+      "avec"
+     ],
+     "a": 1,
+     "e": "Edilgen çatıda eylemi yapan genellikle par ile verilir. 'de' daha çok duygu ve durum fiilleriyle kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Elles se sont ---- les mains avant le repas.",
+     "o": [
+      "lavé",
+      "lavées",
+      "laver",
+      "lavés",
+      "lavée"
+     ],
+     "a": 0,
+     "e": "Doğrudan nesne (les mains) fiilden sonra geldiği için participe passé uyum yapmaz: se sont lavé les mains. 'se' burada dolaylı nesnedir.",
+     "l": 3
+    },
+    {
+     "q": "Ces documents ? Je les ai ---- hier au bureau.",
+     "o": [
+      "signer",
+      "signée",
+      "signé",
+      "signées",
+      "signés"
+     ],
+     "a": 4,
+     "e": "avoir ile kurulan zamanda doğrudan nesne fiilden önce gelirse participe passé ona uyar: les (documents, eril çoğul) → signés.",
+     "l": 2
+    },
+    {
+     "q": "Ne le dérange pas, il est ---- travailler.",
+     "o": [
+      "à train de",
+      "en train à",
+      "en train",
+      "en train de",
+      "en trainant"
+     ],
+     "a": 3,
+     "e": "Süren eylem 'être en train de + mastar' ile anlatılır.",
+     "l": 1
+    },
+    {
+     "q": "« Ils firent » hangi fiilin passé simple biçimidir?",
+     "o": [
+      "fuir",
+      "fier",
+      "faire",
+      "finir",
+      "falloir"
+     ],
+     "a": 2,
+     "e": "faire fiilinin passé simple çekimi: il fit, ils firent. finir'inki ils finirent'dir.",
+     "l": 2
+    },
+    {
+     "q": "---- patient, s'il te plaît, le médecin arrive !",
+     "o": [
+      "Sois",
+      "Soit",
+      "Es",
+      "Être",
+      "Soyons-nous"
+     ],
+     "a": 0,
+     "e": "être'in tu için emir kipi subjonctif kökünden gelir: sois. 'Soit' üçüncü tekil subjonctif'tir.",
+     "l": 2
+    },
+    {
+     "q": "Ce document est très important : ---- !",
+     "o": [
+      "garde-lui",
+      "le gardes",
+      "gardes-le",
+      "garde-le",
+      "le garde"
+     ],
+     "a": 3,
+     "e": "Olumlu emirde nesne zamiri fiilden sonra tireyle gelir; -er fiillerinin tu emrinde -s düşer: garde-le.",
+     "l": 2
+    },
+    {
+     "q": "---- qu'il était en retard, il a pris un taxi.",
+     "o": [
+      "Savant",
+      "Sachent",
+      "Ayant su que",
+      "Sait",
+      "Sachant"
+     ],
+     "a": 4,
+     "e": "savoir'ın participe présent'ı düzensizdir: sachant. 'savant' sıfat/isimdir (bilgin).",
+     "l": 3
+    },
+    {
+     "q": "Autrefois, on ---- toutes les lettres à la main.",
+     "o": [
+      "écrive",
+      "écrivait",
+      "écrira",
+      "écrivant",
+      "écrirait"
+     ],
+     "a": 1,
+     "e": "Geçmişteki alışkanlık imparfait ile verilir: écrivait. 'écrira' gelecek zamandır, autrefois ile uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Mon oncle ---- dans cette usine depuis trois ans.",
+     "o": [
+      "a travaillé",
+      "travaillerait",
+      "travailla",
+      "travaillera",
+      "travaille"
+     ],
+     "a": 4,
+     "e": "depuis ile hâlâ süren durum Fransızcada présent ile anlatılır: il travaille depuis trois ans (üç yıldır çalışıyor).",
+     "l": 2
+    },
+    {
+     "q": "Bonjour, je ---- parler au commissaire, s'il vous plaît.",
+     "o": [
+      "voudrais",
+      "vouloir",
+      "veuille",
+      "voudrions",
+      "voulu"
+     ],
+     "a": 0,
+     "e": "Kibar istek conditionnel présent ile verilir: je voudrais. 'voudrions' nous biçimidir, je ile uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Si j'avais une voiture, je ---- t'emmener à l'aéroport.",
+     "o": [
+      "puisse",
+      "pourrais",
+      "pouvais",
+      "pourrait",
+      "pourrai"
+     ],
+     "a": 1,
+     "e": "si + imparfait → ana cümlede conditionnel présent: je pourrais. 'pourrai' futur'dür ve si + présent ile kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Il nous a dit qu'il ---- le lendemain.",
+     "o": [
+      "venu",
+      "viendra",
+      "viendrait",
+      "vienne",
+      "viendrai"
+     ],
+     "a": 2,
+     "e": "Geçmiş zamanlı aktarmada gelecek, conditionnel présent ile verilir (futur dans le passé): viendrait. 'le lendemain' de aktarılmış zaman ifadesidir.",
+     "l": 3
+    },
+    {
+     "q": "Il faut que nous ---- une décision rapidement.",
+     "o": [
+      "prendrions",
+      "preniez",
+      "prendrons",
+      "prenions",
+      "prenons"
+     ],
+     "a": 3,
+     "e": "il faut que subjonctif ister; prendre → que nous prenions. 'prenons' indicatif présent'tir.",
+     "l": 2
+    },
+    {
+     "q": "Je suis content que tu ---- réussi ton examen.",
+     "o": [
+      "ait",
+      "aies",
+      "as",
+      "auras",
+      "avais"
+     ],
+     "a": 1,
+     "e": "Duygu bildiren ifadelerden (être content que) sonra subjonctif gelir; geçmiş subjonctif: que tu aies réussi. 'ait' il/elle biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Elle ---- monté les valises au troisième étage.",
+     "o": [
+      "a",
+      "sont",
+      "ai",
+      "était",
+      "est"
+     ],
+     "a": 0,
+     "e": "monter nesne aldığında (les valises) avoir ile çekimlenir: elle a monté les valises. Nesnesiz kullanımda être alır (elle est montée).",
+     "l": 3
+    },
+    {
+     "q": "« Nous aurons fini » hangi zamandadır?",
+     "o": [
+      "plus-que-parfait",
+      "futur simple",
+      "futur antérieur",
+      "conditionnel passé",
+      "passé antérieur"
+     ],
+     "a": 2,
+     "e": "avoir'ın futur'ü + participe passé = futur antérieur: gelecekte tamamlanmış olacak eylem.",
+     "l": 1
     }
    ]
   },
@@ -1533,6 +2261,370 @@
      "a": 0,
      "e": "'-mış gibi' anlamı comme si + imparfait ile verilir.",
      "l": 2
+    },
+    {
+     "q": "Le commissariat ---- je travaille se trouve près de la gare.",
+     "o": [
+      "lequel",
+      "dont",
+      "où",
+      "que",
+      "qui"
+     ],
+     "a": 2,
+     "e": "Yer bildiren ilgi zamiri 'où'dur (çalıştığım karakol). 'que' doğrudan nesnenin yerini tutar.",
+     "l": 1
+    },
+    {
+     "q": "La raison pour ---- il a démissionné reste inconnue.",
+     "o": [
+      "qui",
+      "lequel",
+      "quoi",
+      "laquelle",
+      "dont"
+     ],
+     "a": 3,
+     "e": "Edattan sonra şey bildiren ilgi zamiri lequel/laquelle olur ve isme uyar; raison dişil → pour laquelle.",
+     "l": 2
+    },
+    {
+     "q": "Voici l'agent ---- j'ai donné mes papiers.",
+     "o": [
+      "dont",
+      "à qui",
+      "que",
+      "lequel",
+      "qui"
+     ],
+     "a": 1,
+     "e": "donner à quelqu'un: edatlı kişi tümleci 'à qui' ile verilir. 'que' doğrudan nesne içindir.",
+     "l": 2
+    },
+    {
+     "q": "L'affaire ---- on parle dans tous les journaux est grave.",
+     "o": [
+      "que",
+      "où",
+      "laquelle",
+      "qui",
+      "dont"
+     ],
+     "a": 4,
+     "e": "parler de: de ile kurulan tümleç ilgi cümlesinde 'dont' olur.",
+     "l": 2
+    },
+    {
+     "q": "Ce ---- j'ai besoin, c'est d'un peu de repos.",
+     "o": [
+      "dont",
+      "où",
+      "qui",
+      "quoi",
+      "que"
+     ],
+     "a": 0,
+     "e": "avoir besoin de → ce dont j'ai besoin (ihtiyacım olan şey). 'ce que' doğrudan nesne gerektirir.",
+     "l": 3
+    },
+    {
+     "q": "Je t'appellerai dès que je ---- arrivé à la gare.",
+     "o": [
+      "suis",
+      "serai",
+      "sois",
+      "étais",
+      "serais"
+     ],
+     "a": 1,
+     "e": "Fransızcada dès que/quand ile gelecekte tamamlanacak eylem futur antérieur ile verilir: dès que je serai arrivé.",
+     "l": 3
+    },
+    {
+     "q": "---- qu'il soit très riche, il vit simplement.",
+     "o": [
+      "Malgré",
+      "Pourtant",
+      "Puisque",
+      "Cependant",
+      "Bien"
+     ],
+     "a": 4,
+     "e": "Bien que + subjonctif '-e rağmen' anlamındadır. 'Malgré' isimle kullanılır; 'Malgré qu'il soit' standart kabul edilmez.",
+     "l": 2
+    },
+    {
+     "q": "---- tu es là, aide-moi à porter ces cartons.",
+     "o": [
+      "Pour que",
+      "Afin que",
+      "Pourvu que",
+      "Puisque",
+      "Bien que"
+     ],
+     "a": 3,
+     "e": "puisque, bilinen bir sebebi bildirir (madem). 'Bien que' subjonctif ister ve karşıtlık bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Il est sorti ---- personne le voie.",
+     "o": [
+      "afin que",
+      "alors que",
+      "sans que",
+      "parce que",
+      "pour que"
+     ],
+     "a": 2,
+     "e": "sans que '... -meden, ... -meksizin' anlamındadır ve subjonctif ister; bu yapıda 'ne' kullanılmaz. pour que/afin que ile 'personne ne le voie' gerekirdi.",
+     "l": 3
+    },
+    {
+     "q": "Il joue dehors ---- il devrait réviser ses leçons.",
+     "o": [
+      "alors que",
+      "pour que",
+      "de peur que",
+      "à condition que",
+      "afin que"
+     ],
+     "a": 0,
+     "e": "alors que karşıtlık bildirir (oysa) ve indicatif/conditionnel ile kullanılır. Diğerleri subjonctif ister.",
+     "l": 2
+    },
+    {
+     "q": "---- regarder la télévision, lis un bon livre !",
+     "o": [
+      "Grâce à",
+      "Malgré",
+      "Au lieu de",
+      "À cause de",
+      "Afin de"
+     ],
+     "a": 2,
+     "e": "au lieu de + mastar '-mek yerine' anlamındadır. 'Malgré' mastarla kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "---- l'aide des voisins, la police a retrouvé l'enfant.",
+     "o": [
+      "Malgré",
+      "Pourtant",
+      "Bien que",
+      "Parce que",
+      "Grâce à"
+     ],
+     "a": 4,
+     "e": "Olumlu bir sonucun sebebi grâce à + isim ile verilir (sayesinde). 'Parce que' cümle ister.",
+     "l": 1
+    },
+    {
+     "q": "« Le témoin » kelimesinin anlamı hangisidir?",
+     "o": [
+      "hâkim",
+      "sanık",
+      "avukat",
+      "tanık",
+      "kurban, mağdur"
+     ],
+     "a": 3,
+     "e": "témoin 'tanık' demektir; sanık accusé, hâkim juge, mağdur victime'dir.",
+     "l": 1
+    },
+    {
+     "q": "« Porter plainte » ifadesinin anlamı hangisidir?",
+     "o": [
+      "ifade vermek",
+      "şikâyette bulunmak",
+      "tanıklık etmek",
+      "suçunu itiraf etmek",
+      "yardım istemek"
+     ],
+     "a": 1,
+     "e": "porter plainte (contre) 'şikâyette bulunmak, suç duyurusunda bulunmak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "« La mairie » kelimesinin anlamı hangisidir?",
+     "o": [
+      "belediye binası",
+      "postane",
+      "adliye sarayı",
+      "karakol",
+      "valilik"
+     ],
+     "a": 0,
+     "e": "mairie 'belediye binası'dır; valilik préfecture, karakol commissariat'tır.",
+     "l": 1
+    },
+    {
+     "q": "« Le permis de conduire » ifadesinin anlamı hangisidir?",
+     "o": [
+      "çalışma izni belgesi",
+      "trafik cezası",
+      "sürücü belgesi",
+      "oturma izni",
+      "araç sigortası"
+     ],
+     "a": 2,
+     "e": "permis de conduire 'sürücü belgesi'dir; oturma izni titre de séjour'dur.",
+     "l": 1
+    },
+    {
+     "q": "Le contraire de « accepter » est ----.",
+     "o": [
+      "recevoir",
+      "accueillir",
+      "accorder",
+      "admettre",
+      "refuser"
+     ],
+     "a": 4,
+     "e": "accepter 'kabul etmek', refuser 'reddetmek'tir. accueillir, admettre, recevoir yakın anlamlıdır.",
+     "l": 1
+    },
+    {
+     "q": "« Désormais » kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "yine de, buna rağmen",
+      "eskiden",
+      "aniden",
+      "bundan böyle",
+      "nadiren"
+     ],
+     "a": 3,
+     "e": "désormais 'bundan böyle, artık' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "« Néanmoins » kelimesinin Türkçe karşılığı hangisidir?",
+     "o": [
+      "yine de",
+      "bu nedenle",
+      "üstelik",
+      "örneğin",
+      "kısacası, özetle"
+     ],
+     "a": 0,
+     "e": "néanmoins 'bununla birlikte, yine de' anlamında karşıtlık bildirir; 'bu nedenle' sonuç bildiren donc/par conséquent'dır.",
+     "l": 3
+    },
+    {
+     "q": "« La police a ouvert une enquête après le vol de plusieurs voitures. » cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "Polis arabaları çalınınca bir soruşturma açılması istendi.",
+      "Polis, birkaç arabanın çalınmasının ardından soruşturma başlattı.",
+      "Birkaç araba çalındıktan sonra polis soruşturmayı kapattı.",
+      "Polis, çalınan arabaların sahiplerini bularak hepsini tek tek sorguladı.",
+      "Polis, araba hırsızlarını yakalamak için yol kontrolü yaptı."
+     ],
+     "a": 1,
+     "e": "ouvrir une enquête 'soruşturma başlatmak', après le vol de 'çalınmasının ardından' demektir.",
+     "l": 2
+    },
+    {
+     "q": "« Il est interdit de stationner devant l'entrée des pompiers. » cümlesinin en uygun Türkçe karşılığı hangisidir?",
+     "o": [
+      "İtfaiye girişinin önüne park etmek yasaktır.",
+      "İtfaiye binasının önünde beklemek serbesttir.",
+      "İtfaiye girişine giden yol kapalıdır.",
+      "İtfaiyeciler girişin önüne park edebilir.",
+      "İtfaiye girişinin önünde durmak ve park etmek her zaman serbesttir."
+     ],
+     "a": 0,
+     "e": "Il est interdit de '... yasaktır', stationner 'park etmek'tir.",
+     "l": 1
+    },
+    {
+     "q": "« Pasaportumu yenilemek için randevu almam gerekiyor. » cümlesinin en uygun Fransızca karşılığı hangisidir?",
+     "o": [
+      "Je dois renouveler mon rendez-vous pour avoir un passeport.",
+      "Je dois prendre rendez-vous pour renouveler mon passeport.",
+      "J'ai pris rendez-vous parce que mon passeport a été renouvelé.",
+      "Je ne dois pas prendre rendez-vous pour renouveler mon passeport.",
+      "On m'a donné un rendez-vous pour mon passeport."
+     ],
+     "a": 1,
+     "e": "devoir 'gerekmek', prendre rendez-vous 'randevu almak', pour + mastar amaç bildirir.",
+     "l": 2
+    },
+    {
+     "q": "« Hırsızı gören kimse yoktu. » cümlesinin en uygun Fransızca karşılığı hangisidir?",
+     "o": [
+      "Personne n'a été vu par le voleur.",
+      "Le voleur n'a vu personne.",
+      "Le voleur a été vu par tout le monde.",
+      "Personne n'a vu le voleur.",
+      "Quelqu'un a vu le voleur."
+     ],
+     "a": 3,
+     "e": "Özne 'personne ... ne' ile kurulur: Personne n'a vu le voleur. 'Le voleur n'a vu personne' anlamı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "« Yağmur yağmasına rağmen maç oynandı. » cümlesinin en uygun Fransızca karşılığı hangisidir?",
+     "o": [
+      "Bien qu'il ne pleuve pas, le match est annulé.",
+      "S'il pleut, le match n'aura pas lieu.",
+      "Bien qu'il ait plu, le match a eu lieu.",
+      "Comme il a plu, le match n'a pas eu lieu.",
+      "Le match a eu lieu parce qu'il a beaucoup plu ce jour-là."
+     ],
+     "a": 2,
+     "e": "bien que + subjonctif passé (il ait plu) '-e rağmen' anlamını verir; avoir lieu 'gerçekleşmek'tir.",
+     "l": 3
+    },
+    {
+     "q": "Le jeune Paul a perdu son portefeuille dans le métro. Il est allé au commissariat pour faire une déclaration de perte. Deux jours plus tard, un agent l'a appelé : son portefeuille avait été retrouvé, mais l'argent avait disparu. Metne göre hangisi doğrudur?",
+     "o": [
+      "Cüzdanı bulan Paul'ün kendisiydi.",
+      "Paul cüzdanını otobüste kaybetti.",
+      "Paul karakola gitmedi.",
+      "Cüzdan paranın tamamıyla birlikte geri verildi.",
+      "Cüzdan bulundu ama içindeki para yoktu."
+     ],
+     "a": 4,
+     "e": "Metne göre cüzdan iki gün sonra bulunmuş (avait été retrouvé), ancak para kaybolmuştur (l'argent avait disparu).",
+     "l": 1
+    },
+    {
+     "q": "Dites-moi ---- s'est passé hier soir.",
+     "o": [
+      "qu'est-ce qui",
+      "quoi",
+      "ce qui",
+      "qui",
+      "ce que"
+     ],
+     "a": 2,
+     "e": "Dolaylı soruda özne görevindeki 'ne' ce qui ile verilir; 'qu'est-ce qui' yalnız doğrudan soruda kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Le policier m'a demandé ---- j'avais vu l'accident.",
+     "o": [
+      "si",
+      "ce que",
+      "quoi",
+      "dont",
+      "que"
+     ],
+     "a": 0,
+     "e": "Dolaylı evet-hayır sorusu si ile kurulur: il m'a demandé si ...",
+     "l": 1
+    },
+    {
+     "q": "Il a parlé très fort, ---- tout le monde l'a entendu.",
+     "o": [
+      "avant que",
+      "afin que",
+      "pour que",
+      "bien que",
+      "de sorte que"
+     ],
+     "a": 4,
+     "e": "de sorte que + indicatif sonuç bildirir (öyle ki). pour que/afin que amaç bildirir ve subjonctif ister.",
+     "l": 3
     }
    ]
   }

@@ -473,6 +473,396 @@
      "a": 4,
      "e": "δύο (iki) çoğul isim ister; 'kardeşler' αδέλφια'dır.",
      "l": 1
+    },
+    {
+     "q": "---- παιδιά παίζουν στον κήπο.",
+     "o": [
+      "Τις",
+      "Οι",
+      "Το",
+      "Τους",
+      "Τα"
+     ],
+     "a": 4,
+     "e": "Το παιδί cins olarak nötrdür; çoğul yalın hâlde tanımlık τα olur: τα παιδιά.",
+     "l": 1
+    },
+    {
+     "q": "Βλέπω ---- γυναίκες στον δρόμο.",
+     "o": [
+      "τους",
+      "της",
+      "τις",
+      "τα",
+      "οι"
+     ],
+     "a": 2,
+     "e": "Dişil çoğul ismin -i hâli (αιτιατική) tanımlığı τις'dir: βλέπω τις γυναίκες. οι yalın hâldir.",
+     "l": 2
+    },
+    {
+     "q": "Ξέρω ---- φοιτητές από την Κρήτη.",
+     "o": [
+      "τους",
+      "του",
+      "τις",
+      "τα",
+      "οι"
+     ],
+     "a": 0,
+     "e": "Eril çoğul ismin -i hâli tanımlığı τους'dur: ξέρω τους φοιτητές.",
+     "l": 2
+    },
+    {
+     "q": "Έχω ---- αδελφή και δύο αδελφούς.",
+     "o": [
+      "ένας",
+      "ένα",
+      "μια",
+      "έναν",
+      "ενός"
+     ],
+     "a": 2,
+     "e": "Belirsiz tanımlık dişil isimle μια (μία) olur: μια αδελφή.",
+     "l": 2
+    },
+    {
+     "q": "Θέλω ---- καφέ, παρακαλώ.",
+     "o": [
+      "έναν",
+      "μια",
+      "ενός",
+      "μιας",
+      "ένας"
+     ],
+     "a": 0,
+     "e": "Ο καφές eril bir isimdir; nesne (-i hâli) olduğunda belirsiz tanımlık έναν olur.",
+     "l": 3
+    },
+    {
+     "q": "Εσύ ---- από την Ελλάδα;",
+     "o": [
+      "είμαστε",
+      "είμαι",
+      "είστε",
+      "είσαι",
+      "είναι"
+     ],
+     "a": 3,
+     "e": "Είμαι fiilinin ikinci tekil şahıs biçimi είσαι'dır: εσύ είσαι = sen …sin.",
+     "l": 1
+    },
+    {
+     "q": "Εμείς ---- ένα μεγάλο αυτοκίνητο.",
+     "o": [
+      "έχουμε",
+      "έχουν",
+      "έχω",
+      "έχετε",
+      "έχεις"
+     ],
+     "a": 0,
+     "e": "Özne εμείς (biz) olduğu için έχω fiili έχουμε biçimini alır.",
+     "l": 1
+    },
+    {
+     "q": "Η Μαρία ---- τρεις γλώσσες.",
+     "o": [
+      "μιλάει",
+      "μιλάς",
+      "μιλάνε",
+      "μιλάω",
+      "μιλάμε"
+     ],
+     "a": 0,
+     "e": "Özne üçüncü tekil şahıstır (Η Μαρία); μιλάω fiili μιλάει biçimini alır.",
+     "l": 1
+    },
+    {
+     "q": "Χθες το βράδυ ---- ένα γράμμα στη γιαγιά μου. (yazdım)",
+     "o": [
+      "γράψε",
+      "θα γράψω",
+      "έγραψες",
+      "γράφω",
+      "έγραψα"
+     ],
+     "a": 4,
+     "e": "Χθες (dün) tamamlanmış geçmiş zaman (αόριστος) ister; birinci tekil şahıs έγραψα'dır.",
+     "l": 2
+    },
+    {
+     "q": "---- την πόρτα, παρακαλώ. (Kapıyı kapat, lütfen.)",
+     "o": [
+      "Κλείσαμε",
+      "Κλείσει",
+      "Κλείσε",
+      "Έκλεισα",
+      "Κλείνω"
+     ],
+     "a": 2,
+     "e": "Κλείνω fiilinin tekil emir biçimi κλείσε'dir; çoğul/kibar biçim κλείστε olur.",
+     "l": 2
+    },
+    {
+     "q": "Αυτό είναι το σπίτι ---- . (Bu bizim evimiz.)",
+     "o": [
+      "τους",
+      "σου",
+      "σας",
+      "μας",
+      "μου"
+     ],
+     "a": 3,
+     "e": "İyelik zamirleri isimden sonra gelir: μου (benim), σου (senin), μας (bizim), σας (sizin), τους (onların).",
+     "l": 1
+    },
+    {
+     "q": "Το βιβλίο είναι ---- τραπέζι. (Kitap masanın üstünde.)",
+     "o": [
+      "κάτω από το",
+      "μέσα στο",
+      "δίπλα στο",
+      "πίσω από το",
+      "πάνω στο"
+     ],
+     "a": 4,
+     "e": "πάνω σε 'üstünde', κάτω από 'altında', δίπλα σε 'yanında', πίσω από 'arkasında' demektir.",
+     "l": 1
+    },
+    {
+     "q": "Το μάθημα αρχίζει ---- εννιά. (Ders saat dokuzda başlıyor.)",
+     "o": [
+      "στις",
+      "στον",
+      "στα",
+      "στο",
+      "στην"
+     ],
+     "a": 0,
+     "e": "Saat bildirirken σε + τις kullanılır, çünkü ώρα (saat) dişildir: στις εννιά = saat dokuzda.",
+     "l": 2
+    },
+    {
+     "q": "Το σπίτι τους είναι πολύ ----.",
+     "o": [
+      "μεγάλοι",
+      "μεγάλη",
+      "μεγάλες",
+      "μεγάλο",
+      "μεγάλος"
+     ],
+     "a": 3,
+     "e": "Sıfat nitelediği isimle cins ve sayıca uyuşur; το σπίτι nötr tekil olduğu için μεγάλο olur.",
+     "l": 1
+    },
+    {
+     "q": "Έχω πολλούς ---- στην Αθήνα. (arkadaş)",
+     "o": [
+      "φίλων",
+      "φίλοι",
+      "φίλους",
+      "φίλος",
+      "φίλο"
+     ],
+     "a": 2,
+     "e": "Ο φίλος ismi nesne olarak çoğul -i hâlinde φίλους olur; πολλούς da aynı hâldedir. φίλοι yalın çoğuldur.",
+     "l": 3
+    },
+    {
+     "q": "Πέρσι επισκέφτηκα τρεις ελληνικές ---- . (şehir)",
+     "o": [
+      "πόλοι",
+      "πόλης",
+      "πόλεις",
+      "πόλες",
+      "πόλη"
+     ],
+     "a": 2,
+     "e": "Η πόλη isminin çoğulu οι/τις πόλεις'tir; πόλης tekil -in hâlidir.",
+     "l": 3
+    },
+    {
+     "q": "Η Αθήνα είναι ---- μεγάλη από τη Θεσσαλονίκη.",
+     "o": [
+      "πάρα",
+      "ποτέ",
+      "τόσο",
+      "πιο",
+      "πολλή"
+     ],
+     "a": 3,
+     "e": "Üstünlük derecesi πιο + sıfat + από ile kurulur: πιο μεγάλη από = …den daha büyük.",
+     "l": 2
+    },
+    {
+     "q": "Ο Νίκος είναι τόσο ψηλός ---- ο Γιάννης.",
+     "o": [
+      "που",
+      "από",
+      "παρά",
+      "ότι",
+      "όσο"
+     ],
+     "a": 4,
+     "e": "Eşitlik karşılaştırması τόσο … όσο … kalıbıyla yapılır: Yannis kadar uzun.",
+     "l": 3
+    },
+    {
+     "q": "Πού είναι η Μαρία; Δεν ---- είδα σήμερα.",
+     "o": [
+      "τον",
+      "του",
+      "το",
+      "την",
+      "της"
+     ],
+     "a": 3,
+     "e": "Dişil bir kişiyi nesne olarak gösteren zayıf zamir την'dir ve fiilden önce gelir.",
+     "l": 2
+    },
+    {
+     "q": "---- έδωσα το βιβλίο. (Kitabı ona (bir kadına) verdim.)",
+     "o": [
+      "Τον",
+      "Την",
+      "Τα",
+      "Το",
+      "Της"
+     ],
+     "a": 4,
+     "e": "Dolaylı nesne (kime) zayıf zamirin -in hâliyle verilir: της έδωσα = ona (kadına) verdim. Την doğrudan nesnedir.",
+     "l": 3
+    },
+    {
+     "q": "Πώς σε ----; (Adın ne?)",
+     "o": [
+      "λέει",
+      "λες",
+      "λέμε",
+      "λέω",
+      "λένε"
+     ],
+     "a": 4,
+     "e": "Ad sorarken Πώς σε λένε; (sana ne diyorlar?) kalıbı kullanılır; fiil üçüncü çoğul şahıstadır.",
+     "l": 2
+    },
+    {
+     "q": "---- είσαι; — Είμαι από την Τουρκία.",
+     "o": [
+      "Πώς",
+      "Από πού",
+      "Πότε",
+      "Πού",
+      "Γιατί"
+     ],
+     "a": 1,
+     "e": "Nereli olduğunu sormak için Από πού είσαι; denir; cevaptaki από bunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "---- κάνει αυτό το βιβλίο; (Bu kitap ne kadar?)",
+     "o": [
+      "Γιατί",
+      "Πού",
+      "Πόσο",
+      "Ποιος",
+      "Πότε"
+     ],
+     "a": 2,
+     "e": "Fiyat Πόσο κάνει; ile sorulur. Πότε 'ne zaman', Ποιος 'kim' demektir.",
+     "l": 1
+    },
+    {
+     "q": "Είναι πλούσιος, ---- δεν είναι ευτυχισμένος.",
+     "o": [
+      "ότι",
+      "αλλά",
+      "αν",
+      "όταν",
+      "γιατί"
+     ],
+     "a": 1,
+     "e": "Karşıtlık αλλά (ama) ile bağlanır: zengin ama mutlu değil.",
+     "l": 1
+    },
+    {
+     "q": "Όταν ---- στην Αθήνα, θα σου τηλεφωνήσω.",
+     "o": [
+      "έφτασα",
+      "φτάσω",
+      "φτάσεις",
+      "θα φτάσω",
+      "φτάσει"
+     ],
+     "a": 1,
+     "e": "Geleceğe ait όταν yan cümlesinde θα kullanılmaz; fiil dilek kipindedir (φτάσω).",
+     "l": 3
+    },
+    {
+     "q": "Θέλω να ---- μαζί μου στο θέατρο. (sen)",
+     "o": [
+      "ήρθες",
+      "έρθει",
+      "έρθω",
+      "έρθεις",
+      "έρχομαι"
+     ],
+     "a": 3,
+     "e": "Θέλω να + dilek kipi; gelecek kişi 'sen' olduğu için ikinci tekil έρθεις kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Αυτό το σπίτι ---- πέρσι. (Bu ev geçen yıl inşa edildi.)",
+     "o": [
+      "θα χτίσει",
+      "χτίστηκε",
+      "έχτισε",
+      "χτίζει",
+      "χτίζεται"
+     ],
+     "a": 1,
+     "e": "Edilgen geçmiş zaman -στηκε ile kurulur: χτίστηκε = inşa edildi. έχτισε etken biçimdir (inşa etti).",
+     "l": 3
+    },
+    {
+     "q": "Στο πάρτι ήρθαν ---- φίλοι μου. (üç)",
+     "o": [
+      "τρεις",
+      "τρία",
+      "τρίτα",
+      "τριών",
+      "τρίτοι"
+     ],
+     "a": 0,
+     "e": "Τρεις eril ve dişil isimlerle, τρία nötr isimlerle kullanılır; ο φίλος eril olduğu için τρεις φίλοι.",
+     "l": 3
+    },
+    {
+     "q": "Χθες ---- άρρωστος και έμεινα σπίτι.",
+     "o": [
+      "ήταν",
+      "ήμουν",
+      "ήσουν",
+      "θα είμαι",
+      "είμαι"
+     ],
+     "a": 1,
+     "e": "Είμαι fiilinin birinci tekil geçmiş biçimi ήμουν'dur; έμεινα fiili de öznenin 'ben' olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "---- αρέσει πολύ η μουσική. (Müziği çok severim.)",
+     "o": [
+      "Μένα",
+      "Μου",
+      "Εμένα",
+      "Με",
+      "Εγώ"
+     ],
+     "a": 1,
+     "e": "Αρέσω fiilinde seven kişi -in hâlindeki zayıf zamirle verilir: μου αρέσει = hoşuma gidiyor. Sevilen şey öznedir.",
+     "l": 3
     }
    ]
   },
@@ -940,6 +1330,396 @@
      "a": 0,
      "e": "αρχίζω ve ξεκινώ 'başlamak' demektir; τελειώνω bitirmek, σταματώ durmak anlamındadır.",
      "l": 2
+    },
+    {
+     "q": "Yunanca 'αστυνομία' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "hükümet",
+      "ordu",
+      "mahkeme",
+      "belediye",
+      "polis (teşkilatı)"
+     ],
+     "a": 4,
+     "e": "αστυνομία = polis teşkilatı; polis memuru αστυνομικός olur.",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'στρατιώτης' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "denizci",
+      "pilot",
+      "asker",
+      "bekçi",
+      "polis"
+     ],
+     "a": 2,
+     "e": "στρατιώτης = asker; ordu στρατός olur.",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'δικηγόρος' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "avukat",
+      "doktor",
+      "tanık",
+      "savcı",
+      "hâkim"
+     ],
+     "a": 0,
+     "e": "δικηγόρος = avukat; hâkim δικαστής olur.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'δικαστής' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "avukat",
+      "sanık",
+      "hâkim",
+      "tanık",
+      "polis"
+     ],
+     "a": 2,
+     "e": "δικαστής = hâkim; δικαστήριο (mahkeme) ile aynı köktendir.",
+     "l": 3
+    },
+    {
+     "q": "Yunanca 'φυλακή' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "cezaevi",
+      "mahkeme",
+      "okul",
+      "hastane",
+      "karakol"
+     ],
+     "a": 0,
+     "e": "φυλακή = cezaevi, hapishane.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'κλέφτης' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "komşu",
+      "tüccar",
+      "misafir",
+      "hırsız",
+      "polis"
+     ],
+     "a": 3,
+     "e": "κλέφτης = hırsız; κλέβω 'çalmak' fiilinden gelir.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'έγκλημα' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "suç",
+      "tanık",
+      "ceza",
+      "kanun",
+      "delil"
+     ],
+     "a": 0,
+     "e": "έγκλημα = suç; kanun νόμος olur.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'μάρτυρας' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "tanık",
+      "hâkim",
+      "kurban",
+      "avukat",
+      "sanık"
+     ],
+     "a": 0,
+     "e": "Hukuk bağlamında μάρτυρας 'tanık' demektir; kurban θύμα olur.",
+     "l": 3
+    },
+    {
+     "q": "Yunanca 'εκλογές' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "haberler",
+      "kanunlar",
+      "mahkemeler",
+      "vergiler",
+      "seçimler"
+     ],
+     "a": 4,
+     "e": "εκλογές = seçimler; vergiler φόροι olur.",
+     "l": 3
+    },
+    {
+     "q": "Yunanca 'οικονομία' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "eğitim",
+      "hukuk",
+      "ekonomi",
+      "tarih",
+      "siyaset"
+     ],
+     "a": 2,
+     "e": "οικονομία = ekonomi; siyaset πολιτική olur.",
+     "l": 1
+    },
+    {
+     "q": "'hastane' kelimesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "αεροδρόμιο",
+      "δικαστήριο",
+      "πανεπιστήμιο",
+      "νοσοκομείο",
+      "σχολείο"
+     ],
+     "a": 3,
+     "e": "νοσοκομείο = hastane; σχολείο okul, δικαστήριο mahkemedir.",
+     "l": 1
+    },
+    {
+     "q": "'doktor' kelimesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "νοσοκόμα",
+      "δάσκαλος",
+      "ασθενής",
+      "δικηγόρος",
+      "γιατρός"
+     ],
+     "a": 4,
+     "e": "γιατρός = doktor. νοσοκόμα hemşire, ασθενής hastadır.",
+     "l": 1
+    },
+    {
+     "q": "'okul' kelimesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "σχολείο",
+      "μουσείο",
+      "νοσοκομείο",
+      "σπίτι",
+      "γραφείο"
+     ],
+     "a": 0,
+     "e": "σχολείο = okul; γραφείο büro, μουσείο müzedir.",
+     "l": 1
+    },
+    {
+     "q": "'havalimanı' kelimesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "δρόμος",
+      "σταθμός",
+      "γέφυρα",
+      "αεροδρόμιο",
+      "λιμάνι"
+     ],
+     "a": 3,
+     "e": "αεροδρόμιο = havalimanı; λιμάνι liman, σταθμός istasyondur.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'σεισμός' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "fırtına",
+      "sel",
+      "deprem",
+      "yangın",
+      "kaza"
+     ],
+     "a": 2,
+     "e": "σεισμός = deprem. Yangın φωτιά, kaza ατύχημα olur.",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'ατύχημα' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "kavga",
+      "şans",
+      "kaza",
+      "deprem",
+      "hastalık"
+     ],
+     "a": 2,
+     "e": "ατύχημα = kaza: τροχαίο ατύχημα = trafik kazası.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'ζεστός' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "καλός",
+      "ψηλός",
+      "μικρός",
+      "κρύος",
+      "γρήγορος"
+     ],
+     "a": 3,
+     "e": "ζεστός (sıcak) ↔ κρύος (soğuk).",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'καινούργιος' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "ακριβός",
+      "μεγάλος",
+      "νέος",
+      "ωραίος",
+      "παλιός"
+     ],
+     "a": 4,
+     "e": "καινούργιος (yeni) ↔ παλιός (eski). νέος 'yeni, genç' anlamında yakın anlamlıdır.",
+     "l": 3
+    },
+    {
+     "q": "Yunanca 'ανοιχτός' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "άδειος",
+      "σκοτεινός",
+      "γεμάτος",
+      "κλειστός",
+      "ήσυχος"
+     ],
+     "a": 3,
+     "e": "ανοιχτός (açık) ↔ κλειστός (kapalı). άδειος 'boş', γεμάτος 'dolu' demektir.",
+     "l": 3
+    },
+    {
+     "q": "Yunanca 'εύκολος' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "γρήγορος",
+      "απλός",
+      "καλός",
+      "μικρός",
+      "δύσκολος"
+     ],
+     "a": 4,
+     "e": "εύκολος (kolay) ↔ δύσκολος (zor). απλός 'basit' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'Παρασκευή' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "pazar",
+      "cumartesi",
+      "salı",
+      "perşembe",
+      "cuma"
+     ],
+     "a": 4,
+     "e": "Παρασκευή cuma, Πέμπτη perşembe, Σάββατο cumartesi, Κυριακή pazardır.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'εκατό' sayısının değeri aşağıdakilerden hangisidir?",
+     "o": [
+      "1000",
+      "100",
+      "50",
+      "10",
+      "20"
+     ],
+     "a": 1,
+     "e": "εκατό 100 eder; δέκα on, πενήντα elli, χίλια bin, είκοσι yirmi demektir.",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'Καληνύχτα' ifadesi hangi durumda söylenir?",
+     "o": [
+      "Teşekkür ederken",
+      "Özür dilerken",
+      "Gece ayrılırken ya da yatarken",
+      "Yemeğe başlarken",
+      "Sabah karşılaşınca"
+     ],
+     "a": 2,
+     "e": "Καληνύχτα 'iyi geceler' demektir; sabah selamı Καλημέρα'dır.",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'Συγγνώμη' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Afiyet olsun",
+      "Özür dilerim",
+      "Hoş geldiniz",
+      "Güle güle",
+      "Teşekkür ederim"
+     ],
+     "a": 1,
+     "e": "Συγγνώμη = özür dilerim, affedersiniz.",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'Χαίρω πολύ' ifadesi hangi durumda söylenir?",
+     "o": [
+      "Yemekten sonra",
+      "Biriyle tanışınca",
+      "Özür dilerken",
+      "Biri hastalanınca",
+      "Vedalaşırken"
+     ],
+     "a": 1,
+     "e": "Χαίρω πολύ 'memnun oldum' anlamında tanışma sırasında söylenir.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'Καλό ταξίδι' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hoş geldin",
+      "Geçmiş olsun",
+      "İyi tatiller",
+      "İyi yolculuklar",
+      "İyi geceler"
+     ],
+     "a": 3,
+     "e": "ταξίδι 'yolculuk' demektir: Καλό ταξίδι = iyi yolculuklar.",
+     "l": 1
+    },
+    {
+     "q": "Yunanca 'αγοράζω' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "kiralamak",
+      "satın almak",
+      "satmak",
+      "ödünç almak",
+      "ödemek"
+     ],
+     "a": 1,
+     "e": "αγοράζω = satın almak; πουλάω = satmak.",
+     "l": 2
+    },
+    {
+     "q": "Yunanca 'ρωτάω' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "sormak",
+      "cevap vermek",
+      "okumak",
+      "dinlemek",
+      "anlatmak"
+     ],
+     "a": 0,
+     "e": "ρωτάω = sormak; cevap vermek απαντάω olur.",
+     "l": 3
+    },
+    {
+     "q": "Yunanca 'καταλαβαίνω' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "öğretmek",
+      "anlamak",
+      "düşünmek",
+      "beklemek",
+      "unutmak"
+     ],
+     "a": 1,
+     "e": "καταλαβαίνω = anlamak: Δεν καταλαβαίνω = anlamıyorum.",
+     "l": 3
+    },
+    {
+     "q": "Yunanca 'αύριο' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "geçen hafta",
+      "yarın",
+      "öbür gün",
+      "bugün",
+      "dün"
+     ],
+     "a": 1,
+     "e": "αύριο = yarın; χθες dün, σήμερα bugün demektir.",
+     "l": 1
     }
    ]
   },
@@ -1532,6 +2312,396 @@
      "a": 4,
      "e": "Doğru çeviri: Η είσοδος σε αυτό το μουσείο είναι δωρεάν. Temel bilgi (ziyaretin ücretsiz olması) doğru aktarılmalıdır.",
      "l": 1
+    },
+    {
+     "q": "\"Ο αστυνομικός σταμάτησε το αυτοκίνητο.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Polis memuru arabayı aradı.",
+      "Polis memuru arabayı çaldı.",
+      "Araba polis memuruna çarptı.",
+      "Polis memuru arabadan indi.",
+      "Polis memuru arabayı durdurdu."
+     ],
+     "a": 4,
+     "e": "σταματάω 'durdurmak'; σταμάτησε geçmiş zamandır. Özne ο αστυνομικός, nesne το αυτοκίνητο'dur.",
+     "l": 1
+    },
+    {
+     "q": "\"Δεν έχω χρόνο σήμερα.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yarın vaktim olmayacak.",
+      "Bugün kol saatim yanımda değil.",
+      "Bugün vaktim yok.",
+      "Dün vaktim yoktu.",
+      "Bugün çok vaktim var."
+     ],
+     "a": 2,
+     "e": "χρόνος burada 'vakit, zaman' demektir; kol saati ρολόι olur.",
+     "l": 1
+    },
+    {
+     "q": "\"Πόσο κοστίζει αυτό το εισιτήριο;\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu bilet ne kadar?",
+      "Bu bilet çok pahalı.",
+      "Bu bilet ne zamana kadar geçerli?",
+      "Bu bilet kimin?",
+      "Bu bileti nereden aldın?"
+     ],
+     "a": 0,
+     "e": "Πόσο κοστίζει; fiyat sorar; εισιτήριο 'bilet' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Η γιαγιά μου ζει σε ένα μικρό χωριό.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Büyükannem büyük bir şehirde yaşıyor.",
+      "Büyükannem küçük bir köye taşınacak.",
+      "Büyükannem küçük bir köyde yaşıyor.",
+      "Büyükannem küçük bir köyde doğdu.",
+      "Büyükbabam küçük bir köyde yaşıyor."
+     ],
+     "a": 2,
+     "e": "γιαγιά 'büyükanne', παππούς 'büyükbaba'; χωριό 'köy', ζω 'yaşamak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Θα σου τηλεφωνήσω όταν φτάσω.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Varınca seni arayacağım.",
+      "Vardığımda beni ara.",
+      "Varmadan önce seni arayacağım.",
+      "Sen varınca beni ara.",
+      "Varınca seni aradım."
+     ],
+     "a": 0,
+     "e": "θα + dilek kipi gelecek zamandır; όταν φτάσω 'vardığımda' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Τα μαγαζιά είναι κλειστά την Κυριακή.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Pazar günü dükkânları biz kapattık.",
+      "Dükkânlar pazar günü açıktır.",
+      "Dükkânlar pazartesi günü kapanacak.",
+      "Dükkânlar pazar günü kapalıdır.",
+      "Dükkânlar cumartesi günü kapalıdır."
+     ],
+     "a": 3,
+     "e": "κλειστά 'kapalı', Κυριακή 'pazar' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Ο σεισμός προκάλεσε μεγάλες ζημιές.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Deprem büyük hasara yol açtı.",
+      "Deprem küçük hasara yol açtı.",
+      "Deprem hiç hasara yol açmadı.",
+      "Depremden sonra hasar hızla onarıldı.",
+      "Yangın büyük hasara yol açtı."
+     ],
+     "a": 0,
+     "e": "προκαλώ 'yol açmak', ζημιά 'hasar', σεισμός 'deprem' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Μου αρέσει να διαβάζω πριν κοιμηθώ.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Uyumadan önce kitap okumayı severim.",
+      "Uyandıktan sonra kitap okumayı severim.",
+      "Uyumadan önce müzik dinlemeyi severim.",
+      "Kitap okurken hep uyuyakalırım.",
+      "Uyumadan önce kitap okumayı sevmem."
+     ],
+     "a": 0,
+     "e": "Μου αρέσει 'severim, hoşuma gider'; πριν + dilek kipi '-meden önce' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Το τρένο έχει καθυστέρηση μισή ώρα.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Trenin bir buçuk saat rötarı var.",
+      "Tren yarım saat erken geldi.",
+      "Tren yarım saatte bir kalkar.",
+      "Tren yarım saat önce kalktı.",
+      "Trenin yarım saat rötarı var."
+     ],
+     "a": 4,
+     "e": "καθυστέρηση 'gecikme, rötar', μισή ώρα 'yarım saat' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ο δικηγόρος μίλησε με τον δικαστή.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Avukat sonunda hâkim oldu.",
+      "Hâkim avukatla konuşacak.",
+      "Avukat hâkimle konuştu.",
+      "Avukat tanıkla konuştu.",
+      "Hâkim avukatı hiç dinlemedi."
+     ],
+     "a": 2,
+     "e": "δικηγόρος avukat, δικαστής hâkim; μίλησε με '…ile konuştu' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Δεν πρέπει να οδηγείς όταν είσαι κουρασμένος.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yorgunken yürüyüş yapmamalısın.",
+      "Araba kullandıktan sonra yoruldun.",
+      "Yorgun olmadığın için araba kullanmalısın.",
+      "Yorgunken araba kullanmamalısın.",
+      "Yorgunken araba kullanabilirsin."
+     ],
+     "a": 3,
+     "e": "Δεν πρέπει να 'yapmamalısın'; οδηγώ 'araba kullanmak', κουρασμένος 'yorgun' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Η Ελένη είναι η καλύτερη μαθήτρια της τάξης.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Eleni sınıfın en kötü öğrencisidir.",
+      "Eleni bu sınıfın öğretmenidir.",
+      "Eleni sınıftakilerden daha iyi değildir.",
+      "Eleni sınıfın en uzun boylu öğrencisidir.",
+      "Eleni sınıfın en iyi öğrencisidir."
+     ],
+     "a": 4,
+     "e": "Tanımlık + καλύτερη en üstünlük bildirir: η καλύτερη = en iyi. τάξη 'sınıf' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Χτες έβρεχε όλη μέρα.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dün bütün gün yağmur yağdı.",
+      "Dün bütün gün kar yağdı.",
+      "Bugün bütün gün yağmur yağıyor.",
+      "Yarın bütün gün yağmur yağacak.",
+      "Dün yalnızca sabah yağmur yağdı."
+     ],
+     "a": 0,
+     "e": "έβρεχε βρέχει fiilinin süreklilik bildiren geçmiş biçimidir; όλη μέρα 'bütün gün' demektir. Kar yağmak χιονίζει olur.",
+     "l": 2
+    },
+    {
+     "q": "\"Ο Πέτρος δεν ήρθε στο πάρτι γιατί ήταν άρρωστος.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Petros partiye gelmediği için hastalandı.",
+      "Petros partiden sonra hastalandı.",
+      "Petros hasta olduğu için partiyi erteledi.",
+      "Petros hasta olduğu için partiye gelmedi.",
+      "Petros hasta olmasına rağmen partiye geldi."
+     ],
+     "a": 3,
+     "e": "γιατί burada 'çünkü' anlamında sebep bildirir; δεν ήρθε 'gelmedi' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Μπορείτε να μου δείξετε τον δρόμο για το λιμάνι;\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bana limanın fotoğrafını gösterebilir misiniz?",
+      "Bana havalimanına giden yolu gösterebilir misiniz?",
+      "Bana limana giden yolu gösterebilir misiniz?",
+      "Limanda bana yolu gösterdiniz mi?",
+      "Limana gitmek istemiyorum."
+     ],
+     "a": 2,
+     "e": "δείχνω 'göstermek', λιμάνι 'liman' demektir; havalimanı αεροδρόμιο olur.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu akşam sinemaya gidelim mi?\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Πότε πας σινεμά;",
+      "Δεν θέλω να πάω σινεμά απόψε.",
+      "Πάμε σινεμά απόψε;",
+      "Πήγαμε σινεμά χθες το βράδυ.",
+      "Πάμε θέατρο απόψε;"
+     ],
+     "a": 2,
+     "e": "Πάμε; 'gidelim mi?' anlamında öneri bildirir; απόψε 'bu akşam' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Annem bana bir hediye aldı.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Αγόρασα ένα δώρο στη μητέρα μου.",
+      "Η αδελφή μου μού αγόρασε ένα δώρο.",
+      "Η μητέρα μου θα μου αγοράσει ένα δώρο.",
+      "Η μητέρα μου μού αγόρασε ένα δώρο.",
+      "Η μητέρα μου μού έδωσε ένα γράμμα."
+     ],
+     "a": 3,
+     "e": "μού burada 'bana' anlamında dolaylı nesnedir; αγόρασε geçmiş zamandır.",
+     "l": 2
+    },
+    {
+     "q": "\"Kapıyı açık bırakmayın.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Μην αφήνετε την πόρτα κλειστή.",
+      "Αφήστε την πόρτα ανοιχτή.",
+      "Μην αφήνετε το παράθυρο ανοιχτό.",
+      "Κλείσατε την πόρτα;",
+      "Μην αφήνετε την πόρτα ανοιχτή."
+     ],
+     "a": 4,
+     "e": "Olumsuz emir Μην ile kurulur; ανοιχτή 'açık', κλειστή 'kapalı' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Kaç yaşındasın?\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Πόσα παιδιά έχεις;",
+      "Πόσο καιρό είσαι εδώ;",
+      "Πού μένεις τώρα;",
+      "Πόσων χρονών είσαι;",
+      "Τι ώρα είναι τώρα;"
+     ],
+     "a": 3,
+     "e": "Yaş Πόσων χρονών είσαι; ile sorulur. Πόσο καιρό 'ne kadar süredir' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Hırsız pencereden girdi.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ο κλέφτης έσπασε το παράθυρο.",
+      "Ο κλέφτης βγήκε από την πόρτα.",
+      "Ο κλέφτης δεν μπήκε στο σπίτι.",
+      "Ο αστυνομικός μπήκε από το παράθυρο.",
+      "Ο κλέφτης μπήκε από το παράθυρο."
+     ],
+     "a": 4,
+     "e": "μπαίνω 'girmek', βγαίνω 'çıkmak'; από το παράθυρο 'pencereden' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Yunancayı anlıyorum ama iyi konuşamıyorum.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Καταλαβαίνω ελληνικά και μιλάω πολύ καλά.",
+      "Δεν καταλαβαίνω ελληνικά και δεν μιλάω καθόλου.",
+      "Θέλω να μάθω να μιλάω ελληνικά πολύ καλά.",
+      "Μιλάω ελληνικά καλά, αλλά δεν καταλαβαίνω τίποτα.",
+      "Καταλαβαίνω ελληνικά, αλλά δεν μπορώ να μιλήσω καλά."
+     ],
+     "a": 4,
+     "e": "αλλά karşıtlık bildirir; δεν μπορώ να μιλήσω 'konuşamıyorum' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Toplantı bir saat sürdü.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Η συνάντηση ακυρώθηκε χθες.",
+      "Η συνάντηση κράτησε μία ώρα.",
+      "Η συνάντηση θα κρατήσει μία ώρα.",
+      "Η συνάντηση άρχισε στη μία.",
+      "Η συνάντηση κράτησε δύο ώρες."
+     ],
+     "a": 1,
+     "e": "κρατάω burada '(süre) sürmek' anlamındadır; στη μία 'saat birde' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Burada yüzmek tehlikeli.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Είναι επικίνδυνο να οδηγείς εδώ.",
+      "Κολύμπησα εδώ χθες το πρωί.",
+      "Είναι επικίνδυνο να κολυμπάς εδώ.",
+      "Απαγορεύεται το ψάρεμα εδώ.",
+      "Είναι ασφαλές να κολυμπάς εδώ."
+     ],
+     "a": 2,
+     "e": "επικίνδυνο 'tehlikeli', ασφαλές 'güvenli'; κολυμπάω 'yüzmek' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Hükümet vergileri düşürmeye karar verdi.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Οι πολίτες αποφάσισαν να πληρώσουν τους φόρους.",
+      "Η κυβέρνηση αποφάσισε να μειώσει τους φόρους.",
+      "Η κυβέρνηση δεν αποφάσισε ακόμα για τους φόρους.",
+      "Η κυβέρνηση αποφάσισε να μειώσει τους μισθούς.",
+      "Η κυβέρνηση αποφάσισε να αυξήσει τους φόρους."
+     ],
+     "a": 1,
+     "e": "μειώνω 'azaltmak, düşürmek', αυξάνω 'artırmak'; φόροι 'vergiler', μισθοί 'maaşlar' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Her gün otobüsle okula gidiyorum.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Χθες πήγα στο σχολείο με το λεωφορείο.",
+      "Κάθε μέρα πηγαίνω στο σχολείο με το λεωφορείο.",
+      "Κάθε μέρα πηγαίνω στη δουλειά με το λεωφορείο.",
+      "Κάθε μέρα πηγαίνω στο σχολείο με τα πόδια.",
+      "Κάθε μέρα γυρίζω από το σχολείο με το λεωφορείο."
+     ],
+     "a": 1,
+     "e": "με το λεωφορείο 'otobüsle', με τα πόδια 'yürüyerek' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Yangın çıktığında herkes binadan çıktı.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Όταν έγινε ο σεισμός, όλοι βγήκαν από το κτίριο.",
+      "Μετά τη φωτιά, όλοι μπήκαν ξανά στο κτίριο.",
+      "Πριν ξεσπάσει η φωτιά, όλοι βγήκαν από το κτίριο.",
+      "Όταν ξέσπασε η φωτιά, όλοι βγήκαν από το κτίριο.",
+      "Όταν ξέσπασε η φωτιά, κανείς δεν βγήκε από το κτίριο."
+     ],
+     "a": 3,
+     "e": "ξεσπάω '(yangın) çıkmak'; όλοι 'herkes', κανείς 'hiç kimse' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu kitabı bitirdin mi?\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Δεν τελείωσα αυτό το βιβλίο.",
+      "Τελείωσες αυτό το βιβλίο;",
+      "Άρχισες αυτό το βιβλίο;",
+      "Θα τελειώσεις αυτό το βιβλίο;",
+      "Αγόρασες αυτό το βιβλίο;"
+     ],
+     "a": 1,
+     "e": "τελειώνω 'bitirmek'; τελείωσες ikinci tekil geçmiş zamandır.",
+     "l": 1
+    },
+    {
+     "q": "\"Doktor dinlenmem gerektiğini söyledi.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ο γιατρός είπε ότι πρέπει να ξεκουραστώ.",
+      "Ο γιατρός είπε ότι δεν χρειάζεται να ξεκουραστώ.",
+      "Ο γιατρός πρέπει να ξεκουραστεί λίγο.",
+      "Ο γιατρός είπε ότι πρέπει να δουλέψω.",
+      "Είπα στον γιατρό ότι πρέπει να ξεκουραστεί."
+     ],
+     "a": 0,
+     "e": "είπε ότι '…dığını söyledi'; ξεκουραστώ birinci tekil şahıstır (ben dinleneyim).",
+     "l": 3
+    },
+    {
+     "q": "\"Bu yaz adalara gitmeyi düşünüyoruz.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Αυτόν τον χειμώνα σκεφτόμαστε να πάμε στα νησιά.",
+      "Αυτό το καλοκαίρι σκεφτόμαστε να πάμε στα νησιά.",
+      "Αυτό το καλοκαίρι σκεφτόμαστε να πάμε στα βουνά.",
+      "Αυτό το καλοκαίρι δεν θα πάμε στα νησιά.",
+      "Πέρσι το καλοκαίρι πήγαμε στα νησιά."
+     ],
+     "a": 1,
+     "e": "σκεφτόμαστε 'düşünüyoruz'; νησιά 'adalar', βουνά 'dağlar' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Sınava iyi hazırlandığı için geçti.\" cümlesinin Yunanca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Δεν προετοιμάστηκε καλά για τις εξετάσεις.",
+      "Πέρασε τις εξετάσεις επειδή είχε προετοιμαστεί καλά.",
+      "Θα περάσει τις εξετάσεις αν προετοιμαστεί καλά.",
+      "Πέρασε τις εξετάσεις χωρίς να προετοιμαστεί.",
+      "Δεν πέρασε τις εξετάσεις, αν και είχε προετοιμαστεί καλά."
+     ],
+     "a": 1,
+     "e": "επειδή 'çünkü, -dığı için' sebep bildirir; αν και 'rağmen' anlamındadır.",
+     "l": 3
     }
    ]
   }

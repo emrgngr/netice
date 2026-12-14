@@ -477,6 +477,370 @@
      "a": 4,
      "e": "água dişil tekil bir isimdir; belirli artikel a olur.",
      "l": 1
+    },
+    {
+     "q": "Na noite do crime, o suspeito estava ---- casa da vítima.",
+     "o": [
+      "no",
+      "à",
+      "em a",
+      "na",
+      "pela"
+     ],
+     "a": 3,
+     "e": "em + a = na. Bir yerin içinde bulunmayı em bildirir; casa dişil olduğu için na. 'à' (a + a) yön bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Para chegar à estação, passamos ---- centro da cidade.",
+     "o": [
+      "por o",
+      "pelo",
+      "ao",
+      "nele",
+      "pela"
+     ],
+     "a": 1,
+     "e": "por + o = pelo: '... -den geçerek'. centro eril olduğu için pela değil pelo.",
+     "l": 2
+    },
+    {
+     "q": "A porta da loja ---- aberta quando a polícia chegou.",
+     "o": [
+      "estava",
+      "estiveram",
+      "era",
+      "sejam",
+      "é"
+     ],
+     "a": 0,
+     "e": "Geçici durum estar ile anlatılır; geçmişte süren durum imperfeito: estava aberta. 'era' kalıcı özellik bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Ontem a testemunha ---- toda a verdade ao juiz.",
+     "o": [
+      "dizeu",
+      "dirá",
+      "dissesse",
+      "dize",
+      "disse"
+     ],
+     "a": 4,
+     "e": "dizer düzensizdir: pretérito perfeito 3. tekil disse. 'dizeu' düzenli gibi kurulmuş yanlış biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "Eu ---- o passaporte na gaveta antes de sair.",
+     "o": [
+      "pusemos",
+      "pôs",
+      "pus",
+      "pôr",
+      "ponhei"
+     ],
+     "a": 2,
+     "e": "pôr fiilinin pretérito perfeito'su: eu pus, ele pôs. 'ponhei' yanlış kurulmuş biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Nós ---- uma reunião importante ontem à tarde.",
+     "o": [
+      "teremos",
+      "tenhamos",
+      "temos",
+      "tivemos",
+      "tiveram"
+     ],
+     "a": 3,
+     "e": "ter fiilinin pretérito perfeito'su: nós tivemos. 'ontem' geçmiş zaman ister.",
+     "l": 1
+    },
+    {
+     "q": "Assim que você ---- os documentos, envie-os para a delegacia.",
+     "o": [
+      "receba",
+      "receber",
+      "recebe",
+      "recebia",
+      "recebido"
+     ],
+     "a": 1,
+     "e": "assim que, quando, se ile gelecek olay futuro do subjuntivo ile verilir: assim que você receber.",
+     "l": 3
+    },
+    {
+     "q": "É necessário que o senhor ---- este formulário.",
+     "o": [
+      "preencha",
+      "preencheu",
+      "preenche",
+      "preencher",
+      "preenchesse"
+     ],
+     "a": 0,
+     "e": "É necessário que + presente do subjuntivo: preencha. 'preenche' indicativo'dur.",
+     "l": 2
+    },
+    {
+     "q": "Ele falou com o policial como se ---- tudo sobre o caso.",
+     "o": [
+      "sabia",
+      "saiba",
+      "souber",
+      "sabe",
+      "soubesse"
+     ],
+     "a": 4,
+     "e": "como se her zaman imperfeito do subjuntivo ister: soubesse.",
+     "l": 3
+    },
+    {
+     "q": "O senhor esqueceu ---- documentos em cima do balcão.",
+     "o": [
+      "suas",
+      "a sua",
+      "os seus",
+      "as suas",
+      "o seu"
+     ],
+     "a": 2,
+     "e": "İyelik sıfatı sahibine değil isme uyar; documentos eril çoğul → os seus.",
+     "l": 2
+    },
+    {
+     "q": "Moro ---- prédio ali, do outro lado da praça.",
+     "o": [
+      "naquele",
+      "naquela",
+      "aquele",
+      "daquela",
+      "àquele"
+     ],
+     "a": 0,
+     "e": "em + aquele = naquele. prédio eril tekildir; 'ali' uzaklığı gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Entreguei o documento assinado ---- secretária.",
+     "o": [
+      "a",
+      "à",
+      "há",
+      "ao",
+      "às"
+     ],
+     "a": 1,
+     "e": "entregar algo a alguém: a edatı + a artikeli = à (crase). secretária dişil tekildir.",
+     "l": 2
+    },
+    {
+     "q": "Os ---- da cidade participaram da reunião com o prefeito.",
+     "o": [
+      "cidadãozinhos",
+      "cidadães",
+      "cidadões",
+      "cidadão",
+      "cidadãos"
+     ],
+     "a": 4,
+     "e": "cidadão'nun çoğulu -ãos ile yapılır: cidadãos. -ão ile biten isimlerin çoğulu kelimeye göre -ãos, -ões ya da -ães olur.",
+     "l": 3
+    },
+    {
+     "q": "Os ---- chegaram ao local do acidente em poucos minutos.",
+     "o": [
+      "policial",
+      "policiaes",
+      "policiales",
+      "policiais",
+      "policials"
+     ],
+     "a": 3,
+     "e": "-al ile biten isimlerin çoğulu -ais olur: policial → policiais.",
+     "l": 1
+    },
+    {
+     "q": "Este caminho é ---- do que aquele pela montanha.",
+     "o": [
+      "mais bom",
+      "bom",
+      "melhor",
+      "mais melhor",
+      "ótimo"
+     ],
+     "a": 2,
+     "e": "bom sıfatının karşılaştırma biçimi düzensizdir: melhor. 'mais bom' kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Ela é a aluna ---- inteligente da turma.",
+     "o": [
+      "tanto",
+      "tão",
+      "maior",
+      "mais",
+      "muito"
+     ],
+     "a": 3,
+     "e": "Üstünlük derecesi o/a + mais + sıfat + de ile kurulur: a aluna mais inteligente da turma.",
+     "l": 1
+    },
+    {
+     "q": "---- muitos acidentes nesta estrada no ano passado.",
+     "o": [
+      "Hão",
+      "Houveram",
+      "Haviam",
+      "Haveram",
+      "Houve"
+     ],
+     "a": 4,
+     "e": "'var olmak' anlamındaki haver kişisizdir ve tekil çekilir: houve muitos acidentes. 'Houveram' yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Os ladrões ---- presos pela polícia ontem à noite.",
+     "o": [
+      "sejam",
+      "foram",
+      "foi",
+      "sido",
+      "serão"
+     ],
+     "a": 1,
+     "e": "Edilgen çatı ser + particípio ile kurulur; çoğul özne ve geçmiş zaman → foram presos.",
+     "l": 1
+    },
+    {
+     "q": "Tenho ---- muito nos últimos meses.",
+     "o": [
+      "trabalhada",
+      "trabalhar",
+      "trabalhado",
+      "trabalhando",
+      "trabalhei"
+     ],
+     "a": 2,
+     "e": "ter + particípio (pretérito perfeito composto) yakın geçmişten bugüne süren tekrarı anlatır: tenho trabalhado.",
+     "l": 2
+    },
+    {
+     "q": "Por favor, ---- aqui o seu nome completo. (você)",
+     "o": [
+      "escreva",
+      "escreveu",
+      "escrever",
+      "escrito",
+      "escrevesse"
+     ],
+     "a": 0,
+     "e": "você için emir kipi presente do subjuntivo biçimini alır: escreva.",
+     "l": 1
+    },
+    {
+     "q": "Preciso ---- sua ajuda para preencher este formulário.",
+     "o": [
+      "à",
+      "pela",
+      "com a",
+      "na",
+      "da"
+     ],
+     "a": 4,
+     "e": "precisar de + a = da: precisar da sua ajuda (yardımınıza ihtiyacım var).",
+     "l": 1
+    },
+    {
+     "q": "Penso muito ---- você e na sua família.",
+     "o": [
+      "de",
+      "a",
+      "para",
+      "em",
+      "por"
+     ],
+     "a": 3,
+     "e": "pensar em 'birini/bir şeyi düşünmek' anlamındadır; cümlenin devamındaki 'na sua família' de em ile kurulmuştur.",
+     "l": 2
+    },
+    {
+     "q": "---- dez anos que moro nesta cidade.",
+     "o": [
+      "Faz",
+      "Fazendo",
+      "Fazem",
+      "Hão",
+      "Houveram"
+     ],
+     "a": 0,
+     "e": "Süre bildiren fazer kişisizdir, tekil kalır: faz dez anos. 'Fazem' yaygın bir yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Amanhã eu ---- toda a verdade ao delegado.",
+     "o": [
+      "dizia",
+      "direi",
+      "disse",
+      "dizerei",
+      "dizirei"
+     ],
+     "a": 1,
+     "e": "dizer'in futuro do presente kökü düzensizdir: direi. 'dizerei' yanlış kurulmuş biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "A cidade ---- nasci é pequena e tranquila.",
+     "o": [
+      "a qual",
+      "cujo",
+      "onde",
+      "aonde",
+      "quem"
+     ],
+     "a": 2,
+     "e": "Yer bildiren ilgi zamiri onde'dir (em que). 'aonde' yön (a + onde) bildirir ve hareket fiilleriyle kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "---- pessoa sabia a resposta. (Hiç kimse cevabı bilmiyordu.)",
+     "o": [
+      "Nada",
+      "Nenhuma",
+      "Nem uma só",
+      "Ninguém",
+      "Nenhum"
+     ],
+     "a": 1,
+     "e": "nenhum/nenhuma isimden önce kullanılır ve ona uyar: nenhuma pessoa. 'Ninguém' zamirdir, isimle kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Se eu ---- mais cedo, não teria perdido o ônibus.",
+     "o": [
+      "saio",
+      "tinha saído",
+      "tivesse saído",
+      "sairia",
+      "tiver saído"
+     ],
+     "a": 2,
+     "e": "Geçmişe ait gerçek dışı koşul: se + mais-que-perfeito composto do subjuntivo + futuro do pretérito composto → se eu tivesse saído ..., não teria perdido.",
+     "l": 3
+    },
+    {
+     "q": "Quando eu era jovem, ---- todos os dias no parque.",
+     "o": [
+      "correrei",
+      "corra",
+      "correndo",
+      "corri",
+      "corria"
+     ],
+     "a": 4,
+     "e": "Geçmişteki alışkanlık pretérito imperfeito ile verilir: corria. 'corri' tek seferlik tamamlanmış olaydır.",
+     "l": 1
     }
    ]
   },
@@ -942,6 +1306,370 @@
      "a": 1,
      "e": "atualmente 'şu anda, günümüzde' demektir; 'aslında' anlamı taşımaz (o: na verdade).",
      "l": 3
+    },
+    {
+     "q": "'Delegacia' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Mahkeme",
+      "Elçilik",
+      "Valilik binası",
+      "Karakol",
+      "Belediye"
+     ],
+     "a": 3,
+     "e": "delegacia (de polícia) Brezilya Portekizcesinde 'karakol'dur; delegado 'komiser'dir.",
+     "l": 2
+    },
+    {
+     "q": "'Multa' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Banka kredisi",
+      "Para cezası",
+      "Kira",
+      "Maaş",
+      "Vergi"
+     ],
+     "a": 1,
+     "e": "multa 'para cezası'dır: levar uma multa = ceza yemek.",
+     "l": 1
+    },
+    {
+     "q": "'Suspeito' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Şüpheli",
+      "Hâkim",
+      "Olay yeri",
+      "Mağdur",
+      "Tanık"
+     ],
+     "a": 0,
+     "e": "suspeito 'şüpheli'dir; tanık testemunha, mağdur vítima'dır.",
+     "l": 1
+    },
+    {
+     "q": "'Carteira de motorista' ifadesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Trafik cezası makbuzu",
+      "Cüzdan",
+      "Sürücü belgesi",
+      "Kimlik kartı",
+      "Araç ruhsatı"
+     ],
+     "a": 2,
+     "e": "carteira de motorista (Brezilya) 'sürücü belgesi'dir; tek başına carteira 'cüzdan' demektir.",
+     "l": 2
+    },
+    {
+     "q": "'Fronteira' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Liman",
+      "Gümrük",
+      "Kıyı şeridi",
+      "Köprü",
+      "Sınır"
+     ],
+     "a": 4,
+     "e": "fronteira 'sınır'dır; gümrük alfândega'dır.",
+     "l": 1
+    },
+    {
+     "q": "'Assaltar' fiilinin Türkçe karşılığı nedir?",
+     "o": [
+      "Soymak",
+      "Saldırmak, vurmak",
+      "Kurtarmak",
+      "Tutuklamak",
+      "Kaçmak"
+     ],
+     "a": 0,
+     "e": "assaltar 'soymak' (bir yeri ya da kişiyi), assalto 'soygun' demektir.",
+     "l": 3
+    },
+    {
+     "q": "'Denunciar' fiilinin Türkçe karşılığı nedir?",
+     "o": [
+      "Vazgeçmek",
+      "Duyurmak, ilan etmek",
+      "İhbar etmek",
+      "Affetmek",
+      "İnkâr etmek"
+     ],
+     "a": 2,
+     "e": "denunciar 'ihbar etmek, şikâyet etmek' demektir; duyurmak anunciar'dır.",
+     "l": 3
+    },
+    {
+     "q": "'Prefeitura' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Bakanlık",
+      "Valilik",
+      "Karakol",
+      "Belediye",
+      "Okul müdürlüğü"
+     ],
+     "a": 3,
+     "e": "prefeitura (Brezilya) 'belediye', prefeito 'belediye başkanı'dır.",
+     "l": 2
+    },
+    {
+     "q": "'Trânsito' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Toplu taşıma kartı",
+      "Trafik",
+      "İstasyon",
+      "Taşımacılık",
+      "Geçiş ücreti"
+     ],
+     "a": 1,
+     "e": "trânsito 'trafik'tir: o trânsito está parado = trafik durmuş.",
+     "l": 1
+    },
+    {
+     "q": "Kapılarda yazan 'Empurre' uyarısındaki 'empurrar' fiili ne anlama gelir?",
+     "o": [
+      "Zili çalmak",
+      "Çekmek",
+      "Kilitlemek",
+      "Açmak",
+      "İtmek"
+     ],
+     "a": 4,
+     "e": "empurrar 'itmek'tir; çekmek puxar'dır.",
+     "l": 1
+    },
+    {
+     "q": "'Aluguel' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Emlakçı komisyonu",
+      "Satış",
+      "Kira",
+      "Fatura",
+      "Borç"
+     ],
+     "a": 2,
+     "e": "aluguel 'kira'dır; alugar 'kiralamak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "'Aposentado' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Yorgun",
+      "Emekli",
+      "İşsiz",
+      "Odası olan",
+      "Yaşlı ve hasta"
+     ],
+     "a": 1,
+     "e": "aposentado 'emekli'dir; aposentadoria 'emeklilik'tir. Oda quarto'dur.",
+     "l": 3
+    },
+    {
+     "q": "'Borracha' kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Kalem",
+      "Sarhoş",
+      "Boya fırçası",
+      "Bardak",
+      "Silgi, lastik"
+     ],
+     "a": 4,
+     "e": "borracha 'silgi, lastik' demektir. 'Sarhoş' bêbado'dur (İspanyolcadaki borracho ile karıştırılmamalı).",
+     "l": 3
+    },
+    {
+     "q": "'Pegar fogo' ifadesinin anlamı nedir?",
+     "o": [
+      "Alev almak",
+      "Isınmak",
+      "Ateşlenmek, hastalanmak",
+      "Ateş yakmak için odun toplamak",
+      "Ateşi söndürmek"
+     ],
+     "a": 0,
+     "e": "pegar fogo 'alev almak, tutuşmak' demektir: a casa pegou fogo.",
+     "l": 3
+    },
+    {
+     "q": "'Dar certo' ifadesinin anlamı nedir?",
+     "o": [
+      "Birini haklı çıkarıp ona hak vermek",
+      "Söz vermek",
+      "Hesabı ödemek",
+      "İşe yaramak, başarılı olmak",
+      "Doğruyu söylemek"
+     ],
+     "a": 3,
+     "e": "dar certo 'yolunda gitmek, işe yaramak' demektir: o plano deu certo.",
+     "l": 3
+    },
+    {
+     "q": "'Ficar com raiva' ifadesinin anlamı nedir?",
+     "o": [
+      "Yorulup dinlenmek",
+      "Sevinmek",
+      "Korkmak",
+      "Utanmak",
+      "Sinirlenmek"
+     ],
+     "a": 4,
+     "e": "ficar com raiva 'sinirlenmek, öfkelenmek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "'Fazer questão de' ifadesinin anlamı nedir?",
+     "o": [
+      "Sorun çıkarmak",
+      "Bir konuda herkesten şüphe edip soru sormak",
+      "Bir şeyde ısrar etmek, önem vermek",
+      "Sınava girmek",
+      "Soru sormak"
+     ],
+     "a": 2,
+     "e": "fazer questão de 'mutlaka yapmak istemek, ısrar etmek' demektir: faço questão de pagar.",
+     "l": 3
+    },
+    {
+     "q": "'Ou seja' ifadesinin anlamı nedir?",
+     "o": [
+      "Yani",
+      "Bu yüzden de",
+      "Rağmen",
+      "Üstelik",
+      "Ya da"
+     ],
+     "a": 0,
+     "e": "ou seja 'yani, başka bir deyişle' anlamında açıklama bildirir; 'ya da' tek başına ou'dur.",
+     "l": 3
+    },
+    {
+     "q": "'Aliás' kelimesinin anlamı nedir?",
+     "o": [
+      "Belki",
+      "Bu arada; üstelik",
+      "Bu yüzden",
+      "Sonunda, en nihayetinde",
+      "Yine de"
+     ],
+     "a": 1,
+     "e": "aliás 'bu arada, hatta, üstelik' anlamında ek bilgi ya da düzeltme getirir.",
+     "l": 3
+    },
+    {
+     "q": "'Apesar de' ifadesinin anlamı nedir?",
+     "o": [
+      "-den dolayı",
+      "-in yerine",
+      "-den önce gelen",
+      "-e rağmen",
+      "-e kadar"
+     ],
+     "a": 3,
+     "e": "apesar de + isim/mastar '-e rağmen' demektir: apesar da chuva = yağmura rağmen.",
+     "l": 1
+    },
+    {
+     "q": "'Cedo' (erken) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "tarde",
+      "depressa",
+      "sempre",
+      "nunca",
+      "logo"
+     ],
+     "a": 0,
+     "e": "cedo 'erken', tarde 'geç' demektir; tarde isim olarak 'öğleden sonra' da demektir.",
+     "l": 1
+    },
+    {
+     "q": "'Vazio' (boş) kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "limpo",
+      "pesado",
+      "cheio",
+      "aberto",
+      "fechado"
+     ],
+     "a": 2,
+     "e": "vazio 'boş', cheio 'dolu' demektir.",
+     "l": 1
+    },
+    {
+     "q": "'Começar' fiilinin eş anlamlısı hangisidir?",
+     "o": [
+      "parar",
+      "iniciar",
+      "acabar",
+      "continuar",
+      "terminar"
+     ],
+     "a": 1,
+     "e": "começar ve iniciar 'başlamak' anlamındadır; terminar ve acabar 'bitirmek'tir.",
+     "l": 2
+    },
+    {
+     "q": "'De repente' ifadesinin anlamı nedir?",
+     "o": [
+      "Yavaş yavaş",
+      "Her zaman",
+      "Tekrar tekrar",
+      "Belki de",
+      "Aniden"
+     ],
+     "a": 4,
+     "e": "de repente 'birden, aniden' demektir.",
+     "l": 2
+    },
+    {
+     "q": "'Tanıklık etmek' ifadesinin Portekizce karşılığı hangisidir?",
+     "o": [
+      "investigar",
+      "acusar",
+      "julgar",
+      "testemunhar",
+      "prender"
+     ],
+     "a": 3,
+     "e": "testemunhar 'tanıklık etmek'tir; acusar 'suçlamak', julgar 'yargılamak'tır.",
+     "l": 2
+    },
+    {
+     "q": "'Yangın' kelimesinin Portekizce karşılığı hangisidir?",
+     "o": [
+      "bombeiro",
+      "incêndio",
+      "inundação",
+      "terremoto",
+      "fumaça"
+     ],
+     "a": 1,
+     "e": "incêndio 'yangın'dır; bombeiro 'itfaiyeci', inundação 'sel'dir.",
+     "l": 1
+    },
+    {
+     "q": "'Com licença' ifadesi hangi durumda kullanılır?",
+     "o": [
+      "Vedalaşırken",
+      "Yemeğe başlarken",
+      "Birine teşekkür ederken",
+      "Birinin önünden geçerken izin isterken",
+      "Güzel bir haberi duyunca birini kutlarken"
+     ],
+     "a": 3,
+     "e": "com licença 'izninizle, müsaadenizle' demektir; geçmek ya da odaya girmek için izin istenirken söylenir.",
+     "l": 1
+    },
+    {
+     "q": "'Ter pressa' ifadesinin anlamı nedir?",
+     "o": [
+      "Baskı altında kalmak",
+      "Sabırlı olmak",
+      "Acelesi olmak",
+      "Bir yeri çok sevmek",
+      "Geç kalmak"
+     ],
+     "a": 2,
+     "e": "ter pressa 'acelesi olmak' demektir: estou com pressa = acelem var.",
+     "l": 2
     }
    ]
   },
@@ -1532,6 +2260,370 @@
      ],
      "a": 3,
      "e": "serão divulgados gelecek zaman edilgen yapıdır (açıklanacak); na próxima semana 'gelecek hafta' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“O motorista foi multado por excesso de velocidade.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sürücü hız sınırına uyduğu için ceza almadı.",
+      "Sürücü, aşırı hız yapan bir aracı polise ihbar etti.",
+      "Sürücüye aşırı hız nedeniyle para cezası verildi.",
+      "Sürücü aşırı hız yaptı ama durdurulmadı.",
+      "Sürücü para cezasını ödemek için karakola gitti."
+     ],
+     "a": 2,
+     "e": "ser multado 'ceza yemek', por excesso de velocidade 'aşırı hız nedeniyle' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Se você vir algo suspeito, avise a polícia.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şüpheli bir şey görürseniz polise haber verin.",
+      "Polise haber vermeden önce şüpheli kişiyi izleyin.",
+      "Şüpheli bir şey gördüğünüz için polise gittiniz.",
+      "Polis şüpheli bir şey görürse size haber verir.",
+      "Şüpheli bir şey görmediyseniz polise gitmeyin."
+     ],
+     "a": 0,
+     "e": "vir, ver fiilinin futuro do subjuntivo'sudur (görürseniz); avise 'haber verin' emridir.",
+     "l": 2
+    },
+    {
+     "q": "“Ela já tinha saído quando o telefone tocou.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "O çıktıktan sonra telefonu hiç çalmadı.",
+      "O çıkarken telefon çalmaya başladı.",
+      "Telefon çalınca o hemen dışarı çıktı.",
+      "Telefon çaldığında o çoktan çıkmıştı.",
+      "Telefon çaldığı için o dışarı çıkmadı."
+     ],
+     "a": 3,
+     "e": "tinha saído (mais-que-perfeito) telefon çalmadan önce tamamlanmış eylemi bildirir: çoktan çıkmıştı.",
+     "l": 3
+    },
+    {
+     "q": "“Ninguém ficou ferido no acidente.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kazada herkes yaralandı.",
+      "Kazayı kimse görmedi.",
+      "Kazada bir kişi ağır yaralandı.",
+      "Kazada yaralananlar hastaneye kaldırıldı.",
+      "Kazada kimse yaralanmadı."
+     ],
+     "a": 4,
+     "e": "ninguém 'hiç kimse', ficar ferido 'yaralanmak' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Precisamos renovar os nossos passaportes antes da viagem.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yolculuk sırasında pasaportlarımızı nereye koyduğumuzu unuttuk.",
+      "Yolculuktan önce pasaportlarımızı yenilememiz gerekiyor.",
+      "Yolculuk için yeni pasaport almamız gerekmiyor.",
+      "Yolculuktan sonra pasaportlarımızı yenileyeceğiz.",
+      "Pasaportlarımızı yenilemeden de yolculuğa çıkabiliriz."
+     ],
+     "a": 1,
+     "e": "precisar 'gerekmek', renovar 'yenilemek', antes da viagem 'yolculuktan önce' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Ele nega ter visto o carro na noite do crime.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Suç gecesi arabayı kimin gördüğünü bilmiyor.",
+      "Suç gecesi arabanın orada olmadığını söylüyor.",
+      "Suç gecesi arabayı gördüğünü itiraf ediyor.",
+      "Suç gecesi araba gördüğünü kimseye söylemedi.",
+      "Suç gecesi arabayı gördüğünü inkâr ediyor."
+     ],
+     "a": 4,
+     "e": "negar 'inkâr etmek', ter visto 'görmüş olmak' demektir. 'itiraf etmek' confessar'dır.",
+     "l": 3
+    },
+    {
+     "q": "“Faltam apenas dois dias para o exame.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sınava yalnızca iki gün kaldı.",
+      "Sınav iki gün ertelendi.",
+      "Sınav yalnızca iki gün sürdü.",
+      "Sınavı iki gün önce kaçırdım.",
+      "Sınavdan iki gün sonra sonuçlar açıklandı."
+     ],
+     "a": 0,
+     "e": "faltar ... para '... -e kalmak' anlamındadır: faltam dois dias = iki gün kaldı.",
+     "l": 2
+    },
+    {
+     "q": "“O policial pediu que o motorista mostrasse os documentos.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Polis, sürücüye kendi kimliğini gösterdi.",
+      "Sürücü, polise belgelerini göstermek istemedi.",
+      "Polis, sürücüden belgelerini göstermesini istedi.",
+      "Polis, sürücünün belgelerini kaybettiğini söyledi.",
+      "Sürücü, polisten belgelerini istedi."
+     ],
+     "a": 2,
+     "e": "pedir que + subjuntivo 'birinden bir şey yapmasını istemek'tir; özne o policial'dir.",
+     "l": 2
+    },
+    {
+     "q": "“Talvez ele ainda não saiba da notícia.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "O haberi duyunca çok şaşırdı.",
+      "Haber ona henüz verilmediği için endişeli.",
+      "O, haberi kesinlikle biliyor.",
+      "Belki de o henüz haberi duymamıştır.",
+      "Haberi ondan başka herkes biliyordu."
+     ],
+     "a": 3,
+     "e": "talvez + subjuntivo olasılık bildirir: belki; ainda não 'henüz ... değil' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Apesar da chuva, o desfile aconteceu normalmente.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Geçit töreni yağmur durduktan sonra başladı.",
+      "Yağmura rağmen geçit töreni normal şekilde yapıldı.",
+      "Yağmur yağmadığı için geçit töreni planlandığı gibi yapılabildi.",
+      "Yağmur başlayınca geçit töreni yarıda kesildi.",
+      "Yağmur yüzünden geçit töreni iptal edildi."
+     ],
+     "a": 1,
+     "e": "apesar de '-e rağmen', acontecer normalmente 'normal şekilde gerçekleşmek' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Eu costumava correr no parque todas as manhãs.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Her sabah parkta koşmaya başlayacağım.",
+      "Bu sabah parkta koşmadım.",
+      "Parkta koşmayı hiç sevmezdim.",
+      "Her sabah parkta yürüyüş yapmayı planlıyorum.",
+      "Eskiden her sabah parkta koşardım."
+     ],
+     "a": 4,
+     "e": "costumar (geçmişte) 'eskiden ... -ardı, alışkanlığı vardı' anlamını verir.",
+     "l": 2
+    },
+    {
+     "q": "“O suspeito foi levado à delegacia para prestar depoimento.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şüpheli, karakola gitmeyi reddetti.",
+      "Polis, şüphelinin ifadesini evinde aldı.",
+      "Şüpheli, ifade vermek üzere karakola götürüldü.",
+      "Şüpheli, ifadesini verdikten sonra serbest bırakıldı.",
+      "Tanık, şüpheliyi teşhis etmek için karakola geldi."
+     ],
+     "a": 2,
+     "e": "ser levado 'götürülmek', prestar depoimento 'ifade vermek' demektir.",
+     "l": 3
+    },
+    {
+     "q": "“Mal cheguei em casa, começou a chover.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Eve kötü hava yüzünden geç vardım.",
+      "Yağmur başlamadan önce eve varamadığım için ıslandım.",
+      "Eve vardığımda yağmur çoktan dinmişti.",
+      "Eve varır varmaz yağmur yağmaya başladı.",
+      "Yağmur yağdığı için eve gidemedim."
+     ],
+     "a": 3,
+     "e": "Bağlaç olarak mal 'tam ... -er -mez' anlamındadır; burada 'kötü' anlamı taşımaz.",
+     "l": 3
+    },
+    {
+     "q": "“Quanto mais ele explicava, menos eu entendia.” cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "O açıkladıkça ben daha az anlıyordum.",
+      "O hiçbir şeyi açıklamadığı için anlamadım.",
+      "O ne kadar açıkladıysa ben o kadar çok anladım.",
+      "Ben anlamadıkça o daha az açıklıyordu.",
+      "O açıklamayı bitirince her şeyi anladım."
+     ],
+     "a": 0,
+     "e": "quanto mais ..., menos ... 'ne kadar çok ..., o kadar az ...' kalıbıdır.",
+     "l": 3
+    },
+    {
+     "q": "“Kimliğinizi görebilir miyim?” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Onde está a sua identidade?",
+      "Posso ver a sua identidade?",
+      "Já viu a sua identidade?",
+      "Pode ver a minha identidade?",
+      "Posso mostrar a minha identidade?"
+     ],
+     "a": 1,
+     "e": "posso 'yapabilir miyim', ver 'görmek', a sua identidade 'kimliğiniz' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Hırsız arka kapıdan kaçtı.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "O ladrão fugiu da polícia pela janela.",
+      "A polícia fechou a porta dos fundos.",
+      "O ladrão vai fugir pela porta dos fundos.",
+      "O ladrão fugiu pela porta dos fundos.",
+      "O ladrão entrou pela porta da frente."
+     ],
+     "a": 3,
+     "e": "fugir 'kaçmak', pela (por + a) '-den, içinden geçerek', porta dos fundos 'arka kapı' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu formu doldurmadan önce talimatları okuyun.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Leia as instruções depois de preencher este formulário.",
+      "Leia as instruções antes de preencher este formulário.",
+      "Preencha este formulário sem ler as instruções.",
+      "As instruções estão no fim deste formulário.",
+      "Não é preciso ler as instruções deste formulário."
+     ],
+     "a": 1,
+     "e": "antes de + mastar '-meden önce' demektir; depois de '-dikten sonra'dır.",
+     "l": 2
+    },
+    {
+     "q": "“Daha önce bu şehre hiç gelmemiştim.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Eu já tinha visitado esta cidade duas vezes.",
+      "Eu vim a esta cidade muitas vezes antes.",
+      "Eu nunca tinha vindo a esta cidade antes.",
+      "Eu sempre venho a esta cidade.",
+      "Eu nunca virei a esta cidade."
+     ],
+     "a": 2,
+     "e": "nunca tinha vindo (mais-que-perfeito composto) 'hiç gelmemiştim' anlamını verir.",
+     "l": 3
+    },
+    {
+     "q": "“Toplantı son dakikada iptal edildi.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Cancelaram a reunião do mês passado.",
+      "A reunião não foi cancelada, apenas adiada para amanhã.",
+      "A reunião começou no último minuto.",
+      "A reunião vai ser cancelada amanhã.",
+      "A reunião foi cancelada no último minuto."
+     ],
+     "a": 4,
+     "e": "ser cancelada 'iptal edilmek', no último minuto 'son dakikada' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Yarın yağmur yağmazsa pikniğe gideriz.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Se não chover amanhã, vamos fazer um piquenique.",
+      "Como choveu ontem, não fizemos o piquenique.",
+      "Se chover amanhã, vamos fazer um piquenique.",
+      "Se não chovesse, teríamos feito um piquenique.",
+      "Amanhã vai chover, então não vamos sair de casa."
+     ],
+     "a": 0,
+     "e": "Gelecekteki koşul se + futuro do subjuntivo (chover) ile verilir; olumsuzluk não ile.",
+     "l": 2
+    },
+    {
+     "q": "“Polis olay yerine on dakikada ulaştı.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "A polícia saiu do local depois de dez minutos.",
+      "A polícia não chegou ao local a tempo.",
+      "A polícia chegou ao local em dez minutos.",
+      "A polícia chegou ao local há dez minutos.",
+      "A polícia vai chegar ao local daqui a dez minutos."
+     ],
+     "a": 2,
+     "e": "em dez minutos 'on dakikada (o sürede)' demektir; há dez minutos 'on dakika önce' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "“Hasta olduğu için işe gitmedi.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ficou doente depois de ir trabalhar.",
+      "Como estava doente, não foi trabalhar.",
+      "Foi trabalhar porque não estava doente.",
+      "Se estivesse doente, não iria trabalhar.",
+      "Embora estivesse doente, foi trabalhar."
+     ],
+     "a": 1,
+     "e": "Cümle başındaki como sebep bildirir (-dığı için). embora '-e rağmen' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Senin yardımına ihtiyacım var.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Você precisa da minha ajuda.",
+      "Obrigado pela sua ajuda.",
+      "Não preciso da sua ajuda.",
+      "Quero ajudar você.",
+      "Preciso da sua ajuda."
+     ],
+     "a": 4,
+     "e": "precisar de 'ihtiyacı olmak': preciso da sua ajuda. Diğerleri özneyi ya da anlamı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "“Arabamı nereye park ettiğimi hatırlamıyorum.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Não me lembro de onde estacionei o carro.",
+      "Esqueci as chaves dentro do carro.",
+      "Não me lembro de quem estacionou o carro.",
+      "Lembro-me bem de onde estacionei o carro.",
+      "Não sei se posso estacionar o carro aqui."
+     ],
+     "a": 0,
+     "e": "lembrar-se de 'hatırlamak', onde 'nereye/nerede', estacionar 'park etmek' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu yolda hız sınırı saatte 50 kilometredir.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Esta estrada tem 50 km de comprimento.",
+      "O carro andava a 50 km por hora quando a polícia o parou nesta estrada.",
+      "Nesta estrada não há nenhum limite de velocidade.",
+      "O limite de velocidade nesta estrada é de 50 km por hora.",
+      "É proibido andar a menos de 50 km por hora aqui."
+     ],
+     "a": 3,
+     "e": "limite de velocidade 'hız sınırı', 50 km por hora 'saatte 50 kilometre' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Tanık, adamı tanımadığını söyledi.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "A testemunha disse que não conhecia o homem.",
+      "O homem disse que não conhecia a testemunha.",
+      "A testemunha disse que conhecia bem o homem.",
+      "A testemunha não quis falar sobre o homem.",
+      "Ninguém conhecia a testemunha do caso."
+     ],
+     "a": 0,
+     "e": "Özne a testemunha'dır; dolaylı anlatımda conhecer imperfeito olur: não conhecia o homem.",
+     "l": 3
+    },
+    {
+     "q": "“Her yıl binlerce turist bu müzeyi ziyaret ediyor.” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Este museu recebeu mil turistas no ano passado.",
+      "Os turistas visitaram o museu apenas uma vez durante o ano passado.",
+      "Milhares de turistas visitam este museu todos os anos.",
+      "Milhares de turistas vão visitar o museu este ano.",
+      "Poucos turistas visitam este museu todos os anos."
+     ],
+     "a": 2,
+     "e": "milhares de 'binlerce', todos os anos 'her yıl' demektir; şimdiki zaman genel durumu bildirir.",
+     "l": 1
+    },
+    {
+     "q": "“Lütfen kapıyı kapatır mısınız?” cümlesinin Portekizce karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Posso abrir a porta, por favor?",
+      "Pode fechar a porta, por favor?",
+      "Feche a janela agora!",
+      "A porta está fechada, não está?",
+      "Quem fechou a porta?"
+     ],
+     "a": 1,
+     "e": "pode + mastar kibar rica bildirir: Pode fechar ...? fechar 'kapatmak', abrir 'açmak'tır.",
      "l": 1
     }
    ]

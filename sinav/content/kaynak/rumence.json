@@ -475,6 +475,370 @@
      "a": 2,
      "e": "Soruda nesne domnul Popescu (eril tekil kişi) olduğu için cevapta da eril tekil düz nesne zamiri gerekir: îl cunosc 'onu tanıyorum'. o dişil tekil, le dişil çoğul (ya da çoğul datif), îi datif ya da eril çoğul, te 'seni'dir.",
      "l": 2
+    },
+    {
+     "q": "Unde este ---- tău? Nu l-am văzut azi. (Kardeşin nerede?)",
+     "o": [
+      "fraților",
+      "fratele",
+      "frate",
+      "fratelui",
+      "frații"
+     ],
+     "a": 1,
+     "e": "-e ile biten eril isimler belirli tekilde -le alır: frate → fratele. Tanımlıksız 'frate' iyelik sıfatı (tău) ile kullanılmaz; 'fratelui' genitif-datif, 'frații' ve 'fraților' çoğul biçimlerdir ve 'este' ile uymaz.",
+     "l": 1
+    },
+    {
+     "q": "---- este pe masă, lângă telefon. (Kitap masanın üstünde.)",
+     "o": [
+      "Cărții",
+      "Carte",
+      "Cărticica",
+      "Cartea",
+      "Cărțile"
+     ],
+     "a": 3,
+     "e": "-e ile biten dişil isimler belirli tekilde -a alır: carte → cartea. 'Carte' tanımlıksızdır; 'Cărții' genitif-datif, 'Cărțile' çoğuldur ve 'este' ile uymaz; 'Cărticica' küçültme biçimidir (kitapçık).",
+     "l": 1
+    },
+    {
+     "q": "Rumence 'fată' (kız) kelimesinin belirsiz çoğulu hangisidir?",
+     "o": [
+      "fați",
+      "fatele",
+      "fete",
+      "fetele",
+      "fetă"
+     ],
+     "a": 2,
+     "e": "fată çoğulda kökteki a → e değişimine uğrar: o fată – două fete. 'fetele' belirli çoğuldur (kızlar, o kızlar); 'fați', 'fatele' ve 'fetă' yanlış biçimlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Rumence 'băiat' (oğlan) kelimesinin belirsiz çoğulu hangisidir?",
+     "o": [
+      "băiete",
+      "băiați",
+      "băiatul",
+      "băieți",
+      "băieții"
+     ],
+     "a": 3,
+     "e": "băiat eril bir isimdir; çoğulda -i alır ve kök değişir (a → e, t → ț): băieți. 'băieții' belirli çoğul, 'băiatul' belirli tekildir; 'băiați' ve 'băiete' yanlış biçimlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Voi ---- foarte obosiți după drum, nu-i așa?",
+     "o": [
+      "sunt",
+      "ești",
+      "sunteți",
+      "este",
+      "suntem"
+     ],
+     "a": 2,
+     "e": "a fi (olmak) fiili 2. çoğul (voi) ile 'sunteți' olur. 'sunt' ben/onlar, 'suntem' biz, 'ești' sen, 'este' o biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Tu ---- un frate mai mare?",
+     "o": [
+      "au",
+      "aveai",
+      "are",
+      "ai",
+      "am"
+     ],
+     "a": 3,
+     "e": "a avea (sahip olmak) fiili 2. tekil (tu) ile 'ai' olur. 'are' o, 'am' ben/biz, 'au' onlar biçimidir; 'aveai' geçmiş (imperfect) zamandır ve soruya uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Bunicul meu ---- ziarul în fiecare dimineață.",
+     "o": [
+      "citim",
+      "citește",
+      "citiți",
+      "citi",
+      "citesc"
+     ],
+     "a": 1,
+     "e": "a citi (okumak) -esc grubundandır; 3. tekil 'citește'tir. 'citesc' ben/onlar, 'citim' biz, 'citiți' siz biçimidir; 'citi' mastar köküdür.",
+     "l": 1
+    },
+    {
+     "q": "Ieri noi ---- pizza la un restaurant italian.",
+     "o": [
+      "vom mânca",
+      "mâncăm",
+      "au mâncat",
+      "ați mâncat",
+      "am mâncat"
+     ],
+     "a": 4,
+     "e": "'Ieri' (dün) geçmiş zaman ister; perfect compus 1. çoğulda am + ortaç ile kurulur: noi am mâncat. 'ați' ve 'au' başka kişilerin yardımcı fiilidir; 'mâncăm' şimdiki, 'vom mânca' gelecek zamandır.",
+     "l": 1
+    },
+    {
+     "q": "Mâine eu o să ---- la bunici, la țară.",
+     "o": [
+      "merge",
+      "mergi",
+      "merg",
+      "mers",
+      "a merge"
+     ],
+     "a": 2,
+     "e": "Konuşma dilindeki gelecek zaman o să + dilek kipiyle kurulur; 1. tekil dilek kipi 'merg'dir: o să merg (gideceğim). 'merge' 3. tekil, 'mergi' 2. tekildir; 'a merge' mastar, 'mers' ortaçtır.",
+     "l": 2
+    },
+    {
+     "q": "---- place muzica clasică foarte mult. (Klasik müziği çok severim.)",
+     "o": [
+      "Le",
+      "Eu",
+      "Îmi",
+      "Îl",
+      "Mă"
+     ],
+     "a": 2,
+     "e": "a plăcea fiilinde beğenen kişi datif zamirle verilir: îmi place (bana hoş gelir = severim). 'Mă' belirtme hâli zamiridir; 'Eu' yalın hâldir; 'Îl' eril belirtme, 'Le' çoğul datif zamiridir.",
+     "l": 2
+    },
+    {
+     "q": "Lui Andrei ---- plac filmele de acțiune.",
+     "o": [
+      "o",
+      "îl",
+      "le",
+      "îi",
+      "îmi"
+     ],
+     "a": 3,
+     "e": "Beğenen kişi tekil ve datif hâldedir (lui Andrei); bu yüzden 3. tekil datif zamiri 'îi' tekrar edilir: Lui Andrei îi plac... 'îl' ve 'o' belirtme hâlidir; 'le' çoğul, 'îmi' 1. tekildir.",
+     "l": 2
+    },
+    {
+     "q": "Mașina ---- este roșie. (Maria'nın arabası kırmızı.)",
+     "o": [
+      "Marie",
+      "Mariei",
+      "Maria",
+      "Mariai",
+      "Mariile"
+     ],
+     "a": 1,
+     "e": "-a ile biten kadın adları genitif-datifte -ei alır: Mariei (Maria'nın). Yalın 'Maria' genitif bildirmez; diğer biçimler Rumence değildir.",
+     "l": 2
+    },
+    {
+     "q": "Cartea ---- Ion este pe raft. (Ion'un kitabı rafta.)",
+     "o": [
+      "de",
+      "lui",
+      "al",
+      "a",
+      "ai"
+     ],
+     "a": 1,
+     "e": "Erkek adları ve ünsüzle biten özel adlar genitifte önlerine 'lui' alır: cartea lui Ion. 'al/a/ai' iyelik edatlarıdır ve tanımlıksız isimden sonra kullanılır; 'de' genitif bildirmez.",
+     "l": 2
+    },
+    {
+     "q": "Acestea sunt cărțile ----. (Bunlar benim kitaplarım.)",
+     "o": [
+      "noastre",
+      "mei",
+      "mea",
+      "meu",
+      "mele"
+     ],
+     "a": 4,
+     "e": "İyelik sıfatı, sahip olunan isme cins ve sayıca uyar; cărțile dişil çoğul olduğundan 'mele'. 'meu' eril tekil, 'mea' dişil tekil, 'mei' eril çoğuldur; 'noastre' 'bizim' demektir.",
+     "l": 2
+    },
+    {
+     "q": "În vacanță mergem ---- munte. (Tatilde dağa gidiyoruz.)",
+     "o": [
+      "la",
+      "pe",
+      "din",
+      "în",
+      "de"
+     ],
+     "a": 0,
+     "e": "Dağ ve deniz gibi tatil yerlerine gitmek 'la' ile söylenir: la munte, la mare. 'din' çıkış (-den) bildirir; 'în munte' ve 'pe munte' bu kalıpta kullanılmaz; 'de' yer edatı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Telefonul este ---- birou. (Telefon çalışma masasının üstünde.)",
+     "o": [
+      "la",
+      "pe",
+      "în",
+      "din",
+      "de"
+     ],
+     "a": 1,
+     "e": "Bir yüzeyin üstünde olmak 'pe' ile anlatılır: pe birou, pe masă. 'în' içinde, 'la' yanında/-de, 'din' içinden demektir; 'de' bu anlamı vermez.",
+     "l": 1
+    },
+    {
+     "q": "În fiecare zi merg la serviciu ---- autobuzul.",
+     "o": [
+      "cu",
+      "în",
+      "de",
+      "prin",
+      "pe"
+     ],
+     "a": 0,
+     "e": "Ulaşım aracı 'cu' + belirli isimle verilir: cu autobuzul, cu trenul. 'în' + belirli isim tek başına kullanılmaz; 'pe', 'de' ve 'prin' (içinden, aracılığıyla) bu kalıpta araç bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "Pe Mihai ---- văzut ieri la piață.",
+     "o": [
+      "l-am",
+      "am",
+      "îl am",
+      "i-am",
+      "le-am"
+     ],
+     "a": 0,
+     "e": "Belirli kişi nesnesi (pe Mihai) zamirle tekrar edilir; perfect compus'ta îl, yardımcı fiille birleşip 'l-am' olur. 'îl am' yazımı yanlıştır; 'i-am' datif, 'le-am' çoğul zamir içerir; zamirsiz 'am' bu yapıda eksik kalır.",
+     "l": 3
+    },
+    {
+     "q": "Pe Ioana ---- ieri în centru.",
+     "o": [
+      "o am întâlnit",
+      "i-am întâlnit",
+      "am întâlnit-l",
+      "am întâlnit-o",
+      "l-am întâlnit"
+     ],
+     "a": 3,
+     "e": "Dişil tekil nesne zamiri 'o' perfect compus'ta ortaçtan sonra gelir: am întâlnit-o. 'o am' sıralaması yanlıştır; 'l' ve 'l-am' eril zamir, 'i-am' datif zamirdir ve dişil kişi nesnesine uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Ana este la fel de înaltă ---- sora ei.",
+     "o": [
+      "ca",
+      "cu",
+      "de",
+      "decât",
+      "ce"
+     ],
+     "a": 0,
+     "e": "Eşitlik karşılaştırması 'la fel de ... ca' kalıbıyla kurulur. 'decât' üstünlük karşılaştırmasında (mai înaltă decât) kullanılır; diğer seçenekler bu kalıba girmez.",
+     "l": 2
+    },
+    {
+     "q": "Era întuneric și nu am văzut ----. (Hiçbir şey görmedim.)",
+     "o": [
+      "nimic",
+      "ceva",
+      "nicăieri",
+      "niciun",
+      "nimeni"
+     ],
+     "a": 0,
+     "e": "Rumencede olumsuz cümlede olumsuz belirsizlik zamiri kullanılır: nu am văzut nimic (hiçbir şey). 'ceva' bir şey, 'nimeni' hiç kimse, 'nicăieri' hiçbir yerde demektir; 'niciun' arkasından isim ister.",
+     "l": 2
+    },
+    {
+     "q": "În clasa noastră sunt ---- fete. (Sınıfımızda on iki kız var.)",
+     "o": [
+      "doi",
+      "douăsprezece",
+      "două",
+      "doisprezece",
+      "douăzeci"
+     ],
+     "a": 1,
+     "e": "On iki sayısı dişil isimlerle 'douăsprezece', eril isimlerle 'doisprezece' olur; fete dişil olduğundan douăsprezece. 'două' ve 'doi' iki, 'douăzeci' yirmi demektir.",
+     "l": 3
+    },
+    {
+     "q": "Nu pot ---- vin mâine, am un examen.",
+     "o": [
+      "de",
+      "că",
+      "a",
+      "ca",
+      "să"
+     ],
+     "a": 4,
+     "e": "a putea (-ebilmek) fiilinden sonra 'să' + dilek kipi gelir: nu pot să vin. 'a' mastar işaretidir ve çekimli 'vin' ile kullanılmaz; 'că' bildirme kipiyle, 'ca' 'gibi/-den' anlamıyla kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Cred ---- mâine va ploua toată ziua.",
+     "o": [
+      "de",
+      "să",
+      "ca",
+      "dacă",
+      "că"
+     ],
+     "a": 4,
+     "e": "Görüş bildiren 'a crede' fiilinden sonra gerçek bir yargı 'că' + bildirme kipiyle gelir: cred că va ploua. 'să' dilek kipi ister; 'dacă' 'eğer/-ip -mediği' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Ana, ---- aici, te rog! (Ana, buraya gel lütfen!)",
+     "o": [
+      "să vină",
+      "veni",
+      "vino",
+      "venit",
+      "vii"
+     ],
+     "a": 2,
+     "e": "a veni fiilinin 2. tekil emri düzensizdir: vino! 'vii' bildirme kipidir (geliyorsun); 'să vină' 3. kişi dilek kipi, 'veni' mastar kökü, 'venit' ortaçtır.",
+     "l": 3
+    },
+    {
+     "q": "Am cumpărat două rochii ----. (İki kırmızı elbise aldım.)",
+     "o": [
+      "roșu",
+      "roșiile",
+      "roșii",
+      "roși",
+      "roșie"
+     ],
+     "a": 2,
+     "e": "Sıfat isme cins ve sayıca uyar; rochii dişil çoğul olduğundan roșu → roșii. 'roșu' eril tekil, 'roșie' dişil tekil biçimdir; 'roși' ve 'roșiile' (domatesler) bu bağlama uymaz.",
+     "l": 3
+    },
+    {
+     "q": "---- băiat este fratele meu cel mic.",
+     "o": [
+      "Această",
+      "Aceste",
+      "Acești",
+      "Acesta",
+      "Acest"
+     ],
+     "a": 4,
+     "e": "İsimden önce gelen işaret sıfatı isme uyar; băiat eril tekil olduğundan 'acest'. 'această' dişil tekil, 'acești' eril çoğul, 'aceste' dişil çoğuldur; 'acesta' isimden sonra (băiatul acesta) ya da tek başına kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "---- i-ai dat cartea? (Kitabı kime verdin?)",
+     "o": [
+      "Cui",
+      "Ce",
+      "Care",
+      "Pe cine",
+      "Cine"
+     ],
+     "a": 0,
+     "e": "'Kime' sorusu datif soru zamiri 'cui' ile sorulur. 'cine' kim (özne), 'pe cine' kimi (nesne), 'ce' ne, 'care' hangi demektir.",
+     "l": 3
     }
    ]
   },
@@ -949,6 +1313,370 @@
      "a": 0,
      "e": "Teşekküre karşılık 'rica ederim' Cu plăcere'dir. La revedere hoşça kalın, Poftă bună afiyet olsun, Scuzați-mă affedersiniz, Noroc! 'şerefe / selam' anlamındadır.",
      "l": 2
+    },
+    {
+     "q": "Rumence 'bunică' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "büyükanne",
+      "büyükbaba",
+      "kayınvalide",
+      "torun",
+      "teyze"
+     ],
+     "a": 0,
+     "e": "bunică büyükanne, bunic büyükbabadır. Torun nepot/nepoată, teyze ya da hala mătușă, kayınvalide soacră'dır.",
+     "l": 1
+    },
+    {
+     "q": "Rumence 'văr' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "yeğen",
+      "enişte",
+      "kuzen (erkek)",
+      "ağabey (büyük kardeş)",
+      "kayınbirader"
+     ],
+     "a": 2,
+     "e": "văr erkek kuzendir; kız kuzen verișoară'dır. Yeğen nepot, enişte cumnat ya da unchi (bağlama göre), ağabey frate mai mare ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Rumence 'mătușă' kelimesi Türkçede hangi akrabaları karşılar?",
+     "o": [
+      "amca ya da dayı",
+      "anneanne ya da babaanne",
+      "teyze ya da hala",
+      "yeğen ya da torun",
+      "gelin ya da yenge"
+     ],
+     "a": 2,
+     "e": "mătușă anne ya da babanın kız kardeşidir; Türkçede teyze ya da hala karşılığıdır. Amca ve dayı unchi, büyükanne bunică, yeğen nepoată'dır.",
+     "l": 2
+    },
+    {
+     "q": "'Poftă bună!' kalıbı hangi durumda söylenir?",
+     "o": [
+      "Telefonla konuşmayı bitirirken",
+      "Hasta olan birine",
+      "Yolculuğa çıkan birine",
+      "Doğum günü olan birine",
+      "Yemeğe başlayan birine"
+     ],
+     "a": 4,
+     "e": "Poftă bună! 'afiyet olsun' demektir (poftă: iştah). Yolcuya Drum bun!, doğum gününde La mulți ani!, hastaya Însănătoșire grabnică! denir.",
+     "l": 1
+    },
+    {
+     "q": "'La mulți ani!' kalıbı hangi durumda kullanılır?",
+     "o": [
+      "Bir yerden ayrılırken",
+      "Sınavdan önce başarı dilerken",
+      "Bir cenaze töreninde aileye başsağlığı dilerken",
+      "Doğum günü ya da yeni yıl kutlarken",
+      "Yemekten sonra teşekkür ederken"
+     ],
+     "a": 3,
+     "e": "La mulți ani! 'nice yıllara' demektir; doğum günü, isim günü ve yılbaşı kutlamalarında söylenir. Başarı dilemek için Succes!, ayrılırken La revedere! kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Rumencede kadeh kaldırırken söylenen kalıp aşağıdakilerden hangisidir?",
+     "o": [
+      "Drum bun!",
+      "Scuze!",
+      "Pa!",
+      "Cu plăcere!",
+      "Noroc!"
+     ],
+     "a": 4,
+     "e": "Noroc! (şans, sağlık) kadeh kaldırırken 'şerefe' anlamında söylenir. Pa! hoşça kal (samimi), Scuze! pardon, Cu plăcere! rica ederim, Drum bun! iyi yolculuklar demektir.",
+     "l": 1
+    },
+    {
+     "q": "Evine gelen misafiri karşılarken Rumence hangi kalıp kullanılır?",
+     "o": [
+      "Noapte bună!",
+      "La revedere!",
+      "Poftă bună!",
+      "Mulțumesc frumos!",
+      "Bine ați venit!"
+     ],
+     "a": 4,
+     "e": "Bine ați venit! 'hoş geldiniz' demektir. La revedere hoşça kalın, Noapte bună iyi geceler, Poftă bună afiyet olsun, Mulțumesc frumos çok teşekkürler anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Rumence 'miercuri' hangi gündür?",
+     "o": [
+      "pazartesi",
+      "cuma",
+      "salı",
+      "çarşamba",
+      "perşembe"
+     ],
+     "a": 3,
+     "e": "Rumence günler: luni pazartesi, marți salı, miercuri çarşamba, joi perşembe, vineri cuma, sâmbătă cumartesi, duminică pazar.",
+     "l": 1
+    },
+    {
+     "q": "Rumence 'toamnă' hangi mevsimdir?",
+     "o": [
+      "sonbahar",
+      "kış",
+      "yaz",
+      "yağmur mevsimi",
+      "ilkbahar"
+     ],
+     "a": 0,
+     "e": "Rumence mevsimler: primăvară ilkbahar, vară yaz, toamnă sonbahar, iarnă kış.",
+     "l": 1
+    },
+    {
+     "q": "Rumence 'brânză' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ekmek",
+      "süt",
+      "tereyağı",
+      "peynir",
+      "yumurta"
+     ],
+     "a": 3,
+     "e": "brânză peynirdir. Tereyağı unt, süt lapte, ekmek pâine, yumurta ou'dur.",
+     "l": 1
+    },
+    {
+     "q": "Rumence 'micul dejun' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ara öğün",
+      "kahvaltı",
+      "öğle yemeği",
+      "tatlı",
+      "akşam yemeği"
+     ],
+     "a": 1,
+     "e": "micul dejun (küçük yemek) kahvaltıdır. Öğle yemeği prânz, akşam yemeği cină, tatlı desert'tir.",
+     "l": 2
+    },
+    {
+     "q": "Rumence 'galben' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "mavi",
+      "mor",
+      "yeşil",
+      "turuncu",
+      "sarı"
+     ],
+     "a": 4,
+     "e": "galben sarıdır. Yeşil verde, mavi albastru, mor mov, turuncu portocaliu'dur.",
+     "l": 1
+    },
+    {
+     "q": "'Mi-e foame.' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Uykum var.",
+      "Acıktım.",
+      "Susadım.",
+      "Canım sıkılıyor.",
+      "Üşüyorum."
+     ],
+     "a": 1,
+     "e": "foame açlık demektir; Mi-e foame 'açım, acıktım' anlamındadır. Susadım Mi-e sete, üşüyorum Mi-e frig, uykum var Mi-e somn ile söylenir.",
+     "l": 2
+    },
+    {
+     "q": "'cald' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "dulce",
+      "umed",
+      "ușor",
+      "rece",
+      "curat"
+     ],
+     "a": 3,
+     "e": "cald sıcak, zıddı rece soğuktur. umed nemli, curat temiz, ușor kolay/hafif, dulce tatlı demektir.",
+     "l": 1
+    },
+    {
+     "q": "Bunicul meu este foarte ----, are nouăzeci de ani.",
+     "o": [
+      "bătrân",
+      "nou",
+      "vechi",
+      "tânăr",
+      "mic"
+     ],
+     "a": 0,
+     "e": "İnsanlar için 'yaşlı' bătrân'dır. vechi eski (eşya, bina) anlamındadır ve insan için kullanılmaz; nou yeni, tânăr genç, mic küçük demektir. Doksan yaşındaki biri için tânăr anlamca çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Am ---- să iau umbrela și m-am udat. (Şemsiyeyi almayı unuttum.)",
+     "o": [
+      "uitat",
+      "încercat",
+      "terminat",
+      "învățat",
+      "început"
+     ],
+     "a": 0,
+     "e": "a uita unutmaktır: am uitat să... (…meyi unuttum). învățat öğrendi, încercat denedi, început başladı, terminat bitirdi anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "'a închide' (kapatmak) fiilinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "a ascunde",
+      "a încuia",
+      "a închiria",
+      "a se întoarce",
+      "a deschide"
+     ],
+     "a": 4,
+     "e": "a închide kapatmak, a deschide açmaktır. a închiria kiralamak, a încuia kilitlemek, a ascunde saklamak, a se întoarce geri dönmek demektir.",
+     "l": 2
+    },
+    {
+     "q": "Rumence 'fereastră' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "çatı",
+      "pencere",
+      "kapı",
+      "duvar",
+      "merdiven"
+     ],
+     "a": 1,
+     "e": "fereastră penceredir. Kapı ușă, duvar perete, çatı acoperiș, merdiven scară'dır.",
+     "l": 2
+    },
+    {
+     "q": "Reçeteyle ilaç almak için Rumencede nereye gidilir?",
+     "o": [
+      "brutărie",
+      "poștă",
+      "farmacie",
+      "librărie",
+      "gară"
+     ],
+     "a": 2,
+     "e": "farmacie eczanedir. brutărie fırın, poștă postane, gară tren garı, librărie kitapçıdır.",
+     "l": 2
+    },
+    {
+     "q": "Plouă afară, nu uita să-ți iei ----!",
+     "o": [
+      "umbrela",
+      "crema de soare",
+      "ochelarii de soare",
+      "costumul de baie",
+      "sandalele de plajă"
+     ],
+     "a": 0,
+     "e": "Yağmurlu havada alınacak şey şemsiyedir: umbrela. Diğerleri güneş gözlüğü, mayo, güneş kremi ve plaj sandaletidir; yağmurla ilgisi yoktur.",
+     "l": 2
+    },
+    {
+     "q": "'Este ora trei și jumătate.' cümlesinde belirtilen saat hangisidir?",
+     "o": [
+      "2.30",
+      "3.45",
+      "3.30",
+      "2.45",
+      "3.15"
+     ],
+     "a": 2,
+     "e": "Rumencede yarım saat 've yarım' biçiminde söylenir: trei și jumătate 3.30'dur. 3.15 trei și un sfert, 2.45 trei fără un sfert olurdu; Macarca ve Danca gibi bir sonraki saate göre söylenmez.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Rumence meslek – Türkçe karşılık eşleştirmelerinden hangisi yanlıştır?",
+     "o": [
+      "medic – doktor",
+      "șofer – pilot",
+      "vânzător – satıcı",
+      "bucătar – aşçı",
+      "avocat – avukat"
+     ],
+     "a": 1,
+     "e": "șofer şoför demektir; pilot Rumencede pilot'tur. Diğer eşleştirmeler doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "Rumence 'magazin' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "depo",
+      "mağaza",
+      "dergi",
+      "gazete",
+      "pazar yeri"
+     ],
+     "a": 1,
+     "e": "magazin mağaza, dükkân demektir. 'Dergi' anlamı için revistă kullanılır; bu yüzden magazin yalancı eştir. Gazete ziar, pazar yeri piață'dır.",
+     "l": 3
+    },
+    {
+     "q": "Rumence 'actual' kelimesi hangi anlamda kullanılır?",
+     "o": [
+      "güncel, şimdiki",
+      "gerçek, hakiki",
+      "eski, önceki",
+      "geçici, kısa süreli",
+      "sonraki, gelecek"
+     ],
+     "a": 0,
+     "e": "actual 'şu anki, güncel' demektir: președintele actual (şimdiki başkan). 'Gerçek' anlamı için real ya da adevărat kullanılır; bu yüzden İngilizce actual ile karıştırılmamalıdır.",
+     "l": 3
+    },
+    {
+     "q": "'La petrecere a venit toată lumea.' cümlesinde 'toată lumea' ifadesinin anlamı nedir?",
+     "o": [
+      "tüm aile",
+      "hiç kimse",
+      "yalnız komşular",
+      "herkes",
+      "birkaç kişi"
+     ],
+     "a": 3,
+     "e": "toată lumea (tüm dünya) gündelik dilde 'herkes' anlamında kullanılır; fiil tekildir: toată lumea a venit. Hiç kimse nimeni, birkaç kişi câțiva oameni olurdu.",
+     "l": 3
+    },
+    {
+     "q": "'niciodată' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "uneori",
+      "întotdeauna",
+      "rar",
+      "ieri",
+      "din când în când"
+     ],
+     "a": 1,
+     "e": "niciodată asla, întotdeauna her zaman demektir. rar nadiren, uneori bazen, ieri dün, din când în când ara sıra anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Rumence 'poimâine' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "dün",
+      "yarın",
+      "öbür gün",
+      "evvelsi gün",
+      "bu akşam"
+     ],
+     "a": 2,
+     "e": "mâine yarın, poimâine öbür gündür. Evvelsi gün alaltăieri, dün ieri, bu akşam diseară ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "Rumence 'greu' kelimesi hangi iki anlamı taşır?",
+     "o": [
+      "sıcak ve soğuk",
+      "uzun ve kısa",
+      "ağır ve zor",
+      "hafif ve kolay",
+      "geç ve erken"
+     ],
+     "a": 2,
+     "e": "greu hem 'ağır' (o valiză grea: ağır bir valiz) hem 'zor' (un examen greu: zor bir sınav) demektir. Karşıtı ușor da 'hafif' ve 'kolay' anlamlarını taşır.",
+     "l": 3
     }
    ]
   },
@@ -1544,6 +2272,370 @@
      "a": 4,
      "e": "așa că 'bu yüzden' yerine cümle başında pentru că 'çünkü, -dığı için' kullanılarak aynı sebep-sonuç ilişkisi kurulabilir. Çeldiriciler ilişkiyi karşıtlığa çevirip aracı değiştirir, sebebi (devreme 'erken') değiştirir, sebep-sonuç yönünü tersine çevirir ya da aracı otobüs yapar.",
      "l": 1
+    },
+    {
+     "q": "\"Her sabah kahve içerim.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Beau cafea în fiecare dimineață.",
+      "Beau cafea în fiecare seară după cină.",
+      "Am băut cafea azi-dimineață pe terasă.",
+      "Beau ceai în fiecare dimineață.",
+      "Bea cafea în fiecare dimineață."
+     ],
+     "a": 0,
+     "e": "beau içerim (1. tekil), în fiecare dimineață her sabah demektir. ceai çay, 'am băut azi-dimineață' bu sabah içtim, 'bea' o içer, 'seară' akşam anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Kız kardeşim Yaş'ta tıp okuyor.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sora mea lucrează ca medic la Iași.",
+      "Fratele meu studiază medicina la Iași.",
+      "Sora mea vrea să studieze medicina la Cluj.",
+      "Sora mea a studiat medicina la Iași.",
+      "Sora mea studiază medicina la Iași."
+     ],
+     "a": 4,
+     "e": "sora mea kız kardeşim, studiază okuyor (şimdiki zaman), medicina tıp demektir. Diğerleri kişiyi (fratele), zamanı (a studiat), mesleği (medic) ya da kipi ve şehri değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu akşam ne yapıyorsun?\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Unde ești în seara asta?",
+      "Ce faci în seara asta?",
+      "Când vii în seara asta?",
+      "Ce faci mâine dimineață?",
+      "Ce ai făcut aseară?"
+     ],
+     "a": 1,
+     "e": "în seara asta bu akşam, ce faci ne yapıyorsun demektir. aseară dün akşam, mâine dimineață yarın sabah; 'Unde ești' nerede olduğunu, 'Când vii' ne zaman geleceğini sorar.",
+     "l": 1
+    },
+    {
+     "q": "\"Pencereyi açabilir misin?\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ai deschis fereastra?",
+      "Poți să deschizi ușa?",
+      "Poți să deschizi fereastra?",
+      "Poți să închizi fereastra?",
+      "Vrei să deschizi fereastra?"
+     ],
+     "a": 2,
+     "e": "poți (sen) -ebilirsin, să deschizi açmak (dilek kipi), fereastra pencere demektir. închizi kapatmak, 'ai deschis' açtın mı, ușa kapı, 'vrei' istiyor musun anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Otobüs on dakika önce gitti.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Trenul a plecat acum zece minute.",
+      "Autobuzul a întârziat zece minute azi.",
+      "Autobuzul a plecat acum zece minute.",
+      "Autobuzul pleacă în zece minute.",
+      "Autobuzul trece la fiecare zece minute."
+     ],
+     "a": 2,
+     "e": "'acum zece minute' on dakika önce, 'în zece minute' on dakika içinde/sonra demektir. a întârziat gecikti, trenul tren, 'la fiecare zece minute' her on dakikada bir anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hasta olduğum için işe gitmedim.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Am plecat devreme de la serviciu fiindcă eram bolnav.",
+      "Nu am mers la serviciu pentru că eram bolnav.",
+      "Nu voi merge mâine la serviciu pentru că sunt bolnav.",
+      "Am mers la serviciu, deși eram bolnav.",
+      "M-am îmbolnăvit pentru că am mers la serviciu."
+     ],
+     "a": 1,
+     "e": "pentru că çünkü, nu am mers gitmedim, eram bolnav hastaydım demektir. deși '-e rağmen' anlamı verir; üçüncü seçenek sebep-sonucu ters çevirir; diğerleri zamanı ya da eylemi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu ceket bana çok büyük.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Haina aceasta îmi este prea mare.",
+      "Haina aceasta este mai mare decât a mea.",
+      "Haina aceasta mi se potrivește perfect.",
+      "Haina aceasta îmi este prea mică.",
+      "Pantalonii aceștia îmi sunt prea mari."
+     ],
+     "a": 0,
+     "e": "prea mare fazla büyük, îmi bana demektir. mică küçük; 'mai mare decât' karşılaştırma; 'mi se potrivește' bana uyuyor; pantalonii pantolon anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ne et ne balık yerim.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mănânc ori carne, ori pește.",
+      "Mănânc pește, dar nu mănânc deloc carne.",
+      "Mănânc și carne, și pește.",
+      "Nu mănânc nici carne, nici pește.",
+      "Mănânc carne, dar nu mănânc pește."
+     ],
+     "a": 3,
+     "e": "'nu ... nici ..., nici ...' ne ... ne ... anlamı verir. 'și ..., și ...' hem ... hem, 'ori ..., ori ...' ya ... ya demektir; diğer iki seçenek yiyeceklerden birini olumlu bırakır.",
+     "l": 2
+    },
+    {
+     "q": "\"Anahtarlarımı bulamıyorum.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Nu-ți găsești cheile.",
+      "Și-a pierdut cheile ieri.",
+      "Mi-am găsit cheile.",
+      "Nu-mi găsesc cheile.",
+      "Nu-mi găsesc telefonul."
+     ],
+     "a": 3,
+     "e": "nu-mi găsesc (kendi) ... bulamıyorum, cheile anahtarlar demektir. 'mi-am găsit' buldum, 'nu-ți găsești' bulamıyorsun, telefonul telefon, 'și-a pierdut' kaybetti anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Kitap okumayı severim.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Îmi place să scriu.",
+      "Aș vrea să cumpăr o carte nouă.",
+      "Îmi place să citesc.",
+      "Citesc o carte acum.",
+      "Nu-mi place să citesc."
+     ],
+     "a": 2,
+     "e": "îmi place + să + dilek kipi 'yapmayı severim' demektir. Diğer seçenekler olumsuzluk, şu anki eylem, başka fiil (scriu: yazarım) ya da istek (aș vrea să cumpăr: almak isterim) içerir.",
+     "l": 1
+    },
+    {
+     "q": "\"Film saat kaçta başlıyor?\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Când s-a terminat filmul?",
+      "Unde începe filmul?",
+      "Cât este ceasul acum?",
+      "La ce oră începe filmul?",
+      "Până la ce oră durează filmul?"
+     ],
+     "a": 3,
+     "e": "'La ce oră' saat kaçta, începe başlıyor demektir. 'Până la ce oră durează' saat kaça kadar sürer, 'Cât este ceasul' saat kaç, 's-a terminat' bitti, 'Unde' nerede anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu yaz ailemle denize gideceğiz.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Vara trecută am mers la mare cu familia.",
+      "Vara aceasta nu vom merge la mare cu familia.",
+      "Vara aceasta vom merge la munte cu familia.",
+      "Vara aceasta familia mea va merge la mare.",
+      "Vara aceasta vom merge la mare cu familia."
+     ],
+     "a": 4,
+     "e": "vara aceasta bu yaz, vom merge gideceğiz, la mare denize demektir. Diğer seçenekler zamanı (vara trecută), özneyi (konuşan dışarıda kalır), yeri (munte: dağ) ya da olumluluğu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Kardeşim benden iki yaş küçük.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Eu sunt cu doi ani mai mic decât fratele meu.",
+      "Fratele meu este cel mai mic din familie.",
+      "Fratele meu este cu doi ani mai mic decât mine.",
+      "Fratele meu are doi ani.",
+      "Fratele meu este cu doi ani mai mare decât mine."
+     ],
+     "a": 2,
+     "e": "Fark 'cu doi ani' ile, karşılaştırma 'mai mic decât mine' (benden küçük) ile verilir. 'mai mare' büyük, 'are doi ani' iki yaşında demektir; dördüncü seçenek yönü ters çevirir, sonuncusu üstünlük derecesi kullanır.",
+     "l": 2
+    },
+    {
+     "q": "\"Lütfen daha yavaş konuşun.\" cümlesinin Rumence karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Vorbiți prea rar și nu vă înțeleg.",
+      "Vă rog să vorbiți mai repede.",
+      "Vă rog să vorbiți mai rar.",
+      "Vă rog să nu vorbiți deloc.",
+      "Vă rog să vorbiți mai tare."
+     ],
+     "a": 2,
+     "e": "Konuşma hızı için 'mai rar' (daha yavaş, aralıklı) kullanılır: vorbiți mai rar. 'mai repede' daha hızlı, 'mai tare' daha yüksek sesle demektir; diğer seçenekler ricayı yasağa ya da şikâyete çevirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Locuiesc în București de doi ani.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "İki yıldır Bükreş'te çalışıyorum.",
+      "Bükreş'te iki ay yaşadım.",
+      "İki yıl sonra Bükreş'e taşınacağım.",
+      "İki yıl önce Bükreş'te yaşıyordum.",
+      "İki yıldır Bükreş'te yaşıyorum."
+     ],
+     "a": 4,
+     "e": "'de doi ani' + şimdiki zaman, şimdiye kadar süren durumu anlatır: iki yıldır. 'acum doi ani' iki yıl önce, 'peste doi ani' iki yıl sonra olurdu; luni ay, a lucra çalışmak demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Din păcate, nu pot veni la nunta ta.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Maalesef düğününe gelemiyorum.",
+      "Maalesef düğününe gelemedim.",
+      "Maalesef düğünüme gelemiyorsun.",
+      "Neyse ki düğününe gelebiliyorum.",
+      "Maalesef düğününe gelmek istemiyorum."
+     ],
+     "a": 0,
+     "e": "din păcate maalesef, nu pot veni gelemiyorum, nunta ta senin düğünün demektir. Diğerleri olumluluğu, kipi (istememek), zamanı ya da kişiyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Mihai întârzie mereu la ore.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mihai derslere hep geç kalır.",
+      "Mihai derslere hiç geç kalmaz.",
+      "Mihai bugün derse geç kaldı.",
+      "Mihai dersleri hep erken bitirir.",
+      "Mihai derslere hep erken gelir."
+     ],
+     "a": 0,
+     "e": "a întârzia geç kalmak, mereu her zaman, la ore derslere demektir. niciodată hiç, azi bugün, devreme erken anlamı verirdi.",
+     "l": 1
+    },
+    {
+     "q": "\"Nu am mai fost niciodată la Sibiu.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sibiu'da hiç oturmadım ama sık giderim.",
+      "Sibiu'ya bir daha asla gitmeyeceğim.",
+      "Sibiu'ya sık sık giderim.",
+      "Geçen yıl Sibiu'ya gittim.",
+      "Daha önce hiç Sibiu'ya gitmedim."
+     ],
+     "a": 4,
+     "e": "'nu am mai fost niciodată' daha önce hiç bulunmadım demektir; geçmiş deneyimi olumsuzlar. 'nu voi mai merge' bir daha gitmeyeceğim, 'des' sık sık anlamı verirdi.",
+     "l": 2
+    },
+    {
+     "q": "\"Cartea aceasta am împrumutat-o de la bibliotecă.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu kitabı kütüphaneden ödünç aldım.",
+      "Bu kitabı kütüphaneden ödünç alacağım.",
+      "Bu kitabı kütüphaneye iade ettim.",
+      "Bu kitabı kitapçıdan satın aldım.",
+      "O kitabı kütüphaneye bağışladım."
+     ],
+     "a": 0,
+     "e": "a împrumuta de la ... -den ödünç almaktır; 'am împrumutat-o' (onu) ödünç aldım demektir. 'am returnat' iade ettim, librărie kitapçı, 'voi împrumuta' ödünç alacağım anlamı verirdi.",
+     "l": 2
+    },
+    {
+     "q": "\"Dacă va fi frumos afară, vom face o plimbare.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dışarısı güzel olsaydı yürüyüşe çıkardık.",
+      "Dışarısı güzel olursa yürüyüşe çıkacağız.",
+      "Dışarısı kötü olursa yürüyüşe çıkacağız.",
+      "Dışarısı güzel olduğu için yürüyüşe çıktık.",
+      "Dışarısı güzel olsa da yürüyüşe çıkmayacağız."
+     ],
+     "a": 1,
+     "e": "dacă + bildirme kipi (va fi) gerçek bir şarttır: olursa. 'dacă ar fi' varsayım (olsaydı), 'pentru că' sebep, 'chiar dacă' '-se de' anlamı verirdi; son seçenek havayı ters çevirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Pe cine aștepți?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kiminle buluşuyorsun?",
+      "Kime bakıyorsun?",
+      "Kimi bekliyorsun?",
+      "Kimi bekleyeceksin?",
+      "Kim seni bekliyor?"
+     ],
+     "a": 2,
+     "e": "'pe cine' kimi (nesne), aștepți (sen) bekliyorsun demektir. 'Cine te așteaptă' kim seni bekliyor, 'la cine te uiți' kime bakıyorsun, 'cu cine' kiminle olurdu; son seçenek zamanı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Nu uita să închizi ușa!\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kapıyı açmayı unutma!",
+      "Kapıyı kapatmayı unutma!",
+      "Kapıyı kapatma!",
+      "Pencereyi kapatmayı unutma!",
+      "Kapıyı kapatmayı unuttun."
+     ],
+     "a": 1,
+     "e": "nu uita unutma (olumsuz emir: nu + mastar), să închizi kapatmak, ușa kapı demektir. deschizi açmak, 'ai uitat' unuttun, fereastra pencere anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Mi se pare că ai dreptate.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Haklı olduğunu kesin biliyorum.",
+      "Haklı olduğunu sanmıyorum.",
+      "Haklı olduğumu düşünüyorum.",
+      "Bana öyle geliyor ki haklısın.",
+      "Bence haksızsın."
+     ],
+     "a": 3,
+     "e": "'mi se pare' bana öyle geliyor, 'ai dreptate' haklısın demektir. Diğerleri yargıyı tersine çevirir, kişiyi değiştirir (haklı olan ben), kesinlik bildirir (știu sigur) ya da olumsuzlar.",
+     "l": 3
+    },
+    {
+     "q": "\"Mama gătește mai bine decât mine.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ben annemden daha iyi yemek yaparım.",
+      "Annem en iyi yemeği yapar.",
+      "Annem benden daha çok yemek yer.",
+      "Annem benden daha iyi yemek yapar.",
+      "Annem benim kadar iyi yemek yapar."
+     ],
+     "a": 3,
+     "e": "a găti yemek pişirmek, mai bine decât mine benden daha iyi demektir. Karşılaştırmanın yönünü çeviren, eşitlik (la fel de bine ca) ya da üstünlük (cel mai bine) bildiren ve fiili (a mânca) değiştiren seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"Nu am timp, pentru că am mult de lucru.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Vaktim olmadığı için işim azaldı.",
+      "Vaktim yok çünkü çok işim var.",
+      "Çok işim olmasına rağmen vaktim var.",
+      "Vaktim var çünkü işim az.",
+      "Vaktin yok çünkü çok işin var."
+     ],
+     "a": 1,
+     "e": "nu am timp vaktim yok, pentru că çünkü, am mult de lucru çok işim var demektir. Diğerleri ilişkiyi (rağmen), sebep-sonucu, kişiyi ya da olumluluğu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"M-a întrebat unde locuiesc.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Nerede oturduğunu sordum.",
+      "Nerede oturduğunu bana anlattı.",
+      "Nerede oturduğumu söyledi.",
+      "Nerede oturacağımı sordu.",
+      "Nerede oturduğumu sordu."
+     ],
+     "a": 4,
+     "e": "m-a întrebat bana sordu (3. tekil), unde locuiesc nerede oturduğum (1. tekil) demektir. Soran ile oturanı değiştiren, fiili 'söylemek' yapan ya da zamanı geleceğe taşıyan seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"Este interzis accesul cu câini.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Köpeklerle girmek zorunludur.",
+      "Köpekle girmek yasaktır.",
+      "Köpek satın almak yasaktır.",
+      "Köpeklerin girişi ücretlidir.",
+      "Köpekle girmek serbesttir."
+     ],
+     "a": 1,
+     "e": "este interzis yasaktır, accesul giriş, cu câini köpeklerle demektir. Diğerleri izin (este permis), başka eylem (a cumpăra), ücret ya da zorunluluk (obligatoriu) bildirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Trebuie să plecăm acum, altfel pierdem trenul.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şimdi çıkmalıyız, yoksa treni kaçırırız.",
+      "Şimdi çıkarsak treni kaçırırız.",
+      "Şimdi çıkmamıza gerek yok, tren geç kalkıyor.",
+      "Şimdi çıkmalıydık, treni kaçırdık bile.",
+      "Treni kaçırdığımız için şimdi çıkıyoruz."
+     ],
+     "a": 0,
+     "e": "trebuie să zorunluluk (-meliyiz), altfel yoksa, pierdem trenul treni kaçırırız demektir. Diğerleri şartı ters çevirir, sebep kurar, zorunluluğu kaldırır ya da olayı geçmişe taşır.",
+     "l": 3
     }
    ]
   }

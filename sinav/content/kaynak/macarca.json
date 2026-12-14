@@ -475,6 +475,370 @@
      "a": 3,
      "e": "'-e kadar' sınırı -ig ekiyle verilir: nyolctól hatig 'sekizden altıya kadar'. hatra 'saat altıya (doğru/için)', hattól 'altıdan itibaren' anlamındadır; hatban ve hatnak bu yapıda anlamsızdır.",
      "l": 3
+    },
+    {
+     "q": "A könyv az asztal---- van. (Kitap masanın üstünde.)",
+     "o": [
+      "asztalról",
+      "asztalban",
+      "asztalon",
+      "asztalra",
+      "asztalnál"
+     ],
+     "a": 2,
+     "e": "'Üstünde' anlamı -on/-en/-ön ekiyle verilir; asztal kalın ünlülü olduğundan asztalon. -ban 'içinde', -ra 'üstüne' (yönelme), -ról 'üstünden', -nál 'yanında' anlamı taşır.",
+     "l": 1
+    },
+    {
+     "q": "Holnap reggel megyek az orvos----, mert fáj a fogam.",
+     "o": [
+      "orvosnál",
+      "orvoshoz",
+      "orvosba",
+      "orvostól",
+      "orvosként"
+     ],
+     "a": 1,
+     "e": "Bir kişinin yanına gitmek -hoz/-hez/-höz ile anlatılır: orvoshoz megyek (doktora gidiyorum). -nál 'yanında' (durum), -tól 'yanından' (uzaklaşma) bildirir; -ba kişi adlarıyla bu anlamda kullanılmaz, -ként ise 'doktor olarak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Tegnap este a nagymamám---- voltam, és együtt vacsoráztunk.",
+     "o": [
+      "nagymamámként",
+      "nagymamámhoz",
+      "nagymamámtól",
+      "nagymamámban",
+      "nagymamámnál"
+     ],
+     "a": 4,
+     "e": "'van' (olmak, bulunmak) fiiliyle birinin yanında bulunmak -nál/-nél ile anlatılır: a nagymamámnál voltam (ninemdeydim). -hoz yönelme, -tól uzaklaşma bildirir; -ban 'içinde', -ként 'olarak' anlamı taşır.",
+     "l": 2
+    },
+    {
+     "q": "Kérek egy pohár ----, nagyon szomjas vagyok.",
+     "o": [
+      "vízet",
+      "vizet",
+      "vizt",
+      "vizeket",
+      "víz"
+     ],
+     "a": 1,
+     "e": "víz (su) belirtme hâlinde kökteki uzun í kısalır: vizet. 'vízet' bu kök değişimini atlar; yalın 'víz' nesne olamaz; 'vizt' yanlış ektir; 'vizeket' çoğuldur ve 'egy pohár' (bir bardak) ile uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Macarca 'ló' (at) kelimesinin yalın çoğulu hangisidir?",
+     "o": [
+      "lovakat",
+      "lovok",
+      "lóak",
+      "lovak",
+      "lók"
+     ],
+     "a": 3,
+     "e": "ló, çekimde -v- gövdesini kullanan düzensiz isimlerdendir: ló → lovak, belirtme hâli lovat. 'lók' düzenli çoğul kuralını uygulamaya çalışan hatalı biçimdir; 'lovakat' yalın değil belirtme hâlidir; diğer biçimler ünlü uyumunu ya da gövdeyi bozar.",
+     "l": 3
+    },
+    {
+     "q": "Ez Anna ----. (Bu Anna'nın köpeği.)",
+     "o": [
+      "kutyájuk",
+      "kutyád",
+      "kutyám",
+      "kutyája",
+      "kutyánk"
+     ],
+     "a": 3,
+     "e": "Macarcada sahip yalın kalır, sahip olunana 3. tekil iyelik eki eklenir: Anna kutyája. kutyám benim, kutyád senin, kutyánk bizim, kutyájuk onların köpeği demektir.",
+     "l": 1
+    },
+    {
+     "q": "Nekem két ---- van: egy bátyám és egy húgom.",
+     "o": [
+      "testvérünk",
+      "testvéreim",
+      "testvére",
+      "testvérek",
+      "testvérem"
+     ],
+     "a": 4,
+     "e": "Sayıdan sonra isim tekil kalır ve sahiplik eki yine eklenir: két testvérem van (iki kardeşim var). 'testvéreim' çoğul eki taşıdığı için sayıyla kullanılmaz; 'testvérünk' bizim, 'testvére' onun kardeşidir; 'testvérek' iyelik eki taşımaz.",
+     "l": 2
+    },
+    {
+     "q": "Az ablakból ---- egy szép madarat a fán.",
+     "o": [
+      "látom",
+      "látok",
+      "látod",
+      "látják",
+      "látni"
+     ],
+     "a": 1,
+     "e": "Nesne belirsizdir (egy madarat), bu yüzden belirsiz çekim gerekir: látok (görüyorum). 'látom' belirli nesneyle kullanılır (látom a madarat); 'látod' sen, 'látják' onlar biçimidir; 'látni' mastardır.",
+     "l": 2
+    },
+    {
+     "q": "Mi holnap este moziba ----.",
+     "o": [
+      "megyünk",
+      "mentek",
+      "mennek",
+      "elmennek",
+      "megyek"
+     ],
+     "a": 0,
+     "e": "Özne 'mi' (biz) olduğundan 1. çoğul gerekir: megyünk. megyek ben, mennek ve elmennek onlar biçimidir; 'mentek' ise 'gidiyorsunuz' ya da 'gittiler' anlamı taşır.",
+     "l": 1
+    },
+    {
+     "q": "A gyerekek most a kertben ----.",
+     "o": [
+      "volt",
+      "vagytok",
+      "vannak",
+      "van",
+      "vagyunk"
+     ],
+     "a": 2,
+     "e": "Bulunma bildiren cümlede (bahçedeler) 'van' fiili kullanılır ve özne çoğul olduğundan 3. çoğul gerekir: vannak. 'van' tekil, vagyunk biz, vagytok siz biçimidir; 'volt' geçmiş zamandır ve 'most' (şimdi) ile uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Tegnap nagyon sokat ----, ezért ma fáradt vagyok. (Dün çok çalıştım.)",
+     "o": [
+      "dolgozott",
+      "dolgoztál",
+      "dolgozni fogok",
+      "dolgoztam",
+      "dolgozom"
+     ],
+     "a": 3,
+     "e": "Geçmiş zaman -t-/-tt- ile kurulur; 1. tekil belirsiz çekimde -am eki gelir: dolgoztam. 'dolgozom' şimdiki, 'dolgozni fogok' gelecek zamandır; 'dolgoztál' sen, 'dolgozott' o biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "---- éves vagy? – Huszonöt.",
+     "o": [
+      "Hol",
+      "Mennyi",
+      "Milyen",
+      "Mikor",
+      "Hány"
+     ],
+     "a": 4,
+     "e": "Yaş sorulurken 'Hány éves vagy?' (Kaç yaşındasın?) kalıbı kullanılır; sayılabilen şeyler 'hány' ile sorulur. 'Mennyi' miktar, 'Milyen' nitelik sorar; 'Hol' nerede, 'Mikor' ne zaman demektir.",
+     "l": 1
+    },
+    {
+     "q": "Ez a bor ----, mint az, amit tegnap ittunk.",
+     "o": [
+      "jól",
+      "legjobb",
+      "jobb",
+      "jobban",
+      "jóbb"
+     ],
+     "a": 2,
+     "e": "jó (iyi) sıfatının karşılaştırma derecesi düzensizdir: jobb. 'jóbb' yanlış yazımdır; 'legjobb' üstünlük derecesidir ve 'mint' ile kullanılmaz; 'jól' ve 'jobban' zarftır, 'van' ile yüklem olan sıfatın yerini tutmaz.",
+     "l": 2
+    },
+    {
+     "q": "Péter nagyon ---- beszél magyarul, pedig csak egy éve tanulja.",
+     "o": [
+      "jó",
+      "jobb",
+      "jól",
+      "jóval",
+      "jók"
+     ],
+     "a": 2,
+     "e": "Fiili (beszél) niteleyen zarf gerekir: jól beszél (iyi konuşur). 'jó' sıfattır; 'jobb' karşılaştırma derecesidir; 'jóval' 'çok daha' anlamında karşılaştırmayı güçlendirir; 'jók' çoğul sıfattır.",
+     "l": 1
+    },
+    {
+     "q": "Péter, ---- be az ajtót, kérlek!",
+     "o": [
+      "csukta",
+      "csukd",
+      "csuk",
+      "csukom",
+      "csukni"
+     ],
+     "a": 1,
+     "e": "Belirli nesneye (az ajtót) yönelik 2. tekil emir belirli çekimle kurulur: csukd be. 'csuk' çekimsiz köktür; 'csukom' 'kapatıyorum', 'csukta' 'kapattı' demektir; 'csukni' mastardır.",
+     "l": 2
+    },
+    {
+     "q": "A ház ---- van egy kis kert. (Evin arkasında küçük bir bahçe var.)",
+     "o": [
+      "mögött",
+      "mögöttünk",
+      "mögül",
+      "felé",
+      "mögé"
+     ],
+     "a": 0,
+     "e": "Durum bildiren (nerede?) 'arkasında' anlamı mögött ile verilir. mögé 'arkasına' (yönelme), mögül 'arkasından' (uzaklaşma) bildirir; mögöttünk 'arkamızda', felé 'doğru' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Holnap ---- megyek a strandra. (Yarın seninle plaja gidiyorum.)",
+     "o": [
+      "neked",
+      "tőled",
+      "melletted",
+      "nálad",
+      "veled"
+     ],
+     "a": 4,
+     "e": "-val/-vel 'ile' eki zamirlerle kişi ekli biçim alır: velem, veled, vele... 'Seninle' veled'dir. nálad sende, neked sana, tőled senden, melletted senin yanında demektir.",
+     "l": 2
+    },
+    {
+     "q": "Ezt a virágot ---- hoztam, boldog születésnapot! (Bu çiçeği sana getirdim.)",
+     "o": [
+      "nálatok",
+      "neked",
+      "nálad",
+      "veled",
+      "tőled"
+     ],
+     "a": 1,
+     "e": "Birine bir şey verildiğinde alıcı -nak/-nek ile belirtilir; zamirle 'sana' neked olur. veled seninle, nálad sende, tőled senden, nálatok sizde anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Ma este moziba akarok ----.",
+     "o": [
+      "menjek",
+      "megyek",
+      "ment",
+      "menni",
+      "mennék"
+     ],
+     "a": 3,
+     "e": "akar (istemek) fiilinden sonra mastar (-ni) gelir: menni akarok / akarok menni. 'megyek' çekimli fiildir, 'menjek' istek kipi, 'ment' geçmiş zaman, 'mennék' şart kipidir.",
+     "l": 2
+    },
+    {
+     "q": "Azt szeretném, hogy holnap ---- hozzánk. (Yarın bize gelmeni istiyorum.)",
+     "o": [
+      "jön",
+      "jöttél",
+      "gyere",
+      "jönni",
+      "jössz"
+     ],
+     "a": 2,
+     "e": "İstek bildiren 'azt szeretném, hogy...' yapısından sonra fiil istek-emir kipine girer: gyere (jön fiilinin 2. tekil emir biçimi). 'jössz' bildirme kipi, 'jöttél' geçmiş zaman, 'jönni' mastar, 'jön' 3. tekil biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Hol ---- most? Még mindig Szegeden?",
+     "o": [
+      "laktok",
+      "lakik",
+      "lakni",
+      "laksz",
+      "lakom"
+     ],
+     "a": 3,
+     "e": "lakik -ik'li bir fiildir; 2. tekilde laksz olur. 'lakik' 3. tekil, 'lakom' 1. tekil, 'laktok' 2. çoğul biçimidir; 'lakni' mastardır.",
+     "l": 3
+    },
+    {
+     "q": "Télen a tó vize jég---- változott.",
+     "o": [
+      "jéggé",
+      "jégen",
+      "jégbe",
+      "jégnek",
+      "jéggel"
+     ],
+     "a": 0,
+     "e": "Bir şeye dönüşmek -vá/-vé (dönüşme) ekiyle anlatılır; ünsüzle biten kelimede ek ünsüzü ikiler: jég + vé → jéggé. 'jéggel' -val/-vel 'ile' ekidir; 'jégbe' içine, 'jégen' üstünde, 'jégnek' -e/için demektir.",
+     "l": 3
+    },
+    {
+     "q": "Mindig ---- rajzolok, mert tollal nem tudok szépen.",
+     "o": [
+      "ceruzaval",
+      "ceruzát",
+      "ceruzával",
+      "ceruzaként",
+      "ceruzánál"
+     ],
+     "a": 2,
+     "e": "Araç -val/-vel ekiyle verilir; -a ile biten kelimede bu ünlü uzar: ceruza → ceruzával. 'ceruzaval' bu uzamayı atlar; 'ceruzánál' yanında, 'ceruzát' nesne, 'ceruzaként' kalem olarak demektir.",
+     "l": 3
+    },
+    {
+     "q": "---- egyetem, ahol tanulok, nagyon régi.",
+     "o": [
+      "Annak",
+      "Az",
+      "A",
+      "Abban",
+      "Azt"
+     ],
+     "a": 1,
+     "e": "Belirli tanımlık ünsüzden önce 'a', ünlüden önce 'az' olur: az egyetem. 'Azt', 'Annak', 'Abban' işaret zamirinin hâl ekli biçimleridir ve öznenin önünde tanımlık yerine kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "---- vársz itt ilyen sokáig? – A barátomat.",
+     "o": [
+      "Kit",
+      "Kitől",
+      "Kivel",
+      "Ki",
+      "Kinek"
+     ],
+     "a": 0,
+     "e": "Cevap belirtme hâlinde (a barátomat) olduğundan soru da belirtme hâlindedir: Kit vársz? (Kimi bekliyorsun?). Ki özne, Kinek kime, Kivel kiminle, Kitől kimden sorusudur.",
+     "l": 3
+    },
+    {
+     "q": "Nem tudom, hogy Anna holnap ----. (Anna'nın yarın gelip gelmeyeceğini bilmiyorum.)",
+     "o": [
+      "jött-e",
+      "jönni",
+      "jöjjön",
+      "jönne",
+      "jön-e"
+     ],
+     "a": 4,
+     "e": "Dolaylı evet-hayır sorusu fiile eklenen -e soru ekiyle kurulur: jön-e (gelip gelmeyeceğini). 'jött-e' geçmiş zamanlıdır ve 'holnap' ile uymaz; 'jönne' şart, 'jöjjön' istek kipidir; 'jönni' mastardır.",
+     "l": 3
+    },
+    {
+     "q": "Ma este hozzám jönnek a ----. (Bu akşam arkadaşlarım bana geliyor.)",
+     "o": [
+      "barátaim",
+      "barátom",
+      "barátjaim",
+      "barátaink",
+      "barátaid"
+     ],
+     "a": 0,
+     "e": "Birden çok sahip olunan için iyelik ekinden önce -i- çoğul işareti gelir: barátaim (arkadaşlarım). 'barátom' tekildir; 'barátaid' senin, 'barátaink' bizim arkadaşlarımızdır; 'barátjaim' yanlış biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Sajnos nem ---- úszni, de szeretnék megtanulni.",
+     "o": [
+      "tudok",
+      "tudom",
+      "tudni",
+      "tudsz",
+      "tudhatok"
+     ],
+     "a": 0,
+     "e": "Mastarla birlikte 'yapabilmek' anlamındaki tud belirsiz çekimle kullanılır: nem tudok úszni (yüzemiyorum). 'tudom' belirli nesneli çekimdir; 'tudhatok' olasılık eki taşır (bilebilirim), 'tudsz' 2. tekildir; 'tudni' mastardır.",
+     "l": 3
     }
    ]
   },
@@ -949,6 +1313,370 @@
      "a": 3,
      "e": "Teşekküre karşılık 'rica ederim' Szívesen'dir. Viszontlátásra hoşça kalın, Jó étvágyat afiyet olsun, Elnézést affedersiniz, Egészségedre şerefe/çok yaşa anlamındadır.",
      "l": 2
+    },
+    {
+     "q": "Macarca 'fél három' saati Türkçede hangisidir?",
+     "o": [
+      "2.15",
+      "3.30",
+      "2.45",
+      "3.15",
+      "2.30"
+     ],
+     "a": 4,
+     "e": "Macarcada yarım saatler bir sonraki saate göre söylenir: fél három 'üçe yarım', yani 2.30'dur. 3.30 fél négy, 2.15 negyed három, 2.45 háromnegyed három olurdu.",
+     "l": 2
+    },
+    {
+     "q": "Macarca 'holnapután' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "evvelsi gün",
+      "bu sabah",
+      "öbür gün",
+      "geçen hafta",
+      "yarın"
+     ],
+     "a": 2,
+     "e": "holnap yarın, holnapután (yarından sonra) öbür gündür. Evvelsi gün tegnapelőtt, bu sabah ma reggel, geçen hafta a múlt héten ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Macarca 'nagymama' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "büyükanne",
+      "büyükbaba",
+      "kayınvalide",
+      "teyze",
+      "torun"
+     ],
+     "a": 0,
+     "e": "nagy (büyük) + mama = büyükanne. Büyükbaba nagypapa, teyze/hala nagynéni, kayınvalide anyós, torun unoka'dır.",
+     "l": 1
+    },
+    {
+     "q": "Macarca 'unokatestvér' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "kuzen",
+      "torun",
+      "kardeş",
+      "enişte",
+      "yeğen"
+     ],
+     "a": 0,
+     "e": "unokatestvér kuzendir. testvér tek başına kardeş, unoka torun, unokaöcs ve unokahúg yeğen anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Yemeğe başlayan birine Macarca ne denir?",
+     "o": [
+      "Viszontlátásra!",
+      "Szívesen!",
+      "Jó étvágyat!",
+      "Jó éjszakát!",
+      "Egészségedre!"
+     ],
+     "a": 2,
+     "e": "Jó étvágyat (iyi iştahlar) 'afiyet olsun' demektir. Egészségedre sağlığına (kadeh kaldırırken), Jó éjszakát iyi geceler, Szívesen rica ederim, Viszontlátásra hoşça kalın anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Kadeh kaldırırken söylenen 'Egészségedre!' kalıbının sözcük anlamı nedir?",
+     "o": [
+      "Hoş geldin!",
+      "Başarılar!",
+      "İyi yolculuklar!",
+      "Afiyet olsun!",
+      "Sağlığına!"
+     ],
+     "a": 4,
+     "e": "egészség sağlık demektir; Egészségedre! 'sağlığına' anlamında kadeh kaldırırken ve hapşıran birine söylenir. Afiyet olsun Jó étvágyat, hoş geldin Isten hozott, iyi yolculuklar Jó utat ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir dükkândan çıkarken söylenen resmî 'Viszontlátásra!' kalıbının anlamı nedir?",
+     "o": [
+      "Teşekkürler, rica ederim!",
+      "Hoşça kalın, görüşmek üzere!",
+      "Lütfen, buyurun içeri!",
+      "Günaydın, hoş geldiniz!",
+      "Özür dilerim, kusura bakmayın!"
+     ],
+     "a": 1,
+     "e": "Viszontlátásra (yeniden görüşmek üzere) resmî bir veda kalıbıdır. Samimi ortamda Szia! ya da Viszlát! denir. Günaydın Jó reggelt, özür Elnézést, rica ederim Szívesen'dir.",
+     "l": 2
+    },
+    {
+     "q": "Macarca 'vacsora' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "akşam yemeği",
+      "ara öğün",
+      "tatlı",
+      "kahvaltı",
+      "öğle yemeği"
+     ],
+     "a": 0,
+     "e": "Macarca öğün adları: reggeli kahvaltı, ebéd öğle yemeği, vacsora akşam yemeği. Tatlı desszert ya da édesség'dir.",
+     "l": 1
+    },
+    {
+     "q": "'Ekmek' kelimesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "tej",
+      "vaj",
+      "sajt",
+      "kenyér",
+      "hús"
+     ],
+     "a": 3,
+     "e": "kenyér ekmektir. sajt peynir, vaj tereyağı, tej süt, hús et demektir.",
+     "l": 1
+    },
+    {
+     "q": "Macarca 'zöld' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "kahverengi",
+      "sarı",
+      "yeşil",
+      "mavi",
+      "kırmızı"
+     ],
+     "a": 2,
+     "e": "zöld yeşildir. Mavi kék, sarı sárga, kırmızı piros, kahverengi barna'dır.",
+     "l": 1
+    },
+    {
+     "q": "Macarca 'csütörtök' hangi gündür?",
+     "o": [
+      "salı",
+      "perşembe",
+      "cumartesi",
+      "çarşamba",
+      "cuma"
+     ],
+     "a": 1,
+     "e": "Macarca gün adları: hétfő pazartesi, kedd salı, szerda çarşamba, csütörtök perşembe, péntek cuma, szombat cumartesi, vasárnap pazar.",
+     "l": 1
+    },
+    {
+     "q": "Macarca 'ősz' kelimesi hangi mevsimi anlatır?",
+     "o": [
+      "kış",
+      "ilkbahar",
+      "yağmur mevsimi",
+      "sonbahar",
+      "yaz"
+     ],
+     "a": 3,
+     "e": "Macarca mevsimler: tavasz ilkbahar, nyár yaz, ősz sonbahar, tél kış. Ősszel 'sonbaharda' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Nem ettem semmit reggel óta, nagyon ---- vagyok.",
+     "o": [
+      "éhes",
+      "szomjas",
+      "álmos",
+      "beteg",
+      "fáradt"
+     ],
+     "a": 0,
+     "e": "Sabahtan beri yememiş biri açtır: éhes. szomjas susamış, fáradt yorgun, álmos uykulu, beteg hasta demektir.",
+     "l": 1
+    },
+    {
+     "q": "'nagy' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "magas",
+      "rövid",
+      "hosszú",
+      "kicsi",
+      "öreg"
+     ],
+     "a": 3,
+     "e": "nagy büyük, zıddı kicsi (kis) küçüktür. magas yüksek/uzun boylu, hosszú uzun, öreg yaşlı, rövid kısa demektir.",
+     "l": 1
+    },
+    {
+     "q": "A nagyapám már nagyon ----, kilencvenkét éves.",
+     "o": [
+      "fiatal",
+      "öreg",
+      "friss",
+      "régi",
+      "új"
+     ],
+     "a": 1,
+     "e": "Kişiler için 'yaşlı' öreg'dir. régi eski (eşya, zaman) anlamındadır ve insan için kullanılmaz; új yeni, fiatal genç, friss taze demektir. Doksan iki yaşındaki biri için 'fiatal' anlamca çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Az anyám matematikát ---- egy gimnáziumban, ő tanár.",
+     "o": [
+      "kérdez",
+      "felejt",
+      "tanul",
+      "olvas",
+      "tanít"
+     ],
+     "a": 4,
+     "e": "tanít öğretmek, tanul öğrenmektir; cümlede kişinin öğretmen olduğu söylendiğinden 'tanít' gerekir. kérdez sormak, olvas okumak, felejt unutmak demektir.",
+     "l": 2
+    },
+    {
+     "q": "'Ayakkabı' kelimesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "ing",
+      "kalap",
+      "cipő",
+      "kabát",
+      "nadrág"
+     ],
+     "a": 2,
+     "e": "cipő ayakkabıdır. kabát palto, ing gömlek, nadrág pantolon, kalap şapka demektir.",
+     "l": 1
+    },
+    {
+     "q": "Sokakta bir yabancıya yol sormadan önce dikkatini çekmek için ne dersiniz?",
+     "o": [
+      "Egészségedre!",
+      "Jó étvágyat!",
+      "Szívesen!",
+      "Gratulálok!",
+      "Elnézést!"
+     ],
+     "a": 4,
+     "e": "Elnézést (affedersiniz) hem dikkat çekmek hem de özür dilemek için kullanılır. Gratulálok tebrik ederim, Szívesen rica ederim demektir; diğer ikisi kadeh ve yemek kalıplarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Birinin doğum gününü kutlarken hangi kalıp kullanılır?",
+     "o": [
+      "Jó utat!",
+      "Jobbulást!",
+      "Kellemes ünnepeket!",
+      "Boldog születésnapot!",
+      "Boldog új évet!"
+     ],
+     "a": 3,
+     "e": "születésnap doğum günüdür: Boldog születésnapot! Boldog új évet mutlu yıllar (yılbaşı), Kellemes ünnepeket iyi bayramlar, Jó utat iyi yolculuklar, Jobbulást geçmiş olsun demektir.",
+     "l": 2
+    },
+    {
+     "q": "'Forduljon jobbra a második saroknál!' cümlesindeki yön tarifi nedir?",
+     "o": [
+      "İkinci köşeden sola dönün.",
+      "İkinci köşeden sağa dönün.",
+      "İkinci köşeye kadar düz gidin.",
+      "İkinci köşede durun ve bekleyin.",
+      "Birinci köşeden sağa dönün."
+     ],
+     "a": 1,
+     "e": "fordul dönmek, jobbra sağa, második ikinci, saroknál köşede demektir. Sola balra, düz egyenesen, birinci első olurdu.",
+     "l": 2
+    },
+    {
+     "q": "Macarca 'nehéz' kelimesi hangi iki anlamı taşır?",
+     "o": [
+      "uzun ve kısa",
+      "ağır ve zor",
+      "hafif ve kolay",
+      "geç ve erken",
+      "sıcak ve soğuk"
+     ],
+     "a": 1,
+     "e": "nehéz hem 'ağır' (nehéz táska: ağır çanta) hem 'zor' (nehéz feladat: zor görev) demektir. Karşıtı könnyű de 'hafif' ve 'kolay' anlamlarını birlikte taşır.",
+     "l": 3
+    },
+    {
+     "q": "'mindig' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "gyakran",
+      "sokszor",
+      "soha",
+      "mindenhol",
+      "néha"
+     ],
+     "a": 2,
+     "e": "mindig her zaman, soha asla demektir. gyakran ve sokszor sık sık, néha bazen, mindenhol her yerde anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Macarca 'fogorvos' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "hemşire",
+      "diş hekimi",
+      "göz doktoru",
+      "veteriner",
+      "eczacı"
+     ],
+     "a": 1,
+     "e": "fog (diş) + orvos (doktor) = diş hekimi. Göz doktoru szemorvos, eczacı gyógyszerész, hemşire ápoló, veteriner állatorvos'tur.",
+     "l": 3
+    },
+    {
+     "q": "Szombaton reggel a ---- vettünk friss zöldséget és gyümölcsöt.",
+     "o": [
+      "könyvtárban",
+      "bankban",
+      "rendőrségen",
+      "piacon",
+      "postán"
+     ],
+     "a": 3,
+     "e": "Taze sebze-meyve alınan yer pazardır: piac → a piacon (pazarda). posta postane, bank banka, könyvtár kütüphane, rendőrség polis teşkilatıdır.",
+     "l": 3
+    },
+    {
+     "q": "Egy háromszobás ---- bérelünk a belvárosban.",
+     "o": [
+      "lakást",
+      "települést",
+      "lakosságot",
+      "lakót",
+      "környéket"
+     ],
+     "a": 0,
+     "e": "lakás daire, konut demektir; kiralanan şey belirtme hâlinde gelir: lakást bérelünk. lakosság nüfus, lakó sakin (oturan kişi), település yerleşim yeri, környék çevre/semttir.",
+     "l": 3
+    },
+    {
+     "q": "Reçeteli ilacı almak için Macarcada nereye gidilir?",
+     "o": [
+      "gyógyszertár",
+      "szálloda",
+      "pékség",
+      "fodrászat",
+      "pályaudvar"
+     ],
+     "a": 0,
+     "e": "gyógyszer (ilaç) + tár (depo) = eczane; patika da denir. pályaudvar tren garı, fodrászat kuaför, szálloda otel, pékség fırındır.",
+     "l": 3
+    },
+    {
+     "q": "Esik az eső, vigyél magaddal ----!",
+     "o": [
+      "szandált",
+      "napszemüveget",
+      "esernyőt",
+      "napkrémet",
+      "fürdőruhát"
+     ],
+     "a": 2,
+     "e": "Yağmur yağarken alınacak şey şemsiyedir: esernyő (eső: yağmur + ernyő: siper). napszemüveg güneş gözlüğü, fürdőruha mayo, napkrém güneş kremi, szandál sandalettir.",
+     "l": 3
+    },
+    {
+     "q": "'szép' kelimesinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "okos",
+      "erős",
+      "gazdag",
+      "kedves",
+      "csúnya"
+     ],
+     "a": 4,
+     "e": "szép güzel, zıddı csúnya çirkindir. kedves nazik/sevimli, okos akıllı, erős güçlü, gazdag zengin demektir.",
+     "l": 3
     }
    ]
   },
@@ -1544,6 +2272,370 @@
      "a": 1,
      "e": "ezért 'bu yüzden' yerine cümle başında mivel '-dığı için' kullanılarak aynı sebep-sonuç ilişkisi kurulabilir. Çeldiriciler ilişkiyi karşıtlığa çevirir ve aracı değiştirir, sebebi (korán 'erken') değiştirir, sebep-sonuç yönünü tersine çevirir ya da aracı otobüs yapar.",
      "l": 1
+    },
+    {
+     "q": "\"Her sabah kahve içerim.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ma reggel kávét ittam a teraszon.",
+      "Minden reggel kávét iszom.",
+      "Minden este kávét iszom.",
+      "Minden reggel teát iszom.",
+      "Minden reggel kávét iszik."
+     ],
+     "a": 1,
+     "e": "minden reggel her sabah, kávét kahveyi (belirsiz nesne), iszom içerim (1. tekil) demektir. Diğer seçenekler zamanı (este, ma reggel ittam), içeceği (teát) ya da kişiyi (iszik: o içer) değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Kız kardeşim Debrecen'de oturuyor.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "A nővérem Szegeden lakik.",
+      "A húgom Debrecenbe költözik.",
+      "A húgom Debrecenben lakik.",
+      "Az öcsém Debrecenben lakik.",
+      "A húgom régen Debrecenben lakott."
+     ],
+     "a": 2,
+     "e": "húg (küçük kız kardeş) + -om; Debrecenben 'Debrecen'de', lakik 'oturuyor'. öcs erkek kardeştir; Debrecenbe költözik taşınıyor, lakott geçmiş zamandır; son seçenek şehri değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Bu akşam ne yapıyorsun?\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mit csinálsz holnap reggel?",
+      "Mit csináltál tegnap este?",
+      "Hol vagy ma este?",
+      "Mit csináltok ma este?",
+      "Mit csinálsz ma este?"
+     ],
+     "a": 4,
+     "e": "ma este bu akşam, csinálsz (sen) yapıyorsun demektir. tegnap este dün akşam, holnap reggel yarın sabah; 'Hol vagy' nerede olduğunu sorar; 'csináltok' 2. çoğul (siz) biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "\"Pencereyi açabilir misin?\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ki tudod nyitni az ajtót?",
+      "Kinyitottad már az ablakot?",
+      "Ki akarod nyitni az ablakot?",
+      "Ki tudod nyitni az ablakot?",
+      "Be tudod csukni az ablakot?"
+     ],
+     "a": 3,
+     "e": "kinyit açmak (önek ki-), tudod belirli nesneyle 'yapabilir misin'dir. becsuk kapatmak, kinyitottad açtın mı, ajtó kapı, akarod istiyor musun demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Macarca öğrenmek zor ama ilginç.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Magyarul tanulni könnyű és érdekes.",
+      "Magyarul tanulni nem nehéz, de nagyon unalmas.",
+      "Németül tanulni nehéz, de érdekes.",
+      "Magyarul tanulni nehéz, de érdekes.",
+      "Magyarul tanulni nehéz, ezért unalmas."
+     ],
+     "a": 3,
+     "e": "nehéz zor, de ama, érdekes ilginç demektir. könnyű kolay, ezért bu yüzden, unalmas sıkıcı, németül Almanca anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"Otobüs on dakika önce gitti.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "A busz tízpercenként jár.",
+      "A busz tíz percet késett ma reggel.",
+      "A busz tíz perce elment.",
+      "A vonat tíz perce elment.",
+      "A busz tíz perc múlva indul."
+     ],
+     "a": 2,
+     "e": "'tíz perce' on dakika önce, 'tíz perc múlva' on dakika sonra demektir. késett gecikti, vonat tren, tízpercenként her on dakikada bir anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Hasta olduğum için işe gitmedim.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Elmentem dolgozni, bár beteg voltam.",
+      "Beteg lettem, mert dolgozni mentem.",
+      "Korán hazamentem, mert beteg voltam.",
+      "Holnap nem megyek dolgozni, mert beteg vagyok.",
+      "Nem mentem dolgozni, mert beteg voltam."
+     ],
+     "a": 4,
+     "e": "mert çünkü, nem mentem gitmedim, beteg voltam hastaydım demektir. bár '-e rağmen' anlamı verir; üçüncü seçenek sebep-sonucu ters çevirir; diğerleri zamanı ya da eylemi değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu ceket bana çok küçük.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ez a kabát túl kicsi nekem.",
+      "Ez a kabát túl nagy nekem.",
+      "Ez a kabát kisebb, mint az enyém.",
+      "Ez a nadrág túl kicsi a fiamnak.",
+      "Ez a kabát pont jó nekem."
+     ],
+     "a": 0,
+     "e": "túl kicsi fazla küçük, nekem bana demektir. nagy büyük; 'kisebb, mint' karşılaştırma; 'pont jó' tam uygun; nadrág pantolon, a fiamnak oğluma anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Yarın sabah seni ararım.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Holnap reggel felhívlak.",
+      "Tegnap reggel felhívtalak.",
+      "Holnap reggel felhívom őt.",
+      "Holnap este felhívlak.",
+      "Holnap reggel felhívsz."
+     ],
+     "a": 0,
+     "e": "-lak/-lek eki 'ben → seni' ilişkisini verir: felhívlak (seni ararım). felhívsz sen ararsın, felhívtalak seni aradım (geçmiş), felhívom őt onu ararım, holnap este yarın akşam demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ne kahve ne de çay içerim.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Vagy kávét, vagy teát iszom.",
+      "Teát iszom, de kávét soha.",
+      "Kávét iszom, de teát nem.",
+      "Kávét is, teát is iszom.",
+      "Nem iszom se kávét, se teát."
+     ],
+     "a": 4,
+     "e": "'se ..., se ...' olumsuz cümlede 'ne ..., ne ...' anlamı verir. 'is ..., is' hem ... hem, 'vagy ..., vagy' ya ... ya demektir; diğer iki seçenek içeceklerden birini olumlu bırakır.",
+     "l": 2
+    },
+    {
+     "q": "\"Anahtarımı bulamıyorum.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Nem találod a kulcsodat.",
+      "Elvesztette a kulcsát.",
+      "Nem találom a telefonomat.",
+      "Nem találom a kulcsomat.",
+      "Megtaláltam a kulcsomat."
+     ],
+     "a": 3,
+     "e": "talál bulmak; belirli nesne (a kulcsomat: anahtarımı) belirli çekim ister: nem találom. megtaláltam buldum, találod sen bulursun, telefon telefon, elvesztette kaybetti demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Kitap okumayı severim.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Szeretek írni.",
+      "Szeretnék venni egy könyvet.",
+      "Szeretek olvasni.",
+      "Most egy könyvet olvasok.",
+      "Nem szeretek olvasni."
+     ],
+     "a": 2,
+     "e": "szeret + mastar 'yapmayı sevmek'tir: szeretek olvasni. Diğer seçenekler olumsuzluk, şu anki eylem, başka fiil (írni: yazmak) ya da istek (szeretnék venni: almak isterim) içerir.",
+     "l": 1
+    },
+    {
+     "q": "\"Film saat kaçta başlıyor?\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hány órakor kezdődik a film?",
+      "Hány óráig tart a film?",
+      "Hol kezdődik a film?",
+      "Hány óra van most?",
+      "Mikor ért véget a film tegnap?"
+     ],
+     "a": 0,
+     "e": "'Hány órakor' saat kaçta, kezdődik başlıyor demektir. 'Hány óráig tart' saat kaça kadar sürer, 'Hány óra van' saat kaç, 'véget ért' bitti, 'Hol' nerede anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Ailemle Balaton'a gidiyoruz.\" cümlesinin Macarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "A családommal a Balatonon voltunk.",
+      "A családommal a Balatonra megyünk.",
+      "A családom a Balatonra megy.",
+      "A barátaimmal a Balatonra megyünk.",
+      "A családommal a Balatonról jövünk."
+     ],
+     "a": 1,
+     "e": "családommal ailemle, Balatonra Balaton'a (yönelme), megyünk gidiyoruz demektir. Diğer seçenekler konuşanı dışarıda bırakır, geçmişte bulunmayı, başka kişileri ya da ters yönü (-ról: -den) anlatır.",
+     "l": 2
+    },
+    {
+     "q": "\"Két éve lakom Budapesten.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "İki yıldır Budapeşte'de oturuyorum.",
+      "Budapeşte'de iki ay oturdum.",
+      "İki yıl sonra Budapeşte'ye taşınacağım.",
+      "İki yıldır Budapeşte'de çalışıyorum.",
+      "İki yıl önce Budapeşte'de oturuyordum."
+     ],
+     "a": 0,
+     "e": "'Két éve' + şimdiki zaman, şimdiye kadar süren durumu anlatır: iki yıldır. Diğer seçenekler zamanı (önce, sonra), süreyi (ay) ya da fiili (dolgozik: çalışmak) değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Sajnos nem tudok eljönni a születésnapodra.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Maalesef doğum gününü unuttum.",
+      "Maalesef doğum gününe gelemiyorum.",
+      "Maalesef doğum günüme gelemedin.",
+      "Maalesef doğum gününe gelmek istemiyorum.",
+      "Neyse ki doğum gününe gelebiliyorum."
+     ],
+     "a": 1,
+     "e": "sajnos maalesef, nem tudok eljönni gelemiyorum, születésnapodra senin doğum gününe demektir. Diğerleri olumluluğu, kipi (istememek), fiili (unutmak) ya da kişiyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Péter mindig későn kel.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Péter hep geç yatar.",
+      "Péter bugün geç kalktı.",
+      "Péter hiç geç kalkmaz.",
+      "Péter hep geç kalkar.",
+      "Péter her zaman erken kalkar."
+     ],
+     "a": 3,
+     "e": "mindig her zaman, későn geç, kel kalkar demektir. soha hiç, ma bugün, korán erken, lefekszik yatar anlamı verirdi.",
+     "l": 1
+    },
+    {
+     "q": "\"Mennyi ideig tart az út Bécsig?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Viyana buradan kaç kilometre?",
+      "Viyana'ya bilet kaç para?",
+      "Viyana'ya yolculuk ne kadar sürer?",
+      "Viyana'dan dönüş ne kadar sürdü?",
+      "Viyana'ya ne zaman gidiyoruz?"
+     ],
+     "a": 2,
+     "e": "'Mennyi ideig tart' ne kadar sürer, 'az út' yolculuk, 'Bécsig' Viyana'ya kadar demektir. Fiyat, mesafe, zaman ya da geçmişteki dönüş soran seçenekler soruyu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"A gyerekek már alszanak.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çocuklar az önce uyandı.",
+      "Çocuklar henüz uyumuyor.",
+      "Çocuklar artık uyuyor.",
+      "Çocuk çoktan uyudu bile.",
+      "Çocuklar uyumak istemiyor."
+     ],
+     "a": 2,
+     "e": "már artık/çoktan, alszanak uyuyorlar (3. çoğul şimdiki zaman) demektir. még nem henüz değil; 'Çocuk' tekildir; felébredtek uyandılar olurdu.",
+     "l": 3
+    },
+    {
+     "q": "\"Ezt a könyvet már olvastam.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu kitabı henüz okumadım.",
+      "Bu kitabı zaten okudum.",
+      "Bu kitabı okuyacağım.",
+      "O kitabı zaten okudum.",
+      "Bu kitabı zaten yazdım."
+     ],
+     "a": 1,
+     "e": "ezt a könyvet bu kitabı, már zaten, olvastam okudum demektir. 'azt a könyvet' o kitabı, még nem henüz değil, írtam yazdım anlamı verirdi.",
+     "l": 1
+    },
+    {
+     "q": "\"Ha szép idő lesz, kirándulunk.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hava kötü olursa geziye çıkacağız.",
+      "Hava güzel olduğu için geziye çıktık.",
+      "Hava güzel olsaydı geziye çıkardık.",
+      "Hava güzel olursa geziye çıkacağız.",
+      "Hava güzel olsa da geziye çıkmayacağız."
+     ],
+     "a": 3,
+     "e": "Ha + bildirme kipi (lesz) gerçek bir şart bildirir: olursa. Varsayım (lenne) 'olsaydı', mivel 'olduğu için', bár '-e rağmen' anlamı verirdi; son seçenek havayı ters çevirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Kinek adtad a kulcsot?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Anahtarı nereye koydun?",
+      "Anahtarı kime vereceksin?",
+      "Anahtarı kimden aldın?",
+      "Anahtarı sana kim verdi?",
+      "Anahtarı kime verdin?"
+     ],
+     "a": 4,
+     "e": "Kinek kime, adtad (sen) verdin demektir. Kitől kimden, Hova nereye sorusudur; 'Ki adta' kim verdi, 'adod majd' vereceksin anlamı verirdi.",
+     "l": 3
+    },
+    {
+     "q": "\"Ne felejtsd el becsukni az ajtót!\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Kapıyı kapatmayı unutma!",
+      "Kapıyı kapatmayı unuttun.",
+      "Kapıyı açmayı unutma!",
+      "Kapıyı kapatma!",
+      "Pencereyi kapatmayı unutma!"
+     ],
+     "a": 0,
+     "e": "'Ne felejtsd el' unutma, becsukni kapatmak, az ajtót kapıyı demektir. kinyitni açmak, elfelejtetted unuttun, ablak pencere anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Szerintem ez a film unalmas.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bence o film komik.",
+      "Bence bu film sıkıcı.",
+      "Bence bu film ilginç.",
+      "Bu filmin sıkıcı olduğunu sanmıyorum.",
+      "Ona göre bu film sıkıcı."
+     ],
+     "a": 1,
+     "e": "szerintem bence, unalmas sıkıcı demektir. érdekes ilginç, szerinte ona göre, az a film o film, vicces komik anlamındadır; son seçenek görüşü olumsuzlar.",
+     "l": 3
+    },
+    {
+     "q": "\"Az anyám jobban főz, mint én.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Annem benden daha çok yemek yer.",
+      "Annem en iyi yemeği yapar.",
+      "Ben annemden daha iyi yemek yaparım.",
+      "Annem benim kadar iyi yemek yapar.",
+      "Annem benden daha iyi yemek yapar."
+     ],
+     "a": 4,
+     "e": "jobban daha iyi (zarf), főz yemek pişirir, mint én benden demektir. Karşılaştırmanın yönünü çeviren, eşitlik (olyan jól, mint) ya da üstünlük (a legjobban) bildiren ve fiili (eszik: yemek) değiştiren seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"Nincs időm, mert sok a munkám.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Vaktim yok çünkü çok işim var.",
+      "Vaktim var çünkü işim az.",
+      "Çok işim olmasına rağmen vaktim var.",
+      "Vaktin yok çünkü çok işin var.",
+      "Vaktim olmadığı için işim azaldı."
+     ],
+     "a": 0,
+     "e": "nincs időm vaktim yok, mert çünkü, sok a munkám işim çok demektir. Diğerleri ilişkiyi (rağmen), sebep-sonucu, kişiyi ya da olumluluğu değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "\"Megkérdezte, hogy hol lakom.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Nerede oturduğumu söyledi.",
+      "Nerede oturduğumu sordu.",
+      "Nerede oturduğunu bana anlattı.",
+      "Nerede oturacağımı sordu.",
+      "Nerede oturduğunu sordum."
+     ],
+     "a": 1,
+     "e": "megkérdezte sordu (3. tekil), hol lakom nerede oturduğum (1. tekil) demektir. Soran ile oturan kişiyi değiştiren, fiili 'söylemek' yapan ya da zamanı geleceğe taşıyan seçenekler yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "\"Tilos a fűre lépni.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çimleri sulamak yasaktır.",
+      "Çimlere basmak zorunludur.",
+      "Çimlere basmak yasaktır.",
+      "Lütfen çimlerin üzerinde oturun.",
+      "Çimlere basabilirsiniz."
+     ],
+     "a": 2,
+     "e": "tilos yasak, fű çim, lép basmak demektir. Diğerleri izin (szabad), zorunluluk (kötelező), başka eylem (öntözni: sulamak) ya da davet bildirir.",
+     "l": 3
     }
    ]
   }
