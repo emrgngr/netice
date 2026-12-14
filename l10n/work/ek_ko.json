@@ -3705,5 +3705,8 @@
 "{0} kitapçığının cevap anahtarına {1} sorunun doğru şıkkını sırayla yazın (ör. ABCDE…).": "{0} 문제지의 정답에 {1}개 문항의 정답을 순서대로 입력해 주세요 (예: ABCDE…).",
 "{0} kâğıt bu kitapçıkta ve A anahtarıyla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "이 문제지의 답안지 {0}장은 A 정답으로 채점됩니다. 문항의 위치가 다르다면 시험 설정 › 문제지 유형에서 이 문제지의 정답을 입력해 주세요. 답안지를 다시 스캔하지 않아도 자동으로 고쳐집니다.",
 "{0} soru gerekiyor, {1} yazıldı": "{0}개 문항이 필요하며, {1}개 입력됨",
-"Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "예: ABCDE EDCBA …  (정답이 여러 개면: (AB))"
+"Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "예: ABCDE EDCBA …  (정답이 여러 개면: (AB))",
+"Bu kitapçıklardaki {0} kâğıt aynı anahtarla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden her kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "이 문제지 유형 {0}장은 같은 정답표로 채점됩니다. 문항 위치가 다르면 시험 설정의 문제지 유형에서 각 문제지에 맞는 정답표를 입력하세요. 답안지를 다시 스캔하지 않아도 자동으로 바로잡힙니다.",
+"Cevap anahtarı aynı olan kitapçıklar: {0}": "정답표가 같은 문제지: {0}",
+"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "{0} 정답표가 {1} 정답표와 완전히 같습니다. 이 문제지들의 답안지는 같은 정답표로 채점됩니다. 문항 위치가 다르면 {0} 문제지의 정답표를 따로 입력하세요."
 }

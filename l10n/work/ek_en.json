@@ -4631,5 +4631,8 @@
 "{0} kitapçığının cevap anahtarına {1} sorunun doğru şıkkını sırayla yazın (ör. ABCDE…).": "Write the correct option for each of the {1} questions in order in the answer key of booklet {0} (e.g. ABCDE…).",
 "{0} kâğıt bu kitapçıkta ve A anahtarıyla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "{0} sheets are in this booklet and are scored with the A key. If the questions are in a different place, enter the booklet's own key under Exam settings › Booklet type; the sheets will be corrected without rescanning.",
 "{0} soru gerekiyor, {1} yazıldı": "{0} questions needed, {1} entered",
-"Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "E.g. ABCDE EDCBA …  (more than one correct option: (AB))"
+"Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "E.g. ABCDE EDCBA …  (more than one correct option: (AB))",
+"Bu kitapçıklardaki {0} kâğıt aynı anahtarla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden her kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "The {0} sheets in these booklets are scored with the same key. If the questions are in different positions, enter each booklet's own key under Exam settings › Booklet type; the sheets are corrected without scanning them again.",
+"Cevap anahtarı aynı olan kitapçıklar: {0}": "Booklets with the same answer key: {0}",
+"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "The key for {0} is exactly the same as the key for {1}: the sheets of these booklets are scored with the same key. If the questions are in different positions, enter the own key of the {0} booklet."
 }

@@ -4631,5 +4631,8 @@
 "{0} kitapçığının cevap anahtarına {1} sorunun doğru şıkkını sırayla yazın (ör. ABCDE…).": "Впишите в ключ варианта {0} правильный ответ на вопрос {1} по порядку (например, ABCDE…).",
 "{0} kâğıt bu kitapçıkta ve A anahtarıyla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "{0} бланков в этом варианте проверяются по ключу A. Если вопросы в варианте расположены в другом порядке, откройте Настройки теста, затем раздел Тип варианта, и введите свой ключ для варианта. Бланки исправятся без повторного сканирования.",
 "{0} soru gerekiyor, {1} yazıldı": "Нужно вопросов: {0}, введено: {1}",
-"Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "Например: ABCDE EDCBA …  (несколько правильных вариантов: (AB))"
+"Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "Например: ABCDE EDCBA …  (несколько правильных вариантов: (AB))",
+"Bu kitapçıklardaki {0} kâğıt aynı anahtarla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden her kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "Эти бланков {0} буклетов оцениваются по одному ключу. Если вопросы в буклетах расположены по-разному, в разделе Настройки теста › Тип варианта введите свой ключ для каждого варианта. Бланки после этого пересчитывать не нужно, всё исправится само.",
+"Cevap anahtarı aynı olan kitapçıklar: {0}": "Буклеты с одинаковым ключом ответов: {0}",
+"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "Ключ {0} полностью совпадает с ключом {1}: бланки этих буклетов оцениваются по одному ключу. Если вопросы расположены в другом порядке, введите отдельный ключ для буклета {0}."
 }
