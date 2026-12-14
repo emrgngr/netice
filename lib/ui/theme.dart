@@ -13,8 +13,19 @@ class NColors {
   static const amber = Color(0xFFF2B33D); // kontrol gerekiyor
   static const gray = Color(0xFF9AA0AE); // boş
 
-  static const darkBg = Color(0xFF0B1430);
-  static const darkSurface = Color(0xFF17244D);
+  // Gece zemini ve kartı (Zümrüt Saray: yeşil-siyah). Tasarım yönleri kendi
+  // gece renklerini NDesign'dan verir; bunlar ortak yedek ve kontrast ölçüsüdür.
+  static const darkBg = Color(0xFF07140F);
+  static const darkSurface = Color(0xFF10231C);
+
+  /// Altın (Zümrüt Saray): yeşil kahraman panel üstündeki ana düğme ve süsler.
+  static const gold = Color(0xFFD4A63C);
+  static const goldInk = Color(0xFF2B1F05); // altın zemin üstündeki koyu yazı
+  static const goldGradient = LinearGradient(
+    begin: Alignment.topCenter,
+    end: Alignment.bottomCenter,
+    colors: [Color(0xFFF6DC8C), Color(0xFFD4A63C)],
+  );
 
   /// Gece modunda dolu düğmelerin zümrüdü: koyu ton, üstünde beyaz yazı.
   static const nightEmerald = Color(0xFF05875F);
@@ -23,8 +34,8 @@ class NColors {
   /// Beyaz yazının okunması için dolu düğmelerde biraz koyu zümrüt kullanılır.
   static const onGreen = Colors.white;
 
-  /// Gündüz modunda dolu düğmelerin zümrüdü (üstünde beyaz yazı).
-  static const deepEmerald = Color(0xFF059669);
+  /// Gündüz modunda dolu düğmelerin zümrüdü (üstünde beyaz yazı; kontrast 5.5).
+  static const deepEmerald = Color(0xFF047857);
 
   /// Dolu (zümrüt) düğme zemini ve yazısı: zemin koyu zümrüt, yazı beyaz.
   static Color buttonBg(bool dark) => dark ? nightEmerald : deepEmerald;
@@ -45,9 +56,10 @@ class NColors {
   static Color readable(Color c, {required bool dark}) {
     if (!dark) return c;
     final opaque = c.withValues(alpha: 1);
-    if (_contrast(opaque, darkSurface) >= 4.5) return c;
+    final ground = NDesign.current.surfaceDark;
+    if (_contrast(opaque, ground) >= 4.5) return c;
     var out = opaque;
-    for (var t = 0.1; t <= 1.0 && _contrast(out, darkSurface) < 4.5; t += 0.1) {
+    for (var t = 0.1; t <= 1.0 && _contrast(out, ground) < 4.5; t += 0.1) {
       out = Color.lerp(opaque, nightInk, t)!;
     }
     return out.withValues(alpha: c.a < 0.6 ? 0.85 : c.a);
@@ -134,9 +146,9 @@ class NTheme {
       surface: surface,
       onSurface: onSurface,
       // İkincil yazılar (açıklamalar) gece modunda da açık gri-mavi.
-      onSurfaceVariant: isDark ? const Color(0xFFBCC6E3) : onSurface,
-      surfaceContainerHighest: isDark ? const Color(0xFF22315F) : const Color(0xFFEDE9DF),
-      outline: isDark ? const Color(0xFF6B79A6) : const Color(0xFFB9B3A6),
+      onSurfaceVariant: isDark ? NDesign.current.subDark : onSurface,
+      surfaceContainerHighest: isDark ? NDesign.current.containerDark : const Color(0xFFEDE9DF),
+      outline: isDark ? NDesign.current.outlineStrongDark : const Color(0xFFB9B3A6),
       outlineVariant: isDark ? NDesign.current.outlineDark : NDesign.current.outline,
     );
     final base = ThemeData(
@@ -158,7 +170,7 @@ class NTheme {
       cardTheme: CardThemeData(
         color: surface,
         elevation: isDark || NDesign.current.shadow == 0 ? 0 : 6 * NDesign.current.shadow,
-        shadowColor: (NDesign.current.name == 'ferah' ? const Color(0xFF3B4BC8) : NColors.ink).withValues(alpha: 0.10),
+        shadowColor: NDesign.current.shadowTint.withValues(alpha: 0.10),
         surfaceTintColor: Colors.transparent,
         margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(
@@ -332,6 +344,12 @@ class NDesign {
   final String lists; // rows: ayrı satır kartları, tiles: kare kart ızgarası, grouped: tek panelde toplu
   final bool tint; // özet kartları kendi renginde hafif boyalı
   final bool floatingSide; // yan menü kenardan ayrık, yuvarlak yüzen panel
+  final Color shadowTint; // kart ve panel gölgelerinin rengi
+  final Color subDark, containerDark, outlineStrongDark; // gece ikincil yazı, dolgu, belirgin çizgi
+  final Color sideText, sideMuted; // koyu yan menüde yazı ve soluk yazı
+  /// Kahraman panel yeşil mi: öyleyse panel içindeki ana düğme altın olur
+  /// (yeşil zeminde yeşil düğme kaybolmasın; yeşil üstünde yazı yine beyaz).
+  final bool heroGreen;
 
   const NDesign({
     required this.name,
@@ -356,13 +374,20 @@ class NDesign {
     this.lists = 'rows',
     this.tint = false,
     this.floatingSide = false,
+    this.shadowTint = NColors.ink,
+    this.subDark = const Color(0xFFBCC6E3),
+    this.containerDark = const Color(0xFF22315F),
+    this.outlineStrongDark = const Color(0xFF6B79A6),
+    this.sideText = const Color(0xFFD3DAF0),
+    this.sideMuted = const Color(0xFF8C97BD),
+    this.heroGreen = false,
   });
 
   static const klasik = NDesign(
     name: 'klasik',
     bg: NColors.ivory,
-    bgDark: NColors.darkBg,
-    surfaceDark: NColors.darkSurface,
+    bgDark: Color(0xFF0B1430),
+    surfaceDark: Color(0xFF17244D),
     outline: Color(0xFFE2DDD1),
     outlineDark: Color(0xFF2F3F70),
     radius: 20,
@@ -395,6 +420,38 @@ class NDesign {
     buttonRadius: 99,
     lists: 'tiles',
     floatingSide: true,
+    shadowTint: Color(0xFF3B4BC8),
+  );
+
+  /// Zümrüt Saray (2026-12-14 kullanıcı seçimi): logodaki zümrüt merkezde,
+  /// altın ayrıntılar; sıcak fildişi zemin, koyu zümrüt yan menü, gece
+  /// yeşil-siyah yüzeyler. Ferah'ın yuvarlak kart dilini korur.
+  static const zumrut = NDesign(
+    name: 'zumrut',
+    bg: Color(0xFFF6F4EE),
+    bgDark: Color(0xFF07140F),
+    surfaceDark: Color(0xFF10231C),
+    outline: Color(0xFFE9E3D4),
+    outlineDark: Color(0xFF1E3A30),
+    radius: 28,
+    shadow: 1.4,
+    hero: [Color(0xFF0F6B52), Color(0xFF0A4A39), Color(0xFF062C22)],
+    heroDark: [Color(0xFF0E5A45), Color(0xFF093B2E), Color(0xFF04211A)],
+    side: [Color(0xFF0B3A2E), Color(0xFF062C22)],
+    sideDark: [Color(0xFF0A1F18), Color(0xFF040D0A)],
+    glowA: Color(0xFFE9C46A),
+    glowB: Color(0xFF34D399),
+    glow: 2.2,
+    buttonRadius: 99,
+    lists: 'tiles',
+    floatingSide: true,
+    shadowTint: Color(0xFF0A4A39),
+    subDark: Color(0xFFB7CABF),
+    containerDark: Color(0xFF1A3329),
+    outlineStrongDark: Color(0xFF5E7D70),
+    sideText: Color(0xFFDCEBE4),
+    sideMuted: Color(0xFF9FBFB1),
+    heroGreen: true,
   );
 
   /// 2) Sade kurumsal: soğuk gri zemin, gölgesiz ince çizgili kartlar,
@@ -442,8 +499,8 @@ class NDesign {
     tint: true,
   );
 
-  static const all = [klasik, ferah, sade, sicak];
-  static NDesign current = ferah;
+  static const all = [klasik, ferah, sade, sicak, zumrut];
+  static NDesign current = zumrut;
   static void use(String name) => current = all.firstWhere((d) => d.name == name, orElse: () => klasik);
 
   static LinearGradient heroGradient(bool dark) {

@@ -188,10 +188,36 @@ class HeroPanel extends StatelessWidget {
           child: Stack(children: [
             // Simgedeki optik dairelerden esinlenen silik desen.
             if (NDesign.current.heroDots) Positioned(right: -40, top: -40, child: Opacity(opacity: 0.05, child: _DotPattern(size: 150))),
-            Padding(padding: padding, child: child),
+            Padding(padding: padding, child: HeroScope(child: _heroButtons(context, child))),
           ]),
         ),
       );
+
+  /// Yeşil kahraman panelde dolu düğmeler altın olur (yeşil üstünde yeşil kaybolur).
+  static Widget _heroButtons(BuildContext context, Widget child) {
+    if (!NDesign.current.heroGreen) return child;
+    final t = Theme.of(context);
+    return Theme(
+      data: t.copyWith(
+        filledButtonTheme: FilledButtonThemeData(
+          // Altın renk öne alınır; köşe, boyut ve yazı biçimi temadan gelir.
+          style: FilledButton.styleFrom(
+            backgroundColor: NColors.gold,
+            foregroundColor: NColors.goldInk,
+          ).merge(t.filledButtonTheme.style),
+        ),
+      ),
+      child: child,
+    );
+  }
+}
+
+/// Kahraman panelin içinde olunduğunu bildirir (ör. GlowButton altın olsun).
+class HeroScope extends InheritedWidget {
+  const HeroScope({super.key, required super.child});
+  static bool inside(BuildContext context) => context.dependOnInheritedWidgetOfExactType<HeroScope>() != null;
+  @override
+  bool updateShouldNotify(HeroScope oldWidget) => false;
 }
 
 class _DotPattern extends StatelessWidget {
@@ -240,12 +266,13 @@ class GlowButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dark = Theme.of(context).brightness == Brightness.dark;
-    final fg = NColors.buttonFg(dark);
+    final gold = NDesign.current.heroGreen && HeroScope.inside(context);
+    final fg = gold ? NColors.goldInk : NColors.buttonFg(dark);
     return DecoratedBox(
         decoration: BoxDecoration(
-          gradient: dark ? nightEmeraldGradient : emeraldGradient,
+          gradient: gold ? NColors.goldGradient : (dark ? nightEmeraldGradient : emeraldGradient),
           borderRadius: BorderRadius.circular(18),
-          boxShadow: [BoxShadow(color: NColors.emerald.withValues(alpha: 0.45), blurRadius: 22, offset: const Offset(0, 8))],
+          boxShadow: [BoxShadow(color: (gold ? NColors.gold : NColors.emerald).withValues(alpha: 0.45), blurRadius: 22, offset: const Offset(0, 8))],
         ),
         child: Material(
           type: MaterialType.transparency,
