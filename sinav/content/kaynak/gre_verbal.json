@@ -509,6 +509,526 @@
      "a": 4,
      "e": "An apology is meant to calm things down, and 'since many readers saw it as an admission of deeper problems' shows the effect was the opposite. 'Rather than ... only' contrasts the hoped-for effect (defusing) with the actual effect (intensified). 'Defusing / resolved' has no contrast; 'inflaming / intensified' repeats the same idea; the others contradict the clue.",
      "l": 1
+    },
+    {
+     "q": "Far from being ----, the new manager proved remarkably open to suggestions from even the most junior members of staff.",
+     "o": [
+      "approachable",
+      "receptive",
+      "flexible",
+      "autocratic",
+      "collegial"
+     ],
+     "a": 3,
+     "e": "'Far from' reverses the meaning: she was open to suggestions, so she was far from domineering: autocratic. The other words all describe the openness she actually showed, so 'far from' would make the sentence contradict itself.",
+     "l": 1
+    },
+    {
+     "q": "The speaker's remarks were so ---- that the audience, expecting a long lecture, was surprised when she sat down after only two minutes.",
+     "o": [
+      "detailed",
+      "tedious",
+      "brief",
+      "rambling",
+      "formal"
+     ],
+     "a": 2,
+     "e": "The audience expected a long lecture and she finished in two minutes, so her remarks were brief. Detailed, tedious and rambling suggest length; formal concerns style, not duration.",
+     "l": 1
+    },
+    {
+     "q": "Although the river looks ----, its strong underwater currents have swept away many careless swimmers.",
+     "o": [
+      "turbulent",
+      "placid",
+      "polluted",
+      "shallow",
+      "dangerous"
+     ],
+     "a": 1,
+     "e": "'Although' contrasts the river's appearance with its hidden danger, so it looks calm: placid. Turbulent and dangerous describe the reality, removing the contrast; polluted and shallow are unrelated to the currents.",
+     "l": 1
+    },
+    {
+     "q": "The once-thriving mining town is now almost ----, its streets empty and most of its houses boarded up.",
+     "o": [
+      "deserted",
+      "prosperous",
+      "crowded",
+      "renovated",
+      "historic"
+     ],
+     "a": 0,
+     "e": "Empty streets and boarded-up houses describe a place without people: deserted. 'Once-thriving' signals that it is no longer prosperous or crowded; renovated contradicts the boarded-up houses; historic is not supported.",
+     "l": 1
+    },
+    {
+     "q": "Critics found the sequel ----, complaining that it simply repeated the jokes and plot twists of the original film.",
+     "o": [
+      "innovative",
+      "subtle",
+      "profound",
+      "ambitious",
+      "derivative"
+     ],
+     "a": 4,
+     "e": "A film that repeats its predecessor's material is unoriginal: derivative. Innovative is the opposite; subtle, profound and ambitious are praise and would not match 'complaining'.",
+     "l": 1
+    },
+    {
+     "q": "The biologist's conclusions were ----: she reported only what her data could support and avoided speculating beyond them.",
+     "o": [
+      "circumspect",
+      "audacious",
+      "sensational",
+      "conjectural",
+      "cavalier"
+     ],
+     "a": 0,
+     "e": "The colon explains the blank: careful, limited conclusions are circumspect. Audacious, sensational and conjectural describe bold or speculative claims, and cavalier means careless, all contrary to the clue.",
+     "l": 2
+    },
+    {
+     "q": "The diplomat was known for her ----; she could deliver unwelcome news so gently that the recipient often thanked her for it.",
+     "o": [
+      "candour",
+      "bluntness",
+      "indifference",
+      "volubility",
+      "tact"
+     ],
+     "a": 4,
+     "e": "Delivering bad news so gently that people thank you shows skill in handling sensitive matters: tact. Candour (frankness) could deliver bad news but says nothing about gentleness; bluntness is the opposite; indifference and volubility (talkativeness) do not fit.",
+     "l": 2
+    },
+    {
+     "q": "Despite the committee's ---- support for the proposal, several members privately admitted to serious doubts about its cost.",
+     "o": [
+      "genuine",
+      "ostensible",
+      "wholehearted",
+      "unanimous",
+      "reluctant"
+     ],
+     "a": 1,
+     "e": "'Despite' contrasts public support with private doubts, so the support was only apparent: ostensible. Genuine and wholehearted contradict the doubts; unanimous could be true but does not create the needed contrast; reluctant would not be contrasted with doubts.",
+     "l": 2
+    },
+    {
+     "q": "The scholar's prose is notoriously ----, so dense with technical terms and long digressions that even specialists struggle to follow her argument.",
+     "o": [
+      "lucid",
+      "succinct",
+      "impenetrable",
+      "engaging",
+      "colloquial"
+     ],
+     "a": 2,
+     "e": "Dense terminology and digressions that defeat specialists describe writing that is very hard to understand: impenetrable. Lucid, succinct and engaging are the opposite; colloquial means informal, which does not match technical terms.",
+     "l": 2
+    },
+    {
+     "q": "Rather than resolving the dispute, the court's ---- ruling, which each side interpreted as a victory, merely prolonged it.",
+     "o": [
+      "decisive",
+      "unanimous",
+      "harsh",
+      "equivocal",
+      "prompt"
+     ],
+     "a": 3,
+     "e": "If both sides could read the ruling as a win, it was ambiguous: equivocal. A decisive ruling would have resolved the dispute; unanimous, harsh and prompt do not explain why both sides claimed victory.",
+     "l": 2
+    },
+    {
+     "q": "The economist's forecast, once dismissed as alarmist, now seems almost ----; the downturn she predicted has proved even deeper than she warned.",
+     "o": [
+      "prescient",
+      "hyperbolic",
+      "sanguine",
+      "pessimistic",
+      "reckless"
+     ],
+     "a": 2,
+     "e": "Her forecast was called too gloomy, but reality was worse, so it now looks too optimistic: sanguine. Prescient (far-sighted) is tempting, but 'almost' and 'even deeper than she warned' show the forecast underestimated the problem; hyperbolic and pessimistic repeat the old criticism.",
+     "l": 3
+    },
+    {
+     "q": "The memoir is less a ---- than a work of self-justification: the author consistently presents his failures as the fault of others.",
+     "o": [
+      "polemic",
+      "fabrication",
+      "eulogy",
+      "chronicle",
+      "confession"
+     ],
+     "a": 4,
+     "e": "'Less X than self-justification' sets X against excusing oneself; the natural opposite is admitting one's faults: confession. A polemic attacks others, which the memoir does; fabrication is not opposed to self-justification; eulogy and chronicle do not form the contrast.",
+     "l": 3
+    },
+    {
+     "q": "Though the senator's rhetoric was ----, her voting record was remarkably moderate, rarely departing from her party's centrist line.",
+     "o": [
+      "temperate",
+      "incendiary",
+      "conciliatory",
+      "measured",
+      "anodyne"
+     ],
+     "a": 1,
+     "e": "'Though' contrasts rhetoric with a moderate record, so the rhetoric was extreme and inflammatory: incendiary. Temperate, conciliatory and measured would agree with the moderate record; anodyne (bland, inoffensive) is also unsuitable for the contrast.",
+     "l": 3
+    },
+    {
+     "q": "The critic, usually so ---- in her judgements, surprised readers by praising a novel whose flaws she acknowledged were numerous.",
+     "o": [
+      "exacting",
+      "lenient",
+      "generous",
+      "capricious",
+      "effusive"
+     ],
+     "a": 0,
+     "e": "'Usually so ... surprised readers by praising' a flawed novel shows she is normally hard to please: exacting. Lenient, generous and effusive would make the praise unsurprising; capricious (unpredictable) would make surprises normal.",
+     "l": 3
+    },
+    {
+     "q": "So ---- was the official's account of the accident that investigators, unable to pin down a single verifiable claim, eventually stopped relying on it.",
+     "o": [
+      "meticulous",
+      "candid",
+      "incriminating",
+      "nebulous",
+      "laconic"
+     ],
+     "a": 3,
+     "e": "Investigators could not find one verifiable claim, so the account was vague: nebulous. Meticulous and candid would make it useful; incriminating concerns guilt, not vagueness; laconic means brief, which does not explain the lack of verifiable claims.",
+     "l": 3
+    },
+    {
+     "q": "Because the (i) ---- instructions left out several important steps, many customers were (ii) ---- when they tried to assemble the bookcase.",
+     "o": [
+      "(i) thorough / (ii) baffled",
+      "(i) incomplete / (ii) baffled",
+      "(i) incomplete / (ii) delighted",
+      "(i) concise / (ii) satisfied",
+      "(i) thorough / (ii) relieved"
+     ],
+     "a": 1,
+     "e": "Instructions that leave out steps are incomplete, and customers following them would be confused: baffled. Thorough contradicts 'left out'; delighted, satisfied and relieved do not match missing steps.",
+     "l": 1
+    },
+    {
+     "q": "The young pianist's performance was (i) ----, yet her teacher insisted that she still had much to learn about (ii) ----, the art of shaping a phrase so that it sounds natural.",
+     "o": [
+      "(i) dismal / (ii) expression",
+      "(i) impressive / (ii) technique",
+      "(i) mediocre / (ii) speed",
+      "(i) dismal / (ii) posture",
+      "(i) impressive / (ii) expression"
+     ],
+     "a": 4,
+     "e": "'Yet' contrasts a good performance with something still to learn, so the first blank is impressive. The appositive defines the second blank as shaping phrases naturally: expression. Technique refers to mechanical skill, not shaping phrases; dismal removes the contrast.",
+     "l": 1
+    },
+    {
+     "q": "Scientists once considered the deep ocean floor a (i) ---- environment, but the discovery of thriving communities around hydrothermal vents (ii) ---- that view.",
+     "o": [
+      "(i) barren / (ii) confirmed",
+      "(i) teeming / (ii) overturned",
+      "(i) fertile / (ii) reinforced",
+      "(i) barren / (ii) overturned",
+      "(i) hostile / (ii) vindicated"
+     ],
+     "a": 3,
+     "e": "'Once considered ... but' signals a view that was later rejected. The discovery of thriving communities shows that the old view was that nothing lived there: barren, and the discovery overturned it. Confirmed, reinforced and vindicated keep the old view; teeming would match the discovery, so overturning it makes no sense.",
+     "l": 2
+    },
+    {
+     "q": "Her apparent (i) ---- in meetings was misleading: she said little, but when she did speak, her comments revealed a (ii) ---- grasp of every detail of the project.",
+     "o": [
+      "(i) reticence / (ii) thorough",
+      "(i) garrulousness / (ii) thorough",
+      "(i) reticence / (ii) superficial",
+      "(i) arrogance / (ii) tenuous",
+      "(i) enthusiasm / (ii) cursory"
+     ],
+     "a": 0,
+     "e": "'She said little' defines the first blank: reticence (reserve). The appearance was misleading, so her rare comments showed deep knowledge: thorough. Garrulousness contradicts 'said little'; superficial, tenuous and cursory remove the point that the appearance misled.",
+     "l": 2
+    },
+    {
+     "q": "Because the treaty's language was deliberately (i) ----, each government was able to (ii) ---- it in the way that best suited its own interests.",
+     "o": [
+      "(i) precise / (ii) construe",
+      "(i) ambiguous / (ii) repudiate",
+      "(i) ambiguous / (ii) construe",
+      "(i) explicit / (ii) ignore",
+      "(i) obscure / (ii) codify"
+     ],
+     "a": 2,
+     "e": "Language that lets each side read it differently is ambiguous, and each side could interpret, or construe, it to suit itself. Precise and explicit language would prevent this; repudiate (reject) and codify do not describe reading a text to suit oneself.",
+     "l": 2
+    },
+    {
+     "q": "The new curator's approach was anything but (i) ----; she (ii) ---- the museum's traditional chronological displays in favour of thematic rooms that mixed objects from many centuries.",
+     "o": [
+      "(i) radical / (ii) abandoned",
+      "(i) conventional / (ii) preserved",
+      "(i) innovative / (ii) restored",
+      "(i) cautious / (ii) expanded",
+      "(i) conventional / (ii) abandoned"
+     ],
+     "a": 4,
+     "e": "Mixing centuries in thematic rooms breaks with tradition, so she abandoned the chronological displays and was anything but conventional. Radical and innovative describe what she was, so 'anything but' would be contradictory; preserved, restored and expanded keep the old displays.",
+     "l": 2
+    },
+    {
+     "q": "Although the drug produced (i) ---- results in early trials, regulators remained (ii) ----, noting that the trials had involved only a few dozen patients.",
+     "o": [
+      "(i) promising / (ii) sceptical",
+      "(i) promising / (ii) enthusiastic",
+      "(i) disappointing / (ii) sceptical",
+      "(i) inconclusive / (ii) convinced",
+      "(i) dismal / (ii) optimistic"
+     ],
+     "a": 0,
+     "e": "'Although' contrasts good results with regulators' doubt, which the small trials explain: promising / sceptical. Enthusiastic removes the contrast; disappointing results would not contrast with scepticism; convinced and optimistic contradict the concern about the small trials.",
+     "l": 2
+    },
+    {
+     "q": "The architect's early buildings were (i) ----, covered with carved ornament and coloured tile; her later work, by contrast, was strikingly (ii) ----.",
+     "o": [
+      "(i) elaborate / (ii) intricate",
+      "(i) austere / (ii) spare",
+      "(i) elaborate / (ii) spare",
+      "(i) modest / (ii) ornate",
+      "(i) plain / (ii) lavish"
+     ],
+     "a": 2,
+     "e": "Carved ornament and coloured tile describe richly decorated buildings: elaborate. 'By contrast' requires the later work to be plain: spare. Intricate does not contrast; austere and plain contradict the description of the early work; modest/ornate reverses the order.",
+     "l": 2
+    },
+    {
+     "q": "Far from being a (i) ---- thinker who simply restated the ideas of his teachers, the philosopher was a genuine (ii) ----, whose arguments forced his contemporaries to reconsider assumptions they had never questioned.",
+     "o": [
+      "(i) derivative / (ii) disciple",
+      "(i) derivative / (ii) iconoclast",
+      "(i) original / (ii) iconoclast",
+      "(i) radical / (ii) conformist",
+      "(i) prolific / (ii) epigone"
+     ],
+     "a": 1,
+     "e": "Someone who 'simply restated the ideas of his teachers' is derivative. A thinker who forces others to question long-held assumptions is an iconoclast (one who attacks established beliefs). Disciple and epigone (a less gifted follower) match the rejected description; original contradicts 'far from'; conformist is the opposite of the clue.",
+     "l": 3
+    },
+    {
+     "q": "The negotiator's (i) ---- manner should not be mistaken for (ii) ----; beneath her courtesy lay a determination to concede nothing of substance.",
+     "o": [
+      "(i) abrasive / (ii) pliability",
+      "(i) emollient / (ii) obstinacy",
+      "(i) brusque / (ii) resolve",
+      "(i) emollient / (ii) pliability",
+      "(i) gracious / (ii) intransigence"
+     ],
+     "a": 3,
+     "e": "Her courtesy is the first blank: emollient (soothing, calming). People might mistake a soothing manner for a willingness to give way: pliability. But she would 'concede nothing'. Obstinacy and intransigence describe what she really has, so 'should not be mistaken for' would be illogical; abrasive and brusque contradict 'courtesy'.",
+     "l": 3
+    },
+    {
+     "q": "Historians have tended to (i) ---- the role of ordinary sailors in the voyage, attributing its success almost entirely to the captain; newly examined logbooks, however, suggest that the crew's skill was (ii) ---- to the expedition's survival.",
+     "o": [
+      "(i) exaggerate / (ii) indispensable",
+      "(i) minimise / (ii) incidental",
+      "(i) celebrate / (ii) peripheral",
+      "(i) minimise / (ii) indispensable",
+      "(i) overstate / (ii) detrimental"
+     ],
+     "a": 3,
+     "e": "Crediting the captain 'almost entirely' means historians played down the sailors' role: minimise. 'However' signals that the logbooks show the opposite: the crew's skill was essential, indispensable. Exaggerate, celebrate and overstate contradict the first clause; incidental and peripheral contradict 'however'.",
+     "l": 3
+    },
+    {
+     "q": "The scientist's reputation for (i) ---- made her endorsement of the controversial hypothesis all the more (ii) ----; colleagues knew she rarely accepted any claim without exhaustive evidence.",
+     "o": [
+      "(i) scepticism / (ii) persuasive",
+      "(i) credulity / (ii) persuasive",
+      "(i) scepticism / (ii) predictable",
+      "(i) recklessness / (ii) surprising",
+      "(i) gullibility / (ii) unremarkable"
+     ],
+     "a": 0,
+     "e": "Someone who 'rarely accepted any claim without exhaustive evidence' is known for scepticism, and her endorsement therefore carries weight: persuasive. Credulity and gullibility contradict the clue; predictable and unremarkable remove 'all the more'; recklessness does not fit the description.",
+     "l": 3
+    },
+    {
+     "q": "In contrast to the (i) ---- tone of his earlier essays, which seemed designed to provoke his readers, the critic's late work is (ii) ----, offering careful qualifications at nearly every turn.",
+     "o": [
+      "(i) combative / (ii) strident",
+      "(i) diffident / (ii) circumspect",
+      "(i) combative / (ii) circumspect",
+      "(i) measured / (ii) polemical",
+      "(i) tentative / (ii) truculent"
+     ],
+     "a": 2,
+     "e": "Essays designed to provoke have a combative tone. 'In contrast', the late work is careful and qualified: circumspect. Strident does not contrast; diffident, measured and tentative contradict 'designed to provoke'.",
+     "l": 3
+    },
+    {
+     "q": "The report's authors were careful to present their findings as (i) ----, acknowledging that the data came from a single region; some journalists, however, (ii) ---- the study as definitive proof, an interpretation that (iii) ---- the authors' own caution.",
+     "o": [
+      "(i) conclusive / (ii) hailed / (iii) ignored",
+      "(i) provisional / (ii) hailed / (iii) ignored",
+      "(i) provisional / (ii) dismissed / (iii) reflected",
+      "(i) definitive / (ii) questioned / (iii) echoed",
+      "(i) provisional / (ii) hailed / (iii) mirrored"
+     ],
+     "a": 1,
+     "e": "Acknowledging limited data shows the findings were provisional. 'However' contrasts the journalists, who treated the study as definitive proof: they hailed it. Such an interpretation ignored the authors' caution. Mirrored and reflected would mean the journalists shared the caution; conclusive and definitive contradict the first clause.",
+     "l": 3
+    },
+    {
+     "q": "Initially (i) ---- by the city's noise and crowds, the novelist soon came to find them (ii) ----, and her most productive years were spent writing in its busiest cafés.",
+     "o": [
+      "(i) daunted / (ii) exhausting",
+      "(i) energised / (ii) stimulating",
+      "(i) charmed / (ii) oppressive",
+      "(i) unmoved / (ii) distracting",
+      "(i) daunted / (ii) stimulating"
+     ],
+     "a": 4,
+     "e": "'Initially ... soon came to find' signals a change in attitude, and her productive years in busy cafés show a positive final view: stimulating. The initial reaction must contrast with that: daunted (intimidated). Exhausting and distracting contradict her productivity; energised makes no change; charmed/oppressive reverses the change.",
+     "l": 2
+    },
+    {
+     "q": "The town council's decision to close the library was not (i) ----; it followed two years of public consultations and a detailed review of (ii) ---- alternatives.",
+     "o": [
+      "(i) deliberate / (ii) feasible",
+      "(i) precipitate / (ii) imaginary",
+      "(i) precipitate / (ii) feasible",
+      "(i) considered / (ii) costly",
+      "(i) careful / (ii) obvious"
+     ],
+     "a": 2,
+     "e": "Two years of consultation means the decision was not hasty: precipitate. A detailed review would weigh realistic options: feasible alternatives. Deliberate, considered and careful describe what the decision actually was, so 'not' would contradict the clue; imaginary alternatives would not be reviewed in detail.",
+     "l": 2
+    },
+    {
+     "q": "The documentary offers a (i) ---- account of the expedition, giving equal attention to its achievements and its (ii) ----.",
+     "o": [
+      "(i) balanced / (ii) failures",
+      "(i) one-sided / (ii) failures",
+      "(i) balanced / (ii) successes",
+      "(i) flattering / (ii) triumphs",
+      "(i) biased / (ii) sponsors"
+     ],
+     "a": 0,
+     "e": "Giving 'equal attention' to two sides is balanced, and the side that balances achievements is failures. One-sided, flattering and biased contradict 'equal attention'; successes and triumphs repeat 'achievements' rather than balancing them.",
+     "l": 1
+    },
+    {
+     "q": "Even the novel's admirers concede that its plot is (i) ----, full of coincidences no reader could believe; what (ii) ---- these flaws, they argue, is the (iii) ---- of its characters, who feel as real as people one has known.",
+     "o": [
+      "(i) implausible / (ii) exposes / (iii) vividness",
+      "(i) credible / (ii) redeems / (iii) flatness",
+      "(i) implausible / (ii) redeems / (iii) obscurity",
+      "(i) intricate / (ii) compounds / (iii) shallowness",
+      "(i) implausible / (ii) redeems / (iii) vividness"
+     ],
+     "a": 4,
+     "e": "A plot full of unbelievable coincidences is implausible. Admirers argue that something makes up for these flaws (redeems), namely characters who 'feel as real as people one has known': their vividness. Exposes and compounds make the flaws worse; credible contradicts the coincidences; flatness, obscurity and shallowness contradict the description of the characters.",
+     "l": 3
+    },
+    {
+     "q": "Rather than ---- the old factory, the developers decided to restore it and turn it into apartments, keeping its brick walls and iron windows.",
+     "o": [
+      "preserve",
+      "demolish",
+      "renovate",
+      "inhabit",
+      "admire"
+     ],
+     "a": 1,
+     "e": "'Rather than' sets up an alternative to restoring the building; the opposite of keeping it is tearing it down: demolish. Preserve and renovate describe what they did; inhabit and admire are not alternatives to restoring.",
+     "l": 1
+    },
+    {
+     "q": "Though the explorer's diaries are often ----, recording little more than weather and distances, a few entries reveal a surprising depth of feeling.",
+     "o": [
+      "effusive",
+      "lyrical",
+      "confessional",
+      "perfunctory",
+      "eloquent"
+     ],
+     "a": 3,
+     "e": "'Though' contrasts most entries with the few that show deep feeling, and 'recording little more than weather and distances' describes routine, minimal writing: perfunctory. Effusive, lyrical, confessional and eloquent would describe the emotional entries, removing the contrast.",
+     "l": 2
+    },
+    {
+     "q": "The policy's critics, though ----, have been remarkably influential; a handful of determined voices has succeeded in delaying its implementation for three years.",
+     "o": [
+      "vociferous",
+      "numerous",
+      "few",
+      "eminent",
+      "unanimous"
+     ],
+     "a": 2,
+     "e": "'Though' contrasts the critics with their large influence, and 'a handful of determined voices' tells us they are small in number: few. Vociferous and eminent would explain the influence rather than contrast with it; numerous contradicts 'a handful'; unanimous does not create the contrast.",
+     "l": 3
+    },
+    {
+     "q": "The editor's ---- of the manuscript was so thorough that the author barely recognised her own book: entire chapters had been reordered and hundreds of sentences rewritten.",
+     "o": [
+      "perusal",
+      "overhaul",
+      "endorsement",
+      "summary",
+      "translation"
+     ],
+     "a": 1,
+     "e": "Reordering chapters and rewriting hundreds of sentences is a complete revision: overhaul. Perusal means reading; endorsement means approval; summary and translation do not involve reordering the original.",
+     "l": 2
+    },
+    {
+     "q": "Once considered a minor poet, she is now widely ---- as one of the most important voices of her generation.",
+     "o": [
+      "ignored",
+      "criticised",
+      "imitated",
+      "forgotten",
+      "acclaimed"
+     ],
+     "a": 4,
+     "e": "'Once considered a minor poet' contrasts with her present status, so she is now praised: acclaimed. Ignored, criticised and forgotten continue or worsen the old view; imitated does not fit 'as one of the most important voices'.",
+     "l": 1
+    },
+    {
+     "q": "That the report's recommendations were ---- is hardly surprising, given that its authors had been instructed to avoid proposing anything that might offend the agency's major donors.",
+     "o": [
+      "provocative",
+      "radical",
+      "trenchant",
+      "anodyne",
+      "impractical"
+     ],
+     "a": 3,
+     "e": "Authors told to avoid offending donors would produce bland, inoffensive recommendations: anodyne. Provocative, radical and trenchant (sharp, forceful) are what they were told to avoid; impractical is not explained by the instruction.",
+     "l": 3
+    },
+    {
+     "q": "The volunteers were (i) ---- by the size of the task, but after a week of (ii) ---- effort the entire beach had been cleared of litter.",
+     "o": [
+      "(i) daunted / (ii) sustained",
+      "(i) delighted / (ii) sustained",
+      "(i) daunted / (ii) sporadic",
+      "(i) unimpressed / (ii) half-hearted",
+      "(i) bored / (ii) occasional"
+     ],
+     "a": 0,
+     "e": "'But' contrasts the volunteers' first reaction with their success, so they were initially discouraged by the size of the task: daunted. Clearing a whole beach in a week requires steady work: sustained effort. Sporadic, half-hearted and occasional effort would not explain the success; delighted removes the contrast.",
+     "l": 1
     }
    ]
   },
@@ -1031,6 +1551,526 @@
      "a": 1,
      "e": "'A frankness that many readers found disarming' defines the blank: open and honest, candid and forthright. 'Evasive and cagey' is the opposite synonym pair. The other options mix honest and secretive words.",
      "l": 1
+    },
+    {
+     "q": "The hikers were ---- after the twelve-hour climb and fell asleep as soon as they reached the hut.",
+     "o": [
+      "energetic and lively",
+      "exhausted and drained",
+      "exhausted and eager",
+      "rested and weary",
+      "restless and refreshed"
+     ],
+     "a": 1,
+     "e": "Falling asleep immediately after a twelve-hour climb shows extreme tiredness: exhausted and drained. 'Energetic and lively' is the opposite synonym pair; the other options mix a fitting word with one that does not match it.",
+     "l": 1
+    },
+    {
+     "q": "The instructions were so ---- that even a child could follow them without help.",
+     "o": [
+      "convoluted and complex",
+      "simple and confusing",
+      "intricate and comprehensible",
+      "plain and baffling",
+      "straightforward and simple"
+     ],
+     "a": 4,
+     "e": "If a child could follow them unaided, the instructions were easy: straightforward and simple. 'Convoluted and complex' is a synonym pair with the wrong meaning; the others pair opposites.",
+     "l": 1
+    },
+    {
+     "q": "The museum's ---- collection of maps, numbering more than forty thousand items, attracts scholars from around the world.",
+     "o": [
+      "meagre and sparse",
+      "vast and modest",
+      "tiny and enormous",
+      "vast and extensive",
+      "limited and comprehensive"
+     ],
+     "a": 3,
+     "e": "Forty thousand items is a very large collection: vast and extensive. 'Meagre and sparse' is the opposite synonym pair; the other pairs contain contradictory words, so they cannot produce sentences with the same meaning.",
+     "l": 1
+    },
+    {
+     "q": "Because the soil in the region is so ----, farmers there harvest two or even three crops each year.",
+     "o": [
+      "fertile and productive",
+      "barren and arid",
+      "fertile and depleted",
+      "rich and thoroughly unproductive",
+      "poor and fruitful"
+     ],
+     "a": 0,
+     "e": "Two or three harvests a year require good soil: fertile and productive. 'Barren and arid' is the opposite synonym pair; the remaining pairs combine opposites.",
+     "l": 1
+    },
+    {
+     "q": "The child's ---- questions about how everything worked delighted her grandfather, a retired engineer.",
+     "o": [
+      "indifferent and bored",
+      "curious and apathetic",
+      "inquisitive and curious",
+      "inquisitive and dull",
+      "listless and enthusiastic"
+     ],
+     "a": 2,
+     "e": "Asking how everything works shows curiosity: inquisitive and curious. 'Indifferent and bored' is the opposite pair; the other pairs mix opposites.",
+     "l": 1
+    },
+    {
+     "q": "After weeks of heavy rain, the usually ---- stream became a dangerous torrent.",
+     "o": [
+      "violent and fierce",
+      "gentle and calm",
+      "gentle and raging",
+      "tranquil and wild",
+      "rough and placid"
+     ],
+     "a": 1,
+     "e": "'Usually' contrasts the stream's normal state with the 'dangerous torrent', so it is normally peaceful: gentle and calm. 'Violent and fierce' describes the torrent and removes the contrast; the others combine opposites.",
+     "l": 1
+    },
+    {
+     "q": "The witness's account was ----, changing in important details each time she was questioned.",
+     "o": [
+      "reliable and coherent",
+      "inconsistent and credible",
+      "contradictory and steady",
+      "inconsistent and contradictory",
+      "erratic and dependable"
+     ],
+     "a": 3,
+     "e": "An account that changes each time is inconsistent and contradictory. 'Reliable and coherent' is a synonym pair with the opposite meaning; the other pairs mix one fitting word with an opposite.",
+     "l": 2
+    },
+    {
+     "q": "The author's later novels are more ---- than her early ones, using half as many words to tell stories of equal complexity.",
+     "o": [
+      "economical and concise",
+      "verbose and prolix",
+      "concise and long-winded",
+      "terse and long-winded",
+      "lengthy and succinct"
+     ],
+     "a": 0,
+     "e": "Using fewer words for equally complex stories means the style is economical and concise. 'Verbose and prolix' (wordy) is the opposite synonym pair; the other pairs contain opposites.",
+     "l": 2
+    },
+    {
+     "q": "Many voters found the candidate ----; her views on almost every issue seemed to change depending on the audience.",
+     "o": [
+      "steadfast and resolute",
+      "fickle and principled",
+      "inconstant and fickle",
+      "consistent and erratic",
+      "loyal and unreliable"
+     ],
+     "a": 2,
+     "e": "Views that change with the audience show a lack of firmness: inconstant and fickle. 'Steadfast and resolute' is the opposite pair; the other pairs mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The professor was ---- about the results, refusing to draw any conclusion until the experiment had been repeated.",
+     "o": [
+      "rash and impulsive",
+      "cautious and hasty",
+      "confident and wary",
+      "reckless and prudent",
+      "cautious and guarded"
+     ],
+     "a": 4,
+     "e": "Refusing to conclude before repetition shows care: cautious and guarded. 'Rash and impulsive' is the opposite synonym pair; the others mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The company's profits have been ---- in recent years, rising sharply one quarter and falling the next.",
+     "o": [
+      "stable and steady",
+      "volatile and constant",
+      "unpredictable and uniform",
+      "volatile and erratic",
+      "level and fluctuating"
+     ],
+     "a": 3,
+     "e": "Sharp rises and falls describe unstable profits: volatile and erratic. 'Stable and steady' is the opposite pair; the other pairs contain contradictions.",
+     "l": 2
+    },
+    {
+     "q": "The judge's ruling was praised as ----, giving fair weight to the arguments of both sides.",
+     "o": [
+      "biased and partisan",
+      "impartial and even-handed",
+      "impartial and prejudiced",
+      "neutral and one-sided",
+      "partisan and scrupulously fair"
+     ],
+     "a": 1,
+     "e": "Giving fair weight to both sides is impartial and even-handed. 'Biased and partisan' is the opposite synonym pair; the other pairs mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The town's response to the flood was ----: within hours, volunteers had organised shelters, food and transport for every displaced family.",
+     "o": [
+      "sluggish and slow",
+      "swift and chaotic",
+      "swift and efficient",
+      "prompt and tardy",
+      "rapid and haphazard"
+     ],
+     "a": 2,
+     "e": "Organising everything within hours is fast and well done: swift and efficient. 'Sluggish and slow' is the opposite pair. 'Swift and chaotic' and 'rapid and haphazard' each contain one fitting word, but chaotic and haphazard contradict the organised response; 'prompt and tardy' are opposites.",
+     "l": 2
+    },
+    {
+     "q": "Although the lecture was meant for beginners, many listeners found it ----, full of jargon they had never encountered.",
+     "o": [
+      "accessible and clear",
+      "opaque and lucid",
+      "transparent and obscure",
+      "simple and baffling",
+      "impenetrable and opaque"
+     ],
+     "a": 4,
+     "e": "'Although' contrasts the intended audience with the actual experience, and 'full of jargon' confirms it was hard to understand: impenetrable and opaque. 'Accessible and clear' is the intended effect, not what listeners found; the other pairs mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The new mayor has been ---- in her efforts to reduce homelessness, meeting with shelters, landlords and charities nearly every week.",
+     "o": [
+      "tireless and indefatigable",
+      "lackadaisical and negligent",
+      "tireless and idle",
+      "energetic and lethargic",
+      "diligent and careless"
+     ],
+     "a": 0,
+     "e": "Weekly meetings with many groups show constant effort: tireless and indefatigable. 'Lackadaisical and negligent' is the opposite synonym pair; the others mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The ambassador's remarks were deliberately ----, allowing both governments to claim that their positions had been endorsed.",
+     "o": [
+      "unequivocal and explicit",
+      "equivocal and ambiguous",
+      "ambiguous and pointed",
+      "clear-cut and vague",
+      "evasive and frank"
+     ],
+     "a": 1,
+     "e": "If both sides can claim support, the remarks were open to more than one reading: equivocal and ambiguous. 'Unequivocal and explicit' is the opposite pair; the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "The essay's tone is surprisingly ----, given that its author is known for fierce attacks on his opponents; here he concedes several of their points with evident good grace.",
+     "o": [
+      "conciliatory and placatory",
+      "belligerent and combative",
+      "conciliatory and confrontational",
+      "magnanimous and truculent",
+      "pugnacious and gracious"
+     ],
+     "a": 0,
+     "e": "'Surprisingly', given his usual fierceness, the essay concedes points 'with good grace': conciliatory and placatory. 'Belligerent and combative' describes his usual style and removes the surprise; the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "Far from being ----, the founder's decision to sell the company had been planned for years and carefully timed to the market.",
+     "o": [
+      "calculated and deliberate",
+      "impulsive and considered",
+      "impulsive and rash",
+      "hasty and strategic",
+      "spontaneous and measured"
+     ],
+     "a": 2,
+     "e": "'Far from' introduces the opposite of 'planned for years': impulsive and rash. 'Calculated and deliberate' are synonyms, but they describe what the decision really was, so 'far from' would contradict the sentence; the other pairs contain opposites.",
+     "l": 3
+    },
+    {
+     "q": "Critics accused the historian of being ---- in his use of sources, quoting only those passages that supported his thesis and ignoring the rest.",
+     "o": [
+      "scrupulous and exhaustive",
+      "selective and impartial",
+      "objective and biased",
+      "selective and tendentious",
+      "thorough and partisan"
+     ],
+     "a": 3,
+     "e": "Choosing only supporting passages is selective and tendentious (promoting a particular view). 'Scrupulous and exhaustive' is the opposite synonym pair; the others mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "The scientist's ---- manner at conferences belied the boldness of her ideas, which overturned two decades of research.",
+     "o": [
+      "brash and assertive",
+      "diffident and arrogant",
+      "modest and overbearing",
+      "bold and unassuming",
+      "diffident and self-effacing"
+     ],
+     "a": 4,
+     "e": "'Belied' means gave a false impression of: her manner did not reveal her bold ideas, so it was shy and modest: diffident and self-effacing. 'Brash and assertive' would match the boldness and remove the contrast; the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "Once ----, the theory is now accepted only by a dwindling number of specialists.",
+     "o": [
+      "marginal and obscure",
+      "ubiquitous and pervasive",
+      "ubiquitous and rare",
+      "widespread and fringe",
+      "dominant and peripheral"
+     ],
+     "a": 1,
+     "e": "'Once ... now accepted only by a dwindling number' signals that the theory used to be everywhere: ubiquitous and pervasive. 'Marginal and obscure' describes its current state; the other pairs combine opposites.",
+     "l": 3
+    },
+    {
+     "q": "The reviewer found the film's ending ----, tying up every plot thread so neatly that it felt artificial.",
+     "o": [
+      "natural and organic",
+      "contrived and spontaneous",
+      "artificial and unforced",
+      "inevitable and staged",
+      "contrived and forced"
+     ],
+     "a": 4,
+     "e": "An ending that feels artificial because everything is tied up too neatly is contrived and forced. 'Natural and organic' is the opposite pair; the other pairs mix opposites or near-opposites.",
+     "l": 3
+    },
+    {
+     "q": "The committee's report, though ----, contained one recommendation that would have far-reaching consequences.",
+     "o": [
+      "unremarkable and pedestrian",
+      "revolutionary and groundbreaking",
+      "pedestrian and radical",
+      "mundane and innovative",
+      "striking and ordinary"
+     ],
+     "a": 0,
+     "e": "'Though' contrasts the report as a whole with one far-reaching recommendation, so the report was generally ordinary: unremarkable and pedestrian. 'Revolutionary and groundbreaking' removes the contrast; the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "The old bridge is ----; engineers have warned that it could collapse under heavy traffic.",
+     "o": [
+      "sturdy and secure",
+      "unsafe and solid",
+      "dangerous and stable",
+      "unsafe and hazardous",
+      "sound and risky"
+     ],
+     "a": 3,
+     "e": "A bridge that could collapse is unsafe and hazardous. 'Sturdy and secure' is the opposite pair; the other pairs mix opposites.",
+     "l": 1
+    },
+    {
+     "q": "The guide was ---- about the region's history and answered every question in remarkable detail.",
+     "o": [
+      "ignorant and uninformed",
+      "knowledgeable and clueless",
+      "knowledgeable and well-informed",
+      "expert and naive",
+      "learned and unaware"
+     ],
+     "a": 2,
+     "e": "Answering every question in detail shows deep knowledge: knowledgeable and well-informed. 'Ignorant and uninformed' is the opposite pair; the others mix opposites.",
+     "l": 1
+    },
+    {
+     "q": "The festival was so ---- that the organisers had to close the gates an hour after opening.",
+     "o": [
+      "unpopular and empty",
+      "crowded and deserted",
+      "popular and quiet",
+      "popular and well attended",
+      "busy and neglected"
+     ],
+     "a": 3,
+     "e": "Closing the gates soon after opening shows that too many people came: popular and well attended. 'Unpopular and empty' is the opposite; the other pairs contain contradictions.",
+     "l": 1
+    },
+    {
+     "q": "The novelist's style is famously ----; she rarely uses one word where none will do.",
+     "o": [
+      "florid and ornate",
+      "laconic and verbose",
+      "spare and laconic",
+      "terse and flowery",
+      "lavish and minimal"
+     ],
+     "a": 2,
+     "e": "Using as few words as possible is a spare and laconic style. 'Florid and ornate' is the opposite synonym pair; the other pairs mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The negotiations reached a ----, with neither side willing to make any further concessions.",
+     "o": [
+      "stalemate and deadlock",
+      "breakthrough and resolution",
+      "stalemate and settlement",
+      "impasse and agreement",
+      "standstill and compromise"
+     ],
+     "a": 0,
+     "e": "When neither side will concede more, talks are stuck: stalemate and deadlock (the frame takes a noun, and 'a deadlock' is natural). 'Breakthrough and resolution' is the opposite pair; the remaining pairs mix a fitting noun with an outcome that contradicts the clue.",
+     "l": 2
+    },
+    {
+     "q": "Although she is praised as a ---- writer, her output is in fact modest: three short novels in thirty years.",
+     "o": [
+      "meticulous and careful",
+      "prolific and sparing",
+      "inventive and uncommunicative",
+      "abundant and scarce",
+      "prolific and productive"
+     ],
+     "a": 4,
+     "e": "'Although' contrasts the praise with a modest output, so the praise must concern quantity: prolific and productive. 'Meticulous and careful' are synonyms but do not create the contrast with the number of books; the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "The minister's apology was widely seen as ----, offered only after weeks of public pressure and worded to admit as little as possible.",
+     "o": [
+      "heartfelt and sincere",
+      "grudging and perfunctory",
+      "grudging and wholehearted",
+      "reluctant and effusive",
+      "candid and minimal"
+     ],
+     "a": 1,
+     "e": "An apology given only under pressure and admitting little is grudging and perfunctory (done as a formality). 'Heartfelt and sincere' is the opposite pair; the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "The scholar's argument is ----: each step follows from the last so tightly that readers who accept the premises find it almost impossible to reject the conclusion.",
+     "o": [
+      "cogent and compelling",
+      "specious and fallacious",
+      "compelling and flimsy",
+      "tenuous and persuasive",
+      "convincing and spurious"
+     ],
+     "a": 0,
+     "e": "An argument whose steps follow tightly and force the conclusion is cogent and compelling. 'Specious and fallacious' is the opposite synonym pair (it describes arguments that only look sound); the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "Despite her ---- upbringing, the inventor became one of the wealthiest people of her generation.",
+     "o": [
+      "affluent and wealthy",
+      "impoverished and privileged",
+      "impoverished and needy",
+      "poor and comfortable",
+      "humble and opulent"
+     ],
+     "a": 2,
+     "e": "'Despite' contrasts her upbringing with later wealth, so she grew up poor: impoverished and needy. 'Affluent and wealthy' removes the contrast; the other pairs mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The manager's instructions were ----, leaving the team unsure what was expected of them.",
+     "o": [
+      "precise and explicit",
+      "nebulous and specific",
+      "clear and hazy",
+      "vague and nebulous",
+      "detailed and ambiguous"
+     ],
+     "a": 3,
+     "e": "Instructions that leave a team unsure are unclear: vague and nebulous. 'Precise and explicit' is the opposite pair; the other pairs mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The policy has proved ----: although it was meant to reduce traffic, it has encouraged more people to drive.",
+     "o": [
+      "effective and beneficial",
+      "counterproductive and successful",
+      "fruitful and futile",
+      "harmful and helpful",
+      "counterproductive and self-defeating"
+     ],
+     "a": 4,
+     "e": "A policy that increases the problem it was meant to solve is counterproductive and self-defeating. 'Effective and beneficial' is the opposite pair; the others combine opposites.",
+     "l": 3
+    },
+    {
+     "q": "The puppy was so ---- that it knocked over two vases while chasing its tail.",
+     "o": [
+      "docile and placid",
+      "boisterous and rambunctious",
+      "boisterous and sluggish",
+      "lively and inert",
+      "calm and frisky"
+     ],
+     "a": 1,
+     "e": "Knocking things over while chasing its tail shows noisy, energetic behaviour: boisterous and rambunctious. 'Docile and placid' is the opposite pair; the other pairs mix opposites.",
+     "l": 1
+    },
+    {
+     "q": "The critic's review was ----, praising the actors lavishly while saying nothing about the play's obvious weaknesses.",
+     "o": [
+      "scathing and caustic",
+      "fawning and hostile",
+      "flattering and harsh",
+      "obsequious and severe",
+      "fawning and sycophantic"
+     ],
+     "a": 4,
+     "e": "Lavish praise that ignores obvious weaknesses is excessively flattering: fawning and sycophantic. 'Scathing and caustic' is the opposite pair; the others mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The professor's lectures, though ----, are rarely dull; she manages to make even minor details of medieval tax law seem to matter.",
+     "o": [
+      "recondite and esoteric",
+      "accessible and popular",
+      "esoteric and simple",
+      "obscure and elementary",
+      "arcane and basic"
+     ],
+     "a": 0,
+     "e": "'Though ... rarely dull' contrasts specialised content with liveliness, and 'minor details of medieval tax law' confirms the specialised content: recondite and esoteric (understood by few). 'Accessible and popular' removes the contrast; the others mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "The city's growth was ----, with new neighbourhoods appearing wherever land was cheap rather than according to any plan.",
+     "o": [
+      "orderly and methodical",
+      "haphazard and planned",
+      "haphazard and unsystematic",
+      "random and deliberate",
+      "chaotic and coordinated"
+     ],
+     "a": 2,
+     "e": "Growth driven by cheap land rather than a plan is haphazard and unsystematic. 'Orderly and methodical' is the opposite pair; the other pairs mix opposites.",
+     "l": 3
+    },
+    {
+     "q": "The athlete's recovery from the injury was ----, surprising doctors who had expected her to miss the entire season.",
+     "o": [
+      "slow and gradual",
+      "rapid and protracted",
+      "quick and lengthy",
+      "rapid and swift",
+      "speedy and sluggish"
+     ],
+     "a": 3,
+     "e": "Doctors expected her to miss the whole season, so a surprising recovery was fast: rapid and swift. 'Slow and gradual' is the opposite pair; the other pairs mix opposites.",
+     "l": 2
+    },
+    {
+     "q": "The chef's soup was ----, so the guests asked for second helpings.",
+     "o": [
+      "bland and insipid",
+      "delicious and tasty",
+      "delicious and flavourless",
+      "tasty and unappetising",
+      "savoury and dull"
+     ],
+     "a": 1,
+     "e": "Guests asking for more shows that the soup tasted good: delicious and tasty. 'Bland and insipid' is the opposite synonym pair; the other pairs mix opposites.",
+     "l": 1
     }
    ]
   },
@@ -1527,6 +2567,526 @@
      "a": 4,
      "e": "'In order to' questions are function (purpose) questions: they ask why a detail is included, for example to support a claim, to give an example, to introduce a counterargument or to qualify a point. They are not about the detail's content as such.",
      "l": 1
+    },
+    {
+     "q": "Nineteenth-century observers often described the growth of industrial cities as a story of decline: overcrowding, disease and the loss of village customs. Social historians working with parish registers have qualified this picture. Mortality in the early industrial towns was indeed high, but many migrants came from rural districts where wages were so low and work so irregular that the move, despite its dangers, raised their expected lifetime earnings. The registers also show that migrants did not simply abandon their customs; they often settled in streets alongside people from their home parishes and recreated familiar institutions, from burial clubs to chapels. None of this makes the industrial city a pleasant place. It suggests, rather, that migrants weighed real risks against real opportunities, and that the language of 'decline' captures only one side of that calculation.\n\nThe primary purpose of the passage is to",
+     "o": [
+      "complicate a traditional account by showing that migrants' choices involved both costs and benefits",
+      "argue that industrial cities were healthier and safer places to live than the rural districts from which most migrants came",
+      "describe the methods historians use to study parish registers in detail",
+      "defend nineteenth-century observers against modern social historians",
+      "explain why burial clubs and chapels were founded in industrial towns"
+     ],
+     "a": 0,
+     "e": "The passage presents the 'decline' story, qualifies it with evidence of economic gains and preserved customs, and concludes that the language of decline captures 'only one side'. It explicitly accepts high mortality, so it does not claim cities were healthier; methods, defence of observers and the origin of institutions are not the focus.",
+     "l": 2
+    },
+    {
+     "q": "Nineteenth-century observers often described the growth of industrial cities as a story of decline: overcrowding, disease and the loss of village customs. Social historians working with parish registers have qualified this picture. Mortality in the early industrial towns was indeed high, but many migrants came from rural districts where wages were so low and work so irregular that the move, despite its dangers, raised their expected lifetime earnings. The registers also show that migrants did not simply abandon their customs; they often settled in streets alongside people from their home parishes and recreated familiar institutions, from burial clubs to chapels. None of this makes the industrial city a pleasant place. It suggests, rather, that migrants weighed real risks against real opportunities, and that the language of 'decline' captures only one side of that calculation.\n\nThe author mentions that mortality in the early industrial towns 'was indeed high' most likely in order to",
+     "o": [
+      "provide the main evidence that the traditional account was mistaken",
+      "suggest that rural districts had even higher mortality than towns",
+      "show that parish registers are unreliable sources of information",
+      "explain why migrants avoided settling near people from home",
+      "concede a point to the traditional account before qualifying it"
+     ],
+     "a": 4,
+     "e": "'Indeed' signals a concession: the author agrees with part of the decline story before adding evidence about earnings and customs. High mortality supports, not refutes, the old view; rural mortality is not compared; registers are used as reliable; migrants did settle near people from home.",
+     "l": 3
+    },
+    {
+     "q": "Nineteenth-century observers often described the growth of industrial cities as a story of decline: overcrowding, disease and the loss of village customs. Social historians working with parish registers have qualified this picture. Mortality in the early industrial towns was indeed high, but many migrants came from rural districts where wages were so low and work so irregular that the move, despite its dangers, raised their expected lifetime earnings. The registers also show that migrants did not simply abandon their customs; they often settled in streets alongside people from their home parishes and recreated familiar institutions, from burial clubs to chapels. None of this makes the industrial city a pleasant place. It suggests, rather, that migrants weighed real risks against real opportunities, and that the language of 'decline' captures only one side of that calculation.\n\nConsider each of the following statements. Which of them can be inferred from the passage?\nI. Some migrants judged that the economic benefits of moving outweighed the health risks.\nII. Migrants tended to lose contact entirely with the customs of their home parishes.\nIII. The term 'decline' is, in the author's view, an incomplete description of urban migration.",
+     "o": [
+      "I only",
+      "II only",
+      "I and III only",
+      "II and III only",
+      "I, II and III"
+     ],
+     "a": 2,
+     "e": "Statement I follows from 'migrants weighed real risks against real opportunities' and the evidence about earnings. Statement III follows from 'captures only one side'. Statement II contradicts the passage, which says migrants recreated familiar institutions.",
+     "l": 3
+    },
+    {
+     "q": "The 'urban heat island' effect, in which cities are warmer than surrounding countryside, is usually explained by the replacement of vegetation with materials such as asphalt and concrete, which absorb sunlight by day and release heat at night. Recent studies add a complication. In some arid regions, cities are actually cooler by day than the surrounding desert, because irrigated parks and street trees cool the air through evaporation. Such 'oasis' effects do not eliminate night-time warming, but they show that the heat island is not a fixed property of cities; it depends on what a city is built of and where it is built.\n\nThe passage suggests that the 'oasis' effect occurs mainly because",
+     "o": [
+      "deserts absorb less sunlight than asphalt does",
+      "cities in arid regions are built mainly of concrete",
+      "night-time temperatures fall faster in cities than in deserts",
+      "irrigated vegetation cools the air through evaporation",
+      "desert cities contain fewer buildings than other cities"
+     ],
+     "a": 3,
+     "e": "The passage attributes daytime cooling to 'irrigated parks and street trees' that 'cool the air through evaporation'. It says nothing about desert sunlight absorption or building density, and it states that night-time warming remains.",
+     "l": 2
+    },
+    {
+     "q": "The 'urban heat island' effect, in which cities are warmer than surrounding countryside, is usually explained by the replacement of vegetation with materials such as asphalt and concrete, which absorb sunlight by day and release heat at night. Recent studies add a complication. In some arid regions, cities are actually cooler by day than the surrounding desert, because irrigated parks and street trees cool the air through evaporation. Such 'oasis' effects do not eliminate night-time warming, but they show that the heat island is not a fixed property of cities; it depends on what a city is built of and where it is built.\n\nWhich of the following best describes the function of the final sentence of the passage?",
+     "o": [
+      "It rejects the standard explanation of the urban heat island as entirely mistaken.",
+      "It draws a general conclusion from the exception described in the preceding sentences.",
+      "It introduces a new piece of evidence about night-time temperatures in arid cities.",
+      "It recommends that cities in arid regions plant more trees in their parks and along their main streets.",
+      "It restates the standard explanation without modifying it in any way."
+     ],
+     "a": 1,
+     "e": "After describing cities cooler than deserts, the last sentence concludes that the heat island depends on materials and location. It keeps the standard mechanism (asphalt and concrete still matter), adds no new data and makes no recommendation.",
+     "l": 3
+    },
+    {
+     "q": "The 'urban heat island' effect, in which cities are warmer than surrounding countryside, is usually explained by the replacement of vegetation with materials such as asphalt and concrete, which absorb sunlight by day and release heat at night. Recent studies add a complication. In some arid regions, cities are actually cooler by day than the surrounding desert, because irrigated parks and street trees cool the air through evaporation. Such 'oasis' effects do not eliminate night-time warming, but they show that the heat island is not a fixed property of cities; it depends on what a city is built of and where it is built.\n\nAccording to the passage, asphalt and concrete contribute to the heat island effect because they",
+     "o": [
+      "reflect most of the sunlight that falls on them",
+      "prevent rain from evaporating from city streets",
+      "replace deserts with irrigated parks and trees",
+      "absorb sunlight by day and release heat at night",
+      "cool the air through evaporation during the day"
+     ],
+     "a": 3,
+     "e": "The passage says these materials 'absorb sunlight by day and release heat at night'. Reflection would reduce heating; evaporative cooling belongs to vegetation; the other options are not stated.",
+     "l": 1
+    },
+    {
+     "q": "Literary historians have often treated the serial publication of Victorian novels, in monthly or weekly parts, as a commercial constraint that authors merely endured. Recent critics argue that the format shaped the novels themselves. Because readers waited weeks between instalments, authors had reason to end each part with an unresolved question, and to keep a large cast of characters in view so that readers who had forgotten a minor figure could be reminded of him. Some of the features later critics condemned as faults—sprawling plots, repetitive descriptions of characters—may thus have been sensible responses to the way the books were first read. This argument does not require us to admire every sprawling plot. It requires only that we judge the novels with some awareness of the conditions under which they were written and read.\n\nThe author's attitude toward the 'recent critics' is best described as",
+     "o": [
+      "complete rejection",
+      "amused indifference",
+      "qualified agreement",
+      "uncritical enthusiasm",
+      "reluctant hostility"
+     ],
+     "a": 2,
+     "e": "The author presents the critics' argument sympathetically but adds that it 'does not require us to admire every sprawling plot': agreement with a limit. There is no rejection, indifference or hostility, and the qualification rules out uncritical enthusiasm.",
+     "l": 2
+    },
+    {
+     "q": "Literary historians have often treated the serial publication of Victorian novels, in monthly or weekly parts, as a commercial constraint that authors merely endured. Recent critics argue that the format shaped the novels themselves. Because readers waited weeks between instalments, authors had reason to end each part with an unresolved question, and to keep a large cast of characters in view so that readers who had forgotten a minor figure could be reminded of him. Some of the features later critics condemned as faults—sprawling plots, repetitive descriptions of characters—may thus have been sensible responses to the way the books were first read. This argument does not require us to admire every sprawling plot. It requires only that we judge the novels with some awareness of the conditions under which they were written and read.\n\nAccording to the passage, keeping a large cast of characters in view served to",
+     "o": [
+      "increase the number of pages, and therefore the price, of each instalment that readers bought every month or week",
+      "allow authors to delay writing the ending until readers had voted on it",
+      "satisfy later critics who preferred novels with sprawling plots",
+      "end each instalment with a question that would be answered in the next",
+      "help readers who had forgotten minor figures during the gaps between instalments"
+     ],
+     "a": 4,
+     "e": "The passage says a large cast in view meant 'readers who had forgotten a minor figure could be reminded of him'. Unresolved questions at the end of parts are a separate device; price, voting and later critics' preferences are not mentioned (later critics condemned sprawl).",
+     "l": 2
+    },
+    {
+     "q": "Literary historians have often treated the serial publication of Victorian novels, in monthly or weekly parts, as a commercial constraint that authors merely endured. Recent critics argue that the format shaped the novels themselves. Because readers waited weeks between instalments, authors had reason to end each part with an unresolved question, and to keep a large cast of characters in view so that readers who had forgotten a minor figure could be reminded of him. Some of the features later critics condemned as faults—sprawling plots, repetitive descriptions of characters—may thus have been sensible responses to the way the books were first read. This argument does not require us to admire every sprawling plot. It requires only that we judge the novels with some awareness of the conditions under which they were written and read.\n\nWhich of the following, if true, would most weaken the recent critics' argument as presented in the passage?",
+     "o": [
+      "Many Victorian readers discussed each new instalment with friends and family, sometimes for weeks, before the next part finally appeared in the shops.",
+      "Victorian novels first published as complete volumes show sprawling plots and repeated character descriptions just as often as serialised novels do.",
+      "Some Victorian authors complained in letters about the pressure of monthly deadlines.",
+      "Later critics also condemned the dialogue of many Victorian novels as unrealistic.",
+      "Serial publication was more common in the Victorian period than in the eighteenth century."
+     ],
+     "a": 1,
+     "e": "If novels published whole show the same features, those features cannot be explained by serial publication. Readers discussing instalments is consistent with the argument; complaints about deadlines fit the 'constraint' view without refuting the critics; dialogue and historical frequency are irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Literary historians have often treated the serial publication of Victorian novels, in monthly or weekly parts, as a commercial constraint that authors merely endured. Recent critics argue that the format shaped the novels themselves. Because readers waited weeks between instalments, authors had reason to end each part with an unresolved question, and to keep a large cast of characters in view so that readers who had forgotten a minor figure could be reminded of him. Some of the features later critics condemned as faults—sprawling plots, repetitive descriptions of characters—may thus have been sensible responses to the way the books were first read. This argument does not require us to admire every sprawling plot. It requires only that we judge the novels with some awareness of the conditions under which they were written and read.\n\nIn the context of the passage, 'endured' most nearly means",
+     "o": [
+      "tolerated",
+      "outlasted",
+      "enjoyed",
+      "continued",
+      "designed"
+     ],
+     "a": 0,
+     "e": "Historians saw serial publication as a constraint authors 'merely endured', that is, put up with: tolerated. 'Outlasted' and 'continued' are other senses of endure that do not fit; 'enjoyed' and 'designed' contradict 'constraint'.",
+     "l": 1
+    },
+    {
+     "q": "Many plants respond to being eaten by insects by producing defensive chemicals. Researchers have found that neighbouring, undamaged plants sometimes increase their own defences as well. One explanation is that damaged plants release airborne compounds that neighbours detect. Critics initially doubted that this amounted to 'communication', since the damaged plant gains nothing from warning its neighbours, which are often its competitors. A possible answer is that the airborne signal is primarily a message from one part of a plant to its other parts, which are not always well connected internally; neighbours simply 'eavesdrop' on a signal not meant for them.\n\nThe passage is primarily concerned with",
+     "o": [
+      "proving that plants deliberately warn their neighbours of danger, even when those neighbours are competitors",
+      "describing the chemistry of defensive compounds in detail",
+      "arguing that insects are harmed by airborne plant signals",
+      "showing that neighbouring plants are rarely in competition",
+      "offering an explanation that answers an objection to a reported phenomenon"
+     ],
+     "a": 4,
+     "e": "The passage reports that neighbours raise defences, notes the objection that warning competitors makes no sense, and offers the 'eavesdropping' explanation. It rejects deliberate warning, gives no chemical detail, does not discuss harm to insects and says neighbours are often competitors.",
+     "l": 2
+    },
+    {
+     "q": "Many plants respond to being eaten by insects by producing defensive chemicals. Researchers have found that neighbouring, undamaged plants sometimes increase their own defences as well. One explanation is that damaged plants release airborne compounds that neighbours detect. Critics initially doubted that this amounted to 'communication', since the damaged plant gains nothing from warning its neighbours, which are often its competitors. A possible answer is that the airborne signal is primarily a message from one part of a plant to its other parts, which are not always well connected internally; neighbours simply 'eavesdrop' on a signal not meant for them.\n\nIt can be inferred that, according to the 'possible answer' in the passage, the airborne signal benefits the damaged plant mainly by",
+     "o": [
+      "attracting insects that prefer its neighbours' leaves",
+      "alerting its own distant parts to prepare their defences",
+      "weakening competing plants nearby by draining their resources",
+      "persuading neighbouring plants to share nutrients with it",
+      "allowing it to detect signals released by other plants"
+     ],
+     "a": 1,
+     "e": "The signal is 'primarily a message from one part of a plant to its other parts', which are poorly connected internally; it helps the plant defend itself. Neighbours merely eavesdrop. The other options invent benefits the passage does not mention.",
+     "l": 3
+    },
+    {
+     "q": "Many plants respond to being eaten by insects by producing defensive chemicals. Researchers have found that neighbouring, undamaged plants sometimes increase their own defences as well. One explanation is that damaged plants release airborne compounds that neighbours detect. Critics initially doubted that this amounted to 'communication', since the damaged plant gains nothing from warning its neighbours, which are often its competitors. A possible answer is that the airborne signal is primarily a message from one part of a plant to its other parts, which are not always well connected internally; neighbours simply 'eavesdrop' on a signal not meant for them.\n\nThe word 'eavesdrop' is placed in quotation marks most likely to indicate that the author",
+     "o": [
+      "doubts that neighbouring plants detect the signal at all",
+      "is quoting the exact words of the critics mentioned earlier",
+      "is using a human activity as a metaphor for a plant process",
+      "considers the plants' behaviour dishonest or harmful",
+      "believes the term is a technical label used only by chemists"
+     ],
+     "a": 2,
+     "e": "Plants cannot literally listen in, so the quotation marks show that a human word is used figuratively. The passage accepts that neighbours detect the signal; the critics used the word 'communication', not 'eavesdrop'; no moral judgement or technical usage is implied.",
+     "l": 2
+    },
+    {
+     "q": "Economic historians once credited the rise of the Dutch Republic's seventeenth-century trade largely to its shipbuilding technology, especially the fluyt, a cargo ship that required a smaller crew than its rivals. More recent work stresses institutions. Amsterdam offered merchants reliable courts, a public bank that made payments easier, and published price lists that reduced the cost of finding buyers. Technology and institutions were not alternatives, however: a cheaper ship was most valuable to merchants who could also count on enforcing contracts in distant ports.\n\nThe passage mentions the fluyt primarily as",
+     "o": [
+      "evidence that Dutch legal and financial institutions were weaker than those of their main commercial rivals",
+      "an illustration of how Amsterdam's public bank operated",
+      "proof that Dutch merchants did not need reliable courts",
+      "an example of the technological explanation that more recent work has supplemented",
+      "the main reason that published price lists were introduced"
+     ],
+     "a": 3,
+     "e": "The fluyt illustrates the older technology-based explanation, which recent work supplements with institutions. It is not evidence about institutions, the bank or price lists, and the passage says cheap ships were most valuable together with reliable courts.",
+     "l": 2
+    },
+    {
+     "q": "Economic historians once credited the rise of the Dutch Republic's seventeenth-century trade largely to its shipbuilding technology, especially the fluyt, a cargo ship that required a smaller crew than its rivals. More recent work stresses institutions. Amsterdam offered merchants reliable courts, a public bank that made payments easier, and published price lists that reduced the cost of finding buyers. Technology and institutions were not alternatives, however: a cheaper ship was most valuable to merchants who could also count on enforcing contracts in distant ports.\n\nWhich of the following statements about technology and institutions is most consistent with the final sentence of the passage?",
+     "o": [
+      "Each made the other more valuable, so neither alone fully explains Dutch success.",
+      "Institutions mattered only after shipbuilding technology had declined.",
+      "Technology was more important than institutions in every port.",
+      "Historians should abandon technological explanations entirely.",
+      "Contract enforcement made cheap ships unnecessary for Dutch merchants."
+     ],
+     "a": 0,
+     "e": "The last sentence says they 'were not alternatives': a cheaper ship was most valuable when contracts could be enforced, so the two reinforced each other. The passage makes no claim about decline or ranking, does not reject technological explanations, and treats ships as still valuable.",
+     "l": 3
+    },
+    {
+     "q": "Economic historians once credited the rise of the Dutch Republic's seventeenth-century trade largely to its shipbuilding technology, especially the fluyt, a cargo ship that required a smaller crew than its rivals. More recent work stresses institutions. Amsterdam offered merchants reliable courts, a public bank that made payments easier, and published price lists that reduced the cost of finding buyers. Technology and institutions were not alternatives, however: a cheaper ship was most valuable to merchants who could also count on enforcing contracts in distant ports.\n\nAccording to the passage, which of the following reduced the cost of finding buyers in Amsterdam?",
+     "o": [
+      "Published price lists",
+      "The fluyt's smaller crew",
+      "Reliable courts",
+      "A public bank",
+      "Distant ports"
+     ],
+     "a": 0,
+     "e": "The passage says published price lists 'reduced the cost of finding buyers'. Courts enforced contracts, the bank made payments easier, and the fluyt reduced crew costs.",
+     "l": 1
+    },
+    {
+     "q": "A city introduced a fee for driving into its centre during working hours. In the following year, the number of cars entering the centre fell by 18 percent, and the city's officials credited the fee with the reduction.\n\nWhich of the following, if true, most seriously weakens the officials' explanation?",
+     "o": [
+      "Some drivers paid the fee rather than changing their travel habits.",
+      "The fee was set at a level similar to that of other cities with charges.",
+      "In the same year, a major employer relocated thousands of jobs from the city centre to the suburbs.",
+      "Bus ridership into the centre increased during the same year, as many former drivers switched to public transport to avoid paying the fee.",
+      "The number of cars entering the centre fell further in the second year."
+     ],
+     "a": 2,
+     "e": "If many jobs left the centre, fewer people would drive there even without a fee, offering an alternative cause. Some drivers paying is expected; comparable fees and rising bus use are consistent with the fee working; a further fall later does not undermine the explanation.",
+     "l": 2
+    },
+    {
+     "q": "Studies show that people who own dogs are, on average, more physically active than those who do not. A health agency therefore proposes encouraging dog ownership as a way of raising activity levels in the population.\n\nThe agency's proposal assumes which of the following?",
+     "o": [
+      "Most people who do not own dogs would prefer to own cats.",
+      "Owning a dog causes people to become more active, rather than active people being more likely to own dogs.",
+      "Dogs require more exercise than any other kind of pet.",
+      "People who are already active do not need to become more active.",
+      "The cost of owning and caring for a dog is lower, over several years, than the cost of a membership at a typical gym."
+     ],
+     "a": 1,
+     "e": "The proposal works only if dog ownership produces activity. If active people simply choose dogs, encouraging ownership would not raise activity. Preferences for cats, other pets, already-active people and costs are not required by the argument.",
+     "l": 2
+    },
+    {
+     "q": "Most historians agree that the decline of the region's linen industry in the 1820s followed the introduction of cheap machine-spun cotton. Ruiz argues, however, that the decline began earlier, citing tax records showing that the number of registered linen weavers fell by a third between 1805 and 1815. Critics respond that many weavers in that period stopped registering in order to avoid a newly imposed tax on looms.\n\nThe critics' response, if true, suggests that Ruiz's evidence",
+     "o": [
+      "proves that the linen industry grew rapidly between 1805 and 1815",
+      "shows that machine-spun cotton arrived before 1805",
+      "confirms that the decline began in the 1820s rather than earlier",
+      "may reflect a change in registration rather than a change in the number of weavers",
+      "is irrelevant because tax records never contain information about weavers"
+     ],
+     "a": 3,
+     "e": "If weavers stopped registering to avoid a tax, fewer registered weavers need not mean fewer weavers. The critics' point does not prove growth, date the arrival of cotton, or confirm the 1820s date; it only undermines one piece of evidence; tax records evidently do contain information about weavers.",
+     "l": 3
+    },
+    {
+     "q": "On the GRE, a Reading Comprehension question asks: 'Which of the following can be inferred from the passage?' Which approach is most reliable?",
+     "o": [
+      "Choose the statement that goes furthest beyond the passage, since inference means speculation.",
+      "Choose the statement that repeats the exact wording of the first sentence.",
+      "Choose the statement that agrees most with your own knowledge of the subject.",
+      "Choose the statement that uses the strongest words, such as 'always' and 'never'.",
+      "Choose the statement that must be true based on the passage, even if it seems modest."
+     ],
+     "a": 4,
+     "e": "GRE inferences are small, well-supported steps: the right answer must be true given the passage. Speculation, outside knowledge and extreme wording usually lead to wrong answers; repeating the first sentence is not an inference.",
+     "l": 1
+    },
+    {
+     "q": "The Select-in-Passage question type on the GRE asks the test taker to",
+     "o": [
+      "choose every answer that is correct from a list of three options, with partial credit for each correct choice",
+      "write a short summary of the passage in his or her own words",
+      "click on the sentence in the passage that meets a description given in the question",
+      "select the best title for the passage from five options",
+      "rearrange the sentences of the passage into a logical order"
+     ],
+     "a": 2,
+     "e": "In Select-in-Passage, the test taker clicks a sentence in the passage that fits the description (for example, the sentence that offers a counterexample). Choosing all correct options from three is the 'select one or more' format; the GRE does not ask for written summaries, titles or reordering in Reading Comprehension.",
+     "l": 1
+    },
+    {
+     "q": "Nineteenth-century observers often described the growth of industrial cities as a story of decline: overcrowding, disease and the loss of village customs. Social historians working with parish registers have qualified this picture. Mortality in the early industrial towns was indeed high, but many migrants came from rural districts where wages were so low and work so irregular that the move, despite its dangers, raised their expected lifetime earnings. The registers also show that migrants did not simply abandon their customs; they often settled in streets alongside people from their home parishes and recreated familiar institutions, from burial clubs to chapels. None of this makes the industrial city a pleasant place. It suggests, rather, that migrants weighed real risks against real opportunities, and that the language of 'decline' captures only one side of that calculation.\n\nWhich sentence in the passage provides evidence that migrants preserved aspects of their former communities?",
+     "o": [
+      "The sentence beginning 'The registers also show that migrants did not simply abandon their customs'",
+      "The sentence beginning 'Mortality in the early industrial towns was indeed high'",
+      "The sentence beginning 'None of this makes the industrial city a pleasant place'",
+      "The sentence beginning 'Social historians working with parish registers have qualified this picture'",
+      "The sentence beginning 'It suggests, rather, that migrants weighed real risks'"
+     ],
+     "a": 0,
+     "e": "Only the sentence about migrants settling near people from home parishes and recreating burial clubs and chapels gives evidence of preserved communities. The mortality sentence concerns health and earnings; the others are concessions or conclusions rather than evidence. This mirrors the GRE's Select-in-Passage format.",
+     "l": 3
+    },
+    {
+     "q": "Archaeologists found that pottery from a coastal settlement changed abruptly in style around 900 BCE. Some argue that a new population replaced the original inhabitants. Others point out that the settlement's houses, burial practices and diet show no change at that time.\n\nThe second group's observation is most likely intended to suggest that",
+     "o": [
+      "the original inhabitants left the settlement around 900 BCE",
+      "a change in pottery style alone may not indicate a change in population",
+      "pottery styles never change without the arrival of new people",
+      "burial practices are less reliable evidence than pottery",
+      "the new population adopted the original inhabitants' pottery"
+     ],
+     "a": 1,
+     "e": "Continuity in houses, burials and diet suggests the same people stayed, so new pottery may reflect trade or fashion rather than replacement. The other options either accept replacement, reverse the reasoning or rank evidence in a way the text does not.",
+     "l": 2
+    },
+    {
+     "q": "A study found that hospitals that published their surgical death rates saw those rates fall over the following five years. Supporters of mandatory publication argue that public scrutiny pushed surgeons to improve. Sceptics note that published rates could also fall if surgeons became more reluctant to operate on high-risk patients.\n\nWhich of the following findings would most help to decide between the supporters' and the sceptics' explanations?",
+     "o": [
+      "Whether the hospitals that published their rates were larger than those that did not",
+      "Whether most surgeons at the hospitals had publicly supported the decision to publish the rates before the publication began",
+      "Whether death rates for other types of treatment also fell during the period",
+      "Whether newspapers reported the published rates on their front pages",
+      "Whether the share of high-risk patients receiving surgery at these hospitals changed after publication began"
+     ],
+     "a": 4,
+     "e": "The sceptics' explanation depends on surgeons avoiding high-risk patients. If the share of high-risk patients fell, the sceptics gain support; if it stayed the same, the supporters' explanation is stronger. Hospital size, surgeons' opinions, other treatments and newspaper coverage do not distinguish the explanations.",
+     "l": 3
+    },
+    {
+     "q": "The passage below is followed by a question.\n\nCoffee was first cultivated in Yemen, and for a time Yemeni ports controlled almost the entire world trade in coffee beans. By the early eighteenth century, however, Dutch and French traders had established coffee plantations in their colonies in Asia and the Caribbean, and Yemen's share of the trade fell sharply.\n\nAccording to the passage, Yemen's share of the coffee trade fell because",
+     "o": [
+      "Yemeni ports were closed to foreign ships",
+      "demand for coffee fell in the eighteenth century",
+      "Yemeni farmers stopped cultivating coffee",
+      "coffee began to be grown in colonies elsewhere",
+      "Dutch and French traders preferred tea"
+     ],
+     "a": 3,
+     "e": "The passage links the fall in Yemen's share to Dutch and French plantations in other colonies. It does not mention closed ports, falling demand, Yemeni farmers stopping, or a preference for tea.",
+     "l": 1
+    },
+    {
+     "q": "Some music historians claim that the piano's popularity in nineteenth-century homes reflected a growing middle-class interest in serious music. Yet trade catalogues of the period devote far more space to sheet music for dances and sentimental songs than to sonatas or concertos.\n\nThe author mentions the trade catalogues primarily in order to",
+     "o": [
+      "cast doubt on a claim about why the piano became popular",
+      "show that sonatas and concertos were more popular in homes than dances and songs",
+      "explain how pianos were manufactured in the period",
+      "argue that the middle class did not own pianos",
+      "describe the musical training of nineteenth-century children"
+     ],
+     "a": 0,
+     "e": "'Yet' introduces the catalogues as evidence that home playing focused on light music, challenging the claim about serious music. The catalogues suggest the opposite of sonatas being more popular; manufacture, ownership and training are not discussed.",
+     "l": 1
+    },
+    {
+     "q": "In a celebrated experiment, participants who were told that a wine was expensive rated it as more pleasant than identical wine described as cheap. Some commentators conclude that people's enjoyment is 'merely' an illusion created by price. But brain scans in related studies show increased activity in regions associated with pleasure when participants believe a product is expensive, suggesting that the enjoyment, though influenced by expectation, is real.\n\nThe author would most likely agree with which of the following?",
+     "o": [
+      "The participants were lying when they said the expensive wine tasted better.",
+      "Expectations can genuinely change how much people enjoy an experience.",
+      "Brain scans prove that expensive wine is chemically superior to cheap wine.",
+      "Price has no effect on how people experience a product.",
+      "Commentators are right to call the enjoyment an illusion."
+     ],
+     "a": 1,
+     "e": "The author argues that the enjoyment is 'real' though 'influenced by expectation'. The wines were identical, so no chemical difference exists; the author rejects the 'illusion' view, and price clearly does have an effect; nothing suggests lying.",
+     "l": 3
+    },
+    {
+     "q": "Rewilding projects, which reintroduce animals to areas from which they have disappeared, are often justified by the claim that the animals will restore lost ecological processes. Critics argue that ecosystems have changed so much since the animals vanished that their return may produce unpredictable results.\n\nThe critics' argument depends on which of the following assumptions?",
+     "o": [
+      "Reintroduced animals always fail to survive in their new environment.",
+      "No ecosystem has changed since the animals disappeared from it.",
+      "Ecological processes cannot be measured by scientists.",
+      "Supporters of rewilding have never studied ecology.",
+      "The effects of a reintroduced animal depend partly on the current state of the ecosystem."
+     ],
+     "a": 4,
+     "e": "The critics' point is that changes in the ecosystem make outcomes unpredictable, which assumes that the animals' effects depend on present conditions. The other options are extreme, contradict the critics or are irrelevant.",
+     "l": 2
+    },
+    {
+     "q": "GRE Reading Comprehension: A question asks for the 'primary purpose' of a passage. Which answer is most likely correct?",
+     "o": [
+      "One that describes only the first example in the passage",
+      "One that repeats a detail from the final sentence",
+      "One that covers the passage as a whole and matches its tone",
+      "One that states a strong opinion the author never expresses",
+      "One that introduces a topic the passage does not discuss"
+     ],
+     "a": 2,
+     "e": "Primary purpose answers must fit the entire passage and its tone. Choices based on one detail are too narrow; choices with stronger opinions or new topics go beyond the passage.",
+     "l": 1
+    },
+    {
+     "q": "The following passage is followed by a question.\n\nGlaciers are often described as 'rivers of ice', and the comparison is apt in one respect: like water, ice flows downhill under its own weight. In other respects the comparison misleads. A river can carry a leaf many kilometres in a day; a fast-moving glacier may advance only a few metres. And whereas a river's water is constantly replaced, a glacier can preserve the same ice for thousands of years.\n\nThe author's attitude toward the phrase 'rivers of ice' is best described as",
+     "o": [
+      "rejection of it as completely inaccurate",
+      "enthusiasm for it as a perfect description",
+      "indifference to whether it is accurate or not",
+      "acceptance of it as partly useful but limited",
+      "confusion about what the phrase is intended to mean"
+     ],
+     "a": 3,
+     "e": "The author says the comparison is 'apt in one respect' but 'misleads' in others: partly useful but limited. Complete rejection or perfect praise ignores one half; the author is neither indifferent nor confused.",
+     "l": 2
+    },
+    {
+     "q": "The following passage is followed by a question.\n\nGlaciers are often described as 'rivers of ice', and the comparison is apt in one respect: like water, ice flows downhill under its own weight. In other respects the comparison misleads. A river can carry a leaf many kilometres in a day; a fast-moving glacier may advance only a few metres. And whereas a river's water is constantly replaced, a glacier can preserve the same ice for thousands of years.\n\nWhich of the following, if added to the passage, would provide a further example of the way the comparison 'misleads'?",
+     "o": [
+      "Ice deep within a glacier can hold air bubbles trapped when the snow fell centuries ago, whereas river water carries little record of its past.",
+      "Both glaciers and rivers carve valleys as they move downhill over long periods.",
+      "Some rivers begin as meltwater flowing from the front of a glacier.",
+      "Glaciers and rivers both respond to changes in the amount of precipitation.",
+      "Like a river, a glacier moves faster in its centre than along its edges, where friction with the valley walls slows the ice and holds it back."
+     ],
+     "a": 0,
+     "e": "The passage's examples of misleading comparison are differences (speed, renewal). Trapped bubbles preserving old air is another difference related to permanence. The other options describe similarities or connections, which support rather than undermine the comparison.",
+     "l": 3
+    },
+    {
+     "q": "Philosophers have long debated whether a person who acts well only out of fear of punishment deserves moral praise. Some argue that only actions motivated by concern for others are truly moral. Others reply that habits formed under external pressure can, over time, become genuine dispositions, so that a person who first behaved well from fear may later do so from conviction.\n\nThe 'others' mentioned in the passage would most likely agree that",
+     "o": [
+      "fear of punishment is the only reliable motive for good behaviour",
+      "actions motivated by concern for others are never truly moral",
+      "moral praise should be given only to people who were never punished",
+      "the origin of a good habit does not determine whether it can become genuinely moral",
+      "habits formed under pressure always remain mere habits"
+     ],
+     "a": 3,
+     "e": "The 'others' argue that behaviour first motivated by fear can become conviction, so a habit's origin does not settle its later moral status. The remaining options either contradict their view or are not stated by anyone in the passage.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best describes a 'detail' question in GRE Reading Comprehension?",
+     "o": [
+      "A question that asks you to predict what the author will write next",
+      "A question that asks what the passage explicitly states about a specific point",
+      "A question that asks for the meaning of a word without any context",
+      "A question that asks you to evaluate the author's writing style",
+      "A question that asks which outside source the author relied on"
+     ],
+     "a": 1,
+     "e": "Detail questions test what the passage says directly ('According to the passage...'). The answer is found in the text, often in different words. Prediction, context-free definitions, style evaluation and outside sources are not detail questions.",
+     "l": 1
+    },
+    {
+     "q": "Some economists argue that minimum wage increases reduce employment because employers respond to higher labour costs by hiring fewer workers. Studies comparing neighbouring regions, one of which raised its minimum wage, have often found little or no difference in employment. Defenders of the original argument reply that such studies cover only modest increases and short periods, and that larger or longer-lasting effects may not yet have appeared.\n\nThe defenders' reply is best described as",
+     "o": [
+      "conceding that minimum wage increases never affect employment",
+      "providing new data showing large employment losses",
+      "arguing that neighbouring regions are always economically identical",
+      "rejecting the method of comparing neighbouring regions as entirely invalid for studying the effects of any kind of economic policy",
+      "questioning whether the studies' findings can be extended beyond the conditions they examined"
+     ],
+     "a": 4,
+     "e": "The defenders say the studies covered 'only modest increases and short periods', which challenges generalising the results to other conditions. They do not concede the point, present new data, claim identical regions or reject comparison entirely.",
+     "l": 3
+    },
+    {
+     "q": "Medieval cathedrals often took more than a century to build. Because architectural fashions changed during that time, many cathedrals combine styles: a Romanesque nave may lead to a Gothic choir. Visitors who see such buildings as inconsistent overlook that the builders themselves seldom tried to disguise the changes.\n\nThe passage suggests that the mixture of styles in many cathedrals was",
+     "o": [
+      "a deliberate plan made by the original architect at the start",
+      "a sign that the builders lacked skill in Gothic techniques",
+      "a consequence of long construction periods during which tastes changed",
+      "an attempt to hide damage caused by fires and wars",
+      "a feature that visitors in the Middle Ages disliked"
+     ],
+     "a": 2,
+     "e": "The passage links the mixture to construction that lasted over a century while fashions changed. It does not mention an original plan, lack of skill, damage, or medieval visitors' opinions; it says builders did not try to hide the changes.",
+     "l": 1
+    },
+    {
+     "q": "Psychologists distinguish between 'fluid' intelligence, the ability to solve new problems, and 'crystallised' intelligence, accumulated knowledge and skills. Cross-sectional studies, which compare people of different ages at one time, show fluid intelligence peaking in early adulthood. Longitudinal studies, which follow the same people over decades, show a later and smaller decline. One explanation is that cross-sectional studies compare generations that received different amounts of schooling.\n\nWhich of the following, if true, would most support the explanation offered in the last sentence?",
+     "o": [
+      "Average years of schooling rose substantially in each generation included in the cross-sectional studies.",
+      "Crystallised intelligence continues to grow well into middle age in most adults.",
+      "Longitudinal studies lose some participants as the years pass, and those who drop out tend to be the people whose test scores were lower at the start.",
+      "Fluid intelligence can be measured with puzzles that require no prior knowledge.",
+      "People in early adulthood score higher on tests of reading speed than older people."
+     ],
+     "a": 0,
+     "e": "If younger generations had much more schooling, cross-sectional studies would exaggerate age-related decline, which explains why they differ from longitudinal studies. Crystallised intelligence, dropout, test design and reading speed do not address the generational difference.",
+     "l": 3
+    },
+    {
+     "q": "Which statement about the GRE 'select one or more answer choices' format is accurate?",
+     "o": [
+      "Exactly one of the three options is always correct.",
+      "Partial credit is given for each correct option chosen, even if an incorrect option is also selected.",
+      "The format appears only in the Analytical Writing section.",
+      "The test taker must choose every correct option, and no partial credit is given.",
+      "All three options are always correct in this format."
+     ],
+     "a": 3,
+     "e": "In this format, one, two or all three options may be correct, and credit requires selecting all correct options and no incorrect ones. It is a Verbal Reasoning format, not part of Analytical Writing. (This app adapts it to five options, such as 'I and III only'.)",
+     "l": 2
+    },
+    {
+     "q": "The following passage is followed by a question.\n\nThe octopus has a brain, but most of its neurons are located in its arms. Each arm can respond to touch and taste on its own, even reaching for food without direction from the brain. Some researchers describe the octopus as having a 'distributed' nervous system.\n\nAccording to the passage, the octopus's nervous system is called 'distributed' because",
+     "o": [
+      "it has no brain at all and relies only on its arms",
+      "its arms cannot respond to touch or taste",
+      "its brain controls every movement of its arms",
+      "it can only taste food with its mouth",
+      "most of its neurons are located in its arms rather than its brain"
+     ],
+     "a": 4,
+     "e": "The passage says most neurons are in the arms, which can act on their own: the nervous system is spread out. The octopus does have a brain; the arms can respond to touch and taste; they act without direction from the brain.",
+     "l": 1
+    },
+    {
+     "q": "Some scholars hold that the early modern European fascination with 'cabinets of curiosities'—collections mixing fossils, coins, shells and artworks—reflected a disorganised, pre-scientific mind. Others argue that the cabinets embodied a coherent if unfamiliar logic: collectors arranged objects to reveal resemblances and correspondences between the natural and the human-made, an approach later abandoned rather than refuted.\n\nThe phrase 'abandoned rather than refuted' suggests that the second group of scholars believes the cabinets' organising principle",
+     "o": [
+      "was proved false by later scientific experiments",
+      "was never actually used by early modern collectors",
+      "fell out of use without being shown to be mistaken",
+      "has been fully revived by modern museums",
+      "was copied directly from ancient Greek libraries"
+     ],
+     "a": 2,
+     "e": "'Abandoned rather than refuted' means people stopped using the approach, not that it was disproved. The other options contradict the phrase or add claims (revival, Greek libraries) that the passage does not make.",
+     "l": 3
+    },
+    {
+     "q": "A novelist claims that reading fiction increases empathy. In support, she cites a survey in which frequent readers of novels scored higher on an empathy questionnaire than people who rarely read fiction.\n\nWhich of the following, if true, would most strengthen the novelist's claim?",
+     "o": [
+      "People who already score high on empathy questionnaires are more likely than others to choose reading fiction as a hobby in the first place.",
+      "Participants randomly assigned to read short stories for several weeks showed larger gains in empathy than those assigned to read non-fiction.",
+      "Frequent readers of novels also tend to read many newspapers and magazines.",
+      "The empathy questionnaire used in the survey was designed by a group of novelists.",
+      "Many novels describe characters who behave in selfish and unkind ways."
+     ],
+     "a": 1,
+     "e": "Random assignment shows that reading fiction itself produces gains, supporting a causal claim. The second option suggests reverse causation; the third raises a confounder; a questionnaire designed by novelists raises bias concerns; selfish characters are irrelevant.",
+     "l": 2
     }
    ]
   },
@@ -2035,6 +3595,526 @@
      ],
      "a": 2,
      "e": "Poverty is not failure, and a list without explanation does not show learning from mistakes. Each of the other options shows a failure leading to learning or improvement.",
+     "l": 3
+    },
+    {
+     "q": "Issue statement: 'Governments should spend more on preserving historic buildings than on constructing new ones.'\n\nWhich thesis statement takes the clearest position?",
+     "o": [
+      "Governments should usually prioritise preservation, but not when a city urgently needs housing or infrastructure that old buildings cannot provide.",
+      "Historic buildings and new buildings are both found in most cities around the world today.",
+      "There are many strong arguments on both sides of this issue, and since thoughtful people disagree about it, the best essay should simply present both sides fairly and let the reader decide.",
+      "Buildings are important because people live and work in them every single day of the week.",
+      "This is an interesting question that governments have been considering for a very long time."
+     ],
+     "a": 0,
+     "e": "A strong thesis states a position and its limits. The first choice does both. The others describe facts, summarise the debate without taking a side, or comment on the question instead of answering it.",
+     "l": 1
+    },
+    {
+     "q": "On the current GRE, how much time is allowed for the Analyze an Issue task?",
+     "o": [
+      "15 minutes",
+      "45 minutes",
+      "60 minutes",
+      "There is no time limit",
+      "30 minutes"
+     ],
+     "a": 4,
+     "e": "The single Analytical Writing task (Analyze an Issue) has a 30-minute limit. The other times are incorrect; the task is timed.",
+     "l": 1
+    },
+    {
+     "q": "On what scale is the GRE Analytical Writing section reported?",
+     "o": [
+      "130 to 170, in one-point increments",
+      "1 to 10, in whole-point increments",
+      "0 to 6, in half-point increments",
+      "0 to 100, as a percentage",
+      "A to F, as a letter grade"
+     ],
+     "a": 2,
+     "e": "Analytical Writing scores are reported from 0 to 6 in half-point steps. The 130–170 scale is used for Verbal and Quantitative Reasoning; the other scales are not used.",
+     "l": 1
+    },
+    {
+     "q": "Issue statement: 'The best way to learn a subject is to teach it to others.'\n\nWhich sentence would work best as an example supporting the claim that teaching deepens understanding?",
+     "o": [
+      "Teachers in many countries are paid less than other professionals with similar levels of education, which suggests that society does not value teaching as highly as it should.",
+      "Some subjects, such as music and painting, are difficult to teach to large groups of students at once.",
+      "Many people remember a favourite teacher from their school days and the lessons they enjoyed.",
+      "A student who explained fractions to a younger sibling discovered gaps in her own knowledge and filled them before her exam.",
+      "Universities employ professors who both teach classes and carry out research in laboratories and libraries."
+     ],
+     "a": 3,
+     "e": "The first example shows teaching revealing and repairing gaps in understanding, which directly supports the claim. The others concern pay, class size, memories of teachers or university jobs, none of which shows that teaching deepens the teacher's understanding.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence is the best topic sentence for a body paragraph in an Issue essay?",
+     "o": [
+      "In this paragraph, I am going to talk about some of the things that are related to buildings.",
+      "Preserving historic buildings strengthens a community's sense of identity, a benefit that new construction rarely provides.",
+      "Historic buildings are old, and new buildings are new, which is an important difference between them.",
+      "Some people prefer old buildings and other people prefer new buildings, and in a free society each citizen should be allowed to make that choice for himself or herself.",
+      "As everyone knows, buildings have existed for thousands of years in many different civilisations."
+     ],
+     "a": 1,
+     "e": "A topic sentence states a specific claim that supports the thesis. The first option makes such a claim. The others announce the paragraph, state the obvious, avoid a position or rely on a vague generalisation.",
+     "l": 1
+    },
+    {
+     "q": "Which transition best introduces a counterargument in an Issue essay?",
+     "o": [
+      "As a result,",
+      "For example,",
+      "In addition,",
+      "Some may object that",
+      "Similarly,"
+     ],
+     "a": 3,
+     "e": "'Some may object that' signals an opposing view that the writer will then answer. The other transitions signal results, examples, additions or similarities.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following is generally the best way to begin the 30-minute Issue task?",
+     "o": [
+      "Start writing the introduction immediately, without stopping to think about the overall argument, so that no time at all is lost.",
+      "Write the conclusion first and then decide what the body paragraphs will say later.",
+      "Spend a few minutes deciding on a position and listing two or three reasons with examples.",
+      "Copy the issue statement several times so that the rater sees the essay is on topic.",
+      "Spend most of the time memorising impressive vocabulary to use in the essay."
+     ],
+     "a": 2,
+     "e": "A brief plan (position, reasons, examples) produces a focused, organised essay. Writing without a plan risks drifting; copying the prompt adds nothing; vocabulary does not replace reasoning.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following is most likely to lower an Issue essay's score?",
+     "o": [
+      "Using one well-developed example in each body paragraph",
+      "Acknowledging a limitation of the writer's own position and then explaining why the position still holds",
+      "Writing a short conclusion that restates the main argument",
+      "Using a few precise transitions between paragraphs",
+      "Discussing a related but different topic instead of the issue given"
+     ],
+     "a": 4,
+     "e": "Responses that do not address the specific task are scored low. The other features are signs of a strong essay: developed examples, acknowledged limitations, a conclusion and clear transitions.",
+     "l": 1
+    },
+    {
+     "q": "Issue statement: 'Societies benefit more from people who question established ideas than from people who uphold them.'\n\nWhich of the following is a reason rather than an example?",
+     "o": [
+      "Galileo's challenge to accepted views about the heavens led to new discoveries.",
+      "Questioning accepted ideas exposes errors that would otherwise go unnoticed.",
+      "A junior engineer once questioned a bridge design and found a calculation error.",
+      "A student asked why a historical date was accepted and found it had been misread.",
+      "A nurse questioned a hospital routine and reduced infections on her ward."
+     ],
+     "a": 1,
+     "e": "A reason is a general claim explaining why the position is true; examples are specific cases. The first option is a general reason; the others are specific instances that would illustrate it.",
+     "l": 1
+    },
+    {
+     "q": "Which revision makes the sentence 'Competition is bad and stuff' most appropriate for an academic essay?",
+     "o": [
+      "Competition can undermine collaboration, especially when rewards are scarce.",
+      "Competition is very, very bad for all students in every way, and everybody knows this already.",
+      "Competition is bad, as I already said, and stuff like that.",
+      "Competition is something that is not good at all, basically.",
+      "Competition, which is a thing, can be bad and that is bad."
+     ],
+     "a": 0,
+     "e": "The best revision replaces vague, informal wording with a precise claim and a condition. The others remain informal, repetitive or vague.",
+     "l": 1
+    },
+    {
+     "q": "Which statement about the position a writer takes on an Issue statement is accurate?",
+     "o": [
+      "Writers must agree with the statement to receive a high score.",
+      "Writers must disagree with the statement to show critical thinking.",
+      "Writers who only partly agree with the statement always receive a lower score than writers who choose a side.",
+      "Raters reward the position that matches the current scientific consensus.",
+      "Raters judge how well the position is supported, not which side the writer chooses."
+     ],
+     "a": 4,
+     "e": "There is no correct position; scores depend on the quality of reasoning, support, organisation and language. None of the other options reflects how responses are evaluated.",
+     "l": 1
+    },
+    {
+     "q": "In an Issue essay, which of the following is the most appropriate kind of evidence?",
+     "o": [
+      "Exact statistics and percentages invented to make the essay sound more authoritative and scientific",
+      "Specific, plausible examples from history, science, current events or personal experience",
+      "Long quotations copied from memory without any explanation",
+      "References to the rater's own beliefs about the issue",
+      "A list of famous names with no explanation of their relevance"
+     ],
+     "a": 1,
+     "e": "Raters value relevant, well-explained examples. Invented precise statistics undermine credibility; unexplained quotations or name lists do not support the argument; the rater's beliefs are irrelevant.",
+     "l": 1
+    },
+    {
+     "q": "Issue statement: 'Governments should spend more on preserving historic buildings than on constructing new ones.'\n\nWhich sentence best acknowledges and answers a counterargument?",
+     "o": [
+      "Critics argue that preservation diverts scarce public money from urgent housing, and on reflection they are completely right, so the essay's position must be mistaken.",
+      "Critics argue many things, but they are wrong because historic buildings are beautiful.",
+      "Critics argue that preservation diverts money from urgent housing; yet restored buildings can often be converted into homes, serving both goals.",
+      "Some critics do not like old buildings, which is their opinion and does not matter here.",
+      "Preservation is good, and there are no reasonable arguments against it at all."
+     ],
+     "a": 2,
+     "e": "The first choice states a specific objection and answers it with a reason. The second concedes without answering; the third rejects with an unsupported reason; the fourth dismisses the critics; the fifth denies that any counterargument exists.",
+     "l": 2
+    },
+    {
+     "q": "Issue statement: 'Competition among students does more harm than good.'\n\nWhich thesis shows the most nuanced position?",
+     "o": [
+      "Competition is always harmful to students in every subject and at every age, and for this reason it should be banned from all schools immediately and permanently.",
+      "Competition is good for students because life is competitive and they must get used to it.",
+      "Some students like competition and some do not, so it depends on the student.",
+      "Competition harms students when it ranks them against one another for scarce rewards, but it can motivate them when they compete against their own past performance.",
+      "Competition among students is a topic that many educators have discussed for years."
+     ],
+     "a": 3,
+     "e": "A nuanced thesis distinguishes conditions under which the statement holds and does not hold. The first choice does this. The second and third are absolute; the fourth gives no reasoning; the fifth takes no position.",
+     "l": 2
+    },
+    {
+     "q": "Issue statement: 'The best way to learn a subject is to teach it to others.'\n\nA writer argues that teaching is the best way to learn. Which sentence best limits the claim in a reasonable way?",
+     "o": [
+      "Teaching is especially effective once a learner has basic knowledge; a complete beginner has little to explain.",
+      "Teaching is the best way to learn everything, for everyone, in every situation.",
+      "Teaching is useful, but nobody really knows anything about learning.",
+      "Teaching is the best way, unless it is not, depending on many things.",
+      "Teaching works, as all experts in education and psychology have agreed for centuries without a single exception or any serious disagreement."
+     ],
+     "a": 0,
+     "e": "The first option qualifies the claim with a specific condition and explains it. The second overgeneralises; the third undermines the argument; the fourth is vague; the fifth makes an unsupported appeal to universal agreement.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence best uses an example to support a reason, rather than simply naming the example?",
+     "o": [
+      "When the city of Kyoto preserved its old wooden neighbourhoods, tourism grew, giving local businesses income that funded further restoration.",
+      "Kyoto is a city in Japan with many old wooden neighbourhoods and temples.",
+      "Kyoto, Rome, Paris, Istanbul and Cairo are all famous cities with many historic buildings that attract millions of visitors every year.",
+      "Kyoto is an example, and there are many other examples like it around the world.",
+      "Kyoto preserved buildings, which is an example of preserving buildings."
+     ],
+     "a": 0,
+     "e": "Effective support explains how the example proves the point: preservation led to tourism, income and further restoration. The others name cities, list them or repeat the claim without showing a connection.",
+     "l": 2
+    },
+    {
+     "q": "Issue statement: 'Societies benefit more from people who question established ideas than from people who uphold them.'\n\nWhich sentence would best conclude an essay that partly agrees with the statement?",
+     "o": [
+      "In conclusion, questioning established ideas is good for every society, and that is why, after considering all the evidence, I agree completely with the statement.",
+      "In conclusion, there are many people in society, and each of them has different ideas.",
+      "Societies need questioners to expose error, but they also need those who preserve proven ideas; progress depends on the tension between the two.",
+      "To sum up, nobody can say which group is more useful, so the question cannot be answered.",
+      "In conclusion, I have written about questioners and upholders in this essay."
+     ],
+     "a": 2,
+     "e": "A good conclusion restates the qualified position and its reasoning. The second option claims complete agreement, contradicting a partial position; the third is vague; the fourth abandons the position; the fifth only describes the essay.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best describes 'insight' in an Issue essay?",
+     "o": [
+      "Using as many rare and difficult words as possible, so that the rater is impressed by the vocabulary",
+      "Going beyond obvious points, for example by identifying conditions under which a claim fails",
+      "Writing more paragraphs than other test takers usually write",
+      "Agreeing strongly with the statement to show confidence",
+      "Repeating the statement in different words throughout the essay"
+     ],
+     "a": 1,
+     "e": "Insight means analysis that reveals something not obvious, such as limits or implications of the claim. Rare words, length, strong agreement and repetition do not show insight.",
+     "l": 2
+    },
+    {
+     "q": "A writer's paragraph contains this sentence: 'Everyone knows that technology always makes life better.' What is the main problem?",
+     "o": [
+      "It is too short to be included in an essay.",
+      "It uses a transition that is too formal for the GRE.",
+      "It contains a spelling error that would lower the score.",
+      "It is an unsupported overgeneralisation that ignores obvious exceptions.",
+      "It cites too many examples and details for a single sentence in an argumentative essay."
+     ],
+     "a": 3,
+     "e": "'Everyone knows' and 'always' make a sweeping claim without support, and obvious counterexamples exist. Length, formality, spelling and number of examples are not the problem.",
+     "l": 2
+    },
+    {
+     "q": "Which order of paragraphs is most logical for an Issue essay that partly agrees with a statement?",
+     "o": [
+      "Conclusion; introduction; reason for agreeing; limitation of the statement",
+      "Reason for agreeing; conclusion; introduction; limitation of the statement",
+      "Introduction with thesis; conclusion that combines both sides; limitation of the statement; reason for agreeing",
+      "Limitation of the statement; reason for agreeing; introduction; conclusion",
+      "Introduction with thesis; reason for agreeing; limitation of the statement; conclusion that combines both"
+     ],
+     "a": 4,
+     "e": "A clear structure introduces the thesis, develops each side of the qualified position and closes by combining them. The other orders place the introduction or conclusion out of position.",
+     "l": 2
+    },
+    {
+     "q": "Which revision best removes the redundancy in this sentence: 'In my personal opinion, I think that schools should require art classes'?",
+     "o": [
+      "In my personal opinion, schools should require art classes.",
+      "I think that, in my opinion, schools should require art classes.",
+      "Schools should require art classes.",
+      "Personally, I think in my opinion that schools should require art classes.",
+      "My personal opinion is that I think schools should require art classes."
+     ],
+     "a": 2,
+     "e": "'In my personal opinion' and 'I think' say the same thing, and the essay already presents the writer's views. The direct claim is the clearest. The other versions keep at least one redundant phrase.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence contains a grammatical error that a writer should correct during proofreading?",
+     "o": [
+      "Each of the arguments have strengths and weaknesses.",
+      "Each of the arguments has strengths and weaknesses.",
+      "The arguments each have strengths and weaknesses.",
+      "Both arguments have strengths and weaknesses.",
+      "Every argument has its strengths and weaknesses."
+     ],
+     "a": 0,
+     "e": "'Each' is singular, so the verb must be 'has'; 'Each of the arguments have' contains an agreement error. The other sentences are correct: 'The arguments each have' takes the plural subject 'arguments'.",
+     "l": 2
+    },
+    {
+     "q": "Issue statement: 'Competition among students does more harm than good.'\n\nWhich body paragraph plan best develops a reason?",
+     "o": [
+      "Claim: competition is common in modern life. Example: professional sports, business, elections and television quiz shows. Explanation: these activities are popular and familiar to many people around the world.",
+      "Claim: ranking students discourages weaker learners. Example: a class where bottom-ranked students stopped trying. Explanation: ranking makes success seem impossible for some.",
+      "Claim: some people like competition. Example: none. Explanation: it depends.",
+      "Claim: competition is bad. Example: competition is bad. Explanation: it is bad.",
+      "Claim: students go to school. Example: a school. Explanation: schools teach students."
+     ],
+     "a": 1,
+     "e": "A developed paragraph has a specific claim, a relevant example and an explanation linking them. The other plans are vague, missing parts, circular or off-topic.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best explains why a writer should address an opposing view?",
+     "o": [
+      "Raters require every essay to include exactly two opposing views.",
+      "Addressing an opposing view lets the writer avoid taking a clear position of his or her own on the issue.",
+      "Opposing views make an essay longer, and longer essays always score higher.",
+      "The opposing view should replace the writer's own thesis in the conclusion.",
+      "Answering a strong objection shows that the writer's position holds up under challenge."
+     ],
+     "a": 4,
+     "e": "Engaging with objections demonstrates critical thinking and strengthens the argument. There is no required number of opposing views; the writer must still take a position; length alone does not raise scores; the thesis should not be replaced.",
+     "l": 2
+    },
+    {
+     "q": "A writer has about five minutes left in the Issue task and has not written a conclusion. What is the best use of the remaining time?",
+     "o": [
+      "Begin a completely new body paragraph with a new reason.",
+      "Delete the introduction and rewrite it from the beginning.",
+      "Rewrite the entire essay from the beginning using more difficult and impressive vocabulary.",
+      "Write a brief conclusion and use the last minute to correct obvious errors.",
+      "Stop writing, since conclusions are not considered by raters."
+     ],
+     "a": 3,
+     "e": "A short conclusion completes the structure, and quick proofreading removes distracting errors. Starting new sections risks leaving them unfinished; rewriting with difficult words wastes time; conclusions do contribute to organisation.",
+     "l": 2
+    },
+    {
+     "q": "Issue statement: 'Governments should spend more on preserving historic buildings than on constructing new ones.'\n\nWhich sentence best shows analysis of the issue's complexity?",
+     "o": [
+      "The choice is rarely between old and new; adaptive reuse, such as turning a disused mill into a library, can satisfy both cultural and practical needs.",
+      "Old buildings are beautiful and irreplaceable, so governments should always preserve every one of them, whatever the cost and whatever else the money might have been used for.",
+      "New buildings are modern and efficient, so old ones should be replaced whenever possible.",
+      "This issue is very complicated, and there are many factors to consider when deciding.",
+      "Governments spend money on many things, including buildings, roads and schools."
+     ],
+     "a": 0,
+     "e": "The first option challenges the either/or framing of the statement and supports a middle path with an example. The second and third are one-sided; the fourth names complexity without analysing it; the fifth is irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Issue statement: 'The best way to learn a subject is to teach it to others.'\n\nWhich sentence best identifies a hidden assumption in the statement?",
+     "o": [
+      "The statement assumes that teaching is a profession that many people choose.",
+      "The statement assumes that learners have the chance to teach, which many beginners and isolated learners do not.",
+      "The statement assumes that some subjects are more interesting than others.",
+      "The statement assumes that teachers should earn higher salaries than they currently do in most countries of the world.",
+      "The statement assumes that every reader of the essay is a teacher."
+     ],
+     "a": 1,
+     "e": "Claiming that teaching is 'the best way to learn' assumes that learners can teach. Pointing out that many cannot reveals a limit of the claim. The other assumptions are not implied by the statement.",
+     "l": 3
+    },
+    {
+     "q": "Issue statement: 'Societies benefit more from people who question established ideas than from people who uphold them.'\n\nA writer wants to show that the statement does not always hold. Which example is most effective?",
+     "o": [
+      "Many famous scientists, from astronomy to biology, questioned the ideas of their teachers and became well known for discoveries that changed how people understood the world.",
+      "Some people enjoy debating ideas with their friends in their free time.",
+      "Questioning ideas is common in universities and research laboratories.",
+      "History contains many revolutions that changed established ideas.",
+      "In medicine, rigorously upholding tested safety procedures has prevented harm that well-intended but untested innovations could have caused."
+     ],
+     "a": 4,
+     "e": "To show a limit, the writer needs a case where upholding established ideas benefited society, which the medical example provides. The other options support the statement or are irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Issue statement: 'Competition among students does more harm than good.'\n\nWhich sentence best links a specific example back to the thesis?",
+     "o": [
+      "This case is an example of competition in a school.",
+      "This case happened many years ago in another country.",
+      "This case shows that competition becomes harmful when the rewards are so scarce that cooperation no longer makes sense.",
+      "This case is interesting, and many historians, journalists and educators have written about it in books and articles over the years.",
+      "This case could be discussed in many other essays as well."
+     ],
+     "a": 2,
+     "e": "Explaining what the example proves connects it to the thesis about when competition harms. The other sentences only label, date or comment on the example.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best describes the difference between 'sophisticated' and merely 'complicated' language in an Issue essay?",
+     "o": [
+      "Sophisticated language uses only long, rare and academic words, while complicated language uses short and common words that any reader would recognise.",
+      "Sophisticated language avoids all transitions, while complicated language uses many.",
+      "Sophisticated language must include quotations, while complicated language does not.",
+      "Sophisticated language expresses ideas precisely and varies sentence structure for effect, while complicated language may obscure meaning.",
+      "There is no difference; raters reward any sentence that is long."
+     ],
+     "a": 3,
+     "e": "Raters reward clarity, precision and controlled variety. Long or rare words that obscure meaning do not help. Transitions, quotations and sentence length are not the defining features.",
+     "l": 3
+    },
+    {
+     "q": "A student writes: 'Because some students who compete do well, competition is good for all students.' What reasoning problem does this sentence contain?",
+     "o": [
+      "It generalises from some cases to all students without justification.",
+      "It uses a transition word that is too informal for academic writing.",
+      "It contains a spelling error that changes the meaning of the claim.",
+      "It relies on an example that is too detailed for an essay.",
+      "It addresses an opposing view before stating the thesis."
+     ],
+     "a": 0,
+     "e": "Concluding something about 'all students' from 'some students' is a hasty generalisation. The transition, spelling, detail and order are not the problem.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence best shows awareness of how the statement 'might or might not hold true' in different circumstances?",
+     "o": [
+      "Competition sometimes happens in small classes and sometimes in large classes.",
+      "Competition is always good in small classes and always bad in large classes, because the number of students is the only factor that matters in every school.",
+      "There are classes of many different sizes in schools around the world.",
+      "In a small, supportive class, friendly competition may spur effort, whereas in a large, high-stakes system the same competition may breed anxiety and cheating.",
+      "Competition can happen anywhere and at any time, in any class."
+     ],
+     "a": 3,
+     "e": "The first choice contrasts two circumstances and explains why the effect differs, showing how the claim's truth depends on context. The others describe circumstances without analysis or replace one absolute claim with two.",
+     "l": 3
+    },
+    {
+     "q": "Issue statement: 'Governments should spend more on preserving historic buildings than on constructing new ones.'\n\nWhich revision of the following sentence is most precise?\n\n'Old buildings are good for cities in a lot of ways and stuff.'",
+     "o": [
+      "Old buildings are very, very good for cities in lots and lots of different ways, and stuff like that.",
+      "Historic buildings give cities a distinctive character that attracts visitors and residents alike.",
+      "Old buildings are good for cities, like in many ways and things.",
+      "Buildings that are old are good things for cities and other places.",
+      "Old buildings are good for cities in a lot of ways, basically."
+     ],
+     "a": 1,
+     "e": "The best revision names a specific benefit and its effect. The others keep vague language ('lots of ways', 'things', 'basically').",
+     "l": 3
+    },
+    {
+     "q": "During proofreading, a writer notices that two body paragraphs make the same point with different examples. What is the best revision?",
+     "o": [
+      "Leave both paragraphs as they are, since repeating the same point with a second example always strengthens an argument.",
+      "Delete the thesis so that the paragraphs no longer need to support it.",
+      "Move one paragraph into the conclusion without changing it.",
+      "Add a third paragraph making the same point to show confidence.",
+      "Combine them into one paragraph or replace one with a paragraph developing a different reason."
+     ],
+     "a": 4,
+     "e": "Repeating a point does not add depth; combining or replacing improves development. Deleting the thesis, moving a full paragraph into the conclusion or adding more repetition weakens the essay.",
+     "l": 3
+    },
+    {
+     "q": "In an Issue essay, why is it risky to rely on a single extended personal anecdote as the only support?",
+     "o": [
+      "Raters are instructed to give a score of zero to any essay that includes a personal example, however relevant it is to the claim.",
+      "Personal examples are not allowed on the GRE under any circumstances.",
+      "One personal case may not show that the claim holds generally, so the argument can seem narrow.",
+      "Personal anecdotes must always be placed in the introduction.",
+      "Anecdotes make an essay too short to be scored."
+     ],
+     "a": 2,
+     "e": "Personal examples are acceptable, but one case alone may not show that a broad claim is generally true. Raters do not ban personal examples, and there is no rule about where they must appear.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence uses a transition most logically to show a result?",
+     "o": [
+      "Competition encouraged students to hide their notes; consequently, group projects suffered.",
+      "Competition encouraged students to hide their notes; for example, group projects suffered.",
+      "Competition encouraged students to hide their notes; nevertheless, group projects suffered.",
+      "Competition encouraged students to hide their notes; similarly, group projects suffered.",
+      "Competition encouraged students to hide their notes; in contrast, group projects suffered."
+     ],
+     "a": 0,
+     "e": "Hiding notes caused the damage to group projects, so 'consequently' shows the result. 'For example', 'nevertheless', 'similarly' and 'in contrast' signal relationships that do not match the cause and effect.",
+     "l": 2
+    },
+    {
+     "q": "An essay argues for preserving historic buildings. Which sentence would most weaken the essay if left unanswered?",
+     "o": [
+      "Some historic buildings have beautiful decorations on their walls and ceilings.",
+      "Tourists often take photographs of historic buildings during their visits and share them online with friends and family, who may then decide to visit too.",
+      "Historic buildings are found in many countries around the world.",
+      "Preservation costs can be so high that a city must choose between restoring one building and housing hundreds of families.",
+      "Preservation is a word that is used in many different fields."
+     ],
+     "a": 3,
+     "e": "A serious trade-off (high cost versus housing many families) directly challenges the position. The other sentences are neutral or support preservation.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following best describes how to use the instruction that accompanies an Issue statement?",
+     "o": [
+      "Ignore it, because raters read only the issue statement and judge whether the essay agrees or disagrees with it.",
+      "Copy it into the first paragraph instead of writing a thesis.",
+      "Use it only if there is time left after finishing the essay.",
+      "Answer a different instruction that the writer finds easier.",
+      "Follow it closely, because it tells the writer what the response must specifically discuss."
+     ],
+     "a": 4,
+     "e": "Each Issue statement comes with a specific instruction (for example, to discuss the extent of agreement and consider cases where the statement may not hold). Responses that ignore the instruction are scored lower. Copying it, postponing it or replacing it does not meet the task.",
+     "l": 2
+    },
+    {
+     "q": "Which closing sentence is the most effective for an Issue essay?",
+     "o": [
+      "That is all I have to say about this topic, so thank you very much for reading my essay today.",
+      "In conclusion, buildings are things that exist in cities.",
+      "Ultimately, preservation is wise when it serves present needs as well as the past.",
+      "I hope you enjoyed reading this essay about buildings.",
+      "There are many more things that could be said about it."
+     ],
+     "a": 2,
+     "e": "The first sentence restates the qualified position memorably. The others address the reader informally, state the obvious or trail off without a final point.",
+     "l": 1
+    },
+    {
+     "q": "Issue statement: 'The best way to learn a subject is to teach it to others.'\n\nWhich sentence best explains a reason instead of merely restating the claim?",
+     "o": [
+      "Teaching others is the best way to learn because it is the most effective way of learning a subject.",
+      "Explaining an idea forces the explainer to organise it step by step, which exposes any step he or she does not yet understand.",
+      "Learning by teaching is best, and this is true because teaching others is how people learn best.",
+      "Teaching is the best method of learning, since the best way to learn is to teach.",
+      "Teaching others is good for learning, as many people who have taught others would probably agree."
+     ],
+     "a": 1,
+     "e": "A real reason explains the mechanism: organising an explanation reveals gaps in understanding. Three of the other sentences are circular (they repeat the claim as its own reason), and the last relies on a vague appeal to what people would 'probably agree'.",
      "l": 3
     }
    ]

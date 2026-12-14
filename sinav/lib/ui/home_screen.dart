@@ -14,6 +14,7 @@ import 'focus_screen.dart';
 import 'hap_screen.dart';
 import 'library_screen.dart';
 import 'promo_card.dart';
+import 'question_bank_screen.dart';
 import 'quiz_screen.dart';
 import 'app_menu.dart';
 import 'calendar_screen.dart';
@@ -366,6 +367,7 @@ class _QuickGrid extends StatelessWidget {
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.shield_outlined, label: tr('Güvenlik\nmerkezi'), onTap: () => push(const SecurityScreen())),
       QuickTile(icon: Icons.menu_book_outlined, label: tr('Konu\nözetleri'), onTap: () => Shell.go(context, 1)),
       QuickTile(icon: Icons.medication_outlined, label: tr('Hap\nbilgi'), onTap: () => push(HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId)))),
+      QuickTile(icon: Icons.inventory_2_outlined, label: tr('Soru\nbankası'), onTap: () => push(const QuestionBankScreen())),
       QuickTile(icon: Icons.timer_outlined, label: tr('Deneme'), onTap: () => Shell.go(context, 2)),
       QuickTile(
         icon: Icons.sticky_note_2_outlined,

@@ -175,6 +175,9 @@ class Progress extends ChangeNotifier {
   final Map<String, List<int>> topicStats = {}; // konu → [doğru, yanlış]
   final Map<String, int> wrongBook = {}; // soru → yanlış sayısı
 
+  /// Soru bankası: çözülen her sorunun son cevabı (soru → doğru mu).
+  final Map<String, bool> lastAnswers = {};
+
   /// Çözüm yolu: "Neden yanlış yaptım?" (soru → MistakeKind.id).
   final Map<String, String> mistakes = {};
 
@@ -539,6 +542,7 @@ class Progress extends ChangeNotifier {
       s[correct ? 0 : 1]++;
     }
     today.answered++;
+    lastAnswers[q.id] = correct;
     if (correct) {
       today.correct++;
       // Yanlış defterindeki soru doğru çözülürse bir adım iyileşir; iki kez
@@ -847,6 +851,7 @@ class Progress extends ChangeNotifier {
         'known': knownHaps.toList(),
         'topicStats': topicStats,
         'wrong': wrongBook,
+        'last': {for (final e in lastAnswers.entries) e.key: e.value ? 1 : 0},
         'mistakes': mistakes,
         'hints': hintsUsed,
         'selfSolved': selfSolved.toList(),
@@ -948,6 +953,9 @@ class Progress extends ChangeNotifier {
     wrongBook
       ..clear()
       ..addAll({for (final e in ((m['wrong'] as Map?) ?? {}).entries) '${e.key}': (e.value as num).toInt()});
+    lastAnswers
+      ..clear()
+      ..addAll({for (final e in ((m['last'] as Map?) ?? {}).entries) '${e.key}': e.value == 1 || e.value == true});
     mistakes
       ..clear()
       ..addAll({for (final e in ((m['mistakes'] as Map?) ?? {}).entries) '${e.key}': '${e.value}'});

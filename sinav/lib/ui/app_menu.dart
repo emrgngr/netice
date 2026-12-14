@@ -34,6 +34,7 @@ import 'help_screen.dart';
 import 'library_screen.dart';
 import 'mevzuat_screen.dart';
 import 'pro_screen.dart';
+import 'question_bank_screen.dart';
 import 'quiz_screen.dart';
 import 'report.dart';
 import 'scope.dart';
@@ -103,6 +104,8 @@ List<MenuGroup> appMenu(BuildContext context) {
           keywords: 'yapay zeka program'),
     ]),
     MenuGroup(Icons.quiz_rounded, tr('Soru ve deneme'), [
+      MenuEntry(Icons.inventory_2_outlined, tr('Soru bankası'), tr('Sınava, derse, konuya göre tüm sorular; süzgeç ve arama'),
+          _to(const QuestionBankScreen()), keywords: 'soru bankası test çöz konu ders zorluk çözmediklerim'),
       MenuEntry(Icons.timer_outlined, tr('Denemeler'), tr('Süreli deneme, net ve puan'), _tab(2), keywords: 'deneme sınavı'),
       MenuEntry(Icons.person_search_outlined, tr('Benim sınavım'), tr('Yalnız yanlış yaptığın konulardan 20 soru'), openMyExam),
       MenuEntry(Icons.error_outline_rounded, tr('Yanlış defteri'), tr('Yanlışlarını tekrar çöz'), _tab(3), keywords: 'yanlış hata'),

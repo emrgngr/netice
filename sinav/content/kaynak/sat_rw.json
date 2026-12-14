@@ -509,6 +509,526 @@
      "a": 2,
      "e": "Text 2 finds little effect in primary school (consistent with the critics) but a positive association in secondary school, so the critics' view fits only part of the picture. The other options either ignore the age distinction, misstate the findings, or introduce an unrelated topic.",
      "l": 2
+    },
+    {
+     "q": "Glassblower Ines Okafor keeps a notebook of every failed piece she makes. She says the broken vases teach her more than the successful ones, so she treats each failure as ______ rather than as a waste of time.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "an accident",
+      "a lesson",
+      "a secret",
+      "a reward",
+      "a decoration"
+     ],
+     "a": 1,
+     "e": "The text says the failures \"teach her more\", so she sees each one as \"a lesson\". \"An accident\" may describe how a failure happens, but it does not contrast with \"a waste of time\" the way learning does; \"secret\", \"reward\" and \"decoration\" have no support.",
+     "l": 1
+    },
+    {
+     "q": "The hiking trail is usually crowded, but after three days of heavy snow it was almost ______: the ranger counted only two visitors all afternoon.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "deserted",
+      "dangerous",
+      "famous",
+      "congested",
+      "repaired"
+     ],
+     "a": 0,
+     "e": "Only two visitors in an afternoon means the trail was nearly empty: \"deserted\". \"Congested\" means crowded, the usual situation that \"but\" contrasts with; \"dangerous\" may be true after snow, but the evidence after the colon is about the number of visitors, not risk.",
+     "l": 1
+    },
+    {
+     "q": "Because the library's old catalogue listed books only by title, readers looking for works by a particular author often gave up. The new catalogue, which can be searched by author, title or subject, has made finding books far more ______.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "expensive",
+      "mysterious",
+      "convenient",
+      "competitive",
+      "traditional"
+     ],
+     "a": 2,
+     "e": "Readers used to give up; the new catalogue offers several ways to search, so finding books is easier: \"convenient\". \"Traditional\" describes the old system; \"expensive\", \"mysterious\" and \"competitive\" are not suggested.",
+     "l": 1
+    },
+    {
+     "q": "Early reviewers called the architect's library design ______, objecting that its bare concrete walls and lack of ornament made it look more like a warehouse than a place of learning.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "lavish",
+      "whimsical",
+      "fragile",
+      "ornate",
+      "austere"
+     ],
+     "a": 4,
+     "e": "Bare walls and no ornament describe a plain, severe style: \"austere\". \"Lavish\" and \"ornate\" mean richly decorated, the opposite; \"whimsical\" suggests playfulness; \"fragile\" concerns strength, not appearance.",
+     "l": 2
+    },
+    {
+     "q": "The new vaccine had performed well in laboratory animals, but researchers stressed that such results are only ______ of how it will work in people; human trials would be needed to confirm its safety.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "a final guarantee",
+      "an exact copy",
+      "a direct cause",
+      "a tentative indication",
+      "an unwelcome and misleading reminder"
+     ],
+     "a": 3,
+     "e": "Animal results suggest but do not prove how a vaccine works in humans, and further trials are \"needed to confirm\": \"a tentative indication\". \"A final guarantee\" contradicts the need for trials; \"an exact copy\" and \"a direct cause\" overstate the link; \"an unwelcome reminder\" has no support.",
+     "l": 2
+    },
+    {
+     "q": "Economist Rafael Ortiz argues that the town's prosperity was ______: it depended almost entirely on a single factory, so when the factory closed, unemployment tripled within a year.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "inevitable",
+      "widespread",
+      "precarious",
+      "permanent",
+      "deserved"
+     ],
+     "a": 2,
+     "e": "Prosperity that depended on one factory and collapsed when it closed was unstable: \"precarious\". \"Permanent\" contradicts the collapse; \"widespread\" refers to how many people shared it, which the colon does not address; \"inevitable\" and \"deserved\" are unsupported judgements.",
+     "l": 2
+    },
+    {
+     "q": "Historian Mei Lin cautions against reading the merchant's diary as a ______ record of daily life in the port: the merchant wrote it for his business partners and omitted anything that might make them doubt his success.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "biased",
+      "candid",
+      "secret",
+      "detailed",
+      "brief"
+     ],
+     "a": 1,
+     "e": "The merchant left out anything unflattering, so the diary is not frank and open; Lin cautions against treating it as \"candid\". \"Biased\" describes what the diary actually is, so cautioning against reading it as biased would reverse the logic; \"detailed\" and \"brief\" concern length, which is not the issue.",
+     "l": 3
+    },
+    {
+     "q": "Critics have often treated the novelist's comic scenes as mere relief from the book's serious themes. Scholar Amara Diallo argues instead that these scenes ______ those themes, since the characters' jokes repeatedly expose the injustices the novel condemns.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "reinforce",
+      "interrupt",
+      "replace",
+      "ignore",
+      "conceal"
+     ],
+     "a": 0,
+     "e": "\"Instead\" sets Diallo against the view that the comedy is a break from serious themes; if the jokes expose injustice, the comic scenes strengthen the themes: \"reinforce\". \"Interrupt\" restates the critics' view; \"replace\", \"ignore\" and \"conceal\" contradict the claim that the jokes expose injustice.",
+     "l": 3
+    },
+    {
+     "q": "Some biologists had assumed that the cave fish lost their eyes simply because eyes were useless in darkness. Recent work suggests the loss was not merely ______: building and maintaining eyes costs energy, and fish without them may survive better where food is scarce.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "beneficial",
+      "deliberate",
+      "reversible",
+      "incidental",
+      "visible"
+     ],
+     "a": 3,
+     "e": "The earlier view treated eye loss as a side effect of eyes being useless; the new work says losing eyes actually saves energy and helps survival. So the loss was not merely \"incidental\" (a by-product). \"Beneficial\" is what the new work claims, so \"not merely beneficial\" reverses the point; \"deliberate\" wrongly implies intention.",
+     "l": 3
+    },
+    {
+     "q": "The following text is from a short story.\n\nThe bus was late again. Tomas checked his watch, then checked it again, as though looking harder might make the minutes pass more slowly.\n\nAs used in the text, what does the word \"checked\" most nearly mean?",
+     "o": [
+      "stopped",
+      "marked with a tick",
+      "controlled",
+      "left for safekeeping",
+      "looked at"
+     ],
+     "a": 4,
+     "e": "Tomas is glancing at his watch to see the time, so \"checked\" means \"looked at\". \"Stopped\" and \"controlled\" are other senses (as in checking an advance); \"marked with a tick\" and \"left for safekeeping\" refer to lists and coat checks.",
+     "l": 1
+    },
+    {
+     "q": "The following text is from a nineteenth-century travel narrative.\n\nThe captain was a man of few words, but those he spoke carried great weight among the crew; when he declared the storm would pass by morning, no sailor thought to question him.\n\nAs used in the text, what does the word \"carried\" most nearly mean?",
+     "o": [
+      "transported",
+      "lifted",
+      "won",
+      "had",
+      "supported physically"
+     ],
+     "a": 3,
+     "e": "His words \"carried great weight\" means they had great influence, so \"carried\" means \"had\" (possessed). \"Transported\", \"lifted\" and \"supported physically\" take the word literally; \"won\" (as in carrying an election) does not fit \"carried weight\".",
+     "l": 2
+    },
+    {
+     "q": "In her report, the inspector noted that the bridge's main cables were sound but that several smaller supports showed signs of rust and should be replaced within the year.\n\nAs used in the text, what does the word \"sound\" most nearly mean?",
+     "o": [
+      "audible",
+      "in good condition",
+      "sensible",
+      "deep",
+      "complete in every part"
+     ],
+     "a": 1,
+     "e": "The cables are contrasted with rusty supports, so \"sound\" means structurally healthy: \"in good condition\". \"Audible\" relates to noise; \"sensible\" fits advice (\"sound advice\"), not cables; \"deep\" fits sleep; \"complete\" is close but does not express the contrast with damage.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from a 1920s novel.\n\nShe had meant to refuse the invitation, but her aunt's letter was so artfully composed, so full of small flatteries and casual mentions of the other guests, that by the last line her resolve had quite dissolved.\n\nAs used in the text, what does the word \"artfully\" most nearly mean?",
+     "o": [
+      "decoratively",
+      "dishonestly",
+      "artistically",
+      "carelessly",
+      "skilfully"
+     ],
+     "a": 4,
+     "e": "The letter is written with clever technique that changes her mind, so \"artfully\" means \"skilfully\". \"Dishonestly\" is too strong: flattery is persuasive, but nothing shows lies; \"artistically\" and \"decoratively\" suggest visual art; \"carelessly\" is the opposite.",
+     "l": 3
+    },
+    {
+     "q": "The committee's report was praised for its balance. Although it recommended closing two branch libraries, it acknowledged the objections of local residents and did not ______ their concerns as mere nostalgia.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "share",
+      "publish",
+      "dismiss",
+      "investigate",
+      "exaggerate"
+     ],
+     "a": 2,
+     "e": "A balanced report that \"acknowledged the objections\" would not wave them away: it did not \"dismiss\" them as nostalgia. \"Share\" would mean the committee agreed, yet it still recommended closing branches; \"investigate\" and \"publish\" do not fit \"as mere nostalgia\".",
+     "l": 3
+    },
+    {
+     "q": "The following text is from a museum guide.\n\nVisitors entering the Hall of Instruments first see a harp built in 1790. Its frame is carved with leaves and birds, and its strings are made of gut rather than nylon. A recording beside the harp lets visitors hear how it sounded when it was new.\n\nWhich choice best states the main purpose of the text?",
+     "o": [
+      "To describe an exhibit that visitors encounter in the hall",
+      "To explain why nylon strings replaced gut strings",
+      "To argue that old instruments sound better than new ones",
+      "To give instructions for building a carved harp",
+      "To compare the harp with other instruments in the museum"
+     ],
+     "a": 0,
+     "e": "The text describes the harp's appearance, materials and the recording next to it: it describes an exhibit. It does not explain why materials changed, argue about sound quality, give building instructions or compare instruments.",
+     "l": 1
+    },
+    {
+     "q": "The following text is from a newspaper column.\n\nEvery spring, the town's volunteers clean the riverbank. This year, fifty people collected more than two hundred bags of litter in a single morning. Organisers hope that next year's turnout will be even larger and invite all residents to join.\n\nWhich choice best states the main purpose of the text?",
+     "o": [
+      "To criticise residents for repeatedly leaving their litter along the river",
+      "To explain how rivers become polluted over time",
+      "To describe the history of the town's founding",
+      "To report on a community clean-up and encourage future participation",
+      "To argue that the town should hire professional cleaners"
+     ],
+     "a": 3,
+     "e": "The text reports the results of the clean-up and ends with an invitation to join next year. It does not blame residents, explain pollution, discuss history or argue for professional cleaners.",
+     "l": 1
+    },
+    {
+     "q": "Astronomers studying a distant star noticed that its brightness dipped every 3.5 days. They proposed that a planet was passing in front of the star. To test the idea, they measured the star's slight wobble, which matched the pull of a planet orbiting every 3.5 days. [The two independent measurements together made the planet's existence far more convincing than either would alone.]\n\nWhich choice best describes the function of the bracketed sentence in the text as a whole?",
+     "o": [
+      "It introduces the first observation that led to the hypothesis.",
+      "It describes a weakness in the method used to measure brightness.",
+      "It explains why combining the two observations strengthened the astronomers' claim.",
+      "It suggests that the planet's orbit was longer than first thought.",
+      "It states that the astronomers abandoned their original hypothesis."
+     ],
+     "a": 2,
+     "e": "The bracketed sentence evaluates the evidence just described: two independent measurements agree, so the claim is stronger. The dimming was the first observation, mentioned earlier; no weakness, change of orbit or abandoned hypothesis appears.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from an essay about cooking.\n\nRecipes promise certainty: two cups of flour, thirty minutes at 180 degrees. But ovens run hot or cold, flour absorbs more water on humid days, and eggs vary in size. Experienced cooks therefore treat a recipe less as a set of commands than as a starting point for judgement.\n\nWhich choice best states the main purpose of the text?",
+     "o": [
+      "To suggest that recipes should be adapted using a cook's judgement because conditions vary",
+      "To argue that recipes are useless and should be abandoned",
+      "To explain the chemistry of how flour absorbs water",
+      "To give exact instructions for baking bread at 180 degrees",
+      "To criticise cookbook authors for writing recipes that are inaccurate and confusing to follow"
+     ],
+     "a": 0,
+     "e": "The text lists variable conditions and concludes that cooks use recipes as \"a starting point for judgement\". It does not say recipes are useless, explain chemistry in detail, give a full recipe or blame authors; the variation comes from ovens and ingredients, not bad writing.",
+     "l": 2
+    },
+    {
+     "q": "Sociologist Dana Whitfield interviewed 120 people who had moved from cities to small villages. Most said they expected a slower, simpler life. [Many reported instead that village life was busier than they had imagined, filled with committee meetings, shared chores and constant visits from neighbours.] Whitfield suggests that newcomers often confuse a quiet landscape with a quiet social life.\n\nWhich choice best describes the function of the bracketed sentence in the text as a whole?",
+     "o": [
+      "It summarises the method Whitfield used to choose and contact the people she interviewed.",
+      "It presents a finding that contrasts with the expectations described in the previous sentence.",
+      "It explains why people choose to move away from cities.",
+      "It offers a criticism of Whitfield's conclusion.",
+      "It describes the physical landscape of the villages."
+     ],
+     "a": 1,
+     "e": "\"Instead\" signals that the reported busy life contrasts with the expected slower life. The sentence does not describe method, reasons for moving or the landscape, and it supports, rather than criticises, Whitfield's conclusion.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from a speech given at a school's opening.\n\nThis building cost a great deal of money, and it is handsome. But a school is not its walls. A school is a promise that the curiosity of a child will be taken seriously. If we keep that promise, the building will deserve its name; if we break it, no amount of marble will make it a school.\n\nWhich choice best describes the function of the third sentence in the text as a whole?",
+     "o": [
+      "It provides the cost of constructing the building.",
+      "It describes the marble used in the building's design.",
+      "It argues that the building was too expensive.",
+      "It introduces a story about one particular child who later attended the new school.",
+      "It redefines what a school is, shifting attention from the building to its purpose."
+     ],
+     "a": 4,
+     "e": "After saying \"a school is not its walls\", the speaker defines a school as a promise to take curiosity seriously, moving focus from the building to its purpose. The cost is mentioned but not given; marble appears later; the speaker does not call the building too expensive; no single child's story is told.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from a literary essay.\n\nReaders often describe the poet as a nature writer, and her poems are indeed full of herons, marshes and tides. Yet the birds rarely remain birds for long. A heron standing still becomes an image of patience; a tide that returns becomes an image of forgiveness. Nature, in her work, is less a subject than a vocabulary.\n\nWhich choice best describes the overall structure of the text?",
+     "o": [
+      "It acknowledges a common label, then argues that the label misses how the poet uses natural images.",
+      "It lists the birds in the poet's work and ranks them by importance.",
+      "It describes the poet's life and explains how she came to love marshes.",
+      "It compares two poets and concludes that one of them is the better and more careful nature writer.",
+      "It presents a criticism of the poet and then withdraws the criticism."
+     ],
+     "a": 0,
+     "e": "The essay accepts that the poems are \"full of\" nature, then shows that natural images stand for human qualities, concluding that nature is \"a vocabulary\". There is no ranking, biography, second poet or withdrawn criticism; the label is refined, not attacked and withdrawn.",
+     "l": 3
+    },
+    {
+     "q": "Agricultural researchers had long recommended removing all weeds from fields of maize. A three-year trial in Kenya found that leaving a low-growing native plant between maize rows reduced soil erosion and did not lower yields. [The researchers note that the result may not hold in drier regions, where the plant could compete with maize for water.] They plan further trials in two semi-arid districts.\n\nWhich choice best describes the function of the bracketed sentence in the text as a whole?",
+     "o": [
+      "It states the main recommendation that the researchers now reject.",
+      "It provides data showing that maize yields increased in the trial.",
+      "It limits the scope of the trial's finding and helps explain why further trials are planned.",
+      "It argues that native plants should be removed from all fields because they always compete with maize.",
+      "It describes the method used to measure soil erosion."
+     ],
+     "a": 2,
+     "e": "The sentence warns that the result may not apply in drier places, which explains the plan to test in semi-arid districts. Yields did not increase (they were not lowered); the old recommendation appears in the first sentence; no measurement method is described.",
+     "l": 3
+    },
+    {
+     "q": "The following text is from a history of mapmaking.\n\nThe mapmakers of the 1500s were not merely recording coastlines; they were making claims. A line drawn across an unexplored interior told rival kingdoms where one crown's authority supposedly began. [Many such lines ran through land that no European had ever seen.] The maps were, in this sense, arguments presented as facts.\n\nWhich choice best describes the function of the bracketed sentence in the text as a whole?",
+     "o": [
+      "It introduces a new topic about the explorers who visited the interior.",
+      "It argues that the mapmakers were careful to record only what they observed.",
+      "It explains the technical method used to draw coastlines.",
+      "It provides a detail that supports the claim that the maps asserted more than mapmakers knew.",
+      "It suggests that rival kingdoms rejected all such maps."
+     ],
+     "a": 3,
+     "e": "Lines through land \"no European had ever seen\" show that maps claimed authority beyond actual knowledge, supporting \"arguments presented as facts\". The sentence does not shift to explorers, praise careful observation (it implies the opposite) or describe technique.",
+     "l": 3
+    },
+    {
+     "q": "Text 1\nMany parents limit their children's screen time because they believe screens harm attention spans.\n\nText 2\nA large study found that the type of screen activity mattered more than total time. Children who used screens mostly for creative projects, such as making music or videos, showed no drop in attention.\n\nBased on the texts, how would the author of Text 2 most likely respond to the parents described in Text 1?",
+     "o": [
+      "By agreeing that any amount of screen time damages attention",
+      "By recommending that children stop making music and videos because these activities harm their attention",
+      "By arguing that attention spans cannot be measured",
+      "By claiming that parents should allow unlimited screen time",
+      "By suggesting that what children do on screens may matter more than how long they use them"
+     ],
+     "a": 4,
+     "e": "Text 2 finds that \"the type of screen activity mattered more than total time\", so its author would point parents toward the kind of activity. The study does not say all screen time harms attention, oppose creative uses, reject measurement or recommend unlimited use.",
+     "l": 1
+    },
+    {
+     "q": "Text 1\nSome city planners argue that wider roads reduce traffic jams because they give cars more space.\n\nText 2\nTraffic studies in several cities show that when roads are widened, more people choose to drive, and within a few years the roads are as crowded as before.\n\nWhich choice best describes how Text 2 relates to Text 1?",
+     "o": [
+      "Text 2 repeats the planners' argument using different words.",
+      "Text 2 presents evidence that challenges the planners' expectation in Text 1.",
+      "Text 2 explains how to build wider roads more cheaply.",
+      "Text 2 agrees that wider roads permanently end traffic jams and suggests building even more of them.",
+      "Text 2 describes a city that has no traffic problems."
+     ],
+     "a": 1,
+     "e": "Text 1 expects wider roads to reduce jams; Text 2 shows that traffic returns, which challenges that expectation. It does not repeat the argument, discuss costs, agree with it or describe a city without traffic.",
+     "l": 1
+    },
+    {
+     "q": "Text 1\nArchaeologist Selin Aydın argues that the large stone circle at the site was built as a calendar: on the longest day of the year, the rising sun appears exactly between two of its tallest stones.\n\nText 2\nAlignments with the sun can arise by chance at almost any large monument with many stones. Before treating an alignment as intentional, researchers should show that it is more precise than random arrangements of the same stones would produce.\n\nBased on the texts, how would the author of Text 2 most likely respond to Aydın's argument?",
+     "o": [
+      "By agreeing that any solar alignment proves a monument was a calendar",
+      "By asking whether the alignment is more exact than chance alone would explain",
+      "By arguing that the stone circle was never used by people",
+      "By claiming that the sun does not rise between the stones",
+      "By suggesting that the circle was built more recently than Aydın believes"
+     ],
+     "a": 1,
+     "e": "Text 2 warns that alignments can be accidental and asks for a comparison with random arrangements; its author would want that test applied to Aydın's claim. Text 2 does not deny the alignment, the monument's use or its date, and it rejects the idea that any alignment is proof.",
+     "l": 2
+    },
+    {
+     "q": "Text 1\nEconomist Jonas Berg argues that four-day work weeks raise productivity, citing companies whose output per hour rose after the change.\n\nText 2\nMost companies that have tried a four-day week did so voluntarily, and they tend to be firms whose managers already expected success. Such firms may also have introduced other changes, like new software, at the same time.\n\nBased on the texts, what would the author of Text 2 most likely say about the evidence Berg cites?",
+     "o": [
+      "It proves that productivity falls when the working week is shortened.",
+      "It is irrelevant because output per hour cannot be measured.",
+      "It shows that new software reduces productivity.",
+      "It confirms that every company should adopt a four-day week.",
+      "It may not show that the shorter week itself caused the rise in productivity."
+     ],
+     "a": 4,
+     "e": "Text 2 points to self-selection and simultaneous changes, both reasons the rise might not be caused by the shorter week. It does not claim productivity falls, reject measurement, criticise software or endorse universal adoption.",
+     "l": 2
+    },
+    {
+     "q": "Text 1\nFor years, nutrition guidelines warned against eating eggs because they contain cholesterol, which was thought to raise blood cholesterol directly.\n\nText 2\nLater research found that for most people, cholesterol eaten in food has a modest effect on blood cholesterol compared with factors such as saturated fat intake and genetics. Many guidelines have since dropped strict limits on eggs.\n\nWhich choice best describes a difference in how the two texts present eggs?",
+     "o": [
+      "Text 1 describes eggs as a concern based on an older assumption, while Text 2 reports evidence that the concern was overstated for most people.",
+      "Text 1 recommends eggs for most people, while Text 2 warns against them.",
+      "Both texts claim that eggs have no effect at all on health.",
+      "Text 1 discusses genetics, while Text 2 discusses only saturated fat.",
+      "Text 1 relies on recent research about genetics, whereas Text 2 relies on older and simpler assumptions about cholesterol in food."
+     ],
+     "a": 0,
+     "e": "Text 1 reports the earlier warning; Text 2 says the effect is \"modest\" for most people and that limits were dropped. Text 1 does not recommend eggs; neither text says eggs have no effect; genetics appears in Text 2, not Text 1; Text 2 ranks saturated fat as more important.",
+     "l": 2
+    },
+    {
+     "q": "Text 1\nLiterary scholar Hana Kim argues that the anonymous eighteenth-century novel was written by a woman, pointing to its detailed knowledge of household management and its sympathetic female characters.\n\nText 2\nAttributing authorship on the basis of subject matter is risky. Male novelists of the period often wrote about domestic life, and many created sympathetic heroines. Stronger evidence would come from letters, publishers' records or distinctive habits of spelling and punctuation that can be matched to known writers.\n\nBased on the texts, how would the author of Text 2 most likely evaluate Kim's argument?",
+     "o": [
+      "As proven by the publishers' records of the period",
+      "As mistaken because the novel contains no female characters and says nothing at all about household management",
+      "As relying on features that do not reliably distinguish women writers from men of the period",
+      "As correct, since only women wrote about household management",
+      "As irrelevant because the novel was written in the nineteenth century"
+     ],
+     "a": 2,
+     "e": "Text 2 says subject matter is weak evidence because men also wrote about domestic life and sympathetic heroines, exactly Kim's evidence. Text 2 does not cite records proving anything, deny female characters, accept Kim's premise or change the date.",
+     "l": 3
+    },
+    {
+     "q": "Text 1\nMarine ecologist Paulo Reis reports that sea otters returning to an estuary ate large numbers of crabs, and that seagrass in the estuary recovered soon after. He concludes that otters helped the seagrass by reducing crab numbers, since crabs eat the small sea slugs that clean algae off seagrass leaves.\n\nText 2\nResearchers at the same estuary found that seagrass recovered mainly in areas where otters fed most often, while areas the otters avoided showed little change, even though water quality improved across the whole estuary during the same period.\n\nWhich choice best describes how the findings in Text 2 relate to Reis's conclusion in Text 1?",
+     "o": [
+      "They undermine it by showing that improved water quality across the whole estuary was the main cause of the recovery.",
+      "They are unrelated to it because they concern a different estuary.",
+      "They contradict it by showing that otters avoided the seagrass entirely.",
+      "They support it by showing that recovery tracked otter activity rather than estuary-wide changes.",
+      "They support it by showing that crabs eat seagrass directly."
+     ],
+     "a": 3,
+     "e": "If improved water quality had driven the recovery, it would appear everywhere; instead, recovery was concentrated where otters fed, supporting Reis. The study is at the same estuary; otters fed in seagrass areas; Text 1's mechanism is that crabs eat sea slugs, not seagrass.",
+     "l": 3
+    },
+    {
+     "q": "Text 1\nSome historians claim that the printing press quickly made books affordable to ordinary people in fifteenth-century Europe.\n\nText 2\nPrinted books were indeed cheaper than hand-copied manuscripts. Yet surviving price records show that even a small printed book cost several days' wages for a labourer well into the 1500s, and most early buyers were clergy, lawyers and merchants.\n\nBased on the texts, how would the author of Text 2 most likely describe the claim in Text 1?",
+     "o": [
+      "As correct, because labourers bought most early printed books",
+      "As false, because printed books cost more than manuscripts",
+      "As exaggerating how quickly printed books reached ordinary buyers",
+      "As irrelevant, because price records from the period do not survive",
+      "As accurate for clergy but false for merchants"
+     ],
+     "a": 2,
+     "e": "Text 2 accepts that printed books were cheaper but shows they stayed expensive for labourers, so the claim that they \"quickly\" became affordable is overstated. Text 2 says printed books were cheaper, that price records survive, and that both clergy and merchants were early buyers.",
+     "l": 3
+    },
+    {
+     "q": "The following text is from a science magazine.\n\nOn a windless night, a spider can still travel hundreds of kilometres. Researchers have shown that some spiders release silk threads that respond to the Earth's weak electric field, which lifts them into the air even without wind. This process, called ballooning, helps explain how spiders reach remote islands.\n\nWhich choice best states the main purpose of the text?",
+     "o": [
+      "To argue that spiders are more intelligent than other insects",
+      "To describe a way spiders travel and how it accounts for their presence on remote islands",
+      "To warn readers about the dangers posed by spiders that travel long distances through the air at night",
+      "To explain how scientists measure wind speed at night",
+      "To compare spider silk with materials made by humans"
+     ],
+     "a": 1,
+     "e": "The text explains ballooning and ends by linking it to spiders reaching islands. It makes no claim about intelligence (spiders are not insects in any case), gives no warning, does not discuss measuring wind and makes no comparison with human materials.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from a letter.\n\nI must apologise for my long silence. The harvest kept us in the fields from dawn until dark, and by evening my hands were too stiff to hold a pen. Now that the barns are full, I have time to write properly.\n\nWhich choice best describes the function of the second sentence in the text as a whole?",
+     "o": [
+      "It describes the writer's plans for the next harvest.",
+      "It complains that the harvest was smaller than expected.",
+      "It asks the reader to visit the farm.",
+      "It explains how barns are built.",
+      "It gives the reason for the writer's delay in writing."
+     ],
+     "a": 4,
+     "e": "After apologising for \"long silence\", the writer explains why: long days of harvest work and stiff hands. There are no future plans, complaints about size, invitations or building descriptions.",
+     "l": 1
+    },
+    {
+     "q": "Many people think of deserts as lifeless. In fact, after a rare rain, seeds that have waited in the sand for years sprout within days, and the ground can be covered with flowers for a few weeks.\n\nWhich choice best describes the overall structure of the text?",
+     "o": [
+      "It describes a scientific experiment step by step.",
+      "It lists the causes of rainfall in deserts.",
+      "It tells the history of a famous desert.",
+      "It states a common belief and then gives an example that contradicts it.",
+      "It compares two types of desert flowers and explains which one survives dry periods better."
+     ],
+     "a": 3,
+     "e": "\"Many people think\" introduces a belief (deserts are lifeless); \"In fact\" introduces the blooming desert, which contradicts it. There is no experiment, list of causes, history or comparison of flowers.",
+     "l": 1
+    },
+    {
+     "q": "The following text is from a novel.\n\nGrandmother never threw anything away. String, buttons and jars filled every drawer, and when the neighbours mocked her, she only smiled. Then came the winter the shops closed, and it was Grandmother's drawers that kept half the street supplied.\n\nWhich choice best describes the function of the final sentence in the text as a whole?",
+     "o": [
+      "It shows that a habit others mocked eventually proved valuable.",
+      "It explains why the neighbours disliked the narrator's grandmother.",
+      "It describes how the shops in the town were organised.",
+      "It reveals that the grandmother regretted keeping so many objects.",
+      "It introduces a new character who becomes the narrator's friend."
+     ],
+     "a": 0,
+     "e": "The final sentence reverses the earlier mockery: the saved items helped the whole street when shops closed. It does not explain dislike, describe shops, show regret or introduce a new character.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from an essay on museums.\n\nA museum label is rarely noticed and almost never remembered, yet it does a great deal of quiet work. By choosing to call an object \"a ritual mask\" rather than \"a carved face\", the label tells visitors what kind of attention to give it, which questions are worth asking and, often, whose story the object belongs to.\n\nWhich choice best describes the main purpose of the text?",
+     "o": [
+      "To recommend that museums remove their labels entirely so that visitors can judge each object freely for themselves",
+      "To argue that an overlooked feature of museums strongly shapes how visitors understand objects",
+      "To explain how ritual masks were carved and used",
+      "To criticise visitors for not reading museum labels carefully",
+      "To describe the history of museum labelling practices"
+     ],
+     "a": 1,
+     "e": "The text says labels are \"rarely noticed\" yet guide attention, questions and ownership of stories: an overlooked feature with strong influence. It does not recommend removing labels, explain mask-making, blame visitors or give a history.",
+     "l": 3
+    },
+    {
+     "q": "The following text is from a biography.\n\nThe engineer's notebooks show a man who distrusted his own enthusiasm. Next to each bold proposal he wrote, in smaller handwriting, a list headed \"Reasons this may fail.\" [Some lists ran to three pages; one, for a bridge that still stands today, ran to eleven.]\n\nWhich choice best describes the function of the bracketed sentence in the text as a whole?",
+     "o": [
+      "It suggests that the engineer's bridges usually failed.",
+      "It contradicts the earlier claim that the engineer distrusted his own enthusiasm for bold and ambitious proposals.",
+      "It provides specific details that illustrate how thoroughly the engineer questioned his own ideas.",
+      "It explains why the engineer wrote in smaller handwriting.",
+      "It introduces the engineer's rivals and their criticisms."
+     ],
+     "a": 2,
+     "e": "The lengths of the lists (three pages, eleven pages) show how seriously he tested his proposals, illustrating his distrust of enthusiasm. The bridge \"still stands\", so failure is not suggested; the detail supports, not contradicts, the claim; handwriting size and rivals are not explained.",
+     "l": 3
+    },
+    {
+     "q": "The following text is adapted from a 1902 short story.\n\nThe old clockmaker worked slowly, and the townspeople complained of the delay. But when they compared his clocks with those from the city, which ran fast or slow within a month, they found his kept perfect time for years. After that, nobody hurried him.\n\nAs used in the text, what does the word \"kept\" most nearly mean?",
+     "o": [
+      "stored",
+      "owned",
+      "delayed",
+      "celebrated",
+      "maintained"
+     ],
+     "a": 4,
+     "e": "Clocks that \"kept perfect time\" maintained accurate time. \"Stored\" and \"owned\" are other senses of \"keep\"; \"delayed\" contradicts accuracy; \"celebrated\" fits \"keep a holiday\", not time.",
+     "l": 2
+    },
+    {
+     "q": "Because the documentary relies almost entirely on interviews with the company's former executives, critics argue that its account of the company's collapse is necessarily ______: it presents the events from a single, interested point of view.\n\nWhich choice completes the text with the most logical and precise word or phrase?",
+     "o": [
+      "partial",
+      "fictional",
+      "outdated",
+      "technical",
+      "exhaustive"
+     ],
+     "a": 0,
+     "e": "A film based on one group with an interest in the story gives an incomplete, one-sided account: \"partial\" (both incomplete and biased). \"Exhaustive\" is the opposite; \"fictional\" is too strong, since interviews are real; \"outdated\" and \"technical\" are unsupported.",
+     "l": 3
+    },
+    {
+     "q": "Text 1\nMany coaches believe athletes should stretch for several minutes before every practice to prevent injury.\n\nText 2\nSeveral studies have found that static stretching before exercise does little to prevent injuries. A gradual warm-up, such as light jogging, appears more useful.\n\nBased on the texts, the author of Text 2 would most likely recommend that the coaches in Text 1",
+     "o": [
+      "stop all forms of exercise before practice",
+      "add more static stretching after every practice",
+      "ask athletes to sprint at full speed immediately",
+      "consider replacing long static stretches with a gradual warm-up",
+      "ignore injury prevention completely"
+     ],
+     "a": 3,
+     "e": "Text 2 says static stretching does little and a gradual warm-up is more useful, so its author would suggest switching. It does not recommend stopping exercise, adding stretching, sprinting at once or ignoring injuries.",
+     "l": 1
     }
    ]
   },
@@ -978,6 +1498,526 @@
      ],
      "a": 0,
      "e": "The critic suggests funding and equipment explain the link. If the link remains when those factors are held similar, the critic's alternative explanation is weakened. The second option actually supports the critic; preferences, shared nurses and yearly variation do not address the confounding factor.",
+     "l": 3
+    },
+    {
+     "q": "Many desert lizards are active only in the early morning and late afternoon. During the hottest hours, they rest in burrows, where the temperature can be more than 20 degrees cooler than on the surface.\n\nWhich choice best states the main idea of the text?",
+     "o": [
+      "Desert lizards prefer to hunt during the hottest hours of the afternoon, when prey is easiest to find.",
+      "Burrows in the desert are usually warmer than the surface during the day.",
+      "Desert lizards spend the whole day searching for food on the hot surface.",
+      "Lizards cannot survive in any environment where temperatures rise sharply.",
+      "Desert lizards avoid the hottest part of the day by resting in cooler burrows."
+     ],
+     "a": 4,
+     "e": "The text says lizards are active in cooler hours and rest in cooler burrows during the heat. The burrows are cooler, not warmer; lizards rest, not hunt, in the hottest hours; the text does not claim lizards cannot survive heat.",
+     "l": 1
+    },
+    {
+     "q": "Potter Lucía Fernández mixes ash from her own fireplace into her glazes. She says the ash gives each pot slightly different colours, because the wood she burns changes from week to week.\n\nAccording to the text, why do Fernández's pots have slightly different colours?",
+     "o": [
+      "She paints each pot by hand with a different brush and a different pattern, so that no two are alike.",
+      "She buys her glazes from several different suppliers each month.",
+      "Her kiln heats unevenly because it is very old and difficult to control.",
+      "The ash she uses comes from different kinds of wood burned at different times.",
+      "Customers ask her to change the colours of the pots she makes for them."
+     ],
+     "a": 3,
+     "e": "Fernández explains that the colour varies \"because the wood she burns changes from week to week\". The other options mention brushes, suppliers, the kiln and customers, none of which the text gives as the reason.",
+     "l": 1
+    },
+    {
+     "q": "The following text is from a children's novel.\n\nPip had never been on a train before. He pressed his nose to the window and counted cows, rivers and church towers until his mother laughed and said he would run out of numbers before they reached the city.\n\nBased on the text, how does Pip feel about the train journey?",
+     "o": [
+      "He is bored and wishes the trip would end soon.",
+      "He is excited and fascinated by what he sees.",
+      "He is frightened by the speed of the train.",
+      "He is annoyed that his mother keeps laughing at him.",
+      "He is tired and keeps falling asleep against the window."
+     ],
+     "a": 1,
+     "e": "Pressing his nose to the window and counting everything shows eager interest. Nothing suggests boredom, fear, irritation or sleepiness; his mother's laugh is affectionate.",
+     "l": 1
+    },
+    {
+     "q": "Researchers hypothesise that honeybees remember the colour of flowers that gave them sugar water and return to that colour more often.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+     "o": [
+      "Bees visited both blue and yellow discs equally often when neither disc held any sugar water.",
+      "Bees collected more sugar water on warm days than on cold days, regardless of the colour of the disc that held the sugar water.",
+      "Bees trained with sugar water on blue discs later landed on blue discs more often than on yellow ones, even when no sugar was present.",
+      "Some bees in the experiment never landed on any disc, whatever its colour.",
+      "Blue discs were placed closer to the hive than yellow discs in every trial."
+     ],
+     "a": 2,
+     "e": "If bees remember the rewarded colour, they should choose it even without a reward, as the blue-disc result shows. Equal visits would weaken the hypothesis; temperature and inactive bees are irrelevant; distance from the hive would be an alternative explanation, not support.",
+     "l": 2
+    },
+    {
+     "q": "Historian Kofi Mensah claims that the nineteenth-century newspaper The Coastal Herald was read mainly by merchants rather than farmers.\n\nWhich finding, if true, would most strongly support Mensah's claim?",
+     "o": [
+      "Most pages of the paper were filled with shipping schedules, commodity prices and advertisements for imported goods.",
+      "The paper was printed on cheap paper that has not survived well in archives.",
+      "Farmers in the region often met at weekly markets to exchange news and gossip.",
+      "The paper's editor was born in a small farming village far from the coast.",
+      "The Coastal Herald was published once a week, usually on a Monday morning."
+     ],
+     "a": 0,
+     "e": "Content aimed at trade (shipping, prices, imported goods) suggests a merchant readership. Paper quality, the publication day and the editor's birthplace say nothing about readers; farmers meeting at markets does not show which newspaper they read.",
+     "l": 2
+    },
+    {
+     "q": "A team of ecologists claims that urban foxes are less afraid of people than rural foxes.\n\nWhich finding, if true, would most directly weaken the team's claim?",
+     "o": [
+      "Urban foxes eat more food from rubbish bins than rural foxes do, especially during the coldest months of winter.",
+      "Rural foxes have larger territories than urban foxes in most of the regions studied.",
+      "When approached by a person, urban and rural foxes fled at the same average distance.",
+      "Urban foxes are more often seen by people because cities have more people.",
+      "Some rural foxes have been photographed near farmhouses at night."
+     ],
+     "a": 2,
+     "e": "Fear of people can be measured by how early an animal flees. If both groups flee at the same distance, there is no evidence of a difference in fear. Diet and territory size do not measure fear; being seen more often reflects the number of people, not fear.",
+     "l": 2
+    },
+    {
+     "q": "Literary critic Odile Marchand argues that the narrator of the novel The Glass Harbour is unreliable: the narrator claims to have been calm during the crisis, but the details the narrator includes suggest otherwise.\n\nWhich quotation from the novel would best support Marchand's argument?",
+     "o": [
+      "\"The harbour was quiet that evening, and the boats rocked gently against the stone wall.\"",
+      "\"I remained entirely composed, though I later noticed I had buttoned my coat wrongly and left the house without my shoes.\"",
+      "\"My sister always said I was the calmest person in the family, and on that night, at least, I believe I proved her entirely right.\"",
+      "\"When the alarm sounded, I walked to the window and watched the lights moving along the shore.\"",
+      "\"Everyone in the town agreed afterwards that the crisis had been handled very well.\""
+     ],
+     "a": 1,
+     "e": "The best support shows the gap between the narrator's claim of calm and revealing details: claiming composure while leaving without shoes. The sister's comment supports the claim of calm rather than undermining it; the others describe setting or others' views without creating the contradiction.",
+     "l": 3
+    },
+    {
+     "q": "Physicist Lars Holm hypothesises that the unusual hum heard in the town is caused by vibrations from a factory's cooling fans rather than by underground water.\n\nWhich finding, if true, would most strongly support Holm's hypothesis?",
+     "o": [
+      "The hum is louder in some parts of the town than in others, especially near the river.",
+      "Residents first reported the hum several years after a new road carrying heavy lorries was built along the edge of the town.",
+      "Underground water is present beneath many towns that do not report any hum at all.",
+      "The factory produces equipment that is sold to many countries in the region.",
+      "The hum stopped during a week when the factory was closed for repairs and returned when the fans were switched back on."
+     ],
+     "a": 4,
+     "e": "A hum that stops when the fans stop and returns when they restart links it directly to the fans. Variation by location is ambiguous (the river could suggest water); the road is a different cause; water under other towns is weak evidence; exports are irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Researchers surveyed 800 commuters about how they travel to work.\nMode of travel | Share of commuters | Average travel time (minutes)\nCar | 45% | 32\nBus | 25% | 41\nBicycle | 15% | 22\nWalking | 10% | 18\nTrain | 5% | 36\n\nThe researchers note that cycling was the second-fastest way to travel, with an average travel time of ______\n\nWhich choice most effectively uses data from the table to complete the statement?",
+     "o": [
+      "15 minutes, shorter than every other mode of travel.",
+      "32 minutes, ten minutes longer than travelling by car.",
+      "22 minutes, longer than the 32 minutes for travelling by car.",
+      "22 minutes, longer only than the 18 minutes for walking.",
+      "41 minutes, which was the longest of all five modes of travel."
+     ],
+     "a": 3,
+     "e": "Cycling averaged 22 minutes; only walking (18) was faster, so cycling was second-fastest. 15% is cycling's share, not its time; 32 minutes is the car time; 22 is shorter, not longer, than 32; 41 is the bus time.",
+     "l": 2
+    },
+    {
+     "q": "Researchers surveyed 800 commuters about how they travel to work.\nMode of travel | Share of commuters | Average travel time (minutes)\nCar | 45% | 32\nBus | 25% | 41\nBicycle | 15% | 22\nWalking | 10% | 18\nTrain | 5% | 36\n\nBased on the table, how many of the surveyed commuters travelled by bus?",
+     "o": [
+      "200",
+      "25",
+      "45",
+      "328",
+      "360"
+     ],
+     "a": 0,
+     "e": "25% of 800 commuters is 0.25 × 800 = 200. The figure 25 is the percentage itself, 45 is the car percentage, and 360 is the number travelling by car (45% of 800). 328 is not supported by any calculation from the table.",
+     "l": 2
+    },
+    {
+     "q": "A nutrition researcher reports the following results from a twelve-week study.\nGroup | Average daily steps | Change in resting heart rate (beats per minute)\nGroup A | 4,000 | −1\nGroup B | 7,000 | −4\nGroup C | 10,000 | −6\nGroup D | 13,000 | −6\n\nThe researcher concludes that increasing daily steps was associated with a lower resting heart rate, but that the benefit appeared to level off at higher step counts.\n\nWhich choice best describes data from the table that support the researcher's conclusion?",
+     "o": [
+      "Heart rate fell more as steps rose from 4,000 to 10,000, but Group D, at 13,000 steps, showed no further drop beyond Group C.",
+      "Group A walked the fewest steps and showed the smallest drop in resting heart rate of all the groups.",
+      "Every group in the study recorded a drop in resting heart rate during the twelve weeks.",
+      "Group D walked more steps than any other group and had the largest drop in heart rate.",
+      "Group B's drop of 4 beats per minute was greater than Group A's drop of 1 beat per minute, showing that more steps lowered heart rate."
+     ],
+     "a": 0,
+     "e": "The conclusion has two parts: a larger drop with more steps, and a levelling off. Only the first option covers both (−1, −4, −6, then −6 again at 13,000). Group D did not have a larger drop than Group C; the other choices are accurate but support only the first part.",
+     "l": 3
+    },
+    {
+     "q": "A study tracked the number of bird species seen in four parks before and after native plants were introduced.\nPark | Species before | Species after\nNorthfield | 18 | 27\nRiverside | 22 | 30\nOakwood | 15 | 16\nHill Park | 20 | 29\n\nThe study's authors claim that introducing native plants was followed by an increase of at least eight species in most of the parks. Which choice best describes how the data relate to this claim?",
+     "o": [
+      "They contradict it, because Oakwood gained only a single species after the native plants were introduced.",
+      "They support it, because every park gained at least eight species.",
+      "They contradict it, because Riverside had the most species before the change.",
+      "They neither support nor contradict it, because the parks differ in size.",
+      "They support it, because three of the four parks gained eight or more species."
+     ],
+     "a": 4,
+     "e": "Gains: Northfield 9, Riverside 8, Oakwood 1, Hill Park 9. Three of four parks gained at least 8 species, which is \"most\". Oakwood is an exception but does not contradict a claim about most parks; not every park gained eight; starting counts and park size do not affect the claim.",
+     "l": 3
+    },
+    {
+     "q": "Snow leopards live in the high mountains of Central Asia, where prey is scarce. A single snow leopard may need a territory of more than 1,000 square kilometres to find enough food. Because of this, ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "snow leopards usually live in large groups that share one small territory.",
+      "snow leopards are often found hunting in crowded lowland cities.",
+      "prey animals are more common in the high mountains than in valleys.",
+      "only a small number of snow leopards can live in any given mountain range.",
+      "snow leopards rarely need to travel far to find their food."
+     ],
+     "a": 3,
+     "e": "If each leopard needs a huge territory, few leopards fit in one mountain range. Large groups in small territories and short travel contradict the text; lowland cities and abundant prey are unsupported.",
+     "l": 1
+    },
+    {
+     "q": "In many cultures, bread is shared at important events such as weddings and funerals. Anthropologists suggest that breaking and sharing bread is a way of showing that people belong to the same community.\n\nAccording to the text, what do anthropologists suggest about sharing bread?",
+     "o": [
+      "It was first practised at weddings in one small region of the world.",
+      "It is a way of showing that people belong to the same community.",
+      "It is less common today than it was in earlier centuries of history.",
+      "It is mainly a way of making sure that nobody at the event goes hungry.",
+      "It happens only at funerals in most of the cultures that anthropologists study."
+     ],
+     "a": 1,
+     "e": "The text states the anthropologists' suggestion directly: sharing bread shows that people belong to the same community. Origins, change over time and hunger are not discussed; bread is shared at both weddings and funerals.",
+     "l": 1
+    },
+    {
+     "q": "Glaciologists have found that dark dust and soot falling on glaciers can speed up melting. Dark surfaces absorb more sunlight than clean white snow, which reflects most of it. Some glaciers near industrial regions have therefore lost ice faster than glaciers at similar altitudes far from such regions. This suggests that ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "white snow absorbs more sunlight than dark dust or soot does.",
+      "glaciers far from industrial regions have stopped melting completely.",
+      "reducing soot emissions could slow the melting of some glaciers.",
+      "altitude is the only factor that affects how fast glaciers melt.",
+      "dust on glaciers has no measurable effect on how much ice they lose."
+     ],
+     "a": 2,
+     "e": "If soot speeds melting, then less soot could slow it. White snow reflects light; distant glaciers still melt (just more slowly); the comparison at similar altitudes shows altitude is not the only factor; dust does have an effect.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from a 1911 novel.\n\nMrs. Penrose talked of economy at every meal. She reused envelopes, turned down the lamps the moment a room was empty and darned her stockings until little of the original wool remained. Yet every spring she bought the most expensive hat in the village, and wore it, as she said, \"for the honour of the family.\"\n\nWhich choice best describes Mrs. Penrose as she is presented in the text?",
+     "o": [
+      "She spends money freely on every household item and saves only on hats.",
+      "She dislikes her family and refuses to spend anything on them at any time.",
+      "She is poor and cannot afford anything except the cheapest clothes in the village.",
+      "She is careful with money in daily life but makes an exception for one display of status.",
+      "She has no interest in what her neighbours think of her family's appearance."
+     ],
+     "a": 3,
+     "e": "Her daily thrift (envelopes, lamps, stockings) contrasts with the expensive hat she buys \"for the honour of the family\". She saves on household items, not hats; nothing shows dislike of the family; she can afford the hat; the hat shows concern for appearances.",
+     "l": 2
+    },
+    {
+     "q": "Psychologists asked volunteers to memorise a list of words either in a quiet room or while background music played. Volunteers in the quiet room recalled more words on average. The researchers hypothesise that music with lyrics, rather than music in general, interferes with memorising words.\n\nWhich finding, if true, would most directly support the researchers' hypothesis?",
+     "o": [
+      "Volunteers who heard music said that they enjoyed the experiment more than those in the quiet room did.",
+      "Volunteers recalled more words in the morning than in the afternoon, regardless of the room they were in.",
+      "Volunteers who heard instrumental music recalled about as many words as those in the quiet room, while those who heard songs with lyrics recalled fewer.",
+      "Volunteers who heard music with lyrics reported that they liked the songs chosen for them and would happily listen to them again while studying at home.",
+      "Volunteers in the quiet room took longer to finish the memory task than volunteers who heard music."
+     ],
+     "a": 2,
+     "e": "The hypothesis singles out lyrics. If instrumental music causes no loss but songs with lyrics do, the lyrics are the problem. Enjoyment, time of day, liking the songs and task duration do not separate lyrics from music in general.",
+     "l": 2
+    },
+    {
+     "q": "Economists studying a fishing town found that families who received a one-time cash grant were more likely to start small businesses than similar families who did not. Some critics argued that the families who received grants were simply more ambitious from the start. However, grants had been assigned by lottery, so ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "the families who received grants must have been more ambitious than the others.",
+      "the lottery itself encouraged the winning families to start new businesses.",
+      "no family in the town had ever started a small business before the study.",
+      "the grants were too small to have any real effect on the families' choices.",
+      "the two groups of families were likely similar in ambition before the grants were given."
+     ],
+     "a": 4,
+     "e": "A lottery assigns grants randomly, so ambition should be spread evenly between groups, answering the critics. Saying recipients were more ambitious repeats the critics' claim; the lottery itself is not a cause of business activity; the other options contradict or ignore the findings.",
+     "l": 3
+    },
+    {
+     "q": "Some astronomers proposed that a faint, regular dimming of a distant star was caused by a large ring of dust orbiting it. Others suggested it was caused by a planet passing in front of the star. Dust absorbs some colours of light more than others, while a planet blocks all colours roughly equally. When observers measured the dimming in red and blue light, they found that the star dimmed by the same amount in both colours. This finding suggests that ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "a ring of dust is the more likely cause of the dimming than a planet.",
+      "a planet is the more likely cause of the dimming than a ring of dust.",
+      "the star does not actually dim at regular intervals as was first reported.",
+      "red and blue light cannot be measured separately when stars are very distant.",
+      "both dust and a planet must be blocking the star's light at the same time."
+     ],
+     "a": 1,
+     "e": "Equal dimming in all colours matches the planet explanation, not dust, which would dim some colours more. The measurements confirm dimming and were made in separate colours; nothing requires both causes.",
+     "l": 3
+    },
+    {
+     "q": "Linguist Ana Prado studied two neighbouring villages that speak the same language. She found that young people in Village A use many words borrowed from the national language, while young people in Village B use very few. Village A has a secondary school; students from Village B travel to a school in a distant town where the local language is not spoken. Prado had expected Village B's young people to borrow more words. Her result therefore suggests that ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "something other than daily exposure at school may explain how much young people borrow from the national language.",
+      "students from Village B speak only the local language at their distant school.",
+      "Village A has no contact with the national language at all.",
+      "borrowing words always increases when students travel to school in another town.",
+      "young people in both villages borrow exactly the same number of words."
+     ],
+     "a": 0,
+     "e": "Village B's students are more exposed to the national language at school yet borrow less, the opposite of what Prado expected. So exposure at school does not explain the difference; another factor must. At their distant school the local language is not spoken; the result contradicts the claim that travel always increases borrowing.",
+     "l": 3
+    },
+    {
+     "q": "A city reported the number of trees planted in each of four districts last year: North, 320; South, 450; East, 280; West, 390.\n\nWhich district planted the most trees last year?",
+     "o": [
+      "West",
+      "North",
+      "East",
+      "South",
+      "North and West, which planted equal numbers"
+     ],
+     "a": 3,
+     "e": "South planted 450 trees, more than West (390), North (320) and East (280). North and West did not plant equal numbers.",
+     "l": 1
+    },
+    {
+     "q": "Volcanic soil is often very fertile because it contains minerals released from ash and rock. For this reason, farmers have grown crops on the slopes of active volcanoes for thousands of years, despite the risk of eruptions.\n\nAccording to the text, why have farmers grown crops on the slopes of active volcanoes?",
+     "o": [
+      "Eruptions on those slopes have become rare in recent centuries.",
+      "The soil there is rich in minerals and therefore very fertile.",
+      "Farmland in valleys is usually too expensive for most farmers to buy.",
+      "Volcanic slopes receive much more rainfall than the surrounding plains.",
+      "Crops grown on volcanoes are sold for higher prices at local markets."
+     ],
+     "a": 1,
+     "e": "The text links farming on volcanoes to fertile, mineral-rich soil. It mentions the risk of eruptions but not their frequency, and it says nothing about land prices, rainfall or crop prices.",
+     "l": 1
+    },
+    {
+     "q": "Sociologist Wen Zhao claims that people who move to a new country maintain stronger ties with their home country when inexpensive video calls are available.\n\nWhich finding, if true, would most strongly support Zhao's claim?",
+     "o": [
+      "Migrants who arrived before video calls existed often wrote long letters to relatives in their home countries.",
+      "Most migrants surveyed said they learned the language of their new country within three years of arriving.",
+      "Migrants who arrived after cheap video calls became common reported more weekly contact with relatives at home than earlier migrants did at the same stage.",
+      "The cost of international flights has fallen sharply in recent decades, making visits home easier and more frequent for migrants from many different countries.",
+      "Some migrants reported that they rarely used video calls because their relatives had poor internet access."
+     ],
+     "a": 2,
+     "e": "Comparing migrants before and after cheap video calls, at the same stage after arriving, shows stronger contact when calls are available. Letters and language learning do not test the claim; cheaper flights are an alternative cause; the last option weakens the link.",
+     "l": 2
+    },
+    {
+     "q": "A marine biologist recorded the average number of hours per day that sea turtles spent feeding at three depths.\nDepth | Hours feeding per day\n0–10 metres | 6.5\n10–20 metres | 3.0\n20–30 metres | 0.5\n\nThe biologist states that turtles spent more than twice as much time feeding in the shallowest zone as in the middle zone. Which choice best uses the data to support this statement?",
+     "o": [
+      "Turtles fed for 6.5 hours a day at 0–10 metres compared with 3.0 hours at 10–20 metres.",
+      "Turtles fed for 3.0 hours a day at 10–20 metres compared with 0.5 hours at 20–30 metres.",
+      "Turtles fed for a total of 10 hours a day across all three depth zones.",
+      "Turtles fed least at 20–30 metres, where they spent only 0.5 hours a day.",
+      "Turtles fed for 6.5 hours a day at 20–30 metres, more than in any other zone."
+     ],
+     "a": 0,
+     "e": "6.5 hours is more than twice 3.0 hours (6.5 / 3.0 ≈ 2.2), comparing exactly the two zones named. The comparison of 3.0 with 0.5 uses the wrong zones; the total and the deepest zone do not address the statement; the last option misreads the depths.",
+     "l": 2
+    },
+    {
+     "q": "A survey asked 500 adults whether they read printed books, e-books or both.\nAge group | Printed only | E-books only | Both\n18–34 | 30% | 25% | 45%\n35–54 | 40% | 15% | 45%\n55+ | 60% | 10% | 30%\n\nA student claims that the share of adults who read at least some e-books decreases as age increases. Which choice most effectively uses the data to support the claim?",
+     "o": [
+      "The share reading both formats is 45% for the two youngest age groups and 30% for the oldest group.",
+      "The share reading printed books only rises from 30% to 40% to 60% as age increases, so older adults clearly prefer paper to screens.",
+      "The share reading e-books only falls from 25% to 15% to 10% as age increases across the groups.",
+      "Every age group includes at least some adults who read only printed books and no e-books.",
+      "The share reading e-books only or both falls from 70% for ages 18–34 to 60% for ages 35–54 and 40% for ages 55+."
+     ],
+     "a": 4,
+     "e": "\"At least some e-books\" means e-books only plus both: 25 + 45 = 70%, 15 + 45 = 60%, 10 + 30 = 40%. This directly shows the decline. E-books only is part of the picture but leaves out readers of both; the printed-only trend implies the claim but does not state the right measure; the \"both\" column alone does not fall steadily.",
+     "l": 3
+    },
+    {
+     "q": "Researchers reported the following results for a new reading app tested in four schools.\nSchool | Students using app | Average score gain (points)\nAlder | 40 | 9\nBirch | 120 | 4\nCedar | 60 | 8\nDune | 30 | 10\n\nA journalist writes that \"the app works best in large groups.\" Which choice best explains why the data do not support the journalist's statement?",
+     "o": [
+      "The school with the fewest users, Dune, had a gain of 10 points, which is the largest in the table.",
+      "The school with the most users, Birch, had the smallest average gain, while smaller groups gained more.",
+      "Every school in the study recorded at least some gain in average reading scores.",
+      "Cedar had more students using the app than Alder, but a smaller average gain than Alder.",
+      "The table does not say how many teachers worked at each of the four schools."
+     ],
+     "a": 1,
+     "e": "If the app worked best in large groups, the largest group (Birch, 120) should gain most; instead it gained least (4), while smaller groups gained 8–10. Dune's result alone is one data point; Cedar versus Alder is a single comparison; every school gaining does not address group size; teachers are irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "The following text is from a poem.\n\nThe kettle sings its small, familiar song;\nThe window fogs; the morning light is long.\nMy grandmother, still sleeping down the hall,\nWill wake to find the bread has risen tall.\n\nWhich choice best describes the mood of the poem?",
+     "o": [
+      "Tense and frightening",
+      "Angry and bitter",
+      "Sad and hopeless",
+      "Loud and chaotic",
+      "Calm and comforting"
+     ],
+     "a": 4,
+     "e": "Familiar sounds, morning light, a sleeping grandmother and rising bread create a peaceful, homely mood. Nothing is threatening, angry, hopeless or noisy.",
+     "l": 1
+    },
+    {
+     "q": "Botanist Ruth Adeyemi claims that a certain orchid relies mainly on moths, not bees, for pollination.\n\nWhich finding, if true, would most directly support Adeyemi's claim?",
+     "o": [
+      "The orchid's flowers open and release their scent only after dark, when moths are active and bees are not.",
+      "Bees have been seen resting on the orchid's leaves on warm afternoons in the summer.",
+      "The orchid grows mainly in shady forests where few other flowering plants are found.",
+      "Moths are attracted to many different kinds of plants that grow in the same region.",
+      "The orchid produces a large number of seeds in years when the weather is mild."
+     ],
+     "a": 0,
+     "e": "Opening and releasing scent only at night matches moth activity and excludes daytime bees. Bees resting on leaves does not show pollination; habitat, moths' general habits and seed numbers do not identify the pollinator.",
+     "l": 2
+    },
+    {
+     "q": "Medieval manuscripts were often written on parchment made from animal skin. Because parchment was expensive, scribes sometimes scraped off old writing and wrote new texts on top. Modern imaging techniques can now reveal the faint traces of the earlier writing. As a result, ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "parchment has become cheaper than paper for most modern publishers.",
+      "scribes stopped reusing parchment after imaging techniques were invented.",
+      "scholars have recovered texts that had been hidden beneath later writing.",
+      "all medieval manuscripts have been shown to contain earlier writing.",
+      "animal skin is no longer used to make any kind of writing material."
+     ],
+     "a": 2,
+     "e": "If imaging reveals traces of earlier writing, scholars can recover those hidden texts. The other options are unsupported: prices today, a change in medieval practice caused by modern technology, \"all\" manuscripts, or modern materials.",
+     "l": 2
+    },
+    {
+     "q": "The following text is adapted from an 1847 novel.\n\nHe was generous, everyone agreed; he gave freely to every cause that was named in the newspapers and never failed to mention his gifts at dinner. Of the widow next door, whose roof had leaked all winter, he knew nothing, for she had never been named in any newspaper.\n\nWhich choice best describes the narrator's view of the man?",
+     "o": [
+      "His generosity is admired by the narrator as a model for all the neighbours.",
+      "He is secretly helping the widow next door without telling anyone about it.",
+      "He has stopped giving money because the newspapers criticised his gifts.",
+      "His generosity seems driven more by public recognition than by concern for those in need.",
+      "He is unaware of the newspapers and never reads about public causes."
+     ],
+     "a": 3,
+     "e": "He gives only to causes named in newspapers, mentions gifts at dinner, and ignores a needy neighbour who is not in the news: the narrator suggests his generosity seeks recognition. The tone is ironic, not admiring; he knows nothing of the widow; he still gives; he clearly reads the newspapers.",
+     "l": 3
+    },
+    {
+     "q": "Researchers hypothesise that children who learn to play a musical instrument develop better working memory because practising music requires holding sequences of notes in mind.\n\nWhich finding, if true, would most directly weaken the researchers' hypothesis?",
+     "o": [
+      "Children who play instruments tend to come from families with higher incomes, who can more easily afford private lessons and other activities that may improve memory.",
+      "Some professional musicians report that they find it difficult to remember telephone numbers.",
+      "Children who were randomly assigned to music lessons showed no greater gains in working memory than children randomly assigned to drama lessons.",
+      "Children who practise music every day enjoy their lessons more than children who practise once a week.",
+      "Working memory improves naturally as children grow older, whether or not they play music."
+     ],
+     "a": 2,
+     "e": "A randomised comparison showing no extra gain from music lessons directly undermines the causal claim. Family income raises a possible confounder but does not test the claim; adult anecdotes, enjoyment and natural growth do not show that music has no effect.",
+     "l": 3
+    },
+    {
+     "q": "A town measured rainfall in each season of one year: spring, 210 mm; summer, 95 mm; autumn, 260 mm; winter, 180 mm.\n\nWhich statement is supported by these measurements?",
+     "o": [
+      "Autumn was the wettest season and summer was the driest.",
+      "Summer was the wettest season and winter was the driest.",
+      "Spring and autumn had exactly the same amount of rainfall.",
+      "Winter had more rainfall than any other season of the year.",
+      "Rainfall increased steadily from spring through to winter."
+     ],
+     "a": 0,
+     "e": "Autumn had the most rain (260 mm) and summer the least (95 mm). Spring (210) and autumn (260) differ; winter (180) is not the highest; rainfall fell in summer, rose in autumn and fell again in winter, so it did not increase steadily.",
+     "l": 1
+    },
+    {
+     "q": "Archaeologists excavating a Bronze Age village found grains of a type of wheat that grows naturally only in a region several hundred kilometres away. No tools for farming that wheat were found in the village. The archaeologists infer that ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "the villagers grew the wheat themselves using tools that were later destroyed.",
+      "the wheat grew naturally in the village during the Bronze Age.",
+      "the distant region had no contact with any other settlements at that time.",
+      "the villagers did not eat any kind of grain during the Bronze Age.",
+      "the villagers probably obtained the wheat through trade with people from the distant region."
+     ],
+     "a": 4,
+     "e": "Wheat from far away and no tools for growing it suggest it arrived by trade. Growing it locally lacks evidence (no tools); the wheat grows naturally only far away; trade implies contact; the grains show the villagers used grain.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from a story.\n\nAt the edge of the stage, Rosa paused. The audience was silent, the lights were hot, and her hands trembled around the violin. Then she remembered her teacher's words: play for one person, not for a thousand. She chose a face in the third row and began.\n\nWhich choice best describes what happens in the text?",
+     "o": [
+      "A violinist refuses to perform because the audience is too large.",
+      "A teacher gives a performance in front of a silent audience.",
+      "A performer forgets her music and leaves the stage in the middle of a piece.",
+      "A nervous performer calms herself by recalling advice before she begins to play.",
+      "An audience member in the third row climbs onto the stage."
+     ],
+     "a": 3,
+     "e": "Rosa is nervous (trembling hands), remembers her teacher's advice and begins. She does not refuse or leave; the teacher is remembered, not performing; the person in the third row stays in the audience.",
+     "l": 2
+    },
+    {
+     "q": "A study compared two groups of patients recovering from knee surgery. Group 1 began gentle exercise the day after surgery; Group 2 began a week later. After two months, Group 1 could walk farther without pain. However, the patients chose which group to join, and many in Group 2 had more severe injuries. Therefore, the study cannot show that ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "patients in Group 1 could walk farther after two months.",
+      "starting exercise early was the reason Group 1 recovered better.",
+      "the two groups began exercising at different times after surgery.",
+      "some patients in Group 2 had more severe injuries than others.",
+      "patients were allowed to choose which group they joined."
+     ],
+     "a": 1,
+     "e": "Because patients chose their group and Group 2 had more severe injuries, injury severity could explain the difference, so the study cannot show that early exercise caused it. The other options are facts the text reports directly.",
+     "l": 3
+    },
+    {
+     "q": "The giant sequoia, which grows in California, can live for more than 3,000 years. Its thick, spongy bark protects it from fire, and its cones often open only after the heat of a fire, releasing seeds onto cleared ground.\n\nBased on the text, how does fire affect the giant sequoia?",
+     "o": [
+      "Fire always kills giant sequoias because their bark burns very easily.",
+      "Fire prevents the tree from producing any cones for many years afterwards.",
+      "Fire can help the tree reproduce by causing its cones to release seeds.",
+      "Fire makes the ground less suitable for new sequoia seeds to grow in.",
+      "Fire has no effect on the tree, because sequoias grow only in wet areas."
+     ],
+     "a": 2,
+     "e": "The text says cones \"often open only after the heat of a fire, releasing seeds onto cleared ground\", so fire helps reproduction. The bark resists fire; cones open after fire; cleared ground helps seeds; nothing says sequoias grow only in wet areas.",
+     "l": 1
+    },
+    {
+     "q": "A café owner tracked sales of hot drinks over one week.\nDay | Cups sold | Average outdoor temperature (°C)\nMonday | 140 | 6\nTuesday | 155 | 3\nWednesday | 120 | 10\nThursday | 165 | 1\nFriday | 110 | 12\n\nWhich statement is best supported by the data?",
+     "o": [
+      "The café sold the most hot drinks on the warmest day.",
+      "Sales of hot drinks were the same on every day of the week.",
+      "The café sold fewer than 100 cups on every day of the week.",
+      "On colder days, the café generally sold more hot drinks.",
+      "Temperature had no relationship with sales of hot drinks."
+     ],
+     "a": 3,
+     "e": "The coldest day (Thursday, 1 °C) had the highest sales (165) and the warmest (Friday, 12 °C) the lowest (110); the pattern holds across the week. The other options contradict the table.",
+     "l": 2
+    },
+    {
+     "q": "Historian Ivana Petrov argues that a fourteenth-century town's population fell sharply because of a famine, not because of an epidemic, as earlier historians had believed.\n\nWhich finding, if true, would most strongly support Petrov's argument?",
+     "o": [
+      "Burial records show that most deaths occurred during two years of crop failure, and that very young and very old people died in roughly the usual proportions.",
+      "Town records mention that an epidemic affected several larger cities in the same region during the century.",
+      "Letters from the period describe the town's population as unusually large before the decline began.",
+      "The town's population recovered within fifty years and later grew larger than before the decline.",
+      "Earlier historians relied heavily on records written by a single monk who lived in the town and who may have exaggerated the effects of the disease he described."
+     ],
+     "a": 0,
+     "e": "Deaths clustered in years of crop failure point to famine as the cause. Epidemics elsewhere support the older view; population before and after the decline does not identify the cause; doubts about earlier historians' source weaken their view but do not support famine specifically.",
+     "l": 3
+    },
+    {
+     "q": "Bats use echolocation to find insects in the dark: they make high-pitched calls and listen for the echoes. Some moths can hear these calls. When a moth detects a bat's call, it often dives toward the ground or flies in a zigzag pattern. These behaviours suggest that ______\n\nWhich choice most logically completes the text?",
+     "o": [
+      "bats cannot find insects without the help of moonlight.",
+      "hearing bat calls helps some moths avoid being caught.",
+      "moths produce high-pitched calls in order to attract bats.",
+      "all insects are able to hear the calls that bats make.",
+      "bats prefer to hunt moths that fly in straight lines."
+     ],
+     "a": 1,
+     "e": "Diving and zigzagging after detecting a call are escape behaviours, so hearing calls helps moths avoid capture. Bats use echolocation, not light; moths do not call; only \"some moths\" can hear; bats' preferences are not discussed.",
+     "l": 2
+    },
+    {
+     "q": "The following text is from a 1920 essay.\n\nThe author distrusts any history that contains no heroes and any history that contains nothing else. The first, he says, forgets that individuals act; the second forgets that they act within circumstances they did not choose.\n\nBased on the text, which statement best reflects the author's view of history?",
+     "o": [
+      "History should focus only on great individuals who changed events.",
+      "History should ignore individuals and study only economic conditions.",
+      "No history can be trusted, because every history contains heroes.",
+      "Historians should choose circumstances rather than people as their subject.",
+      "Good history should consider both individual actions and the conditions that limit them."
+     ],
+     "a": 4,
+     "e": "The author criticises histories that ignore individuals and histories that ignore circumstances, implying that both should be considered. Focusing only on heroes or only on conditions is what he rejects; he distrusts certain histories, not all.",
      "l": 3
     }
    ]
@@ -1476,6 +2516,526 @@
      "a": 1,
      "e": "After the auxiliary \"had\", English uses the past participle: \"had gone\". \"Went\" is the simple past and cannot follow \"had\"; \"go\", \"going\" and \"goes\" are not past participles.",
      "l": 1
+    },
+    {
+     "q": "The farmers' market opens at seven in the ______ most stalls are already busy by eight.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "morning and,",
+      "morning, and,",
+      "morning and",
+      "morning, and",
+      "morning; and,"
+     ],
+     "a": 3,
+     "e": "Two independent clauses joined by the coordinating conjunction \"and\" need a comma before the conjunction: \"morning, and\". A comma after \"and\" is wrong, and a semicolon followed by \"and,\" is not standard.",
+     "l": 1
+    },
+    {
+     "q": "Each of the paintings in the exhibition ______ a small card describing the artist's materials.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "have",
+      "has",
+      "are having",
+      "were having",
+      "have had"
+     ],
+     "a": 1,
+     "e": "The subject is \"Each\", which is singular; \"of the paintings\" is a prepositional phrase. A singular present verb is needed: \"has\". The other forms are plural.",
+     "l": 1
+    },
+    {
+     "q": "The museum's collection of ancient ______ is one of the largest in the country.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "coins",
+      "coin's",
+      "coins'",
+      "coins's",
+      "coin"
+     ],
+     "a": 0,
+     "e": "\"Collection of ancient coins\" needs a simple plural with no possession: \"coins\". The apostrophe forms show possession, which the sentence does not need; \"coin\" is singular.",
+     "l": 1
+    },
+    {
+     "q": "When the storm finally ended, the children ran outside and ______ in the puddles.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "splash",
+      "splashing",
+      "splashed",
+      "have splashed",
+      "will splash"
+     ],
+     "a": 2,
+     "e": "The sentence describes past events (\"ended\", \"ran\"), and \"splashed\" is parallel with \"ran\". The present, the -ing form, the present perfect and the future break the parallel structure or the time sequence.",
+     "l": 1
+    },
+    {
+     "q": "My brother and ______ painted the fence last weekend.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "me",
+      "myself",
+      "mine",
+      "my",
+      "I"
+     ],
+     "a": 4,
+     "e": "The pronoun is part of the compound subject of \"painted\", so the subject form \"I\" is needed (test: \"I painted\"). \"Me\" is an object form; \"myself\" needs an antecedent; \"mine\" and \"my\" are possessive.",
+     "l": 1
+    },
+    {
+     "q": "The novelist ______ grew up in a fishing village, often writes about storms, boats and families waiting on the shore.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "Nadia Haddad who",
+      "Nadia Haddad, who",
+      "Nadia Haddad, who,",
+      "Nadia Haddad; who",
+      "Nadia Haddad: who"
+     ],
+     "a": 1,
+     "e": "\"Who grew up in a fishing village\" is extra information about a named person, so it is set off by commas: one before \"who\" and one after \"village\". Without the first comma the pair is unbalanced; a comma after \"who\" splits the clause; a semicolon or colon cannot introduce a relative clause.",
+     "l": 2
+    },
+    {
+     "q": "The team had planned to finish the survey by ______ heavy rain flooded the roads, and the work was delayed by two weeks.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "June but,",
+      "June, but,",
+      "June; but,",
+      "June. But,",
+      "June, but"
+     ],
+     "a": 4,
+     "e": "The independent clause \"The team had planned ... by June\" is joined to \"heavy rain flooded the roads\" with a comma and \"but\". A comma after \"but\" is not used; a semicolon or period followed by \"but,\" adds an incorrect comma.",
+     "l": 2
+    },
+    {
+     "q": "Volcanologists monitor three main warning ______ small earthquakes, changes in ground shape and the release of gases.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "signs;",
+      "signs,",
+      "signs:",
+      "signs",
+      "signs, such as:"
+     ],
+     "a": 2,
+     "e": "The sentence before the blank is complete, and what follows is a list that explains \"three main warning signs\", so a colon is correct. A semicolon would need an independent clause after it; a comma or no punctuation runs the list on; \"such as:\" puts a colon after an incomplete phrase.",
+     "l": 2
+    },
+    {
+     "q": "The orchestra, along with its two guest soloists, ______ to perform in five cities this summer.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "is scheduled",
+      "are scheduled",
+      "were scheduled",
+      "have been scheduled",
+      "being scheduled"
+     ],
+     "a": 0,
+     "e": "The subject is \"The orchestra\" (singular); \"along with its two guest soloists\" is an interrupting phrase that does not change the number. \"This summer\" points to the present/future, so \"is scheduled\". The plural forms agree with the soloists by mistake; \"being\" is not a finite verb.",
+     "l": 2
+    },
+    {
+     "q": "By the time the rescue team arrived, the hikers ______ for more than six hours.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "have been waiting",
+      "are waiting",
+      "will have waited",
+      "had been waiting",
+      "wait"
+     ],
+     "a": 3,
+     "e": "The waiting began before another past event (the team's arrival) and continued up to it, which requires the past perfect progressive: \"had been waiting\". The present perfect and present do not fit a past reference point; \"will have waited\" is future.",
+     "l": 2
+    },
+    {
+     "q": "Walking through the old market, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "the smell of spices was noticed by the visitors at every stall.",
+      "the visitors noticed the smell of spices from every stall.",
+      "every stall had the smell of spices that the visitors noticed.",
+      "spices could be smelled from every stall by the visitors.",
+      "there was the smell of spices that the visitors noticed."
+     ],
+     "a": 1,
+     "e": "The opening phrase describes who was walking, so the subject that follows must be the walkers: \"the visitors\". The other options make the smell, a stall, spices or \"there\" the subject, creating dangling modifiers.",
+     "l": 2
+    },
+    {
+     "q": "The committee praised the report for being clear, accurate, and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "it was concise.",
+      "having concision.",
+      "concise.",
+      "concisely.",
+      "that it was concise."
+     ],
+     "a": 2,
+     "e": "Items in a list must be parallel. \"Clear\" and \"accurate\" are adjectives, so the third item is the adjective \"concise\". A clause, a phrase with \"having\", an adverb or a \"that\" clause breaks the parallel structure.",
+     "l": 2
+    },
+    {
+     "q": "Researchers found that the population of the ______ has doubled over the past ten years.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "islands rare frogs",
+      "island's rare frog's",
+      "islands' rare frogs'",
+      "island's rare frogs",
+      "island rare frog's"
+     ],
+     "a": 3,
+     "e": "The frogs belong to the island (singular possessive, \"island's\"), and \"frogs\" is a simple plural. \"Islands\" lacks the apostrophe; \"frog's\" and \"frogs'\" add possession the sentence does not need.",
+     "l": 2
+    },
+    {
+     "q": "Unlike the ______ the new stadium has a retractable roof that can be closed in bad weather.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "old one,",
+      "old one",
+      "old one;",
+      "old one:",
+      "old one—"
+     ],
+     "a": 0,
+     "e": "The introductory phrase \"Unlike the old one\" is followed by a comma before the main clause. No punctuation runs them together; a semicolon, colon or single dash cannot separate an introductory phrase from its clause.",
+     "l": 2
+    },
+    {
+     "q": "The documentary follows three ______ a retired miner, a young engineer and a schoolteacher—as they campaign to save their town's railway line.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "characters,",
+      "characters:",
+      "characters;",
+      "characters",
+      "characters—"
+     ],
+     "a": 4,
+     "e": "The list is closed with a dash after \"schoolteacher\", so it must be opened with a dash. A colon could introduce a list, but it would leave the closing dash unmatched; a comma would make \"three characters, a retired miner...\" look like the first item of a list.",
+     "l": 3
+    },
+    {
+     "q": "The measurements from the two satellites, which orbit the Earth at different ______ to measure sea levels with remarkable precision.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "heights allow scientists",
+      "heights, allows scientists",
+      "heights; allow scientists",
+      "heights, allow scientists",
+      "heights, allowing scientists"
+     ],
+     "a": 3,
+     "e": "The clause \"which orbit the Earth at different heights\" must be closed with a comma. The subject is \"measurements\" (plural), so the verb is \"allow\", and a finite verb is needed. \"Allows\" is singular; \"allowing\" leaves the sentence without a main verb; a semicolon splits subject from verb.",
+     "l": 3
+    },
+    {
+     "q": "In 1928, Alexander Fleming noticed that mould had killed bacteria in one of his dishes; ______ penicillin was developed into a usable drug.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "however more than a decade passed before",
+      "however, more than a decade passed, before",
+      "however; more than a decade passed before",
+      "however, more than a decade, passed before",
+      "however, more than a decade passed before"
+     ],
+     "a": 4,
+     "e": "After a semicolon, the conjunctive adverb \"however\" is followed by a comma, and the clause continues without further breaks: \"however, more than a decade passed before penicillin ...\". The other options omit the comma or insert commas that split the clause.",
+     "l": 3
+    },
+    {
+     "q": "Neither of the proposals submitted to the council ______ how the new library would be funded after its first year.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "explain",
+      "are explaining",
+      "explains",
+      "have explained",
+      "were explaining"
+     ],
+     "a": 2,
+     "e": "\"Neither\" used alone as a subject is singular, so the verb is \"explains\". \"Of the proposals\" does not change the number. The plural verbs agree with \"proposals\" by mistake.",
+     "l": 3
+    },
+    {
+     "q": "The ancient city's walls were built in three stages: the first in stone, the second in brick, and the ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "third in a mixture of the two.",
+      "third one was built of a mixture.",
+      "third, which was in a mixture.",
+      "third one being a mixture.",
+      "third, they used a mixture."
+     ],
+     "a": 0,
+     "e": "The pattern after the colon is \"the first in stone, the second in brick\", so the third item must follow it: \"the third in a mixture of the two\". The other options add a clause, a relative clause or an -ing phrase, which break the parallel structure, or create a comma splice.",
+     "l": 3
+    },
+    {
+     "q": "The researchers compared the bird songs recorded in 1990 with ______ recorded in 2020 and found that the songs had become shorter.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "that",
+      "those",
+      "them",
+      "it",
+      "these ones"
+     ],
+     "a": 1,
+     "e": "The comparison is between songs and songs, so a plural pronoun standing for \"songs\" is needed: \"those\". \"That\" and \"it\" are singular; \"them recorded\" is not standard; \"these ones\" is informal and points to something near, not to songs in another year.",
+     "l": 3
+    },
+    {
+     "q": "The chef's latest cookbook, unlike ______ contains no recipes that take more than thirty minutes.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "her earlier ones,",
+      "her earlier ones",
+      "her earlier one's,",
+      "her earlier ones;",
+      "her earlier ones'"
+     ],
+     "a": 0,
+     "e": "\"Unlike her earlier ones\" is an interrupting phrase between the subject and the verb, so it is enclosed by commas (one before \"unlike\", one after \"ones\"). \"Ones\" is a plural, not a possessive; a semicolon would separate the subject from \"contains\".",
+     "l": 3
+    },
+    {
+     "q": "The bakery sells bread, cakes ______ pastries every morning except Sunday.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "and,",
+      "and",
+      ", and,",
+      "; and",
+      ": and"
+     ],
+     "a": 1,
+     "e": "A simple list of three items: \"bread, cakes and pastries\" (the comma before \"and\" is optional, but no comma follows \"and\"). A semicolon or colon before \"and\" is not used in a simple list.",
+     "l": 1
+    },
+    {
+     "q": "The cat stretched ______ then curled up in the sunny window.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "lazily, and,",
+      "lazily; and",
+      "lazily: and",
+      "lazily and",
+      "lazily. And"
+     ],
+     "a": 3,
+     "e": "One subject (\"the cat\") with two verbs (\"stretched\" and \"curled\") needs no punctuation before \"and\". A semicolon or colon would separate a verb from its subject; a period would create a fragment.",
+     "l": 1
+    },
+    {
+     "q": "The students handed in ______ projects on Friday afternoon.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "there",
+      "they're",
+      "their",
+      "its",
+      "it's"
+     ],
+     "a": 2,
+     "e": "The projects belong to the students (plural), so the possessive \"their\" is correct. \"There\" is a place word; \"they're\" means \"they are\"; \"its\" is singular; \"it's\" means \"it is\".",
+     "l": 1
+    },
+    {
+     "q": "The scientist explained that the samples ______ in a freezer at −80 °C before they were analysed.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "has been stored",
+      "are stored",
+      "will be stored",
+      "storing",
+      "had been stored"
+     ],
+     "a": 4,
+     "e": "The storing happened before the samples \"were analysed\", both in the past, so the past perfect \"had been stored\" shows the earlier action. \"Has been\" is singular and present perfect; \"are\" and \"will be\" do not fit the past context; \"storing\" is not a finite verb.",
+     "l": 2
+    },
+    {
+     "q": "The tallest of the three ______ was built in 1931, is still a popular tourist attraction.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "towers which",
+      "towers; which",
+      "towers, which",
+      "towers which,",
+      "towers: which"
+     ],
+     "a": 2,
+     "e": "\"Which was built in 1931\" is a non-essential clause, set off by commas before \"which\" and after \"1931\". Without the first comma the clause is unbalanced; a semicolon or colon cannot introduce a relative clause; the comma does not go after \"which\".",
+     "l": 2
+    },
+    {
+     "q": "The author ______ novel won the prize was only twenty-four years old.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "who's",
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "a": 3,
+     "e": "The novel belongs to the author, so the possessive relative pronoun \"whose\" is needed. \"Who's\" means \"who is\"; \"who\" and \"whom\" are not possessive; \"which\" is for things.",
+     "l": 2
+    },
+    {
+     "q": "Sea otters use stones as ______ they crack open shellfish by striking them against a rock balanced on their chests.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "tools;",
+      "tools,",
+      "tools",
+      "tools, and,",
+      "tools, which"
+     ],
+     "a": 0,
+     "e": "Both parts are independent clauses, so a semicolon can join them. A comma alone is a comma splice; no punctuation is a run-on; \"and,\" places a comma after the conjunction; \"which\" makes the clause refer to tools, which do not crack shellfish.",
+     "l": 2
+    },
+    {
+     "q": "According to the guide, visitors should bring water, wear comfortable shoes, and ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "arriving before noon.",
+      "arrive before noon.",
+      "they should arrive before noon.",
+      "to arrive before noon.",
+      "arrival before noon."
+     ],
+     "a": 1,
+     "e": "The list follows \"should\": bring, wear and arrive are all base verbs. \"Arriving\", \"to arrive\", a new clause and the noun \"arrival\" break the parallel structure.",
+     "l": 2
+    },
+    {
+     "q": "The mountain ______ was a fourth-century monastery, now houses a small museum of religious art.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "village of Santo Rei whose oldest building",
+      "village, of Santo Rei, whose oldest building",
+      "village of Santo Rei, whose oldest building,",
+      "village of Santo Rei; whose oldest building",
+      "village of Santo Rei, whose oldest building"
+     ],
+     "a": 4,
+     "e": "The subject is \"The mountain village of Santo Rei\", and its verb is \"now houses\"; the clause \"whose oldest building was a fourth-century monastery\" is non-essential and is set off by a pair of commas. A comma after \"building\" splits the clause from its verb; no comma before \"whose\" leaves the pair unbalanced; commas around \"of Santo Rei\" separate essential words; a semicolon breaks the sentence.",
+     "l": 3
+    },
+    {
+     "q": "Hoping to reduce costs, ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "paper forms were replaced with an online system by the company.",
+      "an online system replaced the company's paper forms.",
+      "the replacement of paper forms with an online system was made.",
+      "it was decided that paper forms would be replaced online.",
+      "the company replaced its paper forms with an online system."
+     ],
+     "a": 4,
+     "e": "The opening phrase describes who hoped to reduce costs; only the company can hope, so \"the company\" must follow the comma. The passive versions put forms, a system, a replacement or \"it\" in that position, creating dangling modifiers.",
+     "l": 3
+    },
+    {
+     "q": "The number of students who take the advanced course ______ risen every year since the school first offered it.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "have",
+      "has",
+      "are",
+      "were",
+      "having"
+     ],
+     "a": 1,
+     "e": "The subject is \"The number\" (singular); \"of students who take the advanced course\" describes it. With \"since\", the present perfect is required: \"has risen\". \"Have\" agrees with \"students\" by mistake; \"are\" and \"were\" form passive or progressive structures that do not fit \"risen\"; \"having\" is not finite.",
+     "l": 3
+    },
+    {
+     "q": "Marine biologist Kalani ______ discovered a new species of glowing shrimp, will speak at the conference on Friday.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "Ahu who",
+      "Ahu, who,",
+      "Ahu, who",
+      "Ahu; who",
+      "Ahu—who"
+     ],
+     "a": 2,
+     "e": "The clause \"who discovered a new species of glowing shrimp\" adds information about a named person and is closed with a comma after \"shrimp\", so it must open with a comma. A dash would need a closing dash; a comma after \"who\" splits the clause; a semicolon cannot introduce it.",
+     "l": 3
+    },
+    {
+     "q": "The two engineers disagreed about the design: one wanted to use steel, the ______\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "other, preferred timber.",
+      "other one, who preferred timber.",
+      "other preferring timber, also.",
+      "other preferred timber.",
+      "others preferred timber."
+     ],
+     "a": 3,
+     "e": "After the colon, the parallel structure is \"one wanted ..., the other preferred ...\". There are two engineers, so \"the other\" (singular). A comma between subject and verb is wrong; a relative clause or -ing phrase is not parallel; \"others\" is plural.",
+     "l": 3
+    },
+    {
+     "q": "The weather was so cold that the lake ______ completely by early December.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "froze",
+      "freezed",
+      "frozen",
+      "freezes",
+      "has froze"
+     ],
+     "a": 0,
+     "e": "The past tense of \"freeze\" is \"froze\". \"Freezed\" is not a word; \"frozen\" is the past participle and needs a helper verb; \"freezes\" is present; \"has froze\" uses the wrong participle.",
+     "l": 1
+    },
+    {
+     "q": "Neither the coach nor the players ______ expected the match to go into extra time.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "has",
+      "was",
+      "had",
+      "is",
+      "does"
+     ],
+     "a": 2,
+     "e": "With \"neither ... nor\", the verb agrees with the nearer subject, \"the players\" (plural), and the past context (\"expected\") calls for \"had\" (past perfect). \"Has\", \"was\", \"is\" and \"does\" are singular or present forms.",
+     "l": 2
+    },
+    {
+     "q": "The architect designed the library ______ every reading room would receive natural light throughout the day.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "so that",
+      "so that,",
+      ", so that,",
+      "so, that",
+      "; so that"
+     ],
+     "a": 0,
+     "e": "\"So that\" introduces a purpose clause and needs no internal or surrounding commas here: \"designed the library so that every reading room ...\". The other options insert commas or a semicolon that break the sentence incorrectly.",
+     "l": 2
+    },
+    {
+     "q": "Some historians call the treaty a ______ others view it as a temporary truce that merely delayed the war.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "triumph of diplomacy while,",
+      "triumph of diplomacy; while,",
+      "triumph, of diplomacy while",
+      "triumph of diplomacy. While",
+      "triumph of diplomacy, while"
+     ],
+     "a": 4,
+     "e": "\"While\" introduces a contrasting clause; a comma before it separates the contrast. A comma after \"while\" is not used; \"triumph, of diplomacy\" splits a phrase; a period before \"While\" creates a fragment (\"While others view it ...\").",
+     "l": 3
+    },
+    {
+     "q": "Every one of the volunteers ______ a bright green jacket during the race.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "were wearing",
+      "wore",
+      "have worn",
+      "wear",
+      "are wearing"
+     ],
+     "a": 1,
+     "e": "\"Every one\" is singular, and the event was in the past, so \"wore\". \"Were wearing\", \"have worn\", \"wear\" and \"are wearing\" are plural or present forms that do not agree with \"every one\".",
+     "l": 1
+    },
+    {
+     "q": "The puzzle was difficult; ______ after three hours of work, the students finally solved it.\n\nWhich choice completes the text so that it conforms to the conventions of Standard English?",
+     "o": [
+      "however",
+      "but,",
+      "and however",
+      "however,",
+      "however;"
+     ],
+     "a": 3,
+     "e": "After a semicolon, the conjunctive adverb \"however\" introduces the second clause and is followed by a comma, since \"after three hours of work\" follows. \"But,\" places a comma after a conjunction; \"and however\" doubles the connectors; \"however;\" is followed by a phrase, not a clause.",
+     "l": 2
     }
    ]
   },
@@ -1958,6 +3518,526 @@
      ],
      "a": 0,
      "e": "An unfamiliar audience needs to know what the vault is (an Arctic facility storing seed samples) and its purpose (protecting crop diversity). The other choices give only the location, a general fact, or the purpose without identifying the vault.",
+     "l": 2
+    },
+    {
+     "q": "Penguins cannot fly. ______ they are excellent swimmers, using their wings as flippers to move quickly through the water.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Therefore,",
+      "For example,",
+      "However,",
+      "Similarly,",
+      "In other words,"
+     ],
+     "a": 2,
+     "e": "Not flying and swimming well is a contrast: \"However\". \"Therefore\" makes swimming a result of not flying; \"For example\" and \"In other words\" would give an instance or restatement; \"Similarly\" signals likeness.",
+     "l": 1
+    },
+    {
+     "q": "The recipe calls for fresh basil. ______ dried basil can be used if fresh leaves are not available.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Alternatively,",
+      "As a result,",
+      "Specifically,",
+      "Likewise,",
+      "Most importantly of all,"
+     ],
+     "a": 0,
+     "e": "The second sentence offers another option, so \"Alternatively\" fits. \"As a result\" implies cause; \"Specifically\" would add detail about fresh basil; \"Likewise\" signals similarity; \"Finally\" marks the last step of a sequence.",
+     "l": 1
+    },
+    {
+     "q": "First, the volunteers sorted the donated books by subject. ______ they placed the books on shelves in the new community library.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "However,",
+      "In contrast,",
+      "For instance,",
+      "Then,",
+      "Nevertheless,"
+     ],
+     "a": 3,
+     "e": "The text describes steps in order, so \"Then\" introduces the next step. \"However\", \"In contrast\" and \"Nevertheless\" signal contrast; \"For instance\" introduces an example.",
+     "l": 1
+    },
+    {
+     "q": "The town's river once flooded almost every spring. ______ engineers built a series of levees in the 1960s, and major floods have been rare since then.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "In contrast to this pattern,",
+      "To address this problem,",
+      "For example,",
+      "Despite this,",
+      "Similarly,"
+     ],
+     "a": 1,
+     "e": "The levees were a response to the floods: \"To address this problem\". \"In contrast\" and \"Despite this\" signal opposition; \"For example\" would give an instance of flooding; \"Similarly\" signals a comparable case.",
+     "l": 1
+    },
+    {
+     "q": "Many early photographs show people with serious expressions. Some historians attribute this to long exposure times, which made holding a smile difficult. ______ others argue that smiling in portraits was considered inappropriate at the time.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "As a result,",
+      "In addition,",
+      "For this very reason,",
+      "In summary,",
+      "On the other hand,"
+     ],
+     "a": 4,
+     "e": "The last sentence gives a competing explanation from \"others\": \"On the other hand\". \"As a result\" and \"For this reason\" create a false cause; \"In addition\" would add to the same explanation rather than present an alternative; \"In summary\" would restate.",
+     "l": 2
+    },
+    {
+     "q": "The new subway line was expected to reduce car traffic in the city centre. ______ a year after it opened, traffic counts on the main avenues had fallen by almost a fifth.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Nonetheless,",
+      "Instead,",
+      "Conversely,",
+      "Indeed,",
+      "Regardless,"
+     ],
+     "a": 3,
+     "e": "The second sentence confirms the expectation with evidence, so \"Indeed\" fits. \"Nonetheless\", \"Instead\" and \"Conversely\" signal contrast; \"Regardless\" means the result happened without reference to the expectation.",
+     "l": 2
+    },
+    {
+     "q": "Bamboo is technically a grass, not a tree. ______ some species can grow taller than a four-storey building.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Consequently,",
+      "That is,",
+      "Similarly,",
+      "For this reason,",
+      "Even so,"
+     ],
+     "a": 4,
+     "e": "Being a grass makes great height surprising: \"Even so\" introduces a fact that contrasts with what one might expect. \"Consequently\" and \"For this reason\" falsely make height a result of being a grass; \"That is\" restates; \"Similarly\" compares.",
+     "l": 2
+    },
+    {
+     "q": "The novelist wrote every draft by hand. ______ her final manuscript, now kept in a university library, runs to more than four thousand handwritten pages.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "However,",
+      "In contrast,",
+      "Accordingly,",
+      "Meanwhile,",
+      "Otherwise,"
+     ],
+     "a": 2,
+     "e": "A huge handwritten manuscript follows logically from writing every draft by hand: \"Accordingly\". \"However\" and \"In contrast\" signal opposition; \"Meanwhile\" signals simultaneous action; \"Otherwise\" introduces what happens if something is not the case.",
+     "l": 2
+    },
+    {
+     "q": "Early studies suggested that the plant extract slowed the growth of tumours in mice. ______ when researchers tested the extract in a larger and more carefully controlled study, they found no effect at all.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Thus",
+      "Yet",
+      "Likewise",
+      "In fact",
+      "Moreover"
+     ],
+     "a": 1,
+     "e": "The later study contradicts the early suggestion, so the contrast word \"Yet\" fits. \"Thus\" implies result; \"Likewise\" and \"Moreover\" add a similar point; \"In fact\" would usually strengthen or intensify the preceding claim, not reverse it.",
+     "l": 3
+    },
+    {
+     "q": "The mayor's plan received wide support from business owners. ______ residents of the affected neighbourhood, who would lose a park to the new parking garage, opposed it at every public meeting.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "By contrast,",
+      "As a result,",
+      "In addition,",
+      "For example,",
+      "Thus,"
+     ],
+     "a": 0,
+     "e": "Residents' opposition contrasts with business owners' support: \"By contrast\". \"As a result\" and \"Thus\" imply that business support caused the opposition; \"In addition\" and \"For example\" would add a similar or illustrative point.",
+     "l": 3
+    },
+    {
+     "q": "Some critics praised the film's long, silent opening scene as bold. Others called it self-indulgent. ______ almost every reviewer agreed that the final twenty minutes were among the best of the year.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Because of this disagreement,",
+      "Whatever their view of the opening,",
+      "As the critics who praised it predicted,",
+      "In the same way,",
+      "For instance,"
+     ],
+     "a": 1,
+     "e": "Despite disagreeing about the opening, critics agreed about the ending; \"Whatever their view of the opening\" sets aside the disagreement. The disagreement did not cause the agreement; nothing shows a prediction; \"In the same way\" would wrongly imply that critics agreed about the opening too; \"For instance\" would introduce an example of the disagreement.",
+     "l": 3
+    },
+    {
+     "q": "Theatre historians once believed that women never performed on the Elizabethan stage. ______ recently discovered records show that women sometimes appeared in travelling shows and at court entertainments, though not in the large public playhouses.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Therefore,",
+      "Similarly,",
+      "In short,",
+      "For this reason,",
+      "However,"
+     ],
+     "a": 4,
+     "e": "The records challenge the older belief, so the contrasting transition \"However\" fits. \"Therefore\" and \"For this reason\" imply a cause; \"Similarly\" signals agreement; \"In short\" would summarise the belief.",
+     "l": 3
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- The Great Wall of China was built over many centuries.\n- Parts of it were built from rammed earth.\n- Later sections, built during the Ming dynasty, used brick and stone.\n\nThe student wants to explain how the wall's building materials changed over time. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "The Great Wall of China was built over many centuries by many different rulers and workers.",
+      "The Ming dynasty built sections of the Great Wall of China, some of which still stand today.",
+      "Rammed earth, which was used in parts of the Great Wall of China, is a very old building method still used in some places.",
+      "Early parts of the Great Wall were made of rammed earth, while later Ming dynasty sections used brick and stone.",
+      "The Great Wall of China is one of the most famous structures in the world, attracting many visitors."
+     ],
+     "a": 3,
+     "e": "Only the first choice contrasts earlier and later materials, showing change over time. The others mention one period, one material or general facts without describing a change.",
+     "l": 1
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- The okapi lives in the rainforests of the Democratic Republic of the Congo.\n- It has striped legs like a zebra.\n- Its closest living relative is the giraffe.\n\nThe student wants to emphasise a surprising fact about the okapi's relatives. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "The okapi lives in the rainforests of the Democratic Republic of the Congo and is rarely seen by visitors.",
+      "The okapi has striped legs, which help it hide among the shadows of the forest floor where it feeds.",
+      "Although its striped legs resemble a zebra's, the okapi's closest living relative is actually the giraffe.",
+      "The okapi is an animal that lives in rainforests and has some stripes on its legs.",
+      "The rainforests of the Democratic Republic of the Congo are home to many animals, including the okapi."
+     ],
+     "a": 2,
+     "e": "The surprise is that an animal with zebra-like stripes is most closely related to the giraffe; the first choice states that contrast. The others mention habitat or stripes but not the relationship to the giraffe; one adds information not in the notes.",
+     "l": 1
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- Hedy Lamarr was a film actress in the 1930s and 1940s.\n- During the Second World War, she co-invented a radio guidance system.\n- The system used \"frequency hopping\" to prevent signals from being jammed.\n- Ideas related to frequency hopping are used in some wireless technologies today.\n\nThe student wants to present Lamarr's invention to an audience unfamiliar with her. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "Film actress Hedy Lamarr co-invented a radio guidance system that used \"frequency hopping\" to prevent jamming, an idea related to some wireless technologies today.",
+      "Frequency hopping, a method of preventing radio signals from being jammed, is related to several wireless technologies that many people around the world use every day.",
+      "Hedy Lamarr was a film actress in the 1930s and 1940s who appeared in many popular films during the Second World War.",
+      "During the Second World War, a radio guidance system using frequency hopping was co-invented to stop signals from being jammed.",
+      "Lamarr's radio guidance system, which she co-invented, used frequency hopping, as many people already know."
+     ],
+     "a": 0,
+     "e": "An unfamiliar audience needs to know who Lamarr was and what she invented; the first choice identifies her as an actress and explains the invention and its legacy. Other options omit her identity, omit the invention, omit the inventor, or assume prior knowledge (\"as many people already know\").",
+     "l": 2
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- Study A tested a new fertiliser on wheat in Kenya.\n- Study B tested the same fertiliser on wheat in Canada.\n- In Study A, yields rose by 18%.\n- In Study B, yields rose by 3%.\n\nThe student wants to contrast the results of the two studies. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "The fertiliser raised wheat yields by 18% in Kenya but by only 3% in Canada.",
+      "Two studies, one in Kenya and one in Canada, tested the same new fertiliser on wheat.",
+      "In Study A, which took place in Kenya, wheat yields rose by 18% after the fertiliser was used.",
+      "Both studies tested a fertiliser on wheat, and in both cases the yields increased somewhat.",
+      "Study B tested the fertiliser on wheat in Canada and found that yields rose by 3% that year."
+     ],
+     "a": 0,
+     "e": "A contrast needs both results side by side with a contrasting word: 18% in Kenya \"but only\" 3% in Canada. The others describe the studies, give one result or stress what the studies share.",
+     "l": 2
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- The Atacama Desert in Chile is one of the driest places on Earth.\n- Some weather stations there have recorded almost no rain for decades.\n- Its clear skies make it a good location for astronomical observatories.\n- Several major telescopes have been built there.\n\nThe student wants to explain why the Atacama Desert is used for astronomy. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "Some weather stations in the Atacama Desert in Chile have recorded almost no rain for many decades.",
+      "Because its dry climate gives it clear skies, Chile's Atacama Desert hosts several major telescopes.",
+      "The Atacama Desert in Chile is one of the driest places on Earth and is very difficult to cross.",
+      "Several major telescopes have been built in different countries in recent years, including Chile.",
+      "Astronomers study stars and planets using large telescopes that are often very expensive to build."
+     ],
+     "a": 1,
+     "e": "The goal is a reason: clear skies (from the dry climate) explain the telescopes. The other choices describe dryness alone, add unsupported details, or talk about telescopes without the reason.",
+     "l": 2
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- Researchers studied 40 families who switched from paper calendars to a shared digital calendar.\n- After six months, parents reported 30% fewer scheduling conflicts.\n- Teenagers in the study reported feeling that their parents monitored them more closely.\n- Researchers concluded the tool had both benefits and drawbacks.\n\nThe student wants to present the researchers' conclusion along with evidence for it. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "Researchers studied 40 families who switched from paper calendars to a shared digital calendar for a period of six months.",
+      "Parents reported 30% fewer scheduling conflicts after six months, showing that digital calendars are clearly better than paper ones.",
+      "A shared digital calendar cut parents' scheduling conflicts by 30%, but teenagers felt more closely watched, so researchers saw both benefits and drawbacks.",
+      "Teenagers in the study felt that their parents watched them more closely, which shows that shared digital calendars harm family relationships and should be avoided.",
+      "Researchers concluded that the digital calendar had both benefits and drawbacks for the families who took part."
+     ],
+     "a": 2,
+     "e": "The goal requires the conclusion plus evidence on both sides; the first choice includes fewer conflicts (benefit), feeling watched (drawback) and the conclusion. Others give only the method, only one side with an overstated claim, or the conclusion without evidence.",
+     "l": 3
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- Coral reefs cover less than 1% of the ocean floor.\n- They support about a quarter of all known marine species.\n- Rising water temperatures can cause corals to expel the algae that feed them, a process called bleaching.\n- Repeated bleaching events can kill large areas of reef.\n\nThe student wants to emphasise how much marine life depends on a small area of the ocean. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "Rising water temperatures can cause corals to expel the algae that feed them in a process called bleaching.",
+      "Repeated bleaching events, which are caused by rising temperatures, can kill large areas of coral reef.",
+      "Coral reefs cover less than 1% of the ocean floor, so they are smaller than many other ocean habitats.",
+      "Although coral reefs cover less than 1% of the ocean floor, they support about a quarter of all known marine species.",
+      "Coral reefs are home to many species, and bleaching is one of the threats that they face today."
+     ],
+     "a": 3,
+     "e": "The goal contrasts small area with large dependence: under 1% of the floor supporting a quarter of species. Bleaching choices address threats; the size-only choice omits the species; \"many species\" is vague and drifts to threats.",
+     "l": 3
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- In 1950, about 30% of the world's population lived in cities.\n- In 2018, that share was about 55%.\n- The United Nations projects it will reach about 68% by 2050.\n\nThe student wants to emphasise how fast the urban share of the population has grown and is expected to grow. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "In 2018, about 55% of the world's population lived in cities, according to figures that are now several years old.",
+      "The United Nations has made many projections about the future of the world's population and where people will live.",
+      "In 1950, about 30% of the world's population lived in cities, while the rest lived in rural areas and small villages.",
+      "By 2050, about 68% of the world's population may live in cities, which some experts consider a serious challenge.",
+      "The urban share of the world's population nearly doubled from about 30% in 1950 to 55% in 2018 and is projected to reach about 68% by 2050."
+     ],
+     "a": 4,
+     "e": "To show growth over time, the sentence needs several data points: 30% to 55% (nearly doubled) and a projected 68%. The other options give a single figure, add unsupported comments or speak about projections in general.",
+     "l": 3
+    },
+    {
+     "q": "ACT style: Which choice is the most concise and clear?\n\nThe meeting [was postponed and delayed until a later date in the future].",
+     "o": [
+      "was postponed",
+      "NO CHANGE",
+      "was postponed and delayed until later",
+      "was delayed and postponed to the future",
+      "was postponed until a future date that would come later"
+     ],
+     "a": 0,
+     "e": "\"Postponed\" already means delayed until later, so \"was postponed\" says everything without redundancy. The other versions repeat the same idea (\"delayed\", \"later date in the future\", \"future date that would come later\").",
+     "l": 1
+    },
+    {
+     "q": "ACT style: Which choice is the most concise and clear?\n\nThe scientist [returned back to the laboratory again] after lunch.",
+     "o": [
+      "NO CHANGE",
+      "returned back again to the laboratory",
+      "went back and returned to the laboratory",
+      "returned again back to the laboratory once more",
+      "returned to the laboratory"
+     ],
+     "a": 4,
+     "e": "\"Return\" already means go back, so \"back\" and \"again\" are redundant. \"Returned to the laboratory\" is clear and concise; the other versions keep or add repetition.",
+     "l": 1
+    },
+    {
+     "q": "ACT style: Which choice best maintains the formal tone of an academic report?\n\nThe survey results show that students [are super into] online study groups.",
+     "o": [
+      "NO CHANGE",
+      "are totally crazy about",
+      "really, really like",
+      "strongly prefer",
+      "are kind of obsessed with"
+     ],
+     "a": 3,
+     "e": "An academic report needs formal wording: \"strongly prefer\". \"Super into\", \"totally crazy about\", \"really, really like\" and \"kind of obsessed with\" are informal.",
+     "l": 2
+    },
+    {
+     "q": "ACT style: The writer is considering deleting the following sentence from a paragraph about the history of the bicycle:\n\n\"Early bicycles had no pedals; riders pushed themselves along with their feet.\"\n\nShould the writer delete this sentence?",
+     "o": [
+      "Yes, because it contradicts the paragraph's claim that bicycles have always had pedals.",
+      "No, because it gives a specific detail about early bicycles that fits the paragraph's history.",
+      "Yes, because it introduces a topic unrelated to the history of the bicycle.",
+      "No, because it explains how modern racing bicycles are built and maintained.",
+      "Yes, because details about riders are never appropriate in a history of a machine."
+     ],
+     "a": 1,
+     "e": "The detail about pedal-less early bicycles directly supports a history of the bicycle, so it should stay. It does not contradict anything, it is on topic, it is not about modern racing bicycles, and the absolute claim in the last choice is unreasonable.",
+     "l": 2
+    },
+    {
+     "q": "ACT style: Which choice most effectively combines the two sentences?\n\nThe lighthouse was built in 1872. It guided ships safely past the rocks for over a century.",
+     "o": [
+      "The lighthouse was built in 1872, and also it was guiding ships safely past the rocks for over a century.",
+      "The lighthouse, it was built in 1872, guided ships safely past the rocks for over a century.",
+      "Built in 1872, the lighthouse guided ships safely past the rocks for over a century.",
+      "The lighthouse was built in 1872, it guided ships safely past the rocks for over a century.",
+      "Being that it was built in 1872, the lighthouse guided ships safely past the rocks for over a century."
+     ],
+     "a": 2,
+     "e": "An introductory participial phrase (\"Built in 1872\") combines the facts smoothly and correctly. The second option is wordy; the third adds an extra \"it\"; the fourth is a comma splice; \"being that\" is nonstandard and wrongly implies cause.",
+     "l": 2
+    },
+    {
+     "q": "ACT style: Which sentence would best introduce a paragraph explaining how honey is made?\n\n[Paragraph that follows: Bees collect nectar from flowers and store it in a special stomach. Back at the hive, they pass it to other bees, who chew it and reduce its water content. The thickened nectar is sealed in wax cells.]",
+     "o": [
+      "Bees are insects that live in many parts of the world, from deserts to mountains.",
+      "Some people are allergic to bee stings and must carry medicine with them at all times.",
+      "Honey has been used as food and medicine by many cultures for thousands of years.",
+      "Honey begins as nectar, which bees change through several stages before storing it.",
+      "Beekeeping is a popular hobby in both cities and rural areas across the world."
+     ],
+     "a": 3,
+     "e": "The paragraph describes the stages from nectar to sealed honey, so the best introduction previews that process. The other sentences are about bees in general, allergies, history or hobbies.",
+     "l": 2
+    },
+    {
+     "q": "ACT style: The writer wants to add a sentence that explains why the ancient road was built so straight. Which choice best accomplishes this goal?\n\n[Context: The Roman road ran almost perfectly straight for 80 kilometres across hills and valleys.]",
+     "o": [
+      "Roman engineers favoured straight routes because they allowed armies to move quickly and directly between towns.",
+      "Many Roman roads are still used today, although most have been covered by modern pavement.",
+      "The Roman road was paved with stones that were carefully fitted together by teams of workers.",
+      "Travellers on the road often stopped at inns that were built at regular intervals along the way.",
+      "Some sections of the Roman road have been uncovered by archaeologists working in the region."
+     ],
+     "a": 0,
+     "e": "Only the first choice gives a reason for the straight route (quick, direct movement of armies). The others describe later use, paving, inns or excavation, none of which explains the straightness.",
+     "l": 3
+    },
+    {
+     "q": "ACT style: Which choice is the most concise and clear?\n\nThe report, [which was written by the committee and authored by its members,] recommends closing the old bridge.",
+     "o": [
+      "NO CHANGE",
+      "written and authored by the committee and its members,",
+      "which the committee wrote,",
+      "which was written by the committee, who were its authors,",
+      "being a document the committee wrote and authored,"
+     ],
+     "a": 2,
+     "e": "\"Written\" and \"authored\" mean the same thing, and the committee consists of its members. \"Which the committee wrote\" keeps the meaning with no repetition; the others repeat the idea or add awkward wording.",
+     "l": 3
+    },
+    {
+     "q": "ACT style: Where should the following sentence be placed to make the paragraph most logical?\n\n\"Once the dough had doubled in size, she shaped it into loaves.\"\n\n[1] Maria mixed flour, water, salt and yeast in a large bowl. [2] She covered the bowl and left the dough to rise for two hours. [3] She then baked the loaves for forty minutes. [4] The smell of fresh bread filled the house.",
+     "o": [
+      "Before sentence 1",
+      "After sentence 2",
+      "After sentence 1",
+      "After sentence 3",
+      "After sentence 4"
+     ],
+     "a": 1,
+     "e": "The new sentence follows the rising (sentence 2) and precedes the baking of \"the loaves\" (sentence 3), which needs loaves to exist already. Any other placement breaks the order of the process.",
+     "l": 3
+    },
+    {
+     "q": "Many cities have planted trees along their streets. ______ trees provide shade, reduce noise and absorb some air pollution.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "However,",
+      "In contrast,",
+      "Even so,",
+      "Instead,",
+      "After all,"
+     ],
+     "a": 4,
+     "e": "The second sentence gives reasons why cities plant trees, which \"After all\" introduces. \"However\", \"In contrast\", \"Even so\" and \"Instead\" all signal opposition that the sentences do not contain.",
+     "l": 1
+    },
+    {
+     "q": "Jellyfish have no brain. ______ they are able to respond to light, touch and changes in water temperature using a simple network of nerves.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Consequently,",
+      "Specifically,",
+      "Nonetheless,",
+      "In addition,",
+      "Likewise,"
+     ],
+     "a": 2,
+     "e": "Responding to the environment without a brain is unexpected, so \"Nonetheless\" fits. \"Consequently\" makes responses a result of having no brain; \"Specifically\" would describe the lack of a brain in more detail; \"In addition\" and \"Likewise\" add similar facts.",
+     "l": 2
+    },
+    {
+     "q": "The museum's ancient sculptures are now displayed in plain white rooms. ______ new research shows that many of these statues were originally painted in bright colours, which have faded over the centuries.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "Ironically,",
+      "Therefore,",
+      "Likewise,",
+      "For example,",
+      "Additionally,"
+     ],
+     "a": 0,
+     "e": "White rooms for statues that were once brightly coloured is an unexpected, almost opposite situation, which \"Ironically\" signals. \"Therefore\" creates a false cause; \"Likewise\" and \"Additionally\" add a similar point; \"For example\" would give an instance of the plain rooms.",
+     "l": 3
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- The Nile is about 6,650 kilometres long.\n- It flows through eleven countries.\n- It empties into the Mediterranean Sea.\n\nThe student wants to state where the Nile ends. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "The Nile is about 6,650 kilometres long.",
+      "The Nile flows through eleven countries on its way north.",
+      "The Nile is one of the longest rivers on Earth today.",
+      "The Nile empties into the Mediterranean Sea.",
+      "The Nile passes through many cities and farming regions."
+     ],
+     "a": 3,
+     "e": "Only the first choice states where the river ends: the Mediterranean Sea. The others give its length, the countries it crosses or general descriptions.",
+     "l": 1
+    },
+    {
+     "q": "While researching a topic, a student has taken the following notes:\n- Mary Anning (1799–1847) was a fossil collector in Lyme Regis, England.\n- She found the first correctly identified ichthyosaur skeleton.\n- Scientists of her time often used her finds without crediting her.\n\nThe student wants to highlight how Anning's contribution was overlooked. Which choice most effectively uses relevant information from the notes to accomplish this goal?",
+     "o": [
+      "Mary Anning was a fossil collector who lived and worked in the town of Lyme Regis, on the south coast of England.",
+      "Mary Anning, who lived from 1799 to 1847, was one of the most famous people in the history of England.",
+      "The first correctly identified ichthyosaur skeleton was found in Lyme Regis, a small town on the coast of England.",
+      "Scientists of Anning's time studied many fossils, including ichthyosaurs, in order to learn about ancient life.",
+      "Although fossil collector Mary Anning found the first correctly identified ichthyosaur skeleton, scientists of her day often used her finds without crediting her."
+     ],
+     "a": 4,
+     "e": "The goal combines her achievement with the lack of credit, which the first choice does. The others give background, overstate her fame, omit her name or omit the lack of credit.",
+     "l": 2
+    },
+    {
+     "q": "ACT style: The writer wants to conclude an essay arguing that small public libraries remain valuable in the internet age. Which choice best accomplishes this goal?",
+     "o": [
+      "The first public libraries in many countries were founded in the nineteenth century, often with gifts from wealthy citizens who wanted to support education.",
+      "In an age of endless information, a small library still offers what a search engine cannot: a quiet place, a helpful librarian and a community that gathers around books.",
+      "Many people now read news and books on their phones, and online encyclopaedias are updated every minute by volunteers around the world.",
+      "Some libraries have started lending tools, musical instruments and even seeds, though these programmes are still rare in most places.",
+      "The internet has changed how people find information, and libraries will need to decide how they respond to this major change."
+     ],
+     "a": 1,
+     "e": "A conclusion should restate the essay's claim: the first choice ties libraries' value to what the internet cannot provide. The others give history, describe the internet's strengths, mention a side detail or remain neutral rather than affirming the argument.",
+     "l": 3
+    },
+    {
+     "q": "ACT style: Which choice best maintains the paragraph's focus on the dangers of mountain weather?\n\n[Context: Storms can form in minutes above the tree line. Hikers caught in the open risk lightning strikes and sudden drops in temperature.]",
+     "o": [
+      "The mountain's lower slopes are covered with pine forests and wildflower meadows in spring.",
+      "Many hikers enjoy photographing the view of the valley from the highest point of the trail.",
+      "A small café at the trailhead sells sandwiches, maps and souvenirs to visitors every day.",
+      "The mountain was named after a surveyor who mapped the region in the nineteenth century.",
+      "Even in summer, temperatures near the summit can fall below freezing within an hour."
+     ],
+     "a": 4,
+     "e": "Only the first choice adds another weather danger (rapid freezing). The others describe scenery, photography, a café or history, which shift the focus away from the dangers.",
+     "l": 2
+    },
+    {
+     "q": "Researchers had expected the drought-resistant maize to outperform ordinary maize in every region. ______ in the wettest regions of the trial, the ordinary variety produced slightly higher yields.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "As expected,",
+      "In the same way,",
+      "In practice, however,",
+      "For this reason,",
+      "To illustrate,"
+     ],
+     "a": 2,
+     "e": "The result contradicts the expectation that the new maize would win \"in every region\", so a contrasting transition that compares expectation with reality is needed: \"In practice, however\". \"As expected\" says the opposite; \"For this reason\" invents a cause; \"In the same way\" and \"To illustrate\" do not mark contrast.",
+     "l": 3
+    },
+    {
+     "q": "ACT style: Which choice is the most concise and clear?\n\nThe two friends [met together for the first time ever] at a music festival.",
+     "o": [
+      "NO CHANGE",
+      "first met together for the first time",
+      "met each other together initially",
+      "first met",
+      "met together, which was the first time,"
+     ],
+     "a": 3,
+     "e": "\"Met\" already implies being together, and \"for the first time ever\" can be shortened to \"first\". \"First met\" is clear and concise; the other options keep repetitions such as \"together\" and \"first ... first time\".",
+     "l": 1
+    },
+    {
+     "q": "The architect wanted the museum to feel open and welcoming. ______ she replaced the heavy stone entrance with a wall of glass that let visitors see the galleries from the street.\n\nWhich choice completes the text with the most logical transition?",
+     "o": [
+      "To that end,",
+      "Nevertheless,",
+      "On the contrary,",
+      "Even so,",
+      "Otherwise,"
+     ],
+     "a": 0,
+     "e": "Replacing the stone entrance with glass was a means of achieving openness, so \"To that end\" (for that purpose) fits. \"Nevertheless\", \"On the contrary\" and \"Even so\" signal contrast; \"Otherwise\" describes an alternative consequence.",
+     "l": 2
+    },
+    {
+     "q": "ACT style: Which choice most effectively avoids an unclear pronoun?\n\nWhen Lena showed her drawing to Mia, [she] smiled proudly.",
+     "o": [
+      "NO CHANGE",
+      "Lena",
+      "she herself",
+      "they",
+      "it"
+     ],
+     "a": 1,
+     "e": "\"She\" could refer to Lena or Mia, so the pronoun is ambiguous. Naming \"Lena\" (the one proud of her own drawing) removes the confusion. \"She herself\" is still ambiguous; \"they\" and \"it\" do not match a single person.",
      "l": 2
     }
    ]

@@ -514,6 +514,526 @@
      "a": 0,
      "e": "The blank needs a reason why a higher weekend price would not reduce crowding. If most weekend visitors are members who pay nothing, the higher price will not affect them. A Monday closure, higher prices elsewhere and the café's busy times do not explain why the plan would fail. How long weekday visitors stay does not affect weekend numbers.",
      "l": 2
+    },
+    {
+     "q": "A bakery began offering a loyalty card that gives customers a free coffee after every ten purchases. In the six months since, average monthly sales have risen by 12 percent. The owner concludes that the loyalty card caused the increase.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "Most customers who hold the card visit the bakery at least once a week, usually on their way to work in the morning.",
+      "The bakery's coffee is priced slightly lower than coffee sold at the two nearby cafés.",
+      "Some customers have lost their loyalty cards and had to ask the staff for replacements.",
+      "The owner plans to introduce a similar loyalty card for pastries and sandwiches next year.",
+      "A large office building opened across the street from the bakery shortly before the card was introduced."
+     ],
+     "a": 4,
+     "e": "A new office building nearby is an alternative explanation for higher sales at the same time. Frequent visits by cardholders is consistent with the owner's view; price, lost cards and future plans do not address the cause of the increase.",
+     "l": 1
+    },
+    {
+     "q": "Last year the town of Weldon installed brighter street lights in its central district. Reported night-time burglaries in the district fell by a third. The council concludes that brighter lighting deters burglars.\n\nWhich of the following, if true, most strengthens the argument?",
+     "o": [
+      "Some residents complained that the new street lights were too bright and kept them awake at night.",
+      "The new street lights use less electricity than the old ones and are cheaper to maintain each year.",
+      "In nearby districts where the lighting was not changed, night-time burglaries stayed at about the same level.",
+      "Most burglaries in Weldon are committed by people who live outside the central district.",
+      "Daytime burglaries in the central district also fell slightly during the same period, after police began more frequent foot patrols."
+     ],
+     "a": 2,
+     "e": "If burglaries stayed level where lighting was unchanged, a town-wide trend is less likely to explain the drop, supporting the lighting explanation. Complaints and costs are irrelevant; where burglars live does not show the effect of light; a fall in daytime burglaries suggests some other cause.",
+     "l": 1
+    },
+    {
+     "q": "Laila: Our company should move all staff training online. Online courses cost far less than in-person sessions, and employees can complete them at any time.\n\nThe argument depends on which of the following assumptions?",
+     "o": [
+      "Every employee in the company prefers online courses to in-person sessions for every type of training.",
+      "In-person training sessions have become more expensive every year for the last ten years.",
+      "The company has never offered any form of online training to its employees in the past.",
+      "Online courses would be at least roughly as effective as in-person sessions in teaching the necessary skills.",
+      "Employees who complete training at any time are more productive than those who do not."
+     ],
+     "a": 3,
+     "e": "Laila's recommendation depends on online courses not being much less effective; if they taught little, the savings would not justify the switch. Universal preference is too strong; past price trends and previous offerings are unnecessary; the productivity claim is not needed.",
+     "l": 1
+    },
+    {
+     "q": "Researchers found that office workers who took a short walk after lunch reported higher afternoon energy than those who stayed at their desks. The researchers recommend that companies encourage post-lunch walks.\n\nWhich of the following would be most useful to know in evaluating the recommendation?",
+     "o": [
+      "Whether the workers who chose to walk already tended to have higher energy levels before the study began",
+      "Whether the companies in the study were located in large cities or in rural areas with more open space for walking",
+      "Whether most of the office workers ate lunch at their desks or in a cafeteria",
+      "Whether the walking routes passed by any shops or cafés",
+      "Whether the researchers themselves enjoyed walking after lunch"
+     ],
+     "a": 0,
+     "e": "If energetic people were more likely to choose to walk, the walk may not have caused the difference. The other questions do not bear on whether walking raises energy.",
+     "l": 1
+    },
+    {
+     "q": "The managers of a museum noticed that attendance doubled during a month when admission was free. They concluded that permanently ending admission charges would double the museum's annual attendance.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "Most visitors during the free month spent more time in the museum café than usual.",
+      "The free month coincided with a heavily advertised special exhibition that ended when the month was over.",
+      "Admission prices at the museum had not changed for several years before the free month.",
+      "The museum's annual budget depends partly on donations from wealthy supporters, some of whom visit the museum several times a year.",
+      "Many visitors during the free month said they would recommend the museum to friends."
+     ],
+     "a": 1,
+     "e": "If a heavily advertised exhibition drew visitors during the free month, the doubling may not result from free admission and would not continue. The other facts do not explain the attendance increase or suggest it would not last.",
+     "l": 1
+    },
+    {
+     "q": "Over the last decade, the number of bookshops in Corran has fallen by 40 percent. Yet the total number of books sold in Corran rose during the same period.\n\nWhich of the following, if true, most helps to explain the apparent discrepancy?",
+     "o": [
+      "The bookshops that closed were mostly small, independent shops located in Corran's older districts, far from the main shopping streets.",
+      "The average price of a new book in Corran rose slightly during the decade.",
+      "Several of Corran's remaining bookshops have added cafés to attract more customers.",
+      "Corran's public libraries reduced their opening hours during the decade.",
+      "Online retailers that deliver to Corran captured a growing share of book sales during the decade."
+     ],
+     "a": 4,
+     "e": "If online retailers sold more books, total sales can rise while shops close. The size or location of closed shops, book prices, cafés and library hours do not reconcile fewer shops with more books sold.",
+     "l": 2
+    },
+    {
+     "q": "To reduce the time patients wait for appointments, a clinic plans to add evening hours staffed by its current doctors working extra shifts.\n\nWhich of the following, if true, most strongly suggests that the plan will fail to achieve its goal?",
+     "o": [
+      "Many patients prefer to see a doctor in the evening rather than taking time off work, especially those who have long journeys to the clinic.",
+      "The doctors would reduce their daytime appointments to make up for the hours they work in the evening.",
+      "The clinic's building is large enough to accommodate both daytime and evening patients.",
+      "Other clinics in the area that added evening hours saw a rise in patient satisfaction.",
+      "Evening appointments would be slightly more expensive for the clinic to provide."
+     ],
+     "a": 1,
+     "e": "If doctors cut daytime appointments to compensate, the total number of appointments would not rise, so waiting times would not fall. Patient preference, building capacity and satisfaction elsewhere support the plan; a slight cost increase does not mean the goal will fail.",
+     "l": 2
+    },
+    {
+     "q": "Studies show that children who eat dinner with their families at least five times a week perform better in school than children who rarely do. Therefore, families who want to improve their children's school performance should eat dinner together more often.\n\nWhich of the following identifies a flaw in the reasoning?",
+     "o": [
+      "It assumes that every family eats dinner at the same time each evening.",
+      "It relies on studies that examined children of only one age group.",
+      "It fails to define what is meant by school performance in the studies.",
+      "It treats an association as proof that one factor causes the other.",
+      "It concludes that school performance has no effect on family life."
+     ],
+     "a": 3,
+     "e": "The studies show a correlation; other factors (such as parental involvement or income) could explain both. Concluding that more family dinners will improve performance assumes causation. The other options describe problems the argument does not have or concerns not raised.",
+     "l": 2
+    },
+    {
+     "q": "Journalist: The government's new tax on sugary drinks has been a failure. Sales of sugary drinks fell by only 8 percent in the first year, far less than officials had hoped.\n\nWhich of the following, if true, most seriously weakens the journalist's conclusion?",
+     "o": [
+      "The main goal of the tax was to raise money for school sports programmes, and it raised more than officials had projected.",
+      "Sales of sugary drinks in neighbouring countries without a tax stayed roughly the same.",
+      "Some shops raised prices by less than the full amount of the tax.",
+      "Sales of bottled water rose slightly in the year after the tax was introduced.",
+      "Officials had predicted a 15 percent fall in sales in the first year, and some opposition politicians had predicted an even larger fall in sales."
+     ],
+     "a": 0,
+     "e": "If the tax's main goal was to raise money and it exceeded projections, judging it a failure by sales alone is misguided. Stable sales elsewhere actually suggests the tax had some effect; the remaining options do not challenge the conclusion about failure.",
+     "l": 2
+    },
+    {
+     "q": "In the boldface argument below, what roles do the two boldfaced portions play?\n\nSome analysts predict that the opening of a large discount store will force many of the town's small shops to close. **The discount store will sell many of the same products at lower prices.** But this prediction is probably mistaken. **Most of the town's small shops specialise in services, such as repairs and custom orders, that the discount store does not offer.**",
+     "o": [
+      "The first is the argument's main conclusion; the second is evidence against that conclusion.",
+      "The first is evidence the argument accepts as decisive; the second is a prediction the argument rejects.",
+      "The first supports a prediction that the argument rejects; the second supports the argument's conclusion.",
+      "Both are evidence offered in support of the analysts' prediction.",
+      "The first is the argument's conclusion; the second is an objection that the argument answers."
+     ],
+     "a": 2,
+     "e": "The first boldface explains why analysts expect closures (lower prices), a prediction the argument calls 'probably mistaken'. The second explains why the prediction is wrong, supporting the conclusion. Neither boldface is the conclusion itself.",
+     "l": 2
+    },
+    {
+     "q": "Company memo: Since we began allowing employees to work from home two days a week, the number of sick days taken has fallen by 20 percent. Clearly, working from home improves employees' health.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "Employees who work from home report spending less time commuting each week.",
+      "The company introduced the policy at the request of several department managers.",
+      "Some employees choose not to work from home even when they are allowed to.",
+      "Employees who feel mildly unwell now often work from home instead of recording a sick day.",
+      "Sick days had been rising slowly in the years before the policy was introduced, mainly because of seasonal illnesses."
+     ],
+     "a": 3,
+     "e": "If people work from home when mildly ill rather than taking sick days, fewer recorded sick days need not mean better health. Commuting time, the policy's origin and some employees' choices do not undermine the conclusion; a prior rise makes the fall more notable.",
+     "l": 2
+    },
+    {
+     "q": "Farmers in a region have begun planting a new variety of wheat that resists a common fungus. An agricultural agency predicts that total wheat production in the region will rise next year.\n\nWhich of the following, if true, most strongly supports the agency's prediction?",
+     "o": [
+      "The new variety of wheat requires slightly more water than the old variety, although the region usually receives enough rain for both.",
+      "Wheat prices in the region have been stable for the last three years.",
+      "Farmers in other regions have also begun planting the new variety.",
+      "The fungus also affects barley, which some farmers in the region grow.",
+      "In recent years, the fungus destroyed a significant portion of the region's wheat crop."
+     ],
+     "a": 4,
+     "e": "Resistance to the fungus matters only if the fungus caused real losses; if it destroyed much of the crop, a resistant variety should raise production. Higher water needs weakens the prediction; prices, other regions and barley are irrelevant.",
+     "l": 2
+    },
+    {
+     "q": "Statement: Every member of the chess club who reached the regional final had practised at least ten hours a week. Some members who practised at least ten hours a week did not reach the regional final.\n\nIf the statements are true, which of the following must also be true?",
+     "o": [
+      "Practising ten hours a week guarantees that a member will reach the regional final.",
+      "Most members of the chess club practised at least ten hours a week.",
+      "No member who practised fewer than ten hours a week reached the regional final.",
+      "Some members who reached the regional final practised fewer than ten hours.",
+      "Members who did not reach the final practised fewer hours than finalists."
+     ],
+     "a": 2,
+     "e": "If every finalist practised at least ten hours, then nobody with fewer hours reached the final. The second statement shows practice does not guarantee success; 'most members' cannot be inferred; the fourth contradicts the first statement; the fifth is not supported, since some non-finalists practised ten hours or more.",
+     "l": 2
+    },
+    {
+     "q": "An online retailer found that customers who used its new product-comparison tool were 30 percent more likely to make a purchase than customers who did not. The retailer plans to show the tool to all visitors to increase sales.\n\nWhich of the following would be most important to determine in evaluating the plan?",
+     "o": [
+      "Whether customers who chose to use the tool were already more likely to buy than other customers",
+      "Whether the tool was designed by the retailer's own staff or by an outside firm",
+      "Whether the tool works equally well on mobile phones, tablets and desktop computers, and in every web browser",
+      "Whether competitors have introduced similar comparison tools",
+      "Whether the retailer sells more electronics than clothing"
+     ],
+     "a": 0,
+     "e": "If customers who were already close to buying chose the tool, showing it to everyone may not raise sales. The other questions do not affect whether the tool causes purchases.",
+     "l": 2
+    },
+    {
+     "q": "Since the city reduced the speed limit on residential streets from 50 to 30 kilometres per hour, the number of serious pedestrian injuries on those streets has fallen. Critics argue that the reduction was unnecessary, since most drivers already drove below 40 kilometres per hour on those streets.\n\nWhich of the following, if true, most seriously weakens the critics' argument?",
+     "o": [
+      "Many residents supported the change in the speed limit before it took effect.",
+      "Most serious pedestrian injuries before the change were caused by the minority of drivers travelling well above 40 kilometres per hour.",
+      "The city also reduced speed limits on some main roads during the same year.",
+      "The city also reduced speed limits on some main roads during the same year, and injuries on those roads fell as well.",
+      "The new limit has slightly increased average travel times for some commuters."
+     ],
+     "a": 1,
+     "e": "If the injuries came mainly from the fast minority, lowering the limit could still reduce injuries even though most drivers were already slow. Resident support, main roads, obedience elsewhere and travel times do not answer the critics.",
+     "l": 2
+    },
+    {
+     "q": "Economist: Many people believe that rising house prices in Kelby are caused by foreign investors buying properties. But foreign buyers account for only 3 percent of property purchases in Kelby. So foreign investment cannot be a significant cause of the price rise.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "Foreign buyers concentrate their purchases in Kelby's few new developments, where prices set benchmarks that local sellers then use for comparable homes.",
+      "House prices in Kelby have risen faster than wages over the past decade, so many local families can no longer afford to buy a home in the town.",
+      "Most foreign buyers in Kelby purchase properties as investments rather than as homes.",
+      "Interest rates in Kelby have been low for several years, making mortgages cheaper.",
+      "Some local residents of Kelby have also bought properties as investments."
+     ],
+     "a": 0,
+     "e": "If foreign purchases set price benchmarks that spread to other sales, a small share of purchases could have a large effect on prices. Price growth versus wages, investment motives, interest rates and local investors do not show that foreign buying matters more than the share suggests.",
+     "l": 3
+    },
+    {
+     "q": "In the boldface argument below, what roles do the two boldfaced portions play?\n\n**Several studies have found that students who attend smaller classes achieve higher test scores.** Some policymakers conclude that reducing class sizes across the country would raise achievement. However, **a nationwide reduction would require hiring many new teachers, and the new hires would likely be less experienced than current teachers.** So the benefits of small classes observed in studies may not appear on a national scale.",
+     "o": [
+      "The first is the argument's main conclusion; the second is evidence offered against it.",
+      "The first is a consideration the argument rejects as false; the second is the argument's main conclusion.",
+      "Both are evidence that the argument uses to support the policymakers' conclusion.",
+      "The first is evidence on which a conclusion the argument questions is based; the second is a consideration supporting the argument's own conclusion.",
+      "The first supports the argument's conclusion; the second is an objection that the argument rejects."
+     ],
+     "a": 3,
+     "e": "The first boldface is the evidence behind the policymakers' conclusion, which the argument doubts (it does not reject the evidence itself). The second explains why the benefits might not scale, supporting the argument's conclusion that they 'may not appear'.",
+     "l": 3
+    },
+    {
+     "q": "Wildlife officials relocated a population of rare lizards to an island free of the predators that had threatened them. Two years later, the population on the island had declined. The officials concluded that the island's environment was unsuitable for the lizards.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "The island contains several plant species that the lizards eat at their original site.",
+      "Before the relocation, the officials studied the island's climate, vegetation and insect populations for a full year and found conditions similar to the original site.",
+      "Some of the relocated lizards were tagged so that officials could track their movements.",
+      "The island is located about fifty kilometres from the lizards' original site.",
+      "The lizards' numbers have fallen by a similar amount at the original site and in other places since the relocation, owing to an unusually dry period across the region."
+     ],
+     "a": 4,
+     "e": "If lizard populations declined everywhere because of regional drought, the decline on the island need not reflect anything about the island itself. Familiar food plants and prior study suggest suitability but do not explain the decline; tagging and distance are irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "Agricultural researcher: Farms that use drip irrigation use less water per hectare than farms that use sprinkler irrigation. Therefore, if the region's farms switched from sprinklers to drip irrigation, the region's total agricultural water use would fall.\n\nThe argument depends on which of the following assumptions?",
+     "o": [
+      "Drip irrigation systems are less expensive to install than sprinkler systems.",
+      "Every farm in the region currently uses sprinkler irrigation on all its fields.",
+      "Farmers who switched to drip irrigation would not use the water savings to irrigate substantially more land.",
+      "Drip irrigation produces higher crop yields than sprinkler irrigation for every crop.",
+      "Farmers in the region are willing to accept government subsidies to help them pay for the cost of installing new irrigation equipment."
+     ],
+     "a": 2,
+     "e": "Lower water use per hectare reduces total use only if total irrigated area does not expand enough to cancel the savings. Negating this assumption (farmers greatly expand irrigated land) would destroy the conclusion. Cost, universality of sprinklers, yields and subsidies are not required.",
+     "l": 3
+    },
+    {
+     "q": "A software company found that its programmers who use a particular code-review tool produce code with fewer errors. The company's managers concluded that requiring all programmers to use the tool would reduce errors company-wide. However, the programmers who currently use the tool are mostly senior staff, who ______.\n\nWhich of the following most logically completes the passage?",
+     "o": [
+      "are often asked to train junior programmers in using new software tools",
+      "tend to make fewer errors than junior staff regardless of the tools they use",
+      "have worked at the company for an average of more than eight years",
+      "were the first to request that the company purchase the tool",
+      "generally prefer working in the morning rather than in the afternoon"
+     ],
+     "a": 1,
+     "e": "The passage is building toward an alternative explanation: if senior staff make fewer errors anyway, the tool's apparent effect may be due to experience. Training others, tenure, requesting the tool and working hours do not explain the lower error rate.",
+     "l": 3
+    },
+    {
+     "q": "Historian: The letters attributed to the general were probably written by his secretary. They contain several spelling patterns that appear in the secretary's private diary but in none of the general's other writings.\n\nWhich of the following, if true, most weakens the historian's argument?",
+     "o": [
+      "It was common at the time for secretaries to write down letters that their employers dictated word for word.",
+      "The secretary's diary was not discovered until more than a century after the general's death.",
+      "The general wrote many other documents, including military orders and reports.",
+      "Some of the letters describe battles that the secretary did not attend.",
+      "Spelling was not standardised in the period, so writers often spelled the same word in different ways, even within a single letter or page."
+     ],
+     "a": 0,
+     "e": "If secretaries commonly wrote down dictated letters, the secretary's spelling would appear even though the general composed the content, undermining the authorship claim. Battles the secretary missed could be described by a writer who heard about them; the diary's discovery date and lack of standard spelling do not explain why the spelling matches the secretary's specifically.",
+     "l": 3
+    },
+    {
+     "q": "Last year, the proportion of the airline's flights that arrived on time rose from 75 percent to 85 percent. Yet the number of passenger complaints about late arrivals increased.\n\nWhich of the following, if true, most helps to explain the apparent discrepancy?",
+     "o": [
+      "Most passenger complaints concern lost luggage rather than late arrivals.",
+      "The airline introduced a new online form that makes complaints more difficult to submit.",
+      "Flights that arrived late last year were delayed by an average of only ten minutes.",
+      "Other airlines also improved their on-time performance last year.",
+      "The airline greatly increased its total number of flights and passengers last year."
+     ],
+     "a": 4,
+     "e": "If the airline flew many more flights, the absolute number of late flights, and thus complaints, could rise even as the late proportion fell. Most complaints being about luggage does not explain the rise in late-arrival complaints; a harder complaint form and shorter delays would reduce complaints.",
+     "l": 3
+    },
+    {
+     "q": "Policy analyst: Raising the tax on cigarettes is an effective way to reduce smoking, because studies show that a 10 percent price increase reduces cigarette purchases by about 4 percent. However, the measure would be less effective in regions bordering countries with lower cigarette prices, since ______.\n\nWhich of the following most logically completes the argument?",
+     "o": [
+      "smokers in those regions tend to be older than smokers elsewhere",
+      "the tax would raise considerably more money in regions with larger populations, even though border regions are often less populated",
+      "cigarette packaging is the same in neighbouring countries",
+      "smokers in those regions could buy cigarettes across the border rather than paying the higher tax",
+      "cigarette advertising is banned in both countries"
+     ],
+     "a": 3,
+     "e": "The completion must explain why the tax would reduce smoking less near borders: smokers could buy cheaper cigarettes abroad, so purchases recorded at home would fall without smoking falling. Age, revenue, packaging and advertising bans do not explain reduced effectiveness.",
+     "l": 3
+    },
+    {
+     "q": "Every flight from Arden to Bellport last month departed on time. Flight 214 departed from Arden last month.\n\nWhich of the following can be properly concluded?",
+     "o": [
+      "Flight 214 flew to Bellport last month.",
+      "If Flight 214 flew to Bellport, it departed on time.",
+      "Flight 214 departed on time.",
+      "Every flight that departed on time flew to Bellport.",
+      "No flight from Arden to other cities departed on time."
+     ],
+     "a": 1,
+     "e": "We know only that all Arden–Bellport flights were on time. Flight 214 left Arden, but its destination is unknown, so only the conditional statement follows. The other options assume the destination or reverse or extend the rule.",
+     "l": 1
+    },
+    {
+     "q": "Advertisement: Nine out of ten dentists surveyed recommend Brightsmile toothpaste. So Brightsmile is the best toothpaste available.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "Brightsmile toothpaste is sold in more countries than any other toothpaste.",
+      "Brightsmile is slightly more expensive than most other toothpastes.",
+      "The surveyed dentists were allowed to recommend as many brands as they wished, and most recommended several.",
+      "Some dentists recommend that patients brush three times a day and use dental floss, whichever brand of toothpaste they choose.",
+      "Brightsmile has been sold for more than thirty years."
+     ],
+     "a": 2,
+     "e": "If dentists recommended many brands, a high recommendation rate does not show that Brightsmile is better than others. Sales, price, brushing advice and age of the product do not address whether it is the best.",
+     "l": 1
+    },
+    {
+     "q": "A city's recycling rate rose sharply after it began providing every household with a free recycling bin. Officials expect the same result in a neighbouring city that plans to adopt the same programme.\n\nThe argument depends on which of the following assumptions?",
+     "o": [
+      "Both cities have exactly the same number of households and the same population.",
+      "The neighbouring city's officials have studied the first city's programme in detail.",
+      "Households in the neighbouring city do not already have adequate recycling bins.",
+      "Recycling rates in both cities were identical before the programme began.",
+      "Free recycling bins are cheaper to provide than collecting rubbish."
+     ],
+     "a": 2,
+     "e": "If households in the neighbouring city already had good bins, free bins would change little. Identical size, identical starting rates, officials' study and costs are not required for the programme to work.",
+     "l": 1
+    },
+    {
+     "q": "Report: Since the town opened a new swimming pool, the number of children enrolled in swimming lessons has tripled. The pool's managers claim that the new pool has made swimming more popular among children.\n\nWhich of the following, if true, most strengthens the argument?",
+     "o": [
+      "Enrolment in children's lessons at the town's old pool, which had never had a waiting list, did not fall after the new pool opened.",
+      "The new pool is larger than the town's old pool and has a diving board that older children enjoy using during weekend sessions.",
+      "Adults also use the new pool for exercise in the early morning before the children's lessons begin.",
+      "The cost of swimming lessons at the new pool is similar to the cost of lessons at the old pool.",
+      "The pool's managers previously ran a successful sports centre in another town in the region."
+     ],
+     "a": 0,
+     "e": "If the old pool had spare places and its enrolment did not fall, the new pupils are not simply children moving from one pool to another or children who were previously turned away; more children are choosing to swim. Size, adult use, cost and the managers' past success do not show greater popularity.",
+     "l": 1
+    },
+    {
+     "q": "A study of 500 restaurants found that those with handwritten menus received higher ratings for 'authenticity' than those with printed menus. A restaurant consultant advises clients to switch to handwritten menus.\n\nWhich of the following, if true, most supports the consultant's advice?",
+     "o": [
+      "Handwritten menus are more expensive to produce than printed menus.",
+      "In a controlled test, diners given identical meals rated the restaurant more authentic when the menu was handwritten.",
+      "Restaurants with handwritten menus are more often small, family-owned businesses than restaurants with printed menus, which tend to belong to chains.",
+      "Many diners say they cannot read handwritten menus easily.",
+      "Restaurant ratings websites have become more popular over the last decade."
+     ],
+     "a": 1,
+     "e": "A controlled test with identical meals isolates the menu's effect, showing that handwriting itself raises perceived authenticity. Cost and readability weaken the advice; family ownership suggests a confounding factor; website popularity is irrelevant.",
+     "l": 2
+    },
+    {
+     "q": "A city council argues: 'Our new bicycle-sharing scheme has been a success. In its first year, users made more than two million trips.'\n\nWhich of the following would be most useful to know in evaluating the council's claim?",
+     "o": [
+      "Whether the bicycles were manufactured in the city or imported",
+      "What colour the bicycles were painted",
+      "Whether council members personally used the scheme",
+      "What goals the scheme was intended to achieve, such as reducing car trips",
+      "Whether similar schemes exist in other countries"
+     ],
+     "a": 3,
+     "e": "Two million trips sounds impressive, but success depends on the scheme's goals; if it was meant to replace car trips and mostly replaced walking, it may not have succeeded. Manufacture, colour, council members' use and other countries' schemes do not bear on success.",
+     "l": 2
+    },
+    {
+     "q": "Over the past five years, a supermarket chain's sales of organic produce have risen by 60 percent, but the share of its total produce sales accounted for by organic produce has stayed the same.\n\nWhich of the following must be true, based on the information above?",
+     "o": [
+      "The chain now sells more organic produce than non-organic produce.",
+      "Organic produce prices have risen faster than non-organic prices.",
+      "The chain has opened more stores in the last five years.",
+      "Customers prefer organic produce to non-organic produce.",
+      "The chain's sales of non-organic produce have also risen by about 60 percent."
+     ],
+     "a": 4,
+     "e": "If organic sales grew 60 percent and their share stayed constant, total produce sales must also have grown 60 percent, so non-organic sales grew by the same proportion. Nothing shows organic exceeds non-organic, why prices or stores changed, or what customers prefer.",
+     "l": 2
+    },
+    {
+     "q": "Manager: Our call centre's customer satisfaction scores rose after we started requiring staff to resolve each call within five minutes. So shorter calls make customers happier.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "Some staff members found the five-minute limit stressful at first.",
+      "At the same time as the new rule, the company replaced its confusing automated menu with a simpler system.",
+      "Customers' calls are about a wide range of issues, from billing errors to technical problems, and some calls are transferred between departments.",
+      "Satisfaction scores are collected through a short survey after each call.",
+      "Other call centres in the industry have longer average call times."
+     ],
+     "a": 1,
+     "e": "A simpler phone menu introduced at the same time is an alternative cause of higher satisfaction. Staff stress, the range of issues, survey method and industry comparisons do not provide another explanation.",
+     "l": 2
+    },
+    {
+     "q": "A pharmaceutical company claims that its new sleep aid is effective because 70 percent of trial participants reported sleeping better after taking it for four weeks.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "The trial included participants of a wide range of ages and both sexes.",
+      "The sleep aid is taken as a small tablet half an hour before bedtime.",
+      "In the same trial, 68 percent of participants who unknowingly took a placebo also reported sleeping better.",
+      "Some participants reported mild headaches during the first week of the trial, but these disappeared after a few days in almost every case.",
+      "The company plans to sell the sleep aid without a prescription."
+     ],
+     "a": 2,
+     "e": "If almost as many placebo-takers improved, the drug's effect is small or absent; the improvement may reflect expectation or time. Participant variety supports generality; tablet form, side effects and sales plans do not address effectiveness.",
+     "l": 2
+    },
+    {
+     "q": "Researcher: People who own pets visit doctors less often than people who do not. This shows that pet ownership improves health. Critics object that healthier people may simply be more likely to choose to own pets. However, the same pattern appears among people who were given pets by relatives, without choosing them.\n\nThe researcher's final sentence serves primarily to",
+     "o": [
+      "concede that the critics' objection is correct and withdraw the conclusion",
+      "provide a second conclusion that is unrelated to the first",
+      "show that people who choose pets are healthier than those who do not",
+      "argue that doctors should recommend pets to all of their patients",
+      "address the critics' objection by presenting evidence where pet ownership was not chosen"
+     ],
+     "a": 4,
+     "e": "The critics suggested self-selection; evidence from people who did not choose their pets addresses that objection. The researcher does not concede, introduce an unrelated conclusion, confirm self-selection or make a recommendation.",
+     "l": 3
+    },
+    {
+     "q": "In a certain country, the number of people employed in manufacturing fell by 15 percent over a decade, while manufacturing output rose by 25 percent.\n\nWhich of the following conclusions is most strongly supported by this information?",
+     "o": [
+      "Output per manufacturing worker rose substantially over the decade.",
+      "Manufacturing wages fell over the decade.",
+      "The country imported fewer manufactured goods over the decade.",
+      "Most manufacturing workers who lost their jobs found work in services.",
+      "Manufacturing companies earned higher profits over the decade."
+     ],
+     "a": 0,
+     "e": "Output up 25 percent with 15 percent fewer workers means output per worker rose: 1.25 / 0.85 ≈ 1.47, about 47 percent. Wages, imports, where displaced workers went and profits cannot be determined from the information.",
+     "l": 3
+    },
+    {
+     "q": "Mayor: Our city's population grew by 10 percent last decade, but water consumption stayed the same. Therefore, our water-conservation campaign must have reduced average consumption per person.\n\nWhich of the following, if true, most seriously weakens the mayor's argument?",
+     "o": [
+      "The water-conservation campaign was funded by a grant from the national government.",
+      "Several neighbouring cities also experienced rapid population growth during the decade, and some of them saw their water consumption rise considerably.",
+      "Water prices in the city rose slightly during the decade.",
+      "During the decade, a large factory that had been the city's biggest water user closed, and household consumption per person was unchanged.",
+      "The campaign included advertisements on buses and in newspapers."
+     ],
+     "a": 3,
+     "e": "If a large factory closed and household use per person was unchanged, the stable total is explained by the factory, not by the campaign changing personal consumption. Funding, neighbouring growth and advertising methods are irrelevant; higher prices offer a different reason for reduced use but do not show that per-person use was unchanged.",
+     "l": 3
+    },
+    {
+     "q": "Some economists argue that the government's programme of retraining laid-off factory workers has been ineffective, pointing out that only 40 percent of participants found new jobs within a year. Supporters reply that the figure is meaningless without ______.\n\nWhich of the following most logically completes the supporters' reply?",
+     "o": [
+      "knowing how many factories in the region closed during the same period",
+      "knowing what the participants' jobs had been before they were laid off",
+      "knowing what percentage of similar laid-off workers who did not join the programme found jobs within a year",
+      "knowing the total amount of money spent on the retraining programme and how that amount compares with spending on similar programmes elsewhere",
+      "knowing how many of the participants were satisfied with their courses"
+     ],
+     "a": 2,
+     "e": "A 40 percent re-employment rate means little without a comparison group; if only 15 percent of similar non-participants found jobs, the programme helped. Factory closures, previous jobs, costs and satisfaction do not show whether the programme improved outcomes.",
+     "l": 3
+    },
+    {
+     "q": "In the boldface argument below, what roles do the two boldfaced portions play?\n\nA city plans to build a light-rail line to reduce traffic congestion. **Surveys show that most residents support the plan.** Opponents argue that the line will not reduce congestion, because **in other cities, new rail lines attracted mainly former bus riders rather than drivers.** But this city, unlike those, has almost no bus service, so most riders of the new line will have to come from among drivers.",
+     "o": [
+      "The first is information not directly relevant to the dispute; the second is evidence the opponents use, which the argument then answers.",
+      "The first is the argument's conclusion; the second is evidence that supports it.",
+      "Both are evidence the argument uses to support the conclusion that congestion will fall.",
+      "The first is an objection to the plan; the second is the argument's main conclusion.",
+      "The first is evidence for the opponents' view that congestion will not fall; the second is the argument's main conclusion about the new rail line."
+     ],
+     "a": 0,
+     "e": "Residents' support does not bear on whether congestion falls. The second boldface is the opponents' evidence, which the argument answers by noting the city's lack of bus service.",
+     "l": 3
+    },
+    {
+     "q": "Store manager: Sales of umbrellas at our shop were three times higher in October than in August. Clearly, our new window display, installed on 1 October, is attracting customers.\n\nWhich of the following, if true, most seriously weakens the argument?",
+     "o": [
+      "The new window display was designed by a local artist and cost more than the previous display, which had been in place for two years.",
+      "The shop also sells raincoats and boots, which are displayed near the umbrellas inside the shop.",
+      "Several customers said that they liked the colours used in the new window display.",
+      "The shop is located on a busy street close to the town's main railway station and bus station.",
+      "October had far more rainy days than August in the town where the shop is located."
+     ],
+     "a": 4,
+     "e": "More rain in October is an obvious alternative cause of higher umbrella sales. The display's designer and cost, other products, customer comments and the shop's location do not explain the difference between the two months.",
+     "l": 1
+    },
+    {
+     "q": "Nutritionist: People who drink green tea daily have lower rates of heart disease than those who do not. Therefore, green tea protects against heart disease.\n\nWhich of the following, if true, most strengthens the nutritionist's argument?",
+     "o": [
+      "Green tea is more popular in some countries than in others, and in those countries it is usually drunk without milk or sugar.",
+      "Among people with similar diets, exercise habits and incomes, daily green tea drinkers still had lower rates of heart disease.",
+      "People who drink green tea daily often say that they enjoy its taste more than the taste of coffee.",
+      "Some people who drink green tea daily also take vitamin supplements and avoid fried food.",
+      "Green tea contains less caffeine per cup than most types of coffee that are sold in cafés."
+     ],
+     "a": 1,
+     "e": "Holding diet, exercise and income constant rules out common confounders, making it more likely that tea itself is responsible. Popularity, taste and caffeine content are irrelevant; vitamin use and avoiding fried food are confounders that weaken the argument.",
+     "l": 2
+    },
+    {
+     "q": "A national survey found that the average commuting time in the country fell by four minutes over five years, although no new roads or rail lines were built and the population grew.\n\nWhich of the following, if true, most helps to explain the apparent discrepancy?",
+     "o": [
+      "The population grew mainly in rural areas where commuting distances are long and public transport is limited, so more people now commute farther.",
+      "Average car speeds on the country's main roads stayed about the same over the five years despite the growth in the population.",
+      "The survey was conducted in the same month of the year in each of the five years, using the same questions.",
+      "During the five years, a large share of workers began working from home on some days, and those days were recorded as having zero commuting time.",
+      "Fuel prices rose during the period, and some drivers switched to buses for part of their journey to work."
+     ],
+     "a": 3,
+     "e": "If days worked from home count as zero commuting time, the average falls even with no new infrastructure. Rural population growth and switching to buses would tend to raise commuting times; unchanged speeds and consistent survey methods do not explain the fall.",
+     "l": 3
     }
    ]
   },
@@ -1002,6 +1522,526 @@
      "a": 1,
      "e": "The author says this measure 'can mislead' and gives an example, which is scepticism expressed in measured language. There is no approval, no anger and no indifference, and the author's view is clearly stated rather than confused.",
      "l": 2
+    },
+    {
+     "q": "Passage: Firms that sell through online platforms have long been advised to compete on price, since shoppers can compare offers in seconds. Recent research on platform search behaviour complicates that advice. When a platform ranks products partly by past sales, a seller that cuts its price can rise in the rankings, gain sales and then rise further, a self-reinforcing cycle. Early price cuts can therefore produce gains far larger than the price difference alone would suggest.\n\nThe same mechanism, however, makes price competition risky. Because rankings respond to sales rather than to price directly, a rival that cuts its price only slightly more can capture the cycle and push the first seller down the list, where sales fall sharply. Researchers observing several product categories found that price wars on ranking-based platforms tended to be short and intense, ending with one or two sellers dominating the top positions.\n\nSome sellers have responded by investing in features that the ranking system rewards but that rivals cannot easily copy, such as fast delivery guarantees or large numbers of verified reviews. Such investments, the researchers suggest, may offer a more durable advantage than price alone, though they too can be matched by well-financed competitors over time.\n\nThe primary purpose of the passage is to",
+     "o": [
+      "explain how a feature of online platforms changes the risks and rewards of competing on price",
+      "argue that sellers on online platforms should never reduce their prices",
+      "describe the history of online shopping platforms and explain how their ranking systems have changed since they first appeared",
+      "compare the delivery guarantees offered by different online sellers",
+      "show that verified reviews are the most important factor in platform rankings"
+     ],
+     "a": 0,
+     "e": "The passage explains how sales-based rankings create a self-reinforcing cycle that makes price cuts both potentially rewarding and risky, then discusses alternatives. It does not forbid price cuts, give a history, compare particular sellers or rank factors.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Firms that sell through online platforms have long been advised to compete on price, since shoppers can compare offers in seconds. Recent research on platform search behaviour complicates that advice. When a platform ranks products partly by past sales, a seller that cuts its price can rise in the rankings, gain sales and then rise further, a self-reinforcing cycle. Early price cuts can therefore produce gains far larger than the price difference alone would suggest.\n\nThe same mechanism, however, makes price competition risky. Because rankings respond to sales rather than to price directly, a rival that cuts its price only slightly more can capture the cycle and push the first seller down the list, where sales fall sharply. Researchers observing several product categories found that price wars on ranking-based platforms tended to be short and intense, ending with one or two sellers dominating the top positions.\n\nSome sellers have responded by investing in features that the ranking system rewards but that rivals cannot easily copy, such as fast delivery guarantees or large numbers of verified reviews. Such investments, the researchers suggest, may offer a more durable advantage than price alone, though they too can be matched by well-financed competitors over time.\n\nAccording to the passage, a price cut can produce gains larger than the price difference alone would suggest because",
+     "o": [
+      "shoppers on online platforms rarely compare the prices of different sellers",
+      "platforms charge lower fees to sellers who reduce their prices",
+      "rivals are usually unable to respond to a price cut for several months",
+      "delivery guarantees become cheaper to offer as a seller's sales increase and its ranking improves",
+      "higher sales can raise a product's ranking, which leads to still more sales"
+     ],
+     "a": 4,
+     "e": "The passage describes a self-reinforcing cycle: price cut, higher ranking, more sales, higher ranking. It says shoppers compare offers easily and that rivals respond, and it does not mention fees or delivery costs.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Firms that sell through online platforms have long been advised to compete on price, since shoppers can compare offers in seconds. Recent research on platform search behaviour complicates that advice. When a platform ranks products partly by past sales, a seller that cuts its price can rise in the rankings, gain sales and then rise further, a self-reinforcing cycle. Early price cuts can therefore produce gains far larger than the price difference alone would suggest.\n\nThe same mechanism, however, makes price competition risky. Because rankings respond to sales rather than to price directly, a rival that cuts its price only slightly more can capture the cycle and push the first seller down the list, where sales fall sharply. Researchers observing several product categories found that price wars on ranking-based platforms tended to be short and intense, ending with one or two sellers dominating the top positions.\n\nSome sellers have responded by investing in features that the ranking system rewards but that rivals cannot easily copy, such as fast delivery guarantees or large numbers of verified reviews. Such investments, the researchers suggest, may offer a more durable advantage than price alone, though they too can be matched by well-financed competitors over time.\n\nIt can be inferred from the passage that a seller who relies only on price cuts on a ranking-based platform",
+     "o": [
+      "will eventually dominate the top positions in its product category",
+      "cannot rise in the rankings because rankings ignore sales",
+      "may lose its position quickly if a rival cuts prices slightly further",
+      "faces no risk because price wars on such platforms are rare",
+      "will gain a more durable advantage than sellers who invest in delivery"
+     ],
+     "a": 2,
+     "e": "The second paragraph says a rival cutting prices 'only slightly more' can capture the cycle and push the first seller down. The other options contradict the passage: price wars are described as intense, rankings respond to sales, and features may be more durable than price.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Firms that sell through online platforms have long been advised to compete on price, since shoppers can compare offers in seconds. Recent research on platform search behaviour complicates that advice. When a platform ranks products partly by past sales, a seller that cuts its price can rise in the rankings, gain sales and then rise further, a self-reinforcing cycle. Early price cuts can therefore produce gains far larger than the price difference alone would suggest.\n\nThe same mechanism, however, makes price competition risky. Because rankings respond to sales rather than to price directly, a rival that cuts its price only slightly more can capture the cycle and push the first seller down the list, where sales fall sharply. Researchers observing several product categories found that price wars on ranking-based platforms tended to be short and intense, ending with one or two sellers dominating the top positions.\n\nSome sellers have responded by investing in features that the ranking system rewards but that rivals cannot easily copy, such as fast delivery guarantees or large numbers of verified reviews. Such investments, the researchers suggest, may offer a more durable advantage than price alone, though they too can be matched by well-financed competitors over time.\n\nThe author mentions that features such as delivery guarantees 'can be matched by well-financed competitors over time' most likely in order to",
+     "o": [
+      "argue that delivery guarantees are a waste of money for most sellers",
+      "explain why price wars on platforms tend to be short and intense",
+      "suggest that only well-financed sellers should use online platforms",
+      "qualify the claim that such investments offer a lasting advantage",
+      "show that platform rankings ignore delivery speed and reviews"
+     ],
+     "a": 3,
+     "e": "The phrase follows the suggestion that such investments 'may offer a more durable advantage' and adds a limit to it. It does not reject the investments, explain price wars, restrict who should sell, or claim that rankings ignore these features (the passage says the system rewards them).",
+     "l": 3
+    },
+    {
+     "q": "Passage: Firms that sell through online platforms have long been advised to compete on price, since shoppers can compare offers in seconds. Recent research on platform search behaviour complicates that advice. When a platform ranks products partly by past sales, a seller that cuts its price can rise in the rankings, gain sales and then rise further, a self-reinforcing cycle. Early price cuts can therefore produce gains far larger than the price difference alone would suggest.\n\nThe same mechanism, however, makes price competition risky. Because rankings respond to sales rather than to price directly, a rival that cuts its price only slightly more can capture the cycle and push the first seller down the list, where sales fall sharply. Researchers observing several product categories found that price wars on ranking-based platforms tended to be short and intense, ending with one or two sellers dominating the top positions.\n\nSome sellers have responded by investing in features that the ranking system rewards but that rivals cannot easily copy, such as fast delivery guarantees or large numbers of verified reviews. Such investments, the researchers suggest, may offer a more durable advantage than price alone, though they too can be matched by well-financed competitors over time.\n\nAccording to the passage, researchers found that price wars on ranking-based platforms tended to",
+     "o": [
+      "last for many years",
+      "be short and intense",
+      "benefit every seller",
+      "lower platform fees",
+      "reduce overall sales for everyone"
+     ],
+     "a": 1,
+     "e": "The passage states that price wars 'tended to be short and intense, ending with one or two sellers dominating'. It does not say they lasted years, helped all sellers, changed fees or reduced total sales.",
+     "l": 1
+    },
+    {
+     "q": "Passage: For much of the twentieth century, the dominant explanation for the extinction of large Ice Age mammals in North America, such as mammoths and giant ground sloths, was climate change at the end of the last glacial period. Beginning in the 1960s, some researchers proposed instead that human hunters, newly arrived on the continent, drove these species to extinction within a few centuries. Supporters of this 'overkill' hypothesis pointed to the close timing between the first widespread evidence of human presence and the disappearance of many large species.\n\nCritics raised two objections. First, relatively few sites show clear evidence that humans killed the animals in question; most are associated with mammoths, and almost none with several other extinct species. Second, earlier climate shifts of similar size had not produced comparable waves of extinction. The second objection, however, cuts both ways: if earlier warming did not cause mass extinction, something different about the last warming, possibly the presence of humans, may have mattered.\n\nMany researchers now favour a combined explanation in which climate change reduced and fragmented the habitats of large mammals, leaving smaller populations that were more vulnerable to even modest hunting pressure. On this view, neither factor alone would have been sufficient.\n\nThe passage is primarily concerned with",
+     "o": [
+      "proving that human hunting alone caused the extinction of Ice Age mammals",
+      "describing the anatomy of mammoths and giant ground sloths",
+      "arguing that climate change had no effect on Ice Age mammals",
+      "tracing how explanations for an extinction event have developed and been combined",
+      "explain in detail how archaeologists date the sites that show the earliest human presence in North America"
+     ],
+     "a": 3,
+     "e": "The passage moves from the climate explanation to the overkill hypothesis, its critics, and a combined explanation. It rejects the idea that either factor alone was sufficient and does not discuss anatomy or dating methods.",
+     "l": 2
+    },
+    {
+     "q": "Passage: For much of the twentieth century, the dominant explanation for the extinction of large Ice Age mammals in North America, such as mammoths and giant ground sloths, was climate change at the end of the last glacial period. Beginning in the 1960s, some researchers proposed instead that human hunters, newly arrived on the continent, drove these species to extinction within a few centuries. Supporters of this 'overkill' hypothesis pointed to the close timing between the first widespread evidence of human presence and the disappearance of many large species.\n\nCritics raised two objections. First, relatively few sites show clear evidence that humans killed the animals in question; most are associated with mammoths, and almost none with several other extinct species. Second, earlier climate shifts of similar size had not produced comparable waves of extinction. The second objection, however, cuts both ways: if earlier warming did not cause mass extinction, something different about the last warming, possibly the presence of humans, may have mattered.\n\nMany researchers now favour a combined explanation in which climate change reduced and fragmented the habitats of large mammals, leaving smaller populations that were more vulnerable to even modest hunting pressure. On this view, neither factor alone would have been sufficient.\n\nThe author's statement that the second objection 'cuts both ways' suggests that",
+     "o": [
+      "the critics' first objection is stronger than their second objection, which the author regards as irrelevant to the debate about extinction",
+      "earlier climate shifts were larger than the warming at the end of the last glacial period",
+      "the evidence offered against the overkill hypothesis can also be used to support a role for humans",
+      "the overkill hypothesis has been completely refuted by recent research",
+      "climate change caused all earlier waves of extinction in North America"
+     ],
+     "a": 2,
+     "e": "The author explains that if similar earlier warming did not cause mass extinction, something different, possibly humans, may have mattered; the objection can support the human role. The passage does not rank the objections, says the earlier shifts were 'of similar size', and does not claim refutation or earlier extinction waves.",
+     "l": 3
+    },
+    {
+     "q": "Passage: For much of the twentieth century, the dominant explanation for the extinction of large Ice Age mammals in North America, such as mammoths and giant ground sloths, was climate change at the end of the last glacial period. Beginning in the 1960s, some researchers proposed instead that human hunters, newly arrived on the continent, drove these species to extinction within a few centuries. Supporters of this 'overkill' hypothesis pointed to the close timing between the first widespread evidence of human presence and the disappearance of many large species.\n\nCritics raised two objections. First, relatively few sites show clear evidence that humans killed the animals in question; most are associated with mammoths, and almost none with several other extinct species. Second, earlier climate shifts of similar size had not produced comparable waves of extinction. The second objection, however, cuts both ways: if earlier warming did not cause mass extinction, something different about the last warming, possibly the presence of humans, may have mattered.\n\nMany researchers now favour a combined explanation in which climate change reduced and fragmented the habitats of large mammals, leaving smaller populations that were more vulnerable to even modest hunting pressure. On this view, neither factor alone would have been sufficient.\n\nAccording to the passage, one objection to the overkill hypothesis is that",
+     "o": [
+      "humans arrived in North America long after the large mammals had already disappeared from most of the continent",
+      "mammoths were never hunted by humans in North America",
+      "climate change at the end of the glacial period was unusually mild",
+      "large mammals survived on other continents where humans lived",
+      "few sites show clear evidence that humans killed most of the extinct species"
+     ],
+     "a": 4,
+     "e": "Critics noted that 'relatively few sites show clear evidence' of humans killing the animals. The passage mentions mammoth kill sites, says the timing was close, and does not discuss the size of the warming or other continents.",
+     "l": 2
+    },
+    {
+     "q": "Passage: For much of the twentieth century, the dominant explanation for the extinction of large Ice Age mammals in North America, such as mammoths and giant ground sloths, was climate change at the end of the last glacial period. Beginning in the 1960s, some researchers proposed instead that human hunters, newly arrived on the continent, drove these species to extinction within a few centuries. Supporters of this 'overkill' hypothesis pointed to the close timing between the first widespread evidence of human presence and the disappearance of many large species.\n\nCritics raised two objections. First, relatively few sites show clear evidence that humans killed the animals in question; most are associated with mammoths, and almost none with several other extinct species. Second, earlier climate shifts of similar size had not produced comparable waves of extinction. The second objection, however, cuts both ways: if earlier warming did not cause mass extinction, something different about the last warming, possibly the presence of humans, may have mattered.\n\nMany researchers now favour a combined explanation in which climate change reduced and fragmented the habitats of large mammals, leaving smaller populations that were more vulnerable to even modest hunting pressure. On this view, neither factor alone would have been sufficient.\n\nWhich of the following, if true, would most support the combined explanation described in the final paragraph?",
+     "o": [
+      "Some large mammals survived in regions that humans never reached during the period.",
+      "Species whose habitats shrank most at the end of the glacial period disappeared soonest after humans arrived in their regions.",
+      "Earlier warming periods at the end of previous glacial periods were accompanied by the extinction of many small mammals but few large ones.",
+      "Mammoth kill sites are more common than sites associated with other extinct species.",
+      "Human populations in North America grew rapidly after the end of the glacial period."
+     ],
+     "a": 1,
+     "e": "The combined explanation says habitat loss made populations vulnerable to hunting; if species with the greatest habitat loss vanished soonest after humans arrived, both factors appear to have worked together. Survival without humans supports a human role alone; the other options do not link the two factors.",
+     "l": 3
+    },
+    {
+     "q": "Passage: For much of the twentieth century, the dominant explanation for the extinction of large Ice Age mammals in North America, such as mammoths and giant ground sloths, was climate change at the end of the last glacial period. Beginning in the 1960s, some researchers proposed instead that human hunters, newly arrived on the continent, drove these species to extinction within a few centuries. Supporters of this 'overkill' hypothesis pointed to the close timing between the first widespread evidence of human presence and the disappearance of many large species.\n\nCritics raised two objections. First, relatively few sites show clear evidence that humans killed the animals in question; most are associated with mammoths, and almost none with several other extinct species. Second, earlier climate shifts of similar size had not produced comparable waves of extinction. The second objection, however, cuts both ways: if earlier warming did not cause mass extinction, something different about the last warming, possibly the presence of humans, may have mattered.\n\nMany researchers now favour a combined explanation in which climate change reduced and fragmented the habitats of large mammals, leaving smaller populations that were more vulnerable to even modest hunting pressure. On this view, neither factor alone would have been sufficient.\n\nAccording to the passage, when did some researchers begin to propose that human hunters caused the extinctions?",
+     "o": [
+      "Beginning in the 1960s",
+      "In the early nineteenth century",
+      "At the end of the glacial period",
+      "Only in the last few years",
+      "Before climate explanations existed"
+     ],
+     "a": 0,
+     "e": "The passage says 'Beginning in the 1960s, some researchers proposed instead that human hunters' drove the extinctions. The climate explanation was dominant before that.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Central banks in many countries now publish forecasts of their own future interest-rate decisions, a practice sometimes called 'forward guidance'. The rationale is that long-term borrowing costs depend on expectations of future short-term rates; if a central bank can shape those expectations, it can influence the economy even when current rates are already very low.\n\nCritics warn that forward guidance carries a hidden cost. A forecast is not a promise, but markets may treat it as one. If conditions change and the bank departs from its published path, it may be accused of breaking its word, which could reduce the credibility of its future statements. Some economists therefore argue that central banks face a dilemma: guidance is most powerful when it is firm, but the firmer it is, the more costly any later change becomes.\n\nOne proposed solution is to make guidance explicitly conditional, tying future decisions to specific economic indicators, such as unemployment falling below a stated level. Conditional guidance allows the bank to change course without appearing inconsistent, but it may influence expectations less, since markets must forecast the indicators as well as the bank's response.\n\nThe passage suggests that central banks use forward guidance mainly in order to",
+     "o": [
+      "avoid having to make any interest-rate decisions in the future",
+      "increase the number of economists who study monetary policy",
+      "reduce the credibility of their own future statements by making forecasts that markets cannot easily understand",
+      "make their forecasts of unemployment more accurate",
+      "influence long-term borrowing costs by shaping expectations of future short-term rates"
+     ],
+     "a": 4,
+     "e": "The rationale given is that long-term borrowing costs depend on expected short-term rates, so shaping expectations influences the economy. The other options are either the opposite of the aim (reducing credibility) or not mentioned.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Central banks in many countries now publish forecasts of their own future interest-rate decisions, a practice sometimes called 'forward guidance'. The rationale is that long-term borrowing costs depend on expectations of future short-term rates; if a central bank can shape those expectations, it can influence the economy even when current rates are already very low.\n\nCritics warn that forward guidance carries a hidden cost. A forecast is not a promise, but markets may treat it as one. If conditions change and the bank departs from its published path, it may be accused of breaking its word, which could reduce the credibility of its future statements. Some economists therefore argue that central banks face a dilemma: guidance is most powerful when it is firm, but the firmer it is, the more costly any later change becomes.\n\nOne proposed solution is to make guidance explicitly conditional, tying future decisions to specific economic indicators, such as unemployment falling below a stated level. Conditional guidance allows the bank to change course without appearing inconsistent, but it may influence expectations less, since markets must forecast the indicators as well as the bank's response.\n\nThe 'dilemma' described in the second paragraph is best summarised as which of the following?",
+     "o": [
+      "Central banks cannot forecast interest rates with any accuracy.",
+      "The firmness that makes guidance effective also makes changing it costly.",
+      "Low interest rates always reduce long-term borrowing costs.",
+      "Markets ignore forecasts unless they are tied to unemployment.",
+      "Conditional guidance is more powerful than firm guidance."
+     ],
+     "a": 1,
+     "e": "The passage says guidance 'is most powerful when it is firm, but the firmer it is, the more costly any later change becomes'. The other options misstate or reverse claims in the passage; conditional guidance is said to influence expectations less.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Central banks in many countries now publish forecasts of their own future interest-rate decisions, a practice sometimes called 'forward guidance'. The rationale is that long-term borrowing costs depend on expectations of future short-term rates; if a central bank can shape those expectations, it can influence the economy even when current rates are already very low.\n\nCritics warn that forward guidance carries a hidden cost. A forecast is not a promise, but markets may treat it as one. If conditions change and the bank departs from its published path, it may be accused of breaking its word, which could reduce the credibility of its future statements. Some economists therefore argue that central banks face a dilemma: guidance is most powerful when it is firm, but the firmer it is, the more costly any later change becomes.\n\nOne proposed solution is to make guidance explicitly conditional, tying future decisions to specific economic indicators, such as unemployment falling below a stated level. Conditional guidance allows the bank to change course without appearing inconsistent, but it may influence expectations less, since markets must forecast the indicators as well as the bank's response.\n\nWhich of the following best describes the relationship between the third paragraph and the second?",
+     "o": [
+      "The third paragraph provides evidence that the problem described in the second paragraph does not exist.",
+      "The third paragraph restates the rationale for forward guidance given in the first paragraph and adds a historical example of its success.",
+      "The third paragraph presents a possible response to the problem described in the second, along with a drawback of that response.",
+      "The third paragraph argues that central banks should stop publishing forecasts entirely.",
+      "The third paragraph gives a historical example of a central bank breaking its word."
+     ],
+     "a": 2,
+     "e": "The second paragraph describes the credibility dilemma; the third proposes conditional guidance as a solution and notes that it may influence expectations less. It does not deny the problem, restate the rationale, recommend stopping, or give a historical example.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Central banks in many countries now publish forecasts of their own future interest-rate decisions, a practice sometimes called 'forward guidance'. The rationale is that long-term borrowing costs depend on expectations of future short-term rates; if a central bank can shape those expectations, it can influence the economy even when current rates are already very low.\n\nCritics warn that forward guidance carries a hidden cost. A forecast is not a promise, but markets may treat it as one. If conditions change and the bank departs from its published path, it may be accused of breaking its word, which could reduce the credibility of its future statements. Some economists therefore argue that central banks face a dilemma: guidance is most powerful when it is firm, but the firmer it is, the more costly any later change becomes.\n\nOne proposed solution is to make guidance explicitly conditional, tying future decisions to specific economic indicators, such as unemployment falling below a stated level. Conditional guidance allows the bank to change course without appearing inconsistent, but it may influence expectations less, since markets must forecast the indicators as well as the bank's response.\n\nAccording to the passage, conditional guidance may influence expectations less than firm guidance because",
+     "o": [
+      "conditional guidance is published less often than firm guidance",
+      "central banks that use conditional guidance are always accused of inconsistency whenever they change their interest rates",
+      "it ties decisions to interest rates rather than to economic indicators",
+      "markets must forecast both the economic indicators and the bank's response to them",
+      "markets treat conditional forecasts as binding promises"
+     ],
+     "a": 3,
+     "e": "The passage explains that with conditional guidance 'markets must forecast the indicators as well as the bank's response'. The passage says conditional guidance avoids appearing inconsistent, ties decisions to indicators, and makes no claim about publication frequency.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Central banks in many countries now publish forecasts of their own future interest-rate decisions, a practice sometimes called 'forward guidance'. The rationale is that long-term borrowing costs depend on expectations of future short-term rates; if a central bank can shape those expectations, it can influence the economy even when current rates are already very low.\n\nCritics warn that forward guidance carries a hidden cost. A forecast is not a promise, but markets may treat it as one. If conditions change and the bank departs from its published path, it may be accused of breaking its word, which could reduce the credibility of its future statements. Some economists therefore argue that central banks face a dilemma: guidance is most powerful when it is firm, but the firmer it is, the more costly any later change becomes.\n\nOne proposed solution is to make guidance explicitly conditional, tying future decisions to specific economic indicators, such as unemployment falling below a stated level. Conditional guidance allows the bank to change course without appearing inconsistent, but it may influence expectations less, since markets must forecast the indicators as well as the bank's response.\n\nIn the passage, 'forward guidance' refers to",
+     "o": [
+      "central banks publishing forecasts of their own future interest-rate decisions",
+      "advice that governments give to banks about future lending",
+      "central banks lending money to commercial banks at very low rates",
+      "forecasts of unemployment published by private economists",
+      "promises by central banks never to change interest rates until the economy has fully recovered from a recession"
+     ],
+     "a": 0,
+     "e": "The first sentence defines forward guidance as publishing forecasts of future interest-rate decisions. The passage stresses that a forecast 'is not a promise'; the other options describe different practices.",
+     "l": 1
+    },
+    {
+     "q": "Passage: In the 1950s, the sociologist who studied the corner shops of a working-class district concluded that they survived despite higher prices than supermarkets because they extended informal credit: regular customers could take goods and pay at the end of the week. Later historians have accepted the importance of credit but argue that it was not the whole story. Corner shops also sold goods in very small quantities, a single egg or a few spoonfuls of tea, which allowed families with irregular incomes to buy only what they could afford that day. And the shops served as places where news was exchanged and where shopkeepers often knew which families were in difficulty.\n\nThese functions help explain a puzzle in the records: some corner shops survived even after they stopped offering credit, while some that continued to offer credit closed. Survival appears to have depended on a combination of services rather than on credit alone.\n\nThe passage is primarily concerned with",
+     "o": [
+      "revising an earlier explanation of why corner shops survived",
+      "describing the prices charged by supermarkets in the 1950s",
+      "arguing that informal credit was unimportant to corner shops",
+      "explaining why families with irregular incomes avoided corner shops",
+      "comparing corner shops in different countries"
+     ],
+     "a": 0,
+     "e": "The passage presents the sociologist's credit explanation and shows later historians adding other functions. Historians 'accepted the importance of credit', so it was not unimportant; supermarket prices, avoidance by families and international comparisons are not discussed.",
+     "l": 2
+    },
+    {
+     "q": "Passage: In the 1950s, the sociologist who studied the corner shops of a working-class district concluded that they survived despite higher prices than supermarkets because they extended informal credit: regular customers could take goods and pay at the end of the week. Later historians have accepted the importance of credit but argue that it was not the whole story. Corner shops also sold goods in very small quantities, a single egg or a few spoonfuls of tea, which allowed families with irregular incomes to buy only what they could afford that day. And the shops served as places where news was exchanged and where shopkeepers often knew which families were in difficulty.\n\nThese functions help explain a puzzle in the records: some corner shops survived even after they stopped offering credit, while some that continued to offer credit closed. Survival appears to have depended on a combination of services rather than on credit alone.\n\nThe 'puzzle in the records' mentioned in the second paragraph would be most difficult to explain for someone who believed that",
+     "o": [
+      "corner shops sold goods in small quantities",
+      "news was exchanged in corner shops",
+      "credit alone determined whether a corner shop survived",
+      "supermarkets charged lower prices than corner shops",
+      "shopkeepers knew which families were in difficulty"
+     ],
+     "a": 2,
+     "e": "Shops surviving without credit and shops closing with credit contradict the view that credit alone decided survival. The other beliefs are consistent with the records and are endorsed by the passage.",
+     "l": 3
+    },
+    {
+     "q": "Passage: In the 1950s, the sociologist who studied the corner shops of a working-class district concluded that they survived despite higher prices than supermarkets because they extended informal credit: regular customers could take goods and pay at the end of the week. Later historians have accepted the importance of credit but argue that it was not the whole story. Corner shops also sold goods in very small quantities, a single egg or a few spoonfuls of tea, which allowed families with irregular incomes to buy only what they could afford that day. And the shops served as places where news was exchanged and where shopkeepers often knew which families were in difficulty.\n\nThese functions help explain a puzzle in the records: some corner shops survived even after they stopped offering credit, while some that continued to offer credit closed. Survival appears to have depended on a combination of services rather than on credit alone.\n\nAccording to the passage, selling goods in very small quantities helped families who",
+     "o": [
+      "preferred to shop at supermarkets on weekends",
+      "had irregular incomes and could afford only what they needed that day",
+      "wanted to buy goods in bulk at lower prices",
+      "had no need of credit from shopkeepers",
+      "lived far from the district's main streets"
+     ],
+     "a": 1,
+     "e": "The passage says small quantities 'allowed families with irregular incomes to buy only what they could afford that day'. The other options are not supported.",
+     "l": 1
+    },
+    {
+     "q": "Passage: In the 1950s, the sociologist who studied the corner shops of a working-class district concluded that they survived despite higher prices than supermarkets because they extended informal credit: regular customers could take goods and pay at the end of the week. Later historians have accepted the importance of credit but argue that it was not the whole story. Corner shops also sold goods in very small quantities, a single egg or a few spoonfuls of tea, which allowed families with irregular incomes to buy only what they could afford that day. And the shops served as places where news was exchanged and where shopkeepers often knew which families were in difficulty.\n\nThese functions help explain a puzzle in the records: some corner shops survived even after they stopped offering credit, while some that continued to offer credit closed. Survival appears to have depended on a combination of services rather than on credit alone.\n\nAccording to the passage, the 1950s sociologist explained corner shops' survival mainly by their",
+     "o": [
+      "low prices",
+      "large size",
+      "long hours",
+      "informal credit",
+      "free home delivery"
+     ],
+     "a": 3,
+     "e": "The sociologist concluded the shops survived 'because they extended informal credit'. The passage says their prices were higher than supermarkets' and does not discuss size, hours or delivery.",
+     "l": 1
+    },
+    {
+     "q": "Passage: In the 1950s, the sociologist who studied the corner shops of a working-class district concluded that they survived despite higher prices than supermarkets because they extended informal credit: regular customers could take goods and pay at the end of the week. Later historians have accepted the importance of credit but argue that it was not the whole story. Corner shops also sold goods in very small quantities, a single egg or a few spoonfuls of tea, which allowed families with irregular incomes to buy only what they could afford that day. And the shops served as places where news was exchanged and where shopkeepers often knew which families were in difficulty.\n\nThese functions help explain a puzzle in the records: some corner shops survived even after they stopped offering credit, while some that continued to offer credit closed. Survival appears to have depended on a combination of services rather than on credit alone.\n\nWhich of the following, if true, would most strengthen the later historians' view?",
+     "o": [
+      "Supermarkets in the district began offering credit to regular customers in the 1960s.",
+      "The sociologist interviewed only shopkeepers and not their customers.",
+      "Some families in the district had regular weekly incomes and paid for their goods in cash rather than using informal credit.",
+      "Corner shops in other districts also offered informal credit.",
+      "Corner shops that offered small quantities and served as meeting places survived longer than those that offered only credit."
+     ],
+     "a": 4,
+     "e": "If shops combining small quantities and social functions outlasted credit-only shops, survival depended on a combination of services, as the historians argue. Supermarket credit, the sociologist's sample, regular incomes and other districts do not test the claim directly.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Large-scale solar farms are often praised for producing electricity without emissions, but their land requirements have generated controversy. In some regions, solar farms have been built on farmland, prompting concern about food production. 'Agrivoltaics', the practice of combining solar panels with agriculture on the same land, has been proposed as a solution. Panels raised on tall frames allow crops to grow beneath them, and in hot, dry regions the partial shade can reduce water loss and even raise yields for some crops.\n\nThe benefits are not universal. In cooler or cloudier regions, the shade cast by panels may reduce the yields of sun-loving crops such as maize. The tall frames also cost more to build than ground-mounted systems, and they may interfere with large farm machinery. Proponents acknowledge these limits but argue that agrivoltaics need not work everywhere to be worthwhile: in the regions where land competition is most intense, it may allow both energy and food to be produced where only one would otherwise be possible.\n\nThe passage is primarily concerned with",
+     "o": [
+      "arguing that solar farms should never be built on farmland, whatever the price of electricity or the needs of the region",
+      "describing the technology used to manufacture solar panels",
+      "evaluating the potential and the limits of a proposed solution to a land-use conflict",
+      "proving that agrivoltaics raises crop yields in every region",
+      "comparing the costs of solar and wind energy"
+     ],
+     "a": 2,
+     "e": "The passage presents agrivoltaics as a response to competition between solar farms and farmland, discusses benefits and limits, and gives the proponents' qualified case. It does not ban solar farms, describe manufacturing, claim universal yield gains or discuss wind.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Large-scale solar farms are often praised for producing electricity without emissions, but their land requirements have generated controversy. In some regions, solar farms have been built on farmland, prompting concern about food production. 'Agrivoltaics', the practice of combining solar panels with agriculture on the same land, has been proposed as a solution. Panels raised on tall frames allow crops to grow beneath them, and in hot, dry regions the partial shade can reduce water loss and even raise yields for some crops.\n\nThe benefits are not universal. In cooler or cloudier regions, the shade cast by panels may reduce the yields of sun-loving crops such as maize. The tall frames also cost more to build than ground-mounted systems, and they may interfere with large farm machinery. Proponents acknowledge these limits but argue that agrivoltaics need not work everywhere to be worthwhile: in the regions where land competition is most intense, it may allow both energy and food to be produced where only one would otherwise be possible.\n\nAccording to the passage, partial shade from solar panels can raise yields for some crops in",
+     "o": [
+      "hot, dry regions, where shade reduces water loss",
+      "cool, cloudy regions, where maize is commonly grown",
+      "regions where farm machinery is used heavily",
+      "regions with no competition for land",
+      "all regions where the panels are raised on tall frames"
+     ],
+     "a": 0,
+     "e": "The passage says 'in hot, dry regions the partial shade can reduce water loss and even raise yields for some crops'. In cooler, cloudier regions shade may reduce yields; machinery and land competition are discussed separately.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Large-scale solar farms are often praised for producing electricity without emissions, but their land requirements have generated controversy. In some regions, solar farms have been built on farmland, prompting concern about food production. 'Agrivoltaics', the practice of combining solar panels with agriculture on the same land, has been proposed as a solution. Panels raised on tall frames allow crops to grow beneath them, and in hot, dry regions the partial shade can reduce water loss and even raise yields for some crops.\n\nThe benefits are not universal. In cooler or cloudier regions, the shade cast by panels may reduce the yields of sun-loving crops such as maize. The tall frames also cost more to build than ground-mounted systems, and they may interfere with large farm machinery. Proponents acknowledge these limits but argue that agrivoltaics need not work everywhere to be worthwhile: in the regions where land competition is most intense, it may allow both energy and food to be produced where only one would otherwise be possible.\n\nThe proponents' argument in the final sentence would be most weakened by which of the following, if true?",
+     "o": [
+      "Ground-mounted solar systems have become considerably cheaper over the past decade, while the cost of tall frames has stayed the same.",
+      "The regions with the most intense competition for land are mainly cool and cloudy, where shade reduces the yields of the main crops.",
+      "Some farmers in hot regions prefer to grow crops that need full sun.",
+      "Agrivoltaic installations require more maintenance than ordinary solar farms.",
+      "Large farm machinery has become more common in many regions."
+     ],
+     "a": 1,
+     "e": "Proponents argue agrivoltaics is worthwhile where land competition is most intense. If those regions are mainly cool and cloudy, where shade harms yields, the approach would not deliver both energy and food there. The other facts do not target where land competition occurs.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Large-scale solar farms are often praised for producing electricity without emissions, but their land requirements have generated controversy. In some regions, solar farms have been built on farmland, prompting concern about food production. 'Agrivoltaics', the practice of combining solar panels with agriculture on the same land, has been proposed as a solution. Panels raised on tall frames allow crops to grow beneath them, and in hot, dry regions the partial shade can reduce water loss and even raise yields for some crops.\n\nThe benefits are not universal. In cooler or cloudier regions, the shade cast by panels may reduce the yields of sun-loving crops such as maize. The tall frames also cost more to build than ground-mounted systems, and they may interfere with large farm machinery. Proponents acknowledge these limits but argue that agrivoltaics need not work everywhere to be worthwhile: in the regions where land competition is most intense, it may allow both energy and food to be produced where only one would otherwise be possible.\n\nThe passage mentions which of the following as a drawback of the tall frames used in agrivoltaics?",
+     "o": [
+      "They produce less electricity than other solar systems.",
+      "They cannot be built in hot, dry regions.",
+      "They increase water loss from the soil beneath them.",
+      "They must be replaced every few years.",
+      "They cost more to build than ground-mounted systems."
+     ],
+     "a": 4,
+     "e": "The passage says the frames 'cost more to build than ground-mounted systems' and may interfere with machinery. It does not say they produce less electricity, cannot be built in hot regions, increase water loss or need frequent replacement.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Large-scale solar farms are often praised for producing electricity without emissions, but their land requirements have generated controversy. In some regions, solar farms have been built on farmland, prompting concern about food production. 'Agrivoltaics', the practice of combining solar panels with agriculture on the same land, has been proposed as a solution. Panels raised on tall frames allow crops to grow beneath them, and in hot, dry regions the partial shade can reduce water loss and even raise yields for some crops.\n\nThe benefits are not universal. In cooler or cloudier regions, the shade cast by panels may reduce the yields of sun-loving crops such as maize. The tall frames also cost more to build than ground-mounted systems, and they may interfere with large farm machinery. Proponents acknowledge these limits but argue that agrivoltaics need not work everywhere to be worthwhile: in the regions where land competition is most intense, it may allow both energy and food to be produced where only one would otherwise be possible.\n\nThe author's attitude toward agrivoltaics can best be described as",
+     "o": [
+      "enthusiastic, treating it as a solution for every region",
+      "dismissive, regarding it as too expensive to be useful",
+      "hostile, arguing that it threatens food production",
+      "measured, recognising both its benefits and its limitations",
+      "indifferent, showing no interest in its outcomes"
+     ],
+     "a": 3,
+     "e": "The author presents benefits, then limits ('The benefits are not universal'), then the proponents' qualified case, without overstating or dismissing it. The other attitudes are not reflected in the passage.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Early studies of leadership tried to identify the personal traits, such as intelligence or confidence, that distinguish effective leaders. The results were disappointing: traits that predicted success in one setting often failed to predict it in another. Researchers then shifted their attention to behaviour, distinguishing, for example, between leaders who focused on tasks and those who focused on relationships. This approach, too, produced inconsistent findings, and by the 1970s many scholars had concluded that effective leadership depends on the fit between a leader's style and the situation.\n\nSituational theories have their own difficulty. If the best style depends on the situation, then a leader must either change style as situations change or be replaced by someone whose style fits better. Evidence that individuals can change their leadership style substantially is mixed, which suggests that organisations may achieve more by matching leaders to situations than by training leaders to adapt.\n\nThe passage is primarily concerned with",
+     "o": [
+      "tracing changes in research approaches to leadership and noting a difficulty with the most recent one",
+      "arguing that intelligence and confidence are the most important traits of effective leaders in every kind of organisation",
+      "describing training programmes that teach leaders to change their styles",
+      "proving that task-focused leaders are more effective than relationship-focused ones",
+      "explaining why organisations should not appoint leaders at all"
+     ],
+     "a": 0,
+     "e": "The passage moves from trait studies to behaviour studies to situational theories and then discusses a problem with situational theories. It rejects trait-based conclusions, does not describe training programmes, does not rank behaviour styles, and does not reject appointing leaders.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Early studies of leadership tried to identify the personal traits, such as intelligence or confidence, that distinguish effective leaders. The results were disappointing: traits that predicted success in one setting often failed to predict it in another. Researchers then shifted their attention to behaviour, distinguishing, for example, between leaders who focused on tasks and those who focused on relationships. This approach, too, produced inconsistent findings, and by the 1970s many scholars had concluded that effective leadership depends on the fit between a leader's style and the situation.\n\nSituational theories have their own difficulty. If the best style depends on the situation, then a leader must either change style as situations change or be replaced by someone whose style fits better. Evidence that individuals can change their leadership style substantially is mixed, which suggests that organisations may achieve more by matching leaders to situations than by training leaders to adapt.\n\nAccording to the passage, early trait studies were disappointing because",
+     "o": [
+      "researchers could not agree on how to measure intelligence",
+      "traits that predicted success in one setting often failed to do so in another",
+      "effective leaders turned out to have no traits in common at all",
+      "most leaders studied were relationship-focused rather than task-focused",
+      "organisations refused to allow researchers to study their leaders"
+     ],
+     "a": 1,
+     "e": "The passage says traits predicting success 'in one setting often failed to predict it in another'. The other explanations are not given.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Early studies of leadership tried to identify the personal traits, such as intelligence or confidence, that distinguish effective leaders. The results were disappointing: traits that predicted success in one setting often failed to predict it in another. Researchers then shifted their attention to behaviour, distinguishing, for example, between leaders who focused on tasks and those who focused on relationships. This approach, too, produced inconsistent findings, and by the 1970s many scholars had concluded that effective leadership depends on the fit between a leader's style and the situation.\n\nSituational theories have their own difficulty. If the best style depends on the situation, then a leader must either change style as situations change or be replaced by someone whose style fits better. Evidence that individuals can change their leadership style substantially is mixed, which suggests that organisations may achieve more by matching leaders to situations than by training leaders to adapt.\n\nIt can be inferred that the author believes situational theories, if correct, have which of the following implications for organisations?",
+     "o": [
+      "Leaders should be selected mainly on the basis of intelligence and confidence.",
+      "Training leaders to change their style is always more effective than replacing them.",
+      "Organisations should avoid assigning leaders to new situations entirely and should instead keep each leader in a single role for life.",
+      "Task-focused leaders should be preferred in every situation.",
+      "Choosing leaders whose styles fit particular situations may be more reliable than training leaders to adapt."
+     ],
+     "a": 4,
+     "e": "The final sentence says that since evidence for changing style is mixed, organisations 'may achieve more by matching leaders to situations than by training leaders to adapt'. The other options contradict the passage or go beyond it.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Early studies of leadership tried to identify the personal traits, such as intelligence or confidence, that distinguish effective leaders. The results were disappointing: traits that predicted success in one setting often failed to predict it in another. Researchers then shifted their attention to behaviour, distinguishing, for example, between leaders who focused on tasks and those who focused on relationships. This approach, too, produced inconsistent findings, and by the 1970s many scholars had concluded that effective leadership depends on the fit between a leader's style and the situation.\n\nSituational theories have their own difficulty. If the best style depends on the situation, then a leader must either change style as situations change or be replaced by someone whose style fits better. Evidence that individuals can change their leadership style substantially is mixed, which suggests that organisations may achieve more by matching leaders to situations than by training leaders to adapt.\n\nWhich of the following, if true, would most weaken the author's suggestion in the final sentence?",
+     "o": [
+      "Many organisations find it difficult to measure the situations their leaders face.",
+      "Some leaders report that they prefer to keep the same style throughout their careers.",
+      "Several well-designed studies show that leaders who receive training substantially change their style and become more effective in new situations.",
+      "Trait studies have recently become popular again among some researchers, who use new statistical methods and much larger samples of leaders.",
+      "Relationship-focused leaders tend to stay in their positions longer than task-focused ones."
+     ],
+     "a": 2,
+     "e": "The author's suggestion rests on mixed evidence that individuals can change style. Strong evidence that training changes style effectively would undermine the case for matching over training. The other options do not address whether leaders can adapt.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Early studies of leadership tried to identify the personal traits, such as intelligence or confidence, that distinguish effective leaders. The results were disappointing: traits that predicted success in one setting often failed to predict it in another. Researchers then shifted their attention to behaviour, distinguishing, for example, between leaders who focused on tasks and those who focused on relationships. This approach, too, produced inconsistent findings, and by the 1970s many scholars had concluded that effective leadership depends on the fit between a leader's style and the situation.\n\nSituational theories have their own difficulty. If the best style depends on the situation, then a leader must either change style as situations change or be replaced by someone whose style fits better. Evidence that individuals can change their leadership style substantially is mixed, which suggests that organisations may achieve more by matching leaders to situations than by training leaders to adapt.\n\nAccording to the passage, by the 1970s many scholars had concluded that effective leadership depends on",
+     "o": [
+      "a single set of personal traits",
+      "focusing only on relationships with the people they lead",
+      "the leader's level of education",
+      "the fit between a leader's style and the situation",
+      "the size of the organisation"
+     ],
+     "a": 3,
+     "e": "The passage states that 'effective leadership depends on the fit between a leader's style and the situation'. The other options were either rejected or never mentioned.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Coral reefs protect coastlines by breaking waves before they reach the shore. Engineers have estimated that a healthy reef can reduce the energy of incoming waves by more than 90 percent. As sea levels rise, however, the water over reefs becomes deeper, allowing larger waves to pass. Whether a reef continues to protect the coast depends on whether it can grow upward fast enough to keep pace with rising seas.\n\nHealthy reefs have historically grown at rates comparable to moderate sea-level rise. But growth depends on living coral, and coral cover has declined on many reefs because of warming water and pollution. A reef with little living coral may stop growing and even erode. Some coastal planners have therefore begun to treat reef restoration not only as a conservation goal but as a form of coastal defence, comparing its costs with those of building sea walls.\n\nThe passage suggests that whether a reef continues to protect a coast from waves depends mainly on",
+     "o": [
+      "whether the reef can grow upward as fast as the sea level rises",
+      "whether engineers build sea walls behind the reef",
+      "how far the reef is located from the shore",
+      "whether the reef contains more than one species of coral",
+      "how many tourists visit the reef each year"
+     ],
+     "a": 0,
+     "e": "The passage states that protection 'depends on whether it can grow upward fast enough to keep pace with rising seas'. Sea walls are an alternative, not a condition for reef protection; distance, species number and tourism are not discussed.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Coral reefs protect coastlines by breaking waves before they reach the shore. Engineers have estimated that a healthy reef can reduce the energy of incoming waves by more than 90 percent. As sea levels rise, however, the water over reefs becomes deeper, allowing larger waves to pass. Whether a reef continues to protect the coast depends on whether it can grow upward fast enough to keep pace with rising seas.\n\nHealthy reefs have historically grown at rates comparable to moderate sea-level rise. But growth depends on living coral, and coral cover has declined on many reefs because of warming water and pollution. A reef with little living coral may stop growing and even erode. Some coastal planners have therefore begun to treat reef restoration not only as a conservation goal but as a form of coastal defence, comparing its costs with those of building sea walls.\n\nWhich of the following can be inferred from the passage about a reef with little living coral?",
+     "o": [
+      "It will reduce wave energy by more than 90 percent.",
+      "It will grow upward faster than a healthy reef.",
+      "It will be restored automatically when pollution stops.",
+      "It may provide less protection from waves as sea levels rise.",
+      "It is more effective than a sea wall in every case."
+     ],
+     "a": 3,
+     "e": "A reef with little living coral 'may stop growing and even erode', so the water over it becomes deeper as seas rise, letting larger waves pass. The 90 percent figure refers to healthy reefs; the other claims are unsupported.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Coral reefs protect coastlines by breaking waves before they reach the shore. Engineers have estimated that a healthy reef can reduce the energy of incoming waves by more than 90 percent. As sea levels rise, however, the water over reefs becomes deeper, allowing larger waves to pass. Whether a reef continues to protect the coast depends on whether it can grow upward fast enough to keep pace with rising seas.\n\nHealthy reefs have historically grown at rates comparable to moderate sea-level rise. But growth depends on living coral, and coral cover has declined on many reefs because of warming water and pollution. A reef with little living coral may stop growing and even erode. Some coastal planners have therefore begun to treat reef restoration not only as a conservation goal but as a form of coastal defence, comparing its costs with those of building sea walls.\n\nThe author mentions coastal planners comparing the costs of reef restoration with those of sea walls in order to",
+     "o": [
+      "argue that sea walls are always cheaper and more reliable than restoring reefs, especially in regions where coral cover has declined",
+      "illustrate that reef restoration is being considered as a form of coastal protection",
+      "show that coastal planners are not interested in conservation",
+      "suggest that reefs no longer reduce wave energy at all",
+      "explain why coral cover has declined on many reefs"
+     ],
+     "a": 1,
+     "e": "The comparison shows planners treating restoration 'as a form of coastal defence'. The passage does not say which is cheaper, does not deny planners' interest in conservation, and attributes coral decline to warming and pollution.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Coral reefs protect coastlines by breaking waves before they reach the shore. Engineers have estimated that a healthy reef can reduce the energy of incoming waves by more than 90 percent. As sea levels rise, however, the water over reefs becomes deeper, allowing larger waves to pass. Whether a reef continues to protect the coast depends on whether it can grow upward fast enough to keep pace with rising seas.\n\nHealthy reefs have historically grown at rates comparable to moderate sea-level rise. But growth depends on living coral, and coral cover has declined on many reefs because of warming water and pollution. A reef with little living coral may stop growing and even erode. Some coastal planners have therefore begun to treat reef restoration not only as a conservation goal but as a form of coastal defence, comparing its costs with those of building sea walls.\n\nAccording to the passage, coral cover has declined on many reefs because of",
+     "o": [
+      "the construction of sea walls",
+      "the growth of reefs upward",
+      "an increase in wave energy",
+      "falling sea levels",
+      "warming water and pollution"
+     ],
+     "a": 4,
+     "e": "The passage says coral cover has declined 'because of warming water and pollution'. The other causes are not given; sea levels are described as rising.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Coral reefs protect coastlines by breaking waves before they reach the shore. Engineers have estimated that a healthy reef can reduce the energy of incoming waves by more than 90 percent. As sea levels rise, however, the water over reefs becomes deeper, allowing larger waves to pass. Whether a reef continues to protect the coast depends on whether it can grow upward fast enough to keep pace with rising seas.\n\nHealthy reefs have historically grown at rates comparable to moderate sea-level rise. But growth depends on living coral, and coral cover has declined on many reefs because of warming water and pollution. A reef with little living coral may stop growing and even erode. Some coastal planners have therefore begun to treat reef restoration not only as a conservation goal but as a form of coastal defence, comparing its costs with those of building sea walls.\n\nWhich of the following, if true, would most support the planners' approach described in the passage?",
+     "o": [
+      "Some coral species grow faster than others in warm water.",
+      "Sea walls can be built in a few months, while reefs take years or even decades to restore after they have been damaged by warming water.",
+      "In a region where reefs were restored, the coastline experienced less storm damage than nearby coastlines without restored reefs, at lower cost than sea walls.",
+      "Tourists prefer beaches near healthy reefs to beaches near sea walls.",
+      "Many coastal regions lack the money to build either sea walls or restore reefs."
+     ],
+     "a": 2,
+     "e": "Evidence that restored reefs reduced storm damage at lower cost than sea walls directly supports treating restoration as coastal defence. Growth rates of some species, construction time, tourism and lack of funds do not show that restoration works as defence.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Before the introduction of standard time in the nineteenth century, most towns kept local time based on the position of the sun, so that noon in a town to the west came several minutes later than noon in a town to the east. The arrangement caused few problems when travel was slow. Railways changed that. Timetables had to list departure times for dozens of towns, each with its own clock, and errors could lead to collisions on single-track lines. Railway companies therefore adopted a single time for their entire networks, and governments later made such standards official.\n\nThe change was not universally welcomed. Some communities resented being told that noon came when the sun was not at its highest point, and in several places public clocks showed both local and railway time for years. Historians have read these protests as evidence that the change, though technically simple, touched deeply held ideas about the relationship between time and nature.\n\nAccording to the passage, railways contributed to the adoption of standard time because",
+     "o": [
+      "timetables with many different local times caused confusion and could lead to collisions",
+      "railway companies wanted noon to come when the sun was at its highest point",
+      "governments required railways to use local time in every town",
+      "travel between towns became slower after railways were built",
+      "public clocks could show only one time at a time, so every town had to choose between local time and the time used by the railway"
+     ],
+     "a": 0,
+     "e": "The passage explains that timetables listing many local times were error-prone and errors 'could lead to collisions', so companies adopted a single time. The other options contradict the passage.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Before the introduction of standard time in the nineteenth century, most towns kept local time based on the position of the sun, so that noon in a town to the west came several minutes later than noon in a town to the east. The arrangement caused few problems when travel was slow. Railways changed that. Timetables had to list departure times for dozens of towns, each with its own clock, and errors could lead to collisions on single-track lines. Railway companies therefore adopted a single time for their entire networks, and governments later made such standards official.\n\nThe change was not universally welcomed. Some communities resented being told that noon came when the sun was not at its highest point, and in several places public clocks showed both local and railway time for years. Historians have read these protests as evidence that the change, though technically simple, touched deeply held ideas about the relationship between time and nature.\n\nThe author mentions that public clocks in some places showed both local and railway time most likely in order to",
+     "o": [
+      "prove that standard time was technically difficult to introduce",
+      "show that railway companies opposed government standards",
+      "explain why noon came later in towns to the west",
+      "illustrate the resistance that some communities showed to the new standard",
+      "argue that local time was more accurate than railway time"
+     ],
+     "a": 3,
+     "e": "The clocks follow the statement that 'the change was not universally welcomed', so they illustrate resistance. The passage calls the change 'technically simple'; railway companies adopted standards; the other options are unsupported.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Before the introduction of standard time in the nineteenth century, most towns kept local time based on the position of the sun, so that noon in a town to the west came several minutes later than noon in a town to the east. The arrangement caused few problems when travel was slow. Railways changed that. Timetables had to list departure times for dozens of towns, each with its own clock, and errors could lead to collisions on single-track lines. Railway companies therefore adopted a single time for their entire networks, and governments later made such standards official.\n\nThe change was not universally welcomed. Some communities resented being told that noon came when the sun was not at its highest point, and in several places public clocks showed both local and railway time for years. Historians have read these protests as evidence that the change, though technically simple, touched deeply held ideas about the relationship between time and nature.\n\nHistorians mentioned in the passage interpret the protests as evidence that",
+     "o": [
+      "standard time was introduced before railways existed",
+      "most communities preferred railway time to local time",
+      "railway collisions were more common after standard time was adopted",
+      "the change was technically very difficult to carry out",
+      "the change affected deeply held ideas about time and nature"
+     ],
+     "a": 4,
+     "e": "The passage says historians read the protests as showing that the change 'touched deeply held ideas about the relationship between time and nature'. The other options contradict the passage.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Before the introduction of standard time in the nineteenth century, most towns kept local time based on the position of the sun, so that noon in a town to the west came several minutes later than noon in a town to the east. The arrangement caused few problems when travel was slow. Railways changed that. Timetables had to list departure times for dozens of towns, each with its own clock, and errors could lead to collisions on single-track lines. Railway companies therefore adopted a single time for their entire networks, and governments later made such standards official.\n\nThe change was not universally welcomed. Some communities resented being told that noon came when the sun was not at its highest point, and in several places public clocks showed both local and railway time for years. Historians have read these protests as evidence that the change, though technically simple, touched deeply held ideas about the relationship between time and nature.\n\nAccording to the passage, under local time, noon in a town to the west came",
+     "o": [
+      "at exactly the same moment as in a town to the east",
+      "several hours earlier than noon in a town to the east",
+      "several minutes later than noon in a town to the east",
+      "only when the railway timetable said it did",
+      "whenever the government declared it"
+     ],
+     "a": 2,
+     "e": "The passage says 'noon in a town to the west came several minutes later than noon in a town to the east'. The other options describe standard time or are unsupported.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Firms that sell through online platforms have long been advised to compete on price, since shoppers can compare offers in seconds. Recent research on platform search behaviour complicates that advice. When a platform ranks products partly by past sales, a seller that cuts its price can rise in the rankings, gain sales and then rise further, a self-reinforcing cycle. Early price cuts can therefore produce gains far larger than the price difference alone would suggest.\n\nThe same mechanism, however, makes price competition risky. Because rankings respond to sales rather than to price directly, a rival that cuts its price only slightly more can capture the cycle and push the first seller down the list, where sales fall sharply. Researchers observing several product categories found that price wars on ranking-based platforms tended to be short and intense, ending with one or two sellers dominating the top positions.\n\nSome sellers have responded by investing in features that the ranking system rewards but that rivals cannot easily copy, such as fast delivery guarantees or large numbers of verified reviews. Such investments, the researchers suggest, may offer a more durable advantage than price alone, though they too can be matched by well-financed competitors over time.\n\nAccording to the passage, some sellers have responded to the risks of price competition by",
+     "o": [
+      "leaving ranking-based platforms for their own websites",
+      "investing in features such as fast delivery guarantees",
+      "agreeing with rivals to keep prices at the same level",
+      "lowering prices every week to stay at the top",
+      "asking platforms to stop ranking products by sales"
+     ],
+     "a": 1,
+     "e": "The third paragraph says some sellers invest 'in features that the ranking system rewards', such as fast delivery guarantees and verified reviews. None of the other responses is mentioned in the passage.",
+     "l": 1
     }
    ]
   },
@@ -1577,6 +2617,566 @@
      "e": "Statement (1): x = 5 or x = −5. Not sufficient. Statement (2): x(x² − 25) = 0, so x = 0, 5 or −5. Not sufficient. Together, x = 5 or −5 still remain. Not sufficient. The answer is E: the statements together are not sufficient.",
      "l": 2,
      "sabit": true
+    },
+    {
+     "q": "What is the value of n?\n\n(1) n/4 + 3 = 7\n(2) n² − 16n = 0",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): n/4 = 4, so n = 16. Sufficient. Statement (2): n(n − 16) = 0, so n = 0 or n = 16. Two values. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "If k is an integer, is k even?\n\n(1) k² + k is even.\n(2) k + 3 is odd.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1): k² + k = k(k + 1) is a product of consecutive integers, which is always even, so it tells us nothing: k = 2 and k = 3 both satisfy it. Not sufficient. Statement (2): if k + 3 is odd, then k = (odd) − 3 is even. Sufficient. The answer is B: statement (2) alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "What is the average (arithmetic mean) of a, b and c?\n\n(1) a + b = 14\n(2) c = 10",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1) gives no information about c, and statement (2) none about a + b. Not sufficient alone. Together, a + b + c = 24, so the average is 24/3 = 8. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "What is the value of x?\n\n(1) 5x − 2 = 3x + 8\n(2) x³ = 125",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 3,
+     "e": "Statement (1): 2x = 10, so x = 5. Sufficient. Statement (2): the only real cube root of 125 is 5, so x = 5. Sufficient. Unlike a square, a cube has only one real root. The answer is D: each statement alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "At a stationery shop, every pen has the same price and every pencil has the same price. What is the price of one pen?\n\n(1) Three pens and two pencils cost $7.\n(2) Six pens and four pencils cost $14.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Each statement alone is one equation in two unknowns. Not sufficient. Together, statement (2) is statement (1) multiplied by 2 (6p + 4q = 14 is the same as 3p + 2q = 7), so there is still only one independent equation. For example, p = 1, q = 2 and p = 2, q = 0.5 both work. Not sufficient. The answer is E: the statements together are not sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "What is the area of rectangle R?\n\n(1) R has a length of 8 and a diagonal of length 10.\n(2) The perimeter of R is 28.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): by the Pythagorean theorem, the width is √(10² − 8²) = √36 = 6, so the area is 8 × 6 = 48. Sufficient. Statement (2): length + width = 14, which allows 7 × 7 = 49 or 10 × 4 = 40, for example. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "What percent of the employees at Firm F are managers?\n\n(1) Firm F has 240 employees.\n(2) The ratio of managers to non-managers at Firm F is 1 : 4.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1) gives the total but not the number of managers. Not sufficient. Statement (2): managers make up 1 out of every 1 + 4 = 5 employees, which is 20 percent. Sufficient. A ratio alone is enough when the question asks for a percentage. The answer is B: statement (2) alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Is x > y?\n\n(1) x > z\n(2) z > y",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1) says nothing about y, and statement (2) says nothing about x. Not sufficient alone. Together, x > z > y, so x > y. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "If n is a positive integer, is n divisible by 6?\n\n(1) n = 12m for some integer m.\n(2) n is a multiple of both 2 and 9.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 3,
+     "e": "Statement (1): 12 = 6 × 2, so every multiple of 12 is a multiple of 6. Sufficient. Statement (2): a multiple of 2 and 9 is a multiple of 18 (since 2 and 9 share no factors), and 18 is divisible by 6. Sufficient. The answer is D: each statement alone is sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Is xy > 0?\n\n(1) x + y > 0\n(2) x − y > 0",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Statement (1): x = 2, y = 1 gives yes; x = 3, y = −1 gives no. Not sufficient. Statement (2): x = 3, y = 1 gives yes; x = 1, y = −2 gives no. Not sufficient. Together, adding the inequalities gives 2x > 0, so x > 0, but y can still be positive or negative: x = 3, y = 1 (yes) or x = 3, y = −1 (no). Not sufficient. The answer is E: the statements together are not sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "If n is a positive integer, what is the remainder when n is divided by 5?\n\n(1) n = 10k + 7 for some non-negative integer k.\n(2) n is odd.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): 10k is a multiple of 5 and 7 leaves remainder 2, so n always leaves remainder 2 (7, 17, 27, ...). Sufficient. Statement (2): n = 1 leaves remainder 1, n = 3 leaves remainder 3. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "How long did it take a car to travel from town P to town Q?\n\n(1) The car's average speed for the trip was 60 kilometres per hour.\n(2) The car left P at 9:10 and arrived at Q at 11:40 on the same morning.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1): without the distance, the time cannot be found. Not sufficient. Statement (2): from 9:10 to 11:40 is 2 hours 30 minutes. Sufficient. Do not combine the statements when one alone already answers the question. The answer is B: statement (2) alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "What is the value of x + y?\n\n(1) x − y = 4\n(2) x² − y² = 32",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1) gives the difference, not the sum. Not sufficient. Statement (2): (x + y)(x − y) = 32, but without x − y the sum is unknown (for example 8 × 4 or 16 × 2). Not sufficient. Together, (x + y) × 4 = 32, so x + y = 8. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Is triangle ABC a right triangle?\n\n(1) The sides of triangle ABC have lengths 5, 12 and 13.\n(2) The angles of triangle ABC are in the ratio 1 : 2 : 3.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 3,
+     "e": "Statement (1): 5² + 12² = 25 + 144 = 169 = 13², so the triangle is right-angled. Sufficient. Statement (2): the angles are 30°, 60° and 90° (since 1 + 2 + 3 = 6 parts of 180°), so there is a right angle. Sufficient. The answer is D: each statement alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "How many members of a club are women?\n\n(1) 60 percent of the members are under 40 years old.\n(2) 30 of the members are men under 40 years old.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Neither statement mentions the total number of members or the number of women. Together, we still do not know how many members there are or how the women are split by age; for example, with 100 members there could be 30 women under 40 and any number of women over 40. Not sufficient. The answer is E: the statements together are not sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "If p is a positive integer, is p a prime number?\n\n(1) p is odd.\n(2) 22 < p < 25",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1): 3 is prime, 9 is not. Not sufficient. Statement (2): p = 23 (prime) or p = 24 (not prime). Not sufficient. Together, the only odd integer between 22 and 25 is 23, which is prime. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "What is the median of five different integers?\n\n(1) The five integers are consecutive and their sum is 40.\n(2) The smallest of the five integers is 6 and the largest is 10.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 3,
+     "e": "Statement (1): five consecutive integers with sum 40 have a middle value of 40/5 = 8, so they are 6, 7, 8, 9, 10 and the median is 8. Sufficient. Statement (2): five different integers from 6 to 10 inclusive must be exactly 6, 7, 8, 9 and 10, so the median is 8. Sufficient. The trap is to assume that (2) leaves the middle values open. The answer is D: each statement alone is sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Is |x| < 3?\n\n(1) x² < 16\n(2) −2 < x < 2",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1) means |x| < 4, so x could be 1 (yes) or 3.5 (no). Not sufficient. Statement (2): every x strictly between −2 and 2 satisfies |x| < 2 < 3. Sufficient. The answer is B: statement (2) alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "What is the value of a/b?\n\n(1) a + b = 10\n(2) ab = 21",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Each statement alone is one equation in two unknowns. Not sufficient. Together, a and b are the roots of t² − 10t + 21 = 0, that is 3 and 7, but we do not know which is which: a/b = 3/7 or 7/3. Not sufficient. Symmetric equations cannot tell the two variables apart. The answer is E: the statements together are not sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "A company has exactly 10 employees: 6 men and 4 women. What is the average (arithmetic mean) annual salary of the 10 employees?\n\n(1) The total annual payroll for the 10 employees is $540,000.\n(2) The average annual salary of the 4 women is $60,000.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): the mean is $540,000 / 10 = $54,000. Sufficient. Statement (2): without the men's salaries, the overall mean is unknown. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Is x negative?\n\n(1) x³ < 0\n(2) x² > 0",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): a cube is negative only when the number itself is negative, so x < 0. Sufficient. Statement (2): x² > 0 means only that x ≠ 0; x could be 2 or −2. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "A store sold a certain number of units of a product at the same price per unit. What was the price per unit?\n\n(1) The store's revenue from the product was $4,800.\n(2) If the store had sold the same number of units at a price $10 higher, its revenue from the product would have been $1,200 greater.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1): 4,800 = units × price has many solutions. Not sufficient. Statement (2): 10 × units = 1,200, so 120 units were sold, but the price is still unknown. Not sufficient. Together, the price is 4,800 / 120 = $40. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "If n is an integer, is n odd?\n\n(1) n² is a multiple of n.\n(2) 3n is an integer.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Statement (1) is true for every non-zero integer (n² = n × n) and for 0, so it gives no information. Statement (2) is true for every integer. Together they still allow n = 2 (no) and n = 3 (yes). Not sufficient. Statements that are always true never help. The answer is E: the statements together are not sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "What is the value of x?\n\n(1) x² = 4x\n(2) 2x + 1 = 9",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1): x² − 4x = 0 gives x = 0 or x = 4. Dividing both sides by x would wrongly lose the solution 0. Not sufficient. Statement (2): 2x = 8, so x = 4. Sufficient. The answer is B: statement (2) alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "A shop sold an item. What was the shop's cost for the item?\n\n(1) The shop sold the item for $90.\n(2) The selling price was 20 percent more than the shop's cost.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1) gives the price but not the markup. Not sufficient. Statement (2) gives the markup but not the price. Not sufficient. Together, 1.2 × cost = 90, so the cost is $75. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "If x and y are positive, is x/y > 1?\n\n(1) x − y > 0\n(2) x² > y²",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 3,
+     "e": "Since y > 0, x/y > 1 is the same as x > y. Statement (1): x > y. Sufficient. Statement (2): for positive numbers, x² > y² means x > y. Sufficient. Without the condition that both are positive, statement (2) would not be enough. The answer is D: each statement alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "What is the area of circle C in the xy-plane?\n\n(1) Circle C passes through the point (0, 0).\n(2) Circle C passes through the point (6, 0).",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Each statement gives one point on the circle, which is not enough. Together, the two points are 6 units apart, so they form a chord of length 6; the radius is at least 3, but many circles pass through both points (for example, centre (3, 0) with radius 3, or centre (3, 4) with radius 5). Not sufficient. The answer is E: the statements together are not sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "How many integers are in set S?\n\n(1) S consists of all the multiples of 7 that are greater than 20 and less than 100.\n(2) The greatest number in S is 98.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): the multiples of 7 between 20 and 100 are 21, 28, ..., 98, that is 7 × 3 up to 7 × 14, which is 14 − 3 + 1 = 12 integers. Sufficient. Statement (2) gives only the largest element. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "If k is a positive integer, is 2^k > 100?\n\n(1) k is a multiple of 3.\n(2) k > 7",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1): k = 3 gives 8 (no), k = 9 gives 512 (yes). Not sufficient. Statement (2): k ≥ 8, so 2^k ≥ 256 > 100. Sufficient. The answer is B: statement (2) alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Working together at their constant rates, how many hours will machines A and B take to complete an order?\n\n(1) Machine A alone would take 6 hours to complete the order.\n(2) Machine B alone would take 3 hours to complete the order.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Each statement gives only one machine's rate. Not sufficient. Together, the combined rate is 1/6 + 1/3 = 1/2 of the order per hour, so they need 2 hours. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "What is the y-intercept of line L in the xy-plane?\n\n(1) Line L passes through the points (2, 5) and (4, 9).\n(2) The equation of line L is 2y − 4x = 2.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 3,
+     "e": "Statement (1): the slope is (9 − 5)/(4 − 2) = 2, so y = 2x + b with 5 = 4 + b, giving b = 1. Sufficient. Statement (2): y = 2x + 1, so the y-intercept is 1. Sufficient. The answer is D: each statement alone is sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Was the average (arithmetic mean) daily temperature in a certain city higher in July than in June?\n\n(1) The highest daily temperature recorded in July was higher than the highest recorded in June.\n(2) The lowest daily temperature recorded in July was higher than the lowest recorded in June.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Highest and lowest values say little about the mean. Even together, July could have higher extremes but most days cooler than June's, or the reverse. Not sufficient. Extremes do not determine an average. The answer is E: the statements together are not sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "What is the value of x + y + z?\n\n(1) 2x + 2y + 2z = 18\n(2) x + y = 5 and y + z = 6",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): dividing by 2 gives x + y + z = 9. Sufficient. Statement (2): adding gives x + 2y + z = 11, which does not determine x + y + z without y. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "If m is an integer, is m a multiple of 4?\n\n(1) m is a multiple of 2.\n(2) m/8 is an integer.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1): 8 is a multiple of 4, but 6 is not. Not sufficient. Statement (2): m is a multiple of 8, and every multiple of 8 is a multiple of 4. Sufficient. The answer is B: statement (2) alone is sufficient.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "A container is filled with a solution of acid and water. How many litres of acid does the container hold?\n\n(1) The container holds 40 litres of solution.\n(2) The solution is 15 percent acid by volume.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1) gives the volume but not the concentration, and statement (2) the concentration but not the volume. Not sufficient alone. Together, 0.15 × 40 = 6 litres of acid. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Is x > 0?\n\n(1) 3^x > 1\n(2) x⁵ > x⁴",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 3,
+     "e": "Statement (1): 3^x > 1 = 3⁰ exactly when x > 0. Sufficient. Statement (2): x⁵ − x⁴ = x⁴(x − 1) > 0 requires x⁴ > 0 and x > 1, so x > 1 > 0. Sufficient. The answer is D: each statement alone is sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "A bag contains only red marbles and blue marbles. What is the probability that a marble drawn at random is red?\n\n(1) The bag contains more blue marbles than red marbles.\n(2) The bag contains at least 10 red marbles.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 4,
+     "e": "Statement (1) says only that the probability is less than 1/2. Statement (2) gives no total. Together, 10 red and 20 blue gives 1/3, while 10 red and 30 blue gives 1/4. Not sufficient. The answer is E: the statements together are not sufficient.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Is quadrilateral ABCD a square?\n\n(1) All four sides of ABCD have equal length, and angle ABC is 90°.\n(2) The diagonals of ABCD have equal length.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 0,
+     "e": "Statement (1): a quadrilateral with four equal sides is a rhombus; a rhombus with one right angle has all right angles, so it is a square. Sufficient. Statement (2): rectangles and isosceles trapezoids also have equal diagonals. Not sufficient. The answer is A: statement (1) alone is sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "By what percent did a company's revenue change from 2022 to 2023?\n\n(1) The company's revenue in 2023 was $5 million.\n(2) The company's revenue in 2022 was 12.5 percent less than its revenue in 2023.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 1,
+     "e": "Statement (1) gives only one year's revenue. Not sufficient. Statement (2): R2022 = 0.875 × R2023, so R2023 / R2022 = 1 / 0.875 ≈ 1.143, an increase of about 14.3 percent. Sufficient. Note that the increase is not 12.5 percent, because the base changes. The answer is B: statement (2) alone is sufficient.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "If x and y are integers, is x + y even?\n\n(1) x + 2y is even.\n(2) 3y is even.",
+     "o": [
+      "Statement (1) ALONE is sufficient, but statement (2) alone is not sufficient.",
+      "Statement (2) ALONE is sufficient, but statement (1) alone is not sufficient.",
+      "BOTH statements TOGETHER are sufficient, but NEITHER statement ALONE is sufficient.",
+      "EACH statement ALONE is sufficient.",
+      "Statements (1) and (2) TOGETHER are NOT sufficient."
+     ],
+     "a": 2,
+     "e": "Statement (1): 2y is even, so x must be even, but y is unknown (x = 2, y = 1 gives an odd sum; x = 2, y = 2 an even one). Not sufficient. Statement (2): y is even, but x is unknown. Not sufficient. Together, x and y are both even, so x + y is even. Sufficient together. The answer is C: both statements together are sufficient, neither alone.",
+     "l": 3,
+     "sabit": true
     }
    ]
   },
@@ -2082,6 +3682,545 @@
      "a": 1,
      "e": "Hotel: $140 is below the Lisbon cap of $150, so 3 × 140 = $420. Meals: four calendar days, Tuesday and Friday at 75 percent of $60 = $45, Wednesday and Thursday at $60: 45 + 45 + 60 + 60 = $210. Taxis: 25 + 30 = $55 (both under $60). Total: 420 + 210 + 55 = $685. Forgetting the taxis gives $630. Paying the $150 cap instead of the actual hotel cost, or paying the full $60 allowance on all four days, each gives $715; making both errors gives $745.",
      "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Table: Five warehouses of a logistics company, last quarter.\nWarehouse | Orders shipped | Late shipments | Staff | Floor area (thousand m²)\nAlba | 4,200 | 168 | 35 | 12\nBrava | 3,600 | 216 | 30 | 9\nCorta | 5,100 | 153 | 40 | 15\nDelta | 2,800 | 196 | 20 | 8\nElmo | 4,500 | 180 | 45 | 14\n\nWhich warehouse had the lowest percentage of late shipments?",
+     "o": [
+      "Alba",
+      "Elmo",
+      "Brava",
+      "Corta",
+      "Delta"
+     ],
+     "a": 3,
+     "e": "Late shipments as a share of orders: Alba 168/4,200 = 4%; Brava 216/3,600 = 6%; Corta 153/5,100 = 3%; Delta 196/2,800 = 7%; Elmo 180/4,500 = 4%. Corta is lowest. Elmo has the fewest late shipments in absolute terms after Corta, but the question asks for a percentage.",
+     "l": 1
+    },
+    {
+     "q": "Table: Five warehouses of a logistics company, last quarter.\nWarehouse | Orders shipped | Late shipments | Staff | Floor area (thousand m²)\nAlba | 4,200 | 168 | 35 | 12\nBrava | 3,600 | 216 | 30 | 9\nCorta | 5,100 | 153 | 40 | 15\nDelta | 2,800 | 196 | 20 | 8\nElmo | 4,500 | 180 | 45 | 14\n\nWhich warehouse shipped the most orders per staff member?",
+     "o": [
+      "Delta",
+      "Corta",
+      "Alba",
+      "Brava",
+      "Elmo"
+     ],
+     "a": 0,
+     "e": "Orders per staff member: Alba 4,200/35 = 120; Brava 3,600/30 = 120; Corta 5,100/40 = 127.5; Delta 2,800/20 = 140; Elmo 4,500/45 = 100. Delta is highest even though it shipped the fewest orders. Corta, which shipped the most orders in total, is the trap.",
+     "l": 2
+    },
+    {
+     "q": "Table: Five warehouses of a logistics company, last quarter.\nWarehouse | Orders shipped | Late shipments | Staff | Floor area (thousand m²)\nAlba | 4,200 | 168 | 35 | 12\nBrava | 3,600 | 216 | 30 | 9\nCorta | 5,100 | 153 | 40 | 15\nDelta | 2,800 | 196 | 20 | 8\nElmo | 4,500 | 180 | 45 | 14\n\nFor each statement, decide whether it is true based on the table.\nI. The five warehouses together shipped more than 20,000 orders.\nII. The warehouse with the largest floor area also has the most staff.\nIII. More than half of the warehouses had a late-shipment rate below 5 percent.\n\nWhich of the statements are true?",
+     "o": [
+      "I only",
+      "II only",
+      "I and II only",
+      "I, II and III",
+      "I and III only"
+     ],
+     "a": 4,
+     "e": "I: 4,200 + 3,600 + 5,100 + 2,800 + 4,500 = 20,200 > 20,000, true. II: Corta has the largest floor area (15) but Elmo has the most staff (45), false. III: Alba (4%), Corta (3%) and Elmo (4%) are below 5%, which is 3 of 5 warehouses, true. So I and III only.",
+     "l": 3
+    },
+    {
+     "q": "Table: Five warehouses of a logistics company, last quarter.\nWarehouse | Orders shipped | Late shipments | Staff | Floor area (thousand m²)\nAlba | 4,200 | 168 | 35 | 12\nBrava | 3,600 | 216 | 30 | 9\nCorta | 5,100 | 153 | 40 | 15\nDelta | 2,800 | 196 | 20 | 8\nElmo | 4,500 | 180 | 45 | 14\n\nApproximately what percentage of all orders shipped by the five warehouses were late?",
+     "o": [
+      "4.5%",
+      "4.8%",
+      "5.2%",
+      "6.0%",
+      "6.5%"
+     ],
+     "a": 0,
+     "e": "Late shipments: 168 + 216 + 153 + 196 + 180 = 913. Orders: 20,200. 913/20,200 ≈ 0.0452, about 4.5%. Averaging the five percentages (4, 6, 3, 7, 4) gives 4.8%, which ignores the different sizes of the warehouses.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Table: Five warehouses of a logistics company, last quarter.\nWarehouse | Orders shipped | Late shipments | Staff | Floor area (thousand m²)\nAlba | 4,200 | 168 | 35 | 12\nBrava | 3,600 | 216 | 30 | 9\nCorta | 5,100 | 153 | 40 | 15\nDelta | 2,800 | 196 | 20 | 8\nElmo | 4,500 | 180 | 45 | 14\n\nWhat is the median number of orders shipped by the five warehouses?",
+     "o": [
+      "3,600",
+      "4,040",
+      "4,200",
+      "4,500",
+      "5,100"
+     ],
+     "a": 2,
+     "e": "In order: 2,800; 3,600; 4,200; 4,500; 5,100. The middle (third) value is 4,200. The mean, 20,200/5 = 4,040, is a different measure.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Bar chart (described in text): Quarterly revenue and costs of a start-up last year, in $ thousands.\nQ1: revenue 240, costs 300 | Q2: revenue 310, costs 320 | Q3: revenue 400, costs 350 | Q4: revenue 520, costs 390\n\nIn which quarter did the start-up first earn a profit (revenue greater than costs)?",
+     "o": [
+      "Q1",
+      "Q3",
+      "Q2",
+      "Q4",
+      "It made a profit in no quarter."
+     ],
+     "a": 1,
+     "e": "Profit by quarter: Q1 240 − 300 = −60; Q2 310 − 320 = −10; Q3 400 − 350 = 50; Q4 520 − 390 = 130. The first positive profit is in Q3.",
+     "l": 1
+    },
+    {
+     "q": "Bar chart (described in text): Quarterly revenue and costs of a start-up last year, in $ thousands.\nQ1: revenue 240, costs 300 | Q2: revenue 310, costs 320 | Q3: revenue 400, costs 350 | Q4: revenue 520, costs 390\n\nWhat was the start-up's total profit for the year, in $ thousands?",
+     "o": [
+      "110",
+      "130",
+      "180",
+      "360",
+      "1,470"
+     ],
+     "a": 0,
+     "e": "Total revenue: 240 + 310 + 400 + 520 = 1,470. Total costs: 300 + 320 + 350 + 390 = 1,360. Profit = 1,470 − 1,360 = 110. Adding only the profitable quarters (50 + 130 = 180) ignores the losses; 1,470 is total revenue.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Bar chart (described in text): Quarterly revenue and costs of a start-up last year, in $ thousands.\nQ1: revenue 240, costs 300 | Q2: revenue 310, costs 320 | Q3: revenue 400, costs 350 | Q4: revenue 520, costs 390\n\nBy what percentage did revenue increase from Q3 to Q4?",
+     "o": [
+      "23%",
+      "30%",
+      "48%",
+      "60%",
+      "120%"
+     ],
+     "a": 1,
+     "e": "Increase = 520 − 400 = 120. Percentage increase = 120/400 = 0.30, that is 30%. Dividing by the Q4 value (120/520 ≈ 23%) uses the wrong base; 120% confuses the increase in thousands with a percentage.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Bar chart (described in text): Quarterly revenue and costs of a start-up last year, in $ thousands.\nQ1: revenue 240, costs 300 | Q2: revenue 310, costs 320 | Q3: revenue 400, costs 350 | Q4: revenue 520, costs 390\n\nWhat was the start-up's profit in Q4 as a percentage of its Q4 revenue (its profit margin)?",
+     "o": [
+      "25%",
+      "33%",
+      "75%",
+      "130%",
+      "133%"
+     ],
+     "a": 0,
+     "e": "Q4 profit = 520 − 390 = 130. Margin = 130/520 = 0.25, that is 25%. Dividing profit by costs (130/390 ≈ 33%) gives the mark-up on costs, not the margin; 75% is costs as a share of revenue.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Line graph (described in text): Unemployment rate in Country X, in percent.\n2019: 4.0 | 2020: 7.5 | 2021: 6.2 | 2022: 5.1 | 2023: 4.6\n\nBetween which two consecutive years did the unemployment rate fall by the largest number of percentage points?",
+     "o": [
+      "2019 and 2020",
+      "2021 and 2022",
+      "2020 and 2021",
+      "2022 and 2023",
+      "The falls were equal in every period."
+     ],
+     "a": 2,
+     "e": "Changes: 2019–2020 +3.5 (a rise); 2020–2021 −1.3; 2021–2022 −1.1; 2022–2023 −0.5. The largest fall, 1.3 points, is from 2020 to 2021. 2019–2020 has the largest change but it is an increase.",
+     "l": 2
+    },
+    {
+     "q": "Line graph (described in text): Unemployment rate in Country X, in percent.\n2019: 4.0 | 2020: 7.5 | 2021: 6.2 | 2022: 5.1 | 2023: 4.6\n\nThe unemployment rate in 2020 was approximately what percent higher than the rate in 2019?",
+     "o": [
+      "3.5%",
+      "47%",
+      "53%",
+      "87.5%",
+      "187.5%"
+     ],
+     "a": 3,
+     "e": "The rise is 7.5 − 4.0 = 3.5 percentage points. Relative to 2019: 3.5/4.0 = 0.875, so the rate was 87.5% higher. 3.5 is the change in percentage points, not a percent increase; 47% divides by the 2020 value (3.5/7.5); 187.5% is the 2020 rate as a percentage of the 2019 rate.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Two-Part Analysis: A cyclist rides from home to a lake at 18 km/h and returns along the same route at 12 km/h. The whole trip takes 5 hours of riding.\n\nSelect the one-way distance (first part) and the average speed for the whole trip (second part).",
+     "o": [
+      "Distance: 36 km; Average speed: 15 km/h",
+      "Distance: 30 km; Average speed: 12 km/h",
+      "Distance: 45 km; Average speed: 18 km/h",
+      "Distance: 36 km; Average speed: 14.4 km/h",
+      "Distance: 37.5 km; Average speed: 15 km/h"
+     ],
+     "a": 3,
+     "e": "d/18 + d/12 = 5 gives (2d + 3d)/36 = 5, so d = 36 km. Average speed = total distance / total time = 72/5 = 14.4 km/h. The simple average of the two speeds, 15 km/h, is wrong because more time is spent at the slower speed.",
+     "l": 2
+    },
+    {
+     "q": "Two-Part Analysis: At a museum, two adult tickets and three child tickets cost $64, and one adult ticket and four child tickets cost $52.\n\nSelect the price of an adult ticket (first part) and the price of a child ticket (second part).",
+     "o": [
+      "Adult: $20; Child: $8",
+      "Adult: $8; Child: $20",
+      "Adult: $24; Child: $7",
+      "Adult: $16; Child: $9",
+      "Adult: $20; Child: $10"
+     ],
+     "a": 0,
+     "e": "From the second equation, adult = 52 − 4 × child. Substituting: 2(52 − 4c) + 3c = 64, so 104 − 5c = 64 and c = 8; adult = 52 − 32 = 20. Check: 2 × 20 + 3 × 8 = 64. Adult $16 and child $9 fits only the second equation (16 + 36 = 52), not the first.",
+     "l": 1
+    },
+    {
+     "q": "Two-Part Analysis: A salesperson earns a fixed monthly salary plus a commission equal to a fixed percentage of monthly sales. In a month with sales of $40,000 she earned $4,600; in a month with sales of $70,000 she earned $5,800.\n\nSelect the fixed monthly salary (first part) and the commission rate (second part).",
+     "o": [
+      "Salary: $4,000; Commission: 1.5%",
+      "Salary: $3,000; Commission: 4%",
+      "Salary: $2,600; Commission: 5%",
+      "Salary: $3,000; Commission: 6%",
+      "Salary: $1,200; Commission: 8%"
+     ],
+     "a": 1,
+     "e": "The extra $30,000 of sales produced $1,200 more pay, so the rate is 1,200/30,000 = 4%. Salary = 4,600 − 0.04 × 40,000 = 4,600 − 1,600 = $3,000. Check: 3,000 + 0.04 × 70,000 = 5,800. A salary of $3,000 with 6% would give 5,400 in the first month.",
+     "l": 3
+    },
+    {
+     "q": "Two-Part Analysis: A positive integer n is a multiple of 6 and leaves a remainder of 3 when divided by 9.\n\nSelect the smallest possible value of n (first part) and the second smallest possible value of n (second part).",
+     "o": [
+      "Smallest: 12; Second: 24",
+      "Smallest: 3; Second: 12",
+      "Smallest: 6; Second: 30",
+      "Smallest: 18; Second: 36",
+      "Smallest: 12; Second: 30"
+     ],
+     "a": 4,
+     "e": "Multiples of 6: 6, 12, 18, 24, 30, ... Their remainders on division by 9: 6, 3, 0, 6, 3. So 12 is the smallest and 30 the next; the values repeat every 18 (the least common multiple of 6 and 9). 24 leaves remainder 6; 3 is not a multiple of 6.",
+     "l": 3
+    },
+    {
+     "q": "Two-Part Analysis: An investor deposits $10,000 at 5 percent interest compounded annually and makes no withdrawals.\n\nSelect the account balance after 2 years (first part) and the interest earned during the second year alone (second part).",
+     "o": [
+      "Balance: $11,000; Second-year interest: $500",
+      "Balance: $11,025; Second-year interest: $1,025",
+      "Balance: $11,025; Second-year interest: $525",
+      "Balance: $11,050; Second-year interest: $550",
+      "Balance: $10,500; Second-year interest: $525"
+     ],
+     "a": 2,
+     "e": "After year 1: 10,000 × 1.05 = 10,500. After year 2: 10,500 × 1.05 = 11,025. Second-year interest = 11,025 − 10,500 = 525. $11,000 and $500 assume simple interest; $1,025 is the interest for both years together.",
+     "l": 2
+    },
+    {
+     "q": "Two-Part Analysis: A town council argues: 'Our reservoirs have been below half capacity for three summers. We should therefore build a desalination plant to secure the town's water supply.'\n\nSelect the statement that would most strengthen the argument (first part) and the statement that would most weaken it (second part).\nS1: Climate models predict that summers in the region will become drier over the next 30 years.\nS2: Repairing leaks in the town's pipes would save more water than the plant would produce, at a fraction of the cost.\nS3: Desalination plants have been built in several coastal towns.\nS4: The town's population has been stable for a decade.",
+     "o": [
+      "Strengthen: S3; Weaken: S2",
+      "Strengthen: S1; Weaken: S4",
+      "Strengthen: S1; Weaken: S2",
+      "Strengthen: S2; Weaken: S1",
+      "Strengthen: S4; Weaken: S3"
+     ],
+     "a": 2,
+     "e": "S1 suggests the shortage will continue or worsen, supporting the need for a new source. S2 offers a cheaper, more effective alternative, weakening the case for the plant. S3 shows only that plants exist elsewhere; S4 is neutral (stable demand neither helps nor hurts much).",
+     "l": 2
+    },
+    {
+     "q": "Two-Part Analysis: A committee must choose a chair and a secretary from five members, and two different people must fill the roles.\nMembers (years of service; department; speaks Spanish?): Ana (5; Finance; no) | Ben (2; Legal; yes) | Cho (4; Finance; yes) | Dev (1; Finance; yes) | Eli (6; Legal; no).\nRules: The chair must have at least 3 years of service. The secretary must speak Spanish. The chair and secretary must be from different departments. Eli is unavailable. Ben will serve only if Ana is not the chair.\n\nSelect the chair (first part) and the secretary (second part).",
+     "o": [
+      "Chair: Ana; Secretary: Ben",
+      "Chair: Ana; Secretary: Dev",
+      "Chair: Cho; Secretary: Dev",
+      "Chair: Cho; Secretary: Ben",
+      "Chair: Eli; Secretary: Cho"
+     ],
+     "a": 3,
+     "e": "Possible chairs (3+ years, available): Ana, Cho. Possible secretaries (Spanish): Ben, Cho, Dev. Different departments: a Finance chair needs a Legal secretary, so Ben is the only option. Ben refuses if Ana is chair, so the chair is Cho and the secretary Ben. Ana/Dev and Cho/Dev share the Finance department; Eli is unavailable.",
+     "l": 3
+    },
+    {
+     "q": "Multi-Source Reasoning. Three sources:\nSource 1, email from the event manager: 'Our conference will have 180 attendees and run for two consecutive days. The total venue budget is $11,500. The venue must be no more than 5 km from the airport.'\nSource 2, venue list (capacity / daily rate / distance from airport): Harbor Hall 200 / $5,500 / 4 km | Summit Centre 150 / $4,000 / 3 km | Grand Plaza 250 / $6,500 / 2 km | Lakeside Lodge 220 / $5,800 / 7 km | Civic Forum 190 / $6,200 / 4.5 km.\nSource 3, booking terms (the same for all venues): 'Bookings of two or more consecutive days receive a 10 percent discount on the total rental.'\n\nWhich of the venues meet all of the requirements in Source 1?",
+     "o": [
+      "Harbor Hall and Civic Forum only",
+      "Harbor Hall only",
+      "Harbor Hall, Grand Plaza and Civic Forum",
+      "Grand Plaza and Lakeside Lodge only",
+      "Summit Centre and Harbor Hall only"
+     ],
+     "a": 0,
+     "e": "Capacity of at least 180: Harbor Hall, Grand Plaza, Lakeside Lodge, Civic Forum (Summit's 150 is too small). Within 5 km: Lakeside (7 km) fails. Two-day cost with the 10% discount: Harbor 2 × 5,500 × 0.9 = $9,900; Grand 2 × 6,500 × 0.9 = $11,700 (over $11,500); Civic 2 × 6,200 × 0.9 = $11,160. So only Harbor Hall and Civic Forum qualify.",
+     "l": 2
+    },
+    {
+     "q": "Multi-Source Reasoning. Three sources:\nSource 1, email from the event manager: 'Our conference will have 180 attendees and run for two consecutive days. The total venue budget is $11,500. The venue must be no more than 5 km from the airport.'\nSource 2, venue list (capacity / daily rate / distance from airport): Harbor Hall 200 / $5,500 / 4 km | Summit Centre 150 / $4,000 / 3 km | Grand Plaza 250 / $6,500 / 2 km | Lakeside Lodge 220 / $5,800 / 7 km | Civic Forum 190 / $6,200 / 4.5 km.\nSource 3, booking terms (the same for all venues): 'Bookings of two or more consecutive days receive a 10 percent discount on the total rental.'\n\nWhat is the total two-day rental cost, after the discount, of the cheapest venue that meets all of the requirements?",
+     "o": [
+      "$7,200",
+      "$11,000",
+      "$11,160",
+      "$10,440",
+      "$9,900"
+     ],
+     "a": 4,
+     "e": "Harbor Hall is the cheaper qualifying venue: 2 × $5,500 = $11,000, less 10% = $9,900. $7,200 is Summit Centre, which is too small; $11,000 forgets the discount; $11,160 is Civic Forum; $10,440 is Lakeside Lodge, which is too far from the airport.",
+     "l": 1
+    },
+    {
+     "q": "Multi-Source Reasoning. Three sources:\nSource 1, email from the event manager: 'Our conference will have 180 attendees and run for two consecutive days. The total venue budget is $11,500. The venue must be no more than 5 km from the airport.'\nSource 2, venue list (capacity / daily rate / distance from airport): Harbor Hall 200 / $5,500 / 4 km | Summit Centre 150 / $4,000 / 3 km | Grand Plaza 250 / $6,500 / 2 km | Lakeside Lodge 220 / $5,800 / 7 km | Civic Forum 190 / $6,200 / 4.5 km.\nSource 3, booking terms (the same for all venues): 'Bookings of two or more consecutive days receive a 10 percent discount on the total rental.'\n\nIf the number of attendees rose to 210 and all other requirements stayed the same, which venues would meet all of the requirements?",
+     "o": [
+      "Grand Plaza only",
+      "No venue would meet all of the requirements.",
+      "Lakeside Lodge only",
+      "Grand Plaza and Lakeside Lodge",
+      "Harbor Hall and Civic Forum"
+     ],
+     "a": 1,
+     "e": "Only Grand Plaza (250) and Lakeside Lodge (220) hold 210 people. Lakeside is 7 km from the airport, and Grand Plaza costs 2 × 6,500 × 0.9 = $11,700, above the $11,500 budget. So no venue meets every requirement.",
+     "l": 3
+    },
+    {
+     "q": "Multi-Source Reasoning. Three sources:\nSource 1, email from the event manager: 'Our conference will have 180 attendees and run for two consecutive days. The total venue budget is $11,500. The venue must be no more than 5 km from the airport.'\nSource 2, venue list (capacity / daily rate / distance from airport): Harbor Hall 200 / $5,500 / 4 km | Summit Centre 150 / $4,000 / 3 km | Grand Plaza 250 / $6,500 / 2 km | Lakeside Lodge 220 / $5,800 / 7 km | Civic Forum 190 / $6,200 / 4.5 km.\nSource 3, booking terms (the same for all venues): 'Bookings of two or more consecutive days receive a 10 percent discount on the total rental.'\n\nSuppose the discount in Source 3 were cancelled. How many venues would then meet all of the requirements in Source 1?",
+     "o": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 1,
+     "e": "Without the discount, two-day costs are Harbor $11,000, Civic $12,400 and Grand $13,000 among venues with enough capacity within 5 km. Only Harbor Hall stays within $11,500, so the answer is 1. With the discount, 2 venues qualify; that is the trap.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Table: Survey of 400 customers of a retailer, preferred shopping channel by age group.\nAge group | Online | In store | Phone | Total\n18–29 | 60 | 25 | 5 | 90\n30–44 | 70 | 40 | 10 | 120\n45–59 | 45 | 50 | 15 | 110\n60+ | 15 | 45 | 20 | 80\nTotal | 190 | 160 | 50 | 400\n\nApproximately what percentage of customers aged 30–44 prefer to shop online?",
+     "o": [
+      "17%",
+      "37%",
+      "47%",
+      "58%",
+      "70%"
+     ],
+     "a": 3,
+     "e": "There are 120 customers aged 30–44, and 70 of them prefer online: 70/120 ≈ 0.583, about 58%. 37% is 70/190, the share of online customers who are 30–44 (the reverse conditional); 47% is the overall online share (190/400).",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Table: Survey of 400 customers of a retailer, preferred shopping channel by age group.\nAge group | Online | In store | Phone | Total\n18–29 | 60 | 25 | 5 | 90\n30–44 | 70 | 40 | 10 | 120\n45–59 | 45 | 50 | 15 | 110\n60+ | 15 | 45 | 20 | 80\nTotal | 190 | 160 | 50 | 400\n\nApproximately what percentage of the customers who prefer to shop in store are aged 60 or over?",
+     "o": [
+      "11%",
+      "20%",
+      "28%",
+      "40%",
+      "56%"
+     ],
+     "a": 2,
+     "e": "In-store customers: 160, of whom 45 are 60+. 45/160 ≈ 0.281, about 28%. 56% is 45/80, the share of 60+ customers who prefer in store; 11% is 45/400, a share of all customers.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Table: Survey of 400 customers of a retailer, preferred shopping channel by age group.\nAge group | Online | In store | Phone | Total\n18–29 | 60 | 25 | 5 | 90\n30–44 | 70 | 40 | 10 | 120\n45–59 | 45 | 50 | 15 | 110\n60+ | 15 | 45 | 20 | 80\nTotal | 190 | 160 | 50 | 400\n\nFor each statement, decide whether it is true based on the table.\nI. In every age group, more customers prefer online than in store.\nII. The share of customers who prefer phone rises with each older age group.\nIII. More than half of all customers surveyed prefer online.\n\nWhich of the statements are true?",
+     "o": [
+      "I only",
+      "I and II only",
+      "II and III only",
+      "I, II and III",
+      "II only"
+     ],
+     "a": 4,
+     "e": "I: false, since in 45–59 (50 vs 45) and 60+ (45 vs 15) more prefer in store. II: phone shares are 5/90 ≈ 5.6%, 10/120 ≈ 8.3%, 15/110 ≈ 13.6%, 20/80 = 25%, rising each time, true. III: 190/400 = 47.5%, not more than half, false.",
+     "l": 3
+    },
+    {
+     "q": "Pie chart (described in text): A household's monthly spending, total $4,000.\nHousing 35% | Food 20% | Transport 15% | Leisure 12% | Health 10% | Other 8%\n\nHow much does the household spend each month on food and transport combined?",
+     "o": [
+      "$600",
+      "$800",
+      "$1,000",
+      "$1,400",
+      "$1,600"
+     ],
+     "a": 3,
+     "e": "Food and transport are 20% + 15% = 35% of $4,000, which is 0.35 × 4,000 = $1,400. $800 is food alone; $600 is transport alone.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Pie chart (described in text): A household's monthly spending, total $4,000.\nHousing 35% | Food 20% | Transport 15% | Leisure 12% | Health 10% | Other 8%\n\nNext year total spending will rise to $4,400, while the dollar amount spent on housing stays the same. Approximately what percentage of total spending will housing then represent?",
+     "o": [
+      "29%",
+      "32%",
+      "35%",
+      "38%",
+      "39%"
+     ],
+     "a": 1,
+     "e": "Housing now costs 0.35 × 4,000 = $1,400. Next year: 1,400/4,400 ≈ 0.318, about 32%. 35% assumes the share is unchanged; 39% wrongly adds the $400 increase to housing.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Pie chart (described in text): A household's monthly spending, total $4,000.\nHousing 35% | Food 20% | Transport 15% | Leisure 12% | Health 10% | Other 8%\n\nIn the pie chart, what is the central angle of the sector for leisure?",
+     "o": [
+      "12°",
+      "36°",
+      "43.2°",
+      "54°",
+      "72°"
+     ],
+     "a": 2,
+     "e": "12% of 360° is 0.12 × 360 = 43.2°. 36° corresponds to 10% (health); 54° to 15% (transport); 72° to 20% (food). 12° confuses the percentage with degrees.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Histogram (described in text): Delivery times of 50 orders, in minutes.\n10–19: 6 orders | 20–29: 14 | 30–39: 17 | 40–49: 9 | 50–59: 4\n\nWhich interval contains the median delivery time?",
+     "o": [
+      "10–19 minutes",
+      "30–39 minutes",
+      "20–29 minutes",
+      "40–49 minutes",
+      "50–59 minutes"
+     ],
+     "a": 1,
+     "e": "With 50 orders, the median lies between the 25th and 26th times. Cumulative counts: 6 (to 19), 20 (to 29), 37 (to 39). The 25th and 26th orders are in 30–39 minutes.",
+     "l": 1
+    },
+    {
+     "q": "Histogram (described in text): Delivery times of 50 orders, in minutes.\n10–19: 6 orders | 20–29: 14 | 30–39: 17 | 40–49: 9 | 50–59: 4\n\nWhat percentage of the orders were delivered in less than 30 minutes?",
+     "o": [
+      "12%",
+      "28%",
+      "34%",
+      "40%",
+      "60%"
+     ],
+     "a": 3,
+     "e": "Orders under 30 minutes: 6 + 14 = 20 of 50, that is 40%. 28% counts only the 20–29 group (14/50); 12% only the 10–19 group; 60% is the share taking 30 minutes or more.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Histogram (described in text): Delivery times of 50 orders, in minutes.\n10–19: 6 orders | 20–29: 14 | 30–39: 17 | 40–49: 9 | 50–59: 4\n\nThe company promises delivery within 45 minutes. Based on the histogram, what is the smallest number of the 50 orders that must have met this promise?",
+     "o": [
+      "17",
+      "20",
+      "26",
+      "31",
+      "37"
+     ],
+     "a": 4,
+     "e": "Orders in the intervals up to 39 minutes (6 + 14 + 17 = 37) certainly met the promise. Orders in 40–49 might have taken 40–45 minutes or 46–49 minutes, so they cannot be counted with certainty. The minimum is 37; the maximum possible is 37 + 9 = 46.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Town A has 12,000 residents and its population grows by 5 percent each year. Town B has 15,000 residents and its population falls by 3 percent each year. After how many full years will Town A's population first exceed Town B's?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "a": 0,
+     "e": "After 2 years: A = 12,000 × 1.05² = 13,230; B = 15,000 × 0.97² ≈ 14,114, so A is still smaller. After 3 years: A ≈ 13,892; B ≈ 13,690. A first exceeds B after 3 years. Using simple (non-compounded) changes gives roughly the same answer here, but always check the year before.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Three sections of a course have 20, 30 and 50 students, with average test scores of 70, 80 and 75 respectively. What is the average score of all 100 students?",
+     "o": [
+      "73.5",
+      "74",
+      "74.5",
+      "75",
+      "75.5"
+     ],
+     "a": 4,
+     "e": "Total points: 20 × 70 + 30 × 80 + 50 × 75 = 1,400 + 2,400 + 3,750 = 7,550. Average = 7,550/100 = 75.5. The unweighted average of the three section means, (70 + 80 + 75)/3 = 75, ignores the different section sizes.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Two-Part Analysis: A roaster mixes beans costing $12 per kilogram with beans costing $20 per kilogram to make 40 kilograms of a blend costing $15 per kilogram.\n\nSelect the kilograms of $12 beans (first part) and of $20 beans (second part).",
+     "o": [
+      "$12 beans: 15 kg; $20 beans: 25 kg",
+      "$12 beans: 20 kg; $20 beans: 20 kg",
+      "$12 beans: 25 kg; $20 beans: 15 kg",
+      "$12 beans: 30 kg; $20 beans: 10 kg",
+      "$12 beans: 24 kg; $20 beans: 16 kg"
+     ],
+     "a": 2,
+     "e": "The blend costs 40 × 15 = $600. 12x + 20(40 − x) = 600 gives 800 − 8x = 600, so x = 25 kg of $12 beans and 15 kg of $20 beans. Check: 300 + 300 = 600. Swapping the amounts gives 180 + 500 = $680.",
+     "l": 2
+    },
+    {
+     "q": "Two-Part Analysis: Read the argument.\n'Some analysts claim that the city's new tram line has failed because ridership in its first year was 20 percent below forecasts. But ridership on new transit lines typically grows for several years as residents change their routines, and the tram's ridership rose every month of its first year.'\n\nSelect the claim that the author argues against (first part) and the evidence the author uses against it (second part).",
+     "o": [
+      "Claim: ridership was 20 percent below forecasts; Evidence: the tram line has failed",
+      "Claim: ridership rose every month; Evidence: the tram line has failed",
+      "Claim: the tram line has failed; Evidence: ridership was 20 percent below forecasts",
+      "Claim: the tram line has failed; Evidence: ridership rose every month",
+      "Claim: new lines grow for several years; Evidence: ridership rose every month"
+     ],
+     "a": 3,
+     "e": "The author rejects the analysts' conclusion that the line has failed. The author does not dispute the 20 percent shortfall, which is the analysts' evidence; the author's own evidence is that ridership on new lines grows over years and that this tram's ridership rose every month.",
+     "l": 3
+    },
+    {
+     "q": "Multi-Source Reasoning. Two sources:\nSource 1, company policy: 'Any project with a budget over $50,000 requires board approval before work begins.'\nSource 2, project register (budget / board approval): Kite $48,000 / no | Lark $65,000 / yes | Moth $52,000 / no | Newt $50,000 / no | Owl $80,000 / yes.\n\nWhich of the projects, if work has begun on all of them, is in breach of the policy?",
+     "o": [
+      "Moth only",
+      "Newt and Moth",
+      "Kite, Moth and Newt",
+      "Lark and Owl",
+      "None of the projects"
+     ],
+     "a": 0,
+     "e": "Only budgets over $50,000 need approval: Lark, Moth and Owl. Lark and Owl were approved; Moth was not, so Moth breaches the policy. Newt's budget is exactly $50,000, which is not over the limit; Kite is below it.",
+     "l": 2
+    },
+    {
+     "q": "Table: Annual sales of five products, in thousands of units.\nProduct | 2022 | 2023\nP | 400 | 460\nQ | 250 | 300\nR | 800 | 840\nS | 120 | 150\nT | 600 | 570\n\nWhich product had the largest increase in sales, in thousands of units, from 2022 to 2023?",
+     "o": [
+      "S",
+      "P",
+      "Q",
+      "R",
+      "T"
+     ],
+     "a": 1,
+     "e": "Increases: P +60, Q +50, R +40, S +30, T −30. P has the largest absolute increase. S has the largest percentage increase (30/120 = 25%), which is the trap.",
+     "l": 1
+    },
+    {
+     "q": "Table: Annual sales of five products, in thousands of units.\nProduct | 2022 | 2023\nP | 400 | 460\nQ | 250 | 300\nR | 800 | 840\nS | 120 | 150\nT | 600 | 570\n\nHow many of the five products increased their sales by more than 10 percent from 2022 to 2023?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 2,
+     "e": "Percentage changes: P 60/400 = 15%; Q 50/250 = 20%; R 40/800 = 5%; S 30/120 = 25%; T −30/600 = −5%. P, Q and S exceed 10%, so the answer is 3.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Table: Annual sales of five products, in thousands of units.\nProduct | 2022 | 2023\nP | 400 | 460\nQ | 250 | 300\nR | 800 | 840\nS | 120 | 150\nT | 600 | 570\n\nBy approximately what percentage did total sales of the five products increase from 2022 to 2023?",
+     "o": [
+      "5.9%",
+      "6.9%",
+      "7.4%",
+      "12%",
+      "15%"
+     ],
+     "a": 1,
+     "e": "Total 2022: 400 + 250 + 800 + 120 + 600 = 2,170. Total 2023: 460 + 300 + 840 + 150 + 570 = 2,320. Increase: 150/2,170 ≈ 0.069, about 6.9%. Averaging the five percentage changes (15 + 20 + 5 + 25 − 5)/5 = 12% ignores the products' different sizes; dividing by the 2023 total (150/2,320 ≈ 6.5%) uses the wrong base.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "A company sells a product for $45 per unit. The variable cost is $30 per unit and fixed costs are $18,000 per month. How many units must it sell each month to break even?",
+     "o": [
+      "300",
+      "400",
+      "600",
+      "1,000",
+      "1,200"
+     ],
+     "a": 4,
+     "e": "Each unit contributes 45 − 30 = $15 towards fixed costs. Break-even = 18,000/15 = 1,200 units. 400 divides by the price (18,000/45); 600 divides by the variable cost (18,000/30).",
+     "l": 1,
      "sabit": true
     }
    ]

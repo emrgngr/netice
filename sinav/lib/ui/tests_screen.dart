@@ -7,6 +7,7 @@ import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/models.dart';
 import '../core/mevzuat.dart';
+import 'question_bank_screen.dart';
 import 'quiz_screen.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
@@ -70,6 +71,13 @@ class TestsScreen extends StatelessWidget {
               const SizedBox(height: 12),
               TileGrid(wide: 2, children: [
                 FeatureTile(
+                  icon: Icons.inventory_2_outlined,
+                  tint: c.acc,
+                  title: tr('Soru bankası'),
+                  text: tr('{0} soru: derse, konuya, zorluğa göre süz, istediğin kadar çöz', [fmtInt(all.length)]),
+                  onTap: () => QuestionBankScreen.open(context, examId: exam.id),
+                ),
+                FeatureTile(
                   icon: Icons.person_search_outlined,
                   title: tr('Benim sınavım'),
                   text: tr('Yalnız yanlış yaptığın ve zayıf olduğun konulardan 20 soruluk deneme'),
@@ -90,15 +98,8 @@ class TestsScreen extends StatelessWidget {
                     icon: Icons.quiz_outlined,
                     tint: Color(s.color),
                     title: s.name,
-                    text: tr('{0} soru', [validQuestions([for (final t in s.topics) ...t.questions]).length]),
-                    onTap: () => Navigator.of(context).push(MaterialPageRoute(
-                      builder: (_) => QuizScreen(
-                        title: tr('{0} testi', [s.name]),
-                        examId: exam.id,
-                        questions: validQuestions([for (final t in s.topics) ...t.questions]),
-                        mode: QuizMode.practice,
-                      ),
-                    )),
+                    text: tr('{0} soru', [fmtInt(validQuestions([for (final t in s.topics) ...t.questions]).length)]),
+                    onTap: () => QuestionBankScreen.open(context, examId: exam.id, subjectId: s.id),
                   ),
               ]),
               const AdSlot.card(AdPage.tests, padding: EdgeInsets.only(top: 10)),

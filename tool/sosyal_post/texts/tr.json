@@ -188,8 +188,8 @@
    "t": "180'i aşkın sınava *tek uygulamada* hazırlan",
    "g": [
     "KPSS, YKS, LGS, YDS, ALES, DGS",
-    "37.400+ soru",
-    "422 konuda konu anlatımı",
+    "100.000+ soru",
+    "498 konuda konu anlatımı",
     "Hap bilgi kartları",
     "Süreli deneme ve net hesabı",
     "Yanlış defteri, zayıf konu",
@@ -203,12 +203,12 @@
    "e": "Çalış",
    "t": "Konu özeti *kısa ve net*, hap bilgi cebinde",
    "b": [
-    "422 konuda ayrıntılı anlatım",
+    "498 konuda ayrıntılı anlatım",
     "Çevrilebilir hap bilgi kartları",
     "Günlük 5 dakikalık paket"
    ],
    "s": "konu anlatımı",
-   "v": "422"
+   "v": "498"
   },
   "sinav_secimi": {
    "e": "180+ sınav",
@@ -233,14 +233,14 @@
   },
   "soru_coz": {
    "e": "Çöz",
-   "t": "37.400+ soru, *her birinde açıklama*",
+   "t": "100.000+ soru, *her birinde açıklama*",
    "b": [
     "Her sorunun dayanağı: kanun, yönetmelik, program",
     "Karalama alanı",
     "Hatalı soru bildir"
    ],
    "s": "soru",
-   "v": "37.400+"
+   "v": "100.000+"
   },
   "deneme": {
    "e": "Deneme",

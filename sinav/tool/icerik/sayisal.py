@@ -13,7 +13,7 @@ from fractions import Fraction as Fr
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 OUT = os.path.join(ROOT, 'content', 'uretilen', 'matematik.json')
-PER_TOPIC = 200
+PER_TOPIC = 1000
 
 
 ONES = ['', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz']
@@ -470,22 +470,20 @@ TOPICS = {
 }
 
 
-def main():
-    out = {}
-    src = json.load(open(os.path.join(ROOT, 'content', 'kaynak', 'matematik.json'), encoding='utf-8'))
-    hand = {q['q'].strip().lower() for t in src['topics'] for q in t.get('questions', [])}
-    for tid, temps in TOPICS.items():
-        rnd = random.Random('netice-' + tid)
-        qs, texts = [], set()
-        tries = 0
-        while len(qs) < PER_TOPIC and tries < PER_TOPIC * 200:
+def _gen(tid, temps, hand, target, first=None):
+    """Önce eski algoritma (ilk 200 soru aynı kimlik ve metinle kalsın), sonra hedefe kadar devam."""
+    rnd = random.Random('netice-' + tid)
+    qs, texts = [], set()
+
+    def run(limit, tries_cap, rr_until, tries, temps=temps):
+        while len(qs) < limit and tries < tries_cap:
             tries += 1
-            t = temps[len(qs) % len(temps)] if tries < PER_TOPIC * 3 else rnd.choice(temps)
+            t = temps[len(qs) % len(temps)] if tries < rr_until else rnd.choice(temps)
             res = t(rnd)
             if not res:
                 continue
             q, ans, cands, e = res
-            if q in texts or q.strip().lower() in hand:
+            if ans is None or q in texts or q.strip().lower() in hand:
                 continue
             if isinstance(ans, tuple) and ans[0] == '__opts__':
                 o, a = ans[1], ans[2]
@@ -495,10 +493,42 @@ def main():
                 continue
             texts.add(q)
             qs.append({'id': 'q_g_%s_%d' % (tid, len(qs) + 1), 'q': q, 'o': o, 'a': a, 'e': e, 'sabit': True})
-        out[tid] = qs
-        print('%-18s %d' % (tid, len(qs)))
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    json.dump(out, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        return tries
+
+    tries = run(min(200, target), 200 * 200, 200 * 3, 0, first or temps)
+    if target > 200:
+        run(target, target * 200, 0, tries)
+    return qs
+
+
+def main():
+    import sayisal2 as s2
+    plan = {
+        'matematik': dict(TOPICS, **s2.T_MAT),
+        'fizik': s2.T_FIZ,
+        'kimya': s2.T_KIM,
+        'quant': s2.T_QUANT,
+        'sat_math': s2.T_SAT,
+    }
+    plan['matematik']['uslu_koklu'] = TOPICS['uslu_koklu'] + s2.T_USLU
+    import glob
+    every = set()  # uret.py tüm derslerde metin tekrarını reddeder
+    for f in glob.glob(os.path.join(ROOT, 'content', 'kaynak', '*.json')):
+        every |= {q['q'].strip().lower() for t in json.load(open(f, encoding='utf-8'))['topics'] for q in t.get('questions', [])}
+    seen = set()
+    for ders, topics in plan.items():
+        src = json.load(open(os.path.join(ROOT, 'content', 'kaynak', ders + '.json'), encoding='utf-8'))
+        known = {t['id'] for t in src['topics']}
+        out = {}
+        for tid, temps in topics.items():
+            if tid not in known:
+                raise SystemExit('bilinmeyen konu %s/%s' % (ders, tid))
+            out[tid] = _gen(tid, temps, every | seen, PER_TOPIC, TOPICS.get(tid) if ders == 'matematik' else None)
+            seen |= {q['q'].strip().lower() for q in out[tid]}
+            print('%-10s %-26s %d' % (ders, tid, len(out[tid])))
+        path = os.path.join(ROOT, 'content', 'uretilen', ders + '.json')
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        json.dump(out, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 
 if __name__ == '__main__':

@@ -13,7 +13,7 @@ import 'hap_screen.dart';
 import 'lesson_view.dart';
 import 'library_screen.dart';
 import 'mevzuat_screen.dart';
-import 'quiz_screen.dart';
+import 'question_bank_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -194,12 +194,12 @@ class _TopicScreenState extends State<TopicScreen> {
                   ? null
                   : () {
                       p.markTopicRead(topic.id);
-                      Navigator.of(context).push(MaterialPageRoute(
-                        builder: (_) => QuizScreen(title: topic.title, examId: p.activeExam, questions: questions, mode: QuizMode.practice),
-                      ));
+                      // Konu yüzlerce soru içerebilir: soru bankası konuya süzülmüş açılır
+                      // (kaç soru, zorluk, çözmediklerim, süreli/alıştırma seçilir).
+                      QuestionBankScreen.open(context, examId: p.activeExam, topicId: topic.id);
                     },
               icon: const Icon(Icons.quiz_outlined),
-              label: Text(tr('{0} soru çöz', [questions.length])),
+              label: Text(tr('{0} soru çöz', [fmtInt(questions.length)])),
             ),
           ),
         ]),

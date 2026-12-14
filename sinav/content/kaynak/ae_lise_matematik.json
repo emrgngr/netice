@@ -471,6 +471,656 @@
      "a": 1,
      "e": "Çıktı grafikten artan-azalan aralık belirlemeyi istiyor; sürükleme etkinliği bunu doğrudan destekliyor. Türev kuralı uygulatmak ise farklı bir beceriyi (türev hesaplama) ölçer; çıktı ile değerlendirme arasında uyum (hizalama) yoktur. Çıktı gözlenebilir bir davranış içerdiği için ölçülebilirdir.",
      "l": 3
+    },
+    {
+     "q": "Matematik öğretmeni Selin Hanım, 10. sınıfta ikinci dereceden denklemlerin kök formülünü vermeden önce öğrencilere kareye tamamlama yoluyla formülü kendilerinin türetmesini istiyor. Öğretmenin bu tercihi Skemp'in ayrımına göre öncelikle hangi tür anlamayı hedefler?",
+     "o": [
+      "İlişkisel anlamayı; kuralın nereden geldiğini ve neden çalıştığını kavratmayı",
+      "Araçsal anlamayı; formülü hızlı uygulamayı",
+      "Yalnızca işlemsel akıcılığı; hesaplama hızını",
+      "Ezber temelli bilgi geri çağırmayı",
+      "Sembolik okuryazarlıktan bağımsız sezgisel tahmini"
+     ],
+     "a": 0,
+     "e": "Formülün kareye tamamlamadan türetilmesi, kuralın 'neden' çalıştığını gösterir; bu Skemp'in ilişkisel anlamasıdır. Araçsal anlama yalnız kuralın nasıl uygulandığını bilmektir; türetme etkinliği bunun ötesine geçer.",
+     "l": 1
+    },
+    {
+     "q": "Skemp'e göre araçsal anlamanın kısa vadede öğretmen ve öğrenciye cazip gelmesinin nedenlerinden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Yeni durumlara daha kolay uyarlanabilmesi",
+      "Bilgiyi birbirine bağlı bir şema hâlinde örgütlemesi",
+      "Unutulan kuralın yeniden kurulabilmesini sağlaması",
+      "Öğrenmenin kendisini içsel olarak ödüllendirici kılması",
+      "Doğru cevaba daha hızlı ulaşılması ve ödüllerin daha çabuk görülmesi"
+     ],
+     "a": 4,
+     "e": "Skemp araçsal anlamanın anlaşılmasının kolay olduğunu, ödüllerin daha çabuk geldiğini ve doğru cevaba daha hızlı ulaşıldığını belirtir. Uyarlanabilirlik, şema oluşturma ve kuralın yeniden kurulabilmesi ise ilişkisel anlamanın üstünlükleridir.",
+     "l": 2
+    },
+    {
+     "q": "APOS kuramında öğretimi tasarlamadan önce bir kavramın öğrenilmesi için gerekli olası zihinsel yapıların ve mekanizmaların kuramsal olarak betimlenmesine ne ad verilir?",
+     "o": [
+      "Genetik ayrıştırma",
+      "Didaktik sözleşme",
+      "Kavram imajı",
+      "Varsayımsal öğrenme rotası",
+      "Yatay matematikleştirme"
+     ],
+     "a": 0,
+     "e": "Genetik ayrıştırma, öğrencinin bir kavramı kurmak için hangi eylem, süreç, nesne ve şemalardan geçeceğini öngören kuramsal modeldir; ACE döngüsü buna göre planlanır. Varsayımsal öğrenme rotası Simon'a ait benzer ama APOS'a özgü olmayan bir kavramdır.",
+     "l": 1
+    },
+    {
+     "q": "Lise öğretmeni Murat Bey, APOS temelli bir ders planında öğrencileri önce bilgisayar laboratuvarında bileşke fonksiyonu programlayan kısa kodlar yazdırıyor, ardından sınıfta küçük gruplarla bu deneyimleri tartıştırıyor, son olarak ev ödevi veriyor. Bu sıralama ACE döngüsünün hangi bileşenlerine karşılık gelir?",
+     "o": [
+      "Eylem → süreç → nesne",
+      "Keşif → açıklama → genişletme",
+      "Etkinlik → sınıf tartışması → alıştırma",
+      "Bilgilendirme → yönlendirilmiş keşif → bütünleştirme",
+      "Somut → yarı somut → soyut"
+     ],
+     "a": 2,
+     "e": "ACE; Activities (bilgisayar etkinliği), Classroom discussion (sınıf tartışması) ve Exercises (alıştırma) bileşenlerinden oluşur. Eylem-süreç-nesne ise öğretim döngüsü değil, öğrencide oluşması beklenen zihinsel yapılardır.",
+     "l": 1
+    },
+    {
+     "q": "APOS kuramında bir nesnenin, üzerine işlem yapma gereği duyulduğunda yeniden kendisini oluşturan sürece dönüştürülmesine ne ad verilir?",
+     "o": [
+      "İçselleştirme",
+      "Koordinasyon",
+      "Açma (de-encapsulation)",
+      "Tematizasyon",
+      "Tersine çevirme"
+     ],
+     "a": 2,
+     "e": "Kapsüllenmiş bir nesnenin gerektiğinde yeniden sürece açılmasına açma (de-encapsulation) denir. İçselleştirme eylemden sürece, tematizasyon şemadan nesneye geçiş mekanizmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aylin Hanım, 'Fonksiyonu x'ten y'ye bir makine gibi düşünün; her girdi için bir çıktı üretir.' diyerek öğrencilerinin bir girdi kümesinin tamamı üzerinde aynı anda çalışan bir dönüşüm hayal etmelerini sağlıyor. Öğrenciler artık tek tek değer hesaplamadan 'x büyüdükçe 2x + 1 de büyür' diyebiliyor. APOS'a göre öğrencilerin ulaştığı yapı hangisidir?",
+     "o": [
+      "Eylem",
+      "Nesne",
+      "Şema",
+      "Süreç",
+      "Kavram tanımı"
+     ],
+     "a": 3,
+     "e": "Tek tek değer hesaplamadan dönüşümü bütün olarak zihinde canlandırabilmek, eylemin içselleştirilmesiyle oluşan süreç yapısıdır. Nesne düzeyinde ise fonksiyon üzerine işlem yapılabilecek bir bütün (ör. iki fonksiyonun toplamı) olarak görülür.",
+     "l": 2
+    },
+    {
+     "q": "Sfard'ın kuramında kavram oluşumunun üç aşaması doğru sırayla hangisinde verilmiştir?",
+     "o": [
+      "Yoğunlaştırma → içselleştirme → şeyleştirme",
+      "Şeyleştirme → içselleştirme → yoğunlaştırma",
+      "Eylem → süreç → nesne",
+      "İçselleştirme → yoğunlaştırma → şeyleştirme",
+      "Görselleştirme → analiz → çıkarım"
+     ],
+     "a": 3,
+     "e": "Sfard'a göre öğrenci önce süreci tanır (içselleştirme), sonra süreci daha kısa ve bütünlüklü düşünebilir (yoğunlaştırma), en sonunda süreci bir nesne olarak görür (şeyleştirme). Eylem-süreç-nesne APOS'a aittir.",
+     "l": 1
+    },
+    {
+     "q": "Sfard'ın işlemsel (operasyonel) ve yapısal kavrayış ayrımına göre aşağıdaki öğrenci ifadelerinden hangisi yapısal kavrayışa örnektir?",
+     "o": [
+      "\"x yerine 3 koyarsam f(3) çıkar.\"",
+      "\"Önce iç fonksiyonu hesaplar, sonra çıkan sayıyı dıştakine koyarım.\"",
+      "\"Türev için üssü öne alıp bir azaltırım.\"",
+      "\"Tabloya x değerlerini yazıp karşısına sonuçları hesaplarım.\"",
+      "\"f + g, kendi grafiği ve tanım kümesi olan yeni bir fonksiyondur.\""
+     ],
+     "a": 4,
+     "e": "Fonksiyonları toplanabilen, yeni bir fonksiyon oluşturan nesneler olarak görmek yapısal kavrayıştır. Diğer ifadeler adım adım hesaplama süreçlerini anlattığından işlemsel kavrayışa aittir.",
+     "l": 2
+    },
+    {
+     "q": "Tall ve Vinner'in kavramlarına göre, öğrencinin belirli bir bağlamda bir kavramla ilgili zihninde etkinleşen kavram imajı parçasına ne ad verilir?",
+     "o": [
+      "Kişisel kavram tanımı",
+      "Uyarılmış (evoked) kavram imajı",
+      "Formal kavram tanımı",
+      "Potansiyel çatışma faktörü",
+      "Kavram şeması"
+     ],
+     "a": 1,
+     "e": "Kavram imajının tamamı her an etkin değildir; belirli bir durumda harekete geçen kısmına uyarılmış kavram imajı denir. Potansiyel çatışma faktörü, imajın birbirine ya da tanıma ters düşebilecek parçalarıdır.",
+     "l": 3
+    },
+    {
+     "q": "11. sınıf öğrencisi Ece, süreklilik tanımını doğru biçimde ezbere söyleyebiliyor; ancak grafikte 'kalem kaldırılmadan çizilebiliyorsa süreklidir' ölçütüyle karar verip f(x) = 1/x fonksiyonunu tanım kümesinde süreksiz sayıyor. Tall ve Vinner'e göre bu durum en iyi nasıl açıklanır?",
+     "o": [
+      "Ece'nin araçsal anlaması gelişmiş, işlemsel bilgisi eksiktir",
+      "Kavram tanımı ile uyarılan kavram imajı arasında çatışma vardır; Ece karar verirken tanımı değil imajını kullanmaktadır",
+      "Ece Van Hiele'nin analiz düzeyindedir",
+      "Ece kavramı nesne düzeyinde kapsüllemiştir",
+      "Ece'nin hatası dikkatsizlikten kaynaklanan bir işlem hatasıdır"
+     ],
+     "a": 1,
+     "e": "Tanımı bildiği hâlde karar verirken 'kalem kaldırmadan çizme' imajını kullanması, kavram tanımı ile kavram imajı arasındaki çatışmanın tipik örneğidir. 1/x tanım kümesinin her noktasında süreklidir; hata dikkatsizlik değil, sistematik bir imaj sorunudur.",
+     "l": 3
+    },
+    {
+     "q": "Van Hiele kuramına göre aşağıdaki öğrenci davranışlarından hangisi formal çıkarım (dedüksiyon) düzeyinin göstergesidir?",
+     "o": [
+      "Şekli bütün olarak görüp 'kapıya benzediği için dikdörtgen' demesi",
+      "Aksiyom, tanım ve teorem arasındaki ilişkiyi anlayarak bir teoremin ispatını farklı yollarla kurabilmesi",
+      "Eşkenar dörtgenin özelliklerini ölçerek listeleyebilmesi",
+      "Karenin bir dikdörtgen olduğunu tanımlara dayanarak kabul etmesi",
+      "Farklı aksiyom sistemlerini (Öklidyen olmayan geometriler) karşılaştırabilmesi"
+     ],
+     "a": 1,
+     "e": "Formal çıkarım düzeyinde öğrenci ispatın rolünü, aksiyom-tanım-teorem ilişkisini anlar ve ispat kurar. Sınıf kapsaması informal çıkarım düzeyine, farklı aksiyom sistemlerini karşılaştırma ise en ileri düzeye (rigor) aittir.",
+     "l": 2
+    },
+    {
+     "q": "Van Hiele kuramında 'Her düzeyin kendine özgü sembolleri ve ilişki sistemi vardır; farklı düzeydeki iki kişi aynı terimle farklı şeyler kastedebilir.' ifadesi kuramın hangi özelliğini anlatır?",
+     "o": [
+      "Sıralılık",
+      "İlerleme",
+      "Dil özelliği",
+      "İçkinlik-dışsallık",
+      "Uyumsuzluk"
+     ],
+     "a": 2,
+     "e": "Dil özelliği, her düzeyin kendi dili olduğunu ve 'kare' gibi bir terimin farklı düzeylerde farklı anlamlar taşıyabileceğini vurgular. Uyumsuzluk ise öğretimin öğrencinin düzeyinden yüksek bir dille yapılmasının öğrenmeyi engellemesidir.",
+     "l": 1
+    },
+    {
+     "q": "Van Hiele kuramının 'içkinlik-dışsallık' (intrinsic-extrinsic) özelliğine en uygun örnek hangisidir?",
+     "o": [
+      "Öğrencinin düzeyler arasında atlama yapamaması",
+      "Görselleştirme düzeyinde örtük olarak algılanan şekil özelliklerinin analiz düzeyinde açıkça incelenen nesneler hâline gelmesi",
+      "İlerlemenin yaştan çok öğretime bağlı olması",
+      "Düzeyi farklı iki kişinin birbirini anlayamaması",
+      "Öğretimin beş aşamalı olarak düzenlenmesi"
+     ],
+     "a": 1,
+     "e": "Bir düzeyde örtük olan nesneler bir üst düzeyde açık çalışma nesnesine dönüşür; buna içkinlik-dışsallık denir. Atlama yapılamaması sıralılık, iletişim güçlüğü ise dil/uyumsuzluk özellikleriyle ilgilidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burak Bey, dörtgenler konusunda öğrencilere katlama ve ölçme yaptıracağı dikkatle sıralanmış görevler veriyor; öğrenciler bu görevler sayesinde eşkenar dörtgenin köşegenlerinin dik kesiştiğini keşfediyor. Van Hiele öğretim aşamalarından hangisi uygulanmaktadır?",
+     "o": [
+      "Bilgilendirme (sorgulama)",
+      "Açıklama",
+      "Serbest keşif",
+      "Yönlendirilmiş keşif",
+      "Bütünleştirme"
+     ],
+     "a": 3,
+     "e": "Öğretmenin yapılandırdığı, kısa ve belirli sonuçlara götüren görevlerle özelliklerin keşfedilmesi yönlendirilmiş keşiftir. Serbest keşifte görevler çok adımlı ve birden fazla çözüm yoluna açıktır.",
+     "l": 1
+    },
+    {
+     "q": "Van Hiele öğretim aşamalarının son basamağı olan bütünleştirmede öğretmenden beklenen davranış hangisidir?",
+     "o": [
+      "Öğrencilerle konuya ilişkin ön bilgileri yoklayan bir sohbet yapmak",
+      "Kısa, tek sonuçlu katlama etkinlikleri vermek",
+      "Öğrencilerden keşfettikleri özellikleri ilk kez sözel olarak ifade etmelerini istemek",
+      "Düzey belirleme testi uygulamak",
+      "Öğrencilerin öğrendiklerini özetleyip yeni bir ilişkiler ağı hâlinde bir araya getirmelerine yardım etmek"
+     ],
+     "a": 4,
+     "e": "Bütünleştirmede öğrenciler yeni öğrendiklerine genel bakış oluşturur ve bunları bütünleşik bir ağ hâline getirir; öğretmen yeni içerik eklemez, özet ve bağlantı kurmayı destekler. Ön bilgi yoklama bilgilendirme aşamasına aittir.",
+     "l": 2
+    },
+    {
+     "q": "Bir modelleme etkinliğinde öğrenciler 'Okul kantininde teneffüste kuyrukta en fazla ne kadar beklenir?' sorusunu inceliyor. Öğrencilerden Deniz, 'Her öğrencinin aynı sürede alışveriş yaptığını ve herkesin teneffüs başında geldiğini kabul edelim.' diyor. Deniz modelleme döngüsünün hangi aşamasındadır?",
+     "o": [
+      "Matematikleştirme",
+      "Matematiksel çalışma",
+      "Yorumlama",
+      "Doğrulama",
+      "Sadeleştirme/yapılandırma"
+     ],
+     "a": 4,
+     "e": "Gerçek durumu ele alınabilir kılmak için varsayımlar yaparak gerçek model oluşturmak sadeleştirme/yapılandırma aşamasıdır. Bu varsayımları denkleme ya da fonksiyona dönüştürmek ise matematikleştirmedir.",
+     "l": 2
+    },
+    {
+     "q": "Lesh ve arkadaşlarının model oluşturma etkinliği ilkelerinden 'model belgeleme (model inşası) ilkesi' aşağıdakilerden hangisini gerektirir?",
+     "o": [
+      "Durumun öğrencinin yaşantısıyla anlamlı ilişki kurmasını",
+      "Öğrencinin çözümünün yeterliliğini kendisinin yargılayabilmesini",
+      "Öğrencilerin düşünme süreçlerini görünür kılan bir ürün (açıklama, yöntem, araç) ortaya koymasını",
+      "Modelin benzer durumlara aktarılabilmesini",
+      "Etkinliğin olabildiğince basit ve akılda kalıcı olmasını"
+     ],
+     "a": 2,
+     "e": "Model belgeleme ilkesi, öğrencinin yalnız bir sayı vermesini değil, düşünce yollarını açıkça ortaya koyan bir model üretmesini ister. Diğer seçenekler sırasıyla gerçeklik, öz-değerlendirme, genellenebilirlik ve etkili prototip ilkeleridir.",
+     "l": 2
+    },
+    {
+     "q": "Modelleme ile 'uygulama (sözel) problemleri' arasındaki farka ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Modelleme görevlerinde veriler ve varsayımlar çoğu zaman öğrencinin kararına bırakılır ve birden çok kabul edilebilir çözüm olabilir",
+      "Uygulama problemlerinde öğrenci gerçek durumu sadeleştirmek için kendi varsayımlarını kurar",
+      "Modelleme görevlerinde tek bir doğru sayısal cevap vardır",
+      "Modelleme görevleri yalnızca konu işlendikten sonra pekiştirme amacıyla verilir",
+      "Uygulama problemleri modelleme döngüsünün bütün aşamalarını gerektirir"
+     ],
+     "a": 0,
+     "e": "Modelleme açık uçludur; öğrenci hangi bilgilerin önemli olduğuna karar verir, varsayım yapar ve sonucu gerçeğe göre doğrular. Klasik sözel problemlerde ise gerekli veriler verilmiştir ve genellikle tek doğru cevap vardır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hakan Bey öğrencilerine 'Bir dik üçgenin kenarları 3, 4, 5'tir.' bilgisini veriyor ve şöyle diyor: 'Peki kenarlar tam sayı olmasaydı? Üçgen dik olmasaydı? Kenarlar değil de alanlar verilseydi?' Öğretmenin kullandığı problem kurma stratejisi hangisidir?",
+     "o": [
+      "Brown ve Walter'ın 'Ya öyle değilse?' (What-if-not) stratejisi",
+      "Polya'nın 'geriye bakma' adımındaki sonucu kontrol etme",
+      "Schoenfeld'in kontrol bileşeni",
+      "Freudenthal'ın yatay matematikleştirmesi",
+      "Van Hiele'nin serbest keşif aşaması"
+     ],
+     "a": 0,
+     "e": "Verilen problemin özelliklerini listeleyip her birini değiştirerek yeni problemler türetmek Brown ve Walter'ın 'Ya öyle değilse?' stratejisidir. Polya'nın geriye bakma aşaması da genellemeyi içerir, ancak burada özellik değiştirerek sistematik problem kurma vurgulanmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Funda Hanım, öğrencilere yalnızca bir fonksiyon grafiği dağıtıp 'Bu grafikle ilgili, arkadaşlarınızın çözebileceği bir problem yazınız.' diyor. Stoyanova ve Ellerton'ın sınıflamasına göre bu hangi tür problem kurma durumudur?",
+     "o": [
+      "Serbest problem kurma",
+      "Yapılandırılmış problem kurma",
+      "Problem çözme yoluyla öğretim",
+      "Yarı yapılandırılmış problem kurma",
+      "Rutin problem çözme"
+     ],
+     "a": 3,
+     "e": "Öğrenciye bir başlangıç durumu (grafik, resim, tablo) verilip ondan problem kurması istenmesi yarı yapılandırılmış durumdur. Serbest durumda hiçbir sınırlama yoktur; yapılandırılmışta ise belirli bir problem verilip onun değiştirilmesi istenir.",
+     "l": 1
+    },
+    {
+     "q": "10. sınıf öğrencisi Berk, zorlu bir problemle karşılaşınca birkaç dakika uğraşıp 'Matematik problemleri ya beş dakikada çözülür ya da hiç çözülmez.' diyerek problemi bırakıyor. Berk'in bu davranışı Schoenfeld'in problem çözme çerçevesinde hangi bileşenle açıklanır?",
+     "o": [
+      "Kaynaklar",
+      "Sezgisel stratejiler",
+      "Kontrol",
+      "Kavramsal bilgi",
+      "İnanç sistemleri"
+     ],
+     "a": 4,
+     "e": "Öğrencinin matematiğe ve problem çözmeye dair inançları, ne kadar süre uğraşacağını ve hangi yolları deneyeceğini etkiler; Schoenfeld bunu inanç sistemleri bileşeniyle açıklar. Kontrol ise çözüm sırasında yol seçimi ve izleme kararlarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Cem Bey, bir geometri probleminde takılan öğrencilerine 'Daha önce buna benzer bir problem gördünüz mü? Bilinmeyeni aynı olan bir problem düşünebilir misiniz?' diye soruyor. Öğretmen öğrencilerini Polya'nın hangi aşamasında desteklemektedir?",
+     "o": [
+      "Problemi anlama",
+      "Plan yapma",
+      "Planı uygulama",
+      "Geriye bakma",
+      "Genelleme"
+     ],
+     "a": 1,
+     "e": "Benzer ya da ilişkili bir problem aramak, çözüm planı oluşturmak için kullanılan sezgisel stratejidir ve plan yapma aşamasındadır. Anlama aşamasında 'Bilinmeyen ne? Veriler ne?' soruları sorulur.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nazlı Hanım, 'Bir kümenin alt küme sayısı' problemini çözdükten sonra öğrencilerine 'Sonucunuzu 0 ve 1 elemanlı kümeler için sınadınız mı? Aynı sonuca başka bir yoldan, örneğin binom katsayılarının toplamıyla ulaşabilir misiniz?' diye soruyor. Bu sorular Polya'nın hangi aşamasının amacına hizmet eder?",
+     "o": [
+      "Problemi anlama",
+      "Plan yapma",
+      "Planı uygulama",
+      "Problem kurma",
+      "Geriye bakma"
+     ],
+     "a": 4,
+     "e": "Sonucu özel durumlarla sınama ve farklı bir yoldan doğrulama geriye bakma aşamasındadır. Bu aşama aynı zamanda yöntemin başka problemlere aktarılmasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Dinamik geometri yazılımında 'sağlam (robust)' ve 'yumuşak (soft)' inşa ayrımına göre aşağıdakilerden hangisi yumuşak inşaya örnektir?",
+     "o": [
+      "Dik açıyı dikme aracıyla inşa edip sürüklemeye dayanıklı kılması",
+      "Paralelkenarı paralel doğru aracıyla kurması",
+      "Öğrencinin bir noktayı, bir koşulu yalnızca belirli konumlarda sağlayacak biçimde serbest bırakıp, sürükleyerek o koşulun gerçekleştiği anı araması",
+      "Orta noktayı orta nokta aracıyla belirlemesi",
+      "Çemberi merkez ve yarıçapla oluşturup noktayı çember üzerine bağlaması"
+     ],
+     "a": 2,
+     "e": "Yumuşak inşada bir özellik bilerek sürüklemeye dayanıksız bırakılır ve öğrenci sürükleyerek koşulun hangi durumda sağlandığını keşfeder; bu, koşullu ilişkileri incelemek için kullanılır. Araçlarla yapılan ve sürüklemede bozulmayan inşalar sağlam inşadır.",
+     "l": 3
+    },
+    {
+     "q": "TPAB (TPACK) çerçevesinde 'teknolojik alan bilgisi (TAB)' aşağıdakilerden hangisiyle en iyi örneklenir?",
+     "o": [
+      "Öğretmenin öğrencilerin limit kavramındaki yaygın yanılgılarını bilmesi",
+      "Öğretmenin işbirlikli öğrenme gruplarını nasıl kuracağını bilmesi",
+      "Öğretmenin bilgisayar laboratuvarının ağ ayarlarını yapabilmesi",
+      "Bir öğretmenin, GeoGebra'da hangi komutla bir fonksiyonun türev grafiğinin çizdirilebileceğini ve bu temsilin türev kavramını nasıl değiştirdiğini bilmesi",
+      "Öğretmenin sınıf yönetimi için dijital bir puan çizelgesi kullanması"
+     ],
+     "a": 3,
+     "e": "TAB, teknolojinin belirli bir alan içeriğini temsil etme ve dönüştürme biçimlerine ilişkin bilgidir. Yanılgıları bilmek pedagojik alan bilgisi, grup kurmak pedagojik bilgi, ağ ayarı yalnız teknolojik bilgidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kemal Bey, öğrencilerin bir problemde takıldığını görünce soruyu giderek daha basit alt sorulara bölüyor; sonunda öğrencilerin yalnızca '5' sayısını söylemesi gereken bir soru kalıyor ve öğrenciler doğru cevabı verince 'Harika, problemi çözdünüz!' diyor. Brousseau'nun didaktik durumlar kuramına göre bu durum nasıl adlandırılır?",
+     "o": [
+      "Jourdain etkisi",
+      "Devretme (devolution)",
+      "Kurumsallaştırma",
+      "Topaze etkisi",
+      "Metabilişsel kayma"
+     ],
+     "a": 3,
+     "e": "Topaze etkisinde öğretmen, öğrencinin cevabı bulması için soruyu o kadar sadeleştirir ki öğrenmesi beklenen bilgi ortadan kalkar. Jourdain etkisi ise öğrencinin sıradan bir davranışını öğretmenin ileri bir matematiksel bilginin göstergesi olarak yorumlamasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Brousseau'nun kuramında öğretmenin, problemin sorumluluğunu öğrenciye aktararak öğrencinin problemi kendi problemi olarak üstlenmesini sağlamasına ne ad verilir?",
+     "o": [
+      "Kurumsallaştırma",
+      "Devretme (devolution)",
+      "Didaktik sözleşme",
+      "Didaktik dönüşüm",
+      "Şeyleştirme"
+     ],
+     "a": 1,
+     "e": "Devretme, öğrencinin öğretmenin beklentisini tahmin etmeye değil, problemin kendisine yönelmesini sağlayan aktarım sürecidir. Kurumsallaştırma ise öğrencinin ulaştığı bilginin öğretmence resmî, genel geçer bilgi olarak konumlandırılmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "10. sınıf öğrencisi Arda, sözel problemlerde 'Problemde verilen bütün sayılar mutlaka kullanılmalıdır; öğretmen fazladan veri vermez.' düşüncesiyle hareket ediyor. Bu inanç Brousseau'nun hangi kavramıyla açıklanır?",
+     "o": [
+      "Devretme",
+      "Kavram imajı",
+      "Didaktik sözleşme",
+      "Sosyomatematiksel norm",
+      "Didaktik fenomenoloji"
+     ],
+     "a": 2,
+     "e": "Didaktik sözleşme, sınıfta öğretmen ve öğrenci arasında çoğunlukla açıkça söylenmeyen karşılıklı beklentiler bütünüdür; 'verilen her sayı kullanılır' bu örtük beklentilerden biridir. Sosyomatematiksel normlar ise 'neyin farklı ya da şık bir çözüm sayılacağı' gibi matematiğe özgü sınıf normlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Yackel ve Cobb'a göre aşağıdakilerden hangisi genel bir sosyal norm değil, sosyomatematiksel bir normdur?",
+     "o": [
+      "Bir çözümün sınıfta 'matematiksel olarak farklı' ya da 'daha verimli' sayılmasını belirleyen ölçütlerin birlikte oluşturulması",
+      "Öğrencilerin birbirinin fikirlerini dinlemesi",
+      "Söz almak için el kaldırılması",
+      "Öğrencilerin düşüncelerini açıklamasının beklenmesi",
+      "Grup çalışmasında görev paylaşımı yapılması"
+     ],
+     "a": 0,
+     "e": "Sosyomatematiksel normlar matematiğe özgüdür: Neyin farklı, şık, verimli ya da kabul edilebilir bir açıklama sayılacağı gibi. Dinleme, söz alma ve açıklama yapma beklentisi her derste geçerli olabilecek genel sosyal normlardır.",
+     "l": 3
+    },
+    {
+     "q": "Dienes'in matematik öğrenme ilkelerinden 'algısal çeşitlilik (çoklu somutlaştırma)' ilkesine en uygun uygulama hangisidir?",
+     "o": [
+      "Aynı materyalle yapının farklı değişkenlerini değiştirmek",
+      "Öğrenciye önce serbest oyun, sonra kurallı oyun fırsatı vermek",
+      "Aynı matematiksel yapıyı (ör. ondalık taban) taban blokları, para ve abaküs gibi farklı materyallerle sunmak",
+      "Kavramı tanımıyla başlatıp örneklere geçmek",
+      "Kavramı yalnızca sembolik gösterimle vermek"
+     ],
+     "a": 2,
+     "e": "Algısal çeşitlilik ilkesi, öğrencinin yapının özünü soyutlayabilmesi için aynı kavramın farklı fiziksel temsillerle karşılaşmasını önerir. Aynı yapıda değişkenleri değiştirmek ise matematiksel değişkenlik ilkesidir.",
+     "l": 1
+    },
+    {
+     "q": "Dienes'in 'matematiksel değişkenlik' ilkesine göre paralelkenar kavramının öğretiminde aşağıdakilerden hangisi yapılmalıdır?",
+     "o": [
+      "Paralelkenar yalnızca tek ve standart bir konumda çizilmelidir",
+      "Paralelkenar önce kâğıt, sonra çubuk, sonra bilgisayarla aynı biçimde gösterilmelidir",
+      "Paralelkenarın tanımı ezberletildikten sonra örneğe geçilmelidir",
+      "Yalnızca dikdörtgen biçimindeki paralelkenarlar kullanılmalıdır",
+      "Kenar uzunlukları, açı ölçüleri ve konumu değişen fakat karşılıklı kenarları paralel kalan çok sayıda paralelkenar gösterilmelidir"
+     ],
+     "a": 4,
+     "e": "Matematiksel değişkenlik ilkesi, kavramla ilgisiz değişkenlerin (açı, uzunluk, konum) değiştirilip temel özelliğin (paralellik) sabit tutulmasını ister; böylece öğrenci asıl özelliği ayırt eder. Tek standart şekil dar bir kavram imajı oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Stein ve arkadaşlarının matematiksel görevlerin bilişsel istem düzeyleri sınıflamasında en yüksek düzey hangisidir?",
+     "o": [
+      "Ezberleme",
+      "Matematik yapma (doing mathematics)",
+      "Bağlantısız işlemler",
+      "Bağlantılı işlemler",
+      "Rutin alıştırma"
+     ],
+     "a": 1,
+     "e": "Sınıflama düşükten yükseğe: ezberleme, bağlantısız işlemler, bağlantılı işlemler, matematik yapma. Matematik yapma görevleri algoritmik olmayan, karmaşık düşünme ve keşif gerektiren görevlerdir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Zeynep Hanım, öğrencilere 'Bir dikdörtgenin çevresi 40 cm ise alanı en çok kaç olabilir? Farklı dikdörtgenler çizip tablo yapın, bir örüntü bulun ve nedenini açıklayın.' görevini veriyor. Ancak öğrenciler zorlanınca tahtaya 'A = x(20 − x), tepe noktası x = 10' yazıp hesaplatıyor. Stein'ın çerçevesine göre bu süreçte ne olmuştur?",
+     "o": [
+      "Görev ezberleme düzeyinden matematik yapma düzeyine yükselmiştir",
+      "Görevin bilişsel istem düzeyi hiç değişmemiştir",
+      "Öğretmen görevi devretme yoluyla öğrenciye aktarmıştır",
+      "Yüksek bilişsel istemli görev, uygulama sırasında bağlantısız işlem düzeyine indirgenmiştir",
+      "Öğretmen bütünleştirme aşamasını uygulamıştır"
+     ],
+     "a": 3,
+     "e": "Stein'ın çalışmaları, yüksek düzeyli görevlerin sınıf uygulamasında öğretmenin işlemi hazır vermesi gibi nedenlerle sık sık düşürüldüğünü göstermiştir. Burada keşif ve açıklama ortadan kalkmış, görev hazır kuralın uygulanmasına dönüşmüştür.",
+     "l": 3
+    },
+    {
+     "q": "Duval'ın temsil kuramında aynı temsil sistemi içinde yapılan dönüşüm (işlem, treatment) ile farklı temsil sistemleri arasında yapılan dönüşüm (çevirme, conversion) ayrılır. Aşağıdakilerden hangisi çevirmeye örnektir?",
+     "o": [
+      "y = 2x − 3 denkleminden doğrunun grafiğini çizmek",
+      "2x − 3 = 7 denkleminde 3'ü karşıya atmak",
+      "(x + 1)² ifadesini x² + 2x + 1 biçiminde açmak",
+      "3/6 kesrini 1/2 olarak sadeleştirmek",
+      "Bir tablodaki değerleri büyükten küçüğe sıralamak"
+     ],
+     "a": 0,
+     "e": "Cebirsel temsilden grafik temsile geçmek farklı temsil sistemleri arasında çevirmedir. Diğer seçeneklerdeki işlemler aynı temsil sistemi içinde kalır; bunlar işlem (treatment) türündendir. Duval'a göre kavramsal anlama için çevirme özellikle önemlidir.",
+     "l": 3
+    },
+    {
+     "q": "12. sınıf öğrencisi İrem, belirli integral ile alan problemlerinde takılınca öğretmeninin önerisiyle dikdörtgenlerle alan yaklaşık hesaplama etkinliğine geri dönüyor; bu etkinlikte anlamasını genişletip yeniden integral problemlerine ilerliyor. Pirie ve Kieren'in modelinde İrem'in yaşadığı süreç nasıl adlandırılır?",
+     "o": [
+      "Kapsülleme",
+      "Şeyleştirme",
+      "Açma",
+      "Tematizasyon",
+      "Katlanarak geri dönme (folding back)"
+     ],
+     "a": 4,
+     "e": "Pirie-Kieren modelinde anlama iç içe halkalarla gösterilir; geri dönme gerilemek değil, iç halkaya dönüp anlamayı yeniden yapılandırmaktır. Kapsülleme, açma ve tematizasyon APOS mekanizmalarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Ozan Bey, logaritma konusunda zorlanan Elif'e doğrudan çözümü vermek yerine 'Hangi sayının kuvvetini arıyoruz? 2'nin kaçıncı kuvveti 32 eder?' gibi ipuçlarıyla destek oluyor; Elif ilerledikçe ipuçlarını azaltıyor. Bu yaklaşım hangi kavramla en iyi açıklanır?",
+     "o": [
+      "Yakınsak gelişim alanında iskele kurma",
+      "Araçsal anlama",
+      "Topaze etkisi",
+      "Didaktik sözleşmenin bozulması",
+      "Uyarılmış kavram imajı"
+     ],
+     "a": 0,
+     "e": "Vygotsky'nin yakınsak gelişim alanı, öğrencinin yardımla yapabildiği ile tek başına yapabildiği arasındaki alandır; azaltılarak çekilen destek iskele kurmadır. Topaze etkisinde ise öğretmen soruyu öğrencinin bilgisi gereksizleşecek kadar basitleştirir; burada öğrenci düşünmeye devam etmektedir.",
+     "l": 1
+    },
+    {
+     "q": "Ball ve arkadaşlarının 'öğretim için matematik bilgisi' modelinde, bir öğretmenin öğrencinin standart dışı bir çarpma yönteminin her durumda işe yarayıp yaramayacağını matematiksel olarak çözümleyebilmesi hangi bilgi türüdür?",
+     "o": [
+      "Ortak alan bilgisi",
+      "Uzmanlaşmış alan bilgisi",
+      "Alan ve öğrenci bilgisi",
+      "Alan ve öğretim bilgisi",
+      "Program bilgisi"
+     ],
+     "a": 1,
+     "e": "Uzmanlaşmış alan bilgisi, matematiği bilmenin ötesinde öğretmenliğe özgü matematiksel çözümlemeyi (standart dışı yöntemleri değerlendirme, gerekçe sunma) içerir. Ortak alan bilgisi her eğitimli yetişkinin sahip olabileceği bilgidir; alan ve öğrenci bilgisi ise öğrencilerin tipik düşünme ve hatalarını bilmektir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gül Hanım, türev ünitesine başlamadan önce öğrencilerin hangi hatalı fikirlerle geleceğini, hangi örneklerin ilgi çekeceğini ve hangi görevlerin zorlanmaya yol açacağını öngörerek dersini planlıyor. Ball ve arkadaşlarının modelinde 'öğrencilerin hangi hataları yapacağını öngörme' hangi bilgi bileşenine aittir?",
+     "o": [
+      "Ortak alan bilgisi",
+      "Uzmanlaşmış alan bilgisi",
+      "Alan ve öğrenci bilgisi",
+      "Ufuk bilgisi",
+      "Genel pedagojik bilgi"
+     ],
+     "a": 2,
+     "e": "Öğrencilerin belirli bir içerikle ilgili tipik düşünme biçimlerini, yanılgılarını ve ilgilerini öngörmek alan ve öğrenci bilgisidir. Ufuk bilgisi ise konunun program boyunca ileride hangi kavramlara bağlanacağını bilmektir.",
+     "l": 2
+    },
+    {
+     "q": "Freudenthal'ın 'yönlendirilmiş yeniden keşif' (guided reinvention) ilkesine en uygun öğretmen davranışı hangisidir?",
+     "o": [
+      "Öğrencilerin matematiği, uygun bağlamlar ve öğretmen rehberliğiyle tarihsel gelişimine benzer bir yoldan kendilerinin yeniden oluşturmasına fırsat vermek",
+      "Hazır formülleri verip bol alıştırma yaptırmak",
+      "Öğrencileri hiçbir rehberlik olmadan tamamen serbest bırakmak",
+      "Matematiği önce aksiyomatik yapısıyla sunmak",
+      "Konuyu yalnızca gerçek yaşam uygulamalarıyla sınırlandırmak"
+     ],
+     "a": 0,
+     "e": "Yönlendirilmiş yeniden keşifte öğrenci matematiği kendisi yeniden kurar ama bu süreç öğretmence tasarlanmış bağlamlar ve rehberlikle yönlendirilir. Rehberliksiz tamamen serbest keşif bu ilkenin 'yönlendirilmiş' boyutunu dışarıda bırakır.",
+     "l": 2
+    },
+    {
+     "q": "Gerçekçi Matematik Eğitimi'nde 'gerçekçi' (realistic) kavramı ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yalnızca günlük hayattan alınmış gerçek veriler kullanılmalıdır",
+      "Bağlamın öğrencinin zihninde canlandırabileceği, onun için anlamlı olması yeterlidir; bağlam bir masal ya da matematiğin kendisi de olabilir",
+      "Bağlamlar ancak konu işlendikten sonra uygulama olarak verilir",
+      "Soyut matematiksel bağlamlar gerçekçi sayılmaz",
+      "Gerçekçi bağlamlar yalnızca ilkokul düzeyinde kullanılır"
+     ],
+     "a": 1,
+     "e": "Hollandaca 'zich realiseren' (zihinde canlandırmak) kökünden gelen bu terim, bağlamın öğrenci için canlandırılabilir ve anlamlı olmasını ifade eder. Yani bağlam gerçek hayattan olmak zorunda değildir; ayrıca bağlamlar öğrenmenin başlangıç noktasıdır, sonradan uygulama değildir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Serkan Bey, 'Bir göl kenarındaki iki ağaç arasındaki uzaklığı göle girmeden nasıl bulabiliriz?' sorusuyla başlayıp öğrencilerden önce kendi yöntemlerini (adım sayma, çizim) geliştirmelerini, sonra bu yöntemlerden benzer üçgenlere ve trigonometrik oranlara ulaşmalarını istiyor. Öğrencilerin kendi çizimlerinden ölçekli şekle, oradan genel orana geçişi Gerçekçi Matematik Eğitimi'nin hangi kavramına örnektir?",
+     "o": [
+      "Didaktik sözleşme",
+      "Araçsal anlama",
+      "Kapsülleme",
+      "Durum modelinden genel modele geçiş (model-of'tan model-for'a)",
+      "Topaze etkisi"
+     ],
+     "a": 3,
+     "e": "GME'de öğrencinin önce belirli bir durumun modeli olarak oluşturduğu temsil (model of), zamanla başka durumlarda da kullanılabilen matematiksel akıl yürütme aracına (model for) dönüşür. Bu, yatay matematikleştirmeden dikey matematikleştirmeye geçişi de destekler.",
+     "l": 3
+    },
+    {
+     "q": "Simon'ın 'varsayımsal öğrenme rotası' (hypothetical learning trajectory) kavramının bileşenleri aşağıdakilerin hangisinde doğru verilmiştir?",
+     "o": [
+      "Eylem, süreç, nesne ve şema",
+      "Etkinlik, sınıf tartışması ve alıştırma",
+      "Öğrenme amacı, öğrenme etkinlikleri ve öğrencilerin öğrenmesinin nasıl ilerleyeceğine dair varsayım",
+      "Anlama, plan yapma, uygulama ve geriye bakma",
+      "Bilgilendirme, keşif, açıklama ve bütünleştirme"
+     ],
+     "a": 2,
+     "e": "Simon'a göre öğretmen öğrenme amacını belirler, etkinlikleri seçer ve öğrencilerin düşüncesinin bu etkinliklerle nasıl gelişeceğini varsayar; sınıfta gözlediklerine göre rotayı günceller. Diğer seçenekler sırasıyla APOS, ACE, Polya ve Van Hiele'ye aittir.",
+     "l": 1
+    },
+    {
+     "q": "Lakatos'un 'Kanıtlar ve Çürütmeler' adlı eserinden esinlenen sınıf uygulamalarına ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "İspat bir kez yazıldıktan sonra karşı örnek aramak gereksizdir",
+      "Karşı örnek bulunan sanı hemen ve tamamen terk edilmelidir",
+      "Tanımlar ispat sürecinden önce kesin olarak verilmeli ve değiştirilmemelidir",
+      "Matematiksel bilgi deneysel gözlemle kesin olarak kanıtlanır",
+      "Bir sanıya getirilen karşı örnekler, sanının ya da tanımların gözden geçirilmesine ve ispatın iyileştirilmesine yol açan verimli araçlardır"
+     ],
+     "a": 4,
+     "e": "Lakatos matematiksel bilginin sanı, karşı örnek, tanımın ya da sanının düzeltilmesi döngüsüyle geliştiğini gösterir; karşı örnekler sanıyı rafine etmek için kullanılır. Sanıyı hemen terk etmek ya da tanımları dondurmak bu yaklaşımla bağdaşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Melis Hanım öğrencilerine '1, 1 + 3, 1 + 3 + 5, ... toplamlarını hesaplayın; ne fark ediyorsunuz? Bunu her n için nasıl gösterebilirsiniz?' diye soruyor. Öğrenciler önce birkaç özel durumu hesaplıyor, ardından 'ilk n tek sayının toplamı n²'dir' diye sanıda bulunuyor ve bunu kare noktalı diyagramla gerekçelendiriyor. Mason'un matematiksel düşünme süreçlerine göre öğrencilerin izlediği yol hangisidir?",
+     "o": [
+      "Genelleme → özelleştirme → ezberleme → uygulama",
+      "Kapsülleme → açma → tematizasyon → şema",
+      "Görselleştirme → analiz → informal çıkarım → rigor",
+      "Özelleştirme → genelleme → sanıda bulunma → gerekçelendirme",
+      "Anlama → doğrulama → matematikleştirme → yorumlama"
+     ],
+     "a": 3,
+     "e": "Mason'a göre matematiksel düşünme özel durumları incelemek (özelleştirme), örüntüyü genel ifade etmek (genelleme), sanı oluşturmak ve onu gerekçelendirmek döngüleriyle ilerler. Örnekteki öğrenciler tam olarak bu sırayı izlemiştir; nokta diyagramı gerekçelendirme işlevi görür.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Tolga Bey, öğrencilerinin Van Hiele görselleştirme düzeyinde olduğunu bilmesine rağmen dörtgenler ünitesine 'Tanım: Karşılıklı kenarları paralel olan dörtgene paralelkenar denir. Teorem: Paralelkenarda köşegenler birbirini ortalar. İspat: ...' biçiminde başlıyor. Öğrenciler ispatları ezberliyor ama anlamlandıramıyor. Bu durum Van Hiele kuramına göre en iyi nasıl açıklanır?",
+     "o": [
+      "Öğretimin dili öğrencilerin düşünme düzeyinin çok üstündedir; düzey uyumsuzluğu öğrenmeyi engellemiştir",
+      "Öğrenciler düzeyleri atlayarak doğrudan formal çıkarım düzeyine geçmiştir",
+      "Öğrencilerin yaşı formal çıkarım için yeterli olmadığından gelişim kendiliğinden gerçekleşecektir",
+      "Öğretmen bütünleştirme aşamasını erken uygulamıştır",
+      "Öğrenciler kavramı kapsüllemiş ancak açamamıştır"
+     ],
+     "a": 0,
+     "e": "Van Hiele'ye göre öğretmen ile öğrenci farklı düzeylerde konuştuğunda (uyumsuzluk) gerçek öğrenme olmaz; öğrenci yalnız ezberler. Düzeyler atlanamaz ve ilerleme yaştan çok öğretime bağlıdır; bu nedenle önce analiz ve informal çıkarım düzeyine uygun etkinlikler gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ahmet Bey öğrencilerine aşağıdaki iki görevden birini vermeyi düşünüyor:\nGörev 1: 'f(x) = x² − 6x + 5 fonksiyonunun tepe noktasını bulunuz.'\nGörev 2: 'Tepe noktası (3, −4) olan ve x eksenini iki noktada kesen üç farklı parabol yazınız; bu parabollerde ortak olan ve değişen nedir?'\nGörevlerle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Görev 1 birden çok doğru cevaba izin verdiği için açık uçludur",
+      "Görev 2 yalnızca ezbere dayalı bir hatırlama görevidir",
+      "Görev 2 açık uçludur ve parametrelerin parabol üzerindeki etkisini ilişkilendirmeyi gerektirdiğinden daha yüksek bilişsel istem taşır",
+      "İki görevin bilişsel istem düzeyi aynıdır",
+      "Görev 1, Görev 2'den daha çok kavramsal bilgi gerektirir"
+     ],
+     "a": 2,
+     "e": "Görev 2'de birçok doğru cevap vardır ve öğrenci a katsayısının değişmesinin tepe noktasını korurken parabolün açıklığını nasıl değiştirdiğini düşünmek zorundadır; bu yüksek bilişsel istemdir. Görev 1 tek doğru cevaplı, standart bir işlem görevidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Pınar Hanım, öğrencilerinin hesap makinesi ve GeoGebra'yı başlangıçta yalnızca sonuç bulmak için kullandığını, zamanla ise aracı kendi stratejilerine göre şekillendirip matematiksel düşünmenin bir parçası hâline getirdiklerini gözlemliyor. Bir yapay nesnenin (artifact) kullanıcı için anlamlı bir araca (instrument) dönüşmesi sürecine ne ad verilir?",
+     "o": [
+      "Araçsal oluşum (instrumental genesis)",
+      "Didaktik dönüşüm",
+      "Şeyleştirme",
+      "Genetik ayrıştırma",
+      "Yatay matematikleştirme"
+     ],
+     "a": 0,
+     "e": "Rabardel ve Artigue'in kullandığı araçsal oluşum kavramı, bir yapay nesnenin kullanım şemaları geliştirilerek kullanıcı için araca dönüşmesidir. Didaktik dönüşüm ise bilimsel bilginin öğretilecek bilgiye dönüştürülmesidir (Chevallard).",
+     "l": 3
+    },
+    {
+     "q": "Bir lisede matematik öğretmenleri ortak bir ders planı hazırlıyor, öğretmenlerden biri dersi uygularken diğerleri öğrencilerin düşünmesini gözlemliyor; ardından birlikte değerlendirip planı düzelterek başka bir sınıfta yeniden uyguluyorlar. Bu mesleki gelişim modeli hangisidir?",
+     "o": [
+      "Mikro öğretim",
+      "Mentörlük",
+      "Klinik görüşme",
+      "Akran değerlendirmesi",
+      "Ders imecesi (lesson study)"
+     ],
+     "a": 4,
+     "e": "Ders imecesi, öğretmenlerin ortak plan hazırlama, gözlemli uygulama, birlikte değerlendirme ve yeniden uygulama döngüsüyle öğretimi geliştirdiği işbirlikçi modeldir. Klinik görüşme ise tek bir öğrencinin düşünmesini derinlemesine inceleme yöntemidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Emre Bey'in 11. sınıf programındaki 'Türevin geometrik anlamını açıklar.' öğrenme çıktısı için hazırladığı değerlendirme maddeleri aşağıdadır. Hangisi bu çıktıyla en iyi hizalanmıştır?",
+     "o": [
+      "'f(x) = 3x⁴ − 2x fonksiyonunun türevini alınız.'",
+      "'Grafiği verilen fonksiyonun x = 2'deki türevinin işaretini ve bunun grafikteki teğetle ilişkisini açıklayınız.'",
+      "'Türev alma kurallarını listeleyiniz.'",
+      "'lim(x→0) sin x / x limitini hesaplayınız.'",
+      "'f(x) = x² için f(3) değerini bulunuz.'"
+     ],
+     "a": 1,
+     "e": "Çıktı türevin geometrik anlamını (teğetin eğimi) açıklamayı istediği için değerlendirme de teğet ile türev arasındaki ilişkiyi açıklatmalıdır. Türev alma ya da kural listeleme işlemsel bilgiyi ölçer ve çıktının bilişsel davranışıyla örtüşmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Derya Hanım, 'Hangi dörtgenlerin köşegenleri birbirine diktir?' sorusuyla GeoGebra'da öğrencilere farklı dörtgenler inşa ettiriyor. Öğrenci Kaan, köşegenleri gözle dik görünecek biçimde ayarladığı bir dörtgeni 'deltoid' olarak sunuyor; öğretmen 'Köşelerden birini sürükle.' diyor ve diklik bozuluyor. Öğretmenin bu yönergesinin amacı nedir?",
+     "o": [
+      "Şeklin özelliklere dayalı inşa mı yoksa yalnızca görünüşe dayalı çizim mi olduğunu sürükleme testiyle sorgulatmak",
+      "Öğrencinin teknolojik becerisini puanlamak",
+      "Kaan'ın Van Hiele formal çıkarım düzeyinde olduğunu göstermek",
+      "Şeklin alanını hesaplamak",
+      "Dinamik yazılımın hatalı çalıştığını göstermek"
+     ],
+     "a": 0,
+     "e": "Sürükleme testinde bozulan şekil, özellikleri garanti eden bir inşa değil, görünüşe dayalı bir çizimdir. Öğretmen bu testle Kaan'ı köşegenlerin dikliğini araçlarla (dikme, simetri) güvenceye almaya yönlendirmektedir.",
+     "l": 1
     }
    ]
   },
@@ -942,6 +1592,656 @@
      "a": 2,
      "e": "II doğru bir teoremdir: türevlilik sürekliliği gerektirir. I yanılgıdır; f(x) = |x| x = 0'da süreklidir ama türevli değildir (köşe noktası). III de yanılgıdır; limitin var olması için fonksiyonun o noktada tanımlı olması ve limitin fonksiyon değerine eşit olması gerekmez; örneğin kaldırılabilir süreksizlikte limit vardır ama süreklilik yoktur.",
      "l": 3
+    },
+    {
+     "q": "11. sınıf öğrencisi Mert, log(x + 3) = log x + log 3 yazarak denklemi çözmeye çalışıyor. Mert'in hatasının en olası kaynağı nedir?",
+     "o": [
+      "Logaritmanın tanım kümesini bilmemesi",
+      "Üslü sayılarla işlem yapmada dikkatsizlik",
+      "Değişkeni nesne etiketi olarak görmesi",
+      "Dağılma özelliğini işlem yapısına bakmadan her fonksiyona uygulayan doğrusallık (aşırı genelleme) yanılgısı",
+      "Kumarbaz yanılgısı"
+     ],
+     "a": 3,
+     "e": "log(a + b) = log a + log b yazmak, a(b + c) = ab + ac biçimindeki dağılma kalıbının işlem yapısına bakılmadan logaritmaya taşınmasıdır; bu tipik doğrusallık yanılgısıdır. Karşı örnek olarak log(1 + 1) = log 2 iken log 1 + log 1 = 0 olduğu gösterilebilir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Selin, −3² ifadesinin değerini 9 olarak buluyor; (−3)² ile −3² arasında fark görmüyor. Öğretmenin bu yanılgıyı gidermek için öncelikle yapması gereken nedir?",
+     "o": [
+      "Selin'e her iki ifadenin de 9 olduğunu söylemek",
+      "Üs işleminin yalnızca hemen solundaki tabana etki ettiğini, −3²'nin −(3²) = −9 anlamına geldiğini işlem önceliği ve parantezin işleviyle tartışmak",
+      "Hesap makinesinde sonucu bulmasını ve ezberlemesini istemek",
+      "Üslü sayılar konusunu bütünüyle yeniden anlatmak",
+      "Negatif sayıların karesinin hep negatif olduğunu vurgulamak"
+     ],
+     "a": 1,
+     "e": "−3² ifadesinde üs yalnız 3'e uygulanır ve sonuç −9'dur; (−3)² ise 9'dur. Yanılgı sembolik gösterimin yapısının ve işlem önceliğinin anlaşılmamasından doğar; negatif sayının karesinin negatif olduğunu söylemek yeni bir yanılgı üretir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci 2³ · 2⁴ = 4⁷ yazıyor. Bu hatayı ortaya çıkarmak için öğretmenin yapacağı en etkili etkinlik hangisidir?",
+     "o": [
+      "Üslü sayıların çarpım kuralını beş kez yazdırmak",
+      "Benzer on soru daha çözdürmek",
+      "Öğrencinin cevabını kırmızı kalemle düzeltip geçmek",
+      "Kuralı şarkı hâline getirip ezberletmek",
+      "Her iki tarafı açık çarpım olarak yazdırıp (2·2·2)·(2·2·2·2) ile 4⁷'nin değerlerini karşılaştırtmak"
+     ],
+     "a": 4,
+     "e": "Üslü ifadeyi tekrarlı çarpım anlamına geri götürmek, sonucun 2⁷ = 128 olduğunu, 4⁷'nin ise çok daha büyük olduğunu gösterir ve bilişsel çatışma yaratır. Kuralı yazdırmak ya da tekrar ettirmek yanılgının anlamsal kaynağına dokunmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kerem, (x + 3)/(x + 5) kesrini '3/5'e sadeleştiriyor. Bu hatanın en olası kavramsal kaynağı hangisidir?",
+     "o": [
+      "Kesirleri genişletme kuralını bilmemesi",
+      "Tanım kümesini dikkate almaması",
+      "Paydayı eşitlemeyi unutması",
+      "Çarpan ile terim ayrımını yapamaması; yalnız ortak çarpanların sadeleşebileceğini kavramamış olması",
+      "Negatif sayılarla işlem hatası yapması"
+     ],
+     "a": 3,
+     "e": "Sadeleştirme pay ve paydanın ortak çarpanına bölme işlemidir; x burada çarpan değil toplanan bir terimdir. x = 1 için (1 + 3)/(1 + 5) = 4/6 = 2/3 olduğu, 3/5 olmadığı gösterilerek çatışma yaratılabilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrencinin aşağıdaki çözümünü inceleyiniz:\n'3 + 5 = 8 · 2 = 16 − 4 = 12'\nÖğrencinin hesapladığı ara sonuçlar doğru olduğu hâlde yazımdaki temel kavramsal sorun nedir?",
+     "o": [
+      "Eşittir işaretini iki tarafın eşitliğini bildiren ilişki olarak değil, 'sonucu yaz' komutu olarak kullanması",
+      "İşlem önceliğine uymaması",
+      "Çarpma işlemini yanlış yapması",
+      "Doğal sayılarla çıkarmayı yanlış yapması",
+      "Değişken kavramını bilmemesi"
+     ],
+     "a": 0,
+     "e": "Zincirleme yazımda 3 + 5 = 16 gibi yanlış eşitlikler ortaya çıkar; öğrenci '=' işaretini işlemsel bir 'cevap ver' sinyali olarak görmektedir. Bu yanılgı cebirde denklem çözerken eşitliğin iki tarafına aynı işlemi uygulamayı zorlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Doruk, |x| = 5 denkleminde 'mutlak değer negatif işareti siler' diye düşünüp |−x| = x olduğunu ve '−x her zaman negatiftir' sonucunu çıkarıyor. Öğretmenin göstereceği en uygun karşı örnek hangisidir?",
+     "o": [
+      "x = 4 için |−4| = 4 olduğunu göstermek",
+      "|0| = 0 olduğunu göstermek",
+      "Mutlak değerin tanımını yeniden yazdırmak",
+      "|x| ≥ 0 olduğunu hatırlatmak",
+      "x = −4 alındığında −x = 4 olduğunu ve |−x| = 4 = −x eşitliğinin sağlandığını göstermek"
+     ],
+     "a": 4,
+     "e": "x = −4 seçildiğinde −x pozitif olur; bu hem '−x her zaman negatiftir' yanılgısını hem de |−x| = x'in her zaman doğru olmadığını gösterir (|−x| = |x|). x = 4 örneği öğrencinin düşüncesini desteklediğinden çatışma yaratmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hülya Hanım, f(x) = x + 1 ve g(x) = 2x için öğrencilerin çoğunun (f ∘ g)(x) = (g ∘ f)(x) olduğunu düşündüğünü fark ediyor. Bu yanılgıyı gidermeye en uygun etkinlik hangisidir?",
+     "o": [
+      "Öğrencilere her iki bileşkeyi x = 3 için hesaplatıp f(g(3)) = 7 ve g(f(3)) = 8 sonuçlarını karşılaştırmak",
+      "Bileşkenin değişmeli olmadığını bir kural olarak tahtaya yazmak",
+      "Yalnızca f(x) = x + 1 ve g(x) = x + 2 gibi örnekler çözdürmek",
+      "Bileşkeyi çarpım olarak tanıtmak",
+      "Öğrencilere bileşke sorularını ezberletmek"
+     ],
+     "a": 0,
+     "e": "f(g(3)) = f(6) = 7, g(f(3)) = g(4) = 8 olduğundan sonuçlar farklıdır; sayısal sınama yanılgıyla çatışan somut kanıt sunar. f(x) = x + 1 ve g(x) = x + 2 gibi öteleme fonksiyonları bileşkede değişmeli olduğundan yanılgıyı pekiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Aslı, araba yolculuğunu gösteren hız-zaman grafiğindeki inişli çıkışlı eğriyi 'arabanın önce tepeye tırmanıp sonra yokuş aşağı indiği' biçiminde yorumluyor. Bu yanılgı alan yazında nasıl adlandırılır?",
+     "o": [
+      "Kumarbaz yanılgısı",
+      "Grafiği durumun resmi olarak görme (grafik-resim karışıklığı)",
+      "Temsilcilik yanılgısı",
+      "Örneklerle ispat şeması",
+      "Eşit olasılık yanılgısı"
+     ],
+     "a": 1,
+     "e": "Öğrencinin grafiği soyut bir ilişki temsili değil, olayın fotoğrafı gibi okuması grafik-resim karışıklığıdır. Eğri hızın zamanla değişimini gösterir; yükselen kısım hızlanmayı, yolun yokuş olmasını değil.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki öğrenci ifadelerinden hangisi bir dizinin limitine ilişkin bir kavram yanılgısı değildir?",
+     "o": [
+      "\"Bir dizinin terimleri limite asla eşit olamaz, yalnızca yaklaşır.\"",
+      "\"Terimleri sürekli artan her dizinin limiti sonsuzdur.\"",
+      "\"Sabit dizinin limiti, dizinin terimlerine eşittir.\"",
+      "\"Limit, dizinin hiçbir zaman aşamayacağı bir sınırdır; terimler limiti geçemez.\"",
+      "\"Terimleri birbirine yaklaşmıyorsa dizi yakınsamaz; yaklaşıyorsa mutlaka yakınsar.\""
+     ],
+     "a": 2,
+     "e": "Sabit dizinin (ör. aₙ = 5) limiti 5'tir ve terimler limite eşittir; bu doğru bir ifadedir ve 'limite asla ulaşılamaz' yanılgısına karşı örnek olarak kullanılır. Artan diziler sınırlıysa yakınsar (ör. 1 − 1/n), (−1)ⁿ/n gibi diziler limiti iki yandan aşar.",
+     "l": 3
+    },
+    {
+     "q": "12. sınıf öğrencisi Barış, '∞ − ∞ = 0 ve ∞/∞ = 1 olur, çünkü aynı sayıyı çıkarıp böldük.' diyor. Barış'ın düşüncesinin temelindeki yanılgı nedir?",
+     "o": [
+      "Limit kurallarını ezberlemiş olması",
+      "Bölme işleminin tanımını bilmemesi",
+      "Sürekliliği türevlilikle eş tutması",
+      "Fonksiyonu yalnızca formül olarak görmesi",
+      "Sonsuzu gerçek sayılar gibi işlem yapılabilen belirli bir sayı olarak görmesi"
+     ],
+     "a": 4,
+     "e": "Sonsuz bir sayı değil, sınırsız büyüme sürecini anlatır; ∞ − ∞ ve ∞/∞ belirsizlik durumlarıdır. Örneğin lim (x² − x) ile lim (x + 1 − x) farklı sonuçlar verir; bu örnekler yanılgıyla çatışma yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Nisan, h(x) = x² · sin x fonksiyonunun türevini h′(x) = 2x · cos x olarak buluyor. Öğretmenin bu yanılgıyı fark ettirmek için kullanabileceği en uygun yol hangisidir?",
+     "o": [
+      "Çarpımın türev kuralını üç kez yazdırmak",
+      "Nisan'a sin x'in türevini tekrar ettirmek",
+      "Zincir kuralını anlatmak",
+      "Basit bir örnekte, f(x) = x ve g(x) = x için (x · x)′ = 2x iken f′ · g′ = 1 olduğunu karşılaştırtmak",
+      "Doğru cevabı tahtaya yazıp geçmek"
+     ],
+     "a": 3,
+     "e": "Nisan çarpımın türevini türevlerin çarpımı sanmaktadır (doğrusallık yanılgısı). x² = x · x için doğru türev 2x, türevlerin çarpımı ise 1 · 1 = 1 olduğundan çelişki açıkça görülür; böylece çarpım kuralına anlamlı bir ihtiyaç doğar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kadir Bey, 'f(x) = x fonksiyonunun [−2, 2] aralığındaki belirli integrali kaçtır?' sorusuna öğrencilerinin çoğunun '4' cevabını verdiğini görüyor. Öğrencilerin bu cevabının altında yatan yanılgı nedir?",
+     "o": [
+      "Ters türevi yanlış hesaplamaları",
+      "İntegral sabiti c'yi unutmaları",
+      "Belirli integrali her zaman pozitif olan geometrik alanla özdeşleştirmeleri; x ekseninin altındaki bölgenin integrale negatif katkısını göz ardı etmeleri",
+      "Fonksiyonun tanım kümesini yanlış belirlemeleri",
+      "Limit ile süreklilik kavramını karıştırmaları"
+     ],
+     "a": 2,
+     "e": "∫ x dx (−2'den 2'ye) = 0'dır; çünkü x ekseninin altındaki üçgenin katkısı −2, üstündekinin +2'dir. Öğrenciler iki üçgenin geometrik alanlarını toplayıp 4 bulmuştur; belirli integral işaretli alandır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrencinin 'Çevresi büyük olan dikdörtgenin alanı da büyüktür.' düşüncesine en uygun karşı örnek hangisidir?",
+     "o": [
+      "2 × 3 dikdörtgenin çevresi 10, alanı 6; 4 × 6 dikdörtgenin çevresi 20, alanı 24'tür",
+      "Kenarı 2 olan karenin çevresi 8, alanı 4'tür",
+      "1 × 11 boyutlu dikdörtgenin çevresi 24, alanı 11; 5 × 5 boyutlu karenin çevresi 20, alanı 25'tir",
+      "Bütün karelerin çevresi alanından büyüktür",
+      "Dikdörtgenin alanı uzun kenar ile kısa kenarın çarpımıdır"
+     ],
+     "a": 2,
+     "e": "1 × 11 dikdörtgenin çevresi (24) karenin çevresinden (20) büyük olduğu hâlde alanı (11) karenin alanından (25) küçüktür; bu, çevre ile alanın birlikte artmak zorunda olmadığını gösterir. 2 × 3 ve 4 × 6 örneği ise yanılgıyı destekler.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Eylül, benzerlik oranı 3 olan iki üçgenden büyüğünün alanının küçüğün alanının 3 katı olduğunu söylüyor. Bu yanılgıyı gidermek için öğretmenin yapacağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Alan formüllerini yeniden ezberletmek",
+      "Benzerlik oranının tanımını tekrar yazdırmak",
+      "Eylül'e benzer üçgenlerin açılarının eşit olduğunu hatırlatmak",
+      "Yalnızca uzunluk oranı soran sorular çözdürmek",
+      "Kareli kâğıtta kenarları 3 katına çıkarılmış bir şeklin içine küçük şekilden kaç tane sığdığını saydırmak"
+     ],
+     "a": 4,
+     "e": "Kenarları 3 katına çıkan şeklin içine küçük şekilden 9 tane sığar; alan oranı benzerlik oranının karesidir (3² = 9). Bu somut sayma etkinliği doğrusallık yanılgısıyla doğrudan çatışır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Seda Hanım, öğrencilerinden 'üçgenin yüksekliği'ni çizmelerini istediğinde çoğunun yalnızca tabanı yatay olan üçgenlerde ve üçgenin içinde kalan yükseklikleri çizebildiğini, geniş açılı üçgende yüksekliğin dışarıda kalabileceğini kabul etmediğini görüyor. Bu durumun en olası nedeni nedir?",
+     "o": [
+      "Öğrencilerin hep standart konumdaki dar açılı örneklerle karşılaşmasından kaynaklanan prototip (dar kavram imajı) sorunu",
+      "Öğrencilerin Van Hiele formal çıkarım düzeyinde olması",
+      "Yükseklik tanımının ders kitabında hiç yer almaması",
+      "Öğrencilerin ölçme aracı kullanamaması",
+      "Öğrencilerin dikkat eksikliği"
+     ],
+     "a": 0,
+     "e": "Sınırlı ve tipik örnekler (yatay taban, içte kalan yükseklik) dar bir kavram imajı oluşturur; öğrenci tanım yerine bu prototipe göre karar verir. Çözüm farklı konum ve açılarda örnekler, özellikle geniş açılı üçgen ve döndürülmüş şekiller sunmaktır.",
+     "l": 2
+    },
+    {
+     "q": "'22/7 = π'dir, çünkü hesap makinesinde ikisi de 3,14 ile başlıyor.' diyen bir öğrencinin yanılgısını gidermek için en uygun açıklama hangisidir?",
+     "o": [
+      "22/7 ile π arasındaki fark çok küçük olduğundan eşit kabul edilebilir",
+      "22/7 iki tam sayının oranı olduğu için rasyoneldir ve ondalık açılımı devirlidir; π ise irrasyoneldir, ondalık açılımı devirsiz ve sonsuzdur",
+      "π'nin değeri tam olarak 3,14'tür",
+      "Hesap makinesi yuvarlama yaptığı için ikisi de irrasyoneldir",
+      "22/7 ondalık açılımı sonsuz olduğu için irrasyoneldir"
+     ],
+     "a": 1,
+     "e": "22/7 = 3,142857142857... devirli bir rasyonel sayıdır, π = 3,14159... ise irrasyoneldir; ondalık açılımları üçüncü basamakta ayrılır. 'Sonsuz ondalık = irrasyonel' düşüncesi de devirli açılımlar nedeniyle yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Tuna, 'Çarpma her zaman sayıyı büyütür, bölme her zaman küçültür.' diyerek 12 × 0,5 işleminin sonucunun 12'den büyük olması gerektiğini savunuyor. Fischbein'a göre bu yanılgının kaynağı nedir?",
+     "o": [
+      "Tuna'nın ondalık sayıları okuyamaması",
+      "Kumarbaz yanılgısı",
+      "Çarpmanın 'tekrarlı toplama' olarak öğrenilen ilkel sezgisel modelinin kesir ve ondalık sayılara aktarılması",
+      "Değişkeni nesne etiketi olarak görme",
+      "Eşittir işaretini işlem komutu sanma"
+     ],
+     "a": 2,
+     "e": "Fischbein, doğal sayılarla kurulan 'çarpma tekrarlı toplamadır, büyütür' gibi ilkel sezgisel modellerin örtük olarak işlemeye devam ettiğini gösterir. 12 × 0,5 = 6 sonucu, 1'den küçük çarpanın sayıyı küçülttüğünü gösteren bir karşı örnektir.",
+     "l": 3
+    },
+    {
+     "q": "Tirosh ve Stavy'nin sezgisel kurallarından 'A daha çoksa B de daha çoktur' kuralına örnek olan öğrenci düşüncesi hangisidir?",
+     "o": [
+      "\"İki zar atıldığında 11 ve 12 toplamı eşit olasılıklıdır.\"",
+      "\"Ruletin son turlarında kırmızı geldiği için şimdi siyah gelir.\"",
+      "\"√(x²) = x'tir.\"",
+      "\"Uzun kenarlı dikdörtgenin içine daha çok nokta sığar; bu yüzden uzun bir doğru parçası kısa bir doğru parçasından daha çok nokta içerir.\"",
+      "\"f′(a) = 0 ise a ekstremum noktasıdır.\""
+     ],
+     "a": 3,
+     "e": "Uzunluk arttıkça nokta sayısının da artacağını düşünmek 'daha çok A – daha çok B' kuralının tipik örneğidir; oysa farklı uzunluktaki iki doğru parçası eşit sayıda (sonsuz) nokta içerir. Diğer seçenekler olasılık, cebir ve türev yanılgılarıdır.",
+     "l": 3
+    },
+    {
+     "q": "Brousseau'nun öğrenme engelleri sınıflamasında, öğretmenin kesirleri yalnızca 'bir bütünün parçası' anlamıyla öğretmesi sonucu öğrencinin 5/3 gibi bileşik kesirleri anlamlandıramaması hangi tür engele örnektir?",
+     "o": [
+      "Epistemolojik engel",
+      "Ontogenetik (gelişimsel) engel",
+      "Duyuşsal engel",
+      "Didaktik engel",
+      "Fizyolojik engel"
+     ],
+     "a": 3,
+     "e": "Didaktik engeller öğretimin tercihlerinden (tek anlamlı tanıtım, sınırlı örnek) doğar. Epistemolojik engeller kavramın kendi doğasından ve tarihsel gelişimindeki zorluklardan, ontogenetik engeller öğrencinin gelişim düzeyinden kaynaklanır.",
+     "l": 2
+    },
+    {
+     "q": "Brousseau'nun sınıflamasına göre aşağıdakilerden hangisi epistemolojik engele örnektir?",
+     "o": [
+      "Öğretmenin limiti yalnızca tablo ile anlatması sonucu oluşan dar kavrayış",
+      "Öğrencinin soyut işlemlere hazır olmayan gelişim düzeyi",
+      "Matematik tarihinde de uzun süre direnç gören negatif sayıların 'yokluktan az' olarak anlamlandırılmasındaki güçlük",
+      "Ders kitabındaki baskı hatası",
+      "Öğrencinin sınav kaygısı"
+     ],
+     "a": 2,
+     "e": "Epistemolojik engeller kavramın doğasında bulunur ve matematik tarihinde de benzer dirençle karşılaşılmıştır; negatif sayılar, sonsuz ve limit bunun örnekleridir. Öğretmen tercihinden doğan sınırlı kavrayış didaktik engeldir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Onur Bey, öğrencilerine permütasyon ve kombinasyon problemlerinde sürekli hangi formülü kullanacaklarını karıştırdıklarını görüyor. Öğrenciler '5 kişiden 3 kişilik bir komite' sorusunda da '5 kişi 3 farklı göreve' sorusunda da aynı sonucu buluyor. Bu karışıklığı gidermek için en uygun yaklaşım hangisidir?",
+     "o": [
+      "Küçük sayılarla tüm durumları listeletip sıranın önemli olduğu ve olmadığı durumlarda aynı seçimlerin kaç kez sayıldığını karşılaştırtmak",
+      "İki formülü yan yana yazıp ezberletmek",
+      "Yalnızca kombinasyon problemleri çözdürmek",
+      "Anahtar kelime listesi vermek ('seçme' görünce kombinasyon)",
+      "Hesap makinesinde nPr ve nCr tuşlarını göstermek"
+     ],
+     "a": 0,
+     "e": "Sistematik listeleme, sıranın önemli olduğu durumda aynı üçlünün 3! = 6 farklı sıralamasının ayrı sayıldığını, komitede ise bir kez sayıldığını görünür kılar; böylece C(n, r) = P(n, r)/r! ilişkisi anlam kazanır. Anahtar kelime stratejisi yüzeysel olup yeni yanılgılara yol açar.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Defne, 'sin x = 1/2 denkleminin çözümü x = 30°'dir.' diyerek tek bir çözüm yazıyor. Öğretmenin bu eksikliği fark ettirmek için kullanabileceği en uygun temsil hangisidir?",
+     "o": [
+      "Dik üçgende karşı dik kenar / hipotenüs oranını yeniden hesaplatmak",
+      "Birim çemberde y = 1/2 doğrusunun çemberi kestiği noktaları ve dönme ile tekrarlayan açıları göstermek",
+      "Sinüs tablosunu ezberletmek",
+      "Radyan-derece dönüşüm formülünü yazdırmak",
+      "Hesap makinesinde sin⁻¹(0,5) değerini buldurmak"
+     ],
+     "a": 1,
+     "e": "Birim çemberde y = 1/2 doğrusu çemberi iki noktada keser (30° ve 150°) ve her tam turda bu açılar tekrar eder (x = 30° + k·360°, x = 150° + k·360°). Hesap makinesinin sin⁻¹ tuşu yalnız tek değer verdiği için yanılgıyı pekiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Umut, √(−4) · √(−9) = √36 = 6 yazıyor. Öğretmenin bu hatayla ilgili yapması gereken açıklama hangisidir?",
+     "o": [
+      "√a · √b = √(ab) kuralı yalnız a ve b negatif olmadığında geçerlidir; √(−4) · √(−9) = 2i · 3i = −6'dır",
+      "İşlem doğrudur, çünkü iki negatifin çarpımı pozitiftir",
+      "Karmaşık sayılarda karekök tanımsızdır",
+      "Sonuç 6i olmalıdır",
+      "√(−4) · √(−9) ifadesi her zaman 0'a eşittir"
+     ],
+     "a": 0,
+     "e": "√(−4) = 2i ve √(−9) = 3i olduğundan çarpım 6i² = −6'dır. Umut, gerçek sayılarda negatif olmayan sayılar için geçerli olan kök kuralını kuralın koşuluna bakmadan karmaşık sayılara genellemiştir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Ozan, 2 × 2'lik iki matris için AB = BA olduğunu varsayarak (A + B)² = A² + 2AB + B² açılımını kullanıyor. Bu yanılgının kaynağı nedir?",
+     "o": [
+      "Matris toplamasını bilmemesi",
+      "Birim matrisi sıfır matrisle karıştırması",
+      "Determinantın tanımını unutması",
+      "Matris boyutlarını yanlış okuması",
+      "Gerçek sayılardaki çarpmanın değişme özelliğini matris çarpımına aktarması"
+     ],
+     "a": 4,
+     "e": "Matris çarpımı genelde değişmeli değildir; bu nedenle (A + B)² = A² + AB + BA + B² olur ve AB = BA olmadıkça 2AB yazılamaz. Ozan sayılardaki özellikleri yeni bir cebirsel yapıya koşulsuz taşımıştır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci İpek, 1/x < 2 eşitsizliğinin her iki tarafını x ile çarparak 1 < 2x ve x > 1/2 sonucuna ulaşıyor. İpek'in hatası nedir?",
+     "o": [
+      "Payı ile paydayı yer değiştirmiştir",
+      "Eşitsizliği yanlış yönde yazmıştır, sonuç x < 1/2 olmalıdır",
+      "Hiçbir hata yoktur, çözüm kümesi x > 1/2'dir",
+      "x = 0 değerini çözüm kümesine dâhil etmemiştir",
+      "x'in işaretini bilmeden çarptığı için x < 0 olan çözümleri kaybetmiştir"
+     ],
+     "a": 4,
+     "e": "x negatifse çarpınca eşitsizliğin yönü değişir; doğru çözüm kümesi x < 0 ya da x > 1/2'dir. Örneğin x = −1 için 1/x = −1 < 2 olduğundan eşitsizlik sağlanır, ama İpek'in çözümüne girmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Ceren, 'Bir hastanede günde 45 bebek, diğerinde 15 bebek doğuyor. Bir günde doğan bebeklerin %60'ından fazlasının erkek olduğu gün sayısı iki hastanede de yaklaşık aynıdır.' diyor. Ceren'in düşüncesindeki yanılgı nedir?",
+     "o": [
+      "Örneklem büyüklüğünün değişkenliğe etkisini göz ardı etmesi; küçük örneklemlerde oranların daha fazla dalgalandığını fark etmemesi",
+      "Kumarbaz yanılgısı",
+      "Sonuç yaklaşımı",
+      "Koşullu olasılığı tersine çevirme",
+      "Ayrık ve bağımsız olayları karıştırma"
+     ],
+     "a": 0,
+     "e": "Küçük hastanede (15 doğum) oran 0,5'ten daha kolay sapar; bu nedenle %60'ı aşan gün sayısı orada daha fazladır. Kahneman ve Tversky bunu temsilcilik sezgisine bağlı 'örneklem büyüklüğüne duyarsızlık' olarak tanımlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Fatma Hanım öğrencilere şu soruyu soruyor: 'Ayşe üniversitede çevre bilimi okumuş, gönüllü ağaçlandırma çalışmalarına katılıyor. Hangisi daha olasıdır? (1) Ayşe bir bankada çalışıyor. (2) Ayşe bir bankada çalışıyor ve bir çevre derneğine üye.' Öğrencilerin çoğu (2)'yi seçiyor. Bu yanılgı nasıl adlandırılır?",
+     "o": [
+      "Kumarbaz yanılgısı",
+      "Birleşim (conjunction) yanılgısı",
+      "Eşit olasılık yanılgısı",
+      "Sonuç yaklaşımı",
+      "Kullanılabilirlik yanılgısı"
+     ],
+     "a": 1,
+     "e": "İki olayın birlikte gerçekleşme olasılığı, olaylardan birinin olasılığından büyük olamaz: P(A ∩ B) ≤ P(A). Betimleme ikinci seçeneği daha 'temsil edici' gösterdiği için öğrenciler bu temel kuralı göz ardı eder.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Yusuf, 'Bir zar atıldığında 2 gelme olasılığı 1/6, çift sayı gelme olasılığı 1/2'dir; o hâlde 2 veya çift sayı gelme olasılığı 1/6 + 1/2 = 2/3'tür.' diyor. Öğretmenin bu hatayı fark ettirmek için en uygun yolu hangisidir?",
+     "o": [
+      "Toplama kuralının her zaman geçerli olduğunu söylemek",
+      "Yusuf'tan cevabı 1/6 · 1/2 olarak düzeltmesini istemek",
+      "Bağımsız olaylarda çarpma kuralını anlatmak",
+      "Örnek uzayı yazdırıp 2'nin iki olayda da sayıldığını göstermek ve olayların ayrık olmadığını fark ettirmek",
+      "Zarı 6 kez atıp sonucu not etmek"
+     ],
+     "a": 3,
+     "e": "'2' çift sayı olduğundan iki olay ayrık değildir; P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 1/6 + 3/6 − 1/6 = 1/2'dir. Örnek uzay {2, 4, 6} kümesini görünür kıldığında 2/3 sonucunun 1/2 olması gerektiği anlaşılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Gizem, sınıf arkadaşlarının boy uzunluklarının ortalamasını hesapladıktan sonra 'Sınıfın yarısı ortalamadan uzun, yarısı kısadır.' diyor. Bu ifade hangi kavram karışıklığını gösterir?",
+     "o": [
+      "Standart sapma ile açıklık kavramını karıştırma",
+      "Korelasyonu nedensellik sanma",
+      "Aritmetik ortalama ile ortanca (medyan) kavramlarını eş tutma",
+      "Mod ile frekansı karıştırma",
+      "Örneklem ile evreni karıştırma"
+     ],
+     "a": 2,
+     "e": "Verinin yarısının altında, yarısının üstünde kaldığı değer ortancadır; ortalama, uç değerler nedeniyle ortancadan farklı olabilir. Örneğin 150, 152, 153, 154, 190 boylarında ortalama 159,8'dir ve beş kişiden yalnızca biri ortalamadan uzundur.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 'Bir ilde dondurma satışları ile boğulma vakaları arasında güçlü pozitif ilişki vardır.' verisini sınıfta tartışıyor; öğrenci Batu 'Demek ki dondurma yemek boğulmaya neden oluyor.' diyor. Öğretmenin en uygun müdahalesi hangisidir?",
+     "o": [
+      "Batu'nun yorumunu doğru kabul edip korelasyon katsayısını hesaplatmak",
+      "Her iki değişkeni de etkileyen üçüncü bir değişkeni (hava sıcaklığı) sorgulatarak ilişkinin nedensellik anlamına gelmediğini tartıştırmak",
+      "Korelasyon konusunu müfredattan çıkarmak",
+      "Batu'ya verinin yanlış olduğunu söylemek",
+      "Yalnızca negatif korelasyon örnekleri vermek"
+     ],
+     "a": 1,
+     "e": "Sıcak havalarda hem dondurma satışları hem de denize girme ve boğulma vakaları artar; ilişki ortak bir nedenden kaynaklanır. Korelasyon, değişkenlerin birlikte değiştiğini gösterir, birinin diğerine neden olduğunu kanıtlamaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Emir, 'Standart sapma, verilerin ortalamadan farklarının ortalamasıdır.' tanımını kullanarak bir veri setinin standart sapmasını hesaplıyor ve her seferinde 0 buluyor. Emir'in sonucunun 0 çıkmasının nedeni nedir?",
+     "o": [
+      "Veri setleri tümüyle aynı sayılardan oluştuğu için",
+      "Ortalamayı yanlış hesapladığı için",
+      "Ortanca yerine mod kullandığı için",
+      "Veri sayısını bir eksik aldığı için",
+      "Ortalamadan farkların toplamı her veri setinde sıfır olduğu için, karelerini almadan ya da mutlak değer kullanmadan ortalama almıştır"
+     ],
+     "a": 4,
+     "e": "Σ(xᵢ − x̄) her zaman 0'dır; pozitif ve negatif sapmalar birbirini götürür. Standart sapma, sapmaların karelerinin ortalamasının karekökü olarak tanımlanır; Emir'in tanımı bu nedenle eksiktir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Ali Bey öğrencilerinin '1 asal sayıdır, çünkü yalnızca 1'e ve kendisine bölünür.' dediğini duyuyor. Öğretmenin bu yanılgıyla ilgili en uygun yaklaşımı hangisidir?",
+     "o": [
+      "1'in asal sayı olduğunu kabul etmek",
+      "Öğrencilere asal sayı listesini ezberletmek",
+      "Konuyu geçip çarpanlara ayırmaya başlamak",
+      "Asal sayının 'tam olarak iki farklı pozitif böleni olan doğal sayı' tanımını kullandırıp 1'in tek böleni olduğunu ve 1 asal kabul edilseydi asal çarpanlara ayırmanın tekliğinin bozulacağını tartışmak",
+      "1'in çift sayı olduğunu açıklamak"
+     ],
+     "a": 3,
+     "e": "Tanımdaki 'tam iki farklı bölen' koşulunu 1 sağlamaz. Ayrıca 1 asal sayılsaydı 6 = 2 · 3 = 1 · 2 · 3 = 1 · 1 · 2 · 3 gibi sonsuz çarpanlara ayırma olurdu; tanımın bu gerekçesi yanılgıyı kalıcı biçimde düzeltir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arya, 'İki tek sayının toplamı çifttir.' ifadesini 3 + 5 = 8, 7 + 9 = 16, 11 + 13 = 24 örnekleriyle 'ispatladığını' söylüyor. Harel ve Sowder'ın ispat şemalarına göre Arya hangi şemadadır?",
+     "o": [
+      "Analitik ispat şeması",
+      "Ritüel (dışsal) şema",
+      "Otoriter (dışsal) şema",
+      "Aksiyomatik şema",
+      "Deneysel (tümevarımsal) ispat şeması"
+     ],
+     "a": 4,
+     "e": "Bir genellemeyi birkaç örnekte doğrulamakla ispatlandığını düşünmek deneysel şemadır. Analitik şemada öğrenci 2m + 1 ve 2n + 1 gibi genel temsillerle toplamın 2(m + n + 1) olduğunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hande Hanım, öğrencisi Burcu'nun bir ispatı 'doğru' kabul etmek için tek gerekçesinin 'Öğretmenimiz ya da ders kitabı böyle söylüyor.' olduğunu fark ediyor. Harel ve Sowder'a göre Burcu hangi ispat şemasındadır?",
+     "o": [
+      "Deneysel ispat şeması",
+      "Otoriter (dışsal) ispat şeması",
+      "Analitik ispat şeması",
+      "Jenerik örnek",
+      "Düşünce deneyi"
+     ],
+     "a": 1,
+     "e": "Bir ifadenin doğruluğunu kanıta değil, otoriteye (öğretmen, kitap) dayandırmak dışsal şemalardan otoriter şemadır. Jenerik örnek ve düşünce deneyi Balacheff'in sınıflamasına aittir.",
+     "l": 1
+    },
+    {
+     "q": "Balacheff'in ispat türleri arasında öğrencinin ifadeyi rastgele seçilmiş birkaç örnekle değil, özellikle seçtiği 'zor', uç bir durumda sınayıp genel sonuç çıkarmasına ne ad verilir?",
+     "o": [
+      "Saf deneycilik",
+      "Kritik deney",
+      "Jenerik örnek",
+      "Düşünce deneyi",
+      "Analitik ispat"
+     ],
+     "a": 1,
+     "e": "Kritik deneyde öğrenci genellemeyi 'en zor' olduğunu düşündüğü bir örnekte sınar ve sonucu genele taşır; yine de deneysel bir ispattır. Saf deneycilikte birkaç rastgele örnek, jenerik örnekte ise genel yapıyı temsil eden tek örnek üzerinde akıl yürütülür.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Levent, 'Bir sayının karesi kendisinden büyüktür.' ifadesini doğru kabul ediyor. Aşağıdaki karşı örneklerden hangisi bu yanılgıyı en kapsamlı biçimde çürütür?",
+     "o": [
+      "x = 3 için x² = 9 > 3 olduğunu göstermek",
+      "x = −2 için x² = 4 > −2 olduğunu göstermek",
+      "x = 1/2 için x² = 1/4 < 1/2 ve x = 1 için x² = x olduğunu göstermek",
+      "x = 10 için x² = 100 olduğunu göstermek",
+      "Kare alma işleminin tanımını yazdırmak"
+     ],
+     "a": 2,
+     "e": "0 < x < 1 aralığındaki sayıların karesi kendisinden küçüktür, 0 ve 1'in karesi ise kendisine eşittir; bu iki örnek ifadenin genel olarak yanlış olduğunu gösterir. Diğer sayısal örnekler ifadeyi desteklediğinden çatışma yaratmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Kübra Hanım, tümevarım ispatlarında öğrencilerinin başlangıç adımını (n = 1 için doğrulama) gereksiz bulup atladığını görüyor. Bu yanılgıyı gidermek için en uygun karşı örnek hangisidir?",
+     "o": [
+      "1 + 2 + ... + n = n(n + 1)/2 formülünün ispatını yeniden yapmak",
+      "Tümevarım adımını üç kez tekrar ettirmek",
+      "'n = n + 1' gibi yanlış bir önermede, P(k) doğruysa P(k + 1)'in de doğru çıktığını ama başlangıç adımı sağlanmadığı için önermenin hiçbir n için doğru olmadığını göstermek",
+      "Başlangıç adımının sınavda puan getirdiğini hatırlatmak",
+      "Tümevarımı domino taşlarıyla anlatıp başlangıcı vurgulamamak"
+     ],
+     "a": 2,
+     "e": "'n = n + 1' önermesinde k = k + 1 varsayılırsa k + 1 = k + 2 elde edilir; yani tümevarım adımı çalışır ama önerme yanlıştır, çünkü başlangıç adımı sağlanmaz. Bu, iki adımın da zorunlu olduğunu açıkça gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Volkan Bey, sınıfta 'Tahmin et – Gözle – Açıkla' (TGA) tekniğini kullanmak istiyor. Aşağıdakilerden hangisi bu tekniğe uygun bir uygulamadır?",
+     "o": [
+      "Konuyu anlatıp ardından test çözdürmek",
+      "Öğrencilere hazır bir çözümü inceletip yorum yapmadan geçmek",
+      "Önce simülasyonu göstermek, sonra tahmin istemek",
+      "Öğrencilere önce bir madeni para 10 kez atıldığında tam 5 tura gelme olasılığını tahmin ettirip gerekçelerini yazdırmak, sonra simülasyonla çok sayıda deney yaptırıp gözlemi tahminleriyle karşılaştırarak açıklatmak",
+      "Öğrencilere yalnızca deney yaptırıp sonuçları not ettirmek"
+     ],
+     "a": 3,
+     "e": "TGA'da sıra önemlidir: önce gerekçeli tahmin, sonra gözlem, sonra tahmin-gözlem farkının açıklanması. Tam 5 tura gelme olasılığı yaklaşık 0,25'tir; öğrencilerin çoğunun beklediği 'çok yüksek' olasılıkla çelişki, kavramsal değişim için fırsat yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Kavram karikatürlerinin matematikte kavram yanılgılarıyla çalışmada kullanımına ilişkin aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bir durum hakkında farklı görüşleri savunan karakterleri göstererek öğrencinin hangi görüşe neden katıldığını tartışmasını ve yanılgılarını açığa çıkarmasını sağlar",
+      "Yalnızca doğru görüşü savunan tek bir karakter içerir",
+      "Öğrenciye doğru cevabı doğrudan söyleyen eğlenceli bir anlatım aracıdır",
+      "Ölçme amacıyla kullanılamaz, yalnızca ders sonunda eğlence için kullanılır",
+      "Öğrencinin tartışmaya katılmasını gerektirmez"
+     ],
+     "a": 0,
+     "e": "Kavram karikatürlerinde karakterler, biri bilimsel diğerleri yaygın yanılgıları yansıtan farklı görüşler savunur; öğrenci gerekçeli tercih yaparken yanılgıları ortaya çıkar. Bu yönüyle hem tanılama hem de tartışma başlatma aracıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Mine Hanım, öğrencilerine kasıtlı olarak hatalı yapılmış bir çözümü dağıtıp 'Bu çözümde hata var mı? Varsa nerede ve neden?' diye soruyor. Bu tekniğin kavram yanılgılarının giderilmesindeki temel katkısı nedir?",
+     "o": [
+      "Öğrencilerin hatalı çözümleri ezberlemesini sağlaması",
+      "Öğretmenin değerlendirme yükünü tamamen ortadan kaldırması",
+      "Yalnızca başarılı öğrencilere uygun olması",
+      "Doğru çözümün gösterilmesine gerek bırakmaması",
+      "Öğrencinin hatayı kendisi bulup gerekçelendirmesini sağlayarak kavramsal ölçütleri kullanmaya ve kendi yanılgısıyla yüzleşmeye yöneltmesi"
+     ],
+     "a": 4,
+     "e": "Hata analizi görevleri, öğrencinin hatayı savunmak zorunda kalmadan eleştirel bakmasını sağlar; hatayı açıklamak, kuralın arkasındaki kavramı kullanmayı gerektirir. Yine de tartışma sonunda doğru yapı sınıfça açıkça kurulmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Smith, diSessa ve Roschelle'in kavram yanılgılarına bakışı aşağıdakilerden hangisiyle en iyi özetlenir?",
+     "o": [
+      "Yanılgılar silinip yerine doğrusu konulacak hatalar değil, sınırlı bağlamlarda işe yarayan ve yeniden yapılandırılarak uzman bilgisine dönüştürülebilecek ön bilgilerdir",
+      "Yanılgılar tamamen yok edilmeli ve öğrenci sıfırdan öğrenmelidir",
+      "Yanılgılar yalnızca dikkatsizlikten kaynaklanır",
+      "Yanılgılar öğretimle değişmeyen kalıcı yapılardır",
+      "Yanılgılar yalnızca düşük başarılı öğrencilerde görülür"
+     ],
+     "a": 0,
+     "e": "Bu yaklaşım, öğrencinin ön bilgisinin belirli bağlamlarda üretken olduğunu ('çarpma büyütür' doğal sayılarda doğrudur) ve öğretimin bu bilgiyi yok etmek yerine sınırlarını belirleyip yeniden düzenlemesi gerektiğini savunur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Rıza Bey, öğrencisi Cansu'nun x² − 5x + 6 = 0 denklemini (x − 2)(x − 3) = 0 biçiminde doğru çarpanlara ayırdığını, ancak x² − 5x + 6 = 2 denkleminde de (x − 2)(x − 3) = 2 yazıp 'x − 2 = 2 veya x − 3 = 2' sonucuna ulaştığını görüyor. Cansu'nun yanılgısının kaynağı nedir?",
+     "o": [
+      "Sıfır çarpım özelliğini (ab = 0 ise a = 0 veya b = 0) sıfır olmayan sonuçlara genellemesi",
+      "Çarpanlara ayırmayı bilmemesi",
+      "Diskriminantı yanlış hesaplaması",
+      "Eşitsizlik yönünü değiştirmemesi",
+      "Karekök alırken mutlak değeri unutması"
+     ],
+     "a": 0,
+     "e": "ab = 0 ise çarpanlardan biri sıfırdır; ancak ab = 2 olduğunda böyle bir sonuç çıkmaz. x − 2 = 2 için x = 4 denendiğinde (2)(1) = 2 sağlanıyor gibi görünse de x = 5 için (3)(2) = 6 ≠ 2 olduğu sınamayla görülür; doğru yol x² − 5x + 4 = 0 yazmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Sevgi Hanım, öğrencilerinin y = 2x doğrusu ile y = 2x + 3 doğrusunu karşılaştırırken 'İkinci doğru daha dik, çünkü daha yukarıda.' dediğini fark ediyor. Bu yanılgı nasıl adlandırılır ve nasıl giderilebilir?",
+     "o": [
+      "Eğim-yükseklik karışıklığı; iki doğrunun aynı koordinat düzleminde çizilip x 1 birim arttığında y'nin her ikisinde de 2 birim arttığının tabloyla gösterilmesi",
+      "Grafik-resim karışıklığı; öğrencilerin doğruları ezberlemesi",
+      "Temsilcilik yanılgısı; olasılık deneyi yapılması",
+      "Kumarbaz yanılgısı; simülasyon kullanılması",
+      "Değişkeni nesne etiketi görme; sözel problem çözdürülmesi"
+     ],
+     "a": 0,
+     "e": "Öğrenciler doğrunun konumunu (yüksekliğini) dikliğiyle karıştırmaktadır. Grafik ve tablonun birlikte kullanılması, iki doğrunun paralel olduğunu ve eğimlerinin (2) aynı, yalnız y-kesenlerinin farklı olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Kavram yanılgılarını belirlemek için kullanılan üç aşamalı tanı testinin üçüncü aşamasında öğrenciden ne istenir?",
+     "o": [
+      "Cevabını çoktan seçmeli olarak işaretlemesi",
+      "Cevabının gerekçesini seçmesi ya da yazması",
+      "Bir kavram haritası çizmesi",
+      "Çözümünü sınıfa sunması",
+      "Verdiği cevaptan ve gerekçesinden ne kadar emin olduğunu belirtmesi"
+     ],
+     "a": 4,
+     "e": "Üç aşamalı testte birinci aşama içerik, ikinci aşama gerekçe, üçüncü aşama güven düzeyidir. Güven düzeyi, yanlış ama emin olunan cevapları (yanılgı) bilgi eksikliğinden kaynaklanan tahminlerden ayırmaya yarar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Sinan, 'f(x) = 1/x fonksiyonu x = 0'da sürekli değildir; o hâlde f süreksiz bir fonksiyondur.' diyor. Öğretmenin bu ifadeyle ilgili vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Sinan haklıdır, fonksiyon her yerde süreksizdir",
+      "f(0) = 0 tanımlanırsa fonksiyon her yerde sürekli olur",
+      "Fonksiyon yalnızca pozitif sayılarda tanımlıdır",
+      "Süreklilik tanım kümesindeki noktalar için incelenir; 0 tanım kümesinde olmadığından f, tanım kümesinin her noktasında süreklidir",
+      "Süreklilik yalnızca polinomlar için tanımlıdır"
+     ],
+     "a": 3,
+     "e": "Süreklilik bir fonksiyonun tanım kümesindeki noktalarda sorgulanır; 1/x, ℝ − {0} üzerinde süreklidir. f(0) = 0 tanımlansa bile x → 0 iken limit olmadığı için fonksiyon 0'da sürekli olmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burhan Bey, ünite başında öğrencilerin olasılıkla ilgili ön düşüncelerini ortaya çıkarmak istiyor. Aşağıdaki ölçme araçlarından hangisi bu amaç için en az uygundur?",
+     "o": [
+      "Gerekçe isteyen iki aşamalı tanı testi",
+      "Birkaç öğrenciyle klinik görüşme",
+      "Yalnızca doğru-yanlış puanlanan, gerekçe istemeyen hız testi",
+      "Farklı görüşler içeren kavram karikatürü",
+      "Açık uçlu 'Neden böyle düşünüyorsun?' soruları"
+     ],
+     "a": 2,
+     "e": "Gerekçe istemeyen hız testi öğrencinin doğru ya da yanlış cevaba hangi düşünceyle ulaştığını göstermez; şans başarısı ile yanılgıyı ayırt edemez. Diğer araçların tümü öğrencinin akıl yürütmesini görünür kılar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Erdem, 'Bir doğru parçasının orta dikmesi üzerindeki her nokta, parçanın uçlarına eşit uzaklıktadır.' önermesini doğru bulduktan sonra 'Parçanın uçlarına eşit uzaklıktaki bir nokta, orta dikme üzerinde olmayabilir.' diyor. Öğretmen Erdem'e hangi kavramı fark ettirmelidir?",
+     "o": [
+      "Önermenin karşıtının her zaman yanlış olduğunu",
+      "Karşıt ters önermenin önermeye denk olmadığını",
+      "Önermenin yalnızca dik üçgenlerde geçerli olduğunu",
+      "Önermenin karşıtının (tersinin) ayrıca ispatlanması gerektiğini; bu durumda karşıtın da doğru olduğunu ve ikisinin birlikte 'ancak ve ancak' biçiminde ifade edildiğini",
+      "Önermenin karşıtının önermeyle her zaman denk olduğunu"
+     ],
+     "a": 3,
+     "e": "Bir önerme doğru olduğunda karşıtı doğru da olabilir, yanlış da; ayrı ispat gerekir. Burada karşıt da doğrudur (eşit uzaklıktaki nokta orta dikme üzerindedir), bu yüzden orta dikme 'uç noktalara eşit uzaklıktaki noktaların kümesi' olarak tanımlanabilir. Karşıt ters ise her zaman önermeye denktir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Nur Hanım öğrencilerin 'Olasılığı 0 olan olay imkânsızdır, olasılığı 1 olan olay kesindir.' ifadesini sürekli olasılıkta sorgulamak istiyor. Bu amaçla vereceği en uygun örnek hangisidir?",
+     "o": [
+      "Bir zarda 7 gelme olasılığının 0 olduğunu göstermek",
+      "[0, 1] aralığından rastgele seçilen bir gerçek sayının tam olarak 0,5 olma olasılığının 0 olduğu hâlde bu olayın imkânsız olmadığını tartışmak",
+      "Yazı-tura atışında yazı ya da tura gelme olasılığının 1 olduğunu göstermek",
+      "İki zar atılınca toplamın 13 olma olasılığını hesaplatmak",
+      "Bir torbadan beyaz top çekme olasılığını hesaplatmak"
+     ],
+     "a": 1,
+     "e": "Sürekli bir aralıkta tek bir noktanın olasılığı 0'dır ama o nokta seçilebilir; yani olasılığı 0 olan olay imkânsız olmak zorunda değildir. Zarda 7 gelmesi gerçekten imkânsız bir olaydır ve yanılgıyı sorgulatmaz, aksine destekler.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Hakan, n(A) = 3 ve n(B) = 4 olan iki küme için 'A'dan B'ye tanımlanabilecek fonksiyon sayısı 3 · 4 = 12'dir.' diyor. Öğretmenin bu hatayı fark ettirmek için kullanabileceği en uygun yol hangisidir?",
+     "o": [
+      "Küçük kümelerle (ör. n(A) = 3, n(B) = 2) bütün fonksiyonları ok diyagramıyla listeletip bulunan 8 fonksiyonun 3 · 2 = 6 sonucuyla çeliştiğini göstermek",
+      "Fonksiyon sayısı formülünü tahtaya yazmak",
+      "Hakan'a 12'nin bağıntı sayısı olduğunu söylemek",
+      "Yalnızca birebir fonksiyon sayısını hesaplatmak",
+      "Hesap makinesi kullandırmak"
+     ],
+     "a": 0,
+     "e": "A'nın her elemanı B'deki 4 elemandan birine gidebileceğinden fonksiyon sayısı 4³ = 64'tür. n(A) = 3, n(B) = 2 durumunda listelenen 2³ = 8 fonksiyon, 3 · 2 = 6 ile çeliştiği için yanılgıyı açığa çıkarır; n(A) = n(B) = 2 seçilseydi iki yaklaşım da 4 verirdi ve çatışma oluşmazdı.",
+     "l": 3
+    },
+    {
+     "q": "Kahneman ve Tversky'nin 'kullanılabilirlik (erişilebilirlik)' sezgisine dayalı olasılık yargısına örnek olan öğrenci ifadesi hangisidir?",
+     "o": [
+      "\"Yazı-turada beş kez yazı geldi, şimdi tura gelir.\"",
+      "\"İki zarda 11 ve 12 toplamı eşit olasılıklıdır.\"",
+      "\"YTTYT dizisi YYYYY dizisinden daha olasıdır.\"",
+      "\"Yarın yağmur yağma olasılığı %70 dendi ama yağmadı; demek ki tahmin yanlıştı.\"",
+      "\"Geçen hafta haberlerde iki uçak kazası izledim; uçakla yolculuk, otomobille yolculuktan daha tehlikeli olmalı.\""
+     ],
+     "a": 4,
+     "e": "Kullanılabilirlik sezgisinde bir olayın olasılığı, örneklerinin zihne ne kadar kolay geldiğine göre yargılanır; yakın zamanda izlenen çarpıcı haberler bu yargıyı abartır. Diğerleri sırasıyla kumarbaz, eşit olasılık, temsilcilik yanılgısı ve sonuç yaklaşımıdır.",
+     "l": 1
     }
    ]
   }

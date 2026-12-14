@@ -471,6 +471,591 @@
      "a": 1,
      "e": "Tanecik düzeyindeki düşünceyi en doğrudan ortaya çıkaran araç, öğrencinin kendi çizimi ve gerekçeli açıklamasıdır. Denkleştirme ve mol problemleri ezberlenmiş algoritmalarla tanecik anlayışı olmadan da çözülebilir; tanım eşleştirme ve gözlem notları ise sırasıyla bilgi ve makro düzeyi yoklar.",
      "l": 3
+    },
+    {
+     "q": "Kimya öğretmeni Ayşe Hanım bakır(II) sülfat çözeltisine demir çivi daldırılan bir deneyde öğrencilerden gözlemlerini yazmalarını istiyor. Öğrenci Mert 'Çivinin yüzeyi kırmızımsı kahverengi bir katmanla kaplandı.' ve 'Bakır iyonları indirgenip metal bakıra dönüştü.' cümlelerini aynı 'Gözlemler' başlığı altına yazıyor. Öğretmenin vereceği en uygun geri bildirim hangisidir?",
+     "o": [
+      "İki cümle de çıkarımdır; gözlem yazılmamıştır.",
+      "Raporda yalnız denklem yazılmalı, cümle kullanılmamalıdır.",
+      "İki cümle de gözlemdir; rapor doğrudur.",
+      "Birinci cümle doğrudan gözlem, ikinci cümle tanecik düzeyinde bir çıkarımdır; ikisini ayrı başlıklarda yazmalıdır.",
+      "Birinci cümle çıkarım, ikinci cümle gözlemdir."
+     ],
+     "a": 3,
+     "e": "Gözlem duyularla (ya da araçla) doğrudan algılanan makroskobik özelliktir; renk değişimi ve kaplanma böyledir. İyonların indirgenmesi doğrudan görülmez, gözlemden ve kuramdan yapılan bir çıkarımdır. Gözlem-çıkarım ayrımı hem bilimin doğası hem de Johnstone'un makro-mikro düzey ayrımı için temel bir beceridir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kemal Bey'in öğrencileri 'Hangi metaller asitle tepkimeye girer?' sorusunu araştırmak için önce başlangıç sorularını yazıyor, testlerini planlıyor, gözlemlerini kaydediyor; ardından iddialarını kanıtlarla destekleyip ders kitabıyla karşılaştırıyor ve son olarak düşüncelerinin nasıl değiştiğini yazıyor. Bu süreçte kullanılan yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Doğrulama laboratuvarı",
+      "Düz anlatım",
+      "Programlı öğretim",
+      "Argümantasyon tabanlı bilim öğrenme (bilimsel yazma çerçevesi)",
+      "Gösterip yaptırma"
+     ],
+     "a": 3,
+     "e": "Argümantasyon tabanlı bilim öğrenme yaklaşımında öğrenci şablonu başlangıç soruları, testler, gözlemler, iddialar, kanıtlar, okuma (kaynaklarla karşılaştırma) ve yansıtma bölümlerinden oluşur. Laboratuvar etkinliği, iddia-kanıt ilişkisi kurulan ve yazmayla desteklenen bir argümantasyon sürecine dönüşür.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Sevil Hanım titrasyon deneyini 50 mL'lik büretler yerine küçük plastik pipetler ve çok gözlü damla plakalarıyla, birkaç damla çözelti kullanarak yaptırıyor. Bu yaklaşımın en önemli üstünlüğü aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin güvenlik gözlüğü takmasına gerek kalmaması",
+      "Deneyin hiç zaman almaması",
+      "Öğretmenin deneyi tek başına yapmasının kolaylaşması",
+      "Sonuçların her zaman makro ölçekli deneyden daha kesin çıkması",
+      "Kimyasal tüketimi ve atık miktarının azalması, güvenliğin artması ve her öğrencinin deneyi kendisinin yapabilmesi"
+     ],
+     "a": 4,
+     "e": "Mikro ölçekli kimya, az miktarda kimyasalla çalışarak maliyeti, atığı ve tehlikeyi azaltır; böylece bireysel ya da küçük grup çalışması mümkün olur. Güvenlik önlemleri yine gereklidir; ölçüm duyarlığı ise kullanılan araca bağlıdır ve her zaman daha yüksek değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ozan Bey, bir sentez deneyini planlarken 'Aynı ürünü daha az tehlikeli bir çözücüyle ve daha az atık oluşturarak elde edebilir miyiz?' sorusunu öğrencileriyle tartışıyor. Bu tartışma hangi yaklaşımla doğrudan ilişkilidir?",
+     "o": [
+      "Ezbere dayalı öğrenme",
+      "Simyacılık geleneği",
+      "Doğrulama laboratuvarı",
+      "Programlı öğretim",
+      "Yeşil kimya ilkeleri"
+     ],
+     "a": 4,
+     "e": "Yeşil kimya, atığı oluştuktan sonra arıtmak yerine baştan önlemeyi, daha az tehlikeli maddeler ve çözücüler kullanmayı, enerji verimliliğini ve atom ekonomisini savunur. Laboratuvar planlamasında bu ilkelerin tartışılması kimya-çevre-toplum ilişkisini de güçlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Laboratuvarda öğrenci Damla'nın gözüne bir miktar seyreltik asit sıçrıyor. Öğretmenin yapması gereken ilk işlem aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencinin gözünü hemen göz duşunda bol akan suyla uzun süre yıkatmak ve ardından sağlık birimine bildirmek",
+      "Gözü kapatıp öğrencinin dinlenmesini beklemek",
+      "Göze nötrleştirmek için baz çözeltisi damlatmak",
+      "Gözü kuru bir bezle silmek",
+      "Göze merhem sürmek"
+     ],
+     "a": 0,
+     "e": "Göze kimyasal sıçradığında ilk ve en önemli müdahale bol suyla, göz kapakları açık tutularak uzun süre yıkamadır. Baz ile nötrleştirme denemesi ısı açığa çıkarabilir ve ek doku hasarına yol açar; ovmak ya da beklemek de zarar verir.",
+     "l": 1
+    },
+    {
+     "q": "Bir kimya laboratuvarında küçük bir metal sodyum parçası alev alıyor. Öğrenci Burak yangını söndürmek için hemen su dökmek istiyor. Öğretmenin müdahalesinin gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Sodyum suyla şiddetli tepkimeye girip yanıcı hidrojen gazı oluşturduğundan su yangını büyütür; metal yangınlarına uygun kuru söndürücü ya da kuru kum kullanılmalıdır.",
+      "Su kullanımı yalnız gürültü yaptığı için önerilmez.",
+      "Su sodyumla tepkimeye girmez ama pahalıdır.",
+      "Su yalnız elektrik yangınlarında kullanılmaz; burada sakınca yoktur.",
+      "Su sodyumu dondurur ve kırılmasına neden olur."
+     ],
+     "a": 0,
+     "e": "Alkali metaller suyla şiddetli tepkimeye girer ve hidrojen gazı açığa çıkar; bu, yangını ve patlama riskini artırır. Bu nedenle metal yangınlarında su kullanılmaz; uygun sınıf söndürücü ya da kuru kum tercih edilir. Kimyasalların Güvenlik Bilgi Formu söndürme yöntemini de belirtir.",
+     "l": 3
+    },
+    {
+     "q": "Kimyasal etiketlerinde yer alan GHS piktogramlarından 'kurukafa ve çapraz kemikler' simgesi neyi belirtir?",
+     "o": [
+      "Çevre için tehlike",
+      "Akut (kısa sürede ortaya çıkan) zehirlilik",
+      "Oksitleyici özellik",
+      "Basınç altındaki gaz",
+      "Yanıcılık"
+     ],
+     "a": 1,
+     "e": "GHS'de kurukafa ve çapraz kemikler akut zehirliliği gösterir. Alev yanıcılığı, alev üzerinde daire oksitleyiciliği, gaz silindiri basınç altındaki gazı, kurumuş ağaç ve ölü balık çevre için tehlikeyi gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Sibel Hanım öğrencilerine kimyasal etiketlerdeki 'Tehlike' ve 'Dikkat' uyarı kelimelerinin farkını soruyor. Doğru açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "Uyarı kelimeleri yalnız gıda ürünlerinde bulunur.",
+      "İki kelime aynı anlamdadır, rastgele kullanılır.",
+      "'Tehlike' daha ciddi tehlike kategorileri için, 'Dikkat' daha az ciddi tehlike kategorileri için kullanılır.",
+      "'Tehlike' yalnız yanıcı, 'Dikkat' yalnız zehirli maddelerde kullanılır.",
+      "'Dikkat' her zaman 'Tehlike'den daha ciddi bir durumu belirtir."
+     ],
+     "a": 2,
+     "e": "GHS etiketlemesinde uyarı kelimesi tehlikenin göreli ciddiyetini belirtir: 'Tehlike' daha ciddi, 'Dikkat' daha az ciddi tehlike kategorilerinde kullanılır. Etiket okuma becerisi laboratuvar güvenliğinin yanında günlük yaşamdaki ev kimyasallarının güvenli kullanımı için de önemlidir.",
+     "l": 1
+    },
+    {
+     "q": "Deney sonunda öğrenci Can, içinde ağır metal iyonları bulunan çözeltiyi lavaboya döküp bol suyla akıtmak istiyor ve 'Seyreltirsek zararsız olur.' diyor. Öğretmenin en uygun yaklaşımı hangisidir?",
+     "o": [
+      "Ağır metal atıklarının seyreltilse de çevrede birikebileceğini açıklayıp çözeltiyi etiketli uygun atık kabına koydurmak",
+      "Çözeltiyi çöp kutusuna dökmesini söylemek",
+      "Çözeltiyi kaynatıp buharlaştırmasını söylemek",
+      "Atığı başka bir öğrencinin çözeltisiyle karıştırmasını istemek",
+      "Can'ın önerisinin doğru olduğunu söylemek"
+     ],
+     "a": 0,
+     "e": "Seyreltme, ağır metallerin toplam miktarını azaltmaz; bu maddeler suda ve canlılarda birikebilir. Laboratuvar atıkları türlerine göre ayrılmış, etiketli kaplarda toplanmalı ve uygun yöntemle bertaraf edilmelidir. Rastgele karıştırma beklenmedik tepkimelere yol açabilir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Banu Hanım atomun yapısını anlatırken 'Atom bir güneş sistemine benzer; çekirdek güneş, elektronlar gezegenlerdir.' analojisini kullanıyor. Glynn'in analojiyle öğretim modeline göre öğretmenin bu analojiden sonra mutlaka yapması gereken adım hangisidir?",
+     "o": [
+      "Başka bir analoji vermeden konuyu kapatmak",
+      "Analojinin bozulduğu noktaları (elektronların belirli yörüngelerde dolanmaması, elektronlar arası itme gibi) öğrencilerle açıkça belirlemek",
+      "Analojiyi tekrar ederek ezberletmek",
+      "Analojinin her yönüyle doğru olduğunu vurgulamak",
+      "Analojiyi sınavda sormak"
+     ],
+     "a": 1,
+     "e": "Analojiyle öğretim modelinin basamakları hedef kavramı tanıtma, kaynak durumu hatırlatma, ilgili özellikleri belirleme, benzerlikleri eşleştirme, analojinin bozulduğu yerleri belirtme ve sonuç çıkarmadır. Bozulma noktaları tartışılmazsa öğrenci elektronları gezegenler gibi belirli yörüngelerde dolanan cisimler sanabilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Tülay Hanım 'Asit' kavramına ilişkin öğrencilerin bilişsel yapısını belirlemek için 'asit' sözcüğünü bir dakika içinde beş kez alt alta yazdırıp her birinin yanına akla gelen ilk kavramları yazmalarını istiyor. Bu ölçme aracı aşağıdakilerden hangisidir?",
+     "o": [
+      "V diyagramı",
+      "Kelime ilişkilendirme testi",
+      "Yapılandırılmış grid",
+      "Kavram karikatürü",
+      "Tanılayıcı dallanmış ağaç"
+     ],
+     "a": 1,
+     "e": "Kelime ilişkilendirme testinde anahtar kavram sayfada alt alta tekrar yazılır, öğrenci sınırlı sürede aklına gelen kavramları yazar. Yanıtlar kavramlar arasındaki bağlantıları ve bilişsel yapıyı gösterir; örneğin 'asit' için yalnız 'tehlike' ve 'yakıcı' yazılması günlük yaşama dayalı sınırlı bir yapıya işaret eder.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nihat Bey öğrencilerinin stokiyometri problemlerini formüllerle hatasız çözdüğünü, ancak aynı tepkimeyi tanecik çizimleriyle gösteren bir soruda hangi maddenin artacağını bulamadıklarını fark ediyor. Bu durum hakkında aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "Öğrencilerin matematik bilgisi eksiktir.",
+      "Tanecik çizimleri kimya öğretiminde kullanılmamalıdır.",
+      "Öğrenciler konuyu tam olarak anlamıştır; tanecik sorusu gereksizdir.",
+      "Algoritmik problem çözme başarısı kavramsal anlamayı garanti etmez; öğretimde tanecik düzeyi ile sembolik düzey arasındaki bağlantı ayrıca kurulmalıdır.",
+      "Öğrencilerin dikkat eksikliği vardır."
+     ],
+     "a": 3,
+     "e": "Kimya eğitimi araştırmaları, öğrencilerin sayısal (algoritmik) soruları çözebildiği hâlde aynı kavramın tanecik düzeyindeki sorularında başarısız olabildiğini göstermiştir. Bu, sembolik işlem becerisinin tanecik düzeyindeki anlamdan kopuk kazanılabildiğine işaret eder; Johnstone'un düzeyleri arasında açık geçişler bu nedenle gereklidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Ece '2H₂ + O₂ → 2H₂O' denklemini tanecik düzeyinde çizerken H₂O'daki 2 alt indisini 'iki su molekülü' olarak yorumlayıp her molekülü tek bir H ve tek bir O ile gösteriyor. Öğretmenin bu karışıklığı gidermek için en uygun etkinliği hangisidir?",
+     "o": [
+      "Katsayıları silmesini söylemek",
+      "Yalnız sembolik denklemler üzerinde alıştırma yaptırmak",
+      "Molekül modelleriyle tepkimeyi kurdurup katsayının molekül sayısını, alt indisin bir moleküldeki atom sayısını gösterdiğini denklemle eşleştirmek",
+      "Denklemi denkleştirme kurallarını ezberletmek",
+      "Tanecik çizimlerini yasaklamak"
+     ],
+     "a": 2,
+     "e": "Katsayı ile alt indisin karıştırılması sembolik düzeyin 'dil' zorluğundandır. Somut molekül modelleriyle 2 su molekülünün her birinde 2 H ve 1 O atomu bulunduğunun gösterilmesi, sembolik gösterimin tanecik anlamını netleştirir ve Johnstone'un düzeyleri arasında köprü kurar.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Mehmet, kimyasal sembollerle çalışırken 'Co' ile 'CO'yu aynı madde sanıyor. Bu hata hangi temsil düzeyindeki zorluğu gösterir?",
+     "o": [
+      "Duyuşsal tutum sorunu",
+      "Laboratuvar güvenliği eksikliği",
+      "Makroskobik düzeydeki gözlem zorluğu",
+      "Sembolik düzeydeki dil ve gösterim zorluğu",
+      "Psikomotor beceri eksikliği"
+     ],
+     "a": 3,
+     "e": "Co kobalt elementinin sembolüdür; CO ise bir karbon ve bir oksijen atomundan oluşan karbon monoksit molekülüdür. Büyük-küçük harf kuralı sembolik düzeyin dilbilgisidir. Sembolik dil kimyanın 'yabancı dil' gibi algılanmasının nedenlerinden biridir ve açıkça öğretilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Johnstone'un bilgi işleme modeline göre kimya derslerinde öğrencinin çalışma belleğinin aşırı yüklenmesini azaltmak için aşağıdakilerden hangisi önerilmez?",
+     "o": [
+      "Bir düzeyden diğerine açık ve aşamalı geçişler yapmak",
+      "Yeni kavramı makroskobik, tanecik ve sembolik düzeylerde aynı anda ve yoğun biçimde sunmak",
+      "Gereksiz ayrıntıları (gürültüyü) azaltıp önemli bilgiyi (sinyali) öne çıkarmak",
+      "Öğrencinin ön bilgisini harekete geçirmek",
+      "Bilgiyi anlamlı küçük parçalar halinde sunmak"
+     ],
+     "a": 1,
+     "e": "Johnstone'a göre çalışma belleğinin kapasitesi sınırlıdır; üç düzeyin aynı anda sunulması bu kapasiteyi aşar. Ön bilgi algı filtresi olarak önemliyi seçmeye yardım eder; bilginin parçalara ayrılması ve gürültünün azaltılması yükü hafifletir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hakan Bey bir kimya sorusunda öğrencilerinin çözümle ilgisiz ayrıntılara (deney kabının rengi, tarihî bilgiler) takıldığını, önemli verileri ise fark etmediğini görüyor. Johnstone'un modeline göre öğrencilerin önemli bilgiyi seçmesini en çok belirleyen etken hangisidir?",
+     "o": [
+      "Sınıfın fiziksel ortamı",
+      "Sorunun yazı karakterinin büyüklüğü",
+      "Uzun süreli bellekteki ilgili ön bilgi ve kavramların algı filtresi olarak işlev görmesi",
+      "Öğrencinin el yazısı",
+      "Sorunun sayfadaki yeri"
+     ],
+     "a": 2,
+     "e": "Johnstone'un modelinde algı filtresi, uzun süreli bellekteki bilgilerle yönlendirilir: Öğrenci neyin önemli olduğunu bildiği ölçüde 'sinyali' 'gürültüden' ayırır. Ön bilgisi zayıf öğrenci ilgisiz ayrıntılara takılır ve çalışma belleği gereksiz bilgiyle dolar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Merve Hanım 'Su arıtımı' bağlamıyla başladığı ünitede öğrencileri gruplara ayırıyor; her grup farklı bir arıtma yöntemini (çöktürme, süzme, klorlama) araştırıp diğer gruplara öğretiyor ve sonunda birlikte bir arıtma düzeneği tasarlıyorlar. REACT stratejisinde öğrencilerin birbirlerinden öğrenmesi ve ortak ürün oluşturması hangi basamaktır?",
+     "o": [
+      "İşbirliği",
+      "Uygulama",
+      "İlişkilendirme",
+      "Deneyimleme",
+      "Transfer"
+     ],
+     "a": 0,
+     "e": "REACT stratejisinde işbirliği, öğrencilerin paylaşarak, tartışarak ve birlikte çalışarak öğrenmesidir. İlişkilendirme yaşamla bağ kurma, deneyimleme etkinlikle keşfetme, uygulama öğrenileni kullanma, transfer ise yeni bağlama aktarmadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Kaan Bey öğrencilerine sonucu önceden söylemeden 'Tuzun suda çözünmesi sırasında sıcaklık nasıl değişir?' sorusunu ve deney yönergesini veriyor; öğrenciler farklı tuzlarla ölçüm yapıp verilerden genelleme üretmeye çalışıyor. Domin'in sınıflamasına göre bu laboratuvarın yaklaşımı ve yöntemi hangisidir?",
+     "o": [
+      "Tümevarımsal yaklaşım, öğrencinin geliştirdiği yöntem",
+      "Yaklaşım ve yöntem belirsizdir",
+      "Tümevarımsal yaklaşım, verilen yöntem",
+      "Tümdengelimsel yaklaşım, verilen yöntem",
+      "Tümdengelimsel yaklaşım, öğrencinin geliştirdiği yöntem"
+     ],
+     "a": 2,
+     "e": "Öğrenciler verilerden genel bir ilkeye doğru ilerledikleri için yaklaşım tümevarımsaldır; yönerge öğretmence verildiği için yöntem verilmiştir. Domin'e göre bu özellikler keşfedici laboratuvarı tanımlar. Öğrenci yöntemi kendisi tasarlasaydı sorgulama ya da problem temelli laboratuvar söz konusu olurdu.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Nermin Hanım öğrencilerine 'Laboratuvarda bulunan etiketi silinmiş beş beyaz katı maddeyi, verilen ayıraçlar ve bildiğiniz kimyasal özellikler yardımıyla tanımlayın.' görevini veriyor; öğrenciler yöntemlerini kendileri planlıyor. Domin'in sınıflamasına göre bu etkinlik hangi laboratuvar stiline en uygundur?",
+     "o": [
+      "Gösteri deneyi",
+      "Doğrulama laboratuvarı",
+      "Yemek tarifi laboratuvarı",
+      "Keşfedici laboratuvar",
+      "Problem temelli laboratuvar"
+     ],
+     "a": 4,
+     "e": "Problem temelli laboratuvarda sonuç (maddeler belli bir kümeden) öğretmence bilinir, yaklaşım öğrencinin bildiği ilkeleri uygulamaya dayandığından tümdengelimseldir ve yöntem öğrenci tarafından geliştirilir. Keşfedici laboratuvarda ise yöntem verilir ve yaklaşım tümevarımsaldır.",
+     "l": 3
+    },
+    {
+     "q": "Probleme dayalı öğrenme yaklaşımıyla işlenen bir kimya dersinde öğretmenin rolü aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencileri hiçbir yönlendirme yapmadan tamamen kendi hâline bırakmak",
+      "Problemin çözümünü baştan anlatıp öğrencilerin not almasını sağlamak",
+      "Yalnız sonuçları puanlamak",
+      "Problemi öğrencilerin yerine çözmek",
+      "Senaryoyu sunup öğrencilerin öğrenme ihtiyaçlarını belirlemelerine ve araştırmalarına rehberlik etmek"
+     ],
+     "a": 4,
+     "e": "Probleme dayalı öğrenmede gerçek yaşama ilişkin yapılandırılmamış bir senaryo öğrenmenin başlangıcıdır. Öğrenciler 'Ne biliyoruz, neyi öğrenmemiz gerekiyor?' sorularıyla öğrenme hedeflerini belirler; öğretmen bilgi aktarıcı değil, sorularla süreci yönlendiren bir rehberdir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Selim Bey derse dikkat çekmek için renkli alevler ve köpüren tepkimelerden oluşan bir gösteri yapıyor; ancak sonrasında gösterideki olayları hiç açıklamadan konu anlatımına geçiyor. Bu uygulamaya yöneltilebilecek en önemli eleştiri hangisidir?",
+     "o": [
+      "Gösteri deneyleri kimya derslerinde hiçbir zaman kullanılmamalıdır.",
+      "Gösteri, kavramlarla ilişkilendirilmediği ve öğrencinin düşünmesi istenmediği için yalnız eğlence işlevi görmüş, öğrenmeye katkısı sınırlı kalmıştır.",
+      "Öğrenciler gösteriden önce sınav olmalıydı.",
+      "Gösteride yalnız tek bir renk kullanılmalıydı.",
+      "Gösteri çok kısa sürmüştür."
+     ],
+     "a": 1,
+     "e": "Gösteri deneyleri ilgi uyandırır; ancak tahmin, gözlem, açıklama ve tartışmayla kavramlara bağlanmadığında 'kimya şovu' olarak kalır. Örneğin alev renklerinin elektronların enerji düzeyleri arasındaki geçişlerle ilişkilendirilmesi gösteriyi öğrenme etkinliğine dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aysun Hanım, Mendeleyev'in periyodik tabloda bazı yerleri boş bırakıp henüz bilinmeyen elementlerin özelliklerini öngördüğünü ve bu elementlerin daha sonra bulunduğunu anlatıyor. Bu tarihsel örnek, bilimin doğası açısından en çok hangi özelliği vurgulamak için uygundur?",
+     "o": [
+      "Bilimsel bilginin hiçbir zaman değişmediğini",
+      "Bilimsel bilginin tamamen tesadüflere dayandığını",
+      "Bilim insanlarının hiç hata yapmadığını",
+      "Bilimsel modellerin yalnız betimleme değil, sınanabilir öngörüler üretme gücüne sahip olduğunu",
+      "Bilimin yalnız deneylerle ve hayal gücü kullanılmadan ilerlediğini"
+     ],
+     "a": 3,
+     "e": "Mendeleyev'in sınıflandırması, gözlenen düzenlilikleri betimlemekle kalmamış, boşluklar için sınanabilir öngörüler üretmiştir; öngörülerin doğrulanması modelin güvenilirliğini artırmıştır. Bu örnek ayrıca bilimde yaratıcılığın ve sonradan düzeltilen hataların rolünü tartışmaya da elverişlidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gülay Hanım 'Tarımda yapay gübre kullanımı sınırlanmalı mı?' sorusuyla öğrencilerini tartıştırıyor; öğrenciler nitratların suda çözünürlüğü, ötrofikasyon ve gıda üretimi verilerini kullanarak görüşlerini savunuyor. Bu etkinlik en çok hangi amaca hizmet eder?",
+     "o": [
+      "Tartışmanın sonunda öğretmenin görüşünün kabul ettirilmesi",
+      "Öğrencilerin gübre formüllerini ezberlemesi",
+      "Kimya bilgisinin toplumsal bir sorunda kanıta dayalı karar vermede kullanılması",
+      "Kimya bilgisinin toplumsal konulardan ayrı tutulması",
+      "Öğrencilerin tarım mesleğine yönlendirilmesi"
+     ],
+     "a": 2,
+     "e": "Sosyobilimsel konular kimya-teknoloji-toplum-çevre ilişkisini gerçek bir ikilem üzerinden ele alır. Öğrenciler kimyasal bilgiyi kanıt olarak kullanır, farklı görüşleri değerlendirir ve gerekçeli karar verir; bu, kimya programındaki bilimsel okuryazarlık hedefiyle doğrudan örtüşür.",
+     "l": 2
+    },
+    {
+     "q": "Görme yetersizliği olan öğrenci Arda, sınıfındaki molekül geometrisi dersine katılıyor. Öğretmen Zafer Bey'in Arda için yapabileceği en uygun düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Arda'yı dersten muaf tutmak",
+      "Arda'ya yalnız yazılı notları fotokopi olarak vermek",
+      "Dokunarak incelenebilen üç boyutlu molekül modelleri kullanmak ve görsel bilgileri sözlü olarak ayrıntılı betimlemek",
+      "Arda'nın dersi yalnız dinlemesini, etkinliklere katılmamasını istemek",
+      "Konuyu Arda için tamamen atlamak"
+     ],
+     "a": 2,
+     "e": "Kapsayıcı eğitimde öğretim, öğrencinin katılımını sağlayacak biçimde uyarlanır. Dokunsal modeller bağ açılarını ve geometriyi algılamayı sağlar; görsel içeriğin sözlü betimlenmesi bilgiye erişimi artırır. Muafiyet ya da edilgen katılım öğrenme fırsatını ortadan kaldırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen İlhan Bey laboratuvar dersinde öğrencilerin 'güvenlik gözlüğü takma, ısıtılan tüpün ağzını kimseye çevirmeme, ölçümü göz hizasında okuma, deney sonrası tezgâhı temizleme' davranışlarını gözleyerek 'evet/hayır' biçiminde işaretliyor. Kullanılan ölçme aracı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yapılandırılmış grid",
+      "Dereceli puanlama anahtarı",
+      "Kavram haritası",
+      "Ürün dosyası",
+      "Kontrol listesi"
+     ],
+     "a": 4,
+     "e": "Kontrol listesi, gözlenmesi beklenen davranışların var olup olmadığını 'evet/hayır' biçiminde kaydeder. Davranışların niteliğini düzeylere göre puanlamak gerekseydi dereceli puanlama anahtarı kullanılırdı. Laboratuvar becerilerinin gözlemle ölçülmesinde kontrol listesi pratik bir araçtır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Pelin Hanım yıl boyunca öğrencilerinden laboratuvar raporlarını, kavram haritalarını, düzeltilmiş ödevlerini ve her ünite sonunda 'Bu ünitede neyi öğrendim, neyi zorlandım?' yansıtma yazılarını bir dosyada toplamalarını istiyor. Bu uygulamanın temel amacı hangisidir?",
+     "o": [
+      "Öğrencilerin ödevlerini arşivlemekten başka bir amacı yoktur",
+      "Öğrencinin gelişimini zaman içinde izlemek ve öz değerlendirme becerisini geliştirmek",
+      "Öğretmenin değerlendirme yapmasını gereksiz kılmak",
+      "Öğrencileri tek bir sınavla sıralamak",
+      "Yalnız ünite sonu başarısını ölçmek"
+     ],
+     "a": 1,
+     "e": "Ürün dosyası, öğrencinin çalışmalarının amaçlı bir derlemesidir; süreç ve gelişimin izlenmesine, öğrencinin kendi öğrenmesi üzerine düşünmesine olanak verir. Yansıtma yazıları dosyayı bir arşiv olmaktan çıkarıp öz değerlendirme aracına dönüştürür.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hülya Hanım, 'Kimyasal tepkimelerde enerji' konusunda öğrencileri dört kişilik ana gruplara ayırıyor; her gruptan bir öğrenci ekzotermik tepkimeler, endotermik tepkimeler, bağ enerjileri ve günlük yaşam örnekleri konularından birini uzman gruplarında çalışıp ana grubuna dönerek öğretiyor. Bu teknik aşağıdakilerden hangisidir?",
+     "o": [
+      "Birleştirme (jigsaw)",
+      "Düz anlatım",
+      "Akran değerlendirme",
+      "Gösterip yaptırma",
+      "Beyin fırtınası"
+     ],
+     "a": 0,
+     "e": "Birleştirme tekniğinde konu parçalara ayrılır; her öğrenci kendi parçasını uzman grubunda öğrenir ve ana grubuna öğretir. Bu yapı olumlu bağımlılık ve bireysel sorumluluk sağlar; ana gruptaki herkes konunun tamamını öğrenmek için diğerlerine bağımlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Oğuz Bey bir dönem boyunca 'Doğrulama' türü laboratuvar deneylerini, hiç değiştirmeden, sonuçları ders kitabında yazılı yönergelerle yaptırmıştır. Sonraki dönem için deneyleri sorgulamaya dayalı hale getirmek istiyor. Aşağıdaki değişikliklerden hangisi bu amaca en uygundur?",
+     "o": [
+      "Deneyleri sonucu önceden verilmeyen bir araştırma sorusuyla başlatıp öğrencilerden değişkenleri belirlemelerini ve yöntemi planlamalarını istemek",
+      "Deney sonuçlarını dersin başında tahtaya yazmak",
+      "Yönergedeki adımların sayısını artırmak",
+      "Deneyleri öğretmenin gösteri olarak yapması",
+      "Deney raporunun sayfa sayısını artırmak"
+     ],
+     "a": 0,
+     "e": "Doğrulama deneyini sorgulamaya dönüştürmenin anahtarı, sonucu önceden vermemek ve öğrenciye karar verme sorumluluğu (soru, değişken, yöntem) aktarmaktır. Yönergeyi uzatmak ya da sonucu baştan söylemek 'yemek tarifi' niteliğini pekiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Laboratuvarda bir sıvıyı deney tüpünde ısıtırken uyulması gereken kurallarla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Tüp eğik tutulmalıdır.",
+      "Tüpün yalnız bir kısmı dolu olmalıdır.",
+      "Tüpün ağzı kimseye çevrilmemelidir.",
+      "Tüp dik tutulmalı ve alev tüpün yalnız tabanına sabit olarak uygulanmalıdır.",
+      "Tüp hafifçe sallanarak ısının dağılması sağlanmalıdır."
+     ],
+     "a": 3,
+     "e": "Tüp eğik tutulur, hafifçe sallanır ve ağzı kimseye çevrilmez; böylece sıvının ani kaynayarak fışkırması önlenir. Tüpün dik tutulup tabanın sabit bir noktadan ısıtılması yerel aşırı ısınmaya ve sıvının dışarı sıçramasına yol açabilir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Selin bir çözeltinin hacmini dereceli silindirde ölçerken gözünü sıvı yüzeyinin üstüne getirip yukarıdan bakıyor. Öğretmen hangi uyarıyı yapmalıdır?",
+     "o": [
+      "Dereceli silindir yatay tutularak okunmalıdır.",
+      "Hacim ölçümünde göz hizası önemli değildir.",
+      "Menisküsün en üst noktası okunmalıdır.",
+      "Göz menisküs hizasına getirilmeli; su gibi sıvılarda menisküsün en alt noktası okunmalıdır.",
+      "Yukarıdan bakmak her zaman en doğru ölçümü verir."
+     ],
+     "a": 3,
+     "e": "Göz menisküs hizasından yukarıda ya da aşağıda olursa paralaks hatası oluşur. Su gibi camı ıslatan sıvılarda menisküs içbükeydir ve en alt noktası okunur. Bu ayrıntı, ölçme becerisinin laboratuvar öğretiminde açıkça kazandırılması gerektiğini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Fatma Hanım sanal laboratuvar ortamında öğrencilerine derişik nitrik asitle ilgili bir tepkimeyi farklı derişim ve sıcaklıklarda tekrar tekrar denetiyor. Bu tercih için en güçlü gerekçe aşağıdakilerden hangisidir?",
+     "o": [
+      "Sanal laboratuvarın gerçek laboratuvarın tamamen yerine geçmesi",
+      "Sanal ortamda ölçüm hatası olmadığı için sonuçların gerçekten daha doğru olması",
+      "Öğrencilerin hiçbir zaman gerçek laboratuvara girmemesi gerektiği",
+      "Sanal laboratuvarın öğretmenin dersi planlamasını gereksiz kılması",
+      "Gerçek ortamda tehlikeli olan bir deneyde değişkenlerin güvenli biçimde ve çok sayıda denemeyle incelenebilmesi"
+     ],
+     "a": 4,
+     "e": "Simülasyonlar tehlikeli, pahalı ya da uzun süren deneylerde değişken denetimini güvenle sağlar. Ancak gerçek laboratuvarın psikomotor beceri, güvenlik alışkanlığı ve gerçek veri deneyimi kazandırma işlevinin yerini tamamen almaz; idealleştirilmiş sonuçlar da gerçek ölçümle karşılaştırılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Recep Bey 'Gazlar' konusunda balonun sıcak ve soğuk suda hacim değiştirmesini gösterdikten sonra öğrencilere tanecik hareketini gösteren bir animasyon izletiyor ve en son V/T = sabit ilişkisini yazıyor. Öğretmenin izlediği sıra hangi ilkeye uygundur?",
+     "o": [
+      "Yalnız tanecik düzeyinde öğretme",
+      "Üç düzeyi aynı anda sunma",
+      "Makroskobik düzeyden başlayıp tanecik düzeyine, ardından sembolik düzeye geçme",
+      "Yalnız formülle öğretme",
+      "Sembolik düzeyden başlayıp makroskobik düzeye geçme"
+     ],
+     "a": 2,
+     "e": "Johnstone'a göre öğretim öğrencinin doğrudan algılayabildiği makroskobik olaydan başlamalı, ardından tanecik düzeyindeki açıklamaya ve sembolik gösterime aşamalı olarak geçilmelidir. Bu sıra çalışma belleği yükünü azaltır ve düzeyler arasında anlamlı bağlantı kurar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Derya Hanım su molekülünü önce Lewis yapısıyla, sonra top-çubuk modeliyle, en son boşluk dolduran modelle gösteriyor ve öğrencilerden her modelin neyi iyi gösterdiğini, neyi gösteremediğini tablo halinde yazmalarını istiyor. Bu uygulamanın öğrencide geliştirmeyi amaçladığı temel anlayış hangisidir?",
+     "o": [
+      "Yalnız tek bir modelin doğru, diğerlerinin yanlış olduğu",
+      "Her modelin gerçeğin belirli yönlerini öne çıkaran sınırlı bir temsil olduğu ve amaca göre seçildiği",
+      "Lewis yapısının molekülün gerçek fotoğrafı olduğu",
+      "Modellerin kimyada gereksiz olduğu",
+      "Üç modelin birbirinin aynısı olduğu"
+     ],
+     "a": 1,
+     "e": "Lewis yapısı değerlik elektronlarını ve bağları, top-çubuk modeli bağ açılarını ve geometriyi, boşluk dolduran model atomların göreli büyüklüğünü ve molekülün genel biçimini daha iyi gösterir. Modellerin karşılaştırılması öğrencinin modelleri gerçeğin kopyası sanmasını önler ve model kavramını geliştirir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Yaşar Bey öğrencilerinden bir kimyasal tepkime hakkında 'iddia, kanıt ve gerekçe' içeren kısa bir açıklama yazmalarını istiyor. Öğrenci Nisa 'Magnezyum şeridi seyreltik asitte gaz çıkardı (kanıt), bu nedenle bir kimyasal değişim oldu (iddia).' yazıyor. Toulmin modeline göre açıklamada eksik olan öğe hangisidir?",
+     "o": [
+      "Kanıtın iddiayı neden desteklediğini açıklayan gerekçe (örneğin yeni bir maddenin oluşmasının kimyasal değişimin ölçütü olması)",
+      "Deney malzemeleri listesi",
+      "İddia",
+      "Veri",
+      "Gözlem"
+     ],
+     "a": 0,
+     "e": "Toulmin modelinde veri (kanıt) ile iddia arasındaki bağı kuran gerekçedir. Nisa gaz çıkışını gözlemiş ve iddiasını yazmış, ancak gaz çıkışının neden kimyasal değişime işaret ettiğini açıklamamıştır. Gerekçe, yeni bir maddenin (hidrojen gazı) oluşumunun kimyasal değişimin ölçütü olduğunu belirtmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Ortaöğretim kimya öğretim programının yaklaşımına en uygun öğrenme etkinliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnız çoktan seçmeli test çözmek",
+      "Ders kitabındaki tanımları deftere aynen yazmak",
+      "Evde kullanılan temizlik maddelerinin asitlik-bazlık özelliklerini doğal göstergeyle araştırıp sonuçları güvenli kullanım açısından tartışmak",
+      "Periyodik tablodaki tüm elementlerin atom kütlelerini ezberlemek",
+      "Öğretmenin anlattığı konuyu sessizce dinlemek"
+     ],
+     "a": 2,
+     "e": "Kimya programı bilimsel süreç becerilerini, günlük yaşamla ilişkilendirmeyi ve kimya-toplum-çevre bağlantısını vurgular. Ev maddeleriyle yapılan güvenli bir araştırma bu ilkelerin hepsini karşılar; ezber ve edilgen dinleme programın yaklaşımıyla bağdaşmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ahmet Bey, öğrencilerinin kimya laboratuvarında deney raporlarına yalnız sonuç yazdığını, verilerini ve hesaplamalarını göstermediğini fark ediyor. Öğretmenin bu durumu düzeltmek için yapabileceği en uygun düzenleme hangisidir?",
+     "o": [
+      "Rapor yazmayı tamamen kaldırmak",
+      "Raporların yalnız sayfa sayısına göre puanlanması",
+      "Raporları hiç değerlendirmemek",
+      "Yalnız sonucun doğru olup olmadığına göre puan vermek",
+      "Veri tablosu, hesaplama, sonuç ve hata tartışması gibi ölçütleri içeren bir dereceli puanlama anahtarını deneyden önce öğrencilerle paylaşmak"
+     ],
+     "a": 4,
+     "e": "Değerlendirme ölçütlerinin önceden bilinmesi, öğrencinin neyin beklendiğini anlamasını sağlar ve öğrenmeyi yönlendirir. Analitik bir dereceli puanlama anahtarı raporun her bileşenine ayrı geri bildirim verilmesine imkân tanır.",
+     "l": 2
+    },
+    {
+     "q": "Kimya derslerinde kavram haritalarının kullanımıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Kavram haritası hem öğretim hem değerlendirme aracı olarak kullanılabilir.",
+      "Farklı kavram grupları arasındaki çapraz bağlantılar bütünleştirici anlamayı gösterir.",
+      "Hiyerarşik haritalarda genel kavramlar üstte, özel kavramlar altta yer alır.",
+      "Öğrencinin haritası eksik ya da hatalı bağlantıları ortaya çıkarabilir.",
+      "Kavram haritasında kavramlar arasındaki çizgiler üzerine bağlantı ifadesi yazılmaz; yalnız kavramlar yan yana dizilir."
+     ],
+     "a": 4,
+     "e": "Novak'ın kavram haritalarında iki kavram arasındaki çizgi üzerine yazılan bağlantı ifadesi ('... oluşturur', '... içerir') anlamlı bir önerme oluşturur. Bağlantı ifadesi olmayan bir kavram listesi, kavramlar arasındaki ilişkiyi göstermediği için kavram haritası işlevi görmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Zeynep Hanım, 'Kimyasal tepkimelerin hızı' konusunu işlerken öğrencilerinin konuyla ilgili bilgileri 'öğrenme hedefleri', 'yöntem', 'veri', 'sonuç' ve 'değer iddiası' gibi başlıklarla düzenleyen bir şema üzerinde çalışmasını istiyor; şemanın ortasında 'Sıcaklık tepkime hızını nasıl etkiler?' sorusu yer alıyor. Bu şemanın sol kolunda yer alması beklenen öğe hangisidir?",
+     "o": [
+      "Sıcaklık arttıkça hızın arttığı bilgi iddiası",
+      "Deneyin günlük yaşamdaki önemine ilişkin değer iddiası",
+      "Ölçülen süre ve sıcaklık değerleri",
+      "Çarpışma kuramı ve aktifleşme enerjisi gibi kuram ve kavramlar",
+      "Veri tablosu ve grafik"
+     ],
+     "a": 3,
+     "e": "Gowin'in V diyagramında ortada odak soru, sol kolda kavramsal öğeler (dünya görüşü, kuram, ilke, kavram), sağ kolda yöntemsel öğeler (kayıtlar, dönüşümler, bilgi ve değer iddiaları), tabanda olay ya da nesne bulunur. Çarpışma kuramı kavramsal kola aittir; veri, grafik ve iddialar yöntemsel koldadır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burcu Hanım, öğrencilerin daha önce gözlemlemediği bir olayı (bakır telin gümüş nitrat çözeltisine daldırılması) ele almadan önce onlardan ne olacağını gerekçeleriyle yazmalarını istiyor; ardından deneyi yaptırıp gözlemlerini tahminleriyle karşılaştırtıyor ve uyumsuzlukları açıklatıyor. Bu stratejinin kavram yanılgılarını ortaya çıkarmadaki üstünlüğü hangisidir?",
+     "o": [
+      "Tahminlerin notlandırılarak öğrencilerin sıralanması",
+      "Deneyin süresini kısaltması",
+      "Öğrencinin deney yapmadan sonucu ezberlemesini sağlaması",
+      "Yalnız doğru tahminde bulunan öğrencilerin ödüllendirilmesi",
+      "Gerekçeli tahminin öğrencinin ön bilgisini görünür kılması ve gözlemle çeliştiğinde bilişsel çatışma yaratması"
+     ],
+     "a": 4,
+     "e": "Tahmin-gözlem-açıklama stratejisinde gerekçe istenmesi, öğrencinin dayandığı düşünceyi açığa çıkarır. Gözlem tahminle uyuşmazsa öğrenci kendi açıklamasından hoşnutsuzluk duyar; bu da kavramsal değişim için zemin hazırlar. Amaç doğru tahmini ödüllendirmek değil, düşünceyi görünür kılmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Tuncay Bey, kimya laboratuvarında her deneyin başında öğrencilere kullanılacak kimyasalların tehlike bilgilerini Güvenlik Bilgi Formlarından buldurup kısa bir risk değerlendirmesi tablosu doldurtuyor. Bu uygulamanın öğrencilere kazandırması beklenen en önemli beceri hangisidir?",
+     "o": [
+      "Laboratuvar araçlarının adlarını sayma",
+      "Kimyasallarla çalışmadan önce tehlikeleri belirleyip uygun önlemleri planlama alışkanlığı",
+      "Kimyasalların formüllerini ezberleme",
+      "Deneyi daha hızlı bitirme",
+      "Deney sonuçlarını önceden tahmin etme"
+     ],
+     "a": 1,
+     "e": "Risk değerlendirmesi, tehlikenin belirlenmesi, maruz kalma yollarının düşünülmesi ve koruyucu önlemlerin planlanmasını içerir. Bu alışkanlık yalnız okul laboratuvarında değil, kimyasallarla karşılaşılan her ortamda güvenli davranışın temelidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kübra Hanım, 'Çözeltiler' ünitesinin başında öğrencilerine bir kavram karikatürü gösteriyor: Bir karakter 'Şeker suda kaybolur.', diğeri 'Şeker suda küçük parçalara ayrılıp su molekülleri arasına dağılır.', üçüncüsü 'Şeker suyla tepkimeye girip yeni bir madde oluşturur.' diyor. Bu etkinliğin ünite başında kullanılmasının temel amacı hangisidir?",
+     "o": [
+      "Ünite sonu başarısını puanlamak",
+      "Öğrencilerin ön bilgilerini ve olası yanılgılarını ortaya çıkarıp tartışmayı başlatmak",
+      "Derse mizah katmanın dışında bir amacı yoktur",
+      "Öğrencilere doğru yanıtı ezberletmek",
+      "Öğrencilerin çizim becerisini geliştirmek"
+     ],
+     "a": 1,
+     "e": "Kavram karikatürleri farklı görüşleri karşı karşıya getirerek öğrencinin hangi görüşe neden katıldığını tartışmasını sağlar. Ünite başında kullanıldığında tanılayıcı bir araçtır; öğretmen öğrencilerin düşüncelerini görüp öğretimini bunlara göre planlar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Cengiz Bey, öğrencilerinden 'Kimyasal bağlar' ünitesinde öğrendiklerini, ünite sonunda kendi hazırlayacakları bir sunumla sınıfa anlatmalarını istiyor ve sunumları önceden açıklanmış ölçütlere göre puanlıyor. Bu ölçme yaklaşımı aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Performansa dayalı değerlendirme",
+      "Çoktan seçmeli test",
+      "Eşleştirme testi",
+      "Doğru-yanlış testi",
+      "Tanılayıcı değerlendirme"
+     ],
+     "a": 0,
+     "e": "Performansa dayalı değerlendirmede öğrenciden bilgisini bir ürün ya da gösterimle ortaya koyması istenir ve bu performans önceden belirlenmiş ölçütlere göre puanlanır. Sunum, poster, deney tasarımı gibi görevler bu kapsamdadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nazım Bey sınıfına yeni bir laboratuvar yönergesi getiriyor ve öğrencilerden ilk iş olarak laboratuvarda göz duşunun, yangın battaniyesinin ve yangın söndürücünün yerini belirleyip bir krokiye işaretlemelerini istiyor. Bu uygulamanın amacı hangisidir?",
+     "o": [
+      "Öğrencilerin çizim becerisini geliştirmek",
+      "Kimyasalların formüllerini öğretmek",
+      "Laboratuvarın boyutlarını ölçmek",
+      "Acil durumda güvenlik ekipmanlarına hızlı ulaşılabilmesini sağlamak",
+      "Öğrencilerin dikkatini dağıtmak"
+     ],
+     "a": 3,
+     "e": "Kaza anında saniyeler önemlidir; güvenlik ekipmanının yerinin önceden bilinmesi hızlı müdahaleyi sağlar. Bu nedenle laboratuvar güvenliği eğitimi kuralların yanında ekipmanların yerinin ve kullanımının öğretilmesini de kapsar.",
+     "l": 1
+    },
+    {
+     "q": "Kimya öğretiminde bağlam temelli yaklaşımla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Öğrencilerin kimyaya ilgisini artırmayı amaçlar.",
+      "Öğrenmenin başlangıç noktası öğrencinin yaşamıyla ilgili bir bağlamdır.",
+      "Öğrenilenlerin farklı bağlamlara aktarılması teşvik edilir.",
+      "Kavramlar bağlamı anlamak için ihtiyaç duyulduğunda tanıtılır.",
+      "Bağlam temelli yaklaşımda kavramlar önce ayrıntılı biçimde öğretilir, bağlam ise ünitenin sonunda bir uygulama örneği olarak verilir."
+     ],
+     "a": 4,
+     "e": "Bağlam temelli yaklaşımda bağlam süs olarak sona eklenmez; öğrenmenin başlangıç noktasıdır ve kavramlar 'bilme ihtiyacı' doğduğunda öğretilir. Kavramların önce verilip bağlamın sona eklenmesi geleneksel 'uygulamalı örnek' yaklaşımıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ferhat Bey stokiyometri problemlerinde öğrencilerinin 'hangi sayıyı neyle böleceğini' ezberlemeye çalıştığını görünce, her ara sonucu birimiyle birlikte yazdırıp 'g CaCO₃ × (1 mol CaCO₃ / 100 g CaCO₃) × (1 mol CO₂ / 1 mol CaCO₃)' biçiminde birimlerin birbirini götürdüğü dönüşüm zincirleri kurduruyor. Bu yaklaşımın öğrenmeye temel katkısı hangisidir?",
+     "o": [
+      "Öğrencinin mol kavramını hiç öğrenmeden sonuca ulaşmasını sağlaması",
+      "Her dönüşüm adımının anlamını birimler ve mol oranı üzerinden görünür kılarak işlemlerin gerekçesini anlamayı desteklemesi",
+      "Birimlerin kimya problemlerinde önemsiz olduğunu göstermesi",
+      "Problemi yalnız ezber formülle çözmeyi kolaylaştırması",
+      "Kimyasal denklemi denkleştirme gereğini ortadan kaldırması"
+     ],
+     "a": 1,
+     "e": "Birim çarpanları (faktör-etiket) yöntemi, her adımda hangi niceliğin hangi niceliğe dönüştürüldüğünü gösterir; mol oranı denkleştirilmiş denklemden gelir. Böylece öğrenci işlemi ezberlenmiş bir sıra değil, anlamlı dönüşümler zinciri olarak görür. Yöntem mol kavramının ve denkleştirilmiş denklemin yerini almaz, onları kullanır.",
+     "l": 3
     }
    ]
   },
@@ -946,6 +1531,591 @@
      "a": 2,
      "e": "Erime maddenin bütününe ait bir değişimdir; moleküller yumuşamaz (I yanılgı: makro özelliği taneciğe yükleme). Katılarda tanecikler bulundukları yerde titreşir; tamamen hareketsiz değildir (IV yanılgı). II ve III bilimsel olarak doğru tanecik açıklamalarıdır.",
      "l": 3
+    },
+    {
+     "q": "Öğrenci Aylin 'Mum yandıkça eriyip küçülüyor; demek ki yanmada madde yok olur.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Kapalı bir kapta yakılan mumun yanma öncesi ve sonrası toplam kütlesini tartıp ürünlerin gaz olarak ortama karıştığını tartışmak",
+      "Mumun erime sıcaklığını ölçmek",
+      "Mumun rengini ve kokusunu gözlemlemek",
+      "Yanma tanımını ezberletmek",
+      "Mumu açık havada yakıp yalnız kalan kısmı tartmak"
+     ],
+     "a": 0,
+     "e": "Yanmada mum (yakıt) oksijenle tepkimeye girer ve karbondioksit ile su buharı gibi gaz ürünler oluşur; kütle korunur ama ürünler görünmez olduğundan madde 'yok olmuş' sanılır. Kapalı kapta tartım toplam kütlenin değişmediğini gösterir. Açık havada kalan mumun tartılması ise yanılgıyı güçlendirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kadir 'Demir paslanınca bir kısmı dökülüp gittiği için kütlesi azalır.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanabileceği en uygun deney hangisidir?",
+     "o": [
+      "Pasın rengini gözlemlemek",
+      "Paslı bir çiviyi zımparalayıp tartmak",
+      "Pas önleyici boya sürmek",
+      "Nemli bir kapta bekletilen demir yününün paslanmadan önceki ve sonraki kütlesini (dökülen parçalar dâhil) tartarak karşılaştırmak",
+      "Demirin erime sıcaklığını ölçmek"
+     ],
+     "a": 3,
+     "e": "Paslanmada demir, havadaki oksijen ve su ile birleşerek yeni bir madde oluşturur; bu nedenle katının kütlesi artar. Dökülen pas dâhil tartıldığında artış görülür ve öğrencinin 'madde kaybı' beklentisiyle çelişir. Zımparalama ise pası uzaklaştırdığı için yanıltıcıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Özge 'Gazların kütlesi yoktur; bu yüzden balonu şişirmek ağırlığını değiştirmez.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Gazların hacmini ölçmek",
+      "Balonu şişirip havaya bırakmak",
+      "Gaz tanımını ezberletmek",
+      "Duyarlı terazide boş bir sprey kutusu ya da sıkıştırılmış hava ile doldurulmuş bir topun hava eklenmeden ve eklendikten sonraki kütlelerini karşılaştırmak",
+      "Balonun rengini değiştirmek"
+     ],
+     "a": 3,
+     "e": "Gazlar maddedir ve kütleleri vardır. Sıkıştırılmış hava eklenen kabın kütlesinin artması bunu doğrudan gösterir. Balonun havaya bırakılması ya da yüzmesi kaldırma kuvveti nedeniyle 'gazın kütlesi yok' düşüncesini güçlendirebilir; bu nedenle duyarlı terazi ve sabit hacimli kap tercih edilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Kerim 'Şeker suda erir.' diyor ve erime ile çözünmeyi aynı olay olarak açıklıyor. Öğretmenin vurgulaması gereken ayrım hangisidir?",
+     "o": [
+      "İki olay aynıdır, yalnız adları farklıdır.",
+      "Erime iki madde, çözünme tek madde gerektirir.",
+      "Erime yalnız metallerde görülür.",
+      "Çözünme her zaman kimyasal bir değişimdir.",
+      "Erime bir maddenin ısı alarak katıdan sıvıya geçmesidir; çözünme ise bir maddenin taneciklerinin başka bir madde içinde dağılmasıdır ve iki madde gerektirir."
+     ],
+     "a": 4,
+     "e": "Günlük dildeki 'şeker suda erir' ifadesi iki farklı olayın karıştırılmasına yol açar. Erime tek bir maddenin hâl değişimidir ve belirli bir sıcaklıkta gerçekleşir; çözünmede çözünen tanecikler çözücü tanecikleri arasında dağılır. Buz kalıbının erimesi ile şekerin oda sıcaklığındaki sudaki davranışının karşılaştırılması ayrımı netleştirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Nehir doymuş tuz çözeltisinin dibinde kalan tuzu görünce 'Daha hızlı ve uzun karıştırırsam hepsi çözünür.' diyor. Bu yanılgının kaynağı ve uygun yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Çözeltinin buharlaştırılmadığı düşüncesi; çözeltiyi kaynatmak",
+      "Karıştırmanın sıcaklığı düşürdüğü düşüncesi; termometreyle ölçmek",
+      "Doymuş çözeltinin tanımının bilinmemesi; tanımı ezberletmek",
+      "Tuzun suda hiç çözünmediğinin düşünülmesi; tuzun çözünürlüğünü yazdırmak",
+      "Çözünme hızı ile çözünürlüğün karıştırılması; aynı sıcaklıkta karıştırmanın yalnız çözünme süresini etkilediğini, çözünebilecek miktarı değiştirmediğini deneyle göstermek"
+     ],
+     "a": 4,
+     "e": "Karıştırma ve tanecik boyutu çözünme hızını etkiler; çözünürlük ise belirli sıcaklıkta belirli miktar çözücüde çözünebilecek en fazla madde miktarıdır. Doymuş çözeltiyi ne kadar karıştırırsak karıştıralım aynı sıcaklıkta dipteki fazla tuz çözünmez; bu deney iki kavramı ayırt ettirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Selin 'Hava bir bileşiktir, çünkü azot ve oksijen gibi farklı maddelerden oluşur.' diyor. Öğretmenin bu yanılgıyı gidermek için vurgulaması gereken ölçüt hangisidir?",
+     "o": [
+      "Havanın bileşenleri belirli bir oranda kimyasal olarak birleşmemiştir, oranı değişebilir ve fiziksel yöntemlerle ayrılabilir; bu nedenle hava bir karışımdır.",
+      "Hava saf maddedir çünkü renksizdir.",
+      "Hava bileşiktir çünkü gaz hâlindedir.",
+      "Hava tek bir elementtir.",
+      "İki ya da daha fazla madde içeren her şey bileşiktir."
+     ],
+     "a": 0,
+     "e": "Bileşikte elementler belirli oranda kimyasal bağlarla birleşir ve bileşik yeni özellikler kazanır; karışımda bileşenler özelliklerini korur, oranı değişebilir ve fiziksel yöntemlerle ayrılabilir. Selin 'birden fazla bileşen' ölçütünü bileşiğe genellemektedir. Havanın sıvılaştırılıp ayrımsal damıtmayla bileşenlerine ayrılması bu ayrım için iyi bir örnektir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ali 'Elektronlar çekirdeğin etrafında, gezegenlerin Güneş etrafında döndüğü gibi belirli dairesel yollarda döner.' diyor. Bu yanılgının en olası kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mol kavramının düzine benzetmesi",
+      "Ders kitaplarında ve görsellerde sıkça kullanılan, sınırları tartışılmayan atom-güneş sistemi benzetmesi ve Bohr modeline ait çizimler",
+      "Laboratuvardaki güvenlik kuralları",
+      "Günlük dildeki 'ısı' sözcüğü",
+      "Asit-baz göstergelerinin renkleri"
+     ],
+     "a": 1,
+     "e": "Bohr modelinin yörünge çizimleri ve güneş sistemi benzetmesi tarihsel ve öğretimsel olarak yararlıdır; ancak sınırları tartışılmazsa öğrenci elektronların belirli dairesel yollarda dolandığını düşünür. Modern modelde elektronların konumu olasılıkla, orbitallerle betimlenir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Doğan 'Klor-35 ve klor-37 farklı kütle numaralarına sahip olduğu için farklı elementlerdir.' diyor. Öğretmenin bu yanılgıyı gidermek için kullanması gereken temel ölçüt hangisidir?",
+     "o": [
+      "Bir elementi elektron sayısı belirler; iyonlar farklı elementtir.",
+      "Bir elementi kütle numarası belirler.",
+      "Bir elementi belirleyen proton sayısıdır; proton sayısı aynı, nötron sayısı farklı atomlar aynı elementin izotoplarıdır.",
+      "İzotoplar farklı kimyasal özellikler gösteren farklı elementlerdir.",
+      "Bir elementi nötron sayısı belirler."
+     ],
+     "a": 2,
+     "e": "Elementin kimliği atom numarasıyla (proton sayısıyla) belirlenir. İki klor izotopunun da 17 protonu vardır, nötron sayıları farklıdır. Kimyasal özellikler büyük ölçüde elektron dizilimine bağlı olduğundan izotopların kimyasal davranışları çok benzerdir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Burcu 'CO₂ molekülündeki C=O bağları polar olduğuna göre CO₂ molekülü de polardır.' diyor. Öğretmenin bu yanılgıyı ele alırken kullanabileceği en uygun yaklaşım hangisidir?",
+     "o": [
+      "Bağ polarlığı ile molekül polarlığını ayırıp molekül geometrisinin bağ dipollerinin birbirini sıfırlayıp sıfırlamadığını belirlediğini molekül modeli ve vektörlerle göstermek",
+      "Polarlığın yalnız atom sayısına bağlı olduğunu belirtmek",
+      "Molekül geometrisinin polarlıkla ilgisi olmadığını söylemek",
+      "CO₂'nin iyonik bir bileşik olduğunu açıklamak",
+      "Bağ polar ise molekülün de her zaman polar olduğunu söylemek"
+     ],
+     "a": 0,
+     "e": "CO₂ doğrusal bir moleküldür; iki C=O bağının dipolleri eşit büyüklükte ve zıt yönlü olduğundan birbirini sıfırlar ve molekül apolardır. Su ise açısal geometrisi nedeniyle polardır. Bağ polarlığından molekül polarlığına geçişte geometrinin rolü öğretimde açıkça ele alınmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Emre 'Su molekülündeki O–H bağı bir hidrojen bağıdır; su kaynayınca bu hidrojen bağları kopar ve H ile O ayrılır.' diyor. Bu ifadede birleşen iki yanılgı hangisidir?",
+     "o": [
+      "Mol ile kütleyi karıştırma ve suyun gaz olduğunu düşünme",
+      "Elektron ile protonu karıştırma ve suyun element olduğunu düşünme",
+      "Molekül içi kovalent bağı moleküller arası hidrojen bağıyla karıştırma ve hâl değişiminde molekül içi bağların koptuğunu düşünme",
+      "Erime ile çözünmeyi karıştırma ve suyun karışım olduğunu düşünme",
+      "Asit ile bazı karıştırma ve nötralleşmede pH'ın 7 olduğunu düşünme"
+     ],
+     "a": 2,
+     "e": "Su molekülündeki O–H bağı kovalent bir bağdır; hidrojen bağı ise bir su molekülünün H atomu ile komşu molekülün O atomu arasındaki moleküller arası etkileşimdir. Kaynamada moleküller arası etkileşimler zayıflar ve aşılır, H₂O molekülleri bozulmadan gaz hâline geçer. Bu iki yanılgı tanecik çizimleriyle birlikte ele alınmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Leyla 'Bir maddenin kaynama noktası yalnızca molekül kütlesine bağlıdır; molekül kütlesi büyük olanın kaynama noktası her zaman daha yüksektir.' diyor. Öğretmenin bu genellemeyi sorgulatmak için kullanabileceği en uygun karşılaştırma hangisidir?",
+     "o": [
+      "Suyun donma ve kaynama noktalarını karşılaştırmak",
+      "Molekül kütlesi küçük olan suyun kaynama noktasının molekül kütlesi daha büyük olan hidrojen sülfürünkinden yüksek olmasını tartıştırmak",
+      "Aynı maddenin farklı miktarlarının kaynama noktasını karşılaştırmak",
+      "Yalnız soy gazların kaynama noktalarını karşılaştırmak",
+      "Metan ile etanın kaynama noktalarını karşılaştırmak"
+     ],
+     "a": 1,
+     "e": "Molekül kütlesi London kuvvetlerini etkiler; ancak kaynama noktasını moleküller arası etkileşimlerin toplam gücü belirler. Su, hidrojen bağları nedeniyle daha ağır olan H₂S'den çok daha yüksek sıcaklıkta kaynar. Metan-etan ya da soy gaz karşılaştırmaları ise Leyla'nın kuralını doğrular, çatışma yaratmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Murat 'Katalizör tepkimeye hiç katılmaz; yalnızca kabın içinde durur ve tepkimeyi hızlandırır.' diyor. Doğru açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "Katalizör tepkimede tükenen bir girendir.",
+      "Katalizör tepkimenin entalpisini değiştirir.",
+      "Katalizör tepkime mekanizmasına katılır, daha düşük aktifleşme enerjili bir yol sağlar ve tepkime sonunda değişmeden geri kazanılır.",
+      "Katalizör ürün miktarını artırır.",
+      "Katalizör yalnız endotermik tepkimeleri hızlandırır."
+     ],
+     "a": 2,
+     "e": "Katalizör ara basamaklarda tepkimeye katılır ve sonunda yeniden oluştuğu için net olarak tükenmez. Aktifleşme enerjisi daha düşük bir yol sunarak hızı artırır; tepkime entalpisini ve denge konumunu değiştirmez. 'Hiç katılmaz' ifadesi katalizörü bir seyirci gibi gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci İrem 'Ekzotermik tepkimeler ısı verdiği için sıcaklık artınca hızları azalır.' diyor. Öğretmenin bu yanılgıyı gidermek için vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Ekzotermik tepkimeler sıcaklıktan bağımsız olarak her zaman hızlıdır.",
+      "Tepkime hızı sıcaklık arttıkça hem ekzotermik hem endotermik tepkimelerde artar; ekzotermik ya da endotermik olma, hızı değil denge konumunu ve enerji değişimini belirler.",
+      "Endotermik tepkimeler sıcaklık artınca yavaşlar.",
+      "İrem'in görüşü doğrudur; sıcaklık yalnız endotermik tepkimeleri hızlandırır.",
+      "Sıcaklığın tepkime hızına hiçbir etkisi yoktur."
+     ],
+     "a": 1,
+     "e": "Sıcaklık arttığında aktifleşme enerjisini aşabilen taneciklerin oranı artar; bu, tüm tepkimelerin hızını artırır. İrem, Le Chatelier ilkesinin denge konumuna ilişkin sonucu (ekzotermik tepkimede sıcaklık artışı dengeyi girenler yönüne kaydırır) hız kavramıyla karıştırmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Yusuf 'Ekzotermik tepkimeler kendiliğinden gerçekleşir, endotermik tepkimeler ise hiçbir zaman kendiliğinden gerçekleşmez.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için en uygun örneği hangisidir?",
+     "o": [
+      "Amonyum nitratın suda çözünürken ortamı soğutması (kendiliğinden yürüyen endotermik bir süreç)",
+      "Suyun donması",
+      "Metan gazının yanması",
+      "Sodyumun suyla tepkimesi",
+      "Asit ile bazın nötralleşmesi"
+     ],
+     "a": 0,
+     "e": "Bir sürecin kendiliğinden yürümesi yalnız entalpi değişimine değil, entropi değişimi ve sıcaklığa da bağlıdır. Amonyum nitratın çözünmesi endotermiktir ama düzensizliğin artması nedeniyle kendiliğinden gerçekleşir (soğuk kompreslerde kullanılır). Diğer seçenekler ekzotermik süreçlerdir ve yanılgıyı doğrular.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Zehra 'Kapalı bir kaptaki denge sistemine sıcaklık değiştirilirse denge kayar ama denge sabiti K aynı kalır.' diyor. Doğru açıklama hangisidir?",
+     "o": [
+      "Basınç artışı her zaman K'yı küçültür.",
+      "Derişim, basınç ve hacim değişiklikleri K'yı değiştirmez; ancak sıcaklık değişimi K'nın değerini değiştirir.",
+      "Katalizör eklemek K'yı büyütür.",
+      "Derişim değişikliği K'yı değiştirir, sıcaklık değiştirmez.",
+      "Hiçbir etken K'yı değiştirmez."
+     ],
+     "a": 1,
+     "e": "Denge sabiti belirli bir sıcaklık için tanımlanır. Derişim ya da basınç değişikliğinde sistem aynı K değerine ulaşacak biçimde yeniden dengelenir; sıcaklık değişikliğinde ise K'nın kendisi değişir (endotermik tepkimede sıcaklık artışı K'yı büyütür). Katalizör K'yı etkilemez.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Hande 'Bazik bir çözeltide hiç H⁺ (H₃O⁺) iyonu bulunmaz; asidik çözeltide de hiç OH⁻ iyonu bulunmaz.' diyor. Bu yanılgıyı gidermek için en uygun açıklama hangisidir?",
+     "o": [
+      "Hande'nin görüşü doğrudur.",
+      "Bazik çözeltide yalnız H⁺ iyonu bulunur.",
+      "İyonların varlığı çözeltinin rengine bağlıdır.",
+      "Asidik çözeltilerde hiç iyon bulunmaz.",
+      "Sulu çözeltilerde suyun iyonlaşması nedeniyle her iki iyon da her zaman bulunur; çözeltinin asidik ya da bazik olması bu iyonlardan hangisinin derişiminin daha büyük olduğuna bağlıdır."
+     ],
+     "a": 4,
+     "e": "Suyun kendi kendine iyonlaşması nedeniyle 25 °C'de sulu çözeltilerde [H₃O⁺][OH⁻] çarpımı sabittir. Bazik çözeltide OH⁻ derişimi daha büyüktür ama H₃O⁺ iyonları da çok küçük derişimde bulunur. Bu ilişki pH ve pOH kavramlarının temelini oluşturur.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Taner 'pH değeri 3 olan çözelti ile pH değeri 4 olan çözelti arasında çok küçük bir fark vardır; birinin asitliği diğerinden yalnız biraz fazladır.' diyor. Öğretmenin bu yanılgıyı gidermek için en uygun etkinliği hangisidir?",
+     "o": [
+      "pH değerlerini toplayıp ortalamasını aldırmak",
+      "pH ölçeğinin 0'dan 14'e kadar olduğunu ezberletmek",
+      "Bir asit çözeltisini adım adım onar kat seyrelterek her adımda pH'ı ölçtürmek ve pH'daki 1 birimlik değişimin H₃O⁺ derişiminde 10 katlık değişime karşılık geldiğini tablo üzerinde göstermek",
+      "Yalnız turnusol kâğıdıyla asit-baz ayrımı yaptırmak",
+      "Asitlerin tadına bakmasını söylemek"
+     ],
+     "a": 2,
+     "e": "pH logaritmik bir ölçektir: pH = −log[H₃O⁺]. pH 3 olan çözeltide H₃O⁺ derişimi pH 4 olan çözeltinin 10 katıdır. Doğrusal ölçek alışkanlığı bu yanılgıyı doğurur; ardışık seyreltme ve ölçüm, logaritmik ilişkiyi somut veriyle gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Cansu 'Bütün tuzlar sofra tuzu gibi nötrdür; suda çözündüklerinde pH her zaman 7 olur.' diyor. Öğretmenin bu genellemeyi sorgulatmak için kullanabileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Tuz tanımını ezberletmek",
+      "Yalnız sodyum klorür çözeltisinin pH'ını ölçtürmek",
+      "Tuzların erime noktalarını karşılaştırmak",
+      "Tuzların kristal biçimlerini mikroskopla incelemek",
+      "Sodyum klorür, sodyum asetat (ya da karbonat) ve amonyum klorür çözeltilerinin pH'ını ölçtürüp sonuçları tuzu oluşturan asit ve bazın kuvvetiyle ilişkilendirmek"
+     ],
+     "a": 4,
+     "e": "Kuvvetli asit ve kuvvetli bazdan oluşan NaCl gibi tuzlar nötr çözelti verir; ancak zayıf asit-kuvvetli baz tuzları (sodyum asetat) bazik, kuvvetli asit-zayıf baz tuzları (amonyum klorür) asidik çözelti oluşturur. Cansu tek bir prototip örneği bütün tuzlara genellemektedir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arda 'Katı sodyum klorür iyonlardan oluştuğu için elektriği iyi iletir.' diyor. Öğretmenin bu yanılgıyı gidermek için en uygun deneyi hangisidir?",
+     "o": [
+      "İyonik bağın tanımını ezberletmek",
+      "NaCl'nin formülünü yazdırmak",
+      "Yalnız NaCl çözeltisinin iletkenliğini test etmek",
+      "Katı NaCl, saf su ve NaCl çözeltisinin iletkenliğini basit bir devre ve ampulle sırayla test ettirip sonuçları iyonların hareket edebilirliğiyle açıklatmak",
+      "NaCl kristalini büyüteçle incelemek"
+     ],
+     "a": 3,
+     "e": "Elektrik iletimi için yüklü taneciklerin hareket edebilmesi gerekir. Katı NaCl'de iyonlar örgüde sabit konumlarda olduğu için iletkenlik yoktur; sulu çözeltide ya da erimiş hâlde iyonlar serbestçe hareket ettiği için iletkenlik vardır. Karşılaştırmalı deney, 'iyon varsa iletir' genellemesini 'hareketli iyon varsa iletir' biçiminde düzeltir.",
+     "l": 1
+    },
+    {
+     "q": "Bir televizyon reklamında 'Ürünümüz hiçbir kimyasal içermez.' sözünü duyan öğrenci Sena, 'Kimyasal maddeler zararlıdır, doğal maddeler ise zararsızdır.' diyor. Öğretmenin bu yanılgıyı ele alırken vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Yalnız laboratuvarda üretilen maddeler kimyasaldır.",
+      "Doğal maddelerin hiçbiri zehirli değildir.",
+      "Kimyasal maddelerin hepsi yapaydır.",
+      "Su ve vitaminler dâhil bütün maddeler kimyasaldır; bir maddenin zararlı olup olmaması doğal ya da yapay olmasına değil, türüne ve miktarına bağlıdır.",
+      "Sena'nın görüşü doğrudur."
+     ],
+     "a": 3,
+     "e": "Günlük dil ve reklamlar 'kimyasal' sözcüğünü 'yapay ve zararlı' anlamında kullanır; bu, yaygın bir yanılgı kaynağıdır. Kimyasal madde, belirli bileşime sahip her maddedir. Bazı bitki toksinleri gibi doğal maddeler çok zehirli olabilirken birçok sentetik madde güvenlidir; belirleyici olan madde ve doz ilişkisidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Furkan gaz yasalarıyla ilgili bir problemde sıcaklık 10 °C'den 20 °C'ye çıktığında gazın hacminin iki katına çıkacağını söylüyor. Bu hatanın kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Gaz yasalarında mutlak sıcaklık (Kelvin) kullanılması gerektiğini göz ardı edip Celsius değerleriyle orantı kurması",
+      "Gazın kütlesini hesaplamaması",
+      "Hacim birimini yanlış yazması",
+      "Mol sayısını değiştirmesi",
+      "Basıncın sabit olmadığını varsayması"
+     ],
+     "a": 0,
+     "e": "Sabit basınçta hacim mutlak sıcaklıkla doğru orantılıdır. 10 °C = 283 K ve 20 °C = 293 K olduğundan hacim yaklaşık %3,5 artar, iki katına çıkmaz. Celsius ölçeğinin sıfırı keyfî bir başvuru noktasıdır; orantı ancak mutlak sıfırdan başlayan Kelvin ölçeğiyle kurulabilir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Gamze 'Derişik çözelti doymuş çözeltidir; seyreltik çözelti de doymamış çözeltidir.' diyor. Öğretmenin bu karışıklığı gidermek için kullanabileceği en uygun örnek hangisidir?",
+     "o": [
+      "Doymuş çözelti tanımını ezberletmek",
+      "Yalnız şeker çözeltileriyle çalışmak",
+      "Çözünürlüğü çok düşük bir maddenin doymuş çözeltisinin aynı zamanda seyreltik olabileceğini, çözünürlüğü yüksek bir maddenin ise derişik olduğu hâlde doymamış olabileceğini örneklerle göstermek",
+      "Çözeltinin rengine bakarak derişimi belirlemek",
+      "Derişik ve doymuş kavramlarının aynı olduğunu söylemek"
+     ],
+     "a": 2,
+     "e": "Derişik-seyreltik ayrımı çözünen miktarının göreli büyüklüğüyle, doymuş-doymamış ayrımı ise o sıcaklıktaki çözünürlük sınırına ulaşılıp ulaşılmadığıyla ilgilidir. Az çözünen bir maddenin doymuş çözeltisi seyreltiktir; çok çözünen bir maddenin derişik çözeltisi henüz doymamış olabilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Oğuz elektroliz hücresini incelerken 'Katot her zaman pozitif kutuptur, çünkü galvanik hücrede katot pozitifti.' diyor. Öğretmenin vurgulaması gereken temel ilke hangisidir?",
+     "o": [
+      "Katot her hücrede pozitif kutuptur.",
+      "Elektroliz hücresinde katot ve anot yoktur.",
+      "Katot her hücrede indirgenmenin olduğu elektrottur; işareti hücre türüne göre değişir: galvanik hücrede pozitif, elektroliz hücresinde negatiftir.",
+      "Katot yükseltgenmenin olduğu elektrottur.",
+      "Katodun işareti elektrodun metal türüne bağlıdır."
+     ],
+     "a": 2,
+     "e": "Anot ve katot tanımları işarete değil, gerçekleşen yarı tepkimeye dayanır: anot yükseltgenme, katot indirgenme elektrodudur. Elektroliz hücresinde dış güç kaynağının negatif ucu katoda bağlıdır ve elektronlar katoda buradan gelir. İşaretin tanım gibi ezberlenmesi bu yanılgıyı doğurur.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Begüm 'Organik bileşikler yalnızca canlılar tarafından üretilebilir; laboratuvarda organik madde elde edilemez.' diyor. Öğretmenin bu yanılgıyı tarihsel bir örnekle sorgulatması için en uygun konu hangisidir?",
+     "o": [
+      "Wöhler'in inorganik kabul edilen bir maddeden üreyi laboratuvarda sentezlemesi ve yaşam gücü görüşünün sorgulanması",
+      "Rutherford'un altın levha deneyi",
+      "Lavoisier'nin yanma deneyleri",
+      "Dalton'un atom kuramı",
+      "Mendeleyev'in periyodik tabloyu düzenlemesi"
+     ],
+     "a": 0,
+     "e": "Begüm'ün düşüncesi tarihteki yaşam gücü (vitalizm) görüşüne benzer. Wöhler'in üreyi laboratuvarda elde etmesi bu görüşün sorgulanmasında önemli bir dönüm noktası olarak anılır. Bugün organik kimya, karbon bileşiklerinin kimyası olarak tanımlanır ve sayısız organik madde laboratuvarda sentezlenir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Tuğba 'Mol yalnızca atomlar için kullanılır; molekül ya da iyon sayısı mol ile ifade edilemez.' diyor. Öğretmenin bu yanılgıyı gidermek için en uygun yaklaşımı hangisidir?",
+     "o": [
+      "Mol kavramını öğretimden çıkarmak",
+      "Mol'ün bir kütle birimi olduğunu belirtmek",
+      "Mol'ün yalnız gazlar için kullanıldığını söylemek",
+      "Mol'ü yalnız element sembolleriyle kullanmak",
+      "Mol'ün bir sayma birimi olduğunu, atom, molekül, iyon ya da formül birimi gibi her türlü tanecik için kullanılabileceğini örneklerle göstermek"
+     ],
+     "a": 4,
+     "e": "Mol, SI'da madde miktarı birimidir ve Avogadro sayısı kadar taneciği ifade eder; taneciğin türü belirtilmelidir (1 mol Na⁺ iyonu, 1 mol H₂O molekülü gibi). 1 mol H₂O'da 1 mol O atomu ve 2 mol H atomu bulunduğunun gösterilmesi tanecik türünü belirtmenin önemini vurgular.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kaan 'Periyodik tabloda atom numarası arttıkça atom yarıçapı her zaman büyür.' diyor. Öğretmenin bu genellemeyi sorgulatmak için kullanabileceği en uygun veri hangisidir?",
+     "o": [
+      "Aynı grupta yukarıdan aşağıya atom yarıçapının arttığını gösteren tablo",
+      "Elementlerin keşif tarihleri",
+      "Soy gazların kaynama noktaları tablosu",
+      "Aynı periyotta soldan sağa doğru atom numarası artarken atom yarıçaplarının küçüldüğünü gösteren bir tablo",
+      "Elementlerin renkleri"
+     ],
+     "a": 3,
+     "e": "Aynı periyotta soldan sağa proton sayısı artar ama elektronlar aynı ana enerji düzeyine eklenir; artan etkin çekirdek yükü elektronları çekirdeğe yaklaştırır ve yarıçap küçülür. Gruptaki artış Kaan'ın kuralını doğrular; periyottaki eğilim ise genellemeyle çelişen kanıttır.",
+     "l": 1
+    },
+    {
+     "q": "Kimyada kavram yanılgılarının kaynaklarıyla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "'Bakır atomları turuncu renklidir.' düşüncesi — Makroskobik özelliğin taneciğe yüklenmesi",
+      "'Atom oktete ulaşmak ister.' anlatımı — Antropomorfik (insana benzeterek) açıklama",
+      "'Kimyasal maddeler zararlıdır.' düşüncesi — Reklam ve medyanın dili",
+      "Kaynayan sudaki kabarcıkların hava olduğunu düşünme — Matematikteki oran-orantı bilgisinin eksikliği",
+      "'Şeker suda erir.' ifadesi — Günlük dilin etkisi"
+     ],
+     "a": 3,
+     "e": "Kaynayan sudaki kabarcıkları hava sanmak, sudan önce görülen hava kabarcıklarına ilişkin günlük gözlemden ve sıvının gaz hâline geçtiğinin düşünülmemesinden kaynaklanır; oran-orantı bilgisiyle ilgisi yoktur. Diğer eşleştirmeler alan yazındaki yaygın açıklamalarla uyumludur.",
+     "l": 2
+    },
+    {
+     "q": "Dört aşamalı bir kimya tanı testinde öğrenci birinci aşamada doğru cevabı seçip 'eminim' demiş; üçüncü aşamada yanlış gerekçeyi seçip dördüncü aşamada yine 'eminim' demiştir. Bu yanıt örüntüsü en iyi nasıl yorumlanır?",
+     "o": [
+      "Öğrencinin durumu bilgi eksikliğidir.",
+      "Öğrenci doğru cevaba yanlış bir akıl yürütmeyle ulaşmıştır ve gerekçesinden emin olduğu için bu bir yanılgı olarak değerlendirilmelidir (yanlış pozitif).",
+      "Bu yanıt örüntüsü yanlış negatif olarak sınıflanır.",
+      "Öğrenci tahminde bulunmuştur ve yanılgısı yoktur.",
+      "Öğrencinin bilimsel anlayışı tamdır."
+     ],
+     "a": 1,
+     "e": "Doğru cevap ile yanlış gerekçenin birlikte seçilmesi yanlış pozitif örüntüsüdür; öğrencinin gerekçesinden emin olması bunun tutarlı bir yanılgı olduğunu gösterir. Yalnız cevaba bakan bir test bu öğrenciyi başarılı sayardı. Yanlış negatif, yanlış cevap-doğru gerekçe örüntüsüdür.",
+     "l": 3
+    },
+    {
+     "q": "Kimyada kavram yanılgılarını ortaya çıkarmak için öğrenciden bir olayı (örneğin tuzun suda çözünmesini) tanecik düzeyinde çizmesinin ve çizimini açıklamasının istenmesi hangi açıdan en yararlıdır?",
+     "o": [
+      "Öğrencinin formül ezberini ölçmesi",
+      "Öğrencinin resim yeteneğini ölçmesi",
+      "Öğrencinin çoktan seçmeli maddelerde görünmeyen tanecik düzeyindeki zihinsel modelini doğrudan ortaya koyması",
+      "Kısa sürede çok sayıda öğrenciye uygulanıp otomatik puanlanabilmesi",
+      "Puanlamasının çok kolay ve tamamen nesnel olması"
+     ],
+     "a": 2,
+     "e": "Tanecik çizimleri öğrencinin zihnindeki modeli görünür kılar: Örneğin NaCl çözeltisinde bitişik Na–Cl çiftleri çizilmesi iyonların ayrışmadığı düşüncesini gösterir. Bu araç derinlemesine tanı sağlar; ancak puanlaması yorum gerektirir ve otomatik değildir.",
+     "l": 2
+    },
+    {
+     "q": "Posner ve arkadaşlarının kavramsal değişim modelinde 'kavramsal ekoloji' kavramı neyi ifade eder?",
+     "o": [
+      "Laboratuvardaki atık yönetimini",
+      "Öğrencinin yeni bir kavramı benimseyip benimsememesini etkileyen mevcut bilgileri, inançları, analojileri ve epistemolojik görüşlerinin bütününü",
+      "Kimyasal maddelerin çevreye etkilerini",
+      "Sınıfın fiziksel düzenini",
+      "Öğretmenin kullandığı ders kitaplarını"
+     ],
+     "a": 1,
+     "e": "Kavramsal ekoloji, öğrencinin zihnindeki kavramların içinde yer aldığı bağlamdır: Önceki deneyimler, metafizik inançlar, bilginin doğasına ilişkin görüşler ve kullandığı benzetmeler. Yeni bir kavramın akla yatkın görünmesi bu ekolojiyle uyumuna bağlıdır; bu nedenle yanılgılar tek tek değil, ilişkili oldukları yapıyla birlikte ele alınmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Selma Hanım kimyasal denge yanılgısını gidermek için bir bilgisayar simülasyonunda öğrencilere A ⇌ B tepkimesini tanecik düzeyinde izletiyor; ekranda ileri ve geri tepkime hızlarının grafikleri ile tanecik sayıları da görünüyor. Bu simülasyonun 'Dengede tepkime durur.' yanılgısını gidermedeki en güçlü yönü hangisidir?",
+     "o": [
+      "Makroskobik olarak değişmeyen derişimlerin arkasında tanecik düzeyinde her iki yönde süren dönüşümleri ve eşit hızları aynı anda göstermesi",
+      "Tepkimenin renkli görüntülerle eğlenceli hâle getirilmesi",
+      "Öğrencinin denge sabitini ezberlemesini sağlaması",
+      "Denge kavramının matematiksel ifadesini gereksiz kılması",
+      "Öğrencinin hiçbir yönlendirme olmadan simülasyonu kullanabilmesi"
+     ],
+     "a": 0,
+     "e": "Dengenin dinamik doğası makroskobik düzeyde gözlenemez; derişimler sabit kaldığı için öğrenci tepkimenin durduğunu sanır. Simülasyon tanecik düzeyindeki sürekli dönüşümü ve eşit hızları makroskobik verilerle birlikte göstererek düzeyler arası bağlantıyı kurar. Etkili olması için yönlendirici sorularla kullanılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Necla 'Buz eriyince ortama ısı verir; bu yüzden içeceklerimizi soğutur.' diyor. Doğru açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "Buz eriyince içeceğe soğuk verir.",
+      "Buz erirken çevresinden ısı alır; içeceğin soğumasının nedeni bu ısı alışverişidir.",
+      "Buzun erimesi enerji değişimi içermez.",
+      "Buz yalnız kimyasal tepkimeyle soğutur.",
+      "Buz erirken ısı verir ve içeceği ısıtır."
+     ],
+     "a": 1,
+     "e": "Erime endotermik bir hâl değişimidir; buz eriyebilmek için çevresinden (içecekten) ısı alır ve içeceğin sıcaklığı düşer. 'Soğuğun geçmesi' ifadesi ise günlük dilden kaynaklanan başka bir yanılgıdır; aktarılan şey ısıdır ve sıcak cisimden soğuk cisme doğru akar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Alper 'Bir elementin atomları da o elementin kendisi gibi davranır; örneğin tek bir kükürt atomu sarı renklidir ve kötü kokar.' diyor. Bu yanılgıyı gidermek için öğretmenin vurgulaması gereken ilke hangisidir?",
+     "o": [
+      "Atomlar yalnız renk özelliğini taşır.",
+      "Atomların hiçbir özelliği yoktur.",
+      "Her atom elementin makroskobik özelliklerinin tümünü taşır.",
+      "Kükürt atomu ısıtılınca renk değiştirir.",
+      "Renk, koku, erime noktası gibi özellikler çok sayıda taneciğin bir aradayken ortaya çıkan makroskobik özelliklerdir; tek bir atoma yüklenemez."
+     ],
+     "a": 4,
+     "e": "Makroskobik özelliklerin taneciklere yüklenmesi kimyadaki en yaygın yanılgılardandır. Bir maddenin rengi ışıkla çok sayıda taneciğin etkileşiminden doğar; tek bir atom için 'renk' anlamlı değildir. Johnstone'un makro ve tanecik düzeylerinin açıkça ayrılması bu yanılgıyı önlemeye yardım eder.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Cem Bey 'Kimyasal bağlar' ünitesinde öğrencilerine 'Atomlar kararlı olmak için ne yapar?' diye sorduğunda öğrencilerin çoğu 'Atomlar mutlu olmak için elektron alıp verir.' yanıtını veriyor. Öğretmenin bu antropomorfik dili düzeltmek için en uygun yaklaşımı hangisidir?",
+     "o": [
+      "Bağların neden oluştuğunu hiç açıklamamak",
+      "Öğrencilere bağ türlerinin adlarını ezberletmek",
+      "Antropomorfik dili kullanmaya devam etmek, çünkü öğrenciler kolay anlıyor",
+      "Bağ oluşumunu çekim-itme kuvvetleri ve sistemin enerjisinin düşmesi ile açıklamak; insan özelliklerine dayalı ifadelerin bilimsel açıklama olmadığını tartıştırmak",
+      "Atomların gerçekten duyguları olduğunu söylemek"
+     ],
+     "a": 3,
+     "e": "Antropomorfik açıklamalar başlangıçta kolaylık sağlasa da öğrencinin bağ oluşumunu bir istek ya da amaçla açıklamasına yol açar. Bilimsel açıklamada bağ, çekirdekler ve elektronlar arasındaki elektrostatik etkileşimler sonucu sistemin enerjisinin düşmesiyle oluşur. Bu dil, ünite boyunca tutarlı biçimde kullanılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aslı Hanım, iyonik bileşiklerde ayrık molekül yanılgısını gidermek için öğrencilere NaCl'nin üç boyutlu örgü modelini inceletiyor ve 'Bu modelde bir NaCl molekülünü gösterebilir misiniz?' diye soruyor. Bu sorunun öğrencide yaratması beklenen durum hangisidir?",
+     "o": [
+      "Her iyonun birden fazla zıt yüklü iyonla çevrili olduğunu fark ederek ayrık molekül fikrinin örgü yapısıyla uyuşmadığını görmesi",
+      "Örgü modelinin yanlış olduğuna karar vermesi",
+      "NaCl'nin formülünü ezberlemesi",
+      "İyonik ve kovalent bağı aynı sanması",
+      "NaCl molekülünü kolayca bulup göstermesi"
+     ],
+     "a": 0,
+     "e": "NaCl örgüsünde her Na⁺ iyonu altı Cl⁻ iyonuyla, her Cl⁻ iyonu altı Na⁺ iyonuyla çevrilidir; ayrık bir 'NaCl molekülü' yoktur. Öğrencinin molekül aramaya çalışırken bunu bulamaması bilişsel çatışma yaratır ve formülün iyonların oranını gösteren bir formül birimi olduğunu anlamasını sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Kenan Bey öğrencilerinin 'Asitler her zaman sıvıdır.' yanılgısını fark ediyor. Bu yanılgıyı gidermek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Asitlerin tadına bakmalarını istemek",
+      "Sitrik asit gibi katı bir asidi suda çözdürüp göstergeyle asidik özelliğini gözletmek ve hidrojen klorürün oda sıcaklığında gaz olduğunu tartışmak",
+      "Asit tanımını ezberletmek",
+      "Yalnız sıvı asitlerle deney yapmak",
+      "Asitlerin hepsinin zehirli olduğunu söylemek"
+     ],
+     "a": 1,
+     "e": "Asitlik maddenin fiziksel hâliyle değil, sulu çözeltide H₃O⁺ iyonu oluşturma (ya da proton verme) özelliğiyle ilgilidir. Sitrik asit katı, hidrojen klorür ise oda koşullarında gazdır. Laboratuvarda asitlerle çoğunlukla sulu çözelti olarak çalışılması bu yanılgıyı besler.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Pınar Hanım kimyasal tepkimelerde kütlenin korunumunu öğretirken bazı öğrencilerinin 'Gaz çıkan tepkimelerde kütle korunmaz.' dediğini görüyor. Önce açık bir kapta sirke ile karbonatı tepkimeye sokup terazide kütlenin azaldığını gösteriyor; ardından aynı tepkimeyi ağzına balon geçirilmiş bir şişede tekrarlatıyor. Bu iki aşamalı etkinliğin öğretimsel değeri hangisidir?",
+     "o": [
+      "Açık kaptaki deneyin hatalı olduğunu göstermesi",
+      "Gazların kütlesi olmadığını kanıtlaması",
+      "Öğrencilerin yanılgısını doğrulaması",
+      "Öğrencinin gözlemlediği kütle kaybının gazın sistemden kaçmasından kaynaklandığını, kapalı sistemde kütlenin korunduğunu kendi gözlemiyle karşılaştırarak anlamasını sağlaması",
+      "Kütlenin korunumu yasasının yalnız katılar için geçerli olduğunu göstermesi"
+     ],
+     "a": 3,
+     "e": "Açık kaptaki deney öğrencinin beklentisini doğrular gibi görünür; kapalı sistemde ise kütle değişmez. İki durumun karşılaştırılması sistem kavramını ve gazların kütlesi olduğunu görünür kılar. Bu, öğrencinin gözlemini reddetmeden yeniden yorumlamasına olanak veren güçlü bir bilişsel çatışma düzenidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ece Hanım öğrencilerine bir kavramsal değişim metni okutuyor. Metin 'Birçok öğrenci kaynayan sudaki kabarcıkların hava olduğunu düşünür.' cümlesiyle başlıyor; ardından bu düşüncenin neden yetersiz olduğunu gösteren bir soru soruyor ve bilimsel açıklamayı veriyor. Metnin ilk cümlesinin işlevi hangisidir?",
+     "o": [
+      "Öğrenciyi eleştirmek",
+      "Bilimsel açıklamayı gizlemek",
+      "Metni uzatmak",
+      "Yanılgıyı pekiştirmek",
+      "Öğrencinin kendi düşüncesini fark etmesini sağlayarak mevcut kavramdan hoşnutsuzluk duyması için zemin hazırlamak"
+     ],
+     "a": 4,
+     "e": "Kavramsal değişim (çürütücü) metinleri yaygın yanılgıyı açıkça dile getirerek okuyucunun kendi düşüncesini tanımasını sağlar. Ardından gelen karşıt kanıt ve bilimsel açıklama, Posner modelindeki hoşnutsuzluk, anlaşılırlık ve akla yatkınlık koşullarını karşılamaya yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "Kimyada kavram yanılgısı ile bilgi eksikliği arasındaki farkı en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Bilgi eksikliği olan öğrenci yanlış yanıtından emindir.",
+      "İkisi arasında hiçbir fark yoktur.",
+      "Kavram yanılgısında öğrenci yanlış düşüncesinden emindir ve onu tutarlı biçimde kullanır; bilgi eksikliğinde ise öğrenci bilmediğinin farkındadır.",
+      "Kavram yanılgısı yalnız dikkatsizlikten doğar.",
+      "Bilgi eksikliği değişime dirençlidir, yanılgı kolayca düzelir."
+     ],
+     "a": 2,
+     "e": "Kavram yanılgısı yanlış, tutarlı, emin olunan ve değişime dirençli bir anlayıştır. Bilgi eksikliğinde öğrenci bilmediğini bilir ve yeni bilgiyi daha kolay kabul eder. Üç aşamalı testlerdeki eminlik aşaması bu ayrımı yapmak için kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Recep, öğretmen sabit hacimli kaba gaz eklediğinde 'Gaz tanecikleri kabın yalnız alt kısmında toplanır, çünkü gazlar ağırdır.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Gazın rengini gözlemlemek",
+      "Bir kabın köşesine bırakılan parfüm kokusunun kısa sürede tüm odaya yayılmasını gözleyip gaz taneciklerinin sürekli ve rastgele hareketle bulundukları kabı doldurduğunu tanecik çizimiyle açıklatmak",
+      "Yalnız katı ve sıvıları karşılaştırmak",
+      "Gazların tanımını ezberletmek",
+      "Gaz basıncı formülünü yazdırmak"
+     ],
+     "a": 1,
+     "e": "Gaz tanecikleri birbirinden uzak ve sürekli rastgele hareket hâlinde olduğundan bulundukları kabın tamamına yayılır. Kokunun odaya yayılması (difüzyon) bu hareketin makroskobik kanıtıdır. Tanecik çizimi bu gözlemi mikroskobik düzeyle ilişkilendirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Sevgi 'Su donunca su molekülleri katılaşıp sertleşir; buzdaki moleküller sudaki moleküllerden farklıdır.' diyor. Öğretmenin vurgulaması gereken doğru açıklama hangisidir?",
+     "o": [
+      "Hâl değişiminde moleküllerin kendisi değişmez; değişen moleküller arası uzaklık, düzen ve hareket biçimidir.",
+      "Donma sırasında su molekülleri yeni bir maddeye dönüşür.",
+      "Buz ile su farklı elementlerden oluşur.",
+      "Buzdaki moleküller daha büyüktür.",
+      "Donmada molekül içi bağlar kopar."
+     ],
+     "a": 0,
+     "e": "Su, buz ve su buharı aynı H₂O moleküllerinden oluşur. Donmada moleküller düzenli bir yapıda yerleşir ve titreşim hareketi yapar; molekülün kendisi sertleşmez ya da değişmez. 'Sertlik' gibi makroskobik özelliğin tek moleküle yüklenmesi bu yanılgının temelidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Halil Bey 'Kimyasal tepkimelerde atomlar yok olur ve yeni atomlar oluşur.' düşüncesindeki öğrencileri için bir etkinlik hazırlıyor. Aşağıdakilerden hangisi bu yanılgıyı gidermeye en uygundur?",
+     "o": [
+      "Tepkimeyi video ile izletip sonuçları söylemek",
+      "Yalnız ürünlerin formüllerini yazdırmak",
+      "Tepkimenin renk değişimini gözletmek",
+      "Tepkimenin denklemini ezberletmek",
+      "Molekül modelleriyle bir tepkimenin girenlerini kurdurup modelleri sökerek ürünleri oluşturtmak ve her atom türünün sayısının değişmediğini saydırmak"
+     ],
+     "a": 4,
+     "e": "Kimyasal tepkimede atomlar yok olmaz ya da yeniden oluşmaz; yalnızca yeniden düzenlenir ve yeni bağlar kurulur. Modellerin sökülüp yeniden birleştirilmesi atomların korunduğunu somut olarak gösterir ve denklem denkleştirmenin anlamını da açıklar.",
+     "l": 2
+    },
+    {
+     "q": "Kimyada analojilerin kavram yanılgılarını gidermede kullanımıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Kaynak durumun öğrencilerce iyi bilinmesi gerekir.",
+      "Analoji ne kadar ayrıntılı benzerlik içerirse kavram yanılgısı oluşturma riski o kadar ortadan kalkar; bu nedenle sınırlılık tartışmasına gerek yoktur.",
+      "Yanlış kullanılan analoji yeni yanılgılara yol açabilir.",
+      "Analoji, öğrencinin tanıdığı bir kaynaktan yeni bir hedef kavrama yapısal benzerlik aktarır.",
+      "Analojinin bozulduğu noktalar açıkça belirtilmelidir."
+     ],
+     "a": 1,
+     "e": "Hiçbir analoji hedef kavramla tamamen örtüşmez; benzerlik ayrıntılandıkça öğrencinin kaynağın uyumsuz özelliklerini de hedefe taşıma riski artabilir. Bu nedenle analojinin sınırları her zaman açıkça tartışılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Yeliz Hanım elektrokimya ünitesinden sonra öğrencilerin hâlâ 'Tuz köprüsünden elektronlar geçer.' dediğini fark ediyor. Daha önce yalnız doğru açıklamayı anlatmıştır. Kavramsal değişim yaklaşımına göre öğretmenin yeni planı hangisi olmalıdır?",
+     "o": [
+      "Konuyu sınavda sormamak",
+      "Aynı açıklamayı daha yüksek sesle ve daha çok tekrar ederek yeniden anlatmak",
+      "Tuz köprüsü çıkarıldığında akımın kesildiğini gösteren bir deney yaptırıp 'Elektronlar dış devreden geçebiliyorsa köprü neden gerekli?' sorusunu tartıştırmak ve köprüdeki iyon hareketini tanecik çizimiyle açıklatmak",
+      "Yanılgıyı kabul edip konuya devam etmek",
+      "Öğrencilere ezberlemeleri için kısa bir not vermek"
+     ],
+     "a": 2,
+     "e": "Yanılgılar doğru bilginin yalnızca tekrar edilmesiyle değişmez. Köprü çıkarıldığında akımın kesilmesi ve 'elektronlar zaten dış devreden geçiyorsa köprü ne işe yarar?' sorusu öğrencinin açıklamasından hoşnutsuzluk duymasını sağlar. Köprüde iyonların hareket ederek yarı hücrelerdeki yük dengesini koruduğu açıklaması bu çatışmayı çözen akla yatkın bir alternatif sunar.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Deniz 'Tuz suda çözünüp gözden kaybolduğu için bu bir kimyasal değişimdir.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için en uygun etkinliği hangisidir?",
+     "o": [
+      "Tuzlu suyun tadına baktırmak",
+      "Tuzu daha hızlı çözmek için suyu karıştırmak",
+      "Tuzun kimyasal formülünü yazdırmak",
+      "Tuzlu suyu buharlaştırma kabında ısıtıp suyun uçmasından sonra tuzun yeniden elde edildiğini gözletmek ve değişimin türünü tartıştırmak",
+      "Tuzlu suyu süzgeç kâğıdından süzmek"
+     ],
+     "a": 3,
+     "e": "Çözünmede tuzun iyonları su molekülleri arasına dağılır ama yeni bir madde oluşmaz; bu fiziksel bir değişimdir. Buharlaştırmayla tuzun aynı özellikleriyle geri kazanılması bunu gösterir. Süzme ise çözünmüş tuzu ayıramadığı için 'tuz yok oldu' düşüncesini güçlendirebilir.",
+     "l": 1
     }
    ]
   }

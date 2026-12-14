@@ -42,7 +42,7 @@ const openSources = <OpenSource>[
     license: 'CC BY 2.0 FR (Creative Commons Attribution 2.0 France)',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0/fr/',
     url: 'https://tatoeba.org',
-    used: 'Çeviri soruları: 20 dil ↔ Türkçe (YDS, YÖKDİL, YDT) ve 9 dil ↔ İngilizce (Goethe, DELF, DELE, HSK, JLPT, TOPIK...): 11.278 soru',
+    used: 'Çeviri soruları: 20 dil ↔ Türkçe (YDS, YÖKDİL, YDT) ve 9 dil ↔ İngilizce (Goethe, DELF, DELE, HSK, JLPT, TOPIK...): 26.737 soru',
     changes: 'Cümle çiftleri aynen alındı; çeldirici şıklar aynı veritabanının başka cümleleridir, sorular uzunluğa göre üç zorluk düzeyine ayrıldı. Her soruda cümle numaraları ve katkıcı adları yazar.',
     subjectIds: ['ceviri_ingilizce', 'ceviri_almanca', 'ceviri_fransizca', 'ceviri_arapca', 'ceviri_rusca', 'ceviri_cince', 'ceviri_danimarkaca', 'ceviri_ermenice', 'ceviri_gurcuce', 'ceviri_hollandaca', 'ceviri_japonca', 'ceviri_korece', 'ceviri_lehce', 'ceviri_macarca', 'ceviri_portekizce', 'ceviri_rumence', 'ceviri_ukraynaca', 'ceviri_farsca', 'ceviri_yunanca', 'ceviri_bulgarca', 'tatoeba_deu', 'tatoeba_fra', 'tatoeba_spa', 'tatoeba_ita', 'tatoeba_por', 'tatoeba_rus', 'tatoeba_cmn', 'tatoeba_jpn', 'tatoeba_kor'],
   ),

@@ -327,6 +327,11 @@ class Content {
 
   static List<Question> questionsOf(String examId) => [for (final t in topicsOf(examId)) ...t.questions];
 
+  static final Map<String, int> _counts = {};
+
+  /// Sınavın soru bankasındaki soru sayısı (tüm derslerin tüm konuları).
+  static int questionCount(String examId) => _counts[examId] ??= questionsOf(examId).length;
+
   static List<Hap> hapsOf(String examId) => [for (final t in topicsOf(examId)) ...t.haps];
 
   static Question? question(String id) {
