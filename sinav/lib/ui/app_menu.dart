@@ -26,6 +26,7 @@ import 'community_screens.dart';
 import 'daily_pack_screen.dart';
 import 'duel_screen.dart';
 import 'exam_day_screen.dart';
+import 'exam_editor.dart';
 import 'exam_picker.dart';
 import 'focus_screen.dart';
 import 'guide_screens.dart';
@@ -124,7 +125,7 @@ List<MenuGroup> appMenu(BuildContext context) {
     MenuGroup(Icons.event_note_rounded, tr('Sınav ve puan'), [
       MenuEntry(Icons.event_note_outlined, tr('Sınav takvimi'), tr('ÖSYM resmî tarihleri, başvuru ve hatırlatıcılar'), _to(const CalendarScreen()),
           keywords: 'tarih başvuru geri sayım ösym hatırlatıcı'),
-      MenuEntry(Icons.school_outlined, tr('Sınavlarım'), tr('Sınav ekle, çıkar ya da değiştir'), ExamPicker.open, keywords: 'sınav seç değiştir'),
+      MenuEntry(Icons.school_outlined, tr('Sınavlarım'), tr('Sınav ekle, çıkar ya da değiştir'), ExamEditor.open, keywords: 'sınav seç değiştir'),
       MenuEntry(Icons.backpack_outlined, tr('Sınav günü kontrol listesi'), tr('Kimlik, giriş belgesi, bina, kalkış saati'), _to(const ExamDayScreen())),
       MenuEntry(Icons.calculate_outlined, tr('Puan hesaplama'), tr('Netlerini yaz, tahmini puanını gör'), _to(const ScoreScreen()), keywords: 'net puan hesap'),
       MenuEntry(Icons.fact_check_outlined, tr('Cevap kontrolü'), tr('Sınav sonrası anahtarla karşılaştır'), _to(const ScoreScreen(tab: 1)),
