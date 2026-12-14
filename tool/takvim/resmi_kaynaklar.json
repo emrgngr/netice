@@ -25,7 +25,7 @@
              "oturumlar": [{"tarih": "2027-06-14"}]},
   "fr_brevet": {"ad": "Diplôme national du brevet 2027", "kurum": "Éducation nationale", "url": "https://eduscol.education.gouv.fr/5697/dates-des-examens-2027", "durum": "kesin",
                 "oturumlar": [{"tarih": "2027-06-24"}]},
-  "it_maturita": {"ad": "Esame di Stato 2027 (prima prova)", "kurum": "MIM", "url": "https://www.mim.gov.it/esami-di-stato", "durum": "kesin",
+  "it_maturita": {"ad": "Esame di Stato 2027 (prima prova)", "kurum": "MIM", "url": "https://www.mim.gov.it/", "durum": "kesin",
                   "oturumlar": [{"tarih": "2027-06-16"}]},
   "uk_gcse": {"ad": "GCSE June 2027 (10 Mayıs – 18 Haziran)", "kurum": "JCQ", "url": "https://www.jcq.org.uk/exams-office/key-dates-and-timetables/", "durum": "kesin",
               "oturumlar": [{"tarih": "2027-05-10", "sonuc": "2027-08-19"}]},
@@ -84,6 +84,6 @@
   "us_ged": {"kurum": "GED Testing Service", "url": "https://ged.com/"},
   "us_citizenship": {"kurum": "USCIS", "url": "https://www.uscis.gov/citizenship", "not": "Vatandaşlık mülakatında yapılır."},
   "de_einbuergerung": {"kurum": "BAMF", "url": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"},
-  "fr_code": {"kurum": "Sécurité routière", "url": "https://www.securite-routiere.gouv.fr/passer-son-permis-de-conduire/epreuve-theorique-du-code-de-la-route"}
+  "fr_code": {"kurum": "Sécurité routière", "url": "https://www.securite-routiere.gouv.fr/"}
  }
 }
