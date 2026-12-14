@@ -1,8 +1,8 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (Indonesian): python3 tool/sinav_video/senaryo_cevir.py id. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "BAGIAN {0}",
-  "kapak_alt": "Perkenalan dan panduan penggunaan",
+  "bolum": "BAB {0}",
+  "kapak_alt": "Panduan pengenalan dan penggunaan",
   "kapak_rozet": "100.000+ SOAL",
   "slogan": "Baca. Kerjakan. Lihat hasilnya.",
   "maddeler": [
@@ -21,7 +21,7 @@
    "sebagian",
    "tidak ada"
   ],
-  "_kaynak": "4073ec4e51"
+  "_kaynak": "e12c183a57"
  },
  "kisa": [
   {
@@ -29,7 +29,7 @@
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "100.000+ SOAL.\nSEMUA UJIAN.",
-   "metin": "Lebih dari tiga puluh tujuh ribu soal, lebih dari empat ratus topik; ujian Turki dan ujian dunia, semuanya dalam satu aplikasi: Netice Sınav.",
+   "metin": "Lebih dari tiga puluh tujuh ribu soal, lebih dari empat ratus topik; ujian Turki dan dunia dalam satu aplikasi: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -39,7 +39,7 @@
       570
      ],
      "kelime": "satu aplikasi",
-     "yazi": "Semua jadi satu",
+     "yazi": "Semua dalam satu",
      "kutu_pc": [
       396,
       340,
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "090ab79801"
+   "_kaynak": "39819880c2"
   },
   {
    "id": "k_ozet",
@@ -478,11 +478,11 @@
      "baslik": "490+ topik, lebih dari 100.000 soal",
      "maddeler": [
       "65.000+ soal orisinal dan 35.700+ soal sumber terbuka",
-      "Keguruan: Akademiye Giriş Sınavı dan 25 cabang ÖABT",
+      "Guru: Ujian Masuk Akademi dan 25 cabang bidang studi",
       "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "23 bahasa di ujian bahasa asing"
      ],
-     "metin": "Bank soal kini sudah melewati tiga puluh tujuh ribu. Selain lebih dari tujuh belas ribu soal orisinal, ada lebih dari dua puluh ribu soal dari sumber berlisensi terbuka. Untuk LGS, ujian masuk SMA, hadir Fen Bilimleri, İnkılap Tarihi, dan Din Kültürü. Untuk calon guru, hadir Akademiye Giriş Sınavı dari MEB dan seluruh dua puluh lima cabang ÖABT, tes pengetahuan bidang keguruan. Di YDS, ujian bahasa asing, ada dua puluh tiga bahasa.",
+     "metin": "Bank soal sudah melewati tiga puluh tujuh ribu; selain lebih dari tujuh belas ribu soal orisinal, ada lebih dari dua puluh ribu soal dari sumber berlisensi terbuka. Untuk LGS, ujian masuk SMA, hadir Fen Bilimleri, İnkılap Tarihi, dan Din Kültürü; untuk calon guru, ada Ujian Masuk Akademi dari Kementerian Pendidikan Nasional Turki dan seluruh dua puluh lima cabang Tes Pengetahuan Bidang Pengajaran. Di ujian tingkat bahasa asing YDS, tersedia dua puluh tiga bahasa.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "07124912e4"
+     "_kaynak": "2988c6c40d"
     },
     {
      "id": "d_ozet",
@@ -556,13 +556,13 @@
      "tur": "ekran",
      "ekran": "tel_80_konu_anlatimi",
      "ekran_pc": "pc_80_konu_anlatimi",
-     "baslik": "Penjelasan materi yang rinci",
+     "baslik": "Penjelasan materi mendetail",
      "maddeler": [
       "Penjelasan akademis tapi sederhana di semua 498 topik",
       "Banyak contoh berpembahasan, beragam tipe soal",
-      "Tips ujian di akhir setiap bagian"
+      "Tips ujian di akhir setiap bab"
      ],
-     "metin": "Di tab Penjelasan materi, setiap topik dijelaskan dari awal sampai akhir, bagian demi bagian. Dari daftar isi, kamu bisa langsung loncat ke bagian mana pun. Tiap bagian punya contoh berpembahasan dan berbagai tipe soal. Tips ujian di akhir bagian memberi tahu bagaimana topik itu biasanya ditanyakan di ujian.",
+     "metin": "Di tab penjelasan materi, setiap topik dijelaskan dari awal sampai akhir, bab demi bab. Dari daftar isi, kamu bisa langsung loncat ke bagian mana pun. Tiap bab punya contoh berikut pembahasannya dan berbagai tipe soal; tips ujian di akhir bab memberi tahu bagaimana topik itu ditanyakan di ujian.",
      "isaretler": [
       {
        "kutu": [
@@ -571,7 +571,7 @@
         380,
         830
        ],
-       "kelime": "contoh berpembahasan",
+       "kelime": "contoh berikut pembahasannya",
        "yazi": "Contoh berpembahasan",
        "kutu_pc": [
         316,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "c32a0d7d5d"
+     "_kaynak": "d80835c5ac"
     },
     {
      "id": "d_mebi",

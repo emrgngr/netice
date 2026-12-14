@@ -1,14 +1,14 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (Brazilian Portuguese): python3 tool/sinav_video/senaryo_cevir.py pt. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "SEÇÃO {0}",
+  "bolum": "CAPÍTULO {0}",
   "kapak_alt": "Apresentação e guia de uso",
-  "kapak_rozet": "100.000+ QUESTÕES",
+  "kapak_rozet": "MAIS DE 100.000 QUESTÕES",
   "slogan": "Leia. Resolva. Veja o resultado.",
   "maddeler": [
    "Baixe grátis",
-   "Sem cadastro",
-   "Seus dados no seu aparelho"
+   "Sem criar conta",
+   "Dados no seu aparelho"
   ],
   "kars_sutunlar": [
    "Netice Sınav",
@@ -21,15 +21,15 @@
    "em parte",
    "não tem"
   ],
-  "_kaynak": "4073ec4e51"
+  "_kaynak": "e12c183a57"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "100.000+ QUESTÕES.\nTODAS AS PROVAS.",
-   "metin": "Mais de trinta e sete mil questões, mais de quatrocentos tópicos; as provas da Turquia e do mundo em um único app: Netice Sınav.",
+   "manset": "MAIS DE 100.000 QUESTÕES.\nTODOS OS EXAMES.",
+   "metin": "Mais de trinta e sete mil questões, mais de quatrocentos tópicos; os exames da Turquia e do mundo em um único aplicativo: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "090ab79801"
+   "_kaynak": "39819880c2"
   },
   {
    "id": "k_ozet",
@@ -477,12 +477,12 @@
      "ekran_pc": "pc_78_lgs_dersler",
      "baslik": "Mais de 490 tópicos, mais de 100.000 questões",
      "maddeler": [
-      "65.000+ questões originais e 35.700+ de fonte aberta",
-      "Magistério: exame da Academia e 25 matérias de área",
-      "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
+      "Mais de 65.000 questões originais e mais de 35.700 de código aberto",
+      "Magistério: Exame de Ingresso à Academia e 25 disciplinas de área",
+      "LGS: Ciências, História da Revolução, Cultura Religiosa",
       "23 idiomas no exame de língua estrangeira"
      ],
-     "metin": "O banco de questões passou de trinta e sete mil; além de mais de dezessete mil questões originais, há mais de vinte mil de fontes com licença aberta. Para o LGS, o exame de acesso ao ensino médio, chegaram Fen Bilimleri, İnkılap Tarihi e Din Kültürü; para quem quer ser professor, o exame de ingresso na Academia do Ministério da Educação e todas as vinte e cinco matérias do teste de conhecimento da área de ensino. E no exame de nível de língua estrangeira, são vinte e três idiomas.",
+     "metin": "O banco de questões passou de trinta e sete mil; além de mais de dezessete mil questões originais, há mais de vinte mil questões de fontes de licença aberta. Para o LGS, o exame de acesso aos liceus, chegaram Ciências, História da Revolução e Cultura Religiosa; para futuros professores, o Exame de Ingresso à Academia do Ministério da Educação e todas as vinte e cinco disciplinas do Teste de Conhecimento da Área de Ensino. No exame de nível de língua estrangeira, são vinte e três idiomas.",
      "isaretler": [
       {
        "kutu": [
@@ -491,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "Fen Bilimleri",
-       "yazi": "Novo: Fen Bilimleri",
+       "kelime": "Ciências",
+       "yazi": "Novo: Ciências",
        "kutu_pc": [
         440,
         160,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "07124912e4"
+     "_kaynak": "2988c6c40d"
     },
     {
      "id": "d_ozet",
@@ -558,11 +558,11 @@
      "ekran_pc": "pc_80_konu_anlatimi",
      "baslik": "Explicação detalhada do conteúdo",
      "maddeler": [
-      "Explicação acadêmica, mas simples, nos 498 tópicos",
-      "Muitos exemplos resolvidos e tipos variados de questão",
+      "Explicação acadêmica, mas simples, em todos os 498 tópicos",
+      "Muitos exemplos resolvidos e vários tipos de questão",
       "Dica de prova no fim de cada seção"
      ],
-     "metin": "Na aba de explicação do conteúdo, cada tópico é explicado do início ao fim, seção por seção. Pelo índice, você pula para a seção que quiser. Cada seção traz exemplos resolvidos e diferentes tipos de questão; a dica de prova no final mostra como aquele tópico cai no exame.",
+     "metin": "Na aba de explicação do conteúdo, cada tópico é explicado do início ao fim, seção por seção. Pelo índice, você pula para a seção que quiser. Cada seção traz exemplos resolvidos e diferentes tipos de questão; a dica de prova no fim de cada seção mostra como aquele tópico cai no exame.",
      "isaretler": [
       {
        "kutu": [
@@ -571,7 +571,7 @@
         380,
         830
        ],
-       "kelime": "exemplos resolvidos",
+       "kelime": "resolvidos",
        "yazi": "Exemplos resolvidos",
        "kutu_pc": [
         316,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "c32a0d7d5d"
+     "_kaynak": "d80835c5ac"
     },
     {
      "id": "d_mebi",
