@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart' show SystemNavigator;
 import 'package:material_ui/material_ui.dart';
 
 import 'ads/ad_admin.dart';
@@ -9,6 +10,7 @@ import 'core/official_calendar.dart';
 import 'core/progress.dart';
 import 'core/updates.dart';
 import 'l10n/l10n.dart';
+import 'ui/back_nav.dart';
 import 'ui/day_night.dart';
 import 'ui/onboarding_screen.dart';
 import 'ui/scope.dart';
@@ -50,31 +52,43 @@ class SinavApp extends StatelessWidget {
       child: ListenableBuilder(
         listenable: progress,
         // Otomatik görünüm saate bağlı: gündüz/gece geçişinde yeniden çizilir.
-        builder: (context, _) => DayNightTicker(
-          enabled: progress.themeMode == 'auto',
-          dayStart: progress.dayStartHour,
-          nightStart: progress.nightStartHour,
-          builder: (context) => MaterialApp(
-          // Dil değişince tüm ekranlar yeni dille yeniden kurulur.
-          key: ValueKey(L10n.code),
-          title: 'Netice Sınav',
-          locale: L10n.locale,
-          supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
-          localizationsDelegates: GlobalMaterialLocalizations.delegates,
-          debugShowCheckedModeBanner: false,
-          theme: buildTheme(SinavColors.day, font: progress.font),
-          darkTheme: buildTheme(SinavColors.night, font: progress.font),
-          themeMode: DayNight.resolve(progress.themeMode, dayStart: progress.dayStartHour, nightStart: progress.nightStartHour),
-          builder: (context, child) => MediaQuery(
-            data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(progress.textScale)),
-            // Alt sistem şeridi (3 tuş / hareket çubuğu) tüm sayfalarda ayrılır.
-            child: SystemBarGuard(child: child!),
-          ),
-          home: !progress.loaded
-              ? const _Loading()
-              : SplashScreen(next: progress.onboarded ? const Shell() : const OnboardingScreen()),
-          ),
-        ),
+        builder: (context, _) {
+          // Geri tuşu: Android geri, masaüstünde Esc / Alt+Sol / fare geri düğmesi.
+          final back = BackNav.of(L10n.code);
+          return DayNightTicker(
+            enabled: progress.themeMode == 'auto',
+            dayStart: progress.dayStartHour,
+            nightStart: progress.nightStartHour,
+            builder: (context) => MaterialApp(
+              // Dil değişince tüm ekranlar yeni dille yeniden kurulur.
+              key: ValueKey(L10n.code),
+              navigatorKey: back.navigatorKey,
+              navigatorObservers: [back.observer],
+              // Android'e "geri tuşunu uygulama karşılasın mı" bilgisi her zaman
+              // iletilir. Varsayılan davranış bunu uygulama "hazır" görünene kadar
+              // atlıyordu; podcast için paylaşılan motorla açılan Netice Sınav'da
+              // bu yüzden geri tuşu iç sayfadan bile uygulamayı kapatıyordu.
+              onNavigationNotification: (n) {
+                SystemNavigator.setFrameworkHandlesBack(n.canHandlePop);
+                return true;
+              },
+              title: 'Netice Sınav',
+              locale: L10n.locale,
+              supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
+              localizationsDelegates: GlobalMaterialLocalizations.delegates,
+              debugShowCheckedModeBanner: false,
+              theme: buildTheme(SinavColors.day, font: progress.font),
+              darkTheme: buildTheme(SinavColors.night, font: progress.font),
+              themeMode: DayNight.resolve(progress.themeMode, dayStart: progress.dayStartHour, nightStart: progress.nightStartHour),
+              builder: (context, child) => MediaQuery(
+                data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(progress.textScale)),
+                // Alt sistem şeridi (3 tuş / hareket çubuğu) tüm sayfalarda ayrılır.
+                child: SystemBarGuard(child: back.wrap(child!)),
+              ),
+              home: !progress.loaded ? const _Loading() : SplashScreen(next: progress.onboarded ? const Shell() : const OnboardingScreen()),
+            ),
+          );
+        },
       ),
     );
   }
@@ -85,4 +99,3 @@ class _Loading extends StatelessWidget {
   @override
   Widget build(BuildContext context) => const Scaffold(body: SizedBox.shrink());
 }
-
