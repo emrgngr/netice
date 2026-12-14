@@ -188,7 +188,7 @@
    "t": "180'i aşkın sınava *tek uygulamada* hazırlan",
    "g": [
     "KPSS, YKS, LGS, YDS, ALES, DGS",
-    "100.000+ soru",
+    "200.000+ soru",
     "498 konuda konu anlatımı",
     "Hap bilgi kartları",
     "Süreli deneme ve net hesabı",
@@ -233,14 +233,14 @@
   },
   "soru_coz": {
    "e": "Çöz",
-   "t": "100.000+ soru, *her birinde açıklama*",
+   "t": "200.000+ soru, *her birinde açıklama*",
    "b": [
     "Her sorunun dayanağı: kanun, yönetmelik, program",
     "Karalama alanı",
     "Hatalı soru bildir"
    ],
    "s": "soru",
-   "v": "100.000+"
+   "v": "200.000+"
   },
   "deneme": {
    "e": "Deneme",
