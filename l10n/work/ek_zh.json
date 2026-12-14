@@ -4665,5 +4665,7 @@
 "Cevaplar bu sınavın anahtarına uymuyor ({0}/{1} doğru), \"{2}\" sınavının anahtarına uyuyor ({3} doğru): öğrenci bu formu başka bir derste doldurmuş ya da kâğıt başka dersin destesine karışmış olabilir.": "答案与本次考试的标准答案不符（{0}/{1} 题正确），与“{2}”考试的标准答案相符（{3} 题正确）：学生可能在其他课上填写了这份答题卡，或答题卡混入了其他课程的卷袋。",
 "Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.": "未交答题卡的学生中，学号与之非常接近的学生：{0}。学号可能编码错误，请核对表格上的姓名。",
 "Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.": "答题卡上标记的是 {0} 卷，但作答与 {1} 卷的标准答案更加吻合。系统已按 {1} 卷评分；请核对学生实际使用的试卷版本。",
-"Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "学号是靠左编码的（前导零未填写）；未交答题卡的学生，其学号以这些数字开头 · 请核对"
+"Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "学号是靠左编码的（前导零未填写）；未交答题卡的学生，其学号以这些数字开头 · 请核对",
+"Bu kâğıtların cevapları okundu ama formdaki öğrenci numarası listedeki hiçbir numarayla tam tutmadı (öğrenci bir rakamı yanlış kodlamış ya da bir rakam silik okunmuş olabilir). Numarası bu öğrenciye en yakın olan en üstte. Formun tamamını görmek için kâğıda dokunun; form bu öğrenciye aitse \"Form bu öğrenciye aittir\" düğmesine basın.": "这些答题卡已识别，但表格中的学号与名单中的任何学号都不完全一致（可能是学生某个数字填错，或某个数字模糊不清）。与该学生学号最接近的排在最前面。要查看整张表格，请点击答题卡；如果该表格确属此学生，请点击\"表格属于该学生\"按钮。",
+"Form bu öğrenciye aittir": "表格属于该学生"
 }
