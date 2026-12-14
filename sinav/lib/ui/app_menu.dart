@@ -123,7 +123,7 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.flag_outlined, tr('Bildirdiklerim'), tr('Hata bildirdiğin sorular'), _to(const MyReportsScreen()), keywords: 'hata bildir'),
     ]),
     MenuGroup(Icons.event_note_rounded, tr('Sınav ve puan'), [
-      MenuEntry(Icons.event_note_outlined, tr('Sınav takvimi'), tr('ÖSYM resmî tarihleri, başvuru ve hatırlatıcılar'), _to(const CalendarScreen()),
+      MenuEntry(Icons.event_note_outlined, tr('Sınav takvimi'), tr('ÖSYM, MEB ve diğer kurumların resmî tarihleri'), _to(const CalendarScreen()),
           keywords: 'tarih başvuru geri sayım ösym hatırlatıcı'),
       MenuEntry(Icons.school_outlined, tr('Sınavlarım'), tr('Sınav ekle, çıkar ya da değiştir'), ExamEditor.open, keywords: 'sınav seç değiştir'),
       MenuEntry(Icons.backpack_outlined, tr('Sınav günü kontrol listesi'), tr('Kimlik, giriş belgesi, bina, kalkış saati'), _to(const ExamDayScreen())),

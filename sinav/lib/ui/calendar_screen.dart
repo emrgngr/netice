@@ -113,6 +113,7 @@ class _ExamCalCard extends StatelessWidget {
     final official = p.examDateOfficial(examId);
     final od = OfficialCalendar.instance.of(examId);
     final cal = OfficialCalendar.instance;
+    final cont = od == null ? cal.continuousOf(examId) : null;
     final aStart = a == null || a[0].isEmpty ? null : DateTime.tryParse(a[0]);
     final aEnd = a == null || a.length < 2 || a[1].isEmpty ? null : DateTime.tryParse(a[1]);
     final weeks = applyWeeksBefore(examId);
@@ -130,9 +131,11 @@ class _ExamCalCard extends StatelessWidget {
             icon: Icons.event_rounded,
             title: tr('Sınav günü'),
             value: est
-                ? tr('{0} (tahmini)', [fmtDate(date)])
+                ? (cont != null ? tr('Yıl boyunca sık yapılır · randevu tarihini girmek için dokun') : tr('{0} (tahmini)', [fmtDate(date)]))
                 : official
-                    ? tr('{0} · ÖSYM resmî takvimi', [fmtDate(date)])
+                    ? (od!.draft
+                        ? tr('{0} · {1} taslak takvimi', [fmtDate(date), od.source])
+                        : tr('{0} · {1} resmî takvimi', [fmtDate(date), od.source]))
                     : fmtDate(date),
             onTap: () async {
               final d = await CalendarScreen._pick(context, date);
@@ -156,14 +159,15 @@ class _ExamCalCard extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.only(top: 2, bottom: 6),
               child: InkWell(
-                onTap: () => launchUrl(Uri.parse(OfficialCalendar.sourceUrl), mode: LaunchMode.externalApplication),
+                onTap: () => launchUrl(Uri.parse(od.url), mode: LaunchMode.externalApplication),
                 child: Row(children: [
-                  Icon(Icons.verified_rounded, size: 16, color: c.good),
+                  Icon(od.draft ? Icons.pending_outlined : Icons.verified_rounded, size: 16, color: od.draft ? c.warn : c.good),
                   const SizedBox(width: 6),
                   Expanded(
                     child: Text(
                       [
-                        tr('Kaynak: ÖSYM sınav takvimi'),
+                        tr('Kaynak: {0}', [od.source]),
+                        if (od.draft) tr('taslak, değişebilir'),
                         if (cal.checkedAt != null) tr('son kontrol {0}', [fmtDate(cal.checkedAt!)]),
                         if (od.result != null) tr('sonuç {0}', [fmtDate(od.result!)]),
                       ].join(' · '),
@@ -175,6 +179,21 @@ class _ExamCalCard extends StatelessWidget {
                       onPressed: () => p.clearExamDate(examId),
                       child: Text(tr('Resmî tarihi kullan')),
                     ),
+                ]),
+              ),
+            ),
+          if (cont != null)
+            Padding(
+              padding: const EdgeInsets.only(top: 2, bottom: 6),
+              child: InkWell(
+                onTap: () => launchUrl(Uri.parse(cont.url), mode: LaunchMode.externalApplication),
+                child: Row(children: [
+                  Icon(Icons.open_in_new_rounded, size: 16, color: c.accInk),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: Text(tr('Resmî sayfada oturum seç: {0}', [cont.source]),
+                        style: TextStyle(color: c.accInk, fontSize: 12.5, fontWeight: FontWeight.w700)),
+                  ),
                 ]),
               ),
             ),
