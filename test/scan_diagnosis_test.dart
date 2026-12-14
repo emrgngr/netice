@@ -45,4 +45,26 @@ void main() {
     expect(ScanCause.from(null, corners), ScanCause.cornersMissing);
     expect(ScanCause.from('glare', corners), ScanCause.glare);
   });
+  test('rapor: kesik köşeler ve ölçülen değer', () {
+    final im = form();
+    final cut = img.copyCrop(im, x: 160, y: 0, width: im.width - 160, height: im.height);
+    final r = ScanDiagnosis.report(GrayImage.fromImage(cut), primary: ScanCause.cornersMissing);
+    expect(r.corners, [false, true, true, false]);
+    expect(r.evidenceOf(ScanCause.cornersMissing)!.$2, [2]);
+    final full = ScanDiagnosis.report(GrayImage.fromImage(im), primary: ScanCause.cornersUnclear);
+    expect(full.corners, [true, true, true, true]);
+  });
+  test('rapor: düşük çözünürlükte boyut kanıtı, doğrulanmayan ölçüm gösterilmez', () {
+    final r = ScanDiagnosis.report(GrayImage.fromImage(img.copyResize(form(), width: 500)), primary: ScanCause.lowRes);
+    expect(r.evidenceOf(ScanCause.lowRes)!.$2.first, 500);
+    expect(r.evidenceOf(ScanCause.blurry), isNull);
+  });
+  test('rapor: boş sayfada köşe ve ek kusur yok', () {
+    final im = img.Image(width: 1240, height: 1754, numChannels: 3);
+    img.fill(im, color: img.ColorRgb8(250, 250, 248));
+    final r = ScanDiagnosis.report(GrayImage.fromImage(im));
+    expect(r.cause, ScanCause.blank);
+    expect(r.also, isEmpty);
+    expect(r.corners, isNull);
+  });
 }

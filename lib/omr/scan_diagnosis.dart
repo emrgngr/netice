@@ -266,6 +266,49 @@ class ScanDiagnosis {
     return decide(s, base);
   }
 
+  /// Görüntüde bulunan bütün kusurlar, [decide] ile aynı sırada.
+  static List<ScanCause> issues(ScanStats s) => [
+        if (s.inkRatio < blankInk && s.mean - s.darkest < 40) ScanCause.blank,
+        if (math.min(s.width, s.height) < minSide) ScanCause.lowRes,
+        if (s.mean < darkMean) ScanCause.tooDark,
+        if (s.darkest > faintDarkest) ScanCause.faint,
+        if (s.glare > FrameQuality.glareFraction) ScanCause.glare,
+        if (s.sharpness < minSharpness) ScanCause.blurry,
+      ];
+
+  /// Ayrıntılı rapor: [primary] kayıtlı asıl nedendir (yoksa görüntüden bulunur).
+  static ScanReport report(GrayImage g, {ScanCause? primary, String reason = ''}) {
+    final s = measure(g);
+    final found = issues(s);
+    final cause = primary ?? decide(s, ScanCause.fromReason(reason));
+    // Boş sayfada öteki ölçümler anlamsızdır.
+    final also = cause == ScanCause.blank ? const <ScanCause>[] : [for (final c in found) if (c != cause && c != ScanCause.blank) c];
+    List<bool>? corners;
+    if (cause != ScanCause.blank && cause != ScanCause.fileError && cause != ScanCause.answerBox) {
+      try {
+        corners = cornersSeen(g);
+      } catch (_) {}
+    }
+    return ScanReport(cause: cause, also: also, stats: s, corners: corners);
+  }
+
+  /// Formun dört köşe karesinden hangileri görüntüde var: sol üst, sağ üst,
+  /// sağ alt, sol alt. Her görüntü köşesinin yakınında (kenarların %35'i
+  /// içinde) büyük, kare biçimli koyu bir leke aranır.
+  static List<bool> cornersSeen(GrayImage g) {
+    final cands = [
+      ...OmrReader.markerCandidates(g, adaptive: false),
+      ...OmrReader.markerCandidates(g, adaptive: true),
+    ];
+    if (cands.isEmpty) return const [false, false, false, false];
+    // Köşe kareleri formdaki en büyük karelerdir; küçük lekeler sayılmaz.
+    final big = cands.map((c) => c.area).reduce(math.max);
+    final w = g.width.toDouble(), h = g.height.toDouble();
+    bool near(double cx, double cy) => cands.any((c) =>
+        c.area >= big * 0.35 && (c.center.x - cx).abs() < w * 0.35 && (c.center.y - cy).abs() < h * 0.35);
+    return [near(0, 0), near(w, 0), near(w, h), near(0, h)];
+  }
+
   static ScanCause decide(ScanStats s, ScanCause base) {
     if (s.inkRatio < blankInk && s.mean - s.darkest < 40) return ScanCause.blank;
     if (math.min(s.width, s.height) < minSide) return ScanCause.lowRes;
@@ -276,3 +319,64 @@ class ScanDiagnosis {
     return base;
   }
 }
+
+/// Okunamayan sayfanın ayrıntılı raporu: görüntüde bulunan bütün kusurlar
+/// (en önemlisi önce), ölçümler ve formun dört köşe karesinden hangilerinin
+/// görüldüğü. Okunamayan kâğıt ekranında nedeni kanıtıyla göstermek için.
+class ScanReport {
+  final ScanCause cause;
+
+  /// Asıl nedene ek olarak görüntüde fark edilen öteki kusurlar.
+  final List<ScanCause> also;
+  final ScanStats stats;
+
+  /// Köşe kareleri: sol üst, sağ üst, sağ alt, sol alt (null = bakılamadı).
+  final List<bool>? corners;
+  const ScanReport({required this.cause, required this.also, required this.stats, this.corners});
+
+  /// Görülmeyen köşe sayısı.
+  int get missingCorners => corners == null ? 0 : corners!.where((c) => !c).length;
+
+  /// Asıl nedenin ölçümle kanıtı (Türkçe kaynak ve değerleri; ekranda çevrilir).
+  /// Ölçümle gösterilemeyen nedenlerde null.
+  (String, List<Object>)? evidenceOf(ScanCause c) {
+    final s = stats;
+    // Saklanan görüntü küçültülmüş olabilir: ölçüm kayıtlı nedeni artık
+    // doğrulamıyorsa yanıltıcı bir sayı gösterilmez.
+    const measured = {
+      ScanCause.blank, ScanCause.lowRes, ScanCause.tooDark, ScanCause.faint, ScanCause.glare, ScanCause.blurry
+    };
+    if (measured.contains(c) && !ScanDiagnosis.issues(s).contains(c)) return null;
+    return switch (c) {
+      ScanCause.lowRes => (
+          'Görüntü {0} × {1} piksel; okunabilmesi için kısa kenarı en az {2} piksel olmalı.',
+          [s.width, s.height, ScanDiagnosis.minSide]
+        ),
+      ScanCause.tooDark => (
+          'Ortalama parlaklık %{0}; en az %{1} olmalı.',
+          [(s.mean / 255 * 100).round(), (ScanDiagnosis.darkMean / 255 * 100).round()]
+        ),
+      ScanCause.faint => (
+          'En koyu yerlerin koyuluğu %{0}; siyah kareler için en az %{1} olmalı.',
+          [((255 - s.darkest) / 255 * 100).round(), ((255 - ScanDiagnosis.faintDarkest) / 255 * 100).round()]
+        ),
+      ScanCause.glare => (
+          'Sayfanın %{0} kadarı ışık yansımasından bembeyaz.',
+          [(s.glare * 100).toStringAsFixed(s.glare < 0.1 ? 1 : 0)]
+        ),
+      ScanCause.blurry => (
+          'Netlik %{0}; okunabilmesi için en az %{1} olmalı.',
+          [(s.sharpness * 100).round().clamp(0, 100), (ScanDiagnosis.minSharpness * 100).round()]
+        ),
+      ScanCause.blank => ('Sayfada işaret oranı %{0}; neredeyse hiç işaret yok.', [(s.inkRatio * 100).toStringAsFixed(2)]),
+      ScanCause.cornersMissing || ScanCause.cornersUnclear when corners != null && missingCorners > 0 => (
+          '4 köşe karesinden {0} tanesi görüntüde bulunamadı.',
+          [missingCorners]
+        ),
+      _ => null,
+    };
+  }
+}
+
+/// Görülmeyen köşelerin adları (Türkçe kaynak): sol üst, sağ üst, sağ alt, sol alt.
+const cornerNames = ['Sol üst köşe', 'Sağ üst köşe', 'Sağ alt köşe', 'Sol alt köşe'];
