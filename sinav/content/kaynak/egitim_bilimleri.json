@@ -1255,6 +1255,461 @@
      "a": 3,
      "e": "Günümüzdeki genel görüş kalıtım ile çevrenin etkileşim içinde çalıştığıdır: Kalıtım potansiyelin sınırlarını çizer, çevre bu potansiyelin gerçekleşme düzeyini etkiler (I). İkiz araştırmaları bu etkileşimi incelemek için kullanılır (II). Zekâyı yalnız çevreyle açıklamak (III) tek yönlü ve yanlış bir görüştür.",
      "l": 3
+    },
+    {
+     "q": "Okul öncesi öğretmeni Hacer Hanım, oyun saatinde iki çocuğun yan yana oturup aynı tür oyuncak arabalarla oynadığını, ancak birbirleriyle hiç konuşmadan ve oyuncak paylaşmadan kendi oyunlarını sürdürdüğünü gözlüyor. Parten'in sosyal oyun sınıflamasına göre bu çocukların oyunu hangisidir?",
+     "o": [
+      "Yalnız oyun",
+      "İş birlikli oyun",
+      "Seyirci davranışı",
+      "Paralel oyun",
+      "İlişkisel oyun"
+     ],
+     "a": 3,
+     "e": "Paralel oyunda çocuklar birbirine yakın ve benzer materyallerle oynar, ancak etkileşim kurmaz. İlişkisel oyunda çocuklar konuşur, oyuncak alışverişi yapar; iş birlikli oyunda ortak bir amaç ve rol paylaşımı vardır.",
+     "l": 1
+    },
+    {
+     "q": "Beş yaşındaki çocuklardan biri doktor, biri hasta, biri hemşire rolünü üstlenerek ortak bir 'hastane' oyunu kuruyor; oyunun kurallarını birlikte belirliyorlar. Parten'e göre bu oyun türü hangisidir?",
+     "o": [
+      "İş birlikli oyun",
+      "İlişkisel oyun",
+      "Paralel oyun",
+      "Amaçsız davranış",
+      "Yalnız oyun"
+     ],
+     "a": 0,
+     "e": "Ortak bir amaç, rol dağılımı ve birlikte belirlenen kurallar iş birlikli oyunun özelliğidir. İlişkisel oyunda çocuklar etkileşir ama rol ve görev paylaşımı yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Dört yaşındaki Ozan, kum havuzunda oynayan çocukların yanına gidip onlara kova veriyor, ne yaptıklarını soruyor; ancak her çocuk kendi kum kalesini yapıyor, ortak bir hedef bulunmuyor. Bu oyun Parten'in sınıflamasında nereye yerleştirilir?",
+     "o": [
+      "Paralel oyun",
+      "İş birlikli oyun",
+      "Yalnız oyun",
+      "Seyirci davranışı",
+      "İlişkisel oyun"
+     ],
+     "a": 4,
+     "e": "Çocuklar materyal paylaşıp konuşarak etkileşim kurmaktadır; ancak ortak bir ürün ya da rol dağılımı yoktur. Bu, ilişkisel (çağrışımsal) oyundur.",
+     "l": 3
+    },
+    {
+     "q": "Kırk beş yaşındaki öğretmen Nesrin Hanım, emekliliğe yaklaşan meslektaşlarıyla birlikte genç öğretmenlere rehberlik etmeye, okulun gelecek nesillerine bir şeyler bırakmaya büyük önem veriyor. Erikson'a göre Nesrin Hanım'ın bulunduğu psikososyal dönemin temel krizi hangisidir?",
+     "o": [
+      "Çalışkanlığa karşı aşağılık duygusu",
+      "Yakınlığa karşı yalnızlık",
+      "Üretkenliğe karşı durgunluk",
+      "Benlik bütünlüğüne karşı umutsuzluk",
+      "Kimlik kazanmaya karşı rol karmaşası"
+     ],
+     "a": 2,
+     "e": "Orta yetişkinlikte birey sonraki kuşaklara katkı sağlayarak üretkenlik duygusu geliştirir; bunu başaramazsa durgunluk yaşar. Yakınlık-yalnızlık genç yetişkinliğe, benlik bütünlüğü yaşlılığa aittir.",
+     "l": 3
+    },
+    {
+     "q": "Yetmiş beş yaşındaki emekli öğretmen Rıza Bey, yaşamını gözden geçirirken 'Pek çok öğrenci yetiştirdim, iyi bir hayat sürdüm; ölümden korkmuyorum.' diyor. Erikson'a göre Rıza Bey hangi krizi olumlu biçimde çözmüştür?",
+     "o": [
+      "Yakınlığa karşı yalnızlık",
+      "Üretkenliğe karşı durgunluk",
+      "Girişimciliğe karşı suçluluk",
+      "Kimlik kazanmaya karşı rol karmaşası",
+      "Benlik bütünlüğüne karşı umutsuzluk"
+     ],
+     "a": 4,
+     "e": "Yaşlılık döneminde birey geçmişine bakarak anlamlı bir yaşam sürdüğünü kabul ederse benlik bütünlüğüne ulaşır; pişmanlık baskın olursa umutsuzluk yaşar.",
+     "l": 1
+    },
+    {
+     "q": "Erikson'a göre yaşamın ilk yılında bakım verenin bebeğin ihtiyaçlarını tutarlı ve sıcak biçimde karşılaması hangi kazanımın temelini oluşturur?",
+     "o": [
+      "Çalışkanlık duygusu",
+      "Temel güven duygusu",
+      "Kimlik duygusu",
+      "Özerklik duygusu",
+      "Girişimcilik duygusu"
+     ],
+     "a": 1,
+     "e": "Erikson'un ilk dönemi güvene karşı güvensizliktir; tutarlı bakım bebekte dünyanın güvenilir olduğu duygusunu geliştirir. Özerklik ikinci, girişimcilik üçüncü dönemin konusudur.",
+     "l": 1
+    },
+    {
+     "q": "Lise son sınıf öğrencisi Elif, birkaç yıl boyunca farklı meslekleri araştırmış, gönüllü çalışmalarda bulunmuş, değerlerini sorgulamış ve sonunda kendi ilgi ve yeteneklerine uyan öğretmenlik mesleğine kararlılıkla yönelmiştir. Marcia'ya göre Elif'in kimlik statüsü hangisidir?",
+     "o": [
+      "Kimlik başarısı",
+      "Kimlik ipoteği",
+      "Negatif kimlik",
+      "Kimlik dağınıklığı",
+      "Kimlik moratoryumu"
+     ],
+     "a": 0,
+     "e": "Elif bir araştırma (kriz) döneminden geçmiş ve ardından bilinçli bir seçime bağlanmıştır; bu kimlik başarısıdır. Araştırma sürerken karar verilmemişse moratoryum, sorgulamadan benimseme ipotek olurdu.",
+     "l": 2
+    },
+    {
+     "q": "Freud'a göre kişiliğin, dürtüleri gerçeklik ilkesine göre düzenleyen ve id ile süperego arasında denge kuran yapısı hangisidir?",
+     "o": [
+      "İd",
+      "Ego",
+      "Libido",
+      "Bilinçdışı",
+      "Süperego"
+     ],
+     "a": 1,
+     "e": "Ego, gerçeklik ilkesiyle çalışır; id'in isteklerini uygun zaman ve biçimde karşılamaya çalışırken süperegonun ahlaki taleplerini de gözetir.",
+     "l": 1
+    },
+    {
+     "q": "Çok küçük yaşta yaşadığı bir trafik kazasını hiç hatırlamayan, ancak araba yolculuklarında nedenini bilmediği bir huzursuzluk duyan bir yetişkinin durumu Freud'un hangi savunma mekanizmasıyla açıklanır?",
+     "o": [
+      "Yüceltme",
+      "Telafi",
+      "Bastırma",
+      "Özdeşim",
+      "Yansıtma"
+     ],
+     "a": 2,
+     "e": "Bastırma, kaygı verici yaşantıların bilinç dışına itilmesidir; kişi olayı hatırlamaz ama etkileri sürebilir. Yansıtma kendi duygularını başkasına yüklemek, yüceltme dürtüyü kabul gören etkinliğe yönlendirmektir.",
+     "l": 2
+    },
+    {
+     "q": "Sınıf öğretmeni Kenan Bey, 8–11 yaş arasındaki öğrencilerinin enerjilerini daha çok okul başarısı, arkadaşlık ve hobilere yönelttiğini, cinsel dürtülerin belirgin olmadığını gözlüyor. Freud'a göre bu öğrencilerin bulunduğu dönem hangisidir?",
+     "o": [
+      "Fallik (ödipal) dönem",
+      "Anal dönem",
+      "Oral dönem",
+      "Gizil (latent) dönem",
+      "Genital dönem (ergenlik)"
+     ],
+     "a": 3,
+     "e": "Gizil dönemde cinsel enerji bastırılır ve okul, arkadaşlık, beceri kazanma gibi etkinliklere yönelir. Fallik dönem okul öncesine, genital dönem ergenliğe denk gelir.",
+     "l": 2
+    },
+    {
+     "q": "Freud'a göre tuvalet eğitiminin aşırı katı ya da cezalandırıcı biçimde verilmesi bireyde ileride aşırı titizlik ve düzen takıntısı gibi özelliklere yol açabilir. Bu görüş hangi döneme ilişkindir?",
+     "o": [
+      "Anal dönem",
+      "Genital dönem",
+      "Fallik dönem",
+      "Oral dönem",
+      "Gizil dönem"
+     ],
+     "a": 0,
+     "e": "Anal dönemde haz bölgesi anüstür ve tuvalet eğitimi temel konudur. Freud'a göre bu dönemde aşırı katılık saplanmaya ve ileride aşırı düzenlilik, cimrilik gibi özelliklere yol açabilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir üniversite öğrencisi, bir ikilem tartışmasında 'Yasa insan onurunu çiğniyorsa, kişi cezayı göze alarak vicdanının gösterdiği evrensel adalet ilkesine uymalıdır.' diyor. Bu gerekçe Kohlberg'in hangi evresine uygundur?",
+     "o": [
+      "Ceza ve itaat evresi",
+      "Kanun ve düzen evresi",
+      "İyi çocuk evresi",
+      "Sosyal sözleşme ve bireysel haklar evresi",
+      "Evrensel etik ilkeler evresi"
+     ],
+     "a": 4,
+     "e": "Altıncı evrede birey, yasaların üzerinde gördüğü evrensel ve içselleştirilmiş adalet, eşitlik, insan onuru ilkelerine göre karar verir. Sosyal sözleşme evresinde yasaların toplum yararına değiştirilebileceği vurgulanır ama ölçüt toplumsal uzlaşmadır.",
+     "l": 3
+    },
+    {
+     "q": "On yaşındaki Selin, arkadaşlarıyla oynadığı oyunda 'Kuralları biz koyduk, hepimiz kabul edersek değiştirebiliriz.' diyor ve kazara yapılan hatanın bilerek yapılandan daha az kötü olduğunu düşünüyor. Piaget'ye göre Selin'in ahlaki düşüncesi hangisini yansıtır?",
+     "o": [
+      "Ahlak öncesi dönem",
+      "Dışa bağımlı (heteronom) ahlak",
+      "Ceza ve itaat yönelimi",
+      "Özerk (otonom) ahlak",
+      "Kanun ve düzen yönelimi"
+     ],
+     "a": 3,
+     "e": "Piaget'ye göre özerk ahlakta kurallar karşılıklı anlaşmayla değiştirilebilir ve davranışın niyeti dikkate alınır. Dışa bağımlı ahlakta kurallar değişmez kabul edilir ve sonucun büyüklüğüne bakılır.",
+     "l": 3
+    },
+    {
+     "q": "Beş yaşındaki Beren, 'Dağları kim yaptı?' sorusuna 'Büyük insanlar taşları üst üste koyup yapmış.' yanıtını veriyor. Beren'in düşüncesindeki bu özellik hangisidir?",
+     "o": [
+      "Nesne sürekliliği",
+      "Yapaycılık",
+      "Canlılık (animizm)",
+      "Tersine çevrilebilirlik",
+      "Geçişlilik"
+     ],
+     "a": 1,
+     "e": "Yapaycılık, doğal varlıkların insanlar tarafından yapıldığına inanmaktır ve işlem öncesi döneme özgüdür. Canlılık ise cansız varlıklara canlı özellikleri yüklemektir.",
+     "l": 2
+    },
+    {
+     "q": "On aylık Tuna, ulaşamadığı oyuncağın üzerinde durduğu örtüyü kendine doğru çekerek oyuncağı alıyor. Piaget'ye göre Tuna'nın bu davranışı hangi kazanımı gösterir?",
+     "o": [
+      "Sembolik düşünme (zihinsel temsil)",
+      "Ertelenmiş taklit",
+      "Korunum",
+      "Amaçlı davranış (araç-amaç ilişkisi)",
+      "Sınıflama"
+     ],
+     "a": 3,
+     "e": "Duyusal-motor dönemde bebek bir amaca ulaşmak için bir eylemi araç olarak kullanmaya başlar. Örtüyü çekmek oyuncağa ulaşmanın aracıdır; korunum ve sınıflama sonraki dönemlere aittir.",
+     "l": 3
+    },
+    {
+     "q": "Somut işlemler dönemindeki bir öğrencinin bir problemi çözerken durumun yalnızca tek bir boyutuna değil, birden çok boyutuna aynı anda dikkat edebilmesi Piaget'nin hangi kavramıyla ifade edilir?",
+     "o": [
+      "Merkezîleşmeden kurtulma (ayrıştırma)",
+      "Benmerkezcilik",
+      "Animizm",
+      "Tersine çevrilebilirlik kaybı (geri dönüşsüzlük)",
+      "Merkezîleşme"
+     ],
+     "a": 0,
+     "e": "Merkezîleşmeden kurtulma, çocuğun birden çok özelliği aynı anda dikkate alabilmesidir ve korunum kazanımının temelidir. Merkezîleşme ise işlem öncesi dönemde tek boyuta takılıp kalmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Vygotsky'ye göre dil, sayı sistemleri, haritalar ve yazı gibi bir kültürün düşünmeyi şekillendiren ürünleri hangi kavramla ifade edilir?",
+     "o": [
+      "Psikososyal savunma mekanizmaları",
+      "Gelişim görevleri",
+      "Kültürel (psikolojik) araçlar",
+      "Şemalar",
+      "Kritik dönemler"
+     ],
+     "a": 2,
+     "e": "Vygotsky'ye göre bilişsel gelişim, kültürün sunduğu araçların sosyal etkileşim içinde içselleştirilmesiyle gerçekleşir. Şema Piaget'nin, gelişim görevi Havighurst'ün kavramıdır.",
+     "l": 2
+    },
+    {
+     "q": "Satranç kursunda öğretmen Murat Bey, öğrencilerini deneyimli bir öğrenciyle eşleştiriyor; deneyimli öğrenci hamleleri açıklayarak arkadaşına yol gösteriyor. Vygotsky'nin kuramına göre bu deneyimli öğrenci hangi kavramla adlandırılır?",
+     "o": [
+      "Gözlem yoluyla model alan birey",
+      "Daha yetkin diğeri",
+      "Benmerkezci birey",
+      "Dengeleyici",
+      "Özümleyici birey"
+     ],
+     "a": 1,
+     "e": "Vygotsky'ye göre öğrenmede bir beceride daha ileri düzeyde olan kişi (yetişkin ya da akran) 'daha yetkin diğeri' olarak öğrencinin yakınsal gelişim alanında rehberlik eder.",
+     "l": 1
+    },
+    {
+     "q": "Annesi odaya döndüğünde ona yaklaşan ama aynı anda donup kalan, çelişkili ve tutarsız tepkiler veren on iki aylık bir bebeğin bağlanma türü hangisidir?",
+     "o": [
+      "Bağımsız bağlanma",
+      "Kaçınan bağlanma",
+      "Güvenli bağlanma",
+      "Kaygılı-dirençli (kararsız) bağlanma",
+      "Dağınık (düzensiz) bağlanma"
+     ],
+     "a": 4,
+     "e": "Dağınık bağlanmada bebek bakım verene karşı tutarlı bir strateji geliştiremez; yaklaşma ve kaçınma bir arada görülür. Kaçınan bebek anneye ilgisiz kalır, kaygılı-dirençli bebek ise hem yakınlık arar hem öfke gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Ortaokul öğrencisi Burak'ın ailesi kuralları hiçbir açıklama yapmadan koyuyor, 'Ben öyle diyorsam öyle!' diyerek itaat bekliyor ve kurala uymadığında sert cezalar veriyor. Bu anne-baba tutumu hangisidir?",
+     "o": [
+      "Demokratik (açıklayıcı) tutum",
+      "İzin verici tutum",
+      "Aşırı koruyucu tutum",
+      "İhmalkâr tutum",
+      "Otoriter tutum"
+     ],
+     "a": 4,
+     "e": "Otoriter tutumda kontrol yüksek, sıcaklık ve açıklama düşüktür; itaat ve ceza öne çıkar. Demokratik tutumda kurallar gerekçeleriyle açıklanır ve çocuğun görüşü dinlenir.",
+     "l": 1
+    },
+    {
+     "q": "Rehber öğretmen Damla Hanım, bir öğrencinin ailesinin çocuğun okul durumunu hiç sormadığını, ne kurallar koyduğunu ne de ilgi gösterdiğini belirliyor. Bu ailenin tutumu hangisidir?",
+     "o": [
+      "Aşırı koruyucu tutum",
+      "İhmalkâr (ilgisiz) tutum",
+      "Otoriter tutum",
+      "İzin verici (hoşgörülü) tutum",
+      "Demokratik tutum"
+     ],
+     "a": 1,
+     "e": "İhmalkâr tutumda hem kontrol hem de sıcaklık düşüktür; aile çocuğun ihtiyaçlarıyla ilgilenmez. İzin verici tutumda ise sıcaklık yüksek, kontrol düşüktür.",
+     "l": 2
+    },
+    {
+     "q": "Dil gelişimini, çocuğun çevresindeki yetişkinleri taklit etmesi ve doğru sözcük kullanımının ödüllendirilmesiyle açıklayan yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Doğuştancı yaklaşım (Chomsky)",
+      "Psikoseksüel yaklaşım (Freud)",
+      "Davranışçı yaklaşım (Skinner)",
+      "Bilişsel yaklaşım (Piaget)",
+      "Ekolojik yaklaşım (Bronfenbrenner)"
+     ],
+     "a": 2,
+     "e": "Skinner'a göre dil, pekiştirme ve taklitle öğrenilen bir davranıştır. Chomsky ise dili doğuştan gelen bir dil edinim düzeneğiyle açıklar.",
+     "l": 1
+    },
+    {
+     "q": "Yedi aylık bir bebeğin 'ba-ba-ba', 'da-da-da' gibi ünsüz-ünlü hece tekrarları üretmesi dil gelişiminin hangi aşamasına aittir?",
+     "o": [
+      "Tek sözcükle cümle kurma (holofrastik)",
+      "Aşırı genelleme",
+      "Babıldama (heceleme)",
+      "Telgraf konuşması",
+      "Tek sözcüklü cümle"
+     ],
+     "a": 2,
+     "e": "Yaklaşık 6. aydan itibaren bebek, ünsüz-ünlü birleşimlerini tekrarladığı babıldama aşamasına girer. Tek sözcüklü cümleler ve telgraf konuşması daha sonra ortaya çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Birinci sınıf öğretmeni Zehra Hanım, okuma-yazmaya başlamadan önce öğrencilerine sözcükleri hecelere ayırma, aynı sesle başlayan sözcükleri bulma ve kafiyeli sözcükleri eşleştirme etkinlikleri yaptırıyor. Öğretmenin geliştirmeyi amaçladığı beceri hangisidir?",
+     "o": [
+      "Sesbilgisel farkındalık",
+      "Nesne sürekliliği",
+      "Sosyal bakış açısı alma",
+      "Zihin kuramı",
+      "Korunum"
+     ],
+     "a": 0,
+     "e": "Sesbilgisel farkındalık, sözcüklerin ses ve hecelerden oluştuğunu fark edip bunları işleyebilmektir; okuma-yazmaya hazırlığın önemli bir parçasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir çocuğun yürüyebilmesi için yeterli kas ve sinir sistemi olgunluğuna ulaşmış olması gerekir; bu olgunluk eğitimle hızlandırılamaz. Bu durum hangi kavramla açıklanır?",
+     "o": [
+      "Koşullanma",
+      "Model alma",
+      "Öğrenme",
+      "Olgunlaşma",
+      "Büyüme"
+     ],
+     "a": 3,
+     "e": "Olgunlaşma, kalıtımla belirlenen ve büyük ölçüde çevre ve eğitimden bağımsız olarak gerçekleşen içsel gelişimdir. Büyüme ise boy ve kilo gibi nicel artışları anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Matematik öğretmeni Halil Bey, kesirlere geçmeden önce öğrencilerinin bölme işlemini kavrayıp kavramadığını ve gerekli bilişsel olgunluğa sahip olup olmadığını belirlemek için kısa bir etkinlik yapıyor. Halil Bey'in dikkate aldığı kavram hangisidir?",
+     "o": [
+      "Kritik dönem",
+      "Bastırma",
+      "Yakınsal gelişim alanı",
+      "Hazırbulunuşluk",
+      "Benmerkezcilik"
+     ],
+     "a": 3,
+     "e": "Hazırbulunuşluk, yeni bir öğrenme için gereken bilişsel, duyuşsal ve fiziksel ön koşullara sahip olmaktır; olgunlaşma ve ön öğrenmelerin birleşimidir.",
+     "l": 2
+    },
+    {
+     "q": "Aynı yaştaki öğrencilerden bazılarının okumayı altı yaşında, bazılarının ise yedi yaşında söktüğünü gözleyen bir öğretmenin bu durumu açıklamak için başvurabileceği gelişim ilkesi hangisidir?",
+     "o": [
+      "Gelişim sıçramalarla değil, sürekli ilerler.",
+      "Gelişim merkezden uca doğrudur.",
+      "Gelişim baştan ayağa doğrudur.",
+      "Gelişimin sırası bireyden bireye değişir.",
+      "Gelişimde bireysel farklılıklar vardır."
+     ],
+     "a": 4,
+     "e": "Gelişim aşamalarının sırası herkes için aynıdır, ancak hızı bireyden bireye farklıdır. Bu yüzden aynı yaştaki çocuklar okumayı farklı zamanlarda kazanabilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir çocuğun bugünkü gelişim düzeyine bakarak bir sonraki aşamada hangi becerileri kazanacağının tahmin edilebilmesi hangi gelişim ilkesine dayanır?",
+     "o": [
+      "Gelişim belirli bir dönemde tamamlanıp durur.",
+      "Gelişim yordanabilir (tahmin edilebilir).",
+      "Gelişim yalnızca kalıtımla belirlenir.",
+      "Gelişim yalnızca çevreyle belirlenir.",
+      "Gelişimde bireysel farklılık yoktur."
+     ],
+     "a": 1,
+     "e": "Gelişim belirli bir sıra izlediği için mevcut düzeyden bir sonraki aşama yaklaşık tahmin edilebilir. Bu, gelişimin yordanabilirliği ilkesidir.",
+     "l": 2
+    },
+    {
+     "q": "Okul öncesi öğretmeni Eda Hanım, çocukların koşma, zıplama ve top atma becerilerini bahçe oyunlarıyla; makasla kesme, boncuk dizme ve kalem tutma becerilerini masa etkinlikleriyle desteklemeyi planlıyor. Bu iki grup beceri sırasıyla hangi gelişim alanına aittir?",
+     "o": [
+      "Kaba motor — ince motor",
+      "Dil — sosyal",
+      "Duyuşsal — bilişsel",
+      "İnce motor — kaba motor",
+      "Bilişsel — duyuşsal"
+     ],
+     "a": 0,
+     "e": "Koşma, zıplama, top atma gibi büyük kas gruplarını kullanan beceriler kaba motor; kesme, boncuk dizme, kalem tutma gibi küçük kasları ve el-göz koordinasyonunu gerektiren beceriler ince motor becerileridir.",
+     "l": 1
+    },
+    {
+     "q": "Ortaokul öğretmeni Gülşen Hanım, sınıfındaki kız öğrencilerin çoğunun erkek öğrencilerden daha uzun boylu olduğunu ve ergenlik belirtilerini daha erken gösterdiğini gözlüyor. Bu gözlemin gelişimsel açıklaması hangisidir?",
+     "o": [
+      "Ergenlik başlangıcı yalnızca beslenmeyle belirlenir.",
+      "Erkekler ergenliğe kızlardan daha erken girer.",
+      "Kızlar ergenliğe ortalama olarak erkeklerden daha erken girer.",
+      "Kızların büyümesi ergenlikten önce tamamen durur ve erkekler hep kısadır.",
+      "Bu yaşta cinsiyetler arası boy farkı hiç görülmez."
+     ],
+     "a": 2,
+     "e": "Kızlarda ergenlik ve büyüme atılımı ortalama olarak erkeklerden yaklaşık iki yıl önce başlar. Bu nedenle 11–13 yaşlarında kızlar çoğu zaman daha uzundur; daha sonra erkekler onları geçer.",
+     "l": 2
+    },
+    {
+     "q": "Sınıf öğretmeni İlker Bey, okulun velileriyle düzenli görüşüp aile ile okulun çocuğa ilişkin beklentilerini uyumlu hâle getirmeye çalışıyor. Bronfenbrenner'in ekolojik kuramına göre İlker Bey'in güçlendirdiği sistem hangisidir?",
+     "o": [
+      "Mikrosistem",
+      "Kronosistem",
+      "Mezosistem",
+      "Ekzosistem",
+      "Makrosistem"
+     ],
+     "a": 2,
+     "e": "Mezosistem, çocuğun doğrudan içinde bulunduğu mikrosistemler (aile, okul, akran grubu) arasındaki ilişkilerdir. Aile-okul iş birliği bu sistemi güçlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Gesell'in gelişim anlayışına göre aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Gelişim yalnızca ödül ve ceza ile yönlendirilen ve çevrenin biçimlendirdiği öğrenmedir.",
+      "Gelişim yalnızca çevresel uyarıcılarla şekillenir.",
+      "Gelişim kültürel araçların içselleştirilmesidir.",
+      "Gelişim psikososyal krizlerin çözümüyle ilerler.",
+      "Gelişim büyük ölçüde olgunlaşmanın belirlediği doğal bir takvimle ilerler."
+     ],
+     "a": 4,
+     "e": "Gesell, gelişimin kalıtsal olarak programlanmış bir olgunlaşma takvimine göre ilerlediğini savunur. Kültürel araçlar Vygotsky'nin, psikososyal krizler Erikson'un görüşüdür.",
+     "l": 3
+    },
+    {
+     "q": "Sekiz yaşındaki Ali, matematik dersinde sürekli başarısız olduğunu düşündüğü için 'Ben zaten hiçbir şeyi beceremem.' diyor ve etkinliklere katılmaktan kaçınıyor. Erikson'a göre Ali'nin hangi riskle karşı karşıya olduğu söylenebilir?",
+     "o": [
+      "Özerkliğe karşı utanç ve şüphe yaşama",
+      "Aşağılık duygusu geliştirme",
+      "Durgunluk yaşama",
+      "Yalnızlık yaşama",
+      "Rol karmaşası yaşama"
+     ],
+     "a": 1,
+     "e": "İlkokul yıllarında çocuk çalışkanlık duygusu geliştirir; sürekli başarısızlık ve olumsuz geri bildirim aşağılık duygusuna yol açabilir. Rol karmaşası ergenliğe, yalnızlık genç yetişkinliğe aittir.",
+     "l": 2
+    },
+    {
+     "q": "Erikson'un kuramıyla ilgili;\nI. Kişilik gelişimi yaşam boyu sürer.\nII. Her dönemde çözülmesi gereken bir psikososyal kriz vardır.\nIII. Gelişimi açıklarken cinsel dürtüleri temel belirleyici olarak görür.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve III",
+      "I, II ve III",
+      "I ve II",
+      "Yalnız III"
+     ],
+     "a": 3,
+     "e": "Erikson gelişimin yaşam boyu sürdüğünü (I) ve her dönemde bir psikososyal krizle karşılaşıldığını (II) savunur. Cinsel dürtüleri temel belirleyici gören Freud'dur; Erikson sosyal etkileşimi öne çıkarır (III yanlış).",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen, öğrencisinin yaşadığı zorlukları değerlendirirken aşağıdaki gözlemleri yapıyor:\nI. Öğrenci kendisinin her an herkes tarafından izlendiğini düşünüyor.\nII. Öğrenci 'Bana kötü bir şey olmaz.' diyerek riskli davranışlarda bulunuyor.\nIII. Öğrenci kural ve değerler hakkında idealist eleştiriler getiriyor.\nBu gözlemlerden hangileri ergenlik dönemine özgü düşünce özellikleriyle açıklanabilir?",
+     "o": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız I",
+      "I ve III"
+     ],
+     "a": 0,
+     "e": "I hayalî seyirci, II kişisel efsane (ergen benmerkezciliği), III soyut düşünmeyle gelişen idealizmdir. Üçü de ergenlik dönemine özgü düşünme özellikleriyle açıklanır.",
+     "l": 3
     }
    ]
   },
@@ -2510,6 +2965,461 @@
      "a": 1,
      "e": "Thorndike'ın hazır olma yasası, davranışa hazır olan organizmanın onu yapmasının doyum verdiğini, hazır olmadan zorlanmasının ise rahatsızlık yarattığını söyler. Tekrar yasası kullanılan bağların güçlendiğini, etki yasası ise sonuçların bağı etkilediğini anlatır.",
      "l": 1
+    },
+    {
+     "q": "Kampta yediği balık çorbasından birkaç saat sonra midesi bulanan ve kusan Efe, aslında hastalığın mikrobik bir enfeksiyondan kaynaklandığını öğrense de yıllarca balık çorbası kokusundan bile tiksiniyor. Tek bir eşleşmeyle oluşan bu öğrenme hangi kavramla açıklanır?",
+     "o": [
+      "Kendiliğinden geri gelme",
+      "Olumlu pekiştirme",
+      "Gözlem yoluyla ketlemenin kaldırılması",
+      "Tat tiksintisi (koşullu tat kaçınması)",
+      "Edimsel sönme"
+     ],
+     "a": 3,
+     "e": "Garcia'nın çalışmalarıyla tanınan tat tiksintisinde bir tat ile mide bulantısı tek bir eşleşmede ve aralarında saatler olsa bile ilişkilendirilebilir. Klasik koşullanmanın özel bir biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Okulun teneffüs ziline koşullanan öğrenciler, zile benzer sesteki yangın alarmında zamanla teneffüse çıkmak için ayağa kalkmamayı, yalnızca okul ziline tepki vermeyi öğreniyor. Bu durum hangi kavramla açıklanır?",
+     "o": [
+      "Ayırt etme",
+      "Sönme",
+      "Genelleme",
+      "Üst düzey koşullanma",
+      "Kendiliğinden geri gelme"
+     ],
+     "a": 0,
+     "e": "Ayırt etmede organizma, koşullu uyarıcıya benzeyen ama pekiştirilmeyen uyarıcılara tepki vermemeyi öğrenir. Benzer uyarıcılara da aynı tepkiyi vermek genellemedir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmenin sınıfa girdiğinde öğrencilere gülümseyip iltifat etmesi öğrencilerde hoşnutluk yaratıyor. Bir süre sonra öğretmenin koridordaki ayak sesleri de öğrencilerde hoşnutluk uyandırmaya başlıyor. Bu durum klasik koşullanmanın hangi türüne örnektir?",
+     "o": [
+      "Sönme",
+      "Ayırt etme",
+      "Uyarıcı genellemesi (benzer uyarıcıya tepki)",
+      "Tat tiksintisi",
+      "Üst düzey (ikinci derece) koşullanma"
+     ],
+     "a": 4,
+     "e": "Önce öğretmen hoşnutlukla eşleşip koşullu uyarıcı olmuş, ardından ayak sesi bu koşullu uyarıcıyla eşleşerek yeni bir koşullu uyarıcıya dönüşmüştür. Koşullu uyarıcının koşulsuz uyarıcı gibi kullanılması üst düzey koşullanmadır.",
+     "l": 3
+    },
+    {
+     "q": "Tarih öğretmeni Selim Bey, dönem boyunca önceden duyurmadan, bazen iki gün, bazen iki hafta arayla kısa sınavlar yapıyor. Öğrenciler her derse hazırlıklı gelmeye başlıyor. Selim Bey'in kullandığı pekiştirme tarifesi hangisidir?",
+     "o": [
+      "Sürekli (her davranışta) pekiştirme",
+      "Sabit aralıklı tarife",
+      "Değişken aralıklı tarife",
+      "Sabit oranlı tarife",
+      "Değişken oranlı tarife"
+     ],
+     "a": 2,
+     "e": "Pekiştirme fırsatı (sınav) belirli bir süre sonra değil, öngörülemeyen zaman aralıklarıyla gelmektedir; bu değişken aralıklı tarifedir ve düzenli, istikrarlı bir tepki örüntüsü oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler, öğretmenleri Pınar Hanım'ın masasının üzerinde yeşil kart olduğunda soru sormanın yanıtlandığını, kırmızı kart olduğunda ise yanıt verilmediğini öğreniyor ve yalnızca yeşil kart varken soru soruyor. Yeşil kart edimsel koşullanmada hangi kavrama örnektir?",
+     "o": [
+      "Birincil pekiştireç",
+      "Koşulsuz uyarıcı",
+      "Nötr uyarıcı",
+      "Olumsuz pekiştireç",
+      "Ayırıcı uyarıcı"
+     ],
+     "a": 4,
+     "e": "Ayırıcı uyarıcı, davranışın pekiştirileceğini haber veren işarettir; öğrenci bu işaret varken davranışı yapmayı öğrenir. Koşulsuz uyarıcı klasik koşullanmaya ait bir kavramdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir sınavda tesadüfen kırmızı kalemle yazdığı gün yüksek not alan Cem, sonraki tüm sınavlara mutlaka aynı kırmızı kalemle giriyor. Skinner'a göre bu davranış nasıl açıklanır?",
+     "o": [
+      "Üst düzey (ikinci derece) klasik koşullanma",
+      "Batıl (rastlantısal pekiştirmeyle kazanılmış) davranış",
+      "Olumsuz pekiştirme",
+      "Ayırt etme",
+      "Kavrayış"
+     ],
+     "a": 1,
+     "e": "Skinner'ın batıl davranış kavramına göre davranış ile pekiştireç arasında gerçek bir neden-sonuç ilişkisi olmasa da rastlantısal eşleşme davranışı güçlendirebilir.",
+     "l": 2
+    },
+    {
+     "q": "Sözlü sınavda tahtaya kalkmaktan korkan Melis, sözlü yapılacağını duyduğu günlerde baş ağrısı bahanesiyle okula gelmiyor ve böylece kaygıyla hiç karşılaşmıyor. Melis'in davranışı hangi öğrenme türüne örnektir?",
+     "o": [
+      "Kaçınma öğrenmesi",
+      "Kaçma öğrenmesi",
+      "Model alma",
+      "Kavrayış yoluyla öğrenme",
+      "Örtük öğrenme"
+     ],
+     "a": 0,
+     "e": "Kaçınma öğrenmesinde birey, itici uyarıcıyla hiç karşılaşmamak için önceden davranır. Kaçma öğrenmesinde ise itici uyarıcı başladıktan sonra ondan uzaklaşılır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ayla Hanım, sınıfta sürekli bağırarak söz isteyen Mert'in bu davranışını görmezden gelmeye karar veriyor. İlk birkaç gün Mert'in daha yüksek sesle ve daha sık bağırdığını gözlüyor. Bu durum hangi kavramla açıklanır?",
+     "o": [
+      "Genelleme",
+      "Sönme patlaması",
+      "Kendiliğinden geri gelme",
+      "Tepki bedeli",
+      "Olumsuz pekiştirme"
+     ],
+     "a": 1,
+     "e": "Pekiştirilen bir davranış artık pekiştirilmediğinde, sönmeye başlamadan önce kısa süreli bir şiddetlenme görülebilir; buna sönme patlaması denir. Öğretmen tutarlı kalırsa davranış giderek azalır.",
+     "l": 3
+    },
+    {
+     "q": "Para gibi pek çok farklı pekiştirece ulaşmak için kullanılabilen pekiştireçlere ne ad verilir?",
+     "o": [
+      "Birincil pekiştireç",
+      "Ayırıcı (ipucu veren) uyarıcı",
+      "Genelleştirilmiş pekiştireç",
+      "Koşulsuz uyarıcı",
+      "Olumsuz pekiştireç"
+     ],
+     "a": 2,
+     "e": "Para, birçok farklı birincil ve ikincil pekiştirece ulaşmayı sağladığı için genelleştirilmiş pekiştireçtir. Birincil pekiştireçler yiyecek, su gibi doğuştan pekiştirici olanlardır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi psikolojide öğrenme olarak kabul edilebilecek bir davranış değişikliğidir?",
+     "o": [
+      "İlaç etkisiyle tepkilerin yavaşlaması",
+      "Yorgun bir işçinin yazı hızının düşmesi",
+      "Göze ışık tutulunca göz bebeğinin küçülmesi",
+      "Bir öğrencinin deneme yaparak bisiklet sürmeyi kazanması",
+      "Bebeğin kas ve sinir sistemi olgunlaştıkça emeklemeye başlaması"
+     ],
+     "a": 3,
+     "e": "Öğrenme, yaşantı ürünü ve görece kalıcı davranış değişikliğidir. Refleksler, yorgunluk, ilaç etkisi ve olgunlaşmaya bağlı değişiklikler öğrenme sayılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Coğrafya öğretmeni Uğur Bey, haritada aynı renkle boyanmış bölgelerin öğrenciler tarafından tek bir grup (aynı iklim tipi) olarak algılandığını fark ediyor. Bu durum Gestalt'ın hangi algı ilkesiyle açıklanır?",
+     "o": [
+      "Benzerlik",
+      "Şekil-zemin",
+      "Kapalılık",
+      "Yakınlık",
+      "Süreklilik"
+     ],
+     "a": 0,
+     "e": "Benzerlik ilkesine göre renk, biçim, büyüklük gibi özellikleri benzer olan öğeler bir bütün olarak algılanır. Yakınlıkta öğelerin konumca birbirine yakın olması belirleyicidir.",
+     "l": 2
+    },
+    {
+     "q": "Gürültülü bir kantinde arkadaşıyla konuşan bir öğrencinin, arkadaşının sesini öne çıkarıp çevredeki diğer sesleri arka planda bırakması Gestalt'ın hangi algı ilkesiyle ilişkilidir?",
+     "o": [
+      "Süreklilik",
+      "Kapalılık (tamamlama)",
+      "Yakınlık",
+      "Benzerlik",
+      "Şekil-zemin"
+     ],
+     "a": 4,
+     "e": "Şekil-zemin ilkesine göre algı alanındaki bir öğe şekil olarak öne çıkarken diğerleri zemin olarak geride kalır. Öğrenci arkadaşının sesini şekil, gürültüyü zemin olarak algılar.",
+     "l": 3
+    },
+    {
+     "q": "Sınava çalışan Defne, 'fotosentez' kavramının tanımını ve kloroplastta gerçekleştiğini, bu bilgiyi ilk kez nerede ve ne zaman öğrendiğini hatırlamadan biliyor. Bu bilgi uzun süreli belleğin hangi bölümünde yer alır?",
+     "o": [
+      "İşlemsel bellek",
+      "Epizodik (olaysal) bellek",
+      "Duyusal kayıt",
+      "Anlamsal bellek",
+      "Kısa süreli bellek"
+     ],
+     "a": 3,
+     "e": "Anlamsal bellek, genel bilgileri, kavramları ve olguları içerir; bunlar edinildiği zaman ve yerden bağımsız olarak hatırlanır. Epizodik bellek ise kişisel yaşantıları zaman ve yer bilgisiyle saklar.",
+     "l": 1
+    },
+    {
+     "q": "Uzun yıllar sonra bisiklete binen bir kişinin, nasıl yapıldığını sözle açıklayamasa da hemen dengede durabilmesi uzun süreli belleğin hangi bölümüyle açıklanır?",
+     "o": [
+      "Çalışan bellek",
+      "İşlemsel (yöntemsel) bellek",
+      "Anlamsal bellek",
+      "Epizodik (olaysal) bellek",
+      "Duyusal bellek"
+     ],
+     "a": 1,
+     "e": "İşlemsel bellek, bir işin nasıl yapılacağına ilişkin becerileri saklar ve çoğu zaman bilinçli hatırlama gerektirmeden otomatik olarak kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Uzun süre kullanılmayan bilgilerin bellekteki izlerinin zamanla zayıflayarak silindiğini öne süren unutma kuramı hangisidir?",
+     "o": [
+      "Güdülenmiş unutma",
+      "Geri getirme (ipucu) başarısızlığı kuramı",
+      "Ket vurma kuramı",
+      "Bozulma (iz silinmesi) kuramı",
+      "Bilişsel yük kuramı"
+     ],
+     "a": 3,
+     "e": "Bozulma kuramına göre kullanılmayan bellek izleri zamanla kendiliğinden zayıflar. Ket vurma kuramı ise unutmayı öğrenmelerin birbirini engellemesiyle açıklar.",
+     "l": 2
+    },
+    {
+     "q": "Trafik kazası geçiren bir öğrenci, kaza anını ve öncesindeki birkaç dakikayı hatırlamıyor; psikolojik danışmanı bu durumun acı verici anıdan korunma isteğiyle ilişkili olabileceğini belirtiyor. Bu açıklama hangi unutma kuramına uygundur?",
+     "o": [
+      "Güdülenmiş unutma",
+      "Geriye ket vurma",
+      "İleriye ket vurma",
+      "Dil ucu olgusu",
+      "Bozulma kuramı"
+     ],
+     "a": 0,
+     "e": "Güdülenmiş unutmada kaygı verici yaşantılar bilinçli olmayan bir biçimde hatırlanmaz. Ket vurma, öğrenmelerin birbiriyle karışmasından kaynaklanan unutmadır.",
+     "l": 3
+    },
+    {
+     "q": "Ders sırasında koridordan gelen seslere rağmen öğretmenini dinleyen ve yalnızca dersle ilgili bilgileri işleyen öğrenci, bilgi işleme kuramındaki hangi süreci kullanmaktadır?",
+     "o": [
+      "Kodlama özgüllüğü",
+      "Gruplama",
+      "Seçici dikkat",
+      "Koruyucu tekrar",
+      "Geri getirme"
+     ],
+     "a": 2,
+     "e": "Duyusal kayda gelen pek çok uyarıcıdan yalnızca bazılarının seçilerek kısa süreli belleğe aktarılması seçici dikkatle olur. Koruyucu tekrar bilgiyi kısa süreli bellekte tutmaya yarar.",
+     "l": 1
+    },
+    {
+     "q": "Biyoloji öğretmeni Nihat Bey, ünite sonunda öğrencilerinden 'canlılar' kavramını merkeze alıp alt kavramları ve aralarındaki ilişkileri oklarla gösteren bir şema hazırlamalarını istiyor. Nihat Bey'in desteklediği bilişsel strateji hangisidir?",
+     "o": [
+      "Unutma",
+      "Örgütleme",
+      "Ketleme",
+      "Seçici dikkat",
+      "Koruyucu tekrar"
+     ],
+     "a": 1,
+     "e": "Örgütleme stratejisi bilgiyi anlamlı bir yapıya, hiyerarşiye ya da ilişkiler ağına yerleştirmektir; kavram haritaları bu stratejinin tipik örneğidir. Koruyucu tekrar ise bilgiyi olduğu gibi yinelemektir.",
+     "l": 2
+    },
+    {
+     "q": "Gezegenlerin sırasını hatırlamak için her gezegenin baş harfiyle başlayan sözcüklerden anlamlı bir cümle oluşturan öğrencinin kullandığı bellek destekleyici yöntem hangisidir?",
+     "o": [
+      "Koruyucu (mekanik) tekrar stratejisi",
+      "Anahtar sözcük yöntemi",
+      "Loci (yerleştirme) yöntemi",
+      "Kavram haritası",
+      "İlk harfler (akrostiş) yöntemi"
+     ],
+     "a": 4,
+     "e": "İlk harfler yönteminde hatırlanacak öğelerin baş harflerinden kısaltma ya da cümle oluşturulur. Loci yönteminde öğeler bilinen bir mekândaki yerlere yerleştirilir.",
+     "l": 1
+    },
+    {
+     "q": "Basketbol antrenörü Serkan Bey, serbest atışlarda kendine güvenmeyen oyuncusu Ece'ye her antrenmanda 'Senin atış tekniğin çok iyi, bunu başarabilirsin.' diyerek cesaret veriyor. Bandura'ya göre antrenör öz yeterliğin hangi kaynağını kullanmaktadır?",
+     "o": [
+      "Doğrudan başarı yaşantıları",
+      "Dolaylı yaşantılar",
+      "Olumsuz pekiştirme",
+      "Fizyolojik ve duygusal durum",
+      "Sözel ikna"
+     ],
+     "a": 4,
+     "e": "Bandura'ya göre başkalarının bireyin yapabileceğine ilişkin cesaretlendirici sözleri (sözel ikna) öz yeterliği artırabilir; ancak en güçlü kaynak bireyin kendi başarı yaşantılarıdır.",
+     "l": 1
+    },
+    {
+     "q": "Sınavdan önce kalbinin hızla çarptığını ve ellerinin terlediğini fark eden Zeynep, 'Bu kadar heyecanlıysam kesin başaramayacağım.' diye düşünüyor. Bandura'ya göre Zeynep'in öz yeterlik inancını etkileyen kaynak hangisidir?",
+     "o": [
+      "Dolaylı pekiştirme",
+      "Fizyolojik ve duygusal durum",
+      "Sözel ikna",
+      "Doğrudan başarı (ustalık) yaşantıları",
+      "Dolaylı yaşantılar"
+     ],
+     "a": 1,
+     "e": "Birey bedensel uyarılmışlığını ve duygularını yorumlayarak yeterliğine ilişkin çıkarım yapar. Kaygı belirtilerini yetersizlik işareti olarak yorumlamak öz yeterliği düşürür.",
+     "l": 2
+    },
+    {
+     "q": "Matematikte kendine güvenmeyen Arda, kendisine benzer düzeyde olan sınıf arkadaşı Kerem'in çok çalışarak problemleri çözebildiğini görünce 'O yapabiliyorsa ben de yapabilirim.' diyor. Arda'nın öz yeterliği hangi kaynakla güçlenmiştir?",
+     "o": [
+      "Sözel ikna",
+      "Kendi doğrudan başarı yaşantıları",
+      "Dolaylı yaşantılar (model gözlemi)",
+      "Fizyolojik durum",
+      "Olumsuz pekiştirme"
+     ],
+     "a": 2,
+     "e": "Kendine benzer birinin başarısını gözlemek bireyin 'ben de yapabilirim' inancını artırır; bu dolaylı yaşantıdır. Modelin gözlemciye benzer olması etkiyi güçlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Okuduğu romandaki kahramanın zorluklar karşısında pes etmeyip çalışarak hedefine ulaşmasından etkilenen bir öğrenci, kendi çalışma alışkanlıklarını değiştiriyor. Bandura'ya göre bu öğrencinin örnek aldığı model türü hangisidir?",
+     "o": [
+      "Birincil pekiştireç",
+      "Ayırıcı uyarıcı",
+      "Sembolik model",
+      "Canlı model",
+      "Sözel model"
+     ],
+     "a": 2,
+     "e": "Kitap, film, çizgi film gibi araçlarda sunulan karakterler sembolik modeldir. Canlı model ise gözlemcinin doğrudan karşısında davranışı sergileyen gerçek kişidir.",
+     "l": 2
+    },
+    {
+     "q": "Her gün planladığı iki saatlik çalışmayı tamamladığında kendine en sevdiği diziyi izleme izni veren Kaan'ın uyguladığı strateji Bandura'nın hangi kavramıyla ilişkilidir?",
+     "o": [
+      "Kendi kendini pekiştirme",
+      "Dolaylı ceza",
+      "Gözlem yoluyla ketlemenin kaldırılması",
+      "Dolaylı pekiştirme",
+      "Tepkiyi kolaylaştırma"
+     ],
+     "a": 0,
+     "e": "Bandura'ya göre birey kendi koyduğu ölçütlere ulaştığında kendini ödüllendirerek davranışını düzenleyebilir; bu kendi kendini pekiştirmedir ve öz düzenlemenin parçasıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bandura'nın deneyinde saldırgan modeli izleyen ama modelin ceza aldığını gören çocuklar saldırgan davranışı az sergilemiş; ardından taklit edene ödül verileceği söylenince bu çocuklar da davranışı rahatlıkla sergilemiştir. Bu bulgu en çok neyi gösterir?",
+     "o": [
+      "Cezanın öğrenmeyi tamamen sildiğini",
+      "Modelin cinsiyetinin tek belirleyici olduğunu",
+      "Gözlemle öğrenmenin hiç gerçekleşmediğini",
+      "Öğrenme ile performansın birbirinden ayrı olduğunu",
+      "Davranışın yalnızca doğrudan pekiştirmeyle öğrenildiğini"
+     ],
+     "a": 3,
+     "e": "Çocuklar davranışı izleyerek öğrenmiş, ancak güdüleyici koşul oluşuncaya kadar sergilememiştir. Bandura'ya göre öğrenme gözlemle gerçekleşir; performansı ise beklenen sonuçlar belirler.",
+     "l": 3
+    },
+    {
+     "q": "Atkinson'un başarı güdüsü kuramına göre başarı güdüsü yüksek, başarısızlık kaygısı düşük olan bir öğrenci hangi tür görevleri tercih eder?",
+     "o": [
+      "Çok kolay, başarısı garanti görevleri",
+      "Hiçbir görevi tercih etmez",
+      "Yalnızca ödül verilen görevleri",
+      "Orta düzeyde zor, gerçekçi görevleri",
+      "Başarı olasılığı çok düşük görevleri"
+     ],
+     "a": 3,
+     "e": "Başarı güdüsü yüksek bireyler başarma olasılığı ile başarının değerinin dengelendiği orta zorluktaki görevleri seçer. Başarısızlık kaygısı yüksek olanlar ise çok kolay ya da çok zor görevlere yönelir.",
+     "l": 3
+    },
+    {
+     "q": "Fizik dersinde notundan çok konuyu gerçekten anlamaya odaklanan, hata yaptığında bunu öğrenme fırsatı olarak gören ve zor problemleri bilerek seçen Ahmet'in hedef yönelimi hangisidir?",
+     "o": [
+      "Dışsal hedef",
+      "Performans kaçınma hedefi",
+      "Performans yaklaşma hedefi",
+      "Sosyal onay hedefi",
+      "Öğrenme (ustalık) hedefi"
+     ],
+     "a": 4,
+     "e": "Öğrenme hedefi olan öğrenci yetkinliğini geliştirmeyi amaçlar, hatalardan korkmaz ve zorlu görevleri seçer. Performans hedefi olan ise başkalarından iyi görünmeyi ya da kötü görünmemeyi önemser.",
+     "l": 1
+    },
+    {
+     "q": "Weiner'in yükleme kuramında 'çaba' ile 'yetenek' aşağıdaki boyutlardan hangisinde birbirinden ayrılır?",
+     "o": [
+      "Hiçbir boyutta fark yoktur",
+      "Kontrol edilebilirlik",
+      "Denetim odağı (iç-dış)",
+      "Yalnızca toplumsal onayında",
+      "Yalnızca güdüsel değerinde"
+     ],
+     "a": 1,
+     "e": "Çaba ve yetenek ikisi de içseldir; ancak çaba kişi tarafından kontrol edilebilir ve değişkendir, yetenek ise kontrol edilemez ve görece kalıcıdır. Bu yüzden başarısızlığı çabaya yüklemek güdülenmeyi daha çok korur.",
+     "l": 3
+    },
+    {
+     "q": "Ödevini bitirip bitirmeyeceğine karar veren Burcu, 'Bu ödevi başarabileceğime inanıyorum ve konu benim mesleki hedefim için çok önemli.' diyor. Burcu'nun güdülenmesi en iyi hangi kuramla açıklanır?",
+     "o": [
+      "Beklenti-değer kuramı",
+      "Psikoseksüel kuram",
+      "Bilişsel yük kuramı",
+      "Dürtü azaltma kuramı",
+      "Klasik koşullanma kuramı"
+     ],
+     "a": 0,
+     "e": "Beklenti-değer kuramına göre güdülenme, başarı beklentisi ile göreve verilen değerin birleşimine bağlıdır. Burcu hem başarabileceğine inanmakta hem de görevi değerli bulmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Thorndike'ın öğrenme yasalarından hangisi, uyarıcı ile tepki arasındaki bağın kullanıldıkça güçlendiğini, kullanılmadıkça zayıfladığını ileri sürer?",
+     "o": [
+      "Şekillendirme yasası",
+      "Etki yasası",
+      "Alıştırma (tekrar) yasası",
+      "Bitişiklik (eş zamanlılık) yasası",
+      "Hazır bulunuşluk yasası"
+     ],
+     "a": 2,
+     "e": "Alıştırma yasasına göre uyarıcı-tepki bağları kullanıldıkça güçlenir. Etki yasası doyum veren sonucun bağı güçlendirdiğini, hazır bulunuşluk yasası organizmanın hazır olma durumunu vurgular.",
+     "l": 1
+    },
+    {
+     "q": "Hiçbir not ya da ödül söz konusu olmadan, yalnızca merak ettiği ve keyif aldığı için evde gökyüzü gözlemleri yapan Ece'nin davranışı hangisine örnektir?",
+     "o": [
+      "Dışsal güdülenme",
+      "Tepki bedeli",
+      "İçsel güdülenme",
+      "Olumsuz pekiştirme",
+      "Öğrenilmiş çaresizlik"
+     ],
+     "a": 2,
+     "e": "İçsel güdülenmede etkinliğin kendisi ödüllendiricidir; merak ve keyif davranışı sürdürür. Dışsal güdülenmede ise not, ödül gibi etkinliğin dışındaki sonuçlar belirleyicidir.",
+     "l": 1
+    },
+    {
+     "q": "Klasik koşullanma ile edimsel koşullanma karşılaştırıldığında;\nI. Klasik koşullanmada tepki daha çok istem dışıdır.\nII. Edimsel koşullanmada davranışın sonucu öğrenmeyi belirler.\nIII. Her ikisinde de pekiştireç davranıştan önce verilir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "II ve III",
+      "Yalnız I",
+      "Yalnız III",
+      "I ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "Klasik koşullanmada refleksif, istem dışı tepkiler (I), edimsel koşullanmada ise sonuçlarına göre güçlenen istemli davranışlar (II) öğrenilir. Edimselde pekiştireç davranıştan sonra gelir; III yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Bilgi işleme kuramıyla ilgili;\nI. Kısa süreli belleğin kapasitesi sınırlıdır.\nII. Uzun süreli belleğin kapasitesinin sınırsız olduğu kabul edilir.\nIII. Duyusal kayıtta bilgiler uzun süre saklanır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "I ve II",
+      "II ve III",
+      "Yalnız III",
+      "Yalnız I"
+     ],
+     "a": 1,
+     "e": "Kısa süreli bellek sınırlı kapasitelidir (I), uzun süreli belleğin kapasitesi sınırsız kabul edilir (II). Duyusal kayıtta bilgiler yalnızca birkaç saniye ya da daha kısa süre kalır; III yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi olumsuz pekiştirme ile ilgili yanlış bir ifadedir?",
+     "o": [
+      "Hoşa gitmeyen bir uyarıcının ortadan kaldırılmasıdır.",
+      "Cezayla aynı anlama gelmez.",
+      "Kaçma ve kaçınma davranışlarını güçlendirebilir.",
+      "Davranışın sıklığını azaltmak için kullanılır.",
+      "Davranışın tekrarlanma olasılığını artırır."
+     ],
+     "a": 3,
+     "e": "Olumsuz pekiştirme, itici bir uyarıcıyı ortadan kaldırarak davranışın sıklığını artırır; ceza değildir. Davranışı azaltmak için kullanılan süreç cezadır.",
+     "l": 2
+    },
+    {
+     "q": "Watson'ın 'Küçük Albert' çalışmasında beyaz bir fare ile yüksek bir ses eşleştirildikten sonra çocuğun yalnız fareyi görünce de korku göstermesi en iyi hangi kavramla açıklanır?",
+     "o": [
+      "Koşullu duygusal tepki",
+      "Kavrayış",
+      "Kendi kendini pekiştirme",
+      "Olumlu pekiştirme",
+      "Örtük öğrenme"
+     ],
+     "a": 0,
+     "e": "Beyaz fare (nötr uyarıcı) yüksek sesle (koşulsuz uyarıcı) eşleşince korku doğuran koşullu uyarıcıya dönüşmüştür. Duygusal tepkilerin klasik koşullanmayla öğrenilebildiğini gösterir.",
+     "l": 3
     }
    ]
   },
@@ -3765,6 +4675,461 @@
      "a": 4,
      "e": "Bir problem etrafında öğrencilerin bilimsel yöntem basamaklarını izleyerek veri toplaması, analiz etmesi ve sonuca ulaşması araştırma-inceleme yoluyla öğretimin özüdür. Bu stratejide öğretmen rehber, öğrenci etkin araştırmacıdır.",
      "l": 2
+    },
+    {
+     "q": "Kimya öğretmeni Serdar Bey, 'mol' kavramını ilk kez anlatırken öğrencilerin anlamadığı terimleri kullanmamaya, her yeni terimi tahtaya yazıp açıklamaya ve sade, anlaşılır cümleler kurmaya özen gösteriyor. Serdar Bey'in uyduğu öğretim ilkesi hangisidir?",
+     "o": [
+      "Güncellik",
+      "Bütünlük (tümlük)",
+      "Açıklık",
+      "Hayatilik",
+      "Ekonomiklik"
+     ],
+     "a": 2,
+     "e": "Açıklık ilkesi, öğretimin öğrencinin anlayabileceği dil ve düzeyde, kavramların netleştirilerek yapılmasını gerektirir. Hayatilik günlük yaşamla ilişkilendirmeyi, güncellik yeni ve güncel olaylardan yararlanmayı anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Sosyal bilgiler öğretmeni Merve Hanım, 'doğal afetler' konusunu işlerken o hafta haberlerde yer alan bir sel felaketini sınıfa getirip konuyu bu olay üzerinden tartıştırıyor. Merve Hanım'ın uyguladığı ilke hangisidir?",
+     "o": [
+      "Açıklık",
+      "Güncellik",
+      "Öğrenciye görelik",
+      "Somuttan soyuta",
+      "Ekonomiklik"
+     ],
+     "a": 1,
+     "e": "Güncellik ilkesi, öğretimde gündemdeki olay ve gelişmelerden yararlanılmasını önerir; bu da konunun öğrenciler için anlamlı ve ilgi çekici olmasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Matematik öğretmeni Tamer Bey, aynı sınıfta hızlı ilerleyen öğrencilere daha karmaşık problemler, zorlanan öğrencilere ise adım adım ipucu içeren çalışma kâğıtları veriyor. Tamer Bey'in davranışı en çok hangi ilkeyle ilişkilidir?",
+     "o": [
+      "Öğrenciye görelik",
+      "Hayatilik",
+      "Bilinenden bilinmeyene",
+      "Ekonomiklik",
+      "Güncellik"
+     ],
+     "a": 0,
+     "e": "Öğrenciye görelik, öğretimin öğrencilerin hazırbulunuşluk, ilgi ve yeteneklerine göre düzenlenmesidir. Tamer Bey öğrencilerin düzeylerine göre farklı görevler sunmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Fen öğretmeni Gizem Hanım, 'ses dalgaları' konusuna öğrencilerin daha önce öğrendiği 'su dalgaları' bilgisini hatırlatarak başlıyor ve yeni konuyu bu bilgi üzerine kuruyor. Gizem Hanım'ın izlediği ilke hangisidir?",
+     "o": [
+      "Güncellik",
+      "Somuttan soyuta",
+      "Ekonomiklik (tasarruf)",
+      "Yakından uzağa",
+      "Bilinenden bilinmeyene"
+     ],
+     "a": 4,
+     "e": "Bilinenden bilinmeyene ilkesinde yeni bilgi, öğrencinin önceden öğrendiği bilgilerle ilişkilendirilerek sunulur. Yakından uzağa ilkesi ise mekânsal ya da zamansal yakınlıktan başlanmasını anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Biyoloji öğretmeni Aslı Hanım, 'ekosistem' konusuna başlarken 'Ekosistem, belirli bir alanda yaşayan canlılarla bu canlıları çevreleyen cansız ögelerin birlikte oluşturduğu bütündür; bu bütünün içinde üreticiler, tüketiciler ve ayrıştırıcılar yer alır.' diyerek konunun genel çerçevesini veriyor. Öğrenciler bu konuyu ilk kez öğrenecektir. Aslı Hanım'ın kullandığı ön örgütleyici türü hangisidir?",
+     "o": [
+      "Anlam çözümleme tablosu",
+      "Balık kılçığı",
+      "Karşılaştırmalı ön örgütleyici",
+      "Açıklayıcı ön örgütleyici",
+      "Kavram karikatürü"
+     ],
+     "a": 3,
+     "e": "Öğrenciler konuya yabancı olduğunda, genel ve kapsayıcı kavramları tanıtan açıklayıcı ön örgütleyici kullanılır. Karşılaştırmalı ön örgütleyici ise yeni bilgiyi tanıdık bir bilgiyle benzerlik ve farklılıkları üzerinden ilişkilendirir.",
+     "l": 3
+    },
+    {
+     "q": "Sunuş yoluyla öğretim ile buluş yoluyla öğretimde kullanılan akıl yürütme biçimleri sırasıyla hangisidir?",
+     "o": [
+      "Tümdengelim — tümevarım",
+      "Tümevarım — analoji",
+      "Tümevarım — tümdengelim",
+      "Analoji — tümdengelim",
+      "Tümdengelim — analoji"
+     ],
+     "a": 0,
+     "e": "Sunuş yoluyla öğretimde genel ilke ve kavramlardan örneklere (tümdengelim), buluş yoluyla öğretimde örneklerden genel kurala (tümevarım) gidilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir okulda 'Okul bahçesinin düzenlenmesi' konusunda önce okul aile birliği, bir peyzaj mimarı ve okul müdürü kısa birer konuşma yapıyor; ardından salondaki tüm öğrenci ve veliler söz alarak soru soruyor ve görüş bildiriyor. Bu tartışma tekniği hangisidir?",
+     "o": [
+      "Vızıltı grupları",
+      "Kartopu",
+      "Münazara",
+      "Akvaryum",
+      "Forum"
+     ],
+     "a": 4,
+     "e": "Forumda konuşmacıların kısa sunumlarının ardından dinleyicilerin tamamı tartışmaya katılarak soru sorar ve görüş bildirir. Münazarada iki karşıt grup bir önergeyi savunur ya da çürütür.",
+     "l": 2
+    },
+    {
+     "q": "Yüksek lisans dersinde öğrenci Cansu, dönem boyunca araştırdığı konuyu hazırladığı yazılı raporla sınıfa sunuyor; ardından öğretim üyesi ve diğer öğrenciler çalışmayı eleştirel biçimde tartışıyor. Kullanılan teknik hangisidir?",
+     "o": [
+      "Sempozyum",
+      "Panel",
+      "Seminer",
+      "Beyin fırtınası",
+      "Konferans"
+     ],
+     "a": 2,
+     "e": "Seminerde bir konu üzerinde araştırma yapan kişi bulgularını sunar, ardından grup sunulan çalışmayı tartışır. Konferans bir uzmanın tek yönlü konuşmasıdır; sempozyumda birden çok uzman konunun farklı yönlerini sunar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hüseyin Bey, sınıfın dört köşesine 'Katılıyorum', 'Katılmıyorum', 'Kesinlikle katılıyorum', 'Kesinlikle katılmıyorum' kartları asıyor ve 'Ödevler kaldırılmalıdır.' görüşünü okuduktan sonra öğrencilerin uygun köşeye geçip görüşlerinin gerekçesini açıklamalarını istiyor. Bu teknik hangisidir?",
+     "o": [
+      "Kavram haritası",
+      "Görüş geliştirme",
+      "Nominal grup tekniği",
+      "Altı şapkalı düşünme",
+      "Balık kılçığı"
+     ],
+     "a": 1,
+     "e": "Görüş geliştirme tekniğinde öğrenciler bir ifadeye ilişkin tutumlarına göre sınıfta konum alır ve görüşlerini gerekçeleriyle açıklar; diğer görüşleri dinledikten sonra yer değiştirebilirler.",
+     "l": 1
+    },
+    {
+     "q": "Tarih öğretmeni Leyla Hanım, öğrencilerden Lozan görüşmelerine ilişkin önceden yazılmış bir metni rol dağılımı yaparak, prova edip sahnelemelerini istiyor. Leyla Hanım'ın kullandığı teknik hangisidir?",
+     "o": [
+      "Benzetim",
+      "Beyin fırtınası",
+      "Gösterip yaptırma",
+      "Dramatizasyon",
+      "Görüş geliştirme"
+     ],
+     "a": 3,
+     "e": "Dramatizasyon, bir olayın önceden hazırlanmış senaryoya göre rol alınarak canlandırılmasıdır. Benzetim ise gerçek bir durumun yapay bir ortamda modellenerek yaşatılmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "İngilizce öğretmeni Barış Bey, yeni öğrenilen sözcüklerin pekişmesi için öğrencileri takımlara ayırıp kurallı, kazananı olan ve sınırlı sürede oynanan bir sözcük tahmin yarışması düzenliyor. Bu teknik hangisidir?",
+     "o": [
+      "Eğitsel oyun",
+      "Panel",
+      "Örnek olay",
+      "Proje",
+      "Sempozyum"
+     ],
+     "a": 0,
+     "e": "Eğitsel oyunlar, belirli öğrenme hedeflerine ulaşmak için kuralları, rekabeti ya da iş birliği olan etkinliklerdir; öğrencinin derse ilgisini ve katılımını artırır.",
+     "l": 1
+    },
+    {
+     "q": "Fen öğretmeni Kemal Bey, öğrencilerden 'Bitkilerin büyümesinde ışığın etkisi var mıdır?' sorusuna yanıt bulmak için bir hipotez kurmalarını, bağımlı ve bağımsız değişkenleri belirlemelerini ve kontrol grubu oluşturarak ölçüm yapmalarını istiyor. Kemal Bey'in kullandığı yöntem hangisidir?",
+     "o": [
+      "Anlatım",
+      "Gösteri",
+      "Örnek olay",
+      "Deney",
+      "Gezi-gözlem"
+     ],
+     "a": 3,
+     "e": "Deney yönteminde öğrenciler hipotez kurar, değişkenleri kontrol eder ve sonuçları ölçerek neden-sonuç ilişkisini sınar. Gösteride ise işlemi öğretmen yapar, öğrenciler izler.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen İpek Hanım, grup çalışmasında her öğrenciye bulmacanın yalnızca bir parçasını veriyor ve grubun ödülünü tüm üyelerin başarısına bağlıyor; böylece öğrenciler 'Ya hep birlikte başaracağız ya hiç' anlayışıyla çalışıyor. İpek Hanım'ın güçlendirdiği iş birlikli öğrenme ögesi hangisidir?",
+     "o": [
+      "Yüz yüze etkileşim",
+      "Olumlu bağımlılık",
+      "Rekabetçi ödüllendirme",
+      "Bireysel değerlendirme",
+      "Grup sürecinin değerlendirilmesi"
+     ],
+     "a": 1,
+     "e": "Olumlu bağımlılıkta grup üyeleri amaç, kaynak ve ödül bakımından birbirine bağlıdır; bir kişinin başarısı herkesin başarısına bağlıdır. Rekabetçi ödüllendirme iş birlikli öğrenmeye aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, 'iklim değişikliği' konusunu alt başlıklara ayırıyor; her grup bir alt başlığı seçip planlıyor, araştırmayı yürütüyor, bulgularını sentezleyip sınıfa sunuyor ve öğretmen ile sınıf birlikte değerlendirme yapıyor. Bu iş birlikli öğrenme tekniği hangisidir?",
+     "o": [
+      "Takım-oyun-turnuva",
+      "Birleştirme (Jigsaw)",
+      "Grup araştırması",
+      "Kartopu",
+      "Öğrenci takımları-başarı bölümleri"
+     ],
+     "a": 2,
+     "e": "Grup araştırmasında gruplar bir alt konuyu seçer, araştırmayı planlayıp yürütür ve sınıfa sunar. Birleştirmede her üye uzman grubuna gidip öğrendiğini kendi grubuna öğretir.",
+     "l": 3
+    },
+    {
+     "q": "Fizik öğretmeni Orhan Bey, derse bir balonu şişirip ağzını bırakarak sınıfta uçurduktan sonra 'Sizce balon neden bu şekilde hareket etti?' diye soruyor. Gagné'ye göre Orhan Bey'in gerçekleştirdiği öğretim olayı hangisidir?",
+     "o": [
+      "Öğrenmeye rehberlik etme",
+      "Hatırda tutma ve transferi sağlama",
+      "Dönüt sağlama",
+      "Dikkat çekme",
+      "Performansı değerlendirme"
+     ],
+     "a": 3,
+     "e": "Gagné'nin öğretim olaylarının ilki öğrencinin dikkatini çekmektir; şaşırtıcı bir gösteri ve merak uyandıran bir soru bu amaca hizmet eder.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ece Hanım, öğrencilerin yeni öğrendikleri kuralı kullanarak çözdükleri problemleri tek tek inceliyor ve her öğrenciye neyi doğru yaptığını, hangi adımda hata yaptığını hemen bildiriyor. Gagné'ye göre Ece Hanım'ın gerçekleştirdiği öğretim olayı hangisidir?",
+     "o": [
+      "Ön öğrenmeleri hatırlatma",
+      "Dikkat çekme",
+      "Uyarıcı materyali sunma",
+      "Hedeften haberdar etme",
+      "Dönüt sağlama"
+     ],
+     "a": 4,
+     "e": "Öğrenci performansını ortaya koyduktan sonra doğruluğuna ve eksiklerine ilişkin bilgi verilmesi dönüt sağlamadır. Hedeften haberdar etme ve ön öğrenmeleri hatırlatma derse başlarken yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Gagné'nin öğretim olaylarının sonuncusu olan 'hatırda tutma ve transferi sağlama' aşamasında öğretmenden en çok hangi etkinlik beklenir?",
+     "o": [
+      "Derse şaşırtıcı bir gösteriyle başlamak",
+      "Yeni konunun içeriğini ilk kez ve ayrıntılı biçimde sunmak",
+      "Öğrenilenleri farklı ve yeni durumlarda uygulatmak",
+      "Dersin hedeflerini öğrencilere bildirmek",
+      "Önceki dersin konusunu hatırlatmak"
+     ],
+     "a": 2,
+     "e": "Son aşamada öğretmen, öğrenilenlerin kalıcı olması ve yeni durumlara aktarılması için çeşitli bağlamlarda uygulama ve tekrar fırsatları sunar.",
+     "l": 2
+    },
+    {
+     "q": "Coğrafya öğretmeni Şule Hanım, Ece'nin bilgileri şema, renkli harita ve zihin haritalarıyla daha kolay öğrendiğini, yön bulma ve üç boyutlu maket yapmada çok başarılı olduğunu gözlüyor. Gardner'a göre Ece'nin baskın zekâ alanı hangisidir?",
+     "o": [
+      "İçsel zekâ",
+      "Görsel-uzamsal zekâ",
+      "Müziksel-ritmik zekâ",
+      "Sözel-dilsel zekâ",
+      "Doğacı zekâ"
+     ],
+     "a": 1,
+     "e": "Görsel-uzamsal zekâsı güçlü bireyler zihninde şekil ve uzayı canlandırmada, harita, şema ve görsellerle öğrenmede başarılıdır.",
+     "l": 1
+    },
+    {
+     "q": "Sınıfta arkadaşlarının duygularını kolayca fark eden, gruplarda arabuluculuk yapan ve iş birliği gerektiren etkinliklerde liderlik üstlenen Kaan'ın Gardner'a göre baskın zekâ alanı hangisidir?",
+     "o": [
+      "Mantıksal-matematiksel zekâ",
+      "Doğacı zekâ",
+      "İçsel zekâ",
+      "Görsel-uzamsal zekâ",
+      "Kişilerarası (sosyal) zekâ"
+     ],
+     "a": 4,
+     "e": "Kişilerarası zekâ başkalarının duygu, niyet ve ihtiyaçlarını anlama ve onlarla etkili ilişki kurma yeteneğidir. İçsel zekâ ise bireyin kendini tanımasıyla ilgilidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Yusuf Bey, sınıfında yerinde duramayan, öğrendiklerini canlandırarak, dokunarak ve hareket ederek daha iyi kavrayan öğrencileri için ders içinde maket yapımı ve rol canlandırma etkinliklerine yer veriyor. Yusuf Bey hangi zekâ alanını desteklemektedir?",
+     "o": [
+      "Bedensel-kinestetik zekâ",
+      "Mantıksal-matematiksel zekâ",
+      "Sözel-dilsel zekâ",
+      "Müziksel-ritmik zekâ",
+      "İçsel zekâ"
+     ],
+     "a": 0,
+     "e": "Bedensel-kinestetik zekâ, bedeni ve elleri kullanarak düşünme, öğrenme ve ürün ortaya koyma yeteneğidir; hareket, dokunma ve canlandırma bu öğrenciler için etkilidir.",
+     "l": 3
+    },
+    {
+     "q": "Kolb'a göre soyut kavramsallaştırma ve yansıtıcı gözlemi tercih eden; kuram oluşturmayı, bilgiyi mantıklı ve düzenli biçimde ele almayı seven, insanlardan çok fikirlerle ilgilenen öğrencinin öğrenme stili hangisidir?",
+     "o": [
+      "Yerleştiren",
+      "Özümseyen",
+      "Ayrıştıran",
+      "Uyumsuz",
+      "Değiştiren"
+     ],
+     "a": 1,
+     "e": "Özümseyen stilde öğrenme soyut kavramsallaştırma ve yansıtıcı gözlemle gerçekleşir; bu öğrenciler kuramsal modeller ve mantıksal yapılarla ilgilenir. Ayrıştıran stil soyut kavramsallaştırma ile aktif yaşantıyı birleştirir.",
+     "l": 3
+    },
+    {
+     "q": "İlişkilendirme, deneyimleme, uygulama, iş birliği ve transfer aşamalarından oluşan ve öğrenmeyi gerçek yaşam bağlamlarıyla bütünleştirmeyi amaçlayan yaklaşım hangisidir?",
+     "o": [
+      "Gösterip yaptırma",
+      "Programlı öğretim",
+      "Bağlamsal öğrenme (REACT)",
+      "Tam öğrenme",
+      "Sunuş yoluyla öğretim"
+     ],
+     "a": 2,
+     "e": "Bağlamsal öğrenme, öğrenmenin anlamlı olması için bilginin gerçek yaşam bağlamlarıyla ilişkilendirilmesini savunur. REACT kısaltması bu beş aşamanın İngilizce baş harflerinden oluşur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ahmet Bey, aynı kazanım için sınıfındaki öğrencilerin hazırbulunuşluk, ilgi ve öğrenme profillerini belirleyerek içerik, süreç ve ürünü öğrencilere göre çeşitlendiriyor; örneğin bazı öğrenciler poster, bazıları sunum, bazıları da yazılı rapor hazırlıyor. Ahmet Bey'in benimsediği yaklaşım hangisidir?",
+     "o": [
+      "Farklılaştırılmış öğretim",
+      "Mikro öğretim",
+      "Düz anlatım",
+      "Sunuş yoluyla öğretim (Ausubel)",
+      "Programlı öğretim"
+     ],
+     "a": 0,
+     "e": "Farklılaştırılmış öğretimde öğretmen, öğrencilerin farklılıklarına göre içerik, süreç, ürün ve öğrenme ortamını düzenler. Programlı öğretimde ise içerik küçük adımlara bölünür ve herkes aynı sırayı izler.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nur Hanım, derslerinde öğrencilerin görevleri tamamladıkça puan ve rozet kazandığı, seviye atladığı ve sınıf liderlik tablosunda ilerlediği bir sistem kuruyor. Nur Hanım'ın uyguladığı yaklaşım hangisidir?",
+     "o": [
+      "Eğitsel drama",
+      "Sempozyum",
+      "Mikro öğretim",
+      "Örnek olay",
+      "Oyunlaştırma"
+     ],
+     "a": 4,
+     "e": "Oyunlaştırma, puan, rozet, seviye ve liderlik tablosu gibi oyun ögelerinin oyun dışı bir öğrenme bağlamında kullanılmasıdır. Eğitsel oyunun aksine dersin tamamı bir oyun değildir; oyun mekanikleri sürece eklenir.",
+     "l": 2
+    },
+    {
+     "q": "Bir ortaokulda öğrenciler, fen, matematik, teknoloji ve tasarım bilgilerini birlikte kullanarak okul bahçesi için güneş enerjili bir sulama düzeneği tasarlayıp prototipini üretiyor. Bu uygulama en çok hangi yaklaşımı yansıtır?",
+     "o": [
+      "Düz anlatım",
+      "Sunuş yoluyla öğretim",
+      "Tam öğrenme (Bloom modeli)",
+      "STEM (disiplinlerarası) eğitim",
+      "Programlı öğretim"
+     ],
+     "a": 3,
+     "e": "STEM yaklaşımı fen, teknoloji, mühendislik ve matematiği gerçek bir problem etrafında bütünleştirir; öğrenciler tasarım süreciyle ürün geliştirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Banu Hanım, kesir konusunu iyi kavramış öğrencilerin, konuda zorlanan arkadaşlarıyla eşleşip onlara konuyu anlatmasını sağlıyor; böylece hem anlatan hem dinleyen öğrencinin öğrenmesi pekişiyor. Bu uygulama hangisidir?",
+     "o": [
+      "Panel",
+      "Konferans",
+      "Programlı öğretim",
+      "Akran öğretimi",
+      "Mikro öğretim"
+     ],
+     "a": 3,
+     "e": "Akran öğretiminde öğrenciler birbirine öğretir; öğreten öğrenci bilgisini yapılandırırken öğrenen de kendine yakın düzeydeki birinden destek alır. Mikro öğretim öğretmen adaylarının kısa ders sunumlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe öğretmeni Esra Hanım, okuma metinleri üzerinde öğrencilerle sırayla 'özetleme, soru sorma, anlaşılmayanı açıklığa kavuşturma ve tahmin etme' stratejilerini uyguluyor; başta kendisi model oluyor, zamanla tartışmayı öğrencilerin yönetmesini sağlıyor. Esra Hanım'ın kullandığı yaklaşım hangisidir?",
+     "o": [
+      "Programlı öğretim",
+      "Sempozyum",
+      "Karşılıklı öğretim",
+      "Düz anlatım",
+      "Sunuş yoluyla öğretim"
+     ],
+     "a": 2,
+     "e": "Karşılıklı öğretim, okuduğunu anlama için dört stratejinin (özetleme, soru sorma, açıklığa kavuşturma, tahmin) öğretmen modelliğiyle başlayıp öğrencilere devredildiği bir yaklaşımdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bir öğretim tekniği değil, öğretim yöntemidir?",
+     "o": [
+      "Akvaryum",
+      "Balık kılçığı",
+      "Beyin fırtınası",
+      "Altı şapkalı düşünme",
+      "Anlatım"
+     ],
+     "a": 4,
+     "e": "Anlatım, soru-cevap, tartışma, gösterip yaptırma gibi uygulamalar yöntemdir. Beyin fırtınası, balık kılçığı, altı şapkalı düşünme ve akvaryum ise yöntemlerin uygulanmasında kullanılan tekniklerdir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kerim Bey, köprüler konusunu işlerken öğrencilere 'Bir köprü tasarlasaydınız hangi farklı malzemeleri ve biçimleri kullanabilirdiniz?' diye soruyor. Bu soru türü hangisidir?",
+     "o": [
+      "Iraksak (açık uçlu) soru",
+      "Yönlendirici soru",
+      "Yakınsak (tek yanıtlı) soru",
+      "Evet-hayır sorusu",
+      "Bilgi düzeyinde kapalı soru"
+     ],
+     "a": 0,
+     "e": "Iraksak sorular birden çok doğru yanıta açıktır ve yaratıcı düşünmeyi teşvik eder. Yakınsak sorular ise tek bir doğru yanıta yönelir.",
+     "l": 1
+    },
+    {
+     "q": "Tartışma yönteminin verimli olabilmesi için aşağıdakilerden hangisi ön koşul niteliğindedir?",
+     "o": [
+      "Sınıf mevcudunun çok kalabalık olması",
+      "Öğrencilerin tartışılacak konuda yeterli ön bilgiye sahip olması",
+      "Öğretmenin tartışmayı tamamen tek başına yürütmesi",
+      "Öğrencilerin birbirinin görüşlerini dinlememesi",
+      "Konunun yalnızca tek bir doğru yanıtının bulunması"
+     ],
+     "a": 1,
+     "e": "Tartışmanın amacına ulaşması için öğrencilerin konu hakkında bilgi sahibi olması gerekir; aksi hâlde tartışma yüzeysel kalır. Tek doğru yanıtı olan konular tartışmaya uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "Buluş yoluyla öğretimle ilgili;\nI. Öğrenci örneklerden yola çıkarak genellemelere ulaşır.\nII. Öğretmen bilgiyi düzenlenmiş ve son hâliyle sunar.\nIII. Öğrencinin merak ve sezgisel düşünmesi desteklenir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "Yalnız I",
+      "Yalnız II",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Buluş yoluyla öğretimde öğrenci örneklerden kurala ulaşır (I) ve merak, sezgi ön plandadır (III). Bilginin düzenlenmiş, son hâliyle sunulması sunuş yoluyla öğretimin özelliğidir (II yanlış).",
+     "l": 2
+    },
+    {
+     "q": "İş birlikli öğrenmeyle ilgili;\nI. Her öğrenci hem kendi öğrenmesinden hem de grubun başarısından sorumludur.\nII. Gruplar mümkün olduğunca heterojen oluşturulur.\nIII. Grup içinde öğrenciler birbiriyle bireysel olarak yarışır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "Yalnız III",
+      "II ve III",
+      "Yalnız I",
+      "I ve III",
+      "I ve II"
+     ],
+     "a": 4,
+     "e": "İş birlikli öğrenmede bireysel sorumluluk ve grup sorumluluğu birlikte bulunur (I) ve gruplar genellikle farklı özelliklerdeki öğrencilerden oluşturulur (II). Grup içi rekabet iş birlikli öğrenmeye aykırıdır (III yanlış).",
+     "l": 3
+    },
+    {
+     "q": "Kimya öğretmeni Hakan Bey, güvenlik nedeniyle öğrencilere yaptıramadığı bir tepkimeyi laboratuvarda kendisi gerçekleştiriyor; öğrenciler izleyip gözlemlerini not alıyor ve sonuçları tartışıyor. Hakan Bey'in kullandığı yöntem hangisidir?",
+     "o": [
+      "Benzetim",
+      "Gösterip yaptırma",
+      "Gösteri",
+      "Deney",
+      "Proje"
+     ],
+     "a": 2,
+     "e": "Gösteri yönteminde işlemi öğretmen yapar, öğrenciler izler; öğrenciye uygulama yaptırılmaz. Gösterip yaptırmada ise öğretmen gösterdikten sonra öğrenciler beceriyi uygular.",
+     "l": 3
+    },
+    {
+     "q": "Proje tabanlı öğrenmeyi probleme dayalı öğrenmeden ayıran en belirgin özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Sürecin sonunda somut bir ürün ortaya konmasının merkezde olması",
+      "Öğretmenin tüm bilgiyi hazır olarak sunması",
+      "Grup çalışmasının yasaklanması",
+      "Gerçek yaşamla hiçbir bağlantı kurulmaması",
+      "Öğrencilerin hiç araştırma yapmaması"
+     ],
+     "a": 0,
+     "e": "Proje tabanlı öğrenmede süreç bir ürün (model, rapor, tasarım, etkinlik) ortaya koymaya yöneliktir. Probleme dayalı öğrenmede ise odak, yapılandırılmamış bir problemin çözümüne ulaşmaktır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi aktif öğrenmenin özelliklerinden biri değildir?",
+     "o": [
+      "Öğrencinin öğrendiklerini sorgulayıp tartışması",
+      "Öğrencinin üst düzey düşünme becerilerini kullanması",
+      "Öğrencinin öğrenme sürecinin sorumluluğunu alması",
+      "Öğrencinin bilgiyi yalnızca dinleyerek pasif biçimde alması",
+      "Öğrencinin yaparak ve yaşayarak öğrenmesi"
+     ],
+     "a": 3,
+     "e": "Aktif öğrenmede öğrenci sürecin merkezindedir; okur, yazar, tartışır, problem çözer ve öğrenmesinin sorumluluğunu alır. Bilgiyi yalnızca dinleyerek almak pasif öğrenmenin özelliğidir.",
+     "l": 1
     }
    ]
   },
@@ -5020,6 +6385,461 @@
      "a": 4,
      "e": "Öğrencilerin hedeflere ulaşma düzeyini belirlemek için kullanılan sınav, gözlem ve proje gibi araçlar programın sınama durumları (değerlendirme) ögesidir. Eğitim durumları ise öğrenme-öğretme sürecindeki etkinlikleri kapsar.",
      "l": 2
+    },
+    {
+     "q": "Bir komisyon yalnızca 7. sınıf matematik dersine ait kazanımları, içeriği, öğrenme-öğretme etkinliklerini ve ölçme-değerlendirme yaklaşımını belirleyen bir belge hazırlıyor. Bu belge program türleri açısından en doğru hangisiyle adlandırılır?",
+     "o": [
+      "Eğitim programı",
+      "Ders dışı program",
+      "İhmal edilen program",
+      "Ders programı",
+      "Örtük program"
+     ],
+     "a": 3,
+     "e": "Tek bir dersin hedef, içerik, süreç ve değerlendirmesini kapsayan plan ders programıdır. Eğitim programı ise okul içi ve dışı tüm planlı yaşantıları kapsayan en geniş programdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Kadir Bey, yıl sonunda yapılan ortak sınavların yalnızca bilgi düzeyindeki kazanımları ölçtüğünü, programda yer alan problem çözme ve iletişim becerilerinin ise hiç sınanmadığını fark ediyor. Glatthorn'un program türleri açısından Kadir Bey'in incelediği program hangisidir?",
+     "o": [
+      "Sınanan (ölçülen) program",
+      "Desteklenen (kaynaklarla sağlanan) program",
+      "Önerilen program",
+      "Ders dışı program",
+      "Örtük program"
+     ],
+     "a": 0,
+     "e": "Sınanan program, sınavlar ve ölçme araçlarıyla gerçekten değerlendirilen kısımdır; çoğu zaman yazılı programın tamamını kapsamaz. Desteklenen program ise ders kitabı, materyal ve zaman gibi kaynaklarla desteklenen kısımdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir araştırmacı, öğretmenlerin sınıfta işlediği konulardan öğrencilerin dönem sonunda gerçekten neleri kalıcı olarak edindiğini belirlemeye çalışıyor. Araştırmacının odaklandığı program türü hangisidir?",
+     "o": [
+      "Önerilen program",
+      "Yazılı program",
+      "İhmal edilen program",
+      "Ders dışı program",
+      "Öğrenilen program"
+     ],
+     "a": 4,
+     "e": "Öğrenilen program, öğrencilerin süreç sonunda fiilen kazandığı bilgi, beceri ve tutumlardır. Yazılı program resmî belgedir; öğretilen her şey öğrenilmiş olmayabilir.",
+     "l": 3
+    },
+    {
+     "q": "Ülkenin eğitim felsefesi demokratik değerleri ve eleştirel düşünmeyi öne çıkarırken bir program komisyonu yalnızca 'kurallara sorgusuz uyma' davranışlarını hedef olarak belirliyor. Bu hedeflerde hangi nitelik eksiktir?",
+     "o": [
+      "Tek bir öğrenme ürünü içerme",
+      "Gözlenebilirlik",
+      "Eğitim felsefesi ve genel amaçlarla tutarlılık",
+      "Ölçülebilirlik",
+      "Öğrenci davranışı biçiminde yazılma ve eylem fiili içerme"
+     ],
+     "a": 2,
+     "e": "Hedefler, daha üst düzeydeki genel amaçlar ve eğitim felsefesiyle tutarlı olmalıdır. Demokratik değerleri benimseyen bir felsefeyle sorgusuz itaati hedefleyen davranışlar çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğretmen hedefini 'Öğrenci matematiği sever ve anlar.' biçiminde yazmıştır. Bu hedefin en belirgin eksikliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Çok dar ve ayrıntılı olması",
+      "Öğrenci davranışı biçiminde değil, öğretmen davranışı olarak yazılması",
+      "Ders kitabına uygun olmaması",
+      "Yalnızca devinişsel alanla ilgili olması",
+      "Açık, gözlenebilir ve ölçülebilir olmaması"
+     ],
+     "a": 4,
+     "e": "'Sever' ve 'anlar' gibi ifadeler gözlenebilir davranış belirtmez; hedef ölçülebilir bir eylemle (ör. 'kesirleri karşılaştırır') yazılmalıdır. Hedef öğrenci üzerinden yazılmıştır, bu yönden eksik değildir.",
+     "l": 1
+    },
+    {
+     "q": "Tarih öğretmeni Murat Bey, öğrencilerinden 'Malazgirt Savaşı'nın yapıldığı yılı ve savaşın taraflarını yazmalarını' istiyor. Revize Bloom taksonomisinin bilgi boyutuna göre bu bilgi hangi kategoriye girer?",
+     "o": [
+      "Koşulsal bilgi",
+      "Olgusal bilgi",
+      "Üstbilişsel bilgi",
+      "Kavramsal bilgi",
+      "İşlemsel bilgi"
+     ],
+     "a": 1,
+     "e": "Olgusal bilgi, bir alanın temel ögeleri olan terimler, özel ayrıntılar, tarihler ve isimlerdir. Kavramsal bilgi ise sınıflamalar, ilkeler, kuramlar ve modeller gibi ögeler arasındaki ilişkileri içerir.",
+     "l": 2
+    },
+    {
+     "q": "Fen öğretmeni Dilek Hanım, öğrencilerinden 'maddeleri saf madde ve karışım olarak sınıflandırma ölçütlerini ve bu sınıflar arasındaki ilişkiyi açıklamalarını' istiyor. Bu hedef revize taksonominin bilgi boyutunda hangi kategoridedir?",
+     "o": [
+      "Kavramsal bilgi",
+      "Olgusal bilgi",
+      "Duyuşsal bilgi",
+      "Üstbilişsel bilgi",
+      "İşlemsel bilgi"
+     ],
+     "a": 0,
+     "e": "Sınıflamalar, kategoriler, ilkeler ve aralarındaki ilişkiler kavramsal bilgidir. Tek tek terim ve tarih gibi ayrıntılar ise olgusal bilgiye girer.",
+     "l": 3
+    },
+    {
+     "q": "Beden eğitimi öğretmeni Cengiz Bey, voleybolda manşet becerisini öğretmeden önce öğrencilerin topun geliş yönünü ve hızını gözleriyle izleyip ayırt edebilmesine yönelik etkinlikler yaptırıyor. Simpson'ın devinişsel alan taksonomisine göre bu etkinlikler hangi basamakla ilgilidir?",
+     "o": [
+      "Uyum",
+      "Algılama",
+      "Kurulma",
+      "Yaratma",
+      "Mekanikleşme"
+     ],
+     "a": 1,
+     "e": "Algılama basamağında öğrenci duyu organlarıyla beceriye ilişkin ipuçlarını fark eder. Kurulma, beceriyi yapmaya zihinsel, bedensel ve duygusal olarak hazır olmaktır.",
+     "l": 2
+    },
+    {
+     "q": "Yüzme öğretmeni Selda Hanım, havuza girmeden önce öğrencilerin doğru vücut duruşunu almasını, kollarını başlangıç pozisyonuna getirmesini ve yüzmeye istekli olmasını sağlıyor. Simpson'a göre bu davranışlar hangi basamağa aittir?",
+     "o": [
+      "Algılama",
+      "Yaratma",
+      "Kurulma",
+      "Beceri hâline getirme",
+      "Kılavuzla yapma"
+     ],
+     "a": 2,
+     "e": "Kurulma (hazır olma) basamağında öğrenci beceriyi gerçekleştirmeye zihinsel, bedensel ve duygusal açıdan hazır hâle gelir. Kılavuzla yapma ise beceriyi öğretmen yardımıyla uygulamaktır.",
+     "l": 3
+    },
+    {
+     "q": "Klavye kursuna giden Eren, harfleri tuşlara bakmadan, öğretmene ihtiyaç duymadan ve belirli bir doğrulukla yazabiliyor; ancak hızı henüz istenen düzeyde değil. Simpson'a göre Eren hangi basamaktadır?",
+     "o": [
+      "Uyum",
+      "Kurulma (hazır olma)",
+      "Algılama",
+      "Mekanikleşme",
+      "Yaratma"
+     ],
+     "a": 3,
+     "e": "Mekanikleşme basamağında öğrenci beceriyi yardım almadan, belirli bir doğrulukla yapabilir. Beceri tam otomatik ve hızlı hâle geldiğinde beceri hâline getirme basamağına ulaşılır.",
+     "l": 2
+    },
+    {
+     "q": "Deneyimli bir aşçı, tarifte yazan malzemelerden biri bulunmadığında yöntemini değiştirerek farklı bir malzemeyle aynı lezzeti elde edebiliyor. Simpson'ın taksonomisine göre aşçının gösterdiği basamak hangisidir?",
+     "o": [
+      "Uyum (uyarlama)",
+      "Kurulma",
+      "Mekanikleşme",
+      "Kılavuzla yapma",
+      "Algılama"
+     ],
+     "a": 0,
+     "e": "Uyum basamağında birey kazandığı beceriyi yeni ve farklı koşullara göre değiştirerek uygular. Tamamen yeni bir yöntem ya da ürün ortaya koyması ise yaratma basamağıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir okulda program, öğrencilerin o andaki ilgi ve ihtiyaçlarından hareketle anlık olarak şekilleniyor; öğretmen önceden belirlenmiş bir içerik yerine öğrencilerin yaşantılarından doğan konularla öğrenmeyi düzenliyor. Bu program tasarımı hangisidir?",
+     "o": [
+      "Korelasyon (ilişkilendirme) tasarımı",
+      "Konu tasarımı",
+      "Geniş alan tasarımı",
+      "Disiplin tasarımı",
+      "Yaşantı merkezli tasarım"
+     ],
+     "a": 4,
+     "e": "Yaşantı merkezli tasarımda program önceden kesin olarak belirlenmez; öğrencilerin ilgi ve yaşantıları içeriği yönlendirir. Konu, disiplin, geniş alan ve korelasyon tasarımları konu merkezlidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencinin kendini gerçekleştirmesini, duygusal gelişimini ve benlik saygısını programın merkezine alan, Maslow ve Rogers'ın görüşlerinden etkilenen program tasarımı hangisidir?",
+     "o": [
+      "Disiplin tasarımı",
+      "Süreç tasarımı",
+      "Konu tasarımı",
+      "Hümanist tasarım",
+      "Çekirdek tasarım"
+     ],
+     "a": 3,
+     "e": "Hümanist tasarım öğrenen merkezlidir; bireyin kendini gerçekleştirmesini, duygu ve değerlerini ön plana alır. Süreç tasarımı düşünme becerilerinin öğretimine odaklanır.",
+     "l": 1
+    },
+    {
+     "q": "Bir program geliştirme komisyonu, içeriği 'sağlığı koruma', 'üretme ve tüketme', 'iletişim kurma', 'vatandaşlık görevlerini yerine getirme' gibi insanların yaşamda sürekli karşılaştığı durumlara göre düzenliyor. Bu tasarım hangisidir?",
+     "o": [
+      "Korelasyon (ilişkilendirme) tasarımı",
+      "Yaşam durumları tasarımı",
+      "Disiplin tasarımı",
+      "Radikal tasarım",
+      "Konu tasarımı"
+     ],
+     "a": 1,
+     "e": "Yaşam durumları tasarımında içerik, bireyin yaşamında sürekli karşılaştığı temel etkinlik alanlarına göre örgütlenir. Problem merkezli tasarımlar arasında yer alır.",
+     "l": 3
+    },
+    {
+     "q": "Bir lisede fizik dersi, öğrencilerin bir fizikçi gibi düşünmesini, alanın araştırma yöntemlerini kullanmasını ve bilginin bu disiplinde nasıl üretildiğini kavramasını amaçlayacak biçimde düzenleniyor. Bu tasarım hangisidir?",
+     "o": [
+      "Yaşantı merkezli tasarım",
+      "Yaşam durumları tasarımı",
+      "Geniş alan tasarımı",
+      "Disiplin tasarımı",
+      "Hümanist tasarım"
+     ],
+     "a": 3,
+     "e": "Disiplin tasarımı konu merkezlidir ancak bilgiyi aktarmaktan çok, öğrencinin ilgili bilim dalının yapısını ve araştırma yöntemlerini kavramasını hedefler.",
+     "l": 2
+    },
+    {
+     "q": "Bir okul müdürü, 'Öğrenciler Platon'dan Shakespeare'e kadar insanlığın büyük klasik eserlerini okumalı; çünkü bu eserlerdeki temel doğrular her çağda geçerlidir.' diyor. Müdürün görüşü hangi eğitim akımına uygundur?",
+     "o": [
+      "Daimicilik",
+      "Yeniden kurmacılık",
+      "Varoluşçuluk",
+      "Pragmatizm",
+      "İlerlemecilik"
+     ],
+     "a": 0,
+     "e": "Daimicilik, değişmez doğrulara ve klasik eserlerin okunmasına önem verir; aklın geliştirilmesini amaçlar. İlerlemecilik ise öğrencinin ilgi ve deneyimlerini merkeze alır.",
+     "l": 1
+    },
+    {
+     "q": "Geliştirilen ve deneme uygulaması tamamlanan bir programın, tüm okullara uygulanmadan önce öğretmenlere tanıtılması, hizmet içi eğitimlerle uygulayıcıların hazırlanması ve materyallerin dağıtılması program geliştirme sürecinin hangi aşamasıdır?",
+     "o": [
+      "Durum saptama",
+      "Hedeflerin belirlenmesi",
+      "Yayma",
+      "İhtiyaç belirleme",
+      "İçeriğin seçilmesi"
+     ],
+     "a": 2,
+     "e": "Yayma aşamasında program yaygın uygulamaya hazırlanır: uygulayıcılar bilgilendirilir, eğitilir ve kaynaklar sağlanır. İhtiyaç belirleme ve hedef belirleme sürecin başındadır.",
+     "l": 2
+    },
+    {
+     "q": "Program değerlendirmesinde önceden belirlenmiş hedeflere değil, programdan etkilenen paydaşların (öğrenci, veli, öğretmen) ilgi ve kaygılarına odaklanan ve değerlendirme sürecini bunlara göre esnek biçimde şekillendiren yaklaşım hangisidir?",
+     "o": [
+      "Metfessel ve Michael'ın hedefe dayalı değerlendirme modeli",
+      "Stake'in yanıtlayıcı (duyarlı) değerlendirme yaklaşımı",
+      "Provus'un farklar (uygunluk) modeli",
+      "Kirkpatrick'in dört düzeyli modeli",
+      "Tyler'ın hedefe dayalı modeli"
+     ],
+     "a": 1,
+     "e": "Stake'in yanıtlayıcı değerlendirmesi paydaşların ihtiyaç ve kaygılarına duyarlıdır, nitel verilere ve esnek bir sürece ağırlık verir. Tyler'ın modeli ise hedeflere ulaşılma derecesine odaklanır.",
+     "l": 3
+    },
+    {
+     "q": "Bir hizmet içi eğitimin son gününde katılımcılara 'Eğitimden ne kadar memnun kaldınız? Eğitmen ve ortam hakkında ne düşünüyorsunuz?' soruları soruluyor. Kirkpatrick'in modeline göre bu değerlendirme hangi düzeydedir?",
+     "o": [
+      "Girdi düzeyi",
+      "Davranış düzeyi",
+      "Öğrenme düzeyi",
+      "Sonuç düzeyi",
+      "Tepki düzeyi"
+     ],
+     "a": 4,
+     "e": "Tepki düzeyi katılımcıların eğitime ilişkin memnuniyet ve görüşlerini ölçer. Öğrenme düzeyi bilgi ve beceri kazanımını, davranış düzeyi işe yansımayı, sonuç düzeyi kurumsal etkileri ele alır.",
+     "l": 1
+    },
+    {
+     "q": "Bir okuma programının uygulanmasından önce, programın hedeflerine ulaşmak için hangi stratejinin, bütçenin, personelin ve materyalin en uygun olacağına karar vermek amacıyla alternatifler karşılaştırılıyor. CIPP modeline göre bu değerlendirme hangi boyuttadır?",
+     "o": [
+      "Bağlam",
+      "Süreç",
+      "Sonuç",
+      "Ürün",
+      "Girdi"
+     ],
+     "a": 4,
+     "e": "Girdi değerlendirmesi, hedeflere ulaşmak için gereken kaynakları, stratejileri ve planları inceleyerek en uygun seçeneği belirlemeye yarar. Bağlam değerlendirmesi ihtiyaçları ve çevreyi, ürün değerlendirmesi sonuçları ele alır.",
+     "l": 2
+    },
+    {
+     "q": "Bir programda 'Öğrenci, laboratuvarda deney düzeneği kurar.' hedefi yer aldığı hâlde içerik ve öğrenme etkinlikleri yalnızca ders kitabından metin okuma ve soru yanıtlamadan oluşuyor. Bu durum programın hangi özelliğine aykırıdır?",
+     "o": [
+      "Değerlendirmenin sürekliliğine",
+      "Program ögeleri arasındaki tutarlılığa",
+      "Hedeflerin ölçülebilirliğine",
+      "Programın farklı okullara uyarlanabilme esnekliğine",
+      "İçeriğin güncelliğine"
+     ],
+     "a": 1,
+     "e": "Programın ögeleri birbiriyle uyumlu olmalıdır; devinişsel bir hedefe yalnızca okuma etkinlikleriyle ulaşılamaz. Hedef ile eğitim durumları arasında tutarlılık bulunmamaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Program geliştirme sürecinde değerlendirme ögesinin temel işlevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca öğrencilere not vermek",
+      "İçeriği hedeflerden bağımsız hâle getirip öğretmene bırakmak",
+      "Programın diğer ögelerinin düzeltilmesi için dönüt sağlamak",
+      "Programı öğretmenlerden gizli tutmak",
+      "Programın uygulanmasını sona erdirmek"
+     ],
+     "a": 2,
+     "e": "Değerlendirme, hedeflere ne ölçüde ulaşıldığını belirler ve hedef, içerik ve eğitim durumlarının yeniden düzenlenmesi için dönüt sağlar; program geliştirme bu döngüyle sürer.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Fatma Hanım, eylül ayında ders yılı boyunca hangi ünitelerin hangi haftalarda işleneceğini, ayrılacak süreleri ve belirli gün ve haftaları gösteren bir plan hazırlıyor. Bu plan hangisidir?",
+     "o": [
+      "Etkinlik planı",
+      "Bireyselleştirilmiş eğitim planı",
+      "Yıllık plan",
+      "Günlük ders planı",
+      "Ünite planı"
+     ],
+     "a": 2,
+     "e": "Yıllık plan, ders yılı boyunca ünite ve konuların zamana dağılımını gösteren genel plandır. Günlük ders planı ise tek bir ders saatinin hedef, etkinlik ve değerlendirmesini ayrıntılandırır.",
+     "l": 1
+    },
+    {
+     "q": "Bloom'un özgün (1956) taksonomisinde öğrencinin parçaları birleştirerek özgün bir bütün oluşturmasını gerektiren 'Öğrenci, okul gazetesi için kendi araştırmasına dayanan bir haber yazar.' hedefi hangi basamaktadır?",
+     "o": [
+      "Sentez",
+      "Uygulama",
+      "Bilgi",
+      "Kavrama",
+      "Analiz"
+     ],
+     "a": 0,
+     "e": "Özgün taksonomide sentez, ögeleri bir araya getirerek yeni ve özgün bir ürün oluşturmaktır. Revize taksonomide bu basamağın karşılığı 'yaratma'dır.",
+     "l": 2
+    },
+    {
+     "q": "Revize edilmiş Bloom taksonomisi ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Tek boyutlu ve yalnızca isimlerden oluşur.",
+      "Üstbilişsel bilgiye hiç yer vermez.",
+      "Yalnızca duyuşsal alanı sınıflandırır.",
+      "Bilgi boyutu ve bilişsel süreç boyutundan oluşan iki boyutlu bir yapıdadır.",
+      "Basamakları ve basamak adları özgün taksonomiyle tamamen aynıdır."
+     ],
+     "a": 3,
+     "e": "Revize taksonomi, hedefleri bilgi boyutu (olgusal, kavramsal, işlemsel, üstbilişsel) ile bilişsel süreç boyutunu (hatırlama-yaratma) kesiştiren iki boyutlu bir tabloda sınıflar; basamak adları fiil biçimindedir.",
+     "l": 2
+    },
+    {
+     "q": "Duyuşsal alan hedefleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Tek bir ders saatinde tamamen kazandırılabilir.",
+      "Doğrudan gözlemle kolayca ölçülür.",
+      "Bilişsel alanla hiçbir ilişkisi yoktur, ondan tamamen bağımsız gelişir.",
+      "Kazanılması genellikle uzun zaman alır ve doğrudan ölçülmeleri güçtür.",
+      "Yalnızca kas becerileriyle ilgilidir."
+     ],
+     "a": 3,
+     "e": "Tutum, ilgi ve değerler gibi duyuşsal özellikler uzun sürede gelişir; ancak davranışlara yansımalarıyla dolaylı biçimde değerlendirilebilir. Duyuşsal öğrenmeler bilişsel öğrenmelerle iç içedir.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki hedefler alanlarına göre sınıflandırılmak isteniyor:\nI. Öğrenci, cetvelle 10 cm'lik doğru parçası çizer.\nII. Öğrenci, ekosistem kavramını kendi cümleleriyle açıklar.\nIII. Öğrenci, sınıf kitaplığındaki kitapları okumaya gönüllü olur.\nBu hedefler sırasıyla hangi alanlara aittir?",
+     "o": [
+      "Devinişsel — duyuşsal — bilişsel",
+      "Duyuşsal — bilişsel — devinişsel",
+      "Bilişsel — devinişsel — duyuşsal",
+      "Bilişsel — duyuşsal — devinişsel",
+      "Devinişsel — bilişsel — duyuşsal"
+     ],
+     "a": 4,
+     "e": "Cetvelle çizim kas koordinasyonu gerektirir (devinişsel), kavramı açıklama bilişseldir (anlama), okumaya gönüllü olma ise ilgi ve tutumla ilgilidir (duyuşsal).",
+     "l": 1
+    },
+    {
+     "q": "Örtük programla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Resmî program belgesinde açıkça yazılıdır.",
+      "Olumlu ya da olumsuz öğrenmelere yol açabilir.",
+      "Yalnızca olumsuz öğrenmeler doğurur.",
+      "Yalnızca ders dışı etkinliklerde ortaya çıkar.",
+      "Öğretmenin tutumlarından hiç etkilenmez."
+     ],
+     "a": 1,
+     "e": "Örtük program, okulun kültürü, öğretmenin tutumları ve kurallar yoluyla planlanmadan edinilen öğrenmelerdir. Öğretmenin sabırlı ve adil tutumu öğrencilere olumlu değerler de kazandırabilir.",
+     "l": 3
+    },
+    {
+     "q": "Tyler'ın program geliştirme modeline yöneltilen eleştirilerden biri aşağıdakilerden hangisidir?",
+     "o": [
+      "Doğrusal ve hedef odaklı yapısının süreçteki beklenmedik öğrenmeleri göz ardı etmesi",
+      "Yalnızca öğrenci ilgilerine dayanması",
+      "İçerik seçimini ve öğrenme yaşantılarını tamamen rastlantıya ve öğretmenin sezgisine bırakması",
+      "Hedeflere hiç yer vermemesi",
+      "Değerlendirmeyi programın dışında tutması"
+     ],
+     "a": 0,
+     "e": "Tyler'ın modeli hedeflerin önceden belirlendiği doğrusal bir yapıdadır; bu yüzden programın hedeflenmemiş, beklenmedik etkilerini ve sürecin dinamikliğini yeterince dikkate almadığı eleştirilir. Model değerlendirmeye ve hedeflere önem verir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen hedeflerini şöyle yazmıştır: 'Öğretmen, sınıfa fotosentezi anlatır.' Bu hedef yazımındaki temel hata aşağıdakilerden hangisidir?",
+     "o": [
+      "Hedefin tek bir konuyu içermesi",
+      "Hedefin çok somut olması",
+      "Hedefin öğretmen davranışı olarak yazılması",
+      "Hedefin bilişsel alanla ilgili olup duyuşsal alanı dışarıda bırakması",
+      "Hedefte bir eylem fiili bulunması"
+     ],
+     "a": 2,
+     "e": "Hedefler, süreç sonunda öğrenciden beklenen davranışı ifade etmelidir. 'Öğretmen anlatır' bir öğretim etkinliğidir; doğru yazım 'Öğrenci, fotosentezin evrelerini açıklar.' biçiminde olabilir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi program değerlendirmenin amaçlarından biri değildir?",
+     "o": [
+      "Programın hedeflerine ulaşma derecesini belirlemek",
+      "Programın uygulanmasındaki aksaklıkları belirlemek",
+      "Öğrencileri yalnızca birbirleriyle yarıştırarak sıralamak",
+      "Programın güçlü ve zayıf yönlerini ortaya koymak",
+      "Programın sürdürülmesine ya da değiştirilmesine karar vermek"
+     ],
+     "a": 2,
+     "e": "Program değerlendirme, programın etkililiği, güçlü ve zayıf yönleri ve geleceği hakkında karar vermek için yapılır. Öğrencileri yarıştırıp sıralamak programın değil öğrencinin değerlendirilmesine ilişkin, üstelik dar bir amaçtır.",
+     "l": 1
+    },
+    {
+     "q": "İlerlemecilik ve esasicilik akımları karşılaştırıldığında;\nI. İlerlemecilik öğrenci ilgi ve ihtiyaçlarını, esasicilik temel bilgi ve becerileri merkeze alır.\nII. Esasicilikte öğretmen otorite ve bilgi kaynağıdır.\nIII. İlerlemecilikte yaparak yaşayarak öğrenme ve problem çözme öne çıkar.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "İlerlemecilik öğrenci merkezlidir ve problem çözme, yaşantı yoluyla öğrenme vurgular (I, III). Esasicilik kültürel mirasın temel bilgi ve becerilerinin aktarılmasını savunur ve öğretmeni otorite olarak görür (I, II). Üçü de doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "Program geliştirme uzmanı Nihan Hanım, hedefleri ve öğrenme etkinliklerini belirlerken öğrencilerin bilişsel gelişim dönemlerini, öğrenme kuramlarının ilkelerini ve güdülenme özelliklerini dikkate alıyor. Nihan Hanım programın hangi temelinden yararlanmaktadır?",
+     "o": [
+      "Toplumsal-kültürel temel",
+      "Psikolojik temel",
+      "Tarihsel temel",
+      "Ekonomik temel",
+      "Felsefi temel"
+     ],
+     "a": 1,
+     "e": "Programın psikolojik temeli öğrencinin gelişim özellikleri, öğrenme kuramları ve bireysel farklılıklarla ilgilidir. Felsefi temel eğitimin amaç ve değerlerini, toplumsal temel toplumun ihtiyaç ve beklentilerini kapsar.",
+     "l": 2
+    },
+    {
+     "q": "Bir ülkede teknolojideki hızlı değişim nedeniyle iş gücü piyasasının yazılım ve veri analizi alanında yetişmiş insan gücüne ihtiyaç duyması üzerine programlara kodlama kazanımları ekleniyor. Bu değişiklik programın hangi temeline dayanmaktadır?",
+     "o": [
+      "Psikolojik temel",
+      "Tarihsel temel",
+      "Bireysel (gelişimsel) temel",
+      "Toplumsal-ekonomik temel",
+      "Felsefi temel"
+     ],
+     "a": 3,
+     "e": "Programın toplumsal-ekonomik temeli, toplumun değişen ihtiyaçlarını, iş gücü gereksinimlerini ve ekonomik gelişmeleri dikkate almayı gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Bir bilimsel dernek, ülkedeki matematik eğitiminin niteliğini artırmak amacıyla hangi konuların hangi sınıf düzeyinde öğretilmesi gerektiğine ilişkin bir rapor yayımlıyor; bu raporun programa yansıyıp yansımayacağı henüz belli değildir. Glatthorn'un program türlerine göre bu raporda yer alan öneriler hangisidir?",
+     "o": [
+      "Önerilen program",
+      "Öğretilen program",
+      "Öğrenilen program",
+      "Yazılı program",
+      "Sınanan program"
+     ],
+     "a": 0,
+     "e": "Önerilen program, uzmanlar, bilimsel kuruluşlar ya da araştırmacılar tarafından önerilen ancak henüz resmîleşmemiş programdır. Resmî belgeye dönüşen program yazılı programdır.",
+     "l": 3
     }
    ]
   },
@@ -6288,6 +8108,461 @@
      "a": 0,
      "e": "Ölçülen özellik bakımından farklı olduğu önceden bilinen grupların ölçek puanlarında da beklenen yönde farklılaşması, aracın hedef yapıyı ölçtüğünü destekler; bu bilinen gruplar (zıt gruplar) yöntemiyle elde edilen yapı geçerliği kanıtıdır. Güvenirlik türleri tutarlılıkla ilgilidir, burada tutarlılık değil, yapının doğruluğu incelenmektedir.",
      "l": 3
+    },
+    {
+     "q": "Fizik öğretmeni Levent Bey, madde analizi için üst ve alt gruplara 30'ar öğrenci ayırıyor. 12. maddeyi üst gruptan 24, alt gruptan 12 öğrenci doğru yanıtlamıştır. Bu maddenin ayırt edicilik indeksi kaçtır?",
+     "o": [
+      "0,20",
+      "0,30",
+      "0,40",
+      "0,60",
+      "0,80"
+     ],
+     "a": 2,
+     "e": "Ayırt edicilik d = (Ü − A) ÷ n = (24 − 12) ÷ 30 = 0,40 bulunur. Güçlük indeksi ise (24 + 12) ÷ 60 = 0,60'tır; ikisini karıştırmak en sık yapılan hatadır. 0,40 ve üzeri değer maddenin çok iyi ayırt ettiğini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Güvenirlik katsayısı 0,40 olan 20 maddelik bir teste, mevcut maddelerle aynı nitelikte 40 madde eklenerek test 60 maddeye çıkarılıyor. Spearman-Brown formülüne göre yeni testin güvenirliği yaklaşık kaçtır?",
+     "o": [
+      "0,40",
+      "0,57",
+      "0,67",
+      "0,80",
+      "1,20"
+     ],
+     "a": 2,
+     "e": "Test 3 kat uzatılmıştır: r = 3 x 0,40 ÷ (1 + 2 x 0,40) = 1,20 ÷ 1,80 ≈ 0,67. Benzer maddeler eklenerek test uzatıldığında güvenirlik artar ama 1'i geçemez; 1,20 yalnızca payın değeridir.",
+     "l": 3
+    },
+    {
+     "q": "Standart sapması 5, güvenirlik katsayısı 0,91 olan bir testin ölçmenin standart hatası kaçtır?",
+     "o": [
+      "0,45",
+      "0,9",
+      "1,5",
+      "4,5",
+      "4,55"
+     ],
+     "a": 2,
+     "e": "Ölçmenin standart hatası = Ss x √(1 − r) = 5 x √0,09 = 5 x 0,3 = 1,5 bulunur. Güvenirlik arttıkça standart hata azalır.",
+     "l": 2
+    },
+    {
+     "q": "Ölçmenin standart hatası 3 olan bir testten 60 puan alan Sena'nın gerçek puanının yaklaşık %68 olasılıkla bulunacağı aralık hangisidir?",
+     "o": [
+      "57–63",
+      "58,5–61,5",
+      "51–69",
+      "54–66",
+      "60–63"
+     ],
+     "a": 0,
+     "e": "Gözlenen puanın bir standart hata altı ve üstü (60 ± 3) gerçek puanın yaklaşık %68 olasılıkla bulunduğu aralıktır: 57–63. İki standart hata (60 ± 6) alındığında %95'lik aralık 54–66 olur.",
+     "l": 3
+    },
+    {
+     "q": "Beş seçenekli 50 maddelik bir testte 40 doğru, 8 yanlış yapan ve 2 maddeyi boş bırakan bir öğrencinin şans başarısından arındırılmış (düzeltilmiş) puanı kaçtır? (Düzeltilmiş puan = D − Y ÷ (k − 1))",
+     "o": [
+      "32",
+      "36",
+      "38",
+      "40",
+      "42"
+     ],
+     "a": 2,
+     "e": "k = 5 seçenek olduğundan düzeltilmiş puan = 40 − 8 ÷ 4 = 40 − 2 = 38'dir. Boş bırakılan maddeler hesaba katılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Güçlük indeksi 0,70 olan bir maddenin varyansı (p·q) kaçtır?",
+     "o": [
+      "0,09",
+      "0,21",
+      "0,25",
+      "0,30",
+      "0,49"
+     ],
+     "a": 1,
+     "e": "q = 1 − p = 0,30'dur. Madde varyansı p x q = 0,70 x 0,30 = 0,21 olur. En yüksek madde varyansı p = 0,50'de elde edilen 0,25'tir.",
+     "l": 1
+    },
+    {
+     "q": "Bir sınıfta beş öğrencinin puanları 55, 60, 70, 75 ve 90'dır. Bu dağılımın aritmetik ortalaması kaçtır?",
+     "o": [
+      "65",
+      "68",
+      "70",
+      "72",
+      "75"
+     ],
+     "a": 2,
+     "e": "Toplam = 55 + 60 + 70 + 75 + 90 = 350'dir. Ortalama 350 ÷ 5 = 70 bulunur; bu dağılımda ortanca da 70'tir.",
+     "l": 1
+    },
+    {
+     "q": "Sekiz öğrencinin puanları 2, 4, 4, 4, 5, 5, 7 ve 9'dur. Ortalaması 5 olan bu dağılımın standart sapması kaçtır? (Standart sapmayı grup içi formülle, n'e bölerek hesaplayınız.)",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 1,
+     "e": "Sapmaların kareleri 9, 1, 1, 1, 0, 0, 4, 16 olup toplamı 32'dir. Varyans 32 ÷ 8 = 4, standart sapma √4 = 2 bulunur. Varyansı standart sapma sanmak 4 cevabına götürür.",
+     "l": 3
+    },
+    {
+     "q": "Ortalaması 50, standart sapması 10 olan T puanı ölçeğinde 35 T puanı alan bir öğrencinin z puanı kaçtır?",
+     "o": [
+      "-3,5",
+      "-1,5",
+      "-1",
+      "-0,5",
+      "1,5"
+     ],
+     "a": 1,
+     "e": "T = 50 + 10z olduğundan z = (35 − 50) ÷ 10 = −1,5 bulunur. Öğrenci ortalamanın 1,5 standart sapma altındadır.",
+     "l": 2
+    },
+    {
+     "q": "Ortalaması 60, standart sapması 12 olan bir sınavda T puanı 70 olan öğrencinin ham puanı kaçtır?",
+     "o": [
+      "70",
+      "72",
+      "80",
+      "84",
+      "96"
+     ],
+     "a": 3,
+     "e": "T = 70 ise z = (70 − 50) ÷ 10 = 2'dir. Ham puan = ortalama + z x Ss = 60 + 2 x 12 = 84 olur. T puanını ham puan sanmak 70 cevabına götürür.",
+     "l": 3
+    },
+    {
+     "q": "Rehberlik servisinin raporunda Ali'nin bir yetenek testindeki stanin (dokuzlu standart puan) değeri 7 olarak verilmiştir. Stanin ölçeğinde ortalama 5, standart sapma 2 olduğuna göre Ali'nin z puanı kaçtır?",
+     "o": [
+      "-1",
+      "0,5",
+      "1",
+      "2",
+      "3,5"
+     ],
+     "a": 2,
+     "e": "Stanin = 5 + 2z bağıntısından z = (7 − 5) ÷ 2 = 1 bulunur. Ali ortalamanın 1 standart sapma üzerindedir.",
+     "l": 3
+    },
+    {
+     "q": "Edebiyat öğretmeni Halil Bey, kompozisyon kâğıtlarını okurken çok zayıf bir kâğıdın hemen ardından okuduğu orta düzeydeki kâğıda, normalde vereceğinden daha yüksek puan veriyor. Halil Bey'in yaptığı puanlama hatası hangisidir?",
+     "o": [
+      "Mantık hatası",
+      "Hale etkisi",
+      "Merkezî eğilim hatası",
+      "Cömertlik (hoşgörü) hatası",
+      "Kontrast (sıra) etkisi"
+     ],
+     "a": 4,
+     "e": "Bir kâğıdın puanının, kendisinden önce okunan kâğıdın niteliğinden etkilenmesi sıra ya da kontrast etkisidir. Hale etkisi ise öğrencinin ölçülen özellikle ilgisiz bir özelliğinden etkilenmektir.",
+     "l": 2
+    },
+    {
+     "q": "Rehber öğretmen Ümit Bey, geliştirdiği sınav kaygısı ölçeğini öğrencilere uyguladığında bazı öğrencilerin 'Bu sorular gerçekten sınavdaki duygularımı soruyor.' dediğini not ediyor. Ölçeğin maddelerinin, ölçtüğü özelliği ölçüyormuş gibi görünmesi hangi kavramla ifade edilir?",
+     "o": [
+      "Görünüş geçerliği",
+      "Yapı geçerliği",
+      "Test-tekrar test güvenirliği",
+      "Puanlayıcılar arası güvenirlik",
+      "Yordama geçerliği"
+     ],
+     "a": 0,
+     "e": "Görünüş geçerliği, testin cevaplayanlara ve uygulayıcılara ölçmesi gerekeni ölçüyormuş gibi görünmesidir; istatistiksel değil yüzeysel bir yargıdır. Yapı geçerliği ise kuramsal yapının ölçülüp ölçülmediğini kanıtlarla sınar.",
+     "l": 2
+    },
+    {
+     "q": "Aynı test, hem çok farklı başarı düzeylerindeki öğrencilerden oluşan bir gruba hem de başarıları birbirine çok yakın öğrencilerden oluşan bir gruba uygulanıyor. Güvenirlik katsayıları için en olası sonuç hangisidir?",
+     "o": [
+      "Homojen grupta güvenirlik daha yüksek çıkar.",
+      "Grup yapısı güvenirliği hiç etkilemez.",
+      "İki grupta da güvenirlik kesinlikle eşittir.",
+      "Heterojen grupta güvenirlik daha yüksek çıkar.",
+      "Homojen grupta puanlar birbirine yakın olduğundan güvenirlik 1'e eşit çıkar."
+     ],
+     "a": 3,
+     "e": "Puanların varyansı büyüdükçe güvenirlik katsayısı yükselir. Heterojen grupta puan dağılımı geniştir; homojen grupta ise puanlar birbirine yakın olduğu için güvenirlik katsayısı düşer.",
+     "l": 3
+    },
+    {
+     "q": "Beden eğitimi öğretmeni Hasan Bey, bir yarışmada sporcuların varış sırasını 1., 2., 3. olarak kaydediyor; ancak sporcular arasındaki süre farklarını not etmiyor. Bu ölçme hangi ölçek düzeyindedir?",
+     "o": [
+      "Sınıflama",
+      "Mutlak",
+      "Oranlı",
+      "Eşit aralıklı",
+      "Sıralama"
+     ],
+     "a": 4,
+     "e": "Sıralama ölçeğinde birimler arasındaki büyüklük sırası belirlenir, ancak aralıkların eşitliği bilinmez. 1. ile 2. arasındaki fark, 2. ile 3. arasındaki farka eşit olmayabilir.",
+     "l": 1
+    },
+    {
+     "q": "Müzik öğretmeni Gül Hanım, öğrencilerin performansını sınıf arkadaşlarıyla ya da bir ölçütle değil, her öğrencinin dönem başındaki kendi performansıyla karşılaştırarak değerlendiriyor ve 'Geçen aya göre çok gelişmişsin.' diyor. Bu değerlendirme yaklaşımı hangisidir?",
+     "o": [
+      "Tanılayıcı değerlendirme",
+      "Ölçüt dayanaklı (mutlak) değerlendirme",
+      "Norm dayanaklı (bağıl) değerlendirme",
+      "Bireysel gelişime dayalı (ipsatif) değerlendirme",
+      "Düzey belirleyici (dönem sonu) değerlendirme"
+     ],
+     "a": 3,
+     "e": "İpsatif değerlendirmede öğrencinin performansı kendi önceki performansıyla karşılaştırılır; gelişim ön plandadır. Norm dayanaklıda grupla, ölçüt dayanaklıda önceden belirlenmiş bir ölçütle karşılaştırma yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Sınıf öğretmeni Hülya Hanım şu maddeyi yazmıştır: 'Türkiye'nin başkenti ……… şehridir.' Bu madde türü ile ilgili hangisi doğrudur?",
+     "o": [
+      "Tamamlama (boşluk doldurma) maddesidir; şans başarısı çok düşüktür.",
+      "Doğru-yanlış maddesidir; şans başarısı %50'dir.",
+      "Açık uçlu maddedir; puanlama güvenirliği çok düşüktür.",
+      "Performans görevidir; üst düzey becerileri ölçer.",
+      "Eşleştirme maddesidir; şans başarısı çok yüksektir."
+     ],
+     "a": 0,
+     "e": "Boşluk doldurma maddelerinde öğrenci yanıtı kendisi üretir; seçenek olmadığından şans başarısı çok düşüktür. Bununla birlikte daha çok bilgi düzeyindeki öğrenmeleri ölçer.",
+     "l": 1
+    },
+    {
+     "q": "Coğrafya öğretmeni Taner Bey yazılı sınavında 'İklim değişikliğinin Türkiye tarımına etkilerini, nedenleri ve olası çözüm önerileriyle birlikte tartışınız.' sorusunu soruyor ve yanıtı uzunluk ve biçim bakımından sınırlamıyor. Bu madde türü hangisidir?",
+     "o": [
+      "Eşleştirme maddesi",
+      "Genişletilmiş yanıtlı yazılı madde",
+      "Doğru-yanlış maddesi",
+      "Kısa yanıtlı madde",
+      "Sınırlandırılmış yanıtlı yazılı madde"
+     ],
+     "a": 1,
+     "e": "Genişletilmiş yanıtlı maddelerde öğrenci bilgiyi seçme, örgütleme ve sentezleme konusunda özgürdür; üst düzey düşünmeyi ölçer ama puanlaması zordur. Sınırlandırılmış yanıtlıda yanıtın kapsamı ve uzunluğu belirlenir.",
+     "l": 2
+    },
+    {
+     "q": "Resim öğretmeni Melike Hanım, öğrencilerin yaptığı tabloları tek tek ölçütlere ayırmadan, eserin bütününe ilişkin genel izlenimine göre 1–4 arasında tek bir puanla değerlendiren bir dereceli puanlama anahtarı kullanıyor. Bu anahtar türü hangisidir?",
+     "o": [
+      "Bütüncül dereceli puanlama anahtarı",
+      "Kontrol listesi",
+      "Akran değerlendirme formu",
+      "Belirtke tablosu",
+      "Analitik dereceli puanlama anahtarı"
+     ],
+     "a": 0,
+     "e": "Bütüncül (holistik) anahtarda ürün bir bütün olarak değerlendirilir ve tek bir puan verilir. Analitik anahtarda ise ürün ölçütlere ayrılarak her ölçüt için ayrı puan verilir; bu daha ayrıntılı dönüt sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Fen öğretmeni Kerem Bey, proje sunumlarından sonra her öğrenciden kendi çalışmasını belirlenmiş ölçütlere göre değerlendirmesini, güçlü ve geliştirilmesi gereken yönlerini yazmasını istiyor. Bu değerlendirme türü hangisidir?",
+     "o": [
+      "Norm dayanaklı değerlendirme",
+      "Grup değerlendirmesi",
+      "Düzey belirleyici değerlendirme",
+      "Akran değerlendirme",
+      "Öz değerlendirme"
+     ],
+     "a": 4,
+     "e": "Öz değerlendirmede öğrenci kendi öğrenme ürününü ve sürecini belirlenmiş ölçütlere göre değerlendirir; üstbiliş ve öz düzenleme becerilerini destekler. Akran değerlendirmede ise öğrenciler birbirini değerlendirir.",
+     "l": 1
+    },
+    {
+     "q": "Teknoloji ve tasarım öğretmeni Ozan Bey, 'yenilenebilir enerji' ünitesinin sonunda öğrencilerden gerçek bir sorunu çözen bir rüzgâr türbini modeli tasarlayıp yapmalarını, süreçlerini raporlamalarını ve ürünü sunmalarını istiyor; değerlendirmeyi dereceli puanlama anahtarıyla yapıyor. Bu ölçme aracı hangisidir?",
+     "o": [
+      "Doğru-yanlış testi",
+      "Kısa yanıtlı test",
+      "Sosyometri",
+      "Performans görevi",
+      "Çoktan seçmeli test"
+     ],
+     "a": 3,
+     "e": "Performans görevleri öğrencilerin bilgi ve becerilerini gerçek yaşama yakın bir görevde ürün ya da süreç ortaya koyarak göstermesini sağlar ve genellikle dereceli puanlama anahtarıyla değerlendirilir.",
+     "l": 1
+    },
+    {
+     "q": "İki değişken arasındaki korelasyon katsayısı −0,85 bulunmuştur. Bu sonuç için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Değişkenler arasında zayıf ve doğru yönlü bir ilişki vardır.",
+      "Bir değişken diğerinin kesin nedenidir.",
+      "Katsayı negatif olduğu için hesaplama hatalıdır.",
+      "Değişkenler arasında hiçbir ilişki yoktur.",
+      "Değişkenler arasında güçlü, ters yönlü bir ilişki vardır."
+     ],
+     "a": 4,
+     "e": "Korelasyonun işareti ilişkinin yönünü, mutlak değeri gücünü gösterir. −0,85 güçlü ve ters yönlü bir ilişkidir: biri artarken diğeri azalma eğilimindedir. Korelasyon neden-sonuç ilişkisi göstermez.",
+     "l": 1
+    },
+    {
+     "q": "Normal dağılım gösteren puanlarla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Puanların yarısından fazlası her zaman ortalamanın üzerinde toplanır.",
+      "Aritmetik ortalama, ortanca ve tepe değer birbirine eşittir.",
+      "Dağılım sağa çarpıktır.",
+      "Tepe değer ortalamadan her zaman büyüktür.",
+      "Ortanca her zaman ortalamadan küçüktür."
+     ],
+     "a": 1,
+     "e": "Normal dağılım simetriktir; ortalama, ortanca ve tepe değer aynı noktadadır ve puanların yarısı ortalamanın altında, yarısı üstündedir.",
+     "l": 1
+    },
+    {
+     "q": "Matematik öğretmeni Nil Hanım'ın sınavında puanların çoğu yüksek, az sayıda öğrencinin puanı ise çok düşüktür. Bu dağılımda ortalama, ortanca ve tepe değer arasındaki ilişki nasıl beklenir?",
+     "o": [
+      "Ortalama < Ortanca < Tepe değer",
+      "Ortalama = Ortanca = Tepe değer",
+      "Tepe değer < Ortalama < Ortanca",
+      "Ortanca < Ortalama < Tepe değer",
+      "Tepe değer < Ortanca < Ortalama"
+     ],
+     "a": 0,
+     "e": "Puanların çoğunun yüksek, az sayıdaki puanın çok düşük olması sola (negatif) çarpık dağılımdır. Uç düşük puanlar ortalamayı en çok aşağı çeker; bu yüzden ortalama < ortanca < tepe değer olur.",
+     "l": 3
+    },
+    {
+     "q": "Bir test 20 maddeden 40 maddeye, aynı nitelikte maddeler eklenerek çıkarılıyor. İlk testin güvenirliği 0,75 olduğuna göre yeni testin güvenirliği yaklaşık kaçtır?",
+     "o": [
+      "0,60",
+      "0,75",
+      "0,86",
+      "0,94",
+      "1,50"
+     ],
+     "a": 2,
+     "e": "Test 2 kat uzatılmıştır: r = 2 x 0,75 ÷ (1 + 0,75) = 1,50 ÷ 1,75 ≈ 0,86. Güvenirlik katsayısı 1'i geçemez; 1,50 yalnızca payın değeridir.",
+     "l": 2
+    },
+    {
+     "q": "Okul müdürü, bir öğretmenin hazırladığı testin geçerliğini incelerken test maddelerinin yalnız bir ünitenin konularından alındığını, oysa sınavın dönem boyunca işlenen dört üniteyi kapsaması gerektiğini fark ediyor. Bu testin hangi özelliği zayıftır?",
+     "o": [
+      "Yordama geçerliği",
+      "Test-tekrar test güvenirliği",
+      "Puanlayıcı güvenirliği",
+      "Kullanışlılık",
+      "Kapsam geçerliği"
+     ],
+     "a": 4,
+     "e": "Kapsam geçerliği, test maddelerinin ölçülmek istenen davranışları ve konuları dengeli ve yeterli biçimde temsil etmesidir. Belirtke tablosu hazırlamak bu sorunu önlemenin temel yoludur.",
+     "l": 1
+    },
+    {
+     "q": "Ölçme hatalarıyla ilgili;\nI. Sabit hata tüm ölçme sonuçlarını aynı miktarda etkiler.\nII. Sistematik hata belirli bireyleri ya da grupları aynı yönde etkiler.\nIII. Tesadüfi hata yönü ve miktarı kestirilemeyen hatadır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "I ve III",
+      "Yalnız I",
+      "I, II ve III",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "Sabit hata her ölçümü aynı miktarda etkiler (I); sistematik hata belirli birey ya da grupları aynı yönde etkiler (II); tesadüfi hata ise rastlantısaldır, yönü ve miktarı kestirilemez (III). Üçü de doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Güvenirliği etkileyen etkenlerle ilgili;\nI. Madde güçlüklerinin orta düzeyde olması güvenirliği artırır.\nII. Puanlamanın nesnelliği arttıkça güvenirlik artar.\nIII. Testin süresinin çok kısa tutulması güvenirliği her zaman artırır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III",
+      "I ve III"
+     ],
+     "a": 0,
+     "e": "Orta güçlükteki maddeler puan varyansını artırır (I) ve nesnel puanlama puanlayıcı kaynaklı hataları azaltır (II); ikisi de güvenirliği artırır. Aşırı kısa süre öğrencileri telaşa sokup şansla cevaplamayı artırabilir; III yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Fen öğretmeni Aysel Hanım, bir maddenin güçlük indeksini 0,95 buluyor. Bu sonuçla ilgili en uygun yorum hangisidir?",
+     "o": [
+      "Madde çok zordur ve çoğu öğrenci yanlış yapmıştır.",
+      "Madde orta güçlüktedir ve ideal bir maddedir.",
+      "Madde, öğrencilerin %5'i tarafından doğru yanıtlanmıştır.",
+      "Madde çok kolaydır ve ayırt ediciliği düşük olma olasılığı yüksektir.",
+      "Maddenin ayırt edicilik indeksi kesinlikle 0,95'tir."
+     ],
+     "a": 3,
+     "e": "p = 0,95, öğrencilerin %95'inin maddeyi doğru yanıtladığını gösterir; madde çok kolaydır. Neredeyse herkes doğru yaptığı için üst ve alt grup arasında fark az olur, ayırt edicilik düşük çıkma eğilimindedir.",
+     "l": 2
+    },
+    {
+     "q": "Rehber öğretmen Ayhan Bey, geliştirdiği ilgi envanterinin geçerliğini belirlemek için puanları, aynı gruba aynı zamanda uygulanan ve geçerliği kanıtlanmış başka bir ilgi envanterinin puanlarıyla karşılaştırıyor ve yüksek korelasyon buluyor. Ayhan Bey'in incelediği geçerlik türü hangisidir?",
+     "o": [
+      "Puanlayıcılar arası güvenirlik",
+      "Uyum (eş zamanlı) geçerliği",
+      "Görünüş geçerliği",
+      "Kapsam geçerliği",
+      "İç tutarlılık güvenirliği"
+     ],
+     "a": 1,
+     "e": "Uyum geçerliğinde test puanları aynı zamanda elde edilen geçerli bir ölçütle karşılaştırılır. Ölçüt ilerideki bir performans olsaydı yordama geçerliği söz konusu olurdu.",
+     "l": 3
+    },
+    {
+     "q": "Ölçme ve değerlendirmeyle ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Madde analizi — maddelerin güçlük ve ayırt ediciliğini belirler.",
+      "Dereceli ölçek — bir davranışın gerçekleşme düzeyini derecelendirir.",
+      "Ürün dosyası — öğrencinin zaman içindeki gelişimini gösterir.",
+      "Kontrol listesi — davranışın ne derece iyi yapıldığını beş dereceyle belirtir.",
+      "Belirtke tablosu — kapsam geçerliğini artırır."
+     ],
+     "a": 3,
+     "e": "Kontrol listesi bir davranışın gözlenip gözlenmediğini (var-yok, evet-hayır) belirler; derecelendirme yapmaz. Davranışın düzeyini derecelendiren araç dereceli ölçektir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Zafer Bey, öğrencilerinin başarı puanlarını yorumlarken 'Kerem sınıfın %80'inden daha yüksek puan aldı.' ifadesini kullanıyor. Zafer Bey'in kullandığı puan türü hangisidir?",
+     "o": [
+      "Doğru yüzdesi",
+      "Ham puan",
+      "Stanin",
+      "Z puanı",
+      "Yüzdelik sıra"
+     ],
+     "a": 4,
+     "e": "Yüzdelik sıra, bir öğrencinin puanının gruptaki öğrencilerin yüzde kaçından yüksek olduğunu gösterir. Doğru yüzdesi ise öğrencinin testteki maddelerin yüzde kaçını doğru yanıtladığını belirtir.",
+     "l": 2
+    },
+    {
+     "q": "Okul öncesi öğretmeni Sevda Hanım, çocukların oyun sırasında paylaşma davranışlarını doğal ortamda, önceden belirlediği davranışlar listesine göre gözlemleyip kaydediyor. Bu yöntemin en önemli üstünlüğü hangisidir?",
+     "o": [
+      "Puanlamanın hiçbir ölçüt gerektirmemesi",
+      "Yalnızca bilişsel davranışların ölçülebilmesi",
+      "Çok kısa sürede çok sayıda bireyin ölçülebilmesi",
+      "Gözlemcinin yanlılığının ve önyargılarının tamamen ortadan kalkması",
+      "Davranışın doğal ortamında, gerçekte olduğu gibi gözlenebilmesi"
+     ],
+     "a": 4,
+     "e": "Gözlem, özellikle sözel ifadesi sınırlı küçük çocuklarda davranışların doğal ortamda incelenmesini sağlar. Ancak zaman alır ve gözlemci yanlılığı tamamen ortadan kalkmaz.",
+     "l": 1
+    },
+    {
+     "q": "Değerlendirme sürecinde yer alan ögelerden 'ölçüt' için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ölçme sonucunun karşılaştırıldığı ve karar vermede kullanılan standarttır.",
+      "Ölçme aracının madde sayısıdır.",
+      "Ölçme sonucunda her öğrenci için elde edilen ham puan ya da doğru sayısıdır.",
+      "Testin uygulandığı öğrenci grubudur.",
+      "Sınav sırasında verilen süredir."
+     ],
+     "a": 0,
+     "e": "Değerlendirme, ölçme sonuçlarının bir ölçütle karşılaştırılarak karar verilmesidir. Ölçüt, bu karşılaştırmada kullanılan standarttır (ör. geçme notu 50). Ham puan ise ölçme sonucudur.",
+     "l": 1
+    },
+    {
+     "q": "Bir ilçede uygulanan 50 maddelik bir testin ortalaması 20'dir. Bu testin ortalama güçlüğü ve puan dağılımı için en uygun yorum hangisidir?",
+     "o": [
+      "Test orta güçlükte olup dağılım tam simetriktir.",
+      "Test zor olup dağılım sağa (pozitif) çarpık olma eğilimindedir.",
+      "Test çok kolay olup tüm puanlar yüksektir.",
+      "Testin güçlüğü ortalamadan hesaplanamaz.",
+      "Test kolay olup puanlar yüksek değerlerde toplandığından dağılım sola çarpıktır."
+     ],
+     "a": 1,
+     "e": "Ortalama güçlük = ortalama ÷ madde sayısı = 20 ÷ 50 = 0,40'tır; test zor sayılır. Zor testlerde puanlar düşük değerlerde toplanır ve dağılım sağa (pozitif) çarpık olma eğilimi gösterir.",
+     "l": 3
     }
    ]
   },
@@ -7543,6 +9818,461 @@
      "a": 3,
      "e": "Bireyin kendine zarar verme riski gizliliğin sınırlarından biridir. Danışman riski değerlendirmeli, öğrencinin güvenliğini sağlamalı, aileyi bilgilendirmeli ve uygun sağlık kuruluşuna sevk sürecini yürütmelidir. Durumu sınıfla paylaşmak gizliliği gereksiz yere çiğner; konuyu geçiştirmek ise riski göz ardı eder.",
      "l": 3
+    },
+    {
+     "q": "Okul psikolojik danışmanı Tuba Hanım, mezun olan öğrencilerin üniversite yerleşme sonuçlarını, öğrencilerin ders çalışma alışkanlıklarını ve sınav kaygısı düzeylerini düzenli olarak toplayıp analiz ediyor; bu bulgulara göre rehberlik programını güncelliyor. Tuba Hanım'ın yürüttüğü rehberlik hizmeti hangisidir?",
+     "o": [
+      "Müşavirlik (konsültasyon) hizmeti",
+      "Eğitsel yöneltme ve yerleştirme hizmeti",
+      "Oryantasyon hizmeti",
+      "Araştırma ve değerlendirme hizmeti",
+      "Sevk hizmeti"
+     ],
+     "a": 3,
+     "e": "Araştırma ve değerlendirme hizmeti, okuldaki rehberlik ihtiyaçlarını ve hizmetlerin etkililiğini belirlemek için veri toplama ve analiz etmeyi kapsar. İzleme hizmeti de bu tür verileri kullanır, ancak programı geliştirmeye yönelik sistematik inceleme araştırma hizmetidir.",
+     "l": 3
+    },
+    {
+     "q": "Lise öğrencisi Ozan, ilgi envanteri ve yetenek testi sonuçları ile ders başarısı birlikte değerlendirilerek sayısal alana yönlendiriliyor; ardından okulun robotik kulübüne katılması sağlanıyor. Bu süreçte kulübe katılmasının sağlanması hangi hizmete örnektir?",
+     "o": [
+      "Bireyi tanıma",
+      "Yerleştirme",
+      "Oryantasyon",
+      "Sevk",
+      "İzleme"
+     ],
+     "a": 1,
+     "e": "Yöneltme, bireyin özelliklerine uygun seçeneklere yönlendirilmesi; yerleştirme ise bireyin uygun bir program, kulüp ya da etkinliğe fiilen yerleştirilmesidir. Ozan'ın kulübe katılması yerleştirmedir.",
+     "l": 3
+    },
+    {
+     "q": "Okul psikolojik danışmanı Ercan Bey, bir öğrencinin uzun süredir devam eden uyum sorununu anlamak için gözlem kayıtları, aile görüşmeleri, öğretmen raporları, test sonuçları ve öğrencinin kendi anlatımlarını bir araya getirerek kapsamlı ve derinlemesine bir inceleme yapıyor. Ercan Bey'in kullandığı teknik hangisidir?",
+     "o": [
+      "Vaka (örnek olay) incelemesi",
+      "Problem tarama listesi",
+      "Kimdir bu?",
+      "Anekdot (olay) kaydı",
+      "Sosyometri"
+     ],
+     "a": 0,
+     "e": "Vaka incelemesi, bir bireye ilişkin farklı kaynaklardan ve tekniklerden elde edilen bilgilerin birleştirilerek derinlemesine incelenmesidir. Anekdot kaydı yalnızca tek bir olayın kaydıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir okul psikolojik danışmanı, bireysel zekâ testlerinin uygulanması için gerekli eğitimi almadığı hâlde öğrencilere bu testi uygulayıp yorumluyor. Danışmanın davranışı hangi etik ilkeye aykırıdır?",
+     "o": [
+      "Bireye saygı ve kabul",
+      "Rehberliğin süreklilik ilkesi",
+      "Mesleki yeterlik sınırları içinde çalışma",
+      "Gelişimsellik",
+      "Gönüllülük"
+     ],
+     "a": 2,
+     "e": "Psikolojik danışman yalnızca eğitimini aldığı ve yetkin olduğu alanlarda hizmet vermelidir. Gerekli eğitimi olmadan test uygulamak ve yorumlamak yanlış kararlara yol açabilir.",
+     "l": 1
+    },
+    {
+     "q": "Okul psikolojik danışmanı Bora Bey, yakın arkadaşının oğluyla psikolojik danışma görüşmesi yapmayı kabul ediyor ve görüşmelerin ardından aileyle hafta sonu pikniklerine katılmayı sürdürüyor. Bu durum hangi etik soruna örnektir?",
+     "o": [
+      "Sevk yükümlülüğü",
+      "Bilgilendirilmiş onam",
+      "Kayıt tutma",
+      "Gizliliğin sınırı",
+      "Çoklu (ikili) ilişki"
+     ],
+     "a": 4,
+     "e": "Danışmanın danışanla ya da yakınlarıyla profesyonel ilişkinin yanında sosyal bir ilişki de sürdürmesi çoklu ilişkidir; nesnelliği zedeler ve danışanın yararını tehlikeye atabilir.",
+     "l": 2
+    },
+    {
+     "q": "Psikolojik danışmaya başlamadan önce danışana sürecin amacı, gizliliğin sınırları, görüşme sayısı ve danışanın hakları hakkında bilgi verilip onayının alınması hangi etik ilkeyle ilgilidir?",
+     "o": [
+      "Sevk (yönlendirme) yükümlülüğü",
+      "Çoklu ilişki",
+      "Yüzleştirme",
+      "Bilgilendirilmiş onam",
+      "Aktarım"
+     ],
+     "a": 3,
+     "e": "Bilgilendirilmiş onam, danışanın süreç hakkında bilgilendirildikten sonra kendi isteğiyle katılmayı kabul etmesidir. Çocuklarda veli onamı da gerekebilir.",
+     "l": 1
+    },
+    {
+     "q": "Adler'in kuramına göre ailenin ilk çocuğu olan Selim'in, kardeşi doğduktan sonra 'tahttan indirilmiş' gibi hissetmesi ve sorumluluk alma, liderlik etme eğilimi göstermesi hangi kavramla açıklanır?",
+     "o": [
+      "Boş sandalye",
+      "Mucize sorusu",
+      "Aktarım",
+      "İstisna arama",
+      "Doğum sırası"
+     ],
+     "a": 4,
+     "e": "Adler, kardeşler arasındaki doğum sırasının çocuğun yaşam biçimini ve kişiliğini etkilediğini savunur. İlk çocuk ikinci çocuğun doğumuyla ilgiyi kaybetme yaşayabilir.",
+     "l": 1
+    },
+    {
+     "q": "Adler'e göre ruh sağlığının temel göstergesi olarak kabul edilen, bireyin topluma ait olma ve diğer insanlara katkı sağlama isteği hangi kavramla ifade edilir?",
+     "o": [
+      "Sosyal ilgi",
+      "Karşı aktarım",
+      "Aşağılık kompleksi",
+      "İd",
+      "Ego durumu"
+     ],
+     "a": 0,
+     "e": "Adler'e göre sosyal ilgi, bireyin topluma katkı sağlama ve başkalarıyla iş birliği yapma eğilimidir; sağlıklı kişiliğin göstergesidir.",
+     "l": 2
+    },
+    {
+     "q": "Psikanalitik yaklaşımla çalışan bir danışman, danışanından aklına gelen her şeyi, mantıksız ya da utandırıcı görünse bile sansürlemeden söylemesini istiyor. Danışmanın kullandığı teknik hangisidir?",
+     "o": [
+      "Ev ödevi",
+      "Serbest çağrışım",
+      "Boş sandalye",
+      "Sistematik duyarsızlaştırma",
+      "Ölçekleme sorusu"
+     ],
+     "a": 1,
+     "e": "Serbest çağrışım, bilinç dışındaki çatışmalara ulaşmak için danışanın aklına geleni süzgeçten geçirmeden ifade etmesidir. Boş sandalye Gestalt, ölçekleme sorusu çözüm odaklı yaklaşımın tekniğidir.",
+     "l": 1
+    },
+    {
+     "q": "Psikolojik danışma sürecinde danışan Gökhan, önemli bir konuya gelindiğinde sürekli konuyu değiştiriyor, görüşmelere geç kalıyor ve 'Bugün anlatacak bir şeyim yok.' diyor. Psikanalitik yaklaşıma göre bu davranışlar hangi kavramla açıklanır?",
+     "o": [
+      "Somutlaştırma",
+      "Aktarım",
+      "Direnç",
+      "Empati",
+      "Sosyal ilgi"
+     ],
+     "a": 2,
+     "e": "Direnç, danışanın kaygı verici bilinç dışı içeriklerle yüzleşmekten kaçınmak için süreci istemeden engellemesidir. Aktarım ise danışanın geçmişteki önemli kişilere duyduğu duyguları danışmana yöneltmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Danışan Ceyda, psikolojik danışmanına zamanla annesine duyduğu kırgınlık ve öfkeyi yöneltmeye, danışmanın her sözünü annesinin eleştirisi gibi algılamaya başlıyor. Bu durum psikanalitik yaklaşımda hangi kavramla açıklanır?",
+     "o": [
+      "Yüceltme",
+      "Karşı aktarım",
+      "Yüzleştirme",
+      "Aktarım",
+      "Direnç"
+     ],
+     "a": 3,
+     "e": "Aktarımda danışan, geçmişteki önemli kişilere yönelik duygularını farkında olmadan danışmana yöneltir. Danışmanın danışana kendi geçmişinden kaynaklanan duygular yöneltmesi ise karşı aktarımdır.",
+     "l": 3
+    },
+    {
+     "q": "Öyküsel (narratif) yaklaşımla çalışan danışman, sınav kaygısını 'Kaygı Canavarı' olarak adlandırıp danışana 'Kaygı Canavarı seni en çok hangi anlarda yakalıyor? Sen onu ne zaman alt edebildin?' diye soruyor. Danışmanın kullandığı teknik hangisidir?",
+     "o": [
+      "Sistematik duyarsızlaştırma",
+      "Sorunu dışsallaştırma",
+      "Yüzleştirme",
+      "Aktarım çözümlemesi",
+      "Serbest çağrışım"
+     ],
+     "a": 1,
+     "e": "Dışsallaştırma, sorunun kişiden ayrı bir varlık olarak ele alınmasıdır: 'Kişi sorun değildir, sorun sorundur.' Böylece danışan soruna karşı daha güçlü bir konum alabilir.",
+     "l": 3
+    },
+    {
+     "q": "Danışan uzun bir anlatımın ardından duraklayınca danışman, 'Bu görüşmede okul değişikliği, arkadaşlarından uzaklaşma ve ailenin beklentileri konusundaki kaygılarından söz ettin.' diyor. Danışmanın kullandığı beceri hangisidir?",
+     "o": [
+      "Kendini açma",
+      "Yüzleştirme",
+      "Kapalı soru sorma",
+      "Yorumlama",
+      "Özetleme"
+     ],
+     "a": 4,
+     "e": "Özetleme, danışanın anlattığı temel düşünce ve duyguları bir araya getirerek kısaca geri yansıtmaktır; görüşmeyi toparlar ve bütünlük sağlar. Yorumlama ise danışanın davranışlarına yeni bir anlam ya da açıklama getirmektir.",
+     "l": 1
+    },
+    {
+     "q": "Danışman, 'Ne zaman babanla tartışsan ertesi gün derslere gitmiyorsun; belki de okula gitmemek, babana öfkeni gösterme yolun olabilir.' diyor. Danışmanın kullandığı beceri hangisidir?",
+     "o": [
+      "Yorumlama",
+      "Sessizlik",
+      "Açık uçlu soru sorma",
+      "Özetleme",
+      "Duygu yansıtma"
+     ],
+     "a": 0,
+     "e": "Yorumlama, danışanın davranışları arasında bağlantı kurarak ona yeni bir bakış açısı sunmaktır. Duygu yansıtma ise danışanın ifade ettiği duyguyu anlaşıldığını gösterecek biçimde geri vermektir.",
+     "l": 2
+    },
+    {
+     "q": "Danışan 'Her şey berbat gidiyor.' dediğinde danışman, 'Bu hafta tam olarak neler oldu, hangi olaylar berbat gitti, biraz anlatır mısın?' diye soruyor. Danışmanın kullandığı beceri hangisidir?",
+     "o": [
+      "Yorumlama (yeni bakış açısı sunma)",
+      "Somutlaştırma",
+      "Kendini açma",
+      "Özetleme",
+      "Yüzleştirme"
+     ],
+     "a": 1,
+     "e": "Somutlaştırma, danışanın genel ve belirsiz ifadelerini açık, belirli olay ve davranışlara dönüştürmesine yardım etmektir. Böylece sorun daha net anlaşılır.",
+     "l": 2
+    },
+    {
+     "q": "Danışan 'Herkesin önünde konuşmaktan çok korkuyorum.' dediğinde danışman, 'Ben de öğrenciyken sınıf önünde konuşurken ellerim titrerdi.' diyerek kısa bir paylaşımda bulunuyor ve konuyu yeniden danışana yöneltiyor. Danışmanın kullandığı beceri hangisidir?",
+     "o": [
+      "Özetleme",
+      "Somutlaştırma",
+      "Kendini açma",
+      "Yorumlama",
+      "Yüzleştirme"
+     ],
+     "a": 2,
+     "e": "Kendini açma, danışmanın danışana yardımcı olacak biçimde kendi yaşantısından kısa ve amaçlı bir paylaşım yapmasıdır. Ölçülü kullanılmalı ve odak hemen danışana dönmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Görüşmede danışan acı verici bir anısını anlattıktan sonra susuyor; danışman da hemen soru sormak yerine bir süre sessiz kalarak danışanın duygularını yaşamasına ve düşüncelerini toparlamasına izin veriyor. Bu sessizlik için hangisi doğrudur?",
+     "o": [
+      "Psikolojik danışmada hiçbir zaman kullanılmamalıdır.",
+      "Danışanın dirençli olduğunun ve sürece katılmadığının kesin kanıtıdır.",
+      "Her zaman görüşmeyi hemen sonlandırmayı gerektirir.",
+      "Danışanın içgörü kazanmasına olanak veren bir danışma becerisidir.",
+      "Danışmanın görüşmeyi yönetemediğini gösterir."
+     ],
+     "a": 3,
+     "e": "Uygun zamanda kullanılan sessizlik, danışana düşünme, duygularını fark etme ve kendini ifade etme fırsatı verir. Her sessizlik direnç anlamına gelmez.",
+     "l": 3
+    },
+    {
+     "q": "Ellis'in akılcı duygusal davranışçı yaklaşımına göre 'Herkes beni her zaman onaylamalı, yoksa değersiz biriyim.' düşüncesi ile ilgili hangisi doğrudur?",
+     "o": [
+      "Freud'un tanımladığı bir savunma mekanizmasıdır.",
+      "Gerçeklik terapisinin temel ihtiyacıdır.",
+      "Akılcı ve işlevsel bir inançtır.",
+      "Bir ego durumudur.",
+      "Mutlakçı 'meli-malı' içeren akıl dışı bir inançtır."
+     ],
+     "a": 4,
+     "e": "Ellis'e göre 'meli-malı' biçimindeki katı, mutlakçı talepler akıl dışı inançlardır ve olumsuz duyguların asıl kaynağıdır. Danışman bu inançları tartışarak (D) akılcı inançlarla değiştirmeye çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Tek bir sınavda düşük not alan bir öğrencinin kendisi hakkında 'Ben bir başarısızım.' diyerek tüm kimliğini tek bir olaya göre tanımlaması Beck'in hangi bilişsel çarpıtmasına örnektir?",
+     "o": [
+      "Seçici soyutlama",
+      "Zihin okuma",
+      "Etiketleme",
+      "Felaketleştirme",
+      "Kişiselleştirme"
+     ],
+     "a": 2,
+     "e": "Etiketlemede birey tek bir davranış ya da olaydan hareketle kendisine ya da başkasına genel ve olumsuz bir etiket yapıştırır. Kişiselleştirme ise ilgisi olmayan olaylardan kendini sorumlu tutmaktır.",
+     "l": 2
+    },
+    {
+     "q": "Sınıf birincisi olan Nehir, karnesindeki on iki 5'i görmezden gelip yalnızca tek 4'üne odaklanarak 'Bu karne tam bir başarısızlık.' diyor. Beck'in bilişsel çarpıtmalarından hangisi bu durumu açıklar?",
+     "o": [
+      "Seçici soyutlama",
+      "Zihin okuma",
+      "Etiketleme",
+      "Kişiselleştirme",
+      "Duygusal akıl yürütme"
+     ],
+     "a": 0,
+     "e": "Seçici soyutlamada birey bir durumun olumsuz bir ayrıntısına odaklanıp bütünü bu ayrıntıya göre değerlendirir. Nehir başarılı notlarını yok sayıp tek bir nota odaklanmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Holland'ın kuramına göre resim yapmayı, müzik ve edebiyatla uğraşmayı seven, kurallı ve düzenli işlerden hoşlanmayan, kendini özgün ürünlerle ifade etmek isteyen bireyin kişilik tipi hangisidir?",
+     "o": [
+      "Sanatçı",
+      "Gerçekçi",
+      "Araştırmacı",
+      "Girişimci",
+      "Geleneksel"
+     ],
+     "a": 0,
+     "e": "Sanatçı tip yaratıcı, duygusal ve özgürlüğe düşkündür; yapılandırılmamış ortamları tercih eder. Geleneksel tip ise kurallı, düzenli ve planlı işleri sever.",
+     "l": 1
+    },
+    {
+     "q": "Makinelerle, araç-gereçlerle ve açık havada fiziksel iş yapmayı seven, soyut düşünce ve sosyal etkileşim gerektiren işlerden çok somut, elle yapılan işleri tercih eden bir öğrencinin Holland'a göre kişilik tipi hangisidir?",
+     "o": [
+      "Girişimci",
+      "Sanatçı",
+      "Gerçekçi",
+      "Sosyal",
+      "Geleneksel"
+     ],
+     "a": 2,
+     "e": "Gerçekçi tip somut, pratik ve elle yapılan işlerden hoşlanır; tamirci, çiftçi, teknisyen gibi meslekler bu tipe uygundur. Sosyal tip insanlarla çalışmayı ve yardım etmeyi sever.",
+     "l": 1
+    },
+    {
+     "q": "Roe'nun meslek seçimi kuramına göre bireyin insanlara yönelik ya da insanlardan uzak mesleklere yönelmesinde temel etken aşağıdakilerden hangisidir?",
+     "o": [
+      "Bireyin ergenlikte akranlarıyla yaptığı sosyometrik seçimler ve arkadaş grubu",
+      "Bireyin doğum sırası",
+      "Tesadüfi öğrenme yaşantıları",
+      "Kişilik tipi ile çalışma ortamının uyumu",
+      "Erken çocuklukta ebeveynle kurulan ilişki ve ailenin tutumu"
+     ],
+     "a": 4,
+     "e": "Roe, çocuklukta ebeveynlerin sıcak ya da soğuk tutumlarının bireyin ihtiyaç yapısını ve dolayısıyla insanlara yönelik ya da insanlardan uzak meslekleri tercih etmesini etkilediğini savunur.",
+     "l": 3
+    },
+    {
+     "q": "Gottfredson'ın kuramına göre çocukların küçük yaşlardan itibaren cinsiyet rollerine ve toplumsal saygınlığa uygun görmedikleri meslekleri seçenekleri arasından çıkarması hangi kavramla açıklanır?",
+     "o": [
+      "Uzlaşma",
+      "Gerçekçilik",
+      "Sınırlama",
+      "Kristalleşme",
+      "Tesadüf"
+     ],
+     "a": 2,
+     "e": "Gottfredson'a göre bireyler gelişim sürecinde kendilerine uygun görmedikleri meslekleri elerek seçenekleri sınırlar; daha sonra ulaşılabilirlik gibi nedenlerle tercihlerinden ödün vermeleri uzlaşmadır.",
+     "l": 3
+    },
+    {
+     "q": "Okulda bir sınıf rehber öğretmeni, sınıfının tamamına 'zaman yönetimi' konusunda bilgi veren ve etkinlik yaptıran bir çalışma yürütüyor; amaç öğrencilerin kişisel sorunlarını çözmek değil, gelişimsel bir beceri kazandırmaktır. Bu çalışma hangisidir?",
+     "o": [
+      "Sevk",
+      "Grup rehberliği",
+      "Bireysel psikolojik danışma",
+      "Vaka incelemesi",
+      "Grupla psikolojik danışma"
+     ],
+     "a": 1,
+     "e": "Grup rehberliği, büyük gruplarla bilgi verme ve beceri kazandırma amaçlı yürütülen önleyici ve gelişimsel bir çalışmadır. Grupla psikolojik danışma ise küçük gruplarda, kişisel sorunlara odaklanan yapılandırılmış bir süreçtir.",
+     "l": 1
+    },
+    {
+     "q": "Okul psikolojik danışmanı İlknur Hanım, öğretmenlerin sınıftaki bir öğrencinin ani davranış değişikliklerini, bitmek bilmeyen ağlama nöbetlerini ve kendine zarar verme ifadelerini kendisine hemen bildirmesini istiyor ve gerekirse öğrenciyi bir ruh sağlığı uzmanına yönlendiriyor. Bu durumda rehberliğin hangi ilkesi öne çıkar?",
+     "o": [
+      "Rehberlik yalnızca ders saatinde yapılır.",
+      "Rehberlikte karar her zaman danışmana aittir.",
+      "Rehberlik yalnızca sorunlu öğrencilere yöneliktir.",
+      "Rehberlik bir ekip çalışmasıdır.",
+      "Rehberlik yalnızca psikolojik danışmanın görevidir."
+     ],
+     "a": 3,
+     "e": "Rehberlik hizmetleri danışman, öğretmen, yönetici ve ailelerin iş birliğiyle yürütülür. Öğretmenin gözlemi ve sevk süreci bu ekip anlayışının parçasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Rogers'ın danışan merkezli kuramında danışmanın, görüşmelerde rol yapmadan, olduğu gibi, içtenlikle ve tutarlı davranması hangi temel koşulla ifade edilir?",
+     "o": [
+      "Uyumluluk (içtenlik)",
+      "Serbest çağrışım",
+      "Empatik anlayış",
+      "Yorumlama",
+      "Koşulsuz olumlu kabul"
+     ],
+     "a": 0,
+     "e": "Rogers'a göre danışmanın sağlaması gereken üç koşul uyumluluk (içtenlik), koşulsuz olumlu kabul ve empatik anlayıştır. İçtenlik, danışmanın iç yaşantısıyla davranışlarının tutarlı olmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Okul psikolojik danışmanı Haluk Bey, deprem sonrası travma belirtileri gösteren öğrencilerle ilk görüşmede onları güvende hissettirmeye, temel ihtiyaçlarının karşılanmasına ve ailelerine ulaşmalarına odaklanıyor; ayrıntılı terapi sürecine girmiyor. Haluk Bey'in uyguladığı yaklaşım hangisidir?",
+     "o": [
+      "Aktarım çözümlemesi",
+      "Psikolojik ilk yardım",
+      "Serbest çağrışım",
+      "Kariyer danışmanlığı",
+      "Sistematik duyarsızlaştırma"
+     ],
+     "a": 1,
+     "e": "Psikolojik ilk yardım, kriz ve afet sonrasında güvenliği sağlamayı, sakinleştirmeyi, temel ihtiyaçları karşılamayı ve sosyal destekle bağlantı kurmayı amaçlar; terapi değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir sosyal mesafe ölçeğinde öğrencilerden her sınıf arkadaşı için 'en yakın arkadaşım olsun', 'aynı grupta çalışalım', 'sınıfta olsun ama benimle ilgisi olmasın', 'sınıfta olmasın' gibi seçeneklerden birini işaretlemesi isteniyor. Bu teknik hangi amaçla kullanılır?",
+     "o": [
+      "Öğrencilerin ailelerinin sosyoekonomik ve gelir düzeyini öğrenmek",
+      "Öğrencilerin mesleki ilgilerini belirlemek",
+      "Öğrencilerin ders başarısını sıralamak",
+      "Öğrencilerin grupta ne ölçüde kabul edildiğini belirlemek",
+      "Öğrencilerin zekâ düzeyini ölçmek"
+     ],
+     "a": 3,
+     "e": "Sosyal mesafe ölçeği, bireyin grup tarafından kabul edilme düzeyini ve bireyin gruba karşı tutumunu belirlemeye yarayan bir test dışı tekniktir.",
+     "l": 3
+    },
+    {
+     "q": "Gerçeklik terapisiyle çalışan danışman, ders çalışmayan danışanına 'Şu anda yaptığın şey, istediğin şeyi elde etmene yardımcı oluyor mu?' diye soruyor. WDEP sistemine göre bu soru hangi aşamaya aittir?",
+     "o": [
+      "Aktarım",
+      "İstekler (Wants)",
+      "Yön ve yapılanlar (Direction/Doing)",
+      "Planlama (Planning)",
+      "Değerlendirme (Evaluation)"
+     ],
+     "a": 4,
+     "e": "WDEP'te danışanın istekleri (W), şu anki davranışları (D), bu davranışların istekleri karşılayıp karşılamadığının değerlendirilmesi (E) ve plan (P) ele alınır. Davranışın işe yarayıp yaramadığını sorgulamak değerlendirme aşamasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Psikolojik danışmanın danışana karşı kendi geçmişinden kaynaklanan bilinç dışı duygular geliştirmesi (ör. danışanı kendi kardeşine benzetip ona aşırı koruyucu davranması) hangi kavramla ifade edilir?",
+     "o": [
+      "Empati",
+      "Direnç",
+      "Karşı aktarım",
+      "Yüzleştirme",
+      "Aktarım"
+     ],
+     "a": 2,
+     "e": "Karşı aktarım, danışmanın danışana yönelik, kendi yaşantılarından kaynaklanan duygusal tepkileridir; fark edilmezse süreci olumsuz etkileyebilir. Aktarım ise danışanın danışmana yönelttiği duygulardır.",
+     "l": 3
+    },
+    {
+     "q": "Psikolojik danışma becerileriyle ilgili;\nI. Açık uçlu sorular danışanın kendini ayrıntılı ifade etmesine olanak verir.\nII. Kapalı sorular belirli bir bilgiyi almak için kullanılabilir.\nIII. 'Neden' ile başlayan sorular danışanda savunucu bir tutum oluşturabilir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I, II ve III",
+      "II ve III",
+      "Yalnız I",
+      "I ve II",
+      "I ve III"
+     ],
+     "a": 0,
+     "e": "Açık uçlu sorular danışanı konuşmaya teşvik eder (I), kapalı sorular kısa ve belirli bilgiler almak için uygundur (II). 'Neden' soruları danışanı kendini savunmaya itebileceği için dikkatli kullanılmalıdır (III).",
+     "l": 3
+    },
+    {
+     "q": "Okul rehberlik hizmetleriyle ilgili;\nI. Gizlilik ilkesinin, danışanın ya da başkasının yaşamının tehlikede olduğu durumlarda sınırları vardır.\nII. Öğrencinin rehberlik servisine gelmesi her durumda zorunlu tutulmalıdır.\nIII. Rehberlik hizmetleri öğrencinin kendini tanıması ve gerçekleştirmesi amacına yöneliktir.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "II ve III",
+      "I ve II",
+      "Yalnız II",
+      "I ve III",
+      "Yalnız I"
+     ],
+     "a": 3,
+     "e": "Gizlilik mutlak değildir; ciddi tehlike ve istismar durumlarında sınırlanır (I). Rehberliğin amacı bireyin kendini tanıması ve gerçekleştirmesidir (III). Gönüllülük ilkesi gereği rehberlik servisine gelmek zorunlu tutulmamalıdır (II yanlış).",
+     "l": 2
+    },
+    {
+     "q": "Grupla psikolojik danışma sürecinde üyelerden biri, 'Bu grupta ben de diğerleri gibi aynı sorunu yaşıyorum, yalnız değilmişim.' diyor. Yalom'un grup terapötik etkenlerinden hangisi bu ifadeyle en iyi açıklanır?",
+     "o": [
+      "Özgecilik",
+      "Bilgi verme",
+      "Umut aşılama",
+      "Taklitçi davranış",
+      "Evrensellik"
+     ],
+     "a": 4,
+     "e": "Evrensellik, bireyin sorunlarının yalnızca kendine özgü olmadığını, başkalarının da benzer şeyler yaşadığını fark etmesidir. Özgecilik ise başkalarına yardım etmenin verdiği iyi oluştur.",
+     "l": 2
+    },
+    {
+     "q": "Sınavdan düşük not alıp ağlayan arkadaşına Selin, 'Üzülme, bu senin suçun değil; gel birlikte çalışalım, sana yardım ederim.' diyor. Transaksiyonel analize göre Selin hangi ego durumundan konuşmaktadır?",
+     "o": [
+      "Yetişkin",
+      "Besleyici (koruyucu) ebeveyn",
+      "Uyumlu çocuk",
+      "Eleştirel ebeveyn",
+      "Doğal çocuk"
+     ],
+     "a": 1,
+     "e": "Besleyici ebeveyn ego durumu şefkat, destek ve koruma içerir. Eleştirel ebeveyn yargılayıcı ve suçlayıcıdır; yetişkin ego durumu ise duygulardan çok nesnel bilgi ve akıl yürütmeyle konuşur.",
+     "l": 1
     }
    ]
   },
@@ -8797,6 +11527,461 @@
      ],
      "a": 3,
      "e": "Gerçeğe aykırı bir belgeyle mesleki kazanım elde etmeye çalışmak dürüstlük ilkesini çiğner; öğretmen mesleki yaşamında doğruluk ve güvenilirlikle örnek olmalıdır. Davranış aynı zamanda mesleki gelişim ilkesine de ters düşer, ancak temel sorun belgenin gerçeği yansıtmamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nuri Bey, deney malzemelerini dağıtırken öğrencileri tek tek adlarıyla masasına çağırıyor; her öğrenci malzemesini alıp yerine dönene kadar diğer 29 öğrenci boş bekliyor ve sınıfta gürültü artıyor. Kounin'e göre Nuri Bey'in hatası hangisidir?",
+     "o": [
+      "Grup uyarısı",
+      "Hesap verebilirlik",
+      "Parçalama",
+      "Aynı anda birçok işle ilgilenme",
+      "Her şeyden haberdar olma"
+     ],
+     "a": 2,
+     "e": "Parçalama, grubun tamamıyla yapılabilecek bir etkinliğin gereksiz yere bireysel parçalara bölünmesidir; diğer öğrenciler beklerken dersin akışı yavaşlar ve istenmeyen davranışlar artar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Seçil Hanım, soru sorduktan sonra tüm öğrencilerden cevaplarını küçük yazı tahtalarına yazıp aynı anda kaldırmalarını istiyor; böylece her öğrencinin cevabını görebiliyor. Kounin'e göre Seçil Hanım hangi grup yönetimi becerisini kullanmaktadır?",
+     "o": [
+      "Parçalama",
+      "Hesap verebilirlik (sorumlu tutma)",
+      "Ani ve düzensiz geçiş (sarsıntı)",
+      "Aşırı ayrıntıya boğma",
+      "Dalgalanma etkisi"
+     ],
+     "a": 1,
+     "e": "Hesap verebilirlik, öğretmenin tüm öğrencileri dersin içinde tutarak her birinin performansından haberdar olması ve onları sorumlu tutmasıdır. Tüm sınıfın aynı anda yanıt vermesi bu beceriye örnektir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Kaya Bey, ders sırasında telefonla oynayan bir öğrenciyi sakin ama kararlı bir biçimde uyardığında, telefonla ilgilenmeye başlamış diğer birkaç öğrencinin de telefonlarını hemen kaldırdığını gözlüyor. Kounin bu durumu hangi kavramla açıklar?",
+     "o": [
+      "Dalgalanma etkisi",
+      "Doyum",
+      "Hesap verebilirlik",
+      "Akıcılık",
+      "Parçalama"
+     ],
+     "a": 0,
+     "e": "Dalgalanma etkisi, öğretmenin bir öğrenciye yönelik müdahalesinin, onu gözleyen diğer öğrencilerin davranışlarını da etkilemesidir. Etkisi, uyarının açık ve kararlı olmasına bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Defne Hanım'ın, soğuk bir günde montunu almadan teneffüse çıkmak için ısrar eden öğrencisine 'Sen bilirsin.' deyip izin vermesi ve öğrencinin üşüyerek bir dahaki sefere montunu alması Dreikurs'a göre hangi kavrama örnektir?",
+     "o": [
+      "Tepki bedeli",
+      "Tip I ceza",
+      "Olumsuz pekiştirme",
+      "Mantıksal sonuç",
+      "Doğal sonuç"
+     ],
+     "a": 4,
+     "e": "Doğal sonuç, davranışın öğretmen müdahalesi olmadan kendiliğinden ortaya çıkan sonucudur (montsuz çıkınca üşümek). Mantıksal sonuç ise öğretmenin davranışla ilişkili olarak düzenlediği sonuçtur.",
+     "l": 3
+    },
+    {
+     "q": "Ödevini yapamadığı için üzgün olan Eda'ya öğretmeni, 'Bak, sana bir öğüt vereyim: her akşam düzenli çalışırsan hiç sorun yaşamazsın.' diyor. Gordon'a göre öğretmenin bu tepkisi hangisidir?",
+     "o": [
+      "Betimleyici övgü",
+      "Kazan-kazan (kaybedenin olmadığı) yöntemi",
+      "Etkin dinleme",
+      "Öğüt vermeyi içeren bir iletişim engeli",
+      "Ben dili"
+     ],
+     "a": 3,
+     "e": "Gordon'a göre öğüt vermek, emir vermek, ahlak dersi vermek, eleştirmek gibi tepkiler iletişim engelleridir; öğrencinin duygularının anlaşılmadığı mesajını verir. Etkin dinleme ise duyguları anlamaya ve yansıtmaya dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencisi 'Bu proje çok zor, hiç yetişmeyecek!' dediğinde öğretmen Hakan Bey, 'Projeyi zamanında bitirememekten endişe ediyorsun, değil mi?' diyerek öğrencinin duygusunu yansıtıyor. Gordon'a göre Hakan Bey hangi beceriyi kullanmaktadır?",
+     "o": [
+      "Etkin dinleme",
+      "Mantıksal sonuç",
+      "Sen dili",
+      "Öğüt verme",
+      "Görmezden gelme"
+     ],
+     "a": 0,
+     "e": "Etkin dinlemede öğretmen, öğrencinin mesajının ardındaki duyguyu anlayıp kendi sözleriyle geri yansıtır. Bu, öğrencinin anlaşıldığını hissetmesini ve sorununu kendisinin çözmesini kolaylaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler, fizik öğretmeni Murat Bey'in alanına çok hâkim olduğunu, her soruyu açık ve doyurucu biçimde yanıtladığını düşündükleri için onun yönergelerine gönülden uyuyor. French ve Raven'a göre Murat Bey'in etkisinin kaynağı hangi güçtür?",
+     "o": [
+      "Ödüllendirme gücü",
+      "Yasal güç",
+      "Zorlayıcı güç",
+      "Beğeni (karizmatik) güç",
+      "Uzmanlık gücü"
+     ],
+     "a": 4,
+     "e": "Uzmanlık gücü, öğretmenin alan bilgisi ve becerisine duyulan güvenden kaynaklanır. Beğeni gücü ise öğretmenin kişiliğine duyulan sevgi ve hayranlıktan doğar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler, öğretmen Nazlı Hanım'ı sıcak, anlayışlı ve örnek alınacak biri olarak gördükleri için onu kırmamak adına sınıf kurallarına uyuyor. French ve Raven'a göre Nazlı Hanım'ın kullandığı güç hangisidir?",
+     "o": [
+      "Yasal güç",
+      "Zorlayıcı güç",
+      "Beğeni (karizmatik) güç",
+      "Ödüllendirme gücü",
+      "Uzmanlık (bilgi) gücü"
+     ],
+     "a": 2,
+     "e": "Beğeni gücü, öğrencilerin öğretmenle özdeşim kurması ve ona duydukları sevgi ve saygıdan kaynaklanır. Uzun süreli ve içten bağlılık sağlayan güç kaynaklarındandır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hamdi Bey, öğrencilerin kurallara uymasını sağlamak için sürekli 'Uymayanın notunu kırarım, veliyi çağırırım.' diyor; öğrenciler yalnızca o sınıftayken kurallara uyuyor. French ve Raven'a göre Hamdi Bey'in dayandığı güç hangisidir?",
+     "o": [
+      "Yasal güç",
+      "Zorlayıcı güç",
+      "Ödüllendirme gücü",
+      "Uzmanlık gücü",
+      "Beğeni gücü"
+     ],
+     "a": 1,
+     "e": "Zorlayıcı güç, ceza verme ve yaptırım uygulama olanağına dayanır; davranışı yalnızca ceza tehdidi varken kontrol eder ve kalıcı içsel bağlılık sağlamaz.",
+     "l": 1
+    },
+    {
+     "q": "French ve Raven'ın güç kaynaklarından 'yasal güç' öğretmenin aşağıdaki özelliklerinden hangisine dayanır?",
+     "o": [
+      "Alanındaki bilgi ve becerisine",
+      "Öğrencilerin ona duyduğu sevgi, saygı ve hayranlığa",
+      "Not ve ödül verme olanağına",
+      "Bulunduğu resmî konum ve bu konumun verdiği yetkiye",
+      "Ceza verme olanağına"
+     ],
+     "a": 3,
+     "e": "Yasal güç, öğretmenin kurumdaki resmî rolünden (öğretmen olması) kaynaklanan yetkidir. Not ve ödül verme ödüllendirme gücü, ceza verme zorlayıcı güçtür.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Zuhal Hanım, öğrencilerin görevlerini yerine getirmeleri için onlara artı puan, teşekkür belgesi ve sevdikleri etkinlikleri seçme hakkı veriyor. French ve Raven'a göre Zuhal Hanım'ın kullandığı güç hangisidir?",
+     "o": [
+      "Ödüllendirme gücü",
+      "Uzmanlık gücü",
+      "Zorlayıcı güç",
+      "Yasal güç",
+      "Beğeni (karizmatik) güç"
+     ],
+     "a": 0,
+     "e": "Ödüllendirme gücü, öğretmenin öğrencilere istedikleri ödülleri sağlayabilme olanağından kaynaklanır. Bu güç, ödül olanakları sürdükçe etkilidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Burak Bey, 'manyetizma' dersine sınıfı karartıp bir mıknatısın demir tozlarında oluşturduğu şaşırtıcı desenleri projeksiyonla göstererek başlıyor. Keller'in ARCS güdülenme modeline göre Burak Bey hangi bileşeni sağlamaktadır?",
+     "o": [
+      "Güven",
+      "Uygunluk",
+      "Bağımsızlık",
+      "Dikkat",
+      "Doyum"
+     ],
+     "a": 3,
+     "e": "ARCS modelinde dikkat bileşeni, merak ve ilgi uyandıran uyarıcılarla öğrencinin dikkatinin çekilmesidir. Uygunluk konunun öğrencinin ihtiyaç ve hedefleriyle ilişkilendirilmesi, güven başarı beklentisi oluşturmaktır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Sibel Hanım, ünitenin başında öğrencilere ne öğreneceklerini ve başarı ölçütlerini açıkça bildiriyor, görevleri kolaydan zora sıralıyor ve öğrencilerin küçük başarılar yaşamasını sağlıyor. Keller'in ARCS modeline göre Sibel Hanım hangi bileşeni desteklemektedir?",
+     "o": [
+      "Merak",
+      "Güven",
+      "Uygunluk",
+      "Dikkat",
+      "Doyum"
+     ],
+     "a": 1,
+     "e": "Güven bileşeni, öğrencinin başarabileceğine inanmasını sağlamaktır; açık başarı ölçütleri ve aşamalı görevler bu inancı güçlendirir. Doyum ise öğrenme sonunda başarının ödüllendirilmesi ve kullanılmasıyla ilgilidir.",
+     "l": 3
+    },
+    {
+     "q": "Matematik öğretmeni Bülent Bey, yüzde hesaplarını öğretirken öğrencilerin harçlık bütçesi ve market indirimleri üzerinden problemler hazırlayarak konunun günlük yaşamdaki işe yararlığını vurguluyor. Keller'in ARCS modelinde bu uygulama hangi bileşene karşılık gelir?",
+     "o": [
+      "Doyum",
+      "Dikkat",
+      "Uygunluk (ilişkililik)",
+      "Algısal uyarılma (merak)",
+      "Güven"
+     ],
+     "a": 2,
+     "e": "Uygunluk bileşeni, öğrenilen konunun öğrencinin ihtiyaçları, ilgileri ve gelecekteki hedefleriyle ilişkisinin kurulmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Alper Bey'in 40 dakikalık dersinin 32 dakikası öğretime ayrılıyor; ancak öğrencilerin bu sürenin yalnızca 20 dakikasında görevle ilgilenip etkinlikleri başarıyla tamamladığı gözleniyor. Bu 20 dakikalık süre hangi zaman türüdür?",
+     "o": [
+      "Geçiş zamanı",
+      "Okulda geçen toplam zaman",
+      "Ayrılan zaman",
+      "Akademik öğrenme zamanı",
+      "Öğretim zamanı"
+     ],
+     "a": 3,
+     "e": "Akademik öğrenme zamanı, öğrencinin görevle meşgul olup öğrenmeyi başarıyla gerçekleştirdiği süredir ve öğrenmeyle en güçlü ilişkili zaman türüdür. Öğretime ayrılan 32 dakika öğretim zamanıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Selma Hanım, sürekli ders sırasında sınıftan çıkmak isteyen bir öğrencinin davranışını incelerken davranıştan hemen önce neler olduğunu, davranışın nasıl gerçekleştiğini ve sonrasında ne olduğunu bir tabloya kaydediyor. Selma Hanım'ın kullandığı yaklaşım hangisidir?",
+     "o": [
+      "Kavram haritası",
+      "Sosyometri",
+      "Balık kılçığı (neden-sonuç diyagramı)",
+      "Belirtke tablosu",
+      "Öncül-davranış-sonuç (ABC) analizi"
+     ],
+     "a": 4,
+     "e": "ABC analizi, davranışı tetikleyen öncülleri ve davranışı sürdüren sonuçları belirleyerek davranışın işlevini anlamayı sağlar. Bu bilgi, etkili bir müdahale planı hazırlamanın temelidir.",
+     "l": 2
+    },
+    {
+     "q": "Alfie Kohn'un sınıf yönetimine ilişkin görüşleri için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Sınıfta en etkili yöntemin sistematik ödül ve ceza olduğunu savunur.",
+      "Öğrencilerin kural belirleme sürecine katılmamasını, kuralların yalnızca yönetimce konmasını önerir.",
+      "Ödül ve cezaya dayalı kontrol yerine öğrencilerle birlikte bir öğrenme topluluğu oluşturmayı savunur.",
+      "Öğretmenin tüm kararları tek başına alması gerektiğini savunur.",
+      "Davranışların yalnızca sözel uyarıyla yönetilmesini önerir."
+     ],
+     "a": 2,
+     "e": "Kohn, ödül ve cezanın kısa vadeli itaat sağladığını ama içsel güdüyü zayıflattığını savunur; bunun yerine öğrencilerin karar süreçlerine katıldığı, ilgi ve iş birliğine dayalı bir topluluk anlayışını önerir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Melih Bey, kural ihlali yapan öğrenciyle sınıfın önünde değil yalnızken konuşuyor; öğrencinin onurunu zedelemeden davranışın sorumluluğunu almasını sağlıyor ve sonuçları önceden öğrencilerle birlikte belirliyor. Melih Bey'in yaklaşımı en çok hangi modele uygundur?",
+     "o": [
+      "Kounin'in grup yönetimi ve ders akışı modeli",
+      "Curwin ve Mendler'in onurlu disiplin modeli",
+      "Canter'in atılgan (kararlı) disiplin modeli",
+      "Skinner'ın davranış değiştirme modeli",
+      "Jones'un olumlu sınıf disiplini modeli"
+     ],
+     "a": 1,
+     "e": "Onurlu disiplin modeli, öğrencinin onurunu korumayı, sorumluluk almasını ve sonuçların birlikte belirlenmesini vurgular. Canter'in modelinde ise öğretmen kuralları ve sonuçları kararlılıkla kendisi belirler.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Funda Hanım, sınıfta yapılan bir etkinliğin fotoğraflarını öğrencilerin yüzleri açıkça görünecek biçimde velilerden izin almadan kişisel sosyal medya hesabında paylaşıyor. Bu davranış öncelikle hangi etik ilkeye aykırıdır?",
+     "o": [
+      "Adalet ve eşitlik",
+      "Dürüstlük ve güvenilirlik",
+      "Mesleki gelişim",
+      "Mesleğe ve topluma karşı sorumluluk ile öğrencilere her ortamda örnek olma",
+      "Öğrencilerin özel yaşamına ve kişisel verilerine saygı (gizlilik)"
+     ],
+     "a": 4,
+     "e": "Öğrencilerin görüntüleri kişisel veridir; izinsiz paylaşılması özel yaşamın gizliliğini ihlal eder ve çocukların güvenliğini tehlikeye atabilir. Öğretmen paylaşımlar için veli onayı almalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Kemal Bey, kendi sınıfındaki öğrencilere hafta sonları ücret karşılığında özel ders veriyor; bu öğrencilerin sınav sorularına daha kolay hazırlandığı gözleniyor. Bu durum hangi etik sorunla ilişkilidir?",
+     "o": [
+      "Çıkar çatışması ve adalet ilkesinin zedelenmesi",
+      "Önleyici sınıf yönetimi",
+      "Mesleki gelişimin desteklenmesi",
+      "Veli iş birliğinin güçlenmesi ve aile katılımı",
+      "Öğrenci merkezli ve bireyselleştirilmiş öğretim"
+     ],
+     "a": 0,
+     "e": "Öğretmenin kendi öğrencisine ücretli ders vermesi kişisel çıkarla mesleki görevi çatıştırır; özel ders alan öğrencilerin avantaj sağlaması diğer öğrencilere karşı adil olmayan bir durum yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aysun Hanım, öğrencisinin vücudundaki morlukları ve 'Babam her akşam dövüyor.' sözlerini duyunca konuyu yalnızca kendisiyle sınırlı tutmaya karar veriyor ve kimseye bildirmiyor. Aysun Hanım'ın davranışı için hangisi doğrudur?",
+     "o": [
+      "Öğrencinin özerkliğine saygı göstermiştir.",
+      "Çocuğun üstün yararını korumak için bildirim yükümlülüğünü yerine getirmemiştir.",
+      "Mesleki gelişim ilkesine uygun davranmıştır.",
+      "Aileyle iş birliği ve aile mahremiyetine saygı ilkesini doğru uygulamıştır.",
+      "Gizlilik ilkesine tamamen uygun davranmıştır."
+     ],
+     "a": 1,
+     "e": "İstismar şüphesi gizliliğin sınırları dışında kalır; öğretmen okul yönetimi ve ilgili makamlara bildirerek çocuğu korumakla yükümlüdür. Bildirmemek çocuğun güvenliğini tehlikeye atar.",
+     "l": 2
+    },
+    {
+     "q": "Dönem sonunda bir velinin, çocuğunun notunu yükseltmesi beklentisiyle öğretmene pahalı bir elektronik cihaz hediye etmek istemesi karşısında öğretmenin yapması gereken hangisidir?",
+     "o": [
+      "Hediyeyi kabul edip konuyu kimseye söylemeden öğrenciye karşı tarafsız kalmaya çalışmak",
+      "Hediyeyi kabul edip öğrencinin notunu yükseltmek",
+      "Hediyeyi nazikçe geri çevirmek ve notlandırmada tarafsız kalmak",
+      "Hediyeyi kabul edip konuyu gizli tutmak",
+      "Hediyeyi başka bir öğretmene vermek"
+     ],
+     "a": 2,
+     "e": "Değerli hediyeler ve beklentiye bağlı çıkar ilişkileri öğretmenin tarafsızlığını zedeler. Öğretmen hediyeyi nazikçe reddetmeli, öğrenciyi suçlamadan değerlendirmede adil davranmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmenin derslerinde belirli bir siyasi partinin görüşlerini öğrencilere benimsetmeye çalışması öğretmenlik meslek etiğinin hangi ilkesine aykırıdır?",
+     "o": [
+      "Tarafsızlık",
+      "Sorumluluk",
+      "Güncellik",
+      "Verimlilik",
+      "Mesleki gelişim"
+     ],
+     "a": 0,
+     "e": "Öğretmen sınıfta siyasi, ideolojik propaganda yapmamalı; öğrencilerin farklı görüşleri eleştirel biçimde değerlendirmesine ortam hazırlamalıdır. Bu, tarafsızlık ilkesinin gereğidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nihal Hanım, sınıf panolarını öğrencilerin kendi çalışmalarıyla düzenliyor, sınıfın köşelerini öğrencilerle birlikte tasarlıyor ve sınıf eşyalarının sorumluluğunu öğrencilere paylaştırıyor. Bu uygulamanın öğrenciler üzerindeki en olası etkisi hangisidir?",
+     "o": [
+      "Öğretmenin sınıf üzerindeki otoritesinin tamamen ortadan kalkması",
+      "Sınıf kurallarına uyumun azalması",
+      "Öğrenciler arası rekabetin artması",
+      "Ders süresinin büyük ölçüde azalması",
+      "Sınıfı sahiplenme ve aidiyet duygusunun güçlenmesi"
+     ],
+     "a": 4,
+     "e": "Fiziksel düzenlemelerde öğrencilere söz hakkı ve sorumluluk vermek, sınıfı sahiplenme ve aidiyet duygusunu geliştirir; bu da olumlu davranışları destekler.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen 'Sana hiç kızgın değilim.' derken kollarını kavuşturup sert bir ses tonuyla konuşuyor ve öğrenciyle göz teması kurmuyor. Bu durumda öğrencinin mesajı algılamasıyla ilgili hangisi doğrudur?",
+     "o": [
+      "Sözsüz mesajlar iletişimde hiç etkili değildir.",
+      "Sözlü ve sözsüz mesajlar her durumda eşit ölçüde etkili ve inandırıcıdır.",
+      "Öğrenci mesajı hiç algılamaz.",
+      "Öğrenci büyük olasılıkla sözsüz mesajlara daha çok inanır.",
+      "Öğrenci yalnızca sözlü mesajı dikkate alır."
+     ],
+     "a": 3,
+     "e": "Sözlü ve sözsüz mesajlar çeliştiğinde alıcı genellikle sözsüz mesajlara (beden dili, ses tonu) daha çok güvenir. Etkili iletişim için mesajların tutarlı olması gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Glasser'in seçim kuramını benimseyen bir öğretmen, ödevini getirmeyen ve 'Otobüs geç kaldı, kardeşim hastaydı.' diye bahaneler sıralayan öğrencisine nasıl yaklaşır?",
+     "o": [
+      "Veliyi hemen okula çağırıp ödev sorumluluğunu tamamen aileye bırakır.",
+      "Bahaneleri kabul edip konuyu kapatır.",
+      "Davranışın asıl nedenini öğrencinin çocukluk yaşantılarında ve bilinç dışında arar.",
+      "Bahaneleri tartışmak yerine öğrencinin davranışını değerlendirip plan yapmasına yardım eder.",
+      "Öğrenciyi sınıf önünde ağır biçimde cezalandırır."
+     ],
+     "a": 3,
+     "e": "Glasser'e göre birey davranışlarını seçer ve sorumluluğunu alır; öğretmen bahaneleri kabul etmez ama cezalandırmaz, öğrencinin daha iyi bir seçim için plan yapmasını destekler.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gökçe Hanım, grup çalışmasında iş birliği yapan öğrencilere gülümseyerek 'Birbirinizi dinlemeniz harika!' diyor ve omuzlarına dokunarak onaylıyor. Gökçe Hanım'ın kullandığı pekiştireç türü hangisidir?",
+     "o": [
+      "Birincil pekiştireç",
+      "Etkinlik pekiştireci",
+      "Sosyal pekiştireç",
+      "Olumsuz pekiştireç",
+      "Sembolik pekiştireç"
+     ],
+     "a": 2,
+     "e": "Övgü, gülümseme, onaylayan dokunuş gibi kişilerarası tepkiler sosyal pekiştireçtir. Puan, yıldız gibi biriktirilen ögeler sembolik pekiştireç; sevilen bir etkinliğe katılma ise etkinlik pekiştirecidir.",
+     "l": 1
+    },
+    {
+     "q": "Hersey ve Blanchard'ın durumsal liderlik yaklaşımını benimseyen öğretmen Volkan Bey, sınıfta yeni bir proje yöntemine başlarken önce adımları ayrıntılı biçimde yönlendiriyor; öğrenciler beceri ve istek kazandıkça kararları giderek onlara bırakıyor. Bu yaklaşımın temel dayanağı hangisidir?",
+     "o": [
+      "Öğrencilerin hazır bulunuşluğunun dikkate alınmadan her sınıfa aynı tek liderlik stilinin uygulanması",
+      "Öğretmenin hiçbir zaman yönlendirme yapmaması",
+      "Tek bir liderlik stilinin her durumda en etkili olması",
+      "Kararların her zaman yalnızca öğretmen tarafından alınması",
+      "Liderlik davranışının izleyenlerin hazır bulunuşluk (olgunluk) düzeyine göre değişmesi"
+     ],
+     "a": 4,
+     "e": "Durumsal liderlikte lider, izleyenlerin yeterlik ve istek düzeyine göre yönlendirici, destekleyici ya da devredici davranışlar sergiler. Tek bir en iyi stil yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Bir ortaokulda iki öğrenci arasındaki tartışma, eğitim almış bir başka öğrencinin gözetiminde, tarafların birbirini dinlediği ve kendi çözümlerini ürettiği bir görüşmeyle sonuçlandırılıyor. Bu uygulama hangisidir?",
+     "o": [
+      "Akran arabuluculuğu",
+      "Grupla psikolojik danışma",
+      "Tip II ceza",
+      "Sosyometri",
+      "Mola (time-out)"
+     ],
+     "a": 0,
+     "e": "Akran arabuluculuğunda eğitimli öğrenciler, çatışma yaşayan akranlarının sorunlarını yapıcı biçimde çözmelerine aracılık eder; karar taraflara aittir. Bu, öğrencilerin çatışma çözme becerilerini geliştirir.",
+     "l": 2
+    },
+    {
+     "q": "Dreikurs'a göre öğrencinin istenmeyen davranışının amacı, öğretmende uyandırdığı duygudan anlaşılabilir. Aşağıdaki eşleştirmelerden hangisi doğrudur?",
+     "o": [
+      "İlgi çekme — öğretmen kendini derinden incinmiş hisseder.",
+      "Güç gösterme — öğretmen kendini meydan okunmuş ve kızgın hisseder.",
+      "Yetersizlik gösterme — öğretmen kendini meydan okunmuş ve öfkeli hisseder.",
+      "Güç gösterme — öğretmen öğrenciye acır ve çaresiz hisseder.",
+      "İntikam alma — öğretmen yalnızca hafif rahatsızlık duyar."
+     ],
+     "a": 1,
+     "e": "Dreikurs'a göre ilgi çekme rahatsızlık, güç gösterme kızgınlık ve meydan okunma, intikam incinme, yetersizlik gösterme ise çaresizlik duygusu uyandırır. Öğretmen bu duygulardan davranışın amacını çıkarabilir.",
+     "l": 3
+    },
+    {
+     "q": "Önleyici sınıf yönetimiyle ilgili;\nI. Kurallar ve rutinler öğretim yılının başında öğretilir.\nII. Öğretim ilgi çekici ve öğrencilerin düzeyine uygun planlanır.\nIII. İstenmeyen davranış ortaya çıktıktan sonra ceza verilmesine odaklanılır.\nifadelerinden hangileri doğrudur?",
+     "o": [
+      "I ve III",
+      "I ve II",
+      "Yalnız I",
+      "Yalnız III",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Önleyici yaklaşım, sorunlar ortaya çıkmadan kural, rutin ve nitelikli öğretimle olumlu bir ortam kurmaya odaklanır (I, II). Davranıştan sonra cezaya odaklanmak tepkisel yaklaşımın özelliğidir (III yanlış).",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Serkan Bey, bir öğrencinin sınıftaki başka bir öğrenci hakkında sosyal medyada alay eden paylaşımlar yaptığını öğreniyor. Serkan Bey'in ilk ve en uygun tepkisi hangisidir?",
+     "o": [
+      "Paylaşımı sınıfta herkese gösterip öğrenciyi teşhir etmek",
+      "İki öğrenciyi sınıf önünde yüzleştirip olayı tüm sınıfla birlikte tartıştırarak çözmek",
+      "Okul dışında olduğu için konuyla hiç ilgilenmemek",
+      "Mağdur öğrenciye 'Görmezden gel, geçer.' demek",
+      "Durumu ciddiye alıp kanıtları korumak, okul yönetimi ve rehberlik servisiyle iş birliği yapmak"
+     ],
+     "a": 4,
+     "e": "Siber zorbalık okul iklimini ve öğrencinin güvenliğini doğrudan etkiler. Öğretmen olayı ciddiye almalı, mağduru korumalı ve okulun ilgili birimleriyle iş birliği içinde müdahale etmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Ferit Bey, sınav kâğıtlarını dağıtırken her öğrencinin adını ve notunu sınıfın önünde yüksek sesle okuyor, düşük not alanlar hakkında yorum yapıyor. Bu uygulama için hangisi doğrudur?",
+     "o": [
+      "Veli iş birliğinin bir gereğidir.",
+      "Sınıfta sağlıklı rekabeti artırdığı için önerilen ve teşvik edilen bir uygulamadır.",
+      "Öğrencilerin kişisel bilgilerinin gizliliğine ve onuruna aykırıdır.",
+      "Ölçme sonuçlarının güvenirliğini artırır.",
+      "Öğrencilerin öz değerlendirme becerisini geliştirir."
+     ],
+     "a": 2,
+     "e": "Notlar öğrencilere ait kişisel bilgilerdir; herkesin önünde açıklanması ve yorumlanması öğrencilerin onurunu zedeler ve güvenli sınıf iklimini bozar. Notlar bireysel olarak bildirilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "Lise öğretmeni Ceren Hanım, ergenlik dönemindeki öğrencilerinin özerklik ihtiyacını dikkate alarak ödev konularını, teslim biçimini ve bazı sınıf etkinliklerini belirli seçenekler arasından öğrencilerin seçmesine olanak tanıyor. Bu uygulamanın en temel gerekçesi hangisidir?",
+     "o": [
+      "Seçim hakkı tanımanın öğrencinin sorumluluk ve bağlılığını artırması",
+      "Sınıf kurallarına gerek bırakmaması",
+      "Tüm öğrencilerin aynı ürünü aynı biçimde ve aynı sürede ortaya koymasını sağlaması",
+      "Değerlendirmeyi gereksiz hâle getirmesi",
+      "Öğretmenin plan yapma zorunluluğunu ortadan kaldırması"
+     ],
+     "a": 0,
+     "e": "Ergenlerde özerklik ihtiyacı güçlüdür; sınırlı ve yapılandırılmış seçenekler sunmak öğrencinin kontrol duygusunu, sorumluluğunu ve derse bağlılığını artırır. Seçenekler öğretmenin planladığı çerçevede sunulur.",
+     "l": 3
+    },
+    {
+     "q": "Sınıf yönetiminin boyutlarıyla ilgili;\nI. Fiziksel düzen\nII. Zaman yönetimi\nIII. Sınıf içi ilişkiler ve iletişim\nIV. Plan ve program etkinlikleri\nögelerinden hangileri sınıf yönetiminin kapsamında yer alır?",
+     "o": [
+      "I, II ve III",
+      "I ve II",
+      "Yalnız I",
+      "I, II, III ve IV",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "Sınıf yönetimi yalnızca disiplinle sınırlı değildir; fiziksel düzen, plan-program etkinlikleri, zaman yönetimi, ilişkiler ve davranış düzenlemeyi kapsar. Dört öge de sınıf yönetiminin boyutudur.",
      "l": 2
     }
    ]

@@ -1088,6 +1088,422 @@
      "a": 1,
      "e": "2918 sayılı Kanun’a göre görülen davalar, diğer kanunlara göre görülen davalarla birleştirilemez.",
      "l": 3
+    },
+    {
+     "q": "Gece saatlerinde bir kavşağa yaklaşan Sürücü Melike, trafik ışığının yeşil yandığını, ancak kavşak girişine sonradan konulmuş geçici bir “Dur” levhası bulunduğunu görmüştür. Kavşakta görevli yoktur. 2918 sayılı Kanun’daki kurallara uyma sırasına göre Melike neye uymalıdır?",
+     "o": [
+      "Kendi takdirine",
+      "Yer işaretlerine",
+      "Arkadaki sürücünün korna uyarısına",
+      "Trafik ışığına",
+      "Dur levhasına"
+     ],
+     "a": 3,
+     "e": "2918 sayılı Kanun’a göre yol kullananlar sırasıyla trafik zabıtasının işaretlerine, trafik ışıklarına, levha ve yer işaretlerine, ardından diğer kurallara uyar. Görevli bulunmadığından ışık, levhadan önce gelir; ancak sürücü yine de dikkatli ve güvenli davranmak zorundadır.",
+     "l": 2
+    },
+    {
+     "q": "Şehir içinde motosikletle giden Burak ve arkasındaki yolcusu Emir’in koruyucu tertibat bakımından yükümlülüğü hakkında hangisi doğrudur?",
+     "o": [
+      "Yalnızca sürücü kask takmalıdır, yolcu serbesttir.",
+      "Her ikisi de koruma başlığı (kask) kullanmalıdır.",
+      "Kask yalnızca otoyolda zorunludur.",
+      "Şehir içinde kask zorunluluğu yoktur.",
+      "Yalnızca yolcu kask takmalıdır."
+     ],
+     "a": 1,
+     "e": "Karayolları Trafik Kanunu’na göre motosiklet sürücüleri ve yolcuları koruma başlığı kullanmak zorundadır. Bu yükümlülük yol türüne göre değişmez; şehir içi trafikte de geçerlidir.",
+     "l": 1
+    },
+    {
+     "q": "Yol kontrolünde alkollü olduğu tespit edilen Sürücü Kaan’ın aracında, alkolsüz ve geçerli sürücü belgesi olan eşi de bulunmaktadır. 2918 sayılı Kanun’un genel sistemine göre aracın durumu hakkında hangisi doğrudur?",
+     "o": [
+      "Araç her durumda otoparka çekilir, eşi kullanamaz.",
+      "Eşinin sürmesi yasaktır; araç sahibi gelene kadar beklenir.",
+      "Kaan yarım saat dinlendikten sonra araca devam edebilir.",
+      "Kaan men edilir; araç uygun sürücüye verilebilir.",
+      "Kaan yolculuğa devam edebilir, yalnızca para cezası verilir."
+     ],
+     "a": 3,
+     "e": "Alkollü olduğu tespit edilen sürücü araç kullanmaktan men edilir. Aracı kullanabilecek uygun bir sürücü bulunuyorsa araç ona teslim edilebilir; bulunmazsa araç trafikten men edilir. Para cezası ve belge geri alma ayrıca uygulanır.",
+     "l": 3
+    },
+    {
+     "q": "Otomobilinin sahibi Mehmet, sürücü belgesi bulunmayan 17 yaşındaki oğlu Arda’nın aracı kullanmasına izin vermiş ve Arda denetimde yakalanmıştır. 2918 sayılı Kanun’a göre bu olay hakkında hangisi doğrudur?",
+     "o": [
+      "Arda reşit olmadığı için hiçbir işlem yapılmaz.",
+      "Aracı kullanma izni yazılıysa kimse sorumlu olmaz.",
+      "Yalnızca Arda’ya ceza verilir, Mehmet sorumlu değildir.",
+      "Yalnızca Mehmet’e ceza verilir, Arda sorumlu değildir.",
+      "Hem Arda hem Mehmet yaptırımla karşılaşır."
+     ],
+     "a": 4,
+     "e": "Kanun, motorlu aracı sürücü belgesi olmadan sürmeyi ve sürdürmeyi yasaklar. Belgesiz süren kişiye olduğu gibi aracın belgesiz kişi tarafından sürülmesine izin veren işletene de idari para cezası uygulanır.",
+     "l": 3
+    },
+    {
+     "q": "Trafik sigortası (zorunlu mali sorumluluk sigortası) süresi dolmuş bir otomobil denetimde tespit edilmiştir. 2918 sayılı Kanun’a göre bu araç hakkında yapılacak temel işlem hangisidir?",
+     "o": [
+      "Araç trafikten men edilir.",
+      "Araç doğrudan Devlet adına müsadere edilir.",
+      "Sürücünün belgesi süresiz iptal edilir.",
+      "Yalnızca sürücü sözlü olarak uyarılır.",
+      "Hiçbir işlem yapılmaz, sigorta isteğe bağlıdır."
+     ],
+     "a": 0,
+     "e": "Zorunlu mali sorumluluk sigortası yaptırılmamış veya süresi dolmuş araçlar trafikten men edilir. Bu sigorta, kazalarda üçüncü kişilerin zararlarının güvence altına alınması için zorunlu tutulmuştur.",
+     "l": 1
+    },
+    {
+     "q": "Periyodik muayene süresi geçmiş bir kamyonet yol kontrolünde durdurulmuştur. 2918 sayılı Kanun’a göre bu araçla ilgili hangisi doğrudur?",
+     "o": [
+      "Araç yalnızca şehir içinde kullanılabilir.",
+      "Araç muayeneye götürülmeden sahibine iade edilemez ve imha edilir.",
+      "Muayene süresi geçse de araç kullanılmaya devam edebilir.",
+      "Muayenesi yapılmamış araç trafikten men edilir.",
+      "Yalnızca aracın sahibine sözlü uyarı yapılır."
+     ],
+     "a": 3,
+     "e": "Muayene, aracın teknik bakımdan trafiğe uygunluğunu tespit eder. Muayene süresi geçmiş araçlar, muayeneleri yaptırılıncaya kadar trafikten men edilir; bu bir imha veya müsadere tedbiri değildir.",
+     "l": 2
+    },
+    {
+     "q": "Yaya geçidine yaklaşan Sürücü Hande, geçitte karşıya geçmeye başlamış bir yaşlı yayayı görmüştür. Geçitte ışık bulunmamaktadır. 2918 sayılı Kanun’a göre Hande ne yapmalıdır?",
+     "o": [
+      "Yayaya ilk geçiş hakkını vermelidir.",
+      "Yaya geçidinde öncelik her zaman araçtadır.",
+      "Korna çalarak yayayı uyarıp geçmelidir.",
+      "Yayanın arkasından hızla geçmelidir.",
+      "Yalnızca okul geçitlerinde yayaya yol verilmelidir."
+     ],
+     "a": 0,
+     "e": "Sürücüler, ışık bulunmayan yaya geçitlerinde yayalara ilk geçiş hakkını vermek zorundadır. Okul geçitlerinde de benzer öncelik vardır; ancak kural okul geçitleriyle sınırlı değildir.",
+     "l": 1
+    },
+    {
+     "q": "İki şeritli bir yolda öndeki yavaş aracı geçmek isteyen Sürücü Taylan, sağ şeritteki boşluğu kullanarak aracı sağdan geçmeyi düşünmektedir. 2918 sayılı Kanun’daki genel kurala göre hangisi doğrudur?",
+     "o": [
+      "Geçme kural olarak soldan yapılır.",
+      "Geçme yalnızca emniyet şeridinden yapılabilir.",
+      "Geçmenin hangi taraftan yapılacağı sürücünün tercihine bırakılmıştır.",
+      "Geçme her zaman sağdan yapılmalıdır.",
+      "Karayolunda araç geçmek tamamen yasaktır."
+     ],
+     "a": 0,
+     "e": "Kanun’a göre geçme kural olarak soldan yapılır; sağdan geçme yalnızca Kanun’da sayılan özel hâllerde (örneğin sola dönmek üzere olan araç) mümkündür. Emniyet şeridi geçme için kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Trafik denetimi sırasında görevli polisin istemesi üzerine Sürücü Cem’in göstermesi gereken belgeler arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Araç tescil belgesi",
+      "Sürücü belgesi",
+      "Diploma",
+      "Zorunlu trafik sigortası poliçesi",
+      "Kimlik bilgisi"
+     ],
+     "a": 2,
+     "e": "Trafik denetiminde sürücü; sürücü belgesini, aracın tescil belgesini ve zorunlu mali sorumluluk sigortasını yetkililere göstermekle yükümlüdür. Öğrenim diploması sürücü belgesinin alınmasında aranan bir şarttır, denetimde gösterilecek belge değildir.",
+     "l": 1
+    },
+    {
+     "q": "Tescili yapılmamış ve plakası bulunmayan yeni bir otomobil trafikte seyrederken tespit edilmiştir. 2918 sayılı Kanun’a göre hangisi doğrudur?",
+     "o": [
+      "Yeni araçlar bir yıl boyunca tescilsiz kullanılabilir.",
+      "Tescil yalnızca ticari araçlar için zorunludur.",
+      "Tescilsiz araç kullanmak yalnızca sözlü uyarı gerektirir.",
+      "Araç trafikten men edilir.",
+      "Tescilsiz araç yalnızca gece kullanılabilir."
+     ],
+     "a": 3,
+     "e": "Motorlu araçların trafiğe çıkabilmesi için tescil edilmesi ve plaka takılması zorunludur. Tescilsiz araçlar trafikten men edilir; bu kural yeni ve hususi araçlar için de geçerlidir.",
+     "l": 1
+    },
+    {
+     "q": "Sürücü belgesi olmayan Selim, bir arkadaşının aracını kullanırken trafik ekibi tarafından durdurulmuştur. Araçta belgesi olan başka kimse yoktur. 2918 sayılı Kanun’un genel uygulamasına göre araç hakkında hangisi doğrudur?",
+     "o": [
+      "Belgesizlik araca bir sonuç doğurmaz, yalnızca Selim uyarılır.",
+      "Araç yalnızca Selim’in evine kadar kullanılabilir.",
+      "Selim yoluna devam edebilir, ceza sonradan tebliğ edilir.",
+      "Araç Devlet adına satılarak bedeli hazineye aktarılır.",
+      "Uygun sürücü gelene kadar trafikten men edilir."
+     ],
+     "a": 4,
+     "e": "Sürücü belgesi olmayan kişinin araç kullanmasına izin verilmez; araç, onu kullanabilecek uygun bir sürücü gelinceye kadar trafikten men edilir. Para cezaları ayrıca uygulanır; müsadere ise söz konusu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Ambulans sürücüsü Ferdi, siren ve ışıklı işaret açık hâlde kırmızı ışıkta kavşağa girmiş ve hiçbir yavaşlama yapmadan geçerek bir araca çarpmıştır. 2918 sayılı Kanun’daki geçiş üstünlüğü kuralları bakımından hangisi doğrudur?",
+     "o": [
+      "Geçiş üstünlüğü yalnızca gündüz kullanılabilir.",
+      "Geçiş üstünlüğü olan araç hiçbir kazada sorumlu tutulamaz.",
+      "Geçiş üstünlüğü, genel güvenliği gözetme yükümlülüğünü ortadan kaldırmaz.",
+      "Ambulans sürücüsü kırmızı ışıkta geçtiği için her durumda tek başına kusurludur.",
+      "Kavşaktaki diğer sürücülerin ambulansa yol verme yükümlülüğü yoktur."
+     ],
+     "a": 2,
+     "e": "Geçiş üstünlüğüne sahip araç sürücüleri bu hakkı duyulur ve görünür işaret vererek kullanır ve diğer sürücüler onlara yol vermek zorundadır. Ancak bu hak sınırsız değildir; geçiş üstünlüğü kullanan sürücü de can ve mal güvenliğini tehlikeye düşürmeyecek şekilde dikkatli davranmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Kırsal bir yolda iki aracın çarpıştığı yaralanmalı bir kazaya karışan Sürücü Oğuz’un yükümlülükleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Kaza yerinde durmak",
+      "Yaralıları en uzak hastaneye götürmek",
+      "Kimlik ve belgelerini ilgililere göstermek",
+      "Trafik güvenliği için gerekli tedbirleri almak",
+      "Kazayı yetkililere bildirmek"
+     ],
+     "a": 1,
+     "e": "Kazaya karışanlar durmak, gerekli güvenlik tedbirlerini almak, kaza yerini değiştirmemek, kimlik ve belgelerini göstermek, kazayı bildirmek ve izinsiz ayrılmamakla yükümlüdür. Yaralıların taşınması sağlık ekiplerine bırakılmalıdır; en uzak hastaneye götürmek gibi bir yükümlülük yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Akşam saatlerinde kırmızı ışıkta durmadan kavşaktan geçen bisikletli Kerem, trafik polisi tarafından durdurulmuştur. Kerem, bisiklette motor olmadığı için trafik kurallarına tabi olmadığını söylemektedir. Bu savunma hakkında hangisi doğrudur?",
+     "o": [
+      "Kırmızı ışık yalnızca motorlu taşıtları bağlar.",
+      "Bisikletliler yalnızca gündüz kurallara tabidir.",
+      "Motorsuz taşıtlar trafik kurallarının dışındadır.",
+      "Bisikletliler yalnızca yaya kurallarına uyar.",
+      "Bisikletliler de kurallara uymak zorundadır."
+     ],
+     "a": 4,
+     "e": "Karayolu Trafik Kanunu’nda sürücü, karayolunda motorlu veya motorsuz bir taşıtı sevk ve idare eden kişidir. Bisiklet motorsuz bir taşıttır; sürücüsü trafik ışıklarına ve diğer kurallara uymakla yükümlüdür.",
+     "l": 1
+    },
+    {
+     "q": "Işıklı yaya geçidinde yayalara kırmızı yanarken karşıya geçen Ayla, trafik polisi tarafından uyarılmıştır. 2918 sayılı Kanun bakımından hangisi doğrudur?",
+     "o": [
+      "Yayalar da trafik kurallarına uymakla yükümlüdür.",
+      "Yayalar trafik kurallarının kapsamı dışındadır.",
+      "Yayalar için ışıklar yalnızca tavsiye niteliğindedir.",
+      "Yalnızca on sekiz yaşından küçük yayalar kurallara tabidir.",
+      "Yayalar yalnızca otoyolda kurallara tabidir."
+     ],
+     "a": 0,
+     "e": "2918 sayılı Kanun karayolunu kullanan herkesi kapsar; yayalar da trafik ışıklarına ve kendileri için konulan kurallara uymakla yükümlüdür ve kurala aykırı davranan yayalar hakkında da yaptırım uygulanabilir.",
+     "l": 1
+    },
+    {
+     "q": "2918 sayılı Kanun’daki tanıma göre “karayolu” aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca belediye sınırları içindeki asfalt yollar",
+      "Kamunun trafik için yararlandığı açık alanlar",
+      "Özel mülkiyetteki site içi kapalı otoparklar",
+      "Yalnızca ticari araçların kullandığı yollar",
+      "Yalnızca Karayolları Genel Müdürlüğünün yaptığı otoyollar"
+     ],
+     "a": 1,
+     "e": "Karayolu, trafik için kamunun yararlanmasına açık olan arazi şeridi, köprüler ve alanlardır. Yolun kimin tarafından yapıldığı veya yalnızca belirli araçlarca kullanılması belirleyici değildir; belirleyici olan kamunun kullanımına açıklıktır.",
+     "l": 2
+    },
+    {
+     "q": "2918 sayılı Kanun’a göre “sürücü” kavramı aşağıdakilerden hangisini kapsar?",
+     "o": [
+      "Yalnızca ticari araç kullanan kişi",
+      "Taşıtı veya hayvanı sevk ve idare eden kişi",
+      "Yalnızca sürücü belgesi sahibi olan kişi",
+      "Araçta oturan herkes",
+      "Yalnızca aracın sahibi olan kişi"
+     ],
+     "a": 1,
+     "e": "Kanun’a göre sürücü, karayolunda motorlu veya motorsuz bir taşıtı ya da hayvanları sevk ve idare eden kişidir. Belgesi olmayan kişi de araç kullanıyorsa sürücü sayılır ve yaptırımlarla karşılaşır; aracın sahibi ise işleten kavramıyla ifade edilir.",
+     "l": 2
+    },
+    {
+     "q": "Uzun süreli kiralama sözleşmesiyle bir aracı kullanan şirket, 2918 sayılı Kanun’daki hangi sıfata sahip olabilir?",
+     "o": [
+      "İşleten",
+      "Kaza tespit görevlisi",
+      "Sürücü adayı",
+      "Trafik zabıtası",
+      "Yaya"
+     ],
+     "a": 0,
+     "e": "İşleten, araç sahibi veya aracı uzun süreli kiralama gibi yollarla kendi hesabına kullanan kişidir. İşletenin sorumlulukları sürücüden ayrıdır; örneğin aracın belgesiz kişilerce kullanılmasına izin veren işleten de yaptırımla karşılaşır.",
+     "l": 3
+    },
+    {
+     "q": "Bir yolun “yerleşim yeri” içinde kalıp kalmadığı 2918 sayılı Kanun’a göre neye göre belirlenir?",
+     "o": [
+      "Giriş ve çıkış levhalarına göre",
+      "Yolun kenarında ev bulunup bulunmamasına göre",
+      "Yolun asfalt olup olmamasına göre",
+      "Sürücünün kişisel kanaatine göre",
+      "Yolun genişliğinin on metreyi aşmasına göre"
+     ],
+     "a": 0,
+     "e": "Yerleşim yeri, giriş ve çıkış levhaları arasında kalan yerdir. Hız sınırları ve bazı yaptırımlar yerleşim yeri içi ve dışına göre değiştiğinden bu ayrım levhalarla nesnel olarak yapılır.",
+     "l": 3
+    },
+    {
+     "q": "Ana caddede trafiği tamamen tıkayacak şekilde park edilmiş ve sürücüsü bulunamayan bir araç için trafik ekibinin başvurabileceği tedbir hangisidir?",
+     "o": [
+      "Aracın Devlet adına satılması",
+      "Aracın camlarının kırılarak içine girilmesi",
+      "Aracın lastiklerinin indirilmesi",
+      "Aracın çekici ile kaldırılması",
+      "Aracın hiçbir işlem yapılmadan yerinde bırakılması"
+     ],
+     "a": 3,
+     "e": "Trafiği engelleyen veya tehlikeye düşüren biçimde park edilmiş araçlar çekici ile kaldırılabilir; masraflar işletene aittir ve sürücüsü tespit edilemeyen araç için plakaya göre işlem yapılır. Araca zarar verecek uygulamalar ölçülülük ilkesine aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Trafik idari para cezasına itiraz etmek isteyen Sürücü Nesrin’in başvurması gereken merci hangisidir?",
+     "o": [
+      "Trafik tescil bürosu",
+      "Anayasa Mahkemesi",
+      "Asliye hukuk mahkemesi",
+      "Sulh ceza hâkimliği",
+      "Danıştay"
+     ],
+     "a": 3,
+     "e": "Trafik idari para cezaları Kabahatler Kanunu çerçevesinde verilir ve bunlara karşı itiraz sulh ceza hâkimliğine yapılır. İdari para cezası bir idari yaptırım olsa da itiraz yolu Kanun gereği adli yargıdaki sulh ceza hâkimliğidir.",
+     "l": 2
+    },
+    {
+     "q": "Şehirlerarası yolda geçmenin yasak olduğunu gösteren işarete rağmen öndeki aracı geçen Sürücü Doğan, karşı yönden gelen bir araçla çarpışmıştır. 2918 sayılı Kanun’a göre Doğan’ın kusur durumu nedir?",
+     "o": [
+      "Geçme yasağına uymadığı için asli kusurludur.",
+      "Kusur durumu yalnızca araçların hızına göre belirlenir.",
+      "İki sürücü de kusursuzdur, kaza zorunlu sebeptir.",
+      "Karşı yönden gelen sürücü her durumda asli kusurludur.",
+      "Doğan yalnızca tali kusurludur."
+     ],
+     "a": 0,
+     "e": "2918 sayılı Kanun, geçme yasağı olan yerden geçmeyi sürücünün asli kusurlu sayıldığı hâller arasında sayar. Bu nedenle geçme yasağını ihlal ederek kazaya karışan Doğan asli kusurludur.",
+     "l": 2
+    },
+    {
+     "q": "Sürücü Yasin, motorlu aracını trafiğe kapalı bir yaya bölgesine sokmuş ve görevli belediye zabıtası tarafından uyarılmıştır. Trafik işaret levhaları ve yer işaretleri hakkında 2918 sayılı Kanun’daki genel ilke nedir?",
+     "o": [
+      "Yer işaretleri yalnızca ağır vasıtaları bağlar.",
+      "Levha ve yer işaretlerine uyulmalıdır.",
+      "Levhalar yalnızca bilgi amaçlıdır, uyma zorunluluğu yoktur.",
+      "Levhalar ancak trafik polisi yanındayken geçerlidir.",
+      "Levhalara yalnızca gündüz saatlerinde uyulur."
+     ],
+     "a": 1,
+     "e": "Kanun’a göre karayolunu kullananlar trafik zabıtasının işaretlerinden sonra trafik ışıklarına, levha ve yer işaretlerine uymak zorundadır. Levhalar bağlayıcıdır; geçerlilikleri görevli bulunmasına bağlı değildir.",
+     "l": 1
+    },
+    {
+     "q": "Seyir hâlindeki Sürücü Pelin, aracının sağ şeridi boş olduğu hâlde uzun süre sol şeritte yavaş seyretmektedir. 2918 sayılı Kanun’daki şerit kullanımı ilkesi bakımından doğru davranış hangisidir?",
+     "o": [
+      "Sol şeritte istediği hızda süresiz kalmak",
+      "Yolun ortasındaki çizginin üzerinde seyretmek",
+      "Şeritleri sık sık değiştirerek ilerlemek",
+      "Emniyet şeridinde seyretmek",
+      "Sağ şeridi izlemek, solu geçmede kullanmak"
+     ],
+     "a": 4,
+     "e": "Sürücüler kural olarak yolun sağından ve sağ şeridi izleyerek seyreder; sol şerit esas olarak geçme ve sola dönüş için kullanılır. Gereksiz şerit değiştirmek ve emniyet şeridini kullanmak da trafik güvenliğini tehlikeye düşürür.",
+     "l": 2
+    },
+    {
+     "q": "Bir yıl içinde ceza puanı 100’ü ilk kez geçen ve belgesi geri alınan Sürücü Nihat’ın, belgesini geri alabilmesi için ayrıca hangi şartı yerine getirmesi gerekir?",
+     "o": [
+      "Ehliyet kursuna baştan kaydolup tüm sınıfları almak",
+      "Trafik eğitimine katılmak",
+      "Yeniden askerlik yapmak",
+      "Yeni bir araç satın almak",
+      "Yabancı dil sınavına girmek"
+     ],
+     "a": 1,
+     "e": "Bir yıl içinde 100 ceza puanını ilk kez dolduran sürücünün belgesi geri alınır ve sürücü trafik eğitimine tabi tutulur; eğitimi tamamlamadan belge iade edilmez. Aynı yıl ikinci kez doldurulursa psiko-teknik değerlendirme de istenir.",
+     "l": 3
+    },
+    {
+     "q": "Bir kaza yerinin fotoğraflarını çekmek için aracını yolun ortasında durdurup inen Sürücü Kerim, diğer araçların geçişini engellemiştir. Trafik güvenliği bakımından bu davranış hakkında hangisi doğrudur?",
+     "o": [
+      "Kazaya karışmadığı için hiçbir kural ihlali yoktur.",
+      "Yolun ortasında durmak kazalarda zorunludur.",
+      "Trafiği tehlikeye düşürmüştür.",
+      "Kerim trafik zabıtası yetkisini kullanmıştır.",
+      "Kaza fotoğrafı çekmek her sürücünün yükümlülüğüdür."
+     ],
+     "a": 2,
+     "e": "Kazaya karışmayan sürücülerin olay yerinde gereksiz yere durması trafik akışını engeller ve yeni kazalara yol açabilir. Kazalarda yükümlülük, kazaya karışanların güvenlik tedbirlerini alması ve yetkililere bildirimde bulunulmasıdır; seyirci olarak yolu kapatmak kurallara aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sürücü Bora, yol kontrolünde durdurulduğunda trafik polisi Bora’nın aracından uzaklaşmasını ve belgelerini göstermesini istemiştir. Bora ise “Önce avukatımı arayacağım” diyerek belgeleri göstermeyi reddetmiştir. Bu tutum hakkında hangisi doğrudur?",
+     "o": [
+      "Polis belgeleri ancak hâkim kararıyla isteyebilir.",
+      "Avukat gelmeden belge göstermek zorunda değildir.",
+      "Belgelerini göstermekle yükümlüdür.",
+      "Belge göstermek yalnızca kaza durumunda zorunludur.",
+      "Belge göstermemek hiçbir yaptırım gerektirmez."
+     ],
+     "a": 2,
+     "e": "Trafik denetiminde sürücüler, sürücü belgesi ve araç belgelerini yetkili görevlilere göstermekle yükümlüdür. Avukattan hukuki destek istemek hakkı vardır; ancak bu hak, denetimde belge ibraz yükümlülüğünü ertelemez.",
+     "l": 3
+    },
+    {
+     "q": "Şehirlerarası yolculukta arka koltukta oturan Selma, kısa mesafe olduğu gerekçesiyle emniyet kemerini takmamıştır. Trafik mevzuatına göre hangisi doğrudur?",
+     "o": [
+      "Kemer yalnızca sürücü için zorunludur.",
+      "Kemer yalnızca otoyolda zorunludur.",
+      "Arka koltuk yolcuları kemer takmak zorunda değildir.",
+      "Kısa mesafeli yolculuklarda kemer zorunluluğu yoktur.",
+      "Arka koltukta da kemer zorunludur."
+     ],
+     "a": 4,
+     "e": "Emniyet kemeri bulunan araçlarda sürücü ile ön ve arka koltuklardaki yolcuların kemer takması zorunludur. Yolculuğun kısa olması bu yükümlülüğü ortadan kaldırmaz; kurala uymayan yolcuya da yaptırım uygulanır.",
+     "l": 1
+    },
+    {
+     "q": "Aksine işaret bulunmayan otoyollarda otomobiller için genel azami hız sınırı uygulanırken, Sürücü Volkan’ın seyrettiği otoyol kesiminde daha düşük bir hız sınırını gösteren levha bulunmaktadır. Volkan hangi sınıra uymalıdır?",
+     "o": [
+      "Önündeki aracın hızına",
+      "Otoyoldaki genel azami hız sınırına",
+      "Kendi aracının teknik azami hızına",
+      "Levha yalnız ağır vasıtaları bağladığı için genel sınıra",
+      "Levhada gösterilen hız sınırına"
+     ],
+     "a": 4,
+     "e": "Genel hız sınırları “aksine bir işaret yoksa” uygulanır. Yolun belirli bir kesiminde levhayla daha düşük bir sınır konulmuşsa sürücü bu levhaya uymak zorundadır; levhalar tüm araçları bağlar.",
+     "l": 2
+    },
+    {
+     "q": "B sınıfı sürücü belgesi sahibi Erhan, işyerine ait ağır bir kamyonu kullanırken denetimde durdurulmuştur. Trafik mevzuatındaki genel ilke bakımından hangisi doğrudur?",
+     "o": [
+      "B belgesi yalnızca gündüz kamyon kullanma yetkisi verir.",
+      "Belge sınıfına uygun olmayan aracı kullanamaz.",
+      "Kamyon kullanmak için belge sınıfına bakılmaz, yalnızca yaşa bakılır.",
+      "İşveren izin verdiği için kamyonu kullanabilir.",
+      "Herhangi bir sürücü belgesi her türlü aracı kullanma yetkisi verir."
+     ],
+     "a": 1,
+     "e": "Sürücü belgeleri sınıflara ayrılır ve her sınıf belirli araç türlerini kullanma yetkisi verir. B sınıfı belge otomobil ve kamyonet içindir; ağır kamyon için C grubu belge gerekir. Sınıfına uygun olmayan araç kullanmak kurallara aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Gece ıssız bir yolda devrilmiş bir araç ve içinde yaralı bir sürücü gören, kazaya karışmamış Sürücü Leyla için en doğru davranış hangisidir?",
+     "o": [
+      "Kazaya karışmadığı için hiçbir şey yapmadan yoluna devam etmek",
+      "Olay yerinin fotoğrafını çekip sosyal medyada paylaşmak",
+      "Yardım etmek veya derhâl yetkililere bildirmek",
+      "Yaralıyı kendi aracına alıp tıbbi bilgi olmadan zorla taşımak",
+      "Araçtaki eşyaları güvenceye almak için yanına almak"
+     ],
+     "a": 2,
+     "e": "Kendini idare edemeyecek durumdaki yaralıya hâlin elverdiği ölçüde yardım etmeyen veya durumu derhâl yetkili makamlara bildirmeyen kişi Türk Ceza Kanunu’na göre sorumlu olur. Yaralının bilinçsizce taşınması ek zarar verebileceğinden 112’ye bildirim ve güvenli ilk yardım esastır.",
+     "l": 3
+    },
+    {
+     "q": "Yalnız maddi hasarla sonuçlanan bir kazada sürücüler Hakan ve Seda, kazanın nasıl olduğu konusunda anlaşamamış ve tutanak imzalamamıştır. Bu durumda izlenecek yol hangisidir?",
+     "o": [
+      "Taraflar anlaşamasa da kaza yerinden derhâl ayrılmak zorundadır.",
+      "Taraflar anlaşamazsa kaza hiç kayda geçmez.",
+      "Zabıtaya bildirilir, tutanak düzenlenir.",
+      "Taraflardan kıdemli olan sürücü tek başına tutanak düzenler.",
+      "Kazayı yalnızca sigorta şirketlerinin acenteleri inceler."
+     ],
+     "a": 2,
+     "e": "Yalnız maddi hasarlı kazalarda taraflar yazılı olarak anlaşırlarsa olay yerinden ayrılabilir. Anlaşma sağlanamazsa durum trafik zabıtasına bildirilir ve kaza tespit tutanağı yetkili görevlilerce düzenlenir.",
+     "l": 3
     }
    ]
   },
@@ -2041,6 +2457,422 @@
      "a": 3,
      "e": "Bakanlık düzenleme ve kural koyma ile ceza uygulama (m. 27) dışındaki bazı görevlerini kamu kurumlarına, TOBB ve TESK’e en az bir, en fazla beş yıl için devredebilir; ceza uygulama yetkisi devredilemez.",
      "l": 2
+    },
+    {
+     "q": "Bir turizm firması, yaz boyunca her hafta aynı kalkış noktasından aynı tatil köyüne, önceden gruplandırılmış yolcuları birden fazla gidiş-dönüş seferiyle taşımaktadır. 4925 sayılı Kanun’daki tanımlara göre bu sefer türü hangisidir?",
+     "o": [
+      "Mekik sefer",
+      "Kargo taşıması",
+      "Kabotaj",
+      "Düzenli sefer",
+      "Transit taşıma"
+     ],
+     "a": 0,
+     "e": "Mekik sefer, birden fazla gidiş-dönüş seferinde aynı kalkış yerinden aynı varış yerine önceden gruplandırılmış yolcuların taşınmasıdır. Düzenli sefer ise önceden açıklanmış zaman ve ücret tarifesiyle herkese açık şekilde yapılan taşımadır.",
+     "l": 3
+    },
+    {
+     "q": "Bir hayvancılık işletmesi, sattığı büyükbaş hayvanları ücret karşılığında bir nakliye firmasının kamyonuyla başka bir ile göndermektedir. 4925 sayılı Kanun’a göre taşınan hayvanlar hangi kavrama girer?",
+     "o": [
+      "Mürettebat",
+      "Eşya (yük)",
+      "Kargo",
+      "Taşıt",
+      "Yolcu"
+     ],
+     "a": 1,
+     "e": "4925 sayılı Kanun’a göre eşya, insandan başka taşınabilen canlı veya cansız her türlü nesnedir. Bu nedenle hayvanlar eşya (yük) taşımacılığı kapsamında değerlendirilir; yolcu kavramı yalnızca insanlar için kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre karayolu taşımalarının gerçekleştirilmesinde esas alınan genel ilke hangisidir?",
+     "o": [
+      "Yalnızca en ucuz taşımacının seçilmesi zorunluluğu",
+      "Taşımacıların kendi aralarında fiyat birliği yapması",
+      "Serbest rekabet içinde güvenli taşıma",
+      "Tek bir devlet firmasının tekel hakkı",
+      "Taşımacılığın yalnız belediyelere ait olması"
+     ],
+     "a": 2,
+     "e": "Kanun’a göre taşımalar; ekonomik, seri, elverişli, güvenli, çevreye kötü etkisi en az ve kamu yararını gözetecek şekilde serbest rekabet ortamında gerçekleştirilir. Fiyat birliği gibi rekabeti bozan uygulamalar bu ilkeye aykırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Yetki belgesi başvurusunda taşımacının belirli suçlardan mahkûm olmaması ve güvenilir bir ticari geçmişe sahip olması hangi şartla ilgilidir?",
+     "o": [
+      "Mali yeterlilik",
+      "Mesleki saygınlık",
+      "Terminal sahipliği",
+      "Taşıt kartı",
+      "Mesleki yeterlilik"
+     ],
+     "a": 1,
+     "e": "Yetki belgesi için işletmecide mesleki saygınlık, mali yeterlilik ve mesleki yeterlilik aranır. Mesleki saygınlık kişinin güvenilirliği ve sabıka durumuyla, mali yeterlilik ekonomik gücüyle, mesleki yeterlilik ise bilgi ve deneyimle ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Yetki belgesi başvurusunda işletmenin faaliyetini sürdürebilecek ekonomik güce sahip olup olmadığının değerlendirildiği şart hangisidir?",
+     "o": [
+      "Sürücü mesleki yeterlilik belgesi",
+      "Taşıt belgesi",
+      "Mali yeterlilik",
+      "Ücret tarifesi",
+      "Mesleki saygınlık"
+     ],
+     "a": 2,
+     "e": "Mali yeterlilik, taşıma işletmesinin faaliyetini sağlıklı biçimde sürdürebilecek ekonomik güce sahip olmasıdır. Mesleki saygınlık güvenilirlikle, sürücü mesleki yeterlilik belgesi ise şoförlerin niteliğiyle ilgilidir.",
+     "l": 2
+    },
+    {
+     "q": "Şehirlerarası bir otobüste muavin, yolculardan seyir sırasında koltuklarında oturmalarını ve emniyet kemerlerini takmalarını istemiştir. Yolcu Ferit ise uyarıya uymayı reddetmektedir. 4925 sayılı Kanun’a göre hangisi doğrudur?",
+     "o": [
+      "Güvenlik tedbirleri yalnızca şoförü bağlar.",
+      "Muavinin uyarısı yalnızca gece seferlerinde geçerlidir.",
+      "Bileti olan yolcu taşımacının hiçbir uyarısına uymak zorunda değildir.",
+      "Yolcu ancak trafik polisi otobüse binerse uyarıya uymak zorundadır.",
+      "Yolcular taşımacının güvenlik tedbirlerine uymak zorundadır."
+     ],
+     "a": 4,
+     "e": "Taşımacı yolcu ve eşyanın güvenlik içinde taşınmasından sorumludur; yolcular da taşımacının aldığı güvenlik tedbirlerine uymak zorundadır. Bilet sahibi olmak bu yükümlülüğü ortadan kaldırmaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir otobüs firmasının yöneticisi, taşıt kartı henüz düzenlenmemiş yeni bir otobüsü yoğunluk nedeniyle sefere çıkarmak istemektedir. 4925 sayılı Kanun’a göre bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Yoğun dönemlerde taşıt kartı aranmaz.",
+      "Taşıt kartı yalnızca yük taşıtları için gereklidir.",
+      "Taşıt kartı sonradan alınmak şartıyla bir yıl beklenebilir.",
+      "Taşıt kartı yerine aracın satış faturası yeterlidir.",
+      "Taşıt kartı olmayan taşıtı trafiğe çıkaramaz."
+     ],
+     "a": 4,
+     "e": "Taşımacı; teknik şartlara uymayan, taşıt kartı veya zorunlu sigortası bulunmayan taşıtları trafiğe çıkarmamakla yükümlüdür. Taşıt kartı, aracın yetki belgesi kapsamında olduğunu gösteren ve taşıtta bulunması gereken belgedir.",
+     "l": 2
+    },
+    {
+     "q": "Bir nakliye şirketinin kamyonlarından birinin zorunlu mali sorumluluk sigortasının süresi dolmuştur. Şirket yöneticisi aracı yine de yük taşımak için yola çıkarmıştır. 4925 sayılı Kanun’daki taşımacı yükümlülükleri bakımından hangisi doğrudur?",
+     "o": [
+      "Sigorta dönem sonunda toplu olarak yaptırılabilir.",
+      "Kamyon kısa mesafede kullanılıyorsa sigorta aranmaz.",
+      "Sigortanın bitmesi yalnızca şoförün sorumluluğundadır.",
+      "Sigortasız taşıtı trafiğe çıkarmamalıdır.",
+      "Sigorta yalnızca yolcu taşıtları için zorunludur."
+     ],
+     "a": 3,
+     "e": "Taşımacı, zorunlu sigortası olmayan taşıtları trafiğe çıkarmamakla yükümlüdür. Bu yükümlülük yük ve yolcu taşımacılığının tamamında geçerlidir ve şoföre devredilemez.",
+     "l": 1
+    },
+    {
+     "q": "Bir otobüs firması, on iki saat süren şehirlerarası seferini maliyeti düşürmek için tek şoförle yaptırmaktadır. 4925 sayılı Kanun’a göre bu uygulama hakkında hangisi doğrudur?",
+     "o": [
+      "Taşımacı güzergâh uzunluğuna göre yeterli şoför bulundurmalıdır.",
+      "Şoför sayısını yalnızca yolcular belirleyebilir.",
+      "Gece seferlerinde şoför bulunmasına gerek yoktur.",
+      "Uzun seferlerde şoför bulundurma zorunluluğu yoktur, muavin yeterlidir.",
+      "Şoför sayısı tamamen firmanın ticari tercihine bırakılmıştır."
+     ],
+     "a": 0,
+     "e": "Taşımacı uygun taşıt, nitelikli şoför ve personel göndermek ve güzergâh uzunluğuna göre yeterli şoför bulundurmak zorundadır. Bu yükümlülük, şoför yorgunluğundan doğan kazaların önlenmesine yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "Bir lojistik firmasının, sürücü belgesi mahkeme kararıyla geri alınmış bir şoförü bilgisi olmadan kamyonda çalıştırdığı anlaşılmıştır. 4925 sayılı Kanun’daki taşımacı yükümlülükleri bakımından hangisi doğrudur?",
+     "o": [
+      "Şoförün belgesini araştırmak yalnızca trafik polisinin görevidir.",
+      "Taşımacı şoförlerinin sürücü belgelerini araştırmakla yükümlüdür.",
+      "Taşımacının şoför seçiminde hiçbir yükümlülüğü yoktur.",
+      "Belge kontrolü yalnızca ilk işe girişte bir kez yapılır, sonra aranmaz.",
+      "Taşımacı yalnızca şoförün kimlik kartını kontrol eder."
+     ],
+     "a": 1,
+     "e": "Taşımacı nitelikli şoför çalıştırmak ve şoförlerinin sürücü belgelerini araştırmakla yükümlüdür. Ayrıca yılda en az iki kez şoförlerinin ceza puanını öğrenmek zorundadır; bu yükümlülük yalnızca işe alımla sınırlı değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir otobüs firması, şoförlerinin ceza puanlarını öğrendiğinde bir şoförünün puanının çok yüksek olduğunu görmüştür. 4925 sayılı Kanun’a göre firmanın bu durumda yapması beklenen hangisidir?",
+     "o": [
+      "Şoförün ceza puanını kendi kayıtlarından silmek",
+      "Puanı yüksek şoföre ek prim vermek",
+      "Eğitim ve iç denetim tedbirleri almak",
+      "Hiçbir işlem yapmamak, ceza puanı şoförün kişisel meselesidir",
+      "Şoförün cezalarını gizlemek için başka plakalı araçta çalıştırmak"
+     ],
+     "a": 2,
+     "e": "Taşımacılar yılda en az iki kez şoförlerinin ceza puanı durumunu Emniyet Genel Müdürlüğünden öğrenmek ve puanı yüksek şoförler için eğitim ve iç denetim tedbirleri almak zorundadır. Bu hüküm trafik güvenliği ile ticari taşımacılık arasında köprü kurar.",
+     "l": 3
+    },
+    {
+     "q": "Bir dönem transit geçiş yapan yabancı taşıtların yoğunluğu yurt içi taşımaları aksatmaya başlamıştır. 4925 sayılı Kanun’a göre bu durumda başvurulabilecek araç hangisidir?",
+     "o": [
+      "Yabancı taşıtlara yurt içi iki nokta arası taşıma izni verilmesi",
+      "Kota sistemi uygulanması",
+      "Tüm sınır kapılarının süresiz kapatılması",
+      "Türk taşımacıların uluslararası taşıma yapmasının yasaklanması",
+      "Transit taşımaların tamamen yasaklanması"
+     ],
+     "a": 1,
+     "e": "Transit taşımalarda yurt içi taşımaları aksatmamak için gerektiğinde kota sistemi uygulanabilir. Kabotaj yasağı ise yabancı plakalı taşıtların yurt içinde iki nokta arasında taşıma yapmasını engeller; bu yasak kaldırılarak sorun çözülmez.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye ile karayolu taşıma anlaşması bulunmayan bir ülkenin taşımacısı, Türkiye’ye yük getirmek istemektedir. 4925 sayılı Kanun’a göre bu taşıma hangi şarta bağlıdır?",
+     "o": [
+      "Bakanlık iznine",
+      "Yalnızca sınır kapısındaki gümrük memurunun sözlü onayına",
+      "Yalnızca belediye onayına",
+      "Yalnızca taşıyıcı ülkenin kendi iznine",
+      "Hiçbir izne tabi değildir"
+     ],
+     "a": 0,
+     "e": "Uluslararası taşımalar ikili ve çok taraflı anlaşmalara göre yetkili veya Bakanlıkça izin verilmiş yabancı plakalı taşıtlarca yapılır. Anlaşma olmayan ülkelerin taşıtları Bakanlık iznine tabidir.",
+     "l": 3
+    },
+    {
+     "q": "İstanbul’da kurulu bir Türk nakliye firması, Almanya’ya düzenli olarak tır seferleri yapmaya başlayacaktır. 4925 sayılı Kanun’a göre firmanın alması gereken belge hangisidir?",
+     "o": [
+      "Kargo işletmeciliği belgesi",
+      "Yalnızca belediye işyeri ruhsatı",
+      "Hiçbir belgeye gerek yoktur",
+      "Uluslararası yetki belgesi",
+      "Yalnızca şehir içi taşıma ruhsatı"
+     ],
+     "a": 3,
+     "e": "Uluslararası taşımalar, Bakanlıktan uluslararası taşımacı yetki belgesi almış taşımacılarca veya anlaşmalara göre yetkili yabancı plakalı taşıtlarca yapılır. Yurt içi belgeler veya belediye ruhsatı uluslararası taşıma yetkisi vermez.",
+     "l": 2
+    },
+    {
+     "q": "2918 sayılı Karayolları Trafik Kanunu ile 4925 sayılı Karayolu Taşıma Kanunu arasındaki temel fark en iyi hangisiyle açıklanır?",
+     "o": [
+      "2918 trafik düzenini, 4925 ticari taşımacılığı düzenler.",
+      "2918 yalnızca kolluk araçlarını, 4925 yalnızca özel otomobilleri düzenler.",
+      "4925 yürürlüğe girince 2918 tamamen kaldırılmıştır.",
+      "2918 yalnızca otoyolları, 4925 yalnızca şehir içi yolları düzenler.",
+      "İki kanun da yalnızca yük taşımacılığını düzenler."
+     ],
+     "a": 0,
+     "e": "2918 sayılı Kanun karayolunda trafik düzenini (kim, nasıl, hangi hızla araç kullanır) düzenler; 4925 sayılı Kanun ise ticari yolcu ve eşya taşımacılığını (kim, hangi belgeyle, hangi şartlarla taşır) düzenler. İki kanun birbirini tamamlar.",
+     "l": 1
+    },
+    {
+     "q": "Bir trafik denetiminde, şıklarda tek bir sabit tutar yerine “… TL ile … TL arası” şeklinde bir ceza aralığı görülmektedir. Bu durum hangi kanunun ceza sistemine daha uygundur?",
+     "o": [
+      "211 sayılı İç Hizmet Kanunu",
+      "2918 sayılı Karayolları Trafik Kanunu",
+      "7179 sayılı Askeralma Kanunu",
+      "926 sayılı Personel Kanunu",
+      "4925 sayılı Karayolu Taşıma Kanunu"
+     ],
+     "a": 4,
+     "e": "2918 sayılı Kanun’daki trafik cezaları çoğunlukla sabit tutarlıdır. 4925 sayılı Kanun’daki cezalar ise alt ve üst sınırlı olarak belirlenmiştir ve somut miktar yönetmelikle belirlenir.",
+     "l": 2
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre yetki belgeleri ve taşıt kartları hakkında hangisi doğrudur?",
+     "o": [
+      "Ücret alınmadan belge verilmez.",
+      "Yalnızca yabancı taşımacılardan ücret alınır.",
+      "Ücret yalnızca belge kaybolduğunda alınır.",
+      "Ücret belge verildikten beş yıl sonra ödenir.",
+      "Tamamen ücretsizdir ve süresiz verilir."
+     ],
+     "a": 0,
+     "e": "Yetki belgeleri ve taşıt kartları ücrete tabidir ve ücret alınmadan belge verilmez. Yenileme ve kayıp hâlinde ücretin belirli bir oranı alınır; unvan veya adres değişikliği gibi nedenlerle süresi dolmadan yenilenen belgelerden ise ücret alınmaz.",
+     "l": 1
+    },
+    {
+     "q": "4925 sayılı Kanun’a göre yetki belgesi ve taşıt kartı ücretleri her yıl hangi esasa göre güncellenir?",
+     "o": [
+      "Hiç değişmez, Kanun’daki tutar sabit kalır.",
+      "Akaryakıt fiyatındaki artış kadar artırılır.",
+      "Yeniden değerleme oranında artırılır.",
+      "Her yıl Bakanlıkça keyfî biçimde belirlenir.",
+      "Taşımacıların oylamasıyla belirlenir."
+     ],
+     "a": 2,
+     "e": "Kanun’a göre belge ücretleri her yıl yeniden değerleme oranında artırılır. Bu yöntem, ücretlerin enflasyon karşısında değer kaybetmesini önlerken belirli ve öngörülebilir bir güncelleme sağlar.",
+     "l": 3
+    },
+    {
+     "q": "4925 sayılı Karayolu Taşıma Kanunu hangi yıl kabul edilmiştir?",
+     "o": [
+      "1993",
+      "2003",
+      "1983",
+      "2019",
+      "2013"
+     ],
+     "a": 1,
+     "e": "4925 sayılı Karayolu Taşıma Kanunu 2003 yılında kabul edilmiş ve aynı yıl Resmî Gazete’de yayımlanmıştır. 2918 sayılı Karayolları Trafik Kanunu ise 1983 tarihlidir.",
+     "l": 1
+    },
+    {
+     "q": "Bir fabrika, kendi kapalı ve kamuya açık olmayan iç sahasında üretim bandından depoya yük taşımak için kamyonlar kullanmaktadır. 4925 sayılı Kanun’un kapsamı bakımından hangisi doğrudur?",
+     "o": [
+      "Fabrika içinde de yetki belgesi ve taşıt kartı zorunludur.",
+      "Fabrika sahası şehirlerarası taşıma sayılır.",
+      "Taşıma yalnızca belediye onayıyla yapılabilir.",
+      "Kamuya açık yolda olmadığından kapsam dışıdır.",
+      "Her türlü motorlu taşıtla yapılan taşıma kapsamdadır."
+     ],
+     "a": 3,
+     "e": "4925 sayılı Kanun kamuya açık karayolunda motorlu taşıtlarla yapılan yolcu ve eşya taşımalarını kapsar. Kamuya açık olmayan özel iç sahalarda yapılan taşımalar bu tanımın dışında kalır.",
+     "l": 3
+    },
+    {
+     "q": "Bir belediyenin makam otomobiliyle belediye başkanının resmî ziyarete götürülmesi 4925 sayılı Kanun bakımından nasıl değerlendirilir?",
+     "o": [
+      "Belediye otomobili için taşımacı yetki belgesi alınmalıdır.",
+      "Bu taşıma uluslararası taşıma sayılır.",
+      "Belediye otomobili ticari taksi sayılır.",
+      "Makam otomobilinde yolcu bileti kesilmesi zorunludur.",
+      "Kanun kapsamı dışındadır."
+     ],
+     "a": 4,
+     "e": "Genel ve katma bütçeli daireler, il özel idareleri, belediyeler, üniversiteler ve kamu iktisadi teşebbüslerine ait otomobillerle yapılan taşımalar 4925 sayılı Kanun’a tabi değildir. Bu taşımalar ticari nitelik taşımaz.",
+     "l": 2
+    },
+    {
+     "q": "Bir şirket, çalışanlarını evlerinden fabrikaya taşımak için yetki belgeli bir servis firmasıyla anlaşmıştır. Servis yolcularına ayrı ayrı bilet kesilmemektedir. 4925 sayılı Kanun’a göre bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Servis yolcularının sigortası olmaz.",
+      "Taşıma sözleşmesi bulunması yeterlidir.",
+      "Servis taşımaları hiçbir belgeye tabi değildir.",
+      "Personel taşımaları yalnızca belediye otobüsleriyle yapılabilir.",
+      "Her yolcuya her gün ayrı bilet kesilmesi zorunludur."
+     ],
+     "a": 1,
+     "e": "Kanun’a göre yolcu taşımaları biletsiz veya taşıma sözleşmesiz yapılamaz. Personel servisi gibi taşımalarda yolcu taşıma ilişkisi yazılı taşıma sözleşmesiyle kurulabilir; her yolculuk için ayrı bilet kesilmesi gerekmez.",
+     "l": 3
+    },
+    {
+     "q": "Yol kontrolünde durdurulan ticari bir kamyonda, taşınan yüke ilişkin hiçbir belge bulunmadığı anlaşılmıştır. 4925 sayılı Kanun’a göre eşya taşımalarında aranan belge hangisidir?",
+     "o": [
+      "Yolcu bileti",
+      "Taşıma senedi",
+      "Pasaport",
+      "Askerlik durum belgesi",
+      "İkametgâh belgesi"
+     ],
+     "a": 1,
+     "e": "4925 sayılı Kanun’a göre eşya taşımaları taşıma senetsiz yapılamaz; uygulamada irsaliye gibi belgeler bu amaçla kullanılır. Yolcu bileti yolcu taşımalarında aranır.",
+     "l": 1
+    },
+    {
+     "q": "Bir firma, müşterisi adına eşya taşıtmak için taşıma işleri komisyoncusu olarak sözleşme yapmış; taşıma sırasında eşya hasar görmüştür. 4925 sayılı Kanun’a göre komisyoncunun sorumluluğu hakkında hangisi doğrudur?",
+     "o": [
+      "Komisyoncu aracı olduğu için hiçbir sorumluluk taşımaz.",
+      "Sorumluluk yalnızca trafik sigortasına aittir.",
+      "Sorumluluk yalnızca gönderene aittir.",
+      "Taşımacıyla müteselsilen sorumludur.",
+      "Komisyoncu yalnızca hasarın yarısından sorumludur."
+     ],
+     "a": 3,
+     "e": "Acenteler ve taşıma işleri komisyoncuları bu sıfatla yaptıkları işlemlerden taşımacıyla müştereken ve müteselsilen sorumludur. Bu kural, zarar görenin hakkını daha kolay almasını sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Şehirlerarası bir otobüs yol kontrolünde durdurulmuştur. Jandarma ekibinin 4925 sayılı Kanun kapsamında kontrol edeceği belgeler arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Yolcuların diploma belgeleri",
+      "Taşıt kartı",
+      "Şoförün mesleki yeterlilik belgesi",
+      "Yolcuların biletleri",
+      "Taşımacının yetki belgesi"
+     ],
+     "a": 0,
+     "e": "Yol kontrolünde ticari araçta yetki belgesi, taşıt kartı, şoförün mesleki yeterlilik belgesi, yolcular için bilet ve eşya için taşıma senedi kontrol edilir. Yolcuların öğrenim belgeleri bu denetimin konusu değildir.",
+     "l": 1
+    },
+    {
+     "q": "Düzenli seferli bir otobüs, güzergâh üzerinde yeri ve zamanı önceden belirlenmiş bir ara durakta yolcu indirmiştir. 4925 sayılı Kanun’a göre bu uygulama hakkında hangisi doğrudur?",
+     "o": [
+      "Yolcular yalnızca varış terminalinde indirilebilir; her ara durak yasaktır.",
+      "Ara duraklar yalnızca yük indirme için kullanılabilir.",
+      "Ara durakta yolcu indirmek için trafik polisinin anlık izni gerekir.",
+      "Önceden belirlenen ara duraklarda indirme ve bindirme yapılabilir.",
+      "Ara durakta yolcu indirmek her zaman idari para cezası gerektirir."
+     ],
+     "a": 3,
+     "e": "Düzenli seferli yolcu taşımalarında kalkış ve varışın terminalden yapılması esastır; ancak yeri ve zamanı önceden belirlenen ve yönetmelikteki nitelikleri taşıyan ara duraklarda da yolcu indirip bindirilebilir. Yasak olan, terminal ve bu ara duraklar dışında indirip bindirmedir.",
+     "l": 2
+    },
+    {
+     "q": "Şoförü mesleki yeterlilik belgesi olmadan çalıştırdığı için cezalandırılan bir işletmeci, aynı ihlal nedeniyle bir hafta sonra tekrar denetlenmiştir. 4925 sayılı Kanun’daki tekrar kuralı bakımından hangisi doğrudur?",
+     "o": [
+      "Her denetimde aynı gün içinde bile yeni ceza verilir.",
+      "İlk ceza ödenmişse işletmeci bu ihlalden muaf olur.",
+      "İkinci denetimde ceza otomatik olarak on katına çıkar.",
+      "İkinci denetimde işletmecinin belgesi süresiz iptal edilir.",
+      "Belirli süre geçmeden ikinci ceza verilmez."
+     ],
+     "a": 4,
+     "e": "Kanun, aynı kabahatin kısa aralıklarla tekrar tekrar cezalandırılmasını önlemek için bekleme süreleri öngörür: yetki belgesiz faaliyet gibi hâllerde 48 saat, mesleki yeterlilik belgesiz işletmecilikte ise 3 ay geçmeden aynı kabahat için ikinci ceza verilmez.",
+     "l": 3
+    },
+    {
+     "q": "Türkiye’den çıkış yapmak üzere sınır kapısına gelen yabancı plakalı bir tırın, daha önce 4925 sayılı Kanun kapsamında kesilmiş ödenmemiş bir idari para cezası bulunmaktadır. Hangisi doğrudur?",
+     "o": [
+      "Ceza yalnızca tır yeniden Türkiye’ye girerse tahsil edilir.",
+      "Ceza otomatik olarak affedilir.",
+      "Tır ülkeden çıkabilir, ceza yabancı ülkeye bildirilir.",
+      "Ceza ödenmeden taşıtın ülkeyi terk etmesine izin verilmez.",
+      "Ceza Türk taşımacılara aktarılarak tahsil edilir."
+     ],
+     "a": 3,
+     "e": "Yabancı plakalı taşıtlara verilen cezalar tebligat şartı aranmadan sürücü bilgilendirilerek tahsil edilir ve ceza ödenmeden taşıtın ülkeyi terk etmesine izin verilmez. Bu düzenleme, yurt dışına çıkan araçlardan tahsilatın imkânsızlaşmasını önler.",
+     "l": 2
+    },
+    {
+     "q": "Yetki belgeli bir otobüs firması, aynı hattaki ücret tarifesini gidiş ve dönüş için farklı düzenleyip Bakanlığa bildirmiştir. 4925 sayılı Kanun’a göre bu tarife hakkında hangisi doğrudur?",
+     "o": [
+      "Gidiş ve dönüş tarifeleri tamamen serbesttir.",
+      "Tarife yalnızca belediye tarafından belirlenir.",
+      "Gidiş ve dönüş tarifesi aynı olmalıdır.",
+      "Tarife yalnızca yabancı yolcular için düzenlenir.",
+      "Dönüş tarifesi her zaman gidişin yarısı olmalıdır."
+     ],
+     "a": 2,
+     "e": "Düzenli taşımaların ücret tarifeleri yetki belgesi sahiplerince hazırlanır ve Bakanlığa bildirilir; tarife gidiş ve dönüşte aynı şekilde düzenlenir. Aşırı ücret veya rekabetin bozulması hâlinde Bakanlık taban ve tavan ücret belirleyebilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir otobüs firması, düzenli seferleri için yeni bir zaman tarifesi hazırlamış ve Bakanlığa sunmadan uygulamaya başlamıştır. 4925 sayılı Kanun’a göre zaman tarifesinin yürürlüğe girmesi hangi işleme bağlıdır?",
+     "o": [
+      "Yolcuların oylamasına",
+      "Trafik polisinin sözlü onayına",
+      "Bakanlık onayına",
+      "Yalnızca firmanın kendi kararına",
+      "Belediye meclisinin kararına"
+     ],
+     "a": 2,
+     "e": "Ücret tarifeleri Bakanlığa bildirilirken, düzenli taşımaların zaman tarifeleri Bakanlık onayıyla yürürlüğe girer. Bu ayrım sınavlarda sıkça karıştırılır: ücret tarifesi bildirilir, zaman tarifesi onaylanır.",
+     "l": 1
+    },
+    {
+     "q": "Bir ilçede, ilçe sınırları içinde 40 kilometrelik bir hatta yolcu taşımacılığı yapılacaktır. Bu taşımanın düzenlenmesinin 4925 sayılı Kanun’a göre hangi makama bırakılabileceği sorulmaktadır. Hangisi doğrudur?",
+     "o": [
+      "İl sınırları içindeki taşımalar valiliğe bırakılabilir.",
+      "İl sınırları içindeki taşımalar Kanun kapsamı dışındadır.",
+      "Yalnızca Bakanlık düzenleyebilir, devredilemez.",
+      "Düzenleme yalnızca muhtarlıklara aittir.",
+      "Düzenleme yalnızca TOBB tarafından yapılır."
+     ],
+     "a": 0,
+     "e": "İl sınırları içindeki taşımalar ile belirli mesafeye kadar olan şehirlerarası taşımaların düzenlenmesi il ve ilçe trafik komisyonlarıyla işbirliği yapılarak valiliklere bırakılabilir; belediye sınırları içindeki şehir içi taşımalar ise belediyelere bırakılabilir.",
+     "l": 1
+    },
+    {
+     "q": "Bakanlığın 4925 sayılı Kanun’daki görevlerinden bazılarını TOBB ve TESK gibi kuruluşlara devretmesi mümkündür. Aşağıdaki görevlerden hangisi bu şekilde devredilemez?",
+     "o": [
+      "Kayıtların tutulmasına yardım",
+      "Bilgilendirme ve eğitim faaliyetleri",
+      "Belge düzenleme işlemlerine destek",
+      "Başvuruların ön incelemesi",
+      "İdari para cezası uygulama"
+     ],
+     "a": 4,
+     "e": "Bakanlık, düzenleme ve kural koyma ile ceza uygulama dışındaki bazı görevlerini kamu kurumlarına, TOBB ve TESK ile bunlara bağlı birlik ve odalara protokolle devredebilir. İdari para cezası uygulama yetkisi kamu gücü kullanımı olduğundan devredilemez.",
+     "l": 3
     }
    ]
   },
@@ -3058,6 +3890,422 @@
      ],
      "a": 3,
      "e": "Ceza puanı nedeniyle geri alma süresinde araç kullanan sürücüye Kanun m. 36/3-b uyarınca, yani belgesi geri alınmış iken araç kullanma hükmüne göre işlem yapılır.",
+     "l": 3
+    },
+    {
+     "q": "16 yaşındaki Damla, okuluna gidip gelmek için küçük silindir hacimli bir moped kullanmak istemektedir. Karayolları Trafik Yönetmeliği’ne göre Damla’nın alması gereken sürücü belgesi sınıfı hangisidir?",
+     "o": [
+      "M",
+      "G",
+      "C1",
+      "B",
+      "D1"
+     ],
+     "a": 0,
+     "e": "Yönetmelikte M sınıfı belge moped kullanacaklara verilir ve bu sınıf için asgari yaş 16’dır. B otomobil ve kamyonet, C1 hafif kamyon, D1 minibüs, G ise iş makinesi içindir.",
+     "l": 2
+    },
+    {
+     "q": "Çiftçi Ramazan, tarlasına gidip gelmek için lastik tekerlekli traktör kullanacaktır. Karayolları Trafik Yönetmeliği’ne göre gerekli sürücü belgesi sınıfı hangisidir?",
+     "o": [
+      "A2",
+      "F",
+      "M",
+      "D",
+      "K"
+     ],
+     "a": 1,
+     "e": "Yönetmelikte traktör kullanacaklara F sınıfı sürücü belgesi verilir. M moped, A2 motosiklet, D otobüs içindir. Traktörün karayolunda kullanılması da sürücü belgesine bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "İlkokul eğitimini tamamlamamış olan 30 yaşındaki Hikmet, B sınıfı sürücü belgesi almak için başvurmuştur. Karayolları Trafik Yönetmeliği’ndeki öğrenim şartı bakımından hangisi doğrudur?",
+     "o": [
+      "En az ilkokul mezuniyeti aranır.",
+      "Öğrenim şartı yalnızca D sınıfı için aranır.",
+      "Sürücü belgesi için hiçbir öğrenim şartı aranmaz.",
+      "Öğrenim şartı yaş otuzu geçince kalkar.",
+      "B sınıfı için en az lise mezuniyeti aranır."
+     ],
+     "a": 0,
+     "e": "Sürücü belgesi alacaklarda en az ilkokul eğitimini tamamlamış olmak şartı aranır. Bu şart belge sınıfına veya adayın yaşına göre değişmez; lise mezuniyeti istenmez.",
+     "l": 3
+    },
+    {
+     "q": "Dört tekerlekli, motosiklet sınıfında sayılan hafif bir aracı kullanmak isteyen 16 yaşındaki Efe için Karayolları Trafik Yönetmeliği’ndeki uygun belge sınıfı hangisidir?",
+     "o": [
+      "D1",
+      "B1",
+      "B",
+      "F",
+      "C"
+     ],
+     "a": 1,
+     "e": "B1 sınıfı belge dört tekerlekli motosikletler için verilir ve asgari yaşı 16’dır. B sınıfı otomobil ve kamyonet içindir ve 18 yaş gerektirir; C kamyon, D1 minibüs, F traktör içindir.",
+     "l": 3
+    },
+    {
+     "q": "Işık, levha ve görevli bulunmayan bir kavşakta tramvay ile bir otomobil aynı anda karşılaşmıştır. Karayolları Trafik Yönetmeliği’ne göre geçiş önceliği kime aittir?",
+     "o": [
+      "Tramvaya",
+      "Sağdan gelene",
+      "Daha hızlı olana",
+      "Kavşağa sonra girene",
+      "Otomobile"
+     ],
+     "a": 0,
+     "e": "İşaretsiz kavşaklarda geçiş üstünlüğü olan araçtan sonra tramvaylar ilk geçiş hakkına sahiptir. Sağdan gelene yol verme kuralı eşit nitelikteki yollardan gelen araçlar arasında uygulanır.",
+     "l": 3
+    },
+    {
+     "q": "Yerleşim yeri dışında bir hemzemin demiryolu geçidine yaklaşan Sürücü Arif, önündeki yavaş traktörü geçitten hemen önce geçmek istemektedir. Karayolları Trafik Yönetmeliği’ne göre hangisi doğrudur?",
+     "o": [
+      "Geçme yalnızca sağdan yapılırsa serbesttir.",
+      "Demiryolu geçitlerinde ve yaklaşırken geçmek yasaktır.",
+      "Yalnızca gece geçmek yasaktır.",
+      "Demiryolu geçitlerinde geçme yalnızca ağır vasıtalara yasaktır.",
+      "Traktör yavaş olduğu için geçmek serbesttir."
+     ],
+     "a": 1,
+     "e": "Yönetmelik; görüşün yetersiz olduğu tepe ve dönemeçlerde, yaya ve okul geçitlerine yaklaşırken, kavşaklarda ve demiryolu geçitlerinde öndeki aracı geçmeyi yasaklar. Önündeki aracın yavaş olması bu yasağı ortadan kaldırmaz.",
+     "l": 1
+    },
+    {
+     "q": "Sürücü Mert, iki yönlü bir köprünün tam üzerinde aracını park ederek fotoğraf çekmek istemektedir. Karayolları Trafik Yönetmeliği bakımından hangisi doğrudur?",
+     "o": [
+      "Köprü üzerinde ve yakınında park yasaktır.",
+      "Köprüde park yalnızca ticari araçlara yasaktır.",
+      "Köprüde yalnızca gece park etmek serbesttir.",
+      "Köprüde park ancak dörtlü flaşör yakılırsa serbesttir.",
+      "Köprü üzerinde park serbesttir, yalnızca duraklama yasaktır."
+     ],
+     "a": 0,
+     "e": "Köprüler, tüneller ve alt-üst geçitler ile bunların yakınında park etmek yasaktır; çünkü bu yerlerde duran araçlar trafik akışını ciddi biçimde tehlikeye düşürür. Dörtlü flaşör yakmak yasağı kaldırmaz.",
+     "l": 1
+    },
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ndeki tanıma göre “duraklama” aşağıdakilerden hangisidir?",
+     "o": [
+      "Yolcu indirmek için kısa bekleme",
+      "Trafik ışığında kırmızıda beklenmesi",
+      "Aracın saatlerce bir otoparkta bırakılması",
+      "Aracın arıza nedeniyle çekici beklemesi",
+      "Aracın gece boyunca evin önüne bırakılması"
+     ],
+     "a": 0,
+     "e": "Duraklama, trafik kuralları ve zorunlulukları dışında araçların yalnızca yolcu indirmek, bindirmek veya eşya yüklemek ve boşaltmak amacıyla kısa süre beklemesidir. Kırmızı ışıkta beklemek trafik kuralı gereği durmadır; uzun süreli bekletme ise park etmedir.",
+     "l": 1
+    },
+    {
+     "q": "Sürücü Elif, aracını alışveriş yapmak için bir saat süreyle cadde kenarında bırakmıştır. Karayolları Trafik Yönetmeliği’ndeki kavramlara göre bu durum nedir?",
+     "o": [
+      "Geri gitme",
+      "Takip mesafesi",
+      "Duraklama",
+      "Geçiş üstünlüğü",
+      "Park etme"
+     ],
+     "a": 4,
+     "e": "Park etme, araçların duraklama süresinden daha uzun süre bekletilmesidir. Bir saat boyunca araç başında bulunmadan bekletilen araç park etmiş sayılır; yolcu indirme veya yükleme amaçlı kısa bekleme ise duraklamadır.",
+     "l": 2
+    },
+    {
+     "q": "Gece şehirlerarası yolda giden Sürücü Ümit, farları yerine yalnızca park lambalarını yakarak seyretmektedir. Karayolları Trafik Yönetmeliği’ne göre hangisi doğrudur?",
+     "o": [
+      "Gece yalnızca sis lambasıyla gitmek zorunludur.",
+      "Park lambası yalnızca otoyolda yasaktır.",
+      "Park lambası gece için yeterli aydınlatmadır.",
+      "Şehirlerarası yolda ışık kullanma zorunluluğu yoktur.",
+      "Yalnızca park lambasıyla araç sürmek yasaktır."
+     ],
+     "a": 4,
+     "e": "Yalnızca park veya sis ışıklarıyla araç sürmek yasaktır. Yerleşim yeri dışında gece uzağı gösteren ışık kullanılır; karşılaşmada ve öndeki aracı izlerken yakını gösteren ışığa geçilir.",
+     "l": 2
+    },
+    {
+     "q": "Çok şeritli bir yolda sağ şeride geçmek isteyen Sürücü Gizem’in, şerit değiştirmeden önce yapması gereken nedir?",
+     "o": [
+      "Korna çalarak diğer araçları durdurmak",
+      "Sinyal vermeden aniden şerit değiştirmek",
+      "Dörtlü flaşörü yakıp hızla şerit değiştirmek",
+      "Sinyal verip çevreyi kontrol etmek",
+      "Şerit değiştirmeden önce aracı tamamen durdurmak"
+     ],
+     "a": 3,
+     "e": "Sürücüler şerit değiştirmeden ve dönüş yapmadan önce niyetlerini uygun zamanda sinyal vererek diğer yol kullananlara bildirmek ve ayna ile çevreyi kontrol etmek zorundadır. Ani ve sinyalsiz manevralar kazaların başlıca nedenlerindendir.",
+     "l": 1
+    },
+    {
+     "q": "Dar bir sokakta park yeri arayan Sürücü Kenan, kavşağın içinden uzun mesafe geri geri giderek ana caddeye çıkmaya çalışmaktadır. Trafik kurallarındaki geri gitme ilkesi bakımından hangisi doğrudur?",
+     "o": [
+      "Kavşakta geri gitmek önceliklidir, diğer araçlar beklemek zorundadır.",
+      "Geri gitme yalnızca zorunlu hâlde, kısa mesafede yapılır.",
+      "Geri gitme yalnızca gece yasaktır.",
+      "Geri gitme her yerde ve istenen mesafede serbesttir.",
+      "Geri giden araçlara her zaman geçiş üstünlüğü tanınır."
+     ],
+     "a": 1,
+     "e": "Geri gitme tehlikeli bir manevra olduğundan ancak zorunlu hâllerde, kısa mesafede ve diğer yol kullananları tehlikeye düşürmeden yapılabilir. Kavşaklar gibi trafiğin yoğun olduğu yerlerde uzun mesafe geri gitmek kurallara aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Şehirlerarası yolda Sürücü Hakan, aracını geçmek için sola çıkan başka bir aracı fark edince geçilmemek için hızını artırmıştır. Trafik kuralları bakımından Hakan’ın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Hakan’ın hızını artırması geçmeyi kolaylaştırır.",
+      "Hakan yalnızca korna çalarak itiraz edebilir.",
+      "Geçilen aracın sürücüsü hızını artıramaz.",
+      "Geçilen araç her zaman sola çıkıp engel olmalıdır.",
+      "Geçilen aracın hızı konusunda hiçbir kural yoktur."
+     ],
+     "a": 2,
+     "e": "Geçilen aracın sürücüsü, geçişi kolaylaştırmak için sağa yanaşmak ve hızını artırmamak zorundadır. Geçilmekte olan aracın hızlanması geçen aracı karşı şeritte uzun süre bırakarak kafa kafaya çarpışma riskini artırır.",
+     "l": 3
+    },
+    {
+     "q": "Otoyolda trafik sıkışınca Sürücü Barış, emniyet şeridinden ilerleyerek araçları geçmeye başlamıştır. Bu davranış hakkında hangisi doğrudur?",
+     "o": [
+      "Trafik sıkıştığında emniyet şeridi tüm araçlara açılır.",
+      "Emniyet şeridinde yalnızca hız sınırına uymak yeterlidir.",
+      "Emniyet şeridi seyir için kullanılamaz.",
+      "Emniyet şeridinde seyretmek yalnızca gece yasaktır.",
+      "Emniyet şeridi ağır vasıtaların sollama şerididir."
+     ],
+     "a": 2,
+     "e": "Emniyet şeridi arızalanan veya zorunlu olarak durması gereken araçlar ile ambulans gibi acil durum araçlarının kullanımı içindir. Trafik sıkışıklığında bu şeridin seyir için kullanılması hem kurallara aykırıdır hem de acil araçların geçişini engeller.",
+     "l": 1
+    },
+    {
+     "q": "Hafta sonu bisikletiyle uzun tur yapan Cengiz, en kısa yol olduğu için otoyola girmek istemektedir. Trafik kuralları bakımından hangisi doğrudur?",
+     "o": [
+      "Bisiklet motorlu olmadığı için otoyolda serbesttir.",
+      "Bisikletliler otoyola yalnızca gündüz girebilir.",
+      "Bisikletlerin otoyola girmesi yasaktır.",
+      "Kask takan bisikletliler otoyola girebilir.",
+      "Bisikletliler otoyolda emniyet şeridini kullanabilir."
+     ],
+     "a": 2,
+     "e": "Otoyollar yüksek hızlı motorlu taşıt trafiği için tasarlanmıştır; yayalar, bisikletler, motorlu bisikletler ve traktörler gibi yavaş yol kullananların otoyola girmesi yasaktır. Kask takmak bu yasağı ortadan kaldırmaz.",
+     "l": 1
+    },
+    {
+     "q": "Bir kamyonun kasasından arkaya doğru taşan uzun demir profiller taşınmaktadır. Gece seyrine çıkacak bu araç için Karayolları Trafik Yönetmeliği’ndeki işaretleme ilkesi hangisidir?",
+     "o": [
+      "Taşan yük için yalnızca korna kullanılır.",
+      "Taşan yükün ucu siyah bezle kapatılmalıdır.",
+      "Taşan yük için hiçbir işaret gerekmez.",
+      "Taşan yük yalnızca gündüz taşınabilir, işarete gerek yoktur.",
+      "Taşan yükün ucu görülebilecek şekilde işaretlenmelidir."
+     ],
+     "a": 4,
+     "e": "Araçtan taşan yükler diğer yol kullananlar için tehlike oluşturur; bu nedenle taşan kısmın ucu gündüz ve gece görülebilecek şekilde (gündüz kırmızı bez, gece kırmızı ışık veya reflektör gibi) işaretlenir. Siyah bez görünürlük sağlamaz.",
+     "l": 3
+    },
+    {
+     "q": "On dört kişilik ruhsat kapasitesi olan bir minibüste denetim sırasında yirmi yolcu bulunduğu tespit edilmiştir. Trafik kuralları bakımından hangisi doğrudur?",
+     "o": [
+      "Kapasite yalnızca şehirlerarası yolda önemlidir.",
+      "Ruhsattaki kapasite aşılamaz.",
+      "Kısa mesafelerde kapasite aşımı serbesttir.",
+      "Ayakta yolcu her zaman kapasiteye dahil edilmez.",
+      "Şoför izin verirse kapasite aşılabilir."
+     ],
+     "a": 1,
+     "e": "Araçlar ruhsatlarında belirtilen yolcu kapasitesinden fazla yolcu taşıyamaz. Kapasite aşımı aracın denge, fren ve güvenlik donanımlarını yetersiz kılar; mesafenin kısa olması veya sürücünün izni bu yasağı değiştirmez.",
+     "l": 1
+    },
+    {
+     "q": "Gece yarısından sonra bir kavşakta trafik ışığında sürekli yanıp sönen sarı ışık bulunmaktadır. Bu ışığın sürücüye verdiği mesaj hangisidir?",
+     "o": [
+      "Hızlanarak kavşağı hemen terk etmek",
+      "Kavşağın kapalı olduğunu kabul edip geri dönmek",
+      "Kesinlikle durup yeşili beklemek",
+      "Yavaşlayarak dikkatli geçmek",
+      "Yalnızca sağa dönüş yapmak"
+     ],
+     "a": 3,
+     "e": "Yanıp sönen sarı ışık, sürücülere yavaşlamalarını ve dikkatli geçmelerini bildirir; ışıklı işaretin olmadığı kabul edilerek kavşaktaki öncelik kuralları uygulanır. Yanıp sönen sarı durma emri değildir.",
+     "l": 2
+    },
+    {
+     "q": "Bir demiryolu geçidi yakınındaki kavşakta yanıp sönen kırmızı ışık bulunmaktadır. Sürücü Okan bu ışık karşısında nasıl davranmalıdır?",
+     "o": [
+      "Sadece korna çalarak geçmelidir.",
+      "Kırmızı yanıp sönüyorsa hızlanmalıdır.",
+      "Yavaşlamadan geçebilir.",
+      "Durmalı, güvenli olduğunda geçmelidir.",
+      "Işık yanıp söndüğü için kuralı yok sayabilir."
+     ],
+     "a": 3,
+     "e": "Yanıp sönen kırmızı ışık, sürücünün durmasını gerektirir; durduktan sonra yol güvenli ise geçilebilir. Demiryolu geçitlerinde bu ışık trenin yaklaştığını gösterebileceğinden kurala uymamak hayati risk taşır.",
+     "l": 2
+    },
+    {
+     "q": "Bir kavşakta kırmızı ışık yanarken sarı ışık da birlikte yanmaya başlamıştır. Bu işaret sürücüler için neyi ifade eder?",
+     "o": [
+      "Kavşağın uzun süre kapalı kalacağını",
+      "Yalnızca yayaların geçebileceğini",
+      "Kavşağa hemen girilebileceğini",
+      "Yeşilin yanmak üzere olduğunu",
+      "Işıkların arızalı olduğunu ve kuralların kalktığını"
+     ],
+     "a": 3,
+     "e": "Kırmızı ve sarı ışığın birlikte yanması yeşil ışığın yanmak üzere olduğunu bildirir; sürücü hazırlanır, ancak yeşil yanmadan kavşağa girmez. Bu aşamada harekete geçmek kırmızı ışık ihlali sayılır.",
+     "l": 3
+    },
+    {
+     "q": "Sürücü Seda, aksine işaret bulunmayan bir otoyolda otomobiliyle seyretmektedir. Karayolları Trafik Yönetmeliği’ne göre otomobiller için bu yoldaki genel azami hız sınırı kaç km/s’tir?",
+     "o": [
+      "100",
+      "90",
+      "130",
+      "110",
+      "120"
+     ],
+     "a": 4,
+     "e": "Yönetmelikte aksine işaret yoksa otomobiller için azami hız yerleşim yeri içinde 50, şehirlerarası çift yönlü yolda 90, bölünmüş yolda 110 ve otoyolda 120 km/s’tir. 110 bölünmüş yol sınırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Aksine işaret bulunmayan bir otoyolda yağmur nedeniyle görüş ve yol tutuşu ciddi biçimde azalmıştır. Sürücü Necati, hız sınırını aşmadığı için hızını düşürmesine gerek olmadığını düşünmektedir. Hangisi doğrudur?",
+     "o": [
+      "Yalnızca karda yavaşlamak zorunludur, yağmurda değil.",
+      "Hız sınırının altında olan sürücü hiçbir koşulda yavaşlamak zorunda değildir.",
+      "Yağmurda hız sınırı otomatik olarak iki katına çıkar.",
+      "Sürücü hızını yol, hava ve trafik koşullarına uydurmak zorundadır.",
+      "Hız sınırına uyan sürücü kazada hiçbir zaman kusurlu sayılmaz."
+     ],
+     "a": 3,
+     "e": "Azami hız sınırları en uygun koşullar için belirlenir. Sürücüler hızlarını yol, hava, görüş ve trafik koşullarına uydurmak zorundadır; kötü havada sınırın altında olmak tek başına güvenli sürüş sayılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Yerleşim yeri içinde ışıksız bir kavşağa yaklaşan Sürücü Ayten’in davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Kavşakta önceliği her zaman kendisi kullanır.",
+      "Kavşakta hızını değiştirmemesi daha güvenlidir.",
+      "Kavşağa girerken ışıklarını kapatmalıdır.",
+      "Kavşağı hızlanarak bir an önce geçmelidir.",
+      "Kavşağa yaklaşırken hızını azaltmalıdır."
+     ],
+     "a": 4,
+     "e": "Sürücüler kavşaklara, dönemeçlere, yaya geçitlerine ve görüşün azaldığı yerlere yaklaşırken hızlarını azaltmak zorundadır. Işıksız kavşakta öncelik kuralları uygulanır ve hızı azaltmak diğer yol kullananları zamanında fark etmeyi sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci servisinin sürücüsü, öğrencileri indirmek için aracını yaya kaldırımının üzerine çıkarıp park etmiştir. Trafik kuralları bakımından hangisi doğrudur?",
+     "o": [
+      "Kaldırıma park dörtlü flaşörle serbesttir.",
+      "Öğrenci servisleri kaldırıma park edebilir.",
+      "Kaldırım yalnızca gece park için kullanılabilir.",
+      "Kaldırıma park yalnızca belediye araçlarına yasaktır.",
+      "Yaya yolları ve kaldırımlarda park yasaktır."
+     ],
+     "a": 4,
+     "e": "Yaya yolları ve kaldırımlar yayaların güvenli kullanımı için ayrılmıştır; buralarda duraklamak ve park etmek yasaktır. Aracın öğrenci servisi olması veya flaşör yakılması istisna oluşturmaz.",
+     "l": 2
+    },
+    {
+     "q": "Sola dönmek isteyen Sürücü Kerem, çok şeritli bir yolda en sağ şeritten sola dönüş yapmaya çalışmaktadır. Dönüş kuralları bakımından doğru davranış hangisidir?",
+     "o": [
+      "Önceden sol şeride geçmek",
+      "Karşı şeride geçip oradan dönmek",
+      "Sinyal vermeden aniden dönmek",
+      "Yolun ortasında durup geri gitmek",
+      "En sağ şeritten sola dönmek"
+     ],
+     "a": 0,
+     "e": "Sağa dönüşler sağ şeritten, sola dönüşler ise önceden sol şeride geçilerek yapılır. Yanlış şeritten dönüş, diğer şeritteki araçların yolunu keserek kazaya neden olur.",
+     "l": 2
+    },
+    {
+     "q": "Bir aracın ön kısmı yaya geçidinin üzerinde kalacak şekilde kırmızı ışıkta beklemesi hakkında hangisi doğrudur?",
+     "o": [
+      "Yaya geçidi üzerinde durmak ancak yağmurda yasaktır.",
+      "Yaya geçidi üzerinde beklemek yalnızca gece kurala aykırıdır.",
+      "Yaya geçidi üzerinde durmak kurala aykırıdır.",
+      "Araç yaya geçidini kapatsa da yayalar araçların arasından geçebilir.",
+      "Kırmızı ışıkta beklerken durma yeri önemli değildir."
+     ],
+     "a": 2,
+     "e": "Sürücüler yaya geçitleri üzerinde duraklayamaz ve kırmızı ışıkta beklerken durma çizgisinin gerisinde kalmalıdır. Geçidi kapatan araç yayaları araçların arasından geçmeye zorlayarak tehlike yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Bir okul önündeki okul geçidinde görevli kişi, öğrencilerin geçişi için “dur” işareti vermektedir. Sürücü Volkan’ın yapması gereken nedir?",
+     "o": [
+      "Görevli trafik polisi olmadığı için işareti dikkate almamak",
+      "Korna çalarak görevliyi uyarmak",
+      "Yavaşlayıp öğrencilerin arasından geçmek",
+      "Durup görevlinin işaretine uymak",
+      "Hızlanıp öğrenciler gelmeden geçmek"
+     ],
+     "a": 3,
+     "e": "Okul geçitlerinde görevlendirilen kişilerin işaretlerine sürücüler uymak zorundadır; okul geçidinde çocuklara ilk geçiş hakkı verilir. Görevlinin trafik polisi olmaması işaretin bağlayıcılığını kaldırmaz.",
+     "l": 2
+    },
+    {
+     "q": "Beyaz baston kullanan görme engelli bir yayanın karşıya geçmeye çalıştığını gören Sürücü Nur’un davranışı nasıl olmalıdır?",
+     "o": [
+      "Gerekirse durup yayayı geçirmelidir.",
+      "Yaya geçidi dışında olduğu için hiçbir yükümlülüğü yoktur.",
+      "Korna çalarak yayayı uyarıp hızla geçmelidir.",
+      "Yayanın geçmesini beklemeden kavşağa girmelidir.",
+      "Yayayı geçmek için sağdan sollama yapmalıdır."
+     ],
+     "a": 0,
+     "e": "Sürücüler; çocuklar, yaşlılar ve görme engelli gibi korunması gereken yayalara karşı özel dikkat göstermek, gerekirse durarak güvenle geçmelerini sağlamak zorundadır. Korna çalmak görme engelli yayayı paniğe sokabilir.",
+     "l": 2
+    },
+    {
+     "q": "Sürücü Pınar, aksine işaret bulunmayan bir yerleşim yeri içinde otomobiliyle seyretmektedir. Karayolları Trafik Yönetmeliği’ne göre otomobil için genel azami hız sınırı kaç km/s’tir?",
+     "o": [
+      "70",
+      "30",
+      "50",
+      "80",
+      "90"
+     ],
+     "a": 2,
+     "e": "Yönetmelikte aksine işaret yoksa yerleşim yeri içinde otomobil, minibüs, otobüs, kamyon ve çekici için azami hız 50 km/s’tir. 90 km/s şehirlerarası çift yönlü yoldaki otomobil sınırıdır.",
+     "l": 1
+    },
+    {
+     "q": "Minibüs ve otobüs sürücüleri için aksine işaret bulunmayan otoyolda genel azami hız sınırı, aynı yoldaki otomobil sınırına göre nasıldır?",
+     "o": [
+      "Otobüs sınırı otomobil sınırından yüksektir.",
+      "Otomobil sınırıyla tamamen aynıdır.",
+      "Otomobil sınırından daha düşüktür.",
+      "Otobüsler için otoyolda hız sınırı yoktur.",
+      "Otomobil sınırının iki katıdır."
+     ],
+     "a": 2,
+     "e": "Yönetmelik, ağırlık ve yolcu sayısı nedeniyle daha uzun fren mesafesine sahip minibüs, otobüs, kamyon ve çekiciler için otomobillere göre daha düşük azami hız sınırları belirler. Otoyolda otomobil sınırı 120, otobüs sınırı ise daha düşüktür.",
+     "l": 3
+    },
+    {
+     "q": "Karayolları Trafik Yönetmeliği’ne göre C ve D grubu sürücü belgelerinin geçerlilik süresinin M, A ve B grubu belgelere göre daha kısa tutulmasının en olası gerekçesi hangisidir?",
+     "o": [
+      "Bu belgelerin yalnızca yurt dışında geçerli olması",
+      "Sürücülerin daha sık kontrolden geçmesi",
+      "Bu belgelerin üretim maliyetinin daha düşük olması",
+      "Bu sınıfların sürücülerinin daha genç olması",
+      "Bu sınıfların hiç sınava tabi tutulmaması"
+     ],
+     "a": 1,
+     "e": "C ve D grubu belgeler 5 yıl, M, A ve B grubu belgeler 10 yıl geçerlidir. Kamyon, çekici, minibüs ve otobüs kullananların hata maliyeti daha yüksek olduğundan bu sürücülerin daha sık yenileme ve sağlık kontrolünden geçmesi amaçlanır.",
+     "l": 3
+    },
+    {
+     "q": "Sürücü Levent, A2 sınıfı belgesini aldıktan altı ay sonra yüksek motor gücüne sahip bir motosiklet için A sınıfı belge almak istemektedir. 22 yaşındadır. Karayolları Trafik Yönetmeliği’ne göre hangisi doğrudur?",
+     "o": [
+      "A sınıfı yalnızca B belgesi olanlara verilir.",
+      "A2 belgesi yeterli süreli olmadığından alamaz.",
+      "A2 belgesinin altı ay önce alınması yeterlidir.",
+      "A sınıfı için hiçbir ön belge şartı yoktur.",
+      "22 yaşında olduğu için doğrudan A sınıfı alabilir."
+     ],
+     "a": 1,
+     "e": "A sınıfı belge için 20 yaşını doldurmuş olmak ve en az iki yıllık A2 sınıfı belgeye sahip olmak gerekir (veya daha ileri yaşta doğrudan alma şartları ayrıca düzenlenir). Levent’in A2 belgesi yalnızca altı aylık olduğundan bu şartı karşılamaz.",
      "l": 3
     }
    ]
