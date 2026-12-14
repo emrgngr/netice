@@ -490,6 +490,981 @@
      ],
      "a": 4,
      "e": "Provided that + present → gelecek sonuç (will)."
+    },
+    {
+     "q": "Although the suspect had a solid alibi for the night of the burglary, ----.",
+     "o": [
+      "detectives therefore removed his name from the list of possible suspects",
+      "he was the only resident who could not explain where he had been that night",
+      "detectives kept him under discreet surveillance for several more weeks",
+      "so the court will have no choice but to release him without any further delay",
+      "unless new and more convincing evidence against him emerges in the coming days"
+     ],
+     "a": 2,
+     "e": "Although zıtlık ister: sağlam bir mazerete rağmen (beklenmedik biçimde) gözetimin sürmesi. 'therefore' ile kurulan şık zıtlık değil sonuç bildirir; 'so' Although ile birlikte kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "Unless the evacuation order is issued within the next hour, ----.",
+     "o": [
+      "residents had already left the low-lying districts the previous evening",
+      "the river would have flooded the low-lying districts two days earlier",
+      "the low-lying districts have been completely dry for the last few weeks",
+      "emergency teams reached the low-lying districts before the storm began",
+      "residents in the low-lying districts may not have enough time to leave"
+     ],
+     "a": 4,
+     "e": "Unless + Present Simple → gelecekte olası olumsuz sonuç: tahliye emri çıkmazsa halkın kaçmaya vakti olmayabilir. Geçmiş zamanlı şıklar zaman uyumunu bozar.",
+     "l": 1
+    },
+    {
+     "q": "Since the city introduced street lighting in its parks, ----.",
+     "o": [
+      "reports of night-time assaults in those areas will fall considerably",
+      "reports of night-time assaults in those areas have fallen considerably",
+      "reports of night-time assaults in those areas had been rising for years",
+      "the number of assaults in those areas would fall if the lights were brighter",
+      "residents were complaining that the parks are too dark to walk through"
+     ],
+     "a": 1,
+     "e": "Since + geçmiş olay → ana cümlede Present Perfect (have fallen). Diğer zamanlar 'since' ile uyuşmaz.",
+     "l": 1
+    },
+    {
+     "q": "----, the jury found the defendant not guilty.",
+     "o": [
+      "As the prosecution failed to prove that he had been at the scene",
+      "Even though there was no evidence linking him to the scene",
+      "Because he had openly admitted to committing the robbery in court",
+      "Unless the witnesses change their statements before the next hearing",
+      "So that the prosecution could present more evidence against him"
+     ],
+     "a": 0,
+     "e": "Beraat kararının mantıklı sebebi iddia makamının sanığın olay yerinde olduğunu kanıtlayamamasıdır. 'Even though no evidence' zıtlık kurar ama kanıt yokluğu ile beraat arasında zıtlık yoktur.",
+     "l": 1
+    },
+    {
+     "q": "The more carefully investigators document a crime scene, ----.",
+     "o": [
+      "they are more likely to overlook crucial evidence at the scene",
+      "so crucial evidence is often lost before it reaches the laboratory",
+      "even if crucial evidence is sometimes contaminated by visitors",
+      "crucial evidence was overlooked in most of the earlier cases",
+      "the less likely it is that crucial evidence will be overlooked"
+     ],
+     "a": 4,
+     "e": "The + karşılaştırma ..., the + karşılaştırma ... kalıbı: ne kadar dikkatli belgelenirse delilin gözden kaçma olasılığı o kadar azalır.",
+     "l": 1
+    },
+    {
+     "q": "It was not until the floodwaters had receded ----.",
+     "o": [
+      "when the true extent of the damage to the bridges will become clear",
+      "that the true extent of the damage to the bridges became clear",
+      "that engineers are assessing the damage to the bridges right now",
+      "because the true extent of the damage to the bridges was unclear",
+      "the true extent of the damage to the bridges did become clear"
+     ],
+     "a": 1,
+     "e": "It was not until ... that ... kalıbı 'that' ile tamamlanır ve geçmiş zaman ister: hasarın boyutu ancak sular çekildikten sonra anlaşıldı.",
+     "l": 2
+    },
+    {
+     "q": "Had the forecasters issued the warning a day earlier, ----.",
+     "o": [
+      "many fishermen will not be caught at sea by the next storm",
+      "many fishermen would not have been caught at sea by the storm",
+      "many fishermen were caught at sea because of the storm",
+      "many fishermen would not be caught at sea by tomorrow morning's storm",
+      "many fishermen have not been caught at sea since then"
+     ],
+     "a": 1,
+     "e": "Devrik üçüncü tip koşul (Had + V3) → would have + V3: uyarı bir gün önce yapılsaydı balıkçılar fırtınaya yakalanmazdı.",
+     "l": 3
+    },
+    {
+     "q": "While some criminologists attribute rising youth crime to poverty, ----.",
+     "o": [
+      "others point to the weakening of family and school ties",
+      "poverty has long been regarded as its single most important cause",
+      "therefore all of them recommend raising the minimum wage at once",
+      "because the number of young offenders is increasing every year",
+      "youth crime has fallen sharply in the poorest neighbourhoods"
+     ],
+     "a": 0,
+     "e": "While burada karşıtlık bildirir: bazı kriminologlar yoksulluğu, diğerleri aile ve okul bağlarının zayıflamasını gösterir. 'poverty ... single most important cause' karşıtlık kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "No sooner had the earthquake stopped ----.",
+     "o": [
+      "when volunteers will begin searching the rubble for survivors",
+      "than volunteers began searching the rubble for survivors",
+      "that volunteers began searching the rubble for survivors",
+      "volunteers had begun searching the rubble for survivors",
+      "than volunteers have been searching the rubble for survivors"
+     ],
+     "a": 1,
+     "e": "No sooner had ... than + Past Simple kalıbı: deprem durur durmaz gönüllüler aramaya başladı. 'when' Hardly/Scarcely ile kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Police officers receive special training in conflict resolution ----.",
+     "o": [
+      "even though they rarely face tense situations on the street",
+      "unless they are assigned to a desk job at headquarters",
+      "so that they can calm tense situations without using force",
+      "as a result they used force in almost every tense situation",
+      "which they will have completed by the time they were born"
+     ],
+     "a": 2,
+     "e": "so that + can → amaç: gerginliği güç kullanmadan yatıştırabilmeleri için. Diğer şıklar ya anlamca ters ya da yapıca bozuktur.",
+     "l": 1
+    },
+    {
+     "q": "----, the new data protection law has been criticised by several civil rights groups.",
+     "o": [
+      "Although it was designed to protect citizens' personal information",
+      "Because it gives citizens full control over their personal information",
+      "So that citizens' personal information can be kept more securely",
+      "If it had protected citizens' personal information more effectively",
+      "Unless it is designed to protect citizens' personal information"
+     ],
+     "a": 0,
+     "e": "Kanunun vatandaşı korumak için tasarlanmış olması ile eleştirilmesi arasında zıtlık vardır: Although. 'Because it gives full control' eleştiri için mantıklı bir sebep değildir.",
+     "l": 2
+    },
+    {
+     "q": "Just as a doctor must examine a patient before prescribing treatment, ----.",
+     "o": [
+      "a patient may refuse the treatment that the doctor prescribes",
+      "a judge must hear both sides before reaching a verdict",
+      "judges have often been criticised for giving long sentences",
+      "a verdict is reached long before both sides have been heard",
+      "doctors and judges were trained at the same universities"
+     ],
+     "a": 1,
+     "e": "Just as ..., so ... benzetme kurar: doktor tedaviden önce muayene ettiği gibi hâkim de karardan önce iki tarafı dinlemelidir.",
+     "l": 2
+    },
+    {
+     "q": "By the time the fire brigade reached the warehouse, ----.",
+     "o": [
+      "the flames had already spread to the neighbouring buildings",
+      "the flames will already have spread to the neighbouring buildings",
+      "the flames have already spread to the neighbouring buildings",
+      "the flames are spreading quickly to the neighbouring buildings",
+      "the flames would spread to the neighbouring buildings tomorrow"
+     ],
+     "a": 0,
+     "e": "By the time + Past Simple → ana cümlede Past Perfect: itfaiye vardığında alevler çoktan yayılmıştı.",
+     "l": 1
+    },
+    {
+     "q": "Not only does community policing reduce crime, ----.",
+     "o": [
+      "but it also strengthens trust between residents and the police",
+      "and also it was strengthening trust between residents and the police",
+      "it also weakens trust between residents and the police",
+      "but neither does it strengthen trust between residents and police",
+      "so residents never trust the police in their neighbourhood"
+     ],
+     "a": 0,
+     "e": "Not only ... but also kalıbı aynı yönde iki olumlu etki ister: suçu azaltır, güveni de güçlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Even though the region had been warned about the risk of landslides for years, ----.",
+     "o": [
+      "little was done to prevent houses from being built on the slopes",
+      "the authorities banned all construction on the slopes immediately",
+      "houses on the slopes were relocated long before the heavy rains",
+      "residents were evacuated from the slopes as soon as it rained",
+      "strict building codes had been enforced on every slope"
+     ],
+     "a": 0,
+     "e": "Even though beklenmedik sonuç ister: yıllarca uyarılmasına rağmen yamaçlara ev yapılması önlenmedi. Diğer şıklar uyarıya beklenen tepkiyi anlatır.",
+     "l": 1
+    },
+    {
+     "q": "What surprised the investigators most ----.",
+     "o": [
+      "were the forged documents which passed several of the official checks",
+      "that the forged documents had passed several official checks",
+      "was that the forged documents had passed several official checks",
+      "it was the forged documents that passed several official checks",
+      "the forged documents had passed several official checks"
+     ],
+     "a": 2,
+     "e": "What ile başlayan isim cümlesi özne olur ve tekil fiil ister: What surprised ... was that .... Fiilsiz şıklar cümleyi tamamlamaz.",
+     "l": 3
+    },
+    {
+     "q": "Provided that witnesses are protected from intimidation, ----.",
+     "o": [
+      "they had given honest testimony in court the year before",
+      "they were less likely to give honest testimony in court",
+      "they would have given honest testimony in court",
+      "they are more likely to give honest testimony in court",
+      "they refuse to give any testimony in court at all"
+     ],
+     "a": 3,
+     "e": "Provided that = şartıyla; Present Simple koşul → genel/gelecek sonuç: korunurlarsa dürüst ifade verme olasılıkları artar.",
+     "l": 2
+    },
+    {
+     "q": "----, the cyberattack disrupted hospital services across the province for three days.",
+     "o": [
+      "Having been prevented by a well-trained and alert security team",
+      "Unless the hospitals update their software regularly",
+      "Although hospital computers were completely unaffected",
+      "To protect hospital computers from further damage",
+      "Launched from servers located in several different countries"
+     ],
+     "a": 4,
+     "e": "Ortaç (participle) öbeği öznenin (the cyberattack) niteliğini verir: birçok ülkedeki sunuculardan başlatılan saldırı. 'Having been prevented' önlenmiş bir saldırının hizmeti aksatmasıyla çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Scarcely had the court announced its decision ----.",
+     "o": [
+      "when protesters began to gather outside the building",
+      "than protesters had gathered outside the main court building",
+      "that protesters began to gather outside the building",
+      "protesters were gathering outside the building",
+      "when protesters will gather outside the building"
+     ],
+     "a": 0,
+     "e": "Scarcely/Hardly had ... when ... kalıbı: karar açıklanır açıklanmaz protestocular toplanmaya başladı.",
+     "l": 3
+    },
+    {
+     "q": "Many forensic laboratories now rely on DNA analysis, ----.",
+     "o": [
+      "that it was first used in criminal cases many centuries ago",
+      "which can identify a suspect from a single strand of hair",
+      "whose identify a suspect from a single strand of hair",
+      "where can identify a suspect from a single strand of hair",
+      "although it identifies a suspect from a single strand of hair"
+     ],
+     "a": 1,
+     "e": "Virgüllü 'which' DNA analizini niteler. 'that' virgülden sonra kullanılmaz; 'whose' ve 'where' yapıca bozuktur.",
+     "l": 2
+    },
+    {
+     "q": "If the dam had been inspected regularly, ----.",
+     "o": [
+      "the cracks in its walls will be noticed much earlier than before",
+      "the cracks in its walls have been noticed much earlier",
+      "the cracks in its walls were noticed much earlier",
+      "the cracks in its walls are noticed much earlier",
+      "the cracks in its walls would have been noticed much earlier"
+     ],
+     "a": 4,
+     "e": "Üçüncü tip koşul: If + had V3 → would have V3. Baraj düzenli denetlenseydi çatlaklar çok daha önce fark edilirdi.",
+     "l": 1
+    },
+    {
+     "q": "Whereas civil courts deal with disputes between individuals, ----.",
+     "o": [
+      "civil courts can also impose heavy fines on companies",
+      "disputes between individuals are usually settled out of court",
+      "individuals often prefer to hire a lawyer in such disputes",
+      "criminal courts handle offences committed against society as a whole",
+      "criminal courts were established a great deal earlier in legal history"
+     ],
+     "a": 3,
+     "e": "Whereas iki şeyi karşılaştırır: hukuk mahkemeleri bireyler arası uyuşmazlığa, ceza mahkemeleri topluma karşı işlenen suçlara bakar.",
+     "l": 1
+    },
+    {
+     "q": "The tsunami warning system was upgraded last year ----.",
+     "o": [
+      "even though coastal communities receive no alerts at all",
+      "unless coastal communities had received their alerts within minutes",
+      "in case coastal communities have received alerts years ago",
+      "as soon as coastal communities would receive alerts",
+      "so that coastal communities would receive alerts within minutes"
+     ],
+     "a": 4,
+     "e": "Geçmiş zamanlı ana cümle + so that + would → amaç: kıyı halkına uyarıların dakikalar içinde ulaşması için.",
+     "l": 2
+    },
+    {
+     "q": "----, it is often difficult to bring cybercriminals to justice.",
+     "o": [
+      "Since most of them live in the very same city as their many victims",
+      "Although they rarely leave any digital traces behind",
+      "Because they can operate from countries with weak extradition laws",
+      "Unless they are arrested immediately after the crime",
+      "So that they can be tried in an international court"
+     ],
+     "a": 2,
+     "e": "Siber suçluların yargılanmasının zor olmasının sebebi iade kuralları zayıf ülkelerden faaliyet gösterebilmeleridir. 'Since they live in the same city' tam tersine yakalamayı kolaylaştırır.",
+     "l": 2
+    },
+    {
+     "q": "However well a building is designed, ----.",
+     "o": [
+      "it will certainly collapse during a minor earthquake",
+      "so it is completely immune to damage from earthquakes",
+      "it cannot be completely immune to damage from a severe earthquake",
+      "it has been designed by the best engineers in the country",
+      "because it is designed to resist earthquakes"
+     ],
+     "a": 2,
+     "e": "However + sıfat/zarf = ne kadar ... olursa olsun: ne kadar iyi tasarlanırsa tasarlansın şiddetli depreme tamamen dayanıklı olamaz.",
+     "l": 3
+    },
+    {
+     "q": "Such was the public pressure on the ministry ----.",
+     "o": [
+      "so that it agreed to open an independent inquiry into the incident",
+      "which agreed to open an independent inquiry into the incident",
+      "as it agreed to open an independent inquiry into the incident",
+      "that it agreed to open an independent inquiry into the incident",
+      "than it agreed to open an independent inquiry into the incident"
+     ],
+     "a": 3,
+     "e": "Such was ... that ... devrik sonuç kalıbı: kamuoyu baskısı o kadar büyüktü ki bakanlık bağımsız soruşturma açmayı kabul etti.",
+     "l": 3
+    },
+    {
+     "q": "Although eyewitness testimony is often considered persuasive in court, ----.",
+     "o": [
+      "jurors usually find it the most convincing kind of evidence presented to them",
+      "it is therefore accepted without question by most judges",
+      "research shows that memories of stressful events are frequently inaccurate",
+      "witnesses describe events exactly as they happened",
+      "it has been used in courts for hundreds of years"
+     ],
+     "a": 2,
+     "e": "Although zıtlık ister: ikna edici sayılmasına rağmen stresli olay anıları çoğu zaman hatalıdır. 'jurors find it convincing' aynı yönde bilgi verir, zıtlık yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Once the suspect's fingerprints had been matched with those on the weapon, ----.",
+     "o": [
+      "the prosecutor will decide whether to look for more fingerprints",
+      "the prosecutor decided that he should be released at once",
+      "the prosecutor has never seen the weapon in question",
+      "the prosecutor decided that there was enough evidence to charge him",
+      "the weapon had not yet been sent to the laboratory"
+     ],
+     "a": 3,
+     "e": "Once + Past Perfect → sonraki geçmiş olay: parmak izi eşleşince savcı suçlama için yeterli kanıt olduğuna karar verdi.",
+     "l": 3
+    },
+    {
+     "q": "In order to reduce the number of false alarms, ----.",
+     "o": [
+      "the emergency call centre introduced a new screening procedure",
+      "the number of false alarms increased rapidly last year",
+      "false alarms are a serious problem for every call centre",
+      "the emergency call centre received twice as many calls as the year before",
+      "operators stopped answering calls from mobile phones"
+     ],
+     "a": 0,
+     "e": "In order to ... yapısının öznesi ana cümlenin öznesi olmalı ve amaca uygun eylem yapmalıdır: çağrı merkezi yeni bir eleme yöntemi getirdi. 'stopped answering calls' yanlış alarmı azaltsa da acil hizmet açısından makul değildir.",
+     "l": 2
+    },
+    {
+     "q": "----, the bridge remained open to traffic throughout the storm.",
+     "o": [
+      "Despite having been carefully reinforced by engineers the previous summer",
+      "Because the reinforcement work had been cancelled",
+      "Due to serious cracks found in its main supports",
+      "Thanks to the reinforcement work carried out the previous summer",
+      "Unless it had been reinforced the previous summer"
+     ],
+     "a": 3,
+     "e": "Köprünün açık kalmasının sebebi önceki yaz yapılan güçlendirmedir: Thanks to. 'Despite having been reinforced' mantıksız bir zıtlık kurar.",
+     "l": 1
+    },
+    {
+     "q": "Even if the defendant is acquitted of the main charge, ----.",
+     "o": [
+      "he was found guilty of every charge against him",
+      "he therefore cannot be acquitted of any charge",
+      "he had been sentenced to life in prison",
+      "he may still face a fine for the lesser offence",
+      "so the case will be closed for good"
+     ],
+     "a": 3,
+     "e": "Even if = -se bile: ana suçlamadan beraat etse bile daha hafif suç için para cezası alabilir.",
+     "l": 3
+    },
+    {
+     "q": "Volunteers who are trained in first aid can save lives during disasters, ----.",
+     "o": [
+      "particularly after professional rescuers have left the area",
+      "although they are never allowed to enter officially declared disaster zones",
+      "unless they have been trained in first aid",
+      "whom they rescue during the hours before help arrives",
+      "particularly in the hours before professional rescuers arrive"
+     ],
+     "a": 4,
+     "e": "İlk yardım bilen gönüllüler özellikle profesyonel ekipler gelmeden önceki saatlerde hayat kurtarır. 'unless they have been trained' cümlenin öznesiyle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "As long as the accused is not considered a flight risk, ----.",
+     "o": [
+      "he can be released on bail until the trial begins",
+      "he was kept in custody throughout the trial",
+      "he will be held in prison without any hearing",
+      "he must leave the country before the trial",
+      "the court had refused to grant him bail"
+     ],
+     "a": 0,
+     "e": "As long as = -diği sürece: kaçma şüphesi yoksa kefaletle serbest bırakılabilir. Diğer şıklar koşulla çelişir ya da zaman uyumunu bozar.",
+     "l": 2
+    },
+    {
+     "q": "The longer a missing person remains unfound in freezing temperatures, ----.",
+     "o": [
+      "the higher the chances of finding them alive become",
+      "so rescue teams usually call off the search early",
+      "the search had been called off by rescue teams",
+      "rescue teams find them alive in most cases",
+      "the lower the chances of finding them alive become"
+     ],
+     "a": 4,
+     "e": "The + karşılaştırma ..., the + karşılaştırma ...: dondurucu soğukta kayıp ne kadar uzun bulunamazsa sağ bulma şansı o kadar azalır.",
+     "l": 1
+    },
+    {
+     "q": "----, the old prison was turned into a museum.",
+     "o": [
+      "Before any inmates were ever sent there",
+      "Until the inmates are transferred to a modern facility",
+      "So that more inmates could be held there than in the modern facility",
+      "While the inmates are still living in its cells",
+      "After the inmates had been transferred to a modern facility"
+     ],
+     "a": 4,
+     "e": "Hapishanenin müzeye dönüşmesi mahkûmların yeni tesise nakledilmesinden sonra mantıklıdır: After + Past Perfect.",
+     "l": 1
+    },
+    {
+     "q": "Despite the fact that the new surveillance cameras cover most of the city centre, ----.",
+     "o": [
+      "pickpocketing in crowded markets has not decreased noticeably",
+      "pickpocketing in crowded markets has decreased noticeably as a result",
+      "most crimes in the centre are now recorded on video",
+      "the police can identify offenders much more quickly",
+      "shopkeepers feel much safer than they did before"
+     ],
+     "a": 0,
+     "e": "Despite the fact that zıtlık ister: kameralar olmasına rağmen yankesicilik azalmadı. Diğer şıklar kameraların beklenen olumlu etkisini anlatır.",
+     "l": 1
+    },
+    {
+     "q": "It is the responsibility of the state ----.",
+     "o": [
+      "which every accused person has access to a lawyer",
+      "to ensure that every accused person has access to a lawyer",
+      "that every accused person having access to a lawyer",
+      "ensuring that every accused person had access to a lawyer",
+      "for every accused person has access to a lawyer"
+     ],
+     "a": 1,
+     "e": "It is the responsibility of ... + to V1 yapısı: her sanığın avukata erişimini sağlamak devletin sorumluluğudur.",
+     "l": 3
+    },
+    {
+     "q": "Should the river burst its banks again this winter, ----.",
+     "o": [
+      "the authorities opened temporary shelters in the school buildings",
+      "the authorities will open temporary shelters in the school buildings",
+      "the authorities would have opened temporary shelters in the schools last year",
+      "the authorities had opened temporary shelters in the schools",
+      "the authorities have been opening shelters since last winter"
+     ],
+     "a": 1,
+     "e": "Should + özne + V1 = birinci tip devrik koşul → will: nehir bu kış yine taşarsa yetkililer geçici barınak açacak.",
+     "l": 3
+    },
+    {
+     "q": "----, the officer called for backup before approaching the vehicle.",
+     "o": [
+      "Having been told that the driver was unarmed",
+      "Although she suspected that the driver might be armed",
+      "Unless the driver was suspected of being armed",
+      "Suspecting that the driver might be armed",
+      "Even if the driver had already been arrested"
+     ],
+     "a": 3,
+     "e": "Ortaç öbeği sebep bildirir: sürücünün silahlı olabileceğinden şüphelenerek destek istedi. 'Having been told ... unarmed' destek istemeyi gereksiz kılar.",
+     "l": 2
+    },
+    {
+     "q": "Whether or not the new sentencing guidelines reduce reoffending, ----.",
+     "o": [
+      "they would have reduced reoffending in every court",
+      "so they will certainly reduce reoffending",
+      "they will at least make punishments more consistent across courts",
+      "they had made punishments less consistent across courts",
+      "they reduce reoffending only if courts ignore them"
+     ],
+     "a": 2,
+     "e": "Whether or not = -sa da -masa da: tekrar suç işlemeyi azaltsa da azaltmasa da en azından cezaları tutarlı hâle getirecek.",
+     "l": 3
+    },
+    {
+     "q": "Many people underestimate the danger of floods ----.",
+     "o": [
+      "because they assume that shallow water cannot sweep a car away",
+      "since they know very well how quickly flowing water can sweep a car away",
+      "although shallow water can easily sweep a car away",
+      "so that shallow water can sweep a car away",
+      "unless they assume that shallow water is harmless"
+     ],
+     "a": 0,
+     "e": "Tehlikeyi küçümsemenin sebebi sığ suyun aracı sürükleyemeyeceğini sanmalarıdır. 'since they know how quickly...' sebep olarak çelişkilidir.",
+     "l": 2
+    },
+    {
+     "q": "The witness was so frightened of the gang ----.",
+     "o": [
+      "that she gladly identified all of its members in court",
+      "which she refused to identify any of its members in court",
+      "as if she refused to identify any of its members in court",
+      "but she refused to identify any of its members in court",
+      "that she refused to identify any of its members in court"
+     ],
+     "a": 4,
+     "e": "so + sıfat + that sonuç kalıbı: o kadar korkmuştu ki hiçbir üyeyi teşhis etmedi. 'gladly identified' korkuyla çelişir.",
+     "l": 1
+    },
+    {
+     "q": "----, the number of people killed by lightning has declined steadily.",
+     "o": [
+      "Although few people know any basic safety rules",
+      "Because thunderstorms have become more frequent and more violent",
+      "As public awareness of basic safety rules has increased",
+      "Unless people learn basic safety rules",
+      "Even though public awareness has increased"
+     ],
+     "a": 2,
+     "e": "Ölümlerin azalmasının sebebi güvenlik kurallarına ilişkin farkındalığın artmasıdır (as = çünkü). 'Even though awareness increased' zıtlık kurar ama farkındalık artışı ile ölüm azalması aynı yöndedir.",
+     "l": 2
+    },
+    {
+     "q": "The defence lawyer argued that the confession was inadmissible, ----.",
+     "o": [
+      "admitting that it had been obtained in full accordance with the law",
+      "since her client had voluntarily signed it in front of his lawyer",
+      "claiming that it had been obtained without the presence of counsel",
+      "although it had been obtained without the presence of counsel",
+      "which the court had admitted as evidence without any objection"
+     ],
+     "a": 2,
+     "e": "İtirafın delil olarak kabul edilemeyeceği iddiasının gerekçesi avukat bulunmadan alınmış olmasıdır. 'admitting ... in full accordance with the law' iddiayı çürütür.",
+     "l": 3
+    },
+    {
+     "q": "Instead of building higher sea walls, ----.",
+     "o": [
+      "higher sea walls are being built by most coastal towns",
+      "some coastal towns are restoring wetlands that absorb storm surges",
+      "storm surges have been absorbed by the sea walls for years",
+      "some coastal towns have doubled the height of their existing sea walls",
+      "wetlands are being drained to make room for new houses"
+     ],
+     "a": 1,
+     "e": "Instead of = yerine: daha yüksek set yapmak yerine kasabalar dalgayı emen sulak alanları onarıyor. Diğer şıklar karşıt seçenek sunmaz.",
+     "l": 2
+    },
+    {
+     "q": "Hardly anyone noticed the gas leak ----.",
+     "o": [
+      "because the smell was strong enough to wake the residents",
+      "although nobody could smell anything unusual in the building",
+      "so the smell became strong enough to wake the residents",
+      "until the smell became strong enough to wake the residents",
+      "as soon as it had been repaired by the gas company"
+     ],
+     "a": 3,
+     "e": "Hardly anyone noticed ... until ...: koku sakinleri uyandıracak kadar güçlenene dek neredeyse kimse fark etmedi. 'because the smell was strong' fark etmemeyi açıklamaz.",
+     "l": 2
+    },
+    {
+     "q": "Because the evidence had been stored improperly, ----.",
+     "o": [
+      "the judge ruled that it was the strongest evidence in the case",
+      "the judge ruled that it could not be used at the trial",
+      "the laboratory confirmed that it was in perfect condition",
+      "the jury was convinced of the defendant's guilt",
+      "it will be stored more carefully in future cases"
+     ],
+     "a": 1,
+     "e": "Delil usulsüz saklandığı için hâkim yargılamada kullanılamayacağına hükmetti. 'will be stored more carefully' zaman uyumu ve mantık açısından zayıftır.",
+     "l": 1
+    },
+    {
+     "q": "Wildfires can spread with astonishing speed, ----.",
+     "o": [
+      "especially when heavy rain has been falling steadily for several days in a row",
+      "although strong winds have no effect on them at all",
+      "which strong winds carry burning embers over long distances",
+      "especially when strong winds carry burning embers over long distances",
+      "unless the vegetation is extremely dry in summer"
+     ],
+     "a": 3,
+     "e": "Orman yangınları özellikle rüzgârın kıvılcımları uzağa taşıdığı durumlarda hızla yayılır. Yağmur ise yayılmayı yavaşlatır.",
+     "l": 1
+    },
+    {
+     "q": "It is widely accepted that a fair trial ----.",
+     "o": [
+      "requiring an impartial judge and the right to present a defence",
+      "requires an impartial judge and the right to present a defence",
+      "to require an impartial judge and the right to present a defence",
+      "which requires an impartial judge and the right to a defence",
+      "has been requiring by an impartial judge and a defence"
+     ],
+     "a": 1,
+     "e": "that'ten sonra yan cümle tam bir yüklem ister: a fair trial requires .... -ing, to V1 ve which ile kurulan şıklar yüklem eksik bırakır.",
+     "l": 2
+    },
+    {
+     "q": "Unlike traditional burglars, who need to break into a building, ----.",
+     "o": [
+      "traditional burglars usually work at night when houses are empty",
+      "online fraudsters must also break into buildings to steal money",
+      "online fraudsters can steal money without ever leaving their homes",
+      "most buildings are now protected by alarm systems and cameras",
+      "the police have caught more burglars this year than last year"
+     ],
+     "a": 2,
+     "e": "Unlike karşılaştırma kurar ve özne kıyaslanan grup olmalıdır: geleneksel hırsızların aksine dolandırıcılar evden çıkmadan para çalabilir.",
+     "l": 3
+    },
+    {
+     "q": "----, rescue dogs are still considered indispensable in collapsed buildings.",
+     "o": [
+      "Although thermal cameras and listening devices have improved greatly",
+      "Because rescue dogs are unable to detect people trapped under the rubble",
+      "Since thermal cameras have completely replaced rescue dogs",
+      "So that thermal cameras can work more efficiently",
+      "If listening devices had never been invented"
+     ],
+     "a": 0,
+     "e": "Termal kamera ve dinleme cihazlarının gelişmesine rağmen arama köpekleri hâlâ vazgeçilmez sayılır: Although zıtlığı. 'Since cameras have replaced dogs' ana cümleyle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "The judge postponed the hearing ----.",
+     "o": [
+      "so as to prevent the defence from examining any new evidence",
+      "in spite of the defence asking for more time to prepare",
+      "unless the defence had asked for more time to prepare",
+      "so that the defence will have examined the evidence yesterday",
+      "so as to give the defence more time to examine the new evidence"
+     ],
+     "a": 4,
+     "e": "so as to = amacıyla: duruşmayı savunmaya yeni delili inceleme süresi tanımak için erteledi.",
+     "l": 1
+    },
+    {
+     "q": "If more citizens knew how to report suspicious online messages, ----.",
+     "o": [
+      "phishing campaigns will be detected much sooner",
+      "phishing campaigns would have been detected much sooner",
+      "phishing campaigns would be detected much sooner",
+      "phishing campaigns are detected much sooner",
+      "phishing campaigns had been detected much sooner"
+     ],
+     "a": 2,
+     "e": "İkinci tip koşul: If + Past Simple → would + V1. Daha fazla vatandaş bilseydi oltalama kampanyaları çok daha erken fark edilirdi.",
+     "l": 1
+    },
+    {
+     "q": "Neither the security guard nor the cameras recorded anything unusual that night, ----.",
+     "o": [
+      "which explained very clearly how the paintings had been removed from the walls",
+      "that made the disappearance of the paintings even more puzzling",
+      "so the thieves were identified the following morning",
+      "which made the disappearance of the paintings even more puzzling",
+      "because the paintings had been stolen by the guard"
+     ],
+     "a": 3,
+     "e": "Virgüllü which önceki cümlenin tamamına gönderme yapar: hiçbir kayıt olmaması tabloların kaybolmasını daha da şaşırtıcı yaptı.",
+     "l": 3
+    },
+    {
+     "q": "----, the city council decided to install early-warning sirens along the river.",
+     "o": [
+      "Having ignored the obvious risk of flooding along the river for many decades",
+      "Although no flood had ever been recorded in the area",
+      "Unless the river floods again in the coming years",
+      "Having learned from the devastating flood of the previous spring",
+      "To prevent the river from ever having water in it"
+     ],
+     "a": 3,
+     "e": "Önceki baharın yıkıcı selinden ders çıkararak siren kurma kararı mantıklıdır. 'Although no flood had ever been recorded' zıtlık kurar ama siren kurmayı açıklamaz.",
+     "l": 2
+    },
+    {
+     "q": "A suspect is presumed innocent ----.",
+     "o": [
+      "after he or she is proven guilty by a court of law",
+      "as soon as the police make an arrest",
+      "because he or she has been found guilty",
+      "unless he or she has not been charged",
+      "until he or she is proven guilty by a court of law"
+     ],
+     "a": 4,
+     "e": "Masumiyet karinesi: kişi mahkemece suçluluğu kanıtlanana kadar masum sayılır (until).",
+     "l": 1
+    },
+    {
+     "q": "Much as the residents wanted to return to their homes, ----.",
+     "o": [
+      "they had to wait until engineers declared the buildings safe",
+      "they returned to their damaged homes as soon as the earthquake had stopped",
+      "so they decided to stay in the shelters forever",
+      "they did not want to return to their homes",
+      "because the buildings had been declared safe"
+     ],
+     "a": 0,
+     "e": "Much as = -se de, her ne kadar ... olsa da: dönmek istemelerine rağmen binaların güvenli ilan edilmesini beklemek zorunda kaldılar.",
+     "l": 3
+    },
+    {
+     "q": "Organised crime groups often invest their profits in legal businesses ----.",
+     "o": [
+      "in order to make the illegal origin of the money obvious",
+      "even though they want to hide where the money came from",
+      "unless the money comes from illegal sources",
+      "in order to disguise the illegal origin of the money",
+      "so that the police can trace the money more easily"
+     ],
+     "a": 3,
+     "e": "Kara para aklama mantığı: paranın yasa dışı kaynağını gizlemek için yasal işletmelere yatırım yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Hardly a day passes ----.",
+     "o": [
+      "when new reports of data breaches did not appear",
+      "than new reports of data breaches appear",
+      "because data breaches have become extremely rare",
+      "without new reports of data breaches at large companies",
+      "that data breaches at large companies are reported"
+     ],
+     "a": 3,
+     "e": "Hardly a day passes without ... = ... olmadan neredeyse bir gün geçmez. Kalıp 'without' ile tamamlanır.",
+     "l": 3
+    },
+    {
+     "q": "Since juveniles are still developing emotionally, ----.",
+     "o": [
+      "many legal systems give them much longer prison sentences than adult offenders",
+      "they have been tried as adults since the 1800s",
+      "they should be held in the same prisons as adults",
+      "they rarely commit crimes in most countries",
+      "many legal systems treat them differently from adult offenders"
+     ],
+     "a": 4,
+     "e": "Since burada 'çünkü' anlamındadır: çocuklar duygusal olarak gelişmekte olduğundan birçok hukuk sistemi onlara yetişkinlerden farklı davranır.",
+     "l": 2
+    },
+    {
+     "q": "No matter how carefully emergency plans are prepared, ----.",
+     "o": [
+      "they never need to be tested through drills",
+      "so they are always perfect in a real emergency",
+      "they must be tested regularly through realistic drills",
+      "they were tested only after the disaster had ended",
+      "because they are prepared very carefully"
+     ],
+     "a": 2,
+     "e": "No matter how = ne kadar ... olursa olsun: planlar ne kadar özenli hazırlansa da düzenli tatbikatla sınanmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "The cargo ship was searched thoroughly by customs officers, ----.",
+     "o": [
+      "which had received a tip-off about hidden weapons on board",
+      "whose received a tip-off about hidden weapons on board",
+      "who had received a tip-off about hidden weapons on board",
+      "that had received a tip-off about hidden weapons on board",
+      "who they had received a tip-off about hidden weapons"
+     ],
+     "a": 2,
+     "e": "Virgüllü sıfat cümlesi kişileri (customs officers) niteler: who. 'that' virgülden sonra kullanılmaz; 'which' kişiler için uygun değildir.",
+     "l": 2
+    },
+    {
+     "q": "----, the local police chief resigned the following week.",
+     "o": [
+      "Despite praise from every group for the way the protest was handled",
+      "Unless the protest is handled more carefully next time",
+      "Following widespread criticism of the way the protest was handled",
+      "Even though nobody criticised the way the protest was handled",
+      "So as to handle the protest in a more peaceful way"
+     ],
+     "a": 2,
+     "e": "İstifanın mantıklı sebebi protestonun yönetilme biçimine yönelik yaygın eleştiridir: Following = -in ardından.",
+     "l": 2
+    },
+    {
+     "q": "While the number of reported burglaries has fallen, ----.",
+     "o": [
+      "burglaries have become much less common in most cities over the same period",
+      "so online fraud has disappeared completely",
+      "cases of burglary have fallen by nearly half",
+      "the police have been reporting fewer burglaries",
+      "cases of online fraud have more than doubled over the same period"
+     ],
+     "a": 4,
+     "e": "While karşıtlık: konut hırsızlığı azalırken çevrim içi dolandırıcılık iki katından fazla arttı. Diğer şıklar aynı yönde bilgi tekrarlar.",
+     "l": 1
+    },
+    {
+     "q": "If the alarm had not been disabled, ----.",
+     "o": [
+      "the security company will be alerted immediately",
+      "the security company had been alerted immediately",
+      "the security company would have been alerted immediately",
+      "the security company is alerted immediately",
+      "the security company would be alerted by the neighbours yesterday"
+     ],
+     "a": 2,
+     "e": "If + had V3 → would have V3 (üçüncü tip koşul): alarm devre dışı bırakılmasaydı güvenlik şirketi hemen uyarılırdı.",
+     "l": 1
+    },
+    {
+     "q": "Only when the investigators examined the bank records ----.",
+     "o": [
+      "they realised that the company had been laundering money",
+      "that they realised the company had been laundering money",
+      "they will realise that the company launders money",
+      "did they realise that the company had been laundering money",
+      "had they been realising the company launders money"
+     ],
+     "a": 3,
+     "e": "Only when ile başlayan cümlede ana cümle devrik olur: did they realise.... Düz sıralı şık yapıca yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Given that most house fires start in the kitchen, ----.",
+     "o": [
+      "it makes no sense to keep any extinguisher in the house",
+      "smoke detectors should only ever be installed in the bedrooms upstairs",
+      "kitchens are the safest rooms in most houses",
+      "most house fires started in the living room",
+      "it makes sense to place a fire extinguisher near the cooker"
+     ],
+     "a": 4,
+     "e": "Given that = ... göz önünde bulundurulursa: yangınların çoğu mutfakta başladığına göre yangın söndürücüyü ocağın yanına koymak mantıklıdır.",
+     "l": 1
+    },
+    {
+     "q": "The new law makes it an offence ----.",
+     "o": [
+      "using a mobile phone while driving without a hands-free device was",
+      "to use a mobile phone while driving without a hands-free device",
+      "which drivers use a mobile phone without a hands-free device",
+      "that a mobile phone while driving without a hands-free device",
+      "for drivers used a mobile phone without a hands-free device"
+     ],
+     "a": 1,
+     "e": "make it + isim + to V1 kalıbı: yasa sürüş sırasında telefon kullanmayı suç hâline getiriyor.",
+     "l": 3
+    },
+    {
+     "q": "Although the earthquake lasted less than a minute, ----.",
+     "o": [
+      "it caused very little damage simply because it was so remarkably short",
+      "it left thousands of families homeless across the region",
+      "most buildings in the region suffered no damage at all",
+      "therefore nobody was injured in the region",
+      "since it was felt only by a few people"
+     ],
+     "a": 1,
+     "e": "Although: kısa sürmesine rağmen binlerce aileyi evsiz bıraktı. 'caused very little damage because it was so short' zıtlık değil beklenen sonuçtur.",
+     "l": 1
+    },
+    {
+     "q": "Rather than punishing first-time offenders with prison, ----.",
+     "o": [
+      "some courts order them to carry out community service",
+      "prison is the only punishment for first-time offenders",
+      "first-time offenders are always given the longest sentences",
+      "some courts sentence them to even longer prison terms",
+      "community service has been abolished in many countries"
+     ],
+     "a": 0,
+     "e": "Rather than = yerine: ilk kez suç işleyenleri hapse atmak yerine bazı mahkemeler kamu hizmeti verir.",
+     "l": 2
+    },
+    {
+     "q": "So effective was the public information campaign ----.",
+     "o": [
+      "so the number of emergency calls about minor problems dropped by half",
+      "which the number of emergency calls about minor problems dropped",
+      "as the number of emergency calls about minor problems doubled",
+      "than the number of emergency calls about minor problems dropped",
+      "that the number of emergency calls about minor problems dropped by half"
+     ],
+     "a": 4,
+     "e": "So + sıfat + was + özne + that ... devrik sonuç kalıbıdır: kampanya o kadar etkiliydi ki önemsiz acil çağrılar yarıya indi.",
+     "l": 3
+    },
+    {
+     "q": "----, the court may order a retrial.",
+     "o": [
+      "If no juror had ever met the victim or the defendant",
+      "Even though the trial was conducted perfectly fairly",
+      "Because the defendant accepted the verdict without objection",
+      "If it is shown that a juror had a personal connection to the victim",
+      "So that the original verdict cannot be challenged"
+     ],
+     "a": 3,
+     "e": "Yeniden yargılamanın mantıklı şartı bir jüri üyesinin mağdurla kişisel bağı olduğunun gösterilmesidir. Diğer şıklar yeniden yargılamayı gerektirmez.",
+     "l": 3
+    },
+    {
+     "q": "Despite repeated warnings from meteorologists, ----.",
+     "o": [
+      "all the climbers stayed in their tents until the blizzard ended",
+      "several climbers set out for the summit on the morning of the blizzard",
+      "the climbers cancelled their entire expedition as soon as they were warned",
+      "the blizzard was forecast accurately several days in advance",
+      "the climbers therefore waited for better weather in the valley"
+     ],
+     "a": 1,
+     "e": "Despite beklenmedik sonuç ister: uyarılara rağmen bazı dağcılar tipi sabahı zirveye çıktı. Diğer şıklar uyarıya uygun davranışı anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Were the suspect to cooperate fully with the investigation, ----.",
+     "o": [
+      "the prosecutor might agree to request a reduced sentence",
+      "the prosecutor might have agreed to request a reduced sentence last year",
+      "the prosecutor agreed to request a reduced sentence",
+      "the prosecutor has agreed to request a more severe sentence for him",
+      "the prosecutor will have requested a reduced sentence before the arrest"
+     ],
+     "a": 0,
+     "e": "Were + özne + to V1 = ikinci tip devrik koşul → might/would + V1: şüpheli tam iş birliği yaparsa savcı ceza indirimi istemeyi kabul edebilir.",
+     "l": 3
+    },
+    {
+     "q": "Far from discouraging looters, ----.",
+     "o": [
+      "the power cut in the shopping district kept every looter away from the shops",
+      "the power cut in the shopping district seemed to encourage them",
+      "looting is punished more severely during natural disasters",
+      "the shopkeepers locked their doors before the power cut",
+      "so the police arrested all of the looters before midnight"
+     ],
+     "a": 1,
+     "e": "Far from + -ing = ... şöyle dursun, tam tersine: elektrik kesintisi yağmacıları caydırmak şöyle dursun, onları cesaretlendirdi. Ortaç öbeğinin öznesi ana cümlenin öznesi (the power cut) olmalıdır.",
+     "l": 3
     }
    ]
   },
@@ -978,6 +1953,981 @@
      ],
      "a": 0,
      "e": "Whatever the reason may be = nedeni ne olursa olsun; alarming = endişe verici.",
+     "l": 3
+    },
+    {
+     "q": "„The suspect was released on bail pending further investigation.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Şüpheli, soruşturma tamamlandıktan sonra kefalet ödeyerek serbest bırakılacak.",
+      "Soruşturmanın derinleştirilmesi için şüphelinin kefaletle tutuklanmasına karar verildi.",
+      "Şüpheli, soruşturmanın devamı beklenirken kefaletle serbest bırakıldı.",
+      "Şüpheli kefaletini ödeyemediği için soruşturma süresince gözaltında tutuldu.",
+      "Şüphelinin kefaletle serbest bırakılması, soruşturmanın uzamasına neden oldu."
+     ],
+     "a": 2,
+     "e": "pending further investigation = soruşturmanın devamı beklenirken; was released on bail = kefaletle serbest bırakıldı (geçmiş, edilgen).",
+     "l": 1
+    },
+    {
+     "q": "„Deprem bölgesindeki binaların yaklaşık üçte biri ağır hasar gördü.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "More than a third of the buildings in the earthquake zone were slightly damaged.",
+      "About a third of the buildings that were damaged in the earthquake zone collapsed.",
+      "Nearly all of the buildings in the earthquake zone were severely damaged by a third quake.",
+      "Nearly a third of the buildings in the earthquake zone were severely damaged.",
+      "The earthquake severely damaged three buildings in the zone."
+     ],
+     "a": 3,
+     "e": "yaklaşık üçte biri = nearly/about a third; ağır hasar gördü = were severely damaged. 'More than' miktarı, 'slightly' derecesi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "„Contrary to what is often assumed, most burglaries take place during the day.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Sıklıkla varsayılanın aksine, konut hırsızlıklarının çoğu gündüz gerçekleşir.",
+      "Sıklıkla varsayıldığı gibi, konut hırsızlıklarının neredeyse tamamı gece saatlerinde gerçekleşir.",
+      "Konut hırsızlıklarının çoğunun gündüz gerçekleştiği sıklıkla varsayılmaktadır.",
+      "Varsayımların aksine, gündüz gerçekleşen hırsızlıklar giderek azalmaktadır.",
+      "Hırsızlıkların gündüz mü gece mi gerçekleştiği sıklıkla tartışılır."
+     ],
+     "a": 0,
+     "e": "Contrary to what is often assumed = sıklıkla varsayılanın aksine; most = çoğu; during the day = gündüz.",
+     "l": 2
+    },
+    {
+     "q": "„Mahkeme, delillerin hukuka aykırı yollarla elde edildiğine karar verdi.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The court ruled that the evidence should be obtained through lawful means in future.",
+      "The court decided to obtain the evidence through unlawful means.",
+      "The court ruled that the evidence had been obtained unlawfully.",
+      "The court ruled that the evidence had been obtained lawfully.",
+      "According to the court, the unlawful evidence had to be returned to the defendant."
+     ],
+     "a": 2,
+     "e": "karar verdi = ruled; hukuka aykırı yollarla elde edildiğine = had been obtained unlawfully (önceki geçmiş + edilgen).",
+     "l": 1
+    },
+    {
+     "q": "„Had the dam not been reinforced, the entire valley would have been flooded.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Baraj güçlendirilmemiş olsaydı vadinin tamamı sular altında kalırdı.",
+      "Baraj güçlendirildiği hâlde vadinin tamamı sular altında kaldı.",
+      "Baraj güçlendirilmezse vadinin tamamı sular altında kalacak.",
+      "Vadinin sular altında kalmaması için barajın acilen güçlendirilmesi gerekiyor.",
+      "Baraj güçlendirilmeseydi vadinin yalnızca bir bölümü sular altında kalırdı."
+     ],
+     "a": 0,
+     "e": "Had ... not been reinforced = güçlendirilmemiş olsaydı (geçmişe yönelik gerçek dışı koşul); the entire valley = vadinin tamamı.",
+     "l": 2
+    },
+    {
+     "q": "„Siber saldırıların sayısı son beş yılda iki katından fazla arttı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The number of cyberattacks has more than doubled over the last five years.",
+      "The number of cyberattacks has nearly doubled over the last five years.",
+      "The number of cyberattacks will have more than doubled in five years' time.",
+      "Cyberattacks have become more than twice as dangerous over the past five years.",
+      "The number of cyberattacks was doubled five years ago."
+     ],
+     "a": 0,
+     "e": "iki katından fazla = more than doubled; son beş yılda = over the last five years (Present Perfect). 'nearly' miktarı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "„Not only were the witnesses intimidated, but some of them were also offered bribes.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Tanıklar yıldırılmadı, ancak bazıları rüşvet teklif etti.",
+      "Rüşvet teklif edilen tanıkların bazıları yıldırılmamış olsa da ifade vermeyi reddetti.",
+      "Tanıkların yıldırıldığı ya da rüşvet aldığı kanıtlanamadı.",
+      "Bazı tanıklar rüşvet teklif edilmeden önce yıldırılmaya çalışıldı.",
+      "Tanıklar yalnızca yıldırılmakla kalmadı, bazılarına rüşvet de teklif edildi."
+     ],
+     "a": 4,
+     "e": "Not only ... but also = yalnızca ... değil, ... de; were offered bribes = rüşvet teklif edildi (edilgen, tanıklar teklif almıştır).",
+     "l": 2
+    },
+    {
+     "q": "„Uzmanlar, kuraklığın önümüzdeki yıllarda daha sık yaşanacağını öngörüyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Experts predicted that droughts would occur less frequently in the years that followed.",
+      "Experts doubt that droughts will occur more frequently in the coming years.",
+      "Experts claim that droughts occurred more frequently in previous years.",
+      "Droughts are occurring so frequently that experts cannot predict them.",
+      "Experts predict that droughts will occur more frequently in the coming years."
+     ],
+     "a": 4,
+     "e": "öngörüyor = predict (geniş zaman); daha sık yaşanacağını = will occur more frequently; önümüzdeki yıllarda = in the coming years.",
+     "l": 1
+    },
+    {
+     "q": "„The defendant's lawyer argued that his client had acted in self-defence.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Sanığın avukatı, müvekkilinin meşru müdafaa kapsamında hareket etmediğini kabul etti.",
+      "Sanık, avukatının kendisini yeterince savunmadığını iddia etti.",
+      "Sanığın avukatı, müvekkilinin kendini savunmak için başka bir avukat tutacağını söyledi.",
+      "Sanığın avukatı, müvekkilinin meşru müdafaa kapsamında hareket ettiğini savundu.",
+      "Avukat, sanığın meşru müdafaa iddiasını kanıtlayamadı."
+     ],
+     "a": 3,
+     "e": "argued = savundu; had acted in self-defence = meşru müdafaa kapsamında hareket ettiğini. 'kabul etti' ve olumsuzluk anlamı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "„Afet planlarının etkinliği büyük ölçüde halkın bu planlardan haberdar olmasına bağlıdır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Disaster plans are effective only if the public is completely unaware of them.",
+      "The effectiveness of disaster plans largely depends on public awareness of them.",
+      "Public awareness of disaster plans largely depends on how effective those plans are.",
+      "The effectiveness of disaster plans hardly depends on whether the public knows about them.",
+      "Disaster plans have largely made the public aware of their effectiveness."
+     ],
+     "a": 1,
+     "e": "büyük ölçüde bağlıdır = largely depends on; halkın haberdar olması = public awareness. İkinci şık bağımlılık yönünü ters çevirir; 'hardly' olumsuzlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "„It was only after the third victim had been found that the police linked the cases.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Polis, olayları üçüncü kurban bulunmadan önce birbiriyle ilişkilendirmişti.",
+      "Üçüncü kurban bulununca polis, olayların birbiriyle bağlantısız olduğuna karar verdi.",
+      "Polis yalnızca üçüncü kurbanı diğer olaylarla ilişkilendirebildi.",
+      "Polis, olayları ancak üçüncü kurban bulunduktan sonra birbiriyle ilişkilendirdi.",
+      "Üçüncü kurbanın bulunması, polisin olaylarla ilgili ilk açıklamasından hemen sonra oldu."
+     ],
+     "a": 3,
+     "e": "It was only after ... that ... = ancak ...-dikten sonra; linked the cases = olayları ilişkilendirdi.",
+     "l": 2
+    },
+    {
+     "q": "„Tanığın ifadesi, güvenlik kamerası görüntüleriyle çelişiyordu.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The witness's statement was fully consistent with the security camera footage.",
+      "The security camera footage was used to support the witness's statement.",
+      "The witness's statement contradicted the security camera footage.",
+      "The witness refused to make a statement about the camera footage.",
+      "The witness contradicted himself after watching the camera footage."
+     ],
+     "a": 2,
+     "e": "çelişiyordu = contradicted (was inconsistent with); 'consistent with' tam tersidir.",
+     "l": 1
+    },
+    {
+     "q": "„Despite having been warned several times, the company failed to comply with safety regulations.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Şirket birkaç kez uyarıldığı için sonunda güvenlik düzenlemelerine uymayı kabul etti.",
+      "Şirket, güvenlik düzenlemelerine uymadığı için birkaç kez uyarıldı.",
+      "Birkaç kez uyarılmasına rağmen şirket güvenlik düzenlemelerini değiştirmedi.",
+      "Birkaç kez uyarılmış olmasına rağmen şirket güvenlik düzenlemelerine uymadı.",
+      "Şirket, güvenlik düzenlemelerine uymasına rağmen birkaç kez uyarıldı."
+     ],
+     "a": 3,
+     "e": "Despite having been warned = uyarılmış olmasına rağmen; failed to comply with = uymadı. 'değiştirmedi' comply anlamını vermez; ikinci şık neden-sonucu değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "„Çocukların suça sürüklenmesini önlemek, onları cezalandırmaktan daha etkilidir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Preventing children from being drawn into crime is more effective than punishing them.",
+      "Punishing children who commit crimes is more effective than trying to prevent crime.",
+      "Children who are punished are less likely to be drawn into crime.",
+      "It is as effective to punish children as to prevent them from committing crime.",
+      "Preventing crime is effective only when children are punished severely."
+     ],
+     "a": 0,
+     "e": "önlemek ... daha etkilidir = preventing ... is more effective than; suça sürüklenmek = be drawn into crime.",
+     "l": 2
+    },
+    {
+     "q": "„The extent of the damage caused by the storm has yet to be determined.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Fırtınanın yol açtığı hasarın boyutu kısa süre önce kesin olarak belirlendi.",
+      "Fırtınanın yol açtığı hasar beklenenden daha büyük oldu.",
+      "Fırtınadan sonra hasarın belirlenmesi için uzman ekipler bölgeye ulaştı.",
+      "Hasarın boyutu, fırtınanın şiddetine göre belirlenecek.",
+      "Fırtınanın yol açtığı hasarın boyutu henüz belirlenmedi."
+     ],
+     "a": 4,
+     "e": "has yet to be determined = henüz belirlenmedi (olumsuz anlam). Birinci şık anlamı tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "„Yeni yasa, kolluk görevlilerinin vücut kamerası takmasını zorunlu kılıyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The new law allows law enforcement officers to wear body cameras if they wish to do so.",
+      "The new law prohibits law enforcement officers from wearing body cameras.",
+      "Law enforcement officers requested a new law on body cameras.",
+      "The new law requires law enforcement officers to wear body cameras.",
+      "Under the new law, body cameras have been given to some officers."
+     ],
+     "a": 3,
+     "e": "zorunlu kılıyor = requires (sb to do); 'allows' isteğe bağlı kılar, 'prohibits' yasaklar.",
+     "l": 1
+    },
+    {
+     "q": "„The more densely populated an area is, the more vulnerable it becomes to epidemics.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Yoğun nüfuslu bölgeler, salgın hastalıklara karşı diğer bölgelerden daha az savunmasızdır ve bu nedenle güvenlidir.",
+      "Bir bölge ne kadar yoğun nüfuslu olursa salgın hastalıklara karşı o kadar savunmasız hâle gelir.",
+      "Salgın hastalıklar yoğun nüfuslu bölgelerde daha hızlı yayılır, ancak daha kolay kontrol edilir.",
+      "Bir bölge ne kadar savunmasızsa nüfus o kadar azalır.",
+      "Salgın hastalıklar nedeniyle bazı bölgeler yoğun nüfusunu kaybetti."
+     ],
+     "a": 1,
+     "e": "The more ..., the more ... = ne kadar ... o kadar ...; vulnerable to = -e karşı savunmasız.",
+     "l": 3
+    },
+    {
+     "q": "„Sanık, suçlamaların hiçbirini kabul etmedi.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The defendant did not admit to any of the charges.",
+      "The defendant admitted to only one of the many charges brought against him.",
+      "None of the charges against the defendant were accepted by the court.",
+      "The defendant admitted to all of the charges.",
+      "The court did not bring any charges against the defendant."
+     ],
+     "a": 0,
+     "e": "hiçbirini kabul etmedi = did not admit to any of; özne sanıktır, mahkeme değildir.",
+     "l": 1
+    },
+    {
+     "q": "„Little is known about the long-term psychological effects of natural disasters on children.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Doğal afetlerin çocuklar üzerindeki uzun vadeli psikolojik etkileri hakkında epeyce bilgi bulunmaktadır.",
+      "Doğal afetlerin çocuklar üzerindeki uzun vadeli psikolojik etkileri hakkında çok az şey biliniyor.",
+      "Çocuklar, doğal afetlerin uzun vadeli etkileri hakkında çok az şey biliyor.",
+      "Doğal afetlerin çocuklar üzerindeki psikolojik etkileri genellikle kısa sürer.",
+      "Doğal afetlerin psikolojik etkileri en çok çocuklarda görülür."
+     ],
+     "a": 1,
+     "e": "Little is known = çok az şey biliniyor (olumsuz anlam); 'a little' olsaydı 'biraz' olurdu. İkinci şık özneyi değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "„Polis, olay yerinden ayrılan aracın plakasını tespit etmeye çalışıyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The police have identified the driver of the vehicle that was abandoned at the scene of the crime.",
+      "The police are trying to identify the number plate of the vehicle that left the scene.",
+      "The police tried to stop the vehicle before it left the scene.",
+      "The vehicle that left the scene had no number plate, according to the police.",
+      "The police are trying to find out who left the vehicle at the scene."
+     ],
+     "a": 1,
+     "e": "tespit etmeye çalışıyor = are trying to identify; olay yerinden ayrılan araç = the vehicle that left the scene.",
+     "l": 2
+    },
+    {
+     "q": "„Far from reducing crime, the policy appears to have increased it.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Politika suçu azaltmak şöyle dursun, onu artırmış görünüyor.",
+      "Politika, suçu büyük ölçüde azalttığı için başarılı görünüyor ve geniş destek alıyor.",
+      "Politika suçu azaltamadı ama en azından artırmadı.",
+      "Suçun artmasını önlemek için uzun vadeli bir politikaya ihtiyaç var.",
+      "Politika uygulanmasaydı suç çok daha fazla artacaktı."
+     ],
+     "a": 0,
+     "e": "Far from + -ing = ... şöyle dursun; appears to have increased = artırmış görünüyor.",
+     "l": 3
+    },
+    {
+     "q": "„Tahliye sırasında hiç kimsenin yaralanmamış olması büyük bir başarıdır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Although a few people were injured, the evacuation was considered a great achievement.",
+      "Nobody expected the evacuation to be such a great achievement.",
+      "The fact that nobody was injured during the evacuation is a great achievement.",
+      "It is a great achievement that the evacuation was carried out so quickly.",
+      "Injuries during evacuations are a great problem for emergency teams."
+     ],
+     "a": 2,
+     "e": "hiç kimsenin yaralanmamış olması = the fact that nobody was injured; büyük bir başarıdır = is a great achievement.",
+     "l": 1
+    },
+    {
+     "q": "„Fingerprint evidence, once regarded as infallible, is now subject to closer scrutiny.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Parmak izi delili hiçbir zaman yanılmaz kabul edilmedi, bu yüzden şimdi daha az kullanılıyor ve sorgulanıyor.",
+      "Bir zamanlar yanılmaz kabul edilen parmak izi delili artık hiç kullanılmıyor.",
+      "Bir zamanlar yanılmaz kabul edilen parmak izi delili, şimdi daha yakından inceleniyor.",
+      "Parmak izi delili, daha yakından incelendiğinde yanılmaz olduğu anlaşıldı.",
+      "Parmak izi delili hâlâ eskisi kadar güvenilir kabul ediliyor."
+     ],
+     "a": 2,
+     "e": "once regarded as infallible = bir zamanlar yanılmaz kabul edilen; is subject to closer scrutiny = daha yakından inceleniyor/sorgulanıyor.",
+     "l": 3
+    },
+    {
+     "q": "„Görgü tanıkları, patlamadan hemen önce yüksek bir ses duyduklarını söyledi.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Eyewitnesses said they had heard a loud noise shortly after the explosion had happened.",
+      "Eyewitnesses say they hear a loud noise just before every explosion.",
+      "Eyewitnesses could not hear anything just before the explosion.",
+      "Eyewitnesses said they had heard a loud noise just before the explosion.",
+      "A loud noise was heard by the eyewitnesses during the explosion."
+     ],
+     "a": 3,
+     "e": "hemen önce = just before; duyduklarını söyledi = said they had heard (dolaylı anlatımda önceki geçmiş).",
+     "l": 1
+    },
+    {
+     "q": "„Whatever the motive may have been, the attack cannot be justified.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Saldırının nedeni anlaşılınca, saldırganın haklı olduğu kabul edildi ve dava kapandı.",
+      "Saldırının nedeni bilinmediği için saldırı haklı gösterilemez.",
+      "Saldırı, nedeni ne olursa olsun haklı gösterilebilir.",
+      "Saldırının nedeni ne olursa olsun, haklı gösterilemez.",
+      "Saldırının asıl nedeni hâlâ bilinmiyor."
+     ],
+     "a": 3,
+     "e": "Whatever the motive may have been = (güdüsü) ne olursa olsun; cannot be justified = haklı gösterilemez.",
+     "l": 3
+    },
+    {
+     "q": "„İklim değişikliği, sel ve orman yangınlarının hem sıklığını hem de şiddetini artırmaktadır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Climate change is increasing both the frequency and the severity of floods and wildfires.",
+      "Climate change is increasing either the frequency or the severity of floods and wildfires, but not both.",
+      "Floods and wildfires are increasing the frequency and severity of climate change.",
+      "Climate change has neither increased the frequency nor the severity of floods.",
+      "Climate change is increasing the frequency of floods rather than wildfires."
+     ],
+     "a": 0,
+     "e": "hem ... hem de ... = both ... and ...; 'either ... or' yalnız birini, 'neither ... nor' hiçbirini anlatır.",
+     "l": 2
+    },
+    {
+     "q": "„Under no circumstances should a suspect be denied access to legal counsel.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Bazı özel koşullarda bir şüphelinin hukuki yardıma erişimi geçici olarak engellenebilir.",
+      "Şüpheliler hiçbir koşulda hukuki yardım talep etmemelidir.",
+      "Hukuki yardıma erişimi engellenen şüpheliler serbest bırakılmalıdır.",
+      "Her koşulda şüphelinin bir avukat tutması zorunludur.",
+      "Hiçbir koşulda bir şüphelinin hukuki yardıma erişimi engellenmemelidir."
+     ],
+     "a": 4,
+     "e": "Under no circumstances should ... = hiçbir koşulda ... -memeli; be denied access to = erişimi engellenmek.",
+     "l": 3
+    },
+    {
+     "q": "„Araştırma, sokak aydınlatmasının suç oranları üzerinde sınırlı bir etkisi olduğunu ortaya koydu.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The research revealed that street lighting has a limited effect on crime rates.",
+      "The research revealed that street lighting has a considerable and lasting effect on crime rates.",
+      "The research revealed that crime rates have a limited effect on street lighting.",
+      "The research failed to reveal any effect of crime rates on lighting.",
+      "Street lighting was limited after the research on crime rates."
+     ],
+     "a": 0,
+     "e": "sınırlı bir etkisi = a limited effect; ortaya koydu = revealed. 'considerable' derecesi değiştirir, ikinci şık etkinin yönünü ters çevirir.",
+     "l": 1
+    },
+    {
+     "q": "„The rescue operation was hampered by aftershocks and poor weather conditions.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Kurtarma operasyonu, artçı sarsıntılara ve kötü hava koşullarına rağmen planlandığı gibi tamamlandı.",
+      "Kurtarma operasyonu artçı sarsıntılar ve kötü hava koşulları nedeniyle aksadı.",
+      "Artçı sarsıntılar ve kötü hava koşulları kurtarma ekiplerini harekete geçirdi.",
+      "Kurtarma operasyonu artçı sarsıntılar başlamadan önce sona erdi.",
+      "Kötü hava koşulları artçı sarsıntılardan daha fazla soruna yol açtı."
+     ],
+     "a": 1,
+     "e": "was hampered by = ... nedeniyle aksadı/engellendi; aftershocks = artçı sarsıntılar.",
+     "l": 1
+    },
+    {
+     "q": "„Ancak tüm deliller incelendikten sonra şüphelinin suçsuz olduğu anlaşıldı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Before all the evidence had been examined, it was already clear to everyone that the suspect was innocent.",
+      "Once the suspect was found innocent, all the evidence was examined again.",
+      "Only after all the evidence had been examined did it become clear that the suspect was innocent.",
+      "Only some of the evidence was examined because the suspect was clearly innocent.",
+      "After all the evidence had been examined, the suspect was found guilty."
+     ],
+     "a": 2,
+     "e": "Ancak ... -dikten sonra = Only after ... (devrik yapı: did it become clear); suçsuz = innocent.",
+     "l": 3
+    },
+    {
+     "q": "„Victims of fraud are often reluctant to report the crime out of embarrassment.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Dolandırıcılık mağdurları suçu her zaman hemen bildirir, çünkü bundan hiçbir şekilde utanmazlar.",
+      "Dolandırıcılık mağdurlarını utandırmak, suçun bildirilmesini kolaylaştırır.",
+      "Dolandırıcılık mağdurları utandıkları için çoğu zaman suçu bildirmekte isteksiz davranır.",
+      "Dolandırıcılar, mağdurlarını utandırarak suçu bildirmelerini engeller.",
+      "Utanan mağdurlar, dolandırıcılığı bildirmek için polise başvurur."
+     ],
+     "a": 2,
+     "e": "are reluctant to = -mekte isteksizdir; out of embarrassment = utandıkları için. Üçüncü şık özneyi dolandırıcıya kaydırır.",
+     "l": 2
+    },
+    {
+     "q": "„Bu bölgede deprem riski göz ardı edilemeyecek kadar yüksektir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The risk of an earthquake in this region is high enough to be safely ignored by planners.",
+      "The risk of an earthquake in this region is so low that it can be ignored.",
+      "The risk of an earthquake in this region has often been ignored.",
+      "Earthquakes in this region are too frequent to be predicted.",
+      "The risk of an earthquake in this region is too high to be ignored."
+     ],
+     "a": 4,
+     "e": "göz ardı edilemeyecek kadar yüksek = too high to be ignored (too + sıfat + to V). 'high enough to be ignored' anlamı tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "„It is essential that the chain of custody be maintained for every piece of evidence.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Delil zincirinin korunması yalnızca bazı önemli deliller için gerekli olup diğerleri için isteğe bağlıdır.",
+      "Her bir delil için delil zincirinin korunması zorunludur.",
+      "Her delil parçası, delil zinciri kırıldıktan sonra yeniden incelenir.",
+      "Delil zincirinin korunması, her delilin incelenmesinden daha önemlidir.",
+      "Delillerin korunması için gözaltı süresinin uzatılması şarttır."
+     ],
+     "a": 1,
+     "e": "It is essential that ... be maintained = ... korunması zorunludur (subjunctive); chain of custody = delil zinciri (gözetim zinciri).",
+     "l": 3
+    },
+    {
+     "q": "„Yetkililer, barajın taşma ihtimaline karşı köylerin boşaltılmasını emretti.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The authorities ordered the villages to be evacuated in case the dam overflowed.",
+      "The authorities ordered the villages to be evacuated after the dam had overflowed and caused damage.",
+      "The villagers refused to leave even though the dam might overflow.",
+      "The authorities ordered the dam to be emptied so that the villages would be safe.",
+      "Because the dam overflowed, the villages had to be rebuilt."
+     ],
+     "a": 0,
+     "e": "taşma ihtimaline karşı = in case the dam overflowed (önlem); boşaltılmasını emretti = ordered ... to be evacuated.",
+     "l": 2
+    },
+    {
+     "q": "„Neither the victim nor the witnesses were able to describe the attacker in detail.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Mağdur saldırganı ayrıntılı biçimde tarif edebildi, tanıklar ise yalnızca kısmen tarif edebildi.",
+      "Hem mağdur hem de tanıklar saldırganı ayrıntılı biçimde tarif etti.",
+      "Tanıklar, mağdurun saldırganı tarif etmesine yardımcı oldu.",
+      "Saldırgan, mağduru ve tanıkları ayrıntılı biçimde tarif etti.",
+      "Ne mağdur ne de tanıklar saldırganı ayrıntılı biçimde tarif edebildi."
+     ],
+     "a": 4,
+     "e": "Neither ... nor ... = ne ... ne de ...; olumsuz anlam iki özneyi de kapsar.",
+     "l": 1
+    },
+    {
+     "q": "„Kentlerin büyük çoğunluğu olası bir tsunamiye hazırlıklı değildir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Only a small number of cities are not prepared for a possible tsunami along their coastlines.",
+      "The vast majority of cities are not prepared for a possible tsunami.",
+      "The vast majority of cities have prepared detailed plans for a tsunami.",
+      "Most tsunamis affect cities that are not prepared for them.",
+      "Cities are more prepared for tsunamis than they used to be."
+     ],
+     "a": 1,
+     "e": "büyük çoğunluğu = the vast majority of; hazırlıklı değildir = are not prepared for.",
+     "l": 1
+    },
+    {
+     "q": "„The investigation is likely to take months, given the volume of documents involved.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "İlgili belgelerin hacmi göz önüne alındığında soruşturmanın aylar sürmesi muhtemeldir.",
+      "Belgelerin hacmi düşünüldüğünde soruşturmanın birkaç gün içinde kesin olarak sonuçlanacağı açıktır.",
+      "Soruşturma aylar sürdüğü için çok sayıda belge toplandı.",
+      "Soruşturmanın aylar sürmesi, belgelerin kaybolmasına neden olabilir.",
+      "Belgelerin hacmi, soruşturmanın neden bu kadar kısa sürdüğünü açıklıyor."
+     ],
+     "a": 0,
+     "e": "is likely to = muhtemeldir; given = göz önüne alındığında; the volume of documents = belgelerin hacmi.",
+     "l": 2
+    },
+    {
+     "q": "„Afet sonrası ilk 72 saat, enkaz altındakileri kurtarmak için kritik önem taşır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The first 72 hours after a disaster are usually spent assessing the damage rather than rescuing people.",
+      "Those trapped under the rubble can survive for only 72 hours after a disaster.",
+      "The first 72 hours after a disaster are critical for rescuing those trapped under the rubble.",
+      "Rescue teams must arrive within 72 hours, or the disaster will become critical.",
+      "Rescuing people from the rubble usually takes more than 72 hours."
+     ],
+     "a": 2,
+     "e": "kritik önem taşır = are critical; enkaz altındakiler = those trapped under the rubble. Sayı (72) tüm şıklarda var; fark yüklemdedir.",
+     "l": 2
+    },
+    {
+     "q": "„Should you notice any suspicious package, do not touch it and inform security immediately.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Şüpheli bir paketi fark ettiğinizde önce dikkatle inceleyin, sonra uygun bir zamanda güvenliğe haber verin.",
+      "Şüpheli paketler güvenlik görevlileri tarafından derhal incelenmelidir.",
+      "Şüpheli bir paket fark ederseniz ona dokunmayın ve derhal güvenliğe haber verin.",
+      "Güvenliğe haber vermeden önce şüpheli paketi bulunduğu yerden uzaklaştırın.",
+      "Şüpheli bir paket fark etmeniz hâlinde güvenlik size haber verecektir."
+     ],
+     "a": 2,
+     "e": "Should you notice = fark ederseniz (devrik koşul); do not touch = dokunmayın; inform security immediately = derhal güvenliğe haber verin.",
+     "l": 3
+    },
+    {
+     "q": "„Tutuklu, avukatıyla görüşme hakkının kendisine tanınmadığından şikâyet etti.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The detainee complained that he had not been allowed to consult his lawyer.",
+      "The detainee's lawyer complained that he had not been allowed to see his client in prison.",
+      "The detainee refused to consult his lawyer about the complaint.",
+      "The detainee complained that his lawyer had not consulted him.",
+      "The detainee was allowed to consult his lawyer after he had complained."
+     ],
+     "a": 0,
+     "e": "şikâyet etti = complained; görüşme hakkının tanınmadığı = had not been allowed to consult. Özne tutukludur, avukat değildir.",
+     "l": 2
+    },
+    {
+     "q": "„The findings suggest that harsher sentences do little to deter repeat offenders.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Bulgular, daha ağır cezaların tekrar suç işleyenleri caydırmada son derece etkili olduğunu açıkça kanıtlıyor.",
+      "Bulgular, daha ağır cezaların tekrar suç işleyenleri caydırmada pek etkili olmadığını gösteriyor.",
+      "Bulgular, tekrar suç işleyenlere daha ağır cezalar verilmesini öneriyor.",
+      "Bulgulara göre tekrar suç işleyenler daha hafif cezalar alıyor.",
+      "Bulgular, cezaların tekrar suç işleme üzerindeki etkisinin bilinmediğini gösteriyor."
+     ],
+     "a": 1,
+     "e": "do little to deter = caydırmada pek etkili değil; 'suggest' burada 'göstermek/işaret etmek' anlamındadır, 'önermek' değil.",
+     "l": 3
+    },
+    {
+     "q": "„Uyarı sirenleri çalar çalmaz halk yüksek bölgelere doğru hareket etmeye başladı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Long before the warning sirens sounded, people had already begun moving towards higher ground.",
+      "People began moving towards higher ground although the warning sirens did not sound.",
+      "As soon as the warning sirens sounded, people began moving towards higher ground.",
+      "The warning sirens sounded as soon as people had reached higher ground.",
+      "People did not move towards higher ground until the sirens stopped."
+     ],
+     "a": 2,
+     "e": "-ar -maz = as soon as; yüksek bölgeler = higher ground. Üçüncü şık olayların sırasını ters çevirir.",
+     "l": 1
+    },
+    {
+     "q": "„There is mounting evidence that early intervention programmes prevent young people from joining gangs.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Erken müdahale programlarının gençlerin çetelere katılmasını önlediğine dair kanıtlar giderek artıyor.",
+      "Erken müdahale programlarının gençlerin çetelere katılmasını önlediğine dair hiçbir somut kanıt bulunamamıştır.",
+      "Çetelere katılan gençler, erken müdahale programlarına daha az katılıyor.",
+      "Erken müdahale programları, çetelere katılan gençlerin sayısını artırıyor.",
+      "Gençlerin çetelere katılmasını önlemek için daha fazla kanıt toplanmalıdır."
+     ],
+     "a": 0,
+     "e": "mounting evidence = giderek artan kanıtlar; prevent ... from joining = katılmasını önlemek.",
+     "l": 2
+    },
+    {
+     "q": "„Mahkeme, davanın kamuoyu baskısından etkilenmeden yürütülmesi gerektiğini vurguladı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The court stressed that public pressure had already influenced the way the case was being conducted.",
+      "The court admitted that the case had been influenced by public pressure.",
+      "Public pressure forced the court to stress the importance of the case.",
+      "The court stressed that the case should be conducted without being influenced by public pressure.",
+      "The court denied that it had been under any public pressure."
+     ],
+     "a": 3,
+     "e": "vurguladı = stressed/emphasised; kamuoyu baskısından etkilenmeden = without being influenced by public pressure; yürütülmesi gerektiği = should be conducted.",
+     "l": 2
+    },
+    {
+     "q": "„No sooner had the fire been extinguished than investigators began searching for its cause.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Müfettişler yangının nedenini araştırmaya, yangın tamamen söndürüldükten birkaç gün sonra başladı.",
+      "Yangının nedeni, yangın söndürülmeden önce müfettişlerce bulunmuştu.",
+      "Yangın söndürülür söndürülmez müfettişler yangının nedenini araştırmaya başladı.",
+      "Müfettişler yangını söndürür söndürmez yangının nedenini buldu.",
+      "Yangın söndürülmeden müfettişler olay yerine giremedi."
+     ],
+     "a": 2,
+     "e": "No sooner had ... than ... = -ir -mez; began searching for its cause = nedenini araştırmaya başladı. Dördüncü şık özneyi ve 'buldu' fiilini değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "„Hükümet, afetzedelere yapılan yardımların adil dağıtılmadığı yönündeki iddiaları reddetti.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The government accepted that aid to disaster victims had not been distributed fairly and apologised.",
+      "Disaster victims claimed that the government had rejected their requests for aid.",
+      "The government rejected claims that aid to disaster victims had not been distributed fairly.",
+      "The government claimed that aid had been distributed to disaster victims fairly quickly.",
+      "The government rejected aid from other countries for disaster victims."
+     ],
+     "a": 2,
+     "e": "iddiaları reddetti = rejected claims that ...; adil dağıtılmadığı = had not been distributed fairly. 'fairly quickly' (oldukça hızlı) anlamı değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "„Although crime rates have fallen overall, fear of crime remains high among the elderly.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Suç oranları genel olarak düştüğü için yaşlılar arasında suç korkusu da belirgin biçimde azalmış durumda.",
+      "Yaşlılar arasında suç korkusu yüksek olduğu için suç oranları düştü.",
+      "Suç oranları yalnızca yaşlıların yaşadığı bölgelerde yüksek kaldı.",
+      "Suç oranları genel olarak düşmüş olsa da yaşlılar arasında suç korkusu yüksek kalmaya devam ediyor.",
+      "Yaşlılar, suç oranlarının genel olarak arttığından korkuyor."
+     ],
+     "a": 3,
+     "e": "Although = -se de; overall = genel olarak; remains high = yüksek kalmaya devam ediyor.",
+     "l": 1
+    },
+    {
+     "q": "„Kayıp dağcıyı bulmak için yürütülen arama çalışmaları, kötü hava nedeniyle askıya alındı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The search for the missing climber continued in spite of the bad weather in the mountains.",
+      "The search for the missing climber was suspended due to bad weather.",
+      "The missing climber was found after the bad weather had cleared.",
+      "Because of the bad weather, the climber went missing during the search.",
+      "The search for the missing climber was called off after he was found."
+     ],
+     "a": 1,
+     "e": "askıya alındı = was suspended; kötü hava nedeniyle = due to bad weather. 'in spite of' zıtlık kurar.",
+     "l": 1
+    },
+    {
+     "q": "„The extent to which social media contributes to radicalisation is still debated.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Sosyal medyanın radikalleşmeye katkıda bulunmadığı artık genel olarak kabul edilen bir görüştür.",
+      "Sosyal medyanın radikalleşmeye ne ölçüde katkıda bulunduğu hâlâ tartışılıyor.",
+      "Sosyal medya, radikalleşme konusundaki tartışmalara katkıda bulunuyor.",
+      "Radikalleşmenin sosyal medyaya ne ölçüde zarar verdiği tartışılıyor.",
+      "Sosyal medyanın radikalleşmeye büyük ölçüde katkıda bulunduğu kanıtlandı."
+     ],
+     "a": 1,
+     "e": "The extent to which ... = ...-in ne ölçüde ...-diği; is still debated = hâlâ tartışılıyor.",
+     "l": 3
+    },
+    {
+     "q": "„Tanıkların korunması, organize suçla mücadelede vazgeçilmez bir araçtır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Witness protection is an optional and rarely used tool in the fight against organised crime.",
+      "Witness protection is an indispensable tool in the fight against organised crime.",
+      "Organised crime groups often try to protect their own witnesses.",
+      "Protecting witnesses is impossible in the fight against organised crime.",
+      "The fight against organised crime depends on witnesses protecting themselves."
+     ],
+     "a": 1,
+     "e": "vazgeçilmez = indispensable; 'optional' (isteğe bağlı) ve 'impossible' anlamı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "„It remains unclear whether the explosion was accidental or deliberate.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Patlamanın kaza sonucu mu yoksa kasıtlı mı olduğu belirsizliğini koruyor.",
+      "Patlamanın kasıtlı olarak gerçekleştirildiği, yapılan teknik incelemeler sonucunda kesinlik kazandı.",
+      "Patlamanın bir kaza olduğu açıkça anlaşıldı.",
+      "Patlama kasıtlı olsa da sonuçları bir kazaya benziyordu.",
+      "Patlamanın nedeni belli olunca kasıt olup olmadığı tartışıldı."
+     ],
+     "a": 0,
+     "e": "It remains unclear whether ... or ... = ... mı yoksa ... mı olduğu belirsizliğini koruyor.",
+     "l": 2
+    },
+    {
+     "q": "„Cezaevlerindeki aşırı kalabalık, rehabilitasyon programlarının başarısını olumsuz etkiliyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Rehabilitation programmes have significantly reduced overcrowding in prisons over the past decade.",
+      "Overcrowding in prisons has no effect on the success of rehabilitation programmes.",
+      "Overcrowding in prisons is adversely affecting the success of rehabilitation programmes.",
+      "The success of rehabilitation programmes has led to overcrowding in prisons.",
+      "Prisons are overcrowded because rehabilitation programmes are unsuccessful."
+     ],
+     "a": 2,
+     "e": "aşırı kalabalık = overcrowding; olumsuz etkiliyor = is adversely affecting. Diğer şıklar neden-sonuç yönünü değiştirir ya da etkiyi yok sayar.",
+     "l": 2
+    },
+    {
+     "q": "„Were it not for early warning systems, the death toll would be considerably higher.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Erken uyarı sistemleri olmasaydı ölü sayısı oldukça yüksek olurdu.",
+      "Erken uyarı sistemlerine rağmen ölü sayısı her yıl oldukça yüksek seviyelerde seyretmeye devam ediyor.",
+      "Erken uyarı sistemleri ölü sayısını yalnızca biraz azaltabildi.",
+      "Ölü sayısı yükseldiği için erken uyarı sistemleri kuruldu.",
+      "Erken uyarı sistemleri olmasa bile ölü sayısı değişmezdi."
+     ],
+     "a": 0,
+     "e": "Were it not for ... = ... olmasaydı (ikinci tip devrik koşul); considerably higher = oldukça yüksek.",
+     "l": 3
+    },
+    {
+     "q": "„Soruşturma sürerken şüphelinin ülkeden ayrılması yasaklandı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The suspect was allowed to leave the country on condition that he returned for the investigation.",
+      "The suspect left the country before the investigation began.",
+      "The investigation was stopped because the suspect had left the country.",
+      "The suspect was banned from entering the country during the investigation.",
+      "The suspect was banned from leaving the country while the investigation was under way."
+     ],
+     "a": 4,
+     "e": "ülkeden ayrılması yasaklandı = was banned from leaving the country; soruşturma sürerken = while the investigation was under way. 'entering' yönü değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "„The report attributes the rise in traffic fatalities mainly to speeding and drink-driving.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Rapor, aşırı hız ve alkollü araç kullanımının trafik kazalarındaki ölümlerle hiçbir ilgisi olmadığını öne sürüyor.",
+      "Rapor, aşırı hız ve alkollü araç kullanımının azaldığını gösteriyor.",
+      "Rapora göre trafik kazalarındaki ölümler başlıca yol koşullarından kaynaklanıyor.",
+      "Trafik kazalarında ölenlerin çoğu, raporun hazırlanmasına katkıda bulundu.",
+      "Rapor, trafik kazalarındaki ölümlerin artışını başlıca aşırı hıza ve alkollü araç kullanımına bağlıyor."
+     ],
+     "a": 4,
+     "e": "attribute A to B = A'yı B'ye bağlamak (nedenini B'de görmek); mainly = başlıca.",
+     "l": 2
+    },
+    {
+     "q": "„Zehirli gaz sızıntısının ardından bölge sakinlerine evlerinden çıkmamaları söylendi.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Following the toxic gas leak, local residents were told to leave their homes as quickly as possible.",
+      "Local residents caused the toxic gas leak by staying indoors.",
+      "Before the toxic gas leak, residents were told to stay indoors.",
+      "Local residents told the authorities about the toxic gas leak.",
+      "Following the toxic gas leak, local residents were told to stay indoors."
+     ],
+     "a": 4,
+     "e": "ardından = following; evlerinden çıkmamaları söylendi = were told to stay indoors (edilgen). İkinci şık talimatı tersine çevirir.",
+     "l": 1
+    },
+    {
+     "q": "„The judge's decision was overturned on appeal on the grounds that the trial had been unfair.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Hâkimin kararı, yargılamanın adil biçimde yürütüldüğü gerekçesiyle temyiz mahkemesince onaylandı.",
+      "Hâkim, temyiz başvurusunu yargılamanın adil olmadığı gerekçesiyle reddetti.",
+      "Yargılamanın adil olmadığını düşünen hâkim kararını kendisi değiştirdi.",
+      "Hâkimin kararı, yargılamanın adil olmadığı gerekçesiyle temyizde bozuldu.",
+      "Temyiz başvurusu, hâkimin kararından önce yapıldı."
+     ],
+     "a": 3,
+     "e": "was overturned on appeal = temyizde bozuldu; on the grounds that = ... gerekçesiyle.",
+     "l": 3
+    },
+    {
+     "q": "„Bilim insanları depremlerin ne zaman olacağını kesin olarak tahmin edemiyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Scientists cannot predict with certainty when earthquakes will occur.",
+      "Scientists can now predict with almost complete certainty exactly where and when earthquakes will occur.",
+      "Scientists are certain that an earthquake will occur soon.",
+      "Scientists could not predict the last earthquake because of a technical error.",
+      "Earthquakes occur so often that scientists no longer try to predict them."
+     ],
+     "a": 0,
+     "e": "kesin olarak tahmin edemiyor = cannot predict with certainty; ne zaman olacağını = when earthquakes will occur.",
+     "l": 1
+    },
+    {
+     "q": "„Rarely has a single piece of legislation provoked such fierce public debate.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Bu yasal düzenleme, kamuoyunda neredeyse hiç tartışılmadan ve hiçbir itirazla karşılaşmadan kabul edildi.",
+      "Tek bir yasal düzenleme nadiren bu kadar şiddetli bir kamuoyu tartışmasına yol açmıştır.",
+      "Kamuoyu tartışmaları nadiren tek bir yasal düzenlemeyle sonuçlanır.",
+      "Şiddetli kamuoyu tartışmaları yasaların daha nadir çıkarılmasına yol açtı.",
+      "Bu yasal düzenleme, kamuoyu tartışmalarını sınırlamak amacıyla hazırlandı."
+     ],
+     "a": 1,
+     "e": "Rarely has ... provoked = nadiren ... yol açmıştır (devrik yapı, vurgu); such fierce public debate = bu kadar şiddetli kamuoyu tartışması.",
+     "l": 3
+    },
+    {
+     "q": "„Polis memurları, gösterilerde orantısız güç kullanmamaları konusunda uyarıldı.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Police officers were encouraged to use as much force as necessary to end the demonstrations quickly.",
+      "Police officers were warned not to use disproportionate force at demonstrations.",
+      "Demonstrators warned police officers that they would use force.",
+      "Police officers were warned that demonstrators might use disproportionate force.",
+      "Police officers were not warned about the use of force at demonstrations."
+     ],
+     "a": 1,
+     "e": "uyarıldı = were warned; kullanmamaları = not to use; orantısız güç = disproportionate force.",
+     "l": 1
+    },
+    {
+     "q": "„Many of the casualties could have been avoided had the building code been enforced.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Yapı yönetmeliği titizlikle uygulandığı hâlde can kayıplarının önemli bir bölümü yine de önlenemedi.",
+      "Yapı yönetmeliği uygulanırsa gelecekteki can kayıplarının tamamı önlenebilir.",
+      "Can kayıplarının çoğu, yapı yönetmeliğinin uygulanmasından kaynaklandı.",
+      "Yapı yönetmeliği, can kayıplarından sonra değiştirildi.",
+      "Yapı yönetmeliği uygulanmış olsaydı can kayıplarının çoğu önlenebilirdi."
+     ],
+     "a": 4,
+     "e": "could have been avoided had ... been enforced = ... uygulanmış olsaydı önlenebilirdi (geçmişe yönelik gerçek dışı koşul); many of = çoğu.",
+     "l": 3
+    },
+    {
+     "q": "„Dijital delillerin değiştirilmeden saklanması, davaların sonucunu doğrudan etkiler.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The outcome of cases rarely depends on how digital evidence is stored, according to most lawyers.",
+      "Storing digital evidence without altering it directly affects the outcome of cases.",
+      "Digital evidence is often altered in order to change the outcome of cases.",
+      "Altering digital evidence has no effect on the outcome of cases.",
+      "The outcome of cases determines how digital evidence should be stored."
+     ],
+     "a": 1,
+     "e": "değiştirilmeden saklanması = storing ... without altering it; doğrudan etkiler = directly affects.",
+     "l": 2
+    },
+    {
+     "q": "„The volunteers, most of whom had no previous experience, worked tirelessly for days.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Gönüllülerin hepsi deneyimli olduğu için birkaç gün içinde bütün işleri kolayca bitirip ayrıldı.",
+      "Daha önce deneyimi olmayan gönüllülerin çoğu birkaç gün sonra çalışmayı bıraktı.",
+      "Çoğunun daha önce hiç deneyimi olmayan gönüllüler, günlerce yorulmadan çalıştı.",
+      "Gönüllüler, deneyim kazanmak için günlerce çalıştı.",
+      "Deneyimli gönüllüler, deneyimsiz olanlardan daha uzun çalıştı."
+     ],
+     "a": 2,
+     "e": "most of whom had no previous experience = çoğunun daha önce deneyimi olmayan; worked tirelessly for days = günlerce yorulmadan çalıştı.",
+     "l": 2
+    },
+    {
+     "q": "„Kimlik hırsızlığı vakalarında mağdurlar zararı çoğu zaman aylar sonra fark ediyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "In identity theft cases, victims usually notice the damage within the first few hours after it occurs.",
+      "Identity thieves often notice their victims months later.",
+      "Victims of identity theft rarely suffer any damage at all.",
+      "In identity theft cases, victims often notice the damage only months later.",
+      "Months after identity theft cases, victims often forget the damage."
+     ],
+     "a": 3,
+     "e": "çoğu zaman aylar sonra fark ediyor = often notice ... only months later.",
+     "l": 1
+    },
+    {
+     "q": "„The commission recommended that the emergency services be placed under a single command.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Komisyon, acil durum hizmetlerinin birbirinden bağımsız birkaç ayrı komuta altında örgütlenmesini istedi.",
+      "Komisyon, acil durum hizmetlerinin tek bir komuta altında olduğunu tespit etti.",
+      "Acil durum hizmetleri, komisyonun tek bir komuta altında toplanmasını önerdi.",
+      "Komisyon, acil durum hizmetlerinin tek bir komuta altında toplanmasını önerdi.",
+      "Komisyon, acil durum hizmetlerinin tek komutadan çıkarılmasını önerdi."
+     ],
+     "a": 3,
+     "e": "recommended that ... be placed = ... yerleştirilmesini/toplanmasını önerdi (subjunctive). 'tespit etti' recommend anlamını vermez.",
+     "l": 3
+    },
+    {
+     "q": "„Okullarda düzenli yapılan deprem tatbikatları paniği önemli ölçüde azaltabilir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Earthquake drills held only occasionally in schools tend to increase panic among young students.",
+      "Panic in schools can significantly reduce the number of earthquake drills.",
+      "Regular earthquake drills in schools have slightly reduced panic.",
+      "Earthquake drills held regularly in schools can significantly reduce panic.",
+      "Schools that hold earthquake drills cannot reduce panic."
+     ],
+     "a": 3,
+     "e": "düzenli yapılan = held regularly; önemli ölçüde azaltabilir = can significantly reduce. 'slightly' derece, 'have' kip bilgisini değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "„Little did the fraudster know that the police had been monitoring his calls for weeks.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Dolandırıcı, polisin haftalardır görüşmelerini dinlediğini çok iyi bildiği için temkinli davranıyordu.",
+      "Polis, dolandırıcının telefonlarını yalnızca birkaç gün dinleyebildi.",
+      "Dolandırıcı, polisin telefonlarını haftalarca dinledi.",
+      "Polis, dolandırıcının ne bildiğini öğrenmek için haftalarca bekledi.",
+      "Dolandırıcı, polisin haftalardır telefon görüşmelerini dinlediğinden habersizdi."
+     ],
+     "a": 4,
+     "e": "Little did he know = hiç bilmiyordu, habersizdi (devrik olumsuz vurgu); had been monitoring for weeks = haftalardır dinliyordu.",
+     "l": 3
+    },
+    {
+     "q": "„Sel felaketinden etkilenen ailelerin büyük kısmı hâlâ geçici barınaklarda yaşıyor.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "A few of the families affected by the flood have already moved from temporary shelters into new homes.",
+      "Most of the families affected by the flood lived in temporary shelters before the disaster.",
+      "The temporary shelters were affected by the flood.",
+      "Most of the families affected by the flood are still living in temporary shelters.",
+      "Most families have left the temporary shelters since the flood."
+     ],
+     "a": 3,
+     "e": "büyük kısmı = most of; hâlâ ... yaşıyor = are still living. 'A few of' miktarı değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "„Investigators are reluctant to draw conclusions until the black box has been analysed.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Müfettişler, kara kutunun incelenmesine gerek görmeden kesin sonuçlara ulaştıklarını açıkladı.",
+      "Müfettişler, kara kutu incelenene kadar sonuç çıkarmaya istekli değil.",
+      "Müfettişler, kara kutuyu inceledikten sonra sonuç çıkarmayı reddetti.",
+      "Kara kutu incelendikten sonra müfettişler hemen sonuç açıkladı.",
+      "Müfettişler, kara kutunun bulunamamasından endişe ediyor."
+     ],
+     "a": 1,
+     "e": "are reluctant to draw conclusions = sonuç çıkarmaya istekli değil; until ... has been analysed = incelenene kadar.",
+     "l": 2
+    },
+    {
+     "q": "„Kanunun amacı mağdurları korumak olsa da bazı hükümleri belirsiz kalmaktadır.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Because the law aims to protect victims, all of its provisions are perfectly clear and precise.",
+      "The law protects victims even though none of its provisions are vague.",
+      "Some victims remain unprotected because the law is vague.",
+      "The law, which aims to protect vague provisions, is unclear.",
+      "Although the law aims to protect victims, some of its provisions remain vague."
+     ],
+     "a": 4,
+     "e": "olsa da = although; bazı hükümleri = some of its provisions; belirsiz kalmaktadır = remain vague.",
+     "l": 2
+    },
+    {
+     "q": "„The number of reported cases is believed to represent only a fraction of the actual total.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Bildirilen vaka sayısının gerçek toplamın neredeyse tamamını yansıttığı resmî verilerle doğrulandı.",
+      "Gerçek vaka sayısının bildirilenlerin yalnızca bir bölümü olduğu kanıtlandı.",
+      "Bildirilen vaka sayısının gerçek toplamın yalnızca küçük bir bölümünü oluşturduğuna inanılıyor.",
+      "Bildirilen vakaların küçük bir kısmı gerçek değil.",
+      "Vakaların bildirilmesi, gerçek toplamın artmasına neden oluyor."
+     ],
+     "a": 2,
+     "e": "is believed to = ...-dığına inanılıyor; only a fraction of = yalnızca küçük bir bölümü.",
+     "l": 2
+    },
+    {
+     "q": "„Hiçbir şey, savunma hakkının ihlal edilmesini haklı çıkaramaz.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "The right to a defence can be violated whenever there is a sufficiently good reason to do so.",
+      "Nothing has been done about the violation of the right to a defence.",
+      "The violation of the right to a defence cannot be proved.",
+      "Everyone has the right to justify the violation of a defence.",
+      "Nothing can justify the violation of the right to a defence."
+     ],
+     "a": 4,
+     "e": "Hiçbir şey ... haklı çıkaramaz = Nothing can justify ...; savunma hakkı = the right to a defence.",
+     "l": 3
+    },
+    {
+     "q": "„Wildfires that once occurred every few decades are now becoming an annual event.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Her yıl yaşanan orman yangınları artık yalnızca birkaç on yılda bir görülen ve nadir rastlanan bir olaya dönüştü.",
+      "Orman yangınları birkaç on yıl önce her yıl yaşanıyordu.",
+      "Orman yangınları her yıl birkaç kez yaşanıyor.",
+      "Orman yangınlarının sıklığı son on yıllarda değişmedi.",
+      "Bir zamanlar birkaç on yılda bir görülen orman yangınları artık her yıl yaşanan bir olay hâline geliyor."
+     ],
+     "a": 4,
+     "e": "once occurred every few decades = bir zamanlar birkaç on yılda bir görülen; are becoming an annual event = her yıl yaşanan bir olay hâline geliyor.",
+     "l": 2
+    },
+    {
+     "q": "„So severe was the drought that the government declared a state of emergency in three provinces.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Hükümet, üç ilde olağanüstü hâl ilan ederek kuraklığın şiddetlenmesini önlemeyi başardı ve durumu kontrol altına aldı.",
+      "Kuraklık şiddetli olmasına rağmen hükümet olağanüstü hâl ilan etmedi.",
+      "Hükümet, kuraklık şiddetlenirse üç ilde olağanüstü hâl ilan edecek.",
+      "Kuraklık o kadar şiddetliydi ki hükümet üç ilde olağanüstü hâl ilan etti.",
+      "Kuraklığın en şiddetli olduğu üç il, olağanüstü hâl ilanını eleştirdi."
+     ],
+     "a": 3,
+     "e": "So + sıfat + was + özne + that ... = o kadar ...-ydi ki ... (devrik sonuç yapısı); declared a state of emergency = olağanüstü hâl ilan etti.",
+     "l": 3
+    },
+    {
+     "q": "„Suçun işlendiği sırada sanığın başka bir şehirde bulunduğu kanıtlanırsa dava düşebilir.“ cümlesinin en uygun çevirisi hangisidir?",
+     "o": [
+      "Even though it was proven that the defendant had been in another city when the crime was committed, the case was not dropped by the court.",
+      "If the defendant had been in another city when the crime was committed, the case would have been dropped.",
+      "The case may be dropped because the defendant moved to another city after the crime.",
+      "If the case is dropped, the defendant will have to prove that he was in another city.",
+      "If it is proven that the defendant was in another city when the crime was committed, the case may be dropped."
+     ],
+     "a": 4,
+     "e": "kanıtlanırsa = if it is proven (birinci tip koşul); düşebilir = may be dropped. İkinci şık gerçek dışı geçmiş koşula dönüştürür, son şık koşul-sonuç sırasını ters çevirir.",
      "l": 3
     }
    ]
@@ -1484,6 +3434,1001 @@
      ],
      "a": 2,
      "e": "on account of = because of; rötarın nedeni yoğun kardır."
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Community policing is based on the idea that officers should work closely with local residents. (II) Instead of only responding to calls, officers attend neighbourhood meetings and build personal contacts. (III) Police uniforms in many countries were originally modelled on military dress. (IV) Through these contacts, residents become more willing to share information about local problems. (V) As a result, many crimes can be prevented before they occur.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça toplum destekli polislik ve bunun suç önlemeye katkısı hakkındadır; III. cümle polis üniformalarının tarihine geçerek konudan sapar.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Landslides are among the most underestimated natural hazards. (II) They often occur after heavy rainfall saturates the soil on steep slopes. (III) Deforestation makes slopes even more vulnerable, because tree roots normally hold the soil in place. (IV) Building roads across hillsides can also destabilise the ground. (V) Rainfall is measured in millimetres using an instrument called a rain gauge.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça heyelanların nedenleri hakkındadır; V. cümle yağış ölçümünün nasıl yapıldığını anlatarak bütünlüğü bozar.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Forensic accountants specialise in uncovering financial crimes. (II) They examine bank records, invoices and tax returns to trace hidden transactions. (III) Their findings are often presented as evidence in fraud and money-laundering trials. (IV) Many universities now offer degrees in accounting and finance. (V) Because of their expertise, they are increasingly employed by police forces and regulatory agencies.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Konu adli muhasebecilerin işlevidir; IV. cümle üniversitelerdeki muhasebe bölümlerinden genel olarak söz ederek parçanın akışını bozar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Juvenile courts were established on the principle that young offenders differ from adults. (II) Their aim is not only to punish but also to rehabilitate. (III) For this reason, hearings are usually held in private and records are often sealed. (IV) Adult prisons have struggled with overcrowding for decades. (V) Supporters argue that this approach gives young people a genuine second chance.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça çocuk mahkemelerinin ilkesi ve uygulamalarıdır; IV. cümle yetişkin cezaevlerindeki kalabalığa geçer.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Tsunamis are usually triggered by undersea earthquakes. (II) In the open ocean, a tsunami wave may be less than a metre high and pass unnoticed beneath ships. (III) As it approaches shallow coastal waters, however, it slows down and grows dramatically in height. (IV) Ships today are equipped with satellite navigation systems. (V) This is why coastal areas can be devastated by waves that were barely detectable at sea.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça tsunami dalgasının açık denizden kıyıya ilerlerken nasıl büyüdüğünü anlatır; IV. cümle gemilerin uydu navigasyonuna geçer. V. cümle II-III'e bağlanır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Many cities are experimenting with predictive policing software. (II) Such programs analyse past crime data to estimate where offences are most likely to occur. (III) Critics argue, however, that biased historical data may lead officers to target certain neighbourhoods unfairly. (IV) Supporters reply that the software merely helps allocate limited resources more efficiently. (V) Software engineers are among the highest-paid professionals in many countries.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça öngörücü polislik yazılımı ve tartışmasıdır; V. cümle yazılım mühendislerinin maaşlarına geçer.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) The presumption of innocence is a cornerstone of modern criminal law. (II) It places the burden of proof on the prosecution rather than on the accused. (III) Many courthouses were built in a neoclassical style with tall columns. (IV) Consequently, a defendant does not have to prove that he or she is innocent. (V) If reasonable doubt remains, the court must acquit.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Konu masumiyet karinesi ve ispat yüküdür; III. cümle adliye binalarının mimarisine geçer. IV. cümledeki 'Consequently' II. cümleye bağlanır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Heatwaves kill more people in some countries than any other type of natural disaster. (II) The elderly and people with chronic illnesses are particularly at risk. (III) Yet heatwaves receive less attention than floods or earthquakes because they cause little visible damage. (IV) Air conditioners were first developed for industrial purposes rather than for comfort. (V) Experts therefore call for better public warning systems and cooling centres in cities.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça sıcak hava dalgalarının ölümcül ve göz ardı edilen etkisini işler; IV. cümle klimanın icat amacına geçerek konudan sapar.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Interrogation techniques have changed considerably over the past few decades. (II) Older methods often relied on pressure and intimidation to obtain confessions. (III) Research later showed that such methods sometimes produced false confessions from innocent people. (IV) Many detective novels feature brilliant investigators who solve crimes through logic alone. (V) Today, many police forces use interview techniques that focus on gathering accurate information.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça sorgu tekniklerindeki değişimi anlatır; IV. cümle polisiye romanlardaki dedektif karakterlerine geçer.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Volcanic eruptions can affect the climate far beyond the area where they occur. (II) Large eruptions release sulphur gases into the upper atmosphere. (III) These gases form tiny droplets that reflect sunlight back into space. (IV) As a result, global temperatures may fall slightly for a year or two. (V) Volcanic soils are known to be extremely fertile, which is why farmers often settle near volcanoes.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça volkanik patlamaların iklimi nasıl etkilediğini anlatır; V. cümle volkanik toprağın verimliliğine geçer. Aynı anahtar kelimeyi (volcanic) içermesi bütünlük sağlamaz.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Cybercriminals increasingly target hospitals with ransomware attacks. (II) Hospitals are attractive targets because they cannot afford long interruptions to patient care. (III) Attackers know that hospital managers may be willing to pay quickly to restore their systems. (IV) Paying the ransom, however, does not guarantee that the data will be returned. (V) Hospital food has long been criticised for being unhealthy and tasteless.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça hastanelere yönelik fidye yazılımı saldırılarıdır; V. cümle hastane yemeklerine geçer.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Neighbourhood watch schemes rely on residents to look out for suspicious activity. (II) Members are encouraged to report concerns to the police rather than to intervene themselves. (III) Studies suggest that such schemes can modestly reduce burglary rates. (IV) Their success depends largely on how actively residents take part. (V) Burglary is defined in law as entering a building with the intention of committing a crime.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Konu mahalle gözetim programları ve etkinliğidir; V. cümle hırsızlığın hukuki tanımına geçer. III. cümledeki 'burglary' kelimesi V. cümleyi konuya bağlamaz.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Earthquake-resistant buildings are designed to absorb and dissipate seismic energy. (II) One common technique is base isolation, in which the building rests on flexible bearings. (III) Earthquakes are measured on several different scales. (IV) Another approach uses dampers that work much like the shock absorbers in a car. (V) Together, these methods allow structures to sway without collapsing.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça depreme dayanıklı bina teknikleridir; III. cümle depremlerin ölçülmesine geçer ve II-IV arasındaki teknik sıralamayı keser.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Restorative justice brings offenders and victims together to discuss the harm caused by a crime. (II) The offender is expected to accept responsibility and, where possible, make amends. (III) Victims often report feeling more satisfied with this process than with a conventional trial. (IV) Some studies also suggest that offenders who take part are less likely to reoffend. (V) Conventional trials, however, are usually open to the public and the press.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça onarıcı adaletin işleyişi ve yararlarıdır; V. cümle olağan yargılamaların kamuya açıklığına geçer. 'however' sözcüğü karşıtlık izlenimi verse de konuyla ilgili bir karşıtlık kurmaz.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Floods are often made worse by human activity. (II) Some fish species migrate upstream to lay their eggs. (III) When wetlands are drained and covered with concrete, rainwater can no longer soak into the ground. (IV) Instead, it flows rapidly into rivers, which may then overflow. (V) Restoring natural landscapes is therefore increasingly seen as part of flood prevention.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Konu insan etkinliğinin selleri nasıl ağırlaştırdığıdır; II. cümle balıkların göçüne geçer. III. cümle I. cümledeki 'insan etkinliği'ni örneklendirir.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Body-worn cameras have been introduced in many police forces. (II) Advocates claim that they make both officers and members of the public behave more calmly. (III) Recorded footage can also provide valuable evidence in court. (IV) The first portable video cameras were extremely heavy and expensive. (V) Nevertheless, concerns remain about privacy and the storage of large amounts of video data.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parça vücut kameralarının yararları ve sakıncalarıdır; IV. cümle ilk taşınabilir kameraların özelliklerine geçer. V. cümle 'Nevertheless' ile II-III'e bağlanır.",
+     "l": 2,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Evacuation planning is essential for areas at risk of hurricanes. (II) Authorities must decide well in advance which roads will be used and where shelters will be located. (III) Hurricanes are given names to make communication about them easier. (IV) Special arrangements are also needed for hospitals, care homes and people without cars. (V) Plans that look good on paper must be tested regularly through drills.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Parça kasırga tahliye planlamasıdır; III. cümle kasırgalara isim verilmesine geçer.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) White-collar crime is often treated less seriously than violent crime. (II) Yet the financial damage caused by large-scale fraud can affect thousands of people. (III) Pension funds may be emptied and small investors may lose their savings. (IV) Because such crimes are complex, they can take years to investigate and prosecute. (V) Many offices have introduced flexible working hours to improve employee satisfaction.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça beyaz yaka suçlarının ciddiyetini ve soruşturma zorluğunu anlatır; V. cümle esnek çalışma saatlerine geçer.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Search and rescue dogs are trained to detect human scent. (II) Dogs were domesticated thousands of years ago from wild wolves. (III) After an earthquake, they can locate survivors buried beneath several metres of rubble. (IV) Their training usually takes up to two years and requires close cooperation with a handler. (V) A well-trained team can search an area far more quickly than human rescuers alone.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça arama-kurtarma köpeklerinin yeteneği ve eğitimidir; II. cümle köpeklerin evcilleştirilme tarihine geçer. III. cümledeki 'they' I. cümledeki kurtarma köpeklerine gönderme yapar.",
+     "l": 1,
+     "sabit": true
+    },
+    {
+     "q": "Aşağıdaki parçada anlam bütünlüğünü bozan cümle hangisidir? (I) Prison education programmes are often among the first to be cut when budgets shrink. (II) Policy makers sometimes regard them as a luxury rather than a necessity. (III) Research, however, consistently links education in prison with lower rates of reoffending. (IV) Inmates who gain qualifications find it easier to secure employment after release. (V) Some prisons are located in remote areas far from major cities.",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parça cezaevi eğitim programlarının değeri hakkındadır; V. cümle cezaevlerinin coğrafi konumuna geçer.",
+     "l": 3,
+     "sabit": true
+    },
+    {
+     "q": "„During major disasters, false information can spread faster than official warnings. Rumours about contaminated water or collapsing dams may cause panic and lead people to take dangerous actions. For this reason, many emergency agencies now employ staff whose job is to monitor social media and correct false claims quickly.“ According to the passage, emergency agencies ----.",
+     "o": [
+      "have decided to stop using social media during disasters altogether",
+      "believe that rumours are harmless compared with official warnings",
+      "spread rumours deliberately in order to keep people away from danger",
+      "have begun to counter misleading information that circulates online",
+      "rely on residents to check whether the water supply is safe"
+     ],
+     "a": 3,
+     "e": "Parça ajansların sosyal medyayı izleyip yanlış iddiaları hızla düzeltecek personel istihdam ettiğini söylüyor.",
+     "l": 1
+    },
+    {
+     "q": "„Eyewitnesses are often confident about what they saw, but confidence is not the same as accuracy. Stress, poor lighting and the presence of a weapon can all distort memory. Moreover, details learned after the event, for example from news reports, may become mixed with the original memory.“ It can be inferred from the passage that ----.",
+     "o": [
+      "witnesses who are confident are always more accurate than others",
+      "news reports usually help witnesses remember events correctly",
+      "the presence of a weapon makes witnesses notice more details",
+      "a witness who feels certain may still give an incorrect account",
+      "memory cannot be influenced by information received after an event"
+     ],
+     "a": 3,
+     "e": "Parça güvenin doğrulukla aynı olmadığını, stres ve sonradan öğrenilen bilgilerin anıyı bozabileceğini söylüyor; buradan emin bir tanığın yanılabileceği çıkarılır.",
+     "l": 2
+    },
+    {
+     "q": "„Most people assume that crime rises sharply during heatwaves because high temperatures make people irritable. While some studies do find a link between heat and certain violent offences, the relationship is complex. Hot weather also keeps people outdoors for longer, which increases the number of encounters in which conflicts might arise.“ The passage mainly suggests that ----.",
+     "o": [
+      "high temperatures have no connection whatsoever with violent crime or any other offence",
+      "people stay indoors during heatwaves, which reduces crime",
+      "irritability is the only reason why crime rises in summer",
+      "most studies show that crime falls when temperatures rise",
+      "the connection between hot weather and crime involves more than irritability"
+     ],
+     "a": 4,
+     "e": "Parça sıcak-suç ilişkisinin karmaşık olduğunu, sinirliliğin yanında dışarıda geçirilen zamanın da etkili olduğunu söylüyor.",
+     "l": 2
+    },
+    {
+     "q": "„In the town of Velmora, a new rule requires all buildings over four storeys to have an annual structural inspection. The rule was introduced after an apartment block partially collapsed following minor tremors. Engineers later found that the building's supporting columns had been weakened by years of unauthorised renovation.“ According to the passage, the collapse of the apartment block ----.",
+     "o": [
+      "was caused entirely by a powerful and completely unexpected earthquake",
+      "happened despite annual inspections carried out by engineers",
+      "led to a ban on all buildings over four storeys in the town",
+      "was partly the result of alterations made without permission",
+      "showed that renovations always make buildings stronger"
+     ],
+     "a": 3,
+     "e": "Mühendisler kolonların yıllarca izinsiz tadilatla zayıfladığını buldu; sarsıntılar 'minor' olarak nitelendirildiği için tamamen depreme bağlamak yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "„Plea bargaining allows a defendant to plead guilty in exchange for a lighter sentence or reduced charges. Supporters say it saves courts time and money. Critics, however, worry that innocent defendants may accept a deal simply to avoid the risk of a much harsher punishment at trial.“ It is clear from the passage that critics of plea bargaining are concerned that ----.",
+     "o": [
+      "it makes trials much longer and more expensive than before",
+      "it may pressure some innocent people into admitting guilt",
+      "defendants receive harsher sentences when they plead guilty",
+      "courts will no longer be able to try any serious cases",
+      "guilty defendants always refuse the deals that are offered"
+     ],
+     "a": 1,
+     "e": "Eleştirmenler masum sanıkların ağır ceza riskinden kaçmak için anlaşmayı kabul edebileceğinden endişe ediyor.",
+     "l": 1
+    },
+    {
+     "q": "„Wildfire smoke can travel thousands of kilometres. In recent years, cities far from any forest have recorded dangerous levels of air pollution because of fires burning in other regions or even other countries. Health officials warn that the fine particles in smoke can penetrate deep into the lungs.“ It can be understood from the passage that ----.",
+     "o": [
+      "only people living right next to forests are ever affected by wildfire smoke",
+      "smoke particles are too large to enter the human lungs",
+      "wildfires burning in other countries never affect air quality",
+      "the health effects of a wildfire are not limited to the area that burns",
+      "cities far from forests have the cleanest air in any season"
+     ],
+     "a": 3,
+     "e": "Duman binlerce kilometre taşınabildiğinden yangının sağlık etkisi yanan bölgeyle sınırlı değildir.",
+     "l": 1
+    },
+    {
+     "q": "„Fear of crime does not always reflect the actual level of crime. In the district of Harlow Vale, recorded offences fell for five consecutive years, yet surveys showed that residents felt less safe than before. Researchers linked this to extensive media coverage of a few serious incidents.“ The example of Harlow Vale is used to show that ----.",
+     "o": [
+      "perceptions of safety may be shaped more by media than by statistics",
+      "recorded offences in Harlow Vale rose for five years in a row",
+      "residents always feel safer when crime rates go down",
+      "the media rarely report serious incidents in small districts",
+      "surveys are a more accurate measure of crime than police records"
+     ],
+     "a": 0,
+     "e": "Suç azalmasına rağmen güvensizlik hissinin artması medyanın algıyı istatistiklerden daha çok etkileyebileceğini gösterir. Son şık parçada savunulmaz.",
+     "l": 3
+    },
+    {
+     "q": "„Traditional emergency drills often follow a fixed script, so participants know in advance what will happen. Some agencies have begun to use unannounced exercises that include unexpected complications, such as blocked exits or missing staff. These exercises are less comfortable, but they reveal weaknesses that scripted drills tend to hide.“ The author implies that scripted drills ----.",
+     "o": [
+      "are more effective because participants feel comfortable",
+      "may give organisations a false sense of readiness",
+      "always include complications such as blocked exits",
+      "have been abolished by all emergency agencies",
+      "reveal more weaknesses than unannounced exercises"
+     ],
+     "a": 1,
+     "e": "Senaryolu tatbikatların zayıflıkları gizleme eğiliminde olduğu söyleniyor; bu, kurumlara yanlış bir hazırlıklılık hissi verebileceğini ima eder.",
+     "l": 3
+    },
+    {
+     "q": "„Not all prisoners who are released early go on to reoffend. In a fictional study of 1,200 released inmates in the province of Ardena, those who were given help finding housing and work were half as likely to return to prison within two years as those who received no support.“ According to the passage, support after release ----.",
+     "o": [
+      "doubled the number of former inmates who went back to prison",
+      "appeared to reduce the likelihood of returning to prison",
+      "had no measurable effect on the behaviour of former inmates",
+      "was given only to inmates who had committed minor offences",
+      "made it harder for former inmates to find work and housing"
+     ],
+     "a": 1,
+     "e": "Destek alanların cezaevine dönme olasılığı yarıya düşmüş; yani destek dönme olasılığını azaltmış görünüyor.",
+     "l": 1
+    },
+    {
+     "q": "„Satellite images have transformed disaster response. Within hours of a major flood, analysts can compare images taken before and after the event to identify which roads are under water and which villages have been cut off. This allows rescue teams to plan routes and prioritise areas in greatest need.“ The passage is mainly about ----.",
+     "o": [
+      "why floods have become more common in recent decades",
+      "the high cost of launching satellites into orbit",
+      "how villages can protect themselves against floods",
+      "the dangers that rescue teams face on flooded roads",
+      "how satellite imagery helps rescuers make better decisions"
+     ],
+     "a": 4,
+     "e": "Parçanın ana konusu uydu görüntülerinin afet müdahalesinde karar vermeyi nasıl kolaylaştırdığıdır.",
+     "l": 1
+    },
+    {
+     "q": "„The right to remain silent protects suspects from being forced to incriminate themselves. However, this right is meaningful only if suspects are informed of it. For this reason, many legal systems require officers to explain this right before any questioning begins.“ It can be inferred from the passage that ----.",
+     "o": [
+      "suspects are not allowed to remain silent during questioning",
+      "a right that a suspect does not know about offers little protection",
+      "officers should explain the suspect's rights only after questioning has ended",
+      "most suspects prefer to incriminate themselves voluntarily",
+      "the right to remain silent applies only to serious crimes"
+     ],
+     "a": 1,
+     "e": "Hakkın ancak bilindiğinde anlamlı olduğu söyleniyor; bilinmeyen hak az koruma sağlar.",
+     "l": 3
+    },
+    {
+     "q": "„Cities built on river deltas face a double threat. Rising sea levels push salt water inland, while the extraction of groundwater causes the land itself to sink. In some districts, the ground is subsiding faster than the sea is rising.“ According to the passage, in some delta districts ----.",
+     "o": [
+      "groundwater extraction has stopped the land from sinking",
+      "the sea level is rising considerably faster than the land is subsiding",
+      "salt water no longer reaches the inland areas",
+      "the land is rising because of increased rainfall",
+      "the sinking of the land is a more rapid process than sea-level rise"
+     ],
+     "a": 4,
+     "e": "Parça bazı bölgelerde zeminin denizin yükselmesinden daha hızlı çöktüğünü söylüyor.",
+     "l": 3
+    },
+    {
+     "q": "„Many online scams follow a similar pattern. The victim first receives a message that creates a sense of urgency, such as a warning that a bank account will be closed. The message then directs the victim to a fake website where personal details are requested. Experts advise people to pause and verify any message that demands immediate action.“ The main purpose of the passage is to ----.",
+     "o": [
+      "explain how and why banks close accounts that are no longer being used",
+      "argue that all online messages from banks are genuine",
+      "describe how experts build websites for banks",
+      "describe a common fraud technique and suggest how to avoid it",
+      "encourage people to respond to urgent messages quickly"
+     ],
+     "a": 3,
+     "e": "Parça yaygın bir dolandırıcılık kalıbını anlatıp mesajı doğrulama tavsiyesi veriyor.",
+     "l": 1
+    },
+    {
+     "q": "„Although emergency shelters are vital after disasters, they can create problems of their own. Crowded conditions make it easy for infectious diseases to spread, and the lack of privacy can increase stress. Planners are therefore paying more attention to sanitation, space and the needs of families with small children.“ It is stated in the passage that emergency shelters ----.",
+     "o": [
+      "are no longer considered necessary after major disasters",
+      "always provide enough privacy and comfort for every family that uses them",
+      "prevent the spread of infectious diseases completely",
+      "can pose health and psychological risks if poorly organised",
+      "are designed only for families with small children"
+     ],
+     "a": 3,
+     "e": "Parça barınaklardaki kalabalığın hastalık yayılmasına, mahremiyet eksikliğinin strese yol açtığını söylüyor.",
+     "l": 2
+    },
+    {
+     "q": "„In the fictional state of Norland, the introduction of a lower speed limit in residential streets was followed by a significant drop in pedestrian injuries. However, the government simultaneously launched a road safety campaign in schools and installed new pedestrian crossings.“ The author would most probably agree that ----.",
+     "o": [
+      "the fall in injuries cannot be attributed with certainty to the speed limit alone",
+      "the speed limit was the only reason for the drop in pedestrian injuries",
+      "school campaigns have no effect on children's behaviour on the roads",
+      "pedestrian crossings increase the number of road injuries",
+      "the lower speed limit led to more injuries in residential streets"
+     ],
+     "a": 0,
+     "e": "Aynı dönemde başka önlemler de alındığından düşüşü yalnızca hız sınırına bağlamak kesin değildir; yazar bu nedenle 'However' ile uyarıyor.",
+     "l": 3
+    },
+    {
+     "q": "„Arson investigators look for clues that a fire was started deliberately. Multiple points of origin, the presence of accelerants such as petrol, and signs of forced entry can all suggest arson. Nevertheless, investigators must be careful, because some accidental fires can produce patterns that resemble those of deliberate ones.“ It is clear from the passage that ----.",
+     "o": [
+      "some signs of arson can occasionally be misleading",
+      "accidental fires never leave any patterns behind",
+      "petrol is always present at the scene of accidental fires",
+      "investigators can easily distinguish every type of fire",
+      "forced entry proves that a fire was accidental"
+     ],
+     "a": 0,
+     "e": "Bazı kaza yangınlarının kasıtlı yangınlara benzeyen izler bırakabileceği söylenerek işaretlerin yanıltıcı olabileceği belirtiliyor.",
+     "l": 2
+    },
+    {
+     "q": "„Mediation is increasingly used to resolve neighbourhood disputes, such as complaints about noise or boundaries. A neutral mediator helps both sides express their concerns and search for a solution. Unlike a court, the mediator does not impose a decision; any agreement must be accepted voluntarily by the parties.“ According to the passage, a mediator ----.",
+     "o": [
+      "acts exactly like a judge and imposes a binding decision on both of the sides",
+      "represents one side of the dispute against the other",
+      "deals only with serious criminal cases",
+      "helps the parties reach an agreement but cannot force them to accept one",
+      "decides which party is responsible for the noise"
+     ],
+     "a": 3,
+     "e": "Arabulucu tarafsızdır ve karar dayatmaz; anlaşma tarafların gönüllü kabulüne bağlıdır.",
+     "l": 1
+    },
+    {
+     "q": "„Early warning systems are only as effective as the response they trigger. In several fictional case studies, sirens sounded on time, yet many residents ignored them because previous false alarms had made them sceptical. Building public trust is therefore as important as installing technology.“ The passage suggests that ----.",
+     "o": [
+      "sirens are no longer used in any early warning systems",
+      "residents ignore sirens because they cannot hear them",
+      "technology alone is enough to protect people from all kinds of natural disasters",
+      "repeated false alarms may weaken public reactions to genuine warnings",
+      "false alarms make residents more likely to obey warnings"
+     ],
+     "a": 3,
+     "e": "Önceki yanlış alarmlar halkı kuşkucu yapmış ve gerçek uyarıları görmezden gelmelerine neden olmuş.",
+     "l": 2
+    },
+    {
+     "q": "„Investigators sometimes describe digital devices as 'silent witnesses'. A phone may record where its owner went, whom they called and when they were active. Unlike human witnesses, however, these devices can be manipulated, and data may be lost if they are not handled correctly.“ The author uses the phrase 'silent witnesses' to emphasise that digital devices ----.",
+     "o": [
+      "can provide valuable information about past events",
+      "are more reliable than human witnesses in every case",
+      "cannot be used as evidence in criminal courts",
+      "never record information about their owners' movements",
+      "should always be left untouched by investigators"
+     ],
+     "a": 0,
+     "e": "'Sessiz tanık' benzetmesi cihazların geçmiş olaylar hakkında bilgi sağladığını vurgular; parça aynı zamanda manipüle edilebildiklerini söylediği için 'her durumda daha güvenilir' şıkkı yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "„The fictional coastal town of Port Elsin once relied entirely on a sea wall for protection. After a storm surge overtopped the wall, the town adopted a mixed strategy: it raised critical buildings, restored dunes and created areas that could flood safely. Officials now speak of 'living with water' rather than 'keeping it out'.“ The change in Port Elsin's approach reflects ----.",
+     "o": [
+      "a decision to build a much higher sea wall",
+      "the belief that storm surges no longer occur",
+      "a plan to move the entire town further inland",
+      "the complete removal of the town's dunes",
+      "a shift from resisting flooding to managing it"
+     ],
+     "a": 4,
+     "e": "'Suyu dışarıda tutmak' yerine 'suyla yaşamak' ifadesi selle mücadeleden onu yönetmeye geçişi anlatır.",
+     "l": 3
+    },
+    {
+     "q": "„Many people believe that tougher punishments are the most effective way to reduce crime. ----. For example, the likelihood of being caught appears to deter offenders far more than the length of the sentence they might receive.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Research, however, suggests that certainty of punishment matters more than its severity",
+      "Indeed, most countries have recently doubled the average length of their prison sentences",
+      "Prisons were originally designed to hold people awaiting trial",
+      "Therefore, the length of the sentence is the only factor that matters",
+      "Offenders rarely think about the possibility of being caught"
+     ],
+     "a": 0,
+     "e": "Sonraki cümle 'For example, the likelihood of being caught...' örneğini veriyor; boşluk cezanın kesinliğinin şiddetinden önemli olduğu genellemesini içermelidir.",
+     "l": 2
+    },
+    {
+     "q": "„When an earthquake strikes, the instinct of many people is to run outside. ----. Experts therefore recommend that people drop to the ground, take cover under sturdy furniture and hold on until the shaking stops.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Yet falling glass and debris near the exits cause many injuries",
+      "Most buildings in earthquake zones are built of wood and stone",
+      "Earthquakes are measured with instruments called seismographs",
+      "Running outside is the safest thing to do during the shaking",
+      "Some animals seem to sense earthquakes before they happen"
+     ],
+     "a": 0,
+     "e": "'therefore recommend ... take cover' sonucu dışarı koşmanın tehlikeli olduğunu söyleyen bir gerekçe ister: çıkışlarda düşen cam ve molozlar.",
+     "l": 1
+    },
+    {
+     "q": "„----. Some stolen artworks are kept hidden for decades, while others are used as collateral in drug or weapons deals. Only a small proportion are ever recovered.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Stolen paintings rarely end up hanging on a private collector's wall",
+      "Many museums offer free entry on certain days of the week",
+      "Most stolen paintings are recovered within a few days",
+      "Art collectors usually buy works directly from the artists",
+      "Paintings by famous artists are rarely stolen from museums"
+     ],
+     "a": 0,
+     "e": "Sonraki cümleler çalınan eserlerin gizlendiğini ya da teminat olarak kullanıldığını anlatıyor; giriş cümlesi bu yaygın 'koleksiyoncu duvarı' inancını düzeltmelidir. 'recovered within a few days' son cümleyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "„In the fictional city of Kestrel Bay, emergency calls about minor problems were overwhelming the system. ----. Within a year, the number of non-urgent calls to the emergency line had fallen by almost forty per cent.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "The emergency line was closed to all callers for a full year",
+      "Most callers reported serious road accidents and life-threatening injuries",
+      "Officials decided to hire fewer operators to save money",
+      "Residents were encouraged to call the emergency line more often",
+      "The city responded by setting up a separate number for non-urgent matters"
+     ],
+     "a": 4,
+     "e": "Sonuç cümlesi acil olmayan çağrıların azaldığını söylüyor; boşluk bunu sağlayan önlemi (ayrı bir hat) vermelidir.",
+     "l": 1
+    },
+    {
+     "q": "„Jury members are usually instructed not to read news reports about the case they are hearing. ----. Their verdict must be based solely on the evidence presented in court.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Many jurors find it difficult to take time off work for a trial",
+      "This is because media coverage may contain information that is inaccurate or inadmissible",
+      "Newspapers rarely report on criminal trials these days",
+      "Jurors are therefore encouraged to discuss the case with journalists",
+      "Juries were first used in criminal trials many centuries ago"
+     ],
+     "a": 1,
+     "e": "Boşluk talimatın gerekçesini vermeli; sonraki cümle kararın yalnız mahkemedeki delile dayanması gerektiğini söyleyerek bunu destekliyor.",
+     "l": 3
+    },
+    {
+     "q": "„Avalanches can be triggered by natural causes, such as heavy snowfall or rising temperatures. ----. In fact, in most avalanche accidents involving skiers, the victims or members of their group set off the slide themselves.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "However, human activity is often the decisive factor",
+      "Avalanches rarely occur in areas visited by skiers",
+      "Snowfall is heaviest in the middle of winter",
+      "Skiers are always warned before they set off",
+      "Therefore, natural causes explain nearly all accidents"
+     ],
+     "a": 0,
+     "e": "'In fact ... set off the slide themselves' cümlesi insan etkisini vurgulayan bir önceki cümle ister: 'However, human activity is often the decisive factor'.",
+     "l": 2
+    },
+    {
+     "q": "„Identity theft no longer requires stolen wallets or documents. ----. Criminals can then use this information to open bank accounts or apply for loans in the victim's name.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Wallets have become much smaller, thinner and lighter in recent years, so few are stolen",
+      "Most banks no longer offer loans to new customers",
+      "Personal details are now often gathered from social media profiles and data leaks",
+      "Victims usually notice the theft immediately",
+      "Identity cards were introduced in many countries long ago"
+     ],
+     "a": 2,
+     "e": "Sonraki cümledeki 'this information' boşlukta bilginin nasıl toplandığından söz edilmesini gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "„For decades, traffic police relied on officers with handheld radar guns to catch speeding drivers. ----. Some critics, however, argue that such cameras are used to raise revenue rather than to improve safety.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Today, automatic speed cameras perform much of this task",
+      "Radar guns were first developed for military purposes",
+      "Speeding is a major cause of road accidents",
+      "Officers no longer patrol the roads at night",
+      "Drivers always respect the speed limits on motorways"
+     ],
+     "a": 0,
+     "e": "Sonraki cümle 'such cameras' diyerek kameralara gönderme yapıyor; boşlukta kameralardan söz edilmelidir.",
+     "l": 1
+    },
+    {
+     "q": "„In the aftermath of a disaster, survivors often receive large donations of clothing and household items. ----. Aid organisations therefore usually ask the public to donate money, which allows them to buy exactly what is needed locally.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Much of this material, however, is unsuitable and must be sorted, stored or even destroyed",
+      "Most survivors prefer second-hand clothes to new ones",
+      "Donations of clothing are always sorted and distributed to the survivors within just a few hours",
+      "Household items are rarely damaged by floods or earthquakes",
+      "Aid organisations were founded to collect used clothing"
+     ],
+     "a": 0,
+     "e": "'therefore ask ... to donate money' sonucu, eşya bağışlarının sorun yarattığını söyleyen bir gerekçeye dayanmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "„The fictional city of Marrowgate installed hundreds of new street lights in its old town. ----. Researchers believe that brighter streets increased the number of people walking at night, which in turn made offenders feel more likely to be seen.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Many of the lights stopped working after only a few weeks",
+      "The old town is famous for its narrow streets and old houses",
+      "Robberies in the area increased sharply in the months immediately following the installation",
+      "Researchers were unable to find any data about the old town",
+      "Over the following two years, reported street robberies in the area fell noticeably"
+     ],
+     "a": 4,
+     "e": "Sonraki cümle bir azalmanın nedenini açıklıyor; boşlukta soygunların azaldığı bilgisi olmalıdır. 'increased sharply' açıklamayla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "„----. Some victims never report the crime, others report it to a different authority, and certain offences are not recorded consistently. As a result, the official figures should be interpreted with caution.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Crime statistics published by the police are always perfectly accurate and complete",
+      "Official crime statistics do not always reflect the true level of crime",
+      "The police record every crime that takes place in the city",
+      "Victims of crime should always contact the police directly",
+      "Most offences are committed by a small group of people"
+     ],
+     "a": 1,
+     "e": "Sonraki cümleler kayıtların eksik olabileceğini anlatıyor ve resmî rakamların dikkatle yorumlanması gerektiği sonucuna varıyor; boşluk bu ana fikri vermelidir.",
+     "l": 2
+    },
+    {
+     "q": "„Tornado sirens are designed to warn people who are outdoors. ----. For this reason, residents are advised to have a weather radio or a mobile alert service as well.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "They are tested once a month in many towns",
+      "Inside a well-insulated house, they may not be heard at all",
+      "Tornadoes usually form during spring and summer",
+      "They are loud enough to wake everyone in the town",
+      "Residents rarely go outside during the summer"
+     ],
+     "a": 1,
+     "e": "'For this reason ... a weather radio' önerisi, sirenlerin ev içinde duyulmayabileceği bilgisine dayanır. 'loud enough to wake everyone' bu öneriyi gereksiz kılar.",
+     "l": 2
+    },
+    {
+     "q": "„Organised crime groups have long exploited weaknesses in international trade. ----. By the time inspectors detect the problem, the goods have often passed through several countries.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Most ports are now closed to international shipping",
+      "Illegal goods are frequently hidden among legitimate cargo in shipping containers",
+      "International trade has grown steadily since the 1950s",
+      "Customs officers inspect every single container arriving at the port in great detail",
+      "Organised crime groups rarely use ships to transport goods"
+     ],
+     "a": 1,
+     "e": "Sonraki cümle malların birkaç ülkeden geçtikten sonra fark edildiğini söylüyor; boşluk yasa dışı malların meşru yük arasında saklandığını anlatmalıdır. 'inspect every container' son cümleyle çelişir.",
+     "l": 3
+    },
+    {
+     "q": "„Psychologists have found that people in a crowd are sometimes less likely to help a person in distress. ----. This phenomenon has important implications for public safety campaigns.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Crowds are usually found in city centres and stadiums",
+      "People in crowds always act faster and more decisively than those who are on their own",
+      "Each individual may assume that someone else will take responsibility",
+      "Psychology became a separate science in the 19th century",
+      "Public safety campaigns are expensive to organise"
+     ],
+     "a": 2,
+     "e": "Boşluk kalabalıkta yardım etmeme eğiliminin nedenini (sorumluluğun dağılması) vermeli; sonraki cümle 'This phenomenon' ile buna gönderme yapar.",
+     "l": 3
+    },
+    {
+     "q": "„Courts have traditionally relied on paper files that are physically moved from one office to another. ----. Supporters of digital case management claim that it could cut waiting times for hearings by months.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Paper files are still the safest way to store documents",
+      "Judges usually prefer to read cases on a computer",
+      "Courts in most countries were built in the 19th century",
+      "This system is slow, and documents are sometimes lost or misplaced",
+      "Hearings are rarely delayed in courts that use paper files"
+     ],
+     "a": 3,
+     "e": "Sonraki cümle dijital sistemin bekleme sürelerini kısaltacağını söylüyor; boşluk kâğıt sistemin yavaş ve sorunlu olduğunu belirtmelidir.",
+     "l": 2
+    },
+    {
+     "q": "„Drones are increasingly used in search and rescue operations. ----. They can also be fitted with thermal cameras that detect body heat at night or in thick vegetation.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Drones were originally developed for use in agriculture",
+      "They can cover large areas quickly without putting rescuers at risk",
+      "Many countries have banned drones near airports",
+      "Rescuers generally prefer to search on foot whenever the terrain makes it possible",
+      "Thermal cameras are very expensive to repair"
+     ],
+     "a": 1,
+     "e": "Sonraki cümle 'also' ile ikinci bir avantaj ekliyor; boşlukta ilk avantaj (geniş alanı hızla ve risksiz taraması) bulunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "„A common myth holds that people must wait 24 hours before reporting a person missing. ----. In fact, the first few hours are often the most important in finding a missing person safely.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "This rule is strictly enforced by most police forces",
+      "In reality, most police forces accept such reports immediately",
+      "Missing persons usually return home within a week",
+      "Many people go missing during the summer holidays",
+      "Reporting a person missing requires a lawyer"
+     ],
+     "a": 1,
+     "e": "Boşluk mitin doğru olmadığını belirtmeli; sonraki cümle 'In fact' ile ilk saatlerin önemini vurgulayarak bunu destekliyor.",
+     "l": 1
+    },
+    {
+     "q": "„Rising temperatures are lengthening the wildfire season in many regions. ----. This leaves firefighting services with less time to rest, train and repair equipment.“ Boşluğa en uygun cümle hangisidir?",
+     "o": [
+      "Fires that were once limited to a few summer months now break out in spring and autumn as well",
+      "Firefighters are now trained to work only during the winter",
+      "Wildfires have become less frequent and less intense",
+      "Most forests are located far from cities and roads",
+      "Spring is the coolest season in most of these regions"
+     ],
+     "a": 0,
+     "e": "Sonraki cümle itfaiyenin dinlenme süresinin kısaldığını söylüyor; boşluk yangın mevsiminin uzadığını somutlaştırmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "„The suspect was by no means the only person with a motive to commit the crime.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The suspect was the only person who had any reason at all to commit the crime.",
+      "Nobody except the suspect could have committed the crime.",
+      "The suspect had no motive to commit the crime.",
+      "The crime was committed for no obvious reason.",
+      "Several other people also had a reason to commit the crime."
+     ],
+     "a": 4,
+     "e": "by no means the only = kesinlikle tek kişi değil; başka kişilerin de güdüsü vardı.",
+     "l": 1
+    },
+    {
+     "q": "„Had it not been for the quick reaction of the neighbours, the fire would have spread to the whole building.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The fire spread to the whole building in spite of the neighbours' quick and brave reaction to it.",
+      "The neighbours reacted quickly because the fire had spread to the whole building.",
+      "The neighbours' quick reaction prevented the fire from spreading to the whole building.",
+      "The neighbours did not react quickly enough to stop the fire.",
+      "If the neighbours react quickly, the fire will not spread."
+     ],
+     "a": 2,
+     "e": "Had it not been for ... = ... olmasaydı; yangının yayılmamasını komşuların hızlı tepkisi sağladı.",
+     "l": 3
+    },
+    {
+     "q": "„Few of the residents took the flood warning seriously.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Most of the residents did not pay serious attention to the flood warning.",
+      "A fair number of the residents took the flood warning seriously and left their homes early.",
+      "Almost all the residents took the flood warning seriously.",
+      "The residents were warned about the flood a few times.",
+      "None of the residents heard the flood warning."
+     ],
+     "a": 0,
+     "e": "Few = çok az (olumsuz anlam): sakinlerin çoğu uyarıyı ciddiye almadı. 'None ... heard' anlamı aşırı genişletir.",
+     "l": 3
+    },
+    {
+     "q": "„The court's decision came as no surprise to the legal experts.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The legal experts were completely shocked when they heard the court's decision.",
+      "The court surprised the legal experts by delaying its decision.",
+      "The legal experts did not know about the court's decision.",
+      "The court's decision was criticised by most legal experts.",
+      "The legal experts had expected the court to reach that decision."
+     ],
+     "a": 4,
+     "e": "came as no surprise = şaşırtıcı olmadı; uzmanlar bu kararı bekliyordu.",
+     "l": 1
+    },
+    {
+     "q": "„No sooner had the alarm gone off than the security guards sealed the exits.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The security guards sealed the exits a long time after the alarm had gone off.",
+      "The alarm went off when the security guards sealed the exits.",
+      "The security guards sealed the exits as soon as the alarm went off.",
+      "The security guards could not seal the exits because the alarm went off.",
+      "Before the alarm went off, the exits had been sealed."
+     ],
+     "a": 2,
+     "e": "No sooner ... than ... = -ir -mez: alarm çalar çalmaz çıkışlar kapatıldı. İkinci şık sırayı ters çevirir.",
+     "l": 2
+    },
+    {
+     "q": "„It is highly unlikely that the bridge will be reopened before the end of the year.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The bridge will most probably be reopened well before the end of the year.",
+      "The bridge will almost certainly remain closed until the end of the year.",
+      "The bridge was reopened at the end of last year.",
+      "It is certain that the bridge will never be reopened.",
+      "Nobody knows whether the bridge was closed this year."
+     ],
+     "a": 1,
+     "e": "highly unlikely = pek olası değil; köprü büyük olasılıkla yıl sonuna kadar kapalı kalacak. 'never be reopened' kesinliği abartır.",
+     "l": 2
+    },
+    {
+     "q": "„The investigators could not have identified the forger without the help of a handwriting expert.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The investigators identified the forger easily before the handwriting expert even arrived at the station.",
+      "The handwriting expert identified the investigators instead of the forger.",
+      "It was only with a handwriting expert's help that the investigators identified the forger.",
+      "The investigators failed to identify the forger despite expert help.",
+      "The forger was helped by a handwriting expert."
+     ],
+     "a": 2,
+     "e": "could not have ... without = ... olmadan yapamazlardı; kalpazanı ancak uzman yardımıyla teşhis ettiler.",
+     "l": 3
+    },
+    {
+     "q": "„However hard the rescuers tried, they could not reach the trapped miners before nightfall.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Despite all their efforts, the rescuers failed to reach the trapped miners before it got dark.",
+      "The rescuers did not try very hard, so they reached the miners only after nightfall.",
+      "The rescuers reached the trapped miners easily before nightfall.",
+      "The miners were trapped because the rescuers arrived after dark.",
+      "The rescuers tried hard to leave the mine before nightfall."
+     ],
+     "a": 0,
+     "e": "However hard ... tried = ne kadar uğraşsalar da: tüm çabalarına rağmen karanlık çökmeden ulaşamadılar.",
+     "l": 2
+    },
+    {
+     "q": "„The new law is not so much a solution to the problem as a temporary measure.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The new law is both a temporary measure and a lasting, comprehensive solution to the problem.",
+      "The new law is a permanent solution rather than a temporary measure.",
+      "The new law is more of a short-term measure than a real solution to the problem.",
+      "The problem was solved temporarily before the new law was passed.",
+      "The new law will be replaced by a temporary measure."
+     ],
+     "a": 2,
+     "e": "not so much A as B = A'dan çok B: yasa gerçek bir çözümden çok geçici bir önlemdir.",
+     "l": 3
+    },
+    {
+     "q": "„The witness's account is consistent with the forensic evidence found at the scene.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The witness's account and the forensic evidence found at the scene contradict each other.",
+      "The forensic evidence found at the scene supports what the witness said.",
+      "The witness found the forensic evidence at the scene.",
+      "No forensic evidence was found at the scene to check the account.",
+      "The witness described the forensic evidence in detail."
+     ],
+     "a": 1,
+     "e": "be consistent with = ile tutarlı; adli deliller tanığın anlattıklarını destekliyor.",
+     "l": 1
+    },
+    {
+     "q": "„Only when the water had receded were the residents allowed back into their homes.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The residents returned home while the water was still rising quickly.",
+      "The residents were allowed to return home before the water receded.",
+      "The residents were not allowed to return home until the water had gone down.",
+      "The water receded only after the residents had returned home.",
+      "The residents refused to return home even after the water receded."
+     ],
+     "a": 2,
+     "e": "Only when ... were they allowed = ancak ... olduğunda izin verildi; su çekilene kadar izin verilmedi (not ... until).",
+     "l": 3
+    },
+    {
+     "q": "„There is little point in installing alarms if nobody responds when they go off.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Installing alarms is almost useless if no one reacts to them.",
+      "Alarms are useful even if no one ever reacts to them when they go off.",
+      "Alarms should only be installed in places where people respond quickly.",
+      "Nobody responds to alarms because they are installed incorrectly.",
+      "There are only a few alarms that go off without a reason."
+     ],
+     "a": 0,
+     "e": "There is little point in = pek anlamı yoktur; kimse tepki vermiyorsa alarm kurmak neredeyse yararsızdır.",
+     "l": 3
+    },
+    {
+     "q": "„The defendant denied having been anywhere near the warehouse on the night of the robbery.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The defendant openly admitted that he had been very near the warehouse on the night of the robbery.",
+      "The defendant said that he had robbed the warehouse at night.",
+      "The defendant claimed that he had not been close to the warehouse on the night of the robbery.",
+      "The defendant denied that the warehouse had been robbed.",
+      "Someone saw the defendant near the warehouse that night."
+     ],
+     "a": 2,
+     "e": "denied having been ... = ... bulunduğunu inkâr etti; yani yakınında olmadığını iddia etti. Uzunluk farklı olsa da anlam eşdeğerdir.",
+     "l": 2
+    },
+    {
+     "q": "„It was such a powerful storm that even the emergency shelters suffered damage.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The storm was powerful, but the emergency shelters were not damaged in any way at all.",
+      "The emergency shelters were damaged before the storm arrived.",
+      "The storm was so powerful that the emergency shelters were damaged too.",
+      "Even a powerful storm could not damage the emergency shelters.",
+      "The emergency shelters were built to resist such a powerful storm."
+     ],
+     "a": 2,
+     "e": "such a + sıfat + isim + that = so + sıfat + that: fırtına o kadar güçlüydü ki barınaklar bile hasar gördü.",
+     "l": 1
+    },
+    {
+     "q": "„You needn't have called an ambulance; the injury was only minor.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "You should have called an ambulance immediately, as the injury was very serious.",
+      "You didn't call an ambulance although the injury was serious.",
+      "It was unnecessary to call an ambulance because the injury was not serious.",
+      "The ambulance arrived too late to treat the minor injury.",
+      "You must call an ambulance even for minor injuries."
+     ],
+     "a": 2,
+     "e": "needn't have + V3 = yapılan bir şeyin gereksiz olduğu: ambulans çağrıldı ama gerek yoktu.",
+     "l": 3
+    },
+    {
+     "q": "„Hardly any of the stolen jewellery has been recovered so far.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "Almost none of the stolen jewellery has been found yet.",
+      "Most of the stolen jewellery has already been found and returned to its rightful owners.",
+      "The stolen jewellery was hard to recover because it was hidden.",
+      "All of the stolen jewellery has been recovered so far.",
+      "The jewellery was hardly stolen at all."
+     ],
+     "a": 0,
+     "e": "Hardly any = neredeyse hiç; çalınan mücevherlerin neredeyse hiçbiri bulunamadı. 'hard to recover' farklı bir anlamdır.",
+     "l": 3
+    },
+    {
+     "q": "„The authorities would rather evacuate the area unnecessarily than risk people's lives.“ cümlesine anlamca en yakın cümle hangisidir?",
+     "o": [
+      "The authorities believe that evacuating the area is always more dangerous than staying at home.",
+      "The authorities prefer an unnecessary evacuation to putting lives in danger.",
+      "The authorities did not evacuate the area because it was unnecessary.",
+      "People's lives were put at risk by an unnecessary evacuation.",
+      "The authorities rarely evacuate areas that are at risk."
+     ],
+     "a": 1,
+     "e": "would rather A than B = B yerine A'yı tercih etmek: gereksiz tahliyeyi insanların hayatını riske atmaya tercih ederler.",
+     "l": 3
     }
    ]
   }

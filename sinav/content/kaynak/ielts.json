@@ -514,6 +514,591 @@
      "a": 0,
      "e": "'Mainly because of poor communication' = 'largely due to poor communication'. Lack of funding is explicitly ruled out ('not because of'); 'departments' alone is incomplete; 'poor departmental funding' mixes two ideas.",
      "l": 3
+    },
+    {
+     "q": "Form completion (ONE WORD AND/OR A NUMBER). Transcript (Part 1): 'So that's the Riverside Sports Centre, and you'd like the Wednesday swimming class. The class starts at quarter to seven in the evening.' Form: 'Class time: ______ p.m.' What should you write?",
+     "o": [
+      "7.15",
+      "6.45",
+      "7.45",
+      "6.15",
+      "quarter"
+     ],
+     "a": 1,
+     "e": "'Quarter to seven' means fifteen minutes before seven, so 6.45. 7.15 would be 'quarter past seven'. Writing 'quarter' alone does not give a time and ignores the 'p.m.' already printed on the form.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 1): 'The postcode is CB4 8RW — that's R for Robert, W for William.' Which answer is correct for 'Postcode: ______'?",
+     "o": [
+      "CB4 8RW",
+      "CB4 8RV",
+      "CB48 RW",
+      "CP4 8RW",
+      "CB4 8WR"
+     ],
+     "a": 0,
+     "e": "Speakers often confirm letters with a name ('R for Robert'). The order given is R then W, so CB4 8RW. 'CB4 8WR' reverses the letters, 'CP4' mishears B as P, and 'CB48 RW' moves the space, which changes the code.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 1): 'The deposit is normally fifty pounds, but for students it's reduced to thirty-five.' The caller is a student. Note: 'Deposit: £______' What should you write?",
+     "o": [
+      "35",
+      "50",
+      "15",
+      "30",
+      "85"
+     ],
+     "a": 0,
+     "e": "The general price (£50) is mentioned first, then the student price. The caller is a student, so the answer is 35. 15 is the difference between the two prices and 85 their sum; neither is stated as the deposit.",
+     "l": 1
+    },
+    {
+     "q": "Which word in a Part 1 form gap is most likely to need a CAPITAL letter or exact spelling given by the speaker?",
+     "o": [
+      "The word 'morning'",
+      "The name of a street",
+      "The number of nights",
+      "A common noun such as 'towel'",
+      "The colour of a bag"
+     ],
+     "a": 1,
+     "e": "Proper nouns such as street names are usually spelled out letter by letter in Part 1 and must be copied exactly. 'Morning', 'towel' and colours are common words, and a number of nights is written as a figure.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 2): 'Welcome to Hartwell Gardens. Before we set off, a quick word about facilities. Toilets are next to the car park, and the café — which serves hot food until two — is by the lake.' What is the speaker mainly doing?",
+     "o": [
+      "Explaining the history of the gardens",
+      "Giving practical information to visitors",
+      "Describing the plants in the lake",
+      "Advertising a new restaurant that has opened in town",
+      "Asking visitors to complete a survey"
+     ],
+     "a": 1,
+     "e": "Part 2 is often an everyday monologue such as a guide's talk. Here the guide lists facilities (toilets, café, opening details). The café is mentioned, but only as a facility inside the gardens, not as a new restaurant being advertised.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 1): 'Would you like to pay the whole amount now or just the booking fee?' 'Just the booking fee for now, please. I'll pay the rest when I arrive.' What will the caller pay today?",
+     "o": [
+      "The whole amount",
+      "Nothing at all",
+      "Only the booking fee",
+      "Half of the total price",
+      "The rest of the money"
+     ],
+     "a": 2,
+     "e": "The caller chooses 'just the booking fee for now' and says the rest will be paid on arrival. 'The rest of the money' is what will be paid later, which is the trap.",
+     "l": 1
+    },
+    {
+     "q": "Note completion (ONE WORD ONLY). Transcript: 'All participants should wear comfortable shoes, and you'll need to bring your own gloves — the garden tools can be quite rough.' Note: 'Bring: ______' What should you write?",
+     "o": [
+      "gloves",
+      "shoes",
+      "tools",
+      "garden",
+      "rough"
+     ],
+     "a": 0,
+     "e": "The speaker says 'bring your own gloves'. Shoes are something to wear, not something extra to bring in this context, and the tools are provided — they are only the reason for the gloves.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 1): 'I'm calling about the flat advertised in Tuesday's paper. Is it still available?' 'I'm afraid that one's gone, but we have a similar one on Park Road.' What is true about the flat in the advertisement?",
+     "o": [
+      "It is on Park Road",
+      "It is available on Tuesday",
+      "It is cheaper than the other flat",
+      "It has already been rented",
+      "It needs to be repaired"
+     ],
+     "a": 3,
+     "e": "'That one's gone' is an informal way of saying it is no longer available. The Park Road flat is a different property, and Tuesday refers to the day of the newspaper, not the date the flat is available.",
+     "l": 1
+    },
+    {
+     "q": "A speaker says 'two thousand and nineteen' in a recording. How should a candidate write this year on the answer sheet?",
+     "o": [
+      "2019",
+      "2190",
+      "20019",
+      "2009",
+      "2000 19"
+     ],
+     "a": 0,
+     "e": "'Two thousand and nineteen' is the British way of saying 2019. 2009 would be 'two thousand and nine'. Writing figures is safer than words because it avoids spelling mistakes.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 2): 'Car parking is free for the first hour. After that it costs one pound fifty for each additional hour.' A visitor parks for three hours. How much does the visitor pay?",
+     "o": [
+      "£4.50",
+      "£1.50",
+      "£6.00",
+      "£3.00",
+      "£2.50"
+     ],
+     "a": 3,
+     "e": "The first hour is free, so the visitor pays for two additional hours: 2 × £1.50 = £3.00. £4.50 wrongly charges all three hours, and £1.50 charges only one extra hour.",
+     "l": 1
+    },
+    {
+     "q": "Which instruction would make the answer 'a large map' WRONG for a note-completion gap?",
+     "o": [
+      "NO MORE THAN TWO WORDS",
+      "NO MORE THAN THREE WORDS",
+      "NO MORE THAN THREE WORDS AND/OR A NUMBER",
+      "NO MORE THAN FOUR WORDS",
+      "THREE WORDS AND/OR A NUMBER"
+     ],
+     "a": 0,
+     "e": "'A large map' contains three words, so it breaks a two-word limit. Some candidates leave out the article to stay within the limit, but they must still check what the gap needs; every other instruction allows three or more words.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 1): 'Is the hotel near the station?' 'Not really — it's about a twenty-minute walk, but there's a bus every ten minutes that stops right outside.' Which statement is correct?",
+     "o": [
+      "The hotel is next to the station",
+      "Buses to the hotel are frequent",
+      "The bus takes twenty minutes",
+      "Buses run every twenty minutes",
+      "There is no public transport"
+     ],
+     "a": 1,
+     "e": "Twenty minutes is the walking time; the bus comes 'every ten minutes', which is frequent. Mixing up the two numbers produces the trap options about twenty-minute buses.",
+     "l": 1
+    },
+    {
+     "q": "Map labelling. Transcript (Part 2): 'Facing the town hall, you'll see the library on the right-hand side. The post office is behind the library, so you'll need to walk round to the back.' Where is the post office?",
+     "o": [
+      "At the back of the library",
+      "Opposite the town hall",
+      "In front of the library",
+      "To the left of the town hall",
+      "Inside the town hall"
+     ],
+     "a": 0,
+     "e": "'Behind the library' means at the back of it. A common error is to choose the first building mentioned (the town hall). 'In front of' is the opposite of 'behind'.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 1): 'Could I have your mobile number?' 'Yes, it's oh-seven-nine-one-two, triple three, eight-six-oh.' How should the number be written?",
+     "o": [
+      "07912 33860",
+      "0791 2333860",
+      "07912 333860",
+      "07912 3338 60",
+      "79123 33860"
+     ],
+     "a": 2,
+     "e": "'Triple three' means three 3s, so after 07912 come 333 and then 860. Writing only two 3s is the classic error. Moving the spaces does not change the digits, but omitting the first 0 ('oh') does.",
+     "l": 1
+    },
+    {
+     "q": "Multiple choice. Transcript (Part 2): 'The tour lasts about ninety minutes, although if the weather is bad we usually shorten it to an hour.' How long does the tour normally last?",
+     "o": [
+      "Thirty minutes",
+      "One hour",
+      "Two hours",
+      "An hour and a half",
+      "Forty-five minutes"
+     ],
+     "a": 3,
+     "e": "Ninety minutes is an hour and a half; the one-hour version is only for bad weather. The question asks about the normal length, so 'one hour' is the trap.",
+     "l": 1
+    },
+    {
+     "q": "Transcript (Part 3): Student: 'Should we interview the shop owners first?' Tutor: 'I'd leave them until you've analysed the customer questionnaires — then you'll know what to ask.' What does the tutor recommend doing first?",
+     "o": [
+      "Interviewing the shop owners",
+      "Writing the final report",
+      "Analysing the questionnaires",
+      "Designing new questionnaires",
+      "Asking customers to visit the shops"
+     ],
+     "a": 2,
+     "e": "'I'd leave them until…' means postpone the interviews. The questionnaires should be analysed first. The student's suggestion (interviewing shop owners first) is the distractor because it is mentioned first.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 3): Student A: 'The reading list is enormous.' Student B: 'True, but Dr Evans said the first three articles are the essential ones; the rest are just background.' What does Student B suggest?",
+     "o": [
+      "Reading every article carefully",
+      "Focusing on a few key articles",
+      "Asking for a shorter list",
+      "Ignoring the reading list",
+      "Reading only background material"
+     ],
+     "a": 1,
+     "e": "Student B reports that only three articles are essential, implying they should concentrate on those. 'Reading only background material' reverses the priority described.",
+     "l": 2
+    },
+    {
+     "q": "Table completion (ONE WORD ONLY). Transcript (Part 4): 'The first settlers used timber for houses because it was plentiful. Later, as forests were cleared, clay became the main material, since it could be dug from the riverbanks.' Table: 'Later period — material: ______ — reason: easy to obtain locally'. What should you write?",
+     "o": [
+      "timber",
+      "riverbanks",
+      "forests",
+      "clay",
+      "houses"
+     ],
+     "a": 3,
+     "e": "The table row is about the later period. Clay replaced timber and was dug from riverbanks, which matches 'easy to obtain locally'. Timber belongs to the first period, and 'riverbanks' is the source, not the material.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 2): 'Volunteers don't need any previous experience. What we do ask is that you can commit to at least two afternoons a month and that you're comfortable working with elderly people.' Which is a requirement for volunteers?",
+     "o": [
+      "Regular availability",
+      "Previous experience",
+      "A medical qualification",
+      "A full-time timetable",
+      "Owning a car"
+     ],
+     "a": 0,
+     "e": "'Commit to at least two afternoons a month' is paraphrased as regular availability. Previous experience is explicitly NOT needed, which makes it the strongest trap.",
+     "l": 2
+    },
+    {
+     "q": "Which phrase in a recording most likely introduces the answer to a question that begins 'What was the main reason…'?",
+     "o": [
+      "'Another minor point is…'",
+      "'For example, in some cases…'",
+      "'But what really made the difference was…'",
+      "'Before I forget, the dates are…'",
+      "'That reminds me of a story from my student days…'"
+     ],
+     "a": 2,
+     "e": "'What really made the difference' signals the decisive factor, which matches 'main reason'. 'Another minor point' signals something less important, and the others introduce examples, practical details or digressions.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 1): 'We'd like the room for a party of thirty.' 'The Garden Room holds twenty-five, so you'd need the Main Hall. It's more expensive, though.' 'That's fine.' Which room will the caller book?",
+     "o": [
+      "The Main Hall",
+      "The Garden Room",
+      "Two Garden Rooms",
+      "A cheaper outdoor area",
+      "Neither room"
+     ],
+     "a": 0,
+     "e": "Thirty guests is more than the Garden Room's capacity of twenty-five, and the caller accepts the higher price ('That's fine'). The Garden Room is the distractor because it is mentioned first and by name.",
+     "l": 2
+    },
+    {
+     "q": "Sentence completion (NO MORE THAN TWO WORDS). Transcript (Part 4): 'Contrary to what many assume, the decline of the species was not caused by hunting but by the loss of nesting sites.' Sentence: 'The species declined mainly because of a loss of ______.' What should you write?",
+     "o": [
+      "hunting",
+      "the species",
+      "nesting sites",
+      "nesting",
+      "hunting by local people"
+     ],
+     "a": 2,
+     "e": "The speaker rejects hunting and gives 'loss of nesting sites' as the cause. 'Nesting' alone is incomplete and changes the meaning; 'many sites' is not in the recording.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 3): Tutor: 'How did the pilot study go?' Student: 'Well, the questions were fine, but we realised people needed far longer than ten minutes to finish.' What problem did the pilot study reveal?",
+     "o": [
+      "The questions were unclear",
+      "Too few people agreed to take part in it",
+      "The results were lost",
+      "The questionnaire took too long",
+      "The tutor disapproved of it"
+     ],
+     "a": 3,
+     "e": "People needed 'far longer than ten minutes', so the time required was the issue. The student explicitly says 'the questions were fine', which rules out unclear questions.",
+     "l": 2
+    },
+    {
+     "q": "Matching. Transcript (Part 3): 'Lena thinks the city museum should charge for entry to fund repairs. Omar, on the other hand, worries that a fee would keep families away.' Which view does Omar hold?",
+     "o": [
+      "The museum needs repairs urgently",
+      "Families should pay more",
+      "Entry fees at the museum are already far too high",
+      "A fee could reduce visitor numbers",
+      "The museum should close"
+     ],
+     "a": 3,
+     "e": "Omar 'worries that a fee would keep families away' — paraphrased as reducing visitors. The need for repairs is Lena's reason for charging, so it belongs to the other speaker.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 2): 'Originally the market was held every Saturday. For the last five years it has been on Sundays, but from next month it will move to Fridays.' When will the market be held next month?",
+     "o": [
+      "On Saturdays",
+      "On Sundays",
+      "On weekdays only",
+      "On Saturdays and Sundays",
+      "On Fridays"
+     ],
+     "a": 4,
+     "e": "Three days are mentioned in time order: past (Saturday), present (Sunday) and future (Friday). The question asks about next month, so Friday. Questions with a timeline often test whether you track tense.",
+     "l": 2
+    },
+    {
+     "q": "Flow-chart completion (ONE WORD ONLY). Transcript (Part 4): 'The leaves are picked by hand, then spread out in thin layers so that they lose moisture. Only after this withering stage are they rolled.' Flow-chart: 'picked → ______ → rolled'. What should you write?",
+     "o": [
+      "picking",
+      "withering",
+      "spreading",
+      "moisture",
+      "rolling"
+     ],
+     "a": 1,
+     "e": "The stage between picking and rolling is named 'this withering stage'. 'Layers' and 'moisture' describe the stage but are not its name, and they do not fit a flow-chart step as naturally.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 1): 'The course costs two hundred and forty pounds. Members of the library get a ten per cent discount.' The caller is a library member. How much will the course cost?",
+     "o": [
+      "£240",
+      "£230",
+      "£224",
+      "£216",
+      "£24"
+     ],
+     "a": 3,
+     "e": "Ten per cent of £240 is £24, so a member pays 240 − 24 = £216. £24 is only the discount, and £230 wrongly subtracts £10.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 3): Student: 'I was going to use the library's database, but it doesn't go back far enough. So I've had to contact the local newspaper archive instead.' Why did the student change data source?",
+     "o": [
+      "The library was closed",
+      "The archive was cheaper and closer to home",
+      "The tutor told her to",
+      "The newspaper contacted her",
+      "The database lacked older records"
+     ],
+     "a": 4,
+     "e": "'It doesn't go back far enough' means it does not contain older material. None of the other reasons is mentioned; 'the tutor told her to' is a common invented reason.",
+     "l": 2
+    },
+    {
+     "q": "Plan labelling. Transcript (Part 2): 'The science block is L-shaped. If you go in through the main entrance, the labs run along the long side on your left, and the short side, straight ahead at the end, holds the staff offices.' Where are the staff offices?",
+     "o": [
+      "On the left as you enter",
+      "Next to the main entrance",
+      "Along the long side of the block, on the left",
+      "At the far end, facing the entrance",
+      "Behind the main entrance"
+     ],
+     "a": 3,
+     "e": "The labs are along the long side on the left; the offices are 'straight ahead at the end', i.e. at the far end facing you as you enter. 'On the left' describes the labs.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 4): 'It is tempting to conclude that the bridge collapsed because of the storm. The storm was certainly the trigger, but engineers later found that corrosion had weakened the supports for years.' Which statement best reflects the speaker's view?",
+     "o": [
+      "The storm alone caused the collapse",
+      "The engineers built the bridge badly",
+      "The collapse could not be explained",
+      "The bridge had never been inspected",
+      "Corrosion was the underlying cause"
+     ],
+     "a": 4,
+     "e": "The lecturer distinguishes a trigger (the storm) from the long-term cause (corrosion). Choosing 'the storm alone' falls for the first idea mentioned. Poor construction and lack of inspection are not stated.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 3): Student A: 'Shall we say the results prove the hypothesis?' Student B: 'I'd be careful there — with only fifteen participants, I'd rather say they're consistent with it.' What is Student B's concern?",
+     "o": [
+      "The hypothesis is clearly wrong",
+      "There were too many participants",
+      "The results should not be reported",
+      "The data were collected incorrectly by the team",
+      "The sample is too small for a strong claim"
+     ],
+     "a": 4,
+     "e": "Student B objects to the word 'prove' because fifteen participants is a small sample, and suggests the more cautious 'consistent with'. B does not say the hypothesis is wrong or the data are faulty.",
+     "l": 3
+    },
+    {
+     "q": "Multiple choice with TWO answers. Transcript (Part 2): 'The new visitor centre has a larger shop and a children's play area. We'd hoped to add a cinema room, but that's been postponed, and the restaurant is staying in the old building.' Which TWO features does the new centre have? Choose the correct pair.",
+     "o": [
+      "a play area and a cinema room",
+      "a restaurant and a larger shop",
+      "a larger shop and a play area",
+      "a cinema room and a restaurant",
+      "a play area and a restaurant"
+     ],
+     "a": 2,
+     "e": "Only the shop and the children's play area are confirmed. The cinema room is postponed and the restaurant 'is staying in the old building', so both are deliberate distractors.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 4): 'Researchers once believed that the frogs disappeared because of pesticides. That explanation has not been ruled out entirely, but the evidence now points much more strongly to a fungal disease.' Which statement is accurate?",
+     "o": [
+      "Pesticides have been proved irrelevant",
+      "The fungus was identified first",
+      "The frogs are recovering",
+      "Pesticides remain a possible minor factor",
+      "Researchers now all agree on one single cause"
+     ],
+     "a": 3,
+     "e": "'Not been ruled out entirely' means pesticides are still possible, though less likely than the fungus. 'Proved irrelevant' overstates the speaker's claim; this kind of overstatement is a typical Part 4 trap.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 3): Tutor: 'Your graphs are clear, but I'm not sure the reader will see why they matter.' Student: 'So I should add more graphs?' Tutor: 'No — explain what each one shows about your question.' What does the tutor want the student to do?",
+     "o": [
+      "Add more graphs",
+      "Remove some graphs",
+      "Interpret the graphs for the reader",
+      "Make the graphs clearer and more colourful",
+      "Change the research question"
+     ],
+     "a": 2,
+     "e": "The tutor praises the clarity of the graphs but wants their significance explained. The student's misunderstanding ('add more graphs') is corrected with 'No', so it is the trap.",
+     "l": 3
+    },
+    {
+     "q": "Note completion (NO MORE THAN TWO WORDS). Transcript (Part 4): 'The early clocks were unreliable at sea because the motion of the ship disturbed the pendulum. The solution was to replace the pendulum with a spring mechanism.' Note: 'Problem at sea: ______ affected the pendulum.' What should you write?",
+     "o": [
+      "spring mechanism",
+      "early clocks",
+      "the sea",
+      "pendulum clocks",
+      "ship's motion"
+     ],
+     "a": 4,
+     "e": "The cause of the problem was 'the motion of the ship', which can be written in two words as 'ship's motion'. The spring mechanism was the solution, not the problem. 'The sea' is too vague and not what the speaker says.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 2): 'Tickets bought online are cheaper, although you can't get a refund. If you buy at the door, you pay five pounds more, but you can cancel up to a day before.' A listener wants the option to cancel. What should they do?",
+     "o": [
+      "Buy tickets online",
+      "Buy tickets at the door",
+      "Ask for a refund online",
+      "Cancel a day after buying",
+      "Buy both types of ticket"
+     ],
+     "a": 1,
+     "e": "Only door tickets can be cancelled (up to a day before), even though they cost more. Online tickets are cheaper but non-refundable, so a listener who focuses only on price chooses the trap.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 4): 'So far I've described what the farmers did. I now want to turn to the question of why they did it.' What will the next part of the lecture most likely contain?",
+     "o": [
+      "More examples of farming methods",
+      "A summary of the whole lecture",
+      "A description of modern farming methods in the region",
+      "Questions from the audience",
+      "Reasons for the farmers' practices"
+     ],
+     "a": 4,
+     "e": "The signpost 'turn to the question of why' announces a move from description to explanation. 'More examples of farming methods' continues the previous section, which the speaker says is finished.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 3): Student A: 'The case study really helped me understand the theory.' Student B: 'Same here, although I think it was a rather unusual case, so I'm not sure how far we can generalise from it.' What is Student B's attitude to the case study?",
+     "o": [
+      "Entirely unhelpful",
+      "Useful but of limited representativeness",
+      "Too difficult to understand",
+      "Typical of most situations",
+      "Far more valuable than the theory itself was"
+     ],
+     "a": 1,
+     "e": "B agrees it helped ('Same here') but adds a reservation: it was unusual, so generalising is risky. 'Typical of most situations' contradicts 'rather unusual'.",
+     "l": 3
+    },
+    {
+     "q": "Map labelling. Transcript (Part 2): 'From the car park, take the path north towards the lake. Just before you reach the water, there's a fork. The left branch goes to the bird hide; the right takes you round to the boathouse.' Walking north, on which side is the bird hide path?",
+     "o": [
+      "To the east",
+      "To the west",
+      "Directly north",
+      "To the south",
+      "Next to the car park"
+     ],
+     "a": 1,
+     "e": "Walking north, your left-hand side is west. The bird hide is on the left branch, so it lies to the west. The boathouse path is the right (east) branch.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 1): 'Can I book for the twelfth?' 'We're full on the twelfth, I'm afraid, and the thirteenth. The fourteenth is free, but only in the afternoon.' 'The afternoon's fine.' Which booking is made?",
+     "o": [
+      "The twelfth, in the morning",
+      "The thirteenth, in the afternoon",
+      "The fourteenth, in the morning",
+      "The twelfth, in the afternoon",
+      "The fourteenth, in the afternoon"
+     ],
+     "a": 4,
+     "e": "Two dates are full; the fourteenth is available in the afternoon only and the caller accepts it. Listeners who note only the first date requested choose the twelfth.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 4): 'Population in the valley rose steadily until about 1850, after which it fell by roughly a third over the next fifty years, largely because young people left to work in the factories.' Which summary is correct?",
+     "o": [
+      "The population rose throughout the century",
+      "Factories were built in the valley",
+      "Migration to industrial work caused a decline",
+      "The population fell by two-thirds",
+      "Older people left the valley to live with their families"
+     ],
+     "a": 2,
+     "e": "After 1850 the population fell by about a third because young people left for factory work — migration. 'By two-thirds' distorts the figure, and the factories were elsewhere, not in the valley.",
+     "l": 3
+    },
+    {
+     "q": "Summary completion with a box. Transcript (Part 4): 'The settlement was abandoned not suddenly but gradually, over roughly two centuries, as the soil became exhausted.' Summary: 'The settlement was abandoned in a ______ way.' Box: sudden, gradual, violent, temporary, planned. Which word fits?",
+     "o": [
+      "sudden",
+      "violent",
+      "temporary",
+      "planned",
+      "gradual"
+     ],
+     "a": 4,
+     "e": "The speaker explicitly contrasts 'not suddenly but gradually'. 'Sudden' is the word negated in the recording, so it is the trap. There is no evidence that the abandonment was planned or temporary.",
+     "l": 3
+    },
+    {
+     "q": "Which habit is most likely to cost marks in Part 4 note completion even when the candidate understands the lecture?",
+     "o": [
+      "Changing the speaker's word to a synonym",
+      "Writing the answer in pencil first",
+      "Predicting the word class before listening",
+      "Underlining key words in the notes",
+      "Checking that plural endings match"
+     ],
+     "a": 0,
+     "e": "In note completion the answer must use words from the recording; replacing them with a synonym (e.g. 'buildings' for 'structures') may be marked wrong. The other habits are recommended strategies.",
+     "l": 3
+    },
+    {
+     "q": "Transcript (Part 3): Student: 'I'd planned to do the presentation on solar power, but Kim's group has already chosen that, so I've gone for tidal energy.' Tutor: 'Good — there's less written on it, so you'll need to start early.' Why does the tutor tell the student to start early?",
+     "o": [
+      "Kim's group has chosen tidal energy",
+      "The presentation date has been moved",
+      "Fewer sources are available on the topic",
+      "Solar power is a more difficult topic",
+      "The student has already started"
+     ],
+     "a": 2,
+     "e": "'There's less written on it' means fewer sources, so research will take longer. Kim's group chose solar power, not tidal energy, and no date change is mentioned.",
+     "l": 2
+    },
+    {
+     "q": "Transcript (Part 4): 'The term \"keystone species\" comes from architecture: just as removing the central stone makes an arch collapse, removing such a species causes the whole community to change dramatically.' Why does the lecturer mention an arch?",
+     "o": [
+      "To describe an ancient building technique",
+      "To show that the species lives in ruins",
+      "To introduce a new topic on architecture",
+      "To criticise the name of the concept",
+      "To explain a term through an analogy"
+     ],
+     "a": 4,
+     "e": "The arch is a comparison that clarifies what 'keystone species' means. The lecture is about ecology; architecture is only the source of the image, so it does not introduce a new topic.",
+     "l": 3
     }
    ]
   },
@@ -1041,6 +1626,591 @@
      "a": 0,
      "e": "'Underestimated' means the impact is larger than people think, which agrees with 'more serious than generally recognised': YES. The point about emissions is a concession, not the writer's main claim.",
      "l": 3
+    },
+    {
+     "q": "Passage: 'Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island. Dark roofs and roads absorb sunlight during the day and release the heat slowly at night, so the difference is usually greatest after sunset. Planting trees and painting roofs in light colours have both been shown to lower local temperatures, although the cost of such measures varies widely between cities.' True/False/Not Given. Statement: 'Urban heat islands are usually most noticeable at night.'",
+     "o": [
+      "FALSE",
+      "NOT GIVEN",
+      "YES",
+      "NO",
+      "TRUE"
+     ],
+     "a": 4,
+     "e": "The passage says the difference 'is usually greatest after sunset', which matches 'most noticeable at night'. The paraphrase (after sunset = at night) is typical of TRUE statements.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island. Dark roofs and roads absorb sunlight during the day and release the heat slowly at night, so the difference is usually greatest after sunset. Planting trees and painting roofs in light colours have both been shown to lower local temperatures, although the cost of such measures varies widely between cities.' True/False/Not Given. Statement: 'Painting roofs in light colours is cheaper than planting trees.'",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN",
+      "NO",
+      "PARTLY TRUE"
+     ],
+     "a": 2,
+     "e": "Both measures are said to lower temperatures and their cost 'varies widely between cities', but the passage never compares the two costs. A comparison that is not made means NOT GIVEN, not FALSE.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island. Dark roofs and roads absorb sunlight during the day and release the heat slowly at night, so the difference is usually greatest after sunset. Planting trees and painting roofs in light colours have both been shown to lower local temperatures, although the cost of such measures varies widely between cities.' True/False/Not Given. Statement: 'Dark surfaces release the heat they absorb very quickly.'",
+     "o": [
+      "TRUE",
+      "NOT GIVEN",
+      "YES",
+      "FALSE",
+      "NO"
+     ],
+     "a": 3,
+     "e": "The passage says dark roofs and roads 'release the heat slowly at night'. 'Very quickly' contradicts this, so the statement is FALSE.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'For centuries, sailors relied on salted meat and dried biscuits on long voyages. Canning, developed in the early nineteenth century, allowed food to be sealed and heated so that it would keep for months. Early cans were so thick that they had to be opened with a hammer and chisel; a dedicated can opener did not become common until decades later. Today, critics point out that the linings of some cans may release chemicals into food, and manufacturers are under pressure to find alternatives.' According to the passage, why were early cans difficult to use?",
+     "o": [
+      "They released chemicals into the food",
+      "Sailors preferred salted meat and biscuits",
+      "They kept food fresh for only a few days",
+      "Their metal was very thick",
+      "Can openers were too expensive for most households"
+     ],
+     "a": 3,
+     "e": "The passage says early cans were 'so thick that they had to be opened with a hammer and chisel'. The chemical problem concerns some modern linings, and can openers are said to have appeared later, not to have been too expensive.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'For centuries, sailors relied on salted meat and dried biscuits on long voyages. Canning, developed in the early nineteenth century, allowed food to be sealed and heated so that it would keep for months. Early cans were so thick that they had to be opened with a hammer and chisel; a dedicated can opener did not become common until decades later. Today, critics point out that the linings of some cans may release chemicals into food, and manufacturers are under pressure to find alternatives.' True/False/Not Given. Statement: 'The can opener was invented at the same time as canning.'",
+     "o": [
+      "TRUE",
+      "NOT GIVEN",
+      "YES",
+      "NO",
+      "FALSE"
+     ],
+     "a": 4,
+     "e": "A dedicated can opener 'did not become common until decades later', which contradicts the idea that both appeared together. Note that the passage speaks of when openers became common; the statement is still incompatible with it.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'For centuries, sailors relied on salted meat and dried biscuits on long voyages. Canning, developed in the early nineteenth century, allowed food to be sealed and heated so that it would keep for months. Early cans were so thick that they had to be opened with a hammer and chisel; a dedicated can opener did not become common until decades later. Today, critics point out that the linings of some cans may release chemicals into food, and manufacturers are under pressure to find alternatives.' What is the writer's main purpose in the final sentence?",
+     "o": [
+      "To mention a current concern",
+      "To praise modern manufacturers",
+      "To explain how canning was invented",
+      "To argue that canning should be banned",
+      "To compare cans with dried biscuits"
+     ],
+     "a": 0,
+     "e": "The final sentence reports critics' worries about can linings and pressure on manufacturers: a present-day concern. It does not go as far as calling for a ban, which would be too extreme.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'It is widely assumed that students who stay up late to revise are simply making the best use of their time. I believe this assumption is mistaken. Sleep is when the brain consolidates what has been learned during the day, and a student who sacrifices it may remember less, not more. Universities that schedule examinations at eight in the morning are, in my opinion, partly to blame for encouraging unhealthy habits.' Yes/No/Not Given. Statement: 'Staying up late to revise is an efficient use of a student's time.'",
+     "o": [
+      "YES",
+      "NOT GIVEN",
+      "TRUE",
+      "NO",
+      "FALSE"
+     ],
+     "a": 3,
+     "e": "The writer calls this common assumption 'mistaken' and argues that losing sleep may reduce memory. The statement contradicts the writer's view, so NO.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'It is widely assumed that students who stay up late to revise are simply making the best use of their time. I believe this assumption is mistaken. Sleep is when the brain consolidates what has been learned during the day, and a student who sacrifices it may remember less, not more. Universities that schedule examinations at eight in the morning are, in my opinion, partly to blame for encouraging unhealthy habits.' Yes/No/Not Given. Statement: 'Universities should move early-morning examinations to later in the day.'",
+     "o": [
+      "YES",
+      "NO",
+      "NOT GIVEN",
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "The writer blames universities that schedule eight o'clock exams for 'encouraging unhealthy habits', which implies support for later times. The view is implied rather than stated word for word, a common feature of YES answers.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'It is widely assumed that students who stay up late to revise are simply making the best use of their time. I believe this assumption is mistaken. Sleep is when the brain consolidates what has been learned during the day, and a student who sacrifices it may remember less, not more. Universities that schedule examinations at eight in the morning are, in my opinion, partly to blame for encouraging unhealthy habits.' Yes/No/Not Given. Statement: 'Most students sleep less during examination periods than at other times.'",
+     "o": [
+      "YES",
+      "NOT GIVEN",
+      "NO",
+      "FALSE",
+      "PARTLY YES"
+     ],
+     "a": 1,
+     "e": "The writer discusses an assumption and its consequences but gives no information about how much students actually sleep at different times of year. Without a view or claim on this, the answer is NOT GIVEN.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'Mangrove forests grow along tropical coastlines where salt water and fresh water meet. Their tangled roots slow down waves and trap sediment, which helps to protect the shore from erosion. The roots also provide shelter for young fish, many of which later move to coral reefs or the open sea. Despite these benefits, large areas of mangrove have been cleared for shrimp farms and coastal development.' Summary completion (ONE WORD ONLY): 'Mangrove roots reduce coastal erosion by slowing waves and trapping ______.' Which word completes the summary?",
+     "o": [
+      "salt",
+      "shelter",
+      "sediment",
+      "fish",
+      "saltwater"
+     ],
+     "a": 2,
+     "e": "The roots 'slow down waves and trap sediment'. 'Shelter' is what the roots give to young fish, a different benefit, and salt water is part of the setting rather than something trapped.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'Mangrove forests grow along tropical coastlines where salt water and fresh water meet. Their tangled roots slow down waves and trap sediment, which helps to protect the shore from erosion. The roots also provide shelter for young fish, many of which later move to coral reefs or the open sea. Despite these benefits, large areas of mangrove have been cleared for shrimp farms and coastal development.' Short answer (NO MORE THAN TWO WORDS): 'Which human activity, apart from coastal development, has destroyed mangroves?'",
+     "o": [
+      "coral reefs",
+      "young fish",
+      "the open sea",
+      "erosion",
+      "shrimp farms"
+     ],
+     "a": 4,
+     "e": "Mangroves 'have been cleared for shrimp farms and coastal development'. The question excludes coastal development, leaving shrimp farms. Coral reefs and the open sea are destinations of the fish, not human activities.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'Mangrove forests grow along tropical coastlines where salt water and fresh water meet. Their tangled roots slow down waves and trap sediment, which helps to protect the shore from erosion. The roots also provide shelter for young fish, many of which later move to coral reefs or the open sea. Despite these benefits, large areas of mangrove have been cleared for shrimp farms and coastal development.' True/False/Not Given. Statement: 'Some fish spend the early part of their lives among mangrove roots.'",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN",
+      "YES",
+      "NO"
+     ],
+     "a": 0,
+     "e": "'The roots also provide shelter for young fish, many of which later move to coral reefs or the open sea.' This means the fish live there when young, so the statement is TRUE.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Octopuses have been observed opening jars, escaping from tanks and using coconut shells as portable shelters. Unlike vertebrates, however, they have most of their neurons not in the brain but in their arms, each of which can react to touch and taste with a degree of independence. Some researchers argue that this unusual arrangement makes it misleading to compare octopus intelligence directly with that of mammals.' Which of the following is NOT mentioned as an octopus behaviour?",
+     "o": [
+      "Opening jars",
+      "Escaping from tanks",
+      "Carrying coconut shells as shelters",
+      "Building nests from seaweed",
+      "Reacting to touch with its arms"
+     ],
+     "a": 3,
+     "e": "Jars, tanks, coconut shells and the arms' response to touch all appear in the passage. Nest-building from seaweed is never mentioned. In NOT/EXCEPT questions, tick off each option against the text.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'Octopuses have been observed opening jars, escaping from tanks and using coconut shells as portable shelters. Unlike vertebrates, however, they have most of their neurons not in the brain but in their arms, each of which can react to touch and taste with a degree of independence. Some researchers argue that this unusual arrangement makes it misleading to compare octopus intelligence directly with that of mammals.' According to the passage, what is unusual about the octopus nervous system?",
+     "o": [
+      "The brain is larger than in most mammals",
+      "It has no brain at all",
+      "Each arm contains a separate brain",
+      "Its neurons cannot respond to taste",
+      "Most neurons are located in the arms"
+     ],
+     "a": 4,
+     "e": "The passage says most of the neurons are 'not in the brain but in their arms'. 'No brain at all' and 'a separate brain' in each arm distort this, and the passage gives no comparison of brain size.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'Octopuses have been observed opening jars, escaping from tanks and using coconut shells as portable shelters. Unlike vertebrates, however, they have most of their neurons not in the brain but in their arms, each of which can react to touch and taste with a degree of independence. Some researchers argue that this unusual arrangement makes it misleading to compare octopus intelligence directly with that of mammals.' Which statement best reflects the view of 'some researchers' in the last sentence?",
+     "o": [
+      "Octopuses are more intelligent than mammals",
+      "Mammals are more intelligent than octopuses",
+      "Octopus and mammal intelligence are hard to compare",
+      "Octopus intelligence has been greatly exaggerated by observers",
+      "Intelligence depends on the size of the brain"
+     ],
+     "a": 2,
+     "e": "The researchers argue that a direct comparison is 'misleading' because of the different neural arrangement. They do not rank one group above the other; the first two options assume a comparison the researchers reject.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'In the past, a small town's stone bridge was maintained by a guild of local craftsmen, who were paid from a toll charged to carts crossing the river. When the toll was abolished, responsibility passed to the town council, which lacked both the funds and the expertise. Within thirty years the bridge had become unsafe, and it was eventually replaced by a cheaper iron structure.' What was the main consequence of abolishing the toll?",
+     "o": [
+      "The guild became wealthier",
+      "More carts used the bridge",
+      "The town council hired the guild",
+      "Maintenance of the bridge declined",
+      "The iron bridge was built immediately"
+     ],
+     "a": 3,
+     "e": "Without the toll, the guild lost its funding, and the council lacked money and expertise; within thirty years the bridge was unsafe. The iron bridge came 'eventually', not immediately.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'In the past, a small town's stone bridge was maintained by a guild of local craftsmen, who were paid from a toll charged to carts crossing the river. When the toll was abolished, responsibility passed to the town council, which lacked both the funds and the expertise. Within thirty years the bridge had become unsafe, and it was eventually replaced by a cheaper iron structure.' True/False/Not Given. Statement: 'The town council employed engineers with experience of stone bridges.'",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN",
+      "YES",
+      "NO"
+     ],
+     "a": 1,
+     "e": "The council 'lacked both the funds and the expertise'. Employing experienced engineers would give it expertise, so the statement contradicts the passage: FALSE.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'In the past, a small town's stone bridge was maintained by a guild of local craftsmen, who were paid from a toll charged to carts crossing the river. When the toll was abolished, responsibility passed to the town council, which lacked both the funds and the expertise. Within thirty years the bridge had become unsafe, and it was eventually replaced by a cheaper iron structure.' True/False/Not Given. Statement: 'The iron bridge lasted longer than the stone bridge had done.'",
+     "o": [
+      "NOT GIVEN",
+      "TRUE",
+      "FALSE",
+      "NO",
+      "PARTLY TRUE"
+     ],
+     "a": 0,
+     "e": "The passage says the iron structure was cheaper, but it gives no information about how long it lasted. Do not use general knowledge to decide; the answer is NOT GIVEN.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Of the roughly seven thousand languages spoken today, linguists estimate that a large proportion may no longer be spoken by the end of this century. A language rarely disappears because its speakers die; far more often, parents stop passing it on to their children because another language offers better economic opportunities. Recording elderly speakers preserves vocabulary and grammar, but in my view it cannot by itself keep a language alive.' Yes/No/Not Given. Statement: 'Recording elderly speakers is enough to keep a language in use.'",
+     "o": [
+      "NO",
+      "YES",
+      "NOT GIVEN",
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "The writer says recording 'cannot by itself keep a language alive'. 'Enough' contradicts 'cannot by itself', so NO. Note that the writer does value recordings for preserving vocabulary and grammar.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'Of the roughly seven thousand languages spoken today, linguists estimate that a large proportion may no longer be spoken by the end of this century. A language rarely disappears because its speakers die; far more often, parents stop passing it on to their children because another language offers better economic opportunities. Recording elderly speakers preserves vocabulary and grammar, but in my view it cannot by itself keep a language alive.' According to the passage, what is the most common reason why languages disappear?",
+     "o": [
+      "Their speakers all die at the same time",
+      "Linguists fail to record them",
+      "Their grammar is too complex",
+      "Parents stop teaching them to children",
+      "Governments ban them in schools"
+     ],
+     "a": 3,
+     "e": "'A language rarely disappears because its speakers die; far more often, parents stop passing it on.' The first distractor is the cause the writer explicitly rejects as rare.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'Of the roughly seven thousand languages spoken today, linguists estimate that a large proportion may no longer be spoken by the end of this century. A language rarely disappears because its speakers die; far more often, parents stop passing it on to their children because another language offers better economic opportunities. Recording elderly speakers preserves vocabulary and grammar, but in my view it cannot by itself keep a language alive.' Yes/No/Not Given. Statement: 'Economic factors play a part in language loss.'",
+     "o": [
+      "YES",
+      "NO",
+      "NOT GIVEN",
+      "TRUE",
+      "FALSE"
+     ],
+     "a": 0,
+     "e": "The writer links language loss to parents choosing 'another language [that] offers better economic opportunities'. This agrees with the statement. It is a claim of the writer, so YES/NO/NOT GIVEN applies.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Rooftop farms have spread rapidly in several large cities. Supporters claim that they reduce the distance food travels and insulate the buildings beneath them. However, a rooftop must be strong enough to carry the weight of wet soil, and many older buildings require costly reinforcement. As a result, most commercial rooftop farms are found on warehouses and newer office blocks rather than on residential housing.' Why are rooftop farms uncommon on older residential buildings?",
+     "o": [
+      "Residents object to the noise",
+      "They are too far from the city centre",
+      "Wet soil damages the insulation",
+      "Food grown there travels further",
+      "Their roofs may need expensive strengthening"
+     ],
+     "a": 4,
+     "e": "The passage says roofs must carry the weight of wet soil and 'many older buildings require costly reinforcement'. The other reasons are not given; insulation is mentioned as a benefit, not damage.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'Rooftop farms have spread rapidly in several large cities. Supporters claim that they reduce the distance food travels and insulate the buildings beneath them. However, a rooftop must be strong enough to carry the weight of wet soil, and many older buildings require costly reinforcement. As a result, most commercial rooftop farms are found on warehouses and newer office blocks rather than on residential housing.' Which word in the passage indicates that the writer is reporting a claim rather than stating a fact?",
+     "o": [
+      "rapidly",
+      "However",
+      "strong",
+      "result",
+      "claim"
+     ],
+     "a": 4,
+     "e": "'Supporters claim that…' presents the benefits as other people's opinion. Recognising reporting verbs (claim, argue, suggest) is essential for YES/NO/NOT GIVEN and for multiple-choice questions on attitude.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Rooftop farms have spread rapidly in several large cities. Supporters claim that they reduce the distance food travels and insulate the buildings beneath them. However, a rooftop must be strong enough to carry the weight of wet soil, and many older buildings require costly reinforcement. As a result, most commercial rooftop farms are found on warehouses and newer office blocks rather than on residential housing.' True/False/Not Given. Statement: 'Most commercial rooftop farms are located on residential buildings.'",
+     "o": [
+      "TRUE",
+      "FALSE",
+      "NOT GIVEN",
+      "YES",
+      "NO"
+     ],
+     "a": 1,
+     "e": "The passage states that most are found 'on warehouses and newer office blocks rather than on residential housing'. The statement contradicts this directly.",
+     "l": 1
+    },
+    {
+     "q": "Paragraph: 'At first, the new vaccine was given only to health workers. Six months later it was offered to people over seventy, and by the end of the year anyone over eighteen could book an appointment.' Which heading fits best?",
+     "o": [
+      "The development of a new vaccine",
+      "Health workers refuse treatment",
+      "Problems with booking systems",
+      "A gradual extension of access",
+      "Side effects among older people"
+     ],
+     "a": 3,
+     "e": "The paragraph describes access widening in stages (health workers → over-seventies → all adults). Health workers and older people are details, and no problems or side effects are mentioned.",
+     "l": 1
+    },
+    {
+     "q": "Paragraph: 'Supporters of the four-day week point to higher morale. Yet several firms that tried it reported that customers were frustrated by slower responses, and two of them returned to a five-day schedule.' Which heading fits best?",
+     "o": [
+      "Why staff morale has fallen",
+      "Mixed results from a working-time experiment",
+      "The benefits of a shorter working week",
+      "Customers now demand longer opening hours at weekends",
+      "How to introduce a four-day week"
+     ],
+     "a": 1,
+     "e": "The paragraph balances a benefit (morale) against problems (frustrated customers, firms reversing the change). 'The benefits of a shorter working week' covers only the first sentence, a classic heading trap.",
+     "l": 2
+    },
+    {
+     "q": "Paragraph: 'The earliest written records of the island date from the twelfth century. Archaeological finds, however, show that people were farming there at least two thousand years earlier, which suggests that written history captures only a small part of the story.' Which heading fits best?",
+     "o": [
+      "The great importance of twelfth-century written documents",
+      "How farming methods developed",
+      "Evidence that settlement began long before records",
+      "Why archaeologists dislike written sources",
+      "A recent discovery of ancient documents"
+     ],
+     "a": 2,
+     "e": "The main idea is that archaeology reveals settlement far earlier than the written record. The twelfth-century documents are only the starting reference point; no hostility to written sources is stated.",
+     "l": 3
+    },
+    {
+     "q": "Notice (General Training): 'Staff car park: from 1 March, permits must be displayed on the dashboard at all times. Cars without a permit will be clamped. Permits can be collected from Reception between 8 and 10 a.m.' What must employees do to avoid having their car clamped?",
+     "o": [
+      "Show a permit inside the car",
+      "Park before 10 a.m.",
+      "Arrive at Reception by 8 a.m.",
+      "Leave their car keys at Reception",
+      "Use the car park only after 1 March"
+     ],
+     "a": 0,
+     "e": "Permits 'must be displayed on the dashboard'. The times 8–10 a.m. refer to collecting permits, not to parking, which is the main distractor.",
+     "l": 2
+    },
+    {
+     "q": "Job advertisement (General Training): 'Part-time receptionist wanted. Evenings and weekends. Experience preferred but full training given. Must be able to speak at least one language other than English.' Which applicant meets the essential requirement?",
+     "o": [
+      "Someone with ten years' experience",
+      "Someone free only on weekday mornings",
+      "Someone who speaks Spanish fluently",
+      "Someone who has completed training",
+      "Someone looking for a full-time job"
+     ],
+     "a": 2,
+     "e": "The only 'must' is speaking another language. Experience is 'preferred', not essential, and training is provided. Weekday mornings and full-time work do not match the hours.",
+     "l": 2
+    },
+    {
+     "q": "Leaflet (General Training): 'Our recycling centre accepts glass, paper and garden waste free of charge. Electrical items are accepted on the first Saturday of each month only. We cannot take paint or chemicals; please contact the council for these.' Which statement is true?",
+     "o": [
+      "Paint can be left at the centre on the first Saturday of the month",
+      "Old televisions can be brought on certain days",
+      "There is a charge for garden waste",
+      "The council collects glass",
+      "Chemicals are accepted once a month"
+     ],
+     "a": 1,
+     "e": "Electrical items (such as televisions) are accepted on the first Saturday of each month. Paint and chemicals are never accepted; the 'once a month' rule applies only to electrical items.",
+     "l": 2
+    },
+    {
+     "q": "Workplace policy (General Training): 'Employees may work from home for up to two days a week, provided their manager has approved a written plan. Requests made after the 20th of the month will apply from the following month.' Jana submits her plan on the 23rd of May and it is approved. When can she start working from home?",
+     "o": [
+      "Immediately",
+      "From the beginning of June",
+      "From the 24th of May",
+      "From the beginning of July",
+      "From the 20th of June"
+     ],
+     "a": 1,
+     "e": "Her request is made after the 20th of May, so it applies 'from the following month', i.e. from the start of June. 'Immediately' would be possible only for a request made by the 20th; July adds an extra month that the policy does not mention.",
+     "l": 3
+    },
+    {
+     "q": "Which statement is the safest guide when a True/False/Not Given statement contains the word 'always' but the passage says 'usually'?",
+     "o": [
+      "The answer must be TRUE",
+      "The answer is automatically NOT GIVEN",
+      "The statement should be skipped",
+      "The answer is likely to be YES",
+      "The answer is likely to be FALSE"
+     ],
+     "a": 4,
+     "e": "'Always' and 'usually' are incompatible: if the passage says something usually happens, it does not always happen, so the statement contradicts the text (FALSE). It is not NOT GIVEN, because the passage does address the frequency.",
+     "l": 2
+    },
+    {
+     "q": "Sentence completion (NO MORE THAN TWO WORDS FROM THE PASSAGE). Passage: 'The decline in sparrow numbers has been linked to a shortage of insects, which the chicks depend on in their first weeks.' Sentence: 'Young sparrows need ______ to survive.' Which answer is acceptable?",
+     "o": [
+      "small insects",
+      "a shortage",
+      "insects",
+      "their weeks",
+      "insect food"
+     ],
+     "a": 2,
+     "e": "The chicks depend on insects. 'Small insects' and 'insect food' contain words not in the passage, which breaks the 'from the passage' instruction. 'A shortage' is the problem, not the need.",
+     "l": 2
+    },
+    {
+     "q": "Passage: 'Although the theory remains controversial, the data collected so far are consistent with it.' Which option best reflects the writer's degree of certainty?",
+     "o": [
+      "Complete confidence",
+      "Cautious support",
+      "Strong rejection",
+      "Total uncertainty",
+      "Indifference to the theory"
+     ],
+     "a": 1,
+     "e": "'Consistent with' shows support, while 'remains controversial' shows the writer is not claiming proof. 'Complete confidence' ignores the hedge; 'total uncertainty' ignores the supporting data.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'The museum's collection, which had been housed in a former factory, was moved in 2015 to a purpose-built gallery. Visitor numbers, which had been falling, immediately recovered.' Which is the best paraphrase of the second sentence?",
+     "o": [
+      "The factory attracted more visitors",
+      "Visitor numbers had always been high at the factory",
+      "The collection was reduced in size",
+      "Fewer people visited the new gallery",
+      "Attendance rose quickly after the move"
+     ],
+     "a": 4,
+     "e": "'Falling' then 'immediately recovered' means numbers went up soon after the move. The other options either reverse the change or add unstated information.",
+     "l": 1
+    },
+    {
+     "q": "In a matching-features task you must match researchers to findings, and one researcher's name appears four times in the passage. What is the best approach?",
+     "o": [
+      "Match the researcher to the first finding mentioned",
+      "Read the text around each mention before matching",
+      "Assume the researcher matches only one finding",
+      "Skip that researcher because the task is too hard",
+      "Choose the finding with the most words in common"
+     ],
+     "a": 1,
+     "e": "A name repeated several times may be linked to different ideas, and options can be used more than once. Reading each mention in context avoids matching on word overlap alone.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Contrary to earlier reports, the drought did not affect the northern provinces, where rainfall was close to average.' Statement: 'The northern provinces suffered from the drought.' True/False/Not Given?",
+     "o": [
+      "TRUE",
+      "NOT GIVEN",
+      "YES",
+      "FALSE",
+      "NO"
+     ],
+     "a": 3,
+     "e": "The passage explicitly says the drought 'did not affect' the north. The statement contradicts this, so FALSE. 'Contrary to earlier reports' is a signal that a previous belief is being corrected.",
+     "l": 1
+    },
+    {
+     "q": "A summary-completion task gives a box of ten words for six gaps. What is the most useful first step?",
+     "o": [
+      "Choose the longest and most academic words in the box",
+      "Predict the word class needed in each gap",
+      "Use every word in the box once",
+      "Fill the gaps in alphabetical order",
+      "Copy words from the passage instead"
+     ],
+     "a": 1,
+     "e": "Deciding whether each gap needs a noun, verb or adjective quickly eliminates many box options. Not all box words are used, and when a box is given, answers must come from the box rather than the passage.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'The committee approved the plan in principle but asked for a revised budget before giving final permission.' What is the current status of the plan?",
+     "o": [
+      "Rejected outright",
+      "Fully approved",
+      "Still under discussion by the public",
+      "Accepted conditionally",
+      "Withdrawn by its authors"
+     ],
+     "a": 3,
+     "e": "'Approved in principle' plus a request for a revised budget before 'final permission' means conditional acceptance. 'Fully approved' ignores the condition.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Bamboo can grow almost a metre in a single day, yet its flowering is extremely rare: some species flower only once every several decades, after which the plants die.' What does the word 'yet' signal here?",
+     "o": [
+      "A cause and its result",
+      "An example of rapid growth",
+      "A contrast between two characteristics",
+      "A conclusion to the paragraph",
+      "A change in the time or order of the events described"
+     ],
+     "a": 2,
+     "e": "'Yet' introduces a surprising contrast: very fast growth versus extremely rare flowering. It does not express cause or example. Understanding linkers helps with multiple-choice and summary tasks.",
+     "l": 1
+    },
+    {
+     "q": "Passage: 'Although wolves were reintroduced to the park to control deer numbers, the most striking result was unexpected: rivers changed course as vegetation recovered along their banks.' Which statement is supported?",
+     "o": [
+      "The reintroduction had effects beyond its original aim",
+      "Wolves were reintroduced to change the rivers",
+      "Deer numbers increased after the wolves arrived",
+      "The vegetation along the rivers was planted by park staff",
+      "The rivers were the reason for the project"
+     ],
+     "a": 0,
+     "e": "The aim was deer control; the change in rivers was 'unexpected', i.e. beyond the original purpose. Saying the wolves were brought in to change rivers reverses aim and side effect.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Only a handful of the manuscripts survived the fire, and most of these were badly damaged.' Statement: 'Most of the manuscripts were destroyed in the fire.' True/False/Not Given?",
+     "o": [
+      "FALSE",
+      "NOT GIVEN",
+      "YES",
+      "PARTLY TRUE",
+      "TRUE"
+     ],
+     "a": 4,
+     "e": "If 'only a handful' survived, most did not, so the statement agrees with the passage: TRUE. The detail that survivors were damaged does not change this; 'PARTLY TRUE' is not a valid answer in this task.",
+     "l": 3
+    },
+    {
+     "q": "Which strategy best reduces the risk of losing marks when transferring Reading answers on the paper-based test?",
+     "o": [
+      "Leave all transfers until the last minute",
+      "Write answers only on the question paper",
+      "Write answers on the answer sheet as you go",
+      "Transfer answers during the Listening test",
+      "Ask the invigilator for extra transfer time"
+     ],
+     "a": 2,
+     "e": "On the paper-based Reading test there is no extra transfer time, so answers must reach the answer sheet within the hour. Leaving everything to the end is risky; answers only on the question paper are not marked.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'Children who were read to every day were, on average, more confident readers at the age of seven. However, the researchers caution that these families also differed in income and education.' Why do the researchers add a caution?",
+     "o": [
+      "Reading aloud harms confidence",
+      "The children were too young to test",
+      "Other factors might explain the difference",
+      "Income has no link with reading",
+      "The sample included only families with high incomes"
+     ],
+     "a": 2,
+     "e": "The caution signals possible confounding factors: income and education might explain the result instead of daily reading. The passage does not say the sample included only rich families.",
+     "l": 3
+    },
+    {
+     "q": "Passage: 'The device is lighter than its predecessor, although it is no faster.' Which option is supported by this sentence?",
+     "o": [
+      "It weighs less but has similar speed",
+      "It is both lighter and faster",
+      "It is heavier but faster",
+      "Its speed has decreased sharply",
+      "It is identical to the previous model"
+     ],
+     "a": 0,
+     "e": "'Lighter' = weighs less; 'no faster' = not faster, i.e. similar speed (the sentence does not say it is slower). 'Decreased sharply' goes beyond the text.",
+     "l": 1
     }
    ]
   },
@@ -1563,6 +2733,591 @@
      ],
      "a": 0,
      "e": "12.0 ÷ 4.0 = 3, so R's rate was three times P's. Q is double P (not three times); P is a third of R; R is 8 percentage points higher than P (12 − 4); the rates are not similar.",
+     "l": 3
+    },
+    {
+     "q": "A bar chart shows that sales were 200 units in January and 50 units in June. Which sentence is accurate?",
+     "o": [
+      "Sales in June were half those in January.",
+      "Sales doubled between January and June.",
+      "Sales fell by 50 units between January and June.",
+      "Sales in June were a quarter of those in January.",
+      "Sales in January were three times as high as in June, at 150 units."
+     ],
+     "a": 3,
+     "e": "50 is one quarter of 200 (200 ÷ 4 = 50). 'Half' would be 100; the fall was 150 units, not 50; and 200 is four times, not three times, 50.",
+     "l": 1
+    },
+    {
+     "q": "Which word is closest in meaning to 'fluctuated' when describing a line graph?",
+     "o": [
+      "stayed exactly the same",
+      "went up and down repeatedly",
+      "rose steadily",
+      "fell to zero",
+      "reached its highest point and stayed there"
+     ],
+     "a": 1,
+     "e": "'Fluctuate' means to change irregularly, rising and falling. 'Rose steadily' is a consistent upward trend, and 'stayed exactly the same' describes stability.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence is grammatically correct?",
+     "o": [
+      "The number of tourists rose significantly.",
+      "The number of tourists rised significantly.",
+      "The number of tourists raised significantly.",
+      "The number of tourists was risen significantly.",
+      "The number of tourists has rose significantly in that year."
+     ],
+     "a": 0,
+     "e": "'Rise' is intransitive and irregular: rise – rose – risen. 'Raise' needs an object (raise prices), 'rised' does not exist, and 'rise' cannot be passive.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which is the best way to describe 0.5% in a report on internet use?",
+     "o": [
+      "a tiny proportion",
+      "the majority",
+      "nearly half",
+      "a significant minority",
+      "around a quarter of all users"
+     ],
+     "a": 0,
+     "e": "0.5% is extremely small, so 'a tiny proportion' or 'a negligible percentage' fits. 'A significant minority' usually suggests something like 20–40%, and 'nearly half' would be around 45–49%.",
+     "l": 1
+    },
+    {
+     "q": "A pie chart shows that 52% of students walk to school. Which phrase describes this figure accurately?",
+     "o": [
+      "the vast majority",
+      "almost half",
+      "exactly half",
+      "about two-thirds of the students surveyed",
+      "just over half"
+     ],
+     "a": 4,
+     "e": "52% is slightly more than 50%, so 'just over half'. 'Almost half' means a little under 50%, and 'the vast majority' suggests 80–90% or more.",
+     "l": 1
+    },
+    {
+     "q": "Which time expression is most suitable for the introduction of a report on a graph covering 1995 to 2015?",
+     "o": [
+      "in the near future",
+      "over a twenty-year period",
+      "at the present moment",
+      "over a two-year period",
+      "during the following century"
+     ],
+     "a": 1,
+     "e": "1995 to 2015 is twenty years, so 'over a twenty-year period' (or 'between 1995 and 2015'). The other phrases give the wrong span or wrong time frame.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence uses the preposition correctly?",
+     "o": [
+      "Prices increased by 10% to reach $55.",
+      "Prices increased of 10% to reach $55.",
+      "Prices increased in 10% to reach $55.",
+      "Prices increased at 10% to reach to $55.",
+      "Prices increased with 10% until $55."
+     ],
+     "a": 0,
+     "e": "'By' shows the size of the change and 'to' the end point: increased by 10% to $55. 'Of' is used with a noun ('an increase of 10%'), not after the verb.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 1 — In Academic Task 1, where is the overview usually placed?",
+     "o": [
+      "After the introduction or as a conclusion",
+      "Only in the final sentence of every paragraph",
+      "Before the introduction, as a title",
+      "Nowhere; it is optional for high bands",
+      "In a separate list of bullet points"
+     ],
+     "a": 0,
+     "e": "An overview normally follows the introduction or forms the final paragraph. It is not optional for higher bands, and bullet points are not appropriate in IELTS Writing.",
+     "l": 1
+    },
+    {
+     "q": "General Training letter to a company: 'I am writing to enquire about…' What is the function of this sentence?",
+     "o": [
+      "It closes the letter politely.",
+      "It apologises for a mistake.",
+      "It describes the writer's family.",
+      "It states the purpose of the letter.",
+      "It gives details about a problem the writer had with the company last year."
+     ],
+     "a": 3,
+     "e": "'I am writing to enquire about…' opens a formal letter by stating its purpose: asking for information. Stating the purpose early is important for Task Achievement.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence is suitable for an informal letter to a friend?",
+     "o": [
+      "I am writing to apologise for my prolonged silence.",
+      "Sorry I haven't been in touch for ages!",
+      "Please accept my sincere apologies for the delay.",
+      "I regret to inform you that I have been absent.",
+      "With reference to our previous correspondence, I apologise."
+     ],
+     "a": 1,
+     "e": "Informal letters use contractions and conversational phrases ('for ages'). The other options are formal and would sound cold or strange to a close friend.",
+     "l": 1
+    },
+    {
+     "q": "Which word fits the gap? 'The percentage of people using buses ______ steadily from 30% to 45%.'",
+     "o": [
+      "dropped",
+      "climbed",
+      "declined",
+      "plummeted",
+      "collapsed"
+     ],
+     "a": 1,
+     "e": "The figures move from 30% to 45%, an increase, so 'climbed'. All the other verbs describe decreases, and 'plummeted' and 'collapsed' describe sudden, large falls.",
+     "l": 1
+    },
+    {
+     "q": "A process diagram shows how bread is made. Which linking word best introduces the final stage?",
+     "o": [
+      "Firstly",
+      "Meanwhile",
+      "In contrast",
+      "Finally",
+      "For example"
+     ],
+     "a": 3,
+     "e": "'Finally' marks the last stage of a sequence. 'Firstly' starts a sequence, 'meanwhile' shows simultaneous actions, and 'in contrast' compares data rather than ordering stages.",
+     "l": 1
+    },
+    {
+     "q": "Which is the most appropriate first sentence of an Academic Task 1 report?",
+     "o": [
+      "I am going to write about a table.",
+      "The table compares the average monthly rainfall in three cities.",
+      "This is a very interesting table about the weather.",
+      "Rainfall is an important issue for many people all over the world today.",
+      "Table shows rain in cities."
+     ],
+     "a": 1,
+     "e": "A good introduction paraphrases what the visual shows. The other options are informal, add opinions or general statements, or are ungrammatical.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which phrase describes a figure that stays at about the same level?",
+     "o": [
+      "shot up",
+      "plunged",
+      "doubled",
+      "levelled off",
+      "dipped sharply before recovering"
+     ],
+     "a": 3,
+     "e": "'Levelled off' means stopped rising or falling and became stable. 'Shot up' and 'plunged' are dramatic movements; 'doubled' is a large increase.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence correctly compares two figures?",
+     "o": [
+      "Country X spent fewer on education than Country Y.",
+      "Country X spent lesser on education to Country Y.",
+      "Country X spent less on education that Country Y.",
+      "Country X spent the less on education than Country Y did spend.",
+      "Country X spent less on education than Country Y."
+     ],
+     "a": 4,
+     "e": "'Less' is used with uncountable quantities such as money spent, and comparisons use 'than'. 'Fewer' is for countable nouns, and 'that' is a common spelling error for 'than'.",
+     "l": 1
+    },
+    {
+     "q": "A table shows that a city had 400,000 residents in 2000 and 500,000 in 2020. Which sentence is accurate?",
+     "o": [
+      "The population grew by a quarter.",
+      "The population grew by a fifth.",
+      "The population doubled.",
+      "The population grew by 500,000.",
+      "The population grew by 25,000 people every single year."
+     ],
+     "a": 0,
+     "e": "The increase is 100,000, which is 100,000 ÷ 400,000 = one quarter (25%) of the original figure. 'A fifth' wrongly divides by the final figure, and 25,000 a year would total 500,000 over twenty years.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence uses 'compared with' correctly?",
+     "o": [
+      "Only 12% of people cycled, compare with 40% who drove.",
+      "Only 12% of people cycled, compared to 40% who drove it.",
+      "Only 12% of people cycled, compared with 40% who drove.",
+      "Compared with only 12% of people cycled, 40% who drove.",
+      "Only 12% of people cycled, comparing with 40% drove."
+     ],
+     "a": 2,
+     "e": "'Compared with' is followed by a noun phrase ('40% who drove'). The other versions use the wrong verb form, add an incorrect object or break the sentence structure.",
+     "l": 2
+    },
+    {
+     "q": "A line graph shows three countries' CO2 emissions from 1990 to 2020. Country A rose throughout; Countries B and C fell. Which is the best overview?",
+     "o": [
+      "In 1990, Country A emitted 5 tonnes per person and Country B 8 tonnes.",
+      "Country C had the lowest emissions in 2005.",
+      "Emissions are a major cause of climate change.",
+      "Overall, all three countries should reduce their emissions in future.",
+      "Overall, emissions increased only in Country A, while the other two countries saw declines."
+     ],
+     "a": 4,
+     "e": "An overview summarises the main trends of all categories without detailed figures. The first two options are details; the last two add opinions or background information that the graph does not show.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence contains an error in describing a past data period?",
+     "o": [
+      "From 2005 to 2010, the figure increased sharply.",
+      "Between 2005 and 2010, there was a sharp increase.",
+      "From 2005 to 2010, the figure has increased sharply.",
+      "The figure rose sharply from 2005 to 2010.",
+      "There was a marked rise in the figure from 2005 to 2010."
+     ],
+     "a": 2,
+     "e": "A finished past period (2005–2010) requires the past simple, not the present perfect ('has increased'). The other four sentences are correct alternatives.",
+     "l": 2
+    },
+    {
+     "q": "Maps of a harbour in 1980 and today: the fishing huts have gone and a car park stands in their place. Which sentence describes this most accurately?",
+     "o": [
+      "A car park was demolished and fishing huts were built.",
+      "The fishing huts were demolished to make way for a car park.",
+      "The fishing huts were moved to the car park.",
+      "The fishing huts were extended into a car park.",
+      "The fishing huts remain, and a car park has been built next to them."
+     ],
+     "a": 1,
+     "e": "The huts disappeared and a car park now occupies the same site: 'demolished to make way for' expresses replacement. The other options reverse the change or say the huts remain.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence best groups data instead of listing every figure?",
+     "o": [
+      "Country A grew by 2.1%, B by 2.4%, C by 2.9%, D by 0.5% and E by 4.0%.",
+      "Country A grew by 2.1%.",
+      "Country B grew by 2.4% and Country C grew by 2.9% that year.",
+      "Three of the five countries recorded growth of between 2% and 3%.",
+      "All countries grew."
+     ],
+     "a": 3,
+     "e": "Grouping similar figures ('three of the five… between 2% and 3%') shows selection and comparison. Listing every number is mechanical, and 'All countries grew' is too vague to be useful.",
+     "l": 2
+    },
+    {
+     "q": "A process: 'cocoa beans are harvested → fermented → dried → roasted → ground'. Which sentence describes the middle stages accurately in the passive?",
+     "o": [
+      "After fermented, the beans dry and then roasting.",
+      "After being fermented, the beans are dried and then roasted.",
+      "The beans ferment, dried and are roast.",
+      "After the fermenting, beans have dried then roasted.",
+      "Once they have fermented them, the beans dry themselves and then they roast them."
+     ],
+     "a": 1,
+     "e": "'After being fermented' is a correct passive -ing form, and 'are dried and then roasted' keeps parallel passive verbs. The other options mix active and passive forms incorrectly.",
+     "l": 2
+    },
+    {
+     "q": "Which word best fills the gap? 'Coal accounted ______ just under a third of electricity generation.'",
+     "o": [
+      "for",
+      "to",
+      "of",
+      "with",
+      "by"
+     ],
+     "a": 0,
+     "e": "The fixed expression is 'account for' meaning 'make up' or 'represent'. 'Accounted to' and 'accounted with' are not standard in this meaning.",
+     "l": 2
+    },
+    {
+     "q": "General Training: you are writing to a landlord whose name you know, Mrs Patel, about a broken heater. Which opening and closing match best?",
+     "o": [
+      "Dear Sir or Madam … Yours sincerely",
+      "Hi Mrs Patel … Cheers",
+      "Dear Mrs Patel … Love",
+      "To whom it may concern … Best wishes from your tenant",
+      "Dear Mrs Patel … Yours sincerely"
+     ],
+     "a": 4,
+     "e": "When you know the person's name, 'Dear Mrs Patel' is used with 'Yours sincerely' in British convention. 'Dear Sir or Madam' is for unknown readers, and 'Cheers' or 'Love' are too informal.",
+     "l": 2
+    },
+    {
+     "q": "A prompt asks you to write to your manager to (1) explain why you missed a meeting, (2) say what you have done to catch up and (3) suggest a time to meet. Which plan covers the task fully?",
+     "o": [
+      "A long apology covering only the first point",
+      "Two paragraphs on points 1 and 3, with point 2 omitted",
+      "One paragraph for each point, after a short purpose sentence",
+      "A description of the meeting agenda and its decisions",
+      "A list of complaints about the meeting room and the time it was scheduled"
+     ],
+     "a": 2,
+     "e": "All three bullet points must be covered for a good Task Achievement score. Omitting one, or writing about something else, limits the band whatever the language quality.",
+     "l": 2
+    },
+    {
+     "q": "Which phrase introduces a projection in a report about forecast figures?",
+     "o": [
+      "is expected to reach",
+      "reached",
+      "has reached",
+      "was reaching",
+      "had reached"
+     ],
+     "a": 0,
+     "e": "Forecasts need future forms such as 'is expected to', 'is predicted to' or 'will'. The other options are past or perfect forms that describe data already recorded.",
+     "l": 2
+    },
+    {
+     "q": "A table shows the cost of a train ticket rising from $20 to $30 and a bus ticket from $10 to $15 over ten years. Which sentence is accurate?",
+     "o": [
+      "The train ticket rose by a larger percentage than the bus ticket.",
+      "The bus ticket doubled in price.",
+      "Both tickets rose by $10.",
+      "The bus ticket rose by a larger percentage than the train ticket did over the decade.",
+      "Both tickets rose by 50% over the period."
+     ],
+     "a": 4,
+     "e": "Train: (30 − 20) ÷ 20 = 50%. Bus: (15 − 10) ÷ 10 = 50%. The absolute rises differ ($10 and $5) but the percentages are equal, so 50% for both.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence uses a range of vocabulary appropriately to avoid repetition of 'increase'?",
+     "o": [
+      "Sales increased in spring and then increased in summer.",
+      "Sales increasing in spring then increase more in summer.",
+      "Sales rose in spring and then surged in the summer months.",
+      "Sales were growthing in spring and in summer more.",
+      "Sales went up in spring and went up again in summer, then went up more."
+     ],
+     "a": 2,
+     "e": "'Rose' and 'surged' vary the verbs and show different degrees of change. The other options repeat the same verb or contain grammatical errors ('growthing').",
+     "l": 2
+    },
+    {
+     "q": "Which sentence most accurately describes a pie chart in which 'Other' is 3% and the remaining four categories are 20–30% each?",
+     "o": [
+      "'Other' was the dominant category.",
+      "One category accounted for most of the total.",
+      "Apart from a small 'Other' category, the four main categories were fairly evenly matched.",
+      "The four main categories were very different in size.",
+      "The 'Other' category was about as large as each of the main ones."
+     ],
+     "a": 2,
+     "e": "Four categories of 20–30% are similar in size, and 3% is small. The other options misread the chart: none of the categories dominates, and 'Other' is much smaller than the rest.",
+     "l": 2
+    },
+    {
+     "q": "A General Training prompt asks you to write to a colleague asking them to cover your shift. Which tone is most appropriate?",
+     "o": [
+      "Very formal, with legal language",
+      "Rude, because they owe you a favour",
+      "Extremely informal, using slang throughout",
+      "Friendly but polite, with a clear request",
+      "Neutral and indirect, without asking them anything at all"
+     ],
+     "a": 3,
+     "e": "A colleague you work with usually needs a semi-formal or friendly-polite tone. A clear request is essential; an indirect letter that never asks would not achieve the task's purpose.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence uses 'the former … the latter' correctly?",
+     "o": [
+      "Both cars and trains were used, the latter by 60% of commuters and the former by 60%.",
+      "Cars, trains and buses were used, the former by 60% and the latter by 25%.",
+      "Both cars and trains were used, the former by 60% of commuters and the latter by 25%.",
+      "The former was used by 60%, and then the latter cars were used.",
+      "Both cars and trains were used, and the former of them was used by the latter commuters."
+     ],
+     "a": 2,
+     "e": "'The former' refers to the first of two items and 'the latter' to the second. With three items, 'the former/the latter' is unclear; the other versions repeat figures or make no sense.",
+     "l": 3
+    },
+    {
+     "q": "A graph shows unemployment falling from 9% to 6%. Which sentence is accurate?",
+     "o": [
+      "Unemployment fell by 3%.",
+      "Unemployment fell by three percentage points.",
+      "Unemployment fell by a half.",
+      "Unemployment fell by 6 percentage points.",
+      "Unemployment fell by thirty-three percentage points in total."
+     ],
+     "a": 1,
+     "e": "The difference between 9% and 6% is three percentage points; in relative terms that is a fall of about a third, not 3%. Confusing 'percent' and 'percentage points' is a common accuracy error.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence best introduces a comparison of two maps of a town centre in 2005 and 2025?",
+     "o": [
+      "The maps show that the town centre is better than before.",
+      "The town centre was ugly in 2005 but beautiful in 2025.",
+      "I think the changes to the town centre were necessary.",
+      "There are maps of the town centre on the paper which I will describe.",
+      "The maps illustrate how the town centre was redeveloped over two decades."
+     ],
+     "a": 4,
+     "e": "An introduction paraphrases the task neutrally. Judgements such as 'better', 'ugly' or 'necessary' are opinions, which do not belong in an Academic Task 1 report.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence shows the most accurate use of a relative clause in a data report?",
+     "o": [
+      "Japan, which had the highest rate in 2000, had fallen to third place by 2020.",
+      "Japan, that had the highest rate in 2000, had fallen to third place by 2020.",
+      "Japan which it had the highest rate in 2000 fell to third place by 2020.",
+      "Japan, who had the highest rate in 2000, falling to third place by 2020.",
+      "Japan had the highest rate in 2000, which it had fallen to third place in 2020."
+     ],
+     "a": 0,
+     "e": "A non-defining relative clause about a country uses 'which' with commas, and 'by 2020' requires the past perfect. 'That' cannot introduce a non-defining clause, and 'who' is for people.",
+     "l": 3
+    },
+    {
+     "q": "A chart shows the proportion of income spent on rent: 2010: 30%; 2020: 36%. Which sentence is accurate?",
+     "o": [
+      "The amount of money spent on rent rose by 6%.",
+      "The proportion spent on rent rose by 36%.",
+      "Rent prices increased by a fifth.",
+      "The proportion spent on rent rose by six per cent of all income spent.",
+      "The proportion spent on rent rose by a fifth."
+     ],
+     "a": 4,
+     "e": "36 − 30 = 6 percentage points, and 6 ÷ 30 = one fifth (20%) of the original proportion. The chart shows proportions of income, not amounts of money or rent prices, so those options go beyond the data.",
+     "l": 3
+    },
+    {
+     "q": "A process diagram shows a natural cycle (water evaporates, forms clouds, falls as rain, collects in rivers and returns to the sea). Which overview is best?",
+     "o": [
+      "The process begins in a factory and ends with a finished product.",
+      "Water is important for agriculture and drinking.",
+      "The diagram depicts a continuous cycle with five main stages.",
+      "The process has a clear start and end, with three stages.",
+      "The cycle shows that rain causes floods in many river valleys."
+     ],
+     "a": 2,
+     "e": "A natural cycle has no fixed start or finish, and the overview should give the number of stages and the cyclical nature. 'Factory' and 'finished product' describe a manufacturing process; the others add irrelevant information.",
+     "l": 3
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence contains a cohesion problem?",
+     "o": [
+      "Rice consumption rose sharply. By contrast, wheat consumption fell.",
+      "Rice consumption rose sharply; wheat, however, declined.",
+      "While rice consumption rose, wheat consumption fell.",
+      "Rice consumption rose, whereas wheat consumption fell slightly.",
+      "Rice consumption rose sharply. In contrast, it also increased in Asia."
+     ],
+     "a": 4,
+     "e": "'In contrast' introduces opposition, but 'it also increased' expresses similarity, so the linker does not match the meaning. The other sentences use contrast linkers with genuinely contrasting data.",
+     "l": 3
+    },
+    {
+     "q": "A table gives figures for 12 countries over 3 years. A candidate writes 160 words describing every figure in order. Which criterion is most likely to suffer?",
+     "o": [
+      "Lexical Resource, because the words are too long",
+      "Grammatical Range, because the sentences are too short",
+      "Task Achievement, because the report is under the word limit",
+      "Coherence, because paragraphs should never contain numbers or percentages",
+      "Task Achievement, because key features are not selected"
+     ],
+     "a": 4,
+     "e": "Describing everything mechanically shows no selection of key features and usually no overview, which limits Task Achievement. 160 words is above the 150 minimum, so length is not the problem.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence describes a trend with an appropriate degree of precision?",
+     "o": [
+      "Consumption tripled from exactly 2.03 to 6.11 kg per person.",
+      "Consumption changed a lot.",
+      "Consumption went up from 2 to 6 kg, which is a change.",
+      "Consumption roughly tripled, from about 2 to just over 6 kg per person.",
+      "Consumption was 2 kg, then 3 kg, then 4 kg, then 5 kg, then 6 kg in each year."
+     ],
+     "a": 3,
+     "e": "Approximations ('roughly', 'about', 'just over') with key figures give clear, accurate description. Over-precise decimals add little; 'changed a lot' is vague; listing every value is mechanical.",
+     "l": 3
+    },
+    {
+     "q": "General Training: which sentence would most likely lower the score because of inappropriate tone in a formal complaint to an airline?",
+     "o": [
+      "I would be grateful if you could refund the cost of my ticket.",
+      "Your staff were useless and I want my money back right now.",
+      "I trust you will look into this matter promptly.",
+      "I was disappointed by the lack of information provided.",
+      "I am writing to express my dissatisfaction with the service I received."
+     ],
+     "a": 1,
+     "e": "A formal complaint can be firm, but insulting and demanding language ('useless', 'right now') is inappropriate in register. The other sentences are firm yet polite.",
+     "l": 3
+    },
+    {
+     "q": "Two maps show an island before and after tourist development: a pier was built on the west coast, and a footpath now links the pier to the hotel in the centre. Which sentence is most accurate?",
+     "o": [
+      "A pier was added on the western shore and connected to the central hotel by a footpath.",
+      "The hotel was moved from the west coast to the centre of the island.",
+      "A footpath was replaced by a pier on the east coast.",
+      "The western shore was cleared of all buildings.",
+      "The pier was extended to the centre of the island so that boats could reach the hotel."
+     ],
+     "a": 0,
+     "e": "The new features are a pier (west) and a footpath (pier to central hotel). The other options invent movements, replacements or demolitions not shown on the maps.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence would best appear in a final overview of a graph on renewable energy use in five countries?",
+     "o": [
+      "Germany used 15% in 2000.",
+      "Renewable energy will save the planet.",
+      "Germany increased from 15% to 45%, France from 10% to 20% and Spain from 12% to 30%.",
+      "Overall, all five countries increased their use of renewables, with Germany showing the most dramatic growth.",
+      "Overall, renewables are cleaner than fossil fuels and should be encouraged."
+     ],
+     "a": 3,
+     "e": "The overview highlights the general trend and the most striking feature, without detailed figures or opinions. The third option lists data (body paragraph material), and the others are details or opinions.",
+     "l": 3
+    },
+    {
+     "q": "IELTS Writing Task 1 — Which sentence correctly uses 'whereas' to contrast two data groups?",
+     "o": [
+      "Whereas car use declined, whereas cycling increased.",
+      "Car use declined whereas.",
+      "Whereas car use declined. Cycling became more popular.",
+      "Whereas car use declined, cycling became more popular.",
+      "Car use, whereas it declined, but cycling became popular."
+     ],
+     "a": 3,
+     "e": "'Whereas' joins two contrasting clauses in one sentence and is used only once. Repeating it, ending a sentence with it or adding 'but' creates errors.",
+     "l": 3
+    },
+    {
+     "q": "A bar chart shows that men spent 2 hours a day on housework and women 4.5 hours. Which statement is accurate?",
+     "o": [
+      "Women spent exactly twice as long on housework as men.",
+      "Men spent more than half as long as women.",
+      "Women spent more than twice as long on housework as men.",
+      "Women spent 2.5 times as long as men.",
+      "Men and women spent nearly the same time on housework each day."
+     ],
+     "a": 2,
+     "e": "4.5 ÷ 2 = 2.25, so women spent more than twice as long (but not 2.5 times). Men's 2 hours is less than half of 4.5 hours (2.25), so 'more than half' is false.",
+     "l": 3
+    },
+    {
+     "q": "A General Training prompt says: 'You are going on a trip and need a neighbour to look after your pet.' Which sentence most effectively covers the 'give instructions' bullet point?",
+     "o": [
+      "I have had my cat for five years now.",
+      "I am going to Spain for two weeks.",
+      "She needs feeding twice a day, and her food is in the cupboard by the fridge.",
+      "Thanks a lot, you are a really good neighbour.",
+      "Please could you look after my cat while I am away on holiday next month?"
+     ],
+     "a": 2,
+     "e": "Instructions tell the neighbour what to do and how (feeding frequency, location of food). The other sentences give background, the purpose of the letter or thanks, which belong to different bullet points.",
      "l": 3
     }
    ]
@@ -2091,6 +3846,591 @@
      "a": 0,
      "e": "The correct sentence concedes the opposing point and then rebuts it with a reason, showing balanced argumentation and accurate structure. The others are contradictory, dismissive, incomplete or ungrammatical.",
      "l": 3
+    },
+    {
+     "q": "Prompt: 'What are the causes of obesity among children, and what can be done to reduce it?' What type of essay is this?",
+     "o": [
+      "Causes and solutions",
+      "Advantages and disadvantages",
+      "Discuss both views",
+      "Agree or disagree",
+      "Positive or negative development"
+     ],
+     "a": 0,
+     "e": "The prompt asks for causes and for measures to reduce the problem, so it is a causes–solutions essay. It does not ask for your agreement or for two opposing views.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence is the best paraphrase of the topic 'Many people now work from home'?",
+     "o": [
+      "Many people now work from home.",
+      "Remote working has become increasingly common.",
+      "Home is where many people now work at.",
+      "People are working always at home now.",
+      "Working from home is bad for most employees and their families."
+     ],
+     "a": 1,
+     "e": "A good paraphrase keeps the meaning but changes the words and structure. Copying the prompt gains nothing, the third and fourth options are ungrammatical, and the last adds an opinion.",
+     "l": 1
+    },
+    {
+     "q": "Which is the most appropriate way to introduce an example in a formal essay?",
+     "o": [
+      "For instance,",
+      "Like,",
+      "Such as,",
+      "As an example of this thing,",
+      "You know,"
+     ],
+     "a": 0,
+     "e": "'For instance,' introduces an example at the start of a sentence. 'Such as' cannot start a sentence on its own followed by a comma, and 'Like' and 'You know' are informal.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which conclusion opening is most suitable for an IELTS essay?",
+     "o": [
+      "To sum up all of the above things that I have said,",
+      "In conclusion,",
+      "Finally, the last point is that",
+      "In the end of the essay,",
+      "So that's it,"
+     ],
+     "a": 1,
+     "e": "'In conclusion,' is clear and appropriate. 'In the end of' is incorrect (we say 'at the end of'), 'Finally' introduces a last point, not a conclusion, and the others are wordy or informal.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which sentence is written in an appropriate academic register?",
+     "o": [
+      "Loads of young people can't get a cheap place to live.",
+      "Young folks are totally stuck with no flats.",
+      "Many young people struggle to find affordable housing.",
+      "It's super hard for kids to rent stuff nowadays.",
+      "Young people, like, really can't buy houses these days, you know."
+     ],
+     "a": 2,
+     "e": "The first sentence is neutral and precise. The others use informal words ('loads', 'folks', 'super', 'stuff', 'like') that are not suitable for an essay.",
+     "l": 1
+    },
+    {
+     "q": "Prompt: 'Some people think it is better to live in the countryside than in a city. Discuss both views and give your opinion.' How many viewpoints must be discussed?",
+     "o": [
+      "Two, plus your own opinion",
+      "Only your own opinion",
+      "One, the side you agree with",
+      "Three different views of other people",
+      "None; only facts and statistics are needed"
+     ],
+     "a": 0,
+     "e": "A 'discuss both views' essay must present both views and also give the writer's opinion. Discussing only one side or omitting your opinion fails to address all parts of the task.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 2 — What is the main purpose of a topic sentence?",
+     "o": [
+      "To give a statistic",
+      "To state the main idea of a paragraph",
+      "To repeat the essay question",
+      "To end the essay",
+      "To introduce a new idea in the last line of a paragraph"
+     ],
+     "a": 1,
+     "e": "The topic sentence, usually first in the paragraph, tells the reader what the paragraph is about. Statistics and examples support it later.",
+     "l": 1
+    },
+    {
+     "q": "Which word correctly completes the sentence? 'The government should ______ more money in public transport.'",
+     "o": [
+      "spend",
+      "pay",
+      "spending",
+      "investing",
+      "invest"
+     ],
+     "a": 4,
+     "e": "The preposition 'in' fixes the verb: we 'invest money in something' but 'spend money on something'. 'Spend' would need 'on', 'pay' does not take this pattern, and the -ing forms cannot follow 'should'.",
+     "l": 1
+    },
+    {
+     "q": "Which statement about the introduction of a Task 2 essay is most accurate?",
+     "o": [
+      "It should be at least half the essay.",
+      "It should contain all examples.",
+      "It should paraphrase the topic and show the writer's approach.",
+      "It should be copied from the question.",
+      "It should only ask the reader a series of rhetorical questions."
+     ],
+     "a": 2,
+     "e": "A short introduction paraphrases the topic and states the position or outline. Copying the question is not credited, and examples belong in body paragraphs.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which linking word expresses a result?",
+     "o": [
+      "Although",
+      "Consequently",
+      "Whereas",
+      "In contrast",
+      "For example"
+     ],
+     "a": 1,
+     "e": "'Consequently' introduces a result. 'Although' and 'whereas' express concession or contrast, and 'for example' introduces an illustration.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence contains a spelling error that would affect Lexical Resource?",
+     "o": [
+      "The government should act quickly.",
+      "Governments must respond quickly.",
+      "The authorities should act promptly.",
+      "The goverment should act quickly.",
+      "The state should take action quickly."
+     ],
+     "a": 3,
+     "e": "'Goverment' is misspelled (government). Frequent spelling errors reduce the Lexical Resource score. The other sentences are spelled correctly.",
+     "l": 1
+    },
+    {
+     "q": "Prompt: 'Is it a positive or negative development that more people are choosing to live alone?' What must the essay do?",
+     "o": [
+      "Describe how to live alone cheaply",
+      "List statistics about population",
+      "Say whether the trend is positive or negative and why",
+      "Discuss only negative effects without a view",
+      "Compare living alone in five different countries around the world"
+     ],
+     "a": 2,
+     "e": "A positive/negative development question asks for an evaluation of the trend with reasons. Discussing only one side without a judgement does not fully answer it.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence uses the correct form? 'Technology has had a positive ______ on education.'",
+     "o": [
+      "affect",
+      "impacts on",
+      "effected",
+      "influenced",
+      "impact"
+     ],
+     "a": 4,
+     "e": "After 'a positive', a noun is needed: 'impact' (or 'effect'). 'Affect' is usually a verb, 'effected' is a past participle, and 'impacts on' adds an extra preposition.",
+     "l": 1
+    },
+    {
+     "q": "How many body paragraphs does a typical well-organised Task 2 essay contain?",
+     "o": [
+      "Always exactly one",
+      "At least six",
+      "None; only an introduction and conclusion",
+      "Usually two or three",
+      "As many as there are sentences in the essay"
+     ],
+     "a": 3,
+     "e": "Most strong essays have two or three body paragraphs, each with one central idea. One paragraph cannot develop a full argument within 250+ words, and six would make each too thin.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which sentence would best end an essay that agrees with the prompt?",
+     "o": [
+      "However, some people disagree, and they may be right.",
+      "In this essay I will discuss both sides.",
+      "For these reasons, I firmly believe the benefits outweigh the drawbacks.",
+      "Finally, there are other points to discuss.",
+      "There are many reasons and also many other reasons that are important."
+     ],
+     "a": 2,
+     "e": "A conclusion restates the position clearly. Introducing doubt at the end weakens the position, and stating what the essay 'will discuss' belongs in the introduction.",
+     "l": 1
+    },
+    {
+     "q": "Prompt: 'Some people say that advertising encourages us to buy things we do not need. Others say that advertising tells us about new products that improve our lives. Discuss both views and give your opinion.' Which thesis best fits?",
+     "o": [
+      "While advertising can create unnecessary demand, I believe its informative role is more significant.",
+      "Advertising is everywhere in modern life.",
+      "Advertising has many good and bad points.",
+      "This essay will talk about advertising.",
+      "Advertising is bad and good, so it depends on the person and the product."
+     ],
+     "a": 0,
+     "e": "This thesis acknowledges both views and states a clear opinion. The others are vague, merely descriptive or avoid taking a position ('it depends').",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which body-paragraph structure is most effective?",
+     "o": [
+      "Example → example → example → example",
+      "Topic sentence → new topic → another topic",
+      "Conclusion → topic sentence → example",
+      "Topic sentence → explanation → example → link to the thesis",
+      "Question → answer → question → answer → question"
+     ],
+     "a": 3,
+     "e": "A clear structure develops one idea fully: state it, explain it, support it and connect it to the position. Several unrelated topics or a list of examples weakens coherence.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which sentence uses a conditional accurately to support an argument?",
+     "o": [
+      "If cities invest in cycle lanes, fewer people would rely on cars.",
+      "If cities would invest in cycle lanes, fewer people relied on cars.",
+      "If cities invested in cycle lanes, fewer people would rely on cars.",
+      "If cities invested in cycle lanes, fewer people will rely on cars.",
+      "If cities had invested in cycle lanes, fewer people would relied on cars."
+     ],
+     "a": 2,
+     "e": "The second conditional uses past simple + would + base verb. The other options mix tenses incorrectly or use 'would relied', which is ungrammatical.",
+     "l": 2
+    },
+    {
+     "q": "Prompt: 'Some believe that children should be taught to be competitive; others think they should learn to cooperate.' A candidate writes only about sports teams. What is the main risk?",
+     "o": [
+      "The essay will be too long",
+      "The essay may be too narrow for the prompt",
+      "Sport is an off-topic subject",
+      "Examples are not allowed in essays",
+      "The candidate must write only about schools and never mention sport"
+     ],
+     "a": 1,
+     "e": "Sport is a valid example, but the prompt concerns children's upbringing in general. Limiting every point to sports teams may mean the topic is not fully addressed, affecting Task Response.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence most effectively uses a noun phrase to make writing more concise and academic?",
+     "o": [
+      "Cities are expanding and that is fast and that increases pollution.",
+      "Because cities they expand fast, pollution is more.",
+      "Cities expand rapidly, pollution increase.",
+      "The rapid expansion of cities has increased pollution.",
+      "When cities get bigger quickly then there is more pollution because of this."
+     ],
+     "a": 3,
+     "e": "'The rapid expansion of cities' packs an idea into a noun phrase, a feature of academic style. The others are wordy, repetitive or ungrammatical.",
+     "l": 2
+    },
+    {
+     "q": "Which revision corrects the error in 'People who lives in cities has more opportunities'?",
+     "o": [
+      "People who lives in cities have more opportunities.",
+      "People who live in cities has more opportunities.",
+      "Peoples who live in cities have more opportunities.",
+      "People which live in cities they have more opportunities.",
+      "People who live in cities have more opportunities."
+     ],
+     "a": 4,
+     "e": "'People' is plural, so both verbs must agree: 'live' and 'have'. 'Peoples' means nations, and 'which' is not used for people.",
+     "l": 2
+    },
+    {
+     "q": "Prompt: 'Many museums charge for entry. Some think museums should be free. What are the advantages and disadvantages of free entry?' Does the essay need a personal opinion?",
+     "o": [
+      "Yes, it must state a strong personal opinion",
+      "No, opinions are always forbidden",
+      "Only in the conclusion, never in the body",
+      "Yes, and it must be the first sentence of the essay",
+      "Not necessarily, unless the prompt asks for one"
+     ],
+     "a": 4,
+     "e": "This prompt asks only for advantages and disadvantages, so an opinion is optional. If a prompt asks 'Do the advantages outweigh…?', an evaluation is required.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which sentence demonstrates referencing to avoid repetition?",
+     "o": [
+      "Online courses are flexible. Online courses' flexibility allows parents to study.",
+      "Online courses are flexible. This flexibility allows parents to study.",
+      "Online courses are flexible. Flexible online courses are flexible for parents.",
+      "Online courses are flexible. Parents. Study.",
+      "Online courses are flexible, and online courses are also flexible for parents who study."
+     ],
+     "a": 1,
+     "e": "'This flexibility' refers back to the previous idea without repeating the full phrase, improving cohesion. The others repeat words or break the sentence structure.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence most clearly presents an opposing view before refuting it?",
+     "o": [
+      "It is often argued that tourism destroys local culture; however, it can also fund its preservation.",
+      "Tourism destroys local culture.",
+      "Tourism helps local culture.",
+      "Some people say things about tourism.",
+      "Tourism is good, and also tourism is bad, and also some people think things."
+     ],
+     "a": 0,
+     "e": "The first sentence states an opposing argument and immediately counters it, showing a developed position. The others give only one side or say nothing specific.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which collocation is natural in academic writing?",
+     "o": [
+      "do the issue",
+      "make the issue",
+      "solve the issue of",
+      "take the issue away",
+      "address the issue"
+     ],
+     "a": 4,
+     "e": "'Address an issue' (deal with it) is a common academic collocation. 'Do' and 'make' do not collocate with 'issue', and 'solve the issue of' is awkward ('solve a problem' is more natural).",
+     "l": 2
+    },
+    {
+     "q": "A candidate's essay has 245 words. What is the most likely consequence?",
+     "o": [
+      "The essay will not be marked at all",
+      "It will receive band 9 if accurate",
+      "Only Lexical Resource is affected",
+      "Task Response may be penalised for being under length",
+      "The examiner adds the missing words to Task 1 automatically"
+     ],
+     "a": 3,
+     "e": "Essays under 250 words may be penalised in Task Response. They are still marked; length requirements do not transfer between tasks.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which sentence uses a passive structure appropriately in an essay?",
+     "o": [
+      "Stricter laws should introduce to reduce littering.",
+      "Stricter laws should be introduced to reduce littering.",
+      "Stricter laws should be introduce to reduce littering.",
+      "Stricter laws should been introduced to reduce littering.",
+      "Someone should introduce stricter laws, and it should be done to reduce litter by them."
+     ],
+     "a": 1,
+     "e": "The modal passive is 'should be + past participle'. The other options omit 'be', use the base form, or are clumsy and repetitive.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence would best support the claim 'Public transport reduces traffic congestion'?",
+     "o": [
+      "Buses are often painted in bright colours.",
+      "A single bus can replace dozens of private cars during rush hour.",
+      "Many people enjoy reading on trains.",
+      "Public transport is a popular topic in the news.",
+      "Some cities have very old trains that were built more than a hundred years ago."
+     ],
+     "a": 1,
+     "e": "Relevant support explains how the claim works: one bus replacing many cars directly reduces congestion. The other details are true-sounding but irrelevant to traffic.",
+     "l": 2
+    },
+    {
+     "q": "Prompt: 'Should governments ban smoking in public places? Give reasons for your answer.' A candidate writes about the history of tobacco. Which criterion suffers most?",
+     "o": [
+      "Lexical Resource",
+      "Grammatical Range and Accuracy",
+      "Pronunciation",
+      "Task Response",
+      "Coherence and Cohesion only"
+     ],
+     "a": 3,
+     "e": "History of tobacco does not answer whether smoking in public should be banned, so the essay is partly irrelevant, lowering Task Response. Pronunciation is a Speaking criterion.",
+     "l": 2
+    },
+    {
+     "q": "Which revision best removes repetition from: 'Pollution is a big problem. Pollution affects health. Pollution must be reduced.'?",
+     "o": [
+      "Pollution is a serious problem that affects health and must therefore be reduced.",
+      "Pollution is a big problem. Pollution affects health. It must reduce.",
+      "Pollution, pollution affects health, a big problem.",
+      "Big problem pollution affects health must be reduced.",
+      "Pollution is a big problem, and pollution affects health, and pollution must be reduced."
+     ],
+     "a": 0,
+     "e": "Combining the ideas with a relative clause and 'therefore' removes repetition and shows logical connection. 'It must reduce' changes the meaning (pollution cannot reduce itself in this sense).",
+     "l": 2
+    },
+    {
+     "q": "Prompt: 'In many countries, the gap between rich and poor is widening. What problems does this cause? What can be done?' Which paragraph plan is most balanced?",
+     "o": [
+      "Three paragraphs on problems, no solutions",
+      "Problems (social and economic) → solutions linked to those problems",
+      "Solutions only, because problems are obvious",
+      "One paragraph on the history of money",
+      "A list of ten problems and ten solutions without explanation"
+     ],
+     "a": 1,
+     "e": "Both questions must be answered, and solutions should respond to the problems identified. Listing without explanation lacks development; ignoring one question limits Task Response.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence uses a concession clause and a clear position most effectively?",
+     "o": [
+      "Electric cars are expensive. They are cheap. It depends.",
+      "Electric cars, although, are expensive and cheap.",
+      "Although electric cars are expensive, their long-term savings make them a sensible choice.",
+      "Despite electric cars are expensive, they save money.",
+      "Although electric cars are expensive, but they are a good choice for most people."
+     ],
+     "a": 2,
+     "e": "'Although + clause' concedes a point and the main clause states the position. 'Despite' must be followed by a noun or -ing, and 'although … but' is a double conjunction error.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence shows the most appropriate hedging for an uncertain claim?",
+     "o": [
+      "Social media always causes loneliness among all teenagers.",
+      "Social media definitely makes every teenager lonely.",
+      "It is a fact that social media is the only cause of loneliness.",
+      "Social media never has any effect on loneliness in any situation.",
+      "Social media may contribute to loneliness among some teenagers."
+     ],
+     "a": 4,
+     "e": "'May contribute' and 'some teenagers' make a careful, defensible claim. Absolute words such as 'always', 'every', 'only' and 'never' make arguments easy to challenge.",
+     "l": 3
+    },
+    {
+     "q": "Prompt: 'Some people believe that the best way to reduce crime is longer prison sentences. Others think there are better ways.' A candidate argues for education programmes but never mentions prison sentences. What is the weakness?",
+     "o": [
+      "The opinion is not stated",
+      "Education is not a valid solution",
+      "The essay is too balanced",
+      "The essay should only discuss prison sentences and their history",
+      "One of the two views is not discussed"
+     ],
+     "a": 4,
+     "e": "A 'discuss both views' essay must address both positions, even if the writer supports only one. Ignoring the view about prison sentences leaves part of the task unanswered.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence uses an inversion structure accurately and appropriately in an essay?",
+     "o": [
+      "Not only recycling saves resources, but it also creates jobs.",
+      "Not only does recycling saves resources, but also creates jobs.",
+      "Not only does recycling save resources, but it also creates jobs.",
+      "Not only recycling does save resources, but creates jobs too.",
+      "Not only it saves resources does recycling, but it also jobs creates."
+     ],
+     "a": 2,
+     "e": "After 'Not only' at the start of a clause, we use auxiliary + subject + base verb: 'does recycling save'. The other options keep normal order, double-mark the verb or scramble word order.",
+     "l": 3
+    },
+    {
+     "q": "A candidate uses 'Firstly', 'Secondly', 'Thirdly', 'Moreover', 'Furthermore' and 'In addition' to begin almost every sentence. How is this likely to be assessed?",
+     "o": [
+      "It guarantees a high Coherence and Cohesion score",
+      "It improves Lexical Resource significantly",
+      "Mechanical overuse of linkers can limit Coherence and Cohesion",
+      "It is required for a band 7",
+      "It has no effect on any criterion because linkers are always rewarded"
+     ],
+     "a": 2,
+     "e": "Band descriptors reward cohesive devices used naturally and flexibly; overuse or mechanical use is a limitation. Referencing and logical progression matter more than the number of linkers.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence most precisely expresses a cause-and-effect relationship?",
+     "o": [
+      "Manufacturing and unemployment are related things.",
+      "Unemployment is in towns, manufacturing too.",
+      "There is manufacturing; there is unemployment.",
+      "The decline in manufacturing has led to rising unemployment in industrial towns.",
+      "Manufacturing went down and some time unemployment also maybe went up somewhere."
+     ],
+     "a": 3,
+     "e": "'Has led to' explicitly links cause (decline in manufacturing) to effect (unemployment) and specifies where. The other sentences only juxtapose the ideas or are vague.",
+     "l": 3
+    },
+    {
+     "q": "Prompt: 'Some people think that all teenagers should be required to do unpaid work in their free time to help the local community.' Which example is most specific and relevant?",
+     "o": [
+      "Students who volunteer at food banks learn organisational skills while supporting struggling families.",
+      "Teenagers like music and sport.",
+      "Many people do many things in communities around the world.",
+      "Young people are the future of every country.",
+      "Unpaid work is work that people are not paid for in money by anyone else."
+     ],
+     "a": 0,
+     "e": "A strong example is concrete and linked to both the activity (volunteering) and its benefit. The others are general, irrelevant or merely definitional.",
+     "l": 3
+    },
+    {
+     "q": "IELTS Writing Task 2 — Which statement about memorised 'band 9' phrases is most accurate?",
+     "o": [
+      "Language that does not fit the context can lower the score",
+      "They are always rewarded by examiners",
+      "They should form at least half of each paragraph",
+      "They improve Task Response automatically",
+      "They are required to show a wide range of grammar and vocabulary"
+     ],
+     "a": 0,
+     "e": "Examiners notice formulaic or memorised language that does not fit the topic; it is not credited as the candidate's own range and can weaken coherence and relevance.",
+     "l": 3
+    },
+    {
+     "q": "Which revision improves the logical flow? 'Remote work saves time. Offices are expensive. Employees are happier.'",
+     "o": [
+      "Remote work saves time, offices, employees happier.",
+      "Remote work, offices are expensive, saving time, happy.",
+      "Offices are expensive. Remote work saves time. Employees are happier.",
+      "Remote work saves time and offices are expensive and employees are happier and it is good.",
+      "Remote work saves commuting time, which can make employees happier, while companies also save on office costs."
+     ],
+     "a": 4,
+     "e": "The revision links each idea logically (saves time → happier employees; also cost savings for companies). Reordering or chaining with 'and' does not show relationships between ideas.",
+     "l": 3
+    },
+    {
+     "q": "A candidate writes: 'Nowadays, with the development of society, more and more people are paying more and more attention to this issue.' What is the main problem?",
+     "o": [
+      "It contains a serious grammar error",
+      "It is too specific to the topic",
+      "It uses too many technical terms",
+      "It is a vague, overused opening with little meaning",
+      "It is written in the wrong tense for an introduction to an essay"
+     ],
+     "a": 3,
+     "e": "The sentence is grammatically acceptable but generic: it could open any essay and says nothing about the topic. Examiners prefer a precise paraphrase of the specific question.",
+     "l": 3
+    },
+    {
+     "q": "Prompt: 'Some say that the government should control the amount of violence in films and on television. To what extent do you agree?' Which response best shows a partly-agree position?",
+     "o": [
+      "I totally agree with everything.",
+      "I totally disagree with everything.",
+      "Violence is a very serious problem in society today.",
+      "I agree that limits are needed for children's programmes, but adults should be free to choose.",
+      "Some people agree and some disagree, and both of them have their own reasons."
+     ],
+     "a": 3,
+     "e": "A partial-agreement position must be clear: it identifies where the writer agrees (children) and where not (adults). Merely reporting that others disagree does not state the writer's own view.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence contains an error in article use typical of lower bands?",
+     "o": [
+      "Education is the key to success.",
+      "A good education is the key to success.",
+      "The education is the key to the success.",
+      "Education is key to success in life.",
+      "Access to education is a key to success."
+     ],
+     "a": 2,
+     "e": "Abstract nouns used in a general sense usually take no article: 'Education is the key to success.' 'The education… the success' adds unnecessary articles.",
+     "l": 3
+    },
+    {
+     "q": "Which conclusion would be most likely to reduce the Task Response score?",
+     "o": [
+      "In conclusion, both views have merit, but I favour stricter regulation.",
+      "To conclude, the benefits clearly outweigh the drawbacks.",
+      "Overall, practical solutions can reduce the problem significantly.",
+      "In summary, while costs are high, the long-term rewards justify the investment.",
+      "In conclusion, a new problem is that robots will also replace teachers."
+     ],
+     "a": 4,
+     "e": "A conclusion should summarise and restate the position, not introduce a new, undeveloped idea. New points in the conclusion are left unsupported and weaken relevance.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence demonstrates accurate use of a complex structure with a participle clause?",
+     "o": [
+      "Having considered both arguments, I believe the benefits are greater.",
+      "Having considered both arguments, the benefits are greater.",
+      "Considered both arguments, I believe the benefits are greater.",
+      "Having consider both arguments, I believe the benefits greater.",
+      "Having been considered both arguments, the benefits I believe are greater."
+     ],
+     "a": 0,
+     "e": "The subject of the participle clause ('having considered') must be the same as the subject of the main clause ('I'). In the first wrong option, 'the benefits' appear to have considered the arguments — a dangling participle.",
+     "l": 3
     }
    ]
   },
@@ -2614,6 +4954,591 @@
      "a": 0,
      "e": "'Skyrocketed' and 'make ends meet' are natural, topic-appropriate, less common expressions, which demonstrate Lexical Resource. Task Achievement, Task Response and Coherence and Cohesion are Writing criteria; Listening is a different test.",
      "l": 1
+    },
+    {
+     "q": "Part 1 question: 'Do you work or are you a student?' Which answer is most effective?",
+     "o": [
+      "Student.",
+      "Yes.",
+      "I am a student. I am a student of nursing. I am a student.",
+      "Well, it is a very interesting question and there are many things to say about work and study in general.",
+      "I'm a student — I'm in my second year of nursing, which I really enjoy."
+     ],
+     "a": 4,
+     "e": "A good Part 1 answer is direct and then adds a detail or two. One-word replies show nothing, repetition sounds unnatural, and a long general preamble avoids the question.",
+     "l": 1
+    },
+    {
+     "q": "In Part 2, what may candidates do during the one-minute preparation time?",
+     "o": [
+      "Make notes on paper provided",
+      "Ask the examiner for ideas",
+      "Use a phone to look up words",
+      "Leave the room briefly",
+      "Choose a different topic card if the first one is difficult"
+     ],
+     "a": 0,
+     "e": "Candidates receive paper and a pencil to make notes. They cannot change the topic, consult devices or get ideas from the examiner.",
+     "l": 1
+    },
+    {
+     "q": "Which phrase is a natural way to show you are giving an opinion in Part 3?",
+     "o": [
+      "My opinion is opinion that…",
+      "In my opinion I think personally…",
+      "Personally, I'd say that…",
+      "Opinion: …",
+      "According to me, …"
+     ],
+     "a": 2,
+     "e": "'Personally, I'd say that…' is natural and fluent. 'In my opinion I think personally' is redundant, and 'According to me' is a common learner error.",
+     "l": 1
+    },
+    {
+     "q": "The examiner asks: 'What kind of music do you like?' Which answer uses vocabulary most effectively?",
+     "o": [
+      "I like music. Music is good.",
+      "I like music very much very much.",
+      "Music is music, I listen everything.",
+      "I like the music that is nice and also the music that is good and nice.",
+      "I'm really into acoustic folk; it's quite relaxing after a long day."
+     ],
+     "a": 4,
+     "e": "'Be into' is natural informal vocabulary, 'acoustic folk' is specific, and a reason is added. The others are vague, repetitive or ungrammatical ('listen everything').",
+     "l": 1
+    },
+    {
+     "q": "IELTS Speaking — Which statement about the Speaking test format is correct?",
+     "o": [
+      "It is a face-to-face conversation with an examiner",
+      "It is a written test of spoken English",
+      "Candidates speak only to a computer with no examiner",
+      "It is taken in pairs with another candidate",
+      "Candidates choose their own Part 2 topic from a list of ten"
+     ],
+     "a": 0,
+     "e": "IELTS Speaking is a one-to-one interview with an examiner (in a test centre or by video call in some locations). It is not done in pairs, and Part 2 topics are assigned on a card.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Speaking — Part 1: 'Do you like rainy days?' Which response is most natural?",
+     "o": [
+      "Not really, to be honest. They make me feel a bit sleepy and I can't go running.",
+      "No.",
+      "Rainy days are days with rain.",
+      "I am not like rainy days because rain.",
+      "Rain is water that falls from the sky in the form of drops, and it happens a lot here in autumn."
+     ],
+     "a": 0,
+     "e": "The answer gives a direct response ('Not really') and two reasons in natural language. The others are too short, define the word or contain grammar errors.",
+     "l": 1
+    },
+    {
+     "q": "Which is the best way to deal with a word you do not know during the test?",
+     "o": [
+      "Stop speaking until you remember",
+      "Describe the idea using words you know",
+      "Ask the examiner to translate it",
+      "Switch to your own language",
+      "Say 'I don't know' and wait for the next question"
+     ],
+     "a": 1,
+     "e": "Paraphrasing ('the thing you use to… ') keeps you fluent and shows Lexical Resource. Long silences or switching language reduce fluency.",
+     "l": 1
+    },
+    {
+     "q": "Part 2 card: 'Describe a book you have enjoyed reading.' Which opening is most effective?",
+     "o": [
+      "Book. A book. Yes, book.",
+      "Books are important for education in all countries.",
+      "I don't read books, so I can't answer.",
+      "There are many kinds of books, such as novels, comics, dictionaries and textbooks.",
+      "I'd like to talk about a novel I read last summer called 'The Quiet River'."
+     ],
+     "a": 4,
+     "e": "The opening names the book and sets the scene directly. General statements about books delay the answer, and refusing to answer loses the chance to show ability; you could talk about any book.",
+     "l": 1
+    },
+    {
+     "q": "Which response is most appropriate if you did not hear the examiner's question clearly?",
+     "o": [
+      "What?",
+      "I don't care about that question.",
+      "Next question, please.",
+      "Say it again louder because I can't hear your voice properly.",
+      "Sorry, could you repeat the question, please?"
+     ],
+     "a": 4,
+     "e": "Politely asking for repetition is acceptable and does not lose marks. 'What?' and demanding phrases are impolite, and skipping questions reduces the evidence of your ability.",
+     "l": 1
+    },
+    {
+     "q": "Which connector is most suitable for adding a second reason in a spoken answer?",
+     "o": [
+      "Nevertheless,",
+      "In contrast,",
+      "Even so,",
+      "On top of that,",
+      "On the contrary to that point,"
+     ],
+     "a": 3,
+     "e": "'On top of that' adds another reason in a natural spoken style. 'Nevertheless' and 'even so' express contrast, which would confuse the logic.",
+     "l": 1
+    },
+    {
+     "q": "Part 1: 'How often do you use public transport?' Which answer best uses a frequency expression?",
+     "o": [
+      "I use public transport.",
+      "Public transport is useful.",
+      "Bus.",
+      "It depends on many different factors in my life and my plans.",
+      "Pretty much every day, since I take the bus to university."
+     ],
+     "a": 4,
+     "e": "'Pretty much every day' answers 'how often' directly, followed by a reason. The others either avoid the frequency or are too vague.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Speaking — Which statement about notes in Part 2 is most useful?",
+     "o": [
+      "Write a few key words, not full sentences",
+      "Write a complete script to read aloud",
+      "Do not write anything",
+      "Write the notes in a different language only",
+      "Copy the task card prompts again exactly as they are written"
+     ],
+     "a": 0,
+     "e": "In one minute, key words for each prompt work best. A script cannot be completed and reading aloud sounds unnatural; copying the card wastes time.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Speaking — Which of the following is assessed under Pronunciation?",
+     "o": [
+      "The number of ideas",
+      "Knowledge of the topic",
+      "Intonation and word stress",
+      "The length of answers in minutes",
+      "Whether the candidate's opinions are correct"
+     ],
+     "a": 2,
+     "e": "Pronunciation covers features such as individual sounds, word and sentence stress, intonation and chunking. Ideas and opinions are not judged for correctness.",
+     "l": 1
+    },
+    {
+     "q": "Part 1: 'What do you usually do at weekends?' Which answer uses the correct tense?",
+     "o": [
+      "I am usually catching up with friends.",
+      "I usually caught up with friends.",
+      "I will usually catch up with friends yesterday.",
+      "I usually catch up with friends or go hiking if the weather's good.",
+      "I have usually catched up with my friends or went hiking if the weather was being good."
+     ],
+     "a": 3,
+     "e": "Habits are expressed with the present simple ('I usually catch up'). The past forms and 'catched' (incorrect past) are errors.",
+     "l": 1
+    },
+    {
+     "q": "IELTS Speaking — Which answer best shows natural use of a phrasal verb?",
+     "o": [
+      "I took photography up a couple of years ago ago.",
+      "I took on photography as a hobby on.",
+      "I took up photography a couple of years ago.",
+      "I took away photography for a hobby.",
+      "I took photography in a couple of years ago as my hobby."
+     ],
+     "a": 2,
+     "e": "'Take up' means start a hobby. The other options use the wrong particle or add errors.",
+     "l": 1
+    },
+    {
+     "q": "Part 3: 'Why do some people prefer to shop online?' Which answer is best developed?",
+     "o": [
+      "Because it's online.",
+      "Online shopping is shopping that is online.",
+      "People prefer it. I don't know why.",
+      "Mainly convenience — you can compare prices in seconds. For instance, I bought a laptop online and saved quite a lot.",
+      "Some people prefer online, some people prefer shops, because everybody is different and everybody has different things they like."
+     ],
+     "a": 3,
+     "e": "The answer gives a reason, an explanation and a personal example. The others are circular, too short or vague.",
+     "l": 2
+    },
+    {
+     "q": "A candidate speaks fluently but uses only simple present sentences throughout. Which criterion is most limited?",
+     "o": [
+      "Fluency and Coherence",
+      "Grammatical Range and Accuracy",
+      "Pronunciation",
+      "Lexical Resource",
+      "None, because accuracy is all that matters"
+     ],
+     "a": 1,
+     "e": "Range of structures (past forms, conditionals, complex sentences) is part of the grammar criterion. Accuracy alone with very limited range keeps the band lower.",
+     "l": 2
+    },
+    {
+     "q": "Part 3: 'Do you think people will work fewer hours in the future?' Which answer uses speculative language most effectively?",
+     "o": [
+      "It's quite likely, I think, especially if automation takes over routine tasks.",
+      "Yes, they will work fewer hours. Definitely 100%.",
+      "No.",
+      "People work hours now.",
+      "In the future it will happen that people will be working because work is work and people need to do work."
+     ],
+     "a": 0,
+     "e": "'It's quite likely' and 'if automation takes over' show speculation and conditions. Absolute certainty or very short answers show less control of the language of prediction.",
+     "l": 2
+    },
+    {
+     "q": "Which strategy best helps a candidate speak for the full two minutes in Part 2?",
+     "o": [
+      "Speak very slowly with long pauses",
+      "Repeat the prompts several times",
+      "Extend each prompt with details, feelings and examples",
+      "Talk about a different topic halfway through",
+      "Stop after each prompt and wait for the examiner to ask the next one"
+     ],
+     "a": 2,
+     "e": "Adding descriptions, feelings and examples to each prompt naturally fills the time. Pausing or repeating reduces fluency, and changing topic is irrelevant content.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Speaking — Which sentence best uses an idiom accurately and naturally?",
+     "o": [
+      "Learning to drive was a piece of cake of difficulty.",
+      "Learning to drive rained cats and dogs.",
+      "Learning to drive was a piece of cake compared with parking.",
+      "It was raining a piece of cake yesterday.",
+      "My exams were a piece of cake that was very difficult for me to pass."
+     ],
+     "a": 2,
+     "e": "'A piece of cake' means very easy and fits the comparison. The others misuse idioms, which harms Lexical Resource more than avoiding them.",
+     "l": 2
+    },
+    {
+     "q": "Part 3: 'How has technology changed communication between family members?' Which answer compares past and present most effectively?",
+     "o": [
+      "Years ago we'd only phone on Sundays, whereas now we message each other several times a day.",
+      "Technology is good for family.",
+      "My family uses phones.",
+      "We are communicating now and we communicated before.",
+      "In the past there was technology, and now there is also technology in families, and technology is everywhere now."
+     ],
+     "a": 0,
+     "e": "'We'd only phone' (past habit with 'would') contrasts with 'now we message', using 'whereas'. The others lack specific comparison.",
+     "l": 2
+    },
+    {
+     "q": "Which statement about fillers such as 'well' and 'let me think' is most accurate?",
+     "o": [
+      "They are always penalised",
+      "They should be used in every sentence",
+      "Occasional fillers are natural, but overuse sounds hesitant",
+      "They count as advanced vocabulary",
+      "They completely replace the need to answer the question directly"
+     ],
+     "a": 2,
+     "e": "Natural speakers use some fillers. Used occasionally, they buy thinking time; used constantly, they suggest hesitation and affect Fluency and Coherence.",
+     "l": 2
+    },
+    {
+     "q": "A candidate repeatedly mispronounces 'th' as 'z' ('zis', 'zat') but is otherwise easy to understand. How is this likely to be viewed?",
+     "o": [
+      "It automatically limits the overall Speaking score to band 4 or below",
+      "It may reduce the Pronunciation band only if it affects clarity",
+      "It is never noticed by examiners",
+      "It affects Lexical Resource most",
+      "It means the candidate must retake Part 1"
+     ],
+     "a": 1,
+     "e": "Pronunciation is judged on how easy the speech is to understand. Occasional L1 features are acceptable if they cause little strain; frequent unclear features lower the band.",
+     "l": 2
+    },
+    {
+     "q": "Part 2 card: 'Describe a time when you helped someone.' Which sentence best uses past tenses accurately?",
+     "o": [
+      "I walk home when I noticed a man who drop his shopping.",
+      "I was walk home when I notice a man had drop shopping.",
+      "I am walking home when I noticed a man dropping shopping had.",
+      "I was walking home when I noticed an elderly man who had dropped his shopping.",
+      "I walked home and then I notice a man and he drops all of his shopping on the street."
+     ],
+     "a": 3,
+     "e": "Past continuous ('was walking') sets the scene, past simple ('noticed') shows the event, and past perfect ('had dropped') shows the earlier action. The others mix tenses incorrectly.",
+     "l": 2
+    },
+    {
+     "q": "Part 3: 'Should children learn a second language at primary school?' Which answer best balances views and states a position?",
+     "o": [
+      "Yes.",
+      "On the whole yes, though I'd say teachers need proper training first, otherwise it might do more harm than good.",
+      "No, because languages.",
+      "Some say yes, some say no.",
+      "Children learn things at school, and languages are things, so children should learn languages at school like other things."
+     ],
+     "a": 1,
+     "e": "The answer gives a clear position ('on the whole yes') with a condition and a reason. 'Some say yes, some say no' reports views without the candidate's own.",
+     "l": 2
+    },
+    {
+     "q": "IELTS Speaking — Which response shows the best self-correction?",
+     "o": [
+      "She go to the gym every morning.",
+      "She go— sorry, she goes to the gym every morning.",
+      "She goes, no go, no goes, no went to the gym.",
+      "She going to gym, going, go every morning.",
+      "She, she, she, she goes to the gym every morning."
+     ],
+     "a": 1,
+     "e": "Brief, accurate self-correction shows control. Multiple restarts or repetition reduce fluency without fixing the problem.",
+     "l": 2
+    },
+    {
+     "q": "Which reply best follows up after the examiner's Part 2 follow-up question 'Would you go there again?'",
+     "o": [
+      "I already said everything.",
+      "Next question.",
+      "Again? Maybe. Maybe not. I don't know. Maybe yes, maybe no, it depends on many things.",
+      "Definitely — I'd love to see it in winter, when it's covered in snow.",
+      "Yes. Yes. Yes. Yes. Yes."
+     ],
+     "a": 3,
+     "e": "A brief, natural answer with a reason suits the follow-up question. The others refuse to engage or are repetitive.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence uses a range of comparative structures most accurately?",
+     "o": [
+      "Village is more less stressful than city.",
+      "Living in a village is the most stressful than a city.",
+      "Villages are more quiet and more cheaper than cities.",
+      "Living in a village is less stress, and more convenience, more good, and the most cheaper than living in a big city.",
+      "Living in a village is far less stressful than living in a city, though nowhere near as convenient."
+     ],
+     "a": 4,
+     "e": "'Far less… than' and 'nowhere near as… as' are accurate, varied comparatives. 'More cheaper' is a double comparative, and 'the most… than' mixes superlative and comparative.",
+     "l": 2
+    },
+    {
+     "q": "Which practice activity most directly improves Fluency and Coherence for Part 3?",
+     "o": [
+      "Answering abstract questions aloud for one minute without stopping",
+      "Memorising lists of rare words",
+      "Reading grammar rules silently",
+      "Writing model essays",
+      "Learning a complete script by heart for every possible Part 3 question"
+     ],
+     "a": 0,
+     "e": "Fluency develops through speaking practice under time pressure, especially with the abstract topics of Part 3. Memorised scripts are recognisable and inflexible.",
+     "l": 2
+    },
+    {
+     "q": "Part 1: 'Do you like your hometown?' Which answer uses sentence stress most naturally when spoken? (Capital letters show stress.)",
+     "o": [
+      "I LOVE IT ACTUALLY IT'S SMALL BUT REALLY FRIENDLY.",
+      "I LOVE it, actually — it's SMALL, but really FRIENDLY.",
+      "i love it actually it's small but really friendly.",
+      "I love it, ACTUALLY — IT'S small, BUT really friendly.",
+      "I, LOVE, IT, ACTUALLY, IT'S, SMALL, BUT, REALLY, FRIENDLY."
+     ],
+     "a": 1,
+     "e": "Stress falls on key content words (love, small, friendly). Stressing every word or stressing function words ('it's', 'but') sounds unnatural and makes the meaning harder to follow.",
+     "l": 2
+    },
+    {
+     "q": "Part 3: 'To what extent should individuals be responsible for protecting the environment?' Which answer shows the most sophisticated development?",
+     "o": [
+      "Individuals should protect the environment because it's important.",
+      "Individuals can make a difference, but without government incentives — say, cheaper public transport — personal choices only go so far.",
+      "It's the government's job, not mine.",
+      "The environment is very important for everybody on the planet Earth.",
+      "Some people recycle and some people don't recycle, and it depends on the people, because people are different and they have different habits."
+     ],
+     "a": 1,
+     "e": "The answer weighs individual against government responsibility, gives an example and draws a qualified conclusion. The others give one-sided, circular or general statements.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence demonstrates a conditional used naturally for a hypothetical past situation?",
+     "o": [
+      "If I'd known how useful it was, I would have started learning to code much earlier.",
+      "If I knew how useful it was, I would have started learning earlier.",
+      "If I have known how useful it was, I would start earlier.",
+      "If I would know how useful it was, I had started earlier.",
+      "If I had know how useful it is, I will have started learning to code much more earlier."
+     ],
+     "a": 0,
+     "e": "The third conditional uses 'had + past participle' and 'would have + past participle'. The other options mix conditional types or use incorrect forms.",
+     "l": 3
+    },
+    {
+     "q": "A candidate gives a Part 3 answer that is fluent and accurate but about a different question from the one asked. What is the likely consequence?",
+     "o": [
+      "The examiner will award full marks for language",
+      "It will improve the Lexical Resource score automatically",
+      "There is no effect at all, because relevance and content are never assessed",
+      "The examiner must stop the test and start again",
+      "Fluency and Coherence may suffer because the answer is not relevant"
+     ],
+     "a": 4,
+     "e": "Relevance and logical development are part of Fluency and Coherence. A memorised or off-topic answer shows less ability to respond to the actual question.",
+     "l": 3
+    },
+    {
+     "q": "Part 3: 'Why do you think some traditions are disappearing?' Which answer uses cohesive devices most effectively?",
+     "o": [
+      "Traditions disappear. Young people. Cities. Social media.",
+      "Firstly, secondly, thirdly, moreover, traditions disappear.",
+      "Because, because, because people don't like them.",
+      "Partly it's urbanisation; young people move away, so there's nobody to pass the customs on to. That said, social media has revived a few of them.",
+      "It is because of the reason that it is because traditions are old and old things disappear, and that is the reason why they are disappearing now."
+     ],
+     "a": 3,
+     "e": "'Partly', 'so', and 'That said' link cause, result and contrast naturally. Lists of linkers without content or repeated 'because' do not create coherence.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence uses less common vocabulary accurately and appropriately?",
+     "o": [
+      "The festival is very quintessential of commercial.",
+      "The festival commercialises the paradigm of locals.",
+      "The festival is a plethora of resent.",
+      "The festival has become increasingly commercialised, which some locals resent.",
+      "The festival is ubiquitous of the locals who resenting its commerciality very much."
+     ],
+     "a": 3,
+     "e": "'Commercialised' and 'resent' are less common words used precisely and in correct forms. The other sentences use impressive-sounding words incorrectly, which lowers Lexical Resource.",
+     "l": 3
+    },
+    {
+     "q": "A candidate speaks very fast, linking every word, so that the examiner struggles to follow. Which advice is most appropriate?",
+     "o": [
+      "Speak even faster to show fluency",
+      "Use only one-word answers",
+      "Slow down slightly and pause between thought groups",
+      "Remove all intonation",
+      "Recite prepared answers from memory in order to reduce the speed"
+     ],
+     "a": 2,
+     "e": "Fluency is not just speed; clarity and chunking into thought groups make speech easier to follow, benefiting both Fluency and Pronunciation.",
+     "l": 3
+    },
+    {
+     "q": "Part 3: 'How might cities change in the next fifty years?' Which answer uses the widest accurate range of future forms?",
+     "o": [
+      "Cities change. Cars electric.",
+      "I imagine we'll be seeing more green spaces, and by 2070 most cars will probably have become electric.",
+      "In fifty years cities changed a lot.",
+      "I think city will be have more parks.",
+      "Cities are going to be will change in the future with many things, like more parks and more cars and more buildings."
+     ],
+     "a": 1,
+     "e": "'We'll be seeing' (future continuous) and 'will have become' (future perfect) show range with accuracy. The other options contain errors or no future forms at all.",
+     "l": 3
+    },
+    {
+     "q": "Which answer shows the best handling of an abstract question the candidate knows little about? Question: 'What role should museums play in society?'",
+     "o": [
+      "I don't know anything about museums.",
+      "Can we talk about something else?",
+      "Museums. Yes. Museums are buildings.",
+      "I'm not an expert, but I'd say their main role is education — they let children see history rather than just read about it.",
+      "I have never been to a museum in my life, so I'm afraid I cannot answer any question on this topic — maybe you can ask another one."
+     ],
+     "a": 3,
+     "e": "Admitting limited knowledge briefly and then giving a reasoned view keeps the conversation going and shows language ability. Refusing or deflecting provides no evidence for assessment.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence demonstrates a cleft structure for emphasis in spoken English?",
+     "o": [
+      "I enjoy most my job is meeting new people.",
+      "Meeting new people what I enjoy most my job.",
+      "It is enjoy most about my job meeting people.",
+      "What I enjoy most about my job is meeting new people.",
+      "The thing what I enjoy about my job most it is meeting new people."
+     ],
+     "a": 3,
+     "e": "'What I enjoy most… is…' (a wh-cleft) emphasises the information. The other options have incorrect word order or extra words ('the thing what… it is').",
+     "l": 3
+    },
+    {
+     "q": "Part 2: the candidate finishes describing a festival after 70 seconds. What is the most effective way to continue?",
+     "o": [
+      "Repeat the description from the beginning",
+      "Ask the examiner a question about festivals",
+      "Stay silent until the examiner speaks",
+      "Start describing a completely different topic that is easier to talk about",
+      "Add how it made you feel and compare it with another celebration"
+     ],
+     "a": 4,
+     "e": "Adding feelings, reflections or comparisons extends the turn naturally and relevantly. Repetition or silence harms fluency; changing topic is irrelevant.",
+     "l": 3
+    },
+    {
+     "q": "IELTS Speaking — Which response shows effective use of a hedging expression in Part 3?",
+     "o": [
+      "All old people hate online banking.",
+      "Old people never use the internet.",
+      "It's hard to generalise, but I suspect older people are more cautious about online banking.",
+      "It is a fact that every older person fears technology.",
+      "Older people are always afraid of everything that is new, especially online banking and smartphones."
+     ],
+     "a": 2,
+     "e": "'It's hard to generalise' and 'I suspect' show a measured, sophisticated stance. The others make sweeping, inaccurate generalisations.",
+     "l": 3
+    },
+    {
+     "q": "A candidate uses the phrase 'it goes without saying' in almost every answer. What is the most likely effect?",
+     "o": [
+      "It shows a band 9 vocabulary",
+      "It improves Pronunciation",
+      "It may sound memorised and limit Lexical Resource",
+      "It is required in Part 3",
+      "It has no effect because idioms are always rewarded"
+     ],
+     "a": 2,
+     "e": "Overusing a fixed phrase suggests formulaic language rather than flexible vocabulary. Idioms are rewarded only when used naturally and appropriately.",
+     "l": 3
+    },
+    {
+     "q": "Part 3: 'Is it better for young people to live with their parents or independently?' Which answer uses a concessive structure most effectively?",
+     "o": [
+      "Living at home saves money. Independent is good.",
+      "Despite living at home saves money, independently is good.",
+      "Although living at home saves money, but living alone is better.",
+      "Living at home or living alone, both are living, and living is important, so it depends on what kind of living a person prefers.",
+      "Even though living at home saves money, I think living independently teaches young people to manage their own lives."
+     ],
+     "a": 4,
+     "e": "'Even though + clause' concedes a point before the main argument. 'Despite' needs a noun or -ing form, and 'although… but' is a double connector error.",
+     "l": 3
+    },
+    {
+     "q": "Which description best matches a high-band answer in terms of Fluency and Coherence?",
+     "o": [
+      "Speech flows with only occasional, content-related hesitation",
+      "Speech is slow, with frequent pauses to search for words",
+      "Answers are short and need constant prompting",
+      "Ideas are linked only with 'and' and 'then'",
+      "Speech is fast but has many unexplained jumps between unrelated ideas"
+     ],
+     "a": 0,
+     "e": "At higher bands, hesitation is rare and usually about content, not language, and ideas are developed coherently. Slow or disconnected speech indicates a lower band.",
+     "l": 3
+    },
+    {
+     "q": "Which answer best uses vocabulary specific to the topic 'health and fitness'?",
+     "o": [
+      "I do sport for health and it's good for health.",
+      "I've been trying to build up my stamina by doing interval training three times a week.",
+      "I am health and I do fitness every day.",
+      "Health is good and fitness is also good.",
+      "I like sports and exercise and being active and fit and healthy and strong, because health is very important."
+     ],
+     "a": 1,
+     "e": "'Build up stamina' and 'interval training' are precise topic vocabulary used naturally. Repeating general words ('health', 'good') shows a narrower range.",
+     "l": 3
     }
    ]
   },
@@ -3136,6 +6061,591 @@
      ],
      "a": 0,
      "e": "After 'Not only' at the start of a clause, inversion with an auxiliary is required: 'does recycling reduce' (base form after 'does'). The others omit inversion, double-mark the verb or are ungrammatical.",
+     "l": 3
+    },
+    {
+     "q": "Which verb collocates naturally with 'a contribution'? 'Volunteers ______ a valuable contribution to the project.'",
+     "o": [
+      "did",
+      "gave out",
+      "made",
+      "took",
+      "put"
+     ],
+     "a": 2,
+     "e": "The fixed collocation is 'make a contribution (to)'. 'Do', 'take' and 'put' do not combine with 'contribution' in this meaning.",
+     "l": 1
+    },
+    {
+     "q": "Choose the correct word: 'The ______ of the new bridge took three years.'",
+     "o": [
+      "construct",
+      "construction",
+      "constructive",
+      "constructively",
+      "constructed"
+     ],
+     "a": 1,
+     "e": "After 'the' and before 'of', a noun is needed: 'construction'. 'Construct' is the verb, 'constructive' the adjective and 'constructively' the adverb.",
+     "l": 1
+    },
+    {
+     "q": "Which word completes the sentence? 'There is a growing ______ for renewable energy.'",
+     "o": [
+      "require",
+      "demand",
+      "need of",
+      "wanting",
+      "asking"
+     ],
+     "a": 1,
+     "e": "'A growing demand for' is a standard collocation. 'Require' is a verb, 'need of' has the wrong preposition here ('need for'), and 'wanting' and 'asking' are unnatural.",
+     "l": 1
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses 'since' correctly?",
+     "o": [
+      "She has lived in Leeds since five years.",
+      "She lives in Leeds since 2018.",
+      "She has lived in Leeds since 2018.",
+      "She lived in Leeds since 2018 until now.",
+      "She is living in Leeds since five years ago."
+     ],
+     "a": 2,
+     "e": "'Since' is used with a point in time (2018) and the present perfect. 'For' is used with a period ('for five years'), and the present simple cannot express duration up to now.",
+     "l": 1
+    },
+    {
+     "q": "IELTS vocabulary and grammar — What is the opposite of 'scarce'?",
+     "o": [
+      "rare",
+      "limited",
+      "plentiful",
+      "insufficient",
+      "in short supply"
+     ],
+     "a": 2,
+     "e": "'Scarce' means not enough is available; its opposite is 'plentiful' (or 'abundant'). 'Rare', 'limited', 'insufficient' and 'in short supply' are near synonyms of 'scarce'.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence is correct: '______ people attended the lecture than expected.'",
+     "o": [
+      "Fewer",
+      "Less",
+      "Lesser",
+      "Little",
+      "Least"
+     ],
+     "a": 0,
+     "e": "'People' is a countable plural noun, so the comparative is 'fewer'. 'Less' is used with uncountable nouns in formal English ('less time').",
+     "l": 1
+    },
+    {
+     "q": "Choose the correct preposition: 'The study focuses ______ the effects of noise on sleep.'",
+     "o": [
+      "on",
+      "in",
+      "at",
+      "to",
+      "for"
+     ],
+     "a": 0,
+     "e": "The verb 'focus' is followed by 'on'. Dependent prepositions such as 'focus on', 'depend on' and 'consist of' must be learned with the verb.",
+     "l": 1
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which word is a synonym of 'enhance'?",
+     "o": [
+      "reduce",
+      "improve",
+      "replace",
+      "prevent",
+      "ignore"
+     ],
+     "a": 1,
+     "e": "'Enhance' means increase or improve the quality of something. 'Reduce' is nearly its opposite; the other verbs are unrelated in meaning.",
+     "l": 1
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses the article correctly?",
+     "o": [
+      "She is engineer at the university in Spain.",
+      "She is a engineer at an university in Spain.",
+      "She is the engineer at university in the Spain.",
+      "She is an engineer at an university in the Spain.",
+      "She is an engineer at a university in Spain."
+     ],
+     "a": 4,
+     "e": "A job needs an article ('an engineer'); 'a university' uses 'a' because 'university' begins with a /j/ sound; country names such as Spain usually take no article.",
+     "l": 1
+    },
+    {
+     "q": "Which adjective completes the sentence? 'The results were ______; nobody expected such a large effect.'",
+     "o": [
+      "surprised",
+      "surprise",
+      "surprisingly",
+      "surprisement",
+      "surprising"
+     ],
+     "a": 4,
+     "e": "-ing adjectives describe the thing that causes the feeling (the results were surprising); -ed adjectives describe the person's feeling ('I was surprised'). 'Surprisement' is not a word.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence is correct: 'If it rains tomorrow, the match ______ cancelled.'",
+     "o": [
+      "would be",
+      "is being",
+      "would have been",
+      "will be",
+      "was"
+     ],
+     "a": 3,
+     "e": "A real future possibility uses the first conditional: If + present simple, will + verb. 'Would be' belongs to the second conditional for unlikely or imaginary situations.",
+     "l": 1
+    },
+    {
+     "q": "Which word fits? 'The museum is ______ to the public free of charge on Mondays.'",
+     "o": [
+      "opened",
+      "opening",
+      "openly",
+      "open",
+      "opener"
+     ],
+     "a": 3,
+     "e": "'Be open to the public' uses the adjective 'open'. 'Opened' describes the action of opening, which does not fit a regular state.",
+     "l": 1
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which noun is uncountable in standard English?",
+     "o": [
+      "equipment",
+      "device",
+      "machine",
+      "tool",
+      "instrument"
+     ],
+     "a": 0,
+     "e": "'Equipment' is uncountable ('a piece of equipment', not 'an equipment' or 'equipments'). The other nouns are countable.",
+     "l": 1
+    },
+    {
+     "q": "Choose the best word: 'The town has a ______ population of about 2,000.'",
+     "o": [
+      "small",
+      "little",
+      "few",
+      "short",
+      "low number"
+     ],
+     "a": 0,
+     "e": "Population is described as large or small. 'Little' sounds unnatural with population, 'few' is for countable plurals, and 'short' refers to length or height.",
+     "l": 1
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses 'used to' correctly?",
+     "o": [
+      "People use to travel by horse before cars were common.",
+      "People were used to travel by horse before cars.",
+      "People used to travelling by horse before cars.",
+      "People are used travel by horse before cars were common.",
+      "People used to travel by horse before cars were common."
+     ],
+     "a": 4,
+     "e": "'Used to + base verb' describes past habits or states. 'Be used to + -ing' means be accustomed to something and has a different form and meaning.",
+     "l": 1
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses 'which' to refer to a whole clause correctly?",
+     "o": [
+      "The bus was late, what meant we missed the start.",
+      "The bus was late, that meant we missed the start.",
+      "The bus was late, who meant we missed the start.",
+      "The bus was late, which meant we missed the start.",
+      "The bus was late which it meant we missed the start."
+     ],
+     "a": 3,
+     "e": "A comment clause referring to a whole previous clause uses ', which'. 'That' cannot follow a comma in this way, and 'what' and 'who' are wrong relative pronouns here.",
+     "l": 2
+    },
+    {
+     "q": "Choose the most precise verb: 'The report ______ the main causes of the decline.'",
+     "o": [
+      "identifies",
+      "makes",
+      "does",
+      "gets",
+      "puts"
+     ],
+     "a": 0,
+     "e": "'Identify causes' is a precise academic collocation. General verbs such as 'make', 'do', 'get' and 'put' are vague or unnatural with 'causes'.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence correctly uses 'whose'?",
+     "o": [
+      "Scientists who's work is publicly funded must share their data.",
+      "Scientists whose work is publicly funded must share their data.",
+      "Scientists who their work is publicly funded must share their data.",
+      "Scientists which work is publicly funded must share their data.",
+      "Scientists that's work is publicly funded must share their data."
+     ],
+     "a": 1,
+     "e": "'Whose' shows possession in relative clauses. 'Who's' means 'who is'. The other options use the wrong relative pronoun or add an extra possessive.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which phrase is the most formal alternative to 'look into'?",
+     "o": [
+      "check out",
+      "investigate",
+      "dig into",
+      "find out about it",
+      "go through"
+     ],
+     "a": 1,
+     "e": "Academic writing prefers single-word verbs such as 'investigate' over phrasal verbs. 'Check out' and 'dig into' are informal.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence is correct in subject–verb agreement?",
+     "o": [
+      "The majority of the evidence suggests that the method works.",
+      "The majority of the evidence suggest that the method work.",
+      "The majority of evidence are suggesting the method works.",
+      "The majority of the evidences suggests that the method works.",
+      "The majority of the evidence suggest that the methods works."
+     ],
+     "a": 0,
+     "e": "'Evidence' is uncountable, so 'the majority of the evidence' takes a singular verb ('suggests'). 'Evidences' is not standard, and 'the method' needs 'works'.",
+     "l": 2
+    },
+    {
+     "q": "Which word best completes the sentence? 'The government has ______ a new policy to cut emissions.'",
+     "o": [
+      "made up",
+      "done",
+      "implemented",
+      "carried",
+      "realised"
+     ],
+     "a": 2,
+     "e": "'Implement a policy' means put it into action. 'Made up' means invented (often falsely), 'carried' needs 'out' ('carried out'), and 'realised' means understood or achieved.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses the present perfect continuous appropriately?",
+     "o": [
+      "Researchers have been knowing about the disease for a decade.",
+      "Researchers have been studying the disease for over a decade.",
+      "Researchers are studying the disease since a decade.",
+      "Researchers have studying the disease for over a decade.",
+      "Researchers had been study the disease for over a decade now."
+     ],
+     "a": 1,
+     "e": "The present perfect continuous (have been + -ing) shows an ongoing activity up to now. 'Know' is a stative verb and is not normally used in continuous forms.",
+     "l": 2
+    },
+    {
+     "q": "Which word family member completes the sentence? 'There has been a ______ increase in online sales.'",
+     "o": [
+      "drama",
+      "dramatically",
+      "dramatise",
+      "dramatist",
+      "dramatic"
+     ],
+     "a": 4,
+     "e": "Before the noun 'increase', an adjective is needed: 'a dramatic increase'. The adverb 'dramatically' would modify a verb ('increased dramatically').",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence is a correct reduced relative clause?",
+     "o": [
+      "Students living on campus pay lower transport costs.",
+      "Students live on campus pay lower transport costs.",
+      "Students lived on campus pay lower transport costs.",
+      "Students who living on campus pay lower transport costs.",
+      "Students are living on campus pay lower transport costs."
+     ],
+     "a": 0,
+     "e": "'Living on campus' is a reduced form of 'who live on campus'. The other options either lack a relative pronoun with a finite verb or combine 'who' with an -ing form.",
+     "l": 2
+    },
+    {
+     "q": "Which linker correctly introduces an unexpected contrast? '______ the high cost, the scheme was very popular.'",
+     "o": [
+      "Although",
+      "However",
+      "Despite",
+      "Because of",
+      "In spite"
+     ],
+     "a": 2,
+     "e": "'Despite' is followed by a noun phrase ('the high cost'). 'Although' needs a clause, 'However' cannot introduce a noun phrase in this way, and 'In spite' needs 'of'.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which phrase means 'to have an important influence on'?",
+     "o": [
+      "play a key role in",
+      "play a key part on",
+      "take a big role of",
+      "make a key role in",
+      "do an important role at"
+     ],
+     "a": 0,
+     "e": "The natural collocation is 'play a key/major role in'. Other verbs ('take', 'make', 'do') and prepositions ('on', 'of', 'at') are incorrect with this expression.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses 'such' and 'so' correctly?",
+     "o": [
+      "It was so a complex problem that nobody could solve it.",
+      "It was such complex problem that nobody could solve it.",
+      "The problem was such complex that nobody could solve it.",
+      "It was so complex problem that nobody could solve it.",
+      "It was such a complex problem that nobody could solve it."
+     ],
+     "a": 4,
+     "e": "'Such + a + adjective + noun' and 'so + adjective' are the correct patterns. 'So a complex problem' and 'such complex' break these patterns.",
+     "l": 2
+    },
+    {
+     "q": "Which word best replaces 'get' in formal writing? 'Many students ______ financial support from their families.'",
+     "o": [
+      "take on",
+      "receive",
+      "pick up",
+      "catch",
+      "grab"
+     ],
+     "a": 1,
+     "e": "'Receive support' is formal and precise. 'Take on' means accept responsibility, 'pick up' and 'grab' are informal, and 'catch' does not collocate with support.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence is correct with a modal of deduction about the past?",
+     "o": [
+      "The road is wet, so it must rained during the night.",
+      "The road is wet, so it must has rained during the night.",
+      "The road is wet, so it must to have rained during the night.",
+      "The road is wet, so it must have rained during the night.",
+      "The road is wet, so it musted rain during the night."
+     ],
+     "a": 3,
+     "e": "Deduction about the past uses modal + have + past participle: 'must have rained'. Modals are followed by the bare infinitive, never by 'to' or an inflected verb.",
+     "l": 2
+    },
+    {
+     "q": "Which phrase best completes the sentence? 'The new law will come ______ effect next year.'",
+     "o": [
+      "to",
+      "in",
+      "on",
+      "into",
+      "at"
+     ],
+     "a": 3,
+     "e": "The fixed phrase is 'come into effect' (begin to apply). Similar expressions include 'take effect' and 'bring into force'.",
+     "l": 2
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses an inversion after 'Only when' correctly?",
+     "o": [
+      "Only when the data were reanalysed the error became clear.",
+      "Only when were the data reanalysed the error became clear.",
+      "Only when the data were reanalysed did the error become clear.",
+      "Only when the data were reanalysed became the error clear.",
+      "Only when the data reanalysed did the error became clear."
+     ],
+     "a": 2,
+     "e": "After a fronted 'Only when + clause', the MAIN clause is inverted: auxiliary + subject + verb ('did the error become'). The time clause itself keeps normal order.",
+     "l": 3
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses 'whereby' correctly?",
+     "o": [
+      "They introduced a system whereby employees.",
+      "They introduced whereby a system that employees can work flexible hours.",
+      "Whereby they introduced a system, employees work flexible hours.",
+      "They introduced a system whereby employees can work flexible hours.",
+      "They introduced a system whereby which employees can work flexible hours."
+     ],
+     "a": 3,
+     "e": "'Whereby' means 'by which' or 'according to which' and introduces a clause describing a system or arrangement. It cannot be followed by another relative pronoun or stand at the start of an unrelated clause.",
+     "l": 3
+    },
+    {
+     "q": "Which word correctly completes the sentence? 'The findings are ______ with earlier research.'",
+     "o": [
+      "consisting",
+      "consisted",
+      "consistently",
+      "consistence",
+      "consistent"
+     ],
+     "a": 4,
+     "e": "'Be consistent with' means agree with. 'Consisting' and 'consisted' come from 'consist of' (be made of), and 'consistently' is an adverb.",
+     "l": 3
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses a mixed conditional correctly?",
+     "o": [
+      "If she accepted the job, she would be living in Toronto then.",
+      "If she had accepted the job, she will be living in Toronto now.",
+      "If she has accepted the job, she would have lived in Toronto now.",
+      "If she would have accepted the job, she lived in Toronto now.",
+      "If she had accepted the job, she would be living in Toronto now."
+     ],
+     "a": 4,
+     "e": "A mixed conditional combines a past condition (had accepted) with a present result (would be living now). The other options use inconsistent tenses or 'would have' in the if-clause.",
+     "l": 3
+    },
+    {
+     "q": "Which word best completes the academic sentence? 'The study's small sample size ______ the generalisability of its conclusions.'",
+     "o": [
+      "delimits",
+      "limitates",
+      "delays",
+      "limits",
+      "restricts to"
+     ],
+     "a": 3,
+     "e": "'Limit' means reduce the extent of something: the small sample limits how far the results can be generalised. 'Limitates' is not a word, 'delimits' means sets boundaries, and 'restricts to' needs an object before 'to'.",
+     "l": 3
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses the subjunctive correctly in formal English?",
+     "o": [
+      "The committee recommended that every applicant be interviewed in person.",
+      "The committee recommended that every applicant is interviewed by person.",
+      "The committee recommended that every applicant must interviewed in person.",
+      "The committee recommended every applicant to be interview in person.",
+      "The committee recommended that every applicant will being interviewed in person."
+     ],
+     "a": 0,
+     "e": "After verbs such as recommend, insist and suggest, formal English can use the base form (subjunctive): 'that every applicant be interviewed'. 'Is interviewed' is acceptable in British English, but 'by person' is wrong; the other options contain form errors.",
+     "l": 3
+    },
+    {
+     "q": "Which pair of words is often confused, with the correct meaning given?",
+     "o": [
+      "'principle' = head of a school; 'principal' = a basic rule",
+      "'principle' and 'principal' have identical meanings",
+      "'principle' = a basic rule; 'principal' = main or head of a school",
+      "'principal' = a rule only in science; 'principle' = money",
+      "'principle' = an adjective meaning main; 'principal' = only a verb"
+     ],
+     "a": 2,
+     "e": "'Principle' is a noun meaning a basic truth or rule. 'Principal' is an adjective meaning main, or a noun for the head of a school. Confusing them is a common spelling-level error.",
+     "l": 3
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence uses nominalisation to sound more academic?",
+     "o": [
+      "To reduce carbon emissions, countries must cooperate internationally a lot.",
+      "The reduction of carbon emissions requires international cooperation.",
+      "If we want carbon emissions to go down, countries have to work together.",
+      "Countries need to work together so emissions get reduced.",
+      "We need to reduce carbon and countries should cooperate with each other more."
+     ],
+     "a": 1,
+     "e": "Nominalisation turns verbs into nouns ('reduce' → 'reduction', 'cooperate' → 'cooperation'), producing a concise academic style. The other sentences are acceptable but more informal or wordy.",
+     "l": 3
+    },
+    {
+     "q": "IELTS vocabulary and grammar — Which sentence correctly uses 'neither … nor' with verb agreement?",
+     "o": [
+      "Neither the manager nor the employees was informed of the change.",
+      "Neither the manager or the employees were informed of the change.",
+      "Neither the manager nor the employees weren't informed of the change.",
+      "Neither the manager nor the employees were informed of the change.",
+      "Either the manager nor the employees were informed of the change."
+     ],
+     "a": 3,
+     "e": "With 'neither … nor', the verb usually agrees with the nearer subject ('the employees were'). 'Neither' pairs with 'nor', not 'or', and a second negative ('weren't') creates a double negative.",
+     "l": 3
+    },
+    {
+     "q": "Which word best completes the sentence? 'The evidence for the theory is largely ______; there have been few controlled experiments.'",
+     "o": [
+      "empirical",
+      "conclusive",
+      "statistical",
+      "experimental",
+      "anecdotal"
+     ],
+     "a": 4,
+     "e": "'Anecdotal' evidence is based on personal stories rather than systematic study, which fits 'few controlled experiments'. 'Empirical', 'statistical' and 'experimental' suggest systematic data; 'conclusive' contradicts the second clause.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence demonstrates correct use of the passive with a reporting verb?",
+     "o": [
+      "The painting is believed to be stolen in 1990.",
+      "The painting believes to have been stolen in 1990.",
+      "The painting is believed to have been stolen in 1990.",
+      "It is believed the painting to have been stolen in 1990.",
+      "The painting is believing to have been stolen in 1990."
+     ],
+     "a": 2,
+     "e": "For a past event, the structure is subject + is believed + perfect infinitive ('to have been stolen'). Alternatively: 'It is believed that the painting was stolen in 1990.'",
+     "l": 3
+    },
+    {
+     "q": "Which adverb best completes the hedged sentence? 'The new drug ______ reduced symptoms in most, but not all, patients.'",
+     "o": [
+      "entirely",
+      "appreciably",
+      "invariably",
+      "universally",
+      "completely"
+     ],
+     "a": 1,
+     "e": "'Appreciably' (noticeably) is compatible with 'most, but not all'. 'Entirely', 'invariably', 'universally' and 'completely' imply that every patient improved fully, which contradicts the sentence.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence uses 'as' as a conjunction of reason correctly and unambiguously?",
+     "o": [
+      "As the deadline, the application was rejected.",
+      "As passing the deadline, the application rejected.",
+      "As the deadline had passed, the application was rejected.",
+      "The application was rejected, as the deadline it had passed.",
+      "As of the deadline had passed, the application was rejected."
+     ],
+     "a": 2,
+     "e": "'As + clause' can express reason ('because'). The clause needs a subject and verb ('the deadline had passed'); the other options lack a proper clause or add extra words.",
+     "l": 3
+    },
+    {
+     "q": "Which word correctly completes the sentence? 'The two studies reached ______ conclusions, so further research is needed.'",
+     "o": [
+      "conflicted",
+      "conflict",
+      "conflictive",
+      "conflicting",
+      "confliction"
+     ],
+     "a": 3,
+     "e": "'Conflicting conclusions' (conclusions that disagree) uses the -ing adjective. 'Conflicted' usually describes a person's mixed feelings, and 'conflictive' and 'confliction' are non-standard.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence uses a non-defining relative clause correctly with a quantifier?",
+     "o": [
+      "The survey questioned 500 adults, most of them supported the plan.",
+      "The survey questioned 500 adults, most of who supported the plan.",
+      "The survey questioned 500 adults, most of which supported the plan.",
+      "The survey questioned 500 adults, which most of them supported the plan.",
+      "The survey questioned 500 adults, most of whom supported the plan."
+     ],
+     "a": 4,
+     "e": "After a quantifier + 'of' referring to people, use 'whom': 'most of whom'. 'Most of them' would need a new sentence or a conjunction; 'which' is for things.",
      "l": 3
     }
    ]

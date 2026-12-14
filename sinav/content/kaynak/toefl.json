@@ -527,6 +527,591 @@
      "a": 4,
      "e": "In a multistage design, a first block of items is followed by a second block whose level is matched to your first-stage performance. Test takers do not choose topics.",
      "l": 3
+    },
+    {
+     "q": "Complete the Words: 'Most plants need sunl___ to grow.' Which letters complete the word?",
+     "o": [
+      "ights",
+      "ighting",
+      "ight",
+      "it",
+      "ightly"
+     ],
+     "a": 2,
+     "e": "The noun 'sunlight' is uncountable here and fits after 'need'. 'Sunlights' is not used in this meaning, 'sunlit' is an adjective, and 'sunlighting' and 'sunlightly' are not words.",
+     "l": 1
+    },
+    {
+     "q": "Complete the Words: 'The students we___ asked to submit their reports by Friday.' Which letters complete the word?",
+     "o": [
+      "ll",
+      "nt",
+      "re",
+      "st",
+      "ar"
+     ],
+     "a": 2,
+     "e": "A plural subject ('The students') with a passive verb needs 'were asked'. 'Went asked' and 'well asked' are ungrammatical.",
+     "l": 1
+    },
+    {
+     "q": "Complete the Words: 'Many birds fly so___ in the winter to find food.' Which letters complete the word?",
+     "o": [
+      "oner",
+      "uth",
+      "me",
+      "ft",
+      "rt"
+     ],
+     "a": 1,
+     "e": "'Fly south' fits the context of seasonal migration. 'Sooner' needs a comparison, and 'some', 'soft' and 'sort' do not make sense after 'fly' here.",
+     "l": 1
+    },
+    {
+     "q": "Complete the Words: 'The library offers free acc___ to online journals.' Which letters complete the word?",
+     "o": [
+      "ept",
+      "ount",
+      "ident",
+      "ess",
+      "use"
+     ],
+     "a": 3,
+     "e": "'Free access to' is the standard collocation for being able to use resources. 'Accept', 'account', 'accident' and 'accuse' do not fit before 'to online journals'.",
+     "l": 1
+    },
+    {
+     "q": "Complete the Words: 'Water boils at a high___ temperature at sea level than on a mountain.' Which letters complete the word?",
+     "o": [
+      "er",
+      "est",
+      "ly",
+      "ness",
+      "s"
+     ],
+     "a": 0,
+     "e": "'Than' signals a comparative: 'higher'. 'Highest' is a superlative, and 'highly' is an adverb.",
+     "l": 1
+    },
+    {
+     "q": "Notice: 'The campus shuttle will not run on Monday because of the public holiday. Regular service resumes on Tuesday at 7 a.m.' When does normal shuttle service start again?",
+     "o": [
+      "Monday at 7 a.m.",
+      "Monday evening",
+      "Tuesday morning",
+      "Tuesday evening",
+      "Next week"
+     ],
+     "a": 2,
+     "e": "'Regular service resumes on Tuesday at 7 a.m.' The shuttle does not run at all on Monday. Scanning for the day and time answers this kind of detail question.",
+     "l": 1
+    },
+    {
+     "q": "Email: 'Hi Sam, the group meeting is still on for Wednesday, but we've switched rooms — we'll be in 3B, not 2A. Bring your survey data if you have it. — Priya' What has changed?",
+     "o": [
+      "The meeting location",
+      "The meeting day",
+      "The meeting time",
+      "The topic of the survey",
+      "The members of the group"
+     ],
+     "a": 0,
+     "e": "'Still on for Wednesday' means the day is unchanged; 'we've switched rooms' means the location changed to 3B. Daily-life texts often test what has and has not changed.",
+     "l": 1
+    },
+    {
+     "q": "Post: 'Lost: grey backpack with a laptop inside, left in the cafeteria around noon. Reward offered. Please contact the information desk.' What does the writer want readers to do?",
+     "o": [
+      "Buy a new laptop",
+      "Meet the writer at noon",
+      "Visit the cafeteria for lunch",
+      "Return the backpack through the information desk",
+      "Leave a reward for the writer at the information desk"
+     ],
+     "a": 3,
+     "e": "The post asks anyone who finds the backpack to contact the information desk. The reward is offered by the writer, not paid by readers.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Lichens are not single organisms but partnerships between a fungus and an alga or cyanobacterium. The fungus provides structure and absorbs water, while its partner produces food through photosynthesis. Because lichens absorb pollutants directly from the air, scientists use them as indicators of air quality: where the air is heavily polluted, many lichen species disappear. What is the main idea of the passage?",
+     "o": [
+      "Fungi cannot survive without water",
+      "Algae are more important than fungi",
+      "Lichens are partnerships that also reveal air quality",
+      "Air pollution only affects lichens",
+      "Scientists are trying to remove lichens from polluted cities"
+     ],
+     "a": 2,
+     "e": "The passage explains what lichens are (a partnership) and how they are used to measure air quality. The other options are details out of context or unsupported claims.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Many animals that live in caves have lost their eyesight over generations. In complete darkness, eyes offer no advantage, and building and maintaining them uses energy. Cave fish, for instance, often have only small, non-functioning eyes, but they compensate with highly sensitive organs that detect vibrations in the water. The word 'compensate' in the passage is closest in meaning to",
+     "o": [
+      "make up for a loss",
+      "pay money",
+      "compete with others",
+      "become larger",
+      "move to another place"
+     ],
+     "a": 0,
+     "e": "Cave fish lack working eyes but 'compensate' with vibration-sensitive organs, i.e. they make up for the loss of sight. 'Pay money' is a different meaning of 'compensate' that does not fit the context.",
+     "l": 1
+    },
+    {
+     "q": "Schedule: 'Writing Center hours: Mon–Thu 9–8, Fri 9–3, closed weekends. Appointments recommended; walk-ins accepted if a tutor is free.' A student wants help on Friday at 4 p.m. What is true?",
+     "o": [
+      "A walk-in visit is guaranteed",
+      "An appointment is required",
+      "The center will be closed",
+      "The center is open until 8",
+      "Help is available only on weekends"
+     ],
+     "a": 2,
+     "e": "On Friday the center closes at 3, so at 4 p.m. it is closed. Walk-ins are never guaranteed, and the 8 p.m. closing applies Monday to Thursday.",
+     "l": 1
+    },
+    {
+     "q": "Complete the Words: 'The results of the survey were publi___ in a scientific journal.' Which letters complete the word?",
+     "o": [
+      "sh",
+      "city",
+      "c",
+      "shing",
+      "shed"
+     ],
+     "a": 4,
+     "e": "A passive verb after 'were' needs the past participle: 'published'. 'Publish' is the base form, and 'publicity' and 'public' are a noun and an adjective.",
+     "l": 1
+    },
+    {
+     "q": "Menu: 'Lunch special (11–2): soup and sandwich $8. Add a drink for $1.50. Students with ID get 10% off the special.' A student with ID buys the special at noon without a drink. How much does the student pay?",
+     "o": [
+      "$8.00",
+      "$9.50",
+      "$7.20",
+      "$6.80",
+      "$8.55"
+     ],
+     "a": 2,
+     "e": "The special costs $8; 10% of $8 is $0.80, so the student pays 8 − 0.80 = $7.20. $8.55 would include a discounted drink, which the student did not buy.",
+     "l": 1
+    },
+    {
+     "q": "Passage: Early printing presses made books far cheaper to produce than hand-copied manuscripts. Literacy did not rise immediately, however; for decades most printed works were religious or legal texts in Latin, which few ordinary people could read. It was the growth of printing in local languages that gradually widened the reading public. According to the passage, why did literacy not rise immediately after printing began?",
+     "o": [
+      "Books were too expensive",
+      "Most early books were in Latin",
+      "Printing presses were rare",
+      "Ordinary people still preferred manuscripts",
+      "Governments banned reading"
+     ],
+     "a": 1,
+     "e": "The passage says printed works were mostly 'religious or legal texts in Latin, which few ordinary people could read'. It states printing made books cheaper, so cost was not the reason.",
+     "l": 1
+    },
+    {
+     "q": "Complete the Words: 'The museum is famous f__ its collection of ancient coins.' Which letters complete the word?",
+     "o": [
+      "ar",
+      "or",
+      "ew",
+      "ix",
+      "un"
+     ],
+     "a": 1,
+     "e": "The fixed expression is 'famous for'. Recognising common adjective + preposition pairs speeds up Complete the Words.",
+     "l": 1
+    },
+    {
+     "q": "Complete the Words: 'Researchers found a strong rela___ between sleep and memory.' Which letters complete the word?",
+     "o": [
+      "tionship",
+      "ted",
+      "te",
+      "tive",
+      "tionships"
+     ],
+     "a": 0,
+     "e": "After the article 'a' and the adjective 'strong', a noun is needed: 'relationship'. 'Related', 'relate' and 'relative' are other parts of speech, and the plural 'relationships' cannot follow 'a'.",
+     "l": 2
+    },
+    {
+     "q": "Complete the Words: 'The bridge was clo___ for repairs after the storm.' Which letters complete the word?",
+     "o": [
+      "se",
+      "sing",
+      "thes",
+      "sely",
+      "sed"
+     ],
+     "a": 4,
+     "e": "Passive 'was + past participle': 'was closed'. 'Clothes' and 'closely' fit the letters but not the grammar or meaning.",
+     "l": 2
+    },
+    {
+     "q": "Complete the Words: 'Many species of frogs are threa___ by habitat loss.' Which letters complete the word?",
+     "o": [
+      "ten",
+      "tening",
+      "ts",
+      "tened",
+      "d"
+     ],
+     "a": 3,
+     "e": "'Are threatened by' is a passive structure (are + past participle). 'Threats' is a noun, 'threaten' is the base form, and 'thread' changes the meaning.",
+     "l": 2
+    },
+    {
+     "q": "Complete the Words: 'The professor gave a brief expla___ of the theory.' Which letters complete the word?",
+     "o": [
+      "nation",
+      "in",
+      "ined",
+      "natory",
+      "ining"
+     ],
+     "a": 0,
+     "e": "After 'a brief', a noun is needed: 'explanation'. Note the spelling change from 'explain' to 'explanation'.",
+     "l": 2
+    },
+    {
+     "q": "Complete the Words: 'Some volcanoes remain inac___ for thousands of years.' Which letters complete the word?",
+     "o": [
+      "tion",
+      "tive",
+      "tivity",
+      "tively",
+      "curate"
+     ],
+     "a": 1,
+     "e": "'Remain' is a linking verb followed by an adjective: 'inactive'. 'Inaction' and 'inactivity' are nouns; 'inaccurate' does not fit the meaning.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Lichens are not single organisms but partnerships between a fungus and an alga or cyanobacterium. The fungus provides structure and absorbs water, while its partner produces food through photosynthesis. Because lichens absorb pollutants directly from the air, scientists use them as indicators of air quality: where the air is heavily polluted, many lichen species disappear. Why does the author mention polluted air?",
+     "o": [
+      "To explain how lichens are used scientifically",
+      "To argue that cities should plant lichens",
+      "To show that fungi produce pollution",
+      "To describe how photosynthesis works",
+      "To compare lichens with other plants in forests"
+     ],
+     "a": 0,
+     "e": "The mention of pollution explains why scientists use lichens as air-quality indicators. This is a rhetorical-purpose question: the answer is why the information is included, not what it says.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Lichens are not single organisms but partnerships between a fungus and an alga or cyanobacterium. The fungus provides structure and absorbs water, while its partner produces food through photosynthesis. Because lichens absorb pollutants directly from the air, scientists use them as indicators of air quality: where the air is heavily polluted, many lichen species disappear. According to the passage, which role does the fungus play in the partnership?",
+     "o": [
+      "It produces food through photosynthesis",
+      "It removes pollution from the air",
+      "It protects the alga from sunlight",
+      "It helps the cyanobacterium reproduce faster",
+      "It provides structure and absorbs water"
+     ],
+     "a": 4,
+     "e": "'The fungus provides structure and absorbs water, while its partner produces food.' The first distractor describes the partner's role, a typical reversal trap.",
+     "l": 2
+    },
+    {
+     "q": "Passage: In the nineteenth century, railway companies in many countries kept their own local times, which caused confusion on long journeys. To solve the problem, standard time zones were gradually adopted, so that all clocks within a zone showed the same time. This change, initially resisted by some towns that valued their local noon, eventually became part of everyday life. The word 'resisted' in the passage is closest in meaning to",
+     "o": [
+      "accepted",
+      "invented",
+      "measured",
+      "opposed",
+      "ignored"
+     ],
+     "a": 3,
+     "e": "Some towns 'valued their local noon' and so opposed the change at first. 'Accepted' is the opposite, and 'ignored' is not the same as actively resisting.",
+     "l": 2
+    },
+    {
+     "q": "Passage: In the nineteenth century, railway companies in many countries kept their own local times, which caused confusion on long journeys. To solve the problem, standard time zones were gradually adopted, so that all clocks within a zone showed the same time. This change, initially resisted by some towns that valued their local noon, eventually became part of everyday life. What problem did standard time zones solve?",
+     "o": [
+      "Confusion caused by different local times",
+      "The high cost of railway tickets",
+      "The lack of clocks in towns",
+      "Delays caused by bad weather",
+      "Disagreements between railway workers and passengers"
+     ],
+     "a": 0,
+     "e": "Local times varied between companies and places, 'which caused confusion on long journeys'. Time zones made clocks within a zone show the same time.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Many animals that live in caves have lost their eyesight over generations. In complete darkness, eyes offer no advantage, and building and maintaining them uses energy. Cave fish, for instance, often have only small, non-functioning eyes, but they compensate with highly sensitive organs that detect vibrations in the water. Which of the following can be inferred about eyes in cave animals?",
+     "o": [
+      "They are larger than in surface animals",
+      "Maintaining them would waste energy in darkness",
+      "They help detect vibrations",
+      "They work only in bright light",
+      "They grow back quickly when the animals leave the caves"
+     ],
+     "a": 1,
+     "e": "The passage says eyes 'offer no advantage' in darkness and use energy, so keeping them would waste energy. Vibrations are detected by other organs, not eyes.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Many animals that live in caves have lost their eyesight over generations. In complete darkness, eyes offer no advantage, and building and maintaining them uses energy. Cave fish, for instance, often have only small, non-functioning eyes, but they compensate with highly sensitive organs that detect vibrations in the water. The phrase 'for instance' introduces",
+     "o": [
+      "a contrasting opinion from other scientists",
+      "a cause of blindness",
+      "a final conclusion",
+      "an example of the general point",
+      "a definition of a cave"
+     ],
+     "a": 3,
+     "e": "'For instance' introduces cave fish as an example of animals that have lost their eyesight. It does not introduce contrast or a conclusion.",
+     "l": 2
+    },
+    {
+     "q": "Email: 'Dear residents, the laundry room will be repainted next Thursday. Machines will be unavailable from 8 a.m. to 6 p.m. Please plan accordingly. We apologise for any inconvenience. — Building Management' What should residents most likely do?",
+     "o": [
+      "Help paint the laundry room",
+      "Do their laundry on another day or time",
+      "Use the machines at noon on Thursday",
+      "Contact management to complain",
+      "Move temporarily to another building on Thursday"
+     ],
+     "a": 1,
+     "e": "'Please plan accordingly' implies residents should arrange their laundry for another time. Machines are unavailable from 8 to 6, so noon is impossible.",
+     "l": 2
+    },
+    {
+     "q": "Web page: 'Volunteer at the science fair! Shifts are 2 hours. Volunteers who complete two shifts receive a free T-shirt; those who complete three also get a lunch voucher.' Mia works three shifts. What does she receive?",
+     "o": [
+      "Only a T-shirt",
+      "Only a lunch voucher",
+      "Nothing until she works four shifts",
+      "A T-shirt and a lunch voucher",
+      "Two T-shirts and a voucher"
+     ],
+     "a": 3,
+     "e": "Two shifts earn a T-shirt; three shifts add a lunch voucher. Mia completes three shifts, so she receives both. Questions like this test careful reading of conditions.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Early printing presses made books far cheaper to produce than hand-copied manuscripts. Literacy did not rise immediately, however; for decades most printed works were religious or legal texts in Latin, which few ordinary people could read. It was the growth of printing in local languages that gradually widened the reading public. What does the word 'It' in the last sentence refer to?",
+     "o": [
+      "Literacy",
+      "The printing press that made books cheaper",
+      "Latin",
+      "The reading public",
+      "The growth of printing in local languages"
+     ],
+     "a": 4,
+     "e": "'It was the growth of printing in local languages that…' is a cleft sentence; 'It' anticipates the phrase that follows. This is a reference question; check what the sentence actually emphasises.",
+     "l": 2
+    },
+    {
+     "q": "Passage: Desert soils often look lifeless, but many are covered by a thin crust of bacteria, mosses and lichens. This biological crust binds the soil and reduces erosion by wind. Once broken by vehicles or livestock, however, it may take decades to recover, which is why some parks ask visitors to stay on marked paths. According to the passage, why do some parks ask visitors to stay on marked paths?",
+     "o": [
+      "Visitors might get lost",
+      "The marked paths are safer for vehicles and livestock",
+      "Mosses are dangerous to touch",
+      "The crusts cause dust storms",
+      "Damaged soil crusts recover very slowly"
+     ],
+     "a": 4,
+     "e": "Once broken, the crust 'may take decades to recover, which is why' parks give this advice. The passage says the crust reduces erosion, not that it causes dust storms.",
+     "l": 2
+    },
+    {
+     "q": "Complete the Words: 'The committee's deci___ was based on several independent reports.' Which letters complete the word?",
+     "o": [
+      "de",
+      "ded",
+      "sion",
+      "sive",
+      "sively"
+     ],
+     "a": 2,
+     "e": "After the possessive 'The committee's', a noun is needed: 'decision'. 'Decisive' (adjective) and 'decided' (verb) fit the letters but not the grammar.",
+     "l": 3
+    },
+    {
+     "q": "Complete the Words: 'Although the data were limi___, the conclusions were widely accepted.' Which letters complete the word?",
+     "o": [
+      "t",
+      "ted",
+      "ting",
+      "tless",
+      "tation"
+     ],
+     "a": 1,
+     "e": "'The data were limited' uses an adjective/participle after 'were'. 'Limitless' would contradict the contrast with 'Although', and 'limitation' is a noun.",
+     "l": 3
+    },
+    {
+     "q": "Complete the Words: 'The ancient city was aband___ after a series of earthquakes.' Which letters complete the word?",
+     "o": [
+      "on",
+      "ons",
+      "oning",
+      "oned",
+      "onment"
+     ],
+     "a": 3,
+     "e": "Passive 'was abandoned' needs the past participle. 'Abandonment' is a noun and cannot follow 'was' in this sentence.",
+     "l": 3
+    },
+    {
+     "q": "Complete the Words: 'Glaciers carve valleys by gradu___ wearing away the rock beneath them.' Which letters complete the word?",
+     "o": [
+      "al",
+      "ally",
+      "ate",
+      "ation",
+      "ated"
+     ],
+     "a": 1,
+     "e": "An adverb is needed to modify the gerund 'wearing': 'gradually wearing away'. 'Gradual' is an adjective, and 'graduate' is unrelated in meaning.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Desert soils often look lifeless, but many are covered by a thin crust of bacteria, mosses and lichens. This biological crust binds the soil and reduces erosion by wind. Once broken by vehicles or livestock, however, it may take decades to recover, which is why some parks ask visitors to stay on marked paths. Which sentence best expresses the essential information in the passage?",
+     "o": [
+      "Desert soils are lifeless and erode easily in the wind.",
+      "Vehicles and livestock are banned from all deserts.",
+      "Mosses and lichens grow faster in deserts than elsewhere.",
+      "A fragile living crust protects desert soil and recovers slowly if damaged.",
+      "Parks have built marked paths so that visitors can see the biological crust more easily."
+     ],
+     "a": 3,
+     "e": "The answer combines the key points: the crust is living, it protects soil, and it recovers slowly when broken. The first option contradicts the passage ('look lifeless' but are not).",
+     "l": 3
+    },
+    {
+     "q": "Passage: In the nineteenth century, railway companies in many countries kept their own local times, which caused confusion on long journeys. To solve the problem, standard time zones were gradually adopted, so that all clocks within a zone showed the same time. This change, initially resisted by some towns that valued their local noon, eventually became part of everyday life. What can be inferred about towns that 'valued their local noon'?",
+     "o": [
+      "They had no railway connections",
+      "They invented standard time zones",
+      "They had the most accurate clocks",
+      "They refused to use any clocks at all for many years",
+      "They saw local time as part of their identity"
+     ],
+     "a": 4,
+     "e": "Valuing their 'local noon' and resisting change suggests attachment to a local tradition. The passage gives no information about railway connections or clock accuracy.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Early printing presses made books far cheaper to produce than hand-copied manuscripts. Literacy did not rise immediately, however; for decades most printed works were religious or legal texts in Latin, which few ordinary people could read. It was the growth of printing in local languages that gradually widened the reading public. What is the author's main purpose in the passage?",
+     "o": [
+      "To describe how printing presses work",
+      "To argue that Latin should be studied",
+      "To correct a simple view of printing's effect on literacy",
+      "To praise hand-copied manuscripts",
+      "To show that literacy actually fell after printing was introduced"
+     ],
+     "a": 2,
+     "e": "The passage accepts that printing made books cheaper but explains that literacy did not rise immediately, adding the role of local languages. Nothing suggests literacy fell.",
+     "l": 3
+    },
+    {
+     "q": "Insert-sentence reasoning: Paragraph: 'Honeybee colonies have declined in several regions. [1] Pesticides, parasites and poor nutrition have all been blamed. [2] Researchers now think these factors interact, each making bees more vulnerable to the others. [3]' Where does the sentence 'No single cause, however, seems sufficient to explain the losses.' fit best?",
+     "o": [
+      "At position [1]",
+      "At position [3]",
+      "Before the first sentence",
+      "After a new paragraph begins",
+      "At position [2]"
+     ],
+     "a": 4,
+     "e": "The new sentence follows the list of blamed factors ('No single cause') and prepares the idea that they interact. At [1] there is no list of causes yet; at [3] the idea of interaction has already been given.",
+     "l": 3
+    },
+    {
+     "q": "Negative factual information: 'Sea turtles return to the beaches where they hatched to lay their eggs. Females dig nests in the sand, lay around a hundred eggs, and then return to the sea.' All of the following are stated EXCEPT:",
+     "o": [
+      "Turtles return to their birth beaches",
+      "Females dig nests in sand",
+      "A clutch contains about a hundred eggs",
+      "Females go back to the sea after laying",
+      "Females guard the nests until hatching"
+     ],
+     "a": 4,
+     "e": "The passage says females 'return to the sea' after laying, so they do not guard the nests. All other options are stated directly.",
+     "l": 3
+    },
+    {
+     "q": "Vocabulary in context: 'The candidate's argument was compelling: even critics admitted that the evidence was hard to dismiss.' The word 'compelling' is closest in meaning to",
+     "o": [
+      "forcing",
+      "confusing",
+      "convincing",
+      "lengthy",
+      "aggressive"
+     ],
+     "a": 2,
+     "e": "'Even critics admitted… hard to dismiss' shows the argument was persuasive. 'Forcing' is a related meaning of 'compel' but does not fit an argument in this context.",
+     "l": 3
+    },
+    {
+     "q": "Inference: 'The new vaccine, unlike earlier versions, does not need to be refrigerated.' What can be inferred about earlier versions?",
+     "o": [
+      "They were more effective",
+      "They were cheaper to produce",
+      "They were given only in cities",
+      "They needed to be kept cold",
+      "They did not need to be refrigerated either"
+     ],
+     "a": 3,
+     "e": "'Unlike earlier versions, does not need refrigeration' implies earlier versions did need it. Effectiveness and cost are not mentioned.",
+     "l": 3
+    },
+    {
+     "q": "Rhetorical purpose: 'Most people imagine deserts as hot. Yet Antarctica, covered in ice, is the largest desert on Earth because it receives so little precipitation.' Why does the author mention Antarctica?",
+     "o": [
+      "To describe Antarctic wildlife",
+      "To argue that deserts are cold",
+      "To explain how ice is formed",
+      "To prove that precipitation in deserts is increasing",
+      "To challenge a common assumption about deserts"
+     ],
+     "a": 4,
+     "e": "'Most people imagine… Yet…' sets up a contrast with a common belief. Antarctica shows that a desert is defined by low precipitation, not heat. It does not show that all deserts are cold.",
+     "l": 3
+    },
+    {
+     "q": "Paragraph organisation: A paragraph first describes an old theory of how mountains form, then presents new evidence that contradicts it, and finally introduces a revised theory. How is the paragraph organised?",
+     "o": [
+      "Theory → counter-evidence → new theory",
+      "Cause → effect → solution",
+      "Chronological list of mountains",
+      "Definition → examples → summary → conclusion",
+      "Comparison of two mountains"
+     ],
+     "a": 0,
+     "e": "The paragraph moves from an old explanation to evidence against it and then to a replacement theory. Recognising this pattern helps with purpose and organisation questions.",
+     "l": 3
+    },
+    {
+     "q": "Strategy: An answer option repeats several exact words from the passage but changes their relationship (for example, cause and effect are reversed). How should you treat it?",
+     "o": [
+      "Be suspicious: matching words do not mean matching meaning",
+      "Choose it, because exact words from the passage prove it is correct",
+      "Ignore the passage and use general knowledge",
+      "Choose it only if it is the longest option",
+      "Assume it is correct if it appears first in the list"
+     ],
+     "a": 0,
+     "e": "Test writers often reuse words from the passage in wrong options. The correct answer usually paraphrases the meaning; check the relationship between ideas, not just the vocabulary.",
+     "l": 3
+    },
+    {
+     "q": "Passage: Desert soils often look lifeless, but many are covered by a thin crust of bacteria, mosses and lichens. This biological crust binds the soil and reduces erosion by wind. Once broken by vehicles or livestock, however, it may take decades to recover, which is why some parks ask visitors to stay on marked paths. The word 'binds' in the passage is closest in meaning to",
+     "o": [
+      "covers up",
+      "holds together",
+      "dries out",
+      "breaks into pieces",
+      "feeds on"
+     ],
+     "a": 1,
+     "e": "The crust 'binds the soil and reduces erosion', meaning it holds soil particles together. 'Breaks into pieces' is the opposite; 'covers up' describes position, not function.",
+     "l": 3
     }
    ]
   },
@@ -1054,6 +1639,591 @@
      "a": 4,
      "e": "Listen and Repeat and Take an Interview are Speaking tasks, Build a Sentence is Writing, and Complete the Words is Reading.",
      "l": 1
+    },
+    {
+     "q": "Transcript: (Woman) 'Would you like to join us for lunch?' Which is the most appropriate response?",
+     "o": [
+      "I'd love to, but I've already eaten.",
+      "Lunch is at twelve.",
+      "Yes, I joined the club.",
+      "No, I don't like you.",
+      "The cafeteria is the building with the green roof."
+     ],
+     "a": 0,
+     "e": "The invitation needs acceptance or refusal. 'I'd love to, but…' politely declines with a reason. 'Yes, I joined the club' repeats the word 'join' with a different meaning.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Man) 'Where should I put these boxes?' Which is the most appropriate response?",
+     "o": [
+      "They're very heavy boxes.",
+      "I bought them yesterday.",
+      "Just leave them by the door, thanks.",
+      "At about three o'clock.",
+      "Boxes are usually made of cardboard or wood."
+     ],
+     "a": 2,
+     "e": "A 'where' question needs a place: 'by the door'. 'At about three o'clock' answers 'when', and the others comment on the boxes without answering.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Woman) 'How long does it take to get to the airport from here?' Which is the most appropriate response?",
+     "o": [
+      "It's a big airport.",
+      "Twice a week.",
+      "About forty minutes, if traffic's light.",
+      "By taxi, I think.",
+      "The airport has three terminals and lots of shops."
+     ],
+     "a": 2,
+     "e": "'How long' asks about duration. 'Twice a week' answers 'how often', and 'by taxi' answers 'how'.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Man) 'Thanks so much for helping me with the move.' Which is the most appropriate response?",
+     "o": [
+      "No problem — that's what friends are for.",
+      "You're moving next week?",
+      "The truck was rented.",
+      "Yes, I'm very helpful in general.",
+      "I moved here three years ago from a town in the north."
+     ],
+     "a": 0,
+     "e": "Thanks are answered with a polite acknowledgement. Questions about the move or comments on the truck ignore the speaker's thanks.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Woman) 'Is this seat taken?' Which is the most appropriate response?",
+     "o": [
+      "Yes, I'm taking a class.",
+      "No, go ahead.",
+      "It's a comfortable seat.",
+      "I took it home.",
+      "The seats in this room were replaced last semester."
+     ],
+     "a": 1,
+     "e": "'Is this seat taken?' asks whether someone is using it. 'No, go ahead' means the speaker may sit. 'I'm taking a class' plays on the word 'take'.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Man) 'I can't find my keys anywhere.' Which is the most appropriate response?",
+     "o": [
+      "Keys are expensive to copy.",
+      "Did you check your coat pocket?",
+      "I can't find anywhere either.",
+      "The door is open.",
+      "Many people lose their keys at least once a year."
+     ],
+     "a": 1,
+     "e": "A helpful reply suggests where to look. The others make general comments or repeat words ('anywhere') without responding to the problem.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Woman) 'What did you think of the guest speaker?' Which is the most appropriate response?",
+     "o": [
+      "She spoke on Tuesday.",
+      "I'm the guest.",
+      "I think so too.",
+      "Honestly, she was a bit hard to follow.",
+      "The speaker came from a university in another state."
+     ],
+     "a": 3,
+     "e": "The question asks for an opinion; 'a bit hard to follow' gives one. 'She spoke on Tuesday' gives a fact, and 'I think so too' would reply to a statement, not a question.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Man) 'Do you know when the library closes tonight?' Which is the most appropriate response?",
+     "o": [
+      "I think it's open until ten.",
+      "Yes, I know the library.",
+      "Close the door, please.",
+      "I read a book there.",
+      "The library has more than a million books in it."
+     ],
+     "a": 0,
+     "e": "The embedded question asks for a time. 'Yes, I know the library' answers only the literal 'Do you know…' without giving information.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Man) 'Are you going to the basketball game tonight?' (Woman) 'I wish I could, but I have a chemistry lab report due tomorrow morning.' What does the woman mean?",
+     "o": [
+      "She will go after the lab",
+      "She will not go to the game",
+      "She doesn't like basketball",
+      "The game is tomorrow morning",
+      "She wants the man to write her lab report for her"
+     ],
+     "a": 1,
+     "e": "'I wish I could, but…' politely declines. Her reason is the report deadline, not dislike of basketball.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: 'Attention all students in the Spring Theatre Workshop: tonight's rehearsal is moving from the main stage to Studio B because the stage lighting is being repaired. Rehearsal will start thirty minutes later than usual, at seven-thirty. Please bring your scripts; costumes are not needed tonight.' Where will tonight's rehearsal take place?",
+     "o": [
+      "On the main stage",
+      "In the costume room",
+      "In Studio B",
+      "In the lighting booth",
+      "At the usual place and time"
+     ],
+     "a": 2,
+     "e": "The rehearsal 'is moving from the main stage to Studio B'. Announcements often test the change, so listen for 'moving from… to…'.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: 'Attention all students in the Spring Theatre Workshop: tonight's rehearsal is moving from the main stage to Studio B because the stage lighting is being repaired. Rehearsal will start thirty minutes later than usual, at seven-thirty. Please bring your scripts; costumes are not needed tonight.' What time will the rehearsal begin?",
+     "o": [
+      "7:00",
+      "7:30",
+      "8:00",
+      "6:30",
+      "7:45"
+     ],
+     "a": 1,
+     "e": "It starts 'thirty minutes later than usual, at seven-thirty', so 7:30. The usual time is therefore 7:00, which is the trap.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Student) 'Excuse me, I need to print my poster for the conference, but the library printer only does standard paper sizes.' (Librarian) 'Right, for large formats you'll want the design studio in the art building. They charge by the square foot, though, so it might be worth asking your department first — some departments cover printing for conference posters.' What is the student's problem?",
+     "o": [
+      "The library cannot print a large poster",
+      "The library is closed",
+      "The poster has not been designed yet",
+      "The art building is too far away",
+      "The student has run out of money for printing on campus"
+     ],
+     "a": 0,
+     "e": "The library printer 'only does standard paper sizes', so the large poster cannot be printed there. The other problems are not mentioned.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Professor) 'When we talk about the Silk Road, people picture a single road. In reality it was a network of routes, and few traders travelled the whole length. Goods passed from merchant to merchant, city to city. And it wasn't just silk — ideas, religions, even diseases moved along these routes.' What misconception does the professor correct?",
+     "o": [
+      "That silk was valuable",
+      "That the Silk Road was one single road",
+      "That traders used camels",
+      "That the routes were in Asia",
+      "That ideas travelled faster than goods on the routes"
+     ],
+     "a": 1,
+     "e": "'People picture a single road. In reality it was a network of routes.' The professor corrects this image. The other points are not discussed as misconceptions.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Woman) 'Could you turn the music down a little?' Which is the most appropriate response?",
+     "o": [
+      "I turned left at the corner.",
+      "It's my favourite song.",
+      "Down is the opposite of up.",
+      "Oh, sorry — is that better?",
+      "I bought the speakers online last month for a good price."
+     ],
+     "a": 3,
+     "e": "The polite request expects action and an apology. 'Is that better?' shows the volume was lowered. 'Turned left' plays on the word 'turn'.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Man) 'Have you finished with the stapler?' Which is the most appropriate response?",
+     "o": [
+      "Yes, here you go.",
+      "I finished the book.",
+      "It's a red stapler.",
+      "Staples are in the drawer.",
+      "I bought it at the shop next to the bookstore on campus."
+     ],
+     "a": 0,
+     "e": "The speaker wants to use the stapler. 'Here you go' hands it over. 'I finished the book' uses 'finish' about something else.",
+     "l": 1
+    },
+    {
+     "q": "Transcript: (Woman) 'Didn't you say you'd already registered for the workshop?' Which is the most appropriate response?",
+     "o": [
+      "Yes, the workshop is on Friday.",
+      "I'll say it again.",
+      "Registration is a long word.",
+      "Workshops are usually held in the student center on weekends.",
+      "I thought I had, but I never got a confirmation."
+     ],
+     "a": 4,
+     "e": "The negative question expresses surprise; the reply explains the uncertainty. 'Yes, the workshop is on Friday' gives unrelated information.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Man) 'You haven't seen Professor Diaz today, have you?' Which is the most appropriate response?",
+     "o": [
+      "I haven't seen that movie.",
+      "She was in her office about an hour ago.",
+      "Yes, she's a professor.",
+      "Today is Wednesday.",
+      "I took one of her classes two years ago and enjoyed it a lot."
+     ],
+     "a": 1,
+     "e": "The tag question asks whether the woman has seen the professor; the reply gives a location and time. The others are related only by words.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Woman) 'I'm thinking of dropping my statistics class.' Which is the most appropriate response?",
+     "o": [
+      "Be careful not to drop it.",
+      "Statistics are numbers.",
+      "It's on the second floor.",
+      "Really? Have you talked to your advisor about it?",
+      "I dropped my phone yesterday, and now the screen is broken."
+     ],
+     "a": 3,
+     "e": "A reasonable response questions the decision or suggests advice. 'Be careful not to drop it' and 'I dropped my phone' play on the literal meaning of 'drop'.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Man) 'The bookstore had already sold out of the textbook.' Which is the most appropriate response?",
+     "o": [
+      "The bookstore is selling books.",
+      "I already have one.",
+      "Maybe you can borrow a copy from the library.",
+      "Out is the exit.",
+      "Textbooks are expensive these days, especially science textbooks."
+     ],
+     "a": 2,
+     "e": "The speaker reports a problem, so the most natural reply suggests a solution (another source for the book). 'I already have one' talks about the listener without helping, and 'Out is the exit' plays on the word 'out'.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Woman) 'Why don't we take a break and finish this after dinner?' Which is the most appropriate response?",
+     "o": [
+      "Because we're not hungry.",
+      "I broke it yesterday.",
+      "Dinner was delicious.",
+      "Good idea — my brain's had enough.",
+      "We take a break every day at about three in the afternoon."
+     ],
+     "a": 3,
+     "e": "'Why don't we…?' is a suggestion, not a question about reasons. 'Because we're not hungry' treats it as a real why-question.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Woman) 'Are you coming to the study session?' (Man) 'Is the Pope Catholic?' What does the man mean?",
+     "o": [
+      "He is not sure",
+      "He will definitely come",
+      "He is asking about religion",
+      "He will not come",
+      "He wants to know where the session is"
+     ],
+     "a": 1,
+     "e": "This rhetorical question answers 'obviously yes'. Idiomatic replies in conversations test whether you understand the intended meaning, not the literal words.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Man) 'I heard the exam was moved to next week.' (Woman) 'That's what I thought too, until I checked the course website.' What does the woman imply?",
+     "o": [
+      "The exam is next week",
+      "The website is broken",
+      "She did not check the website",
+      "The man should take the exam a week later than planned",
+      "The exam has not been moved"
+     ],
+     "a": 4,
+     "e": "'That's what I thought… until I checked' means the website showed different information, so the exam has not been moved. The trap is to accept the man's statement.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Student) 'Excuse me, I need to print my poster for the conference, but the library printer only does standard paper sizes.' (Librarian) 'Right, for large formats you'll want the design studio in the art building. They charge by the square foot, though, so it might be worth asking your department first — some departments cover printing for conference posters.' Why does the librarian mention the student's department?",
+     "o": [
+      "It owns a large printer",
+      "It designs posters",
+      "It may pay for the printing",
+      "It organises the conference",
+      "It must approve the poster before it is printed"
+     ],
+     "a": 2,
+     "e": "'Some departments cover printing for conference posters' means the department might pay. The design studio charges by the square foot, so funding matters.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Student) 'Excuse me, I need to print my poster for the conference, but the library printer only does standard paper sizes.' (Librarian) 'Right, for large formats you'll want the design studio in the art building. They charge by the square foot, though, so it might be worth asking your department first — some departments cover printing for conference posters.' What will the student most likely do next?",
+     "o": [
+      "Print the poster in the library",
+      "Make the poster smaller",
+      "Cancel the conference trip",
+      "Buy a large printer for the department",
+      "Ask the department about covering the cost"
+     ],
+     "a": 4,
+     "e": "The librarian suggests asking the department first. Printing in the library is impossible because of the paper size; there is no suggestion to change the poster.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Professor) 'So why do some trees drop their leaves in autumn? It seems wasteful. But think about winter: water in the ground freezes, so the tree can't easily replace water lost through its leaves. Broad leaves lose a lot of water. By dropping them, the tree conserves water until spring. Evergreen conifers, on the other hand, have needles with a waxy coating that loses very little water, so they can keep them.' According to the professor, why do broad-leaved trees drop their leaves?",
+     "o": [
+      "To protect themselves from insects",
+      "Because the leaves freeze and die",
+      "To make room for new needles",
+      "To conserve water during winter",
+      "Because they need more sunlight in winter"
+     ],
+     "a": 3,
+     "e": "Frozen ground prevents the tree from replacing water, and broad leaves lose a lot of water, so dropping them conserves it. Freezing of the leaves themselves is not the explanation.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Professor) 'So why do some trees drop their leaves in autumn? It seems wasteful. But think about winter: water in the ground freezes, so the tree can't easily replace water lost through its leaves. Broad leaves lose a lot of water. By dropping them, the tree conserves water until spring. Evergreen conifers, on the other hand, have needles with a waxy coating that loses very little water, so they can keep them.' Why does the professor mention evergreen conifers?",
+     "o": [
+      "To show that conifers lose more water",
+      "To introduce a new topic about forests",
+      "To contrast them with broad-leaved trees",
+      "To explain how needles grow",
+      "To argue that conifers are older than other trees"
+     ],
+     "a": 2,
+     "e": "Conifers are used as a contrast: their waxy needles lose little water, so they can keep them. The mention completes the explanation rather than starting a new topic.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Professor) 'When we talk about the Silk Road, people picture a single road. In reality it was a network of routes, and few traders travelled the whole length. Goods passed from merchant to merchant, city to city. And it wasn't just silk — ideas, religions, even diseases moved along these routes.' According to the professor, how did goods usually travel along the Silk Road?",
+     "o": [
+      "One trader carried them the whole way",
+      "They were sent by sea",
+      "They were passed between many traders",
+      "They travelled with government armies",
+      "They were carried by religious pilgrims"
+     ],
+     "a": 2,
+     "e": "'Few traders travelled the whole length. Goods passed from merchant to merchant.' The first distractor is the idea the professor rejects.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: 'Attention all students in the Spring Theatre Workshop: tonight's rehearsal is moving from the main stage to Studio B because the stage lighting is being repaired. Rehearsal will start thirty minutes later than usual, at seven-thirty. Please bring your scripts; costumes are not needed tonight.' What are students asked NOT to bring?",
+     "o": [
+      "Scripts",
+      "Lighting equipment",
+      "Their ID cards",
+      "Notebooks",
+      "Costumes"
+     ],
+     "a": 4,
+     "e": "'Please bring your scripts; costumes are not needed tonight.' Scripts are required, which makes them the main distractor.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Woman) 'Did you get the internship?' (Man) 'Let's just say I'll be spending the summer here on campus.' What does the man imply?",
+     "o": [
+      "He did not get the internship",
+      "He got the internship on campus",
+      "He has not heard back yet",
+      "He turned down the internship",
+      "He is taking summer classes to prepare for it"
+     ],
+     "a": 0,
+     "e": "'Let's just say…' softens bad news. Staying on campus implies the internship (presumably elsewhere) did not happen. There is no evidence he refused it.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Man) 'I've been trying to reach the housing office all morning.' (Woman) 'They're always swamped the first week. You'd have better luck going in person.' What does the woman suggest?",
+     "o": [
+      "Calling again in the afternoon",
+      "Visiting the housing office",
+      "Waiting until next week",
+      "Sending an email",
+      "Asking a friend to call the office for him"
+     ],
+     "a": 1,
+     "e": "'You'd have better luck going in person' recommends visiting. 'Swamped' means very busy, which explains why calling has failed.",
+     "l": 2
+    },
+    {
+     "q": "Transcript: (Professor) 'Some textbooks still say the Great Wall is visible from the Moon. Well… I'd love that to be true.' What is the professor's attitude toward the textbooks' claim?",
+     "o": [
+      "Doubtful",
+      "Enthusiastic",
+      "Neutral",
+      "Confused",
+      "Strongly supportive"
+     ],
+     "a": 0,
+     "e": "'I'd love that to be true' implies that it is not true. Tone and phrasing reveal disbelief even though the professor does not say 'false' directly.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'Now, you might be wondering why I spent ten minutes on soil chemistry in a lecture about agriculture history. Bear with me.' Why does the professor say 'Bear with me'?",
+     "o": [
+      "To apologise for ending early",
+      "To introduce an animal example",
+      "To signal that the relevance will soon become clear",
+      "To ask students to leave",
+      "To admit that the topic was completely irrelevant"
+     ],
+     "a": 2,
+     "e": "'Bear with me' asks for patience: the link to the main topic is coming. It is not an apology for irrelevance or a reference to animals.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'So why do some trees drop their leaves in autumn? It seems wasteful. But think about winter: water in the ground freezes, so the tree can't easily replace water lost through its leaves. Broad leaves lose a lot of water. By dropping them, the tree conserves water until spring. Evergreen conifers, on the other hand, have needles with a waxy coating that loses very little water, so they can keep them.' What can be inferred about trees in climates where the ground does not freeze?",
+     "o": [
+      "They must have waxy needles",
+      "They lose more water in winter",
+      "They grow only in spring",
+      "They may have less need to drop their leaves",
+      "They drop their leaves every month of the year"
+     ],
+     "a": 3,
+     "e": "The explanation depends on frozen ground preventing water uptake. Where the ground does not freeze, this pressure is weaker. The other options are not supported by the lecture.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'When we talk about the Silk Road, people picture a single road. In reality it was a network of routes, and few traders travelled the whole length. Goods passed from merchant to merchant, city to city. And it wasn't just silk — ideas, religions, even diseases moved along these routes.' Why does the professor mention diseases?",
+     "o": [
+      "To explain why traders avoided the routes",
+      "To argue that trade was dangerous",
+      "To describe how silk was produced",
+      "To criticise the cities that the traders visited",
+      "To show that more than goods spread along the routes"
+     ],
+     "a": 4,
+     "e": "'It wasn't just silk — ideas, religions, even diseases moved along these routes.' Diseases illustrate the wide range of things that spread, not the danger of trade.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Woman) 'Did you finish the group slides?' (Man) 'Well, I did my part.' What does the man imply?",
+     "o": [
+      "Others have not finished theirs",
+      "All the slides are done",
+      "He did not start his part",
+      "He wants to present alone",
+      "He has finished everyone's part for them"
+     ],
+     "a": 0,
+     "e": "Stressing 'my part' suggests the rest of the group's work is incomplete. This kind of implication is common in conversation questions.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'So the researchers concluded that the birds use the stars to navigate. Of course, the birds were in a planetarium, not under the real sky, which is worth keeping in mind.' What does the professor suggest about the conclusion?",
+     "o": [
+      "It is completely wrong",
+      "It was proved in the wild",
+      "It should be treated with some caution",
+      "It applies only to planetariums",
+      "It is the best-supported theory in all of biology"
+     ],
+     "a": 2,
+     "e": "'Worth keeping in mind' points to a limitation of the study: artificial conditions. The professor does not reject the conclusion outright.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: 'This is a reminder to all graduate students: thesis drafts are due to committee members by May 1st. Late submissions may delay graduation to the following term. If you need an extension, speak to your advisor before April 15th.' What can be inferred about a student who asks for an extension on April 20th?",
+     "o": [
+      "The extension is automatic",
+      "Graduation will certainly be delayed",
+      "The advisor must accept it",
+      "The request may come too late",
+      "The thesis is due on April 20th instead"
+     ],
+     "a": 3,
+     "e": "Requests must be made 'before April 15th', so April 20th is after the deadline for asking. 'Certainly be delayed' goes too far; the announcement says late submissions 'may' delay graduation.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'Many people think of bats as blind. That's simply not the case. Most bats can see. But in the dark, echolocation gives them far more detail than their eyes do.' What is the main point?",
+     "o": [
+      "Bats are completely blind",
+      "Bats see better than humans",
+      "Echolocation works only in daylight",
+      "Bats have stopped using their eyes entirely",
+      "Bats can see but rely mainly on echolocation at night"
+     ],
+     "a": 4,
+     "e": "The professor corrects the 'blind' myth and adds that echolocation is more useful in darkness. Options saying bats are blind or no longer use their eyes contradict the talk.",
+     "l": 3
+    },
+    {
+     "q": "Note-taking: A professor says, 'Let me give you three reasons cities grew near rivers: transport, water for farming and, though this is often forgotten, defence.' Which reason does the professor imply is often overlooked?",
+     "o": [
+      "Transport",
+      "Farming",
+      "Drinking water",
+      "Trade with other countries",
+      "Defence"
+     ],
+     "a": 4,
+     "e": "'Though this is often forgotten, defence' marks it as the overlooked reason. Signposts like 'often forgotten' frequently point to tested information.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Man) 'I'm going to the career center to get my résumé checked.' (Woman) 'Good luck finding a free slot this week.' What does the woman imply?",
+     "o": [
+      "The man's résumé is excellent",
+      "She will check the résumé herself",
+      "The career center is closed",
+      "The career center is very busy",
+      "The man should hire a professional writer for his résumé"
+     ],
+     "a": 3,
+     "e": "'Good luck finding a free slot' is ironic: it suggests appointments are hard to get. Intonation and phrases such as 'good luck' can express doubt.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'Some argue that early humans domesticated dogs. Others suggest — and I find this more convincing — that wolves essentially domesticated themselves by scavenging near human camps.' What is the professor's position?",
+     "o": [
+      "She favours the self-domestication idea",
+      "She rejects both theories",
+      "She favours deliberate domestication by humans",
+      "She thinks the question cannot be answered",
+      "She believes wolves avoided human camps completely"
+     ],
+     "a": 0,
+     "e": "'I find this more convincing' shows the professor prefers the self-domestication explanation. Questions on stance depend on phrases that reveal the speaker's view.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Student) 'Professor, I wanted to ask about the paper topic.' (Professor) 'Sure. Your proposal on urban gardens is fine, but it's pretty broad. Could you focus on one city, or maybe one type of garden?' What does the professor want the student to do?",
+     "o": [
+      "Change the topic completely",
+      "Add more cities",
+      "Write about rural gardens",
+      "Narrow the topic",
+      "Submit the paper earlier than the other students"
+     ],
+     "a": 3,
+     "e": "'It's pretty broad. Could you focus on one city…' asks for a narrower focus, while the topic itself is 'fine'. Changing the topic completely goes too far.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'Okay, I see some puzzled faces. Let me put it another way.' What will the professor most likely do next?",
+     "o": [
+      "Move on to the next topic",
+      "Give a quiz",
+      "End the lecture",
+      "Ask the students to leave if they are confused",
+      "Explain the same idea differently"
+     ],
+     "a": 4,
+     "e": "'Let me put it another way' introduces a rephrasing of the point students did not understand. It does not signal a new topic.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'Most coral bleaching is linked to heat stress. But here's the twist: in some reefs, corals that bleached once recovered faster the second time.' Why does the professor say 'here's the twist'?",
+     "o": [
+      "To change the subject to fish",
+      "To repeat the previous point",
+      "To define coral bleaching",
+      "To explain why reefs are always destroyed by heat",
+      "To introduce an unexpected finding"
+     ],
+     "a": 4,
+     "e": "'Here's the twist' signals a surprising result that complicates the general pattern. The fact that some corals recovered faster contradicts the idea that heat always destroys reefs.",
+     "l": 3
+    },
+    {
+     "q": "Transcript: (Professor) 'The study found that students who took notes by hand remembered concepts better than laptop users. Now, before you all throw away your laptops — the laptop group mostly typed word for word. It's the processing, not the pen, that seems to matter.' What is the professor's main point?",
+     "o": [
+      "Laptops should be banned in lectures",
+      "Summarising ideas in your own words aids memory",
+      "Handwriting is always better than typing",
+      "Students type faster than they write",
+      "Taking notes word for word is the most effective method of all"
+     ],
+     "a": 1,
+     "e": "The professor warns against the simple conclusion ('before you throw away your laptops') and says 'the processing, not the pen' matters: putting ideas in your own words. 'Handwriting is always better' is the oversimplification being corrected.",
+     "l": 3
     }
    ]
   },
@@ -1581,6 +2751,591 @@
      "a": 1,
      "e": "'Each' is singular, so the verb must be 'has'. 'Student' must stay plural after 'of the'. The other options keep the agreement error or create a fragment.",
      "l": 3
+    },
+    {
+     "q": "Build a Sentence: (A) 'Where is the new cafe?' (B) '___ the science building.' Which order is correct? [next / it's / to]",
+     "o": [
+      "Next it's to",
+      "It's to next",
+      "It's next to",
+      "To next it's",
+      "Next to it's"
+     ],
+     "a": 2,
+     "e": "A statement needs subject + verb + preposition phrase: 'It's next to the science building.' 'Next to' is a fixed two-word preposition and cannot be split.",
+     "l": 1
+    },
+    {
+     "q": "Build a Sentence: (A) 'Are you free this afternoon?' (B) 'Sorry, ___ a meeting at three.' Which order is correct? [have / I / got]",
+     "o": [
+      "Have I got",
+      "I got have",
+      "Got I have",
+      "I have got",
+      "Have got I"
+     ],
+     "a": 3,
+     "e": "A statement uses subject + auxiliary + participle: 'I have got a meeting.' 'Have I got' is question order.",
+     "l": 1
+    },
+    {
+     "q": "Build a Sentence: (A) 'What did you think of the film?' (B) '___ I expected.' Which order is correct? [better / was / than / it]",
+     "o": [
+      "Better it was than",
+      "It better was than",
+      "It was than better",
+      "It was better than",
+      "Was it better than"
+     ],
+     "a": 3,
+     "e": "Comparisons follow subject + verb + comparative + than: 'It was better than I expected.' 'Was it' would form a question.",
+     "l": 1
+    },
+    {
+     "q": "Build a Sentence: (A) 'Can I borrow your notes?' (B) 'Sure, ___ by Friday.' Which order is correct? [them / just / back / bring]",
+     "o": [
+      "bring just them back",
+      "just bring them back",
+      "just them bring back",
+      "bring back just them",
+      "them just bring back"
+     ],
+     "a": 1,
+     "e": "An imperative starts with the verb, and 'just' softens it from the front: 'just bring…'. With a pronoun object, the pronoun goes between the verb and the particle: 'bring them back', not 'bring back them'.",
+     "l": 1
+    },
+    {
+     "q": "Build a Sentence: (A) 'Is the gym open on Sundays?' (B) 'Yes, but ___ at noon.' Which order is correct? [closes / it / early]",
+     "o": [
+      "closes it early",
+      "early it closes",
+      "it closes early",
+      "it early closes",
+      "closes early it"
+     ],
+     "a": 2,
+     "e": "Subject + verb + adverb: 'it closes early at noon'. Adverbs of manner or time usually follow the verb, not come between subject and verb here.",
+     "l": 1
+    },
+    {
+     "q": "Build a Sentence: (A) 'Who is giving the talk tomorrow?' (B) '___ from the biology department.' Which order is correct? [a professor / I / it's / think]",
+     "o": [
+      "I it's think a professor",
+      "It's I think a professor",
+      "I think it's a professor",
+      "Think I it's a professor",
+      "A professor I it's think"
+     ],
+     "a": 2,
+     "e": "Opinion phrase + statement: 'I think it's a professor from…'. In spoken English 'It's a professor, I think' is also possible, but not with the word order in the other options.",
+     "l": 1
+    },
+    {
+     "q": "Build a Sentence: (A) 'Why are you late?' (B) '___ the bus by a minute.' Which order is correct? [just / I / missed]",
+     "o": [
+      "Just I missed",
+      "I missed just",
+      "Missed I just",
+      "Just missed I",
+      "I just missed"
+     ],
+     "a": 4,
+     "e": "A statement needs subject + verb, and 'just' (meaning 'only barely' here) goes before the main verb: 'I just missed the bus by a minute.'",
+     "l": 1
+    },
+    {
+     "q": "Write an Email: Which opening sentence best states the purpose of an email asking a professor for a meeting?",
+     "o": [
+      "Hi, it's me.",
+      "I am writing to ask whether we could meet to discuss my research topic.",
+      "I have a lot of questions about many things.",
+      "Meetings are useful for students.",
+      "I hope you are well and that you are enjoying the semester so far with your classes."
+     ],
+     "a": 1,
+     "e": "The first lines should state the purpose clearly. Greetings alone or general statements delay the main point.",
+     "l": 1
+    },
+    {
+     "q": "Write an Email: Which greeting is most appropriate for an email to a professor named Dr. Kim?",
+     "o": [
+      "Dear Dr. Kim,",
+      "Hey Kim!",
+      "Yo Professor,",
+      "To Kim,",
+      "Hello there, my dear friend Dr. Kim,"
+     ],
+     "a": 0,
+     "e": "'Dear Dr. Kim,' is polite and semi-formal. 'Hey' and 'Yo' are too casual, and calling a professor 'my dear friend' is inappropriate.",
+     "l": 1
+    },
+    {
+     "q": "Write an Email: Which sentence is the most polite way to ask for an extension?",
+     "o": [
+      "Give me two more days.",
+      "I need more time now.",
+      "I am submitting it late.",
+      "You have to let me submit it late because I am very busy.",
+      "Would it be possible to submit the assignment two days late?"
+     ],
+     "a": 4,
+     "e": "'Would it be possible to…' is a polite, indirect request. The others are direct commands or statements that sound demanding.",
+     "l": 1
+    },
+    {
+     "q": "Write an Email: Which closing is most suitable for an email to a friend?",
+     "o": [
+      "Yours faithfully,",
+      "Respectfully submitted,",
+      "With kind regards from the undersigned,",
+      "See you soon,",
+      "Sincerely yours, with the highest respect,"
+     ],
+     "a": 3,
+     "e": "Informal emails to friends use relaxed closings such as 'See you soon' or 'Take care'. The others are very formal and would sound odd.",
+     "l": 1
+    },
+    {
+     "q": "TOEFL Writing — Academic Discussion: Which sentence clearly states a position?",
+     "o": [
+      "Online classes exist.",
+      "There are many opinions about online classes.",
+      "Online classes started a long time ago.",
+      "Some people like online classes and some people like classes on campus.",
+      "I believe online classes should remain an option for all students."
+     ],
+     "a": 4,
+     "e": "A clear position uses a statement of belief and a specific claim. The other sentences describe or report views without taking one.",
+     "l": 1
+    },
+    {
+     "q": "Academic Discussion: Which phrase is best for introducing a specific example?",
+     "o": [
+      "For example, at my high school,",
+      "In conclusion,",
+      "On the other hand,",
+      "However,",
+      "As a result of all of these things,"
+     ],
+     "a": 0,
+     "e": "'For example' introduces a specific case. 'In conclusion' ends, 'however' and 'on the other hand' contrast, and 'as a result' shows effect.",
+     "l": 1
+    },
+    {
+     "q": "TOEFL Writing — Proofreading: Which sentence is correct?",
+     "o": [
+      "She don't have any time this week.",
+      "She doesn't has any time this week.",
+      "She not have any time this week.",
+      "She doesn't have any time this week.",
+      "She doesn't have no time this week."
+     ],
+     "a": 3,
+     "e": "Third-person singular uses 'doesn't' + base verb ('have'). 'Doesn't has' doubles the -s; 'doesn't have no' is a double negative.",
+     "l": 1
+    },
+    {
+     "q": "Write an Email: The prompt asks you to describe a problem with your dorm room heater. Which detail is most useful?",
+     "o": [
+      "I like my dorm room.",
+      "Heaters are useful in winter.",
+      "My roommate is from Texas.",
+      "Many students live in dormitories during their first year of university.",
+      "The heater has not worked since Monday, and my room is very cold."
+     ],
+     "a": 4,
+     "e": "A useful detail explains the problem specifically (what, since when, effect). General facts about heaters or roommates do not address the task.",
+     "l": 1
+    },
+    {
+     "q": "Build a Sentence: (A) 'Do you know what time it is?' (B) 'No, ___ my watch.' Which order is correct? [forgot / I / wear / to]",
+     "o": [
+      "I forgot to wear",
+      "I to wear forgot",
+      "Forgot I to wear",
+      "I forgot wear to",
+      "To wear I forgot"
+     ],
+     "a": 0,
+     "e": "'Forget' is followed by 'to + base verb' here: 'I forgot to wear my watch.'",
+     "l": 2
+    },
+    {
+     "q": "Build a Sentence: (A) 'Can you tell me ___?' (B) 'It's on the third floor.' Which order is correct? [is / where / the lab]",
+     "o": [
+      "where is the lab",
+      "the lab where is",
+      "is where the lab",
+      "where the is lab",
+      "where the lab is"
+     ],
+     "a": 4,
+     "e": "In an embedded question after 'Can you tell me', statement order is used: 'where the lab is'. 'Where is the lab' is direct question order.",
+     "l": 2
+    },
+    {
+     "q": "Build a Sentence: (A) 'How was the conference?' (B) 'Great! ___ so many interesting people.' Which order is correct? [never / met / I've]",
+     "o": [
+      "I've never met",
+      "Never I've met",
+      "I've met never",
+      "Met I've never",
+      "Never met I've"
+     ],
+     "a": 0,
+     "e": "Frequency adverbs such as 'never' go between the auxiliary and the main verb: 'I've never met…'.",
+     "l": 2
+    },
+    {
+     "q": "Build a Sentence: (A) 'Should we start without Tom?' (B) 'Let's wait. ___ late.' Which order is correct? [rarely / he's]",
+     "o": [
+      "He's rarely",
+      "Rarely he's",
+      "He rarely's",
+      "Rarely's he",
+      "He's late rarely"
+     ],
+     "a": 0,
+     "e": "With 'be', the adverb follows the verb: 'He's rarely late.' Starting with 'Rarely' would require inversion ('Rarely is he late').",
+     "l": 2
+    },
+    {
+     "q": "Build a Sentence: (A) 'Did the professor post the grades?' (B) 'Not yet. She said ___ by Monday.' Which order is correct? [they / be / would / ready]",
+     "o": [
+      "would they be ready",
+      "they be would ready",
+      "be ready they would",
+      "they would be ready",
+      "they ready would be"
+     ],
+     "a": 3,
+     "e": "Reported speech uses statement order: 'She said they would be ready.' 'Would they be' is question order.",
+     "l": 2
+    },
+    {
+     "q": "Build a Sentence: (A) 'Why didn't you come to the party?' (B) 'Nobody ___ it was happening.' Which order is correct? [me / told / had / that]",
+     "o": [
+      "told me had that",
+      "had told me that",
+      "had me told that",
+      "that had told me",
+      "had told that me"
+     ],
+     "a": 1,
+     "e": "Past perfect (had + past participle) comes first, then the indirect object and the that-clause: 'Nobody had told me that it was happening.' 'Tell' takes the person directly after the verb.",
+     "l": 2
+    },
+    {
+     "q": "Build a Sentence: (A) 'Is the shuttle running today?' (B) 'I'm not sure. ___ check the website?' Which order is correct? [you / why / don't]",
+     "o": [
+      "Why you don't",
+      "Why don't you",
+      "Don't why you",
+      "You why don't",
+      "Don't you why"
+     ],
+     "a": 1,
+     "e": "'Why don't you…?' is a fixed suggestion pattern with question order. 'Why you don't' is statement order and incorrect in a question.",
+     "l": 2
+    },
+    {
+     "q": "Write an Email: A prompt asks you to (1) tell a club leader you can't attend an event, (2) explain why and (3) offer to help in another way. Which sentence completes point (3)?",
+     "o": [
+      "I would be happy to help set up the room the day before.",
+      "I can't attend the event on Saturday.",
+      "My cousin is getting married that day.",
+      "I hope the event goes well.",
+      "I attended a similar event last year and it was really enjoyable."
+     ],
+     "a": 0,
+     "e": "Point (3) requires an offer of help. The first two options address points (1) and (2); good wishes alone do not offer help.",
+     "l": 2
+    },
+    {
+     "q": "Write an Email: Which sentence is best for politely disagreeing with a classmate in a group-project email?",
+     "o": [
+      "You're wrong.",
+      "That idea is bad and won't work.",
+      "I see your point, but I think we might need more data first.",
+      "Whatever you want, I don't care.",
+      "I absolutely disagree with everything you have said in your email."
+     ],
+     "a": 2,
+     "e": "Acknowledging the other view before stating your own keeps the tone respectful. The others are rude or dismissive.",
+     "l": 2
+    },
+    {
+     "q": "Write an Email: Which transition best connects the ideas? 'The lab equipment was broken. ___, we could not finish the experiment.'",
+     "o": [
+      "However",
+      "For instance",
+      "In contrast",
+      "On the other hand",
+      "As a result"
+     ],
+     "a": 4,
+     "e": "The second sentence is a consequence of the first, so 'As a result'. 'However' and 'in contrast' express opposition.",
+     "l": 2
+    },
+    {
+     "q": "Academic Discussion: Classmate Ana says school uniforms reduce bullying. Which sentence best builds on her point while adding something new?",
+     "o": [
+      "Ana says uniforms reduce bullying.",
+      "I agree with Ana completely.",
+      "Uniforms are clothes students wear.",
+      "I agree with Ana, and I would add that uniforms also save families money.",
+      "Ana is right that uniforms reduce bullying, as she said in her post."
+     ],
+     "a": 3,
+     "e": "Engaging with a classmate and then adding a new reason shows original contribution. Repeating Ana's idea or simply agreeing adds nothing.",
+     "l": 2
+    },
+    {
+     "q": "Academic Discussion: Which example is most specific and convincing for the claim 'Part-time jobs teach students responsibility'?",
+     "o": [
+      "Jobs are important for everyone.",
+      "Many students have part-time jobs.",
+      "When I worked at a bakery, I had to open the shop alone at 6 a.m.",
+      "Responsibility is a good quality.",
+      "Some people say that jobs teach many different things to many different people."
+     ],
+     "a": 2,
+     "e": "A personal, concrete example (opening a shop alone) shows responsibility. The others are general and do not support the claim directly.",
+     "l": 2
+    },
+    {
+     "q": "Proofreading: Which revision corrects the run-on sentence 'The library was crowded I went to a cafe'?",
+     "o": [
+      "The library was crowded I went, to a cafe.",
+      "The library was crowded, so I went to a cafe.",
+      "The library was crowded, I went to a cafe.",
+      "The library, was crowded I went to a cafe.",
+      "The library was crowded and, I went to a cafe instead of it."
+     ],
+     "a": 1,
+     "e": "Two independent clauses need a conjunction (', so'), a semicolon or a full stop. A comma alone creates a comma splice.",
+     "l": 2
+    },
+    {
+     "q": "TOEFL Writing — Proofreading: Which sentence uses the correct verb form?",
+     "o": [
+      "I look forward to hear from you.",
+      "I look forward to hearing from you.",
+      "I am look forward to hearing from you.",
+      "I looking forward to hear from you.",
+      "I look forward hearing to from you."
+     ],
+     "a": 1,
+     "e": "In 'look forward to', 'to' is a preposition, so it is followed by an -ing form: 'to hearing'.",
+     "l": 2
+    },
+    {
+     "q": "Academic Discussion: The professor asks whether first-year students should live on campus. Which sentence best gives a reason for a 'yes' position?",
+     "o": [
+      "Many universities have dormitories.",
+      "Some students live with their parents.",
+      "Campus housing can be expensive.",
+      "Living on campus makes it easier to join study groups and campus activities.",
+      "There are both advantages and disadvantages to living on a university campus."
+     ],
+     "a": 3,
+     "e": "A reason should directly support the position. 'Campus housing can be expensive' supports the opposite view; the others are neutral facts.",
+     "l": 2
+    },
+    {
+     "q": "Build a Sentence: (A) 'Did you enjoy the lecture?' (B) 'Yes, ___ the speaker said.' Which order is correct? [but / agree / I / with / didn't / everything]",
+     "o": [
+      "but I agree didn't with everything",
+      "but didn't I agree with everything",
+      "but I didn't agree with everything",
+      "but with everything I didn't agree",
+      "but I didn't with agree everything"
+     ],
+     "a": 2,
+     "e": "Negative statement order: subject + auxiliary + not + verb + preposition + object: 'I didn't agree with everything the speaker said.' 'But' introduces the contrast with 'Yes'.",
+     "l": 3
+    },
+    {
+     "q": "Build a Sentence: (A) 'What did the advisor say?' (B) 'She asked ___ the course.' Which order is correct? [had / whether / I / dropped]",
+     "o": [
+      "whether had I dropped",
+      "had I whether dropped",
+      "whether I had dropped",
+      "I whether had dropped",
+      "whether I dropped had"
+     ],
+     "a": 2,
+     "e": "Reported yes/no questions use 'whether/if' + statement order: 'She asked whether I had dropped the course.' Question order ('had I') is incorrect in reported speech.",
+     "l": 3
+    },
+    {
+     "q": "Build a Sentence: (A) 'Have you finished the project?' (B) 'Not yet. ___ part of the data so far.' Which order is correct? [only / we / analysed / have]",
+     "o": [
+      "We have only analysed",
+      "Only we have analysed",
+      "We only analysed have",
+      "Have only we analysed",
+      "We analysed only have"
+     ],
+     "a": 0,
+     "e": "'Only' usually goes between the auxiliary and the main verb: 'We have only analysed part of the data so far.' The present perfect fits 'so far'. 'Only we have analysed' changes the meaning (nobody else has).",
+     "l": 3
+    },
+    {
+     "q": "Build a Sentence: (A) 'Is the book any good?' (B) 'It's ___ I've read this year.' Which order is correct? [the / interesting / most / one]",
+     "o": [
+      "the one most interesting",
+      "the most interesting one",
+      "most the interesting one",
+      "the interesting most one",
+      "one the most interesting"
+     ],
+     "a": 1,
+     "e": "A superlative adjective precedes the noun: 'the most interesting one I've read'.",
+     "l": 3
+    },
+    {
+     "q": "Build a Sentence: (A) 'Why are you taking the train?' (B) '___ I could study during the trip.' Which order is correct? [so / that / chose / I / it]",
+     "o": [
+      "So that I chose it",
+      "I chose so that it",
+      "I it chose so that",
+      "Chose I it so that",
+      "I chose it so that"
+     ],
+     "a": 4,
+     "e": "Main clause + purpose clause: 'I chose it so that I could study.' 'So that' introduces the purpose and must follow the main clause here.",
+     "l": 3
+    },
+    {
+     "q": "Academic Discussion: Which sentence concedes a point and then strengthens the writer's own argument?",
+     "o": [
+      "Leo is right, so I changed my mind.",
+      "Solar panels are expensive.",
+      "Leo is wrong about everything.",
+      "I agree and disagree with Leo at the same time because both views have merit.",
+      "While Leo is right that the cost is high, the long-term savings make solar panels worthwhile."
+     ],
+     "a": 4,
+     "e": "'While Leo is right that…' concedes, and the main clause restates the writer's position with a reason. The others either abandon the position or reject the classmate without discussion.",
+     "l": 3
+    },
+    {
+     "q": "Academic Discussion: Which sentence would make a post sound too informal for an academic discussion?",
+     "o": [
+      "I'm not fully convinced by this argument.",
+      "This approach may not be practical for small schools.",
+      "Honestly, that idea is kinda dumb and nobody would ever do it lol.",
+      "I respectfully disagree with Maria's point.",
+      "In my experience, this policy has had limited impact on student performance."
+     ],
+     "a": 2,
+     "e": "Slang ('kinda', 'lol') and insulting language ('dumb') are inappropriate in an academic post. The other sentences are polite and suitably formal.",
+     "l": 3
+    },
+    {
+     "q": "Write an Email: Which version of a request to a manager is best organised?",
+     "o": [
+      "A thank-you first, then unrelated news, then the purpose at the end",
+      "Purpose first, then the reason, then a specific proposal and a thank-you",
+      "A list of complaints followed by the request in the final line",
+      "The proposal only, without any reason or greeting",
+      "Several paragraphs of background before mentioning the request in the final sentence"
+     ],
+     "a": 1,
+     "e": "Good emails state the purpose early, support it with reasons and end with a concrete proposal and polite closing. Hiding the request at the end makes the email unclear.",
+     "l": 3
+    },
+    {
+     "q": "TOEFL Writing — Proofreading: Which sentence is grammatically correct?",
+     "o": [
+      "Neither of the proposals were accept by the committee.",
+      "Neither of the proposal was accepted by the committee.",
+      "Neither of the proposals was accepted by the committee.",
+      "Neither of the proposals was accept by the committee.",
+      "Neither of the proposals have been accepting by the committee."
+     ],
+     "a": 2,
+     "e": "'Neither of + plural noun' takes a singular verb in formal writing ('was'), and the passive needs the past participle 'accepted'.",
+     "l": 3
+    },
+    {
+     "q": "Academic Discussion: The professor asks whether universities should require community service. Classmates say it builds empathy (Jon) and that it takes time from studies (Rita). Which sentence adds a NEW perspective?",
+     "o": [
+      "Community service builds empathy, like Jon said.",
+      "Rita thinks service takes time from studying.",
+      "I agree with both Jon and Rita.",
+      "Service builds empathy but also takes time, as both of my classmates have explained.",
+      "Service could also help students explore possible careers before they graduate."
+     ],
+     "a": 4,
+     "e": "Career exploration is a new idea not mentioned by either classmate. The other options restate or combine their points.",
+     "l": 3
+    },
+    {
+     "q": "Write an Email: Which sentence best combines an apology with a solution?",
+     "o": [
+      "I apologise for missing the deadline.",
+      "The deadline was not my fault.",
+      "I will try to be better.",
+      "I apologise for missing the deadline; I can send the report by noon tomorrow.",
+      "Sorry, sorry, sorry, I am very sorry that I missed the deadline again this time."
+     ],
+     "a": 3,
+     "e": "Effective emails pair an apology with a concrete next step. Repeated apologies or vague promises do not solve the problem.",
+     "l": 3
+    },
+    {
+     "q": "TOEFL Writing — Academic Discussion: Which sentence uses hedging appropriately?",
+     "o": [
+      "Smaller classes always lead to perfect outcomes.",
+      "Smaller classes are the only thing that matters.",
+      "Every student learns better in a small class.",
+      "Smaller classes may lead to better outcomes for many students.",
+      "Smaller classes definitely fix every problem that any school could have."
+     ],
+     "a": 3,
+     "e": "'May lead to… for many students' is a careful claim that is easy to defend. Absolute words such as 'always', 'only' and 'every' make arguments weak.",
+     "l": 3
+    },
+    {
+     "q": "Proofreading: Which revision corrects the error in 'The data shows that students who sleeps more perform better'?",
+     "o": [
+      "The data show that students who sleep more perform better.",
+      "The data shows that students who sleeps more performs better.",
+      "The data shows that student who sleep more perform better.",
+      "The datas show that students who sleeps more perform better.",
+      "The data show that students whom sleep more performs better."
+     ],
+     "a": 0,
+     "e": "'Students' is plural, so 'who sleep' and 'perform'. In formal academic writing 'data' is often treated as plural ('the data show'), although 'the data shows' is widely accepted; the key error is 'sleeps'.",
+     "l": 3
+    },
+    {
+     "q": "Academic Discussion: The professor asks whether governments should fund space exploration. Which response best combines position, reason, example and link to a classmate?",
+     "o": [
+      "Space is very big and interesting.",
+      "Unlike Sara, I support funding: satellite research, for example, improved weather forecasting.",
+      "I support funding.",
+      "Sara is wrong.",
+      "Funding space exploration is a topic that many people discuss on the news and online."
+     ],
+     "a": 1,
+     "e": "The response states a position, gives a reason with a concrete example and links to a classmate. The others give only one element or none.",
+     "l": 3
+    },
+    {
+     "q": "Planning: You have about ten minutes for the Academic Discussion post. Which plan uses the time best?",
+     "o": [
+      "1 minute planning, about 8 minutes writing, 1 minute proofreading",
+      "10 minutes writing with no checking",
+      "5 minutes planning and 5 minutes writing",
+      "8 minutes reading the classmates' posts several times",
+      "Write the conclusion first and then spend the remaining time on the introduction"
+     ],
+     "a": 0,
+     "e": "A short plan, most of the time for writing and a final minute for proofreading balances content and accuracy. Long planning or no checking risks an incomplete or error-filled post.",
+     "l": 3
     }
    ]
   },
@@ -2095,6 +3850,591 @@
      "a": 0,
      "e": "In our own words, ETS guidance focuses on intelligible delivery, language use and topic development. A native accent is not required, and opinions are not graded as right or wrong.",
      "l": 1
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Please return your library books by the end of the week.' Which repetition is the most accurate?",
+     "o": [
+      "Please return your library book by end of week.",
+      "Please return the books to the library this week.",
+      "Please return your library books by the end of the week.",
+      "Return your library books at the end of the week.",
+      "Please remember to return all your library books by the end of the week."
+     ],
+     "a": 2,
+     "e": "Only the first option keeps every word, the plural 'books' and 'by the end of'. Adding words ('remember to', 'all') or changing prepositions ('at') reduces accuracy.",
+     "l": 1
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'The cafeteria opens at seven on weekdays.' Which repetition changes a key detail?",
+     "o": [
+      "The cafeteria opens at seven on weekdays.",
+      "The cafeteria opens at seven on weekdays, okay.",
+      "The cafeteria open at seven on weekdays.",
+      "The cafe opens at seven on weekdays.",
+      "The cafeteria opens at eleven on weekdays."
+     ],
+     "a": 4,
+     "e": "'Eleven' instead of 'seven' changes the information itself. The others contain smaller errors (a dropped -s, shortened 'cafe', an added word) or are correct.",
+     "l": 1
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Your student ID card is required to enter the gym.' Which repetition keeps the grammar correct?",
+     "o": [
+      "Your student ID card require to enter the gym.",
+      "Your student ID card is required to enter the gym.",
+      "Your student ID card is require to enter gym.",
+      "You need student ID card for enter the gym.",
+      "Your student ID card it is required for entering in the gym."
+     ],
+     "a": 1,
+     "e": "The passive 'is required' and 'to enter' must be kept. Dropping the -d or 'is', or adding 'it', creates grammar errors.",
+     "l": 1
+    },
+    {
+     "q": "Format: Which of the following does the Listen and Repeat task require?",
+     "o": [
+      "Summarising a lecture",
+      "Reading a passage aloud",
+      "Writing what you hear",
+      "Saying a sentence you hear as exactly as possible",
+      "Giving your opinion on a topic chosen by an interviewer"
+     ],
+     "a": 3,
+     "e": "Listen and Repeat asks you to reproduce short spoken sentences accurately. Giving opinions belongs to Take an Interview, and summarising lectures belonged to the older integrated tasks.",
+     "l": 1
+    },
+    {
+     "q": "Take an Interview: The question is 'What is your favourite season, and why?' Which opening is best?",
+     "o": [
+      "Seasons are very interesting.",
+      "My favourite season is autumn, mainly because the weather is cool and comfortable.",
+      "Hmm… I don't know… maybe…",
+      "There are four seasons in a year.",
+      "Well, everybody has a favourite season, and some people like summer or winter best."
+     ],
+     "a": 1,
+     "e": "A direct answer plus a reason in the first sentence uses the limited response time well. General statements and long hesitations waste time.",
+     "l": 1
+    },
+    {
+     "q": "Take an Interview: Which phrase is most natural for adding a personal example?",
+     "o": [
+      "In conclusion, I…",
+      "For instance, last summer I…",
+      "Firstly of all…",
+      "According to the statistics I…",
+      "On the contrary to this…"
+     ],
+     "a": 1,
+     "e": "'For instance, last summer I…' introduces a short personal example. 'Firstly of all' is an error, and 'on the contrary to this' is not idiomatic.",
+     "l": 1
+    },
+    {
+     "q": "TOEFL Speaking — Pronunciation: In which word is the final -s pronounced /ɪz/?",
+     "o": [
+      "cats",
+      "dogs",
+      "books",
+      "watches",
+      "breathes"
+     ],
+     "a": 3,
+     "e": "-s/-es is pronounced /ɪz/ after sibilant sounds such as /tʃ/ (watches), /s/, /z/ or /ʃ/. 'Cats' and 'books' end in /s/, 'dogs' and 'breathes' in /z/.",
+     "l": 1
+    },
+    {
+     "q": "TOEFL Speaking — Pronunciation: Which word is stressed on the FIRST syllable?",
+     "o": [
+      "begin",
+      "today",
+      "forget",
+      "tomorrow",
+      "student"
+     ],
+     "a": 4,
+     "e": "STU-dent is stressed on the first syllable. be-GIN, to-DAY, for-GET and to-MOR-row are stressed on the second syllable.",
+     "l": 1
+    },
+    {
+     "q": "TOEFL Speaking — Take an Interview: Which response sounds most fluent?",
+     "o": [
+      "I usually… um… study… library… because… quiet.",
+      "I usually study in the library because it's quiet and I can focus.",
+      "Library. Quiet. Focus.",
+      "I usually study usually in the library library because quiet.",
+      "I study, I study, I study in the, in the library, it is quiet there."
+     ],
+     "a": 1,
+     "e": "Fluent speech is connected and grammatical, with pauses only between ideas. Fragments, repetitions and restarts make answers harder to follow.",
+     "l": 1
+    },
+    {
+     "q": "Take an Interview: You are asked a question and need two seconds to think. What is the best thing to say?",
+     "o": [
+      "That's a good question — let me think.",
+      "I don't know.",
+      "Next question, please.",
+      "No.",
+      "Can you give me five minutes to prepare my answer properly?"
+     ],
+     "a": 0,
+     "e": "A short, natural filler gives thinking time while keeping you speaking. There is no preparation time in the interview, so asking for minutes is not possible.",
+     "l": 1
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Can you tell me where the nearest post office is?' Which repetition keeps the correct word order?",
+     "o": [
+      "Can you tell me where is the nearest post office?",
+      "Can you tell me where nearest post office is?",
+      "Can you tell me where the nearest post office is?",
+      "Can you tell where the nearest post office is?",
+      "Could you please tell me where the post office nearest is?"
+     ],
+     "a": 2,
+     "e": "Embedded questions keep statement order: 'where the nearest post office is'. 'Where is the nearest…' after 'Can you tell me' is a common learner error.",
+     "l": 1
+    },
+    {
+     "q": "Pronunciation: Which sentence stress pattern is most natural? (Capitals show stress.)",
+     "o": [
+      "I need TO buy SOME bread.",
+      "I NEED TO BUY SOME BREAD.",
+      "I NEED to BUY some BREAD.",
+      "i need to buy some bread.",
+      "I need to buy SOME BREAD TODAY."
+     ],
+     "a": 2,
+     "e": "Content words (need, buy, bread) carry stress; function words ('to', 'some') are weak. Stressing every word or only function words sounds unnatural.",
+     "l": 1
+    },
+    {
+     "q": "TOEFL Speaking — Format: Which statement about Take an Interview is accurate?",
+     "o": [
+      "You choose which questions to answer",
+      "You answer questions without preparation time",
+      "You read a passage before speaking",
+      "You speak with another test taker",
+      "You write notes for one minute before each answer"
+     ],
+     "a": 1,
+     "e": "Interview questions are answered directly without preparation time. There is no partner, no reading passage and no choice of questions.",
+     "l": 1
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'All visitors must sign in at the front desk.' Which repetition is accurate?",
+     "o": [
+      "All visitors must sign in at the front desk.",
+      "All visitor must sign in at the front desk.",
+      "All visitors must sign at the front desk.",
+      "All visitors must sign in the front desk.",
+      "All of the visitors must sign their names in at the front desk."
+     ],
+     "a": 0,
+     "e": "The phrasal verb 'sign in', the preposition 'at' and the plural 'visitors' must all be kept. Each other option drops or adds something.",
+     "l": 1
+    },
+    {
+     "q": "Take an Interview: Which wrap-up sentence ends an answer most naturally?",
+     "o": [
+      "The end.",
+      "So that's why I'd recommend it to anyone.",
+      "That's all, bye.",
+      "I have finished speaking now.",
+      "In conclusion, to summarise everything I said above in my answer…"
+     ],
+     "a": 1,
+     "e": "A brief wrap-up connects to the answer's main point. 'The end' or announcing that you have finished sounds unnatural, and long formal conclusions waste time.",
+     "l": 1
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Students who haven't paid their fees will not be able to register.' Which repetition changes the MEANING?",
+     "o": [
+      "Students who have paid their fees will not be able to register.",
+      "Students who haven't paid their fees will not be able to register.",
+      "Students who haven't paid fees will not be able to register.",
+      "Students that haven't paid their fees won't be able to register.",
+      "Students who haven't paid their fees will not be allowed to register."
+     ],
+     "a": 0,
+     "e": "Dropping the negative 'haven't' reverses the meaning. The other options keep the meaning, though some change words slightly ('won't', 'allowed'), which still costs some accuracy.",
+     "l": 2
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'If the weather is bad, the field trip will be postponed until next month.' Which repetition is the most accurate?",
+     "o": [
+      "If the weather will be bad, the field trip will be postponed until next month.",
+      "If the weather is bad, the field trip is postponed to next month.",
+      "If weather is bad, field trip will postpone until next month.",
+      "If the weather is bad, the field trip will be postponed until next month.",
+      "When the weather is bad, they will postpone the field trip until next month."
+     ],
+     "a": 3,
+     "e": "The first conditional uses the present simple after 'if' ('is bad'), and the passive 'will be postponed' must be kept. 'If… will be' is a common error.",
+     "l": 2
+    },
+    {
+     "q": "Listen and Repeat strategy: The sentence is 'The workshop on resume writing has been moved to Room 105.' Which chunks are most useful to remember?",
+     "o": [
+      "The / workshop / on / resume / writing / has / been / moved / to / Room / 105",
+      "The workshop on / resume writing has / been moved to Room / 105",
+      "Workshop / moved",
+      "The workshop on resume writing / has been moved / to Room 105",
+      "The workshop on resume writing has been moved / to Room / one / zero / five / five"
+     ],
+     "a": 3,
+     "e": "Meaning chunks (subject group, verb group, place) are easier to remember than single words. Breaking chunks in unnatural places or keeping only key words loses grammar.",
+     "l": 2
+    },
+    {
+     "q": "Take an Interview: 'Describe a person who has influenced you.' Which answer is best developed?",
+     "o": [
+      "My grandmother.",
+      "My grandmother is a person who influenced me.",
+      "My grandmother, definitely. She ran a small shop for forty years, and she taught me to be patient with customers — that's helped me in every job I've had.",
+      "Many people influence us in our lives.",
+      "My grandmother is nice and kind and good, and she always cooks very good food for all of the family when we visit her house."
+     ],
+     "a": 2,
+     "e": "The answer identifies the person, gives a specific detail and explains the influence. The others are too short, circular or repetitive.",
+     "l": 2
+    },
+    {
+     "q": "TOEFL Speaking — Take an Interview: Which sentence uses a past habit form naturally?",
+     "o": [
+      "When I was a child, I'm spending every weekend at the beach.",
+      "When I was child, I use to spend every weekend at the beach.",
+      "When I was a child, I would spent every weekend at the beach.",
+      "When I was a child, I'd spend every weekend at the beach.",
+      "When I was a child, I was used to spend every weekend at the beach."
+     ],
+     "a": 3,
+     "e": "'I'd (would) spend' expresses past habit; 'used to spend' is also correct. 'Use to', 'would spent' and 'was used to spend' contain errors.",
+     "l": 2
+    },
+    {
+     "q": "Pronunciation: In 'I want to go', how is 'want to' often pronounced in natural, relaxed speech?",
+     "o": [
+      "With a strong stress on 'to'",
+      "Like 'wanna'",
+      "As 'wan-toe' with a long pause",
+      "Without the 'w' sound",
+      "As two separate words with a pause between them"
+     ],
+     "a": 1,
+     "e": "In connected speech, 'want to' is often reduced to 'wanna'. In Listen and Repeat, recognising reduced forms helps you hear the full sentence, though you can repeat carefully.",
+     "l": 2
+    },
+    {
+     "q": "TOEFL Speaking — Pronunciation: Which word has the -ed ending pronounced /t/?",
+     "o": [
+      "needed",
+      "played",
+      "decided",
+      "laughed",
+      "opened"
+     ],
+     "a": 3,
+     "e": "After voiceless sounds such as /f/ (laughed), -ed is pronounced /t/. 'Played' and 'opened' end in /d/, and 'needed' and 'decided' in /ɪd/.",
+     "l": 2
+    },
+    {
+     "q": "Take an Interview: The question is 'Do you think people should learn to cook at school?' Which answer gives a clear position and a reason?",
+     "o": [
+      "Cooking is food.",
+      "Some schools have kitchens.",
+      "I like pizza very much.",
+      "It depends on many things, and there are many opinions about it in different countries.",
+      "Yes, I do, because cooking is a life skill that helps people eat more healthily."
+     ],
+     "a": 4,
+     "e": "A strong answer begins with a clear position and a relevant reason. 'It depends' without explanation avoids the question.",
+     "l": 2
+    },
+    {
+     "q": "Take an Interview: What is the best way to use the full response time?",
+     "o": [
+      "Repeat your first sentence several times",
+      "Stop after one sentence",
+      "Speak very slowly with long pauses",
+      "Add a specific example and a short wrap-up",
+      "Talk about an unrelated topic you have prepared at home"
+     ],
+     "a": 3,
+     "e": "Answer → reason → example → wrap-up fills the time with relevant content. Repetition, silence and off-topic material lower scores.",
+     "l": 2
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'The professor asked us to read chapters three and four before Thursday's class.' Which repetition loses an important detail?",
+     "o": [
+      "The professor asked us to read chapter three before Thursday's class.",
+      "The professor asked us to read chapters three and four before Thursday's class.",
+      "The professor asked us to read chapters three and four before Thursday class.",
+      "The professor asked us to read chapters three and four before class on Thursday.",
+      "The professor told us to read chapters three and four before Thursday's class."
+     ],
+     "a": 0,
+     "e": "Leaving out 'and four' loses part of the assignment. The other options keep all the key information, even if a word changes slightly.",
+     "l": 2
+    },
+    {
+     "q": "TOEFL Speaking — Pronunciation: Which word is stressed on the second syllable?",
+     "o": [
+      "photograph",
+      "comfortable",
+      "interesting",
+      "vegetable",
+      "computer"
+     ],
+     "a": 4,
+     "e": "com-PU-ter is stressed on the second syllable. PHO-to-graph, COM-for-ta-ble, IN-ter-est-ing and VEG-e-ta-ble are all stressed on the first syllable; in fast speech the last three are often said with three syllables.",
+     "l": 2
+    },
+    {
+     "q": "Take an Interview: Which response best handles an unfamiliar topic: 'What do you think about remote internships?'",
+     "o": [
+      "I haven't done one, but I imagine they're flexible, though it might be harder to learn from colleagues.",
+      "I don't know what that is.",
+      "No comment.",
+      "Internships are jobs.",
+      "I have never thought about it before, so I'm afraid I cannot say anything about this topic at all, sorry."
+     ],
+     "a": 0,
+     "e": "Admitting limited experience briefly and then reasoning about pros and cons gives the rater evidence of language and development. Refusing provides none.",
+     "l": 2
+    },
+    {
+     "q": "TOEFL Speaking — Fluency: Which habit most harms fluency in the interview?",
+     "o": [
+      "Using 'well' once at the start",
+      "Pausing briefly between ideas",
+      "Using simple but correct sentences",
+      "Speaking at a comfortable, steady pace throughout the answer",
+      "Restarting sentences many times to fix small errors"
+     ],
+     "a": 4,
+     "e": "Constant restarts break the flow of speech. Occasional fillers and short pauses between ideas are natural and acceptable.",
+     "l": 2
+    },
+    {
+     "q": "TOEFL Speaking — Take an Interview: Which answer uses comparison language accurately?",
+     "o": [
+      "Living in a dorm is cheaper than renting an apartment, but it's not as private.",
+      "Living in a dorm is more cheap than renting, but it's not so privater.",
+      "Dorms are the cheapest than apartments.",
+      "Dorm is cheap, apartment is more privacy.",
+      "Living in a dorm is cheaper as renting an apartment, but it is less private than."
+     ],
+     "a": 0,
+     "e": "'Cheaper than' and 'not as private' are correct comparative forms. 'More cheap', 'the cheapest than' and 'cheaper as' are errors.",
+     "l": 2
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Remember to bring a calculator, a pencil and your photo ID to the exam.' Which repetition keeps the full list?",
+     "o": [
+      "Remember to bring a calculator and your photo ID to the exam.",
+      "Remember to bring a calculator, a pen and your photo ID to the exam.",
+      "Remember to bring calculator, pencil, photo to the exam.",
+      "Remember to bring a calculator, a pencil and your photo ID with you to the exam room.",
+      "Remember to bring a calculator, a pencil and your photo ID to the exam."
+     ],
+     "a": 4,
+     "e": "Lists test short-term memory; all three items and their articles must be kept. Changing 'pencil' to 'pen' or leaving out an item loses accuracy.",
+     "l": 2
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Had I known the library was closed, I wouldn't have walked all the way there.' Which repetition is the most accurate?",
+     "o": [
+      "If I knew the library was closed, I wouldn't walk all the way there.",
+      "Had I know the library was closed, I wouldn't have walk all the way there.",
+      "I had known the library was closed, I wouldn't have walked there.",
+      "If I had known the library is closed, I would not have walked all of way there.",
+      "Had I known the library was closed, I wouldn't have walked all the way there."
+     ],
+     "a": 4,
+     "e": "The inverted third conditional ('Had I known… wouldn't have walked') must be kept exactly. Changing it to a second conditional, or dropping -n/-ed endings, alters grammar or meaning.",
+     "l": 3
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Not until the results were published did the team realise their mistake.' Which repetition keeps the inversion correctly?",
+     "o": [
+      "Not until the results were published did the team realise their mistake.",
+      "Not until the results were published the team realised their mistake.",
+      "Not until were the results published did the team realise their mistake.",
+      "Not until the results published did the team realised their mistake.",
+      "Until the results were not published, the team did realise their mistake."
+     ],
+     "a": 0,
+     "e": "After 'Not until + clause', the main clause is inverted: 'did the team realise'. The time clause keeps normal order. The last option changes the meaning completely.",
+     "l": 3
+    },
+    {
+     "q": "Pronunciation: In 'I didn't say she STOLE the money', what does stressing 'stole' suggest?",
+     "o": [
+      "She did something else with the money",
+      "Someone else said it",
+      "Someone else stole it",
+      "She stole something else",
+      "The speaker is not sure who said anything"
+     ],
+     "a": 0,
+     "e": "Contrastive stress on 'stole' implies that a different action happened (perhaps she borrowed it). Stress on 'she' would suggest someone else did it; stress on 'money' that something else was taken.",
+     "l": 3
+    },
+    {
+     "q": "Take an Interview: 'Some people say technology makes us less social. Do you agree?' Which answer shows the most balanced and developed reasoning?",
+     "o": [
+      "Yes, I agree.",
+      "Partly. Phones can distract us at dinner, but apps also help me keep in touch with friends abroad, so it depends how we use them.",
+      "No, technology is perfect.",
+      "Technology is very modern.",
+      "I agree because technology, because phones, and also because computers and the internet, and also because of social media and games."
+     ],
+     "a": 1,
+     "e": "The answer takes a nuanced position, gives an example on each side and draws a conclusion. The others are one-word answers, absolute claims or lists without reasons.",
+     "l": 3
+    },
+    {
+     "q": "Take an Interview: Which sentence shows the widest accurate range of grammar?",
+     "o": [
+      "I want join debate team.",
+      "If I'd had more time last year, I would have joined the debate team, which I regret not doing.",
+      "Last year I join debate team.",
+      "Debate team is good team.",
+      "If I have more time last year, I will join to the debate team, that I am regret it not doing."
+     ],
+     "a": 1,
+     "e": "The sentence combines a third conditional and a relative clause with a gerund ('regret not doing'), all accurate. The last option attempts similar structures but with errors.",
+     "l": 3
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'The number of students applying for scholarships has increased significantly this year.' Which repetition contains an agreement error?",
+     "o": [
+      "The number of students applying for scholarships has increased significantly this year.",
+      "The number of students applying for scholarships has risen significantly this year.",
+      "The number of students applying for scholarships has increased a lot this year.",
+      "The number of students who are applying for scholarships has increased significantly this year.",
+      "The number of students applying for scholarships have increased significantly this year."
+     ],
+     "a": 4,
+     "e": "'The number of…' takes a singular verb ('has'). 'Have increased' is an agreement error. The other options change words but stay grammatical.",
+     "l": 3
+    },
+    {
+     "q": "Pronunciation: Which pair shows a change in stress between noun and verb?",
+     "o": [
+      "a TAble / to TAble",
+      "a VISit / to VISit",
+      "a PRESent / to preSENT",
+      "a PROMise / to PROMise",
+      "a PICture / to PICture"
+     ],
+     "a": 2,
+     "e": "Many two-syllable words stress the first syllable as nouns and the second as verbs: PRESent / preSENT, REcord / reCORD. 'Table', 'visit', 'promise' and 'picture' keep the same first-syllable stress in both uses.",
+     "l": 3
+    },
+    {
+     "q": "Take an Interview: You are asked, 'How might your city change in the next ten years?' Which answer best uses language of prediction?",
+     "o": [
+      "My city change in ten years.",
+      "My city is changing yesterday.",
+      "Ten years is a long time.",
+      "My city will be change and it will be have a lot of new things in ten year, like more bike lane and park.",
+      "I expect we'll see more bike lanes, and the old port will probably have been turned into a park."
+     ],
+     "a": 4,
+     "e": "'I expect we'll see' and 'will probably have been turned' (future perfect passive) show accurate, varied future forms. The last option tries but makes several errors.",
+     "l": 3
+    },
+    {
+     "q": "Scoring: A test taker speaks fluently but answers a different question from the one asked. Which aspect is most affected?",
+     "o": [
+      "Pronunciation only",
+      "Grammar only",
+      "Topic development and relevance",
+      "Vocabulary only",
+      "None, because only fluency is scored in the interview"
+     ],
+     "a": 2,
+     "e": "Responses are judged on delivery, language use and topic development. An irrelevant answer, however fluent, has weak topic development. Check ETS's current descriptors for exact wording.",
+     "l": 3
+    },
+    {
+     "q": "Listen and Repeat strategy: You misheard one word but the sentence still makes sense with your version. What does this show?",
+     "o": [
+      "You should always invent words",
+      "Meaning is not important in the task",
+      "You should stop speaking when unsure",
+      "Focusing on meaning helps keep the sentence grammatical",
+      "Raters ignore any word that is different from the original sentence"
+     ],
+     "a": 3,
+     "e": "Remembering the meaning helps you produce a grammatical sentence even if one word is lost. Accuracy still matters, so a changed word costs something, but stopping or producing nonsense costs more.",
+     "l": 3
+    },
+    {
+     "q": "Pronunciation: Which sentence is divided into thought groups most naturally? (/ = pause)",
+     "o": [
+      "After / the lecture we went / to the / library to review / our notes.",
+      "After the / lecture we / went to the / library to / review our notes.",
+      "After the lecture / we went to the library / to review our notes.",
+      "After the lecture we went to the library to review our notes.",
+      "After the lecture we / went to the library to / review / our / notes."
+     ],
+     "a": 2,
+     "e": "Pauses fall between meaningful phrases (time phrase / main clause / purpose). Pausing inside phrases ('the / lecture') makes speech hard to follow; no pauses at all can sound rushed.",
+     "l": 3
+    },
+    {
+     "q": "Take an Interview: Which answer to 'What advice would you give someone learning English?' is best organised?",
+     "o": [
+      "Practise every day, even for ten minutes. I improved most when I listened to podcasts on my way to school, so find something you enjoy and stick with it.",
+      "English is a language spoken in many countries.",
+      "Study. Practise. Listen. Speak. Read. Write.",
+      "I don't know, there is a lot of advice.",
+      "Practise, and also study, and also watch films, and also read, and also listen, and also speak with friends, and also do your homework every single day."
+     ],
+     "a": 0,
+     "e": "The answer gives a main piece of advice, supports it with a personal example and ends with a practical takeaway. Lists without development show little organisation.",
+     "l": 3
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'Neither the lab manual nor the online guide explains how to calibrate the scale.' Which repetition is grammatically accurate?",
+     "o": [
+      "Neither the lab manual or the online guide explains how to calibrate the scale.",
+      "Neither the lab manual nor the online guide explain how calibrate the scale.",
+      "Neither the lab manual nor the online guide explains how to calibrate the scale.",
+      "Either the lab manual nor the online guide explains how to calibrate the scale.",
+      "Neither the lab manual nor the online guide doesn't explain how to calibrate the scale."
+     ],
+     "a": 2,
+     "e": "'Neither… nor' is a fixed pair; with two singular subjects the verb is singular ('explains'). 'Neither… or', 'either… nor' and adding 'doesn't' (double negative) are errors.",
+     "l": 3
+    },
+    {
+     "q": "Fluency: Which practice method best prepares you for the interview's lack of preparation time?",
+     "o": [
+      "Writing full answers and memorising them",
+      "Reading grammar books silently",
+      "Answering random questions aloud immediately, with a timer",
+      "Translating answers from your first language",
+      "Listening to music in English while studying other subjects"
+     ],
+     "a": 2,
+     "e": "Since there is no preparation time, practising instant spoken responses under time pressure is most effective. Memorised scripts rarely fit the actual questions.",
+     "l": 3
+    },
+    {
+     "q": "Transcript of the sentence you hear: 'The deadline for submitting the form, which was originally Friday, has been extended to Monday.' Which repetition keeps both pieces of time information correctly?",
+     "o": [
+      "The deadline for submitting the form, which was originally Monday, has been extended to Friday.",
+      "The deadline for submitting the form has been extended to Monday.",
+      "The deadline for submit the form, which was originally Friday, has extended to Monday.",
+      "The deadline for submitting the form, which was originally Friday, has been extended to Monday.",
+      "The deadline for submitting the form, which is originally Friday, has been extend to Monday."
+     ],
+     "a": 3,
+     "e": "Both days must stay in the right roles: Friday was the old deadline and Monday is the new one. Swapping them reverses the meaning; omitting the relative clause loses information; the last two options break the passive and tense forms.",
+     "l": 3
     }
    ]
   },
@@ -2621,6 +4961,591 @@
      ],
      "a": 3,
      "e": "'Jazz spread' is already the main clause, so the gap must be a modifier such as a participle phrase ('Beginning in the 1920s,' or 'Popularised in the 1920s,'), not another clause.",
+     "l": 3
+    },
+    {
+     "q": "Structure: 'Penguins ___ birds that cannot fly.' Which option completes the sentence?",
+     "o": [
+      "is",
+      "being",
+      "which are",
+      "to be",
+      "are"
+     ],
+     "a": 4,
+     "e": "The plural subject 'Penguins' needs a finite plural verb: 'are'. 'Being' and 'to be' are not finite, and 'which are' would leave the sentence without a main verb.",
+     "l": 1
+    },
+    {
+     "q": "Structure: 'The Pacific is ___ ocean on Earth.' Which option completes the sentence?",
+     "o": [
+      "larger",
+      "the larger than",
+      "the largest",
+      "most large",
+      "the most largest"
+     ],
+     "a": 2,
+     "e": "A comparison with all other oceans needs the superlative: 'the largest'. 'The most largest' is a double superlative, and 'larger' needs 'than'.",
+     "l": 1
+    },
+    {
+     "q": "Structure: 'Many plants grow toward light, ___ they need it for photosynthesis.' Which option completes the sentence?",
+     "o": [
+      "despite",
+      "so that",
+      "because",
+      "although",
+      "due to"
+     ],
+     "a": 2,
+     "e": "The second clause gives a reason, so 'because'. 'Despite' and 'due to' need a noun phrase, and 'although' expresses contrast.",
+     "l": 1
+    },
+    {
+     "q": "Structure: 'Water ___ at 100 degrees Celsius at sea level.' Which option completes the sentence?",
+     "o": [
+      "boils",
+      "boiling",
+      "to boil",
+      "boil",
+      "is boil"
+     ],
+     "a": 0,
+     "e": "A general fact uses the present simple with a singular subject: 'boils'. 'Is boil' combines 'be' with a base verb, which is incorrect.",
+     "l": 1
+    },
+    {
+     "q": "Structure: 'The first ___ were made of clay tablets.' Which option completes the sentence?",
+     "o": [
+      "books",
+      "book",
+      "booking",
+      "booked",
+      "bookish"
+     ],
+     "a": 0,
+     "e": "'Were' requires a plural subject, so 'books'. The other forms are a singular noun, a gerund, a verb form and an adjective.",
+     "l": 1
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The [children] [was] [excited] to visit the [science] [museum].'",
+     "o": [
+      "children",
+      "was",
+      "excited",
+      "science",
+      "museum"
+     ],
+     "a": 1,
+     "e": "'Children' is plural, so the verb must be 'were'. The other bracketed words are correct.",
+     "l": 1
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'She [has] [lived] in this city [since] [three] [years].'",
+     "o": [
+      "has",
+      "lived",
+      "three",
+      "years",
+      "since"
+     ],
+     "a": 4,
+     "e": "'Since' is used with a point in time; a period of time needs 'for': 'for three years'.",
+     "l": 1
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[An] [honest] man [always] [tell] the [truth].'",
+     "o": [
+      "An",
+      "honest",
+      "always",
+      "truth",
+      "tell"
+     ],
+     "a": 4,
+     "e": "A third-person singular subject ('An honest man') needs 'tells'. 'An honest' is correct because 'honest' begins with a vowel sound (the h is silent).",
+     "l": 1
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[There] [is] [many] different [species] of [birds] in the park.'",
+     "o": [
+      "There",
+      "many",
+      "species",
+      "is",
+      "birds"
+     ],
+     "a": 3,
+     "e": "'Many different species' is plural, so 'There are'. 'Species' has the same form in singular and plural.",
+     "l": 1
+    },
+    {
+     "q": "Structure: '___ is the study of living things.' Which option completes the sentence?",
+     "o": [
+      "Biological",
+      "Biologically",
+      "It biology",
+      "Biology",
+      "Biologist"
+     ],
+     "a": 3,
+     "e": "The subject must be a noun naming the field: 'Biology'. 'Biologist' is a person, and 'Biological' and 'Biologically' are an adjective and an adverb.",
+     "l": 1
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The Nile is [the] [longer] river [in] [Africa] and one of the [longest] in the world.'",
+     "o": [
+      "longer",
+      "the",
+      "in",
+      "Africa",
+      "longest"
+     ],
+     "a": 0,
+     "e": "Comparing one river with all others in Africa needs the superlative 'longest', as in the second part of the sentence.",
+     "l": 1
+    },
+    {
+     "q": "Structure: 'Thomas Edison is known ___ the inventor of a practical light bulb.' Which option completes the sentence?",
+     "o": [
+      "as",
+      "like",
+      "for",
+      "by",
+      "to"
+     ],
+     "a": 0,
+     "e": "'Be known as' + a description or title; 'be known for' + something you did ('known for his inventions'). Here the noun phrase names his role, so 'as'.",
+     "l": 1
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The students [discussed] [about] the problem [during] the [whole] [class].'",
+     "o": [
+      "discussed",
+      "about",
+      "during",
+      "whole",
+      "class"
+     ],
+     "a": 1,
+     "e": "'Discuss' is transitive and takes a direct object: 'discussed the problem'. Adding 'about' is a common error.",
+     "l": 1
+    },
+    {
+     "q": "Structure: 'Elephants are ___ land animals in the world.' Which option completes the sentence?",
+     "o": [
+      "heavier than",
+      "the heavier",
+      "heaviest than",
+      "the heaviest",
+      "as heaviest"
+     ],
+     "a": 3,
+     "e": "With 'in the world', the superlative is needed: 'the heaviest'. 'Heavier than' would need a second item to compare with.",
+     "l": 1
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'My [brother] and [me] [went] to the [concert] [last] night.'",
+     "o": [
+      "brother",
+      "went",
+      "concert",
+      "me",
+      "last"
+     ],
+     "a": 3,
+     "e": "As part of the subject, the pronoun must be the subject form: 'My brother and I went…'.",
+     "l": 1
+    },
+    {
+     "q": "Structure: '___ by ancient Egyptians, papyrus was used to make paper.' Which option completes the sentence?",
+     "o": [
+      "It grew",
+      "Growing",
+      "Grown",
+      "Was grown",
+      "They grew"
+     ],
+     "a": 2,
+     "e": "The main clause has a subject and verb ('papyrus was used'). The opening must be a participial phrase; papyrus was grown (passive), so the past participle 'Grown' is needed.",
+     "l": 2
+    },
+    {
+     "q": "Structure: 'The city's population has grown ___ since the new factory opened.' Which option completes the sentence?",
+     "o": [
+      "rapidly",
+      "rapid",
+      "rapidness",
+      "more rapid",
+      "rapider"
+     ],
+     "a": 0,
+     "e": "An adverb modifies the verb 'has grown': 'rapidly'. 'Rapid' is an adjective and cannot describe how something grows.",
+     "l": 2
+    },
+    {
+     "q": "Structure: 'Scientists believe ___ the universe is about 14 billion years old.' Which option completes the sentence?",
+     "o": [
+      "what",
+      "that",
+      "which",
+      "it",
+      "if that"
+     ],
+     "a": 1,
+     "e": "'Believe' is followed by a noun clause introduced by 'that' (which can be omitted). 'What' and 'which' cannot introduce this kind of clause after 'believe'.",
+     "l": 2
+    },
+    {
+     "q": "Structure: 'Not only ___ fast, but they can also change direction quickly.' Which option completes the sentence?",
+     "o": [
+      "cheetahs can run",
+      "cheetahs run",
+      "can cheetahs run",
+      "do cheetahs can run",
+      "cheetahs running"
+     ],
+     "a": 2,
+     "e": "After 'Not only' at the start of a clause, the auxiliary comes before the subject: 'can cheetahs run'. 'Do… can' doubles the auxiliary.",
+     "l": 2
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The museum, [which] [opened] in 1990, [attract] [thousands] of visitors [every] year.'",
+     "o": [
+      "which",
+      "attract",
+      "opened",
+      "thousands",
+      "every"
+     ],
+     "a": 1,
+     "e": "The subject is 'The museum' (singular); the relative clause between commas does not change this. The verb must be 'attracts'.",
+     "l": 2
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[Despite] [it] was raining, the [match] [continued] [as planned].'",
+     "o": [
+      "it",
+      "match",
+      "continued",
+      "as planned",
+      "Despite"
+     ],
+     "a": 4,
+     "e": "'Despite' must be followed by a noun phrase or -ing form ('Despite the rain'). Before a full clause ('it was raining') we need 'Although'.",
+     "l": 2
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The [researchers] [have] [published] [their] [result] in several journals last year.'",
+     "o": [
+      "researchers",
+      "published",
+      "their",
+      "result",
+      "have"
+     ],
+     "a": 4,
+     "e": "'Last year' is a finished past time, so the past simple 'published' (without 'have') is required. 'Result' could also be plural, but the tense error is the one that must be changed.",
+     "l": 2
+    },
+    {
+     "q": "Structure: '___ the weather was cold, the hikers continued their journey.' Which option completes the sentence?",
+     "o": [
+      "Because of",
+      "In spite",
+      "Even though",
+      "Despite of",
+      "However"
+     ],
+     "a": 2,
+     "e": "A full clause follows the gap ('the weather was cold'), so a conjunction is needed: 'Even though'. 'In spite' and 'despite of' are incomplete or incorrect, and 'However' is not a subordinating conjunction.",
+     "l": 2
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'Bees [are] important [because] they [pollinate] flowers and [producing] [honey].'",
+     "o": [
+      "are",
+      "because",
+      "producing",
+      "pollinate",
+      "honey"
+     ],
+     "a": 2,
+     "e": "Parallel structure: 'pollinate flowers and produce honey'. Both verbs must have the same form.",
+     "l": 2
+    },
+    {
+     "q": "Structure: 'The scientist ___ theory was later proved correct received many awards.' Which option completes the sentence?",
+     "o": [
+      "who",
+      "who's",
+      "which",
+      "whose",
+      "that his"
+     ],
+     "a": 3,
+     "e": "'Whose' shows possession: the scientist's theory. 'Who's' means 'who is', and 'that his' is not a correct relative form.",
+     "l": 2
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The [amount] of [people] [attending] the festival [has increased] [every year].'",
+     "o": [
+      "people",
+      "attending",
+      "has increased",
+      "every year",
+      "amount"
+     ],
+     "a": 4,
+     "e": "'People' is countable, so 'the number of people'. 'Amount' is used with uncountable nouns such as water or money.",
+     "l": 2
+    },
+    {
+     "q": "Structure: 'Most deserts receive ___ than 25 centimetres of rain a year.' Which option completes the sentence?",
+     "o": [
+      "fewer",
+      "little",
+      "least",
+      "less",
+      "lesser"
+     ],
+     "a": 3,
+     "e": "'Rain' measured in centimetres is treated as an amount, so 'less than'. 'Fewer' is for countable nouns, and 'least' is a superlative.",
+     "l": 2
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The [book] was so [interested] that I [read] it [in] one [day].'",
+     "o": [
+      "interested",
+      "book",
+      "read",
+      "in",
+      "day"
+     ],
+     "a": 0,
+     "e": "Things that cause interest are 'interesting'; people who feel interest are 'interested'. The book should be 'interesting'.",
+     "l": 2
+    },
+    {
+     "q": "Structure: 'It is important that every student ___ the safety rules.' Which option completes the sentence?",
+     "o": [
+      "follows to",
+      "follow",
+      "following",
+      "to follow",
+      "followed by"
+     ],
+     "a": 1,
+     "e": "After 'It is important that', formal English uses the base form (subjunctive): 'every student follow'. ('Follows' is also common in British English, but 'follows to' is ungrammatical.)",
+     "l": 2
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[Although] the [experiment] failed, [but] the scientists [learned] a great deal [from it].'",
+     "o": [
+      "Although",
+      "but",
+      "experiment",
+      "learned",
+      "from it"
+     ],
+     "a": 1,
+     "e": "'Although' and 'but' cannot both join the same two clauses. Remove 'but' (or 'Although').",
+     "l": 2
+    },
+    {
+     "q": "Structure: 'So rapidly ___ that scientists struggle to measure its growth.' Which option completes the sentence?",
+     "o": [
+      "the bamboo grows",
+      "grows the bamboo does",
+      "the bamboo does grow",
+      "does the bamboo grow",
+      "growing the bamboo"
+     ],
+     "a": 3,
+     "e": "'So + adverb' at the start of a sentence causes inversion: 'So rapidly does the bamboo grow that…'. Normal word order is incorrect after this fronted phrase.",
+     "l": 3
+    },
+    {
+     "q": "Structure: '___ in 1869, the transcontinental railroad reduced travel time across the country dramatically.' Which option completes the sentence?",
+     "o": [
+      "It was completed",
+      "Completing",
+      "When completing",
+      "Completed",
+      "Having completed it"
+     ],
+     "a": 3,
+     "e": "The railroad was completed (passive), so the reduced clause uses the past participle 'Completed'. 'Completing' and 'Having completed it' suggest the railroad completed something; 'It was completed' creates a comma splice.",
+     "l": 3
+    },
+    {
+     "q": "Structure: 'The professor recommended that the student ___ the paper before submitting it.' Which option completes the sentence?",
+     "o": [
+      "revises to",
+      "revising",
+      "revise",
+      "has revised",
+      "to revise"
+     ],
+     "a": 2,
+     "e": "After 'recommend that', formal American English uses the base form (subjunctive): 'that the student revise'. 'To revise' would need 'recommended the student to…', which is less standard.",
+     "l": 3
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[Had] the [engineers] [tested] the bridge more carefully, the collapse [could be] [avoided].'",
+     "o": [
+      "Had",
+      "could be",
+      "engineers",
+      "tested",
+      "avoided"
+     ],
+     "a": 1,
+     "e": "This is an inverted third conditional ('Had the engineers tested…'), so the result clause needs 'could have been avoided'.",
+     "l": 3
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The [data] collected [from] the survey [suggests] that [most] respondents [prefers] online shopping.'",
+     "o": [
+      "data",
+      "from",
+      "suggests",
+      "most",
+      "prefers"
+     ],
+     "a": 4,
+     "e": "'Most respondents' is plural, so the verb must be 'prefer'. 'The data suggests' is widely accepted (as is 'the data suggest'), so it is not the part that must be changed.",
+     "l": 3
+    },
+    {
+     "q": "Structure: 'Only after the storm had passed ___ to assess the damage.' Which option completes the sentence?",
+     "o": [
+      "were the residents able",
+      "the residents were able",
+      "able were the residents",
+      "the residents able were",
+      "residents were able"
+     ],
+     "a": 0,
+     "e": "'Only after + clause' at the start causes inversion in the main clause: 'were the residents able to assess…'. The clause after 'after' keeps normal order.",
+     "l": 3
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'Each of the [participants] [were] [given] a questionnaire [to complete] [before] the interview.'",
+     "o": [
+      "participants",
+      "given",
+      "were",
+      "to complete",
+      "before"
+     ],
+     "a": 2,
+     "e": "'Each of' + plural noun takes a singular verb: 'Each of the participants was given…'.",
+     "l": 3
+    },
+    {
+     "q": "Structure: 'The more scientists learn about the brain, ___.' Which option completes the sentence?",
+     "o": [
+      "they have more questions",
+      "more questions they have",
+      "the more they have questions than",
+      "the more questions they have",
+      "they have the more questions"
+     ],
+     "a": 3,
+     "e": "The double comparative pattern is 'The more…, the more…': 'the more questions they have'. Both halves must begin with 'the + comparative'.",
+     "l": 3
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? 'The [new] policy [aims] [to reduce] costs, [improving] efficiency, and increase transparency.'",
+     "o": [
+      "new",
+      "aims",
+      "to reduce",
+      "increase",
+      "improving"
+     ],
+     "a": 4,
+     "e": "The list after 'aims to' must be parallel: 'to reduce costs, improve efficiency, and increase transparency'. 'Improving' breaks the pattern.",
+     "l": 3
+    },
+    {
+     "q": "Structure: 'Rarely ___ such a complete fossil skeleton.' Which option completes the sentence?",
+     "o": [
+      "have researchers found",
+      "researchers have found",
+      "researchers found",
+      "have found researchers",
+      "researchers finding"
+     ],
+     "a": 0,
+     "e": "A negative adverb ('Rarely') at the start requires inversion: auxiliary + subject + verb: 'have researchers found'.",
+     "l": 3
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[It was] the [discovery] of [penicillin] that [led] to the development of [many] modern [antibiotic].'",
+     "o": [
+      "It was",
+      "discovery",
+      "penicillin",
+      "led",
+      "antibiotic"
+     ],
+     "a": 4,
+     "e": "After 'many', a countable noun must be plural: 'many modern antibiotics'. The cleft structure 'It was… that…' is correct.",
+     "l": 3
+    },
+    {
+     "q": "Structure: '___ the sun's energy reaches Earth is essential for life.' Which option completes the sentence?",
+     "o": [
+      "That",
+      "What",
+      "It",
+      "Which",
+      "Because"
+     ],
+     "a": 0,
+     "e": "A noun clause can be the subject of a sentence: 'That the sun's energy reaches Earth is essential…'. 'What' would need a missing element inside the clause, and 'It' would require 'It is essential that…'.",
+     "l": 3
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[Unlike] [most] metals, mercury [is] liquid at [room] [temperatures].'",
+     "o": [
+      "Unlike",
+      "temperatures",
+      "most",
+      "is",
+      "room"
+     ],
+     "a": 1,
+     "e": "'At room temperature' is a fixed expression in the singular. The plural 'temperatures' is unnatural here.",
+     "l": 3
+    },
+    {
+     "q": "Structure: 'The committee, along with the director, ___ expected to announce its decision tomorrow.' Which option completes the sentence?",
+     "o": [
+      "are",
+      "were",
+      "is",
+      "have been",
+      "being"
+     ],
+     "a": 2,
+     "e": "The true subject is 'The committee' (singular). Phrases such as 'along with the director' do not change agreement, so 'is'.",
+     "l": 3
+    },
+    {
+     "q": "Written Expression — which bracketed part must be changed? '[Scarcely] had the concert [begun] [when] the power [go] [out].'",
+     "o": [
+      "Scarcely",
+      "go",
+      "begun",
+      "when",
+      "out"
+     ],
+     "a": 1,
+     "e": "'Scarcely had… when…' is correct with inversion and the past perfect in the first clause; the second clause needs the past simple: 'when the power went out'.",
      "l": 3
     }
    ]

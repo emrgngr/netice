@@ -499,6 +499,981 @@
      "a": 2,
      "e": "intensify = yoğunlaştırmak, artırmak; hızlı kentleşme konut talebini artırır.",
      "l": 3
+    },
+    {
+     "q": "Two independent witnesses were able to ---- the victim's account of the assault.",
+     "o": [
+      "fabricate",
+      "discriminate",
+      "accumulate",
+      "corroborate",
+      "evacuate"
+     ],
+     "a": 3,
+     "e": "corroborate = (ifadeyi) doğrulamak, teyit etmek. Bağımsız tanıklar mağdurun anlatımını doğrular; fabricate (uydurmak) anlamı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Poor communication between agencies can ---- the problems caused by a natural disaster.",
+     "o": [
+      "exacerbate",
+      "alleviate",
+      "compensate",
+      "corroborate",
+      "relocate"
+     ],
+     "a": 0,
+     "e": "exacerbate = kötüleştirmek, ağırlaştırmak. Kurumlar arası kötü iletişim sorunları büyütür; alleviate (hafifletmek) zıt anlamlıdır.",
+     "l": 3
+    },
+    {
+     "q": "The court decided to ---- a heavy fine on the company for polluting the river.",
+     "o": [
+      "impose",
+      "exempt",
+      "acquit",
+      "testify",
+      "subside"
+     ],
+     "a": 0,
+     "e": "impose a fine = para cezası vermek/uygulamak. exempt (muaf tutmak) cezayla çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Local officers are responsible for ---- traffic regulations in the city centre.",
+     "o": [
+      "violating",
+      "speculating",
+      "fluctuating",
+      "concealing",
+      "enforcing"
+     ],
+     "a": 4,
+     "e": "enforce regulations = kuralları uygulamak, yürürlüğe koymak. violate (ihlal etmek) görevle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "The state decided not to ---- the teenager because there was not enough evidence against him.",
+     "o": [
+      "compensate",
+      "interrogate",
+      "testify",
+      "evacuate",
+      "prosecute"
+     ],
+     "a": 4,
+     "e": "prosecute = kovuşturmak, dava açmak. Kanıt yetersizliği dava açmamanın gerekçesidir; interrogate (sorgulamak) kanıt yetersizliğiyle mantıksal bağ kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "After a three-week trial, the jury voted to ---- the defendant of all charges.",
+     "o": [
+      "accuse",
+      "acquit",
+      "detain",
+      "deport",
+      "impose"
+     ],
+     "a": 1,
+     "e": "acquit sb of = (suçlamalardan) beraat ettirmek. 'of all charges' kalıbı acquit ile kullanılır; accuse of da 'of' alır ama yargılama sonunda jürinin yaptığı şey beraattir.",
+     "l": 2
+    },
+    {
+     "q": "Police can ---- a suspect for questioning only for a limited period without charge.",
+     "o": [
+      "acquit",
+      "pardon",
+      "exempt",
+      "compensate",
+      "detain"
+     ],
+     "a": 4,
+     "e": "detain = gözaltında tutmak. 'for questioning ... without charge' gözaltını anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Visible patrols are intended to ---- potential offenders from committing crimes.",
+     "o": [
+      "encourage",
+      "attribute",
+      "deter",
+      "comply",
+      "undergo"
+     ],
+     "a": 2,
+     "e": "deter sb from doing = caydırmak. encourage (cesaretlendirmek) amaca terstir; 'from' edatı deter ile uyumludur.",
+     "l": 2
+    },
+    {
+     "q": "Thousands of residents had to ---- their homes when the volcano began to show signs of activity.",
+     "o": [
+      "accommodate",
+      "renovate",
+      "evacuate",
+      "insure",
+      "decorate"
+     ],
+     "a": 2,
+     "e": "evacuate = tahliye etmek, boşaltmak. Yanardağ etkinliği tahliyeyi gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "Emergency food supplies helped to ---- the suffering of people cut off by the floods.",
+     "o": [
+      "aggravate",
+      "alleviate",
+      "speculate",
+      "dominate",
+      "accelerate"
+     ],
+     "a": 1,
+     "e": "alleviate = hafifletmek. aggravate ve accelerate acıyı artırma/hızlandırma anlamına gelir.",
+     "l": 1
+    },
+    {
+     "q": "Planners failed to ---- how quickly the river would rise after the storm.",
+     "o": [
+      "acquit",
+      "dispose",
+      "decentralise",
+      "anticipate",
+      "waive"
+     ],
+     "a": 3,
+     "e": "anticipate = önceden tahmin etmek, öngörmek. Plancılar nehrin ne kadar hızlı yükseleceğini öngöremedi.",
+     "l": 2
+    },
+    {
+     "q": "Investigators ---- the fire to a faulty electrical cable in the basement.",
+     "o": [
+      "attributed",
+      "contributed",
+      "distributed",
+      "constituted",
+      "substituted"
+     ],
+     "a": 0,
+     "e": "attribute A to B = A'nın nedenini B'de görmek. contribute to da 'to' alır ama 'katkıda bulunmak' anlamındadır ve nesne yapısı uymaz.",
+     "l": 3
+    },
+    {
+     "q": "The ministry has promised to ---- the new disaster response plan by the end of the year.",
+     "o": [
+      "implicate",
+      "implement",
+      "imitate",
+      "impair",
+      "impoverish"
+     ],
+     "a": 1,
+     "e": "implement a plan = planı uygulamaya koymak. Biçimce benzer fiiller (implicate, impair) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "The protesters were arrested for ---- the curfew imposed after the riots.",
+     "o": [
+      "enforcing",
+      "obeying",
+      "monitoring",
+      "announcing",
+      "violating"
+     ],
+     "a": 4,
+     "e": "violate a curfew = sokağa çıkma yasağını ihlal etmek. Tutuklama sebebi ihlaldir; obey (uymak) çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Parliament voted to ---- the outdated law that allowed detention without trial.",
+     "o": [
+      "enact",
+      "repeal",
+      "violate",
+      "corroborate",
+      "interrogate"
+     ],
+     "a": 1,
+     "e": "repeal = (yasayı) yürürlükten kaldırmak. enact (yasalaştırmak) 'outdated law' bağlamına uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Customs officers ---- several kilograms of illegal drugs hidden in the lorry.",
+     "o": [
+      "confiscated",
+      "donated",
+      "manufactured",
+      "testified",
+      "deployed"
+     ],
+     "a": 0,
+     "e": "confiscate = el koymak, müsadere etmek. Gümrük memurları yasa dışı maddeye el koyar.",
+     "l": 1
+    },
+    {
+     "q": "The neighbour agreed to ---- in court about what she had seen on the night of the burglary.",
+     "o": [
+      "confiscate",
+      "testify",
+      "prosecute",
+      "pardon",
+      "extradite"
+     ],
+     "a": 1,
+     "e": "testify = tanıklık etmek, ifade vermek. 'in court about what she had seen' tanıklığı anlatır.",
+     "l": 1
+    },
+    {
+     "q": "From the pattern of the attacks, analysts were able to ---- that the same group was responsible.",
+     "o": [
+      "defer",
+      "refer",
+      "infer",
+      "confer",
+      "transfer"
+     ],
+     "a": 2,
+     "e": "infer = sonuç çıkarmak. Saldırıların örüntüsünden aynı grubun sorumlu olduğu sonucu çıkarılır.",
+     "l": 2
+    },
+    {
+     "q": "All new police recruits must ---- six months of intensive training before going on patrol.",
+     "o": [
+      "undergo",
+      "undermine",
+      "underline",
+      "underpin",
+      "underestimate"
+     ],
+     "a": 0,
+     "e": "undergo training = eğitimden geçmek. undermine (zayıflatmak), underpin (temel oluşturmak) anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Small charities may be ---- from paying certain taxes.",
+     "o": [
+      "imposed",
+      "detained",
+      "accused",
+      "convicted",
+      "exempted"
+     ],
+     "a": 4,
+     "e": "exempt from = -den muaf tutmak. 'from paying taxes' muafiyet bildirir.",
+     "l": 3
+    },
+    {
+     "q": "The officer was dismissed after it was found that he had ---- evidence to secure a conviction.",
+     "o": [
+      "fabricated",
+      "corroborated",
+      "safeguarded",
+      "retained",
+      "validated"
+     ],
+     "a": 0,
+     "e": "fabricate evidence = delil uydurmak. Görevden alınma sebebi sahte delildir.",
+     "l": 2
+    },
+    {
+     "q": "The government agreed to ---- families whose homes had been destroyed by the landslide.",
+     "o": [
+      "contaminate",
+      "speculate",
+      "discriminate",
+      "accumulate",
+      "compensate"
+     ],
+     "a": 4,
+     "e": "compensate = tazmin etmek, zararını karşılamak.",
+     "l": 1
+    },
+    {
+     "q": "Careless use of social media by officers can ---- an ongoing investigation.",
+     "o": [
+      "facilitate",
+      "safeguard",
+      "corroborate",
+      "validate",
+      "jeopardise"
+     ],
+     "a": 4,
+     "e": "jeopardise = tehlikeye atmak. facilitate (kolaylaştırmak) ve safeguard (korumak) anlamı tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "The agency uses text messages to ---- warnings quickly to everyone in the affected area.",
+     "o": [
+      "discriminate",
+      "dissipate",
+      "disseminate",
+      "disqualify",
+      "discourage"
+     ],
+     "a": 2,
+     "e": "disseminate = yaymak, dağıtmak (bilgi). Biçimce benzer çeldiriciler anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Sensors placed along the fault line continuously ---- ground movements.",
+     "o": [
+      "neglect",
+      "monitor",
+      "fabricate",
+      "pardon",
+      "exempt"
+     ],
+     "a": 1,
+     "e": "monitor = izlemek, takip etmek.",
+     "l": 1
+    },
+    {
+     "q": "Heavy snow ---- the efforts of rescue teams trying to reach the remote village.",
+     "o": [
+      "facilitated",
+      "accelerated",
+      "rewarded",
+      "hindered",
+      "validated"
+     ],
+     "a": 3,
+     "e": "hinder = engellemek, zorlaştırmak. Yoğun kar kurtarma çabalarını zorlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "A shared radio network would ---- communication between the police, fire service and ambulance teams.",
+     "o": [
+      "facilitate",
+      "obstruct",
+      "conceal",
+      "violate",
+      "discourage"
+     ],
+     "a": 0,
+     "e": "facilitate = kolaylaştırmak. Ortak telsiz ağı iletişimi kolaylaştırır.",
+     "l": 1
+    },
+    {
+     "q": "The financial records of the charity were ---- by auditors after rumours of fraud.",
+     "o": [
+      "neglected",
+      "decentralised",
+      "scrutinised",
+      "pardoned",
+      "exempted"
+     ],
+     "a": 2,
+     "e": "scrutinise = titizlikle incelemek. Dolandırıcılık söylentisi incelemeyi gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "The man is ---- to have stolen the documents, but this has not yet been proven.",
+     "o": [
+      "convicted",
+      "acquitted",
+      "alleged",
+      "confirmed",
+      "sentenced"
+     ],
+     "a": 2,
+     "e": "be alleged to = ...dığı iddia edilmek. 'has not yet been proven' kesinlik bildiren convicted/confirmed ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "The army was ---- to help with search and rescue efforts after the earthquake.",
+     "o": [
+      "dismissed",
+      "detained",
+      "acquitted",
+      "deployed",
+      "exempted"
+     ],
+     "a": 3,
+     "e": "deploy = (birlik, ekip) görevlendirmek, konuşlandırmak.",
+     "l": 1
+    },
+    {
+     "q": "Residents were told to stay indoors until the floodwaters ----.",
+     "o": [
+      "erupted",
+      "accumulated",
+      "subsided",
+      "triggered",
+      "flourished"
+     ],
+     "a": 2,
+     "e": "subside = (su, rüzgâr) çekilmek, azalmak.",
+     "l": 2
+    },
+    {
+     "q": "Even a small tremor can ---- an avalanche on an unstable slope.",
+     "o": [
+      "prevent",
+      "subside",
+      "comply",
+      "absorb",
+      "trigger"
+     ],
+     "a": 4,
+     "e": "trigger = tetiklemek. Küçük bir sarsıntı çığı tetikleyebilir.",
+     "l": 1
+    },
+    {
+     "q": "A central command centre was set up to ---- the work of more than twenty volunteer groups.",
+     "o": [
+      "contaminate",
+      "coordinate",
+      "speculate",
+      "contradict",
+      "disperse"
+     ],
+     "a": 1,
+     "e": "coordinate = eşgüdümlemek, koordine etmek.",
+     "l": 2
+    },
+    {
+     "q": "Families living on the eroding cliffs will be ---- to safer areas further inland.",
+     "o": [
+      "detained",
+      "accumulated",
+      "abolished",
+      "relocated",
+      "convicted"
+     ],
+     "a": 3,
+     "e": "relocate = başka yere taşımak, yerleştirmek.",
+     "l": 1
+    },
+    {
+     "q": "In many legal systems, threatening a witness ---- a serious criminal offence.",
+     "o": [
+      "consumes",
+      "constitutes",
+      "consults",
+      "confiscates",
+      "contaminates"
+     ],
+     "a": 1,
+     "e": "constitute = oluşturmak, ...-dir/teşkil etmek. Tanığı tehdit etmek ağır bir suç teşkil eder.",
+     "l": 3
+    },
+    {
+     "q": "The new cybersecurity strategy ---- everything from school education to the protection of power plants.",
+     "o": [
+      "excludes",
+      "discriminates",
+      "exempts",
+      "encompasses",
+      "evacuates"
+     ],
+     "a": 3,
+     "e": "encompass = kapsamak. 'everything from ... to ...' geniş kapsamı gösterir; exclude (dışarıda bırakmak) çelişir.",
+     "l": 2
+    },
+    {
+     "q": "The defence presented new evidence to ---- the claim that their client had been at the scene.",
+     "o": [
+      "confirm",
+      "allege",
+      "fabricate",
+      "refute",
+      "repeat"
+     ],
+     "a": 3,
+     "e": "refute = çürütmek. Savunma müvekkilin olay yerinde olduğu iddiasını çürütmek ister; confirm (doğrulamak) aleyhe olur.",
+     "l": 2
+    },
+    {
+     "q": "It is too early to ---- about the cause of the plane crash before the black box has been examined.",
+     "o": [
+      "stipulate",
+      "speculate",
+      "stimulate",
+      "simulate",
+      "stagnate"
+     ],
+     "a": 1,
+     "e": "speculate about = (kanıtsız) tahmin yürütmek. Kara kutu incelenmeden tahmin yürütmek için erkendir.",
+     "l": 2
+    },
+    {
+     "q": "This year's rainfall has already ---- the total for the whole of last year.",
+     "o": [
+      "subsided",
+      "surpassed",
+      "diminished",
+      "neglected",
+      "restricted"
+     ],
+     "a": 1,
+     "e": "surpass = aşmak, geçmek.",
+     "l": 3
+    },
+    {
+     "q": "Public trust in the institution ---- sharply after the corruption scandal.",
+     "o": [
+      "flourished",
+      "accumulated",
+      "diminished",
+      "surpassed",
+      "multiplied"
+     ],
+     "a": 2,
+     "e": "diminish = azalmak. Yolsuzluk skandalı güveni azaltır.",
+     "l": 1
+    },
+    {
+     "q": "Over the years, the gang ---- a large fortune through extortion.",
+     "o": [
+      "dissipated",
+      "disintegrated",
+      "compensated",
+      "accumulated",
+      "relocated"
+     ],
+     "a": 3,
+     "e": "accumulate = biriktirmek. Haraçla servet biriktirmek; dissipate (har vurup harman savurmak) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "The inquiry concluded that the landlord had ---- to repair the faulty gas heater, despite repeated complaints from tenants.",
+     "o": [
+      "managed",
+      "deserved",
+      "hurried",
+      "learned",
+      "neglected"
+     ],
+     "a": 4,
+     "e": "neglect to do = ihmal etmek, yapmamak. Soruşturma sonucu olarak ihmal mantıklıdır.",
+     "l": 2
+    },
+    {
+     "q": "Employers must not ---- against job applicants on the basis of religion or ethnicity.",
+     "o": [
+      "disseminate",
+      "deliberate",
+      "dominate",
+      "discriminate",
+      "differ"
+     ],
+     "a": 3,
+     "e": "discriminate against = ayrımcılık yapmak. 'against' edatı bu fiille kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "The revised building code ---- lessons learned from the last major earthquake.",
+     "o": [
+      "disregards",
+      "conceals",
+      "incorporates",
+      "contaminates",
+      "violates"
+     ],
+     "a": 2,
+     "e": "incorporate = dâhil etmek, bünyesine katmak. Yeni yönetmelik deprem derslerini içeriyor.",
+     "l": 2
+    },
+    {
+     "q": "Telecom companies are required to ---- call records for a certain period in case they are needed by investigators.",
+     "o": [
+      "erase",
+      "retain",
+      "fabricate",
+      "violate",
+      "disperse"
+     ],
+     "a": 1,
+     "e": "retain = saklamak, elde tutmak. 'in case they are needed' kayıtların saklanmasını gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "The court decided to ---- the suspect's movements by requiring him to wear an electronic tag.",
+     "o": [
+      "broaden",
+      "liberate",
+      "celebrate",
+      "exempt",
+      "restrict"
+     ],
+     "a": 4,
+     "e": "restrict = kısıtlamak. Elektronik kelepçe hareketi kısıtlar.",
+     "l": 1
+    },
+    {
+     "q": "Prison education programmes aim to ---- offenders and prepare them for life after release.",
+     "o": [
+      "incriminate",
+      "rehabilitate",
+      "intimidate",
+      "deport",
+      "exploit"
+     ],
+     "a": 1,
+     "e": "rehabilitate = ıslah etmek, topluma kazandırmak.",
+     "l": 3
+    },
+    {
+     "q": "The suspect was ---- for six hours but refused to answer any questions.",
+     "o": [
+      "acquitted",
+      "interrogated",
+      "exempted",
+      "compensated",
+      "pardoned"
+     ],
+     "a": 1,
+     "e": "interrogate = sorguya çekmek. 'refused to answer any questions' sorguyu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "The smugglers tried to ---- the weapons inside a shipment of farm machinery.",
+     "o": [
+      "reveal",
+      "declare",
+      "inspect",
+      "conceal",
+      "repair"
+     ],
+     "a": 3,
+     "e": "conceal = gizlemek, saklamak. Kaçakçılar silahları gizlemeye çalışır.",
+     "l": 1
+    },
+    {
+     "q": "The gang was found to have ---- banknotes worth millions using high-quality printers.",
+     "o": [
+      "confiscated",
+      "compensated",
+      "contemplated",
+      "consolidated",
+      "counterfeited"
+     ],
+     "a": 4,
+     "e": "counterfeit = (para, belge) sahtesini yapmak.",
+     "l": 3
+    },
+    {
+     "q": "The two countries signed an agreement allowing them to ---- suspects wanted for serious crimes.",
+     "o": [
+      "exonerate",
+      "extract",
+      "extradite",
+      "expand",
+      "exhaust"
+     ],
+     "a": 2,
+     "e": "extradite = (suçluyu) iade etmek. Ülkeler arası anlaşma suçlu iadesine izin verir.",
+     "l": 3
+    },
+    {
+     "q": "New regulations are designed to ---- the personal data of citizens from misuse.",
+     "o": [
+      "expose",
+      "exploit",
+      "manufacture",
+      "safeguard",
+      "abandon"
+     ],
+     "a": 3,
+     "e": "safeguard from = (zarardan) korumak.",
+     "l": 1
+    },
+    {
+     "q": "Other laboratories were unable to ---- the results of the controversial study.",
+     "o": [
+      "refute",
+      "allege",
+      "postpone",
+      "replicate",
+      "impose"
+     ],
+     "a": 3,
+     "e": "replicate = (deney sonucunu) tekrarlamak, yeniden elde etmek. Tartışmalı çalışmanın sonuçları tekrarlanamamış.",
+     "l": 2
+    },
+    {
+     "q": "Before the software can be used in court, its accuracy must be ---- by independent experts.",
+     "o": [
+      "fabricated",
+      "neglected",
+      "validated",
+      "concealed",
+      "violated"
+     ],
+     "a": 2,
+     "e": "validate = doğrulamak, geçerliliğini onaylamak.",
+     "l": 2
+    },
+    {
+     "q": "New forms of cybercrime continue to ---- as technology develops.",
+     "o": [
+      "subside",
+      "comply",
+      "refute",
+      "retain",
+      "emerge"
+     ],
+     "a": 4,
+     "e": "emerge = ortaya çıkmak. Teknoloji geliştikçe yeni suç türleri ortaya çıkar.",
+     "l": 1
+    },
+    {
+     "q": "The river level tends to ---- considerably between the dry and rainy seasons.",
+     "o": [
+      "stabilise",
+      "constitute",
+      "fluctuate",
+      "comply",
+      "evaporate"
+     ],
+     "a": 2,
+     "e": "fluctuate = dalgalanmak, inip çıkmak. 'between the dry and rainy seasons' değişkenliği gösterir; stabilise anlamı tersine çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Several old buildings ---- during the earthquake, trapping dozens of people.",
+     "o": [
+      "collapsed",
+      "flourished",
+      "multiplied",
+      "restored",
+      "persisted"
+     ],
+     "a": 0,
+     "e": "collapse = çökmek. 'trapping dozens of people' çökmenin sonucudur.",
+     "l": 1
+    },
+    {
+     "q": "The strike by air traffic controllers ---- flights across the country for two days.",
+     "o": [
+      "disrupted",
+      "facilitated",
+      "accelerated",
+      "validated",
+      "compensated"
+     ],
+     "a": 0,
+     "e": "disrupt = aksatmak, sekteye uğratmak.",
+     "l": 1
+    },
+    {
+     "q": "The suspect agreed to ---- his right to a lawyer, which later caused problems at trial.",
+     "o": [
+      "wave",
+      "exercise",
+      "waive",
+      "enforce",
+      "claim"
+     ],
+     "a": 2,
+     "e": "waive a right = bir haktan feragat etmek. Sonradan sorun çıkması, hakkın kullanılmadığını gösterir; exercise (kullanmak) ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Regional authorities ---- the use of fireworks during the dry summer months to reduce the risk of wildfires.",
+     "o": [
+      "encouraged",
+      "celebrated",
+      "banned",
+      "promoted",
+      "subsidised"
+     ],
+     "a": 2,
+     "e": "ban = yasaklamak. Orman yangını riskini azaltma amacı yasağı gerektirir.",
+     "l": 1
+    },
+    {
+     "q": "The government introduced strict measures to ---- the illegal trade in wild animals.",
+     "o": [
+      "curb",
+      "boost",
+      "promote",
+      "spread",
+      "legalise"
+     ],
+     "a": 0,
+     "e": "curb = dizginlemek, frenlemek. Yasa dışı ticareti sınırlamak amaçlanır.",
+     "l": 2
+    },
+    {
+     "q": "Violence ---- outside the stadium after the final whistle.",
+     "o": [
+      "erupted",
+      "abolished",
+      "dissolved",
+      "comprised",
+      "complied"
+     ],
+     "a": 0,
+     "e": "erupt = patlak vermek. Maç sonrası şiddetin patlak vermesi.",
+     "l": 3
+    },
+    {
+     "q": "Floodwater can ---- drinking water supplies with sewage and chemicals.",
+     "o": [
+      "purify",
+      "compensate",
+      "constitute",
+      "contaminate",
+      "differentiate"
+     ],
+     "a": 3,
+     "e": "contaminate = kirletmek, bulaştırmak. 'with sewage and chemicals' kirlenmeyi gösterir; purify zıt anlamlıdır.",
+     "l": 1
+    },
+    {
+     "q": "Anyone found to have ---- with the voting machines will face criminal charges.",
+     "o": [
+      "tampered",
+      "complied",
+      "sided",
+      "parted",
+      "agreed"
+     ],
+     "a": 0,
+     "e": "tamper with = kurcalamak, üzerinde oynamak (yasa dışı müdahale). Cezai suçlama ile uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "In criminal law, a defendant is ---- innocent until proven guilty.",
+     "o": [
+      "convicted",
+      "suspected",
+      "accused",
+      "presumed",
+      "sentenced"
+     ],
+     "a": 3,
+     "e": "presume innocent = masum saymak (masumiyet karinesi).",
+     "l": 2
+    },
+    {
+     "q": "Joining the special response unit ---- long hours and a high level of physical risk.",
+     "o": [
+      "excludes",
+      "entails",
+      "prevents",
+      "denies",
+      "avoids"
+     ],
+     "a": 1,
+     "e": "entail = gerektirmek, beraberinde getirmek.",
+     "l": 3
+    },
+    {
+     "q": "The mediator tried to ---- the two families, who had been in conflict for years.",
+     "o": [
+      "provoke",
+      "reconcile",
+      "segregate",
+      "convict",
+      "interrogate"
+     ],
+     "a": 1,
+     "e": "reconcile = barıştırmak, uzlaştırmak. Arabulucunun amacı uzlaştırmaktır.",
+     "l": 2
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„Officials believe that the benefits of the new surveillance system OUTWEIGH the risks to privacy.“",
+     "o": [
+      "ignore",
+      "reduce",
+      "reflect",
+      "cause",
+      "exceed"
+     ],
+     "a": 4,
+     "e": "outweigh = ağır basmak, daha önemli/büyük olmak; en yakın anlam exceed (aşmak).",
+     "l": 3
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„Strong winds HAMPERED the firefighters' efforts to contain the blaze.“",
+     "o": [
+      "supported",
+      "doubled",
+      "obstructed",
+      "recorded",
+      "praised"
+     ],
+     "a": 2,
+     "e": "hamper = engellemek, zorlaştırmak; en yakın anlam obstruct.",
+     "l": 3
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„The commission will UNDERTAKE a full review of emergency procedures next year.“",
+     "o": [
+      "put off",
+      "turn down",
+      "give up",
+      "carry out",
+      "look forward to"
+     ],
+     "a": 3,
+     "e": "undertake = üstlenmek, gerçekleştirmek; en yakın anlam carry out. put off (ertelemek) ve turn down (reddetmek) anlamı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„Investigators are still trying to ASCERTAIN the exact time of the explosion.“",
+     "o": [
+      "conceal",
+      "postpone",
+      "exaggerate",
+      "ignore",
+      "establish"
+     ],
+     "a": 4,
+     "e": "ascertain = kesin olarak tespit etmek; en yakın anlam establish (belirlemek, saptamak).",
+     "l": 3
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„Two days after the hearing, the witness RECANTED her original statement.“",
+     "o": [
+      "withdrew",
+      "confirmed",
+      "repeated",
+      "signed",
+      "translated"
+     ],
+     "a": 0,
+     "e": "recant = (ifadesini) geri almak; en yakın anlam withdraw. confirm (doğrulamak) zıt anlamlıdır.",
+     "l": 3
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„The minister pledged to ERADICATE corruption within the customs service.“",
+     "o": [
+      "eliminate",
+      "tolerate",
+      "investigate",
+      "encourage",
+      "document"
+     ],
+     "a": 0,
+     "e": "eradicate = kökünü kazımak; en yakın anlam eliminate. investigate (soruşturmak) yok etmek anlamına gelmez.",
+     "l": 2
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„The agency was criticised for failing to DISCLOSE the true number of casualties.“",
+     "o": [
+      "reduce",
+      "estimate",
+      "record",
+      "exaggerate",
+      "reveal"
+     ],
+     "a": 4,
+     "e": "disclose = açıklamak, ifşa etmek; en yakın anlam reveal. estimate (tahmin etmek) açıklama anlamı taşımaz.",
+     "l": 2
+    },
+    {
+     "q": "In the sentence below, the word in capitals is closest in meaning to ----.\n„The storm is expected to ABATE by tomorrow afternoon.“",
+     "o": [
+      "weaken",
+      "intensify",
+      "arrive",
+      "spread",
+      "return"
+     ],
+     "a": 0,
+     "e": "abate = (fırtına) dinmek, hafiflemek; en yakın anlam weaken. intensify zıt anlamlıdır.",
+     "l": 3
     }
    ]
   },
@@ -993,6 +1968,981 @@
      ],
      "a": 4,
      "e": "'and confidently' ile paralel zarf gerekir: accurately."
+    },
+    {
+     "q": "The ---- of the new alarm system was tested during a series of unannounced drills.",
+     "o": [
+      "reliable",
+      "reliably",
+      "rely",
+      "relying",
+      "reliability"
+     ],
+     "a": 4,
+     "e": "Artikel (the) ile 'of' arasında isim gerekir: reliability (güvenilirlik).",
+     "l": 1
+    },
+    {
+     "q": "The suspect's story was ---- inconsistent with the evidence found at the scene.",
+     "o": [
+      "entire",
+      "entirety",
+      "entirely",
+      "entireness",
+      "entires"
+     ],
+     "a": 2,
+     "e": "Sıfatı (inconsistent) zarf niteler: entirely (tamamen).",
+     "l": 1
+    },
+    {
+     "q": "Rescue teams worked ---- through the night to free the people trapped under the rubble.",
+     "o": [
+      "tireless",
+      "tirelessness",
+      "tirelessly",
+      "tired",
+      "tiring"
+     ],
+     "a": 2,
+     "e": "Fiili (worked) zarf niteler: tirelessly (yorulmadan).",
+     "l": 1
+    },
+    {
+     "q": "The court found the defendant's explanation highly ----.",
+     "o": [
+      "implausibly",
+      "implausibility",
+      "implausible",
+      "plausibility",
+      "plausibly"
+     ],
+     "a": 2,
+     "e": "highly (zarf) bir sıfatı niteler ve 'find + nesne + sıfat' yapısı sıfat ister: implausible (inandırıcı olmayan).",
+     "l": 2
+    },
+    {
+     "q": "Experts warned that the dam was in ---- of collapsing after the heavy rains.",
+     "o": [
+      "dangerous",
+      "dangerously",
+      "endanger",
+      "danger",
+      "endangered"
+     ],
+     "a": 3,
+     "e": "'in danger of' kalıbı: edattan sonra isim gerekir.",
+     "l": 1
+    },
+    {
+     "q": "The report criticised the ---- response of the authorities to the warnings of flooding.",
+     "o": [
+      "inadequately",
+      "inadequacy",
+      "inadequate",
+      "adequacy",
+      "adequately"
+     ],
+     "a": 2,
+     "e": "Artikel ile isim (response) arasında sıfat gerekir; anlamca 'yetersiz' tepki eleştirilir: inadequate.",
+     "l": 2
+    },
+    {
+     "q": "The new procedures have ---- reduced the time it takes for ambulances to reach patients.",
+     "o": [
+      "dramatically",
+      "dramatic",
+      "drama",
+      "dramatise",
+      "dramatisation"
+     ],
+     "a": 0,
+     "e": "have ile V3 (reduced) arasında fiili niteleyen zarf gelir: dramatically.",
+     "l": 1
+    },
+    {
+     "q": "Many victims of cybercrime feel a sense of ---- after their personal data is stolen.",
+     "o": [
+      "helpless",
+      "helplessly",
+      "helplessness",
+      "helpful",
+      "unhelpfulness"
+     ],
+     "a": 2,
+     "e": "'a sense of' kalıbından sonra isim gelir: helplessness (çaresizlik).",
+     "l": 2
+    },
+    {
+     "q": "The judge emphasised that the ---- of a fair trial must never be compromised.",
+     "o": [
+      "principally",
+      "principal",
+      "principled",
+      "principals",
+      "principles"
+     ],
+     "a": 4,
+     "e": "the ... of yapısında isim gerekir ve anlamca 'ilkeler' uygundur: principles. principals (müdürler) anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Some of the evidence was ---- obtained and could not be used in court.",
+     "o": [
+      "illegal",
+      "illegality",
+      "illegally",
+      "legalise",
+      "legality"
+     ],
+     "a": 2,
+     "e": "was ile V3 (obtained) arasında zarf gerekir: illegally.",
+     "l": 1
+    },
+    {
+     "q": "The ---- of the earthquake took everyone by surprise.",
+     "o": [
+      "severe",
+      "severely",
+      "severest",
+      "severity",
+      "severer"
+     ],
+     "a": 3,
+     "e": "the ... of arasında isim: severity (şiddet).",
+     "l": 1
+    },
+    {
+     "q": "Drivers who use their phones while driving are behaving ----.",
+     "o": [
+      "irresponsibly",
+      "irresponsible",
+      "irresponsibility",
+      "responsibility",
+      "responsible"
+     ],
+     "a": 0,
+     "e": "Fiil (behave) zarf ile nitelenir: irresponsibly.",
+     "l": 3
+    },
+    {
+     "q": "The ---- of the witness was questioned after it emerged that she had a grudge against the defendant.",
+     "o": [
+      "credible",
+      "credibly",
+      "incredible",
+      "incredibly",
+      "credibility"
+     ],
+     "a": 4,
+     "e": "the ... of arasında isim: credibility (güvenilirlik, inandırıcılık).",
+     "l": 2
+    },
+    {
+     "q": "Floodwater can be ---- contaminated even when it looks clean.",
+     "o": [
+      "heavily",
+      "heavy",
+      "heaviness",
+      "heavier",
+      "heaviest"
+     ],
+     "a": 0,
+     "e": "be ile V3 (contaminated) arasında zarf: heavily (yoğun biçimde).",
+     "l": 1
+    },
+    {
+     "q": "The government has been criticised for its ---- to act on early warnings.",
+     "o": [
+      "reluctant",
+      "reluctance",
+      "reluctantly",
+      "reluctances",
+      "reluctancy"
+     ],
+     "a": 1,
+     "e": "İyelik sıfatından (its) sonra isim gelir: reluctance. 'reluctancy' standart değildir.",
+     "l": 3
+    },
+    {
+     "q": "The investigation revealed a ---- pattern of fraud stretching back several years.",
+     "o": [
+      "systematically",
+      "systematic",
+      "systematise",
+      "system",
+      "systematisation"
+     ],
+     "a": 1,
+     "e": "a ile isim (pattern) arasında sıfat: systematic.",
+     "l": 2
+    },
+    {
+     "q": "The building's ---- to earthquakes had never been properly assessed.",
+     "o": [
+      "vulnerability",
+      "vulnerable",
+      "vulnerably",
+      "invulnerable",
+      "invulnerably"
+     ],
+     "a": 0,
+     "e": "İyelik (the building's) ardından isim gelir: vulnerability (kırılganlık, savunmasızlık).",
+     "l": 2
+    },
+    {
+     "q": "The prosecutor argued that the attack had been carefully planned and was therefore ----.",
+     "o": [
+      "premeditation",
+      "premeditatedly",
+      "meditation",
+      "premeditated",
+      "meditative"
+     ],
+     "a": 3,
+     "e": "was'tan sonra yüklem sıfatı gerekir: premeditated (önceden tasarlanmış).",
+     "l": 3
+    },
+    {
+     "q": "Residents were ---- unaware of the risk posed by the chemical plant nearby.",
+     "o": [
+      "large",
+      "larger",
+      "largest",
+      "largeness",
+      "largely"
+     ],
+     "a": 4,
+     "e": "Sıfatı (unaware) zarf niteler: largely (büyük ölçüde).",
+     "l": 1
+    },
+    {
+     "q": "Police officers must act with complete ---- when dealing with members of different communities.",
+     "o": [
+      "impartiality",
+      "impartial",
+      "impartially",
+      "partial",
+      "partially"
+     ],
+     "a": 0,
+     "e": "'with complete' ardından isim gelir: impartiality (tarafsızlık).",
+     "l": 2
+    },
+    {
+     "q": "The rescue operation was ---- complicated by the collapse of a nearby bridge.",
+     "o": [
+      "far",
+      "farther",
+      "further",
+      "furthest",
+      "farthest"
+     ],
+     "a": 2,
+     "e": "further burada 'daha da' anlamlı zarftır: further complicated. farther yalnız fiziksel mesafe bildirir.",
+     "l": 3
+    },
+    {
+     "q": "The new software can detect fraudulent transactions with remarkable ----.",
+     "o": [
+      "accurate",
+      "accurately",
+      "inaccurate",
+      "accuracy",
+      "inaccurately"
+     ],
+     "a": 3,
+     "e": "with + sıfat (remarkable) + isim: accuracy.",
+     "l": 2
+    },
+    {
+     "q": "The storm caused ---- damage to the coastal road, which remained closed for months.",
+     "o": [
+      "extensive",
+      "extensively",
+      "extension",
+      "extend",
+      "extent"
+     ],
+     "a": 0,
+     "e": "Sayılamayan isim (damage) önünde sıfat: extensive (kapsamlı, geniş çaplı). extent isimdir.",
+     "l": 3
+    },
+    {
+     "q": "Witnesses described the attacker as a tall man of ---- build.",
+     "o": [
+      "mediate",
+      "median",
+      "medium",
+      "mediator",
+      "mediation"
+     ],
+     "a": 2,
+     "e": "'of medium build' = orta yapılı kalıbı. median istatistik terimidir.",
+     "l": 3
+    },
+    {
+     "q": "The ---- of new recruits are under twenty-five years old.",
+     "o": [
+      "major",
+      "majorly",
+      "majors",
+      "majoring",
+      "majority"
+     ],
+     "a": 4,
+     "e": "The majority of = çoğunluğu; 'of' önünde isim gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Cybercriminals often target people who are not ---- familiar with online security.",
+     "o": [
+      "sufficiently",
+      "sufficient",
+      "sufficiency",
+      "suffice",
+      "insufficiency"
+     ],
+     "a": 0,
+     "e": "Sıfatı (familiar) zarf niteler: sufficiently (yeterince).",
+     "l": 2
+    },
+    {
+     "q": "The minister described the attack as ---- and promised a swift response.",
+     "o": [
+      "unjustifiably",
+      "unjustifiability",
+      "unjustifiable",
+      "justify",
+      "justifiably"
+     ],
+     "a": 2,
+     "e": "describe sth as + sıfat: unjustifiable (haklı gösterilemez).",
+     "l": 3
+    },
+    {
+     "q": "Survivors of the disaster showed remarkable ---- in rebuilding their community.",
+     "o": [
+      "resilient",
+      "resiliently",
+      "resilience",
+      "resile",
+      "resiled"
+     ],
+     "a": 2,
+     "e": "sıfat (remarkable) + isim: resilience (dayanıklılık, toparlanma gücü).",
+     "l": 2
+    },
+    {
+     "q": "The new law will be ---- enforced from the first of next month.",
+     "o": [
+      "strict",
+      "strictness",
+      "strictly",
+      "stricter",
+      "strictest"
+     ],
+     "a": 2,
+     "e": "be ile V3 arasında zarf: strictly (sıkı biçimde).",
+     "l": 1
+    },
+    {
+     "q": "The defendant showed no sign of ---- for what he had done.",
+     "o": [
+      "remorseful",
+      "remorsefully",
+      "remorseless",
+      "remorselessly",
+      "remorse"
+     ],
+     "a": 4,
+     "e": "'sign of' ardından isim gelir: remorse (pişmanlık).",
+     "l": 3
+    },
+    {
+     "q": "The evidence against the suspect was ----; there could be no reasonable doubt about his guilt.",
+     "o": [
+      "ambiguous",
+      "conclusive",
+      "circumstantial",
+      "negligible",
+      "tentative"
+     ],
+     "a": 1,
+     "e": "'no reasonable doubt' kesin kanıtı gösterir: conclusive. circumstantial (dolaylı) kanıt şüpheyi tamamen gidermez.",
+     "l": 2
+    },
+    {
+     "q": "Because the danger was ----, the authorities ordered an immediate evacuation.",
+     "o": [
+      "remote",
+      "obsolete",
+      "imminent",
+      "trivial",
+      "hypothetical"
+     ],
+     "a": 2,
+     "e": "Derhal tahliye emri tehlikenin yakın olduğunu gösterir: imminent.",
+     "l": 2
+    },
+    {
+     "q": "Tap water in the affected district is still ---- and must be boiled before drinking.",
+     "o": [
+      "purified",
+      "contaminated",
+      "uncontaminated",
+      "sterile",
+      "abundant"
+     ],
+     "a": 1,
+     "e": "Kaynatma gereği suyun kirli olduğunu gösterir: contaminated.",
+     "l": 2
+    },
+    {
+     "q": "The officer was praised for his ---- handling of a tense situation that could easily have turned violent.",
+     "o": [
+      "reckless",
+      "clumsy",
+      "careless",
+      "tactful",
+      "hostile"
+     ],
+     "a": 3,
+     "e": "Övgü ve gerginliği yatıştırma tactful (incelikli, ölçülü) bir tutumu gösterir. Diğerleri olumsuz anlamlıdır.",
+     "l": 2
+    },
+    {
+     "q": "Without ---- funding, the early-warning system cannot be maintained properly.",
+     "o": [
+      "excessive",
+      "adequate",
+      "redundant",
+      "irrelevant",
+      "temporary"
+     ],
+     "a": 1,
+     "e": "Sistemin düzgün sürdürülmesi için yeterli fon gerekir: adequate.",
+     "l": 1
+    },
+    {
+     "q": "The accused claimed that his confession had been made under pressure and was therefore not ----.",
+     "o": [
+      "compulsory",
+      "deliberate",
+      "accidental",
+      "anonymous",
+      "voluntary"
+     ],
+     "a": 4,
+     "e": "Baskı altında verilen itiraf gönüllü değildir: voluntary. compulsory (zorunlu) anlamı tersine çevirir; deliberate (kasıtlı) farklı bir kavramdır.",
+     "l": 3
+    },
+    {
+     "q": "The road was ---- blocked by fallen trees, so the convoy had to turn back.",
+     "o": [
+      "partially",
+      "completely",
+      "barely",
+      "politely",
+      "insufficiently"
+     ],
+     "a": 1,
+     "e": "Konvoyun geri dönmesi yolun tamamen kapalı olduğunu gösterir: completely. partially geçişe izin verebilirdi.",
+     "l": 1
+    },
+    {
+     "q": "The number of reported burglaries has fallen ---- since the neighbourhood watch scheme began.",
+     "o": [
+      "abruptly",
+      "rarely",
+      "accidentally",
+      "steadily",
+      "vaguely"
+     ],
+     "a": 3,
+     "e": "Program başladığından beri süregelen düşüş: steadily (istikrarlı biçimde). abruptly (aniden) 'since ... began' ile süregelen bir eğilimi anlatmaz.",
+     "l": 2
+    },
+    {
+     "q": "The judge's decision was described as ---- because it went against decades of legal tradition.",
+     "o": [
+      "routine",
+      "unprecedented",
+      "predictable",
+      "temporary",
+      "anonymous"
+     ],
+     "a": 1,
+     "e": "Onlarca yıllık geleneğe aykırı karar emsalsizdir: unprecedented. routine ve predictable alışılmış olanı anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Information about the location of the safe house is strictly ---- and must not be shared.",
+     "o": [
+      "public",
+      "optional",
+      "trivial",
+      "confidential",
+      "publicly available"
+     ],
+     "a": 3,
+     "e": "Paylaşılmaması gereken bilgi gizlidir: confidential.",
+     "l": 1
+    },
+    {
+     "q": "Wildfires are ---- in this region during the long, dry summers.",
+     "o": [
+      "scarce",
+      "unheard of",
+      "extinct",
+      "impossible",
+      "prevalent"
+     ],
+     "a": 4,
+     "e": "Uzun kurak yazlarda yaygın: prevalent. scarce (kıt) çelişir.",
+     "l": 2
+    },
+    {
+     "q": "The fire spread so ---- that the residents had only minutes to escape.",
+     "o": [
+      "gradually",
+      "quietly",
+      "gently",
+      "rapidly",
+      "briefly"
+     ],
+     "a": 3,
+     "e": "Birkaç dakikada kaçmak zorunda kalmak hızlı yayılmayı gösterir: rapidly.",
+     "l": 1
+    },
+    {
+     "q": "The new regulations are ---- in theory, but in practice they are very difficult to enforce.",
+     "o": [
+      "flawed",
+      "sound",
+      "illegal",
+      "useless",
+      "obscure"
+     ],
+     "a": 1,
+     "e": "'in theory ... but in practice difficult' zıtlığı teoride sağlam bir düzenleme ister: sound. flawed zıtlığı ortadan kaldırır.",
+     "l": 3
+    },
+    {
+     "q": "The suspect remained ---- throughout the interview and refused to answer a single question.",
+     "o": [
+      "talkative",
+      "silent",
+      "cooperative",
+      "honest",
+      "relieved"
+     ],
+     "a": 1,
+     "e": "Hiçbir soruya cevap vermeyen şüpheli sessizdir: silent.",
+     "l": 1
+    },
+    {
+     "q": "Earthquakes are ---- unpredictable, which makes early preparation all the more important.",
+     "o": [
+      "reliably",
+      "seldom",
+      "hardly",
+      "politely",
+      "notoriously"
+     ],
+     "a": 4,
+     "e": "notoriously unpredictable = öngörülemezliğiyle bilinen. reliably (güvenilir biçimde) anlamı tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "The amount of money stolen was ----, but the case attracted enormous media attention.",
+     "o": [
+      "negligible",
+      "substantial",
+      "illegal",
+      "legitimate",
+      "excessive"
+     ],
+     "a": 0,
+     "e": "'but ... enormous attention' zıtlığı küçük bir miktar ister: negligible (önemsiz denecek kadar az).",
+     "l": 3
+    },
+    {
+     "q": "The rescue team faced ---- conditions, with freezing temperatures and strong winds.",
+     "o": [
+      "favourable",
+      "hostile",
+      "idle",
+      "festive",
+      "mild"
+     ],
+     "a": 1,
+     "e": "Dondurucu soğuk ve kuvvetli rüzgâr elverişsiz/zorlu koşullardır: hostile.",
+     "l": 2
+    },
+    {
+     "q": "The authorities were accused of being ---- slow to respond to the outbreak of violence.",
+     "o": [
+      "admirably",
+      "reasonably",
+      "politely",
+      "unacceptably",
+      "appropriately"
+     ],
+     "a": 3,
+     "e": "Suçlama bağlamı olumsuz bir zarf ister: unacceptably slow.",
+     "l": 2
+    },
+    {
+     "q": "The detective noticed a ---- difference between the two signatures that others had missed.",
+     "o": [
+      "blatant",
+      "obvious",
+      "huge",
+      "subtle",
+      "visible"
+     ],
+     "a": 3,
+     "e": "Başkalarının gözden kaçırdığı fark ince/belli belirsizdir: subtle. obvious ve blatant gözden kaçmaz.",
+     "l": 3
+    },
+    {
+     "q": "Volunteers play an ---- role in disaster relief, particularly in the first hours after an earthquake.",
+     "o": [
+      "inconsequential",
+      "invisible",
+      "irrelevant",
+      "imaginary",
+      "indispensable"
+     ],
+     "a": 4,
+     "e": "Özellikle ilk saatlerdeki önem vazgeçilmez bir rolü gösterir: indispensable.",
+     "l": 1
+    },
+    {
+     "q": "The law is ---- on this point, so different courts have interpreted it in different ways.",
+     "o": [
+      "explicit",
+      "ambiguous",
+      "unequivocal",
+      "strict",
+      "modern"
+     ],
+     "a": 1,
+     "e": "Farklı mahkemelerin farklı yorumlaması yasanın muğlak olduğunu gösterir: ambiguous. explicit ve unequivocal (açık, kesin) çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Measures that are ---- in one city may not work in another with different social conditions.",
+     "o": [
+      "effective",
+      "harmful",
+      "illegal",
+      "unaffordable",
+      "unpopular"
+     ],
+     "a": 0,
+     "e": "'may not work in another' karşıtlığı bir yerde etkili olmayı gerektirir: effective.",
+     "l": 1
+    },
+    {
+     "q": "The flood defences proved ---- against a storm of that size.",
+     "o": [
+      "invincible",
+      "decisive",
+      "costly",
+      "fashionable",
+      "inadequate"
+     ],
+     "a": 4,
+     "e": "'against a storm of that size' sınırlılık bildirir: savunmalar yetersiz kaldı. invincible (yenilmez) anlamca çelişir.",
+     "l": 3
+    },
+    {
+     "q": "The victim was ---- injured and was taken to hospital by helicopter.",
+     "o": [
+      "mildly",
+      "rarely",
+      "barely",
+      "critically",
+      "superficially"
+     ],
+     "a": 3,
+     "e": "Helikopterle hastaneye kaldırılma ağır yaralanmayı gösterir: critically.",
+     "l": 1
+    },
+    {
+     "q": "Investigators are ---- optimistic that the missing documents will be recovered.",
+     "o": [
+      "hopelessly",
+      "cautiously",
+      "reluctantly",
+      "carelessly",
+      "angrily"
+     ],
+     "a": 1,
+     "e": "cautiously optimistic = temkinli iyimser kalıbı.",
+     "l": 3
+    },
+    {
+     "q": "The suspect gave ---- answers, avoiding any clear statement about where he had been.",
+     "o": [
+      "frank",
+      "precise",
+      "evasive",
+      "grateful",
+      "punctual"
+     ],
+     "a": 2,
+     "e": "Net ifadeden kaçınan cevaplar kaçamaktır: evasive. Diğer şıklar açık sözlülük bildirir.",
+     "l": 2
+    },
+    {
+     "q": "The village is ---- accessible by road in winter, so supplies are delivered by helicopter.",
+     "o": [
+      "easily",
+      "comfortably",
+      "fully",
+      "scarcely",
+      "cheaply"
+     ],
+     "a": 3,
+     "e": "Helikopterle ikmal yola neredeyse erişilemediğini gösterir: scarcely (neredeyse hiç).",
+     "l": 2
+    },
+    {
+     "q": "The protest was ---- peaceful, although a few minor incidents were reported.",
+     "o": [
+      "entirely",
+      "barely",
+      "never",
+      "newly",
+      "largely"
+     ],
+     "a": 4,
+     "e": "'although a few minor incidents' tam barışçıl olmadığını gösterir: largely (büyük ölçüde). entirely çelişir.",
+     "l": 3
+    },
+    {
+     "q": "The new bridge is ---- stronger than the old one; it can withstand an earthquake twice as powerful.",
+     "o": [
+      "considerably",
+      "insignificantly",
+      "more",
+      "very",
+      "barely"
+     ],
+     "a": 0,
+     "e": "Karşılaştırmalı sıfatı güçlendiren zarf: considerably stronger. very karşılaştırmalı sıfatla kullanılmaz; 'twice as powerful' farkın büyük olduğunu gösterir.",
+     "l": 2
+    },
+    {
+     "q": "The evidence was not strong ---- to secure a conviction.",
+     "o": [
+      "too",
+      "so",
+      "enough",
+      "such",
+      "very"
+     ],
+     "a": 2,
+     "e": "Sıfat + enough + to V1 = yeterince ... Sıfattan sonra 'enough' gelir.",
+     "l": 1
+    },
+    {
+     "q": "The flood was ---- severe that the army had to be called in.",
+     "o": [
+      "such",
+      "too",
+      "enough",
+      "very much",
+      "so"
+     ],
+     "a": 4,
+     "e": "so + sıfat + that sonuç yapısı. such isim öbeği ister.",
+     "l": 1
+    },
+    {
+     "q": "It was ---- a complex case that the trial lasted nearly two years.",
+     "o": [
+      "such",
+      "so",
+      "too",
+      "enough",
+      "as"
+     ],
+     "a": 0,
+     "e": "such + a + sıfat + isim + that.",
+     "l": 1
+    },
+    {
+     "q": "This year's wildfire season has been ---- worst on record.",
+     "o": [
+      "a",
+      "the",
+      "more",
+      "most",
+      "as"
+     ],
+     "a": 1,
+     "e": "En üstünlük sıfatı 'the' ile kullanılır: the worst.",
+     "l": 1
+    },
+    {
+     "q": "Cybercrime is becoming ---- common as more services move online.",
+     "o": [
+      "increasingly",
+      "increase",
+      "increasing",
+      "increased",
+      "increases"
+     ],
+     "a": 0,
+     "e": "Sıfatı (common) zarf niteler: increasingly common.",
+     "l": 1
+    },
+    {
+     "q": "The second earthquake was not ---- powerful as the first, but it caused more damage.",
+     "o": [
+      "as",
+      "so much",
+      "more",
+      "than",
+      "such"
+     ],
+     "a": 0,
+     "e": "not as/so + sıfat + as kalıbı; boşlukta 'as' gerekir. 'so much' sıfattan önce bu yapıda kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "The longer the suspects remained at large, the ---- the public became.",
+     "o": [
+      "the most anxious",
+      "anxiously",
+      "more anxious",
+      "anxiety",
+      "anxiouser"
+     ],
+     "a": 2,
+     "e": "The + karşılaştırma ..., the + karşılaştırma ...: the more anxious.",
+     "l": 2
+    },
+    {
+     "q": "The water was too contaminated ---- safely.",
+     "o": [
+      "for drinking it",
+      "that it was drunk",
+      "so drink",
+      "to be drunk",
+      "drinking"
+     ],
+     "a": 3,
+     "e": "too + sıfat + to V1 (edilgen: to be drunk). 'for drinking it' nesneyi gereksiz tekrarlar.",
+     "l": 3
+    },
+    {
+     "q": "Of all the districts in the city, the old harbour has ---- crime rate.",
+     "o": [
+      "lowest",
+      "the lower",
+      "a lowest",
+      "the more lower",
+      "the lowest"
+     ],
+     "a": 4,
+     "e": "Of all ... ile en üstünlük: the lowest.",
+     "l": 2
+    },
+    {
+     "q": "Response times have improved, but they are still ---- from ideal.",
+     "o": [
+      "near",
+      "close",
+      "away",
+      "far",
+      "long"
+     ],
+     "a": 3,
+     "e": "far from ideal = ideal olmaktan çok uzak. close/near 'to' alır.",
+     "l": 3
+    },
+    {
+     "q": "The new forensic method is three times ---- than the previous one.",
+     "o": [
+      "faster",
+      "fastest",
+      "as fast",
+      "more fastly",
+      "fastly"
+     ],
+     "a": 0,
+     "e": "three times + karşılaştırma + than. 'as fast' 'as ... as' ister ve 'than' ile kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "The more ---- a disaster plan is rehearsed, the more smoothly it works in a real emergency.",
+     "o": [
+      "frequent",
+      "frequency",
+      "infrequency",
+      "frequently",
+      "frequents"
+     ],
+     "a": 3,
+     "e": "The more + zarf ... (fiil 'is rehearsed' nitelenir): the more frequently.",
+     "l": 3
+    },
+    {
+     "q": "The suspect is ---- likely to flee the country, so he will remain in custody.",
+     "o": [
+      "highly",
+      "highest",
+      "high",
+      "height",
+      "highness"
+     ],
+     "a": 0,
+     "e": "Sıfatı (likely) zarf niteler: highly likely = büyük olasılıkla.",
+     "l": 1
+    },
+    {
+     "q": "The evidence turned out to be ---- weaker than the prosecution had claimed.",
+     "o": [
+      "very",
+      "much",
+      "most",
+      "too",
+      "such"
+     ],
+     "a": 1,
+     "e": "Karşılaştırmalı sıfatı (weaker) much/far/considerably güçlendirir; very karşılaştırmalı biçimle kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "There was ---- time left before the storm arrived to evacuate everyone.",
+     "o": [
+      "too few",
+      "too much",
+      "enough few",
+      "a great many",
+      "too little"
+     ],
+     "a": 4,
+     "e": "time sayılamaz: little; 'herkesi tahliye etmek için çok az zaman' → too little. few sayılabilir isimlerle kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Although the two accounts differ in minor details, they are ---- consistent with each other.",
+     "o": [
+      "barely",
+      "broadly",
+      "never",
+      "carelessly",
+      "newly"
+     ],
+     "a": 1,
+     "e": "Although zıtlığı: küçük ayrıntılarda farklı olsalar da genel olarak tutarlıdırlar: broadly. barely/never zıtlığı ortadan kaldırır.",
+     "l": 3
     }
    ]
   },
@@ -1487,6 +3437,981 @@
      "a": 3,
      "e": "be good at = ... konusunda iyi olmak.",
      "l": 1
+    },
+    {
+     "q": "Police have not ---- the possibility that the fire was started deliberately.",
+     "o": [
+      "ruled over",
+      "ruled in",
+      "ruled out",
+      "turned out",
+      "carried out"
+     ],
+     "a": 2,
+     "e": "rule out = olasılık dışı bırakmak, elemek. 'not ruled out the possibility' = olasılığı dışlamadı.",
+     "l": 2
+    },
+    {
+     "q": "The government has promised to ---- on drivers who use mobile phones at the wheel.",
+     "o": [
+      "crack up",
+      "break down",
+      "crack down",
+      "back down",
+      "settle down"
+     ],
+     "a": 2,
+     "e": "crack down on = (yasa dışı davranışa) sıkı önlem almak. back down (geri adım atmak) amaçla çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Thieves ---- the pharmacy during the night and stole a large quantity of medicine.",
+     "o": [
+      "broke up",
+      "broke out",
+      "broke into",
+      "broke off",
+      "broke down"
+     ],
+     "a": 2,
+     "e": "break into = (bir yere) zorla girmek. break out (patlak vermek, kaçmak) nesne almaz.",
+     "l": 1
+    },
+    {
+     "q": "It took detectives three years to ---- the man responsible for the series of frauds.",
+     "o": [
+      "track back",
+      "back up",
+      "turn over",
+      "track down",
+      "break in"
+     ],
+     "a": 3,
+     "e": "track down = izini sürüp bulmak.",
+     "l": 1
+    },
+    {
+     "q": "The suspect was ordered to ---- his passport to the court until the trial was over.",
+     "o": [
+      "hand out",
+      "hand down",
+      "give up on",
+      "hand over",
+      "take after"
+     ],
+     "a": 3,
+     "e": "hand over = teslim etmek. hand out (dağıtmak) ve hand down (kuşaktan kuşağa aktarmak / karar bildirmek) anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "The burglar alarm ---- at three o'clock in the morning, waking the whole street.",
+     "o": [
+      "went out",
+      "went off",
+      "went on with",
+      "went over",
+      "went through"
+     ],
+     "a": 1,
+     "e": "go off = (alarm) çalmak; (bomba) patlamak.",
+     "l": 1
+    },
+    {
+     "q": "Officers quickly ---- the area around the suspicious package and moved the crowd back.",
+     "o": [
+      "called off",
+      "showed off",
+      "set off",
+      "laid off",
+      "cordoned off"
+     ],
+     "a": 4,
+     "e": "cordon off = kordon altına almak. call off (iptal etmek), lay off (işten çıkarmak) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "The tsunami ---- entire villages along the coast within minutes.",
+     "o": [
+      "wiped out",
+      "wiped up",
+      "made up",
+      "brought up",
+      "gave away"
+     ],
+     "a": 0,
+     "e": "wipe out = yok etmek, silip süpürmek.",
+     "l": 1
+    },
+    {
+     "q": "After the attack, security at the airport was ---- considerably.",
+     "o": [
+      "stepped down",
+      "stepped aside",
+      "stepped back",
+      "stepped on",
+      "stepped up"
+     ],
+     "a": 4,
+     "e": "step up = artırmak, yoğunlaştırmak. step down (görevden çekilmek) güvenlik için kullanılmaz.",
+     "l": 2
+    },
+    {
+     "q": "The old analogue radios used by the fire service will be ---- over the next two years.",
+     "o": [
+      "phased in",
+      "phased out",
+      "taken up",
+      "brought up",
+      "drawn up"
+     ],
+     "a": 1,
+     "e": "phase out = aşamalı olarak kullanımdan kaldırmak. phase in (aşamalı olarak başlatmak) 'old analogue radios' ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "The witness's statement was ---- by the CCTV footage from the petrol station.",
+     "o": [
+      "backed up",
+      "backed down",
+      "backed out",
+      "turned down",
+      "let down"
+     ],
+     "a": 0,
+     "e": "back up = desteklemek, doğrulamak (kanıtla). back down/back out geri adım atmak, vazgeçmek anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "The opposition has ---- an independent inquiry into the police response to the riot.",
+     "o": [
+      "called off",
+      "called up",
+      "called for",
+      "called back",
+      "called in on"
+     ],
+     "a": 2,
+     "e": "call for = talep etmek, istemek. call off (iptal etmek) bir soruşturmayı başlatmadan iptal etmek anlamsızdır.",
+     "l": 2
+    },
+    {
+     "q": "A traffic officer ---- the van because one of its rear lights was not working.",
+     "o": [
+      "pulled out",
+      "pulled through",
+      "pulled apart",
+      "pulled over",
+      "pulled away"
+     ],
+     "a": 3,
+     "e": "pull over = (aracı) kenara çektirmek, durdurmak.",
+     "l": 1
+    },
+    {
+     "q": "After two weeks on the run, the suspect finally ---- himself ---- at a local police station.",
+     "o": [
+      "turned / down",
+      "turned / in",
+      "gave / away",
+      "turned / off",
+      "put / out"
+     ],
+     "a": 1,
+     "e": "turn oneself in = kendini (polise) teslim etmek.",
+     "l": 2
+    },
+    {
+     "q": "The kidnappers refused to ---- to the demands of the negotiators.",
+     "o": [
+      "give off",
+      "give in",
+      "give out",
+      "give away",
+      "give over"
+     ],
+     "a": 1,
+     "e": "give in (to) = boyun eğmek, teslim olmak. Cümle 'refused' ile boyun eğmemeyi anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Two masked men ---- a security van outside the bank and escaped with the cash.",
+     "o": [
+      "held up",
+      "held back",
+      "held on",
+      "held off",
+      "held out"
+     ],
+     "a": 0,
+     "e": "hold up = (silahla) soymak; ayrıca geciktirmek. Nakit ile kaçmak soygunu gösterir.",
+     "l": 3
+    },
+    {
+     "q": "The thieves ---- jewellery worth thousands of pounds before the alarm was raised.",
+     "o": [
+      "made up for",
+      "made off with",
+      "made out",
+      "made up with",
+      "put up with"
+     ],
+     "a": 1,
+     "e": "make off with = çalıp kaçmak. make up for (telafi etmek) anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "He believed he could ---- the fraud because nobody checked the accounts.",
+     "o": [
+      "get on with",
+      "get round to",
+      "get through to",
+      "get away with",
+      "get down to"
+     ],
+     "a": 3,
+     "e": "get away with = (suç) yanına kâr kalmak, ceza almadan kurtulmak.",
+     "l": 3
+    },
+    {
+     "q": "Somebody must have ---- the gang ----, because they had left the warehouse before the police arrived.",
+     "o": [
+      "tipped / over",
+      "turned / up",
+      "put / on",
+      "tipped / off",
+      "let / in"
+     ],
+     "a": 3,
+     "e": "tip sb off = (gizlice) haber vermek, ihbar etmek / uyarmak. Çete polisten önce ayrıldığı için önceden uyarılmış olmalı.",
+     "l": 3
+    },
+    {
+     "q": "Residents were asked to ---- suspicious packages left in public places.",
+     "o": [
+      "look down on",
+      "look up to",
+      "look back on",
+      "look forward to",
+      "look out for"
+     ],
+     "a": 4,
+     "e": "look out for = gözünü dört açmak, dikkat etmek. Diğerleri: küçümsemek, saygı duymak, geçmişi hatırlamak, dört gözle beklemek.",
+     "l": 1
+    },
+    {
+     "q": "Fire crews from neighbouring towns were asked to ---- in case the flames spread.",
+     "o": [
+      "stand by",
+      "stand for",
+      "stand out",
+      "stand up for",
+      "stand in for"
+     ],
+     "a": 0,
+     "e": "stand by = hazırda beklemek. stand for (temsil etmek/simgelemek) ve stand out (göze çarpmak) anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "The government plans to ---- new laws to protect victims of domestic violence.",
+     "o": [
+      "bring round",
+      "bring down",
+      "bring in",
+      "bring back",
+      "bring forth to"
+     ],
+     "a": 2,
+     "e": "bring in a law = yasa getirmek, yürürlüğe sokmak. bring down (düşürmek) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "The commission's report ---- the main reasons why the evacuation had failed.",
+     "o": [
+      "set off",
+      "set back",
+      "set aside",
+      "set up",
+      "set out"
+     ],
+     "a": 4,
+     "e": "set out = (raporda) ortaya koymak, açıklamak. set aside (bir kenara ayırmak) ve set back (geciktirmek) anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "The engineer ---- that the bridge had not been inspected for over ten years.",
+     "o": [
+      "pointed at",
+      "found out about",
+      "pointed out",
+      "put out",
+      "picked out"
+     ],
+     "a": 2,
+     "e": "point out = dikkat çekmek, belirtmek. 'that' yan cümlesi alır.",
+     "l": 1
+    },
+    {
+     "q": "A team of experts was asked to ---- a new emergency plan for the region.",
+     "o": [
+      "draw up",
+      "draw back",
+      "draw in",
+      "draw on",
+      "draw off"
+     ],
+     "a": 0,
+     "e": "draw up a plan = plan hazırlamak. draw on (yararlanmak) bir nesne alır ama 'plan hazırlamak' anlamı vermez.",
+     "l": 2
+    },
+    {
+     "q": "The new regulations ---- strict rules for the storage of hazardous chemicals.",
+     "o": [
+      "lay off",
+      "lay out on",
+      "let down",
+      "lay down",
+      "lie down"
+     ],
+     "a": 3,
+     "e": "lay down rules = kuralları koymak/belirlemek. lie down (uzanmak) nesne almaz.",
+     "l": 3
+    },
+    {
+     "q": "Several proposals for reforming the juvenile justice system have been ---- by experts.",
+     "o": [
+      "put forward",
+      "put away",
+      "put down",
+      "put off",
+      "put up with"
+     ],
+     "a": 0,
+     "e": "put forward a proposal = öneri ileri sürmek. put off (ertelemek) ile 'proposals ... by experts' anlam bütünlüğü kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "While searching the suspect's flat, officers ---- a notebook containing coded messages.",
+     "o": [
+      "came up with",
+      "came down with",
+      "came across",
+      "came round",
+      "came about"
+     ],
+     "a": 2,
+     "e": "come across = tesadüfen bulmak, rastlamak. come up with (fikir) bulmak demektir, nesne bulmak değil.",
+     "l": 2
+    },
+    {
+     "q": "Riot police used water cannon to ---- the crowd.",
+     "o": [
+      "break in",
+      "break into",
+      "break up",
+      "break even",
+      "break through to"
+     ],
+     "a": 2,
+     "e": "break up a crowd = kalabalığı dağıtmak.",
+     "l": 2
+    },
+    {
+     "q": "The negotiator spoke softly, trying to ---- the man who was threatening to jump.",
+     "o": [
+      "cool off from",
+      "wind up",
+      "stir up",
+      "work up",
+      "calm down"
+     ],
+     "a": 4,
+     "e": "calm sb down = sakinleştirmek. wind up/stir up/work up kışkırtmak, germek anlamlarına yakındır.",
+     "l": 1
+    },
+    {
+     "q": "The wind finally ---- in the early hours of the morning, allowing firefighters to gain control of the blaze.",
+     "o": [
+      "cut down",
+      "died off",
+      "died away from",
+      "died down",
+      "picked up"
+     ],
+     "a": 3,
+     "e": "die down = (rüzgâr, ses) dinmek, azalmak. picked up (rüzgâr için) artmak anlamındadır; itfaiyenin kontrolü ele alması rüzgârın dinmesini gerektirir.",
+     "l": 3
+    },
+    {
+     "q": "The historic town hall ---- in a fire that started in the kitchen of a nearby restaurant.",
+     "o": [
+      "burned out of",
+      "burned up with",
+      "broke out",
+      "came down with",
+      "burned down"
+     ],
+     "a": 4,
+     "e": "burn down = yanıp kül olmak. broke out (yangın) çıkmak; ancak özne bina olduğundan uymaz.",
+     "l": 2
+    },
+    {
+     "q": "The landslide ---- the only road to the village, leaving residents without supplies for a week.",
+     "o": [
+      "cut down on",
+      "cut off",
+      "cut in",
+      "cut back",
+      "cut out of"
+     ],
+     "a": 1,
+     "e": "cut off = (ulaşımı) kesmek, bağlantısız bırakmak.",
+     "l": 1
+    },
+    {
+     "q": "Authorities ---- the factory after inspectors found toxic waste leaking into the river.",
+     "o": [
+      "shut up",
+      "shut out of",
+      "set down",
+      "shut down",
+      "settled down"
+     ],
+     "a": 3,
+     "e": "shut down = (tesisi) kapatmak.",
+     "l": 1
+    },
+    {
+     "q": "Rescue workers ---- faint signals from a mobile phone buried under the rubble.",
+     "o": [
+      "picked on",
+      "picked out of",
+      "picked up",
+      "made up",
+      "took after"
+     ],
+     "a": 2,
+     "e": "pick up a signal = sinyal almak/yakalamak. pick on (biriyle uğraşmak) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "The report ---- the city's fire department for praise after its rapid response.",
+     "o": [
+      "sorted out",
+      "spelled out",
+      "singled out",
+      "left out",
+      "made out"
+     ],
+     "a": 2,
+     "e": "single out (for praise) = özellikle seçip övmek. left out (dışarıda bırakmak) 'for praise' ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "Investigators are still trying to ---- how the hackers gained access to the database.",
+     "o": [
+      "figure in",
+      "fill out",
+      "find in",
+      "fall out",
+      "figure out"
+     ],
+     "a": 4,
+     "e": "figure out = anlamak, çözmek (nasıl olduğunu). fill out (form doldurmak) anlamca uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Detectives are ---- several leads provided by members of the public.",
+     "o": [
+      "following on",
+      "falling for",
+      "filling up",
+      "finding by",
+      "following up"
+     ],
+     "a": 4,
+     "e": "follow up a lead = ipucunu takip etmek/araştırmak.",
+     "l": 2
+    },
+    {
+     "q": "Analysts spent weeks ---- thousands of financial records to find evidence of money laundering.",
+     "o": [
+      "going off",
+      "going without",
+      "going along with",
+      "going through",
+      "going in for"
+     ],
+     "a": 3,
+     "e": "go through = (belgeleri) tek tek incelemek, gözden geçirmek.",
+     "l": 2
+    },
+    {
+     "q": "Police forces are struggling to ---- the rapid development of new types of cybercrime.",
+     "o": [
+      "keep away from",
+      "keep off",
+      "keep up with",
+      "keep on at",
+      "keep out of"
+     ],
+     "a": 2,
+     "e": "keep up with = (hız, gelişme) yetişmek, ayak uydurmak. keep away from (uzak durmak) anlamca çelişir.",
+     "l": 3
+    },
+    {
+     "q": "The new early-warning system did not ---- expectations; it failed during the first real emergency.",
+     "o": [
+      "live up to",
+      "look up to",
+      "live on",
+      "live through",
+      "live it up"
+     ],
+     "a": 0,
+     "e": "live up to expectations = beklentileri karşılamak. 'did not' ve başarısızlık örneği uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "The suspect admitted that he had ---- the story about being attacked in order to explain his injuries.",
+     "o": [
+      "made out for",
+      "made up",
+      "made for",
+      "made off",
+      "made over to"
+     ],
+     "a": 1,
+     "e": "make up a story = hikâye uydurmak.",
+     "l": 1
+    },
+    {
+     "q": "Eventually, one of the employees ---- to having leaked the confidential documents.",
+     "o": [
+      "owned out",
+      "opened up on",
+      "held up",
+      "summed up",
+      "owned up"
+     ],
+     "a": 4,
+     "e": "own up (to) = (suçunu) itiraf etmek, üstlenmek. 'to having leaked' kalıbı own up to ile uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "The minister was criticised for trying to ---- the seriousness of the security breach.",
+     "o": [
+      "play down",
+      "play up to",
+      "play along",
+      "play out",
+      "play off"
+     ],
+     "a": 0,
+     "e": "play down = önemsiz gibi göstermek, küçümsemek. Eleştiri, ihlalin ciddiyetini küçümsemeye yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "The case was ---- of court because the evidence had been obtained illegally.",
+     "o": [
+      "thrown up",
+      "thrown out",
+      "thrown in",
+      "thrown together",
+      "thrown over"
+     ],
+     "a": 1,
+     "e": "throw out (of court) = davayı reddetmek, düşürmek.",
+     "l": 3
+    },
+    {
+     "q": "New evidence ---- during the renovation of the house, ten years after the crime.",
+     "o": [
+      "turned down",
+      "turned up",
+      "turned into",
+      "turned against",
+      "turned back"
+     ],
+     "a": 1,
+     "e": "turn up = ortaya çıkmak, bulunmak (beklenmedik biçimde).",
+     "l": 2
+    },
+    {
+     "q": "The judge must carefully ---- the evidence on both sides before reaching a decision.",
+     "o": [
+      "weigh down",
+      "weigh in on",
+      "wash up",
+      "weigh up",
+      "wear out"
+     ],
+     "a": 3,
+     "e": "weigh up = tartmak, değerlendirmek. weigh down (ağırlık yapmak) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Many of the vehicles damaged in the flood had to be ---- by insurance companies.",
+     "o": [
+      "written out",
+      "written down",
+      "written up",
+      "written off",
+      "written in"
+     ],
+     "a": 3,
+     "e": "write off = (araç) hurdaya ayırmak, tam hasarlı saymak.",
+     "l": 3
+    },
+    {
+     "q": "Officers ---- the crime scene to make sure no evidence was disturbed.",
+     "o": [
+      "sealed off",
+      "sealed in on",
+      "switched off",
+      "showed up",
+      "sold off"
+     ],
+     "a": 0,
+     "e": "seal off = (alanı) kapatmak, giriş-çıkışı engellemek. switched off (kapatmak, cihaz) anlamca uymaz.",
+     "l": 1
+    },
+    {
+     "q": "A reserve fund has been ---- for emergencies such as floods and earthquakes.",
+     "o": [
+      "set about",
+      "set against",
+      "set in",
+      "set aside",
+      "set off"
+     ],
+     "a": 3,
+     "e": "set aside = (para, zaman) ayırmak. set about (bir işe koyulmak) anlamca uymaz.",
+     "l": 2
+    },
+    {
+     "q": "The judge ---- a sentence of eight years in prison.",
+     "o": [
+      "handed down",
+      "handed out to",
+      "handed in",
+      "handed round",
+      "handed back"
+     ],
+     "a": 0,
+     "e": "hand down a sentence = ceza vermek, hüküm açıklamak. hand in (teslim etmek) öğrencinin ödevi gibi.",
+     "l": 3
+    },
+    {
+     "q": "Investigators believe that the fire was caused by a cigarette that someone had failed to ----.",
+     "o": [
+      "put up",
+      "put out",
+      "put on",
+      "put across",
+      "put by"
+     ],
+     "a": 1,
+     "e": "put out a cigarette = sigarayı söndürmek.",
+     "l": 1
+    },
+    {
+     "q": "Police are ---- the public to come forward with any information about the attack.",
+     "o": [
+      "appealing to",
+      "appearing to",
+      "applying to",
+      "appealing against",
+      "attending to"
+     ],
+     "a": 0,
+     "e": "appeal to sb to do sth = birine ...-mesi için çağrıda bulunmak. appeal against bir karara itiraz etmektir; applying to/attending to anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "The judge sentenced the former mayor ---- five years in prison for corruption.",
+     "o": [
+      "for",
+      "to",
+      "with",
+      "at",
+      "by"
+     ],
+     "a": 1,
+     "e": "sentence sb to (a punishment) = birini ... cezasına çarptırmak.",
+     "l": 1
+    },
+    {
+     "q": "Owners of buildings may be held liable ---- injuries caused by poor maintenance.",
+     "o": [
+      "for",
+      "of",
+      "to",
+      "on",
+      "with"
+     ],
+     "a": 0,
+     "e": "be liable for = (zarardan) sorumlu tutulmak.",
+     "l": 2
+    },
+    {
+     "q": "Diplomats are usually immune ---- prosecution in the country where they work.",
+     "o": [
+      "of",
+      "from",
+      "at",
+      "with",
+      "on"
+     ],
+     "a": 1,
+     "e": "immune from prosecution = kovuşturmadan muaf/dokunulmazlığı olan. (Hastalık için 'immune to' kullanılır.)",
+     "l": 3
+    },
+    {
+     "q": "The officer ---- charge of the investigation held a press conference this morning.",
+     "o": [
+      "on",
+      "at",
+      "with",
+      "in",
+      "under"
+     ],
+     "a": 3,
+     "e": "in charge of = ...-den sorumlu.",
+     "l": 1
+    },
+    {
+     "q": "The lawyer made a statement to the press ---- behalf of the victim's family.",
+     "o": [
+      "in",
+      "at",
+      "for",
+      "by",
+      "on"
+     ],
+     "a": 4,
+     "e": "on behalf of = adına.",
+     "l": 1
+    },
+    {
+     "q": "All evidence must be handled ---- accordance with established procedures.",
+     "o": [
+      "on",
+      "by",
+      "at",
+      "in",
+      "under"
+     ],
+     "a": 3,
+     "e": "in accordance with = ...-e uygun olarak.",
+     "l": 1
+    },
+    {
+     "q": "Suspects have the right to refrain ---- answering questions without their lawyer present.",
+     "o": [
+      "of",
+      "to",
+      "from",
+      "on",
+      "against"
+     ],
+     "a": 2,
+     "e": "refrain from doing = ...-mekten kaçınmak.",
+     "l": 2
+    },
+    {
+     "q": "Detainees must not be deprived ---- food, water or sleep.",
+     "o": [
+      "from",
+      "with",
+      "off",
+      "of",
+      "out"
+     ],
+     "a": 3,
+     "e": "deprive sb of sth = birini bir şeyden yoksun bırakmak.",
+     "l": 2
+    },
+    {
+     "q": "The suspect is still ---- large, and the public is advised not to approach him.",
+     "o": [
+      "in",
+      "at",
+      "on",
+      "by",
+      "under"
+     ],
+     "a": 1,
+     "e": "at large = (suçlu) firarda, serbest.",
+     "l": 2
+    },
+    {
+     "q": "The company is currently ---- investigation for tax fraud.",
+     "o": [
+      "in",
+      "at",
+      "on",
+      "by",
+      "under"
+     ],
+     "a": 4,
+     "e": "under investigation = soruşturma altında.",
+     "l": 1
+    },
+    {
+     "q": "He was released ---- bail on condition that he report to the police every week.",
+     "o": [
+      "in",
+      "under",
+      "at",
+      "with",
+      "on"
+     ],
+     "a": 4,
+     "e": "on bail = kefaletle.",
+     "l": 2
+    },
+    {
+     "q": "---- the event of a fire, do not use the lifts.",
+     "o": [
+      "In",
+      "At",
+      "On",
+      "By",
+      "For"
+     ],
+     "a": 0,
+     "e": "In the event of = ... durumunda, hâlinde.",
+     "l": 1
+    },
+    {
+     "q": "The new regulations were introduced ---- response to a series of accidents at construction sites.",
+     "o": [
+      "in",
+      "on",
+      "at",
+      "by",
+      "for"
+     ],
+     "a": 0,
+     "e": "in response to = ...-e karşılık olarak, tepki olarak.",
+     "l": 1
+    },
+    {
+     "q": "Firefighters were exposed ---- toxic smoke for several hours.",
+     "o": [
+      "at",
+      "to",
+      "with",
+      "for",
+      "from"
+     ],
+     "a": 1,
+     "e": "be exposed to = ...-e maruz kalmak.",
+     "l": 1
+    },
+    {
+     "q": "The defence lawyer insisted ---- seeing the full laboratory report.",
+     "o": [
+      "to",
+      "for",
+      "on",
+      "at",
+      "in"
+     ],
+     "a": 2,
+     "e": "insist on doing = ...-mekte ısrar etmek.",
+     "l": 2
+    },
+    {
+     "q": "Children who grow up in violent neighbourhoods are more ---- risk of becoming involved in crime.",
+     "o": [
+      "at",
+      "in",
+      "on",
+      "under",
+      "by"
+     ],
+     "a": 0,
+     "e": "at risk of = ... riski altında.",
+     "l": 1
+    },
+    {
+     "q": "The officer was suspended ---- pay while the complaint was being investigated.",
+     "o": [
+      "out of",
+      "within",
+      "beyond",
+      "across",
+      "without"
+     ],
+     "a": 4,
+     "e": "suspended without pay = maaşsız uzaklaştırma.",
+     "l": 3
+    },
+    {
+     "q": "The jury found the defendant guilty ---- manslaughter but not of murder.",
+     "o": [
+      "for",
+      "with",
+      "of",
+      "in",
+      "about"
+     ],
+     "a": 2,
+     "e": "guilty of = ...-den suçlu. Cümlenin devamındaki 'not of murder' de bu edatı gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Volunteers handed out blankets to families who had been left homeless ---- the earthquake.",
+     "o": [
+      "in the way of",
+      "on the verge of",
+      "in the face of",
+      "by way of",
+      "in the wake of"
+     ],
+     "a": 4,
+     "e": "in the wake of = ...-in ardından/sonucunda. on the verge of (eşiğinde) ve in the face of (karşısında) anlamca uymaz.",
+     "l": 3
+    },
+    {
+     "q": "The fine was imposed ---- the company for failing to report the chemical leak.",
+     "o": [
+      "to",
+      "on",
+      "within",
+      "at",
+      "from"
+     ],
+     "a": 1,
+     "e": "impose sth on sb = birine bir şey (ceza) uygulamak/dayatmak.",
+     "l": 3
+    },
+    {
+     "q": "The bridge was closed ---- precaution after small cracks were found in one of its supports.",
+     "o": [
+      "in a",
+      "for a",
+      "by a",
+      "on a",
+      "as a"
+     ],
+     "a": 4,
+     "e": "as a precaution = önlem olarak.",
+     "l": 3
+    },
+    {
+     "q": "The decision was taken ---- consultation with local emergency services.",
+     "o": [
+      "on",
+      "by",
+      "in",
+      "at",
+      "under"
+     ],
+     "a": 2,
+     "e": "in consultation with = ... ile istişare ederek/danışarak.",
+     "l": 3
     }
    ]
   }

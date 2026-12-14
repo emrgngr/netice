@@ -45,7 +45,29 @@ def s(x):
     return "'" + str(x).replace('\\', '\\\\').replace("'", "\\'").replace('$', '\\$').replace('\n', '\\n') + "'"
 
 
-def arrange(qid, o, a, fixed):
+EN_SUBJ = {'sat_math', 'sat_rw', 'gre_verbal', 'gmat', 'quant', 'ielts', 'toefl', 'gsm8k', 'us_civics', 'act', 'us_ged'}
+
+
+def _num(x, en=False):
+    """Şık başındaki sayıyı okur. Türkçe: 1.200 binlik, 2,5 ondalık;
+    İngilizce derslerde: 1,200 binlik, 7.5 ondalık."""
+    m = re.match(r'^[-−]?[0-9][0-9.,/]*', x.strip())
+    if not m:
+        return 0.0
+    v = m.group(0).replace('−', '-').split('/')[0].rstrip('.,')
+    if en:
+        v = v.replace(',', '')
+    elif v.count('.') == 1 and ',' not in v and len(v.split('.')[1]) != 3:
+        pass  # 7.5 gibi: nokta ondalık
+    else:
+        v = v.replace('.', '').replace(',', '.')
+    try:
+        return float(v)
+    except ValueError:
+        return 0.0
+
+
+def arrange(qid, o, a, fixed, en=False):
     """Şıkları dengeler: sayısal şıklar küçükten büyüğe dizilir; diğerleri
     soru kimliğiyle tohumlanmış karıştırılır (her derlemede aynı sonuç), böylece
     doğru cevaplar A–E arasında dengeli dağılır. Elle kimlik verilmiş eski
@@ -54,13 +76,7 @@ def arrange(qid, o, a, fixed):
         return o, a
     right = o[a]
     if all(re.match(r'^[-−]?[0-9]', x.strip()) for x in o):
-        def num(x):
-            m = re.match(r'^[-−]?[0-9][0-9.,/]*', x.strip())
-            try:
-                return float(m.group(0).replace('−', '-').replace('.', '').replace(',', '.').split('/')[0])
-            except ValueError:
-                return 0.0
-        o2 = sorted(o, key=num)
+        o2 = sorted(o, key=lambda x: _num(x, en))
         return o2, o2.index(right)
     rnd = random.Random(int(hashlib.md5(qid.encode()).hexdigest(), 16))
     o2 = list(o)
@@ -145,7 +161,7 @@ def main():
                     fail('tekrar eden kimlik ' + qid)
                 ids.add(qid)
                 warn_numeric(qid, q)
-                o, ans = arrange(qid, q['o'], q['a'], bool(q.get('id')) or q.get('sabit'))
+                o, ans = arrange(qid, q['o'], q['a'], bool(q.get('id')) or q.get('sabit'), sid in EN_SUBJ)
                 if len(o) != 5:
                     fail('%s: şık sayısı %d' % (qid, len(o)))
                 if len(set(o)) != len(o):
