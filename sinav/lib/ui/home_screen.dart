@@ -9,6 +9,7 @@ import '../core/official_calendar.dart';
 import '../core/progress.dart';
 import 'daily_pack_screen.dart';
 import 'duel_screen.dart';
+import 'live_race_screen.dart';
 import 'exam_day_screen.dart';
 import 'exam_editor.dart';
 import 'exam_picker.dart';
@@ -385,6 +386,7 @@ class _QuickGrid extends StatelessWidget {
         onTap: () => Shell.go(context, 3),
       ),
       QuickTile(icon: Icons.center_focus_strong_outlined, label: tr('Odak\nmodu'), onTap: () => push(const FocusScreen())),
+      QuickTile(icon: Icons.sports_esports_rounded, label: tr('Canlı\nyarışma'), onTap: () => push(const LiveRaceSetupScreen())),
       QuickTile(icon: Icons.sports_kabaddi_outlined, label: tr('Düello'), onTap: () => push(const DuelScreen())),
       QuickTile(icon: Icons.emoji_events_outlined, label: tr('Haftalık\nlig'), onTap: () => push(const LeagueScreen())),
       QuickTile(icon: Icons.public_rounded, label: tr('Türkiye\ngeneli'), onTap: () => push(const NationalMockScreen())),
