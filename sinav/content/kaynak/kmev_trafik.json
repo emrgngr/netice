@@ -5867,6 +5867,1686 @@
      "a": 1,
      "e": "A sınıfı belge için 20 yaşını doldurmuş olmak ve en az iki yıllık A2 sınıfı belgeye sahip olmak gerekir (veya daha ileri yaşta doğrudan alma şartları ayrıca düzenlenir). Levent’in A2 belgesi yalnızca altı aylık olduğundan bu şartı karşılamaz.",
      "l": 3
+    },
+    {
+     "q": "Trafik ekibi, aksine işaret bulunmayan bölünmüş bir yolda radarla hız denetimi yapmaktadır. Yolcu otobüsü için bu yolda uygulanacak azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "110 km/s",
+      "85 km/s",
+      "100 km/s",
+      "80 km/s",
+      "90 km/s"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'teki hız tablosuna göre aksine bir trafik işareti yoksa minibüs ve otobüsler için azami hızlar yerleşim yeri içinde 50, şehirlerarası çift yönlü yollarda 80, bölünmüş yollarda 90, otoyollarda 100 km/s'tir. Bu nedenle bölünmüş yolda otobüs için sınır 90 km/s'tir. 110 km/s otomobilin bölünmüş yoldaki sınırı, 100 km/s otobüsün otoyoldaki sınırı, 85 km/s ise kamyonetin bölünmüş yoldaki sınırıdır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Jandarma trafik timi, aksine işaret bulunmayan şehirlerarası çift yönlü bir yolda bir yolcu otobüsünü durdurmuştur. Bu yolda otobüs için azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "60 km/s",
+      "80 km/s",
+      "100 km/s",
+      "90 km/s",
+      "70 km/s"
+     ],
+     "a": 1,
+     "e": "Aksine bir işaret bulunmadıkça minibüs ve otobüsler için azami hız şehirlerarası çift yönlü karayollarında 80 km/s'tir. Aynı yolda otomobil için sınır 90 km/s olduğundan, otobüsün otomobille aynı hızda gitmesi ihlal oluşturabilir. 100 km/s otobüsün otoyoldaki, 90 km/s ise bölünmüş yoldaki sınırıdır. Denetimde araç cinsine göre doğru sınırın uygulanması gerekir. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Aksine işaret bulunmayan bölünmüş bir yolda hız denetimi yapan polis ekibi, bir kamyoneti 95 km/s hızla tespit etmiştir. Bu kamyonet için uygulanması gereken azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "110 km/s",
+      "95 km/s",
+      "85 km/s",
+      "80 km/s",
+      "90 km/s"
+     ],
+     "a": 2,
+     "e": "Hız tablosuna göre kamyonetler için aksine işaret yoksa azami hızlar yerleşim yeri içinde 50, şehirlerarası çift yönlü yolda 80, bölünmüş yolda 85, otoyolda 95 km/s'tir. Bu nedenle bölünmüş yolda 95 km/s ile giden kamyonet sınırı 10 km/s aşmıştır. 95 km/s kamyonetin otoyoldaki sınırıdır; 110 km/s ise otomobilin bölünmüş yoldaki sınırıdır ve kamyonete uygulanmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Aksine işaret bulunmayan şehirlerarası çift yönlü bir yolda 88 km/s hızla giden kamyonet sürücüsü Ferit, denetimde 'Otomobiller burada 90 ile gidebiliyor, ben de sınırın altındayım' demiştir. Ferit'in iddiası hakkında hangisi doğrudur?",
+     "o": [
+      "Haksızdır; kamyonet için sınır 80 km/s'tir",
+      "Haklıdır; kamyonetler hız bakımından otomobil sayıldığından 90 km/s sınırı uygulanır",
+      "Haksızdır; kamyonet için sınır 70 km/s'tir",
+      "Haklıdır; kamyonet için sınır 95 km/s'tir",
+      "Haklıdır; kamyonet için sınır 90 km/s'tir"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'teki hız tablosu araç cinsine göre ayrı sınırlar belirler. Şehirlerarası çift yönlü karayollarında otomobil için sınır 90 km/s iken kamyonet için 80 km/s'tir. Ferit'in 88 km/s hızı bu nedenle sınırı aşmaktadır. Kamyonetler hız sınırları bakımından otomobille aynı satırda yer almaz; 95 km/s ise kamyonetin otoyoldaki sınırıdır. Kolluk, aracın ruhsattaki cinsine göre sınırı uygular. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Otoyolda görev yapan trafik ekibi, aksine işaret bulunmayan bir kesimde römorksuz bir kamyonun hızını ölçmektedir. Bu kamyon için azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "80 km/s",
+      "100 km/s",
+      "120 km/s",
+      "90 km/s",
+      "85 km/s"
+     ],
+     "a": 3,
+     "e": "Aksine bir işaret yoksa kamyon ve çekiciler için azami hızlar yerleşim yeri içinde 50, şehirlerarası çift yönlü yolda 80, bölünmüş yolda 85, otoyolda 90 km/s'tir. Bu nedenle otoyolda römorksuz kamyonun sınırı 90 km/s'tir. 100 km/s otobüslerin, 120 km/s otomobillerin otoyoldaki sınırıdır. Kamyon römork çekiyorsa sınır 10 km/s düşük uygulanır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Otoyolda seyreden L3 kategorisindeki bir motosiklet için aksine işaret bulunmadıkça azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "100 km/s",
+      "80 km/s",
+      "120 km/s",
+      "90 km/s",
+      "Hız sınırı yoktur"
+     ],
+     "a": 0,
+     "e": "Hız tablosuna göre motosikletler (L3) için aksine işaret yoksa azami hızlar yerleşim yeri içinde 50, şehirlerarası çift yönlü yolda 80, bölünmüş yolda 90, otoyolda 100 km/s'tir. Motosikletlerin otoyoldaki sınırı otomobillerin 120 km/s'lik sınırından düşüktür. Her araç cinsi için bir azami hız belirlendiğinden sınırın bulunmadığı ifadesi yanlıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Bölünmüş bir yolda motosikletiyle 105 km/s hızla giden Tolga, aksine işaret bulunmayan kesimde durdurulmuştur. Tolga'nın aracı için bu yoldaki azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "80 km/s",
+      "110 km/s",
+      "90 km/s",
+      "Hız sınırı yoktur",
+      "85 km/s"
+     ],
+     "a": 2,
+     "e": "Motosikletler (L3) için azami hız bölünmüş yollarda 90 km/s'tir; aynı yolda otomobil için sınır 110 km/s olsa da motosiklete uygulanmaz. Tolga 105 km/s ile sınırı 15 km/s aşmıştır. 85 km/s kamyonet ve kamyonların bölünmüş yoldaki sınırıdır. Kolluk, ölçüm sonucunu araç cinsine göre değerlendirir ve 2918 sayılı Kanun'daki yaptırımı uygular. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Otoyolda seyreden ve tehlikeli madde taşıdığını gösteren turuncu plakalı bir tanker için, aksine işaret yoksa azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "80 km/s",
+      "70 km/s",
+      "60 km/s",
+      "90 km/s",
+      "120 km/s"
+     ],
+     "a": 1,
+     "e": "Tehlikeli madde taşıyan araçlar için Yönetmelik daha düşük hız sınırları öngörür: yerleşim yeri içinde 30, şehirlerarası çift yönlü yolda 50, bölünmüş yolda 60, otoyolda 70 km/s. Bu nedenle otoyolda tanker için sınır 70 km/s'tir. 90 km/s römorksuz kamyonların otoyoldaki sınırıdır; tehlikeli madde taşıyan araç kamyon olsa da daha düşük olan bu özel sınıra tabidir. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Aksine işaret bulunmayan bölünmüş bir yolda, tehlikeli madde taşıyan bir tanker radarla 75 km/s hızla ölçülmüştür. Tanker, azami hız sınırını kaç km/s aşmıştır?",
+     "o": [
+      "10 km/s",
+      "25 km/s",
+      "5 km/s",
+      "Aşım yoktur",
+      "15 km/s"
+     ],
+     "a": 4,
+     "e": "Tehlikeli madde taşıyan araçların bölünmüş yoldaki azami hızı 60 km/s'tir. 75 km/s ile ölçülen tanker bu sınırı 15 km/s aşmıştır. Tankerin kamyon sınırı olan 85 km/s'e göre değerlendirilmesi hatalıdır; bu durumda aşım yokmuş gibi görünür. Tehlikeli madde taşıyan araçlar için yerleşim içi 30, şehirlerarası çift yönlü yol 50, otoyol 70 km/s sınırları da uygulanır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Şehirlerarası çift yönlü bir yolda, aksine işaret bulunmayan kesimde tehlikeli madde taşıyan bir araç için azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "30 km/s",
+      "60 km/s",
+      "100 km/s",
+      "50 km/s",
+      "80 km/s"
+     ],
+     "a": 3,
+     "e": "Aksine işaret yoksa tehlikeli madde taşıyan araçlar için azami hızlar yerleşim yeri içinde 30, şehirlerarası çift yönlü yolda 50, bölünmüş yolda 60, otoyolda 70 km/s'tir. Dolayısıyla şehirlerarası çift yönlü yolda sınır 50 km/s'tir. 30 km/s yerleşim yeri içindeki, 60 km/s bölünmüş yoldaki sınırdır; 80 km/s ise aynı yolda kamyonlar için öngörülen genel sınırdır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Jandarma trafik ekibi, aksine işaret bulunmayan şehirlerarası çift yönlü bir yolda lastik tekerlekli traktörü 40 km/s hızla tespit etmiştir. Bu traktör için azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "40 km/s",
+      "30 km/s",
+      "50 km/s",
+      "80 km/s (kamyon sınırı)",
+      "20 km/s"
+     ],
+     "a": 1,
+     "e": "Lastik tekerlekli traktörler için Yönetmelik'teki azami hızlar yerleşim yeri içinde 20, şehirlerarası çift yönlü yolda 30, bölünmüş yolda 40 km/s'tir; traktörler otoyola giremez. Bu nedenle çift yönlü yolda 40 km/s ile giden traktör sınırı 10 km/s aşmıştır. 40 km/s bölünmüş yoldaki, 20 km/s yerleşim yeri içindeki sınırdır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Bölünmüş bir yolda seyreden lastik tekerlekli traktör için aksine işaret yoksa azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "50 km/s",
+      "30 km/s",
+      "20 km/s",
+      "Bölünmüş yola giremez",
+      "40 km/s"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre lastik tekerlekli traktörlerin azami hızı yerleşim yeri içinde 20, şehirlerarası çift yönlü yolda 30, bölünmüş yolda 40 km/s'tir. Traktörlerin girmesi yasak olan yol otoyoldur; bölünmüş yollarda ise 40 km/s'i aşmamak şartıyla seyredebilirler. Bu nedenle bölünmüş yola giremeyeceği ifadesi yanlıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "İlçe merkezindeki bir caddede, aksine işaret bulunmayan yerleşim yeri içinde seyreden lastik tekerlekli bir traktör için azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "20 km/s",
+      "50 km/s (genel sınır)",
+      "15 km/s",
+      "30 km/s",
+      "40 km/s"
+     ],
+     "a": 0,
+     "e": "Lastik tekerlekli traktörler için yerleşim yeri içindeki azami hız 20 km/s'tir. Diğer motorlu araçların çoğu için yerleşim yeri içindeki sınır 50 km/s olsa da traktörler daha düşük sınıra tabidir. 30 km/s traktörün şehirlerarası çift yönlü yoldaki, 40 km/s bölünmüş yoldaki sınırıdır; 15 km/s ise şehirlerarası yollardaki asgari hızdır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Otoyolda römork çeken bir kamyon için, aksine işaret bulunmayan kesimde uygulanacak azami hız sınırı kaç km/s'tir?",
+     "o": [
+      "90 km/s",
+      "100 km/s",
+      "80 km/s",
+      "70 km/s",
+      "85 km/s"
+     ],
+     "a": 2,
+     "e": "Römorksuz kamyonlar için otoyoldaki azami hız 90 km/s'tir. Yönetmelik'e göre römorklu araçların azami hızı, aynı cins römorksuz araçların sınırından 10 km/s düşüktür. Bu nedenle römork çeken kamyon otoyolda en fazla 80 km/s ile gidebilir. 90 km/s römorksuz kamyonun sınırıdır; 85 km/s ise römorksuz kamyonun bölünmüş yoldaki sınırıdır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Bölünmüş bir yolda arkasına römork takılı bir kamyonetle seyreden Yusuf, denetimde 82 km/s hızla tespit edilmiştir. Aksine işaret yoksa Yusuf'un aracı için azami hız ve ihlal durumu hangisidir?",
+     "o": [
+      "Sınır 85 km/s'tir; ihlal yoktur",
+      "Römorklu araçlar bölünmüş yola giremeyeceğinden hız sınırı uygulanmaz",
+      "Sınır 80 km/s'tir; ihlal vardır",
+      "Sınır 75 km/s'tir; ihlal vardır",
+      "Sınır 95 km/s'tir; ihlal yoktur"
+     ],
+     "a": 3,
+     "e": "Kamyonetlerin bölünmüş yoldaki azami hızı 85 km/s'tir. Römorklu araçların hız sınırı, aynı cins römorksuz araçların sınırından 10 km/s düşük olduğundan Yusuf'un aracı için sınır 75 km/s'tir. 82 km/s ile seyreden Yusuf sınırı 7 km/s aşmıştır. 85 km/s römorksuz kamyonetin, 95 km/s ise kamyonetin otoyoldaki sınırıdır. Römorklu araçların bölünmüş yola girmesi yasak değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Şehirlerarası bir karayolunda, hiçbir zorunluluk bulunmadığı hâlde manzarayı izlemek için otomobiliyle 10 km/s hızla seyreden ve arkasında uzun kuyruk oluşmasına neden olan sürücü hakkında hangisi doğrudur?",
+     "o": [
+      "Şehirlerarası yollarda asgari hız bulunmadığından sürücü dilediği kadar yavaş gidebilir",
+      "Asgari hız 40 km/s olduğundan kurala aykırı davranmıştır",
+      "Azami hızı aşmadığı için kurala uygundur",
+      "Asgari hız kuralı yalnız ticari araçlara uygulanır",
+      "Asgari hız 15 km/s olduğundan kurala aykırı davranmıştır"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre zorunlu hâller dışında şehirlerarası karayollarında asgari hız 15 km/s, otoyollarda 40 km/s'tir. Zorunluluk olmaksızın 10 km/s ile giden sürücü trafiğin akışını engellemekte ve asgari hız kuralını ihlal etmektedir. Azami hızı aşmamak tek başına yeterli değildir. 40 km/s otoyol için öngörülen asgari hızdır. Kural bütün motorlu araç sürücülerini kapsar. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Otoyolda arızası veya başka bir zorunluluğu bulunmadığı hâlde otomobiliyle 30 km/s hızla seyreden sürücüyü durduran trafik ekibinin değerlendirmesi hangisi olmalıdır?",
+     "o": [
+      "Otoyolda asgari hız 15 km/s olduğundan ihlal yoktur",
+      "Asgari hız yalnız gece saatlerinde uygulanır",
+      "Azami hız aşılmadıkça hiçbir ihlal oluşmaz",
+      "Otoyolda asgari hız 40 km/s olduğundan kural ihlali vardır",
+      "Otoyolda yalnız kamyonlar için asgari hız vardır, otomobil sürücüsü serbestçe yavaş gidebilir"
+     ],
+     "a": 3,
+     "e": "Zorunlu hâller dışında otoyollarda asgari hız 40 km/s'tir. Otoyolun yüksek hızlı trafiğinde çok yavaş seyreden araç arkadan çarpma riskini artırdığından bu kural konulmuştur. Arıza, yoğun sis veya trafik sıkışıklığı gibi zorunlu hâller yoksa 30 km/s ile gitmek kurala aykırıdır. 15 km/s şehirlerarası karayolları için öngörülen asgari hızdır. Kural tüm motorlu araçlara uygulanır. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Yönetmelik'e göre otobüs ve minibüslerde bulunan hız sınırlayıcı cihazlar en fazla hangi hıza ayarlanır?",
+     "o": [
+      "100 km/s",
+      "110 km/s",
+      "Ayar zorunluluğu yoktur",
+      "90 km/s",
+      "99 km/s"
+     ],
+     "a": 1,
+     "e": "Yönetmelik, ağır ve yolcu taşıyan araçlarda kazaların sonuçlarını azaltmak amacıyla hız sınırlayıcı cihaz kullanılmasını öngörür. Otobüs ve minibüslerde bu cihazlar 110 km/s'e, kamyon ve çekicilerde ise 99 km/s'e ayarlanır. Cihaz ayarı ile yol için belirlenen azami hız farklı kavramlardır; örneğin otobüsün otoyoldaki azami hızı 100 km/s'tir ve sürücü cihaz ayarına kadar hızlanma hakkına sahip değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Yönetmelik'e göre kamyon ve çekicilerde bulunan hız sınırlayıcı cihazlar en fazla hangi hıza ayarlanır?",
+     "o": [
+      "90 km/s",
+      "100 km/s",
+      "99 km/s",
+      "85 km/s",
+      "110 km/s"
+     ],
+     "a": 2,
+     "e": "Hız sınırlayıcı cihazlar kamyon ve çekicilerde 99 km/s'e, otobüs ve minibüslerde 110 km/s'e ayarlanır. Bu ayar aracın teknik olarak ulaşabileceği en yüksek hızı sınırlar; yol için öngörülen azami hız ise bundan bağımsızdır. Nitekim kamyonun otoyoldaki azami hızı 90 km/s olup sürücü cihazın izin verdiği 99 km/s'e kadar çıkarsa hız ihlali yapmış olur. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Büyükşehir içindeki bir bulvarda trafik komisyonu kararıyla '70' yazılı azami hız levhası bulunmaktadır. Bu bulvarda otomobiliyle 65 km/s hızla giden sürücüyü durduran ekibin değerlendirmesi hangisi olmalıdır?",
+     "o": [
+      "Levhadaki 70 km/s sınırı geçerli olduğundan ihlal yoktur",
+      "Yerleşim yeri içinde sınır her durumda 50 km/s olduğundan ihlal vardır",
+      "Şehir içinde hız sınırı bulunmadığından ihlal yoktur",
+      "Levha ancak İçişleri Bakanı imzalarsa geçerli olduğundan ihlal vardır",
+      "Sürücü levhadaki sınırın en az 20 km/s altında gitmek zorunda olduğundan ihlal vardır"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'teki hız tablosu 'aksine bir trafik işareti yoksa' uygulanır. İl ve ilçe trafik komisyonları, yerleşim yeri içindeki belirli yollar için yolun özelliklerine göre farklı hız sınırları belirleyebilir ve bu sınırlar levhayla gösterilir. Levhayla 70 km/s sınırı konulan bulvarda 65 km/s ile giden sürücü ihlal yapmamıştır. Genel 50 km/s kuralı ancak işaret bulunmadığında geçerlidir. Dayanak: Karayolları Trafik Yönetmeliği m. 100.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 100"
+    },
+    {
+     "q": "Şehirlerarası yolda 70 km/s hızla seyreden bir otomobil sürücüsünün, hızın yarısı kuralına göre öndeki araçla arasında bırakması gereken asgari takip mesafesi kaç metredir?",
+     "o": [
+      "50 metre",
+      "70 metre",
+      "35 metre",
+      "20 metre",
+      "140 metre"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre takip mesafesi, aracın saatteki hızının en az yarısı kadar metredir. 70 km/s hızla giden sürücü bu kurala göre en az 35 metre mesafe bırakmalıdır. 70 metre hızın tamamı kadar, 140 metre ise iki katı kadar mesafe olup kuralın öngördüğü asgari değer değildir. Mesafe ayrıca takip eden aracın 2 saniyede katedeceği yol esas alınarak da belirlenebilir. Dayanak: Karayolları Trafik Yönetmeliği m. 107.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 107"
+    },
+    {
+     "q": "Otoyolda 120 km/s hızla giden Sürücü Burcu'nun, hızın yarısı kuralına göre öndeki araçla arasında bırakması gereken asgari mesafe kaç metredir?",
+     "o": [
+      "120 metre",
+      "40 metre",
+      "50 metre",
+      "240 metre",
+      "60 metre"
+     ],
+     "a": 4,
+     "e": "Takip mesafesi kuralına göre sürücü, aracın saatteki hızının en az yarısı kadar metre mesafe bırakmalıdır. Saatte 120 km hızla giden Burcu için bu mesafe 120 ÷ 2 = 60 metredir. 50 metre tehlikeli madde taşıyan araçların yerleşim yeri dışında bırakması gereken mesafedir; 120 ve 240 metre ise kuralın öngördüğü asgari değerle ilgili değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 107.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 107"
+    },
+    {
+     "q": "Saatte 72 km hızla (saniyede 20 metre) seyreden bir sürücü, takip mesafesini '2 saniye kuralına' göre belirlemek istemektedir. Bu kurala göre bırakması gereken mesafe kaç metredir?",
+     "o": [
+      "72 metre",
+      "40 metre",
+      "36 metre",
+      "20 metre",
+      "144 metre"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre takip mesafesi, hızın yarısı kadar metre olabileceği gibi takip eden aracın 2 saniyede katedeceği yol kadar da belirlenebilir. Saniyede 20 metre yol alan araç 2 saniyede 40 metre gider; bu nedenle 2 saniye kuralına göre mesafe 40 metredir. 36 metre hızın yarısı kuralına göre bulunan değerdir ve soruda istenen yöntem bu değildir. 20 metre yalnız bir saniyelik yoldur. Dayanak: Karayolları Trafik Yönetmeliği m. 107.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 107"
+    },
+    {
+     "q": "Bölünmüş yolda 100 km/s hızla giden bir otomobilin öndeki araçla arasında yaklaşık 40 metre bıraktığı tespit edilmiştir. Trafik ekibinin değerlendirmesi hangisi olmalıdır?",
+     "o": [
+      "Asgari mesafe 50 metre olduğundan takip mesafesi kuralı ihlal edilmiştir",
+      "Asgari mesafe 25 metre olduğundan ihlal yoktur",
+      "Bölünmüş yolda takip mesafesi kuralı uygulanmaz, yalnız otoyolda geçerlidir",
+      "Takip mesafesi yalnız tehlikeli madde taşıyan araçlar için zorunludur",
+      "Asgari mesafe 100 metre olduğundan ihlal vardır"
+     ],
+     "a": 0,
+     "e": "Takip mesafesi, aracın saatteki hızının en az yarısı kadar metredir. 100 km/s ile giden otomobil en az 50 metre mesafe bırakmalıdır; 40 metre bu değerin altındadır ve ani frenlemede arkadan çarpma riskini artırır. 100 metre kuralın öngördüğü asgari değer değildir. Kural tüm yollarda ve tüm araçlar için geçerlidir; tehlikeli madde taşıyan araçlar için ayrıca 50 metrelik özel bir sınır vardır. Dayanak: Karayolları Trafik Yönetmeliği m. 107.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 107"
+    },
+    {
+     "q": "Ağır yük taşıyan bir kamyon şoförü saat 06.00'da yola çıkmış ve hiç mola vermeden sürmeye devam etmektedir. Yönetmelik'e göre en geç saat kaçta mola vermesi veya dinlenmeye çekilmesi gerekir?",
+     "o": [
+      "12.00",
+      "Mola zorunluluğu yoktur",
+      "11.00",
+      "10.30",
+      "10.00"
+     ],
+     "a": 3,
+     "e": "Ağırlığı 3,5 tonu geçen ticari yük araçlarının şoförleri aralıksız olarak 4,5 saatten fazla araç süremez. 4,5 saatlik sürüşten sonra dinlenmeye çekilmiyorlarsa en az 45 dakika mola vermek zorundadır. Saat 06.00'da yola çıkan şoför 4,5 saat sonra, yani en geç 10.30'da mola vermelidir. 12.00'ye kadar sürmesi aralıksız sürüş sınırını aşar. Kolluk bu süreleri takoğraf kayıtlarıyla denetler. Dayanak: Karayolları Trafik Yönetmeliği m. 98.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 98"
+    },
+    {
+     "q": "Yol kontrolünde takoğraf kayıtları incelenen yolcu otobüsü şoförünün, 4,5 saatlik sürüş süresi içinde önce 15 dakika, daha sonra 30 dakika mola verdiği görülmüştür. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Mola tek seferde 45 dakika verilmediği için kurala aykırıdır",
+      "Toplam 45 dakikalık mola en az 15 dakikalık parçalar hâlinde verildiğinden kurala uygundur",
+      "Otobüs şoförleri mola yükümlülüğüne tabi değildir",
+      "Mola süresi önemli değildir; denetimde yalnız günlük toplam sürüş süresine ve hafta tatiline bakılır ve molalar dikkate alınmaz",
+      "Mola toplam 60 dakika olmadığı için kurala aykırıdır"
+     ],
+     "a": 1,
+     "e": "Sürücü dâhil dokuz kişiden fazla yolcu taşıyan ticari araçların şoförleri aralıksız 4,5 saatten fazla araç süremez ve dinlenmeye çekilmiyorlarsa en az 45 dakika mola verir. Yönetmelik bu molanın en az 15 dakikalık parçalar hâlinde kullanılmasına da imkân tanır. 15 ve 30 dakikalık iki mola toplam 45 dakikayı karşıladığından kurala uygundur. Molanın tek seferde verilmesi zorunlu değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 98.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 98"
+    },
+    {
+     "q": "Takoğraf kayıtlarının incelenmesinde, ticari yük taşıyan bir tır şoförünün son 24 saatlik süre içinde toplam 10 saat araç sürdüğü belirlenmiştir. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Sürüş süresi sınırı yalnız yolcu taşıyan araçlar için geçerli olduğundan ihlal yoktur",
+      "24 saatte en çok 12 saat sürülebileceğinden ihlal yoktur",
+      "24 saatte en çok 9 saat sürülebileceğinden kural ihlali vardır",
+      "Aralarda mola verdiyse süre sınırı uygulanmaz",
+      "24 saatte en çok 11 saat sürülebileceğinden ihlal yoktur"
+     ],
+     "a": 2,
+     "e": "Ağırlığı 3,5 tonu geçen ticari yük araçları ile sürücü dâhil dokuz kişiden fazla yolcu taşıyan ticari araçların şoförleri 24 saatlik süre içinde toplam 9 saatten fazla araç süremez. 10 saatlik sürüş bu sınırı aşmaktadır; molaların verilmiş olması toplam sınırı ortadan kaldırmaz. 11 saat, şoförün her 24 saatte kullanması gereken kesintisiz dinlenme süresidir. Dayanak: Karayolları Trafik Yönetmeliği m. 98.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 98"
+    },
+    {
+     "q": "Uluslararası yük taşıyan bir tır şoförünün takoğraf kayıtlarına göre art arda 6 gün araç sürdüğü anlaşılmıştır. Şoförün bundan sonra kullanması gereken asgari hafta tatili ne kadardır?",
+     "o": [
+      "12 saat",
+      "48 saat ve ardından 9 saat",
+      "45 dakika",
+      "11 saat",
+      "24 saat"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre ticari yük ve yolcu taşıyan araçların şoförleri en fazla 6 günlük sürüş süresinden sonra en az 24 saatlik hafta tatili kullanmak zorundadır. 11 saat, her 24 saatlik süre içinde kullanılması gereken kesintisiz dinlenme süresidir; 45 dakika ise 4,5 saatlik aralıksız sürüşten sonraki mola süresidir. Bu kurallar yorgunluğa bağlı kazaların önlenmesi amacını taşır. Dayanak: Karayolları Trafik Yönetmeliği m. 98.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 98"
+    },
+    {
+     "q": "Trafik ekibi yol kontrolünde çeşitli araç sürücülerinin çalışma ve dinlenme sürelerini denetlemektedir. Aşağıdaki sürücülerden hangisi Yönetmelik'teki çalışma ve dinlenme sürelerine ilişkin kurallara tabidir?",
+     "o": [
+      "Azami yüklü ağırlığı 12 ton olan ticari kamyonun şoförü",
+      "Kendi ailesini taşıyan, sürücü dâhil yedi kişilik özel aracın sürücüsü",
+      "Hafta sonu kendi kamyonetiyle pikniğe giden ve yük taşımayan kişi",
+      "Kendi otomobiliyle tatile giden aile babası",
+      "Özel kullanımdaki motosikletiyle gezen sürücü"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'teki çalışma ve dinlenme süreleri; ağırlığı 3,5 tonu geçen ticari yük araçları ile sürücü dâhil dokuz kişiden fazla yolcu taşıyan ticari araçların şoförlerine uygulanır. 12 ton azami yüklü ağırlığa sahip ticari kamyonun şoförü bu kapsamdadır. Özel amaçla kullanılan otomobil, motosiklet, yedi kişilik aile aracı veya yük taşımayan kamyonet sürücüleri bu ticari sürüş sürelerine ilişkin kurallara tabi değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 98.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 98"
+    },
+    {
+     "q": "Bir nakliye şirketinde yapılan denetimde, kamyonlara ait takoğraf kayıtlarının işyerinde ne kadar süre saklandığı sorulmuştur. Yönetmelik'e göre bu kayıtlar işyerinde en az ne kadar süre saklanmalıdır?",
+     "o": [
+      "1 ay",
+      "10 yıl ve süresiz arşiv",
+      "1 yıl",
+      "5 yıl",
+      "6 ay"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre otobüs, kamyon ve çekicilerde takoğraf bulundurulması zorunludur. Takoğraf kayıtları araçta 1 ay, işyerinde ise 5 yıl süreyle saklanır. Bu sayede kolluk hem yol kontrolünde araçtaki son kayıtları, hem de işyerinde geçmişe dönük kayıtları inceleyerek şoförlerin çalışma ve dinlenme sürelerine uyulup uyulmadığını denetleyebilir. 1 ay, kayıtların araçta saklanma süresidir. Dayanak: Karayolları Trafik Yönetmeliği.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği"
+    },
+    {
+     "q": "Yönetmelik'e göre aşağıdaki araçlardan hangisinde takoğraf bulundurulması zorunludur?",
+     "o": [
+      "Otomobil",
+      "Motosiklet",
+      "Lastik tekerlekli traktör",
+      "Kamyon",
+      "Motorlu bisiklet (moped)"
+     ],
+     "a": 3,
+     "e": "Takoğraf, aracın hızını, sürüş ve duraklama sürelerini kaydeden cihazdır. Yönetmelik'e göre otobüs, kamyon ve çekicilerde takoğraf bulundurulması zorunludur; kayıtlar araçta 1 ay, işyerinde 5 yıl saklanır. Kolluk, yol kontrolünde bu kayıtları inceleyerek hız ve şoförlerin çalışma-dinlenme sürelerini denetler. Otomobil, motosiklet, traktör ve moped için bu yükümlülük öngörülmemiştir. Dayanak: Karayolları Trafik Yönetmeliği.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği"
+    },
+    {
+     "q": "Yerleşim yeri dışında Sürücü Taylan, görüşün yetersiz olduğu bir tepe üstüne yaklaşırken önündeki yavaş kamyonu geçmek için sol şeride çıkmıştır. Taylan'ın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Korna çalarak uyarırsa geçme serbesttir",
+      "Görüşün yetersiz olduğu tepe üstlerinde geçme yasak olduğundan kurala aykırıdır",
+      "Yalnız gece saatlerinde yasaktır",
+      "Tepe üstünde geçme yasağı yalnız ağır taşıtları kapsadığından otomobil sürücüsü Taylan serbesttir",
+      "Kamyon yavaş gittiği için geçme serbesttir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre görüşün yetersiz olduğu tepe üstleri ve dönemeçler, önündeki aracı geçmenin yasak olduğu yerlerdendir. Tepenin arkasından gelen aracı göremeyen sürücü karşı yönden gelen araçla çarpışma riski taşır. Öndeki aracın yavaş gitmesi, korna çalmak veya günün saati bu yasağı ortadan kaldırmaz. Yasak bütün sürücüler için geçerlidir. Geçme ancak görüşün yeterli olduğu ve yasak bulunmayan yerde yapılabilir. Dayanak: Karayolları Trafik Yönetmeliği m. 104.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 104"
+    },
+    {
+     "q": "Okul bölgesinde seyreden Sürücü Banu, okul geçidine yaklaşırken önündeki yavaş aracı sol şeritten geçmiştir. Banu'nun davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Yalnız okul saatlerinde yasaktır",
+      "Geçitte yaya yoksa geçme serbesttir",
+      "Öndeki araç yavaş olduğundan geçme zorunludur",
+      "Okul geçidinde yalnız durmak yasaktır, sürücülerin birbirini geçmesi serbesttir",
+      "Yaya ve okul geçitlerine yaklaşırken geçme yasak olduğundan kurala aykırıdır"
+     ],
+     "a": 4,
+     "e": "Yaya ve okul geçitlerine yaklaşırken öndeki aracı geçmek Yönetmelik'te açıkça yasaklanmıştır. Bunun nedeni, öndeki aracın görüşü kapatması sonucu geçitten geçmekte olan yayanın, özellikle çocukların fark edilememesidir. Geçitte o an yaya görülmemesi veya okul saatleri dışında olunması yasağı ortadan kaldırmaz. Öndeki aracın yavaş gitmesi geçme için zorunluluk oluşturmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 104.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 104"
+    },
+    {
+     "q": "Işıklı kavşağa 100 metre kala Sürücü Cem, önündeki aracı sol şeritten geçerek kavşağa daha önce girmeye çalışmıştır. Cem'in davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Kavşaklara yaklaşırken geçme yasak olduğundan kurala aykırıdır",
+      "Kavşaklarda geçme yasağı yalnız yerleşim yeri dışındaki kavşaklar için geçerli olduğundan serbesttir",
+      "Öndeki aracı sağdan geçmesi gerekirdi",
+      "Kavşakta ışık bulunduğu için geçme serbesttir",
+      "Yalnız kavşağın tam içinde geçme yasaktır"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre kavşaklar ve demiryolu geçitleri ile bunlara yaklaşırken önündeki aracı geçmek yasaktır. Kavşağa yaklaşırken araçlar dönüş için şerit değiştirebileceğinden ve kavşağa giren diğer araçların görülmesi zorlaştığından geçme ciddi kaza riski taşır. Yasak yalnız kavşağın içini değil kavşağa yaklaşma kesimini de kapsar; ışık bulunması da yasağı ortadan kaldırmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 104.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 104"
+    },
+    {
+     "q": "Gidiş ve geliş için birer şeridi bulunan iki yönlü bir karayolu tünelinde Sürücü Nazlı, önündeki aracı geçmek için karşı yön şeridine çıkmıştır. Nazlı'nın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Karşıdan araç gelmiyorsa geçme serbesttir",
+      "Tünel aydınlatılmışsa geçme serbesttir",
+      "Bu tür tünellerde geçme yasak olduğundan kurala aykırıdır",
+      "Tünel uzunsa geçme zorunludur",
+      "Tünellerde yalnız ağır taşıtların geçmesi yasaktır, otomobil ise dilediği yerde geçebilir"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre gidiş ve geliş için birer şeridi olan iki yönlü köprü ve tünellerde önündeki aracı geçmek yasaktır. Tünelde kaçış alanı bulunmadığından ve karşıdan gelen araç geç fark edilebileceğinden bu yerlerde geçme kafa kafaya çarpışma riskini artırır. Tünelin aydınlatılmış olması veya o anda karşıdan araç görülmemesi yasağı ortadan kaldırmaz. Yasak tüm araçları kapsar. Dayanak: Karayolları Trafik Yönetmeliği m. 104.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 104"
+    },
+    {
+     "q": "Yönetmelik'e göre aşağıdaki yerlerden hangilerinde önündeki aracı geçmek yasaktır?\nI. Görüşün yetersiz olduğu dönemeç\nII. Görüşün yeterli olduğu, yasak işareti bulunmayan, çok şeritli bölünmüş yolun düz kesimi\nIII. Demiryolu geçidine yaklaşırken",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "I, II ve III"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre görüşün yetersiz olduğu tepe üstleri ve dönemeçler (I) ile kavşaklar ve demiryolu geçitleri ve bunlara yaklaşırken (III) önündeki aracı geçmek yasaktır. Buna karşılık görüşün yeterli olduğu, yasak işareti bulunmayan çok şeritli bölünmüş yolun düz kesimi (II) geçme yasağı bulunan yerler arasında değildir; burada kurallara uygun şekilde geçme yapılabilir. Bu nedenle II'yi içeren seçenekler yanlıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 104.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 104"
+    },
+    {
+     "q": "Trafik ekibi, aşağıdaki geçme davranışlarından hangisinin Yönetmelik'teki geçme yasağı kapsamında olmadığını değerlendirmelidir?",
+     "o": [
+      "Gidiş ve geliş için birer şeridi olan iki yönlü köprü üzerinde, karşıdan araç gelmiyorken geçme",
+      "Görüşün yetersiz olduğu tepe üstünde geçme",
+      "Okul geçidine yaklaşırken geçme",
+      "Hemzemin demiryolu geçidine yaklaşırken öndeki yavaş traktörü geçme",
+      "Görüşün yeterli olduğu ve yasak işareti bulunmayan bölünmüş yolun düz kesiminde geçme"
+     ],
+     "a": 4,
+     "e": "Yönetmelik geçmenin yasak olduğu yerleri sınırlı olarak sayar: trafik işaretiyle yasaklanan yerler, görüşün yetersiz olduğu tepe üstleri ve dönemeçler, yaya ve okul geçitlerine yaklaşırken, kavşaklar ve demiryolu geçitleri ile bunlara yaklaşırken, gidiş ve geliş için birer şeridi olan iki yönlü köprü ve tünellerde. Görüşün yeterli olduğu, işaretle yasaklanmamış bölünmüş yolun düz kesimi bu yerlerden değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 104.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 104"
+    },
+    {
+     "q": "Şehirlerarası yolda Sürücü Oğuz, arkasındaki araca 'beni geçebilirsin' anlamında sol dönüş ışığını yakmıştır. Bu davranış hakkında hangisi doğrudur?",
+     "o": [
+      "Yalnız gece yapılırsa kurala uygundur",
+      "Dönüş ışığını 'geç' anlamında kullanmak yasak olduğundan kurala aykırıdır",
+      "Dönüş ışığını kullanmak tamamen sürücünün takdirine bırakıldığından kurala aykırılık yoktur",
+      "Nezaket kuralı olduğundan kurala uygundur",
+      "Yalnız ağır taşıtlar için serbesttir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre dönüş ışıklarını arkadan gelen araç sürücülerine 'geç' anlamında kullanmak yasaktır. Dönüş ışığı sürücünün kendi dönüş veya şerit değiştirme niyetini bildirmek içindir; başka amaçla kullanılması arkadaki sürücüyü yanıltır ve öndeki yolu göremeyen sürücünün tehlikeli bir geçmeye kalkışmasına yol açabilir. Kuralın gece-gündüz veya araç türüne göre istisnası yoktur. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Tehlikeli madde taşıyan bir tankerin şoförü, yerleşim yeri dışında 60 km/s hızla giderken öndeki kamyonla arasında 35 metre bırakmıştır. Trafik ekibinin değerlendirmesi hangisi olmalıdır?",
+     "o": [
+      "Asgari mesafe 25 metre olduğundan ihlal yoktur",
+      "Takip mesafesi kuralı yalnız otomobiller için geçerli olduğundan tankerde ihlal yoktur ve işlem yapılmaz",
+      "Tehlikeli madde taşıyan araç en az 50 metre bırakması gerektiğinden ihlal vardır",
+      "Hızın yarısı 30 metre olduğundan ihlal yoktur",
+      "Tehlikeli madde taşıyan araçlar için asgari mesafe 100 metredir"
+     ],
+     "a": 2,
+     "e": "Genel kurala göre takip mesafesi hızın yarısı kadar metredir; 60 km/s için bu 30 metre eder. Ancak Yönetmelik, tehlikeli madde taşıyan araçlar için yerleşim yeri dışında öndeki araçla en az 50 metre mesafe bırakılmasını ayrıca öngörmüştür. Özel kural genel kurala göre öncelikle uygulandığından 35 metre yetersizdir ve ihlal vardır. 100 metre Yönetmelik'te öngörülen bir mesafe değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 107.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 107"
+    },
+    {
+     "q": "Ticari yolcu taşıyan bir otobüs şoförünün, bir önceki gün seferini bitirdikten sonra yalnız 8 saat dinlenip yeniden yola çıktığı tespit edilmiştir. Yönetmelik'e göre bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Her 24 saatte 11 saat kesintisiz dinlenme gerektiğinden kurala aykırıdır",
+      "Dinlenme süresi şoförün takdirine bırakılmıştır",
+      "Yolcu taşıyan şoförler için dinlenme süresi değil, yalnız mola süresi öngörülmüştür",
+      "Her 24 saatte 6 saat dinlenme yeterli olduğundan kurala uygundur",
+      "Her 24 saatte 8 saat dinlenme yeterli olduğundan kurala uygundur"
+     ],
+     "a": 0,
+     "e": "Ağırlığı 3,5 tonu geçen ticari yük araçları ile sürücü dâhil dokuz kişiden fazla yolcu taşıyan ticari araçların şoförleri her 24 saatlik süre içinde 11 saat kesintisiz dinlenmek zorundadır. 8 saatlik dinlenme bu süreyi karşılamaz. Dinlenme süresi şoförün veya işverenin takdirine bırakılmamıştır. 45 dakikalık mola ise aralıksız 4,5 saatlik sürüşten sonra verilir ve günlük dinlenmenin yerine geçmez. Dayanak: Karayolları Trafik Yönetmeliği m. 98.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 98"
+    },
+    {
+     "q": "Işık, levha ve görevli bulunmayan bir kavşakta, tali yoldan ana yola çıkmak isteyen Sürücü Levent ile ana yolda seyreden Sürücü Deniz aynı anda kavşağa gelmiştir. Geçiş hakkı hakkında hangisi doğrudur?",
+     "o": [
+      "Kavşağa önce kim girerse o geçer",
+      "Levent, ana yoldan gelen Deniz'e geçiş hakkı vermelidir",
+      "Sağdan gelen hangisiyse yol ona verilir, yolun önemi dikkate alınmaz",
+      "Daha büyük aracı kullanan sürücü geçiş hakkına sahiptir",
+      "Deniz, tali yoldan gelen Levent'e geçiş hakkı vermelidir"
+     ],
+     "a": 1,
+     "e": "Görevli, levha veya ışık bulunmayan kavşaklarda geçiş hakkı sıralamasında ana yoldan gelen araçlar, tali yoldan gelenlere göre önceliklidir; tali yoldan ana yola çıkan sürücü ana yoldaki araca yol verir. Sağdan gelene yol verme kuralı ancak kavşak kolları eşit önemde olduğunda uygulanır. Kavşağa önce girme veya aracın büyüklüğü geçiş üstünlüğü sağlamaz. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Işık, levha ve görevli bulunmayan bir kavşakta karşılıklı yönlerden gelen iki otomobilden Sürücü Alp sola dönmek, Sürücü Ece ise doğru geçmek istemektedir. Geçiş hakkı hakkında hangisi doğrudur?",
+     "o": [
+      "Kavşağa önce giren geçer",
+      "Sola dönüşler her zaman öncelikli olduğundan Ece beklemek ve Alp'in dönüşünü tamamlamasına izin vermek zorundadır",
+      "İki sürücü de durup korna ile anlaşmalıdır",
+      "Sola dönecek olan Alp, doğru geçen Ece'ye yol vermelidir",
+      "Doğru geçen Ece, dönüş yapacak Alp'e yol vermelidir"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'teki geçiş hakkı sıralamasına göre kavşakta doğru geçen araçlar, dönüş yapan araçlara göre önceliklidir; dönüş yapan sürücü doğru geçen araca yol verir. Bu nedenle sola dönmek isteyen Alp, karşı yönden doğru gelen Ece'nin geçmesini beklemelidir. Kavşağa önce girmek veya korna çalmak geçiş hakkı sağlamaz; sola dönüşlerin öncelikli olduğu iddiası da yanlıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Işık ve levha bulunmayan bir kavşağa, sireni ve ışıklı işaretleri çalışır hâlde görev yapan bir ambulans ile ana yolda seyreden bir otomobil aynı anda yaklaşmıştır. Geçiş hakkı hakkında hangisi doğrudur?",
+     "o": [
+      "Geçiş üstünlüğüne sahip ambulansa yol verilmelidir",
+      "Sağdan gelen araç önceliklidir",
+      "Ambulans hasta taşımıyorsa sıradan araç sayılır",
+      "Kavşakta geçiş üstünlüğü uygulanmaz, yalnız ana yol-tali yol kuralı esas alınır",
+      "Ana yoldaki otomobil önceliklidir"
+     ],
+     "a": 0,
+     "e": "Görevli, levha veya ışık bulunmayan kavşaklarda geçiş hakkı sıralamasında ilk sırada geçiş üstünlüğü olan araçlar yer alır. Görev hâlinde, sesli ve ışıklı uyarı işaretlerini çalıştıran ambulansa diğer bütün sürücüler yol vermek zorundadır. Ana yol-tali yol, sağdan gelen gibi kurallar ancak geçiş üstünlüğü olan bir araç bulunmadığında uygulanır. Ambulansın o an içinde hasta bulunup bulunmaması değil, görev hâlinde uyarı işaretlerini kullanması önemlidir. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Kolları eşit önemde olan, ışık, levha ve görevli bulunmayan bir köy kavşağına bir at arabası ile bir otomobil aynı anda gelmiştir. Geçiş hakkı hakkında Yönetmelik'e göre hangisi doğrudur?",
+     "o": [
+      "Köy kavşaklarında geçiş kuralı bulunmadığından sürücüler kendi aralarında anlaşarak geçer",
+      "Hayvanlı araçlar her zaman önceliklidir",
+      "Motorsuz araç olan at arabası, motorlu araca yol vermelidir",
+      "Sağdan gelen araç her durumda önceliklidir",
+      "Otomobil, at arabasına yol vermelidir"
+     ],
+     "a": 2,
+     "e": "Kolları eşit önemdeki kavşaklarda Yönetmelik bazı özel kurallar öngörür: motorsuz araç sürücüleri motorlu araçlara, traktör ve iş makinesi sürücüleri diğer motorlu araçlara geçiş hakkı verir; bunların dışında soldaki araç sağdan gelene yol verir. At arabası motorsuz araç olduğundan otomobile yol vermelidir. Hayvanlı araçların öncelikli olduğu veya köy kavşaklarında kural bulunmadığı ifadeleri yanlıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Işıklı bir kavşakta yeşil ışıkta sağa dönen Sürücü Gül, dönüş yaptığı yoldaki yaya geçidinden kurallara uygun şekilde karşıya geçen yayalarla karşılaşmıştır. Gül'ün yapması gereken hangisidir?",
+     "o": [
+      "Hızlanarak yayalar geçide ulaşmadan dönüşünü tamamlamak ve kavşağı boşaltmak",
+      "Yayaların arasından yavaşça geçmek",
+      "Yayaları el işaretiyle durdurmak",
+      "Yeşil ışık kendisine yandığı için korna çalarak geçmek",
+      "Durup yayaların geçmesini beklemek"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre kavşaklarda dönüş yapan sürücüler, girdikleri yolda kurallara uygun olarak karşıya geçmekte olan yayalara ilk geçiş hakkını vermek zorundadır. Sürücüye yeşil ışık yanması, dönüş yaptığı yoldaki yayaların geçiş hakkını ortadan kaldırmaz. Korna çalmak, yayaların arasından geçmek veya hızlanarak öne geçmeye çalışmak yayaların güvenliğini tehlikeye atar. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Sağa dönmek isteyen kamyonet sürücüsü Erkan, yolun sağında bulunan ve dönüş yönünde ilerlemeye devam eden bir bisiklet yolundaki bisikletliyle aynı anda kavşağa gelmiştir. Erkan'ın yapması gereken hangisidir?",
+     "o": [
+      "Bisikletliye korna çalarak durmasını işaret etmek",
+      "Motorlu araç olduğu için önce dönmek",
+      "Bisikletliyi sağından geçerek dönüşü tamamlamak",
+      "Bisiklet yolundaki bisikletli motorsuz araç olduğundan önce kendisinin dönmesi gerektiğini düşünmek",
+      "Bisiklet yolundaki bisikletliye geçiş hakkı vermek"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre kavşaklarda dönüş yapan sürücüler, bisiklet yolu üzerinde ilerleyen bisiklet sürücülerine geçiş hakkı vermek zorundadır. Motorsuz aracın motorlu araca yol vermesi kuralı kolları eşit kavşaklarda farklı yönlerden gelen araçlar içindir; ayrılmış bisiklet yolunda düz devam eden bisikletli ise korunur. Sağa dönüşlerde bisikletlinin kör noktada kalabileceği dikkate alınarak dikkatle beklenmelidir. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Kolları eşit önemde olan ve ışık, levha veya görevli bulunmayan bir kavşağa, sağdan gelen bir iş makinesi ile soldan gelen bir otomobil aynı anda yaklaşmıştır. Geçiş hakkı hakkında hangisi doğrudur?",
+     "o": [
+      "Kavşağa önce giren geçer",
+      "İki araç da durur ve trafik polisinin gelmesini bekler, sonra polis karar verir",
+      "İş makineleri kavşaklarda her zaman önceliklidir",
+      "İş makinesi, sağdan gelse bile otomobile yol vermelidir",
+      "Sağdan geldiği için iş makinesi önceliklidir"
+     ],
+     "a": 3,
+     "e": "Kolları eşit önemdeki kavşaklarda genel kural soldaki aracın sağdan gelene yol vermesidir. Ancak Yönetmelik bu kuraldan önce bazı özel öncelikler belirler: motorsuz araçlar motorlu araçlara, lastik tekerlekli traktör ve iş makinesi sürücüleri diğer motorlu araçlara geçiş hakkı verir. Bu nedenle sağdan gelse de iş makinesi otomobile yol vermelidir. Kavşağa önce girmek veya polis beklemek geçiş hakkını belirlemez. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Yönetmelik'e göre görevli, levha veya ışık bulunmayan kavşaklardaki geçiş hakkı sıralamasında ilk sırada hangi araçlar yer alır?",
+     "o": [
+      "Geçiş üstünlüğüne sahip araçlar",
+      "Bölünmüş yoldan gelen araçlar",
+      "Doğru geçen ve raylı sistemle çalışan tramvaylar",
+      "Dönel kavşak içindeki araçlar",
+      "Ana yoldan gelen araçlar"
+     ],
+     "a": 0,
+     "e": "Yönetmelik, görevli, levha veya ışık bulunmayan kavşaklarda geçiş hakkını belirli bir sıraya bağlamıştır: önce geçiş üstünlüğüne sahip araçlar, sonra doğru geçen tramvaylar, ardından bölünmüş yoldan gelenler, ana yoldan gelenler, dönel kavşak içindeki araçlar, karayolundan gelenler ve dönüş yapanlara göre doğru geçenler gelir. Diğer seçenekler bu sıralamada geçiş üstünlüğü olan araçlardan sonra yer alır. Dayanak: Karayolları Trafik Yönetmeliği m. 109.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 109"
+    },
+    {
+     "q": "Çok şeritli bir caddede Sürücü Murat, yolcu indirmek için aracını sol şeritte kısa süreliğine durdurmuştur. Murat'ın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Kısa süreli olduğu için duraklama serbesttir",
+      "Sol şeritte duraklamak yasak olduğundan kurala aykırıdır",
+      "Yolcu indirmek amacıyla her şeritte duraklanabilir",
+      "Sol şeritte yalnız park etmek yasaktır, yolcu indirmek için kısa süreli duraklama serbesttir",
+      "Dörtlü ikaz ışıklarını yakarsa serbesttir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre sol şeritte duraklamak yasaktır. Duraklama, yolcu indirme veya bindirme gibi zorunlu hâllerde aracın kısa süreli durdurulmasıdır; ancak bu durdurma da yalnız izin verilen yerlerde yapılabilir. Sol şeritte duran araç arkadan gelen ve hızlı seyreden trafik için çarpma tehlikesi oluşturur. Dörtlü ikaz ışıklarının yakılması veya sürenin kısa olması yasağı ortadan kaldırmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 113.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 113"
+    },
+    {
+     "q": "Bir market önünde, sağ şeritte park hâlindeki araçların yanına aracını yanaştırıp alışveriş yapan eşini beklemek için duraklayan sürücü hakkında hangisi doğrudur?",
+     "o": [
+      "Market önlerinde yük ve yolcu indirme-bindirme amacıyla çift sıra duraklama serbesttir, sürücü araçtan inmedikçe ihlal yoktur",
+      "Dörtlü ikaz ışığı yakılırsa serbesttir",
+      "Duraklamış araçların yol tarafında (çift sıra) duraklamak yasak olduğundan kurala aykırıdır",
+      "Araçta sürücü bulunduğu için serbesttir",
+      "Beş dakikadan kısa sürerse serbesttir"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre duraklamış veya park etmiş araçların yol tarafında, yani çift sıra hâlinde duraklamak yasaktır. Çift sıra duraklama şeridi daraltır, trafiğin akışını bozar ve şerit değiştirmek zorunda kalan araçlar için kaza riski yaratır. Sürücünün araçta bulunması, sürenin kısa olması veya dörtlü ikaz ışıklarının yakılması yasağı ortadan kaldırmaz. Market önü gibi yerler için de istisna öngörülmemiştir. Dayanak: Karayolları Trafik Yönetmeliği m. 113.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 113"
+    },
+    {
+     "q": "Özel otomobil sürücüsü Kenan, arkadaşını almak için aracını taksi durağının önünde kısa süreliğine durdurmuştur. Kenan'ın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Taksi durakları yalnız park için yasaktır, duraklama için serbesttir",
+      "Yalnız gece saatlerinde yasaktır",
+      "Kısa süreli olduğu için kurala uygundur",
+      "Taksi durağında duraklamak yasak olduğundan kurala aykırıdır",
+      "Durakta taksi yoksa kurala uygundur"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre otobüs, tramvay ve taksi duraklarında duraklamak yasaktır. Duraklar toplu taşıma ve ticari taksi araçlarının yolcu indirip bindirmesi için ayrılmış alanlardır; buralarda başka araçların durması bu hizmeti aksatır ve trafik güvenliğini tehlikeye atar. Durakta o an taksi bulunmaması veya sürenin kısa olması yasağı ortadan kaldırmaz. Duraklamanın yasak olduğu her yerde park da yasaktır. Dayanak: Karayolları Trafik Yönetmeliği m. 113.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 113"
+    },
+    {
+     "q": "Yerleşim yeri içinde Sürücü Selma, aracını bir kavşağın köşesine 3 metre mesafede yolcu indirmek için durdurmuştur. Selma'nın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Yerleşim yeri içinde kavşağa 5 metre mesafede duraklamak yasak olduğundan kurala aykırıdır",
+      "Yerleşim yeri içinde kavşaklara yasak mesafe 2 metre olduğundan ve yolcu indirildiğinden kurala uygundur",
+      "Yasak mesafe 100 metre olduğundan kurala aykırıdır",
+      "Yalnız kavşağın içinde duraklamak yasaktır",
+      "Yolcu indirmek için duraklama her yerde serbesttir"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre kavşak, tünel, köprü ve bağlantı yollarına yerleşim yeri içinde 5 metre, yerleşim yeri dışında 100 metre mesafede duraklamak yasaktır. Selma kavşağa 3 metre mesafede durduğu için yasak alan içindedir. Kavşak köşesinde duran araç dönüş yapan sürücülerin görüşünü engeller. 100 metre yerleşim yeri dışında uygulanan mesafedir; yolcu indirme amacı yasağı kaldırmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 113.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 113"
+    },
+    {
+     "q": "Yerleşim yeri dışındaki bir karayolunda Sürücü Hasan, aracını bir trafik işaret levhasına 60 metre mesafede yol kenarında duraklatmıştır. Hasan'ın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Levhanın türüne bakılmaksızın duraklama serbesttir",
+      "Yerleşim yeri dışında yasak mesafe 15 metre olduğundan kurala uygundur",
+      "Yerleşim yeri dışında yasak mesafe 50 metre olduğundan kurala uygundur",
+      "İşaret levhalarına yakın duraklama yasağı yalnız yerleşim yeri içinde uygulanır, yerleşim yeri dışında hiçbir mesafe sınırı yoktur",
+      "Yerleşim yeri dışında işaret levhalarına 100 metre mesafede duraklamak yasak olduğundan kurala aykırıdır"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre işaret levhalarına, görülmelerini engelleyecek şekilde yerleşim yeri içinde 15 metre, yerleşim yeri dışında 100 metre mesafede duraklamak yasaktır. Yerleşim yeri dışında araçlar daha yüksek hızla seyrettiğinden levhanın uzaktan görülebilmesi gerekir. Hasan levhaya 60 metre mesafede durduğu için yasak alan içindedir. 15 metre yerleşim yeri içinde uygulanan mesafedir. Dayanak: Karayolları Trafik Yönetmeliği m. 113.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 113"
+    },
+    {
+     "q": "Sürücü Nesrin, aracını bir ilkokulun giriş kapısına 3 metre mesafede yol kenarına park etmiştir. Nesrin'in davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Okul tatildeyse park serbesttir",
+      "Okul kapılarına yasak mesafe 15 metre olduğundan kurala aykırıdır",
+      "Okul giriş-çıkış kapılarına 5 metre mesafede park yasak olduğundan kurala aykırıdır",
+      "Okul kapıları için park yasağı bulunmadığından ve yalnız duraklama yasak olduğundan kurala uygundur",
+      "Okul kapılarına yasak mesafe 2 metre olduğundan kurala uygundur"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre okul, hastane, sinema, fabrika gibi yerlerin giriş-çıkış kapılarına her iki yönden 5 metre mesafe içinde park etmek yasaktır. Nesrin aracını kapıya 3 metre mesafede bıraktığından yasak alan içindedir. 15 metre toplu taşıma durak levhaları ile geçiş üstünlüğü olan araçların giriş-çıkış levhaları için öngörülen mesafedir. Kural okulun açık veya tatilde olmasına göre değişmez. Dayanak: Karayolları Trafik Yönetmeliği m. 115.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 115"
+    },
+    {
+     "q": "Bir itfaiye istasyonunun önünde, geçiş üstünlüğü olan araçların giriş-çıkışını gösteren levhaya 10 metre mesafede park edilmiş bir otomobil tespit edilmiştir. Trafik ekibinin değerlendirmesi hangisi olmalıdır?",
+     "o": [
+      "İtfaiye aracı o an çıkmıyorsa ihlal yoktur",
+      "Bu levhalara 15 metre mesafede park yasak olduğundan ihlal vardır",
+      "Bu levhalara yasak mesafe 3 metre olduğundan ve araç 10 metrede bulunduğundan ihlal yoktur",
+      "Bu levhalara 5 metre mesafede park yasak olduğundan ihlal yoktur",
+      "Bu levhalar için park yasağı öngörülmemiştir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre geçiş üstünlüğüne sahip araçların giriş ve çıkışlarını gösteren levhalara her iki yönden 15 metre mesafe içinde park etmek yasaktır. İtfaiye, ambulans ve polis araçlarının acil durumlarda engelsiz çıkabilmesi için bu alan boş tutulmalıdır. 10 metre mesafede park eden araç yasak alan içindedir. Yasak, o an bir aracın çıkıp çıkmamasından bağımsızdır. 5 metre okul ve hastane kapıları için öngörülen mesafedir. Dayanak: Karayolları Trafik Yönetmeliği m. 115.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 115"
+    },
+    {
+     "q": "Sürücü Barış, aracını bir yaya alt geçidinin girişine 6 metre mesafede yol kenarına park etmiştir. Barış'ın davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Alt geçitler için park yasağı öngörülmemiştir",
+      "Alt ve üst geçitlere 10 metre mesafede park yasak olduğundan kurala aykırıdır",
+      "Alt geçitlere yasak mesafe 100 metre olup yalnız yerleşim yeri dışında uygulanır",
+      "Yalnız üst geçitlerin altında park yasaktır",
+      "Alt geçitlere yasak mesafe 5 metre olduğundan kurala uygundur"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre alt ve üst geçitler ile köprüler üzerinde veya bunlara 10 metre mesafe içinde park etmek yasaktır. Barış aracını alt geçide 6 metre mesafede bıraktığı için yasak alan içindedir. Bu kural geçitlerin ve köprülerin görünürlüğünü ve kullanımını korumaya yöneliktir. 5 metre yangın muslukları ile okul ve hastane kapıları için öngörülen mesafedir. Dayanak: Karayolları Trafik Yönetmeliği m. 115.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 115"
+    },
+    {
+     "q": "Bir alışveriş merkezinin otoparkında, engelli işareti bulunan park yerine aracını bırakan ve engelli olmayan sürücü 'Yalnız beş dakika kalacaktım' demiştir. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Beş dakikadan kısa park serbesttir",
+      "Başka boş yer yoksa park serbesttir",
+      "Engelli park yerleri yalnız hafta içi mesai saatlerinde ve resmî kurumların otoparklarında korunur",
+      "Engelliler için ayrılmış yere park etmek süreye bakılmaksızın yasaktır",
+      "Otopark özel mülk olduğundan kural uygulanmaz"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre engelliler için ayrılmış park yerlerine bu hakka sahip olmayanların park etmesi yasaktır. Yasak, park süresinin kısa olmasına, otoparkta başka boş yer bulunmamasına veya günün saatine göre değişmez. Bu yerler hareket kısıtlılığı olan kişilerin günlük yaşama erişimi için ayrılmıştır. Kolluk, bu tür ihlallerde 2918 sayılı Kanun'daki yaptırımı uygular. Dayanak: Karayolları Trafik Yönetmeliği m. 115.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 115"
+    },
+    {
+     "q": "Sürücü Pelin, okul çıkışında çocuğunu beklemek için aracını yaya geçidinin üzerine park etmiştir. Trafik ekibinin değerlendirmesi hangisi olmalıdır?",
+     "o": [
+      "Yaya geçidinde park yasağı yalnız ışıklı yaya geçitlerinde ve yerleşim yeri dışında uygulanır",
+      "Araçta kimse yoksa ihlal yoktur",
+      "Duraklamanın yasak olduğu yaya geçidinde park da yasak olduğundan ihlal vardır",
+      "Okul saatlerinde velilere park serbesttir",
+      "Yaya geçitleri için yalnız duraklama yasağı bulunduğundan ihlal yoktur"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre yaya ve okul geçitlerinde duraklamak yasaktır. Ayrıca duraklamanın yasak olduğu her yerde park etmek de yasaktır. Bu nedenle yaya geçidine park eden Pelin kurala aykırı davranmıştır. Yaya geçidini işgal eden araç yayaların, özellikle okul çıkışında çocukların güvenli geçişini engeller ve görüşü kapatır. Velilere veya okul saatlerine özgü bir istisna yoktur. Dayanak: Karayolları Trafik Yönetmeliği m. 113 ve m. 115.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 113, m. 115"
+    },
+    {
+     "q": "Yerleşim yeri içinde bir sürücü, aracını toplu taşıma durak levhasına 20 metre mesafede, park yasağı işareti bulunmayan yol kenarına park etmiştir. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Durak levhasına yasak mesafe 5 metredir ancak durak bulunan caddede araç kesinlikle bırakılamaz",
+      "Durak levhasına yasak mesafe 50 metre olduğundan ihlal vardır",
+      "Durak levhasına yasak mesafe 25 metre olduğundan ihlal vardır",
+      "Durak bulunan caddelerde park tamamen yasaktır",
+      "Durak levhasına yasak mesafe 15 metre olduğundan ihlal yoktur"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre toplu taşıma araçlarının durak yerlerini belirten levhalara her iki yönden 15 metre mesafe içinde park etmek yasaktır. Aracını 20 metre mesafede ve park yasağı işareti bulunmayan yere bırakan sürücü bu sınırın dışında kaldığından ihlal yapmamıştır. Durak bulunan caddelerin tamamında park yasağı öngörülmemiştir. Kolluk, ölçümü tutanağa yazarak değerlendirme yapar. Dayanak: Karayolları Trafik Yönetmeliği m. 115.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 115"
+    },
+    {
+     "q": "Yerleşim yeri içinde bir otomobil, belirlenmiş bir yangın musluğuna 7 metre mesafede, park yasağı işareti bulunmayan yol kenarına park edilmiştir. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Yangın musluklarına yasak mesafe 5 metre olduğundan ihlal yoktur",
+      "Yangın musluğuna yakın park yalnız itfaiye tarafından değerlendirilir, kolluk işlem yapamaz",
+      "Yangın musluklarına yasak mesafe 15 metre olduğundan ihlal vardır",
+      "Yangın musluklarına yasak mesafe 10 metre olduğundan ihlal vardır",
+      "Yangın musluğu bulunan sokaklarda park tamamen yasaktır"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre belirlenmiş yangın musluklarına her iki yönden 5 metre mesafe içinde park etmek yasaktır. 7 metre mesafede ve park yasağı işareti bulunmayan yere bırakılan araç bu sınırın dışındadır; bu nedenle ihlal yoktur. 15 metre durak levhaları ve geçiş üstünlüğü olan araçların giriş-çıkış levhaları, 10 metre ise alt-üst geçitler ve köprüler için öngörülen mesafedir. Park denetimi kolluğun görevidir. Dayanak: Karayolları Trafik Yönetmeliği m. 115.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 115"
+    },
+    {
+     "q": "Gece saatlerinde şehirlerarası yolda yeterince aydınlatılmamış uzun bir tünele giren Sürücü Kaan, karşıdan araç gelmediği hâlde kısa farlarla ilerlemektedir. Yönetmelik'e göre bu tünelde kural olarak hangi ışığın kullanılması gerekir?",
+     "o": [
+      "Dörtlü ikaz ışıkları",
+      "Yalnız park lambaları",
+      "Uzağı gösteren (uzun hüzmeli) ışık",
+      "Hiçbir ışık yakılmaz, tünel ışıklarıyla yetinilir",
+      "Yalnız sis ışıkları"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre uzağı gösteren ışıkların yerleşim yeri dışındaki karayollarında gece ve yeterince aydınlatılmamış tünellerde kullanılması gerekir; ancak karşıdan gelen veya öndeki araç sürücüsünün gözünü kamaştıracak durumlarda yakını gösteren ışığa geçilir. Karşıdan araç gelmediği için Kaan uzun farlarını yakmalıdır. Yalnız park veya sis ışığıyla araç sürmek yasaktır; dörtlü ikaz ışıkları tehlike bildirmek içindir. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Gece yerleşim yeri dışındaki aydınlatılmamış bir yolda, karşıdan araç gelmezken ve öndeki bir aracı yakından izlemezken sürücünün kullanması gereken ışık hangisidir?",
+     "o": [
+      "Uzağı gösteren ışık",
+      "Yalnız park lambası",
+      "Yakını gösteren ışık",
+      "Dörtlü ikaz ışığı ve sis ışıklarının birlikte kullanılması",
+      "Yalnız sis ışığı"
+     ],
+     "a": 0,
+     "e": "Yerleşim yeri dışındaki karayollarında gece, karşılaşma veya öndeki aracı yakından izleme gibi kamaştırma tehlikesi yaratan durumlar yoksa uzağı gösteren ışık kullanılır. Bu ışık sürücünün yolu ve engelleri uzaktan görmesini sağlar. Yalnız park veya sis ışığıyla araç sürmek yasaktır; dörtlü ikaz ışıkları ise aracın tehlike arz ettiğini bildirmek içindir ve yol aydınlatması amacıyla kullanılmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Gece şehirlerarası yolda bir kamyonu yakından izleyen Sürücü Mete, uzun farlarını yakarak kamyonun arkasından gitmektedir. Mete'nin davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "Öndeki kamyon büyük araç olduğundan kurala uygundur",
+      "Öndeki aracı yakından izlerken yakını gösteren ışık kullanılması gerektiğinden kurala aykırıdır",
+      "Yalnız karşıdan araç gelirken kısa far zorunludur",
+      "Yerleşim yeri dışında gece uzun far her zaman zorunlu olduğundan kurala uygundur",
+      "Uzun far yalnız yerleşim yeri içinde yasak olduğundan, yerleşim yeri dışında takip ederken kullanılabilir"
+     ],
+     "a": 1,
+     "e": "Uzağı gösteren ışık, yerleşim yeri dışında gece kural olarak kullanılsa da öndeki aracı yakından izlerken sürücünün aynalarından gözünü kamaştırabileceği için yasaktır. Yönetmelik'e göre öndeki aracı yakından izlerken yakını gösteren ışık kullanılır. Kural, yalnız karşılaşmalarla sınırlı değildir; öndeki aracın büyük veya küçük olması da sonucu değiştirmez. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Gece yerleşim yeri dışında öndeki aracı geçmek için sol şeride çıkan Sürücü Volkan, geçiş sırasında hangi ana kadar yakını gösteren ışık kullanmalı, ardından uzun farlarını yakabilir?",
+     "o": [
+      "Geçmeye başlamadan önce uzun farlarını yakmalıdır",
+      "Geçme sırasında bütün ışıklarını söndürmelidir",
+      "Geçiş tamamlanıp 1 km gidinceye kadar",
+      "Geçtiği araçla yan yana gelinceye kadar",
+      "Geçme süresince yalnız sis ışıklarını yakarak geçtiği sürücüyü uyarmalıdır"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre yakını gösteren ışık, gece öndeki aracı geçerken geçilen araçla yan yana gelinceye kadar kullanılır. Bu sayede geçilen aracın sürücüsünün dikiz aynalarından gözü kamaşmaz. Yan yana gelindikten sonra öndeki yol açıksa uzağı gösteren ışık kullanılabilir. Geçmeden önce uzun far yakmak öndeki sürücüyü kamaştırır; karşılaşmada veya geçişte ışıkları söndürmek ve gereksiz sis ışığı kullanmak ise yasaktır. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Gündüz saatlerinde yoğun sisli bir havada şehirlerarası yolda seyreden sürücü, Yönetmelik'e göre hangi ışığı kullanmalıdır?",
+     "o": [
+      "Yalnız park lambaları",
+      "Uzağı gösteren ışık",
+      "Yalnız dörtlü ikaz ışıkları ve korna ile uyarı",
+      "Hiçbir ışık yakılmaz, çünkü gündüzdür",
+      "Yakını gösteren ışık"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre yakını gösteren ışık, gündüz sisli, yağışlı veya kapalı havalarda görüşün azaldığı durumlarda kullanılır. Gündüz olması ışık yakma yükümlülüğünü ortadan kaldırmaz; amaç hem sürücünün görmesi hem de diğer sürücülerce görülmesidir. Sisli havada uzun far, ışığın sis zerreciklerinden yansıması nedeniyle görüşü daha da azaltır. Yalnız park lambası veya dörtlü ikaz ışığıyla seyretmek ise yeterli değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Açık ve berrak bir yaz gecesinde iyi aydınlatılmış bir şehir caddesinde sis ışıklarını yakarak seyreden sürücü hakkında hangisi doğrudur?",
+     "o": [
+      "Sis ışıkları yalnız gündüz yasaktır",
+      "Gece olduğu için sis ışığı zorunludur",
+      "Sis ışıklarını gerekmediği hâlde kullanmak yasak olduğundan kurala aykırıdır",
+      "Sis ışığı aydınlatılmış caddelerde kısa far yerine kullanılabileceği için kurala uygundur",
+      "Sis ışıkları her zaman kullanılabileceğinden kurala uygundur"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre sis ışıkları; sisli, kar veya sağanak yağışlı havalarda görüş mesafesini artırmak ve aracın görülmesini sağlamak amacıyla kullanılır. Bu koşullar olmadığı hâlde sis ışıklarının kullanılması yasaktır; çünkü bu ışıklar diğer sürücülerin gözünü kamaştırabilir. Açık havada aydınlatılmış caddede sis ışığı kullanmak kurala aykırıdır. Yalnız sis ışığıyla araç sürmek de ayrıca yasaktır. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Gece yerleşim yeri dışında karşıdan gelen aracın sürücüsünün gözünü kamaştırmamak için farlarını tamamen söndürerek ilerleyen Sürücü Necati hakkında hangisi doğrudur?",
+     "o": [
+      "Karşılaşmada ışıkları söndürmek zorunludur",
+      "Karşılaşmada ışıkları söndürmek yasak olduğundan kurala aykırıdır; yakını gösteren ışık kullanmalıdır",
+      "Karşı sürücüyü koruduğu için kurala uygundur",
+      "Yalnız uzun farları söndürüp park lambasıyla devam etmesi gerekirdi; kısa far kullanmak da karşı sürücünün gözünü kamaştırır",
+      "Işık kullanımı sürücünün takdirindedir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre karşılaşmalarda uzağı gösteren ışık söndürülerek yakını gösteren ışık yakılır; ancak ışıkların tamamen söndürülmesi yasaktır. Işıkları söndüren sürücü yolu göremez ve karşıdan gelen sürücü tarafından görülmez; bu da ciddi kaza riski yaratır. Yalnız park lambasıyla seyretmek de yasaktır. Bu nedenle Necati kısa farlarını kullanarak ilerlemelidir. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Gece yerleşim yeri dışında görüşü kapalı bir dönemece yaklaşan sürücünün, gelişini diğer yol kullanıcılarına bildirmek için Yönetmelik'e göre yapması gereken hangisidir?",
+     "o": [
+      "Sürekli korna çalmak",
+      "Dörtlü ikaz ışıklarını yakmak",
+      "Sis ışıklarını yakarak dönemece hızla girmek ve dönemeci olabildiğince kısa sürede tamamlamak",
+      "Bütün ışıklarını söndürüp yavaşlamak",
+      "Uzağı ve yakını gösteren ışıkları sırayla yakıp söndürmek"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre gece görüşü kapalı kavşak, dönemeç ve tepe üstlerine yaklaşan sürücüler uzağı ve yakını gösteren ışıkları sırayla yakarak gelişlerini haber verir. Bu yöntem, karşı yönden gelen sürücünün dönemecin arkasındaki aracı fark etmesini sağlar. Gece gereksiz korna kullanımı sınırlıdır; ışıkları söndürmek yasaktır; dörtlü ikaz ışığı ise aracın tehlike arz ettiğini bildirir. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Şehir merkezinde iyi aydınlatılmış bir bulvarda gece uzun farlarıyla seyreden ve karşıdan gelen sürücülerin gözünü kamaştıran Sürücü Okan hakkında hangisi doğrudur?",
+     "o": [
+      "Uzun far yalnız otoyolda yasaktır",
+      "Şehir içinde ışık kullanımı serbesttir",
+      "Gece olduğu için uzun far zorunludur",
+      "Aydınlatmanın yeterli olduğu yerlerde yakını gösteren ışık kullanılacağından kurala aykırıdır",
+      "Karşıdan gelen sürücüler gözlük takmakla yükümlü olduğundan Okan'ın kurala aykırı bir davranışı yoktur"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre yakını gösteren ışık, aydınlatmanın yeterli olduğu yerlerde ve karşılaşmalarda kullanılır. Uzağı gösteren ışık, karşıdan gelen veya öndeki aracın sürücüsünün gözünü kamaştıracak her durumda yasaktır. İyi aydınlatılmış bulvarda uzun far kullanan ve karşıdan gelenlerin gözünü kamaştıran Okan bu nedenle kurala aykırı davranmıştır. Kural şehir içi ve dışı ayrımı yapmaksızın uygulanır. Dayanak: Karayolları Trafik Yönetmeliği m. 127.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 127"
+    },
+    {
+     "q": "Yaya yolu bulunan bir caddede, kaldırımı kullanmak yerine taşıt yolunun kenarında yürüyen yayayı uyaran polis memurunun dayandığı kural hangisidir?",
+     "o": [
+      "Yaya yolu bulunan yerlerde yayalar yaya yolunu kullanmak zorundadır",
+      "Yayalar taşıt yolunun ortasında yürümek zorundadır ki sürücüler onları görebilsin",
+      "Yayalar dilediği yerde yürüyebilir",
+      "Yayalar her zaman taşıt yolunun sağında yürür",
+      "Yayalar yalnız gece kaldırımda yürümek zorundadır"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre yayalar, yaya yolu bulunan yerlerde yaya yolunu kullanmak zorundadır. Yaya yolu veya banket bulunmayan yerlerde ise taşıt yolunun kenarından, mümkün olduğunca karşıdan gelen trafiği görecek şekilde yürünür. Taşıt yolunda yürüyen yaya hem kendi güvenliğini tehlikeye atar hem de trafiğin akışını bozar. Kural günün saatine göre değişmez. Dayanak: Karayolları Trafik Yönetmeliği m. 138.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 138"
+    },
+    {
+     "q": "İlçe merkezinde karşıya geçmek isteyen yaya Rukiye'nin bulunduğu yerin 300 metre içinde hiçbir yaya geçidi, okul geçidi veya kavşak bulunmamaktadır. Rukiye karşıya nasıl geçmelidir?",
+     "o": [
+      "Taşıt yolunu çapraz biçimde, araçların arasından geçmelidir",
+      "Hiçbir şekilde karşıya geçemez",
+      "Güvenliğini sağlayarak taşıt yolunu en kısa doğrultuda geçmelidir",
+      "Geçit bulana kadar yürümek zorundadır",
+      "Elini kaldırarak araçları durdurup yolun ortasında bekleyerek ve çapraz yürüyerek geçmelidir"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre yayalar karşıya geçişi yaya ve okul geçitleri ile kavşaklardan yapar. Ancak 100 metre kadar mesafede yaya geçidi, okul geçidi veya kavşak bulunmayan yerlerde yaya, trafiğin durumuna göre güvenliğini sağlayarak taşıt yolunu en kısa doğrultuda geçebilir. Çapraz geçiş yolda kalma süresini uzattığından tehlikelidir. Rukiye'nin yakınında geçit bulunmadığından geçit aramak zorunda değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 138.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 138"
+    },
+    {
+     "q": "Yaya Hüseyin, bulunduğu yerin 60 metre ilerisinde bir yaya geçidi bulunduğu hâlde, yolu bulunduğu noktadan araçların arasından geçerek karşıya geçmiştir. Hüseyin'in davranışı hakkında hangisi doğrudur?",
+     "o": [
+      "100 metre içinde geçit bulunduğundan karşıya geçidi kullanarak geçmesi gerekirdi",
+      "Geçit 50 metreden uzak olduğu için geçitten geçme zorunluluğu yoktur",
+      "Yalnız gece geçidi kullanmak zorundadır",
+      "Yayalar her yerden serbestçe geçebilir",
+      "Araçlar durduysa dilediği yerden geçebilir, geçit kullanma zorunluluğu yalnız ışıklı geçitlerde vardır"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre yayalar karşıya geçişi yaya ve okul geçitleri ile kavşaklardan yapmak zorundadır. Yayanın geçit dışında en kısa doğrultuda geçebilmesi ancak 100 metre kadar mesafede geçit veya kavşak bulunmaması hâlinde mümkündür. Hüseyin'in 60 metre ilerisinde geçit bulunduğundan geçidi kullanması gerekirdi. Kuralda 50 metrelik bir eşik yoktur ve kural gece-gündüz ayrımı yapmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 138.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 138"
+    },
+    {
+     "q": "Bir anma töreni için görevli yönetiminde yürüyen kalabalık bir yaya kafilesine refakat eden polis ekibi, kafilenin taşıt yolunda en fazla hangi alanı işgal etmesine izin vermelidir?",
+     "o": [
+      "Taşıt yolunun en sol şeridini",
+      "Taşıt yolunun en sağ şeridini",
+      "Taşıt yolunun tamamını",
+      "Taşıt yolunun ortasındaki şeritleri, kenarlarda araç geçişine izin verecek biçimde",
+      "Yolun iki şeridini"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre görevli yönetimindeki yaya kafileleri, taşıt yolunun en sağ şeridinden fazlasını işgal edemez. Bu kural hem kafileyi oluşturan yayaların güvenliğini hem de diğer şeritlerdeki trafiğin akışını korumayı amaçlar. Kafilenin yolun tamamını, sol şeridi veya orta şeritleri işgal etmesi trafiği tehlikeye sokar. Kafileye refakat eden kolluk görevlileri bu kurala uyulmasını sağlar. Dayanak: Karayolları Trafik Yönetmeliği m. 138.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 138"
+    },
+    {
+     "q": "Yaya yolu bulunmayan ve her iki tarafında banket olan bir yolda yayaların gidiş yönüne göre sol bankette yürümesinin temel amacı nedir?",
+     "o": [
+      "Sağ banketin bisikletlilere ayrılmış olması",
+      "Arkadan gelen araçların sürücüleriyle göz teması kurabilmek",
+      "Daha kısa yoldan gitmek",
+      "Güneşi arkaya alarak yürümek",
+      "Karşıdan gelen araçları görebilmek"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre yaya yolu bulunmayan ve iki tarafında banket olan yollarda yaya, gidiş yönüne göre sol banketi kullanır. Bu sayede yaya, kendisine en yakın şeritte karşıdan gelen araçları önden görebilir ve tehlike anında kenara çekilebilir. Sağ bankette yürüyen yaya ise araçları arkasından gelirken göremez. Kural güneşin konumu veya bisikletlilerle ilgili değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 138.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 138"
+    },
+    {
+     "q": "Şehir içinde yapılan denetimde, özel bir otomobilin arka koltuğunda oturan yetişkin yolcunun emniyet kemeri takmadığı görülmüştür. Yolcu 'Arka koltukta kemer zorunlu değil' demiştir. Bu iddia hakkında hangisi doğrudur?",
+     "o": [
+      "Yanlıştır; ancak yalnız sürücü sorumlu tutulur",
+      "Doğrudur; arka koltukta kemer hiçbir zaman zorunlu değildir",
+      "Doğrudur; arka koltukta kemer yalnız şehirlerarası yolda zorunludur",
+      "Yanlıştır; otomobilin bütün koltuklarında emniyet kemeri kullanılmalıdır",
+      "Doğrudur; kemer yalnız sürücü ile ön koltuktaki yolcu için zorunludur, arkadakiler muaftır"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre otomobil, kamyonet, kamyon, minibüs ve otobüslerin bütün koltuklarında emniyet kemeri kullanılması zorunludur. Ön veya arka koltuk ya da şehir içi ve şehirlerarası yol ayrımı yapılmamıştır. Arka koltuktaki kemersiz yolcu ani frenleme veya çarpışmada hem kendisi hem de öndekiler için ciddi tehlike oluşturur. Muafiyetler Yönetmelik'te sınırlı olarak sayılmıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 150.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 150"
+    },
+    {
+     "q": "Bir alışveriş merkezinin otoparkında aracını 10 km/s hızla geri geri park yerine yanaştıran sürücünün emniyet kemeri takmadığı görülmüştür. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Otoparkta yalnız ileri giderken kemer gereklidir",
+      "Park yerlerinde 25 km/s'i geçmeyen hızla geri giden sürücü kemer zorunluluğundan muaftır",
+      "Otopark özel alan olduğundan kolluğun işlem yapma yetkisi yoktur ve muafiyet tartışılamaz",
+      "Her durumda kemer zorunlu olduğundan ihlal vardır",
+      "Muafiyet yalnız 5 km/s altındaki hızlar için geçerlidir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'te emniyet kemeri takma zorunluluğunun istisnaları sınırlı olarak sayılmıştır. Bunlardan biri, park yerlerinde saatte 25 kilometreyi geçmeyen hızla geri giden sürücülerdir. 10 km/s hızla geri geri park eden sürücü bu muafiyetten yararlanır; bu nedenle ihlal yoktur. Muafiyet, manevra sırasında sürücünün geriye dönüp bakabilmesi gereksiniminden kaynaklanır. 5 km/s şeklinde bir sınır yoktur. Dayanak: Karayolları Trafik Yönetmeliği m. 150.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 150"
+    },
+    {
+     "q": "Hasta taşıyan bir ambulansın arka bölümünde, yol boyunca hastaya müdahale eden sağlık görevlisinin emniyet kemeri takmadığı görülmüştür. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Muafiyet için ayrıca vali onayı gerekir",
+      "Yalnız ambulans sürücüsü muaftır",
+      "Ambulansta herkes kemer takmak zorundadır",
+      "Ambulansta hastaya müdahale eden görevliler kemer zorunluluğundan muaftır",
+      "Ambulans hasta taşırken görevlinin değil hastanın kemer takmaması yasak, görevlinin takması ise zorunludur"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre ambulanslarda hastaya müdahale eden sağlık görevlileri emniyet kemeri takma zorunluluğundan muaftır. Hastaya ilk yardım ve tedavi müdahalesi yapılabilmesi için görevlinin araç içinde hareket edebilmesi gerekir. Muafiyet ambulans sürücüsünü kapsamaz; sürücü kemer takmak zorundadır. Muafiyetten yararlanmak için ayrıca bir onay alınması öngörülmemiştir. Dayanak: Karayolları Trafik Yönetmeliği m. 150.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 150"
+    },
+    {
+     "q": "Denetimde emniyet kemeri takmadığı görülen Sürücü Necla, sağlık sorunu nedeniyle kemer takamadığını söylemiş ancak bunu gösteren bir belge ibraz edememiştir. Yönetmelik'e göre bu muafiyetin şartı hangisidir?",
+     "o": [
+      "Kemer takmasında sakınca bulunduğunu gösteren sağlık raporu alınması ve istendiğinde görevliye gösterilmesi",
+      "Aile hekiminin telefonla teyidi yeterlidir",
+      "Sürücünün sözlü beyanı yeterlidir",
+      "Sağlık sorunu bulunan kişiler için kemer muafiyeti hiçbir durumda tanınmamıştır; rapor olsa bile kemer takılmak zorundadır",
+      "Muafiyet yalnız 65 yaş üstü sürücüler içindir"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre sağlık sorunu nedeniyle emniyet kemeri takmasında sakınca bulunan kişiler, bu durumu gösteren sağlık raporu almak şartıyla muaf tutulur. Rapor araçta bulundurulur ve denetim sırasında istendiğinde görevliye gösterilmek zorundadır. Sözlü beyan veya telefonla teyit muafiyet için yeterli değildir. Raporu gösteremeyen Necla hakkında kemer kuralı uygulanır. Muafiyet yaşa bağlı değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 150.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 150"
+    },
+    {
+     "q": "Boyu 138 cm, kilosu 30 olan 10 yaşındaki Arda, çocuk bağlama sistemi bulunmayan aile otomobilinin arka koltuğunda emniyet kemeri takılı olarak seyahat etmektedir. Yönetmelik'e göre bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Ön koltukta da emniyet kemeriyle oturabilir",
+      "150 cm'den kısa olduğu için her durumda çocuk koltuğu zorunludur ve ihlal vardır",
+      "135 cm'den uzun olduğundan ön koltukta oturmamak şartıyla arka koltukta kemer kullanabilir",
+      "10 yaşından büyük olmadığı için arka koltukta bile emniyet kemeri kullanması yasaktır ve araçta taşınamaz",
+      "36 kg'ın altında olduğu için araçta taşınamaz"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre boyu 150 cm'den kısa ve ağırlığı 36 kg'ın altındaki çocuklar için uygun çocuk bağlama sistemi kullanılması kuraldır. Ancak boyu 135 cm'den uzun olan çocuklar, ön koltukta oturmamak şartıyla diğer koltuklardaki emniyet kemerini kullanabilir. Boyu 138 cm olan Arda'nın arka koltukta kemerle seyahat etmesi bu istisnaya uygundur; ön koltukta oturması ise uygun olmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 150.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 150"
+    },
+    {
+     "q": "Denetimde, bir otomobilin ön yolcu koltuğuna yüzü geriye dönük bebek koltuğunun takıldığı ve aracın ön yolcu hava yastığının çalışır durumda olduğu görülmüştür. Bu durum hakkında hangisi doğrudur?",
+     "o": [
+      "Hava yastığı bebeği koruyacağından durum güvenlidir",
+      "Bebek koltukları yalnız ön koltukta, hava yastığı açıkken ve yüzü geriye dönük olarak kullanılmak zorundadır",
+      "Bebek koltuğu kullanıldığı için durum kurala uygundur",
+      "Geriye dönük koltuk yalnız arka koltukta yasaktır",
+      "Ön hava yastığı devre dışı bırakılmadan geriye dönük çocuk koltuğu ön koltuğa takılamaz"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre ön yolcu hava yastığı devre dışı bırakılmadıkça yüzü geriye dönük çocuk bağlama sistemi ön koltuğa takılamaz. Kaza anında büyük bir kuvvetle açılan hava yastığı, geriye dönük koltuktaki bebeğin başına doğrudan çarparak ağır yaralanma veya ölüme yol açabilir. Bu nedenle bebek koltuğu kullanılması tek başına yeterli değildir. Hava yastığının bebeği koruyacağı düşüncesi yanlıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 150.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 150"
+    },
+    {
+     "q": "Bir lojistik firmasında çalışmak isteyen 19 yaşındaki ve B sınıfı belgesi bulunan Ozan, ağır kamyon kullanabilmek için C sınıfı sürücü belgesi almak istemektedir. Yönetmelik'e göre Ozan hakkında hangisi doğrudur?",
+     "o": [
+      "C sınıfı belge için 24 yaşını doldurmuş olması gerekir",
+      "C sınıfı belge için yaş şartı aranmaz, yalnız iki yıllık sürücülük deneyimi gerekir",
+      "C sınıfı belge için 21 yaşını doldurmuş olması gerektiğinden şu an alamaz",
+      "C sınıfı belge için 18 yaş yeterlidir",
+      "B belgesi olduğu için C belgesini hemen alabilir"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre C, CE, D1 ve D1E sınıfı sürücü belgeleri için 21 yaşını doldurmuş olmak gerekir; ayrıca bu sınıflar için en az B sınıfı belge sahibi olma şartı aranır. 19 yaşındaki Ozan, B belgesine sahip olsa da yaş şartını karşılamadığı için C belgesi alamaz. 18 yaş C1 sınıfı için, 24 yaş ise D ve DE sınıfları için aranır. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "Otobüs şoförü olmak isteyen ve B sınıfı belgesi bulunan 22 yaşındaki Selçuk, D sınıfı sürücü belgesi için başvurmuştur. Yönetmelik'e göre Selçuk hakkında hangisi doğrudur?",
+     "o": [
+      "D sınıfı belge için yalnız C belgesine sahip olmak gerekir, yaş şartı aranmaz",
+      "D sınıfı belge için 21 yaş yeterlidir",
+      "B belgesi olduğu için hemen D belgesi alabilir",
+      "D sınıfı belge için 20 yaş yeterlidir",
+      "D sınıfı belge için 24 yaşını doldurmuş olması gerektiğinden şu an alamaz"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre otobüs kullanmaya yetki veren D ve DE sınıfı sürücü belgeleri için 24 yaşını doldurmuş olmak gerekir. 21 yaş ise minibüs kullanmaya yetki veren D1 sınıfı ile kamyon için C sınıfı belgelerde aranan yaştır. Selçuk 22 yaşında olduğundan D1 belgesi alabilir ancak D sınıfı belge için 24 yaşını beklemesi gerekir. Ayrıca D sınıfı için en az B belgesi şartı aranır. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "18 yaşını yeni doldurmuş ve B sınıfı belgesi bulunan Kübra, azami yüklü ağırlığı 6.000 kg olan bir kamyon için C1 sınıfı belge almak istemektedir. Yönetmelik'e göre Kübra hakkında hangisi doğrudur?",
+     "o": [
+      "C1 belgesi için B belgesi şartı aranmaz, yalnız 16 yaş yeterlidir",
+      "18 yaşını doldurduğu ve B belgesi bulunduğu için C1 belgesi alabilir",
+      "C1 belgesi için 24 yaş gerektiğinden alamaz",
+      "C1 belgesi alabilmesi için önce iki yıl süreyle A2 sınıfı motosiklet belgesine sahip olmalıdır",
+      "C1 belgesi için 21 yaş gerektiğinden alamaz"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre C1 sınıfı sürücü belgesi azami yüklü ağırlığı 3.500 kg'ın üzerinde ve 7.500 kg'ı geçmeyen kamyon ve çekicileri kullanmaya yetki verir; bu sınıf için 18 yaşını doldurmuş olmak yeterlidir. Ayrıca C1, C, D1 ve D sınıfları için en az B sınıfı belge sahibi olma şartı aranır. Kübra her iki şartı taşıdığından C1 belgesi alabilir. 21 yaş C sınıfı, 24 yaş D sınıfı için aranır. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "Bir inşaat şantiyesinde iş makinesi kullanmak isteyen 17 yaşındaki Emir için Yönetmelik'e göre hangisi doğrudur?",
+     "o": [
+      "G sınıfı belge için 18 yaşını doldurması gerektiğinden şu an alamaz",
+      "G sınıfı belge için 24 yaşını doldurmak ve iki yıl B belgesine sahip olmak gerekir",
+      "İş makinesi için B sınıfı belge yeterlidir",
+      "G sınıfı belge 16 yaşında alınabileceğinden hemen alabilir",
+      "İş makinesi kullanmak için sürücü belgesi gerekmez"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre iş makinesi türündeki motorlu araçları kullanacaklara G sınıfı sürücü belgesi verilir ve bu belge için 18 yaşını doldurmuş olmak gerekir. 16 yaş M, A1 ve B1 sınıfları için aranır. İş makinesi kullanmak için belge gerekmediği veya B belgesinin yeterli olduğu ifadeleri yanlıştır; her araç türü kendi sınıfına uygun belgeyle kullanılabilir. Dayanak: Karayolları Trafik Yönetmeliği m. 75 ve m. 76.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 75, m. 76"
+    },
+    {
+     "q": "BE sınıfı belgesi bulunan Cenk, otomobiline azami yüklü ağırlığı 4.000 kg olan bir römork bağlayarak yolculuk yaparken denetlenmiştir. Yönetmelik'e göre Cenk'in belgesi hakkında hangisi doğrudur?",
+     "o": [
+      "Römork çekmek için belge sınıfı önemli değildir",
+      "BE belgesi 5.000 kg'a kadar römork çekmeye yetki verdiğinden Cenk'in belgesi yeterlidir",
+      "B belgesi tek başına her römork için yeterlidir",
+      "BE belgesi 3.500 kg'ı geçmeyen römorklar için geçerli olduğundan yeterli değildir",
+      "BE belgesi her ağırlıktaki römork için yeterlidir"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre BE sınıfı sürücü belgesi, B sınıfı belgeyle kullanılabilen araca azami yüklü ağırlığı 3.500 kg'ı geçmeyen bir römork takılarak oluşan araç kombinasyonunu kullanmaya yetki verir. 4.000 kg'lık römork bu sınırı aştığından Cenk'in BE belgesi bu kombinasyon için yeterli değildir. Belge sınıfı, aracın ve römorkun ağırlığına göre belirlenir; her römork için B veya BE belgesinin yeterli olduğu düşünülemez. Dayanak: Karayolları Trafik Yönetmeliği m. 75.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 75"
+    },
+    {
+     "q": "İşyerinde kullanılan iş makinesi için G sınıfı sürücü belgesi alan Fikret'in belgesinin geçerlilik süresi kaç yıldır?",
+     "o": [
+      "15 yıl",
+      "10 yıl",
+      "3 yıl",
+      "Süresiz",
+      "5 yıl"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre M, A1, A2, A, B1, B, BE, F ve G sınıfı sürücü belgeleri 10 yıl süreyle geçerlidir. C1, C1E, C, CE, D1, D1E, D ve DE sınıfı belgeler ise 5 yıl geçerlidir. Bu nedenle G sınıfı belgeye sahip Fikret'in belgesi 10 yıl geçerlidir. Belgelerin süresiz olarak verilmesi uygulaması yürürlükte değildir; süre sonunda sağlık şartları aranarak yenileme yapılır. Dayanak: Karayolları Trafik Yönetmeliği m. 87.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 87"
+    },
+    {
+     "q": "Minibüs şoförü olarak çalışan Recep'in D1 sınıfı sürücü belgesi kaç yıl süreyle geçerlidir?",
+     "o": [
+      "10 yıl",
+      "Süresiz",
+      "2 yıl",
+      "5 yıl",
+      "3 yıl"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre ağır vasıta ve yolcu taşımacılığına ilişkin C1, C1E, C, CE, D1, D1E, D ve DE sınıfı sürücü belgeleri 5 yıl geçerlidir. Diğer sınıflar olan M, A1, A2, A, B1, B, BE, F ve G sınıfı belgeler ise 10 yıl geçerlidir. Minibüs kullanmaya yetki veren D1 belgesi ağır vasıta grubunda olduğundan Recep'in belgesi 5 yıl geçerlidir; süre sonunda sağlık şartları aranarak yenilenir. Dayanak: Karayolları Trafik Yönetmeliği m. 87.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 87"
+    },
+    {
+     "q": "Sürücü belgesini yenilemek için başvuran Murat'a, yeni belgesi hazırlanıncaya kadar araç kullanabilmesi için 'Sürücü Belgesi Yerine Geçen Geçici Belge' verilmiştir. Bu geçici belge kaç gün geçerlidir?",
+     "o": [
+      "30 gün",
+      "7 gün",
+      "60 gün",
+      "Yeni belge gelene kadar süresiz",
+      "15 gün"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre sürücü belgesinin yenilenmesi sırasında, yeni belge teslim edilinceye kadar araç kullanılabilmesi için 15 gün geçerli 'Sürücü Belgesi Yerine Geçen Geçici Belge' verilebilir. Bu süre içinde sürücü, geçici belgeyle araç kullanabilir ve denetimlerde bu belgeyi ibraz eder. 15 günlük süre dolduktan sonra geçici belge kullanılamaz. Diğer süreler Yönetmelik'te bu belge için öngörülmemiştir. Dayanak: Karayolları Trafik Yönetmeliği m. 87.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 87"
+    },
+    {
+     "q": "Süresi dolan sürücü belgesini yenilemek için başvuran Nermin'den belge harcı istenmiştir. Yönetmelik'e göre bu uygulama hakkında hangisi doğrudur?",
+     "o": [
+      "Yenilemede yeni belgeyle aynı harç alınır",
+      "Harç yalnız 65 yaş üstü sürücülerden alınmaz",
+      "Yenilenen sürücü belgelerinden harç alınmaz",
+      "Yenileme harcı belge sınıfına göre değişir ve ağır vasıta belgelerinde iki kat uygulanır",
+      "Harcın iki katı alınır"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre süresi dolan sürücü belgelerinin yenilenmesinde sağlık şartları aranır; ancak yenilenen belgeden harç alınmaz. Bu düzenleme, yalnız süresi dolduğu için yenilenen belgeler bakımından sürücüye ek mali yük getirilmemesi amacını taşır. Bu nedenle Nermin'den harç istenmesi Yönetmelik'e uygun değildir. Harç muafiyeti yaşa veya belge sınıfına göre farklılık göstermez. Dayanak: Karayolları Trafik Yönetmeliği m. 87.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 87"
+    },
+    {
+     "q": "Kamyon şoförü Rıfat, süresi dolan C sınıfı belgesini yenilemek için başvurmuştur. Yönetmelik'e göre yenileme işleminde Rıfat'tan aşağıdakilerden hangisi aranır?",
+     "o": [
+      "Sağlık şartlarını taşıdığının belgelenmesi",
+      "Yeniden teorik sınava girmesi",
+      "Yeni bir sürücü kursu bitirmesi",
+      "Yeniden direksiyon sınavına girip başarılı olması",
+      "Belge harcının iki katını ödemesi"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre sürücü belgelerinin geçerlilik süresi sona erdiğinde yenileme yapılır ve yenilemede sürücünün sağlık şartlarını taşıyıp taşımadığı aranır. Yenileme, belgenin ilk kez alınması niteliğinde olmadığından yeniden kurs bitirme, teorik veya direksiyon sınavına girme gibi şartlar aranmaz. Ayrıca yenilenen belgeden harç alınmaz. C sınıfı belge 5 yıl geçerli olduğundan Rıfat düzenli aralıklarla sağlık kontrolünden geçer. Dayanak: Karayolları Trafik Yönetmeliği m. 87.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 87"
+    },
+    {
+     "q": "Sürücü belgesi başvurusu yapan Kadir'in adli sicil kaydında, 6136 sayılı Ateşli Silahlar Kanunu'nun 12. maddesinin ikinci fıkrasındaki suçtan kesinleşmiş mahkûmiyeti bulunduğu görülmüştür. Yönetmelik'e göre bu durumun sonucu hangisidir?",
+     "o": [
+      "Mahkûmiyet yalnız kasten öldürme suçundan olursa belge verilmesine engel olur",
+      "Bu mahkûmiyet sürücü belgesi verilmesine engeldir",
+      "Yalnız ticari belge sınıflarına engeldir",
+      "Mahkûmiyet trafikle ilgili olmadığından belge verilir",
+      "Belge verilir ancak geçerlilik süresi yarıya indirilir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre sürücü belgesi alacak kişilerin adli sicilinde TCK m. 188, 190, 191'deki uyuşturucu suçları, Kaçakçılıkla Mücadele Kanunu'nun ilgili hükmü ve 6136 sayılı Kanun'un 12. maddesinin ikinci ve sonraki fıkralarındaki suçlardan mahkûmiyet bulunmaması gerekir. Kadir'in mahkûmiyeti bu kapsamda olduğundan belge verilmesine engeldir. Engel, belge sınıfına göre değişmez ve geçerlilik süresi kısaltılarak belge verilmez. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "B sınıfı belge için başvuran Taylan'ın adli sicilinde, uyuşturucu madde kullanmak için satın alma ve bulundurma (TCK m. 191) suçundan mahkûmiyet bulunmaktadır. Taylan 'Ben satıcı değilim, yalnız kullanıcıyım' demektedir. Yönetmelik'e göre hangisi doğrudur?",
+     "o": [
+      "Engel yalnız C ve D gibi ağır vasıta belgeleri için geçerli olduğundan B sınıfı belge verilebilir",
+      "Yalnız uyuşturucu ticareti mahkûmiyeti engel olduğundan belge verilir",
+      "Belge verilir ancak yalnız gündüz araç kullanabilir",
+      "Mahkûmiyet 5 yıldan eskiyse kendiliğinden engel ortadan kalkar",
+      "TCK m. 191'den mahkûmiyet de belge verilmesine engel olduğundan belge verilemez"
+     ],
+     "a": 4,
+     "e": "Yönetmelik, sürücü belgesi alacaklarda adli sicil şartı arar ve bu şartı yalnız uyuşturucu ticaretiyle sınırlamaz. TCK m. 188 (imal ve ticaret), m. 190 (kullanılmasını kolaylaştırma) ve m. 191 (kullanmak için satın alma, kabul etme veya bulundurma) suçlarından mahkûmiyet belge verilmesine engeldir. Taylan'ın kullanıcı olması sonucu değiştirmez. Engel belge sınıfına göre farklılık göstermez. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "Yönetmelik'e göre sürücü kursuna kayıt olan adaylara, eğitim ve sınav süresince kullanılmak üzere verilen belgenin sınıfı hangisidir?",
+     "o": [
+      "G sınıfı",
+      "F sınıfı",
+      "B1 sınıfı geçici sürücü belgesi",
+      "K sınıfı (sürücü aday belgesi)",
+      "M sınıfı"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'te sürücü belgesi sınıfları arasında yer alan K sınıfı, sürücü aday belgesidir. Bu belge, sürücü kursuna kayıt olan adaylara eğitim ve sınav süresince kullanılmak üzere verilir; aday bu belgeyle bağımsız olarak trafiğe çıkamaz. M sınıfı motorlu bisiklet, F sınıfı lastik tekerlekli traktör, G sınıfı iş makinesi, B1 sınıfı ise dört tekerlekli motosiklet için verilir. Dayanak: Karayolları Trafik Yönetmeliği m. 75.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 75"
+    },
+    {
+     "q": "21 yaşındaki ve hiçbir sürücü belgesi bulunmayan Yiğit, doğrudan C sınıfı (kamyon) belgesi almak istemektedir. Yönetmelik'e göre Yiğit hakkında hangisi doğrudur?",
+     "o": [
+      "C belgesi için deneyim şartı aranmaz; yalnız sağlık raporu ve 18 yaşını doldurmuş olmak yeterlidir",
+      "C belgesi için 24 yaş gerektiğinden alamaz",
+      "Yaş şartını taşısa da en az B sınıfı belgeye sahip olmadığından C belgesi alamaz",
+      "C belgesi için önce A2 sınıfı belge alması gerekir",
+      "21 yaşını doldurduğu için doğrudan C belgesi alabilir"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre C sınıfı sürücü belgesi için 21 yaşını doldurmuş olmak gerekir; ancak bu tek başına yeterli değildir. C1, C, D1 ve D sınıfları için deneyim şartı olarak en az B sınıfı sürücü belgesine sahip olmak gerekir. Hiç belgesi bulunmayan Yiğit önce B sınıfı belge almalıdır. 24 yaş D sınıfı için aranır; A2 şartı ise yalnız A sınıfı motosiklet belgesi için deneyim şartıdır. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "20 yaşındaki ve iki yıldır A2 sınıfı belgesi bulunan Seda, yüksek motor gücüne sahip üç tekerlekli bir motosiklet kullanmak için A sınıfı belge almak istemektedir. Yönetmelik'e göre hangisi doğrudur?",
+     "o": [
+      "Üç tekerlekli güçlü motosiklet için 21 yaşını doldurması gerektiğinden şu an bu araç için belge alamaz",
+      "Üç tekerlekli araçlar için B belgesi yeterlidir",
+      "20 yaşında A sınıfı belge her motosiklet için alınabileceğinden alabilir",
+      "Seda'nın A2 belgesi üç tekerlekli araçları da kapsadığından ayrıca belge almasına ve yaşını beklemesine gerek yoktur",
+      "A sınıfı belge için 24 yaş gerektiğinden hiçbir şekilde alamaz"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre A sınıfı sürücü belgesi için genel kural olarak 20 yaşını doldurmuş olmak ve en az iki yıllık A2 belgesine sahip olmak gerekir. Ancak yüksek motor gücüne sahip üç tekerlekli motosikletler için A sınıfı belgede yaş sınırı 21'dir. Seda iki tekerlekli motosikletler için A belgesi alabilecek durumda olsa da üç tekerlekli güçlü motosiklet için 21 yaşını beklemelidir. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "25 yaşındaki Şenol'un hiçbir sürücü belgesi yoktur ve doğrudan D sınıfı (otobüs) belgesi almak istemektedir. Yönetmelik'e göre Şenol hakkında hangisi doğrudur?",
+     "o": [
+      "D belgesi almak için önce en az beş yıl D1 sınıfı minibüs belgesi kullanmış olması zorunludur",
+      "24 yaşını geçtiği için doğrudan D belgesi alabilir",
+      "Yaş şartını taşısa da önce en az B sınıfı belge alması gerekir",
+      "Önce C sınıfı belge alması zorunludur",
+      "D belgesi için 30 yaş gerektiğinden alamaz"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre otobüs kullanmaya yetki veren D sınıfı belge için 24 yaşını doldurmuş olmak gerekir. Bunun yanında C1, C, D1 ve D sınıfları için en az B sınıfı belgeye sahip olma şartı aranır. 25 yaşındaki Şenol yaş şartını taşımakla birlikte B belgesi bulunmadığından önce B belgesi almalıdır. C sınıfı belge veya beş yıllık D1 deneyimi şartı Yönetmelik'te öngörülmemiştir. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "16 yaşındaki Kaya, babasının otomobilini kullanabilmek için B sınıfı sürücü belgesi almak istemektedir. Yönetmelik'e göre Kaya hakkında hangisi doğrudur?",
+     "o": [
+      "B sınıfı belge için 18 yaşını doldurması gerektiğinden şu an alamaz",
+      "Babasının yanında olduğu sürece belgesiz kullanabilir",
+      "17 yaşında aile izniyle B sınıfı belge alabilir ve şehir içinde kullanabilir",
+      "B belgesi için 21 yaş gerekir",
+      "16 yaşında B belgesi alabilir"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre otomobil ve kamyonet kullanmaya yetki veren B sınıfı sürücü belgesi için 18 yaşını doldurmuş olmak gerekir. 16 yaşında alınabilecek belgeler M (moped), A1 (küçük motosiklet) ve B1 (dört tekerlekli motosiklet) sınıflarıdır. Bir yetişkinin araçta bulunması belgesiz araç kullanmayı hukuka uygun hâle getirmez; aile izniyle yaş sınırının düşürülmesi de öngörülmemiştir. Dayanak: Karayolları Trafik Yönetmeliği m. 76.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 76"
+    },
+    {
+     "q": "Yalnız B sınıfı sürücü belgesi bulunan Hikmet, bir servis şirketinde minibüs kullanırken denetime takılmıştır. Yönetmelik'e göre minibüs kullanmak için gereken belge sınıfı hangisidir?",
+     "o": [
+      "C1 sınıfı",
+      "D1 sınıfı",
+      "F sınıfı ve ek eğitim sertifikası",
+      "BE sınıfı",
+      "B sınıfı"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre minibüs kullanacaklara D1 sınıfı sürücü belgesi verilir; D sınıfı belge ise hem minibüs hem otobüs kullanma yetkisi sağlar. B sınıfı belge yalnız otomobil ve kamyonet, BE sınıfı bunlara bağlı 3.500 kg'ı geçmeyen römork, C1 sınıfı ise belirli ağırlıktaki kamyonlar için geçerlidir. Bu nedenle yalnız B belgesine sahip Hikmet'in minibüs kullanması belge sınıfına aykırıdır. Dayanak: Karayolları Trafik Yönetmeliği m. 75.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 75"
+    },
+    {
+     "q": "M sınıfı (moped) belgesi bulunan 17 yaşındaki Efe, 125 cm³ silindir hacimli ve 11 kW'ı geçmeyen bir motosiklet kullanırken denetlenmiştir. Yönetmelik'e göre Efe'nin bu motosiklet için sahip olması gereken belge sınıfı hangisidir?",
+     "o": [
+      "A sınıfı",
+      "B1 sınıfı",
+      "M sınıfı yeterlidir",
+      "B sınıfı ve iki yıllık deneyim",
+      "A1 sınıfı"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre M sınıfı belge yalnız motorlu bisiklet (moped) kullanmaya yetki verir. Silindir hacmi 125 cm³'ü ve gücü 11 kW'ı geçmeyen motosikletler için A1 sınıfı sürücü belgesi gerekir; bu belge 16 yaşında alınabilir. A sınıfı tüm iki tekerlekli motosikletleri kapsar ve 20 yaş ile deneyim şartına bağlıdır. B1 dört tekerlekli motosiklet içindir. Efe'nin M belgesi bu motosiklet için yeterli değildir. Dayanak: Karayolları Trafik Yönetmeliği m. 75.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 75"
+    },
+    {
+     "q": "Yalnız C sınıfı (kamyon) sürücü belgesi bulunan Ercan, şirketinin yolcu otobüsünü kullanırken denetlenmiştir. Ercan'ın belgesi hakkında hangisi doğrudur?",
+     "o": [
+      "Otobüsü boş kullanıyorsa C belgesi yeterlidir",
+      "C belgesi D1 ve D sınıflarını da kapsar",
+      "C sınıfı belge her ağır vasıta için geçerlidir",
+      "Otobüs kullanmak için D sınıfı belge gerektiğinden belgesi yeterli değildir",
+      "Otobüs yalnız şehir içinde ve yolcusuz kullanılıyorsa C sınıfı belge yeterli sayılır"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'te her araç türü için ayrı belge sınıfı öngörülmüştür. C sınıfı belge kamyon ve çekici kullanmaya yetki verir; otobüs kullanmak için ise D sınıfı belge gerekir. Ağır vasıta olmaları ortak olsa da kamyon ve otobüs farklı sınıflarda yer alır. Otobüsün boş olması veya şehir içinde kullanılması belge sınıfını değiştirmez. Belgesi araç sınıfına uygun olmayan sürücü hakkında 2918 sayılı Kanun'a göre işlem yapılır. Dayanak: Karayolları Trafik Yönetmeliği m. 75.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 75"
+    },
+    {
+     "q": "Kavşakta görev yapan trafik polisi, kollarını vücuduna dik şekilde aşağı bırakmış olarak durmaktadır. Polisin sağ kolu istikametinden kavşağa yaklaşan Sürücü Hilal için durum hangisidir?",
+     "o": [
+      "Yol kapalıdır; Hilal durmalıdır",
+      "Hilal kavşağı terk etmek zorundadır",
+      "Yol açıktır; Hilal geçebilir",
+      "Hilal yalnız sağa dönebilir",
+      "Polisin kolları aşağıda olduğu için yol bütün yönlere kapalıdır ve Hilal beklemelidir"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre trafik polisinin duruş pozisyonuna göre sağ ve sol kolu istikametinde kalan yollar trafiğe açıktır; polisin ön ve arka cephesinde kalan yollar ise kapalıdır. Kolların yanlara açılması veya vücuda dik şekilde aşağı bırakılması bu sonucu değiştirmez. Polisin sağ kolu istikametinden gelen Hilal için yol açıktır. Bütün yönlere kapanma işareti, bir kolun yukarıda diğerinin aşağıda tutulmasıyla verilir. Dayanak: Karayolları Trafik Yönetmeliği m. 25.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 25"
+    },
+    {
+     "q": "Arızalı trafik ışıklarının bulunduğu bir kavşakta Sürücü Tuncay'a yeşil ışık yanarken, kavşakta görev yapan trafik polisi Tuncay'a 'dur' işareti vermiştir. Tuncay'ın yapması gereken hangisidir?",
+     "o": [
+      "Polisin işaretine uyarak durmak",
+      "Korna çalarak polisi uyarmak ve geçmek",
+      "Işık ve polis işareti çeliştiği için kavşağa en yakın park yerine çekip beklemek",
+      "Önce ışığa sonra polise bakmak",
+      "Yeşil ışığa uyarak geçmek"
+     ],
+     "a": 0,
+     "e": "Karayolunu kullananlar trafik zabıtasının işaretlerine ve trafik işaretlerine uymak zorundadır. İşaretler arasında çelişki olduğunda trafik zabıtasının işaretleri trafik ışıklarından, trafik ışıkları da levha ve diğer işaretlerden önce gelir. Bu nedenle yeşil ışık yansa bile Tuncay polisin 'dur' işaretine uymalıdır. Görevli, kavşaktaki anlık durumu ve arızayı değerlendirerek trafiği yönetmektedir. Dayanak: 2918 sayılı Karayolları Trafik Kanunu m. 47.",
+     "l": 2,
+     "k": "2918 sayılı Karayolları Trafik Kanunu m. 47"
+    },
+    {
+     "q": "Trafik polisinin bir kolunu yukarıda, diğer kolunu aşağıda tutarak verdiği 'dikkat' işareti, trafik ışıklarından hangisinin anlamına benzetilir?",
+     "o": [
+      "Yeşil ok",
+      "Yanıp sönen kırmızı ve sarı ışık birlikte",
+      "Sürekli yanan kırmızı ışık",
+      "Sürekli yanan yeşil ışık",
+      "Sarı ışık"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre trafik polisinin bir kolu yukarıda, diğeri aşağıda iken verdiği işaret yolun bütün yönlere kapalı olduğunu gösterir. Bu işaret, daha önce açık olan yolun kapanacağı ve kapalı olan yolun açılacağı anlamına gelir; bu yönüyle trafik lambasındaki sarı ışığa benzer. Sürücüler ikinci bir yön değiştirme hareketine kadar hareket edemez; ancak dönüş için kavşak içinde bekleyen araçlar kavşağı terk eder. Dayanak: Karayolları Trafik Yönetmeliği m. 25.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 25"
+    },
+    {
+     "q": "Yerleşim yeri içinde ölümlü bir trafik kazası meydana gelmiş, olay yerine hem trafik ekibi hem de bölge karakolundan bir ekip gelmiştir. Yönetmelik'e göre kazaya adli yönden kim el koyar?",
+     "o": [
+      "Belediye zabıtası",
+      "Mahallî genel zabıta",
+      "Karayolları bölge müdürlüğü",
+      "Yalnız trafik zabıtası",
+      "Olay yerine en son gelen ve tutanak düzenleyen kolluk birimi"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre trafik kazalarına adli yönden mahallî genel zabıta, kaza tespit tutanağı düzenlemek üzere ise trafik zabıtası (polis veya jandarma) el koyar. Bu ayrım, ceza soruşturmasına ilişkin işlemler ile trafik kurallarına ilişkin teknik tespitlerin ilgili birimlerce yürütülmesini sağlar. Belediye zabıtası ve karayolları bölge müdürlüğünün kazaya adli yönden el koyma görevi yoktur. Dayanak: Karayolları Trafik Yönetmeliği m. 154.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 154"
+    },
+    {
+     "q": "Trafik zabıtasının görev alanı dışında kalan bir köy yolunda yaralanmalı bir kaza meydana gelmiştir. Yönetmelik'e göre bu kazanın tespit tutanağı hakkında hangisi doğrudur?",
+     "o": [
+      "Tutanağı yalnız muhtar düzenleyebilir",
+      "Trafik zabıtası gelene kadar araçlar olay yerinde bekletilir; mahallî zabıta hiçbir işlem yapamaz",
+      "Tutanak düzenlenmez",
+      "Tutanağı mahallî zabıta düzenler ve bir örneğini trafik zabıtasına gönderir",
+      "Taraflar kendi aralarında tutanak düzenler"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre kaza tespit tutanağı kural olarak trafik zabıtasınca düzenlenir. Ancak trafik zabıtasının görev alanı dışında kalan yerlerde kaza tespit tutanağını mahallî zabıta düzenler ve tutanağın bir örneğini trafik zabıtasına gönderir. Yaralanmalı kazalarda tutanak düzenlenmesi zorunludur; tarafların kendi aralarında tutanak düzenlemesi yalnız maddi hasarlı kazalar için söz konusudur. Muhtarın böyle bir görevi yoktur. Dayanak: Karayolları Trafik Yönetmeliği m. 155.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 155"
+    },
+    {
+     "q": "Yaralanmalı bir kaza nedeniyle iki şeritli yol tamamen kapanmış ve uzun araç kuyruğu oluşmuştur. Olay yerine gelen trafik ekibinin yolu trafiğe açmadan önce yapması gereken hangisidir?",
+     "o": [
+      "Tarafların kendi aralarında anlaşmasını beklemek",
+      "Kazaya ilişkin iz ve delilleri işaretlemek",
+      "Yalnız sürücülerin beyanını alıp hiçbir işaretleme yapmadan araçları kaldırtmak",
+      "Savcı gelene kadar yolu hiçbir şekilde açmamak",
+      "Araçları hemen yol kenarına çekip izleri silmek"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre kaza nedeniyle yol kapanmışsa, kazaya ilişkin iz ve deliller ile araçların konumu işaretlendikten sonra yol trafiğe açılır. Bu yöntem, bir yandan trafik akışının uzun süre durmasını önlerken diğer yandan kaza tespit tutanağı ve olası adli süreç için gerekli delillerin korunmasını sağlar. İzleri işaretlemeden araçları kaldırmak delilleri yok eder; yolu gereksiz yere kapalı tutmak da ek tehlike yaratır. Dayanak: Karayolları Trafik Yönetmeliği m. 155.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 155"
+    },
+    {
+     "q": "Şehirlerarası yolda meydana gelen yaralanmalı bir kazaya ilk ulaşan jandarma trafik timinin öncelikli görevleri arasında aşağıdakilerden hangisi yer alır?",
+     "o": [
+      "Önce tarafların kusur oranlarını belirlemek",
+      "Yaralıları kendi aracıyla hemen olay yerinden uzaklaştırıp tutanak düzenlemeden ayrılmak",
+      "Tarafların barışmasını sağlamak",
+      "Araçların sigorta poliçelerinin süresini kontrol etmek",
+      "Ek tehlikeleri önleyip yaralıların ilk yardımını ve sağlık kuruluşuna sevkini sağlamak"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre kazaya el koyan personel; kaza yerinde ek tehlikeleri önlemek, yaralılara ilk yardım yapılmasını ve sağlık kuruluşuna sevkini sağlamak, araçlardaki eşyanın kaybolmasını ve kurcalanmasını önlemekle görevlidir. Kusur oranı belirlemek kolluğun görevi değildir; bu oranı gerektiğinde bilirkişi veya mahkeme belirler. Sigorta kontrolü ve tarafların barıştırılması öncelikli görevler arasında yer almaz. Dayanak: Karayolları Trafik Yönetmeliği m. 155.",
+     "l": 1,
+     "k": "Karayolları Trafik Yönetmeliği m. 155"
+    },
+    {
+     "q": "Yaralanmalı bir kazada kaza tespit tutanağı düzenleyen trafik ekibinin, olay yerini ve araçların konumunu tutanakta göstermek için yapması gereken hangisidir?",
+     "o": [
+      "Yalnız araç plakalarını yazmak",
+      "Kusur oranlarını yüzde olarak belirlemek",
+      "Olay yerinin krokisini çizmek",
+      "Olay yerini tarif etmeden tutanağı imzalatmak ve sürücülerden haritayı kendilerinin çizmelerini istemek",
+      "Yalnız sürücülerin sözlü beyanını yazmak"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre kaza tespit tutanağı; kaza yeri, iz ve deliller, sürücüler, ölü ve yaralılar, hasar, gün ve saat belirtilerek düzenlenir ve olay yeri krokiyle gösterilir. Kroki, araçların çarpışma noktasını, son konumlarını, fren izlerini ve yolun özelliklerini göstererek kazanın nasıl meydana geldiğinin anlaşılmasını sağlar. Kusur oranının yüzde olarak belirlenmesi ise tutanağa yazılmaz. Dayanak: Karayolları Trafik Yönetmeliği m. 156.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 156"
+    },
+    {
+     "q": "Yalnız maddi hasarın meydana geldiği bir kazada taraflar araçlarını olay yerinden kaldırmış ve karakola giderek polisten tutanak düzenlemesini istemişlerdir. Yönetmelik'e göre bu durumda yapılacak işlem hangisidir?",
+     "o": [
+      "Taraflar savcılığa başvurmak zorundadır",
+      "Kolluk olay yerine giderek mutlaka kroki çizer",
+      "Kolluk kusur oranını belirleyen bir rapor düzenler",
+      "Kolluk tutanak düzenlemez; taraflar maddi hasarlı kaza tespit tutanağını birlikte doldurur",
+      "Kolluk tarafların ifadesini alıp tutanak düzenler ve kusurlu tarafa doğrudan tazminat ödetir"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre yalnız maddi hasarın meydana geldiği ve araçların olay yerinden kaldırıldığı kazalarda kolluk kaza tespit tutanağı düzenlemez. Bu durumda taraflar, kendi aralarında maddi hasarlı kaza tespit tutanağını doldurarak sigorta işlemlerini yürütür. Kolluğun kusur oranı belirleme veya tazminat ödetme yetkisi yoktur. Bu düzenleme, kolluğun asli görevlerine odaklanmasını sağlar. Dayanak: Karayolları Trafik Yönetmeliği m. 156.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 156"
+    },
+    {
+     "q": "Kırmızı ışıkta geçen bir aracın yeşil ışıkta kavşağa giren başka bir araca çarptığı kazada tutanak düzenleyen polis memurunun tutanağa yazması gereken hangisidir?",
+     "o": [
+      "Hangi sürücünün hangi trafik kuralını ihlal ettiğini",
+      "Hiçbir değerlendirme yapmadan yalnız araçların plaka ve sürücü bilgilerini ve hava durumunu",
+      "Hasar bedelinin kimin tarafından ödeneceğini",
+      "Kırmızı ışıkta geçen sürücünün yüzde 100 kusurlu olduğunu",
+      "Tarafların yüzde olarak kusur oranlarını"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre kaza tespit tutanağı düzenleyen görevliler, taraflar için kusur oranı belirtmeksizin yalnız kimin hangi trafik kuralını ihlal ettiğini yazar. Bu olayda tutanağa 'A aracı kırmızı ışıkta geçmiştir' gibi ihlal yazılır; '%100 kusurlu' gibi bir oran yazılmaz. Kusur oranını gerektiğinde bilirkişi veya mahkeme belirler. Hasar bedelinin kimce ödeneceği ise hukuki uyuşmazlık konusudur. Dayanak: Karayolları Trafik Yönetmeliği m. 156.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 156"
+    },
+    {
+     "q": "Sürücü Fatih, ihlal tarihinden geriye doğru bir yıl içinde ilk kez 100 ceza puanını aşmıştır. Yönetmelik'e göre Fatih hakkında uygulanacak işlem hangisidir?",
+     "o": [
+      "Yalnız idari para cezası verilir, belge geri alınmaz",
+      "Belgesi 1 yıl geri alınır",
+      "Belgesi süresiz iptal edilir",
+      "Belgesi 4 ay geri alınır; psiko-teknik değerlendirme şartıyla iade edilir",
+      "Belgesi 2 ay geri alınır; eğitime katılması şartıyla iade edilir"
+     ],
+     "a": 4,
+     "e": "Yönetmelik'e göre ihlal tarihinden geriye doğru bir yıl içinde 100 ceza puanını ilk kez aşan sürücünün belgesi 2 ay süreyle geri alınır ve sürücü, trafik eğitimine katılması şartıyla belgesini geri alır. İkinci kez aşan sürücünün belgesi 4 ay geri alınır ve psiko-teknik değerlendirme ile psikiyatri muayenesi şartı aranır. Üçüncü hâlde ise belge süresiz iptal edilir. Dayanak: Karayolları Trafik Yönetmeliği m. 167.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 167"
+    },
+    {
+     "q": "Sürücü Gökhan, daha önce bir kez 100 ceza puanını aşmış ve belgesi geri alınmıştır. Bir yıl içinde ikinci kez 100 puanı aşan Gökhan hakkında Yönetmelik'e göre hangi işlem uygulanır?",
+     "o": [
+      "Belgesi 2 ay geri alınır; yalnız trafik eğitimine katılma şartıyla iade edilir, başka şart aranmaz, psiko-teknik gerekmez",
+      "Belgesi 1 yıl geri alınır",
+      "Belgesi 4 ay geri alınır; psiko-teknik değerlendirme ve psikiyatri muayenesi şartıyla iade edilir",
+      "Belgesi süresiz iptal edilir",
+      "Belgesi 6 ay geri alınır; hiçbir şart aranmaz"
+     ],
+     "a": 2,
+     "e": "Yönetmelik'e göre ceza puanı sınırını ikinci kez aşan sürücünün belgesi 4 ay süreyle geri alınır. Belgenin iade edilmesi için sürücünün psiko-teknik değerlendirmeden geçmesi ve psikiyatri muayenesinden olumlu rapor alması gerekir. 2 ay geri alma ve eğitim şartı ilk aşım için öngörülmüştür; süresiz iptal ise üçüncü aşımda 2918 sayılı Kanun'un 118. maddesi uyarınca uygulanır. Dayanak: Karayolları Trafik Yönetmeliği m. 167.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 167"
+    },
+    {
+     "q": "Daha önce iki kez ceza puanı sınırını aşarak belgesi geri alınan Sürücü Volkan, üçüncü kez 100 ceza puanını aşmıştır. Volkan hakkında uygulanacak işlem hangisidir?",
+     "o": [
+      "Yalnız psiko-teknik değerlendirmeye gönderilir, belgesi geri alınmaz",
+      "Belgesi 2 ay geri alınır",
+      "Belgesi 4 ay geri alınır",
+      "Sürücü belgesi süresiz iptal edilir",
+      "Belgesi 8 ay geri alınır"
+     ],
+     "a": 3,
+     "e": "Yönetmelik'e göre ceza puanı sınırını ilk aşan sürücünün belgesi 2 ay, ikinci kez aşanın 4 ay geri alınır. Üçüncü kez aşan sürücünün belgesi ise 2918 sayılı Kanun'un 118. maddesi uyarınca süresiz olarak iptal edilir. Bu kademeli sistem, ısrarla kural ihlali yapan sürücülerin trafikten uzaklaştırılmasını amaçlar. Volkan üçüncü kez sınırı aştığından belgesi iptal edilir. Dayanak: Karayolları Trafik Yönetmeliği m. 167.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 167"
+    },
+    {
+     "q": "Ölümlü bir trafik kazasında asli kusurlu olduğu belirlenen Sürücü Melih'in sürücü belgesi hakkında Yönetmelik'e göre hangi işlem uygulanır?",
+     "o": [
+      "Belgesi 1 yıl süreyle geri alınır",
+      "Hiçbir işlem yapılmaz, yalnız ceza davası açılır",
+      "Belgesi 2 ay geri alınır",
+      "Belgesi 4 ay geri alınır",
+      "Belgesi 6 ay geri alınır"
+     ],
+     "a": 0,
+     "e": "Yönetmelik'e göre ölümlü trafik kazasına asli kusurlu olarak sebebiyet veren sürücünün sürücü belgesi 1 yıl süreyle geri alınır. Bu idari tedbir, ceza puanı sisteminden bağımsız olarak uygulanır ve sürücü hakkında yürütülen ceza soruşturması veya kovuşturmasının yerine geçmez. 2 ve 4 aylık süreler, ceza puanı sınırının birinci ve ikinci kez aşılmasında uygulanan sürelerdir. Dayanak: Karayolları Trafik Yönetmeliği m. 167.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 167"
+    },
+    {
+     "q": "Sürücü Cansu'nun ceza puanları incelendiğinde, son 14 ay içinde toplam 110 puan aldığı, ancak bunların yalnız 80 puanının son bir yıl içinde (son ihlal tarihinden geriye doğru) alındığı görülmüştür. Yönetmelik'e göre hangisi doğrudur?",
+     "o": [
+      "Toplam puan 100'ü aştığından belgesi 4 ay geri alınır",
+      "Son bir yıldaki puanı 100'ü aşmadığından belgesi geri alınmaz",
+      "Puanlar ömür boyu toplandığından 110 puan nedeniyle belgesi hemen geri alınmalıdır",
+      "Toplam puan 100'ü aştığından belgesi 2 ay geri alınır",
+      "Belgesi süresiz iptal edilir"
+     ],
+     "a": 1,
+     "e": "Yönetmelik'e göre ceza puanı hesabında ihlal tarihinden geriye doğru bir yıl içinde alınan puanlar dikkate alınır. Bu süre içinde 100 puanı aşan sürücünün belgesi geri alınır. Cansu'nun 14 aylık toplam puanı 110 olsa da son bir yıl içindeki puanı 80'dir; bu nedenle belge geri alma şartı oluşmamıştır. Puanların süresiz biçimde toplandığı düşüncesi yanlıştır. Dayanak: Karayolları Trafik Yönetmeliği m. 167.",
+     "l": 3,
+     "k": "Karayolları Trafik Yönetmeliği m. 167"
+    },
+    {
+     "q": "Trafik denetimi yapan polis memuru Kerem, emniyet kemeri takmayan sürücüye uygulanacak idari para cezasının tutarını hangi mevzuattan belirler?",
+     "o": [
+      "Belediye Zabıta Yönetmeliği",
+      "Karayolları Trafik Yönetmeliği",
+      "Emniyet teşkilatının iç genelgesi",
+      "2918 sayılı Karayolları Trafik Kanunu",
+      "Kabahatler Kanunu ile belirlenen ve valilikçe her yıl ilan edilen tarife"
+     ],
+     "a": 3,
+     "e": "Karayolları Trafik Yönetmeliği, 2918 sayılı Karayolları Trafik Kanunu'na dayanılarak çıkarılmıştır. Kanun kuralın ana çerçevesini ve yaptırımını, yani idari para cezası tutarlarını belirler. Yönetmelik ise hız sınırları, takip mesafesi, park mesafeleri ve belge yaşları gibi sayısal ve teknik ayrıntıları düzenler. Bu nedenle kemer cezasının tutarı Kanun'dan, kemer kullanımına ilişkin istisnalar ise Yönetmelik'ten belirlenir. Dayanak: 2918 sayılı Karayolları Trafik Kanunu.",
+     "l": 2,
+     "k": "2918 sayılı Karayolları Trafik Kanunu"
+    },
+    {
+     "q": "Karayolları Trafik Yönetmeliği hangi kanuna dayanılarak çıkarılmıştır?",
+     "o": [
+      "5326 sayılı Kabahatler Kanunu",
+      "2918 sayılı Karayolları Trafik Kanunu",
+      "2559 sayılı Polis Vazife ve Salâhiyet Kanunu",
+      "4925 sayılı Karayolu Taşıma Kanunu",
+      "5237 sayılı Türk Ceza Kanunu"
+     ],
+     "a": 1,
+     "e": "Karayolları Trafik Yönetmeliği, 2918 sayılı Karayolları Trafik Kanunu'na dayanılarak çıkarılmış ve 1997 yılında Resmî Gazete'de yayımlanmıştır. Kanun kuralların ana çerçevesini ve yaptırımlarını belirlerken Yönetmelik bu kuralların sayısal ve teknik ayrıntılarını düzenler. 4925 sayılı Karayolu Taşıma Kanunu ticari taşımacılığı, 2559 sayılı Kanun polisin genel görev ve yetkilerini düzenler. Dayanak: 2918 sayılı Karayolları Trafik Kanunu.",
+     "l": 1,
+     "k": "2918 sayılı Karayolları Trafik Kanunu"
+    },
+    {
+     "q": "2025 yılında Karayolları Trafik Yönetmeliği'nde yapılan değişiklikle trafik zabıtası ve jandarma trafik birimlerinin görevlerini düzenleyen eski 6–9. maddeler yürürlükten kaldırılmıştır. Bu konudaki görev paylaşımı sorularında artık esas olarak neye bakılmalıdır?",
+     "o": [
+      "Belediye meclisi kararlarına",
+      "Karayolları Genel Müdürlüğünün yıllık faaliyet raporuna ve il trafik komisyonu kararlarına",
+      "Yönetmelik'in kaldırılan maddelerine, uygulamaları devam ettiği için",
+      "Yalnız valilik genelgelerine",
+      "2918 sayılı Kanun'un 6. maddesi ve ilgili teşkilat mevzuatına"
+     ],
+     "a": 4,
+     "e": "04.11.2025 tarihli değişiklikle Yönetmelik'in trafik zabıtası ile jandarma trafik birimlerinin görevlerini düzenleyen eski 6–9. maddeleri yürürlükten kaldırılmıştır. Yürürlükten kaldırılan hükümler uygulanamayacağından görev paylaşımı konusunda 2918 sayılı Kanun'un 6. maddesi ile Emniyet ve Jandarma teşkilatına ilişkin mevzuat esas alınır. Valilik genelgeleri ve belediye kararları bu konuda temel kaynak değildir. Dayanak: 2918 sayılı Karayolları Trafik Kanunu m. 6.",
+     "l": 3,
+     "k": "2918 sayılı Karayolları Trafik Kanunu m. 6"
+    },
+    {
+     "q": "Bir kavşakta trafik zabıtasının işareti, trafik ışıkları ve trafik levhaları birbiriyle çelişen anlamlar taşımaktadır. Sürücünün uyması gereken öncelik sırası hangisinde doğru verilmiştir?",
+     "o": [
+      "Trafik levhası – trafik ışığı – zabıta işareti (sabit işaret önceliklidir)",
+      "Trafik ışığı – zabıta işareti – trafik levhası",
+      "Zabıta işareti – trafik ışığı – trafik levhası",
+      "Trafik ışığı – trafik levhası – zabıta işareti",
+      "Zabıta işareti – trafik levhası – trafik ışığı"
+     ],
+     "a": 2,
+     "e": "Trafik düzenine ilişkin işaretler arasında çelişki olduğunda önce trafik zabıtasının işaretlerine, sonra trafik ışıklarına, en son trafik levhaları ve diğer işaretlere uyulur. Zabıta görevlisi kavşaktaki anlık durumu değerlendirerek trafiği yönettiğinden önceliklidir; ışıklar ise sabit levhalara göre daha güncel bir düzenleme sağlar. Bu nedenle sıralamada levhayı veya ışığı zabıta işaretinin önüne koyan seçenekler yanlıştır. Dayanak: 2918 sayılı Karayolları Trafik Kanunu m. 47.",
+     "l": 3,
+     "k": "2918 sayılı Karayolları Trafik Kanunu m. 47"
+    },
+    {
+     "q": "Kavşağa yaklaşan Sürücü Aslı'ya yeşil ışık yanmaktadır; ancak kavşakta görev yapan trafik polisi bir kolunu yukarı kaldırmış, diğer kolunu aşağıda tutmaktadır. Henüz kavşağa girmemiş olan Aslı'nın yapması gereken hangisidir?",
+     "o": [
+      "Durup polisin yeni bir yön değiştirme hareketini beklemek",
+      "Polisin işaretini dikkate almadan ışığa göre geçmek",
+      "Yalnız sağa dönmek",
+      "Yeşil ışık yandığı için hızla kavşağa girmek",
+      "Kavşak içinde bekleyen araçlar gibi kavşağı hızla terk etmek için kavşağa girip ilerlemek"
+     ],
+     "a": 0,
+     "e": "Trafik polisinin bir kolu yukarıda, diğeri aşağıda iken verdiği işaret yolun bütün yönlere kapalı olduğunu gösterir ve sarı ışığa benzer. Sürücüler polisin ikinci bir yön değiştirme hareketine kadar hareket edemez; yalnız dönüş için kavşak içinde beklemekte olan araçlar kavşağı terk eder. Henüz kavşağa girmemiş Aslı durmalıdır. Polisin işaretleri trafik ışıklarından önce geldiğinden yeşil ışık bu sonucu değiştirmez. Dayanak: Karayolları Trafik Yönetmeliği m. 25.",
+     "l": 2,
+     "k": "Karayolları Trafik Yönetmeliği m. 25"
     }
    ]
   }
