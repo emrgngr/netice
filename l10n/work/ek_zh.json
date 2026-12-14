@@ -4634,5 +4634,9 @@
 "Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "例如 ABCDE EDCBA …  （多个正确选项：(AB)）",
 "Bu kitapçıklardaki {0} kâğıt aynı anahtarla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden her kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "这些试卷中的{0}份答卷使用同一份标准答案评分。如果题目位置不同，请在“考试设置”›“试卷类型”中为每种试卷输入各自的标准答案；无需重新扫描答卷，即可自动更正。",
 "Cevap anahtarı aynı olan kitapçıklar: {0}": "标准答案相同的试卷：{0}",
-"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "{0}的标准答案与{1}的标准答案完全相同：这些试卷的答卷会使用同一份标准答案评分。如果题目位置不同，请为{0}试卷输入它自己的标准答案。"
+"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "{0}的标准答案与{1}的标准答案完全相同：这些试卷的答卷会使用同一份标准答案评分。如果题目位置不同，请为{0}试卷输入它自己的标准答案。",
+"Kâğıt {0} kitapçığına göre yeniden puanlandı.": "答题卡已根据{0}试卷版本重新评分。",
+"Kâğıttaki kitapçık türü": "答题卡上的试卷版本",
+"{0} kitapçığının anahtarıyla puanlandı": "已使用{0}试卷的答案键评分",
+"Önce kâğıtta işaretli kitapçık türünü seçin.": "请先选择答题卡上标记的试卷版本。"
 }

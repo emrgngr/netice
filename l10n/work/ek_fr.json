@@ -4634,5 +4634,9 @@
 "Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "Ex. ABCDE EDCBA …  (plusieurs bonnes réponses : (AB))",
 "Bu kitapçıklardaki {0} kâğıt aynı anahtarla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden her kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "Les copies de ces sujets {0} sont corrigées avec le même corrigé. Si les questions ne sont pas dans le même ordre, saisissez le corrigé de chaque sujet dans Réglages de l'évaluation > Type de sujet ; les copies se corrigent à nouveau sans être rescannées.",
 "Cevap anahtarı aynı olan kitapçıklar: {0}": "Sujets ayant le même corrigé : {0}",
-"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "Le corrigé de {0} est exactement le même que celui de {1} : les copies de ces sujets sont corrigées avec le même corrigé. Si les questions ne sont pas dans le même ordre, saisissez le corrigé propre au sujet {0}."
+"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "Le corrigé de {0} est exactement le même que celui de {1} : les copies de ces sujets sont corrigées avec le même corrigé. Si les questions ne sont pas dans le même ordre, saisissez le corrigé propre au sujet {0}.",
+"Kâğıt {0} kitapçığına göre yeniden puanlandı.": "Copies rénotées selon le sujet {0}.",
+"Kâğıttaki kitapçık türü": "Version de livret sur les copies",
+"{0} kitapçığının anahtarıyla puanlandı": "Noté avec la clé du sujet {0}",
+"Önce kâğıtta işaretli kitapçık türünü seçin.": "Choisissez d'abord la version de livret indiquée sur les copies."
 }
