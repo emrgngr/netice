@@ -4634,5 +4634,9 @@
 "Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "例：ABCDE EDCBA …  （正解が複数ある場合：(AB)）",
 "Bu kitapçıklardaki {0} kâğıt aynı anahtarla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden her kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "この{0}枚の解答用紙は同じ正答で採点されます。問題の並びが違う場合は、テスト設定の問題冊子の種類で、それぞれの冊子に正答を入力してください。解答用紙を読み込み直さなくても、自動的に修正されます。",
 "Cevap anahtarı aynı olan kitapçıklar: {0}": "正答が同じ冊子: {0}",
-"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "{0}の正答は{1}の正答と完全に同じです。この冊子の解答用紙は同じ正答で採点されます。問題の並びが違う場合は、{0}の冊子に専用の正答を入力してください。"
+"{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "{0}の正答は{1}の正答と完全に同じです。この冊子の解答用紙は同じ正答で採点されます。問題の並びが違う場合は、{0}の冊子に専用の正答を入力してください。",
+"Kâğıt {0} kitapçığına göre yeniden puanlandı.": "答案は{0}の冊子に基づいて再採点されました。",
+"Kâğıttaki kitapçık türü": "答案の冊子の種類",
+"{0} kitapçığının anahtarıyla puanlandı": "{0}の冊子の解答キーで採点されました",
+"Önce kâğıtta işaretli kitapçık türünü seçin.": "まず答案に記入された冊子の種類を選択してください。"
 }

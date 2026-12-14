@@ -89,6 +89,22 @@ void main() {
     expect(sheet.needsReview, isTrue);
   });
 
+  test('aynı kâğıt önce A sayıldıysa, B okunan yeni okuma eskisinin yerine geçer', () {
+    final e = withB(base(), bKey);
+    final store = AppStore()
+      ..exams.add(e)
+      ..students.add(const Student(id: 's1', firstName: 'İsmail', lastName: 'Elmas', number: '1', className: 'G'));
+    final first = store.addScan(e, result(booklet: 0));
+    expect(first.booklet, 0);
+    final again = store.addScan(e, result(booklet: 1));
+    expect(again.booklet, 1);
+    expect(store.sheetsOf(e.id).length, 1);
+    expect(Scorer.score(e, store.sheetsOf(e.id).single).correct, 20);
+    // Aynı kitapçıkla yeniden okutmak öncekini korur.
+    store.addScan(e, result(booklet: 1));
+    expect(store.lastScanStatus, ScanStatus.duplicate);
+  });
+
   test('ortak sınavın bir şubesinde girilen B anahtarı diğer şubelere de yazılır', () {
     final g = withB(base(id: 'g', cls: 'G', common: 'ortak'), null);
     final h = withB(base(id: 'h', cls: 'H', common: 'ortak'), null);
