@@ -42,6 +42,8 @@ import 'report.dart';
 import 'scope.dart';
 import 'score_screen.dart';
 import 'kolluk_rehber_screen.dart';
+import 'kolluk_logo.dart';
+import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'share_card.dart';
 import 'shell.dart';
@@ -71,6 +73,9 @@ class MenuGroup {
   const MenuGroup(this.icon, this.title, this.items);
 }
 
+/// Başlık büyük harfi: Türkçe ve Azerbaycancada i → İ, ı → I.
+String _upper(String s) => const {'tr', 'az'}.contains(L10n.code) ? s.replaceAll('i', 'İ').replaceAll('ı', 'I').toUpperCase() : s.toUpperCase();
+
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
 void Function(BuildContext) _to(Widget w) => (c) => _push(c, w);
 void Function(BuildContext) _tab(int i) => (c) => Shell.go(c, i);
@@ -79,7 +84,6 @@ void Function(BuildContext) _tab(int i) => (c) => Shell.go(c, i);
 List<MenuGroup> appMenu(BuildContext context) {
   final p = ProgressScope.read(context);
   final examId = p.activeExam;
-  final security = Content.exam(examId).group == 'Güvenlik';
   final groups = <MenuGroup>[
     MenuGroup(Icons.home_rounded, tr('Ana bölümler'), [
       MenuEntry(Icons.home_outlined, tr('Ana sayfa'), tr('Geri sayım, günlük hedef, kısayollar'), _tab(0), keywords: 'anasayfa giriş'),
@@ -88,6 +92,46 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.sticky_note_2_outlined, tr('Defter'), tr('Yanlış defteri, işaretlediklerin, notların'), _tab(3), keywords: 'yanlış hata işaret'),
       MenuEntry(Icons.person_outline_rounded, tr('Profil ve ayarlar'), tr('Sınavlarım, hedef, dil, görünüm, yazı boyutu'), _tab(4),
           keywords: 'ayar dil tema gece gündüz yazı boyutu takma ad hedef'),
+    ]),
+    // Üç ana kategori menünün başında: Ulusal sınavlar, Uluslararası sınavlar ve
+    // Netice Kolluk. Sınav satırı o grubu Sınavlarım listesinde açar.
+    for (final s in Content.sectionsFor(L10n.code).where((s) => s.key != 'diger'))
+      MenuGroup(sectionIcon(s.key), tr(s.title), [
+        for (final g in s.groups)
+          MenuEntry(s.key == 'ulusal' ? Icons.flag_outlined : Icons.public_rounded, groupTitle(g), g.exams.map((e) => e.name).join(', '),
+              (c) => ExamPicker.open(c, focus: g.key),
+              keywords: '${tr(s.title)} ${g.exams.map((e) => '${e.name} ${e.id}').join(' ')}'),
+        if (s.key == 'uluslararasi')
+          MenuEntry(Icons.travel_explore_rounded, tr('Diğer ülkelerin sınavları'), tr('Ülke ülke tüm sınavlar'), (c) => ExamPicker.open(c, focus: 'diger'),
+              keywords: 'ülke yurt dışı'),
+      ]),
+    // Netice Kolluk: kolluğu ilgilendiren her şey (mevzuat, anlatım, hap, soru bankası, sözlük, kariyer).
+    MenuGroup(Icons.local_police_rounded, tr('Netice Kolluk'), [
+      MenuEntry(Icons.local_police_rounded, tr('Netice Kolluk'), tr('Mevzuat, ders anlatımı, hap bilgi, soru bankası, sözlük'), (c) => NeticeKollukScreen.open(c),
+          keywords: 'kolluk polis jandarma bekçi sahil güvenlik özel güvenlik gümrük infaz askerî tsk polis akademisi'),
+      MenuEntry(Icons.gavel_rounded, tr('Kolluk mevzuatı'), tr('8 bölüm: teşkilat, ceza, kamu düzeni, yabancılar, trafik, personel, askerî, yönetmelikler'),
+          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.mevzuat), keywords: 'kanun yönetmelik yönerge pvsk cmk tck 2559 resmî metin'),
+      MenuEntry(Icons.menu_book_rounded, tr('Kolluk ders anlatımları'), tr('Konu konu, madde madde anlatım'),
+          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.anlatim), keywords: 'konu anlatım ders'),
+      MenuEntry(Icons.medication_outlined, tr('Kolluk hap bilgileri'), tr('Sık çıkanlar, süreler ve sayılar, saha kartları'),
+          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.hap), keywords: 'hap kart süre gözaltı saha'),
+      MenuEntry(Icons.inventory_2_outlined, tr('Kolluk soru bankası'), tr('Karma test, 50 soruluk prova, kanun numarası testi'),
+          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.soru), keywords: 'soru test deneme prova'),
+      MenuEntry(Icons.translate_rounded, tr('Kolluk sözlüğü'), tr('Kavramlar, tanım ve dayanak maddesi'),
+          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.sozluk), keywords: 'terim kavram tanım suçüstü şüpheli'),
+      MenuEntry(Icons.local_police_outlined, tr('Kolluk rehberi'), tr('Görevine göre mevzuat, saha kartları, süreler, resmî metin'), _to(const KollukRehberiScreen()),
+          keywords: 'kolluk polis jandarma bekçi sahil güvenlik özel güvenlik gümrük infaz mevzuat kanun yönetmelik gözaltı arama ifade saha rehber'),
+      MenuEntry(Icons.shield_outlined, tr('Güvenlik merkezi'), tr('Polis, jandarma, sahil güvenlik ve TSK sınavları'), _to(const SecurityScreen()),
+          keywords: 'polis jandarma asker bekçi güvenlik askerî'),
+      MenuEntry(Icons.directions_run_rounded, tr('Fiziki yeterlilik'), tr('Parkur kronometresi, haftalık plan, gelişim'), _to(const FitnessScreen()),
+          keywords: 'kronometre spor parkur'),
+      MenuEntry(Icons.record_voice_over_outlined, tr('Mülakat provası'), tr('Sesli soru, düşünme ve cevap süresi, öz puan'), _to(const InterviewScreen()),
+          keywords: 'mülakat sözlü'),
+      MenuEntry(Icons.schedule_rounded, tr('Nöbet modu'), tr('Vardiyana göre çalışma saati, 5 dk mini test'), _to(const ShiftScreen()), keywords: 'vardiya'),
+      MenuEntry(Icons.military_tech_outlined, tr('Terfi ve sınav takvimi'), tr('Terfi, kurs, başvuru tarihlerin ve hatırlatıcılar'),
+          _to(const PersonalDatesScreen()), keywords: 'terfi rütbe'),
+      MenuEntry(Icons.gavel_rounded, tr('Güncel mevzuat'), tr('Kanunların resmî metni: mevzuat.gov.tr'), _to(const MevzuatScreen()),
+          keywords: 'kanun yönetmelik mevzuat'),
     ]),
     MenuGroup(Icons.menu_book_rounded, tr('Çalış'), [
       MenuEntry(Icons.bolt_rounded, tr('Günlük 5 dakika'), tr('3 soru, 3 hap bilgi, 1 tekrar'), _to(const DailyPackScreen()), keywords: 'günlük paket seri'),
@@ -135,18 +179,6 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.map_outlined, tr('Kadro ve tercih rehberi'), tr('Tercih adımları, il il tercih listem'), _to(const PreferenceGuideScreen()),
           keywords: 'tercih kadro atama'),
     ]),
-    // Sınav listesi iki başlıkta: seçilen dilin ülkesinin sınavları ve uluslararası
-    // sınavlar (dile ait olanlar önce). Satır o grubu Sınavlarım listesinde açar.
-    for (final s in Content.sectionsFor(L10n.code).where((s) => s.key != 'diger'))
-      MenuGroup(sectionIcon(s.key), tr(s.title), [
-        for (final g in s.groups)
-          MenuEntry(s.key == 'ulusal' ? Icons.flag_outlined : Icons.public_rounded, groupTitle(g), g.exams.map((e) => e.name).join(', '),
-              (c) => ExamPicker.open(c, focus: g.key),
-              keywords: '${tr(s.title)} ${g.exams.map((e) => '${e.name} ${e.id}').join(' ')}'),
-        if (s.key == 'uluslararasi')
-          MenuEntry(Icons.travel_explore_rounded, tr('Diğer ülkelerin sınavları'), tr('Ülke ülke tüm sınavlar'), (c) => ExamPicker.open(c, focus: 'diger'),
-              keywords: 'ülke yurt dışı'),
-      ]),
     MenuGroup(Icons.groups_rounded, tr('Yarış ve topluluk'), [
       MenuEntry(Icons.sports_esports_rounded, tr('Canlı yarışma'), tr('Arkadaşlarınla aynı anda yarış: karekodla katıl, hız puanı, sıralama'),
           _to(const LiveRaceSetupScreen()), keywords: 'yarışma kahoot quiz canlı oyun arkadaş sınıf wifi karekod pin'),
@@ -158,21 +190,6 @@ List<MenuGroup> appMenu(BuildContext context) {
           keywords: 'öğretmen ödev sınıf'),
       MenuEntry(Icons.apartment_rounded, tr('Kurum ligi'), tr('Dershaneler ve sınıflar arası deneme ligi'), _to(const InstitutionsScreen())),
       MenuEntry(Icons.auto_stories_outlined, tr('Başarı hikâyeleri'), tr('Kazananlar nasıl çalıştı?'), _to(const StoriesScreen())),
-    ]),
-    MenuGroup(Icons.shield_rounded, tr('Güvenlik ve Askerî'), [
-      MenuEntry(Icons.local_police_outlined, tr('Kolluk rehberi'), tr('Görevine göre mevzuat, saha kartları, süreler, resmî metin'), _to(const KollukRehberiScreen()),
-          keywords: 'kolluk polis jandarma bekçi sahil güvenlik özel güvenlik gümrük infaz mevzuat kanun yönetmelik gözaltı arama ifade saha rehber'),
-      MenuEntry(Icons.shield_outlined, tr('Güvenlik merkezi'), tr('Polis, jandarma, sahil güvenlik ve TSK sınavları'), _to(const SecurityScreen()),
-          keywords: 'polis jandarma asker bekçi'),
-      MenuEntry(Icons.directions_run_rounded, tr('Fiziki yeterlilik'), tr('Parkur kronometresi, haftalık plan, gelişim'), _to(const FitnessScreen()),
-          keywords: 'kronometre spor parkur'),
-      MenuEntry(Icons.record_voice_over_outlined, tr('Mülakat provası'), tr('Sesli soru, düşünme ve cevap süresi, öz puan'), _to(const InterviewScreen()),
-          keywords: 'mülakat sözlü'),
-      MenuEntry(Icons.schedule_rounded, tr('Nöbet modu'), tr('Vardiyana göre çalışma saati, 5 dk mini test'), _to(const ShiftScreen()), keywords: 'vardiya'),
-      MenuEntry(Icons.military_tech_outlined, tr('Terfi ve sınav takvimi'), tr('Terfi, kurs, başvuru tarihlerin ve hatırlatıcılar'),
-          _to(const PersonalDatesScreen()), keywords: 'terfi rütbe'),
-      MenuEntry(Icons.gavel_rounded, tr('Güncel mevzuat'), tr('Kanunların resmî metni: mevzuat.gov.tr'), _to(const MevzuatScreen()),
-          keywords: 'kanun yönetmelik mevzuat'),
     ]),
     MenuGroup(Icons.ios_share_rounded, tr('Paylaş'), [
       MenuEntry(Icons.family_restroom_outlined, tr('Haftalık özet'), tr('Veline ya da öğretmenine gönder'), (c) => ShareCardScreen.open(c, ShareKind.weekly),
@@ -195,8 +212,6 @@ List<MenuGroup> appMenu(BuildContext context) {
           (_) => launchUrl(Uri.parse('https://www.neticeoptik.com/sinav'), mode: LaunchMode.externalApplication)),
     ]),
   ];
-  // Güvenlik sınavına hazırlananlar için o bölüm üstte.
-  if (security) groups.insert(1, groups.removeAt(groups.indexWhere((g) => g.icon == Icons.shield_rounded)));
   return groups;
 }
 
@@ -430,13 +445,17 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
                     title: Text(tr('"{0}" için konu, soru ve notlarda ara', [_q.text.trim()]), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700)),
                     onTap: () => _search(_q.text),
                   ),
+                if (_q.text.trim().isEmpty) _Kategoriler(onOpen: (go) {
+                  Navigator.pop(context);
+                  if (widget.origin.mounted) go(widget.origin);
+                }),
                 for (final (g, items) in shown) ...[
                   Padding(
                     padding: const EdgeInsets.fromLTRB(12, 14, 12, 4),
                     child: Row(children: [
                       Icon(g.icon, size: 16, color: c.mute),
                       const SizedBox(width: 8),
-                      Text(g.title.toUpperCase(), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
+                      Text(_upper(g.title), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
                     ]),
                   ),
                   for (final m in items)
@@ -461,6 +480,70 @@ class _AppMenuDrawerState extends State<AppMenuDrawer> {
           ]),
         ),
       ),
+    );
+  }
+}
+
+/// Menünün başındaki üç ana kategori: Ulusal sınavlar, Uluslararası sınavlar,
+/// Netice Kolluk.
+class _Kategoriler extends StatelessWidget {
+  final void Function(void Function(BuildContext) go) onOpen;
+  const _Kategoriler({required this.onOpen});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final sections = {for (final s in Content.sectionsFor(L10n.code)) s.key: s};
+    int count(String k) => sections[k]?.groups.fold<int>(0, (n, g) => n + g.exams.length) ?? 0;
+    final items = <(Key, IconData, String, String, void Function(BuildContext))>[
+      (const ValueKey('kat-ulusal'), Icons.flag_rounded, tr('Ulusal sınavlar'), tr('{0} sınav', [count('ulusal')]), (c) => ExamPicker.open(c, focus: 'ulusal')),
+      (const ValueKey('kat-uluslararasi'), Icons.public_rounded, tr('Uluslararası sınavlar'), tr('{0} sınav', [count('uluslararasi')]),
+          (c) => ExamPicker.open(c, focus: 'uluslararasi')),
+      (const ValueKey('kat-kolluk'), Icons.local_police_rounded, tr('Netice Kolluk'), tr('Mevzuat, soru, sözlük'), (c) => NeticeKollukScreen.open(c)),
+    ];
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(8, 6, 8, 4),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(4, 4, 4, 8),
+          child: Text(_upper(tr('Sınav kategorileri')), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
+        ),
+        Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          for (final (i, it) in items.indexed) ...[
+            if (i > 0) const SizedBox(width: 8),
+            Expanded(
+              child: Material(
+                key: it.$1,
+                color: i == 2 ? c.btn : c.card,
+                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: BorderSide(color: i == 2 ? c.btn : c.line)),
+                child: InkWell(
+                  borderRadius: BorderRadius.circular(18),
+                  onTap: () => onOpen(it.$5),
+                  child: Padding(
+                    padding: const EdgeInsets.fromLTRB(10, 12, 10, 12),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      if (i == 2) const KollukLogo(size: 30) else Icon(it.$2, color: c.accInk, size: 26),
+                      const SizedBox(height: 8),
+                      SizedBox(
+                        height: 36,
+                        child: Text(it.$3,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(color: i == 2 ? Colors.white : c.ink, fontWeight: FontWeight.w800, fontSize: 12.5, height: 1.25)),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(it.$4,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle(color: i == 2 ? Colors.white.withValues(alpha: .9) : c.sub, fontSize: 11.5)),
+                    ]),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ]),
+      ]),
     );
   }
 }
@@ -582,7 +665,7 @@ class _SearchScreenState extends State<SearchScreen> {
         last = e.kind;
         rows.add(Padding(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 4),
-          child: Text(_kindName(e.kind).toUpperCase(), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
+          child: Text(_upper(_kindName(e.kind)), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
         ));
       }
       final icon = e.ref is MenuEntry ? (e.ref as MenuEntry).icon : _kindIcon(e.kind);

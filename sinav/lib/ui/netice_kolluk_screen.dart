@@ -1,0 +1,630 @@
+/// Netice Kolluk: kolluğu ilgilendiren her şey tek bölümde. Polis,
+/// jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük
+/// muhafaza ve infaz koruma adayları ile görevdeki personel için mevzuat,
+/// ders anlatımları, hap bilgiler, soru bankası, sözlük ve kariyer araçları.
+///
+/// İçerik kolluk mevzuatı derslerinden (kmev_*) ve meslek derslerinden gelir;
+/// bu ekran yalnız düzenler. Rehberin ayrıntılı sayfaları (görev yolu, saha
+/// kartları, süreler) kolluk_rehber_screen.dart'tadır.
+library;
+
+import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../core/content.dart';
+import '../core/kolluk_rehber.dart';
+import '../core/kolluk_sozluk.dart';
+import '../core/mevzuat_kaynak.dart';
+import '../core/models.dart';
+import '../core/search.dart';
+import '../l10n/l10n.dart';
+import 'hap_screen.dart';
+import 'kolluk_logo.dart';
+import 'kolluk_rehber_screen.dart';
+import 'question_bank_screen.dart';
+import 'quiz_screen.dart';
+import 'scope.dart';
+import 'security_screen.dart';
+import 'theme.dart';
+import 'topic_screen.dart';
+import 'widgets.dart';
+
+void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
+
+/// Sekmeler (sıra = ekrandaki sıra).
+enum KollukSekme { basla, mevzuat, anlatim, hap, soru, sozluk, kariyer }
+
+String _sekmeAdi(KollukSekme s) => switch (s) {
+      KollukSekme.basla => tr('Başla'),
+      KollukSekme.mevzuat => tr('Mevzuat'),
+      KollukSekme.anlatim => tr('Ders anlatımları'),
+      KollukSekme.hap => tr('Hap bilgiler'),
+      KollukSekme.soru => tr('Soru bankası'),
+      KollukSekme.sozluk => tr('Sözlük'),
+      KollukSekme.kariyer => tr('Kariyer ve saha'),
+    };
+
+IconData _sekmeSimge(KollukSekme s) => switch (s) {
+      KollukSekme.basla => Icons.flag_rounded,
+      KollukSekme.mevzuat => Icons.gavel_rounded,
+      KollukSekme.anlatim => Icons.menu_book_rounded,
+      KollukSekme.hap => Icons.medication_outlined,
+      KollukSekme.soru => Icons.inventory_2_outlined,
+      KollukSekme.sozluk => Icons.translate_rounded,
+      KollukSekme.kariyer => Icons.military_tech_outlined,
+    };
+
+/// Kolluk sınavları (Güvenlik grubu).
+List<Exam> get kollukSinavlari => [for (final e in Content.exams) if (e.group == 'Güvenlik') e];
+
+class NeticeKollukScreen extends StatelessWidget {
+  final KollukSekme sekme;
+  const NeticeKollukScreen({super.key, this.sekme = KollukSekme.basla});
+
+  static void open(BuildContext context, {KollukSekme sekme = KollukSekme.basla}) => _push(context, NeticeKollukScreen(sekme: sekme));
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return DefaultTabController(
+      length: KollukSekme.values.length,
+      initialIndex: sekme.index,
+      child: Scaffold(
+        appBar: AppBar(
+          title: Semantics(label: tr('Netice Kolluk'), child: const KollukLockup(height: 38)),
+          bottom: TabBar(
+            isScrollable: true,
+            tabAlignment: TabAlignment.start,
+            labelColor: c.accInk,
+            unselectedLabelColor: c.sub,
+            indicatorColor: c.accInk,
+            labelStyle: const TextStyle(fontWeight: FontWeight.w800),
+            tabs: [
+              for (final s in KollukSekme.values) Tab(key: ValueKey('ksekme-${s.name}'), icon: Icon(_sekmeSimge(s), size: 20), text: _sekmeAdi(s), height: 60),
+            ],
+          ),
+        ),
+        body: ListenableBuilder(
+          listenable: MevzuatIzleme.instance..load(),
+          builder: (context, _) => const TabBarView(children: [
+            _Basla(),
+            _Mevzuat(),
+            _Anlatim(),
+            _Hap(),
+            _Soru(),
+            _Sozluk(),
+            _Kariyer(),
+          ]),
+        ),
+      ),
+    );
+  }
+}
+
+void _sekmeyeGit(BuildContext context, KollukSekme s) => DefaultTabController.of(context).animateTo(s.index);
+
+// ---------------------------------------------------------------------------
+// Başla
+// ---------------------------------------------------------------------------
+
+class _Basla extends StatelessWidget {
+  const _Basla();
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final p = ProgressScope.of(context);
+    final n = kollukSayilar();
+    final rolId = p.kollukRol.isEmpty ? varsayilanRol(p.activeExam) : p.kollukRol;
+    final rol = kollukRol(rolId);
+    Widget stat(String v, String l) => Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(v, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 20)),
+          Text(l, style: TextStyle(color: Colors.white.withValues(alpha: .85), fontSize: 12)),
+        ]);
+    return PageBody(max: 980, children: [
+      SCard(
+        key: const ValueKey('netice-kolluk-hero'),
+        gradient: heroGradient(c),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            const KollukLogo(size: 72),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Netice Kolluk'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 22)),
+                Text(tr('Kolluğu ilgilendiren her şey tek yerde'), style: TextStyle(color: Colors.white.withValues(alpha: .9), fontWeight: FontWeight.w600)),
+              ]),
+            ),
+          ]),
+          const SizedBox(height: 10),
+          Text(
+            tr('Polis, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza ve infaz koruma için kanun, yönetmelik ve yönergeler; ders anlatımı, hap bilgi, soru bankası ve sözlük.'),
+            style: TextStyle(color: Colors.white.withValues(alpha: .88), height: 1.4),
+          ),
+          const SizedBox(height: 14),
+          Wrap(spacing: 22, runSpacing: 10, children: [
+            stat('${n.konu}', tr('mevzuat konusu')),
+            stat(fmtInt(n.soru), tr('soru')),
+            stat(fmtInt(n.hap), tr('hap bilgi')),
+            stat('${kollukKanunlari.length}', tr('resmî metin')),
+            stat('${kollukSozluk.length}', tr('sözlük terimi')),
+          ]),
+        ]),
+      ),
+      SectionTitle(tr('Görevine göre çalışma yolu')),
+      KollukRolKarti(rol: rol),
+      const SizedBox(height: 10),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        for (final r in kollukRolleri)
+          ChoiceChip(
+            avatar: Icon(rolSimge(r.id), size: 16, color: r.id == rol.id ? Colors.white : c.accInk),
+            label: Text(rolAdi(r.id)),
+            selected: r.id == rol.id,
+            showCheckmark: false,
+            selectedColor: c.btn,
+            backgroundColor: c.card,
+            side: BorderSide(color: r.id == rol.id ? c.btn : c.line),
+            labelStyle: TextStyle(fontWeight: FontWeight.w700, color: r.id == rol.id ? Colors.white : c.ink),
+            onSelected: (_) => p.setKollukRol(r.id),
+          ),
+      ]),
+      SectionTitle(tr('Bölümler')),
+      TileGrid(children: [
+        for (final s in KollukSekme.values.skip(1))
+          FeatureTile(
+            icon: _sekmeSimge(s),
+            title: _sekmeAdi(s),
+            text: switch (s) {
+              KollukSekme.mevzuat => tr('8 mevzuat bölümü ve {0} resmî metin', [kollukKanunlari.length]),
+              KollukSekme.anlatim => tr('{0} konu, madde madde anlatım', [kollukKonulari.length]),
+              KollukSekme.hap => tr('Sık çıkanlar, süreler ve saha kartları'),
+              KollukSekme.soru => tr('{0} soru; test, prova, kanun numarası', [fmtInt(n.soru)]),
+              KollukSekme.sozluk => tr('{0} terim, dayanak maddesiyle', [kollukSozluk.length]),
+              _ => tr('Fiziki yeterlilik, mülakat, nöbet, terfi'),
+            },
+            onTap: () => _sekmeyeGit(context, s),
+          ),
+        FeatureTile(
+          icon: Icons.local_police_outlined,
+          title: tr('Kolluk rehberi'),
+          text: tr('Arama, saha kartları ve görev yolları tek sayfada'),
+          onTap: () => KollukRehberiScreen.open(context),
+        ),
+      ]),
+      SectionTitle(tr('Kolluk sınavları')),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        for (final e in kollukSinavlari)
+          ChoiceChip(
+            label: Text(e.name),
+            selected: p.activeExam == e.id,
+            showCheckmark: false,
+            selectedColor: c.btn,
+            backgroundColor: c.card,
+            side: BorderSide(color: p.activeExam == e.id ? c.btn : c.line),
+            labelStyle: TextStyle(fontWeight: FontWeight.w700, color: p.activeExam == e.id ? Colors.white : c.ink),
+            onSelected: (_) {
+              p.addExam(e.id);
+              p.setActiveExam(e.id);
+              ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('{0} ana ekrana getirildi.', [e.name]))));
+            },
+          ),
+      ]),
+      const SizedBox(height: 14),
+      Text(tr('Bilgiler resmî metne dayanır; kesin işlem için bağlantıdaki güncel metne bakın. Netice Sınav resmî bir kurumla bağlantılı değildir.'),
+          style: TextStyle(color: c.mute, fontSize: 12, height: 1.4)),
+    ]);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Mevzuat
+// ---------------------------------------------------------------------------
+
+class _Mevzuat extends StatefulWidget {
+  const _Mevzuat();
+
+  @override
+  State<_Mevzuat> createState() => _MevzuatState();
+}
+
+class _MevzuatState extends State<_Mevzuat> {
+  String _q = '';
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final words = searchWords(_q);
+    final liste = [
+      for (final k in kollukKanunlari)
+        if (words.isEmpty || words.every((w) => foldSearch('${k.ad} ${k.kisa} ${k.no}').contains(w))) k,
+    ];
+    return PageBody(max: 980, children: [
+      Text(tr('Kollukla ilgili kanun, yönetmelik ve yönergeler sekiz bölümde. Her konuda anlatım, hap bilgi, soru ve resmî metin bağlantısı var.'),
+          style: TextStyle(color: c.sub, height: 1.4)),
+      SectionTitle(tr('Mevzuat bölümleri')),
+      TileGrid(children: [for (final s in kollukMevzuat) KollukDersTile(s: s)]),
+      SectionTitle(tr('Resmî metinler ({0})', [kollukKanunlari.length])),
+      TextField(
+        key: const ValueKey('kolluk-mevzuat-ara'),
+        onChanged: (v) => setState(() => _q = v),
+        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Kanun adı ya da sayısı: 2559, CMK, silah…')),
+      ),
+      const SizedBox(height: 8),
+      for (final k in liste) _KanunSatiri(k: k),
+      if (liste.isEmpty)
+        Padding(
+          padding: const EdgeInsets.all(16),
+          child: Text(tr('Sonuç yok.'), textAlign: TextAlign.center, style: TextStyle(color: c.sub)),
+        ),
+      SectionTitle(tr('Mevzuat güncelliği')),
+      const KollukGuncellik(),
+    ]);
+  }
+}
+
+class _KanunSatiri extends StatelessWidget {
+  final Kanun k;
+  const _KanunSatiri({required this.k});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final konular = [for (final id in k.konular) if (id.startsWith('km_')) ?Content.topic(id)];
+    final tarih = k.metinGunu;
+    return Card(
+      margin: const EdgeInsets.only(bottom: 8),
+      color: c.card,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: c.line)),
+      child: ListTile(
+        leading: CircleAvatar(
+          backgroundColor: c.accSoft,
+          child: Icon(k.tur == 1 ? Icons.gavel_rounded : Icons.rule_rounded, color: c.accInk, size: 20),
+        ),
+        title: Text(k.ad, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+        subtitle: Text(
+          [
+            if (k.tur == 1 && k.no > 0) tr('{0} sayılı {1}', [k.no, tr(k.turAdi)]) else tr(k.turAdi),
+            if (tarih != null) tr('metin {0}', ['${tarih.day.toString().padLeft(2, '0')}.${tarih.month.toString().padLeft(2, '0')}.${tarih.year}']),
+          ].join(' · '),
+          style: TextStyle(color: c.sub, fontSize: 12.5),
+        ),
+        onTap: konular.isEmpty ? () => launchUrl(k.url, mode: LaunchMode.externalApplication) : () => _push(context, TopicScreen(topic: konular.first)),
+        trailing: IconButton(
+          tooltip: tr('Resmî metin'),
+          icon: Icon(Icons.open_in_new_rounded, color: c.accInk),
+          onPressed: () => launchUrl(k.url, mode: LaunchMode.externalApplication),
+        ),
+      ),
+    );
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Ders anlatımları
+// ---------------------------------------------------------------------------
+
+class _Anlatim extends StatefulWidget {
+  const _Anlatim();
+
+  @override
+  State<_Anlatim> createState() => _AnlatimState();
+}
+
+class _AnlatimState extends State<_Anlatim> {
+  String _q = '';
+  String? _ders;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final words = searchWords(_q);
+    final dersler = [...kollukMevzuat, ...kollukMeslek];
+    bool uygun(Topic t) => words.isEmpty || words.every((w) => foldSearch('${t.title} ${t.source ?? ''} ${t.summary.map((s) => s.heading).join(' ')}').contains(w));
+    return PageBody(max: 980, children: [
+      TextField(
+        key: const ValueKey('kolluk-anlatim-ara'),
+        onChanged: (v) => setState(() => _q = v),
+        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Konu ara: gözaltı, 6284, disiplin…')),
+      ),
+      const SizedBox(height: 10),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        ChoiceChip(label: Text(tr('Tümü')), selected: _ders == null, onSelected: (_) => setState(() => _ders = null)),
+        for (final s in dersler)
+          ChoiceChip(
+            avatar: Icon(dersSimge(s.id), size: 16),
+            label: Text(dersKisaAdi(s)),
+            selected: _ders == s.id,
+            onSelected: (_) => setState(() => _ders = _ders == s.id ? null : s.id),
+          ),
+      ]),
+      for (final s in dersler)
+        if (_ders == null || _ders == s.id)
+          if (s.topics.where(uygun).toList() case final konular when konular.isNotEmpty) ...[
+            SectionTitle(dersKisaAdi(s), action: tr('Bölüm'), onAction: () => _push(context, KollukDersScreen(subject: s))),
+            for (final t in konular) KollukKonuKarti(topic: t),
+          ],
+      const SizedBox(height: 8),
+      Text(tr('Her konu resmî metne dayanır; konunun altında dayanak ve güncelleme tarihi yazar.'), style: TextStyle(color: c.mute, fontSize: 12)),
+    ]);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Hap bilgiler
+// ---------------------------------------------------------------------------
+
+class _Hap extends StatelessWidget {
+  const _Hap();
+
+  @override
+  Widget build(BuildContext context) {
+    final sik = [for (final t in kollukMevzuatKonulari) ...t.haps.where((h) => h.hot)];
+    final tum = [for (final t in kollukKonulari) ...t.haps];
+    return PageBody(max: 980, children: [
+      TileGrid(children: [
+        FeatureTile(
+          icon: Icons.local_fire_department_outlined,
+          title: tr('Sık çıkan hap bilgiler'),
+          text: tr('Sınavda en çok sorulan kısa bilgiler; çevir, öğren'),
+          trailing: fmtInt(sik.length),
+          onTap: () => _push(context, HapScreen(title: tr('Sık çıkan hap bilgiler'), haps: sik)),
+        ),
+        FeatureTile(
+          icon: Icons.hourglass_bottom_rounded,
+          title: tr('Süreler ve sayılar'),
+          text: tr('Gözaltı, itiraz, ruhsat, disiplin… süre geçen bütün bilgiler'),
+          trailing: '${kollukSureleri().length}',
+          onTap: () => _push(context, const KollukSureScreen()),
+        ),
+        FeatureTile(
+          icon: Icons.style_outlined,
+          title: tr('Tüm hap kartları'),
+          text: tr('Bütün kolluk konularının kartları'),
+          trailing: fmtInt(tum.length),
+          onTap: () => _push(context, HapScreen(title: tr('Netice Kolluk: hap kartları'), haps: tum)),
+        ),
+        FeatureTile(
+          icon: Icons.translate_rounded,
+          title: tr('Sözlük kartları'),
+          text: tr('Terimi gör, tanımı ve dayanağı çevir'),
+          trailing: '${kollukSozluk.length}',
+          onTap: () => _push(context, HapScreen(title: tr('Kolluk sözlüğü'), haps: kollukSozlukHaplari())),
+        ),
+      ]),
+      SectionTitle(tr('Saha kartları')),
+      TileGrid(children: [
+        for (final k in sahaKartlari)
+          FeatureTile(
+            icon: sahaSimge(k.id),
+            title: sahaAdi(k.id),
+            text: k.konular.map(kisaKonu).join(' · '),
+            textLines: 2,
+            trailing: tr('{0} bilgi', [k.bolumler.length]),
+            onTap: () => _push(context, SahaKartiScreen(kart: k)),
+          ),
+      ]),
+      SectionTitle(tr('Bölüm bölüm hap kartları')),
+      TileGrid(children: [
+        for (final s in [...kollukMevzuat, ...kollukMeslek])
+          if ([for (final t in s.topics) ...t.haps] case final h when h.isNotEmpty)
+            FeatureTile(
+              icon: dersSimge(s.id),
+              title: dersKisaAdi(s),
+              text: tr('{0} hap bilgi', [fmtInt(h.length)]),
+              onTap: () => _push(context, HapScreen(title: dersKisaAdi(s), haps: h)),
+            ),
+      ]),
+    ]);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Soru bankası
+// ---------------------------------------------------------------------------
+
+class _Soru extends StatelessWidget {
+  const _Soru();
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final p = ProgressScope.of(context);
+    final rolId = p.kollukRol.isEmpty ? varsayilanRol(p.activeExam) : p.kollukRol;
+    final rol = kollukRol(rolId);
+    final numarali = kollukNumaraliKanunlar(kollukKanunlari);
+    return PageBody(max: 980, children: [
+      TileGrid(children: [
+        FeatureTile(
+          icon: Icons.shuffle_rounded,
+          title: tr('Karma kolluk testi'),
+          text: tr('Tüm mevzuattan 20 soru; her sorudan sonra açıklama'),
+          onTap: () => kollukQuiz(context, tr('Karma kolluk testi'), kollukKarma(kollukMevzuatKonulari, 20)),
+        ),
+        FeatureTile(
+          icon: Icons.timer_outlined,
+          title: tr('Kolluk sınav provası'),
+          text: tr('50 soru, 60 dakika; sonuçta net ve konu konu analiz'),
+          onTap: () => kollukQuiz(context, tr('Kolluk sınav provası'), kollukKarma(kollukMevzuatKonulari, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+        ),
+        FeatureTile(
+          icon: rolSimge(rol.id),
+          title: tr('{0}: prova', [rolAdi(rol.id)]),
+          text: tr('Görev yolundaki konulardan 50 soru, 60 dakika'),
+          onTap: () => kollukQuiz(context, tr('{0}: sınav provası', [rolAdi(rol.id)]), kollukKarma(rol.tumKonular, 50), mode: QuizMode.exam, timeLimit: 60 * 60),
+        ),
+        FeatureTile(
+          key: const ValueKey('kanun-no-testi'),
+          icon: Icons.pin_outlined,
+          title: tr('Kanun numarası testi'),
+          text: tr('Sayıdan kanunu, kanundan sayıyı bul: {0} kanun', [numarali.length]),
+          onTap: () => kollukQuiz(context, tr('Kanun numarası testi'), kanunNumarasiTesti(numarali, 20)),
+        ),
+        FeatureTile(
+          key: const ValueKey('sozluk-testi'),
+          icon: Icons.translate_rounded,
+          title: tr('Sözlük testi'),
+          text: tr('Tanımı oku, kavramı bul: 20 soru'),
+          onTap: () => kollukQuiz(context, tr('Sözlük testi'), kollukSozlukTesti(20)),
+        ),
+        FeatureTile(
+          icon: Icons.inventory_2_outlined,
+          title: tr('Tüm soru bankası'),
+          text: tr('Sınavına göre süzgeç, arama ve çözmediklerin'),
+          onTap: () => QuestionBankScreen.open(context),
+        ),
+      ]),
+      SectionTitle(tr('Bölüm bölüm soru bankası')),
+      for (final s in [...kollukMevzuat, ...kollukMeslek])
+        if (s.topics.fold(0, (a, t) => a + t.questions.length) case final n when n > 0)
+          Card(
+            margin: const EdgeInsets.only(bottom: 8),
+            color: c.card,
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: c.line)),
+            child: ListTile(
+              key: ValueKey('kbanka-${s.id}'),
+              leading: Icon(dersSimge(s.id), color: c.accInk),
+              title: Text(dersKisaAdi(s), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+              subtitle: Text(tr('{0} konu · {1} soru', [s.topics.length, fmtInt(n)]), style: TextStyle(color: c.sub, fontSize: 12.5)),
+              onTap: () => QuestionBankScreen.open(context, subjectId: s.id),
+              trailing: TextButton(
+                onPressed: () => kollukQuiz(context, dersKisaAdi(s), kollukKarma(s.topics, 20)),
+                child: Text(tr('20 soru')),
+              ),
+            ),
+          ),
+    ]);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Sözlük
+// ---------------------------------------------------------------------------
+
+class _Sozluk extends StatefulWidget {
+  const _Sozluk();
+
+  @override
+  State<_Sozluk> createState() => _SozlukState();
+}
+
+class _SozlukState extends State<_Sozluk> {
+  String _q = '';
+  String? _alan;
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final words = searchWords(_q);
+    final liste = [
+      for (final t in kollukSozluk)
+        if ((_alan == null || t.alan == _alan) && (words.isEmpty || words.every((w) => foldSearch('${t.terim} ${t.tanim} ${t.dayanak}').contains(w)))) t,
+    ];
+    return PageBody(max: 900, children: [
+      Text(tr('Kolluk sınavlarında ve görevde en çok geçen kavramlar; kısa tanım ve dayanak maddesiyle.'), style: TextStyle(color: c.sub, height: 1.4)),
+      const SizedBox(height: 10),
+      Row(children: [
+        Expanded(
+          child: FilledButton.icon(
+            onPressed: () => _push(context, HapScreen(title: tr('Kolluk sözlüğü'), haps: kollukSozlukHaplari(_alan))),
+            icon: const Icon(Icons.style_outlined),
+            label: Text(tr('Kartlarla çalış')),
+          ),
+        ),
+        const SizedBox(width: 10),
+        Expanded(
+          child: OutlinedButton.icon(
+            onPressed: () => kollukQuiz(context, tr('Sözlük testi'), kollukSozlukTesti(20, alan: _alan)),
+            icon: const Icon(Icons.quiz_outlined),
+            label: Text(tr('Sözlük testi')),
+          ),
+        ),
+      ]),
+      const SizedBox(height: 12),
+      TextField(
+        key: const ValueKey('kolluk-sozluk-ara'),
+        onChanged: (v) => setState(() => _q = v),
+        decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Terim ara: suçüstü, makul sebep, firar…')),
+      ),
+      const SizedBox(height: 10),
+      Wrap(spacing: 8, runSpacing: 8, children: [
+        ChoiceChip(label: Text(tr('Tümü')), selected: _alan == null, onSelected: (_) => setState(() => _alan = null)),
+        for (final a in kollukSozlukAlanlari)
+          ChoiceChip(label: Text(tr(a)), selected: _alan == a, onSelected: (_) => setState(() => _alan = _alan == a ? null : a)),
+      ]),
+      const SizedBox(height: 10),
+      for (final t in liste)
+        SCard(
+          padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              Expanded(child: Text(t.terim, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink))),
+              Pill(tr(t.alan)),
+            ]),
+            const SizedBox(height: 6),
+            Text(t.tanim, style: TextStyle(color: c.ink, height: 1.45)),
+            const SizedBox(height: 8),
+            Row(children: [
+              Icon(Icons.bookmark_border_rounded, size: 16, color: c.accInk),
+              const SizedBox(width: 4),
+              Expanded(child: Text(t.dayanak, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700, fontSize: 12.5))),
+            ]),
+          ]),
+        ),
+      if (liste.isEmpty)
+        Padding(
+          padding: const EdgeInsets.all(16),
+          child: Text(tr('Sonuç yok.'), textAlign: TextAlign.center, style: TextStyle(color: c.sub)),
+        ),
+    ].expand((w) => [w, if (w is SCard) const SizedBox(height: 8)]).toList());
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Kariyer ve saha
+// ---------------------------------------------------------------------------
+
+class _Kariyer extends StatelessWidget {
+  const _Kariyer();
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    return PageBody(max: 980, children: [
+      TileGrid(children: [
+        FeatureTile(
+          icon: Icons.directions_run_rounded,
+          title: tr('Fiziki yeterlilik'),
+          text: tr('Parkur kronometresi, haftalık plan, gelişim'),
+          onTap: () => _push(context, const FitnessScreen()),
+        ),
+        FeatureTile(
+          icon: Icons.record_voice_over_outlined,
+          title: tr('Mülakat provası'),
+          text: tr('Sesli soru, düşünme ve cevap süresi, öz puan'),
+          onTap: () => _push(context, const InterviewScreen()),
+        ),
+        FeatureTile(
+          icon: Icons.schedule_rounded,
+          title: tr('Nöbet modu'),
+          text: tr('Vardiyana göre çalışma saati, 5 dk mini test'),
+          onTap: () => _push(context, const ShiftScreen()),
+        ),
+        FeatureTile(
+          icon: Icons.military_tech_outlined,
+          title: tr('Terfi ve sınav takvimi'),
+          text: tr('Terfi, kurs, başvuru tarihlerin ve hatırlatıcılar'),
+          onTap: () => _push(context, const PersonalDatesScreen()),
+        ),
+        FeatureTile(
+          icon: Icons.shield_outlined,
+          title: tr('Güvenlik merkezi'),
+          text: tr('Polis, jandarma, sahil güvenlik ve TSK sınavları; emekliler ve kurum paketi'),
+          onTap: () => SecurityScreen.open(context),
+        ),
+      ]),
+      const SizedBox(height: 14),
+      Text(tr('Soru sayısı ve süreler uygulamanın deneme boyutudur. Resmî şartlar, tarihler ve puanlar için kurumun güncel kılavuzunu kontrol edin.'),
+          style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.4)),
+    ]);
+  }
+}

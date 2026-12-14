@@ -1420,7 +1420,7 @@ class _MissingStudentSheet extends StatelessWidget {
             Text(tr('Öğrencisi bulunamayan kâğıtlar ({0})', [unmatched.length]),
                 style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800, color: NColors.readable(NColors.amber, dark: dark))),
             Text(
-                tr('Bu kâğıtların cevapları okundu ama formdaki öğrenci numarası listedeki hiçbir numarayla tam tutmadı (öğrenci bir rakamı yanlış kodlamış ya da bir rakam silik okunmuş olabilir). Numarası bu öğrenciye en yakın olan en üstte. Formun tamamını görmek için kâğıda dokunun; bu öğrencinin kâğıdıysa "Bu öğrencinin" düğmesine basın.'),
+                tr('Bu kâğıtların cevapları okundu ama formdaki öğrenci numarası listedeki hiçbir numarayla tam tutmadı (öğrenci bir rakamı yanlış kodlamış ya da bir rakam silik okunmuş olabilir). Numarası bu öğrenciye en yakın olan en üstte. Formun tamamını görmek için kâğıda dokunun; form bu öğrenciye aitse "Form bu öğrenciye aittir" düğmesine basın.'),
                 style: t.textTheme.bodySmall),
             const SizedBox(height: 8),
             for (final (sh, d) in ranked)
@@ -1628,7 +1628,7 @@ class _UnmatchedCard extends StatelessWidget {
                     FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: NColors.buttonBg(dark), foregroundColor: NColors.buttonFg(dark)),
                       onPressed: onAssign,
-                      child: Text(tr('Bu öğrencinin')),
+                      child: Text(tr('Form bu öğrenciye aittir')),
                     ),
                 ]),
               ]),
