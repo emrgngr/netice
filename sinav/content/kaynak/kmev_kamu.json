@@ -17393,6 +17393,460 @@
      "k": "5233 s. K. m. ek 1"
     }
    ]
+  },
+  {
+   "id": "km_secim",
+   "title": "Seçim Güvenliği ve Seçim Yasakları (298 s. K.)",
+   "minutes": 6,
+   "kaynak": "298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun (RG 02.05.1961, 10796; 2839, 3403, 4125, 5728, 5980, 6304 ve 7102 s. Kanunlar dahil değişiklikleriyle)",
+   "summary": [
+    [
+     "Seçmenlik, kurullar ve kolluk (m. 6–26, 44)",
+     "On sekiz yaşını dolduran her Türk vatandaşı seçme ve halk oylamasına katılma hakkına sahiptir. Silah altındaki erler, onbaşılar ve kıta çavuşları (izinli olsalar bile), askerî öğrenciler ve ceza infaz kurumlarında hükümlü bulunanlar oy kullanamaz. İdare amirleri, zabıta amir ve memurları, askerî şahıslar, TBMM üyeleri ve adaylar seçim kurullarına seçilemez. Askıdaki seçmen listelerinin korunmasından idare amirleri ile zabıta amir ve memurları sorumludur."
+    ],
+    [
+     "Propaganda ve kolluk (m. 49–51, 67)",
+     "Propaganda oy verme gününden önceki onuncu günün sabahı başlar ve oy verme gününden önceki gün saat 18.00'de sona erer. Genel yollarda, mabetlerde, kamu binalarında ve ilçe seçim kurulunca gösterilmeyen meydanlarda toplu sözlü propaganda yasaktır; açık yerlerde güneşin batmasından sonraki ikinci saatin sonundan güneşin doğuşuna kadar toplu sözlü propaganda yapılamaz. Kapalı yer toplantısı için üç kişilik heyet kurulur ve en yakın zabıta amir veya memuruna haber verilir; köylerde muhtara bildirmek yeterlidir. Heyetin isteği veya seçim kurulu kararı dışında zabıta bu toplantılara müdahale edemez. Mabetlerde, okullarda ve askerî bina ve tesislerde kapalı yer toplantısı yapılamaz. Seçim kurulu başkanlarının emirleri üzerine zabıta, belediye ve muhtarlıklar araç sağlamada yardım etmek zorundadır."
+    ],
+    [
+     "Oy verme günü yasakları (m. 79–80, 89)",
+     "Oy verme günü ispirtolu içki satılması, verilmesi ve umumi yerlerde içilmesi yasaktır; umumi eğlence yerleri oy verme süresince kapalı kalır, eğlence yeri niteliğindeki lokantalarda yalnız yemek verilir. Emniyet ve asayişi korumakla görevli olanlar dışında kimse köy, kasaba ve şehirlerde silah taşıyamaz. Seçim günü saat 18'e kadar yayın organları seçim ve sonuçlarıyla ilgili haber, tahmin ve yorum yapamaz; 18–21 arası yalnız YSK'nın haber ve tebliğleri yayımlanabilir; 21'den sonra yayın serbesttir. Oy verme süresi saat 8'den 17'ye kadardır; saat 17'de sandık başında bekleyenler sayılarak oy kullanır."
+    ],
+    [
+     "Sandık çevresi ve kolluk (m. 81–85, 94, 170–171)",
+     "Sandık çevresi oy sandığının konulduğu ve sandık kurulunun çalıştığı oda veya yerdir; düzeni sandık kurulu başkanı sağlar. Sandık çevresinde kurul üyeleri, adaylar, milletvekilleri, o sandıkta kayıtlı seçmenler, müşahitler, bina sorumluları ve çağrı veya ihbar üzerine gelen kolluk dışında kimse bulunamaz. Uyarıya uymayan kişi kolluk çağrılarak uzaklaştırılır; cebir, şiddet veya tehditle düzeni bozanlar çağrı veya şahsen yapılan ihbar üzerine gelen kolluk tarafından derhâl uzaklaştırılır. Kolluk başkanın talebine veya kurul kararına uymak zorundadır ve sebep ortadan kalkınca ayrılır. Seçim güvenliğiyle görevli kolluk hariç, özel güvenlik ve belediye zabıtası dahil üniformalı ve silahlı kişiler sandık binasına giremez. Seçim güvenliğiyle görevli kolluk, ilçe seçim kurulu başkanının verdiği belgeyle görev yaptığı sandık bölgesinde oy kullanabilir. İçki yasağına aykırılık üç ay–altı ay hapis, silah taşıma yasağına aykırılık en az yirmi beş gün adli para cezası gerektirir."
+    ]
+   ],
+   "mustKnow": [
+    "18 yaşını dolduran her Türk vatandaşı seçmendir (m. 6).",
+    "Silah altındaki erler, onbaşılar, kıta çavuşları, askerî öğrenciler ve hükümlüler oy kullanamaz (m. 7).",
+    "Zabıta amir ve memurları seçim kurullarına seçilemez (m. 26).",
+    "Propaganda: oy gününden önceki 10. günün sabahı başlar, önceki gün saat 18.00'de biter (m. 49).",
+    "Kapalı yer toplantısı için 3 kişilik heyet en yakın zabıtaya haber verir; köyde muhtara (m. 51).",
+    "Oy verme günü içki satışı ve umumi yerlerde içilmesi yasak; eğlence yerleri kapalı (m. 79).",
+    "Oy verme günü emniyet ve asayişle görevliler dışında kimse silah taşıyamaz (m. 79).",
+    "Yayın yasağı saat 18'e kadar; 18–21 yalnız YSK; 21'den sonra serbest (m. 80).",
+    "Oy verme süresi 08.00–17.00 (m. 89).",
+    "Sandık çevresinde düzeni sandık kurulu başkanı sağlar; kolluk ancak çağrı veya ihbarla gelir (m. 82).",
+    "Kolluk başkanın talebine veya kurul kararına uymak zorunda, sebep kalkınca ayrılır (m. 82).",
+    "Özel güvenlik ve belediye zabıtası dahil üniformalı-silahlı kişiler sandık binasına giremez (m. 82).",
+    "Seçim güvenliğiyle görevli kolluk, verilen belgeyle görev yerindeki sandıkta oy kullanır (m. 94).",
+    "İçki yasağı ihlali 3–6 ay hapis; silah taşıma yasağı ihlali en az 25 gün adli para cezası (m. 170–171)."
+   ],
+   "haps": [
+    {
+     "f": "Oy kullanamayanlar",
+     "b": "Silah altındaki erler, onbaşılar ve kıta çavuşları (izinli olsa da), askerî öğrenciler, ceza infaz kurumundaki hükümlüler (m. 7).",
+     "hot": true
+    },
+    {
+     "f": "Kurullara giremeyenler",
+     "b": "İdare amirleri, zabıta amir ve memurları, askerî şahıslar, TBMM üyeleri ve adaylar (m. 26).",
+     "hot": false
+    },
+    {
+     "f": "Propaganda süresi",
+     "b": "Oy gününden önceki 10. günün sabahı başlar, önceki gün saat 18.00'de sona erer (m. 49).",
+     "hot": true
+    },
+    {
+     "f": "Kapalı yer toplantısı",
+     "b": "3 kişilik heyet en yakın zabıtaya (köyde muhtara) haber verir; zabıta heyetin isteği veya kurul kararı olmadan müdahale edemez (m. 51).",
+     "hot": true
+    },
+    {
+     "f": "İçki yasağı",
+     "b": "Oy verme günü ispirtolu içki satışı, verilmesi, umumi yerde içilmesi yasak; ihlal 3–6 ay hapis (m. 79, 170).",
+     "hot": true
+    },
+    {
+     "f": "Silah yasağı",
+     "b": "Oy verme günü emniyet ve asayişle görevliler dışında kimse köy, kasaba ve şehirde silah taşıyamaz; ihlal en az 25 gün adli para cezası (m. 79, 171).",
+     "hot": true
+    },
+    {
+     "f": "Yayın yasağı",
+     "b": "Seçim günü saat 18'e kadar seçim haberi, tahmin, yorum yasak; 18–21 yalnız YSK; 21'den sonra serbest (m. 80).",
+     "hot": false
+    },
+    {
+     "f": "Oy verme süresi",
+     "b": "Saat 08.00–17.00; 17.00'de sırada bekleyenler sayılıp oy kullanır; YSK süreyi koruyarak saatleri değiştirebilir (m. 89).",
+     "hot": false
+    },
+    {
+     "f": "Sandık çevresinde kolluk",
+     "b": "Ancak sandık kurulu çağrısı veya seçmen ihbarıyla gelir; başkanın talebine uyar; sebep kalkınca ayrılır (m. 82).",
+     "hot": true
+    },
+    {
+     "f": "Üniforma ve silah",
+     "b": "Görevli kolluk hariç; özel güvenlik ve belediye zabıtası dahil üniformalı ve silahlı kişiler sandık binasına giremez (m. 82).",
+     "hot": true
+    },
+    {
+     "f": "Rozet ve propaganda",
+     "b": "Sandık binasında parti rozeti, amblemi taşınamaz, propaganda yapılamaz; uymayanlar kollukça uzaklaştırılır (m. 82).",
+     "hot": false
+    },
+    {
+     "f": "Kolluğun oyu",
+     "b": "Seçim güvenliğiyle görevli kolluk, ilçe seçim kurulu başkanının verdiği belgeyle görev yaptığı sandık bölgesinde oy kullanır (m. 94).",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "298 sayılı Kanuna göre seçme hakkına sahip olmak için kaç yaşını doldurmak gerekir?",
+     "o": [
+      "16",
+      "17",
+      "18",
+      "20",
+      "21"
+     ],
+     "a": 2,
+     "e": "m. 6: 18 yaşını dolduran her Türk vatandaşı seçme ve halk oylamasına katılma hakkına sahiptir.",
+     "l": 1,
+     "k": "298 s. K. m. 6"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi 298 sayılı Kanuna göre oy kullanamaz?",
+     "o": [
+      "İzinli olsa bile silah altındaki er",
+      "Görevli polis memuru",
+      "Uzman çavuş",
+      "Jandarma subayı",
+      "Tutuklu bulunan kişi"
+     ],
+     "a": 0,
+     "e": "m. 7: Silah altında bulunan erler, onbaşılar ve kıta çavuşları (izinli olsalar bile), askerî öğrenciler ve ceza infaz kurumlarında hükümlü olarak bulunanlar oy kullanamaz. Tutuklular hükümlü olmadığından oy kullanabilir.",
+     "l": 2,
+     "k": "298 s. K. m. 7"
+    },
+    {
+     "q": "298 sayılı Kanuna göre aşağıdakilerden hangisi seçim kurullarına seçilemez?",
+     "o": [
+      "Öğretmen",
+      "Zabıta amir ve memurları",
+      "Emekli memur",
+      "Avukat",
+      "Esnaf"
+     ],
+     "a": 1,
+     "e": "m. 26: İdare amirleri, zabıta amir ve memurları, askerî şahıslar, TBMM üyeleri ve adaylar seçim kurullarına seçilemez.",
+     "l": 1,
+     "k": "298 s. K. m. 26"
+    },
+    {
+     "q": "Askıya çıkarılan muhtarlık bölgesi seçmen listelerinin korunmasından kimler sorumludur?",
+     "o": [
+      "Siyasi parti temsilcileri",
+      "Yalnız muhtar",
+      "İdare amirleri ile zabıta amir ve memurları",
+      "İlçe seçim kurulu üyeleri",
+      "Belediye başkanı"
+     ],
+     "a": 2,
+     "e": "m. 44: Asılı kaldıkları sürece muhtarlık bölgesi askı listelerinin korunmasından idare amirleriyle zabıta amir ve memurları sorumludur.",
+     "l": 2,
+     "k": "298 s. K. m. 44"
+    },
+    {
+     "q": "298 sayılı Kanuna göre seçim propagandası ne zaman başlar?",
+     "o": [
+      "Seçim takviminin ilk günü",
+      "Adayların kesinleşmesiyle",
+      "Oy verme gününden önceki 30. gün",
+      "Oy verme gününden önceki 10. günün sabahı",
+      "Oy verme gününden önceki 7. gün"
+     ],
+     "a": 3,
+     "e": "m. 49: Propaganda oy verme gününden önceki onuncu günün sabahında başlar ve oy verme gününden önceki günün saat 18.00'inde sona erer.",
+     "l": 2,
+     "k": "298 s. K. m. 49"
+    },
+    {
+     "q": "Seçim propagandası oy verme gününden önceki gün saat kaçta sona erer?",
+     "o": [
+      "12",
+      "17",
+      "18",
+      "20",
+      "24"
+     ],
+     "a": 2,
+     "e": "m. 49: Propaganda oy verme gününden önceki günün saat 18.00'inde sona erer.",
+     "l": 2,
+     "k": "298 s. K. m. 49"
+    },
+    {
+     "q": "Bir siyasi parti adına kapalı yer toplantısı yapmak isteyen üç kişilik heyet, şehirde kime haber vermelidir?",
+     "o": [
+      "İlçe seçim kurulu başkanına",
+      "Belediye başkanına",
+      "Valiye",
+      "Cumhuriyet savcısına",
+      "En yakın zabıta amir veya memuruna"
+     ],
+     "a": 4,
+     "e": "m. 51: Kapalı yer toplantısı yapmak isteyenler üç kişilik bir heyet kurar ve en yakın zabıta amir veya memuruna haber verir; köylerde muhtara veya vekiline haber vermek yeterlidir.",
+     "l": 2,
+     "k": "298 s. K. m. 51"
+    },
+    {
+     "q": "Seçim döneminde bir kapalı yer toplantısına polis hangi durumda müdahale edebilir?",
+     "o": [
+      "Toplantıyı idare eden heyetin isteği veya yetkili seçim kurulunun kararıyla",
+      "Her zaman",
+      "Yalnız valinin emriyle",
+      "Toplantı bir saati aşarsa",
+      "Hiçbir durumda"
+     ],
+     "a": 0,
+     "e": "m. 51: Kapalı yer toplantılarına heyetin isteği veya yetkili seçim kurullarının kararı dışında zabıta amir ve memurları hiçbir suretle müdahale edemez. Suç işlenmesi hâlinde genel hükümler saklıdır.",
+     "l": 3,
+     "k": "298 s. K. m. 51"
+    },
+    {
+     "q": "298 sayılı Kanuna göre aşağıdaki yerlerden hangisinde kapalı yer toplantısı yapılabilir?",
+     "o": [
+      "Cami",
+      "Bir siyasi partinin kiraladığı düğün salonu",
+      "Kışla",
+      "Okul",
+      "Kaymakamlık binası"
+     ],
+     "a": 1,
+     "e": "m. 51: Mabetlerde, okullarda, kışla, karargâh, ordugâh gibi askerî bina ve tesislerde ve kamu hizmeti görülen diğer yerlerde kapalı yer toplantısı yapılamaz.",
+     "l": 2,
+     "k": "298 s. K. m. 51"
+    },
+    {
+     "q": "Oy verme günü bir kafede ispirtolu içki satan işletmeciye 298 sayılı Kanuna göre hangi ceza öngörülmüştür?",
+     "o": [
+      "İdari para cezası",
+      "Bir yıldan üç yıla kadar hapis",
+      "Üç aydan altı aya kadar hapis",
+      "Yalnız uyarı",
+      "İşyeri kapatma"
+     ],
+     "a": 2,
+     "e": "m. 79 ve 170: Oy verme günü oy verme müddetince umuma açık yerlerde ispirtolu içki verenler, satanlar veya içenler üç aydan altı aya kadar hapis cezasıyla cezalandırılır.",
+     "l": 2,
+     "k": "298 s. K. m. 170"
+    },
+    {
+     "q": "Oy verme günü köy, kasaba ve şehirlerde kimler silah taşıyabilir?",
+     "o": [
+      "Ruhsatlı herkes",
+      "Belediye başkanları",
+      "Siyasi parti başkanları",
+      "Emniyet ve asayişi korumakla görevli olanlar",
+      "Sandık kurulu üyeleri"
+     ],
+     "a": 3,
+     "e": "m. 79: Oy verme günü emniyet ve asayişi korumakla görevli olanlardan başka hiçbir kimse köy, kasaba ve şehirlerde silah taşıyamaz.",
+     "l": 1,
+     "k": "298 s. K. m. 79"
+    },
+    {
+     "q": "Oy verme günü silah taşıma yasağına aykırı davranan kişiye, fiil daha ağır bir suç oluşturmuyorsa ne ceza verilir?",
+     "o": [
+      "Üç ay hapis",
+      "Bir yıl hapis",
+      "İdari para cezası",
+      "Silahın müsaderesi ile yetinilir",
+      "En az yirmi beş gün adli para cezası"
+     ],
+     "a": 4,
+     "e": "m. 171: Silah taşıma yasağına aykırı hareket edenlere, fiil daha ağır bir suç oluşturmuyorsa, 25 günden az olmamak üzere adli para cezası verilir; daha ağır suç oluşursa ceza üçte bir artırılır.",
+     "l": 3,
+     "k": "298 s. K. m. 171"
+    },
+    {
+     "q": "Seçim günü radyo ve televizyonlarda seçim sonuçlarına ilişkin tahmin ve yorum yapılması hangi saate kadar yasaktır?",
+     "o": [
+      "15.00",
+      "17.00",
+      "18.00",
+      "20.00",
+      "21.00"
+     ],
+     "a": 2,
+     "e": "m. 80: Seçim günü saat 18'e kadar yayın organlarınca seçim ve sonuçlarıyla ilgili haber, tahmin ve yorum yapılması yasaktır; 18–21 arasında yalnız YSK'nın haber ve tebliğleri yayımlanabilir, 21'den sonra yayınlar serbesttir.",
+     "l": 2,
+     "k": "298 s. K. m. 80"
+    },
+    {
+     "q": "298 sayılı Kanuna göre oy verme süresi kural olarak hangi saatler arasıdır?",
+     "o": [
+      "08.00–17.00",
+      "07.00–17.00",
+      "07.00–16.00",
+      "08.00–18.00",
+      "09.00–18.00"
+     ],
+     "a": 0,
+     "e": "m. 89: Oy verme günü saat 8'den 17'ye kadar geçecek zaman oy verme süresidir; 17'de sandık başında bekleyenler sayılarak oy kullanır.",
+     "l": 1,
+     "k": "298 s. K. m. 89"
+    },
+    {
+     "q": "Sandık çevresinde düzenin sağlanması görevi kime aittir?",
+     "o": [
+      "Kolluk amirine",
+      "Sandık kurulu başkanına",
+      "Mülki idare amirine",
+      "Siyasi parti müşahitlerine",
+      "Bina sorumlusuna"
+     ],
+     "a": 1,
+     "e": "m. 82: Sandık çevresinde düzenin sağlanması sandık kurulu başkanına aittir.",
+     "l": 1,
+     "k": "298 s. K. m. 82"
+    },
+    {
+     "q": "Sandık çevresinde başkanın uyarısına rağmen düzeni bozmaya devam eden kişi hakkında ne yapılır?",
+     "o": [
+      "Sandık kurulunca para cezası verilir",
+      "Oy kullanma hakkı elinden alınır",
+      "Kolluk gücü çağrılarak sandık çevresinden uzaklaştırılır",
+      "Seçim iptal edilir",
+      "Doğrudan tutuklanır"
+     ],
+     "a": 2,
+     "e": "m. 82: Uyarının gereğini yerine getirmeyen kimse, kolluk gücü çağrılarak sandık çevresinden uzaklaştırılır.",
+     "l": 2,
+     "k": "298 s. K. m. 82"
+    },
+    {
+     "q": "Sandık çevresinde cebir veya tehditle düzeni bozan kişiyi gören seçmen, ihbarını nasıl yapmalıdır?",
+     "o": [
+      "Telefonla YSK'ya",
+      "Yazılı olarak ilçe seçim kuruluna",
+      "Sosyal medyadan",
+      "O yer kolluk güçlerine şahsen",
+      "Muhtara"
+     ],
+     "a": 3,
+     "e": "m. 82: Cebir, şiddet veya tehditle sandık başı düzenini bozmaya kalkışanlar, kurul çağrısı ya da seçmen ihbarı üzerine gelen kolluk güçlerince derhâl uzaklaştırılır; seçmenlerce ihbar o yer kolluk güçlerine şahsen yapılır.",
+     "l": 3,
+     "k": "298 s. K. m. 82"
+    },
+    {
+     "q": "Sandık kurulu başkanının çağrısıyla sandık çevresine gelen kolluk görevlileriyle ilgili hangisi doğrudur?",
+     "o": [
+      "Sandık kurulunu denetler",
+      "Seçmenlerin kimliğini tek tek denetler",
+      "Oy sayımı bitene kadar sandık başında kalmak zorundadır",
+      "Oy pusulalarını kontrol eder",
+      "Başkanın talebine veya kurul kararına uymak zorundadır ve sebep ortadan kalkınca ayrılır"
+     ],
+     "a": 4,
+     "e": "m. 82: Çağrılan kolluk güçleri başkanın talebine veya kurulun kararına uymak zorunda olup çağrı veya ihbar sebebi ortadan kalkınca sandık çevresinden ayrılır.",
+     "l": 2,
+     "k": "298 s. K. m. 82"
+    },
+    {
+     "q": "298 sayılı Kanuna göre aşağıdakilerden hangisi üniformalı ve silahlı olarak sandığın konulduğu binaya girebilir?",
+     "o": [
+      "Seçimin güvenliğini sağlamakla görevli kolluk",
+      "Belediye zabıtası",
+      "Özel güvenlik görevlisi",
+      "Bekçi olmayan köy korucusu",
+      "Okulun güvenlik görevlisi"
+     ],
+     "a": 0,
+     "e": "m. 82: Seçimin güvenliğini sağlamakla görevli kolluk güçleri hariç, özel güvenlik görevlileri ve belediye zabıtaları dahil resmî üniforma ve silah taşıyan kişiler sandığın konulduğu binaya giremez.",
+     "l": 2,
+     "k": "298 s. K. m. 82"
+    },
+    {
+     "q": "Sandığın bulunduğu okul bahçesinde göğsünde bir siyasi partinin rozetini taşıyan kişi hakkında ne yapılır?",
+     "o": [
+      "Rozeti taşıması serbesttir",
+      "Kolluk güçleri tarafından uzaklaştırılır",
+      "Oy kullanması engellenir ve gözaltına alınır",
+      "YSK'ya şikâyet edilir",
+      "Para cezası verilir"
+     ],
+     "a": 1,
+     "e": "m. 82: Sandığın konulduğu bina ve müştemilatında hiç kimse başkalarının görebileceği şekilde parti veya adaya ait rozet, amblem taşıyamaz, propaganda yapamaz; uymayanlar kolluk güçleri tarafından uzaklaştırılır.",
+     "l": 2,
+     "k": "298 s. K. m. 82"
+    },
+    {
+     "q": "Sandık çevresinde bir suç işlendiğinde sandık kurulu ne yapar?",
+     "o": [
+      "Suçluyu yargılar",
+      "Seçimi durdurur",
+      "Durumu tutanağa geçirir ve işlem yapılmak üzere kolluğu çağırır",
+      "Yalnız ilçe seçim kuruluna yazı yazar",
+      "Suçluyu oy kullanmaktan men eder ve serbest bırakır"
+     ],
+     "a": 2,
+     "e": "m. 82: Sandık çevresinde bir suç işlenmesi hâlinde sandık kurulu durumu tutanağa geçirir ve ilgili hakkında işlem yapılmak üzere kolluk güçlerini çağırır.",
+     "l": 2,
+     "k": "298 s. K. m. 82"
+    },
+    {
+     "q": "Sandık çevresi dışında kolluğun alacağı tedbirlerle ilgili hangisi doğrudur?",
+     "o": [
+      "Seçmenlerin binaya girişini kontrol için kimlik araması yapılabilir",
+      "Seçmenler gruplar hâlinde bekletilebilir",
+      "Bina girişinde parti listesi dağıtılabilir",
+      "Tedbirler seçmenin sandık binasına serbestçe girmesini engelleyici veya güçleştirici olamaz",
+      "Kolluk seçmenlere kime oy vereceğini sorabilir"
+     ],
+     "a": 3,
+     "e": "m. 85: Sandık çevresi dışında zabıtaca alınacak tedbirler seçmenin sandığın konulduğu bina ve müştemilatına serbestçe girmesini engelleyici veya güçleştirici mahiyette olamaz.",
+     "l": 2,
+     "k": "298 s. K. m. 85"
+    },
+    {
+     "q": "Seçim günü kayıtlı olduğu yerden başka bir ilçede seçim güvenliği görevi yapan polis memuru nasıl oy kullanır?",
+     "o": [
+      "Oy kullanamaz",
+      "Gümrük kapısında",
+      "Yalnız kayıtlı olduğu sandıkta",
+      "Posta yoluyla",
+      "İlçe seçim kurulu başkanının verdiği belgeyle görev yaptığı sandık bölgesinde"
+     ],
+     "a": 4,
+     "e": "m. 94: İlçe seçim kurulu başkanı, seçimin güvenliğini sağlamakla görevli kolluk güçlerine seçmen olduğunu gösteren belge verir; bu görevliler belgeyle görevli oldukları sandık bölgesinde oy kullanır.",
+     "l": 2,
+     "k": "298 s. K. m. 94"
+    },
+    {
+     "q": "Oy verme günü umumi eğlence yerleri için hangisi doğrudur?",
+     "o": [
+      "Oy verme süresince kapalı kalır",
+      "Açık kalır",
+      "Yalnız akşam açılır",
+      "Valinin iznine bağlıdır",
+      "Yalnız içki servisi yapılmaz"
+     ],
+     "a": 0,
+     "e": "m. 79: Oy verme günü bütün umumi eğlence yerleri oy verme süresince kapalı kalır; eğlence yeri niteliğindeki lokantalarda yalnız yemek verilir.",
+     "l": 1,
+     "k": "298 s. K. m. 79"
+    },
+    {
+     "q": "Seçim döneminde açık yerlerde toplu sözlü propaganda hangi zaman diliminde yapılamaz?",
+     "o": [
+      "Saat 08.00'den önce",
+      "Güneşin batmasını müteakip ikinci saatin sonundan güneşin doğmasına kadar",
+      "Öğle saatlerinde",
+      "Cuma namazı süresince",
+      "Saat 22.00'den sonra"
+     ],
+     "a": 1,
+     "e": "m. 50: Açık yerlerde güneşin batmasını müteakip ikinci saatin sonundan güneşin doğmasına kadar toplu olarak sözlü propaganda yapılamaz.",
+     "l": 3,
+     "k": "298 s. K. m. 50"
+    }
+   ]
   }
  ]
 }
