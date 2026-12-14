@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'swipe_back.dart';
+
 /// Netice Sınav renkleri: "Zümrüt Gece" ailesi (Netice ile aynı aile).
 /// Gündüz vurgu pembe, gece vurgu turkuaz. Dolu yeşil düğmelerde yazı her
 /// zaman beyazdır (Netice kuralı: yeşil zemin üzerinde lacivert yazı yok).
@@ -164,6 +166,14 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
       ),
     ),
     dividerTheme: DividerThemeData(color: c.line, space: 1),
+    // Telefonda (Android ve iPhone) sayfanın her yerinden soldan sağa
+    // kaydırınca önceki sayfaya dönülür (Netice'deki ile aynı).
+    pageTransitionsTheme: const PageTransitionsTheme(builders: {
+      TargetPlatform.android: SwipeBackPageTransitionsBuilder(),
+      TargetPlatform.iOS: SwipeBackPageTransitionsBuilder(),
+      TargetPlatform.windows: FadeForwardsPageTransitionsBuilder(),
+      TargetPlatform.linux: FadeForwardsPageTransitionsBuilder(),
+    }),
     snackBarTheme: SnackBarThemeData(
       behavior: SnackBarBehavior.floating,
       backgroundColor: c.dark ? c.card : c.ink,

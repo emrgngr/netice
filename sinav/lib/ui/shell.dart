@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../ads/ad_admin_screen.dart';
 import 'app_menu.dart';
+import 'back_nav.dart';
 import 'badge_toast.dart';
 import 'home_screen.dart';
 import 'notebook_screen.dart';
@@ -35,7 +36,26 @@ class Shell extends StatefulWidget {
 class _ShellState extends State<Shell> {
   late int tab = widget.initialTab;
 
-  void go(int t) => setState(() => tab = t);
+  /// Gezilen sekmeler: geri tuşu önce bir önceki sekmeye döner (Netice'deki gibi).
+  final _history = TabBackHistory();
+
+  void go(int t) {
+    if (t == tab) return;
+    setState(() {
+      _history.moved(tab, t);
+      tab = t;
+    });
+  }
+
+  /// Geri: önceki sekme; geçmiş yoksa ana sayfa; ana sayfadaysa uygulama kapanır.
+  Widget _backScope(Widget child) => PopScope(
+        canPop: _history.isEmpty && tab == 0,
+        onPopInvokedWithResult: (didPop, _) {
+          if (didPop) return;
+          setState(() => tab = _history.back() ?? 0);
+        },
+        child: child,
+      );
 
   @override
   void initState() {
@@ -71,7 +91,7 @@ class _ShellState extends State<Shell> {
     final wrong = p.wrongBook.length;
 
     if (wide) {
-      return Scaffold(
+      return _backScope(Scaffold(
         body: Row(children: [
           Container(
             width: 248,
@@ -114,10 +134,10 @@ class _ShellState extends State<Shell> {
           ),
           Expanded(child: body),
         ]),
-      );
+      ));
     }
 
-    return Scaffold(
+    return _backScope(Scaffold(
       body: body,
       bottomNavigationBar: Container(
         decoration: BoxDecoration(color: c.bg2, border: Border(top: BorderSide(color: c.line))),
@@ -163,7 +183,7 @@ class _ShellState extends State<Shell> {
           ),
         ),
       ),
-    );
+    ));
   }
 }
 
