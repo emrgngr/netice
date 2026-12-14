@@ -1200,6 +1200,34 @@ class AppStore extends ChangeNotifier {
     _changed();
   }
 
+  /// Ortak sınavın (aynı soru ve şık sayısındaki) diğer şubelerine bu
+  /// sınavın cevap anahtarını, puanlamasını ve kitapçıklarını yazar: bir
+  /// şubede düzeltilen anahtar (ör. B kitapçığının anahtarı) öbür şubelerde
+  /// eski haliyle kalıp kâğıtları yanlış puanlamasın. Dönen: güncellenen
+  /// şube sayısı.
+  int syncCommonKey(Exam exam) {
+    if (exam.commonId == null) return 0;
+    var n = 0;
+    for (var i = 0; i < exams.length; i++) {
+      final e = exams[i];
+      if (e.id == exam.id || e.commonId != exam.commonId) continue;
+      if (e.questionCount != exam.questionCount || e.choiceCount != exam.choiceCount) continue;
+      final updated = e.copyWith(
+        questions: exam.questions,
+        rule: exam.rule,
+        bookletOrders: exam.bookletOrders,
+        bookletKeys: exam.bookletKeys,
+        bookletChoiceOrders: exam.bookletChoiceOrders,
+        openQuestions: exam.openQuestions,
+      );
+      if (jsonEncode(updated.toJson()) == jsonEncode(e.toJson())) continue;
+      exams[i] = updated;
+      n++;
+    }
+    if (n > 0) _changed();
+    return n;
+  }
+
   /// Formda kodlanacak bilgileri sınava ve (ortak sınavsa) diğer şubelerin
   /// sınavlarına kaydeder: aynı form her şubede aynı düzende basılır.
   void setIdFields(Exam exam, IdFields ids) {
@@ -1393,12 +1421,18 @@ class AppStore extends ChangeNotifier {
       auto = how;
     }
     final codeBooklet = code?.resolve(FormCode.examCodeOf(target.id))?.booklet;
-    var booklet = target.hasBooklets ? (r.booklet ?? codeBooklet ?? 0) : 0;
-    if (booklet >= target.bookletCount) booklet = 0;
-    // Kitapçık türü boş ya da çift işaretli: sessizce A sayılmaz. Cevaplara
-    // en çok uyan kitapçık seçilir ve kâğıt kontrole düşer.
+    final readBooklet = r.booklet ?? codeBooklet;
+    var booklet = target.hasBooklets ? (readBooklet ?? 0) : 0;
     String? bookletIssue;
-    if (target.hasBooklets && r.booklet == null && codeBooklet == null) {
+    if (readBooklet != null && readBooklet >= target.bookletCount) {
+      // Kâğıtta (dairede ya da makine kodunda) sınavda tanımlı olmayan bir
+      // kitapçık var (ör. B formu basıldıktan sonra kitapçıklar kapatılmış):
+      // sessizce A anahtarıyla puanlanmaz, kâğıt kontrole düşer.
+      bookletIssue = 'unknown:$readBooklet';
+      booklet = bestBooklet(target, r.answers);
+    } else if (target.hasBooklets && r.booklet == null && codeBooklet == null) {
+      // Kitapçık türü boş ya da çift işaretli: sessizce A sayılmaz. Cevaplara
+      // en çok uyan kitapçık seçilir ve kâğıt kontrole düşer.
       bookletIssue = r.bookletIssue ?? 'none';
       booklet = bestBooklet(target, r.answers);
     }

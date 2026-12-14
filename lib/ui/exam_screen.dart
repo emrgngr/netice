@@ -710,7 +710,28 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
       ),
       child: LayoutBuilder(builder: (context, box) {
     final board = box.maxWidth >= 760;
+    final likeA = exam.bookletsLikeA;
+    final likeASheets = likeA.isEmpty ? 0 : results.where((r) => likeA.contains(r.sheet.booklet)).length;
     return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 20, 20, 100), children: [
+      if (likeASheets > 0)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 14),
+          child: Card(
+            color: NColors.amber.withValues(alpha: 0.10),
+            child: ListTile(
+              leading: const Icon(Icons.menu_book_rounded, color: NColors.amber),
+              title: Text(
+                tr('{0} kitapçığının cevap anahtarı A ile aynı', [likeA.map(Exam.bookletLetter).join(', ')]),
+                style: const TextStyle(fontWeight: FontWeight.w700),
+              ),
+              subtitle: Text(tr('{0} kâğıt bu kitapçıkta ve A anahtarıyla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.', [likeASheets])),
+              trailing: TextButton(
+                onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExamSettingsScreen(examId: exam.id))),
+                child: Text(tr('Anahtarı gir')),
+              ),
+            ),
+          ),
+        ),
       if (absent.isNotEmpty || unread.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 14),

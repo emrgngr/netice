@@ -1,0 +1,100 @@
+import 'package:flutter_test/flutter_test.dart';
+import 'package:netice/core/models.dart';
+import 'package:netice/core/scoring.dart';
+import 'package:netice/core/store.dart';
+import 'package:netice/omr/form_code.dart';
+import 'package:netice/omr/omr_reader.dart';
+import 'package:netice/ui/exam_settings_screen.dart' show formatKey, keyLength, parseKey;
+
+/// B kitapçığı işaretli kâğıdın A anahtarıyla puanlanması (2026-12-14):
+/// B'nin ayrı anahtarı yoksa ya da A ile aynıysa öğretmen uyarılır, anahtar
+/// sınav ayarlarından girilebilir ve ortak sınavın tüm şubelerine yazılır.
+void main() {
+  Answer a(String l) => Answer.choice(l.codeUnitAt(0) - 65);
+  const aKey = 'ABCDEABCDEABCDEABCDE', bKey = 'EDCBAEDCBAEDCBAEDCBA';
+  Exam base({String id = 'e1', String cls = 'G', String? common}) =>
+      Exam.fromKeyString(id: id, name: 'Anayasal Düzen', className: cls, key: aKey).copyWith(commonId: common);
+  List<Set<int>> setsOf(String k) => [
+    for (final c in k.split('')) {c.codeUnitAt(0) - 65},
+  ];
+  Exam withB(Exam e, String? key) => e.copyWith(
+    bookletOrders: [
+      [for (var i = 0; i < 20; i++) i],
+    ],
+    bookletKeys: key == null ? const [] : [setsOf(key)],
+  );
+
+  test('B anahtarı yoksa ya da A ile aynıysa "A ile aynı" sayılır', () {
+    expect(withB(base(), null).bookletsLikeA, [1]);
+    expect(withB(base(), aKey).bookletsLikeA, [1]);
+    expect(withB(base(), bKey).bookletsLikeA, isEmpty);
+    // Soru sırası karışık kitapçık A gibi puanlanmaz.
+    final shuffled = base().copyWith(
+      bookletOrders: [
+        [for (var i = 0; i < 20; i++) (i * 7) % 20],
+      ],
+    );
+    expect(shuffled.bookletsLikeA, isEmpty);
+    expect(base().bookletsLikeA, isEmpty);
+  });
+
+  test('kendi anahtarı olan B kâğıdı B anahtarıyla puanlanır', () {
+    final e = withB(base(), bKey);
+    final sheet = Sheet(examId: e.id, booklet: 1, answers: [for (final c in bKey.split('')) a(c)]);
+    expect(Scorer.score(e, sheet).correct, 20);
+  });
+
+  OmrResult result({int? booklet, FormCode? code}) => OmrResult(
+    questions: [for (final c in bKey.split('')) OmrQuestion(a(c), const [])],
+    studentNumber: '1',
+    markers: const [],
+    booklet: booklet,
+    code: code,
+  );
+
+  test('sınavda olmayan kitapçık işaretliyse kâğıt sessizce A sayılmaz', () {
+    final e = base();
+    final store = AppStore()
+      ..exams.add(e)
+      ..students.add(const Student(id: 's1', firstName: 'İsmail', lastName: 'Elmas', number: '1', className: 'G'));
+    final sheet = store.addScan(e, result(code: FormCode(examCode: FormCode.examCodeOf(e.id), booklet: 1)));
+    expect(sheet.bookletIssue, 'unknown:1');
+    expect(sheet.needsReview, isTrue);
+  });
+
+  test('ortak sınavın bir şubesinde girilen B anahtarı diğer şubelere de yazılır', () {
+    final g = withB(base(id: 'g', cls: 'G', common: 'ortak'), null);
+    final h = withB(base(id: 'h', cls: 'H', common: 'ortak'), null);
+    final other = withB(base(id: 'x', cls: 'G'), null);
+    final store = AppStore()..exams.addAll([g, h, other]);
+    final fixed = withB(g, bKey);
+    store.upsertExam(fixed);
+    expect(store.syncCommonKey(fixed), 1);
+    expect(store.examById('h')!.hasOwnKey(1), isTrue);
+    expect(store.examById('h')!.bookletsLikeA, isEmpty);
+    expect(store.examById('x')!.hasOwnKey(1), isFalse, reason: 'ortak olmayan sınava dokunulmaz');
+    expect(store.syncCommonKey(fixed), 0, reason: 'değişiklik yoksa sayılmaz');
+  });
+
+  test('anahtar kutusu: yazım biçimleri', () {
+    expect(parseKey('abcde edcba', 10, 5), setsOf('ABCDEEDCBA'));
+    expect(parseKey('1-A 2-B 3-(AC) 4.D', 4, 5), [
+      {0},
+      {1},
+      {0, 2},
+      {3},
+    ]);
+    expect(parseKey('ABCDF', 5, 5), isNull, reason: 'F 5 şıkta yok');
+    expect(parseKey('ABCD', 5, 5), isNull);
+    expect(keyLength('ABCD'), 4);
+    final k = setsOf(bKey);
+    expect(parseKey(formatKey(k), 20, 5), k);
+    expect(
+      formatKey([
+        {0, 1},
+        {2},
+      ]),
+      '(AB)C',
+    );
+  });
+}

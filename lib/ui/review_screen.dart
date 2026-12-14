@@ -365,6 +365,8 @@ String? bookletIssueText(Sheet s) => switch (s.bookletIssue) {
           [Exam.bookletLetter(s.booklet)]),
       'unclear' => tr('Kitapçık türü işareti silik ya da yarım silinmiş. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.',
           [Exam.bookletLetter(s.booklet)]),
+      final String i when i.startsWith('unknown:') => tr('Kâğıtta {0} kitapçığı işaretli ama bu sınavda {0} kitapçığı tanımlı değil. Sınav ayarlarında kitapçık sayısını ve {0} kitapçığının cevap anahtarını girin. Şimdilik cevaplara en çok uyan {1} kitapçığı sayıldı.',
+          [Exam.bookletLetter(int.tryParse(i.substring(8)) ?? 1), Exam.bookletLetter(s.booklet)]),
       'none' => tr('Kitapçık türü okunamadı. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.', [Exam.bookletLetter(s.booklet)]),
       _ => tr('Kitapçık türü işaretlenmemiş. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.', [Exam.bookletLetter(s.booklet)]),
     };
