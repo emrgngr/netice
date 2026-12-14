@@ -1450,7 +1450,12 @@ class AppStore extends ChangeNotifier {
       final old = sheets.where((s) => s.examId == target.id && s.studentId == st!.id).firstOrNull;
       if (old != null) {
         final diff = differingAnswers(old.answers, answers);
-        if (diff == 0) {
+        // Kitapçık türü bu okumada kâğıttan (daire ya da makine kodu) kesin
+        // okunduysa ve eski kayıttakinden farklıysa eski kayıt korunmaz:
+        // kitapçıklar aynı soru sırasıyla basıldığında (her kitapçığın kendi
+        // anahtarı) cevaplar birebir aynı görünür ama puan farklıdır.
+        final bookletFixed = bookletIssue == null && target.hasBooklets && old.booklet != booklet;
+        if (diff == 0 && !bookletFixed) {
           // Aynı kâğıt yeniden okutuldu: öncekini (ve verilen kararları) koru.
           lastScanStatus = ScanStatus.duplicate;
           return old;
