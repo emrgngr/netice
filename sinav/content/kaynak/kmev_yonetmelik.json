@@ -27385,13 +27385,13 @@
     {
      "q": "Polis memuru veya komiser yardımcısı rütbelerine aday memur olarak atanacaklara uygulanan sınav hangi yöntemle yapılır?",
      "o": [
-      "Yazılı test",
       "Sözlü sınav (soru kartı çekilerek)",
+      "Yazılı test",
       "Uygulamalı atış sınavı",
       "Bilgisayarlı sınav",
       "Ödev değerlendirmesi"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Yönetmelik m. 7/2-b ve 8/1: Sınav komisyonu sözlü sınav yapar; adaylara soru kartı çektirilerek cevaplamaları istenir.",
      "l": 1,
      "k": "Polis Aday Memur Sınav Yön. m. 8"
@@ -27471,11 +27471,11 @@
      "o": [
       "Komiser",
       "Başkomiser",
-      "Emniyet amiri",
       "Emniyet müdürü",
+      "Emniyet amiri",
       "Birinci sınıf emniyet müdürü"
      ],
-     "a": 3,
+     "a": 2,
      "e": "Yönetmelik m. 7/2-b: Sınav komisyonu emniyet müdürü rütbesinde bir başkan ile üç rütbeli personel ve bir öğretim elemanından oluşur.",
      "l": 1,
      "k": "Polis Aday Memur Sınav Yön. m. 7"
@@ -27513,11 +27513,11 @@
      "o": [
       "Soruları kartlara bastırmak",
       "Sözlü sınavı yapmak",
-      "Başkan adına sınav takvimi boyunca işleri takip, koordine ve denetlemek",
       "Adayların sağlık raporunu onaylamak",
+      "Başkan adına sınav takvimi boyunca işleri takip, koordine ve denetlemek",
       "Atama kararnamesini imzalamak"
      ],
-     "a": 2,
+     "a": 3,
      "e": "Yönetmelik m. 7/2-c: Merkezî sınav komisyonu Başkan adına sınav takvimi süresince yürütülecek iş ve işlemleri takip, koordine ve denetlemekle yetkilidir.",
      "l": 2,
      "k": "Polis Aday Memur Sınav Yön. m. 7"
@@ -27541,11 +27541,11 @@
      "o": [
       "En yüksek üye puanı esas alınır",
       "En düşük üye puanı esas alınır",
-      "Üyelerin verdiği puanların aritmetik ortalaması alınır",
+      "Yazılı sınav puanıyla toplanır",
       "Başkanın puanı esas alınır",
-      "Yazılı sınav puanıyla toplanır"
+      "Üyelerin verdiği puanların aritmetik ortalaması alınır"
      ],
-     "a": 2,
+     "a": 4,
      "e": "Yönetmelik m. 8/3: Komisyon üyelerinin ayrı ayrı verdiği puanların aritmetik ortalaması adayın sınav puanıdır.",
      "l": 1,
      "k": "Polis Aday Memur Sınav Yön. m. 8"
@@ -27553,13 +27553,13 @@
     {
      "q": "Sınav komisyonu kararlarına karşı hangi yol açıktır?",
      "o": [
-      "15 gün içinde Başkanlığa itiraz",
+      "Kararlara itiraz edilemez",
       "7 gün içinde komisyona itiraz",
       "Valiliğe itiraz",
-      "Kararlara itiraz edilemez",
+      "15 gün içinde Başkanlığa itiraz",
       "Bakanlığa itiraz"
      ],
-     "a": 3,
+     "a": 0,
      "e": "Yönetmelik m. 8/8: Sınav komisyonu kararlarına itiraz edilemez.",
      "l": 1,
      "k": "Polis Aday Memur Sınav Yön. m. 8"
@@ -27568,12 +27568,12 @@
      "q": "Aşağıdakilerden hangisi mazeret sınavı hakkı veren durumlardan biri değildir?",
      "o": [
       "Doğal afet",
-      "Salgın",
+      "Adayın kardeşinin düğünü",
       "Eşin ölümü",
       "Adayın kendi sağlık gerekçesi",
-      "Adayın kardeşinin düğünü"
+      "Salgın"
      ],
-     "a": 4,
+     "a": 1,
      "e": "Yönetmelik m. 9/1: Kabul edilen mazeretler doğal afet veya salgın, eşin ya da birinci derece kan hısımlarının ölümü ve adayın kendi tedavi ve sağlık gerekçesidir; düğün sayılmaz.",
      "l": 1,
      "k": "Polis Aday Memur Sınav Yön. m. 9"
@@ -27582,12 +27582,12 @@
      "q": "Kabul edilen bir mazeret nedeniyle sınava giremeyen aday nerede sınava alınır?",
      "o": [
       "Kendi eğitim kurumunda bir yıl sonra",
-      "Başkanlıkça belirlenecek tarihte Başkanlıkta oluşturulacak komisyonca",
       "İl emniyet müdürlüğünde",
+      "Başkanlıkça belirlenecek tarihte Başkanlıkta oluşturulacak komisyonca",
       "Hiç sınava alınmaz",
       "ÖSYM merkezinde"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Yönetmelik m. 9/1: Bu aday Başkanlıkça belirlenecek tarihte Başkanlıkta oluşturulacak komisyon tarafından aynı usul ve esaslarla sınava tabi tutulur.",
      "l": 2,
      "k": "Polis Aday Memur Sınav Yön. m. 9"
@@ -27598,10 +27598,10 @@
       "Boşandığı eşinin",
       "Yeğeninin (3. derece kan hısmı)",
       "Kayınbiraderinin (2. derece kayın hısmı)",
-      "Evlatlığının",
-      "Beşinci derece uzak akrabasının"
+      "Beşinci derece uzak akrabasının",
+      "Evlatlığının"
      ],
-     "a": 4,
+     "a": 3,
      "e": "Yönetmelik m. 7/4: Eş (boşanmış olsa da), 3. dereceye kadar kan, 2. dereceye kadar kayın hısımları ve evlatlıklar için yasaklılık vardır; 5. derece akraba bu kapsamda değildir.",
      "l": 3,
      "k": "Polis Aday Memur Sınav Yön. m. 7"
@@ -27611,11 +27611,11 @@
      "o": [
       "Bir",
       "İki",
-      "Üye sayısı kadar",
+      "Yedek üye görevlendirilmez",
       "Üye sayısının yarısı kadar",
-      "Yedek üye görevlendirilmez"
+      "Üye sayısı kadar"
      ],
-     "a": 2,
+     "a": 4,
      "e": "Yönetmelik m. 7/3: Komisyonlarda görev almak üzere üye sayısı kadar yedek üye görevlendirilir.",
      "l": 2,
      "k": "Polis Aday Memur Sınav Yön. m. 7"
@@ -27623,13 +27623,13 @@
     {
      "q": "İç Güvenlik Fakültesi öğrencisi hakkında eğitim kurumundan çıkarma cezasını gerektiren bir davranış nedeniyle disiplin soruşturması sürmektedir. Bu öğrenci için hangisi doğrudur?",
      "o": [
-      "Sınava alınır, sonucu askıya alınır",
       "Sınava alınmaz; soruşturma sonunda çıkarma cezası almazsa sınava alınır",
+      "Sınava alınır, sonucu askıya alınır",
       "Doğrudan atanır",
       "Bir yıl bekletilir",
       "Mazeret sınavına girer"
      ],
-     "a": 1,
+     "a": 0,
      "e": "Yönetmelik m. 10: Disiplin soruşturması devam edenler sınava alınmaz; soruşturma sonunda çıkarma cezası almamaları hâlinde sınava alınırlar.",
      "l": 3,
      "k": "Polis Aday Memur Sınav Yön. m. 10"
@@ -27652,12 +27652,12 @@
      "q": "Başarılı adayların puan değerlendirme karar formları nereye gönderilir?",
      "o": [
       "Valiliğe",
-      "Emniyet Genel Müdürlüğü Personel Başkanlığına",
       "Cumhurbaşkanlığına",
+      "Emniyet Genel Müdürlüğü Personel Başkanlığına",
       "Sayıştaya",
       "Adayın kendisine"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Yönetmelik m. 8/6: Başarılı adayların formları atamaya esas belgelerle birlikte EGM Personel Başkanlığına gönderilir.",
      "l": 2,
      "k": "Polis Aday Memur Sınav Yön. m. 8"
@@ -27666,12 +27666,12 @@
      "q": "Sınavda başarılı olanların ataması hangi düzenlemeye göre yapılır?",
      "o": [
       "Polis Çevik Kuvvet Yönetmeliği",
-      "Emniyet Hizmetleri Sınıfı Mensupları Atama ve Yer Değiştirme Yönetmeliği",
-      "Kolluk Gözetim Komisyonu Yönetmeliği",
       "Bekçi Yönetmeliği",
+      "Kolluk Gözetim Komisyonu Yönetmeliği",
+      "Emniyet Hizmetleri Sınıfı Mensupları Atama ve Yer Değiştirme Yönetmeliği",
       "Askerî Personel Kanunu"
      ],
-     "a": 1,
+     "a": 3,
      "e": "Yönetmelik m. 11: Atamalar Emniyet Hizmetleri Sınıfı Mensupları Atama ve Yer Değiştirme Yönetmeliği hükümlerine göre yapılır.",
      "l": 1,
      "k": "Polis Aday Memur Sınav Yön. m. 11"
@@ -27680,12 +27680,12 @@
      "q": "Yönetmeliğin dayanakları arasında hangisi yer alır?",
      "o": [
       "2559 sayılı PVSK m. 1",
-      "3201 sayılı Emniyet Teşkilat Kanunu ek m. 1",
+      "6713 sayılı Kanun m. 1",
       "5271 sayılı CMK m. 161",
       "2918 sayılı KTK m. 3",
-      "6713 sayılı Kanun m. 1"
+      "3201 sayılı Emniyet Teşkilat Kanunu ek m. 1"
      ],
-     "a": 1,
+     "a": 4,
      "e": "Yönetmelik m. 3: Dayanaklar 3201 sayılı Kanun ek m. 1 ile 4652 sayılı Polis Yüksek Öğretim Kanunu m. 15, 16 ve ek m. 1'dir.",
      "l": 2,
      "k": "Polis Aday Memur Sınav Yön. m. 3"
@@ -27693,13 +27693,13 @@
     {
      "q": "Aşağıdakilerden hangisi sözlü sınavda değerlendirilen yönlerden biri değildir?",
      "o": [
-      "Mesleki bilgi düzeyi",
+      "Atış performansı",
       "İfade yeteneği ve muhakeme gücü",
       "Özgüven ve ikna kabiliyeti",
       "Liyakat ve temsil kabiliyeti",
-      "Atış performansı"
+      "Mesleki bilgi düzeyi"
      ],
-     "a": 4,
+     "a": 0,
      "e": "Yönetmelik m. 8/2: Mesleki bilgi; kavrayıp özetleme, ifade ve muhakeme; özgüven, ikna ve inandırıcılık; liyakat, temsil ve davranışların mesleğe uygunluğu değerlendirilir. Atış performansı sayılmaz.",
      "l": 1,
      "k": "Polis Aday Memur Sınav Yön. m. 8"
@@ -27722,15 +27722,529 @@
      "q": "Polis meslek yüksekokulundan dikey geçişle İç Güvenlik Fakültesine kaydolup hazırlık hariç üç yıl içinde lisansı tamamlayamayan öğrenci için Yönetmelik ne öngörür?",
      "o": [
       "Fakülteden ilişiği kesilir ve hiçbir hak doğmaz",
-      "Sınava tabi tutularak polis memuru olarak atanabilir",
       "Doğrudan komiser yardımcısı olur",
+      "Sınava tabi tutularak polis memuru olarak atanabilir",
       "Askerlik şubesine sevk edilir",
       "Bir yıl ek süre verilir"
      ],
-     "a": 1,
+     "a": 2,
      "e": "Yönetmelik m. 2, 4 ve 5: Bu öğrenciler sınava tabi tutulur ve başarılı olurlarsa EGM kadrolarına polis memuru olarak atanırlar.",
      "l": 3,
      "k": "Polis Aday Memur Sınav Yön. m. 5"
+    }
+   ]
+  },
+  {
+   "id": "km_cik_yonetmelik",
+   "title": "Ceza İnfaz Kurumlarının Yönetimi Yönetmeliği",
+   "minutes": 9,
+   "kaynak": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik (2324 s. CB Kararı, RG 29.03.2020), dayanağı 5275 s. K. m. 121; ek: CİK Eşya, Açık CİK'e Ayrılma, İzleme Kurulları, İnfaz Koruma Sağlık Şartları yönetmelikleri",
+   "summary": [
+    [
+     "Amaç, dayanak ve infazın izlenmesi (m. 1–5)",
+     "Yönetmelik ceza infaz kurumlarının yönetimini ve ceza ile güvenlik tedbirlerinin nasıl yerine getirileceğini düzenler; dayanağı başta 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun m. 121 olmak üzere 1721, 4301, 5237 ve 5271 sayılı Kanunlar ile 1 ve 4 sayılı Cumhurbaşkanlığı Kararnameleridir. Mahkûmiyet hükümleri kesinleşmedikçe infaz olunmaz; mahkeme kesinleşen hükmü Cumhuriyet başsavcılığına gönderir ve infazı Cumhuriyet savcısı izler ve denetler. Kurum görevlileri savcının istediği her bilgiyi vermek zorundadır. Hapis cezaları 5275 m. 8–15'te sayılan kurumlarda infaz edilir; çocuk eğitimevleri ayrı müdür ve personelle ayrı yerlerde kurulur. Tehlikeli hâldekiler ve düzeni bozanlar idare ve gözlem kurulu kararı ve Bakanlık onayıyla yüksek güvenlikli kapalı kurumlara gönderilir."
+    ],
+    [
+     "Personel, servisler ve kurullar (m. 6–31)",
+     "Kurumlar müdürü bulunan ve bulunmayan olarak ikiye ayrılır; müdürü olmayan kurumun amiri idare memuru, yokluğunda infaz ve koruma başmemurudur. Yönetim, güvenlik ve gözetim, teknik, psiko-sosyal yardım, sağlık, eğitim-öğretim, işyurdu ve yardımcı hizmetler servisleri vardır. Personel hükümlülere dil, din, mezhep, ırk, renk, cinsiyet ve düşünce ayrımı gözetmeksizin eşit işlem yapar ve sır saklar. Dört kurul vardır: idare ve gözlem kurulu, işyurdu yönetim kurulu, disiplin kurulu ve eğitim kurulu. Kurullar mevcut üyelerin çoğunluğuyla toplanır, katılanların çoğunluğuyla karar verir; eşitlikte başkanın tarafı üstün sayılır. Müdür kurulları ayda bir kez toplar; işyurdu yönetim kurulu haftada bir toplanır. İyi hâl değerlendirmesinde kurula Cumhuriyet başsavcısı veya belirlediği savcı başkanlık eder."
+    ],
+    [
+     "Güvenlik, arama ve infaz rejimi (m. 32–53)",
+     "İç güvenliği Bakanlığa bağlı infaz ve koruma görevlileri sağlar. İsyan, yangın, toplu firar gibi olaylarda iç güvenlik yetersiz kalırsa kurum en üst amirinin istemiyle kapalı kurumlarda dış güvenlik görevlileri, açık kurumlar ile eğitimevlerinde kolluk görevlileri kuruma girerek müdahale eder; dış güvenlik de yetmezse Cumhuriyet başsavcılığı aracılığıyla yazılı istemle kolluk ve diğer kuvvetlerden yardım alınır. Kapalı kurumlarda oda ve koridor kapıları kapalı tutulur. Oda, eklenti, üst ve eşyada her zaman habersiz arama yapılabilir; kurumun tamamı her ay en az bir kez aranır ve oda aramasında bir hükümlü hazır bulunur. Ağırlaştırılmış müebbet ve müebbet hayat boyu sürer; süreli hapis kural olarak bir aydan az, yirmi yıldan fazla olamaz; bir yıl ve daha az hapis kısa süreli hapistir. Hafta sonu ve gece infazı ile konutta infaz özel infaz usulleridir. Kasten işlenen suçlarda üç, taksirli suçlarda beş yıl veya daha az hapiste hükümlünün istemiyle infaz her defasında bir yılı geçmemek üzere en fazla iki kez ertelenebilir."
+    ],
+    [
+     "Hükümlü hakları, izinler, disiplin ve tutuklular (m. 54–148)",
+     "Hükümlü kuruma Cumhuriyet başsavcılığının yazılı emriyle ve sağlık raporuyla alınır; kayıt defterindeki sıra numarası hükümlü numarasıdır, parmak izi ve fotoğrafı alınır. Kapalı kurumdaki hükümlü eşi, dördüncü dereceye kadar kan ve kayın hısımları ve vasisiyle telefonla görüşebilir; yakınlarının ölümü, ağır hastalığı veya doğal afette telefon hakkı engellenemez. Hediye olarak yalnız kitap veya giyim eşyası kabul edilir. Sakıncalı mektup en geç 24 saatte disiplin kuruluna verilir. Hükümlülük süresinin onda birini iyi hâlle geçirene, yakınlarının ölümü veya ağır hastalığında yol hariç on güne kadar mazeret izni verilebilir; yol izni en çok dört gündür. İş arama izni, en az altı ayı kesintisiz geçiren ve koşullu salıverilmesine bir ay kalan hükümlüye sekiz saate kadar verilir. Disiplin soruşturması en geç beş günde başlar, on beş günde biter; savunma için üç gün verilir ve savunma alınmadan ceza verilemez. Hücreye koyma infaz hâkiminin onayıyla başlar ve bir günden yirmi güne kadardır. Zincir ve demire vurmak hiçbir hâlde uygulanmaz. Tutuklular çalışmaya zorlanamaz; ziyaret ve haberleşmeleri soruşturmada savcı, kovuşturmada hâkim kararıyla kısıtlanabilir. Yönetmeliği Cumhurbaşkanı yürütür."
+    ]
+   ],
+   "mustKnow": [
+    "Mahkûmiyet hükümleri kesinleşmedikçe infaz olunmaz; infazı Cumhuriyet savcısı izler ve denetler (m. 4).",
+    "Müdürü bulunmayan kurumun amiri idare memuru, yokluğunda infaz ve koruma başmemurudur (m. 6/1).",
+    "Dört kurul: idare ve gözlem, işyurdu yönetim, disiplin, eğitim (m. 22–25).",
+    "Kurullar mevcut üyelerin çoğunluğuyla toplanır, katılanların çoğunluğuyla karar verir; eşitlikte başkanın oyu üstün (m. 26/1).",
+    "Kurullar ayda bir; işyurdu yönetim kurulu haftada bir toplanır (m. 26/2).",
+    "İç güvenlik infaz ve koruma görevlilerince sağlanır; yetmezse kapalı kurumda dış güvenlik, açık kurum ve eğitimevinde kolluk müdahale eder (m. 32).",
+    "Kurumun tamamında her ay en az bir kez arama yapılır; oda aramasında bir hükümlü hazır bulunur (m. 34/1).",
+    "Süreli hapis kural olarak 1 aydan az, 20 yıldan fazla olamaz; 1 yıl ve daha azı kısa süreli hapistir (m. 37).",
+    "İstemle erteleme: kasıtta 3, taksirde 5 yıl veya daha az hapis; her defasında en çok 1 yıl, en fazla 2 kez (m. 43).",
+    "Telefon: eş, 4. dereceye kadar kan ve kayın hısımları ve vasi; ölüm, ağır hastalık, doğal afette engellenemez (m. 74).",
+    "Mazeret izni: sürenin 1/10'unu iyi hâlle geçirene, yol hariç 10 güne kadar; yol izni en çok 4 gün (m. 114).",
+    "İş arama izni: en az 6 ay kesintisiz, koşullu salıverilmeye 1 ay kala, 8 saate kadar; dış güvenlik gözetimi aranmaz (m. 116).",
+    "Disiplin soruşturması en geç 5 günde başlar, 15 günde biter; savunma süresi 3 gün; savunmasız ceza verilmez (m. 119).",
+    "Hücreye koyma infaz hâkiminin onayıyla başlar; 1–20 gün; günde 1 saat açık hava ve kitap hakkı saklıdır (m. 120).",
+    "Zincir ve demire vurmak hiçbir hâlde uygulanmaz (m. 123).",
+    "Tutuklu çalışmaya zorlanamaz; ziyaret ve haberleşmesini soruşturmada savcı, kovuşturmada hâkim kısıtlayabilir (m. 139)."
+   ],
+   "haps": [
+    {
+     "f": "Kesinleşmeden infaz yok",
+     "b": "Mahkûmiyet hükümleri kesinleşmedikçe infaz olunmaz; infazı Cumhuriyet savcısı izler ve denetler (m. 4).",
+     "hot": true
+    },
+    {
+     "f": "Dört kurul",
+     "b": "İdare ve gözlem kurulu, işyurdu yönetim kurulu, disiplin kurulu, eğitim kurulu (m. 22–25).",
+     "hot": true
+    },
+    {
+     "f": "Kurul toplanma sıklığı",
+     "b": "Kurullar ayda bir kez ve gerektiğinde her zaman; işyurdu yönetim kurulu düzenli olarak haftada bir (m. 26/2).",
+     "hot": false
+    },
+    {
+     "f": "Kurumda olay: kim girer?",
+     "b": "İç güvenlik yetmezse kapalı kurumda dış güvenlik görevlileri, açık kurum ve çocuk eğitimevinde kolluk görevlileri kuruma girer; o da yetmezse savcılık aracılığıyla yazılı istemle kolluk ve diğer kuvvetlerden yardım (m. 32/3-4).",
+     "hot": true
+    },
+    {
+     "f": "Aylık genel arama",
+     "b": "Habersiz arama her zaman yapılabilir; kurumun tamamı her ay en az bir kez aranır; oda aramasında bir hükümlü hazır bulunur (m. 34/1).",
+     "hot": true
+    },
+    {
+     "f": "Süreli hapis sınırları",
+     "b": "Kural olarak 1 aydan az, 20 yıldan fazla olamaz; 1 yıl veya daha azı kısa süreli hapistir (m. 37).",
+     "hot": false
+    },
+    {
+     "f": "Hafta sonu ve gece infazı",
+     "b": "Kasıtta toplam 1 yıl 6 ay, taksirde (taksirle öldürme hariç) 3 yıl veya daha az hapis; cuma 19.00–pazar 19.00 ya da her gece 19.00–07.00 (m. 40/1).",
+     "hot": true
+    },
+    {
+     "f": "Konutta infaz yaş sınırları",
+     "b": "Kadın, çocuk veya 65 yaşını bitirmiş: 1 yıl; 70 yaş: 2 yıl; 75 yaş: 4 yıl veya daha az hapis (m. 40/2).",
+     "hot": true
+    },
+    {
+     "f": "İstemle infazın ertelenmesi",
+     "b": "Kasıtta 3, taksirde 5 yıl veya daha az hapis; her defasında 1 yılı geçmemek üzere en fazla 2 kez (m. 43).",
+     "hot": true
+    },
+    {
+     "f": "Telefon hakkı",
+     "b": "Eş, 4. dereceye kadar kan ve kayın hısımları ve vasi; anne, baba, eş, çocuk, kardeşin ölümü, ağır hastalığı veya doğal afette engellenemez (m. 74).",
+     "hot": false
+    },
+    {
+     "f": "Hediye",
+     "b": "Kapalı kurumda tek aylarda (Ocak, Mart, Mayıs, Temmuz, Eylül, Kasım) ilk hafta, dinî bayramlar, yılbaşı ve doğum gününde; yalnız kitap veya giyim eşyası (m. 77).",
+     "hot": false
+    },
+    {
+     "f": "Mazeret izni",
+     "b": "Sürenin 1/10'unu iyi hâlle geçirene; yol hariç 10 güne kadar; yol izni en çok 4 gün (m. 114).",
+     "hot": true
+    },
+    {
+     "f": "İş arama izni",
+     "b": "6 ay kesintisiz + koşullu salıverilmeye 1 ay kala; çalışma günlerinde 8 saate kadar; dış güvenlik gözetimi aranmaz (m. 116).",
+     "hot": false
+    },
+    {
+     "f": "İzinden geç dönme",
+     "b": "2 günden fazla geç dönen veya dönmeyen hakkında TCK m. 292 vd.; 2 gün veya daha az geç dönene disiplin işlemi (m. 117).",
+     "hot": true
+    },
+    {
+     "f": "Disiplin soruşturma süreleri",
+     "b": "En geç 5 günde başlar, 15 günde biter (infaz hâkimi onayıyla 7 gün uzar); savunma için 3 gün (m. 119).",
+     "hot": true
+    },
+    {
+     "f": "Hücreye koyma",
+     "b": "İnfaz hâkiminin onayıyla; 1–20 gün; 9–10 m² hücre; günde 1 saat açık hava ve kitap hakkı (m. 120).",
+     "hot": true
+    },
+    {
+     "f": "Zorlayıcı araçlar",
+     "b": "Zincir ve demire vurmak hiçbir hâlde uygulanmaz; kelepçe sevk-nakilde (çocuklar hariç), tedavide ve zarar vermeyi önlemek için (m. 123).",
+     "hot": false
+    },
+    {
+     "f": "Tutuklunun hakları",
+     "b": "Çalışmaya zorlanamaz; ziyaret ve haberleşme soruşturmada savcı, kovuşturmada hâkim/mahkemece kısıtlanabilir (m. 139).",
+     "hot": false
+    }
+   ],
+   "questions": [
+    {
+     "q": "Yönetmeliğe göre mahkûmiyet hükmünün infazına ne zaman başlanabilir?",
+     "o": [
+      "Hüküm kesinleşince",
+      "Karar açıklanınca",
+      "İstinaf başvurusu yapılınca",
+      "Savcılık iddianameyi hazırlayınca",
+      "Hükümlü kuruma kendisi gelince"
+     ],
+     "a": 0,
+     "e": "m. 4/1: Mahkûmiyet hükümleri kesinleşmedikçe infaz olunmaz.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 4"
+    },
+    {
+     "q": "Kesinleşen mahkûmiyet kararlarının infazını kim izler ve denetler?",
+     "o": [
+      "Kolluk amiri",
+      "Cumhuriyet savcısı",
+      "İnfaz hâkimi",
+      "Vali",
+      "Kurum müdürü"
+     ],
+     "a": 1,
+     "e": "m. 4/2: Kesinleşen mahkûmiyet kararlarının infazı Cumhuriyet savcısı tarafından izlenir ve denetlenir.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 4"
+    },
+    {
+     "q": "Müdürü bulunmayan bir ceza infaz kurumunda kurumun amiri kimdir?",
+     "o": [
+      "İkinci müdür",
+      "Cezaevi tabibi",
+      "İdare memuru",
+      "Öğretmen",
+      "Ambar memuru"
+     ],
+     "a": 2,
+     "e": "m. 6/1: Müdürü bulunmayan kurumların amiri idare memuru, yokluğunda ise infaz ve koruma başmemurudur.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 6"
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Yönetmelikte sayılan kurullardan biri değildir?",
+     "o": [
+      "İdare ve gözlem kurulu",
+      "İşyurdu yönetim kurulu",
+      "Disiplin kurulu",
+      "Asayiş kurulu",
+      "Eğitim kurulu"
+     ],
+     "a": 3,
+     "e": "m. 22–25: Kurullar idare ve gözlem, işyurdu yönetim, disiplin ve eğitim kuruludur; asayiş kurulu yoktur.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 22"
+    },
+    {
+     "q": "Kurullarda oylarda eşitlik olursa ne olur?",
+     "o": [
+      "Karar ertelenir",
+      "En kıdemli üyenin oyu belirler",
+      "Kura çekilir",
+      "Bakanlık karar verir",
+      "Başkanın oyunun bulunduğu taraf üstün sayılır"
+     ],
+     "a": 4,
+     "e": "m. 26/1: Oylarda eşitlik olması hâlinde kurul başkanının oyunun bulunduğu tarafa üstünlük tanınır.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 26"
+    },
+    {
+     "q": "Hangi kurul düzenli olarak haftada bir toplanır?",
+     "o": [
+      "İşyurdu yönetim kurulu",
+      "Disiplin kurulu",
+      "Eğitim kurulu",
+      "İdare ve gözlem kurulu",
+      "Mektup okuma komisyonu"
+     ],
+     "a": 0,
+     "e": "m. 26/2: Kurum müdürü kurulları ayda bir kez toplar; ancak işyurdu yönetim kurulu düzenli olarak haftada bir defa toplanır.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 26"
+    },
+    {
+     "q": "İyi hâl değerlendirmesi yapan idare ve gözlem kuruluna kim başkanlık eder?",
+     "o": [
+      "Kurum müdürü",
+      "Cumhuriyet başsavcısı veya belirleyeceği Cumhuriyet savcısı",
+      "İnfaz hâkimi",
+      "Vali yardımcısı",
+      "İzleme kurulu başkanı"
+     ],
+     "a": 1,
+     "e": "m. 22/3: 5275 m. 89/3 gereğince iyi hâl değerlendirmesi yapacak kurula Cumhuriyet başsavcısı veya belirleyeceği Cumhuriyet savcısı başkanlık eder.",
+     "l": 3,
+     "k": "CİK Yönetim Yön. m. 22"
+    },
+    {
+     "q": "Bir açık ceza infaz kurumunda çıkan isyanda infaz ve koruma görevlileri yetersiz kalmıştır. Kurum en üst amirinin istemi üzerine kuruma kim girerek müdahale eder?",
+     "o": [
+      "Dış güvenlik görevlileri",
+      "Özel güvenlik görevlileri",
+      "Kolluk görevlileri",
+      "Askerî inzibat",
+      "Bekçiler"
+     ],
+     "a": 2,
+     "e": "m. 32/3: İç güvenlik yetersiz kalırsa kapalı kurumlarda dış güvenlik görevlileri, açık kurumlar ile eğitimevlerinde kolluk görevlileri kuruma girerek müdahale eder.",
+     "l": 3,
+     "k": "CİK Yönetim Yön. m. 32"
+    },
+    {
+     "q": "Kapalı bir kurumda toplu firar girişimine dış güvenlik görevlileri de yetmemiştir. Kolluktan ve diğer kuvvetlerden yardım nasıl istenir?",
+     "o": [
+      "Kurum müdürünün sözlü talebiyle",
+      "Valinin re'sen kararıyla",
+      "İnfaz hâkiminin kararıyla",
+      "Kurum en üst amirinin Cumhuriyet başsavcılığı aracılığıyla yapacağı yazılı istemle",
+      "Hükümlülerin talebiyle"
+     ],
+     "a": 3,
+     "e": "m. 32/4: Dış güvenlik görevlilerinin de yetersiz kalması hâlinde kurum en üst amirinin Cumhuriyet başsavcılığı aracılığıyla yapacağı yazılı istem üzerine kolluk ve diğer kuvvetlerden yardım alınabilir.",
+     "l": 3,
+     "k": "CİK Yönetim Yön. m. 32"
+    },
+    {
+     "q": "Kurumun tamamında en az hangi sıklıkla arama yapılması zorunludur?",
+     "o": [
+      "Haftada bir",
+      "İki haftada bir",
+      "Yılda bir",
+      "Üç ayda bir",
+      "Ayda bir"
+     ],
+     "a": 4,
+     "e": "m. 34/1: Kurumun tamamında her ay bir kez mutlaka arama yapılır; ayrıca habersiz arama her zaman yapılabilir.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 34"
+    },
+    {
+     "q": "Oda ve eklentilerinde yapılan aramalarla ilgili hangisi doğrudur?",
+     "o": [
+      "Bir hükümlü hazır bulundurulur",
+      "Önceden haber verilmesi zorunludur",
+      "Yalnız gece yapılabilir",
+      "Savcı hazır bulunmalıdır",
+      "Avukat çağrılmalıdır"
+     ],
+     "a": 0,
+     "e": "m. 34/1: Oda ve eklentilerinde yapılacak aramalarda bir hükümlü hazır bulundurulur; arama habersiz yapılabilir.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 34"
+    },
+    {
+     "q": "Kanunda aksi belirtilmeyen hâllerde süreli hapis cezası en fazla kaç yıl olabilir?",
+     "o": [
+      "10",
+      "15",
+      "20",
+      "25",
+      "30"
+     ],
+     "a": 2,
+     "e": "m. 37/1: Süreli hapis cezası kanunda aksi belirtilmeyen hâllerde 1 aydan az, 20 yıldan fazla olamaz.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 37"
+    },
+    {
+     "q": "Hükmedilen kaç yıl veya daha az süreli hapis cezası kısa süreli hapis cezasıdır?",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "e": "m. 37/2: Hükmedilen 1 yıl veya daha az süreli hapis cezası kısa süreli hapis cezasıdır.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 37"
+    },
+    {
+     "q": "Hafta sonu infazına karar verilen hükümlü kuruma ne zaman girer ve ne zaman çıkar?",
+     "o": [
+      "Cumartesi 08.00 – pazar 20.00",
+      "Cuma 19.00 – pazar 19.00",
+      "Cuma 17.00 – pazartesi 08.00",
+      "Cumartesi 19.00 – pazartesi 07.00",
+      "Her gün 19.00 – 07.00"
+     ],
+     "a": 1,
+     "e": "m. 40/1-a: Her hafta cuma günleri saat 19.00'da girmek ve pazar günleri aynı saatte çıkmak suretiyle hafta sonları infaz edilir.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 40"
+    },
+    {
+     "q": "72 yaşındaki bir hükümlü için konutta infaz kararı verilebilecek hapis cezası üst sınırı nedir?",
+     "o": [
+      "Toplam 6 ay",
+      "Toplam 1 yıl",
+      "Toplam 2 yıl",
+      "Toplam 4 yıl",
+      "Toplam 5 yıl"
+     ],
+     "a": 2,
+     "e": "m. 40/2-b: 70 yaşını bitirmiş kişilerin mahkûm oldukları toplam 2 yıl veya daha az hapis cezası konutta çektirilebilir; 75 yaşta sınır 4 yıldır.",
+     "l": 3,
+     "k": "CİK Yönetim Yön. m. 40"
+    },
+    {
+     "q": "Kasten işlenen bir suçtan 2 yıl hapis cezası alan hükümlünün istemiyle infazın ertelenmesine ilişkin hangisi doğrudur?",
+     "o": [
+      "Erteleme yapılamaz",
+      "Bir kez ve en çok 6 ay ertelenebilir",
+      "Süresiz ertelenebilir",
+      "Her defasında 1 yılı geçmemek üzere en fazla 2 kez ertelenebilir",
+      "Yalnız infaz hâkimi erteleyebilir"
+     ],
+     "a": 3,
+     "e": "m. 43/1-2: Kasıtta 3 yıl veya daha az hapis cezasının infazı Cumhuriyet başsavcılığınca ertelenebilir; erteleme her defasında 1 yılı geçmemek üzere en fazla 2 kez uygulanır.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 43"
+    },
+    {
+     "q": "Hükümlü kuruma hangi belgeyle gönderilir?",
+     "o": [
+      "Kolluk tutanağıyla",
+      "Mahkeme kaleminin telefonuyla",
+      "Valilik oluruyla",
+      "İnfaz hâkiminin sözlü talimatıyla",
+      "Cumhuriyet başsavcılığının yazılı emriyle"
+     ],
+     "a": 4,
+     "e": "m. 55/1: Hakkında kesinleşmiş hapis cezası bulunanlar Cumhuriyet başsavcılığının yazılı emriyle kuruma gönderilir.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 55"
+    },
+    {
+     "q": "Kapalı kurumdaki hükümlü aşağıdakilerden hangisiyle telefonla görüşebilir?",
+     "o": [
+      "Eşi, 4. dereceye kadar kan ve kayın hısımları ve vasisiyle",
+      "Yalnız eşiyle",
+      "Herkesle",
+      "Yalnız avukatıyla",
+      "Yalnız birinci derece yakınlarıyla"
+     ],
+     "a": 0,
+     "e": "m. 74/1: Kapalı kurumlardaki hükümlüler belgelendirmeleri koşuluyla eşi, dördüncü dereceye kadar kan ve kayın hısımları ve vasisi ile telefon görüşmesi yapabilir.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 74"
+    },
+    {
+     "q": "Hücreye koyma cezasının infazı sırasında kardeşi ağır hastalanan hükümlünün telefon hakkı için hangisi doğrudur?",
+     "o": [
+      "Ceza bitene kadar telefon edemez",
+      "Disiplin cezası olsa bile telefon hakkı engellenemez",
+      "İnfaz hâkiminin izniyle görüşebilir",
+      "Yalnız mektup yazabilir",
+      "Ancak bir ay sonra görüşebilir"
+     ],
+     "a": 1,
+     "e": "m. 74/2-b: Disiplin cezaları olsa bile anne, baba, eş, çocuk ve kardeşlerin ölüm veya ağır hastalıkları ya da doğal afet hâllerinde telefon görüşme hakkı hiçbir şekilde engellenemez.",
+     "l": 3,
+     "k": "CİK Yönetim Yön. m. 74"
+    },
+    {
+     "q": "Kapalı kurumdaki hükümlü dışarıdan hediye olarak ne kabul edebilir?",
+     "o": [
+      "Gıda ve içecek",
+      "Elektronik eşya",
+      "Kitap veya giyim eşyası",
+      "Nakit para",
+      "Her türlü eşya"
+     ],
+     "a": 2,
+     "e": "m. 77/2-a: Hükümlü hediye olarak ancak kitap veya giyim eşyası kabul edebilir; kitabın ücreti de gönderilebilir.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 77"
+    },
+    {
+     "q": "Hükümlülük süresinin en az ne kadarını iyi hâlle geçiren hükümlüye mazeret izni verilebilir?",
+     "o": [
+      "Yarısını",
+      "Üçte birini",
+      "Dörtte birini",
+      "Onda birini",
+      "Yirmide birini"
+     ],
+     "a": 3,
+     "e": "m. 114/1: Hükümlülük süresinin onda birini iyi hâlle geçirmiş olanlara mazeret izni verilebilir.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 114"
+    },
+    {
+     "q": "Mazeret izni, yol süresi hariç en çok kaç gün verilebilir?",
+     "o": [
+      "3",
+      "5",
+      "7",
+      "10",
+      "15"
+     ],
+     "a": 3,
+     "e": "m. 114/1: Yol dışında 10 güne kadar mazeret izni verilebilir; yol izni ayrıca toplam 4 günü geçemez.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 114"
+    },
+    {
+     "q": "İzinden dönüşte 3 gün gecikip kendiliğinden kuruma gelen hükümlü hakkında ne uygulanır?",
+     "o": [
+      "Yalnız uyarma verilir",
+      "Hiçbir işlem yapılmaz",
+      "İzin süresi cezadan düşülmez",
+      "Yalnız iş arama izni kaldırılır",
+      "TCK m. 292 vd. hükümleri uygulanır ve bir daha özel izin verilmez"
+     ],
+     "a": 4,
+     "e": "m. 117/1-2: İki günden fazla geç dönen hükümlüler hakkında TCK m. 292 ve izleyen maddeler uygulanır ve bunlara bir daha özel izin verilmez; 2 gün veya daha az gecikmede disiplin işlemi yapılır.",
+     "l": 3,
+     "k": "CİK Yönetim Yön. m. 117"
+    },
+    {
+     "q": "Hükümlü hakkında disiplin soruşturması en geç kaç gün içinde tamamlanır?",
+     "o": [
+      "5",
+      "7",
+      "10",
+      "15",
+      "30"
+     ],
+     "a": 3,
+     "e": "m. 119/3: Soruşturma en geç 15 gün içinde tamamlanır; infaz hâkiminin yazılı onayıyla 7 güne kadar uzatılabilir.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 119"
+    },
+    {
+     "q": "Hücreye koyma cezasıyla ilgili hangisi yanlıştır?",
+     "o": [
+      "Avukatıyla görüşmesi yasaktır",
+      "Bir günden yirmi güne kadardır",
+      "Hükümlü günde bir saat açık havaya çıkarılır",
+      "İnfaz hâkiminin onayıyla başlanır",
+      "Kitap okumasına izin verilir"
+     ],
+     "a": 0,
+     "e": "m. 120/1: Hücreye konulan hükümlünün resmî yetkili merciler ve avukatıyla görüşmesine engel olunmaz; diğer seçenekler maddede yer alır.",
+     "l": 3,
+     "k": "CİK Yönetim Yön. m. 120"
+    },
+    {
+     "q": "Yönetmeliğe göre hangi zorlayıcı tedbir hiçbir hâlde uygulanamaz?",
+     "o": [
+      "Kelepçe",
+      "Zincir ve demire vurmak",
+      "Sevkte bedensel hareketleri kısıtlama",
+      "Tedavi sırasında kısıtlama",
+      "Tek kişilik odada tutma"
+     ],
+     "a": 1,
+     "e": "m. 123/1: Hiçbir hâlde zincir ve demire vurmak tedbir olarak uygulanmaz.",
+     "l": 1,
+     "k": "CİK Yönetim Yön. m. 123"
+    },
+    {
+     "q": "Soruşturma evresindeki bir tutuklunun ziyaretçi kabulünü kim yasaklayabilir?",
+     "o": [
+      "Kurum müdürü",
+      "Vali",
+      "Cumhuriyet savcısı",
+      "Kolluk amiri",
+      "İdare ve gözlem kurulu"
+     ],
+     "a": 2,
+     "e": "m. 139/2: Soruşturma evresinde Cumhuriyet savcısı, kovuşturma evresinde hâkim veya mahkeme tutuklunun ziyaretçi kabulünü yasaklayabilir veya kısıtlayabilir.",
+     "l": 2,
+     "k": "CİK Yönetim Yön. m. 139"
     }
    ]
   }
