@@ -44,8 +44,13 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
   late bool _kidReports;
   late KidTheme _kidTheme;
 
-  /// Kitapçıklar Yeni sınav'da kendi anahtarlarıyla girildi (soru sırası yok).
-  bool get _ownKeys => _exam.bookletKeys.isNotEmpty;
+  /// Kitapçıklar kendi cevap anahtarlarıyla mı girilir (soru sırası yerine)?
+  /// Yeni sınav'da girilen ve sonradan açılan kitapçıklar bu yolla girilir;
+  /// soru bankasından basılan kitapçıklar soru sırasıyla gelir.
+  late bool _ownKeys;
+
+  /// B, C, D… kitapçıklarının cevap anahtarı kutuları ("ABCDE…").
+  final List<TextEditingController> _keyTexts = [];
   String? _template;
   late List<(TextEditingController, TextEditingController)> _open;
 
@@ -82,15 +87,20 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
     ];
     _rubrics = [for (final q in _exam.openQuestions) q.rubric];
     _openBank = [for (final q in _exam.openQuestions) q.bankId];
+    _ownKeys = _exam.bookletKeys.isNotEmpty || !_exam.hasBooklets;
     for (final o in _exam.bookletOrders) {
       _addOrder(o.map((v) => v + 1).join(', '));
     }
     if (_orders.isEmpty) _addOrder('');
+    for (var b = 1; b <= _orders.length; b++) {
+      _addKeyText(_exam.hasOwnKey(b) ? formatKey(_exam.bookletKeys[b - 1]) : '');
+    }
     _date = _exam.date;
     _loaded = true;
   }
 
   void _addOrder(String text) => _orders.add(TextEditingController(text: text)..addListener(() => setState(() {})));
+  void _addKeyText(String text) => _keyTexts.add(TextEditingController(text: text)..addListener(() => setState(() {})));
 
   /// Kitapçık sayısını değiştirir; eklenen kitapçıkların kutuları boş gelir.
   void _setBookletCount(int n) => setState(() {
@@ -100,11 +110,17 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
         while (_orders.length > n - 1) {
           _orders.removeLast().dispose();
         }
+        while (_keyTexts.length < n - 1) {
+          _addKeyText('');
+        }
+        while (_keyTexts.length > n - 1) {
+          _keyTexts.removeLast().dispose();
+        }
       });
 
   @override
   void dispose() {
-    for (final c in _orders) {
+    for (final c in [..._orders, ..._keyTexts]) {
       c.dispose();
     }
     super.dispose();
@@ -185,7 +201,18 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
       return toast(context, tr('"{0}" şablonunda {1} soru var; sınavda {2} soru var. Şablona blok ekleyin.', [tpl.name, tpl.questionCount, _qs.length]));
     }
     final orders = <List<int>>[];
-    if (_booklet) {
+    final keys = <List<Set<int>>>[];
+    if (_booklet && _ownKeys) {
+      for (var b = 0; b < _keyTexts.length; b++) {
+        final k = parseKey(_keyTexts[b].text, _qs.length, _exam.choiceCount);
+        if (k == null) {
+          return toast(context,
+              tr('{0} kitapçığının cevap anahtarına {1} sorunun doğru şıkkını sırayla yazın (ör. ABCDE…).', [Exam.bookletLetter(b + 1), _qs.length]));
+        }
+        keys.add(k);
+        orders.add([for (var i = 0; i < _qs.length; i++) i]);
+      }
+    } else if (_booklet) {
       for (var b = 0; b < _orders.length; b++) {
         final order = Exam.parseBookletOrder(_orders[b].text, _qs.length);
         if (order == null) {
@@ -196,12 +223,15 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
       }
     }
     // Ders bölümleri ayrı ekranda kaydedilir; en güncel sınavın üzerine yazılır.
-    final latest = StoreScope.of(context).examById(widget.examId) ?? _exam;
-    StoreScope.of(context).upsertExam(latest.copyWith(
+    final store = StoreScope.of(context);
+    final latest = store.examById(widget.examId) ?? _exam;
+    store.upsertExam(latest.copyWith(
       bookletOrders: orders,
-      // Sıra elle değiştiyse kitapçık bankadan basılan karışık şık eşlemesi geçersizdir.
-      bookletChoiceOrders: orders.toString() == _exam.bookletOrders.toString() ? _exam.bookletChoiceOrders : const [],
-      bookletKeys: _booklet ? _exam.bookletKeys : const [],
+      // Sıra elle değiştiyse (ya da kitapçıklar kendi anahtarıyla girildiyse)
+      // kitapçık bankadan basılan karışık şık eşlemesi geçersizdir.
+      bookletChoiceOrders:
+          !_ownKeys && orders.toString() == _exam.bookletOrders.toString() ? _exam.bookletChoiceOrders : const [],
+      bookletKeys: keys,
       openQuestions: open,
       templateId: tpl?.id,
       clearTemplate: tpl == null,
@@ -214,9 +244,79 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
       kidReports: _kidReports,
       kidTheme: _kidTheme,
     ));
-    if (_ids != latest.idFields) StoreScope.of(context).setIdFields(latest, _ids);
-    toast(context, tr('Kaydedildi; tüm puanlar yeniden hesaplandı.'));
+    if (_ids != latest.idFields) store.setIdFields(latest, _ids);
+    // Ortak sınavın diğer şubeleri aynı anahtar ve kitapçıklarla puanlanır.
+    final others = store.syncCommonKey(store.examById(widget.examId)!);
+    toast(
+        context,
+        others > 0
+            ? tr('Kaydedildi; {0} şubedeki aynı sınav da güncellendi, tüm puanlar yeniden hesaplandı.', [others])
+            : tr('Kaydedildi; tüm puanlar yeniden hesaplandı.'));
     Navigator.pop(context);
+  }
+
+  /// Bir kitapçığın (B, C…) kendi cevap anahtarı kutusu: yazılan harf
+  /// sayısı, hatalı harf ve A ile aynı anahtar uyarısı.
+  Widget _keyField(int booklet, TextEditingController c, Color muted) {
+    final t = Theme.of(context);
+    final letter = Exam.bookletLetter(booklet);
+    final n = _qs.length;
+    final k = parseKey(c.text, n, _exam.choiceCount);
+    final typed = keyLength(c.text);
+    final sameAsA = k != null &&
+        [for (var i = 0; i < n; i++) k[i].length == _qs[i].correct.length && k[i].containsAll(_qs[i].correct)].every((x) => x);
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      TextField(
+        controller: c,
+        keyboardType: TextInputType.text,
+        textCapitalization: TextCapitalization.characters,
+        minLines: 1,
+        maxLines: 3,
+        style: const TextStyle(fontFamily: 'monospace', letterSpacing: 1.2),
+        decoration: InputDecoration(
+          labelText: tr('{0} kitapçığının cevap anahtarı', [letter]),
+          hintText: tr('Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))'),
+          helperText: k == null ? tr('{0} / {1} soru yazıldı', [typed, n]) : null,
+          errorText: c.text.trim().isEmpty || k != null
+              ? null
+              : typed == n
+                  ? tr('Yalnız A–{0} arası harfler yazılabilir', [Exam.bookletLetter(_exam.choiceCount - 1)])
+                  : tr('{0} soru gerekiyor, {1} yazıldı', [n, typed]),
+        ),
+      ),
+      if (sameAsA)
+        Padding(
+          padding: const EdgeInsets.only(top: 6),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Icon(Icons.warning_amber_rounded, size: 18, color: NColors.amber),
+            const SizedBox(width: 6),
+            Expanded(
+              child: Text(
+                tr('{0} anahtarı A ile tamamen aynı: {0} kâğıtları A anahtarıyla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.', [letter]),
+                style: t.textTheme.bodySmall,
+              ),
+            ),
+          ]),
+        ),
+      Align(
+        alignment: AlignmentDirectional.centerEnd,
+        child: Wrap(spacing: 4, children: [
+          TextButton.icon(
+            onPressed: () => setState(() => c.text = formatKey([for (final q in _qs) q.correct])),
+            icon: const Icon(Icons.content_copy_rounded, size: 18),
+            label: Text(tr('A\'yı kopyala')),
+          ),
+          TextButton.icon(
+            onPressed: () async {
+              final key = await readKeyFromPhoto(context, questions: n, choices: _exam.choiceCount);
+              if (key != null && mounted) setState(() => c.text = formatKey(key));
+            },
+            icon: const Icon(Icons.photo_camera_outlined, size: 18),
+            label: Text(tr('Fotoğraftan oku')),
+          ),
+        ]),
+      ),
+    ]);
   }
 
   /// Bir kitapçığın (B, C…) soru sırası kutusu, anahtar önizlemesi ve karışık sıra düğmesi.
@@ -445,24 +545,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
                     title: Text(tr('Birden çok kitapçık var (A, B, C…)'), style: TextStyle(fontWeight: FontWeight.w700)),
                     subtitle: Text(tr('Kopya önlemek için soruların yeri değişik kitapçıklar. Formda kitapçık daireleri çıkar, kâğıtlar kendiliğinden doğru anahtarla puanlanır.')),
                   ),
-                  if (_booklet && _ownKeys)
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                        Text(
-                          tr('Her kitapçığın kendi cevap anahtarı var; kâğıtlar işaretlenen kitapçığın anahtarıyla puanlanır.'),
-                          style: t.textTheme.bodySmall?.copyWith(color: muted),
-                        ),
-                        for (var b = 0; b < _exam.bookletKeys.length; b++) ...[
-                          const SizedBox(height: 8),
-                          Text(
-                            '${Exam.bookletLetter(b + 1)}: ${[for (final k in _exam.bookletKeys[b]) k.map(letter).join('/')].join(' ')}',
-                            style: const TextStyle(fontFamily: 'monospace', fontSize: 13),
-                          ),
-                        ],
-                      ]),
-                    ),
-                  if (_booklet && !_ownKeys)
+                  if (_booklet)
                     Padding(
                       padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
                       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -479,14 +562,31 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
                           tr('Kitapçıklar: {0}', [[for (var b = 0; b <= _orders.length; b++) Exam.bookletLetter(b)].join(', ')]),
                           style: t.textTheme.bodySmall?.copyWith(color: muted),
                         ),
-                        const SizedBox(height: 4),
+                        const SizedBox(height: 10),
+                        Text(tr('Diğer kitapçıkları nasıl gireceksiniz?'), style: t.textTheme.titleSmall),
+                        const SizedBox(height: 6),
+                        Wrap(spacing: 8, runSpacing: 6, children: [
+                          ChoiceChip(
+                            label: Text(tr('Her kitapçığın kendi cevap anahtarı')),
+                            selected: _ownKeys,
+                            onSelected: (_) => setState(() => _ownKeys = true),
+                          ),
+                          ChoiceChip(
+                            label: Text(tr('Soruların A\'daki numaraları (sıra)')),
+                            selected: !_ownKeys,
+                            onSelected: (_) => setState(() => _ownKeys = false),
+                          ),
+                        ]),
+                        const SizedBox(height: 6),
                         Text(
-                          tr('A kitapçığı yukarıdaki cevap anahtarıdır. Diğer kitapçıklar için soruların A\'daki numaralarını sırayla yazın.'),
+                          _ownKeys
+                              ? tr('A kitapçığı aşağıdaki Sorular bölümündeki anahtardır. Diğer kitapçıkların doğru şıklarını kendi soru sırasıyla yazın; kâğıtlar işaretlenen kitapçığın anahtarıyla puanlanır.')
+                              : tr('A kitapçığı yukarıdaki cevap anahtarıdır. Diğer kitapçıklar için soruların A\'daki numaralarını sırayla yazın.'),
                           style: t.textTheme.bodySmall?.copyWith(color: muted),
                         ),
                         for (var b = 0; b < _orders.length; b++) ...[
                           const SizedBox(height: 14),
-                          _orderField(b + 1, _orders[b], muted),
+                          _ownKeys ? _keyField(b + 1, _keyTexts[b], muted) : _orderField(b + 1, _orders[b], muted),
                         ],
                       ]),
                     ),
@@ -671,4 +771,54 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
       ),
     );
   }
+}
+
+/// Cevap anahtarını kutuya yazılacak metne çevirir: "ABCDE …", birden çok
+/// doğru şık parantezle "(AB)", boş soru "-". Beşerli gruplanır.
+String formatKey(List<Set<int>> key) {
+  final parts = [
+    for (final k in key)
+      k.isEmpty
+          ? '-'
+          : k.length == 1
+              ? String.fromCharCode(65 + k.first)
+              : '(${(k.toList()..sort()).map((c) => String.fromCharCode(65 + c)).join()})'
+  ];
+  return [for (var i = 0; i < parts.length; i += 5) parts.sublist(i, i + 5 > parts.length ? parts.length : i + 5).join()].join(' ');
+}
+
+/// Kutuya yazılan anahtarın soruları: rakamlar, boşluk ve noktalama atlanır
+/// ("1-A 2-B" de olur), "(AB)" bir soruda birden çok doğru şıktır.
+List<Set<int>?> _keyTokens(String text) {
+  final out = <Set<int>?>[];
+  Set<int>? group;
+  for (final ch in text.toUpperCase().replaceAll('İ', 'I').split('')) {
+    final c = ch.codeUnitAt(0) - 65;
+    if (ch == '(') {
+      group = {};
+    } else if (ch == ')') {
+      if (group != null) out.add(group);
+      group = null;
+    } else if (c >= 0 && c < 26) {
+      group != null ? group.add(c) : out.add({c});
+    } else if (RegExp(r'[^\x00-\x7F]').hasMatch(ch) && RegExp(r'\p{L}', unicode: true).hasMatch(ch)) {
+      out.add(null); // Ç, Ş gibi geçersiz harf
+    }
+  }
+  return out;
+}
+
+/// Yazılan anahtardaki soru sayısı.
+int keyLength(String text) => _keyTokens(text).length;
+
+/// Yazılan anahtar; soru sayısı [n] değilse ya da şık [choices] dışındaysa null.
+List<Set<int>>? parseKey(String text, int n, int choices) {
+  final t = _keyTokens(text);
+  if (t.length != n) return null;
+  final out = <Set<int>>[];
+  for (final k in t) {
+    if (k == null || k.isEmpty || k.any((c) => c >= choices)) return null;
+    out.add(k);
+  }
+  return out;
 }

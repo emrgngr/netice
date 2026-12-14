@@ -548,6 +548,25 @@ class Exam {
     return k.isEmpty ? q : q.copyWith(correct: k);
   }
 
+  /// [booklet] kitapçığının kâğıtları A'nınkilerle birebir aynı mı puanlanıyor
+  /// (soru sırası aynı, şıklar karışık değil, doğru cevaplar A ile aynı)?
+  /// Kitapçığın ayrı anahtarı girilmemiş ya da A'nın anahtarı kopyalanmışsa
+  /// B kâğıtları fiilen A anahtarıyla puanlanır; öğretmen uyarılmalıdır.
+  bool scoresLikeA(int booklet) {
+    if (booklet <= 0 || booklet >= bookletCount || questions.length < 2) return false;
+    for (var i = 0; i < questions.length; i++) {
+      if (masterIndex(booklet, i) != i) return false;
+      final m = _choiceMap(booklet, i);
+      if (m != null && m.asMap().entries.any((e) => e.key != e.value)) return false;
+      final a = questions[i].correct, b = questionAt(booklet, i).correct;
+      if (a.length != b.length || !a.containsAll(b)) return false;
+    }
+    return true;
+  }
+
+  /// A ile birebir aynı puanlanan kitapçıklar (B = 1, C = 2…).
+  List<int> get bookletsLikeA => [for (var b = 1; b < bookletCount; b++) if (scoresLikeA(b)) b];
+
   /// [booklet] kitapçığındaki [i]. sorunun A'daki karşılığı.
   int masterIndex(int booklet, int i) {
     if (booklet <= 0 || booklet > bookletOrders.length) return i;
