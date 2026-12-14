@@ -991,6 +991,396 @@
      "a": 3,
      "e": "Planlı kesim ve ağaçlandırma çevresel, alternatif gelir kaynakları ekonomik, eğitim ve köylülerin süreçte yer alması toplumsal boyutu karşılar. Destek olmadan kesin yasak yalnızca çevresel boyutu gözetir; halkın geçimini yok sayar.",
      "l": 3
+    },
+    {
+     "q": "Öğretmen Kadir Bey öğrencilerinden yaşadıkları ilçenin iklimini, bitki örtüsünü, nüfusunu, geleneksel konut mimarisini ve yöresel yemeklerini tanıtan bir broşür hazırlamalarını istiyor. Bu etkinlik coğrafyanın beş temasından en çok hangisine yöneliktir?",
+     "o": [
+      "Mutlak konum ve koordinatlar",
+      "Hareket ve göç akımları",
+      "Yer",
+      "Bölge ve bölgeler arası farklar",
+      "Göreceli konum ve uzaklık"
+     ],
+     "a": 2,
+     "e": "'Yer' teması bir mekânı diğerlerinden ayıran fiziki (iklim, bitki örtüsü) ve beşerî (nüfus, mimari, kültür) özellikleri ele alır. Konum teması bir yerin 'nerede' olduğunu, hareket teması insan, mal ve fikirlerin dolaşımını inceler.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler Türkiye haritasında zeytin yetiştirilen alanları boyayarak, bu ürünün yaygın olduğu ve benzer özellik gösteren alanı belirliyor. Öğretmen bu alanın hangi bölge türüne örnek olduğunu soruyor. Doğru yanıt hangisidir?",
+     "o": [
+      "İşlevsel (merkezî) bölge",
+      "Algısal (zihinsel) bölge",
+      "Biçimsel (homojen) bölge",
+      "Yönetsel (idari) bölge",
+      "Hizmet alanı bölgesi"
+     ],
+     "a": 2,
+     "e": "Bir ya da birkaç özelliğin (burada zeytin tarımı) benzer biçimde görüldüğü alan biçimsel (homojen) bölgedir. İşlevsel bölge bir merkez ile ona bağlı alanın ilişkisine (ör. hastanenin hizmet alanı), algısal bölge ise insanların zihnindeki imgelere dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler ilçelerindeki eczaneleri haritaya işaretliyor ve eczanelerin çoğunun hastanenin çevresinde toplandığını görüyor. Öğretmen 'Bu dağılışı nasıl adlandırırsınız ve nedeni ne olabilir?' diye soruyor. Öğretmen hangi mekânsal kavram üzerinde durmaktadır?",
+     "o": [
+      "Kümelenme",
+      "Mutlak konum ve koordinat sistemi",
+      "Ölçek ve ölçek dönüşümü",
+      "Yükselti ve eğim",
+      "Mevsimlik iklim değişimi"
+     ],
+     "a": 0,
+     "e": "Noktaların belirli bir alanda yoğunlaşması kümelenme (yığılma) örüntüsüdür; neden-sonuç sorusu öğrencilerin dağılışın ardındaki nedenleri (hasta talebi) açıklamasını sağlar. Dağılış örüntülerini tanımlamak ve açıklamak mekânsal düşünmenin temel bileşenidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler ilçedeki devlet hastanesine başvuran hastaların yaşadığı köyleri inceliyor ve hastaneye uzaklık arttıkça köylerden gelen hasta sayısının azaldığını buluyor. Öğretmen bu örüntüyü hangi kavramla açıklamalıdır?",
+     "o": [
+      "Çevresel determinizm",
+      "Ekolojik ayak izi",
+      "Biçimsel bölge",
+      "Mesafe azalması",
+      "Mutlak konum"
+     ],
+     "a": 3,
+     "e": "İki yer arasındaki etkileşimin uzaklık arttıkça azalması 'mesafe azalması' (uzaklık sönümlenmesi) ilkesidir; ulaşım süresi ve maliyeti arttıkça başvuru düşer. Çevresel determinizm insan etkinliklerini doğal koşulların belirlediğini savunan bir görüştür.",
+     "l": 3
+    },
+    {
+     "q": "Bir tartışmada öğrenci Mert 'Ormanları korumalıyız, çünkü ormanlar turizm geliri ve kereste sağlıyor.' diyor. Bu görüş hangi çevre etiği yaklaşımını yansıtır?",
+     "o": [
+      "Canlı merkezci (biyosentrik)",
+      "Ekosistem merkezci (ekosentrik)",
+      "Derin ekoloji",
+      "İnsan merkezci (antroposentrik)",
+      "Hayvan hakları yaklaşımı"
+     ],
+     "a": 3,
+     "e": "Doğanın değerini insana sağladığı yararlara (gelir, kaynak) göre belirleyen görüş insan merkezci yaklaşımdır. Biyosentrik yaklaşım her canlıya kendi başına değer verir; ekosentrik yaklaşım ise ekosistemin bütününü değerli görür.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Defne 'Kampta tek bir karıncayı bile ezmemeliyiz; her canlının insana yararından bağımsız olarak kendi yaşam değeri vardır.' diyor. Öğrenci Can ise 'Tek tek canlılardan çok, sulak alanın tümüyle bir sistem olarak korunması önemli.' diyor. Bu görüşler sırasıyla hangi yaklaşımlarla eşleşir?",
+     "o": [
+      "Biyosentrik – ekosentrik",
+      "Ekosentrik – biyosentrik",
+      "Antroposentrik – biyosentrik",
+      "Biyosentrik – antroposentrik",
+      "Antroposentrik – ekosentrik"
+     ],
+     "a": 0,
+     "e": "Her bir canlıya kendinde değer atfeden görüş biyosentrik (canlı merkezci), türleri ve süreçleri içeren ekosistemin bütünlüğünü öne çıkaran görüş ekosentriktir. İki görüş de insana yararı ölçüt almadığı için antroposentrik değildir.",
+     "l": 3
+    },
+    {
+     "q": "Bir ülkenin ithal ettiği tarım ürünleriyle birlikte, bu ürünlerin üretiminde kullanılan suyu da dolaylı olarak 'ithal ettiği' düşüncesini ifade eden kavram hangisidir?",
+     "o": [
+      "Yer altı suyu rezervi",
+      "Su döngüsü dengesi",
+      "Sanal su",
+      "Akarsu rejimi",
+      "Taşkın riski"
+     ],
+     "a": 2,
+     "e": "Bir ürünün üretim sürecinde kullanılan ve ürünün ticaretiyle görünmez biçimde el değiştiren su miktarı sanal su kavramıyla ifade edilir. Su kıtlığı yaşayan ülkeler çok su gerektiren ürünleri ithal ederek kendi su kaynaklarını korur. Su ayak izi kavramı da bu düşünceye dayanır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Nazan Hanım öğrencilerden bir hafta boyunca okula nasıl geldiklerini (yürüyerek, bisikletle, otobüsle, özel araçla) kaydetmelerini ve hangi seçeneğin daha az sera gazı salımına yol açtığını tartışmalarını istiyor. Etkinlik en çok hangi kavramı somutlaştırır?",
+     "o": [
+      "Göreceli konum",
+      "Karbon ayak izi",
+      "Coğrafi koordinat",
+      "Nüfus yoğunluğu",
+      "Mutlak konum"
+     ],
+     "a": 1,
+     "e": "Bireyin etkinliklerinin yol açtığı sera gazı salımı karbon ayak izidir; ulaşım tercihleri bu izi doğrudan etkiler. Öğrencinin kendi günlük davranışından yola çıkması sürdürülebilirlik kavramını kişisel ve somut hâle getirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ozan Bey öğrencilerden kentlerinin 2050 yılı için üç ayrı senaryo yazmasını istiyor: 'olası', 'en muhtemel' ve 'istediğimiz' gelecek; ardından istenen geleceğe ulaşmak için bugünden atılabilecek adımları tartıştırıyor. Bu etkinlik sürdürülebilir kalkınma için eğitimin hangi yetkinliğini geliştirmeye yöneliktir?",
+     "o": [
+      "Geleceğe yönelik düşünme",
+      "Harita üzerinde koordinat okuma",
+      "Ölçek hesabı yapma",
+      "İklim grafiği çizme",
+      "Kavram tanımlarını ezberleme"
+     ],
+     "a": 0,
+     "e": "Farklı gelecek senaryolarını tasarlamak, bunları değerlendirmek ve istenen geleceğe giden adımları planlamak geleceğe yönelik (öngörüsel) düşünme yetkinliğidir; sürdürülebilir kalkınma için eğitimde öne çıkan yetkinliklerdendir. Diğer seçenekler teknik beceriler ya da ezberdir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Melis Hanım sınıfta bir oyun oynatıyor: Gruplar ortak bir 'göl'den (kâsedeki şekerlemeler) istedikleri kadar 'balık' alabiliyor; her turun sonunda kalan balık sayısı ikiye katlanıyor. Kısa sürede göl boşalıyor. Oyunla somutlaştırılan kavram hangisidir?",
+     "o": [
+      "Mesafe azalması ilkesi",
+      "Ortak malların trajedisi",
+      "Hiyerarşik yayılma",
+      "Çevresel determinizm görüşü",
+      "Biçimsel bölge"
+     ],
+     "a": 1,
+     "e": "Herkesin erişebildiği ortak bir kaynağın, her bireyin kısa vadeli çıkarını en üst düzeye çıkarmaya çalışmasıyla tükenmesi 'ortak malların (müştereklerin) trajedisi' olarak adlandırılır. Oyun, kaynağın yenilenme hızını aşan tüketimin sonucunu ve iş birliğinin gereğini deneyimletir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hasan Bey öğrencilere bir kentin haritası, bütçesi ve nüfus verileri veriyor; öğrenciler belediye meclisi üyeleri rolünde yeni okul, park ve yolların yerini kararlaştırıyor, her kararın sonuçlarını bir sonraki turda görüyor. Bu yöntem hangisidir?",
+     "o": [
+      "Düz anlatım ve not tutturma",
+      "Soru-cevap yöntemi",
+      "Öğretmen gösterisi",
+      "Benzetim (simülasyon)",
+      "Ezber tekrarı"
+     ],
+     "a": 3,
+     "e": "Gerçek bir durumun basitleştirilmiş bir modeli içinde öğrencilerin karar verip sonuçlarını gördüğü etkinlik benzetimdir (simülasyon). Öğrenciler mekânsal karar vermenin çok boyutlu sonuçlarını risksiz bir ortamda deneyimler.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler 'Bu köy neden vadinin tabanında değil de yamacın ortasında kurulmuş?' sorusunu araştırıyor ve taşkın riski, su kaynakları ve tarım alanlarının konumunu inceleyerek bir açıklama geliştiriyor. Öğretmen hangi coğrafya ilkesini kullandırmaktadır?",
+     "o": [
+      "Mutlak konum belirleme",
+      "Ölçek dönüşümü",
+      "Kronolojik sıralama",
+      "Bölgeleri adlandırma",
+      "Nedensellik"
+     ],
+     "a": 4,
+     "e": "Coğrafi bir olgunun 'neden orada' bulunduğunu doğal ve beşerî etkenlerle açıklamak nedensellik (sebep-sonuç) ilkesidir. Dağılış ilkesi olgunun 'nerede' yayıldığını, karşılaştırma ilkesi benzer ve farklı yönleri ortaya koyar.",
+     "l": 2
+    },
+    {
+     "q": "Göç konusunu işleyen öğretmen Hacer Hanım, savaştan kaçarak ülkemize gelmiş bir çocuğun yolculuğunu anlatan gerçekçi ama kurgusal bir öyküyü sınıfta okutuyor ve öğrencilerden çocuğun duygularını onun yerine kendilerini koyarak yazmalarını istiyor. Öğretmenin öncelikli olarak kazandırmak istediği değer hangisidir?",
+     "o": [
+      "Empati",
+      "Tutumluluk",
+      "Dakiklik",
+      "Temizlik",
+      "Çalışkanlık"
+     ],
+     "a": 0,
+     "e": "Göç eden bireyin yaşadıklarını onun bakış açısından anlamaya çalışmak empati değerini geliştirir; coğrafya derslerinde değerler, ilgili içerikle doğal biçimde bütünleştirilerek kazandırılır.",
+     "l": 1
+    },
+    {
+     "q": "Aynı büyüklükte bir deprem A ve B ilçelerini etkiliyor. A ilçesinde yapıların çoğu depreme dayanıklı ve halk tatbikatlarla hazırlıklıyken, B ilçesinde eski ve denetimsiz yapılar yaygın. B ilçesinde can ve mal kaybı çok daha fazla oluyor. Öğretmenin bu örnekle vurgulaması gereken temel düşünce hangisidir?",
+     "o": [
+      "Depremler yalnız eski yapıların bulunduğu yerlerde oluşur.",
+      "Afet riski tehlike kadar zarar görebilirliğe de bağlıdır.",
+      "Deprem büyüklüğü arttıkça hazırlığın önemi ortadan kalkar.",
+      "Afetlerin sonuçları tamamen doğal etkenlerle belirlenir.",
+      "Aynı büyüklükteki depremler her yerde aynı zararı verir."
+     ],
+     "a": 1,
+     "e": "Doğa olayı (tehlike) aynı olsa da kayıplar toplumun zarar görebilirliğine (yapı stoku, hazırlık, farkındalık) göre değişir; afet riski bu ikisinin birleşimidir. Bu bakış açısı, insan eliyle riskin azaltılabileceğini gösterdiği için afet eğitiminin temelidir.",
+     "l": 3
+    },
+    {
+     "q": "Okulda yapılan deprem tatbikatında sarsıntı anonsu duyulunca öğrencilerin yapması gereken hareket aşağıdakilerden hangisidir?",
+     "o": [
+      "Hemen merdivenlere koşup binadan çıkmak",
+      "Pencerenin önünde durup dışarıyı izlemek",
+      "Asansörle zemin kata inmek",
+      "Sınıfın ortasında ayakta beklemek",
+      "Çök-kapan-tutun"
+     ],
+     "a": 4,
+     "e": "Sarsıntı sırasında yere çökmek, sağlam bir masanın altında başı ve boynu korumak ve masaya tutunmak yaralanma riskini azaltır. Sarsıntı sırasında koşmak, merdiven ya da asansör kullanmak ve pencere önünde durmak tehlikelidir; tahliye sarsıntı bittikten sonra planlı biçimde yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Selin Hanım öğrencilerden ailelerinin bir deprem sonrasında buluşma noktasını belirlemelerini, bir afet çantası hazırlamalarını ve evdeki ağır eşyaları sabitlemelerini istiyor. Bu etkinlikler afet yönetiminin hangi evresine aittir?",
+     "o": [
+      "Müdahale",
+      "Hazırlık ve zarar azaltma",
+      "İyileştirme",
+      "Yeniden yapılanma",
+      "Arama ve kurtarma"
+     ],
+     "a": 1,
+     "e": "Afet olmadan önce alınan önlemler (eşya sabitleme, buluşma noktası, afet çantası) zarar azaltma ve hazırlık evresine aittir. Müdahale afet anında ve hemen sonrasında, iyileştirme ise afetten sonra yaşamın normale döndürülmesi sürecinde yer alır.",
+     "l": 2
+    },
+    {
+     "q": "Okulunun bulunduğu kentten çok uzaktaki bir bölgeyi işleyen öğretmen Aysel Hanım, sınıfı bilgisayar laboratuvarına götürüp bir sanal küre uygulamasıyla öğrencilerin o bölgedeki vadileri, yerleşmeleri ve kıyıları üç boyutlu olarak 'dolaşmasını' sağlıyor. Bu uygulamanın temel yararı nedir?",
+     "o": [
+      "Arazi çalışmasının yerini her durumda tamamen alması",
+      "Gidilemeyen yerlerin sanal gezi ile incelenmesi",
+      "Öğrencilerin harita okuma becerisine gerek kalmaması",
+      "Bölgenin iklim verilerinin doğrudan ölçülmesi",
+      "Öğretmenin derste hiç açıklama yapmasına gerek kalmaması"
+     ],
+     "a": 1,
+     "e": "Sanal küre uygulamalarıyla yapılan sanal geziler, ulaşılması güç uzak yerlerin üç boyutlu incelenmesini sağlar. Ancak arazi çalışmasının yerini tamamen tutmaz, harita becerisini gereksiz kılmaz ve öğretmen rehberliği yine gereklidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Bora Bey öğrencilerin çevreye yönelik tutumlarını ünite başında ve sonunda belirlemek istiyor. Bu amaçla kullanacağı en uygun ölçme aracı hangisidir?",
+     "o": [
+      "Çoktan seçmeli başarı testi",
+      "Harita çizim rubriği",
+      "Ölçek hesabı problemleri",
+      "Likert tipi tutum ölçeği",
+      "Boşluk doldurma testi"
+     ],
+     "a": 3,
+     "e": "Tutumlar duyuşsal özelliklerdir; 'katılıyorum-katılmıyorum' derecelendirmeli ifadelerden oluşan Likert tipi ölçekler bu özellikleri ölçmek için uygundur. Başarı testi ve boşluk doldurma bilişsel öğrenmeyi ölçer.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler mahallelerindeki dere kenarında çöp toplama ve fidan dikme çalışmasına katılıyor; ardından yaptıklarının çevreye ve topluma etkisini sınıfta yansıtıcı yazılarla değerlendiriyor ve bu deneyimi ders kazanımlarıyla ilişkilendiriyor. Bu uygulama hangi yaklaşıma örnektir?",
+     "o": [
+      "Düz anlatıma dayalı öğretim",
+      "Programlı öğretim",
+      "Hizmet ederek öğrenme",
+      "Gösterip yaptırma yöntemi",
+      "Ezber tekrarı"
+     ],
+     "a": 2,
+     "e": "Topluma yönelik gerçek bir hizmetin ders kazanımlarıyla ilişkilendirilmesi ve yansıtıcı düşünmeyle değerlendirilmesi hizmet ederek öğrenmedir. Yansıtma aşaması etkinliği sıradan bir gönüllülük çalışmasından ayırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Taylan 'Sıcak iklimde yaşayan toplumlar tembeldir, soğuk iklimdekiler çalışkandır; insanların yaşam biçimini iklim kesin olarak belirler.' diyor. Öğretmenin bu görüşü sorgulatmak için öne çıkarması gereken yaklaşım hangisidir?",
+     "o": [
+      "Çevresel determinizm",
+      "Mutlak konum anlayışı",
+      "Biçimsel bölge anlayışı",
+      "Mesafe azalması ilkesi",
+      "Olasılıkçılık (posibilizm)"
+     ],
+     "a": 4,
+     "e": "Taylan'ın görüşü insan davranışını doğal ortamın kesin olarak belirlediğini savunan çevresel determinizmdir; ayrıca kalıp yargı içerir. Olasılıkçılık, doğal ortamın bazı olanaklar ve sınırlar sunduğunu, insanların teknoloji ve kültürle farklı seçimler yapabildiğini vurgular. Benzer iklimlerde çok farklı toplumların bulunması bu yaklaşımı destekler.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Yeşim Hanım, yeni bir giyim akımının önce büyük kentlerde ortaya çıktığını, ardından orta büyüklükteki kentlere, en son da küçük ilçelere yayıldığını gösteren bir veri seti inceletiyor. Bu yayılma biçimi hangisidir?",
+     "o": [
+      "Bulaşıcı (komşuluk yoluyla) yayılma",
+      "Yer değiştirerek yayılma",
+      "Hiyerarşik yayılma",
+      "Biçimsel bölge oluşumu",
+      "Mesafe azalması"
+     ],
+     "a": 2,
+     "e": "Bir yeniliğin yerleşme büyüklüğü sırasını izleyerek büyükten küçüğe atlaya atlaya yayılması hiyerarşik yayılmadır. Bulaşıcı yayılmada yenilik bir merkezden çevresindeki komşu alanlara kesintisiz yayılır; yer değiştirerek yayılmada ise yeniliği taşıyan insanlar göç ederek onu yeni yere götürür.",
+     "l": 3
+    },
+    {
+     "q": "İki kent arasındaki yolculuk, yeni bir köprü yapılınca dört saatten bir buçuk saate iniyor. Öğrenci Arda 'Kentler arasındaki kilometre değişmediğine göre kentler birbirine yaklaşmadı.' diyor. Öğretmenin açıklaması aşağıdakilerden hangisi olmalıdır?",
+     "o": [
+      "Köprü yapılınca kentlerin mutlak konumu değişmiştir.",
+      "Kentler arasındaki kilometre farkı da azalmıştır.",
+      "Uzaklık yalnız kilometreyle ölçülebilir, başka ölçüt yoktur.",
+      "Köprü yalnız kentlerin enlem değerlerini değiştirmiştir.",
+      "Zaman uzaklığı azaldığı için göreceli uzaklık kısalmıştır."
+     ],
+     "a": 4,
+     "e": "Kuş uçuşu uzaklık ve mutlak konum değişmese de zaman ve maliyet bakımından göreceli uzaklık kısalmıştır. Coğrafyada uzaklık kilometre dışında süre, maliyet ve algı gibi ölçütlerle de ifade edilir; bu ayrım mekânsal etkileşimi anlamada önemlidir.",
+     "l": 2
+    },
+    {
+     "q": "Kentlerindeki yeşil alanları araştıran öğrenciler kendi hazırladıkları anketi mahalle sakinlerine uyguluyor ve parklarda ağaç sayımı yapıyor. Öğrencilerin elde ettiği bu veriler hangi türdendir?",
+     "o": [
+      "Birincil veri",
+      "İkincil veri",
+      "Kurgusal veri",
+      "Tarihsel arşiv verisi",
+      "Ders kitabı verisi"
+     ],
+     "a": 0,
+     "e": "Araştırmacının kendi anket, gözlem ya da ölçümüyle doğrudan topladığı veri birincil veridir. Kurumların istatistikleri, raporlar ve yayımlanmış kaynaklardan alınan veriler ikincil veridir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler bir fabrikanın atık ısısının yakındaki seraları ısıtmakta, bir gıda işletmesinin artıklarının ise biyogaz üretiminde kullanıldığını inceliyor. Bu örnekler hangi kavramı açıklamaya yöneliktir?",
+     "o": [
+      "Döngüsel ekonomi",
+      "Çevresel determinizm",
+      "Biçimsel bölge",
+      "Mesafe azalması",
+      "Mutlak konum"
+     ],
+     "a": 0,
+     "e": "Bir sürecin atığının başka bir sürecin girdisi hâline getirilerek kaynakların ekonomide olabildiğince uzun süre tutulması döngüsel ekonomidir; 'al-üret-at' biçimindeki doğrusal ekonomiye karşıt bir yaklaşımdır.",
+     "l": 3
+    },
+    {
+     "q": "Göç konusunda öğrencilerden göçe neden olan etkenleri 'itici' ve 'çekici' olarak gruplamaları isteniyor. Aşağıdakilerden hangisi göç edilen yerden kaynaklanan çekici bir etkendir?",
+     "o": [
+      "Yaşanılan köyde tarım arazilerinin bölünüp küçülmesi",
+      "Yaşanılan yerde sağlık hizmetlerinin yetersiz kalması",
+      "Yaşanılan bölgede kuraklık nedeniyle verimin düşmesi",
+      "Yaşanılan yerde eğitim olanaklarının kısıtlı olması",
+      "Gidilen kentte iş olanaklarının fazla olması"
+     ],
+     "a": 4,
+     "e": "Çekici etkenler göç edilen yerin sunduğu olanaklardır (iş, eğitim, sağlık). Arazilerin bölünmesi, kuraklık ve hizmetlerin yetersizliği ise insanları yaşadıkları yerden ayrılmaya zorlayan itici etkenlerdir.",
+     "l": 1
+    },
+    {
+     "q": "A kenti ihtiyaç duyduğu çimentoyu uzun süre uzaktaki C kentinden alıyordu. A'ya çok daha yakın olan B kentinde bir çimento fabrikası açılınca A, çimentoyu B'den almaya başladı. Ullman'ın mekânsal etkileşim yaklaşımına göre bu değişimi en iyi açıklayan kavram hangisidir?",
+     "o": [
+      "Tamamlayıcılık",
+      "Hiyerarşik yayılma",
+      "Çevresel determinizm",
+      "Araya giren fırsat",
+      "Biçimsel bölge"
+     ],
+     "a": 3,
+     "e": "Ullman'a göre mekânsal etkileşim tamamlayıcılık, araya giren fırsat ve aktarılabilirlik koşullarına dayanır. A ile C arasında tamamlayıcılık vardı; ancak daha yakında aynı ürünü sunan B'nin ortaya çıkması bir 'araya giren fırsat' oluşturarak etkileşimi B'ye yöneltti.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gülten Hanım, okutulan bir romanda geçen yerleri öğrencilere haritada işaretletiyor ve romandaki yerlerin iklim ve yaşam özelliklerini gerçek coğrafi verilerle karşılaştırtıyor. Bu etkinlik hangi yaklaşıma örnektir?",
+     "o": [
+      "Ezbere dayalı öğretim",
+      "Davranışçı programlı öğretim",
+      "Tek disiplinli düz anlatım",
+      "Disiplinlerarası öğretim",
+      "Gösterip yaptırma"
+     ],
+     "a": 3,
+     "e": "Edebiyat metni ile coğrafi bilgi ve becerilerin bir arada kullanılması disiplinlerarası öğretimdir; öğrencinin coğrafyayı farklı alanlarla ilişkilendirmesini ve anlamlı öğrenmesini destekler.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Su 'Afrika bir ülkedir; orada herkes çölde yaşar ve aynı dili konuşur.' diyor. Öğretmenin bu yanılgıyı gidermek için yapacağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Afrika'nın yalnız çöl fotoğraflarını gösterip yorumlatmak",
+      "Ülke, iklim ve dil haritalarını karşılaştırtmak",
+      "Afrika'nın yüz ölçümünü ezberletip sınav yapmak",
+      "Afrika hayvanlarını anlatan bir belgesel izletmek",
+      "Afrika'nın en uzun akarsuyunun adını sordurmak"
+     ],
+     "a": 1,
+     "e": "Siyasi, iklim ve dil haritalarının karşılaştırılması Afrika kıtasının çok sayıda ülkeden, farklı iklim kuşaklarından ve dillerden oluştuğunu kanıtlarıyla gösterir; böylece kalıp yargı sorgulanır. Yalnız çöl fotoğrafları göstermek yanılgıyı pekiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Fikret Bey, öğrencilerden market raflarındaki 'adil ticaret' etiketli kahve ve çikolataları araştırmalarını; bu etiketin üreticilere ödenen ücret, çocuk işçiliği ve çevre koruma ile ilişkisini tartışmalarını istiyor. Etkinlik sürdürülebilir kalkınmanın öncelikle hangi boyutlarını birlikte ele almaktadır?",
+     "o": [
+      "Yalnız çevresel boyut",
+      "Yalnız askerî boyut",
+      "Toplumsal ve ekonomik boyut",
+      "Yalnız fiziki coğrafya boyutu",
+      "Yalnız teknolojik boyut"
+     ],
+     "a": 2,
+     "e": "Adil ticaret, üreticiye adil ücret (ekonomik) ve çocuk işçiliğinin önlenmesi (toplumsal) gibi ilkeleri öne çıkarır; çevresel ölçütler de içerebilir. Etkinlik tüketici tercihleriyle küresel üretim koşulları arasındaki ilişkiyi kurarak sürdürülebilirliğin çok boyutlu yapısını gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Karadeniz kıyısındaki eski evlerin dik ve geniş saçaklı çatılarını inceleyen öğrencilerden öğretmen, bu mimarinin bölgenin iklimiyle ilişkisini açıklamalarını istiyor. Bu etkinlik coğrafyanın hangi temasına yöneliktir?",
+     "o": [
+      "Mutlak konum ve koordinat",
+      "Hareket ve dolaşım",
+      "Göreceli konum",
+      "Ölçek",
+      "İnsan-çevre etkileşimi"
+     ],
+     "a": 4,
+     "e": "Bol yağışa karşı suyun kolay akması için yapılan dik çatılar, insanın doğal ortama uyum sağlamasının bir örneğidir; bu durum insan-çevre etkileşimi temasının 'uyum' boyutunu yansıtır. Etkileşim yalnız insanın doğaya zararı değil, uyum ve değişimi de kapsar.",
+     "l": 1
     }
    ]
   },
@@ -1982,6 +2372,396 @@
      "a": 2,
      "e": "A haritasına göre gerçek uzaklık 8 × 250.000 = 2.000.000 cm = 20 km'dir. B haritasında bu uzaklık 2 cm ile gösterildiğine göre ölçek 2 / 2.000.000 = 1/1.000.000 olur. Aynı uzaklık daha kısa gösterildiği için B daha küçük ölçeklidir; 1/62.500 bu ilişkinin ters kurulmasından çıkar.",
      "l": 3
+    },
+    {
+     "q": "Öğretmen Nihal Hanım, üzerinde hem '1/50.000' kesir ölçeği hem de çizgi ölçeği bulunan bir haritanın fotokopisini makinede yarı boyutuna küçülterek öğrencilere dağıtıyor. Öğrencilerin küçültülmüş kopyada uzaklık hesaplarken dikkat etmesi gereken nokta hangisidir?",
+     "o": [
+      "Yalnız çizgi ölçek geçerli kalır.",
+      "Yazılı kesir ölçek geçerlidir; çizgi ölçek artık kullanılamaz.",
+      "Her iki ölçek de geçerliliğini korur ve aynı sonucu verir.",
+      "Küçültülen haritada hiçbir uzaklık hesaplanamaz.",
+      "Kesir ölçeğin paydası yarıya inerek 1/25.000 olur."
+     ],
+     "a": 0,
+     "e": "Harita yarıya küçültülünce gerçek ölçek 1/100.000 olur; ancak üzerinde yazan '1/50.000' değişmediği için yanıltıcıdır. Çizgi ölçek ise haritayla birlikte aynı oranda küçüldüğünden doğru kalır. Payda yarıya değil iki katına çıkar; bu nedenle 1/25.000 yanıtı yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "1/600.000 ölçekli bir haritada, gerçekte 18 km olan iki köy arasındaki uzaklık kaç cm ile gösterilir?",
+     "o": [
+      "1,8 cm",
+      "6 cm",
+      "30 cm",
+      "0,3 cm",
+      "3 cm"
+     ],
+     "a": 4,
+     "e": "18 km = 1.800.000 cm'dir. Harita uzunluğu = gerçek uzunluk / ölçek paydası = 1.800.000 / 600.000 = 3 cm. Birim dönüşümünde km'nin 100.000 cm olduğunu unutmamak gerekir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Haluk Bey öğrencilerine 26° doğu boylamındaki bir kent ile 44° doğu boylamındaki bir kent arasındaki yerel saat farkını sorduruyor. Doğru yanıt hangisidir?",
+     "o": [
+      "72 dakika; doğudaki kentin yerel saati ileridir.",
+      "72 dakika; batıdaki kentin yerel saati ileridir.",
+      "18 dakika; doğudaki kentin yerel saati ileridir.",
+      "36 dakika; batıdaki kentin yerel saati ileridir.",
+      "Aynı ülkede oldukları için yerel saat farkı yoktur."
+     ],
+     "a": 0,
+     "e": "Dünya 1° boylamı 4 dakikada döner. Boylam farkı 44 − 26 = 18°, saat farkı 18 × 4 = 72 dakikadır (1 saat 12 dakika). Güneş doğudan doğduğu için doğudaki kentin yerel saati ileridir. Ortak saat uygulaması (ulusal saat) yerel saat farkını ortadan kaldırmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Seda Hanım öğrencilere, her noktanın 1.000 büyükbaş hayvanı temsil ettiği bir Türkiye haritası gösteriyor; noktaların sık olduğu yerler hayvancılığın yoğun olduğu alanları gösteriyor. Bu harita türü hangisidir?",
+     "o": [
+      "Eş yükselti eğrili topografya haritası",
+      "Akış oklarıyla hazırlanmış hareket haritası",
+      "Siyasi sınırları gösteren idari harita",
+      "Eş sıcaklık eğrili iklim haritası",
+      "Nokta yöntemiyle hazırlanmış dağılış haritası"
+     ],
+     "a": 4,
+     "e": "Her noktanın belirli bir miktarı temsil ettiği ve nokta sıklığının yoğunluğu gösterdiği harita nokta yöntemiyle hazırlanmış dağılış haritasıdır. Akış haritaları hareketin yönünü ve miktarını oklarla, eş değer eğrili haritalar ise sürekli değişen değerleri çizgilerle gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Burak Bey, ülkelerin gerçek yüz ölçümleri yerine nüfuslarıyla orantılı büyüklükte çizildiği bir dünya haritası gösteriyor; bu haritada bazı küçük ama kalabalık ülkeler çok büyük görünüyor. Bu harita türü hangisidir?",
+     "o": [
+      "Topografya haritası",
+      "Kroki",
+      "Kartogram",
+      "Fiziki harita",
+      "Eş yükselti haritası"
+     ],
+     "a": 2,
+     "e": "Kartogramda alanlar gerçek büyüklüklerine göre değil, gösterilen değişkene (nüfus, gelir vb.) göre orantılı biçimde çizilir; bu sayede verinin dağılımı çarpıcı biçimde görünür. Fiziki ve topografya haritaları yer şekillerini gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler ülkelerin yüz ölçümlerini haritadan görsel olarak karşılaştıracak. Öğretmenin bu etkinlik için seçmesi gereken projeksiyon türü hangisidir?",
+     "o": [
+      "Kutuplara doğru alanları büyüten silindirik projeksiyon",
+      "Eşit alanlı projeksiyon",
+      "Yalnız yön doğruluğu sağlayan denizcilik projeksiyonu",
+      "Alanları büyük ölçüde bozan açı koruyan projeksiyon",
+      "Yalnız kutup bölgelerini doğru gösteren düzlem projeksiyon"
+     ],
+     "a": 1,
+     "e": "Alan karşılaştırması için alanları doğru oranda gösteren eşit alanlı projeksiyonlar kullanılmalıdır. Açı koruyan (konform) silindirik projeksiyonlar kutuplara doğru alanları büyütür ve yüz ölçümü karşılaştırmasında yanıltıcıdır. Hiçbir projeksiyon açı, alan ve uzaklığı aynı anda koruyamaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Aras bir topografya haritasında 'V' biçimli izohipslerin sivri uçlarının yükseltisi az olan yere doğru yöneldiğini görüyor ve bu yer şeklini vadi olarak adlandırıyor. Öğretmenin düzeltmesi hangisi olmalıdır?",
+     "o": [
+      "Bu biçim her zaman bir krater gölünü gösterir.",
+      "Bu biçim düz bir ovayı gösterir, eğim yoktur.",
+      "Doğrudur; vadilerde sivri uç her zaman alçağa bakar.",
+      "Bu biçim yalnız kıyı çizgisini gösterir.",
+      "Bu biçim sırttır; vadide uç yükseğe bakar."
+     ],
+     "a": 4,
+     "e": "Vadilerde izohipslerin sivri uçları yükseltisi fazla olan yere (akarsuyun kaynağına) doğru uzanır; sivri uçların alçak yere yöneldiği 'V' biçimi ise sırtı gösterir. Sırt ile vadinin ayırt edilmesi eğrilerin üzerindeki yükselti değerlerine bakılarak yapılır.",
+     "l": 3
+    },
+    {
+     "q": "Pusulasız bir arazi gezisinde öğretmen Erol Bey, Türkiye'de güneşli bir günde öğle vakti dik tuttukları bir çubuğun gölgesini öğrencilere gösteriyor. Öğrencilerin gölgeden yararlanarak çıkarması gereken doğru sonuç hangisidir?",
+     "o": [
+      "Gölge güneyi gösterir.",
+      "Gölge her zaman doğuyu gösterir.",
+      "Gölge her zaman batıyı gösterir.",
+      "Gölgeden yön bulunamaz.",
+      "Gölge kuzeyi gösterir."
+     ],
+     "a": 4,
+     "e": "Türkiye Yengeç Dönencesi'nin kuzeyinde olduğundan Güneş öğle vakti güney gökyüzündedir; bu yüzden öğle gölgesi kuzeye düşer. Sabah gölge batıya, akşamüstü doğuya doğru uzanır.",
+     "l": 2
+    },
+    {
+     "q": "Gece gözlem etkinliğinde öğrenci Nehir, basit bir açıölçerle Kutup Yıldızı'nın ufuktan yüksekliğini yaklaşık 40° olarak ölçüyor. Öğretmen bu ölçümden hangi bilginin çıkarılabileceğini sormalıdır?",
+     "o": [
+      "Gözlem yerinin yaklaşık 40° doğu boylamında olduğu",
+      "Gözlem yapılan gecenin yılın 40. günü olduğu",
+      "Gözlem yerinin yaklaşık 40° kuzey enleminde olduğu",
+      "Kutup Yıldızı'nın Dünya'ya 40 ışık yılı uzaklıkta olduğu",
+      "Gözlem yerinin denizden 40 m yüksekte olduğu"
+     ],
+     "a": 2,
+     "e": "Kuzey Yarım Küre'de Kutup Yıldızı'nın ufuktan yüksekliği, gözlem yerinin enlemine yaklaşık olarak eşittir. Bu nedenle 40°'lik ölçüm yaklaşık 40° K enlemini gösterir; boylam bu yöntemle bulunamaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Fatma Hanım öğrencilerden bir CBS uygulamasında, okulların çevresinde 500 m yarıçaplı alanlar oluşturup bu alanların içinde kalan akaryakıt istasyonlarını belirlemelerini istiyor. Öğrencilerin kullandığı CBS işlemi hangisidir?",
+     "o": [
+      "Projeksiyon dönüşümü",
+      "Katmanları silme",
+      "Renk tonu ayarlama",
+      "Harita başlığı ekleme",
+      "Tampon bölge analizi"
+     ],
+     "a": 4,
+     "e": "Bir nesnenin çevresinde belirli bir uzaklıkta alan oluşturan işlem tampon (buffer) analizidir; bu alanın başka bir katmanla karşılaştırılması mekânsal sorgulama yapılmasını sağlar. Öğrenciler böylece mekânsal karar vermeyi deneyimler.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler yakın kızılötesi bandın kırmızı renkte gösterildiği 'yanlış renkli' bir uydu görüntüsü inceliyor; ormanlar ve tarlalar parlak kırmızı görünüyor. Bir öğrenci 'Bu alanlarda orman yangını var.' diyor. Öğretmenin açıklaması hangisi olmalıdır?",
+     "o": [
+      "Kırmızı renk her zaman yangın ve yüksek sıcaklık bölgelerini gösterir.",
+      "Uydular yalnız insan gözünün gördüğü renkleri kaydedebilir.",
+      "Sağlıklı bitki yakın kızılötesini güçlü yansıtır.",
+      "Kırmızı alanlar her zaman çıplak kaya yüzeylerini gösterir.",
+      "Görüntüdeki renkler gerçek renklerin aynısıdır, yorum gerekmez."
+     ],
+     "a": 2,
+     "e": "Sağlıklı yeşil bitkiler yakın kızılötesi ışığı çok güçlü yansıtır; bu bant kırmızıya atandığında bitki örtüsü kırmızı görünür. Uydular insan gözünün göremediği dalga boylarını da kaydeder; yanlış renkli görüntüleri yorumlamak için hangi bandın hangi renge atandığını bilmek gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler bir uydu görüntüsünde her pikselin 30 m × 30 m'lik bir alanı temsil ettiğini öğreniyor ve görüntüde mahallelerindeki tek tek evleri bulmaya çalışıyor. Öğretmenin açıklaması hangisi olmalıdır?",
+     "o": [
+      "Uydu görüntüleri her zaman evleri ayrıntılı gösterir.",
+      "Mekânsal çözünürlük tek evleri ayırt etmeye yetmez.",
+      "Evler yalnız gece çekilen görüntülerde görülebilir.",
+      "Piksel boyutu küçüldükçe görüntüdeki ayrıntı azalır.",
+      "Uydu görüntülerinde yerleşmeler hiçbir zaman görülemez."
+     ],
+     "a": 1,
+     "e": "Mekânsal çözünürlük, bir pikselin yerde kapladığı alandır; 30 m'lik pikseller tek tek evleri değil, yerleşim alanlarını genel olarak gösterir. Piksel boyutu küçüldükçe ayrıntı artar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ercan Bey iki grafiği yan yana gösteriyor: Her ikisi de aynı kentin yıllara göre nüfus verisini içeriyor; ancak birinde dikey eksen sıfırdan, diğerinde 950.000'den başlıyor. İkinci grafikte artış çok hızlı görünüyor. Öğretmenin bu etkinlikle geliştirmek istediği beceri hangisidir?",
+     "o": [
+      "Grafik yerine yalnız tablo kullanmayı tercih etme",
+      "Nüfus verisini ezberleyerek sınavda kullanma",
+      "Eksen ölçeğinin algıyı nasıl etkilediğini fark etme",
+      "Grafiğin renklerini daha çekici hâle getirme",
+      "Dikey ekseni her zaman büyük sayılarla başlatma"
+     ],
+     "a": 2,
+     "e": "Eksenin sıfırdan başlamaması küçük değişimleri abartılı gösterebilir. Öğrencilerin aynı verinin farklı eksen ölçekleriyle nasıl farklı algılanabileceğini fark etmesi eleştirel grafik okuryazarlığının parçasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hülya Hanım iklim grafiği verilen bir kentin özelliklerini öğrencilere yorumlatıyor: Kışlar çok soğuk, yazlar sıcak; yıllık yağış az ve en çok ilkbaharda, en az yazın düşüyor. Öğrencilerin bu grafiği hangi iklim tipiyle eşleştirmesi beklenir?",
+     "o": [
+      "Karadeniz iklimi",
+      "Ekvatoral iklim",
+      "Tundra iklimi",
+      "Muson iklimi",
+      "Karasal iklim"
+     ],
+     "a": 4,
+     "e": "Yıllık sıcaklık farkının büyük olması, yağışın az olup en çok ilkbaharda düşmesi Türkiye'de İç Anadolu'da görülen karasal iklimin özelliğidir. Karadeniz ikliminde her mevsim yağışlıdır; muson ikliminde yağış yaz aylarında yoğunlaşır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Burak 'Rüzgâr alçak basınç alanından yüksek basınç alanına doğru eser.' diyor. Öğretmenin bu yanılgıyı düzeltmek için kullanabileceği en uygun gösterim hangisidir?",
+     "o": [
+      "Ağzı açılan balondan havanın çıkışı",
+      "Termometrenin sıcak suda yükselmesi",
+      "Pusula iğnesinin kuzeyi göstermesi",
+      "Bir bardak suyun buzdolabında donması",
+      "Yağmur ölçerde suyun birikmesi"
+     ],
+     "a": 0,
+     "e": "Balonun içindeki basınç dışarıdakinden yüksektir; ağız açıldığında hava yüksek basınçtan alçak basınca doğru akar. Bu basit gösterim, rüzgârın yüksek basınç alanından alçak basınç alanına doğru estiğini somutlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Gamze 'Volkanlar yalnız sıcak ülkelerde olur, soğuk bölgelerde yanardağ bulunmaz.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanacağı en uygun örnek hangisidir?",
+     "o": [
+      "Sahra Çölü'ndeki kum tepeleri",
+      "Amazon ormanlarındaki akarsular",
+      "Akdeniz kıyılarındaki zeytinlikler",
+      "İzlanda'daki etkin volkanlar",
+      "Büyük ovalardaki tahıl tarlaları"
+     ],
+     "a": 3,
+     "e": "Volkanlar iklimle değil, levha sınırları ve sıcak noktalar gibi yer içi süreçlerle ilişkilidir. Soğuk iklimli ve buzullarla kaplı İzlanda'da etkin volkanların bulunması bu yanılgıyı çürüten güçlü bir karşı örnektir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Sevgi 'Çöl demek kum demektir; bütün çöller sarı kum tepeleriyle kaplıdır ve hepsi sıcaktır.' diyor. Öğretmenin vurgulaması gereken bilgi hangisidir?",
+     "o": [
+      "Çöller yalnız Ekvator çevresinde bulunur ve hepsi kumludur.",
+      "Çöller yağışın en fazla olduğu yerlerde oluşur.",
+      "Çöllerde hiçbir zaman canlı yaşamaz.",
+      "Çöl az yağışla tanımlanır; soğuk çöller de vardır.",
+      "Çöllerin tamamı deniz seviyesinin altındadır."
+     ],
+     "a": 3,
+     "e": "Çöl, yıllık yağışın çok az olduğu alanlardır; birçok çölün büyük bölümü kum değil kaya ve çakıllarla kaplıdır. Antarktika gibi soğuk çöller de bulunur. Bu bilgi 'çöl = sıcak kum' kalıbını sorgular.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Yusuf Bey, öğrencilerin yağmurun oluşumuna ilişkin düşüncelerini ortaya çıkarmak için her öğrenciden olayı resim ve okla anlatan bir çizim yapıp altına kısa açıklama yazmasını istiyor. Bu tanılama tekniğinin en önemli üstünlüğü nedir?",
+     "o": [
+      "Puanlamanın her zaman tamamen nesnel ve kolay olması",
+      "Yalnız resim yeteneği yüksek öğrencileri ayırt etmesi",
+      "Sözle ifade edilemeyen zihinsel modelleri görünür kılması",
+      "Çok kısa sürede yüzlerce soruya yanıt alınması",
+      "Öğrencilerin ezber bilgisini doğrudan ölçmesi"
+     ],
+     "a": 2,
+     "e": "Çizerek açıklama, öğrencilerin sözcüklerle ifade etmekte zorlandığı zihinsel modellerini (ör. bulutların 'su torbası' olduğu düşüncesini) görünür kılar. Puanlaması öznel olabilir ve sanatsal yetenek değil kavrayış değerlendirilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Arazi gezisinde bir tepeden vadiyi izleyen öğrencilerden öğretmen, gördükleri manzarayı ön, orta ve arka plana ayırarak çizmelerini ve yer şekilleri, yerleşme ve tarım alanlarını etiketlemelerini istiyor. Bu etkinliğin temel amacı nedir?",
+     "o": [
+      "Öğrencilerin resim yeteneğini puanlama",
+      "Arazide geçen süreyi doldurma",
+      "Fotoğraf çekmenin yerine geçme",
+      "Sistemli gözlem yaparak manzarayı çözümleme",
+      "Manzaranın renklerini ezberleme"
+     ],
+     "a": 3,
+     "e": "Arazi eskizi (manzara çizimi), öğrencinin dikkatini manzaranın coğrafi öğelerine yöneltir ve bu öğelerin birbirleriyle ilişkisini sistemli biçimde gözlemlemesini sağlar. Amaç sanatsal başarı değil, coğrafi gözlem ve yorumdur.",
+     "l": 2
+    },
+    {
+     "q": "Kentlerindeki toplu taşıma memnuniyetini araştıran öğrenciler anketlerini yalnız kendi sınıf arkadaşlarına uyguluyor ve sonucu 'kent halkının görüşü' olarak sunuyor. Öğretmenin bu araştırmayla ilgili yapacağı en önemli eleştiri hangisidir?",
+     "o": [
+      "Anket yöntemi coğrafyada hiç kullanılmaz.",
+      "Sınıf arkadaşlarının görüşleri her zaman yanlıştır.",
+      "Toplu taşıma coğrafyanın konusu değildir.",
+      "Örneklem kent halkını temsil etmemektedir.",
+      "Anket soruları sayısal veri içermemelidir."
+     ],
+     "a": 3,
+     "e": "Yalnız aynı yaştaki öğrencilerden oluşan bir grup, farklı yaş, meslek ve mahallelerden oluşan kent halkını temsil etmez; sonuçlar genellenemez. Örneklem seçimi coğrafi araştırmada verilerin geçerliğini belirler.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Melih Bey eğimli bir kum havuzunda yapay yağmurla akarsu oluşturuyor; öğrenciler havuzun eğimini artırdıkça akarsuyun yatağını daha hızlı derinleştirdiğini ve alt kısımda birikim konisi oluştuğunu gözlüyor. Öğretmenin bu modelin sınırlılığıyla ilgili tartıştırması gereken nokta hangisidir?",
+     "o": [
+      "Uzun süreçlerin dakikalara sıkıştırılması",
+      "Modelde suyun yukarıdan aşağıya doğru akması",
+      "Eğim arttıkça aşındırmanın artmasının gözlenmesi",
+      "Akarsuyun taşıdığı malzemeyi biriktirmesi",
+      "Modelin üç boyutlu ve dokunulabilir olması"
+     ],
+     "a": 0,
+     "e": "Kum havuzu modeli eğim-aşındırma ilişkisini ve birikimi doğru biçimde gösterir; ancak zaman ölçeği, malzeme türü ve bitki örtüsü gibi etkenler bakımından gerçek doğayı sadeleştirir. Modelin sınırlılıklarını tartışmak öğrencilerin modeli gerçeğin birebir kopyası sanmasını önler.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen haşlanmış bir yumurtayı ortadan keserek kabuğu yer kabuğuna, beyazı manto tabakasına, sarısı çekirdeğe benzetiyor. Öğrencilere bu modelin sınırlılığı olarak hangisini açıklamalıdır?",
+     "o": [
+      "Dış çekirdeğin sıvı, iç çekirdeğin katı olması",
+      "Modelin Dünya'nın katmanlı yapısını göstermesi",
+      "Kabuğun en dışta ve en ince katman olarak yer alması",
+      "Merkezde ayrı bir katmanın bulunduğunun gösterilmesi",
+      "Katmanların iç içe dizilmiş olarak görünmesi"
+     ],
+     "a": 0,
+     "e": "Yumurta modeli katmanlı yapıyı ve yer kabuğunun inceliğini iyi gösterir; ancak Dünya'nın çekirdeği sıvı dış çekirdek ve katı iç çekirdekten oluşur ve model bu ayrımı göstermez. Ayrıca katmanların kalınlık oranları da birebir değildir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Tuna bir haritada yeşil kare biçimli sembollerin neyi gösterdiğini anlayamıyor. Öğretmenin onu yönlendirmesi gereken harita öğesi hangisidir?",
+     "o": [
+      "Başlık ve harita adı",
+      "Lejant",
+      "Ölçek çubuğu",
+      "Yön oku",
+      "Koordinat ağı"
+     ],
+     "a": 1,
+     "e": "Haritadaki sembollerin, renklerin ve işaretlerin anlamları lejantta (açıklama) verilir. Ölçek uzaklık hesabında, yön oku yön belirlemede, koordinat ağı konum belirlemede kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Bir topografya haritasında kıyı çizgisi 0 m olarak kabul ediliyor ve eş yükselti aralığı 250 m'dir. Kıyıdan itibaren 4. eğri üzerinde bulunan bir noktanın yükseltisi kaç metredir?",
+     "o": [
+      "750 m",
+      "1250 m",
+      "250 m",
+      "1000 m",
+      "500 m"
+     ],
+     "a": 3,
+     "e": "Kıyı çizgisi 0 m olduğuna göre her eğri 250 m artar: 1. eğri 250, 2. eğri 500, 3. eğri 750, 4. eğri 4 × 250 = 1000 m'dir. Kıyı çizgisini de bir eğri sayan öğrenci 750 m yanıtına ulaşır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Selim Bey öğrencilerin mahallelerindeki kaldırım ve rampa sorunlarını telefonlarıyla fotoğraflayıp konumlarıyla birlikte ortak bir dijital haritaya eklemelerini, ardından haritayı belediyeyle paylaşmalarını istiyor. Bu uygulama hangisidir?",
+     "o": [
+      "Kroki çizimi ezberi",
+      "Projeksiyon hesabı",
+      "Ölçek dönüşüm alıştırması",
+      "Katılımcı haritalama",
+      "Eş yükselti eğrisi çizimi"
+     ],
+     "a": 3,
+     "e": "Yurttaşların kendi topladıkları konumlu verilerle bir haritayı birlikte oluşturması katılımcı (gönüllü) haritalamadır. Bu yaklaşım CBS'yi gerçek bir toplumsal sorunla ilişkilendirerek aktif yurttaşlığı da destekler.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Ezgi 'Gece ile gündüz Dünya'nın her yerinde yıl boyunca 12'şer saattir.' diyor. Öğretmenin düzeltmesi gereken bilgi hangisidir?",
+     "o": [
+      "Gece ve gündüz yalnız Ekvator'da yıl boyunca farklıdır.",
+      "Gün uzunlukları ekinoks dışında enleme göre farklıdır.",
+      "Gece ve gündüz süresi yalnız boylama göre değişir.",
+      "Gün uzunluğu yalnız denizden yükseltiye bağlıdır.",
+      "Kutuplarda gece ve gündüz her zaman 12'şer saattir."
+     ],
+     "a": 1,
+     "e": "Ekinoks tarihlerinde aydınlanma çemberi kutuplardan geçtiği için gece ve gündüz her yerde eşittir; diğer zamanlarda eksen eğikliği nedeniyle gün uzunluğu enleme göre değişir. Ekvator'da ise yıl boyunca yaklaşık 12'şer saattir; kutuplarda altı ay gündüz, altı ay gece yaşanır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Oya 'Dünya'nın en soğuk yeri Kuzey Kutbu'dur, çünkü en kuzeydedir.' diyor. Öğretmen Antarktika'nın daha soğuk olduğunu belirtiyor. Bu farkın en önemli nedenleri aşağıdakilerden hangisidir?",
+     "o": [
+      "Antarktika Güneş'e daha uzak olduğu için daha az ışık alır.",
+      "Kuzey Kutbu'nda yıl boyunca gündüz yaşandığı için hava daha ılıktır.",
+      "Antarktika yüksek bir kıtadır; Kuzey Kutbu okyanustur.",
+      "Antarktika'da hiç rüzgâr esmediği için hava soğuk kalır.",
+      "Kuzey Kutbu Ekvator'a Antarktika'dan daha yakındır."
+     ],
+     "a": 2,
+     "e": "Antarktika ortalama yükseltisi yüksek, buzla kaplı bir kıtadır; yükselti ve karasallık sıcaklığı düşürür. Kuzey Kutbu ise donmuş bir okyanus üzerindedir ve altındaki su ısıyı dengeler. Her iki kutup da Ekvator'a eşit uzaklıktadır.",
+     "l": 3
+    },
+    {
+     "q": "Bir ilin yıllık doğum oranı binde 20, ölüm oranı binde 8'dir. Göçün dikkate alınmadığı bu ilde nüfusun doğal artış hızı kaçtır?",
+     "o": [
+      "Binde 28",
+      "Binde 12",
+      "Binde 2,5",
+      "Binde 160",
+      "Binde 8"
+     ],
+     "a": 1,
+     "e": "Doğal artış hızı = doğum oranı − ölüm oranı = 20 − 8 = binde 12'dir (yaklaşık %1,2). Oranları toplamak (binde 28) ya da bölmek (binde 2,5) yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "Bir ilin nüfusu 600.000, yüz ölçümü 10.000 km², tarım alanı ise 2.000 km²'dir. Bu ilin fizyolojik nüfus yoğunluğu kaç kişi/km²'dir?",
+     "o": [
+      "300",
+      "60",
+      "50",
+      "1.200",
+      "3.000"
+     ],
+     "a": 0,
+     "e": "Fizyolojik yoğunluk, nüfusun tarım alanına bölünmesiyle bulunur: 600.000 / 2.000 = 300 kişi/km². Nüfusun yüz ölçümüne bölünmesi aritmetik yoğunluğu (60 kişi/km²) verir.",
+     "l": 2
+    },
+    {
+     "q": "Arazide topografya haritasıyla rota izleyen öğrenciler, haritadaki yolu önlerindeki yolla eşleştiremiyor. Öğretmen önce haritanın kuzeyini pusulanın gösterdiği kuzeye çevirmelerini istiyor. Öğretmenin öğrettiği harita becerisi hangisidir?",
+     "o": [
+      "Haritanın ölçeğini değiştirme",
+      "Haritayı araziye yönlendirme",
+      "İzohipslerden profil çıkarma",
+      "Harita lejantını yeniden çizme",
+      "Haritanın projeksiyonunu belirleme"
+     ],
+     "a": 1,
+     "e": "Haritanın kuzeyini gerçek kuzeye çevirerek haritadaki öğelerle arazideki öğelerin aynı yönde görünmesini sağlamak harita yönlendirmesidir (oryantasyon). Bu beceri arazide harita kullanmanın ilk adımıdır.",
+     "l": 2
     }
    ]
   }

@@ -994,6 +994,396 @@
      "a": 2,
      "e": "Borunun içinin mavi-siyah olması iyotun içeri girip nişastayla tepkimeye girdiğini, beherde glikoz saptanması glikozun dışarı çıktığını, beherin renginin değişmemesi ise nişastanın dışarı çıkamadığını gösterir. Bu sonuç zarın molekül büyüklüğüne göre seçici geçirgen davrandığını modeller.",
      "l": 3
+    },
+    {
+     "q": "Öğretmen Kenan Bey'in öğrencileri, su bitkisi Elodea'nın çıkardığı kabarcıkları sayarak ışık şiddetinin fotosentez hızına etkisini inceliyor. Lambayı bitkiye yaklaştırdıkça kabarcık sayısı artıyor; ancak öğrenci Melike 'Lamba yaklaştıkça su da ısınıyor olabilir.' diyor. Deneyin geçerliğini artırmak için yapılacak en uygun düzenleme hangisidir?",
+     "o": [
+      "Kabarcık sayımını her ışık mesafesinde daha kısa bir sürede, daha hızlı tamamlamak",
+      "Deneyi daha büyük yapraklı başka bir su bitkisiyle yeniden kurmak",
+      "Lambanın yerine daha yüksek güçlü bir lamba kullanarak etkiyi büyütmek",
+      "Sıcaklığın da fotosentezi etkilediğini sonuç bölümünde not etmekle yetinmek",
+      "Araya su dolu ısı perdesi koyup suyun sıcaklığını her ölçümde kaydetmek"
+     ],
+     "a": 4,
+     "e": "Melike karıştırıcı (kontrol edilmemiş) bir değişkeni fark ediyor: lamba hem ışığı hem sıcaklığı değiştiriyor. Isı perdesi ve sıcaklık kaydı, yalnız ışık şiddetinin değişmesini sağlar. Sonuçta yalnız not düşmek karıştırıcı değişkeni ortadan kaldırmaz; daha güçlü lamba ise sorunu büyütür.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Taylan, yanağının iç yüzeyinden aldığı hücreleri boyasız preparatta mikroskopla incelediğinde hücreleri neredeyse hiç seçemiyor. Öğretmenin önereceği en uygun çözüm hangisidir?",
+     "o": [
+      "Hücreleri görmek için doğrudan en büyük objektife geçmek",
+      "Preparata bir damla metilen mavisi ekleyip lameli yeniden kapatmak",
+      "Örneği lamın üzerinde iyice kurutup lamelsiz incelemek",
+      "Preparatı mikroskop tablasında birkaç dakika güneşte bekletmek",
+      "Daha çok hücre toplamak için örneği kalın bir tabaka hâlinde sürmek"
+     ],
+     "a": 1,
+     "e": "Hayvan hücreleri büyük ölçüde saydamdır; metilen mavisi gibi bir boya çekirdeği ve sitoplazmayı belirginleştirir. Büyük objektife geçmek kontrastı artırmaz, aksine ışığı azaltır; kalın tabaka ise hücrelerin üst üste binmesine yol açar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Selda Hanım, saydam bir paramesyum kültürünü inceleyen öğrencisinin 'Işık çok parlak, hücreler bembeyaz zeminde kayboluyor.' dediğini duyuyor. Öğrencinin yapması gereken en uygun ayar hangisidir?",
+     "o": [
+      "Makro vidayı çevirerek objektifi lamele iyice yaklaştırmak",
+      "Oküleri daha büyük büyütmeli bir okülerle değiştirmek",
+      "Preparatı kaldırıp üzerine ikinci bir lamel yerleştirmek",
+      "Aynayı ışık kaynağına doğru çevirerek aydınlatmayı artırmak",
+      "Diyaframı kısarak ışığı azaltıp kontrastı artırmak"
+     ],
+     "a": 4,
+     "e": "Saydam canlı örneklerde aşırı ışık kontrastı düşürür; diyafram (ve kondansör) ayarıyla ışık azaltıldığında hücre sınırları belirginleşir. Aydınlatmayı artırmak sorunu ağırlaştırır; makro vidayla objektifi lamele yaklaştırmak ise lamelin kırılmasına yol açabilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler sınıf anketinde düzenli kahvaltı yapanların dikkat testinden daha yüksek puan aldığını buluyor ve 'Kahvaltı dikkati artırıyor, kanıtladık.' diyor. Öğretmenin bu çıkarımla ilgili yapacağı en uygun yönlendirme hangisidir?",
+     "o": [
+      "Anket sonucunun kesin kanıt olduğunu, bu yüzden araştırmanın tamamlandığını belirtmek",
+      "Kahvaltı yapmayan öğrencilerin verilerini çıkarıp yalnız kahvaltı yapanları incelemek",
+      "Daha çok öğrenciye aynı anketi uygulayınca nedenselliğin kendiliğinden ve kesin olarak kanıtlanacağını söylemek",
+      "Dikkat testinin bilimsel olmadığını, bu nedenle sonucun hiçbir değeri olmadığını vurgulamak",
+      "Birlikteliğin nedensellik olmadığını, uyku gibi başka etkenlerin de rol oynayabileceğini tartıştırmak"
+     ],
+     "a": 4,
+     "e": "Gözlemsel verideki birliktelik (korelasyon) nedensellik değildir; düzenli kahvaltı yapanların uyku düzeni gibi başka özellikleri de farklı olabilir. Örneklemi büyütmek ilişkiyi güçlendirse de karıştırıcı değişkenleri ortadan kaldırmaz; nedensellik için kontrollü deney gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hakan Bey'in öğrencilerinden bir grup, gübrenin fasulye boyuna etkisini incelemek için bir saksıya gübre veriyor, diğer saksıya vermiyor; her saksıda yalnız birer fide bulunuyor. Öğretmenin deney tasarımı için yapacağı en önemli öneri hangisidir?",
+     "o": [
+      "Gübreli saksıyı daha güneşli bir pencerenin önüne taşımak",
+      "Fidelerin boyunu yalnız deneyin son gününde bir kez ölçmek",
+      "Her grupta çok sayıda fide kullanarak deneyi tekrarlı yapmak",
+      "Gübresiz saksıyı deneyden çıkarıp yalnız gübreli fideyi izlemek",
+      "Gübreli saksıya ayrıca daha fazla su vererek büyümeyi hızlandırmak"
+     ],
+     "a": 2,
+     "e": "Tek bireyle yapılan deneyde bireysel farklılıklar sonucu belirleyebilir; tekrar (replikasyon) ve ortalama alma sonuçların güvenirliğini artırır. Gübresiz saksı kontrol grubudur ve çıkarılmamalıdır; ışık ya da su farkı yaratmak yeni karıştırıcı değişkenler ekler.",
+     "l": 2
+    },
+    {
+     "q": "Kuadrat yöntemiyle çayırdaki papatya yoğunluğunu belirleyen öğrencilerin çerçeveleri hep en çok çiçek bulunan yerlere koyduğunu gören öğretmen ne yapmalıdır?",
+     "o": [
+      "Öğrencilerin seçtiği yerlerin en temsilî örnekler olduğunu kabul etmek",
+      "Kuadrat sayısını azaltıp her çerçevede daha uzun süre gözlem yaptırmak",
+      "Yalnız çiçek bulunmayan yerlere kuadrat koyarak sonucu dengelemek",
+      "Kuadrat yöntemini bırakıp alanın tamamındaki çiçekleri saydırmak",
+      "Alanı ızgaraya bölüp kuadrat yerlerini rastgele sayılarla belirletmek"
+     ],
+     "a": 4,
+     "e": "Çerçevenin bilinçli olarak yoğun yerlere konması örnekleme yanlılığı yaratır ve yoğunluğu olduğundan yüksek gösterir. Rastgele koordinatlarla yerleştirme her noktaya eşit seçilme şansı verir. Yalnız boş yerleri seçmek de ters yönde bir yanlılıktır.",
+     "l": 2
+    },
+    {
+     "q": "Bir arazi çalışmasında öğrencilerin toprak altında ve yaprak döküntüsü içinde yaşayan küçük omurgasızları örneklemesi amaçlanıyor. Aşağıdaki düzenek ve yöntem eşleştirmelerinden hangisi bu amaca en uygundur?",
+     "o": [
+      "Transekt hattı: kıyıdan iç kesime doğru ağaç türlerinin sırayla kaydedilmesi",
+      "Atrap (böcek ağı): uçan böceklerin çayır üzerinde süpürülerek yakalanması",
+      "Kuadrat çerçevesi: çayırdaki otsu bitkilerin yüzde örtüsünün kestirilmesi",
+      "Berlese hunisi: ışık ve ısıyla kuruyan toprak örneğindeki canlıların aşağıdaki kaba inmesi",
+      "İşaretle-yeniden yakala: göletteki kurbağaların sayısının hesaplanması"
+     ],
+     "a": 3,
+     "e": "Berlese (Tullgren) hunisinde üstten gelen ışık ve ısı toprak örneğini kurutur; toprak canlıları nemli ve karanlık olan aşağıya doğru inerek huni altındaki kaba düşer. Atrap uçan böcekler, kuadrat bitki örtüsü, transekt ise hat boyunca değişim için uygundur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Funda Hanım'ın öğrencileri okul bahçesindeki bir ağaçta kuş yuvası buluyor. Öğrencilerden biri yuvayı yakından fotoğraflamak için yuvanın bulunduğu dalı kesmeyi öneriyor. Öğretmenin tutumu hangisi olmalıdır?",
+     "o": [
+      "Dalın kesilmesine izin verip yuvayı sınıfta incelemek üzere almak",
+      "Yavruları daha iyi görmek için yuvayı alçak bir dala taşıtmak",
+      "Kuşlar uzaklaşsın diye ağacın çevresinde gürültü yaptırmak",
+      "Yuvaya dokunmadan, uzaktan dürbünle gözlem yaptırmak",
+      "Yuvadaki yumurtalardan birini laboratuvar incelemesi için toplatmak"
+     ],
+     "a": 3,
+     "e": "Arazi etiğinin temel ilkesi canlılara ve yaşam alanlarına zarar vermeden gözlemdir. Yuvaya müdahale ebeveynlerin yuvayı terk etmesine yol açabilir. Dürbün, fotoğraf ve çizimle gözlem hem öğrenme amacını karşılar hem de canlıyı korur.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Recai Bey, öğrencilerine okul bahçesinden yere düşmüş yaprakları 'Yaprak kenarı dişli mi?', 'Damarlar paralel mi?' gibi evet-hayır sorularından oluşan bir anahtar yardımıyla tanımlatıyor. Bu etkinlik en çok hangi beceriyi geliştirir?",
+     "o": [
+      "Bağımsız değişkeni belirleyip kontrol etme",
+      "Verileri grafiğe dönüştürerek yorumlama",
+      "İkili tanı anahtarı kullanarak sınıflama",
+      "Gözlemden hipotez kurup deneyle sınama",
+      "Ölçüm aracıyla nicel veri toplama ve kaydetme"
+     ],
+     "a": 2,
+     "e": "Evet-hayır seçenekleriyle ikiye ayrılarak ilerleyen dikotom (ikili) tanı anahtarı, gözlenebilir özelliklere dayalı sınıflama becerisini geliştirir. Etkinlikte değişken kontrolü, hipotez sınama ya da nicel ölçüm yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Herbaryum hazırlamak isteyen bir biyoloji öğretmeninin öğrencilerine vereceği yönergelerden hangisi doğa koruma ilkesine aykırıdır?",
+     "o": [
+      "Bir türden yalnız çok sayıda bulunduğu yerlerden sınırlı sayıda örnek alın.",
+      "Nadir ve endemik türlerden kökleriyle örnek toplayın.",
+      "Koruma alanlarında bitki toplamak yerine fotoğraf ve çizimle kayıt yapın.",
+      "Her örneğin toplandığı yeri, tarihi ve ortam özelliklerini etikete yazın.",
+      "Toplamadan önce örnekleme yapılacak alan için gerekli izinleri alın."
+     ],
+     "a": 1,
+     "e": "Endemik ve nadir türler sökülerek toplandığında popülasyonları zarar görür; bu türler fotoğraf ve çizimle belgelenmelidir. Bol bulunan türlerden sınırlı örnek alma, izin alma ve etiketleme ise iyi herbaryum uygulamalarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler poşet içine konan jöleye üzüm ve fasulye taneleri yerleştirerek bir hayvan hücresi modeli yapıyor. Öğretmen Pınar Hanım modelin sınırlılıklarını tartıştırmak istiyor. Aşağıdaki yorumlardan hangisi modelin sınırlılığını en doğru ifade eder?",
+     "o": [
+      "Model üç boyutlu olduğu için hücrenin gerçek biçimini hiç yansıtmaz.",
+      "Model durağandır; organel hareketini ve zar geçişlerini göstermez.",
+      "Model hücrenin bir zarla çevrili olduğunu yanlış biçimde gösterir.",
+      "Jöle kullanıldığı için sitoplazmanın varlığını göstermez.",
+      "Model hücrenin içinde organeller bulunduğunu yanlış biçimde gösterir."
+     ],
+     "a": 1,
+     "e": "Jöle modeli hücrenin üç boyutlu olduğunu, zarla çevrili olduğunu ve organel içerdiğini doğru biçimde somutlaştırır; asıl sınırlılığı canlı hücredeki dinamik süreçleri (madde geçişi, sitoplazma akışı) gösterememesidir. Modelin hangi yönleriyle gerçeğe benzemediğini tartışmak model okuryazarlığını geliştirir.",
+     "l": 3
+    },
+    {
+     "q": "Bir araştırma ekibi deneyini planlarken istatistik uzmanıyla görüşerek, anlamlı sonuç almak için gereken en az sayıda deney hayvanını hesaplıyor. Öğretmen Uğur Bey bu örneği sınıfta hangi ilkeyi açıklamak için kullanmalıdır?",
+     "o": [
+      "3R ilkelerinden yerine koyma (replacement)",
+      "3R ilkelerinden iyileştirme (refinement)",
+      "3R ilkelerinden azaltma (reduction)",
+      "Biyoetik ilkelerden özerkliğe saygı",
+      "Biyoetik ilkelerden adalet"
+     ],
+     "a": 2,
+     "e": "Kullanılan hayvan sayısını iyi bir deney tasarımıyla en aza indirmek 3R'deki azaltma ilkesidir. Hayvan yerine hücre kültürü ya da simülasyon kullanmak yerine koyma, ağrı ve stresi azaltmak iyileştirmedir. Özerklik ve adalet insanlarla ilgili biyoetik ilkelerdir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Zerrin Hanım sınıfa şu durumu getiriyor: 'Ayla'nın yaptırdığı genetik testte ciddi bir kalıtsal hastalık riski çıktı. Kardeşi de aynı riski taşıyor olabilir, ama Ayla sonucu kimseyle paylaşmak istemiyor. Doktor kardeşe haber vermeli mi?' Öğrenciler gerekçe göstererek farklı tutumları tartışıyor. Öğretmenin kullandığı yöntem hangisidir?",
+     "o": [
+      "Ahlaki ikilem tartışması",
+      "Laboratuvarda doğrulama deneyi",
+      "Beyin fırtınasıyla kavram listeleme",
+      "Gösterip yaptırma yöntemi",
+      "Düz anlatımla bilgi aktarma"
+     ],
+     "a": 0,
+     "e": "İki değerin (mahremiyet/özerklik ile başkasına zarar vermeme) çatıştığı, tek doğru cevabı olmayan bir durumun gerekçeleriyle tartışılması ahlaki ikilem tartışmasıdır. Amaç öğrencinin akıl yürütmesini geliştirmektir; öğretmen bir görüşü dayatmaz. Beyin fırtınası çok fikir üretmeye dayanır, gerekçeli değer tartışması içermez.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler internette 'Bu bitki çayını içen herkes iki haftada beş kilo veriyor!' diye bir reklam buluyor. Öğretmen öğrencilerin bu iddiayı bilimsel okuryazarlık açısından değerlendirmesini istiyor. Öğrencilerin soracağı en işlevsel soru hangisidir?",
+     "o": [
+      "Etki, çay içmeyen bir kontrol grubuyla karşılaştırılarak sınanmış mı?",
+      "Reklamda kullanılan bitkinin adı halk arasında ne kadar yaygın biliniyor?",
+      "Reklamda kilo veren kişilerin fotoğrafları yeterince etkileyici mi?",
+      "Çayın paketi ve tadı diğer ürünlere göre daha çekici mi?",
+      "Ürünü satan firmanın kaç yıldır piyasada olduğu biliniyor mu?"
+     ],
+     "a": 0,
+     "e": "Bir sağlık iddiasının bilimsel değeri, karşılaştırma (kontrol) grubu bulunan, tekrarlanabilir çalışmalarla desteklenip desteklenmediğine bağlıdır. Fotoğraflar ve bireysel tanıklıklar kanıt yerine geçmez; ürünün tanınırlığı ya da firmanın yaşı da etkililiği göstermez.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Kaya'nın argümanı şöyledir: 'Okul bahçesine kızılçam yerine yerli meşe dikilmeli (1). Çünkü yerli türler bölgedeki böceklere ve kuşlara daha çok besin sağlar (2). Yaptığımız sayımda meşelerde çamlardan iki kat fazla böcek türü bulduk (3). Ancak bahçenin toprağı çok kumluysa meşe iyi gelişmeyebilir (4).' Toulmin modeline göre (4) numaralı ifade hangi öğedir?",
+     "o": [
+      "İddia (claim)",
+      "Veri (data)",
+      "Gerekçe (warrant)",
+      "Çürütücü (rebuttal)",
+      "Destekleyici (backing)"
+     ],
+     "a": 3,
+     "e": "(4) numaralı ifade iddianın geçerli olmayabileceği koşulu belirtir; bu, Toulmin modelinde çürütücüdür. (1) iddia, (3) sayıma dayalı veri, (2) veriyi iddiaya bağlayan gerekçedir. Destekleyici, gerekçenin kendisini güçlendiren daha genel bir bilgi ya da kaynak olurdu.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burcu Hanım, enzim deneyini grup hâlinde yapan öğrencilerden her birinin, grup arkadaşlarının 'görev paylaşımı', 'veri kaydına katkı' ve 'fikirleri dinleme' ölçütlerine göre katkısını puanlamasını istiyor. Bu uygulama hangi değerlendirme türüdür?",
+     "o": [
+      "Öz değerlendirme",
+      "Düzey belirleyici değerlendirme",
+      "Tanılayıcı değerlendirme",
+      "Akran değerlendirmesi",
+      "Standart başarı testi"
+     ],
+     "a": 3,
+     "e": "Öğrencilerin birbirlerinin performansını belirli ölçütlere göre değerlendirmesi akran değerlendirmesidir. Öğrencinin kendi çalışmasını değerlendirmesi öz değerlendirme olurdu. Tanılayıcı değerlendirme öğrenme güçlüklerini ve ön bilgileri belirlemeye yöneliktir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ozan Bey, 'Hücre zarı' ünitesinin ortasında beş soruluk kısa bir yoklama yapıyor; sonuçlara göre osmozu karıştıran öğrenciler için ertesi gün ek bir etkinlik planlıyor. Bu yoklamanın işlevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Düzey belirleyici (özetleyici) değerlendirme",
+      "Biçimlendirici değerlendirme",
+      "Yerleştirme amaçlı değerlendirme",
+      "Not vermeye dayalı dönem sonu değerlendirmesi",
+      "Programın etkililiğini ölçen değerlendirme"
+     ],
+     "a": 1,
+     "e": "Öğrenme süreci içinde yapılan ve sonucu öğretimi düzenlemek için kullanılan değerlendirme biçimlendiricidir. Düzey belirleyici (özetleyici) değerlendirme ünite ya da dönem sonunda not vermek amacıyla yapılır; yerleştirme ise öğretim başlamadan öğrenciyi uygun düzeye yerleştirmeye yöneliktir.",
+     "l": 1
+    },
+    {
+     "q": "'Genetiği değiştirilmiş organizmalarla ilgili farklı görüşleri bilimsel kanıtlar ve etik ilkeler açısından değerlendirir.' kazanımını ölçmek için aşağıdaki görevlerden hangisi en uygundur?",
+     "o": [
+      "GDO kavramının ders kitabındaki tanımını kelimesi kelimesine yazma",
+      "Farklı kaynaklardan derlenen görüşleri karşılaştırıp kanıta dayalı bir karar yazısı yazma",
+      "GDO üretiminde kullanılan araç gereçlerin adlarını listeleme",
+      "GDO ile ilgili beş kavramı sözlükteki anlamlarıyla eşleştirme",
+      "GDO'lu ürünlerin market raflarında hangi bölümde durduğunu belirleme"
+     ],
+     "a": 1,
+     "e": "Kazanımdaki 'değerlendirir' eylemi, ölçütlere dayalı yargıda bulunmayı gerektiren üst düzey bir bilişsel süreçtir. Görüşleri karşılaştırıp gerekçeli karar yazma bu düzeyi yoklar; tanım yazma ve eşleştirme yalnız hatırlama düzeyinde kalır.",
+     "l": 3
+    },
+    {
+     "q": "Sindirim hızına sıcaklığın etkisini araştıran öğrenciler, deneyde kullanmak için okul bahçesinden yakaladıkları bir kurbağayı 'soğukta nasıl davranacağını görmek' amacıyla buzdolabına koymayı öneriyor. Öğretmenin tutumu hangisi olmalıdır?",
+     "o": [
+      "Kurbağayı kısa süreliğine buzdolabına koyup sonra serbest bırakmalarına izin vermek",
+      "Kurbağayı sınıfta bir kavanozda saklayıp dönem boyunca deneylerde kullanmak",
+      "Öneriyi kabul edip deney sonuçlarını sınıfça grafiğe dönüştürmek",
+      "Kurbağa yerine okul bahçesinden yakalanacak başka bir canlıyı denetmek",
+      "Öneriyi reddedip kurbağayı yakalandığı yere bıraktırmak"
+     ],
+     "a": 4,
+     "e": "Canlılara saygı biyoloji öğretiminin değer boyutudur; omurgalı bir hayvanı strese ve zarara uğratacak bir uygulama okul ortamında kabul edilemez. Canlı yaban hayatından alınmamalı, gözlem doğal ortamda ve zarar verilmeden yapılmalıdır. Başka bir canlıyla değiştirmek etik sorunu çözmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nilay Hanım, öğrencilerin elledikleri yüzeylerdeki mikroorganizmaları besiyerli petri kaplarında üretip gözlemlemelerini planlıyor. Aşağıdaki uygulamalardan hangisi biyogüvenlik açısından YANLIŞTIR?",
+     "o": [
+      "Örnek ekildikten sonra petri kabının kapağını bantla kapatmak",
+      "Koloniler belirince kapağı açıp kolonileri koklamak",
+      "Kapları vücut sıcaklığı yerine oda sıcaklığına yakın bir ortamda bekletmek",
+      "Kolonileri kapağı kapalı kabın üzerinden büyüteçle incelemek",
+      "Deney sonunda kapları açmadan uygun yöntemle imha ettirmek"
+     ],
+     "a": 1,
+     "e": "Okulda üretilen bilinmeyen kolonilerde insan için zararlı mikroorganizmalar bulunabilir; bu yüzden ekimden sonra kap açılmaz, koklanmaz ve kapalı hâlde incelenir. Kapağın bantlanması, vücut sıcaklığında üremeyi sevmeyen koşullarda bekletme ve açmadan imha güvenli uygulamalardır.",
+     "l": 3
+    },
+    {
+     "q": "Kan grupları konusunu işleyen öğretmen Cem Bey, öğrencilerin kendi parmaklarından kan alarak kan grubu belirlemesi yerine hazır yapay kan örnekleri ve test serumlarını taklit eden çözeltiler içeren bir kit kullandırıyor. Bu tercihin temel gerekçesi nedir?",
+     "o": [
+      "Kanla bulaşan enfeksiyon riskini ortadan kaldırmak",
+      "Öğrencilerin gerçek kan grubunun hiçbir zaman öğrenilmemesini sağlamak",
+      "Aglütinasyon kavramının yalnız yapay örneklerde gözlenebilmesi",
+      "Gerçek kan örneklerinin mikroskop altında görülememesi",
+      "Kan grubu belirlemenin yalnız hastanelerde yapılabilecek bir işlem olması"
+     ],
+     "a": 0,
+     "e": "Okul laboratuvarında vücut sıvılarıyla çalışmak kan yoluyla bulaşan enfeksiyon riski taşır. Yapay kan kiti, kümeleşme (aglütinasyon) mantığını güvenli biçimde gösterir. Aglütinasyon gerçek kanda da gözlenir; seçimin nedeni güvenliktir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, 19. yüzyılda bir doktorun doğum servisinde hekimlerin elleri yıkandığında lohusa ölümlerinin azaldığını gözlemlediğini, ancak bu önerinin uzun süre meslektaşlarınca kabul görmediğini anlatıyor. Bu örnek bilimin doğasının en çok hangi yönünü vurgular?",
+     "o": [
+      "Bilimsel bilginin kabulü toplumsal ve kültürel bağlamdan etkilenir.",
+      "Bilimsel bilgi deneye dayanmadan yalnız akıl yürütmeyle üretilir.",
+      "Bilim insanları her zaman yeni kanıtları hemen ve itirazsız kabul eder.",
+      "Bilimsel yasalar zamanla kanıtlanarak bilimsel kuramlara dönüşür.",
+      "Gözlem ile çıkarım bilimsel çalışmada aynı anlama gelir."
+     ],
+     "a": 0,
+     "e": "Semmelweis'in el yıkama önerisi gözlemsel verilere dayandığı hâlde dönemin tıp topluluğunun anlayışı ve önyargıları nedeniyle direnişle karşılaştı; bu, bilimin toplumsal-kültürel bağlamdan etkilendiğini gösterir. Yeni kanıtların itirazsız kabul edildiği görüşü örnekle çelişir; yasa-kuram dönüşümü ise ayrı bir yanılgıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, Fleming'in unutulan bir bakteri kültüründe küf çevresinde bakterilerin üremediğini fark edip bunu araştırmasını anlatıyor ve 'Aynı manzarayı başka biri görse fark eder miydi?' diye soruyor. Öğretmen hangi düşünceyi vurgulamaktadır?",
+     "o": [
+      "Bilimsel keşifler yalnız önceden planlanmış deneylerle yapılabilir.",
+      "Bilim insanları gözlemlerinde hayal gücünü hiç kullanmaz.",
+      "Laboratuvar düzensizliği bilimsel keşfin temel koşuludur.",
+      "Rastlantı, ancak bilgili bir gözlemciyle keşfe dönüşür.",
+      "Bir kez yapılan gözlem kesin bir bilimsel yasa oluşturur."
+     ],
+     "a": 3,
+     "e": "Penisilinin keşfi rastlantıyla başlamış, ancak durumu anlamlandırabilen bilgili bir gözlemci sayesinde bilimsel bir buluşa dönüşmüştür. Örnek keşiflerin yalnız planlı deneylerle olduğu görüşünü çürütür; tek bir gözlem de yasa oluşturmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Serkan Bey, öğrencilere yünlü kıyafetlere yapışan dulavratotu (pıtrak) tohumlarını büyüteçle inceletiyor, ardından bu kancalı yapıdan esinlenerek geliştirilmiş cırt cırt bantları gösteriyor ve öğrencilerden başka bir canlı özelliğinden esinlenen ürün tasarlamalarını istiyor. Bu yaklaşım hangisidir?",
+     "o": [
+      "Doğrulama düzeyinde sorgulama",
+      "Ahlaki ikilem tartışması",
+      "Biyomimikri temelli tasarım",
+      "Doğal seçilim simülasyonu",
+      "Kavram karikatürü kullanımı"
+     ],
+     "a": 2,
+     "e": "Canlıların yapı ve işlevlerinden esinlenerek teknolojik çözüm üretmek biyomimikridir; biyoloji ile mühendislik tasarımını birleştiren FeTeMM etkinliklerinde sık kullanılır. Doğrulama sorgulamasında sonucu önceden bilinen bir deney yapılır; burada ise özgün tasarım istenmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aysel Hanım, dolaşım, solunum, sindirim ve boşaltım sistemlerini işlerken her gruptan bir öğrencinin bir sistemi 'uzman grubunda' çalışmasını, sonra kendi ana grubuna dönerek arkadaşlarına öğretmesini istiyor. Bu teknik aşağıdakilerden hangisidir?",
+     "o": [
+      "Akvaryum tartışması",
+      "Altı şapkalı düşünme tekniği",
+      "Birleştirme (jigsaw)",
+      "Kartopu tekniği",
+      "Münazara"
+     ],
+     "a": 2,
+     "e": "Konunun parçalara bölünüp uzman gruplarında öğrenildiği, ardından ana gruplarda akranlara öğretildiği işbirlikli öğrenme tekniği birleştirmedir (jigsaw). Münazara karşıt görüşlerin savunulmasına, kartopu ise fikirlerin giderek büyüyen gruplarda birleştirilmesine dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler kapalı bir kaptaki yeşil yaprakların ortamındaki karbondioksit değişimini bir sensör ve veri kaydedici ile ölçüyor; bilgisayar ekranında anlık grafik oluşuyor. Öğretmenin bu etkinlikte öncelikle üzerinde durması gereken nedir?",
+     "o": [
+      "Öğrencilerin sensörün iç devre yapısını ayrıntılı biçimde ezberlemesi",
+      "Verilerin el ile tekrar tabloya yazılmasının gereksiz olduğunu vurgulaması",
+      "Grafiğin renk ve yazı tipini en çekici biçimde ayarlaması",
+      "Ölçüm bitince bilgisayar dosyasının güvenli biçimde kaydedilmesi",
+      "Işık açılıp kapanınca grafikteki eğim değişiminin yorumlanması"
+     ],
+     "a": 4,
+     "e": "Veri kaydediciler ölçüm yükünü azaltarak öğrencinin zihnini veri yorumlamaya ayırmasını sağlar; asıl öğrenme hedefi, ışıklı ve karanlık koşulda karbondioksit değişimindeki farkı fotosentez ve solunumla açıklamaktır. Cihazın iç yapısı ya da grafiğin görünümü kazanımla ilgili değildir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burak Bey kalp yapısını incelemek için diseksiyon yapmak istiyor. Aşağıdaki seçeneklerden hangisi etik açıdan en uygun olanıdır?",
+     "o": [
+      "Kasaptan, gıda amacıyla kesilmiş bir koyunun kalbini temin etmek",
+      "Ders için canlı bir tavşan satın alıp laboratuvarda uyutmak",
+      "Okul bahçesinden yakalanan kurbağaların kalbini çıkarmak",
+      "Her öğrencinin ayrı bir canlı hayvan getirmesini istemek",
+      "Bölgedeki koruma altındaki bir türden örnek toplamak"
+     ],
+     "a": 0,
+     "e": "Gıda zincirinde zaten kullanılan bir hayvanın organı, ders için ek bir hayvanın öldürülmesini gerektirmez; bu yüzden etik açıdan en uygun seçenektir. Ders amacıyla canlı hayvan öldürmek ya da yaban hayatından ve koruma altındaki türlerden örnek almak canlılara saygı ilkesine aykırıdır.",
+     "l": 2
+    },
+    {
+     "q": "Sıcaklığın enzim etkinliğine etkisini inceleyen öğrencilerin çizdiği grafikte sıcaklık dikey eksene, köpük yüksekliği yatay eksene yerleştirilmiş. Öğretmenin düzeltmesi gereken nokta hangisidir?",
+     "o": [
+      "Bağımsız değişken olan sıcaklık yatay eksende gösterilmelidir.",
+      "Enzim deneylerinde grafik yerine yalnız tablo kullanılmalıdır.",
+      "Köpük yüksekliği bağımsız değişken olduğu için yerinde kalmalıdır.",
+      "İki değişken aynı eksende birlikte gösterilmelidir.",
+      "Grafikte eksenlerin adları ve birimleri yazılmamalıdır."
+     ],
+     "a": 0,
+     "e": "Geleneksel olarak deneyde araştırmacının değiştirdiği bağımsız değişken (sıcaklık) yatay eksene, ölçülen bağımlı değişken (köpük yüksekliği) dikey eksene yazılır. Eksen adları ve birimleri her grafikte bulunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci grubunun 'Tuzlu su çimlenmeyi hızlandırır.' hipotezi deney sonucunda desteklenmiyor. Grup üyelerinden biri 'Verileri biraz değiştirip hipotezimize uydurursak raporumuz daha iyi olur.' diyor. Öğretmenin vereceği en uygun yanıt hangisidir?",
+     "o": [
+      "Verileri değiştirmenin raporu daha düzenli göstereceği için kabul edilebileceğini belirtmek",
+      "Hipotez tutmadığına göre deneyin tamamen başarısız sayılacağını söylemek",
+      "Hipotezi deney bittikten sonra sonuçlara göre yeniden yazmalarını önermek",
+      "Desteklenmeyen hipotezin de bulgu olduğunu, verilerin aynen raporlanacağını söylemek",
+      "Uygun olmayan ölçümleri gerekçe göstermeden silmelerini önermek"
+     ],
+     "a": 3,
+     "e": "Bilimsel dürüstlük gereği veriler değiştirilmez ya da seçici olarak silinmez; hipotezin desteklenmemesi de bilgi üretir ve yeni sorulara yol açar. Hipotezi sonuca göre sonradan yazmak da bilimsel süreci çarpıtır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Merve Hanım deney raporu olarak şu başlıklardan oluşan bir şablon kullanıyor: 'Başlangıç sorularım', 'Yaptığım testler', 'Gözlemlerim', 'İddialarım', 'Kanıtlarım', 'Başkaları ne diyor?', 'Düşüncelerim nasıl değişti?'. Bu şablon hangi yaklaşıma özgüdür?",
+     "o": [
+      "Geleneksel 'amaç-malzeme-yöntem-sonuç' rapor biçimi",
+      "Gowin'in V diyagramının yalnız kavramsal tarafı",
+      "Bilimsel yazma aracı (Science Writing Heuristic) yaklaşımı",
+      "Doğrulama düzeyinde sorgulama föyü",
+      "Bütüncül dereceli puanlama anahtarı"
+     ],
+     "a": 2,
+     "e": "Soru, iddia ve kanıt başlıklarının yanında öğrencinin kendi düşüncesindeki değişimi yansıtmasını isteyen şablon, argümantasyona dayalı Bilimsel Yazma Aracı (SWH) yaklaşımının öğrenci şablonudur. Geleneksel rapor biçiminde iddia-kanıt ilişkisi ve düşünce değişimi bölümü yoktur.",
+     "l": 3
     }
    ]
   },
@@ -1984,6 +2374,396 @@
      ],
      "a": 0,
      "e": "Tek yumurta ikizleri aynı genotipe sahiptir; aralarındaki farklar büyük ölçüde çevresel etkilerden kaynaklanır. Fenotip = genotip + çevre etkileşimi ilişkisi, 'farklı görünüş = farklı gen' çıkarımını düzeltir; boyun yalnızca çevreye bağlı olduğu düşüncesi de öteki uçtaki yanlıştır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Barış 'Hücre neden bölünüyor ki? Bölünmek yerine sürekli büyüse ve dev bir hücre olsa daha kolay olmaz mı?' diye soruyor. Öğretmenin bu düşünceyi sorgulatmak için yaptıracağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Ders kitabındaki hücre çizimlerini renklendirip organellerin adlarını yazmak",
+      "Mitoz evrelerinin adlarını sırasıyla ezberleyip kartlara yazdırmak",
+      "Farklı canlıların hücre sayılarını internetten bulup listelemek",
+      "Hücre bölünmesini anlatan bir metni okuyup özetini çıkarmak",
+      "Farklı boyuttaki agar küplerinde boyanın merkeze ulaşma oranını karşılaştırmak"
+     ],
+     "a": 4,
+     "e": "Agar küpleri etkinliği büyüyen bir hücrede hacmin yüzeyden daha hızlı arttığını, bu yüzden madde alışverişinin merkeze yetişemediğini somut olarak gösterir; yüzey/hacim oranı hücre büyüklüğünü sınırlar. Diğer seçenekler bilgi aktarımına dayanır ve öğrencinin düşüncesiyle çelişen bir kanıt sunmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Gizem 'Bitki hücresinin çevresindeki hücre duvarı bir kale duvarı gibi her şeyi dışarıda tutar; maddeler hücreye giremez.' diyor. Öğretmenin vurgulaması gereken bilgi hangisidir?",
+     "o": [
+      "Hücre duvarı yalnız su moleküllerini geçirir, diğer tüm maddeleri tutar.",
+      "Bitki hücrelerinde hücre zarı bulunmadığından duvar seçici geçirgen olur.",
+      "Duvar büyük ölçüde tam geçirgendir; seçiciliği hücre zarı sağlar.",
+      "Hücre duvarı yalnız gece açılan özel kapılar aracılığıyla madde geçirir.",
+      "Bitki hücreleri madde alışverişini yalnız kloroplastlar aracılığıyla yapar."
+     ],
+     "a": 2,
+     "e": "Selülozdan yapılmış hücre duvarı destek ve koruma sağlar ancak çoğu maddeyi geçirir (tam geçirgendir); hangi maddenin hücreye gireceğini hücre zarı belirler. Bitki hücresinde hücre zarının bulunmadığı ise ayrı ve yaygın bir yanılgıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arda 'Bakterilerde çekirdek olmadığı için DNA da yoktur; DNA yalnız çekirdekte bulunur.' diyor. Bu yanılgıyı düzelten bilgi hangisidir?",
+     "o": [
+      "Bakteriler kalıtım için DNA yerine yalnız protein kullanır.",
+      "Bakterilerin DNA'sı hücre duvarının içine gömülü olarak bulunur.",
+      "Bakterilerin DNA'sı zarla çevrili olmadan sitoplazmada bulunur.",
+      "Bakterilerde DNA yalnız bölünme sırasında geçici olarak oluşur.",
+      "Bakteriler canlı olmadığı için kalıtım maddesine gerek duymaz."
+     ],
+     "a": 2,
+     "e": "Prokaryot hücrelerde çekirdek zarı yoktur; kalıtım maddesi sitoplazmadaki çekirdek bölgesinde bulunur. Bütün hücreli canlılar kalıtım maddesi olarak DNA taşır; bakteriler de canlıdır ve bölünmeden önce DNA'larını eşler.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kerem 'Erkek çocuklar bütün özelliklerini babalarından, kız çocuklar annelerinden alır.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanabileceği en uygun örnek hangisidir?",
+     "o": [
+      "Kızların genellikle annelerine, oğulların babalarına benzediğini gösteren aile fotoğrafları",
+      "Renk körlüğü genini taşıyan bir anneden oğluna X kromozomuyla aktarılan özellik",
+      "Erkek çocuğun boyunun babasıyla aynı olduğu bir aile örneği",
+      "Kız çocuğun saç renginin annesine benzediği bir aile örneği",
+      "Sporcu bir babanın oğlunun da spora ilgi duyduğu bir aile örneği"
+     ],
+     "a": 1,
+     "e": "Erkek çocuk X kromozomunu annesinden alır; X'e bağlı renk körlüğü bu yüzden çoğunlukla anneden oğula geçer. Her çocuk kromozomlarının yarısını anneden, yarısını babadan alır. Seçilmiş benzerlik örnekleri yanılgıyı pekiştirir; spora ilgi kalıtsal bir özellik örneği değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Simge 'Aynı anne ve babadan doğan kardeşler aynı genleri aldıkları için genetik olarak birbirinin aynısıdır; tek fark yaşlarıdır.' diyor. Öğretmenin açıklamasında yer alması gereken temel bilgi hangisidir?",
+     "o": [
+      "Kardeşler arasındaki farkların tamamı beslenme ve çevre koşullarından kaynaklanır.",
+      "Mayozdaki parça değişimi ve bağımsız dağılım gametleri farklılaştırır.",
+      "Büyük kardeş anne ve babanın genlerini daha fazla, küçük kardeş daha az alır.",
+      "Mitoz bölünme sırasında oluşan mutasyonlar kardeşleri birbirinden ayırır.",
+      "Kardeşlerin genetik yapısı doğum sırasına göre önceden belirlenmiş bir düzenle değişir."
+     ],
+     "a": 1,
+     "e": "Krossing over ve homolog kromozomların bağımsız dağılımı sayesinde her gamet farklı alel kombinasyonu taşır; bu yüzden tek yumurta ikizleri dışındaki kardeşler genetik olarak farklıdır. Çevre de etkilidir ancak farkların tek kaynağı değildir; mitozdaki mutasyonlar vücut hücrelerinde olur ve kardeş farklılığını açıklamaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Nehir 'Dedemin mavi gözleri bana kanımdan geçti; kan bağı olan kişilerin özellikleri kanla aktarılır.' diyor. Bu yanılgının en olası kaynağı hangisidir?",
+     "o": [
+      "Ders kitaplarında kromozomların X biçiminde çizilmesi",
+      "Öğretmenin hücreyi fabrika benzetmesiyle anlatması",
+      "Günlük dildeki 'kan bağı' gibi ifadeler",
+      "Mikroskopla kan hücrelerinin incelenmiş olması",
+      "Mendel'in bezelye deneylerinin derste işlenmesi"
+     ],
+     "a": 2,
+     "e": "'Kan bağı', 'kanında var' gibi deyimler kalıtımın kanla aktarıldığı izlenimini verir; oysa kalıtım üreme hücrelerindeki DNA ile olur. Günlük dil biyoloji yanılgılarının başlıca kaynaklarındandır. Kromozom çizimleri farklı bir yanılgıya (hep X biçimi) yol açar.",
+     "l": 1
+    },
+    {
+     "q": "Klonlama konusunda öğrenci Ece 'Bir insanı klonlarsak klonu aynı yaşta, aynı anılara ve aynı kişiliğe sahip olarak hemen ortaya çıkar.' diyor. Öğretmenin düzeltmesi gereken bilgi hangisidir?",
+     "o": [
+      "Klonun yalnız genleri aynıdır; gelişimi baştan başlar, yaşantısı farklıdır.",
+      "Klonlama yalnız bitkilerde yapılabilir; hayvanlarda klonlama hiç başarılamamıştır.",
+      "Klon bireyin genetik yapısı kaynak bireyden tamamen farklıdır, yalnız görünüşü benzer.",
+      "Klonlar kaynak bireyin anılarını genleri aracılığıyla kısmen taşır.",
+      "Klon bireyler kaynak bireyle aynı anda doğmak zorundadır."
+     ],
+     "a": 0,
+     "e": "Klon, kaynak bireyle aynı çekirdek genetiğine sahip ancak normal gelişim sürecinden geçen bir bireydir; anılar ve kişilik çevre ve yaşantıyla şekillenir. Tek yumurta ikizleri doğal klonlardır ve yine farklı kişiliklere sahiptir. Hayvanlarda klonlama yapılmıştır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Mete 'DNA yalnız çekirdekte bulunur; hücrenin başka hiçbir yerinde DNA olmaz.' diyor. Öğretmenin bu genellemeyi sorgulatmak için vereceği bilgi hangisidir?",
+     "o": [
+      "Ribozomlar hücredeki DNA'nın büyük bölümünü depolar.",
+      "Hücre zarı, çekirdekteki DNA'nın bir kopyasını taşır.",
+      "Golgi aygıtı DNA üretiminin yapıldığı tek organeldir.",
+      "Mitokondri ve kloroplastın kendi DNA'sı vardır.",
+      "Lizozomlar DNA'yı parçalayarak çekirdeğe geri taşır."
+     ],
+     "a": 3,
+     "e": "Mitokondri ve kloroplast kendi DNA'larını ve ribozomlarını taşır; bu, endosimbiyoz kuramının kanıtlarındandır. Ribozomlar protein sentezler, DNA depolamaz; hücre zarı ve Golgi kalıtım maddesi taşımaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Dilan 'Güneşte çok kalan birinin deri hücrelerinde mutasyon olursa bu mutasyon çocuklarına da geçer.' diyor. Öğretmenin vurgulaması gereken bilgi hangisidir?",
+     "o": [
+      "Mutasyonların tamamı vücudun her hücresine kısa sürede yayılır.",
+      "Deri hücrelerindeki mutasyonlar kan yoluyla üreme organlarına taşınır.",
+      "Güneş ışığının neden olduğu mutasyonlar hiçbir zaman zarar vermez.",
+      "Mutasyonlar yalnız yetişkinlikte oluşur ve kalıtılmaz.",
+      "Yalnız üreme hücrelerinde oluşan mutasyonlar yavrulara aktarılabilir."
+     ],
+     "a": 4,
+     "e": "Vücut (somatik) hücrelerindeki mutasyonlar o bireyde kalır, kanser gibi sonuçlar doğurabilir ama yavrulara geçmez; kalıtılabilen mutasyonlar üreme hücrelerinde ya da onları oluşturan hücrelerde gerçekleşenlerdir. Mutasyonların kanla taşındığı ya da tüm hücrelere yayıldığı fikri yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Yasin 'Yüksek dağlara tırmanan dağcıların kanındaki alyuvar sayısı birkaç hafta içinde artıyor; bu, insanın yüksekliğe karşı evrimleşmesidir.' diyor. Öğretmenin yapması gereken ayrım hangisidir?",
+     "o": [
+      "Doğal seçilim ile yapay seçilim arasındaki uygulama farkı",
+      "Mitoz bölünme ile mayoz bölünme arasındaki farklılık",
+      "Homolog organlar ile analog organlar arasındaki benzerlik",
+      "Baskın alel ile çekinik alel arasındaki etki farkı",
+      "Bireysel fizyolojik uyum ile popülasyondaki evrimsel adaptasyon"
+     ],
+     "a": 4,
+     "e": "Dağcının alyuvar sayısının artması bireysel ve geri dönüşümlü bir fizyolojik uyumdur (iklimlenme); genetik değildir ve yavrulara aktarılmaz. Evrimsel adaptasyon, kalıtsal varyasyonların doğal seçilimle kuşaklar boyunca popülasyonda yaygınlaşmasıdır. Bireylerin evrimleştiği düşüncesi yaygın bir yanılgıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Zehra 'Bitkiler insanlar nefes alabilsin diye oksijen üretir.' diyor. Bu ifade hangi tür düşünmenin örneğidir?",
+     "o": [
+      "Tümdengelimsel akıl yürütme",
+      "Teleolojik düşünme",
+      "Nicel akıl yürütme",
+      "Sistem düşüncesi",
+      "Olasılıklı düşünme"
+     ],
+     "a": 1,
+     "e": "Doğal bir süreci bir amaca ya da başka canlıların ihtiyacına hizmet etmek için gerçekleşiyormuş gibi açıklamak teleolojik düşünmedir. Oksijen, fotosentezde suyun ayrışmasının bir yan ürünüdür; bitki onu insanlar için üretmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ozan 'Fotosentez yalnız yapraklarda yapılır; yaprağı olmayan bir bitki fotosentez yapamaz.' diyor. Öğretmenin bu düşünceyi sorgulatmak için göstereceği en uygun örnek hangisidir?",
+     "o": [
+      "Yeşil gövdesiyle fotosentez yapan bir kaktüs",
+      "Sonbaharda yapraklarını döken bir çınar ağacının dalları",
+      "Toprak altında gelişen bir patates yumrusunun iç kısmı",
+      "Klorofil içermeyen şapkalı bir mantarın gövde kısmı",
+      "Kurutulmuş yapraklardan hazırlanmış bir bitki çayı"
+     ],
+     "a": 0,
+     "e": "Kaktüsün yeşil gövdesindeki hücreler kloroplast içerir ve fotosentez yapar; fotosentez yaprakla değil kloroplast bulunan yeşil dokularla ilgilidir. Mantar fotosentez yapan bir canlı değildir; patates yumrusunun iç kısmında kloroplast bulunmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Tuna 'Yapraklar yeşil olduğuna göre klorofil en çok yeşil ışığı soğurur ve fotosentezde en çok onu kullanır.' diyor. Öğretmenin vereceği doğru açıklama hangisidir?",
+     "o": [
+      "Yaprak yeşil görünür, çünkü klorofil yeşil ışık üretip çevreye yayar.",
+      "Klorofil bütün renklerdeki ışığı eşit oranda soğurur ve yansıtır.",
+      "Yaprağın rengi yalnız topraktan alınan mineralin rengine bağlıdır.",
+      "Klorofil yalnız yeşil ışıkta fotosentez yapabilir, diğer renkler etkisizdir.",
+      "Klorofil yeşil ışığı az soğurup çoğunu yansıttığı için yaprak yeşildir."
+     ],
+     "a": 4,
+     "e": "Bir cismin rengi en çok yansıttığı ışığa bağlıdır. Klorofil en çok kırmızı ve mavi-mor ışığı soğurur; yeşil ışığı ise büyük ölçüde yansıtır. Bu yüzden yeşil ışık altında fotosentez hızı kırmızı ve mavi ışığa göre düşüktür.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Selin, marketteki gübre paketinde 'bitki besini' yazdığını göstererek 'Bitkilerin enerji kaynağı gübredir; gübre verilmezse bitki enerji bulamaz.' diyor. Öğretmenin açıklaması aşağıdakilerden hangisi olmalıdır?",
+     "o": [
+      "Gübre bitkinin hem enerjisini hem de kütlesinin büyük bölümünü tek başına karşılar.",
+      "Bitkiler enerjiyi kökleriyle topraktaki şekerleri emerek doğrudan elde eder.",
+      "Gübre güneş ışığının yerini tutar; gübre verilen bitki ışığa gerek duymaz.",
+      "Bitkiler enerjiyi yalnız yağmur suyunun içindeki çözünmüş besinlerden alır.",
+      "Gübre mineral sağlar; enerji fotosentezle üretilen besinlerden gelir."
+     ],
+     "a": 4,
+     "e": "Gübre azot, fosfor, potasyum gibi mineraller sağlar; bunlar yapı ve düzenleme için gereklidir ama enerji vermez. Bitkinin enerjisi ışık enerjisinin fotosentezle kimyasal enerjiye dönüştürülmesinden gelir. 'Bitki besini' gibi ticari etiketler bu yanılgıyı besleyen bir kaynaktır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aslı Hanım bir meşe ağacı ile üzerinde yaşayan çok sayıda tırtıl ve bu tırtıllarla beslenen birkaç kuştan oluşan bir besin zincirini sayı piramidi olarak çizdiriyor. Öğrencilerden biri 'Piramidin tabanı her zaman en geniş olmalı, bu çizim yanlış.' diyor. Öğretmenin açıklaması hangisi olmalıdır?",
+     "o": [
+      "Sayı piramidi ters olabilir; enerji piramidi ise hep düzgündür.",
+      "Ağaç tek birey olduğu için besin zincirine dâhil edilmemelidir.",
+      "Tırtıllar üretici olduğu için piramidin tabanına yazılmalıdır.",
+      "Sayı piramidi her koşulda düzgündür, bu nedenle tırtıl sayısı yanlış sayılmıştır.",
+      "Kuşlar sayıca en fazla olduğu için piramidin tabanında yer almalıdır."
+     ],
+     "a": 0,
+     "e": "Sayı piramidi birey sayısını gösterir; tek bir ağaç binlerce tırtılı besleyebileceğinden piramit ters ya da düzensiz olabilir. Enerji piramidi ise her basamakta enerji kaybı olduğundan her zaman tabandan tepeye daralır. Tırtıllar birincil tüketicidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Kaan 'Bir ekosistem dengedeyse içindeki popülasyonlar hiç değişmez; doğanın dengesi sabit bir durumdur.' diyor. Öğretmenin vereceği en doğru açıklama hangisidir?",
+     "o": [
+      "Denge dinamiktir; popülasyonlar dalgalanır, topluluk zamanla değişir.",
+      "Dengedeki bir ekosistemde canlılar ürememeye başlar, bu yüzden sayılar sabit kalır.",
+      "Ekosistemler yalnız insan etkisi olduğunda değişir; doğal ekosistemler hiç değişmez.",
+      "Denge durumunda bütün türlerin birey sayıları birbirine eşit olur.",
+      "Denge yalnız üreticilerin sayısı değişmediğinde sağlanır, tüketiciler önemsizdir."
+     ],
+     "a": 0,
+     "e": "Doğadaki denge durağan değil dinamiktir: av-avcı ilişkileri, mevsimler ve kaynak değişimleriyle popülasyonlar belirli bir aralıkta dalgalanır; uzun sürede süksesyonla topluluk yapısı da değişir. Ürememe ya da tür sayılarının eşitlenmesi dengeyi tanımlamaz.",
+     "l": 3
+    },
+    {
+     "q": "Bir gölde kullanılan tarım ilacının sudaki derişimi çok düşük ölçülmesine rağmen, gölün balıklarıyla beslenen yırtıcı kuşlarda yüksek düzeyde bulunuyor. Öğrenci Defne 'İlaç en çok suda ve planktonda olmalı, çünkü ilk onlar karşılaşıyor.' diyor. Öğretmenin açıklayacağı kavram hangisidir?",
+     "o": [
+      "Biyolojik çeşitlilik (bir bölgedeki tür sayısının fazlalığı)",
+      "Süksesyon (topluluğun zaman içinde değişmesi)",
+      "Biyolojik birikim (üst basamaklara doğru derişim artışı)",
+      "Simbiyoz (iki türün birlikte yaşaması)",
+      "Ayrıştırma (ölü maddelerin parçalanması)"
+     ],
+     "a": 2,
+     "e": "Vücuttan atılamayan, yağda çözünen kalıcı maddeler her basamakta çok sayıda besinle alınarak birikir; bu yüzden derişim besin zincirinin üst basamaklarında en yüksektir. Defne ilk karşılaşmayı en yüksek derişimle karıştırmaktadır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Umut 'Arılar çiçeklere bitkilerin üremesine yardım etmek için gider.' diyor. Öğretmenin yanılgıyı düzeltmek için yapacağı açıklama hangisidir?",
+     "o": [
+      "Arılar besin için gider; tozlaşma amaçlanmamış bir sonuçtur.",
+      "Arılar bitkilerin üremesini bilinçli olarak planlayıp yürütür.",
+      "Arılar yalnız polen taşımak için yaşar ve başka bir şeye ihtiyaç duymaz.",
+      "Tozlaşma bitkilerin arılara verdiği bir görevdir.",
+      "Bitkiler arıları polen taşımaları için eğitmiştir."
+     ],
+     "a": 0,
+     "e": "Arılar nektar ve polenle beslenmek için çiçeği ziyaret eder; polen taşınması bu davranışın sonucudur, arının amacı değildir. Öğrencinin ifadesi teleolojik ve antropomorfik bir açıklamadır; karşılıklı yarar evrimsel süreçte şekillenmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ilgaz 'Nefes alırken akciğerlerimiz kendi kendine şişerek havayı içeri çeker.' diyor. Öğretmenin bu yanılgıyı düzeltmek için öğrencilerine yaptıracağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Elleri göğüs ve karında, derin soluk alırken hareketi hissetmeleri",
+      "Akciğerin bölümlerinin adlarını ezberleyip bir şema üzerine yazmaları",
+      "Soluk alma sayılarını bir dakika boyunca sayıp tabloya kaydetmeleri",
+      "Akciğer hastalıklarıyla ilgili bir broşür hazırlayıp sınıfa asmaları",
+      "Solunum sisteminin organlarını büyüklüklerine göre sıralamaları"
+     ],
+     "a": 0,
+     "e": "Akciğerlerde kas dokusu bulunmaz; soluk alma diyafram ve kaburgalar arası kasların kasılmasıyla göğüs boşluğunun genişlemesi sonucu olur. Öğrencinin kendi göğüs kafesi ve karın hareketini hissetmesi yanılgıyla çelişen doğrudan bir deneyim sunar.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Mira 'Yediğimiz besinlerin sindirilemeyen kısmı böbreklere gider ve idrarla atılır.' diyor. Öğretmenin düzeltmesi gereken temel bilgi hangisidir?",
+     "o": [
+      "Sindirilemeyen artıklar akciğerlerden soluk verme sırasında dışarı atılır.",
+      "Böbrekler sindirim sisteminin bir parçasıdır ve besinleri doğrudan süzer.",
+      "Sindirilemeyen artıklar kanda birikir ve hiçbir zaman atılmaz.",
+      "Artıklar dışkıyla atılır; idrar kanın böbrekte süzülmesiyle oluşur.",
+      "İdrar, midede sindirilemeyen besinlerin sıvı hâle gelmesiyle oluşur."
+     ],
+     "a": 3,
+     "e": "Sindirim kanalından emilmeyen artıklar kalın bağırsakta dışkı olarak atılır; idrar ise kana geçmiş metabolik atıkların ve fazla suyun böbreklerde süzülmesiyle oluşur. Öğrenci sindirim ile boşaltım sistemlerini karıştırmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Aras 'Soluduğumuz hava tamamen oksijendir; verdiğimiz hava da tamamen karbondioksittir.' diyor. Öğretmenin yapacağı en uygun düzeltme hangisidir?",
+     "o": [
+      "Solunan havanın çoğu karbondioksittir, oksijen çok azdır.",
+      "Solunan hava yalnız oksijen ve su buharından oluşur.",
+      "Verilen havada hiç oksijen bulunmaz, yalnız karbondioksit vardır.",
+      "Verilen hava, solunan havayla bileşim olarak tamamen aynıdır.",
+      "Havanın çoğu azottur; oksijen beşte biri kadardır."
+     ],
+     "a": 4,
+     "e": "Atmosferin büyük kısmı (yaklaşık %78) azot, yaklaşık %21'i oksijendir. Verilen havada oksijen oranı azalmış, karbondioksit oranı artmıştır; ancak verilen havada hâlâ önemli miktarda oksijen bulunur (bu yüzden suni solunum mümkündür).",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen 'Mitokondri hücrenin enerji santralidir.' benzetmesini kullandıktan sonra öğrenci Ayşe 'Mitokondri hiçbir şey almadan kendi kendine enerji üretiyor.' diyor. Öğretmenin bu durumda yapması gereken en uygun açıklama hangisidir?",
+     "o": [
+      "Benzetmenin tamamen doğru olduğunu, mitokondrinin enerji ürettiğini onaylamak",
+      "Mitokondrinin enerjiyi güneş ışığından doğrudan aldığını açıklamak",
+      "Mitokondrinin hücrede yalnız depolama görevi yaptığını belirtmek",
+      "Mitokondrinin besindeki enerjiyi ATP'ye dönüştürdüğünü vurgulamak",
+      "Benzetmeyi hiç açıklamadan bir sonraki konuya geçmek"
+     ],
+     "a": 3,
+     "e": "Benzetmelerin bozulduğu noktalar açıkça belirtilmelidir. Mitokondri, oksijenli solunumla besinlerdeki kimyasal bağ enerjisini ATP'ye aktarır; enerji dönüştürülür, üretilmez. Işık enerjisini kullanan organel kloroplasttır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen, 'Bitkiler büyük kütlelerini topraktan alır.' diyen öğrencilere 5 yıl boyunca toprak kütlesinin neredeyse hiç azalmadığı söğüt deneyinin sonuçlarını gösteriyor. Öğrenci Tarık ise 'Bu deney yanlış yapılmıştır, toprak tartılırken hata olmuştur.' diyerek görüşünü değiştirmiyor. Chinn ve Brewer'ın aykırı veriye verilen tepkiler sınıflamasına göre Tarık'ın tepkisi hangisidir?",
+     "o": [
+      "Kuramı değiştirme",
+      "Veriyi reddetme",
+      "Veriyi yeniden yorumlama",
+      "Kuramda çevresel değişiklik yapma",
+      "Veriyi kabul edip kuramı yeniden kurma"
+     ],
+     "a": 1,
+     "e": "Aykırı verinin geçerliğini, deneyin hatalı yapıldığını öne sürerek sorgulamak 'reddetme' tepkisidir. Yeniden yorumlamada veri kabul edilir ama mevcut kurama uyacak biçimde açıklanır; kuram değişikliği ise kavramsal değişimin gerçekleştiğini gösterir. Bu tepkiler, bilişsel çatışmanın her zaman kavramsal değişim doğurmadığını gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hande Hanım, fotosentez yanılgılarını gidermeye yönelik etkinliklerden hemen sonra yaptığı testte başarı gördü; ancak kavramsal değişimin kalıcı olup olmadığını öğrenmek istiyor. Yapması gereken en uygun uygulama hangisidir?",
+     "o": [
+      "Testin hemen ardından aynı soruları yeniden sorup sonuçları karşılaştırmak",
+      "Öğrencilere yanılgılarının giderildiğini düşünüp düşünmediklerini sormak",
+      "Testte başarılı olan öğrencileri kalıcı öğrenmiş saymak",
+      "Birkaç ay sonra aynı kavramları yoklayan bir testi yeniden uygulamak",
+      "Yalnız ünite sonundaki sınavın not ortalamasına bakmak"
+     ],
+     "a": 3,
+     "e": "Kavram yanılgıları dirençlidir ve zamanla geri dönebilir; kalıcılık, belirli bir süre sonra uygulanan gecikmiş (izleme) testle anlaşılır. Hemen yapılan tekrar test kısa süreli belleği ölçer; öğrencinin kendi algısı ise nesnel bir kanıt değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Murat 'Vücudumuzdaki her hücrenin bir çekirdeği vardır; çekirdeksiz hücre yaşayamaz.' diyor. Öğretmenin bu genellemeyi sorgulatmak için vereceği örnek hangisidir?",
+     "o": [
+      "Birden çok çekirdek taşıyan iskelet kası hücreleri",
+      "Uzun uzantıları bulunan sinir hücreleri",
+      "Olgun memeli alyuvarları",
+      "Yassı ve çok katlı deri epitel hücreleri",
+      "Büyük sitoplazmalı yumurta hücreleri"
+     ],
+     "a": 2,
+     "e": "Memelilerde olgun alyuvarlar çekirdeklerini kaybeder ve bölünemez; yaklaşık birkaç ay yaşayıp yenilenir. Bu örnek 'her hücrede çekirdek vardır' genellemesini çürütür. Çok çekirdekli kas hücreleri ise farklı bir istisnadır ama öğrencinin iddiasını çürütmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Selim 'Chihuahua ile Kangal o kadar farklı ki kesinlikle ayrı türlerdir.' diyor. Öğretmenin tür kavramına ilişkin vurgulaması gereken ölçüt hangisidir?",
+     "o": [
+      "Görünüşleri birbirine çok benzeyen canlılar her zaman aynı türdendir.",
+      "Çiftleşip verimli döl verebilen bireyler aynı türdendir.",
+      "Aynı bölgede yaşayan canlıların tamamı aynı türe aittir.",
+      "Boyutları farklı olan canlılar her zaman farklı türlere aittir.",
+      "Aynı besinle beslenen canlılar aynı tür olarak sınıflandırılır."
+     ],
+     "a": 1,
+     "e": "Biyolojik tür kavramına göre birbiriyle çiftleşip verimli döl verebilen bireyler aynı türdendir; köpek ırkları yapay seçilimle oluşmuş, aynı türe ait çeşitlerdir. Görünüş benzerliği ya da farklılığı tür belirlemede tek başına ölçüt değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Leyla 'Enzimler yalnız mide ve bağırsakta bulunur; besinleri sindirmekten başka işleri yoktur.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için yaptıracağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Sindirim organlarının şemasını çizdirip enzimlerin adlarını yazdırmak",
+      "Midede salgılanan enzimlerin adlarını ezberletip sınav yapmak",
+      "Patates ya da ciğeri hidrojen peroksite koyup köpürmeyi gözletmek",
+      "Ağızda başlayan sindirimi anlatan bir video izletmek",
+      "Sindirim sistemi hastalıklarına ilişkin bir araştırma ödevi vermek"
+     ],
+     "a": 2,
+     "e": "Bitki ve hayvan dokularındaki katalaz enzimi hidrojen peroksiti su ve oksijene ayırır; köpürme, enzimlerin sindirim sistemi dışındaki hücrelerde de bulunduğunu ve farklı tepkimeleri hızlandırdığını gösterir. Diğer seçenekler yanılgıyla çelişen bir kanıt sunmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Nur 'Saksıdaki bitkiyi her gün bol bol sularsam daha hızlı büyür; su ne kadar çok olursa o kadar iyi.' diyor. Öğretmenin aşırı sulamanın köke verdiği zararı açıklarken vurgulaması gereken temel bilgi hangisidir?",
+     "o": [
+      "Kökler yalnız tutunma organıdır; suyun fazlası ya da azı onları hiç etkilemez.",
+      "Bitkiler suyu yalnız yapraklarından alır, topraktaki su köklere ulaşmaz.",
+      "Fazla su kökleri hemen fotosentez yapmaya zorlar ve kökler yorulur.",
+      "Kökler de solunum yapar; su dolu toprakta oksijen azalır.",
+      "Su miktarı arttıkça bitkinin kütlesi aynı oranda doğrudan artar."
+     ],
+     "a": 3,
+     "e": "Kök hücreleri klorofil içermez ve enerjilerini oksijenli solunumla sağlar; toprak boşluklarının suyla dolması oksijeni azaltır ve kök çürümesine yol açar. Bu örnek, bitkilerin her hücresinin solunum yaptığını ve köklerin yalnız tutunma organı olmadığını gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Doruk 'Ekmek mayası toz hâlinde satılan bir kimyasaldır; canlı değildir.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için yaptıracağı en uygun etkinlik hangisidir?",
+     "o": [
+      "Maya paketinin üzerindeki içerik bilgisini okuyup deftere yazmak",
+      "Ilık ve kaynar şekerli suda mayanın gaz çıkışını karşılaştırmak",
+      "Mayanın tarihçesini anlatan bir metin okuyup özetlemek",
+      "Mayayı farklı kaplara bölüp kütlelerini tartmak",
+      "Mayanın rengini ve kokusunu diğer tozlarla karşılaştırmak"
+     ],
+     "a": 1,
+     "e": "Ilık şekerli suda maya hücreleri şekeri kullanarak karbondioksit üretir; kaynar suda ise ölen hücreler gaz üretmez. Sıcaklıkla ortadan kalkan bu etkinlik, mayanın canlı tek hücreli bir mantar olduğunu gösteren karşılaştırmalı bir kanıt sunar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki öğrenci ifadeleri veriliyor:\nI. 'Virüsler bizi hasta etmek ister, bu yüzden vücudumuza saldırır.'\nII. 'Bitkiler gündüz fotosentez, gece yalnız solunum yapar.'\nIII. 'Kalp bizi çok sevdiği için hiç yorulmadan çalışır.'\nBu ifadelerden hangileri canlılara ya da organlara insana özgü niyet ve duygu yükleyen antropomorfik bir yanılgı içerir?",
+     "o": [
+      "Yalnız I",
+      "Yalnız II",
+      "I ve II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 3,
+     "e": "I. ifadede virüse 'istemek', III. ifadede kalbe 'sevmek' gibi insana özgü niyet ve duygular yüklenmiştir; bunlar antropomorfik ifadelerdir. II. ifade de yanlıştır (bitkiler gündüz de solunum yapar) ancak bir niyet ya da duygu yüklemesi içermez; bu, olgusal bir yanılgıdır.",
      "l": 3
     }
    ]
