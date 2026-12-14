@@ -8,6 +8,7 @@ import '../core/badges.dart';
 import '../core/content.dart';
 import 'help_screen.dart';
 import 'day_night.dart';
+import 'exam_editor.dart';
 import 'exam_picker.dart';
 import 'guide_screens.dart';
 import 'pro_screen.dart';
@@ -132,7 +133,7 @@ class ProfileScreen extends StatelessWidget {
         const AdSlot.card(AdPage.profile, padding: EdgeInsets.only(top: 14)),
         SectionTitle(tr('Ayarlar')),
         _Settings([
-        _Setting(icon: Icons.school_outlined, title: tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamPicker.open(context)),
+        _Setting(icon: Icons.school_outlined, title: tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamEditor.open(context)),
         _Setting(
           icon: Icons.event_outlined,
           title: tr('Sınav tarihi'),

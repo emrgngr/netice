@@ -342,6 +342,38 @@ class Progress extends ChangeNotifier {
     return true;
   }
 
+  /// Sınavı Sınavlarım'a ekler; [at] verilirse o sıraya (geri almada eski yerine).
+  void addExam(String id, {int? at}) {
+    if (exams.contains(id)) return;
+    if (at == null || at < 0 || at > exams.length) {
+      exams.add(id);
+    } else {
+      exams.insert(at, id);
+    }
+    _changed();
+  }
+
+  /// Sınavı kaldırır. Son kalan sınav kaldırılamaz (false döner).
+  bool removeExam(String id) {
+    if (!exams.contains(id)) return true;
+    if (exams.length == 1) return false;
+    exams.remove(id);
+    if (activeExam == id) activeExam = exams.first;
+    _changed();
+    return true;
+  }
+
+  /// Sürükleyerek sıralama: [from] sırasındaki sınavı [to] sırasına taşır
+  /// ([to], sınav listeden çıkarıldıktan sonraki sıradır: onReorderItem kuralı).
+  void moveExam(int from, int to) {
+    if (from < 0 || from >= exams.length) return;
+    to = to.clamp(0, exams.length - 1);
+    if (to == from) return;
+    final id = exams.removeAt(from);
+    exams.insert(to, id);
+    _changed();
+  }
+
   void setExamDate(String id, DateTime d) {
     examDates[id] = dayKey(d);
     _changed();

@@ -9,6 +9,7 @@ import '../core/progress.dart';
 import 'daily_pack_screen.dart';
 import 'duel_screen.dart';
 import 'exam_day_screen.dart';
+import 'exam_editor.dart';
 import 'exam_picker.dart';
 import 'focus_screen.dart';
 import 'hap_screen.dart';
@@ -106,7 +107,7 @@ class HomeScreen extends StatelessWidget {
         SectionTitle(tr('Zayıf konu radarı'), action: tr('Teste başla'), onAction: () => _weakTest(context, p, weak)),
         TileGrid(phone: 2, wide: 3, minTile: 130, children: [for (final t in weak) _WeakRow(topic: t, rate: p.topicRate(t.id)!)]),
       ],
-      SectionTitle(tr('Sınavlarım'), action: tr('Düzenle'), onAction: () => ExamPicker.open(context)),
+      SectionTitle(tr('Sınavlarım'), action: tr('Düzenle'), onAction: () => ExamEditor.open(context)),
       _ExamGrid(p: p),
       const SizedBox(height: 12),
       TileGrid(phone: 2, wide: 2, minTile: 130, children: [
@@ -497,9 +498,29 @@ class _ExamGrid extends StatelessWidget {
   final Progress p;
   const _ExamGrid({required this.p});
 
+  /// Karttaki ✕: sınavı kaldırır, altta "Geri al" çıkar.
+  void _remove(BuildContext context, String id) {
+    final at = p.exams.indexOf(id);
+    final wasActive = p.activeExam == id;
+    if (!p.removeExam(id)) return;
+    final m = ScaffoldMessenger.of(context);
+    m.hideCurrentSnackBar();
+    m.showSnackBar(SnackBar(
+      content: Text(tr('{0} kaldırıldı', [Content.exam(id).name])),
+      action: SnackBarAction(
+        label: tr('Geri al'),
+        onPressed: () {
+          p.addExam(id, at: at);
+          if (wasActive) p.setActiveExam(id);
+        },
+      ),
+    ));
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = context.c;
+    final one = p.exams.length == 1;
     return LayoutBuilder(builder: (context, box) {
       final w = (box.maxWidth - 12) / 2;
       return Wrap(spacing: 12, runSpacing: 12, children: [
@@ -507,7 +528,7 @@ class _ExamGrid extends StatelessWidget {
           SizedBox(
             width: w,
             child: SCard(
-              padding: const EdgeInsets.all(14),
+              padding: const EdgeInsets.fromLTRB(14, 8, 6, 14),
               color: id == p.activeExam ? c.accSoft : null,
               onTap: () => p.setActiveExam(id),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -515,16 +536,51 @@ class _ExamGrid extends StatelessWidget {
                   Expanded(
                     child: Text(Content.exam(id).name, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
                   ),
-                  Text('${p.daysLeft(id)} g', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: c.accInk)),
+                  Text(tr('{0} g', [p.daysLeft(id)]), style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700, color: c.accInk)),
+                  if (!one)
+                    IconButton(
+                      tooltip: tr('Kaldır'),
+                      visualDensity: VisualDensity.compact,
+                      constraints: const BoxConstraints(minWidth: 34, minHeight: 34),
+                      padding: EdgeInsets.zero,
+                      onPressed: () => _remove(context, id),
+                      icon: Icon(Icons.close_rounded, size: 18, color: c.sub),
+                    )
+                  else
+                    const SizedBox(width: 8, height: 34),
                 ]),
-                const SizedBox(height: 10),
-                Bar(value: p.examProgress(id)),
-                const SizedBox(height: 6),
-                Text(Content.exam(id).hasContent ? tr('%{0} tamamlandı', [(p.examProgress(id) * 100).round()]) : tr('İçerik yakında'),
-                    style: TextStyle(fontSize: 12, color: c.sub)),
+                const SizedBox(height: 4),
+                Padding(
+                  padding: const EdgeInsets.only(right: 8),
+                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                    Bar(value: p.examProgress(id)),
+                    const SizedBox(height: 6),
+                    Text(Content.exam(id).hasContent ? tr('%{0} tamamlandı', [(p.examProgress(id) * 100).round()]) : tr('İçerik yakında'),
+                        style: TextStyle(fontSize: 12, color: c.sub)),
+                  ]),
+                ),
               ]),
             ),
           ),
+        // Tek dokunuşla sınav ekleme: düzenleme ekranı arama kutusu açık gelir.
+        SizedBox(
+          width: w,
+          child: SCard(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 22),
+            color: c.card,
+            onTap: () => ExamEditor.open(context, search: true),
+            child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              Container(
+                width: 30,
+                height: 30,
+                decoration: BoxDecoration(color: c.btn, shape: BoxShape.circle),
+                child: const Icon(Icons.add_rounded, size: 20, color: Colors.white),
+              ),
+              const SizedBox(width: 10),
+              Flexible(child: Text(tr('Sınav ekle'), style: TextStyle(fontWeight: FontWeight.w800, color: c.accInk))),
+            ]),
+          ),
+        ),
       ]);
     });
   }
