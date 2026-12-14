@@ -33,7 +33,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 HERE = os.path.dirname(os.path.abspath(__file__))
 LISANS = 'CC BY 2.0 FR'
 ADRES = 'tatoeba.org'
-SINIR = 1000  # ders başına en çok soru (2026-12: 400 → 1000; eski sorular yerinde kalır)
+SINIR = 3000  # ders başına en çok soru (2026-12: 400 → 1000 → 3000; eski sorular yerinde kalır)
 CJK = {'cmn', 'jpn'}
 
 DILLER = json.load(open(os.path.join(HERE, 'tatoeba_diller.json'), encoding='utf-8'))

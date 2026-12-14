@@ -9,7 +9,7 @@
 
 ## 1. This practice set and Tatoeba
 
-The 1000 questions in this topic are built from real Spanish–English sentence pairs from **Tatoeba** (tatoeba.org), an open multilingual sentence database created by volunteers. Tatoeba sentences are shared under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR), which allows use in commercial apps as long as the source and contributors are credited. That is why the source line under every question gives the Tatoeba numbers of both sentences and the usernames of the contributors.
+The 3000 questions in this topic are built from real Spanish–English sentence pairs from **Tatoeba** (tatoeba.org), an open multilingual sentence database created by volunteers. Tatoeba sentences are shared under the Creative Commons Attribution 2.0 France licence (CC BY 2.0 FR), which allows use in commercial apps as long as the source and contributors are credited. That is why the source line under every question gives the Tatoeba numbers of both sentences and the usernames of the contributors.
 
 Pairs were selected when at least one side was written by a native speaker, the sentences had no negative community rating, and they were 3–18 words long (4–30 characters in Chinese and Japanese). Questions are grouped into three levels: short everyday sentences (easy), medium sentences (medium) and longer sentences with clauses, modals or several tenses (hard). In half of the questions you find the English meaning of a Spanish sentence; in the other half you find the Spanish version of an English sentence.
 
