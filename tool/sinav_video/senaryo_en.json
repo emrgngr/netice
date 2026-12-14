@@ -4,7 +4,7 @@
   "bolum": "CHAPTER {0}",
   "kapak_alt": "Introduction and user guide",
   "kapak_rozet": "200,000+ QUESTIONS",
-  "slogan": "Read. Solve. See the results.",
+  "slogan": "Read. Solve. See the result.",
   "maddeler": [
    "Free to download",
    "No account needed",
@@ -21,7 +21,7 @@
    "partly",
    "no"
   ],
-  "_kaynak": "e12c183a57"
+  "_kaynak": "91694b0a99"
  },
  "kisa": [
   {
@@ -29,7 +29,7 @@
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "200,000+ QUESTIONS.\nALL EXAMS.",
-   "metin": "More than thirty-seven thousand questions, over four hundred topics; the exams of Turkey and the world, all in one app: Netice Sınav.",
+   "metin": "More than two hundred thousand questions, over four hundred ninety topics; exams from Turkey and around the world, all in one app: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "39819880c2"
+   "_kaynak": "eda69deec1"
   },
   {
    "id": "k_ozet",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Welcome to Netice Sınav. In this video you'll get to know the app from start to finish, section by section. From KPSS, the public personnel selection exam, to LGS, the high school entrance exam, from YDS, the foreign language proficiency exam, to police and military exams, and international language and university exams; with more than thirty-seven thousand questions, everything you need to prepare is in one app.",
-     "_kaynak": "acf0675f87"
+     "metin": "Welcome to Netice Sınav. In this video you'll get to know the app from start to finish, section by section. From KPSS, the public personnel selection exam, to LGS, the high school entrance exam, from YDS, the foreign language proficiency exam, to police and military exams, and on to international language and university exams: with more than two hundred thousand questions, everything you need for your prep is in a single app.",
+     "_kaynak": "dd095af8a8"
     },
     {
      "id": "d_vaat",
@@ -482,7 +482,7 @@
       "LGS: Science, Revolution History, Religious Culture",
       "23 languages in the language exam"
      ],
-     "metin": "The question bank has passed thirty-seven thousand: over seventeen thousand original questions, plus more than twenty thousand from openly licensed sources. For the LGS, the high school entrance exam, we added Science, Revolution History and Religious Culture. For teacher candidates, there's the MEB Academy Entrance Exam and all twenty-five ÖABT subject knowledge tests. And the YDS foreign language exam covers twenty-three languages.",
+     "metin": "The question bank has passed two hundred thousand: alongside more than ninety-three thousand eight hundred original questions, there are over one hundred eight thousand three hundred questions from openly licensed sources. For LGS, Science, Revolution History and Religious Culture are here; for teacher candidates, the Ministry of Education Academy Entrance Exam and all twenty-five ÖABT subject areas have arrived. And the YDS foreign language exam covers twenty-three languages.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "2988c6c40d"
+     "_kaynak": "7cbefe737d"
     },
     {
      "id": "d_ozet",
@@ -733,6 +733,20 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sure_uyari",
+     "tur": "ekran",
+     "ekran": "tel_98_sure_uyarilari",
+     "ekran_pc": "pc_98_sure_uyarilari",
+     "baslik": "Time alert melodies",
+     "maddeler": [
+      "Alerts at 10, 5 and 1 minute left",
+      "Short melody when time is up",
+      "8 melodies, sound and vibration settings"
+     ],
+     "metin": "Managing your time in timed practice exams just got easier. At ten, five and one minute left, and again when time runs out, a short melody plays and a remaining-time card appears on screen. In your profile, under Time alerts, pick one of eight melodies and set the sound and vibration.",
+     "_kaynak": "a11971ad81"
     },
     {
      "id": "d_serit",
@@ -1084,8 +1098,8 @@
   },
   {
    "id": "duello",
-   "baslik": "Duel with a friend",
-   "_kaynak": "44fae771e1",
+   "baslik": "Duel and live competition with friends",
+   "_kaynak": "c0326ebbf0",
    "sahneler": [
     {
      "id": "d_duello",
@@ -1135,6 +1149,38 @@
      ],
      "ekran_pc": "pc_11_duello",
      "_kaynak": "89b5d1e80e"
+    },
+    {
+     "id": "d_canli_yarisma",
+     "tur": "ekran",
+     "ekran": "tel_97_canli_yarisma",
+     "ekran_pc": "pc_97_canli_yarisma",
+     "ekran2": "tel_97b_yarisma_oda",
+     "ekran2_pc": "pc_97b_yarisma_oda",
+     "baslik": "Live competition with friends",
+     "maddeler": [
+      "Pick the exam, subject and question count",
+      "Scan the QR code to join, no app needed",
+      "On the same Wi-Fi, no internet",
+      "Up to 100 people"
+     ],
+     "metin": "You can also set up a live competition with friends in the same place. Pick the exam, subject, difficulty and number of questions, and a competition room opens. Your friends scan the QR code with their phone camera, choose a nickname and join from the browser; no app install needed. It works on the same Wi-Fi, without internet.",
+     "_kaynak": "0a4ba01f81"
+    },
+    {
+     "id": "d_yarisma_siralama",
+     "tur": "ekran",
+     "ekran": "tel_97c_yarisma_siralama",
+     "ekran_pc": "pc_97c_yarisma_siralama",
+     "baslik": "Fast and correct wins",
+     "maddeler": [
+      "Questions reach everyone at once",
+      "Correct, fast answers earn more points",
+      "Streak points",
+      "Ranking after each question, podium at the end"
+     ],
+     "metin": "Questions appear on everyone's screen at the same time. Correct, fast answers earn more points, and consecutive correct answers win you streak points. After every question you see the right answer and the live ranking; at the end, the podium finishers are revealed.",
+     "_kaynak": "49ec83485a"
     }
    ]
   },
@@ -1195,9 +1241,26 @@
   },
   {
    "id": "guvenlik",
-   "baslik": "Security and Military",
-   "_kaynak": "24c315f01a",
+   "baslik": "Netice Kolluk",
+   "_kaynak": "8a2d4be4f6",
    "sahneler": [
+    {
+     "id": "d_kolluk_bolum",
+     "tur": "ekran",
+     "ekran": "tel_96_netice_kolluk",
+     "ekran_pc": "pc_96_netice_kolluk",
+     "ekran2": "tel_96b_kolluk_mevzuat",
+     "ekran2_pc": "pc_96b_kolluk_mevzuat",
+     "baslik": "Netice Kolluk: everything in one place",
+     "maddeler": [
+      "Its own category in the menu",
+      "Study path for your role",
+      "Mevzuat, lessons, key facts, question bank",
+      "72-term law enforcement glossary"
+     ],
+     "metin": "At the top of the menu there are now three categories: National exams, International exams and Netice Kolluk. Netice Kolluk gathers everything for law enforcement in one place: police, gendarmerie, coast guard, night watchmen, private security, military personnel, customs enforcement and prison guards. Pick your role and get a study path made for you. In the mevzuat tab, laws, regulations and directives come with links to the official texts; next to them you'll find lessons, bite-sized key facts, a question bank of seven thousand eight hundred fifty questions, and a glossary with legal references.",
+     "_kaynak": "fe0479827c"
+    },
     {
      "id": "d_guv_merkez",
      "tur": "ekran",
@@ -1206,7 +1269,7 @@
      "ekran_pc": "pc_70_guvenlik_merkezi",
      "ekran2_pc": "pc_71_guvenlik_sinavlari",
      "baslik": "Law enforcement and military personnel hub",
-     "metin": "The new Security and Military section is for police, gendarmerie, coast guard and Turkish Armed Forces personnel and candidates. Police Academy, police schools, assistant commissioner and rank promotion, special operations, night watchman, the Gendarmerie and Coast Guard Academy, non-commissioned officers and specialist sergeants, the National Defense University, customs enforcement, prison guard, private security, firefighting and mission protection duties are all here.",
+     "metin": "Netice Kolluk is for police, gendarmerie, coast guard and Turkish Armed Forces personnel, and for those aspiring to join. The Police Academy, police schools, assistant commissioner and rank promotion, special operations, night watchmen, the Gendarmerie and Coast Guard Academy, NCOs and contracted sergeants, the National Defense University, customs enforcement, prison guards, private security, firefighting and mission protection roles are all here.",
      "isaretler": [
       {
        "kutu": [
@@ -1215,7 +1278,7 @@
         374,
         272
        ],
-       "kelime": "new",
+       "kelime": "Netice Kolluk",
        "yazi": "Candidates and personnel",
        "kutu_pc": [
         207,
@@ -1242,7 +1305,7 @@
        ]
       }
      ],
-     "_kaynak": "d3a6283ccf"
+     "_kaynak": "d7c241f104"
     },
     {
      "id": "d_guv_dersler",
@@ -1770,11 +1833,11 @@
      "baslik": "Open sources and licenses",
      "maddeler": [
       "Math problems, translation sentences",
-      "Citizenship questions, public-domain literature",
+      "Citizenship questions, public-domain literary texts",
       "Source and license on every question"
      ],
-     "metin": "More than seventeen thousand questions are originals we wrote ourselves. To these we added math problems, translation sentences in twenty languages, American citizenship questions and public-domain literary texts from openly licensed sources that allow commercial use. Every question shows its source and license.",
-     "_kaynak": "d954fb6a2d"
+     "metin": "More than ninety-three thousand eight hundred questions are originals we wrote ourselves. On top of those, we added math problems, translation sentences in twenty languages, American citizenship questions and public-domain literary texts from openly licensed sources that allow commercial use. Every question shows its source and license.",
+     "_kaynak": "6d205bb558"
     }
    ]
   },
