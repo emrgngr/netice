@@ -2,7 +2,7 @@
  "_not": "OTOMATİK ÇEVİRİ (Indonesian): python3 tool/sinav_video/senaryo_cevir.py id. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
   "bolum": "BAB {0}",
-  "kapak_alt": "Panduan pengenalan dan penggunaan",
+  "kapak_alt": "Pengenalan dan panduan penggunaan",
   "kapak_rozet": "200.000+ SOAL",
   "slogan": "Baca. Kerjakan. Lihat hasilnya.",
   "maddeler": [
@@ -21,7 +21,7 @@
    "sebagian",
    "tidak ada"
   ],
-  "_kaynak": "e12c183a57"
+  "_kaynak": "91694b0a99"
  },
  "kisa": [
   {
@@ -29,7 +29,7 @@
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "200.000+ SOAL.\nSEMUA UJIAN.",
-   "metin": "Lebih dari tiga puluh tujuh ribu soal, lebih dari empat ratus topik; ujian Turki dan dunia dalam satu aplikasi: Netice Sınav.",
+   "metin": "Lebih dari tiga puluh tujuh ribu soal, lebih dari empat ratus topik; ujian Turki dan ujian dunia ada dalam satu aplikasi: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -39,7 +39,7 @@
       570
      ],
      "kelime": "satu aplikasi",
-     "yazi": "Semua dalam satu",
+     "yazi": "Semua jadi satu",
      "kutu_pc": [
       396,
       340,
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "39819880c2"
+   "_kaynak": "9066f54bb7"
   },
   {
    "id": "k_ozet",
@@ -478,11 +478,11 @@
      "baslik": "490+ topik, lebih dari 200.000 soal",
      "maddeler": [
       "93.800+ soal orisinal dan 108.300+ soal sumber terbuka",
-      "Guru: Ujian Masuk Akademi dan 25 cabang bidang studi",
-      "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
+      "Guru: Ujian Masuk Akademi dan 25 cabang bidang",
+      "LGS: IPA, Sejarah Revolusi, Agama dan Budaya",
       "23 bahasa di ujian bahasa asing"
      ],
-     "metin": "Bank soal sudah melewati tiga puluh tujuh ribu; selain lebih dari tujuh belas ribu soal orisinal, ada lebih dari dua puluh ribu soal dari sumber berlisensi terbuka. Untuk LGS, ujian masuk SMA, hadir Fen Bilimleri, İnkılap Tarihi, dan Din Kültürü; untuk calon guru, ada Ujian Masuk Akademi dari Kementerian Pendidikan Nasional Turki dan seluruh dua puluh lima cabang Tes Pengetahuan Bidang Pengajaran. Di ujian tingkat bahasa asing YDS, tersedia dua puluh tiga bahasa.",
+     "metin": "Bank soal sudah melewati tiga puluh tujuh ribu; selain lebih dari tujuh belas ribu soal orisinal, ada lebih dari dua puluh ribu soal dari sumber berlisensi terbuka. Untuk LGS, ujian masuk SMA, hadir IPA, Sejarah Revolusi dan Kemal Atatürk, serta Agama dan Budaya; untuk calon guru, ujian masuk akademi dari Kementerian Pendidikan Nasional dan seluruh dua puluh lima cabang Tes Pengetahuan Bidang Guru. Di ujian penentuan tingkat bahasa asing ada dua puluh tiga bahasa.",
      "isaretler": [
       {
        "kutu": [
@@ -491,8 +491,8 @@
         374,
         480
        ],
-       "kelime": "Fen Bilimleri",
-       "yazi": "Baru: Fen Bilimleri",
+       "kelime": "IPA",
+       "yazi": "Baru: IPA",
        "kutu_pc": [
         440,
         160,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "2988c6c40d"
+     "_kaynak": "0ca6980fbc"
     },
     {
      "id": "d_ozet",

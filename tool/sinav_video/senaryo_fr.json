@@ -1,14 +1,14 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (French): python3 tool/sinav_video/senaryo_cevir.py fr. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "CHAPITRE {0}",
+  "bolum": "PARTIE {0}",
   "kapak_alt": "Présentation et guide d'utilisation",
   "kapak_rozet": "200 000+ QUESTIONS",
   "slogan": "Lis. Résous. Vois le résultat.",
   "maddeler": [
    "Téléchargement gratuit",
    "Aucun compte requis",
-   "Tes données restent sur ton appareil"
+   "Tes données sur ton appareil"
   ],
   "kars_sutunlar": [
    "Netice Sınav",
@@ -21,7 +21,7 @@
    "en partie",
    "non"
   ],
-  "_kaynak": "e12c183a57"
+  "_kaynak": "91694b0a99"
  },
  "kisa": [
   {
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "39819880c2"
+   "_kaynak": "9066f54bb7"
   },
   {
    "id": "k_ozet",
@@ -477,12 +477,12 @@
      "ekran_pc": "pc_78_lgs_dersler",
      "baslik": "490+ sujets, plus de 200 000 questions",
      "maddeler": [
-      "93 800+ questions originales et 108 300+ issues de sources libres",
-      "Enseignement : examen d'accès à l'Académie et 25 matières disciplinaires",
+      "93 800+ questions originales et 108 300+ en source ouverte",
+      "Enseignement : examen de l'Académie et 25 matières disciplinaires",
       "LGS : Sciences, Histoire de la Révolution, Culture religieuse",
-      "23 langues à l'examen de langues étrangères"
+      "23 langues à l'examen de langues"
      ],
-     "metin": "La banque de questions a dépassé trente-sept mille : en plus de plus de dix-sept mille questions originales, il y a plus de vingt mille questions issues de sources sous licence libre. Pour le LGS, l'examen d'entrée au lycée, voici les Sciences, l'Histoire de la Révolution et la Culture religieuse ; pour les futurs enseignants, l'examen d'accès à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires ÖABT. Et pour l'examen de langues étrangères, il y a vingt-trois langues.",
+     "metin": "La banque de questions a dépassé les trente-sept mille : en plus de plus de dix-sept mille questions originales, plus de vingt mille viennent de sources sous licence ouverte. Pour le LGS, l'examen d'entrée au lycée, arrivent les Sciences, l'Histoire de la Révolution et la Culture religieuse ; pour les futurs enseignants, l'examen d'accès à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires ÖABT. Et l'examen de niveau de langues étrangères compte vingt-trois langues.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "2988c6c40d"
+     "_kaynak": "0ca6980fbc"
     },
     {
      "id": "d_ozet",
