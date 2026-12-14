@@ -475,6 +475,591 @@
      "a": 0,
      "e": "Öğrenci özellikler ve şekil sınıfları arasında ilişki kurabilmekte, kapsayıcı sınıflamayı kısa bir mantıksal çıkarımla gerekçelendirebilmektedir; bu informal çıkarım (sıralama) düzeyidir. Ancak aksiyom, tanım, teorem ve formal ispat yapısını kavrayamaması henüz tümdengelim düzeyine ulaşmadığını gösterir. Analiz düzeyindeki öğrenci kareyi dikdörtgen olarak kabul etmezdi.",
      "l": 2
+    },
+    {
+     "q": "Öğretmen Melike Hanım dörtgenler ünitesine başlarken öğrencilere çeşitli dörtgen modelleri gösterip 'Bunlar hakkında ne biliyorsunuz? Hangi sözcükleri kullanıyorsunuz?' diye soruyor ve öğrencilerin kullandığı terimleri not ediyor. Van Hiele öğretim evrelerine göre bu etkinlik hangi evreye aittir?",
+     "o": [
+      "Bilgilendirme (sorgulama)",
+      "Serbest keşif",
+      "Açıklama",
+      "Yönlendirilmiş keşif",
+      "Bütünleştirme"
+     ],
+     "a": 0,
+     "e": "Bilgilendirme evresinde öğretmen öğrencilerle konuya ilişkin bir söyleşi yapar; öğrencilerin ön bilgilerini ve kullandıkları dili öğrenir, konunun çerçevesini tanıtır. Yönlendirilmiş keşifte öğrenciler öğretmenin sıraladığı görevlerle özellikleri keşfeder.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hilal Hanım, öğrencilerin katlama ve ölçme etkinlikleriyle eşkenar dörtgenin köşegenlerinin birbirini dik kestiğini keşfetmesinden sonra onlardan bulduklarını kendi sözcükleriyle anlatmalarını istiyor; ardından 'köşegen' ve 'dikey açıortay' terimlerini tanıtıyor. Bu etkinlik Van Hiele öğretim evrelerinden hangisine karşılık gelir?",
+     "o": [
+      "Yönlendirilmiş keşif",
+      "Açıklama",
+      "Serbest keşif",
+      "Bütünleştirme",
+      "Bilgilendirme"
+     ],
+     "a": 1,
+     "e": "Açıklama evresinde öğrenciler keşfettikleri ilişkileri dile getirir, öğretmen de uygun matematiksel terimleri bu deneyimin ardından tanıtır. Terimlerin deneyimden önce verilmesi, öğrencinin onları anlamlı biçimde bağlamasını zorlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kenan Bey ünite sonunda öğrencilerinden kare, dikdörtgen, eşkenar dörtgen, paralelkenar ve yamuk arasındaki ilişkileri gösteren bir sınıflandırma şeması hazırlamalarını ve öğrendiklerini özetlemelerini istiyor. Bu etkinlik hangi Van Hiele öğretim evresine aittir?",
+     "o": [
+      "Serbest keşif",
+      "Bilgilendirme",
+      "Açıklama",
+      "Yönlendirilmiş keşif",
+      "Bütünleştirme"
+     ],
+     "a": 4,
+     "e": "Bütünleştirme evresinde öğrenciler öğrendiklerini gözden geçirip özetler ve yeni bir bilgi ağı içinde birleştirir; öğretmen yeni bir şey öğretmez, bütünsel bakışa yardım eder. Dörtgenler arası kapsama ilişkilerini gösteren şema bu evrenin tipik ürünüdür.",
+     "l": 2
+    },
+    {
+     "q": "Lisans öğrencisi Doruk, Öklid'in paralellik aksiyomu yerine farklı bir aksiyom kabul edildiğinde üçgenin iç açılarının toplamının 180°'den farklı olabileceğini tartışıyor ve farklı geometrileri karşılaştırıyor. Van Hiele düzeylerine göre Doruk hangi düzeydedir?",
+     "o": [
+      "2. düzey (informal çıkarım)",
+      "4. düzey (en üst düzey / titizlik)",
+      "0. düzey (görselleştirme)",
+      "3. düzey (tümdengelim)",
+      "1. düzey (analiz)"
+     ],
+     "a": 1,
+     "e": "En üst düzeyde birey farklı aksiyomatik sistemlerde çalışabilir ve bu sistemleri karşılaştırabilir; Öklid dışı geometrileri tartışabilmek bunun göstergesidir. 3. düzeyde öğrenci tek bir aksiyomatik sistem içinde ispat yapar ama sistemler arası karşılaştırma yapmaz.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Ece 'Bir dörtgenin köşegenleri birbirini ortalıyorsa paralelkenardır.' önermesini verilen tanımlar ve daha önce ispatlanmış eş üçgen teoremlerini kullanarak adım adım ispatlayabiliyor; ayrıca bir önermenin karşıtının doğru olmayabileceğini biliyor. Ece Van Hiele'ye göre hangi düzeydedir?",
+     "o": [
+      "0. düzey (görselleştirme)",
+      "4. düzey (titizlik)",
+      "3. düzey (tümdengelim)",
+      "2. düzey (informal çıkarım)",
+      "1. düzey (analiz)"
+     ],
+     "a": 2,
+     "e": "Tümdengelim düzeyinde öğrenci tanım, aksiyom, teorem ve ispat arasındaki farkı anlar, formal ispat yazabilir, gerek ve yeter koşulu ve karşıt önermeyi ayırt eder. İnformal çıkarım düzeyinde öğrenci özellikler arası ilişkileri kurar ama formal ispat yapamaz.",
+     "l": 2
+    },
+    {
+     "q": "Van Hiele kuramına göre 'her düzeyin kendine özgü dili ve simgeleri vardır' ilkesinin öğretmen için anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Düzeyler yaşla birlikte kendiliğinden atlanır.",
+      "Öğretmen her düzeyde aynı terimleri kullanmalıdır.",
+      "Öğrenciler hangi dili kullanırsa kullansın aynı düzeydedir.",
+      "Dil, geometrik düşünmenin gelişiminde rol oynamaz.",
+      "Öğretmen, öğrencinin düzeyinin çok üstündeki terim ve akıl yürütmelerle konuştuğunda öğrenci onu anlayamaz."
+     ],
+     "a": 4,
+     "e": "Van Hiele'ye göre örneğin 'kare bir dikdörtgendir' ifadesi 0. düzeydeki öğrenci için anlamsızdır, çünkü o şekli görünüşüyle tanır. Öğretmen öğrencinin düzeyine uygun dille konuşmalı ve yeni terimleri deneyimin ardından tanıtmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Okul öncesi öğrenci Ali, sıra halindeki beş fasulyeyi doğru saydıktan sonra öğretmen fasulyeleri birbirinden uzaklaştırarak dizinin uzamasını sağlayınca 'Şimdi daha çok fasulye var.' diyor. Piaget'ye göre Ali henüz hangi kavramı kazanmamıştır?",
+     "o": [
+      "Sayı korunumu",
+      "Ölçme birimi",
+      "Sıralama (dizi oluşturma)",
+      "Birebir eşleme",
+      "Sınıflama"
+     ],
+     "a": 0,
+     "e": "Sayı korunumunu kazanmamış çocuk, nesnelerin düzeni değiştiğinde sayılarının değiştiğini düşünür; algısal uzunluk sayı yargısına baskın gelir. Korunum, Piaget'ye göre işlem öncesi dönemden somut işlemler dönemine geçişte kazanılır ve tersinirlik düşüncesiyle ilişkilidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Seda Hanım birinci sınıf öğrencilerine farklı uzunluktaki çubukları en kısadan en uzuna dizdiriyor; ardından aradaki bir boşluğa yeni bir çubuğun nereye konacağını soruyor. Bu etkinlik Piaget'nin sayı öncesi becerilerinden hangisini geliştirmeye yöneliktir?",
+     "o": [
+      "Sınıflama",
+      "Şipşak sayılama",
+      "Sıralama (dizi oluşturma)",
+      "Birebir eşleme",
+      "Sayı korunumu"
+     ],
+     "a": 2,
+     "e": "Sıralama, nesneleri bir özelliğe göre artan ya da azalan biçimde dizme becerisidir ve sayıların sıralı yapısının temelini oluşturur. Sınıflama ortak özelliğe göre gruplandırma, birebir eşleme iki kümenin elemanlarını tek tek karşılaştırmadır.",
+     "l": 2
+    },
+    {
+     "q": "Piaget'nin bilgi türleri ayrımına göre aşağıdakilerden hangisi mantıksal-matematiksel bilgiye örnektir?",
+     "o": [
+      "Taşın tüyden ağır olduğunu elle tartarak hissetmek",
+      "Bir topun yere atılınca zıpladığını görmek",
+      "Toplama işaretinin '+' ile gösterildiğini öğrenmek",
+      "Beş bilyeyi hangi sırayla sayarsa saysın sonucun hep beş çıktığını fark etmek",
+      "Haftanın günlerinin adlarını öğrenmek"
+     ],
+     "a": 3,
+     "e": "Piaget fiziksel bilgiyi nesnelerin gözlenebilen özelliklerinden, sosyal (uzlaşımsal) bilgiyi toplumun kurallarından, mantıksal-matematiksel bilgiyi ise çocuğun nesneler arasında zihinsel olarak kurduğu ilişkilerden türetir. Sayma sırasının sonucu değiştirmediği fikri nesnelerde değil, çocuğun kurduğu ilişkidedir; '+' simgesi ise uzlaşımsal bilgidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Cansu altı oyuncağı sayarken her oyuncağa bir sayı söylüyor ama bazı oyuncakları iki kez sayıyor, bazılarını atlıyor. Gelman ve Gallistel'in sayma ilkelerinden hangisini henüz kazanmamıştır?",
+     "o": [
+      "Son sayı (kardinallik) ilkesi",
+      "Soyutlama ilkesi",
+      "Sıra önemsizliği ilkesi",
+      "Birebir eşleme ilkesi",
+      "Sabit sıra ilkesi"
+     ],
+     "a": 3,
+     "e": "Birebir eşleme ilkesi, sayılan her nesneye bir ve yalnız bir sayı sözcüğü karşılık getirmeyi gerektirir. Cansu'nun bazı nesneleri iki kez sayması ya da atlaması bu ilkenin ihlalidir. Sabit sıra ilkesi ise sayı sözcüklerinin her seferinde aynı sırayla söylenmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Burcu Hanım, öğrencisi Mert'e 'Kaç kalem var?' diye soruyor. Mert kalemleri '1, 2, 3, 4, 5' diye doğru sayıyor; ancak öğretmen yeniden 'Peki kaç kalem var?' deyince baştan saymaya başlıyor. Mert hangi sayma ilkesini henüz kazanmamıştır?",
+     "o": [
+      "Sıra önemsizliği ilkesi",
+      "Soyutlama ilkesi",
+      "Son sayı (kardinallik) ilkesi",
+      "Birebir eşleme ilkesi",
+      "Sabit sıra ilkesi"
+     ],
+     "a": 2,
+     "e": "Kardinallik ilkesi, sayarken söylenen son sayının kümedeki toplam nesne sayısını gösterdiğinin anlaşılmasıdır. Mert sayma işlemini doğru yapabildiği hâlde son sayıyı kümenin büyüklüğü olarak kullanamamakta ve 'kaç' sorusuna yeniden sayarak yanıt vermektedir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Nurcan Hanım bir zarın yüzündeki noktaları kısa bir an gösterip saklıyor; öğrencilerden saymadan kaç nokta olduğunu söylemelerini istiyor. Bu etkinlik hangi beceriyi geliştirmeye yöneliktir?",
+     "o": [
+      "Sayı korunumu",
+      "Geriye doğru sayma",
+      "Basamak değeri",
+      "Şipşak sayılama (sezgisel sayı algılama)",
+      "Ritmik sayma"
+     ],
+     "a": 3,
+     "e": "Şipşak sayılama, küçük miktarları tek tek saymadan bir bakışta algılamadır. Nokta kartları ve zar örüntüleri bu beceriyi geliştirir; bu da parça-bütün ilişkileri ve toplama stratejileri için temel oluşturur.",
+     "l": 1
+    },
+    {
+     "q": "'Elif'in 8 bilyesi var. Ahmet'in Elif'ten 3 bilye fazlası var. Ahmet'in kaç bilyesi vardır?' problemi, Bilişsel Yönlendirmeli Öğretim yaklaşımının toplama-çıkarma problem sınıflamasında hangi türe girer?",
+     "o": [
+      "Birleştirme",
+      "Karşılaştırma",
+      "Parça-bütün",
+      "Eşit gruplar",
+      "Ayırma"
+     ],
+     "a": 1,
+     "e": "Bilişsel Yönlendirmeli Öğretim toplama-çıkarma problemlerini birleştirme, ayırma, parça-bütün ve karşılaştırma olarak sınıflar. İki ayrı kümenin miktarları arasındaki farkı içeren bu problem karşılaştırma türündedir; 'fazla' sözcüğü öğrencileri doğru işleme ya da yanlış ipucuna yönlendirebileceği için bu tür problemler özellikle zordur.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Yasin Bey'in öğrencileri 'Bir çocuğun bir miktar şekeri vardı. Arkadaşı ona 5 şeker verdi; şimdi 12 şekeri var. Başlangıçta kaç şekeri vardı?' problemini zor buluyor. Bilişsel Yönlendirmeli Öğretim yaklaşımına göre bu problemin zorluğunun temel nedeni hangisidir?",
+     "o": [
+      "Problemde iki farklı nesne türü bulunması",
+      "Bilinmeyenin başlangıç miktarı olması ve problemin doğrudan modellemeye elverişli olmaması",
+      "Sayıların çok büyük olması",
+      "Problemde çarpma işlemi gerekmesi",
+      "Problemin karşılaştırma türünde olması"
+     ],
+     "a": 1,
+     "e": "Birleştirme problemlerinde bilinmeyen sonuç, değişim ya da başlangıç olabilir. Başlangıcı bilinmeyen problemler en zor türdür; çünkü öğrenci olayı başından itibaren nesnelerle doğrudan canlandıramaz. Bu bilgi öğretmenin problem türlerini sistemli biçimde sıralamasına yardım eder.",
+     "l": 3
+    },
+    {
+     "q": "'Bir dondurmacıda 3 çeşit külah ve 4 çeşit dondurma vardır. Bir külah ve bir dondurma çeşidi seçilerek kaç farklı seçim yapılabilir?' problemi, çarpma problem türlerinden hangisine örnektir?",
+     "o": [
+      "Bölme ile ölçme",
+      "Çarpımsal karşılaştırma",
+      "Dizi ve alan",
+      "Eşit gruplar",
+      "Kartezyen çarpım (kombinasyon)"
+     ],
+     "a": 4,
+     "e": "Kartezyen çarpım problemlerinde iki kümenin elemanları eşleştirilerek olası tüm ikililer sayılır (3 × 4 = 12). Eşit gruplarda bir miktar tekrar edilir; çarpımsal karşılaştırmada 'kat' ilişkisi vardır. Kartezyen çarpım, ağaç şeması ya da tablo ile modellenir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Sevda Hanım iki problem veriyor: (1) '24 kalem 6 öğrenciye eşit paylaştırılırsa her birine kaç kalem düşer?' (2) '24 kalem 6'şarlı paketlere konursa kaç paket olur?' Bu iki problemin öğretimdeki önemi aşağıdakilerden hangisidir?",
+     "o": [
+      "İki problemin farklı işlemlerle çözülmesi",
+      "Birinci problemin çarpma, ikincisinin toplama gerektirmesi",
+      "Yalnız birinci problemin bölme olması",
+      "Bölmenin paylaştırma ve gruplama (ölçme) olmak üzere iki farklı anlamını ayırt ettirmesi",
+      "İki problemin sonuçlarının farklı çıkması"
+     ],
+     "a": 3,
+     "e": "İki problem de 24 ÷ 6 = 4 işlemiyle çözülür, ancak anlamları farklıdır. Paylaştırmada grup sayısı bilinir, bir gruptaki miktar aranır; gruplamada grup büyüklüğü bilinir, grup sayısı aranır. Kesirlerle bölmenin anlamlandırılmasında (örneğin 3 ÷ 1/2) gruplama anlamı özellikle işe yarar.",
+     "l": 1
+    },
+    {
+     "q": "Kilpatrick ve arkadaşlarının tanımladığı matematiksel yeterliğin beş bileşeninden 'üretken eğilim' aşağıdakilerden hangisidir?",
+     "o": [
+      "Kavramları, işlemleri ve ilişkileri anlama",
+      "Mantıklı düşünme, açıklama ve gerekçelendirme",
+      "Matematiği anlamlı, yararlı ve çaba gösterilerek öğrenilebilir görme; kendini matematik yapabilen biri olarak algılama",
+      "İşlemleri doğru, esnek ve verimli biçimde yapabilme",
+      "Problemleri formüle etme, temsil etme ve çözme"
+     ],
+     "a": 2,
+     "e": "Matematiksel yeterliğin bileşenleri kavramsal anlama, işlemsel akıcılık, stratejik yetkinlik, uyarlanabilir akıl yürütme ve üretken eğilimdir. Üretken eğilim duyuşsal bir boyuttur ve diğer bileşenlerle iç içe gelişir; diğer seçenekler sırasıyla öteki dört bileşeni tanımlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Gül Hanım 'Bir sınıftaki 20 öğrencinin her biri diğerleriyle birer kez tokalaşırsa kaç tokalaşma olur?' problemini öğrencilerinin zor bulduğunu görünce 'Önce 2, 3, 4 kişi için deneyin, ne fark ediyorsunuz?' diyor. Öğretmen hangi problem çözme stratejisini önermektedir?",
+     "o": [
+      "Geriye doğru çalışma",
+      "Şekil çizmeden ezber formül kullanma",
+      "Denklem kurma",
+      "Tahmin ve kontrol",
+      "Problemi basitleştirme ve örüntü arama"
+     ],
+     "a": 4,
+     "e": "Daha küçük durumların çözülüp sonuçların (1, 3, 6, ...) incelenmesi, problemi basitleştirme ve ardından örüntü arama stratejisidir. Bu yolla öğrenci 20 kişi için 190 tokalaşma sonucuna ve genel kurala ulaşabilir.",
+     "l": 2
+    },
+    {
+     "q": "'Bir salyangoz 10 metre derinliğindeki kuyudan çıkmak için gündüz 3 metre tırmanıyor, gece 2 metre kayıyor. Kaçıncı gün kuyudan çıkar?' problemini çözen öğrenci Kerem doğrudan '10 gün' yanıtını veriyor. Öğretmenin Kerem'e önermesi gereken en uygun strateji hangisidir?",
+     "o": [
+      "Durumu gün gün gösteren bir şekil ya da tablo çizerek ilerlemeyi izlemek",
+      "Problemi atlayıp bir sonrakine geçmek",
+      "Problemi okumadan formül uygulamak",
+      "Sayıları çarpıp toplamak",
+      "Yanıtı bir arkadaşının yanıtıyla karşılaştırmak"
+     ],
+     "a": 0,
+     "e": "Günlük net ilerleme 1 metre olsa da salyangoz 7. günün sonunda 7 metreye ulaşır ve 8. gün gündüz 3 metre tırmanarak 10 metreye çıkar; doğru yanıt 8. gündür. Kerem'in '10' yanıtı yüzeysel bir oran hesabıdır. Şekil ya da tablo, son günde gece kaymasının gerçekleşmediğini görünür kılar.",
+     "l": 2
+    },
+    {
+     "q": "Schoenfeld'in problem çözme çerçevesine göre, bir öğrencinin çözüm sırasında 'Bu yol bir yere götürmüyor, başka bir strateji denemeliyim.' diyerek yaklaşımını değiştirmesi hangi bileşene örnektir?",
+     "o": [
+      "Sezgisel stratejiler",
+      "Kaynaklar (temel bilgi)",
+      "İşlemsel akıcılık",
+      "İnanç sistemleri",
+      "Kontrol (üstbilişsel denetim)"
+     ],
+     "a": 4,
+     "e": "Schoenfeld problem çözme performansını kaynaklar, sezgisel stratejiler, kontrol ve inanç sistemleri ile açıklar. Kontrol, çözüm sürecini izleme, ilerlemeyi değerlendirme ve gerekirse stratejiyi değiştirme gibi üstbilişsel kararları kapsar. 'Her problem beş dakikada çözülür' gibi düşünceler ise inanç sistemine girer.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Fatih Bey öğrencilerine bir problem durumu verip 'Bu bilgileri kullanarak siz bir problem yazın ve arkadaşınıza çözdürün.' diyor. Bu etkinlik aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Doğrudan anlatım",
+      "Geriye doğru çalışma",
+      "Tahmin ve kontrol",
+      "Problem kurma",
+      "Ezber"
+     ],
+     "a": 3,
+     "e": "Problem kurma, öğrencinin verilen bir durumdan yeni problemler üretmesidir. Bu etkinlik öğrencinin durumu anlamasını, ilişkileri fark etmesini ve matematiksel iletişimini güçlendirir; verilen bir durumla yapılandırıldığı için yarı yapılandırılmış problem kurma örneğidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Pelin Hanım 'Parkta bisikletler ve üç tekerlekli bisikletler var.' durumunu verip öğrencilerinden bu duruma uygun, çözümü olan bir problem yazmalarını istiyor. Problem kurma etkinlikleri sınıflamasına göre bu etkinlik hangi türdedir?",
+     "o": [
+      "Yarı yapılandırılmış problem kurma",
+      "Problem çözme",
+      "Yapılandırılmış problem kurma",
+      "Serbest problem kurma",
+      "Problemi yeniden düzenleme"
+     ],
+     "a": 0,
+     "e": "Serbest problem kurmada öğrenciye hiçbir kısıt verilmez; yapılandırılmış problem kurmada belirli bir problem ya da çözüm üzerinden yeni problem üretilir. Bir durum verilip öğrencinin bu durumdan problem üretmesinin istenmesi yarı yapılandırılmış problem kurmadır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Selma Hanım öğrencilerin ürettiği farklı çözümleri izleyip bunların arasından bilinçli seçim yapıyor; tahtada önce somut bir çizimle çözen öğrenciyi, sonra tablo kullananı, en son denklem kuranı sunduruyor ve çözümler arasındaki bağlantıları tartıştırıyor. Smith ve Stein'ın 'beş uygulama' modeline göre öğretmenin çözümleri bu sırayla sundurması hangi uygulamadır?",
+     "o": [
+      "İzleme",
+      "Seçme",
+      "Tahmin etme",
+      "Sıralama",
+      "İlişkilendirme"
+     ],
+     "a": 3,
+     "e": "Beş uygulama tahmin etme, izleme, seçme, sıralama ve ilişkilendirmedir. Seçilen çözümlerin somuttan soyuta gibi amaçlı bir sırayla sunulması 'sıralama'dır. Ardından yapılan bağlantı tartışması ilişkilendirme uygulamasıdır; ancak soru sunum sırasını sormaktadır.",
+     "l": 3
+    },
+    {
+     "q": "Stein ve arkadaşlarının görevlerin bilişsel talep düzeyi sınıflamasına göre aşağıdaki görevlerden hangisi en yüksek bilişsel talep düzeyindedir?",
+     "o": [
+      "Verilen 20 kesri en sade biçime getirin.",
+      "Çarpım tablosunu sırayla yazın.",
+      "Bir kare, ortasından geçen hangi doğrularla iki eş parçaya ayrılabilir? Bulduğunuz doğruların ortak özelliğini açıklayın.",
+      "Kesirleri ortak paydada toplama kuralını kullanarak 5 işlem yapın.",
+      "7 × 8 işleminin sonucunu ezbere söyleyin."
+     ],
+     "a": 2,
+     "e": "Bilişsel talep düzeyleri ezber, bağlantısız işlem, bağlantılı işlem ve matematik yapmadır. Hazır bir yöntem önermeyen, keşif, genelleme ve açıklama gerektiren görev 'matematik yapma' düzeyindedir. Ezber ve kural uygulaması düşük talepli görevlerdir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Okan Bey yüksek bilişsel talepli bir görev veriyor; ancak öğrenciler zorlanınca hemen adım adım çözüm yolunu tahtaya yazıyor ve öğrenciler yalnızca sayıları yerine koyuyor. Bu durum alan yazında nasıl adlandırılır?",
+     "o": [
+      "Matematiksel söylemin zenginleştirilmesi",
+      "Görevin bilişsel talebinin uygulama sırasında düşürülmesi",
+      "Görevin bilişsel talebinin artırılması",
+      "Bilişsel çatışmanın oluşturulması",
+      "Üretken mücadelenin desteklenmesi"
+     ],
+     "a": 1,
+     "e": "Araştırmalar, yüksek talepli görevlerin sınıf uygulamasında çoğu zaman düşük talepli işlemlere dönüştürüldüğünü gösterir. Öğretmenin zorluğu ortadan kaldıracak hazır prosedür vermesi, öğrencinin düşünme fırsatını elinden alır; bunun yerine yönlendirici sorularla üretken mücadele desteklenmelidir.",
+     "l": 3
+    },
+    {
+     "q": "Dubinsky'nin APOS kuramına göre bir öğrencinin fonksiyonu 'her x değeri için hesaplanıp bir çıktı veren dış adımlar' olarak görmekten çıkıp, girdiler üzerinde bütün olarak gerçekleşen içselleştirilmiş bir dönüşüm olarak düşünmeye başlaması hangi geçişi gösterir?",
+     "o": [
+      "Şemadan eyleme geçişi",
+      "Eylemden sürece geçişi",
+      "Nesneden şemaya geçişi",
+      "Süreçten nesneye geçişi",
+      "Nesneden eyleme geçişi"
+     ],
+     "a": 1,
+     "e": "APOS kuramında eylem dışsal ve adım adım yapılan dönüşümdür; eylem tekrarlanıp üzerine düşünüldükçe içselleştirilerek sürece dönüşür. Süreç bütün olarak ele alınıp üzerinde işlem yapılabildiğinde (örneğin iki fonksiyonun bileşkesi) nesneye dönüşür; şema ise bunların ilişkili bütünüdür.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Selim 'Fonksiyon bir formüldür; her fonksiyonun y = ... biçiminde bir denklemi olmalıdır.' diyor ve tablo ile tanımlı bir eşlemenin fonksiyon olduğunu kabul etmiyor, oysa fonksiyonun tanımını doğru yazabiliyor. Tall ve Vinner'in kavramlarıyla bu durum nasıl açıklanır?",
+     "o": [
+      "Öğrencinin kavram tanımı eksiktir, imajı ise doğrudur.",
+      "Öğrencinin işlemsel bilgisi eksiktir.",
+      "Öğrenci süreçten nesneye geçmiştir.",
+      "Öğrenci Van Hiele'nin 3. düzeyindedir.",
+      "Öğrencinin kavram imajı ile kavram tanımı arasında tutarsızlık vardır; karar verirken tanım yerine imajını kullanmaktadır."
+     ],
+     "a": 4,
+     "e": "Kavram imajı, öğrencinin bir kavramla ilişkilendirdiği zihinsel resimler, örnekler ve süreçlerin bütünüdür; kavram tanımı ise sözel tanımdır. Öğrenci tanımı bilse de karar verirken yalnız formüllerle karşılaştığı örneklerden oluşan imajına başvurur. Formülsüz fonksiyon örnekleri imajı genişletir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Derya Hanım, paralelkenar kavramını öğretirken öğrencilere açıları, kenar uzunlukları ve konumları farklı (dikdörtgen, eşkenar dörtgen ve kare de dâhil) birçok paralelkenar örneği sunuyor; böylece kavramın temel özelliği değişmeden kalırken ilgisiz özellikler değişiyor. Bu uygulama Dienes'in hangi ilkesine dayanır?",
+     "o": [
+      "Matematiksel değişkenlik ilkesi",
+      "Sarmal program ilkesi",
+      "Eylemsel temsil ilkesi",
+      "Dinamik ilke",
+      "Algısal değişkenlik ilkesi"
+     ],
+     "a": 0,
+     "e": "Dienes'in matematiksel değişkenlik ilkesi, bir kavramın ilgisiz değişkenlerinin değiştirilip temel yapısının sabit tutulmasıyla genellenmesini önerir. Algısal değişkenlik (çoklu somutlaştırma) ise aynı kavramın farklı materyallerle sunulmasıdır. Sarmal program Bruner'e aittir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hakan Bey kesirleri 3. sınıfta somut modellerle tanıtıyor; 5. sınıfta denk kesirler ve karşılaştırmayla, 7. sınıfta rasyonel sayılarla işlemlerle aynı kavrama daha soyut biçimde yeniden dönülmesini öngören bir yıllık plan hazırlıyor. Bu yaklaşım hangi kuramcının hangi önerisine uygundur?",
+     "o": [
+      "Skemp'in araçsal anlama görüşü",
+      "Dienes'in dinamik ilkesi",
+      "Piaget'nin korunum ilkesi",
+      "Polya'nın geriye bakma adımı",
+      "Bruner'in sarmal program önerisi"
+     ],
+     "a": 4,
+     "e": "Bruner'e göre her konu her yaşta uygun bir biçimde öğretilebilir; program aynı kavramlara artan karmaşıklık ve soyutlukla yeniden dönülerek sarmal olarak düzenlenmelidir. Kesirlerin yıllar içinde somuttan soyuta derinleştirilmesi bunun tipik örneğidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ayla Hanım ilk derste öğrencilerin bir problemi kendi yöntemleriyle çözmesine izin veriyor, sonra öğrencilerin çizdiği kutulu modeli ortak bir temsil haline getiriyor; ilerleyen haftalarda öğrenciler bu modeli bağlamdan bağımsız olarak denklem kurmada kullanıyor. Gerçekçi Matematik Eğitimi açısından bu süreç neyi gösterir?",
+     "o": [
+      "Matematiğin bağlamdan hiç yararlanmadan öğretilmesini",
+      "Modelin yalnız bir kez kullanılıp bırakılmasını",
+      "Öğrencilerin hazır formülleri ezberlemesini",
+      "Modelin bir durumun modeli olmaktan çıkıp matematiksel akıl yürütme için bir modele dönüşmesini",
+      "Öğretmenin tek yöntemi dayatmasını"
+     ],
+     "a": 3,
+     "e": "Gerçekçi Matematik Eğitiminde modeller önce belirli bir bağlamın modeli olarak doğar, sonra genelleşerek matematiksel akıl yürütme için bir araca dönüşür. Bu geçiş, öğrencinin informal stratejilerinden formal matematiğe uzanan yolu oluşturur.",
+     "l": 3
+    },
+    {
+     "q": "Freudenthal'in Gerçekçi Matematik Eğitimi yaklaşımında 'yatay matematikselleştirme' ile 'dikey matematikselleştirme' arasındaki farkı en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Yatay matematikselleştirme gerçek durumdan matematik dünyasına geçiştir; dikey matematikselleştirme matematik dünyası içinde daha soyut ve genel yapılar kurmaktır.",
+      "Dikey matematikselleştirme matematiksel sonucun gerçek duruma geri taşınmasıdır.",
+      "İki kavram aynı süreci farklı adlarla anlatır.",
+      "Yatay matematikselleştirme ezber, dikey anlamadır.",
+      "Yatay matematikselleştirme yalnız geometride, dikey yalnız cebirde yapılır."
+     ],
+     "a": 0,
+     "e": "Yatay matematikselleştirmede öğrenci bir bağlam problemini şematize eder, ilişkileri fark eder ve matematiksel bir dile çevirir. Dikey matematikselleştirmede ise semboller ve yöntemler üzerinde çalışarak kısaltma, genelleme ve formalleştirme yapar. İkisi birbirini tamamlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Cem Bey öğrencilerine 'Okul kantininin haftalık sipariş listesini nasıl hazırlamalı? Satış verilerine dayalı bir yöntem geliştirin ve bu yöntemi gelecek ay da kullanılabilecek biçimde açıklayan bir mektup yazın.' görevini veriyor. Bu görevin model oluşturma etkinliği ilkelerinden hangisini özellikle karşıladığı söylenebilir?",
+     "o": [
+      "Çözümün yalnız öğretmen tarafından değerlendirilmesini öngören dış değerlendirme ilkesi",
+      "Modelin paylaşılabilir ve yeniden kullanılabilir olmasını isteyen genellenebilirlik ilkesi",
+      "Öğretmenin hazır model sunduğu doğrudan aktarım ilkesi",
+      "Yalnız tek sayısal yanıt isteyen kapalılık ilkesi",
+      "Bağlamdan bağımsız soyutluk ilkesi"
+     ],
+     "a": 1,
+     "e": "Model oluşturma etkinliklerinin ilkeleri arasında gerçeklik, model oluşturma, öz değerlendirme, modelin belgelenmesi, genellenebilirlik (paylaşılabilir ve yeniden kullanılabilir olma) ve basit prototip yer alır. Yöntemi başkalarının gelecekte de kullanabileceği biçimde açıklama isteği genellenebilirliği hedefler.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Arzu Hanım bir problemi sorduktan sonra ilk parmak kaldıran öğrenciye hemen söz vermek yerine birkaç saniye bekliyor ve 'Herkes düşünsün, sonra eşinizle konuşun.' diyor. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Daha çok öğrencinin düşünmesine ve derslere katılmasına fırsat vermek",
+      "Hızlı öğrencileri cezalandırmak",
+      "Doğru yanıtı öğretmenin kendisinin vermesini sağlamak",
+      "Öğrencilerin dikkatini dağıtmak",
+      "Dersi uzatmak"
+     ],
+     "a": 0,
+     "e": "Bekleme süresinin uzatılması daha fazla öğrencinin yanıt üretmesini, yanıtların uzunluk ve niteliğinin artmasını sağlar. 'Düşün-eşleş-paylaş' ile birleştiğinde matematiksel iletişim yalnız hızlı yanıt veren birkaç öğrenciyle sınırlı kalmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Defne bir problemde 'Sayıları topladım çünkü öyle gibiydi.' diyor. Öğretmen Murat Bey 'Defne'nin dediğini başka sözcüklerle söyleyebilecek var mı? Defne, toplamanın bu durumda neden uygun olduğunu açıklayabilir misin?' diye soruyor. Öğretmenin bu davranışı NCTM'nin hangi süreç standardını desteklemeye yöneliktir?",
+     "o": [
+      "Yalnız veri analizi",
+      "Yalnız ölçme",
+      "Akıl yürütme ve ispat ile iletişim",
+      "Eşitlik ilkesi",
+      "Teknoloji ilkesi"
+     ],
+     "a": 2,
+     "e": "Öğretmen öğrenciden gerekçe istemekte ve diğer öğrencileri bu düşünceyi yeniden ifade etmeye davet etmektedir; bu, matematiksel iletişimi ve gerekçelendirmeye dayalı akıl yürütmeyi destekler. Ölçme ve veri analizi süreç değil içerik standartlarıdır.",
+     "l": 2
+    },
+    {
+     "q": "NCTM'nin teknoloji ilkesine uygun bir öğretmen davranışı aşağıdakilerden hangisidir?",
+     "o": [
+      "Teknolojiyi temel anlayışın yerine geçirerek hesap makinesiyle kavram öğretimini atlamak",
+      "Teknolojiyi yalnız ödül olarak oyun oynatmak için kullanmak",
+      "Matematik derslerinde teknolojiyi tamamen yasaklamak",
+      "Bütün işlemleri yalnız elektronik tablolarla yaptırmak",
+      "Dinamik geometri yazılımını öğrencilerin varsayım üretip sınamasına imkân verecek biçimde kullanmak"
+     ],
+     "a": 4,
+     "e": "NCTM'ye göre teknoloji matematik öğretimi için temel bir araçtır; öğretmenin yerini almaz, anlamayı derinleştirmek ve keşfi desteklemek için kullanılır. Dinamik yazılımla şekil sürüklenip değişmeyen özelliklerin araştırılması bunun tipik bir örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "Ausubel'in anlamlı öğrenme kuramıyla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+     "o": [
+      "Anlamlı öğrenme yalnız buluş yoluyla gerçekleşebilir.",
+      "Yeni bilgi, öğrencinin bilişsel yapısındaki ilgili ön bilgilere bağlandığında anlamlı öğrenme gerçekleşir.",
+      "Ezber, anlamlı öğrenmenin en etkili biçimidir.",
+      "Ön düzenleyiciler dersin sonunda verilen özetlerdir.",
+      "Ön bilgiler yeni öğrenmeyi etkilemez."
+     ],
+     "a": 1,
+     "e": "Ausubel'e göre öğrenmeyi en çok etkileyen etken öğrencinin zaten bildikleridir. Ön düzenleyiciler, yeni bilgiyi ön bilgiye bağlamak için ders başında sunulan genel çerçevelerdir. Ausubel sunuş yoluyla da anlamlı öğrenmenin mümkün olduğunu savunur.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen İlker Bey 'Yüzde' konusuna başlamadan önce öğrencilere 'Yüzde, bir bütünün 100 eşit parçaya bölündüğünde kaç parçasının alındığını gösteren özel bir kesirdir; kesirler ve ondalık gösterimle aynı ailedendir.' diyen kısa bir çerçeve sunuyor ve bunu bir kavram şemasıyla gösteriyor. Bu uygulama hangi kavrama örnektir?",
+     "o": [
+      "Kavram karikatürü",
+      "Bilişsel çatışma",
+      "Ön düzenleyici",
+      "Çalışılmış örnek",
+      "Performans görevi"
+     ],
+     "a": 2,
+     "e": "Ön düzenleyici, Ausubel'in önerdiği, yeni öğrenilecek bilgiyi öğrencinin var olan bilgileriyle ilişkilendiren ve dersten önce sunulan üst düzey bir çerçevedir. Yüzdenin kesir ve ondalık gösterimle ilişkilendirilmesi yeni bilgiye 'demir atacak' yer hazırlar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Seçil Hanım, öğrencisi Burak'ın kesirleri karşılaştırmada tek başına başaramadığı ama öğretmen 'Paydaları aynı yapsan ne olur?' diye ipucu verdiğinde başardığı işlemleri belirleyip etkinliklerini bu alanda yoğunlaştırıyor ve Burak ilerledikçe ipuçlarını azaltıyor. Bu yaklaşım hangi kavramlara dayanır?",
+     "o": [
+      "Araçsal anlama ve ezber",
+      "Algısal değişkenlik ve dinamik ilke",
+      "Yakınsal gelişim alanı ve iskele kurma",
+      "Kavram imajı ve kavram tanımı",
+      "Sayı korunumu ve tersinirlik"
+     ],
+     "a": 2,
+     "e": "Vygotsky'nin yakınsal gelişim alanı, öğrencinin tek başına yapabildikleri ile yardımla yapabildikleri arasındaki alandır. İskele kurma bu alanda verilen ve öğrenci yetkinleştikçe geri çekilen geçici destektir. Öğretmenin ipuçlarını azaltması iskelenin geri çekilmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Zehra '2, 4, 6, 8 sayılarının hepsi çift ve 4 tane olduğuna göre bütün çift sayıların toplamı da çifttir.' diyor ve bunu 'kesin kanıtlandı' kabul ediyor. Zehra'nın kullandığı akıl yürütme türü hangisidir?",
+     "o": [
+      "Tümdengelimsel akıl yürütme",
+      "Tümevarımsal akıl yürütme",
+      "Orantısal akıl yürütme",
+      "Olasılıksal akıl yürütme",
+      "Uzamsal akıl yürütme"
+     ],
+     "a": 1,
+     "e": "Belirli örneklerden genel bir sonuca varmak tümevarımsal akıl yürütmedir; bu yolla ulaşılan sonuç bir varsayımdır. Zehra'nın vardığı genelleme doğru olsa da kanıtı ispat değildir; 2a + 2b = 2(a + b) gibi genel bir gösterim tümdengelimsel bir ispat sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Mehmet Bey 'İki çift sayının toplamı her zaman çifttir.' önermesini sınıfta tartıştırıyor. Öğrencilerden biri on farklı örnekle önermeyi doğruluyor; diğeri ise bir çift sayıyı ikişerli gruplara ayrılmış nokta dizisi olarak çizip iki dizi birleştirildiğinde eşleşmemiş nokta kalmayacağını gösteriyor. İkinci öğrencinin gerekçelendirmesi için aşağıdakilerden hangisi söylenebilir?",
+     "o": [
+      "Birinci öğrencinin gerekçelendirmesinden daha zayıftır.",
+      "Karşı örnek sunarak önermeyi çürütmektedir.",
+      "Herhangi bir örneğe bağlı olmayan genel bir yapıyı gösterdiği için ispat niteliği taşıyan görsel bir genel argümandır.",
+      "Tümevarımsal bir örnek denemesidir.",
+      "Yalnız tek bir örnekle sınırlı olduğu için geçersizdir."
+     ],
+     "a": 2,
+     "e": "Örneklerin sayısı ne kadar artarsa artsın genellemeyi ispatlamaz. Nokta dizisi gösterimi ise belirli sayılara değil, 'ikişerli gruplanabilme' yapısına dayanır; çizilen örnek genel durumun temsilcisidir. Bu tür genel örnek (jenerik) argümanlar ilkokul ve ortaokulda ispata giden önemli bir basamaktır.",
+     "l": 3
+    },
+    {
+     "q": "'3 kalem 12 TL ise 5 kalem kaç TL'dir?' sorusunu çözen öğrenci Ada 'Bir kalem 4 TL, o hâlde 5 kalem 20 TL.' diyor; öğrenci Kaan ise '3 kalemden 5 kaleme 2 kalem arttı, fiyat da 2 TL artar, 14 TL.' diyor. Kaan'ın akıl yürütmesindeki temel sorun hangisidir?",
+     "o": [
+      "Ters orantı kurması",
+      "Sonucu yuvarlaması",
+      "Birim fiyatı hesaplaması",
+      "Problemi şekil çizerek çözmesi",
+      "Çarpımsal ilişki yerine toplamsal ilişki kurması"
+     ],
+     "a": 4,
+     "e": "Orantısal akıl yürütme, iki nicelik arasındaki çarpımsal ilişkinin korunmasını gerektirir. Kaan farkın sabit kaldığını varsayarak toplamsal düşünmektedir. Ada'nın birim değer stratejisi çarpımsal ilişkiyi doğru kullanır; doğru yanıt 20 TL'dir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nilay Hanım öğrencilerinden '1, 3, 6, 10, ...' dizisinin 20. terimini bulmalarını istiyor. Öğrenci Tolga tabloda her terimin bir öncekine eklenen sayıyı kullanarak 20. terime kadar tek tek hesaplıyor; öğrenci İpek ise noktalardan oluşan üçgen şekilleri iki kopyayla dikdörtgene tamamlayıp n·(n + 1)/2 kuralına ulaşıyor. İki öğrencinin düşünmesi arasındaki farkı en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Tolga yinelemeli (bir önceki terime dayalı) düşünürken İpek genel terimi doğrudan veren fonksiyonel bir genelleme yapmıştır.",
+      "İpek tümevarımsal, Tolga tümdengelimsel akıl yürütmüştür.",
+      "İki öğrenci de aynı türden genelleme yapmıştır.",
+      "Tolga'nın yöntemi yanlış, İpek'in yöntemi yalnız rastlantısal olarak doğrudur.",
+      "İki öğrencinin yöntemi de bu dizi için kullanılamaz."
+     ],
+     "a": 0,
+     "e": "Örüntü genellemesinde yinelemeli düşünme ardışık terimler arasındaki ilişkiye, fonksiyonel düşünme ise terim ile sıra numarası arasındaki ilişkiye odaklanır. Yinelemeli yol küçük terimlerde işe yarar ama 20. ya da 100. terim için verimsizdir; İpek'in kuralı 20. terimi doğrudan 210 olarak verir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi Skemp'in ilişkisel anlamaya ilişkin görüşleriyle çelişir?",
+     "o": [
+      "İlişkisel olarak öğrenilen bilgi daha kalıcıdır.",
+      "İlişkisel anlama yeni görevlere daha kolay uyarlanabilir.",
+      "İlişkisel anlama kavramlar arasında bağlantılar kurmayı gerektirir.",
+      "İlişkisel anlama kısa vadede daha hızlı sonuç verdiği için sınav hazırlığında her zaman araçsal anlamaya tercih edilmelidir.",
+      "İlişkisel anlama kendi başına motive edici olabilir."
+     ],
+     "a": 3,
+     "e": "Skemp'e göre araçsal anlama kısa vadede daha hızlı sonuç verir ve kolay öğrenilir; ilişkisel anlama ise daha fazla zaman ister ama daha kalıcı, uyarlanabilir ve motive edicidir. 'Kısa vadede hızlı sonuç' araçsal anlamanın özelliğidir, ilişkisel anlamanın değil.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Recep Bey eş küplerle '2 grup, her grupta 3 küp' kurduruyor; sonra öğrenciler bu durumu nokta gruplarıyla resimliyor; en son '2 × 3 = 6' yazıyorlar. Bruner'e göre küplerle yapılan ilk etkinlik hangi temsil biçimine örnektir?",
+     "o": [
+      "Sözel temsil",
+      "Sembolik temsil",
+      "Eylemsel (yapma yoluyla) temsil",
+      "Soyut temsil",
+      "İmgesel temsil"
+     ],
+     "a": 2,
+     "e": "Bruner'in temsil biçimleri eylemsel, imgesel ve semboliktir. Somut nesnelerle fiziksel olarak model kurmak eylemsel, resim çizmek imgesel, '2 × 3 = 6' yazmak sembolik temsildir. Öğretimde bu sıralama somuttan soyuta geçişi destekler.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ebru Hanım 2. sınıfta öğrencilerine dört farklı nesneyi 'renklerine göre' gruplattıktan sonra aynı nesneleri bu kez 'biçimlerine göre' yeniden gruplatıyor. Bu etkinlik hangi sayı öncesi beceriyi geliştirmeye yöneliktir?",
+     "o": [
+      "Sayı korunumu",
+      "Sıralama",
+      "Şipşak sayılama",
+      "Sınıflama",
+      "Ritmik sayma"
+     ],
+     "a": 3,
+     "e": "Sınıflama, nesneleri ortak özelliklerine göre gruplama becerisidir ve küme, sayı ve kapsama ilişkilerinin temelini oluşturur. Aynı nesnelerin farklı ölçütlere göre yeniden gruplanması sınıflamada esnekliği geliştirir.",
+     "l": 1
     }
    ]
   },
@@ -949,6 +1534,591 @@
      ],
      "a": 0,
      "e": "Toplam 2 + 3 + 3 + 4 + 48 = 60, ortalama 60 ÷ 5 = 12'dir; hesap doğrudur. Ancak beş kişiden dördü 4 sayfa ya da daha az okumuştur; 48 aykırı değeri ortalamayı yukarı çekmektedir. Sıralı verinin ortasındaki değer olan ortanca 3'tür ve bu grupta tipik değeri daha iyi temsil eder. Aykırı değeri keyfî olarak atmak doğru değildir; açıklık bir yayılım ölçüsüdür, merkezî eğilim ölçüsü değildir.",
+     "l": 3
+    },
+    {
+     "q": "2. sınıf öğrencisi Elif 'yüz beş' sayısını '1005' olarak yazıyor. Bu hatanın kaynağı ve uygun materyal eşleştirmesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Toplama işlemini bilmeme — toplama alıştırması",
+      "Rakamları tanımama — rakam kartları",
+      "Çarpım tablosunu bilmeme — çarpım tablosu ezberi",
+      "Dikkatsizlik — sayıyı tekrar yazdırmak",
+      "Sayıyı söylendiği gibi parçalara ayırıp yan yana yazma (basamak değerini kavrayamama) — onluk taban blokları ve basamak tablosu"
+     ],
+     "a": 4,
+     "e": "Elif 'yüz' için 100, 'beş' için 5 yazıp bunları yan yana dizmektedir; bu, sayı sözcüklerinin basamak değeri sistemine çevrilememesidir. Onluk taban bloklarıyla 1 yüzlük ve 5 birlik modelleyip basamak tablosuna yerleştirmek sıfırın onlar basamağındaki yer tutucu işlevini görünür kılar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kadir 52 − 37 işlemini alt alta yaparak sonucu 25 buluyor; birler basamağında '7'den 2 çıkmaz, 7 − 2 = 5' diyor. Bu sistematik hata için en uygun öğretim yaklaşımı hangisidir?",
+     "o": [
+      "Daha fazla çıkarma alıştırması verip hızını artırmak",
+      "Kadir'e 'Her zaman büyük sayıdan küçük sayıyı çıkar.' kuralını hatırlatmak",
+      "Onluk taban bloklarıyla 52'yi modelleyip bir onluğu on birliğe bozarak çıkarmayı yaptırmak ve bunu yazılı işlemle ilişkilendirmek",
+      "Çıkarma yerine toplama yaptırmak",
+      "İşlemi hesap makinesiyle kontrol ettirmek"
+     ],
+     "a": 2,
+     "e": "Kadir 'büyükten küçüğü çıkar' kuralını basamaklara ayrı ayrı uygulamaktadır; bu, onluk bozmanın anlamını kavrayamamaktan doğan sistematik bir hatadır. Bloklarla bir onluğun on birliğe dönüştürülmesi, yazılı algoritmadaki 'onluk bozma' adımını anlamlı kılar. Kuralı tekrar etmek hatayı pekiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Su '5 ÷ 0 = 0, çünkü sıfırla ne yapılırsa sonuç sıfırdır.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanabileceği en uygun yaklaşım hangisidir?",
+     "o": [
+      "'Sıfıra bölme yapılmaz.' kuralını ezberletmek",
+      "Sorunun yanıtını vermeden geçmek",
+      "5 ÷ 1 işlemini yaptırmak",
+      "Bölmeyi çarpmayla ilişkilendirip '0 ile hangi sayıyı çarparsak 5 elde ederiz?' diye sormak",
+      "Sıfırla çarpma alıştırmaları vermek"
+     ],
+     "a": 3,
+     "e": "5 ÷ 0 = a ise a × 0 = 5 olmalıdır; ancak hiçbir sayının sıfırla çarpımı 5 değildir. Bu yüzden sıfıra bölme tanımsızdır. Öğrenci 'sıfırla çarpma' kuralını bölmeye aşırı genellemektedir; bölme-çarpma ilişkisi bu genellemeyi kendi mantığıyla çürütür.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ozan 'Ben pizzanın yarısını yedim, kardeşim de pizzasının yarısını yedi; ikimiz eşit miktarda yedik.' diyor; ancak Ozan'ın pizzası küçük, kardeşininki büyük boydur. Bu düşüncedeki eksiklik nedir?",
+     "o": [
+      "Kesirleri toplarken paydaları toplaması",
+      "Paydası büyük kesri büyük sanması",
+      "Yarımı yanlış hesaplaması",
+      "Kesrin bir bütüne göre tanımlandığını, bütünler farklıysa eşit kesirlerin farklı miktarları gösterebileceğini göz ardı etmesi",
+      "Kesir ile ondalık gösterimi karıştırması"
+     ],
+     "a": 3,
+     "e": "Bir kesir her zaman belirli bir bütüne göre anlam kazanır. 1/2 = 1/2 sayısal olarak doğrudur, ama farklı büyüklükteki bütünlerin yarıları farklı miktarlardır. Kesir karşılaştırmalarında 'aynı bütün' koşulunun vurgulanması bu karışıklığı önler.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Nil bir daireyi eşit olmayan üç parçaya bölüp bir parçayı boyuyor ve 'Boyadığım kısım 1/3'tür.' diyor. Öğretmenin bu yanılgıyı gidermek için kullanabileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Ondalık gösterime geçmek",
+      "Daireyi daha fazla parçaya böldürmek",
+      "1/3 kesrini on kez yazdırmak",
+      "Kesrin pay ve paydasının adlarını ezberletmek",
+      "Farklı şekillerde eşit ve eşit olmayan bölünmüş bütünleri karşılaştırıp hangilerinin 'üçte bir' olarak adlandırılabileceğini kesir şeritleriyle tartıştırmak"
+     ],
+     "a": 4,
+     "e": "Bir kesirde payda bütünün eşit parçalara bölündüğünü gösterir. Nil parça sayısını saymakta ama eşitlik koşulunu göz ardı etmektedir. Örnek ve örnek olmayan durumların karşılaştırılması ve şeritlerin üst üste konarak parçaların eşit olup olmadığının denetlenmesi bu kritik özelliği görünür kılar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Arif tam sayılı kesir olan '2 1/3' ifadesini '2 × 1/3' olarak yorumlayıp değerini 2/3 buluyor. Bu yanılgının kaynağı ve uygun yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Kesirde paydanın anlamını bilmemesi; payda kavramını yeniden öğretmek",
+      "Cebirde yan yana yazılan sayı ve harfin çarpım anlamına gelmesini tam sayılı kesre genellemesi; kesir çubuklarıyla 2 bütün ve 1/3'ü modelleyip '2 + 1/3' anlamını vurgulamak",
+      "Çarpma işlemini bilmemesi; çarpım tablosu çalıştırmak",
+      "Dikkatsizlik; işlemi tekrar yaptırmak",
+      "Bölme işlemini bilmemesi; bölme alıştırması yaptırmak"
+     ],
+     "a": 1,
+     "e": "Tam sayılı kesirde yan yana yazım toplamı gösterir (2 1/3 = 2 + 1/3 = 7/3), oysa cebirde 2x yan yana yazımı çarpımdır. Bu gösterim farkı öğrencide yanılgıya yol açabilir. Somut modelle iki bütün ve bir üçte bir parçanın gösterilmesi toplama anlamını netleştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Mehtap '0,5 ile 1/5 aynı sayılardır, çünkü ikisinde de 5 var.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "1/5'i ezberden 0,2'ye çevirtmek",
+      "Kesir ve ondalık kavramlarını ayrı ünitelerde öğretmek",
+      "Yüzlük kare üzerinde 0,5'i ve 1/5'i ayrı ayrı boyatıp boyanan alanları karşılaştırtmak",
+      "İki sayıyı da sayı doğrusunda göstermeden karşılaştırtmak",
+      "0,5'in okunuşunu yazdırmak"
+     ],
+     "a": 2,
+     "e": "Öğrenci rakamların yüzey benzerliğine dayanarak değer yargısında bulunmaktadır. 0,5 yüzlük karenin 50 küçük karesini, 1/5 ise 20 küçük karesini kaplar; görsel karşılaştırma iki gösterimin farklı değerlerde olduğunu ve 1/5'in 0,2'ye eşit olduğunu ortaya koyar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Burak 3,45 ile 2,6 sayılarını alt alta toplarken sayıları sağdan hizalayıp sonucu 3,71 buluyor. Bu hatanın kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Eldeyi unutması",
+      "Doğal sayılardaki sağdan hizalama kuralını basamak değerini dikkate almadan ondalık gösterime aktarması",
+      "Virgülü sayının sonuna koyması",
+      "Çıkarma yapması",
+      "Toplama işlemini bilmemesi"
+     ],
+     "a": 1,
+     "e": "Ondalık sayılarda aynı basamaktaki değerler alt alta gelmelidir; bu da virgüllerin hizalanmasıyla sağlanır. Burak doğal sayılardaki alışkanlığıyla son rakamları hizalamış ve onda birlerle yüzde birleri toplamıştır; doğru sonuç 6,05'tir. Basamak tablosu ve para modeli bu hatayı görünür kılar.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Yusuf '6 ÷ 0,2 işleminin sonucu 3'tür, çünkü bölme sayıyı küçültür ve 6'yı 2'ye bölersem 3 olur.' diyor. Öğretmenin bu yanılgıyı gidermek için kullanabileceği en uygun bağlam hangisidir?",
+     "o": [
+      "'6 litre su 0,2 litrelik bardaklara doldurulursa kaç bardak dolar?' sorusunu bardak modeliyle tartıştırmak",
+      "Bölme kuralını tekrar ettirmek",
+      "Sonucu hesap makinesiyle bulup kopyalatmak",
+      "Virgülü silip işlemi yaptırmak",
+      "'6 elmayı 2 kişiye paylaştır.' problemini çözdürmek"
+     ],
+     "a": 0,
+     "e": "Gruplama (ölçme) anlamındaki bölme bağlamında 6 litre 0,2 litrelik bardaklara 30 kez bölünür; sonuç 30'dur ve bölünenden büyüktür. Bu bağlam hem 'bölme küçültür' yanılgısını hem de virgülü göz ardı etme hatasını çürütür. Paylaştırma bağlamı ise 1'den küçük bölende anlamsızlaşır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Gizem 'Bir ürünün fiyatı önce %50 artırılıp sonra %50 indirilirse ilk fiyatına döner.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanacağı en uygun etkinlik hangisidir?",
+     "o": [
+      "100 TL'lik bir ürün için iki adımı ayrı ayrı hesaplatıp sonucun 75 TL çıktığını görmelerini sağlamak",
+      "Yüzdeyi kesre çevirmeden geçmek",
+      "Yüzde sembolünün anlamını anlatmak",
+      "Yüzde artışı ve azalışı tanımlarını ezberletmek",
+      "Fiyatı %50 artırıp aynı tutarı çıkartmak"
+     ],
+     "a": 0,
+     "e": "Yüzdeler farklı bütünlere göre hesaplanır: 100 TL'nin %50 fazlası 150 TL, 150 TL'nin %50 eksiği 75 TL'dir. Gizem yüzdeleri sabit miktar gibi düşünmektedir. Somut bir başlangıç değeriyle hesap yapmak, ikinci yüzdenin yeni bütüne uygulandığını görünür kılar.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Cenk '−5 sayısı −2 sayısından büyüktür, çünkü 5, 2'den büyüktür.' diyor. Bu yanılgıyı gidermek için en uygun model hangisidir?",
+     "o": [
+      "Termometre ya da düşey sayı doğrusunda sıcaklıkların konumunu karşılaştırmak",
+      "İki renkli sayma pulları olmadan yalnız kuralı vermek",
+      "Negatif işaretini silip sayıları karşılaştırmak",
+      "Mutlak değer tanımını ezberletmek",
+      "Pozitif sayılar için çarpım tablosunu tekrarlamak"
+     ],
+     "a": 0,
+     "e": "Cenk sayıların mutlak değerlerini karşılaştırarak doğal sayı bilgisini negatif sayılara aktarmaktadır. Termometrede −5 °C'nin −2 °C'den daha aşağıda (daha soğuk) olduğu günlük deneyimle uyumludur ve sayı doğrusunda sağdaki sayının daha büyük olduğu fikrini destekler.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Sena '(−3)² = −9' sonucunu buluyor ve '−3² ile (−3)² aynıdır.' diyor. Öğretmenin bu yanılgıyı ele alırken vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Üslü sayılarda işaretin önemli olmadığını belirtmek",
+      "İki ifadenin her zaman eşit olduğunu söylemek",
+      "Parantezin üssün tabanını belirlediğini; (−3)² = (−3)·(−3) = 9 iken −3² = −(3·3) = −9 olduğunu çarpım olarak açık yazdırarak göstermek",
+      "Sonucu hesap makinesinin her zaman doğru gösterdiğini söylemek",
+      "Negatif sayıların karesinin alınamayacağını söylemek"
+     ],
+     "a": 2,
+     "e": "Üs, yalnız hemen önündeki tabana uygulanır. (−3)² ifadesinde taban −3'tür ve sonuç 9'dur; −3² ifadesinde ise taban 3'tür, önündeki eksi sonucu ters çevirir ve sonuç −9'dur. Çarpımı açık yazdırmak öğrencinin kısaltılmış gösterimin anlamını görmesini sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Furkan '2³ = 6' sonucunu yazıyor. Bu hatanın kaynağı ve uygun düzeltme yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dikkatsizlik; tekrar yazdırmak",
+      "Toplama işlemini bilmemesi; toplama alıştırması yaptırmak",
+      "Üssü tabanla çarpılacak bir çarpan gibi yorumlaması; 2³'ü 2 · 2 · 2 olarak açık yazdırıp birim küplerle 2 × 2 × 2'lik küp kurdurmak",
+      "Sayı okumayı bilmemesi; sayı okuma çalışması yaptırmak",
+      "Bölme işlemini bilmemesi; bölme alıştırması yaptırmak"
+     ],
+     "a": 2,
+     "e": "Üslü ifade tabanın kendisiyle tekrarlı çarpımıdır; 2³ = 2 · 2 · 2 = 8'dir. Furkan 2 × 3 işlemini yapmıştır. Kenarı 2 birim olan küpün kaç birim küpten oluştuğunu saymak, 'küp' adının ve üssün anlamını somutlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Talha 'Bir sayının sıfırıncı kuvveti sıfırdır; çünkü hiç çarpmıyoruz.' diyor. Öğretmenin bu yanılgıyı gidermek için kullanabileceği en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnız pozitif üslerle çalışmak",
+      "Sorunun sınavda çıkmayacağını söylemek",
+      "'Sıfırıncı kuvvet birdir.' kuralını ezberletmek",
+      "Sıfırla çarpma örnekleri vermek",
+      "2⁴, 2³, 2², 2¹ değerlerini alt alta yazdırıp her adımda 2'ye bölündüğünü fark ettirerek örüntüyü 2⁰'a sürdürmek"
+     ],
+     "a": 4,
+     "e": "Örüntü yaklaşımında üs bir azaldıkça değer tabana bölünür: 16, 8, 4, 2 ve sonra 1. Böylece 2⁰ = 1 kuralı keyfî bir ezber olmaktan çıkar, sistemin tutarlılığından doğan bir sonuç olarak anlaşılır. Aynı örüntü negatif üslere de genişletilebilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Aslı 'x + y = 10 denkleminde x ile y aynı değeri alamaz, çünkü farklı harflerle gösterilmişler.' diyor. Bu yanılgı hakkında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Farklı harflerin farklı değerler almak zorunda olduğu düşüncesi bir cebir yanılgısıdır; x = y = 5 çözümünün tartışılması uygundur.",
+      "Bu düşünce bir dikkat hatasıdır ve tekrar okumayla düzelir.",
+      "Aslı'nın düşüncesi doğrudur; farklı harfler her zaman farklı sayıları gösterir.",
+      "Bu yanılgı yalnız geometri derslerinde görülür.",
+      "Aslı harfleri sayı yerine nesne olarak düşünmektedir."
+     ],
+     "a": 0,
+     "e": "Değişkenler farklı harflerle gösterilse de aynı değeri alabilir; farklı harf yalnızca 'farklı olabilir' anlamına gelir. x = 5, y = 5 çözümünü bulmak ve denklemi sağlayan çiftleri tabloyla listelemek bu yanılgıyı açığa çıkarır. Harfi nesne sanma ise ayrı bir yanılgıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Koray '−(x − 3) ifadesini −x − 3 olarak sadeleştiriyor. Bu hatayı gidermeye yönelik en uygun yaklaşım hangisidir?",
+     "o": [
+      "Yalnız pozitif ifadelerle çalışmak",
+      "İşlemi bir kez daha yazdırmak",
+      "Parantezleri her zaman silmesini öğütlemek",
+      "Eksi işaretini görmezden gelmesini söylemek",
+      "−(x − 3) ifadesini −1 · (x − 3) olarak yazdırıp dağılma özelliğini cebir karolarıyla ya da x yerine sayı koyarak sınatmak"
+     ],
+     "a": 4,
+     "e": "Parantezin önündeki eksi, parantez içindeki her terimi −1 ile çarpar: −(x − 3) = −x + 3. Koray yalnız ilk terime uygulamaktadır. x = 5 gibi bir değer koyunca ifadenin −2 değerini verdiği, Koray'ın sonucunun ise −8 verdiği görülür; bu sayısal sınama çelişkiyi açığa çıkarır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Leyla '(a + b)² = a² + b²' yazıyor. Öğretmenin bu yanılgıyı gidermek için kullanabileceği en uygun yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "a ve b'yi her zaman sıfır alarak örnek vermek",
+      "Kenarı (a + b) olan bir kareyi a ve b uzunluklarına göre bölüp a², b² ve iki tane a·b alanını gösteren alan modeliyle çalışmak",
+      "Özdeşliği on kez yazdırmak",
+      "Üslü ifadelerin dağılma özelliğini gösterdiğini söylemek",
+      "Konuyu yalnız sembolik düzeyde ezberletmek"
+     ],
+     "a": 1,
+     "e": "Leyla kare almanın toplama üzerine dağıldığını varsaymaktadır; bu, dağılma özelliğinin aşırı genellenmesidir. Alan modelinde kenarı a + b olan karenin alanı a² + 2ab + b² olarak görünür; eksik kalan iki dikdörtgen öğrencinin yanılgısını somut biçimde ortaya çıkarır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Selim 'x + 5 = 12 denkleminde 5'i karşıya atarsam işareti değişir.' kuralını ezbere uyguluyor; ancak '3x = 12' denkleminde '3'ü karşıya atınca −3 olur' diyerek x = 12 − 3 = 9 buluyor. Bu hatanın temel nedeni nedir?",
+     "o": [
+      "Toplama işlemini bilmemesi",
+      "Eşittir işaretini görmezden gelmesi",
+      "Çarpma tablosunu bilmemesi",
+      "Eşitliğin iki tarafına aynı işlemi yapma ilkesini anlamadan 'karşıya atma' kuralını ezberlemesi",
+      "Denklemdeki harfin nesne olduğunu düşünmesi"
+     ],
+     "a": 3,
+     "e": "'Karşıya at, işaret değiştir' kısaltması, eşitliğin her iki tarafına aynı ters işlemi uygulama ilkesinin anlamsız bir ezberidir. Selim çarpmanın tersinin bölme olduğunu kurala yansıtamamıştır. Terazi modeliyle 'her iki taraftan aynı şeyi çıkar ya da her iki tarafı aynı sayıya böl' anlayışı kurulmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Hande bir paralelkenarın alanını hesaplarken iki komşu kenar uzunluğunu çarpıyor. Öğretmenin bu yanılgıyı gidermek için en uygun etkinliği hangisidir?",
+     "o": [
+      "Yalnız dikdörtgen alanı problemleri çözdürmek",
+      "Paralelkenarı kesip bir parçasını öbür yana taşıyarak dikdörtgene dönüştürmek ve dikdörtgenin kenarlarının taban ile yükseklik olduğunu fark ettirmek",
+      "Kenarları ölçüp toplamasını istemek",
+      "Paralelkenarın çevresini hesaplatmak",
+      "Paralelkenarın alan formülünü ezberletmek"
+     ],
+     "a": 1,
+     "e": "Hande dikdörtgen alanı formülünü (iki komşu kenarın çarpımı) paralelkenara aşırı genellemektedir. Kesip yeniden düzenleme etkinliği alanın korunduğunu, ancak oluşan dikdörtgenin bir kenarının eğik kenar değil yükseklik olduğunu gösterir. Eğik kenar arttıkça alanın değişmeyebileceği de dinamik yazılımla görülebilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Murat 'Dikdörtgenin köşegenleri simetri eksenidir; dikdörtgeni köşegenden katlarsam iki parça üst üste gelir.' diyor. Öğretmenin bu yanılgıyı gidermek için en uygun etkinliği hangisidir?",
+     "o": [
+      "Simetri ekseninin tanımını ezberletmek",
+      "Köşegenin uzunluğunu hesaplatmak",
+      "Dikdörtgenin çevresini ölçtürmek",
+      "Yalnız kare üzerinde katlama yaptırmak",
+      "Kâğıttan kesilmiş kare olmayan bir dikdörtgeni köşegeni boyunca katlatıp parçaların çakışıp çakışmadığını gözletmek"
+     ],
+     "a": 4,
+     "e": "Köşegen dikdörtgeni iki eş üçgene ayırır, ama bu üçgenler katlamayla üst üste gelmez; çünkü eşlik bir dönme gerektirir. Kare olmayan dikdörtgenin simetri eksenleri yalnız karşılıklı kenarların orta noktalarını birleştiren iki doğrudur. Yalnız kareyle çalışmak yanılgıyı pekiştirir, çünkü karede köşegenler simetri eksenidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Rana bir üçgenin yüksekliğini çizmesi istendiğinde, geniş açılı üçgende her zaman en üst köşeden yatay tabana bir dik indirip yüksekliğin üçgenin içinde kalması gerektiğini söylüyor. Bu yanılgının kaynağı ve uygun yaklaşım hangisidir?",
+     "o": [
+      "Kenar uzunluklarını karıştırması; cetvel kullanımı öğretmek",
+      "Sayı doğrusunu bilmemesi; sayı doğrusu etkinliği yapmak",
+      "Çevre-alan karışıklığı; alan problemi çözdürmek",
+      "Prototip görüntülere bağlılık; farklı yönelimdeki ve geniş açılı üçgenlerde, uzantıya inen yüksekliklerin dinamik geometri yazılımıyla gösterilmesi",
+      "Açı ölçmeyi bilmemesi; iletki kullanımı öğretmek"
+     ],
+     "a": 3,
+     "e": "Ders kitaplarında yükseklik çoğunlukla dar açılı üçgenlerde, yatay tabana inen ve içeride kalan bir doğru parçası olarak çizilir. Bu prototip, geniş açılı üçgenlerde yüksekliğin tabanın uzantısına inebileceğinin ve her köşeden bir yükseklik çizilebileceğinin görülmesini engeller.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Doğa '1,5 saat 1 saat 50 dakikadır.' diyor. Bu hatanın temel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Toplama işlemini bilmemesi",
+      "Kronometre kullanamaması",
+      "Saati okumayı bilmemesi",
+      "Kesirleri sıralayamaması",
+      "Zaman ölçüsünün 60'lık yapısını göz ardı edip ondalık gösterimi onluk sisteme göre dakikaya çevirmesi"
+     ],
+     "a": 4,
+     "e": "Ondalık gösterim onluk sisteme göredir: 1,5 saat = 1 saat + 0,5 saat = 1 saat 30 dakikadır. Doğa ondalık kısmı doğrudan dakika sayısı gibi okumaktadır. Saat kadranının yarısını göstererek 0,5 saatin 30 dakika olduğunu somutlaştırmak etkili bir yoldur.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hacer Hanım masanın uzunluğunu önce kurşunkalemlerle, sonra silgilerle ölçtürüyor. Öğrenci Emir 'Silgiyle ölçünce daha çok sayı çıktı, demek ki masa uzadı.' diyor. Emir hangi ölçme ilişkisini henüz kavramamıştır?",
+     "o": [
+      "Birim küçüldükçe ölçü sayısının arttığı ters ilişkiyi",
+      "Alan ile çevrenin aynı olduğunu",
+      "Uzunluğun korunumunun her durumda bozulduğunu",
+      "Cetvelin sıfırdan başladığını",
+      "Birimlerin her zaman standart olması gerektiğini"
+     ],
+     "a": 0,
+     "e": "Aynı uzunluk daha küçük birimle ölçüldüğünde daha çok birim gerekir; birim ile ölçü sayısı arasında ters ilişki vardır. Emir ölçü sayısını uzunluğun kendisi sanmaktadır. Standart olmayan birimlerle karşılaştırmalı ölçümler bu ilişkiyi standart birimlere geçmeden önce kavratmak için kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Feyza '3, 9, 2, 7, 5' verisinin ortancasını bulurken veriyi sıralamadan ortadaki sayıyı seçip ortancayı 2 olarak buluyor. Bu hatanın düzeltilmesi için en uygun yaklaşım hangisidir?",
+     "o": [
+      "Aritmetik ortalamayı hesaplatmak",
+      "Tepe değeri bulmasını istemek",
+      "Ortancanın veriler büyüklüğe göre sıralandığında ortadaki değer olduğunu, verileri temsil eden boylara göre dizilmiş çubuklarla göstermek",
+      "Ortancanın en büyük değer olduğunu söylemek",
+      "Verilerin toplamını buldurmak"
+     ],
+     "a": 2,
+     "e": "Ortanca sıralanmış verinin tam ortasındaki değerdir; burada sıralı veri 2, 3, 5, 7, 9 olduğundan ortanca 5'tir. Feyza 'ortada' kelimesini yazılış sırasına göre yorumlamaktadır. Boylara göre dizilen öğrenciler ya da çubuklar sıralamanın neden gerekli olduğunu somutlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Neslihan bir sınıftaki öğrencilerin ayakkabı numaraları verisinde tepe değeri (mod) sorulunca en büyük ayakkabı numarasını yazıyor. Neslihan'ın yanılgısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tepe değeri ortanca ile karıştırması",
+      "Tepe değeri en sık tekrar eden değer yerine en büyük değer olarak yorumlaması",
+      "Veri toplamayı bilmemesi",
+      "Sütun grafiği okuyamaması",
+      "Aritmetik ortalamayı yanlış hesaplaması"
+     ],
+     "a": 1,
+     "e": "Tepe değer (mod) veri setinde en sık görülen değerdir. 'Tepe' sözcüğünün günlük dildeki 'en yüksek' anlamı bu yanılgıyı besler. Sıklık tablosu ya da nokta grafiğinde en yüksek sütunun değerin kendisi değil, o değerin sıklığı olduğunun vurgulanması uygundur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kerem bir madeni para altı kez atıldığında 'YYYYYY' dizisinin 'YTYTTY' dizisinden çok daha az olası olduğunu söylüyor, çünkü ikincisi 'daha rastgele görünüyor'. Bu yanılgı hangisidir ve nasıl ele alınmalıdır?",
+     "o": [
+      "Eşit olasılık yanılgısı; zar kullanarak deney yapmak",
+      "Sonuç yaklaşımı yanılgısı; olasılığı yüzdeye çevirmek",
+      "Temsil edicilik yanılgısı; her iki dizinin de aynı olasılığa (1/64) sahip olduğunu olası tüm diziler üzerinden tartıştırmak",
+      "Ortalama yanılgısı; verilerin ortalamasını almak",
+      "Kumarbaz yanılgısı; altıdan fazla atış yaptırmak"
+     ],
+     "a": 2,
+     "e": "Temsil edicilik yanılgısında öğrenci, rastgele süreçte 'karışık görünen' dizinin daha olası olduğunu düşünür. Oysa belirli her altı atışlık dizinin olasılığı (1/2)⁶ = 1/64'tür. Ancak 'üç yazı üç tura' gibi bir sonuç sınıfı daha olasıdır; belirli dizi ile sonuç sınıfı arasındaki ayrım tartışılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Yiğit 'Yarın yağmur yağma olasılığı %50'dir, çünkü ya yağar ya yağmaz.' diyor. Bu düşünceyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Kumarbaz yanılgısının bir örneğidir.",
+      "İki olası sonuç bulunmasını sonuçların eşit olasılıklı olduğu biçiminde yorumlayan eşit olasılık yanılgısıdır.",
+      "Temsil edicilik yanılgısıdır.",
+      "Olasılığın 1'den büyük olabileceği düşüncesidir.",
+      "Klasik olasılık tanımına tamamen uygundur."
+     ],
+     "a": 1,
+     "e": "Klasik olasılık hesabı ancak sonuçların eşit olasılıklı olduğu durumlarda kullanılabilir. Yağmur yağması ve yağmaması eşit olasılıklı değildir; olasılık iklim verileri gibi göreli sıklıklara dayanır. Hileli bir para ya da çok sayıda kırmızı, az sayıda mavi top içeren torba örnekleri bu yanılgıyı sorgulatır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Ece bir torbadan çekilen topların rengini 10 deneme sonunda kaydedip 'Kırmızı top 7 kez geldi, o hâlde torbadaki topların tam %70'i kırmızıdır.' diyor. Öğretmenin bu düşünceyi sorgulatmak için en uygun etkinliği hangisidir?",
+     "o": [
+      "10 denemenin yeterli olduğunu söyleyip sonucu kabul etmek",
+      "Yalnız bir deneme yapmak",
+      "Torbadaki topları saymadan sonucu ezberletmek",
+      "Deneme sayısını 10'dan 100'e ve 1000'e çıkararak (simülasyonla) göreli sıklığın nasıl değiştiğini ve kuramsal olasılığa yaklaştığını incelemek",
+      "Deney sonuçlarını hiç kaydetmemek"
+     ],
+     "a": 3,
+     "e": "Az sayıda denemeye dayanan göreli sıklık, kuramsal olasılıktan önemli ölçüde sapabilir. Deneme sayısı arttıkça göreli sıklık kararlı hale gelir ve kuramsal değere yaklaşır (büyük sayılar yasası). Simülasyon bu eğilimi hızlıca görünür kılar.",
+     "l": 3
+    },
+    {
+     "q": "Somut materyallerin matematik öğretiminde kullanımıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Materyal, kavramın yapısını yansıtacak biçimde seçilmelidir.",
+      "Somut, görsel ve sembolik temsiller arasında aşamalı geçiş yapılmalıdır.",
+      "Gereğinden süslü materyaller dikkati kavramdan uzaklaştırabilir.",
+      "Materyal etkinliği ile yazılı semboller arasında açık bağlantılar kurulmalıdır.",
+      "Materyal öğrencinin eline verildiğinde kavram kendiliğinden öğrenilir; materyal ile sembolik gösterim arasında bağ kurmaya gerek yoktur."
+     ],
+     "a": 4,
+     "e": "Materyal kendi başına kavram öğretmez; öğrenci materyal üzerinde yaptığı eylemleri düşünüp sembollerle ilişkilendirdiğinde öğrenme gerçekleşir. Bağlantı kurulmazsa öğrenci materyalle başarılı, yazılı işlemde başarısız olabilir; somut-görsel-soyut sıralaması bu geçişi planlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Ayten Hanım öğrencilerinin onluk taban bloklarıyla eldeli toplama yapabildiğini ama aynı işlemleri kâğıtta yaparken hata yaptığını fark ediyor. Bu durumun en olası nedeni ve uygun çözüm aşağıdakilerden hangisidir?",
+     "o": [
+      "Toplama işleminin bu yaşta öğretilemeyecek olması",
+      "Blokların renklerinin uygun olmaması; renkleri değiştirmek",
+      "Blok eylemleri ile yazılı algoritmanın adımları arasında bağ kurulmamış olması; her blok eylemini aynı anda yazılı adımla kaydettirmek",
+      "Öğrencilerin dikkatsiz olması; daha fazla alıştırma vermek",
+      "Blokların gereksiz olması; blok kullanımını bırakmak"
+     ],
+     "a": 2,
+     "e": "Somut modelle yapılan işlemin sembolik algoritmayla paralel kaydedilmesi (örneğin on birliği bir onluğa dönüştürürken 'elde 1' yazılması) iki temsil arasında köprü kurar. Bu bağlantı yapılmazsa öğrenci iki ayrı ve ilgisiz beceri geliştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Mesut Bey tam sayılarla toplama işlemini öğretirken pozitif için sarı, negatif için kırmızı pullar kullanıyor ve bir sarı ile bir kırmızı pulun birbirini 'sıfırladığını' gösteriyor. Bu modelin en doğrudan desteklediği kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Üslü ifadelerde çarpma",
+      "Toplamaya göre ters elemanlar ve sıfır çiftleri",
+      "Ondalık sayılarda basamak değeri",
+      "Kesirlerde genişletme",
+      "Açı ölçme"
+     ],
+     "a": 1,
+     "e": "İki renkli pul modelinde +1 ile −1'in eşleşmesi sıfırı verir; bu, toplamaya göre ters eleman kavramını somutlaştırır. Örneğin 3 + (−5) işleminde üç sıfır çifti çıkarılınca iki kırmızı pul kalır ve sonuç −2 olur. Model çıkarma işlemine de sıfır çiftleri eklenerek uygulanabilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Gönül Hanım öğrencilerinin kesir yanılgılarını belirlemek için bir test hazırlıyor: İlk maddede öğrenci 'Doğru' ya da 'Yanlış' dediğinde iki farklı sonraki maddeye yönlendiriliyor ve öğrencinin izlediği yol sonunda belirli bir 'çıkış' ile sonuçlanıyor. Öğretmenin kullandığı ölçme aracı aşağıdakilerden hangisidir?",
+     "o": [
+      "Yapılandırılmış grid",
+      "Eşleştirme testi",
+      "Kavram haritası",
+      "Tanılayıcı dallanmış ağaç",
+      "Kelime ilişkilendirme testi"
+     ],
+     "a": 3,
+     "e": "Tanılayıcı dallanmış ağaçta birbirine bağlı doğru-yanlış maddeleri bulunur; öğrencinin her yanıtı onu farklı bir sonraki maddeye götürür ve hangi çıkışa ulaştığı, sahip olduğu yanılgıyı gösterir. Yapılandırılmış grid ise numaralı kutular içinden seçim yapmaya dayanır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Arzu Hanım hata yapan öğrencisi Doruk'la birebir görüşürken önüne kesir çubukları koyup 'Bana 2/3 ile 3/4'ün nasıl karşılaştırılacağını göster ve ne düşündüğünü anlat.' diyor; Doruk'un yanıtlarına göre yeni sorular soruyor. Bu yöntemin temel üstünlüğü hangisidir?",
+     "o": [
+      "Öğrencinin düşünme sürecini derinlemesine ortaya çıkarması ve yanıtlarına göre esnek olarak ilerleyebilmesi",
+      "Öğrencinin yalnız son yanıtını incelemesi",
+      "Kısa sürede çok sayıda öğrenciye uygulanabilmesi",
+      "Puanlamasının tamamen nesnel olması",
+      "Hiç materyal gerektirmemesi"
+     ],
+     "a": 0,
+     "e": "Klinik görüşme, öğrencinin sorulara ve materyale verdiği tepkilerden düşünme biçimini çözümlemeyi sağlar; görüşmeci öğrencinin yanıtlarına göre soruları uyarlar. Zaman alıcıdır ve geniş gruplara uygulanamaz; bu nedenle çoğu zaman bir tarama testinden sonra kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Yeşim Hanım öğrencilerin yanlış yanıtlarını sınıflandırırken bir öğrencinin her işlemde farklı ve rastgele hatalar yaptığını, diğer öğrencinin ise farklı işlemlerde aynı yanlış kuralı tutarlı biçimde uyguladığını fark ediyor. Bu iki durum hakkında aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Hatalar hiçbir zaman sınıflandırılmamalıdır.",
+      "İki öğrencinin durumu da aynı türden kavram yanılgısıdır.",
+      "Her iki öğrencinin de yalnız daha fazla alıştırma yapması yeterlidir.",
+      "İkinci öğrencinin hatası sistematik bir kavram yanılgısına işaret eder ve öğretimde o yanlış kuralın kaynağı ele alınmalıdır; birincisi daha çok dikkat ya da işlem hatasıdır.",
+      "Birinci öğrencinin hataları ciddi bir kavram yanılgısını, ikincisininki dikkatsizliği gösterir."
+     ],
+     "a": 3,
+     "e": "Kavram yanılgısı, öğrencinin tutarlı biçimde uyguladığı, kendi içinde mantıklı ama yanlış bir kuraldan kaynaklanır; bu yüzden hata analizi tutarlılığa bakar. Rastgele ve tutarsız hatalar daha çok dikkat, yorgunluk ya da işlem hatasıdır. Sistematik hata için kuralın kaynağına yönelik bilişsel çatışma ve yeniden yapılandırma gerekir.",
+     "l": 3
+    },
+    {
+     "q": "Somut-görsel-soyut (somut-temsili-soyut) öğretim sırasına uygun bir kesir toplama etkinliği planı aşağıdakilerden hangisidir?",
+     "o": [
+      "Önce kural ezberi, sonra çubuklarla kontrol",
+      "Yalnız sembollerle işlem",
+      "Önce kesir çubuklarıyla toplama, sonra kesir şeritlerinin resmini çizerek toplama, en son sembollerle işlem",
+      "Önce sembollerle işlem, sonra resim, en son çubuklar",
+      "Önce resim, sonra sembol, materyal kullanmadan"
+     ],
+     "a": 2,
+     "e": "Somut-görsel-soyut yaklaşımı öğrencinin önce nesnelerle eylemde bulunmasını, sonra bu eylemi çizimlerle temsil etmesini, en son sembolik gösterime geçmesini öngörür. Bu sıra Bruner'in eylemsel-imgesel-sembolik temsil sıralamasıyla uyumludur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Pınar 'Bir dikdörtgenin alanı 24 cm² ise kenarları kesinlikle 4 cm ve 6 cm'dir.' diyor. Öğretmenin bu düşünceyi sorgulatmak için en uygun etkinliği hangisidir?",
+     "o": [
+      "Alan biriminin cm² olduğunu tekrar ettirmek",
+      "24 birim kareyi kullanarak oluşturulabilecek tüm farklı dikdörtgenleri kareli kâğıtta buldurmak",
+      "Yalnız 4 cm'ye 6 cm'lik dikdörtgeni çizdirmek",
+      "Dikdörtgenin çevresini hesaplatmak",
+      "Alan formülünü ezberletmek"
+     ],
+     "a": 1,
+     "e": "Pınar tek bir prototip örneğe bağlı kalmaktadır. 24 birim kareyle 1 × 24, 2 × 12, 3 × 8 ve 4 × 6 dikdörtgenleri oluşturulabilir; tam sayı olmayan kenarlarla daha fazlası da mümkündür. Etkinlik aynı alanın farklı boyutlarla elde edilebileceğini ve çarpanlar ile alan arasındaki ilişkiyi gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kemal '3/4 ile 3/5'i karşılaştırırken payları aynı olduğu için iki kesir eşittir.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Payda büyükse kesrin büyük olduğunu söylemek",
+      "Kesirleri sıralama kuralını ezberletmek",
+      "Kesirleri ondalığa çevirmeden yalnız payları karşılaştırtmak",
+      "Aynı uzunluktaki iki kesir şeridini dörde ve beşe bölüp üçer parçayı boyatarak boyanan uzunlukları karşılaştırtmak",
+      "Payları ve paydaları ayrı ayrı toplamasını istemek"
+     ],
+     "a": 3,
+     "e": "Kemal yalnız paya bakarak kesri tek bir doğal sayı gibi değerlendirmektedir. Paylar eşitken paydası küçük olan kesrin parçaları daha büyüktür; dolayısıyla 3/4 > 3/5'tir. Şerit modeli parça büyüklüğünün paydaya bağlı olduğunu görünür kılar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Sinan 'Dairenin çevresi ile alanı aynı formülle bulunur; ikisinde de π var.' diyor ve 3 cm yarıçaplı dairenin çevresini π · 3² olarak hesaplıyor. Öğretmenin bu karışıklığı gidermek için en uygun etkinliği hangisidir?",
+     "o": [
+      "Daire biçimindeki nesnelerin çevresini iple ölçüp çapla karşılaştırtmak; alanı ise kareli kâğıtta birim kare sayarak tahmin ettirmek",
+      "Yalnız alan formülünü kullanmasını söylemek",
+      "İki formülü yan yana ezberletmek",
+      "Daire yerine kare üzerinde çalışmak",
+      "π'nin değerini 3 olarak almasını söylemek"
+     ],
+     "a": 0,
+     "e": "Çevre bir uzunluk (bir boyutlu), alan ise yüzey ölçüsüdür (iki boyutlu); formüllerin ortak π içermesi öğrencide karışıklık yaratabilir. İple ölçüm çevrenin çapın yaklaşık 3 katı olduğunu, birim kare sayma da alanın yarıçapın karesiyle ilişkili olduğunu deneyimle gösterir. Birimlerin (cm ve cm²) karşılaştırılması da ayrımı pekiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Matematikte kavram yanılgılarının kaynaklarıyla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+     "o": [
+      "Karenin dikdörtgen olmadığını düşünme — Prototip örneklere bağlılık",
+      "Çarpmanın her zaman büyüttüğü düşüncesi — Ders kitabındaki yanlış bir tanımdan doğar.",
+      "Eşittir işaretini 'sonucu yaz' komutu sanma — Erken sınıflarda yalnız 'a + b = □' biçimli işlemlerle karşılaşma",
+      "Kesirlerde paydası büyük olanı büyük sanma — Doğal sayı bilgisinin aşırı genellenmesi",
+      "Tepe değeri en büyük değer sanma — Günlük dildeki anlamın etkisi"
+     ],
+     "a": 1,
+     "e": "'Çarpma büyütür' düşüncesi bir ders kitabı hatasından değil, öğrencinin doğal sayılarla yaptığı deneyimlerin 1'den küçük sayılara aşırı genellenmesinden kaynaklanır. Diğer eşleştirmeler alan yazındaki yaygın açıklamalarla uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hülya Hanım'ın öğrencilerinden Tuna, 0,3 × 0,2 = 0,06 sonucunu doğru buluyor; ancak 'Neden çarpım çarpanlardan küçük?' sorusuna 'Kural öyle, virgülden sonra basamak sayılarını topluyoruz.' yanıtını veriyor. Tuna'nın durumu hakkında aşağıdakilerden hangisi en doğrudur?",
+     "o": [
+      "İşlemsel olarak doğru sonuca ulaşmış ama kavramsal anlayış göstermemiştir; çarpmanın 'bir miktarın bir kesri' anlamı yüzlük kare modeliyle ele alınmalıdır.",
+      "Bu durumda ek bir öğretime gerek yoktur.",
+      "Hem işlemsel hem kavramsal olarak tam bir anlayışa sahiptir.",
+      "Kavramsal anlayışı vardır ama işlemsel bilgisi eksiktir.",
+      "Kavram yanılgısı vardır; sonucu yanlıştır."
+     ],
+     "a": 0,
+     "e": "Tuna'nın doğru yanıtı, arkasındaki anlayışı garanti etmez. 0,3 × 0,2 işlemi '0,2'nin onda üçü' olarak düşünüldüğünde, yüzlük karenin 2 sütununun 3/10'u alınır ve 6 küçük kare elde edilir. Doğru cevap ile anlama arasındaki fark, yanılgı tanısında yalnız sonuca bakılmamasının nedenidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Cemre 'n + 5 ifadesi her zaman n'den büyüktür; ama 2n de her zaman n'den büyüktür.' diyor. Öğretmenin bu ifadeyi sorgulatmak için kullanabileceği en uygun soru hangisidir?",
+     "o": [
+      "2n ile n'nin toplamı kaçtır?",
+      "n + 5 ifadesinin değeri n'ye bağlı mıdır?",
+      "n yerine 10 koyarsan ne olur?",
+      "n yerine 0 ve negatif bir sayı koyduğunda 2n ile n'yi karşılaştırdığında ne görüyorsun?",
+      "2n ifadesini sözel olarak nasıl okursun?"
+     ],
+     "a": 3,
+     "e": "Cemre değişkeni yalnız pozitif doğal sayılar gibi düşünmektedir. n + 5 her gerçek sayı için n'den büyüktür; 2n ise yalnız n pozitifken n'den büyüktür. n = 0 için eşit, n negatifken (örneğin n = −3 için 2n = −6) n'den küçüktür. Bu karşı örnekler değişkenin alabileceği değerlerin genişliğini fark ettirir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Umut 1 m³'ü litreye çevirirken '1 m³ = 1 litre, çünkü ikisi de hacim birimi.' diyor. Öğretmenin bu yanılgıyı gidermek için en uygun etkinliği hangisidir?",
+     "o": [
+      "1 dm³'lük küpün 1 litre su aldığını gösterip 1 m³'lük bir küpün kenarına kaç dm'lik küp sığdığını (10 × 10 × 10) birim küplerle modelletmek",
+      "Yalnız uzunluk birimleriyle çalışmak",
+      "Litreyi kütle birimi olarak tanıtmak",
+      "1 m³'ü 100 litre olarak yazdırmak",
+      "Hacim birimlerini ezberletmek"
+     ],
+     "a": 0,
+     "e": "1 litre 1 dm³'e eşittir; 1 m³ ise 10 × 10 × 10 = 1000 dm³, yani 1000 litredir. Umut aynı niceliğin farklı birimlerini eşit sanmaktadır. Somut küp modeli hacim dönüşümünde uzunluk katsayısının küpünün alındığını gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Selin bir sütun grafiğinde düşey eksen 50'den başladığı için 60 ve 70 değerlerine sahip iki sütundan ikincisinin birincinin iki katı olduğunu söylüyor. Bu yanılgının kaynağı ve uygun yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Yatay ekseni okuyamaması; kategori adlarını yeniden yazdırmak",
+      "Ortalama hesaplayamaması; ortalama alıştırması yaptırmak",
+      "Sütun yüksekliklerini değerlerin kendisi sanıp eksenin sıfırdan başlamadığını fark etmemesi; aynı veriyi sıfırdan başlayan eksenle yeniden çizdirip iki grafiği karşılaştırtmak",
+      "Veri toplayamaması; anket yaptırmak",
+      "Daire grafiği ile sütun grafiğini karıştırması; daire grafiği çizdirmek"
+     ],
+     "a": 2,
+     "e": "Düşey eksen 50'den başladığında 60 ve 70 değerlerindeki sütunlar sırasıyla 10 ve 20 birim yüksekliğinde görünür ve ikincisi iki kat uzun algılanır; oysa 70, 60'ın yalnız yaklaşık 1,17 katıdır. Aynı verinin iki farklı eksenle çizilmesi grafiklerin yanıltıcı olabileceğini ve ölçeğin her zaman denetlenmesi gerektiğini öğretir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Koray Bey 'Kesirler' ünitesinin ilk dersine başlamadan önce öğrencilerden '1/2 mi daha büyük, 1/4 mü? Neden?' sorusuna kısa bir yazılı yanıt vermelerini istiyor ve yanıtları inceliyor. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ünite sonunda öğrenilenleri değerlendirmek",
+      "Ders süresini doldurmak",
+      "Öğrencileri başarı sırasına koymak",
+      "Öğrencilere dönem notu vermek",
+      "Öğretime başlamadan önce öğrencilerin ön bilgilerini ve olası yanılgılarını belirlemek"
+     ],
+     "a": 4,
+     "e": "Tanılayıcı (ön) değerlendirme öğretimden önce yapılır ve öğretmenin dersini öğrencilerin ön bilgilerine göre planlamasını sağlar. Yanılgının öğretim başında belirlenmesi, onu hedef alan bilişsel çatışma etkinliklerinin planlanmasına olanak verir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Eda 2/5 × 10 işlemini yaparken '2/5'in 10 katı 20/50'dir.' diyor ve hem payı hem paydayı 10 ile çarpıyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "İşlemi hesap makinesiyle yaptırmak",
+      "Genişletme kuralını tekrar ettirmek",
+      "Yalnız paydayı 10 ile çarpmasını söylemek",
+      "10 tane 2/5'lik parçayı kesir şeritleriyle art arda dizip toplam uzunluğun 4 bütüne eşit olduğunu gözletmek",
+      "Kesirleri ondalık gösterimle yazdırmadan işlemi tekrarlatmak"
+     ],
+     "a": 3,
+     "e": "Eda kesrin genişletilmesi kuralı ile kesrin bir doğal sayıyla çarpımını karıştırmaktadır; 20/50, 2/5'e denktir ve değer değişmemiştir. Tekrarlı toplama modeliyle 10 tane 2/5 toplanınca 20/5 = 4 elde edilir. Bu, çarpmanın miktarı değiştirdiğini, genişletmenin ise değiştirmediğini gösterir.",
      "l": 3
     }
    ]

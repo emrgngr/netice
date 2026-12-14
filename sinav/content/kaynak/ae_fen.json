@@ -471,6 +471,591 @@
      "a": 1,
      "e": "Deney tasarlama bir performans becerisidir; en iyi, öğrencinin gerçek bir tasarım ortaya koyduğu ve ölçütleri belirlenmiş bir rubrikle değerlendirildiği performans görevleriyle ölçülür. Tanım soruları ve doğru-yanlış maddeleri yalnızca bilgi düzeyini, tutum ölçeği duyuşsal özelliği ölçer.",
      "l": 3
+    },
+    {
+     "q": "Öğretmen Gamze Hanım, 6. sınıfta derse bir bardak suya batırılan kalemin kırık göründüğü bir fotoğrafla başlıyor ve 'Sizce kalem gerçekten kırıldı mı?' diye soruyor; öğrencilerin cevaplarını tahtaya not ediyor ama hiçbirini düzeltmiyor. Bu etkinlik 5E modelinin hangi aşamasındadır?",
+     "o": [
+      "Girme (dikkat çekme)",
+      "Keşfetme",
+      "Açıklama",
+      "Derinleştirme",
+      "Değerlendirme"
+     ],
+     "a": 0,
+     "e": "Girme aşamasında merak uyandırılır ve ön bilgiler ortaya çıkarılır; öğretmen bu aşamada yanıtları düzeltmez. Kavramın bilimsel açıklaması ve terimler açıklama aşamasında verilir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Onur Bey, 5E modelinin keşfetme aşamasında öğrencilere malzemeleri dağıtıp ilk beş dakika içinde 'Doğru sonuç şu olmalı, şimdi bunu deneyle gösterin.' diyor. Bu uygulamanın en önemli sorunu nedir?",
+     "o": [
+      "Malzemelerin dağıtılması yanlıştır, keşfetmede malzeme kullanılmaz",
+      "Keşfetme aşamasında öğrencinin kendi gözlemleriyle sonuca ulaşması beklenirken sonucun önceden verilmesi, keşfi doğrulama etkinliğine dönüştürmektedir",
+      "Keşfetme aşaması modelin son aşamasıdır",
+      "Öğretmen hiç konuşmamalı ve sınıfı terk etmelidir",
+      "Keşfetme aşamasında değerlendirme yapılmalıdır"
+     ],
+     "a": 1,
+     "e": "Keşfetmede öğrenciler somut deneyimle veri toplar, ilişki arar; öğretmen rehberlik eder ama sonucu söylemez. Sonucu baştan vermek öğrencinin düşünme sürecini kısa devre eder.",
+     "l": 2
+    },
+    {
+     "q": "Karplus'un öğrenme halkası (öğrenme döngüsü) modelinin üç aşaması aşağıdakilerden hangisinde doğru sırayla verilmiştir?",
+     "o": [
+      "Kavramın tanıtılması – Keşif – Değerlendirme",
+      "Girme – Açıklama – Derinleştirme",
+      "Keşif – Kavramın tanıtılması – Kavramın uygulanması",
+      "Kavramın uygulanması – Keşif – Kavramın tanıtılması",
+      "Hipotez – Deney – Sonuç"
+     ],
+     "a": 2,
+     "e": "Karplus'un öğrenme halkası keşif, kavram tanıtma ve kavram uygulama aşamalarından oluşur; 5E ve 7E modelleri bu temel döngü üzerine geliştirilmiştir. 'Girme – Açıklama – Derinleştirme' 5E'nin aşamalarından bir kesittir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ece Hanım, ışığın yansıması konusunu bitirdikten sonra öğrencilerden periskop tasarlayıp yapmalarını, ardından bu bilgiyi araba dikiz aynaları ve dişçi aynasıyla ilişkilendirmelerini istiyor. 7E modelinde yeni bağlamlara aktarmayı vurgulayan bu son kısım hangi aşamaya karşılık gelir?",
+     "o": [
+      "Ortaya çıkarma (elicit)",
+      "Girme (engage)",
+      "Keşfetme (explore)",
+      "Genişletme (extend)",
+      "Açıklama (explain)"
+     ],
+     "a": 3,
+     "e": "7E modelinde genişletme aşaması öğrenilen kavramın yeni ve farklı bağlamlara aktarılmasını vurgular. Ortaya çıkarma ise derse başlarken ön bilgilerin açığa çıkarılmasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bilimin doğasının 'bilimsel bilgi değişebilir' ilkesiyle ilgili olarak aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Bilimsel bilgi değişebildiği için güvenilmezdir",
+      "Kanıtlanmış bilimsel bilgi asla değişmez",
+      "Bilimsel bilgi yalnızca bilim insanlarının görüşlerine göre keyfî olarak değişir",
+      "Değişebilirlik yalnızca kuramlar için değil, gözlemler için de geçerli değildir",
+      "Bilimsel bilgi güvenilir ve sağlamdır; ancak yeni kanıtlar ya da var olan kanıtların yeniden yorumlanmasıyla değişebilir"
+     ],
+     "a": 4,
+     "e": "Bilimsel bilgi kanıta dayalı olduğu için güvenilirdir ama kesin ve mutlak değildir; yeni kanıtlar ışığında revize edilir. Değişebilirliği güvensizlik olarak görmek sık rastlanan bir yanlış anlamadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Berk, 'Bilim insanları tamamen nesneldir; aynı verilere bakan her bilim insanı mutlaka aynı sonuca ulaşır.' diyor. Bu görüş bilimin doğasının hangi ilkesiyle çelişir?",
+     "o": [
+      "Bilimsel bilginin kuram yüklü (öznel) olması: Bilim insanının ön bilgisi ve kuramsal çerçevesi verileri yorumlamasını etkiler",
+      "Bilimsel bilginin deneysel temelli olması",
+      "Bilimin yasalara dayanması",
+      "Bilimsel bilginin ölçüme dayalı olması",
+      "Bilimin teknolojiden farklı olması"
+     ],
+     "a": 0,
+     "e": "Aynı veriler farklı kuramsal çerçevelerden farklı yorumlanabilir; bu, bilimsel bilginin kuram yüklü ve kısmen öznel olduğunu gösterir. Deneysel temellilik bu öznellik ilkesiyle çelişmez; birlikte bulunur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Selçuk Bey, fosil kemik parçalarının farklı biçimlerde birleştirilerek farklı dinozor görünümleri elde edilebildiği bir etkinlik yaptırıyor ve sonunda öğrencilere 'Bilim insanları bu kemiklerden canlıyı nasıl canlandırır? Bu süreçte hayal gücünün rolü nedir?' diye soruyor. Bu etkinlik bilimin doğasının hangi boyutunu öğretmeye yöneliktir?",
+     "o": [
+      "Bilimsel yöntemin tek ve değişmez basamaklarının olması",
+      "Bilimsel bilginin üretiminde hayal gücü ve yaratıcılığın rolü",
+      "Bilimsel bilginin yalnızca gözleme dayalı olması",
+      "Yasaların kuramlardan daha üstün olması",
+      "Bilimin kültürden tamamen bağımsız olması"
+     ],
+     "a": 1,
+     "e": "Eksik verilerden bütün bir canlı modeli kurmak hayal gücü ve yaratıcılık gerektirir; bilimin doğasının bu boyutu açık-yansıtıcı sorularla vurgulanmaktadır. Bilimin tek bir değişmez yöntemi olduğu düşüncesi ise bir yanılgıdır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi bilimsel yasa ile kuram arasındaki ilişkiyi doğru açıklar?",
+     "o": [
+      "Kuram yeterince kanıtlanınca yasaya dönüşür",
+      "Yasa kuramdan daha az güvenilirdir",
+      "Yasa doğadaki bir ilişkiyi ya da düzenliliği betimler; kuram ise bu düzenliliğin nedenini açıklar. İkisi farklı bilgi türleridir",
+      "Kuram bir tahminden ibarettir",
+      "Yasa ve kuram aynı şeydir"
+     ],
+     "a": 2,
+     "e": "Yasa 'ne oluyor' sorusunu betimler, kuram 'neden oluyor' sorusunu açıklar; kuram olgunlaşıp yasaya dönüşmez. Kuramı basit bir tahmin olarak görmek de günlük dildeki 'teori' kullanımından kaynaklanan yanılgıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Aysun Hanım, öğrencilerden 'Bitkiler ışığa doğru büyür.' ifadesini sınamak için bir hipotez yazmalarını istiyor. Aşağıdaki hipotezlerden hangisi test edilebilir ve değişkenler arası ilişkiyi en iyi biçimde ortaya koyar?",
+     "o": [
+      "'Bitkiler güzeldir.'",
+      "'Bitkiler ışığı sever.'",
+      "'Bazı bitkiler bazen büyür.'",
+      "'Bir bitkiye ışık tek yönden gelirse, bitkinin gövdesi ışığın geldiği yöne doğru eğilir.'",
+      "'Işık önemlidir.'"
+     ],
+     "a": 3,
+     "e": "İyi bir hipotez bağımsız değişkeni (ışığın yönü) ve bağımlı değişkeni (gövdenin eğilme yönü) içerir ve sınanabilir. 'Bitkiler ışığı sever' öznel bir ifadedir, ölçülebilir bir ilişki kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci grubu 'Sarkacın ipinin uzunluğu salınım süresini etkiler mi?' sorusunu araştırıyor. Grup ip uzunluğunu değiştirirken aynı anda ucuna bağlanan kütleyi de değiştirmiştir. Öğretmenin gruba vermesi gereken geri bildirim hangisidir?",
+     "o": [
+      "Deney doğru yapılmıştır, sonuç güvenilirdir",
+      "Kütle bağımlı değişkendir, ölçülmelidir",
+      "İp uzunluğu sabit tutulmalı, yalnızca kütle değiştirilmelidir",
+      "Salınım süresi kontrol değişkenidir",
+      "Aynı anda iki değişken değiştirildiği için salınım süresindeki farkın hangi değişkenden kaynaklandığı belirlenemez; kütle sabit tutulmalıdır"
+     ],
+     "a": 4,
+     "e": "Adil bir testte yalnızca bağımsız değişken değiştirilir, diğer değişkenler sabit tutulur. İki değişkenin birlikte değiştirilmesi sonucu yorumlanamaz kılar; araştırma sorusu ip uzunluğuyla ilgili olduğu için o değişkenin değiştirilmesi doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi temel bilimsel süreç becerilerinden biridir?",
+     "o": [
+      "Sınıflama",
+      "Hipotez kurma",
+      "Değişkenleri kontrol etme",
+      "Deney yapma",
+      "Verileri yorumlama"
+     ],
+     "a": 0,
+     "e": "Gözlem, sınıflama, ölçme, iletişim kurma, çıkarım yapma ve tahmin etme temel süreç becerileridir. Hipotez kurma, değişkenleri kontrol etme, deney yapma ve verileri yorumlama bütünleştirilmiş (üst düzey) becerilerdir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hilal Hanım, öğrencilerinden okul bahçesinden toplanan yaprakları kenar yapısı, damar dizilişi ve biçimlerine göre gruplara ayırmalarını, ardından kendi kullandıkları ölçütü sınıfa açıklamalarını istiyor. Bu etkinlik en çok hangi bilimsel süreç becerisini geliştirir?",
+     "o": [
+      "Hipotez kurma",
+      "Sınıflama",
+      "Değişkenleri kontrol etme",
+      "Tahmin etme",
+      "Model oluşturma"
+     ],
+     "a": 1,
+     "e": "Nesneleri gözlenebilir özelliklerine göre ölçüt belirleyerek gruplandırmak sınıflama becerisidir. Tahmin, gelecekteki bir gözlemi önceden kestirmektir; burada var olan nesneler gruplandırılmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kübra, ısıtılan suyun sıcaklığını her dakika ölçüp kaydettiği verileri kullanarak '10. dakikada sıcaklık yaklaşık 70 °C olur.' diyor; ölçümleri 8. dakikada bitmiştir. Kübra hangi beceriyi kullanmıştır?",
+     "o": [
+      "Gözlem",
+      "Sınıflama",
+      "Tahmin etme (verilere dayanarak ölçüm yapılmamış bir değeri kestirme)",
+      "İşlevsel tanımlama",
+      "İletişim kurma"
+     ],
+     "a": 2,
+     "e": "Var olan veri örüntüsünden hareketle ölçülmemiş bir değeri önceden kestirmek tahmindir. Gözlem duyularla doğrudan bilgi edinmedir; 10. dakika henüz gözlenmemiştir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Taner Bey, öğrencilerin topladığı 'sıcaklık–çözünen madde miktarı' verilerinin tablo yerine hangi grafik türüyle gösterilmesinin en uygun olacağını tartıştırıyor. Her iki değişken de sürekli (nicel) değişkendir. En uygun grafik türü hangisidir?",
+     "o": [
+      "Pasta (daire) grafiği",
+      "Resim grafiği",
+      "Sütun grafiği",
+      "Çizgi grafiği",
+      "Kavram haritası"
+     ],
+     "a": 3,
+     "e": "İki sürekli değişken arasındaki ilişki ve eğilim en iyi çizgi grafiğiyle gösterilir. Sütun grafiği kategorik verileri karşılaştırmak, daire grafiği ise bir bütünün parçalarını göstermek için uygundur.",
+     "l": 3
+    },
+    {
+     "q": "Toulmin'in argüman modelinde 'genellikle', 'büyük olasılıkla' gibi ifadelerle iddianın gücünü ve geçerlik sınırlarını belirten öğe hangisidir?",
+     "o": [
+      "Veri",
+      "Gerekçe",
+      "Destekleyici",
+      "İddia",
+      "Niteleyici"
+     ],
+     "a": 4,
+     "e": "Niteleyici iddianın hangi koşullarda ve ne kesinlikte geçerli olduğunu belirtir. Destekleyici gerekçeyi güçlendiren ek bilgi ve kuramsal temeldir; gerekçe ise veri ile iddia arasındaki bağı kurar.",
+     "l": 3
+    },
+    {
+     "q": "Bir argümantasyon etkinliğinde öğrenci Deniz şöyle yazıyor: 'Kapalı kavanozdaki mum söndü (veri). Bu yüzden yanma için oksijen gerekir (iddia). Çünkü yanma, maddenin oksijenle tepkimesidir ve kavanozdaki oksijen tükenmiştir.' 'Çünkü ...' ile başlayan kısım Toulmin modelinde hangi öğedir?",
+     "o": [
+      "Gerekçe",
+      "Çürütücü",
+      "Niteleyici",
+      "Veri",
+      "İddia"
+     ],
+     "a": 0,
+     "e": "Gerekçe veri ile iddia arasında köprü kuran, verinin neden iddiayı desteklediğini açıklayan ifadedir. Çürütücü iddianın geçerli olmadığı durumları belirtir; burada böyle bir istisna yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Gülay Hanım, argümantasyon etkinliğinde bir öğrencinin yalnızca iddia ileri sürdüğünü ('Bence buz eriyince kütle azalır.'), hiçbir kanıt sunmadığını görüyor. Argümanın niteliğini artırmak için en uygun yönlendirme hangisidir?",
+     "o": [
+      "'Yanlış söyledin, doğrusu şudur.'",
+      "'Bu iddiayı hangi veriye dayandırıyorsun? Bunu sınamak için nasıl bir ölçüm yapabiliriz?'",
+      "'İddianı daha yüksek sesle söyle.'",
+      "'Arkadaşlarının çoğu ne diyorsa onu kabul et.'",
+      "'Bu konuyu tartışmamıza gerek yok.'"
+     ],
+     "a": 1,
+     "e": "Argümantasyonda iddianın veriyle desteklenmesi beklenir; öğretmenin kanıt isteyen ve sınama yolu düşündüren soruları argümanın kalitesini artırır. Doğrudan doğruyu söylemek öğrencinin akıl yürütmesini geliştirmez; çoğunluk görüşü kanıt değildir.",
+     "l": 1
+    },
+    {
+     "q": "Mühendislik tasarım sürecinde 'ölçüt' ve 'kısıt' kavramlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Ölçüt ve kısıt aynı anlamdadır",
+      "Kısıt tasarımın estetik özelliğidir",
+      "Ölçüt tasarımın başarılı sayılması için karşılaması gereken özelliklerdir; kısıt ise bütçe, malzeme, süre gibi sınırlamalardır",
+      "Ölçüt yalnızca tasarım bittikten sonra belirlenir",
+      "Kısıtlar mühendislik tasarımında dikkate alınmaz"
+     ],
+     "a": 2,
+     "e": "Tasarım problemini tanımlarken hem başarı ölçütleri (örneğin yumurtayı kırmadan korumak) hem de kısıtlar (yalnızca 10 pipet kullanmak) belirlenir. Ölçütleri sonradan belirlemek tasarımı amaçsız kılar.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Erkan Bey, 'Yumurta düşürme' etkinliğinde öğrencilerin ilk prototipleri yumurtayı korumayı başaramayınca grupların 'Başarısız olduk' diyerek bıraktığını görüyor. Mühendislik tasarım sürecinin doğasına uygun yönlendirme hangisidir?",
+     "o": [
+      "Etkinliği sonlandırıp doğru tasarımı göstermek",
+      "En başarılı grubun tasarımını herkese kopyalatmak",
+      "Başarısız grupların puanını düşürüp etkinliği kapatmak",
+      "Test sonuçlarını inceleyip sorunun nedenini belirlemelerini ve tasarımı iyileştirerek yeniden test etmelerini sağlamak",
+      "Ölçütleri kaldırıp her tasarımı başarılı saymak"
+     ],
+     "a": 3,
+     "e": "Mühendislik tasarımı yinelemeli bir süreçtir; başarısız test, tasarımı geliştirmek için veri sağlar. Hazır çözüm vermek ya da ölçütleri kaldırmak sürecin öğretici yönünü ortadan kaldırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Meltem Hanım, 'Bölgemize bir rüzgâr santrali kurulmalı mı?' konusunu sınıfta tartıştırırken öğrencilerden çevresel, ekonomik ve toplumsal boyutları ele almalarını, farklı paydaşların (köylüler, belediye, çevre derneği) görüşlerini temsil etmelerini istiyor. Bu etkinlik hangi yaklaşıma örnektir?",
+     "o": [
+      "Doğrulama laboratuvarı",
+      "Düz anlatım",
+      "Programlı öğretim",
+      "Tam öğrenme",
+      "Sosyobilimsel konularla öğretim"
+     ],
+     "a": 4,
+     "e": "Sosyobilimsel konular bilimsel boyutu olan, tek doğru cevabı bulunmayan ve toplumsal, etik, ekonomik yönleri içeren tartışmalı meselelerdir; rol oynama ve tartışmayla işlenir. Doğrulama laboratuvarında sonucu belli bir deney yapılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Burcu Hanım, öğrencileri bir bilim merkezine götürmeden önce onlara merkezdeki üç düzenekle ilgili tahmin soruları içeren bir çalışma kâğıdı veriyor; gezi sonrasında sınıfta gözlemlerini tartıştırıyor. Bu planlamanın temel gerekçesi nedir?",
+     "o": [
+      "Okul dışı öğrenme ortamını amaçlı hâle getirip gezi öncesi, sırası ve sonrası etkinliklerle öğrenmeyi derinleştirmek",
+      "Geziyi yalnızca eğlence etkinliği olarak düzenlemek",
+      "Öğrencilerin düzeneklere hiç dokunmamasını sağlamak",
+      "Geziden sonra konuyu hiç konuşmamak",
+      "Bilim merkezinin yerini sınıfın tamamen alması"
+     ],
+     "a": 0,
+     "e": "Okul dışı öğrenme ortamları ön hazırlık ve sonrasında yansıtma ile birleştirildiğinde etkili olur; yapılandırılmamış geziler çoğu zaman eğlenceyle sınırlı kalır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi probleme dayalı öğrenmenin bir özelliği değildir?",
+     "o": [
+      "Öğrenmenin gerçek yaşamdan alınmış, yapılandırılmamış bir problemle başlaması",
+      "Öğretmenin konuyu ayrıntılı biçimde anlattıktan sonra problemi en sona alıştırma olarak vermesi",
+      "Öğrencilerin küçük gruplarda çalışması",
+      "Öğretmenin rehber rolünde olması",
+      "Öğrencilerin neyi bilmeleri gerektiğini belirleyip araştırması"
+     ],
+     "a": 1,
+     "e": "Probleme dayalı öğrenmede problem öğrenmenin başlangıç noktasıdır; öğrenciler bilgi ihtiyacını problemden hareketle belirler. Konuyu anlatıp problemi en sona alıştırma olarak vermek geleneksel öğretimdir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Arif Bey, öğrencilerin hazırladığı deney raporlarında 'Sonuç' bölümünde yalnızca 'Deney başarılı oldu.' yazdığını görüyor. Raporun bilimsel niteliğini artırmak için en uygun yönlendirme hangisidir?",
+     "o": [
+      "Sonuç bölümünü raporlardan tamamen çıkarmak",
+      "Raporu yalnızca çizimlerle hazırlatmak",
+      "Sonucun araştırma sorusuna verdiği yanıtı, dayandığı verileri, olası hata kaynaklarını ve hipotezle ilişkisini yazmalarını istemek",
+      "Sonuca yalnızca 'Başarısız oldu.' yazmalarını önermek",
+      "Sonucu öğretmenin yazıp öğrencilere kopyalatması"
+     ],
+     "a": 2,
+     "e": "Bilimsel iletişimde sonuç; araştırma sorusu, veri, hipotez ve sınırlılıklar ile ilişkilendirilmelidir. 'Başarılı oldu' ifadesi bilgi taşımaz ve kanıta dayalı açıklama becerisini göstermez.",
+     "l": 2
+    },
+    {
+     "q": "Fen bilimleri dersinde 'tahmin' ile 'hipotez' arasındaki fark hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Tahmin kesin bir bilgidir, hipotez ise kanıtlanmış bir yasadır",
+      "Hipotez deneyden sonra kurulur",
+      "Tahmin yalnızca bilim insanlarına özgüdür",
+      "Tahmin gözlem ve deneyimlere dayanarak bir sonucu önceden kestirmektir; hipotez değişkenler arasındaki ilişki hakkında sınanabilir bir önermedir",
+      "İkisi arasında hiçbir fark yoktur"
+     ],
+     "a": 3,
+     "e": "Tahmin bir olayın sonucuna yönelik kestirmedir; hipotez ise bir araştırma sorusuna ilişkin, değişkenler arası ilişkiyi öne süren ve deneyle sınanabilecek bir açıklamadır. Hipotez deneyden önce kurulur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ferhat Bey, 'Maddenin hâlleri' konusunda öğrencilerden su moleküllerini temsil eden öğrenciler olarak sınıfta katı, sıvı ve gaz hâlinde nasıl hareket edeceklerini canlandırmalarını istiyor. Bu etkinlikle ilgili en doğru değerlendirme hangisidir?",
+     "o": [
+      "Canlandırma fen dersinde kullanılamaz",
+      "Model gerçeğin birebir kopyası olduğu için tartışmaya gerek yoktur",
+      "Bu etkinlik yalnızca sanat dersine uygundur",
+      "Öğrenciler tanecik olduğu için tanecikler de canlıdır sonucuna ulaşılmalıdır",
+      "Fiziksel model (canlandırma) yoluyla tanecik hareketini somutlaştırır; ancak modelin sınırlılıkları (taneciklerin büyüklüğü, aralarında boşluk olması) mutlaka tartışılmalıdır"
+     ],
+     "a": 4,
+     "e": "Canlandırma gibi modeller soyut kavramları somutlaştırır; fakat her modelin bozulduğu noktalar vardır. Bunlar tartışılmazsa 'taneciklerin canlı olması' gibi yeni yanılgılar doğabilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Nesrin Hanım, 'Elektrik devreleri' konusunda öğrencilerden kendi devrelerini tasarlayıp kurmalarını istiyor ve süreci şu ölçütlerle değerlendiriyor: devre şemasını doğru çizme, malzemeyi güvenli kullanma, sorun giderme, sonuçları açıklama. Bu değerlendirme yaklaşımı hangisidir?",
+     "o": [
+      "Performans değerlendirme (dereceli puanlama anahtarıyla)",
+      "Çoktan seçmeli test",
+      "Doğru-yanlış testi",
+      "Eşleştirme testi",
+      "Kelime ilişkilendirme testi"
+     ],
+     "a": 0,
+     "e": "Öğrencinin bir beceriyi uygulamada gösterdiği süreç ve ürün, ölçütleri belirli bir rubrikle değerlendirildiğinde performans değerlendirmesi yapılmış olur. Çoktan seçmeli ya da eşleştirme testleri uygulamalı beceriyi doğrudan gözleyemez.",
+     "l": 1
+    },
+    {
+     "q": "Laboratuvarda bir öğrencinin gözüne kimyasal madde sıçramıştır. Öğretmenin yapması gereken ilk müdahale hangisidir?",
+     "o": [
+      "Gözü ovuşturmasını söylemek",
+      "Gözü bol akan suyla (göz duşu varsa onunla) uzun süre yıkatmak ve ardından sağlık birimine başvurmak",
+      "Göze nötrleştirici başka bir kimyasal damlatmak",
+      "Öğrencinin gözünü kapatıp ders bitene kadar beklemesini istemek",
+      "Göze bez bastırıp hiçbir şey yapmamak"
+     ],
+     "a": 1,
+     "e": "Göze kimyasal sıçradığında ilk ve en önemli müdahale bol suyla uzun süre yıkamadır; sonra tıbbi destek alınır. Gözü ovuşturmak hasarı artırır, nötrleştirici kimyasal damlatmak ise ek tehlike yaratır.",
+     "l": 1
+    },
+    {
+     "q": "Laboratuvarda bir öğrencinin kıyafetine alev sıçramıştır. Öğretmenin yapması gereken en uygun ilk müdahale hangisidir?",
+     "o": [
+      "Öğrencinin koridora koşmasını söylemek",
+      "Üzerine alkol dökmek",
+      "Öğrencinin koşmasını engelleyip yangın battaniyesiyle sarmak ya da yere yatırıp yuvarlanmasını sağlamak",
+      "Alevi elle söndürmeye çalışmasını söylemek",
+      "Pencereyi açıp hava akımını artırmak"
+     ],
+     "a": 2,
+     "e": "Koşmak ve hava akımı alevi büyütür; yangın battaniyesi oksijeni keserek alevi söndürür. 'Dur, yat, yuvarlan' kuralı da aynı mantığa dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Yeliz Hanım, laboratuvar güvenliği eğitiminde öğrencilerin bir kimyasalın kokusunu doğrudan şişeye burunlarını yaklaştırarak kokladığını görüyor. Doğru yöntem hangisidir?",
+     "o": [
+      "Şişeyi buruna dayayıp derin nefes almak",
+      "Kimyasalın tadına bakmak",
+      "Kimyasalı avuca döküp koklamak",
+      "Şişeyi burundan uzak tutup elle kabın ağzından buruna doğru hafifçe yelpazeleme yapmak",
+      "Kapağı kapalıyken koklamak"
+     ],
+     "a": 3,
+     "e": "Kimyasallar doğrudan koklanmaz; buharın az miktarı elle yelpazelenerek buruna yönlendirilir. Tadına bakmak ve doğrudan koklamak zehirlenmeye yol açabilir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğretmen 5E modeline göre hazırladığı planda değerlendirme etkinliklerini yalnızca son aşamaya, yazılı bir test olarak koymuştur. Bu plana yöneltilebilecek en uygun eleştiri hangisidir?",
+     "o": [
+      "Değerlendirme 5E modelinde yer almaz",
+      "Değerlendirme yalnızca girme aşamasında yapılmalıdır",
+      "Yazılı test 5E modelinde kesinlikle yasaktır",
+      "Değerlendirme yalnızca not vermek içindir",
+      "5E modelinde değerlendirme yalnızca sonda değil, her aşamada gözlem, soru-cevap ve biçimlendirici araçlarla sürece yayılmalıdır"
+     ],
+     "a": 4,
+     "e": "Değerlendirme aşaması modelin sonunda bir basamak olarak yer alsa da biçimlendirici değerlendirme her aşamada sürer. Yazılı test yasak değildir ama tek araç olarak sürecin ancak bir kısmını gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Cansu Hanım rehberli sorgulama düzeyinde bir etkinlik planlıyor. Aşağıdakilerden hangisi bu düzeye uygundur?",
+     "o": [
+      "Öğretmen araştırma sorusunu verir; öğrenciler deney yöntemini kendileri tasarlayıp sonuca ulaşır",
+      "Öğretmen soruyu, yöntemi ve beklenen sonucu verir",
+      "Öğrenciler araştırma sorusunu da yöntemini de tamamen kendileri belirler",
+      "Öğretmen deneyi gösterir, öğrenciler izler",
+      "Öğrenciler yalnızca ders kitabındaki sonuçları okur"
+     ],
+     "a": 0,
+     "e": "Rehberli sorgulamada soru öğretmenden gelir, yöntem ve sonuç öğrenciye aittir. Soru, yöntem ve sonucun verildiği düzey doğrulama; sorunun da öğrenciye ait olduğu düzey açık sorgulamadır.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdakilerden hangisi fen öğretiminde kavram haritalarının kullanım amaçlarından biri değildir?",
+     "o": [
+      "Kavramlar arasındaki ilişkileri görselleştirmek",
+      "Öğrencilerin laboratuvardaki deney becerilerini doğrudan gözlemlemek",
+      "Öğrencinin bilişsel yapısındaki eksiklikleri belirlemek",
+      "Bir üniteyi özetlemek",
+      "Öğrenmeyi değerlendirmek"
+     ],
+     "a": 1,
+     "e": "Kavram haritası kavramlar arası ilişkileri gösteren bir araçtır; öğretim, özetleme ve değerlendirme için kullanılabilir. Laboratuvardaki el becerilerini doğrudan gözlemlemek için kontrol listesi ya da rubrik gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Hüseyin Bey, öğrencilerden dünyadaki iklim değişikliğinin tarım ürünlerine etkisini araştırıp bulgularını köydeki çiftçilere sunacakları bir broşür hazırlamalarını istiyor; süreç altı hafta sürüyor. Bu çalışma en çok hangi yaklaşıma uygundur?",
+     "o": [
+      "Düz anlatım",
+      "Gösterip yaptırma",
+      "Proje tabanlı öğrenme",
+      "Soru-cevap",
+      "Doğrulama laboratuvarı"
+     ],
+     "a": 2,
+     "e": "Proje tabanlı öğrenmede öğrenciler uzun süreli bir süreçte gerçek bir soruna yönelik araştırma yapar ve somut bir ürün ortaya koyar. Gösterip yaptırma, bir beceriyi model olup taklit ettirmeye dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Selim deney sırasında 'Suyun kaynama noktası 100 °C'dir.' diyerek termometreye hiç bakmadan veri tablosuna 100 yazıyor; oysa ölçüm 98 °C göstermektedir. Öğretmenin bu durumu bilimin doğası açısından tartışmaya açması için en uygun soru hangisidir?",
+     "o": [
+      "'Doğru değeri yazdığın için tebrikler.'",
+      "'Termometre bozuktur, atalım.'",
+      "'Kaynama noktası her zaman 100 °C'dir, tartışmaya gerek yok.'",
+      "'Ölçtüğün değer neden beklediğinden farklı olabilir? Bilim insanı beklediği sonucu mu yoksa gözlediği veriyi mi kaydetmelidir?'",
+      "'Tabloyu boş bırak.'"
+     ],
+     "a": 3,
+     "e": "Bilimsel etik ve deneysel temellilik, gözlenen verinin dürüstçe kaydedilmesini gerektirir; farklılık basınç, saflık ya da ölçüm hatası gibi nedenlerle tartışılabilir. Beklenen değeri yazmak veriyi çarpıtır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki öğretmen etkinliklerinden hangisi 'bilimin doğası'nın örtük (dolaylı) öğretimine örnektir?",
+     "o": [
+      "Bir etkinlik sonrasında 'Gözlem ile çıkarımın farkı neydi?' diye yansıtıcı tartışma yapmak",
+      "Bilim tarihinden bir örneği bilimin değişebilirliği açısından açıkça tartışmak",
+      "Kuram ile yasa farkını etkinlik sonrası sorularla vurgulamak",
+      "Öğrencilerin bilim insanı imajını çizdirip bu imajı tartışmak",
+      "Öğrencilere deney yaptırıp bilimin doğasıyla ilgili hiçbir tartışma ya da yansıtma yapmadan, deneyden kendiliğinden öğreneceklerini varsaymak"
+     ],
+     "a": 4,
+     "e": "Örtük yaklaşımda bilimin doğasının yalnızca bilimsel etkinliklere katılarak kendiliğinden öğrenileceği varsayılır; araştırmalar bunun yetersiz olduğunu gösterir. Diğer seçenekler açık-yansıtıcı yaklaşım örnekleridir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Aslıhan Hanım, öğrencilerinden 'Bir bilim insanı çiz.' etkinliğinde çoğunun beyaz önlüklü, gözlüklü, yaşlı bir erkeği laboratuvarda çizdiğini görüyor. Bu bulgunun öğretime en uygun yansıması hangisidir?",
+     "o": [
+      "Farklı cinsiyet, yaş ve kültürden, farklı alanlarda (arazide, denizde, gözlemevinde) çalışan bilim insanı örnekleriyle kalıp yargıları tartıştırmak",
+      "Çizimleri doğru kabul edip konuyu kapatmak",
+      "Bilim insanlarının yalnızca laboratuvarda çalıştığını vurgulamak",
+      "Öğrencilerin çizimlerine not vermek",
+      "Etkinliği bir daha yapmamak"
+     ],
+     "a": 0,
+     "e": "Bu etkinlik öğrencilerin bilim ve bilim insanına ilişkin kalıp yargılarını ortaya çıkarır; bilimin toplumsal-kültürel ve çeşitli doğasını gösteren örneklerle bu yargılar sorgulatılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Fen bilimleri öğretiminde biçimlendirici değerlendirme için kullanılan 'çıkış kartı' uygulamasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Dönem sonunda not vermek için kullanılan uzun bir testtir",
+      "Ders sonunda öğrencilerin bir iki soruya kısa yanıt yazarak öğretmene neyi anlayıp anlamadıklarını göstermesi ve öğretmenin sonraki dersi buna göre planlamasıdır",
+      "Yalnızca laboratuvar güvenliğini ölçer",
+      "Öğrencilerin sınıftan çıkmak için izin aldığı bir belgedir",
+      "Velilere gönderilen başarı raporudur"
+     ],
+     "a": 1,
+     "e": "Çıkış kartı kısa, hızlı bir biçimlendirici değerlendirme aracıdır; amacı not vermek değil, öğretimi anında düzenlemek için veri toplamaktır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Tarık Bey, yalnızca yazılı sınav sonuçlarına bakarak bir öğrencinin 'deney tasarlama' becerisinin yüksek olduğuna karar vermiştir; sınavda yalnızca bilimsel süreç becerilerinin tanımları sorulmuştur. Bu yargıdaki temel sorun nedir?",
+     "o": [
+      "Yazılı sınavlar her beceriyi eşit derecede ölçer",
+      "Sorun güvenirlikle ilgilidir, geçerlikle değil",
+      "Kullanılan ölçme aracı beceriyi değil tanım bilgisini ölçtüğü için yapılan çıkarım geçersizdir",
+      "Öğrencinin notu yüksek olduğu için yargı doğrudur",
+      "Deney tasarlama becerisi ölçülemez"
+     ],
+     "a": 2,
+     "e": "Bir beceriyi değerlendirmek için o becerinin gösterilmesini gerektiren bir görev gerekir; tanım sormak yalnızca bilgi düzeyini ölçer. Bu nedenle 'beceri yüksek' çıkarımı geçerlik açısından sorunludur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Pelin Hanım, 'Yaşamımızdaki elektrik' ünitesine başlarken öğrencilerden evlerindeki elektrik faturasını getirmelerini istiyor; derste 'Faturamızı nasıl azaltabiliriz?' sorusundan yola çıkarak enerji tasarrufu ve devre elemanlarını işliyor. Bu yaklaşımın en belirgin özelliği hangisidir?",
+     "o": [
+      "Tam öğrenme modeli: Her öğrenci aynı sürede aynı düzeye ulaşmalıdır",
+      "Programlı öğretim: Konu küçük adımlara bölünür",
+      "Düz anlatım: Öğretmen konuyu baştan sona anlatır",
+      "Bağlam temelli öğretim: Kavramlar öğrencinin günlük yaşamındaki anlamlı bir bağlamdan başlatılmaktadır",
+      "Ezbere dayalı öğrenme"
+     ],
+     "a": 3,
+     "e": "Bağlam temelli öğretimde günlük yaşamdan anlamlı bir durum (fatura) ders başlangıcıdır ve kavramlar bu bağlamı anlama ihtiyacıyla öğretilir. Programlı öğretim adım adım ilerleyen bireysel öğrenme materyallerine dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakilerden hangisi argümantasyon tabanlı fen öğretiminin öğrencilere sağladığı katkılardan biri değildir?",
+     "o": [
+      "Kanıta dayalı akıl yürütme becerisini geliştirmesi",
+      "Farklı görüşleri değerlendirme ve çürütme becerisi kazandırması",
+      "Bilimsel dili kullanmayı geliştirmesi",
+      "Bilimin sosyal bir süreç olduğunu fark ettirmesi",
+      "Bilimsel bilginin tartışmaya kapalı, kesin doğrulardan oluştuğu inancını pekiştirmesi"
+     ],
+     "a": 4,
+     "e": "Argümantasyon bilimsel bilginin kanıtlar ve tartışma yoluyla oluştuğunu gösterir; dolayısıyla bilginin tartışmaya kapalı kesin doğrular olduğu inancını pekiştirmez, tersine onu sorgulatır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kadir Bey, 'Kuvvetin ölçülmesi' konusunda öğrencilerden lastik, cetvel ve bardaktan kendi dinamometrelerini tasarlamalarını, ardından bilinen kütlelerle ölçeklendirmelerini istiyor. Etkinlikte öğrenciler tasarımlarının neden hatalı ölçtüğünü araştırıp yeniden düzenliyor. Bu etkinlik en çok hangi becerileri bütünleştirir?",
+     "o": [
+      "Fen bilgisi ile mühendislik tasarım becerilerini (tasarla-test et-iyileştir)",
+      "Yalnızca ezber bilgisini",
+      "Yalnızca dil becerilerini",
+      "Yalnızca resim becerisini",
+      "Yalnızca müzik becerisini"
+     ],
+     "a": 0,
+     "e": "Öğrenciler kuvvet ve esneklik bilgisini kullanarak bir ölçüm aracı tasarlar, test eder ve iyileştirir; bu FeTeMM anlayışında fen ile mühendislik becerilerinin bütünleşmesidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Selda Hanım, 'Gözlem ile çıkarım' ayrımını öğretmek için öğrencilere bir kar üzerinde birbirine yaklaşan iki farklı ayak izi dizisinin resmini gösteriyor. Öğrencilerden biri 'İki hayvan kavga etti.' diyor. Öğretmenin bu ifadeyi sınıflandırırken vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Bu ifade bir gözlemdir, çünkü resimde görülmektedir",
+      "Bu ifade bir çıkarımdır; gözlem ise 'İki farklı büyüklükte iz dizisi bir noktada birleşiyor.' gibi doğrudan görülen veridir. Aynı gözlemden farklı çıkarımlar yapılabilir",
+      "Bu ifade bilimsel bir yasadır",
+      "Bu ifade bir tahmin değil, ölçümdür",
+      "Bu ifade kesin olarak doğrudur"
+     ],
+     "a": 1,
+     "e": "Kavga ettiği resimde görülmez; iz desenine dayalı bir yorumdur, yani çıkarımdır. Bu etkinliğin gücü, aynı gözlemden farklı ve tartışılabilir çıkarımlar yapılabileceğini göstermesidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Recai Bey, bir fen konusunda öğrencilerinin hazırbulunuşluklarını belirlemek amacıyla ünite başında ön test uyguluyor ve sonuçlara göre bazı öğrencilere ek hazırlık etkinlikleri veriyor. Bu uygulamada değerlendirmenin işlevi hangisidir?",
+     "o": [
+      "Düzey belirleyici (dönem sonu) değerlendirme",
+      "Sıralama amaçlı değerlendirme",
+      "Tanılayıcı (tanıma amaçlı) değerlendirme",
+      "Yalnızca not verme",
+      "Program değerlendirme"
+     ],
+     "a": 2,
+     "e": "Öğretim öncesinde ön bilgileri ve eksikleri belirleyip öğretimi buna göre düzenlemek tanılayıcı değerlendirmedir. Dönem sonu değerlendirme öğrenme bittikten sonra başarıyı belirlemek için yapılır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Şule Hanım, öğrencilerinden 'Hangi kâğıt havlu daha çok su emer?' sorusunu araştırmalarını istiyor. Bir grup üç marka havluyu farklı büyüklükte keserek farklı miktarda suya batırmış, her birini farklı sürelerde bekletmiştir. Grubun deney tasarımındaki sorunu en iyi açıklayan ifade hangisidir?",
+     "o": [
+      "Bağımlı değişken belirlenmediği için deney yapılamaz",
+      "Havlu markası kontrol değişkeni olmalıydı",
+      "Yalnızca tek bir havlu markası kullanılmalıydı",
+      "Bağımsız değişken (havlu markası) dışındaki havlu büyüklüğü, su miktarı ve bekletme süresi kontrol edilmediği için sonuçlar karşılaştırılamaz",
+      "Deneyde hiçbir sorun yoktur"
+     ],
+     "a": 3,
+     "e": "Adil testte yalnızca araştırılan değişken (marka) değiştirilir; boyut, su miktarı ve süre sabit tutulmalıdır. Emilen su miktarı bağımlı değişken olarak belirlidir; sorun kontrol değişkenlerinin sabitlenmemesidir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi fen bilimleri dersinde öğrenciler arasında işbirlikli öğrenmenin gerçekten gerçekleşmesi için gereken koşullardan biri değildir?",
+     "o": [
+      "Grup üyeleri arasında olumlu bağımlılık kurulması",
+      "Her öğrencinin bireysel sorumluluğunun belirgin olması",
+      "Yüz yüze etkileşim ve iletişim",
+      "Grup sürecinin değerlendirilmesi",
+      "Grup notunun yalnızca en başarılı öğrencinin performansına göre verilmesi"
+     ],
+     "a": 4,
+     "e": "İşbirlikli öğrenmede olumlu bağımlılık, bireysel sorumluluk, yüz yüze etkileşim, sosyal beceriler ve grup sürecinin değerlendirilmesi temel öğelerdir. Notu yalnızca en başarılı öğrenciye göre vermek bireysel sorumluluğu ortadan kaldırır ve diğerlerinin 'otostop' çekmesine yol açar.",
+     "l": 3
     }
    ]
   },
@@ -942,6 +1527,565 @@
      "a": 1,
      "e": "Siyah kartonun daha çok ısınması, ışığı yansıtmak yerine soğurduğunu gösteren somut bir kanıttır ve bilişsel çatışma yaratır. Yanılgının giderilip giderilmediği ise öğrencinin gerekçesini de yoklayan iki aşamalı tanı maddesiyle en iyi ölçülür. Diğer seçeneklerde etkinlik yanılgıyı hedeflemez ya da ölçme aracı yanılgıyı ölçmez.",
      "l": 3
+    },
+    {
+     "q": "4. sınıf öğrencisi Ela, Dünya'yı çizerken düz bir zemin üzerinde yaşayan insanları içi boş bir kürenin içine yerleştiriyor ve 'Dünya yuvarlak ama biz içindeki düz yerde yaşıyoruz.' diyor. Vosniadou'nun çalışmalarına göre bu düşünce hangi kavramla açıklanır?",
+     "o": [
+      "Sentetik model: Öğrenci 'yer düzdür' gündelik deneyimini 'Dünya yuvarlaktır' bilgisiyle uzlaştırmaya çalışmaktadır",
+      "Bilimsel model: Öğrenci kavramı doğru öğrenmiştir",
+      "Rastgele dikkat hatası",
+      "Ezber bilgi: Öğrencinin hiçbir ön düşüncesi yoktur",
+      "Ontolojik doğru sınıflama"
+     ],
+     "a": 0,
+     "e": "Vosniadou, çocukların öğretimle aldıkları bilgiyi gündelik deneyimlerinden gelen ön kabullerle birleştirerek 'sentetik modeller' kurduğunu gösterir. İçi boş küre modeli 'Dünya yuvarlaktır' ile 'yer düzdür' kabulünün uzlaştırılmasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Chi'nin kavramsal değişim yaklaşımına göre 'Isı, sıcak cisimlerin içinde bulunan ve dışarı akan bir maddedir.' düşüncesinin direncinin temel nedeni hangisidir?",
+     "o": [
+      "Isının ölçülemeyen bir nicelik olması",
+      "Isının bir süreç (enerji aktarımı) yerine yanlış ontolojik kategoriye (madde) yerleştirilmesi",
+      "Öğrencinin hiç ön bilgisinin olmaması",
+      "Isı konusunun matematiksel olmaması",
+      "Termometrelerin hatalı ölçmesi"
+     ],
+     "a": 1,
+     "e": "Chi'ye göre bazı yanılgılar, kavramın yanlış ontolojik kategoriye (süreç yerine madde) yerleştirilmesinden kaynaklanır; kategori değiştirmek gerektiği için bu yanılgılar özellikle dirençlidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Kemal, 'Bitkiler gündüz fotosentez, gece solunum yapar; gündüz hiç solunum yapmazlar.' diyor. Bu yanılgıyı gidermek için öğretmenin vurgulaması gereken temel bilgi hangisidir?",
+     "o": [
+      "Bitkiler hiç solunum yapmaz",
+      "Bitkiler yalnızca gündüz solunum yapar",
+      "Bitkiler gece gündüz sürekli solunum yapar; gündüz fotosentez hızı solunumdan büyük olduğu için net olarak oksijen verirler",
+      "Fotosentez ve solunum aynı olaydır",
+      "Bitkiler gece fotosentez yapar"
+     ],
+     "a": 2,
+     "e": "Hücresel solunum canlı hücrelerde sürekli gerçekleşir; gündüz fotosentezin oksijen üretimi solunumun tüketimini aştığından net gaz alışverişi solunumu gizler. Öğrenci iki süreci zaman olarak birbirini dışlayan olaylar sanmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Nisa, buzlu limonata bardağının dış yüzeyinde oluşan su damlacıkları için 'Bardak çatlak olduğu için limonata dışarı sızdı.' diyor. Öğretmenin bu yanılgıyı sorgulatacak en uygun etkinliği hangisidir?",
+     "o": [
+      "Bardağın çatlak olduğunu kabul edip yenisini almak",
+      "Yoğuşmanın tanımını yazdırmak",
+      "Bardağı ısıtıp damlacıkları buharlaştırmak",
+      "Renkli bir sıvıyla aynı düzeneği hazırlatıp dışta oluşan damlacıkların renksiz olduğunu gözletmek ve kaynağını tartıştırmak",
+      "Bardağın kütlesini ölçmeden konuyu geçmek"
+     ],
+     "a": 3,
+     "e": "Bardaktaki sıvı renkliyken dıştaki damlacıkların renksiz olması, suyun içeriden sızmadığını, havadaki su buharının soğuk yüzeyde yoğuştuğunu gösterir. Tanım yazdırmak yanılgıyla yüzleşme sağlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arda, 'Bulutlar su buharından oluşur; o beyaz duman gibi şey su buharıdır.' diyor. Bu ifadenin bilimsel açıdan doğru düzeltmesi hangisidir?",
+     "o": [
+      "Bulutlar duman taneciklerinden oluşur",
+      "Bulutlar sıvı hâlde değil, yalnızca gaz hâlindeki sudur",
+      "Bulutların içinde su yoktur",
+      "Bulutlar oksijen gazından oluşur",
+      "Su buharı görünmez bir gazdır; bulutlarda görülen, havadaki su buharının yoğuşmasıyla oluşan çok küçük su damlacıkları ve buz kristalleridir"
+     ],
+     "a": 4,
+     "e": "Su buharı renksiz ve görünmezdir; bulutlar ve çaydanlık ağzında görülen beyaz 'buhar' yoğuşmuş su damlacıklarıdır. Öğrenci günlük dildeki 'buhar' kullanımını gaz hâli ile karıştırmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Umut, 'Mıknatıs bütün metalleri çeker; demir de bakır da alüminyum da mıknatısa yapışır.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Demir çivi, bakır tel, alüminyum folyo, nikel ve madeni paralar gibi çeşitli metal ve metal olmayan nesneleri mıknatısla test edip sonuçları tablolaştırmak",
+      "Mıknatısın tanımını tahtaya yazmak",
+      "Yalnızca demir nesnelerle deney yapmak",
+      "Mıknatısı ısıtıp etkisini yok etmek",
+      "Mıknatısların kuzey ve güney kutbunu boyamak"
+     ],
+     "a": 0,
+     "e": "Farklı metallerle yapılan sınama, yalnızca bazı metallerin (demir, nikel, kobalt gibi) mıknatısa çekildiğini doğrudan gösterir ve öğrencinin genellemesini çürütür. Yalnız demirle deney yapmak yanılgıyı pekiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Defne, 'Büyük mıknatıs her zaman küçük mıknatıstan daha güçlüdür.' diyor. Öğretmen bu genellemeyi nasıl sınatabilir?",
+     "o": [
+      "Büyük mıknatısın daha ağır olduğunu söylemek",
+      "Farklı büyüklükteki mıknatısların her birinin kaç ataş taşıyabildiğini ölçüp büyüklük ile çekim gücü arasındaki ilişkiyi verilerle tartıştırmak",
+      "Mıknatısları renklerine göre sıralamak",
+      "Mıknatısların kutup adlarını ezberletmek",
+      "Yalnızca büyük mıknatısla deney yapmak"
+     ],
+     "a": 1,
+     "e": "Mıknatısın çekim gücü yalnızca büyüklüğe değil, yapıldığı maddeye ve mıknatıslanma derecesine bağlıdır. Ataş sayısıyla yapılan ölçüm genellemeyi veriye dayalı olarak sınar.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Tuna, 'Masada duran kitaba hiçbir kuvvet etki etmez, çünkü kitap hareket etmiyor.' diyor. Bu yanılgının doğru açıklaması hangisidir?",
+     "o": [
+      "Duran cisimlere kuvvet etki etmez",
+      "Kitaba yalnızca yer çekimi etki eder ve kitap düşmektedir",
+      "Duran kitaba yer çekimi ve masanın tepki kuvveti etki eder; bu kuvvetler dengelendiği için net kuvvet sıfırdır ve kitap durur",
+      "Masanın kuvveti yer çekiminden büyüktür",
+      "Kitap havada asılı durmaktadır"
+     ],
+     "a": 2,
+     "e": "Hareketsizlik kuvvetin yokluğu değil, kuvvetlerin dengelenmesidir. Öğrenci 'kuvvet = hareket' ilişkisi kurmaktadır; dengelenmiş kuvvetler kavramı bu düşünceyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Zeynep, 'Sürtünme kuvveti her zaman zararlıdır, keşke hiç olmasa.' diyor. Öğretmen bu yanılgıyı sorgulatmak için hangi soruyu sormalıdır?",
+     "o": [
+      "'Sürtünmenin birimi nedir?'",
+      "'Sürtünme kuvveti hangi harfle gösterilir?'",
+      "'Sürtünme yalnızca buz üzerinde mi vardır?'",
+      "'Sürtünme hiç olmasaydı yürüyebilir, kalemle yazabilir ya da bir arabayı frenleyebilir miydik?'",
+      "'Sürtünmeyi kim buldu?'"
+     ],
+     "a": 3,
+     "e": "Yürüme, yazma ve frenleme sürtünme sayesinde mümkündür; bu soru öğrencinin sürtünmenin yararlarını kendisinin keşfetmesini sağlar. Birim ya da sembol sormak yanılgıyla yüzleştirmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Batu, 'Gemi çok ağır olduğu hâlde yüzüyor; çünkü suda ağır cisimler yüzer, hafif cisimler batar.' diyor; ancak küçük bir demir bilyenin battığını da görmüştür. Bu çelişkiyi çözmek için öğretmenin odaklanması gereken kavram hangisidir?",
+     "o": [
+      "Yalnızca cismin kütlesi",
+      "Yalnızca cismin rengi",
+      "Suyun sıcaklığı",
+      "Cismin yaşı",
+      "Cismin ve sıvının yoğunluğu ile cismin biçimine bağlı olarak yerini değiştirdiği sıvı hacmi"
+     ],
+     "a": 4,
+     "e": "Yüzme-batma kütleyle değil, cismin ortalama yoğunluğu ve kaldırma kuvvetiyle açıklanır; içi boş gövde ortalama yoğunluğu düşürür. Aynı demirden yapılan bilye ile kayık biçimindeki folyo karşılaştırması bu kavramı somutlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Selin, 'Sıvılar yalnızca bulundukları kabın tabanına basınç uygular.' diyor. Bu yanılgıyı gidermek için en uygun etkinlik hangisidir?",
+     "o": [
+      "Yan yüzeyinde farklı yüksekliklerde delikler açılmış su dolu bir şişede suyun yanlardan da fışkırdığını gözletmek",
+      "Kabın tabanına ağırlık koymak",
+      "Sıvı basıncının formülünü ezberletmek",
+      "Boş bir kabı tartmak",
+      "Suyu dondurmak"
+     ],
+     "a": 0,
+     "e": "Yan deliklerden fışkıran su, sıvının kabın çeperlerine de basınç uyguladığını; alttaki deliklerden suyun daha uzağa fışkırması da basıncın derinlikle arttığını gösterir. Formül ezberi yanılgıyı sorgulatmaz.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci İrem, 'Gölge, ışığın cismin üzerinden yansıyıp yere düşen karanlık kopyasıdır.' diyor. Bu yanılgıyı gidermek için öğretmenin vurgulaması gereken temel fikir hangisidir?",
+     "o": [
+      "Gölge cismin içinden çıkan karanlık maddedir",
+      "Gölge, ışığın doğrusal yolla yayılırken saydam olmayan cisme çarpıp ilerleyememesi sonucu ışık almayan bölgedir",
+      "Gölge yalnızca güneş ışığında oluşur",
+      "Gölge ışığın kırılmasıyla oluşur",
+      "Gölge cismin aynadaki görüntüsüdür"
+     ],
+     "a": 1,
+     "e": "Gölge bir 'şey' değil, ışığın engellendiği bölgedir; ışığın doğrusal yayılmasıyla açıklanır. Işık kaynağının yerini değiştirerek gölgenin yer ve boyunun değişmesini gözletmek bu düşünceyi destekler.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Kerem, 'Ay kendi ışığını üretir, bu yüzden gece parlıyor.' diyor. Öğretmen bu yanılgıyı ele alırken hangi model etkinliği kullanması en uygundur?",
+     "o": [
+      "Ay'ın bir yıldız olduğunu söylemek",
+      "Ay'ın kraterlerini boyatmak",
+      "Karanlık sınıfta bir el feneri (Güneş) ve beyaz bir topla (Ay), topun yalnızca fenere bakan yüzünün aydınlandığını gözletmek",
+      "Ay'ın kütlesini hesaplatmak",
+      "Gece gökyüzünün fotoğrafını çekmek"
+     ],
+     "a": 2,
+     "e": "Fener-top modeli, Ay'ın aydınlık yüzünün ışık kaynağına bakan yüz olduğunu ve Ay'ın Güneş ışığını yansıttığını somutlaştırır. Bu model aynı zamanda evrelerin anlaşılmasına da zemin hazırlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Eymen, 'Gece ve gündüz, Dünya'nın Güneş etrafında bir tur dolanmasıyla oluşur.' diyor. Bu yanılgının doğru düzeltmesi ve uygun model hangisidir?",
+     "o": [
+      "Gece-gündüz Güneş'in Dünya etrafında dönmesiyle oluşur",
+      "Gece-gündüz Ay'ın Güneş'i kapatmasıyla oluşur",
+      "Gece-gündüz mevsimlerle aynı nedenden oluşur",
+      "Gece-gündüz Dünya'nın kendi ekseni etrafında dönmesiyle oluşur; küre ve el feneriyle küreyi döndürerek bir noktanın aydınlık ve karanlık bölgeye geçişi gösterilebilir",
+      "Gece-gündüz bulutların Güneş'i örtmesiyle oluşur"
+     ],
+     "a": 3,
+     "e": "Dünya'nın kendi ekseni etrafında dönmesi gece-gündüzü, Güneş etrafında dolanması ise yılı oluşturur. Öğrenci iki hareketi karıştırmaktadır; küre-fener modeli dönme hareketini somutlaştırır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Su, 'Yıldızlar yalnızca gece gökyüzünde bulunur; gündüz ortadan kaybolurlar.' diyor. Bu yanılgının en uygun açıklaması hangisidir?",
+     "o": [
+      "Yıldızlar gündüz Dünya'nın arkasına saklanır",
+      "Yıldızlar gündüz söner, gece yeniden yanar",
+      "Gündüz yıldızlar Ay'ın arkasındadır",
+      "Yıldızlar yalnızca kış aylarında vardır",
+      "Yıldızlar gündüz de gökyüzündedir; Güneş ışığının atmosferde saçılarak gökyüzünü aydınlatması onların sönük ışığını görmemizi engeller"
+     ],
+     "a": 4,
+     "e": "Yıldızlar gündüz de yerindedir; aydınlık gökyüzü sönük kaynakları görünmez kılar. El feneri ışığının karanlık odada belirgin, güneşli bahçede neredeyse görünmez olması bu durumu modelleyebilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Doğa, 'Balina okyanusta yaşadığı ve yüzdüğü için bir balıktır.' diyor. Bu yanılgının kaynağı ve giderilmesi için en uygun yol hangisidir?",
+     "o": [
+      "Sınıflamanın yaşanılan ortam gibi yüzeysel özelliklere göre yapılması; balina ile bir balığın solunum, üreme ve yavru besleme özelliklerini tablo hâlinde karşılaştırmak",
+      "Balinanın büyüklüğünü vurgulamak",
+      "Balinanın renk ve desenlerini incelemek",
+      "Balinanın balık olduğunu kabul etmek",
+      "Balinanın yaşadığı okyanusların adlarını ezberletmek"
+     ],
+     "a": 0,
+     "e": "Canlılar yaşadıkları ortama göre değil, yapısal ve fizyolojik özelliklerine göre sınıflandırılır. Akciğerle solunum, yavru doğurma ve sütle besleme balinanın memeli olduğunu gösterir; özellik karşılaştırma tablosu bu ölçütleri görünür kılar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Mert, 'Örümcek bir böcektir, çünkü küçüktür ve çok bacaklıdır.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanabileceği en uygun karşılaştırma ölçütü hangisidir?",
+     "o": [
+      "Hayvanın rengi",
+      "Bacak sayısı ve vücut bölümleri: Böceklerde üç çift bacak ve üç vücut bölümü, örümceklerde dört çift bacak ve iki vücut bölümü bulunur",
+      "Hayvanın yaşadığı ev",
+      "Hayvanın insanlara zarar verip vermemesi",
+      "Hayvanın büyüklüğü"
+     ],
+     "a": 1,
+     "e": "Böcekler üç çift bacaklı ve baş-göğüs-karın olmak üzere üç bölümlü; örümcekler dört çift bacaklı ve iki bölümlüdür. Büyüklük ya da renk gibi yüzeysel özellikler sınıflama ölçütü değildir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Aras, 'Bitkiler canlı değildir, çünkü yer değiştirmezler, yemek yemezler ve nefes almazlar.' diyor. Bu düşünce hangi tür yanılgı kaynağına en uygun düşer?",
+     "o": [
+      "Ders kitabındaki matematiksel hata",
+      "Laboratuvar araçlarının bozuk olması",
+      "Canlılığı hayvanlara özgü gözlenebilir davranışlarla (hareket, yemek yeme) tanımlayan, insan merkezli gündelik deneyim",
+      "Bitkilerin hücre yapısını iyi bilmesi",
+      "Bilimsel tanımı doğru öğrenmiş olması"
+     ],
+     "a": 2,
+     "e": "Öğrenci canlılığı kendi deneyimindeki hayvan davranışlarıyla tanımlamaktadır. Büyüme, üreme, tepki verme, beslenme ve solunum gibi canlılık özelliklerinin bitkilerde farklı biçimlerde gerçekleştiği karşılaştırmalı etkinliklerle gösterilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Hira, 'Annesi ameliyatla kısalan bir köpeğin kuyruğu, yavrularına da kısa olarak geçer.' diyor. Bu düşünce hangi yanılgıyı gösterir?",
+     "o": [
+      "Genlerin çevreden tamamen bağımsız olduğu düşüncesi",
+      "Mutasyonların her zaman yararlı olduğu düşüncesi",
+      "Kalıtımın yalnızca babadan olduğu düşüncesi",
+      "Yaşam boyunca kazanılan özelliklerin kalıtsal olarak yavrulara aktarıldığı düşüncesi",
+      "Kromozomların yalnızca bitkilerde bulunduğu düşüncesi"
+     ],
+     "a": 3,
+     "e": "Ameliyat gibi sonradan kazanılan değişiklikler üreme hücrelerindeki kalıtsal bilgiyi değiştirmediği için yavrulara geçmez. Bu, kazanılmış özelliklerin kalıtımı yanılgısıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Ali, 'Sindirim mide de başlar; ağızda sadece yemeği küçültürüz.' diyor. Öğretmenin bu yanılgıyı sorgulatacak en uygun etkinliği hangisidir?",
+     "o": [
+      "Midenin resmini boyatmak",
+      "Sindirim organlarının adlarını sıralatmak",
+      "Yemek yemeden önce el yıkamanın önemini anlatmak",
+      "Midenin hacmini ölçmek",
+      "Bir lokma ekmeği uzun süre çiğnetip tadının tatlılaşmasını gözlemletmek ve bunun nedenini tartıştırmak"
+     ],
+     "a": 4,
+     "e": "Uzun süre çiğnenen ekmeğin tatlanması, tükürükteki enzimin nişastayı parçalamaya başladığını gösterir; sindirim ağızda hem mekanik hem kimyasal olarak başlar. Organ adlarını sıralamak yanılgıyı sorgulatmaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Fırat, 'Atardamarlarda her zaman temiz (oksijence zengin) kan, toplardamarlarda her zaman kirli kan bulunur.' diyor. Öğretmen bu genellemeyi hangi örnekle çürütebilir?",
+     "o": [
+      "Akciğer atardamarı kalpten akciğerlere oksijence fakir kan taşır; akciğer toplardamarları ise akciğerden kalbe oksijence zengin kan getirir",
+      "Kalpte hiç kan bulunmaz",
+      "Kılcal damarlarda kan akmaz",
+      "Bütün damarlarda aynı tür kan bulunur",
+      "Atardamarlar yalnızca beyinde bulunur"
+     ],
+     "a": 0,
+     "e": "Atardamar ve toplardamar kanın taşıdığı oksijen miktarına göre değil, kanın kalpten çıkış ya da kalbe dönüş yönüne göre adlandırılır. Akciğer dolaşımındaki damarlar bu genellemenin karşı örneğidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Nehir, 'Yüksek ses kalın sestir; ince ses ise alçak sestir.' diyor. Öğretmenin bu yanılgıda ayırt ettirmesi gereken iki kavram hangisidir?",
+     "o": [
+      "Sesin hızı ile ışığın hızı",
+      "Sesin şiddeti (genlikle ilgili, gürlük) ile sesin yüksekliği (frekansla ilgili, incelik-kalınlık)",
+      "Sesin rengi ile ışığın rengi",
+      "Sesin yansıması ile kırılması",
+      "Sesin kütlesi ile hacmi"
+     ],
+     "a": 1,
+     "e": "Günlük dilde 'yüksek ses' gürlüğü anlatırken fizikte ses yüksekliği frekansa bağlı inceliktir; şiddet ise genlikle ilgilidir. Günlük dil ile bilimsel dil arasındaki bu fark yanılgının kaynağıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Kaan, 'Ses en hızlı havada yayılır, çünkü hava hafiftir; katı maddelerde ses ilerleyemez.' diyor. Bu yanılgıyı sorgulatmak için en uygun basit etkinlik hangisidir?",
+     "o": [
+      "Sesin hızını ezberletmek",
+      "Boşlukta sesin yayılmadığını söylemek",
+      "Kulağını masaya dayayan öğrencinin, masanın öbür ucunda hafifçe tıklatılan sesi havadan duyduğuna göre daha net duyduğunu gözlemlemesi",
+      "Hoparlörün sesini kısmak",
+      "Ses dalgasının resmini çizdirmek"
+     ],
+     "a": 2,
+     "e": "Masaya dayanan kulağın tıklatma sesini net duyması sesin katıda yayıldığını ve iyi iletildiğini gösterir. Ses genel olarak katılarda sıvı ve gazlardan daha hızlı yayılır; öğrenci yayılmayı ortamın hafifliğiyle ilişkilendirmektedir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Yağmur, basit bir devre kurarken pilin yalnızca bir ucuna kablo bağlayıp ampule götürüyor ve 'Elektrik pilden çıkıp ampule gider, ikinci kabloya gerek yok.' diyor. Bu yanılgı hangi modeli yansıtır?",
+     "o": [
+      "Çatışan akımlar modeli",
+      "Bilimsel model",
+      "Paylaşılan akım modeli",
+      "Tek kutuplu (tek uçlu) model: Akımın kapalı bir devre gerektirdiğinin fark edilmemesi",
+      "Ardışık akım modeli"
+     ],
+     "a": 3,
+     "e": "Tek uçlu modelde öğrenci elektriğin pilden ampule tek yönlü 'gönderildiğini' düşünür. Ampulün ancak kapalı devre oluştuğunda yandığını deneyle göstermek bu modeli sarsar.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Toprak, 'Pilde elektrik akımı depolanmıştır; pil bitince içindeki akım tükenmiş olur.' diyor. Bu yanılgının en uygun düzeltmesi hangisidir?",
+     "o": [
+      "Pilin içinde elektronlar birikmiştir ve bitince elektronlar yok olur",
+      "Pil elektrik akımı üretmez",
+      "Pil yalnızca ısı enerjisi depolar",
+      "Pil hiç bitmez",
+      "Pilde kimyasal enerji depolanmıştır; pil devreye bağlanınca bu enerji elektrik enerjisine dönüşür. Pil bittiğinde tükenen akım değil, kimyasal enerji dönüşüm kapasitesidir"
+     ],
+     "a": 4,
+     "e": "Akım bir akış sürecidir, depolanan bir madde değildir; pil kimyasal enerjiyi elektrik enerjisine dönüştüren bir enerji kaynağıdır. Öğrenci akımı depolanabilen bir nesne gibi düşünmektedir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Begüm, 'Kazak bizi ısıtır; buzdolabındaki buzu kazağa sararsak buz daha çabuk erir.' diyor. Öğretmenin önerebileceği en uygun deney ve beklenen sonuç hangisidir?",
+     "o": [
+      "Aynı büyüklükte iki buz küpünden birini yün kumaşa sarıp diğerini açıkta bırakmak; kumaşa sarılı buzun daha geç eridiği gözlenir",
+      "Buzu kazanda kaynatmak",
+      "Kazağın kütlesini ölçmek",
+      "Kazağı ısıtıcıya asmak",
+      "Buzu tuzla karıştırmak"
+     ],
+     "a": 0,
+     "e": "Kazak ısı üretmez, ısı aktarımını yavaşlatan bir yalıtkandır; sarılı buz çevreden daha yavaş ısı alır ve geç erir. Bu sonuç öğrencinin beklentisiyle çeliştiği için güçlü bir bilişsel çatışma yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Eren, 'Soğuk bir metal kaşığı sıcak çaya koyunca kaşıktaki soğukluk çaya geçer, çay soğur.' diyor. Bu yanılgının doğru açıklaması hangisidir?",
+     "o": [
+      "Kaşıktan çaya soğuk madde akar",
+      "Soğukluk aktarılan bir şey değildir; ısı sıcak çaydan soğuk kaşığa aktarılır, çay ısı kaybettiği için soğur",
+      "Çaydan kaşığa soğukluk geçer",
+      "Isı yalnızca katılardan sıvılara geçer",
+      "Isı aktarımı yalnızca havada olur"
+     ],
+     "a": 1,
+     "e": "Isı aktarımı sıcaklığı yüksek cisimden düşük cisme doğrudur; 'soğukluk' fiziksel olarak aktarılan bir nicelik değildir. Öğrenci soğukluğu ısıya karşıt bir madde gibi düşünmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Defne, 'Buzun erimesi kimyasal değişimdir, çünkü buz tamamen başka bir şeye, suya dönüşüyor.' diyor. Bu yanılgıyı sorgulatacak en uygun soru hangisidir?",
+     "o": [
+      "'Buz hangi renktedir?'",
+      "'Buzun kütlesi kaç gramdır?'",
+      "'Eriyen suyu dondurursak yeniden buz elde edebilir miyiz? Suyun ve buzun tanecikleri aynı mı?'",
+      "'Buzu kim icat etti?'",
+      "'Buz neden kaygandır?'"
+     ],
+     "a": 2,
+     "e": "Hâl değişiminde maddenin tanecikleri değişmez, yalnızca düzenleri ve hareketleri değişir; erimiş suyun yeniden dondurulabilmesi bunu sezdirir. Öğrenci görünüş değişimini yeni madde oluşumu sanmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Çınar, 'Kâğıt yanınca kütlesi yok olur; geriye çok az kül kaldığına göre madde kaybolmuştur.' diyor. Bu yanılgıyı gidermek için öğretmenin vurgulaması gereken nokta hangisidir?",
+     "o": [
+      "Yanmada madde gerçekten yok olur",
+      "Kül kâğıttan daha ağırdır",
+      "Kütle yalnızca fiziksel değişimlerde korunur",
+      "Yanmada oluşan gaz ürünler (karbondioksit, su buharı) havaya karışır; kapalı bir düzenekte toplam kütle korunur",
+      "Yanma bir hâl değişimidir"
+     ],
+     "a": 3,
+     "e": "Kütlenin korunumu kapalı sistemlerde geçerlidir; açık ortamda gaz ürünlerin kaçması kütle kaybı izlenimi verir. Öğrenci görünmez gaz ürünleri hesaba katmamaktadır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Leyla, 'Tuz suda erir; tıpkı buzun güneşte erimesi gibi.' diyor. Öğretmenin bu ifade üzerinden ayırt ettirmesi gereken iki kavram hangisidir?",
+     "o": [
+      "Donma ile kaynama",
+      "Buharlaşma ile yoğuşma",
+      "Süblimleşme ile kırağılaşma",
+      "Yanma ile paslanma",
+      "Çözünme (bir maddenin başka bir madde içinde taneciklerine ayrılarak dağılması) ile erime (bir maddenin ısı alarak katı hâlden sıvı hâle geçmesi)"
+     ],
+     "a": 4,
+     "e": "Tuz suda çözünür; bu iki madde arasındaki etkileşimle gerçekleşir. Erime ise tek bir maddenin ısı alarak hâl değiştirmesidir. Günlük dildeki 'erimek' sözcüğü iki olayı karıştırmaya yol açmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ömer, 'Suyun buharlaşması için suyun kaynaması gerekir; kaynamayan su buharlaşmaz.' diyor. Bu yanılgıyı sorgulatacak en uygun gözlem hangisidir?",
+     "o": [
+      "Oda sıcaklığında bırakılan bir tabaktaki suyun birkaç gün içinde azaldığını ve ıslak çamaşırın güneşte kaynamadan kuruduğunu gözlemlemek",
+      "Suyu ocakta kaynatmak",
+      "Suyun kaynama noktasını ezberletmek",
+      "Suyu dondurucuya koymak",
+      "Suya tuz eklemek"
+     ],
+     "a": 0,
+     "e": "Buharlaşma her sıcaklıkta sıvının yüzeyinden gerçekleşir; kaynama ise belirli bir sıcaklıkta sıvının her yerinden olan buharlaşmadır. Çamaşırın kuruması gibi gündelik örnekler yanılgıyla çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Kavram yanılgılarının kaynaklarıyla ilgili olarak\\nI. 'Güneş doğdu, Güneş battı.' gibi günlük dil kullanımları\\nII. Ders kitaplarındaki ölçeksiz ya da yanlış yorumlanabilen çizimler\\nIII. Analojilerin sınırlarının belirtilmemesi\\nyukarıdakilerden hangileri yanılgıya kaynaklık edebilir?",
+     "o": [
+      "Yalnız I",
+      "I, II ve III",
+      "Yalnız II",
+      "I ve III",
+      "II ve III"
+     ],
+     "a": 1,
+     "e": "Günlük dil, ölçeksiz çizimler (örneğin Dünya yörüngesinin aşırı basık çizilmesi) ve sınırları açıklanmayan analojiler yaygın yanılgı kaynaklarıdır. Bu nedenle üçü de doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Hewson ve Posner'in kavramsal değişim modeline göre öğrencinin yeni kavramı 'anlaşılır' bulması ne anlama gelir?",
+     "o": [
+      "Yeni kavramın günlük hayatta işe yaradığını görmesi",
+      "Eski kavramdan hoşnutsuz olması",
+      "Öğrencinin yeni kavramın ne anlama geldiğini kavrayabilmesi ve onu kendi sözleriyle ifade edebilmesi",
+      "Yeni kavramın dünya görüşüyle uyumlu olduğunu düşünmesi",
+      "Kavramı yalnızca ezberleyebilmesi"
+     ],
+     "a": 2,
+     "e": "Anlaşılırlık, yeni kavramın öğrenci için anlamlı ve kavranabilir olmasıdır. Günlük hayatta işe yaraması verimlilik, mevcut inançlarla uyumu akla yatkınlık koşuludur; hoşnutsuzluk ise ilk koşuldur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burcu Hanım, öğrencilerinden 'Bir topun yere düşerken üzerine etki eden kuvvetleri çiz.' istemiş ve çizimleri inceleyerek yanılgıları belirlemiştir. Bu tanı yönteminin özelliği hangisidir?",
+     "o": [
+      "Çoktan seçmeli test: Yalnızca doğru-yanlış bilgisi verir",
+      "Kelime ilişkilendirme: Zaman sınırlı çağrışım testi",
+      "Tanılayıcı dallanmış ağaç: Doğru-yanlış dallanması",
+      "Çizim tabanlı tanı: Öğrencilerin zihinsel modellerini sözel ifadenin yetersiz kaldığı durumlarda görünür kılar",
+      "Yapılandırılmış grid: Numaralı kutucuklardan seçim"
+     ],
+     "a": 3,
+     "e": "Çizimler öğrencilerin kuvvet, tanecik ya da ışık gibi kavramları nasıl modellediğini doğrudan gösterir; özellikle küçük yaştaki öğrencilerde sözel ifadenin yetersiz kaldığı durumlarda etkilidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Oğuz Bey, öğrencilerinin yanılgılarını derinlemesine anlamak için bir öğrenciye buzlu bardak gösterip 'Ne oluyor? Neden böyle düşünüyorsun? Başka bir durumda ne olurdu?' gibi esnek, ardışık sorular yöneltiyor ve cevapları kaydediyor. Bu yöntem hangisidir?",
+     "o": [
+      "Anket",
+      "Kelime ilişkilendirme testi",
+      "Çoktan seçmeli başarı testi",
+      "Kavram karikatürü",
+      "Klinik görüşme (olaylar üzerinden görüşme)"
+     ],
+     "a": 4,
+     "e": "Klinik görüşme, öğrencinin düşünce yapısını ardışık ve uyarlanabilir sorularla derinlemesine inceler; ayrıntılı ama zaman alan bir yöntemdir. Anket ve çoktan seçmeli test bu derinliği sağlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Sevil Hanım, ders kitabında Dünya'nın Güneş etrafındaki yörüngesinin çok basık bir elips olarak çizildiğini fark ediyor ve öğrencilerinin 'Mevsimler Güneş'e yakınlıkla olur.' düşüncesini bu çizimin güçlendirebileceğini düşünüyor. Öğretmenin yapabileceği en uygun düzeltici etkinlik hangisidir?",
+     "o": [
+      "Ölçekli bir çizimde yörüngenin neredeyse çember olduğunu göstermek ve çizimlerdeki ölçek sorununu öğrencilerle tartışmak",
+      "Ders kitabındaki çizimi doğru kabul etmek",
+      "Yörüngeyi daha da basık çizmek",
+      "Mevsimlerin nedenini hiç ele almamak",
+      "Öğrencilerden çizimi ezberlemelerini istemek"
+     ],
+     "a": 0,
+     "e": "Dünya'nın yörüngesi çembere çok yakın bir elipstir; basık çizimler uzaklık farkının büyük olduğu izlenimini verir ve mevsim yanılgısını destekler. Ölçekli gösterim ve çizimin sınırlılığını tartışmak yanılgı kaynağını ortadan kaldırır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdakilerden hangisi kavram yanılgılarını gidermede 'köprüleme analojileri' (Clement) yaklaşımının mantığını en iyi açıklar?",
+     "o": [
+      "Öğrencinin yanılgısını görmezden gelip yeni bilgiyi doğrudan vermek",
+      "Öğrencinin doğru sezgiye sahip olduğu bir çapa durumdan başlayıp ara durumlar aracılığıyla yanılgılı durumla bağlantı kurmak",
+      "Yalnızca çoktan seçmeli testle yanılgıyı ölçmek",
+      "Öğrenciye bilimsel tanımı ezberletmek",
+      "Yanılgıyı pekiştirmek için benzer örnekleri tekrarlamak"
+     ],
+     "a": 1,
+     "e": "Köprüleme stratejisi, öğrencinin zaten doğru düşündüğü bir çapa örneğinden (yay üzerindeki el) başlayıp ara köprü örneklerle hedef duruma (masanın kitaba kuvvet uygulaması) geçerek sezgiyi aktarmayı amaçlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Yiğit, mevsimler konusu işlendikten sonra yazılı sınavda doğru cevabı vermiş; ancak bir hafta sonra yapılan görüşmede yeniden 'Yazın Güneş'e yaklaşırız.' demiştir. Bu durum kavram yanılgılarının hangi özelliğini gösterir?",
+     "o": [
+      "Kolayca ve kalıcı olarak değişmeleri",
+      "Yalnızca dikkatsizlikten kaynaklanmaları",
+      "Dirençli olmaları ve geleneksel öğretimle kalıcı biçimde değişmemeleri",
+      "Tutarsız olup rastgele ortaya çıkmaları",
+      "Yalnızca sınav ortamında görülmeleri"
+     ],
+     "a": 2,
+     "e": "Kavram yanılgıları dirençlidir; öğrenci sınavda beklenen cevabı verebilir ama asıl zihinsel modelini değiştirmemiş olabilir. Bu, yanılgıyla açıkça yüzleştiren kavramsal değişim stratejilerinin gereğini gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Ebru Hanım, 'Elektrik akımı' konusunda kullandığı su borusu analojisinde öğrencilerden birinin 'O zaman kablo kesilince elektrik yere damlar.' dediğini fark ediyor. Bu durum analojiyle öğretimde hangi riski gösterir?",
+     "o": [
+      "Analojiler fen öğretiminde hiçbir zaman kullanılmamalıdır",
+      "Su borusu analojisi elektrikle tamamen aynıdır",
+      "Öğrencinin söylediği bilimsel olarak doğrudur",
+      "Analojinin bozulduğu noktalar belirtilmezse hedef kavrama analog durumun ilgisiz özellikleri aktarılarak yeni yanılgılar oluşabilir",
+      "Analojiler yalnızca dil derslerinde işe yarar"
+     ],
+     "a": 3,
+     "e": "Analojinin bazı özellikleri hedefe aktarılamaz; suyun dökülmesi elektrik akımında karşılığı olmayan bir özelliktir. TWA modelinin son adımlarından biri analojinin bozulduğu noktaları açıkça belirtmektir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Arzu Hanım bir kavramsal değişim etkinliği planlıyor. Aşağıdaki adımların uygun sıralaması hangisidir?\\nI. Öğrencilerin ön düşüncelerini açığa çıkarma\\nII. Yeni kavramı yeni durumlara uygulatma\\nIII. Ön düşünceyle çelişen bir gözlem ya da deney sunma\\nIV. Bilimsel açıklamayı tartışarak yapılandırma",
+     "o": [
+      "III – I – II – IV",
+      "I – IV – III – II",
+      "IV – I – III – II",
+      "II – I – III – IV",
+      "I – III – IV – II"
+     ],
+     "a": 4,
+     "e": "Önce yanılgı açığa çıkarılır, sonra onunla çelişen bir durumla hoşnutsuzluk yaratılır, ardından bilimsel açıklama anlaşılır ve akla yatkın hâle getirilir, en son yeni durumlarda kullanılarak verimliliği gösterilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Melis, 'Yerçekimi yalnızca havanın olduğu yerde vardır; havası boşaltılmış bir kapta cisimler düşmez, havada asılı kalır.' diyor. Bu yanılgıyı sorgulatmak için en uygun kanıt hangisidir?",
+     "o": [
+      "Havası boşaltılmış bir tüpte tüy ile bozuk paranın birlikte ve aynı anda düştüğünü gösteren deney ya da video",
+      "Havayla dolu bir balonun yükselmesi",
+      "Uçağın havada uçması",
+      "Rüzgârın yaprakları uçurması",
+      "Paraşütün yavaş düşmesi"
+     ],
+     "a": 0,
+     "e": "Vakum tüpünde cisimlerin düşmesi yerçekiminin havadan bağımsız olduğunu, tüy ile paranın aynı anda yere ulaşması da havanın yalnızca direnç oluşturduğunu gösterir. Balon ve paraşüt örnekleri hava etkisini öne çıkararak yanılgıyı pekiştirebilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Rüya, 'Bitki hücrelerinde mitokondri yoktur; çünkü bitkiler enerjiyi kloroplastta üretir.' diyor. Bu yanılgının doğru düzeltmesi hangisidir?",
+     "o": [
+      "Bitki hücrelerinde kloroplast bulunmaz",
+      "Bitki hücrelerinde de mitokondri bulunur; kloroplast ışık enerjisini besindeki kimyasal enerjiye dönüştürür, mitokondri ise bu besinden hücresel solunumla enerji elde eder",
+      "Mitokondri yalnızca bitkilerde bulunur",
+      "Kloroplast ve mitokondri aynı organeldir",
+      "Bitkiler enerjiye ihtiyaç duymaz"
+     ],
+     "a": 1,
+     "e": "Bitkiler fotosentezle besin üretir ama bu besini kullanmak için hücresel solunum yaparlar; bu nedenle mitokondri bitki hücrelerinde de vardır. Öğrenci 'enerji üretimi' ifadesini iki farklı süreç için karıştırmaktadır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, öğrencilerinin yanılgılarını belirlemek için 'Sürtünme kuvveti ...' gibi yarım bırakılmış cümleleri tamamlatıyor ve cevapları kodlayarak sınıflıyor. Bu yöntemle ilgili hangisi doğrudur?",
+     "o": [
+      "Çoktan seçmeli olduğu için puanlaması çok hızlıdır",
+      "Yalnızca öğretmenin düşüncesini ölçer",
+      "Açık uçlu bir tanı aracıdır; öğrenciyi önceden belirlenmiş seçeneklere yönlendirmeden düşüncesini ortaya koyar, ancak analizi zaman alır",
+      "Öğrencinin yanılgısını değil, yalnızca yazım hatalarını gösterir",
+      "Hiçbir ön hazırlık gerektirmeyen standart bir testtir"
+     ],
+     "a": 2,
+     "e": "Cümle tamamlama gibi açık uçlu araçlar öğrencinin kendi ifadesini ortaya çıkarır ve beklenmedik yanılgıları da gösterebilir; dezavantajı cevapların sınıflandırılmasının zaman almasıdır.",
+     "l": 2
     }
    ]
   }

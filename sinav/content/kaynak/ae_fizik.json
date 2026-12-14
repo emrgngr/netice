@@ -471,6 +471,591 @@
      "a": 1,
      "e": "gA = (50 − 20)/(100 − 20) = 30/80 = 0,375; gB = (80 − 60)/(100 − 60) = 20/40 = 0,50. Normalleştirilmiş kazanç, farklı başlangıç düzeyindeki grupları karşılaştırmak için geliştirilmiştir; ham artış yanıltıcı olabilir.",
      "l": 3
+    },
+    {
+     "q": "Fizik öğretmeni Selin Hanım, etkileşimli ders gösterimi uyguluyor: Öğrenciler gösteriden önce sonucu bireysel olarak tahmin edip yazıyor, sıra arkadaşıyla tartışıyor, gösteriyi izliyor ve sonucu kendi tahminiyle karşılaştırıyor. Gösteriden önce yazılı bireysel tahmin istenmesinin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğretmenin gösteriyi yapmasına gerek kalmadan sonucu öğretmek",
+      "Gösterinin süresini kısaltarak derse zaman kazandırmak",
+      "Tahminlerden not vererek öğrencileri sıralamak",
+      "Öğrencinin ön fikrini görünür kılıp gözlemle karşılaştırmasını sağlayarak zihinsel olarak sürece katılmasını sağlamak",
+      "Deney malzemelerinin daha az yıpranmasını sağlamak"
+     ],
+     "a": 3,
+     "e": "Etkileşimli ders gösterimlerinde tahmin aşaması öğrencinin sezgisini açığa çıkarır; gözlem tahminle çelişirse bilişsel çatışma oluşur ve öğrenci izleyici olmaktan çıkar. Tahminin notlandırılması ya da zaman kazanma amacı yoktur; tahmin yanlış olsa bile değerlidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Murat Bey akran öğretiminde bir kavram sorusu soruyor; ilk oylamada öğrencilerin yaklaşık %85'i doğru yanıtı seçiyor. Mazur'un önerisine göre öğretmenin yapması gereken aşağıdakilerden hangisidir?",
+     "o": [
+      "Konuyu baştan ve ayrıntılı olarak yeniden anlatmak",
+      "Doğru yanıtı kısaca açıklayıp bir sonraki kavrama geçmek",
+      "Öğrencileri mutlaka eşleştirip uzun bir akran tartışması yaptırmak",
+      "Soruyu geçersiz sayıp yeni bir öntest uygulamak",
+      "Yanlış yanıt veren öğrencilerden tahtada çözüm istemek ve dersi bitirmek"
+     ],
+     "a": 1,
+     "e": "Akran öğretiminde doğru oranı yüksekse (yaklaşık %70'in üzeri) kavram büyük ölçüde anlaşılmıştır; kısa bir açıklama yapılıp ilerlenir. Akran tartışması doğru oranı orta düzeydeyken en verimlidir; oran çok düşükse kavram yeniden ve farklı yoldan ele alınır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Derya Hanım'ın sorduğu kavram sorusunda ilk oylamada doğru yanıt oranı yalnızca %20 çıkıyor. Akran öğretimi yaklaşımına göre en uygun adım aşağıdakilerden hangisidir?",
+     "o": [
+      "Kavramı farklı bir yoldan yeniden ele alıp ardından benzer yeni bir soruyla yeniden oylatmak",
+      "Soruyu ödev olarak verip konuyu kapatmak",
+      "Hemen akran tartışmasına geçip öğrencilerin birbirini ikna etmesini beklemek",
+      "Doğru şıkkı söyleyip bir sonraki konuya geçmek",
+      "Yalnız doğru yanıt veren öğrencilerle ayrı bir tartışma yapmak"
+     ],
+     "a": 0,
+     "e": "Doğru oranı çok düşük olduğunda sınıfta kavramı bilen yeterli öğrenci yoktur; akran tartışması çoğunlukla yanlış görüşün yayılmasına yol açar. Bu yüzden kavram yeniden ve farklı temsillerle ele alınır, sonra yeni bir soruyla anlayış sınanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir sınıfın kavram testinde öntest ortalaması %30, sontest ortalaması %79'dur. Hake'in normalleştirilmiş kazancı (g) kaçtır?",
+     "o": [
+      "0,7",
+      "0,62",
+      "0,79",
+      "0,3",
+      "0,49"
+     ],
+     "a": 0,
+     "e": "g = (son − ön)/(100 − ön) = (79 − 30)/(100 − 30) = 49/70 = 0,7. Hake'in sınıflamasında 0,7 ve üzeri yüksek kazanç sayılır. 0,49 yalnızca ham farkın 100'e bölünmesidir; normalleştirme yapılmamıştır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Burak Bey, öğrencilerinden her dersten önce çevrimiçi kısa ısınma sorularını yanıtlamalarını istiyor; derse girmeden önce bu yanıtları okuyup ders planını öğrencilerin zorlandığı noktalara göre yeniden düzenliyor ve derste öğrenci yanıtlarından örnekler kullanıyor. Bu uygulamanın temel özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Ders sonunda uygulanan bir başarı testiyle öğrencilerin sıralanması",
+      "Konu anlatımının tamamen evde videoyla yapılıp sınıfta yalnızca sınav uygulanması",
+      "Öğretmenin önceden hazırlanmış sabit bir sunumu her sınıfta aynen uygulaması",
+      "Öğrencilerin ders öncesi yanıtlarının not ortalamasına doğrudan eklenmesi",
+      "Ders içeriğinin öğrencilerin ders öncesi yanıtlarına göre zamanında uyarlanması"
+     ],
+     "a": 4,
+     "e": "Tam zamanında öğretimde ısınma sorularının amacı öğretmene geri bildirim vermektir; ders bu yanıtlara göre biçimlenir. Ters yüz sınıfla benzer görünse de ayırt edici yön, ders planının öğrenci yanıtlarına göre her seferinde uyarlanmasıdır; sabit sunum bu yaklaşıma aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ece Hanım, küçük gruplar halinde çalışma yaprağı üzerinde ilerleyen öğrencilerin arasında dolaşıyor. Bir grup takıldığında doğru yanıtı söylemek yerine 'Bu iki durumda ipteki gerilme kuvvetleri hakkında ne söyleyebilirsiniz? Diyagramınız bu fikirle uyumlu mu?' gibi sorular soruyor. Öğretmenin bu davranışı hangi ilkeye dayanır?",
+     "o": [
+      "Grup çalışmasında öğretmenin hiçbir müdahalede bulunmaması",
+      "Öğrencinin kendi akıl yürütmesini yönlendirici sorularla yapılandırmasına destek olma",
+      "Yanlış yanıtların cezalandırılarak tekrarının önlenmesi",
+      "Çalışma yaprağındaki soruların yalnızca sınav hazırlığı için kullanılması",
+      "Doğru bilginin öğretmence doğrudan aktarılmasının en verimli yol olması"
+     ],
+     "a": 1,
+     "e": "Rehberli sorgulamaya dayalı çalışma yapraklarında öğretmen Sokratik sorularla öğrencinin kendi çelişkisini fark etmesini sağlar. Bu, doğrudan aktarım da değildir, tamamen geri çekilme de; öğretmen düşünmeyi yönlendiren rehberdir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kaan Bey öğrencilere farklı yüksekliklerden ve farklı kütlelerle bırakılan altı topun şemasını veriyor ve 'Hava direncini ihmal ederek topları yere çarpma hızlarına göre büyükten küçüğe sıralayın, gerekçenizi yazın.' diyor. Bu tür sıralama görevlerinin fizik öğretimindeki temel katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tek doğru sıralama olmadığı için her yanıtı kabul etmesi",
+      "Deneysel ölçüm becerilerini doğrudan geliştirmesi",
+      "Sayısal hesaplama yapmadan hangi değişkenin sonucu etkileyip hangisinin etkilemediği üzerine nitel akıl yürütmeyi geliştirmesi",
+      "Yalnızca bilgi düzeyindeki hatırlamayı ölçmesi",
+      "Öğrencilerin formülleri ezberleyip hızla yerine koymasını sağlaması"
+     ],
+     "a": 2,
+     "e": "Sıralama görevlerinde öğrenci, örneğin çarpma hızının kütleden bağımsız ve yalnız yüksekliğe bağlı olduğunu fark etmek zorundadır. Bu, formül avcılığı yerine ilke temelli nitel düşünmeyi gerektirir; görevlerin net bir doğru sıralaması vardır ve gerekçe değerlendirilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Aslı Hanım sabit ivmeli hareketi işlerken öğrencilere eşit zaman aralıklarında cismin konumunu noktalarla, hızını da bu noktalardan çıkan oklarla gösteren diyagramlar çizdiriyor. Bu temsilin öğretimdeki temel işlevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Hareketin yalnızca son konumunu göstermek",
+      "Hareketi yalnızca sembolik denklemlerle ifade etmeyi zorunlu kılmak",
+      "Öğrencilerin serbest cisim diyagramı çizmesini gereksiz kılmak",
+      "Hareketin zaman içindeki konum ve hız değişimini görselleştirerek gerçek hareket ile grafik ve denklem arasında köprü kurmak",
+      "Kuvvetlerin büyüklüğünü doğrudan ölçmek"
+     ],
+     "a": 3,
+     "e": "Hareket haritaları (nokta-ok diyagramları) modelleme öğretiminde kullanılan ara temsillerdir; okların uzayıp kısalması ivmeyi görünür kılar. Kuvvet ölçmez ve serbest cisim diyagramının yerini almaz; çoklu temsil zincirinin bir halkasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Onur Bey enerji konusunda öğrencilerden bir durum için başlangıçtaki enerji türlerini, sisteme giren-çıkan enerjiyi ve son durumdaki enerji türlerini yan yana çubuklarla göstermelerini istiyor. Bu enerji çubuk grafiklerinin kullanılmasının temel gerekçesi nedir?",
+     "o": [
+      "Sayısal hesaplamayı gereksiz hale getirmek",
+      "Isı ve işin cisimde depolanan enerji türleri olduğunu göstermek",
+      "Enerjinin korunumunu ve aktarımını, seçilen sisteme göre nitel olarak temsil edip denklem kurmaya zemin hazırlamak",
+      "Enerjinin her durumda sistem içinde kaldığını göstermek",
+      "Yalnızca potansiyel enerjiyi hesaplamak"
+     ],
+     "a": 2,
+     "e": "Enerji çubuk grafikleri öğrencinin önce sistemi seçmesini ve başlangıç + aktarım = son ilişkisini nitel olarak kurmasını sağlar; bu, denklemi anlamlı biçimde yazmanın ön adımıdır. Sistem dışına aktarım da gösterildiği için 'enerji hep sistemde kalır' fikrini desteklemez; ısı ve iş aktarım biçimi olarak çizilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Nazlı Hanım bağlam-zengin problemler için üç kişilik gruplar oluşturup her öğrenciye yönetici, kayıtçı ve şüpheci rollerinden birini veriyor. Şüpheci rolündeki öğrencinin temel görevi aşağıdakilerden hangisidir?",
+     "o": [
+      "Gruptan bağımsız olarak kendi çözümünü yazmak",
+      "Grubun çözümünü temize çekip öğretmene teslim etmek",
+      "Grup çalışmasının zamanını yönetip görev dağıtmak",
+      "Grubun varsayımlarını, planını ve vardığı sonuçları sorgulayarak gerekçe istemek",
+      "Grubun bulduğu sonucu sınıfa sunmak"
+     ],
+     "a": 3,
+     "e": "İşbirlikli problem çözmede roller, grup içinde farklı bilişsel işlevleri güvenceye alır. Şüpheci, grubun aceleyle yanlış bir formüle yönelmesini engelleyen eleştirel sorgulamayı üstlenir; zaman yönetimi yöneticinin, yazım kayıtçının işidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hakan Bey öğrencilerin çözdüğü 'Bir otomobil lastiği bir yılda ne kadar aşınır?' tahmin problemlerini değerlendiriyor. Bu tür bir problemin çözümünde en çok önem verilmesi gereken ölçüt aşağıdakilerden hangisidir?",
+     "o": [
+      "Sonucun tek bir anlamlı basamakla değil çok basamakla verilmesi",
+      "Çözümde mümkün olduğunca çok formül kullanılması",
+      "Varsayımların açıkça yazılması, makul olması ve sonucun büyüklük mertebesi olarak tutarlı olması",
+      "Sonucun ders kitabındaki değerle virgülden sonra iki basamağa kadar örtüşmesi",
+      "Tahmin yerine yalnız internetten bulunan verilerin kullanılması"
+     ],
+     "a": 2,
+     "e": "Tahmin (Fermi) problemlerinin amacı kesin değere ulaşmak değil, makul varsayımlarla büyüklük mertebesine ulaşmaktır. Bu yüzden varsayımların görünür ve savunulabilir olması değerlendirilir; çok basamaklı kesinlik bu tür problemlerde yanıltıcıdır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Gizem Hanım'ın öğrencileri eğik atış yapan bir topu akıllı telefonla kaydedip bir video analiz yazılımıyla kare kare konum ölçüyor ve konum-zaman grafiklerini kendileri oluşturuyor. Bu uygulamayla ilgili aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Video analizi ölçüm belirsizliğini tamamen ortadan kaldırdığı için sonuçlar hatasız kabul edilebilir.",
+      "Yatay ve düşey hareketin ayrı ayrı incelenmesine olanak verir.",
+      "Elde edilen grafikler kuramsal modelle karşılaştırılarak modeli sınamaya imkân verir.",
+      "Ölçek belirleme ve kare hızı gibi etkenler sonuçları etkileyebilir.",
+      "Öğrenciler gerçek bir hareketten kendi nicel verilerini elde eder."
+     ],
+     "a": 0,
+     "e": "Video analizi güçlü bir veri toplama aracıdır; ancak ölçek kalibrasyonu, kare hızı, perspektif ve noktayı işaretleme hassasiyeti gibi belirsizlik kaynakları vardır. Belirsizliğin yok sayılması, ölçme ve hata analizini öğretme fırsatını kaçırır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Cem Bey'in öğrencileri yastığa doğru serbest bırakılan bir akıllı telefonun ivmeölçer kaydını inceliyor ve düşüş sırasında ivmenin sıfıra yakın göründüğünü fark edip 'Uygulama bozuk, düşen cismin ivmesi g olmalı.' diyor. Öğretmenin en uygun yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilere ivmeölçerin her durumda yerçekimi ivmesini gösterdiğini söylemek",
+      "Telefon yerine yalnızca simülasyon kullanmaya karar vermek",
+      "Ders kitabındaki g değerini yazdırıp ölçümü yok saymak",
+      "Verinin hatalı olduğunu söyleyip deneyi iptal etmek",
+      "Beklenmedik sonucu, ölçüm aracının neyi ölçtüğünü ve serbest düşmedeki ağırlıksızlığı sorgulatan bir tartışma fırsatına dönüştürmek"
+     ],
+     "a": 4,
+     "e": "Telefonun ivmeölçeri serbest düşme ivmesini değil, cihaza etki eden yerçekimi dışı kuvvetlerin (destek, hava direnci) sonucunu algılar; serbest düşmede bu yaklaşık sıfırdır. Beklentiyle çelişen veri, aracın çalışma ilkesini ve ağırlıksızlık kavramını tartışmak için değerli bir bilişsel çatışma kaynağıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen basit sarkaç deneyinde öğrencilere tek bir salınımın süresini ölçmek yerine 20 salınımın toplam süresini ölçüp 20'ye bölmelerini söylüyor. Bu yönergenin gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Kronometreyi başlatıp durdurmadaki tepki süresi belirsizliğinin bir periyoda düşen payını azaltmak",
+      "Sistematik hataların tümüyle ortadan kalkması",
+      "Kronometrenin kısa süreleri hiç ölçememesi",
+      "Sarkacın genliğinin her salınımda artması",
+      "Sarkacın periyodunun salınım sayısı arttıkça değişmesi"
+     ],
+     "a": 0,
+     "e": "Elle zaman ölçümünde başlatma-durdurma kaynaklı belirsizlik ölçülen süreden büyük ölçüde bağımsızdır. Toplam süre uzadıkça bu belirsizliğin göreli payı küçülür; 20'ye bölündüğünde periyot daha az belirsizlikle bulunur. Sistematik hatalar ise bu yolla giderilemez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Pınar Hanım'ın öğrencileri farklı ip uzunluklarında sarkacın periyodunu ölçüyor ve periyot-uzunluk grafiğinin eğri çıktığını görüyor. Öğretmen öğrencilerden periyodun karesini uzunluğa karşı grafiğe geçirmelerini istiyor. Bu yönergenin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Periyodun uzunluktan bağımsız olduğunu göstermek",
+      "Verilerin yarısını grafikten çıkarmak",
+      "İlişkiyi doğrusallaştırarak modeli sınamak ve eğimden yerçekimi ivmesini hesaplamak",
+      "Grafiği daha renkli ve dikkat çekici hale getirmek",
+      "Ölçüm hatalarını gizlemek"
+     ],
+     "a": 2,
+     "e": "T = 2π√(L/g) olduğundan T² = (4π²/g)·L'dir; T²-L grafiği orijinden geçen bir doğru olmalıdır. Doğrusallaştırma modelin verilerle uyumunu görsel olarak sınamayı ve eğimden (4π²/g) g'yi bulmayı sağlar.",
+     "l": 3
+    },
+    {
+     "q": "Bir derste öğrenci Deniz 'Görelilik kuramı çıkınca Newton mekaniği yanlış oldu; o zaman neden hâlâ öğreniyoruz?' diye soruyor. Bilimin doğası açısından öğretmenin vereceği en uygun yanıt aşağıdakilerden hangisidir?",
+     "o": [
+      "Bilimsel bilgi bir kez ortaya konduktan sonra hiç değişmez.",
+      "Newton mekaniği tamamen çürütüldüğü için yalnız sınavlar nedeniyle öğretilir.",
+      "Görelilik kuramı henüz kanıtlanmadığı için Newton mekaniği kesin doğrudur.",
+      "Bilimsel bilgi yeni kanıtlarla gelişir; Newton mekaniği geçerlilik sınırları içinde, örneğin ışık hızına göre küçük hızlarda, son derece başarılı bir modeldir.",
+      "Fizik kuramları kişisel görüş olduğu için hangisinin öğretileceği önemsizdir."
+     ],
+     "a": 3,
+     "e": "Bilimin doğasında bilgi kanıta dayalı ama değişebilir (geçici) kabul edilir. Yeni kuram eskisini çoğu zaman sınır durumu olarak kapsar; küçük hızlarda göreli sonuçlar Newton mekaniğine indirgenir. Modelin geçerlilik alanını tartışmak model anlayışını da güçlendirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Efe 'Bir kuram yeterince kanıtlanınca yasaya dönüşür.' diyor. Öğretmenin bilimin doğasına uygun düzeltmesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Yasa bilim insanlarının oylamasıyla kabul edilen kuramdır.",
+      "Yasa doğadaki düzenli bir ilişkiyi betimler, kuram ise bu ilişkiyi açıklar; ikisi farklı türden bilgilerdir ve biri diğerine dönüşmez.",
+      "Doğru; kuram ile yasa arasındaki tek fark kanıt miktarıdır.",
+      "Yasalar değişmez, kuramlar ise kanıtsız tahminlerdir.",
+      "Kuramlar yalnızca matematiksel, yasalar yalnızca deneysel olabilir."
+     ],
+     "a": 1,
+     "e": "'Kuram olgunlaşınca yasa olur' yaygın bir bilimin doğası yanılgısıdır. Örneğin gazların davranışını betimleyen yasalar ile bu davranışı tanecik hareketiyle açıklayan kinetik kuram birlikte var olur; kuram, yasadan daha az güvenilir bir 'tahmin' değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Sevgi Hanım, Galileo'nun serbest düşmeyi doğrudan ölçmek yerine hareketi eğik düzlemde yavaşlatarak incelemesini sınıfta tartıştırıyor ve öğrencilere 'Sizce neden böyle bir yol seçti?' diye soruyor. Bu tartışmanın bilimin doğası açısından öne çıkardığı özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Bilimsel çalışmanın kültürel ortamdan tamamen bağımsız olması",
+      "Bilim insanlarının her zaman tek ve sabit bir yöntem izlemesi",
+      "Bilimsel bilginin yalnızca gözlemin doğrudan kaydı olması",
+      "Deneylerin sonuçlarının önceden kesin olarak bilinmesi",
+      "Bilimsel araştırmada deney tasarımının yaratıcılık ve hayal gücü gerektirmesi"
+     ],
+     "a": 4,
+     "e": "Galileo'nun ölçülemeyecek kadar hızlı bir olayı ölçülebilir hale getirmek için eğik düzlemi kullanması, bilimsel yöntemin tek ve kalıp bir sıra olmadığını, deney tasarımında yaratıcılığın rol oynadığını gösterir. Bilgi doğrudan gözlemin kaydı değil, gözlem ve çıkarımın birleşimidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Zeynep bir argümantasyon etkinliğinde şunu yazıyor: 'Kurşun bilye ile tahta bilye aynı yükseklikten bırakılınca yere birlikte düştü. Demek ki düşme süresi kütleye bağlı değildir. Çünkü hava direnci ihmal edilebilecek kadar küçükken bütün cisimler aynı ivmeyle düşer.' Toulmin modeline göre 'Çünkü hava direnci ihmal edilebilecek kadar küçükken bütün cisimler aynı ivmeyle düşer.' cümlesi hangi öğedir?",
+     "o": [
+      "Gerekçe",
+      "Destek",
+      "Çürütme",
+      "Veri",
+      "İddia"
+     ],
+     "a": 0,
+     "e": "Toulmin modelinde veri gözlemdir (bilyeler birlikte düştü), iddia varılan sonuçtur (düşme süresi kütleye bağlı değildir), gerekçe ise veriden iddiaya geçişi meşrulaştıran ilkedir. Burada aynı ivmeyle düşme ilkesi bu köprü işlevini görür.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Levent Bey 'Bölgemize nükleer santral kurulmalı mı?' sorusuyla bir ders yürütüyor. Fizik öğretim programındaki fizik-teknoloji-toplum-çevre anlayışına en uygun öğretmen davranışı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin görüşlerini kanıta bakmadan çoğunluk oyuyla belirlemek",
+      "Öğrencilerin enerji, radyasyon ve risk kavramlarını kullanarak farklı görüşleri kanıta dayalı biçimde tartışmasını sağlamak",
+      "Yalnız santralin çalışma ilkesini anlatıp toplumsal boyutu dışarıda bırakmak",
+      "Konunun siyasi olduğunu söyleyip fizik derslerinde ele alınmaması gerektiğini belirtmek",
+      "Kendi görüşünü sınıfa doğru yanıt olarak sunup tartışmayı kapatmak"
+     ],
+     "a": 1,
+     "e": "Sosyobilimsel konular, fizik kavramlarının toplumsal kararlarla ilişkisini kurmak ve kanıta dayalı karar verme becerisini geliştirmek için kullanılır. Öğretmen görüş dayatmaz; öğrencilerin fizik bilgisini gerekçe olarak kullanmasına ve karşı görüşleri değerlendirmesine rehberlik eder.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Tuba Hanım'ın öğrencileri 'yumurtayı kırmadan yüksekten düşürme' tasarım görevinde düzeneklerini birkaç kez test edip iyileştiriyor. Öğretmen etkinliğin rastgele deneme-yanılmaya dönüşmemesi için ne yapmalıdır?",
+     "o": [
+      "Tasarım ilkelerini öğretmenin önceden tek tek dikte etmesi",
+      "Tasarım sayısını sınırsız bırakıp gerekçe istememek",
+      "Öğrencilerden her tasarım kararını çarpışma süresi, itme ve momentum değişimi kavramlarıyla gerekçelendirmelerini istemek",
+      "Testleri yalnız öğretmenin yapıp sonuçları açıklaması",
+      "En sağlam düzeneği yapan grubu ödüllendirip etkinliği bitirmek"
+     ],
+     "a": 2,
+     "e": "Mühendislik tasarım etkinliklerinin fizik öğrenmeye katkısı, tasarımın bilimsel ilkelerle bağlanmasına bağlıdır. Yumurtaya etkiyen ortalama kuvvet, momentum değişimi sabitken çarpışma süresi uzadıkça azalır; öğrenci tasarımını bu ilişkiyle açıkladığında etkinlik kavramsal öğrenmeye dönüşür.",
+     "l": 3
+    },
+    {
+     "q": "5E modeline göre ders işleyen öğretmen Ali Bey, öğrencilerin basınç kavramını öğrendikten sonra bu bilgiyi dalgıçların kulak ağrısı ve uçak kabinlerinin basınçlandırılması gibi yeni durumlara uygulamalarını istiyor. Bu etkinlik modelin hangi aşamasına aittir?",
+     "o": [
+      "Giriş",
+      "Açıklama",
+      "Değerlendirme",
+      "Keşfetme",
+      "Derinleştirme"
+     ],
+     "a": 4,
+     "e": "5E modeli giriş, keşfetme, açıklama, derinleştirme ve değerlendirme aşamalarından oluşur. Öğrenilen kavramın yeni ve farklı bağlamlara aktarılması derinleştirme aşamasının işidir; açıklama aşamasında kavram ve terimler yapılandırılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Merve Hanım bir devre problemi için devre şemasını çalışma kâğıdının bir yüzüne, şemadaki her elemanla ilgili açıklamaları ise arka yüzüne yazıyor. Öğrenciler sayfayı sürekli çevirmek zorunda kalıyor ve konuyu anlamakta zorlanıyor. Bilişsel yük kuramına göre en uygun düzenleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Açıklamaları şemadaki ilgili elemanların hemen yanına yerleştirerek bilgileri bütünleştirmek",
+      "Aynı açıklamaları hem yazılı hem sözlü olarak tekrar etmek",
+      "Açıklamaları tamamen kaldırıp yalnız şemayı vermek",
+      "Şemayı da açıklamaları da ayrı kâğıtlara bölmek",
+      "Şemaya konuyla ilgisiz ama ilgi çekici resimler eklemek"
+     ],
+     "a": 0,
+     "e": "Birbirini anlamak için birlikte kullanılması gereken kaynakların ayrı sunulması 'bölünmüş dikkat' etkisi yaratır ve gereksiz bilişsel yük doğurur. Bilgilerin mekânsal olarak bütünleştirilmesi bu yükü azaltır; ilgisiz görseller ise yükü artırır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Yusuf Bey yeni bir problem türünü öğretirken önce tam çözülmüş örnekler veriyor; sonraki örneklerde son adımları, daha sonra orta adımları boş bırakıyor; en sonunda öğrenciler problemleri bütünüyle kendileri çözüyor. Bu uygulama aşağıdakilerden hangisine örnektir?",
+     "o": [
+      "Bölünmüş dikkat etkisinin artırılması",
+      "Çalışılmış örneklerde desteğin kademeli olarak geri çekilmesi (solma)",
+      "Keşfedici öğrenmede hiç rehberlik verilmemesi",
+      "Problemlerin yüzey özelliklerine göre sınıflanması",
+      "Uzman öğrencilere ek ayrıntılı örnek verilmesi"
+     ],
+     "a": 1,
+     "e": "Solma (fading) yaklaşımında acemi öğrenci önce tam çalışılmış örneklerden yararlanır; yetkinlik arttıkça çözüm adımları öğrenciye bırakılır. Bu, bilişsel yük kuramının acemiye destek verip uzmanlaştıkça desteği azaltma ilkesine uygundur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Sinem Hanım çalışılmış bir dinamik örneğini dağıttıktan sonra öğrencilerden her çözüm adımının yanına 'Bu adımda hangi ilkeyi kullandım, neden bu adımı attım?' sorusunun yanıtını yazmalarını istiyor. Bu tekniğin öğrenmeye katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğretmenin değerlendirme yükünü ortadan kaldırması",
+      "Öğrencinin adımları ilkelerle ilişkilendirmesini sağlayarak örnekten derin öğrenmeyi desteklemesi",
+      "Problem çözme süresini her durumda kısaltması",
+      "Öğrencinin çözümü ezberlemesini kolaylaştırması",
+      "Örnekteki sayısal değerlerin değiştirilmesini sağlaması"
+     ],
+     "a": 1,
+     "e": "Kendi kendine açıklama, öğrencinin çalışılmış örneği pasif okumak yerine her adımı altta yatan ilkeyle bağlamasını gerektirir. Araştırmalar, bu açıklamaları üreten öğrencilerin yeni problemlere daha iyi transfer yaptığını gösterir; amaç ezber değil ilke temelli anlamadır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kerem Bey fizik olimpiyatına hazırlanan ileri düzey öğrencilerine de acemi sınıflarında kullandığı, her adımı ayrıntılı açıklanmış çalışılmış örnekleri veriyor. Öğrenciler sıkıldıklarını ve öğrenmelerinin yavaşladığını söylüyor. Bu durum bilişsel yük kuramındaki hangi etkiyle açıklanır?",
+     "o": [
+      "Fazlalık etkisinin tersi olan modalite etkisi",
+      "Hale etkisi",
+      "Pygmalion etkisi",
+      "Bölünmüş dikkat etkisi",
+      "Uzmanlık tersine etkisi"
+     ],
+     "a": 4,
+     "e": "Acemiler için yararlı olan ayrıntılı rehberlik, ön bilgisi güçlü öğrencilerde gereksiz bilgiyi işleme yükü yaratır ve öğrenmeyi yavaşlatabilir; buna uzmanlık tersine etkisi denir. Bu öğrencilere bağımsız problem çözme ve daha az destek uygundur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Hülya Hanım öğrencilere 'Bir yayın uzama miktarı asılan kütleyle nasıl değişir?' araştırma sorusunu ve izlenecek adımları içeren yönergeyi veriyor; öğrenciler sonucu önceden bilmeden verileri toplayıp ilişkiyi kendileri buluyor. Sorgulama düzeylerine göre bu etkinlik hangi türdendir?",
+     "o": [
+      "Açık sorgulama",
+      "Doğrulama etkinliği",
+      "Yapılandırılmış sorgulama",
+      "Rehberli sorgulama",
+      "Serbest proje"
+     ],
+     "a": 2,
+     "e": "Yapılandırılmış sorgulamada soru ve yöntem öğretmence verilir, sonuç öğrencilerce bulunur. Doğrulama etkinliğinde sonuç da önceden bilinir; rehberli sorgulamada yöntemi öğrenci tasarlar; açık sorgulamada soruyu da öğrenci belirler.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki laboratuvar etkinliklerinden hangisi açık sorgulama düzeyine en uygundur?",
+     "o": [
+      "Ders kitabındaki deneyin videosunun izlenip rapor yazılması",
+      "Öğretmenin verdiği yönergeye göre ohm yasasını doğrulayan ölçümler yapılması",
+      "Öğretmenin sorduğu soruya verilen yöntemle yanıt aranması",
+      "Öğretmenin verdiği soru için öğrencilerin yöntem tasarlaması",
+      "Öğrencilerin bisiklet freni gözlemlerinden kendi araştırma sorularını üretip yöntemlerini tasarlaması ve sonuçlarını sunması"
+     ],
+     "a": 4,
+     "e": "Açık sorgulamada araştırma sorusu, yöntem ve çözüm öğrenciye aittir. Soru öğretmenden geliyor, yöntem öğrenciye bırakılıyorsa rehberli; ikisi de veriliyorsa yapılandırılmış sorgulamadır. Yönergeli doğrulama ve video izleme sorgulama düzeyinde değildir.",
+     "l": 2
+    },
+    {
+     "q": "ISLE yaklaşımını uygulayan öğretmen Tolga Bey, sürtünme kuvvetine ilişkin ilkeleri öğrenmiş olan öğrencilerinden 'Elinizdeki tahta blok ile masa arasındaki kinetik sürtünme katsayısını kendi tasarlayacağınız bir yöntemle belirleyin.' görevini istiyor. Bu deney ISLE'deki hangi deney türüne örnektir?",
+     "o": [
+      "Test deneyi",
+      "Doğrulama deneyi",
+      "Keşif gezisi",
+      "Uygulama deneyi",
+      "Gözlem deneyi"
+     ],
+     "a": 3,
+     "e": "ISLE'de gözlem deneyleri açıklama üretmek, test deneyleri bir açıklamayı tahminle sınamak, uygulama deneyleri ise kabul edilmiş ilkeleri kullanarak pratik bir problemi çözmek için yapılır. Sürtünme katsayısını belirlemek bilinen ilkeleri bir ölçme problemine uygulamaktır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Mert bir simülasyonda sürtünmeyi sıfıra ayarlayıp itilen kutunun ekrandan çıkana kadar sabit hızla gittiğini görünce 'Gerçekte böyle bir şey olmaz, bu simülasyon yanlış.' diyor. Öğretmenin en uygun yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Simülasyonun idealleştirilmiş bir model olduğunu, modelin gerçeğin hangi yönlerini dışarıda bıraktığını ve bunun ne işe yaradığını tartıştırmak",
+      "Simülasyonun hatalı olduğunu kabul edip kullanımını bırakmak",
+      "Tartışmaya girmeden konuya devam etmek",
+      "Öğrenciye simülasyonun her zaman gerçekle birebir aynı olduğunu söylemek",
+      "Sürtünmesiz ortamın evrende hiçbir anlamı olmadığını belirtmek"
+     ],
+     "a": 0,
+     "e": "Sürtünmesiz ortam, eylemsizlik ilkesini görünür kılan bilinçli bir idealleştirmedir. Öğrencinin itirazı, modellerin sınırlarını ve sadeleştirmenin amacını tartışmak için iyi bir fırsattır; bu tartışma simülasyonun gerçeğin tamamlayıcısı olduğu anlayışını pekiştirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Özge Hanım elektrik akımını su borularındaki akışa benzetiyor ve ardından öğrencilerle 'Bu benzetme nerede işliyor, nerede bozuluyor?' tablosunu dolduruyor. Öğretmenin analojinin sınırlarını tartıştırmasının temel gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin analojiyi ezberlemesini sağlamak",
+      "Analojinin tamamen yanlış olduğunu göstermek",
+      "Analojinin hedef kavrama uymayan özelliklerinin aktarılmasıyla yeni yanılgılar oluşmasını önlemek",
+      "Derste zaman doldurmak",
+      "Su ile elektriğin aynı fiziksel olay olduğunu kanıtlamak"
+     ],
+     "a": 2,
+     "e": "Analojiler kaynak ile hedef arasında yapısal benzerlik kurar ama her özellik aktarılamaz; örneğin açık bir borudan su akarken açık devreden akım geçmez. Sınırlar açıkça tartışılmazsa öğrenci kaynağın uyumsuz özelliklerini hedefe taşır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Burcu eğik düzlemde duran bir blok için serbest cisim diyagramında üç kuvvet çiziyor; ancak yazdığı Newton denkleminde dört kuvvet terimi bulunuyor. Öğretmenin bu durumda vereceği en uygun geri bildirim aşağıdakilerden hangisidir?",
+     "o": [
+      "Bir sonraki probleme geçmesini önermek",
+      "Diyagramı silip yalnızca denklemle çalışmasını söylemek",
+      "Sayısal sonuç doğruysa temsillerin önemsiz olduğunu belirtmek",
+      "Diyagram ile denklemi karşılaştırmasını ve iki temsilin birbiriyle tutarlı olup olmadığını kontrol etmesini istemek",
+      "Doğru denklemi tahtaya yazıp kopyalamasını istemek"
+     ],
+     "a": 3,
+     "e": "Çoklu temsil kullanımında temsiller arası tutarlılık hem anlama hem öz denetim aracıdır. Öğrencinin kendi diyagramıyla denklemini karşılaştırması, fazladan yazılan kuvvetin kaynağını (örneğin hayalî bir 'hareket kuvveti') fark etmesini sağlar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen İrem Hanım 'Buzlu yolda araçlara neden zincir takılır?' sorusuyla derse başladıktan sonra öğrencilere farklı yüzeylerde blok çekerek sürtünme kuvvetini ölçtürüyor. REACT stratejisine göre ölçüm etkinliği hangi basamağa karşılık gelir?",
+     "o": [
+      "Transfer",
+      "İlişkilendirme",
+      "Deneyimleme",
+      "İşbirliği",
+      "Uygulama"
+     ],
+     "a": 2,
+     "e": "REACT stratejisinde ilişkilendirme bağlamı öğrencinin yaşantısına bağlar; deneyimleme ise uygulamalı etkinlik, deney ve keşifle kavramın doğrudan yaşanmasıdır. Uygulama öğrenilenin problem çözmede kullanılması, transfer ise yeni bağlamlara aktarılmasıdır.",
+     "l": 1
+    },
+    {
+     "q": "'Newton'un ikinci yasasını deneysel verilerle ilişkilendirir.' öğrenme çıktısıyla en uyumlu ölçme maddesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Kuvvetin birimini çoktan seçmeli soruda işaretleme",
+      "Farklı kuvvetler altında ölçülen ivme değerlerinden ivme-kuvvet grafiği çizip grafiğin eğimini yorumlama",
+      "Newton'un ikinci yasasının tanımını ezbere yazma",
+      "Birim dönüşümü yapma",
+      "Newton'un hayatı hakkında kısa bir kompozisyon yazma"
+     ],
+     "a": 1,
+     "e": "Öğrenme çıktısı yasayı deneysel verilerle ilişkilendirmeyi istediğinden ölçme aracı da veri, grafik ve yorum içermelidir. İvme-kuvvet grafiğinin eğimi kütlenin tersine karşılık gelir; tanım ezberi ya da birim sorusu bu davranışı ölçmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Seda Hanım 'Elektrik' ünitesinin sonunda öğrencilerden akım, gerilim, direnç, güç ve enerji kavramlarını bağlantı ifadeleriyle birbirine bağlayan bir şema hazırlamalarını istiyor. Bu ölçme aracının en çok ortaya koyduğu şey aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencinin deney düzeneği kurma becerisini",
+      "Öğrencinin işlem hızını",
+      "Öğrencinin formülleri ezbere bilip bilmediğini",
+      "Öğrencinin el yazısının okunaklılığını",
+      "Öğrencinin kavramlar arasında kurduğu ilişkilerin yapısını ve eksik ya da hatalı bağlantıları"
+     ],
+     "a": 4,
+     "e": "Kavram haritaları öğrencinin bilişsel yapısını, yani kavramlar arası ilişkileri görünür kılar. Örneğin güç ile enerji arasında zaman bağlantısının kurulmaması bir eksikliği işaret eder. Psikomotor beceri ya da işlem hızı bu araçla ölçülmez.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Engin Bey zorlandığı belli olan öğrencisi Arda'dan bir problemi çözerken aklından geçen her şeyi yüksek sesle söylemesini istiyor ve bu sırada not alıyor. Öğretmenin bu uygulamadan elde etmeyi amaçladığı temel bilgi aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencinin sesli okuma hızını ölçmek",
+      "Sınıf içi gürültüyü azaltmak",
+      "Öğrencinin ezber kapasitesini belirlemek",
+      "Öğrencinin son yanıtının doğru olup olmadığını öğrenmek",
+      "Öğrencinin çözüm sürecinde kullandığı stratejileri ve takıldığı noktayı doğrudan görmek"
+     ],
+     "a": 4,
+     "e": "Sesli düşünme, yalnız sonuca bakan ölçmelerin göremediği süreç bilgisini sağlar: Öğrencinin formül mü avladığı, nitel analiz mi yaptığı, hangi adımda yanlış ilkeye yöneldiği görülebilir. Bu bilgi bireysel geri bildirim ve üstbilişsel destek için kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Selim asansör probleminde 70 kg kütleli bir kişinin görünür ağırlığını 7000 N buluyor ve hiçbir kontrol yapmadan sonucu kutu içine alıyor. Problem çözme stratejisinin değerlendirme aşamasına uygun olarak öğretmenin yöneltebileceği en iyi soru aşağıdakilerden hangisidir?",
+     "o": [
+      "Bulduğun değer bu kişinin yerdeki ağırlığının yaklaşık on katı; bir asansörde bu kadar büyük bir değer makul mü?",
+      "Sonucu bir arkadaşının sonucuyla aynı mı?",
+      "Sonucunu daha düzgün bir yazıyla yeniden yazar mısın?",
+      "Hangi formülü kullandın, adını yazar mısın?",
+      "Problemi neden bu kadar hızlı çözdün?"
+     ],
+     "a": 0,
+     "e": "Değerlendirme aşamasında sonuç, büyüklük mertebesi, birim ve fiziksel anlamlılık açısından sorgulanır. 70 kg'lık kişinin ağırlığı yaklaşık 700 N'dur; günlük bir asansörde bunun on katı görünür ağırlık gerçekçi değildir, bu da hesapta bir hata olduğunu düşündürür.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Banu Hanım konu anlatım videolarını öğrencilere evde izletiyor. Ters yüz sınıf modeline uygun olarak sınıf içi ders saatini en etkili biçimde nasıl kullanmalıdır?",
+     "o": [
+      "Videodaki anlatımı sınıfta aynen yeniden yapmak",
+      "Ders saatinde yeni videolar izletmek",
+      "Sınıf içi zamanı yalnız sınav uygulamaya ayırmak",
+      "Problem çözme, deney ve tartışma gibi etkin öğrenme etkinliklerine ayırarak öğrencilere bireysel destek vermek",
+      "Öğrencileri serbest bırakıp ders saatini boş geçirmek"
+     ],
+     "a": 3,
+     "e": "Ters yüz sınıfın gerekçesi, bilgi aktarımını sınıf dışına taşıyıp sınıf içinde öğretmen desteğine en çok ihtiyaç duyulan uygulama etkinliklerine zaman açmaktır. Videodaki anlatımı tekrarlamak modelin amacını boşa çıkarır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenciler eğik düzlemde kayan bir cismin ivmesine kütlenin etkisini araştırırken bir denemeden diğerine hem kütleyi hem de eğim açısını değiştiriyor. Öğrencilerin hangi bilimsel süreç becerisinde eksikliği vardır?",
+     "o": [
+      "İletişim kurma",
+      "Gözlem yapma",
+      "Değişkenleri belirleme ve kontrol etme",
+      "Ölçme",
+      "Sınıflama"
+     ],
+     "a": 2,
+     "e": "Bir değişkenin etkisini araştırırken diğer değişkenler sabit tutulmalıdır. Kütle ve açı birlikte değiştirildiğinde ivmedeki değişimin hangi değişkenden kaynaklandığı ayırt edilemez; bu, değişkenleri kontrol etme becerisinin eksikliğidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Hande Hanım'ın öğrencileri dört hafta boyunca okullarındaki elektrik tüketimini azaltmaya yönelik bir proje yürütüyor; ölçümler, hesaplar, öneri raporu ve sunum hazırlıyorlar. Bu projenin değerlendirilmesinde en uygun araç aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnızca raporun sayfa sayısına göre verilen puan",
+      "Süreç ve ürünü birlikte kapsayan ölçütleri önceden paylaşılmış bir dereceli puanlama anahtarı",
+      "Yalnızca proje sonunda yapılan çoktan seçmeli bir test",
+      "Projeye katılmayan öğrencilerin görüşü",
+      "Öğretmenin sunumu izledikten sonra verdiği tek bir genel izlenim puanı"
+     ],
+     "a": 1,
+     "e": "Proje tabanlı öğrenmede ölçüm, araştırma, hesap, iş birliği ve sunum gibi çok boyutlu becerileri kapsamalıdır. Ölçütleri önceden bilinen dereceli puanlama anahtarı hem değerlendirmeyi nesnelleştirir hem de öğrenciye süreç boyunca yol gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencilerin serbest düşme deneyinde yerçekimi ivmesini 9,2 m/s² bulması üzerine bir grup 'Deneyimiz başarısız oldu.' diyor. Öğretmen Aylin Hanım'ın en uygun yaklaşımı aşağıdakilerden hangisidir?",
+     "o": [
+      "Sonuçları değerlendirmeden notlandırmak",
+      "Ölçüm sonuçlarının önemsiz olduğunu söylemek",
+      "Sonucu 9,8 olarak düzeltip rapora öyle yazmalarını istemek",
+      "Sonucun kabul edilen değerden neden düşük çıkabileceğini, olası sistematik ve rastgele hata kaynaklarını tartıştırmak",
+      "Deneyi baştan, başarılı olana kadar tekrar ettirmek"
+     ],
+     "a": 3,
+     "e": "Ölçülen değerin beklenenden farklı çıkması bir başarısızlık değil, hata analizi öğretmek için fırsattır. Hava direnci gibi sistematik etkiler değeri hep aynı yönde düşürür; tepki süresi gibi rastgele hatalar dağılım oluşturur. Veriyi değiştirmek bilimsel dürüstlüğe aykırıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Recep Bey, konuya başlamadan önce öğrencilerden bir problemin nasıl çözüleceğini yazmadan önce 'Bu durumda hangi fizik ilkesi geçerli ve neden?' sorusunu yanıtlamalarını ister. Bu uygulama uzman-acemi araştırmalarına göre hangi uzman davranışını kazandırmayı hedefler?",
+     "o": [
+      "Problemi sayısal işleme geçmeden önce temel ilkeye göre nitel olarak çözümleme",
+      "Problemdeki nesnelere ve yüzey özelliklerine göre çözüm seçme",
+      "Çözümü yalnızca son sayısal sonuca göre değerlendirme",
+      "Verilen sembolleri içeren bir formül arama",
+      "Problemi mümkün olan en kısa sürede bitirme"
+     ],
+     "a": 0,
+     "e": "Uzmanlar problemi temel ilkeye (korunum yasaları, Newton yasaları gibi) göre sınıflar ve sayısal işlemden önce nitel çözümleme yapar. Acemiler ise eğik düzlem, makara gibi yüzey özelliklerine ve formül avcılığına yönelir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ayşe Hanım, öğrencilerden ölçtükleri uzunluk değerlerini '12,347 cm' biçiminde yazmalarını görünce cetvelin en küçük bölmesinin 1 mm olduğunu hatırlatıp sonuçların nasıl yazılması gerektiğini tartıştırıyor. Bu tartışmayla kazandırılmak istenen anlayış aşağıdakilerden hangisidir?",
+     "o": [
+      "Ölçüm sonuçlarının her zaman tam sayıya yuvarlanması gerektiği",
+      "Bir ölçüm sonucunda verilen basamak sayısının ölçme aracının duyarlığıyla uyumlu olması gerektiği",
+      "Ölçüm aracının duyarlığının sonuca hiçbir etkisi olmadığı",
+      "Ölçüm birimlerinin yazılmasına gerek olmadığı",
+      "Basamak sayısı arttıkça ölçümün her zaman daha doğru olduğu"
+     ],
+     "a": 1,
+     "e": "Milimetre bölmeli bir cetvelle santimetrenin binde biri düzeyinde değer okunamaz; fazladan basamak, olmayan bir kesinlik izlenimi verir. Anlamlı basamak tartışması ölçüm belirsizliği kavramının temelini oluşturur.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Serkan Bey modelleme öğretiminde sabit hız modelini geliştiren öğrencilerine, modeli yeni durumlara uygularken bir problemde modelin işe yaramadığını (hızın değiştiğini) fark ettiriyor ve 'Modelimizi bu duruma uyacak şekilde nasıl değiştirmeliyiz?' diye soruyor. Bu yaklaşımın model anlayışına katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Model geliştirmenin gereksiz olduğunu, formülün yeterli olduğunu göstermesi",
+      "Modellerin evrensel olduğunu ve her duruma uygulanabildiğini göstermesi",
+      "Modellerin geçerlilik sınırları olduğunu ve yeni kanıtlarla gözden geçirilip geliştirildiğini deneyimletmesi",
+      "Modellerin öğretmen tarafından hazır verilmesi gerektiğini göstermesi",
+      "Öğrencilerin ilk modellerini unutmasını sağlaması"
+     ],
+     "a": 2,
+     "e": "Modelleme öğretiminde her model belirli koşullar için geçerlidir; modelin başarısız olduğu durum, sabit ivme modeli gibi yeni bir modelin geliştirilmesine yol açar. Böylece öğrenci modelin sınırlı ve değişebilir doğasını yaşayarak öğrenir.",
+     "l": 3
+    },
+    {
+     "q": "Fizik öğretiminde gerçek laboratuvar ile simülasyonun birlikte kullanılmasını savunan bir öğretmenin gerekçeleri arasında aşağıdakilerden hangisi yer almaz?",
+     "o": [
+      "Simülasyon kullanıldığında öğrencilerin ölçüm hatalarıyla karşılaşmaya ve araç kullanmaya ihtiyacı kalmaz.",
+      "İki ortamın sonuçlarının karşılaştırılması modelin sınırlarını tartışmaya fırsat verir.",
+      "Gerçek laboratuvar ölçüm belirsizliği ve araç kullanma deneyimi kazandırır.",
+      "Simülasyon görünmeyen süreçleri görünür kılar.",
+      "Simülasyon değişkenleri hızlı ve güvenli biçimde değiştirmeye olanak verir."
+     ],
+     "a": 0,
+     "e": "Simülasyon gerçek laboratuvarın tamamlayıcısıdır; ölçüm hatası, araç kullanımı ve psikomotor beceri gerçek deneyde kazanılır. Simülasyonun bu ihtiyacı ortadan kaldırdığını söylemek birlikte kullanım gerekçesiyle çelişir.",
+     "l": 1
     }
    ]
   },
@@ -942,6 +1527,591 @@
      "a": 1,
      "e": "Tanı testlerinde her çeldiricinin belirli bir yanılgıya karşılık gelmesi, öğrencinin hangi seçeneği işaretlediğine bakarak yanılgısını belirlemeyi sağlar. Gerekçe aşaması doğru cevabın arkasındaki akıl yürütmeyi de yoklar. Rastgele çeldiriciler, formül soruları ve sabit cevap yeri tanı değerini düşürür.",
      "l": 1
+    },
+    {
+     "q": "Öğrenci Arda 'Yukarı atılan top yükselirken üzerinde elimden aldığı ve giderek azalan yukarı yönlü bir kuvvet vardır; bu kuvvet bitince top düşmeye başlar.' diyor. Arda'nın düşüncesi hangi tarihsel görüşe benzer?",
+     "o": [
+      "Flojiston kuramına",
+      "Eter kuramına",
+      "Ortaçağ'daki itki (impetus) görüşüne",
+      "Yer merkezli evren modeline",
+      "Kalorik kuramına"
+     ],
+     "a": 2,
+     "e": "İtki görüşüne göre fırlatan, cisme içinde taşınan ve zamanla tükenen bir 'hareket gücü' verir. Bilimsel açıklamada top elden ayrıldıktan sonra (hava direnci ihmal edilirse) üzerinde yalnız aşağı yönlü ağırlık vardır; yükselirken yavaşlamasının nedeni budur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Yağmur 'Bir cismin hızı büyükse ivmesi de büyüktür; hızı sıfırsa ivmesi de sıfırdır.' diyor. Bu yanılgıyı gidermek için en uygun karşı örnek aşağıdakilerden hangisidir?",
+     "o": [
+      "Duran bir otomobil ile park etmiş bir otobüsü karşılaştırmak",
+      "Aynı hızla giden iki otomobili karşılaştırmak",
+      "Bir otomobilin hız göstergesinin fotoğrafını göstermek",
+      "Otoyolda sabit 100 km/sa ile giden otomobil ile kırmızı ışıkta yeşil yanınca harekete geçen otomobili karşılaştırmak",
+      "Hızın tanımını üç kez yazdırmak"
+     ],
+     "a": 3,
+     "e": "Sabit hızla giden otomobilin hızı büyük ama ivmesi sıfırdır; yeşil ışıkta harekete başlayan otomobilin ilk anda hızı sıfıra yakın ama ivmesi büyüktür. Bu iki durum hız ile hızdaki değişim oranını (ivmeyi) ayırt ettirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kübra 'Negatif ivme her zaman cismin yavaşladığını gösterir.' diyor. Öğretmenin bu düşünceyi sorgulatmak için kullanabileceği en uygun durum aşağıdakilerden hangisidir?",
+     "o": [
+      "Sağa doğru giderken fren yapan arabanın ivmesini sormak",
+      "Pozitif yön sağ seçildiğinde sola doğru giderek hızlanan bir arabanın ivmesinin işaretini sormak",
+      "Duran bir arabanın ivmesini sormak",
+      "Arabanın ivmesinin birimini sormak",
+      "Sabit hızla giden arabanın ivmesini sormak"
+     ],
+     "a": 1,
+     "e": "İvmenin işareti seçilen pozitif yöne göredir; yavaşlama, ivme ile hızın zıt yönlü olmasıdır. Sola doğru hızlanan arabanın hızı da ivmesi de negatiftir ama araba hızlanmaktadır. Sağa giderken fren yapan araba ise Kübra'nın düşüncesini doğrular, çatışma yaratmaz.",
+     "l": 3
+    },
+    {
+     "q": "Kinematik grafiklerini yorumlayan öğrenci Barış, aynı hız-zaman grafiğinde iki aracın doğrularının kesiştiği noktayı göstererek 'Bu anda araçlar yan yana, yani aynı konumdadır.' diyor. Barış'ın yanılgısı ve öğretmenin yapacağı en uygun yönlendirme hangisidir?",
+     "o": [
+      "Grafiklerin türünü karıştırmaktadır; kesişim yalnız hızların eşit olduğunu gösterir, konumları karşılaştırmak için grafiklerin altındaki alanları incelemesi istenmelidir.",
+      "Yorumu doğrudur; hız-zaman grafiğinde kesişim her zaman aynı konum demektir.",
+      "Grafiği yol haritası gibi okumaktadır; eksenleri silip yeniden çizmesi istenmelidir.",
+      "Yorumu doğrudur ancak yalnız başlangıç konumları eşitse geçerlidir; bu nedenle düzeltme gerekmez.",
+      "Yanılgı eğimi okuyamamasıdır; kesişim noktasında ivmeler eşittir."
+     ],
+     "a": 0,
+     "e": "Hız-zaman grafiğinde kesişim anında yalnız hızlar eşittir; o ana kadar alınan yer değiştirme grafiğin altındaki alanla bulunur. Barış konum-zaman grafiğine özgü yorumu hız-zaman grafiğine taşımaktadır; bu, kinematik grafik testlerinde sık rastlanan bir grafik türü karışıklığıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Selin 'Aynı yükseklikten biri yatay olarak fırlatılan, diğeri serbest bırakılan iki bilyeden, fırlatılan daha uzun yol aldığı için yere daha geç düşer.' diyor. Hava direnci ihmal edildiğinde bu yanılgıyı gidermek için en uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "İki bilyenin aynı anda biri yatay fırlatılıp diğeri bırakılarak yere çarpma seslerinin dinlendiği bir deney yapmak",
+      "Bilyelerin kütlelerini tartmak",
+      "Yalnız fırlatılan bilyenin menzilini ölçmek",
+      "İki bilyeyi farklı yüksekliklerden bırakmak",
+      "Yatay atış formülünü tahtaya yazıp ezberletmek"
+     ],
+     "a": 0,
+     "e": "Düşey hareket yatay hızdan bağımsızdır; aynı yükseklikten aynı anda başlayan iki bilye aynı anda yere düşer. Çarpma seslerinin tek ses gibi duyulması öğrencinin kendi gözlemiyle tahminini sınamasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Emre 'Astronotlar uzay istasyonunda havada süzülüyor, çünkü uzayda yerçekimi yoktur.' diyor. Öğretmenin vurgulaması gereken doğru açıklama hangisidir?",
+     "o": [
+      "İstasyondaki makineler yerçekimini yok eden bir alan oluşturur.",
+      "İstasyon yeterince uzakta olduğundan Dünya'nın çekimi tamamen sıfırdır.",
+      "Astronotların kütlesi uzayda sıfıra iner.",
+      "Uzayda hava olmadığı için yerçekimi de yoktur.",
+      "İstasyon ve astronotlar Dünya'nın çekimiyle birlikte sürekli serbest düşme hâlindedir; süzülme ağırlığın değil destek kuvvetinin olmamasından kaynaklanır."
+     ],
+     "a": 4,
+     "e": "Uzay istasyonunun yüksekliğinde Dünya'nın çekim ivmesi yeryüzündekinin büyük bölümü kadardır; istasyonu yörüngede tutan da bu çekimdir. Astronotlar istasyonla birlikte serbest düştüğü için ağırlıksızlık hisseder. 'Hava yoksa çekim yok' düşüncesi atmosferle yerçekimini karıştırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Sena 'Ay'da atmosfer olmadığı için yerçekimi de yoktur; astronotlar bu yüzden zıplayarak yürür.' diyor. Bu yanılgının kaynağı en çok hangisidir?",
+     "o": [
+      "Işık ile ısının karıştırılması",
+      "Hız ile ivmenin karıştırılması",
+      "Çekim kuvvetinin havanın varlığına bağlı olduğu düşüncesi",
+      "Ses ile ışığın yayılma hızlarının karıştırılması",
+      "Kütle ile hacmin karıştırılması"
+     ],
+     "a": 2,
+     "e": "Öğrenciler çekimin hava aracılığıyla etkidiğini düşünebilir. Ay'da çekim vardır, ancak Ay'ın kütlesi küçük olduğundan yüzeyindeki çekim ivmesi Dünya'dakinin yaklaşık altıda biridir; zıplayarak yürüme bu daha küçük çekimden kaynaklanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Kerem 'Yazın sıcak olmasının nedeni Dünya'nın Güneş'e daha yakın olmasıdır.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için kullanabileceği en güçlü kanıt aşağıdakilerden hangisidir?",
+     "o": [
+      "Güneş ışığının Dünya'ya yaklaşık sekiz dakikada ulaşması",
+      "Güneş'in Dünya'dan çok büyük olması",
+      "Dünya'nın kendi ekseni etrafında günde bir kez dönmesi",
+      "Ay'ın Dünya etrafında dolanması",
+      "Kuzey ve güney yarım kürede aynı tarihlerde zıt mevsimlerin yaşanması"
+     ],
+     "a": 4,
+     "e": "Mevsimler uzaklıktan kaynaklansaydı bütün Dünya'da aynı anda yaz yaşanırdı. Yarım kürelerde mevsimlerin zıt olması, nedenin eksen eğikliği ve buna bağlı olarak ışınların geliş açısı ile gün uzunluğundaki farklılık olduğunu gösterir. Bu yanılgı 'yakın olan daha güçlüdür' sezgisinden beslenir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Melis 'Ay'ın evreleri, Dünya'nın gölgesinin Ay'ın üzerine düşmesiyle oluşur.' diyor. Öğretmen bu yanılgıyı gidermek için hangi etkinliği yapmalıdır?",
+     "o": [
+      "Ay evrelerinin adlarını sırayla ezberletmek",
+      "Dünya'nın Güneş çevresindeki yörüngesini çizdirmek",
+      "Ay'ın yüzeyindeki kraterlerin resmini incelemek",
+      "Ay tutulmasının fotoğrafını gösterip evrelerle aynı olduğunu söylemek",
+      "Karanlık bir odada tek bir lamba ve elde tutulan bir topla, öğrencinin kendi çevresinde dönerken topun aydınlık kısmını gözlemlediği modelleme etkinliği"
+     ],
+     "a": 4,
+     "e": "Ay'ın her zaman yarısı Güneş'ten aydınlanır; evreler, bu aydınlık yarının Dünya'dan görülen kısmının değişmesiyle oluşur. Lamba-top modeli bunu öğrencinin kendi gözüyle görmesini sağlar. Dünya'nın gölgesi yalnız ay tutulmasında Ay'a düşer.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Doğan 'Ay'da ağırlığım azalır, o hâlde kütlem de azalır.' diyor. Öğretmenin düzeltmesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Doğrudur; kütle ve ağırlık aynı niceliktir.",
+      "Ay'da hem kütle hem ağırlık artar.",
+      "Kütle madde miktarının ölçüsüdür ve yerden bağımsızdır; ağırlık ise çekim kuvvetidir ve bulunulan yere göre değişir.",
+      "Kütle yalnız uzay boşluğunda değişir.",
+      "Ay'da kütle değişmez ama ağırlık artar."
+     ],
+     "a": 2,
+     "e": "Kütle ile ağırlığın karıştırılması günlük dilde 'kilom' ifadesinden beslenir. Kütle (kg) her yerde aynıdır; ağırlık (N) kütle ile bulunulan yerdeki çekim ivmesinin çarpımıdır. Eşit kollu terazi Ay'da da aynı kütleyi gösterir, dinamometre ise daha küçük değer okur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Ceyda 'Sürtünme kuvveti her zaman hareketi engeller; sürtünme olmasaydı daha kolay yürürdük.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için sorabileceği en uygun soru hangisidir?",
+     "o": [
+      "Sürtünme kuvveti hangi yasayla hesaplanır?",
+      "Sürtünmeyi azaltmak için hangi yağlar kullanılır?",
+      "Sürtünme katsayısı hangi harfle gösterilir?",
+      "Tamamen buzla kaplı, çok kaygan bir zeminde yürümeye çalıştığında ne olur? Seni ileri iten kuvvet nereden geliyor?",
+      "Sürtünme kuvvetinin birimi nedir?"
+     ],
+     "a": 3,
+     "e": "Yürürken ayak yeri geriye iter; yerin ayağa uyguladığı ileri yönlü statik sürtünme kuvveti kişiyi ileri götürür. Kaygan zeminde yürümenin zorlaşması bu kuvvetin hareketi sağladığını gösterir. Sürtünme hareketi değil, yüzeyler arasındaki kaymayı engellemeye çalışır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Tuna yatay düzlemde düzgün çembersel hareket yapan bir cisim için serbest cisim diyagramına ip gerilmesi, ağırlık ve normal kuvvetin yanına ayrıca 'merkezcil kuvvet' adlı dördüncü bir kuvvet çiziyor. Bu yanılgı için en uygun öğretmen müdahalesi hangisidir?",
+     "o": [
+      "Diyagramın doğru olduğunu, merkezcil kuvvetin her zaman ayrıca çizilmesi gerektiğini söylemek",
+      "Merkezkaç kuvvetini de diyagrama eklemesini istemek",
+      "Serbest cisim diyagramı çizmeden yalnız formülle çözmesini önermek",
+      "Her kuvvetin bir etkileşim olduğunu, bu nedenle her kuvvet için 'Hangi cisim uyguluyor?' sorusunun yanıtlanması gerektiğini vurgulayıp merkezcil kuvvetin ayrı bir kuvvet değil net kuvvetin rolü olduğunu göstermek",
+      "Normal kuvveti diyagramdan çıkarmasını istemek"
+     ],
+     "a": 3,
+     "e": "Merkezcil kuvvet yeni bir etkileşim değildir; mevcut kuvvetlerin merkeze yönelik bileşkesine verilen addır. Burada bu rolü ip gerilmesi üstlenir. 'Bu kuvveti hangi cisim uyguluyor?' sorusu, uygulayıcısı olmayan kuvvetleri ayıklamanın etkili bir yoludur.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Ezgi tabanları aynı, biri geniş ağızlı diğeri dar ve uzun iki kaba aynı yüksekliğe kadar su doldurulduğunda 'Geniş kapta daha çok su olduğu için tabandaki basınç daha büyüktür.' diyor. Öğretmenin bu yanılgıyı gidermek için yapabileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Farklı biçimli ama su yüksekliği eşit kapların tabanlarındaki basıncı basınç sensörü ya da su yüksekliği farkını gösteren bir manometreyle ölçtürmek",
+      "Kapların hacmini hesaplatmak",
+      "Suyun rengini değiştirip gözlemletmek",
+      "Basınç formülünü yazdırıp örnek problem çözdürmek",
+      "İki kaptaki suyun kütlesini tartıp karşılaştırmak"
+     ],
+     "a": 0,
+     "e": "Sıvı basıncı kabın biçimine ya da sıvı miktarına değil, sıvının yoğunluğuna ve derinliğine bağlıdır. Öğrenci tartım yaparsa geniş kaptaki suyun daha ağır olduğunu görür ve yanılgısı güçlenebilir; tabandaki basıncın doğrudan ölçülmesi ise bilişsel çatışma yaratır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Furkan 'Suda yüzen tahta bloğa etki eden kaldırma kuvveti bloğun ağırlığından büyüktür; yoksa batardı.' diyor. Doğru açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "Yüzen cisimlere kaldırma kuvveti etki etmez.",
+      "Durgun olarak yüzen bloğa etki eden kaldırma kuvveti ağırlığına eşittir; net kuvvet sıfırdır.",
+      "Kaldırma kuvveti ağırlığın yarısı kadardır.",
+      "Kaldırma kuvveti cismin hacmiyle değil yalnız kütlesiyle ilgilidir.",
+      "Kaldırma kuvveti her zaman ağırlıktan büyüktür."
+     ],
+     "a": 1,
+     "e": "Su yüzeyinde dengede duran bloğa etki eden kaldırma kuvveti ve ağırlık eşit büyüklükte ve zıt yönlüdür. Kaldırma kuvvetinin ağırlıktan büyük olması ancak cisim tamamen batırılıp bırakıldığında yukarı doğru ivmelenirken söz konusudur. Furkan dengeyi 'kazanan kuvvet' gibi düşünmektedir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Aras 'Ağır cisimler batar, hafif cisimler yüzer.' diyor. Öğretmenin bu genellemeyi çürütmek için gösterebileceği en uygun örnek hangisidir?",
+     "o": [
+      "Hafif bir mantarın yüzmesi",
+      "Bir tüyün suda yüzmesi",
+      "Ağır bir demir bilyenin batması",
+      "Büyük ve ağır bir tahta kütüğün yüzmesi ile küçük ve hafif bir çivinin batması",
+      "Küçük bir taşın batması"
+     ],
+     "a": 3,
+     "e": "Yüzme-batma cismin ağırlığına değil, yoğunluğunun sıvının yoğunluğuyla karşılaştırılmasına bağlıdır. Ağır kütüğün yüzmesi ve hafif çivinin batması öğrencinin kuralıyla doğrudan çelişir; diğer örnekler ise kuralı doğruluyor gibi görünür.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Mine 'Pipetle meyve suyu içerken ağzım meyve suyunu yukarı çeken bir emme kuvveti uygular.' diyor. Öğretmenin yapacağı en uygun açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "Sıvı ısındığı için yükselir.",
+      "Sıvının yüzey gerilimi onu kendiliğinden yukarı taşır.",
+      "Ağız pipetteki havanın basıncını düşürür; bardaktaki sıvı yüzeyine etki eden daha büyük açık hava basıncı sıvıyı pipette yukarı iter.",
+      "Ağız sıvıya doğrudan çekim kuvveti uygular.",
+      "Pipetin içindeki hava sıvıyı yukarı çeker."
+     ],
+     "a": 2,
+     "e": "'Emme' sezgisi, hareketin çeken bir etkenden kaynaklandığı düşüncesine dayanır. Bilimsel açıklamada iten, basınç farkıdır. Ay'da (atmosfer yokken) pipetle içmenin mümkün olmayacağı sorusu bu açıklamayı pekiştiren iyi bir tartışma sorusudur.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Defne 'Yün kazak ısı üretir, bu yüzden bizi sıcak tutar.' diyor. Öğretmenin bu yanılgıyı gidermek için yapabileceği en uygun deney hangisidir?",
+     "o": [
+      "Kazağı suya batırmak",
+      "Aynı oda sıcaklığında biri yün kazağa sarılı, diğeri açıkta iki termometrenin bir süre sonraki değerlerini karşılaştırmak",
+      "Yün kazağı tartmak",
+      "Yün liflerini mikroskopla incelemek",
+      "Kazağın rengini değiştirmek"
+     ],
+     "a": 1,
+     "e": "Kazağa sarılı termometre oda sıcaklığının üzerine çıkmaz; bu, kazağın ısı üretmediğini gösterir. Kazak vücudun ürettiği ısının çevreye aktarımını yavaşlatan bir yalıtkandır. Öğrencinin kendi ölçümü tahminiyle çeliştiğinde kavramsal değişim için zemin oluşur.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Umut 'Su her yerde 100 °C'de kaynar.' diyor. Öğretmenin bu genellemeyi sorgulatmak için en uygun tartışma konusu hangisidir?",
+     "o": [
+      "Suyun renksiz olması",
+      "Suyun öz ısısının büyük olması",
+      "Yüksek dağlarda yemeklerin geç pişmesi ve düdüklü tencerede yemeklerin hızlı pişmesi",
+      "Suyun donma noktasının 0 °C olması",
+      "Suyun yoğunluğunun 4 °C'de en büyük olması"
+     ],
+     "a": 2,
+     "e": "Kaynama sıcaklığı dış basınca bağlıdır: Basınç azaldıkça kaynama sıcaklığı düşer, arttıkça yükselir. Yükseklerde düşük basınç nedeniyle su daha düşük sıcaklıkta kaynar ve yemek geç pişer; düdüklü tencerede yüksek basınç kaynama sıcaklığını artırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Begüm 'Hava boşaltılmış bir fanustaki zil çalarsa sesini duyarız, çünkü ses her ortamda yayılır.' diyor. Öğretmenin bu yanılgıyı gidermek için kullanacağı en uygun yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Sesin frekansını ölçtürmek",
+      "Sesin hızının havadaki değerini ezberletmek",
+      "Işığın boşlukta yayıldığını hatırlatıp sesin de aynı olduğunu söylemek",
+      "Zilin rengini değiştirip yeniden çalıştırmak",
+      "Fanustaki hava vakum pompasıyla boşaltılırken zilin sesinin giderek azaldığını gözletip ses ile ortam arasındaki ilişkiyi tartıştırmak"
+     ],
+     "a": 4,
+     "e": "Ses mekanik bir dalgadır; yayılmak için madde ortama gereksinim duyar. Hava azaldıkça sesin zayıflaması öğrencinin tahminini doğrudan çürütür. Işıkla yapılan benzetme ise yanılgıyı güçlendirir, çünkü ışık boşlukta yayılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Oğuz 'Tiz sesler pes seslerden daha hızlı yayılır; bu yüzden konserde önce kemanın sesini duyarız.' diyor. Öğretmenin bu yanılgıyı ele alırken kullanacağı en uygun kanıt hangisidir?",
+     "o": [
+      "Uzaktan dinlenen bir orkestrada tiz ve pes notaların aynı anda duyulması, yani sesin hızının aynı ortamda frekanstan bağımsız olması",
+      "Sesin hızının yalnızca kaynağın gücüne bağlı olması",
+      "Pes seslerin dalga boyunun daha kısa olması",
+      "Tiz seslerin daha yüksek şiddetli olması",
+      "Tiz seslerin boşlukta da yayılması"
+     ],
+     "a": 0,
+     "e": "Aynı ortamda sesin hızı frekanstan bağımsızdır; değişen dalga boyudur (v = f·λ). Hız frekansa bağlı olsaydı uzaktan dinlenen müzikte tiz ve pes notalar farklı zamanlarda gelir, melodi bozulurdu. Pes seslerin dalga boyu daha uzundur, kısa değil.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Lale 'Sesin yüksekliği ile inceliği aynı şeydir; yüksek ses tiz sestir.' diyor. Bu yanılgının en olası kaynağı ve uygun etkinlik aşağıdakilerden hangisidir?",
+     "o": [
+      "Günlük dildeki 'yüksek ses' kullanımı; aynı frekansta farklı şiddetlerde ve aynı şiddette farklı frekanslarda sesleri osiloskop görüntüsüyle karşılaştırmak",
+      "Matematik bilgisi eksikliği; formül ezberletmek",
+      "Kalıtım; ses kaynağını tartmak",
+      "Kişisel bir dikkat hatası; konuyu tekrar okumak",
+      "Ders kitabındaki çizimler; sesin hızını ölçmek"
+     ],
+     "a": 0,
+     "e": "Günlük dilde 'yüksek ses' çoğu zaman şiddetli ses anlamına gelirken müzikte 'yüksek nota' tiz ses demektir. Osiloskopta genlik şiddeti, dalga sayısı ise frekansı (inceliği) gösterir; iki değişkeni ayrı ayrı değiştirmek kavramları ayırt ettirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci İlker 'Denizde dalgalar kıyıya geldiğine göre su da açıktan kıyıya doğru taşınır.' diyor. Öğretmenin bu yanılgıyı gidermek için en uygun etkinliği hangisidir?",
+     "o": [
+      "Dalga ile ilgili tanımları ezberletmek",
+      "Gelgit tablosunu incelemek",
+      "Bir dalga resmini boyatmak",
+      "Su yüzeyine bırakılan bir mantarın dalga geçerken yerinde aşağı yukarı salındığını gözletmek",
+      "Dalgaların frekansını hesaplatmak"
+     ],
+     "a": 3,
+     "e": "Dalgalar enerjiyi taşır; ortamın tanecikleri ise denge konumları çevresinde salınır. Mantarın dalga geçerken ilerlemeyip yerinde salınması bunu doğrudan gösterir. Yay ya da halat üzerinde işaretli bir noktanın gözlenmesi de aynı amaca hizmet eder.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Nisa 'Kırmızı bir elma, karanlık bir odada mavi ışıkla aydınlatılsa da kırmızı görünür; çünkü renk elmanın kendi özelliğidir.' diyor. Öğretmenin en uygun etkinliği hangisidir?",
+     "o": [
+      "Beyaz ışık altında elmanın fotoğrafını çekmek",
+      "Elmayı karanlık odada farklı renkte ışıklarla aydınlatıp görünen rengi önce tahmin ettirmek, sonra gözletmek",
+      "Elmanın renginin kabuktaki boyalardan kaynaklandığını anlatmak",
+      "Elmayı kesip içinin rengini göstermek",
+      "Renklerin dalga boylarını ezberletmek"
+     ],
+     "a": 1,
+     "e": "Cismin görünen rengi, üzerine düşen ışıktan hangi dalga boylarını yansıttığına bağlıdır. Kırmızı elma mavi ışığın çoğunu soğurur ve koyu, siyaha yakın görünür. Tahmin-gözlem-açıklama sırası öğrencinin 'renk sabittir' düşüncesiyle çelişen deneyimi yaşamasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Tarık 'Sürtünmeyle elektriklenen balon elektrik yükü üretir.' diyor. Öğretmenin bilimsel olarak doğru düzeltmesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Sürtünmede yalnız protonlar aktarılır.",
+      "Doğru; sürtünme kuvveti yeni yükler yaratır.",
+      "Balon sürtünmeyle ısındığı için yüklenir.",
+      "Yükler yalnız metallerde aktarılabilir.",
+      "Sürtünmede yük üretilmez; elektronlar bir cisimden diğerine aktarılır ve toplam yük korunur."
+     ],
+     "a": 4,
+     "e": "Yükün korunumu ilkesine göre yalıtılmış bir sistemin toplam yükü değişmez. Balon ile saç sürtüldüğünde elektronlar birinden diğerine geçer; biri negatif, diğeri eşit miktarda pozitif yüklenir. Proton aktarımı ya da ısınma bu olayı açıklamaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Gamze 'Yüklü bir çubuk yalnız zıt yüklü cisimleri çeker; yüksüz kâğıt parçacıklarını çekmez.' diye tahmin ediyor; deneyde ise yüklü çubuk küçük kâğıt parçalarını çekiyor. Öğretmenin bu gözlemi açıklamak için kullanması gereken kavram hangisidir?",
+     "o": [
+      "Havanın kâğıtları çubuğa doğru itmesi",
+      "Çubuk ile kâğıt arasındaki kütle çekimi",
+      "Kutuplanma: Yüklü çubuk yaklaştırıldığında kâğıttaki yüklerin yeniden düzenlenmesi ve yakın tarafın zıt yüklü hale gelmesi",
+      "Kâğıdın manyetik olması",
+      "Kâğıdın sürtünmeyle kendiliğinden yüklenmesi"
+     ],
+     "a": 2,
+     "e": "Nötr cisimdeki yükler yüklü çubuğun etkisiyle yer değiştirir ya da kutuplanır; çubuğa yakın yüzey zıt yükle, uzak yüzey aynı yükle yüklenir. Çekme etkisi yakın olan zıt yükte daha büyük olduğundan net bir çekme oluşur. Kütle çekimi bu ölçekte ihmal edilebilecek kadar küçüktür.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Batuhan 'Mıknatıs bütün metalleri çeker.' diyor. Öğretmenin bu genellemeyi sınatmak için yapabileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Mıknatısları tartmak",
+      "Mıknatısı demir çivi, alüminyum folyo, bakır tel ve çelik ataş gibi farklı metallere yaklaştırarak sonuçları önce tahmin ettirip sonra sınıflandırtmak",
+      "Mıknatısın kutuplarını boyamak",
+      "Mıknatısın kuzey kutbunu ezberletmek",
+      "Yalnız demir çivilerle deney yapmak"
+     ],
+     "a": 1,
+     "e": "Mıknatıs demir, nikel, kobalt ve bunları içeren bazı alaşımları çeker; alüminyum, bakır gibi metaller belirgin biçimde çekilmez. Öğrencinin kendi tahminini farklı metallerle sınaması aşırı genellemeyi kırar; yalnız demirle çalışmak yanılgıyı güçlendirir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Dilan 'Bir çubuk mıknatısı ortasından kırarsak bir parçada yalnız kuzey, diğerinde yalnız güney kutbu kalır.' diyor. Öğretmenin en uygun yaklaşımı hangisidir?",
+     "o": [
+      "Dilan'ın görüşünün doğru olduğunu söylemek",
+      "Mıknatısın kütlesini ölçtürmek",
+      "Mıknatısın renginin kutbu gösterdiğini söylemek",
+      "Mıknatıslanmış bir ataş telini kesip her parçanın iki kutbu olup olmadığını pusulayla test ettirmek",
+      "Kutupların adlarını ezberletmek"
+     ],
+     "a": 3,
+     "e": "Mıknatıs ne kadar küçük parçalara bölünse de her parçanın kuzey ve güney kutbu olur; yalıtılmış tek kutup gözlenmemiştir. Mıknatıslanmış ataş teli kesilerek kolayca test edilebilir; pusula her parçanın iki ucunda farklı davranış gösterir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Hasan devredeki akımı ölçmek için ampermetreyi bir ampulün uçlarına paralel bağlıyor ve 'Voltmetre gibi bağladım, ölçüm aynı olur.' diyor. Bu durumla ilgili en uygun öğretmen müdahalesi hangisidir?",
+     "o": [
+      "Ampermetre yerine yalnız ampulün parlaklığına bakmasını söylemek",
+      "Ampermetrenin içinden akım geçmesi gerektiği için devreye seri bağlandığını, iç direncinin çok küçük olduğunu ve paralel bağlanmasının kısa devreye yol açabileceğini tartıştırmak",
+      "Voltmetreyi seri bağlamasını önermek",
+      "Ampulü devreden çıkarmasını istemek",
+      "Bağlantının doğru olduğunu söyleyip ölçümü kaydettirmek"
+     ],
+     "a": 1,
+     "e": "Ampermetre bir noktadan geçen akımı ölçtüğü için seri, voltmetre iki nokta arasındaki potansiyel farkı ölçtüğü için paralel bağlanır. Ampermetrenin iç direnci çok küçük olduğundan paralel bağlandığında akımın çoğu üzerinden geçer; ampul söner ve aygıt zarar görebilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Gökay 'Daha büyük gerilimli pil her zaman daha büyük akım verir; devredeki dirençler önemli değildir.' diyor. Bu yanılgıyı sorgulatmak için en uygun durum aşağıdakilerden hangisidir?",
+     "o": [
+      "Pillerin markalarını karşılaştırmak",
+      "İki pilin gerilimlerini voltmetreyle ölçtürmek",
+      "Pillerin boyutlarını ölçtürmek",
+      "Aynı direnci iki pile ayrı ayrı bağlayıp akımları karşılaştırmak",
+      "9 V'luk bir pile çok büyük dirençli bir eleman, 1,5 V'luk bir pile çok küçük dirençli bir eleman bağlanmış iki devrede akımları ölçtürmek"
+     ],
+     "a": 4,
+     "e": "Akım hem gerilime hem devrenin toplam direncine bağlıdır (I = V/R). Aynı direnç kullanılırsa büyük gerilimli pil gerçekten büyük akım verir ve yanılgı güçlenir; direnç farkının belirgin olduğu durum ise düşük gerilimli pilin daha büyük akım verebileceğini göstererek bilişsel çatışma yaratır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Nehir 'Bir arabanın hızı iki katına çıkarsa kinetik enerjisi de iki katına çıkar.' diyor. Öğretmenin bu yanılgıyı gidermek için kullanabileceği en uygun etkinlik hangisidir?",
+     "o": [
+      "Arabaların renklerini karşılaştırmak",
+      "Yalnız aynı hızdaki arabaları karşılaştırmak",
+      "Kinetik enerji formülünü üç kez yazdırmak",
+      "Farklı hızlarla rampadan inen arabaların aynı yumuşak engele çarptıktan sonra ilerleme mesafelerini ölçüp hız ile karşılaştırmak",
+      "Arabanın kütlesini ölçtürmek"
+     ],
+     "a": 3,
+     "e": "Kinetik enerji hızın karesiyle orantılıdır; hız iki katına çıktığında enerji dört katına çıkar. Engelde durana kadar alınan yolun (sabit sürtünme varsayımıyla) yaklaşık dört katına çıkması, doğrusal düşünmeyle çelişen somut bir kanıttır. Bu ilişki fren mesafeleri tartışmasıyla da bağlanabilir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Rüzgar 'Güç ile enerji aynı şeydir; daha güçlü bir ampul daha fazla enerjiye sahiptir.' diyor. Öğretmenin vurgulaması gereken ayrım aşağıdakilerden hangisidir?",
+     "o": [
+      "Enerji zamanla değişmez, güç ise her zaman artar.",
+      "Güç yalnız elektrikte, enerji yalnız mekanikte kullanılır.",
+      "Enerji aktarılan toplam miktardır, güç ise birim zamanda aktarılan enerjidir; düşük güçlü bir aygıt uzun sürede çok enerji harcayabilir.",
+      "Güç ve enerji aynı birimle ölçülür.",
+      "Güç, enerjinin hızla çarpımıdır."
+     ],
+     "a": 2,
+     "e": "Güç = enerji/zaman ilişkisi iki kavramı ayırır. 10 W'lık bir ampul 10 saatte, 100 W'lık bir ampulün 1 saatte aktardığı kadar enerji aktarır. Günlük dilde 'güçlü' sözcüğünün çok farklı anlamlarda kullanılması bu karışıklığı besler.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Sarp 'Momentum ile kinetik enerji aynı şeyin farklı adlarıdır; biri korunuyorsa diğeri de her zaman korunur.' diyor. Öğretmenin bu yanılgıyı sorgulatmak için en uygun durum hangisidir?",
+     "o": [
+      "Hava rayında birbirine çarpıp yapışarak birlikte hareket eden iki arabanın çarpışma öncesi ve sonrası momentum ile kinetik enerjilerini ölçtürmek",
+      "Duran bir arabanın momentumunu hesaplatmak",
+      "Kinetik enerjinin birimini sormak",
+      "Yalnız momentum formülünü yazdırmak",
+      "Tamamen esnek çarpışma örneğini göstermek"
+     ],
+     "a": 0,
+     "e": "Tamamen esnek olmayan çarpışmada momentum korunur, ancak kinetik enerjinin bir kısmı ısı, ses ve şekil değiştirmeye dönüşür. Sarp'ın düşüncesi esnek çarpışmada doğrulanmış gibi görünür; yapışan arabalar ise iki niceliğin farklı davrandığını ölçümle gösterir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Aylin 'Işık yalnızca kaynağın çevresinde bulunur; lambadan uzaklaştıkça ışık bir yerde durur.' diyor. Bu yanılgıyı gidermeye yönelik en uygun etkinlik hangisidir?",
+     "o": [
+      "Işığın tanımını defterlere yazdırmak",
+      "Lambanın watt değerini ezberletmek",
+      "Lambanın rengini değiştirmek",
+      "Lambadan farklı uzaklıklara yerleştirilen kâğıtların aydınlandığını gözletip ışığın yayılırken azalan yoğunlukla yol aldığını tartıştırmak",
+      "Lambayı söndürüp yakmak"
+     ],
+     "a": 3,
+     "e": "Öğrenciler ışığı kaynağın etrafında bir 'hale' gibi düşünebilir. Işık bir engelle karşılaşana kadar yayılmayı sürdürür; uzaklaştıkça birim alana düşen ışık azalır ama 'durmaz'. Farklı uzaklıktaki yüzeylerin aydınlanması bunu görünür kılar.",
+     "l": 1
+    },
+    {
+     "q": "Kuvvet ve hareket konusunda yanılgıları ölçmek için geliştirilmiş, durumları çoğunlukla kızak ve araba gibi bağlamlarda sunup öğrencinin tutarlılığını grup maddelerle inceleyen tanı testi aşağıdakilerden hangisidir?",
+     "o": [
+      "Doğru Akım Devreleri Testi (DIRECT)",
+      "Elektrik ve Manyetizma Kavram Testi (CSEM)",
+      "Kuvvet ve Hareket Kavramsal Değerlendirmesi (FMCE)",
+      "Isıl Kavram Değerlendirmesi",
+      "Kinematik Grafikleri Anlama Testi (TUG-K)"
+     ],
+     "a": 2,
+     "e": "FMCE (Thornton ve Sokoloff) kuvvet ve hareket kavramlarını ölçer ve maddeleri birbiriyle ilişkili gruplar halinde sunar. TUG-K kinematik grafiklerini, DIRECT doğru akım devrelerini, CSEM elektrik ve manyetizmayı hedefler.",
+     "l": 1
+    },
+    {
+     "q": "Üç aşamalı bir fizik tanı testinde bir öğrenci birinci aşamada yanlış cevabı, ikinci aşamada bu cevapla uyumlu yanlış gerekçeyi seçmiş, üçüncü aşamada ise 'Emin değilim.' yanıtını vermiştir. Bu öğrencinin durumu en doğru biçimde nasıl yorumlanır?",
+     "o": [
+      "Yanlış pozitif yanıttır.",
+      "Bilgi eksikliği olarak yorumlanır; yanılgı olarak sınıflanmaz.",
+      "Bilimsel anlayışa sahiptir.",
+      "Kesin bir kavram yanılgısıdır.",
+      "Yanlış negatif yanıttır."
+     ],
+     "a": 1,
+     "e": "Üç aşamalı testlerde eminlik aşaması, yanılgıyı bilgi eksikliğinden ayırmak için eklenmiştir. Yanlış cevap ve yanlış gerekçeye 'eminim' eşlik ederse yanılgı, 'emin değilim' eşlik ederse bilgi eksikliği söz konusudur. Yanlış pozitif ve negatif, cevap-gerekçe uyumsuzluğunu anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Dört aşamalı tanı testlerini üç aşamalı testlerden ayıran temel özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Testin görüşmeyle birlikte uygulanmasının zorunlu olması",
+      "Cevap aşamasında yalnız iki seçenek bulunması",
+      "Yalnız açık uçlu soruların kullanılması",
+      "Gerekçe aşamasının kaldırılması",
+      "Eminliğin cevap ve gerekçe için ayrı ayrı sorulması"
+     ],
+     "a": 4,
+     "e": "Dört aşamalı testlerde öğrenciye önce cevap, sonra cevaptan eminlik, ardından gerekçe ve gerekçeden eminlik sorulur. Böylece öğrencinin cevabından emin olup gerekçesinden emin olmadığı durumlar ayrıştırılabilir ve yanılgı daha ince biçimde tanılanır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ahmet Bey çarpışma arabalarıyla yaptığı gösteride öğrencilerinin beklentisinin aksine hafif ve ağır arabaya etki eden kuvvetlerin eşit ölçüldüğünü gösteriyor. Öğrenci Ece 'Sensörler bu tür durumlarda zaten yanlış ölçer.' diyor. Chinn ve Brewer'ın sınıflamasına göre Ece'nin tepkisi hangisidir ve öğretmenin uygun adımı ne olmalıdır?",
+     "o": [
+      "Veriyi reddetme; öğrencilerin sensörü kendilerinin bilinen durumlarla sınayıp güvenilirliğine ikna olmalarını sağlamak",
+      "Kuram değişimi; konuyu kapatmak",
+      "Veriyi askıya alma; sensörlerin kullanımını tamamen bırakmak",
+      "Veriyi görmezden gelme; deneyi tekrarlamadan bir sonraki konuya geçmek",
+      "Çevresel değişim; Ece'yi başka bir gruba vermek"
+     ],
+     "a": 0,
+     "e": "Chinn ve Brewer aykırı veriye görmezden gelme, reddetme, kapsam dışı sayma, askıya alma, yeniden yorumlama, çevresel değişim ve kuram değişimi tepkilerini tanımlar. Ece veriyi ölçüm hatası sayarak reddetmektedir. Öğrencinin aracın güvenilirliğine kendi denemeleriyle ikna olması, verinin dikkate alınmasının ön koşuludur.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Nur Hanım masa üzerindeki kitaba masanın kuvvet uyguladığını kabul etmeyen öğrencilerine önce elleriyle bir yayı bastırmalarını, sonra kitabı esnek bir köpük üzerine, ardından ince bir tahta levha üzerine koymalarını ve en son masayı tartışmalarını istiyor. Bu yaklaşımda 'eli bastıran yay' durumu neye karşılık gelir?",
+     "o": [
+      "Öğrencinin zaten doğru sezgiye sahip olduğu çapa durumuna",
+      "Değerlendirme maddesine",
+      "Hedef duruma",
+      "Köprüleme durumuna",
+      "Bilişsel çatışmanın sonucuna"
+     ],
+     "a": 0,
+     "e": "Clement'in köprüleme stratejisinde çapa durum, öğrencinin bilimsel olarak doğru sezgiye sahip olduğu örnektir (yayın ele geri ittiğini herkes hisseder). Köpük ve ince tahta ara (köprü) durumlar, masa ise hedef durumdur. Ara örnekler sezgiyi adım adım hedefe taşır.",
+     "l": 3
+    },
+    {
+     "q": "Posner ve arkadaşlarının kavramsal değişim modeline göre öğrencinin yeni bir kavramı benimsemesi için sağlanması gereken koşullardan biri olan 'verimlilik' aşağıdakilerden hangisini ifade eder?",
+     "o": [
+      "Yeni kavramın anlaşılır olması",
+      "Yeni kavramın yeni durumları açıklamaya ve yeni sorulara yol açmaya elverişli olması",
+      "Yeni kavramın ilk bakışta akla yatkın görünmesi",
+      "Öğrencinin mevcut kavramdan hoşnutsuz olması",
+      "Öğrencinin yeni kavramı ezberleyebilmesi"
+     ],
+     "a": 1,
+     "e": "Posner modelinin dört koşulu: mevcut kavramdan hoşnutsuzluk, yeni kavramın anlaşılır, akla yatkın ve verimli olmasıdır. Verimlilik, kavramın yeni alanlarda işe yaraması ve öğrenciye yeni olanaklar açmasıdır. Ezber bu koşullardan biri değildir.",
+     "l": 2
+    },
+    {
+     "q": "Fizikte kavram yanılgılarını gidermek için hazırlanan çürütücü (kavramsal değişim) metinlerin yapısıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Metin yalnız bilimsel bilgiyi verir, yanılgıdan hiç söz etmez.",
+      "Metin yaygın yanılgıyı açıkça belirtir, neden yanlış olduğunu kanıtla gösterir ve bilimsel açıklamayı örneklerle sunar.",
+      "Metin yanılgıyı tekrar ederek pekiştirir.",
+      "Metin öğrencinin yanılgısını doğru kabul edip ona göre açıklama yapar.",
+      "Metin yalnız formüllerden oluşur."
+     ],
+     "a": 1,
+     "e": "Çürütücü metinler, öğrencinin olası düşüncesini açıkça dile getirip ('Birçok kişi ... olduğunu düşünür.') bunun kanıtla neden yetersiz olduğunu gösterir ve yerine anlaşılır, akla yatkın bilimsel açıklamayı koyar. Yanılgıdan hiç söz etmeyen metin öğrencinin hoşnutsuzluk duymasını sağlayamaz.",
+     "l": 2
+    },
+    {
+     "q": "diSessa'nın 'fenomenolojik temel öğeler' yaklaşımına göre fizikte öğrenci sezgileriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Öğrencinin sezgileri tutarlı bir kuram yerine bağlama göre etkinleşen küçük, parçalı bilgi öğelerinden oluşur; öğretim bu öğeleri yeniden düzenleyerek kullanabilir.",
+      "Öğrencilerin sezgileri her zaman tam ve tutarlı bir kuramdır; bütünüyle değiştirilmelidir.",
+      "Sezgiler yalnız bilim tarihinde görülür, öğrencilerde bulunmaz.",
+      "Sezgiler öğretime hiçbir katkı sağlamaz ve yok sayılmalıdır.",
+      "Öğrencilerin her bağlamda aynı sezgiyi kullandığı kanıtlanmıştır."
+     ],
+     "a": 0,
+     "e": "diSessa'ya göre 'daha fazla çaba daha fazla sonuç' ya da 'yakın olan daha güçlüdür' gibi temel öğeler bağlama göre devreye giren parçalı sezgilerdir. Bu 'bilgi parçaları' görüşü, yanılgıları tutarlı kuramlar olarak gören görüşten farklıdır ve sezgilerin yok edilmesi yerine doğru bağlamlara yönlendirilmesini savunur.",
+     "l": 3
+    },
+    {
+     "q": "Fizik derslerinde kavram karikatürlerinin kullanımıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Karakterler bir olay hakkında farklı görüşleri dile getirir.",
+      "Ders başında ön bilgileri ortaya çıkarmak için kullanılabilir.",
+      "Öğrencinin hangi görüşe katıldığını gerekçelendirmesi istenir.",
+      "Karikatürde yalnız tek ve bilimsel olarak doğru görüşe yer verilmelidir.",
+      "Görüşlerden biri bilimsel, diğerleri yaygın yanılgılara dayanır."
+     ],
+     "a": 3,
+     "e": "Kavram karikatürlerinin işlevi, farklı görüşleri karşı karşıya getirerek tartışma başlatmaktır. Tek ve doğru görüşe yer verilirse öğrencinin kendi düşüncesini karşılaştıracağı alternatif kalmaz; karikatür tanı ve tartışma işlevini yitirir.",
+     "l": 2
+    },
+    {
+     "q": "Fizik kavram yanılgılarının kaynakları ile örnekleri eşleştirilirse aşağıdakilerden hangisi yanlış olur?",
+     "o": [
+      "Günlük deneyim — Teptiğimiz topun bir süre sonra durması",
+      "Sezgisel akıl yürütme — Yakın olan kaynağın daha güçlü etkisinin her duruma genellenmesi",
+      "Sınırlı örnek — Yalnız demir cisimlerle çalışılarak mıknatısın tüm metalleri çektiğinin düşünülmesi",
+      "Günlük dil — 'Soğuk içeri girmesin, kapıyı kapat.' ifadesi",
+      "Ders kitabı çizimi — Ağır cisimlerin hafiflerden daha hızlı düştüğünün gözlenmesi"
+     ],
+     "a": 4,
+     "e": "Ağır cisimlerin daha hızlı düştüğü düşüncesi, havada yaprak ve taş gibi cisimlerin gözlenmesinden, yani günlük deneyimden kaynaklanır; ders kitabı çizimiyle ilgili değildir. Diğer eşleştirmeler doğrudur: 'Soğuk girer' ifadesi günlük dilden, topun durması günlük deneyimden doğar.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Ozan 'Termometre sıfırın altını gösteriyorsa ortamda hiç ısı yoktur; buz ısı içermez.' diyor. Bu yanılgının dayandığı karışıklık hangisidir?",
+     "o": [
+      "Ses ile ışığın karıştırılması",
+      "Hız ile ivmenin karıştırılması",
+      "Kütle ile ağırlığın karıştırılması",
+      "Isı ile sıcaklığın ve sıcaklık ölçeğindeki sıfır noktasının mutlak yokluk sanılması",
+      "Akım ile gerilimin karıştırılması"
+     ],
+     "a": 3,
+     "e": "Celsius ölçeğindeki 0 °C suyun donma noktasına göre seçilmiş bir başvuru noktasıdır, enerjinin yokluğu değildir. Buz da tanecik hareketine bağlı iç enerjiye sahiptir ve daha soğuk bir cisme ısı verebilir. Ayrıca ısı cisimde bulunan değil, aktarılan enerjidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Sibel Hanım, devre yanılgılarını belirlemek için 30 öğrenciye çoktan seçmeli bir tanı testi uyguladıktan sonra, aynı çeldiriciyi seçen üç öğrenciyle ayrı ayrı görüşüyor; onlara devre düzeneği verip 'Şu anahtarı açarsak ne olur, neden?' gibi sorular soruyor. Bu ikinci aşamanın temel gerekçesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Testin puanlamasını kolaylaştırmak",
+      "Öğrencileri test sonuçlarına göre cezalandırmak",
+      "Görüşmeyi testin yerine koyarak testi gereksiz kılmak",
+      "Tanı testinin geçerliğinin hiçbir şekilde sorgulanamayacağını göstermek",
+      "Aynı çeldiricinin farklı düşünme yollarından seçilmiş olabileceğini görmek ve öğrencinin akıl yürütmesini derinlemesine incelemek"
+     ],
+     "a": 4,
+     "e": "Çoktan seçmeli testler geniş grupları hızla tarar ama aynı seçeneğin arkasında farklı düşünceler olabilir. Klinik görüşme, öğrencinin düşünme sürecini somut düzenek üzerinde açığa çıkarır. İkisinin birlikte kullanılması hem genişlik hem derinlik sağlar.",
+     "l": 3
     }
    ]
   }

@@ -501,6 +501,526 @@
      "a": 4,
      "e": "1996 yazım reformuyla, kısa ünlüden sonra ß yerine ss yazılması (daß → dass, muß → muss) gibi kurallar getirildi; uzun ünlü ve ikizünlüden sonra ß korunur (Straße, heißen). Reform tartışmalara yol açtı ve 2006'da Alman Yazım Konseyi'nin (Rat für deutsche Rechtschreibung) önerileriyle yeniden düzenlendi.",
      "l": 3
+    },
+    {
+     "q": "Almanca öğretmeni Derya Hanım, bir öğrencinin *Ich verspreche dir, das Buch morgen mitzubringen.* dediğini duyuyor. Searle'ün söz edimi sınıflandırmasına göre bu söz hangi sınıfa girer?",
+     "o": [
+      "Kommissiva (yükümlülük bildiren edimler)",
+      "Direktiva (yönlendirici edimler)",
+      "Deklarativa (bildirimsel/kurumsal edimler)",
+      "Repräsentativa (betimleyici edimler)",
+      "Expressiva (duygu bildiren edimler)"
+     ],
+     "a": 0,
+     "e": "Konuşur *versprechen* (söz vermek) ile gelecekteki bir eylemi yapmayı kendi üzerine alır; Searle'de konuşuru bir eyleme bağlayan edimler Kommissiva'dır. Direktiva dinleyiciyi bir şey yapmaya yönlendirir (ricada, emirde), burada ise yükümlülük konuşurdadır.",
+     "l": 1
+    },
+    {
+     "q": "*Peter hat aufgehört zu rauchen.* cümlesinin doğru olsa da yanlış olsa da korunan ön kabulü (Präsupposition) aşağıdakilerden hangisidir?",
+     "o": [
+      "Peter'in çevresindekiler sigara içmiyor.",
+      "Peter sigaranın zararlı olduğunu biliyor.",
+      "Peter daha önce sigara içiyordu.",
+      "Peter bir daha sigara içmeyecek.",
+      "Peter bugün sigara içmedi."
+     ],
+     "a": 2,
+     "e": "Ön kabul, cümle olumsuzlandığında da (*Peter hat nicht aufgehört zu rauchen.*) geçerliliğini koruyan arka plan bilgisidir. *aufhören* fiili eylemin önceden var olduğunu ön kabul eder. 'Bir daha içmeyecek' ise cümleden çıkarılabilecek ama olumsuzlamada korunmayan bir anlamdır.",
+     "l": 2
+    },
+    {
+     "q": "Ders sırasında öğretmen pencere yanındaki Mert'e *Kannst du das Fenster aufmachen?* diye soruyor. Mert *Ja.* deyip yerinden kalkmıyor. Bu iletişim aksaklığının en doğru açıklaması aşağıdakilerden hangisidir?",
+     "o": [
+      "Mert, Almancada soru cümlesinin V1 yapısını bilmemektedir.",
+      "Öğretmen Searle'e göre bir Expressiva kullanmıştır.",
+      "Mert sözü yalnız düz anlamıyla (yeteneğe ilişkin soru) algılamış, dolaylı söz edimi olan ricayı anlamamıştır.",
+      "Mert'in yanıtı Grice'ın nitelik ilkesini ihlal etmiştir.",
+      "Öğretmenin sözü bir Deklarativa olduğu için yanıt gerektirmez."
+     ],
+     "a": 2,
+     "e": "Biçimce yetenek sorusu olan *Kannst du ...?* kalıbı kullanımda dolaylı bir ricadır (Direktiva). Mert edimsöz (illokutionär) gücü değil yalnız önerme içeriğini yanıtlamıştır. Yanıtı doğru olduğundan nitelik ilkesi ihlali söz konusu değildir.",
+     "l": 2
+    },
+    {
+     "q": "Sınıfta canlandırılan bir diyalogda Anna *Wie war der Vortrag gestern?* diye soruyor, Ben ise *Die Stühle waren sehr bequem.* diye yanıtlıyor. Ben'in yanıtından çıkarılan 'Konuşma kötüydü.' anlamı aşağıdakilerden hangisiyle açıklanır?",
+     "o": [
+      "Gösterim (Deixis)",
+      "Eş seslilik (Homonymie)",
+      "Önvarsayım (Präsupposition)",
+      "Cümlenin sözlüksel anlamı (Denotation)",
+      "İlişki (Relevanz) ilkesinin bilerek çiğnenmesiyle doğan konuşma sezdirisi (konversationelle Implikatur)"
+     ],
+     "a": 4,
+     "e": "Ben soruyla ilgisiz görünen bir yanıt veriyor; dinleyici iş birliği ilkesinin yine de geçerli olduğunu varsayarak 'söyleyecek iyi bir şey yok' sonucuna ulaşır. Grice bu tür çıkarımlara konuşma sezdirisi (Implikatur) der; bu anlam cümlenin sözlüksel anlamında yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Beaugrande ve Dressler'in metinsellik ölçütleri (Textualitätskriterien) arasında aşağıdakilerden hangisi YER ALMAZ?",
+     "o": [
+      "Bağlaşıklık (Kohäsion)",
+      "Dil bilgisel kusursuzluk (Grammatikalität)",
+      "Durumsallık (Situationalität)",
+      "Tutarlılık (Kohärenz)",
+      "Metinlerarasılık (Intertextualität)"
+     ],
+     "a": 1,
+     "e": "Yedi ölçüt Kohäsion, Kohärenz, Intentionalität, Akzeptabilität, Informativität, Situationalität ve Intertextualität'tir. Dil bilgisel kusursuzluk bir metinsellik ölçütü sayılmaz; yazım hatası içeren bir metin de metin olabilir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen Kaan Bey, öğrencisinin şu metnini inceliyor: *Mein Vater heißt Ali. Mein Vater ist Arzt. Mein Vater arbeitet in Bursa. Mein Vater spielt gern Tennis.* Öğretmenin bu metni geliştirmek için öncelikle üzerinde durması gereken konu aşağıdakilerden hangisidir?",
+     "o": [
+      "Son ses sertleşmesi",
+      "Ad çekimindeki Umlaut",
+      "Ünlü uzunluğu ve vurgu",
+      "Adıl kullanımı ve bağlaçlar gibi bağlaşıklık (Kohäsion) araçları",
+      "Ayrılabilen öneklerin vurgusu"
+     ],
+     "a": 3,
+     "e": "Cümleler dil bilgisi bakımından doğrudur ancak aynı ad öbeği sürekli yinelenmekte, cümleler birbirine bağlanmamaktadır. *Er*, *und*, *außerdem* gibi gönderim ve bağlama araçları metnin bağlaşıklığını artırır. Ses bilgisine ilişkin seçenekler yazılı metindeki bu sorunla ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Bir öğrenci *Zahn* sözcüğünü [za:n] biçiminde söylüyor. Öğretmenin, sözcük başındaki sesin doğru söylenişi için öğrenciye anlatması gereken ses türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Ötümsüz [s] sürtünücüsü",
+      "Patlayıcı ile sürtünücünün birleşiminden oluşan [ts] yarı patlayıcısı (Affrikate)",
+      "Gırtlak patlayıcısı [ʔ]",
+      "Akıcı bir ünsüz (Liquid)",
+      "Ötümlü [z] sürtünücüsü"
+     ],
+     "a": 1,
+     "e": "Almancada *z* harfi [ts] olarak okunur; [t] patlayıcısıyla [s] sürtünücüsünün aynı yerde birleştiği bu ses Affrikate'dir (*Zahn* [tsa:n]). Öğrenci harfi Türkçedeki gibi [z] okuyarak ana dil aktarımı yapmıştır.",
+     "l": 1
+    },
+    {
+     "q": "*Tür* sözcüğündeki [y:] ünlüsü, ünlü dörtgenine (Vokalviereck) göre aşağıdakilerden hangisiyle doğru tanımlanır?",
+     "o": [
+      "Ön, dar (yüksek), yuvarlak, uzun ünlü",
+      "Ön, geniş, düz, kısa ünlü",
+      "Ön, dar, düz, uzun ünlü",
+      "Art, dar, yuvarlak, uzun ünlü",
+      "Merkezî, vurgusuz ünlü"
+     ],
+     "a": 0,
+     "e": "[y:] dilin önde ve yüksekte olduğu, dudakların yuvarlandığı uzun ünlüdür; düz karşılığı [i:], art karşılığı [u:]'dur. Merkezî vurgusuz ünlü schwa [ə]'dır.",
+     "l": 2
+    },
+    {
+     "q": "Okuma çalışmasında öğretmen, öğrencilerden ikiz ünlü (Diphthong) içermeyen sözcüğü bulmalarını istiyor. Doğru yanıt aşağıdakilerden hangisidir?",
+     "o": [
+      "*Haus*",
+      "*Mai*",
+      "*Bier*",
+      "*Häuser*",
+      "*Leute*"
+     ],
+     "a": 2,
+     "e": "Almancanın ikiz ünlüleri [aɪ] (*ei/ai*), [aʊ] (*au*) ve [ɔʏ] (*eu/äu*) sesleridir. *Bier* sözcüğündeki *ie* yazımı ikiz ünlü değil, uzun [i:] ünlüsünü gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Seda Hanım, öğrencisinin *Lehrer* sözcüğünü son hecede dil ucu r'siyle [ˈle:rer] biçiminde söylediğini fark ediyor. Standart söyleyişe göre sözcüğün sonu nasıl seslendirilmelidir?",
+     "o": [
+      "Sondaki r gırtlak patlayıcısına dönüşür.",
+      "Sondaki r ötümsüzleşerek [x] olur.",
+      "Son hece vurgulanarak [leˈre:r] söylenir.",
+      "Sondaki r tamamen düşer ve [ˈle:rə] söylenir.",
+      "Vurgusuz *-er* hecesi ünlüleşmiş r ile [ɐ] olarak söylenir: [ˈle:ʁɐ]."
+     ],
+     "a": 4,
+     "e": "Standart Almancada vurgusuz *-er* hecesi [ɐ] olarak ünlüleşir (r-Vokalisierung): *Lehrer* [ˈle:ʁɐ], *besser* [ˈbɛsɐ]. Öğrenci Türkçedeki gibi dil ucu r'si kullanmıştır. Vurgu Almanca yerli sözcüklerde ilk kök hecesindedir, son heceye kaymaz.",
+     "l": 2
+    },
+    {
+     "q": "Hızlı konuşmada *haben* sözcüğünün [ˈha:bm̩] biçiminde söylenmesinde gözlenen ses olayı aşağıdakilerden hangisidir?",
+     "o": [
+      "İkinci ses kayması",
+      "Ünlü türemesi",
+      "Son ses sertleşmesi",
+      "[n] sesinin önündeki dudak ünsüzü [b]'ye benzeyerek [m] olması (ilerleyici benzeşme)",
+      "Ünlü uyumu"
+     ],
+     "a": 3,
+     "e": "Schwa düştükten sonra hece oluşturan [n], kendinden önceki dudak ünsüzü [b]'nin çıkış yerine uyarak dudak ünsüzü [m̩] olur. Etkileyen ses öndedir; bu nedenle ilerleyici (progressive) benzeşmedir. Son ses sertleşmesi ötümlü ünsüzün hece sonunda ötümsüzleşmesidir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrencinin yazılı ödevinde *Ich habe das Essen gemachen.* cümlesini gören öğretmen, ortaç biçimini açıklamak için hangi biçim bilgisi kavramına başvurmalıdır?",
+     "o": [
+      "Ünlü değişimiyle (Ablaut) yapılan güçlü fiil ortacı",
+      "Birleşik sözcükte bağlantı ögesi (Fugenelement)",
+      "Ek almadan tür değiştirme (Konversion)",
+      "Zayıf fiillerde ortacın *ge-...-t* çevre ekiyle (Zirkumfix) yapılması",
+      "Kök ünlüsünün Umlaut alması"
+     ],
+     "a": 3,
+     "e": "*machen* zayıf fiildir; ortacı *ge-mach-t* biçiminde, kökü iki yandan saran *ge-...-t* çevre ekiyle yapılır. Öğrenci güçlü fiillerin *ge-...-en* kalıbını (*gesungen*) aşırı genellemiştir. Ablaut güçlü fiillere özgüdür.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci *die Lehrer* biçimini görünce 'Bu sözcük çoğul olamaz, çünkü hiç ek almamış.' diyor. Öğretmen *der Lehrer – die Lehrer* ve *das Zimmer – die Zimmer* çiftlerini gösteriyor. Bu çiftlerde çoğulun ek almadan gösterilmesi biçim bilgisinde nasıl açıklanır?",
+     "o": [
+      "Çoğulun yalnız Umlaut ile yapılması",
+      "Sözcüğün tür değiştirmesi (Konversion)",
+      "Kısaltma sözcük (Kurzwort) oluşumu",
+      "Bu adların çoğulunun bulunmaması",
+      "Çoğul biçimbiriminin sıfır biçimbirimcikle (Nullmorphem) gerçekleşmesi"
+     ],
+     "a": 4,
+     "e": "Biçimce görünmeyen ama dil bilgisel bir değer (çoğul) taşıyan birim sıfır biçimbirimcik (Ø) olarak çözümlenir: *Lehrer-Ø*. Çoğulluk artikel (*die*) ve uyumla anlaşılır. *Mutter – Mütter* gibi örneklerde ise Umlaut vardır, burada yoktur.",
+     "l": 2
+    },
+    {
+     "q": "*Kind-er, Tag-e, Auto-s, Frau-en* sözcüklerindeki çoğul ekleri arasındaki ilişki aşağıdaki kavramlardan hangisiyle adlandırılır?",
+     "o": [
+      "Bağlantı ögeleri (Fugenelemente)",
+      "Eş sesli biçimbirimler",
+      "Aynı biçimbirimin değişkeleri (Allomorphe)",
+      "Serbest biçimbirimler",
+      "Türetme ekleri (Derivationssuffixe)"
+     ],
+     "a": 2,
+     "e": "Hepsi 'çoğul' anlamını taşıyan tek bir dil bilgisel biçimbirimin farklı ses biçimleridir; bu yüzden biçimbirim değişkeni (Allomorph) sayılır. Bunlar çekim ekidir, yeni sözcük türetmez; bağlantı ögeleri ise birleşik sözcükte iki kökü bağlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Zeynep, *gut* sıfatının üstünlük derecesini *guter* olarak yazıyor. Öğretmen *gut – besser – am besten* ve *sein – bin – war* örnekleriyle aynı sözcüğün biçimlerinin farklı köklerden gelebileceğini gösteriyor. Öğretmenin açıkladığı olgu aşağıdakilerden hangisidir?",
+     "o": [
+      "Ünlü incelmesi (Umlaut)",
+      "Kök değişimi (Suppletion)",
+      "Ses düşmesi (Synkope)",
+      "Ünlü değişimi (Ablaut)",
+      "Birleştirme (Komposition)"
+     ],
+     "a": 1,
+     "e": "Bir sözcüğün çekim biçimlerinin tarihsel olarak farklı köklerden gelmesi Suppletion'dır (*gut/besser*, *sein/bin/war*). Ablaut aynı kök içinde düzenli ünlü değişimidir (*singen – sang*); burada kökün kendisi değişmektedir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen tahtaya *zum Bahnhof, im Garten, ans Meer* öbeklerini yazarak öğrencilerden *zum, im, ans* biçimlerini çözümlemelerini istiyor. Doğru çözümleme aşağıdakilerden hangisidir?",
+     "o": [
+      "Edat ile belirli artikelin kaynaşmasıdır (zu dem, in dem, an das).",
+      "Ayrılabilen fiil önekleridir.",
+      "Edatın Genitiv biçimleridir.",
+      "Edat ile belirsiz artikelin birleşmesidir (zu einem, in einem, an ein).",
+      "Bağlantı ögesi almış edatlardır."
+     ],
+     "a": 0,
+     "e": "*zum = zu dem*, *im = in dem*, *ans = an das* biçiminde edatla belirli artikelin kaynaşmış biçimleridir (Verschmelzung). Belirsiz artikel kaynaşmaz: *zu einem* ayrı yazılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen *Mein Bruder schreibt heute den Brief.* cümlesini *Den Brief schreibt mein Bruder heute.* ve *Heute schreibt mein Bruder den Brief.* biçimlerine dönüştürüyor. Öğretmenin kullandığı yöntem ve amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Değiştirme sınaması (Ersatzprobe) ile sözcük türünü belirlemek",
+      "Eksiltme sınaması (Weglassprobe) ile zorunlu ögeleri bulmak",
+      "Konumsal alan modeliyle yan cümleyi bulmak",
+      "Yer değiştirme sınaması (Verschiebeprobe) ile cümle ögelerini (Satzglieder) belirlemek",
+      "Değerlik kuramıyla fiilin anlamını çözümlemek"
+     ],
+     "a": 3,
+     "e": "Birlikte yer değiştirebilen ve tek başına Vorfeld'e geçebilen sözcük grupları bir cümle ögesidir; bu sınama Verschiebeprobe (Umstellprobe) adını taşır. Eksiltme sınaması ise ögelerin atılıp atılamayacağını, yani zorunluluğunu sınar.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen *Er wohnt in Ankara.* cümlesinden *in Ankara* ögesini atınca *Er wohnt.* biçiminin kabul edilemez olduğunu gösteriyor. Bu gözlemden çıkarılacak en doğru sonuç aşağıdakilerden hangisidir?",
+     "o": [
+      "*in Ankara* bir eklentidir; çünkü yer bildiren her öge eklentidir.",
+      "*in Ankara* Nachfeld'de bulunduğu için atılamaz.",
+      "*wohnen* sıfır değerli bir fiildir.",
+      "Cümle yan cümle olduğu için öge atılamaz.",
+      "*in Ankara*, *wohnen* fiilinin değerliğinden gelen zorunlu bir tümleçtir (Ergänzung); serbest bir eklenti (Angabe) değildir."
+     ],
+     "a": 4,
+     "e": "Eksiltme sınamasında atıldığında cümleyi dil bilgisi dışı bırakan öge, fiilin değerliğince istenen zorunlu tümleçtir. *wohnen* bir yer tümleci ister (Adverbialergänzung). Yer bildirmek tek başına eklenti olmayı göstermez: *Er schläft in Ankara.* cümlesinde öge atılabilir, orada eklentidir.",
+     "l": 3
+    },
+    {
+     "q": "Değerlik kuramına göre *Es regnet.* cümlesindeki *regnen* fiili ve *es* adılı için aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "*regnen* tek değerlidir; *es* anlamlı bir eyleyendir.",
+      "*es* bir önceki cümledeki adı karşılayan gönderimsel bir adıldır.",
+      "*regnen* iki değerlidir; *es* nesnedir.",
+      "*regnen* sıfır değerlidir; *es* anlamca boş, biçimsel bir öznedir.",
+      "*es* atılabilir; çünkü Almancada özne zorunlu değildir."
+     ],
+     "a": 3,
+     "e": "Hava olaylarını bildiren fiiller hiçbir anlamsal eyleyen gerektirmez; bu yüzden sıfır değerli (avalent) sayılır. *es* yalnızca Almancada özne yerinin doldurulması zorunluluğundan gelir, bir şeye gönderme yapmaz ve atılamaz (*Heute regnet es.*).",
+     "l": 3
+    },
+    {
+     "q": "Bir öğrenci kompozisyonunda *Doch komme ich morgen.* cümlesini kuruyor; öğretmen bunun *Ich komme doch morgen.* olması gerektiğini söylüyor. Öğretmenin açıklamasına en uygun gerekçe aşağıdakilerden hangisidir?",
+     "o": [
+      "*doch* yalnız soru cümlesinde kullanılabilir.",
+      "*doch* ayrılabilen bir fiil önekidir.",
+      "Kip ilgeci (Modalpartikel) olarak *doch* bir cümle ögesi değildir, tek başına Vorfeld'e geçemez ve Mittelfeld'de bulunur.",
+      "*doch* her zaman Nachfeld'de kullanılır.",
+      "*doch* yan cümle bağlacıdır ve fiili sona gönderir."
+     ],
+     "a": 2,
+     "e": "*doch, ja, mal, halt* gibi kip ilgeçleri konuşurun tutumunu bildirir, vurgusuzdur ve cümle ögesi sayılmaz; bu yüzden yer değiştirme sınamasıyla Vorfeld'e taşınamaz. (Vurgulu ve karşı çıkma bildiren *doch* yanıt sözcüğü ya da bağlaç işlevli *doch* farklı kullanımlardır.)",
+     "l": 3
+    },
+    {
+     "q": "*Er hat gestern gesagt, dass er nicht kommen kann.* cümlesinde *dass er nicht kommen kann* yan cümlesi konumsal alan modeline göre hangi alanda yer alır?",
+     "o": [
+      "Vorfeld'de",
+      "Sağ cümle ayracından sonra gelen Nachfeld'de",
+      "Mittelfeld'de",
+      "Sağ cümle ayracında",
+      "Sol cümle ayracında"
+     ],
+     "a": 1,
+     "e": "Ana cümlede sol ayraç *hat*, sağ ayraç *gesagt*'tır. Sağ ayraçtan sonra gelen nesne yan cümlesi Nachfeld'dedir; yan cümleler bu alana sıklıkla dışarı alınır (Ausklammerung). Vorfeld'de *Er* bulunmaktadır.",
+     "l": 1
+    },
+    {
+     "q": "*zur Verfügung stellen, in Frage kommen, Abschied nehmen* öbeklerinin ortak dil bilgisel özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Anlamı büyük ölçüde addan gelen, fiilin anlamca zayıfladığı işlev fiili yapılarıdır (Funktionsverbgefüge).",
+      "Ayrılamayan önekli fiillerdir.",
+      "Kiplik fiil yapılarıdır.",
+      "Edilgen çatı biçimleridir.",
+      "Değerliği sıfır olan fiillerdir."
+     ],
+     "a": 0,
+     "e": "Funktionsverbgefüge'de *stellen, kommen, nehmen* gibi fiiller sözlüksel anlamlarını büyük ölçüde yitirir; asıl anlamı ad taşır (*zur Verfügung stellen* ≈ *bereitstellen*, *Abschied nehmen* ≈ *sich verabschieden*). Bu yapılar resmî ve yazılı dilde sık görülür.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Tuba Hanım, öğrencilerin *Die Tür wird geöffnet.* ve *Die Tür ist geöffnet.* cümlelerini aynı anlamda sandıklarını görüyor. Doğru açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "İlki Konjunktiv I, ikincisi Indikativ'dir.",
+      "İkisi de Vorgangspassiv'dir; yalnız üslup farkı vardır.",
+      "İlki Perfekt, ikincisi Präsens'tir.",
+      "İlki etken, ikincisi edilgen çatıdır.",
+      "İlki süreci bildiren Vorgangspassiv, ikincisi sonuç durumunu bildiren Zustandspassiv'dir."
+     ],
+     "a": 4,
+     "e": "*werden + Partizip II* eylemin yapılma sürecini (kapı açılıyor), *sein + Partizip II* eylemin sonucunda oluşan durumu (kapı açık) bildirir. İki cümle de edilgen anlamlıdır ve Präsens'tedir.",
+     "l": 2
+    },
+    {
+     "q": "*Junge* sözcüğünün anlamının [+insan], [+erkek], [−yetişkin] gibi ayırt edici özelliklere ayrılmasına dayanan anlam bilimi yöntemi aşağıdakilerden hangisidir?",
+     "o": [
+      "Metindilbilimsel çözümleme",
+      "Kavram alanı çizimi (Mindmap)",
+      "Konumsal alan çözümlemesi",
+      "Anlam bileşenleri çözümlemesi (semantische Merkmalsanalyse)",
+      "Söz edimi çözümlemesi"
+     ],
+     "a": 3,
+     "e": "Yapısal anlam biliminde sözcük anlamı ikili özelliklere (Seme) ayrılır: *Mann* [+insan, +erkek, +yetişkin], *Mädchen* [+insan, −erkek, −yetişkin]. Böylece sözcükler arasındaki anlam farkları kesinleşir.",
+     "l": 2
+    },
+    {
+     "q": "Anlamca birbirine yakın sözcüklerin (*laufen, gehen, rennen, schlendern, eilen*) bir kavram alanını birlikte bölüştüğü ve birinin anlamının ötekilerle ilişkisi içinde belirlendiği düşüncesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Değerlik kuramı",
+      "Sözcük alanı kuramı (Wortfeldtheorie)",
+      "Konumsal alan modeli",
+      "Söz edimi kuramı",
+      "Prototip kuramı"
+     ],
+     "a": 1,
+     "e": "Jost Trier'le anılan sözcük alanı kuramına göre sözcükler bir anlam alanını mozaik gibi paylaşır; alana yeni bir sözcük girince ötekilerin sınırı da değişir. Sınıfta bu alanlar Wortfeld çalışmalarıyla öğretilir.",
+     "l": 2
+    },
+    {
+     "q": "Bir öğrenci kompozisyonunda komşusunun köpeğinden *der Köter* diye söz ediyor. Öğretmen, *Hund* ile *Köter* arasındaki farkı açıklarken hangi kavram çiftini kullanmalıdır?",
+     "o": [
+      "Eş seslilik – çok anlamlılık",
+      "Ön kabul – sezdiri",
+      "Düz anlam (Denotation) – yan anlam (Konnotation)",
+      "Gösteren – gösterilen",
+      "Dil – söz (langue – parole)"
+     ],
+     "a": 2,
+     "e": "İki sözcük de aynı varlığı gösterir (ortak düz anlam), ancak *Köter* küçümseyici, olumsuz bir yan anlam taşır. Öğrencinin nötr bir metinde bunu bilmeden kullanması üslup hatasıdır.",
+     "l": 1
+    },
+    {
+     "q": "*Ganz Berlin feierte den Sieg.* ve *Ich lese gerade Goethe.* cümlelerindeki anlam aktarması aşağıdakilerden hangisidir?",
+     "o": [
+      "Abartma (Hyperbel)",
+      "Ad aktarması (Metonymie)",
+      "Örtmece (Euphemismus)",
+      "Kişileştirme (Personifikation)",
+      "Eğretileme (Metapher)"
+     ],
+     "a": 1,
+     "e": "*Berlin* ile kentin halkı, *Goethe* ile yazarın eserleri kastedilir. Aktarma benzerliğe değil, yer–insan, yazar–eser gibi bitişiklik ilişkisine dayandığı için Metonymie'dir. Eğretileme ise benzerliğe dayanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir okuma metninde *Der alte Herr ist letzte Nacht sanft entschlafen.* cümlesi geçiyor. Öğretmen *entschlafen* sözcüğünün *sterben* yerine kullanılmasını hangi kavramla açıklamalıdır?",
+     "o": [
+      "Örtmece (Euphemismus)",
+      "Eş seslilik (Homonymie)",
+      "Ad aktarması (Metonymie)",
+      "Gösterim (Deixis)",
+      "Karşıt anlamlılık (Antonymie)"
+     ],
+     "a": 0,
+     "e": "Hoş karşılanmayan ya da acı veren bir durumu yumuşatarak anlatmak için yerine daha yumuşak bir anlatım kullanmak örtmecedir: *entschlafen, von uns gehen* gibi.",
+     "l": 1
+    },
+    {
+     "q": "Almancadaki *Mauer, Fenster, Wein, Straße* sözcükleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Latinceden erken dönemde alınmış ve Almancanın ses ve yazım düzenine uymuş alıntılardır (Lehnwörter).",
+      "İngilizceden 20. yüzyılda alınmış yabancı sözcüklerdir.",
+      "Fransızcadan saray dili aracılığıyla alınmıştır.",
+      "Henüz uyum sağlamamış yabancı sözcüklerdir (Fremdwörter).",
+      "Cermence kökenli yerli sözcüklerdir."
+     ],
+     "a": 0,
+     "e": "Bu sözcükler Roma ile temas döneminde Latinceden (*murus, fenestra, vinum, strata*) alınmıştır; Almancanın ses, vurgu ve çekim düzenine tam uyduğu için yabancı sözcük değil, alıntı sözcük (Lehnwort) sayılır. Fremdwort yabancılığı hissedilen sözcüklerdir.",
+     "l": 2
+    },
+    {
+     "q": "*Wolkenkratzer* sözcüğünün İngilizce *skyscraper* sözcüğünün ögeleri tek tek Almancaya çevrilerek oluşturulmasına ne ad verilir?",
+     "o": [
+      "Sahte alıntı (Scheinentlehnung)",
+      "Anlam alıntısı (Lehnbedeutung)",
+      "Öge çevirisi (Lehnübersetzung)",
+      "Kısaltma sözcük (Kurzwort)",
+      "Doğrudan alıntı (Fremdwort)"
+     ],
+     "a": 2,
+     "e": "Yabancı bir birleşik sözcüğün parçalarının birebir çevrilmesi Lehnübersetzung'dur (*sky* → *Wolken*, *scraper* → *Kratzer*). Anlam alıntısında ise var olan yerli bir sözcük yabancı dilden yeni bir anlam kazanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrencisi Elif'in *Handy* sözcüğünü İngilizce konuşan arkadaşına 'cep telefonu' anlamında kullandığını ve anlaşılmadığını anlatması üzerine öğretmen bu sözcüğü nasıl tanımlamalıdır?",
+     "o": [
+      "İngilizce sözcüğün öge çevirisi",
+      "İngilizce görünümlü ama İngilizcede bu anlamda kullanılmayan sahte İngilizcecik (Scheinanglizismus)",
+      "Latince kökenli bir alıntı sözcük",
+      "Almancada eş sesli bir sözcük",
+      "İngilizceden doğrudan alınmış bir yabancı sözcük"
+     ],
+     "a": 1,
+     "e": "*Handy* Almancada İngilizce ögelerle oluşturulmuştur, fakat İngilizcede 'cep telefonu' anlamı taşımaz (*mobile phone, cell phone*). Bu tür sözcüklere Scheinanglizismus denir; *Beamer, Oldtimer* de benzer örneklerdir.",
+     "l": 1
+    },
+    {
+     "q": "Orta Yüksek Almanca *liebe guote brüeder* ifadesinin Yeni Yüksek Almancada *liebe gute Brüder* [i:, u:, y:] biçiminde söylenmesi hangi ses değişimini gösterir?",
+     "o": [
+      "Birinci ses kayması",
+      "Son ses sertleşmesi",
+      "Yeni Yüksek Almanca ikiz ünlüleşmesi (Diphthongierung): î, û, iu → ei, au, eu",
+      "İkinci ses kayması",
+      "Yeni Yüksek Almanca tek ünlüleşmesi (Monophthongierung): ie, uo, üe → i:, u:, y:"
+     ],
+     "a": 4,
+     "e": "Mhd. ikiz ünlüleri *ie, uo, üe* Frnhd. döneminde uzun tek ünlülere dönüşmüştür; *ie* yazımı bu yüzden bugün uzun [i:] okunur. Diphthongierung ise ters yönde, uzun tek ünlülerin ikiz ünlüye dönüşmesidir (*mîn hûs → mein Haus*).",
+     "l": 3
+    },
+    {
+     "q": "Eski Yüksek Almancadaki *gast – gesti* (misafir – misafirler) çiftinde çoğulda kök ünlüsünün değişmesinin tarihsel nedeni aşağıdakilerden hangisidir?",
+     "o": [
+      "Kökün farklı ablaut basamağına geçmesi",
+      "Sonraki hecedeki *i* sesinin kök ünlüsünü öne çekmesi (i-Umlaut)",
+      "Hece sonundaki ünsüzün ötümsüzleşmesi",
+      "Vurgunun son heceye kayması",
+      "İkinci ses kayması"
+     ],
+     "a": 1,
+     "e": "Umlaut tarihsel olarak bir sonraki hecedeki *i/j* sesinin önceki ünlüyü kendisine benzetmesiyle ortaya çıkmıştır (*gast → gesti*, bugün *Gast – Gäste*). Ek sesi sonradan zayıflasa da ünlü değişimi çoğulun göstergesi olarak kalmıştır. Ablaut ise Hint-Avrupaca kökenli, güçlü fiillerdeki düzenli ünlü değişimidir.",
+     "l": 3
+    },
+    {
+     "q": "Orta Almanca *Appel* ile Yukarı Almanca *Apfel* biçimlerini ayıran ve ikinci ses kaymasının *p → pf* değişiminin sınırını gösteren eş ses çizgisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Speyerer Linie",
+      "Weißwurstäquator",
+      "Benrather Linie",
+      "Limes",
+      "Uerdinger Linie"
+     ],
+     "a": 0,
+     "e": "Benrather Linie (*maken/machen*) Aşağı Almanca ile Yüksek Almanca arasındaki ana sınırdır. Yüksek Almanca içinde, söz başı ve ikiz ünsüzdeki *p*'nin *pf*'ye kaydığı Yukarı Almancayı Orta Almancadan ayıran çizgi Speyerer Linie'dir (*Appel/Apfel*).",
+     "l": 3
+    },
+    {
+     "q": "Almanya'da Türkçe-Almanca iki dilli öğrencilerin teneffüste *Gestern bin ich mit Ayşe ins Kino gegangen, film çok güzeldi.* gibi tek konuşmada iki dil arasında geçiş yapması aşağıdaki kavramlardan hangisiyle adlandırılır?",
+     "o": [
+      "Pidginleşme",
+      "Karşılıklı anlaşılmazlık",
+      "Dil ölümü (Sprachtod)",
+      "Dil değiştirme (Code-Switching)",
+      "Dil kayması (Sprachwechsel)"
+     ],
+     "a": 3,
+     "e": "İki dili bilen konuşurların aynı konuşma, hatta aynı cümle içinde diller arasında geçiş yapması Code-Switching'dir. Bu bir yetersizlik göstergesi değil, iki dilli iletişimin olağan ve kurallı bir özelliğidir.",
+     "l": 1
+    },
+    {
+     "q": "Lise öğrencisi Can, arkadaşına mesajında *Hey, was geht? Treffen wir uns?* yazarken okul müdürüne e-postasında *Sehr geehrte Frau Direktorin, ich möchte Sie um einen Termin bitten.* yazıyor. Can'ın iki metin arasındaki dil farkı hangi değişke boyutuyla açıklanır?",
+     "o": [
+      "İki dillilik (Bilingualismus)",
+      "Bölgesel değişke (diatopische Varietät / Dialekt)",
+      "Toplumsal katmana bağlı değişke (Soziolekt)",
+      "Tarihsel değişke (diachrone Varietät)",
+      "Durum ve iletişim bağlamına bağlı biçem (diaphasische Varietät / Register)"
+     ],
+     "a": 4,
+     "e": "Aynı konuşurun aynı bölgede, iletişim durumuna ve muhataba göre farklı biçemler seçmesi diyafazik değişkedir (Register/Stil). Lehçe bölgeye, sosyolekt toplumsal gruba bağlıdır; burada değişen yalnızca durumdur.",
+     "l": 3
+    },
+    {
+     "q": "Almancada *spielen – spielte – gespielt* ile *singen – sang – gesungen* fiillerini ayıran temel ölçüt aşağıdakilerden hangisidir?",
+     "o": [
+      "Zayıf fiillerin geçmiş zamanı diş ünsüzlü ekle (-te), güçlü fiillerin kök ünlüsünü değiştirerek (Ablaut) yapması",
+      "Zayıf fiillerin hep ayrılabilen önek alması",
+      "Zayıf fiillerin yalnız *sein* ile Perfekt yapması",
+      "Güçlü fiillerin geçişsiz olması",
+      "Güçlü fiillerin Umlaut ile çoğul yapması"
+     ],
+     "a": 0,
+     "e": "Zayıf fiiller Präteritum'u *-te* (Dentalsuffix) ekiyle, ortacı *ge-...-t* ile yapar; güçlü fiiller Ablaut kullanır ve ortacı *-en* ile biter. Yardımcı fiil seçimi (*haben/sein*) bu ayrımla ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci Burak sınav kâğıdında *Ich lege das Buch auf dem Tisch.* yazıyor. Öğretmenin bu hatayı açıklarken dayanması gereken kural aşağıdakilerden hangisidir?",
+     "o": [
+      "*legen* fiili Dativ nesne gerektirir.",
+      "*Tisch* dişil olduğu için artikel *der* olmalıdır.",
+      "İki durumlu edatlar (Wechselpräpositionen) yön/hareket (*wohin?*) bildirdiğinde Akkusativ, yer (*wo?*) bildirdiğinde Dativ alır; *legen* yön bildirdiği için *auf den Tisch* olmalıdır.",
+      "*auf* edatı her zaman Genitiv alır.",
+      "*auf* edatı yalnız Nominativ ile kullanılır."
+     ],
+     "a": 2,
+     "e": "*an, auf, hinter, in, neben, über, unter, vor, zwischen* edatları anlama göre iki durum alır. *legen* bir yere koyma hareketi bildirir (*Wohin?*), bu yüzden Akkusativ gerekir: *auf den Tisch*. *Das Buch liegt auf dem Tisch.* cümlesinde ise yer bildirildiği için Dativ doğrudur.",
+     "l": 1
+    },
+    {
+     "q": "Bir toplantı başkanının *Hiermit erkläre ich die Sitzung für eröffnet.* demesiyle toplantının fiilen açılmış olması Searle'ün sınıflandırmasında hangi edime örnektir ve bu edimin başarısı neye bağlıdır?",
+     "o": [
+      "Expressiva; konuşurun içtenliğine",
+      "Direktiva; dinleyicinin itaat etmesine",
+      "Kommissiva; konuşurun sözünü tutmasına",
+      "Deklarativa; konuşurun bu açıklamayı yapmaya yetkili kılan kurumsal bir konumda bulunmasına",
+      "Repräsentativa; önermenin doğru olmasına"
+     ],
+     "a": 3,
+     "e": "Deklarativa söylendiği anda dünyada bir durumu değiştiren edimlerdir (açmak, atamak, nikâh kıymak). Başarısı uygun kurumsal çerçeveye ve yetkiye bağlıdır; yetkisiz bir kişi aynı cümleyi söylese toplantı açılmış olmaz.",
+     "l": 3
+    },
+    {
+     "q": "Almancada sözcük oluşturma ile ilgili;\nI. *Lehrerzimmer* sözcüğünün cinsiyeti *Zimmer* sözcüğünden gelir.\nII. *Uni* ve *Kita* sözcükleri kısaltma sözcüklerdir (Kurzwörter).\nIII. *schön → die Schönheit* oluşumu türetmedir (Derivation).\nyargılarından hangileri doğrudur?",
+     "o": [
+      "Yalnız I",
+      "I ve II",
+      "I ve III",
+      "II ve III",
+      "I, II ve III"
+     ],
+     "a": 4,
+     "e": "Üç yargı da doğrudur: belirleyici birleşik sözcüklerde cinsiyet son ögeden (Grundwort) gelir (*das Zimmer → das Lehrerzimmer*); *Uni (Universität)* ve *Kita (Kindertagesstätte)* kısaltma sözcüklerdir; *-heit* ekiyle sıfattan ad yapılması türetmedir.",
+     "l": 1
     }
    ]
   },
@@ -1001,6 +1521,526 @@
      ],
      "a": 3,
      "e": "Bertolt Brecht, dünya tiyatrosunu derinden etkilemesine karşın Nobel Edebiyat Ödülü almamıştır. Thomas Mann (Buddenbrooks'la anılarak), Heinrich Böll, Günter Grass ve Romanya Almanlarından Herta Müller ödülü almış Almanca yazan yazarlardır; listeye Elfriede Jelinek ve Peter Handke de eklenebilir.",
+     "l": 2
+    },
+    {
+     "q": "Edebiyat öğretmeni Gül Hanım, sınıfa 10. yüzyıla ait bir el yazmasında korunmuş, Cermen tanrılarının adlarının geçtiği, biri tutsakları kurtarmaya, öteki bir atın burkulan ayağını iyileştirmeye yönelik iki kısa büyü metnini tanıtıyor. Öğretmenin tanıttığı metinler aşağıdakilerden hangisidir?",
+     "o": [
+      "*Merseburger Zaubersprüche*",
+      "*Hildebrandslied*",
+      "*Parzival*",
+      "*Das Narrenschiff*",
+      "*Nibelungenlied*"
+     ],
+     "a": 0,
+     "e": "Merseburg büyü sözleri Eski Yüksek Almanca dönemine ait, Hristiyanlık öncesi Cermen inançlarını yansıtan iki büyü metnidir. *Hildebrandslied* aynı dönemin kahramanlık şiiridir; büyü değil, baba-oğul çatışmasını anlatır.",
+     "l": 2
+    },
+    {
+     "q": "Walther von der Vogelweide'nin *Under der linden* şiirinde soylu bir hanıma değil, sıradan bir kıza duyulan karşılıklı ve gerçekleşmiş aşkın işlenmesi Minnesang geleneğindeki hangi yönelimi gösterir?",
+     "o": [
+      "Vanitas şiiri",
+      "Haçlı seferi şiirleri (Kreuzlieder)",
+      "Usta şarkıcı geleneği (Meistersang)",
+      "Alt aşk (niedere Minne) ya da 'kız şarkıları' (Mädchenlieder)",
+      "Yüksek aşk (hohe Minne)"
+     ],
+     "a": 3,
+     "e": "Yüksek aşkta şövalye ulaşılmaz, evli ve soylu bir hanıma karşılıksız hizmet eder. Walther bu kalıbı kırarak karşılıklı ve gerçekleşen aşkı, sıradan bir kız üzerinden işlemiş; bu şiirler niedere Minne ya da Mädchenlieder olarak anılır.",
+     "l": 3
+    },
+    {
+     "q": "Orta Yüksek Almanca saray edebiyatında şövalyenin taşıması gereken erdemler arasında 'ölçülülük, aşırılıktan kaçınma' anlamına gelen kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "*triuwe*",
+      "*êre*",
+      "*staete*",
+      "*mâze*",
+      "*minne*"
+     ],
+     "a": 3,
+     "e": "Saray erdemlerinden *mâze* ölçülülüğü, *triuwe* sadakati, *êre* onuru, *staete* kararlılık ve süreklilikti. *minne* ise saray aşkının adıdır; bir erdem değil, ilişki biçimidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen, insanların açgözlülük, kibir, kumar gibi kusurlarını her biri ayrı bir 'deli' olarak gemiye bindirip hicveden ve 15. yüzyılın sonunda Basel'de yayımlanan eseri sınıfta gravürleriyle birlikte inceletiyor. Bu eser ve yazarı aşağıdakilerden hangisidir?",
+     "o": [
+      "*Nathan der Weise* – Lessing",
+      "*Die Räuber* – Schiller",
+      "*Das Narrenschiff* – Sebastian Brant",
+      "*Der arme Heinrich* – Hartmann von Aue",
+      "*Simplicissimus* – Grimmelshausen"
+     ],
+     "a": 2,
+     "e": "Sebastian Brant'ın *Das Narrenschiff* adlı eseri insan zaaflarını 'deliler' üzerinden sıralayan ahlakçı bir hicivdir ve gravürleriyle çok yaygınlaşmıştır. *Simplicissimus* 17. yüzyılın Otuz Yıl Savaşları'nı anlatan bir romandır.",
+     "l": 1
+    },
+    {
+     "q": "Martin Opitz'in *Buch von der Deutschen Poeterey* adlı eseriyle Alman şiirine getirdiği en önemli ölçü ilkesi aşağıdakilerden hangisidir?",
+     "o": [
+      "Uyağın tümüyle kaldırılıp serbest ritmin benimsenmesi",
+      "Şiirin yalnız Latince yazılması gerektiği",
+      "Dize vurgusunun sözcüğün doğal vurgusuyla örtüşmesi; Alexandriner gibi vurgulu-vurgusuz düzene dayalı dizelerin önerilmesi",
+      "Hece sayısına bakılmaksızın yalnız uyağa dayanan Knittelvers'in zorunlu tutulması",
+      "Antik Yunan ölçülerinin uzun-kısa hece esasıyla aynen uygulanması"
+     ],
+     "a": 2,
+     "e": "Opitz, Almancada dize vurgusunun sözcük vurgusuyla çakışması gerektiğini savunmuş, Jambus ve Trochäus'a dayalı ölçüleri, özellikle Alexandriner'i örnek göstermiştir. Bu ilke Barok şiirin biçimsel temeli olmuştur; serbest ritim ise çok sonra yaygınlaşır.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenciler, Otuz Yıl Savaşları'nın karmaşasında saf bir çocukken türlü maceralar yaşayarak dünyayı tanıyan, sonunda dünyadan el etek çeken bir kahramanın birinci tekil kişi ağzından anlatıldığı romanı okuyor. Öğretmen bu romanın türünü sorduğunda doğru yanıt aşağıdakilerden hangisi olmalıdır?",
+     "o": [
+      "Mektup roman (Briefroman)",
+      "Pikaresk roman (Schelmenroman)",
+      "Bilimkurgu romanı",
+      "Toplum romanı (Gesellschaftsroman)",
+      "Saray romanı (höfischer Roman)"
+     ],
+     "a": 1,
+     "e": "Grimmelshausen'in *Simplicissimus*'u, toplumun alt katmanlarından gelen kahramanın serüvenlerini epizotlar hâlinde, ben-anlatıcıyla aktaran Alman pikaresk romanının başyapıtıdır. Mektup roman biçimi 18. yüzyılda *Werther* ile öne çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Barok şiirde yaşamın geçiciliğinden 'anı değerlendir' sonucunu çıkaran ve günün tadını çıkarmaya çağıran motif aşağıdakilerden hangisidir?",
+     "o": [
+      "*vanitas*",
+      "*carpe diem*",
+      "*Sturm und Drang*",
+      "*sapere aude*",
+      "*memento mori*"
+     ],
+     "a": 1,
+     "e": "Üç Barok motif birbiriyle bağlantılıdır: *vanitas* dünyanın geçiciliğini, *memento mori* ölümü hatırlamayı vurgular; *carpe diem* ise aynı geçicilikten anı yaşama çağrısı çıkarır. *sapere aude* Aydınlanma'nın sloganıdır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen Murat Bey, sınıfta Lessing'in *Emilia Galotti* oyununu okutuyor ve oyunun kahramanlarının kral ya da prens değil, burjuva bir ailenin üyeleri olduğuna; trajedinin artık soylularla sınırlı kalmadığına dikkat çekiyor. Öğretmenin vurguladığı tür aşağıdakilerden hangisidir?",
+     "o": [
+      "Epik tiyatro",
+      "Halk oyunu (Volksstück)",
+      "Komedya (Lustspiel)",
+      "Absürt tiyatro",
+      "Burjuva trajedisi (bürgerliches Trauerspiel)"
+     ],
+     "a": 4,
+     "e": "Aydınlanma'da trajedinin konusu soylulardan burjuvaziye taşınmış, böylece 'kral hükümleri' (Ständeklausel) kırılmıştır; Lessing bu türün öncüsüdür. Lessing'in *Minna von Barnhelm*'i ise bir komedyadır.",
+     "l": 2
+    },
+    {
+     "q": "Ortaokul düzeyindeki bir Almanca dersinde öğretmen, hayvanların konuştuğu, kısa ve sonunda açık bir ahlaki ders çıkarılan metinler okutuyor ve bu türün Aydınlanma döneminde Lessing tarafından hem yazılıp hem kuramsal olarak tartışıldığını söylüyor. Bu tür aşağıdakilerden hangisidir?",
+     "o": [
+      "Ballad (Ballade)",
+      "Sonet",
+      "Fabl (Fabel)",
+      "Masal romanı (Kunstmärchen)",
+      "Novelle"
+     ],
+     "a": 2,
+     "e": "Fabl, hayvanlar aracılığıyla genel bir ahlaki ders veren kısa öğretici türdür; Aydınlanma'nın eğitme amacına uygun olduğu için Lessing tarafından hem yazılmış hem kuramsallaştırılmıştır. Ballad ise öyküleyici, lirik ve dramatik ögeleri birleştiren şiir türüdür.",
+     "l": 1
+    },
+    {
+     "q": "Goethe'nin *Götz von Berlichingen* oyununu Sturm und Drang'ın tipik bir draması yapan özellik aşağıdakilerden hangisidir?",
+     "o": [
+      "Yalnız Blankvers ile yazılmış ölçülü dil",
+      "Kahramanların saray mensubu olmaması ve mutlu sonla bitmesi",
+      "Seyircinin özdeşleşmesini engelleyen yabancılaştırma tekniği",
+      "Antik örneklere bağlı, beş perdelik kapalı dram biçimi",
+      "Shakespeare örnek alınarak üç birlik kuralının çiğnenmesi; sık sahne değişimi ve açık dram biçimi"
+     ],
+     "a": 4,
+     "e": "Sturm und Drang yazarları Fransız klasik kurallarına karşı Shakespeare'i deha örneği olarak görmüş; *Götz* çok sayıda sahne ve mekân değişimiyle zaman, yer ve olay birliğini yıkmıştır. Kapalı biçim ve Blankvers Weimar Klasiği'ne, yabancılaştırma Brecht'e özgüdür.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler Goethe'nin *Faust I* eserinden bir sahneyi canlandırıyor. Sahnede Gretchen, Faust'a *Nun sag, wie hast du's mit der Religion?* diye soruyor. Günümüz Almancasında da deyim olarak kullanılan bu soru için öğretmenin vereceği doğru bilgi aşağıdakilerden hangisidir?",
+     "o": [
+      "'Sapere aude' sloganının kaynağıdır.",
+      "Sturm und Drang'ın adını aldığı dizedir.",
+      "'Ringparabel' olarak anılır ve dinler arası hoşgörüyü anlatır.",
+      "'Blaue Blume' motifinin ilk geçtiği yerdir.",
+      "'Gretchenfrage' olarak anılır ve kişinin tutumunu ortaya koymaya zorlayan, can alıcı soru anlamında kullanılır."
+     ],
+     "a": 4,
+     "e": "Gretchen'in sorusu Faust'u açık bir yanıt vermeye zorlar; bu nedenle *Gretchenfrage* bugün özü yoklayan, kaçamak yanıtı zor soru anlamında kullanılır. Ringparabel Lessing'in *Nathan der Weise*'sine, mavi çiçek Novalis'e aittir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, Schiller'in bir oyununu tanıtırken şunları söylüyor: 'İsviçre kantonlarının yabancı bir valinin baskısına karşı birleşmesi, Rütli yemini ve oğlunun başındaki elmayı vuran okçu.' Öğretmenin anlattığı oyun aşağıdakilerden hangisidir?",
+     "o": [
+      "*Maria Stuart*",
+      "*Die Räuber*",
+      "*Kabale und Liebe*",
+      "*Wilhelm Tell*",
+      "*Wallenstein*"
+     ],
+     "a": 3,
+     "e": "*Wilhelm Tell* özgürlük ve tiranlığa karşı direnme temalarını İsviçre efsanesi üzerinden işleyen Schiller'in son tamamlanmış dramıdır. *Maria Stuart* İngiltere, *Wallenstein* Otuz Yıl Savaşları konuludur.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen, Goethe'nin *Erlkönig* şiirini okuttuktan sonra şiirde bir öykünün anlatıldığını, baba-oğul-Erlkönig arasında diyaloglar bulunduğunu ve güçlü bir duygu atmosferi yaratıldığını gösteriyor. Öğretmenin bu gözlemlerle ulaştırmak istediği tür bilgisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Sonenin iki dörtlük ve iki üçlükten oluştuğu",
+      "Kısa öykünün açık başlangıçla başladığı",
+      "Fablın sonunda ahlaki bir ders verildiği",
+      "Novellenin tek bir olağanüstü olay etrafında kurulduğu",
+      "Balladın epik, lirik ve dramatik ögeleri bir arada taşıyan bir tür olduğu"
+     ],
+     "a": 4,
+     "e": "Goethe, balladı şiirin üç doğal biçimini (Epik, Lyrik, Dramatik) çekirdek hâlinde içeren 'ilk yumurta' (Ur-Ei) olarak niteler. *Erlkönig* anlatı, diyalog ve duygusal yoğunluğu birleştirdiği için bu özelliği göstermeye çok uygundur.",
+     "l": 2
+    },
+    {
+     "q": "Schiller'in estetik eğitim üzerine mektuplarında, duyusal dürtü (Stofftrieb) ile biçim dürtüsü (Formtrieb) arasındaki karşıtlığı uzlaştıran ve insanın ancak onunla 'tam insan' olduğunu söylediği kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Yabancılaştırma (Verfremdung)",
+      "Özlem (Sehnsucht)",
+      "Oyun dürtüsü (Spieltrieb)",
+      "Arınma (Katharsis)",
+      "Deha (Genie)"
+     ],
+     "a": 2,
+     "e": "Schiller'e göre insan iki karşıt dürtü arasında bölünmüştür; bunları güzellik deneyiminde birleştiren oyun dürtüsüdür. Ünlü ifadesi şudur: insan ancak oynadığı yerde tam insandır. Deha kavramı Sturm und Drang'a özgüdür.",
+     "l": 3
+    },
+    {
+     "q": "Bir Almanca öğretmeni, kahramanı çocukluğundaki 'kum adam' korkusuyla yaşayan, mekanik bir oyuncak bebeğe (Olimpia) âşık olan ve gerçeklik ile kuruntu arasında giderek akıl sağlığını yitiren bir öğrencinin anlatıldığı öyküyü okutuyor. Öğretmenin seçtiği metin ve ait olduğu dönem aşağıdakilerden hangisidir?",
+     "o": [
+      "Franz Kafka – *Die Verwandlung* – Modernizm",
+      "E. T. A. Hoffmann – *Der Sandmann* – Romantizm",
+      "Goethe – *Die Leiden des jungen Werthers* – Sturm und Drang",
+      "Theodor Storm – *Der Schimmelreiter* – Gerçekçilik",
+      "Gerhart Hauptmann – *Bahnwärter Thiel* – Natüralizm"
+     ],
+     "a": 1,
+     "e": "*Der Sandmann* romantizmin karanlık yüzünü, tekinsizliği (das Unheimliche) ve akıl ile delilik sınırını işler; Nathanael, Coppelius ve Olimpia karakterleriyle tanınır. *Der Schimmelreiter* de doğaüstü izlenimler taşısa da gerçekçilik dönemine aittir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, babasının değirmeninden kovulup kemanıyla yollara düşen, İtalya'ya kadar uzanan gezisinde doğaya, şarkılara ve aşka kendini bırakan genç bir kahramanın anlatıldığı eseri, Romantizm'in gezginlik (Wanderlust) motifine örnek olarak sınıfa getiriyor. Bu eser aşağıdakilerden hangisidir?",
+     "o": [
+      "Eichendorff – *Aus dem Leben eines Taugenichts*",
+      "Fontane – *Effi Briest*",
+      "Büchner – *Woyzeck*",
+      "Novalis – *Heinrich von Ofterdingen*",
+      "Thomas Mann – *Buddenbrooks*"
+     ],
+     "a": 0,
+     "e": "Eichendorff'un *Taugenichts*'i, iş ve düzen dünyası yerine doğayı, müziği ve gezginliği seçen 'işe yaramaz' kahramanıyla romantik yaşam duygusunu yansıtır. *Heinrich von Ofterdingen* de romantiktir, ancak mavi çiçek arayışıyla bilinir.",
+     "l": 1
+    },
+    {
+     "q": "Yazarın yarattığı yanılsamayı bizzat bozarak esere ve kendine eleştirel bir mesafeyle bakmasını, yapıtın 'yapılmış' olduğunu sezdirmesini ifade eden ve Friedrich Schlegel'le anılan kavram aşağıdakilerden hangisidir?",
+     "o": [
+      "Yaşantılı söz (erlebte Rede)",
+      "Saniye üslubu (Sekundenstil)",
+      "Yabancılaştırma etkisi (V-Effekt)",
+      "Romantik ironi (romantische Ironie)",
+      "Şey şiiri (Dinggedicht)"
+     ],
+     "a": 3,
+     "e": "Romantik ironi, sanatçının yapıtı üzerindeki özgürlüğünü göstermek için kurguyu kırmasıdır; Schlegel'in fragmanlarında kuramsallaşır. Brecht'in yabancılaştırması da yanılsamayı bozar, ancak siyasal-toplumsal bir eleştiri amacı taşır ve 20. yüzyıl tiyatrosuna aittir.",
+     "l": 3
+    },
+    {
+     "q": "Heinrich Heine'nin Paris sürgünündeyken Almanya'ya yaptığı bir yolculuğu anlatan, Prusya'yı, sansürü ve dar milliyetçiliği alaycı bir dille eleştiren manzum eseri aşağıdakilerden hangisidir?",
+     "o": [
+      "*Buch der Lieder*",
+      "*Der Hessische Landbote*",
+      "*Dantons Tod*",
+      "*Die Weber*",
+      "*Deutschland. Ein Wintermärchen*"
+     ],
+     "a": 4,
+     "e": "*Deutschland. Ein Wintermärchen* Vormärz döneminin siyasal hiciv örneğidir. *Buch der Lieder* Heine'nin daha erken, ağırlıkla aşk şiirlerinden oluşan derlemesidir; *Der Hessische Landbote* ve *Dantons Tod* ise Büchner'e aittir.",
+     "l": 1
+    },
+    {
+     "q": "Biedermeier döneminde Adalbert Stifter'in *Bunte Steine* önsözünde dile getirdiği 'yumuşak yasa' (sanftes Gesetz) anlayışı aşağıdakilerden hangisini savunur?",
+     "o": [
+      "Sanatın siyasal devrime hizmet etmesi gerektiğini",
+      "Şiirin dehanın coşkulu ve kuralsız dışavurumu olduğunu",
+      "İnsanın kalıtım ve çevre tarafından tümüyle belirlendiğini",
+      "Büyüklüğün fırtına ve felaketlerde değil, gündelik yaşamın sessiz, düzenli ve küçük olaylarında görüldüğünü",
+      "Seyircinin sahneye eleştirel bir mesafeyle bakması gerektiğini"
+     ],
+     "a": 3,
+     "e": "Stifter, doğada ve insan yaşamında asıl büyüklüğün göze çarpmayan, sürekli ve uyumlu süreçlerde bulunduğunu savunur; bu, Biedermeier'in içe dönük, ölçülü ve ahlakçı tutumunu yansıtır. Belirlenimcilik Natüralizm'e, coşkulu deha anlayışı Sturm und Drang'a aittir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, Theodor Storm'un *Der Schimmelreiter* novellesini okutup öğrencilerden anlatı yapısını çizmelerini istiyor. Öğrenciler, bir anlatıcının dinlediği hikâyeyi aktardığını, o hikâyenin içinde de bir öğretmenin Hauke Haien'in yaşamını anlattığını fark ediyor. Öğrencilerin belirlediği yapı aşağıdakilerden hangisidir?",
+     "o": [
+      "Epik tiyatro",
+      "Saniye üslubu",
+      "İç içe geçmiş çerçeve anlatı (Rahmenerzählung)",
+      "Mektup roman",
+      "İç monolog"
+     ],
+     "a": 2,
+     "e": "*Der Schimmelreiter*'de birden fazla çerçeve katmanı bulunur; asıl öykü, setler (Deich) ve doğaya karşı mücadele eden Hauke Haien'in hayatıdır. Çerçeve anlatı, poetik gerçekçilik novellerinin sık kullandığı bir tekniktir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, işsiz bir terzinin şık paltosu yüzünden bir kasabada kont sanılmasıyla gelişen olayları anlatan Gottfried Keller novellesini 'görünüş ve gerçeklik' temasıyla tartıştırıyor. Bu novelle aşağıdakilerden hangisidir?",
+     "o": [
+      "*Der Schimmelreiter*",
+      "*Kleider machen Leute*",
+      "*Die Verwandlung*",
+      "*Leutnant Gustl*",
+      "*Der Sandmann*"
+     ],
+     "a": 1,
+     "e": "Keller'in *Kleider machen Leute* novellesinde terzi Wenzel Strapinski kıyafeti nedeniyle soylu sanılır; eser toplumun görünüşe dayalı yargılarını mizahla eleştirir. *Leutnant Gustl* Schnitzler'in iç monolog tekniğiyle yazdığı novelledir.",
+     "l": 1
+    },
+    {
+     "q": "Gerhart Hauptmann'ın, karısının ölümünden sonra yeniden evlenen, yalnız yaşadığı bekçi kulübesinde iç dünyası çözülen bir demiryolu bekçisini anlattığı ve 'novellistik inceleme' alt başlığını taşıyan eseri aşağıdakilerden hangisidir?",
+     "o": [
+      "*Bahnwärter Thiel*",
+      "*Die Weber*",
+      "*Woyzeck*",
+      "*Der Panther*",
+      "*Effi Briest*"
+     ],
+     "a": 0,
+     "e": "*Bahnwärter Thiel* Natüralizm'in anlatı alanındaki önemli örneğidir; bireyin ruhsal çöküşü çevre ve koşulların etkisiyle ayrıntılı biçimde işlenir. *Die Weber* Hauptmann'ın dokumacı ayaklanmasını işleyen dramıdır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen sınıfa Rilke'nin *Der Panther* şiirini getiriyor; şiirde kafesteki bir hayvanın bakışı, hareketi ve iç dünyası, şairin kendi duygularını doğrudan söylemeden, nesnenin kendisinden yola çıkılarak betimleniyor. Öğretmenin bu şiirle tanıtmak istediği şiir türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Şehir şiiri (Großstadtlyrik)",
+      "Minnesang",
+      "Ballad",
+      "Vanitas sonesi",
+      "Şey şiiri (Dinggedicht)"
+     ],
+     "a": 4,
+     "e": "Dinggedicht'te bir nesne, hayvan ya da sanat yapıtı nesnel ve yoğun bir dille betimlenir; anlam nesnenin özünden çıkarılır. Rilke'nin *Neue Gedichte* derlemesindeki *Der Panther* türün en bilinen örneğidir.",
+     "l": 2
+    },
+    {
+     "q": "Hugo von Hofmannsthal'ın *Ein Brief* (Chandos-Brief) adlı metninde kurgusal bir lordun, sözcüklerin artık şeyleri ve deneyimleri anlatmaya yetmediğini anlatması, yüzyıl dönümü edebiyatında hangi temayı simgeler?",
+     "o": [
+      "Savaş karşıtlığı",
+      "Doğa-insan uyumu",
+      "Ulusal birlik özlemi",
+      "Dil bunalımı (Sprachkrise / Sprachskepsis)",
+      "Sınıf çatışması"
+     ],
+     "a": 3,
+     "e": "Chandos mektubu, dilin gerçekliği kavrama gücüne duyulan kuşkuyu dile getirir ve modernizmin dil bunalımının simge metni sayılır. Bu tema daha sonra pek çok modern yazarda sürer.",
+     "l": 3
+    },
+    {
+     "q": "Lise son sınıfta öğretmen, 'Bir ailenin çöküşü' alt başlığıyla Lübeck'li tüccar bir ailenin dört kuşak boyunca ekonomik ve ruhsal olarak gerileyişini anlatan, yazarına Nobel Edebiyat Ödülü getiren romandan bölümler okutuyor. Bu roman aşağıdakilerden hangisidir?",
+     "o": [
+      "Fontane – *Effi Briest*",
+      "Thomas Mann – *Buddenbrooks*",
+      "Alfred Döblin – *Berlin Alexanderplatz*",
+      "Günter Grass – *Die Blechtrommel*",
+      "Heinrich Böll – *Ansichten eines Clowns*"
+     ],
+     "a": 1,
+     "e": "*Buddenbrooks. Verfall einer Familie* Thomas Mann'ın ilk büyük romanıdır; burjuva bir ailenin kuşaklar boyunca yaşamsal gücünü yitirip sanata ve duyarlığa yönelmesini işler. *Berlin Alexanderplatz* büyük kent romanıdır ve kurgu tekniğiyle bilinir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen, bir sabah uyandığında kendini dev bir böceğe dönüşmüş bulan ve ailesi tarafından giderek dışlanan bir pazarlamacının öyküsünü okutuyor; ardından öğrencilerden 'kafkaesk' sözcüğünün anlamını tartışmalarını istiyor. Bu tartışmada ulaşılması beklenen tanım aşağıdakilerden hangisidir?",
+     "o": [
+      "Dünya nimetlerinin geçiciliğini vurgulayan dinî bir tutum",
+      "Halk masallarının saf ve mutlu sonlu dünyası",
+      "Bireyin anlaşılmaz, tedirgin edici ve kaçışı olmayan bir düzenin içinde çaresiz kalması durumu",
+      "Doğanın idealize edilip insanın doğaya kaçması",
+      "Ölçülü, uyumlu ve antik örneklere bağlı bir dünya görüşü"
+     ],
+     "a": 2,
+     "e": "*Die Verwandlung*'daki Gregor Samsa'nın durumu gibi, akıl dışı ve açıklanamayan bir gerçeklik karşısında bireyin yalnızlığı ve çaresizliği 'kafkaesk' sözcüğüyle anlatılır. Ölçülü ve uyumlu dünya görüşü Weimar Klasiği'nin özelliğidir.",
+     "l": 1
+    },
+    {
+     "q": "Gottfried Benn'in *Morgue* adlı şiir dizisinde morg, cesetler ve hastalık gibi itici imgelerin soğuk, tıbbi bir dille işlenmesi Dışavurumculuğun hangi özelliğini yansıtır?",
+     "o": [
+      "Saniye üslubuyla nesnel gerçeklik aktarımı",
+      "Çirkinin estetiği ve burjuva güzellik anlayışını sarsma",
+      "Saray aşkının yüceltilmesi",
+      "Romantik özlem ve masal dünyası",
+      "Ölçü ve uyum ideali"
+     ],
+     "a": 1,
+     "e": "Dışavurumcu şairler alışılmış güzellik kurallarına karşı çıkarak çirkin, hastalıklı ve şok edici olanı şiire taşımıştır; Benn'in hekim gözüyle yazdığı *Morgue* şiirleri bunun bilinen örneğidir. Ölçü ve uyum Klasik'e aittir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Brecht'in *Mutter Courage und ihre Kinder* oyununun sahnelenmesinden bir kayıt izletiyor: Sahnelerin başında olayın özeti levhalarla gösteriliyor, oyuncular şarkılarla akışı kesip doğrudan seyirciye sesleniyor. Öğrencilerden bu tekniklerin amacını açıklamaları istendiğinde doğru yanıt aşağıdakilerden hangisi olmalıdır?",
+     "o": [
+      "Seyircinin olaylarla duygusal özdeşleşmesini engelleyip olaylara eleştirel ve düşünen bir mesafeyle bakmasını sağlamak",
+      "Kahramanın iç dünyasını iç monologla yansıtmak",
+      "Seyircide korku ve acıma uyandırarak arınma (Katharsis) yaratmak",
+      "Üç birlik kuralına uyarak kapalı bir dram oluşturmak",
+      "Sahnede gerçek yaşamın yanılsamasını eksiksiz kurmak"
+     ],
+     "a": 0,
+     "e": "Epik tiyatroda özetler, levhalar ve şarkılar yanılsamayı bilerek bozar; amaç seyircinin savaşın ve kapitalizmin işleyişini sorgulamasıdır. Katharsis ve özdeşleşme Aristotelesçi dramaya aittir ve Brecht bunlara karşı çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Bir tarih-edebiyat ortak projesinde öğretmen, okul sıralarından cepheye giden genç bir askerin (Paul Bäumer) gözünden Birinci Dünya Savaşı'nın anlamsızlığını anlatan romanı seçiyor. Bu roman aşağıdakilerden hangisidir?",
+     "o": [
+      "Erich Maria Remarque – *Im Westen nichts Neues*",
+      "Wolfgang Borchert – *Draußen vor der Tür*",
+      "Anna Seghers – *Das siebte Kreuz*",
+      "Günter Grass – *Die Blechtrommel*",
+      "Erich Kästner – *Emil und die Detektive*"
+     ],
+     "a": 0,
+     "e": "*Im Westen nichts Neues* Yeni Nesnellik döneminde yayımlanan, savaşın kahramanlık söylemini reddeden bir savaş karşıtı romandır. Borchert'in oyunu İkinci Dünya Savaşı'ndan dönen bir askeri anlatır.",
+     "l": 1
+    },
+    {
+     "q": "Nasyonal Sosyalist dönemde sürgünde yazılan ve bir toplama kampından kaçan yedi tutukludan yalnız birinin kurtulabildiğini anlatan *Das siebte Kreuz* romanının yazarı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ingeborg Bachmann",
+      "Else Lasker-Schüler",
+      "Anna Seghers",
+      "Emine Sevgi Özdamar",
+      "Christa Wolf"
+     ],
+     "a": 2,
+     "e": "Anna Seghers'in romanı sürgün edebiyatının (Exilliteratur) en önemli yapıtlarındandır; kamptan kaçan Georg Heisler'in kurtuluşu, sıradan insanların dayanışmasına bağlanır. Christa Wolf savaş sonrası Doğu Alman edebiyatının yazarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Heinrich Böll'ün *Die verlorene Ehre der Katharina Blum* adlı anlatısının temel eleştiri hedefi aşağıdakilerden hangisidir?",
+     "o": [
+      "Burjuva bir ailenin kuşaklar boyunca çöküşü",
+      "Bir bireyin onurunu ve yaşamını sansasyonel haberlerle yıkan bulvar basını",
+      "Dokuma işçilerinin sömürülmesi",
+      "Bilim insanlarının sorumluluğu",
+      "Orta Çağ saray yaşamının ikiyüzlülüğü"
+     ],
+     "a": 1,
+     "e": "Böll bu anlatıda masum bir kadının bir gazetenin çarpıtılmış haberleriyle toplum önünde nasıl mahkûm edildiğini gösterir; basın gücünün kötüye kullanımı ve şiddet doğurması ana temadır. Bilim insanlarının sorumluluğu Dürrenmatt'ın *Die Physiker*'ine aittir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, üç yaşında büyümeyi kendi isteğiyle durduran, teneke davulu ve camı kıran çığlığıyla tanınan bir anlatıcının gözünden Danzig ve Nazi dönemini anlatan romanı sınıfa tanıtıyor. Bu roman ve yazarı aşağıdakilerden hangisidir?",
+     "o": [
+      "*Homo faber* – Max Frisch",
+      "*Buddenbrooks* – Thomas Mann",
+      "*Ansichten eines Clowns* – Heinrich Böll",
+      "*Der geteilte Himmel* – Christa Wolf",
+      "*Die Blechtrommel* – Günter Grass"
+     ],
+     "a": 4,
+     "e": "*Die Blechtrommel*'in anlatıcısı Oskar Matzerath, yetişkinler dünyasına çocuk kalarak dışarıdan bakar; roman Gruppe 47 çevresinde doğan savaş sonrası edebiyatın doruklarındandır. Grass 1999'da Nobel almıştır.",
+     "l": 1
+    },
+    {
+     "q": "Dürrenmatt'ın *Die Physiker* oyununu okuyan öğrenciler, buluşunu insanlıktan saklamak için tımarhaneye kapanan fizikçinin sonunda bir ruh hekiminin eline düşmesini 'çok karamsar' buluyor. Öğretmenin bu son için yazarın dram anlayışına dayanarak yapacağı en uygun açıklama aşağıdakilerden hangisidir?",
+     "o": [
+      "Dürrenmatt'a göre dram mutlaka arınma ve mutlu sonla bitmelidir.",
+      "Dürrenmatt'a göre bir öykü ancak olası en kötü dönüşü aldığında sonuna kadar düşünülmüş olur.",
+      "Dürrenmatt, oyunu bir burjuva trajedisi olarak yazmıştır.",
+      "Dürrenmatt, Barok vanitas anlayışını yeniden canlandırmak istemiştir.",
+      "Dürrenmatt, natüralist kalıtım ve çevre kuramını uygulamıştır."
+     ],
+     "a": 1,
+     "e": "Dürrenmatt'ın grotesk komedya anlayışında 'en kötü olası dönüş' ilkesi belirleyicidir: Möbius'un bütün özverisi, buluşların sonunda en tehlikeli kişinin eline geçmesiyle boşa çıkar. Bu son, bilimin sorumluluğu sorusunu keskinleştirir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Max Frisch'in *Andorra* oyununu işliyor: Andri, aslında Yahudi olmadığı hâlde çevresi onu Yahudi sandığı için sürekli önyargılarla karşılaşıyor ve sonunda kendini başkalarının ona biçtiği rolle özdeşleştiriyor. Öğretmenin sınıfta tartıştırması gereken temel tema aşağıdakilerden hangisidir?",
+     "o": [
+      "Önyargının ve başkalarının oluşturduğu 'imgenin' (Bildnis) bireyin kimliğini belirlemesi",
+      "Kırsaldan kente göçün ekonomik nedenleri",
+      "Doğa karşısında insanın küçüklüğü",
+      "Sanatçının toplumdan yalıtılmışlığı",
+      "Saray aşkının kuralları"
+     ],
+     "a": 0,
+     "e": "Frisch, insanın başkası hakkında edindiği sabit imgenin o kişiyi o imgeye dönüştürdüğünü gösterir; *Andorra* önyargının yıkıcı gücünü işleyen bir model oyundur. Kimlik ve imge sorunu Frisch'in romanlarında da (*Stiller*, *Homo faber*) önemlidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, öğrencilerin okuduğu bir metinde olayın doğrudan ortasından başladığını, kişilerin tanıtılmadığını, gündelik bir anın işlendiğini ve sonun okura açık bırakıldığını gösteriyor. Bu özelliklere sahip tür aşağıdakilerden hangisidir?",
+     "o": [
+      "Fabl",
+      "Novelle",
+      "Ballad",
+      "Kısa öykü (Kurzgeschichte)",
+      "Burjuva trajedisi"
+     ],
+     "a": 3,
+     "e": "Kurzgeschichte açık başlangıç, açık son, sıradan insanların yaşamından kesit ve yoğun, yalın dil ile tanınır; Almancada savaş sonrası Borchert ile yaygınlaşmıştır. Novelle ise tek bir olağanüstü olay etrafında kurulur ve genellikle kapalı bir yapıya sahiptir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen, Rilke'nin *Der Panther* şiirinin ilk dizelerini tahtaya yazıyor:\n*Sein Blick ist vom Vorübergehn der Stäbe*\n*so müd geworden, dass er nichts mehr hält.*\nÖğrencilerin, cümlenin dize sonunda bitmeyip bir sonraki dizeye taşmasını tanımlamaları isteniyor. Doğru terim aşağıdakilerden hangisidir?",
+     "o": [
+      "Ad aktarması (Metonymie)",
+      "Ses yinelemesi (Alliteration)",
+      "Söz başı yinelemesi (Anapher)",
+      "Sapmalı uyak (Kreuzreim)",
+      "Dize aşımı (Enjambement)"
+     ],
+     "a": 4,
+     "e": "Bir cümlenin ya da sözdizimsel birimin dize sonunda tamamlanmayıp sonraki dizeye geçmesi Enjambement'tır; burada *der Stäbe / so müd geworden* bağlantısı dize sınırını aşar. Anapher, ardışık dizelerin aynı sözcükle başlamasıdır.",
+     "l": 2
+    },
+    {
+     "q": "Bir yazma atölyesinde öğrenci Defne, Barok örnekleri model alarak bir sone yazmak istiyor. Öğretmenin ona anlatması gereken klasik sone biçimi aşağıdakilerden hangisidir?",
+     "o": [
+      "On dört dize: iki dörtlük (Quartette) ve iki üçlük (Terzette)",
+      "Altı dizelik dört kıta ve bir nakarat",
+      "Uyaksız, ölçüsüz serbest dizeler",
+      "Sekiz dizelik tek kıta",
+      "Üç dizelik tek kıta"
+     ],
+     "a": 0,
+     "e": "Sone on dört dizeden oluşur: iki dörtlük ve iki üçlük. Alman Barok sonelerinde genellikle Alexandriner ölçüsü kullanılmıştır (ör. Gryphius). Üç dizelik tek kıta Japon haikusunu çağrıştırır, sone değildir.",
+     "l": 1
+    },
+    {
+     "q": "Alman edebiyat dönemlerinin kronolojik sıralanışı aşağıdakilerden hangisinde doğru verilmiştir?",
+     "o": [
+      "Barok – Aydınlanma – Sturm und Drang – Weimar Klasiği – Romantizm",
+      "Aydınlanma – Barok – Romantizm – Sturm und Drang – Weimar Klasiği",
+      "Barok – Sturm und Drang – Aydınlanma – Romantizm – Weimar Klasiği",
+      "Romantizm – Barok – Aydınlanma – Weimar Klasiği – Sturm und Drang",
+      "Aydınlanma – Sturm und Drang – Barok – Weimar Klasiği – Romantizm"
+     ],
+     "a": 0,
+     "e": "Barok 17. yüzyıla, Aydınlanma 18. yüzyılın büyük bölümüne aittir; Sturm und Drang 1770'lerde Aydınlanma'nın içinden bir tepki olarak doğar; Weimar Klasiği Goethe'nin İtalya yolculuğundan sonra, Romantizm ise 18. yüzyılın son yıllarından itibaren gelişir.",
+     "l": 2
+    },
+    {
+     "q": "Goethe'nin şiiri üç 'doğal biçime' (Naturformen der Dichtung) ayırması aşağıdakilerden hangisini ifade eder?",
+     "o": [
+      "Ahd., Mhd. ve Nhd. dönemlerini",
+      "Barok, Klasik ve Romantik akımları",
+      "Epik (anlatan), lirik (coşkuyla duyuran) ve dramatik (kişileri konuşturan) temel tutumları",
+      "Sone, ballad ve fabl türlerini",
+      "Jambus, Trochäus ve Daktylus ölçülerini"
+     ],
+     "a": 2,
+     "e": "Goethe, *West-östlicher Divan* notlarında şiirin üç doğal biçimini 'açıkça anlatan' Epik, 'coşkuyla taşkın' Lyrik ve 'kişileri konuşturan' Dramatik olarak tanımlar. Somut türler (sone, ballad) bu temel tutumların tarihsel gerçekleşmeleridir.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmen, savaş sonrası dönemde Alman edebiyatında Nazi döneminin dilini terk edip yalın ve süssüz bir dil arayışını, 'sıfır noktası' (Stunde Null) ve 'yıkıntı edebiyatı' kavramlarıyla açıklıyor. Bu dönem için aşağıdakilerden hangisi doğru DEĞİLDİR?",
+     "o": [
+      "Gruppe 47 genç yazarları bir araya getirmiştir.",
+      "Propagandayla yıpranmış dilin arındırılması amaçlanmıştır.",
+      "Yaşanan yıkım ve suçluluk sorunu temel temalardandır.",
+      "Yazarlar savaşın yıkımını süslü, coşkulu ve kahramanlık dolu bir üslupla anlatmayı tercih etmiştir.",
+      "Kısa öykü bu dönemde öne çıkan türlerden biridir."
+     ],
+     "a": 3,
+     "e": "Savaş sonrası yazarlar (Borchert, Böll, Eich) propaganda dilinin yaldızlı söylemine karşı yalın, kuru ve gerçekçi bir dil benimsemiştir; 'Kahlschlag' (tıraşlama) edebiyatı terimi de bunu anlatır. Kahramanlık dolu süslü üslup bu dönemin ruhuna aykırıdır.",
      "l": 2
     }
    ]
@@ -1507,6 +2547,526 @@
      "a": 3,
      "e": "Kaygıyı azaltmak (Krashen'in duyuşsal süzgeci), konuşma için dilsel destek (Redemittel, Chunks) sağlamak ve akıcılık odaklı etkinliklerde hata düzeltmesini sonraya bırakmak hem iletişimsel yaklaşımın hem de ergen psikolojisinin gerekleridir. Topluluk önünde düzeltme ve not tehdidi kaygıyı artırır.",
      "l": 3
+    },
+    {
+     "q": "Öğretmen Ece Hanım derste neredeyse hiç konuşmuyor; renkli çubuklar ve renk kodlu ses tablolarıyla durumları gösteriyor, öğrencilerin yapıları kendileri bulmasını ve birbirlerini düzeltmesini bekliyor. Bu uygulama hangi yönteme aittir?",
+     "o": [
+      "Topluluk Dil Öğrenimi (Community Language Learning – Curran)",
+      "Telkin Yöntemi (Suggestopädie – Lozanov)",
+      "Sessiz Yol (Silent Way – Gattegno)",
+      "Dil Bilgisi-Çeviri Yöntemi",
+      "Tüm Fiziksel Tepki (TPR – Asher)"
+     ],
+     "a": 2,
+     "e": "Gattegno'nun Sessiz Yol'unda öğretmen az konuşur, Cuisenaire çubukları ve renkli tablolarla öğrencinin keşfetmesini, kendi kendini düzeltmesini ve özerkliğini ön plana çıkarır. TPR'de ise öğretmen sürekli komut verir.",
+     "l": 2
+    },
+    {
+     "q": "Bir dil kursunda dersler loş ışıklı, rahat koltuklu bir salonda yapılıyor; öğretmen uzun diyalogları arka planda klasik müzik eşliğinde ritmik biçimde okuyor, öğrencilere yeni kimlikler veriliyor. Bu uygulama hangi yöntemin özelliklerini taşır?",
+     "o": [
+      "Görev Odaklı Öğretim",
+      "Telkin Yöntemi (Suggestopädie)",
+      "Doğrudan Yöntem",
+      "Sessiz Yol",
+      "Kulak-Dil Alışkanlığı Yöntemi"
+     ],
+     "a": 1,
+     "e": "Lozanov'un yönteminde rahatlatıcı ortam, müzik eşliğinde 'konser okuması' ve yeni kimliklerle kaygı ve zihinsel engellerin azaltılması amaçlanır. Kulak-dil yöntemi ise kalıp alıştırması ve tekrar üzerine kuruludur.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenciler çember şeklinde oturuyor; bir öğrenci söylemek istediğini Türkçe fısıldıyor, arkasında duran öğretmen Almanca karşılığını söylüyor, öğrenci bunu tekrarlayıp kaydediyor. Ders sonunda kayıt üzerinden metin çözümlemesi yapılıyor. Bu yöntem aşağıdakilerden hangisidir?",
+     "o": [
+      "Telkin Yöntemi",
+      "Topluluk Dil Öğrenimi (Community Language Learning)",
+      "Doğrudan Yöntem",
+      "Tüm Fiziksel Tepki",
+      "Sessiz Yol"
+     ],
+     "a": 1,
+     "e": "Curran'ın yönteminde öğretmen bir danışman (Counselor) gibi davranır, öğrenciler grup içinde güven ortamında kendi iletişim ihtiyaçlarından yola çıkar; ana dil başlangıçta çeviri aracı olarak kullanılır. Doğrudan Yöntem ana dili tamamen dışlar.",
+     "l": 3
+    },
+    {
+     "q": "Krashen'in girdi varsayımına (Input-Hypothese) göre edinimin gerçekleşmesi için öğrencinin aldığı girdi nasıl olmalıdır?",
+     "o": [
+      "Ana dile çevrilerek sunulmalıdır.",
+      "Öğrencinin hiç anlamadığı özgün metinlerden oluşmalıdır.",
+      "Yalnız dil bilgisi kurallarını açıkça içermelidir.",
+      "Öğrencinin mevcut düzeyinin biraz üzerinde ama anlaşılabilir olmalıdır (i+1).",
+      "Öğrencinin düzeyinin çok altında olmalıdır ki kaygı oluşmasın."
+     ],
+     "a": 3,
+     "e": "Krashen'e göre edinim, öğrencinin şimdiki düzeyini (i) biraz aşan ama bağlam ve ön bilgiyle anlaşılabilen girdiyle (i+1) gerçekleşir. Hiç anlaşılmayan girdi edinime katkı sağlamaz; çok kolay girdi ise yeni bir şey öğretmez.",
+     "l": 2
+    },
+    {
+     "q": "Öğrenci Arda, yazılı sınavlarda dil bilgisini neredeyse hatasız kullanırken serbest konuşmada sürekli duraksıyor, her cümleden önce kuralları kafasında denetliyor ve akıcılığı bozuluyor. Krashen'in hangi varsayımı bu durumu en iyi açıklar?",
+     "o": [
+      "Denetleyici (Monitor) varsayımı: öğrenilmiş kural bilgisi yalnız zaman, dikkat ve kural bilgisi olduğunda bir denetleyici olarak işler; aşırı kullanımı akıcılığı engeller.",
+      "Duyuşsal süzgeç varsayımı: kaygı girdiyi engeller.",
+      "Çıktı varsayımı: üretim sırasında eksikler fark edilir.",
+      "Doğal sıra varsayımı: yapılar belirli bir sırayla edinilir.",
+      "Girdi varsayımı: anlaşılır girdi edinimi sağlar."
+     ],
+     "a": 0,
+     "e": "Krashen, bilinçli öğrenilen kuralların ancak sonradan düzeltme yapan bir 'monitor' olarak çalıştığını, aşırı kullanıcıların (Monitor-Überbenutzer) konuşmada akıcılığını yitirdiğini söyler. Çıktı varsayımı Krashen'e değil Swain'e aittir.",
+     "l": 3
+    },
+    {
+     "q": "Merrill Swain'in çıktı varsayımına (Output-Hypothese) göre öğrencinin konuşması ve yazmasının dil öğrenimine en önemli katkısı aşağıdakilerden hangisidir?",
+     "o": [
+      "Girdinin gereksiz hâle gelmesi",
+      "Hataların tamamen ortadan kalkması",
+      "Ana dil aktarımının engellenmesi",
+      "Üretim sırasında öğrencinin söylemek istediği ile söyleyebildiği arasındaki boşluğu fark etmesini ve dil biçimine yönelmesini sağlaması",
+      "Kaygıyı kendiliğinden yok etmesi"
+     ],
+     "a": 3,
+     "e": "Swain'e göre üretim, öğrenciyi anlamadan biçime yöneltir: Öğrenci eksiklerini fark eder (noticing), varsayımlarını sınar ve dil üzerine düşünür. Çıktı girdinin yerini almaz, onu tamamlar.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ahmet Bey, öğrencisinin bir mektup yazma görevinde tek başına zorlandığını görünce ona önce örnek bir metin, sonra kalıp ifadeler listesi veriyor; öğrenci ilerledikçe desteği adım adım geri çekiyor. Öğretmenin bu uygulaması aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "o": [
+      "Vygotsky'nin yakınsal gelişim alanında iskele kurma (Scaffolding)",
+      "Asher'in Tüm Fiziksel Tepki yöntemi",
+      "Davranışçı pekiştireç tarifesi",
+      "Krashen'in doğal sıra varsayımı",
+      "Selinker'in fosilleşme kavramı"
+     ],
+     "a": 0,
+     "e": "Öğrencinin tek başına yapamayıp yardımla başarabildiği alan yakınsal gelişim alanıdır; bu alanda geçici, giderek azaltılan destek 'iskele kurma' olarak adlandırılır. Amaç öğrencinin sonunda görevi bağımsız yapabilmesidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencisi Selin *der Schlüssel* sözcüğünü bir türlü aklında tutamıyor. Öğretmen ona sözcüğü Türkçe 'şişli' gibi sesçe benzeyen bir sözcükle ilişkilendirip zihinde canlı bir imge oluşturmasını öneriyor. Öğretmenin önerdiği öğrenme stratejisi aşağıdakilerden hangisidir?",
+     "o": [
+      "Sosyal-duyuşsal strateji",
+      "Telafi stratejisi",
+      "Sözcük alanı oluşturma",
+      "Metin özetleme stratejisi",
+      "Anahtar sözcük yöntemi (Schlüsselwortmethode) gibi bir bellek stratejisi (Mnemotechnik)"
+     ],
+     "a": 4,
+     "e": "Yabancı sözcüğü sesçe benzeyen ana dil sözcüğüne ve bir imgeye bağlamak, bellek stratejilerinden anahtar sözcük yöntemidir. Telafi stratejileri ise bilinmeyen bir sözcüğü konuşmada başka yollarla aşmaya yöneliktir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen öğrencilere bir gazete haberini iki dakikada okuyup haberin genel olarak ne hakkında olduğunu bir cümleyle söylemelerini istiyor. Bu etkinlik hangi okuma stilini hedefler?",
+     "o": [
+      "Ayrıntılı okuma (detailliertes Lesen)",
+      "Seçici okuma (selektives Lesen)",
+      "Eleştirel çeviri okuması",
+      "Genel okuma (globales Lesen)",
+      "Sesli okuma (lautes Lesen)"
+     ],
+     "a": 3,
+     "e": "Metnin ana fikrini ve konusunu kavramaya yönelik okuma globales Lesen'dir; ayrıntılara takılmadan hızlı okunur. Seçici okumada belirli bir bilgi (saat, ad, sayı) aranır.",
+     "l": 1
+    },
+    {
+     "q": "Bir dinleme etkinliğinde öğrenciler, bir radyo programını dinlerken öğretmenin dağıttığı tabloda konuşmacıların adlarını, yaşlarını ve hobilerini işaretliyor. Bu etkinlik dinleme sürecinin hangi aşamasına aittir?",
+     "o": [
+      "Dinleme öncesi (vor dem Hören)",
+      "Dinleme sonrası (nach dem Hören)",
+      "Dinleme sırası (während des Hörens)",
+      "Ön bilgi etkinleştirme",
+      "Ölçme sonrası değerlendirme"
+     ],
+     "a": 2,
+     "e": "Dinlerken doldurulan tablo, ızgara ya da işaretleme etkinlikleri dinleme sırası aşamasına aittir ve dikkati odaklar. Dinleme öncesinde beklenti ve ön bilgi oluşturulur; sonrasında ise içerik tartışılır ya da başka becerilere aktarılır.",
+     "l": 1
+    },
+    {
+     "q": "Öğrencilerin *eine Entscheidung machen* ve *eine Frage machen* gibi hatalar yaptığını gören öğretmen, sözcükleri tek tek değil *eine Entscheidung treffen, eine Frage stellen* biçiminde birlikte öğretmeye karar veriyor. Öğretmenin odaklandığı sözcük bilgisi boyutu aşağıdakilerden hangisidir?",
+     "o": [
+      "Eş seslilik",
+      "Eşdizimlilik (Kollokationen)",
+      "Sözcük türetme",
+      "Ses bilgisi",
+      "Yanlış eşler (falsche Freunde)"
+     ],
+     "a": 1,
+     "e": "Bazı ad-fiil birliktelikleri dilde kalıplaşmıştır ve ana dilden birebir aktarılamaz (Türkçe 'karar vermek' → Almanca *eine Entscheidung treffen*). Bu sözcük birliktelikleri eşdizimlilik olarak birlikte öğretilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen tahtada ve çalışma kâğıtlarında eril adları mavi, dişil adları kırmızı, nötr adları yeşil renkle; Akkusativ nesneleri de belirli bir işaretle gösteriyor. Öğretmenin kullandığı dil bilgisi öğretimi tekniği aşağıdakilerden hangisidir?",
+     "o": [
+      "Boşluk doldurma testi (Cloze)",
+      "Dil bilgisi-çeviri yöntemi",
+      "Tümdengelimli kural ezberi",
+      "Kalıp alıştırması (Pattern Drill)",
+      "Görsel ipuçlarına dayalı sinyal dil bilgisi (Signalgrammatik)"
+     ],
+     "a": 4,
+     "e": "Renk, ok, kutu gibi görsel sinyallerle cinsiyet, durum ya da cümle yapısının gösterilmesi Signalgrammatik olarak bilinir; özellikle görsel belleği destekler ve kuralların fark edilmesini kolaylaştırır.",
+     "l": 2
+    },
+    {
+     "q": "Öğrencilerin *Kiste* ve *Küste* sözcüklerini aynı söylediğini fark eden öğretmen, bu sorunu gidermek için öncelikle hangi etkinliği kullanmalıdır?",
+     "o": [
+      "Sözcüklerin Türkçe karşılıklarını yazdırma",
+      "[i] – [y] karşıtlığı içeren en küçük çiftlerle (Minimalpaare) ayırt etme ve söyleme çalışması",
+      "Sözcükleri alfabetik sıraya dizdirme",
+      "Uzun bir metni sessiz okutma",
+      "Dil bilgisi kuralını açıklama"
+     ],
+     "a": 1,
+     "e": "İki ses arasındaki tek farkın anlamı değiştirdiği çiftler (*Kiste/Küste, Tier/Tür*) önce işitsel ayırt etme, sonra söyleme çalışmasıyla kullanılır. Türkçede [y] (ü) bulunduğundan öğrencinin sorunu daha çok dikkat ve yazım-ses ilişkisiyle ilgilidir; en küçük çiftler bunu görünür kılar.",
+     "l": 1
+    },
+    {
+     "q": "Öğrenci *Gestern ich bin ins Kino gegangen.* diyor. Öğretmen *Gestern ...?* diyerek duraklıyor ve öğrencinin cümleyi kendisinin düzeltmesini bekliyor. Öğretmenin kullandığı düzeltme tekniği aşağıdakilerden hangisidir?",
+     "o": [
+      "Örtük yeniden söyleme (Recast)",
+      "Açık düzeltme (explizite Korrektur)",
+      "Akran değerlendirmesi",
+      "Ertelenmiş düzeltme",
+      "Öğrenciden doğru biçimi kendisinin üretmesini isteme (Elicitation)"
+     ],
+     "a": 4,
+     "e": "Öğretmen doğru biçimi vermiyor, hatanın bulunduğu noktaya kadar cümleyi tekrarlayıp öğrenciyi kendi kendini düzeltmeye yönlendiriyor; bu Elicitation'dır. Recast'ta öğretmen doğru biçimi kendisi söyler.",
+     "l": 2
+    },
+    {
+     "q": "Almanya'da yirmi yıldır yaşayan ve günlük hayatta akıcı konuşan bir yetişkin öğrencinin hâlâ *Ich habe gestern nach Hause gegangen* gibi aynı hataları tekrarladığı, ek öğretime rağmen bu hataların değişmediği görülüyor. Bu durum aşağıdaki kavramlardan hangisiyle açıklanır?",
+     "o": [
+      "Aşırı genelleme",
+      "Olumlu aktarım",
+      "Kod değiştirme",
+      "Sessiz dönem",
+      "Fosilleşme (Fossilisierung)"
+     ],
+     "a": 4,
+     "e": "Selinker'in ara dil kuramında, öğrencinin ara dilinde bazı yanlış biçimlerin uzun süre ve ek öğrenme çabasına rağmen kalıcılaşması fosilleşme olarak adlandırılır. Aşırı genelleme bir hata kaynağıdır; burada vurgulanan ise hatanın kalıcılığıdır.",
+     "l": 3
+    },
+    {
+     "q": "GER'deki 'aracılık' (Mediation) etkinliğine en uygun görev aşağıdakilerden hangisidir?",
+     "o": [
+      "Almanca bir sözcük listesini tekrar etmek",
+      "Bir Almanca metni yüksek sesle okumak",
+      "Bir Almanca şarkıyı ezberlemek",
+      "Almanca bir broşürdeki bilgileri Almanca bilmeyen bir arkadaşa Türkçe özetlemek",
+      "Almanca bir sınavda boşluk doldurmak"
+     ],
+     "a": 3,
+     "e": "Aracılık, dil kullanıcısının iki taraf arasında köprü kurarak anlamı aktarmasıdır; diller arası özetleme, açıklama ve yorumlama bu kapsamdadır. Yüksek sesle okuma ya da ezber aracılık değildir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Kann-Beschreibung'lardan hangisi GER'e göre A2 düzeyine en uygundur?",
+     "o": [
+      "Kendi ailesi, yaşadığı yer ve okulu hakkında basit cümlelerle bilgi verebilir.",
+      "Uzun ve zor metinlerdeki örtük anlamları sezebilir.",
+      "Akademik bir sunumu hiçbir hazırlık yapmadan akıcı biçimde sunabilir.",
+      "Karmaşık konularda ayrıntılı ve iyi yapılandırılmış metinler yazabilir.",
+      "Güncel bir konuda görüşünü savunup farklı seçeneklerin artı ve eksilerini açıklayabilir."
+     ],
+     "a": 0,
+     "e": "A2 temel kullanıcı düzeyidir; kendine ve yakın çevresine ilişkin basit ve doğrudan bilgi alışverişi beklenir. Görüş savunma ve seçeneklerin artı-eksilerini tartışma B2, örtük anlamı sezme C1 düzeyi tanımlarına yakındır.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen, öğrencilerinden Avrupa Dil Gelişim Dosyası'nın, öğrencinin dil öğrenme deneyimlerini, kültürlerarası karşılaşmalarını ve öz değerlendirmesini yazdığı bölümünü doldurmalarını istiyor. Bu bölüm aşağıdakilerden hangisidir?",
+     "o": [
+      "Seviye tespit sınavı (Einstufungstest)",
+      "Dil pasaportu (Sprachenpass)",
+      "Dil öyküsü (Sprachenbiografie)",
+      "Dosya (Dossier)",
+      "Bewertungsraster"
+     ],
+     "a": 2,
+     "e": "Sprachenbiografie öğrencinin öğrenme sürecini, hedeflerini ve öz değerlendirmesini yansıtır. Sprachenpass dil yeterliklerinin özetini ve belgelerini, Dossier ise öğrencinin ürünlerinden seçilmiş örnekleri içerir.",
+     "l": 2
+    },
+    {
+     "q": "Bir okulda 40 öğrencilik sınıflar için hazırlanan sözlü sınavın, her öğrenci için 30 dakika süren bire bir görüşme ve iki dinleyici gerektirdiği, bu yüzden uygulanamadığı görülüyor. Bu sınav en çok hangi ölçüt bakımından sorunludur?",
+     "o": [
+      "Güvenirlik (Reliabilität)",
+      "Nesnellik (Objektivität)",
+      "Ayırt edicilik",
+      "Kullanışlılık (Praktikabilität)",
+      "Geçerlik (Validität)"
+     ],
+     "a": 3,
+     "e": "Bir sınavın zaman, maliyet, personel ve uygulama kolaylığı bakımından gerçekçi olması kullanışlılıktır. Sınav içerik olarak konuşmayı iyi ölçebilir (geçerli olabilir), ancak koşullar elverişsiz olduğundan uygulanamaz.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen dönem boyunca ağırlıklı olarak konuşma ve dinleme becerilerini çalıştırmış, ancak dönem sonu sınavını tümüyle yazılı dil bilgisi sorularından oluşturmuştur. Bu sınav öncelikle hangi bakımdan sorunludur?",
+     "o": [
+      "Puanlayıcılar arası güvenirlik",
+      "Kullanışlılık",
+      "Nesnellik",
+      "Madde güçlüğü",
+      "Kapsam geçerliği (Inhaltsvalidität): sınav öğretilen ve hedeflenen becerileri temsil etmemektedir."
+     ],
+     "a": 4,
+     "e": "Kapsam geçerliği, sınavın öğretim hedeflerini ve içeriğini dengeli biçimde temsil etmesidir. Yazılı dil bilgisi soruları nesnel ve güvenilir puanlanabilir, ancak öğretilen sözlü becerileri ölçmediği için geçerlik sorunu vardır.",
+     "l": 3
+    },
+    {
+     "q": "Bir dil kursu, yeni kayıt olan öğrencileri uygun düzeydeki sınıflara yerleştirmek için kursun başında bir sınav uyguluyor. Bu sınavın türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Düzey belirleme / yerleştirme sınavı (Einstufungstest)",
+      "Başarı sınavı (Abschlusstest)",
+      "Biçimlendirici değerlendirme",
+      "Akran değerlendirmesi",
+      "Ürün dosyası"
+     ],
+     "a": 0,
+     "e": "Öğrencinin mevcut düzeyini belirleyip uygun gruba yerleştirmek için öğretimden önce yapılan sınav Einstufungstest'tir. Başarı sınavı ise öğretim sonunda kazanımları ölçer.",
+     "l": 1
+    },
+    {
+     "q": "Bir yazma görevini puanlarken 'göreve uygunluk', 'metin düzeni', 'sözcük çeşitliliği' ve 'dil bilgisel doğruluk' ölçütlerinin her birine ayrı puan veren dereceli puanlama anahtarının türü aşağıdakilerden hangisidir?",
+     "o": [
+      "Bütüncül dereceli puanlama anahtarı",
+      "Analitik dereceli puanlama anahtarı",
+      "Doğru-yanlış testi",
+      "C-Test",
+      "Kontrol listesi"
+     ],
+     "a": 1,
+     "e": "Analitik anahtar performansı ayrı ölçütlere böler ve her ölçüt için puan verir; bu, öğrenciye ayrıntılı geri bildirim sağlar. Bütüncül anahtarda ise metin tek bir genel izlenimle tek puan alır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Burcu Hanım, sınıfının Viyana'ya bir okul gezisi planlamasını istiyor: Öğrenciler Almanca web sitelerinden ulaşım ve konaklama bilgisi topluyor, bütçe hazırlıyor ve sonunda bir program sunuyor. Bu çalışma aşağıdaki yaklaşımlardan hangisine en uygundur?",
+     "o": [
+      "Eylem odaklı (handlungsorientiert) proje çalışması",
+      "Dil bilgisi-çeviri yöntemi",
+      "Sessiz Yol",
+      "Tümdengelimli kural öğretimi",
+      "Kalıp alıştırması"
+     ],
+     "a": 0,
+     "e": "Öğrenciler dili gerçek bir amaca ulaşmak için, birden çok beceriyi bütünleşik biçimde kullanarak uygulamaktadır; bu GER'in eylem odaklı yaklaşımının ve proje çalışmasının temel özelliğidir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen, öğrencilerinin her hafta ne öğrendiklerini, nerede zorlandıklarını ve gelecek hafta neye çalışacaklarını Almanca ya da Türkçe olarak not ettikleri bir defter tutmalarını istiyor. Bu uygulama öncelikle neyi geliştirmeyi amaçlar?",
+     "o": [
+      "Sesletimde doğruluğu",
+      "Öğretmenin sınıf yönetimindeki otoritesini",
+      "Öğrenen özerkliğini ve öğrenme üzerine düşünmeyi (Lernerautonomie, Reflexion)",
+      "Sınav kaygısını artırarak motivasyonu",
+      "Ezber yoluyla dil bilgisi kuralı edinimini"
+     ],
+     "a": 2,
+     "e": "Öğrenme günlüğü (Lerntagebuch) öğrencinin kendi öğrenme sürecini izlemesini, hedef koymasını ve strateji seçmesini sağlar; bu da öğrenen özerkliğini destekler.",
+     "l": 1
+    },
+    {
+     "q": "Bir Anadolu lisesinde biyoloji dersinin bazı konuları Almanca işleniyor; öğretmen hem konu içeriğini hem de konuya özgü Almanca terimleri ve dil yapılarını birlikte hedefliyor. Bu yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Dil bilgisi-çeviri yöntemi",
+      "Sessiz Yol",
+      "İçerik ve dil bütünleşik öğrenme (CLIL / bilingualer Sachfachunterricht)",
+      "Üçüncül dil didaktiği",
+      "Telkin Yöntemi"
+     ],
+     "a": 2,
+     "e": "CLIL'de yabancı dil, bir başka dersin içeriğini öğretmenin aracıdır; içerik ve dil hedefleri birlikte gözetilir. Üçüncül dil didaktiği ise önceden öğrenilen yabancı dilden (İngilizce) yararlanmayı vurgular.",
+     "l": 2
+    },
+    {
+     "q": "Almanya'daki öğrenci değişim programından dönen Ela, ev sahibi ailenin babasına ilk günden *du* dediğini ve bunun tuhaf karşılandığını anlatıyor. Öğretmen bu olayı sınıfta hitap biçimlerini karşılaştırmak ve kültürel farkları tartışmak için kullanıyor. Öğretmenin kullandığı yaklaşım ve teknik aşağıdakilerden hangisidir?",
+     "o": [
+      "Tümdengelimli dil bilgisi öğretimi",
+      "Kültürlerarası yaklaşımda kritik olay (critical incident) çözümlemesi",
+      "Bilişsel Landeskunde'de olgu ezberi",
+      "Sesbilgisel en küçük çift çalışması",
+      "Kalıp alıştırması"
+     ],
+     "a": 1,
+     "e": "Kültürlerarası bir yanlış anlamanın yaşandığı kısa olayların incelenmesi, öğrencinin farklı bakış açılarını anlamasını ve kendi kültürel varsayımlarının farkına varmasını sağlar. *du/Sie* ayrımı bunun için çok uygun bir örnektir.",
+     "l": 2
+    },
+    {
+     "q": "Landeskunde öğretiminde ülkenin başkentini, nüfusunu, nehirlerini, tarihî olaylarını ve ünlü kişilerini bilgi olarak aktarmayı öne çıkaran yaklaşım aşağıdakilerden hangisidir?",
+     "o": [
+      "Eylem odaklı proje çalışması",
+      "Bilişsel (kognitive) Landeskunde",
+      "DACH ilkesi",
+      "İletişimsel (kommunikative) Landeskunde",
+      "Kültürlerarası (interkulturelle) Landeskunde"
+     ],
+     "a": 1,
+     "e": "Bilişsel yaklaşım ülke bilgisini olgusal bilgiler ve sistemli bilgi birikimi olarak görür. İletişimsel yaklaşım gündelik yaşamda gereken bilgiye, kültürlerarası yaklaşım ise algı, karşılaştırma ve empatiye odaklanır.",
+     "l": 2
+    },
+    {
+     "q": "Bir ders kitabında 'aile', 'alışveriş', 'tatil' gibi konuların her ünitede yeniden ele alınıp her seferinde daha zengin sözcük ve yapılarla genişletilmesi hangi ilerleme (Progression) türüne örnektir?",
+     "o": [
+      "Döngüsel/sarmal ilerleme (zyklische Progression)",
+      "Yalnız dil bilgisine dayalı ilerleme",
+      "Doğrusal ilerleme (lineare Progression)",
+      "Rastgele ilerleme",
+      "Gerileyen ilerleme"
+     ],
+     "a": 0,
+     "e": "Doğrusal ilerlemede her konu bir kez ayrıntılı işlenip bırakılır. Döngüsel (sarmal) ilerlemede konular aralıklarla geri dönülerek derinleştirilir; bu, kalıcılığı ve tekrar fırsatlarını artırır.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Sinan Bey'in sınıfında bazı öğrenciler A1, bazıları B1 düzeyinde. Öğretmen aynı okuma metni için farklı güçlükte görevler hazırlıyor ve hızlı bitirenlere ek görevler veriyor. Öğretmenin uyguladığı ilke aşağıdakilerden hangisidir?",
+     "o": [
+      "İç farklılaştırma (Binnendifferenzierung)",
+      "Doğrudan Yöntem",
+      "Kalıp alıştırması",
+      "Tümdengelimli öğretim",
+      "Ertelenmiş düzeltme"
+     ],
+     "a": 0,
+     "e": "Aynı sınıf içinde öğrencilerin farklı düzey, hız ve ilgilerine göre görevleri çeşitlendirmek iç farklılaştırmadır. Bu, heterojen gruplarda her öğrencinin uygun güçlükte görevle çalışmasını sağlar.",
+     "l": 1
+    },
+    {
+     "q": "Yaratıcı yazma çalışmasında öğretmen, ilk satırda bir sözcük, ikincide iki, üçüncüde üç, dördüncüde dört ve son satırda yine bir sözcük olmak üzere toplam on bir sözcüklük kısa şiirler yazdırıyor. Bu yazma tekniği aşağıdakilerden hangisidir?",
+     "o": [
+      "Akrostiş",
+      "Haiku",
+      "Sone",
+      "Elfchen",
+      "Ballad"
+     ],
+     "a": 3,
+     "e": "Elfchen (on bircik) 1-2-3-4-1 sözcük düzeninde beş satırlık kısa bir şiir biçimidir; sınırlı sözcükle yaratıcı üretim sağladığı için başlangıç düzeyinde sık kullanılır. Haiku hece sayısına dayanır.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen öğrencileri ikişerli gruplara ayırıyor; A öğrencisinin kâğıdında tren saatleri, B öğrencisinin kâğıdında bilet fiyatları var. Öğrenciler kâğıtlarını göstermeden, Almanca soru sorarak eksik bilgileri tamamlıyor. Bu etkinliğin temel özelliği aşağıdakilerden hangisidir?",
+     "o": [
+      "Ana dile çeviri becerisini geliştirmesi",
+      "Öğretmen merkezli bir dil bilgisi sunumu olması",
+      "Kalıp alıştırmasıyla otomatikleşme sağlaması",
+      "Bilgi boşluğu (Informationslücke) sayesinde gerçek bir iletişim ihtiyacı yaratması",
+      "Yalnız yazma becerisini hedeflemesi"
+     ],
+     "a": 3,
+     "e": "Her öğrencinin ötekinde olmayan bilgiye sahip olması, sorulan soruları gerçek bilgi isteklerine dönüştürür; bu iletişimsel yaklaşımın temel tekniklerinden biridir.",
+     "l": 1
+    },
+    {
+     "q": "Michael Lewis'in sözlüksel yaklaşımı (Lexical Approach) dil öğretiminde aşağıdakilerden hangisini öne çıkarır?",
+     "o": [
+      "Konuşmadan önce uzun bir sessiz dönem geçirilmesini",
+      "Ana dilin derste hiç kullanılmamasını",
+      "Dil bilgisi kurallarının tümdengelimle ezberletilmesini",
+      "Hataların kesinlikle önlenmesini",
+      "Dilin büyük ölçüde hazır kalıplardan, eşdizimlerden ve sözcük öbeklerinden (Chunks) oluştuğunu ve bunların bütün olarak öğretilmesini"
+     ],
+     "a": 4,
+     "e": "Sözlüksel yaklaşıma göre dil 'sözcükleşmiş dil bilgisi' değil, 'dil bilgisi içeren sözcük öbekleri'dir; *Wie geht's?, Ich hätte gern...* gibi kalıplar akıcılığın temelidir.",
+     "l": 3
+    },
+    {
+     "q": "Öğretmen Ankara'daki bir sınıfta 'Almanya'da yaşam' konusunu işlerken sınıfı dört gruba bölüyor; her gruptan birer öğrenci 'okul', 'konut', 'ulaşım', 'serbest zaman' konularında uzman gruplarında çalışıp sonra ana gruplarına dönerek öğrendiklerini aktarıyor. Bu iş birlikli öğrenme tekniği aşağıdakilerden hangisidir?",
+     "o": [
+      "Kartopu (Schneeballmethode)",
+      "Beyin fırtınası",
+      "Rol oyunu",
+      "Akvaryum tartışması",
+      "Birleştirme (Gruppenpuzzle / Jigsaw)"
+     ],
+     "a": 4,
+     "e": "Gruppenpuzzle'da öğrenciler önce uzman gruplarında bir alt konuyu öğrenir, sonra ana gruba dönüp aktarır; her öğrenci bütünün bir parçasından sorumludur. Kartopu yönteminde ise bireysel düşünceler önce ikili, sonra dörtlü gruplarda birleştirilir.",
+     "l": 2
+    },
+    {
+     "q": "Almancada *Wo wohnst du?* ve *Wohnst du in Köln?* sorularının ezgisi (Intonation) için öğretmenin öğreteceği temel kural aşağıdakilerden hangisidir?",
+     "o": [
+      "Soru sözcüklü sorularda yükselir, evet-hayır sorularında alçalır.",
+      "Almancada ezgi anlam ayırt etmez.",
+      "Soru sözcüklü sorularda ezgi genellikle sonda alçalır; evet-hayır sorularında ise yükselir.",
+      "Her iki soru türünde de ezgi sonda alçalır.",
+      "Her iki soru türünde de ezgi sonda yükselir."
+     ],
+     "a": 2,
+     "e": "Standart Almancada W-Fragen düşen, Entscheidungsfragen yükselen ezgiyle söylenir. Türk öğrenciler bunu ana dillerindeki soru ezgisiyle karıştırabileceği için ezgi ayrıca çalıştırılmalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Bir öğretmenin dersi kaydedildiğinde 45 dakikalık dersin yaklaşık 35 dakikasında öğretmenin konuştuğu görülüyor. Bu durumla ilgili en doğru değerlendirme aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrenci konuşması yalnız sınavlarda gereklidir.",
+      "Öğretmen konuşma süresinin fazla olması öğrencilerin dil üretme fırsatlarını azaltır; eşli ve grup çalışmalarıyla öğrenci konuşma süresi artırılmalıdır.",
+      "Öğretmen ne kadar çok konuşursa öğrenciler o kadar çok öğrenir; durum idealdir.",
+      "Öğrenciler yalnız dinleyerek konuşmayı öğrenir.",
+      "Öğretmen konuşması dil öğretiminde hiçbir girdi sağlamaz."
+     ],
+     "a": 1,
+     "e": "Öğretmen dili önemli bir girdidir, ancak iletişimsel derslerde öğrencinin de anlamlı üretim yapması gerekir. Öğretmen konuşma süresinin (Lehrersprechzeit) aşırı olması öğrenci etkinliğini ve konuşma pratiğini kısıtlar.",
+     "l": 2
+    },
+    {
+     "q": "Aşağıdaki alıştırmalardan hangisi tek bir doğru yanıtı olan kapalı (geschlossene) bir alıştırmadır?",
+     "o": [
+      "Bir resim hakkında öykü yazma",
+      "Hafta sonu planları hakkında serbest konuşma",
+      "Bir konu üzerinde tartışma",
+      "Fiillerin doğru çekimli biçimiyle doldurulacak bir boşluk doldurma alıştırması",
+      "Bir mektuba kişisel yanıt yazma"
+     ],
+     "a": 3,
+     "e": "Kapalı alıştırmalarda yanıt önceden belirlidir ve doğru-yanlış olarak denetlenebilir. Açık alıştırmalarda öğrenci kendi içeriğini üretir; serbest konuşma ve yazma görevleri bu türdendir.",
+     "l": 1
+    },
+    {
+     "q": "Öğretmen kısa bir film sahnesini önce sesi kapalı izletiyor; öğrenciler kişilerin ne konuştuğunu tahmin edip diyalog yazıyor, sonra sahneyi sesli izleyerek tahminlerini karşılaştırıyor. Bu tekniğin temel amacı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğrencilerin dinleme becerisini tümüyle devre dışı bırakmak",
+      "Öğrencilerin ana dile çeviri yapmasını sağlamak",
+      "Görsel ipuçlarından yararlanarak tahmin, beklenti oluşturma ve dil üretimini teşvik etmek",
+      "Dil bilgisi kurallarını tümdengelimle sunmak",
+      "Filmi yalnız eğlence amacıyla kullanmak"
+     ],
+     "a": 2,
+     "e": "Sessiz izleme (Ton-aus-Methode) öğrencinin görsel bağlamdan anlam çıkarmasını, varsayım kurmasını ve bunları dille ifade etmesini sağlar; ardından gelen sesli izleme dinlemeyi amaçlı hâle getirir.",
+     "l": 2
+    },
+    {
+     "q": "Öğretmen *Ich packe meinen Koffer und nehme ... mit.* oyununu oynatıyor: Her öğrenci öncekilerin söylediği eşyaları sırayla tekrarlayıp yeni bir eşya ekliyor. Bu oyun öncelikle hangi amaca hizmet eder?",
+     "o": [
+      "Yazma becerisinin süreç odaklı gelişimine",
+      "Sesletimde vurgu kurallarının açıklanmasına",
+      "Sözcüklerin oyun içinde tekrar edilerek pekiştirilmesine ve Akkusativ yapısının kullanımına",
+      "Edebî tür bilgisine",
+      "Metin çözümlemesine"
+     ],
+     "a": 2,
+     "e": "Zincirleme bellek oyunu, sözcükleri eğlenceli ve anlamlı bir bağlamda defalarca tekrar ettirir; *mitnehmen* fiiliyle *einen Pullover, eine Jacke* gibi Akkusativ biçimleri de doğal olarak kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Deci ve Ryan'ın öz belirleme kuramına göre yabancı dil derslerinde içsel güdülenmeyi desteklemek için karşılanması gereken üç temel psikolojik gereksinim aşağıdakilerden hangisidir?",
+     "o": [
+      "Not, sıralama ve belge",
+      "Kaygı, baskı ve denetim",
+      "Ezber, tekrar ve sınav",
+      "Ödül, ceza ve rekabet",
+      "Özerklik, yeterlik ve ilişkili olma"
+     ],
+     "a": 4,
+     "e": "Öz belirleme kuramına göre öğrencinin seçim yapabilmesi (özerklik), başarabileceğini hissetmesi (yeterlik) ve gruba ait hissetmesi (ilişkili olma) içsel güdülenmeyi besler. Ödül ve ceza dışsal güdüleyicilerdir.",
+     "l": 3
+    },
+    {
+     "q": "Öğrenci Cem, İngilizce *become* sözcüğüne güvenerek *Ich bekomme Lehrer.* (Öğretmen olacağım) cümlesini kuruyor. Bu hatanın kaynağı aşağıdakilerden hangisidir?",
+     "o": [
+      "Daha önce öğrenilen yabancı dilden olumsuz aktarım: yanlış eşler (falsche Freunde)",
+      "Fosilleşmiş bir sesletim hatası",
+      "Bağlaşıklık araçlarının eksikliği",
+      "Kod değiştirme",
+      "Almancanın iç kurallarının aşırı genellenmesi"
+     ],
+     "a": 0,
+     "e": "*bekommen* Almancada 'almak, elde etmek' demektir; İngilizce *become* ile biçimce benzediği için yanlış eş oluşturur. Doğrusu *Ich werde Lehrer.* olmalıdır. Hata Almancanın kendi kuralından değil, İngilizceden aktarımdan kaynaklanır.",
+     "l": 1
     }
    ]
   }

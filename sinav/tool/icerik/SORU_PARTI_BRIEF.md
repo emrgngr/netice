@@ -13,6 +13,8 @@ Sana verilen her KONU için `content/ek/<konu_id>__<parti>.json` dosyası (parti
 - Önce konunun mevcut sorularını, özetini (`summary`, `mustKnow`) ve varsa anlatımını oku:
   `content/kaynak/<ders>.json` ve `assets/anlatim/<konu_id>.md`. Mevcut soruları TEKRARLAMA, yeni alt başlıklar ve açılar bul.
 - Her soruda TAM 5 farklı şık; doğru cevap yeri (a) A–E arasında dengeli (aynı harf üst üste 3'ten fazla değil).
+- Doğru şık en uzun şık OLMASIN: şıkları benzer uzunlukta yaz (doğru şık en uzun olan soru oranı %30'u geçmesin); bitirmeden betikle say.
+- Öncüllü (I, II, III) sorularda doğru cevap hep aynı kalıp olmasın ("I ve II" dışında da cevaplar olsun).
 - Zorluk l: 1 kolay, 2 orta, 3 zor; yaklaşık 1/3'er.
 - Açıklama (e) öğretici: doğru neden doğru, en güçlü çeldirici neden yanlış. Sayısal sorularda sonuç sayısı açıklamada geçsin.
 - `id` alanı YAZMA. Başka dosyaya dokunma, git çalıştırma, `uret.py` ve `ek.py birlestir` ÇALIŞTIRMA.
