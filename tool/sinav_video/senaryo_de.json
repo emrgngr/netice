@@ -4,7 +4,7 @@
   "bolum": "KAPITEL {0}",
   "kapak_alt": "Vorstellung und Anleitung",
   "kapak_rozet": "100.000+ FRAGEN",
-  "slogan": "Lesen. Lösen. Ergebnis sehen.",
+  "slogan": "Lesen. Lösen. Das Ergebnis sehen.",
   "maddeler": [
    "Kostenlos laden",
    "Kein Konto nötig",
@@ -21,7 +21,7 @@
    "teilweise",
    "nein"
   ],
-  "_kaynak": "4073ec4e51"
+  "_kaynak": "e12c183a57"
  },
  "kisa": [
   {
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "090ab79801"
+   "_kaynak": "39819880c2"
   },
   {
    "id": "k_ozet",
@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "Über 490 Themen, mehr als 100.000 Fragen",
+     "baslik": "490+ Themen, über 100.000 Fragen",
      "maddeler": [
-      "65.000+ eigene und 35.700+ Fragen aus offenen Quellen",
-      "Lehramt: Akademiye Giriş Sınavı und 25 Fachwissen-Fächer",
-      "LGS: Naturwissenschaften, Revolutionsgeschichte, Religionskunde",
+      "65.000+ eigene und 35.700+ Open-Source-Fragen",
+      "Lehramt: Akademie-Aufnahmeprüfung und 25 Fachwissen-Fächer",
+      "LGS: Naturwissenschaften, Revolutionsgeschichte, Religionskultur",
       "23 Sprachen im Fremdsprachentest"
      ],
-     "metin": "Die Fragendatenbank hat über siebenunddreißigtausend Fragen geknackt: über siebzehntausend eigene Fragen und dazu mehr als zwanzigtausend aus frei lizenzierten Quellen. Für die LGS, die Aufnahmeprüfung für weiterführende Schulen, gibt es Fen Bilimleri, İnkılap Tarihi und Din Kültürü. Für angehende Lehrkräfte kommen die Akademiye Giriş Sınavı des MEB und alle fünfundzwanzig Fächer des Fachwissenstests dazu. Und im Fremdsprachentest gibt es dreiundzwanzig Sprachen.",
+     "metin": "Die Fragendatenbank hat siebenunddreißigtausend überschritten; neben über siebzehntausend eigenen Fragen gibt es über zwanzigtausend Fragen aus offen lizenzierten Quellen. Für die LGS, die Aufnahmeprüfung für weiterführende Schulen, sind Naturwissenschaften, Revolutionsgeschichte und Religionskultur dazugekommen; für angehende Lehrkräfte die Akademie-Aufnahmeprüfung des Bildungsministeriums und alle fünfundzwanzig Fächer des Fachwissenstests für Lehrkräfte. Beim Fremdsprachen-Einstufungstest gibt es dreiundzwanzig Sprachen.",
      "isaretler": [
       {
        "kutu": [
@@ -491,7 +491,7 @@
         374,
         480
        ],
-       "kelime": "Fen Bilimleri",
+       "kelime": "Naturwissenschaften",
        "yazi": "Neu: Naturwissenschaften",
        "kutu_pc": [
         440,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "07124912e4"
+     "_kaynak": "2988c6c40d"
     },
     {
      "id": "d_ozet",
@@ -558,11 +558,11 @@
      "ekran_pc": "pc_80_konu_anlatimi",
      "baslik": "Ausführliche Themenerklärung",
      "maddeler": [
-      "Alle 498 Themen: fundiert, aber einfach erklärt",
+      "Bei allen 498 Themen akademisch, aber einfach erklärt",
       "Viele gelöste Beispiele, verschiedene Fragetypen",
       "Prüfungstipp am Ende jedes Abschnitts"
      ],
-     "metin": "Im Reiter Themenerklärung wird jedes Thema von vorn bis hinten erklärt, Abschnitt für Abschnitt. Über das Inhaltsverzeichnis springst du zu jedem Abschnitt, den du willst. In jedem Abschnitt findest du gelöste Beispiele und verschiedene Fragetypen. Der Prüfungstipp am Ende zeigt dir, wie das Thema in der Prüfung gefragt wird.",
+     "metin": "Im Reiter Themenerklärung wird jedes Thema von Anfang bis Ende, Abschnitt für Abschnitt erklärt. Über das Inhaltsverzeichnis springst du zu jedem beliebigen Abschnitt. In jedem Abschnitt gibt es gelöste Beispiele und verschiedene Fragetypen; der Prüfungstipp am Ende zeigt dir, wie das Thema in der Prüfung gefragt wird.",
      "isaretler": [
       {
        "kutu": [
@@ -571,7 +571,7 @@
         380,
         830
        ],
-       "kelime": "gelöste Beispiele",
+       "kelime": "gelöste",
        "yazi": "Gelöste Beispiele",
        "kutu_pc": [
         316,
@@ -581,7 +581,7 @@
        ]
       }
      ],
-     "_kaynak": "c32a0d7d5d"
+     "_kaynak": "d80835c5ac"
     },
     {
      "id": "d_mebi",
