@@ -1,0 +1,429 @@
+{
+ "son_kontrol": "2026-12-14T07:16:20+00:00",
+ "son_degisim": "2026-12-14T07:16:20+00:00",
+ "surum": 1,
+ "degisenler": [
+  "act",
+  "fr_bac",
+  "fr_brevet",
+  "in_gate",
+  "in_upsc",
+  "it_maturita",
+  "jp_kyotsu",
+  "kr_suneung",
+  "lgs",
+  "lsat",
+  "ru_ege",
+  "ru_oge",
+  "sat",
+  "uk_alevel",
+  "uk_gcse",
+  "us_ap"
+ ],
+ "dogrulandi": "2026-12-14",
+ "sinavlar": {
+  "act": {
+   "ad": "ACT (ABD)",
+   "tarih": "2027-02-27",
+   "basvuru": [
+    "",
+    "2027-01-22"
+   ],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "ACT",
+   "url": "https://www.act.org/content/act/en/products-and-services/the-act/registration.html",
+   "durum": "kesin"
+  },
+  "fr_bac": {
+   "ad": "Baccalauréat 2027 (philosophie)",
+   "tarih": "2027-06-14",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "Éducation nationale",
+   "url": "https://eduscol.education.gouv.fr/5697/dates-des-examens-2027",
+   "durum": "kesin"
+  },
+  "fr_brevet": {
+   "ad": "Diplôme national du brevet 2027",
+   "tarih": "2027-06-24",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "Éducation nationale",
+   "url": "https://eduscol.education.gouv.fr/5697/dates-des-examens-2027",
+   "durum": "kesin"
+  },
+  "in_gate": {
+   "ad": "GATE 2027 (6–21 Şubat)",
+   "tarih": "2027-02-06",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "2027-03-19",
+   "kurum": "IIT Madras",
+   "url": "https://gate2027.iitm.ac.in/important_dates",
+   "durum": "kesin"
+  },
+  "in_upsc": {
+   "ad": "UPSC Civil Services (Preliminary) 2027",
+   "tarih": "2027-05-23",
+   "basvuru": [
+    "2027-01-13",
+    "2027-02-02"
+   ],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "UPSC",
+   "url": "https://upsc.gov.in/examinations/exam-calendar",
+   "durum": "kesin"
+  },
+  "it_maturita": {
+   "ad": "Esame di Stato 2027 (prima prova)",
+   "tarih": "2027-06-16",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "MIM",
+   "url": "https://www.mim.gov.it/esami-di-stato",
+   "durum": "kesin"
+  },
+  "jp_kyotsu": {
+   "ad": "令和9年度 大学入学共通テスト",
+   "tarih": "2027-01-16",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "大学入試センター",
+   "url": "https://www.dnc.ac.jp/kyotsu/",
+   "durum": "kesin"
+  },
+  "kr_suneung": {
+   "ad": "2028학년도 수능",
+   "tarih": "2027-11-18",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "2027-12-10",
+   "kurum": "교육부 / KICE",
+   "url": "https://www.suneung.re.kr/",
+   "durum": "kesin"
+  },
+  "lgs": {
+   "ad": "2027 LGS merkezî sınav",
+   "tarih": "2027-06-13",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "MEB",
+   "url": "https://odsgm.meb.gov.tr/",
+   "durum": "kesin"
+  },
+  "lsat": {
+   "ad": "LSAT",
+   "tarih": "2027-01-13",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "LSAC",
+   "url": "https://www.lsac.org/lsat/register-lsat/test-dates-deadlines-score-release",
+   "durum": "kesin"
+  },
+  "ru_ege": {
+   "ad": "ЕГЭ-2027, основной период",
+   "tarih": "2027-06-01",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "Рособрнадзор",
+   "url": "https://obrnadzor.gov.ru/gia/gia-11/",
+   "durum": "taslak"
+  },
+  "ru_oge": {
+   "ad": "ОГЭ-2027, основной период",
+   "tarih": "2027-06-02",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "Рособрнадзор",
+   "url": "https://obrnadzor.gov.ru/gia/gia-9/",
+   "durum": "taslak"
+  },
+  "sat": {
+   "ad": "SAT",
+   "tarih": "2027-03-06",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "College Board",
+   "url": "https://satsuite.collegeboard.org/sat/dates-deadlines",
+   "durum": "kesin"
+  },
+  "uk_alevel": {
+   "ad": "A-Level June 2027 (10 Mayıs – 22 Haziran)",
+   "tarih": "2027-05-10",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "2027-08-12",
+   "kurum": "JCQ",
+   "url": "https://www.jcq.org.uk/exams-office/key-dates-and-timetables/",
+   "durum": "kesin"
+  },
+  "uk_gcse": {
+   "ad": "GCSE June 2027 (10 Mayıs – 18 Haziran)",
+   "tarih": "2027-05-10",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "2027-08-19",
+   "kurum": "JCQ",
+   "url": "https://www.jcq.org.uk/exams-office/key-dates-and-timetables/",
+   "durum": "kesin"
+  },
+  "us_ap": {
+   "ad": "AP Exams 2027 (3–14 Mayıs)",
+   "tarih": "2027-05-03",
+   "basvuru": [],
+   "gec": "",
+   "sonuc": "",
+   "kurum": "College Board",
+   "url": "https://apstudents.collegeboard.org/exam-calendar",
+   "durum": "kesin"
+  }
+ },
+ "surekli": {
+  "cambridge_b2": {
+   "kurum": "Cambridge English",
+   "url": "https://www.cambridgeenglish.org/find-a-centre/"
+  },
+  "cambridge_c1": {
+   "kurum": "Cambridge English",
+   "url": "https://www.cambridgeenglish.org/find-a-centre/"
+  },
+  "caple": {
+   "kurum": "CAPLE",
+   "url": "https://caple.letras.ulisboa.pt/"
+  },
+  "celi": {
+   "kurum": "CVCL Perugia",
+   "url": "https://www.cvcl.it/"
+  },
+  "celpe_bras": {
+   "kurum": "INEP",
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras"
+  },
+  "cils": {
+   "kurum": "Università per Stranieri di Siena",
+   "url": "https://cils.unistrasi.it/"
+  },
+  "cn_cet4": {
+   "kurum": "NEEA",
+   "url": "https://cet.neea.edu.cn/"
+  },
+  "cn_cet6": {
+   "kurum": "NEEA",
+   "url": "https://cet.neea.edu.cn/"
+  },
+  "dalf": {
+   "kurum": "France Éducation international",
+   "url": "https://www.france-education-international.fr/diplome/dalf"
+  },
+  "de_einbuergerung": {
+   "kurum": "BAMF",
+   "url": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung-node.html"
+  },
+  "dele": {
+   "kurum": "Instituto Cervantes",
+   "url": "https://examenes.cervantes.es/es/dele/fechas"
+  },
+  "delf": {
+   "kurum": "France Éducation international",
+   "url": "https://www.france-education-international.fr/diplome/delf-tout-public"
+  },
+  "duolingo_det": {
+   "kurum": "Duolingo",
+   "url": "https://englishtest.duolingo.com/"
+  },
+  "ehliyet": {
+   "kurum": "MEB",
+   "url": "https://www.meb.gov.tr/"
+  },
+  "eju": {
+   "kurum": "JASSO",
+   "url": "https://www.jasso.go.jp/ryugaku/eju/"
+  },
+  "fr_code": {
+   "kurum": "Sécurité routière",
+   "url": "https://www.securite-routiere.gouv.fr/passer-son-permis-de-conduire/epreuve-theorique-du-code-de-la-route"
+  },
+  "gmat": {
+   "kurum": "GMAC",
+   "url": "https://www.mba.com/exams/gmat-exam/register"
+  },
+  "goethe_b1": {
+   "kurum": "Goethe-Institut",
+   "url": "https://www.goethe.de/de/spr/kup/prf.html"
+  },
+  "goethe_b2": {
+   "kurum": "Goethe-Institut",
+   "url": "https://www.goethe.de/de/spr/kup/prf.html"
+  },
+  "goethe_c1": {
+   "kurum": "Goethe-Institut",
+   "url": "https://www.goethe.de/de/spr/kup/prf.html"
+  },
+  "gre": {
+   "kurum": "ETS",
+   "url": "https://www.ets.org/gre/test-takers/general-test/register.html"
+  },
+  "hsk": {
+   "kurum": "Chinese Testing International",
+   "url": "https://www.chinesetest.cn/"
+  },
+  "hskk": {
+   "kurum": "Chinese Testing International",
+   "url": "https://www.chinesetest.cn/"
+  },
+  "ielts_academic": {
+   "kurum": "IELTS",
+   "url": "https://ielts.org/take-a-test/booking-your-test"
+  },
+  "ielts_general": {
+   "kurum": "IELTS",
+   "url": "https://ielts.org/take-a-test/booking-your-test"
+  },
+  "jlpt_n1": {
+   "kurum": "JLPT",
+   "url": "https://www.jlpt.jp/e/application/overseas_list.html"
+  },
+  "jlpt_n2": {
+   "kurum": "JLPT",
+   "url": "https://www.jlpt.jp/e/application/overseas_list.html"
+  },
+  "jlpt_n3": {
+   "kurum": "JLPT",
+   "url": "https://www.jlpt.jp/e/application/overseas_list.html"
+  },
+  "jlpt_n4": {
+   "kurum": "JLPT",
+   "url": "https://www.jlpt.jp/e/application/overseas_list.html"
+  },
+  "jlpt_n5": {
+   "kurum": "JLPT",
+   "url": "https://www.jlpt.jp/e/application/overseas_list.html"
+  },
+  "jp_eiken": {
+   "kurum": "英検協会",
+   "url": "https://www.eiken.or.jp/eiken/schedule/"
+  },
+  "mcat": {
+   "kurum": "AAMC",
+   "url": "https://students-residents.aamc.org/mcat-scheduling-registration-and-score-release-dates"
+  },
+  "osd": {
+   "kurum": "ÖSD",
+   "url": "https://www.osd.at/"
+  },
+  "plida": {
+   "kurum": "Società Dante Alighieri",
+   "url": "https://plida.it/"
+  },
+  "pte_academic": {
+   "kurum": "Pearson",
+   "url": "https://www.pearsonpte.com/book-now"
+  },
+  "siele": {
+   "kurum": "SIELE",
+   "url": "https://siele.org/"
+  },
+  "tcf": {
+   "kurum": "France Éducation international",
+   "url": "https://www.france-education-international.fr/test/tcf-tout-public"
+  },
+  "tef": {
+   "kurum": "CCI Paris Île-de-France",
+   "url": "https://www.lefrancaisdesaffaires.fr/"
+  },
+  "telc_b2": {
+   "kurum": "telc",
+   "url": "https://www.telc.net/"
+  },
+  "testas": {
+   "kurum": "TestAS",
+   "url": "https://www.testas.de/"
+  },
+  "testdaf": {
+   "kurum": "TestDaF-Institut",
+   "url": "https://www.testdaf.de/"
+  },
+  "toefl_ibt": {
+   "kurum": "ETS",
+   "url": "https://www.ets.org/toefl/test-takers/ibt/register.html"
+  },
+  "toefl_itp": {
+   "kurum": "ETS",
+   "url": "https://www.ets.org/toefl/itp.html"
+  },
+  "toeic": {
+   "kurum": "ETS",
+   "url": "https://www.ets.org/toeic.html"
+  },
+  "topik_1": {
+   "kurum": "NIIED",
+   "url": "https://www.topik.go.kr/"
+  },
+  "topik_2": {
+   "kurum": "NIIED",
+   "url": "https://www.topik.go.kr/"
+  },
+  "us_citizenship": {
+   "kurum": "USCIS",
+   "url": "https://www.uscis.gov/citizenship"
+  },
+  "us_ged": {
+   "kurum": "GED Testing Service",
+   "url": "https://ged.com/"
+  }
+ },
+ "izler": {
+  "https://apstudents.collegeboard.org/exam-calendar": "76d07a437a87f092",
+  "https://caple.letras.ulisboa.pt/": "3bbd2f9c034fd6df",
+  "https://cet.neea.edu.cn/": "54abc10f820220f6",
+  "https://cils.unistrasi.it/": "da39a3ee5e6b4b0d",
+  "https://englishtest.duolingo.com/": "da39a3ee5e6b4b0d",
+  "https://examenes.cervantes.es/es/dele/fechas": "da39a3ee5e6b4b0d",
+  "https://gate2027.iitm.ac.in/important_dates": "da39a3ee5e6b4b0d",
+  "https://ielts.org/take-a-test/booking-your-test": "da39a3ee5e6b4b0d",
+  "https://odsgm.meb.gov.tr/": "b6106ba79b140e29",
+  "https://plida.it/": "da39a3ee5e6b4b0d",
+  "https://satsuite.collegeboard.org/sat/dates-deadlines": "5fe18d1dc9950e5f",
+  "https://siele.org/": "da39a3ee5e6b4b0d",
+  "https://students-residents.aamc.org/mcat-scheduling-registration-and-score-release-dates": "da39a3ee5e6b4b0d",
+  "https://upsc.gov.in/examinations/exam-calendar": "8acbc7165adde966",
+  "https://www.act.org/content/act/en/products-and-services/the-act/registration.html": "da39a3ee5e6b4b0d",
+  "https://www.cambridgeenglish.org/find-a-centre/": "da39a3ee5e6b4b0d",
+  "https://www.chinesetest.cn/": "da39a3ee5e6b4b0d",
+  "https://www.dnc.ac.jp/kyotsu/": "da39a3ee5e6b4b0d",
+  "https://www.eiken.or.jp/eiken/schedule/": "741ebfe7c315009a",
+  "https://www.ets.org/gre/test-takers/general-test/register.html": "da39a3ee5e6b4b0d",
+  "https://www.ets.org/toefl/itp.html": "da39a3ee5e6b4b0d",
+  "https://www.ets.org/toefl/test-takers/ibt/register.html": "da39a3ee5e6b4b0d",
+  "https://www.ets.org/toeic.html": "da39a3ee5e6b4b0d",
+  "https://www.france-education-international.fr/diplome/dalf": "da39a3ee5e6b4b0d",
+  "https://www.france-education-international.fr/diplome/delf-tout-public": "da39a3ee5e6b4b0d",
+  "https://www.france-education-international.fr/test/tcf-tout-public": "da39a3ee5e6b4b0d",
+  "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras": "da39a3ee5e6b4b0d",
+  "https://www.jasso.go.jp/ryugaku/eju/": "1d40428bd69ae58f",
+  "https://www.jlpt.jp/e/application/overseas_list.html": "da39a3ee5e6b4b0d",
+  "https://www.lefrancaisdesaffaires.fr/": "e64dec91bbcbf126",
+  "https://www.lsac.org/lsat/register-lsat/test-dates-deadlines-score-release": "f31f5b407a2bda2e",
+  "https://www.mba.com/exams/gmat-exam/register": "da39a3ee5e6b4b0d",
+  "https://www.meb.gov.tr/": "0c061da182892506",
+  "https://www.osd.at/": "da39a3ee5e6b4b0d",
+  "https://www.pearsonpte.com/book-now": "da39a3ee5e6b4b0d",
+  "https://www.suneung.re.kr/": "da39a3ee5e6b4b0d",
+  "https://www.telc.net/": "a84e3c699a32e033",
+  "https://www.testas.de/": "62f0295f82c4d2d6",
+  "https://www.testdaf.de/": "1e59f45875ca5ad5",
+  "https://www.topik.go.kr/": "da39a3ee5e6b4b0d",
+  "https://www.uscis.gov/citizenship": "da39a3ee5e6b4b0d"
+ }
+}
