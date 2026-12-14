@@ -37,6 +37,8 @@ final _pair = RegExp(r'(?<!\d)(\d{1,3})\s*[.)\-:–]?\s*([A-Ha-h])(?![A-Za-zÇĞ
 final _compact = RegExp(r'(?<![A-Za-zÇĞİÖŞÜçğıöşü])([A-H]{5,})(?![A-Za-zÇĞİÖŞÜçğıöşü])');
 // "1-5 Hareket", "6 – 10: Kuvvet"
 final _range = RegExp(r'^\s*(\d{1,3})\s*[-–]\s*(\d{1,3})\s*[:.)\-–|]?\s+([^\d|].{2,}?)\s*$');
+// "11. soru | 3. hafta | Suç teorisi" (tek soruluk konu satırı)
+final _single = RegExp(r'^\s*(\d{1,3})\s*\.?\s*(?:soru|question)\b\s*[|:]?\s*(.{3,})$', caseSensitive: false);
 
 /// Cevap anahtarı belgesinin yazısını çözer. Her kitapçığın cevaplarını ve
 /// varsa soru–konu dağılımını döndürür. [choices] dışındaki şıklar yok sayılır.
@@ -161,6 +163,13 @@ KeyImport parseKeyText(String text, {required int questions, required int choice
       }
     }
 
+    // Tek soruluk konu satırı: "11. soru | 3. hafta | Suç teorisi | 1".
+    final single = _single.firstMatch(line);
+    if (single != null) {
+      topic(int.parse(single.group(1)!), single.group(2)!);
+      continue;
+    }
+
     // "1-A 2-C 3-B" ya da "1. C Hareket".
     final pairs = _pair.allMatches(line).toList();
     if (pairs.isNotEmpty) {
@@ -187,13 +196,20 @@ KeyImport parseKeyText(String text, {required int questions, required int choice
 }
 
 String? _cleanTopic(String raw) {
-  var t = raw.replaceAll('|', ' ').replaceAll(RegExp(r'\s+'), ' ').trim();
+  // Konu tablosundaki "Adet" sütunu ("… | 5") ve baştaki "sorular" sözcüğü konu değildir.
+  var t = raw.replaceFirst(RegExp(r'\|\s*\d{1,3}\s*$'), '').replaceFirst(RegExp(r'^\s*\|?\s*(?:sorular|soru|questions?)\b', caseSensitive: false), '');
+  t = t.replaceAll('|', ' ').replaceAll(RegExp(r'\s+'), ' ').trim();
   t = t.replaceAll(RegExp(r'^[\s:;,.\-–)]+|[\s:;,\-–]+$'), '').trim();
   // Yalnız harf/sayı artığı (ör. başka sütunun şıkkı) konu değildir.
   if (t.length < 3 || !RegExp(r'[A-Za-zÇĞİÖŞÜçğıöşü]{3,}').hasMatch(t)) return null;
   if (RegExp(r'^(?:[A-Ha-h]\s+)+[A-Ha-h]?$').hasMatch(t)) return null;
   return t;
 }
+
+/// Belgedeki konular sınavın (A kitapçığının) soru numaralarıyla mı yazılmış:
+/// yalnız B (C…) kitapçığının anahtarını içeren belgenin konu tablosu o
+/// kitapçığın sırasıyladır ve A'nın sorularına yerleştirilmez.
+bool topicsFit(KeyImport r) => r.topics.isNotEmpty && (r.keys.isEmpty || r.keys.containsKey(0));
 
 /// Konu dağılımını "1-5 Hareket" satırlarına çevirir (Kazanımlar kutusu için).
 String topicsToRanges(Map<int, String> topics, int questions) {

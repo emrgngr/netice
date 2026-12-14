@@ -137,7 +137,9 @@ class _NewExamScreenState extends State<NewExamScreen> {
         final empty = List.generate(_count, (i) => _keys[e.key][i]).indexOf(null);
         _cursors[e.key] = empty < 0 ? _count - 1 : empty;
       }
-      if (r.topics.isNotEmpty) _outcomes.text = topicsToRanges(r.topics, _count);
+      // Yalnız B (C…) kitapçığının belgesindeki konu tablosu o kitapçığın
+      // numaralarıyla yazılmıştır; A'nın (sınavın) sorularına yerleştirilmez.
+      if (topicsFit(r)) _outcomes.text = topicsToRanges(r.topics, _count);
       _bk = r.keys.keys.isEmpty ? _bk : r.keys.keys.reduce((a, b) => a < b ? a : b).clamp(0, _booklets - 1);
     });
     final parts = [
@@ -148,7 +150,7 @@ class _NewExamScreenState extends State<NewExamScreen> {
       context,
       [
         if (parts.isNotEmpty) tr('Okunan cevaplar: {0}.', [parts.join(', ')]),
-        if (r.topics.isNotEmpty) tr('{0} sorunun konusu Kazanımlar bölümüne yerleştirildi.', [r.topics.length]),
+        if (topicsFit(r)) tr('{0} sorunun konusu Kazanımlar bölümüne yerleştirildi.', [r.topics.length]),
         tr('Lütfen kontrol edin.'),
       ].join(' '),
     );
