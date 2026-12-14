@@ -181,27 +181,28 @@ def main():
     os.makedirs(HAP, exist_ok=True)
     os.makedirs(SOZ, exist_ok=True)
     toplam, soz = 0, []
+    kartlar_konu = {}
     for k in liste:
         kid = k['id']
         path = os.path.join(a.metin, kid + '.txt')
-        hedef = kid if kid in tops else None
+        hedef = k.get('konu') or kid
         if kid == 'km_afet':
             hedef = 'km_sivil_savunma'
-        if not hedef or not os.path.exists(path):
-            print('ATLANDI', kid)
+        if hedef not in tops or not os.path.exists(path):
+            print('ATLANDI', kid, '(konu yazılmamış)' if hedef not in tops else '(metin yok)')
             continue
-        ad = kisa.get(kid) or kisa.get(hedef) or k.get('no') or kid
+        ad = k.get('kisa') or kisa.get(kid) or kisa.get(hedef) or k.get('no') or kid
         if kid == 'km_afet':
             ad = 'AFAD K.'
-        mevcut = tops[hedef].get('haps', [])
-        hp = os.path.join(HAP, hedef + '.json')
-        onceki = json.load(open(hp, encoding='utf-8')) if kid == 'km_afet' and os.path.exists(hp) else []
-        kk = kimlik(onceki + kartlar(path, ad, mevcut + onceki), hedef)
-        with open(hp, 'w', encoding='utf-8') as f:
-            json.dump(kk, f, ensure_ascii=False, indent=0)
-            f.write('\n')
-        toplam += len(kk) - len(onceki)
+        onceki = kartlar_konu.setdefault(hedef, [])
+        yeni = kartlar(path, ad, tops[hedef].get('haps', []) + onceki)
+        onceki += yeni
+        toplam += len(yeni)
         soz += terimler(path, hedef, ad, k['grup'])
+    for hedef, kk in kartlar_konu.items():
+        with open(os.path.join(HAP, hedef + '.json'), 'w', encoding='utf-8') as f:
+            json.dump(kimlik(kk, hedef), f, ensure_ascii=False, indent=0)
+            f.write('\n')
     # Aynı alanda aynı terim bir kez (kanun önce gelir: liste sırası).
     seen, tekil = set(), []
     for t in soz:
