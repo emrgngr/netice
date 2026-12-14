@@ -58,6 +58,8 @@ import 'package:netice/ui/onboarding_screen.dart';
 import 'package:netice/ui/pro_screen.dart';
 import 'package:netice/ui/profile_screen.dart';
 import 'package:netice/ui/scan_screen.dart';
+import 'package:netice/ui/unread_scans.dart';
+import 'package:netice/omr/scan_diagnosis.dart';
 import 'package:netice/ui/school_offer_screen.dart';
 import 'package:netice/ui/school_screen.dart';
 import 'package:netice/ui/settings_screen.dart';
@@ -626,6 +628,30 @@ void main() {
           'tekrar': find.text(tr('Kişiye özel tekrar testi')).last,
           'telafi': find.text(tr('Eşdeğer telafi sınavı')).last,
         }, then: () async => tester.tap(find.byIcon(Icons.more_vert).first));
+    // Okunamayan kâğıtlar: nedenler, ne yapmalı, tümünü yeniden oku.
+    await tester.runAsync(() async {
+      final gri = img.Image(width: 420, height: 594, numChannels: 3);
+      img.fill(gri, color: img.ColorRgb8(236, 236, 232));
+      final jpg = img.encodeJpg(gri, quality: 60);
+      for (final (src, c) in [
+        ('tarama_9A.pdf · s.4', ScanCause.blurry),
+        ('tarama_9A.pdf · s.9', ScanCause.blurry),
+        ('tarama_9A.pdf · s.12', ScanCause.faint),
+        ('tarama_9A.pdf · s.15', ScanCause.cornersMissing),
+        ('IMG_2041.jpg', ScanCause.tooDark),
+      ]) {
+        await store.addUnreadScan('demo_exam', src, tr(c.title), cause: c.name, jpeg: jpg);
+      }
+    });
+    await scene('72_okunamayan', const UnreadScansScreen(), () => {
+          'nedenler': find.text(tr('Neden okunamadı?')).first,
+          'yeniden': find.text(tr(ScanCause.blurry.title)).first,
+        });
+    await scene('73_son_sinavlar', const HomeScreen(), () => {
+          'baslik': find.text(tr('Son sınavlar')).first,
+          'gorunum': find.byType(SegmentedButton<String>).first,
+        }, then: () => scrollTo(find.text(tr('Son sınavlar')).first, center: 150));
+    store.unreadScans.clear();
 
     // Kütüphane klasörleri: her konu için bir not klasörü.
     final topics = (d['konular'] as List).cast<String>();

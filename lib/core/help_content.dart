@@ -152,8 +152,19 @@ List<GuideSection> get guideSections => <GuideSection>[
       tr('Belirsiz (iki şık işaretli veya çok silik) sorular sarı uyarıyla gösterilir; dokunarak düzeltebilirsiniz.'),
       tr('Eşleşmeyen kâğıtta öğrenciyi listeden seçin.'),
     ]),
+    GuideTopic(tr('Okunamayan kâğıtlar'), [
+      tr('Okunamayan her kâğıt görüntüsüyle saklanır ve yanında nedeni yazar: bulanık, soluk, çok karanlık, köşe kareleri bulunamadı ya da boş sayfa.'),
+      tr('Her nedenin altında ne yapmanız gerektiği, ölçülen değer ve köşe kareleri haritası görünür. Bir nedene dokunursanız yalnız o nedenle okunamayan kâğıtlar listelenir.'),
+      tr('"Tümünü yeniden oku" kâğıtları dört yönde yeniden okumayı dener. Okunamayan kâğıdı açıp cevaplarını elle de girebilirsiniz; elle girişte kitapçık türünü seçmek zorunludur.'),
+      tr('Kâğıt başka bir öğrenciye eşleştiyse "Form bu öğrenciye aittir" ile doğru öğrenciye verin.'),
+    ], tip: tr('Kitapçık türü boş ya da çift işaretli kâğıtlar ve aynı cevap anahtarına sahip kitapçıklar (ör. B ile G) için uyarı çıkar; bu kâğıtlar kontrol listesine düşer.')),
   ]),
   GuideSection(tr('Sonuçlar ve raporlar'), 'report', [
+    GuideTopic(tr('Son sınavlar: Tümü, Sınıflar, Dersler'), [
+      tr('Ana sayfadaki Son sınavlar bölümünü üç biçimde görebilirsiniz: Tümü (her sınav ayrı kart), Sınıflar (sınıfa göre gruplu) ve Dersler (aynı dersin bütün şubeleri tek kartta).'),
+      tr('Ders kartında sınıf sayısı, okunan kâğıt, kontrol bekleyenler ve ortalama görünür; karta dokununca şubeler açılır.'),
+      tr('En yeni, ada göre, ortalamaya göre ya da kontrol bekleyene göre sıralayın; tarih aralığı ve duruma göre süzün. Arama kutusuyla sınav adı, sınıf ya da ders bulun.'),
+    ], tip: tr('Seçtiğiniz görünüm ve sıralama saklanır; uygulamayı yeniden açtığınızda aynı düzende gelir.')),
     GuideTopic(tr('Sınav raporu'), [
       tr('Sınav ekranındaki "Analiz" bölümünde ortalama, başarı dağılımı, soru analizi ve kazanım başarısı görünür.'),
       tr('"Sınav raporu" tüm bunları resmi formatta, yazdırılabilir şekilde verir.'),
