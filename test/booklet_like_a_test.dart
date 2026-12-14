@@ -38,6 +38,33 @@ void main() {
     expect(base().bookletsLikeA, isEmpty);
   });
 
+  test('8 kitapçıkta aynı anahtarlı her çift bulunur (ör. B = G)', () {
+    // A–H: her kitapçığın anahtarı farklı, yalnız G yanlışlıkla B'nin aynısı.
+    const keys = [
+      'BCDEABCDEABCDEABCDEA', // B
+      'CDEABCDEABCDEABCDEAB', // C
+      'DEABCDEABCDEABCDEABC', // D
+      'EABCDEABCDEABCDEABCD', // E
+      'AAAAABBBBBCCCCCDDDDD', // F
+      'BCDEABCDEABCDEABCDEA', // G = B
+      'EEEEEDDDDDCCCCCBBBBB', // H
+    ];
+    final e = base().copyWith(
+      bookletOrders: [for (var b = 1; b < 8; b++) [for (var i = 0; i < 20; i++) i]],
+      bookletKeys: [for (final k in keys) setsOf(k)],
+    );
+    expect(e.bookletCount, 8);
+    expect(e.sameKeyBooklets, [
+      [1, 6]
+    ]);
+    // Anahtarsız (A ile aynı) kitapçıklar A ile birlikte bir grup olur.
+    final none = base().copyWith(bookletOrders: [for (var b = 1; b < 8; b++) [for (var i = 0; i < 20; i++) i]]);
+    expect(none.sameKeyBooklets, [
+      [0, 1, 2, 3, 4, 5, 6, 7]
+    ]);
+    expect(withB(base(), bKey).sameKeyBooklets, isEmpty);
+  });
+
   test('kendi anahtarı olan B kâğıdı B anahtarıyla puanlanır', () {
     final e = withB(base(), bKey);
     final sheet = Sheet(examId: e.id, booklet: 1, answers: [for (final c in bKey.split('')) a(c)]);
