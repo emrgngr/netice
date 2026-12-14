@@ -473,6 +473,370 @@
      "a": 1,
      "e": "те (onlar) ile съм fiilinin üçüncü çoğul biçimi са kullanılır.",
      "l": 1
+    },
+    {
+     "q": "Ти ---- от Пловдив, нали?",
+     "o": [
+      "съм",
+      "си",
+      "е",
+      "сме",
+      "са"
+     ],
+     "a": 1,
+     "e": "Özne ти (sen) ikinci tekil kişidir; съм fiilinin bu kişideki biçimi си'dir: Ти си от Пловдив 'Sen Filibelisin'. съм 'ben', е 'o', сме 'biz', са 'onlar' içindir.",
+     "l": 1
+    },
+    {
+     "q": "Те ---- английски и немски.",
+     "o": [
+      "говори",
+      "говорят",
+      "говоря",
+      "говорим",
+      "говориш"
+     ],
+     "a": 1,
+     "e": "Те (onlar) üçüncü çoğul kişidir: говорят 'konuşuyorlar'. говоря 'ben', говориш 'sen', говори 'o', говорим 'biz' biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "---- е много голям и красив.",
+     "o": [
+      "Града",
+      "Градо",
+      "Градта",
+      "Градове",
+      "Градът"
+     ],
+     "a": 4,
+     "e": "Eril tekil isimler özne olduğunda tam tanımlık -ът alır: градът. Kısa tanımlık -а (града) özne dışındaki görevlerde kullanılır; градове belirsiz çoğuldur ve е голям ile uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Отвори ----, моля.",
+     "o": [
+      "прозорецът",
+      "прозорецо",
+      "прозореца",
+      "прозорецта",
+      "прозорецата"
+     ],
+     "a": 2,
+     "e": "Eril isim nesne olduğunda kısa tanımlık -а/-я alır: прозорец → прозореца. Tam tanımlık -ът (прозорецът) yalnızca özne için kullanılır; -о, -та biçimleri nötr ve dişil tanımlıklardır.",
+     "l": 3
+    },
+    {
+     "q": "---- пеят в хора.",
+     "o": [
+      "Момичето",
+      "Момичетат",
+      "Момичеята",
+      "Момичетата",
+      "Момичетото"
+     ],
+     "a": 3,
+     "e": "Fiil çoğuldur (пеят 'şarkı söylüyorlar'); момиче nötr ismin çoğulu момичета, belirli biçimi момичетата'dır. Момичето tekildir ve пеят ile uyuşmaz; diğerleri yanlış biçimlerdir.",
+     "l": 2
+    },
+    {
+     "q": "---- къща е на брега на морето.",
+     "o": [
+      "Голямата",
+      "Големият",
+      "Голямото",
+      "Големите",
+      "Голямия"
+     ],
+     "a": 0,
+     "e": "Sıfat + isim öbeğinde tanımlık sıfata eklenir ve isimle uyumlu olur; къща dişil olduğundan голямата къща. Големият/голямия eril, голямото nötr, големите çoğul biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "---- студент е от Варна.",
+     "o": [
+      "Новият",
+      "Новия",
+      "Новата",
+      "Новото",
+      "Новите"
+     ],
+     "a": 0,
+     "e": "Eril sıfat özne öbeğinin başında olduğunda tam tanımlık alır: новият студент. Новия kısa biçimdir ve özne dışında kullanılır; новата dişil, новото nötr, новите çoğuldur.",
+     "l": 3
+    },
+    {
+     "q": "Обичам ----. (Seni seviyorum.)",
+     "o": [
+      "ти",
+      "твой",
+      "твоя",
+      "те",
+      "си"
+     ],
+     "a": 3,
+     "e": "'Seni' nesne olduğu için kısa belirtme zamiri те gelir. ти yönelme (sana) ya da yalın hâldir; твой/твоя iyelik 'senin' demektir; си dönüşlü klitiktir.",
+     "l": 2
+    },
+    {
+     "q": "Днес е ---- от вчера. (Bugün dünden daha soğuk.)",
+     "o": [
+      "най-студено",
+      "студено",
+      "по-студен",
+      "по-студена",
+      "по-студено"
+     ],
+     "a": 4,
+     "e": "Karşılaştırma по- ön ekiyle yapılır ve hava durumu nötr biçimle anlatılır: по-студено е. Най-студено üstünlük derecesidir; по-студен eril, по-студена dişil biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "Мъжът, ---- живее до нас, е лекар.",
+     "o": [
+      "която",
+      "което",
+      "които",
+      "който",
+      "кой"
+     ],
+     "a": 3,
+     "e": "İlgi zamiri cinsiyetini öncülünden alır; мъжът eril olduğu için който kullanılır. Която dişil, което nötr, които çoğul biçimdir; кой soru zamiridir.",
+     "l": 1
+    },
+    {
+     "q": "Аз четях, ---- тя готвеше. (O yemek pişirirken ben okuyordum.)",
+     "o": [
+      "докато",
+      "защото",
+      "ако",
+      "въпреки че",
+      "че"
+     ],
+     "a": 0,
+     "e": "Докато 'iken, -dığı sırada' eş zamanlılık bildirir. Защото 'çünkü', ако 'eğer', въпреки че 'rağmen', че 'ki, -dığını' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Той работи повече, ---- аз.",
+     "o": [
+      "от",
+      "като",
+      "защото",
+      "ако",
+      "отколкото"
+     ],
+     "a": 4,
+     "e": "Karşılaştırılan öğe yalın hâlde (аз) olduğunda отколкото kullanılır. От ile zamir nesne biçimini alır (повече от мен); като eşitlik bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Имам ---- сестри. (İki kız kardeşim var.)",
+     "o": [
+      "два",
+      "две",
+      "двама",
+      "двете",
+      "втори"
+     ],
+     "a": 1,
+     "e": "Dişil ve nötr isimlerle две kullanılır: две сестри. Два eril cansız isimler, двама erkek kişiler içindir; двете belirli 'iki ... -i', втори 'ikinci' demektir.",
+     "l": 1
+    },
+    {
+     "q": "---- утре при мен!",
+     "o": [
+      "Дойда",
+      "Дошъл",
+      "Ела",
+      "Идвах",
+      "Идвам"
+     ],
+     "a": 2,
+     "e": "'Gel!' emri Bulgarcada ела'dır (çoğul/nezaket: елате). Дойда tek başına emir değildir; дошъл ortaç, идвах geçmiş, идвам şimdiki zamandır.",
+     "l": 1
+    },
+    {
+     "q": "Купих ---- ново яке. (Kendime yeni bir mont aldım.)",
+     "o": [
+      "се",
+      "себе",
+      "си",
+      "свой",
+      "сам"
+     ],
+     "a": 2,
+     "e": "'Kendime' dönüşlü kısa yönelme zamiri си ile verilir: купих си. Се belirtme dönüşlüsüdür; себе tam biçimdir ve edatsız burada kullanılmaz; свой iyelik, сам 'kendisi' demektir.",
+     "l": 3
+    },
+    {
+     "q": "Книгата? Иван ---- даде вчера. (Kitap mı? Onu bana İvan dün verdi.)",
+     "o": [
+      "я ми",
+      "ми я",
+      "ме я",
+      "ми го",
+      "ми ги"
+     ],
+     "a": 1,
+     "e": "Kısa zamirlerde yönelme hâli belirtme hâlinden önce gelir: ми я 'bana onu'. Книгата dişil olduğu için я kullanılır; го eril/nötr, ги çoğuldur; ме belirtme hâlidir ve 'bana' anlamı vermez.",
+     "l": 3
+    },
+    {
+     "q": "Бих ---- една чаша кафе, моля.",
+     "o": [
+      "искам",
+      "искаше",
+      "ще искам",
+      "иска",
+      "искал"
+     ],
+     "a": 4,
+     "e": "Şart kipi бих + -л ortacıyla kurulur: бих искал 'isterdim'. Искам şimdiki zaman, искаше geçmiş, ще искам gelecek zamandır ve бих ile birleşmez.",
+     "l": 3
+    },
+    {
+     "q": "---- не дойде на срещата. (Toplantıya kimse gelmedi.)",
+     "o": [
+      "Някой",
+      "Всеки",
+      "Никой",
+      "Кой",
+      "Нещо"
+     ],
+     "a": 2,
+     "e": "Olumsuz zamir никой fiildeki не ile birlikte kullanılır. Някой 'biri', всеки 'herkes', кой 'kim', нещо 'bir şey' demektir.",
+     "l": 1
+    },
+    {
+     "q": "В тъмното не виждам ----. (Karanlıkta hiçbir şey görmüyorum.)",
+     "o": [
+      "нещо",
+      "всичко",
+      "какво",
+      "кой",
+      "нищо"
+     ],
+     "a": 4,
+     "e": "Bulgarcada olumsuz fiil ile olumsuz zamir birlikte kullanılır: не виждам нищо. Нещо 'bir şey', всичко 'her şey' anlamı değiştirir; какво ve кой soru zamiridir.",
+     "l": 2
+    },
+    {
+     "q": "Вчера цял ден ---- за изпита. (Dün bütün gün sınava çalıştım.)",
+     "o": [
+      "науча",
+      "уча",
+      "учих",
+      "учи",
+      "ще уча"
+     ],
+     "a": 2,
+     "e": "Вчера görülen geçmiş zaman ister; özne аз olduğu için учих. Уча şimdiki, ще уча gelecek zamandır; науча da ile kullanılan biçimdir; учи 'o çalışıyor' ya da emirdir.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Bulgarca cümlelerden hangisinde özne ile yüklem uyumsuzdur?",
+     "o": [
+      "Тя си купи нова рокля.",
+      "Родителите ми живеят в Русе.",
+      "Тази къща са много голяма.",
+      "Ние отидохме на море през юли.",
+      "Брат ми работи в Германия."
+     ],
+     "a": 2,
+     "e": "Тази къща tekil özne olduğu için yüklem е olmalıdır: Тази къща е много голяма. Diğer cümlelerde özne-yüklem uyumu (тя купи, родителите живеят, ние отидохме, брат работи) doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Трябва да ---- навреме. (Zamanında yola çıkmalıyız.)",
+     "o": [
+      "тръгнем",
+      "тръгнахме",
+      "тръгваше",
+      "тръгнал",
+      "тръгнали"
+     ],
+     "a": 0,
+     "e": "Трябва да yapısından sonra şimdiki zaman çekimi gelir: трябва да тръгнем 'yola çıkmalıyız'. Тръгнахме ve тръгваше geçmiş zaman, тръгнал/тръгнали ortaçtır.",
+     "l": 2
+    },
+    {
+     "q": "В града има много ----. (Şehirde çok park var.)",
+     "o": [
+      "парка",
+      "паркове",
+      "паркът",
+      "парковете",
+      "парк"
+     ],
+     "a": 1,
+     "e": "Много'dan sonra belirsiz çoğul gelir: много паркове. Парка sayı sözlerinden sonra kullanılan sayma biçimidir (два парка); паркът ve парковете belirlidir.",
+     "l": 2
+    },
+    {
+     "q": "Къщата на брат ---- е голяма. (Ağabeyimin evi büyük.)",
+     "o": [
+      "ми",
+      "мой",
+      "моя",
+      "мен",
+      "ме"
+     ],
+     "a": 0,
+     "e": "Akrabalık adlarında iyelik çoğu zaman kısa zamirle verilir: брат ми 'ağabeyim'. Мой tanımlık almadan bu yapıda kullanılmaz; мен ve ме belirtme hâlidir.",
+     "l": 3
+    },
+    {
+     "q": "Утре ---- вали сняг. (Yarın kar yağacak.)",
+     "o": [
+      "ще",
+      "няма",
+      "би",
+      "беше",
+      "бъде"
+     ],
+     "a": 0,
+     "e": "Gelecek zaman ще + şimdiki zaman çekimiyle kurulur: ще вали. Olumsuz gelecek няма да ile yapılır, да olmadan няма вали yanlıştır; би şart, беше geçmiş zaman biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Колко ---- тази книга?",
+     "o": [
+      "струват",
+      "струваш",
+      "струвам",
+      "струва",
+      "струваме"
+     ],
+     "a": 3,
+     "e": "Özne тази книга üçüncü tekil kişidir: колко струва 'ne kadar, kaça'. Струват çoğul, струваш 'sen', струвам 'ben', струваме 'biz' biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Аз ---- в университета от две години.",
+     "o": [
+      "учи",
+      "уча",
+      "учим",
+      "учат",
+      "учиш"
+     ],
+     "a": 1,
+     "e": "Özne аз için şimdiki zaman 1. tekil уча'dır; от две години 'iki yıldır' süren bir durumu gösterir. Учи 'o', учим 'biz', учат 'onlar', учиш 'sen' biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Ако ---- време утре, ще ти помогна.",
+     "o": [
+      "имах",
+      "имал",
+      "имаше",
+      "имам",
+      "имахме"
+     ],
+     "a": 3,
+     "e": "Gerçekleşmesi mümkün gelecek koşulda ако + şimdiki zaman kullanılır: ако имам време, ще ти помогна. Имах, имаше, имахме geçmiş zaman, имал ortaçtır ve утре ile ще помогна'ya uymaz.",
+     "l": 2
     }
    ]
   },
@@ -939,6 +1303,370 @@
      ],
      "a": 3,
      "e": "Довиждане (dovijdane) ayrılırken söylenir: 'hoşça kalın, görüşmek üzere'.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'село' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "köy",
+      "şehir",
+      "tarla",
+      "orman",
+      "mahalle"
+     ],
+     "a": 0,
+     "e": "село 'köy'dür (селянин 'köylü'). Şehir град, tarla нива, orman гора, mahalle квартал ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "'köprü' kelimesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "път",
+      "мост",
+      "улица",
+      "бряг",
+      "площад"
+     ],
+     "a": 1,
+     "e": "Köprü мост'tur. Път 'yol', улица 'sokak', бряг 'kıyı', площад 'meydan' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'ключ' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "kapı",
+      "dolap",
+      "pencere",
+      "kapı zili",
+      "anahtar"
+     ],
+     "a": 4,
+     "e": "ключ 'anahtar'dır. Kapı врата, dolap шкаф, pencere прозорец, kapı zili звънец ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'уморен' sıfatının Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "mutlu",
+      "aç",
+      "yorgun",
+      "kızgın",
+      "heyecanlı"
+     ],
+     "a": 2,
+     "e": "уморен 'yorgun'dur. Mutlu щастлив, aç гладен, kızgın ядосан, heyecanlı развълнуван ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'купувам' (satın almak) fiilinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "плащам",
+      "вземам",
+      "давам",
+      "продавам",
+      "заемам"
+     ],
+     "a": 3,
+     "e": "купувам fiilinin zıddı продавам 'satmak'tır. Плащам 'ödemek', вземам 'almak', давам 'vermek', заемам 'ödünç almak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'печеля' (kazanmak) fiilinin zıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "забравям",
+      "губя",
+      "завършвам",
+      "намирам",
+      "търся"
+     ],
+     "a": 1,
+     "e": "печеля 'kazanmak' fiilinin zıddı губя 'kaybetmek'tir. Забравям 'unutmak', завършвам 'bitirmek', намирам 'bulmak', търся 'aramak' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'вуйчо' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "dayı",
+      "amca",
+      "dede",
+      "kuzen",
+      "yeğen"
+     ],
+     "a": 0,
+     "e": "вуйчо annenin erkek kardeşi, yani dayıdır; babanın erkek kardeşi чичо 'amca'dır. Dede дядо, kuzen братовчед, yeğen племенник'tir.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'баба' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "hala",
+      "teyze",
+      "kayınvalide",
+      "yenge",
+      "büyükanne"
+     ],
+     "a": 4,
+     "e": "баба 'büyükanne, nine'dir (дядо 'dede'). Teyze/hala леля, kayınvalide свекърва/тъща ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Bulgarca 'често' zarfının Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "nadiren",
+      "asla",
+      "sık sık",
+      "bazen",
+      "her zaman"
+     ],
+     "a": 2,
+     "e": "често 'sık sık'tır. Nadiren рядко, asla никога, bazen понякога, her zaman винаги ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'вдругиден' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "evvelsi gün",
+      "yarın",
+      "öbür gün",
+      "dün",
+      "bu akşam"
+     ],
+     "a": 2,
+     "e": "вдругиден 'öbür gün'dür. Evvelsi gün онзи ден, yarın утре, dün вчера, bu akşam довечера ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'сряда' gününün Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "salı",
+      "çarşamba",
+      "perşembe",
+      "cuma",
+      "cumartesi"
+     ],
+     "a": 1,
+     "e": "сряда 'orta' kökünden gelir ve çarşambadır. Salı вторник, perşembe четвъртък, cuma петък, cumartesi събота'dır.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'Добре дошли!' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Güle güle!",
+      "Geçmiş olsun!",
+      "İyi yolculuklar!",
+      "Tebrikler!",
+      "Hoş geldiniz!"
+     ],
+     "a": 4,
+     "e": "Добре дошли! 'Hoş geldiniz' demektir. Güle güle довиждане, tebrikler поздравления ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Yolculuğa çıkan birine Bulgarcada ne denir?",
+     "o": [
+      "Добре дошли!",
+      "Наздраве!",
+      "Добър апетит!",
+      "Лека нощ!",
+      "На добър път!"
+     ],
+     "a": 4,
+     "e": "На добър път! 'İyi yolculuklar' demektir. Добре дошли 'Hoş geldiniz', Наздраве 'Şerefe', Добър апетит 'Afiyet olsun', Лека нощ 'İyi geceler' anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'данък' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "fiyat",
+      "borç",
+      "maaş",
+      "vergi",
+      "sigorta"
+     ],
+     "a": 3,
+     "e": "данък 'vergi'dir. Fiyat цена, borç дълг, maaş заплата, sigorta застраховка ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'цена' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "fiyat",
+      "indirim",
+      "vergi",
+      "ödül",
+      "fatura"
+     ],
+     "a": 0,
+     "e": "цена 'fiyat'tır. İndirim отстъпка, vergi данък, ödül награда, fatura сметка/фактура ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'население' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "nüfus",
+      "ekonomi",
+      "ticaret",
+      "eğitim",
+      "yerleşim izni"
+     ],
+     "a": 0,
+     "e": "население 'nüfus'tur: населението на града 'şehrin nüfusu'. Ekonomi икономика, ticaret търговия, eğitim образование ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'образование' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "sağlık",
+      "bilim",
+      "sanat",
+      "eğitim",
+      "spor"
+     ],
+     "a": 3,
+     "e": "образование 'eğitim'dir: висше образование 'yükseköğretim'. Sağlık здраве, bilim наука, sanat изкуство'dur.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'крепост' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "köprü",
+      "kale",
+      "saray",
+      "kule",
+      "kilise"
+     ],
+     "a": 1,
+     "e": "крепост 'kale, hisar'dır: Царевец крепост. Köprü мост, saray дворец, kule кула, kilise църква'dır.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'закуска' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "öğle yemeği",
+      "akşam yemeği",
+      "kahvaltı",
+      "tatlı",
+      "ara öğün"
+     ],
+     "a": 2,
+     "e": "закуска 'kahvaltı'dır (закусвам 'kahvaltı yapmak'). Öğle yemeği обяд, akşam yemeği вечеря, tatlı десерт'tir.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'стол' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "masa",
+      "dolap",
+      "sandalye",
+      "yatak",
+      "raf"
+     ],
+     "a": 2,
+     "e": "Bulgarcada стол 'sandalye'dir; masa маса'dır (Rusçadaki стол 'masa' ile karıştırılmamalıdır). Dolap шкаф, yatak легло, raf рафт'tır.",
+     "l": 3
+    },
+    {
+     "q": "Вали дъжд, вземи ----.",
+     "o": [
+      "слънчеви очила",
+      "чадър",
+      "бански костюм",
+      "крем за слънце",
+      "ветрило"
+     ],
+     "a": 1,
+     "e": "Yağmurda yanına alınacak şey чадър 'şemsiye'dir. Слънчеви очила 'güneş gözlüğü', бански костюм 'mayo', крем за слънце 'güneş kremi', ветрило 'yelpaze' bağlama uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Боли ме зъб, трябва да отида на ----.",
+     "o": [
+      "фризьор",
+      "продавач",
+      "касапин",
+      "хлебар",
+      "зъболекар"
+     ],
+     "a": 4,
+     "e": "Diş ağrısı için gidilecek kişi зъболекар 'diş hekimi'dir. Фризьор 'kuaför', продавач 'satıcı', касапин 'kasap', хлебар 'fırıncı'dır.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarcada kadeh kaldırırken 'Şerefe!' anlamında hangisi söylenir?",
+     "o": [
+      "Добър апетит!",
+      "Наздраве!",
+      "Лека нощ!",
+      "Добре дошли!",
+      "Приятен ден!"
+     ],
+     "a": 1,
+     "e": "Наздраве! kadeh kaldırırken söylenir (hapşıran birine de söylenir). Добър апетит 'Afiyet olsun', Лека нощ 'İyi geceler', Приятен ден 'İyi günler' demektir.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'Добър апетит!' ifadesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şerefe!",
+      "İyi geceler!",
+      "Kolay gelsin!",
+      "Afiyet olsun!",
+      "Geçmiş olsun!"
+     ],
+     "a": 3,
+     "e": "Добър апетит! yemek başında 'Afiyet olsun' anlamında söylenir. Şerefe наздраве, İyi geceler лека нощ ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdaki Bulgarca kelimelerden hangisi bir mevsim adı değildir?",
+     "o": [
+      "юли",
+      "пролет",
+      "лято",
+      "есен",
+      "зима"
+     ],
+     "a": 0,
+     "e": "юли 'temmuz' bir ay adıdır. Пролет ilkbahar, лято yaz, есен sonbahar, зима kış anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'столица' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "başkent",
+      "sandalye",
+      "masa",
+      "şehir merkezi",
+      "belediye"
+     ],
+     "a": 0,
+     "e": "Bulgarcada столица 'başkent'tir: София е столицата на България. Sandalye стол, şehir merkezi център, belediye община'dır; Sırpçada aynı yazılışlı kelime 'sandalye' demektir.",
+     "l": 3
+    },
+    {
+     "q": "Bulgarca 'учител' kelimesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "öğrenci",
+      "doktor",
+      "öğretmen",
+      "müdür",
+      "yazar"
+     ],
+     "a": 2,
+     "e": "учител 'öğretmen'dir (учителка kadın öğretmen). Öğrenci ученик/студент, doktor лекар, müdür директор, yazar писател'dir.",
+     "l": 2
+    },
+    {
+     "q": "Bulgarca 'гладен' sıfatının Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "susamış",
+      "tok",
+      "yorgun",
+      "aç",
+      "hasta"
+     ],
+     "a": 3,
+     "e": "гладен 'aç'tır: Много съм гладен. Susamış жаден, tok сит, yorgun уморен, hasta болен ile karşılanır.",
      "l": 1
     }
    ]
@@ -1532,6 +2260,370 @@
      "a": 2,
      "e": "Cümlenin anlamı: 'Bu müzeyi ziyaret etmek ücretsizdir.' Temel bilgi (ziyaretin ücretsiz olması) doğru aktarılmalıdır.",
      "l": 1
+    },
+    {
+     "q": "\"Yarın sabah erken kalkmam gerekiyor.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Утре сутрин трябва да стана рано.",
+      "Тази сутрин станах много рано.",
+      "Утре сутрин не трябва да ставам рано.",
+      "Утре вечер трябва да си легна рано.",
+      "Утре сутрин той трябва да стане рано."
+     ],
+     "a": 0,
+     "e": "Утре сутрин 'yarın sabah', трябва да стана 'kalkmam gerekiyor', рано 'erken'. Тази сутрин 'bu sabah', не трябва 'gerekmiyor', да си легна 'yatmak', той 'o' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Babam her akşam haberleri izler.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Баща ми всяка сутрин гледа новините.",
+      "Баща ми всяка вечер чете вестник.",
+      "Баща ми всяка вечер гледа новините.",
+      "Баща ми никога не гледа новините.",
+      "По-големият ми брат всяка вечер гледа новините."
+     ],
+     "a": 2,
+     "e": "Всяка вечер 'her akşam', гледа новините 'haberleri izler'. Всяка сутрин 'her sabah', чете вестник 'gazete okur', никога 'asla', брат 'kardeş' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Geçen hafta yeni bir daire kiraladık.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Миналата седмица купихме нов апартамент.",
+      "Следващата седмица ще наемем нов апартамент.",
+      "Миналата седмица те наеха нов апартамент.",
+      "Миналата година наехме нов апартамент.",
+      "Миналата седмица наехме нов апартамент."
+     ],
+     "a": 4,
+     "e": "Миналата седмица 'geçen hafta', наехме 'kiraladık'. Купихме 'satın aldık', следващата седмица 'gelecek hafta', те наеха 'kiraladılar', миналата година 'geçen yıl' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Postane saat kaçta kapanıyor?\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "В колко часа отваря пощата?",
+      "В колко часа затваря пощата?",
+      "Къде се намира най-близката поща?",
+      "Пощата затворена ли е днес?",
+      "В колко часа затваря банката в центъра?"
+     ],
+     "a": 1,
+     "e": "В колко часа 'saat kaçta', затваря 'kapanıyor', пощата 'postane'. Отваря 'açılıyor', банката 'banka' demektir; diğerleri yer ya da durum sorar.",
+     "l": 1
+    },
+    {
+     "q": "\"Kız kardeşim piyano çalmayı seviyor.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Сестра ми не обича да свири на пиано.",
+      "Брат ми обича да свири на китара.",
+      "Сестра ми обича да свири на пиано.",
+      "Сестра ми обича да слуша пиано.",
+      "Сестра ми някога свиреше на пиано."
+     ],
+     "a": 2,
+     "e": "Обича да свири на пиано 'piyano çalmayı seviyor'. Не обича olumsuzdur; слуша 'dinlemek', някога свиреше 'eskiden çalardı' demektir; брат ve китара iki öğeyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Toplantıya geç kaldığım için özür dilerim.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Извинете, че закъснях за срещата.",
+      "Извинете, няма да мога да дойда на срещата.",
+      "Извинете, че дойдох твърде рано на срещата.",
+      "Извинете, че закъсняхте за срещата.",
+      "Извинете, че съвсем забравих за срещата."
+     ],
+     "a": 0,
+     "e": "Закъснях 'geç kaldım', извинете, че 'için özür dilerim'. Няма да мога да дойда 'gelemeyeceğim', твърде рано 'çok erken', закъсняхте 'geç kaldınız', забравих 'unuttum' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Şehir merkezinde yeni bir hastane inşa ediliyor.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "В центъра на града построиха нова болница.",
+      "В центъра на града строят нова болница.",
+      "В центъра на града строят ново училище.",
+      "В покрайнините на града строят нова болница.",
+      "В центъра на града ще съборят старата болница."
+     ],
+     "a": 1,
+     "e": "Строят 'inşa ediyorlar, inşa ediliyor' (süren eylem). Построиха 'inşa ettiler' tamamlanmıştır; училище 'okul', покрайнини 'kenar semtler', ще съборят 'yıkacaklar' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu yaz dağlara gitmeyi planlıyoruz.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Миналото лято ходихме на планина.",
+      "Това лято планираме да отидем на планина.",
+      "Това лято планираме да отидем на море.",
+      "Тази зима планираме да отидем на планина.",
+      "Това лято изобщо не планираме да ходим никъде."
+     ],
+     "a": 1,
+     "e": "Това лято 'bu yaz', планираме да отидем 'gitmeyi planlıyoruz', на планина 'dağa'. Миналото лято 'geçen yaz', море 'deniz', тази зима 'bu kış' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Kimse bana yardım etmedi.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Никой не ми помогна.",
+      "Всички с радост ми помогнаха.",
+      "Някой ми помогна.",
+      "Никой няма да ми помогне.",
+      "Аз не помогнах на никого."
+     ],
+     "a": 0,
+     "e": "Никой не ми помогна 'kimse bana yardım etmedi'. Всички 'herkes', някой 'biri', няма да помогне 'yardım etmeyecek', не помогнах на никого 'kimseye yardım etmedim' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Lütfen kapıyı kapatmayı unutma.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Моля те, не забравяй да отвориш вратата.",
+      "Забравих да затворя вратата.",
+      "Моля те, не забравяй да затвориш вратата.",
+      "Моля те, не забравяй да затвориш прозореца.",
+      "Моля, затворете веднага всички врати."
+     ],
+     "a": 2,
+     "e": "Не забравяй 'unutma', да затвориш вратата 'kapıyı kapatmayı'. Отвориш 'açmayı', прозореца 'pencereyi' demektir; забравих 'unuttum' geçmiş bildirimdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu soruyu cevaplayamadım çünkü çok zordu.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Можах да отговоря на този въпрос, въпреки че беше много труден.",
+      "Не можах да отговоря на този въпрос, защото беше много лесен.",
+      "Ти не можа да отговориш на този въпрос, защото беше много труден.",
+      "Не можах да отговоря на този въпрос, защото беше много труден.",
+      "Не исках да отговоря на този въпрос, защото беше много труден."
+     ],
+     "a": 3,
+     "e": "Не можах 'yapamadım', защото 'çünkü', труден 'zor'. Въпреки че 'rağmen', лесен 'kolay', ти не можа 'sen yapamadın', не исках 'istemedim' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ne zamandan beri burada yaşıyorsunuz?\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Колко дълго ще живеете тук?",
+      "Откога живеете тук?",
+      "Защо живеете точно тук?",
+      "Откога работите тук?",
+      "И вие ли живеете тук?"
+     ],
+     "a": 1,
+     "e": "Откога 'ne zamandan beri', живеете 'yaşıyorsunuz'. Ще живеете gelecek zaman, защо 'neden', работите 'çalışıyorsunuz' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bence bu film çok sıkıcı.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Според мен този филм е много интересен.",
+      "Според мен този филм е много скучен.",
+      "Според него този филм е много скучен.",
+      "Този филм много ми хареса.",
+      "Според мен тази книга е много скучна."
+     ],
+     "a": 1,
+     "e": "Според мен 'bence', скучен 'sıkıcı'. Интересен 'ilginç', според него 'ona göre', хареса ми 'hoşuma gitti', книга 'kitap' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Polis hırsızı dün gece yakaladı.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Довечера полицията ще хване крадеца.",
+      "Снощи крадецът избяга от полицията.",
+      "Снощи полицията търсеше крадеца.",
+      "Тази сутрин полицията хвана крадеца.",
+      "Снощи полицията хвана крадеца."
+     ],
+     "a": 4,
+     "e": "Снощи 'dün gece', хвана 'yakaladı', крадеца 'hırsızı' (nesne, kısa tanımlık). Ще хване gelecek zaman, избяга 'kaçtı', търсеше 'arıyordu', тази сутрин 'bu sabah' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Родителите ми живеят в малко село близо до морето.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Annemle babam denizden uzak küçük bir köyde yaşıyor.",
+      "Annemle babam denize yakın küçük bir köyde yaşıyor.",
+      "Annemle babam deniz kenarındaki büyük bir şehirde yaşıyor.",
+      "Annemle babam eskiden denize yakın bir köyde yaşardı.",
+      "Akrabalarım denize yakın küçük bir köyde yaşıyor."
+     ],
+     "a": 1,
+     "e": "Родителите ми 'annem ve babam', малко село 'küçük köy', близо до морето 'denize yakın'. Далеч 'uzak', град 'şehir', роднини 'akrabalar' demektir; живеят şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "\"Забравих чадъра си вкъщи.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şemsiyemi okulda unuttum.",
+      "Şemsiyeni evde unuttun.",
+      "Şemsiyemi evde bulamadım.",
+      "Şemsiyeni evden almayı unutma.",
+      "Şemsiyemi evde unuttum."
+     ],
+     "a": 4,
+     "e": "Забравих 'unuttum', чадъра си 'şemsiyemi', вкъщи 'evde'. В училище 'okulda', не намерих 'bulamadım', не забравяй 'unutma' olurdu.",
+     "l": 1
+    },
+    {
+     "q": "\"Ще се срещнем пред театъра в осем часа.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Saat sekizde tiyatronun önünde buluştuk.",
+      "Saat yedide tiyatronun önünde buluşacağız.",
+      "Saat sekizde tiyatronun önünde buluşacağız.",
+      "Saat sekizde sinemanın önünde buluşacağız.",
+      "Saat sekizde tiyatronun arkasında buluşacağız."
+     ],
+     "a": 2,
+     "e": "Ще се срещнем 'buluşacağız', пред театъра 'tiyatronun önünde', в осем часа 'saat sekizde'. Зад 'arkasında', кино 'sinema', седем 'yedi' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Този път е по-дълъг, но е по-безопасен.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu yol daha kısa ama daha tehlikeli.",
+      "Bu yol daha uzun ve daha tehlikeli.",
+      "Bu yol en uzun ve en güvenli yoldur.",
+      "Bu yol daha uzun ama daha güvenli.",
+      "O yol daha uzun ama daha güvenli."
+     ],
+     "a": 3,
+     "e": "По-дълъг 'daha uzun', по-безопасен 'daha güvenli', но 'ama', този 'bu'. По-къс 'daha kısa', по-опасен 'daha tehlikeli', най-дълъг 'en uzun' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Снощи не спах добре.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dün gece iyi uyumadım.",
+      "Dün gece çok iyi uyudum.",
+      "Bu gece iyi uyuyamayacağım.",
+      "Dün gece geç uyudum.",
+      "Dün gece iyi uyumadın."
+     ],
+     "a": 0,
+     "e": "Снощи 'dün gece', не спах 'uyumadım', добре 'iyi'. Късно 'geç' olurdu; не спа 'sen uyumadın' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Можете ли да говорите по-бавно, моля?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Lütfen daha yavaş konuşabilir misiniz?",
+      "Lütfen daha hızlı konuşabilir misiniz?",
+      "Lütfen daha yüksek sesle konuşabilir misiniz?",
+      "Lütfen daha yavaş yürüyebilir misiniz?",
+      "Lütfen daha yavaş konuşabilir miyim?"
+     ],
+     "a": 0,
+     "e": "Можете ли 'yapabilir misiniz', да говорите 'konuşmak', по-бавно 'daha yavaş'. По-бързо 'daha hızlı', по-високо 'daha yüksek sesle', да вървите 'yürümek' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Учителката е болна, затова днес няма урок.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğretmen hasta, bu yüzden bugün ders yok.",
+      "Öğretmen hasta olmasına rağmen bugün ders var.",
+      "Öğretmen hastaydı, bu yüzden dün ders yoktu.",
+      "Öğrenci hasta, bu yüzden bugün derse gelmedi.",
+      "Öğretmen hasta değil, bugün ders var."
+     ],
+     "a": 0,
+     "e": "Учителката 'kadın öğretmen', болна 'hasta', затова 'bu yüzden', няма урок 'ders yok'. Ученичката 'öğrenci', вчера 'dün' demektir; ilk çeldirici 'rağmen' anlamı ekler.",
+     "l": 2
+    },
+    {
+     "q": "\"Никога не съм виждал толкова красив град.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hiç bu kadar büyük bir şehir görmedim.",
+      "Bu kadar güzel bir şehri sık sık görürüm.",
+      "Hiç bu kadar güzel bir şehir görmedin.",
+      "Bu şehri hiç görmedim ama güzel olduğunu duydum.",
+      "Hiç bu kadar güzel bir şehir görmedim."
+     ],
+     "a": 4,
+     "e": "Никога не съм виждал 'hiç görmedim', толкова красив 'bu kadar güzel'. Голям 'büyük', не си виждал 'sen görmedin' olurdu.",
+     "l": 3
+    },
+    {
+     "q": "\"Откъде купи тази чанта?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu çantayı ne zaman aldın?",
+      "Bu çantayı nereden alacaksın?",
+      "Bu çantayı kime aldın?",
+      "Bu çantayı nereden aldın?",
+      "Bu çanta kaç para tutuyor?"
+     ],
+     "a": 3,
+     "e": "Откъде 'nereden', купи 'aldın' (2. tekil görülen geçmiş), чанта 'çanta'. Кога 'ne zaman', ще купиш gelecek, на кого 'kime', колко струва 'kaç para' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Всяка година в страната ни идват все повече туристи.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Her yıl ülkemize giderek daha az turist geliyor.",
+      "Geçen yıl ülkemize çok fazla turist geldi.",
+      "Her yıl ülkemizden giderek daha fazla turist gidiyor.",
+      "Her yıl ülkemize giderek daha fazla turist geliyor.",
+      "Her yıl ülkemize giderek daha fazla öğrenci geliyor."
+     ],
+     "a": 3,
+     "e": "Всяка година 'her yıl', все повече 'giderek daha fazla', в страната ни 'ülkemize', идват 'geliyor'. Все по-малко 'giderek daha az', от страната ни 'ülkemizden' olurdu.",
+     "l": 3
+    },
+    {
+     "q": "\"Дядо ми е на седемдесет и пет години.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dedem elli yedi yaşında.",
+      "Dedem yetmiş yaşında.",
+      "Dedem yetmiş beş yaşında.",
+      "Dedem seksen beş yaşında.",
+      "Babam yetmiş beş yaşında."
+     ],
+     "a": 2,
+     "e": "Bulgarcada yaş съм на + sayı + години ile söylenir: седемдесет 'yetmiş', и пет 've beş' → yetmiş beş. Seksen осемдесет, elli петдесет'tir; баща 'baba' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Ще те чакам на гарата.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Beni garda bekle.",
+      "Seni garda bekledim.",
+      "Seni havalimanında bekleyeceğim.",
+      "Beni garda bekleyecek misin?",
+      "Seni garda bekleyeceğim."
+     ],
+     "a": 4,
+     "e": "Ще чакам 'bekleyeceğim', те 'seni', на гарата 'garda'. Летище 'havalimanı' demektir; diğerleri kişi ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Изгаси лампата, когато излизаш от стаята.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Odaya girerken lambayı yak.",
+      "Odadan çıkarken lambayı açık bırak.",
+      "Odadan çıkarken lambayı söndür.",
+      "Odadan çıkarken kapıyı kapat.",
+      "Odadan çıkarken lambayı söndürdüm."
+     ],
+     "a": 2,
+     "e": "Изгаси 'söndür' (emir), лампата 'lambayı', когато излизаш от стаята 'odadan çıkarken'. Запали 'yak', вратата 'kapıyı' demektir; son seçenek geçmiş zamandır.",
+     "l": 3
+    },
+    {
+     "q": "\"Правителството трябва да инвестира повече в образованието.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hükümet eğitime daha az yatırım yapmalı.",
+      "Hükümet eğitime çok yatırım yaptı.",
+      "Hükümet sağlığa daha fazla yatırım yapmalı.",
+      "Hükümet eğitime daha fazla yatırım yapmalı.",
+      "Halk eğitime daha fazla yatırım yapmalı."
+     ],
+     "a": 3,
+     "e": "Правителството 'hükümet', трябва да инвестира 'yatırım yapmalı', повече 'daha fazla', в образованието 'eğitime'. По-малко 'daha az', здравеопазване 'sağlık', народът 'halk' demektir.",
+     "l": 3
     }
    ]
   }

@@ -471,6 +471,370 @@
      "a": 1,
      "e": "Hitapta seslenme hâli (wołacz) kullanılır ve pan sözcüğü de seslenme biçiminde (panie) gelir: panie profesorze. Diğerleri yalın, ilgi, araç ve yönelme hâlleridir.",
      "l": 3
+    },
+    {
+     "q": "Ty ---- z Gdańska, prawda?",
+     "o": [
+      "jestem",
+      "jest",
+      "jesteśmy",
+      "są",
+      "jesteś"
+     ],
+     "a": 4,
+     "e": "Özne ty (sen) 2. tekil kişidir: jesteś. jestem ben, jest o, jesteśmy biz, są onlar biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Oni bardzo dobrze ---- po polsku.",
+     "o": [
+      "rozumie",
+      "rozumiem",
+      "rozumiemy",
+      "rozumieją",
+      "rozumiesz"
+     ],
+     "a": 3,
+     "e": "Oni (onlar) 3. çoğul kişidir: rozumieją 'anlıyorlar'. rozumiem ben, rozumiesz sen, rozumie o, rozumiemy biz biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Wczoraj widziałem ---- w parku. (Dün Piotr'u parkta gördüm.)",
+     "o": [
+      "Piotra",
+      "Piotr",
+      "Piotrowi",
+      "Piotrem",
+      "Piotrze"
+     ],
+     "a": 0,
+     "e": "Canlı eril isimlerde belirtme hâli (biernik) ilgi hâliyle (dopełniacz) aynıdır: Piotr → Piotra. Piotrowi yönelme, Piotrem araç hâlidir; Piotrze bulunma/seslenme biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Piszę list ---- . (Tükenmez kalemle mektup yazıyorum.)",
+     "o": [
+      "długopis",
+      "długopisem",
+      "długopisu",
+      "długopisowi",
+      "długopisie"
+     ],
+     "a": 1,
+     "e": "Araç bildiren 'ile' anlamı edatsız araç hâliyle (narzędnik) verilir: długopis → długopisem. długopisu ilgi, długopisowi yönelme, długopisie bulunma hâlidir.",
+     "l": 2
+    },
+    {
+     "q": "Od dziesięciu lat mieszkamy w ---- .",
+     "o": [
+      "Poznań",
+      "Poznania",
+      "Poznaniem",
+      "Poznaniowi",
+      "Poznaniu"
+     ],
+     "a": 4,
+     "e": "Yer bildiren w bulunma hâli (miejscownik) ister: w Poznaniu. Poznania ilgi, Poznaniem araç, Poznaniowi yönelme hâlidir; yalın Poznań edattan sonra gelmez.",
+     "l": 2
+    },
+    {
+     "q": "Dziś wieczorem idziemy do ---- . (Bu akşam büyükannemize gidiyoruz.)",
+     "o": [
+      "babci",
+      "babcia",
+      "babcię",
+      "babcią",
+      "babciu"
+     ],
+     "a": 0,
+     "e": "do edatı ilgi hâli ister: babcia → do babci. babcię belirtme, babcią araç hâlidir; babciu seslenme biçimidir.",
+     "l": 1
+    },
+    {
+     "q": "Długo rozmawialiśmy o tym ---- . (O film hakkında uzun uzun konuştuk.)",
+     "o": [
+      "filmie",
+      "film",
+      "filmu",
+      "filmem",
+      "filmowi"
+     ],
+     "a": 0,
+     "e": "'Hakkında' anlamındaki o edatı bulunma hâli ister: o filmie. filmu ilgi, filmem araç, filmowi yönelme hâlidir.",
+     "l": 2
+    },
+    {
+     "q": "Jutro ---- w domu cały dzień. (Yarın bütün gün evde olacağım.)",
+     "o": [
+      "będę",
+      "byłem",
+      "będzie",
+      "będziesz",
+      "będą"
+     ],
+     "a": 0,
+     "e": "być fiilinin gelecek zamanı będę, będziesz, będzie, będziemy, będziecie, będą biçimindedir; 'olacağım' için będę gerekir. byłem geçmiş zamandır.",
+     "l": 1
+    },
+    {
+     "q": "Wczoraj nie ---- w domu. (Dün evde değildim. — konuşan kadın)",
+     "o": [
+      "byłem",
+      "byłyśmy",
+      "będę",
+      "byłam",
+      "jestem"
+     ],
+     "a": 3,
+     "e": "Lehçede geçmiş zaman eki cinsiyete göre değişir: kadın konuşan için byłam, erkek için byłem. byłyśmy 'biz (kadınlar)' demektir; będę gelecek, jestem şimdiki zamandır.",
+     "l": 3
+    },
+    {
+     "q": "---- mówisz po turecku? (Türkçe konuşuyor musun?)",
+     "o": [
+      "Kto",
+      "Gdzie",
+      "Czy",
+      "Albo",
+      "Ani"
+     ],
+     "a": 2,
+     "e": "Evet/hayır soruları çoğunlukla czy ile başlar: Czy mówisz po turecku? Kto 'kim', gdzie 'nerede' soruyu değiştirir; albo 'veya', ani 'ne de' soru kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Moje mieszkanie jest ---- niż twoje. (Benim dairem seninkinden küçük.)",
+     "o": [
+      "mniejszy",
+      "najmniejsze",
+      "mniejsze",
+      "małe",
+      "mniej"
+     ],
+     "a": 2,
+     "e": "mały sıfatının karşılaştırma derecesi düzensizdir: mniejszy/mniejsza/mniejsze; mieszkanie nötr olduğu için mniejsze. najmniejsze üstünlük derecesidir ve niż ile kullanılmaz; mniej zarftır.",
+     "l": 3
+    },
+    {
+     "q": "Marek i ---- siostra mieszkają w Lublinie. (Marek ve onun kız kardeşi Lublin'de yaşıyor.)",
+     "o": [
+      "jego",
+      "swoja",
+      "jej",
+      "swoją",
+      "ich"
+     ],
+     "a": 0,
+     "e": "Dönüşlü iyelik swój öznenin içinde kullanılamaz; Marek'e ait olduğunu jego gösterir ve çekimlenmez. jej 'onun (kadın)', ich 'onların' demektir; swoją araç ya da belirtme hâlidir.",
+     "l": 3
+    },
+    {
+     "q": "Mężczyzna, ---- mieszka obok, jest lekarzem.",
+     "o": [
+      "która",
+      "które",
+      "który",
+      "którego",
+      "którym"
+     ],
+     "a": 2,
+     "e": "İlgi zamiri cinsiyetini öncülünden (mężczyzna, eril) alır ve yan cümlede özne olduğu için yalın hâldedir: który. która dişil, które nötr/çoğul, którego ve którym çekimli biçimlerdir.",
+     "l": 2
+    },
+    {
+     "q": "Czytałem, ---- ona gotowała obiad. (O öğle yemeği pişirirken ben okuyordum.)",
+     "o": [
+      "bo",
+      "kiedy",
+      "jeśli",
+      "chociaż",
+      "niż"
+     ],
+     "a": 1,
+     "e": "Kiedy 'iken, -dığı zaman' eş zamanlılık bildirir. bo 'çünkü', jeśli 'eğer', chociaż 'rağmen', niż 'den (karşılaştırma)' anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "Wolę herbatę ---- kawę. (Çayı kahveye tercih ederim.)",
+     "o": [
+      "od",
+      "jak",
+      "niż",
+      "chociaż",
+      "bo"
+     ],
+     "a": 2,
+     "e": "Karşılaştırılan öğe belirtme hâlinde (kawę) kaldığında niż kullanılır. od ilgi hâli ister (od kawy); jak eşitlik bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Mam ---- siostry. (İki kız kardeşim var.)",
+     "o": [
+      "dwa",
+      "dwóch",
+      "dwoje",
+      "dwie",
+      "drugie"
+     ],
+     "a": 3,
+     "e": "Dişil isimlerle dwie kullanılır: dwie siostry. dwa eril cansız ve nötr isimlerle, dwóch erkek kişilerle (ilgi hâliyle), dwoje topluluk sayısı olarak kullanılır; drugie 'ikinci' demektir.",
+     "l": 3
+    },
+    {
+     "q": "---- jutro do mnie! (Yarın bana gel!)",
+     "o": [
+      "Przyjść",
+      "Przyjdź",
+      "Przyszedł",
+      "Przychodzę",
+      "Przyjdę"
+     ],
+     "a": 1,
+     "e": "İkinci tekil emir przyjdź'dir. przyjść mastar, przyszedł geçmiş zaman, przychodzę ve przyjdę 1. tekil şimdiki ve gelecek zaman biçimleridir.",
+     "l": 1
+    },
+    {
+     "q": "Kupiłem ---- nową kurtkę. (Kendime yeni bir mont aldım.)",
+     "o": [
+      "się",
+      "siebie",
+      "sobą",
+      "swój",
+      "sobie"
+     ],
+     "a": 4,
+     "e": "'Kendime' dönüşlü zamirin yönelme hâliyle verilir: sobie. siebie belirtme/ilgi, sobą araç hâlidir; się fiilin dönüşlü parçasıdır; swój iyelik sıfatıdır.",
+     "l": 3
+    },
+    {
+     "q": "Kiedy ---- pracę, zadzwonię do ciebie. (İşi bitirince seni arayacağım.)",
+     "o": [
+      "kończyłem",
+      "skończę",
+      "skończyć",
+      "skończony",
+      "kończę"
+     ],
+     "a": 1,
+     "e": "Ana cümle bitmiş görünüşlü gelecek zamandadır (zadzwonię); yan cümlede de bitmiş görünüşlü gelecek gerekir: kiedy skończę. kończę şimdiki zaman, kończyłem geçmiş, skończyć mastar, skończony sıfat-fiildir.",
+     "l": 3
+    },
+    {
+     "q": "---- nie przyszedł na zebranie. (Toplantıya kimse gelmedi.)",
+     "o": [
+      "Ktoś",
+      "Każdy",
+      "Nikt",
+      "Kto",
+      "Coś"
+     ],
+     "a": 2,
+     "e": "Olumsuz zamir nikt fiildeki nie ile birlikte kullanılır. Ktoś 'biri', każdy 'herkes', kto 'kim', coś 'bir şey' demektir.",
+     "l": 1
+    },
+    {
+     "q": "W ciemności nie widzę ---- . (Karanlıkta hiçbir şey görmüyorum.)",
+     "o": [
+      "coś",
+      "wszystko",
+      "co",
+      "nikt",
+      "niczego"
+     ],
+     "a": 4,
+     "e": "Olumsuz fiilden sonra nesne ilgi hâline geçer ve olumsuz zamir kullanılır: nie widzę niczego. coś ve wszystko belirtme hâlindedir ve olumsuzlukla uyuşmaz; nikt yalın hâldedir.",
+     "l": 3
+    },
+    {
+     "q": "Wczoraj cały dzień ---- się do egzaminu. (Dün bütün gün sınava çalıştım. — konuşan erkek)",
+     "o": [
+      "nauczyłem",
+      "uczyć",
+      "naucz",
+      "uczę",
+      "uczyłem"
+     ],
+     "a": 4,
+     "e": "Cały dzień süreç bildirir; bu yüzden bitmemiş görünüşlü uczyłem kullanılır. nauczyłem się 'öğrendim' sonucu vurgular; uczyć mastar, naucz emir, uczę şimdiki zamandır.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Lehçe cümlelerden hangisinde özne ile yüklem uyumsuzdur?",
+     "o": [
+      "Ona kupiła nową sukienkę.",
+      "Ta książka są bardzo ciekawa.",
+      "Moi rodzice mieszkają w Lublinie.",
+      "Widzę ładny dom.",
+      "Brat pracuje w Niemczech."
+     ],
+     "a": 1,
+     "e": "Ta książka tekil özne olduğu için yüklem jest olmalıdır: Ta książka jest bardzo ciekawa. Diğer cümlelerde özne-yüklem uyumu (ona kupiła, rodzice mieszkają, brat pracuje) doğrudur.",
+     "l": 2
+    },
+    {
+     "q": "Musimy ---- na czas. (Zamanında çıkmalıyız.)",
+     "o": [
+      "wyjdziemy",
+      "wyszliśmy",
+      "wychodzi",
+      "wyjść",
+      "wyjdź"
+     ],
+     "a": 3,
+     "e": "musieć fiilinden sonra mastar gelir: musimy wyjść. wyjdziemy gelecek, wyszliśmy geçmiş, wychodzi şimdiki zaman, wyjdź emirdir.",
+     "l": 2
+    },
+    {
+     "q": "W mieście jest dużo ---- . (Şehirde çok park var.)",
+     "o": [
+      "parków",
+      "parki",
+      "parku",
+      "parkiem",
+      "parkach"
+     ],
+     "a": 0,
+     "e": "dużo, mało, kilka gibi miktar sözlerinden sonra isim çoğul ilgi hâlindedir: dużo parków. parki çoğul yalın, parku tekil ilgi, parkiem araç, parkach bulunma hâlidir.",
+     "l": 2
+    },
+    {
+     "q": "To jest dom mojego ---- . (Bu, ağabeyimin evi.)",
+     "o": [
+      "brat",
+      "bratu",
+      "brata",
+      "bratem",
+      "bracie"
+     ],
+     "a": 2,
+     "e": "Sahiplik ilgi hâliyle verilir: mojego brata. bratu yönelme, bratem araç, bracie bulunma/seslenme hâlidir.",
+     "l": 1
+    },
+    {
+     "q": "Ile kosztuje ---- ? (Bu kitap ne kadar?)",
+     "o": [
+      "tę książkę",
+      "tej książki",
+      "tą książką",
+      "ta książka",
+      "tej książce"
+     ],
+     "a": 3,
+     "e": "Ile kosztuje sorusunda fiyatı sorulan şey öznedir ve yalın hâlde durur: ta książka. tę książkę belirtme, tej książki ilgi, tą książką araç, tej książce yönelme/bulunma hâlidir.",
+     "l": 1
+    },
+    {
+     "q": "W przyszłym tygodniu ---- do Warszawy. (Gelecek hafta Varşova'ya gideceğim.)",
+     "o": [
+      "jechałem",
+      "pojadę",
+      "pojechałem",
+      "jeżdżę",
+      "pojedziesz"
+     ],
+     "a": 1,
+     "e": "Gelecekte bir kez yapılacak araçla gidiş bitmiş görünüşlü pojechać'ın gelecek biçimiyle verilir: pojadę. jechałem ve pojechałem geçmiş, jeżdżę alışkanlık bildiren şimdiki zaman, pojedziesz 'sen' biçimidir.",
+     "l": 2
     }
    ]
   },
@@ -941,6 +1305,370 @@
      "a": 1,
      "e": "pojutrze \"yarından sonra, öbür gün\"dür (po \"sonra\" + jutro \"yarın\"). Evvelsi gün przedwczoraj, yarın jutro, dün wczoraj, bugün dziś'tir.",
      "l": 3
+    },
+    {
+     "q": "\"wieś\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "köy",
+      "şehir",
+      "tarla",
+      "orman",
+      "mahalle"
+     ],
+     "a": 0,
+     "e": "wieś 'köy'dür (na wsi 'köyde'). Şehir miasto, tarla pole, orman las ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "\"Köprü\" kelimesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "most",
+      "droga",
+      "ulica",
+      "brzeg",
+      "plac"
+     ],
+     "a": 0,
+     "e": "Köprü most'tur. droga 'yol', ulica 'sokak', brzeg 'kıyı', plac 'meydan' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "\"klucz\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "kapı",
+      "dolap",
+      "pencere",
+      "anahtar",
+      "kapı zili"
+     ],
+     "a": 3,
+     "e": "klucz 'anahtar'dır. Kapı drzwi, dolap szafa, pencere okno, kapı zili dzwonek ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "\"zmęczony\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "yorgun",
+      "mutlu",
+      "aç",
+      "kızgın",
+      "heyecanlı"
+     ],
+     "a": 0,
+     "e": "zmęczony 'yorgun'dur. Mutlu szczęśliwy, aç głodny, kızgın zły, heyecanlı podekscytowany ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "\"wygrać\" (kazanmak) fiilinin karşıt anlamlısı aşağıdakilerden hangisidir?",
+     "o": [
+      "zapomnieć",
+      "skończyć",
+      "znaleźć",
+      "szukać",
+      "przegrać"
+     ],
+     "a": 4,
+     "e": "wygrać 'kazanmak' fiilinin zıddı przegrać 'kaybetmek (maç, oyun)'tır. zapomnieć 'unutmak', skończyć 'bitirmek', znaleźć 'bulmak', szukać 'aramak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"babcia\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "hala",
+      "teyze",
+      "kayınvalide",
+      "büyükanne",
+      "yenge"
+     ],
+     "a": 3,
+     "e": "babcia 'büyükanne, nine'dir; dziadek 'dede'dir. Teyze/hala ciocia, kayınvalide teściowa ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "\"często\" sözcüğünün anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "nadiren",
+      "asla",
+      "bazen",
+      "her zaman",
+      "sık sık"
+     ],
+     "a": 4,
+     "e": "często 'sık sık'tır. Nadiren rzadko, asla nigdy, bazen czasami, her zaman zawsze ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "\"Her zaman\" anlamındaki Lehçe sözcük aşağıdakilerden hangisidir?",
+     "o": [
+      "nigdy",
+      "zawsze",
+      "rzadko",
+      "czasami",
+      "często"
+     ],
+     "a": 1,
+     "e": "zawsze 'her zaman'dır. nigdy 'asla', rzadko 'nadiren', czasami 'bazen', często 'sık sık' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"środa\" hangi gündür?",
+     "o": [
+      "salı",
+      "perşembe",
+      "çarşamba",
+      "cuma",
+      "cumartesi"
+     ],
+     "a": 2,
+     "e": "środa 'orta' kökünden gelir ve çarşambadır. Salı wtorek, perşembe czwartek, cuma piątek, cumartesi sobota'dır.",
+     "l": 2
+    },
+    {
+     "q": "\"sierpień\" hangi aydır?",
+     "o": [
+      "eylül",
+      "temmuz",
+      "ekim",
+      "ağustos",
+      "haziran"
+     ],
+     "a": 3,
+     "e": "sierpień (sierp 'orak', hasat ayı) 'ağustos'tur. Eylül wrzesień, temmuz lipiec, ekim październik, haziran czerwiec'dir.",
+     "l": 3
+    },
+    {
+     "q": "Bir eve gelen konuklara Lehçede 'Hoş geldiniz!' demek için hangisi kullanılır?",
+     "o": [
+      "Smacznego!",
+      "Na zdrowie!",
+      "Witamy!",
+      "Dobranoc!",
+      "Do widzenia!"
+     ],
+     "a": 2,
+     "e": "Witamy! (Serdecznie witamy!) 'Hoş geldiniz' anlamındadır. Smacznego 'Afiyet olsun', Na zdrowie 'Şerefe; çok yaşa', Dobranoc 'İyi geceler', Do widzenia 'Hoşça kalın' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Szczęśliwej podróży!\" ifadesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hoş geldiniz!",
+      "İyi yolculuklar!",
+      "Bol şans!",
+      "Geçmiş olsun!",
+      "Doğum günün kutlu olsun!"
+     ],
+     "a": 1,
+     "e": "Szczęśliwej podróży! 'Mutlu yolculuk' yani 'İyi yolculuklar' demektir. Bol şans powodzenia, hoş geldiniz witamy ile karşılanır.",
+     "l": 2
+    },
+    {
+     "q": "\"podatek\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "vergi",
+      "fiyat",
+      "borç",
+      "maaş",
+      "sigorta"
+     ],
+     "a": 0,
+     "e": "podatek 'vergi'dir. Fiyat cena, borç dług, maaş pensja, sigorta ubezpieczenie ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "\"cena\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "indirim",
+      "vergi",
+      "fiyat",
+      "ödül",
+      "fatura"
+     ],
+     "a": 2,
+     "e": "cena 'fiyat'tır: Jaka jest cena? İndirim zniżka/rabat, vergi podatek, ödül nagroda, fatura rachunek'tir.",
+     "l": 1
+    },
+    {
+     "q": "\"ludność\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "insanlık",
+      "nüfus",
+      "ekonomi",
+      "ticaret",
+      "eğitim"
+     ],
+     "a": 1,
+     "e": "ludność bir yerin 'nüfusu'dur: ludność miasta 'şehrin nüfusu'. İnsanlık ludzkość, ekonomi gospodarka, ticaret handel, eğitim edukacja ile karşılanır.",
+     "l": 3
+    },
+    {
+     "q": "\"wykształcenie\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "sağlık",
+      "bilim",
+      "sanat",
+      "spor",
+      "öğrenim, eğitim düzeyi"
+     ],
+     "a": 4,
+     "e": "wykształcenie bir kişinin aldığı 'öğrenim, tahsil'dir: wyższe wykształcenie 'yükseköğrenim'. Sağlık zdrowie, bilim nauka, sanat sztuka'dır.",
+     "l": 3
+    },
+    {
+     "q": "\"zamek\" kelimesinin iki anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "kale ve köprü",
+      "kilit ve anahtar",
+      "saray ve kule",
+      "kale ve kilit",
+      "kapı ve pencere"
+     ],
+     "a": 3,
+     "e": "zamek hem 'kale, şato' (Zamek Królewski) hem de 'kilit' anlamındadır (ayrıca fermuara zamek błyskawiczny denir). Anahtar klucz, köprü most, kule wieża'dır.",
+     "l": 3
+    },
+    {
+     "q": "\"śniadanie\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "öğle yemeği",
+      "kahvaltı",
+      "akşam yemeği",
+      "tatlı",
+      "ara öğün"
+     ],
+     "a": 1,
+     "e": "śniadanie 'kahvaltı'dır. Öğle yemeği obiad, akşam yemeği kolacja, tatlı deser'dir.",
+     "l": 2
+    },
+    {
+     "q": "\"rano\" sözcüğünün Lehçedeki anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "erken",
+      "sabah",
+      "geç",
+      "akşam",
+      "gece yarısı"
+     ],
+     "a": 1,
+     "e": "Lehçede rano 'sabah, sabahleyin' demektir (jutro rano 'yarın sabah'); bazı Güney Slav dillerinde aynı kelime 'erken' anlamına geldiği için dikkat. 'Erken' Lehçede wcześnie'dir.",
+     "l": 3
+    },
+    {
+     "q": "\"godzina\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "saat (60 dakika)",
+      "yıl",
+      "gün",
+      "hafta",
+      "dakika"
+     ],
+     "a": 0,
+     "e": "Lehçede godzina 'saat, 60 dakikalık süre'dir: Która godzina? 'Saat kaç?' Yıl rok, gün dzień, hafta tydzień, dakika minuta'dır.",
+     "l": 3
+    },
+    {
+     "q": "\"szukać\" fiilinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "bulmak",
+      "beklemek",
+      "aramak",
+      "sormak",
+      "unutmak"
+     ],
+     "a": 2,
+     "e": "szukać 'aramak, bulmaya çalışmak'tır: Szukam kluczy. Bulmak znaleźć, beklemek czekać, sormak pytać, unutmak zapomnieć'tir.",
+     "l": 2
+    },
+    {
+     "q": "\"zapomnieć\" fiilinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "hatırlamak",
+      "beklemek",
+      "unutmak",
+      "anlamak",
+      "denemek"
+     ],
+     "a": 2,
+     "e": "zapomnieć 'unutmak'tır: Nie zapomnij! 'Unutma!' Hatırlamak pamiętać, beklemek czekać, anlamak rozumieć, denemek próbować'tır.",
+     "l": 1
+    },
+    {
+     "q": "Boli mnie ząb, muszę iść do ---- .",
+     "o": [
+      "fryzjera",
+      "sprzedawcy",
+      "rzeźnika",
+      "piekarza",
+      "dentysty"
+     ],
+     "a": 4,
+     "e": "Diş ağrısı için gidilecek kişi dentysta 'diş hekimi'dir: do dentysty. fryzjer 'kuaför', sprzedawca 'satıcı', rzeźnik 'kasap', piekarz 'fırıncı'dır.",
+     "l": 1
+    },
+    {
+     "q": "Przed wejściem do meczetu trzeba ---- buty.",
+     "o": [
+      "założyć",
+      "zdjąć",
+      "kupić",
+      "umyć",
+      "naprawić"
+     ],
+     "a": 1,
+     "e": "zdjąć 'çıkarmak' (giysi, ayakkabı) demektir; zıddı założyć 'giymek'tir. Camiye girerken ayakkabı çıkarılır; kupić, umyć, naprawić bağlama uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Aşağıdaki Lehçe sözcüklerden hangisi bir mevsim adı değildir?",
+     "o": [
+      "wiosna",
+      "lato",
+      "lipiec",
+      "jesień",
+      "zima"
+     ],
+     "a": 2,
+     "e": "lipiec 'temmuz' bir ay adıdır. wiosna ilkbahar, lato yaz, jesień sonbahar, zima kış anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "\"Yardım etmek\" anlamındaki Lehçe fiil aşağıdakilerden hangisidir?",
+     "o": [
+      "pomagać",
+      "pokazywać",
+      "poznawać",
+      "powtarzać",
+      "pozwalać"
+     ],
+     "a": 0,
+     "e": "pomagać 'yardım etmek'tir (pomoc 'yardım'). pokazywać 'göstermek', poznawać 'tanımak', powtarzać 'tekrarlamak', pozwalać 'izin vermek' demektir; hepsi po- ile başladığı için karıştırılabilir.",
+     "l": 3
+    },
+    {
+     "q": "\"szczęśliwy\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "üzgün",
+      "yorgun",
+      "kızgın",
+      "sakin",
+      "mutlu"
+     ],
+     "a": 4,
+     "e": "szczęśliwy 'mutlu'dur (szczęście 'mutluluk; şans'). Üzgün smutny, yorgun zmęczony, kızgın zły, sakin spokojny ile karşılanır.",
+     "l": 1
+    },
+    {
+     "q": "\"krzesło\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "masa",
+      "dolap",
+      "yatak",
+      "sandalye",
+      "koltuk"
+     ],
+     "a": 3,
+     "e": "krzesło 'sandalye'dir. Masa stół, dolap szafa, yatak łóżko, koltuk fotel ile karşılanır.",
+     "l": 2
     }
    ]
   },
@@ -1535,6 +2263,370 @@
      ],
      "a": 1,
      "e": "kiedy \"-dığında\", skończyło się \"bitti\", wszyscy \"herkes\" (erkek-şahıs çoğul: poszli). İkinci seçenek gelecek zamandadır; nikt nie \"hiç kimse\" olumsuzdur; zaczęło się \"başladı\"; son seçenek \"toplantı bitmedi ama...\" anlamındadır.",
+     "l": 3
+    },
+    {
+     "q": "\"Yarın sabah erken kalkmam gerekiyor.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dziś rano wstałem bardzo wcześnie.",
+      "Jutro rano nie muszę wcześnie wstawać.",
+      "Jutro rano muszę wcześnie wstać.",
+      "Jutro wieczorem muszę wcześnie się położyć.",
+      "Jutro rano on musi wcześnie wstać."
+     ],
+     "a": 2,
+     "e": "Jutro rano 'yarın sabah', muszę wstać 'kalkmam gerekiyor', wcześnie 'erken'. Dziś rano 'bu sabah', nie muszę 'gerekmiyor', położyć się 'yatmak', on musi 'o' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Babam her akşam haberleri izler.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mój tata co rano ogląda wiadomości.",
+      "Mój tata co wieczór czyta gazetę.",
+      "Mój tata wczoraj wieczorem oglądał wiadomości.",
+      "Mój tata co wieczór ogląda wiadomości.",
+      "Mój starszy brat co wieczór ogląda wiadomości."
+     ],
+     "a": 3,
+     "e": "co wieczór 'her akşam', ogląda wiadomości 'haberleri izler'. co rano 'her sabah', czyta gazetę 'gazete okur', wczoraj wieczorem 'dün akşam', brat 'kardeş' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Geçen hafta yeni bir daire kiraladık.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "W zeszłym tygodniu kupiliśmy nowe mieszkanie.",
+      "W zeszłym tygodniu wynajęliśmy nowe mieszkanie.",
+      "W przyszłym tygodniu wynajmiemy nowe mieszkanie.",
+      "W zeszłym tygodniu oni wynajęli nowe mieszkanie.",
+      "W zeszłym roku wynajęliśmy nowe mieszkanie."
+     ],
+     "a": 1,
+     "e": "W zeszłym tygodniu 'geçen hafta', wynajęliśmy 'kiraladık'. kupiliśmy 'satın aldık', w przyszłym tygodniu 'gelecek hafta', oni wynajęli 'kiraladılar', w zeszłym roku 'geçen yıl' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Postane saat kaça kadar açık?\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Od której godziny jest czynna poczta?",
+      "Do której godziny jest czynna poczta?",
+      "Gdzie jest najbliższa poczta?",
+      "Czy poczta jest dziś zamknięta?",
+      "Do której godziny jest czynny bank w centrum?"
+     ],
+     "a": 1,
+     "e": "Do której godziny 'saat kaça kadar', czynna 'açık (hizmette)', poczta 'postane'. Od której 'saat kaçtan itibaren', bank 'banka' demektir; diğerleri yer ya da durum sorar.",
+     "l": 2
+    },
+    {
+     "q": "\"Kız kardeşim piyano çalmayı seviyor.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Moja siostra nie lubi grać na pianinie.",
+      "Mój brat lubi grać na gitarze.",
+      "Moja siostra lubi słuchać pianina.",
+      "Moja siostra lubi grać na pianinie.",
+      "Moja siostra kiedyś grała na pianinie."
+     ],
+     "a": 3,
+     "e": "lubi grać na pianinie 'piyano çalmayı seviyor'. nie lubi olumsuzdur; słuchać 'dinlemek', kiedyś grała 'eskiden çalardı' demektir; brat ve gitara iki öğeyi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "\"Toplantıya geç kaldığım için özür dilerim.\" (konuşan erkek) cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Przepraszam, nie będę mógł przyjść na zebranie.",
+      "Przepraszam, że przyszedłem na zebranie za wcześnie.",
+      "Przepraszam, że spóźniliście się na zebranie.",
+      "Przepraszam, że zupełnie zapomniałem o zebraniu.",
+      "Przepraszam, że spóźniłem się na zebranie."
+     ],
+     "a": 4,
+     "e": "spóźniłem się 'geç kaldım' (eril), przepraszam, że 'için özür dilerim'. nie będę mógł przyjść 'gelemeyeceğim', za wcześnie 'çok erken', spóźniliście się 'geç kaldınız', zapomniałem 'unuttum' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Şehir merkezinde yeni bir hastane inşa ediliyor.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "W centrum miasta zbudowano nowy szpital.",
+      "W centrum miasta budują nową szkołę.",
+      "W centrum miasta budują nowy szpital.",
+      "Na obrzeżach miasta budują nowy szpital.",
+      "W centrum miasta zburzą stary szpital."
+     ],
+     "a": 2,
+     "e": "budują 'inşa ediyorlar, inşa ediliyor' (süren eylem). zbudowano 'inşa edildi' tamamlanmıştır; szkoła 'okul', obrzeża 'kenar semtler', zburzą 'yıkacaklar' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu yaz dağlara gitmeyi planlıyoruz.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Zeszłego lata pojechaliśmy w góry.",
+      "Tego lata planujemy pojechać nad morze.",
+      "Tej zimy planujemy pojechać w góry.",
+      "Tego lata planujemy pojechać w góry.",
+      "Tego lata w ogóle nigdzie nie planujemy jechać."
+     ],
+     "a": 3,
+     "e": "Tego lata 'bu yaz', planujemy pojechać 'gitmeyi planlıyoruz', w góry 'dağlara'. zeszłego lata 'geçen yaz', nad morze 'denize', tej zimy 'bu kış' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Kimse bana yardım etmedi.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Nikt mi nie pomógł.",
+      "Wszyscy chętnie mi pomogli.",
+      "Ktoś mi pomógł.",
+      "Nikt mi nie pomoże.",
+      "Nikomu nie pomogłem."
+     ],
+     "a": 0,
+     "e": "Nikt ... nie pomógł 'kimse yardım etmedi', mi 'bana'. wszyscy 'herkes', ktoś 'biri', nie pomoże 'yardım etmeyecek', nikomu nie pomogłem 'kimseye yardım etmedim' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Lütfen kapıyı kapatmayı unutma.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Proszę, nie zapomnij otworzyć drzwi.",
+      "Zapomniałem zamknąć drzwi.",
+      "Proszę, nie zapomnij zamknąć okna.",
+      "Proszę natychmiast zamknąć wszystkie drzwi.",
+      "Proszę, nie zapomnij zamknąć drzwi."
+     ],
+     "a": 4,
+     "e": "nie zapomnij 'unutma', zamknąć drzwi 'kapıyı kapatmak'. otworzyć 'açmak', okno 'pencere' demektir; zapomniałem 'unuttum' geçmiş bildirimdir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bu soruyu cevaplayamadım çünkü çok zordu.\" (konuşan erkek) cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Mogłem odpowiedzieć na to pytanie, chociaż było bardzo trudne.",
+      "Nie mogłem odpowiedzieć na to pytanie, bo było bardzo trudne.",
+      "Nie mogłem odpowiedzieć na to pytanie, bo było bardzo łatwe.",
+      "Nie mogłeś odpowiedzieć na to pytanie, bo było bardzo trudne.",
+      "Nie chciałem odpowiadać na to pytanie, bo było bardzo trudne."
+     ],
+     "a": 1,
+     "e": "Nie mogłem 'yapamadım', bo 'çünkü', trudne 'zor'. chociaż 'rağmen', łatwe 'kolay', nie mogłeś 'sen yapamadın', nie chciałem 'istemedim' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ne zamandan beri burada yaşıyorsunuz?\" (birden fazla kişiye) cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Jak długo będziecie tu mieszkać?",
+      "Dlaczego mieszkacie akurat tu?",
+      "Od kiedy tu mieszkacie?",
+      "Od kiedy tu pracujecie?",
+      "Czy wy też tu mieszkacie?"
+     ],
+     "a": 2,
+     "e": "Od kiedy 'ne zamandan beri', mieszkacie 'yaşıyorsunuz' (2. çoğul). będziecie mieszkać gelecek zaman, dlaczego 'neden', pracujecie 'çalışıyorsunuz' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Bence bu film çok sıkıcı.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Moim zdaniem ten film jest bardzo nudny.",
+      "Moim zdaniem ten film jest bardzo ciekawy.",
+      "Jego zdaniem ten film jest bardzo nudny.",
+      "Ten film bardzo mi się podobał.",
+      "Moim zdaniem ta książka jest bardzo nudna."
+     ],
+     "a": 0,
+     "e": "Moim zdaniem 'bence', nudny 'sıkıcı'. ciekawy 'ilginç', jego zdaniem 'ona göre', podobał mi się 'hoşuma gitti', książka 'kitap' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Polis hırsızı dün gece yakaladı.\" cümlesinin Lehçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dziś wieczorem policja złapie złodzieja.",
+      "Wczoraj w nocy złodziej uciekł policji.",
+      "Wczoraj w nocy policja złapała złodzieja.",
+      "Wczoraj w nocy policja szukała złodzieja.",
+      "Dziś rano policja złapała złodzieja."
+     ],
+     "a": 2,
+     "e": "Wczoraj w nocy 'dün gece', złapała 'yakaladı', złodzieja 'hırsızı'. złapie gelecek zaman, uciekł 'kaçtı', szukała 'aradı', dziś rano 'bu sabah' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Moi rodzice mieszkają w małej wsi nad morzem.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Annemle babam denizden uzak küçük bir köyde yaşıyor.",
+      "Annemle babam deniz kenarındaki küçük bir köyde yaşıyor.",
+      "Annemle babam deniz kenarındaki büyük bir şehirde yaşıyor.",
+      "Annemle babam eskiden deniz kenarında bir köyde yaşardı.",
+      "Akrabalarım deniz kenarındaki küçük bir köyde yaşıyor."
+     ],
+     "a": 1,
+     "e": "rodzice 'anne-baba', mała wieś 'küçük köy', nad morzem 'deniz kenarında'. daleko od morza 'denizden uzak', miasto 'şehir', krewni 'akrabalar' demektir; mieszkają şimdiki zamandır.",
+     "l": 2
+    },
+    {
+     "q": "\"Zostawiłem parasol w domu.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Şemsiyemi evde bıraktım.",
+      "Şemsiyemi okulda bıraktım.",
+      "Şemsiyeni evde bıraktın.",
+      "Şemsiyemi evde bulamadım.",
+      "Şemsiyeni evden almayı unutma."
+     ],
+     "a": 0,
+     "e": "zostawiłem 'bıraktım', parasol 'şemsiye', w domu 'evde'. w szkole 'okulda', nie znalazłem 'bulamadım', nie zapomnij 'unutma' olurdu.",
+     "l": 1
+    },
+    {
+     "q": "\"Spotkamy się przed teatrem o ósmej.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Saat sekizde tiyatronun önünde buluştuk.",
+      "Saat yedide tiyatronun önünde buluşacağız.",
+      "Saat sekizde sinemanın önünde buluşacağız.",
+      "Saat sekizde tiyatronun önünde buluşacağız.",
+      "Saat sekizde tiyatronun arkasında buluşacağız."
+     ],
+     "a": 3,
+     "e": "spotkamy się 'buluşacağız', przed teatrem 'tiyatronun önünde', o ósmej 'sekizde'. za teatrem 'arkasında', kino 'sinema', o siódmej 'yedide' demektir.",
+     "l": 3
+    },
+    {
+     "q": "\"Ta droga jest dłuższa, ale bezpieczniejsza.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu yol daha kısa ama daha tehlikeli.",
+      "Bu yol daha uzun ve daha tehlikeli.",
+      "Bu yol daha uzun ama daha güvenli.",
+      "Bu yol en uzun ve en güvenli yoldur.",
+      "O yol daha uzun ama daha güvenli."
+     ],
+     "a": 2,
+     "e": "dłuższa 'daha uzun', bezpieczniejsza 'daha güvenli', ale 'ama', ta 'bu'. krótsza 'daha kısa', niebezpieczniejsza 'daha tehlikeli', najdłuższa 'en uzun' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Wczoraj w nocy źle spałem.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dün gece çok iyi uyudum.",
+      "Dün gece kötü uyudum.",
+      "Bu gece kötü uyuyacağım.",
+      "Dün gece geç uyudum.",
+      "Dün gece kötü uyudun."
+     ],
+     "a": 1,
+     "e": "wczoraj w nocy 'dün gece', źle spałem 'kötü uyudum'. dobrze 'iyi', późno 'geç' olurdu; spałeś 'sen uyudun' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Czy może pan mówić wolniej?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Daha yavaş konuşabilir misiniz?",
+      "Daha hızlı konuşabilir misiniz?",
+      "Daha yüksek sesle konuşabilir misiniz?",
+      "Daha yavaş yürüyebilir misiniz?",
+      "Daha yavaş konuşabilir miyim?"
+     ],
+     "a": 0,
+     "e": "może pan 'yapabilir misiniz' (bir beye kibar hitap), mówić 'konuşmak', wolniej 'daha yavaş'. szybciej 'daha hızlı', głośniej 'daha yüksek sesle', chodzić 'yürümek' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Nauczycielka jest chora, więc dzisiaj nie ma lekcji.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Öğretmen hasta olmasına rağmen bugün ders var.",
+      "Öğretmen hastaydı, bu yüzden dün ders yoktu.",
+      "Öğretmen hasta, bu yüzden bugün ders yok.",
+      "Öğrenci hasta, bu yüzden bugün derse gelmedi.",
+      "Öğretmen hasta değil, bugün ders var."
+     ],
+     "a": 2,
+     "e": "nauczycielka 'kadın öğretmen', chora 'hasta', więc 'bu yüzden', nie ma lekcji 'ders yok'. uczennica 'öğrenci', wczoraj 'dün' demektir; ilk çeldirici 'rağmen' anlamı ekler.",
+     "l": 3
+    },
+    {
+     "q": "\"Nigdy nie widziałem tak pięknego miasta.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hiç bu kadar büyük bir şehir görmedim.",
+      "Bu kadar güzel bir şehri sık sık görürüm.",
+      "Hiç bu kadar güzel bir şehir görmedin.",
+      "Bu şehri hiç görmedim ama güzel olduğunu duydum.",
+      "Hiç bu kadar güzel bir şehir görmedim."
+     ],
+     "a": 4,
+     "e": "nigdy nie widziałem 'hiç görmedim', tak pięknego 'bu kadar güzel' (olumsuzlukta ilgi hâli). dużego 'büyük', nie widziałeś 'sen görmedin' olurdu.",
+     "l": 3
+    },
+    {
+     "q": "\"Gdzie kupiłaś tę torbę?\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu çantayı ne zaman aldın?",
+      "Bu çantayı nereden alacaksın?",
+      "Bu çantayı kime aldın?",
+      "Bu çanta kaç para tutuyor?",
+      "Bu çantayı nereden aldın?"
+     ],
+     "a": 4,
+     "e": "gdzie 'nerede, nereden', kupiłaś 'aldın' (kadına hitap), torba 'çanta'. kiedy 'ne zaman', kupisz gelecek zaman, komu 'kime', ile kosztuje 'kaç para' demektir.",
+     "l": 1
+    },
+    {
+     "q": "\"Co roku do naszego kraju przyjeżdża coraz więcej turystów.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Her yıl ülkemize giderek daha az turist geliyor.",
+      "Her yıl ülkemize giderek daha fazla turist geliyor.",
+      "Geçen yıl ülkemize çok fazla turist geldi.",
+      "Her yıl ülkemizden giderek daha fazla turist gidiyor.",
+      "Her yıl ülkemize giderek daha fazla öğrenci geliyor."
+     ],
+     "a": 1,
+     "e": "co roku 'her yıl', coraz więcej 'giderek daha fazla', do naszego kraju 'ülkemize', przyjeżdża 'geliyor'. coraz mniej 'giderek daha az', z naszego kraju 'ülkemizden' olurdu.",
+     "l": 3
+    },
+    {
+     "q": "\"Mój dziadek ma siedemdziesiąt pięć lat.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Dedem elli yedi yaşında.",
+      "Dedem yetmiş yaşında.",
+      "Dedem seksen beş yaşında.",
+      "Dedem yetmiş beş yaşında.",
+      "Babam yetmiş beş yaşında."
+     ],
+     "a": 3,
+     "e": "Lehçede yaş mieć + sayı + lat ile söylenir: siedemdziesiąt 'yetmiş', pięć 'beş' → yetmiş beş. Seksen osiemdziesiąt, elli pięćdziesiąt'tır; tata 'baba' demektir.",
+     "l": 2
+    },
+    {
+     "q": "\"Będę na ciebie czekać na dworcu.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Beni garda bekle.",
+      "Seni garda bekledim.",
+      "Seni havalimanında bekleyeceğim.",
+      "Beni garda bekleyecek misin?",
+      "Seni garda bekleyeceğim."
+     ],
+     "a": 4,
+     "e": "będę czekać 'bekleyeceğim', na ciebie 'seni', na dworcu 'garda'. lotnisko 'havalimanı' demektir; diğerleri kişi ya da zamanı değiştirir.",
+     "l": 2
+    },
+    {
+     "q": "\"Zgaś światło, kiedy będziesz wychodzić z pokoju.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Odadan çıkarken ışığı söndür.",
+      "Odaya girerken ışığı yak.",
+      "Odadan çıkarken ışığı açık bırak.",
+      "Odadan çıkarken kapıyı kapat.",
+      "Odadan çıkarken ışığı söndürdüm."
+     ],
+     "a": 0,
+     "e": "zgaś 'söndür' (emir), światło 'ışık', kiedy będziesz wychodzić z pokoju 'odadan çıkarken'. zapal 'yak', drzwi 'kapı' demektir; son seçenek geçmiş zamandır.",
+     "l": 2
+    },
+    {
+     "q": "\"Rząd powinien więcej inwestować w edukację.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hükümet eğitime daha fazla yatırım yapmalı.",
+      "Hükümet eğitime daha az yatırım yapmalı.",
+      "Hükümet eğitime çok yatırım yaptı.",
+      "Hükümet sağlığa daha fazla yatırım yapmalı.",
+      "Halk eğitime daha fazla yatırım yapmalı."
+     ],
+     "a": 0,
+     "e": "rząd 'hükümet', powinien 'yapmalı', więcej 'daha fazla', w edukację 'eğitime'. mniej 'daha az', zdrowie 'sağlık', naród 'halk' demektir.",
      "l": 3
     }
    ]

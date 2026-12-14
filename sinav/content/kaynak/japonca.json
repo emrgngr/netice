@@ -477,6 +477,396 @@
      "a": 0,
      "e": "Geçişsiz fiil + ています bir durumun sürdüğünü bildirir: ドアが開いています (kapı açık).",
      "l": 3
+    },
+    {
+     "q": "駅（えき）---- 学校（がっこう）まで 歩（ある）いて 十分（じゅっぷん）です。",
+     "o": [
+      "を",
+      "で",
+      "に",
+      "が",
+      "から"
+     ],
+     "a": 4,
+     "e": "Başlangıç noktası から, bitiş まで ile verilir: 駅から学校まで = istasyondan okula kadar. で eylem yeri ya da araç bildirir.",
+     "l": 1
+    },
+    {
+     "q": "「Her gece yatmadan önce kitap okurum」 anlamı için: 毎晩（まいばん） 寝（ね）る ----、本（ほん）を 読（よ）みます。",
+     "o": [
+      "ながら",
+      "ので",
+      "前に",
+      "までに",
+      "後で"
+     ],
+     "a": 2,
+     "e": "Sözlük biçimi + 前に '-meden önce' demektir: 寝る前に. 後で ise た biçimiyle kullanılır (寝た後で) ve 'sonra' anlamı verir.",
+     "l": 1
+    },
+    {
+     "q": "「Yemek yedikten sonra dişlerimi fırçalarım」 anlamı için: ご飯（はん）を 食（た）べた ----、歯（は）を 磨（みが）きます。",
+     "o": [
+      "後（あと）で",
+      "ので",
+      "ながら",
+      "まで",
+      "前（まえ）に"
+     ],
+     "a": 0,
+     "e": "た biçimi + 後で '-dıktan sonra' anlamı verir. 前に sözlük biçimiyle kullanılır ve 'önce' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「Yarın yağmur yağacakmış (öyle duydum)」 anlamı için: 明日（あした）は 雨（あめ）が 降（ふ）る ----です。",
+     "o": [
+      "はず",
+      "ため",
+      "そう",
+      "つもり",
+      "ばかり"
+     ],
+     "a": 2,
+     "e": "Sözlük biçimi + そうです duyduğunu aktarmadır (haber kipi): 降るそうです = yağacakmış. はず 'olmalı' diye tahmin bildirir.",
+     "l": 3
+    },
+    {
+     "q": "「Bu pasta lezzetli görünüyor」 anlamı için: この ケーキは おいし----です。",
+     "o": [
+      "そう",
+      "くて",
+      "かった",
+      "すぎ",
+      "さ"
+     ],
+     "a": 0,
+     "e": "い-sıfatın kökü + そう görünüşe dayalı izlenim bildirir: おいしそう = lezzetli görünüyor. おいしかった 'lezzetliydi' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「Birlikte öğle yemeği yiyelim」 anlamı için: 一緒（いっしょ）に 昼（ひる）ご飯（はん）を 食（た）べ----。",
+     "o": [
+      "ています",
+      "ません",
+      "たいです",
+      "ましょう",
+      "ました"
+     ],
+     "a": 3,
+     "e": "～ましょう öneri ve davet bildirir: 食べましょう = yiyelim. ～たいです yalnızca konuşanın isteğini anlatır.",
+     "l": 1
+    },
+    {
+     "q": "「Seneye Japonya'ya gitmeye niyetliyim」 anlamı için: 来年（らいねん） 日本（にほん）へ 行（い）く ----です。",
+     "o": [
+      "つもり",
+      "はず",
+      "ばかり",
+      "ほう",
+      "ところ"
+     ],
+     "a": 0,
+     "e": "Sözlük biçimi + つもりです niyet ve plan bildirir. はず 'olması gerekir' diye beklenti anlatır.",
+     "l": 2
+    },
+    {
+     "q": "「Yarın erken kalkmam gerekiyor」 anlamı için: 明日（あした）は 早（はや）く 起（お）き----。",
+     "o": [
+      "なければなりません",
+      "たことがありません",
+      "ないでください",
+      "てはいけません",
+      "てもいいです"
+     ],
+     "a": 0,
+     "e": "～なければなりません zorunluluk bildirir. ～てはいけません yasak, ～てもいいです izin anlamı verir.",
+     "l": 2
+    },
+    {
+     "q": "「Yarın okula gitmene gerek yok」 anlamı için: 明日（あした）は 学校（がっこう）に 行（い）か----。",
+     "o": [
+      "なかったです",
+      "ないでください",
+      "ないつもりです",
+      "なければなりません",
+      "なくてもいいです"
+     ],
+     "a": 4,
+     "e": "～なくてもいいです 'gerek yok, yapmasan da olur' demektir. ～なければなりません bunun tam tersi olan zorunluluğu bildirir.",
+     "l": 3
+    },
+    {
+     "q": "「Biraz kanji okuyabiliyorum」 anlamı için: 私（わたし）は 漢字（かんじ）が 少（すこ）し 読（よ）----。",
+     "o": [
+      "んでいます",
+      "ませます",
+      "めます",
+      "まれます",
+      "みます"
+     ],
+     "a": 2,
+     "e": "読む fiilinin yeterlilik biçimi 読める'dir: 読めます = okuyabilirim. 読まれます edilgen, 読ませます ettirgen biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "「Lütfen ışığı kapatın」 anlamı için: 電気（でんき）を ---- ください。",
+     "o": [
+      "消え",
+      "つけて",
+      "消した",
+      "消（け）して",
+      "消（き）えて"
+     ],
+     "a": 3,
+     "e": "Geçişli 消す (kapatmak, söndürmek) を alır: 電気を消してください. 消える geçişsizdir (sönmek), つける ise 'açmak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「Ablam evli」 anlamı için: 姉（あね）は もう 結婚（けっこん）して ----。",
+     "o": [
+      "あります",
+      "しまいます",
+      "おきます",
+      "みます",
+      "います"
+     ],
+     "a": 4,
+     "e": "～ています burada sonuç durumunu bildirir: 結婚しています = evlidir (evlenmiş durumda). 結婚してみます 'evlenmeyi deneyeceğim' demektir.",
+     "l": 3
+    },
+    {
+     "q": "「Cüzdanımı (ne yazık ki) kaybettim」 anlamı için: 財布（さいふ）を なくして ----。",
+     "o": [
+      "しまいました",
+      "いました",
+      "あげました",
+      "おきました",
+      "みました"
+     ],
+     "a": 0,
+     "e": "～てしまいました istenmeyen, pişmanlık duyulan bir sonucu bildirir. ～ておきました ise önceden hazırlık yapıldığını anlatır.",
+     "l": 2
+    },
+    {
+     "q": "休（やす）みの 日（ひ）は 本を 読（よ）んだり、映画（えいが）を 見（み）---- します。",
+     "o": [
+      "たら",
+      "ながら",
+      "ても",
+      "たり",
+      "て"
+     ],
+     "a": 3,
+     "e": "～たり～たりします örnek eylemleri sıralar: okumak, film izlemek gibi şeyler yaparım. İlk fiil たり aldığı için ikincisi de たり almalıdır.",
+     "l": 1
+    },
+    {
+     "q": "「Dün çok fazla yediğim için karnım ağrıyor」 anlamı için: 昨日（きのう）は 食（た）べ----、おなかが 痛（いた）いです。",
+     "o": [
+      "ても",
+      "たくて",
+      "すぎて",
+      "ながら",
+      "ないで"
+     ],
+     "a": 2,
+     "e": "Fiil kökü + すぎる 'aşırı yapmak' demektir; て biçimi sebebi bağlar: 食べすぎて = fazla yediğim için.",
+     "l": 2
+    },
+    {
+     "q": "「Bu kalemle yazmak kolay」 anlamı için: この ペンは 書（か）き----です。",
+     "o": [
+      "なさい",
+      "たい",
+      "やすい",
+      "にくい",
+      "すぎ"
+     ],
+     "a": 2,
+     "e": "Fiil kökü + やすい 'kolay yapılır', + にくい 'zor yapılır' demektir: 書きやすい = yazması kolay.",
+     "l": 2
+    },
+    {
+     "q": "「Dün hiçbir yere gitmedim」 anlamı için: 昨日（きのう）は どこ---- 行（い）きませんでした。",
+     "o": [
+      "でも",
+      "をも",
+      "かも",
+      "にも",
+      "がも"
+     ],
+     "a": 3,
+     "e": "Soru sözcüğü + (partikül) + も + olumsuz fiil 'hiçbir' anlamı verir: どこにも行きません = hiçbir yere gitmem. どこでも olumlu cümlede 'her yer' demektir.",
+     "l": 3
+    },
+    {
+     "q": "「Bir şey içmek istiyorum」 anlamı için: 何（なに）---- 飲（の）みたいです。",
+     "o": [
+      "が",
+      "も",
+      "で",
+      "の",
+      "か"
+     ],
+     "a": 4,
+     "e": "Soru sözcüğü + か belirsizlik bildirir: 何か = bir şey. 何も olumsuz fiille 'hiçbir şey' anlamına gelir.",
+     "l": 2
+    },
+    {
+     "q": "「Bu, annemin yaptığı pasta」 anlamı için: これは 母（はは）が ---- ケーキです。",
+     "o": [
+      "作りました",
+      "作る",
+      "作って",
+      "作（つく）った",
+      "作らない"
+     ],
+     "a": 3,
+     "e": "İsmi niteleyen yan cümlede fiil düz (sade) biçimde olur; geçmiş için た biçimi: 母が作ったケーキ. ます biçimi isim önünde kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "だれ---- 窓（まど）を 開（あ）けましたか。",
+     "o": [
+      "で",
+      "は",
+      "へ",
+      "に",
+      "が"
+     ],
+     "a": 4,
+     "e": "Soru sözcüğü özne olduğunda は değil が alır: だれが開けましたか (kim açtı?).",
+     "l": 2
+    },
+    {
+     "q": "明日（あした）は 晴（は）れる ---- 思（おも）います。",
+     "o": [
+      "に",
+      "を",
+      "の",
+      "が",
+      "と"
+     ],
+     "a": 4,
+     "e": "Düşünce ve söz aktarımında alıntı partikülü と kullanılır: 晴れると思います = havanın açacağını düşünüyorum.",
+     "l": 1
+    },
+    {
+     "q": "十二月（じゅうにがつ）に なって、寒（さむ）---- なりました。",
+     "o": [
+      "い",
+      "く",
+      "な",
+      "に",
+      "で"
+     ],
+     "a": 1,
+     "e": "い-sıfat なる ile kullanılırken い düşer ve く gelir: 寒くなりました = soğudu. に, な-sıfat ve isimlerle kullanılır (静かになる).",
+     "l": 1
+    },
+    {
+     "q": "鉛筆（えんぴつ）が 三（さん）---- あります。",
+     "o": [
+      "匹（ひき）",
+      "冊（さつ）",
+      "本（ぼん）",
+      "台（だい）",
+      "枚（まい）"
+     ],
+     "a": 2,
+     "e": "Kalem gibi uzun ince nesneler 本 ile sayılır; 三本 さんぼん okunur. 枚 yassı nesneler, 冊 kitap, 台 makine, 匹 küçük hayvanlar içindir.",
+     "l": 1
+    },
+    {
+     "q": "本屋（ほんや）で 雑誌（ざっし）を 二（に）---- 買（か）いました。",
+     "o": [
+      "人（にん）",
+      "冊（さつ）",
+      "枚（まい）",
+      "個（こ）",
+      "本（ほん）"
+     ],
+     "a": 1,
+     "e": "Kitap, dergi ve defterler 冊 ile sayılır: 二冊 にさつ. 枚 kâğıt gibi yassı nesneler içindir.",
+     "l": 2
+    },
+    {
+     "q": "東京（とうきょう）と 大阪（おおさか）と、どちら---- 大（おお）きいですか。",
+     "o": [
+      "を",
+      "が",
+      "に",
+      "は",
+      "で"
+     ],
+     "a": 1,
+     "e": "Karşılaştırma sorusunda soru sözcüğü どちら özne olduğu için が alır: どちらが大きいですか.",
+     "l": 1
+    },
+    {
+     "q": "果物（くだもの）の 中（なか）---- りんごが 一番（いちばん） 好（す）きです。",
+     "o": [
+      "を",
+      "と",
+      "に",
+      "で",
+      "が"
+     ],
+     "a": 3,
+     "e": "En üstünlük kurulurken karşılaştırma alanı ～の中で ile verilir: 果物の中で一番 = meyveler arasında en çok.",
+     "l": 3
+    },
+    {
+     "q": "「Kendini zorlamasan iyi olur」 anlamı için: 無理（むり）を し---- ほうが いいですよ。",
+     "o": [
+      "なかった",
+      "ない",
+      "た",
+      "て",
+      "ます"
+     ],
+     "a": 1,
+     "e": "Olumsuz tavsiye ～ないほうがいい ile yapılır: 無理をしないほうがいい. したほうがいい tam tersine 'yapsan iyi olur' demektir.",
+     "l": 2
+    },
+    {
+     "q": "「Yağmur yağsa bile maç yapılacak」 anlamı için: 雨（あめ）が 降（ふ）っ----、試合（しあい）は 行（おこな）われます。",
+     "o": [
+      "ても",
+      "たら",
+      "たり",
+      "たので",
+      "て"
+     ],
+     "a": 0,
+     "e": "～ても '-se bile' anlamında karşıt koşul bildirir. ～たら ise düz koşuldur ('yağarsa').",
+     "l": 2
+    },
+    {
+     "q": "私は 友達（ともだち）---- 傘（かさ）を 貸（か）して もらいました。",
+     "o": [
+      "が",
+      "に",
+      "へ",
+      "で",
+      "を"
+     ],
+     "a": 1,
+     "e": "～てもらう yapısında eylemi yapan kişi に ile işaretlenir: 友達に貸してもらいました = arkadaşım bana ödünç verdi (ondan bu iyiliği aldım).",
+     "l": 3
+    },
+    {
+     "q": "「Arkadaşım bana kitabını ödünç verdi」 anlamı için: 友達（ともだち）が 私に 本（ほん）を 貸（か）して ----。",
+     "o": [
+      "さしあげました",
+      "くれました",
+      "いただきました",
+      "もらいました",
+      "あげました"
+     ],
+     "a": 1,
+     "e": "Özne başkası, alıcı konuşan olduğunda ～てくれる kullanılır. あげる konuşandan başkasına yönelir; もらう'da özne alan kişidir.",
+     "l": 2
     }
    ]
   },
@@ -945,6 +1335,396 @@
      ],
      "a": 2,
      "e": "Kişiler 人 ile sayılır ve 'iki kişi' düzensiz olarak ふたり okunur; 枚 yassı, 本 uzun nesneler, 台 araç ve makineler içindir.",
+     "l": 2
+    },
+    {
+     "q": "「消防署（しょうぼうしょ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Belediye binası",
+      "Karakol",
+      "Postane",
+      "Hastane",
+      "İtfaiye merkezi"
+     ],
+     "a": 4,
+     "e": "消防 'yangın söndürme', 署 'resmî daire' demektir: 消防署 itfaiye merkezidir. Karakol için 交番 ya da 警察署 kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "「救急車（きゅうきゅうしゃ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Otobüs",
+      "Taksi",
+      "Ambulans",
+      "Polis arabası",
+      "İtfaiye aracı"
+     ],
+     "a": 2,
+     "e": "救急 'acil yardım', 車 'araç': 救急車 ambulanstır. İtfaiye aracı 消防車 (しょうぼうしゃ) olur.",
+     "l": 2
+    },
+    {
+     "q": "「交番（こうばん）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Küçük karakol",
+      "Postane",
+      "Otobüs durağı",
+      "Nöbetçi eczane",
+      "Trafik ışığı"
+     ],
+     "a": 0,
+     "e": "交番 mahallelerdeki küçük polis noktasıdır; yol sormak ya da kayıp eşya bildirmek için gidilir.",
+     "l": 3
+    },
+    {
+     "q": "「証拠（しょうこ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Tanık, şahit",
+      "İfade, beyan",
+      "Delil, kanıt",
+      "Ceza, hüküm",
+      "Suçlu, fail"
+     ],
+     "a": 2,
+     "e": "証拠 'delil, kanıt' demektir. Tanık 証人 (しょうにん) olur.",
+     "l": 3
+    },
+    {
+     "q": "「被害者（ひがいしゃ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Mağdur",
+      "Şüpheli",
+      "Hâkim",
+      "Avukat",
+      "Tanık"
+     ],
+     "a": 0,
+     "e": "被害 'zarar görme', 者 'kişi': 被害者 mağdurdur. Şüpheli 容疑者 (ようぎしゃ) olur.",
+     "l": 3
+    },
+    {
+     "q": "「泥棒（どろぼう）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Tüccar",
+      "Polis",
+      "Bekçi",
+      "Hırsız",
+      "Dilenci"
+     ],
+     "a": 3,
+     "e": "泥棒 'hırsız' demektir: 泥棒に財布を盗まれた = cüzdanımı hırsız çaldı.",
+     "l": 1
+    },
+    {
+     "q": "「選挙（せんきょ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Seçim",
+      "Vergi",
+      "Hükümet",
+      "Anayasa",
+      "Meclis"
+     ],
+     "a": 0,
+     "e": "選挙 'seçim' demektir. Hükümet 政府 (せいふ), meclis 国会 (こっかい) olur.",
+     "l": 2
+    },
+    {
+     "q": "「政府（せいふ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Hükümet",
+      "Belediye",
+      "Vatandaş",
+      "Seçim",
+      "Ekonomi"
+     ],
+     "a": 0,
+     "e": "政府 'hükümet' demektir: 政府は新しい法律を作った = hükümet yeni bir kanun yaptı.",
+     "l": 2
+    },
+    {
+     "q": "「環境（かんきょう）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Nüfus",
+      "Sağlık",
+      "İklim",
+      "Ekonomi",
+      "Çevre"
+     ],
+     "a": 4,
+     "e": "環境 'çevre' demektir: 環境を守る = çevreyi korumak.",
+     "l": 2
+    },
+    {
+     "q": "「経済（けいざい）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Eğitim",
+      "Hukuk",
+      "Ekonomi",
+      "Tarih",
+      "Siyaset"
+     ],
+     "a": 2,
+     "e": "経済 'ekonomi' demektir. Siyaset 政治 (せいじ), tarih 歴史 (れきし) olur.",
+     "l": 2
+    },
+    {
+     "q": "'Postane' kelimesinin Japonca karşılığı hangisidir?",
+     "o": [
+      "消防署（しょうぼうしょ）",
+      "市役所（しやくしょ）",
+      "図書館（としょかん）",
+      "郵便局（ゆうびんきょく）",
+      "銀行（ぎんこう）"
+     ],
+     "a": 3,
+     "e": "郵便 'posta', 局 'daire': 郵便局 postanedir. 銀行 banka, 市役所 belediye binasıdır.",
+     "l": 1
+    },
+    {
+     "q": "'Havalimanı' kelimesinin Japonca karşılığı hangisidir?",
+     "o": [
+      "駅（えき）",
+      "交差点（こうさてん）",
+      "港（みなと）",
+      "車庫（しゃこ）",
+      "空港（くうこう）"
+     ],
+     "a": 4,
+     "e": "空 'gök', 港 'liman': 空港 havalimanıdır. 港 tek başına deniz limanı, 駅 tren istasyonudur.",
+     "l": 1
+    },
+    {
+     "q": "「台風（たいふう）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Tayfun",
+      "Yanardağ",
+      "Heyelan",
+      "Deprem",
+      "Sel"
+     ],
+     "a": 0,
+     "e": "台風 tayfundur. Deprem 地震 (じしん), sel 洪水 (こうずい) olur.",
+     "l": 2
+    },
+    {
+     "q": "'Hafif' anlamındaki 「軽（かる）い」 kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "暗（くら）い",
+      "弱（よわ）い",
+      "狭（せま）い",
+      "重（おも）い",
+      "低（ひく）い"
+     ],
+     "a": 3,
+     "e": "軽い 'hafif', 重い 'ağır' demektir. 低い 'alçak', 狭い 'dar' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "'Geniş' anlamındaki 「広（ひろ）い」 kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "低（ひく）い",
+      "短（みじか）い",
+      "狭（せま）い",
+      "細（ほそ）い",
+      "近（ちか）い"
+     ],
+     "a": 2,
+     "e": "広い 'geniş', 狭い 'dar' demektir: 狭い部屋 = dar oda. 短い 'kısa' (uzunluk) anlamındadır.",
+     "l": 2
+    },
+    {
+     "q": "'Yüksek' anlamındaki 「高（たか）い」 kelimesinin zıt anlamlısı hangisidir?",
+     "o": [
+      "浅（あさ）い",
+      "短（みじか）い",
+      "低（ひく）い",
+      "安（やす）い",
+      "小（ちい）さい"
+     ],
+     "a": 2,
+     "e": "高い 'yüksek' anlamında zıttı 低い'dır; 'pahalı' anlamında ise zıttı 安い olur. Bu yüzden anlam bağlamı önemlidir.",
+     "l": 2
+    },
+    {
+     "q": "「一人（ひとり）」 hangi anlama gelir?",
+     "o": [
+      "İki kişi, ikimiz",
+      "Birinci, ilk sıradaki",
+      "Herkes, bütün insanlar",
+      "Bir kişi, yalnız",
+      "Bir kez, bir defa"
+     ],
+     "a": 3,
+     "e": "一人 (ひとり) 'bir kişi' ya da 'yalnız' demektir: 一人で行く = yalnız gitmek. İki kişi 二人 (ふたり) olur.",
+     "l": 1
+    },
+    {
+     "q": "'Cuma' gününün Japonca karşılığı hangisidir?",
+     "o": [
+      "木曜日（もくようび）",
+      "火曜日（かようび）",
+      "水曜日（すいようび）",
+      "土曜日（どようび）",
+      "金曜日（きんようび）"
+     ],
+     "a": 4,
+     "e": "Japoncada günler: 月 pazartesi, 火 salı, 水 çarşamba, 木 perşembe, 金 cuma, 土 cumartesi, 日 pazar.",
+     "l": 2
+    },
+    {
+     "q": "「お休（やす）みなさい」 ifadesi ne zaman söylenir?",
+     "o": [
+      "Sabah karşılaşınca",
+      "Bir yere girerken",
+      "Yemekten sonra",
+      "Yatmaya giderken",
+      "Teşekkür ederken"
+     ],
+     "a": 3,
+     "e": "お休みなさい 'iyi geceler' anlamında yatmadan önce söylenir. Sabah selamı おはようございます'dır.",
+     "l": 1
+    },
+    {
+     "q": "「ごちそうさまでした」 ifadesi ne zaman söylenir?",
+     "o": [
+      "Evden çıkarken",
+      "Yemeğe başlarken",
+      "Özür dilerken",
+      "Eve dönünce",
+      "Yemek bitince"
+     ],
+     "a": 4,
+     "e": "ごちそうさまでした yemek bittiğinde teşekkür için söylenir; yemeğe başlarken いただきます denir.",
+     "l": 1
+    },
+    {
+     "q": "「いってきます」 ifadesini kim söyler?",
+     "o": [
+      "Misafiri karşılayan kişi",
+      "Evde kalıp uğurlayan kişi",
+      "Yemeği hazırlayan kişi",
+      "Eve dönen kişi",
+      "Evden çıkan kişi"
+     ],
+     "a": 4,
+     "e": "いってきます evden çıkan kişi söyler; evde kalan いってらっしゃい diye karşılık verir. Eve dönen ただいま der.",
+     "l": 2
+    },
+    {
+     "q": "「おかげさまで」 ifadesinin en uygun Türkçe karşılığı nedir?",
+     "o": [
+      "Hoş geldiniz",
+      "Sayenizde",
+      "Geçmiş olsun",
+      "Afiyet olsun",
+      "Kusura bakmayın"
+     ],
+     "a": 1,
+     "e": "おかげさまで 'sizin sayenizde' demektir; hâl hatır sorulunca nezaketle iyi olduğunu söylemek için kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "「急（いそ）ぐ」 fiilinin Türkçe karşılığı nedir?",
+     "o": [
+      "Geç kalmak",
+      "Koşmak",
+      "Acele etmek",
+      "Beklemek",
+      "Dinlenmek, mola vermek"
+     ],
+     "a": 2,
+     "e": "急ぐ 'acele etmek' demektir: 急いでください = lütfen acele edin. Geç kalmak 遅れる (おくれる) olur.",
+     "l": 2
+    },
+    {
+     "q": "「手伝（てつだ）う」 fiilinin Türkçe karşılığı nedir?",
+     "o": [
+      "Temizlik yapmak",
+      "Yardım etmek",
+      "Taşımak",
+      "Öğretmek",
+      "El sıkışmak"
+     ],
+     "a": 1,
+     "e": "手伝う 'yardım etmek' demektir: 母を手伝う = anneme yardım etmek.",
+     "l": 2
+    },
+    {
+     "q": "「調（しら）べる」 fiilinin Türkçe karşılığı nedir?",
+     "o": [
+      "Saklamak",
+      "Araştırmak",
+      "Göndermek",
+      "Unutmak",
+      "Hatırlamak"
+     ],
+     "a": 1,
+     "e": "調べる 'araştırmak, incelemek' demektir: 辞書で調べる = sözlükten bakmak.",
+     "l": 2
+    },
+    {
+     "q": "「借（か）りる」 fiilinin doğru anlamı aşağıdakilerden hangisidir?",
+     "o": [
+      "Geri vermek",
+      "Satın almak",
+      "Ödünç vermek",
+      "Ödünç almak",
+      "Kiraya vermek"
+     ],
+     "a": 3,
+     "e": "借りる 'ödünç almak', 貸す (かす) 'ödünç vermek' demektir: 図書館で本を借りる = kütüphaneden kitap ödünç almak.",
+     "l": 3
+    },
+    {
+     "q": "「医者（いしゃ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Hastane",
+      "Doktor",
+      "Hemşire",
+      "Eczacı",
+      "Hasta"
+     ],
+     "a": 1,
+     "e": "医者 'doktor' demektir. Hasta 患者 (かんじゃ), hastane 病院 (びょういん) olur.",
+     "l": 1
+    },
+    {
+     "q": "「記者（きしゃ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Gazeteci",
+      "Yazar",
+      "Şoför",
+      "Devlet memuru",
+      "Öğretmen"
+     ],
+     "a": 0,
+     "e": "記 'kaydetmek, yazmak', 者 'kişi': 記者 gazeteci, muhabir demektir. Yazar 作家 (さっか) olur.",
+     "l": 3
+    },
+    {
+     "q": "「市役所（しやくしょ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Polis karakolu",
+      "Belediye binası",
+      "Okul binası",
+      "Postane şubesi",
+      "Adliye sarayı, mahkeme"
+     ],
+     "a": 1,
+     "e": "市 'şehir', 役所 'resmî daire': 市役所 belediye binasıdır. Mahkeme 裁判所 (さいばんしょ) olur.",
+     "l": 3
+    },
+    {
+     "q": "「大切（たいせつ）」 kelimesinin Türkçe karşılığı nedir?",
+     "o": [
+      "Eski, yıpranmış",
+      "Önemli, değerli",
+      "Tehlikeli, riskli",
+      "Büyük, geniş",
+      "Kolay, basit"
+     ],
+     "a": 1,
+     "e": "大切 'önemli, değerli' demektir: 大切な物 = değerli eşya. 危険 (きけん) ise 'tehlikeli' anlamındadır.",
      "l": 2
     }
    ]
@@ -1537,6 +2317,396 @@
      "a": 4,
      "e": "発表される 'açıklanmak', 来週 'gelecek hafta' demektir.",
      "l": 1
+    },
+    {
+     "q": "「電車（でんしゃ）が 遅（おく）れたので、会議（かいぎ）に 間（ま）に合（あ）いませんでした。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tren gecikmeseydi toplantıya yetişirdim.",
+      "Tren geciktiği halde toplantıya zamanında yetiştim.",
+      "Toplantı uzadığı için trene yetişemedim.",
+      "Trene yetişemediğim için toplantıyı iptal ettim.",
+      "Tren geciktiği için toplantıya yetişemedim."
+     ],
+     "a": 4,
+     "e": "～ので sebep bildirir; 間に合いませんでした = yetişemedim. Neden tren gecikmesi, sonuç toplantıya yetişememektir.",
+     "l": 2
+    },
+    {
+     "q": "「窓（まど）を 開（あ）けても いいですか。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Pencere açık mı kalsın?",
+      "Pencereyi açmam gerekiyor mu?",
+      "Pencereyi açabilir miyim?",
+      "Lütfen pencereyi açmayın.",
+      "Pencereyi açar mısınız?"
+     ],
+     "a": 2,
+     "e": "～てもいいですか izin ister: 'açabilir miyim?'. Karşıdakinden rica 開けてくださいませんか olurdu.",
+     "l": 1
+    },
+    {
+     "q": "「彼女（かのじょ）は ピアノを 弾（ひ）きながら 歌（うた）いました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Piyano çalarken şarkı söyledi.",
+      "Şarkı söylemeden piyano çaldı.",
+      "Şarkı söyledikten sonra piyano çaldı.",
+      "Piyano çalmak yerine şarkı söyledi.",
+      "Piyano çaldıktan sonra şarkı söyledi."
+     ],
+     "a": 0,
+     "e": "～ながら iki eylemin aynı anda yapıldığını bildirir; ana eylem sondaki 歌いました'dır.",
+     "l": 2
+    },
+    {
+     "q": "「この 道（みち）を まっすぐ 行（い）くと、右（みぎ）に 銀行（ぎんこう）が あります。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu yoldan dümdüz giderseniz solda bir banka var.",
+      "Bankanın sağındaki yoldan dümdüz gidin.",
+      "Bu yoldan dümdüz giderseniz sağda bir banka var.",
+      "Bankanın önünden sağa dönüp dümdüz devam edin.",
+      "Bu yol dümdüz bankaya kadar gitmez."
+     ],
+     "a": 2,
+     "e": "～と burada 'yapınca, yapılırsa' anlamında doğal sonuç bildirir. 右 sağ, 左 (ひだり) sol demektir.",
+     "l": 2
+    },
+    {
+     "q": "「子（こ）どもの 時（とき）、犬（いぬ）を 飼（か）って いました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Çocukken bir köpek besliyordum.",
+      "Çocukken köpeklerden çok korkardım.",
+      "Çocuklar köpekle oynuyordu.",
+      "Çocukken hiç köpeğim olmadı.",
+      "Çocuğum bir köpek beslemek istiyor."
+     ],
+     "a": 0,
+     "e": "飼う 'beslemek (hayvan)'; ～ていました geçmişte süren durumu bildirir. 子どもの時 = çocukken.",
+     "l": 2
+    },
+    {
+     "q": "「医者（いしゃ）に お酒（さけ）を 飲（の）まないように 言（い）われました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Doktora içki içmemesini söyledim.",
+      "Doktora içki içmediğimi söyledim.",
+      "Doktor içkiyi tamamen bıraktığını söyledi.",
+      "Doktor bana içki içmememi söyledi.",
+      "Doktor içki içebileceğimi söyledi."
+     ],
+     "a": 3,
+     "e": "～ないように言う 'yapmamasını söylemek'; 言われました edilgendir, に alan 医者 söyleyen kişidir.",
+     "l": 3
+    },
+    {
+     "q": "「あの 店（みせ）は 安（やす）くて おいしいです。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "O lokanta hem ucuz hem lezzetli.",
+      "Bu lokanta ucuz olduğu için kalabalık.",
+      "O lokanta pahalı ama lezzetli.",
+      "O lokanta eskiden ucuz ve lezzetliydi.",
+      "O lokanta ucuz ama lezzetsiz."
+     ],
+     "a": 0,
+     "e": "い-sıfatın て biçimi (安くて) iki özelliği bağlar: ucuz ve lezzetli. です şimdiki zamandır.",
+     "l": 1
+    },
+    {
+     "q": "「明日（あした）までに この 仕事（しごと）を 終（お）わらせなければ なりません。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu işi en geç yarına kadar bitirmem gerekiyor.",
+      "Bu iş yarın kendiliğinden bitmiş olacak.",
+      "Bu işi dün bitirmem gerekiyordu.",
+      "Bu işe ancak yarından itibaren başlamam gerekiyor.",
+      "Bu işi yarına kadar bitirmem gerekmiyor."
+     ],
+     "a": 0,
+     "e": "までに son tarih bildirir; ～なければなりません zorunluluktur. 終わらせる 'bitirmek' (ettirgen) demektir.",
+     "l": 3
+    },
+    {
+     "q": "「その 映画（えいが）は 思（おも）ったより 面白（おもしろ）かったです。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "O filmi herkes ilginç buldu.",
+      "O filmin ilginç olacağını düşünüyorum.",
+      "O film hiç ilginç değildi.",
+      "O film sandığım kadar ilginç değildi.",
+      "O film sandığımdan daha ilginçti."
+     ],
+     "a": 4,
+     "e": "思ったより 'sandığımdan daha' demektir; 面白かった olumlu geçmiş zamandır. 'Sandığım kadar değil' 思ったほど～なかった olurdu.",
+     "l": 2
+    },
+    {
+     "q": "「泥棒（どろぼう）に 自転車（じてんしゃ）を 盗（ぬす）まれました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bisikletimi hırsıza sattım.",
+      "Hırsız bisikletimi çalamadı.",
+      "Bisikletim hırsız tarafından çalındı.",
+      "Bisikletimle kaçan hırsızı sonunda yakaladım.",
+      "Hırsızın bisikletini çaldım."
+     ],
+     "a": 2,
+     "e": "盗まれました edilgendir (zarar gören edilgen); に alan 泥棒 eylemi yapandır. Konuşanın bisikleti çalınmıştır.",
+     "l": 2
+    },
+    {
+     "q": "「台風（たいふう）の ため、飛行機（ひこうき）が 欠航（けっこう）に なりました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Tayfun geçince uçak seferleri yeniden başladı.",
+      "Tayfun nedeniyle uçak biraz gecikti.",
+      "Uçak tayfun yüzünden geri döndü.",
+      "Tayfun nedeniyle uçak seferi iptal edildi.",
+      "Tayfuna rağmen uçak zamanında kalktı."
+     ],
+     "a": 3,
+     "e": "～のため burada sebep bildirir. 欠航 bir uçak ya da gemi seferinin iptal edilmesidir; gecikme 遅延 (ちえん) olurdu.",
+     "l": 3
+    },
+    {
+     "q": "「弟（おとうと）に 宿題（しゅくだい）を 手伝（てつだ）って もらいました。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Erkek kardeşime ödevinde yardım ettim.",
+      "Erkek kardeşimle hiç ödev yapmadık.",
+      "Erkek kardeşim ödevini bana yaptırdı.",
+      "Erkek kardeşim ödevine yardım etmemi istedi.",
+      "Erkek kardeşim ödevimde bana yardım etti."
+     ],
+     "a": 4,
+     "e": "～てもらう yapısında konuşan iyiliği alan, に alan kişi (弟) yardımı yapandır.",
+     "l": 3
+    },
+    {
+     "q": "「日曜日（にちようび）は 銀行（ぎんこう）が 閉（し）まって います。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Pazar günleri banka kapalıdır.",
+      "Pazar günü bankayı biz kapattık.",
+      "Cumartesi günleri banka kapalıdır.",
+      "Pazar günleri banka açıktır.",
+      "Pazar günü banka kapanacak."
+     ],
+     "a": 0,
+     "e": "閉まる geçişsiz fiildir; ～ています sonuç durumunu (kapalı olmak) bildirir. 日曜日 pazar demektir.",
+     "l": 1
+    },
+    {
+     "q": "「彼（かれ）は 病気（びょうき）だった そうです。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Hastalanmamaya çalıştı.",
+      "Hasta olmak istemedi.",
+      "Hasta olduğunu hiç bilmiyordum.",
+      "Onun hasta olduğunu duydum.",
+      "Hasta gibi görünüyordu."
+     ],
+     "a": 3,
+     "e": "Düz biçim + そうです duyulan bilgiyi aktarır: '...mış, öyle duydum'. Görünüş bildiren そう isimle bu biçimde kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "「この 川（かわ）で 泳（およ）がないで ください。」 cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Bu nehirde hiç yüzmedim.",
+      "Bu nehirde yüzebilirsiniz.",
+      "Lütfen bu nehirde yüzmeyin.",
+      "Bu nehirde yüzmek zorundasınız.",
+      "Lütfen bu nehrin kıyısında koşmayın."
+     ],
+     "a": 2,
+     "e": "～ないでください olumsuz rica ve uyarıdır: 'yapmayın'. 川 nehir, 泳ぐ yüzmek demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Kütüphanede yüksek sesle konuşmayın.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "図書館（としょかん）の 中（なか）で 大（おお）きい 声（こえ）が 聞（き）こえました。",
+      "図書館（としょかん）で 小（ちい）さい 声（こえ）で 話（はな）して ください。",
+      "図書館（としょかん）で 大（おお）きい 声（こえ）で 話（はな）さないで ください。",
+      "図書館（としょかん）で 大（おお）きい 声（こえ）で 話（はな）しても いいです。",
+      "図書館（としょかん）で 大（おお）きい 声（こえ）で 話（はな）しました。"
+     ],
+     "a": 2,
+     "e": "～ないでください 'yapmayın' demektir; 大きい声で = yüksek sesle. 話してもいいです izin bildirir.",
+     "l": 1
+    },
+    {
+     "q": "“Hafta sonu ne yapacaksınız?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "週末（しゅうまつ）は 何（なに）を しましたか。",
+      "週末（しゅうまつ）は 何（なに）も しません。",
+      "週末（しゅうまつ）は どこへ 行（い）きますか。",
+      "週末（しゅうまつ）は 何（なに）を しますか。",
+      "週末（しゅうまつ）に 何（なに）か しましょう。"
+     ],
+     "a": 3,
+     "e": "Japoncada ます biçimi gelecek anlamı da taşır: 何をしますか = ne yapacaksınız. しましたか geçmiş zamandır.",
+     "l": 1
+    },
+    {
+     "q": "“Bu ayakkabılar bana biraz küçük.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "その 靴（くつ）は 私（わたし）には とても 小（ちい）さかったです。",
+      "この 靴（くつ）は 私（わたし）には 少（すこ）し 大（おお）きいです。",
+      "この 靴（くつ）は 私（わたし）には 少（すこ）し 高（たか）いです。",
+      "この 靴（くつ）は 私（わたし）の ものでは ありません。",
+      "この 靴（くつ）は 私（わたし）には 少（すこ）し 小（ちい）さいです。"
+     ],
+     "a": 4,
+     "e": "少し 'biraz', 小さい 'küçük' demektir; 私には 'bana göre, benim için' anlamı verir.",
+     "l": 1
+    },
+    {
+     "q": "“Kapıyı kim açtı?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "だれが ドアを 閉（し）めましたか。",
+      "だれに ドアを 開（あ）けて もらいましたか。",
+      "ドアは いつ 開（あ）きましたか。",
+      "だれが ドアを 開（あ）けましたか。",
+      "ドアを 開（あ）けても いいですか。"
+     ],
+     "a": 3,
+     "e": "Soru sözcüğü özne olunca が alır; 開ける 'açmak', 閉める 'kapatmak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Yarın hava güzel olursa denize gideceğiz.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "昨日（きのう） 天気（てんき）が よかったので、海（うみ）へ 行（い）きました。",
+      "明日（あした） 天気（てんき）が よくても、海（うみ）へ 行（い）きません。",
+      "明日（あした） 天気（てんき）が よかったら、山（やま）へ 行（い）きます。",
+      "明日（あした） 天気（てんき）が 悪（わる）かったら、海（うみ）へ 行（い）きます。",
+      "明日（あした） 天気（てんき）が よかったら、海（うみ）へ 行（い）きます。"
+     ],
+     "a": 4,
+     "e": "いい sıfatının geçmiş biçimi よかった'dır; ～たら koşul bildirir. 海 deniz, 山 dağ demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu mektubu Türkçeye çevirebilir misiniz?” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "この 手紙（てがみ）は トルコ語（ご）で 書（か）かれて いますか。",
+      "この 手紙（てがみ）を トルコ語（ご）に 訳（やく）しました。",
+      "この 手紙（てがみ）を 日本語（にほんご）に 訳（やく）して いただけませんか。",
+      "この 手紙（てがみ）を トルコ語（ご）で 書（か）いても いいですか。",
+      "この 手紙（てがみ）を トルコ語（ご）に 訳（やく）して いただけませんか。"
+     ],
+     "a": 4,
+     "e": "訳す 'çevirmek', ～に訳す '...-e çevirmek'; ～ていただけませんか kibar ricadır.",
+     "l": 2
+    },
+    {
+     "q": "“Uyumadan önce dişlerini fırçala.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "寝（ね）る 前（まえ）に 歯（は）を 磨（みが）かなくても いいです。",
+      "寝（ね）る 前（まえ）に 歯（は）を 磨（みが）きなさい。",
+      "歯（は）を 磨（みが）いてから 寝（ね）ました。",
+      "寝（ね）た 後（あと）で 歯（は）を 磨（みが）きなさい。",
+      "寝（ね）る 前（まえ）に 顔（かお）を 洗（あら）いなさい。"
+     ],
+     "a": 1,
+     "e": "寝る前に 'uyumadan önce'; ～なさい emir bildirir. 寝た後で 'uyuduktan sonra' demektir.",
+     "l": 1
+    },
+    {
+     "q": "“Ben de aynı şeyi düşünüyorum.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "私（わたし）も そう 思（おも）いません。",
+      "私（わたし）も 同（おな）じ ものを 買（か）いました。",
+      "私（わたし）も 同（おな）じ ことを 考（かんが）えて います。",
+      "私（わたし）だけ 同（おな）じ ことを 考（かんが）えました。",
+      "私（わたし）は 違（ちが）う ことを 考（かんが）えて います。"
+     ],
+     "a": 2,
+     "e": "も 'de/da', 同じこと 'aynı şey' demektir; 考えています süren düşünmeyi bildirir.",
+     "l": 1
+    },
+    {
+     "q": "“Şüpheli polisten kaçtı.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "容疑者（ようぎしゃ）は 自分（じぶん）で 警察（けいさつ）へ 行（い）きました。",
+      "容疑者（ようぎしゃ）は 警察（けいさつ）から 逃（に）げました。",
+      "容疑者（ようぎしゃ）は 警察（けいさつ）に 捕（つか）まりました。",
+      "容疑者（ようぎしゃ）は 警察（けいさつ）から 逃（に）げませんでした。",
+      "警察（けいさつ）は 容疑者（ようぎしゃ）から 逃（に）げました。"
+     ],
+     "a": 1,
+     "e": "逃げる 'kaçmak'; kaçılan yer から ile verilir. 捕まる 'yakalanmak' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Saat beşe kadar burada bekleyeceğim.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "五時（ごじ）から ここで 待（ま）って います。",
+      "五時（ごじ）まで ここで 待（ま）って います。",
+      "五時（ごじ）まで ここで 待（ま）ちませんでした。",
+      "五時（ごじ）までに ここに 来（き）て ください。",
+      "五時（ごじ）に ここで 待（ま）ちました。"
+     ],
+     "a": 1,
+     "e": "まで süre sonunu bildirir (-e kadar boyunca); までに 'en geç' demektir. から ise başlangıçtır.",
+     "l": 2
+    },
+    {
+     "q": "“Pasaportumu otelde unuttum.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "パスポートを 忘（わす）れないで ください。",
+      "パスポートを ホテルの 部屋（へや）に 置（お）いて おきます。",
+      "パスポートを ホテルで なくしませんでした。",
+      "パスポートを ホテルに 忘（わす）れて しまいました。",
+      "ホテルの 人（ひと）に パスポートを 見（み）せました。"
+     ],
+     "a": 3,
+     "e": "忘れる bir yerde unutulan eşyada yeri に ile alır; ～てしまいました istenmeyen sonucu vurgular.",
+     "l": 2
+    },
+    {
+     "q": "“Bu soruyu kimse cevaplayamadı.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "だれも この 質問（しつもん）を しませんでした。",
+      "だれも この 質問（しつもん）に 答（こた）えられませんでした。",
+      "だれでも この 質問（しつもん）に 答（こた）えられます。",
+      "だれか この 質問（しつもん）に 答（こた）えましたか。",
+      "私（わたし）だけ この 質問（しつもん）に 答（こた）えられませんでした。"
+     ],
+     "a": 1,
+     "e": "だれも + olumsuz 'hiç kimse'; 答えられる 答える fiilinin yeterlilik biçimidir. 答える cevaplanan şeyi に ile alır.",
+     "l": 3
+    },
+    {
+     "q": "“Japonca öğrenmeye başladım.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "日本語（にほんご）を 勉強（べんきょう）し始（はじ）めました。",
+      "日本語（にほんご）の 勉強（べんきょう）を やめました。",
+      "日本語（にほんご）を 勉強（べんきょう）しようと 思（おも）います。",
+      "日本語（にほんご）を 勉強（べんきょう）した ことが あります。",
+      "日本語（にほんご）を 勉強（べんきょう）し続（つづ）けて います。"
+     ],
+     "a": 0,
+     "e": "Fiil kökü + 始める 'yapmaya başlamak', + 続ける 'yapmaya devam etmek' demektir. やめる 'bırakmak'tır.",
+     "l": 3
+    },
+    {
+     "q": "“Deprem olursa hemen masanın altına girin.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "地震（じしん）の 後（あと）で、机（つくえ）の 上（うえ）に 乗（の）って ください。",
+      "地震（じしん）が 起（お）きたら、すぐ 机（つくえ）の 下（した）に 入（はい）って ください。",
+      "地震（じしん）が 起（お）きても、机（つくえ）の 下（した）に 入（はい）らないで ください。",
+      "地震（じしん）が 起（お）きた 時（とき）、机（つくえ）の 下（した）に いました。",
+      "地震（じしん）が 起（お）きたら、すぐ 外（そと）に 出（で）て ください。"
+     ],
+     "a": 1,
+     "e": "～たら koşul, ～てください talimat bildirir. 机の下 'masanın altı', 机の上 'masanın üstü' demektir.",
+     "l": 2
+    },
+    {
+     "q": "“Bu kelimenin anlamını bilmiyorum.” cümlesinin Japonca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "この 言葉（ことば）の 意味（いみ）を 教（おし）えました。",
+      "この 言葉（ことば）の 意味（いみ）が わかりません。",
+      "この 言葉（ことば）を 使（つか）った ことが ありません。",
+      "この 言葉（ことば）の 読（よ）み方（かた）が わかりません。",
+      "この 言葉（ことば）の 意味（いみ）を 知（し）って います。"
+     ],
+     "a": 1,
+     "e": "意味 'anlam'; わかる fiili nesnesini が ile alır, olumsuzu わかりません. 読み方 'okunuş' demektir.",
+     "l": 2
     }
    ]
   }
