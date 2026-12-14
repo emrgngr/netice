@@ -54,6 +54,10 @@ import 'package:netice_sinav/ui/update_ui.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:netice_sinav/ui/exam_picker.dart';
 import 'package:netice_sinav/ui/tests_screen.dart';
+import 'package:netice_sinav/ui/netice_kolluk_screen.dart';
+import 'package:netice_sinav/ui/live_race_screen.dart';
+import 'package:netice_sinav/ui/time_alert_screen.dart';
+import 'package:netice_sinav/core/live_race.dart';
 import 'dart:math' as math;
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -636,6 +640,47 @@ void main() {
           });
         }
         if (konu != null) await shot(tester, app(p, night, TopicScreen(topic: konu)), size, '${d}_95_kolluk_konu_$m');
+      }
+    }
+    debugDisableShadows = true;
+  });
+
+  // Netice Kolluk bölümü, canlı yarışma ve süre uyarıları (kılavuz, rehber videoları, site).
+  testWidgets('netice kolluk ve yarisma', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (c) async => Directory.systemTemp.createTempSync('ky').path);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    LiveRace race() {
+      final qs = Content.questionsOf('kpss_lisans').where((q) => q.options.length <= 5).skip(40).take(10).toList();
+      final r = LiveRace(questions: qs, seconds: 20, title: 'KPSS Lisans', random: math.Random(4));
+      r.addHost('Deniz', '⭐');
+      for (final (n, a) in [('Elif', '🦊'), ('Mert', '🐼'), ('Zeynep', '🦉'), ('Can', '🚀'), ('Ayşe', '🐝'), ('Burak', '🐯'), ('Selin', '🦋')]) {
+        r.join(pin: r.pin, nick: n, avatar: a);
+      }
+      return r;
+    }
+
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
+        final p = demoProgress();
+        await shot(tester, app(p, night, const NeticeKollukScreen()), size, '${d}_96_netice_kolluk_$m');
+        await shot(tester, app(p, night, const NeticeKollukScreen(sekme: KollukSekme.mevzuat)), size, '${d}_96b_kolluk_mevzuat_$m');
+        await shot(tester, app(p, night, const LiveRaceSetupScreen()), size, '${d}_97_canli_yarisma_$m');
+        final r = race();
+        await shot(tester, app(p, night, LiveRaceHostScreen(race: r, offline: true, auto: false, music: false)), size, '${d}_97b_yarisma_oda_$m');
+        r.start();
+        final t0 = DateTime.now();
+        for (final (k, pl) in r.players.indexed) {
+          r.answer(pl, k.isEven ? r.current!.answer : (r.current!.answer + 1) % r.current!.options.length, t0.add(Duration(milliseconds: 1500 + k * 900)));
+        }
+        r.reveal();
+        r.board();
+        await shot(tester, app(p, night, LiveRaceHostScreen(race: r, offline: true, auto: false, music: false)), size, '${d}_97c_yarisma_siralama_$m');
+        await tester.pumpWidget(const SizedBox());
+        await shot(tester, app(p, night, const TimeAlertScreen()), size, '${d}_98_sure_uyarilari_$m');
       }
     }
     debugDisableShadows = true;
