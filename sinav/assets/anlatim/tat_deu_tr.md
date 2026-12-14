@@ -9,7 +9,7 @@
 
 ## 1. Bu çalışma seti ve Tatoeba
 
-Bu konudaki 3000 soru, gönüllülerin oluşturduğu açık çok dilli cümle veritabanı **Tatoeba**'dan (tatoeba.org) alınan gerçek Almanca–Türkçe cümle çiftleriyle hazırlandı. Tatoeba'daki cümleler Creative Commons Atıf 2.0 Fransa (CC BY 2.0 FR) lisansıyla paylaşılır; bu lisans, kaynağı ve katkıcıyı belirtmek şartıyla cümlelerin ticari uygulamalarda da kullanılmasına izin verir. Bu nedenle her sorunun altındaki dayanak satırında iki cümlenin Tatoeba numarası ve cümleyi ekleyen kişinin kullanıcı adı yazar.
+Bu konudaki 5000 soru, gönüllülerin oluşturduğu açık çok dilli cümle veritabanı **Tatoeba**'dan (tatoeba.org) alınan gerçek Almanca–Türkçe cümle çiftleriyle hazırlandı. Tatoeba'daki cümleler Creative Commons Atıf 2.0 Fransa (CC BY 2.0 FR) lisansıyla paylaşılır; bu lisans, kaynağı ve katkıcıyı belirtmek şartıyla cümlelerin ticari uygulamalarda da kullanılmasına izin verir. Bu nedenle her sorunun altındaki dayanak satırında iki cümlenin Tatoeba numarası ve cümleyi ekleyen kişinin kullanıcı adı yazar.
 
 Cümleler seçilirken en az bir tarafı o dilin anadili konuşanına ait olan, topluluktan olumsuz oy almamış ve 3–18 kelime (Çince ve Japoncada 4–30 karakter) uzunluğundaki çiftler tercih edildi. Sorular üç düzeye ayrıldı: kısa günlük cümleler (kolay), orta uzunlukta cümleler (orta) ve yan cümle, kip ya da birden çok zaman içeren uzun cümleler (zor). Soruların yarısında Almanca cümlenin Türkçe karşılığını, yarısında Türkçe cümlenin Almanca karşılığını bulursunuz.
 

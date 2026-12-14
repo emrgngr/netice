@@ -605,3 +605,496 @@ T_FEN = {
     'fen_basit_makineler': [fn_lever, fn_pulley],
     'fen_elektrik': [fn_ohm, fn_series, fn_energy],
 }
+
+
+# ============================================================== sayısal mantık (KPSS)
+
+def sm_arith_seq(r):
+    a, d = r.randint(-20, 40), r.choice([x for x in range(-9, 13) if x])
+    n = r.randint(5, 6)
+    seq = [a + d * i for i in range(n)]
+    k = r.randint(n + 1, n + 8)
+    ans = a + d * (k - 1)
+    return ('%s, ... biçiminde devam eden sayı dizisinin %d. terimi kaçtır?' % (', '.join(map(str, seq)), k), ans,
+            [ans + d, ans - d, a + d * k, ans + 1, a * k],
+            'Ortak fark %d; a_%d = %d + (%d − 1)·%d = %d.' % (d, k, a, k, d, ans))
+
+
+def sm_geo_seq(r):
+    a, q = r.randint(1, 9), r.choice([2, 3, -2])
+    n = 4
+    seq = [a * q ** i for i in range(n)]
+    ans = a * q ** n
+    return ('%s, ? dizisinde soru işareti yerine hangi sayı gelmelidir?' % ', '.join(map(str, seq)), ans,
+            [seq[-1] + (seq[-1] - seq[-2]), ans * q, -ans, ans + a, ans // q if q != -2 else ans + 4],
+            'Her terim bir öncekinin %d katı; %d · %d = %d.' % (q, seq[-1], q, ans))
+
+
+def sm_second_diff(r):
+    a, b, c = r.randint(1, 3), r.randint(-5, 8), r.randint(-10, 10)
+    f = lambda n: a * n * n + b * n + c  # noqa: E731
+    seq = [f(n) for n in range(1, 6)]
+    ans = f(6)
+    return ('%s, ? dizisinde ardışık terimler arasındaki farklar düzenli artmaktadır. Soru işareti yerine hangi sayı gelmelidir?' % ', '.join(map(str, seq)), ans,
+            [2 * seq[-1] - seq[-2], ans + 2 * a, ans - 2 * a, ans + 1, seq[-1] + 2 * a],
+            'Farklar %s; bir sonraki fark %d, sonuç %d.' % (', '.join(str(seq[i + 1] - seq[i]) for i in range(4)), ans - seq[-1], ans))
+
+
+def sm_op(r):
+    p, q, s = r.randint(2, 5), r.randint(2, 5), r.randint(-6, 6)
+    x, y = r.randint(1, 9), r.randint(1, 9)
+    form = r.choice(['lin', 'mix'])
+    if form == 'lin':
+        f = lambda a, b: p * a + q * b + s  # noqa: E731
+        rule = 'a ★ b = %da + %db %s' % (p, q, ('+ %d' % s) if s > 0 else ('− %d' % -s) if s < 0 else '')
+        rule = rule.rstrip()
+    else:
+        f = lambda a, b: a * b + p * a - q  # noqa: E731
+        rule = 'a ★ b = a·b + %da − %d' % (p, q)
+    z = r.randint(1, 6)
+    ans = f(f(x, y), z)
+    return ('Gerçel sayılar kümesinde %s işlemi tanımlanıyor. (%d ★ %d) ★ %d işleminin sonucu kaçtır?' % (rule, x, y, z), ans,
+            [f(x, f(y, z)) if f(x, f(y, z)) != ans else ans + 3, f(x, y), ans + p, ans - q, ans + 1],
+            '%d ★ %d = %d; %d ★ %d = %d.' % (x, y, f(x, y), f(x, y), z, ans))
+
+
+AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran']
+
+
+def sm_table(r):
+    n = r.choice([4, 5, 6])
+    shop = r.choice(['bir kırtasiyenin', 'bir fırının', 'bir kitapçının', 'bir ilçe kütüphanesinin', 'bir spor salonunun'])
+    unit = {'bir kırtasiyenin': 'defter sattığı', 'bir fırının': 'ekmek sattığı', 'bir kitapçının': 'kitap sattığı',
+            'bir ilçe kütüphanesinin': 'kitap ödünç verdiği', 'bir spor salonunun': 'yeni üye kaydettiği'}[shop]
+    vals = [r.randint(2, 40) * 10 for _ in range(n)]
+    tbl = '; '.join('%s: %d' % (AYLAR[i], v) for i, v in enumerate(vals))
+    ask = r.choice(['ort', 'fark', 'yuzde'])
+    if ask == 'ort':
+        tot = sum(vals)
+        if tot % n:
+            return None
+        ans = tot // n
+        return ('Aşağıda %s aylara göre %s sayılar verilmiştir.\n%s\nBu %d ayın aylık ortalaması kaçtır?' % (shop, unit, tbl, n), ans,
+                [tot, ans + 10, ans - 10, max(vals), sorted(vals)[n // 2]],
+                'Toplam %d; %d / %d = %d.' % (tot, tot, n, ans))
+    if ask == 'fark':
+        ans = max(vals) - min(vals)
+        if ans == 0:
+            return None
+        return ('Aşağıda %s aylara göre %s sayılar verilmiştir.\n%s\nEn yüksek ve en düşük ay arasındaki fark kaçtır?' % (shop, unit, tbl), ans,
+                [max(vals), min(vals), ans + 10, ans - 10 if ans > 10 else ans + 20, sum(vals) // n],
+                'En yüksek %d, en düşük %d; fark %d.' % (max(vals), min(vals), ans))
+    i, j = r.sample(range(n), 2)
+    a, b = vals[i], vals[j]
+    ch = Fr(b - a, a) * 100
+    if ch.denominator != 1 or a == b:
+        return None
+    ans = int(ch)
+    return ('Aşağıda %s aylara göre %s sayılar verilmiştir.\n%s\n%s ayından %s ayına değişim yüzde kaçtır? (Azalış eksi işaretlidir.)' % (shop, unit, tbl, AYLAR[i], AYLAR[j]), ans,
+            [b - a, -ans, ans + 10, ans - 10, int(Fr(b - a, b) * 100) if (Fr(b - a, b) * 100).denominator == 1 else ans + 5],
+            '(%d − %d) / %d · 100 = %d.' % (b, a, a, ans))
+
+
+T_SAYISAL_MANTIK = [sm_arith_seq, sm_geo_seq, sm_second_diff, sm_op, sm_table]
+
+
+# ============================================================== coğrafya hesapları
+
+def cg_local_time(r):
+    a, b = r.sample(range(26, 45), 2)
+    h = r.randint(6, 18)
+    m = r.choice([0, 10, 20, 30, 40, 50])
+    diff = (b - a) * 4
+    tot = h * 60 + m + diff
+    ans = '%02d.%02d' % (tot // 60, tot % 60)
+    wrong = ['%02d.%02d' % ((h * 60 + m - diff) // 60, (h * 60 + m - diff) % 60),
+             '%02d.%02d' % ((h * 60 + m + diff // 2) // 60, (h * 60 + m + diff // 2) % 60),
+             '%02d.%02d' % ((h * 60 + m + diff + 60) // 60, (h * 60 + m + diff + 60) % 60),
+             '%02d.%02d' % ((h * 60 + m + diff * 2) // 60, (h * 60 + m + diff * 2) % 60),
+             '%02d.%02d' % ((h * 60 + m + abs(b - a)) // 60, (h * 60 + m + abs(b - a)) % 60)]
+    return ('%d° Doğu boylamındaki bir yerde yerel saat %02d.%02d iken %d° Doğu boylamındaki bir yerde yerel saat kaçtır?' % (a, h, m, b), sopts(r, ans, wrong),
+            None, 'Her 1° boylam farkı 4 dakikadır; %d° fark %d dakika. Doğuya gidildikçe saat ileridir: %s.' % (abs(b - a), abs(diff), ans))
+
+
+def cg_scale(r):
+    s = r.choice([25000, 50000, 100000, 200000, 250000, 500000, 1000000, 2000000])
+    cm = r.choice([Fr(1, 2), Fr(1), Fr(3, 2), Fr(2), Fr(5, 2), Fr(3), Fr(4), Fr(5), Fr(6), Fr(8), Fr(10), Fr(12)])
+    km = cm * s / 100000
+    if r.random() < .5:
+        return ('1/%d ölçekli bir haritada iki nokta arasındaki uzaklık %s cm dir. Bu iki nokta arasındaki gerçek uzaklık kaç km dir?' % (s, fr(cm)), km,
+                [km * 10, km / 10, km * 2, cm * s / 1000, km + 1],
+                'Gerçek uzaklık = %s · %d cm = %s km.' % (fr(cm), s, fr(km)))
+    return ('Gerçekte %s km olan bir uzaklık, 1/%d ölçekli bir haritada kaç cm ile gösterilir?' % (fr(km), s), cm,
+            [cm * 10, cm / 10, cm * 2, km, cm + 1],
+            'Harita uzunluğu = %s km · 100000 / %d = %s cm.' % (fr(km), s, fr(cm)))
+
+
+def cg_noon_angle(r):
+    lat = r.randint(36, 42)
+    day = r.choice([('21 Mart', 0), ('23 Eylül', 0), ('21 Haziran', Fr(47, 2)), ('21 Aralık', Fr(-47, 2))])
+    ans = 90 - abs(lat - day[1])
+    ans = Fr(ans)
+    return ('%d° Kuzey enleminde bulunan bir yerde %s tarihinde öğle vakti Güneş ışınlarının yere düşme açısı kaç derecedir? (Dönencelerin enlemi 23°30′ = 23,5° alınacaktır.)' % (lat, day[0]), ans,
+            [Fr(90 - lat), Fr(lat), ans + Fr(47, 2), ans - Fr(47, 2) if ans > 24 else ans + 10, Fr(180) - ans],
+            'Açı = 90° − |enlem − Güneşin dik geldiği enlem| = 90 − |%d − (%s)| = %s°.' % (lat, fr(day[1]), fr(ans)))
+
+
+ILLER = ['Batıkent', 'Yeşilova', 'Karaçam', 'Akpınar', 'Dereköy', 'Gökçeada', 'Taşlıca', 'Ulupınar', 'Kızılırmak ilçesi', 'Sarıyurt']
+
+
+def cg_density(r):
+    il = r.choice(ILLER)
+    A = r.choice([500, 800, 1000, 1200, 1500, 2000, 2500, 4000, 5000, 8000])
+    d = r.randint(5, 300)
+    N = A * d
+    return ('Yüz ölçümü %d km² ve nüfusu %d olan kurgusal %s yöresinin aritmetik nüfus yoğunluğu kaç kişi/km² dir?' % (A, N, il), d,
+            [d * 10, d + 10, d - 5 if d > 5 else d + 20, N // 1000, d * 2],
+            'Nüfus / yüz ölçümü = %d / %d = %d kişi/km².' % (N, A, d))
+
+
+def cg_growth(r):
+    P0 = r.choice([100000, 200000, 250000, 400000, 500000, 800000, 1000000])
+    rate = r.choice([5, 8, 10, 12, 15, 18, 20, 25, -5, -10])
+    inc = P0 * rate // 1000
+    ans = P0 + inc
+    return ('Nüfusu %d olan bir yerleşmede yıllık nüfus artış hızı binde %d tür. Bir yıl sonra nüfus yaklaşık kaç olur?' % (P0, rate), ans,
+            [P0 + P0 * rate // 100, P0 - inc, P0 + inc * 2, P0 + rate, ans + 1000],
+            'Artış = %d · %d / 1000 = %d; yeni nüfus %d.' % (P0, rate, inc, ans))
+
+
+T_COG_KONUM = [cg_local_time, cg_scale, cg_noon_angle]
+T_COG_NUFUS = [cg_density, cg_growth]
+
+
+# ============================================================== kalıtım
+
+def bz_mono(r):
+    traits = r.choice([('bezelyede tohum rengi', 'Y', 'sarı', 'yeşil'), ('bezelyede tohum şekli', 'D', 'düzgün', 'buruşuk'),
+                       ('bezelyede çiçek rengi', 'M', 'mor', 'beyaz'), ('bezelyede boy', 'U', 'uzun', 'kısa'),
+                       ('bir bitkide meyve rengi', 'K', 'kırmızı', 'sarı')])
+    name, L, dom, rec = traits
+    l = L.lower()
+    g = {0: L + L, 1: L + l, 2: l + l}
+    p1, p2 = r.choice([(1, 1), (1, 2), (0, 2), (1, 0), (0, 1)])
+    def alle(x):
+        return [g[x][0], g[x][1]]
+    kids = [a + b for a in alle(p1) for b in alle(p2)]
+    nrec = sum(1 for k in kids if k == l + l)
+    ask = r.choice(['rec', 'dom'])
+    if ask == 'rec':
+        ans = Fr(nrec, 4)
+        what = rec
+    else:
+        ans = Fr(4 - nrec, 4)
+        what = dom
+    return ('%s için %s karakteri baskındır (%s), %s çekiniktir (%s). %s × %s çaprazlamasında oluşacak bir bireyin %s fenotipli olma olasılığı kaçtır?'
+            % (name.capitalize(), dom, L, rec, l, g[p1], g[p2], what), ans,
+            [Fr(1, 4), Fr(1, 2), Fr(3, 4), Fr(1), Fr(0)],
+            'Gamet birleşimleri: %s → %s fenotip olasılığı %s.' % (', '.join(kids), what, fr(ans)))
+
+
+def bz_di(r):
+    a = r.choice(['AaBb', 'AaBB', 'AABb', 'Aabb', 'aaBb'])
+    b = r.choice(['AaBb', 'aabb', 'AaBb', 'Aabb', 'aaBb'])
+
+    def p_rec(x, y, i):
+        ga = x[2 * i:2 * i + 2]
+        gb = y[2 * i:2 * i + 2]
+        return Fr(sum(1 for u in ga for v in gb if u.islower() and v.islower()), 4)
+    pa, pb = p_rec(a, b, 0), p_rec(a, b, 1)
+    ask = r.choice(['aabb', 'A_B_', 'A_bb'])
+    if ask == 'aabb':
+        ans = pa * pb
+        what = 'aabb genotipli'
+    elif ask == 'A_B_':
+        ans = (1 - pa) * (1 - pb)
+        what = 'her iki baskın özelliği gösteren (A_B_)'
+    else:
+        ans = (1 - pa) * pb
+        what = 'A_bb fenotipli'
+    return ('Genler bağımsız kalıtılmaktadır. %s × %s çaprazlamasından oluşan bir bireyin %s olma olasılığı kaçtır?' % (a, b, what), ans,
+            [Fr(1, 16), Fr(3, 16), Fr(9, 16), Fr(1, 4), Fr(1, 8), Fr(3, 8), Fr(1, 2), Fr(0)],
+            'Her gen çifti ayrı hesaplanır: aa olasılığı %s, bb olasılığı %s; sonuç %s.' % (fr(pa), fr(pb), fr(ans)))
+
+
+def bz_meiosis(r):
+    n2 = r.choice([8, 12, 14, 16, 20, 24, 26, 30, 38, 40, 44, 46, 48, 52, 60, 78])
+    cells = r.randint(1, 12)
+    ask = r.choice(['gamet', 'krom', 'mitoz'])
+    if ask == 'gamet':
+        ans = cells * 4
+        return ('2n = %d kromozomlu bir hayvanda %d ana hücre mayoz bölünme geçiriyor. Toplam kaç hücre oluşur?' % (n2, cells), ans,
+                [cells * 2, cells * 8, ans + 4, n2 // 2, cells],
+                'Her mayoz 4 hücre verir: %d · 4 = %d.' % (cells, ans))
+    if ask == 'krom':
+        ans = n2 // 2
+        return ('Vücut hücrelerinde %d kromozom bulunan bir canlının mayozla oluşan üreme hücrelerinde kaç kromozom bulunur?' % n2, ans,
+                [n2, n2 * 2, ans + 1, ans - 1, n2 // 4 if n2 % 4 == 0 else ans + 2],
+                'Mayozla kromozom sayısı yarıya iner: %d / 2 = %d.' % (n2, ans))
+    k = r.randint(2, 6)
+    ans = 2 ** k
+    return ('2n = %d kromozomlu bir hücre art arda %d kez mitoz bölünme geçiriyor. Oluşan hücre sayısı kaçtır?' % (n2, k), ans,
+            [2 * k, ans * 2, ans // 2, n2, ans + 2],
+            'Her mitozda hücre sayısı ikiye katlanır: 2^%d = %d.' % (k, ans))
+
+
+T_KALITIM = [bz_mono, bz_di, bz_meiosis]
+
+
+# --- DNA, protein sentezi, ekoloji -------------------------------------------------------------
+
+def dna_bonds(r):
+    a = r.randint(20, 400)
+    g = r.randint(20, 400)
+    n = 2 * (a + g)
+    ask = r.choice(['g', 'h', 'h2'])
+    if ask == 'g':
+        return ('Çift zincirli bir DNA molekülünde toplam %d nükleotit vardır. Adenin nükleotit sayısı %d olduğuna göre guanin nükleotit sayısı kaçtır?' % (n, a), g,
+                [a, n // 2, n - a, g * 2, g + a],
+                'A = T = %d, G = C = (%d − 2·%d) / 2 = %d.' % (a, n, a, g))
+    h = 2 * a + 3 * g
+    if ask == 'h':
+        return ('Çift zincirli bir DNA molekülünde %d adenin ve %d guanin nükleotiti bulunmaktadır. Bu molekülde toplam kaç zayıf hidrojen bağı vardır?' % (a, g), h,
+                [2 * g + 3 * a, 2 * (a + g), 3 * (a + g), h // 2, h + 2],
+                'A–T arasında 2, G–C arasında 3 hidrojen bağı: 2·%d + 3·%d = %d.' % (a, g, h))
+    return ('Toplam %d nükleotitten oluşan çift zincirli bir DNA molekülünde %d hidrojen bağı bulunmaktadır. Bu molekülde kaç sitozin nükleotiti vardır?' % (n, h), g,
+            [a, n // 2 - g + 1, h - n, g * 2, g + 2],
+            'H = 2A + 3G ve A + G = %d ise G = H − 2(A + G) = %d − %d = %d; C = G.' % (n // 2, h, n, g))
+
+
+def dna_percent(r):
+    a = r.randint(5, 45)
+    ask = r.choice(['g', 'pur', 'at'])
+    if ask == 'g':
+        return ('Çift zincirli bir DNA molekülündeki nükleotitlerin %%%d kadarı timin içermektedir. Bu molekülde guanin içeren nükleotitlerin oranı yüzde kaçtır?' % a, 50 - a,
+                [a, 100 - a, 100 - 2 * a, 50 + a, 25],
+                'T = A = %%%d, A + T = %%%d; G = C = (100 − %d) / 2 = %%%d.' % (a, 2 * a, 2 * a, 50 - a))
+    if ask == 'pur':
+        return ('Çift zincirli bir DNA molekülünde adenin oranı %%%d ise pürin bazlarının (A + G) toplam oranı yüzde kaçtır?' % a, 50,
+                [a, 100 - a, 2 * a, 50 - a, 50 + a],
+                'Çift zincirde pürin = pirimidin olduğundan A + G her zaman %50 dir.')
+    return ('Çift zincirli bir DNA molekülünde sitozin oranı %%%d tir. Bu molekülde adenin ile timin oranlarının toplamı yüzde kaçtır?' % a, 100 - 2 * a,
+            [50 - a, 2 * a, 100 - a, 50 + a, a],
+            'G = C = %%%d, G + C = %%%d; A + T = 100 − %d = %%%d.' % (a, 2 * a, 2 * a, 100 - 2 * a))
+
+
+def dna_replication(r):
+    n = r.choice(range(200, 4001, 100))
+    k = r.randint(1, 6)
+    ask = r.choice(['mol', 'nuk', 'eski'])
+    m = 2 ** k
+    if ask == 'mol':
+        return ('Bir DNA molekülü art arda %d kez eşlendiğinde toplam kaç DNA molekülü oluşur?' % k, m,
+                [2 * k, m * 2, m // 2 if m > 2 else 3, m - 1, k + 1],
+                'Her eşlenmede sayı ikiye katlanır: 2^%d = %d.' % (k, m))
+    if ask == 'nuk':
+        ans = n * (m - 1)
+        return ('%d nükleotitli çift zincirli bir DNA molekülü art arda %d kez eşleniyor. Bu süreçte ortamdan kaç serbest nükleotit kullanılır?' % (n, k), ans,
+                [n * m, n * k, n * (m - 2) if m > 2 else n * 3, ans // 2, n * (2 * m - 1)],
+                'Oluşan %d molekülden birinin nükleotitleri zaten vardı: %d · (2^%d − 1) = %d.' % (m, n, k, ans))
+    ans = m - 2
+    return ('Yarı korunumlu eşlenmeye göre bir DNA molekülü %d kez eşleniyor. Oluşan moleküllerden kaç tanesi eski zincirlerden hiçbirini taşımaz?' % k, ans,
+            [m, 2, m - 1, m // 2, ans + 3],
+            '2^%d = %d molekülün 2 tanesi birer eski zincir taşır: %d − 2 = %d.' % (k, m, m, ans))
+
+
+def dna_protein(r):
+    aa = r.randint(20, 600)
+    ask = r.choice(['aa', 'bag', 'dna', 'su'])
+    mrna = 3 * (aa + 1)
+    if ask == 'aa':
+        return ('Başlangıç ve bitiş kodonu dahil %d nükleotitten oluşan bir mRNA bölgesinin şifresi çevrildiğinde kaç amino asitli bir polipeptit oluşur? (Bitiş kodonu amino asit şifrelemez.)' % mrna, aa,
+                [aa + 1, mrna, aa - 1, mrna // 2, aa * 2],
+                '%d / 3 = %d kodon; bitiş kodonu çıkarılınca %d amino asit.' % (mrna, aa + 1, aa))
+    if ask == 'bag':
+        return ('%d amino asitten oluşan tek zincirli bir polipeptitte kaç peptit bağı bulunur?' % aa, aa - 1,
+                [aa, aa + 1, aa * 2, aa - 2, 3 * aa],
+                'n amino asit arasında n − 1 peptit bağı: %d − 1 = %d.' % (aa, aa - 1))
+    if ask == 'dna':
+        ans = 6 * (aa + 1)
+        return ('%d amino asitli bir polipeptidi şifreleyen gen bölgesi (bitiş kodonu dahil, intron yok) çift zincirli DNA olarak kaç nükleotit içerir?' % aa, ans,
+                [3 * (aa + 1), 6 * aa, 3 * aa, ans + 6, 2 * aa],
+                'mRNA: 3·(%d + 1) = %d nükleotit; DNA çift zincir: 2·%d = %d.' % (aa, mrna, mrna, ans))
+    return ('%d amino asit dehidrasyon sentezi ile tek bir polipeptit zinciri oluşturuyor. Bu sırada kaç molekül su açığa çıkar?' % aa, aa - 1,
+            [aa, aa + 1, aa // 2, 2 * (aa - 1), aa - 2],
+            'Her peptit bağında 1 su çıkar: %d − 1 = %d.' % (aa, aa - 1))
+
+
+def eco_energy(r):
+    base = r.choice([1000, 2000, 5000, 10000, 20000, 25000, 40000, 50000, 80000, 100000, 200000, 500000, 1000000])
+    lvl = r.randint(2, 4)
+    pct = r.choice([10, 10, 10, 20])
+    ans = Fr(base) * Fr(pct, 100) ** (lvl - 1)
+    names = {2: 'birincil tüketicilere (2. trofik düzey)', 3: 'ikincil tüketicilere (3. trofik düzey)', 4: 'üçüncül tüketicilere (4. trofik düzey)'}
+    return ('Bir besin zincirinde üreticilerin depoladığı enerji %d kJ dir. Her trofik düzeyden bir üst düzeye enerjinin %%%d kadarı aktarıldığına göre %s kaç kJ enerji ulaşır?'
+            % (base, pct, names[lvl]), ans,
+            [ans * 10, ans / 10, Fr(base) * Fr(pct, 100) * (lvl - 1), ans * 2, ans * 100],
+            '%d · (%d/100)^%d = %s kJ.' % (base, pct, lvl - 1, fr(ans)))
+
+
+T_DNA = [dna_bonds, dna_percent, dna_replication, dna_protein]
+T_EKOLOJI = [eco_energy]
+
+
+# --- Çarpanlara ayırma ve özdeşlikler ---------------------------------------------------------
+
+def ca_diff_sq(r):
+    a = r.randint(11, 199)
+    b = r.randint(1, a - 1)
+    ans = a * a - b * b
+    return ('%d² − %d² işleminin sonucu kaçtır?' % (a, b), ans,
+            [(a - b) ** 2, ans + 2 * b, ans - (a - b), (a + b) * (a - b + 1), ans + 10],
+            'İki kare farkı: (%d − %d)(%d + %d) = %d · %d = %d.' % (a, b, a, b, a - b, a + b, ans))
+
+
+def ca_sum_prod(r):
+    x, y = r.randint(-12, 12), r.randint(-12, 12)
+    if x == y or x == 0 or y == 0:
+        return None
+    s, p = x + y, x * y
+    ask = r.choice(['kare', 'kup', 'fark'])
+    sp = '(%d)' % p if p < 0 else str(p)
+    ss = '(%d)' % s if s < 0 else str(s)
+    if ask == 'kare':
+        ans = s * s - 2 * p
+        return ('x + y = %d ve x · y = %d olduğuna göre x² + y² ifadesinin değeri kaçtır?' % (s, p), ans,
+                [s * s + 2 * p, s * s - p, s * s, ans + 4, ans - 4],
+                'x² + y² = (x + y)² − 2xy = %s² − 2·%s = %d.' % (ss, sp, ans))
+    if ask == 'kup':
+        ans = s ** 3 - 3 * p * s
+        return ('x + y = %d ve x · y = %d olduğuna göre x³ + y³ ifadesinin değeri kaçtır?' % (s, p), ans,
+                [s ** 3 + 3 * p * s, s ** 3 - p * s, s ** 3, ans + 6, ans - 6],
+                'x³ + y³ = (x + y)³ − 3xy(x + y) = %s³ − 3·%s·%s = %d.' % (ss, sp, ss, ans))
+    ans = s * s - 4 * p
+    return ('x + y = %d ve x · y = %d olduğuna göre (x − y)² ifadesinin değeri kaçtır?' % (s, p), ans,
+            [s * s + 4 * p, s * s - 2 * p, s * s, ans + 4, abs(x - y)],
+            '(x − y)² = (x + y)² − 4xy = %s² − 4·%s = %d.' % (ss, sp, ans))
+
+
+def ca_trinomial(r):
+    p, q = r.randint(-15, 15), r.randint(-15, 15)
+    if p == 0 or q == 0 or p == q:
+        return None
+    b, c = p + q, p * q
+    ask = r.choice(['sum', 'big'])
+
+    def term(v, s):
+        return '' if v == 0 else (' + %d%s' % (v, s) if v > 0 else ' − %d%s' % (-v, s))
+    expr = 'x²' + term(b, 'x').replace(' 1x', ' x') + term(c, '')
+    if ask == 'sum':
+        return ('%s ifadesi (x + a)(x + b) biçiminde çarpanlarına ayrıldığında a² + b² kaçtır?' % expr, p * p + q * q,
+                [b * b, (p - q) ** 2, p * p + q * q + 2, abs(c) * 2, b * b + 2 * abs(c)],
+                '%s = (x %s %d)(x %s %d); a² + b² = %d + %d = %d.' % (expr, '+' if p > 0 else '−', abs(p), '+' if q > 0 else '−', abs(q), p * p, q * q, p * p + q * q))
+    ans = max(-p, -q)
+    return ('%s = 0 denkleminin büyük kökü kaçtır?' % expr, ans,
+            [min(-p, -q), p, q, ans + 1, -ans],
+            '%s = (x %s %d)(x %s %d) → kökler %d ve %d; büyük kök %d.' % (expr, '+' if p > 0 else '−', abs(p), '+' if q > 0 else '−', abs(q), -p, -q, ans))
+
+
+def ca_inverse(r):
+    k = r.randint(1, 15)
+    sign = r.choice(['+', '−'])
+    if sign == '+':
+        ans = k * k - 2
+        return ('x + 1/x = %d olduğuna göre x² + 1/x² ifadesinin değeri kaçtır?' % k, ans,
+                [k * k + 2, k * k, k * k - 1, 2 * k, ans + 4],
+                '(x + 1/x)² = x² + 2 + 1/x² → %d − 2 = %d.' % (k * k, ans))
+    ans = k * k + 2
+    return ('x − 1/x = %d olduğuna göre x² + 1/x² ifadesinin değeri kaçtır?' % k, ans,
+            [k * k - 2, k * k, k * k + 1, 2 * k, ans + 4],
+            '(x − 1/x)² = x² − 2 + 1/x² → %d + 2 = %d.' % (k * k, ans))
+
+
+def ca_eval(r):
+    a = r.randint(2, 40)
+    b = r.randint(1, 40)
+    ask = r.choice(['sq', 'mix'])
+    if ask == 'sq':
+        ans = (a + b) ** 2
+        return ('a = %d ve b = %d için a² + 2ab + b² ifadesinin değeri kaçtır?' % (a, b), ans,
+                [a * a + b * b, (a - b) ** 2, ans - a * b, ans + 2 * b, (a + b) * 2],
+                'a² + 2ab + b² = (a + b)² = %d² = %d.' % (a + b, ans))
+    ans = a * b * (a + b)
+    return ('a = %d ve b = %d için a²b + ab² ifadesinin değeri kaçtır?' % (a, b), ans,
+            [a * b * (a - b) if a != b else ans + 2, a * a * b, (a + b) ** 2, ans + a * b, a * b * 2],
+            'a²b + ab² = ab(a + b) = %d · %d = %d.' % (a * b, a + b, ans))
+
+
+T_CARPANLAR = [ca_diff_sq, ca_sum_prod, ca_trinomial, ca_inverse, ca_eval]
+
+
+# --- İklim ve yer şekilleri hesapları --------------------------------------------------------
+
+def ik_altitude(r):
+    t0 = r.randint(8, 32)
+    rate = r.choice([100, 200])
+    h = r.choice(range(rate * 2, 4001, rate))
+    drop = Fr(h, 200)  # her 200 m'de 1 °C
+    if rate == 100:
+        drop = Fr(h, 100) / 2  # her 100 m'de 0,5 °C
+        rule = 'her 100 m yükseldikçe sıcaklık 0,5 °C'
+        how = '%d / 100 · 0,5' % h
+    else:
+        rule = 'her 200 m yükseldikçe sıcaklık 1 °C'
+        how = '%d / 200' % h
+    ans = t0 - drop
+    if ans.denominator != 1:
+        return None
+    return ('Deniz kıyısındaki bir istasyonda sıcaklık %d °C ölçülmüştür. Aynı anda %d m yükseklikteki bir dağ istasyonunda sıcaklık kaç °C olur? (Kabul: %s azalır.)'
+            % (t0, h, rule), ans,
+            [t0 - drop * 2, t0 + drop, t0 - drop / 2, ans + 1, ans - 1],
+            'Sıcaklık farkı %s = %s °C; %d − %s = %s °C.' % (how, fr(drop), t0, fr(drop), fr(ans)))
+
+
+def ik_range(r):
+    tmax = r.randint(15, 34)
+    tmin = r.randint(-18, 12)
+    if tmin >= tmax:
+        return None
+    ans = tmax - tmin
+    return ('Kurgusal bir istasyonda en sıcak ayın ortalaması %d °C, en soğuk ayın ortalaması %d °C dir. Bu istasyonun yıllık sıcaklık farkı kaç °C dir?'
+            % (tmax, tmin), ans,
+            [tmax + tmin, abs(tmax + tmin) + 2, ans + 2, ans - 2, tmax],
+            'Yıllık fark = %d − (%d) = %d °C.' % (tmax, tmin, ans) if tmin < 0 else 'Yıllık fark = %d − %d = %d °C.' % (tmax, tmin, ans))
+
+
+def ik_humidity(r):
+    maxn = r.choice([10, 12, 15, 17, 20, 24, 25, 30, 40, 50])
+    pct = r.choice([20, 30, 40, 50, 60, 70, 80, 90])
+    mutlak = Fr(maxn * pct, 100)
+    if r.random() < .5:
+        return ('Kurgusal bir hava kütlesinde maksimum nem %d g/m³, mutlak nem %s g/m³ tür. Bu hava kütlesinin bağıl nemi yüzde kaçtır?' % (maxn, fr(mutlak)), pct,
+                [100 - pct, pct // 2, min(100, pct + 10) if pct + 10 != pct else 5, maxn, pct - 5],
+                'Bağıl nem = mutlak / maksimum · 100 = %s / %d · 100 = %%%d.' % (fr(mutlak), maxn, pct))
+    return ('Maksimum nemi %d g/m³ olan bir hava kütlesinin bağıl nemi %%%d dir. Bu hava kütlesinin mutlak nemi kaç g/m³ tür?' % (maxn, pct), mutlak,
+            [Fr(maxn), mutlak * 2, Fr(maxn) - mutlak, mutlak + 1, Fr(pct)],
+            'Mutlak nem = %d · %d / 100 = %s g/m³.' % (maxn, pct, fr(mutlak)))
+
+
+def ys_slope(r):
+    s = r.choice([25000, 50000, 100000, 200000])
+    cm = r.choice([Fr(1, 2), Fr(1), Fr(3, 2), Fr(2), Fr(5, 2), Fr(3), Fr(4), Fr(5)])
+    dist_m = cm * s / 100
+    pct = r.choice([1, 2, 4, 5, 8, 10, 12, 15, 20, 25])
+    h = dist_m * pct / 100
+    if h.denominator != 1:
+        return None
+    return ('1/%d ölçekli bir haritada A ve B noktaları arasındaki yatay uzaklık %s cm, iki nokta arasındaki yükselti farkı %s m dir. A ile B arasındaki ortalama eğim yüzde kaçtır?'
+            % (s, fr(cm), fr(h)), pct,
+            [pct * 10, pct * 2, max(1, pct // 2) if pct // 2 != pct else pct + 3, pct + 5, pct * 100],
+            'Gerçek yatay uzaklık %s m; eğim = %s / %s · 100 = %%%d.' % (fr(dist_m), fr(h), fr(dist_m), pct))
+
+
+def ys_contour(r):
+    step = r.choice([10, 20, 25, 50, 100, 200])
+    base = step * r.randint(0, 10)
+    n = r.randint(2, 12)
+    ans = base + n * step
+    return ('Eş yükselti eğrileri arasındaki farkın %d m olduğu bir haritada, %d m lik eğriden itibaren tepeye doğru %d eğri daha sayılıyor. Son sayılan eğrinin yükseltisi kaç m dir?'
+            % (step, base, n), ans,
+            [base + (n - 1) * step, base + (n + 1) * step, n * step, ans + step // 2 if step >= 2 else ans + 1, base + n],
+            '%d + %d · %d = %d m.' % (base, n, step, ans))
+
+
+T_IKLIM = [ik_altitude, ik_range, ik_humidity]
+T_YER = [ys_slope, ys_contour, cg_scale]

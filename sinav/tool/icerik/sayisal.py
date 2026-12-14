@@ -505,7 +505,7 @@ def _fill(tid, temps, hand, existing, target):
     """Var olan soruları (kimlik ve sıra) koruyup yeni şablonlarla hedefe kadar ekler."""
     rnd = random.Random('netice3-' + tid)
     qs = list(existing)
-    texts = {q['q'] for q in qs}
+    texts = {q['q'].strip().lower() for q in qs}
     tries = 0
     while len(qs) < target and tries < target * 300:
         tries += 1
@@ -514,7 +514,7 @@ def _fill(tid, temps, hand, existing, target):
         if not res:
             continue
         q, ans, cands, e = res
-        if ans is None or q in texts or q.strip().lower() in hand:
+        if ans is None or q.strip().lower() in texts or q.strip().lower() in hand:
             continue
         if isinstance(ans, tuple) and ans[0] == '__opts__':
             o, a = ans[1], ans[2]
@@ -522,7 +522,7 @@ def _fill(tid, temps, hand, existing, target):
             o, a = options(rnd, ans, cands, positive=not (isinstance(ans, (int, Fr)) and ans <= 0))
         if len(set(o)) != 5:
             continue
-        texts.add(q)
+        texts.add(q.strip().lower())
         qs.append({'id': 'q_g_%s_%d' % (tid, len(qs) + 1), 'q': q, 'o': o, 'a': a, 'e': e, 'sabit': True})
     return qs
 
@@ -539,7 +539,14 @@ def main():
     }
     plan['matematik']['uslu_koklu'] = TOPICS['uslu_koklu'] + s2.T_USLU
     # Üçüncü takım: var olan konularda eksiği doldurur, yeni konu ve dersleri üretir.
-    extra = {'fizik': s3.T_FIZ3, 'kimya': s3.T_KIM3, 'ileri_matematik': s3.T_IMAT, 'fen': s3.T_FEN}
+    extra = {'fizik': s3.T_FIZ3, 'kimya': s3.T_KIM3, 'ileri_matematik': s3.T_IMAT, 'fen': s3.T_FEN,
+             'matematik': {'sayisal_mantik': s3.T_SAYISAL_MANTIK},
+             'cografya': {'turkiye_konum': s3.T_COG_KONUM, 'nufus_yerlesme': s3.T_COG_NUFUS},
+             'biyoloji': {'biy_bolunme_kalitim': s3.T_KALITIM + s3.T_DNA[2:3], 'biy_genden_proteine': s3.T_DNA,
+                          'biy_ekoloji': s3.T_EKOLOJI}}
+    extra['matematik']['carpanlara_ayirma'] = s3.T_CARPANLAR
+    extra['fen'] = dict(extra['fen'], fen_dna_genetik=s3.T_DNA + s3.T_KALITIM[:2])
+    extra['cografya'].update(iklim_bitki=s3.T_IKLIM, yer_sekilleri=s3.T_YER)
     for ders in extra:
         plan.setdefault(ders, {})
     import glob
