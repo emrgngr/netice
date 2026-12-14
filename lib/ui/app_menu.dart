@@ -285,7 +285,7 @@ class _Panel extends StatelessWidget {
         borderRadius: BorderRadius.circular(22),
         border: Border.all(color: dark ? d.outlineDark : d.outline),
         boxShadow: [
-          if (!dark && d.shadow > 0) BoxShadow(color: const Color(0xFF3B4BC8).withValues(alpha: 0.06), blurRadius: 18, offset: const Offset(0, 6)),
+          if (!dark && d.shadow > 0) BoxShadow(color: NDesign.current.shadowTint.withValues(alpha: 0.06), blurRadius: 18, offset: const Offset(0, 6)),
         ],
       ),
       clipBehavior: Clip.antiAlias,

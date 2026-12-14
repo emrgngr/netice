@@ -2,8 +2,8 @@ import 'package:material_ui/material_ui.dart';
 
 import 'swipe_back.dart';
 
-/// Netice Sınav renkleri: "Zümrüt Gece" ailesi (Netice ile aynı aile).
-/// Gündüz vurgu pembe, gece vurgu turkuaz. Dolu yeşil düğmelerde yazı her
+/// Netice Sınav renkleri: "Zümrüt Saray" ailesi (Netice ile aynı aile).
+/// Gündüz vurgu koyu altın, gece vurgu açık altın. Dolu yeşil düğmelerde yazı her
 /// zaman beyazdır (Netice kuralı: yeşil zemin üzerinde lacivert yazı yok).
 @immutable
 class SinavColors extends ThemeExtension<SinavColors> {
@@ -40,48 +40,51 @@ class SinavColors extends ThemeExtension<SinavColors> {
     required this.dark,
   });
 
+  // Zümrüt Saray (2026-12-14 kullanıcı seçimi): zümrüt kahraman, altın vurgu,
+  // sıcak fildişi zemin. Dolu yeşil düğmede yazı beyaz; yeşil kahraman panelde
+  // ana düğme altındır (SCard gradyanlı kartlarda otomatik).
   static const day = SinavColors(
-    bg: Color(0xFFF4F6FB),
+    bg: Color(0xFFF6F4EE),
     bg2: Color(0xFFFFFFFF),
     card: Color(0xFFFFFFFF),
-    line: Color(0xFFE6E9F2),
+    line: Color(0xFFE9E3D4),
     ink: Color(0xFF0F1B3D),
-    sub: Color(0xFF5A6383),
-    mute: Color(0xFF8A92AD),
-    acc: Color(0xFFE8467C),
-    acc2: Color(0xFFF472A0),
-    accSoft: Color(0xFFFDE8EF),
-    accInk: Color(0xFFC2255C),
-    em: Color(0xFF059669),
-    btn: Color(0xFF059669),
-    emSoft: Color(0xFFE3F8EF),
-    hero1: Color(0xFF16255A),
-    hero2: Color(0xFF0F1B3D),
+    sub: Color(0xFF55606F),
+    mute: Color(0xFF8A9290),
+    acc: Color(0xFF9A6B17),
+    acc2: Color(0xFFE9C46A),
+    accSoft: Color(0xFFF7EED8),
+    accInk: Color(0xFF8A6414),
+    em: Color(0xFF047857),
+    btn: Color(0xFF047857),
+    emSoft: Color(0xFFE3F3EC),
+    hero1: Color(0xFF0F6B52),
+    hero2: Color(0xFF062C22),
     dot: Color(0xFF0F1B3D),
-    empty: Color(0xFFC9CCD6),
-    good: Color(0xFF059669),
+    empty: Color(0xFFCFCBC0),
+    good: Color(0xFF047857),
     bad: Color(0xFFDC2626),
     warn: Color(0xFFD97706),
     dark: false,
   );
 
   static const night = SinavColors(
-    bg: Color(0xFF08102A),
-    bg2: Color(0xFF0D1838),
-    card: Color(0xFF111D42),
-    line: Color(0xFF22305C),
+    bg: Color(0xFF07140F),
+    bg2: Color(0xFF0A1B15),
+    card: Color(0xFF10231C),
+    line: Color(0xFF1E3A30),
     ink: Color(0xFFFFFFFF),
-    sub: Color(0xFFB7C0DD),
-    mute: Color(0xFF8792B5),
-    acc: Color(0xFF2DD4BF),
-    acc2: Color(0xFF5EEAD4),
-    accSoft: Color(0x242DD4BF),
-    accInk: Color(0xFF5EEAD4),
+    sub: Color(0xFFB7CABF),
+    mute: Color(0xFF7F978A),
+    acc: Color(0xFFE9C46A),
+    acc2: Color(0xFFF1D58C),
+    accSoft: Color(0x26E9C46A),
+    accInk: Color(0xFFF1D58C),
     em: Color(0xFF10B981),
     btn: Color(0xFF05875F),
     emSoft: Color(0x2910B981),
-    hero1: Color(0xFF123A55),
-    hero2: Color(0xFF0E1F45),
+    hero1: Color(0xFF0E5A45),
+    hero2: Color(0xFF04211A),
     dot: Color(0xFFF6F3EC),
     empty: Color(0x4DFFFFFF),
     good: Color(0xFF34D399),
@@ -89,6 +92,10 @@ class SinavColors extends ThemeExtension<SinavColors> {
     warn: Color(0xFFFBBF24),
     dark: true,
   );
+
+  /// Yeşil kahraman paneldeki ana düğmenin altını ve üstündeki koyu yazı.
+  static const gold = Color(0xFFD4A63C);
+  static const goldInk = Color(0xFF2B1F05);
 
   @override
   SinavColors copyWith() => this;
@@ -109,7 +116,7 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
     primary: c.btn,
     onPrimary: Colors.white,
     secondary: c.acc,
-    onSecondary: c.dark ? const Color(0xFF08102A) : Colors.white,
+    onSecondary: c.dark ? const Color(0xFF07140F) : Colors.white,
     error: c.bad,
     onError: Colors.white,
     surface: c.card,

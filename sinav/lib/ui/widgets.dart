@@ -101,7 +101,7 @@ class SCard extends StatelessWidget {
       gradient: gradient,
       borderRadius: BorderRadius.circular(radius),
       border: gradient == null ? Border.all(color: c.line) : null,
-      boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0F1B3D).withValues(alpha: .05), blurRadius: 18, offset: const Offset(0, 6))],
+      boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0A4A39).withValues(alpha: .07), blurRadius: 18, offset: const Offset(0, 6))],
     );
     return Container(
       decoration: box,
@@ -110,14 +110,31 @@ class SCard extends StatelessWidget {
         child: InkWell(
           borderRadius: BorderRadius.circular(radius),
           onTap: onTap,
-          child: Padding(padding: padding, child: child),
+          child: Padding(padding: padding, child: gradient == null ? child : _goldButtons(context, child)),
         ),
       ),
     );
   }
+
+  /// Yeşil kahraman kartta dolu düğme altın olur (yeşil üstünde yeşil kaybolmasın).
+  static Widget _goldButtons(BuildContext context, Widget child) {
+    final t = Theme.of(context);
+    return Theme(
+      data: t.copyWith(
+        filledButtonTheme: FilledButtonThemeData(
+          // Altın renk öne alınır; köşe, boyut ve yazı biçimi temadan gelir.
+          style: FilledButton.styleFrom(
+            backgroundColor: SinavColors.gold,
+            foregroundColor: SinavColors.goldInk,
+          ).merge(t.filledButtonTheme.style),
+        ),
+      ),
+      child: child,
+    );
+  }
 }
 
-/// Lacivert kahraman kart zemini.
+/// Zümrüt kahraman kart zemini.
 LinearGradient heroGradient(SinavColors c) =>
     LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [c.hero1, c.hero2]);
 
@@ -513,7 +530,7 @@ class GroupPanel extends StatelessWidget {
         color: c.card,
         borderRadius: BorderRadius.circular(22),
         border: Border.all(color: c.line),
-        boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0F1B3D).withValues(alpha: .05), blurRadius: 18, offset: const Offset(0, 6))],
+        boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0A4A39).withValues(alpha: .07), blurRadius: 18, offset: const Offset(0, 6))],
       ),
       clipBehavior: Clip.antiAlias,
       child: Material(

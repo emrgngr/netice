@@ -1625,7 +1625,7 @@ class _Dock extends StatelessWidget {
                     begin: Alignment.topCenter,
                     end: Alignment.bottomCenter,
                     colors: dark
-                        ? [const Color(0xFF1B2A57).withValues(alpha: 0.94), NColors.darkSurface.withValues(alpha: 0.94)]
+                        ? [NDesign.current.containerDark.withValues(alpha: 0.94), NDesign.current.surfaceDark.withValues(alpha: 0.94)]
                         : [Colors.white.withValues(alpha: 0.96), const Color(0xFFF7F8FB).withValues(alpha: 0.94)],
                   ),
                   border: Border.all(
