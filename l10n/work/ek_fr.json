@@ -4614,5 +4614,22 @@
 "Windows: program açılırken pencere hemen görünür; açılış daha hızlı ve akıcı.": "Windows : la fenêtre apparaît immédiatement au lancement ; le démarrage est plus rapide et plus fluide.",
 "Açılış animasyonunu beklemek istemezseniz tıklayarak ya da bir tuşa basarak geçebilirsiniz.": "Vous ne voulez pas attendre l'animation d'ouverture ? Cliquez ou appuyez sur une touche pour la passer.",
 "Eşleşmeyen kâğıt: öğrenci numarası birden çok sınıfta kayıtlıysa nedeni ve kayıtlı olduğu sınıflar söylenir.": "Feuille non associée : si un numéro d'élève est enregistré dans plusieurs classes, la raison et ces classes sont indiquées.",
-"Alttaki şerit reklam artık sayfayı ve Okut düğmesini kapatmaz.": "La bannière publicitaire en bas ne couvre plus la page ni le bouton Scanner."
+"Alttaki şerit reklam artık sayfayı ve Okut düğmesini kapatmaz.": "La bannière publicitaire en bas ne couvre plus la page ni le bouton Scanner.",
+"A kitapçığı aşağıdaki Sorular bölümündeki anahtardır. Diğer kitapçıkların doğru şıklarını kendi soru sırasıyla yazın; kâğıtlar işaretlenen kitapçığın anahtarıyla puanlanır.": "Le sujet A est le corrigé des questions ci-dessous. Pour les autres sujets, saisissez les bonnes réponses dans l'ordre de leurs propres questions ; les copies sont notées avec le corrigé du sujet coché.",
+"A'yı kopyala": "Copier A",
+"Anahtarı gir": "Saisir le corrigé",
+"Diğer kitapçıkları nasıl gireceksiniz?": "Comment saisir les autres sujets ?",
+"Her kitapçığın kendi cevap anahtarı": "Chaque sujet a son propre corrigé",
+"Kaydedildi; {0} şubedeki aynı sınav da güncellendi, tüm puanlar yeniden hesaplandı.": "Enregistré ; {0} évaluation de même nom dans une autre classe a aussi été mise à jour, toutes les notes ont été recalculées.",
+"Kâğıtta {0} kitapçığı işaretli ama bu sınavda {0} kitapçığı tanımlı değil. Sınav ayarlarında kitapçık sayısını ve {0} kitapçığının cevap anahtarını girin. Şimdilik cevaplara en çok uyan {1} kitapçığı sayıldı.": "La copie est cochée sur le sujet {0}, mais ce sujet n'est pas défini dans cette évaluation. Dans les réglages de l'évaluation, saisissez le nombre de sujets et le corrigé du sujet {0}. Pour l'instant, le sujet {1} est retenu, car ses réponses correspondent le plus.",
+"Soruların A'daki numaraları (sıra)": "Numéros des questions dans A (ordre)",
+"Yalnız A–{0} arası harfler yazılabilir": "Seules les lettres de A à {0} peuvent être saisies",
+"{0} / {1} soru yazıldı": "{0} / {1} questions saisies",
+"{0} anahtarı A ile tamamen aynı: {0} kâğıtları A anahtarıyla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "Le corrigé du sujet {0} est identique à A : les copies du sujet {0} sont notées avec le corrigé A. Si l'ordre des questions est différent, saisissez le corrigé propre au sujet {0}.",
+"{0} kitapçığının cevap anahtarı": "Corrigé du sujet {0}",
+"{0} kitapçığının cevap anahtarı A ile aynı": "Le corrigé du sujet {0} est identique à A",
+"{0} kitapçığının cevap anahtarına {1} sorunun doğru şıkkını sırayla yazın (ör. ABCDE…).": "Saisissez dans le corrigé du sujet {0} la bonne réponse des {1} questions, dans l'ordre (ex. ABCDE…).",
+"{0} kâğıt bu kitapçıkta ve A anahtarıyla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "{0} copies de ce sujet sont notées avec le corrigé A. Si l'ordre des questions est différent, saisissez le corrigé propre au sujet dans Réglages de l'évaluation > Type de sujet ; les copies se corrigent sans les scanner à nouveau.",
+"{0} soru gerekiyor, {1} yazıldı": "{0} questions nécessaires, {1} saisies",
+"Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "Ex. ABCDE EDCBA …  (plusieurs bonnes réponses : (AB))"
 }
