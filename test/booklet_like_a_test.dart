@@ -94,8 +94,13 @@ void main() {
     final store = AppStore()
       ..exams.add(e)
       ..students.add(const Student(id: 's1', firstName: 'İsmail', lastName: 'Elmas', number: '1', className: 'G'));
-    final first = store.addScan(e, result(booklet: 0));
-    expect(first.booklet, 0);
+    // Eski sürümde A sayılıp kaydedilmiş kâğıt (bugün A işaretli okunsa da
+    // cevaplar B'ye açıkça uyduğu için B sayılır, bkz. okuma_denetim_test).
+    store.sheets.add(Sheet(examId: e.id, studentId: 's1', booklet: 0, answers: [for (final c in bKey.split('')) a(c)]));
+    expect(store.addScan(e, result(booklet: 0)).bookletIssue, 'fit:0');
+    store.sheets
+      ..clear()
+      ..add(Sheet(examId: e.id, studentId: 's1', booklet: 0, answers: [for (final c in bKey.split('')) a(c)]));
     final again = store.addScan(e, result(booklet: 1));
     expect(again.booklet, 1);
     expect(store.sheetsOf(e.id).length, 1);

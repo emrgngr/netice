@@ -4661,5 +4661,9 @@
 "Sol üst köşe": "Coin supérieur gauche",
 "bulunamadı": "introuvable",
 "bulundu": "trouvé",
-"Ölçülen:": "Mesuré :"
+"Ölçülen:": "Mesuré :",
+"Cevaplar bu sınavın anahtarına uymuyor ({0}/{1} doğru), \"{2}\" sınavının anahtarına uyuyor ({3} doğru): öğrenci bu formu başka bir derste doldurmuş ya da kâğıt başka dersin destesine karışmış olabilir.": "Les réponses ne correspondent pas à la clé de cet examen ({0}/{1} bonnes réponses), mais correspondent à la clé de l'examen \"{2}\" ({3} bonnes réponses) : l'élève a peut-être rempli cette feuille dans un autre cours, ou la copie s'est glissée dans le paquet d'un autre cours.",
+"Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.": "Élève dont la copie est absente et dont le numéro est très proche : {0}. Il a peut-être mal codé son numéro ; vérifiez le nom sur le formulaire.",
+"Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.": "Sur la copie, le cahier {0} est coché, mais les réponses correspondent bien mieux à la clé du cahier {1}. La copie a été corrigée avec le cahier {1} ; vérifiez quel cahier de questions l'élève a utilisé.",
+"Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "Le numéro a été codé en le calant à gauche (les zéros de début n'ont pas été écrits) ; le numéro de l'élève dont la copie est absente commence par ces chiffres · merci de vérifier"
 }

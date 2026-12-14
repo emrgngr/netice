@@ -1317,9 +1317,17 @@ class AppStore extends ChangeNotifier {
   /// Okunan kâğıdı kaydeder. Aynı öğrencinin önceki kâğıdı varsa yenisiyle değiştirir.
   /// Makine kodundaki sınav koduna karşılık gelen sınav.
   /// Önce tam eşleşen, yoksa kitapçık bitleriyle eşleşen sınav aranır.
+  ///
+  /// Kitapçık bitleriyle eşleşme yalnız o kitapçık sınavda varsa geçerlidir
+  /// (C ve sonrası): A/B'li bir sınav için bu yol yalnız rastlantıdır ve başka
+  /// bilgisayarda basılmış (bu cihazda olmayan) bir sınavın formunu ilgisiz
+  /// bir derse yöneltebilirdi.
   Exam? examByCode(FormCode code) =>
       exams.where((e) => FormCode.examCodeOf(e.id) == code.examCode).firstOrNull ??
-      exams.where((e) => code.resolve(FormCode.examCodeOf(e.id)) != null).firstOrNull;
+      exams.where((e) {
+        final r = code.resolve(FormCode.examCodeOf(e.id));
+        return r != null && r.booklet >= 2 && r.booklet < e.bookletCount;
+      }).firstOrNull;
 
   /// Okunan kâğıdı kaydeder. Formdaki makine kodu başka bir sınavı gösteriyorsa
   /// kâğıt o sınava kaydedilir (dönen kâğıdın examId'si farklı olur).
@@ -1341,6 +1349,14 @@ class AppStore extends ChangeNotifier {
     // sınıfı belirler; fotokopiyle çoğaltılmış formlarda hep aynı sınıfı gösterir.
     final codeTrusted = !inGroup || bulk!.trustCode || code?.studentNumber != null;
     var target = other != null && sameShape(other) && (codeTrusted || !group0.any((e) => e.id == other.id)) ? other : exam;
+    // Kod başka bir derse gösteriyor ama cevaplar o dersin anahtarına bu
+    // dersinkinden açıkça az uyuyorsa kod rastlantıdır (form başka
+    // bilgisayardaki bir sınav için basılmış): kâğıt okutulan derste kalır.
+    if (target.id != exam.id && target.commonId != exam.commonId && target.questions.length >= 5) {
+      final b = r.booklet ?? 0;
+      int fit(Exam e) => b < e.bookletCount ? keyFit(e, e.toMasterOrder(b, r.answers), b) : 0;
+      if (fit(exam) - fit(target) >= math.max(4, (exam.questions.length * 0.25).ceil())) target = exam;
+    }
     // İsimsiz formda öğrencinin kodladığı sınıf/şube aynı ortak sınavın başka
     // bir şubesini gösteriyorsa kâğıt o şubenin sınavına kaydedilir.
     final group = r.group;
@@ -1435,6 +1451,18 @@ class AppStore extends ChangeNotifier {
       // en çok uyan kitapçık seçilir ve kâğıt kontrole düşer.
       bookletIssue = r.bookletIssue ?? 'none';
       booklet = bestBooklet(target, r.answers);
+    } else if (target.hasBooklets && target.questions.length >= 5) {
+      // Kitapçık kâğıtta okundu ama cevaplar başka bir kitapçığın anahtarına
+      // açıkça daha çok uyuyor (form A kitapçığı işaretli basılmış, öğrenciye
+      // B soru kitapçığı verilmiş ya da yanlış daireyi doldurmuş): uyan
+      // kitapçıkla puanlanır, kâğıt kontrole düşer.
+      final fit = bookletFit(target, r.answers);
+      final best = bestBooklet(target, r.answers);
+      final n = target.questions.length;
+      if (best != booklet && fit[best] - fit[booklet] >= math.max(4, (n * 0.25).ceil()) && fit[best] * 2 >= n) {
+        bookletIssue = 'fit:$booklet';
+        booklet = best;
+      }
     }
     final answers = [
       // Çok doğrulu sorularda birden çok işaret beklenir; öğretmene sorulmaz.
@@ -1454,7 +1482,7 @@ class AppStore extends ChangeNotifier {
         // okunduysa ve eski kayıttakinden farklıysa eski kayıt korunmaz:
         // kitapçıklar aynı soru sırasıyla basıldığında (her kitapçığın kendi
         // anahtarı) cevaplar birebir aynı görünür ama puan farklıdır.
-        final bookletFixed = bookletIssue == null && target.hasBooklets && old.booklet != booklet;
+        final bookletFixed = (bookletIssue == null || bookletIssue.startsWith('fit:')) && target.hasBooklets && old.booklet != booklet;
         if (diff == 0 && !bookletFixed) {
           // Aynı kâğıt yeniden okutuldu: öncekini (ve verilen kararları) koru.
           lastScanStatus = ScanStatus.duplicate;
@@ -1468,9 +1496,25 @@ class AppStore extends ChangeNotifier {
           sheets.remove(old);
         } else {
           // Aynı numarayla bambaşka cevaplar: büyük olasılıkla numarası yanlış
-          // işaretlenmiş başka bir öğrenci. Eskiye dokunma, yeniyi kontrole al.
-          lastScanStatus = ScanStatus.conflict;
-          studentId = null;
+          // işaretlenmiş başka bir öğrenci ya da öğrencinin başka bir derste
+          // doldurduğu (yanlış dersin formuna işaretlenmiş) kâğıt. Hangisinin
+          // bu sınavın kâğıdı olduğuna cevap anahtarına uyum karar verir:
+          // yeni kâğıt anahtara açıkça daha çok uyuyorsa öğrenciye o yazılır,
+          // eskisi kontrole düşer. Yoksa eskiye dokunulmaz, yeni kontrole alınır.
+          final n = target.questions.length;
+          final newFit = keyFit(target, answers, booklet), oldFit = keyFit(target, old.answers, old.booklet);
+          if (newFit - oldFit >= math.max(4, (n * 0.25).ceil())) {
+            final i = sheets.indexOf(old);
+            sheets[i] = Sheet.fromJson({
+              ...old.toJson(),
+              'studentId': null,
+              'readNumber': st.number,
+            });
+            lastScanStatus = ScanStatus.added;
+          } else {
+            lastScanStatus = ScanStatus.conflict;
+            studentId = null;
+          }
         }
       }
     }
@@ -1492,6 +1536,46 @@ class AppStore extends ChangeNotifier {
     sheets.add(sheet);
     _changed();
     return sheet;
+  }
+
+  /// A sırasıyla saklanan cevapların [booklet] kitapçığının anahtarına göre
+  /// doğru sayısı (iptal edilen sorular sayılmaz).
+  static int keyFit(Exam exam, List<Answer> answers, int booklet) {
+    var c = 0;
+    for (var i = 0; i < exam.questions.length && i < answers.length; i++) {
+      final q = exam.questionAt(booklet, i);
+      final m = answers[i].marked;
+      if (!q.cancelled && m.isNotEmpty && m.length == q.correct.length && m.containsAll(q.correct)) c++;
+    }
+    return c;
+  }
+
+  /// Öğrencisi bulunamayan kâğıdın cevapları kendi sınavının anahtarına
+  /// uymuyor da aynı yapıdaki başka bir sınavın anahtarına açıkça daha çok
+  /// uyuyorsa o sınav (öğrenci kâğıdı başka bir dersin formuna doldurmuş ya
+  /// da kâğıt başka dersin destesine karışmış). Dönen: (sınav, o sınavdaki
+  /// doğru, kendi sınavındaki doğru); yoksa null.
+  (Exam, int, int)? betterFittingExam(Sheet sheet) {
+    final exam = examById(sheet.examId);
+    if (exam == null || exam.questions.length < 5) return null;
+    final own = [for (var b = 0; b < exam.bookletCount; b++) keyFit(exam, exam.toMasterOrder(b, exam.toPrintedOrder(sheet.booklet, sheet.answers)), b)].reduce(math.max);
+    final printed = exam.toPrintedOrder(sheet.booklet, sheet.answers);
+    (Exam, int)? best;
+    final seen = <String>{};
+    for (final e in exams) {
+      if (e.id == exam.id || e.questionCount != exam.questionCount || e.choiceCount != exam.choiceCount) continue;
+      // Ortak sınavın şubeleri aynı anahtarlıdır; her anahtar bir kez denenir.
+      final sig = '${e.name}|${e.commonId ?? e.id}';
+      if (!seen.add(sig) || (exam.commonId != null && e.commonId == exam.commonId)) continue;
+      for (var b = 0; b < e.bookletCount; b++) {
+        final f = keyFit(e, e.toMasterOrder(b, printed), b);
+        if (best == null || f > best.$2) best = (e, f);
+      }
+    }
+    if (best == null) return null;
+    final n = exam.questions.length;
+    if (best.$2 - own < math.max(4, (n * 0.25).ceil()) || own > n * 0.4) return null;
+    return (best.$1, best.$2, own);
   }
 
   /// Basılı sırayla okunan cevaplar her kitapçığa göre kaç doğru eder?
@@ -1877,7 +1961,9 @@ class AppStore extends ChangeNotifier {
       final (found, how) = inferStudent(e, pattern, readName);
       if (found != null) guesses.add((e, found, how));
     }
-    return guesses.length == 1 ? guesses.first : null;
+    if (guesses.length == 1) return guesses.first;
+    final exact = guesses.where((g) => g.$3 == 'number').toList();
+    return exact.length == 1 ? exact.first : null;
   }
 
   /// Sınıfı bulunamayan kâğıdın okunan numarasının hangi sınıflarda geçtiği
@@ -1920,8 +2006,12 @@ class AppStore extends ChangeNotifier {
           final (st, how) = inferStudent(e, u.readNumber, u.readName);
           if (st != null) hits.add((e, st, how!));
         }
-        if (hits.length == 1) {
-          give(u, hits.first.$1, hits.first.$2, hits.first.$3);
+        // Tam uyan (yalnız okunamayan haneleri farklı) tek öğrenci, başka
+        // sınıflardaki tek hane yakın adaylardan önce gelir.
+        final exact = hits.where((h) => h.$3 == 'number').toList();
+        final pick = hits.length == 1 ? hits.first : exact.length == 1 ? exact.first : null;
+        if (pick != null) {
+          give(u, pick.$1, pick.$2, pick.$3);
           changed = true;
         }
       }
@@ -2013,6 +2103,17 @@ class AppStore extends ChangeNotifier {
         // Öğrenci bir haneyi yanlış kodlamış olabilir (0 yerine 9): en az 6
         // rakamı okunan numaraya tek hane farkla uyan tek öğrenci.
         if (known >= 6) {
+          // Numara sola yaslanarak kodlanmış (10 haneli alanda baştaki
+          // sıfırlar yazılmadan, kalan kutular rastgele dolmuş): okunan
+          // rakamlar kâğıdı gelmeyen tek öğrencinin numarasıyla başlıyor.
+          final digits = pattern.replaceFirst(RegExp(r'^0+'), '');
+          if (pattern.length >= 8 && !pattern.startsWith('0')) {
+            final left = free.where((s) {
+              final no = s.number.replaceFirst(RegExp(r'^0+'), '');
+              return no.length >= 6 && digits.length > no.length && digits.startsWith(no);
+            }).toList();
+            if (left.length == 1) return (left.first, 'left');
+          }
           final near = free.where((s) => numberDistance(pattern, s.number) == 1).toList();
           if (near.length == 1) return (near.first, 'near');
           // Birden çok öğrenci tek hane farkla uyuyor: okunan ad ayırır.
@@ -2176,6 +2277,27 @@ class AppStore extends ChangeNotifier {
   }
 
   /// Bu sınavda kâğıdı okutulmamış öğrenciler.
+  /// Numarası okunan numaraya çok yakın (tek hane farklı ya da iki komşu
+  /// hanesi yer değiştirmiş: 32 yerine 23) ve kâğıdı henüz gelmemiş
+  /// öğrenciler. Aynı numaralı iki kâğıt çıktığında asıl sahibi önerilir.
+  List<Student> nearMissing(Sheet sheet) {
+    final exam = examById(sheet.examId);
+    final read = sheet.readNumber;
+    if (exam == null || read == null || read.split('').where((c) => c != '?').length < 6) return const [];
+    bool swapped(String number) {
+      final digits = number.replaceAll(RegExp(r'\D'), '').replaceFirst(RegExp(r'^0+(?=\d)'), '');
+      if (digits.isEmpty || digits.length > read.length) return false;
+      final n = digits.padLeft(read.length, '0');
+      final diff = [for (var i = 0; i < read.length; i++) if (read[i] != n[i]) i];
+      return diff.length == 2 && diff[1] == diff[0] + 1 && read[diff[0]] == n[diff[1]] && read[diff[1]] == n[diff[0]];
+    }
+
+    return [
+      for (final st in missingStudents(exam))
+        if (numberDistance(read, st.number) == 1 || swapped(st.number)) st
+    ];
+  }
+
   List<Student> missingStudents(Exam exam) {
     final have = sheetsOf(exam.id).map((s) => s.studentId).toSet();
     return studentsOf(exam.className).where((s) => !have.contains(s.id)).toList();

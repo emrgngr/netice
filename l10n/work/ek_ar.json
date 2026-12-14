@@ -4661,5 +4661,9 @@
 "Sol üst köşe": "الزاوية العلوية اليسرى",
 "bulunamadı": "لم يُعثر عليه",
 "bulundu": "عُثر عليه",
-"Ölçülen:": "القياس:"
+"Ölçülen:": "القياس:",
+"Cevaplar bu sınavın anahtarına uymuyor ({0}/{1} doğru), \"{2}\" sınavının anahtarına uyuyor ({3} doğru): öğrenci bu formu başka bir derste doldurmuş ya da kâğıt başka dersin destesine karışmış olabilir.": "الإجابات لا تتطابق مع مفتاح هذا الامتحان (‏{0}/{1} صحيحة)، وتتطابق مع مفتاح امتحان \"{2}\" (‏{3} صحيحة). ربما ملأ الطالب هذه الاستمارة في مادة أخرى، أو اختلطت الورقة بأوراق مادة أخرى.",
+"Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.": "الطالب الذي لم تصل ورقته والرقم الخاص به قريب جدا من هذا الرقم: {0}. ربما ترمّز رقمه بشكل خاطئ، فتحقق من الاسم في الاستمارة.",
+"Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.": "الورقة مُعلَّم عليها الكتيب {0}، لكن الإجابات تتطابق مع مفتاح الكتيب {1} بشكل أفضل بكثير. تم التصحيح بالكتيب {1}. تحقق من كتيب الأسئلة الذي استخدمه الطالب.",
+"Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "تم ترميز الرقم محاذياً لليسار (لم تُكتب الأصفار التي في البداية)، ورقم الطالب الذي لم تصل ورقته يبدأ بهذه الأرقام · يرجى التحقق"
 }

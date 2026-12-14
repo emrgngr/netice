@@ -367,6 +367,8 @@ String? bookletIssueText(Sheet s) => switch (s.bookletIssue) {
           [Exam.bookletLetter(s.booklet)]),
       final String i when i.startsWith('unknown:') => tr('Kâğıtta {0} kitapçığı işaretli ama bu sınavda {0} kitapçığı tanımlı değil. Sınav ayarlarında kitapçık sayısını ve {0} kitapçığının cevap anahtarını girin. Şimdilik cevaplara en çok uyan {1} kitapçığı sayıldı.',
           [Exam.bookletLetter(int.tryParse(i.substring(8)) ?? 1), Exam.bookletLetter(s.booklet)]),
+      final String i when i.startsWith('fit:') => tr('Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.',
+          [Exam.bookletLetter(int.tryParse(i.substring(4)) ?? 0), Exam.bookletLetter(s.booklet)]),
       'none' => tr('Kitapçık türü okunamadı. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.', [Exam.bookletLetter(s.booklet)]),
       _ => tr('Kitapçık türü işaretlenmemiş. Cevaplara en çok uyan {0} kitapçığı sayıldı, lütfen kontrol edin.', [Exam.bookletLetter(s.booklet)]),
     };
@@ -450,10 +452,33 @@ class _BookletStep extends StatelessWidget {
 /// Öğrencisi bulunamayan kâğıtta formun hangi bölgesinin okunamadığı.
 String unmatchedReason(AppStore store, Sheet s) {
   final owner = store.conflictOwner(s);
+  final other = store.betterFittingExam(s);
+  final otherNote = other == null
+      ? null
+      : tr('Cevaplar bu sınavın anahtarına uymuyor ({0}/{1} doğru), "{2}" sınavının anahtarına uyuyor ({3} doğru): öğrenci bu formu başka bir derste doldurmuş ya da kâğıt başka dersin destesine karışmış olabilir.',
+          [other.$3, store.examById(s.examId)?.questionCount ?? 0, other.$1.name, other.$2]);
   if (owner != null) {
-    return tr('Öğrenci numarası alanı: bu numara {0} adlı öğrencinin kâğıdında da var', [owner.fullName]);
+    final near = store.nearMissing(s);
+    final base = [
+      tr('Öğrenci numarası alanı: bu numara {0} adlı öğrencinin kâğıdında da var', [owner.fullName]),
+      if (near.isNotEmpty)
+        tr('Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.',
+            [near.map((o) => '${o.fullName} (${o.number})').join(', ')]),
+    ].join(' · ');
+    return otherNote == null ? base : '$base · $otherNote';
   }
-  final owners = store.ownersElsewhere(s);
+  if (otherNote != null) return otherNote;
+  final elsewhereOwners = store.ownersElsewhere(s);
+  // Numara bu sınıfta da kayıtlıysa (aynı öğrenci iki sınıfa eklenmiş)
+  // toplu okuma kâğıdın hangi sınıfa ait olduğuna karar veremez.
+  final n = int.tryParse(s.readNumber ?? '');
+  final here = n == null || elsewhereOwners.isEmpty
+      ? const <Student>[]
+      : [
+          for (final st in store.studentsOf(store.examById(s.examId)?.className ?? ''))
+            if (int.tryParse(st.number) == n) st
+        ];
+  final owners = [...here, ...elsewhereOwners];
   if (owners.length > 1) {
     return tr('{0} numarası öğrenci listesinde {1} sınıfta kayıtlı: {2}. Aynı öğrenci iki kez eklenmiş olabilir; öğrencinin asıl sınıfını seçin ve listedeki fazla kaydı silin.',
         [s.readNumber, owners.length, owners.map((o) => '${o.className} (${o.fullName})').join(', ')]);
@@ -488,6 +513,7 @@ String? autoMatchNote(Sheet s) {
   return switch (s.autoMatch) {
     'number' => tr('Sınıf listesinden bulundu · {0}', [why]),
     'near' => tr('Numarası tek hane farkla uyan öğrenci · numara hatalı kodlanmıştı, lütfen kontrol edin'),
+    'left' => tr('Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin'),
     'name' => tr('Okunan addan bulundu · {0}', [why]),
     'id' => tr('Kimlik numarasından bulundu · {0}', [why]),
     'list' => tr('Sınıf listesinden bulundu · kâğıdı gelmeyen tek öğrenci · {0}', [why]),

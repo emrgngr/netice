@@ -4661,5 +4661,9 @@
 "Sol üst köşe": "左上の角",
 "bulunamadı": "見つからない",
 "bulundu": "見つかった",
-"Ölçülen:": "測定値："
+"Ölçülen:": "測定値：",
+"Cevaplar bu sınavın anahtarına uymuyor ({0}/{1} doğru), \"{2}\" sınavının anahtarına uyuyor ({3} doğru): öğrenci bu formu başka bir derste doldurmuş ya da kâğıt başka dersin destesine karışmış olabilir.": "解答がこの試験の正答キーと一致しません（{0}/{1} 問正解）。「{2}」試験の正答キーとは一致しています（{3} 問正解）。生徒がこの用紙を別の授業で記入したか、答案が別の授業の束に混ざった可能性があります。",
+"Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.": "答案が提出されておらず、番号がこれにとても近い生徒：{0}。番号を誤ってマークした可能性があります。用紙の氏名を確認してください。",
+"Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.": "答案では {0} の問題冊子がマークされていますが、解答は {1} の問題冊子の正答キーにずっとよく一致しています。{1} の冊子で採点しました。生徒が使った問題冊子を確認してください。",
+"Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "番号が左寄せでマークされています（先頭の 0 が書かれていません）。答案が提出されていない生徒の番号はこの数字で始まっています。確認してください。"
 }
