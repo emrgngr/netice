@@ -1,0 +1,70 @@
+{
+  "surum": 2,
+  "guncelleme": "2026-12-14T18:50:02.231194Z",
+  "ayarlar": {
+    "bosAlanKarti": false,
+    "iletisim": "info@neticeoptik.com",
+    "istatistik": true,
+    "bosAlanSiklik": 1,
+    "oneriKarti": true,
+    "tamEkranGunluk": 3,
+    "tamEkranAra": 10,
+    "hapKartSiklik": 8
+  },
+  "reklamlar": [
+    {
+      "id": "smxnmdc7n",
+      "ad": "1000517891",
+      "tur": "video",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmdc7n_0_mxnmm8bv.mp4",
+      "baglanti": "https://www.neticeoptik.com/",
+      "bicim": "kart",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "sure": 8
+    },
+    {
+      "id": "smxnmg7pm",
+      "ad": "scaled_1000513438",
+      "tur": "gorsel",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmg7pm_0_mxnmmj1d.jpg",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+      "bicim": "kart",
+      "sayfalar": [
+        "ana_sayfa"
+      ],
+      "aktif": true,
+      "sure": 8,
+      "dugme": "İndir"
+    },
+    {
+      "id": "smxnmikxc",
+      "ad": "scaled_1000513442",
+      "tur": "slider",
+      "dosya": "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_0_mxnmmme8.jpg",
+      "gorseller": [
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_0_mxnmmme8.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_1_mxnmmpy9.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_2_mxnmmti5.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_3_mxnmmwwf.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_4_mxnmn074.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_5_mxnmn40g.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_6_mxnmn7hu.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_7_mxnmnb1r.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_8_mxnmnf00.jpg",
+        "https://raw.githubusercontent.com/emrgngr/netice/reklamlar/reklam/sinav_medya/smxnmikxc_9_mxnmnif6.jpg"
+      ],
+      "gecis": "kaydir",
+      "baglanti": "https://play.google.com/store/apps/details?id=co.median.android.yeexkkp",
+      "bicim": "hap_kart",
+      "sayfalar": [
+        "hepsi"
+      ],
+      "aktif": true,
+      "sure": 4,
+      "dugme": "İndir"
+    }
+  ]
+}
