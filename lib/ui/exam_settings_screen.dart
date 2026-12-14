@@ -263,8 +263,17 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
     final n = _qs.length;
     final k = parseKey(c.text, n, _exam.choiceCount);
     final typed = keyLength(c.text);
-    final sameAsA = k != null &&
-        [for (var i = 0; i < n; i++) k[i].length == _qs[i].correct.length && k[i].containsAll(_qs[i].correct)].every((x) => x);
+    bool same(List<Set<int>> x, List<Set<int>> y) =>
+        [for (var i = 0; i < n; i++) x[i].length == y[i].length && x[i].containsAll(y[i])].every((v) => v);
+    // Bu anahtarın aynısı olan kitapçıklar (A ve yazılmış diğerleri).
+    final twins = k == null
+        ? const <String>[]
+        : [
+            if (same(k, [for (final q in _qs) q.correct])) 'A',
+            for (var o = 0; o < _keyTexts.length; o++)
+              if (o + 1 != booklet)
+                if (parseKey(_keyTexts[o].text, n, _exam.choiceCount) case final ko? when same(k, ko)) Exam.bookletLetter(o + 1),
+          ];
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       TextField(
         controller: c,
@@ -284,7 +293,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
                   : tr('{0} soru gerekiyor, {1} yazıldı', [n, typed]),
         ),
       ),
-      if (sameAsA)
+      if (twins.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(top: 6),
           child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -292,7 +301,7 @@ class _ExamSettingsScreenState extends State<ExamSettingsScreen> {
             const SizedBox(width: 6),
             Expanded(
               child: Text(
-                tr('{0} anahtarı A ile tamamen aynı: {0} kâğıtları A anahtarıyla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.', [letter]),
+                tr('{0} anahtarı {1} anahtarıyla tamamen aynı: bu kitapçıkların kâğıtları aynı anahtarla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.', [letter, twins.join(', ')]),
                 style: t.textTheme.bodySmall,
               ),
             ),

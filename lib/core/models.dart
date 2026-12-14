@@ -567,6 +567,21 @@ class Exam {
   /// A ile birebir aynı puanlanan kitapçıklar (B = 1, C = 2…).
   List<int> get bookletsLikeA => [for (var b = 1; b < bookletCount; b++) if (scoresLikeA(b)) b];
 
+  /// Cevap anahtarı birbirinin aynısı olan kitapçık grupları (A–H arasında
+  /// her çift karşılaştırılır; ör. [[1, 6]] = B ile G aynı). Basılı sırasıyla
+  /// her soruda aynı doğru şık varsa iki kitapçığın kâğıtları aynı anahtarla
+  /// puanlanır: çoğu zaman anahtar yanlışlıkla kopyalanmış ya da hiç
+  /// girilmemiştir.
+  List<List<int>> get sameKeyBooklets {
+    if (!hasBooklets || questions.length < 2) return const [];
+    String sig(int b) => [for (final q in questionsOf(b)) (q.correct.toList()..sort()).join('.')].join('|');
+    final groups = <String, List<int>>{};
+    for (var b = 0; b < bookletCount; b++) {
+      groups.putIfAbsent(sig(b), () => []).add(b);
+    }
+    return [for (final g in groups.values) if (g.length > 1) g];
+  }
+
   /// [booklet] kitapçığındaki [i]. sorunun A'daki karşılığı.
   int masterIndex(int booklet, int i) {
     if (booklet <= 0 || booklet > bookletOrders.length) return i;
