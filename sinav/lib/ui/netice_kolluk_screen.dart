@@ -147,7 +147,7 @@ class _Basla extends StatelessWidget {
             stat(fmtInt(n.soru), tr('soru')),
             stat(fmtInt(n.hap), tr('hap bilgi')),
             stat('${kollukKanunlari.length}', tr('resmî metin')),
-            stat('${kollukSozluk.length}', tr('sözlük terimi')),
+            stat(fmtInt(kollukSozluk.length), tr('sözlük terimi')),
           ]),
         ]),
       ),
@@ -179,7 +179,7 @@ class _Basla extends StatelessWidget {
               KollukSekme.anlatim => tr('{0} konu, madde madde anlatım', [kollukKonulari.length]),
               KollukSekme.hap => tr('Sık çıkanlar, süreler ve saha kartları'),
               KollukSekme.soru => tr('{0} soru; test, prova, kanun numarası', [fmtInt(n.soru)]),
-              KollukSekme.sozluk => tr('{0} terim, dayanak maddesiyle', [kollukSozluk.length]),
+              KollukSekme.sozluk => tr('{0} terim, dayanak maddesiyle', [fmtInt(kollukSozluk.length)]),
               _ => tr('Fiziki yeterlilik, mülakat, nöbet, terfi'),
             },
             onTap: () => _sekmeyeGit(context, s),
@@ -360,6 +360,8 @@ class _Hap extends StatelessWidget {
   Widget build(BuildContext context) {
     final sik = [for (final t in kollukMevzuatKonulari) ...t.haps.where((h) => h.hot)];
     final tum = [for (final t in kollukKonulari) ...t.haps];
+    final ozet = [for (final h in tum) if (!h.madde) h];
+    final madde = [for (final h in tum) if (h.madde) h];
     return PageBody(max: 980, children: [
       TileGrid(children: [
         FeatureTile(
@@ -373,13 +375,28 @@ class _Hap extends StatelessWidget {
           icon: Icons.hourglass_bottom_rounded,
           title: tr('Süreler ve sayılar'),
           text: tr('Gözaltı, itiraz, ruhsat, disiplin… süre geçen bütün bilgiler'),
-          trailing: '${kollukSureleri().length}',
+          trailing: fmtInt(kollukSureleri().length),
           onTap: () => _push(context, const KollukSureScreen()),
+        ),
+        FeatureTile(
+          icon: Icons.medication_outlined,
+          title: tr('Özet hap kartları'),
+          text: tr('Konuların kısa, sınav odaklı bilgileri'),
+          trailing: fmtInt(ozet.length),
+          onTap: () => _push(context, HapScreen(title: tr('Özet hap kartları'), haps: ozet)),
+        ),
+        FeatureTile(
+          key: const ValueKey('kolluk-madde-kartlari'),
+          icon: Icons.gavel_rounded,
+          title: tr('Madde kartları'),
+          text: tr('Kanun ve yönetmeliklerin her maddesi: başlığı gör, resmî metni çevir'),
+          trailing: fmtInt(madde.length),
+          onTap: () => _push(context, const KollukMaddeKartlariScreen()),
         ),
         FeatureTile(
           icon: Icons.style_outlined,
           title: tr('Tüm hap kartları'),
-          text: tr('Bütün kolluk konularının kartları'),
+          text: tr('Özet ve madde kartlarının hepsi'),
           trailing: fmtInt(tum.length),
           onTap: () => _push(context, HapScreen(title: tr('Netice Kolluk: hap kartları'), haps: tum)),
         ),
@@ -387,7 +404,7 @@ class _Hap extends StatelessWidget {
           icon: Icons.translate_rounded,
           title: tr('Sözlük kartları'),
           text: tr('Terimi gör, tanımı ve dayanağı çevir'),
-          trailing: '${kollukSozluk.length}',
+          trailing: fmtInt(kollukSozluk.length),
           onTap: () => _push(context, HapScreen(title: tr('Kolluk sözlüğü'), haps: kollukSozlukHaplari())),
         ),
       ]),
@@ -411,6 +428,7 @@ class _Hap extends StatelessWidget {
               icon: dersSimge(s.id),
               title: dersKisaAdi(s),
               text: tr('{0} hap bilgi', [fmtInt(h.length)]),
+              trailing: fmtInt(h.length),
               onTap: () => _push(context, HapScreen(title: dersKisaAdi(s), haps: h)),
             ),
       ]),
@@ -510,6 +528,7 @@ class _Sozluk extends StatefulWidget {
 class _SozlukState extends State<_Sozluk> {
   String _q = '';
   String? _alan;
+  int _goster = 60;
 
   @override
   Widget build(BuildContext context) {
@@ -518,7 +537,8 @@ class _SozlukState extends State<_Sozluk> {
     final liste = [
       for (final t in kollukSozluk)
         if ((_alan == null || t.alan == _alan) && (words.isEmpty || words.every((w) => foldSearch('${t.terim} ${t.tanim} ${t.dayanak}').contains(w)))) t,
-    ];
+    ]..sort((a, b) => foldSearch(a.terim).compareTo(foldSearch(b.terim)));
+    final gorunen = liste.take(_goster).toList();
     return PageBody(max: 900, children: [
       Text(tr('Kolluk sınavlarında ve görevde en çok geçen kavramlar; kısa tanım ve dayanak maddesiyle.'), style: TextStyle(color: c.sub, height: 1.4)),
       const SizedBox(height: 10),
@@ -542,22 +562,34 @@ class _SozlukState extends State<_Sozluk> {
       const SizedBox(height: 12),
       TextField(
         key: const ValueKey('kolluk-sozluk-ara'),
-        onChanged: (v) => setState(() => _q = v),
+        onChanged: (v) => setState(() {
+          _q = v;
+          _goster = 60;
+        }),
         decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Terim ara: suçüstü, makul sebep, firar…')),
       ),
       const SizedBox(height: 10),
       Wrap(spacing: 8, runSpacing: 8, children: [
         ChoiceChip(label: Text(tr('Tümü')), selected: _alan == null, onSelected: (_) => setState(() => _alan = null)),
         for (final a in kollukSozlukAlanlari)
-          ChoiceChip(label: Text(tr(a)), selected: _alan == a, onSelected: (_) => setState(() => _alan = _alan == a ? null : a)),
+          ChoiceChip(
+            label: Text('${tr(a)} · ${kollukSozluk.where((t) => t.alan == a).length}'),
+            selected: _alan == a,
+            onSelected: (_) => setState(() {
+              _alan = _alan == a ? null : a;
+              _goster = 60;
+            }),
+          ),
       ]),
       const SizedBox(height: 10),
-      for (final t in liste)
+      Text(tr('{0} terim', [fmtInt(liste.length)]), style: TextStyle(color: c.sub, fontWeight: FontWeight.w700)),
+      const SizedBox(height: 6),
+      for (final t in gorunen)
         SCard(
           padding: const EdgeInsets.fromLTRB(16, 14, 16, 14),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Row(children: [
-              Expanded(child: Text(t.terim, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink))),
+            Wrap(spacing: 8, runSpacing: 6, crossAxisAlignment: WrapCrossAlignment.center, children: [
+              Text(t.terim, style: TextStyle(fontWeight: FontWeight.w900, fontSize: 16, color: c.ink)),
               Pill(tr(t.alan)),
             ]),
             const SizedBox(height: 6),
@@ -566,9 +598,19 @@ class _SozlukState extends State<_Sozluk> {
             Row(children: [
               Icon(Icons.bookmark_border_rounded, size: 16, color: c.accInk),
               const SizedBox(width: 4),
-              Expanded(child: Text(t.dayanak, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700, fontSize: 12.5))),
+              Expanded(
+                child: Text(t.konu.isEmpty ? t.dayanak : '${t.dayanak} · ${tr('Resmî tanım')}',
+                    style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700, fontSize: 12.5)),
+              ),
             ]),
           ]),
+        ),
+      if (liste.length > gorunen.length)
+        OutlinedButton.icon(
+          key: const ValueKey('kolluk-sozluk-daha'),
+          onPressed: () => setState(() => _goster += 100),
+          icon: const Icon(Icons.expand_more_rounded),
+          label: Text(tr('Daha fazla göster ({0} terim kaldı)', [fmtInt(liste.length - gorunen.length)])),
         ),
       if (liste.isEmpty)
         Padding(
@@ -626,5 +668,90 @@ class _Kariyer extends StatelessWidget {
       Text(tr('Soru sayısı ve süreler uygulamanın deneme boyutudur. Resmî şartlar, tarihler ve puanlar için kurumun güncel kılavuzunu kontrol edin.'),
           style: TextStyle(color: c.sub, fontSize: 12.5, height: 1.4)),
     ]);
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Madde kartları
+// ---------------------------------------------------------------------------
+
+/// Konu konu madde kartları: her kanun ve yönetmeliğin maddeleri, resmî metinle.
+class KollukMaddeKartlariScreen extends StatefulWidget {
+  const KollukMaddeKartlariScreen({super.key});
+
+  @override
+  State<KollukMaddeKartlariScreen> createState() => _KollukMaddeKartlariScreenState();
+}
+
+class _KollukMaddeKartlariScreenState extends State<KollukMaddeKartlariScreen> {
+  String _q = '';
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final words = searchWords(_q);
+    final konular = [
+      for (final t in kollukMevzuatKonulari)
+        if (t.haps.where((h) => h.madde).toList() case final m when m.isNotEmpty) (t, m),
+    ];
+    final bulunan = words.isEmpty
+        ? const <Hap>[]
+        : [
+            for (final (_, m) in konular)
+              for (final h in m)
+                if (words.every(foldSearch('${h.front} ${h.back}').contains)) h,
+          ];
+    return Scaffold(
+      appBar: AppBar(title: Text(tr('Madde kartları'))),
+      body: PageBody(max: 900, children: [
+        Text(
+          tr('Her kartın ön yüzünde madde başlığı ve numarası, arka yüzünde resmî metin var. Uzun maddelerin devamı resmî kaynakta.'),
+          style: TextStyle(color: c.sub, height: 1.4),
+        ),
+        const SizedBox(height: 10),
+        TextField(
+          key: const ValueKey('kolluk-madde-ara'),
+          onChanged: (v) => setState(() => _q = v),
+          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Maddelerde ara: önleme araması, nezarethane…')),
+        ),
+        const SizedBox(height: 10),
+        if (words.isNotEmpty) ...[
+          Text(tr('{0} madde', [fmtInt(bulunan.length)]), style: TextStyle(color: c.sub, fontWeight: FontWeight.w700)),
+          const SizedBox(height: 6),
+          if (bulunan.isNotEmpty)
+            FilledButton.icon(
+              onPressed: () => _push(context, HapScreen(title: tr('Madde kartları'), haps: bulunan)),
+              icon: const Icon(Icons.style_outlined),
+              label: Text(tr('Bulunanlarla çalış')),
+            ),
+          for (final h in bulunan.take(40))
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: SCard(
+                padding: const EdgeInsets.fromLTRB(16, 12, 16, 12),
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(h.front, style: TextStyle(fontWeight: FontWeight.w900, color: c.ink)),
+                  const SizedBox(height: 4),
+                  Text(h.back, style: TextStyle(color: c.ink, height: 1.45)),
+                ]),
+              ),
+            ),
+        ] else
+          for (final (t, m) in konular)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: SCard(
+                padding: EdgeInsets.zero,
+                child: ListTile(
+                  leading: Icon(Icons.gavel_rounded, color: c.accInk),
+                  title: Text(t.title, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                  subtitle: Text(tr('{0} madde kartı', [fmtInt(m.length)]), style: TextStyle(color: c.sub)),
+                  trailing: const Icon(Icons.chevron_right_rounded),
+                  onTap: () => _push(context, HapScreen(title: t.title, haps: m)),
+                ),
+              ),
+            ),
+      ]),
+    );
   }
 }

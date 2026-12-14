@@ -93,6 +93,9 @@ class Hap {
   final String back;
   final bool hot; // sınavda sık çıkar
   const Hap(this.id, this.front, this.back, {this.hot = false});
+
+  /// Resmî metinden alınmış madde kartı (tool/mevzuat/madde_hap.py, kimlik hm_*).
+  bool get madde => id.startsWith('hm_');
 }
 
 class Question {

@@ -3,6 +3,10 @@
 /// mevzuat konularıyla (km_*) aynı resmî metne dayanır; kesin işlem için
 /// resmî metne bakılır.
 ///
+/// Sözlük iki kaynaktan oluşur: elle yazılmış temel terimler (aşağıda) ve
+/// mevzuatın "Tanımlar" maddelerinden resmî metinle aynı alınan terimler
+/// (kolluk_sozluk_resmi.g.dart, tool/mevzuat/madde_hap.py üretir).
+///
 /// Sözlükten iki çalışma türü üretilir: hap kartları (terim → tanım) ve
 /// "Hangi terim?" testi (tanım → terim, şıklar aynı alandan).
 library;
@@ -12,14 +16,21 @@ import 'dart:math';
 import 'mevzuat_kaynak.dart';
 import 'models.dart';
 
+part 'kolluk_sozluk_resmi.g.dart';
+
 class KollukTerim {
   final String terim;
   final String tanim;
   final String dayanak;
   final String alan;
-  const KollukTerim(this.alan, this.terim, this.tanim, this.dayanak);
 
-  String get id => 'soz_${terim.toLowerCase().replaceAll(RegExp(r'[^a-zçğıöşü0-9]+'), '_')}';
+  /// Resmî tanımın alındığı konu (km_*); elle yazılanlarda boş.
+  final String konu;
+  const KollukTerim(this.alan, this.terim, this.tanim, this.dayanak, {this.konu = ''});
+
+  String get _anahtar => terim.toLowerCase().replaceAll(RegExp(r'[^a-zçğıöşü0-9]+'), '_');
+
+  String get id => konu.isEmpty ? 'soz_$_anahtar' : 'soz_${_anahtar}_${konu.replaceFirst('km_', '')}';
 }
 
 /// Sözlük alanları (gösterim sırası).
@@ -33,10 +44,12 @@ const kollukSozlukAlanlari = [
   'Trafik',
   'Personel ve disiplin',
   'Askerî',
+  'Teşkilat ve eğitim',
+  'Bilişim ve kişisel veri',
 ];
 
 // dart format off
-const kollukSozluk = <KollukTerim>[
+const _elleSozluk = <KollukTerim>[
   // Ceza muhakemesi
   KollukTerim('Ceza muhakemesi', 'Şüpheli', 'Soruşturma evresinde suç şüphesi altında bulunan kişi.', 'CMK m. 2/1-a'),
   KollukTerim('Ceza muhakemesi', 'Sanık', 'Kovuşturmanın başlamasından hükmün kesinleşmesine kadar suç şüphesi altında bulunan kişi.', 'CMK m. 2/1-b'),
@@ -128,6 +141,17 @@ const kollukSozluk = <KollukTerim>[
   KollukTerim('Askerî', 'Bakaya', 'Askerliğine karar verilip sevk edildiği hâlde geçerli bir mazereti olmadan belirtilen zamanda birliğine katılmayan yükümlü.', 'Askeralma Kanunu m. 3'),
 ];
 // dart format on
+
+/// Bütün sözlük: önce elle yazılanlar, sonra aynı alanda bulunmayan resmî tanımlar.
+/// Terimler alan içinde alfabetik sıradadır.
+final List<KollukTerim> kollukSozluk = () {
+  final seen = <String>{};
+  final out = <KollukTerim>[];
+  for (final t in [..._elleSozluk, ...kollukSozlukResmi]) {
+    if (seen.add('${t.alan}|${t.terim.toLowerCase()}')) out.add(t);
+  }
+  return out;
+}();
 
 /// Sözlük terimleri hap kartı olarak (ön yüz terim, arka yüz tanım + dayanak).
 List<Hap> kollukSozlukHaplari([String? alan]) => [
