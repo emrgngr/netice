@@ -106,6 +106,87 @@ class CauseHelp extends StatelessWidget {
   }
 }
 
+/// Neden özetinde bir satır: simge, neden, kaç kâğıt ve ilk yapılacak iş.
+class _CauseRow extends StatelessWidget {
+  final ScanCause cause;
+  final int count;
+  final bool selected;
+  final VoidCallback onTap;
+  const _CauseRow({required this.cause, required this.count, required this.selected, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final coral = NColors.readable(NColors.coral, dark: dark);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 6),
+      child: Material(
+        color: selected ? NColors.coral.withValues(alpha: 0.14) : t.colorScheme.surface,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(14),
+          side: BorderSide(color: selected ? coral : t.colorScheme.outlineVariant, width: selected ? 1.6 : 1),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(10, 8, 10, 8),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Icon(causeIcon(cause), size: 22, color: coral),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr(cause.title), style: const TextStyle(fontWeight: FontWeight.w800)),
+                  const SizedBox(height: 2),
+                  FixLine(text: cause.fixes.first),
+                ]),
+              ),
+              const SizedBox(width: 8),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                decoration: BoxDecoration(color: NColors.coral, borderRadius: BorderRadius.circular(12)),
+                child: Text(tr('{0} kâğıt', [count]),
+                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 12)),
+              ),
+            ]),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// "Ne yapmalı" satırı: yeşil tik ve çözüm önerisi.
+class FixLine extends StatelessWidget {
+  final String text;
+  final int? maxLines;
+  const FixLine({super.key, required this.text, this.maxLines});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Padding(
+        padding: const EdgeInsets.only(top: 1),
+        child: Icon(Icons.lightbulb_outline_rounded, size: 15, color: NColors.readable(NColors.emerald, dark: t.brightness == Brightness.dark)),
+      ),
+      const SizedBox(width: 4),
+      Expanded(
+        child: Text.rich(
+          TextSpan(children: [
+            TextSpan(text: '${tr('Ne yapmalı:')} ', style: const TextStyle(fontWeight: FontWeight.w700)),
+            TextSpan(text: tr(text)),
+          ]),
+          maxLines: maxLines,
+          overflow: maxLines == null ? null : TextOverflow.ellipsis,
+          style: t.textTheme.bodySmall,
+        ),
+      ),
+    ]);
+  }
+}
+
 class _UnreadScansScreenState extends State<UnreadScansScreen> {
   bool _byClass = true;
 
@@ -317,25 +398,28 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
               padding: const EdgeInsets.all(12),
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(tr('Neden okunamadı?'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+                const SizedBox(height: 2),
+                Text(tr('Her nedenin yanında ne yapmanız gerektiği yazar. Bir nedene dokunursanız yalnız o nedenle okunamayan kâğıtlar listelenir.'),
+                    style: t.textTheme.bodySmall),
                 const SizedBox(height: 8),
-                Wrap(spacing: 6, runSpacing: 6, children: [
-                  ChoiceChip(
-                    label: Text(tr('Tüm nedenler ({0})', [allUnread.length])),
-                    selected: cause == null,
-                    showCheckmark: false,
-                    onSelected: (_) => setState(() => _cause = null),
+                for (final c in causes)
+                  _CauseRow(
+                    cause: c,
+                    count: byCause[c]!,
+                    selected: cause == c,
+                    onTap: () => setState(() => _cause = cause == c ? null : c),
                   ),
-                  for (final c in causes)
-                    ChoiceChip(
-                      avatar: Icon(causeIcon(c), size: 18),
-                      label: Text('${tr(c.title)} (${byCause[c]})'),
-                      selected: cause == c,
-                      showCheckmark: false,
-                      onSelected: (_) => setState(() => _cause = cause == c ? null : c),
+                if (cause != null)
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: TextButton.icon(
+                      onPressed: () => setState(() => _cause = null),
+                      icon: const Icon(Icons.all_inclusive_rounded, size: 18),
+                      label: Text(tr('Tüm nedenler ({0})', [allUnread.length])),
                     ),
-                ]),
+                  ),
                 if (cause != null || causes.length == 1) ...[
-                  const SizedBox(height: 10),
+                  const SizedBox(height: 6),
                   CauseHelp(cause: cause ?? causes.first),
                 ],
               ]),
@@ -628,7 +712,7 @@ class UnreadThumb extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = Theme.of(context);
     return SizedBox(
-      width: 150,
+      width: 170,
       child: Card(
         margin: EdgeInsets.zero,
         clipBehavior: Clip.antiAlias,
@@ -655,9 +739,11 @@ class UnreadThumb extends StatelessWidget {
                   const SizedBox(width: 4),
                   Expanded(
                     child: Text(tr(causeOf(scan).title),
-                        maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w600)),
+                        maxLines: 2, overflow: TextOverflow.ellipsis, style: t.textTheme.bodySmall?.copyWith(fontWeight: FontWeight.w800)),
                   ),
                 ]),
+                const SizedBox(height: 4),
+                FixLine(text: causeOf(scan).fixes.first, maxLines: 4),
               ]),
             ),
           ]),
@@ -685,7 +771,18 @@ class UnreadTile extends StatelessWidget {
               child: _FullFormTap(onTap: () => openUnreadForm(context, scan, exam, studentId: studentId), small: true, child: UnreadImage(scan: scan))),
         ),
         title: Text(scan.source, maxLines: 1, overflow: TextOverflow.ellipsis),
-        subtitle: Text('${tr(causeOf(scan).title)} · ${L10n.date(scan.time)} ${_hm(scan.time)}', maxLines: 2, overflow: TextOverflow.ellipsis),
+        subtitle: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text.rich(
+            TextSpan(children: [
+              TextSpan(text: tr(causeOf(scan).title), style: const TextStyle(fontWeight: FontWeight.w800)),
+              TextSpan(text: ' · ${L10n.date(scan.time)} ${_hm(scan.time)}'),
+            ]),
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+          ),
+          const SizedBox(height: 2),
+          FixLine(text: causeOf(scan).fixes.first, maxLines: 3),
+        ]),
         trailing: const Icon(Icons.chevron_right_rounded),
         onTap: () => UnreadScanScreen.open(context, scan, studentId: studentId),
       );
@@ -751,6 +848,249 @@ Future<void> openReviewForm(BuildContext context, Exam exam, Sheet sheet) {
 }
 
 String _hm(DateTime t) => '${t.hour.toString().padLeft(2, '0')}:${t.minute.toString().padLeft(2, '0')}';
+
+// ———————————————————————————— Okunamayan kâğıdın nedeni (ayrıntı)
+
+class _ReportJob {
+  final Uint8List bytes;
+  final String? cause;
+  final String reason;
+  _ReportJob(this.bytes, this.cause, this.reason);
+}
+
+ScanReport? _reportJob(_ReportJob j) {
+  try {
+    final g = GrayImage.decode(j.bytes);
+    if (g == null) return null;
+    final primary = j.cause == null ? null : ScanCause.from(j.cause, j.reason);
+    return ScanDiagnosis.report(g, primary: primary, reason: j.reason);
+  } catch (_) {
+    return null;
+  }
+}
+
+/// Raporlar görüntü değişmedikçe yeniden hesaplanmaz.
+final _reports = <String, Future<ScanReport?>>{};
+final _ready = <String, ScanReport?>{};
+String _reportKey(UnreadScan u) => '${u.id}|${u.imageId}';
+
+Future<ScanReport?> reportOf(AppStore store, UnreadScan u) {
+  final f = store.unreadImageFile(u);
+  if (f == null) return Future.value(null);
+  final key = _reportKey(u);
+  return _reports.putIfAbsent(key, () async {
+    final bytes = await f.readAsBytes();
+    final r = await compute(_reportJob, _ReportJob(bytes, u.cause ?? causeOf(u).name, u.reason));
+    return _ready[key] = r;
+  });
+}
+
+/// Okunamayan kâğıdın nedeni: açıklama, ölçümle kanıtı, köşe karelerinin
+/// durumu, görüntüdeki öteki kusurlar ve ne yapılacağı.
+class UnreadCauseDetail extends StatelessWidget {
+  final UnreadScan scan;
+  const UnreadCauseDetail({super.key, required this.scan});
+
+  @override
+  Widget build(BuildContext context) {
+    final store = StoreScope.of(context);
+    final key = _reportKey(scan);
+    if (_ready.containsKey(key)) return _body(context, _ready[key], false);
+    return FutureBuilder<ScanReport?>(
+      future: reportOf(store, scan),
+      builder: (context, snap) => _body(context, snap.data, snap.connectionState != ConnectionState.done),
+    );
+  }
+
+  Widget _body(BuildContext context, ScanReport? r, bool loading) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final coral = NColors.readable(NColors.coral, dark: dark);
+    final muted = t.colorScheme.onSurface.withValues(alpha: 0.7);
+    final cause = causeOf(scan);
+    final ev = r?.evidenceOf(cause);
+    final corners = r?.corners;
+    final showCorners = corners != null &&
+        (cause == ScanCause.cornersMissing || cause == ScanCause.cornersUnclear || cause == ScanCause.other);
+    final raw = scan.reason.trim();
+    Widget heading(String text) => Padding(
+          padding: const EdgeInsets.only(top: 12, bottom: 4),
+          child: Text(text, style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+        );
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+      Card(
+        margin: EdgeInsets.zero,
+        color: NColors.coral.withValues(alpha: 0.10),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16), side: BorderSide(color: coral.withValues(alpha: 0.5))),
+        child: Padding(
+          padding: const EdgeInsets.all(14),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Row(children: [
+              CircleAvatar(radius: 18, backgroundColor: NColors.coral, child: Icon(causeIcon(cause), color: Colors.white, size: 20)),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr('Neden okunamadı?'), style: t.textTheme.labelMedium?.copyWith(color: coral, fontWeight: FontWeight.w800)),
+                  Text(tr(cause.title), style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
+                ]),
+              ),
+            ]),
+            const SizedBox(height: 8),
+            Text(tr(cause.why), style: t.textTheme.bodyMedium),
+            if (ev != null) ...[
+              const SizedBox(height: 8),
+              Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Icon(Icons.straighten_rounded, size: 16, color: coral),
+                const SizedBox(width: 6),
+                Expanded(
+                  child: Text.rich(TextSpan(children: [
+                    TextSpan(text: '${tr('Ölçülen:')} ', style: const TextStyle(fontWeight: FontWeight.w800)),
+                    TextSpan(text: tr(ev.$1, ev.$2)),
+                  ]), style: t.textTheme.bodySmall),
+                ),
+              ]),
+            ],
+            // Bölge yalnız formun bir yeri bulunamadığında anlamlı; görüntü
+            // kusurlarında (bulanık, karanlık…) yanıltıcı olur.
+            if (scan.region != null &&
+                const {ScanCause.cornersMissing, ScanCause.cornersUnclear, ScanCause.answerBox, ScanCause.other}.contains(cause)) ...[
+              const SizedBox(height: 6),
+              Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Icon(Icons.crop_rounded, size: 16, color: coral),
+                const SizedBox(width: 6),
+                Expanded(child: Text(tr('Okunamayan bölge: {0}', [scan.region]), style: t.textTheme.bodySmall)),
+              ]),
+            ],
+            if (loading) ...[
+              const SizedBox(height: 8),
+              Row(children: [
+                const SizedBox(width: 14, height: 14, child: CircularProgressIndicator(strokeWidth: 2)),
+                const SizedBox(width: 8),
+                Text(tr('Görüntü inceleniyor…'), style: t.textTheme.bodySmall?.copyWith(color: muted)),
+              ]),
+            ],
+          ]),
+        ),
+      ),
+      if (showCorners) ...[
+        heading(tr('Köşe kareleri')),
+        CornerMap(seen: corners),
+      ],
+      if (r != null && r.also.isNotEmpty) ...[
+        heading(tr('Görüntüde ayrıca fark edilenler')),
+        for (final c in r.also)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 6),
+            child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Icon(causeIcon(c), size: 18, color: coral),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr(c.title), style: const TextStyle(fontWeight: FontWeight.w700)),
+                  if (r.evidenceOf(c) case final e?) Text(tr(e.$1, e.$2), style: t.textTheme.bodySmall?.copyWith(color: muted)),
+                  FixLine(text: c.fixes.first),
+                ]),
+              ),
+            ]),
+          ),
+      ],
+      heading(tr('Nasıl düzelir?')),
+      for (final (i, f) in cause.fixes.indexed)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 5),
+          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            CircleAvatar(
+              radius: 10,
+              backgroundColor: NColors.emerald,
+              child: Text('${i + 1}', style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
+            ),
+            const SizedBox(width: 8),
+            Expanded(child: Text(tr(f), style: t.textTheme.bodyMedium)),
+          ]),
+        ),
+      const SizedBox(height: 6),
+      Text(
+        [
+          scan.source,
+          '${L10n.date(scan.time)} ${_hm(scan.time)}',
+        ].join('\n'),
+        style: t.textTheme.bodySmall?.copyWith(color: muted),
+      ),
+      if (cause == ScanCause.other && raw.isNotEmpty) ...[
+        heading(tr('Okuyucunun notu')),
+        Text(tr(raw), style: t.textTheme.bodyMedium),
+      ],
+    ]);
+  }
+}
+
+/// Formun dört köşe karesinin durumu: küçük bir kâğıt çizimi ve köşe köşe
+/// "bulundu / bulunamadı".
+class CornerMap extends StatelessWidget {
+  /// Sol üst, sağ üst, sağ alt, sol alt.
+  final List<bool> seen;
+  const CornerMap({super.key, required this.seen});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    final dark = t.brightness == Brightness.dark;
+    final ok = NColors.readable(NColors.emerald, dark: dark);
+    final bad = NColors.readable(NColors.coral, dark: dark);
+    Widget mark(bool s) => Container(
+          width: 18,
+          height: 18,
+          decoration: BoxDecoration(color: s ? NColors.emerald : NColors.coral, borderRadius: BorderRadius.circular(4)),
+          child: Icon(s ? Icons.check_rounded : Icons.close_rounded, size: 14, color: Colors.white),
+        );
+    return Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Container(
+        width: 74,
+        height: 98,
+        padding: const EdgeInsets.all(5),
+        decoration: BoxDecoration(
+          color: dark ? const Color(0xFF2A3140) : Colors.white,
+          borderRadius: BorderRadius.circular(6),
+          border: Border.all(color: t.colorScheme.outline),
+        ),
+        child: Stack(children: [
+          Align(alignment: Alignment.topLeft, child: mark(seen[0])),
+          Align(alignment: Alignment.topRight, child: mark(seen[1])),
+          Align(alignment: Alignment.bottomRight, child: mark(seen[2])),
+          Align(alignment: Alignment.bottomLeft, child: mark(seen[3])),
+          Center(
+            child: Icon(Icons.article_outlined, size: 26, color: t.colorScheme.onSurface.withValues(alpha: 0.35)),
+          ),
+        ]),
+      ),
+      const SizedBox(width: 12),
+      Expanded(
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          for (final i in [0, 1, 3, 2])
+            Padding(
+              padding: const EdgeInsets.only(bottom: 3),
+              child: Text.rich(
+                TextSpan(children: [
+                  TextSpan(text: '${tr(cornerNames[i])}: ', style: const TextStyle(fontWeight: FontWeight.w700)),
+                  TextSpan(
+                    text: seen[i] ? tr('bulundu') : tr('bulunamadı'),
+                    style: TextStyle(color: seen[i] ? ok : bad, fontWeight: FontWeight.w800),
+                  ),
+                ]),
+                style: t.textTheme.bodySmall,
+              ),
+            ),
+          if (seen.every((s) => s))
+            Text(tr('Dört köşe de görünüyor; kâğıt eğri ya da çerçeveye tam girmemiş olabilir.'), style: t.textTheme.bodySmall)
+          else if (seen.every((s) => !s))
+            Text(tr('Hiçbir köşe karesi bulunamadı: sayfa optik form olmayabilir ya da görüntü çok bozuk.'), style: t.textTheme.bodySmall)
+          else
+            Text(tr('Kırmızı köşe kesik, katlanmış ya da üstü kapalı. O köşe görünecek şekilde yeniden tarayın.'), style: t.textTheme.bodySmall),
+        ]),
+      ),
+    ]);
+  }
+}
 
 // ———————————————————————————— Okunamayan kâğıdın ayrıntısı
 
@@ -932,32 +1272,7 @@ class _UnreadScanScreenState extends State<UnreadScanScreen> {
       ),
     ]);
     final info = ListView(padding: const EdgeInsets.all(16), children: [
-      Card(
-        color: NColors.coral.withValues(alpha: 0.10),
-        child: ListTile(
-          leading: Icon(causeIcon(causeOf(s)), color: NColors.coral),
-          title: Text(tr(causeOf(s).title), style: const TextStyle(fontWeight: FontWeight.w700)),
-          subtitle: Text([
-            tr(causeOf(s).why),
-            if (s.region != null) tr('Okunamayan bölge: {0}', [s.region]),
-            s.source,
-            '${L10n.date(s.time)} ${_hm(s.time)}',
-          ].join('\n')),
-          isThreeLine: true,
-        ),
-      ),
-      const SizedBox(height: 8),
-      Text(tr('Nasıl düzelir?'), style: t.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
-      const SizedBox(height: 4),
-      for (final f in causeOf(s).fixes)
-        Padding(
-          padding: const EdgeInsets.only(bottom: 3),
-          child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Icon(Icons.check_circle_outline_rounded, size: 16, color: NColors.readable(NColors.emerald, dark: t.brightness == Brightness.dark)),
-            const SizedBox(width: 6),
-            Expanded(child: Text(tr(f), style: t.textTheme.bodySmall)),
-          ]),
-        ),
+      UnreadCauseDetail(scan: s),
       const SizedBox(height: 4),
       ListTile(
         contentPadding: EdgeInsets.zero,
