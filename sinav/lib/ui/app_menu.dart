@@ -40,6 +40,7 @@ import 'quiz_screen.dart';
 import 'report.dart';
 import 'scope.dart';
 import 'score_screen.dart';
+import 'kolluk_rehber_screen.dart';
 import 'security_screen.dart';
 import 'share_card.dart';
 import 'shell.dart';
@@ -156,6 +157,8 @@ List<MenuGroup> appMenu(BuildContext context) {
       MenuEntry(Icons.auto_stories_outlined, tr('Başarı hikâyeleri'), tr('Kazananlar nasıl çalıştı?'), _to(const StoriesScreen())),
     ]),
     MenuGroup(Icons.shield_rounded, tr('Güvenlik ve Askerî'), [
+      MenuEntry(Icons.local_police_outlined, tr('Kolluk rehberi'), tr('Görevine göre mevzuat, saha kartları, süreler, resmî metin'), _to(const KollukRehberiScreen()),
+          keywords: 'kolluk polis jandarma bekçi sahil güvenlik özel güvenlik gümrük infaz mevzuat kanun yönetmelik gözaltı arama ifade saha rehber'),
       MenuEntry(Icons.shield_outlined, tr('Güvenlik merkezi'), tr('Polis, jandarma, sahil güvenlik ve TSK sınavları'), _to(const SecurityScreen()),
           keywords: 'polis jandarma asker bekçi'),
       MenuEntry(Icons.directions_run_rounded, tr('Fiziki yeterlilik'), tr('Parkur kronometresi, haftalık plan, gelişim'), _to(const FitnessScreen()),
