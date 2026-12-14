@@ -154,6 +154,9 @@ class Progress extends ChangeNotifier {
   /// Sesli okuma hızı (0,5–2) ve sesi (konu özeti, kelime okunuşu).
   double ttsRate = 1.0;
 
+  /// Kolluk rehberinde seçilen görev (boşsa etkin sınava göre).
+  String kollukRol = '';
+
   List<String> exams = [];
   String activeExam = 'kpss_lisans';
   final Map<String, String> examDates = {}; // sınav → yyyy-mm-dd
@@ -418,6 +421,11 @@ class Progress extends ChangeNotifier {
 
   void setLineHeight(double v) {
     lineHeight = v.clamp(1.2, 2.0);
+    _changed();
+  }
+
+  void setKollukRol(String v) {
+    kollukRol = v;
     _changed();
   }
 
@@ -855,6 +863,7 @@ class Progress extends ChangeNotifier {
         'font': font,
         'lineHeight': lineHeight,
         'ttsRate': ttsRate,
+        'kollukRol': kollukRol,
         'applyDates': applyDates,
         'targetScores': targetScores,
         'hours': studyHours,
@@ -918,6 +927,7 @@ class Progress extends ChangeNotifier {
     font = '${m['font'] ?? 'PlusJakartaSans'}';
     lineHeight = (m['lineHeight'] as num?)?.toDouble() ?? 1.55;
     ttsRate = (m['ttsRate'] as num?)?.toDouble() ?? 1.0;
+    kollukRol = '${m['kollukRol'] ?? ''}';
     applyDates
       ..clear()
       ..addAll({for (final e in ((m['applyDates'] as Map?) ?? {}).entries) '${e.key}': strs(e.value)});

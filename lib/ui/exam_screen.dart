@@ -947,6 +947,7 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
                           color: sorted[i].sheet.studentId == null ? NColors.amber : null)),
                 ),
                 if (sorted[i].sheet.fromScreen) ...[const SizedBox(width: 6), ScreenBadge(sorted[i].sheet.screen!)],
+                if (exam.bookletCount > 1) ...[const SizedBox(width: 6), BookletBadge(sorted[i].sheet.booklet)],
               ]),
               subtitle: DybText(sorted[i].correct, sorted[i].wrong, sorted[i].blank),
               trailing: Text(fmt1(sorted[i].score),
@@ -980,6 +981,25 @@ void showSheetDetail(BuildContext context, Exam exam, Result r) {
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(st?.fullName ?? tr('Eşleşmeyen kâğıt'), style: Theme.of(ctx).textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
           Text('${tr('No')} ${st?.number ?? '–'} · ${tr('Puan')} ${fmt1(r.score)} · ${tr('Net')} ${fmt2(r.net)}'),
+          if (exam.bookletCount > 1)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: Row(children: [
+                BookletBadge(r.sheet.booklet),
+                const SizedBox(width: 8),
+                Expanded(child: Text(tr('{0} kitapçığının anahtarıyla puanlandı', [Exam.bookletLetter(r.sheet.booklet)]))),
+                TextButton(
+                  onPressed: () async {
+                    final b = await pickBooklet(ctx, exam, r.sheet.booklet);
+                    if (b == null || b == r.sheet.booklet || !ctx.mounted) return;
+                    StoreScope.of(ctx).setSheetBooklet(r.sheet, b);
+                    Navigator.pop(ctx);
+                    toast(context, tr('Kâğıt {0} kitapçığına göre yeniden puanlandı.', [Exam.bookletLetter(b)]));
+                  },
+                  child: Text(tr('Değiştir')),
+                ),
+              ]),
+            ),
           if (r.sheet.screen case final sc?)
             Padding(
               padding: const EdgeInsets.only(top: 6),
@@ -2022,3 +2042,43 @@ String formatNos(List<int> nos) {
   }
   return parts.join(', ');
 }
+
+/// Sonuç listesinde kâğıdın kitapçık harfi (A, B…).
+class BookletBadge extends StatelessWidget {
+  final int booklet;
+  const BookletBadge(this.booklet, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final t = Theme.of(context);
+    return Tooltip(
+      message: tr('{0} kitapçığı', [Exam.bookletLetter(booklet)]),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(6),
+          border: Border.all(color: t.colorScheme.outline),
+        ),
+        child: Text(Exam.bookletLetter(booklet), style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 12)),
+      ),
+    );
+  }
+}
+
+/// Kâğıdın kitapçık türünü seçtirir (A–H); vazgeçilirse null.
+Future<int?> pickBooklet(BuildContext context, Exam exam, int current) => showDialog<int>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(tr('Kâğıttaki kitapçık türü')),
+        content: Wrap(spacing: 8, runSpacing: 8, children: [
+          for (var b = 0; b < exam.bookletCount; b++)
+            ChoiceChip(
+              label: Text(tr('{0} kitapçığı', [Exam.bookletLetter(b)])),
+              selected: b == current,
+              showCheckmark: false,
+              onSelected: (_) => Navigator.pop(ctx, b),
+            ),
+        ]),
+        actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('Vazgeç')))],
+      ),
+    );

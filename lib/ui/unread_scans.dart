@@ -1659,7 +1659,8 @@ class ManualEntryScreen extends StatefulWidget {
 
 class _ManualEntryScreenState extends State<ManualEntryScreen> {
   String? _student;
-  int _booklet = 0;
+  /// Kitapçıklı sınavda öğretmen seçmeden boş kalır (sessizce A sayılmaz).
+  late int? _booklet = widget.exam.bookletCount > 1 ? null : 0;
   late final List<Set<int>> _marks = List.generate(widget.exam.questionCount, (_) => <int>{});
 
   @override
@@ -1675,11 +1676,16 @@ class _ManualEntryScreenState extends State<ManualEntryScreen> {
       toast(context, tr('Önce öğrenciyi seçin.'));
       return;
     }
+    final booklet = _booklet;
+    if (booklet == null) {
+      toast(context, tr('Önce kâğıtta işaretli kitapçık türünü seçin.'));
+      return;
+    }
     final answers = [
       for (final m in _marks) Answer(m.isEmpty ? MarkState.blank : (m.length > 1 ? MarkState.multiple : MarkState.filled), {...m}, confirmed: true),
     ];
     final had = store.sheetsOf(widget.exam.id).any((s) => s.studentId == id);
-    store.addManualSheet(widget.exam, id, answers, booklet: _booklet, from: widget.from);
+    store.addManualSheet(widget.exam, id, answers, booklet: booklet, from: widget.from);
     final st = store.studentById[id];
     toast(context, had ? tr('{0} için önceki kâğıdın yerine kaydedildi.', [st?.fullName]) : tr('{0} için cevaplar kaydedildi.', [st?.fullName]));
     Navigator.of(context).pop();
