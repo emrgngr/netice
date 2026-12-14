@@ -5,6 +5,7 @@ import 'package:flutter_tts/flutter_tts.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../core/vocab.dart';
+import '../core/time_alerts.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
@@ -275,7 +276,12 @@ class _SpeedGameState extends State<_SpeedGame> {
     timer = Timer.periodic(const Duration(seconds: 1), (_) {
       if (!mounted) return;
       setState(() => left--);
-      if (left <= 0) _end();
+      final pr = ProgressScope.read(context);
+      TimeAlerts.tickIf(pr, left);
+      if (left <= 0) {
+        TimeAlerts.cue(pr, 'bitti');
+        _end();
+      }
     });
   }
 

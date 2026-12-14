@@ -25,6 +25,7 @@ import 'collection_screen.dart';
 import 'community_screens.dart';
 import 'daily_pack_screen.dart';
 import 'duel_screen.dart';
+import 'live_race_screen.dart';
 import 'exam_day_screen.dart';
 import 'exam_editor.dart';
 import 'exam_picker.dart';
@@ -179,6 +180,8 @@ List<MenuGroup> appMenu(BuildContext context) {
           keywords: 'tercih kadro atama'),
     ]),
     MenuGroup(Icons.groups_rounded, tr('Yarış ve topluluk'), [
+      MenuEntry(Icons.sports_esports_rounded, tr('Canlı yarışma'), tr('Arkadaşlarınla aynı anda yarış: karekodla katıl, hız puanı, sıralama'),
+          _to(const LiveRaceSetupScreen()), keywords: 'yarışma kahoot quiz canlı oyun arkadaş sınıf wifi karekod pin'),
       MenuEntry(Icons.sports_kabaddi_outlined, tr('Düello'), tr('Arkadaşınla aynı soruları çöz'), _to(const DuelScreen()), keywords: 'kod arkadaş'),
       MenuEntry(Icons.emoji_events_outlined, tr('Haftalık lig'), tr('30 kişilik ligde yarış, üst lige çık'), _to(const LeagueScreen())),
       MenuEntry(Icons.public_rounded, tr('Türkiye geneli deneme'), tr('Herkes aynı soruları çözer, gerçek sıralama'), _to(const NationalMockScreen())),

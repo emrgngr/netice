@@ -6,6 +6,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../core/content.dart';
 import '../core/duel.dart';
+import 'live_race_screen.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
 import 'theme.dart';
@@ -128,6 +129,21 @@ class _DuelScreenState extends State<DuelScreen> {
               icon: const Icon(Icons.bolt_rounded),
               label: Text(canPlay ? tr('Yeni düello') : tr('Bu sınavın içeriği yakında')),
             ),
+          ]),
+        ),
+        const SizedBox(height: 12),
+        SCard(
+          onTap: () => LiveRaceSetupScreen.open(context),
+          child: Row(children: [
+            Icon(Icons.sports_esports_rounded, color: c.accInk, size: 30),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Aynı ortamdaysanız: Canlı yarışma'), style: TextStyle(fontWeight: FontWeight.w800, color: c.ink)),
+                Text(tr('Kalabalık grupla aynı anda yarışın; karekodu okutan katılır.'), style: TextStyle(color: c.sub, fontSize: 13)),
+              ]),
+            ),
+            Icon(Icons.chevron_right_rounded, color: c.mute),
           ]),
         ),
         SectionTitle(tr('Koda katıl')),
