@@ -56,4 +56,36 @@ void main() {
     c.dismiss();
     expect(c.changedFor(['ales']), isEmpty);
   });
+
+  test('diğer kurumlar: kurum, resmî sayfa, taslak, sürekli sınav; ÖSYM önce gelir', () {
+    final c = OfficialCalendar.instance;
+    c.debugSet({'ales': OfficialDate(name: 'ALES', date: DateTime(2027, 5, 9))}, version: 2);
+    c.dismiss();
+    c.debugApplyOther({
+      'surum': 4,
+      'degisenler': ['lgs', 'ru_ege'],
+      'sinavlar': {
+        'lgs': {'ad': '2027 LGS', 'tarih': '2027-06-13', 'kurum': 'MEB', 'url': 'https://odsgm.meb.gov.tr/', 'durum': 'kesin'},
+        'ru_ege': {'ad': 'ЕГЭ', 'tarih': '2027-06-01', 'kurum': 'Рособрнадзор', 'url': 'https://obrnadzor.gov.ru/', 'durum': 'taslak'},
+        'ales': {'ad': 'yanlış', 'tarih': '2030-01-01', 'kurum': 'X', 'url': 'https://x.org/'},
+        'kotu': {'tarih': '2027-01-01', 'kurum': 'Y', 'url': 'http://guvensiz'},
+      },
+      'surekli': {
+        'ielts_academic': {'kurum': 'IELTS', 'url': 'https://ielts.org/'},
+        'bozuk': {'kurum': 'Z', 'url': 'javascript:alert(1)'},
+      },
+    });
+    expect(c.of('lgs')!.source, 'MEB');
+    expect(c.of('lgs')!.url, 'https://odsgm.meb.gov.tr/');
+    expect(c.of('lgs')!.draft, isFalse);
+    expect(c.of('ru_ege')!.draft, isTrue);
+    expect(c.of('ales')!.source, 'ÖSYM', reason: 'ÖSYM dosyası önce gelir');
+    expect(c.of('kotu')!.url, OfficialCalendar.sourceUrl, reason: 'https olmayan adres açılmaz');
+    expect(c.continuousOf('ielts_academic')!.source, 'IELTS');
+    expect(c.continuousOf('bozuk'), isNull);
+    // ÖSYM kartı kapatılmıştı; diğer kurumların değişikliği yine kart çıkarır.
+    expect(c.changedFor(['lgs', 'ales']), ['lgs']);
+    c.dismiss();
+    expect(c.changedFor(['lgs']), isEmpty);
+  });
 }

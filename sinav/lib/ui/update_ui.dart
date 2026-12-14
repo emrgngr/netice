@@ -298,7 +298,7 @@ Future<void> showMevzuatDetail(BuildContext context, MevzuatUpdate u) => showMod
       },
     );
 
-/// ÖSYM takvimi değişince (sınav ya da başvuru tarihi) ana sayfada bilgi kartı.
+/// Resmî takvim değişince (ÖSYM, MEB, College Board...; sınav ya da başvuru tarihi) ana sayfada bilgi kartı.
 class OfficialCalendarBanner extends StatelessWidget {
   const OfficialCalendarBanner({super.key});
 
@@ -316,7 +316,7 @@ class OfficialCalendarBanner extends StatelessWidget {
             child: _InfoCard(
               colors: [c.hero1, c.hero2],
               icon: Icons.event_available_rounded,
-              title: tr('ÖSYM sınav takvimi güncellendi'),
+              title: tr('Sınav takvimi güncellendi'),
               text: tr('Geri sayım ve başvuru hatırlatıcısı resmî tarihlere göre güncellendi.'),
               extra: [
                 const SizedBox(height: 8),
@@ -330,7 +330,7 @@ class OfficialCalendarBanner extends StatelessWidget {
                     ),
                   ),
                 const SizedBox(height: 6),
-                Text(tr('Kaynak: {0}', [OfficialCalendar.sourceName]),
+                Text(tr('Kaynak: {0}', [{for (final id in list) cal.of(id)!.source}.join(', ')]),
                     style: TextStyle(color: Colors.white.withValues(alpha: .85), fontSize: 12)),
               ],
               actions: [

@@ -5,6 +5,7 @@ import '../ads/ads.dart';
 import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
+import '../core/official_calendar.dart';
 import '../core/progress.dart';
 import 'daily_pack_screen.dart';
 import 'duel_screen.dart';
@@ -243,7 +244,12 @@ class _Hero extends StatelessWidget {
                 onTap: () => ExamPicker.pickDate(context, exam.id),
                 child: Row(mainAxisSize: MainAxisSize.min, children: [
                   Flexible(
-                    child: Text(est ? tr('Tahmini tarih: {0}', [fmtDate(date)]) : tr('Sınav günü: {0}', [fmtDate(date)]),
+                    child: Text(
+                        est
+                            ? (OfficialCalendar.instance.continuousOf(exam.id) != null
+                                ? tr('Sınav tarihini gir (randevuna göre)')
+                                : tr('Tahmini tarih: {0}', [fmtDate(date)]))
+                            : tr('Sınav günü: {0}', [fmtDate(date)]),
                         style: TextStyle(color: Colors.white.withValues(alpha: .85), fontSize: 13.5)),
                   ),
                   const SizedBox(width: 4),
