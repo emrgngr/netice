@@ -1,3 +1,4 @@
+// ignore_for_file: invalid_use_of_visible_for_testing_member
 // Netice Sınav Pro değer ekranları önizlemesi: Pro ekranı (satış açık, Pro
 // değil / Pro açık + kazandıkların), hoş geldin ekranı, Netice Kolluk Akademi.
 // flutter test tool/pro_deger_onizleme_test.dart → build/pro_deger/*.png
