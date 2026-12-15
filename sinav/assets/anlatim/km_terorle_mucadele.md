@@ -71,7 +71,7 @@ Aşağıdaki TCK suçları **her durumda** terör suçudur:
 ### Terör amacıyla işlenen suçlar (m. 4)
 
 Aşağıdaki suçlar ancak **terör örgütünün faaliyeti çerçevesinde** işlenirse terör suçu sayılır:
-- **TCK'daki** kasten öldürme (81–82), yaralama (86–87), tehdit (106), şantaj (107), kişiyi hürriyetinden yoksun kılma (109), yağma (148–149), mala zarar verme (151–152), genel güvenliğin kasten tehlikeye sokulması (170), uyuşturucu ticareti (188), mühür ve resmî belgede sahtecilik (199, 200, 202, 204), halk arasında korku yaratacak tehdit (213), suç işlemeye tahrik (214), suçu ve suçluyu övme (215), ulaşım araçlarının kaçırılması (223), görevi yaptırmamak için direnme (265) gibi suçlar,
+- **TCK'daki** kasten öldürme (81–82), yaralama (86–87), tehdit (106), şantaj (107), kişiyi hürriyetinden yoksun kılma (109), yağma (148–149), mala zarar verme (151–152), genel güvenliğin kasten tehlikeye sokulması (170), uyuşturucu ticareti (188), parada sahtecilik ve sahtecilikte kullanılan araçları üretme (199, 200), mühürde sahtecilik (202), resmî belgede sahtecilik (204), halk arasında korku yaratacak tehdit (213), suç işlemeye tahrik (214), suçu ve suçluyu övme (215), ulaşım araçlarının kaçırılması (223), görevi yaptırmamak için direnme (265) gibi suçlar,
 - **6136 sayılı** Ateşli Silahlar ve Bıçaklar Kanunu'ndaki suçlar,
 - **6831 sayılı** Orman Kanunu'ndaki **kasten orman yakma** suçları,
 - **4926 sayılı** Kaçakçılıkla Mücadele Kanunu'nda (bugün yerini 5607 sayılı Kanun almıştır) tanımlanan **hapis gerektiren** suçlar,
@@ -164,7 +164,7 @@ Terörle mücadelede görev alan **TSK personeli, mülki idare amirleri, istihba
 | Durum | Kural |
 |---|---|
 | **Süreli hapis** | Koşullu salıverilme oranı **dörtte üç (3/4)** |
-| **Firar, ayaklanma** veya **üç kez hücre hapsi** almış olmak | Şartla salıverilmeden yararlanamaz |
+| Tutuklu veya hükümlü iken **firar** ya da **ayaklanma** suçundan mahkûm edilmiş veya disiplin cezası olarak **üç kez hücre hapsi** almış olmak (cezalar kaldırılmış olsa bile) | Şartla salıverilmeden yararlanamaz |
 | Hükmün kesinleşmesinden sonra **yeniden** terör suçu işlemek | Şartla salıverilmeden yararlanamaz |
 | **Ağırlaştırılmış müebbet** | Koşullu salıverilmez; ceza **ölünceye kadar** devam eder |
 

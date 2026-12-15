@@ -3632,7 +3632,7 @@
     },
     {
      "f": "Mazeret izinleri",
-     "b": "Doğum 8+8 hafta (çoğulda doğum öncesine +2); babalık 10 gün; evlenme/ölüm 7 gün; amirin takdiriyle yılda 10 gün; süt izni 3 saat/1,5 saat"
+     "b": "Doğum öncesi 8 + doğum sonrası 16 hafta = 24 hafta (2026, 7578; çoğulda doğum öncesine +2); babalık 10 gün; evlenme/ölüm 7 gün; amirin takdiriyle yılda 10 gün; süt izni 3 saat/1,5 saat"
     },
     {
      "f": "Yıllık izin",
@@ -3935,9 +3935,10 @@
       "18 hafta",
       "24 hafta"
      ],
-     "a": 2,
-     "e": "Analık izni doğumdan önce 8, doğumdan sonra 8 hafta olmak üzere toplam 16 haftadır. Çoğul gebelikte doğum öncesi süreye 2 hafta eklenir (18 hafta çeldiricisi buradan gelir). Doğum öncesinde çalışmaya devam edilen süreler, mevzuattaki koşullarla doğum sonrasına eklenebilir.",
-     "l": 2
+     "a": 4,
+     "e": "657 sayılı Kanun m. 104'e göre analık izni doğumdan önce 8, doğumdan sonra 16 hafta olmak üzere toplam 24 haftadır (7578 sayılı Kanunla 2026'da doğum sonrası süre 8 haftadan 16 haftaya çıkarılmıştır; 16 hafta eski toplamdır). Çoğul gebelikte doğum öncesi süreye 2 hafta eklenir. Tabip raporuyla doğumdan önceki iki haftaya kadar çalışılan süreler doğum sonrasına eklenir. Dayanak: 657 sayılı DMK m. 104.",
+     "l": 2,
+     "k": "657 sayılı DMK m. 104"
     },
     {
      "q": "Analık izni bittikten sonra göreve dönen bir öğretmene 657 sayılı Kanun'a göre ilk altı ayda günde 3 saat süt izni verilir. Haftada 5 gün çalıştığı varsayılırsa bu öğretmen ilk altı ay içindeki bir haftada toplam kaç saat süt izni kullanabilir?",
