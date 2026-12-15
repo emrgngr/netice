@@ -344,7 +344,115 @@ E) Sınır yoktur
 **Çözüm:** Bir ay içinde ödenmeyen cezaya her ay %5 faiz uygulanır; ancak m. 115'e göre bu suretle bulunacak **tutar cezanın iki katını geçemez**. 10.000 TL'nin iki katı **20.000** TL'dir. **Doğru cevap: C.**
 :::
 
-## 8. Kolluk Uygulamasında 2918 Sayılı Kanun
+## 8. Güncel Trafik Cezaları Tablosu ve Trafik İşlemleri (2026)
+
+Bu bölüm, sahada ve sınavda en çok sorulan trafik idari para cezalarını **tek tabloda** toplar. Tutarlar, **12 Şubat 2026 tarihli ve 7574 sayılı Kanun**la (Resmî Gazete 27.02.2026) değiştirilmiş güncel 2918 sayılı Kanun metninden alınmıştır. 7574 sayılı Kanun, cezaların büyük bölümünü yeniden belirlemiş; birçok ihlale **sürücü belgesi geri alma**, **araç trafikten men** ve **tekrar hâlinde artan ceza** getirmiştir.
+
+### Tutarlar nasıl güncellenir?
+
+Kanunda yazılı maktu idari para cezaları **her takvim yılı başında**, Vergi Usul Kanunu'na göre ilan edilen **yeniden değerleme oranında** artırılır (2918 s. K. ek m. 3; Kabahatler Kanunu m. 17/7). Bu nedenle:
+
+- **7574 sayılı Kanun'la 2026'da belirlenen** tutarlar 2026 yılı boyunca **aynen** uygulanır; **1 Ocak 2027'den** itibaren yeniden değerleme oranında artırılır.
+- Kanun metninde hâlâ **eski küçük rakamlarla** duran tutarlar (ör. m. 34'teki muayenesiz araç **235 TL**, m. 39'daki belge sınıfına aykırılık **700 TL**, m. 67'deki manevra kuralları **235 TL**) **taban tutardır**; uygulanan miktar, bu tutarların yıllar içinde yeniden değerleme oranlarıyla artırılmış hâlidir. Sahada güncel tutar, Emniyet Genel Müdürlüğünün o yıl için yayımladığı ceza tablosundan ve tutanak sisteminden alınır.
+
+:::dikkat
+**Kanunda yazan rakam her zaman "bugünkü ceza" değildir.** Sınavda "Kanun'a göre ... kaç TL idari para cezası verilir?" sorusu kanun metnindeki tutarı ister. Sahada ise tutanak sistemi, yıllık yeniden değerlemeyle güncellenmiş tutarı hesaplar. 7574 sayılı Kanun'la 2026'da belirlenen tutarlarda bu fark 2026 yılı içinde yoktur.
+:::
+
+### Güncel ceza tablosu (7574 s. K. ile, 2026)
+
+| İhlal | İdari para cezası | Ek yaptırım | Dayanak |
+|---|---|---|---|
+| Sürücü belgesiz araç kullanma | **40.000 TL**; izin veren işletene de 40.000 TL | | m. 36 |
+| Belgesi geri alınmış veya iptal edilmişken araç kullanma | **200.000 TL** | | m. 36 |
+| Alkollü araç kullanma (hususi otomobilde 0,50; diğer araçlarda 0,20 promilin üzeri) | **25.000 TL** | Belge **6 ay** geri alınır | m. 48 |
+| Beş yıl içinde 2. kez alkol | **50.000 TL** | Belge **2 yıl**; sürücü davranışlarını geliştirme eğitimi | m. 48 |
+| Beş yıl içinde 3. ve sonraki alkol | **150.000 TL** | Belge her seferinde **5 yıl**; psiko-teknik ve psikiyatri muayenesi | m. 48 |
+| Uyuşturucu veya uyarıcı madde almış olarak araç kullanma | **150.000 TL** | Belge **iptal**; ayrıca TCK | m. 48 |
+| Alkol veya uyuşturucu ölçümü yaptırmama | **150.000 TL** | Belge **5 yıl** geri alınır | m. 48 |
+| Hız: yerleşim yeri içinde 6–10 / 11–15 / 16–20 / 21–25 km/s aşma | **2.000 / 4.000 / 6.000 / 8.000 TL** | | m. 51 |
+| Hız: yerleşim yeri içinde 26–35 / 36–45 km/s aşma | **12.000 / 15.000 TL** | | m. 51 |
+| Hız: yerleşim yeri içinde 46–55 / 56–65 / 66+ km/s aşma | **20.000 / 25.000 / 30.000 TL** | Belge **30 / 60 / 90 gün** | m. 51 |
+| Hız: yerleşim yeri dışında 11–15 … 71+ km/s aşma | **2.000 … 30.000 TL** (aynı dokuz basamak) | 51–60: **30 gün**, 61–70: **60 gün**, 71+: **90 gün** | m. 51 |
+| Kırmızı ışık ihlali | **5.000 TL** | | m. 47 |
+| Bir yıl içinde 2. / 3. / 4. / 5. kez kırmızı ışık | **10.000 / 15.000 / 20.000 / 30.000 TL** | 3.: **30 gün**, 4.: **60 gün**, 5.: **90 gün** belge | m. 47 |
+| Bir yıl içinde 6. kez kırmızı ışık | **80.000 TL** | Belge **iptal** | m. 47 |
+| Kırmızı ışık ihlaliyle kazaya sebep olma | | Belge **60 gün** | m. 47 |
+| Trafik görevlisinin uyarı ve işaretlerine uymama | **3.000 TL** | | m. 47 |
+| Trafik işaret levhalarına uymama | **1.000 TL** | | m. 47 |
+| **Dur ihtarına uymayıp kaçma** | **200.000 TL** | Belge **60 gün**, araç **60 gün** men | m. 47 |
+| Seyir hâlinde cep telefonu kullanma | **5.000 TL**; bir yılda 2. kez **10.000 TL** | 3. ve sonraki: **20.000 TL** ve her seferinde belge **30 gün** | m. 73 |
+| Emniyet kemeri takmama (sürücü/yolcu) | **2.500 TL** | Sürücü bir yılda 4. kez ihlalde belge **30 gün** | m. 78 |
+| Kask ve gözlük kullanmama | **2.500 / 5.000 / 10.000 TL** (1. / 2. / 3.+) | | m. 78 |
+| 15 yaşından küçük çocuğa koruyucu sistem kullandırmama | **5.000 TL** (sürücüye) | | m. 78 |
+| Ardı ardına tehlikeli şerit değiştirme (makas), otoyolda ters yön, konvoyla yolu kapatma | **90.000 TL** | Belge **60 gün**, araç **60 gün** men; otoyol, köprü, viyadük ve tünelde konvoyla kapatmada **iki kat** | m. 46 |
+| **Trafikte saldırı amacıyla ısrarlı takip veya araçtan inme** | **180.000 TL** | Belge **60 gün**, araç **60 gün** men | m. 46 |
+| Emniyet şeridi ihlali; yerleşim yerinde bölünmüş yolda ters yön | **20.000 TL** | | m. 46 |
+| El freniyle veya başka yöntemle aracı kendi etrafında döndürme (drift) | **140.000 TL** | Belge **60 gün**, araç **60 gün** men | m. 67 |
+| Motosiklette akrobatik hareket (tek teker vb.) | **46.000 TL** | Belge **60 gün**, araç **60 gün** men | m. 66 |
+| Tescilli aracı plakasız kullanma | **46.000 TL**; bir yılda 2.+ **140.000 TL** | Belge ve araç **30 gün** (tekrarda **60 gün**) | m. 23 |
+| Sahte veya başka araca ait plaka kullanma | **140.000 TL**; bir yılda 2.+ **280.000 TL** | Belge ve araç **30 gün** (tekrarda **60 gün**); ayrıca **TCK m. 204** | m. 23 |
+| Plakayı okunamaz hâle getirme | **140.000 TL**; tekrarda **280.000 TL** | Araç **30 gün** (tekrarda **60 gün**) men | m. 23 |
+| Cankurtaran ve itfaiyeye yol vermeme | **46.000 TL** | Belge **30 gün**, araç **30 gün** men | m. 55 |
+| Polis ve diğer geçiş üstünlüklü araçlara yol vermeme | **15.000 TL** | | m. 55 |
+| Gürültü yapan mevzuata aykırı değişiklik (egzoz vb.) | İşletene **5.000 TL**, sürücüye ayrıca **16.000 TL** | Araç **30 gün** men | m. 32 |
+| Radar tespit cihazı bulundurma | İşletene **185.000 TL** (imal veya ithal edene **370.000 TL**) | Cihaza el konulur | m. 51 |
+| Takografa müdahale etme | **185.000 TL**; tekrarda **370.000 TL** | | m. 31 |
+
+### Belgenin iadesi ve iptal
+
+7574 sayılı Kanun'la hemen her geri alma hükmüne, belgenin **iadesi için bu Kanun kapsamındaki idari para cezalarının tamamının tahsil edilmiş olması** şartı eklenmiştir (ör. m. 46, 47, 48, 51, 73, 78). Belge geri alma ve iptal işlemlerini **m. 6'da sayılan görevliler**, yani trafik zabıtası ve genel zabıta yapar. Makas, otoyolda ters yön, drift ve trafikte saldırı gibi ağır ihlallerde belge, süre sonunda **psiko-teknik değerlendirme** yapılmadan iade edilmez. Beş yıl içinde aynı madde kapsamında **ikinci geri alma** belgenin **iptali** sonucunu doğurur (m. 46, 66, 67). İptal edilen kişi yeniden **sürücü kursu ve sınavlarından** geçmek zorundadır.
+
+### Ödeme, indirim ve itiraz
+
+- **Ödeme süresi:** Tebliğden itibaren **bir ay**; geciken her ay için **%5** faiz uygulanır, toplam tutar cezanın **iki katını** geçemez (m. 115).
+- **İndirim:** Kabahatler Kanunu m. 17/6'ya göre idari para cezası **ödeme süresi içinde** ödenirse **%25 indirim** yapılır; ödeme yapılması itiraz hakkını ortadan kaldırmaz. Trafik Yönetmeliği m. 165'teki "15 gün içinde ödenirse dörtte bir indirim" ifadesi bu kanun değişikliğinden (7417 s. K., 2022) önceki düzenlemedir; çatışma hâlinde **kanun hükmü** uygulanır.
+- **Taksit:** Ekonomik durumu müsait olmayan kişi bir ay içinde vergi dairesine başvurursa, ilk taksiti peşin olmak üzere **dört eşit taksitte** ve **bir yıl içinde** ödeyebilir (Yönetmelik m. 165).
+- **İtiraz:** Tebliğ veya tefhimden itibaren **15 gün** içinde **sulh ceza hâkimliğine** başvurulur; süresinde başvurulmazsa karar kesinleşir (Kabahatler Kanunu m. 27).
+- **Kiralık araç:** İhlal yapılan aracın kiralık olduğu, Kimlik Bildirme Kanunu ek m. 3 kapsamındaki veriden tespit edilir ve kiracının tebligata uygun adresi varsa tutanak **kiracı adına** düzenlenir (m. 116; 7574 s. K.).
+- **Yabancılar:** Ülkeden çıkışına kadar tahsil edilemeyen ceza, yeniden girişte tahsil edilir; ödenmezse **girişe izin verilmez** (m. 115).
+
+:::dikkat
+**Ceza tutanağını düzenleyen görevli parayı tahsil edemez.** Sürücü "cezayı şimdi elden ödeyeyim" dese bile trafik idari para cezası tahsilatı yalnızca muhasebe birimleri, vergi daireleri, yetkili bankalar, PTT ve kredi kartı yoluyla yapılır (m. 115). Sahada para alınması hem disiplin hem ceza soruşturması konusudur.
+:::
+
+:::ornek Örnek 7 — Kırmızı ışıkta tekrar
+Bir sürücü son bir yıl içinde dördüncü kez kırmızı ışık ihlali yaparken tespit edilmiştir. 2918 sayılı Kanun m. 47'ye göre uygulanacak yaptırım hangisidir?
+
+A) 5.000 TL idari para cezası
+B) 15.000 TL idari para cezası ve 30 gün belge geri alma
+C) 20.000 TL idari para cezası ve 60 gün belge geri alma
+D) 30.000 TL idari para cezası ve 90 gün belge geri alma
+E) 80.000 TL idari para cezası ve belge iptali
+---
+**Çözüm:** m. 47'ye göre son bir yıl içinde **dördüncü** ihlalde **20.000 TL** idari para cezası verilir ve belge **60 gün** geri alınır. Üçüncü ihlalde 15.000 TL ve 30 gün, beşincide 30.000 TL ve 90 gün, altıncıda 80.000 TL ve **iptal** söz konusudur. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 8 — Hız ihlali ve belge
+Yerleşim yeri dışındaki bir yolda azami hız sınırını 64 km/s aşan bir sürücü radarla tespit edilmiştir. 2918 sayılı Kanun m. 51'e göre uygulanacak yaptırım hangisidir?
+
+A) 20.000 TL ve 30 gün belge geri alma
+B) 25.000 TL ve 60 gün belge geri alma
+C) 25.000 TL, belge geri alınmaz
+D) 30.000 TL ve 90 gün belge geri alma
+E) 15.000 TL
+---
+**Çözüm:** Yerleşim yeri dışında **61–70 km/s** aşım m. 51/2-b-(8)'e girer: **25.000 TL** idari para cezası ve belge **60 gün** geri alma. Yerleşim yeri içinde aynı ceza basamağı 56–65 km/s aralığıdır. Geri alınan belgenin iadesi için idari para cezalarının tamamının tahsil edilmesi gerekir. **Doğru cevap: B.**
+:::
+
+:::ornek Örnek 9 — Dur ihtarı
+Yol kontrol noktasında polisin dur ihtarına uymayarak kaçan ve kısa süre sonra yakalanan bir sürücü hakkında 2918 sayılı Kanun m. 47'ye göre hangi idari yaptırım uygulanır?
+
+A) 3.000 TL idari para cezası
+B) 46.000 TL ve 30 gün belge geri alma
+C) 200.000 TL, belge 60 gün geri alınır ve araç 60 gün trafikten men edilir
+D) 200.000 TL ve belge iptali
+E) Yalnızca adli işlem yapılır
+---
+**Çözüm:** 7574 sayılı Kanun'la eklenen m. 47 fıkrasına göre sabit veya seyir hâlindeki denetimlerde zabıtanın dur ikazına uymayarak kaçanlara **200.000 TL** idari para cezası uygulanır, belgeleri **60 gün** geri alınır ve araç **60 gün** trafikten men edilir. Kaçış sırasında başka suç (ör. TCK m. 179 trafik güvenliğini tehlikeye sokma, görevi yaptırmamak için direnme) oluşmuşsa ayrıca adli işlem yapılır. **Doğru cevap: C.**
+:::
+
+## 9. Kolluk Uygulamasında 2918 Sayılı Kanun
 
 Polis ve jandarma personeli için Kanun'un pratik önemi şu noktalarda toplanır:
 
