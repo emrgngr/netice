@@ -448,20 +448,18 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
             m = re.search(r'(img/raporlar|img/ekranlar|belgeler)/([\w-]+\.\w+)$', v)
             if m and os.path.exists(os.path.join(cikti, m.group(1), dil, m.group(2))):
                 el[a] = f'{kok}{m.group(1)}/{dil}/{m.group(2)}'
-            # Kullanım kılavuzu: kilavuz-pdf sürümünden indirilen o dilin PDF'i ve kapağı;
-            # sitede yoksa doğrudan GitHub sürümünden.
-            m = re.search(r'kilavuz/Netice_Kullanim_Kilavuzu_tr\.pdf$', v)
+            # Kılavuz PDF'leri (Netice: kilavuz-pdf sürümü; Netice Sınav, Netice Kolluk bölümü dahil:
+            # sinav-rehber sürümü). _tr bağlantısı sayfanın diline çevrilir; başka dile açıkça verilen
+            # bağlantı o dilde kalır. Sitede yoksa doğrudan GitHub sürümünden iner.
+            m = re.search(r'kilavuz/(Netice_Kullanim_Kilavuzu|Netice_Sinav_Kilavuzu)_([a-z]{2})\.pdf$', v)
             if m:
-                ad = f'Netice_Kullanim_Kilavuzu_{dil}.pdf'
+                k = dil if m.group(2) == 'tr' else m.group(2)
+                ad = f'{m.group(1)}_{k}.pdf'
+                surum = KILAVUZ_SURUM if m.group(1) == 'Netice_Kullanim_Kilavuzu' else SINAV_KILAVUZ_SURUM
                 el[a] = (f'{kok}kilavuz/{ad}' if os.path.exists(os.path.join(cikti, 'kilavuz', ad))
-                         else f'{KILAVUZ_SURUM}/{ad}')
+                         else f'{surum}/{ad}')
             if re.search(r'img/kilavuz_kapak\.jpg$', v) and os.path.exists(os.path.join(cikti, 'kilavuz', f'kapak_{dil}.jpg')):
                 el[a] = f'{kok}kilavuz/kapak_{dil}.jpg'
-            # Netice Sınav kılavuzu (sinav-rehber sürümünden; Netice Kolluk bölümü dahil) ve kapağı.
-            if re.search(r'kilavuz/Netice_Sinav_Kilavuzu_tr\.pdf$', v):
-                ad = f'Netice_Sinav_Kilavuzu_{dil}.pdf'
-                el[a] = (f'{kok}kilavuz/{ad}' if os.path.exists(os.path.join(cikti, 'kilavuz', ad))
-                         else f'{SINAV_KILAVUZ_SURUM}/{ad}')
             if re.search(r'img/sinav/kilavuz_kapak\.jpg$', v) and os.path.exists(os.path.join(cikti, 'kilavuz', f'sinav_kapak_{dil}.jpg')):
                 el[a] = f'{kok}kilavuz/sinav_kapak_{dil}.jpg'
     # Mağaza rozetleri (Google Play, App Store, Mac App Store, Microsoft Store): o dilin
