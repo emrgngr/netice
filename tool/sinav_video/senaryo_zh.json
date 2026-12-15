@@ -2,26 +2,26 @@
  "_not": "OTOMATİK ÇEVİRİ (Simplified Chinese): python3 tool/sinav_video/senaryo_cevir.py zh. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
   "bolum": "第{0}章",
-  "kapak_alt": "介绍与使用指南",
+  "kapak_alt": "产品介绍与使用指南",
   "kapak_rozet": "20万+题目",
-  "slogan": "读一读,做一做,看结果。",
+  "slogan": "读一读,做一做,看见成绩。",
   "maddeler": [
    "免费下载",
    "无需账号",
-   "数据保存在你的设备上"
+   "数据留在你的设备上"
   ],
   "kars_sutunlar": [
    "Netice Sınav",
    "大型平台",
    "小型应用",
-   "外国应用"
+   "国外应用"
   ],
   "kars_not": [
    "有",
-   "部分",
+   "部分有",
    "没有"
   ],
-  "_kaynak": "e12c183a57"
+  "_kaynak": "91694b0a99"
  },
  "kisa": [
   {
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "39819880c2"
+   "_kaynak": "9066f54bb7"
   },
   {
    "id": "k_ozet",
@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "490多个知识点,超过20万道题",
+     "baslik": "490+个知识点,20万多道题",
      "maddeler": [
-      "9.38万+原创题和10.83万+开源题",
-      "教师考试:学院入学考试和25个专业科目",
+      "9.38万+原创题,10.83万+开源题",
+      "教师考试:学院入学考试+25个专业科目",
       "LGS:自然科学、革命史、宗教文化",
       "外语考试涵盖23种语言"
      ],
-     "metin": "题库已经突破三万七千道:除了一万七千多道原创题,还有两万多道来自开放授权资源的题目。针对LGS(高中升学考试),新增了自然科学、革命史和宗教文化;针对准教师,新增了MEB的教师学院入学考试,以及二十五个教师专业知识测试科目,全部上线。外语语法水平测试YDS则涵盖二十三种语言。",
+     "metin": "题库已经突破三万七千道:除了一万七千多道原创题,还有两万多道来自开放授权资源的题目。针对高中升学考试LGS,新增了自然科学、革命史和宗教文化;针对准教师,新增了教育部学院入学考试,以及全部二十五个教师专业知识测试科目。外语水平测试里,还有二十三种语言。",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "2988c6c40d"
+     "_kaynak": "0ca6980fbc"
     },
     {
      "id": "d_ozet",

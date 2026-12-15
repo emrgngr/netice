@@ -173,7 +173,7 @@ class _ProScreenState extends State<ProScreen> {
     final store = StoreScope.of(context);
     final f = widget.feature;
     return Scaffold(
-      backgroundColor: const Color(0xFF070D22),
+      backgroundColor: const Color(0xFF04110D),
       body: Stack(children: [
         const Positioned.fill(child: _ProBackdrop()),
         SafeArea(
@@ -983,7 +983,7 @@ class _ProBackdrop extends StatelessWidget {
           gradient: RadialGradient(
             center: Alignment(0, -0.9),
             radius: 1.2,
-            colors: [Color(0xFF1B2D63), Color(0xFF070D22)],
+            colors: [Color(0xFF0E4A3A), Color(0xFF04110D)],
           ),
         ),
       );
