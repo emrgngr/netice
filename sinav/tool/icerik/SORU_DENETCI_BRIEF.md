@@ -43,3 +43,4 @@ Bu görevde yeni parti değil, uygulamada yayında olan eski sorular denetlenir.
 - Konunun anlatımında (`assets/anlatim/<konu_id>.md`) hata görürsen düzeltme, raporla.
 - Bitince: `python3 tool/icerik/denetim.py denetle` hatasız geçmeli. `denetim.py geri` ÇALIŞTIRMA.
 - Rapor: her konu için incelenen, düzeltilen (n: eski → yeni, kısaca), silinen (n: neden), anlatımda görülen hatalar.
+- Doğrulama için güncel kanun metnini www.mevzuat.gov.tr'den (izinli) okuyabilirsin; emin olamadığın sayı ve madde numaralarında önce oraya bak.

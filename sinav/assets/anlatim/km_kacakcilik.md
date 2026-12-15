@@ -20,7 +20,7 @@ Kanun'un amacı; **kaçakçılık fiilleri ve yaptırımları** ile kaçakçıl�
 | **Gümrüklenmiş değer** | İthal eşyasında **CIF kıymeti + gümrük vergileri**; ihraç eşyasında **FOB kıymeti + gümrük vergileri** |
 | **Akaryakıt** | Benzin, gaz yağı, jet yakıtı, motorin, fuel-oil, **LPG**, **doğal gaz** ile akaryakıt yerine kullanılan petrol türevleri ve diğer ürünler |
 
-**CIF** (maliyet, sigorta, navlun) eşyanın varış limanına kadar taşıma ve sigorta dahil değerini; **FOB** (gemide teslim) ise yükleme limanında gemiye teslim değerini ifade eder. Gümrüklenmiş değer; etkin pişmanlıkta ödenecek tutarın, kaim değerin ve muhbir ikramiyesinin hesaplanmasında esas alınır (m. 5, 15, 23).
+**CIF** (maliyet, sigorta, navlun) eşyanın varış limanına kadar taşıma ve sigorta dahil değerini; **FOB** (gemide teslim) ise yükleme limanında gemiye teslim değerini ifade eder. Gümrüklenmiş değer; etkin pişmanlıkta ödenecek tutarın ve kaim değerin hesaplanmasında esas alınır (m. 5, 15). Muhbir ve el koyma ikramiyesinde ise giriş kaçağında CIF, çıkış kaçağında FOB kıymeti esas alınır (m. 23/1-c).
 
 ## 2. Kaçakçılık Suçları (m. 3)
 
@@ -166,7 +166,7 @@ Kaçakçılık davaları **Adalet Bakanlığının teklifi üzerine HSK'nın bel
 
 **Silah kullanma** (m. 22): Belirlenmiş kapı ve yollar dışından gümrük bölgesine girmek, çıkmak veya geçmek isteyen kişiye **"dur" uyarısı** yapılır; uyulmazsa **havaya ateş edilerek** uyarı yinelenir. Silahla karşılık verilmesi veya **meşru savunma** durumunda yetkili memurlar saldırıyı **etkisiz kılacak oranda doğrudan hedefe** ateş edebilir. Silah kullanma nedeniyle soruşturma açılan memura kurumunca **avukat** sağlanır. Görevlilerin yanaşmasına izin vermeyip kaçan deniz araçlarına uluslararası deniz hukuku kurallarına göre işlem yapılır.
 
-**İkramiye** (m. 23): Kaçak zannıyla eşya yakalanması hâlinde **muhbir ve el koyma ikramiyesi** ödenir; silah ve mermi için MSB'nin belirlediği değer, diğer eşya için gümrüklenmiş değer esas alınır.
+**İkramiye** (m. 23): Kaçak zannıyla eşya yakalanması hâlinde **muhbir ve el koyma ikramiyesi** ödenir; silah ve mermi için Millî Savunma Bakanlığının belirlediği değer, uyuşturucu ile bandrolsüz tütün ve alkolde Cumhurbaşkanınca belirlenen tutar, diğer eşyada giriş kaçağında CIF, çıkış kaçağında FOB kıymeti esas alınır; akaryakıt ayrıca düzenlenmiştir (m. 23/6).
 
 :::ornek Örnek 5 — Mülki amire bilgi
 Bir ilçe emniyet müdürlüğü, kaçak akaryakıt deposuna ilişkin istihbarat üzerine operasyon düzenlemeye karar vermiştir. 5607 sayılı Kanun'a göre hangisi doğrudur?

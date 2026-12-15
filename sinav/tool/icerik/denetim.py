@@ -30,6 +30,9 @@ def cikar(tids):
     os.makedirs(OUT, exist_ok=True)
     idx = index()
     for tid in tids:
+        if os.path.exists(os.path.join(OUT, tid + '.json')):
+            print(tid, 'zaten çıkarılmış, atlandı (önce geri yazın)')
+            continue
         ders = idx[tid]
         d = json.load(open(os.path.join(SRC, ders + '.json'), encoding='utf-8'))
         t = next(t for t in d['topics'] if t['id'] == tid)
