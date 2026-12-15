@@ -342,7 +342,7 @@ Kırık şüphesi olan uzuv hareket ettirilmez; **tespit**, kırığın **bir ü
 
 ### Yanık ve göze kimyasal kaçması
 
-- Isı yanıklarında yanık bölge en az **10–20 dakika** temiz, oda sıcaklığındaki suyla soğutulur; **buz uygulanmaz**, kabarcıklar patlatılmaz, yapışan giysiler zorla çıkarılmaz, yanık üzerine diş macunu, yoğurt gibi maddeler sürülmez.
+- Isı yanıklarında yanık bölge **en az 20 dakika** temiz, serin (buz gibi soğuk olmayan) akan suyla soğutulur; **buz uygulanmaz**, kabarcıklar patlatılmaz, yapışan giysiler zorla çıkarılmaz, yanık üzerine diş macunu, yoğurt gibi maddeler sürülmez.
 - **Göze kimyasal madde kaçtığında** göz, madde uzaklaşana kadar **uzun süre bol akan temiz suyla** yıkanır.
 
 :::ornek Örnek 9 — İlk yardım sırası

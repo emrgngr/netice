@@ -27,7 +27,7 @@ Askerî hiyerarşide büyükten küçüğe genel sıralama şöyledir:
 
 **Subay → Astsubay → Erbaş → Er**
 
-Bu sıralama her personel sınıfının en küçük rütbesi için de geçerlidir: En küçük rütbeli subay (asteğmen), en kıdemli astsubaydan (astsubay kıdemli başçavuş) **rütbece büyüktür.** Aynı şekilde en küçük rütbeli astsubay (astsubay çavuş), erbaş ve erlerden büyüktür.
+Bu sıralama her personel sınıfının en küçük rütbesi için de geçerlidir: En küçük rütbeli subay (asteğmen), en kıdemli astsubaydan (astsubay kıdemli başçavuş) **rütbece büyüktür.** Aynı şekilde en küçük astsubay rütbesi (yedek astsubaylara verilen astsubay astçavuş) bile erbaş ve erlerden büyüktür.
 
 | Sınıf | Kaynak ve özellik |
 |---|---|
@@ -58,7 +58,7 @@ C) I ve II
 D) I ve III
 E) II ve III
 ---
-I doğrudur: Genel sıralama subay → astsubay → erbaş → er olduğundan en küçük subay rütbesi (asteğmen) bile en kıdemli astsubaydan büyüktür. II yanlıştır: muvazzaf/sözleşmeli/yedek ayrımı **statüyü**, subay/astsubay/erbaş ayrımı ise **hiyerarşideki yeri** gösterir; yedek subay hiyerarşide subaydır. III de yanlıştır: astsubay çavuş, astsubaylığın ilk rütbesidir ve uzman çavuştan büyüktür. **Doğru cevap: A.**
+I doğrudur: Genel sıralama subay → astsubay → erbaş → er olduğundan en küçük subay rütbesi (asteğmen) bile en kıdemli astsubaydan büyüktür. II yanlıştır: muvazzaf/sözleşmeli/yedek ayrımı **statüyü**, subay/astsubay/erbaş ayrımı ise **hiyerarşideki yeri** gösterir; yedek subay hiyerarşide subaydır. III de yanlıştır: astsubay çavuş, astsubay meslek yüksekokulu mezunlarının göreve başladığı astsubay rütbesidir ve uzman çavuştan büyüktür. **Doğru cevap: A.**
 :::
 
 **Sınav ipucu:** Statü (muvazzaf, sözleşmeli, yedek, yükümlü) ile hiyerarşik sınıf (subay, astsubay, erbaş, er) iki ayrı eksendir; seçenekler bu iki ekseni karıştırarak çeldirici üretir.
@@ -80,7 +80,7 @@ Yükümlü erbaşlar, temel eğitim sonrasında liderlik ve sorumluluk gerektire
 "Çavuş" kelimesi üç farklı rütbe adında geçer ve bunlar birbirinden çok farklı kademelerdir:
 - **Çavuş:** Yükümlü erbaş rütbesi (onbaşının bir üstü).
 - **Uzman çavuş:** Sözleşmeli uzman erbaş rütbesi.
-- **Astsubay çavuş:** Astsubaylığın ilk rütbesi; hem çavuştan hem uzman çavuştan büyüktür.
+- **Astsubay çavuş:** Astsubay meslek yüksekokulu mezunlarının başladığı astsubay rütbesi; hem çavuştan hem uzman çavuştan büyüktür.
 Soru kökünde "astsubay" kelimesi var mı, yok mu, mutlaka kontrol edin.
 :::
 
@@ -88,29 +88,31 @@ Soru kökünde "astsubay" kelimesi var mı, yok mu, mutlaka kontrol edin.
 
 ## 4. Astsubay Rütbeleri
 
-Astsubaylar, subay ile erbaş arasındaki köprüdür. Birliklerde teknik bakım, haberleşme, lojistik, eğitim, idari işler ve küçük birlik komutanlığı gibi görevlerde uzmanlaşırlar. Astsubay rütbeleri küçükten büyüğe şöyledir:
+Astsubaylar, subay ile erbaş arasındaki köprüdür. Birliklerde teknik bakım, haberleşme, lojistik, eğitim, idari işler ve küçük birlik komutanlığı gibi görevlerde uzmanlaşırlar. 926 sayılı Kanun'un 77. maddesine göre astsubay rütbeleri küçükten büyüğe şöyledir (yedi rütbe):
 
-1. **Astsubay çavuş** — Astsubay meslek yüksekokulu mezunlarının göreve başladığı rütbe
-2. **Astsubay üstçavuş**
-3. **Astsubay kıdemli üstçavuş**
-4. **Astsubay başçavuş**
-5. **Astsubay kıdemli başçavuş** — En yüksek astsubay rütbesi
+1. **Astsubay astçavuş** — 2019'da 7179 sayılı Kanunla eklendi; yedek astsubay okullarını bitirenler bu rütbeye nasbedilir (m. 82)
+2. **Astsubay çavuş** — Astsubay meslek yüksekokulu mezunlarının göreve başladığı rütbe (m. 82)
+3. **Astsubay kıdemli çavuş**
+4. **Astsubay üstçavuş**
+5. **Astsubay kıdemli üstçavuş**
+6. **Astsubay başçavuş**
+7. **Astsubay kıdemli başçavuş** — En yüksek astsubay rütbesi
 
-Sınavlarda en çok sorulan iki bilgi, **ilk rütbenin astsubay çavuş**, **son rütbenin astsubay kıdemli başçavuş** olduğudur. Ara rütbelerde "üstçavuş" ve "başçavuş" sözcüklerinin sırasını karıştırmamak için şöyle düşünün: **"üst"** bir basamak, **"baş"** ise en tepeye yakın basamaktır; her ikisinin de "kıdemli" hâli bir sonraki basamağı oluşturur.
+Sınavlarda en çok sorulan iki bilgi, **astsubay meslek yüksekokulu mezunlarının astsubay çavuş rütbesiyle başladığı** ve **son rütbenin astsubay kıdemli başçavuş** olduğudur. Listenin en altındaki astçavuş, yedek astsubaylara özgü bir rütbedir. Sırayı karıştırmamak için şöyle düşünün: **çavuş → üstçavuş → başçavuş** ana basamaklardır ve her birinin **"kıdemli"** hâli bir sonraki basamağı oluşturur.
 
 :::ornek Örnek 2 — Sıralama
 Aşağıdakilerden hangisinde astsubay rütbeleri **küçükten büyüğe** doğru doğru sıralanmıştır?
 
-A) Astsubay çavuş – astsubay başçavuş – astsubay üstçavuş – astsubay kıdemli üstçavuş – astsubay kıdemli başçavuş
-B) Astsubay üstçavuş – astsubay çavuş – astsubay kıdemli üstçavuş – astsubay başçavuş – astsubay kıdemli başçavuş
-C) Astsubay çavuş – astsubay üstçavuş – astsubay başçavuş – astsubay kıdemli üstçavuş – astsubay kıdemli başçavuş
-D) Astsubay kıdemli başçavuş – astsubay başçavuş – astsubay kıdemli üstçavuş – astsubay üstçavuş – astsubay çavuş
-E) Astsubay çavuş – astsubay üstçavuş – astsubay kıdemli üstçavuş – astsubay başçavuş – astsubay kıdemli başçavuş
+A) Astsubay çavuş – astsubay üstçavuş – astsubay kıdemli çavuş – astsubay başçavuş – astsubay kıdemli üstçavuş – astsubay kıdemli başçavuş
+B) Astsubay kıdemli çavuş – astsubay çavuş – astsubay üstçavuş – astsubay kıdemli üstçavuş – astsubay başçavuş – astsubay kıdemli başçavuş
+C) Astsubay çavuş – astsubay kıdemli çavuş – astsubay üstçavuş – astsubay başçavuş – astsubay kıdemli üstçavuş – astsubay kıdemli başçavuş
+D) Astsubay kıdemli başçavuş – astsubay başçavuş – astsubay kıdemli üstçavuş – astsubay üstçavuş – astsubay kıdemli çavuş – astsubay çavuş
+E) Astsubay çavuş – astsubay kıdemli çavuş – astsubay üstçavuş – astsubay kıdemli üstçavuş – astsubay başçavuş – astsubay kıdemli başçavuş
 ---
-Doğru sıra: **çavuş → üstçavuş → kıdemli üstçavuş → başçavuş → kıdemli başçavuş.** Her "kıdemli" hâl, kendi adının hemen üstündeki basamaktır. A'da başçavuş üstçavuştan önce yazılmış; B'de üstçavuş çavuştan önce gelmiş; C'de kıdemli üstçavuş başçavuşun üstüne taşınmıştır. D ise doğru rütbeleri **büyükten küçüğe** sıralar; soru küçükten büyüğe sıralamayı istemektedir. **Doğru cevap: E.**
+Doğru sıra (926 sayılı Kanun m. 77): **çavuş → kıdemli çavuş → üstçavuş → kıdemli üstçavuş → başçavuş → kıdemli başçavuş.** Her "kıdemli" hâl, kendi adının hemen üstündeki basamaktır. A'da kıdemli çavuş üstçavuştan sonraya, kıdemli üstçavuş başçavuştan sonraya yazılmış; B'de kıdemli çavuş çavuştan önce gelmiş; C'de kıdemli üstçavuş başçavuşun üstüne taşınmıştır. D ise doğru rütbeleri **büyükten küçüğe** sıralar; soru küçükten büyüğe sıralamayı istemektedir. (Yedek astsubaylara özgü astçavuş rütbesi, sıranın en altında yer alır; seçeneklere alınmamıştır.) **Doğru cevap: E.**
 :::
 
-**Sınav ipucu:** Astsubay rütbelerinde "kıdemli" sözcüğü her zaman bir üst basamağı gösterir; sıralama sorusunda önce ilk (astsubay çavuş) ve son (astsubay kıdemli başçavuş) rütbeyi yerleştirip ortayı doldurun.
+**Sınav ipucu:** Astsubay rütbelerinde "kıdemli" sözcüğü her zaman bir üst basamağı gösterir; sıralama sorusunda önce uçları (en altta yedek astsubayların astçavuşu, muvazzaf astsubaylarda başlangıç olarak astsubay çavuş; en üstte astsubay kıdemli başçavuş) yerleştirip ortayı çavuş → üstçavuş → başçavuş ve bunların "kıdemli" hâlleriyle doldurun.
 
 ## 5. Subay Rütbeleri
 
@@ -368,7 +370,7 @@ Terfide başlıca ölçütler; **rütbede bekleme süresi** (A), **sicil ve perf
 |---|---|
 | Er ve erbaş | Er, onbaşı, çavuş |
 | Uzman erbaş | Başlıca uzman onbaşı ve uzman çavuş (kademeli ilerleme) |
-| Astsubay | Astsubay çavuş, üstçavuş, kıdemli üstçavuş, başçavuş, kıdemli başçavuş |
+| Astsubay | Astsubay astçavuş (yedek), çavuş, kıdemli çavuş, üstçavuş, kıdemli üstçavuş, başçavuş, kıdemli başçavuş |
 | Küçük rütbeli subay | Asteğmen, teğmen (1 yıldız), üsteğmen (2), yüzbaşı (3) |
 | Üst rütbeli subay | Binbaşı, yarbay, albay (üç kuvvette aynı ad) |
 | General | Tuğgeneral (1), tümgeneral (2), korgeneral (3), orgeneral (4) |
@@ -398,7 +400,7 @@ Terfide başlıca ölçütler; **rütbede bekleme süresi** (A), **sicil ve perf
 ### Çeldiricilere karşı stratejiler
 
 - "Astsubay" kelimesini gözden kaçırmayın: Astsubay çavuş, en kıdemli uzman çavuştan da yükümlü çavuştan da büyüktür.
-- Seçeneklerde **var olmayan rütbe adları** bulunabilir ("hava mareşali", "kıdemli yüzbaşı" gibi). Türk Silahlı Kuvvetlerinde bu adlarla resmî rütbe yoktur.
+- Seçeneklerde **var olmayan rütbe adları** bulunabilir ("hava mareşali" gibi); Türk Silahlı Kuvvetlerinde bu adla bir rütbe yoktur. "Kıdemli yüzbaşı" ise farklıdır: 926 sayılı Kanun'un 29. maddesindeki subay rütbe listesinde yer almaz, ancak aynı Kanun'da yüzbaşılar için bir kıdem (kademe) unvanı olarak geçer; yani ayrı bir rütbe değil, yüzbaşılık rütbesi içindeki bir kademedir.
 - "En yüksek general rütbesi" ile "en yüksek askerî rütbe" farklı sorulardır: Birincisinin cevabı orgeneral, ikincisinin mareşaldir.
 - Birlik sorularında "büyükten küçüğe" mi "küçükten büyüğe" mi sorulduğuna dikkat edin; sıralama sorularında yön hatası çok sık yapılır.
 
@@ -409,5 +411,5 @@ Rütbe merdivenini bir kartın bir yüzüne, birlik sıralamasını diğer yüz�
 **Sınav ipucu:** Soru kökündeki yön ("büyükten küçüğe" / "küçükten büyüğe") ve olumsuz ifadeler ("yanlış", "uygun değildir") en sık puan kaybettiren ayrıntılardır; okurken altını çizin.
 
 :::dayanak Kaynak ve dayanak
-926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu (rütbeler, personel sınıfları, terfi esasları); 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu (üst, ast, amir kavramları ve hizmet düzeni); 3269 sayılı Uzman Erbaş Kanunu; 7179 sayılı Askeralma Kanunu. Mareşallik bilgileri genel kabul görmüş Türk tarihi kaynaklarına dayanır. Birliklere komuta eden rütbeler genel eğilimi yansıtır; kadro yapısı birliğin türüne ve güncel teşkilat düzenlemelerine göre farklılık gösterebilir. Anlatım özgün olarak hazırlanmıştır.
+926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu (m. 29 subay rütbeleri, m. 77 astsubay rütbeleri, m. 82 astsubay nasbı; personel sınıfları, terfi esasları); 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu (üst, ast, amir kavramları ve hizmet düzeni); 3269 sayılı Uzman Erbaş Kanunu; 7179 sayılı Askeralma Kanunu. Mareşallik bilgileri genel kabul görmüş Türk tarihi kaynaklarına dayanır. Birliklere komuta eden rütbeler genel eğilimi yansıtır; kadro yapısı birliğin türüne ve güncel teşkilat düzenlemelerine göre farklılık gösterebilir. Anlatım özgün olarak hazırlanmıştır.
 :::

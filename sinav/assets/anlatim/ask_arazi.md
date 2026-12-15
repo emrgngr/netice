@@ -345,7 +345,7 @@ E) 300 m
 1. adım — Formül: Genişlik (m) = Uzaklık (km) × Açı (milyem).
 2. adım — Genişlik = 2 × 15 = 30 m.
 
-D ve E, uzaklığı km yerine yüz metre veya metre cinsinden yerleştiren adayların hatasıdır. **Doğru cevap: C.**
+E (300 m), uzaklığı km yerine yüz metre cinsinden (2 km = 20 yüz metre) yerleştiren adayların hatasıdır: 20 × 15 = 300. A (7,5 m) açıyı uzaklıkla çarpmak yerine uzaklığa bölmenin (15 ÷ 2), B (15 m) uzaklığı hiç hesaba katmamanın, D (150 m) ise açıyı uzaklık yerine 10 ile çarpmanın (15 × 10) sonucudur; bu üç değerin birim hatasıyla ilgisi yoktur. **Doğru cevap: C.**
 :::
 
 ## 7. Koordinat Sistemleri
