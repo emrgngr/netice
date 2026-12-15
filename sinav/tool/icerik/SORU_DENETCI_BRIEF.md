@@ -29,3 +29,17 @@ her soruya şüpheyle yaklaş.
 ## Rapor
 Her dosya için: incelenen soru sayısı, düzeltilen (kısa liste: soru no, eski → yeni), silinen (neden), son soru sayısı,
 denetim sonucu. Mevcut bankada fark ettiğin hatalar ayrı başlıkta.
+
+## Mevcut banka denetimi (content/denetim)
+Bu görevde yeni parti değil, uygulamada yayında olan eski sorular denetlenir.
+- Dosyalar `content/denetim/<konu_id>.json`: `{"ders", "id", "questions": [{"n", "q", "o", "a", "e", "l"?, "k"?}]}`.
+- `n` alanı kaynaktaki sıradır: ASLA değiştirme, yeni soru EKLEME. Düzeltmeyi yerinde yap; silinecek soruyu listeden çıkar.
+- Yukarıdaki 1–6 kontrollerinin hepsi geçerli. Mevzuat değişikliklerine özellikle dikkat et (ör. TCK 52/2 adli para
+  cezası günlük tutarı 7499 sayılı Kanunla 2024'ten beri 100–500 TL; 5651 m. 9 AYM'ce iptal edildi). Güncel olduğundan
+  emin olmadığın bir sayı/süre sorunun doğru cevabıysa ve anlatımla da doğrulanamıyorsa soruyu sil.
+- Aynı konudaki iki sorunun birbiriyle çeliştiğini görürsen doğru olanı bırak, yanlışı düzelt.
+- Açıklaması kısa (300 karakterden az) ama doğru olan soruya dokunmak zorunda değilsin; yanlış ya da eksik gerekçeli ise
+  gerekçeyi düzeltirken genişletebilirsin.
+- Konunun anlatımında (`assets/anlatim/<konu_id>.md`) hata görürsen düzeltme, raporla.
+- Bitince: `python3 tool/icerik/denetim.py denetle` hatasız geçmeli. `denetim.py geri` ÇALIŞTIRMA.
+- Rapor: her konu için incelenen, düzeltilen (n: eski → yeni, kısaca), silinen (n: neden), anlatımda görülen hatalar.
