@@ -9,6 +9,7 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/progress.dart' show dayKey;
 import '../core/security.dart';
+import '../core/time_alerts.dart';
 import '../l10n/l10n.dart';
 import 'calendar_screen.dart';
 import 'community_screens.dart';
@@ -572,11 +573,18 @@ class _InterviewScreenState extends State<InterviewScreen> {
       setState(() {
         if (phase == _Phase.answering) answered++;
         left--;
-        if (left > 0) return;
+        final pr = ProgressScope.read(context);
+        if (left > 0) {
+          TimeAlerts.tickIf(pr, left);
+          return;
+        }
         if (phase == _Phase.thinking) {
+          // Düşünme süresi bitti, cevaplamaya geç.
+          TimeAlerts.cue(pr, 'uyari');
           phase = _Phase.answering;
           left = answerSeconds;
         } else {
+          TimeAlerts.cue(pr, 'bitti');
           _finish();
         }
       });

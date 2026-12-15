@@ -20,6 +20,7 @@ import 'share_card.dart';
 import 'tools_screen.dart';
 import 'social_links.dart';
 import 'theme.dart';
+import 'time_alert_screen.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
 
@@ -158,6 +159,12 @@ class ProfileScreen extends StatelessWidget {
           title: tr('Okuma ve ses'),
           value: ReadingSettingsScreen.fonts.firstWhere((f) => f.$1 == p.font, orElse: () => ReadingSettingsScreen.fonts.first).$2,
           onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ReadingSettingsScreen())),
+        ),
+        _Setting(
+          icon: Icons.alarm_rounded,
+          title: tr('Süre uyarıları'),
+          value: TimeAlertScreen.summary(p),
+          onTap: () => TimeAlertScreen.open(context),
         ),
         _Setting(
           icon: Icons.family_restroom_outlined,

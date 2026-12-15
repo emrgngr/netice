@@ -10,6 +10,8 @@ import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/progress.dart';
 import '../core/solve.dart';
+import '../core/time_alerts.dart';
+import 'time_alert_screen.dart';
 import 'solve_screen.dart';
 import 'community_screens.dart';
 import 'dayanak_ui.dart';
@@ -81,6 +83,11 @@ class _QuizScreenState extends State<QuizScreen> {
   Timer? timer;
   bool finished = false;
 
+  /// Süreli testte süre uyarıları (melodi, titreşim, kısa yazı).
+  TimeAlertWatcher? alerts;
+  String? alertText;
+  Timer? _alertHide;
+
   /// "Sonra dönmek için" işaretlenen sorular.
   final Set<int> marked = {};
   final PageController pages = PageController();
@@ -122,16 +129,34 @@ class _QuizScreenState extends State<QuizScreen> {
   @override
   void initState() {
     super.initState();
+    if (widget.timeLimit != null) alerts = TimeAlertWatcher(ProgressScope.read(context), widget.timeLimit!);
     timer = Timer.periodic(const Duration(seconds: 1), (_) {
       if (!mounted || finished) return;
       setState(() => seconds++);
-      if (widget.timeLimit != null && seconds >= widget.timeLimit!) _finish();
+      final lim = widget.timeLimit;
+      if (lim == null) return;
+      if (seconds >= lim) {
+        alerts?.end();
+        _finish();
+        return;
+      }
+      final say = alerts?.tick(lim - seconds);
+      if (say != null) _showAlert(say);
+    });
+  }
+
+  void _showAlert(String text) {
+    _alertHide?.cancel();
+    setState(() => alertText = text);
+    _alertHide = Timer(const Duration(seconds: 4), () {
+      if (mounted) setState(() => alertText = null);
     });
   }
 
   @override
   void dispose() {
     timer?.cancel();
+    _alertHide?.cancel();
     pages.dispose();
     super.dispose();
   }
@@ -283,6 +308,22 @@ class _QuizScreenState extends State<QuizScreen> {
     final nav = _nav;
     final main = Column(children: [
       QuestionStrip(data: nav, onJump: _go, onOpenGrid: wide ? null : _openGrid),
+      AnimatedSize(
+        duration: const Duration(milliseconds: 220),
+        child: alertText == null
+            ? const SizedBox(width: double.infinity)
+            : Container(
+                width: double.infinity,
+                margin: const EdgeInsets.fromLTRB(16, 6, 16, 0),
+                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                decoration: BoxDecoration(color: c.warn.withValues(alpha: .16), borderRadius: BorderRadius.circular(14), border: Border.all(color: c.warn)),
+                child: Row(children: [
+                  Icon(Icons.alarm_rounded, color: c.ink, size: 20),
+                  const SizedBox(width: 10),
+                  Expanded(child: Text(alertText!, style: TextStyle(fontWeight: FontWeight.w800, color: c.ink))),
+                ]),
+              ),
+      ),
       if (drawing)
         ScratchToolbar(
           pen: pen,
@@ -335,10 +376,19 @@ class _QuizScreenState extends State<QuizScreen> {
         title: Text(widget.title, maxLines: 1, overflow: TextOverflow.ellipsis),
         actions: [
           Center(
-            child: Pill(fmtDuration(left ?? seconds),
-                icon: Icons.timer_outlined,
-                bg: left != null && left < 60 ? c.bad.withValues(alpha: .15) : null,
-                fg: left != null && left < 60 ? c.bad : null),
+            child: Tooltip(
+              message: alerts == null ? '' : tr('Süre uyarıları'),
+              child: InkWell(
+                borderRadius: BorderRadius.circular(99),
+                onTap: alerts == null ? null : () => showTimeAlertQuick(context, alerts!, () => setState(() {})),
+                child: Pill(fmtDuration(left ?? seconds),
+                    icon: alerts == null
+                        ? Icons.timer_outlined
+                        : (alerts!.muted || !ProgressScope.read(context).timeAlertOn ? Icons.notifications_off_outlined : Icons.alarm_rounded),
+                    bg: left != null && left < 60 ? c.bad.withValues(alpha: .15) : null,
+                    fg: left != null && left < 60 ? c.bad : null),
+              ),
+            ),
           ),
           IconButton(
             tooltip: drawing ? tr('Karalamayı kapat') : tr('Soru üzerine karala'),

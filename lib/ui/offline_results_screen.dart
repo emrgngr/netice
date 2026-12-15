@@ -507,7 +507,7 @@ class _ResultKioskScreenState extends State<ResultKioskScreen> {
             child: FilledButton.tonal(
               style: FilledButton.styleFrom(
                 padding: EdgeInsets.zero,
-                backgroundColor: const Color(0xFF1A2650),
+                backgroundColor: const Color(0xFF1A3329),
                 foregroundColor: Colors.white,
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
               ),

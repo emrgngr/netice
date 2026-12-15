@@ -9,6 +9,7 @@ import '../core/official_calendar.dart';
 import '../core/progress.dart';
 import 'daily_pack_screen.dart';
 import 'duel_screen.dart';
+import 'live_race_screen.dart';
 import 'exam_day_screen.dart';
 import 'exam_editor.dart';
 import 'exam_picker.dart';
@@ -26,6 +27,7 @@ import 'score_screen.dart';
 import 'tools_screen.dart';
 import 'scope.dart';
 import 'kolluk_rehber_screen.dart';
+import 'netice_kolluk_screen.dart';
 import 'security_screen.dart';
 import 'shell.dart';
 import 'theme.dart';
@@ -372,6 +374,7 @@ class _QuickGrid extends StatelessWidget {
     void push(Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
     final examId = p.activeExam;
     final items = [
+      if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.local_police_rounded, label: tr('Netice\nKolluk'), onTap: () => push(const NeticeKollukScreen())),
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.local_police_outlined, label: tr('Kolluk\nrehberi'), onTap: () => push(const KollukRehberiScreen())),
       if (p.exam.group == 'Güvenlik') QuickTile(icon: Icons.shield_outlined, label: tr('Güvenlik\nmerkezi'), onTap: () => push(const SecurityScreen())),
       QuickTile(icon: Icons.menu_book_outlined, label: tr('Konu\nözetleri'), onTap: () => Shell.go(context, 1)),
@@ -385,6 +388,7 @@ class _QuickGrid extends StatelessWidget {
         onTap: () => Shell.go(context, 3),
       ),
       QuickTile(icon: Icons.center_focus_strong_outlined, label: tr('Odak\nmodu'), onTap: () => push(const FocusScreen())),
+      QuickTile(icon: Icons.sports_esports_rounded, label: tr('Canlı\nyarışma'), onTap: () => push(const LiveRaceSetupScreen())),
       QuickTile(icon: Icons.sports_kabaddi_outlined, label: tr('Düello'), onTap: () => push(const DuelScreen())),
       QuickTile(icon: Icons.emoji_events_outlined, label: tr('Haftalık\nlig'), onTap: () => push(const LeagueScreen())),
       QuickTile(icon: Icons.public_rounded, label: tr('Türkiye\ngeneli'), onTap: () => push(const NationalMockScreen())),

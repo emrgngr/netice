@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <!-- Yapay zekâ, içerik güncellemesi ve canlı yarışma (aynı Wi-Fi'da sunucu). -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <!-- Podcast: ekran kapalıyken ve kulaklıkla dinleme (audio_service). -->
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
