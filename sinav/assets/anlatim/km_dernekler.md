@@ -236,7 +236,83 @@ E) Defter tutmamak 1–3 yıl hapis gerektirir.
 **Cevap: B.** m. 32/d'ye göre defter tutmamak veya tasdiksiz defter **3 ay–1 yıl** hapis veya adli para cezası; m. 32/e'ye göre seçimlere ve oy sayımına hile **6 ay–2 yıl** hapis ve adli para cezası gerektirir. Bunlar **suçtur** ve yargılamayı **ceza mahkemesi** yapar; mülki amir yalnız **idari yaptırımlara** karar verir (C).
 :::
 
-## 7. Sınav Stratejisi
+## 7. Tüzük, Yabancı Dernekler, Mali İşleyiş, Tasfiye ve Kapsam (m. 4–17, 35–36)
+
+Kolluk açısından dernek dosyalarının çoğu, m. 20 (binaya girme) veya ceza hükümleri (m. 32) üzerinden açılır. Ancak bir dernekte "olağan dışı" bir durumun ne olduğunu anlamak için önce **olağan** işleyişin kanundaki çerçevesini bilmek gerekir: tüzükte ne yazmalıdır, dernek kimden yardım alabilir, kime ücret ödeyebilir, kapanınca malları nereye gider? Bu bölüm, mali suç ve terörün finansmanı soruşturmalarında da sıkça başvurulan bu hükümleri toplar.
+
+### Tüzüğün zorunlu içeriği (m. 4)
+
+Her derneğin bir tüzüğü bulunur ve tüzükte şunların gösterilmesi **zorunludur**: derneğin **adı ve merkezi**; **amacı**, çalışma konuları, biçimleri ve faaliyet alanı; üyeliğe giriş ve çıkış şartları; genel kurulun toplanma şekli, zamanı, görev ve yetkileri; yönetim ve denetim kurullarının görevleri, seçimi ve **asıl-yedek üye sayısı**; şube bulunup bulunmayacağı; **giriş ve yıllık aidatın** belirlenme şekli; **borçlanma usulleri**; **iç denetim** şekli; tüzüğün değiştirilme usulü ve **fesih hâlinde mal varlığının tasfiye şekli**.
+
+Tüzük, dernek faaliyetlerinin hukuka uygunluğunu ölçmenin ilk aracıdır: tüzükte yazılı **amaç ve çalışma konuları dışına çıkılması**, derneğin kapatılması veya ceza hükümleri bakımından değerlendirilen bir durumdur.
+
+### Uluslararası faaliyet ve yabancı dernekler (m. 5, 36)
+
+Türk dernekleri, tüzüklerindeki amaçlar için **uluslararası faaliyet ve iş birliğinde** bulunabilir, **yurt dışında temsilcilik veya şube** açabilir, yurt dışında dernek kurabilir veya yabancı kuruluşlara katılabilir. Bunun için izin gerekmez.
+
+**Yabancı dernekler** ise Türkiye'de faaliyet, iş birliği, temsilcilik veya şube açma, dernek kurma veya katılma için **Dışişleri Bakanlığının görüşü alınarak İçişleri Bakanlığının iznine** tabidir (m. 5/2). 7262 sayılı Kanun'la (2020) değişik m. 36'ya göre 5253 sayılı Kanun hükümleri; derneklerin şubeleri, dernek ve vakıfların üst kuruluşları, **merkezi yurt dışında bulunan dernekler, vakıflar ve diğer kâr amacı gütmeyen kuruluşların Türkiye'deki şube veya temsilcilikleri** ile bunların faaliyet izinleri hakkında da **ceza hükümleriyle birlikte** uygulanır. Kanunda hüküm yoksa Türk Medeni Kanunu uygulanır.
+
+### Yardım, ortak proje, sandık ve ücretler (m. 10, 12, 13)
+
+- **Yardım ve iş birliği (m. 10):** Dernekler; benzer amaçlı derneklerden, **siyasi partilerden**, işçi ve işveren **sendikalarından** ve **meslek kuruluşlarından** maddi yardım alabilir ve bunlara yardım edebilir. 5072 sayılı Kanun saklı kalmak üzere kamu kurumlarıyla görev alanlarındaki konularda **ortak proje** yürütebilir; kamu kurumunun katkısı proje maliyetinin **en fazla %50'si** olabilir (engelli ve eski hükümlü istihdamına yönelik projelerde bu oran aranmaz).
+- **Sandık (m. 12):** Dernekler, tüzükte yazılı olmak ve **kârı üyelere paylaştırmamak** şartıyla üyelerinin zaruri ihtiyaçları ve **kısa vadeli kredi** ihtiyaçları için sandık kurabilir. Sandık adı altında üyelere faiz, gelir veya başka adlarla kâr aktarılması bu hükme aykırıdır.
+- **Görevliler ve ücret (m. 13):** Dernek hizmetleri **gönüllüler** veya yönetim kurulu kararıyla işe alınan **ücretliler** eliyle yürütülür. Yönetim ve denetim kurullarının **kamu görevlisi olmayan** başkan ve üyelerine ücret verilebilir; miktarı **genel kurul** belirler. Bu kurulların üyeleri dışındaki üyelere ücret, huzur hakkı veya başka adla **karşılık ödenemez**.
+
+:::dikkat
+**Kamu görevlisi yönetim kurulu üyesine ücret ödenemez.** Kolluk personeli de dahil olmak üzere kamu görevlileri, kurulmasına izin verilen derneklerde yönetim kurulunda görev alabilir; ancak m. 13'e göre **ücret yalnızca kamu görevlisi olmayan** başkan ve üyelere verilebilir. Ayrıca kolluk personelinin dernek üyeliği, 3201 ve 2803 sayılı kanunlar ile m. 3'teki sınırlamalara tabidir. Mali soruşturmada "yönetim kurulu üyesine aylık düzenli ödeme" görüldüğünde, ödeme alanın kamu görevlisi olup olmadığı ilk kontrol noktasıdır.
+:::
+
+### Basımevleri ve hataların giderilmesi (m. 16–17)
+
+Basımevleri, dernek gelirlerinin toplanmasında kullanılacak **alındı belgelerini** bastıktan sonra seri ve sıra numaralarını **on beş gün içinde mülki idare amirliğine bildirmek** zorundadır (m. 16). Bu kural, kayıt dışı bağış toplamayı önlemeye yöneliktir; sahte veya bildirilmemiş alındı belgesiyle bağış toplanması hem 5253 hem de 2860 sayılı Yardım Toplama Kanunu bakımından incelenir.
+
+Derneklerin iş ve işlemlerinde Kanun, Medeni Kanun veya yönetmeliklere aykırılık tespit edilirse, **konusu suç oluşturmayan** hata ve noksanlıklar **mülki idare amirinin yazılı istemi** üzerine dernek tarafından **otuz gün içinde** giderilmek zorundadır (m. 17). Konusu suç oluşturan aykırılıklar ise doğrudan Cumhuriyet başsavcılığına bildirilir.
+
+### Tasfiye (m. 15) ve yargılama usulü (m. 18)
+
+Genel kurul kararıyla feshedilen veya **kendiliğinden sona erdiği** tespit edilen derneğin para, mal ve hakları **tüzükteki esaslara göre** tasfiye edilir. Tüzük bu konuyu genel kurula bırakmış ve genel kurul karar alamamışsa ya da **dernek mahkeme kararıyla feshedilmişse**, bütün mal ve haklar **mahkeme kararıyla**, amacına **en yakın** ve kapatıldığı tarihte **en fazla üyeye sahip** derneğe devredilir. **Feshedilmesi için hakkında soruşturma veya dava açılmış** bir dernek kendi kendini feshedip mallarını devretmeye karar verirse, **soruşturma ve dava sonuçlanıncaya kadar devir yapılmaz**. Tasfiye tamamlanınca kayıtlar dernekler kütüğünden silinir. Bu Kanun'la ilgili hukuk davalarında **basit yargılama usulü** uygulanır (m. 18).
+
+:::ornek Örnek 6 — Soruşturma sırasında fesih
+Hakkında terörün finansmanı iddiasıyla soruşturma yürütülen ve feshi için dava açılan bir dernek, olağanüstü genel kurulda kendini feshetmeye ve tüm mallarını başka bir derneğe devretmeye karar veriyor. 5253 sayılı Kanun m. 15'e göre hangisi doğrudur?
+
+A) Genel kurul kararı kesin olduğundan devir hemen yapılır
+B) Devir, mülki amirin onayıyla yapılabilir
+C) Soruşturma ve dava sonuçlanıncaya kadar devir işlemi yapılmaz
+D) Mallar doğrudan Hazineye geçer
+E) Devir ancak üyelerin oy birliğiyle yapılabilir
+---
+**Çözüm:** m. 15/3'e göre feshedilmesi için hakkında **soruşturma veya dava** açılmış bir dernek fesih ve mal devri kararı alırsa, **soruşturma ve dava sonuçlanıncaya kadar devir işlemi yapılmaz**. Bu hüküm, mal kaçırmayı önlemeye yöneliktir. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 7 — Yabancı dernek
+Merkezi yurt dışında bulunan bir kâr amacı gütmeyen kuruluş, Türkiye'de temsilcilik açarak bağış kampanyası yürütmek istiyor. 5253 sayılı Kanun'a göre hangisi doğrudur?
+
+A) Yalnızca valiliğe bildirim yeterlidir
+B) Dışişleri Bakanlığının görüşü alınarak İçişleri Bakanlığının izni gerekir; Kanun'un ceza hükümleri bu temsilcilik hakkında da uygulanır
+C) Yalnızca Dışişleri Bakanlığının izni gerekir
+D) Yabancı kuruluşlar Türkiye'de hiçbir şekilde faaliyet gösteremez
+E) Yalnızca Türk Medeni Kanunu uygulanır
+---
+**Çözüm:** m. 5/2'ye göre yabancı dernekler Türkiye'de faaliyet ve temsilcilik için **Dışişleri Bakanlığının görüşü alınarak İçişleri Bakanlığının iznine** tabidir. m. 36'ya göre merkezi yurt dışındaki dernek, vakıf ve diğer kâr amacı gütmeyen kuruluşların Türkiye'deki şube ve temsilcilikleri hakkında Kanun hükümleri **ceza hükümleriyle birlikte** uygulanır. **Doğru cevap: B.**
+:::
+
+### Meslek kuruluşları ve sendikalara uygulanan hükümler (m. 35)
+
+Kanun'un **19 (denetim), 20 (binaya girme, arama, el koyma), 23 (bildirimler), 26 (lokal vb. izne tabi tesisler), 28, 29, 30 ve 31 (yasaklar)** maddeleri, özel kanunlarında hüküm bulunmamak kaydıyla **kamu kurumu niteliğindeki meslek kuruluşları** (barolar, tabip odaları, ticaret odaları vb.) ile **işçi ve işveren sendikaları ve üst kuruluşları** için de **ceza hükümleriyle birlikte** uygulanır. Bu nedenle kolluğun m. 20'deki önleme amaçlı girme ve arama yetkisi, özel kanunda aksine hüküm yoksa bir sendika binası için de aynı usulle (hâkim kararı, gecikmede sakınca varsa mülki amirin yazılı emri) kullanılır.
+
+:::ornek Örnek 8 — Sendika binası
+Bir ilçede kamu düzenini bozacak eylem hazırlığı ihbarı üzerine, kolluk bir işçi sendikasının binasında önleme amaçlı arama yapmak istiyor. Sendikalar mevzuatında bu konuda özel hüküm bulunmadığı varsayılırsa hangisi doğrudur?
+
+A) Sendikalar 5253 sayılı Kanun'a hiç tabi olmadığından arama yapılamaz
+B) Kolluk amiri kendi yazılı emriyle arama yapabilir
+C) 5253 m. 35 gereği m. 20 uygulanır: hâkim kararı, gecikmesinde sakınca varsa mülki idare amirinin yazılı emri gerekir
+D) Yalnızca Cumhuriyet savcısının sözlü emri yeterlidir
+E) Arama için sendika genel kurulunun izni gerekir
+---
+**Çözüm:** m. 35, m. 20'yi özel kanunlarında hüküm yoksa **işçi ve işveren sendikaları** ile **kamu kurumu niteliğindeki meslek kuruluşlarına** da uygular. m. 20'ye göre önleme amaçlı girme ve arama **hâkim kararı**, gecikmesinde sakınca bulunan hâllerde **mülki idare amirinin yazılı emri** ile yapılır. **Doğru cevap: C.**
+:::
+
+## 8. Sınav Stratejisi
 
 - Dernek: **7** kişi, **izinsiz** kurulur; şube organlı, temsilcilik organsız.
 - Kolluk dernek binasına: **hâkim kararı** veya gecikmede sakınca varsa **mülki amirin yazılı emri**; **24 saat** içinde hâkime, hâkim **48 saat** içinde karar.
