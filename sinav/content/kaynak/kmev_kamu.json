@@ -13122,11 +13122,11 @@
       "Taşıma ruhsatlı her vatandaş",
       "Bu yerlerin güvenliği için görevli polis ve jandarma personeli",
       "Özel güvenlik görevlisi olmayan site yöneticisi",
-      "Emekli bekçi",
+      "Valilikçe taşıma ruhsatı verilen kuyumcu",
       "Avcılık belgesi sahibi"
      ],
      "a": 1,
-     "e": "6136 Ek m. 1/3: (A) ve (B) bentlerindeki yerlerde m. 7’nin 1–4 numaralı bentlerinde belirtilen kişiler ile bu yerlerin güvenliği için görevli polis ve jandarma personeli silahlarını taşıyabilir.",
+     "e": "6136 Ek m. 1/3: (A) ve (B) bentlerindeki yerlerde yalnız m. 7’nin 1–4 numaralı bentlerinde belirtilen kişiler (üst düzey görevliler, özel kanunla silah taşıyanlar, Cumhurbaşkanı kararıyla yetkililer ve Kanunda sayılan emekliler) ile bu yerlerin güvenliği için görevli polis ve jandarma personeli silahlarını taşıyabilir. Valilikçe m. 7/5 uyarınca taşıma ruhsatı verilen kuyumcu ve diğer ruhsat sahipleri bu istisnadan yararlanamaz.",
      "l": 2,
      "k": "6136 Ek m. 1"
     },
@@ -13327,16 +13327,16 @@
      "l": 2
     },
     {
-     "q": "Dedesinden kalan ve İstiklal Savaşı hatırası olduğu belgelenen tabancayı evinde bulunduran Selda Hanım, bu silahı bayram ziyaretlerinde belinde taşımak istemektedir. 6136 sayılı Kanun'a göre hangisi doğrudur?",
+     "q": "Dedesinden kalan ve İstiklal Savaşı hatırası olduğu belgelenen tabancayı evinde bulunduran Selda Hanım, bu silahı bayram ziyaretlerinde belinde taşımak istemektedir. 6136 sayılı Kanun ve Yönetmeliğe göre hangisi doğrudur?",
      "o": [
       "Hatıra silahlar ruhsatsız olarak her yerde taşınabilir.",
       "Hatıra silahların bulundurulması kesin olarak yasaktır.",
       "Hatıra silah taşımak için yalnız muhtar izni yeterlidir.",
-      "Hatıra ve antika silahlara bulundurma izni verilmesi zorunludur; bu izin üstte taşımaya cevaz vermez.",
+      "Hatıra silaha bulundurma izni verilir; yalnız millî bayram ve resmî törenlerde taşınabilir.",
       "Hatıra silahlar yalnız müzelerde bulunabilir, bireyler bulunduramaz."
      ],
      "a": 3,
-     "e": "Hatıra veya antika niteliğindeki silahların bulundurulmasına izin verilmesi zorunludur; ancak bu izin yalnız bulundurma ve nakli kapsar, üstte taşımaya cevaz vermez.",
+     "e": "6136 m. 11’e göre hatıra veya antika silahların bulundurulmasına izin verilmesi zorunludur. Yönetmelik m. 56’ya göre hatıra silahlar için bulundurma izni verilir; bu silahlar yalnız millî bayramlar, kurtuluş günleri veya törenleri ile valiliğin belirleyeceği özel gün ve törenlerde taşınabilir. Bayram ziyaretlerinde belde taşımak bu kapsamda değildir. Antika silah izni ise üstte taşımaya hiç cevaz vermez.",
      "l": 2
     },
     {
@@ -13732,14 +13732,14 @@
     {
      "q": "Ruhsatının süresi iki ay önce dolmuş olan Selami'nin evinde, bulundurma ruhsatlı tabancası bulunmuştur. Selami ruhsatı yenilemek için henüz başvurmamıştır. Kolluğun değerlendirmesi hangisi olmalıdır?",
      "o": [
-      "Ruhsat yenileme yükümlülüğüne aykırılık söz konusudur; Kanun'daki yaptırımlar uygulanır.",
+      "Altı aylık yenileme süresi dolmadığından ruhsat henüz iptal edilmemiştir; Selami süresi içinde yenileme yaptırmalıdır.",
       "Selami hakkında doğrudan silah kaçakçılığı suçundan işlem yapılmalı ve tutuklama talep edilmelidir.",
       "Silah antika sayılır ve Kanun dışında kalır.",
       "Ruhsatın süresi dolduğundan silah derhâl imha edilir.",
       "Hiçbir sorun yoktur, ruhsatlar süresizdir."
      ],
      "a": 0,
-     "e": "Ruhsatlar beş yıl geçerlidir ve süresinde yenilenmelidir. Süre dolduktan sonra altı ay içinde yenilenmezse ruhsat iptal edilir; yenileme yükümlülüğüne aykırılık Kanun'da idari yaptırıma bağlanmıştır.",
+     "e": "6136 m. 6/1 ve Yönetmelik m. 3’e göre ruhsatlar beş yıl geçerlidir; süresi dolduğu hâlde altı ay içinde yenilenmeyen ruhsat iptal edilir. Süre iki ay önce dolduğundan ruhsat henüz iptal olmamıştır ve silah ruhsattaki evde bulunmaktadır; Selami altı ay içinde yenileme yaptırmalıdır. Bu süre de geçerse ruhsat iptal edilir ve şartları taşıyorsa 3.000 TL idari para cezası ödeyerek yeniden ruhsat alabilir.",
      "l": 2
     },
     {
@@ -14073,11 +14073,11 @@
       "Demirbaş silahı yalnız kurum müdürü taşıyabilir.",
       "Yetkili birden fazla personel sırayla taşıyabilir.",
       "Demirbaş silah yalnız gece vardiyasında taşınabilir.",
-      "Demirbaş silah her personele ayrı ayrı ruhsatlandırılır.",
+      "Demirbaş silah personelin zati silahı olarak kaydedilir.",
       "Demirbaş silah hiçbir zaman kurum dışına çıkarılamaz."
      ],
      "a": 1,
-     "e": "Yönetmeliğe göre demirbaş silahı yetkili birden fazla personel sırayla taşıyabilir. Demirbaş silah ruhsatları ise beş yılda bir yenilenir.",
+     "e": "Yönetmelik m. 5/3’e göre demirbaş silahların kurum ve kuruluşun silah taşımaya yetkili birden fazla personeli tarafından taşınması mümkündür. Demirbaş silah kurum veya işyeri adına kayıtlıdır, personelin zati silahı değildir. Ek m. 3’e göre demirbaş silahlar demirbaş defterine kaydedilir ve beş yılda bir yenileme işlemi yapılır.",
      "l": 2
     },
     {
@@ -14224,7 +14224,7 @@
      "l": 3
     },
     {
-     "q": "Kaymakam vekili olarak geçici görevlendirilen bir vali yardımcısı, kaymakamlara görevleri gereği verilen taşıma ruhsatından yararlanmak istiyor. Yönetmeliğe göre bu talep hakkında hangisi doğrudur?",
+     "q": "Bir bakanlıkta genel müdür vekili olarak geçici görevlendirilen şube müdürü, genel müdürlere görevleri gereği verilen taşıma ruhsatından yararlanmak istiyor. Yönetmeliğe göre bu talep hakkında hangisi doğrudur?",
      "o": [
       "Vekâleten görev yapanlara yalnızca bulundurma ruhsatı verilebilir.",
       "Talep yalnız valinin sözlü onayıyla karşılanabilir.",
@@ -14233,7 +14233,7 @@
       "Vekâlet süresi bir ayı geçerse hak doğar."
      ],
      "a": 3,
-     "e": "Yönetmeliğe göre görevleri gereği kamu görevlilerine izin, görevde asaleten bulunmaları şartıyla verilir. Vekâleten görev yapan kişi bu haktan yararlanamaz.",
+     "e": "Yönetmelik m. 8’in son fıkrasına göre m. 8 ve m. 9 uyarınca taşıma ruhsatı verilmesinde kişinin görevinde asaleten bulunması şartı aranır. Genel müdürlük görevini vekâleten yürüten şube müdürü bu haktan yararlanamaz.",
      "l": 3
     },
     {
@@ -14298,7 +14298,7 @@
       "Görevine soruşturma sonucu son verildiğinden yararlanamaz."
      ],
      "a": 4,
-     "e": "Yönetmeliğe göre emekli kamu görevlileri ikamet ettikleri yer valiliğine başvurarak taşıma ruhsatı alabilir; ancak görevine soruşturma veya yargı kararıyla son verilenler ile terör örgütleriyle iltisakı veya irtibatı olanlar bu haktan yararlanamaz.",
+     "e": "6136 m. 7/1-4-B’ye göre orman muhafaza memurları emekli olduklarında silah taşıyabilir; ancak disiplin kurulları veya mahkeme kararıyla meslekten ya da Devlet memurluğundan çıkarılanlar ile mahkûmiyet sonucu memuriyetle ilişiği kesilenler bu imkândan yararlanamaz. Yönetmelik m. 16/1-j de disiplin kurulu veya mahkeme kararıyla memurluktan çıkarılanlara ruhsat verilmeyeceğini öngörür. Soruşturma sonucu görevine son verilen kişi emekli kamu görevlisi hakkından yararlanamaz.",
      "l": 2
     },
     {
@@ -14675,7 +14675,7 @@
       "Hatıra silahlar, bulundurma izni alındıktan sonra her zaman ve her yerde üstte taşınabilir."
      ],
      "a": 2,
-     "e": "Kanun'a göre hatıra silah izni kural olarak üstte taşıma hakkı vermez ve Yönetmelik bu silahlar için yalnız bulundurma izni öngörür. Yönetmelik bunun tek istisnası olarak hatıra silahların millî bayramlar, kurtuluş günleri ve valiliğin belirleyeceği özel gün ve törenlerde taşınabileceğini düzenler; gündelik ziyaretlerde taşınamaz.",
+     "e": "6136 m. 11’e göre hatıra silahların bulundurulmasına izin verilmesi zorunludur. Yönetmelik m. 56 hatıra silah, bıçak ve kılıçlar için bulundurma izni verileceğini ve bunların yalnız millî bayramlar, kurtuluş günleri veya törenleri ile il valiliğinin belirleyeceği özel gün ve törenlerde taşınabileceğini düzenler. 30 Ağustos Zafer Bayramı töreni bu kapsamdadır; gündelik ziyaretlerde ise taşınamaz.",
      "l": 2
     },
     {
@@ -15238,7 +15238,7 @@
      "l": 1
     },
     {
-     "q": "Bir güvenlik şirketine ait demirbaş tabancayı, aynı gün farklı vardiyalarda çalışan iki yetkili görevli sırayla taşımaktadır. Kontrol yapan Polis Memuru Gökay'ın Yönetmeliğe göre değerlendirmesi hangisi olmalıdır?",
+     "q": "Bir akaryakıt istasyonu adına kayıtlı demirbaş tabancayı, aynı gün farklı vardiyalarda çalışan ve silah taşımaya yetkili iki görevli sırayla taşımaktadır. Kontrol yapan Polis Memuru Gökay'ın Yönetmeliğe göre değerlendirmesi hangisi olmalıdır?",
      "o": [
       "Demirbaş silahlar yalnızca işyeri içinde bulundurulabilir, taşınamaz.",
       "Her vardiya değişiminde mülki amirden yeni nakil belgesi alınmalıdır.",
@@ -15247,7 +15247,7 @@
       "Demirbaş silahı yalnızca tek bir görevli taşıyabileceğinden işlem yapılır."
      ],
      "a": 2,
-     "e": "Yönetmeliğe göre demirbaş silahı yetkili birden fazla personel sırayla taşıyabilir. Bu nedenle her görevli için ayrı ruhsat veya her vardiyada nakil belgesi aranmaz.",
+     "e": "Yönetmelik m. 5/3’e göre demirbaş silahların kurum, kuruluş veya işyerinin silah taşımaya yetkili birden fazla personeli tarafından taşınması mümkündür. Bu nedenle her vardiyada nakil belgesi veya görevli adına bulundurma ruhsatı aranmaz; demirbaş silahın yalnız işyerinde bulundurulabileceği de doğru değildir.",
      "l": 2
     },
     {
@@ -15390,7 +15390,7 @@
       "Yalnız güzergâh dışına çıkmak yasaktır; gün farkı önem taşımaz."
      ],
      "a": 1,
-     "e": "Ek m. 7'ye göre bulundurma ruhsatlı silahın nakli yalnız mülki amirin nakil belgesinde yazılı gün ve güzergâhta yapılabilir. Belge dışındaki gün ve güzergâhta nakil, 2024 değişikliğiyle idari para cezası öngörülen nakil aykırılığıdır. Araç mesken sayılmadığından bulundurma ruhsatı da bu durumu kapsamaz.",
+     "e": "6136 Ek m. 7 ve Yönetmelik m. 4’e göre bulundurma ruhsatlı silahın atış poligonu dahil başka bir yere nakli, mahallin en büyük mülki amirinin verdiği nakil belgesiyle mümkündür; belgede belirtilen gün ve güzergâh dışında silah mesken veya işyeri dışına çıkarılamaz. Taşıt araçları mesken veya işyeri sayılmadığından bulundurma ruhsatı bu durumu kapsamaz; kolluk aykırılığı tutanakla tespit eder.",
      "l": 3
     },
     {
@@ -15472,16 +15472,16 @@
      "l": 1
     },
     {
-     "q": "Bulundurma ruhsatlı silahı olan emekli öğretmen Nazmi, aynı il içinde yeni bir eve taşınmıştır. Yönetmeliğe göre adres değişikliği sonrasında yeni ruhsat düzenlenirken harç hakkında hangisi doğrudur?",
+     "q": "Bulundurma ruhsatlı silahı olan emekli öğretmen Nazmi, başka bir ildeki yeni evine taşınmıştır. Yönetmeliğe göre adres değişikliği sonrasında yeni ruhsat düzenlenirken harç hakkında hangisi doğrudur?",
      "o": [
       "Adres değiştiği için ilk ruhsattaki harcın iki katı alınır.",
       "Adres değişikliğinde yeni ruhsat harç alınmadan düzenlenir.",
       "Harç alınmaz, ancak 3.000 TL idari para cezası uygulanır.",
-      "Aynı il içinde taşınıldığında hiçbir bildirim yapılmaz.",
+      "Başka ile taşınıldığında hiçbir bildirim yapılmaz.",
       "Yeni adres için tam harç ödenerek yeniden başvuru yapılır."
      ],
      "a": 1,
-     "e": "Yönetmeliğe göre ruhsat sahibinin adresi değişirse durum bildirilir ve harç alınmadan yeni ruhsat düzenlenir. Adres değişikliği bildirim yükümlülüğünü ortadan kaldırmaz; ancak yeni harç veya ceza gerektirmez.",
+     "e": "Yönetmelik m. 4’e göre bulundurma ruhsatlı silah sahibi, mesken veya işyerini daimi olarak değiştirirse yeni adresini ruhsatı veren mülki amirliğe bildirir ve silah nakil belgesi alır. Yeni adres başka bir mülki sınır içindeyse bulundurma dosyası yeni mülki amirliğe nakledilir ve orada harç alınmaksızın yeniden bulundurma ruhsatı düzenlenir.",
      "l": 2
     },
     {
@@ -15946,12 +15946,12 @@
      "o": [
       "2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu",
       "3713 sayılı Terörle Mücadele Kanunu",
-      "5201 sayılı Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Sanayii Hakkında Kanun",
+      "5201 sayılı Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun",
       "5326 sayılı Kabahatler Kanunu",
       "2559 sayılı Polis Vazife ve Salahiyet Kanunu"
      ],
      "a": 2,
-     "e": "Ateşli silah, mühimmat ve patlayıcı madde üretimi 5201 sayılı Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Sanayii Hakkında Kanun'a göre izne bağlıdır. 6136 sayılı Kanun, bu kanuna aykırı olarak ateşli silah, mermi veya ana parça yapanları ya da yapmaya kalkışanları silah kaçakçılığı hükümleriyle cezalandırır; kurusıkı silahı gerçek silaha dönüştürmek de bu kapsamda üretim sayılır. Diğer kanunlar üretim izniyle ilgili değildir. Dayanak: 6136 sayılı Kanun m. 12.",
+     "e": "Ateşli silah, mühimmat ve patlayıcı madde üretimi 5201 sayılı Harp Araç ve Gereçleri ile Silah, Mühimmat ve Patlayıcı Madde Üreten Sanayi Kuruluşlarının Denetimi Hakkında Kanun'a göre izne ve denetime bağlıdır. 6136 sayılı Kanun m. 12, bu Kanun hükümleri dışında ateşli silah, mermi veya ana parça yapanları silah kaçakçılığı hükümleriyle cezalandırır; kurusıkı silahı gerçek silaha dönüştürmek de 5201 sayılı Kanun dışında yapılmış üretim sayılır. Diğer kanunlar üretim izniyle ilgili değildir. Dayanak: 6136 sayılı Kanun m. 12.",
      "l": 1,
      "k": "5201 sayılı Kanun; 6136 sayılı Kanun m. 12"
     },
@@ -16995,13 +16995,13 @@
      "q": "Polis memuru olarak dört yıl görev yaptıktan sonra kendi isteğiyle istifa eden Cihan, 'Emniyet hizmetleri sınıfından geliyorum' diyerek emekli polislere tanınan silah taşıma hakkından yararlanmak ister. Talep hakkında hangisi doğrudur?",
      "o": [
       "Emniyet hizmetleri sınıfında çalışmış herkes bu haktan yararlanır.",
-      "Hak emekli olanlara tanındığından istifa eden Cihan yararlanamaz.",
+      "İstifadan önce en az on yıl görev şartını taşımadığından yararlanamaz.",
       "En az bir yıl görev yapan istifa eden polis bu haktan yararlanır.",
       "İstifa eden polis yalnız zati demirbaş tabancasını taşıyabilir.",
       "İstifa hâlinde hak yalnız 5 yıl süreyle devam eder."
      ],
      "a": 1,
-     "e": "6136 sayılı Kanun, emniyet hizmetleri sınıfından emekli olanlara silah taşıma imkânı tanır; bu hak görevden istifa edenleri kapsamaz. Yönetmelikteki müstafi kavramı askerî personel için öngörülmüş olup belirli hizmet sürelerini tamamlayarak ayrılanlarla sınırlıdır. Cihan emekli olmadığından bu haktan yararlanamaz; engeli yoksa genel hükümlere göre bulundurma ruhsatı için başvurabilir. Zati demirbaş tabanca da memuriyet süresince Devlet malı statüsündedir. Dayanak: 6136 sayılı Kanun m. 7.",
+     "e": "6136 m. 7/1-4-A, emniyet hizmetleri sınıfı personelinden emekli olanların yanında en az on yıl görev yapmış olmak kaydıyla istifa ederek veya kurum değiştirerek Emniyet Genel Müdürlüğünden ayrılanlara da silah taşıma imkânı tanır. Cihan yalnız dört yıl görev yaptıktan sonra istifa ettiğinden bu şartı taşımaz ve bu haktan yararlanamaz; engeli yoksa genel hükümlere göre bulundurma ruhsatı için başvurabilir. Zati demirbaş tabanca ise memuriyet süresince Devlet malı statüsündedir. Dayanak: 6136 sayılı Kanun m. 7.",
      "l": 3,
      "k": "6136 sayılı Kanun m. 7"
     },
@@ -17076,7 +17076,7 @@
      "k": "6136 sayılı Kanun Ek m. 1"
     },
     {
-     "q": "Bir kişinin taşıma ruhsatlı tabancası 2019'da çalınmış, 2023'te kaybolmuş ve 2026 Mart'ında yeniden çalınmıştır; bu olayların hiçbirinde ihmal sonucu suç işlenmemiştir. 2024 değişikliğine göre kişiye en erken hangi tarihten sonra yeniden izin verilebilir?",
+     "q": "Bir kişinin taşıma ruhsatlı tabancası Ocak 2025’te çalınmış, Eylül 2025’te kaybolmuş ve Mart 2026’da yeniden çalınmıştır; bu olayların hiçbirinde ihmal sonucu suç işlenmemiştir. 2024 değişikliğine göre kişiye en erken hangi tarihten sonra yeniden izin verilebilir?",
      "o": [
       "Hemen; çalınma ihmal kaynaklı değildir",
       "2027 Mart'ında, bir yıllık bekleme sonrasında",
@@ -17106,14 +17106,14 @@
     {
      "q": "Cumhurbaşkanı tarafından bir törende hediye edildiği belgelenen bıçağı evinde saklayan emekli büyükelçi, bu bıçağın Yönetmelikteki niteliğini sorar. Doğru cevap hangisidir?",
      "o": [
-      "Hatıra bıçak",
+      "Av bıçağı",
       "Antika bıçak",
       "Yasak alet",
       "Armağan bıçak",
       "Meslek bıçağı"
      ],
      "a": 3,
-     "e": "Yönetmeliğe göre armağan silah ve bıçaklar; resmî görevle yurt dışına gidenlere yabancı devlet veya hükümet başkanları, hükümet üyeleri, genelkurmay başkanları veya kuvvet komutanlarınca hediye edilenler ile Cumhurbaşkanı veya Genelkurmay Başkanınca hediye edildiği belgelenen silah ve bıçaklardır. Hatıra silahlar İstiklal Savaşı dönemine bağlıdır; antika nitelik laboratuvar tespitine dayanır. Belgeli armağan bıçak yasak alet veya meslek bıçağı sayılmaz. Dayanak: Ateşli Silahlar Yönetmeliği.",
+     "e": "Yönetmelik m. 2/c ve m. 55’e göre Cumhurbaşkanı, Başbakan veya Genelkurmay Başkanı tarafından hediye edildiği usulüne uygun olarak belgelendirilen ateşli veya ateşsiz silahlar ve bıçaklar armağan silah sayılır; yabancı devlet büyüklerince resmî görevle yurt dışına gidenlere hediye edilenler de bu kapsamdadır. Antika nitelik laboratuvar tespitine dayanır. Belgeli armağan bıçak yasak alet, av bıçağı veya meslek bıçağı olarak nitelendirilmez. Dayanak: Ateşli Silahlar Yönetmeliği m. 55.",
      "l": 2,
      "k": "Ateşli Silahlar Yönetmeliği"
     },
@@ -27558,7 +27558,8 @@
      ],
      "a": 1,
      "e": "Ulaşım merkezleri gibi zorunlu yerlerdeki sabahçı kahvelerine verilen izin, yolcuların zorunlu bekleyişine yöneliktir ve bu kişiler için bildirim yapılmaz. Yatısız iş yerlerinde yolcu dışında birinin sürekli barındırılması Kanun'daki barındırma kurallarına aykırıdır.",
-     "l": 3
+     "l": 3,
+     "sil": true
     },
     {
      "q": "Konaklama tesislerinin elektronik bildirim yükümlülüğü hakkında hangisi doğrudur?",
@@ -27992,7 +27993,7 @@
      "k": "1774 sayılı Kimlik Bildirme Kanunu m. 14"
     },
     {
-     "q": "Bir şehrin merkez ilçesinde faaliyet gösteren bir otelin kolluk terminaline bağlanmadığı tespit edilmiştir. Bu aykırılık nedeniyle idari para cezasını hangi makam verir?",
+     "q": "Büyükşehir olmayan bir ilin merkez ilçesinde faaliyet gösteren bir otelin kolluk terminaline bağlanmadığı tespit edilmiştir. Bu aykırılık nedeniyle idari para cezasını hangi makam verir?",
      "o": [
       "Vali",
       "Belediye başkanı",
@@ -28421,9 +28422,9 @@
       "Aykırılık için cezayı tespit eden kolluk verir."
      ],
      "a": 0,
-     "e": "1774 sayılı Kanun'a göre kahvehane, oyun salonu, kulüp ve lokal gibi yatısız iş yerlerinde, ancak özel kanunları izin verirse yalnız sahipleri ve çalıştırdıkları kişiler yatabilir. Olayda özel kanun izin vermediğinden çalışan Nedim'in yatması da Kanun'a aykırıdır. Bu hükme aykırılık için Kanun'da idari para cezası öngörülmüştür ve cezayı mahallî mülki amir verir; kolluk aykırılığı tespit edip tutanakla mülki amire bildirir. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 10, 15, 18.",
+     "e": "1774 sayılı Kanun'a göre kahvehane, oyun salonu, kulüp ve lokal gibi yatısız iş yerlerinde, ancak özel kanunları izin verirse yalnız sahipleri ve çalıştırdıkları kişiler yatabilir. Olayda özel kanun izin vermediğinden çalışan Nedim'in yatması da Kanun'a aykırıdır. Bu hükme aykırılık için Kanun'da idari para cezası öngörülmüştür ve cezayı mahallî mülki amir verir; kolluk aykırılığı tespit edip tutanakla mülki amire bildirir. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 10, 17, 18.",
      "l": 3,
-     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 10, 15, 18"
+     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 10, 17, 18"
     },
     {
      "q": "Kat mülkiyetine tabi bir sitede, yöneticinin boş dairelerde bildirim dışı kişilerin kaldığını bildiği hâlde hiçbir kontrol yapmadığı ve kolluğa bildirimde bulunmadığı tespit edilmiştir. Yöneticinin bu davranışının sonucu hakkında hangisi doğrudur?",
@@ -28435,9 +28436,9 @@
       "Aykırılık yalnız kat maliklerine yaptırım doğurur."
      ],
      "a": 1,
-     "e": "1774 sayılı Kanun'a göre kat mülkiyetine tabi binaların yönetici ve kapıcıları, binada bildirim dışı kişilerin oturup oturmadığını, boş daire ve benzeri bölümlerde saklanma olup olmadığını kontrol eder ve aykırılıkları ile şüpheli durumları genel kolluğa bildirir. Bu yükümlülüğe aykırılık için Kanun'da idari para cezası öngörülmüş olup cezayı mahallî mülki amir verir. Fiil suç olarak tanımlanmadığından hapis cezası söz konusu değildir; genel kurul kararı da yaptırımın yerine geçmez. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 11, 15, 18.",
+     "e": "1774 sayılı Kanun'a göre kat mülkiyetine tabi binaların yönetici ve kapıcıları, binada bildirim dışı kişilerin oturup oturmadığını, boş daire ve benzeri bölümlerde saklanma olup olmadığını kontrol eder ve aykırılıkları ile şüpheli durumları genel kolluğa bildirir. Bu yükümlülüğe aykırılık için Kanun'da idari para cezası öngörülmüş olup cezayı mahallî mülki amir verir. Fiil suç olarak tanımlanmadığından hapis cezası söz konusu değildir; genel kurul kararı da yaptırımın yerine geçmez. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 11, 17, 18.",
      "l": 3,
-     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 11, 15, 18"
+     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 11, 17, 18"
     },
     {
      "q": "Yurt dışından gelen yabancı uyruklu akrabası Marie'yi iki ay süreyle evinde misafir edecek olan aile reisi Kâzım, yabancılar için bildirim gerekmediğini düşünmektedir. 1774 sayılı Kanun'a göre hangisi doğrudur?",
@@ -28729,9 +28730,9 @@
       "Yatırılan yolcuların kimlikleri kaydedilip kolluğa bildirildiği sürece ayrıca bir izin alınması gerekmez."
      ],
      "a": 2,
-     "e": "1774 sayılı Kanun'a göre kahvehaneler yatısız iş yerleridir ve ancak özel kanun izin verirse yalnız sahipleri ile çalışanları yatabilir. Ulaşım merkezlerinde sabahçı kahvesi olarak hizmet verebilmek için kolluğun görüşü alınarak belediye veya il özel idaresinden izin alınması gerekir. İzni bulunmayan kahvehanenin yolcuları yatırması bu nedenle Kanun'a aykırıdır ve mülki amirce idari para cezası verilir. Kolluğun hapis cezası verme yetkisi yoktur. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 10, 15, 18.",
+     "e": "1774 sayılı Kanun'a göre kahvehaneler yatısız iş yerleridir ve ancak özel kanun izin verirse yalnız sahipleri ile çalışanları yatabilir. Ulaşım merkezlerinde sabahçı kahvesi olarak hizmet verebilmek için kolluğun görüşü alınarak belediye veya il özel idaresinden izin alınması gerekir. İzni bulunmayan kahvehanenin yolcuları yatırması bu nedenle Kanun'a aykırıdır ve mülki amirce idari para cezası verilir. Kolluğun hapis cezası verme yetkisi yoktur. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 10, 17, 18.",
      "l": 3,
-     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 10, 15, 18"
+     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 10, 17, 18"
     },
     {
      "q": "Gece saat 03.00'te bir otele denetime gelen polis ekibinden, gece görevlisi müşteri kayıtlarını göstermeyi 'müdür sabah gelecek, mesai dışıyız' diyerek reddetmiştir. 1774 sayılı Kanun'a göre hangisi doğrudur?",
@@ -28897,9 +28898,9 @@
       "Sulh ceza hâkimi"
      ],
      "a": 0,
-     "e": "1774 sayılı Kanun'a göre konutta otuz günden fazla kalacak misafiri, aile reisi üç gün içinde bildirmek zorundadır; misafirin akraba olması bu yükümlülüğü kaldırmaz. Bu hükme aykırılık, Kanun'da idari para cezası gerektiren bir kabahat olarak düzenlenmiştir. Kanun'daki idari para cezalarını mahallî mülki amir, yani vali veya kaymakam verir. Kolluk aykırılığı tespit edip tutanakla mülki amire bildirir; muhtar, savcı veya hâkimin ceza verme görevi yoktur. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 7, 15, 18.",
+     "e": "1774 sayılı Kanun'a göre konutta otuz günden fazla kalacak misafiri, aile reisi üç gün içinde bildirmek zorundadır; misafirin akraba olması bu yükümlülüğü kaldırmaz. Bu hükme aykırılık, Kanun'da idari para cezası gerektiren bir kabahat olarak düzenlenmiştir. Kanun'daki idari para cezalarını mahallî mülki amir, yani vali veya kaymakam verir. Kolluk aykırılığı tespit edip tutanakla mülki amire bildirir; muhtar, savcı veya hâkimin ceza verme görevi yoktur. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 7, 17, 18.",
      "l": 2,
-     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 7, 15, 18"
+     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 7, 17, 18"
     },
     {
      "q": "Hayvancılıkla geçinen Kadir ve ailesi, her yaz olduğu gibi köydeki evlerinden ayrılarak dört ay kalacakları yaylaya göç etmiştir. 1774 sayılı Kanun'a göre bu göçle ilgili hangisi doğrudur?",
@@ -29042,7 +29043,7 @@
      "k": "1774 sayılı Kimlik Bildirme Kanunu m. 1, Ek m. 3"
     },
     {
-     "q": "Bir otelin sahibi Necati, Kanun'dan doğan kayıt ve bildirim görevlerini yazılı olarak otelin genel müdürü Esra'ya devretmiştir. Denetimde otelin bir hafta boyunca anlık veri göndermediği tespit edilmiştir. Sorumluluk hakkında hangisi doğrudur?",
+     "q": "Bir otelin sahibi ve sorumlu işleticisi Necati, Kanun'dan doğan kayıt ve bildirim görevlerini yazılı olarak otelin genel müdürü Esra'ya devretmiştir. Denetimde otelin bir hafta boyunca anlık veri göndermediği tespit edilmiştir. Sorumluluk hakkında hangisi doğrudur?",
      "o": [
       "Devir kendi sorumluluğu altında yapıldığından işletici ve yönetici müştereken sorumludur.",
       "Görev devri Kanun'da yasaklandığından devir hükümsüzdür ve yalnız Necati'ye ceza verilir.",
@@ -30579,7 +30580,8 @@
      "a": 0,
      "e": "Kanun'un 6. maddesi öğrenci yurtlarını ve benzeri yerleri düzenler; bu yerlerde çalışanlar ile kalan öğrenciler için o yerin sorumlu işleticisi üç gün içinde genel kolluğa bildirim yapar ve ayrılışları da bildirir. İşletmenin adı veya kendini nasıl tanımladığı değil, fiilen öğrencilere toplu barınma imkânı sunması belirleyicidir. Bildirimlerin kayıt dışı kalması Kanun'un amacına aykırıdır. Dayanak: 1774 sayılı Kimlik Bildirme Kanunu m. 6.",
      "l": 3,
-     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 6"
+     "k": "1774 sayılı Kimlik Bildirme Kanunu m. 6",
+     "sil": true
     },
     {
      "q": "Bir oyun salonuna yapılan denetimde, salonun özel mevzuatının yatmaya izin vermediği hâlde salon sahibi Sinan'ın kendisinin geceleri salonda yattığı tespit edilmiştir. Sinan, iş yerinin sahibi olduğu için yatmasında sakınca olmadığını söylemektedir. Hangisi doğrudur?",
