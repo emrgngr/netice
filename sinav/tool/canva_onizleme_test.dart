@@ -9,6 +9,19 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
+import 'package:netice_sinav/ui/collection_screen.dart';
+import 'package:netice_sinav/ui/community_screens.dart';
+import 'package:netice_sinav/ui/duel_screen.dart';
+import 'package:netice_sinav/ui/exam_day_screen.dart';
+import 'package:netice_sinav/ui/home_screen.dart';
+import 'package:netice_sinav/ui/kolluk_rehber_screen.dart';
+import 'package:netice_sinav/ui/library_screen.dart';
+import 'package:netice_sinav/ui/live_race_screen.dart';
+import 'package:netice_sinav/ui/question_bank_screen.dart';
+import 'package:netice_sinav/ui/score_screen.dart';
+import 'package:netice_sinav/ui/security_screen.dart';
+import 'package:netice_sinav/ui/tests_screen.dart';
+import 'package:netice_sinav/ui/word_games_screen.dart';
 
 import '../test/demo.dart';
 import 'ekranlar_test.dart' show app, loadFonts;
@@ -49,6 +62,26 @@ void main() {
       final p = demoProgress();
       await _shot(tester, app(p, night, Builder(builder: (ctx) => Align(alignment: Alignment.centerLeft, child: AppMenuDrawer(origin: ctx)))),
           const Size(390, 640), 'tel_menu_$g');
+      final ekranlar = <String, Widget>{
+        'ana': const Scaffold(body: HomeScreen()),
+        'duello': const DuelScreen(),
+        'kelime': const WordGamesScreen(),
+        'sinav_gunu': const ExamDayScreen(),
+        'denemeler': const TestsScreen(),
+        'soru_bankasi': const QuestionBankScreen(),
+        'guvenlik': const SecurityScreen(),
+        'kolluk_rehberi': const KollukRehberiScreen(),
+        'kutuphane': const LibraryScreen(),
+        'koleksiyon': const CollectionScreen(),
+        'fethet': const ConquerScreen(),
+        'topluluk': const CommunityScreen(),
+        'canli_yarisma': const LiveRaceSetupScreen(),
+        'puan': const ScoreScreen(),
+      };
+      for (final e in ekranlar.entries) {
+        await _shot(tester, app(p, night, e.value), const Size(390, 700), 'tel_${e.key}_$g');
+        await _shot(tester, app(p, night, e.value), const Size(1280, 720), 'pc_${e.key}_$g');
+      }
     }
     debugDisableShadows = true;
   });

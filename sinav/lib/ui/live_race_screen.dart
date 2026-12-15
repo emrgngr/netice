@@ -113,6 +113,7 @@ class _LiveRaceSetupScreenState extends State<LiveRaceSetupScreen> {
       body: PageBody(max: 900, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'yarisma',
           radius: 26,
           padding: const EdgeInsets.all(20),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

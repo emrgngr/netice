@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 
 import '../core/models.dart';
 import 'logo.dart';
+import 'illustrations.dart';
 import 'theme.dart';
 import '../l10n/l10n.dart';
 export '../core/error_text.dart';
@@ -171,7 +172,9 @@ class AppLogo extends StatelessWidget {
 class HeroPanel extends StatelessWidget {
   final Widget child;
   final EdgeInsets padding;
-  const HeroPanel({super.key, required this.child, this.padding = const EdgeInsets.all(22)});
+  /// Sağda duran premium 3B görsel (geniş ekranda yan yana, dar ekranda silik filigran).
+  final IllustrationKind? art;
+  const HeroPanel({super.key, required this.child, this.padding = const EdgeInsets.all(22), this.art});
 
   @override
   Widget build(BuildContext context) => Container(
@@ -188,10 +191,30 @@ class HeroPanel extends StatelessWidget {
           child: Stack(children: [
             // Simgedeki optik dairelerden esinlenen silik desen.
             if (NDesign.current.heroDots) Positioned(right: -40, top: -40, child: Opacity(opacity: 0.05, child: _DotPattern(size: 150))),
-            Padding(padding: padding, child: HeroScope(child: _heroButtons(context, child))),
+            if (art != null)
+              Positioned(
+                right: -14,
+                bottom: -14,
+                child: LayoutBuilder(builder: (context, _) {
+                  final wide = MediaQuery.sizeOf(context).width >= 700;
+                  return wide
+                      ? const SizedBox.shrink()
+                      : IgnorePointer(child: Opacity(opacity: 0.2, child: Illustration(kind: art!, size: 118)));
+                }),
+              ),
+            Padding(padding: padding, child: HeroScope(child: _heroButtons(context, _withArt(context)))),
           ]),
         ),
       );
+
+  Widget _withArt(BuildContext context) {
+    if (art == null || MediaQuery.sizeOf(context).width < 700) return child;
+    return Row(children: [
+      Expanded(child: child),
+      const SizedBox(width: 18),
+      IgnorePointer(child: Illustration(kind: art!, size: 128)),
+    ]);
+  }
 
   /// Yeşil kahraman panelde dolu düğmeler altın olur (yeşil üstünde yeşil kaybolur).
   static Widget _heroButtons(BuildContext context, Widget child) {

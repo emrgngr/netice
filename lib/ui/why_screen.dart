@@ -7,6 +7,7 @@ import 'new_exam_screen.dart';
 import 'pro_screen.dart';
 import 'rate_share.dart';
 import 'section_icons.dart';
+import 'illustrations.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
@@ -166,7 +167,7 @@ class _WhyHero extends StatelessWidget {
       ('4', tr('platform')),
       ('0', tr('hesap, internet gerekmez')),
     ];
-    return HeroPanel(
+    return HeroPanel(art: IllustrationKind.trophy, 
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

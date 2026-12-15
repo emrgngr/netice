@@ -95,6 +95,7 @@ class _DuelScreenState extends State<DuelScreen> {
       body: PageBody(max: 620, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'duel',
           radius: 26,
           padding: const EdgeInsets.all(20),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

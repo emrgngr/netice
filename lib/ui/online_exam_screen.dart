@@ -15,6 +15,7 @@ import '../l10n/l10n.dart';
 import '../main.dart';
 import 'ad_slot.dart' show AdQr;
 import 'service_cards.dart' show RoundedPanel;
+import 'illustrations.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'sheet.dart';
@@ -272,7 +273,7 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
     return LayoutBuilder(builder: (context, c) {
       final wide = c.maxWidth >= 900;
       final left = <Widget>[
-        HeroPanel(
+        HeroPanel(art: IllustrationKind.devices, 
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr('Kâğıtsız sınav, internetsiz'),
                 style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
@@ -611,7 +612,7 @@ class _OnlineExamScreenState extends State<OnlineExamScreen> {
     final ended = s.ended
         ? Padding(
             padding: const EdgeInsets.only(bottom: 16),
-            child: HeroPanel(
+            child: HeroPanel(art: IllustrationKind.devices, 
               child: Row(children: [
                 const Icon(Icons.task_alt_rounded, color: Colors.white, size: 36),
                 const SizedBox(width: 14),

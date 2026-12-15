@@ -8,7 +8,11 @@ import 'theme.dart';
 /// yedeği vektör çizim). Boş ekranlarda,
 /// tanıtımda ve yardımda kullanılır; tek renk ailesi: lacivert, zümrüt,
 /// kehribar ve kâğıt beyazı.
-enum IllustrationKind { welcome, school, students, exams, scan, results, guide, backup, term, empty }
+enum IllustrationKind {
+  welcome, school, students, exams, scan, results, guide, backup, term, empty,
+  // Yalnız Canva görseli olanlar (vektör yedeği: empty).
+  trophy, video, reports, devices, features, duel, privacy, terms
+}
 
 class Illustration extends StatelessWidget {
   final IllustrationKind kind;
@@ -236,7 +240,8 @@ class _IllustrationPainter extends CustomPainter {
     _c = canvas;
     _u = size.width / 100;
     _background();
-    switch (kind) {
+    final k = kind.index > IllustrationKind.empty.index ? IllustrationKind.empty : kind;
+    switch (k) {
       case IllustrationKind.welcome:
         _sheet(18, 22, 40, 54, angle: -0.12);
         // telefon
@@ -430,6 +435,7 @@ class _IllustrationPainter extends CustomPainter {
         _c.drawCircle(_p(74, 62), 7.5 * _u, _stroke(Colors.white, 1.2));
         _sparkle(74, 62, 4, Colors.white);
       case IllustrationKind.empty:
+      default:
         final box = _rr(26, 40, 48, 36, 5);
         _shadow(box);
         _c.drawRRect(box, _fill(_paper));

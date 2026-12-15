@@ -132,6 +132,7 @@ class CommunityScreen extends StatelessWidget {
       body: PageBody(max: 980, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'students',
           child: Row(children: [
             const Icon(Icons.diversity_3_rounded, color: Colors.white, size: 34),
             const SizedBox(width: 14),
@@ -370,6 +371,7 @@ class _NationalMockScreenState extends State<NationalMockScreen> with _Loads {
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'results',
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr('Bu haftanın denemesi'), style: TextStyle(color: Colors.white.withValues(alpha: .8), fontWeight: FontWeight.w700)),
             const SizedBox(height: 4),
@@ -655,6 +657,7 @@ class _GroupScreenState extends State<GroupScreen> with _Loads {
         child: PageBody(children: [
           SCard(
             gradient: heroGradient(c),
+            art: 'students',
             child: Row(children: [
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

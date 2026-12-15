@@ -55,6 +55,7 @@ class WordGamesScreen extends StatelessWidget {
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'guide',
           radius: 24,
           padding: const EdgeInsets.all(18),
           child: Row(children: [

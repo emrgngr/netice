@@ -9,6 +9,7 @@ import '../main.dart';
 import 'report_preview_screen.dart';
 import 'sample_reports.dart';
 import 'section_icons.dart';
+import 'illustrations.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
@@ -129,7 +130,7 @@ class _Intro extends StatelessWidget {
             Text(text, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 12.5)),
           ]),
         );
-    return HeroPanel(
+    return HeroPanel(art: IllustrationKind.reports, 
       child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
         const SectionIcon(Section.samples, size: 52),
         const SizedBox(width: 16),

@@ -15,6 +15,7 @@ import 'school_screen.dart';
 import 'service_cards.dart';
 import 'download_links.dart';
 import 'section_icons.dart';
+import 'illustrations.dart';
 import 'theme.dart';
 import 'why_screen.dart';
 import 'widgets.dart';
@@ -39,7 +40,7 @@ class ProfileScreen extends StatelessWidget {
         .map((s) => s.trim())
         .firstWhere((s) => s.isNotEmpty, orElse: () => tr('Öğretmen'));
 
-    final hero = HeroPanel(
+    final hero = HeroPanel(art: IllustrationKind.school, 
           child: Row(children: [
             Container(
               width: 64,
