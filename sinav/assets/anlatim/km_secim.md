@@ -1,5 +1,5 @@
 :::bilgi Bu konuda neler öğreneceksiniz?
-- 298 sayılı Kanunun seçim güvenliği bakımından temel kavramları: seçmen, oy kullanamayanlar, seçim kurullarına giremeyenler (m. 6–7, 26, 44)
+- 298 sayılı Kanunun seçim güvenliği bakımından temel kavramları: seçmen, oy kullanamayanlar, seçim kurullarına giremeyenler (m. 6–7, 26, 40)
 - Seçim propagandasının süresi, açık ve kapalı yer toplantıları ve kolluğun yetki sınırları (m. 49–51, 67)
 - Oy verme günü yasakları: içki, eğlence yerleri, silah taşıma ve yayın yasağı (m. 79–80, 89)
 - Sandık çevresinde düzen, kolluğun çağrılması, üniforma ve rozet yasağı (m. 81–85)
@@ -28,7 +28,7 @@ Dikkat: Polis memurları, jandarma subay ve astsubayları, uzman erbaşlar ve s�
 
 **Kurullarda görev alamayacak olanlar (m. 26).** **İdare amirleri**, **zabıta amir ve memurları** (yani kolluk mensupları), **Askerî Ceza Kanununun 3. maddesindeki askerî şahıslar**, **TBMM üyeleri ve adaylar** seçim kurullarına (YSK, il, ilçe ve sandık kurulları) seçilemez. Ayrıca Siyasi Partiler Kanununa göre partilere üye olamayacak kişiler (kolluk mensupları bunlar arasındadır) kurullarda üye, müşahit veya temsilci olarak görevlendirilemez. Böylece seçimin yönetimi ile güvenliği **birbirinden ayrılmıştır**.
 
-**Askı listelerinin korunması (m. 44).** Seçmen listeleri muhtarlık bölgelerinde askıya çıkarılır. **Asılı kaldıkları sürece** listelerin korunmasından **idare amirleri ile zabıta amir ve memurları sorumludur**. Askı listesini yırtan veya karalayan kişiye karşı kolluk önleyici ve adli tedbir alır.
+**Askı listelerinin korunması (m. 40).** Seçmen listeleri muhtarlık bölgelerinde askıya çıkarılır. **Asılı kaldıkları sürece** listelerin korunmasından **idare amirleri ile zabıta amir ve memurları sorumludur**. Askı listesini yırtan veya karalayan kişiye karşı kolluk önleyici ve adli tedbir alır.
 
 :::ornek
 298 sayılı Kanuna göre aşağıdakilerden hangisi oy kullanamaz?
@@ -218,7 +218,7 @@ Kolluk soruları üç kalıpta gelir: **"Kim çağırır?"** (sandık kurulu ba�
 :::
 
 :::dayanak
-- 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun (RG 02.05.1961, 10796), m. 6, 7, 26, 44, 49–51, 67, 79–82, 85, 89, 94, 170, 171; 2839, 3403, 4125, 5728, 5980, 6304 ve 7102 sayılı Kanunlarla yapılan değişiklikler dahil.
+- 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun (RG 02.05.1961, 10796), m. 6, 7, 26, 40, 49–51, 67, 79–82, 85, 89, 94, 170, 171; 2839, 3403, 4125, 5728, 5980, 6304 ve 7102 sayılı Kanunlarla yapılan değişiklikler dahil.
 - Anayasa m. 67, 79.
 - Kaynak: mevzuat.gov.tr (bedesten.adalet.gov.tr) resmî metinleri.
 :::

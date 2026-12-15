@@ -41,7 +41,7 @@ Maddenin son fıkrası önemlidir: **MİT'e bu görevler dışında görev veril
 
 Bu yükümlülükler kolluğu doğrudan ilgilendirir: Bir operasyonda ele geçirilen dijital materyalde yabancı bir istihbarat servisiyle bağlantı görülürse, emniyet veya jandarma bu bilgiyi **gecikmeden** MİT'e ulaştırmalıdır.
 
-**MİKK (m. 5).** Kurumlar arası koordinasyon ve istihbarat çalışmalarının yönlendirilmesi için **Cumhurbaşkanının başkanlığında Millî İstihbarat Koordinasyon Kurulu (MİKK)** kurulmuştur. **Sekretarya hizmetlerini MİT** yürütür. Üyeleri ve çalışma esasları Cumhurbaşkanlığı kararnamesiyle düzenlenir.
+**MİKK (m. 5).** Kurumlar arası koordinasyon ve istihbarat çalışmalarının yönlendirilmesi için **Cumhurbaşkanının başkanlığında Millî İstihbarat Koordinasyon Kurulu (MİKK)** kurulmuştur. **Sekretarya hizmetlerini MİT** yürütür. Üyeleri, ayrıntılı görev ve yetkileri ile çalışma usul ve esasları yönetmelikle düzenlenir.
 
 :::ornek Örnek 1 — kurumların yükümlülüğü
 Bir jandarma ekibi, terör örgütü üyesi olduğundan şüphelenilen bir kişinin aracında, bir yabancı ülkenin askerî tesisleri hakkında toplanmış belgeler bulmuştur. 2937 sayılı Kanuna göre aşağıdakilerden hangisi doğrudur?
@@ -115,8 +115,8 @@ E) Tedbir Cumhurbaşkanının onayıyla devam eder.
 
 **Mali ve sosyal haklar.**
 
-- Görevi nedeniyle saldırı sonucu yaralanan, **engelli hâle gelen** veya ölen mensuplara **2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun** uygulanır; ayrıca tazminat verilir, ancak bu tazminat birinci derece devlet memurunun brüt maaşının **on katını** geçemez (m. 17).
-- Üstün başarı gösteren personele **madalya** verilebilir (m. 16).
+- Görevleri sırasında veya görevleri sona ermiş olsa bile MİT mensubu olmaları nedeniyle maruz kaldıkları saldırı sonucu yaralanan, **engelli hâle gelen** veya ölen mensuplara **2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun** uygulanır (m. 17/a). Görevleri nedeniyle yaralanan veya hastalananlardan maluliyete uğrayanlara ya da ölenlerin kanunda sayılan yakınlarına ise genel hükümlere ilave olarak ayrıca tazminat verilir; bu tazminat birinci derecedeki devlet memurunun brüt maaşının **on katını** geçemez (m. 17/b). Bu tazminatların **birinden yararlanan diğerinden yararlanamaz** (m. 17/c).
+- Üstün başarı gösteren personele **madalya** verilebilir (m. 16/A).
 - MİT fiilî kadrosundaki memurların hizmet sürelerine **yılda üç ay fiilî hizmet zammı** eklenir (m. 31).
 - MİT'te çalışan pratisyen ve uzman tabiplerin **4 yıl** sürekli çalışması şarttır (m. 30).
 
@@ -152,7 +152,7 @@ E) Ömür boyu memur olamaz.
 
 **Tanıklık (m. 29).** Devletin çıkarlarının veya görevin gizliliğinin zorunlu kıldığı hâllerde **MİT mensuplarının ve MİT'te görev yapmış olanların** tanıklığı **Teşkilat Başkanının**, **Başkanın** tanıklığı ise **Cumhurbaşkanının** iznine bağlıdır.
 
-**Bilgi ve belgeler (m. 33).** MİT'teki istihbari nitelikteki bilgi, belge ve analizler, TCK'nın casusluk suçları hariç **adli mercilerce istenemez**. MİT'in faaliyetlerine yardımcı olanlar, kamu görevlisi olup olmadıklarına bakılmaksızın bu yardımları nedeniyle **sorumlu tutulamaz**.
+**Bilgi ve belgeler (ek m. 1).** MİT'teki istihbari nitelikteki bilgi, belge ve analizler, TCK'nın casusluk suçları hariç **adli mercilerce istenemez**. MİT'in faaliyetlerine yardımcı olanlar, kamu görevlisi olup olmadıklarına bakılmaksızın bu yardımları nedeniyle **sorumlu tutulamaz**.
 
 **Cezai hükümler (m. 27).**
 
@@ -212,7 +212,7 @@ E) Şikâyeti işleme koymamak
 - **3 ay × 3 uzatma**: iletişim tespiti süresi
 - **5 yıl / 5 yıl**: istifa yasağı
 - **4–10 / 3–7 / 3–9 / 3–5 / 2–4 yıl**: m. 27 cezaları
-- **3 ay**: yıllık fiilî hizmet zammı; **10 kat**: ek tazminat üst sınırı
+- **3 ay**: yıllık fiilî hizmet zammı; **10 kat**: m. 17/b tazminatının üst sınırı (2330 sayılı Kanun'a göre tazminatla birlikte alınamaz)
 :::
 
 :::bilgi Sınav ipucu

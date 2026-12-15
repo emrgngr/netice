@@ -63,7 +63,7 @@ Kanun'un 14. maddesi, amir veya üst ile fail ve şerikler dışında askerî hi
 
 ### Askerî yargı meselesi
 
-Askerî Ceza Kanunu'ndaki pek çok hüküm "askerî mahkeme"den söz eder. Ancak **2017 Anayasa değişikliği** ile Anayasa'nın 145. maddesi yeniden düzenlenmiş ve barış zamanında **askerî mahkemeler kaldırılmıştır**. Bugün asker kişilerin askerî suçları da **adli yargı** (asliye ceza ve ağır ceza mahkemeleri) tarafından yargılanır. Anayasa'ya göre yalnızca **savaş hâlinde** asker kişilerin askerî suçları için askerî mahkemeler kurulabilir. Yargıtay'ın da askerî suçlara bakan özel daireleri bulunmaktadır.
+Askerî Ceza Kanunu'ndaki pek çok hüküm "askerî mahkeme"den söz eder. Ancak **2017 Anayasa değişikliği** (6771 sayılı Kanun) ile askerî yargıyı düzenleyen Anayasa'nın **145. maddesi yürürlükten kaldırılmış** ve **askerî mahkemeler kaldırılmıştır**. Bugün asker kişilerin askerî suçları da **adli yargı** (asliye ceza ve ağır ceza mahkemeleri) tarafından yargılanır. Anayasa **m. 142**'ye göre **disiplin mahkemeleri dışında askerî mahkeme kurulamaz**; ancak **savaş hâlinde**, asker kişilerin görevleriyle ilgili olarak işledikleri suçlara ait davalara bakmakla görevli askerî mahkemeler kurulabilir. Askerî suçlara bakan ayrı bir Yargıtay dairesi Anayasa veya kanunla öngörülmemiştir; bu dosyaların Yargıtay'da hangi daireye düşeceği, daireler arası **iş bölümüyle** belirlenir.
 
 ## 3. Askerlik Yükümlülüğünden Kaçma
 
@@ -105,7 +105,7 @@ Silah veya savaş aracıyla kaçma, hizmet sırasında kaçma ve mükerrirlikte 
 
 ### Süre içinde yakalanma ve pişmanlık (m. 68, 73)
 
-- 66 ve 67. maddelerdeki süreler **dolmadan yakalananlara** **iki aydan altı aya kadar** hapis verilir. Silahla kaçma veya hizmet sırasında kaçmada gün unsuru aranmaz.
+- 66 ve 67. maddelerdeki süreler **dolmadan yakalananlara** **iki aydan altı aya kadar** hapis verilir. Fail beraberinde silah, mühimmat, savaş araç veya gerecini götürmüşse ya da hizmet yaparken kaçmışsa **gün unsuru aranmaz ve ceza artırılır**.
 - Kaçak, kaçtığından itibaren **altı hafta** (seferberlikte **bir hafta**) içinde **kendiliğinden geri gelirse** cezası **yarısına kadar** indirilir.
 - Firar ve izin tecavüzünden hüküm giyen erbaşların **rütbelerinin geri alınmasına** da hükmolunur (m. 71).
 - Firar teşebbüsünü öğrenip zamanında amirine haber vermeyen askerî şahıs da cezalandırılır (m. 74).
@@ -144,7 +144,12 @@ Kanun'un 73. maddesine göre kaçak, kaçtığından itibaren altı hafta (sefer
 
 ### Firari askerin yakalanması ve kolluğun rolü
 
-Firar eden veya izin süresini aşan asker hakkında birliği tarafından yakalama talebi düzenlenir ve kayıtlar kolluğun bilgi sistemlerine işlenir. Yol kontrolü, kimlik sorgusu veya başka bir olay sırasında karşılaşılan firari asker, polis veya jandarma tarafından yakalanarak en yakın askerî makama ya da birliğine teslim edilir. Bu nedenle firar hükümleri yalnız askerî sınavlarda değil, Polis Akademisi sınavlarında da kolluğun görevleri açısından önem taşır. Kolluk görevlisinin bilmesi gereken temel nokta, firarın bir **askerî suç** olduğu ve soruşturmasının Cumhuriyet başsavcılığınca yürütüldüğüdür; askerin yakalandığı sırada işlediği başka bir suç varsa bu suç için genel hükümlere göre ayrıca işlem yapılır. Yakalanan kişinin süre içinde mi yoksa süre dolduktan sonra mı yakalandığı, cezanın belirlenmesinde belirleyicidir; bu nedenle yakalama tutanağına tarih ve saat eksiksiz yazılmalıdır.
+Firar ve izin tecavüzü durumundaki yükümlülerin suç dosyası, süreler dolduktan sonra soruşturma izni verilirse Cumhuriyet savcılığına gönderilir (7179 m. 30/1). Kolluğun yapacağı işlem, kişi hakkında **adli makamlarca çıkarılmış yakalama kararı** bulunup bulunmamasına göre değişir (7179 m. 30/2-3):
+
+- **Yakalama kararı varsa:** Kişi ele geçirilinceye kadar kolluk tarafından aranır; yakalanınca **en yakın adli makama** teslim edilir ve adli makamın talimatına göre işlem yapılır.
+- **Yakalama kararı yoksa:** Kolluk kişiyi **askerlik şubesine** teslim eder; askerlik şubesi onu **serbest olarak** birlik veya kurumuna sevk eder (yol ve iaşe bedeli ödenmez).
+
+Bu nedenle firar hükümleri yalnız askerî sınavlarda değil, Polis Akademisi sınavlarında da kolluğun görevleri açısından önem taşır. Kolluk görevlisinin bilmesi gereken temel nokta, firarın bir **askerî suç** olduğu ve soruşturmasının Cumhuriyet başsavcılığınca yürütüldüğüdür; askerin yakalandığı sırada işlediği başka bir suç varsa bu suç için genel hükümlere göre ayrıca işlem yapılır. Yakalanan kişinin süre içinde mi yoksa süre dolduktan sonra mı yakalandığı, cezanın belirlenmesinde belirleyicidir; bu nedenle yakalama tutanağına tarih ve saat eksiksiz yazılmalıdır.
 
 ### Kendini askerliğe yaramaz hâle getirme (m. 79–80)
 
@@ -310,8 +315,8 @@ E) Erteleme için mağdurun şikâyetten vazgeçmesi gerekir
 
 ## 8. Kolluk ve Askerî Sınavlar İçin Değerlendirme
 
-Askerî Ceza Kanunu, Jandarma ve Sahil Güvenlik Akademisi, Millî Savunma Üniversitesi ve astsubay sınavlarında özellikle **firar süreleri**, **askerî şahıs tanımı**, **toplu asker karşısı**, **silahlı eşkıyanın düşman sayılması**, **itaatsizlik türleri** ve **siyasi faaliyet yasağı** yönünden sorulur. Polis Akademisi sınavlarında ise kolluğun firari askerleri yakalaması ve askerî suç-genel suç ayrımı bakımından bilgi gerekir: firari bir asker yakalandığında kolluk onu en yakın askerî makama teslim eder, ancak askerî olmayan bir suç işlemişse genel hükümlere göre işlem yapılır. Kanun'u çalışırken 6413 sayılı Disiplin Kanunu ve 211 sayılı İç Hizmet Kanunu ile birlikte düşünmek, "disiplin cezası mı, suç mu?" ayrımını yapmayı kolaylaştırır.
+Askerî Ceza Kanunu, Jandarma ve Sahil Güvenlik Akademisi, Millî Savunma Üniversitesi ve astsubay sınavlarında özellikle **firar süreleri**, **askerî şahıs tanımı**, **toplu asker karşısı**, **silahlı eşkıyanın düşman sayılması**, **itaatsizlik türleri** ve **siyasi faaliyet yasağı** yönünden sorulur. Polis Akademisi sınavlarında ise kolluğun firari askerleri yakalaması ve askerî suç-genel suç ayrımı bakımından bilgi gerekir: firari bir asker yakalandığında kolluk onu, hakkında yakalama kararı varsa **en yakın adli makama**, yoksa **askerlik şubesine** teslim eder (7179 m. 30); ancak askerî olmayan bir suç işlemişse genel hükümlere göre işlem yapılır. Kanun'u çalışırken 6413 sayılı Disiplin Kanunu ve 211 sayılı İç Hizmet Kanunu ile birlikte düşünmek, "disiplin cezası mı, suç mu?" ayrımını yapmayı kolaylaştırır.
 
 :::dayanak
-1632 sayılı Askerî Ceza Kanunu (Kabul 22.05.1930; RG 15.06.1930/1520), değişiklikleri işlenmiş hâli; Anayasa m. 145 (2017 değişikliği). Konu anlatımında mevzuat.gov.tr'de yayımlanan 12.12.2026 tarihli güncel resmî metin esas alınmıştır.
+1632 sayılı Askerî Ceza Kanunu (Kabul 22.05.1930; RG 15.06.1930/1520), değişiklikleri işlenmiş hâli; Anayasa m. 142 (6771 sayılı Kanunla eklenen fıkra; m. 145 aynı Kanunla yürürlükten kaldırılmıştır); 7179 sayılı Askeralma Kanunu m. 30. Konu anlatımında mevzuat.gov.tr'deki güncel resmî metin esas alınmıştır.
 :::

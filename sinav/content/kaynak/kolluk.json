@@ -23,15 +23,15 @@
     ],
     [
      "Polis rütbeleri",
-     "Polis amirlerinde rütbe sıralaması küçükten büyüğe komiser yardımcısı, komiser, başkomiser, emniyet amiri ve sınıflı emniyet müdürlüğü şeklindedir. Polis memurları ise bu amir rütbelerinin altında görev yapan personeldir. Çarşı ve mahalle bekçileri de emniyet teşkilatı bünyesinde, polisle birlikte önleyici görev yürütür."
+     "Polis amirlerinde rütbe sıralaması küçükten büyüğe komiser yardımcısı, komiser, başkomiser, emniyet amiri, sınıflı emniyet müdürlüğü (4. sınıftan 1. sınıfa) ve sınıf üstü emniyet müdürlüğü şeklindedir. Polis memurları ise bu amir rütbelerinin altında görev yapan personeldir. Çarşı ve mahalle bekçileri de emniyet ve jandarma teşkilatları bünyesinde, genel kolluğa yardımcı olarak önleyici görev yürütür."
     ],
     [
      "Jandarma",
-     "Jandarma Genel Komutanlığı; emniyet ve asayiş ile kamu düzeninin korunması görevlerini yerine getiren, silahlı ve askerî nitelikte bir genel kolluk kuvvetidir. 2016'daki düzenlemeyle doğrudan İçişleri Bakanlığına bağlanmıştır. Jandarma, polis sorumluluk alanı dışında kalan yerlerde (genellikle kırsal alanlarda) görev yapar. Kuruluş yıldönümü 14 Haziran 1839 olarak kutlanır."
+     "Jandarma Genel Komutanlığı; emniyet ve asayiş ile kamu düzeninin korunması görevlerini yerine getiren, silahlı bir genel kolluk kuvvetidir (2803 m.3). 2016'daki düzenlemeyle doğrudan İçişleri Bakanlığına bağlanmıştır. Jandarma, polis sorumluluk alanı dışında kalan yerlerde (genellikle kırsal alanlarda) görev yapar. Kuruluş yıldönümü 14 Haziran 1839 olarak kutlanır."
     ],
     [
      "Sahil Güvenlik",
-     "Sahil Güvenlik Komutanlığı 1982'de kurulmuştur; silahlı ve askerî nitelikte bir genel kolluk kuvvetidir ve İçişleri Bakanlığına bağlıdır. Kıyılarda, karasularında, iç sularda ve deniz yetki alanlarında kaçakçılığı, düzensiz göçü önler; deniz kirliliğini takip eder ve denizde arama-kurtarma faaliyetlerine katılır."
+     "Sahil Güvenlik Komutanlığı 1982'de kurulmuştur; silahlı bir genel kolluk kuvvetidir ve İçişleri Bakanlığına bağlıdır. Kıyılarda, karasularında, iç sularda ve deniz yetki alanlarında kaçakçılığı, düzensiz göçü önler; deniz kirliliğini takip eder ve denizde arama-kurtarma faaliyetlerine katılır."
     ],
     [
      "Mülki idare ile ilişki",
@@ -332,13 +332,13 @@
      "q": "Çarşı ve mahalle bekçileri hangi teşkilat bünyesinde görev yapar?",
      "o": [
       "Özel güvenlik şirketleri",
-      "Emniyet Genel Müdürlüğü",
-      "Jandarma Genel Komutanlığı",
+      "Emniyet ve jandarma teşkilatları",
+      "Gümrük muhafaza teşkilatı",
       "Sahil Güvenlik Komutanlığı",
       "Belediye zabıta müdürlüğü"
      ],
      "a": 1,
-     "e": "Çarşı ve mahalle bekçileri emniyet teşkilatı bünyesinde, polisle birlikte önleyici görev yürütür.",
+     "e": "7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu m. 2'ye göre bekçiler, genel kolluk kuvvetlerine yardımcı olmak üzere emniyet ve jandarma teşkilatları bünyesinde silahlı bir kolluk olarak istihdam edilir ve önleyici görev yürütür. Belediye zabıtası, özel güvenlik şirketi, gümrük muhafaza ya da Sahil Güvenlik bünyesinde görev yapmazlar.",
      "l": 2
     },
     {
@@ -577,7 +577,7 @@
      "l": 1
     },
     {
-     "q": "Emniyet teşkilatında emniyet müdürü rütbesi kaç sınıfa ayrılır?",
+     "q": "3201 sayılı Emniyet Teşkilatı Kanunu'na göre, sınıf üstü emniyet müdürlüğü dışında, emniyet müdürü rütbesi kaç numaralı sınıfa ayrılır?",
      "o": [
       "2",
       "4",
@@ -586,8 +586,9 @@
       "5"
      ],
      "a": 1,
-     "e": "Emniyet müdürü rütbesi 4 sınıftır; en alttaki 4. sınıf, en üstteki 1. sınıf emniyet müdürlüğüdür.",
-     "l": 2
+     "e": "3201 sayılı Kanun m. 55'e göre emniyet müdürü rütbesi dördüncü, üçüncü, ikinci ve birinci sınıf olmak üzere 4 numaralı sınıftan oluşur; sınıf numarası küçüldükçe rütbe büyür. Bu sınıfların da üstünde ayrıca sınıf üstü emniyet müdürü rütbesi bulunur; soru bu rütbeyi dışarıda bıraktığı için cevap 4'tür. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
+     "l": 2,
+     "k": "3201 sayılı Emniyet Teşkilatı Kanunu m. 55"
     },
     {
      "q": "Türk Silahlı Kuvvetleri hangi bakanlığa bağlıdır?",
@@ -698,13 +699,14 @@
      "o": [
       "Emniyet müdürlüğü rütbesi iki sınıftan oluşur.",
       "Emniyet amirinin bir üst rütbesi 1. sınıf emniyet müdürüdür.",
-      "Sınıf numarası büyüdükçe rütbe küçülür; en üst emniyet müdürü rütbesi 1. sınıftır.",
+      "Sınıf numarası büyüdükçe rütbe küçülür; numaralı sınıfların en üstü 1. sınıftır.",
       "4. sınıf emniyet müdürü, 2. sınıf emniyet müdüründen daha üst rütbedir.",
       "Emniyet müdürlüğü rütbesi başkomiser rütbesinden hemen sonra gelir."
      ],
      "a": 2,
-     "e": "Emniyet müdürlüğü rütbesi dört sınıftır ve 4. sınıftan 1. sınıfa doğru yükselir; en üst rütbe 1. sınıf emniyet müdürüdür. Başkomiserden sonra emniyet amiri rütbesi geldiği için son seçenek de yanlıştır.",
-     "l": 3
+     "e": "3201 sayılı Kanun m. 55'e göre emniyet müdürlüğü rütbesi 4. sınıftan 1. sınıfa doğru yükselir; numaralı sınıfların en üstü 1. sınıf emniyet müdürüdür, onun da üstünde sınıf üstü emniyet müdürü bulunur. Emniyet amirinin bir üst rütbesi 4. sınıf emniyet müdürüdür; 4. sınıf 2. sınıftan alttır. Başkomiserden sonra emniyet amiri rütbesi geldiği için son seçenek de yanlıştır. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
+     "l": 3,
+     "k": "3201 sayılı Emniyet Teşkilatı Kanunu m. 55"
     },
     {
      "q": "Komiser yardımcısı rütbesiyle göreve başlayan bir polis amiri, her seferinde bir üst rütbeye olmak üzere üç kez terfi etmiştir. Ulaştığı rütbe hangisidir?",
@@ -1049,13 +1051,14 @@
      "o": [
       "İl jandarma komutanlığı disiplin kurulu",
       "Belediye meclisi",
-      "Valinin başkanlığındaki il özel güvenlik komisyonu",
+      "Vali yardımcısı başkanlığındaki il özel güvenlik komisyonu",
       "Cumhuriyet başsavcılığı",
       "İl sağlık müdürlüğü"
      ],
      "a": 2,
-     "e": "Özel güvenlik hizmetleri İçişleri Bakanlığının ve valinin başkanlığındaki il özel güvenlik komisyonunun denetimine tabidir. Belediye meclisi veya savcılık bu izin ve denetim yetkisine sahip değildir.",
-     "l": 2
+     "e": "5188 sayılı Kanun m. 4'e göre özel güvenlik komisyonu, valinin görevlendireceği bir vali yardımcısının başkanlığında il emniyet müdürlüğü, il jandarma komutanlığı ve oda temsilcilerinden oluşur; özel güvenlik izinleri bu komisyonun kararı üzerine valinin izniyle verilir (m. 3) ve hizmetler İçişleri Bakanlığının denetimine tabidir. Belediye meclisi, savcılık veya disiplin kurulunun bu izin ve denetim yetkisi yoktur. Dayanak: 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun m. 3, m. 4.",
+     "l": 2,
+     "k": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun m. 3, m. 4"
     },
     {
      "q": "Kolluk görevlisi Selin, bir hırsızlık olayında şüpheliyi yakalayıp delilleri tutanağa bağlıyor. Mağdur ise Selin'den \"Bu adamın cezasını hemen siz verin.\" diye ısrar ediyor. Selin'in mağdura vereceği en doğru açıklama hangisidir?",
@@ -1197,7 +1200,7 @@
       "Muhtarlık – gönüllü hizmet"
      ],
      "a": 3,
-     "e": "Çarşı ve mahalle bekçileri Emniyet Genel Müdürlüğü bünyesinde, polisle birlikte önleyici kolluk hizmeti yürütür. Belediyeye bağlı değildirler; zabıta ile karıştırılmamalıdır. Asıl işleri suç işlenmesini önlemeye yönelik devriye ve gözetimdir.",
+     "e": "Belediye sınırları içindeki bu mahallede görev yapan çarşı ve mahalle bekçileri Emniyet Genel Müdürlüğü bünyesinde, polisle birlikte önleyici kolluk hizmeti yürütür (7245 sayılı Kanun m. 2'ye göre jandarma bünyesinde de bekçi istihdam edilebilir; ancak bekçilerin görevi adli değil önleyicidir). Belediyeye bağlı değildirler; zabıta ile karıştırılmamalıdır. Asıl işleri suç işlenmesini önlemeye yönelik devriye ve gözetimdir.",
      "l": 1
     },
     {
@@ -1620,7 +1623,7 @@
       "3. sınıf emniyet müdürü"
      ],
      "a": 2,
-     "e": "Polis amiri rütbeleri küçükten büyüğe komiser yardımcısı, komiser, başkomiser, emniyet amiri ve emniyet müdürü (4. sınıftan 1. sınıfa) şeklinde sıralanır. Başkomiserin ilk terfisi emniyet amirliğidir; ikinci terfisiyle emniyet müdürlüğünün en alt basamağı olan 4. sınıf emniyet müdürlüğüne ulaşılır. Emniyet amiri yalnız bir terfiyi karşılar. 1. sınıf emniyet müdürü en üst basamaktır; sınıf numarası büyüdükçe rütbe küçülür. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
+     "e": "Polis amiri rütbeleri küçükten büyüğe komiser yardımcısı, komiser, başkomiser, emniyet amiri ve emniyet müdürü (4. sınıftan 1. sınıfa), en üstte de sınıf üstü emniyet müdürü şeklinde sıralanır. Başkomiserin ilk terfisi emniyet amirliğidir; ikinci terfisiyle emniyet müdürlüğünün en alt basamağı olan 4. sınıf emniyet müdürlüğüne ulaşılır. Emniyet amiri yalnız bir terfiyi karşılar. 1. sınıf emniyet müdürü numaralı sınıfların en üstüdür; sınıf numarası büyüdükçe rütbe küçülür. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
      "l": 2,
      "k": "3201 sayılı Emniyet Teşkilatı Kanunu m. 55"
     },
@@ -1634,7 +1637,7 @@
       "Başkomiser – 2. sınıf emniyet müdürü"
      ],
      "a": 3,
-     "e": "Emniyet müdürlüğü rütbesi dört sınıftır ve sınıf numarası küçüldükçe rütbe büyür: 4. sınıf en alt, 1. sınıf en üst basamaktır. Bu nedenle 3. sınıf emniyet müdürünün bir altı 4. sınıf, bir üstü 2. sınıf emniyet müdürüdür. Yönü ters çeviren seçenek, numara büyüdükçe rütbenin yükseldiği yanılgısına dayanır. Emniyet amiri ise 4. sınıf emniyet müdürünün altındadır; 3. sınıfın doğrudan altı değildir. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
+     "e": "Emniyet müdürlüğü rütbesi dört sınıftır ve sınıf numarası küçüldükçe rütbe büyür: 4. sınıf en alt, 1. sınıf numaralı sınıfların en üstüdür (onun üstünde sınıf üstü emniyet müdürü vardır). Bu nedenle 3. sınıf emniyet müdürünün bir altı 4. sınıf, bir üstü 2. sınıf emniyet müdürüdür. Yönü ters çeviren seçenek, numara büyüdükçe rütbenin yükseldiği yanılgısına dayanır. Emniyet amiri ise 4. sınıf emniyet müdürünün altındadır; 3. sınıfın doğrudan altı değildir. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
      "l": 1,
      "k": "3201 sayılı Emniyet Teşkilatı Kanunu m. 55"
     },
@@ -1830,7 +1833,7 @@
       "Köyde işlenmiş bir yaralamada şüpheliyi yakalamak ve delil toplamak"
      ],
      "a": 4,
-     "e": "2803 sayılı Kanun jandarmanın görevlerini mülki, adli, askerî ve diğer görevler olarak gruplandırır. Adli görev, işlenmiş bir suçla ilgili olarak delil toplama, şüpheliyi yakalama ve tutanak düzenleme gibi işlemleri kapsar ve savcının talimatıyla yürütülür. Devriye, kontrol noktası ve düğün güvenliği suçu önlemeye yönelik mülki görevlerdir. Askerî kanunlarla verilen görevler ise ayrı bir grup olan askerî görevlerdir. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7.",
+     "e": "2803 sayılı Kanun jandarmanın görevlerini m. 7'de mülki, adli ve askerî görevler olarak gruplandırır. Adli görev, işlenmiş bir suçla ilgili olarak delil toplama, şüpheliyi yakalama ve tutanak düzenleme gibi işlemleri kapsar ve savcının talimatıyla yürütülür. Devriye, kontrol noktası ve düğün güvenliği suçu önlemeye yönelik mülki görevlerdir. Askerî kanunlarla verilen görevler ise ayrı bir grup olan askerî görevlerdir. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7.",
      "l": 1,
      "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7"
     },
@@ -1858,9 +1861,9 @@
       "Personelin askerî rütbe taşıması"
      ],
      "a": 2,
-     "e": "Jandarma silahlı, askerî nitelikte bir genel kolluk kuvvetidir: personeli askerî rütbe taşır ve askerî disipline tabidir. Ancak 2016'daki düzenlemeyle Türk Silahlı Kuvvetleriyle organik bağı kesilmiş, doğrudan İçişleri Bakanlığına bağlanmıştır. Türk Silahlı Kuvvetleri yalnızca Kara, Deniz ve Hava Kuvvetleri Komutanlıklarından oluşur; jandarma bunlardan biri değildir. Askerî niteliği ile İçişleri Bakanlığına bağlılığı birbirini dışlamaz. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3.",
+     "e": "Jandarma silahlı, askerî nitelikte bir genel kolluk kuvvetidir: personeli askerî rütbe taşır ve askerî disipline tabidir. Ancak 2016'daki düzenlemeyle Türk Silahlı Kuvvetleriyle organik bağı kesilmiş, doğrudan İçişleri Bakanlığına bağlanmıştır. Türk Silahlı Kuvvetleri yalnızca Kara, Deniz ve Hava Kuvvetleri Komutanlıklarından oluşur; jandarma bunlardan biri değildir. Askerî niteliği ile İçişleri Bakanlığına bağlılığı birbirini dışlamaz. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 4.",
      "l": 3,
-     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3"
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 4"
     },
     {
      "q": "Polis memuru Nazlı, Kayseri'de bir alışveriş merkezinin özel güvenlik görevlisinden, girişteki x-ray cihazında çantasında ruhsatsız tabanca bulunan bir kişinin tutulduğu bilgisini alıyor. Bu olayda özel güvenlik görevlisinin yaptığı ve yapacağı işlemlerle ilgili hangisi doğrudur?",
@@ -1883,12 +1886,12 @@
       "İl emniyet müdürü",
       "Cumhuriyet başsavcısı",
       "Belediye başkanı",
-      "Vali"
+      "Valinin görevlendireceği vali yardımcısı"
      ],
      "a": 4,
-     "e": "Kurum bünyesinde özel güvenlik birimi kurulması ya da hizmetin şirkete gördürülmesi, il özel güvenlik komisyonunun kararı ve valinin onayıyla olur. Bu komisyonun başkanı validir; vali yardımcısı da başkanlık görevini yürütebilir. İl emniyet müdürü ve il jandarma komutanı komisyonda üye olarak yer alabilir; ancak başkan değildir. Cumhuriyet başsavcısı adli görevler, belediye başkanı ise belediye hizmetleri bakımından yetkilidir. Dayanak: 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun m. 3.",
+     "e": "5188 sayılı Kanun m. 3'e göre kurum bünyesinde özel güvenlik birimi kurulması ya da hizmetin şirkete gördürülmesi, özel güvenlik komisyonunun kararı üzerine valinin iznine bağlıdır. M. 4'e göre bu komisyonun başkanı, valinin görevlendireceği bir vali yardımcısıdır. İl emniyet müdürlüğü ve il jandarma komutanlığı komisyonda üye olarak temsil edilir; başkan değildir. Cumhuriyet başsavcısı adli görevler, belediye başkanı ise belediye hizmetleri bakımından yetkilidir. Dayanak: 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun m. 3, m. 4.",
      "l": 1,
-     "k": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun m. 3"
+     "k": "5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun m. 3, m. 4"
     },
     {
      "q": "Polis Vazife ve Salahiyet Kanunu'nun polisin görevini tanımlayan ilk maddesinde aşağıdakilerden hangisi doğrudan yer almaz?",
@@ -1942,7 +1945,7 @@
       "5"
      ],
      "a": 3,
-     "e": "Polis amiri rütbeleri küçükten büyüğe komiser yardımcısı, komiser, başkomiser, emniyet amiri, 4. sınıf, 3. sınıf, 2. sınıf ve 1. sınıf emniyet müdürüdür. Komiserden başlayınca terfiler sırasıyla başkomiser, emniyet amiri, 4. sınıf, 3. sınıf, 2. sınıf ve 1. sınıf emniyet müdürüdür; toplam 6 terfi eder. Emniyet müdürlüğünün dört sınıf olduğu unutulursa daha az sayı bulunur; komiser yardımcısından başlanmış gibi sayılırsa 7 çıkar. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
+     "e": "Polis amiri rütbeleri küçükten büyüğe komiser yardımcısı, komiser, başkomiser, emniyet amiri, 4. sınıf, 3. sınıf, 2. sınıf ve 1. sınıf emniyet müdürü, en üstte de sınıf üstü emniyet müdürüdür. Komiserden başlayınca terfiler sırasıyla başkomiser, emniyet amiri, 4. sınıf, 3. sınıf, 2. sınıf ve 1. sınıf emniyet müdürüdür; toplam 6 terfi eder. Emniyet müdürlüğünün dört sınıf olduğu unutulursa daha az sayı bulunur; komiser yardımcısından başlanmış gibi sayılırsa 7 çıkar. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
      "l": 3,
      "k": "3201 sayılı Emniyet Teşkilatı Kanunu m. 55"
     },
@@ -2149,10 +2152,10 @@
       "Millî İstihbarat Teşkilatı, Emniyet Genel Müdürlüğüne bağlı bir istihbarat dairesidir.",
       "Emniyet Genel Müdürlüğü İçişleri Bakanlığına bağlıdır.",
       "Polis Akademisi polis amiri ve memuru yetiştirir.",
-      "Çarşı ve mahalle bekçileri emniyet teşkilatı bünyesinde görev yapar."
+      "Çarşı ve mahalle bekçileri emniyet ve jandarma teşkilatları bünyesinde görev yapar."
      ],
      "a": 1,
-     "e": "Millî İstihbarat Teşkilatı bağımsız bir istihbarat kurumudur ve Cumhurbaşkanlığına bağlıdır; Emniyet Genel Müdürlüğünün bir birimi değildir ve kolluk kuvveti de sayılmaz. Emniyet teşkilatının kendi istihbarat birimleri vardır, ancak bunlar MİT değildir. Diğer ifadeler doğrudur: EGM İçişleri Bakanlığına bağlıdır, Polis Akademisi personel yetiştirir, bekçiler emniyet bünyesindedir ve il emniyet müdürü vali adına görev yapar. Dayanak: 2937 sayılı Devlet İstihbarat Hizmetleri ve Millî İstihbarat Teşkilatı Kanunu.",
+     "e": "Millî İstihbarat Teşkilatı bağımsız bir istihbarat kurumudur ve Cumhurbaşkanlığına bağlıdır; Emniyet Genel Müdürlüğünün bir birimi değildir ve kolluk kuvveti de sayılmaz. Emniyet teşkilatının kendi istihbarat birimleri vardır, ancak bunlar MİT değildir. Diğer ifadeler doğrudur: EGM İçişleri Bakanlığına bağlıdır, Polis Akademisi personel yetiştirir, bekçiler 7245 sayılı Kanun m. 2 uyarınca emniyet ve jandarma bünyesinde istihdam edilir ve il emniyet müdürü vali adına görev yapar. Dayanak: 2937 sayılı Devlet İstihbarat Hizmetleri ve Millî İstihbarat Teşkilatı Kanunu.",
      "l": 2,
      "k": "2937 sayılı Devlet İstihbarat Hizmetleri ve Millî İstihbarat Teşkilatı Kanunu"
     },
@@ -2166,9 +2169,9 @@
       "Polis İçişleri Bakanlığına, jandarma Millî Savunma Bakanlığına bağlıdır."
      ],
      "a": 2,
-     "e": "Polis teşkilatı silahlı ancak sivil bir kolluk kuvvetidir; personeli kamu görevlisi statüsünde polis memuru ve polis amiridir. Jandarma ise silahlı ve askerî nitelikte genel kolluktur; personeli askerî rütbe taşır ve askerî disipline tabidir. İkisi de silahlıdır ve İçişleri Bakanlığına bağlıdır. Her ikisi de kendi sorumluluk alanında hem önleyici hem adli görev yapar; adli işlemleri birbirine devretmeleri söz konusu değildir. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3.",
+     "e": "Polis teşkilatı silahlı ancak sivil bir kolluk kuvvetidir; personeli kamu görevlisi statüsünde polis memuru ve polis amiridir. Jandarma ise silahlı ve askerî nitelikte genel kolluktur; personeli askerî rütbe taşır ve askerî disipline tabidir. İkisi de silahlıdır ve İçişleri Bakanlığına bağlıdır. Her ikisi de kendi sorumluluk alanında hem önleyici hem adli görev yapar; adli işlemleri birbirine devretmeleri söz konusu değildir. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu.",
      "l": 2,
-     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3"
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu"
     },
     {
      "q": "İlçe merkezinde bir gece kulübünde çıkan kavgada iki kişi yaralanıyor. Olay yerine ilk ulaşan bekçiler tarafları ayırmış, polis ekibi de birkaç dakika sonra gelmiştir. Bu aşamadan sonra olayın yürütülmesi ile ilgili aşağıdakilerden hangisi doğrudur?",
@@ -2215,14 +2218,14 @@
     {
      "q": "Bir köy yolunda trafik kazası nedeniyle yol kapanmıştır. Olay yerine gelen jandarma ekibi trafiği düzenlerken kazada bir sürücünün alkollü olduğu ve bir yayayı yaraladığı anlaşılıyor. Ekibin yürüttüğü görevlerin niteliği hangisinde doğru verilmiştir?",
      "o": [
-      "Kaza köy yolunda olduğundan her iki işlem de diğer görevler grubuna girer ve savcıya bildirilmez.",
+      "Kaza köy yolunda olduğundan olay muhtara bırakılır ve savcıya bildirilmez.",
       "Her iki işlem de yalnız adli görevdir.",
       "Her iki işlem de askerî görev niteliğindedir.",
       "Trafiği düzenlemek adli, delil toplamak mülki görevdir.",
       "Trafiği düzenlemek mülki (idari), yaralamaya ilişkin delil toplamak adli görevdir."
      ],
      "a": 4,
-     "e": "Jandarmanın görevleri mülki, adli, askerî ve diğer görevler olarak ayrılır. Yolun trafiğe açılması ve trafiğin düzenlenmesi kamu düzenini korumaya yönelik önleyici, yani mülki bir görevdir. Alkollü sürücünün yayayı yaralaması ise işlenmiş bir suçtur; buna ilişkin delil toplama, tutanak düzenleme ve savcıya bildirim adli görevdir. Aynı olayda iki görev türü birlikte yürütülebilir; olayın köy yolunda geçmesi niteliği değiştirmez. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7.",
+     "e": "2803 sayılı Kanun m. 7'ye göre jandarmanın görevleri mülki, adli ve askerî görevler olarak ayrılır. Yolun trafiğe açılması ve trafiğin düzenlenmesi kamu düzenini korumaya yönelik önleyici, yani mülki bir görevdir. Alkollü sürücünün yayayı yaralaması ise işlenmiş bir suçtur; buna ilişkin delil toplama, tutanak düzenleme ve savcıya bildirim adli görevdir. Aynı olayda iki görev türü birlikte yürütülebilir; olayın köy yolunda geçmesi niteliği değiştirmez ve suçun savcıya bildirilmesi gerekir; muhtarın bu konuda yetkisi yoktur. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7.",
      "l": 3,
      "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7"
     },
@@ -2302,11 +2305,11 @@
       "Mahalle muhtarının tercihine göre",
       "Olay yerine önce hangi ekip ulaşırsa ona göre",
       "Olayın türüne göre polis ile jandarmanın kendi aralarında yaptığı anlaşmayla",
-      "Mülki idare amirliklerinin kanuna dayanan kararlarıyla",
+      "Vali veya kaymakam başkanlığındaki komisyonun kararı ve İçişleri Bakanının onayıyla",
       "Cumhuriyet savcısının her olay için ayrı ayrı vereceği kararla"
      ],
      "a": 3,
-     "e": "Polis ve jandarma sorumluluk alanlarının genel çerçevesi kanunla çizilir: polis belediye sınırları içinde, jandarma polis sorumluluk alanı dışında görev yapar. Ancak sınırların ayrıntısı her yerin özel durumuna göre mülki idare kararlarıyla belirlenir; bu nedenle mutlak cümlelere dikkat etmek gerekir. Olay yerine önce ulaşan ekip, muhtarın tercihi ya da kurumların kendi anlaşması sorumluluk alanını belirlemez. Savcı ise yalnız adli görevlerde talimat verir. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 10.",
+     "e": "2803 sayılı Kanun m. 10'a göre genel kural olarak polis il ve ilçe belediye sınırları içinde, jandarma bunun dışında kalan veya polis teşkilatı bulunmayan yerlerde görev yapar. Sorumluluk alanlarının ayrıntılı sınırları ise ilçelerde kaymakam, illerde vali veya görevlendireceği vali yardımcısı başkanlığında jandarma ve emniyet temsilcilerinin katıldığı bir komisyonca belirlenir; kararlar İçişleri Bakanının onayıyla yürürlüğe girer ve harita veya kroki üzerinde gösterilir. Olay yerine önce ulaşan ekip, muhtarın tercihi ya da kurumların kendi anlaşması sorumluluk alanını belirlemez. Savcı ise yalnız adli görevlerde talimat verir. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 10.",
      "l": 3,
      "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 10"
     },
@@ -2474,9 +2477,9 @@
       "I, II ve III"
      ],
      "a": 3,
-     "e": "Üç genel kolluk kuvveti de İçişleri Bakanlığına bağlıdır; ancak nitelikleri farklıdır. Emniyet Genel Müdürlüğü silahlı fakat sivil bir kolluk kuvvetidir. Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı ise silahlı ve askerî nitelikte genel kolluk kuvvetleridir; personelleri askerî rütbe taşır ve askerî disipline tabidir. Bu nedenle doğru cevap II ve III'tür. Yalnız II'yi seçmek Sahil Güvenliğin askerî niteliğini gözden kaçırmaktır. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3; 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu.",
+     "e": "Üç genel kolluk kuvveti de İçişleri Bakanlığına bağlıdır; ancak nitelikleri farklıdır. Emniyet Genel Müdürlüğü silahlı fakat sivil bir kolluk kuvvetidir. Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı ise silahlı ve askerî nitelikte genel kolluk kuvvetleridir; personelleri askerî rütbe taşır ve askerî disipline tabidir. Bu nedenle doğru cevap II ve III'tür. Yalnız II'yi seçmek Sahil Güvenliğin askerî niteliğini gözden kaçırmaktır. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu; 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu.",
      "l": 1,
-     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3; 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu"
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu; 2692 sayılı Sahil Güvenlik Komutanlığı Kanunu"
     },
     {
      "q": "Çarşı ve mahalle bekçileri ile ilgili aşağıdaki ifadeler veriliyor:\nI. Görev alanlarında kimlik sorabilirler.\nII. Yakaladıkları şüpheli hakkında gözaltı kararı verebilirler.\nIII. Suçüstü hâlinde yakalama yapabilirler.\nBu ifadelerden hangileri doğrudur?",
@@ -2544,9 +2547,9 @@
       "Jandarma sivil bir kurum hâline getirilmiş, rütbe sistemi tamamen kaldırılarak memur kadrolarına geçilmiştir."
      ],
      "a": 0,
-     "e": "2016'daki düzenlemelerle Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı, Türk Silahlı Kuvvetleriyle organik bağı kesilerek doğrudan İçişleri Bakanlığına bağlanmıştır. Ancak bu değişiklik jandarmanın askerî niteliğini ortadan kaldırmamıştır: jandarma hâlâ silahlı ve askerî nitelikte bir genel kolluk kuvvetidir, personeli askerî rütbe taşır. Jandarma kaldırılmamış, Millî Savunma Bakanlığına da bağlanmamıştır. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3.",
+     "e": "2016'daki düzenlemelerle Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı, Türk Silahlı Kuvvetleriyle organik bağı kesilerek doğrudan İçişleri Bakanlığına bağlanmıştır. Ancak bu değişiklik jandarmanın askerî niteliğini ortadan kaldırmamıştır: jandarma hâlâ silahlı ve askerî nitelikte bir genel kolluk kuvvetidir, personeli askerî rütbe taşır. Jandarma kaldırılmamış, Millî Savunma Bakanlığına da bağlanmamıştır. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 4.",
      "l": 3,
-     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 3"
+     "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 4"
     },
     {
      "q": "Jandarma uzman çavuşu Ali, izin günü il merkezindeki bir caddede bir kişinin dükkân camını kırıp içeriden eşya çaldığını görüyor ve kaçan şüpheliyi yakalıyor. Ali'nin bundan sonra yapması gereken hangisidir?",
@@ -2894,7 +2897,7 @@
       "6"
      ],
      "a": 3,
-     "e": "Polis amiri rütbeleri komiser yardımcısı, komiser, başkomiser ve emniyet amiri ile dört sınıflı emniyet müdürlüğünden (4., 3., 2. ve 1. sınıf) oluşur. İlk dört rütbe ile emniyet müdürlüğünün dört sınıfı toplandığında 8 basamak elde edilir. Emniyet müdürlüğü tek basamak sayılırsa 5 bulunur; bu, sınıfların ayrı rütbe olduğunun gözden kaçırılmasından kaynaklanır. Polis memurluğu amir rütbesi olmadığından sayıma katılmaz. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
+     "e": "Polis amiri rütbeleri komiser yardımcısı, komiser, başkomiser ve emniyet amiri ile dört sınıflı emniyet müdürlüğünden (4., 3., 2. ve 1. sınıf) oluşur. İlk dört rütbe ile emniyet müdürlüğünün dört sınıfı toplandığında 8 basamak elde edilir. Emniyet müdürlüğü tek basamak sayılırsa 5 bulunur; bu, sınıfların ayrı rütbe olduğunun gözden kaçırılmasından kaynaklanır. Soru 1. sınıf emniyet müdürlüğünde durduğu için en üstteki sınıf üstü emniyet müdürlüğü sayılmaz; o da eklenirse 9 olur. Polis memurluğu amir rütbesi olmadığından sayıma katılmaz. Dayanak: 3201 sayılı Emniyet Teşkilatı Kanunu m. 55.",
      "l": 2,
      "k": "3201 sayılı Emniyet Teşkilatı Kanunu m. 55"
     },
@@ -3072,11 +3075,11 @@
       "Her ikisi de adli görevdir.",
       "Her ikisi de mülki görevdir.",
       "Devriye mülki görev, delil toplama adli görevdir.",
-      "Devriye askerî görev, delil toplama ise kanunlarla verilen diğer görevler grubundadır.",
+      "Devriye askerî görev, delil toplama ise mülki görevdir.",
       "Devriye adli görev, delil toplama mülki görevdir."
      ],
      "a": 2,
-     "e": "Jandarmanın görevleri mülki, adli, askerî ve diğer görevler olarak dört gruba ayrılır. Suç işlenmeden önce hırsızlıkları önlemeye yönelik devriye, emniyet ve asayişi sağlamaya ilişkin mülki görevdir. Geçen hafta işlenmiş hırsızlığa ilişkin delil toplamak ise işlenmiş suçun aydınlatılmasına yönelik adli görevdir ve savcının talimatıyla yürütülür. Ayrımın anahtarı zamandır: suçtan önce mülki, suçtan sonra adli görev söz konusudur. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7.",
+     "e": "2803 sayılı Kanun m. 7'ye göre jandarmanın görevleri mülki, adli ve askerî görevler olarak üç gruba ayrılır. Suç işlenmeden önce hırsızlıkları önlemeye yönelik devriye, emniyet ve asayişi sağlamaya ilişkin mülki görevdir. Geçen hafta işlenmiş hırsızlığa ilişkin delil toplamak ise işlenmiş suçun aydınlatılmasına yönelik adli görevdir ve savcının talimatıyla yürütülür. Ayrımın anahtarı zamandır: suçtan önce mülki, suçtan sonra adli görev söz konusudur. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7.",
      "l": 1,
      "k": "2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 7"
     },
@@ -3214,7 +3217,7 @@
     ],
     [
      "Gözaltı",
-     "Gözaltı, yakalanan kişinin soruşturmanın gerektirdiği hâllerde Cumhuriyet savcısının emriyle hâkim önüne çıkarılıncaya kadar özgürlüğünün kısıtlanmasıdır. Gözaltı, yakalamadan daha ağır bir tedbirdir ve yasal süreleri aşamaz. Kişi gözaltı süresi bitmeden hâkim önüne çıkarılır ya da serbest bırakılır."
+     "Gözaltı, yakalanan kişinin soruşturmanın gerektirdiği hâllerde kural olarak Cumhuriyet savcısının emriyle hâkim önüne çıkarılıncaya kadar özgürlüğünün kısıtlanmasıdır; CMK m.91/4'te sayılan suçlarda suçüstü hâliyle sınırlı olarak kolluk amiri de 24 saate (toplu suçta 48 saate) kadar gözaltı kararı verebilir. Gözaltı, yakalamadan daha ağır bir tedbirdir ve yasal süreleri aşamaz. Kişi gözaltı süresi bitmeden hâkim önüne çıkarılır ya da serbest bırakılır."
     ],
     [
      "Arama ve el koyma",
@@ -3238,7 +3241,7 @@
     "İdari görevde mülki amir, adli görevde Cumhuriyet savcısı yetkilidir.",
     "Soruşturmanın yöneticisi Cumhuriyet savcısıdır.",
     "Suçüstünde herkes geçici yakalama yapabilir.",
-    "Gözaltı için Cumhuriyet savcısının emri gerekir.",
+    "Gözaltı kural olarak Cumhuriyet savcısının emriyle olur; CMK m.91/4'teki suçlarda suçüstü hâlinde kolluk amiri 24 (toplu suçta 48) saate kadar gözaltı kararı verebilir.",
     "Aramada kural hâkim kararıdır.",
     "Koruma tedbirleri: kanunilik, gereklilik, ölçülülük.",
     "Zor kullanma kademelidir; silah son çaredir.",
@@ -3363,16 +3366,16 @@
      "l": 2
     },
     {
-     "q": "Yakalanan kişinin gözaltına alınmasına kim karar verir?",
+     "q": "Yakalanan kişinin gözaltına alınmasına kural olarak kim karar verir?",
      "o": [
-      "Kolluk amiri",
+      "Şüphelinin avukatı",
       "Mağdur",
       "Cumhuriyet savcısı",
       "Mülki amir",
       "Belediye başkanı"
      ],
      "a": 2,
-     "e": "Yakalanan kişinin gözaltına alınması Cumhuriyet savcısının emriyle olur.",
+     "e": "CMK m. 91'e göre yakalanan kişinin gözaltına alınmasına kural olarak Cumhuriyet savcısı karar verir. CMK m. 91/4'te sayılan bazı suçlarda yalnız suçüstü hâlinde kolluk amirine tanınan sınırlı yetki istisnadır.",
      "l": 2
     },
     {
@@ -4950,16 +4953,16 @@
      "l": 2
     },
     {
-     "q": "Bir yaralama olayında yakalanan Orhan'ı karakola getiren ekip, Orhan'ın gözaltına alınıp alınmayacağına kendi aralarında karar vermek ister. Bu konuda karar yetkisi kime aittir?",
+     "q": "Bir yaralama olayında yakalanan Orhan'ı karakola getiren ekip, Orhan'ın gözaltına alınıp alınmayacağına kendi aralarında karar vermek ister. Bu konuda kural olarak karar yetkisi kime aittir?",
      "o": [
-      "Karakol komiserine",
+      "Mağdura",
       "Cumhuriyet savcısına",
       "İlçe emniyet müdürüne",
       "Kaymakama",
-      "Ekip amirine"
+      "Belediye başkanına"
      ],
      "a": 1,
-     "e": "Yakalanan kişinin gözaltına alınmasına Cumhuriyet savcısı karar verir. Kolluk amirleri ve mülki amirler gözaltı kararı veremez; kolluk, yakalamayı savcıya bildirip onun talimatını uygular.",
+     "e": "Yakalanan kişinin gözaltına alınmasına kural olarak Cumhuriyet savcısı karar verir; kolluk yakalamayı savcıya bildirip onun talimatını uygular. Mülki amirler gözaltı kararı veremez. Kolluk amirinin CMK m. 91/4'teki yetkisi yalnız suçüstü hâli ve sayılan suçlarla sınırlı bir istisnadır; ekip kendi aralarında karar veremez.",
      "l": 2
     },
     {
@@ -6286,7 +6289,7 @@
       "Kural olarak yasaktır; ancak suçüstü ve gecikmede sakınca gibi kanuni istisnalar vardır"
      ],
      "a": 4,
-     "e": "CMK m. 118'e göre konut, işyeri ve kamuya açık olmayan kapalı alanlarda gece vakti arama yapılamaz. Ancak suçüstü hâli, gecikmesinde sakınca bulunan hâl ya da yakalama emri veya tutuklama kararıyla aranan ya da tutukevinden veya ceza infaz kurumundan kaçan kişinin yeniden yakalanması amacıyla gece de arama yapılabilir. Yasak işyerlerini de kapsar; kolluk amirinin emri ise konutta arama için zaten yetki vermez. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 118.",
+     "e": "CMK m. 118'e göre konutta, işyerinde veya diğer kapalı yerlerde gece vaktinde arama yapılamaz. Ancak suçüstü veya gecikmesinde sakınca bulunan hâller ile yakalanmış veya gözaltına alınmış olup da firar eden kişinin ya da tutuklu veya hükümlünün tekrar yakalanması amacıyla yapılan aramalarda bu yasak uygulanmaz. Yasak işyerlerini de kapsar; kolluk amirinin emri ise konutta arama için zaten yetki vermez. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 118.",
      "l": 2,
      "k": "5271 sayılı CMK m. 118"
     },
@@ -6314,7 +6317,7 @@
       "Ancak kardeşin rızasıyla aranabilir"
      ],
      "a": 1,
-     "e": "CMK m. 118, gece arama yasağını; suçüstü, gecikmesinde sakınca ve tutukevinden ya da ceza infaz kurumundan kaçan kişinin yeniden yakalanması hâllerinde uygulamaz. Sinan firari hükümlü olduğundan ve ihbar ani hareket gerektirdiğinden savcının yazılı emriyle gece arama yapılabilir. Suçüstü hâlinin bulunmaması istisnayı ortadan kaldırmaz; rıza ya da ağır ceza mahkemesi kararı gibi ek şartlar kanunda aranmaz. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 118.",
+     "e": "CMK m. 118, gece arama yasağını; suçüstü, gecikmesinde sakınca bulunan hâller ile yakalanmış veya gözaltına alınmış olup da firar eden kişinin ya da tutuklu veya hükümlünün tekrar yakalanması amacıyla yapılan aramalarda uygulamaz. Sinan firari hükümlü olduğundan savcının yazılı emriyle gece arama yapılabilir. Suçüstü hâlinin bulunmaması istisnayı ortadan kaldırmaz; rıza ya da ağır ceza mahkemesi kararı gibi ek şartlar kanunda aranmaz. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 118.",
      "l": 3,
      "k": "5271 sayılı CMK m. 118"
     },
@@ -6644,13 +6647,13 @@
      "q": "Başka bir ildeki sulh ceza hâkimliğince hakkında yakalama emri düzenlenmiş olan Erhan, Kars'ta yapılan genel bilgi toplama sırasında saat 10.00'da yakalanıyor. Yetkili hâkimin önüne bu süre içinde çıkarılması mümkün değildir. Kolluğun izleyeceği yol hangisidir?",
      "o": [
       "Erhan hakkında yeni bir gözaltı kararı için mülki amire başvurmak",
-      "En geç 24 saatte yetkili, olmazsa en yakın sulh ceza hâkimine çıkarmak",
+      "En geç 24 saatte yetkili hâkime çıkarmak; mümkün değilse aynı sürede SEGBİS ile yetkili hâkimce sorgusunu sağlamak",
       "Erhan'ı yetkili hâkimliğin bulunduğu ile götürünceye kadar süre sınırı olmaksızın nezarethanede tutmak",
       "Erhan'ı dört gün süreyle gözaltında tutup sonra adliyeye sevk etmek",
       "Erhan'ı yakalama emrini düzenleyen hâkimlik onaylayıncaya kadar serbest bırakmak"
      ],
      "a": 1,
-     "e": "CMK m. 94'e göre yakalama emri üzerine yakalanan şüpheli veya sanık en geç yirmi dört saat içinde yetkili hâkim veya mahkeme önüne çıkarılır; bu mümkün olmuyorsa aynı süre içinde en yakın sulh ceza hâkimi önüne götürülür. Böylece yakalama emriyle yakalanan kişi süresiz tutulmaz. Dört günlük süre toplu suçlarda gözaltının üst sınırıdır, bu olayla ilgisi yoktur; kişinin kendiliğinden serbest bırakılması da yakalama emrinin amacını boşa çıkarır. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 94.",
+     "e": "CMK m. 94'e göre yakalama emri üzerine yakalanan şüpheli veya sanık en geç yirmi dört saat içinde yetkili hâkim veya mahkeme önüne çıkarılır; bu mümkün olmuyorsa aynı süre içinde yakalandığı yer adliyesinde ses ve görüntü nakli sistemi (SEGBİS) kullanılarak yetkili hâkim veya mahkemece sorgusu ya da ifadesi yapılır. Böylece yakalama emriyle yakalanan kişi süresiz tutulmaz. Dört günlük süre toplu suçlarda gözaltının üst sınırıdır, bu olayla ilgisi yoktur; kişinin kendiliğinden serbest bırakılması da yakalama emrinin amacını boşa çıkarır. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 94.",
      "l": 3,
      "k": "5271 sayılı CMK m. 94"
     },
@@ -6734,9 +6737,9 @@
       "Mağdura önce şüphelinin fotoğrafını gösterip ardından teşhis yaptırmak"
      ],
      "a": 0,
-     "e": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği'ne göre teşhis, şüphelinin yaş, boy, dış görünüş ve giyim bakımından benzer özellikteki kişiler arasına konulmasıyla yapılır ve sonuç tutanağa geçirilir. Şüphelinin tek başına ya da kelepçeli gösterilmesi, önceden fotoğrafının gösterilmesi teşhis edeni yönlendirir ve sonucun güvenilirliğini ortadan kaldırır. Yüz yüze konuşturma tanığı baskı altına sokabilir; sözlü bildirim de belgelendirme ilkesine aykırıdır. Dayanak: Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği.",
+     "e": "Yerleşik uygulamaya göre teşhis, şüphelinin yaş, boy, dış görünüş ve giyim bakımından benzer özellikteki kişiler arasına konulmasıyla yapılır ve sonuç tutanağa geçirilir. Şüphelinin tek başına ya da kelepçeli gösterilmesi, önceden fotoğrafının gösterilmesi teşhis edeni yönlendirir ve sonucun güvenilirliğini ortadan kaldırır. Yüz yüze konuşturma tanığı baskı altına sokabilir; sözlü bildirim de belgelendirme ilkesine aykırıdır. Dayanak: Teşhis işlemine ilişkin yerleşik yargı uygulaması.",
      "l": 2,
-     "k": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği"
+     "k": "Teşhis işlemine ilişkin yerleşik yargı uygulaması"
     },
     {
      "q": "Şüphelinin yakalanamadığı bir dolandırıcılık olayında mağdur Nermin Hanım'a fotoğraf üzerinden teşhis yaptırılacaktır. Polis memuru Oğuz, sistemden yalnızca şüphelinin vesikalık fotoğrafını çıkarıp Nermin Hanım'a \"Bu adam mı?\" diye soruyor. Bu işlemle ilgili hangisi doğrudur?",
@@ -6748,9 +6751,9 @@
       "Mağdur fotoğrafı tanıdığı sürece işlem hukuka tamamen uygundur"
      ],
      "a": 2,
-     "e": "Fotoğraf üzerinden teşhis mümkündür; ancak canlı teşhiste olduğu gibi şüphelinin fotoğrafı, benzer özellikteki başka kişilerin fotoğraflarıyla birlikte gösterilmelidir. Tek fotoğraf gösterip \"Bu mu?\" diye sormak telkin edici bir yöntemdir ve teşhisin delil değerini zayıflatır, yanlış kişinin suçlanmasına yol açabilir. Fotoğrafla teşhis kolluk tarafından yapılabilir; şüphelinin rızası şartı yoktur. Sonuç mutlaka tutanağa bağlanır. Dayanak: Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği.",
+     "e": "Fotoğraf üzerinden teşhis mümkündür; ancak canlı teşhiste olduğu gibi şüphelinin fotoğrafı, benzer özellikteki başka kişilerin fotoğraflarıyla birlikte gösterilmelidir. Tek fotoğraf gösterip \"Bu mu?\" diye sormak telkin edici bir yöntemdir ve teşhisin delil değerini zayıflatır, yanlış kişinin suçlanmasına yol açabilir. Fotoğrafla teşhis kolluk tarafından yapılabilir; şüphelinin rızası şartı yoktur. Sonuç mutlaka tutanağa bağlanır. Dayanak: Teşhis işlemine ilişkin yerleşik yargı uygulaması.",
      "l": 3,
-     "k": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği"
+     "k": "Teşhis işlemine ilişkin yerleşik yargı uygulaması"
     },
     {
      "q": "On bir yaşındaki Efe'nin, bir markette rafların arasından çikolata ve oyuncak çaldığı kamera kayıtlarıyla belirleniyor. Olaya gelen polis memuru Melike için hukuki durum hangisidir?",
@@ -7280,9 +7283,9 @@
       "Şiddet uygulayanı konuttan uzaklaştırma tedbiri alıp ertesi iş günü hâkim onayına sunmak"
      ],
      "a": 4,
-     "e": "6284 sayılı Kanun'a göre gecikmesinde sakınca bulunan hâllerde şiddet uygulayan hakkında konuttan uzaklaştırma gibi bazı koruyucu ve önleyici tedbirler kolluk amirince de alınabilir; kolluk amirinin kararı en geç ertesi iş günü hâkimin onayına sunulur, onaylanmazsa kendiliğinden kalkar. Tedbir için şiddetin ispatına yönelik delil veya belge aranmaz. Sabaha kadar beklemek mağduru tehlikeye atar; dört günlük gözaltı toplu suçlara ilişkin bir süredir ve kolluk kendi başına gözaltı kararı veremez. Dayanak: 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun.",
+     "e": "6284 sayılı Kanun'a göre gecikmesinde sakınca bulunan hâllerde şiddet uygulayan hakkında konuttan uzaklaştırma gibi bazı koruyucu ve önleyici tedbirler kolluk amirince de alınabilir; kolluk amirinin kararı en geç ertesi iş günü hâkimin onayına sunulur, yirmi dört saat içinde onaylanmazsa kendiliğinden kalkar. Tedbir için şiddetin ispatına yönelik delil veya belge aranmaz. Sabaha kadar beklemek mağduru tehlikeye atar; dört günlük gözaltı toplu suçlara ilişkin bir süredir ve tehdit iddiası tek başına böyle bir özgürlük kısıtlamasını haklı kılmaz. Dayanak: 6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun m. 5.",
      "l": 3,
-     "k": "6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun"
+     "k": "6284 sayılı Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun m. 5"
     },
     {
      "q": "6284 sayılı Kanun kapsamında şiddet mağduru için koruyucu tedbir kararı verilmesinde delil durumu bakımından aşağıdakilerden hangisi doğrudur?",
@@ -7462,7 +7465,7 @@
       "Özel güvenlik görevlisi gözaltı kararı verebilir"
      ],
      "a": 2,
-     "e": "CMK m. 90 suçüstü hâlinde herkese geçici yakalama yetkisi tanır; ancak bu yetki kişiyi derhâl kolluğa teslim etmek amacıyla sınırlıdır. Yakalayan kişi şüpheliyi kendi takdirine göre tutamaz, cezalandıramaz. Altı saat depoya kilitlemek geçici yakalamanın sınırlarını aşar ve kişiyi hürriyetinden yoksun kılma suçunu oluşturabilir. Market sahibinin izni bu sonucu değiştirmez. Gözaltı kararı yalnızca Cumhuriyet savcısının emriyle verilir; özel güvenlik bu yetkiye sahip değildir. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 90.",
+     "e": "CMK m. 90 suçüstü hâlinde herkese geçici yakalama yetkisi tanır; ancak bu yetki kişiyi derhâl kolluğa teslim etmek amacıyla sınırlıdır. Yakalayan kişi şüpheliyi kendi takdirine göre tutamaz, cezalandıramaz. Altı saat depoya kilitlemek geçici yakalamanın sınırlarını aşar ve kişiyi hürriyetinden yoksun kılma suçunu oluşturabilir. Market sahibinin izni bu sonucu değiştirmez. Gözaltı kararı kural olarak Cumhuriyet savcısınca verilir; özel güvenlik görevlisinin böyle bir yetkisi yoktur. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 90.",
      "l": 1,
      "k": "5271 sayılı CMK m. 90"
     },
@@ -7770,7 +7773,7 @@
       "Mülki amir"
      ],
      "a": 3,
-     "e": "CMK m. 91'e göre gözaltına alma kararı da, toplu olarak işlenen suçlarda gözaltı süresinin her defasında bir günü geçmemek üzere uzatılması kararı da Cumhuriyet savcısı tarafından yazılı olarak verilir. Uzatma kararına karşı kişi ve yakınları sulh ceza hâkimine başvurabilir. Kolluk amiri, mülki amir veya emniyet müdürü gözaltı ve uzatma kararı veremez; baro başkanının da böyle bir yetkisi yoktur. Kolluk yalnızca gerekçeli talepte bulunabilir ve kararı uygular. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 91.",
+     "e": "CMK m. 91'e göre gözaltına alma kararı da, toplu olarak işlenen suçlarda gözaltı süresinin her defasında bir günü geçmemek üzere uzatılması kararı da Cumhuriyet savcısı tarafından yazılı olarak verilir. Uzatma kararına karşı kişi ve yakınları sulh ceza hâkimine başvurabilir. Kolluk amiri, mülki amir veya emniyet müdürü uzatma kararı veremez (kolluk amirinin CMK m. 91/4'teki suçüstüne özgü sınırlı gözaltı yetkisi uzatma yetkisi değildir); baro başkanının da böyle bir yetkisi yoktur. Kolluk yalnızca gerekçeli talepte bulunabilir ve kararı uygular. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 91.",
      "l": 1,
      "k": "5271 sayılı CMK m. 91"
     },
@@ -7952,7 +7955,7 @@
       "Kişi kendiliğinden geldiği için hiçbir işlem yapmadan evine göndermek"
      ],
      "a": 1,
-     "e": "Suç işlediğini beyan ederek teslim olan kişi bakımından kolluk, kişiyi güvenli biçimde kontrol altına alır, beyanını tutanağa geçirir ve CMK m. 161 uyarınca olayı derhâl Cumhuriyet savcısına bildirir; gözaltına alınıp alınmayacağına savcı karar verir. Kişinin kendiliğinden gelmesi işlem yapılmamasını gerektirmez. Kolluk soruşturmayı kendisi sonuçlandıramaz; gözaltı kararı da kolluğa ait değildir ve süre olaya göre belirlenir. Kasten yaralamada şikâyet şartı da her zaman aranmaz. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 90 ve m. 161.",
+     "e": "Suç işlediğini beyan ederek teslim olan kişi bakımından kolluk, kişiyi güvenli biçimde kontrol altına alır, beyanını tutanağa geçirir ve CMK m. 161 uyarınca olayı derhâl Cumhuriyet savcısına bildirir; gözaltına alınıp alınmayacağına savcı karar verir. Kişinin kendiliğinden gelmesi işlem yapılmamasını gerektirmez. Kolluk soruşturmayı kendisi sonuçlandıramaz; suçüstü bulunmadığından gözaltı kararı da kolluğa ait değildir ve süre olaya göre belirlenir. Kasten yaralamada şikâyet şartı da her zaman aranmaz. Dayanak: 5271 sayılı Ceza Muhakemesi Kanunu m. 90 ve m. 161.",
      "l": 1,
      "k": "5271 sayılı CMK m. 90, 161"
     },
@@ -11648,12 +11651,12 @@
      "o": [
       "Olay yalnızca şüphelinin şikâyeti hâlinde ve yalnızca disiplin soruşturması yoluyla, ceza davası açılmadan incelenebilir",
       "Ozan doğrudan işkence suçundan cezalandırılır ve hiçbir indirim yapılmaz",
-      "Zor kullanma sınırının aşılması nedeniyle kasten yaralama cezasından indirim yapılır",
+      "Zor kullanma sınırını aştığı için kasten yaralama suçuna ilişkin hükümlere göre cezalandırılır",
       "Ozan'ın eylemi meşru müdafaa sayıldığından ceza verilmez",
       "Görev sırasında kullanılan her güç hukuka uygun olduğundan hiçbir sorumluluk doğmaz"
      ],
      "a": 2,
-     "e": "TCK m. 256'ya göre zor kullanma yetkisine sahip kamu görevlisinin görevini yaptığı sırada kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması hâlinde, kasten yaralama suçuna ilişkin hükümlere göre verilecek ceza üçte birden yarısına kadar indirilir. Ozan zor kullanma yetkisi içinde başlayıp sınırı aşmıştır; bu nedenle tamamen sorumsuz değildir, ancak doğrudan işkence de söz konusu olmayabilir. Eylem direnişin kırılması amacıyla başladığından meşru müdafaa da kendiliğinden kabul edilemez. Dayanak: 5237 sayılı Türk Ceza Kanunu m. 256.",
+     "e": "TCK m. 256'ya göre zor kullanma yetkisine sahip kamu görevlisinin görevini yaptığı sırada kişilere karşı görevinin gerektirdiği ölçünün dışında kuvvet kullanması hâlinde, kasten yaralama suçuna ilişkin hükümler uygulanır; kanunda ayrıca bir ceza indirimi öngörülmemiştir. Ozan zor kullanma yetkisi içinde başlayıp sınırı aşmıştır; bu nedenle tamamen sorumsuz değildir, ancak doğrudan işkence de söz konusu olmayabilir. Eylem direnişin kırılması amacıyla başladığından meşru müdafaa da kendiliğinden kabul edilemez. Dayanak: 5237 sayılı Türk Ceza Kanunu m. 256.",
      "l": 3,
      "k": "5237 sayılı TCK m. 256"
     },
@@ -14833,7 +14836,7 @@
     {
      "q": "Görme engelli bir vatandaş, polis merkezinden çıkmak için yardım istiyor. Polis memuru Burak'ın kişiye kapıya kadar rehberlik etmesinde en doğru yöntem hangisidir?",
      "o": [
-      "Kişinin kendi kolundan tutmasını sağlayıp önünden yarım adım yürüyerek engelleri söylemek",
+      "Kişinin, görevlinin kolunu dirsek üstünden tutmasını sağlayıp yarım adım önden yürüyerek engelleri söylemek",
       "Kişiye hiç dokunmadan yalnız uzaktan sesle tarif etmek",
       "Kişiyi beklemeye bırakıp bir yakınının gelip onu almasını istemek ve rehberlik teklifini geri çevirmek",
       "Kişinin elinden tutup arkasından yönlendirmek",
@@ -20885,7 +20888,7 @@
      "l": 2
     },
     {
-     "q": "Mahalle bekçisi Emre, bir okulda öğrencilere millî bayramları anlatıyor. Aşağıdakilerden hangisi 2429 sayılı Kanun'a göre ulusal bayram değil, resmî tatil olarak düzenlenen bir gündür?",
+     "q": "Mahalle bekçisi Emre, bir okulda öğrencilere millî bayramları anlatıyor. Aşağıdakilerden hangisi 2429 sayılı Kanun'a göre ulusal veya resmî bayram olarak değil, yalnızca genel tatil günü olarak düzenlenmiştir?",
      "o": [
       "29 Ekim Cumhuriyet Bayramı",
       "30 Ağustos Zafer Bayramı",
@@ -20894,7 +20897,7 @@
       "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı"
      ],
      "a": 3,
-     "e": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun'a göre ulusal bayram yalnızca 29 Ekim Cumhuriyet Bayramı'dır; 23 Nisan, 19 Mayıs ve 30 Ağustos ise resmî bayram niteliğindedir. 1 Mayıs Emek ve Dayanışma Günü ise bayram değil, genel tatil günü olarak düzenlenmiştir. Bu nedenle bayram olmayan tek seçenek 1 Mayıs'tır. Bayram ile genel tatil ayrımı, kolluk görevlilerinin tatil günlerinde yapılan etkinliklerin güvenlik planlamasında da önemlidir. Dayanak: 2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun.",
+     "e": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun'a göre ulusal bayram yalnızca 29 Ekim Cumhuriyet Bayramı'dır; 23 Nisan, 19 Mayıs ve 30 Ağustos ise resmî bayram niteliğindedir. Bunların hepsi aynı zamanda genel tatil günüdür; 1 Mayıs Emek ve Dayanışma Günü ise bayram değil, yalnızca genel tatil günü olarak düzenlenmiştir. Bu nedenle bayram olmayan tek seçenek 1 Mayıs'tır. Bayram ile genel tatil ayrımı, kolluk görevlilerinin tatil günlerinde yapılan etkinliklerin güvenlik planlamasında da önemlidir. Dayanak: 2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun.",
      "l": 3,
      "k": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun"
     },
@@ -21540,7 +21543,8 @@
      "a": 4,
      "e": "298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun'a göre sandık başında düzeni sağlama yetkisi sandık kurulu başkanına aittir. Kolluk görevlileri sandık kurulu başkanının talebi olmadıkça sandık başına silahlı olarak giremez; talep olduğunda başkanın gösterdiği tedbirleri uygular. Oy sayımı sandık kurulunun görevidir ve oy gizliliği esastır. Kolluk ise binanın dışında genel güvenliği sağlar. Dayanak: 298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun.",
      "l": 3,
-     "k": "298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun"
+     "k": "298 sayılı Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun",
+     "sil": true
     },
     {
      "q": "Bir yangın sonrasında kurtarılan 16 yaşındaki gencin durumunu değerlendiren polis memuru, gencin çocuk sayılıp sayılmadığını belirlemek istiyor. 5395 sayılı Çocuk Koruma Kanunu'na göre çocuk kimdir?",
@@ -21648,7 +21652,7 @@
       "5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun"
      ],
      "a": 4,
-     "e": "5651 sayılı Kanun, internet ortamındaki içerik, yer ve erişim sağlayıcılarının sorumluluklarını ve internet yayınları yoluyla işlenen suçlarla mücadele usullerini düzenler. Kişilik haklarının ihlali iddiasıyla içeriğin yayından çıkarılması veya erişimin engellenmesi talepleri de bu kanun kapsamındadır. KVKK veri işlemeyi, 5809 elektronik haberleşme altyapısını, 5846 telif haklarını, 6112 ise radyo ve televizyon yayınlarını düzenler. Dayanak: 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun.",
+     "e": "5651 sayılı Kanun, internet ortamındaki içerik, yer ve erişim sağlayıcılarının sorumluluklarını ve internet yayınları yoluyla işlenen suçlarla mücadele usullerini düzenler. KVKK veri işlemeyi, 5809 elektronik haberleşme altyapısını, 5846 telif haklarını, 6112 ise radyo ve televizyon yayınlarını düzenler. Dayanak: 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun.",
      "l": 2,
      "k": "5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun"
     },
@@ -21835,7 +21839,7 @@
       "155"
      ],
      "a": 0,
-     "e": "Türkiye'de acil çağrı numaraları 112 Acil Çağrı Merkezleri bünyesinde tek numarada birleştirilmiştir. Daha önce kullanılan 155 Polis İmdat, 156 Jandarma, 110 İtfaiye gibi numaralar aranınca da çağrı 112'ye yönlendirilir. Bu sistemde çağrıyı karşılayan personel olayın niteliğine göre ilgili birimi harekete geçirir. 122 numarası ise acil çağrı değil, eskiden Alo Valilik hattı olarak kullanılan bir numaradır. Sahte ihbarla bu hatları meşgul etmek idari yaptırım gerektirir.",
+     "e": "Türkiye'de acil çağrı numaraları 112 Acil Çağrı Merkezleri bünyesinde tek numarada birleştirilmiştir. Daha önce kullanılan 155 Polis İmdat, 156 Jandarma, 110 İtfaiye gibi numaralar aranınca da çağrı 112'ye yönlendirilir. Bu sistemde çağrıyı karşılayan personel olayın niteliğine göre ilgili birimi harekete geçirir.",
      "l": 1
     },
     {

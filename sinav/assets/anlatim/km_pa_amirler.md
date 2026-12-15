@@ -3,7 +3,7 @@
 - Emniyet mensubu ve sivil kaynaklı adaylarda aranan şartlar (m. 7–9)
 - Sınav komisyonları, yazılı sınav, fiziki yeterlilik ve mülakat (m. 10–19)
 - Giriş puanı, yedek liste, geçici kayıt, intibak ve kesin kayıt (m. 20–23)
-- Yabancı uyruklular, hazırlık sınıfı, devam, izinler ve sınavlar (m. 24–37)
+- Yabancı uyruklular, eğitim süresi, devam, izinler ve sınavlar (m. 24–37)
 - Kamp, sertifika, mezuniyet sıralaması, çıkarılma ve eğitim sonu sınavı (m. 38–47)
 :::
 
@@ -183,11 +183,11 @@ Kesin kayıt için sivil adaylardan sağlık kurulu raporu ile **noter tasdikli 
 Sınavlarda "PAEM'i kazanan ve başka bir eğitimi de kazanan polis memuru tercih bildirmezse PAEM'i tercih etmiş sayılır" şeklinde yanlış bir önerme sık kullanılır. Yönetmeliğe göre sonuç tam tersidir: tercih bildirmeyen aday **PAEM dışındaki** görev veya eğitimi tercih etmiş sayılır ve dosyası Yönetim Kurulu kararı ve Başkanın onayıyla işlemden kaldırılır.
 :::
 
-## 8. Yabancı Uyruklular ve Hazırlık Sınıfı (m. 24–26)
+## 8. Yabancı Uyruklular ve Eğitim Süresi (m. 24–26)
 
 Yabancı uyruklu öğrenciler ikili anlaşmalara göre ücretli veya ücretsiz olarak **Bakan onayıyla** alınır. Sınavlı mı sınavsız mı alınacaklarına **Eğitim ve Öğretim Yüksek Kurulu** karar verir. Türkçe dil yeterlik sınavından **60 ve üzeri** alanlar doğrudan eğitime başlar; diğerleri bir yıl **Türkçe hazırlık** görür. Hazırlık sonunda da başarısız olanlara ek dil eğitimi verilir; yine başaramayanların ilişiği Başkanın onayıyla kesilerek ülkelerine bildirilir.
 
-PAEM'de **bir yıl süreli zorunlu yabancı dil hazırlık sınıfı** vardır. Yıl başındaki yeterlik sınavından **60 ve üzeri** alanlar muaf tutulur. Hazırlıkta başarılı olanlar ilk derece amirlik eğitimine devam eder, **başarısız olanların ilişiği kesilir**.
+PAEM'deki **bir yıl süreli zorunlu yabancı dil hazırlık sınıfı**, 18.07.2025 tarihli Resmî Gazete'de yayımlanan değişiklikle kaldırılmıştır. Yürürlükteki düzenlemeye göre PAEM ilk derece amirlik eğitiminde eğitim-öğretim süresi **iki yıldır** (m. 26). Devama ilişkin m. 30/2 de buna uygun olarak değiştirilmiş; artık yalnızca Türkçe muafiyet sınavını başarıyla geçemeyen yabancı uyruklu öğrencilerin **Türkçe hazırlık eğitimine** devam etmelerinin zorunlu olduğunu düzenler.
 
 ## 9. Eğitim Takvimi, Devam ve İzinler (m. 27–33)
 
@@ -267,5 +267,5 @@ PAEM ile İç Güvenlik Fakültesi Yönetmeliklerini karşılaştıran sorular s
 :::
 
 :::dayanak
-Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği (dayanak: 4652 sayılı Polis Yükseköğretim Kanunu ek m. 1; 3201 sayılı Emniyet Teşkilat Kanunu m. 55). Konu anlatımında mevzuat.gov.tr'de yayımlanan 12.12.2026 tarihli güncel resmî metin esas alınmıştır.
+Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği (dayanak: 4652 sayılı Polis Yükseköğretim Kanunu ek m. 1; 3201 sayılı Emniyet Teşkilat Kanunu m. 55). Konu anlatımında Yönetmeliğin RG 22.05.2024 (32553) tarihli metni, RG 18.07.2025 (32959) değişikliği dahil güncel hâliyle esas alınmıştır.
 :::

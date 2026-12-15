@@ -163,7 +163,7 @@ Hasar tespiti teknik uzmanlık gerektirir ve ilgili teknik kurumların (mühendi
 | Kırmızı | Hemen müdahale gereken, hayati tehlikesi olan ama kurtarılabilir yaralı | Ciddi kanama, solunum güçlüğü |
 | Sarı | Ciddi yaralı ancak müdahalesi bir süre ertelenebilir | Kırık, stabil durumda yanık |
 | Yeşil | Yürüyebilen hafif yaralı | Sıyrık, küçük kesik |
-| Siyah | Hayatını kaybetmiş ya da mevcut koşullarda yaşam beklentisi olmayan | Solunumu açılmayan yaralı |
+| Siyah | Hayatını kaybetmiş ya da mevcut koşullarda yaşam beklentisi olmayan | Hava yolu açılmasına rağmen solunumu başlamayan yaralı |
 
 ### Hızlı triyaj (START) mantığı
 

@@ -16,7 +16,7 @@ Kanun'un amacı; yükümlülük esasına göre silahaltına alınacakların **yo
 Anayasa'nın 72. maddesi "vatan hizmeti her Türkün hakkı ve ödevidir" der ve bu hizmetin nasıl yerine getirileceğini kanuna bırakır. Askeralma Kanunu, bu anayasal ödevin uygulama kanunudur. Askeralma işlemlerini **Millî Savunma Bakanlığı** yürütür (m. 4/3); işlemlerin yerel birimi ise yükümlünün nüfusa kayıtlı olduğu yerdeki **askerlik şubesidir**.
 
 :::dikkat Kolluk açısından önemi
-Askeralma Kanunu, Polis Akademisi ve jandarma sınavlarında iki yönden önemlidir. Birincisi, kolluk görevlileri yoklama kaçağı ve bakayaları yakalayıp askerlik şubesine teslim eder (m. 26). İkincisi, polis ve jandarma adaylarının kendi askerlik durumları bu Kanun'la düzenlenir: polis eğitim kurumu öğrencilerinin askerliği ertelenir ve Emniyet Hizmetleri Sınıfında on yıl çalışanlar askerliğini yapmış sayılır (m. 11).
+Askeralma Kanunu, Polis Akademisi ve jandarma sınavlarında iki yönden önemlidir. Birincisi, kolluk görevlileri yoklama kaçağı ve bakayaları yakalar; yakalananlar **mesai saatleri içinde** en yakın askerlik şubesine getirilir, **mesai dışında veya askerlik şubesi bulunmayan yerlerde** ise kolluğun tutanağına istinaden **derhâl serbest bırakılır** (m. 26). İkincisi, polis ve jandarma adaylarının kendi askerlik durumları bu Kanun'la düzenlenir: polis eğitim kurumu öğrencilerinin askerliği ertelenir ve Emniyet Hizmetleri Sınıfında on yıl çalışanlar askerliğini yapmış sayılır (m. 11).
 :::
 
 ## 2. Temel Kavramlar (m. 3)
@@ -219,7 +219,7 @@ esasıyla cezalandırılır; bu tutarlar Kabahatler Kanunu'ndaki yeniden değerl
 
 ### Kolluğun görevi (m. 26)
 
-Yoklama kaçakları ve bakayalar, askerlik ödevlerini yerine getirmeleri için yakalanmak üzere Bakanlıkça **İçişleri Bakanlığına bildirilir**. Polis ve jandarma, kimlik kontrolü veya başka bir işlem sırasında bu kişileri tespit ettiğinde yakalayarak askerlik şubesine teslim eder. Er statüsündeki bakayalar ele geçirilince **derhâl sevk** edilir.
+Yoklama kaçakları ve bakayalar, askerlik ödevlerini yerine getirmeleri için yakalanmak üzere Bakanlıkça **İçişleri Bakanlığına bildirilir**. Yakalanarak muhafaza altına alınanlar **mesai saatleri içinde en yakın askerlik şubesine** getirilir; **mesai saatleri dışında** veya **askerlik şubesinin bulunmadığı yerlerde** yakalananlar, ilgili kolluğun hazırladığı **tutanağa istinaden derhâl serbest bırakılır**. Ayrıca, cezaevinden tahliye olanlar hariç **er statüsündeki bakayalar** ele geçirilince **derhâl sevk** edilir; bu kural m. 26'da değil **m. 21/4**'tedir.
 
 :::ornek Kaçağa idari para cezası
 Bakaya kalan bir yükümlü, yol kontrolünde jandarma tarafından yakalanarak askerlik şubesine getiriliyor. 7179 sayılı Kanun'a göre aşağıdakilerden hangisi doğrudur?

@@ -82,7 +82,7 @@ Türk vatandaşlığını kazanmak isteyen yabancı, Kanunda belirtilen şartlar
 
 **İnceleme ve karar (m. 18–19).** Başvuru şartlarının taşınıp taşınmadığı **illerde oluşturulan vatandaşlık başvuru inceleme komisyonu** tarafından tespit edilir. Şartları taşıyanlar için **vatandaşlık dosyası** düzenlenip **Bakanlığa** gönderilir; Bakanlığın inceleme ve araştırması sonucunda uygun bulunanlar **Bakanlık kararı** ile vatandaşlık kazanır, uygun görülmeyenlerin talepleri reddedilir.
 
-**Kararın etkisi (m. 20).** Kazanma kararı **karar tarihinden itibaren** hüküm ifade eder. Yetkili makam kararıyla kazanma **eşin vatandaşlığına tesir etmez**. Velayeti kendisinde bulunan ana veya babanın çocukları, **diğer eşin muvafakatiyle** Türk vatandaşlığını kazanır; muvafakat verilmezse çocuğun **mutad meskeninin** bulunduğu ülkedeki hâkim kararına göre işlem yapılır.
+**Kararın etkisi (m. 20).** Kazanma kararı **karar tarihinden itibaren** hüküm ifade eder. Yetkili makam kararıyla kazanma **eşin vatandaşlığına tesir etmez**. Velayeti kendisinde bulunan ana veya babanın çocukları, **diğer eşin muvafakatiyle** Türk vatandaşlığını kazanır; muvafakat verilmezse **ana veya babanın mutad meskeninin** bulunduğu ülkedeki hâkim kararına göre işlem yapılır.
 
 ### 3.2. İstisnai Yol (m. 12)
 
@@ -202,7 +202,7 @@ E) İkisi de yalnız mahkeme kararıyla olur.
 
 **KKTC vatandaşları (m. 42).** Başvuran KKTC vatandaşları Türk vatandaşı olmak istediklerini **yazılı olarak beyan** ettiklerinde vatandaşlık kazanır. KKTC vatandaşlığını **sonradan** kazananlara ise m. 11'deki genel hükümler uygulanır.
 
-**Eski kanunlara göre kaybedenler (m. 43).** Mülga 403 ve 1312 sayılı Kanunlara göre kaybedenler veya ıskat edilenler, millî güvenlik engeli yoksa ikamet aranmaksızın Bakanlık kararıyla yeniden vatandaşlığa alınabilir.
+**Eski kanunlara göre kaybedenler (m. 43).** Yalnız mülga 403 sayılı Kanunun **m. 25'inin (a), (ç), (d) ve (e) bentleri** uyarınca vatandaşlığı kaybedenler ile mülga **1312** sayılı Kanuna göre **ıskat edilenler**, başvurmaları hâlinde ve tek şart olarak **millî güvenlik bakımından engel bulunmamak** kaydıyla, Türkiye'de ikamet şartı aranmaksızın Bakanlık kararıyla yeniden vatandaşlığa alınabilir. Millî güvenlik engeli olanların talebi reddedilir.
 
 **Çok vatandaşlık (m. 44).** Yabancı devlet vatandaşlığını kazanan Türk vatandaşının belgelerini ibraz etmesi hâlinde nüfus kaydına **çok vatandaşlığa sahip olduğuna dair açıklama** yapılır. Türk hukuku çok vatandaşlığı yasaklamaz.
 

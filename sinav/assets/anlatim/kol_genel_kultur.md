@@ -400,7 +400,7 @@ E) Yeniçeri ağası
 - Bülten renklerini her birine bir örnek olay bağlayarak öğrenin (ör. "kaçak katil – kırmızı", "kayıp çocuk – sarı").
 - Bu konu "Kolluk Teşkilatlarının Yapısı" ile birlikte çalışıldığında tarihsel bilgiler güncel yapıyla anlam kazanır.
 
-**Sınav ipucu:** Genel kültür sorularında bilgi doğrudan sorulur; emin olmadığınız seçenekte "en sık karıştırılan ikili" (Truman–Marshall gibi, polis–jandarma tarihleri gibi) üzerinden eleme yapın.
+**Sınav ipucu:** Genel kültür sorularında bilgi doğrudan sorulur; emin olmadığınız seçenekte "en sık karıştırılan ikili" (polis–jandarma kuruluş tarihleri, INTERPOL–EUROPOL merkezleri gibi) üzerinden eleme yapın.
 
 :::dayanak Kaynak ve dayanak
 1982 Anayasası m.3 ve m.4; 2559, 3201, 2692, 2803, 2937, 5902, 2893, 6698 ve 7245 sayılı Kanunlar; 5237 sayılı TCK m.243, 244, 245, 300; 668 sayılı KHK; 1961 Viyana Diplomatik İlişkiler Sözleşmesi m.22, 29, 31; 1963 Viyana Konsolosluk İlişkileri Sözleşmesi m.41; 1949 Cenevre Sözleşmeleri ve 1977 Ek Protokolleri; INTERPOL ve ilgili uluslararası kuruluşların kamuya açık kurumsal bilgileri. Osmanlı dönemine ilişkin kurum adları ve bazı ara tarihler kaynaklara göre farklılık gösterebilir. Metin özgün olarak hazırlanmıştır.

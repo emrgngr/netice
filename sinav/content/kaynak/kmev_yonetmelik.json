@@ -15013,7 +15013,7 @@
    "summary": [
     [
      "Öğrenci kaynağı ve başvuru şartları",
-     "Fakültenin öğrenci kaynağı lise ve dengi okul mezunlarıdır; ayrıca kontenjanın yüzde yirmisini geçmemek üzere PMYO mezunları dikey geçişle alınabilir, yabancı uyruklu öğrenciler Bakan onayıyla kabul edilir. Aday; Türk vatandaşı olmalı, lise mezunu olmalı, sınav yılının 1 Ocak tarihinde 22 yaşından gün almamış olmalı, siyasi parti üyesi olmamalı, kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmalı, genel ahlaka karşı suçlar ile kumar ve uyuşturucu suçlarından soruşturma ya da kovuşturması bulunmamalı ve sağlık sebebi dışında polis eğitim kurumlarından çıkarılmamış olmalıdır. Şehit ve vazife malulü yakınlarından sınav ücreti alınmaz."
+     "Fakültenin öğrenci kaynağı lise ve dengi okul mezunlarıdır; ayrıca kontenjanın yüzde yirmisini geçmemek üzere dikey geçiş sınavını kazanan PMYO öğrencileri alınabilir, yabancı uyruklu öğrenciler Bakan onayıyla kabul edilir. Aday; Türk vatandaşı olmalı, lise mezunu olmalı, sınav yılının 1 Ocak tarihinde 22 yaşından gün almamış olmalı, siyasi parti üyesi olmamalı, kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezası almamış olmalı, genel ahlaka karşı suçlar ile kumar ve uyuşturucu suçlarından soruşturma ya da kovuşturması bulunmamalı ve sağlık sebebi dışında polis eğitim kurumlarından çıkarılmamış olmalıdır. Şehit veya vazife malulü eş veya çocuklarından sınav ücreti alınmaz."
     ],
     [
      "Komisyonlar ve giriş sınavı",
@@ -15091,7 +15091,7 @@
      "k": "Yönetmelik m. 5"
     },
     {
-     "q": "PMYO mezunlarından dikey geçişle Fakülteye alınacak öğrenci sayısı kontenjanın en fazla yüzde kaçı olabilir?",
+     "q": "Dikey geçiş sınavını kazanan PMYO öğrencilerinden Fakülteye alınacak öğrenci sayısı, Fakülteye alınacak öğrenci sayısının en fazla yüzde kaçı olabilir?",
      "o": [
       "10",
       "15",
@@ -15102,7 +15102,7 @@
      "a": 2,
      "e": "Dikey geçişle alınacakların sayısı Fakülte kontenjanının yüzde 20 oranını geçemez.",
      "l": 2,
-     "k": "Yönetmelik m. 5"
+     "k": "Yönetmelik m. 6"
     },
     {
      "q": "Fakülteye başvuracak adayın sınav yılının 1 Ocak tarihi itibarıyla hangi yaştan gün almamış olması gerekir?",
@@ -15116,7 +15116,7 @@
      "a": 2,
      "e": "Aday sınavın yapılacağı yılın 1 Ocak tarihi itibarıyla 22 yaşından gün almamış olmalıdır.",
      "l": 1,
-     "k": "Yönetmelik m. 6"
+     "k": "Yönetmelik m. 8"
     },
     {
      "q": "Aşağıdakilerden hangisi Fakülteye başvuru şartlarından biri değildir?",
@@ -15130,21 +15130,21 @@
      "a": 2,
      "e": "Başvuru şartları arasında askerlik hizmetini tamamlamış olmak yer almaz; diğer seçenekler Yönetmelikte sayılan şartlardır.",
      "l": 2,
-     "k": "Yönetmelik m. 6"
+     "k": "Yönetmelik m. 8"
     },
     {
      "q": "Fakülte giriş sınavında hangi adaylardan sınav ücreti alınmaz?",
      "o": [
       "Lise birincilerinden",
-      "Şehit ve vazife malulü yakınlarından",
+      "Şehit veya vazife malullerinin eş veya çocuklarından",
       "Polis çocuklarından",
       "Yabancı uyruklulardan",
       "İkinci kez başvuranlardan"
      ],
      "a": 1,
-     "e": "Şehit ve vazife malullerinin yakınlarından sınav ücreti alınmaz.",
+     "e": "Şehit veya vazife malullerinin eş veya çocuklarından sınav ücreti alınmaz.",
      "l": 1,
-     "k": "Yönetmelik"
+     "k": "Yönetmelik m. 7"
     },
     {
      "q": "Giriş sınavına kontenjanın kaç katı aday çağrılır?",
@@ -15572,7 +15572,7 @@
       "Adli geçmiş Fakülteye girişte hiç araştırılmaz"
      ],
      "a": 0,
-     "e": "Yönetmelikteki şart, kasten işlenen bir suçtan 1 yıl veya daha fazla hapis cezası almamış olmaktır. 8 aylık ceza bu sınırın altındadır; ancak genel ahlak, kumar ve uyuşturucu suçlarıyla ilgili ayrı şartlar ve güvenlik soruşturması da ayrıca değerlendirilir.",
+     "e": "Yönetmelikteki şart, affa uğramış veya hükmün açıklanmasının geri bırakılmasına karar verilmiş olsa bile kasten işlenen bir suçtan 1 yıl veya daha fazla hapis cezasına mahkûm olmamaktır. 8 aylık ceza bu sınırın altındadır; ancak hırsızlık, dolandırıcılık, rüşvet, zimmet gibi Yönetmelikte ayrıca sayılan suçlardan mahkûmiyet cezanın süresine bakılmaksızın engeldir. Genel ahlak, kumar ve uyuşturucu suçlarıyla ilgili ayrı şartlar ve güvenlik soruşturması da ayrıca değerlendirilir.",
      "l": 2
     },
     {
@@ -15585,7 +15585,7 @@
       "Ücreti valilik karşılar, sonradan kendisinden tahsil edilir"
      ],
      "a": 1,
-     "e": "Şehit yakınları ile vazife malullerinin yakınlarından sınav ücreti alınmaz.",
+     "e": "Şehit veya vazife malullerinin eş veya çocuklarından sınav ücreti alınmaz. Zehra şehit çocuğu olduğundan kendisinden sınav ücreti alınmaz.",
      "l": 1
     },
     {
@@ -15992,16 +15992,16 @@
      "l": 1
     },
     {
-     "q": "Ailesi Fakültenin bulunduğu şehirde yaşamayan öğrenci Ece, büyükşehir sınırları içinde oturan teyzesinin yanında hafta sonunu geçirmek istemektedir. Hafta sonu izni için Yönetmeliğe göre ne gerekir?",
+     "q": "Evci olmayan öğrenci Ece, hafta sonunu Fakültenin bulunduğu büyükşehir sınırları içinde geçirmek için hafta sonu izni istemektedir. Bu izni kullanabilmesi için Yönetmeliğe göre ne gerekir?",
      "o": [
       "İzin için ücret ödemesi",
-      "Teyzesinin Fakülteye bizzat gelmesi",
+      "Velisinin Fakülteye bizzat gelmesi",
       "Dekanın yazılı onayı",
       "Evci izninde belirtilen yakınlarından birinin yanında kalacağını ispatlaması",
       "Disiplin notunun 100 olması"
      ],
      "a": 3,
-     "e": "Hafta sonu izni, evci olmayan öğrenciye cuma ders bitiminden pazar akşam yoklamasına kadar verilir; öğrencinin büyükşehir sınırları içinde evci izninde belirtilen yakınlarından birinin yanında kalacağını ispatlaması zorunludur.",
+     "e": "Hafta sonu izni, evci olmayan öğrenciye cuma ders bitiminden pazar akşam yoklamasına kadar verilir; öğrencinin büyükşehir sınırları içinde evci izninde belirtilen yakınlarından (anne, baba, eş veya kardeş) birinin yanında kalacağını ispatlaması zorunludur.",
      "l": 2
     },
     {
@@ -16209,7 +16209,7 @@
       "Dekan"
      ],
      "a": 0,
-     "e": "Yabancı uyruklu öğrenciler uluslararası işbirliği çerçevesinde Bakan onayıyla Fakülteye kabul edilebilir; Türkçe yeterlik puanlarının en az 60 olması gerekir.",
+     "e": "Yabancı uyruklu öğrencilerin Fakülteye alınmaları ilgili devletlerle yapılan ikili anlaşmalara bağlı olarak Bakan onayıyla olur. Türkçe dil yeterlik sınavında 60'ın altında puan alanlar bir eğitim-öğretim yılı Türkçe hazırlık eğitimine tabi tutulur.",
      "l": 1
     },
     {
@@ -16538,7 +16538,7 @@
      "l": 3
     },
     {
-     "q": "Dikey geçiş mülakatında aynı ortalama puanı alan iki polis meslek yüksekokulu mezunu adaydan Pelin'in disiplin notu 100, Burcu'nun disiplin notu 95'tir; Burcu ise Pelin'den daha gençtir. Son kontenjan için Yönetmeliğe göre kim tercih edilir?",
+     "q": "Dikey geçiş mülakatında başarılı olan ve mezuniyet notları eşit olan iki PMYO öğrencisinden Pelin'in disiplin notu 100, Burcu'nun disiplin notu 95'tir; Burcu ise Pelin'den daha gençtir. Son kontenjan için Yönetmeliğe göre kim tercih edilir?",
      "o": [
       "Pelin, çünkü eşitlikte önce disiplin notuna bakılır",
       "Burcu, çünkü eşitlikte önce yaşı küçük olana bakılır",
@@ -16547,8 +16547,9 @@
       "Hiçbiri alınmaz, yedek listeye yazılır"
      ],
      "a": 0,
-     "e": "Dikey geçişte puan eşitliği hâlinde disiplin notu yüksek olan, disiplin notu da eşitse yaşı küçük olan tercih edilir. Pelin'in disiplin notu daha yüksek olduğundan yaşa bakılmadan Pelin tercih edilir.",
-     "l": 3
+     "e": "Dikey geçişte mülakatta başarılı olan adaylar mezuniyet notlarına göre sıralanır. Mezuniyet notunda eşitlik hâlinde disiplin notu yüksek olan, disiplin notu da eşitse yaşı küçük olan tercih edilir. Pelin'in disiplin notu daha yüksek olduğundan yaşa bakılmadan Pelin tercih edilir.",
+     "l": 3,
+     "k": "Yönetmelik m. 53"
     },
     {
      "q": "Dikey geçiş mülakatı sonuçları hakkında Yönetmeliğe göre aşağıdakilerden hangisi doğrudur?",
@@ -16664,13 +16665,13 @@
       "YÖK onayıyla kabul edilir ve Türkçe yeterlik puanı en az 70 olmalıdır",
       "Dekan onayıyla kabul edilir ve YKS puanının en az 300 olması gerekir",
       "Genel Müdür onayıyla kabul edilir ve yalnız sağlık raporu istenir",
-      "Bakan onayıyla kabul edilir ve Türkçe yeterlik puanının en az 60 olması gerekir",
+      "Bakan onayıyla kabul edilir; Türkçe yeterlik puanı 60'ın altındaysa bir yıl Türkçe hazırlık eğitimi görür",
       "Başkan onayıyla kabul edilir; Türkçe yeterlik şartı aranmaz, yalnız kendi ülkesinin diploması istenir"
      ],
      "a": 3,
-     "e": "Yabancı uyruklu öğrenciler uluslararası işbirliği çerçevesinde Bakan onayıyla Fakülteye kabul edilebilir ve Türkçe yeterlik puanlarının en az 60 olması gerekir. Onay makamı Başkan, Dekan, YÖK ya da Genel Müdür değildir. Sınavlarda yabancı öğrenci kabulünde Bakan, yurt dışı izninde Başkan, çıkarılmada Genel Müdür onayı ayrımı sık sorulur. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
+     "e": "Yabancı uyruklu öğrencilerin Fakülteye alınmaları ikili anlaşmalara bağlı olarak Bakan onayıyla olur. Türkçe dil yeterlik sınavında 60 ve üzeri alanlar doğrudan eğitime başlar, 60'ın altında kalanlar bir eğitim-öğretim yılı Türkçe hazırlık eğitimine tabi tutulur. Onay makamı Başkan, Dekan, YÖK ya da Genel Müdür değildir. Sınavlarda yabancı öğrenci kabulünde Bakan, yurt dışı izninde Başkan, çıkarılmada Genel Müdür onayı ayrımı sık sorulur. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 21-22.",
      "l": 2,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 21-22"
     },
     {
      "q": "Lise son sınıfta okuyan ve haziranda mezun olacak olan Elçin, Fakülteye başvuru döneminde henüz diploma almamıştır. Öğrenim şartı bakımından Yönetmeliğe göre doğru olan hangisidir?",
@@ -16684,7 +16685,8 @@
      "a": 0,
      "e": "Fakülteye başvuruda öğrenim şartı, lise veya dengi okul mezunu olmak ya da mezuniyet durumunda bulunmaktır. Elçin henüz mezun olmamışsa da mezuniyet durumunda olduğundan başvurabilir; kesin kayıtta mezuniyetini belgelemesi gerekir. Lise türüne ya da cinsiyete göre bir ayrım yapılmaz ve Dekanın özel izni gibi bir usul yoktur. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
      "l": 3,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği",
+     "sil": true
     },
     {
      "q": "2026 yılı Fakülte giriş sınavına başvurmak isteyen beş adayın doğum tarihleri aşağıda verilmiştir. Diğer şartları taşıdıkları varsayılırsa yaş şartı bakımından hangisi başvurabilir?",
@@ -16745,16 +16747,16 @@
     {
      "q": "Vazife malulü bir polis memurunun oğlu olan Tuna, Fakülte giriş sınavına başvurmaktadır. Sınav ücreti bakımından Tuna'nın durumu hangisidir?",
      "o": [
-      "Vazife malulü yakını olduğundan kendisinden sınav ücreti alınmaz",
+      "Vazife malulünün çocuğu olduğundan kendisinden sınav ücreti alınmaz",
       "Sınav ücretini öder; muafiyet yalnız şehit yakınlarına tanınmıştır",
       "Sınav ücretinin yarısını öder, kalanı Başkanlıkça karşılanır",
       "Ücret muafiyeti için valilikten ayrıca belge alması gerekir ve yalnız ilk başvuruda uygulanır",
       "Sınav ücretini öder ve Fakülteye kayıt olursa ücret iade edilir"
      ],
      "a": 0,
-     "e": "Yönetmelik, şehit yakınlarıyla birlikte vazife malullerinin yakınlarından da sınav ücreti alınmayacağını düzenler. Tuna'nın babası vazife malulü olduğundan sınav ücreti ödemez. Muafiyetin yalnız şehit yakınlarına tanındığı, kısmi ödeme yapılacağı ya da kayıttan sonra iade edileceği yönündeki ifadeler Yönetmelikteki düzenlemeyle uyuşmaz. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
+     "e": "Yönetmelik, şehit veya vazife malullerinin eş veya çocuklarından sınav ücreti alınmayacağını düzenler. Tuna'nın babası vazife malulü olduğundan sınav ücreti ödemez. Muafiyetin yalnız şehit yakınlarına tanındığı, kısmi ödeme yapılacağı ya da kayıttan sonra iade edileceği yönündeki ifadeler Yönetmelikteki düzenlemeyle uyuşmaz. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 7.",
      "l": 1,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 7"
     },
     {
      "q": "Fakülte giriş sınavı duyurularının yapıldığı yerler aşağıdaki öncüllerde verilmiştir:\nI. Resmî Gazete\nII. Cumhurbaşkanınca belirlenen kurumun internet sitesi\nIII. Başkanlığın resmî internet sitesi\nIV. İl emniyet müdürlüklerinin ilan panoları\nYönetmeliğe göre hangileri doğrudur?",
@@ -16841,18 +16843,18 @@
      "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "Giriş sınavına çağrılan aday sayısının çok yüksek olduğu bir yılda, mülakatların zamanında bitirilmesi için Başkanlık birden fazla mülakat komisyonu kurmak istemektedir. Bu konuda Yönetmelik ne öngörür?",
+     "q": "Giriş sınavına çağrılan aday sayısının çok yüksek olduğu bir yılda, mülakatların zamanında bitirilmesi için birden fazla mülakat sınav komisyonu kurulması gündeme gelmiştir. Bu konuda Yönetmelik ne öngörür?",
      "o": [
       "Ek komisyon yerine aday sayısı kurayla yarıya indirilir",
       "Her aşamada yalnız tek bir komisyon kurulabilir; sınav takvimi uzatılır",
       "Ek komisyonlar yalnız ön sağlık aşamasında kurulabilir, mülakatta kurulamaz",
       "Ek komisyon kurulması için Yükseköğretim Kurulunun onayı gerekir",
-      "Aday sayısı ve iş yoğunluğuna göre birden fazla komisyon kurulabilir"
+      "İhtiyaca göre Bakan tarafından aynı usulle birden fazla mülakat komisyonu kurulabilir"
      ],
      "a": 4,
-     "e": "Yönetmeliğe göre aday sayısı ve iş yoğunluğuna göre her alanda birden fazla komisyon kurulabilir. Bu düzenleme mülakat ve fiziki yeterlilik gibi aşamaların makul sürede tamamlanmasını sağlar. Tek komisyon zorunluluğu, YÖK onayı ya da kurayla aday sayısının azaltılması öngörülmemiştir; çağrılacak aday sayısı kontenjanın on katı olarak sabittir. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
+     "e": "Mülakat sınav komisyonu Bakanın görevlendireceği beş personelden oluşur ve ihtiyaca göre aynı usulle birden fazla mülakat komisyonu kurulabilir. Başkanlığın aday sayısı ve iş yoğunluğuna göre birden fazla komisyon kurma yetkisi ise mülakat sınav komisyonu dışındaki komisyonlar içindir. Tek komisyon zorunluluğu, YÖK onayı ya da kurayla aday sayısının azaltılması öngörülmemiştir. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 11.",
      "l": 3,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 11"
     },
     {
      "q": "Fakülte giriş sınavlarının hazırlanması, yürütülmesi ve sonuçların açıklanması işlerini koordine eden komisyon hangisidir?",
@@ -16978,7 +16980,8 @@
      "a": 2,
      "e": "İç Güvenlik Fakültesi giriş sınavına ilişkin sınav evrakı bir yıl süreyle saklanır. Özel güvenlik eğitimi sınavlarında ise sınav belgeleri altı ay saklanır. İki düzenleme farklı yönetmeliklerde yer aldığından süreler de farklıdır; kolluk sınavlarında bu tür karşılaştırmalı sorular sıkça sorulur. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği; Özel Güvenlik Hizmetlerine Dair Kanunun Uygulanmasına İlişkin Yönetmelik.",
      "l": 3,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği",
+     "sil": true
     },
     {
      "q": "Yedek listede 12. sırada bulunan aday Ceren'e salı günü kayıt için çağrı yapılmıştır. Araya tatil girmediği varsayılırsa Ceren en geç hangi gün başvurmalıdır?",
@@ -17009,7 +17012,7 @@
      "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "Kayıt yaptıran öğrenci Sude, askerî disiplin ve yatılı yaşama uyum sağlaması amacıyla verilen eğitimin süresini öğrenmek istemektedir. Doğru cevap hangisidir?",
+     "q": "Fakülteye geçici kaydı yapılan aday Sude, kayıttan sonra tabi tutulacağı intibak eğitiminin süresini öğrenmek istemektedir. Doğru cevap hangisidir?",
      "o": [
       "İntibak eğitimi süresi her yıl YÖK tarafından belirlenir",
       "İntibak eğitimi en çok bir ay sürer",
@@ -17018,9 +17021,9 @@
       "İntibak eğitimi en çok iki haftadır ve yarıyıl izniyle birleştirilir"
      ],
      "a": 1,
-     "e": "Kayıt yaptıran öğrencilere askerî disiplin ve yatılı yaşama uyum sağlamaları için en çok bir ay süren intibak eğitimi verilir. Bu eğitim, öğrencinin mesleği gerçekten isteyip istemediğini görmesi için de bir fırsattır. İntibak eğitimi hazırlık sınıfının yerine geçmez; süresini YÖK belirlemez ve yarıyıl iznine bağlı değildir. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
+     "e": "Fakülteye geçici kaydı yapılan adaylar en çok bir ay süreyle intibak eğitimine tabi tutulur; bu süre içinde güvenlik soruşturması ve arşiv araştırması yaptırılır, sağlık kurulu raporu aldırılır. İntibak eğitimi hazırlık sınıfının yerine geçmez; süresini YÖK belirlemez ve yarıyıl iznine bağlı değildir. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 18.",
      "l": 1,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 18"
     },
     {
      "q": "İntibak eğitiminin üçüncü haftasında ailevi nedenlerle kendi isteğiyle ayrılan öğrenci Kerem'in durumu hakkında aşağıdakilerden hangisi yanlıştır?",
@@ -17037,18 +17040,18 @@
      "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "Fakülteye 2022 yılında kayıt olan ve hazırlık sınıfı okumayan öğrenci Arda, derslerinde zorlanmaktadır. Arda'nın öğrenimini en geç hangi eğitim-öğretim yılının sonunda bitirmesi gerekir?",
+     "q": "Fakülteye 2024 yılında kayıt olan ve hazırlık sınıfı okumayan öğrenci Arda, derslerinde zorlanmaktadır. Arda'nın öğrenimini en geç hangi eğitim-öğretim yılının sonunda bitirmesi gerekir?",
      "o": [
+      "2030-2031 eğitim-öğretim yılının sonunda",
+      "2029-2030 eğitim-öğretim yılının sonunda",
       "2028-2029 eğitim-öğretim yılının sonunda",
-      "2027-2028 eğitim-öğretim yılının sonunda",
-      "2026-2027 eğitim-öğretim yılının sonunda",
       "Herhangi bir azami süre bulunmadığından süre sınırı yoktur",
-      "2025-2026 eğitim-öğretim yılının sonunda"
+      "2027-2028 eğitim-öğretim yılının sonunda"
      ],
      "a": 2,
-     "e": "Lisans eğitimi sekiz yarıyıldır ve gerektiğinde iki yarıyıl ek süre verilebilir; hazırlık hariç beş yıl içinde bitiremeyeceği anlaşılan öğrencinin ilişiği kesilir. 2022-2023 yılından başlayarak beş eğitim yılı 2026-2027 eğitim-öğretim yılının sonunda dolar. 2025-2026 normal dört yıllık süreye karşılık gelir ve ek süreyi hesaba katmaz. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
+     "e": "Lisans eğitimi sekiz yarıyıldır ve gerektiğinde iki yarıyıl ek süre verilebilir; hazırlık hariç beş yıl içinde bitiremeyeceği anlaşılan öğrencinin ilişiği kesilir. 2024-2025 yılından başlayarak beş eğitim yılı 2028-2029 eğitim-öğretim yılının sonunda dolar. 2027-2028 normal dört yıllık süreye karşılık gelir ve ek süreyi hesaba katmaz. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 25.",
      "l": 3,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 25"
     },
     {
      "q": "Dikey geçişle Fakülteye gelen öğrenci Burcu ile lise mezunu olarak giren öğrenci Pınar'ın hazırlık hariç azami öğrenim süreleri doğru eşleştirildiğinde hangisi elde edilir?",
@@ -17429,7 +17432,7 @@
      "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "Ailesi başka bir ilde yaşayan, ancak amcası Fakültenin bulunduğu şehirde oturan öğrenci Emre için evci izni ve hafta sonu izni bakımından Yönetmeliğin aradığı ortak unsur hangisidir?",
+     "q": "Ailesi başka bir ilde yaşayan, ancak ağabeyi Fakültenin bulunduğu şehirde oturan öğrenci Emre için evci izni ve hafta sonu izni bakımından Yönetmeliğin aradığı ortak unsur hangisidir?",
      "o": [
       "Öğrencinin her izinden önce Dekanla yüz yüze görüşmesi",
       "Öğrencinin velisinin Fakülteye gelip öğrenciyi teslim alması",
@@ -17438,9 +17441,9 @@
       "Öğrencinin izin süresince her saat başı Fakülteyi araması"
      ],
      "a": 3,
-     "e": "Evci izni, ailesi veya yakını Fakültenin bulunduğu şehirde olan öğrenciye verilir. Hafta sonu izni için de öğrencinin büyükşehir belediyesi sınırları içinde evci izninde belirtilen yakınlarından birinin yanında kalacağını ispatlaması zorunludur. Emre amcasını evci izninde yakın olarak bildirmişse her iki izinde de onun yanında kalacağını belgelemelidir. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
+     "e": "Evci izni, anne, baba, eş veya kardeşinin Fakültenin bulunduğu şehirde ikamet ettiği tespit edilen öğrenciye verilir. Hafta sonu izni için de öğrencinin büyükşehir belediyesi sınırları içinde evci izninde belirtilen yakınlarından birinin yanında kalacağını ispatlaması zorunludur. Emre'nin ağabeyi bu yakınlar arasında olduğundan her iki izinde de ortak unsur onun yanında kalmasıdır. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 39.",
      "l": 2,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 39"
     },
     {
      "q": "Hafta sonu iznine çıkan öğrenci Tolga'nın izin süresinin başlangıcı ve bitişi Yönetmeliğe göre nasıl belirlenir?",
@@ -17923,7 +17926,7 @@
      "o": [
       "Görevi sırasında geçirdiği kaza sonucu sağlık nedeniyle görevden ayrılan Komiser Fatih",
       "Özel sektörde çalışmak için ayrılan Komiser Gonca",
-      "Mecburi hizmetin yarısını tamamladıktan sonra özel sektörde çalışmak için istifa eden Komiser Gonca",
+      "Mecburi hizmetin yarısını tamamladıktan sonra özel sektörde çalışmak için istifa eden Komiser Selin",
       "İlişiğinin kesilmesini gerektiren bir suç işleyen Komiser Yardımcısı Ferhat",
       "Kendi isteğiyle istifa eden Komiser Yardımcısı Ayla"
      ],
@@ -18087,18 +18090,18 @@
      "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "Dikey geçiş mülakatında aynı ortalama puanı alan iki adaydan Kemal'in disiplin notu 100, Levent'in disiplin notu 100'dür; Levent Kemal'den daha gençtir. Son kontenjan kime verilir?",
+     "q": "Dikey geçiş mülakatında başarılı olan ve mezuniyet notları eşit olan iki adaydan Kemal'in disiplin notu 100, Levent'in disiplin notu 100'dür; Levent Kemal'den daha gençtir. Son kontenjan kime verilir?",
      "o": [
       "Levent'e, çünkü disiplin notları eşit olduğunda yaşı küçük olan tercih edilir",
       "Kura çekilerek belirlenir",
       "Kemal'e, çünkü disiplin notları eşit olduğunda yaşı büyük olan daha tecrübeli sayılır",
       "İkisi de alınır, kontenjan bir artırılır",
-      "PMYO mezuniyet sıralaması önde olana verilir"
+      "Mülakat puanı yüksek olana verilir"
      ],
      "a": 0,
-     "e": "Dikey geçiş mülakatında eşitlik hâlinde önce disiplin notu yüksek olan tercih edilir; disiplin notları da eşitse yaşı küçük olan öne geçer. Kemal ve Levent'in disiplin notları eşit olduğundan yaşı küçük olan Levent kontenjanı alır. Kura, kontenjan artırımı ya da yaşı büyük olana öncelik Yönetmelikte öngörülmez. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği.",
+     "e": "Dikey geçişte mülakatta başarılı olan adaylar mezuniyet notlarına göre sıralanır; mezuniyet notunda eşitlik hâlinde önce disiplin notu yüksek olan, disiplin notları da eşitse yaşı küçük olan tercih edilir. Kemal ve Levent'in disiplin notları eşit olduğundan yaşı küçük olan Levent kontenjanı alır. Kura, kontenjan artırımı, mülakat puanı ya da yaşı büyük olana öncelik Yönetmelikte öngörülmez. Dayanak: Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 53.",
      "l": 2,
-     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı İç Güvenlik Fakültesi Giriş ve Eğitim-Öğretim Yönetmeliği m. 53"
     },
     {
      "q": "Fakültede ders muafiyeti talebi hakkında Yönetmeliğe göre aşağıdakilerden hangisi doğrudur?",
@@ -18304,7 +18307,7 @@
     ],
     [
      "Eğitim, devam ve sınavlar (m. 24–37)",
-     "Yabancı uyruklular Türkçe yeterlikte en az 60 almalı, yoksa bir yıl Türkçe hazırlık görür. Bir yıllık yabancı dil hazırlık sınıfı zorunludur; yeterlik sınavından 60 alan muaf olur, hazırlıkta başarısız olanın ilişiği kesilir. Eğitim ekimde başlar haziranda biter; 14 güz + 14 bahar = 28 ders haftası. Mazeretsiz bir yılda 20 ders günü veya 112 ders saatini ya da bir yarıyılda 10 gün veya 56 saati aşan devamsızlıkta ilişik kesilir; mazeretli devamsızlık dönemin üçte birini aşarsa o dönemin sınav hakları kaybedilir. Her derste iki ara ve bir final yapılır; başarı notu her ara sınavın yüzde 30’u ile finalin yüzde 40’ıdır; final ve başarı notu en az 60 olmalıdır. Bütünlemede en fazla üç dersten başarısız olana ek sınav hakkı verilir. İtiraz iki iş günü içinde OBS’den yapılır, üç iş günü içinde incelenir."
+     "Yabancı uyruklular Türkçe yeterlikte en az 60 almalı, yoksa bir yıl Türkçe hazırlık görür. İlk derece amirlik eğitimi iki yıldır (m. 26); zorunlu yabancı dil hazırlık sınıfı 18.07.2025 tarihli değişiklikle kaldırılmıştır. Eğitim ekimde başlar haziranda biter; 14 güz + 14 bahar = 28 ders haftası. Mazeretsiz bir yılda 20 ders günü veya 112 ders saatini ya da bir yarıyılda 10 gün veya 56 saati aşan devamsızlıkta ilişik kesilir; mazeretli devamsızlık dönemin üçte birini aşarsa o dönemin sınav hakları kaybedilir. Her derste iki ara ve bir final yapılır; başarı notu her ara sınavın yüzde 30’u ile finalin yüzde 40’ıdır; final ve başarı notu en az 60 olmalıdır. Bütünlemede en fazla üç dersten başarısız olana ek sınav hakkı verilir. İtiraz iki iş günü içinde OBS’den yapılır, üç iş günü içinde incelenir."
     ],
     [
      "Kamp, sertifika, sıralama ve çıkarılma (m. 38–47)",
@@ -19264,7 +19267,8 @@
      ],
      "a": 3,
      "e": "PAEM'de bir yıl süreli zorunlu yabancı dil hazırlık sınıfı vardır; hazırlıkta başarılı olanlar amirlik eğitimine devam eder, başarısız olanların ilişiği kesilir.",
-     "l": 2
+     "l": 2,
+     "sil": true
     },
     {
      "q": "PAEM akademik takvimi kimin teklifi ve kimin onayıyla belirlenir?",
@@ -20202,7 +20206,8 @@
      "a": 1,
      "e": "PAEM'de bir yıl süreli zorunlu yabancı dil hazırlık sınıfı bulunur. Eğitim-öğretim yılının başında yapılan yeterlik sınavından 60 ve üzeri puan alan öğrenciler hazırlık sınıfından muaf tutulur. Seda 62 aldığı için muaftır ve ilk derece amirlik eğitimine başlar. Hazırlık sınıfını okuyup başarısız olan öğrencinin ise ilişiği kesilir. Yönetmelikte 65 veya 70 gibi farklı bir muafiyet barajı öngörülmemiştir. Dayanak: Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği.",
      "l": 1,
-     "k": "Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği",
+     "sil": true
     },
     {
      "q": "Yönetmeliğe göre PAEM'de eğitim-öğretim yılının başlangıç ve bitiş ayları hangisinde doğru verilmiştir?",
@@ -20947,7 +20952,7 @@
      "k": "Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği"
     },
     {
-     "q": "PAEM'den mezun olan başkomiser yardımcısı Halil, not dökümünü bir kez ücretsiz almış; birkaç ay sonra başka bir kurum için ikinci bir not dökümü talep etmiştir. Yönetmeliğe göre bu talep hakkında hangisi doğrudur?",
+     "q": "PAEM'den mezun olan komiser yardımcısı Halil, not dökümünü bir kez ücretsiz almış; birkaç ay sonra başka bir kurum için ikinci bir not dökümü talep etmiştir. Yönetmeliğe göre bu talep hakkında hangisi doğrudur?",
      "o": [
       "Ücretsiz hak bir defalık olduğundan bu kapsamda değildir",
       "Her talepte not dökümü ücretsiz verilir",
@@ -21266,7 +21271,8 @@
      "a": 1,
      "e": "PAEM'de bir yıl süreli zorunlu yabancı dil hazırlık sınıfı vardır. Yıl başındaki yeterlik sınavından 60 ve üzeri alanlar muaf tutulur; Serkan 55 aldığından hazırlığa alınmıştır. Hazırlıkta başarılı olanlar ilk derece amirlik eğitimine devam eder, başarısız olanların ilişiği kesilir. Ek dil eğitimi, yabancı uyruklu öğrencilerin Türkçe hazırlığına ilişkin bir düzenlemedir; Serkan'a uygulanmaz. Dayanak: Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği.",
      "l": 1,
-     "k": "Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği"
+     "k": "Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği",
+     "sil": true
     },
     {
      "q": "PAEM'de öğrencilik dönemi sınav sonuçlarına ilişkin aşağıdaki aşamalar hangi sırayla gerçekleşir?\nI. Sınav itiraz komisyonunun üç iş günü içinde karar vermesi\nII. Öğretim elemanının sonuçları yedi iş günü içinde OBS'ye işlemesi\nIII. Öğrencinin iki iş günü içinde OBS üzerinden itiraz etmesi",
@@ -61440,7 +61446,7 @@
      "k": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği m. 17"
     },
     {
-     "q": "Askerlik hizmetini yaparken görevin etkisiyle yaralanan ve daha sonra polis memuru olan personelin tedavisi için Yönetmeliğin vazife malullüğü hükümleri hakkında doğru olan hangisidir?",
+     "q": "Emniyet Teşkilatında görev yapmakta iken fiili askerlik görevi için aylıksız izne ayrılan ve askerlik hizmetini yaparken görevin etkisiyle yaralanan personelin tedavisi bakımından Yönetmeliğin vazife malullüğü hükümleri hakkında doğru olan hangisidir?",
      "o": [
       "Bu personelin tedavisi yalnız özel hastanelerde yapılır",
       "Askerlikte yaralananlar bu hükmün kapsamı dışında tutulmuştur",
@@ -61449,7 +61455,7 @@
       "Askerlikteki yaralanma A dilimi şartı nedeniyle hiç dikkate alınmaz"
      ],
      "a": 3,
-     "e": "Yönetmelik, görev sırasında veya görev nedeniyle kaza ya da saldırıya uğrayarak yaralanan veya sakat kalan personelin tedavisinin DMK m. 105'e göre sağlanacağını belirtirken askerlik hizmetini yaparken görevin etkisiyle yaralananları da bu kapsama dahil eder. Bu nedenle askerlikte yaralanmanın kapsam dışında olduğunu söyleyen seçenek yanlıştır. Tedavinin özel hastanelerle sınırlandırılması da Yönetmelikte yer almaz. Dayanak: Emniyet Teşkilatı Sağlık Şartları Yönetmeliği m. 17.",
+     "e": "Yönetmelik, görev sırasında veya görev nedeniyle kaza ya da saldırıya uğrayarak yaralanan veya sakat kalan personelin tedavisinin DMK m. 105'e göre sağlanacağını belirtir. Emniyet Teşkilatında görevliyken fiili askerlik görevi için aylıksız izne ayrılıp askerlik hizmeti sırasında görevin sebep ve tesiriyle yaralanan veya sakat kalan personel de bu kapsamdadır. Bu nedenle askerlikte yaralanmanın kapsam dışında olduğunu söyleyen seçenek yanlıştır. Tedavinin özel hastanelerle sınırlandırılması da Yönetmelikte yer almaz. Dayanak: Emniyet Teşkilatı Sağlık Şartları Yönetmeliği m. 17.",
      "l": 3,
      "k": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği m. 17"
     },
@@ -61750,7 +61756,7 @@
     {
      "q": "Emniyet Genel Müdürlüğü sağlık komisyonu kime bağlı olarak çalışır?",
      "o": [
-      "Emniyet Genel Müdürlüğü Personel Dairesi Başkanına",
+      "Emniyet Genel Müdürlüğü Teftiş Kurulu Başkanına",
       "Personel Dairesi Başkanına",
       "Sosyal Hizmetler ve Sağlık Daire Başkanına",
       "İl emniyet müdürüne",
@@ -62373,7 +62379,7 @@
    "summary": [
     [
      "Amaç, kapsam ve adaylar (m. 1–5)",
-     "Yönetmelik, Polis Akademisi Başkanlığına bağlı polis eğitim kurumlarında (İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, polis meslek yüksekokulları ve diğer polis eğitim birimleri) öğrenim görenlerin Emniyet Genel Müdürlüğü kadrolarına aday polis memuru veya aday komiser yardımcısı olarak atanmadan önce girecekleri sözlü sınavı düzenler. Sınava; öğrenim süresini başarıyla tamamlayanlar, İç Güvenlik Fakültesinin birinci ve ikinci sınıfını başarıyla tamamlayıp lisansı süresinde bitiremeyen ya da bitiremeyeceği anlaşılanlar ve polis meslek yüksekokullarından dikey geçişle fakülteye kaydolup hazırlıkta başarısız olan ya da hazırlık hariç üç yıl (altı yarıyıl) içinde lisansı tamamlayamayanlar girer. Bu son iki grup polis memuru olarak atanır. Dayanağı 3201 sayılı Kanun ek m. 1 ile 4652 sayılı Kanun m. 15, 16 ve ek m. 1'dir."
+     "Yönetmelik, Polis Akademisi Başkanlığına bağlı polis eğitim kurumlarında (İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, polis meslek eğitim merkezleri ve polis meslek yüksekokulları) öğrenim görenlerin Emniyet Genel Müdürlüğü kadrolarına aday polis memuru veya aday komiser yardımcısı olarak atanmadan önce girecekleri sözlü sınavı düzenler. Sınava; öğrenim süresini başarıyla tamamlayanlar, İç Güvenlik Fakültesinin birinci ve ikinci sınıfını başarıyla tamamlayıp lisansı süresinde bitiremeyen ya da bitiremeyeceği anlaşılanlar ve polis meslek yüksekokullarından dikey geçişle fakülteye kaydolup hazırlıkta başarısız olan ya da hazırlık hariç üç yıl (altı yarıyıl) içinde lisansı tamamlayamayanlar girer. Bu son iki grup polis memuru olarak atanır. Dayanağı 3201 sayılı Kanun ek m. 1 ile 4652 sayılı Kanun m. 15, 16 ve ek m. 1'dir."
     ],
     [
      "Sınavın yeri, zamanı ve komisyonlar (m. 6–7)",
@@ -62867,10 +62873,10 @@
       "Polis Amirleri Eğitimi Merkezi",
       "Polis meslek yüksekokulları",
       "Jandarma ve Sahil Güvenlik Akademisi",
-      "Polis Akademisine bağlı diğer polis eğitim birimleri"
+      "Polis meslek eğitim merkezleri"
      ],
      "a": 3,
-     "e": "Yönetmelikte polis eğitim kurumu; İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, polis meslek yüksekokulları ve Polis Akademisi Başkanlığına bağlı diğer polis eğitim birimlerini kapsayacak şekilde tanımlanmıştır. Jandarma ve Sahil Güvenlik Akademisi ise İçişleri Bakanlığına bağlı ayrı bir güvenlik eğitim kurumudur ve Emniyet Genel Müdürlüğüne aday memur yetiştiren polis eğitim kurumları arasında sayılmaz. Dayanak: Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği m. 4.",
+     "e": "Yönetmelik m. 4/1-ç, polis eğitim kurumlarını Polis Akademisi Başkanlığına bağlı İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, polis meslek eğitim merkezleri ve polis meslek yüksekokulları olarak sayar. Jandarma ve Sahil Güvenlik Akademisi ise İçişleri Bakanlığına bağlı ayrı bir güvenlik eğitim kurumudur; jandarma ve sahil güvenlik personeli yetiştirir ve Emniyet Genel Müdürlüğüne aday memur yetiştiren polis eğitim kurumları arasında sayılmaz. Dayanak: Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği m. 4.",
      "l": 1,
      "k": "Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği m. 4"
     },
@@ -64018,7 +64024,7 @@
       "Ancak İç Güvenlik Fakültesine yeniden kaydolursa sınava girer."
      ],
      "a": 1,
-     "e": "Yönetmelik polis eğitim kurumu kavramına İç Güvenlik Fakültesi, polis meslek yüksekokulları ve diğer polis eğitim birimlerinin yanında Polis Amirleri Eğitimi Merkezini de açıkça dahil eder. Kapsam maddesi de eğitim süresini başarıyla tamamlayan öğrencileri sınava tabi tutar. Bu nedenle Selçuk da atanmadan önce sözlü sınava girmek zorundadır. Sınavsız atama veya yazılı sınav öngörülmemiştir. Dayanak: Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği m. 2 ve m. 4.",
+     "e": "Yönetmelik polis eğitim kurumu kavramına İç Güvenlik Fakültesi, polis meslek eğitim merkezleri ve polis meslek yüksekokullarının yanında Polis Amirleri Eğitimi Merkezini de açıkça dahil eder. Kapsam maddesi de eğitim süresini başarıyla tamamlayan öğrencileri sınava tabi tutar. Bu nedenle Selçuk da atanmadan önce sözlü sınava girmek zorundadır. Sınavsız atama veya yazılı sınav öngörülmemiştir. Dayanak: Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği m. 2 ve m. 4.",
      "l": 2,
      "k": "Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği m. 2 ve m. 4"
     },
@@ -64882,9 +64888,9 @@
       "Yardımcı hizmetler servisi"
      ],
      "a": 2,
-     "e": "Yönetmelikte müdürü bulunan kurumların servisleri yönetim; güvenlik ve gözetim; teknik; psiko-sosyal yardım; sağlık; eğitim ve öğretim; işyurdu ve yardımcı hizmetler olarak sayılmıştır. İstihbarat servisi bu sayım arasında yer almaz. Kurumda güvenlik ihtiyacı güvenlik ve gözetim servisi ile karşılanır; istihbarat faaliyetleri ise ayrı mevzuatla düzenlenen kolluk ve istihbarat birimlerinin işidir. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 9.",
+     "e": "Yönetmelikte müdürü bulunan kurumların servisleri yönetim; güvenlik ve gözetim; teknik; psiko-sosyal yardım; sağlık; eğitim ve öğretim; işyurdu ve yardımcı hizmetler olarak sayılmıştır. İstihbarat servisi bu sayım arasında yer almaz. Kurumda güvenlik ihtiyacı güvenlik ve gözetim servisi ile karşılanır; istihbarat faaliyetleri ise ayrı mevzuatla düzenlenen kolluk ve istihbarat birimlerinin işidir. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 6.",
      "l": 1,
-     "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 9"
+     "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 6"
     },
     {
      "q": "Bir infaz ve koruma memuru, yabancı uyruklu ve farklı inançtaki bir hükümlünün ziyaretçisine diğer ziyaretçilerden daha uzun bekleme süresi uygulamaktadır. Bu davranış Yönetmelikteki hangi ilkeye aykırıdır?",
@@ -64910,9 +64916,9 @@
       "Kurul kararına aykırı davranmıştır; disiplin kurulu karar verir"
      ],
      "a": 1,
-     "e": "Personel görevi nedeniyle edindiği bilgileri saklamakla yükümlüdür; hükümlünün hastalık bilgisinin dışarıyla paylaşılması bu yükümlülüğün açık ihlalidir. Personelin disiplin işlemlerinde 657 sayılı Kanun ve ilgili disiplin yönetmeliği uygulanır. Kurumdaki disiplin kurulu hükümlülerin disiplin işleriyle ilgilenir, personelin disiplin cezasını vermez. TCK m. 292 hükümlü veya tutuklunun kaçmasına ilişkindir. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 20.",
+     "e": "Personel görevi nedeniyle edindiği bilgileri saklamakla yükümlüdür; hükümlünün hastalık bilgisinin dışarıyla paylaşılması bu yükümlülüğün açık ihlalidir. Personelin disiplin işlemlerinde 657 sayılı Kanun ve ilgili disiplin yönetmeliği uygulanır. Kurumdaki disiplin kurulu hükümlülerin disiplin işleriyle ilgilenir, personelin disiplin cezasını vermez. TCK m. 292 hükümlü veya tutuklunun kaçmasına ilişkindir. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 20 ve m. 21.",
      "l": 3,
-     "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 20"
+     "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 20 ve m. 21"
     },
     {
      "q": "Aşağıdakilerden hangisi Yönetmelikte sayılan dört kuruldan biri değildir?",
@@ -65596,9 +65602,9 @@
       "10 gün"
      ],
      "a": 0,
-     "e": "Mektup okuma komisyonunca sakıncalı görülen mektup en geç 24 saat içinde disiplin kuruluna verilir. Disiplin kurulu mektubun verilip verilmeyeceğine karar verir; hükümlü bu kararın tebliğinden itibaren on beş gün içinde infaz hâkimliğine şikâyette bulunabilir. Yedi gün, adına gelen posta eşyasının kurum mutemedince postadan alınması için öngörülen süredir. Sonuç: 24 saat. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 104.",
+     "e": "Mektup okuma komisyonunca sakıncalı görülen mektup en geç 24 saat içinde disiplin kuruluna verilir. Disiplin kurulu mektubun verilip verilmeyeceğine karar verir; hükümlü bu kararın tebliğinden itibaren on beş gün içinde infaz hâkimliğine şikâyette bulunabilir. Yedi gün, adına gelen posta eşyasının kurum mutemedince postadan alınması için öngörülen süredir. Sonuç: 24 saat. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 105.",
      "l": 1,
-     "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 104"
+     "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 105"
     },
     {
      "q": "Disiplin kurulunun sakıncalı bulduğu mektubun kendisine verilmemesine karar verildiğini öğrenen hükümlü Kenan, bu karara karşı nereye ve hangi süre içinde başvurabilir?",
@@ -65671,7 +65677,7 @@
      "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 113"
     },
     {
-     "q": "Aşağıdaki hükümlülerden hangisine Yönetmeliğe göre mazeret izni, özel izin veya iş arama izni verilemez?",
+     "q": "Yönetmeliğin izinlere ilişkin genel kuralına (m. 113) göre aşağıdaki hükümlülerden hangisine mazeret izni, özel izin veya iş arama izni verilemez?",
      "o": [
       "Gençlik kapalı kurumundaki hükümlüye",
       "Açık kurumda bulunan hükümlüye",
@@ -65680,7 +65686,7 @@
       "Yüksek güvenlikli kapalı kurumda bulunan hükümlüye"
      ],
      "a": 4,
-     "e": "Yönetmeliğe göre yüksek güvenlikli kurumdakiler dışındaki hükümlülere mazeret izni, özel izin veya iş arama izni verilebilir. Yüksek güvenlikli kapalı kurumlar tehlikeli hâldeki ve düzeni bozan hükümlüler için ayrıldığından bu kurumdakiler izinlerden yararlanamaz. Açık, kapalı, kadın veya gençlik kurumlarındaki hükümlüler ise diğer şartları sağlıyorsa izinlerden yararlanabilir. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 113.",
+     "e": "Yönetmeliğe göre yüksek güvenlikli kurumdakiler dışındaki hükümlülere mazeret izni, özel izin veya iş arama izni verilebilir. Yüksek güvenlikli kapalı kurumlar tehlikeli hâldeki ve düzeni bozan hükümlüler için ayrıldığından bu kurumdakiler bu izinlerden yararlanamaz. Ancak m. 114/3 ayrıca, 5275 m. 25 kapsamındakiler hariç yüksek güvenlikli kurumdakiler de dahil, tehlikeli olmayan hükümlüye dış güvenlik refakatinde ve savcı onayıyla cenaze veya hasta ziyareti için kısa süreli izin verilmesine imkân tanır. Açık, kapalı, kadın veya gençlik kurumlarındaki hükümlüler ise diğer şartları sağlıyorsa izinlerden yararlanabilir. Dayanak: Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 113.",
      "l": 2,
      "k": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik m. 113"
     },

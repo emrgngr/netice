@@ -71,7 +71,7 @@ E) Yalnız gece girişi yasaktır.
 
 Birinci derece bölgelerin **çevresinde** veya yurt savunması için gerekli görülen diğer yerlerde kurulur. Birinci derece bölge sınırından başlayarak **5 kilometreye kadar** uzaktan geçen hatla belirlenir; hat, savunma tesislerini kara gözetlemesine karşı gizleyen **sırtların en yüksek noktalarından** geçirilir. Zorunlu hâllerde bu mesafe **10 kilometreye** kadar uzatılabilir. Birinci derecenin aksine ikinci derece kara bölgelerinin sınırları **Resmî Gazete'de yayımlanır**.
 
-**Türk vatandaşları için:** Bölgede **oturmak, seyahat etmek, tarım, meslek ve sanat** icra etmek **serbesttir**. Ancak millî güvenlik gerektirirse bölgede oturanlar dışındaki vatandaşların bu faaliyetleri Cumhurbaşkanı kararıyla sınırlandırılabilir.
+**Türk vatandaşları için:** Bölgede **oturmak, seyahat etmek, tarım, meslek ve sanat** icra etmek **serbesttir**. Ancak millî güvenlik gerektirirse bölgede oturanlar dışındaki vatandaşların yalnız **oturma, zirai faaliyet ile meslek ve sanat icrası** Cumhurbaşkanı kararıyla sınırlandırılabilir; **seyahat** bu sınırlama kapsamında sayılmamıştır (m. 9/a).
 
 **Yabancılar için:**
 

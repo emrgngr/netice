@@ -125,7 +125,7 @@ E) İki yıl geçmeden dönemez.
 
 ## 5. Vazife Malullüğü, İdari Polis ve Geçici Silah Muhafazası
 
-**Vazife malullüğü (m. 17).** Görev sırasında veya görevden dolayı uğranılan kaza ya da saldırı nedeniyle yaralanan veya sakat kalan personelin (askerlik hizmetini yaparken görevin etkisiyle yaralananlar dahil) tedavisi **DMK m. 105**'e göre sağlanır. Vazife malullüğü talebinde C, D ve E dilimi taşıyanların dosyaları Personel Dairesi Başkanlığı aracılığıyla **SGK'ya** gönderilir. SGK'nın vazife malullüğüne karar verdiği ve çalışmaya devam eden personel, birimlerinin **faal görevleri dışında sivil olarak** çalıştırılır. Yönetmelik bu personeli **idari polis** olarak tanımlar (m. 4).
+**Vazife malullüğü (m. 17).** Görev sırasında veya görevden dolayı uğranılan kaza ya da saldırı nedeniyle yaralanan veya sakat kalan personelin (Emniyet Teşkilatında görev yapmakta iken fiilî askerlik görevi için aylıksız izne ayrılıp askerlik hizmetini ifa ederken görevin sebep ve tesiriyle yaralanan veya sakat kalanlar dahil) tedavisi **DMK m. 105**'e göre sağlanır. Vazife malullüğü talebinde C, D ve E dilimi taşıyanların dosyaları Personel Dairesi Başkanlığı aracılığıyla **SGK'ya** gönderilir. SGK'nın vazife malullüğüne karar verdiği ve çalışmaya devam eden personel, birimlerinin **faal görevleri dışında sivil olarak** çalıştırılır. Yönetmelik bu personeli **idari polis** olarak tanımlar (m. 4).
 
 **Geçici silah muhafazası (m. 23).** Silah taşıyan bir meslekte ruh sağlığı özel önem taşır:
 

@@ -295,7 +295,7 @@ AİHS m.15/2, olağanüstü hâlde bile askıya alınamayacak haklar arasında *
 - **Kamu Denetçiliği Kurumu (Ombudsman):** 6328 sayılı Kanun'la kurulmuştur; idarenin işleyişiyle ilgili şikâyetleri inceler ve tavsiye kararları verir.
 - **Türkiye İnsan Hakları ve Eşitlik Kurumu (TİHEK):** 6701 sayılı Kanun'la kurulmuştur; ayrımcılık başvurularını inceler ve **ulusal önleme mekanizması** sıfatıyla gözaltı yerlerini ziyaret eder.
 - **Kolluk Gözetim Komisyonu:** 6713 sayılı Kanun'la kurulmuştur; kolluk görevlilerine ilişkin şikâyetlerin etkin ve şeffaf biçimde izlenmesine yönelik bir mekanizmadır.
-- **Dilekçe hakkı (Anayasa m.74):** Vatandaşlar ve karşılıklılık esası gözetilerek yabancılar, kendileriyle veya kamu ile ilgili dilek ve şikâyetlerini yetkili makamlara **yazıyla** bildirebilir.
+- **Dilekçe hakkı (Anayasa m.74):** Vatandaşlar ve **karşılıklılık esası gözetilmek kaydıyla Türkiye'de ikamet eden yabancılar**, kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında yetkili makamlara ve TBMM'ye **yazıyla** başvurabilir.
 
 :::ornek Örnek 6 — Kavram eşleştirme (denetim mekanizmaları)
 Aşağıda insan haklarının korunmasına ilişkin bazı belge ve kurumlar (a–c) ile işlevleri (1–3) verilmiştir.

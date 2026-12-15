@@ -13203,14 +13203,14 @@
     {
      "q": "Sınır hattında, birinci derece askerî yasak bölge içinde kalan Bayram'ın tarlası kamulaştırılmadan bırakılmıştır. Bayram tarlasında çalışmaya devam edip edemeyeceğini sormaktadır. Bu durumla ilgili doğru bilgi hangisidir?",
      "o": [
-      "Kara sınırları ve kıyılarda birinci derece bölgedeki taşınmazların kamulaştırılması zorunlu değildir; sahibi yetkili komutanlığın belirlediği esaslar içinde yararlanabilir.",
+      "Kara sınırları ve kıyılarda birinci derece bölgedeki taşınmazların kamulaştırılması zorunlu değildir; yerli halkın bu taşınmazlardan yararlanma esasları yönetmelikle belirlenir.",
       "Birinci derece bölgede kalan tüm taşınmazlar istisnasız kamulaştırılmak zorundadır.",
       "Kamulaştırılmayan taşınmaz kendiliğinden Hazineye geçer.",
       "Bayram tarlayı ancak Cumhurbaşkanı kararıyla kullanabilir.",
       "Kamulaştırma yapılmadıysa yasak bölge hükümsüz hâle gelir."
      ],
      "a": 0,
-     "e": "Birinci derece askerî yasak bölgelerdeki taşınmazlar kural olarak kamulaştırılır; ancak kara sınırları ve kıyılarda kamulaştırma zorunlu değildir. Kamulaştırılmayan yerlerde yararlanma, yetkili komutanlığın gözetimi ve belirlediği esaslar içinde olur.",
+     "e": "Birinci derece askerî yasak bölgelerdeki taşınmazlar kural olarak kamulaştırılır; ancak kara sınırları ve kıyılarda kamulaştırma zorunlu değildir. Kamulaştırılmayan taşınmazlardan yerli halkın yararlanma esasları ile bölgeye giriş yasağına ilişkin esaslar yönetmelikle belirlenir (2565 m. 7/2-3).",
      "l": 1
     },
     {
@@ -13219,11 +13219,11 @@
       "Türk vatandaşları yalnızca Genelkurmay izniyle girebilir.",
       "Türk vatandaşlarının her girişi için valilik izni gerekir.",
       "Türk vatandaşlarının bu bölgelerde oturması tamamen yasaktır.",
-      "Türk vatandaşları ikinci derece bölgelerde kural olarak serbestçe dolaşır ve oturur; ancak Cumhurbaşkanı gerekli gördüğü bölgelerde bunu sınırlayabilir.",
+      "Türk vatandaşları ikinci derece bölgelerde kural olarak serbestçe dolaşır ve oturur; ancak Cumhurbaşkanı millî güvenlik gereken bölgelerde, bölgede oturmayanların oturma ve çalışmasını sınırlayabilir.",
       "Türk vatandaşlarının girişi yalnızca gündüz saatlerinde serbesttir."
      ],
      "a": 3,
-     "e": "İkinci derece askerî yasak bölgelerde Türk vatandaşlarının giriş, dolaşma ve oturması serbesttir; Cumhurbaşkanı gerekli gördüğü bölgelerde bu serbestliği sınırlayabilir.",
+     "e": "İkinci derece askerî yasak bölgelerde Türk vatandaşlarının giriş, dolaşma ve oturması serbesttir; millî güvenlik gerektiren bölgelerde Cumhurbaşkanı kararıyla yalnız bölgede oturanlar dışındaki vatandaşların oturma, zirai faaliyet, meslek ve sanat icrası sınırlandırılabilir (2565 m. 9/a). Aysel bölgede oturduğundan bu sınırlamanın kapsamı dışındadır.",
      "l": 2
     },
     {
@@ -13236,7 +13236,7 @@
       "Yabancılar ikinci derece askerî yasak bölgelerde taşınmaz edinemez."
      ],
      "a": 4,
-     "e": "Yabancı gerçek ve tüzel kişiler ikinci derece askerî yasak bölgelerde mülkiyet veya ayni hak edinemez; ayrıca izinsiz giremez, taşınmaz kiralayamaz.",
+     "e": "Yabancı gerçek ve tüzel kişiler ikinci derece askerî yasak bölgelerde taşınmaz mal edinemez; ayrıca izinsiz giremez, taşınmaz kiralayamaz.",
      "l": 1
     },
     {
@@ -13253,7 +13253,7 @@
      "l": 1
     },
     {
-     "q": "Yabancı uyruklu turist Elena, ikinci derece askerî yasak bölgedeki bir dağ köyünü ziyaret etmek istemektedir. Elena'nın izni hangi makamdan alınır?",
+     "q": "Bir yabancı şirketin görevli mühendisi olan yabancı uyruklu sivil Elena, görevi gereği ikinci derece kara askerî yasak bölgedeki bir dağ köyüne gidecektir. Elena'nın izni hangi makamdan alınır?",
      "o": [
       "Hiçbir izne gerek yoktur",
       "Doğrudan Genelkurmay Başkanlığından",
@@ -13262,7 +13262,7 @@
       "Garnizon komutanlığının görüşü alınarak valilikten"
      ],
      "a": 4,
-     "e": "Yabancı sivillerin ikinci derece askerî yasak bölgeye girişi, garnizon komutanlığının görüşü alınarak valilikçe verilen izne bağlıdır. Yabancı askerî personel için izin makamı Genelkurmay Başkanlığıdır.",
+     "e": "Görevli yabancı uyruklu sivillerin ikinci derece kara askerî yasak bölgeye girişi, garnizon komutanlığının görüşü alınarak valilikçe verilen izne bağlıdır. Görevli yabancı askerî personel için izin makamı Genelkurmay Başkanlığıdır (2565 m. 9/c).",
      "l": 2
     },
     {
@@ -13305,16 +13305,16 @@
      "l": 1
     },
     {
-     "q": "İkinci derece askerî yasak bölge sınırındaki bir tepeden Rıza, dürbünle bir askerî tesisi uzun süre izlemektedir. Bu davranış hakkında doğru değerlendirme hangisidir?",
+     "q": "İkinci derece kara askerî yasak bölgesi içindeki bir tepeden Rıza, dürbünle bir askerî tesisi uzun süre izlemektedir. Bu davranış hakkında doğru değerlendirme hangisidir?",
      "o": [
       "Yalnızca yabancıların gözetlemesi yasaktır.",
       "Dürbünle gözetleme serbesttir; yalnızca fotoğraf yasaktır.",
-      "İkinci derece bölgelerde dürbün ve benzeri araçlarla gözetleme yasaktır.",
+      "Bölgedeki askerî tesislerin izinsiz olarak dürbünle gözetlenmesi yasaktır.",
       "Gözetleme ancak gece yapılırsa yasaktır.",
       "Bu yasak yalnızca birinci derece deniz bölgelerinde geçerlidir."
      ],
      "a": 2,
-     "e": "İkinci derece askerî yasak bölgelerde fotoğraf çekmek, kroki çizmek ve dürbün gibi araçlarla gözetleme yapmak yasaktır.",
+     "e": "İkinci derece kara askerî yasak bölgelerde bölge içindeki askerî tesislerin ve birinci derece bölgelerin dürbünle gözetlenmesi, fotoğraf ve filminin çekilmesi, kroki ve not alınması, görevliler ve Genelkurmay Başkanlığının izin verdikleri dışında yasaktır (2565 m. 9/h).",
      "l": 2
     },
     {
@@ -13405,7 +13405,7 @@
       "Yalnızca Türkiye Havacılık Neşriyatına kayıt"
      ],
      "a": 1,
-     "e": "İkinci derece hava askerî yasak bölgelerinde havadan fotoğraf çekilmesi ve yabancıların kullanımındaki hava araçlarının uçuşu Genelkurmay Başkanlığının olumlu görüşüne bağlıdır.",
+     "e": "İkinci derece hava askerî yasak bölgelerinde tarım, turizm ve diğer amaçlarla havadan fotoğraf ve film çekilmesi Genelkurmay Başkanlığının olumlu görüşüne bağlıdır; yabancı uyruklu kişilerin kullanımındaki hava araçlarının uçuşu ise Genelkurmay müsaadesine tabidir (2565 m. 17).",
      "l": 1
     },
     {
@@ -13438,13 +13438,13 @@
      "q": "Bir askerî güvenlik bölgesinin 150 metre yakınında Haydar, akaryakıt ve tüp deposu açmak istemektedir. Bu konudaki doğru bilgi hangisidir?",
      "o": [
       "Yasak mesafesi 50 metre olduğundan depo açılabilir.",
-      "Askerî güvenlik bölgesi sınırına 200 metre mesafede yanıcı ve patlayıcı madde bulundurulması yasaktır.",
+      "Güvenlik bölgesinin dış sınırından 200 metreye kadar yanıcı madde deposu açılması yasaklanabilir; 150 metre bu alanın içindedir.",
       "Yalnızca birinci derece yasak bölgelerde bu tür yasak vardır.",
       "Belediye ruhsatı alınırsa depo açılabilir.",
       "Yasak yalnızca gece faaliyetleri için geçerlidir."
      ],
      "a": 1,
-     "e": "Özel güvenlik ve askerî güvenlik bölgelerinin sınırından itibaren 200 metre içinde yanıcı ve patlayıcı madde bulundurulması yasaktır; 150 metre bu mesafenin içindedir.",
+     "e": "2565 m. 21/b: Güvenlik bölgelerinin (özel ve askerî) dış sınırından itibaren en çok 200 metreye kadar olan sahada yangın ve patlama tehlikesi gösteren her türlü maddenin imali, depolanması ve satış yerlerinin açılması yasaklanabilir. Bu yasak kendiliğinden değil, takdire bağlıdır; askerî güvenlik bölgelerinde yasak sınırını garnizon komutanı ile mahallî mülki amir birlikte belirler. Haydar'ın deposu 150 metrede olduğundan yasak kapsamına alınabilir.",
      "l": 2
     },
     {
@@ -13461,7 +13461,7 @@
      "l": 3
     },
     {
-     "q": "Bir rafinerinin çevresindeki özel güvenlik bölgesinin yakınında tarla sahibi Ahmet, 200 metrelik alanda hangi zirai ürünlerin ekilemeyeceğini öğrenmek istemektedir. Bunu belirleyen makam hangisidir?",
+     "q": "Bir rafinerinin çevresindeki özel güvenlik bölgesinin yakınında tarla sahibi Ahmet, dış sınırdan 200 metreye kadar olan alanda hangi tür zirai ürünün yetiştirileceğine kimin karar verebileceğini öğrenmek istemektedir. Bu makam hangisidir?",
      "o": [
       "Tarım kredi kooperatifi",
       "Genelkurmay Başkanlığı",
@@ -13470,7 +13470,7 @@
       "Rafineri yönetimi"
      ],
      "a": 2,
-     "e": "Özel güvenlik ve askerî güvenlik bölgelerinin 200 metre yakınında yetiştirilmesi yasak zirai ürünleri mülki amir belirler.",
+     "e": "2565 m. 21/f: Güvenlik bölgelerinin dış sınırlarından itibaren 200 metreye kadar olan bölgelerde hangi tür zirai ürünün yetiştirileceğine mahallî mülki amirler karar verebilir.",
      "l": 3
     },
     {
@@ -13483,7 +13483,7 @@
       "Hiçbir yerden izin alınamaz; foto mutlak yasaktır"
      ],
      "a": 0,
-     "e": "Özel güvenlik ve askerî güvenlik bölgelerinde fotoğraf çekmek ilgili birlik komutanlığının iznine bağlıdır. Kamulaştırılmış bölgelere izinsiz giriş de yasaktır.",
+     "e": "2565 m. 21/e: Askerî güvenlik bölgesi olarak tespit edilen TSK tesislerinin fotoğraf ve filminin çekilmesi, harita, resim ve krokisinin yapılması, not alınması bu amaçla görevlendirilmiş olanlar ile ilgili birlik komutanlığı tarafından izin verilmiş olanlar dışındakilere yasaktır. Kamulaştırılmış güvenlik bölgelerine izinsiz giriş de yasaktır (m. 21/c).",
      "l": 3
     },
     {
@@ -13496,7 +13496,7 @@
       "Atış alanlarını yalnızca Cumhurbaşkanı kararıyla kurabilir."
      ],
      "a": 3,
-     "e": "Atış, tatbikat ve eğitim alanları Genelkurmay Başkanlığınca geçici askerî güvenlik bölgesi olarak ilan edilebilir.",
+     "e": "2565 m. 32: Genelkurmay Başkanlığı; girilmesinde sakınca görülen atış alanları ile tatbikat bölgelerini, atış ve tatbikatın devam ettiği belirli süreler için kara, deniz ve hava askerî güvenlik bölgesi olarak ilan etmeye yetkilidir.",
      "l": 1
     },
     {
@@ -13552,16 +13552,16 @@
      "l": 2
     },
     {
-     "q": "Bir sınır ilçesinde sınır hattının korunmasına ilişkin görevlerin hangi bakanlığa ait olduğunu soran stajyer kaymakam Burak'a verilecek doğru cevap hangisidir?",
+     "q": "3497 sayılı Kara Sınırlarının Korunması ve Güvenliği Hakkında Kanun'a göre kara sınırlarını korumak ve güvenliğini sağlamak görevi kime aittir?",
      "o": [
-      "Millî Savunma Bakanlığı",
-      "İçişleri Bakanlığı",
-      "Dışişleri Bakanlığı",
-      "Ticaret Bakanlığı",
-      "Ulaştırma ve Altyapı Bakanlığı"
+      "Jandarma Genel Komutanlığı",
+      "Kara Kuvvetleri Komutanlığı",
+      "Emniyet Genel Müdürlüğü",
+      "Sahil Güvenlik Komutanlığı",
+      "Gümrük Muhafaza Genel Müdürlüğü"
      ],
      "a": 1,
-     "e": "Kara sınırlarının korunması ve güvenliğine ilişkin görev İçişleri Bakanlığına aittir; sınır birimleri bu kapsamda görev yapar.",
+     "e": "3497 sayılı Kanun m. 2: Kara sınırlarını korumak ve güvenliğini sağlamak görevi Kara Kuvvetleri Komutanlığına ait olup bu görev sınır birliklerince yerine getirilir. Kara Kuvvetleri Komutanlığı bu görevleri gerektiğinde ilgili bakanlıklar, mülki ve adli makamlar ile güvenlik kuvvetleriyle iş birliği yaparak yürütür. Dayanak: 3497 sayılı Kara Sınırlarının Korunması ve Güvenliği Hakkında Kanun m. 2.",
      "l": 2
     },
     {
@@ -13578,7 +13578,7 @@
      "l": 3
     },
     {
-     "q": "İkinci derece deniz askerî yasak bölgelerinin genişliği en fazla ne kadar olabilir?",
+     "q": "İkinci derece deniz askerî yasak bölgelerinin genişliği kural olarak en fazla ne kadar olabilir?",
      "o": [
       "2 deniz mili",
       "1 deniz mili",
@@ -13630,7 +13630,7 @@
      "l": 3
     },
     {
-     "q": "Askerî yasak bölgeler ve güvenlik bölgelerinde kurulacak fiziki güvenlik sistemlerine ilişkin düzenlemeyi hangi bakanlıklar birlikte yapar?",
+     "q": "2565 sayılı Kanun'a göre Cumhurbaşkanınca kararlaştırılan sınır bölgelerinde kurulan fiziki güvenlik sisteminin kurulmasından ve idame ettirilmesinden hangi bakanlıklar sorumludur?",
      "o": [
       "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ile Kültür ve Turizm Bakanlığı",
       "Adalet Bakanlığı ve Dışişleri Bakanlığı",
@@ -13639,7 +13639,7 @@
       "Yalnızca Enerji ve Tabiî Kaynaklar Bakanlığı"
      ],
      "a": 3,
-     "e": "Fiziki güvenlik sistemlerine ilişkin esaslar Millî Savunma Bakanlığı ile İçişleri Bakanlığınca belirlenir.",
+     "e": "2565 m. 31: Cumhurbaşkanınca kararlaştırılan sınır bölgelerinde fiziki güvenlik sistemi tesis edilir; sistemin kurulmasından ve idame ettirilmesinden Millî Savunma Bakanlığı ve İçişleri Bakanlığı sorumludur.",
      "l": 3
     },
     {
@@ -14294,7 +14294,7 @@
      "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 8"
     },
     {
-     "q": "İkinci derece kara askerî yasak bölgesinde bulunan bir köyde millî güvenlik gerekçesiyle, köyde oturmayan vatandaşların bölgede seyahatinin sınırlandırılması gündeme gelmiştir. 2565 sayılı Kanun'a göre bu sınırlama kimin kararıyla yapılabilir?",
+     "q": "İkinci derece kara askerî yasak bölgesinde bulunan bir köyde millî güvenlik gerekçesiyle, köyde oturmayan vatandaşların bölgede oturmalarının ve zirai faaliyette bulunmalarının sınırlandırılması gündeme gelmiştir. 2565 sayılı Kanun'a göre bu sınırlama kimin kararıyla yapılabilir?",
      "o": [
       "Cumhurbaşkanı kararıyla",
       "Jandarma karakol komutanının kararıyla",
@@ -14303,7 +14303,7 @@
       "Kaymakamın kararıyla"
      ],
      "a": 0,
-     "e": "Kanun'un 9. maddesine göre ikinci derece kara askerî yasak bölgelerinde Türk vatandaşlarının oturması, seyahat etmesi, tarım, meslek ve sanat icra etmesi serbesttir. Ancak millî güvenlik gerektirirse bölgede oturanlar dışındaki vatandaşların bu faaliyetleri Cumhurbaşkanı kararıyla sınırlandırılabilir. Bu nedenle kaymakam, karakol komutanı veya yetkili komutanlık tek başına böyle genel bir sınırlama getiremez; bölgede oturanlar ise bu sınırlamanın kapsamı dışındadır. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 9.",
+     "e": "Kanun'un 9. maddesine göre ikinci derece kara askerî yasak bölgelerinde Türk vatandaşlarının oturması, seyahat etmesi, tarım, meslek ve sanat icra etmesi serbesttir. Ancak millî güvenlik gerektirirse bölgede oturanlar dışındaki vatandaşların bölgede oturmaları, zirai faaliyetleri, meslek ve sanatlarını icra etmeleri Cumhurbaşkanı kararıyla sınırlandırılabilir; seyahat bu sınırlama listesinde sayılmamıştır. Bu nedenle kaymakam, karakol komutanı veya yetkili komutanlık tek başına böyle genel bir sınırlama getiremez; bölgede oturanlar ise bu sınırlamanın kapsamı dışındadır. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 9.",
      "l": 3,
      "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 9"
     },
@@ -14434,7 +14434,7 @@
      "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 13"
     },
     {
-     "q": "Türk vatandaşı bir deniz bilimci, ikinci derece deniz askerî yasak bölgesinde, daimî tesis kurmadan deniz dibindeki mineral kaynakları araştırmak istemektedir. 2565 sayılı Kanun'a göre bu faaliyet hakkında hangisi doğrudur?",
+     "q": "Türk vatandaşı bir maden arama girişimcisi, ikinci derece deniz askerî yasak bölgesinde, daimî tesis kurmadan deniz dibindeki doğal kaynakları aramak istemektedir. 2565 sayılı Kanun'a göre bu faaliyet hakkında hangisi doğrudur?",
      "o": [
       "Deniz dibi kaynak araması hiçbir şekilde yapılamaz",
       "Faaliyet serbesttir, ancak araştırmacının yanında mutlaka bir sahil güvenlik personeli bulunmalıdır",
@@ -14443,7 +14443,7 @@
       "Bu faaliyet yalnız yabancı uyruklu kişilerce yapılabilir"
      ],
      "a": 2,
-     "e": "Kanun'un 13. maddesine göre ikinci derece deniz askerî yasak bölgelerinde balıkçılık, süngercilik gibi daimî tesis gerektirmeyen su ürünleri avcılığı ile deniz dibi kaynak araması Türk vatandaşları için serbesttir. Sabit tesis kurma ve bilimsel araştırma ise Genelkurmay'ın olumlu görüşüne bağlıdır. Soruda daimî tesis kurulmadan yapılan kaynak araması anlatıldığından serbest faaliyetler kapsamında değerlendirilir. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 13.",
+     "e": "Kanun'un 13. maddesine göre ikinci derece deniz askerî yasak bölgelerinde balıkçılık, süngercilik gibi daimî tesis gerektirmeyen su ürünleri avcılığı ile deniz dibi kaynak araması Türk vatandaşları için serbesttir. Sabit tesis kurma ve ilmî araştırma ise Genelkurmay'ın olumlu görüşüne bağlıdır. Soruda daimî tesis kurulmadan yapılan kaynak araması anlatıldığından serbest faaliyetler kapsamında değerlendirilir. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 13.",
      "l": 3,
      "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 13"
     },
@@ -14681,9 +14681,9 @@
       "Uçuş, helikopter Emniyet'e ait olduğundan yalnızca İçişleri Bakanlığının iznine bağlıdır"
      ],
      "a": 2,
-     "e": "Kanun'a göre birinci derece hava askerî yasak bölgesinde Türk askerî hava araçları hariç, Türk veya yabancı her türlü hava aracının uçması veya inmesi Genelkurmay Başkanlığının iznine bağlıdır. Emniyet Genel Müdürlüğüne ait helikopter bir kamu aracı olsa da askerî hava aracı değildir; bu nedenle istisnadan yararlanmaz. Olağanüstü hava, arıza veya yakıt kritiği gibi acil hâllerde ise izinsiz uçuş veya iniş mümkündür. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 16.",
+     "e": "Kanun'a göre birinci derece hava askerî yasak bölgesinde Türk askerî hava araçları hariç, Türk veya yabancı her türlü hava aracının uçması veya inmesi Genelkurmay Başkanlığının iznine bağlıdır. Emniyet Genel Müdürlüğüne ait helikopter bir kamu aracı olsa da askerî hava aracı değildir; bu nedenle istisnadan yararlanmaz. Olağanüstü hava, arıza veya yakıt kritiği gibi acil hâllerde ise izinsiz uçuş veya iniş mümkündür. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 15.",
      "l": 3,
-     "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 16"
+     "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 15"
     },
     {
      "q": "Yabancı uyruklu bir pilotun kullandığı tek motorlu gezi uçağı, ikinci derece hava askerî yasak bölgesi üzerinde gezinti uçuşu yapmak istemektedir. Uçuş kontrollü hava yolu dışında yapılacaktır. 2565 sayılı Kanun'a göre hangisi doğrudur?",
@@ -14961,7 +14961,7 @@
       "Yalnız kara"
      ],
      "a": 1,
-     "e": "Kanun'un 1. maddesine göre yurt savunması bakımından hayati önemdeki askerî tesisler, bölgeler ve sınırların güvenlik ve gizliliğini sağlamak için bunların çevresinde, kıyılarında ve havasında kara, deniz ve hava askerî yasak bölgeleri kurulur. Kara ve deniz bölgeleri birinci ve ikinci derece olarak ayrılır. Hava bölgeleri de birinci ve ikinci derece kara ve deniz bölgelerinin üzerinde, yatayda en az 25 kilometrelik sahayı kapsayacak şekilde belirlenir. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 1.",
+     "e": "Kanun'un 1. maddesine göre yurt savunması bakımından hayati önemdeki askerî tesisler, bölgeler ve sınırların güvenlik ve gizliliğini sağlamak için bunların çevresinde, kıyılarında ve havasında kara, deniz ve hava askerî yasak bölgeleri kurulur. Kara ve deniz bölgeleri birinci ve ikinci derece olarak ayrılır. Hava bölgeleri de birinci ve ikinci derece olarak ayrılır; birinci derece hava bölgesi birinci derece kara ve deniz bölgelerinin, ikinci derece hava bölgesi ise bunlar dışındaki stratejik tesislerin üzerinde, yatayda en az 25 kilometrelik sahayı kapsayacak şekilde kurulur. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 1.",
      "l": 1,
      "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 1"
     },
@@ -15014,7 +15014,7 @@
       "Resim yapmak yalnız ikinci derece bölgede yasaktır",
       "Sanatsal faaliyetler her türlü yasaktan muaftır",
       "Resim fotoğraf olmadığından serbesttir",
-      "Bölgenin izinsiz olarak resim ve kroki yapılması yasaktır"
+      "Bölgenin izinsiz olarak resminin ve krokisinin yapılması yasaktır"
      ],
      "a": 4,
      "e": "Kanun'un 7. maddesine göre birinci derece kara askerî yasak bölgesinin fotoğraf ve filmini çekmek, harita, resim ve kroki yapmak ve not almak görevliler ve Genelkurmay'ın izin verdikleri dışında yasaktır. Resim yapmak da açıkça sayıldığından sanatsal amaç sonucu değiştirmez. İzin, bilgi verme ile değil, Genelkurmay'ın açık izniyle sağlanabilir. Bu tür ihlallerde fiil daha ağır bir suç oluşturmuyorsa Kanun'un ceza hükümleri uygulanır. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 7.",
@@ -15115,7 +15115,7 @@
       "I, II ve III"
      ],
      "a": 4,
-     "e": "Kanun'un 23. maddesine göre askerî yasak bölgelerin ve güvenlik bölgelerinin bağlanacağı yetkili komutanlığı, kuvvet komutanlığının, Jandarma Genel Komutanlığının veya Sahil Güvenlik Komutanlığının teklifi üzerine Genelkurmay Başkanlığı belirler. Jandarma ve Sahil Güvenlik özellikle kara sınırları ve kıyılarda görev yaptığından teklif makamları arasında sayılmıştır. Bu nedenle üç makam da teklifte bulunabilir; karar ise Genelkurmay'a aittir. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 23.",
+     "e": "Kanun'un 23. maddesine göre askerî yasak bölgeler ile askerî güvenlik bölgelerinin bağlanacağı yetkili komutanlığı, kuvvet komutanlığının, Jandarma Genel Komutanlığının veya Sahil Güvenlik Komutanlığının teklifi üzerine Genelkurmay Başkanlığı belirler. Jandarma ve Sahil Güvenlik özellikle kara sınırları ve kıyılarda görev yaptığından teklif makamları arasında sayılmıştır. Bu nedenle üç makam da teklifte bulunabilir; karar ise Genelkurmay'a aittir. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 23.",
      "l": 3,
      "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 23"
     },
@@ -15199,9 +15199,9 @@
       "Yalnız özel güvenlik bölgelerinin ve barajlar gibi kamu tesislerinin çevresindeki alanların üzerinde"
      ],
      "a": 1,
-     "e": "Kanun'a göre hava askerî yasak bölgeleri birinci derece kara ve deniz askerî yasak bölgelerinin, ikinci derecede ise stratejik tesislerin üzerinde ve bunların dış sınırlarından itibaren yatayda en az 25 kilometrelik hava sahasını kapsayacak şekilde kurulur; dikeyde limitsizdir ve millî hudutlar dışına çıkamaz. Bu nedenle uluslararası sular üzerinde kurulamaz. Sınırlarını Cumhurbaşkanı belirler. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 14.",
+     "e": "Kanun'a göre hava askerî yasak bölgeleri birinci derece kara ve deniz askerî yasak bölgelerinin, ikinci derecede ise stratejik tesislerin üzerinde ve bunların dış sınırlarından itibaren yatayda en az 25 kilometrelik hava sahasını kapsayacak şekilde kurulur; dikeyde limitsizdir ve millî hudutlar dışına çıkamaz. Bu nedenle uluslararası sular üzerinde kurulamaz. Sınırlarını Cumhurbaşkanı belirler. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 14, 16.",
      "l": 3,
-     "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 14"
+     "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 14, 16"
     },
     {
      "q": "Türk vatandaşı Volkan, birinci derece hava askerî yasak bölgesi içinde kalan arazisinin görüntüsünü almak için insansız hava aracı uçurmak istemektedir. 2565 sayılı Kanun'a göre hangisi doğrudur?",
@@ -15213,9 +15213,9 @@
       "İnsansız hava araçları hava aracı sayılmadığından serbesttir"
      ],
      "a": 0,
-     "e": "Kanun'a göre birinci derece hava askerî yasak bölgesinde Türk askerî hava araçları hariç, Türk veya yabancı her türlü hava aracının uçması veya inmesi Genelkurmay Başkanlığının iznine bağlıdır. İnsansız hava aracı da bu kapsamda değerlendirilir. Arazinin Volkan'a ait olması veya alçak irtifada uçulması izin şartını ortadan kaldırmaz. Ayrıca kara bölgelerinde fotoğraf ve film çekme yasağı da bulunduğundan görüntü alınması ayrıca sorun yaratır. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 16.",
+     "e": "Kanun'a göre birinci derece hava askerî yasak bölgesinde Türk askerî hava araçları hariç, Türk veya yabancı her türlü hava aracının uçması veya inmesi Genelkurmay Başkanlığının iznine bağlıdır. İnsansız hava aracı da bu kapsamda değerlendirilir. Arazinin Volkan'a ait olması veya alçak irtifada uçulması izin şartını ortadan kaldırmaz. Ayrıca kara bölgelerinde fotoğraf ve film çekme yasağı da bulunduğundan görüntü alınması ayrıca sorun yaratır. Dayanak: 2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 15.",
      "l": 2,
-     "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 16"
+     "k": "2565 sayılı Askerî Yasak Bölgeler ve Güvenlik Bölgeleri Kanunu m. 15"
     },
     {
      "q": "Genelkurmay Başkanlığından izin almış bir belgesel ekibi, birinci derece kara askerî yasak bölgesindeki tarihî bir kalenin film çekimini yapmaktadır. Devriye görevindeki jandarmanın tutumu ne olmalıdır?",
@@ -17016,7 +17016,7 @@
       "Personele mazeret izni vermek"
      ],
      "a": 1,
-     "e": "97/9707 sayılı Yönetmelik mülki idare amirine bu yerlerde görevli amir ve memurlar için değerlendirme raporu düzenleme, disiplin işlemi yapılmasını isteme, takdirname verme, soruşturma açma, hizmetin gerektirdiği hâllerde görevden uzaklaştırma tedbirine başvurma ve mazeret izni verme yetkileri tanır. Memuriyetten çıkarma ise ilgili kurumun disiplin kurulu kararıyla verilen bir cezadır; mülki idare amirinin doğrudan yetkisinde değildir. Dayanak: Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin Sağlanması, Görev ve Hizmetlerin Yürütülmesi Hakkında Yönetmelik.",
+     "e": "97/9707 sayılı Yönetmelik mülki idare amirine bu yerlerde görevli amir ve memurlar için değerlendirme raporu düzenleme, disiplin işlemi yapılmasını isteme, gerekirse disiplin kovuşturması yapıp uyarma ve kınama cezası verme, takdirname verme, soruşturma açma, hizmetin gerektirdiği hâllerde görevden uzaklaştırma tedbirine başvurma ve mazeret izni verme yetkileri tanır. Memuriyetten çıkarma ise ilgili kurumun disiplin kurulu kararıyla verilen bir cezadır; mülki idare amirinin doğrudan yetkisinde değildir. Dayanak: Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin Sağlanması, Görev ve Hizmetlerin Yürütülmesi Hakkında Yönetmelik.",
      "l": 3,
      "k": "Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin Sağlanması, Görev ve Hizmetlerin Yürütülmesi Hakkında Yönetmelik"
     },
@@ -17324,9 +17324,9 @@
       "Ticaret il müdürlüğüne"
      ],
      "a": 2,
-     "e": "Sınır birliğinin yakaladığı düzensiz göçmenler yetkili kolluk kuvvetince teslim alınır. Göçmen kaçakçısı hakkında adli süreç Cumhuriyet savcısıyla yürütülürken, düzensiz göçmenlerin idari durumu 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu uyarınca il göç idaresi müdürlüğünce değerlendirilir. Bu nedenle kolluk il göç idaresine bildirim yapar. Askerî birlik, belediye veya diğer il müdürlükleri bu sürecin mercii değildir. Dayanak: Sınır Yönetimi Alanında Kurumlararası İşbirliği ve Koordinasyon Hakkında Yönetmelik m. 8.",
+     "e": "Sınır birliğinin yakaladığı düzensiz göçmenler yetkili kolluk kuvvetince teslim alınır. Göçmen kaçakçısı hakkında adli süreç Cumhuriyet savcısıyla yürütülürken, düzensiz göçmenlerin idari durumu 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu uyarınca il göç idaresi müdürlüğünce değerlendirilir. Bu nedenle kolluk il göç idaresine bildirim yapar. Askerî birlik, belediye veya diğer il müdürlükleri bu sürecin mercii değildir. Dayanak: 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu; Sınır Yönetimi Alanında Kurumlararası İşbirliği ve Koordinasyon Hakkında Yönetmelik m. 8.",
      "l": 3,
-     "k": "Sınır Yönetimi Alanında Kurumlararası İşbirliği ve Koordinasyon Hakkında Yönetmelik m. 8"
+     "k": "6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu; Sınır Yönetimi Alanında Kurumlararası İşbirliği ve Koordinasyon Hakkında Yönetmelik m. 8"
     },
     {
      "q": "Kaçakçılık olayında yakalanan kişiler ve el konulan deliller sınır birliğince bölgedeki genel kolluğa teslim edilmiştir. Bu işlemin dayanağı olan 3497 sayılı Kanundaki ifade aşağıdakilerden hangisidir?",
@@ -18401,14 +18401,14 @@
     {
      "q": "Genel yolla Türk vatandaşlığını kazanan Ali, velayeti kendisinde bulunan ergin olmayan oğlunun da Türk vatandaşı olmasını istemektedir. Çocuğun yurt dışında yaşayan annesi muvafakat vermemiştir. Bu durumda nasıl işlem yapılır?",
      "o": [
-      "Mutad mesken ülkesindeki hâkim kararına göre",
+      "Ana veya babanın mutad meskeni ülkesindeki hâkim kararına göre",
       "Çocuk ergin olana kadar Mavi Kart alır.",
       "Annenin muvafakati aranmaksızın çocuk kendiliğinden Türk olur.",
       "Valinin vereceği karara göre işlem yapılır.",
       "Çocuk hiçbir koşulda Türk vatandaşı olamaz."
      ],
      "a": 0,
-     "e": "Kanuna göre velayeti kendisinde bulunan ana veya babanın çocukları, diğer eşin muvafakatiyle Türk vatandaşlığını kazanır. Muvafakat verilmezse çocuğun mutad meskeninin bulunduğu ülkedeki hâkim kararına göre işlem yapılır. Annenin rızası aranmadan çocuğun kendiliğinden vatandaş olması mümkün değildir; konunun valiye bırakılması da öngörülmemiştir. Dayanak: 5901 sayılı Türk Vatandaşlığı Kanunu m. 20.",
+     "e": "Kanuna göre velayeti kendisinde bulunan ana veya babanın çocukları, diğer eşin muvafakatiyle Türk vatandaşlığını kazanır. Muvafakat verilmezse ana veya babanın mutad meskeninin bulunduğu ülkedeki hâkim kararına göre işlem yapılır. Annenin rızası aranmadan çocuğun kendiliğinden vatandaş olması mümkün değildir; konunun valiye bırakılması da öngörülmemiştir. Dayanak: 5901 sayılı Türk Vatandaşlığı Kanunu m. 20.",
      "l": 3,
      "k": "5901 s. K. m. 20"
     },
@@ -18665,7 +18665,7 @@
      "k": "5901 s. K. m. 14"
     },
     {
-     "q": "Eski 403 sayılı Kanun döneminde vatandaşlığı kaybettirilen ve uzun süredir yurt dışında yaşayan Ercan, yeniden Türk vatandaşı olmak istemektedir. 5901 sayılı Kanuna göre Ercan'ın durumu hangisidir?",
+     "q": "Mülga 403 sayılı Kanunun 25 inci maddesinin (d) bendi uyarınca vatandaşlığını kaybetmiş olan ve uzun süredir yurt dışında yaşayan Ercan, yeniden Türk vatandaşı olmak istemektedir. 5901 sayılı Kanuna göre Ercan'ın durumu hangisidir?",
      "o": [
       "Engel yoksa ikametsiz Bakanlık kararıyla kazanabilir.",
       "Yalnız Cumhurbaşkanı kararı ve üç yıl ikametle kazanır.",
@@ -18674,7 +18674,7 @@
       "Mülga Kanuna göre kaybedenler geri dönemez."
      ],
      "a": 0,
-     "e": "5901 sayılı Kanuna göre mülga 403 ve 1312 sayılı Kanunlara göre vatandaşlığı kaybettirilen veya ıskat edilen kişiler, millî güvenlik ve kamu düzeni bakımından engel teşkil edecek hâlleri bulunmamak şartıyla Türkiye'de ikamet şartı aranmaksızın Bakanlık kararıyla yeniden Türk vatandaşlığını kazanabilir. Bu hüküm eski dönemdeki kayıpları gidermeye yöneliktir. Dayanak: 5901 sayılı Türk Vatandaşlığı Kanunu m. 43.",
+     "e": "5901 sayılı Kanuna göre mülga 403 sayılı Kanunun 25 inci maddesinin (a), (ç), (d) ve (e) bentleri uyarınca vatandaşlığını kaybetmiş olanlar ile mülga 1312 sayılı Kanuna göre ıskat edilmiş kişiler, millî güvenlik bakımından engel teşkil edecek hâlleri bulunmamak şartıyla Türkiye'de ikamet şartı aranmaksızın Bakanlık kararıyla yeniden Türk vatandaşlığını kazanabilir. Bu hüküm eski dönemdeki kayıpları gidermeye yöneliktir. Dayanak: 5901 sayılı Türk Vatandaşlığı Kanunu m. 43.",
      "l": 3,
      "k": "5901 s. K. m. 43"
     },
@@ -19346,9 +19346,9 @@
       "İl emniyet müdürlüğü"
      ],
      "a": 1,
-     "e": "Yönetmeliğe göre vatandaşlık başvuru inceleme komisyonunun sekretarya hizmetleri il müdürlüğü, yani il nüfus ve vatandaşlık müdürlüğü tarafından yürütülür. Vatandaşlık dosyalarının düzenlenmesi ve Bakanlığa gönderilmesi de bu birimin görev alanındadır. Emniyet ve jandarma komisyonda üye olarak bulunur, ancak sekretarya hizmeti yürütmez. Dayanak: Türk Vatandaşlığı Kanununun Uygulanmasına İlişkin Yönetmelik m. 69.",
+     "e": "Yönetmeliğe göre vatandaşlık başvuru inceleme komisyonunun sekretarya hizmetleri il müdürlüğü, yani il nüfus ve vatandaşlık müdürlüğü tarafından yürütülür. Vatandaşlık dosyalarının düzenlenmesi ve Bakanlığa gönderilmesi de bu birimin görev alanındadır. Emniyet ve jandarma komisyonda üye olarak bulunur, ancak sekretarya hizmeti yürütmez. Dayanak: Türk Vatandaşlığı Kanununun Uygulanmasına İlişkin Yönetmelik m. 70.",
      "l": 1,
-     "k": "Vatandaşlık Yön. m. 69"
+     "k": "Vatandaşlık Yön. m. 70"
     },
     {
      "q": "Yönetmeliğe göre vatandaşlık mülakatında aşağıdakilerden hangisinin tespiti amaçlanmaz?",

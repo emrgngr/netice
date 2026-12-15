@@ -123,7 +123,7 @@ Görevli, görevi ile ilgili iş, hizmet veya menfaat ilişkisi olan kişilerden
 | Tanıtım amaçlı, herkese dağıtılan sembolik reklam ve el sanatları ürünleri | |
 | Finans kurumlarından piyasa koşullarıyla alınan krediler | |
 
-Kuruma katkı niteliğindeki hediyelerde **makam aracı** ve belli bir görevlinin hizmetine tahsis edilen hediyeler istisnadan yararlanamaz. Uluslararası ilişkilerde nezaket ve protokol gereği yabancılardan alınan hediyeler, 3628 sayılı Kanun'daki sınırın altında kalsa bile **beyan edilir**. En az genel müdür ve üstü görevliler, bir önceki yılda aldıkları ve istisna kapsamında kalan hediyelerin listesini, uyarı beklemeksizin **her yıl Ocak ayı sonuna kadar** Kurula bildirir.
+Kuruma katkı niteliğindeki hediyelerde **makam aracı** ve belli bir görevlinin hizmetine tahsis edilen hediyeler istisnadan yararlanamaz. Uluslararası ilişkilerde nezaket ve protokol gereği yabancılardan alınan hediyeler, 3628 sayılı Kanun'daki sınırın altında kalsa bile **beyan edilir**. En az genel müdür ve üstü görevliler, bir önceki yılda aldıkları uluslararası protokol hediyeleri ile kuruma katkı niteliğinde aldıkları hediyelerin listesini, uyarı beklemeksizin **her yıl Ocak ayı sonuna kadar** Kurula bildirir.
 
 :::ornek Örnek 4 — Hediye
 Aşağıdakilerden hangisinin kabul edilmesi Etik Davranış İlkeleri Yönetmeliği'ne göre hediye alma yasağı kapsamındadır?

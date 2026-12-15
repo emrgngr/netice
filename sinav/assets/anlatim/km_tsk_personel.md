@@ -58,15 +58,15 @@ Subay ve astsubaylar, diğer kamu görevlileri gibi **mal bildiriminde** bulunma
 Askerî personelin yetiştirilmesi devlete yüksek maliyet getirdiğinden istifa hakkı sınırlandırılmıştır:
 
 - Muvazzaf subay ve astsubaylar, **nasıp tarihinden itibaren fiilen on beş yıl** hizmet etmedikçe istifa edemez.
-- İstifa hakkını kazananlar istifalarını **ocak ve şubat aylarında** isteyebilir.
+- İstifa hakkını kazananlar istifalarını **ocak ve şubat aylarında** isteyebilir; istifanın kabulü başvurudan itibaren **bir aydan fazla geciktirilemez**. Bu aylar dışındaki istifa istemleri ancak **ilgili kuvvet komutanının** hizmet gerekleri itibarıyla **uygun görmesi** hâlinde kabul edilebilir (m. 116).
 - Bakanlıkça uygun görülmeyen biçimde **yabancı uyruklu kişiyle evlenen** veya **Türk vatandaşlığını kaybeden** subay ve astsubaylar **istifa etmiş sayılır**.
 
 ### Emeklilik
 
-Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini **ocak, şubat, temmuz veya ağustos** aylarında isteyebilir. Bu ay sınırlaması, birliklerin kadro planlamasının terfi dönemleriyle uyumlu yürütülmesi içindir.
+Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini **ocak, şubat, temmuz veya ağustos** aylarında isteyebilir (m. 8). Bu aylar dışındaki emeklilik istemleri ancak **ilgili kuvvet komutanı, Jandarma Genel Komutanı veya Sahil Güvenlik Komutanının** hizmet gerekleri itibarıyla **uygun görmesi** hâlinde kabul edilebilir. Bu ay sınırlaması, birliklerin kadro planlamasının terfi dönemleriyle uyumlu yürütülmesi içindir.
 
 :::akilda İstifa ve emeklilik ayları
-İstifa: ocak–şubat. Emeklilik: ocak–şubat–temmuz–ağustos. Emeklilikte iki ay fazladır; temmuz ve ağustosun eklenmesi, 30 Ağustos terfi dönemiyle bağlantılıdır.
+İstifa: ocak–şubat. Emeklilik: ocak–şubat–temmuz–ağustos. Bu aylar dışındaki istemler ancak kuvvet komutanının (emeklilikte JGK veya SGK Komutanının da) uygun görmesiyle kabul edilebilir. Emeklilikte iki ay fazladır; temmuz ve ağustosun eklenmesi, 30 Ağustos terfi dönemiyle bağlantılıdır.
 :::
 
 :::ornek İstifa etmiş sayılma
@@ -104,7 +104,7 @@ Bir subayın üst rütbeye terfi edebilmesi için bulunduğu rütbede belirli bi
 | Binbaşı | 5 yıl |
 | Yarbay | 3 yıl |
 | Albay | 5 yıl |
-| Tuğgeneral, tümgeneral, korgeneral (ve amiral karşılıkları) | 4'er yıl |
+| Tuğgeneral, tümgeneral, korgeneral, orgeneral (ve amiral karşılıkları) | 4'er yıl |
 
 Bu süreler **Cumhurbaşkanı kararıyla** değiştirilebilir. Tablodaki sayılar sınavlarda en sık sorulan bilgilerdir; özellikle "teğmen 3, yarbay 3" ile "üsteğmen 6, yüzbaşı 6" eşleşmeleri karıştırılır.
 
@@ -112,7 +112,7 @@ Bu süreler **Cumhurbaşkanı kararıyla** değiştirilebilir. Tablodaki sayıla
 
 - **Savaşta** veya milletlerarası taahhütler gereği savaşa katılanlar için normal bekleme süreleri **Cumhurbaşkanı kararıyla yarısına kadar** indirilebilir; bu indirimde bir yıldan artan kesirler tam yıla çıkarılır.
 - **Üstün başarı kıdemi** alan **üsteğmen, yüzbaşı ve binbaşıların** normal bekleme süreleri **bir yıl eksiktir**.
-- Kanun'un 36. maddesindeki kıdemlerle 38. maddedeki üstün başarı kıdemlerinin toplamı **beş yılı geçemez**.
+- Kanun'un 36. maddesindeki kıdemlerle 38. maddedeki üstün başarı kıdemlerinin toplamı **beş yılı geçemez** (Ek m. 19); m. 36'ya göre verilen kıdemlerin toplamı ise tek başına **üç yılı aşamaz**.
 
 :::ornek Üstün başarı kıdemi
 Üstün başarı kıdemi alan bir yüzbaşının normal bekleme süresi kaç yıl olur?
@@ -134,7 +134,7 @@ Bulunduğu rütbede terfi şartlarını tamamlamış ve gerekli yeterlik dereces
 
 ## 4. Subaylığa Nasıp ve Subay Kaynakları
 
-### Nasıp yetkisi (m. 14)
+### Nasıp yetkisi (m. 34)
 
 Subaylığa nasıp **Millî Savunma Bakanının onayıyla** yapılır. Bu, ilk subaylık statüsünün kazanılmasında siyasi sorumluluğu taşıyan bakanın son sözü söylediğini gösterir.
 
@@ -190,7 +190,7 @@ Cezası ertelenen veya seçenek yaptırımlara çevrilenler hariç, subayların 
 2. Açığa alınmayı gerektiren bir suçtan mahkûmiyet hâlinde açıkta geçen süreler,
 3. Mahkeme kararıyla sabit olan firar veya izin tecavüzünde geçen süreler.
 
-Buna karşılık, kendini geliştiren subaylar **kıdem** kazanır. Millî Savunma Üniversitesi harp enstitülerinde karargâh subaylığı eğitimini tamamlayanlara **bir yıl**, komuta ve kurmay eğitimini tamamlayanlara **ayrıca bir yıl**, müşterek komuta ve kurmay eğitimini tamamlayanlara **ilave bir yıl** kıdem verilir. Tıpta uzmanlık belgesi alanlara veya doktora yapanlara **iki yıl**, bunlardan doçent olanlara **ayrıca bir yıl** olmak üzere toplam üç yıl kıdem verilir. Daha önce belirtildiği gibi, bu kıdemler ile üstün başarı kıdemlerinin toplamı **beş yılı** aşamaz.
+Buna karşılık, kendini geliştiren subaylar **kıdem** kazanır. Millî Savunma Üniversitesi harp enstitülerinde karargâh subaylığı eğitimini tamamlayanlara **bir yıl**, komuta ve kurmay eğitimini tamamlayanlara **ayrıca bir yıl**, müşterek komuta ve kurmay eğitimini tamamlayanlara **ilave bir yıl** kıdem verilir. Tıpta uzmanlık belgesi alanlara veya doktora yapanlara **iki yıl**, bunlardan doçent olanlara **ayrıca bir yıl** olmak üzere toplam üç yıl kıdem verilir. m. 36'ya göre verilen bu kıdemlerin toplamı hiçbir şekilde **üç yılı** aşamaz; bunlar ile üstün başarı kıdemlerinin (m. 38) toplamı da **beş yılı** geçemez (Ek m. 19).
 
 ### Terfi edemeyen subaylar (m. 44)
 
@@ -212,6 +212,7 @@ Astsubay rütbeleri küçükten büyüğe: **astsubay astçavuş, astsubay çavu
 | Üstçavuş | 6 yıl |
 | Kıdemli üstçavuş | 6 yıl |
 | Başçavuş | 6 yıl |
+| Kıdemli başçavuş | 6 yıl |
 
 Subaylarda olduğu gibi savaşta bu süreler Cumhurbaşkanı kararıyla **yarısına kadar** indirilebilir. **Üstün başarı kıdemi** alan **üstçavuş, kıdemli üstçavuş ve başçavuşların** bekleme süreleri **bir yıl eksiktir**.
 
