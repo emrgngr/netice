@@ -243,7 +243,68 @@ Kanun'un 93. maddesine göre ağır cezalık suçlar dışındaki suçlarda poli
 **Doğru cevap: B.**
 :::
 
-## 8. Sınav İçin Özet Değerlendirme
+## 8. Rütbe Sahiplerinin Görevleri, Sağlık Hizmetleri ve Hastalık Bildirimi (m. 57–65, 74–75)
+
+Jandarma ve askerî personel için iç hizmet hükümleri yalnızca disiplin ve nöbetle sınırlı değildir. Kanun, her rütbe sahibine genel bir **öğrenme-öğretme-yaptırma** ödevi yükler ve personelin sağlık durumunu **hizmete uygunluk** açısından amirlerin takibine bağlar. Sahada en sık yaşanan sorunlardan biri, hastalığın amire zamanında bildirilmemesi ya da rapor sonucunun birliğe iletilmemesidir; bu bölüm bu yükümlülükleri madde dayanaklarıyla toplar.
+
+### Rütbe sahibinin genel ödevi (m. 74–75)
+
+Hangi rütbe sahibinin hangi birlikte hangi görevi alacağı **kadrolarda** belirlenir (m. 74). m. 75'e göre her rütbe sahibi, kanunların, nizamların ve amirlerin kendisine verdiği bütün hizmet ve görevleri:
+
+- **öğrenmeye**,
+- görevli olduğu yerlerde **öğretmeye**,
+- **eksiksiz yapmaya** ve **takip ederek yaptırmaya**,
+- **daima ve her yerde disiplini tesis ve muhafazaya**,
+- **maiyetini yetiştirmeye** ve **astın şahsi teşebbüsünü geliştirmeye**,
+- kendisine teslim edilen **silah, araç, gereç ve bütün askerî eşyayı**, yapıları, ağaçları ve hayvanları **korumaya**
+
+memur ve mecburdur. Bu genel ödev, astın kusurunda amirin "ben emretmiştim" savunmasını sınırlar: Kanun, emretmekle yetinmeyip **takip ederek yaptırmayı** da ister. Askerî eşyanın korunmaması ise ayrıca Askerî Ceza Kanunu m. 130 kapsamında suç oluşturabilir.
+
+### Sağlık kontrolü ve hastalık bildirimi (m. 59, 61–64)
+
+Subay, astsubay, uzman jandarma, sivil personel, askerî öğrenciler, erbaş ve erler ile adayları; yönetmelikteki esaslara göre **göreve uyarlık ve elverişlilik**, **periyodik veya zorunlu kontroller** ve **sağlık raporu kontrolüne** tabi tutulabilir (m. 59).
+
+| Kim? | Yükümlülük | Dayanak |
+|---|---|---|
+| Subay, astsubay, uzman jandarma, uzman erbaş, sivil personel | Hastalığını **bizzat veya başka vasıtayla amirine bildirmeye mecburdur**; amir öncelikle birlik tabibine gönderir; muayene ve tedavi **sonuçları da amire bildirilir** | m. 61 |
+| Öğrenciler, erbaş ve erler | Hastalığını **derhâl** amirine haber verir; vizite saatinde birlik tabibine, mesai dışında **nöbetçi tabibe** gösterilir; acil hâlde doğrudan en yakın askerî veya sivil sağlık kuruluşuna gönderilir | m. 62 |
+| Görev yeri dışında hastalanan personel | Bulunduğu yerdeki **en yakın kıta komutanlığına** veya askerî kurum amirliğine haber verir; o amir sevk yapar ve hastanın birliğine ve **garnizon komutanlığına** bildirir; askerî birlik yoksa sivil sağlık kuruluşuna başvurulur | m. 63/1 |
+| **İzindeyken** hastalanan subay, astsubay, uzman jandarma, uzman erbaş, sivil personel | Tercihine göre askerî veya sivil sağlık kuruluşuna başvurabilir; durumunu **en kısa sürede amirine bildirir** (izindeki erbaş-er ve öğrenciler m. 63/1'e tabidir) | m. 63/2 |
+| Acil vaka | En yakın askerî veya sivil sağlık kuruluşuna başvurulur, durum **en kısa sürede amire bildirilir** | m. 64 |
+
+Amirler, hastalanmış olduğu hâlde bunu bildirmediği tespit edilen erbaş ve erleri **muayene ve tedaviye** veya m. 59 kapsamında **kontrole göndermeye yetkilidir** (m. 62). Muayene ve tedavi sonuçlarının **göreve uyarlık bakımından takibi** kıta komutanları, karargâh ve askerî kurum amirleri ile tabipleri tarafından yapılır (m. 61/3).
+
+Genel sağlık sigortalısı sayılmayan TSK mensuplarının tedavi giderleri ilgisine göre **MSB, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı** bütçesinden karşılanır. Terörle mücadele harekâtı, sınır ötesi harekât, üs bölgesi ve yüzer birlik gibi koşullarda birlik envanterindeki ilaç ve tıbbi sarf malzemesi personelin tedavisinde **ücretsiz** kullanılabilir (m. 65; 7161 s. K., 2019).
+
+:::dikkat
+**Rapor almak yetmez, amire bildirmek zorunludur.** m. 61 ve m. 63, hastalığın yanında muayene ve tedavinin **safahat ve sonuçlarının** da amire bildirilmesini ister. İzinde iken sivil hastaneden rapor alıp birliğe bildirmeden görevine gelmeyen bir uzman jandarmanın durumu, izin süresinin aşılması ve disiplin hükümleri bakımından ayrıca değerlendirilir. "Rapor sistemde zaten görünüyor" gerekçesi kanuni bildirim yükümlülüğünü ortadan kaldırmaz.
+:::
+
+:::ornek Görev yeri dışında hastalanma
+Geçici görevle başka bir ile giden bir jandarma astsubayı, görev yerinde rahatsızlanmıştır. İlde bir jandarma alay komutanlığı bulunmaktadır. 211 sayılı Kanun m. 63'e göre doğru davranış hangisidir?
+
+A) Doğrudan kendi birliğine dönerek birlik tabibine muayene olmalıdır
+B) Bulunduğu yerdeki en yakın kıta komutanlığına haber vermelidir; bu komutanlık onu en yakın sağlık kuruluşuna sevk eder ve kendi birliği ile garnizon komutanlığına bildirir
+C) Hiç kimseye bildirmeden sivil hastaneye gitmesi yeterlidir
+D) Yalnızca görev dönüşünde raporunu teslim etmelidir
+E) Sağlık sorunu nedeniyle görevi kendiliğinden sona erer
+---
+**Çözüm:** m. 63/1'e göre görev yeri dışında hastalanan personel, bulunduğu yerdeki **en yakın kıta komutanlığına** ya da askerî kurum amirliğine haber verir. Bu amir hastayı **en yakın askerî veya sivil sağlık kuruluşuna sevk eder** ve durumu hastanın **birliğine** ve **garnizon komutanlığına** bildirir. Askerî birlik bulunmayan yerlerde ise doğrudan sivil sağlık kuruluşuna başvurulur. **Doğru cevap: B.**
+:::
+
+:::ornek Rütbe sahibinin ödevi
+Bir karakol komutanı, emrindeki personele silahların bakımının her gün yapılmasını sözlü olarak emretmiş, ancak hiçbir denetim yapmamıştır. Silahlardan birinin uzun süre bakımsız kaldığı ve arızalandığı anlaşılmıştır. 211 sayılı Kanun m. 75 bakımından hangisi doğrudur?
+
+A) Komutan emri verdiği için hiçbir sorumluluğu yoktur
+B) Sorumluluk yalnızca silahın zimmetli olduğu erindir
+C) Rütbe sahibi görevleri yalnızca emretmekle değil, takip ederek yaptırmakla ve teslim edilen silahı korumakla da yükümlüdür
+D) Silah bakımı yalnızca ikmal birliğinin görevidir
+E) m. 75 yalnızca subaylar için geçerlidir
+---
+**Çözüm:** m. 75'e göre **her rütbe sahibi** görevleri **eksiksiz yapmaya ve takip ederek yaptırmaya**, ayrıca kendisine teslim olunan **silah, araç, gereç** ve diğer askerî eşyayı **korumaya** memur ve mecburdur. Emir vermekle yetinip denetim yapmamak bu ödevin ihlalidir; zimmetli erin sorumluluğu da ayrıca değerlendirilir. **Doğru cevap: C.**
+:::
+
+## 9. Sınav İçin Özet Değerlendirme
 
 211 sayılı Kanun, Millî Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi, astsubay meslek yüksekokulu ve Polis Akademisi sınavlarında hem askerî kültür hem de kolluk yetkileri açısından soru kaynağıdır. En çok sorulan başlıklar şunlardır: askerlik ve disiplin tanımları, amir-üst ayrımı, emrin değiştirilmesi ve çatışan emirler, bir ay kuralı ile toplu şikâyet yasağı, kışla-konak-ordugâh farkı, günde üç yoklama, geçici yakalamada ertesi gün kuralı ve silah kullanmada "havaya – ayağa – hedef gözetmeksizin" kademelendirmesi. Bu başlıkları PVSK'deki polis silah kullanma yetkisi ve CMK'daki yakalama hükümleriyle karşılaştırarak çalışmak, kolluk sınavlarında farkı soran sorulara hazırlık sağlar.
 

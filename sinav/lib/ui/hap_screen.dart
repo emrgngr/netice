@@ -153,11 +153,23 @@ class _FlipCard extends StatelessWidget {
                     const SizedBox(height: 18),
                   ],
                   if (back) ...[Icon(Icons.lightbulb_outline_rounded, color: c.em, size: 34), const SizedBox(height: 14)],
-                  Text(
-                    back ? hap.back : hap.front,
-                    textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: back ? 22 : 21, height: 1.4, fontWeight: FontWeight.w800, color: back ? c.ink : Colors.white),
-                  ),
+                  if (back && hap.back.length > 160)
+                    // Uzun arka yüz (madde kartı vb.): küçük yazı, sola dayalı, kaydırılabilir.
+                    Flexible(
+                      child: SingleChildScrollView(
+                        child: Text(
+                          hap.back,
+                          textAlign: TextAlign.start,
+                          style: TextStyle(fontSize: hap.back.length > 420 ? 15.5 : 17.5, height: 1.5, fontWeight: FontWeight.w600, color: c.ink),
+                        ),
+                      ),
+                    )
+                  else
+                    Text(
+                      back ? hap.back : hap.front,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(fontSize: back ? 22 : 21, height: 1.4, fontWeight: FontWeight.w800, color: back ? c.ink : Colors.white),
+                    ),
                   if (!back) ...[
                     const SizedBox(height: 22),
                     Text(tr('Çevirmek için dokun'), style: TextStyle(color: Colors.white.withValues(alpha: .65), fontWeight: FontWeight.w600)),

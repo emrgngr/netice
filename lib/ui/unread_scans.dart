@@ -370,7 +370,7 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
           const SizedBox(height: 10),
           Wrap(spacing: 10, runSpacing: 8, children: [
             if (classOpts.length > 1)
-              _FilterMenu(
+              FilterMenu(
                 icon: Icons.groups_rounded,
                 label: tr('Sınıf'),
                 value: _classF,
@@ -379,7 +379,7 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
                 onChanged: (v) => setState(() => _classF = v),
               ),
             if (subjectOpts.length > 1)
-              _FilterMenu(
+              FilterMenu(
                 icon: Icons.menu_book_rounded,
                 label: tr('Ders'),
                 value: _subjectF,
@@ -467,38 +467,57 @@ class _UnreadScansScreenState extends State<UnreadScansScreen> {
 }
 
 /// Sınıf / ders süzgeci: "Sınıf: Tüm sınıflar ▾".
-class _FilterMenu extends StatelessWidget {
+/// Yuvarlak "Etiket: değer" süzgeç düğmesi. [all] verilirse en üstte "hepsi" seçeneği olur
+/// (seçilince null döner); verilmezse (ör. sıralama) yalnız [options] listelenir.
+class FilterMenu extends StatelessWidget {
   final IconData icon;
-  final String label, all;
+  final String label;
+  final String? all;
   final String? value;
   final Map<String, String> options; // anahtar → görünen ad
   final ValueChanged<String?> onChanged;
-  const _FilterMenu(
-      {required this.icon, required this.label, required this.all, required this.value, required this.options, required this.onChanged});
+  /// Vurgulu kenarlık (seçim varsayılandan farklıyken). Verilmezse: değer seçiliyse.
+  final bool? active;
+  /// Etiket gizlenip yalnız değer gösterilsin (dar ekran).
+  final bool compact;
+  const FilterMenu(
+      {super.key,
+      required this.icon,
+      required this.label,
+      this.all,
+      required this.value,
+      required this.options,
+      required this.onChanged,
+      this.active,
+      this.compact = false});
 
   @override
   Widget build(BuildContext context) {
     final t = Theme.of(context);
-    final on = value != null;
+    final on = active ?? (all != null && value != null);
+    final shown = value == null ? (all ?? '') : options[value] ?? value!;
     return PopupMenuButton<String>(
       tooltip: label,
       onSelected: (v) => onChanged(v.isEmpty ? null : v),
       itemBuilder: (_) => [
-        CheckedPopupMenuItem(value: '', checked: !on, child: Text(all)),
-        const PopupMenuDivider(),
+        if (all != null) ...[
+          CheckedPopupMenuItem(value: '', checked: value == null, child: Text(all!)),
+          const PopupMenuDivider(),
+        ],
         for (final e in options.entries) CheckedPopupMenuItem(value: e.key, checked: value == e.key, child: Text(e.value)),
       ],
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
         decoration: BoxDecoration(
+          color: on ? t.colorScheme.primary.withValues(alpha: 0.08) : null,
           borderRadius: BorderRadius.circular(20),
           border: Border.all(color: on ? t.colorScheme.primary : t.colorScheme.outlineVariant, width: on ? 1.6 : 1),
         ),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
-          Icon(icon, size: 18),
+          Icon(icon, size: 18, color: on ? t.colorScheme.primary : null),
           const SizedBox(width: 6),
           Flexible(
-            child: Text('$label: ${on ? options[value] ?? value! : all}',
+            child: Text(compact ? shown : '$label: $shown',
                 maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700)),
           ),
           const Icon(Icons.arrow_drop_down_rounded),

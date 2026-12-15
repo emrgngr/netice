@@ -401,8 +401,21 @@ class _Dashboard extends StatefulWidget {
 }
 
 class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard, String> {
-  /// "Derslere göre" görünümünde içine girilen dersin anahtarı (null = ders kartları).
+  /// "Dersler" görünümünde içine girilen dersin anahtarı (null = ders kartları).
   String? _subject;
+  /// "Sınıflar" görünümünde içine girilen sınıf (null = sınıf kartları).
+  String? _class;
+  /// Son sınavlar araması ve sınıf/ders süzgeçleri (oturumluk, saklanmaz).
+  final _query = TextEditingController();
+  String? _classF, _subjectF;
+  /// "Daha fazla göster" ile açılan ek kart sayısı.
+  int _more = 0;
+
+  @override
+  void dispose() {
+    _query.dispose();
+    super.dispose();
+  }
 
   Future<void> _deleteSelected() async {
     if (await deleteExamsFlow(context, sel.picked) && mounted) sel.end();
@@ -461,21 +474,168 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
     void newExam() => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const NewExamScreen()));
     void openHelp() => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const HelpScreen()));
 
-    // Derslere göre: aynı ders (ortak sınav ya da aynı ad) tek kartta toplanır.
+    // Son sınavlar: arama + süzgeçler (sınıf, ders, durum, zaman) → sıralama → görünüm
+    // (Tümü tek tek / Sınıflar: sınıf kartı, içinde dersler / Dersler: ders kartı, içinde şubeler).
     String subjectKey(Exam e) => e.commonId ?? e.name.trim().toLowerCase();
-    final subjects = <String, List<Exam>>{};
-    for (final e in store.exams) {
-      subjects.putIfAbsent(subjectKey(e), () => []).add(e);
-    }
-    for (final g in subjects.values) {
-      g.sort((a, b) => AppStore.compareClassNames(a.className, b.className));
-    }
-    final bySubject = store.homeExamView == 'subject';
-    if (!bySubject || !subjects.containsKey(_subject)) _subject = null;
-    final openGroup = _subject == null ? null : subjects[_subject]!;
-    // Ekranda görünen sınavlar (seçimde "tümünü seç" bunlara uygulanır).
-    final shown = openGroup ?? store.exams;
+    final view = const {'all', 'class', 'subject'}.contains(store.homeExamView) ? store.homeExamView : 'all';
+    final sort = store.homeExamSort, status = store.homeExamStatus, period = store.homeExamPeriod;
 
+    // Okunan sayısı: sınıf listesindeki öğrencilerden kâğıdı okunanlar. Öğrencisi
+    // bulunamayan kâğıtlar bu sayıya katılmaz (yoksa 49/44 gibi taşar); onlar
+    // "kontrol bekliyor" satırında görünür.
+    ({int read, int total, int review}) readCounts(Exam e, int results) {
+      final sheets = store.sheetsOf(e.id);
+      final roster = store.studentsOf(e.className);
+      final ids = {for (final s in roster) s.id};
+      final read = roster.isEmpty
+          ? results
+          : {for (final s in sheets) if (s.studentId != null && ids.contains(s.studentId)) s.studentId}.length;
+      return (read: read, total: roster.length, review: sheets.where((s) => s.needsReview).length);
+    }
+
+    final infos = <String, _ExamInfo>{};
+    _ExamInfo infoOf(Exam e) => infos.putIfAbsent(e.id, () {
+          final rs = store.resultsOf(e);
+          final c = readCounts(e, rs.length);
+          return _ExamInfo(
+            results: rs.length,
+            read: c.read,
+            total: c.total,
+            review: c.review,
+            scores: [for (final r in rs) r.score / e.rule.maxScore * 100],
+          );
+        });
+
+    final now = DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    final since = switch (period) {
+      'today' => today,
+      'week' => today.subtract(const Duration(days: 6)),
+      'month' => today.subtract(const Duration(days: 29)),
+      'quarter' => today.subtract(const Duration(days: 89)),
+      'year' => DateTime(now.year),
+      _ => null,
+    };
+    bool statusOk(Exam e) {
+      final i = infoOf(e);
+      return switch (status) {
+        'results' => i.results > 0,
+        'empty' => i.results == 0,
+        'review' => i.review > 0,
+        'incomplete' => i.total > 0 && i.read < i.total,
+        'complete' => i.total > 0 && i.read >= i.total,
+        _ => true,
+      };
+    }
+
+    final classOpts = {for (final e in store.exams) e.className}.toList()..sort(AppStore.compareClassNames);
+    final subjectOpts = <String, String>{};
+    for (final e in store.exams) {
+      subjectOpts.putIfAbsent(subjectKey(e), () => e.name);
+    }
+    final sortedSubjectOpts = Map.fromEntries(subjectOpts.entries.toList()..sort((a, b) => naturalCompare(a.value, b.value)));
+    if (_classF != null && !classOpts.contains(_classF)) _classF = null;
+    if (_subjectF != null && !subjectOpts.containsKey(_subjectF)) _subjectF = null;
+    final q = _query.text.trim().toLowerCase();
+    final filtered = [
+      for (final e in store.exams)
+        if ((since == null || !e.date.isBefore(since)) &&
+            (_classF == null || e.className == _classF) &&
+            (_subjectF == null || subjectKey(e) == _subjectF) &&
+            (q.isEmpty || e.name.toLowerCase().contains(q) || e.className.toLowerCase().contains(q)) &&
+            statusOk(e))
+          e,
+    ];
+    final filtersOn = q.isNotEmpty || _classF != null || _subjectF != null || status != 'any' || period != 'any';
+
+    // Eşitlikte: tarih (yeni önce), sonra sınıf sırası, sonra ad.
+    int tie(Exam a, Exam b) {
+      final d = b.date.compareTo(a.date);
+      if (d != 0) return d;
+      final c = AppStore.compareClassNames(a.className, b.className);
+      return c != 0 ? c : naturalCompare(a.name, b.name);
+    }
+
+    double ratio(int read, int total) => total == 0 ? 1 : read / total;
+    int byKey(num? x, num? y, {bool desc = false, num missing = -1}) {
+      final c = (x ?? missing).compareTo(y ?? missing);
+      return desc ? -c : c;
+    }
+
+    int cmpExam(Exam a, Exam b) {
+      final ia = infoOf(a), ib = infoOf(b);
+      final c = switch (sort) {
+        'oldest' => a.date.compareTo(b.date),
+        'name' => naturalCompare(a.name, b.name),
+        'class' => AppStore.compareClassNames(a.className, b.className),
+        'avgHigh' => byKey(ia.mean, ib.mean, desc: true),
+        'avgLow' => byKey(ia.mean, ib.mean, missing: 1000),
+        'review' => ib.review.compareTo(ia.review),
+        'progress' => ratio(ia.read, ia.total).compareTo(ratio(ib.read, ib.total)),
+        _ => 0,
+      };
+      return c != 0 ? c : tie(a, b);
+    }
+
+    filtered.sort(cmpExam);
+
+    // Sınıf ya da ders kartları (süzülmüş sınavlardan).
+    final groups = <String, List<Exam>>{};
+    if (view != 'all') {
+      for (final e in filtered) {
+        groups.putIfAbsent(view == 'class' ? e.className : subjectKey(e), () => []).add(e);
+      }
+    }
+    _GroupInfo groupInfo(List<Exam> g) {
+      var read = 0, total = 0, review = 0;
+      final scores = <double>[];
+      for (final e in g) {
+        final i = infoOf(e);
+        read += i.read;
+        total += i.total;
+        review += i.review;
+        scores.addAll(i.scores);
+      }
+      return _GroupInfo(
+        read: read,
+        total: total,
+        review: review,
+        mean: scores.isEmpty ? null : scores.reduce((a, b) => a + b) / scores.length,
+        last: g.map((e) => e.date).reduce((a, b) => a.isAfter(b) ? a : b),
+        first: g.map((e) => e.date).reduce((a, b) => a.isBefore(b) ? a : b),
+      );
+    }
+
+    final gInfo = {for (final k in groups.keys) k: groupInfo(groups[k]!)};
+    String groupTitle(String k) => view == 'class' ? k : groups[k]!.first.name;
+    int cmpGroup(String a, String b) {
+      final x = gInfo[a]!, y = gInfo[b]!;
+      final byName = view == 'class' ? AppStore.compareClassNames(a, b) : naturalCompare(groupTitle(a), groupTitle(b));
+      final c = switch (sort) {
+        'oldest' => x.first.compareTo(y.first),
+        'name' || 'class' => byName,
+        'avgHigh' => byKey(x.mean, y.mean, desc: true),
+        'avgLow' => byKey(x.mean, y.mean, missing: 1000),
+        'review' => y.review.compareTo(x.review),
+        'progress' => ratio(x.read, x.total).compareTo(ratio(y.read, y.total)),
+        _ => y.last.compareTo(x.last),
+      };
+      return c != 0 ? c : byName;
+    }
+
+    final groupKeys = groups.keys.toList()..sort(cmpGroup);
+    if (view != 'subject' || !groups.containsKey(_subject)) _subject = null;
+    if (view != 'class' || !groups.containsKey(_class)) _class = null;
+    final openKey = view == 'class' ? _class : _subject;
+    final openGroup = openKey == null ? null : groups[openKey]!;
+    final showingGroups = view != 'all' && openGroup == null;
+    // Ekranda görünen sınavlar (seçimde "tümünü seç" bunlara uygulanır).
+    final allItems = showingGroups ? groupKeys.length : (openGroup ?? filtered).length;
+    final limit = store.homeExamLimit <= 0 ? allItems : store.homeExamLimit + _more;
+    final visible = allItems.clamp(0, limit);
+    final shown = showingGroups
+        ? [for (final k in groupKeys.take(visible)) ...groups[k]!]
+        : (openGroup ?? filtered).take(visible).toList();
 
     // Kare kart: sınıf rozeti ve puan halkası üstte, ad ve bilgiler altta.
     Widget examTileBody(Exam e, bool picked, List rs, dynamic st, int review, int read, int total) => Padding(
@@ -537,23 +697,11 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
           ),
         );
 
-    // Okunan sayısı: sınıf listesindeki öğrencilerden kâğıdı okunanlar. Öğrencisi
-    // bulunamayan kâğıtlar bu sayıya katılmaz (yoksa 49/44 gibi taşar); onlar
-    // "kontrol bekliyor" satırında görünür.
-    ({int read, int total, int review}) readCounts(Exam e, int results) {
-      final sheets = store.sheetsOf(e.id);
-      final roster = store.studentsOf(e.className);
-      final ids = {for (final s in roster) s.id};
-      final read = roster.isEmpty
-          ? results
-          : {for (final s in sheets) if (s.studentId != null && ids.contains(s.studentId)) s.studentId}.length;
-      return (read: read, total: roster.length, review: sheets.where((s) => s.needsReview).length);
-    }
-
     Widget examTile(Exam e, {bool tile = false}) {
       final rs = store.resultsOf(e);
       final st = Analysis.examStats(e, rs);
-      final (:read, :total, :review) = readCounts(e, rs.length);
+      final i = infoOf(e);
+      final read = i.read, total = i.total, review = i.review;
       final picked = sel.has(e.id);
       return Card(
         clipBehavior: Clip.antiAlias,
@@ -630,27 +778,47 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
           ),
         );
 
-    Widget subjectCard(List<Exam> g, {bool tile = false}) {
-      var read = 0, total = 0, review = 0;
-      final scores = <double>[];
-      for (final e in g) {
-        final rs = store.resultsOf(e);
-        scores.addAll(rs.map((r) => r.score / e.rule.maxScore * 100));
-        final c = readCounts(e, rs.length);
-        read += c.read;
-        total += c.total;
-        review += c.review;
-      }
-      final mean = scores.isEmpty ? null : scores.reduce((a, b) => a + b) / scores.length;
-      final last = g.map((e) => e.date).reduce((a, b) => a.isAfter(b) ? a : b);
+    Widget miniChip(String text) => Container(
+          height: 28,
+          constraints: const BoxConstraints(maxWidth: 160),
+          padding: const EdgeInsets.symmetric(horizontal: 10),
+          decoration: BoxDecoration(
+            color: t.colorScheme.primary.withValues(alpha: 0.10),
+            borderRadius: BorderRadius.circular(9),
+          ),
+          child: Center(
+            widthFactor: 1,
+            child: Text(text,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(
+                    fontWeight: FontWeight.w700, fontSize: 12, color: NColors.readable(t.colorScheme.primary, dark: t.brightness == Brightness.dark))),
+          ),
+        );
+
+    // Sınıf kartı (içinde dersleri) ya da ders kartı (içinde şubeleri).
+    Widget groupCard(String key, {bool tile = false}) {
+      final g = groups[key]!;
+      final gi = gInfo[key]!;
+      final isClass = view == 'class';
       final ids = [for (final e in g) e.id];
       final picked = sel.active && sel.allOf(ids);
       final muted = t.colorScheme.onSurface.withValues(alpha: 0.6);
-      const maxBadges = 10;
-      final classes = [for (final e in g) e.className];
+      const maxBadges = 8;
+      // Sınıf kartında aynı adlı birden çok sınav tek çipte "×2" olarak görünür.
+      final List<String> labels;
+      if (isClass) {
+        final n = <String, int>{};
+        for (final e in g) {
+          n[e.name] = (n[e.name] ?? 0) + 1;
+        }
+        labels = [for (final e in n.entries) e.value > 1 ? '${e.key} ×${e.value}' : e.key];
+      } else {
+        labels = [for (final e in g) e.className];
+      }
       final badges = Wrap(spacing: 6, runSpacing: 6, children: [
-        for (final c in classes.take(maxBadges)) classBadge(c),
-        if (classes.length > maxBadges)
+        for (final c in labels.take(maxBadges)) isClass ? miniChip(c) : classBadge(c),
+        if (labels.length > maxBadges)
           Container(
             height: 28,
             padding: const EdgeInsets.symmetric(horizontal: 8),
@@ -660,22 +828,36 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
             ),
             child: Center(
               widthFactor: 1,
-              child: Text('+${classes.length - maxBadges}', style: TextStyle(fontWeight: FontWeight.w700, color: muted)),
+              child: Text('+${labels.length - maxBadges}', style: TextStyle(fontWeight: FontWeight.w700, color: muted)),
             ),
           ),
       ]);
+      final first = isClass
+          ? '${tr('{0} ders', [g.length])} · ${tr('{0} öğrenci', [store.studentsOf(key).length])} · ${dmy(gi.last)}'
+          : '${tr('{0} sınıf', [g.length])} · ${tr('{0} soru', [g.first.questionCount])} · ${dmy(gi.last)}';
       final info = Text(
-        '${tr('{0} sınıf', [g.length])} · ${tr('{0} soru', [g.first.questionCount])} · ${dmy(last)}\n'
-        '${tr('{0} okundu', ['$read${total > 0 ? '/$total' : ''}'])}',
+        '$first\n${tr('{0} okundu', ['${gi.read}${gi.total > 0 ? '/${gi.total}' : ''}'])}',
         maxLines: 4,
         style: t.textTheme.bodySmall?.copyWith(color: muted, height: 1.4),
       );
-      final warn = review > 0
+      // Okunma oranı çubuğu: tamamlanınca yeşil, eksikse kehribar.
+      final progress = gi.total == 0
+          ? null
+          : ClipRRect(
+              borderRadius: BorderRadius.circular(4),
+              child: LinearProgressIndicator(
+                value: (gi.read / gi.total).clamp(0, 1).toDouble(),
+                minHeight: 6,
+                backgroundColor: t.colorScheme.onSurface.withValues(alpha: 0.08),
+                color: gi.read >= gi.total ? NColors.emerald : NColors.amber,
+              ),
+            );
+      final warn = gi.review > 0
           ? Row(children: [
               const Icon(Icons.priority_high_rounded, size: 14, color: NColors.amber),
               Flexible(
                 child: Text(
-                  tr(' {0} kâğıt kontrol bekliyor', [review]),
+                  tr(' {0} kâğıt kontrol bekliyor', [gi.review]),
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: t.textTheme.bodySmall?.copyWith(color: NColors.amber, fontWeight: FontWeight.w600),
@@ -683,23 +865,43 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
               ),
             ])
           : null;
-      final icon = Container(
-        width: 44,
-        height: 44,
-        decoration: BoxDecoration(gradient: NDesign.heroOf(context), borderRadius: BorderRadius.circular(14)),
-        alignment: Alignment.center,
-        child: const Icon(Icons.menu_book_rounded, color: Colors.white, size: 22),
-      );
-      final ring = mean == null
+      final icon = isClass
+          ? SizedBox(width: 44, height: 44, child: FittedBox(child: classBadge(key, size: 44)))
+          : Container(
+              width: 44,
+              height: 44,
+              decoration: BoxDecoration(gradient: NDesign.heroOf(context), borderRadius: BorderRadius.circular(14)),
+              alignment: Alignment.center,
+              child: const Icon(Icons.menu_book_rounded, color: Colors.white, size: 22),
+            );
+      final ring = gi.mean == null
           ? Icon(Icons.chevron_right, color: t.colorScheme.onSurface.withValues(alpha: 0.4))
-          : ScoreRing(value: mean, size: tile ? 50 : 54);
-      final title = Text(g.first.name,
+          : ScoreRing(value: gi.mean!, size: tile ? 50 : 54);
+      final title = Text(isClass ? tr('{0} sınıfı', [key]) : g.first.name,
           maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5));
+      final details = <Widget>[
+        title,
+        const SizedBox(height: 4),
+        info,
+        if (progress != null) ...[const SizedBox(height: 8), progress],
+        if (warn != null) ...[const SizedBox(height: 6), warn],
+        const SizedBox(height: 10),
+        badges,
+      ];
       return Card(
         clipBehavior: Clip.antiAlias,
         shape: selectedShape(picked),
         child: InkWell(
-          onTap: () => sel.active ? sel.toggleAll(ids) : setState(() => _subject = subjectKey(g.first)),
+          onTap: () => sel.active
+              ? sel.toggleAll(ids)
+              : setState(() {
+                  _more = 0;
+                  if (isClass) {
+                    _class = key;
+                  } else {
+                    _subject = key;
+                  }
+                }),
           onLongPress: () {
             if (!sel.active) sel.start();
             sel.selectAll(ids);
@@ -717,27 +919,13 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                       ),
                     ]),
                     const SizedBox(height: 14),
-                    title,
-                    const SizedBox(height: 4),
-                    info,
-                    if (warn != null) ...[const SizedBox(height: 4), warn],
-                    const SizedBox(height: 10),
-                    badges,
+                    ...details,
                   ])
                 : Row(children: [
                     if (sel.active) ...[SelectCheck(picked), const SizedBox(width: 12)],
                     icon,
                     const SizedBox(width: 14),
-                    Expanded(
-                      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        title,
-                        const SizedBox(height: 3),
-                        info,
-                        if (warn != null) ...[const SizedBox(height: 4), warn],
-                        const SizedBox(height: 8),
-                        badges,
-                      ]),
-                    ),
+                    Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: details)),
                     const SizedBox(width: 10),
                     ring,
                   ]),
@@ -773,47 +961,342 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
       ]);
     }
 
-    // "Tümü / Derslere göre" seçimi ve bir dersin içindeyken geri dönüş başlığı.
+    void clearFilters() => setState(() {
+          _query.clear();
+          _classF = null;
+          _subjectF = null;
+          _more = 0;
+          store.setHomeExamPrefs(status: 'any', period: 'any');
+        });
+
+    final sortOpts = {
+      'newest': tr('En yeni önce'),
+      'oldest': tr('En eski önce'),
+      'name': tr('Ada göre (A–Z)'),
+      'class': tr('Sınıfa göre'),
+      'avgHigh': tr('Ortalama: yüksekten düşüğe'),
+      'avgLow': tr('Ortalama: düşükten yükseğe'),
+      'review': tr('Kontrol bekleyen önce'),
+      'progress': tr('Okutması eksik olan önce'),
+    };
+    final statusOpts = {
+      'results': tr('Sonucu olanlar'),
+      'empty': tr('Henüz okutulmamış'),
+      'incomplete': tr('Okutması eksik'),
+      'complete': tr('Tamamı okunmuş'),
+      'review': tr('Kontrol bekleyen'),
+    };
+    final periodOpts = {
+      'today': tr('Bugün'),
+      'week': tr('Son 7 gün'),
+      'month': tr('Son 30 gün'),
+      'quarter': tr('Son 3 ay'),
+      'year': tr('Bu yıl'),
+    };
+    final limitOpts = {for (final n in const [6, 12, 24, 48, 96]) '$n': tr('{0} kart', [n]), '0': tr('Hepsi')};
+    final activeCount = (_classF != null ? 1 : 0) +
+        (_subjectF != null ? 1 : 0) +
+        (status != 'any' ? 1 : 0) +
+        (period != 'any' ? 1 : 0) +
+        (sort != 'newest' ? 1 : 0);
+
+    // Telefonda tüm tercihler tek alt pencerede: bölüm bölüm seçim çipleri.
+    void openPrefsSheet() {
+      showModalBottomSheet<void>(
+        context: context,
+        isScrollControlled: true,
+        showDragHandle: true,
+        builder: (ctx) => StatefulBuilder(builder: (ctx, setSheet) {
+          final st = Theme.of(ctx);
+          void apply(VoidCallback f) {
+            setState(() {
+              _more = 0;
+              f();
+            });
+            setSheet(() {});
+          }
+
+          Widget section(IconData icon, String title, Map<String, String> opts, String? value, ValueChanged<String?> on,
+              {String? all}) {
+            return Padding(
+              padding: const EdgeInsets.only(bottom: 16),
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [
+                  Icon(icon, size: 18, color: st.colorScheme.primary),
+                  const SizedBox(width: 8),
+                  Text(title, style: st.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.w800)),
+                ]),
+                const SizedBox(height: 8),
+                Wrap(spacing: 8, runSpacing: 8, children: [
+                  if (all != null) ChoiceChip(label: Text(all), selected: value == null, onSelected: (_) => apply(() => on(null))),
+                  for (final e in opts.entries)
+                    ChoiceChip(label: Text(e.value), selected: value == e.key, onSelected: (_) => apply(() => on(e.key))),
+                ]),
+              ]),
+            );
+          }
+
+          final sNow = store.homeExamSort, stNow = store.homeExamStatus, pNow = store.homeExamPeriod;
+          return SafeArea(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(maxHeight: MediaQuery.sizeOf(ctx).height * 0.85),
+              child: Column(mainAxisSize: MainAxisSize.min, children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 0, 12, 8),
+                  child: Row(children: [
+                    Expanded(
+                      child: Text(tr('Sırala ve süz'), style: st.textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w800)),
+                    ),
+                    TextButton.icon(
+                      onPressed: () => apply(() {
+                        _query.clear();
+                        _classF = null;
+                        _subjectF = null;
+                        store.setHomeExamPrefs(sort: 'newest', status: 'any', period: 'any');
+                      }),
+                      icon: const Icon(Icons.filter_alt_off_rounded, size: 18),
+                      label: Text(tr('Sıfırla')),
+                    ),
+                  ]),
+                ),
+                Flexible(
+                  child: SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      section(Icons.sort_rounded, tr('Sırala'), sortOpts, sNow, (v) => store.setHomeExamPrefs(sort: v ?? 'newest')),
+                      section(Icons.filter_alt_rounded, tr('Durum'), statusOpts, stNow == 'any' ? null : stNow,
+                          (v) => store.setHomeExamPrefs(status: v ?? 'any'),
+                          all: tr('Tümü')),
+                      section(Icons.event_rounded, tr('Zaman'), periodOpts, pNow == 'any' ? null : pNow,
+                          (v) => store.setHomeExamPrefs(period: v ?? 'any'),
+                          all: tr('Tüm zamanlar')),
+                      if (classOpts.length > 1)
+                        section(Icons.groups_rounded, tr('Sınıf'), {for (final c in classOpts) c: c}, _classF, (v) => _classF = v,
+                            all: tr('Tüm sınıflar')),
+                      if (subjectOpts.length > 1)
+                        section(Icons.menu_book_rounded, tr('Ders'), sortedSubjectOpts, _subjectF, (v) => _subjectF = v,
+                            all: tr('Tüm dersler')),
+                      section(Icons.format_list_numbered_rounded, tr('Göster'), limitOpts, '${store.homeExamLimit}',
+                          (v) => store.setHomeExamPrefs(limit: int.tryParse(v ?? '') ?? 12)),
+                    ]),
+                  ),
+                ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(20, 4, 20, 12),
+                  child: SizedBox(
+                    width: double.infinity,
+                    child: FilledButton(onPressed: () => Navigator.of(ctx).pop(), child: Text(tr('Tamam'))),
+                  ),
+                ),
+              ]),
+            ),
+          );
+        }),
+      );
+    }
+
+    // Görünüm seçimi (Tümü / Sınıflar / Dersler), arama, sıralama ve süzgeçler.
     Widget viewBar() {
       final toggle = SegmentedButton<String>(
         showSelectedIcon: false,
         style: const ButtonStyle(visualDensity: VisualDensity.compact),
         segments: [
-          ButtonSegment(value: 'all', icon: const Icon(Icons.view_module_rounded, size: 18), label: Text(tr('Tümü'))),
+          ButtonSegment(
+            value: 'all',
+            icon: const Icon(Icons.view_module_rounded, size: 18),
+            label: Text(tr('Tümü')),
+            tooltip: tr('Tüm sınavlar tek tek'),
+          ),
+          ButtonSegment(
+            value: 'class',
+            icon: const Icon(Icons.groups_rounded, size: 18),
+            label: Text(tr('Sınıflar')),
+            tooltip: tr('Sınıf sınıf: sınıfa tıklayınca dersleri açılır'),
+          ),
           ButtonSegment(
             value: 'subject',
             icon: const Icon(Icons.menu_book_rounded, size: 18),
-            label: Text(tr('Derslere göre')),
+            label: Text(tr('Dersler')),
             tooltip: tr('Ders ders: derse tıklayınca sınıfları açılır'),
           ),
         ],
-        selected: {store.homeExamView},
+        selected: {view},
         onSelectionChanged: (v) => setState(() {
           _subject = null;
+          _class = null;
+          _more = 0;
           store.setHomeExamView(v.first);
         }),
       );
+      final search = TextField(
+        controller: _query,
+        onChanged: (_) => setState(() => _more = 0),
+        textInputAction: TextInputAction.search,
+        decoration: InputDecoration(
+          isDense: true,
+          hintText: tr('Sınav, ders veya sınıf ara'),
+          prefixIcon: const Icon(Icons.search_rounded, size: 20),
+          suffixIcon: _query.text.isEmpty
+              ? null
+              : IconButton(
+                  tooltip: tr('Temizle'),
+                  icon: const Icon(Icons.close_rounded, size: 18),
+                  onPressed: () => setState(() => _query.clear()),
+                ),
+          contentPadding: const EdgeInsets.symmetric(vertical: 10, horizontal: 12),
+          border: OutlineInputBorder(borderRadius: BorderRadius.circular(22)),
+        ),
+      );
+      final pills = <Widget>[
+        FilterMenu(
+          icon: Icons.sort_rounded,
+          label: tr('Sırala'),
+          value: sort,
+          active: sort != 'newest',
+          options: sortOpts,
+          onChanged: (v) => setState(() => store.setHomeExamPrefs(sort: v ?? 'newest')),
+        ),
+        FilterMenu(
+          icon: Icons.filter_alt_rounded,
+          label: tr('Durum'),
+          all: tr('Tümü'),
+          value: status == 'any' ? null : status,
+          options: statusOpts,
+          onChanged: (v) => setState(() {
+            _more = 0;
+            store.setHomeExamPrefs(status: v ?? 'any');
+          }),
+        ),
+        FilterMenu(
+          icon: Icons.event_rounded,
+          label: tr('Zaman'),
+          all: tr('Tüm zamanlar'),
+          value: period == 'any' ? null : period,
+          options: periodOpts,
+          onChanged: (v) => setState(() {
+            _more = 0;
+            store.setHomeExamPrefs(period: v ?? 'any');
+          }),
+        ),
+        if (classOpts.length > 1)
+          FilterMenu(
+            icon: Icons.groups_rounded,
+            label: tr('Sınıf'),
+            all: tr('Tüm sınıflar'),
+            value: _classF,
+            options: {for (final c in classOpts) c: c},
+            onChanged: (v) => setState(() {
+              _more = 0;
+              _classF = v;
+            }),
+          ),
+        if (subjectOpts.length > 1)
+          FilterMenu(
+            icon: Icons.menu_book_rounded,
+            label: tr('Ders'),
+            all: tr('Tüm dersler'),
+            value: _subjectF,
+            options: sortedSubjectOpts,
+            onChanged: (v) => setState(() {
+              _more = 0;
+              _subjectF = v;
+            }),
+          ),
+        FilterMenu(
+          icon: Icons.format_list_numbered_rounded,
+          label: tr('Göster'),
+          value: '${store.homeExamLimit}',
+          active: false,
+          options: limitOpts,
+          onChanged: (v) => setState(() {
+            _more = 0;
+            store.setHomeExamPrefs(limit: int.tryParse(v ?? '') ?? 12);
+          }),
+        ),
+      ];
+      final count = showingGroups
+          ? (view == 'class' ? tr('{0} sınıf', [groupKeys.length]) : tr('{0} ders', [groupKeys.length]))
+          : tr('{0} sınav', [(openGroup ?? filtered).length]);
+      final summary = Row(children: [
+        Icon(filtersOn ? Icons.filter_alt_rounded : Icons.list_alt_rounded,
+            size: 16, color: t.colorScheme.onSurface.withValues(alpha: 0.55)),
+        const SizedBox(width: 6),
+        Flexible(
+          child: Text(
+            [
+              filtersOn ? tr('{0} · {1} sınavdan süzüldü', [count, store.exams.length]) : count,
+              if (!wide) sortOpts[sort] ?? '',
+            ].join(' · '),
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: t.textTheme.bodySmall?.copyWith(
+                color: t.colorScheme.onSurface.withValues(alpha: 0.65), fontWeight: FontWeight.w600),
+          ),
+        ),
+        if (filtersOn) ...[
+          const SizedBox(width: 6),
+          TextButton.icon(
+            style: TextButton.styleFrom(visualDensity: VisualDensity.compact),
+            onPressed: clearFilters,
+            icon: const Icon(Icons.filter_alt_off_rounded, size: 16),
+            label: Text(tr('Filtreleri temizle')),
+          ),
+        ],
+      ]);
       return Padding(
         padding: const EdgeInsets.only(bottom: 12),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Align(alignment: AlignmentDirectional.centerStart, child: toggle),
-          if (openGroup != null) ...[
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          if (wide)
+            Row(children: [
+              toggle,
+              const SizedBox(width: 12),
+              Expanded(child: Align(alignment: AlignmentDirectional.centerEnd, child: SizedBox(width: 300, child: search))),
+            ])
+          else ...[
+            // Dar ekranda uzun çevirilerde düğmeler küçülür, taşmaz.
+            FittedBox(fit: BoxFit.scaleDown, alignment: AlignmentDirectional.centerStart, child: toggle),
             const SizedBox(height: 10),
             Row(children: [
+              Expanded(child: search),
+              const SizedBox(width: 8),
+              Badge(
+                isLabelVisible: activeCount > 0,
+                label: Text('$activeCount'),
+                child: IconButton.filledTonal(
+                  tooltip: tr('Sırala ve süz'),
+                  onPressed: openPrefsSheet,
+                  icon: const Icon(Icons.tune_rounded),
+                ),
+              ),
+            ]),
+          ],
+          if (wide) ...[
+            const SizedBox(height: 10),
+            Wrap(spacing: 8, runSpacing: 8, children: pills),
+          ],
+          const SizedBox(height: 8),
+          summary,
+          if (openGroup != null) ...[
+            const SizedBox(height: 6),
+            Row(children: [
               IconButton.filledTonal(
-                tooltip: tr('Tüm dersler'),
-                onPressed: () => setState(() => _subject = null),
+                tooltip: view == 'class' ? tr('Tüm sınıflar') : tr('Tüm dersler'),
+                onPressed: () => setState(() {
+                  _subject = null;
+                  _class = null;
+                  _more = 0;
+                }),
                 icon: const Icon(Icons.arrow_back_rounded),
               ),
               const SizedBox(width: 10),
               Expanded(
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(openGroup.first.name,
+                  Text(view == 'class' ? tr('{0} sınıfı', [openKey!]) : openGroup.first.name,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: t.textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800)),
                   Text(
-                    tr('{0} sınıf', [openGroup.length]),
+                    view == 'class' ? tr('{0} ders', [openGroup.length]) : tr('{0} sınıf', [openGroup.length]),
                     style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6)),
                   ),
                 ]),
@@ -825,13 +1308,55 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
     }
 
     Widget examList(int perRow) {
-      final groups = subjects.values.toList();
-      final body = !bySubject
-          ? layout(store.exams.length, (i, tile) => examTile(store.exams[i], tile: tile), perRow)
-          : openGroup == null
-          ? layout(groups.length, (i, tile) => subjectCard(groups[i], tile: tile), perRow)
-          : layout(openGroup.length, (i, tile) => examTile(openGroup[i], tile: tile), perRow);
-      return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [viewBar(), body]);
+      final Widget body;
+      if (allItems == 0) {
+        body = Card(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: 28, horizontal: 20),
+            child: Column(children: [
+              Icon(Icons.search_off_rounded, size: 40, color: t.colorScheme.onSurface.withValues(alpha: 0.45)),
+              const SizedBox(height: 10),
+              Text(tr('Bu seçimlere uyan sınav yok'),
+                  textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15.5)),
+              const SizedBox(height: 4),
+              Text(tr('Aramayı ya da süzgeçleri değiştirin.'),
+                  textAlign: TextAlign.center,
+                  style: t.textTheme.bodySmall?.copyWith(color: t.colorScheme.onSurface.withValues(alpha: 0.6))),
+              const SizedBox(height: 14),
+              FilledButton.tonalIcon(
+                onPressed: clearFilters,
+                icon: const Icon(Icons.filter_alt_off_rounded),
+                label: Text(tr('Filtreleri temizle')),
+              ),
+            ]),
+          ),
+        );
+      } else if (showingGroups) {
+        body = layout(visible, (i, tile) => groupCard(groupKeys[i], tile: tile), perRow);
+      } else {
+        final list = openGroup ?? filtered;
+        body = layout(visible, (i, tile) => examTile(list[i], tile: tile), perRow);
+      }
+      final rest = allItems - visible;
+      return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        viewBar(),
+        body,
+        if (rest > 0)
+          Padding(
+            padding: const EdgeInsets.only(top: 12),
+            child: Wrap(alignment: WrapAlignment.center, spacing: 10, runSpacing: 8, children: [
+              OutlinedButton.icon(
+                onPressed: () => setState(() => _more += store.homeExamLimit),
+                icon: const Icon(Icons.expand_more_rounded),
+                label: Text(tr('Daha fazla göster ({0})', [rest < store.homeExamLimit ? rest : store.homeExamLimit])),
+              ),
+              TextButton(
+                onPressed: () => setState(() => _more = allItems),
+                child: Text(tr('Hepsini göster ({0})', [allItems])),
+              ),
+            ]),
+          ),
+      ]);
     }
 
     sel.prune(store.exams.map((e) => e.id));
@@ -1834,4 +2359,21 @@ class TopicToExamCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Ana sayfa "Son sınavlar" için bir sınavın özet sayıları (bir kez hesaplanır).
+class _ExamInfo {
+  final int results, read, total, review;
+  final List<double> scores;
+  const _ExamInfo({required this.results, required this.read, required this.total, required this.review, required this.scores});
+  double? get mean => scores.isEmpty ? null : scores.reduce((a, b) => a + b) / scores.length;
+}
+
+/// Sınıf ya da ders kartının toplamları.
+class _GroupInfo {
+  final int read, total, review;
+  final double? mean;
+  final DateTime last, first;
+  const _GroupInfo(
+      {required this.read, required this.total, required this.review, required this.mean, required this.last, required this.first});
 }

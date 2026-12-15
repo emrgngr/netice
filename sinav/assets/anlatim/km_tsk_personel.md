@@ -257,7 +257,71 @@ Kanun'a göre doğumdan önce 8, doğumdan sonra 16 hafta olmak üzere toplam 24
 
 Barışta ve savaşta hizmet yapamayacak şekilde **geçici** olarak hastalanan subay ve astsubaylara sağlık kurulu raporuyla sıhhi izin verilir; hastanede geçen teşhis ve tedavi süreleri hariç bu izin **fiilen iki yılı geçemez**. Kanser, verem, kronik böbrek yetmezliği ve ruh hastalıkları gibi **uzun süreli tedavi** gerektiren hastalıklarda süre daha uzundur. Sıhhi izin süresini dolduranlar yeniden muayeneye sevk edilir; hizmetinden yararlanılamayacağı anlaşılanlar hakkında emeklilik hükümleri uygulanır.
 
-## 7. Konunun Kolluk ve Askerî Sınavlar Açısından Önemi
+## 7. Atama, Göreve Başlama Süreleri ve Görevlendirme (m. 4, 117–124)
+
+926 sayılı Kanun'un atama hükümleri, subay ve astsubayların (jandarma ve sahil güvenlik personeli için de 2803 ve 2692 sayılı kanunların atıfları ölçüsünde) **yer değiştirmede en çok hata yapılan** konularını düzenler: kaç gün içinde yeni göreve katılınacağı, izinli veya raporlu personelin atamasının nasıl tebliğ edileceği ve mal sorumlularının devir-teslim süresi. Görev ve sorumluluklar ise m. 4 gereği **İç Hizmet Kanunu ve Yönetmeliği**, diğer mevzuat ve **kadro açıklamalarında** gösterilir.
+
+### Atama esasları (m. 117–118)
+
+**Barışta** kıta, karargâh ve kurumlara, kadroda gösterilen rütbeden **ast rütbe ile asil olarak kimse atanamaz**; ancak hizmet ihtiyacının zorunlu kıldığı durumlarda kadrodaki sınıf yerine personelin **kurmaylık veya özel niteliğine** ilişkin atama kodu esas alınabilir (m. 117).
+
+Atama ve yer değiştirmeler, **hizmetin aksatılmaması** esasına göre, ülkenin ekonomik, sosyal, iklim, ulaşım, kültür ve sağlık durumlarına göre belirlenen **bölge ve garnizonlara**, şu esaslar **sırasıyla** gözetilerek yapılır (m. 118):
+
+1. **Meslek programları**, meslek içi eğitim esasları ve **kadro ihtiyacı**,
+2. **Sağlık durumu**,
+3. **İdari, asayiş ve zaruri sebepler**,
+4. **İstekli bulunduğu yerler**.
+
+Sıralama önemlidir: personelin isteği **en son** sırada gözetilir.
+
+### Göreve başlama süresi (m. 120)
+
+| Durum | Göreve katılma süresi |
+|---|---|
+| **Aynı belediye sınırı veya aynı garnizon** içinde atama | İlişik kesilen günü takip eden **24 saat** içinde; resmî tatile rastlarsa hizmetin başladığı gün mesai saatinde |
+| **Belediye sınırı dışına veya başka garnizona** atama | İlişik kesilen günden itibaren, yolluk kanunundaki **seyahat süresi hariç 15 gün** içinde |
+
+Bu süreler içinde **mazeretsiz** göreve katılmayanlar hakkında özel kanunlara göre işlem yapılır (izin tecavüzü ve firar hükümleri, disiplin mevzuatı).
+
+Yer değiştirme suretiyle atamalarda personelin **izinli, raporlu, tutuklu, açıkta, firarda, izin tecavüzünde** olması veya **hastanede yatması tebligata engel olmaz**; ancak 24 saat ve 15 günlük süreler bu hâllerin **bitiminde başlar**. Kuvvet komutanlığınca uygun görülürse bu personelin ilişik kesme ve yeni göreve katılış işlemleri **gıyabında evrak üzerinden** yapılabilir ve özlük hakları yeni birliğince ödenir.
+
+### Devir-teslim ve olağanüstü hâller (m. 122–123)
+
+Başka göreve atanan **sayman, mutemet veya mal sorumlusu** subay ve astsubaylara hesaplarını ve mallarını **devir ve teslim** için **bir aya kadar** süre verilir (m. 122). **Savaş ve olağanüstü hâllerde** atamaya ilişkin hükümler **Cumhurbaşkanı kararıyla** uygulanmayabilir (m. 123).
+
+### MSB dışında görevlendirme (m. 124)
+
+Muvazzaf subay ve astsubaylar **Millî Savunma Bakanlığı hizmetleri dışında başka göreve verilemez**. Zorunlu durumlarda **Cumhurbaşkanı kararıyla**, aylık ve haklarını kendi bakanlık bütçesinden almak şartıyla MSB dışındaki Devlet hizmetlerinde ve **Türk Hava Kurumu**nda görevlendirilebilirler; görev süresi **en çok iki yıldır**, MSB'nin teklifiyle kısaltılabilir veya uzatılabilir; uzatılmayan personel yeni bir karar gerekmeksizin **asli görevine döner**. MSB'nin bağlı, ilgili ve ilişkili kuruluşlarında ise **Millî Savunma Bakanı** görevlendirme yapabilir. MSB ve **Jandarma Genel Komutanlığında** görevli tabip ve sağlık astsubayları, belirli şartlarla **Sağlık Bakanlığında** görevlendirilebilir (7161 s. K., 2019).
+
+:::dikkat
+**Rapor, atamayı durdurmaz; yalnızca başlama süresini erteler.** Atama emri raporlu veya izinli personele de tebliğ edilir (m. 120). Personelin "raporluyum, ataman tebliğ edilemez" diyerek tebliği reddetmesi hukuken sonuç doğurmaz; 24 saatlik veya 15 günlük süre rapor veya izin bitiminde işlemeye başlar. Sürenin hesabında seyahat süresi ayrıca eklenir; mazeretsiz gecikme özel kanunlara göre izin tecavüzü veya disiplin işlemine konu olur.
+:::
+
+:::ornek Göreve katılma süresi
+Ankara'dan Van'a atanan bir jandarma astsubayı 2 Haziran'da birliğinden ilişiğini kesmiştir. Yolluk mevzuatına göre seyahat süresi 2 gündür. 926 sayılı Kanun m. 120'ye göre astsubay en geç ne zamana kadar yeni görevine katılmalıdır?
+
+A) 3 Haziran (24 saat içinde)
+B) 17 Haziran
+C) 19 Haziran
+D) 2 Temmuz
+E) Süre sınırı yoktur
+---
+**Çözüm:** Başka garnizona atamada süre, ilişik kesilen günden itibaren **seyahat süresi dışında 15 gündür**. 2 Haziran + 15 gün = 17 Haziran; buna 2 günlük seyahat süresi eklenince **19 Haziran** olur. 24 saatlik süre yalnızca aynı belediye sınırı veya garnizon içindeki atamalar içindir. **Doğru cevap: C.**
+:::
+
+:::ornek Raporlu personele atama
+Başka bir ile ataması yapılan bir subay, atama emrinin tebliğ edileceği gün 10 günlük sağlık raporu almıştır. 926 sayılı Kanun'a göre hangisi doğrudur?
+
+A) Rapor süresince atama emri tebliğ edilemez
+B) Atama kendiliğinden iptal olur
+C) Raporlu olmak tebligata engel değildir; göreve katılma süresi rapor bitiminde işlemeye başlar
+D) Subay raporu bitince yeniden atama yapılması gerekir
+E) Atama ancak subayın rızasıyla uygulanır
+---
+**Çözüm:** m. 120'ye göre yer değiştirme atamalarında personelin **raporlu** olması **tebligata engel olmaz**; ancak göreve katılma süreleri **bu hâlin bitiminde başlar**. Kuvvet komutanlığı uygun görürse ilişik kesme işlemleri gıyabında evrak üzerinden de yapılabilir. **Doğru cevap: C.**
+:::
+
+## 8. Konunun Kolluk ve Askerî Sınavlar Açısından Önemi
 
 926 sayılı Kanun, Millî Savunma Üniversitesi, Jandarma ve Sahil Güvenlik Akademisi, astsubay meslek yüksekokulları ve terfi sınavlarında doğrudan soru kaynağıdır. Sınavlarda özellikle şu başlıklar öne çıkar:
 

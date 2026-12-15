@@ -22,8 +22,10 @@ Future<void> _sekme(WidgetTester tester, KollukSekme s) async {
 
 void main() {
   test('sözlük: tekil terimler, geçerli alan ve dayanak', () {
-    final terimler = kollukSozluk.map((t) => t.terim).toList();
-    expect(terimler.toSet().length, terimler.length, reason: 'aynı terim iki kez');
+    final terimler = kollukSozluk.map((t) => '${t.alan}|${t.terim.toLowerCase()}').toList();
+    expect(terimler.toSet().length, terimler.length, reason: 'aynı alanda aynı terim iki kez');
+    expect(kollukSozluk.length, greaterThanOrEqualTo(500));
+    expect(kollukSozlukResmi.every((t) => t.konu.startsWith('km_')), isTrue);
     expect(kollukSozluk.map((t) => t.id).toSet().length, kollukSozluk.length);
     for (final t in kollukSozluk) {
       expect(kollukSozlukAlanlari, contains(t.alan), reason: t.terim);
@@ -52,7 +54,7 @@ void main() {
     expect(q.options[q.answer], t.terim);
   });
 
-  testWidgets('Netice Kolluk: yedi sekme açılır, testler başlar', (tester) async {
+  testWidgets('Netice Kolluk: tüm sekmeler açılır, testler başlar', (tester) async {
     tester.view.physicalSize = const Size(1080, 2400);
     tester.view.devicePixelRatio = 2.6;
     addTearDown(tester.view.reset);
@@ -90,5 +92,27 @@ void main() {
       await _sekme(tester, s);
       expect(tester.takeException(), isNull, reason: s.name);
     }
+  });
+
+  testWidgets('Madde kartları: konu listesi, arama ve uzun kart taşmadan açılır', (tester) async {
+    tester.view.physicalSize = const Size(360 * 3, 740 * 3);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    final n = kollukSayilar();
+    expect(n.madde, greaterThan(4000));
+    expect(n.ozet, greaterThan(400));
+    expect(kollukSureleri().length, greaterThan(500));
+    await tester.pumpWidget(_app(demoProgress(), const KollukMaddeKartlariScreen(), dark: true));
+    await tester.pumpAndSettle();
+    expect(find.byType(ListTile), findsWidgets);
+    await tester.enterText(find.byKey(const ValueKey('kolluk-madde-ara')), 'nezarethane');
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.text('Bulunanlarla çalış'));
+    await tester.pumpAndSettle();
+    // Kartı çevir: uzun resmî metin taşmamalı.
+    await tester.tap(find.text('Çevirmek için dokun'));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
   });
 }

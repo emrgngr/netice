@@ -36,6 +36,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 SRC = os.path.join(ROOT, 'content', 'kaynak')
 OUT = os.path.join(ROOT, 'lib', 'content')
 GEN = os.path.join(ROOT, 'content', 'uretilen')  # tool/icerik/sayisal.py çıktıları
+HAP = os.path.join(ROOT, 'content', 'hap')  # ek hap kartları: <konu_id>.json = [{"f","b","hot"?}]
 
 # Derslerin uygulamadaki sırası (listede olmayanlar sona, ada göre).
 ORDER = ['tarih', 'cografya', 'vatandaslik', 'turkce', 'matematik', 'edebiyat', 'fizik', 'kimya', 'biyoloji', 'fen', 'inkilap', 'din', 'kolluk', 'kmev_teskilat', 'kmev_yonetmelik', 'kmev_ceza', 'kmev_kamu', 'kmev_yabanci', 'kmev_trafik', 'kmev_personel', 'kmev_askeri', 'askeri', 'misyon', 'mulakat', 'hukuk', 'tip_temel', 'grammar', 'vocabulary', 'reading', 'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'farsca', 'yunanca', 'bulgarca', 'cince', 'korece', 'hollandaca', 'ispanyolca', 'italyanca', 'trafik', 'ilkyardim', 'motor', 'trafik_adabi']
@@ -115,6 +116,7 @@ def main():
     subjects = []
     stats = []
     src_count = {'elle': 0, 'madde': 0, 'hesap': 0, 'konu': 0, None: 0}
+    hap_files = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(HAP, '*.json'))}
     for path in sorted(glob.glob(os.path.join(SRC, '*.json'))):
         d = json.load(open(path, encoding='utf-8'))
         sid = d['id']
@@ -145,7 +147,16 @@ def main():
             for m in t.get('mustKnow', []):
                 lines.append('    %s,' % s(m))
             lines.append('  ], haps: [')
-            for i, h in enumerate(t.get('haps', [])):
+            base = t.get('haps', [])
+            hap_path = os.path.join(HAP, '%s.json' % tid)
+            extra = json.load(open(hap_path, encoding='utf-8')) if os.path.exists(hap_path) else []
+            hap_files.discard(tid)
+            seen_f = {h['f'].strip().lower() for h in base}
+            for i, h in enumerate(extra):
+                if h['f'].strip().lower() in seen_f:
+                    fail('tekrar eden hap başlığı %s: %s' % (tid, h['f']))
+                seen_f.add(h['f'].strip().lower())
+            for i, h in enumerate(base + [dict(h, id=h.get('id') or 'h_%s_e%d' % (tid, i + 1)) for i, h in enumerate(extra)]):
                 hid = h.get('id') or 'h_%s_%d' % (tid, i + 1)
                 if hid in ids:
                     fail('tekrar eden kimlik ' + hid)
@@ -189,6 +200,8 @@ def main():
         open(os.path.join(OUT, '%s.g.dart' % sid), 'w', encoding='utf-8').write('\n'.join(lines))
         subjects.append(sid)
         stats.append((sid, len(d['topics']), nh, nq))
+    if hap_files:
+        fail('content/hap içinde konusu olmayan dosya: ' + ', '.join(sorted(hap_files)))
     subjects.sort(key=lambda x: (ORDER.index(x) if x in ORDER else 99, x))
     allf = ['// Üretildi: tool/icerik/uret.py', "import '../core/models.dart';"]
     allf += ["import '%s.g.dart';" % x for x in subjects]
@@ -198,7 +211,7 @@ def main():
     open(os.path.join(OUT, 'all.g.dart'), 'w', encoding='utf-8').write('\n'.join(allf))
     for sid, nt, nh, nq in stats:
         print('%-14s %3d konu %4d hap %4d soru' % (sid, nt, nh, nq))
-    print('TOPLAM %d konu, %d soru' % (sum(x[1] for x in stats), sum(x[3] for x in stats)))
+    print('TOPLAM %d konu, %d hap, %d soru' % (sum(x[1] for x in stats), sum(x[2] for x in stats), sum(x[3] for x in stats)))
     print('DAYANAK madde %d, elle %d, hesap %d, konu %d, yok %d' % (
         src_count['madde'], src_count['elle'], src_count['hesap'], src_count['konu'], src_count[None]))
     # Arama kutusunun otomatik tamamlama önerileri içerikle birlikte yenilenir.

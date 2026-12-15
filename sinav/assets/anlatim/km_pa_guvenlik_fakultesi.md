@@ -7,7 +7,7 @@
 - Mezuniyet sıralaması, eğitim sonu sınavı, çıkarılma, mecburi hizmet ve dikey geçiş
 :::
 
-## 1. Fakültenin Yeri ve Yönetmeliğin Dayanağı
+## 1. Fakültenin Yeri ve Yönetmeliğin Dayanağı (m. 1–4, 55–57)
 
 Emniyet Teşkilatının amir kadrosu, **Polis Akademisi Başkanlığı** bünyesindeki **İç Güvenlik Fakültesinde** yetiştirilir. Fakülteden mezun olanlar, eğitim sonu sınavını da başardıklarında **komiser yardımcısı** rütbesiyle göreve başlar. Bu nedenle Fakültenin giriş ve eğitim kuralları, hem Polis Akademisine hazırlanan adayların hem de Emniyet teşkilatındaki personelin bilmesi gereken bir mevzuat alanıdır.
 
@@ -17,14 +17,14 @@ Fakülte bir yükseköğretim kurumu olmakla birlikte, sıradan bir üniversite 
 
 ## 2. Öğrenci Kaynağı ve Başvuru Şartları
 
-### Öğrenci kaynağı
+### Öğrenci kaynağı (m. 5–6, 21)
 
 Fakültenin öğrenci kaynağı **lise ve dengi okul mezunlarıdır**. Bunun yanında iki ek kaynak bulunur:
 
 1. **PMYO mezunları (dikey geçiş):** Polis meslek yüksekokullarından dikey geçiş sınavıyla alınabilir; bu yolla alınacakların sayısı Fakülte kontenjanının **yüzde yirmisini** geçemez.
 2. **Yabancı uyruklu öğrenciler:** Uluslararası işbirliği çerçevesinde, **Bakan onayıyla** Fakülteye kabul edilebilir. Bunların Türkçe yeterlik puanının en az 60 olması gerekir.
 
-### Başvuru şartları
+### Başvuru şartları (m. 7–9)
 
 Lise mezunu adaylarda aranan başlıca şartlar şunlardır:
 
@@ -57,7 +57,7 @@ Yaş, sınav yılının 1 Ocak tarihine göre hesaplanır. Elif 1 Ocak 2026'da 2
 
 Şehit yakınları ile vazife malullerinin yakınlarından **sınav ücreti alınmaz**. Sınav duyuruları Resmî Gazete'de, Cumhurbaşkanınca belirlenen kurumun internet sitesinde ve Başkanlığın resmî internet sitesinde ilan edilir; başvuru tarihleri Başkanlıkça belirlenir.
 
-## 3. Giriş Sınavı Komisyonları
+## 3. Giriş Sınavı Komisyonları (m. 10–11)
 
 Giriş sürecini yürütmek için Başkanlık bünyesinde çeşitli komisyonlar kurulur. Komisyonların üye sayıları ve yapıları sınavlarda sıkça sorulur:
 
@@ -77,15 +77,15 @@ Aday sayısı ve iş yoğunluğuna göre her alanda birden fazla komisyon kurula
 
 ## 4. Sınav Aşamaları ve Giriş Puanı
 
-### Aday çağırma
+### Aday çağırma (m. 7, 12)
 
 Başvuru yapan adaylar YKS puanlarına göre sıralanır ve kontenjanın **10 katı** aday sınava çağrılır. Örneğin 500 öğrenci alınacaksa ilk 5.000 aday çağrılır.
 
-### Fiziki yeterlilik sınavı
+### Fiziki yeterlilik sınavı (m. 13–14)
 
 Adayların fiziki yeterlilikleri parkur ve benzeri uygulamalarla ölçülür. Başarılı sayılmak için **yüz üzerinden en az 70** puan gerekir. Bu aşamada başarısız olan aday mülakata alınmaz.
 
-### Mülakat sınavı
+### Mülakat sınavı (m. 15)
 
 Mülakatta adaya Başkanlıkça belirlenen soruların yazılı olduğu bir kart çektirilir, düşünmesi için süre verilir ve aday konu hakkında sunum yapar. Değerlendirme **beş kriter** üzerinden yapılır ve her kriter **20 puan** değerindedir:
 
@@ -97,7 +97,7 @@ Mülakatta adaya Başkanlıkça belirlenen soruların yazılı olduğu bir kart 
 
 Ayrıca psikolog veya PDR mezunu üye, adayın duygusal denge, uyumluluk, sorumluluk ve mesleğe isteklilik gibi psikolojik yeterliliğini değerlendirerek diğer üyelerle paylaşır. Üyelerin verdiği puanların **aritmetik ortalaması en az 70** olan aday başarılı sayılır.
 
-### Giriş puanı
+### Giriş puanı (m. 16)
 
 Giriş puanı üç bileşenin ağırlıklı toplamıdır:
 
@@ -123,11 +123,11 @@ Giriş puanı = YKS × 0,25 + fiziki × 0,25 + mülakat × 0,50. Yüzlük karş�
 **Doğru cevap: C.**
 :::
 
-### Eşitlik ve yedek liste
+### Eşitlik ve yedek liste (m. 16–17)
 
 Giriş puanlarının eşit olması hâlinde sırasıyla **yazılı sınav (YKS) puanı**, **mülakat puanı** ve **fiziki yeterlilik puanı** yüksek olana; bunlarda da eşitlik varsa **yaşı küçük** olana öncelik verilir. Asıl adayların yanında, asıl sayısının **yüzde otuzu** kadar yedek aday belirlenir. Kayıt yaptırmayan veya şartları taşımadığı anlaşılan asıl adayların yerine yedekler sırayla çağrılır; yedek aday çağrıdan itibaren **3 iş günü** içinde başvurmalıdır. Sınav evrakı **bir yıl** saklanır.
 
-## 5. Kayıt ve İntibak Eğitimi
+## 5. Kayıt ve İntibak Eğitimi (m. 17–20)
 
 Kesin kayıt öncesinde adayların **güvenlik soruşturması** ve **sağlık kurulu** işlemleri yapılır. Bu işlemler **60 gün** içinde tamamlanamazsa adayın durumu bir sonraki yıla bırakılır.
 
@@ -139,7 +139,7 @@ Kayıt yaptıran öğrencilere, askerî disiplin ve yatılı yaşama uyum sağla
 
 ## 6. Eğitim-Öğretim Süreleri ve Programlar
 
-### Süreler
+### Süreler (m. 22–23, 25–28)
 
 - Lisans eğitimi **8 yarıyıl (4 yıl)**dır; gerektiğinde **2 yarıyıl** ek süre verilebilir.
 - Hazırlık sınıfı hariç **5 yıl (10 yarıyıl)** içinde öğrenimini bitiremeyeceği anlaşılan öğrencinin ilişiği kesilir.
@@ -149,7 +149,7 @@ Kayıt yaptıran öğrencilere, askerî disiplin ve yatılı yaşama uyum sağla
 
 Yabancı dil hazırlık sınıfında muafiyet için sınavdan **en az 60** puan alınmalıdır.
 
-### Programlar
+### Programlar (m. 24, 29–31)
 
 İlk **dört yarıyıl** bütün öğrenciler için ortaktır. Öğrenciler **5. yarıyılda** aşağıdaki programlardan birini seçer:
 
@@ -163,7 +163,7 @@ Yabancı dil hazırlık sınıfında muafiyet için sınavdan **en az 60** puan 
 
 ## 7. Sınavlar ve Başarı Değerlendirmesi
 
-### Başarı notu
+### Başarı notu (m. 32–36)
 
 Bir dersin başarı notu, **ara sınavın %40'ı** ile **final sınavının %60'ının** toplamıdır. Dersten geçebilmek için hem **final notunun** hem de **başarı notunun** yüz üzerinden en az **60** olması gerekir. Final notu 60'ın altında kalan öğrenci, ara sınavı yüksek olsa bile o dersten başarısız sayılır.
 
@@ -183,7 +183,7 @@ Başarı notu 90 × 0,40 + 55 × 0,60 = 36 + 33 = 69'dur ve 60'ın üzerindedir.
 **Doğru cevap: C.**
 :::
 
-### Bütünleme, borçlu geçiş ve sınıf tekrarı
+### Bütünleme, borçlu geçiş ve sınıf tekrarı (m. 33, 37)
 
 Yılsonunda öğrencinin durumu ağırlıklı not ortalamasına göre belirlenir:
 
@@ -211,7 +211,7 @@ Borçlu geçiş için iki şart birlikte aranır: ortalamanın en az 2,00 olmas�
 **Doğru cevap: B.**
 :::
 
-## 8. Devam Zorunluluğu ve İzinler
+## 8. Devam Zorunluluğu ve İzinler (m. 38–39)
 
 Fakültede **yatılılık** ve derslere **devam** zorunludur. Ders bazında devamsızlık, o dersin toplam saatinin **üçte birini** aşarsa öğrenci o dersin sınav haklarını kaybeder. Dönem genelinde mazeretsiz **56 ders saatini** aşan ya da mazeretli devamsızlığı toplam ders saatinin üçte birini geçen öğrenci de dönem sınav haklarını kaybeder.
 
@@ -231,19 +231,19 @@ Hafta sonu izni için öğrencinin, büyükşehir belediyesi sınırları içind
 
 ## 9. Uygulamalı Eğitimler, Erasmus ve Bitirme Tezi
 
-### Uygulamalı eğitim kampı
+### Uygulamalı eğitim kampı (m. 44)
 
 Türk vatandaşı öğrencilere disiplin, dayanıklılık, soğukkanlılık, kondisyon, mesleki bilgi ve **yüzme** becerilerini geliştirmek amacıyla öğrenimleri süresince **en az bir kez** uygulamalı eğitim kampı yaptırılır. Kampı başaramayan öğrenciye **bir defaya mahsus ek kamp** hakkı verilir; ek kampta da başarısız olan öğrenci yetersiz kabul edilerek Fakülteden **ilişiği kesilir**. Yabancı uyruklu öğrenciler kampa ancak kendi ülke makamlarının resmî talebiyle katılır ve katıldıklarında Türk öğrencilerle aynı kurallara tabidir.
 
-### Uygulamalı mesleki eğitim (staj)
+### Uygulamalı mesleki eğitim (staj) (m. 45)
 
 Öğrencilerin teorik bilgiyi sahada görmesi ve amirlik vasıflarını kazanması için **Başkanın teklifi ve Genel Müdürün onayıyla** belirlenen illerde ve birimlerde staj yaptırılır. Türk vatandaşı öğrenciler staja katılmak **zorundadır**. Mazeretli olarak katılamayanlar mazeret sona erince staja devam eder; eğitim-öğretim başlamışsa eksik kısım hafta sonu veya yarıyıl tatilinde tamamlatılır.
 
-### Erasmus+ ve araştırma
+### Erasmus+ ve araştırma (m. 40–43)
 
 Öğrencilerin Erasmus+ ve benzeri uluslararası programlardan yararlanmasına Başkanlıkça izin verilir; Fakülteye gelen yabancı değişim öğrencilerinin iaşe ve ibatesi Başkanlıkça sağlanır. Öğrenciler Dekanlıkça uygun görülen konularda araştırma yapar ve **bitirme tezi** hazırlar. Tez kredili bir derstir ve yüz üzerinden en az **60** ile geçilir; tez geçer not alana kadar mezuniyet ertelenir. Emniyet birimleri, gizli bilgiler hariç, araştırma yapan öğrencilere kolaylık göstermek zorundadır.
 
-## 10. Mezuniyet ve Eğitim Sonu Sınavı
+## 10. Mezuniyet ve Eğitim Sonu Sınavı (m. 46–48)
 
 Fakülteyi bitiren öğrenciye kayıtlı olduğu programın **lisans diploması** ve **ilk derece amirlik sertifikası** verilir; bu belgelerde **Dekan** ve **Başkanın** imzaları bulunur. Not dökümü ve diploma eki bir defaya mahsus ücretsiz verilir. Diplomasını kaybedene, ücret karşılığında, kayıptan dolayı verildiği belirtilen **mezuniyet belgesi** düzenlenir.
 
@@ -265,7 +265,7 @@ Ayşe: 80 × 0,70 + 100 × 0,30 = 56 + 30 = 86. Mert: 90 × 0,70 + 70 × 0,30 = 
 **Doğru cevap: A.**
 :::
 
-## 11. Fakülteden Çıkma ve Çıkarılma
+## 11. Fakülteden Çıkma ve Çıkarılma (m. 49, 51)
 
 Öğrenci, eğitim-öğretimin herhangi bir aşamasında **tazminat ödemek şartıyla** yazılı başvurusuyla Fakülteden ayrılabilir; geri dönme isteği kabul edilmez. Aşağıdaki hâllerde ise öğrencinin ilişiği **Fakülte Yönetim Kurulu kararı, Dekanın teklifi ve Başkanın onayıyla** kesilir:
 
@@ -278,7 +278,7 @@ Disiplin notu **60'ın altına** düşen öğrencinin eğitim kurumundan çıkar
 
 Yönetmelik başarısız öğrenciler için bir **ara çözüm** de öngörür: Disiplin nedeniyle çıkarılanlar hariç olmak üzere, **birinci ve ikinci sınıfı başarıyla tamamlayıp** öğrenimini süresinde bitiremeyen öğrenciler eğitim sonu sınavına alınır ve başarılı olurlarsa **polis memuru** unvanıyla atanır. İlk **dört yarıyılı** başarıyla bitirmiş olup 4652 sayılı Kanun'un 16. maddesinin ilgili bentleri gereği kaydı silinenlere ise istekleri hâlinde **Polis Akademisi Ön Lisans Diploması** verilir. Sağlık şartları hariç, Fakülteden çıkan veya çıkarılan öğrenciler bir daha Fakülteye alınmaz.
 
-## 12. Mecburi Hizmet ve Tazminat
+## 12. Mecburi Hizmet ve Tazminat (m. 50)
 
 Yabancı uyruklular hariç, Fakültede lisans eğitimi gören öğrenciler **her eğitim-öğretim yılı için iki yıl** mecburi hizmetle yükümlüdür. Dört yıllık eğitim, sekiz yıllık mecburi hizmet demektir. PMYO'dan dikey geçişle gelenler, PMYO'da geçirdikleri her yıl için de ayrıca iki yıl mecburi hizmet yapar.
 
@@ -298,7 +298,7 @@ Dört eğitim yılı × 2 = 8 yıl mecburi hizmet doğar. Kişi beş yıl çalı
 **Doğru cevap: B.**
 :::
 
-## 13. PMYO'dan Dikey Geçiş
+## 13. PMYO'dan Dikey Geçiş (m. 52–54)
 
 Dikey geçiş sınavı yapılıp yapılmayacağına ve alınacak öğrenci sayısına **Dekanın teklifi ve Başkanın onayıyla** karar verilir. Başvuru şartları:
 

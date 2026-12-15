@@ -4,12 +4,14 @@ import 'package:flutter/services.dart';
 import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/content.dart';
+import '../core/kolluk_basucu.dart';
 import '../core/mevzuat.dart';
 import '../core/mevzuat_kaynak.dart';
 import '../core/models.dart';
 import '../core/lesson.dart';
 import 'guide_screens.dart' show OfficialPapersCard;
 import 'hap_screen.dart';
+import 'kolluk_basucu_screen.dart';
 import 'lesson_view.dart';
 import 'library_screen.dart';
 import 'mevzuat_screen.dart';
@@ -152,6 +154,19 @@ class _TopicScreenState extends State<TopicScreen> {
               ),
           ]),
         ),
+        // Kolluk konularında: bu konuyla ilgili sık yapılan hatalar ve doğru bilinen yanlışlar.
+        if (topic.id.startsWith('km_')) ...[
+          for (final h in kollukHatalari.where((h) => h.konu == topic.id).take(1)) ...[
+            const SizedBox(height: 4),
+            SectionTitle(tr('Sahada ve masada sık yapılan hatalar')),
+            for (final x in kollukHatalari.where((x) => x.konu == h.konu)) ...[HataKarti(hata: x), const SizedBox(height: 8)],
+          ],
+          for (final y in yanlisBilinenler.where((y) => y.konu == topic.id).take(1)) ...[
+            const SizedBox(height: 4),
+            SectionTitle(tr('Doğru bilinen yanlışlar')),
+            for (final x in yanlisBilinenler.where((x) => x.konu == y.konu)) ...[YanlisKarti(yanlis: x), const SizedBox(height: 8)],
+          ],
+        ],
         if (removed > 0) ...[
           const SizedBox(height: 14),
           Container(
