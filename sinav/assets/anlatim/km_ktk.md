@@ -120,7 +120,7 @@ Kandaki alkol miktarı **1,00 promilin üzerinde** ise yukarıdaki idari yaptır
 
 **Uyuşturucu veya uyarıcı madde** aldığı tespit edilen sürücüye **150.000 TL** idari para cezası verilir ve sürücü belgesi **iptal edilir**. Alkol veya madde ölçümü için yapılan **teste veya kan alınmasına izin vermeyen** sürücüye ise **150.000 TL** idari para cezası uygulanır ve belgesi **5 yıl** süreyle geri alınır. Böylece ölçümden kaçmak, ölçüm yaptırmaktan daha avantajlı hâle getirilmemiştir.
 
-Trafik kazasına karışan sürücülerin alkol ve uyuşturucu yönünden muayenesi zorunludur; bu, kusur tespiti ve adli işlem için temel delildir.
+Yaralanmalı veya ölümlü ya da kollukça müdahil olunan maddi hasarlı trafik kazasına karışan sürücülerin alkol ve uyuşturucu yönünden muayenesi zorunludur (m. 48); bu, kusur tespiti ve adli işlem için temel delildir.
 
 :::dikkat 0,50 ve 0,20 ayrımı aracın türüne göredir
 Sınır, sürücünün kişisel özelliğine değil **aracın türüne** göre belirlenir. Aynı kişi kendi hususi otomobilinde 0,50; ticari taksi veya servis aracında 0,20 promile tabidir. 1,00 promil ise idari sınır değil, **adli** (TCK m. 179/3) sınırdır.
@@ -401,7 +401,7 @@ Kanunda yazılı maktu idari para cezaları **her takvim yılı başında**, Ver
 
 ### Belgenin iadesi ve iptal
 
-7574 sayılı Kanun'la hemen her geri alma hükmüne, belgenin **iadesi için bu Kanun kapsamındaki idari para cezalarının tamamının tahsil edilmiş olması** şartı eklenmiştir (ör. m. 46, 47, 48, 51, 73, 78). Belge geri alma ve iptal işlemlerini **m. 6'da sayılan görevliler**, yani trafik zabıtası ve genel zabıta yapar. Makas, otoyolda ters yön, drift ve trafikte saldırı gibi ağır ihlallerde belge, süre sonunda **psiko-teknik değerlendirme** yapılmadan iade edilmez. Beş yıl içinde aynı madde kapsamında **ikinci geri alma** belgenin **iptali** sonucunu doğurur (m. 46, 66, 67). İptal edilen kişi yeniden **sürücü kursu ve sınavlarından** geçmek zorundadır.
+7574 sayılı Kanun'la hemen her geri alma hükmüne, belgenin **iadesi için bu Kanun kapsamındaki idari para cezalarının tamamının tahsil edilmiş olması** şartı eklenmiştir (ör. m. 46, 47, 48, 51, 73, 78). Belge geri alma ve iptal işlemlerini **m. 6'da sayılan görevliler**, yani trafik zabıtası ve genel zabıta yapar. Otoyolda veya bölünmüş yolda ters yön (m. 46/2-j) ve saldırı amaçlı takip (m. 46/4) hâllerinde belge, süre sonunda **psiko-teknik değerlendirme** yapılmadan; drift (m. 67) hâlinde ise psiko-teknik değerlendirme ve psikiyatri muayenesi yapılmadan iade edilmez. Beş yıl içinde aynı madde kapsamında **ikinci geri alma** belgenin **iptali** sonucunu doğurur (m. 46, 66, 67). İptal edilen kişi yeniden **sürücü kursu ve sınavlarından** geçmek zorundadır.
 
 ### Ödeme, indirim ve itiraz
 
