@@ -359,6 +359,7 @@ IconData _acilanSimge(int i) => const [
       Icons.graphic_eq_rounded,
       Icons.auto_awesome_rounded,
       Icons.workspace_premium_rounded,
+      Icons.picture_as_pdf_outlined,
     ][i];
 
 /// Satın alma tamamlanınca bir kez açılan sıcak karşılama: açılanlar,

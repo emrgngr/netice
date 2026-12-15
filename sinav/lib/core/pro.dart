@@ -20,6 +20,7 @@ import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../l10n/l10n.dart';
+import 'pdf_kota.dart';
 import 'studio_voice.dart';
 
 /// Pro planı. [server] yapay zekâ sunucusuna gönderilen plan adıdır.
@@ -68,6 +69,10 @@ class ProFeature {
             tr('Çözemediğin soru adım adım, şık şık anlatılır; anlamazsan daha basit, istersen derin çözüm (yalnız Pro). Anlatım kendiliğinden açılır, {0} anlatım çözüm defterinde saklanır.', [2000])),
         ProFeature(tr('Netice Kolluk Akademi Pro\'da'),
             tr('Teşkilatlar, sahada ve masada sık yapılan hatalar, doğru bilinen yanlışlar ve binlerce kolluk sorusu: Pro\'da reklamsız, çözüm yollu, mevzuatı stüdyo sesiyle dinleyerek. Ayrı kolluk paketi yok; tek Pro her şeyi açar.')),
+        ProFeature(tr('Sınırsız PDF'),
+            PdfKota.donem == PdfDonem.gun
+                ? tr('Konu anlatımı, hap bilgi ve test PDF\'lerini sınırsız al, paylaş, yazdır. Ücretsiz sürümde günde {0}.', [PdfKota.sinir])
+                : tr('Konu anlatımı, hap bilgi ve test PDF\'lerini sınırsız al, paylaş, yazdır. Ücretsiz sürümde ayda {0}.', [PdfKota.sinir])),
         ProFeature(tr('Hiç reklam yok'), tr('Ana sayfa, test arası ve hap kartlarında reklam gösterilmez.')),
         ProFeature(tr('Daha çok yapay zekâ'),
             tr('Ücretsiz sürümde ayda {0} hak; Pro\'da {1}, Pro + Yapay Zekâ\'da {2}.', [SinavPro.aiLimitFree, SinavPro.aiLimitPro, SinavPro.aiLimitProAi])),

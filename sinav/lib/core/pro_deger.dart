@@ -54,6 +54,7 @@ List<ProKarsilastirma> proKarsilastirma() => [
       ProKarsilastirma(tr('Stüdyo sesli konu podcastleri'), const [Var.evet, Var.yok, Var.yok, Var.kismen]),
       ProKarsilastirma(tr('Fiziki yeterlilik kronometresi ve mülakat provası'), const [Var.evet, Var.yok, Var.kismen, Var.kismen]),
       ProKarsilastirma(tr('Yapay zekâ: yanlışımı açıkla, fotoğraftan soru'), const [Var.evet, Var.yok, Var.yok, Var.yok]),
+      ProKarsilastirma(tr('Konu, hap bilgi ve testleri PDF olarak alma'), const [Var.evet, Var.kismen, Var.evet, Var.kismen]),
       ProKarsilastirma(tr('İnternetsiz çalışma'), const [Var.evet, Var.kismen, Var.evet, Var.yok]),
       ProKarsilastirma(tr('Hesap açmadan, verilerin cihazında'), const [Var.evet, Var.kismen, Var.evet, Var.yok]),
       ProKarsilastirma(tr('Yeni sorular ve güncellemeler ücretsiz gelir'), const [Var.evet, Var.kismen, Var.yok, Var.kismen]),
@@ -91,6 +92,7 @@ List<ProAcilan> proAcilanlar(int aiLimit) => [
       ProAcilan(2, kollukAkademiAdi, tr('Teşkilatlar, sık yapılan hatalar ve doğru bilinen yanlışlar; mevzuat podcastleri stüdyo sesiyle.')),
       ProAcilan(3, tr('Stüdyo sesli podcastler'), tr('Konuları profesyonel seslendirme sanatçılarının sesiyle sınırsız dinle.')),
       ProAcilan(4, tr('Daha çok yapay zekâ'), tr('Ayda {0} hak: yanlışımı açıkla, fotoğraftan soru çöz, haftalık plan.', [aiLimit])),
+      ProAcilan(6, tr('Sınırsız PDF'), tr('Konu anlatımı, hap bilgi ve testleri istediğin kadar PDF olarak al ve paylaş.')),
       ProAcilan(5, tr('Pro rozeti'), tr('Profilinde ve ana sayfanda Pro rozetin görünür.')),
     ];
 

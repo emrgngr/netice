@@ -8,7 +8,10 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/core/content.dart';
+import 'package:netice_sinav/core/pdf_kota.dart';
 import 'package:netice_sinav/core/pro.dart';
+import 'package:netice_sinav/ui/pdf_export_sheet.dart';
 import 'package:netice_sinav/ui/netice_kolluk_screen.dart';
 import 'package:netice_sinav/ui/pro_deger_ui.dart';
 import 'package:netice_sinav/ui/pro_screen.dart';
@@ -16,13 +19,14 @@ import 'package:netice_sinav/ui/pro_screen.dart';
 import '../test/demo.dart';
 import 'ekranlar_test.dart' show app, loadFonts;
 
-Future<void> _shot(WidgetTester tester, Widget w, Size size, String name) async {
+Future<void> _shot(WidgetTester tester, Widget w, Size size, String name, {Future<void> Function()? sonra}) async {
   tester.view.physicalSize = size * 2;
   tester.view.devicePixelRatio = 2;
   await tester.pumpWidget(const SizedBox());
   await tester.pumpWidget(RepaintBoundary(key: const ValueKey('shot'), child: w));
   await tester.pump(const Duration(seconds: 1));
   await tester.pump(const Duration(seconds: 1));
+  if (sonra != null) await sonra();
   final x = tester.takeException();
   if (x != null) {
     // ignore: avoid_print
@@ -48,6 +52,13 @@ void main() {
       final g = night ? 'gece' : 'gunduz';
       final p = demoProgress()..setActiveExam('guv_polis_okullari');
       pro.debugSet(sales: true);
+      PdfKota.instance.debugSet(kullanilan: 1);
+      final ac = Builder(builder: (ctx) => Scaffold(body: Center(child: FilledButton(key: const ValueKey('ac'), onPressed: () => PdfExport.haps(ctx, 'KPSS hap bilgileri', Content.hapsOf('kpss_lisans').take(20).toList()), child: const Text('PDF')))));
+      await _shot(tester, app(p, night, ac), const Size(390, 844), 'tel_pdf_kalan_$g', sonra: () async {
+        await tester.tap(find.byKey(const ValueKey('ac')));
+        await tester.pump(const Duration(seconds: 1));
+        await tester.pump(const Duration(seconds: 1));
+      });
       await _shot(tester, app(p, night, const ProScreen()), const Size(390, 4200), 'tel_pro_ekrani_$g');
       await _shot(tester, app(p, night, const ProScreen()), const Size(1366, 2900), 'pc_pro_ekrani_$g');
       await _shot(tester, app(p, night, const NeticeKollukScreen()), const Size(390, 1900), 'tel_kolluk_akademi_$g');
