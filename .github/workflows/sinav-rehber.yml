@@ -206,6 +206,9 @@ jobs:
                   yeni = json.load(open(f, encoding='utf-8'))
                   for k, v in yeni.items():
                       eski.setdefault(k, v)
+                  # Koddan kalkmış metinler (eski dalın çevirileri) geri gelmesin: kaynakta olmayanlar atılır.
+                  kaynak = set(json.load(open('sinav/tool/l10n/_kaynak.json', encoding='utf-8')))
+                  eski = {k: v for k, v in eski.items() if k in kaynak}
                   json.dump(dict(sorted(eski.items())), open(hedef, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
           PY
             git add tool/sinav_video sinav/assets/l10n
