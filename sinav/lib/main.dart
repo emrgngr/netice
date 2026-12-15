@@ -13,6 +13,7 @@ import 'l10n/l10n.dart';
 import 'ui/back_nav.dart';
 import 'ui/day_night.dart';
 import 'ui/onboarding_screen.dart';
+import 'ui/pro_deger_ui.dart';
 import 'ui/scope.dart';
 import 'ui/shell.dart';
 import 'ui/splash_screen.dart';
@@ -39,6 +40,15 @@ Future<void> main() async {
   OfficialCalendar.instance.load();
   // Pro: kayıtlı durum + mağazadan geri yükleme (beklenmez).
   SinavPro.instance.start();
+  // Satın alma tamamlanınca hoş geldin ekranı bir kez açılır.
+  SinavPro.instance.addListener(() {
+    final pro = SinavPro.instance;
+    if (!pro.welcomePending || !pro.isPro) return;
+    final nav = BackNav.of(L10n.code).navigatorKey.currentState;
+    if (nav == null) return;
+    pro.welcomePending = false;
+    nav.push(MaterialPageRoute(builder: (_) => const ProHosGeldinScreen()));
+  });
   runApp(SinavApp(progress: p));
   // Arama önerileri: açılış bittikten sonra arka planda hazırlanır (arama ilk açılışta da anında öneri verir).
   Future.delayed(const Duration(seconds: 3), SearchSuggest.instance.load);
