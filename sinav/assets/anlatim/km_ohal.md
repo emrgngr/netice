@@ -149,7 +149,7 @@ Bölge valileri yetkilerinin bir kısmını veya tamamını **il valilerine devr
 ### Yardım ve kuvvet istemi (m. 20–22)
 
 - **Afet OHAL'inde**: Bölge valisi, kendi acil kurtarma ve yardım örgütleri yetmezse **çevre bölge valiliklerinden**, ani durumlarda **bölgedeki en büyük askerî komutanlıktan** yardım ister.
-- **Şiddet OHAL'inde**: Vali olayları **emrindeki kolluk** ile önlemeye çalışır; yetmezse **bölge valisine** (bölge valisi ise çevre bölgelere ve İçişleri Bakanlığına) başvurur; ani ve olağanüstü olaylarda **en yakın askerî komutanlıktan** yardım ister. İstekler **gecikmeksizin** yerine getirilir. Acil durumlarda istek **sözlü** yapılıp sonradan yazıya dönüştürülebilir. Yardıma gelen kolluk kuvvetleri **il valisinin emrine** girer. Askerî birliklerle ortak görevlerde komuta, sevk ve idare **askerî birlik komutanınca** üstlenilir.
+- **Şiddet OHAL'inde**: Vali olayları **emrindeki kolluk** ile önlemeye çalışır; yetmezse **bölge valisine** (bölge valisi ise çevre bölge valiliklerine; İçişleri Bakanlığına yalnız bilgi verilir) başvurur; ani ve olağanüstü olaylarda il valisi **en yakın**, bölge valisi **bölgedeki en büyük** askerî komutanlıktan yardım ister (m. 21). İstekler **gecikmeksizin** yerine getirilir. Acil durumlarda istek **sözlü** yapılıp sonradan yazıya dönüştürülebilir. Yardıma gelen kolluk kuvvetleri **il valisinin emrine** girer. Askerî birliklerle ortak görevlerde komuta, sevk ve idare **askerî birlik komutanınca** üstlenilir.
 
 ### Silah kullanma yetkisi (m. 23)
 
