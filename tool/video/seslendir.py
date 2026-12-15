@@ -28,6 +28,40 @@ MODEL = 'eleven_multilingual_v2'
 API = 'https://api.elevenlabs.io/v1'
 
 
+class QuotaError(Exception):
+    """ElevenLabs kredisi bitti."""
+
+
+# ElevenLabs kredisi bitince yedek: Google Cloud Text-to-Speech, Chirp 3 HD (GOOGLE_TTS_KEY).
+# Bu sesler önbelleğe yüklenmez; kredi gelince iş yeniden çalışırsa ElevenLabs sesi yerine geçer.
+GOOGLE_LOCALES = {'tr': 'tr-TR', 'en': 'en-US', 'de': 'de-DE', 'fr': 'fr-FR', 'es': 'es-ES', 'it': 'it-IT',
+                  'pt': 'pt-BR', 'ru': 'ru-RU', 'ar': 'ar-XA', 'zh': 'cmn-CN', 'ja': 'ja-JP', 'ko': 'ko-KR',
+                  'hi': 'hi-IN', 'id': 'id-ID', 'az': 'tr-TR'}
+GOOGLE_VOICE = os.environ.get('GOOGLE_TTS_VOICE', 'Charon')
+
+
+def google_tts(text, lang):
+    import base64
+    loc = GOOGLE_LOCALES.get(lang, 'en-US')
+    body = {'input': {'text': text}, 'voice': {'languageCode': loc, 'name': f'{loc}-Chirp3-HD-{GOOGLE_VOICE}'},
+            'audioConfig': {'audioEncoding': 'MP3', 'sampleRateHertz': 44100}}
+    for attempt in range(5):
+        req = urllib.request.Request('https://texttospeech.googleapis.com/v1/text:synthesize', data=json.dumps(body).encode(),
+                                     headers={'x-goog-api-key': os.environ['GOOGLE_TTS_KEY'], 'Content-Type': 'application/json'})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return base64.b64decode(json.loads(r.read())['audioContent'])
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
+                print('Google TTS yanıtı:', e.read().decode()[:300])
+                raise
+            time.sleep(3 * (attempt + 1))
+
+
+def google_var():
+    return bool(os.environ.get('GOOGLE_TTS_KEY'))
+
+
 def api(path, body=None):
     # 429 (çok fazla istek) ve geçici sunucu hatalarında bekleyip yeniden dener.
     for attempt in range(8):
@@ -46,7 +80,7 @@ def api(path, body=None):
                 print('ElevenLabs yanıtı:', body)
                 # Kredi bitti: 3 koduyla çıkılır (iş akışı sesli videoyu atlar ya da sessiz üretir).
                 if 'quota_exceeded' in body:
-                    sys.exit(3)
+                    raise QuotaError(body)
                 raise
             wait = 5 * (attempt + 1)
             print(f'ElevenLabs {e.code}, {wait} sn sonra yeniden deneniyor')
@@ -178,23 +212,37 @@ def produce(lang, jobs, release=RELEASE, check_credit=False):
     if not missing:
         return
     need = sum(len(t) for _, t, _, _ in missing)
-    if not os.environ.get('ELEVENLABS_API_KEY'):
+    if not os.environ.get('ELEVENLABS_API_KEY') and not google_var():
         sys.exit(f'{len(missing)} ses yok ve ELEVENLABS_API_KEY tanımlı değil')
     left = credit_left()
     print(f'ElevenLabs: {len(missing)} ses, {need} karakter gerekli; kalan kredi: {left}')
     if os.environ.get('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
             f.write(f'**{lang}**: {need} karakter gerekli, kalan ElevenLabs kredisi {left}\n')
-    if check_credit and left is not None and need > left:
+    if check_credit and left is not None and need > left and not google_var():
         print(f'KREDİ YETMİYOR: {lang} için {need} karakter gerekli, {left} kaldı')
         sys.exit(3)
-    vid = voice_id()
+    vid = None
+    yedek = False
     for k, text, out, asset in missing:
-        data = api(f'/text-to-speech/{vid}?output_format=mp3_44100_128', {
-            'text': text,
-            'model_id': MODEL,
-            'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75},
-        })
+        if not yedek:
+            try:
+                vid = vid or voice_id()
+                data = api(f'/text-to-speech/{vid}?output_format=mp3_44100_128', {
+                    'text': text,
+                    'model_id': MODEL,
+                    'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75},
+                })
+            except QuotaError:
+                if not google_var():
+                    sys.exit(3)
+                print(f'ElevenLabs kredisi bitti: {lang} için kalan sesler Google Chirp 3 HD ile üretiliyor')
+                yedek = True
+        if yedek:
+            with open(out, 'wb') as f:
+                f.write(google_tts(text, lang))
+            print('üretildi (Google, önbelleğe alınmadı):', asset)
+            continue
         with open(out, 'wb') as f:
             f.write(data)
         tmp = f'build/video/{asset}'

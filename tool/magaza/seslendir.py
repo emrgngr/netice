@@ -26,7 +26,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'video'))
-from seslendir import EGITIM_RELEASE, MODEL, RELEASE, api  # noqa: E402
+from seslendir import EGITIM_RELEASE, MODEL, RELEASE, QuotaError, api, google_tts, google_var  # noqa: E402
 
 LIAM = 'TX3LPaxmHKxFdv7VOQHJ'
 SES_ETIKETI = 'erkek_murat'
@@ -108,6 +108,7 @@ def main(folder, ayar='premium.json', on_ek='magaza_tr'):
     vid = None if dil == 'tr' else (os.environ.get('ELEVENLABS_YABANCI_VOICE_ID') or LIAM)
     v3 = {'stability': 0.0, 'similarity_boost': 0.8, 'style': 0.8, 'use_speaker_boost': True}
     v2 = {'stability': 0.2, 'similarity_boost': 0.8, 'style': 0.85, 'use_speaker_boost': True, 'speed': 1.15}
+    yedek = False
     for sc in cfg['sahneler']:
         if sc.get('ses', 'elevenlabs') != 'elevenlabs':
             continue
@@ -118,6 +119,11 @@ def main(folder, ayar='premium.json', on_ek='magaza_tr'):
         zasset = asset[:-4] + '.json'
         if _indir(asset, out) and (not zaman or _indir(zasset, os.path.join(folder, sc['kare'] + '.json'))):
             print('hazır:', asset)
+            continue
+        if yedek:
+            with open(out, 'wb') as f:
+                f.write(google_tts(text, dil))
+            print('üretildi (Google, önbelleğe alınmadı):', asset)
             continue
         if not os.environ.get('ELEVENLABS_API_KEY'):
             sys.exit(f'{asset} yok ve ELEVENLABS_API_KEY tanımlı değil')
@@ -136,10 +142,21 @@ def main(folder, ayar='premium.json', on_ek='magaza_tr'):
                     data = api(f'/text-to-speech/{vid}?output_format=mp3_44100_128', body)
                 print('model:', body['model_id'])
                 break
+            except QuotaError:
+                if not google_var():
+                    sys.exit(3)
+                print('ElevenLabs kredisi bitti: kalan sesler Google Chirp 3 HD ile üretiliyor')
+                yedek = True
+                break
             except Exception as e:  # noqa: BLE001
                 if i == len(denemeler) - 1:
                     raise
                 print(body['model_id'], 'olmadı, sonraki model deneniyor:', e)
+        if yedek:
+            with open(out, 'wb') as f:
+                f.write(google_tts(text, dil))
+            print('üretildi (Google, önbelleğe alınmadı):', asset)
+            continue
         if zaman:
             hiza = json.dumps(hiza, ensure_ascii=False).encode()
             with open(os.path.join(folder, sc['kare'] + '.json'), 'wb') as f:
