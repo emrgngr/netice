@@ -6,6 +6,7 @@ import '../ads/ad_slot.dart';
 import '../ads/ads.dart';
 import '../core/models.dart';
 import 'scope.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -49,7 +50,10 @@ class _HapScreenState extends State<HapScreen> {
     final total = widget.haps.length;
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.hap),
-      appBar: AppBar(title: Text(widget.title)),
+      appBar: AppBar(title: Text(widget.title), actions: [
+        if (widget.haps.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.haps(context, widget.title, widget.haps), icon: const Icon(Icons.picture_as_pdf_outlined)),
+        const SizedBox(width: 4),
+      ]),
       body: total == 0
           ? EmptyState(icon: Icons.medication_outlined, title: tr('Hap bilgi yok'), text: tr('Bu sınav için hap bilgiler yakında eklenecek.'))
           : i >= total

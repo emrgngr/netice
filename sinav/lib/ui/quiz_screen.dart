@@ -20,6 +20,7 @@ import 'report.dart';
 import 'scope.dart';
 import 'scratch.dart';
 import 'share_card.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -711,6 +712,14 @@ class ResultScreen extends StatelessWidget {
               onPressed: () => ShareCardScreen.open(context, ShareKind.result, result: r),
               icon: const Icon(Icons.ios_share_rounded),
               label: Text(tr('Paylaş')),
+            ),
+          ),
+          const SizedBox(width: 10),
+          Expanded(
+            child: OutlinedButton.icon(
+              onPressed: () => PdfExport.result(context, r.title, questions, answers),
+              icon: const Icon(Icons.picture_as_pdf_outlined),
+              label: Text(tr('PDF')),
             ),
           ),
           const SizedBox(width: 10),
