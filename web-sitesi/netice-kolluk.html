@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Netice Kolluk · Polis, jandarma, bekçi ve askerî personel için mevzuat, ders ve soru bankası</title>
+<title>Netice Kolluk Akademi · Polis, jandarma, bekçi ve askerî personel için mevzuat, ders ve soru bankası</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Netice Kolluk: Netice Sınav içinde kolluk personeli ve adayları için bölüm. 92 mevzuat konusu, 125 resmî metin (kanun, yönetmelik, Cumhurbaşkanlığı genelgesi), 21.000'i aşkın ve sürekli artan gerekçeli cevaplı soru, 7.300'ü aşkın hap bilgi, 860'ı aşkın terimlik kolluk sözlüğü; Polis Akademisi, bekçi, jandarma, sahil güvenlik, askerî ve terfi sınavları.">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:title" content="Netice Kolluk · Polis, jandarma, bekçi ve askerî personel için mevzuat, ders ve soru bankası">
+<meta property="og:title" content="Netice Kolluk Akademi · Polis, jandarma, bekçi ve askerî personel için mevzuat, ders ve soru bankası">
 <meta property="og:description" content="Netice Kolluk: Netice Sınav içinde kolluk personeli ve adayları için bölüm. 92 mevzuat konusu, 125 resmî metin (kanun, yönetmelik, Cumhurbaşkanlığı genelgesi), 21.000'i aşkın ve sürekli artan gerekçeli cevaplı soru, 7.300'ü aşkın hap bilgi, 860'ı aşkın terimlik kolluk sözlüğü; Polis Akademisi, bekçi, jandarma, sahil güvenlik, askerî ve terfi sınavları.">
 <meta property="og:image" content="https://www.neticeoptik.com/img/sinav/simge.png">
 <style>
@@ -45,6 +45,17 @@
 .sinav-sayfa .guv-not { font-size: .9rem; margin-top: 18px; }
 .duello-kod { font-family: var(--mono); font-size: clamp(28px, 7vw, 44px); font-weight: 600; letter-spacing: .08em; padding: 18px 22px; border-radius: var(--radius); background: var(--surface); border: 2px dashed var(--mint); text-align: center; word-break: break-all; }
 .kl-marka { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.kl-slogan { margin: -6px 0 14px; color: #fff; font-size: 1.05rem; }
+.kl-slogan b { color: #F3D27A; }
+.kl-pro .plan.best { background: linear-gradient(135deg, #0E5A45, #04211A); color: #fff; border-color: #0E5A45; }
+.kl-pro .plan.best h3, .kl-pro .plan.best .price b { color: #F6DC8C; }
+.kl-pro .plan.best .note, .kl-pro .plan.best .price span { color: rgba(255,255,255,.9); }
+.kl-guvence { display: flex; gap: 12px; align-items: flex-start; margin: 22px 0 0; padding: 14px 18px; border-radius: 16px; background: var(--surface); border: 1px dashed var(--gold, #D4A63C); }
+.kl-guvence b { white-space: nowrap; }
+.kl-pro .plan .price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px; }
+.kl-pro .plan .price b { font-size: clamp(1.35rem, 2.2vw, 1.7rem); white-space: nowrap; }
+.kl-akademi-liste { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 18px 0 26px; padding: 0; list-style: none; }
+.kl-akademi-liste li { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; font-weight: 600; }
 .kl-marka span { font-family: var(--display); font-weight: 800; font-size: 1.5rem; letter-spacing: .08em; color: #F3D27A; }
 .sinav-sayfa .hero .teller { align-self: center; }
 @media (min-width: 980px) { .hero.kl-hero .wrap { grid-template-columns: 1.15fr .85fr; align-items: center; } }
@@ -86,6 +97,7 @@
     <div class="wrap">
       <div class="hero-copy">
         <div class="kl-marka"><img src="img/sinav/kolluk_logo.svg" alt="Netice Kolluk logosu" width="72" height="72"><span>NETİCE KOLLUK</span></div>
+        <p class="kl-slogan"><b>Netice Kolluk Akademi</b> · Sahada doğru karar, sınavda net başarı.</p>
         <span class="eyebrow">Polis · Jandarma · Sahil Güvenlik · Bekçi · Askerî personel · Gümrük muhafaza · İnfaz ve koruma · Özel güvenlik</span>
         <h1>Görevin için ne gerekiyorsa <span class="pembe">tek yerde.</span></h1>
         <p class="lead">Netice Kolluk, Netice Sınav uygulamasının içinde kolluk personeli ve adayları için kurulmuş ayrı bir bölüm. Mevzuat, ders anlatımı, hap bilgi, soru bankası, kolluk sözlüğü ve kariyer araçları yan yana: hem sınava hazırlanırken hem görevdeyken başvurulacak yer.</p>
@@ -253,6 +265,68 @@
         <a class="btn" href="mailto:info@neticeoptik.com?subject=Netice%20Kolluk%20kurum%20paketi">info@neticeoptik.com</a>
       </div>
       <p class="muted guv-not">Netice Kolluk resmî bir kurum yayını değildir; herhangi bir kurumun amblemini kullanmaz. Bilgiler resmî metne dayanır ve kaynağı gösterilir, ancak bağlayıcı olan her zaman yürürlükteki resmî metindir.</p>
+    </div>
+  </section>
+
+  <section class="band alt kl-pro" id="akademi">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Netice Kolluk Akademi</span>
+        <h2>Sahada doğru karar, sınavda net başarı.</h2>
+        <p class="lead">Netice Kolluk Akademi; teşkilatları, sahada ve masada en sık yapılan hataları ve doğru bilinen yanlışları madde dayanağıyla bir araya getirir. Hepsi Netice Sınav'ın içinde ve ücretsiz; Pro ise reklamları kaldırır, her soruda çözüm yolunu açar ve mevzuatı stüdyo sesiyle dinletir.</p>
+      </div>
+      <ul class="kl-akademi-liste">
+        <li>🏛️ 13 teşkilat, 6 kategori: görev alanı, yetkiler, mevzuat</li>
+        <li>⚠️ Sahada ve masada en sık yapılan 66 hata</li>
+        <li>❌ Doğru bilinen 51 yanlış ve "Doğru mu, yanlış mı?" testi</li>
+        <li>⚖️ Her bilgi kanun ya da yönetmelik maddesine dayanır</li>
+      </ul>
+      <div class="head">
+        <span class="eyebrow">Karşılaştırma</span>
+        <h2>Benzer çözümler ne veriyor, Netice Sınav Pro ne veriyor?</h2>
+      </div>
+      <div class="table-wrap cmp-wrap">
+        <table class="cmp">
+          <thead>
+            <tr>
+              <th scope="col">Özellik</th>
+              <th scope="col" class="me"><img src="img/sinav/simge.png" alt="" width="28" height="28" aria-hidden="true">Netice Sınav Pro</th>
+              <th scope="col">Tek sınav uygulamaları</th>
+              <th scope="col">Basılı kitap setleri</th>
+              <th scope="col">Online video kursları</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">180'i aşkın sınav tek abonelikte</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Kolluk mevzuatı madde dayanaklı, resmî metne bağlantılı</th><td class="me"><i class="y">Var</i></td><td><i class="p">Kısmen</i></td><td><i class="p">Kısmen</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Mevzuat değişince bilgi kartı, eskiyen soru kalkar</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Teşkilatlar, sahada ve masada hatalar, doğru bilinen yanlışlar</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="n">Yok</i></td><td><i class="n">Yok</i></td></tr>
+            <tr><th scope="row">Kolluk sözlüğü, her terim dayanağıyla</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td><td><i class="n">Yok</i></td></tr>
+            <tr><th scope="row">Her soruda gerekçeli cevap</th><td class="me"><i class="y">Var</i></td><td><i class="p">Kısmen</i></td><td><i class="p">Kısmen</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Adım adım çözüm yolu ve kademeli ipucu</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Yanlışlarından kişisel tekrar ve çözüm defteri</th><td class="me"><i class="y">Var</i></td><td><i class="p">Kısmen</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Stüdyo sesli konu podcastleri</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Fiziki yeterlilik kronometresi ve mülakat provası</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">Yapay zekâ: yanlışımı açıkla, fotoğraftan soru</th><td class="me"><i class="y">Var</i></td><td><i class="n">Yok</i></td><td><i class="n">Yok</i></td><td><i class="n">Yok</i></td></tr>
+            <tr><th scope="row">Konu, hap bilgi ve testleri PDF olarak alma</th><td class="me"><i class="y">Var</i></td><td><i class="p">Kısmen</i></td><td><i class="y">Var</i></td><td><i class="p">Kısmen</i></td></tr>
+            <tr><th scope="row">İnternetsiz çalışma</th><td class="me"><i class="y">Var</i></td><td><i class="p">Kısmen</i></td><td><i class="y">Var</i></td><td><i class="n">Yok</i></td></tr>
+            <tr><th scope="row">Hesap açmadan, verilerin cihazında</th><td class="me"><i class="y">Var</i></td><td><i class="p">Kısmen</i></td><td><i class="y">Var</i></td><td><i class="n">Yok</i></td></tr>
+            <tr><th scope="row">Yeni sorular ve güncellemeler ücretsiz gelir</th><td class="me"><i class="y">Var</i></td><td><i class="p">Kısmen</i></td><td><i class="n">Yok</i></td><td><i class="p">Kısmen</i></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted cmp-note"><span class="leg"><i class="y">Var</i>Var</span><span class="leg"><i class="p">Kısmen</i>Kısmen</span><span class="leg"><i class="n">Yok</i>Yok</span> Karşılaştırma, Aralık 2026'da kolluk ve genel sınav hazırlığı için satılan uygulamaların, kitap setlerinin ve online kursların mağaza ve ürün sayfalarındaki bilgilere dayanır.</p>
+      <div class="head" style="margin-top:36px">
+        <span class="eyebrow">Fiyat karşılaştırması</span>
+        <h2>Tek Pro, her şey dahil. Ayrı kolluk paketi yok.</h2>
+      </div>
+      <div class="plans">
+        <div class="plan best"><span class="tag">Netice</span><h3>Netice Sınav Pro</h3><div class="price"><b>349 TL</b><span>/ yıl</span></div><p class="note">Günde 1 TL'den az. 180'i aşkın sınav ve Netice Kolluk Akademi dahil. Aylık 59 TL, Pro + Yapay Zekâ yıllık 599 TL.</p></div>
+        <div class="plan"><h3>Basılı kitap setleri</h3><div class="price"><b>1.000–1.900 TL</b><span>/ set</span></div><p class="note">Tek sınav, tek baskı. Mevzuat değişince kitap eskir; soru bankası ayrıca 300–850 TL.</p></div>
+        <div class="plan"><h3>Online video kursları</h3><div class="price"><b>3.000–12.000 TL</b><span>/ yıl</span></div><p class="note">Video ve PDF ağırlıklı; çoğu hesap ve internet ister, kolluk mevzuatı sınırlı.</p></div>
+        <div class="plan"><h3>Tek sınav uygulamaları</h3><div class="price"><b>200–350 TL</b><span>/ sınav</span></div><p class="note">Yalnız bir sınav; çoğunda çözüm yolu, sözlük ve güncelleme takibi yok.</p></div>
+      </div>
+      <div class="kl-guvence"><span aria-hidden="true">🛡️</span><p><b>Fiyat güvencesi:</b> Bugün abone olursan aboneliğin sürdükçe fiyatın değişmez. Yeni sorular, sınavlar ve özellikler ek ücret olmadan gelir. Pro, uygulamanın içinden alınır.</p></div>
     </div>
   </section>
 

@@ -19,7 +19,7 @@ import '../l10n/l10n.dart';
 import 'dayanak.dart';
 import 'lesson.dart';
 import 'models.dart';
-import 'updates.dart' show websiteUrl;
+import 'pdf_kota.dart' show SinavMagaza;
 
 /// Belgeye hangi bölümlerin gireceği.
 class PdfOptions {
@@ -97,6 +97,9 @@ class _Words {
         ])
           k: tr(k),
         'made': tr('Netice Sınav ile hazırlandı'),
+        'indir': tr('Netice Sınav\'ı indir'),
+        'yakinda': tr('Mağazalarda çok yakında'),
+        'cihaz': tr('Telefon, tablet, Windows ve Mac'),
       });
 }
 
@@ -152,9 +155,36 @@ Future<List<PdfTopic>> pdfTopics(Iterable<(Topic, String)> topics, {bool withLes
       for (final (t, s) in topics) PdfTopic(t, s, withLesson ? await Lesson.load(t.id) : null),
     ];
 
+/// Alt bilgideki resmî mağaza rozetleri ve uygulama simgesi (arayüz dilinde).
+class _Rozetler {
+  final Map<String, Uint8List> png;
+  final Uint8List? logo;
+  const _Rozetler(this.png, this.logo);
+
+  static final _cache = <String, _Rozetler>{};
+  static Future<_Rozetler> load(String lang) async {
+    if (_cache[lang] != null) return _cache[lang]!;
+    Future<Uint8List?> b(String path) async {
+      try {
+        return (await rootBundle.load(path)).buffer.asUint8List();
+      } catch (_) {
+        return null;
+      }
+    }
+
+    final png = <String, Uint8List>{};
+    for (final m in SinavMagaza.hepsi) {
+      final x = await b('assets/badges/${m.id}_$lang.png') ?? await b('assets/badges/${m.id}_en.png');
+      if (x != null) png[m.id] = x;
+    }
+    return _cache[lang] = _Rozetler(png, await b('assets/brand/sinav_simge_pdf.png'));
+  }
+}
+
 /// PDF'i üretir (bayt dizisi).
 Future<Uint8List> buildStudyPdf(PdfRequest req, PdfOptions opt) async {
   final fonts = await _FontBytes.load();
+  final rozet = await _Rozetler.load(L10n.code);
   final words = _Words.now();
   final lang = L10n.code;
   final sources = <String, String>{
@@ -162,7 +192,7 @@ Future<Uint8List> buildStudyPdf(PdfRequest req, PdfOptions opt) async {
       q.id: ?sourceOf(q),
   };
   final date = DateTime.now();
-  Future<Uint8List> run() => _build(req, opt, fonts, words, lang, sources, date);
+  Future<Uint8List> run() => _build(req, opt, fonts, words, lang, sources, date, rozet);
   if (kIsWeb) return run();
   return Isolate.run(run, debugName: 'pdf');
 }
@@ -190,9 +220,15 @@ const _blueSoft = PdfColor.fromInt(0xFFEAF1FB);
 const _white = PdfColors.white;
 
 Future<Uint8List> _build(PdfRequest req, PdfOptions opt, _FontBytes fonts, _Words w, String lang,
-    Map<String, String> sources, DateTime date) async {
+    Map<String, String> sources, DateTime date, _Rozetler rozet) async {
   final doc = pw.Document(title: req.title, author: 'Netice Sınav', creator: 'Netice Sınav', subject: req.subtitle);
   final theme = fonts.theme(lang);
+  // Görseller belgeye bir kez gömülür, her sayfada yeniden kullanılır.
+  final rozetler = <(SinavMagaza, pw.MemoryImage)>[
+    for (final m in SinavMagaza.hepsi)
+      if (rozet.png[m.id] != null) (m, pw.MemoryImage(rozet.png[m.id]!)),
+  ];
+  final logo = rozet.logo == null ? null : pw.MemoryImage(rozet.logo!);
   final dateText = '${date.day.toString().padLeft(2, '0')}.${date.month.toString().padLeft(2, '0')}.${date.year}';
 
   // Sonda cevap anahtarı/çözümler için numaralanmış sorular.
@@ -293,14 +329,7 @@ Future<Uint8List> _build(PdfRequest req, PdfOptions opt, _FontBytes fonts, _Word
               ),
             ]),
           ),
-    footer: (ctx) => pw.Container(
-      margin: const pw.EdgeInsets.only(top: 10),
-      child: pw.Row(children: [
-        pw.Text('${w['made']} · ${websiteUrl.replaceFirst('https://', '')}', style: const pw.TextStyle(color: _sub, fontSize: 8)),
-        pw.Spacer(),
-        pw.Text('${ctx.pageNumber} / ${ctx.pagesCount}', style: const pw.TextStyle(color: _sub, fontSize: 8.5)),
-      ]),
-    ),
+    footer: (ctx) => _indirmeAltBilgi(ctx, w, rozetler, logo),
     build: (_) => body,
   ));
   return doc.save();
@@ -309,6 +338,51 @@ Future<Uint8List> _build(PdfRequest req, PdfOptions opt, _FontBytes fonts, _Word
 // ---------------------------------------------------------------------------
 // Parçalar
 // ---------------------------------------------------------------------------
+
+/// Her sayfanın altı: Netice Sınav simgesi, "Netice Sınav'ı indir", resmî
+/// mağaza rozetleri (6 mm, oranları değişmez), indirme karekodu, sayfa no.
+pw.Widget _indirmeAltBilgi(pw.Context ctx, _Words w, List<(SinavMagaza, pw.MemoryImage)> rozetler, pw.MemoryImage? logo) {
+  const h = 17.0; // ≈ 6 mm
+  final site = SinavMagaza.indirmeSayfasi.replaceFirst('https://', '').replaceFirst('www.', '').split('#').first;
+  return pw.Container(
+    margin: const pw.EdgeInsets.only(top: 10),
+    padding: const pw.EdgeInsets.only(top: 6),
+    decoration: const pw.BoxDecoration(border: pw.Border(top: pw.BorderSide(color: _line, width: .8))),
+    child: pw.Row(crossAxisAlignment: pw.CrossAxisAlignment.center, children: [
+      if (logo != null) ...[
+        pw.UrlLink(
+          destination: SinavMagaza.indirmeSayfasi,
+          child: pw.ClipRRect(horizontalRadius: 5, verticalRadius: 5, child: pw.Image(logo, width: 20, height: 20)),
+        ),
+        pw.SizedBox(width: 6),
+      ],
+      pw.Expanded(
+        child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, mainAxisSize: pw.MainAxisSize.min, children: [
+          pw.Text(w['indir'], maxLines: 1, style: pw.TextStyle(color: _em, fontWeight: pw.FontWeight.bold, fontSize: 8)),
+          pw.Text(SinavMagaza.hepsiCanli ? '${w['cihaz']} · $site' : '${w['yakinda']} · $site',
+              maxLines: 1, overflow: pw.TextOverflow.clip, style: const pw.TextStyle(color: _sub, fontSize: 6.5)),
+        ]),
+      ),
+      for (final (m, img) in rozetler) ...[
+        pw.UrlLink(
+          destination: m.url,
+          child: pw.Image(img, height: h, width: h * img.width! / img.height!, fit: pw.BoxFit.fill),
+        ),
+        pw.SizedBox(width: 4),
+      ],
+      // Karekod ilk ve son sayfada (her sayfada çizilirse belge büyür).
+      if (ctx.pageNumber == 1 || ctx.pageNumber == ctx.pagesCount) ...[
+        pw.SizedBox(width: 2),
+        pw.UrlLink(
+          destination: SinavMagaza.indirmeSayfasi,
+          child: pw.BarcodeWidget(barcode: pw.Barcode.qrCode(), data: SinavMagaza.indirmeSayfasi, width: 25, height: 25, drawText: false),
+        ),
+      ],
+      pw.SizedBox(width: 8),
+      pw.Text('${ctx.pageNumber}/${ctx.pagesCount}', style: const pw.TextStyle(color: _sub, fontSize: 8)),
+    ]),
+  );
+}
 
 pw.Widget _cover(PdfRequest req, _Words w, String date) => pw.Container(
       margin: const pw.EdgeInsets.only(bottom: 18),

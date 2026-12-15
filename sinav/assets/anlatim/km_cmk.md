@@ -87,8 +87,8 @@ Tutuklama için iki koşul birlikte aranır: **kuvvetli suç şüphesinin varlı
 | İş türü | En çok tutukluluk | Soruşturma evresinde sınır |
 |---|---|---|
 | Ağır ceza mahkemesinin görevine **girmeyen** işler | **1 yıl** (+6 ay uzatma) | **6 ay** |
-| Ağır ceza mahkemesinin görevine **giren** işler | **2 yıl**; uzatmayla toplam **3 yıl** | **1 yıl** |
-| Terör ve devlet güvenliğine karşı suçlar (ağır ceza) | Uzatmayla toplam **5 yıl** | 1 yıl 6 ay (uzatmayla 2 yıl) |
+| Ağır ceza mahkemesinin görevine **giren** işler | **2 yıl**; uzatma en çok 3 yıl, toplam **5 yıl** | **1 yıl** |
+| Terör ve devlet güvenliğine karşı suçlar (ağır ceza) | 2 yıl + en çok 5 yıl uzatma, toplam **7 yıl** | 1 yıl 6 ay (uzatmayla 2 yıl) |
 
 ### Adli kontrol (m. 109)
 

@@ -11,6 +11,7 @@ import 'day_night.dart';
 import 'exam_editor.dart';
 import 'exam_picker.dart';
 import 'guide_screens.dart';
+import 'pro_deger_ui.dart';
 import 'pro_screen.dart';
 import '../core/pro.dart';
 import '../core/updates.dart' show appVersion;
@@ -111,7 +112,10 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(width: 14),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(p.nickname.isEmpty ? tr('Takma ad ekle') : p.nickname, style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c.ink)),
+                Row(children: [
+                  Flexible(child: Text(p.nickname.isEmpty ? tr('Takma ad ekle') : p.nickname, style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800, color: c.ink))),
+                  if (SinavPro.instance.isPro) ...[const SizedBox(width: 8), const ProRozet(size: 10)],
+                ]),
                 const SizedBox(height: 2),
                 Text(tr('Hesap gerekmez · verilerin cihazında'), style: TextStyle(color: c.sub, fontSize: 13)),
               ]),
