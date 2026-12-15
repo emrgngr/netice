@@ -16,7 +16,12 @@ Sana verilen her KONU için `content/ek/<konu_id>__<parti>.json` dosyası (parti
 - Doğru şık en uzun şık OLMASIN: şıkları benzer uzunlukta yaz (doğru şık en uzun olan soru oranı %30'u geçmesin); bitirmeden betikle say.
 - Öncüllü (I, II, III) sorularda doğru cevap hep aynı kalıp olmasın ("I ve II" dışında da cevaplar olsun).
 - Zorluk l: 1 kolay, 2 orta, 3 zor; yaklaşık 1/3'er.
-- Açıklama (e) öğretici: doğru neden doğru, en güçlü çeldirici neden yanlış. Sayısal sorularda sonuç sayısı açıklamada geçsin.
+- Açıklama (e) GEREKÇELİ ÇÖZÜM olsun (kullanıcı isteği, uygulamanın tercih sebebi), 300–600 karakter:
+  1) doğru cevabın neden doğru olduğu (kuralın kendisi, vaka sorusunda olaya uygulanışı adım adım),
+  2) en güçlü bir-iki çeldiricinin neden yanlış olduğu,
+  3) mevzuat konularında son cümle "Dayanak: <Kanun/Yönetmelik adı> m. <madde>." (madde numarasından emin değilsen yalnız mevzuatın adı).
+  Sayısal sorularda sonuç sayısı açıklamada geçsin.
+- Mevzuat konularında ayrıca "k" alanına dayanak yaz: örn. "5271 sayılı CMK m. 91" ya da emin değilsen "5271 sayılı Ceza Muhakemesi Kanunu".
 - `id` alanı YAZMA. Başka dosyaya dokunma, git çalıştırma, `uret.py` ve `ek.py birlestir` ÇALIŞTIRMA.
 
 ## Soru türleri (ÇEŞİTLENDİR, tek kalıp olmasın)
