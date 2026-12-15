@@ -246,7 +246,171 @@ E) Yaralıların ilk yardım ve sevkini sağlamak
 **Çözüm:** m. 156/a-3'e göre tutanak düzenleyenler taraflar için **kusur oranı belirtmeksizin** yalnız kimin hangi kuralı ihlal ettiğini yazar. Kroki, iz-delil tespiti ve yaralıların sevki ise görevleri arasındadır. **Doğru cevap: C.**
 :::
 
-## 8. Hızlı Tekrar
+## 8. Trafik İşlemleri: Belge, Araç Kaldırma, Kaza ve Ceza Tahsili
+
+Bu bölüm, trafik ekibinin sahada en sık yaptığı işlemleri Yönetmeliğin ilgili maddeleriyle birlikte adım adım anlatır: sürücü belgesinin geçici olarak alınması, yasak yere park edilen aracın kaldırılması, kazaya karışanların yükümlülükleri ve anlaşmalı tutanak, asli kusur hâlleri ile idari para cezasının ödenmesi. Ceza tutarlarının güncel tablosu Karayolları Trafik Kanunu konusundaki "Güncel Trafik Cezaları Tablosu" bölümünde yer alır; burada tutarların nasıl tahsil edildiği ve hangi işlemlerin yapıldığı ele alınır.
+
+### Sürücü belgesinin incelenmek üzere geçici alınması (m. 91)
+
+Sürücü belgesi, trafik denetimiyle görevli olanlar ve genel zabıta tarafından **yalnız üç hâlde** incelenmek üzere geçici olarak alınabilir:
+
+| Hâl | Şart |
+|---|---|
+| 1) Belgenin **sahte** olduğundan, **hile ile** alındığından veya şartlarına uygun verilmediğinden şüphe | Durum **tutanakla** tespit edilir ve ilgiliye **alındığına dair belge** verilir |
+| 2) Geçerlilik incelemesi, kimlik tespiti, suç veya ceza tutanağı düzenleme gibi **denetlemeler** | İşlem sonunda **yerinde derhal** geri verilir |
+| 3) **Trafik kazası** (bilgilerin tutanağa kaydı için) | En kısa zamanda bitirilir |
+
+Bu hâller dışında geçerli bir neden olmadan sürücü belgesi ilgiliden **geçici olarak da olsa alınamaz**. Zamanında geri alınmayan belgeler tutanakla tespit edilip ilgiliye duyurulur. Belge sahibinin öldüğü tespit edilirse (Kimlik Paylaşımı Sistemi üzerinden elektronik ortamda da) kayıtlara şerh konularak belge iptal edilir.
+
+### Sağlık nedeniyle geri alma ve hileli belgenin iptali (m. 90)
+
+- Belge sahibinde sağlığı bakımından sürücülüğe engel **aşikâr** bir değişiklik görülür ve tespit edilirse belge trafik görevlilerince **geçici olarak geri alınır** ve kişiye **"sürücü olur" sağlık raporu** aldırılır.
+- Aynı işlem, sürücülüğe engel bir değişikliğin olabileceği **kamu kurum veya kuruluşlarınca yazılı olarak bildirildiğinde** de yapılır.
+- Sağlık şartları sağlanmadıkça belge iade edilmez; engel yoksa veya sonradan ortadan kalkmışsa rapora göre iade edilir.
+- Belge Kanun m. 41'deki şartlar olmadan ya da **hileli yollarla** alınmışsa Emniyet Genel Müdürlüğü veya bağlı trafik tescil kuruluşlarınca **iptal** edilir; kişi ancak yeniden sertifika alırsa yeni belge alabilir.
+
+:::dikkat "Geri alma" ile "inceleme için alma" karıştırılmamalı
+m. 91'deki alma bir **inceleme** işlemidir ve belge işlem bitince geri verilir. Ceza puanı (m. 167), alkol (Kanun m. 48) veya hız (Kanun m. 51) nedeniyle belgenin belirli bir süre **geri alınması** ise bir **idari yaptırımdır**. Denetimde belgeyi "nasılsa sorgulayacağım" diye alıp bekletmek, m. 91'deki üç hâlin dışında kalıyorsa hukuka aykırıdır.
+:::
+
+### Yasak yere park edilen aracın kaldırılması (m. 119–122)
+
+Yasaklanmış yerlerde park edilen araçlardan aşağıdaki yerlerde olanlar **kaldırılır** (m. 119):
+
+- Duraklamanın yasak olduğu yerler,
+- Geçiş yollarının önü ve üzeri,
+- Yangın musluklarına her iki yönden **5 metre** içinde,
+- Kamu hizmeti yapan yolcu taşıtlarının durak levhalarına **15 metre** içinde,
+- Üç veya daha fazla taşıt yolu olan karayolunda ortadaki taşıt yolu; üç veya daha fazla şeritli yollarda, aksine işaret yoksa sağ şerit dışındaki şeritler,
+- Kurallara uygun park etmiş araçların çıkmasına engel olacak yerler,
+- Geçiş üstünlüğü olan araçların giriş-çıkış levhasına **15 metre** içinde,
+- Kamunun faydalandığı yerlerin giriş-çıkış kapılarının önü ve her iki yönde **5 metre** içinde,
+- Belirli kişi, kurum ve kuruluşlara ayrılmış ve işaretlenmiş park yerleri (tatil günleri dışında).
+
+Bunların dışında kalsa bile trafik düzenini ve güvenliğini **belirgin şekilde etkileyen**, sahibi bulunmayan veya yasak yerde olmasa da **genel güvenlik bakımından tehlike** yaratan araçlar trafik zabıtasınca, trafik zabıtasının bulunmadığı yerlerde **genel zabıta** tarafından kaldırılır.
+
+**Kaldırma usulü (m. 120–121):**
+
+1. Araç kurtarıcı veya çekiciyle çekilerek belli bir yerde muhafaza altına alınır; gerektiğinde **lift** kullanılır.
+2. Görevliler aracın zarar görmemesi için gereken dikkati göstermek zorundadır.
+3. **Kapıları açık bırakılmış** araç en yakın uygun yere kaldırılır, sahibi araştırılıp teslim edilir; bulunamazsa tutanakla muhafazaya alınır.
+4. Araç götürülmeden veya götürülürken **sahibi gelirse**, trafik idari para cezası karar tutanağı tebliğ edilir, varsa yapılan masraf ödettirilir ve araç teslim edilir.
+5. Kaldırma ve götürme masrafları **ödettirilmeden** araç sahibine teslim edilmez.
+6. Araç sahibi, görevlilerin kusurundan doğmayan ve aracın çekmeye uygun olmayan yapısından kaynaklanan zararları kabullenmiş sayılır.
+
+**Çekici ve otopark (m. 122):** Önce trafik kuruluşları ile kamu kurum ve kuruluşlarının çekicileri kullanılır. İhtiyaç hâlinde hizmet; büyükşehirlerde **Ulaşım Koordinasyon Merkezi (UKOME)**, diğer il ve ilçelerde **il ve ilçe trafik komisyonu** kararıyla gerçek veya tüzel kişilere yaptırılabilir. Araçlar bu kurullarca yetkilendirilmiş otoparka; yoksa trafik kuruluşunun, o da yoksa mülki idare amirliğince belirlenen kamu otoparkına çekilir.
+
+### Kazaya karışanların yükümlülükleri (m. 152–153)
+
+Kazaya karışıp yaralanmamış veya hafif yaralı olanlar şunlarla yükümlüdür (m. 152):
+
+- Sürücü ise ek tehlike yaratmadan **hemen durmak**, ışıklı işaret veya yansıtıcıyı koymak, gereken tedbiri almak,
+- Trafiği ve can-mal güvenliğini etkilemiyorsa **iz ve delilleri** de içeren kaza yerindeki durumu **değiştirmemek**,
+- İstendiğinde karşı tarafa **kimlik ve adresini** bildirmek, sürücü ve trafik belgeleri ile **sigorta poliçesini** göstermek,
+- Yaralıya ilk yardım yaptırmak amacıyla ayrılma hâli hariç, olayı yetkililere **bildirmek** ve onlar gelene veya izin verene kadar **ayrılmamak**,
+- Başında sahibi olmayan araca veya mala zarar vermişse ilgilisini **bulmak**, bulamazsa zarar verilen şeyin görünür yerine **yazılı bilgi bırakmak** ve en kısa sürede yetkililere **haber vermek**.
+
+Kazaya karışan veya **olay yerinden geçmekte olanlar** ilk yardım tedbirlerini almak, olayı en yakın zabıta veya sağlık kuruluşuna bildirmek ve yetkililer isterse yaralıları sağlık kuruluşuna götürmekle yükümlüdür. **Araç bakım-onarım, servis, garaj ve otopark** sahip veya sorumluları, kaza geçirdiği belli olan veya üzerinde **suç belirtisi** bulunan araçları gecikmeden zabıtaya bildirmek ve deftere (Ek-38) işlemekle yükümlüdür (m. 153).
+
+### Anlaşmalı maddi hasar tutanağı ve kolluğun tutanak tuttuğu hâller (m. 152)
+
+Yalnız **maddi hasarla** sonuçlanan kazada sürücülerin tümü anlaşırsa **"Maddi Hasarlı Trafik Kazası Tespit Tutanağı"**nı birlikte düzenleyip imzalayarak olay yerinden ayrılabilir. Mümkünse olay yerinin **fotoğrafları çekilip** araçlar taşıt yolu dışına alınır ve tutanak orada doldurulur. Anlaşarak ayrılan taraflar zararın sigortalarınca veya kendilerince karşılanacağını kabul etmiş sayılır ve **sonradan yetkililerden kaza tespit tutanağı isteyemez**.
+
+Ancak aşağıdaki **altı hâlde** maddi hasarlı kaza tutanağını **trafik zabıtası**, bulunmadığı veya yeterli olmadığı yerlerde **genel kolluk** düzenler:
+
+| No | Hâl |
+|---|---|
+| 1 | Kazaya **tek araç** karışmışsa (tek taraflı) |
+| 2 | Taraflardan birinin **sürücü belgesi yoksa** veya kullandığı araç için **yetersizse** |
+| 3 | Araçlardan birinin Türkiye'de geçerli **zorunlu mali sorumluluk sigortası** yoksa |
+| 4 | Sürücülerden birinde **alkol, uyuşturucu veya uyarıcı** madde şüphesi varsa |
+| 5 | Araçlardan biri **kamu kurum veya kuruluşuna** aitse (Sağlık Bakanlığı ambulans ve acil sağlık araçları hariç) |
+| 6 | Kazada **kamu malına** veya **üçüncü kişilerin eşyasına** zarar verilmişse |
+
+### Asli kusur sayılan hâller (m. 157)
+
+Aşağıdaki 12 hâlde bulunan sürücü kazada **asli (esas) kusurlu** sayılır:
+
+1. Kırmızı ışıkta veya yetkili memurun dur işaretinde geçme,
+2. Taşıt giremez işaretli yola veya bölünmüş yolda karşı yönün şerit, rampa ve bağlantı yollarına girme,
+3. İkiden fazla şeritli yolda karşı yönün şeridine girme,
+4. **Arkadan çarpma**,
+5. Geçme yasağı olan yerden geçme,
+6. Doğrultu değiştirme manevrasını yanlış yapma,
+7. Şeride tecavüz,
+8. Kavşakta geçiş önceliğine uymama,
+9. Kaplamanın dar olduğu yerde geçiş önceliğine uymama,
+10. Manevralara ilişkin genel şartlara uymama,
+11. Yerleşim yeri dışında taşıt yolunda zorunlu hâller dışında park veya duraklama ve her durumda gerekli tedbiri almama,
+12. Park yerinde veya taşıt yolu dışında kurallara uygun park etmiş araca çarpma.
+
+**İstisna (zorunluluk):** Başka bir sürücünün veya yayanın kural dışı hareketi ya da bir taşıtın teknik arızası sürücüyü tehlikeye düşürmüş ve sürücü muhtemel bir kazayı önlemek veya can-mal güvenliğini korumak için temel kurallardan birini ihlal etmeye **mecbur** kalmış, bütün tedbirlere rağmen kazaya neden olmuşsa **asli kusurlu sayılmaz**. Kusur durumu iz ve deliller, tarafların ve varsa tanıkların ifadeleri dikkate alınarak belirlenir; adli mevzuat ve yargılama hükümleri saklıdır.
+
+### Tescil plakasına göre tutanak (m. 166)
+
+Trafik zabıtası, bulunmadığı yerde polis, polis ve trafik teşkilatının görev alanı dışında **trafik eğitimi almış subay, astsubay ve uzman jandarmalar**; trafiği tehlikeye düşürecek veya yasak yere park edilen araçlara, sürücüsü tespit edilemeyen kural ihlallerine ve Kanun'un 26/1-2, 31/1-b, 36 ve 49. maddelerine aykırı araç kullanan sürücü araç sahibi değilse **araç sahibine aynı miktarda** **plakaya göre** tutanak düzenler. Karayolları Genel Müdürlüğünün yetkili personeli de Kanun'un belirli maddeleri (13, 14, 16, 17, 18, 35, 47/a ve 65) için tutanak düzenler.
+
+### Ceza nasıl ödenir? (m. 164–165)
+
+- Ödeme yeri: muhasebe birimleri, vergi daireleri, yetkilendirilmiş **banka ve PTT**; **kredi kartıyla** da ödenebilir. Banka veya postada yatırma tarihi ödeme tarihi sayılır (m. 164).
+- Süre: Tutanağın **tebliğinden itibaren 1 ay**. Ödenmezse her ay **%5 faiz**; ay kesirleri tam ay sayılır; toplam cezanın **iki katını geçemez** (m. 165).
+- **İndirim:** Yönetmelik m. 165, 15 gün içinde ödemede dörtte bir indirim öngörür. Ancak **5326 sayılı Kabahatler Kanunu m. 17/6** (7417 sayılı Kanunla 2022'de değişik), indirimi **ödeme süresi içinde** (trafik cezalarında 1 ay) peşin ödemeye bağlar. Kanun yönetmelikten üstün olduğundan uygulamada **dörtte bir indirim 1 aylık süre içinde** yapılır.
+- **Taksit:** Ekonomik durumu müsait olmayan kişi **1 ay içinde vergi dairesine** başvurursa ilk taksit peşin, kalanı bir yıl içinde olmak üzere **dört eşit taksit** kararı verilebilir; taksit aksarsa kalanın tamamı tahsil edilir.
+- Kesinleşen ve ödenmeyen cezalar **6183 sayılı Kanun** hükümlerine göre tahsil edilir.
+
+:::dikkat Sınavda "15 gün" tuzağı
+Yönetmelik metni hâlâ "15 gün içinde dörtte bir indirim" der. Soru **Yönetmeliğin lafzını** soruyorsa cevap 15 gündür; **bugünkü uygulamayı** soruyorsa Kabahatler Kanunu m. 17/6 nedeniyle cevap **ödeme süresi (1 ay)** içindir. Soru kökünü dikkatle okuyun. Ayrıca trafik görevlisi cezayı **yerinde nakit tahsil edemez**; ödeme yalnız yukarıdaki kanallardan yapılır.
+:::
+
+:::ornek Örnek 6 — Belgenin geçici alınması
+Yol denetiminde sürücünün belgesini sorgulayan trafik polisi belgenin geçerli olduğunu görür ve tutanak düzenlemeyi gerektiren bir ihlal bulunmaz. Polis, "merkezde tekrar bakacağım" diyerek belgeyi sürücüye vermeden ekibine götürmek ister. Karayolları Trafik Yönetmeliği m. 91'e göre aşağıdakilerden hangisi doğrudur?
+
+A) Polis belgeyi 24 saat süreyle alıkoyabilir.
+B) Polis belgeyi tutanak düzenlemeden en fazla 3 gün alıkoyabilir.
+C) Denetimdeki inceleme bitince belge yerinde derhal geri verilmelidir.
+D) Belge her durumda trafik tescil kuruluşuna gönderilir.
+E) Sürücü belgeyi ancak noter onaylı dilekçeyle geri alabilir.
+---
+**Çözüm:** m. 91/2'ye göre denetleme sırasında alınan belge işlem sonunda **yerinde derhal** geri verilir. Sahtelik şüphesi gibi hâllerde ise tutanak tutulup alındı belgesi verilir. Bu üç hâl dışında belge geçici olarak da olsa alınamaz. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 7 — Anlaşmalı tutanak
+İki otomobilin yalnız maddi hasarla sonuçlanan bir kazasında aşağıdaki durumların hangisinde taraflar kendi aralarında Maddi Hasarlı Trafik Kazası Tespit Tutanağı düzenleyip ayrılabilir?
+
+A) Sürücülerden birinin sürücü belgesinin bulunmaması
+B) Araçlardan birinin zorunlu mali sorumluluk sigortasının olmaması
+C) Araçlardan birinin bir belediyeye ait olması
+D) Her iki sürücünün de belgesinin ve sigortasının bulunması, hasarın yalnız iki araçta olması ve tarafların anlaşması
+E) Kazada belediyeye ait bir aydınlatma direğinin hasar görmesi
+---
+**Çözüm:** m. 152'deki altı hâlde (belgesizlik, sigortasızlık, kamu aracı, kamu malına zarar vb.) tutanağı kolluk düzenler. Bu hâllerin hiçbiri yoksa ve taraflar anlaşırsa tutanağı kendileri doldurup ayrılabilir. **Doğru cevap: D.**
+:::
+
+:::ornek Örnek 8 — Asli kusur
+Aşağıdakilerden hangisi Karayolları Trafik Yönetmeliği m. 157'de sayılan asli kusur hâllerinden biri **değildir**?
+
+A) Arkadan çarpma
+B) Şeride tecavüz etme
+C) Kavşakta geçiş önceliğine uymama
+D) Kurallara uygun park etmiş araca çarpma
+E) Saatte 10 km aşırı hızla seyrederken önüne aniden fırlayan yayaya kaçınılmaz biçimde çarpma
+---
+**Çözüm:** A, B, C ve D m. 157/a'da asli kusur olarak sayılmıştır. Hız aşımı tek başına bu listede yer almaz; kusur durumu iz, delil ve ifadelerle ayrıca değerlendirilir. Ayrıca başkasının kural dışı hareketinin yarattığı zorunluluk hâli asli kusuru ortadan kaldırabilir. **Doğru cevap: E.**
+:::
+
+:::ornek Örnek 9 — Araç kaldırma
+Belediye otobüs durağının levhasına 10 metre mesafede park edilen ve çekiciyle kaldırılmak üzere bağlanan aracın sahibi, araç henüz götürülmeden olay yerine gelir. Görevlinin yapması gereken işlem hangisidir?
+
+A) Aracı her durumda otoparka götürmek
+B) Ceza yazmadan aracı teslim etmek
+C) Trafik idari para cezası karar tutanağını tebliğ edip varsa masrafı ödettirerek aracı teslim etmek
+D) Aracı 24 saat otoparkta bekletmek
+E) Sahibini gözaltına almak
+---
+**Çözüm:** Durak levhasına 15 metre içi kaldırma yeridir (m. 119/d). m. 121/a-5'e göre araç götürülmeden veya götürülürken sahibi gelirse ceza tutanağı tebliğ edilir, varsa masraf ödettirilir ve araç teslim edilir. **Doğru cevap: C.**
+:::
+
+## 9. Hızlı Tekrar
 
 | Soru kalıbı | Cevap |
 |---|---|
@@ -266,6 +430,12 @@ E) Yaralıların ilk yardım ve sevkini sağlamak
 | Çocuk koltuğu sınırı? | 150 cm ve 36 kg; sistemsiz araçta 3 yaş altı yasak |
 | Kaza tutanağını kaç kişi? | En az 2 görevli; kusur oranı yazılmaz |
 | Ceza puanı nereye? | EGM PolNet |
+| Belge kaç hâlde incelemeye alınır? | 3 hâl (şüphe, denetim, kaza); başka hâlde alınamaz |
+| Kolluk maddi hasar tutanağı kaç hâlde? | 6 hâl (tek araç, belgesiz, sigortasız, alkol, kamu aracı, kamu malı) |
+| Asli kusur hâli sayısı? | 12 (arkadan çarpma, kırmızı ışık vb.) |
+| Kaldırılan araç ne zaman teslim edilir? | Masraf ödenince; sahibi gelirse tutanak + masraf |
+| Ceza ödeme süresi / faiz? | 1 ay; aylık %5, en çok 2 kat |
+| Taksit? | 1 ay içinde vergi dairesine; 4 eşit taksit, 1 yıl |
 
 :::dayanak Kaynak ve dayanak
 Karayolları Trafik Yönetmeliği (RG 18.07.1997/23053; 04.11.2025 tarihli değişiklik dâhil sonraki değişiklikler işlenmiş hâli), mevzuat.gov.tr'deki güncel metin (12.12.2026 tarihli resmî metin esas alınmıştır). İlgili: 2918 sayılı Karayolları Trafik Kanunu; Sürücü Adayları ve Sürücülerde Aranacak Sağlık Şartları ile Muayenelerine Dair Yönetmelik; 4925 sayılı Karayolu Taşıma Kanunu.
