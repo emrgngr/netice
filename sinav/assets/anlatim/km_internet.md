@@ -91,7 +91,7 @@ E) Sorumluluk için içeriği kendisinin üretmiş olması şarttır.
 | **Soruşturma** evresi | **Hâkim** |
 | **Kovuşturma** evresi | **Mahkeme** |
 | Soruşturmada **gecikmesinde sakınca** | **Cumhuriyet savcısı**; kararı **24 saat** içinde hâkim onayına sunar, hâkim **24 saat** içinde karar verir; onaylanmazsa tedbir derhâl kaldırılır |
-| İçeriği katalog suçları oluşturan yayınlar (idari tedbir) | **Başkan re'sen** yalnız **erişimin engellenmesine** karar verir; Anayasa Mahkemesinin 2023 kararıyla Başkanın re'sen **içeriğin çıkarılması** yetkisi iptal edilmiştir |
+| İçeriği katalog suçları oluşturan yayınlar (idari tedbir) | **Başkan re'sen** yalnız **erişimin engellenmesine** karar verir (m. 8/4; bu re'sen yetki m. 8/1'deki katalog suçlarla sınırlıdır); Anayasa Mahkemesinin 2023 kararıyla Başkanın re'sen **içeriğin çıkarılması** yetkisi iptal edilmiştir |
 
 Karar, amacı gerçekleştirecek nitelikteyse **belirli bir süreyle sınırlı** olarak da verilebilir ve CMK'ya göre itiraz edilebilir. Hâkim, mahkeme veya savcı kararlarının birer örneği gereği yapılmak üzere **Başkanlığa** gönderilir.
 
@@ -232,7 +232,7 @@ E) Kolluk, Başkanlık onayı olmadan delil toplayamaz
 
 - **Aktör soruları**: üreten içerik sağlayıcı, barındıran yer sağlayıcı, bağlayan erişim sağlayıcı, ortak internet sunan toplu kullanım sağlayıcı (internet kafe), paylaşım platformu sosyal ağ sağlayıcı.
 - **Sayılar**: trafik bilgisi yer sağlayıcıda 1–2 yıl, erişim sağlayıcıda 6 ay–2 yıl; faaliyete son verme bildirimi 3 ay önce; internet kafe izin bilgileri 30 gün içinde Başkanlığa; faaliyet durdurma 3 gün; karar uygulaması 4 saat; savcı kararı 24 + 24 saat; 8/A ve 9/A'da 24 saat onaya sunma, 48 saat hâkim kararı; adli para cezası 500–3.000 gün; sosyal ağ temsilcisi için 1 milyon, tam yetkili temsilci için 10 milyon günlük erişim.
-- **Kim karar verir?** İnternet kafe izni ve yaptırımı mülki amir; katalog suçlarda hâkim, mahkeme, gecikmede savcı; katalog suçlarda idari tedbir olarak Başkan re'sen (yalnız erişim engeli); acil durumda Başkan ve 24 saatte sulh ceza hâkimi onayı.
+- **Kim karar verir?** İnternet kafe izni ve yaptırımı mülki amir; katalog suçlarda hâkim, mahkeme, gecikmede savcı; katalog suçlarda idari tedbir olarak Başkan re'sen (yalnız erişim engeli, m. 8/4); acil durumda Başkan ve 24 saatte sulh ceza hâkimi onayı.
 - **Çeldirici ifadeler**: "Yer sağlayıcı barındırdığı içeriği denetlemekle yükümlüdür", "trafik bilgisi mesaj içeriğini de kapsar", "internet kafe iznini belediye verir", "kolluk amiri erişim engeli kararı verebilir" ve "kişilik hakları nedeniyle m. 9'a göre Başkanlığa başvurulur" ifadelerinin hepsi yanlıştır.
 
 :::dayanak Kaynak ve dayanak

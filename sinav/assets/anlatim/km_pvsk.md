@@ -117,7 +117,7 @@ Geçici men süresinden önce açılan, açılış-kapanış saatlerine uymayan,
 
 ### Faaliyetten men (m. 8)
 
-Polisçe **kesin (kat'i) delil** elde edilmesi halinde; kumar oynatılan yerler, mevzuata aykırı uyuşturucu imal/satış/kullanım yerleri, fuhuş yapılan yerler, Devletin bölünmez bütünlüğüne, anayasal düzene, genel güvenliğe veya genel ahlaka zarar verecek gösterim yapılan yerler, umuma açık hale gelen dernek/sendika lokalleri ve müşteriyi rahatsız eden yöntemler kullanan günübirlik tur tekneleri **mahallin en büyük mülki amiri** tarafından **otuz günü geçmemek** üzere faaliyetten men edilir. Bir yıl içinde **üç defa** men edilen iş yerinde fiil tekrar işlenirse ruhsat, mülki amirin bildirimi üzerine belediye veya il özel idaresince **beş iş günü** içinde iptal edilir.
+Polisçe **kesin (kat'i) delil** elde edilmesi halinde; kumar oynatılan yerler, mevzuata aykırı uyuşturucu imal/satış/kullanım yerleri, fuhuş yapılan yerler, Devletin bölünmez bütünlüğüne, anayasal düzene, genel güvenliğe veya genel ahlaka zarar verecek gösterim yapılan yerler, yalnız üyelerin yararlanması için açılmışken **birden fazla denetim sonunda ve yazılı ihtara rağmen** iç yönetmeliğine aykırı faaliyet göstererek umuma açık yer durumuna geldiği tespit edilen dernek, sendika, loca, kulüp ve meslek kuruluşu lokalleri ve müşteriyi rahatsız eden yöntemler kullanan günübirlik tur tekneleri **mahallin en büyük mülki amiri** tarafından **otuz günü geçmemek** üzere faaliyetten men edilir. Bir yıl içinde **üç defa** men edilen iş yerinde fiil tekrar işlenirse ruhsat, mülki amirin bildirimi üzerine belediye veya il özel idaresince **beş iş günü** içinde iptal edilir.
 
 ### Küçükler (m. 12)
 

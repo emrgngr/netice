@@ -13,14 +13,14 @@
 
 ## 2. İstihdam Şekilleri ve Memur (m. 4)
 
-Kamu hizmetleri dört istihdam şekliyle gördürülür:
+Kanun'un 4. maddesinin giriş cümlesine göre kamu hizmetleri memurlar, sözleşmeli personel, geçici personel ve işçiler eliyle gördürülür:
 
 1. **Memur:** Devlet ve diğer kamu tüzel kişiliklerince genel idare esaslarına göre yürütülen **asli ve sürekli** kamu hizmetlerini yürütmekle görevlendirilenler.
 2. **Sözleşmeli personel:** Özel bilgi ve ihtisas gerektiren, istisnai ve geçici işlerde sözleşmeyle çalıştırılanlar.
-3. **Geçici personel:** Bir yıldan az süreli veya mevsimlik görevlerde çalıştırılanlar.
+3. **Geçici personel (4/C):** Bir yıldan az süreli veya mevsimlik görevlerde çalıştırılanlar. Bu bent 2017'de KHK-696 ile yürürlükten kaldırılmış (7079 sayılı Kanunla aynen kabul); bir yıldan az süreli veya mevsimlik hizmet olduğuna Cumhurbaşkanınca karar verilen görevlerde sözleşmeyle çalıştırılanlar artık sözleşmeli personel (4/B) kapsamında istihdam edilir.
 4. **İşçi:** İş mevzuatına tabi olarak çalıştırılanlar.
 
-Kanun'a tabi kurumlar bu dört istihdam şekli **dışında** personel çalıştıramaz. Anayasa'nın 128. maddesi de asli ve sürekli görevlerin memurlar ve diğer kamu görevlileri eliyle görüleceğini öngörür; kolluk hizmeti tipik bir asli ve sürekli kamu hizmetidir.
+Kanun'un 5. maddesine göre bu Kanun'a tabi kurumlar, 4. maddede yazılı dört istihdam şekli **dışında** personel çalıştıramaz. Anayasa'nın 128. maddesi de asli ve sürekli görevlerin memurlar ve diğer kamu görevlileri eliyle görüleceğini öngörür; kolluk hizmeti tipik bir asli ve sürekli kamu hizmetidir.
 
 ## 3. Ödevler ve Sorumluluklar (m. 6–13)
 
@@ -112,7 +112,7 @@ Haftalık çalışma süresi genel olarak **40 saattir** ve cumartesi-pazar tati
 - **Analık izni:** Doğumdan önce 8, sonra 16 olmak üzere toplam **24 hafta**; çoğul gebelikte doğum öncesine 2 hafta eklenir.
 - **Babalık izni:** **10 gün**.
 - **Evlenme ve ölüm izni:** Memurun veya çocuğunun evlenmesi, eşinin, çocuğunun, kendisinin veya eşinin ana, baba ve kardeşinin ölümünde **7 gün**.
-- **Mazeret izni:** Diğer mazeretler için yılda **10 gün** (vali, kaymakam veya atamaya yetkili amir verir).
+- **Mazeret izni:** Diğer mazeretler için yılda **10 gün** (vali, kaymakam veya atamaya yetkili amir, birim amirinin muvafakatiyle verir); zaruret hâlinde öğretmenler hariç **10 gün daha** verilebilir, bu ikinci izin **yıllık izinden düşülür** (m. 104/C).
 - **Süt izni:** İlk altı ay günde 3 saat, ikinci altı ay günde 1,5 saat.
 - **Hastalık izni:** Kanser, verem, akıl hastalığı gibi uzun tedavi gerektiren hastalıklarda **18 aya**, diğerlerinde **12 aya** kadar.
 - **Görevde kaza ve saldırı:** Görevi sırasında veya görevinden dolayı **kazaya veya saldırıya** uğrayan ya da meslek hastalığına tutulan memur **iyileşinceye kadar izinli** sayılır. Bu hüküm, görevde yaralanan kolluk personeli için önemli bir güvencedir.

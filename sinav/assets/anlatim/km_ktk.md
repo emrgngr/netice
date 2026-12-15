@@ -273,7 +273,7 @@ Trafik kazasına karışanlar:
 - Kazayı **yetkili ve görevli memurlara bildirmek**, onlar gelinceye kadar veya izin almadan kaza yerinden **ayrılmamak**,
 - Sahibi bulunmayan araca veya eşyaya zarar verilmişse sahibini bulmak, bulunamazsa yazılı bilgi bırakıp zabıtaya haber vermek
 
-zorundadır. Ölümlü veya yaralanmalı kazada bu yükümlülüklere uymayarak **kaçan** sürücü hakkında ayrıca hapis cezası öngörülmüştür ve sürücü belgesi geri alınır.
+zorundadır. 7574 sayılı Kanun'la değişik m. 81/3'e göre, anlaşma hâli dışında maddi hasarlı, ölümlü veya yaralanmalı kazalarda zabıtanın iznini almadan zaruret dışında olay yerinden ayrılan ya da kaza yerindeki durumu değiştiren sürücüye **46.000 TL** idari para cezası verilir. Ölümlü veya yaralanmalı kazada olay yerinden bu şekilde ayrılan (**kaçan**) sürücüye ayrıca **bir yıldan üç yıla kadar hapis** cezası verilir ve sürücü belgesi **iki yıl** süreyle geri alınır; belgenin iadesi için idari para cezalarının tamamının tahsil edilmiş olması şarttır.
 
 ### Kazaya el koyma (m. 83)
 
@@ -388,7 +388,7 @@ Kanunda yazılı maktu idari para cezaları **her takvim yılı başında**, Ver
 | Ardı ardına tehlikeli şerit değiştirme (makas), otoyolda ters yön, konvoyla yolu kapatma | **90.000 TL** | Belge **60 gün**, araç **60 gün** men; otoyol, köprü, viyadük ve tünelde konvoyla kapatmada **iki kat** | m. 46 |
 | **Trafikte saldırı amacıyla ısrarlı takip veya araçtan inme** | **180.000 TL** | Belge **60 gün**, araç **60 gün** men | m. 46 |
 | Emniyet şeridi ihlali; yerleşim yerinde bölünmüş yolda ters yön | **20.000 TL** | | m. 46 |
-| El freniyle veya başka yöntemle aracı kendi etrafında döndürme (drift) | **140.000 TL** | Belge **60 gün**, araç **60 gün** men | m. 67 |
+| El freniyle veya başka yöntemle aracı kendi etrafında döndürme (drift) | **140.000 TL** | Belge **60 gün**, araç **60 gün** men (sürücü araç sahibi değilse araç men uygulanmaz: AYM 2019/14) | m. 67 |
 | Motosiklette akrobatik hareket (tek teker vb.) | **46.000 TL** | Belge **60 gün**, araç **60 gün** men | m. 66 |
 | Tescilli aracı plakasız kullanma | **46.000 TL**; bir yılda 2.+ **140.000 TL** | Belge ve araç **30 gün** (tekrarda **60 gün**) | m. 23 |
 | Sahte veya başka araca ait plaka kullanma | **140.000 TL**; bir yılda 2.+ **280.000 TL** | Belge ve araç **30 gün** (tekrarda **60 gün**); ayrıca **TCK m. 204** | m. 23 |

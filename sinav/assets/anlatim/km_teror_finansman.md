@@ -141,7 +141,7 @@ Malvarlığının dondurulması kararları hakkındaki **mali araştırmayı MAS
 | **Sonuç doğurma** | Resmî Gazete'de **yayımla birlikte** hukuki sonuç doğurur |
 | **Sorumlu** | Kararların yerine getirilmesinden **MASAK** sorumludur |
 | **İlgilinin bildirimi** | Hakkında karar verilen ve onun alacaklı-borçluları **30 gün** içinde MASAK'a bildirir |
-| **Kurumların bildirimi** | Nezdinde malvarlığı kaydı bulunan kurumlar **7 gün** içinde bildirir |
+| **Kurumların bildirimi** | Dondurma kararının yerine getirilmesi talep edilen ve nezdinde malvarlığı kaydı bulunan kişi ve kurumlar, MASAK'a **talep tarihinden itibaren 7 gün** içinde bildirir (m. 12/5) |
 | **Artışlar** | Malvarlığındaki **artışlar** da dondurmaya tabidir |
 | **İcra usulü** | CMK m. 128/3–7'deki usule göre (tapu, araç, banka kayıtlarına şerh) |
 

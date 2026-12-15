@@ -92,6 +92,7 @@ Aksine bir işaret yoksa römorksuz araçlar için azami hızlar (km/s):
 | Otomobil | 50 | 90 | 110 | 120 |
 | Minibüs, otobüs | 50 | 80 | 90 | 100 |
 | Kamyonet | 50 | 80 | 85 | 95 |
+| Panelvan (N1) | 50 | 85 | 100 | 110 |
 | Kamyon, çekici | 50 | 80 | 85 | 90 |
 | Motosiklet (L3) | 50 | 80 | 90 | 100 |
 | Tehlikeli madde taşıyan | 30 | 50 | 60 | 70 |
@@ -191,7 +192,7 @@ Yaya yolu veya banket varsa yaya buradan yürür; her iki tarafta banket varsa *
 
 ### Emniyet kemeri ve çocuklar (m. 150)
 
-Otomobil, kamyonet, kamyon, minibüs ve otobüslerin bütün koltuklarında emniyet kemeri kullanılır. Şehir içinde ticari yolcu taşıyan minibüs ve otobüslerdeki yolcular, park yerlerinde 25 km/s'i geçmeyen hızla geri giden sürücüler ve ambulansta hastaya müdahale eden görevliler bu zorunluluktan muaftır. Sağlık sorunu olan kişi rapor alarak muaf olur ve raporu görevliye göstermek zorundadır.
+Otomobil, kamyonet, kamyon, minibüs ve otobüslerin bütün koltuklarında emniyet kemeri kullanılır. Yerleşim yeri içinde ticari amaçla yolcu taşıyan minibüs ve otobüslerdeki (umum servis araçları hariç) ve dolmuş otomobillerindeki yolcular, geri giderken veya park yerlerinde 25 km/s'i geçmeyen hızla seyreden sürücüler ve ambulansta sürücü ile yanındaki koltuk dışında hastaya müdahale nedeniyle özel pozisyonda bulunan görevliler bu zorunluluktan muaftır. Sağlık sorunu olan kişi rapor alarak muaf olur ve raporu görevliye göstermek zorundadır.
 
 - **150 cm'den kısa ve 36 kg'ın altındaki** çocuklar için uygun **çocuk bağlama sistemi** zorunludur (135 cm'den uzun çocuklar ön koltukta oturmamak şartıyla diğer koltuklardaki emniyet kemerini kullanabilir).
 - Çocuk bağlama sistemi olmayan araçlarda **3 yaşın altındaki** çocuklar taşınamaz.
@@ -232,7 +233,7 @@ Polis veya jandarma, tutanağa "A aracı kırmızı ışıkta geçmiştir" diye 
 
 ### Ceza puanı (m. 167)
 
-Kural ihlali nedeniyle ceza alan sürücülere Ek-35 cetvelindeki **ceza puanları** verilir ve puanlar **Emniyet Genel Müdürlüğü PolNet** bilgi sistemine kaydedilir. İhlal tarihinden geriye doğru bir yıl içinde 100 puanı ilk aşan sürücünün belgesi **2 ay**, ikinci aşanın **4 ay** geri alınır; ilkinde eğitim, ikincisinde psiko-teknik değerlendirme ve psikiyatri muayenesi şartıyla iade edilir. Üçüncü hâlde Kanun'un 118. maddesi uyarınca belge **süresiz iptal** edilir. Ölümlü kazada asli kusurlu sürücünün belgesi **1 yıl** geri alınır. Geri alma süresinde araç kullanan sürücüye Kanun m. 36/3-b uyarınca işlem yapılır.
+Kural ihlali nedeniyle ceza alan sürücülere Ek-35 cetvelindeki **ceza puanları** verilir ve puanlar **Emniyet Genel Müdürlüğü PolNet** bilgi sistemine kaydedilir. İhlal tarihinden geriye doğru bir yıl içinde 100 puanı ilk aşan sürücünün belgesi **2 ay**, ikinci aşanın **4 ay** geri alınır; ilkinde eğitim, ikincisinde psiko-teknik değerlendirme ve psikiyatri muayenesi şartıyla iade edilir. Üçüncü defa aşan sürücü, Yönetmelik m. 167/c uyarınca düzenlenen bir tutanakla **sulh ceza hâkimliğine sevk** edilir ve mahkeme kararına göre işlem yapılır; Kanun'un 118. maddesi ise bir yıl içinde üç defa 100 puanı dolduranın belgesinin **süresiz iptal** edileceğini öngörür. Ölümlü kazada asli kusurlu sürücünün belgesi **1 yıl** geri alınır. Geri alma süresinde araç kullanan sürücüye Kanun m. 36/3-b uyarınca işlem yapılır.
 
 :::ornek Örnek 5 — Kaza tutanağı
 İki otomobilin çarpıştığı yaralanmalı bir kazada kaza tespit tutanağı düzenleyen trafik ekibi aşağıdakilerden hangisini yapamaz?

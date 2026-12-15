@@ -74,6 +74,7 @@ Bu tedbirler, çocuğun **öncelikle kendi aile ortamında** korunmasını sağl
 - Hâkim, tedbirle birlikte çocuğun **denetim** altına alınmasına ve **velayet, vesayet, kayyım, nafaka, kişisel ilişki** konularına da karar verebilir.
 - Tedbir **18 yaşın doldurulmasıyla** kendiliğinden biter; hâkim eğitim için ve çocuğun **rızasıyla** süreyi uzatabilir.
 - Yetkili hâkim, çocuğun, ana-babasının, vasisinin veya birlikte yaşadığı kişilerin **bulunduğu yer** çocuk hâkimidir. Uygulama **en geç üç ayda bir** incelettirilir.
+- **2026 değişikliğiyle** (m. 45/5), koruyucu ve destekleyici tedbir kararlarının gereklerine aykırı hareket eden ana, baba, vasi veya bakım ve gözetimden sorumlu kişi, fiil suç oluştursa bile, çocuk hâkimi kararıyla **üç günden on güne kadar tazyik hapsi** ile cezalandırılır; tedbirlerin yerine getirilmesinde gerektiğinde **kolluktan yardım** istenebilir (m. 45/3).
 
 ### Acil korunma kararı (m. 9)
 
@@ -230,7 +231,7 @@ m. 35'e göre mahkeme, çocuk hâkimi veya Cumhuriyet savcısı gerektiğinde ç
 
 Hakkında **koruyucu ve destekleyici tedbir** kararı verilen, **kamu davasının açılmasının ertelenmesi** kararı onanan veya **hükmün açıklanmasının geri bırakılması** kararı verilen çocuğun denetim altına alınmasına karar verilebilir (m. 36). Denetim görevlisini **denetimli serbestlik müdürlüğü** görevlendirir; ancak korunma ihtiyacı olan çocuklar, suç tarihinde **12 yaşını bitirmemiş** çocuklar ve aileye teslim kararı verilenler için denetim **gözetim esaslarına göre Aile ve Sosyal Hizmetler Bakanlığınca** (kanun metninde SHÇEK) yürütülür (m. 37).
 
-Denetim görevlisi çocuğu eğitim, aile, iş ve sosyal çevreye uyum için destekler, kaldığı yerleri ziyaret eder, yükümlülüklere uyulup uyulmadığını izler ve **üç ayda bir** Cumhuriyet savcısına veya mahkemeye rapor verir (m. 38). Çocuğun yakınları denetim görevlisinin yetkilerine **müdahale edemez**. Denetim, kararda öngörülen sürenin dolmasıyla sona erer; tedbirden beklenen yarar elde edilmişse süre dolmadan kaldırılabilir; çocuğun başka suçtan **tutuklanması** veya **cezasının infazına başlanması** ile de kendiliğinden sona erer (m. 40).
+Denetim görevlisi çocuğu eğitim, aile, iş ve sosyal çevreye uyum için destekler, kaldığı yerleri ziyaret eder, yükümlülüklere uyulup uyulmadığını izler ve **üç ayda bir** Cumhuriyet savcısına veya mahkemeye rapor verir (m. 38). Ayrıca görevlendirmeden sonraki **on gün** içinde hazırlanıp hâkimce onaylanan **denetim planının** uygulanması hakkında **her ay** ve talep hâlinde mahkeme veya çocuk hâkimine rapor verir (m. 39). Çocuğun yakınları denetim görevlisinin yetkilerine **müdahale edemez**. Denetim, kararda öngörülen sürenin dolmasıyla sona erer; tedbirden beklenen yarar elde edilmişse süre dolmadan kaldırılabilir; çocuğun başka suçtan **tutuklanması** veya **cezasının infazına başlanması** ile de kendiliğinden sona erer (m. 40).
 
 Sosyal inceleme raporu ile denetim planı ve raporunun bir örneğini çocuğun **avukatı veya yasal temsilcisi** savcılıktan veya mahkemeden alabilir; çocuğa raporun içeriği hakkında bilgi verilir. Çocuğun yararına aykırıysa, **çocuk ve avukatı hariç** diğer kişilerin raporları incelemesi kısmen veya tamamen yasaklanabilir (m. 41).
 

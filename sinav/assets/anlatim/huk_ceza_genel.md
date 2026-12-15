@@ -82,7 +82,7 @@ Suçlar çeşitli açılardan sınıflandırılır: **ani suç** (hırsızlık) 
 
 Suçun oluşması **kastın** varlığına bağlıdır. Kast, suçun kanuni tanımındaki unsurların **bilerek ve istenerek** gerçekleştirilmesidir. Doğrudan kastta fail neticeyi ister. Öğretide, failin istediği netice ile birlikte zorunlu olarak gerçekleşeceğini bildiği yan sonuçlar da doğrudan kast kapsamında değerlendirilir (ikinci derece doğrudan kast): Uçaktaki hedef kişiyi öldürmek için uçağı bombalayan kişi, diğer yolcuları da doğrudan kastla öldürmüş sayılır.
 
-**Olası kast (m. 21/2):** Kişinin suçun kanuni tanımındaki unsurların gerçekleşebileceğini **öngörmesine rağmen fiili işlemesidir**. Fail neticeyi istemez ama "olursa olsun" diyerek **kabullenir**. Olası kastta ceza indirilir: ağırlaştırılmış müebbet hapis yerine yirmi yıldan otuz yıla, müebbet hapis yerine on beş yıldan yirmi beş yıla kadar hapis cezasına hükmolunur; diğer hâllerde temel ceza **üçte birden yarısına** kadar indirilir.
+**Olası kast (m. 21/2):** Kişinin suçun kanuni tanımındaki unsurların gerçekleşebileceğini **öngörmesine rağmen fiili işlemesidir**. Fail neticeyi istemez ama "olursa olsun" diyerek **kabullenir**. Olası kastta ceza indirilir: ağırlaştırılmış müebbet hapis cezasını gerektiren suçlarda müebbet hapis cezasına, müebbet hapis cezasını gerektiren suçlarda yirmi yıldan yirmi beş yıla kadar hapis cezasına hükmolunur; diğer hâllerde temel ceza **üçte birden yarısına** kadar indirilir.
 
 ### Taksir (TCK m. 22)
 
@@ -176,8 +176,8 @@ TCK'ya göre **çocuk**, henüz on sekiz yaşını doldurmamış kişidir (m. 6/
 | Yaş grubu (fiil tarihinde) | Ceza sorumluluğu |
 |---|---|
 | 12 yaşını doldurmamış | **Ceza sorumluluğu yoktur**; ceza soruşturması yapılamaz, yalnız çocuklara özgü güvenlik tedbirleri uygulanabilir |
-| 12–15 yaş arası | İşlediği fiilin hukuki anlam ve sonuçlarını **algılama** veya davranışlarını **yönlendirme** yeteneği gelişmemişse ceza verilmez (güvenlik tedbiri uygulanabilir); gelişmişse ceza indirilir (diğer hâllerde cezanın yarısı indirilir ve her fiil için hapis cezası yedi yılı geçemez) |
-| 15–18 yaş arası | Ceza indirilir (diğer hâllerde cezanın üçte biri indirilir ve her fiil için hapis cezası on iki yılı geçemez) |
+| 12–15 yaş arası | İşlediği fiilin hukuki anlam ve sonuçlarını **algılama** veya davranışlarını **yönlendirme** yeteneği gelişmemişse ceza verilmez (güvenlik tedbiri uygulanabilir); gelişmişse ceza indirilir (ağırlaştırılmış müebbet yerine on üç yıldan on sekiz yıla, müebbet yerine on yıldan on iki yıla kadar hapis; diğer hâllerde cezanın yarısı indirilir ve her fiil için hapis cezası dokuz yılı geçemez) |
+| 15–18 yaş arası | Ceza indirilir (ağırlaştırılmış müebbet yerine on dokuz yıldan yirmi yedi yıla, müebbet yerine on beş yıldan on sekiz yıla kadar hapis; diğer hâllerde cezanın üçte biri indirilir ve her fiil için hapis cezası on beş yılı geçemez) |
 | 18 yaş ve üstü | Tam sorumluluk |
 
 ### Akıl hastalığı (m. 32) ve sağır-dilsizlik (m. 33)
@@ -237,7 +237,7 @@ Bıçaklı saldırı haksız, güncel ve bir hakka yöneliktir; sopayla etkisiz 
 
 Suçun işlenmesi, öğretide bir yol (iter criminis) olarak incelenir: **karar → hazırlık hareketleri → icra hareketleri → tamamlanma → bitirme.** Kural olarak suç işleme kararı ve **hazırlık hareketleri cezalandırılmaz**; ancak kanun bazı hazırlık hareketlerini ayrı suç olarak düzenleyebilir (suç işlemek amacıyla örgüt kurmak gibi).
 
-Kişi, işlemeyi kastettiği bir suçu **elverişli hareketlerle doğrudan doğruya icraya başlayıp** da **elinde olmayan nedenlerle** tamamlayamazsa teşebbüsten sorumlu tutulur. Teşebbüste ceza, meydana gelen zarar veya tehlikenin ağırlığına göre belirlenir: Ağırlaştırılmış müebbet hapis yerine on üç yıldan yirmi yıla, müebbet hapis yerine dokuz yıldan on beş yıla kadar hapis; diğer hâllerde ceza **dörtte birinden dörtte üçüne** kadar indirilir.
+Kişi, işlemeyi kastettiği bir suçu **elverişli hareketlerle doğrudan doğruya icraya başlayıp** da **elinde olmayan nedenlerle** tamamlayamazsa teşebbüsten sorumlu tutulur. Teşebbüste ceza, meydana gelen zarar veya tehlikenin ağırlığına göre belirlenir: Ağırlaştırılmış müebbet hapis yerine on dört yıldan yirmi bir yıla, müebbet hapis yerine on yıldan on sekiz yıla kadar hapis (7550 sayılı Kanun, 2025); diğer hâllerde ceza **dörtte birinden dörtte üçüne** kadar indirilir.
 
 Teşebbüsün koşulları: (1) **kast** bulunmalı (bu nedenle **taksirli suçlarda teşebbüs olmaz**); (2) hareketler **elverişli** olmalı (kurusıkı tabancayla öldürmeye kalkmak ya da şeker tozuyla zehirlemek gibi baştan elverişsiz hareketler teşebbüs oluşturmaz); (3) icraya **doğrudan doğruya** başlanmış olmalı; (4) suç **elinde olmayan nedenlerle** tamamlanamamış olmalı.
 

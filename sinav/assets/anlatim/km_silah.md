@@ -131,7 +131,7 @@ E) Hakkında 6284 tedbiri bulunmayan kişi
 | **Tek** silahın mutat sayıdaki mermisiyle **ev veya iş yerinde** bulundurulması | **1–3 yıl** hapis ve **100–500 gün** adli para |
 | **Pek az sayıda** mermi veya parçanın mahkemece vahim görülmemesi | **6 aya kadar** hapis ve **30–500 gün** adli para |
 | Vefat, satın alma, devir gibi nedenlerle yapılan **ruhsat ve yenileme işlemlerindeki** yükümlülüklere aykırılık (2024) | **10.000–25.000 TL** idari para cezası |
-| Bulundurma izinli silahı **nakil belgesi olmadan** taşımak (2024) | **10.000–25.000 TL** idari para cezası |
+| Bulundurma izinli silahı **mesken veya iş yeri değişikliği nedeniyle** nakil izin belgesi almadan nakletmek (2024) | **10.000–25.000 TL** idari para cezası |
 
 İdari para cezalarını **mülki idare amiri** verir.
 
@@ -214,7 +214,7 @@ E) Ruhsatı 5 yıl askıya alınır.
 
 - **Süreler**: ruhsat **5 yıl**; bildirim ve yenileme **6 ay**; mahkûmiyet sonrası **5 yıl**; üçüncü kayıp veya çalıntıda **5 yıl**; Ek m. 1 ihlalinde taşıma ruhsatı için **5 yıl**.
 - **Cezalar**: kaçakçılık **5–12**, birlikte **8–15**; ruhsatsız **2–4**, nitelikli **5–8**, evde tek silah **1–3**, pek az mermi **6 aya kadar**; çocuk m. 13/A **1–3**; yasak bıçak **6 ay–1 yıl**; bıçak kaçakçılığı **2–5**; saldırı amaçlı serbest bıçak **3 aya kadar**.
-- **Paralar**: yeniden ruhsat **3.000 TL**; ruhsat işlemleri ve nakil aykırılığı **10.000–25.000 TL**.
+- **Paralar**: yeniden ruhsat **3.000 TL**; ruhsat işlemleri ve mesken/iş yeri değişikliğinde nakil belgesiz nakil **10.000–25.000 TL** (m. 13/5-6).
 - **Kurumlar**: ele geçirilen silahlar **Millî Savunma Bakanlığına**; idari para cezası **mülki amir**; izin vesikası **vali**.
 - **Çeldirici ifadeler**: "Ruhsatlar süresizdir", "yivsiz av tüfeği ruhsata tabidir", "ruhsatlı silah akrabaya geçici verilebilir", "ruhsatlı kişi okula silahla girebilir", "taksirli suçtan 2 yıl hapis alan 5 yıl silah alamaz", "ele geçen silahlar Emniyete verilir" ifadeleri yanlıştır.
 

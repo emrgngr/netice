@@ -99,7 +99,7 @@ E) Talimata uyulur, savcıya sonradan bilgi verilir.
 
 - **Soruşturma işlemleri**, Cumhuriyet savcısının emir ve talimatları doğrultusunda **öncelikle adlî kolluğa** yaptırılır; adlî kolluk bu emirleri **gecikmeksizin** yerine getirir.
 - Adlî kolluk görevlileri; kendilerine yapılan **ihbar ve şikâyetleri**, **el koydukları olayları**, **yakalanan kişileri** ve **uygulanan tedbirleri** **derhal Cumhuriyet başsavcılığına ve en üst dereceli kolluk amirine** bildirir; savcının emri doğrultusunda soruşturmaya başlar.
-- **CMK m. 135/6'daki katalog suçlarda** (iletişimin denetlenmesine konu ağır suçlar) savcı soruşturmanın aşamaları hakkında **başsavcıya yazılı bilgi** vermek zorundadır.
+- **CMK m. 135'teki katalog suçlarda** (güncel metinde m. 135/8; fıkra numarası sonraki değişikliklerle 6'dan 8'e kaymıştır) (iletişimin denetlenmesine konu ağır suçlar) savcı soruşturmanın aşamaları hakkında **başsavcıya yazılı bilgi** vermek zorundadır.
 - **En üst dereceli kolluk amiri**, adlî kolluk görevlileri üzerinde **gözetim, denetim, plânlama**, gerektiğinde idari tedbir ve **işbölümü** yapmaya yetkilidir.
 
 ### Şüpheli ölüm

@@ -193,7 +193,7 @@ E) Kadın şüpheli ile çocuk
 | Toplu suç (3+ kişi) | Savcı **yazılı emirle**, **her defasında 1 günü** geçmemek üzere **3 gün** uzatabilir | m. 14, CMK 91/3 |
 | OHAL bölgesinde CMK 250/1 kapsamı suçlarda 4 günlük süre | Savcı talebi ve **hâkim kararıyla** **7 güne** kadar; hâkim kişiyi dinler | m. 14/2 |
 
-Yönetmelikteki "CMK 250 kapsamındaki suçlarda 48 saat" cümlesinin yürütmesi **Danıştay Onuncu Dairesinin 9.10.2024 tarihli kararıyla durdurulmuştur**; uygulamada CMK m. 91'in güncel metni esas alınır. Ayrıca **CMK m. 91/4** (6638 sayılı Kanunla eklenen) suçüstü hâlleriyle sınırlı olarak mülki amirlerce belirlenen kolluk amirlerine sayılan suçlarda **24 saate**, toplumsal olaylar ve toplu suçlarda **48 saate** kadar gözaltı kararı yetkisi verir; kişi en geç 48 saat (toplu suçlarda 4 gün) içinde hâkim önüne çıkarılır.
+Yönetmelikteki "CMK 250 kapsamındaki suçlarda 48 saat" cümlesinin yürütmesi **Danıştay Onuncu Dairesinin 9.10.2024 tarihli kararıyla durdurulmuştur**; uygulamada CMK m. 91'in güncel metni esas alınır. Ayrıca **CMK m. 91/4** (6638 sayılı Kanunla eklenen) suçüstü hâlleriyle sınırlı olarak mülki amirlerce belirlenen kolluk amirlerine sayılan suçlarda **24 saate**, şiddet olaylarının yaygınlaşarak kamu düzenini ciddi şekilde bozabilecek toplumsal olaylar sırasında ve toplu olarak işlenen suçlarda **48 saate** kadar gözaltı kararı yetkisi verir; bu sürelerin sonunda en geç Cumhuriyet savcısına bilgi verilerek talimatına göre hareket edilir ve kişi en geç 48 saat (toplu suçlarda 4 gün) içinde hâkim önüne çıkarılır.
 
 Uzatma emri gözaltındakine **derhal tebliğ** edilir. **Kimse bu süreler geçtikten sonra hâkim kararı olmaksızın özgürlüğünden yoksun bırakılamaz.**
 
