@@ -4,7 +4,7 @@
 #                                                  ve <kök>/belgeler/<dil>/ (PDF, Word, Excel indirmeleri)
 #   tool/site/ornek_raporlar.sh kucuk              uygulama önizleme testi için küçük PNG'ler
 set -euo pipefail
-kaynak=build/ornek-raporlar
+kaynak=${KAYNAK:-build/ornek-raporlar}   # Netice Sınav örnekleri: KAYNAK=sinav/build/site_ornek
 mod=${1:-site}
 for d in "$kaynak"/*/; do
   dil=$(basename "$d")
