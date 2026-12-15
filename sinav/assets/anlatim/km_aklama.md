@@ -202,7 +202,37 @@ E) Kolluk, hesap sahibinin rızasını alarak el koyar.
 **Cevap: B.** 5549 m. 17/2'ye göre **gecikmesinde sakınca bulunan** hâllerde **Cumhuriyet savcısı** da el koyma kararı verebilir; hâkim kararı olmaksızın yapılan el koyma **24 saat** içinde hâkim onayına sunulur ve hâkim en geç 24 saat içinde karar verir. Banka hesapları gibi malvarlığı değerlerine el koymada **kolluk amirine** yetki tanınmamıştır.
 :::
 
-## 8. Sınav Stratejisi
+## 8. MASAK'ın Bilgiye Erişimi, Elektronik Tebligat ve Kararların Bildirimi (m. 9, 9/A, 18)
+
+Mali soruşturmada kolluğun MASAK ile ilişkisi tek yönlü değildir: kolluk MASAK'tan analiz ve rapor ister, MASAK ise kamu veri tabanlarına doğrudan erişerek bu analizi üretir. Bu bölüm, MASAK raporlarının hangi verilere dayandığını ve soruşturma sonuçlarının MASAK'a nasıl döndüğünü gösterir.
+
+### Erişim sistemi (m. 9)
+
+Başkanlık (MASAK), kanunları veya faaliyet konuları gereğince **ekonomik olaylara, servet unsurlarına, vergi mükellefiyetlerine, nüfus bilgilerine ve yasa dışı faaliyetlere** ilişkin kayıt tutan kamu kurumları ile kamu kurumu niteliğindeki kuruluşların bilgi işlem sistemlerine **erişim sistemi** kurabilir. Erişimin usul ve esasları Bakanlık ile ilgili bakanlık veya kuruluşun yetkili organlarınca **birlikte** belirlenir. **Türkiye Cumhuriyet Merkez Bankası hariç kamu sermayeli bankalar ile kamu iktisadi teşebbüsleri** bu kapsamın dışındadır (m. 9/2).
+
+Uygulamada bu hüküm, MASAK'ın tapu, araç, vergi, nüfus ve sicil kayıtlarını tek tek yazı yazmadan analiz etmesini sağlar. Kolluk açısından sonuç şudur: MASAK'tan istenen **mali analiz raporu**, kolluğun ayrı ayrı yazışmayla toplayacağı verilerin büyük bölümünü zaten içerir; ancak bu rapor bir **istihbarat ve analiz ürünüdür**, mahkûmiyete tek başına yeterli delil değildir ve dayandığı kayıtlar soruşturmada usulüne uygun biçimde (CMK m. 332 bilgi isteme, gerektiğinde m. 128 el koyma) dosyaya kazandırılmalıdır.
+
+### Elektronik tebligat (m. 9/A)
+
+5549 ve **6415 sayılı Terörizmin Finansmanının Önlenmesi Hakkında Kanun** kapsamındaki tebligatlar, 7201 sayılı Tebligat Kanunu m. 7/A'daki e-tebligat usullerine bağlı olmaksızın **elektronik ortamda** yapılabilir ve cevabın elektronik ortamda verilmesi istenebilir; tebligat **karşı tarafa ulaştığında tebliğ edilmiş sayılır**. Başkanlık, yükümlülere tebliğe elverişli elektronik adres kullanma ve elektronik cevap verme **zorunluluğu getirebilir**. Bu nedenle bankaların ve diğer yükümlülerin MASAK'ın bilgi-belge taleplerine "tebligat usulsüz" gerekçesiyle süre aşımı yapması mümkün değildir.
+
+### Kararların MASAK'a bildirimi (m. 18)
+
+Aklama ve terörün finansmanı suçlarından yapılan soruşturmalarda verilen **kovuşturmaya yer olmadığı kararı** veya düzenlenen **iddianame**, kovuşturma sonunda verilen **hüküm** ve m. 17'ye göre verilen **el koyma kararının** bir örneği, **izleyen ayın sonuna kadar** Cumhuriyet savcılıkları ve mahkemelerce Başkanlığa gönderilir. Böylece MASAK, kendi analizlerinin sonucunu izler ve risk değerlendirmelerini günceller.
+
+:::ornek Örnek 7 — MASAK'ın erişimi
+MASAK, aklama şüphesiyle analiz ettiği bir kişinin varlıklarını incelemek için kamu kurumlarının bilgi işlem sistemlerine erişim sistemi kurmak istemektedir. 5549 sayılı Kanun m. 9'a göre aşağıdakilerden hangisi bu erişim sisteminin kapsamı dışındadır?
+
+A) Tapu kayıtları
+B) Vergi mükellefiyeti kayıtları
+C) Nüfus kayıtları
+D) Kamu sermayeli bankalar (TCMB hariç) ve kamu iktisadi teşebbüsleri
+E) Araç tescil kayıtları
+---
+**Çözüm:** m. 9/2'ye göre **Türkiye Cumhuriyet Merkez Bankası hariç kamu sermayeli bankalar ile kamu iktisadi teşebbüsleri** erişim sisteminin kapsamı dışındadır. Ekonomik olaylar, servet unsurları, vergi ve nüfus kayıtları tutan kamu kurumlarının sistemleri ise kapsamdadır; bu kurumlardan bilgi yükümlülük ve talep hükümleriyle ayrıca alınabilir. **Doğru cevap: D.**
+:::
+
+## 9. Sınav Stratejisi
 
 - **Sayılar**: öncül suçun alt sınırı 6 ay; aklama 3–7 yıl; bilerek edinme 2–5 yıl; kamu görevlisi yarı artırım; örgüt bir kat; saklama 8 yıl; askıya alma 7 iş günü; el koymada 24 + 24 saat ve 3 ay rapor; sır ifşası 1–4 yıl, menfaat karşılığı en az 2 yıl; m. 14 ihlalleri 1–3 yıl; m. 15 ihlali 6 ay–1 yıl.
 - **Kurum**: şüpheli işlem bildirimi MASAK'a yapılır; kolluğa veya savcılığa değil.
