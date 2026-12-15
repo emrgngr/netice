@@ -45,7 +45,7 @@ Burada kolluk personelinin dikkat etmesi gereken nokta şudur: Karakol amiri, il
 |---|---|
 | Gerçek kişinin zilyetliğinde | **Zilyet**; zilyet birden fazlaysa **içlerinden biri** |
 | Kamu idaresi, kurum veya tüzel kişiye ait | İlgili idarenin, kurumun veya tüzel kişinin **yetkilisi** |
-| **Köye ait** taşınmaz (mera, yayla vb.) | Muhtarın yanında **köy halkından herhangi biri** |
+| **Köye ait** taşınmaz (mera, yayla vb.) | Köyün yetkilisi (muhtar) yanında **köy halkından herhangi biri de** |
 | Kamuya ait veya kamunun yararlandığı taşınmaz | Vali veya kaymakam öğrendiğinde **başvuru beklemeden** soruşturmayı doğrudan yaptırır |
 
 Paylı veya elbirliği mülkiyetinde olduğu gibi birden çok zilyet varsa, hepsinin birlikte başvurması gerekmez; **biri** başvurabilir.
@@ -133,7 +133,7 @@ Kolluğun 3091 sürecinde kendiliğinden "tecavüzü önleme" kararı vermesi ya
 
 Kararın uygulanmasında **kilitli ve kapalı** taşınmazların açılması zorunludur. Gerekirse bu yerler **zorla açtırılır**, kilit ve her türlü tertibat kırılabilir (Ek m. 1).
 
-Taşınmazdaki **mütecavize ait eşya** çıkarılarak mütecavize, vekiline veya bunlar yoksa aile fertlerinden ya da işçilerinden **reşit** bir kişiye teslim edilir. Hiçbiri bulunmazsa eşya **yediemin** olarak **zilyedin** uhdesine bırakılır. İnfaz memuru mütecavize hemen tebligat yaparak eşyayı, eşyanın bulunduğu yerde oturuyorsa **5**, değilse **30 gün** içinde teslim almasını, aksi hâlde **açık artırmayla** satılacağını bildirir. Süresinde alınmayan eşya, kaymakamın veya vali ya da yetkili vali yardımcısının emriyle görevlendirilen memur veya bilirkişilerin bedel takdiri ve ilanı sonrasında satılır; giderler karşılanır, artan para mütecaviz hesabına **Ziraat Bankası**na yatırılır. **Bozulabilecek** eşya ise tebligat beklenmeden, miktar tespiti ve bedel takdiri yapılarak satılır.
+Taşınmazdaki **mütecavize ait eşya** çıkarılarak mütecavize, vekiline veya bunlar yoksa aile fertlerinden ya da işçilerinden **reşit** bir kişiye teslim edilir. Hiçbiri bulunmazsa eşya **yediemin** olarak **zilyedin** uhdesine bırakılır. İnfaz memuru mütecavize hemen tebligat yaparak eşyayı, mütecaviz eşyanın bulunduğu mahalde ise **5**, değilse **30 gün** içinde teslim almasını, aksi hâlde **açık artırmayla** satılacağını bildirir. Süresinde alınmayan eşya, kaymakamın veya vali ya da yetkili vali yardımcısının emriyle görevlendirilen memur veya bilirkişilerin bedel takdiri ve ilanı sonrasında satılır; giderler karşılanır, artan para mütecaviz hesabına **Ziraat Bankası**na yatırılır. **Bozulabilecek** eşya ise tebligat beklenmeden, miktar tespiti ve bedel takdiri yapılarak satılır.
 
 :::ornek Örnek 3 — İnfazda kolluğun yetkisi
 Kaymakamlığın tecavüzün önlenmesi kararı üzerine infaz memuru, mütecavizin yerleştiği ve kapısını kilitlediği depoya gelmiştir. Jandarma ekibi ilçe kaymakamının yazılı emriyle olay yerindedir. Hangisi doğrudur?

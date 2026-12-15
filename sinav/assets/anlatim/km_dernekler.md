@@ -69,8 +69,8 @@ Denetimde istenen bilgi ve belgelerin verilmesi, yönetim yerlerine girme isteğ
 |---|---|
 | Yıllık **beyanname** | Her yıl **Nisan sonu** |
 | Edinilen **taşınmaz** | Tapuya tescilden itibaren **1 ay** |
-| Genel kurul sonrası seçilen **organ** üyeleri | Genel kurulu izleyen **30 gün** |
-| Üyeliğe **kabul** ve üyeliği **sona erenler** | **45 gün** |
+| Genel kurul sonrası seçilen **organ** üyeleri (merkezin bulunduğu **dernekler birimine**, m. 23) | Genel kurulu izleyen **30 gün** |
+| Üyeliğe **kabul** ve üyeliği **sona erenler** (**dernekler birimine**, m. 23) | Kabul veya sona ermeden itibaren **45 gün** |
 | Basımevinin bastığı **alındı belgeleri** | **15 gün** (basımevi bildirir) |
 | Mülki amirin bildirdiği **hata ve noksanlıklar** | **30 gün** içinde giderilir |
 

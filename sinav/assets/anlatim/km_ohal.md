@@ -106,7 +106,7 @@ Kolluk açısından en önemli madde m. 11'dir. **Şiddet hareketleri** sebebiyl
 | **p** | Eylemcilerin komşu ülkeye sığınması hâlinde, o ülkeyle **mutabakat** çerçevesinde valinin talebi ve Hükümetin izniyle **sınırlı hedefli sınır ötesi harekât** |
 
 :::dikkat Toplantılar OHAL'de izne bağlanabilir
-Olağan dönemde 2911 sayılı Kanun'a göre toplantılar **izne değil bildirime** bağlıdır. Ancak şiddet hareketleri sebebiyle ilan edilen OHAL'de m. 11/m gereği toplantı ve gösteri yürüyüşleri **izne bağlanabilir**, yer ve zamanı idare tarafından belirlenebilir ve izletilebilir. Sınavda "OHAL'de dahi toplantılar izne bağlanamaz" ifadesi yanlıştır. Aynı şekilde olağan dönemde ruhsatlı silah taşımak serbesttir; şiddet OHAL'inde ise **ruhsatlı silah taşıma da yasaklanabilir**.
+Olağan dönemde 2911 sayılı Kanun'a göre toplantılar **izne değil bildirime** bağlıdır. Ancak şiddet hareketleri sebebiyle ilan edilen OHAL'de m. 11/m gereği toplantı ve gösteri yürüyüşleri **izne bağlanabilir**, yer ve zamanı idare tarafından belirlenebilir ve izletilebilir. Sınavda "OHAL'de dahi toplantılar izne bağlanamaz" ifadesi yanlıştır. Aynı şekilde olağan dönemde silahı ancak **taşıma ruhsatı** sahibi taşıyabilir (bulundurma ruhsatı taşıma yetkisi vermez); şiddet OHAL'inde ise **ruhsatlı silah taşıma da yasaklanabilir**.
 :::
 
 :::ornek Örnek 3 — Tedbir türleri

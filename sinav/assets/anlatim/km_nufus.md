@@ -9,7 +9,7 @@
 
 ## 1. Kanun'un Amacı, Nüfus Kütükleri ve Gizlilik
 
-5490 sayılı **Nüfus Hizmetleri Kanunu** 2006 yılında yürürlüğe girmiş ve 1587 sayılı eski Nüfus Kanunu ile 1003 sayılı Binaların Numaralanması Kanunu'nun yerini almıştır (m. 71). Kanun'un amacı, kişinin **doğumundan ölümüne** kadar kişisel ve medenî durumuna, uyrukluğuna ve bunlardaki değişikliklere ilişkin olayların saptanması, kütüklere yazılması, elektronik ortamda **ulusal adres veri tabanının** oluşturulması ve nüfus kayıtlarının adreslerle ilişkilendirilmesidir (m. 1).
+5490 sayılı **Nüfus Hizmetleri Kanunu** 2006 yılında yürürlüğe girmiş; 1587 sayılı eski Nüfus Kanunu, 1543 sayılı Genel Nüfus Yazımı Kanunu, 3686 sayılı Evlenme Kâğıtları Kanunu ve 1003 sayılı Binaların Numaralanması Kanunu'nu yürürlükten kaldırmış, 1774 sayılı Kimlik Bildirme Kanunu'nun ise yalnız m. 5, m. 6/(a) ve (d), m. 8 ve m. 16 hükümlerini kaldırmıştır (m. 71). Kanun'un amacı, kişinin **doğumundan ölümüne** kadar kişisel ve medenî durumuna, uyrukluğuna ve bunlardaki değişikliklere ilişkin olayların saptanması, kütüklere yazılması, elektronik ortamda **ulusal adres veri tabanının** oluşturulması ve nüfus kayıtlarının adreslerle ilişkilendirilmesidir (m. 1).
 
 Kanun; **Türk vatandaşlarını**, doğumla vatandaş olup çıkma izniyle vatandaşlığı kaybedenleri ve altsoylarını (**Mavi Kartlılar**) ve **Türkiye'deki yabancıları** kapsar (m. 2). Nüfus hizmetleri **İçişleri Bakanlığı**nın merkez (Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü) ve taşra teşkilatı ile **dış temsilcilikler** tarafından yürütülür (m. 4).
 
