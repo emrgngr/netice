@@ -267,7 +267,7 @@ Teslim işlemleri müdürlükçe belirlenen **teslim mekânlarında** yapılır;
 - Kişisel ilişki için çocuğu teslim alan hak sahibi, süre bitiminde çocuğu belirlenen yere getirmezse yine **üç aya kadar disiplin hapsi** uygulanır.
 - Şikâyete bakan mahkeme, işlemi yapan müdürlüğün bulunduğu yer **aile mahkemesidir**.
 
-Teslim sırasında çekilen ses veya görüntülerin internette yayınlanması nedeniyle kişilik hakları ihlal edilenler 5651 sayılı Kanun **m. 9** uyarınca içeriğin çıkarılmasını veya erişimin engellenmesini isteyebilir (m. 41/G). İşlemler **harçtan istisnadır**; giderler (avukatlık ücreti hariç) Adalet Bakanlığı bütçesinden karşılanır (m. 41/H).
+Kanun, teslim sırasında çekilen ses veya görüntülerin internette yayınlanması nedeniyle kişilik hakları ihlal edilenlerin 5651 sayılı Kanun **m. 9** uyarınca içeriğin çıkarılmasını veya erişimin engellenmesini isteyebileceğini düzenler (m. 41/G); ancak 5651 m. 9 Anayasa Mahkemesince iptal edildiğinden bu yol artık kullanılamaz, kişilik hakkı ihlallerinde genel hükümlere başvurulur. İşlemler **harçtan istisnadır**; giderler (avukatlık ücreti hariç) Adalet Bakanlığı bütçesinden karşılanır (m. 41/H).
 
 :::dikkat
 **Kolluk çocuğu kendisi teslim almaz; müdürlüğe yardım eder.** Çocuk teslimi kararını yerine getiren makam müdürlük ve onun görevlendirdiği **uzman veya öğretmendir**. Kolluk, müdürlüğün talebi üzerine güvenliği sağlar ve gerekirse **zor kullanır**; ancak teslim işlemini uzman yönetir. Ebeveynlerden birinin "mahkeme kararı var, çocuğu alın" diyerek doğrudan karakola başvurması, kolluğa kendiliğinden teslim yetkisi vermez: kişi müdürlüğe yönlendirilir. Çocuğun kaçırıldığı, alıkonulduğu veya tehlikede olduğu yönünde suç şüphesi varsa ise olay ayrıca adli olay olarak savcılığa bildirilir.
