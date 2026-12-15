@@ -39,6 +39,7 @@ BELLEK = os.path.join(HERE, 'ceviri')
 SITE = 'https://www.neticeoptik.com'
 RELEASE = 'site-ceviri'
 KILAVUZ_SURUM = 'https://github.com/emrgngr/netice/releases/download/kilavuz-pdf'
+SINAV_KILAVUZ_SURUM = 'https://github.com/emrgngr/netice/releases/download/sinav-rehber'
 # Maliyet (2026-12-04): çeviri en ucuz modelle (Haiku 5.5, Opus'tan ~40 kat ucuz) ve düşük
 # "düşünme" ile yapılır. Daha yüksek kalite gerekirse GitHub'da CEVIRI_MODEL değişkeni
 # claude-sonnet-5-5 yapılabilir.
@@ -447,15 +448,20 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
             m = re.search(r'(img/raporlar|img/ekranlar|belgeler)/([\w-]+\.\w+)$', v)
             if m and os.path.exists(os.path.join(cikti, m.group(1), dil, m.group(2))):
                 el[a] = f'{kok}{m.group(1)}/{dil}/{m.group(2)}'
-            # Kullanım kılavuzu: kilavuz-pdf sürümünden indirilen o dilin PDF'i ve kapağı;
-            # sitede yoksa doğrudan GitHub sürümünden.
-            m = re.search(r'kilavuz/Netice_Kullanim_Kilavuzu_tr\.pdf$', v)
+            # Kılavuz PDF'leri (Netice: kilavuz-pdf sürümü; Netice Sınav, Netice Kolluk bölümü dahil:
+            # sinav-rehber sürümü). _tr bağlantısı sayfanın diline çevrilir; başka dile açıkça verilen
+            # bağlantı o dilde kalır. Sitede yoksa doğrudan GitHub sürümünden iner.
+            m = re.search(r'kilavuz/(Netice_Kullanim_Kilavuzu|Netice_Sinav_Kilavuzu)_([a-z]{2})\.pdf$', v)
             if m:
-                ad = f'Netice_Kullanim_Kilavuzu_{dil}.pdf'
+                k = dil if m.group(2) == 'tr' else m.group(2)
+                ad = f'{m.group(1)}_{k}.pdf'
+                surum = KILAVUZ_SURUM if m.group(1) == 'Netice_Kullanim_Kilavuzu' else SINAV_KILAVUZ_SURUM
                 el[a] = (f'{kok}kilavuz/{ad}' if os.path.exists(os.path.join(cikti, 'kilavuz', ad))
-                         else f'{KILAVUZ_SURUM}/{ad}')
+                         else f'{surum}/{ad}')
             if re.search(r'img/kilavuz_kapak\.jpg$', v) and os.path.exists(os.path.join(cikti, 'kilavuz', f'kapak_{dil}.jpg')):
                 el[a] = f'{kok}kilavuz/kapak_{dil}.jpg'
+            if re.search(r'img/sinav/kilavuz_kapak\.jpg$', v) and os.path.exists(os.path.join(cikti, 'kilavuz', f'sinav_kapak_{dil}.jpg')):
+                el[a] = f'{kok}kilavuz/sinav_kapak_{dil}.jpg'
     # Mağaza rozetleri (Google Play, App Store, Mac App Store, Microsoft Store): o dilin
     # resmî rozeti (assets/badges; yoksa İngilizce), Türkçe sayfada da aynı kaynaktan.
     for im in soup.find_all('img'):
