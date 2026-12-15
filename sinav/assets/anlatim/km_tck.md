@@ -264,7 +264,78 @@ E) Suç ancak şikâyet üzerine soruşturulur.
 **Cevap: B.** Suçu **göreviyle bağlantılı olarak** öğrenen kamu görevlisi bildirmeyi ihmal ederse m. 279 uygulanır (6 ay–2 yıl). Jandarma, görev alanında **adli kolluk** görevi yapar; bu nedenle ceza **yarı oranında** artırılır. Komşuluk, tanıklıktan çekinme nedeni değildir. Fiil ayrıca suçluyu kayırma suçu oluşturabilir.
 :::
 
-## 7. Sınav Stratejisi
+## 7. Genel Hükümler: Kast, Taksir, Yaş, Teşebbüs, İştirak, İçtima ve Zamanaşımı
+
+Kolluk görevlisi suç tutanağını ve fezlekeyi yazarken suçun **nasıl işlendiğini** de tespit eder: kişi suçu tamamladı mı, teşebbüste mi kaldı, kaç kişi birlikte işledi, kim azmettirdi, olay tek suç mu yoksa birden fazla suç mu? Bu soruların cevabı TCK'nın Birinci Kitabındaki genel hükümlerdedir. Bu bölüm, sınavlarda ve tutanak yazımında en çok gereken genel hükümleri madde sırasıyla verir.
+
+### Kusur: kast ve taksir (m. 20–22)
+
+- **Şahsilik (m. 20):** Ceza sorumluluğu şahsidir; kimse başkasının fiilinden sorumlu tutulamaz. **Tüzel kişilere ceza** verilemez; yalnız güvenlik tedbiri niteliğindeki yaptırımlar uygulanır.
+- **Kast (m. 21):** Suçun kanuni tanımındaki unsurların **bilerek ve istenerek** gerçekleştirilmesidir. Kişi unsurların gerçekleşebileceğini **öngörmesine rağmen** fiili işlerse **olası kast** vardır; bu durumda ağırlaştırılmış müebbet yerine müebbet, müebbet yerine 20–25 yıl hapis verilir, diğer suçlarda ceza üçte birden yarıya kadar indirilir.
+- **Taksir (m. 22):** Taksirli fiiller yalnız **kanunun açıkça belirttiği hâllerde** cezalandırılır. Taksir, dikkat ve özen yükümlülüğüne aykırılık nedeniyle neticenin **öngörülmeden** gerçekleştirilmesidir. Kişi neticeyi **öngördüğü hâlde istemediyse** bilinçli taksir vardır ve ceza üçte birden yarıya kadar artırılır. Birden fazla kişinin taksiriyle oluşan suçta herkes **kendi kusuru** oranında sorumludur. Taksirli netice yalnız failin kendisini ve ailesini artık cezayı gereksiz kılacak ölçüde mağdur etmişse (örneğin kendi çocuğunun öldüğü kaza) **ceza verilmez**.
+
+Olası kast ile bilinçli taksir arasındaki fark trafik kazalarında sık tartışılır: sürücü neticeyi öngörüp "olursa olsun" diyorsa olası kast, öngörüp "olmaz" diye güveniyorsa bilinçli taksir vardır.
+
+### Yaş küçüklüğü ve kusur yeteneği (m. 31–34)
+
+| Fiil tarihindeki yaş | Ceza sorumluluğu | Sonuç |
+|---|---|---|
+| 12 yaşını doldurmamış | **Yok** | Ceza kovuşturması yapılamaz; yalnız çocuklara özgü güvenlik tedbiri |
+| 12–15 yaş | Fiilin anlam ve sonuçlarını algılayamıyorsa **yok**; algılıyorsa var | Algılıyorsa indirimli ceza; her fiil için hapis **9 yılı** geçemez |
+| 15–18 yaş | Var | İndirimli ceza; her fiil için hapis **15 yılı** geçemez |
+
+2026'da eklenen m. 31/4'e göre kasten öldürme ve neticesi sebebiyle ağırlaşmış yaralama suçlarında, kusurun ağırlığı, amaç, işleniş şekli ve önceki mahkûmiyet gibi hususlar gözetilerek 15–18 yaş için öngörülen indirim **uygulanmayabilir**; 12–15 yaştaki sorumlu çocuğa da 15–18 yaş hükmü uygulanabilir. Bu nedenle tutanakta çocuğun **olay tarihindeki yaşı** ve olayın işleniş biçimi ayrıntılı yazılmalıdır.
+
+**Akıl hastalığı (m. 32):** Fiilin anlam ve sonuçlarını algılayamayan veya davranışlarını yönlendirme yeteneği önemli ölçüde azalan kişiye ceza verilmez, güvenlik tedbiri uygulanır. **Geçici nedenler (m. 34):** İrade dışı alınan alkol veya uyuşturucu etkisinde olan kişiye ceza verilmez; ancak alkol veya uyuşturucuyu **kendi iradesiyle** alan kişi bu hükümden yararlanamaz. Sahada "sarhoştu, ne yaptığını bilmiyordu" savunması bu nedenle tek başına sorumluluğu kaldırmaz.
+
+### Teşebbüs ve gönüllü vazgeçme (m. 35–36)
+
+Kişi kastettiği suçu **elverişli hareketlerle doğrudan doğruya icraya başlayıp** elinde olmayan nedenlerle tamamlayamazsa **teşebbüsten** sorumlu olur. Teşebbüste ağırlaştırılmış müebbet yerine **14–21 yıl**, müebbet yerine **10–18 yıl** hapis verilir; diğer hâllerde ceza **dörtte birden dörtte üçe** kadar indirilir. Fail icra hareketlerinden **gönüllü vazgeçer** ya da kendi çabasıyla neticeyi önlerse teşebbüsten cezalandırılmaz; tamamlanan kısım ayrı bir suç oluşturuyorsa yalnız o suçtan sorumlu olur. Örneğin evin kapısını kırıp içeri girdikten sonra kendiliğinden hiçbir şey almadan çıkan kişi hırsızlığa teşebbüsten değil, **mala zarar verme ve konut dokunulmazlığını ihlalden** sorumlu olur. Kolluğun "neden vazgeçti" sorusunu tutanağa yazması bu yüzden önemlidir: polisin geldiğini görüp kaçmak **gönüllü** vazgeçme değildir.
+
+### Suça iştirak (m. 37–41)
+
+- **Faillik (m. 37):** Fiili birlikte gerçekleştirenlerin her biri **faildir**. Bir başkasını **araç olarak** kullanan da faildir; kusur yeteneği olmayanı (örneğin küçük çocuğu) araç olarak kullananın cezası üçte birden yarıya kadar artırılır.
+- **Azmettirme (m. 38):** Başkasını suç işlemeye azmettiren, işlenen suçun cezasıyla cezalandırılır. Üstsoy-altsoy nüfuzu kullanılarak azmettirmede ve **çocukların azmettirilmesinde** ceza üçte birden yarıya kadar artırılır. Azmettireni ortaya çıkaran fail veya suç ortağının cezası indirilebilir.
+- **Yardım etme (m. 39):** Suçu teşvik etmek, karar kuvvetlendirmek, sonradan yardım vaat etmek, yol göstermek, araç sağlamak veya icrayı kolaylaştırmak yardım etmedir. Yardım edene ağırlaştırılmış müebbet yerine 15–20 yıl, müebbet yerine 10–15 yıl verilir; diğer hâllerde ceza **yarı oranında indirilir** ve **8 yılı geçemez**.
+
+Fezlekede her şüphelinin **rolü** (fail, azmettiren, yardım eden) ayrı yazılmalıdır; çünkü cezayı bu nitelendirme belirler.
+
+### İçtima: zincirleme ve fikri içtima (m. 43–44)
+
+- **Zincirleme suç (m. 43):** Bir suç işleme kararının icrası kapsamında, **değişik zamanlarda** bir kişiye karşı **aynı suçun** birden fazla işlenmesinde **tek ceza** verilir ve ceza **dörtte birden dörtte üçe** kadar artırılır. Aynı suçun **tek fiille birden fazla kişiye** karşı işlenmesinde de aynı kural uygulanır. **Kasten öldürme, kasten yaralama, işkence ve yağmada** zincirleme suç hükmü **uygulanmaz**; her mağdur için ayrı ceza verilir.
+- **Fikri içtima (m. 44):** Tek fiille birden fazla **farklı** suç oluşursa kişi **en ağır cezayı** gerektiren suçtan cezalandırılır.
+
+### Dava zamanaşımı ve şikâyet süresi (m. 66, 73)
+
+| Suçun cezası (üst sınır) | Dava zamanaşımı |
+|---|---|
+| Ağırlaştırılmış müebbet | 30 yıl |
+| Müebbet | 25 yıl |
+| 20 yıldan aşağı olmamak üzere hapis | 20 yıl |
+| 5 yıldan fazla, 20 yıldan az hapis | 15 yıl |
+| 5 yıldan fazla olmamak üzere hapis veya adli para | 8 yıl |
+
+Süre belirlenirken suçun kanundaki cezasının **üst sınırı** esas alınır. 12–15 yaştakiler için sürelerin **yarısı**, 15–18 yaştakiler için **üçte ikisi** uygulanır. Zamanaşımı tamamlanan suçta suçun işlendiği günden, teşebbüste **son hareketin** yapıldığı günden başlar.
+
+**Şikâyete bağlı suçlarda** yetkili kişi fiili ve faili öğrendiği günden itibaren **altı ay** içinde şikâyette bulunmazsa soruşturma yapılamaz. Şikâyete bağlı **hakaret** suçunda bu süre her hâlde fiilin gerçekleştiği tarihten itibaren **iki yılı** geçemez (2024 değişikliği). İştirak hâlinde işlenen suçta sanıklardan biri hakkındaki **şikâyetten vazgeçme diğerlerini de kapsar**. Kolluk, şikâyete bağlı bir suçta müştekinin **şikâyetçi olup olmadığını** ve fiili **ne zaman öğrendiğini** mutlaka tutanağa geçirmelidir.
+
+:::ornek
+Gece bir iş yerinin kepengini levyeyle zorlayan iki kişi, kepeng aralandığı sırada devriye aracının sirenini duyunca kaçar ve kısa süre sonra yakalanır. Fezlekede olayın nitelendirilmesi bakımından hangisi doğrudur?
+
+A) Gönüllü vazgeçme olduğu için ceza verilmez.
+B) Fiil hırsızlığa teşebbüs niteliğindedir; vazgeçme polisin gelmesi gibi elde olmayan bir nedene dayandığından gönüllü değildir. İki kişi birlikte icra ettiğinden her biri faildir.
+C) Hırsızlık tamamlanmıştır.
+D) Yalnız kepengi zorlayan kişi sorumludur, diğeri yardım edendir.
+E) Teşebbüste ceza verilmez, yalnız mala zarar vermeden işlem yapılır.
+---
+**Cevap: B.** Kişiler suçu elverişli hareketlerle icraya başlamış, elinde olmayan bir nedenle (devriyenin gelmesi) tamamlayamamıştır; bu teşebbüstür (TCK m. 35). Gönüllü vazgeçme kişinin kendi iradesiyle vazgeçmesini gerektirir (m. 36). Fiili birlikte gerçekleştirenlerin her biri faildir (m. 37).
+:::
+
+:::dikkat Zincirleme suç her suçta uygulanmaz
+Aynı kişiyi farklı günlerde dövmek, kasten yaralama olduğu için zincirleme suç sayılmaz; her olay ayrı suçtur (TCK m. 43/3). Buna karşılık aynı kişiye karşı aynı karar kapsamında farklı günlerde yapılan hakaretler zincirleme suçtur.
+:::
+
+## 8. Sınav Stratejisi
 
 - **Fail kim?** İşkence, haksız arama, görevi kötüye kullanma, zimmet, irtikap ve m. 279 **yalnız kamu görevlisince** işlenir; eziyet, direnme, iftira, suç uydurma herkesçe işlenebilir.
 - **Süre ve oran soruları**: işkence 3–12 yıl (zamanaşımı yok), direnme 6 ay–3 yıl, haksız arama 3 ay–1 yıl, görevi kötüye kullanma 6 ay–2 yıl ve 3 ay–1 yıl, rüşvet 4–12 yıl, zimmet 5–12 yıl, infaz kurumuna haberleşme aracı 2–5 yıl.
