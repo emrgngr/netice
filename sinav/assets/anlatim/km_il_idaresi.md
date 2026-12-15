@@ -148,7 +148,67 @@ E) Yardım ancak İçişleri Bakanının onayıyla istenebilir.
 **Cevap: C.** m. 11/D'ye göre kuvvetin **çapını** birlik komutanı, **görevde kalış süresini** vali belirler. Acil durumlarda istek **sözlü** yapılabilir (A yanlış); istem **geciktirilmeksizin yerine getirilir** (B yanlış); ortak görevde komuta **askerî birliklerin en kıdemli komutanındadır** (D yanlış); valinin yardım istemesi Bakan onayına bağlı değildir (E yanlış).
 :::
 
-## 5. İlçe İdaresi ve Kaymakam (m. 27–40)
+## 5. Vali ile Şube Başkanları, Emre Aykırılık, Toplantı ve İdare Kurulları (m. 21–26, 57–65)
+
+Valinin kolluk üzerindeki yetkileri (m. 11) çoğu zaman tek başına okunur; oysa bu yetkiler, valinin il idare şube başkanlarıyla kurduğu hiyerarşik ilişkinin bir parçasıdır. **İl emniyet müdürü ve il jandarma komutanı da il idare şube başkanıdır**; dolayısıyla aşağıdaki hükümler kolluk amirlerinin valiyle ilişkisinin genel çerçevesini verir. Kolluğa özgü konularda m. 11'deki özel hükümler ve 2803, 3201 sayılı kanunlar ayrıca uygulanır.
+
+### Şube başkanlarının sorumluluğu ve bilgi verme ödevi (m. 21–22)
+
+İl idare şube başkanları, kendi şubelerine ait işlerin yürütülmesinden ve şubedeki personelin görevlerini **sürat ve intizamla** yapmasından **valiye karşı sorumludur**. Her şube başkanı mevzuatın verdiği görevleri ve valinin emirlerini yürütür, işler hakkında bilgi ve düşüncelerini zamanında bildirir ve **valinin istediği her türlü bilgiyi vermekle ödevlidir** (m. 21).
+
+Şube başkanları ve kaymakamlar mevzuatı uygularken tereddüt ettikleri noktaları **validen sorar** (istizan). Vali, konuyu ilgili şube başkanıyla görüşür; sonuca varamazsa **merciinden** (ilgili bakanlık) sorar ve gelecek cevaba göre işlem yapar (m. 22).
+
+### Hukuka aykırı bulunan emir (m. 23)
+
+m. 23, kolluk amirlerinin de sıkça karşılaştığı bir durumu düzenler: Şube başkanları ve kaymakamlar, valinin **re'sen** verdiği bir emri mevzuata aykırı bulurlarsa **durumu valiye yazarlar**. Vali emrin mevzuata uygun olduğunda **ısrar ederse**:
+
+1. Emri **yazılı** olarak verir,
+2. Aynı zamanda işi **ilgili mercie** (bakanlığa) yazar,
+3. **Cevap gelinceye kadar** valinin emri **valinin kendi sorumluluğu altında** uygulanır.
+
+Bu yapı, 657 sayılı Kanun m. 11 ve Anayasa m. 137'deki genel kuralla aynı mantıktadır: hukuka aykırı bulunan emir için itiraz edilir, amir yazılı olarak ısrar ederse emir yerine getirilir ve sorumluluk emri verene geçer. Ancak **konusu suç olan emir hiçbir surette yerine getirilmez**; bu istisna Anayasa m. 137/2'den gelir ve m. 23'teki usulle ortadan kalkmaz.
+
+:::dikkat
+**m. 23'teki "yazılı ısrar" bir sorumluluk aktarımıdır, suç işleme izni değildir.** Valinin bir toplantının dağıtılması yönündeki emrini mevzuata aykırı bulan il emniyet müdürü, itirazını yazıyla bildirir; vali yazılı ısrar ederse emir uygulanır ve sorumluluk valiye geçer. Fakat emir, örneğin gözaltındaki kişiye kötü muamele gibi **konusu suç** olan bir fiili içeriyorsa yazılı ısrar da onu meşru kılmaz; emri yerine getiren de sorumlu olur.
+:::
+
+### İl toplantıları ve teftiş (m. 24–26)
+
+- **Şube başkanları toplantısı (m. 24):** Vali, **yılda dört defadan az olmamak üzere**, idarede birlik, işlerin düzenlenmesi ve teşkilatın ahenkli çalışması için şube başkanlarını **heyet hâlinde** toplar. **Toplantıda alınan kararların yürütülmesi bütün idare şubeleri için mecburidir.** Toplantılara kaymakamlar, belediye, ticaret ve ziraat odası başkanları ve diğer ilgililer çağrılabilir. İl güvenlik toplantıları, asayiş koordinasyon toplantıları gibi uygulamalar bu genel yetkiye ve m. 11'e dayanır.
+- **Kaymakamlar toplantısı (m. 25):** Vali, ildeki hizmetlerin ahenkli yürütülmesi için kaymakamları **yılda bir defa** toplantıya çağırır; işler programlanır ve bir önceki yılın program sonuçları gözden geçirilir.
+- **Devir ve teftiş (m. 26):** Valiler her yıl ilin bütün ilçe ve bucaklarını, programa alınan köyleri ve il içindeki teşkilatı **teftiş eder**; yıl sonunda veya gerektiğinde **Cumhurbaşkanlığına ve ilgili bakanlıklara rapor** verir. Valinin il emniyet müdürlüğü ve il jandarma komutanlığı birimlerini denetlemesi bu genel teftiş yetkisinin kolluk alanındaki görünümüdür.
+
+### İl ve ilçe idare kurulları (m. 57–65)
+
+**İl idare kurulu**, valinin başkanlığında hukuk işleri müdürü, defterdar, millî eğitim, bayındırlık, sağlık ve sosyal yardım, tarım ve veteriner müdürlerinden oluşur; vali başkanlık için **vali yardımcısını** görevlendirebilir (m. 57). **İlçe idare kurulu**, kaymakamın başkanlığında yazı işleri müdürü, mal müdürü, hükümet tabibi, millî eğitim ve tarım müdürleri ile veterinerden oluşur (m. 58). Kurula dâhil olmayan şube başkanları kendi işlerine ait görüşmelerde **bilgi verir ve oya katılır** (m. 59). Bu nedenle il emniyet müdürü veya il jandarma komutanı, kolluğu ilgilendiren bir konunun görüşülmesinde kurula katılıp oy kullanabilir.
+
+İdare kurulları **idari, istişari ve kazai** olmak üzere üç tür karar alır (m. 60). Görüşme için **üye tam sayısının yarısından bir fazlası** hazır bulunmalıdır; oyların eşitliğinde **başkanın** bulunduğu taraf çoğunluk sayılır (m. 61). İlçe idare kurulu kararlarına karşı il idare kuruluna, il idare kurulu kararlarına karşı Danıştay Kanunu'na göre itiraz yolu öngörülmüştür (m. 65).
+
+:::ornek Örnek 4 — Vali emrine itiraz
+Vali, il jandarma komutanına, mevzuatta dayanağı bulunmadığını düşündüğü bir uygulama emri vermiştir. Komutan emrin mevzuata aykırı olduğu kanaatindedir; emrin konusu suç oluşturmamaktadır. 5442 sayılı Kanun m. 23'e göre süreç nasıl işler?
+
+A) Komutan emri yerine getirmeyip doğrudan bakanlığa başvurur
+B) Komutan durumu valiye yazar; vali ısrar ederse yazılı emir verir ve konuyu ilgili mercie bildirir; cevap gelinceye kadar emir valinin sorumluluğunda uygulanır
+C) Emir, il idare kurulu onaylayıncaya kadar uygulanmaz
+D) Komutan emri sözlü olarak reddeder ve sorumluluk ortadan kalkar
+E) Vali emri geri almak zorundadır
+---
+**Çözüm:** m. 23'e göre şube başkanı, aykırılığı **valiye yazar**. Vali ısrar ederse emri **yazılı** verir, aynı zamanda konuyu **ilgili mercie** yazar ve **cevap gelinceye kadar** emir **valinin sorumluluğunda** uygulanır. Konusu suç olan emirlerde ise Anayasa m. 137/2 gereği emir yerine getirilmez. **Doğru cevap: B.**
+:::
+
+:::ornek Örnek 5 — Şube başkanları toplantısı
+Bir ilde vali, takvim yılı içinde şube başkanlarını yalnızca iki kez heyet hâlinde toplamış; toplantıda alınan bir trafik denetim kararını bir kurum "bizi bağlamaz" diyerek uygulamamıştır. 5442 sayılı Kanun bakımından hangisi doğrudur?
+
+A) Vali yılda en az iki kez toplantı yapmakla yükümlüdür; karar yalnızca tavsiye niteliğindedir
+B) Toplantı yılda en az dört kez yapılmalıdır ve toplantı kararlarının yürütülmesi bütün idare şubeleri için mecburidir
+C) Toplantı kararları ancak il idare kurulu onayıyla bağlayıcı olur
+D) Toplantılara kaymakamlar katılamaz
+E) Toplantı kararları yalnızca kolluk birimlerini bağlar
+---
+**Çözüm:** m. 24'e göre vali şube başkanlarını **yılda dört defadan az olmamak üzere** toplar ve **alınan kararların yürütülmesi bütün idare şubeleri için mecburidir**. Kaymakamlar, belediye ve oda başkanları gibi ilgililer de çağrılabilir. **Doğru cevap: B.**
+:::
+
+## 6. İlçe İdaresi ve Kaymakam (m. 27–40)
 
 **İlçe genel idaresinin başı ve mercii kaymakamdır** (m. 27). Kaymakam ilçede **Cumhurbaşkanının idari yürütme vasıtasıdır** ve ilçenin genel idaresinden sorumludur. Bakanlıkların ilçe teşkilatı (adli ve askerî teşkilat hariç) kaymakamın emri altındadır; bu teşkilatların başındakiler **ilçe idare şube başkanlarıdır** (m. 28).
 
@@ -181,11 +241,13 @@ E) Yardım ancak İçişleri Bakanının onayıyla istenebilir.
 Vali kolluk personelinin il içinde yerini **resen** değiştirir ve bakanlığa bilgi verir (m. 11/Ç). Kaymakam ise bunu ancak **valinin tasvibiyle** yapabilir (m. 32/D). Olaylarda kaymakam askerî birlikten doğrudan kuvvet istemez; **valiye bilgi verip yardım ister** ve en yakın askerî komutanlara **haber verir** (m. 32/E).
 :::
 
-## 6. Bucak, Yaptırımlar ve Ek Hükümler
+## 7. Bucak, Yaptırımlar ve Ek Hükümler
 
 ### Bucak (m. 41–42)
 
 **Bucak**, coğrafya, ekonomi, güvenlik ve mahallî hizmet bakımlarından aralarında ilişki bulunan **kasaba ve köylerden** oluşan bir idare bölümüdür. **Bucak müdürü** bucakta en büyük hükûmet memuru ve temsilcisidir; bucağın genel idaresinden sorumludur ve kaymakamlıkla yazışır. Uygulamada bucak teşkilatı bugün yaygın değildir, ancak Kanun'daki yeri sınavlarda sorulabilir.
+
+**Bucakta güvenlik (m. 43–44):** Bucağın güven ve düzeninin korunmasından **bucak müdürü** sorumludur; suç işlenmesini önleyecek tedbirleri alır. **Genel ve özel kolluk kuvvetleri bucak müdürünün emri altındadır** ve aldıkları emri yerine getirmeye mecburdur (m. 43). Su baskını, yangın, deprem gibi afetlerde bucak müdürü durumu kaymakama bildirir ve gereken tedbirleri alır; silahlı ayaklanma veya kanunların yürütülmesine karşı koyma gibi olağanüstü olaylarda kolluk kuvvetlerini harekete geçirir, kaymakamı haberdar eder ve yardım ister. Kaymakamla haberleşme mümkün değilse **en yakın idare amirine** bildirir ve valiliğin haberdar edilmesini ister (m. 44).
 
 ### Mülki amir kararlarına aykırılık (m. 66)
 
@@ -200,7 +262,7 @@ Bu ayrım uygulamada önemlidir: örneğin bir valiliğin pandemi dönemindeki m
 
 Vali; **sivil hava meydanları, limanlar ve sınır kapılarında** güvenliğin sağlanması, giriş-çıkış hizmetlerinin düzenli yürütülmesi ve kuruluşlar arası koordinasyon için gerekli önlemleri alır ve bu yerlerde **mülki idare amiri** görevlendirir; yetkilerinin tamamını veya bir kısmını ona devredebilir. Buralardaki kuruluşlar görevli mülki amire karşı sorumludur. Görevli mülki amir genel güvenlik ve kamu düzeni için gerekli gördüğünde binaları, uçakları, gemileri, araçları, yolcuları ve personeli **yazılı arama emriyle** aratabilir; ivedi durumlarda sözlü emir derhâl uygulanır ve sonra yazıyla teyit edilir. Bu personele **uyarma ve kınama** cezası verebilir. Ek m. 2'ye göre BTK, afet ve acil durumlarda ve 112 çağrılarında valiliğin ihtiyaç duyduğu **telefon abone ve konum bilgilerini** gecikmeksizin sağlar.
 
-:::ornek Örnek 4 — m. 66
+:::ornek Örnek 6 — m. 66
 Kentte başlayan toplumsal olaylar üzerine vali, bir meydanda toplanmayı yasaklayan kararı usulüne göre ilan etmiştir. Karara rağmen meydanda toplanan kişiler hakkında 5442 sayılı Kanun'a göre hangi yaptırım uygulanır?
 A) Yalnız uyarı
 B) Kabahatler Kanunu m. 32'ye göre idari para cezası
@@ -211,7 +273,7 @@ E) Hiçbir yaptırım uygulanmaz
 **Cevap: C.** m. 66/1'in ikinci cümlesine göre **toplumsal olayların baş göstermesi** hâlinde **valinin** kamu düzeni için aldığı ve ilan ettiği karara aykırı davrananlar **3 aydan 1 yıla kadar hapis** cezasıyla cezalandırılır. Toplumsal olay olmaksızın mülki amir kararlarına aykırılıkta ise Kabahatler Kanunu m. 32 uygulanır (B).
 :::
 
-:::ornek Örnek 5 — Vali ve kaymakam
+:::ornek Örnek 7 — Vali ve kaymakam
 Aşağıdaki eşleştirmelerden hangisi 5442 sayılı Kanun'a göre **yanlıştır**?
 A) Vali — İldeki genel ve özel kolluğun amiri
 B) Kaymakam — Kolluk mensuplarına uyarma ve kınama cezası
@@ -222,7 +284,7 @@ E) Kaymakam — Her yıl bütün bucakları ve köylerin en az yarısını tefti
 **Cevap: D.** m. 32/D'ye göre kaymakam ilçe kolluk mensuplarının yerini **valinin tasvibiyle** değiştirebilir. Vali kolluğun amiridir (A, m. 11/A); kaymakam uyarma ve kınama verir (B, m. 31/I); vali 5 güne kadar aylıktan kesme verebilir (C, m. 13/C); kaymakamın yıllık teftiş görevi m. 36'dadır (E).
 :::
 
-## 7. Sınav Stratejisi
+## 8. Sınav Stratejisi
 
 - Türkiye **il → ilçe → bucak**; il ve ilçe kurma **kanun**, bucak ve sınır **Cumhurbaşkanı**, köy adı ve birleştirme **İçişleri Bakanlığı**.
 - İl idaresi **yetki genişliği** esasına dayanır; il genel idaresinin başı **vali**; yargı ve askerî teşkilat valinin emri dışında.
