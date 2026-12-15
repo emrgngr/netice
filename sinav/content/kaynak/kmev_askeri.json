@@ -780,7 +780,7 @@
      "l": 2
     },
     {
-     "q": "Bir astsubay, aynı birlikte görevli olan ama kendisine amir olmayan bir üstçavuşa saygısızlık etmiş; ertesi hafta başka bir astsubay ise doğrudan bağlı olduğu tabur komutanına saygısızlık etmiştir. Bu iki fiilin cezaları sırasıyla hangisidir?",
+     "q": "Astsubay Çavuş Ali, aynı birlikte görevli olan, kendisinden rütbece büyük ama amiri olmayan bir astsubay üstçavuşa hizmet sırasında saygısızlık etmiş; ertesi hafta başka bir astsubay ise doğrudan bağlı olduğu tabur komutanına hizmet sırasında saygısızlık etmiştir. Bu iki fiilin cezaları sırasıyla hangisidir?",
      "o": [
       "Hizmete kısmi süreli devam – aylıktan kesme",
       "Uyarma – kınama",
@@ -1209,7 +1209,7 @@
      "l": 3
     },
     {
-     "q": "Lojistik deposunda görevli Astsubay Çavuş Burcu’nun, ihtiyaç olmadığı hâlde birlik malzemelerini sürekli fazla talep edip kullanılmadan bozulmalarına yol açtığı tespit edilmiştir. Fiil başka bir disiplinsizlik oluşturmuyorsa 6413 sayılı Kanun’daki sıralamaya göre bu davranış hangi cezayı gerektiren disiplinsizlik grubundadır?",
+     "q": "Lojistik deposunda görevli Astsubay Çavuş Burcu’nun, birlikçe belirlenen tasarruf tedbirlerine uymayarak ihtiyaç olmadığı hâlde kırtasiye ve sarf malzemesini sürekli fazla talep edip gereksiz yere tükettiği tespit edilmiştir. Fiil başka bir disiplinsizlik oluşturmuyorsa 6413 sayılı Kanun’daki sıralamaya göre bu davranış hangi cezayı gerektiren disiplinsizlik grubundadır?",
      "o": [
       "Uyarma",
       "Hizmet yerini terk etmeme",
@@ -1218,8 +1218,9 @@
       "Aylıktan kesme"
      ],
      "a": 0,
-     "e": "Kamu kaynaklarını gereksiz tüketmek anlamına gelen israf, Kanun’da uyarma cezasını gerektiren disiplinsizlikler arasında sayılmıştır. Fiil zimmet veya kasıtlı zarar gibi başka bir suç ya da daha ağır bir disiplinsizlik oluşturursa o hükümler ayrıca değerlendirilir.",
-     "l": 1
+     "e": "Yetkili makamlarca belirlenen tasarruf tedbirlerine uymamak veya kamu kaynağını harcamada makul özeni göstermemek anlamına gelen israf, Kanun’da uyarma cezasını gerektiren disiplinsizlikler arasında sayılmıştır. Fiil zimmet veya kasıtlı zarar gibi başka bir suç ya da daha ağır bir disiplinsizlik oluşturursa o hükümler ayrıca değerlendirilir; örneğin hizmete tahsisli eşyanın kasıt, ihmal veya tedbirsizlikle kaybı ya da hasarı hizmet yerini terk etmeme cezasını gerektirir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 15.",
+     "l": 1,
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 15"
     },
     {
      "q": "Bir tatbikat görevinden dönen Astsubay Çavuş Erdem, görev sonucu hakkında amirine hiçbir bilgi vermeden doğrudan lojmanına gitmiştir. Başka bir hâl yoksa 6413 sayılı Kanun’a göre bu fiil hangi cezayı gerektirir?",
@@ -1245,7 +1246,8 @@
      ],
      "a": 2,
      "e": "Askerî eşya ve malzemeyi amacına uygun kullanmamak, Kanun’da kınama cezasını gerektiren disiplinsizlikler arasındadır. Fiil hırsızlık, zimmet veya ağır zarar gibi başka sonuçlar doğurursa adli ve daha ağır disiplin hükümleri ayrıca uygulanır.",
-     "l": 2
+     "l": 2,
+     "sil": true
     },
     {
      "q": "Astsubay Kıdemli Çavuş Hüseyin, birliğin yeni nöbet düzenini görevle ilgisi olmayan sivil arkadaşlarına ayrıntılı biçimde anlatmıştır. Bilgi gizli nitelikte değilse 6413 sayılı Kanun’a göre bu davranış hangi disiplinsizlik kavramına girer?",
@@ -1296,7 +1298,7 @@
       "Kınama cezasını gerektiren meslek etiğine aykırılık"
      ],
      "a": 2,
-     "e": "Personel arasında dil, ırk, memleket gibi sebeplerle ayrım yapmak, Kanun’da aylıktan kesme cezasını gerektiren disiplinsizlikler arasında yer alır. Görev dağılımı amirin takdirinde olsa da bu takdir ayrımcılık yasağıyla sınırlıdır.",
+     "e": "Görevdeyken dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle (memleket ayrımı da bu niteliktedir) ayrım yaparak işlem tesis etmek ve görev yerinde huzursuzluğa yol açmak, Kanun’da aylıktan kesme cezasını gerektiren disiplinsizlikler arasında yer alır. Görev dağılımı amirin takdirinde olsa da bu takdir ayrımcılık yasağıyla sınırlıdır.",
      "l": 3
     },
     {
@@ -1744,9 +1746,9 @@
       "Verilemez; barışta oda hapsi yalnız karasuları dışındaki gemilerde mümkündür"
      ],
      "a": 4,
-     "e": "Oda hapsi barış zamanında yalnız Türk karasuları dışındaki gemilerde ve orada işlenen ilgili disiplinsizlikler için verilebilir; seferberlik ve savaş zamanında ise daha geniş uygulanır. Serdar karadaki bir birlikte görevli olduğundan ve barış dönemi olduğundan oda hapsi verilemez; fiile uygun ceza hizmet yerini terk etmemedir. Dört ila on gün süresi oda hapsine değil hizmet yerini terk etmemeye ilişkindir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 13.",
+     "e": "Oda hapsi barış zamanında yalnız Türk karasuları dışındaki gemilerde ve orada işlenen ilgili disiplinsizlikler için verilebilir; seferberlik ve savaş zamanında ise daha geniş uygulanır. Serdar karadaki bir birlikte görevli olduğundan ve barış dönemi olduğundan oda hapsi verilemez; fiile uygun ceza hizmet yerini terk etmemedir. Dört ila on gün süresi oda hapsine değil hizmet yerini terk etmemeye ilişkindir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 12.",
      "l": 2,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 13"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 12"
     },
     {
      "q": "Seferberlik ilan edilmiş bir dönemde Astsubay Çavuş Taylan, normalde uyarma gerektiren bir disiplinsizlik işlemiştir. Disiplin amiri Taylan’a oda hapsi verip veremeyeceğini araştırmaktadır. 6413 sayılı Kanun’a göre hangisi doğrudur?",
@@ -1758,9 +1760,9 @@
       "Oda hapsini seferberlikte yalnız yüksek disiplin kurulu verir"
      ],
      "a": 0,
-     "e": "Kanun’a göre oda hapsi seferberlik ve savaş zamanında bütün disiplinsizlikler için disiplin amirlerince verilebilir; hizmet yerini terk etmemeyi gerektiren hâllerde ise disiplin kurulları on ila otuz gün oda hapsi verebilir. Barıştaki gemi sınırı seferberlikte geçerli değildir. Bu nedenle uyarma gerektiren bir fiil için dahi amir oda hapsi verebilir; yüksek disiplin kurulu yalnız ayırma cezası için yetkilidir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 13.",
+     "e": "Kanun’a göre oda hapsi seferberlik ve savaş zamanında bütün disiplinsizlikler için disiplin amirlerince verilebilir; hizmet yerini terk etmemeyi gerektiren hâllerde ise disiplin kurulları on ila otuz gün oda hapsi verebilir. Barıştaki gemi sınırı seferberlikte geçerli değildir. Bu nedenle uyarma gerektiren bir fiil için dahi amir oda hapsi verebilir; yüksek disiplin kurulu yalnız ayırma cezası için yetkilidir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 12.",
      "l": 3,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 13"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 12"
     },
     {
      "q": "Sözleşmeli Er Koray hakkında yüksek disiplin kurulunca Silahlı Kuvvetlerden ayırma cezası verilmiştir. Bu cezanın Koray bakımından sonucu hangisidir?",
@@ -1805,7 +1807,7 @@
      "k": "6413 sayılı TSK Disiplin Kanunu m. 13"
     },
     {
-     "q": "Astsubay Çavuş Fikret, iki yıl önce kınama cezası aldığı disiplinsizliğin aynısını on dokuz ay sonra yeniden işlemiştir. Başka bir hâl yoksa 6413 sayılı Kanun’a göre hangi ceza verilir?",
+     "q": "Astsubay Çavuş Fikret, kınama cezası aldığı bir disiplinsizliğin aynısını, bu cezayı almasından on dokuz ay sonra yeniden işlemiştir. Başka bir hâl yoksa 6413 sayılı Kanun’a göre hangi ceza verilir?",
      "o": [
       "Kınama",
       "Uyarma",
@@ -2012,10 +2014,11 @@
      "a": 2,
      "e": "Personeli birbirine karşı kışkırtmak ve tahrik etmek, Kanun’da hizmet yerini terk etmeme cezasını gerektiren disiplinsizlikler arasında yer alır. Birlik içinde huzuru ve birlikte çalışma ortamını bozan bu davranış, sıradan bir nezaketsizlikten daha ağır kabul edilir. Yunus’un bilerek iki personeli kavgaya kışkırtması tahrik fiilidir; kavga gerçekleşmişse kavgaya katılanlar da ayrıca aynı ceza grubundaki kavga disiplinsizliğinden sorumlu tutulur. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 19.",
      "l": 3,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 19"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 19",
+     "sil": true
     },
     {
-     "q": "Askerî lojman sosyal tesisinde, aralarında para koyarak iskambil kâğıdıyla kumar oynarken yakalanan Astsubay Kıdemli Çavuş Bekir hakkında, fiil suç oluşturmuyorsa ve başka hâl yoksa hangi ceza verilir?",
+     "q": "Kışla içindeki astsubay gazinosunda, aralarında para koyarak iskambil kâğıdıyla kumar oynarken yakalanan Astsubay Kıdemli Çavuş Bekir hakkında, fiil suç oluşturmuyorsa ve başka hâl yoksa hangi ceza verilir?",
      "o": [
       "Uyarma",
       "Kınama",
@@ -2024,7 +2027,7 @@
       "Hizmet yerini terk etmeme"
      ],
      "a": 4,
-     "e": "Askerî mahallerde kumar oynamak veya oynatmak, Kanun’da hizmet yerini terk etmeme cezasını gerektiren disiplinsizlikler arasında sayılmıştır. Lojman sosyal tesisi askerî mahal niteliğinde olduğundan Bekir’in fiili bu kapsama girer. Bunu, üniformayla kumarhaneye girmekle karıştırmamak gerekir: o fiil aylıktan kesme gerektirir ve askerî mahal dışındaki yerlerle ilgilidir. Fiil ayrıca kumar oynatma gibi bir suç oluşturuyorsa adli süreç bağımsız yürür. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 19.",
+     "e": "Askerî mahal içinde kumar oynamak, Kanun’da hizmet yerini terk etmeme cezasını gerektiren disiplinsizlikler arasında sayılmıştır. Kışla içindeki gazino askerî mahal olduğundan Bekir’in fiili bu kapsama girer. Bunu, üniformayla kumarhaneye girmekle karıştırmamak gerekir: o fiil aylıktan kesme gerektirir ve askerî mahal dışındaki yerlerle ilgilidir. Fiil ayrıca kumar oynatma gibi bir suç oluşturuyorsa adli süreç bağımsız yürür. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 19.",
      "l": 3,
      "k": "6413 sayılı TSK Disiplin Kanunu m. 19"
     },
@@ -2192,9 +2195,9 @@
       "Subaylar için sayılan disiplinsizlikler öğrencilere aynen uygulanır"
      ],
      "a": 0,
-     "e": "Kanun, askerî öğrencilere verilecek cezaları (kınama ve izinsizlik) kendisi belirler; ancak öğrencilere özgü disiplinsizlikler, disiplin puanları ve öğrenci disiplin kurullarının oluşum ve çalışma esasları yönetmelikle düzenlenir. Öğrenci hayatının kendine özgü yapısı bu ayrıntının yönetmeliğe bırakılmasını gerektirmiştir. YÖK’ün sivil öğrenci disiplin düzenlemesi askerî öğrencilere uygulanmaz; okul komutanının sözlü takdiri de yeterli dayanak değildir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 24.",
+     "e": "Kanun, askerî öğrencilere verilecek cezaları (kınama ve izinsizlik) kendisi belirler; ancak öğrencilere özgü disiplinsizlikler, disiplin puanları ve öğrenci disiplin kurullarının oluşum ve çalışma esasları yönetmelikle düzenlenir. Öğrenci hayatının kendine özgü yapısı bu ayrıntının yönetmeliğe bırakılmasını gerektirmiştir. YÖK’ün sivil öğrenci disiplin düzenlemesi askerî öğrencilere uygulanmaz; okul komutanının sözlü takdiri de yeterli dayanak değildir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 23.",
      "l": 2,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 24"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 23"
     },
     {
      "q": "Er Serdar, disiplin amirinden iki hafta sonu izinsizlik cezası almıştır. Bu cezanın içeriği aşağıdakilerden hangisidir?",
@@ -2206,9 +2209,9 @@
       "Serdar’ın hafta sonu tatilinden yararlandırılmaması"
      ],
      "a": 4,
-     "e": "Erbaş ve erlere verilen izinsizlik cezası, cezalının hafta sonu tatilinden yararlandırılmaması, yani çarşı iznine çıkarılmamasıdır. Nöbetçili odada tutulma oda hapsinin, günlük hizmetten uzaklaştırılma hizmetten menin içeriğidir. Askerlik süresine ekleme yalnız hizmetten men ve oda hapsi cezalarında söz konusudur; izinsizlik askerlik süresini uzatmaz. Bu nedenle Serdar’ın terhis tarihi değişmez. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 25.",
+     "e": "Erbaş ve erlere verilen izinsizlik cezası, cezalının hafta sonu tatilinden yararlandırılmaması, yani çarşı iznine çıkarılmamasıdır. Nöbetçili odada tutulma oda hapsinin, günlük hizmetten uzaklaştırılma hizmetten menin içeriğidir. Askerlik süresine ekleme yalnız hizmetten men ve oda hapsi cezalarında söz konusudur; izinsizlik askerlik süresini uzatmaz. Bu nedenle Serdar’ın terhis tarihi değişmez. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 25, 26.",
      "l": 1,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 25"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 25, 26"
     },
     {
      "q": "Barış zamanında Ege’deki bir kara birliğinde görevli Er Nail, nöbet sırasında uyuduğu için disiplin amirince oda hapsi cezası almıştır. Bu ceza hakkında hangisi doğrudur?",
@@ -2220,9 +2223,9 @@
       "Ceza hukuka uygundur; uyuma fiili için Kanun özel olarak oda hapsi öngörür"
      ],
      "a": 2,
-     "e": "Erbaş ve erlere verilen cezalar izinsizlik, ilave hizmet yükleme, oda hapsi ve hizmetten mendir. Ancak oda hapsi, subaylardaki gibi erbaş ve erler için de seferberlik ve savaş zamanında ya da barışta Türk karasuları dışındaki gemilerde uygulanabilir. Nail barış zamanında karadaki bir birlikte bulunduğundan oda hapsi verilemez. Nöbette uyuma ayrıca 1632 sayılı Kanun bakımından suç olarak değerlendirilebilir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 25.",
+     "e": "Erbaş ve erlere verilen cezalar izinsizlik, ilave hizmet yükleme, oda hapsi ve hizmetten mendir. Ancak oda hapsi, subaylardaki gibi erbaş ve erler için de seferberlik ve savaş zamanında ya da barışta Türk karasuları dışındaki gemilerde uygulanabilir. Nail barış zamanında karadaki bir birlikte bulunduğundan oda hapsi verilemez. Nöbette uyuma ayrıca 1632 sayılı Kanun bakımından suç olarak değerlendirilebilir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 25, 26.",
      "l": 3,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 25"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 25, 26"
     },
     {
      "q": "Barış zamanında Er Cemal’e disiplin amirince ilave hizmet yükleme cezası verilmiştir. Bölük komutanı cezayı, Cemal’in normal nöbetine ek olarak gece nöbeti ve depo temizliği vererek uygulatmaktadır. Hangisi doğrudur?",
@@ -2234,9 +2237,9 @@
       "İlave hizmet için süre sınırı yoktur, komutan dilediği kadar görev verebilir"
      ],
      "a": 1,
-     "e": "İlave hizmet yükleme, erbaş ve erin nöbet dâhil askerî hizmetlerde günde en fazla sekiz saat görevlendirilmesidir. Kanun ayrıca ilave hizmet yükleyen cezalarda kamu veya hizmet yararına olmayan keyfî görevler verilemeyeceğini öngörür. Bu nedenle nöbet ve depo temizliği gibi askerî hizmetler, günlük sekiz saat sınırı aşılmamak kaydıyla verilebilir. Komutanın sınırsız görev vermesi veya kişisel işler yaptırması hukuka aykırı olurdu. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 4, 25.",
+     "e": "İlave hizmet yükleme, erbaş ve erin nöbet dâhil askerî hizmetlerde günde en fazla sekiz saat görevlendirilmesidir. Kanun ayrıca ilave hizmet yükleyen cezalarda kamu veya hizmet yararına olmayan keyfî görevler verilemeyeceğini öngörür. Bu nedenle nöbet ve depo temizliği gibi askerî hizmetler, günlük sekiz saat sınırı aşılmamak kaydıyla verilebilir. Komutanın sınırsız görev vermesi veya kişisel işler yaptırması hukuka aykırı olurdu. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 4, 26.",
      "l": 2,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 4, 25"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 4, 26"
     },
     {
      "q": "Er Kazım’ın dolabında yapılan aramada uyuşturucu madde bulunmuş; Kazım’ın bu maddeyi kullandığına dair delil elde edilememiştir. 6413 sayılı Kanun’a göre disiplin yönünden hangisi doğrudur?",
@@ -2248,9 +2251,9 @@
       "Yalnız adli işlem yapılır, disiplin işlemi adli kararın sonucuna bağlıdır"
      ],
      "a": 0,
-     "e": "Kanun’un ek maddesine göre uyuşturucu veya uyarıcı madde kullanan, bulunduran, başkasına veren veya kullanmaya özendiren erbaş ve erlere disiplin kurullarınca yirmi ila kırk gün hizmetten men cezası verilir. Yaptırım yalnız kullanmaya bağlı değildir; bulundurma da tek başına yeterlidir. Adli soruşturma disiplin işlemini beklemeye almaz. Ayırma cezası yükümlü erbaş ve erler için öngörülmüş bir ceza değildir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. ek 1.",
+     "e": "Kanun’un ek maddesine göre uyuşturucu veya uyarıcı madde kullanan, bulunduran, başkasına veren veya kullanmaya özendiren erbaş ve erlere disiplin kurullarınca yirmi ila kırk gün hizmetten men cezası verilir. Yaptırım yalnız kullanmaya bağlı değildir; bulundurma da tek başına yeterlidir. Adli soruşturma disiplin işlemini beklemeye almaz. Ayırma cezası yükümlü erbaş ve erler için öngörülmüş bir ceza değildir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu ek m. 1.",
      "l": 3,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. ek 1"
+     "k": "6413 sayılı TSK Disiplin Kanunu ek m. 1"
     },
     {
      "q": "Yedek Asteğmen Tarkan’a seferberlik döneminde gemide oda hapsi cezası verilmiştir. Bu cezanın Tarkan’ın askerlik süresine etkisi hakkında hangisi doğrudur?",
@@ -2346,9 +2349,9 @@
       "Yalnız garnizon komutanlıklarında"
      ],
      "a": 3,
-     "e": "Kanun’a göre disiplin kurulları en az tugay ve deniz ile hava kuvvetlerindeki eşidi seviyesindeki komutanlıklarda kurulur; ihtiyaç hâlinde daha alt birliklerde de kurulabilir. Kuvvet komutanlıkları ve MSB’de ise ayırma cezasını veren yüksek disiplin kurulları ile general ve amirallere ilişkin kurul yer alır. Her bölükte kurul kurulması öngörülmemiştir; garnizon komutanlığı da kurul seviyesi için ölçüt değildir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 33.",
+     "e": "Kanun’a göre disiplin kurulları en az tugay ve deniz ile hava kuvvetlerindeki eşidi seviyesindeki komutanlıklarda kurulur; ihtiyaç hâlinde daha alt birliklerde de kurulabilir. Kuvvet komutanlıkları ve MSB’de ise ayırma cezasını veren yüksek disiplin kurulları ile general ve amirallere ilişkin kurul yer alır. Her bölükte kurul kurulması öngörülmemiştir; garnizon komutanlığı da kurul seviyesi için ölçüt değildir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 32.",
      "l": 1,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 33"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 32"
     },
     {
      "q": "Bir astsubay hakkında disiplin kuruluna sevk gerektiren bir disiplinsizliği 3 Mart’ta öğrenen tabur komutanının, sevk evrakını disiplin subaylığına en geç ne zamana kadar göndermesi gerekir?",
@@ -2365,7 +2368,7 @@
      "k": "6413 sayılı TSK Disiplin Kanunu m. 37"
     },
     {
-     "q": "Disiplin kurulunda bir astsubay hakkında yapılan oylamada başkan aylıktan kesme yerine on gün, subay üye altı gün, astsubay üye dört gün hizmet yerini terk etmeme önermiştir. Kurul kararı hangisi olur?",
+     "q": "Disiplin kurulunda bir astsubay hakkında yapılan oylamada başkan on gün, subay üye altı gün, astsubay üye dört gün hizmet yerini terk etmeme önermiştir. Kurul kararı hangisi olur?",
      "o": [
       "On gün hizmet yerini terk etmeme",
       "Altı gün hizmet yerini terk etmeme",
@@ -2556,9 +2559,9 @@
       "Bir yıl"
      ],
      "a": 4,
-     "e": "Kanun, zorunlu hâllerde disiplin cezalarının yerine getirilmesinin ertelenebileceğini öngörür; ancak erteleme süresi cezanın kesinleşmesinden itibaren en fazla bir yıldır. Bu sınır, cezanın anlamını yitirecek kadar geç uygulanmasını önler. Bir ay ve altı ay süreleri zamanaşımı kurallarında geçtiği için karıştırılabilir; iki yıl ise amir ve kurul cezalarında fiilden itibaren işleyen üst zamanaşımı süresidir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 41.",
+     "e": "Kanun, zorunlu hâllerde disiplin cezalarının yerine getirilmesinin ertelenebileceğini öngörür; ancak erteleme süresi cezanın kesinleşmesinden itibaren en fazla bir yıldır. Bu sınır, cezanın anlamını yitirecek kadar geç uygulanmasını önler. Bir ay ve altı ay süreleri zamanaşımı kurallarında geçtiği için karıştırılabilir; iki yıl ise amir ve kurul cezalarında fiilden itibaren işleyen üst zamanaşımı süresidir. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 44.",
      "l": 1,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 41"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 44"
     },
     {
      "q": "Disiplin cezalarının personelin kariyerine etkisi bakımından 6413 sayılı Kanun’daki düzenleme hangisidir?",
@@ -3020,7 +3023,8 @@
      "a": 1,
      "e": "Verilen görevleri yerine getirmede kayıtsızlık göstermek, Kanun’da uyarma cezasını gerektiren disiplinsizlikler arasında sayılmıştır. Hasan’ın fiili kasıt veya zarar içermeyen, özensiz ve geç yapılmış bir görevdir; bu nedenle ceza merdiveninin ilk basamağı uygundur. Görevle ilgili yalan söylemek aylıktan kesme, emre itaatsizlik ise hizmet yerini terk etmeme gerektirirdi. Sayım tutanağını kasten gerçeğe aykırı düzenleseydi suç gündeme gelirdi. Dayanak: 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu m. 15.",
      "l": 1,
-     "k": "6413 sayılı TSK Disiplin Kanunu m. 15"
+     "k": "6413 sayılı TSK Disiplin Kanunu m. 15",
+     "sil": true
     },
     {
      "q": "Kara Kuvvetlerinde görevli Sözleşmeli Er Kadir ile askerlik yükümlülüğünü yerine getiren Er Musa aynı disiplinsizliği işlemiştir. Disiplin amiri her ikisine de aylıktan kesme cezası vermek istemektedir. 6413 sayılı Kanun’a göre hangisi doğrudur?",
@@ -3699,7 +3703,7 @@
       "Bakan onayıyla her zaman istifa edebilir"
      ],
      "a": 1,
-     "e": "Muvazzaf subay ve astsubaylar nasıp tarihinden itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez. 2014’ten 2026’ya yaklaşık on bir buçuk yıl geçmiştir; istifa ayı (ocak) uygun olsa da hizmet şartı eksiktir.",
+     "e": "Muvazzaf subay ve astsubaylar nasıp tarihinden itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez. 2014’ten 2026’ya on bir yıl ve birkaç ay geçmiştir; istifa ayı (ocak) uygun olsa da hizmet şartı eksiktir.",
      "l": 2
     },
     {
@@ -3708,12 +3712,13 @@
       "Hizmet süresi yeterli olduğundan talep hemen kabul edilir",
       "Talep temmuz ayında kendiliğinden işleme konur",
       "Astsubaylarda istifa için ay sınırı yoktur",
-      "İstifa yalnız ocak ve şubat aylarında istenebileceği için talep bu ayda işleme konamaz",
+      "Talep, kuvvet komutanı hizmet gerekleri bakımından uygun görmedikçe kabul edilemez",
       "İstifa talebi emeklilik talebine dönüştürülür"
      ],
      "a": 3,
-     "e": "On beş yıllık hizmet şartı sağlanmış olsa da istifa hakkını kazananlar istifalarını ocak ve şubat aylarında isteyebilir. Temmuz ve ağustos ayları yalnız emeklilik için öngörülmüştür.",
-     "l": 2
+     "e": "On beş yıllık hizmet şartı sağlanmış olsa da istifa hakkını kazananlar istifalarını kural olarak ocak ve şubat aylarında isteyebilir. Bu aylar dışındaki istifa istemleri ancak ilgili kuvvet komutanının hizmet gerekleri bakımından uygun görmesi hâlinde kabul edilebilir; bu nedenle mayıs ayındaki talep kendiliğinden kabul edilmez. Temmuz ve ağustos ayları yalnız emeklilik için öngörülmüştür. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 112, 116.",
+     "l": 2,
+     "k": "926 sayılı TSK Personel Kanunu m. 112, 116"
     },
     {
      "q": "Emeklilik hakkını kazanan Yarbay Nuri, emeklilik talebini temmuz ayında vermiştir. 926 sayılı Kanun’a göre bu talep hakkında hangisi doğrudur?",
@@ -4333,11 +4338,12 @@
       "Ağustosta yalnızca istifa isteyebilir; emeklilik yalnız ocakta istenir.",
       "Ay sınırlaması yalnızca subaylar için geçerlidir, astsubaylar her ay ayrılabilir.",
       "Ağustos ayında hem emeklilik hem de istifa talebinde bulunabilir.",
-      "Emeklilik isteyebilir, istifa isteyemez."
+      "Emeklilik isteyebilir; istifayı ise kural olarak isteyemez."
      ],
      "a": 4,
-     "e": "Emeklilik hakkını kazananlar ocak, şubat, temmuz veya ağustos aylarında emekliliklerini isteyebilir; istifa ise yalnızca ocak ve şubat aylarında istenebilir. Bu sınırlar subay ve astsubaylar için aynıdır.",
-     "l": 3
+     "e": "Emeklilik hakkını kazananlar ocak, şubat, temmuz veya ağustos aylarında emekliliklerini isteyebilir; istifa ise yalnızca ocak ve şubat aylarında istenebilir. Bu aylar dışındaki istifa istemleri ise ancak ilgili kuvvet komutanının hizmet gerekleri bakımından uygun görmesi hâlinde kabul edilebilir. Bu sınırlar subay ve astsubaylar için aynıdır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 8, 116.",
+     "l": 3,
+     "k": "926 sayılı TSK Personel Kanunu m. 8, 116"
     },
     {
      "q": "Hava Kuvvetlerinde görev yapan ve albaylıktan bir üst rütbeye terfi eden bir subayın taşıyacağı rütbe unvanı hangisidir?",
@@ -4809,7 +4815,8 @@
      "a": 0,
      "e": "Normal bekleme süresi, bir üst rütbeye terfi için bulunulan rütbede geçirilmesi gereken süredir. Kanun’da tuğgeneral, tümgeneral ve korgeneral ile deniz karşılıkları için dörder yıllık süre öngörülmüştür. Orgeneral ve oramiral olağan terfi sisteminin en üst rütbesidir; bunun üstündeki mareşal ve büyükamiral rütbeleri bekleme süresiyle değil, savaşta olağanüstü yararlık hâlinde kanunla verildiğinden orgeneral için bekleme süresi düzenlenmemiştir. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 29, 30.",
      "l": 2,
-     "k": "926 sayılı TSK Personel Kanunu m. 29, 30"
+     "k": "926 sayılı TSK Personel Kanunu m. 29, 30",
+     "sil": true
     },
     {
      "q": "15 Ocak tarihinde yedek subay okulunu bitirerek asteğmen nasbedilen bir subay, normal bekleme süresine göre en erken hangi tarihte teğmenliğe terfi edebilir?",
@@ -4991,7 +4998,8 @@
      "a": 4,
      "e": "Kanun’a göre karargâh subaylığı eğitimi 1 yıl, komuta ve kurmay eğitimi ayrıca 1 yıl, doktora 2 yıl, doçentlik ayrıca 1 yıl kıdem kazandırır; bunlara bir yıllık üstün başarı kıdemi de eklenince toplam 6 yıla ulaşılır. Ancak 36. maddedeki kıdemler ile 38. maddedeki üstün başarı kıdemlerinin toplamı beş yılı geçemez. Bu nedenle Cemil en fazla 5 yıl kıdemden yararlanır. 6 seçeneği üst sınırı unutan adaylar içindir. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 31, 36.",
      "l": 3,
-     "k": "926 sayılı TSK Personel Kanunu m. 31, 36"
+     "k": "926 sayılı TSK Personel Kanunu m. 31, 36",
+     "sil": true
     },
     {
      "q": "Millî Savunma Üniversitesi harp enstitülerinde sırasıyla karargâh subaylığı, komuta ve kurmay ile müşterek komuta ve kurmay eğitimlerinin tamamını bitiren bir subaya bu eğitimler nedeniyle toplam kaç yıl kıdem verilir?",
@@ -5078,7 +5086,7 @@
      "k": "926 sayılı TSK Personel Kanunu m. 36"
     },
     {
-     "q": "30 Ağustos 2011’de harp okulundan teğmen olarak nasbedilen ve bu tarihten beri kesintisiz fiilen hizmet eden Binbaşı Okan istifa etmek istemektedir. 926 sayılı Kanun’a göre en erken hangi tarihte istifasını isteyebilir?",
+     "q": "30 Ağustos 2011’de harp okulundan teğmen olarak nasbedilen ve bu tarihten beri kesintisiz fiilen hizmet eden Binbaşı Okan istifa etmek istemektedir. 926 sayılı Kanun’a göre istifasını kural olarak en erken hangi ayda isteyebilir?",
      "o": [
       "Eylül 2026",
       "Temmuz 2026",
@@ -5087,12 +5095,12 @@
       "Şubat 2025"
      ],
      "a": 3,
-     "e": "Muvazzaf subaylar nasıp tarihinden itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez; hakkı kazananlar da istifalarını yalnız ocak ve şubat aylarında isteyebilir. Okan’ın on beş yılı 30 Ağustos 2026’da dolar. Bu tarihten sonraki ilk ocak ayı Ocak 2027’dir. Eylül 2026 istifa ayı değildir; Ocak 2026 ve Temmuz 2026 ise on beş yıl dolmadan önceki tarihlerdir. Sonuç Ocak 2027’dir. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 112.",
+     "e": "Muvazzaf subaylar nasıp tarihinden itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez; hakkı kazananlar da istifalarını yalnız ocak ve şubat aylarında isteyebilir. Okan’ın on beş yılı 30 Ağustos 2026’da dolar. Bu tarihten sonraki ilk ocak ayı Ocak 2027’dir. Eylül 2026 istifa ayı değildir; Ocak 2026 ve Temmuz 2026 ise on beş yıl dolmadan önceki tarihlerdir. Bu aylar dışındaki istifa istemleri ise ancak ilgili kuvvet komutanının hizmet gerekleri bakımından uygun görmesi hâlinde kabul edilebilir (m. 116). Sonuç Ocak 2027’dir. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 112, 116.",
      "l": 3,
-     "k": "926 sayılı TSK Personel Kanunu m. 112"
+     "k": "926 sayılı TSK Personel Kanunu m. 112, 116"
     },
     {
-     "q": "Emeklilik hakkını kazanmış olan Astsubay Kıdemli Başçavuş Hüsnü, emeklilik dilekçesini mart ayında vermek istemektedir. 926 sayılı Kanun’a göre Hüsnü’nün talebini yapabileceği en yakın ay hangisidir?",
+     "q": "Emeklilik hakkını kazanmış olan Astsubay Kıdemli Başçavuş Hüsnü, emeklilik dilekçesini mart ayında vermek istemektedir. 926 sayılı Kanun’a göre Hüsnü’nün talebini kural olarak yapabileceği en yakın ay hangisidir?",
      "o": [
       "Temmuz",
       "Nisan",
@@ -5101,12 +5109,12 @@
       "Aralık"
      ],
      "a": 0,
-     "e": "Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini yalnız ocak, şubat, temmuz veya ağustos aylarında isteyebilir. Mart ayında bu aylardan biri değildir; mart sonrasındaki ilk uygun ay temmuzdur. Nisan, haziran, eylül ve aralık emeklilik istenebilecek aylar arasında yer almaz. Ay sınırlaması, birliklerin kadro planlamasının terfi dönemleriyle uyumlu yürütülmesi amacına dayanır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu.",
+     "e": "Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini yalnız ocak, şubat, temmuz veya ağustos aylarında isteyebilir. Mart ayında bu aylardan biri değildir; mart sonrasındaki ilk uygun ay temmuzdur. Nisan, haziran, eylül ve aralık emeklilik istenebilecek aylar arasında yer almaz. Bu aylar dışındaki emeklilik istemleri ancak ilgili kuvvet komutanının (jandarmada Jandarma Genel Komutanının) hizmet gerekleri bakımından uygun görmesi hâlinde kabul edilebilir. Ay sınırlaması, birliklerin kadro planlamasının terfi dönemleriyle uyumlu yürütülmesi amacına dayanır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 8.",
      "l": 1,
-     "k": "926 sayılı TSK Personel Kanunu"
+     "k": "926 sayılı TSK Personel Kanunu m. 8"
     },
     {
-     "q": "İstifa için gereken fiilî hizmet süresini çoktan doldurmuş olan Yüzbaşı Neslihan, aralık ayında istifa etmeye karar vermiştir. 926 sayılı Kanun’a göre istifasını en erken hangi ayda isteyebilir?",
+     "q": "İstifa için gereken fiilî hizmet süresini çoktan doldurmuş olan Yüzbaşı Neslihan, aralık ayında istifa etmeye karar vermiştir. 926 sayılı Kanun’a göre istifasını kural olarak en erken hangi ayda isteyebilir?",
      "o": [
       "Aralık",
       "Temmuz",
@@ -5115,9 +5123,9 @@
       "Ağustos"
      ],
      "a": 2,
-     "e": "926 sayılı Kanun’a göre istifa hakkını kazanan subay ve astsubaylar istifalarını yalnız ocak ve şubat aylarında isteyebilir. Aralık bu aylardan biri olmadığından Neslihan en erken izleyen ocak ayında talepte bulunabilir. Temmuz ve ağustos emeklilik istenebilecek aylardır ama istifa için geçerli değildir; mart ise iki takvime de girmez. Bu ayrım, emeklilikte dört, istifada iki ay öngörülmesinden kaynaklanır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu.",
+     "e": "926 sayılı Kanun’a göre istifa hakkını kazanan subay ve astsubaylar istifalarını yalnız ocak ve şubat aylarında isteyebilir. Aralık bu aylardan biri olmadığından Neslihan en erken izleyen ocak ayında talepte bulunabilir. Temmuz ve ağustos emeklilik istenebilecek aylardır ama istifa için geçerli değildir; mart ise iki takvime de girmez. Bu aylar dışındaki istifa istemleri ise ancak ilgili kuvvet komutanının hizmet gerekleri bakımından uygun görmesi hâlinde kabul edilebilir. Bu ayrım, emeklilikte dört, istifada iki ay öngörülmesinden kaynaklanır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 116.",
      "l": 1,
-     "k": "926 sayılı TSK Personel Kanunu"
+     "k": "926 sayılı TSK Personel Kanunu m. 116"
     },
     {
      "q": "926 sayılı Kanun’da muvazzaf subay ve astsubayların istifa hakkının nasıp tarihinden itibaren on beş yıllık fiilî hizmete bağlanmasının temel gerekçesi hangisidir?",
@@ -6027,7 +6035,8 @@
      "a": 4,
      "e": "Jandarma subay ve astsubaylarının terfi, kıdem ve izin gibi özlük haklarının önemli bölümü 926 sayılı Kanun’a yapılan atıflarla belirlenir; harp enstitüsü eğitimleri için öngörülen kıdemler bu kapsamdadır. Disiplin işlemleri ise 2016 sonrasında jandarma ve sahil güvenlik için çıkarılan 7068 sayılı Kanun’a göre yürütülür. 6413 sayılı Kanun TSK personeline, 1632 sayılı Kanun ise suçlara ilişkindir. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 36.",
      "l": 3,
-     "k": "926 sayılı TSK Personel Kanunu m. 36; 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun"
+     "k": "926 sayılı TSK Personel Kanunu m. 36; 7068 sayılı Genel Kolluk Disiplin Hükümleri Hakkında Kanun",
+     "sil": true
     },
     {
      "q": "Kara Kuvvetlerinde görevli Astsubay Çavuş Mert, hem uzman erbaşların hem de astsubayların “çavuş” unvanı taşıdığını görerek ikisinin aynı kanuna tabi olduğunu düşünmektedir. Hangisi doğrudur?",
@@ -6158,19 +6167,19 @@
     {
      "q": "Astsubay Üstçavuş Ramazan, “Uzun süredir hizmet ediyorum; istifa etmek istersem yılın herhangi bir ayında dilekçe verebilirim” demektedir. Ramazan’ın on beş yıllık fiilî hizmeti dolmuş olduğuna göre bu görüş hakkında hangisi doğrudur?",
      "o": [
-      "Yanlıştır; yalnız ocak ve şubatta istenebilir",
+      "Yanlıştır; istifa kural olarak ocak ve şubatta istenir",
       "Doğrudur; hizmet süresi dolanlar her ay istifa edebilir",
       "Yanlıştır; astsubaylar hiçbir şekilde istifa edemez",
       "Doğrudur; ancak yalnız temmuz ve ağustos hariç",
       "Yanlıştır; istifa yalnız terfi yılının son günü istenebilir"
      ],
      "a": 0,
-     "e": "926 sayılı Kanun, istifa hakkını iki şarta bağlar: muvazzaf subay ve astsubayların nasıp tarihinden itibaren fiilen on beş yıl hizmet etmiş olması ve istifanın ocak ile şubat aylarında istenmesi. Ramazan birinci şartı taşısa da talebini ancak bu iki ayda yapabilir. Astsubayların istifa edemeyeceği görüşü Kanun’a aykırıdır; temmuz ve ağustos ise emeklilik için öngörülen ek aylardır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu.",
+     "e": "926 sayılı Kanun, istifa hakkını iki şarta bağlar: muvazzaf subay ve astsubayların nasıp tarihinden itibaren fiilen on beş yıl hizmet etmiş olması ve istifanın ocak ile şubat aylarında istenmesi. Ramazan birinci şartı taşısa da talebini kural olarak bu iki ayda yapabilir; diğer aylardaki istek ancak ilgili kuvvet komutanının hizmet gerekleri bakımından uygun görmesiyle kabul edilebilir. Astsubayların istifa edemeyeceği görüşü Kanun’a aykırıdır; temmuz ve ağustos ise emeklilik için öngörülen ek aylardır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 112, 116.",
      "l": 1,
-     "k": "926 sayılı TSK Personel Kanunu"
+     "k": "926 sayılı TSK Personel Kanunu m. 112, 116"
     },
     {
-     "q": "Emeklilik hakkını kazanmış Albay Taner, emeklilik dilekçesini ekim ayında vermek istemektedir. 926 sayılı Kanun’a göre bu talep için en yakın uygun ay hangisidir?",
+     "q": "Emeklilik hakkını kazanmış Albay Taner, emeklilik dilekçesini ekim ayında vermek istemektedir. 926 sayılı Kanun’a göre bu talep için kural olarak en yakın uygun ay hangisidir?",
      "o": [
       "Kasım",
       "Aralık",
@@ -6179,9 +6188,9 @@
       "Haziran"
      ],
      "a": 2,
-     "e": "Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini yalnız ocak, şubat, temmuz veya ağustos aylarında isteyebilir. Ekim bu aylardan biri olmadığından Taner’in talebini yapabileceği en yakın ay izleyen ocak ayıdır. Kasım, aralık, mart ve haziran emeklilik istenebilecek aylar arasında yer almaz. Mart ayında verilen bir dilekçede en yakın ay temmuz olurken, ekimde verilende ocak ayıdır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu.",
+     "e": "Emeklilik hakkını kazanan subay ve astsubaylar emekliliklerini yalnız ocak, şubat, temmuz veya ağustos aylarında isteyebilir. Ekim bu aylardan biri olmadığından Taner’in talebini yapabileceği en yakın ay izleyen ocak ayıdır. Kasım, aralık, mart ve haziran emeklilik istenebilecek aylar arasında yer almaz. Bu aylar dışındaki emeklilik istemleri ancak ilgili kuvvet komutanının (jandarmada Jandarma Genel Komutanının) hizmet gerekleri bakımından uygun görmesi hâlinde kabul edilebilir. Mart ayında verilen bir dilekçede en yakın ay temmuz olurken, ekimde verilende ocak ayıdır. Dayanak: 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu m. 8.",
      "l": 2,
-     "k": "926 sayılı TSK Personel Kanunu"
+     "k": "926 sayılı TSK Personel Kanunu m. 8"
     },
     {
      "q": "926 sayılı Kanun’a göre aşağıdaki kişilerden hangisi “muvazzaf” subay niteliğindedir?",
@@ -7006,14 +7015,14 @@
     {
      "q": "Hava Kuvvetlerinde görevli Astsubay Mert, görev dışında sakal bırakmak istemektedir. 211 sayılı Kanun’a göre bu konuda hangisi doğrudur?",
      "o": [
-      "Favori, keçi sakal, sakal ve bıyık bırakılamaz; istisnaları Genelkurmay Başkanı belirler",
+      "Favori, biş, sakal ve bıyık bırakılamaz; istisnaları Genelkurmay Başkanı belirler",
       "Görev dışında serbestçe sakal bırakabilir",
       "Yalnız bıyık yasaktır, sakal serbesttir",
       "Birlik komutanının sözlü izniyle bırakabilir",
       "Bu konu tamamen kişisel tercihe bırakılmıştır"
      ],
      "a": 0,
-     "e": "Kanun’a göre favori, keçi sakal, sakal ve bıyık bırakılamaz; istisnaları Genelkurmay Başkanı belirler. Jandarma ve Sahil Güvenlik mensuplarının kıyafeti ise MSB ve İçişleri Bakanlığının ortak yönetmeliğiyle düzenlenir.",
+     "e": "Kanun’a göre favori, biş, sakal ve bıyık bırakılamaz; istisnaları Genelkurmay Başkanı belirler. Jandarma ve Sahil Güvenlik mensuplarının kıyafeti ise MSB ve İçişleri Bakanlığının ortak yönetmeliğiyle düzenlenir.",
      "l": 2
     },
     {
@@ -7238,17 +7247,18 @@
      "l": 3
     },
     {
-     "q": "Polis memuru Kenan, sivil kıyafetli bir uzman çavuşun silahla adam öldürmeye teşebbüs ettiğini suçüstü hâlinde görmüştür. 211 sayılı Kanun’a göre Kenan ne yapabilir?",
+     "q": "Polis memuru Kenan, sivil kıyafetli bir astsubayın silahla adam öldürmeye teşebbüs ettiğini suçüstü hâlinde görmüştür. 211 sayılı Kanun’a göre Kenan ne yapabilir?",
      "o": [
       "Yalnız en yakın askerî makama davet edebilir",
       "Askerî inzibat gelene kadar hiçbir işlem yapamaz",
       "Yalnız garnizon komutanına telefonla bilgi verebilir",
-      "Uzman çavuşu ancak amirinin izniyle yakalayabilir",
-      "Ağır cezalık suçüstü olduğundan uzman çavuşu doğrudan yakalayabilir"
+      "Astsubayı ancak amirinin izniyle yakalayabilir",
+      "Ağır cezalık suçüstü olduğundan astsubayı doğrudan yakalayabilir"
      ],
      "a": 4,
-     "e": "Ağır cezayı gerektiren suçüstü hâlinde subayları, askerî memurları ve astsubayları dahi askerî inzibatlar, polisler, jandarmalar ve herkes yakalayabilir. Davet usulü yalnız ağır cezalık olmayan suçlar içindir.",
-     "l": 2
+     "e": "Ağır cezayı gerektiren suçüstü hâlinde subayları, askerî memurları ve astsubayları dahi askerî inzibatlar, polisler, jandarmalar ve herkes yakalayabilir. Davet usulü yalnız ağır cezalık olmayan suçlar içindir. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 92–93.",
+     "l": 2,
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 92–93"
     },
     {
      "q": "Askerî inzibat karakolunun kuvveti, garnizonda çıkan bir olayı bastırmaya yetmemektedir. 211 sayılı Kanun’a göre acele hâllerde hangi yola başvurulabilir?",
@@ -8179,9 +8189,9 @@
       "Farklı birliktekiler selamlaşmaz"
      ],
      "a": 0,
-     "e": "211 sayılı Kanun’a göre askerler her zaman ve her yerde birbirlerini selamlamaya mecburdur. Bu yükümlülük amirlik ilişkisine, birliğe veya yere bağlı değildir; selamlaşma askerî nezaket ve disiplinin görünür ifadesidir. Mahmut’un, Esra amiri olmadığı için selam vermemesi bu kurala aykırıdır. 6413 sayılı Kanun da selamlamamayı uyarma gerektiren bir disiplinsizlik olarak düzenler. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 43.",
+     "e": "211 sayılı Kanun’a göre askerler her zaman ve her yerde birbirlerini selamlamaya mecburdur. Bu yükümlülük amirlik ilişkisine, birliğe veya yere bağlı değildir; selamlaşma askerî nezaket ve disiplinin görünür ifadesidir. Mahmut’un, Esra amiri olmadığı için selam vermemesi bu kurala aykırıdır. 6413 sayılı Kanun da selamlamamayı uyarma gerektiren bir disiplinsizlik olarak düzenler. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 44; 6413 sayılı Kanun m. 15.",
      "l": 1,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 43"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 44"
     },
     {
      "q": "Tugay halkla ilişkiler subayı Yüzbaşı Ceren, komutanlığın yazılı onayıyla tatbikata ilişkin görüntüleri birliğin resmî sosyal medya hesabında paylaşmıştır. 211 sayılı Kanun bakımından hangisi doğrudur?",
@@ -8221,9 +8231,9 @@
       "Millî Savunma Bakanlığı"
      ],
      "a": 4,
-     "e": "211 sayılı Kanun’a göre garnizon komutanı garnizondaki bütün kıta ve askerî kurumların disiplin amiridir; garnizon komutanlığının hangi komutanca yürütüleceğini Millî Savunma Bakanlığı düzenler. Bu yetki mülki amirlere veya belediyelere ait değildir. Askerlik şubesi başkanı yalnız kendi kurumunun amiridir; garnizon komutanlığı yaşa göre de belirlenmez. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 47.",
+     "e": "211 sayılı Kanun’a göre garnizon komutanı garnizondaki bütün kıta ve askerî kurumların disiplin amiridir; garnizon komutanlığının hangi komutanca yürütüleceğini Millî Savunma Bakanlığı düzenler. Bu yetki mülki amirlere veya belediyelere ait değildir. Askerlik şubesi başkanı yalnız kendi kurumunun amiridir; garnizon komutanlığı yaşa göre de belirlenmez. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 46–47.",
      "l": 2,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 47"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 46–47"
     },
     {
      "q": "Bir tugay karargâhının bulunduğu bina ile bir askerî hastanenin yerleşkesi, 211 sayılı Kanun’daki kavramlar bakımından nasıl nitelendirilir?",
@@ -8235,9 +8245,9 @@
       "Bu yerler askerî mahal sayılmaz"
      ],
      "a": 3,
-     "e": "211 sayılı Kanun’a göre kışla, askerin barındığı ve hizmet gördüğü bina ve arazilerdir; karargâh, askerî kurum ve gemiler de kışla sayılır. Bu geniş tanım, kışla düzenine ilişkin hükümlerin karargâh ve kurumlarda da uygulanmasını sağlar. Konak meskûn yerlerde geçici yerleşmeyi, ordugâh ise açıkta çadır veya barakalarda geçici yerleşmeyi ifade eder; kalıcı karargâh veya hastane bu kavramlara girmez. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 48.",
+     "e": "211 sayılı Kanun’a göre kışla, askerin barındığı ve hizmet gördüğü bina ve arazilerdir; karargâh, askerî kurum ve gemiler de kışla sayılır. Bu geniş tanım, kışla düzenine ilişkin hükümlerin karargâh ve kurumlarda da uygulanmasını sağlar. Konak meskûn yerlerde geçici yerleşmeyi, ordugâh ise açıkta çadır veya barakalarda geçici yerleşmeyi ifade eder; kalıcı karargâh veya hastane bu kavramlara girmez. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 51.",
      "l": 2,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 48"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 51"
     },
     {
      "q": "211 sayılı Kanun’a göre kıta, karargâh ve kurumlarda yapılan düzenli günlük yoklamalar arasında aşağıdakilerden hangisi yer almaz?",
@@ -8347,9 +8357,9 @@
       "Maiyet"
      ],
      "a": 2,
-     "e": "211 sayılı Kanun karakolu, barışta ve seferde emniyet, muhafaza, disiplin ve gözetleme amacıyla konulan, bir amir emrindeki silahlı bir kısım asker olarak tanımlar. Devriye belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir; hazır kıta ise gerektiğinde derhâl kullanılmak üzere hazır bekletilen birliktir. Karargâh komutana yardımcı topluluk, maiyet ise amirin emri altındakilerdir. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 77.",
+     "e": "211 sayılı Kanun karakolu, barışta ve seferde emniyet, muhafaza, disiplin ve gözetleme amacıyla konulan, bir amir emrindeki silahlı bir kısım asker olarak tanımlar. Devriye belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir; hazır kıta ise gerektiğinde derhâl kullanılmak üzere hazır bekletilen birliktir. Karargâh komutana yardımcı topluluk, maiyet ise amirin emri altındakilerdir. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 78.",
      "l": 1,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 77"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 78"
     },
     {
      "q": "Mühimmat deposunun kapısında, belirli bir talimat ve görev bölgesi verilerek birlikte ve sabit olarak bekleyen iki silahlı er 211 sayılı Kanun’a göre hangi sıfatla görev yapmaktadır?",
@@ -8361,9 +8371,9 @@
       "Nizam karakolu komutanı"
      ],
      "a": 3,
-     "e": "211 sayılı Kanun’a göre karakol nöbetçisi, belli talimatı ve bölgesi bulunan silahlı tek veya çift er ya da erbaştır. Devriye ise belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir. İki erin sabit bir noktada beklemesi gezerek görev yapma unsurunu taşımadığından devriye değil, çift karakol nöbetçisidir. Hazır kıta ve inzibat ayrı görev türleridir. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 77.",
+     "e": "211 sayılı Kanun’a göre karakol nöbetçisi, belli talimatı ve bölgesi bulunan silahlı tek veya çift er ya da erbaştır. Devriye ise belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir. İki erin sabit bir noktada beklemesi gezerek görev yapma unsurunu taşımadığından devriye değil, çift karakol nöbetçisidir. Hazır kıta ve inzibat ayrı görev türleridir. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 78.",
      "l": 2,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 77"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 78"
     },
     {
      "q": "Kışla çevresinde tek başına ve silahlı olarak dolaşarak gözetleme yapması istenen Er Furkan’ın görevi, 211 sayılı Kanun’daki “devriye” tanımına uyar mı?",
@@ -8375,9 +8385,9 @@
       "Uyar; ancak yalnız gündüz"
      ],
      "a": 1,
-     "e": "211 sayılı Kanun’a göre devriye, belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir. Tanımın üç unsuru vardır: gezerek görev yapmak, silahlı olmak ve en az iki kişi olmak. Furkan tek başına olduğundan sayı unsuru eksiktir; bu nedenle görevi devriye tanımına uymaz. Karakol nöbetçisi tek veya çift olabilir, ancak onun görevi belirli bir bölgede ve talimata göredir. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 77.",
+     "e": "211 sayılı Kanun’a göre devriye, belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir. Tanımın üç unsuru vardır: gezerek görev yapmak, silahlı olmak ve en az iki kişi olmak. Furkan tek başına olduğundan sayı unsuru eksiktir; bu nedenle görevi devriye tanımına uymaz. Karakol nöbetçisi tek veya çift olabilir, ancak onun görevi belirli bir bölgede ve talimata göredir. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 78.",
      "l": 3,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 77"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 78"
     },
     {
      "q": "211 sayılı Kanun’a göre yakın emniyet ve uzak emniyet görevleri hangi karakollara aittir?",
@@ -8627,9 +8637,9 @@
       "Yalnız garnizon komutanının onayıyla gözaltına alınabilir"
      ],
      "a": 0,
-     "e": "211 sayılı Kanun’a göre ağır cezayı gerektiren suçüstü hâlinde askerî kişileri askerî inzibatlar, polisler, jandarmalar ve herkes yakalayabilir. Devletin güvenliğine, anayasal düzene ve millî savunmaya karşı suçlar ile terör suçlarında ise yakalanan kişi Cumhuriyet savcısının talimatıyla adli kolluk görevlilerine teslim edilir. Davet usulü yalnız ağır cezalık olmayan suçlar içindir; disiplin cezası ise adli süreci ortadan kaldırmaz. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 93.",
+     "e": "211 sayılı Kanun’a göre ağır cezayı gerektiren suçüstü hâlinde askerî kişileri askerî inzibatlar, polisler, jandarmalar ve herkes yakalayabilir. Devletin güvenliğine, anayasal düzene ve millî savunmaya karşı suçlar ile terör suçlarında ise yakalanan kişi Cumhuriyet savcısının talimatıyla adli kolluk görevlilerine teslim edilir. Davet usulü yalnız ağır cezalık olmayan suçlar içindir; disiplin cezası ise adli süreci ortadan kaldırmaz. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 92–93.",
      "l": 3,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 93"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 92–93"
     },
     {
      "q": "Polis Memuru Ozan, sivil kıyafetli Astsubay Çavuş Hakan’ın ağır cezayı gerektirmeyen bir suç işlediğini görmüş ve onu en yakın inzibat karakoluna gelmeye davet etmiştir. Hakan “Beni yalnız askerî makamlar çağırabilir” diyerek reddetmiştir. 211 sayılı Kanun’a göre hangisi doğrudur?",
@@ -8725,9 +8735,9 @@
       "II ve III"
      ],
      "a": 3,
-     "e": "211 sayılı Kanun’daki tanımlara göre karakol, barışta ve seferde emniyet, muhafaza, disiplin ve gözetleme amacıyla konulan, bir amir emrindeki silahlı bir kısım askerdir. Karakol nöbetçisi belli talimatı ve bölgesi bulunan silahlı tek veya çift er ya da erbaştır. Devriye ise belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir. Üç ifade de tanımlara uygundur. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 77.",
+     "e": "211 sayılı Kanun’daki tanımlara göre karakol, barışta ve seferde emniyet, muhafaza, disiplin ve gözetleme amacıyla konulan, bir amir emrindeki silahlı bir kısım askerdir. Karakol nöbetçisi belli talimatı ve bölgesi bulunan silahlı tek veya çift er ya da erbaştır. Devriye ise belirli bir bölgede gezerek görev yapan çift veya daha fazla silahlı askerdir. Üç ifade de tanımlara uygundur. Dayanak: 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu m. 78.",
      "l": 2,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 77"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 78"
     },
     {
      "q": "211 sayılı Kanun’a göre karakol, nöbetçi ve devriyeler aşağıdaki kişilerden hangilerini kendi bölgelerinde geçici olarak yakalayabilir?\nI. Suç işlerken görülen kişi\nII. İzinsiz olarak kıtası dışında görülen asker\nIII. Bir bankaya olan kredi borcunu ödemeyen sivil",
@@ -9206,7 +9216,7 @@
      "k": "211 sayılı TSK İç Hizmet Kanunu m. 34"
     },
     {
-     "q": "211 sayılı Kanun’a göre askerlerin favori, keçi sakal, sakal ve bıyık bırakma yasağının istisnalarını kim belirler?",
+     "q": "211 sayılı Kanun’a göre askerlerin favori, biş, sakal ve bıyık bırakma yasağının istisnalarını kim belirler?",
      "o": [
       "Garnizon komutanı veya birlik komutanı",
       "Bölük komutanı",
@@ -9215,7 +9225,7 @@
       "Genelkurmay Başkanı"
      ],
      "a": 4,
-     "e": "211 sayılı Kanun, askerlerin favori, keçi sakal, sakal ve bıyık bırakamayacağını kural olarak öngörür ve bu kuralın istisnalarını belirleme yetkisini Genelkurmay Başkanına verir. Bu sayede uygulama bütün Silahlı Kuvvetlerde aynı esaslara göre yürütülür. Garnizon veya bölük komutanının kendi takdirine göre istisna tanıması mümkün değildir. İçişleri Bakanlığı ise Jandarma ve Sahil Güvenlik mensuplarının kıyafetinde MSB ile ortak yönetmelik çıkarır; bu farklı bir konudur. Dayanak: 211 sayılı TSK İç Hizmet Kanunu m. 34.",
+     "e": "211 sayılı Kanun, askerlerin favori, biş, sakal ve bıyık bırakamayacağını kural olarak öngörür ve bu kuralın istisnalarını belirleme yetkisini Genelkurmay Başkanına verir. Bu sayede uygulama bütün Silahlı Kuvvetlerde aynı esaslara göre yürütülür. Garnizon veya bölük komutanının kendi takdirine göre istisna tanıması mümkün değildir. İçişleri Bakanlığı ise Jandarma ve Sahil Güvenlik mensuplarının kıyafetinde MSB ile ortak yönetmelik çıkarır; bu farklı bir konudur. Dayanak: 211 sayılı TSK İç Hizmet Kanunu m. 34.",
      "l": 2,
      "k": "211 sayılı TSK İç Hizmet Kanunu m. 34"
     },
@@ -9547,9 +9557,9 @@
       "Anayasa Mahkemesi"
      ],
      "a": 2,
-     "e": "2017 Anayasa değişikliğiyle (Anayasa m. 145) askerî mahkemeler kaldırılmış, askerî suçlar adli yargıda görülür; yalnız savaş hâlinde asker kişilerin askerî suçları için askerî mahkemeler kurulabilir.",
+     "e": "2017 Anayasa değişikliğiyle (Anayasa m. 142; m. 145 yürürlükten kaldırıldı) askerî mahkemeler kaldırılmış, askerî suçlar adli yargıda görülür; yalnız savaş hâlinde asker kişilerin askerî suçları için askerî mahkemeler kurulabilir.",
      "l": 2,
-     "k": "Anayasa m. 145"
+     "k": "Anayasa m. 142"
     },
     {
      "q": "1632 sayılı Kanun m. 66’ya göre kıtasından izinsiz olarak kaç günden fazla uzaklaşan askerî şahıs firar suçunu işlemiş olur?",
@@ -9998,7 +10008,7 @@
       "İdari yargıda"
      ],
      "a": 1,
-     "e": "2017 sonrasında barış zamanında askerî mahkeme bulunmadığından asker kişilerin askerî suçları da adli yargıda, asliye ceza ve ağır ceza mahkemelerinde görülür; Yargıtay’da bu suçlara bakan daireler vardır.",
+     "e": "2017 sonrasında barış zamanında askerî mahkeme bulunmadığından asker kişilerin askerî suçları da adli yargıda, asliye ceza ve ağır ceza mahkemelerinde görülür; temyiz incelemesini Yargıtay yapar.",
      "l": 1
     },
     {
@@ -10089,7 +10099,7 @@
       "Yalnız disiplin cezası verilir"
      ],
      "a": 2,
-     "e": "Süre içinde yakalanma hükmünde silahla kaçma veya hizmet sırasında kaçma hâllerinde gün unsuru aranmaz. Silah götürerek firarda ayrıca ceza iki yıldan aşağı olamaz.",
+     "e": "Süre içinde yakalanma hükmünde silahla kaçma veya hizmet sırasında kaçma hâllerinde gün unsuru aranmaz. Bu hâllerde Kanun ayrıca cezanın artırılacağını öngörür.",
      "l": 3
     },
     {
@@ -10132,7 +10142,7 @@
      "l": 3
     },
     {
-     "q": "Yabancı ülkeye kaçma suçunu askerî bir araçla birlikte kaçarak işleyen asker kişinin cezası hangi aralıktadır?",
+     "q": "Yabancı ülkeye kaçma suçunu beraberinde silahını götürerek işleyen asker kişinin cezası hangi aralıktadır?",
      "o": [
       "Bir yıldan beş yıla kadar hapis",
       "İki yıldan beş yıla kadar hapis",
@@ -10327,17 +10337,18 @@
      "l": 2
     },
     {
-     "q": "Trafik kontrolünde kimlik sorgusu yapılan bir kişinin firari asker olduğu ve hakkında birliğince yakalama talebi bulunduğu anlaşılmıştır. Kolluk görevlisinin yapması gereken hangisidir?",
+     "q": "Trafik kontrolünde kimlik sorgusu yapılan bir kişinin firari asker olduğu ve hakkında firar nedeniyle adli makamca verilmiş yakalama kararı bulunduğu anlaşılmıştır. Kolluk görevlisinin yapması gereken hangisidir?",
      "o": [
       "Kişiyi uyarıp serbest bırakmak",
-      "Kişiyi yakalayıp en yakın askerî makama veya birliğine teslim etmek",
+      "Kişiyi yakalayıp en yakın adli makama teslim etmek",
       "Kişiyi doğrudan cezaevine götürmek",
       "Yalnız birliğine telefonla bilgi vermek",
       "Kişiyi askerlik şubesine kendisinin gitmesi için yönlendirmek"
      ],
      "a": 1,
-     "e": "Yol kontrolü veya kimlik sorgusu sırasında karşılaşılan firari asker, polis veya jandarma tarafından yakalanarak en yakın askerî makama ya da birliğine teslim edilir. Ayrıca başka bir suç işlemişse genel hükümlere göre işlem yapılır.",
-     "l": 1
+     "e": "Hakkında adli makamlarca çıkarılmış yakalama kararı bulunan firari, kolluk tarafından yakalanarak en yakın adli makama teslim edilir ve adli makamın talimatına göre işlem yapılır. Yakalama kararı yoksa askerlik şubesine teslim edilir ve şube kişiyi serbest olarak birliğine sevk eder. Dayanak: 7179 sayılı Askeralma Kanunu m. 30.",
+     "l": 1,
+     "k": "7179 sayılı Askeralma Kanunu m. 30"
     },
     {
      "q": "Firari bir askeri yakalayan jandarma personelinin yakalama tutanağına tarih ve saati eksiksiz yazması neden önemlidir?",
@@ -10485,14 +10496,14 @@
     {
      "q": "2017 Anayasa değişikliğinden sonra barış zamanında askerî suçlara ilişkin davalarda temyiz incelemesi bakımından hangisi doğrudur?",
      "o": [
-      "Yargıtay’ın askerî suçlara bakan özel daireleri bulunur.",
+      "Temyiz incelemesini Yargıtay yapar.",
       "Temyiz incelemesini Askerî Yargıtay yapmaya devam eder.",
       "Temyiz incelemesini Millî Savunma Bakanlığı Hukuk Müşavirliği yapar.",
       "Askerî suçlarda temyiz yolu tamamen kaldırılmıştır.",
       "Temyiz incelemesini Danıştay yapar."
      ],
      "a": 0,
-     "e": "2017 değişikliğiyle Askerî Yargıtay ve barış zamanındaki askerî mahkemeler kaldırılmış, askerî suçlar adli yargıya devredilmiştir. Yargıtay’da askerî suçlara bakan özel daireler bulunmaktadır. Danıştay idari yargının yüksek mahkemesidir.",
+     "e": "2017 değişikliğiyle Askerî Yargıtay ve barış zamanındaki askerî mahkemeler kaldırılmış, askerî suçlar adli yargıya devredilmiştir. Bu davalarda temyiz incelemesini Yargıtay yapar. Danıştay idari yargının yüksek mahkemesidir.",
      "l": 2
     },
     {
@@ -10835,7 +10846,7 @@
      "a": 4,
      "e": "Askerî Ceza Kanunu, suçun genel kurumlarını ayrıca düzenlemediği ölçüde TCK’nın genel esaslarına bırakır. Bu nedenle bir askerî suçta teşebbüs, iştirak, kast ya da kusurluluk tartışılırken Kanun’da özel bir hüküm olup olmadığına bakılır; yoksa TCK’daki teşebbüs gibi kurallar uygulanır. Askerî suçlarda teşebbüsün “hiç bulunmadığı” ya da her teşebbüsün tamamlanmış suç gibi cezalandırıldığı söylenemez. Somut olayda firar süresi unsuru da ayrıca değerlendirilir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 1.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 1; 5237 sayılı TCK m. 35"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 1"
     },
     {
      "q": "Aşağıdakilerden hangisi 1632 sayılı Kanun’a göre askerî şahıs sayılanlar arasında yer almaz?",
@@ -10945,12 +10956,12 @@
       "Asker kişilerin askerî suçları barışta adli yargıda görülmektedir"
      ],
      "a": 0,
-     "e": "2017 değişikliğiyle Anayasa’nın 145. maddesi yeniden düzenlenmiş; disiplin mahkemeleri dışında askerî mahkeme kurulamayacağı, ancak savaş hâlinde asker kişilerin görevleriyle ilgili suçlarına bakmak üzere askerî mahkemeler kurulabileceği hükme bağlanmıştır. Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi de kaldırılmıştır. Bu nedenle barış zamanında askerî suçlar adli yargıda görülür; askerî mahkemelerin barışta görevini sürdürdüğünü söyleyen ifade yanlıştır. Dayanak: Türkiye Cumhuriyeti Anayasası m. 145.",
+     "e": "2017 değişikliğiyle Anayasa’nın 145. maddesi yürürlükten kaldırılmış, 142. maddesine eklenen fıkrayla disiplin mahkemeleri dışında askerî mahkeme kurulamayacağı, ancak savaş hâlinde asker kişilerin görevleriyle ilgili suçlarına bakmak üzere askerî mahkemeler kurulabileceği hükme bağlanmıştır. Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi de kaldırılmıştır. Bu nedenle barış zamanında askerî suçlar adli yargıda görülür; askerî mahkemelerin barışta görevini sürdürdüğünü söyleyen ifade yanlıştır. Dayanak: Türkiye Cumhuriyeti Anayasası m. 142.",
      "l": 2,
-     "k": "Anayasa m. 145"
+     "k": "Türkiye Cumhuriyeti Anayasası m. 142"
     },
     {
-     "q": "Jandarma Komando Er Barış, birliğinden izinsiz ayrılmış ve yedinci gün kolluk tarafından memleketinde yakalanmıştır. Barış zamanında Barış’ın fiili nasıl nitelendirilir?",
+     "q": "Jandarma Komando Er Barış, birliğinden izinsiz ayrılmış ve dokuzuncu gün kolluk tarafından memleketinde yakalanmıştır. Barış zamanında Barış’ın fiili nasıl nitelendirilir?",
      "o": [
       "Yakalandığı için hiçbir suç oluşmamıştır",
       "Yalnız izin tecavüzü sayılır, suç oluşmaz",
@@ -10959,7 +10970,7 @@
       "Süre içinde yakalanma hükmü uygulanır"
      ],
      "a": 2,
-     "e": "Barış zamanında kıtasından izinsiz olarak altı günden fazla uzaklaşan askerî şahıs firar suçunu işler ve bir yıldan üç yıla kadar hapisle cezalandırılır. Barış yedinci gün yakalanmıştır; altı günlük süre dolduğu için suç tamamlanmıştır. Süre içinde yakalanma hükmü ancak altı gün dolmadan yakalanan için uygulanır. Yurt dışına çıkmadığından yabancı ülkeye kaçma da söz konusu değildir. Jandarma personeli de asker kişi sayıldığından hüküm ona uygulanır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66.",
+     "e": "Barış zamanında kıtasından izinsiz olarak altı günden fazla uzaklaşan askerî şahıs firar suçunu işler ve bir yıldan üç yıla kadar hapisle cezalandırılır. Barış dokuzuncu gün yakalanmıştır; altı günlük süre aşıldığı için suç tamamlanmıştır. Süre içinde yakalanma hükmü ancak altı gün dolmadan yakalanan için uygulanır. Yurt dışına çıkmadığından yabancı ülkeye kaçma da söz konusu değildir. Jandarma personeli de asker kişi sayıldığından hüküm ona uygulanır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66.",
      "l": 1,
      "k": "1632 sayılı Askerî Ceza Kanunu m. 66"
     },
@@ -11155,7 +11166,7 @@
       "30"
      ],
      "a": 0,
-     "e": "Kanun, atandığı göreve mazeretsiz olarak hareket etmeyen subay, askerî memur ve astsubaylar için barışta 15, seferberlikte 6 günlük süre öngörür. Seferberlikte birliklerin bir an önce tamamlanması gerektiğinden süre kısaltılmıştır. Nurettin seferberlik döneminde atandığından ölçü 6 gündür; 15 gün barış zamanındaki süredir. 3 gün ise seferberlikte yurt içi firar süresinin yarıya inmiş hâliyle karıştırılmamalıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu.",
+     "e": "Kanun, atandığı göreve mazeretsiz olarak hareket etmeyen subay, askerî memur ve astsubaylar için barışta 15, seferberlikte 6 günlük süre öngörür. Seferberlikte birliklerin bir an önce tamamlanması gerektiğinden süre kısaltılmıştır. Nurettin seferberlik döneminde atandığından ölçü 6 gündür; 15 gün barış zamanındaki süredir. 3 gün ise seferberlikte yurt içi firar süresinin yarıya inmiş hâliyle karıştırılmamalıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 65.",
      "l": 2,
      "k": "1632 sayılı Askerî Ceza Kanunu m. 65"
     },
@@ -11225,9 +11236,9 @@
       "Sınır ihlali olduğundan fiil yabancı ülkeye kaçma kapsamında değerlendirilir"
      ],
      "a": 0,
-     "e": "İtaatsizlik suçunda Kanun, emrin yerine getirilmemesinin doğurduğu sonuca da bakar. İtaatsizlik sonucunda insan hayatı tehlikeye girmişse ya da büyük bir zarar doğmuşsa ceza bir yıldan on yıla kadar hapse çıkar. Fikret’in emri yapmaması sınır ihlalinin geç fark edilmesine ve bir askerin hayatının tehlikeye girmesine yol açmıştır. Mukavemet için zor ve tehdit gerekir; burada böyle bir davranış yoktur. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 87.",
+     "e": "İtaatsizlik suçunda Kanun, emrin yerine getirilmemesinin doğurduğu sonuca da bakar. İtaatsizlik sonucunda insan hayatı tehlikeye girmişse ya da büyük bir zarar doğmuşsa ceza bir yıldan on yıla kadar hapse çıkar. Fikret’in emri yapmaması sınır ihlalinin geç fark edilmesine ve bir askerin hayatının tehlikeye girmesine yol açmıştır. Mukavemet için zor ve tehdit gerekir; burada böyle bir davranış yoktur. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 89.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 87"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 89"
     },
     {
      "q": "Jandarma karakol komutanı, Uzman Çavuş Erkan’a gözaltındaki bir şüpheliyi ifade vermeye zorlamak için tokatlamasını emretmiştir. Erkan emri yerine getirirse sorumluluk bakımından hangisi doğrudur?",
@@ -11269,7 +11280,7 @@
      "a": 1,
      "e": "Mukavemet, amiri veya üstü zor ve tehditle hizmete ilişkin bir işlemi yapmaktan alıkoymaya kalkışmaktır. Cengiz, astsubayın tutanak düzenlemesini engellemek için kalemi zorla almış ve tehdit etmiştir; amaç hizmet işleminin yapılmasını önlemektir. Fiilen taarruz için amire yönelik fiziksel bir saldırı veya buna teşebbüs gerekir; olayda vurma ya da vurmaya kalkışma yoktur. Cengiz’e verilmiş bir emir de bulunmadığından itaatsizlik söz konusu olmaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 90.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 90; m. 91"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 90"
     },
     {
      "q": "Er Kaan, içtimada kendisini uyaran takım komutanını, hizmet sırasında ve toplanmış otuz askerin önünde itip yere düşürmüştür. Kaan’a öngörülen hapis cezasının alt sınırı hangisidir?",
@@ -11379,7 +11390,7 @@
       "Yasak yalnız seferberlik ilan edildiğinde uygulanır"
      ],
      "a": 1,
-     "e": "211 sayılı İç Hizmet Kanunu, TSK mensuplarının siyasi faaliyette bulunamayacağını ve siyasi parti ile derneklere giremeyeceğini düzenler. Bu yasağın ihlalinin ceza yaptırımı ise 1632 sayılı Kanun’dadır: siyasi faaliyette bulunan askerî şahıslar bir aydan beş yıla kadar hapis alır, seferberlikte ceza iki katına çıkar. Yasak bütün askerî şahısları kapsar; yalnız subaylarla sınırlı değildir. Yaptırım disiplin cezasıyla da sınırlı değildir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 148.",
+     "e": "211 sayılı İç Hizmet Kanunu, TSK mensuplarının siyasi faaliyette bulunamayacağını ve siyasi parti ile derneklere giremeyeceğini düzenler. Bu yasağın ihlalinin ceza yaptırımı ise 1632 sayılı Kanun’dadır: siyasi faaliyette bulunan askerî şahıslar bir aydan beş yıla kadar hapis alır, seferberlikte ceza iki katına çıkar. Yasak bütün askerî şahısları kapsar; yalnız subaylarla sınırlı değildir. Yaptırım disiplin cezasıyla da sınırlı değildir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 148; 211 sayılı TSK İç Hizmet Kanunu m. 43.",
      "l": 3,
      "k": "1632 sayılı Askerî Ceza Kanunu m. 148; 211 sayılı TSK İç Hizmet Kanunu m. 43"
     },
@@ -11395,7 +11406,7 @@
      "a": 4,
      "e": "1632 sayılı Kanun, kıta, karargâh veya askerî kurumlarda ya da görev sırasında uyuşturucu veya uyarıcı madde kullanma, kullanmak için satın alma, bulundurma ve kullanmayı kolaylaştırma fiillerinde TCK’nın ilgili hükümlerinin uygulanacağını belirtir. Volkan’ın kışlada kullanmak için madde bulundurması bu kapsamdadır; ceza yönünden TCK’ya göre işlem yapılır. Disiplin süreci ayrıca işleyebilir ama cezai yaptırımın yerini tutmaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 149.",
      "l": 1,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 149; 5237 sayılı TCK"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 149"
     },
     {
      "q": "Ceza hukuku öğretisinde yalnız asker kişiler tarafından işlenebilen ve yalnız Askerî Ceza Kanunu’nda düzenlenen, firar gibi suçlara ne ad verilir?",
@@ -11412,18 +11423,18 @@
      "k": "1632 sayılı Askerî Ceza Kanunu"
     },
     {
-     "q": "Jandarma ekibi, otoyolda durdurduğu bir otomobilde, hakkında birliğince firar nedeniyle yakalama talebi bulunan Er Erhan’ı tespit etmiştir. Erhan’ın üzerinde suç teşkil eden başka bir eşya yoktur. Ekibin yapması gereken işlem hangisidir?",
+     "q": "Jandarma ekibi, otoyolda durdurduğu bir otomobilde, hakkında firar nedeniyle adli makamlarca çıkarılmış yakalama kararı bulunan Er Erhan’ı tespit etmiştir. Erhan’ın üzerinde suç teşkil eden başka bir eşya yoktur. Ekibin yapması gereken işlem hangisidir?",
      "o": [
       "Erhan’ı uyarmak ve birliğine kendisinin dönmesini istemek",
       "Erhan hakkında yalnız idari para cezası düzenlemek",
       "Erhan’ı serbest bırakıp birliğine yalnızca yazıyla bilgi vermekle yetinmek ve dosyayı kapatmak",
-      "Erhan’ı yakalayıp tutanakla birliğine veya en yakın askerî makama teslim etmek",
+      "Erhan’ı yakalayıp tutanakla en yakın adli makama teslim etmek",
       "Erhan’ı doğrudan cezaevine teslim etmek"
      ],
      "a": 3,
-     "e": "Firar bir askerî suçtur ve hakkında yakalama talebi bulunan firari asker, kolluk tarafından yakalanarak tutanakla birliğine ya da en yakın askerî makama teslim edilir. Yakalama tutanağına tarih ve saatin eksiksiz yazılması, kişinin süre içinde mi yoksa süre dolduktan sonra mı yakalandığının belirlenmesi için önemlidir. Firari askeri serbest bırakmak ya da yalnız uyarmak görevin ihmali olur; hükümlü olmadığı için doğrudan cezaevine teslim de mümkün değildir. Dayanak: 1632 sayılı Askerî Ceza Kanunu.",
+     "e": "Askeralma Kanunu’na göre hakkında adli makamlarca çıkarılmış yakalama kararı bulunan firariler ele geçirilinceye kadar kolluk tarafından aranır; yakalananlar en yakın adli makama teslim edilir ve adli makamın talimatına göre işlem yapılır. Yakalama tutanağına tarih ve saatin eksiksiz yazılması önemlidir. Firari askeri serbest bırakmak, yalnız uyarmak ya da idari para cezası düzenlemek yanlıştır; hükümlü olmadığı için doğrudan cezaevine teslim de mümkün değildir. Dayanak: 7179 sayılı Askeralma Kanunu m. 30.",
      "l": 1,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 66"
+     "k": "7179 sayılı Askeralma Kanunu m. 30"
     },
     {
      "q": "Barış zamanında yabancı ülkeye kaçma suçunun temel cezası hangisidir?",
@@ -11463,7 +11474,7 @@
       "Yakalandığı için hakkında hiçbir ceza hükmü uygulanamaz"
      ],
      "a": 2,
-     "e": "Süre içinde yakalanana iki aydan altı aya kadar hapis verilir; ancak Kanun, silah veya ordu eşyasıyla kaçma ya da hizmet sırasında kaçma hâllerinde gün unsurunun aranmayacağını belirtir. Selami tabanca götürerek kaçtığı için altı günlük süre beklenmeden firar suçu oluşur ve bu hâlde ceza iki yıldan aşağı olamaz. Yurt dışına çıkmadığından yabancı ülkeye kaçma gündeme gelmez. Disiplin cezasıyla yetinilmesi bu ağır hâle uygun değildir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 68.",
+     "e": "Süre içinde yakalanana iki aydan altı aya kadar hapis verilir; ancak Kanun, silah veya ordu eşyasıyla kaçma ya da hizmet sırasında kaçma hâllerinde gün unsurunun aranmayacağını belirtir. Selami tabanca götürerek kaçtığı için altı günlük süre beklenmeden sorumluluk doğar ve Kanun gereği ceza artırılır; bu nedenle “yalnız iki aydan altı aya kadar hapis” denemez. Yurt dışına çıkmadığından yabancı ülkeye kaçma gündeme gelmez. Disiplin cezasıyla yetinilmesi bu ağır hâle uygun değildir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 68.",
      "l": 3,
      "k": "1632 sayılı Askerî Ceza Kanunu m. 68"
     },
@@ -11479,7 +11490,7 @@
      "a": 4,
      "e": "Kanun, izinli olunan durumlar hariç ülke dışında üç günü geçirmeyi, yurt dışındaki birlik, gemi veya uçaktan kaçıp bu süreyi aşmayı, birliğinden ayrı düşüp Türk veya müttefik makamlarına başvurmadan üç gün geçirmeyi ve esaretten kurtulup teslim olma imkânı varken hareketsiz kalmayı yabancı ülkeye kaçma sayar. Resmî izinle yurt dışına çıkıp izin bitmeden dönen kişi bir hukuka aykırılık işlememiştir; bu nedenle suç oluşmaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 67.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 67"
     },
     {
      "q": "Er Yasin, arkadaşı Er Bülent’in hafta sonu kaçmayı planladığını öğrenir öğrenmez durumu bölük komutanına bildirmiş ve kaçış önlenmiştir. Yasin’in davranışı 1632 sayılı Kanun bakımından nasıl değerlendirilir?",
@@ -11499,15 +11510,15 @@
      "q": "Sağlık bölüğünde görevli Onbaşı Deniz, askerlikten kurtulmak isteyen Er Okan’ın kulağına onun isteğiyle kalıcı işitme kaybına yol açacak bir işlem uygulamıştır. Kimler sorumludur?",
      "o": [
       "Yalnız Deniz sorumludur; Okan mağdur sayılır",
-      "Okan da Deniz de aynı hükme göre sorumludur",
+      "Okan da Deniz de aynı cezayla sorumludur",
       "Yalnız Okan sorumludur; Deniz yalnız aracıdır",
       "Okan’ın rızası olduğundan hiç kimse sorumlu değildir",
       "Yalnız TCK’daki basit yaralama hükmü uygulanır"
      ],
      "a": 1,
-     "e": "Kanun, kendisini kasten askerliğe yaramayacak hâle getiren ya da rızasıyla başkasına bu hâle getirten askerî şahsı bir yıldan beş yıla kadar hapisle cezalandırır; bu fiili bilerek başkasına yapan da aynı cezayı alır. Okan rızasıyla bu duruma getirildiği için, Deniz de fiili bilerek uyguladığı için sorumludur. Rıza burada ceza sorumluluğunu kaldırmaz, aksine suçun unsurudur. Fiil ayrıca hizmet yükümlülüğüne yönelik olduğundan yalnız basit yaralama ile açıklanamaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 79.",
+     "e": "Kanun, kendisini kasten askerliğe yaramayacak hâle getiren ya da rızasıyla başkasına bu hâle getirten askerî şahsı bir yıldan beş yıla kadar hapisle cezalandırır; bu fiili bilerek başkasına yapan da aynı cezayı alır. Okan rızasıyla bu duruma getirildiği için, Deniz de fiili bilerek uyguladığı için sorumludur. Rıza burada ceza sorumluluğunu kaldırmaz, aksine suçun unsurudur. Fiil ayrıca hizmet yükümlülüğüne yönelik olduğundan yalnız basit yaralama ile açıklanamaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 79, m. 80.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 79"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 79, m. 80"
     },
     {
      "q": "1632 sayılı Kanun’a göre amire veya üste yapılan hakaretin cezası hangi durumda altı aydan üç yıla kadar hapse yükselir?",
@@ -11605,7 +11616,7 @@
      "a": 3,
      "e": "Firarda mükerrirlik, hizmet sırasında kaçma ve ordu eşyası götürme hâllerinde ceza iki yıldan aşağı olamaz. Ziya daha önce firardan hüküm giydiği için mükerrirdir; temel cezanın alt sınırı iki yıldır. Ayrıca kaçak, kaçtığından itibaren barışta altı hafta içinde kendiliğinden dönerse cezası yarısına kadar indirilir; Ziya beşinci haftada döndüğünden bu indirimden de yararlanabilir. Kanun mükerrirliği bu indirime engel olarak saymamıştır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66, m. 73.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 66; m. 73"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 66, m. 73"
     },
     {
      "q": "1632 sayılı Kanun’da geçen “madun” kelimesinin günümüz askerî dilindeki karşılığı hangisidir?",
@@ -11675,7 +11686,7 @@
      "a": 1,
      "e": "TCK’ya göre yetkili bir merciden verilen ve yerine getirilmesi görev gereği zorunlu olan emri uygulayan kişi sorumlu olmaz. Selim, karakol komutanının kanuna uygun emriyle bölgeye giren aracı durdurup kimlik kontrolü yapmıştır; konusu suç teşkil eden bir emir söz konusu değildir. Emri yerine getirenin de sorumlu olduğu durum, yalnız konusu suç olan emirler için geçerlidir. Şikâyet yapılmış olması da tek başına sorumluluk doğurmaz. Dayanak: 5237 sayılı Türk Ceza Kanunu m. 24.",
      "l": 2,
-     "k": "5237 sayılı TCK m. 24"
+     "k": "5237 sayılı Türk Ceza Kanunu m. 24"
     },
     {
      "q": "1632 sayılı Kanun bakımından aşağıdaki ifadelerden hangileri doğrudur?\nI. Firar süresi içinde yakalanana iki aydan altı aya kadar hapis verilir.\nII. Seferberlikte pişmanlık indirimi için süre altı haftadan bir haftaya iner.\nIII. Yurt dışı kaçmada barıştaki süre altı gündür.",
@@ -11689,7 +11700,7 @@
      "a": 2,
      "e": "I doğrudur: firar ve yabancı ülkeye kaçma süreleri dolmadan yakalananlara iki aydan altı aya kadar hapis verilir. II doğrudur: kaçtığından itibaren barışta altı hafta içinde kendiliğinden dönen kaçağın cezası yarısına kadar indirilir; seferberlikte bu süre bir haftadır. III yanlıştır: yabancı ülkeye kaçmada barıştaki süre üç gündür, seferberlikte bir güne iner. Altı gün yurt içi firar süresidir. Bu nedenle doğru cevap I ve II’dir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 67, m. 68, m. 73.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 67, m. 68, m. 73"
     },
     {
      "q": "Aşağıdaki suçları 1632 sayılı Kanun’daki temel hapis cezalarının üst sınırına göre en hafiften en ağıra doğru sıralayınız.\nI. Asılsız şikâyet\nII. Emri hiç yapmama\nIII. Kendini askerliğe yaramaz hâle getirme\nIV. Emri açıkça reddetme",
@@ -11703,7 +11714,7 @@
      "a": 0,
      "e": "Asılsız şikâyetin cezası üç aya kadar hapistir. Emri hiç yapmama bir aydan bir yıla, emri açıkça reddetme üç aydan iki yıla kadar hapisle cezalandırılır. Kendini askerliğe yaramaz hâle getirmenin temel cezası ise bir yıldan beş yıla kadar hapistir. Üst sınırlar üç ay, bir yıl, iki yıl ve beş yıl olduğundan doğru sıralama I – II – IV – III’tür. İki itaatsizlik türünün yerini değiştiren sıralamalar, açık reddin daha ağır cezalandırıldığını gözden kaçırır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 79, m. 84, m. 87.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 79, m. 84, m. 87"
     },
     {
      "q": "Er Kenan, hizmet dışında kantinde karşılaştığı ve aralarında husumet bulunan üst rütbeli bir çavuşa, olayın koşulları da dikkate alındığında az vahim sayılabilecek biçimde bir kez itip kakmıştır. Mahkeme fiili az vahim kabul ederse alt sınır ne olur?",
@@ -11762,7 +11773,7 @@
      "k": "1632 sayılı Askerî Ceza Kanunu m. 2"
     },
     {
-     "q": "Uluslararası bir karargâhta resmî görevle bulunan Binbaşı Cüneyt, görev sırasında astına karşı askerî bir suç işlemiştir. Suç yeri bakımından 1632 sayılı Kanun’a göre hangisi doğrudur?",
+     "q": "Yurt dışındaki uluslararası bir karargâhta resmî görevle bulunan Binbaşı Cüneyt, görev sırasında astına karşı askerî bir suç işlemiştir. Suç yeri bakımından 1632 sayılı Kanun’a göre hangisi doğrudur?",
      "o": [
       "Türk askerî birliği içinde işlenmediği için Türk kanunları uygulanamaz",
       "Yalnız bulunulan ülkenin kanunları uygulanır",
@@ -11785,7 +11796,7 @@
       "Altı günden fazla uzak kaldığı için firar oluşmuştur"
      ],
      "a": 4,
-     "e": "Barışta kıtasından veya görevi gereği bulunmak zorunda olduğu yerden izinsiz olarak altı günden fazla uzaklaşan askerî şahıs firar suçunu işler. Tuğrul’un bulunması gereken yer görevli olduğu gemidir; sekiz gün dönmediği için altı günlük süre aşılmıştır. Gemi yurt içi limanda olduğundan yabancı ülkeye kaçma söz konusu değildir. Deniz kuvvetleri için ayrı bir süre öngörülmemiştir. Askerî mevzuatta gemiler de kışla gibi askerin barındığı yer kabul edilir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66.",
+     "e": "Barışta kıtasından veya görevi gereği bulunmak zorunda olduğu yerden izinsiz olarak altı günden fazla uzaklaşan askerî şahıs firar suçunu işler. Tuğrul’un bulunması gereken yer görevli olduğu gemidir; sekiz gün dönmediği için altı günlük süre aşılmıştır. Gemi yurt içi limanda olduğundan yabancı ülkeye kaçma söz konusu değildir. Deniz kuvvetleri için ayrı bir süre öngörülmemiştir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66.",
      "l": 1,
      "k": "1632 sayılı Askerî Ceza Kanunu m. 66"
     },
@@ -11815,7 +11826,7 @@
      "a": 3,
      "e": "Seferberlikte firar süreleri yarıya iner; izinsiz uzaklaşmada süre üç gündür. Nazım beş gün uzak kaldığından firar suçu oluşmuştur. Kaçak, kaçtığından itibaren barışta altı hafta, seferberlikte bir hafta içinde kendiliğinden dönerse cezası yarısına kadar indirilir. Beşinci gün bir haftalık sürenin içindedir; indirim şartı gerçekleşmiştir. Kendiliğinden döndüğü için süre içinde yakalanma hükmü uygulanmaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66, m. 73.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 73"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 66, m. 73"
     },
     {
      "q": "Nöbet kulübesinde silahıyla nöbet tutan Er Enes’e devriye astsubayı, nöbet defterini imzalamasını emretmiş; Enes reddederek imzalamamıştır. Fiil bakımından hangisi doğrudur?",
@@ -11827,9 +11838,9 @@
       "Fiil firar suçunun bir türüdür"
      ],
      "a": 1,
-     "e": "İtaatsizlik suçunda Kanun, fiilin toplu asker karşısında, silahlı iken veya hizmetten sıyrılmak kastıyla işlenmesini ağırlatıcı neden sayar ve bu hâllerde altı aydan beş yıla kadar hapis öngörür. Enes, hizmetin gerektirdiği silahı taşıyarak nöbet tutarken emri reddetmiştir; bu nedenle “silahlı” sayılır. Nöbetçinin hizmete ilişkin emir almasına engel bir durum yoktur. Zor veya tehdit bulunmadığından mukavemet de oluşmaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 87.",
+     "e": "İtaatsizlik suçunda Kanun, fiilin toplu asker karşısında, silahlı iken veya hizmetten sıyrılmak kastıyla işlenmesini ağırlatıcı neden sayar ve bu hâllerde altı aydan beş yıla kadar hapis öngörür. Enes, hizmetin gerektirdiği silahı taşıyarak nöbet tutarken emri reddetmiştir; bu nedenle “silahlı” sayılır. Nöbetçinin hizmete ilişkin emir almasına engel bir durum yoktur. Zor veya tehdit bulunmadığından mukavemet de oluşmaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 88.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 87"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 88"
     },
     {
      "q": "Aşağıdakilerden hangileri 1632 sayılı Kanun’a göre askerî şahıs sayılır?\nI. Kara Harp Okulu öğrencisi\nII. MSB kadrosunda çalışan sivil memur\nIII. Askerlik şubesinde yoklaması yapılan yükümlü",
@@ -11843,7 +11854,7 @@
      "a": 2,
      "e": "Kanun’a göre askerî şahıslar; subaylar, astsubaylar, MSB ile TSK kadro ve kuruluşunda çalışan sivil personel, uzman erbaş, sözleşmeli erbaş ve er, erbaş ve erler ile askerî öğrencilerdir. Harp okulu öğrencisi askerî öğrenci, MSB kadrosundaki sivil memur ise sivil personel olarak askerî şahıstır. Yoklaması yapılan yükümlü ise henüz silah altına alınmamıştır; askerî şahıs sayılmaz. Bu nedenle doğru cevap I ve II’dir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 3.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 3"
     },
     {
      "q": "Barışta yoklama kaçağı Rıfat hakkında verilen idari para cezası kesinleşmiş; Rıfat bundan on dört ay sonra kendiliğinden askerlik şubesine başvurmuştur. Rıfat’a öngörülen ceza aralığı hangisidir?",
@@ -11885,7 +11896,7 @@
      "a": 4,
      "e": "Ölüm cezası 2004 yılında Anayasa’dan ve 5218 sayılı Kanun ile tüm kanunlardan kaldırılmıştır. Bu değişiklikle kanunlarda öngörülen ölüm cezası yerine ağırlaştırılmış müebbet hapis cezası getirilmiştir. Bu nedenle 1632 sayılı Kanun’da metin olarak kalmış “ölüm cezası” ifadeleri, ağırlaştırılmış müebbet hapis olarak anlaşılmalıdır. Sıradan müebbet hapis daha hafif infaz rejimine tabidir; otuz yıl hapis ve askerlikten çıkarma ise bu dönüşümün karşılığı değildir. Dayanak: 5218 sayılı Kanun; 1632 sayılı Askerî Ceza Kanunu.",
      "l": 1,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "5218 sayılı Kanun; 1632 sayılı Askerî Ceza Kanunu"
     },
     {
      "q": "Jandarma Astsubayı Emre hakkında hem firar suçu nedeniyle ceza soruşturması hem de aynı olay nedeniyle disiplin soruşturması başlatılmıştır. Disiplin soruşturması hangi kanuna göre yürütülür?",
@@ -11899,7 +11910,7 @@
      "a": 3,
      "e": "Jandarma personelinin asker kişi niteliği devam ettiği için firar gibi askerî suçlarda 1632 sayılı Kanun uygulanabilir. Ancak jandarma personelinin disiplin işleri, İçişleri Bakanlığına bağlanmasından sonra 7068 sayılı Genel Kolluk Disiplin Kanunu’na tabidir. 6413 sayılı Kanun TSK personelinin disiplinini düzenler. Ceza ve disiplin soruşturmaları birbirinden bağımsız yürür; birinin sonucu diğerini kendiliğinden ortadan kaldırmaz. Dayanak: 7068 sayılı Genel Kolluk Disiplin Kanunu.",
      "l": 2,
-     "k": "7068 sayılı Genel Kolluk Disiplin Kanunu; 1632 sayılı Askerî Ceza Kanunu"
+     "k": "7068 sayılı Genel Kolluk Disiplin Kanunu"
     },
     {
      "q": "Barış zamanında askerî suçlara ilişkin davalarda kanun yolu (temyiz) incelemesini hangi yüksek mahkeme yapar?",
@@ -11911,12 +11922,12 @@
       "Uyuşmazlık Mahkemesi"
      ],
      "a": 2,
-     "e": "2017 Anayasa değişikliğiyle Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi kaldırılmış, barış zamanında askerî mahkeme kurulması kural olarak yasaklanmıştır. Bu nedenle asker kişilerin askerî suçları adli yargıda, asliye ceza ve ağır ceza mahkemelerinde görülür; temyiz incelemesi de Yargıtay tarafından yapılır. Yargıtay’da askerî suçlara bakan özel daireler belirlenmiştir. Danıştay idari yargının, Uyuşmazlık Mahkemesi ise yargı kolları arasındaki görev uyuşmazlıklarının merciidir. Dayanak: Anayasa m. 145, m. 154.",
+     "e": "2017 Anayasa değişikliğiyle Askerî Yargıtay ve Askerî Yüksek İdare Mahkemesi kaldırılmış, barış zamanında askerî mahkeme kurulması kural olarak yasaklanmıştır. Bu nedenle asker kişilerin askerî suçları adli yargıda, asliye ceza ve ağır ceza mahkemelerinde görülür; temyiz incelemesi de Yargıtay tarafından yapılır. Bu suçlara bakacak Yargıtay daireleri iş bölümüyle belirlenir. Danıştay idari yargının, Uyuşmazlık Mahkemesi ise yargı kolları arasındaki görev uyuşmazlıklarının merciidir. Dayanak: Anayasa m. 142, m. 154.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "Anayasa m. 142, m. 154"
     },
     {
-     "q": "Yurt dışındaki bir tatbikatta, birliğinden ayrılarak askerî bir araçla kaçan Er Murat, yabancı bir ülkede dört gün kalmıştır. Barış zamanında Murat’a öngörülen ceza aralığı hangisidir?",
+     "q": "Yurt dışındaki bir tatbikatta, birliğinden ayrılarak beraberinde silahını götürerek kaçan Er Murat, yabancı bir ülkede dört gün kalmıştır. Barış zamanında Murat’a öngörülen ceza aralığı hangisidir?",
      "o": [
       "Üç yıldan yedi yıla kadar hapis",
       "Bir yıldan beş yıla kadar hapis",
@@ -11925,7 +11936,7 @@
       "Beş yıldan on yıla kadar hapis"
      ],
      "a": 0,
-     "e": "Yurt dışındaki birliğinden kaçıp üç günü geçiren asker kişi yabancı ülkeye kaçmış sayılır ve temel olarak bir yıldan beş yıla kadar hapis alır. Kaçma silah veya savaş aracıyla, hizmet sırasında yapılmışsa ya da fail mükerrirse ceza üç yıldan yedi yıla kadar hapse çıkar. Murat askerî bir araçla kaçmış ve dört gün yabancı ülkede kalmıştır; ağırlatıcı hâl gerçekleşmiştir. Bir yıldan üç yıla kadar hapis yurt içi firarın temel cezasıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 67.",
+     "e": "Yurt dışındaki birliğinden kaçıp üç günü geçiren asker kişi yabancı ülkeye kaçmış sayılır ve temel olarak bir yıldan beş yıla kadar hapis alır. Kaçma silah veya savaş aracıyla, hizmet sırasında yapılmışsa ya da fail mükerrirse ceza üç yıldan yedi yıla kadar hapse çıkar. Murat silahıyla kaçmış ve dört gün yabancı ülkede kalmıştır; ağırlatıcı hâl gerçekleşmiştir. Bir yıldan üç yıla kadar hapis yurt içi firarın temel cezasıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 67.",
      "l": 2,
      "k": "1632 sayılı Askerî Ceza Kanunu m. 67"
     },
@@ -11969,7 +11980,7 @@
      "a": 3,
      "e": "Gerçeğe aykırı rapor düzenleme veya bilerek sunma suçunun cezası altı aydan üç yıla kadar hapistir; bir aydan bir yıla kadar hapis ise emri hiç yapmama türündeki itaatsizliğin cezasıdır. Bu nedenle yanlış eşleştirme gerçeğe aykırı rapora ilişkin olandır. Mukavemet altı aydan on yıla, asılsız şikâyet üç aya, astına kötü muamele iki yıla, kendini askerliğe yaramaz hâle getirme ise bir yıldan beş yıla kadar hapisle cezalandırılır; bu eşleştirmeler doğrudur. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 134.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 134"
     },
     {
      "q": "Çavuş Levent, eziyet amacıyla Er Sinan’ı yağmur altında saatlerce gereksiz kazı işine zorlamış ve Sinan bu nedenle hastalanarak revire kaldırılmıştır. Levent’in fiili hakkında hangisi doğrudur?",
@@ -12014,7 +12025,7 @@
      "k": "1632 sayılı Askerî Ceza Kanunu m. 79"
     },
     {
-     "q": "Yedek astsubay olarak kısa süreli askerlik hizmeti için celp edilen Murat, birlikte bulunduğu sırada bölük komutanına hizmetle ilgili bir konuda hakaret etmiştir. Murat hakkında hangi kanunun hakaret hükmü uygulanır?",
+     "q": "Yedek astsubay olarak kısa süreli askerlik hizmeti için celp edilen Murat, birliğinde bulunduğu sırada bölük komutanına hizmetle ilgili bir konuda hakaret etmiştir. Murat hakkında hangi kanunun hakaret hükmü uygulanır?",
      "o": [
       "Yalnız Türk Ceza Kanunu",
       "Yalnız 6413 sayılı Disiplin Kanunu",
@@ -12023,7 +12034,7 @@
       "1632 sayılı Askerî Ceza Kanunu"
      ],
      "a": 4,
-     "e": "İhtiyattaki askerî şahıslar, askerî hizmette bulundukları sürece 1632 sayılı Kanun’a tabidir. Murat celp edilmiş ve birlikte hizmet yapmaktadır; bu süre içinde amirine hakaret ettiği için Askerî Ceza Kanunu’ndaki amire hakaret hükmü uygulanır. Hakaret hizmetle ilgili olduğundan ceza da ağırlaşabilir. Terhis edildikten sonra sivil hayatta yapılsaydı genel hükümler uygulanırdı. Askeralma Kanunu yükümlülüğün yerine getirilmesini düzenler, bu suçla ilgili değildir. Dayanak: 1632 sayılı Askerî Ceza Kanunu.",
+     "e": "İhtiyattaki askerî şahıslar, askerî hizmette bulundukları sürece 1632 sayılı Kanun’a tabidir. Murat celp edilmiş ve birliğinde hizmet yapmaktadır; bu süre içinde amirine hakaret ettiği için Askerî Ceza Kanunu’ndaki amire hakaret hükmü uygulanır. Hakaret hizmetle ilgili olduğundan ceza da ağırlaşabilir. Terhis edildikten sonra sivil hayatta yapılsaydı genel hükümler uygulanırdı. Askeralma Kanunu yükümlülüğün yerine getirilmesini düzenler, bu suçla ilgili değildir. Dayanak: 1632 sayılı Askerî Ceza Kanunu.",
      "l": 1,
      "k": "1632 sayılı Askerî Ceza Kanunu"
     },
@@ -12095,7 +12106,7 @@
      "a": 0,
      "e": "İç Hizmet Kanunu TSK mensuplarının siyasi faaliyette bulunmasını ve siyasi parti ile derneklere girmesini yasaklar; ancak Millî Savunma Bakanlığının yayımladığı siyasi amaç gütmeyen derneklere girmelerine izin verir. Askerî Ceza Kanunu’ndaki siyasi faaliyet suçu da siyasi amaçlı fiillere yöneliktir. Burcu’nun üye olduğu dernek bu listede yer aldığından fiili suç oluşturmaz. İzin subay ve astsubay ayrımı yapmaz. Dayanak: 211 sayılı TSK İç Hizmet Kanunu m. 43.",
      "l": 2,
-     "k": "211 sayılı TSK İç Hizmet Kanunu m. 43; 1632 sayılı Askerî Ceza Kanunu m. 148"
+     "k": "211 sayılı TSK İç Hizmet Kanunu m. 43"
     },
     {
      "q": "Astsubay Taner, yakıt tüketim raporunu hazırlarken bir hesaplama hatası yapmış ve rakamı yanlış yazmıştır; hatanın farkında değildir. Taner hakkında gerçeğe aykırı rapor suçu bakımından hangisi doğrudur?",
@@ -12165,7 +12176,7 @@
      "a": 4,
      "e": "TCK’nın genel esasları, Askerî Ceza Kanunu’nda aksi yazılı değilse askerî suçlara da uygulanır. Meşru savunma da bu genel esaslardandır. Yaşar’a yönelik haksız, gerçekleşmekte olan ve hayatını tehdit eden bir saldırı vardır; Yaşar saldırıyı durdurmak için yalnız gerekli ölçüde güç kullanmıştır. Saldıranın üst olması bu hukuka uygunluk nedenini ortadan kaldırmaz. Bu nedenle fiili taarruz veya mukavemet olarak cezalandırılmaz. Dayanak: 5237 sayılı TCK m. 25; 1632 sayılı Askerî Ceza Kanunu m. 1.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 1; 5237 sayılı TCK m. 25"
+     "k": "5237 sayılı TCK m. 25; 1632 sayılı Askerî Ceza Kanunu m. 1"
     },
     {
      "q": "İzinden dönerken geçirdiği trafik kazası nedeniyle hastaneye kaldırılan Er Sefa, izin bitiminden itibaren on gün boyunca hastanede yatmış ve birliğine dönememiştir. Durum birliğe bildirilmiştir. Sefa hakkında hangisi doğrudur?",
@@ -12205,9 +12216,9 @@
       "Asker kişilerin aile hukukuna ilişkin davalarına"
      ],
      "a": 2,
-     "e": "2017 değişikliğinden sonra Anayasa’nın 145. maddesine göre disiplin mahkemeleri dışında askerî mahkeme kurulamaz. Ancak savaş hâlinde asker kişilerin görevleriyle ilgili işledikleri suçlara bakmak üzere askerî mahkemeler kurulabilir. Bu mahkemelerin görevi asker kişilerin görevle bağlantılı suçlarıyla sınırlıdır; sivillerin her türlü suçu, idari uyuşmazlıklar veya aile hukuku davaları bu mahkemelerin görev alanına girmez. Dayanak: Türkiye Cumhuriyeti Anayasası m. 145.",
+     "e": "2017 değişikliğinden sonra Anayasa’nın 142. maddesine göre disiplin mahkemeleri dışında askerî mahkeme kurulamaz. Ancak savaş hâlinde asker kişilerin görevleriyle ilgili işledikleri suçlara bakmak üzere askerî mahkemeler kurulabilir. Bu mahkemelerin görevi asker kişilerin görevle bağlantılı suçlarıyla sınırlıdır; sivillerin her türlü suçu, idari uyuşmazlıklar veya aile hukuku davaları bu mahkemelerin görev alanına girmez. Dayanak: Türkiye Cumhuriyeti Anayasası m. 142.",
      "l": 1,
-     "k": "Anayasa m. 145"
+     "k": "Türkiye Cumhuriyeti Anayasası m. 142"
     },
     {
      "q": "Devriye görevi sırasında devriye güzergâhını terk edip kaçan Er Bayram, kaçışının ikinci gününde jandarma tarafından bir otelde yakalanmıştır. Bayram hakkında hangisi doğrudur?",
@@ -12219,9 +12230,9 @@
       "Otelde bulunduğu için yabancı ülkeye kaçmış sayılır"
      ],
      "a": 3,
-     "e": "Firar ve yabancı ülkeye kaçmada süreler dolmadan yakalananlara iki aydan altı aya kadar hapis verilir. Ancak Kanun, silahla kaçma ve hizmet sırasında kaçma hâllerinde gün unsurunun aranmayacağını belirtir. Bayram devriye görevi sırasında, yani hizmet yaparken kaçmıştır; ikinci gün yakalanmış olsa da firar suçu oluşur ve hizmet sırasında kaçma ağırlatıcı hâli nedeniyle ceza iki yıldan aşağı olamaz. Devriye açıkça bir askerî hizmettir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66, m. 68.",
+     "e": "Firar ve yabancı ülkeye kaçmada süreler dolmadan yakalananlara iki aydan altı aya kadar hapis verilir. Ancak Kanun, silahla kaçma ve hizmet sırasında kaçma hâllerinde gün unsurunun aranmayacağını belirtir. Bayram devriye görevi sırasında, yani hizmet yaparken kaçmıştır; ikinci gün yakalanmış olsa da gün unsuru aranmaz ve Kanun gereği ceza artırılır; bu nedenle “yalnız iki aydan altı aya kadar hapis” denemez. Devriye açıkça bir askerî hizmettir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 66, m. 68.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 68"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 66, m. 68"
     },
     {
      "q": "Köy muhtarı Hasan, köyde askerî kıyafetli, birliğinden kaçtığını söyleyen yabancı bir gencin dolaştığını öğrenmiştir. Muhtarın yapması gereken işlem hangisidir?",
@@ -12235,7 +12246,7 @@
      "a": 0,
      "e": "Köy Kanunu, şüpheli kişileri ve yabancıları görür görmez en yakın karakola haber vermeyi muhtarın Devlet işleri arasında sayar. Firar bir askerî suçtur ve firari askerin yakalanması kolluğun görevidir. Bu nedenle muhtar genci saklamamalı, uzaklaştırmamalı ya da kendi başına sorgulamaya kalkışmamalı; durumu hemen jandarma karakoluna bildirmelidir. Bildirimi ihtiyar meclisinin toplantısına bırakmak, “hemen” bildirme yükümlülüğüyle bağdaşmaz. Dayanak: 442 sayılı Köy Kanunu m. 36.",
      "l": 1,
-     "k": "442 sayılı Köy Kanunu m. 36; 1632 sayılı Askerî Ceza Kanunu"
+     "k": "442 sayılı Köy Kanunu m. 36"
     },
     {
      "q": "Er Cihan, sabah içtimasında hizmetle ilgili bir uyarı yapan takım komutanına o anda hakaret etmiştir. Cihan’a öngörülen ceza aralığı hangisidir?",
@@ -12291,7 +12302,7 @@
      "a": 3,
      "e": "I yanlıştır: firar suçu oluştuktan sonra kendiliğinden dönmek cezayı kaldırmaz; barışta altı hafta, seferberlikte bir hafta içinde dönülürse ceza yarısına kadar indirilir. II doğrudur: Kanun amire veya üste fiilen taarruz edeni olduğu gibi buna teşebbüs edeni de aynı hüküm içinde cezalandırır. III doğrudur: askerî şahısların askerî olmayan suçlarına genel ceza kanunu, yani TCK uygulanır. Bu nedenle doğru cevap II ve III’tür. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 2, m. 73, m. 91.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 2, m. 73, m. 91"
     },
     {
      "q": "Aşağıdaki ifadelerden hangileri 1632 sayılı Kanun’a göre doğrudur?\nI. Seferberlikte siyasi faaliyet suçunun cezası iki katına çıkar.\nII. Hizmet sırasında kaçmada firar cezası iki yıldan aşağı olamaz.\nIII. Silahlı eşkıya düşman sayılır.",
@@ -12305,7 +12316,7 @@
      "a": 4,
      "e": "Üç ifade de doğrudur. I: siyasi faaliyette bulunan askerî şahsa barışta bir aydan beş yıla kadar hapis verilir, seferberlikte bu ceza iki kat olarak uygulanır. II: firarda silah veya ordu eşyası götürme, mükerrirlik ve hizmet yaparken kaçma hâllerinde ceza iki yıldan aşağı olamaz. III: Kanun silahlı eşkıyayı açıkça düşman sayar. Bu nedenle tüm öncülleri içeren seçenek doğrudur; yalnız bir veya iki öncülü içeren seçenekler eksiktir. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 10, m. 66, m. 148.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 10, m. 66, m. 148"
     },
     {
      "q": "Barış zamanında daha önce yabancı ülkeye kaçma suçundan hüküm giymiş olan Er Turan, yeniden izinsiz olarak sınırı geçmiş ve yurt dışında beş gün kalmıştır. Turan’a öngörülen ceza aralığı hangisidir?",
@@ -12373,9 +12384,9 @@
       "Altı aydan üç yıla kadar hapis"
      ],
      "a": 2,
-     "e": "İtaatsizlik suçunda Kanun, emrin yerine getirilmemesinin sonucunu da dikkate alır. İtaatsizlik sonucunda insan hayatı tehlikeye girmiş veya büyük bir zarar meydana gelmişse ceza bir yıldan on yıla kadar hapse çıkar. Faruk’un emri yapmaması yangının büyümesine ve cephaneliğe büyük maddi zarar verilmesine yol açmıştır. Toplu asker karşısı gibi ağırlatıcı hâller olmasa da zarar sonucu bu ağır kademeyi uygulatır. Altı aydan beş yıla kadar hapis toplu asker karşısı, silahlı olma gibi hâllerin cezasıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 87.",
+     "e": "İtaatsizlik suçunda Kanun, emrin yerine getirilmemesinin sonucunu da dikkate alır. İtaatsizlik sonucunda insan hayatı tehlikeye girmiş veya büyük bir zarar meydana gelmişse ceza bir yıldan on yıla kadar hapse çıkar. Faruk’un emri yapmaması yangının büyümesine ve cephaneliğe büyük maddi zarar verilmesine yol açmıştır. Toplu asker karşısı gibi ağırlatıcı hâller olmasa da zarar sonucu bu ağır kademeyi uygulatır. Altı aydan beş yıla kadar hapis toplu asker karşısı, silahlı olma gibi hâllerin cezasıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 89.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 87"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 89"
     },
     {
      "q": "Zorlu bir arazi görevine gitmemek için hasta numarası yapmaya karar veren Er Tarık, takım komutanının “Teçhizatını al, araca bin” emrini yerine getirmemiştir. Ortamda toplu asker yoktur ve Tarık silahsızdır. Tarık’ın itaatsizliği hangi ceza aralığına girer?",
@@ -12387,9 +12398,9 @@
       "İki aydan altı aya kadar hapis"
      ],
      "a": 3,
-     "e": "Kanun itaatsizliği kademelendirir ve fiilin toplu asker karşısında, silahlı iken veya hizmetten sıyrılmak kastıyla işlenmesini ağırlatıcı hâl sayar; bu hâllerde altı aydan beş yıla kadar hapis öngörülür. Tarık’ın emri yapmamasının amacı arazi görevinden kurtulmaktır; yani hizmetten sıyrılma kastı vardır. Toplu asker ve silah unsuru bulunmasa da bu kasıt tek başına ağırlaştırmaya yeter. Bir aydan bir yıla kadar hapis yalnız emri yapmamanın temel cezasıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 87.",
+     "e": "Kanun itaatsizliği kademelendirir ve fiilin toplu asker karşısında, silahlı iken veya hizmetten sıyrılmak kastıyla işlenmesini ağırlatıcı hâl sayar; bu hâllerde altı aydan beş yıla kadar hapis öngörülür. Tarık’ın emri yapmamasının amacı arazi görevinden kurtulmaktır; yani hizmetten sıyrılma kastı vardır. Toplu asker ve silah unsuru bulunmasa da bu kasıt tek başına ağırlaştırmaya yeter. Bir aydan bir yıla kadar hapis yalnız emri yapmamanın temel cezasıdır. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 88.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 87"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 88"
     },
     {
      "q": "Er Necdet, tabur komutanına hitaben yazıp resmî kayda giren dilekçesinde, kendisine izin vermeyen bölük komutanı hakkında ağır aşağılayıcı ifadeler kullanmıştır. Hakaretin cezası bakımından hangisi doğrudur?",
@@ -12415,9 +12426,9 @@
       "Valilik"
      ],
      "a": 3,
-     "e": "2017 Anayasa değişikliğiyle barış zamanında askerî mahkemeler kaldırılmıştır. Bu değişikliğin sonucu olarak askerî savcılıklar da faaliyetine son vermiş; asker kişilerin askerî suçlarına ilişkin soruşturmalar Cumhuriyet başsavcılıklarınca yürütülmeye başlanmıştır. Kovuşturma ise asliye ceza veya ağır ceza mahkemelerinde yapılır. Garnizon komutanlığı ve askerlik şubesi idari askerî birimlerdir; valilik de genel idare makamıdır ve ceza soruşturması yürütmez. Dayanak: Türkiye Cumhuriyeti Anayasası m. 145.",
+     "e": "2017 Anayasa değişikliğiyle barış zamanında askerî mahkemeler kaldırılmıştır. Bu değişikliğin sonucu olarak askerî savcılıklar da faaliyetine son vermiş; asker kişilerin askerî suçlarına ilişkin soruşturmalar Cumhuriyet başsavcılıklarınca yürütülmeye başlanmıştır. Kovuşturma ise asliye ceza veya ağır ceza mahkemelerinde yapılır. Garnizon komutanlığı ve askerlik şubesi idari askerî birimlerdir; valilik de genel idare makamıdır ve ceza soruşturması yürütmez. Dayanak: Türkiye Cumhuriyeti Anayasası m. 142.",
      "l": 1,
-     "k": "1632 sayılı Askerî Ceza Kanunu"
+     "k": "Türkiye Cumhuriyeti Anayasası m. 142"
     },
     {
      "q": "Er Emir, hizmet dışında kışla bahçesinde karşılaştığı kendi takımından olmayan bir astsubaya, aralarında geçen tartışma nedeniyle yumrukla saldırmıştır. Saldırı silahsız ve toplu asker karşısında değildir; az vahim hâl de yoktur. Öngörülen hapis cezasının alt sınırı nedir?",
@@ -12445,7 +12456,7 @@
      "a": 4,
      "e": "Firar 1632 sayılı Kanun’da düzenlenmiş bir askerî suçtur. Uyuşturucu madde ticareti ise kışla dışında işlenmiş, askerî olmayan bir suçtur; askerî şahısların askerî olmayan suçlarına TCK uygulanır. İki fiil ayrı hukuki değerleri ihlal ettiğinden biri diğerinin içinde erimez; jandarma hem firar hem de TCK’daki uyuşturucu suçu bakımından ayrı ayrı işlem yapar. Kişinin asker olması uyuşturucu fiilini suç olmaktan çıkarmaz. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 2.",
      "l": 2,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 2; 5237 sayılı TCK"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 2"
     },
     {
      "q": "Celp döneminde sevk edildiği birliğe hiç katılmayan yükümlü İlyas ile birliğine katılıp yemin ettikten sonra izinsiz ayrılarak on gün dönmeyen Er Burak’ın durumları hangi hükümlere göre değerlendirilir?",
@@ -12459,7 +12470,7 @@
      "a": 2,
      "e": "Kanun, askerlik yükümlülüğünden kaçma suçlarını farklı aşamalara göre ayırır. Sevk edildiği birliğe hiç katılmayan yükümlü, yoklama kaçağı ve bakayaya ilişkin kademeli hükme tabidir; bu hapis cezaları da idari para cezası kesinleştikten sonra devreye girer. Birliğine katılıp askerî şahıs olduktan sonra izinsiz ayrılan ve altı günden fazla dönmeyen kişi ise firar suçunu işler. İlyas birliğe hiç katılmadığından firar faili olamaz. Yurt dışına çıkılmadığından yabancı ülkeye kaçma yoktur. Dayanak: 1632 sayılı Askerî Ceza Kanunu m. 63, m. 66.",
      "l": 3,
-     "k": "1632 sayılı Askerî Ceza Kanunu m. 63; m. 66"
+     "k": "1632 sayılı Askerî Ceza Kanunu m. 63, m. 66"
     }
    ]
   },
@@ -13739,11 +13750,11 @@
       "Dışişleri Bakanlığı"
      ],
      "a": 0,
-     "e": "Yoklama kaçakları ve bakayalar yakalanmak üzere Bakanlıkça İçişleri Bakanlığına bildirilir. Polis ve jandarma, kimlik kontrolü veya başka bir işlem sırasında bu kişileri tespit ettiğinde yakalayarak askerlik şubesine teslim eder.",
+     "e": "Yoklama kaçakları ve bakayalar yakalanmak üzere Bakanlıkça İçişleri Bakanlığına bildirilir. Polis ve jandarma, kimlik kontrolü veya başka bir işlem sırasında bu kişileri tespit ettiğinde yakalayarak mesai saatleri içinde en yakın askerlik şubesine getirir. Mesai saatleri dışında veya askerlik şubesinin bulunmadığı yerlerde yakalananlar ise kolluğun düzenlediği tutanağa istinaden derhâl serbest bırakılır.",
      "l": 1
     },
     {
-     "q": "Gece devriyesindeki Polis Memuru Elif, kimlik sorgusunda Volkan’ın bakaya olduğunu tespit etmiştir. Volkan başka bir suç işlememiştir. 7179 sayılı Kanun’a göre Elif’in yapması gereken işlem hangisidir?",
+     "q": "Mesai saatleri içinde devriye görevi yapan Polis Memuru Elif, şubenin bulunduğu ilçede yaptığı kimlik sorgusunda Volkan’ın bakaya olduğunu tespit etmiştir. Volkan başka bir suç işlememiştir. 7179 sayılı Kanun’a göre Elif’in yapması gereken işlem hangisidir?",
      "o": [
       "Volkan’ı uyarıp serbest bırakmak, işlem yapmamak",
       "Volkan’a idari para cezasını kendisi yazmak",
@@ -13752,7 +13763,7 @@
       "Volkan’ı doğrudan cezaevine götürmek"
      ],
      "a": 2,
-     "e": "Polis ve jandarma, tespit ettikleri yoklama kaçağı ve bakayaları yakalayarak askerlik şubesine teslim eder. İdari para cezasını kolluk değil askerlik şubesi başkanı verir; kişi cezaevine değil şubeye götürülür.",
+     "e": "Polis ve jandarma, tespit ettikleri yoklama kaçağı ve bakayaları yakalayarak mesai saatleri içinde en yakın askerlik şubesine getirir. Mesai saatleri dışında veya askerlik şubesinin bulunmadığı yerlerde yakalananlar ise kolluğun düzenlediği tutanağa istinaden derhâl serbest bırakılır. İdari para cezasını kolluk değil askerlik şubesi başkanı verir; kişi cezaevine değil şubeye götürülür.",
      "l": 1
     },
     {
@@ -13929,7 +13940,7 @@
      "k": "7179 sayılı Askeralma Kanunu m. 3"
     },
     {
-     "q": "İzninden dönmesi gereken tarihte birliğine katılmayan Er Sinan, dönüş gününden itibaren dördüncü günde mazeret göstermeden birliğine gelmiştir. Kanun’daki tanımlar dikkate alındığında Sinan’ın eylemi hangi kavrama en uygun düşer?",
+     "q": "İzninden dönmesi gereken tarihte birliğine katılmayan Er Sinan, dönüş gününden itibaren dokuzuncu günde mazeret göstermeden birliğine gelmiştir. Kanun’daki tanımlar dikkate alındığında Sinan’ın eylemi hangi kavrama en uygun düşer?",
      "o": [
       "Saklı",
       "Geç iltihak bakayası",
@@ -13938,9 +13949,9 @@
       "Bakaya"
      ],
      "a": 2,
-     "e": "Kanun’daki tanımlara göre izin, istirahat veya hava değişiminden dönmesi gereken günden itibaren altı gün içinde özürsüz olarak dönmeyenin durumu izin veya hava değişimi tecavüzü olarak adlandırılır. Sinan dördüncü günde dönmüştür; altı günlük sınırı aşmadığından firar söz konusu değildir. Bakaya ve geç iltihak bakayası ilk sevk ile birliğe katılmaya ilişkin kavramlardır; hizmetteki erin izin dönüşüne uygulanmaz. Dayanak: 7179 sayılı Askeralma Kanunu.",
+     "e": "Kanun’daki tanımlara göre izin, istirahat veya hava değişimi alarak ayrılan kişinin dönmeye mecbur olduğu günden itibaren altı gün içinde özürsüz olarak gelmemesi hava değişimi/izin tecavüzüdür. Sinan dokuzuncu günde döndüğünden altı günlük süre aşılmıştır. Firar ise kıtasından izinsiz olarak altı günden fazla uzaklaşmadır; Sinan birliğinden izinle ayrılmıştır. Bakaya ve geç iltihak bakayası ilk sevk ile birliğe katılmaya ilişkin kavramlardır. Dayanak: 7179 sayılı Askeralma Kanunu m. 3.",
      "l": 2,
-     "k": "7179 sayılı Askeralma Kanunu"
+     "k": "7179 sayılı Askeralma Kanunu m. 3"
     },
     {
      "q": "Askerlik şubesinde yeni göreve başlayan memur Seda’ya, şube başkanı yükümlülerin askerlik çağı içinde geçirdiği dönemleri sırasıyla anlatmaktadır. Aşağıdakilerden hangisi bu dönemlerin doğru sıralamasıdır?",
@@ -13985,7 +13996,7 @@
      "k": "7179 sayılı Askeralma Kanunu m. 5"
     },
     {
-     "q": "Yedek subay olarak askerlik yapan Teğmen Barış’ın sevk belgesinde yazılı sevk tarihi 3 Şubat’tır; Barış birliğine 5 Şubat’ta, yol süresi içinde katılmıştır. 7179 sayılı Kanun’a göre Barış’ın askerlik hizmeti hangi tarihte başlamış sayılır?",
+     "q": "Yedek subay olarak askerlik yapan Barış’ın sevk belgesinde yazılı sevk tarihi 3 Şubat’tır; Barış birliğine 5 Şubat’ta, yol süresi içinde katılmıştır. 7179 sayılı Kanun’a göre Barış’ın askerlik hizmeti hangi tarihte başlamış sayılır?",
      "o": [
       "Birliğe fiilen katıldığı 5 Şubat’ta",
       "Askerlik şubesinin celp duyurusunu yayımladığı günde",
@@ -14573,7 +14584,7 @@
      "k": "7179 sayılı Askeralma Kanunu m. 24"
     },
     {
-     "q": "Jandarma karakolunda görevli Uzman Çavuş Sinan, yol kontrolünde aracı durdurulan Rıza’nın bakaya olduğunu GBT sorgusunda tespit etmiştir. Rıza’nın başka bir suçu yoktur. Kanun’a göre kolluğun bu aşamada yapacağı işlem hangisidir?",
+     "q": "Jandarma karakolunda görevli Uzman Çavuş Sinan, mesai saatleri içinde, askerlik şubesinin bulunduğu ilçede yaptığı yol kontrolünde aracı durdurulan Rıza’nın bakaya olduğunu GBT sorgusunda tespit etmiştir. Rıza’nın başka bir suçu yoktur. Kanun’a göre kolluğun bu aşamada yapacağı işlem hangisidir?",
      "o": [
       "Rıza’yı doğrudan Cumhuriyet başsavcılığına sevk etmek",
       "Rıza’yı en yakın askerî birliğe teslim ederek yemin ettirmek",
@@ -14582,7 +14593,7 @@
       "Rıza’yı yakalayarak askerlik şubesine teslim etmek"
      ],
      "a": 4,
-     "e": "Yoklama kaçakları ve bakayalar, askerlik ödevlerini yerine getirmeleri için yakalanmak üzere Millî Savunma Bakanlığınca İçişleri Bakanlığına bildirilir. Polis ve jandarma bu kişileri tespit ettiğinde yakalayarak askerlik şubesine teslim eder. İdari para cezasını kolluk değil, getirildiği askerlik şubesinin başkanı verir. Başka suç bulunmadığından savcılığa sevk gerekmez; birliğe doğrudan teslim de kolluğun görevi değildir. Dayanak: 7179 sayılı Askeralma Kanunu m. 26.",
+     "e": "Yoklama kaçakları ve bakayalar, askerlik ödevlerini yerine getirmeleri için yakalanmak üzere Millî Savunma Bakanlığınca İçişleri Bakanlığına bildirilir. Polis ve jandarma bu kişileri tespit ettiğinde yakalayarak mesai saatleri içinde en yakın askerlik şubesine getirir. Mesai saatleri dışında veya askerlik şubesinin bulunmadığı yerlerde yakalananlar ise kolluğun düzenlediği tutanağa istinaden derhâl serbest bırakılır. İdari para cezasını kolluk değil, getirildiği askerlik şubesinin başkanı verir. Başka suç bulunmadığından savcılığa sevk gerekmez; birliğe doğrudan teslim de kolluğun görevi değildir. Dayanak: 7179 sayılı Askeralma Kanunu m. 26.",
      "l": 1,
      "k": "7179 sayılı Askeralma Kanunu m. 26"
     },
@@ -14596,9 +14607,9 @@
       "Hasan’ı yedek subay adayı olarak eğitime göndermelidir"
      ],
      "a": 2,
-     "e": "Kanun, er statüsündeki bakayaların ele geçirildiklerinde derhâl sevk edileceğini öngörür. Bu kural, kaçak kalan yükümlünün askerlik ödevini gecikmeksizin yerine getirmesini amaçlar. İdari para cezasının tebliği ve ödeme süresinin işlemesi sevki engellemez. Bir sonraki celbin beklenmesi bakayalık hâlini uzatacağından kuralın amacına aykırıdır. Yedek subaylık ise öğrenim durumuna bağlıdır ve olaydaki statüyle ilgisi yoktur. Dayanak: 7179 sayılı Askeralma Kanunu m. 26.",
+     "e": "Kanun, er statüsündeki bakayaların ele geçirildiklerinde derhâl sevk edileceğini öngörür. Bu kural, kaçak kalan yükümlünün askerlik ödevini gecikmeksizin yerine getirmesini amaçlar. İdari para cezasının tebliği ve ödeme süresinin işlemesi sevki engellemez. Bir sonraki celbin beklenmesi bakayalık hâlini uzatacağından kuralın amacına aykırıdır. Yedek subaylık ise öğrenim durumuna bağlıdır ve olaydaki statüyle ilgisi yoktur. Dayanak: 7179 sayılı Askeralma Kanunu m. 21.",
      "l": 2,
-     "k": "7179 sayılı Askeralma Kanunu m. 26"
+     "k": "7179 sayılı Askeralma Kanunu m. 21"
     },
     {
      "q": "Yoklama kaçağı ve bakaya olanların yakalanabilmesi için Kanun’da öngörülen bildirim zinciri hakkında aşağıdakilerden hangisi doğrudur?",
@@ -14993,7 +15004,7 @@
      "k": "7179 sayılı Askeralma Kanunu m. 4"
     },
     {
-     "q": "Yedek subay olarak askerlik yapan Teğmen Ercan, hizmet süresinin uzatılıp uzatılamayacağını öğrenmek istemektedir. Cumhurbaşkanının yetkisi dikkate alındığında yedek subaylar için ulaşılabilecek en uzun hizmet süresi kaç aydır?",
+     "q": "Yedek subay olarak askerlik yapan Ercan, hizmet süresinin uzatılıp uzatılamayacağını öğrenmek istemektedir. Cumhurbaşkanının yetkisi dikkate alındığında yedek subaylar için ulaşılabilecek en uzun hizmet süresi kaç aydır?",
      "o": [
       "6",
       "12",
@@ -15441,7 +15452,7 @@
      "k": "7179 sayılı Askeralma Kanunu"
     },
     {
-     "q": "Askerliği sırasında birliğinden izinsiz ayrılan Er Kadir, sekizinci gün askerî inzibat tarafından yakalanmıştır. Kadir’in arkadaşı Er Polat ise izninden dönmesi gereken günden itibaren beşinci gün birliğine katılmıştır. Kanun’daki tanımlar bakımından hangisi doğrudur?",
+     "q": "Askerliği sırasında birliğinden izinsiz ayrılan Er Kadir, sekizinci gün askerî inzibat tarafından yakalanmıştır. Kadir’in arkadaşı Er Polat ise izninden dönmesi gereken günden itibaren dokuzuncu gün birliğine katılmıştır. Kanun’daki tanımlar bakımından hangisi doğrudur?",
      "o": [
       "Kadir’in eylemi izin tecavüzü, Polat’ın eylemi ise altı günü aştığı için firar kapsamındadır",
       "Her ikisi de geç iltihak bakayası sayılır",
@@ -15450,7 +15461,7 @@
       "Kadir’in eylemi firar tanımına girer; Polat’ın durumu ise izin tecavüzüdür"
      ],
      "a": 4,
-     "e": "Kanun’da firar, kıtasından veya görev yerinden izinsiz olarak altı günden fazla uzaklaşmadır; Kadir sekiz gün uzak kaldığından bu tanıma girer. İzin, istirahat veya hava değişiminden dönmesi gereken günden itibaren altı gün içinde özürsüz dönmeyenin durumu ise izin tecavüzü olarak adlandırılır; Polat beşinci gün döndüğünden altı günü aşmamıştır. Bakaya ve geç iltihak bakayası ilk sevke ilişkin kavramlardır. Dayanak: 7179 sayılı Askeralma Kanunu m. 3.",
+     "e": "Kanun’da firar, kıtasından veya görev yerinden izinsiz olarak altı günden fazla uzaklaşmadır; Kadir sekiz gün uzak kaldığından bu tanıma girer. İzin, istirahat veya hava değişiminden dönmesi gereken günden itibaren altı gün içinde özürsüz dönmeyenin durumu ise izin tecavüzü olarak adlandırılır; Polat izinle ayrılmış ve dokuzuncu gün döndüğünden bu tanıma girer, izinle ayrıldığı için firar değildir. Bakaya ve geç iltihak bakayası ilk sevke ilişkin kavramlardır. Dayanak: 7179 sayılı Askeralma Kanunu m. 3.",
      "l": 3,
      "k": "7179 sayılı Askeralma Kanunu m. 3"
     },
@@ -16974,7 +16985,7 @@
      "l": 1
     },
     {
-     "q": "Lise mezunu Er Okan, askerliğini onbaşı rütbesiyle sürdürürken uzman erbaşlığa başvurmak istemektedir. İlköğretim mezunu Er Hasan ise askerliğini çavuş rütbesiyle tamamlamıştır. 3269 sayılı Kanun’daki tanımlara göre her ikisi de uzman erbaş olursa hangi unvanla istihdam edilebilir?",
+     "q": "Lise mezunu Er Okan, askerliğini çavuş rütbesiyle sürdürürken uzman erbaşlığa başvurmak istemektedir. İlköğretim mezunu Er Hasan ise askerliğini çavuş rütbesiyle tamamlamıştır. 3269 sayılı Kanun’daki tanımlara göre her ikisi de uzman erbaş olursa hangi unvanla istihdam edilebilir?",
      "o": [
       "İkisi de yalnız uzman onbaşı olarak istihdam edilebilir; çavuşluk terfiyle kazanılır",
       "Okan uzman onbaşı, Hasan ise uzman çavuş olarak istihdam edilmek zorundadır",
@@ -16983,7 +16994,7 @@
       "Unvan öğrenime değil, başvuru yılındaki yaşa göre kuvvet komutanlığınca belirlenir"
      ],
      "a": 3,
-     "e": "Kanun’daki tanıma göre uzman çavuş, en az lise mezunu olanlar ile en az ilköğretim mezunu olup askerliğini çavuş rütbesiyle tamamlayanlar arasından istihdam edilir. Okan lise mezunu olduğundan uzman çavuş olabilir; onbaşı rütbesiyle askerlik yapması buna engel değildir. Hasan ilköğretim mezunu olsa da askerliğini çavuş rütbesiyle tamamladığı için o da uzman çavuş olabilir. Uzman onbaşılık için en az ilköğretim mezuniyeti yeterlidir. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 3.",
+     "e": "Kanun’daki tanıma göre uzman çavuş, en az lise mezunu çavuşlar ile en az ilköğretim mezunu olup askerliğini çavuş rütbesiyle tamamlayanlar arasından istihdam edilir. Okan lise mezunu bir çavuş olduğundan uzman çavuş olabilir. Hasan ilköğretim mezunu olsa da askerliğini çavuş rütbesiyle tamamladığı için o da uzman çavuş olabilir. Uzman onbaşılık için en az ilköğretim mezuniyeti yeterlidir. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 3.",
      "l": 2,
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 3"
     },
@@ -17184,7 +17195,7 @@
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 9"
     },
     {
-     "q": "On iki ay önce uzman onbaşı olarak göreve başlayan Uzman Onbaşı Rıza, görevinde başarılı bulunmuştur. Bölük komutanı Rıza’nın uzman çavuşluğa terfi ettirilip ettirilemeyeceğini sormaktadır. 3269 sayılı Kanun’a göre hangisi doğrudur?",
+     "q": "Lise mezunu olan ve on iki ay önce uzman onbaşı olarak göreve başlayan Uzman Onbaşı Rıza, görevinde başarılı bulunmuştur. Bölük komutanı Rıza’nın uzman çavuşluğa terfi ettirilip ettirilemeyeceğini sormaktadır. 3269 sayılı Kanun’a göre hangisi doğrudur?",
      "o": [
       "En az bir yıl başarılı hizmet ettiği için uzman çavuşluğa terfi edebilir",
       "Uzman onbaşılar hiçbir şekilde uzman çavuşluğa terfi edemez",
@@ -17193,7 +17204,7 @@
       "Terfi için lise diploması alması zorunludur"
      ],
      "a": 0,
-     "e": "Kanun, uzman onbaşı olarak en az bir yıl hizmet eden ve görevinde başarılı olanların uzman çavuşluğa terfi edebileceğini düzenler. Rıza on iki ay hizmet etmiş ve başarılı bulunmuştur; bu nedenle terfi şartlarını sağlar. Üç yıllık süre derece yükselmesine ilişkindir. Uzman çavuş tanımında uzman onbaşılıktan uzman çavuşluğa geçirilenler ayrıca sayılmıştır; lise diploması bu terfi yolunda aranmaz. Astsubay meslek yüksekokulu astsubaylığa geçiş yoludur. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 9.",
+     "e": "Kanun, uzman onbaşı olarak en az bir yıl hizmet eden ve görevinde başarılı olanların uzman çavuşluğa terfi edebileceğini düzenler. Rıza on iki ay hizmet etmiş ve başarılı bulunmuştur; bu nedenle terfi şartlarını sağlar. Üç yıllık süre derece yükselmesine ilişkindir. Rıza zaten lise mezunu olduğundan öğrenim durumu terfisine engel değildir. Astsubay meslek yüksekokulu astsubaylığa geçiş yoludur. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 9.",
      "l": 1,
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 9"
     },
@@ -17268,7 +17279,7 @@
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 11"
     },
     {
-     "q": "Uzman Çavuş Selçuk, hizmet gereği geçen yıl yıllık izninin tamamını kullanamamış ve 30 gün devretmiştir. Bu yıl da hizmet gereği 25 gün devretmesi gerekmiştir. Selçuk’un gelecek yıl kullanabileceği yıllık izin toplamı en fazla kaç gündür?",
+     "q": "Uzman Çavuş Selçuk, bu yıl hizmet gereği zorunlu nedenlerle 30 günlük yıllık planlı izninin tamamını kullanamamış ve izni ertesi yıla ertelenmiştir. Selçuk’un gelecek yıl kullanabileceği yıllık izin toplamı en fazla kaç gündür?",
      "o": [
       "30",
       "55",
@@ -17277,7 +17288,7 @@
       "90"
      ],
      "a": 2,
-     "e": "Uzman erbaşların barışta yıllık izni otuz gündür. Hizmet gereği kullanılamayan yıllık izinler ertesi yıla ertelenebilir; ancak ertelenen izinle birlikte toplam izin altmış günü geçemez. Selçuk’un devreden izinleri ve yeni yılın otuz günü toplandığında altmış günü aşan bir rakama ulaşılır; bu nedenle kullanabileceği toplam en fazla 60 gündür. Kendi isteğiyle kullanılmayan izinler ise hiç devredilmez. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 11.",
+     "e": "Uzman erbaşların barışta yıllık planlı izni otuz gündür. Kendi isteği dışında, hizmet gereği zorunlu nedenlerle kullanılamayan yıllık izinler ertelenerek müteakip sene içinde verilebilir; ancak bu müddet hiçbir surette toplam altmış günü geçemez. Selçuk’un ertelenen 30 günü ile gelecek yılın 30 günü toplandığında 30 + 30 = 60 gün eder ve sınırın içinde kalır. Kendi isteğiyle kullanılmayan izinler ise ertesi yıla devredilemez. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 11.",
      "l": 3,
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 11"
     },
@@ -17319,7 +17330,7 @@
       "Her ne sebeple olursa olsun sözleşmesi feshedilen tekrar TSK’ya alınmaz"
      ],
      "a": 4,
-     "e": "Kanun, her ne sebeple olursa olsun sözleşmesi feshedilerek TSK ile ilişiği kesilen uzman erbaşların tekrar TSK’ya alınmayacağını düzenler. Bu hüküm intibak döneminde kendi isteğiyle ayrılanları da kapsar; fesih nedeninin disiplin veya mahkûmiyet olması gerekmez. Bu nedenle Kaan’ın yeniden uzman erbaş olarak alınması mümkün değildir. Sözleşmeli erlik de askerî okullardan ve TSK’dan ilişiği kesilenlere kapalıdır. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 12.",
+     "e": "Kanun, her ne sebeple olursa olsun sözleşmesi feshedilerek TSK ile ilişiği kesilen uzman erbaşların tekrar TSK’ya alınmayacağını düzenler. Bu hüküm intibak döneminde kendi isteğiyle ayrılanları da kapsar; fesih nedeninin disiplin veya mahkûmiyet olması gerekmez. Bu nedenle Kaan’ın yeniden uzman erbaş olarak alınması mümkün değildir. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 12.",
      "l": 2,
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 12"
     },
@@ -17352,16 +17363,16 @@
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 12/C"
     },
     {
-     "q": "Uzman Çavuş Tamer, kasten yaralama suçundan dört ay hapis cezasına mahkûm olmuş ve mahkeme cezayı ertelemiştir. Uzman Çavuş Serdar ise taksirle yaralamadan altı ay hapis cezası almıştır. 3269 sayılı Kanun’a göre hangisi doğrudur?",
+     "q": "Uzman Çavuş Tamer, kasten yaralama suçundan dört ay hapis cezasına mahkûm olmuş. Uzman Çavuş Serdar ise taksirle yaralamadan altı ay hapis cezası almıştır. 3269 sayılı Kanun’a göre hangisi doğrudur?",
      "o": [
       "Yalnız Tamer’in sözleşmesi feshedilir",
       "Yalnız Serdar’ın sözleşmesi feshedilir",
       "İkisinin de sözleşmesi feshedilir",
       "Hiçbirinin sözleşmesi feshedilmez",
-      "Yalnız ertelenmeyen cezalar fesih sebebidir; ikisi de görevde kalır"
+      "Kasten işlenen suçlarda yalnız bir yılı aşan cezalar fesih sebebidir; ikisi de görevde kalır"
      ],
      "a": 0,
-     "e": "Kanun, taksirli suçlar hariç olmak üzere otuz günden fazla hürriyeti bağlayıcı cezaya mahkûm olan uzman erbaşların sözleşmesinin feshedileceğini ve cezanın ertelenmesinin bu sonucu engellemeyeceğini düzenler. Tamer’in kasten yaralamadan aldığı dört aylık ceza otuz günü aşar ve ertelenmiş olsa da fesih sebebidir. Serdar’ın cezası ise taksirli suçtan verildiği için bu fesih sebebinin dışında kalır. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 12.",
+     "e": "Kanun, taksirli suçlar hariç olmak üzere otuz günden fazla hürriyeti bağlayıcı cezaya mahkûm olan uzman erbaşların sözleşmesinin feshedileceğini düzenler. Tamer’in kasten yaralamadan aldığı dört aylık ceza otuz günü aştığından fesih sebebidir; bir yıllık bir eşik Kanun’da yoktur. Serdar’ın cezası ise taksirli suçtan verildiği için bu fesih sebebinin dışında kalır. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 12.",
      "l": 3,
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 12"
     },
@@ -18077,7 +18088,8 @@
      "a": 2,
      "e": "Uzman erbaşlar ilk sözleşmelerinden sonra bedeli karşılığında zati tabanca edinebilir ve görevli olmadıkları zamanlarda göze görünmeyecek şekilde taşıyabilir. 6191 sayılı Kanun’da ise sözleşmeli erbaş ve erlerin silahlarının kadro silahı olduğu belirtilmiş; zati tabanca hakkı düzenlenmemiştir. Otuz gün yıllık izin, evlenmede yedi gün, eşin doğumunda on gün ve afette yılda otuz güne kadar izin her iki statüde de benzer biçimde öngörülmüştür. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 13.",
      "l": 3,
-     "k": "3269 sayılı Uzman Erbaş Kanunu m. 13"
+     "k": "3269 sayılı Uzman Erbaş Kanunu m. 13",
+     "sil": true
     },
     {
      "q": "Uzman erbaşların aylıkları konusunda bilgi isteyen aday Ertuğrul’a personel şubesi açıklama yapmaktadır. 3269 sayılı Kanun’a göre uzman erbaşların aylıkları neye göre belirlenir?",
@@ -18089,9 +18101,9 @@
       "Sözleşmeli erlerin ücretine eşit olarak ödenir"
      ],
      "a": 1,
-     "e": "Kanun, uzman erbaşlara Kanun’a ekli gösterge tablosu üzerinden aylık ve ek gösterge verileceğini düzenler; aylık tutarı memur aylık katsayısıyla birlikte hesaplanır ve kademe ile derece ilerlemesine göre artar. Asgari ücrete veya er harçlığına endeksli sabit bir ödeme, komutan takdirine bağlı bir tutar ya da sözleşmeli erlerle eşitlik öngörülmemiştir. Sözleşmeli erlerin ücreti 6191 sayılı Kanun’da ayrı bir gösterge üzerinden belirlenir. Dayanak: 3269 sayılı Uzman Erbaş Kanunu.",
+     "e": "Kanun, uzman erbaşlara Kanun’a ekli gösterge tablosu üzerinden aylık ve ek gösterge verileceğini düzenler; aylık tutarı memur aylık katsayısıyla birlikte hesaplanır ve kademe ile derece ilerlemesine göre artar. Asgari ücrete veya er harçlığına endeksli sabit bir ödeme, komutan takdirine bağlı bir tutar ya da sözleşmeli erlerle eşitlik öngörülmemiştir. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 16.",
      "l": 1,
-     "k": "3269 sayılı Uzman Erbaş Kanunu"
+     "k": "3269 sayılı Uzman Erbaş Kanunu m. 16"
     },
     {
      "q": "İlköğretim mezunu Er Yunus, askerliğini er olarak tamamlamış ve teknik bir görevde uzman erbaş olarak istihdam edilmek istemektedir. 3269 sayılı Kanun’daki tanımlara göre Yunus hangi unvanla istihdam edilebilir?",
@@ -18273,7 +18285,8 @@
      "a": 0,
      "e": "3269 sayılı Kanun, her ne sebeple olursa olsun sözleşmesi feshedilerek TSK ile ilişiği kesilen uzman erbaşların tekrar TSK’ya alınmayacağını düzenler. 6191 sayılı Kanun da askerî okullardan ve TSK’dan her ne sebeple olursa olsun ilişiği kesilenlerin sözleşmeli er olarak alınamayacağını öngörür. Bu nedenle Gökay’ın sözleşmeli erlik başvurusu kabul edilemez. Bekleme süresi, af veya kuvvet tercihi gibi istisnalar öngörülmemiştir. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 12.",
      "l": 2,
-     "k": "3269 sayılı Uzman Erbaş Kanunu m. 12"
+     "k": "3269 sayılı Uzman Erbaş Kanunu m. 12",
+     "sil": true
     },
     {
      "q": "Kendi hesabına lisans bitirmiş Uzman Çavuş Okan yedinci hizmet yılındadır; beş yıllık sicil ortalaması 91’dir; astsubaylık sınavlarını ve temel askerlik eğitimini başarıyla tamamlamıştır. 3269 sayılı Kanun’a göre Okan hakkında hangisi doğrudur?",

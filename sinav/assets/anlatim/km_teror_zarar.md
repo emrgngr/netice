@@ -16,7 +16,7 @@ Bu zararların her biri için vatandaşın idareye karşı uzun ve masraflı bir
 
 Kanunun temel felsefesi **sulh (uzlaşma)** yoludur: Devlet, mağdurla mahkemeye gitmeden önce bir komisyon aracılığıyla zararı tespit eder, bir **sulhname** önerir; mağdur kabul ederse ödeme yapılır, kabul etmezse yargı yolu açık kalır. Bu yapı, sosyal devlet ilkesinin ve **kusursuz sorumluluk (sosyal risk)** anlayışının somut bir uygulamasıdır: Devlet, terör olayında kusuru olmasa bile toplumun ortak riskini üstlenir.
 
-Kanun zaman içinde **5442** (2005), **5562** (2006), **5666** (2007), **6353** (2012), **6495** (2013), **6638** (2015), **6745** (2016) ve **7249** (2020) sayılı Kanunlarla değişikliğe uğramıştır. Uygulama ayrıntıları ise **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik** ile düzenlenmiştir.
+Kanun zaman içinde **5442** (2005), **5562** (2006), **5666** (2007), **6353** (2012), **6462** (2013), **6495** (2013), **6638** (2015), **6745** (2016), **7074** (2018) ve **7249** (2020) sayılı Kanunlarla değişikliğe uğramıştır. Uygulama ayrıntıları ise **Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik** ile düzenlenmiştir.
 
 Kolluk açısından bu Kanun önemlidir; çünkü zararın tespitinde **adlî, idarî ve askerî mercilerdeki bilgi ve belgeler** (m. 8), yani olay yeri tutanakları, kolluk raporları ve soruşturma evrakı esas alınır. Kolluk mensubunun düzenlediği olay tutanağı, bir köylünün yanan ahırının ya da yaralanan bir vatandaşın hakkını almasında belirleyici olabilir.
 
@@ -105,7 +105,7 @@ E) Sekreterlik hizmetleri il özel idarelerince yürütülür.
 
 ## 4. Başvuru: Süre, Yer ve Sonuçlandırma
 
-**Kim başvurur?** Zarar gören, mirasçıları veya yetkili temsilcileri. Yönetmelik m. 8'e göre mirasçılar **veraset ilamını**, temsilciler **noterden tasdikli vekâletnameyi** başvuru dilekçesine ekler.
+**Kim başvurur?** Zarar gören veya yetkili temsilcileri (m. 6/1). Fıkranın birinci cümlesinde yer alan "veya mirasçılarının" ibaresi, Anayasa Mahkemesinin 10.07.2025 tarihli ve E. 2024/116, K. 2025/151 sayılı kararıyla iptal edilmiştir; iptal hükmü, kararın Resmî Gazete'de yayımlanmasından dokuz ay sonra (10.09.2026) yürürlüğe girmiştir. Yönetmelik m. 8'e göre mirasçılar **veraset ilamını**, temsilciler **noterden tasdikli vekâletnameyi** başvuru dilekçesine ekler.
 
 **Nereye başvurulur?** **Zararın gerçekleştiği veya zarar konusu olayın meydana geldiği il valiliğine** (m. 6/1). Başka valiliklere, kaymakamlıklara, **Türkiye Cumhuriyeti dış temsilciliklerine**, diğer bakanlıklara ve kamu kurumlarına yapılan başvurular **ilgili valiliğe gönderilir** (m. 6/2). Yurt dışında yaşayan bir vatandaş, bulunduğu ülkedeki büyükelçilik veya konsolosluğa başvurabilir.
 
@@ -292,7 +292,7 @@ Sayılarla gelen sorular çok sık çıkar: **10 gün** (komisyonun kuruluşu), 
 :::
 
 :::dayanak
-- 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun (RG 27.07.2004, 25535), m. 1–17, ek m. 1, geçici maddeler; 5442, 5562, 5666, 6353, 6495, 6638, 6745 ve 7249 sayılı Kanunlarla yapılan değişiklikler dahil.
+- 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun (RG 27.07.2004, 25535), m. 1–17, ek m. 1, geçici maddeler; 5442, 5562, 5666, 6353, 6462, 6495, 6638, 6745, 7074 ve 7249 sayılı Kanunlarla yapılan değişiklikler dahil.
 - Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik, m. 5, 6, 8, 9.
 - Kaynak: mevzuat.gov.tr (bedesten.adalet.gov.tr) resmî metinleri.
 :::

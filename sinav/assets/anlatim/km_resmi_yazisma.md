@@ -157,11 +157,11 @@ Ek varsa imzadan sonra yazı alanının soluna "**Ek:**" yazılır; birden fazla
 
 Belge birden fazla muhataba gidiyorsa "**Dağıtım:**" bölümü bulunur. Gereğini yapacaklar "**Gereği:**", bilgi sahibi olması istenenler "**Bilgi:**" kısmına yazılır. Dağıtım uzunsa "DAĞITIM LİSTESİ" ayrı sayfada verilir.
 
-### Olur ve paraf (m. 20–22)
+### Olur, paraf ve koordinasyon (m. 20–22)
 
 Makam oluru alınan belgede birim yöneticisinin imzasından sonra yazı alanının ortasına büyük harflerle "**OLUR**" yazılır; altına olur veren makamın adı ve unvanı yazılır. Aradaki makamlar olura katılacaksa "**Uygun görüşle arz ederim.**" ibaresiyle imza atar. Belge tarihi, olur veren makamın imza tarihidir.
 
-**Paraf**, belgeyi hazırlayan ve kontrol eden görevlilerin onayıdır. Paraf bilgileri elektronik belgede **üstveride** tutulur ve muhataba gönderilmez. Fiziksel belgede paraflar yalnız idarede kalan nüshada, yazı alanının sonunda ve **sol kenarda** yer alır; mavi kalemle atılır. Birden fazla birimin birlikte hazırladığı belgelerde "**Koordinasyon**" bölümü kullanılır.
+**Paraf** (m. 21), belgeyi hazırlayan ve kontrol eden görevlilerin onayıdır. Paraf bilgileri elektronik belgede **üstveride** tutulur ve muhataba gönderilmez. Fiziksel belgede paraflar yalnız idarede kalan nüshada, yazı alanının sonunda ve **sol kenarda** yer alır; mavi kalemle atılır. Birden fazla birimin birlikte hazırladığı belgelerde ise paraf hiyerarşisinden sonra "**Koordinasyon**" bölümü kullanılır (m. 22).
 
 ### Doğrulama ve iletişim (m. 23–24, 27)
 

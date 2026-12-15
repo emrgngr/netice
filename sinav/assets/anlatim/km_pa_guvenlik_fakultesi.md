@@ -21,8 +21,8 @@ Fakülte bir yükseköğretim kurumu olmakla birlikte, sıradan bir üniversite 
 
 Fakültenin öğrenci kaynağı **lise ve dengi okul mezunlarıdır**. Bunun yanında iki ek kaynak bulunur:
 
-1. **PMYO mezunları (dikey geçiş):** Polis meslek yüksekokullarından dikey geçiş sınavıyla alınabilir; bu yolla alınacakların sayısı Fakülte kontenjanının **yüzde yirmisini** geçemez.
-2. **Yabancı uyruklu öğrenciler:** Uluslararası işbirliği çerçevesinde, **Bakan onayıyla** Fakülteye kabul edilebilir. Bunların Türkçe yeterlik puanının en az 60 olması gerekir.
+1. **PMYO öğrencileri (dikey geçiş):** Başkanlıkça yapılan dikey geçiş sınavını kazanan polis meslek yüksekokulu öğrencileri Fakülteye kabul edilebilir; bu yolla alınacakların sayısı Fakülte kontenjanının **yüzde yirmisini** geçemez.
+2. **Yabancı uyruklu öğrenciler:** Uluslararası işbirliği çerçevesinde, **Bakan onayıyla** Fakülteye kabul edilebilir. Bunlar Türkçe dil yeterlik sınavına alınır; altmış ve üzeri puan alanlar Fakültede eğitime başlar, başarısız olanlar bir eğitim-öğretim yılı Türkçe hazırlık eğitimine tabi tutulur (m. 22). Bu puan bir kabul şartı değil, hazırlık eğitimine ayırma ölçütüdür.
 
 ### Başvuru şartları (m. 7–9)
 
@@ -31,7 +31,7 @@ Lise mezunu adaylarda aranan başlıca şartlar şunlardır:
 | Şart | Açıklama |
 |---|---|
 | Vatandaşlık | Türkiye Cumhuriyeti vatandaşı olmak |
-| Öğrenim | Lise veya dengi okul mezunu olmak (ya da mezuniyet durumunda bulunmak) |
+| Öğrenim | Lise veya dengi okul mezunu olmak |
 | Yaş | Sınav yılının **1 Ocak** tarihi itibarıyla **22 yaşından gün almamış** olmak |
 | Siyasi tarafsızlık | Herhangi bir siyasi partiye üye olmamak |
 | Adli geçmiş | Kasten işlenen bir suçtan **1 yıl veya daha fazla** hapis cezası almamış olmak |
@@ -55,7 +55,7 @@ Yaş, sınav yılının 1 Ocak tarihine göre hesaplanır. Elif 1 Ocak 2026'da 2
 **Doğru cevap: B.**
 :::
 
-Şehit yakınları ile vazife malullerinin yakınlarından **sınav ücreti alınmaz**. Sınav duyuruları Resmî Gazete'de, Cumhurbaşkanınca belirlenen kurumun internet sitesinde ve Başkanlığın resmî internet sitesinde ilan edilir; başvuru tarihleri Başkanlıkça belirlenir.
+Şehit veya vazife malulü eş veya çocuklarından **sınav ücreti alınmaz** (m. 7/7). Sınav duyuruları Resmî Gazete'de, Cumhurbaşkanınca belirlenen kurumun internet sitesinde ve Başkanlığın resmî internet sitesinde ilan edilir; başvuru tarihleri Başkanlıkça belirlenir.
 
 ## 3. Giriş Sınavı Komisyonları (m. 10–11)
 
@@ -220,7 +220,7 @@ Yönetmelik öğrenci izinlerini türlerine göre ayırır:
 | İzin türü | Özellik |
 |---|---|
 | Günübirlik izin | Yılda **10 ders gününü** geçemez |
-| Evci izni | Ailesi veya yakını Fakültenin bulunduğu şehirde olan öğrenciye |
+| Evci izni | Anne, baba, eş veya kardeşi Fakültenin bulunduğu şehirde ikamet eden öğrenciye |
 | Yarıyıl izni | En az **2 hafta** |
 | Mazeret izni | Belgeye veya inandırıcı bilgiye dayanarak yılda en fazla **10 gün** |
 | Hastalık izni | Doktor raporu süresince |

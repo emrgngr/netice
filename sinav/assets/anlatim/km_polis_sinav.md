@@ -10,7 +10,7 @@
 
 Polis eğitim kurumlarında okuyan bir öğrenci, eğitimini bitirdiğinde kendiliğinden polis memuru veya komiser yardımcısı olmaz. Emniyet Genel Müdürlüğü kadrolarına **aday memur** olarak atanabilmek için son bir aşamadan, **sözlü sınavdan** geçmesi gerekir. Bu sınavın usul ve esasları **Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği** ile düzenlenmiştir (RG 02.12.2025).
 
-Yönetmeliğin **amacı**, polis eğitim kurumlarında öğrenim gören öğrencilerden polis memuru veya komiser yardımcısı rütbelerine aday memur olarak atanacaklara uygulanacak sınavla ilgili usul ve esasları düzenlemektir (m. 1). Burada "polis eğitim kurumu" ifadesi geniş kullanılır: İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, polis meslek yüksekokulları ve Polis Akademisi Başkanlığına bağlı diğer polis eğitim birimleri bu kavramın içindedir (m. 4/1-ç).
+Yönetmeliğin **amacı**, polis eğitim kurumlarında öğrenim gören öğrencilerden polis memuru veya komiser yardımcısı rütbelerine aday memur olarak atanacaklara uygulanacak sınavla ilgili usul ve esasları düzenlemektir (m. 1). Burada "polis eğitim kurumu" ifadesi geniş kullanılır: Polis Akademisi Başkanlığına bağlı İç Güvenlik Fakültesi, Polis Amirleri Eğitimi Merkezi, polis meslek eğitim merkezleri ve polis meslek yüksekokulları bu kavramın içindedir (m. 4/1-ç).
 
 **Kapsam** maddesi üç grubu sayar (m. 2):
 

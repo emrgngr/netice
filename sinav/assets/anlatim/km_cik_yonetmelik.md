@@ -80,7 +80,7 @@ kuruma girerek olaya müdahale eder ve gerekli tedbirleri alır.
 Kapalı kurumda ilk dış müdahale **dış güvenlik** (jandarma) görevlilerinindir; açık kurumda ve çocuk eğitimevinde ise ilk dış müdahaleyi **kolluk** yapar. Kolluğun kapalı kuruma girmesi ancak dış güvenlik de yetersiz kaldığında ve **savcılık aracılığıyla yazılı istemle** mümkündür. Sınavlarda bu sıralama sıkça sorulur.
 :::
 
-**Kapılar (m. 33).** Kapalı kurumlarda oda ve koridor kapıları **kapalı tutulur**; tabibe, revire, hastaneye ve duruşmaya gitme, nakil, salıverilme, ziyaret, arama, sayım, eğitim ve spor, kurullara çağrılma ile ölüm, deprem ve yangın gibi olağanüstü hâllerde açılır. Hükümlüler bu hâller dışında diğer odalardaki hükümlülerle temas kuramaz.
+**Kapılar (m. 33).** Kapalı kurumlarda oda ve koridor kapıları **kapalı tutulur**; tabibe, revire, hastaneye ve duruşmaya gitme, nakil, salıverilme, ziyaret, arama, sayım, eğitim ve spor, kurullara çağrılma ile ölüm, deprem ve yangın gibi olağanüstü hâllerde açılır. Hükümlüler bu hâller dışında diğer odalardaki hükümlüler ve kurum görevlileri ile temas kuramaz.
 
 **Arama (m. 34).** Oda ve eklentilerinde, hükümlünün **üst ve eşyasında habersiz olarak her zaman** arama yapılabilir. **Kurumun tamamında her ay bir kez mutlaka** arama yapılır. Oda aramasında **bir hükümlü hazır bulundurulur**. Yasak madde bulunduğuna dair **makul ve ciddi emare** varsa ve başka yolla tespit olanaksızsa, kurum en üst amirinin gerekli görmesiyle **detaylı arama** yapılabilir: utanma duygusunu incitmeyecek şekilde, görevli dışında kimse görmeden, tek kullanımlık önlük verilerek, önce üst sonra alt giysiler çıkarttırılarak ve eldivenle, bedene dokunmamaya özen gösterilerek.
 
