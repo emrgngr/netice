@@ -17683,7 +17683,7 @@
     ],
     [
      "Başvuru ve karar (m. 31–40)",
-     "Medeni hakları kullanma ehliyetine sahip vatandaşlar ve Türkiye’de oturan yabancılar, menfaatleri etkilenmese de başvurabilir. Başvuru yazılı dilekçe, e-posta veya tutanağa geçirilen sözlü başvuruyla yapılır. Genel müdür ve üstü görevliler için Kurul Başkanlığına, diğerleri için kurum yetkili disiplin kuruluna başvurulur. Yargıdaki uyuşmazlıklar için başvuru yapılamaz. Savunma süresi 10 gündür; Kurul üye tam sayısının salt çoğunluğuyla karar verir. İhlal kararları Resmî Gazete’de yayımlanır; disiplin kurulu kararları kamuoyuna duyurulmaz. Davranışın oluştuğu tarihi izleyen günden başlayarak iki yıl içinde yapılmayan başvurular incelenmez."
+     "Medeni hakları kullanma ehliyetine sahip vatandaşlar ve Türkiye’de oturan yabancılar, menfaatleri etkilenmese de başvurabilir. Başvuru yazılı dilekçe, e-posta veya tutanağa geçirilen sözlü başvuruyla yapılır. Genel müdür ve üstü görevliler için Kurul Başkanlığına, diğerleri için kurum yetkili disiplin kuruluna başvurulur. Yargıdaki uyuşmazlıklar için başvuru yapılamaz. Savunma süresi 10 gündür; Kurul üye tam sayısının salt çoğunluğuyla karar verir. İhlal kararlarının Resmî Gazete’de yayımı hükmünün kanuni dayanağı (5176 m. 5/3) 2010’da AYM’ce iptal edilmiştir; disiplin kurulu kararları kamuoyuna duyurulmaz. Davranışın oluştuğu tarihi izleyen günden başlayarak iki yıl içinde yapılmayan başvurular incelenmez."
     ]
    ],
    "mustKnow": [
@@ -18080,15 +18080,15 @@
      "q": "Kurulun etik ihlal tespit eden kararı hakkında hangisi doğrudur?",
      "o": [
       "Kararlar kesindir, yargı yolu kapalıdır",
-      "Resmî Gazete aracılığıyla kamuoyuna duyurulur ve kararlara karşı idari yargı yolu açıktır",
+      "Başkan ve üyelerin imzasıyla kesinleşir ve kararlara karşı idari yargı yolu açıktır",
       "Yalnız ilgiliye bildirilir",
       "Disiplin cezası yerine geçer",
       "Ceza mahkemesine gönderilir"
      ],
      "a": 1,
-     "e": "Yönetmelik m. 39: ihlal tespit eden Kurul kararları Resmî Gazete aracılığıyla kamuoyuna duyurulur; kararlara karşı idari yargı yolu açıktır.",
+     "e": "Yönetmelik m. 39/1: Kurul kararları Başkan ve üyeler tarafından imzalanmakla kesinleşir ve kararlara karşı idari yargı yolu açıktır. Kurul kararlarının Resmî Gazete aracılığıyla kamuoyuna duyurulmasını öngören 5176 sayılı Kanun m. 5/3, Anayasa Mahkemesinin 4/2/2010 tarihli ve E.2007/98, K.2010/33 sayılı kararıyla iptal edilmiştir; bu nedenle Resmî Gazete'de yayım artık uygulanan bir sonuç değildir. Kurul kararı disiplin cezası yerine geçmez ve ceza kovuşturmasına engel olmaz (5176 m. 5/4).",
      "l": 3,
-     "k": "Etik Yön. m. 39"
+     "k": "Etik Yön. m. 39; 5176 s. Kanun m. 5"
     },
     {
      "q": "Yargı organlarınca incelenmekte olan bir uyuşmazlık hakkında Etik Kurula başvuru yapılırsa ne olur?",
@@ -18518,11 +18518,11 @@
       "Karara karşı yargı yolu kapalıdır."
      ],
      "a": 1,
-     "e": "Yönetmeliğe göre etik ihlal tespit edilen kararlar Resmî Gazete aracılığıyla kamuoyuna duyurulur; ihlal saptanamadığına ilişkin kararlar ise yalnızca ilgililere bildirilir. Kurul kararlarına karşı idari yargı yolu açıktır.",
+     "e": "Yönetmeliğe göre etik ihlal bulunmadığına ilişkin kararlar kamuoyuna duyurulmaz; yalnızca ilgililere, yani başvurana ve hakkında başvuru yapılan görevliye bildirilir. Kurul kararlarına karşı idari yargı yolu açıktır. (Yönetmelik m. 39'daki Resmî Gazete'de yayım hükmünün kanuni dayanağı olan 5176 m. 5/3, AYM'nin 2010 tarihli kararıyla iptal edilmiştir.)",
      "l": 2
     },
     {
-     "q": "Etik Kurulu, bir genel müdür hakkında etik ihlal kararı vermiş ve karar Resmî Gazete'de yayımlanmıştır. Genel müdür bu karara karşı Yönetmeliğe göre hangi yola başvurabilir?",
+     "q": "Etik Kurulu, bir genel müdür hakkında etik ihlal kararı vermiş. Genel müdür bu karara karşı Yönetmeliğe göre hangi yola başvurabilir?",
      "o": [
       "Hiçbir yola başvuramaz.",
       "Kamu Denetçiliği Kurumuna itiraz edebilir.",
@@ -18753,7 +18753,7 @@
       "Kurul ilgili personeli kendiliğinden görevden uzaklaştırır ve yerine atama yapar."
      ],
      "a": 0,
-     "e": "Yönetmeliğe göre Kurul, kurumların uygulamada karşılaştığı etik sorunlar hakkında görüş bildirir. Kurul disiplin cezası veren bir makam değildir; ihlal kararları Resmî Gazete'de yayımlanan, itibara yönelik kararlardır.",
+     "e": "Yönetmeliğe göre Kurul, kurumların uygulamada karşılaştığı etik sorunlar hakkında görüş bildirir. Kurul disiplin cezası veren bir makam değildir ve görevliyi görevden uzaklaştıramaz.",
      "l": 2
     },
     {
@@ -18822,7 +18822,7 @@
      "l": 2
     },
     {
-     "q": "Etik Kurul, bir kamu görevlisinin aynı zamanda rüşvet suçu oluşturabilecek bir davranışı hakkında etik ihlal kararı vermiş ve karar Resmî Gazete'de yayımlanmıştır. Bu kararın sonuçları bakımından doğru değerlendirme hangisidir?",
+     "q": "Etik Kurul, bir kamu görevlisinin aynı zamanda rüşvet suçu oluşturabilecek bir davranışı hakkında etik ihlal kararı vermiş. Bu kararın sonuçları bakımından doğru değerlendirme hangisidir?",
      "o": [
       "Karar kesin bir disiplin cezası olup başka hiçbir işlem yapılamaz.",
       "Karar ceza mahkûmiyeti yerine geçer.",
@@ -19643,14 +19643,14 @@
     {
      "q": "Bir il emniyet müdürlüğü disiplin kurulu, bir komiser hakkında yapılan etik ihlal başvurusunu inceleyerek ihlal bulunduğuna karar vermiştir. Müdürlük basın birimi, kararı kamuoyuna duyurmak için basın açıklaması hazırlamıştır. Bu uygulama hakkında hangisi doğrudur?",
      "o": [
-      "Etik ihlal kararları her zaman Resmî Gazete'de yayımlanır",
+      "Etik ihlal kararları her zaman basın yoluyla duyurulur",
       "Kararın basın açıklamasıyla duyurulması zorunludur",
       "Disiplin kurulu kararları kamuoyuna duyurulmaz",
       "Karar yalnız komiserin rızasıyla açıklanabilir",
       "Karar Etik Kurul onaylarsa basına verilebilir"
      ],
      "a": 2,
-     "e": "Yönetmelik'e göre Etik Kurulun görev alanı dışındaki kamu görevlileri hakkında yetkili disiplin kurullarının etik ilke ihlaline ilişkin kararları; kurum yetkilisine, ilgili kamu görevlisine ve başvuru sahibine bildirilir, kamuoyuna duyurulmaz. Resmî Gazete'de yayımlanma usulü yalnız Kurulun kendi görev alanındaki görevliler hakkında ihlal saptadığı kararlar içindir. Bu nedenle basın açıklaması hazırlanması Yönetmelik'e aykırıdır. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 38.",
+     "e": "Yönetmelik'e göre Etik Kurulun görev alanı dışındaki kamu görevlileri hakkında yetkili disiplin kurullarının etik ilke ihlaline ilişkin kararları; kurum yetkilisine, ilgili kamu görevlisine ve başvuru sahibine bildirilir, kamuoyuna duyurulmaz. Bu nedenle basın açıklaması hazırlanması Yönetmelik'e aykırıdır. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 38.",
      "l": 3,
      "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 38"
     },
@@ -20373,26 +20373,26 @@
      "o": [
       "Gizli tutulur ve yalnız belediye başkanına bildirilir",
       "Kendiliğinden görevden uzaklaştırma sonucunu doğurur",
-      "Resmî Gazete'de yayımlanarak kamuoyuna duyurulur",
+      "İlgililere yazılı olarak bildirilir ve karara karşı idari yargı yolu açıktır",
       "Kesin olup hiçbir yargı yolu açık değildir",
       "Yalnız belediye meclisinde okunarak duyurulur"
      ],
      "a": 2,
-     "e": "Yönetmelik'e göre Kurul kararları Başkan ve üyelerin imzasıyla kesinleşir ve bu kararlara karşı idari yargı yolu açıktır. Etik ihlal tespit edilen kararlar Resmî Gazete aracılığıyla kamuoyuna duyurulur; ihlal bulunmadığına ilişkin kararlar ise yalnız ilgililere bildirilir. Kurul kararı kendiliğinden disiplin cezası veya görevden uzaklaştırma sonucu doğurmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39.",
+     "e": "5176 sayılı Kanun m. 5/2'ye göre Kurul inceleme ve araştırma sonucunu ilgililere ve Cumhurbaşkanlığı Makamına yazılı olarak bildirir; Yönetmelik m. 39/1'e göre kararlar Başkan ve üyelerin imzasıyla kesinleşir ve bunlara karşı idari yargı yolu açıktır. Etik ihlal tespit eden kararların Resmî Gazete'de yayımlanmasını öngören 5176 m. 5/3, Anayasa Mahkemesinin 4/2/2010 tarihli ve E.2007/98, K.2010/33 sayılı kararıyla iptal edilmiştir. Kurul kararı kendiliğinden disiplin cezası veya görevden uzaklaştırma sonucu doğurmaz. Dayanak: 5176 sayılı Kanun m. 5; Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39.",
      "l": 2,
-     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39"
+     "k": "5176 sayılı Kanun m. 5; Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39"
     },
     {
-     "q": "Etik Kurul, bir valinin etik ihlal yapmadığına karar vermiştir. Başvuran vatandaş kararın Resmî Gazete'de yayımlanmasını istemektedir. Bu talep hakkında hangisi doğrudur?",
+     "q": "Etik Kurul, bir valinin etik ihlal yapmadığına karar vermiştir. Başvuran vatandaş kararın kamuoyuna duyurulmasını istemektedir. Bu talep hakkında hangisi doğrudur?",
      "o": [
       "İhlal bulunmadığına dair kararlar yayımlanmaz, yalnız ilgililere bildirilir",
-      "Bütün Kurul kararları Resmî Gazete'de yayımlandığından talep yerindedir",
+      "Bütün Kurul kararları kamuoyuna duyurulduğundan talep yerindedir",
       "Kararın yayımlanması başvuranın yazılı talebine bağlı olduğundan yayımlanır",
       "Karar yalnız valinin rızası alınarak Resmî Gazete'de yayımlanabilir",
       "Karar Resmî Gazete yerine valiliğin internet sitesinde ilan edilmelidir"
      ],
      "a": 0,
-     "e": "Yönetmelik'e göre etik ihlal tespit edilen Kurul kararları Resmî Gazete aracılığıyla kamuoyuna duyurulur. Buna karşılık etik ilkelere aykırı bir davranış bulunmadığına ilişkin kararlar kamuoyuna duyurulmaz; yalnız ilgililere, yani başvurana ve hakkında başvuru yapılan görevliye bildirilir. Bu nedenle vatandaşın yayımlama talebi karşılanamaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39.",
+     "e": "Yönetmelik'e göre etik ilkelere aykırı bir davranış bulunmadığına ilişkin Kurul kararları kamuoyuna duyurulmaz; yalnız ilgililere, yani başvurana ve hakkında başvuru yapılan görevliye bildirilir. Bu nedenle vatandaşın talebi karşılanamaz. (Yönetmelik m. 39'daki Resmî Gazete'de yayım hükmünün kanuni dayanağı olan 5176 m. 5/3, AYM'nin 2010 tarihli kararıyla iptal edilmiştir.) Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39.",
      "l": 3,
      "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39"
     },
@@ -20591,6 +20591,734 @@
      "e": "Yönetmelik'in nezaket ve saygı ilkesine göre kamu görevlileri hizmetten yararlananlara karşı nazik ve saygılı davranır; konu kendi görev veya yetki alanı dışındaysa vatandaşı ilgili birime veya yetkiliye yönlendirir. Memurun vatandaşı geri çevirmek yerine doğru birimi, adresi ve randevu yolunu açıklaması bu ilkenin örnek bir uygulamasıdır ve halka hizmet bilinciyle de uyumludur. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 11.",
      "l": 1,
      "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 11"
+    },
+    {
+     "q": "Bir trafik güvenliği derneğinin yönetim kurulu, ilçe emniyet müdürünün etik ilkelere aykırı davrandığını ileri sürerek derneğin tüzel kişiliği adına ve dernek kaşesiyle başvuru yapmak istemektedir. Yönetmeliğin başvuru sahibi tanımı dikkate alındığında doğru değerlendirme hangisidir?",
+     "o": [
+      "Dernek başvurabilir; ancak başvurusu yalnız elektronik posta yoluyla yapılabilir.",
+      "Dernekler kamu yararına çalıştığından tüzel kişilik adına yapılan başvuru öncelikle incelenir.",
+      "Başvuru sahibi gerçek kişi olarak tanımlandığından dernek tüzel kişi olarak başvuramaz; üyeler kendi adlarına başvurabilir.",
+      "Dernek başvurabilir; yalnız tüzel kişi başvurularında menfaatin etkilenmesi şartı aranır.",
+      "Tüzel kişi başvurusu ancak dernek genel kurulu bu yönde karar alırsa kabul edilir ve başvuru doğrudan Kurul gündemine alınır."
+     ],
+     "a": 2,
+     "e": "Yönetmelik başvuru sahibini, başvuru hakkını kullanarak Kurula veya yetkili disiplin kurullarına başvuran gerçek kişiler olarak tanımlar; 5176 sayılı Kanun da hakkı medeni hakları kullanma ehliyetine sahip vatandaşlar ile Türkiye'de ikamet eden yabancı gerçek kişilere tanır. Bu nedenle dernek kendi tüzel kişiliği adına başvuramaz; yönetim kurulu üyeleri ise gerçek kişi sıfatıyla kendi adlarına başvurabilir. Menfaatin etkilenmesi şartı hiçbir başvuruda aranmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 4.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 4"
+    },
+    {
+     "q": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik, 5176 sayılı Kanun'un hangi maddelerine dayanılarak hazırlanmıştır?",
+     "o": [
+      "Kurulun görevlerini düzenleyen 3 ve yönetmeliklere ilişkin 7. maddelere",
+      "Başvuruyu düzenleyen 4 ve bilgi-belge istemeye ilişkin 6. maddelere",
+      "Mal bildirimine ilişkin 8 ve memurlara ilişkin 9. maddelere",
+      "Amaç ve kapsamı düzenleyen 1 ve inceleme ile araştırmaya ilişkin 5. maddelere",
+      "Kurulun kuruluşunu düzenleyen 2 ve yürütmeye ilişkin 11. maddelere"
+     ],
+     "a": 0,
+     "e": "Yönetmeliğin hukuki dayanak maddesi, düzenlemenin 5176 sayılı Kanun'un 3 ve 7. maddelerine dayanılarak hazırlandığını belirtir. Kanun'un 3. maddesi Kurula etik davranış ilkelerini hazırlayacağı yönetmeliklerle belirleme görevini verir; 7. maddesi ise Kanun'un uygulanmasına ilişkin hususların Kurulca hazırlanacak ve Cumhurbaşkanı onayıyla yürürlüğe konulacak yönetmeliklerle belirleneceğini öngörür. 2. madde Kurulun kuruluşunu, 4. madde başvuruyu düzenler; dayanak maddeleri bunlar değildir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 3.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 3"
+    },
+    {
+     "q": "İl emniyet müdürlüğünde görevli bir şube müdürü, İçişleri Bakanlığının mevzuata uygun olarak başlattığı yeni bir çevrim içi başvuru uygulamasını kişisel olarak gereksiz bulduğu için birimindeki işlemleri bilerek eski yöntemle yürütmekte ve uygulamanın işlemesini engellemektedir. Bu davranış Yönetmelikteki hangi ilkeye aykırıdır?",
+     "o": [
+      "Hediye alma ve menfaat sağlama yasağı",
+      "Mal bildiriminde bulunma yükümlülüğü",
+      "Yalnız kurum içindeki çalışanlara ve amirlere karşı uygulanan, vatandaşla ilişkileri kapsamayan nezaket ve saygı ilkesi",
+      "Eski kamu görevlilerine ayrıcalık tanımama ilkesi",
+      "Kamu makamlarının mevzuata uygun politika ve kararlarını engellememeyi de içeren dürüstlük ve tarafsızlık"
+     ],
+     "a": 4,
+     "e": "Yönetmeliğin dürüstlük ve tarafsızlık başlıklı maddesine göre kamu görevlileri, kamu makamlarının mevzuata uygun politikalarını, kararlarını ve eylemlerini engelleyemezler. Şube müdürünün kişisel görüşü nedeniyle mevzuata uygun bir uygulamayı bilerek işletmemesi bu yasağı ihlal eder. Görüşünü yetkili makama iletebilir; ancak uygulamayı fiilen engelleyemez. Olayda hediye, mal bildirimi veya eski kamu görevlisiyle ilişki söz konusu olmadığından diğer şıklar ilgisizdir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 9.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 9"
+    },
+    {
+     "q": "Bir ilçe emniyet müdürü, emrindeki personelin yıllık izin taleplerini somut bir hizmet gereği göstermeden, kendisine yakın bulduklarına hemen onay verip diğerlerinin taleplerini gerekçesiz bekleterek değerlendirmektedir. Yönetmeliğe göre takdir yetkisinin kullanılması bakımından doğru değerlendirme hangisidir?",
+     "o": [
+      "Takdir yetkisi yalnız mevzuatta açıkça yasaklanan hâllerde sınırlandırılabilir.",
+      "Amir, takdir yetkisini kullanırken yalnız kurum bütçesini gözetmekle yükümlüdür.",
+      "İzin onayı tamamen amirin takdirinde olduğundan etik ilkeler bu alanda uygulanmaz; amir gerekçe göstermek zorunda değildir.",
+      "Takdir yetkisi kamu yararı ve hizmet gereklerine göre, keyfilikten uzak, tarafsızlık ve eşitlik içinde kullanılmalıdır.",
+      "Takdir yetkisi personel lehine kullanıldığı sürece keyfî sayılmaz."
+     ],
+     "a": 3,
+     "e": "Yönetmelik, kamu görevlilerinin takdir yetkilerini kamu yararı ve hizmet gerekleri doğrultusunda, her türlü keyfilikten uzak, tarafsızlık ve eşitlik ilkelerine uygun olarak kullanacaklarını belirtir. İzin onayı takdire bağlı olsa da somut hizmet gereği gösterilmeden kişisel yakınlığa göre ayrım yapmak bu sınırı aşar. Takdir yetkisinin etik denetimin dışında kaldığı ya da yalnız bütçe gözetilerek kullanılacağı yönündeki şıklar Yönetmeliğin açık hükmüyle bağdaşmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 9.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 9"
+    },
+    {
+     "q": "Yeni atanan bir şube müdürüne, emrindeki iki polis memuru herhangi bir talepte bulunmadığı hâlde her sabah özel aracıyla evinden alıp akşam geri bırakmayı ve kişisel işlerini mesai içinde takip etmeyi teklif etmiştir. Yönetmeliğe göre şube müdürünün durumu hakkında doğru olan hangisidir?",
+     "o": [
+      "Yönetici konumundaki görevli, mevzuata aykırı hizmet ve imkânı talep olmasa dahi sunulsa bile kabul edemez.",
+      "Hizmeti yalnız mesai dışında almak şartıyla kabul edebilir.",
+      "Teklifi kabul edebilir; ancak durumu her yıl Ocak ayı sonuna kadar Kurula bildirir.",
+      "Teklif personelden geldiği için kabul etmesinde etik bir sakınca yoktur.",
+      "Bu konuda yalnız teklif eden memurlar etik sorumluluk taşır; talepte bulunmayan şube müdürü teklifi kabul etse de sorumlu tutulamaz."
+     ],
+     "a": 0,
+     "e": "Saygınlık ve güven ilkesine göre yönetici veya denetleyici konumundaki kamu görevlileri, mevzuata aykırı olarak kendileri için hizmet, imkân veya benzeri çıkarlar talep edemez ve talep olmasa dahi sunulanı kabul edemezler. Bu nedenle teklifin personelden kendiliğinden gelmesi şube müdürünü sorumluluktan kurtarmaz. Ocak ayı bildirimi yalnız genel müdür ve üstü görevlilerin istisna kapsamındaki hediyelerine ilişkindir; bu olayla ilgisi yoktur. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 10.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 10"
+    },
+    {
+     "q": "İl emniyet müdürlüğü, bir mahallede trafik akışını kalıcı olarak değiştirecek tek yön düzenlemesine ilişkin kararı hazırlarken mahalle sakinlerinin ve esnafın görüşlerini almak için herhangi bir yasal engel bulunmadığı hâlde hiçbir katılım yolu öngörmemiştir. Yönetmelikteki hangi ilke bu tür kararlarda etkilenecek olanların katkısının sağlanmasını öngörür?",
+     "o": [
+      "Mal bildiriminde bulunma",
+      "Hediye alma ve menfaat sağlama yasağı",
+      "Bilgi verme, saydamlık ve katılımcılık",
+      "Bağlayıcı açıklamalar ve gerçek dışı beyan",
+      "Eski kamu görevlileriyle ilişkiler"
+     ],
+     "a": 2,
+     "e": "Bilgi verme, saydamlık ve katılımcılık ilkesine göre kamu görevlileri, kamu hizmetleriyle ilgili temel kararların hazırlanması, olgunlaştırılması, alınması ve uygulanması aşamalarından birine, birkaçına veya tamamına, aksine yasal bir hüküm olmadıkça o karardan doğrudan ya da dolaylı etkilenecek olanların katkıda bulunmasını sağlamaya dikkat ederler. Olayda yasal engel bulunmadığı hâlde katılım yolu öngörülmemesi bu ilkeyle bağdaşmaz. Diğer şıklar katılımla ilgili değildir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 19.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 19"
+    },
+    {
+     "q": "Bir il emniyet müdürlüğüne gelen müfettişler, lojistik şubesindeki ihale dosyalarını incelemek istemiş; şube müdürü ise “Dosyalarım benim sorumluluğumda, kimseye hesap vermem.” diyerek incelemeye zorluk çıkarmıştır. Bu tutum Yönetmelikte hangi ilkeyle en doğrudan bağdaşmaz?",
+     "o": [
+      "Kuruma katkı niteliğindeki bağışların demirbaşa kaydedilmesi kuralı",
+      "Kamu görevlilerinin kamusal değerlendirme ve denetime her zaman açık olmasını isteyen hesap verme sorumluluğu",
+      "Kurum kaynaklarıyla çelenk ve çiçek gönderme yasağı",
+      "Halkın günlük yaşamını kolaylaştırmayı ve ihtiyaçlarını en etkin biçimde karşılamayı amaçlayan halka hizmet bilinci ilkesi",
+      "Görev sırasında öğrenilen bilgilerin açıklanmamasına ilişkin yükümlülük"
+     ],
+     "a": 1,
+     "e": "Yöneticilerin hesap verme sorumluluğu başlıklı maddeye göre kamu görevlileri, kamu hizmetlerinin yerine getirilmesi sırasında sorumlulukları ve yükümlülükleri konusunda hesap verebilir ve kamusal değerlendirme ile denetime her zaman açık ve hazır olurlar. Şube müdürünün denetime zorluk çıkarması bu ilkenin özüyle çelişir. Görev bilgilerini açıklamama yükümlülüğü yetkili makamlara karşı değil, yetkisiz kişilere karşıdır; denetim elemanları yetkili makam niteliğindedir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 20.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 20"
+    },
+    {
+     "q": "Yönetmeliğe göre yönetici kamu görevlilerinin, yetkisi içindeki personelin yolsuzluk yapmasını önlemek için alacağı tedbirler arasında aşağıdakilerden hangisi açıkça sayılmıştır?",
+     "o": [
+      "Personelin özel hayatına ilişkin bilgileri kurum içinde duyurmak",
+      "Yolsuzluk şüphesi bulunan personeli yargı kararı veya disiplin soruşturması beklemeden derhâl görevden çıkarmak",
+      "Personelin karşı karşıya kaldığı mali ve diğer zorluklar konusunda dikkatli davranmak",
+      "Personelin banka hesaplarını her ay kendisi incelemek",
+      "Personelin sosyal medya hesaplarını izinsiz takip etmek"
+     ],
+     "a": 2,
+     "e": "Yönetmelik, yönetici kamu görevlilerinin personelin yolsuzluk yapmasını önlemek için alacağı tedbirleri sayarken yasal ve idari düzenlemeleri uygulamayı, eğitim ve bilgilendirme çalışmaları yapmayı, personelin karşı karşıya kaldığı mali ve diğer zorluklar konusunda dikkatli davranmayı ve kişisel davranışlarıyla örnek olmayı belirtir. Banka hesaplarını bizzat incelemek, özel hayatı duyurmak veya yargı kararı olmadan görevden çıkarmak Yönetmelikte sayılmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 20.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 20"
+    },
+    {
+     "q": "Bir ilçe emniyet müdürü, birimindeki bazı personelin kurumun amaç ve politikalarına uygun olmayan bir uygulama başlattığını öğrenmiş; ancak “Nasılsa bir sorun çıkmaz.” diyerek aylarca hiçbir önlem almamıştır. Yönetmeliğe göre bu tutumla ilgili doğru değerlendirme hangisidir?",
+     "o": [
+      "Önlem almak etik komisyonunun görevidir, ilçe emniyet müdürünün değildir.",
+      "Yönetici durumu yalnız Etik Kurula bildirmekle yükümlüdür, önlem alamaz.",
+      "Yönetici yalnız kendisinin bizzat yaptığı işlemlerden sorumlu olduğundan personelin uygunsuz işlemleri için önlem alma yükümlülüğü yoktur.",
+      "Yönetici, amaç ve politikalara uygun olmayan işlemleri engellemek için gereken önlemleri zamanında almakla yükümlüdür.",
+      "Önlem alma yükümlülüğü yalnız işlem suç oluşturuyorsa doğar."
+     ],
+     "a": 3,
+     "e": "Yönetmelik, yönetici kamu görevlilerinin kurumlarının amaç ve politikalarına uygun olmayan işlem veya eylemleri engellemek için görev ve yetkilerinin gerektirdiği önlemleri zamanında alacaklarını öngörür. İlçe emniyet müdürünün bilgi sahibi olduğu hâlde aylarca beklemesi bu yükümlülüğe aykırıdır. Yükümlülük suç şartına bağlı değildir. Etik komisyonu personele tavsiye ve yönlendirmede bulunur; yöneticinin kendi önlem alma görevini ortadan kaldırmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 20.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 20"
+    },
+    {
+     "q": "Yönetmeliğin mal bildiriminde bulunma ilkesine göre kamu görevlileri hangi kişilere ait taşınır ve taşınmazlar ile alacak ve borçlar hakkında bildirimde bulunur?",
+     "o": [
+      "Kendileri ile anne, baba ve kardeşleri",
+      "Kendileri ile reşit olsun olmasın bütün çocukları",
+      "Kendileri ile aynı konutta yaşayan bütün aile bireyleri",
+      "Kendileri, eşleri ve velayetleri altındaki çocukları",
+      "Yalnız kendileri; eş ve çocuklar ayrı bildirim verir"
+     ],
+     "a": 3,
+     "e": "Yönetmelik, kamu görevlilerinin kendileriyle eşlerine ve velayeti altındaki çocuklarına ait taşınır ve taşınmazları, alacak ve borçları hakkında 3628 sayılı Kanun uyarınca yetkili makama mal bildiriminde bulunacaklarını belirtir. Velayet ergin olmayan çocuklar üzerinde bulunduğundan reşit çocuklar kapsamda değildir. Anne, baba, kardeş ya da aynı konutta yaşayan diğer kişiler hükümde sayılmaz. Kurul gerekli gördüğünde bu bildirimleri inceleyebilir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 22.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 22"
+    },
+    {
+     "q": "Bir valilikte etik ilkeler konusunda yalnız şube müdürleri ve üstü yöneticilere bilgilendirme yapılmış; büro personeli, sözleşmeli personel ve şoförler bu bilgilendirmenin dışında tutulmuştur. Yönetmeliğe göre bu uygulama hakkında hangisi doğrudur?",
+     "o": [
+      "Sözleşmeli personel Yönetmeliğin kapsamı dışında olduğundan bilgilendirilmesine gerek yoktur.",
+      "Bilgilendirme yalnız etik sözleşmeyi imzalamayan personel için zorunludur.",
+      "Bilgilendirme yalnız Etik Kurul tarafından yapılabildiğinden valilik bu konuda işlem yapamaz.",
+      "Bilgilendirme yükümlülüğü yalnız şube müdürü ve üstü yönetici kadrolar için öngörüldüğünden valiliğin uygulaması Yönetmeliğe uygundur.",
+      "İstihdam edilen her düzeydeki personel, istihdam koşullarının bir parçası olarak etik ilkeler hakkında bilgilendirilmelidir."
+     ],
+     "a": 4,
+     "e": "Personeli bilgilendirme başlıklı maddeye göre kamu kurum ve kuruluşlarında istihdam edilen her düzeydeki personel, istihdama ilişkin koşulların bir parçası olarak etik davranış ilkeleri ve bu ilkelere ilişkin sorumlulukları hakkında bilgilendirilir. Bu nedenle bilgilendirmenin yöneticilerle sınırlanması doğru değildir. Yönetmelik kapsamı kurumda çalışan tüm personeli içerdiğinden sözleşmeli personel ve şoförler de kapsamdadır. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 24.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 24"
+    },
+    {
+     "q": "Yönetmeliğe göre etik davranış ilkelerinin kamu görevlilerine uygulanan temel, hazırlayıcı ve hizmet içi eğitim programlarında yer almasını sağlamak kimin görevidir?",
+     "o": [
+      "Yalnız Kamu Görevlileri Etik Kurulunun",
+      "Kurum ve kuruluş yöneticilerinin",
+      "Kurum etik komisyonu başkanının",
+      "Devlet Personel Başkanlığının",
+      "Hizmet içi eğitime katılan personelin kendisinin"
+     ],
+     "a": 1,
+     "e": "Etik kültürün yerleştirilmesi ve eğitimi başlıklı maddede Kurul, eğitim programları hazırlayıp koordine edebilir ve yürütebilir; ancak etik davranış ilkelerinin kamu görevlilerine uygulanan temel, hazırlayıcı ve hizmet içi eğitim programlarında yer almasının sağlanması açıkça kurum ve kuruluş yöneticilerine verilmiştir. Etik komisyonu tavsiye ve yönlendirme yapan bir yapıdır; eğitim programına girişi sağlama yükümlülüğü yöneticilere aittir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 25.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 25"
+    },
+    {
+     "q": "Yönetmeliğe göre aşağıdakilerden hangisi Kamu Görevlileri Etik Kurulunun etik kültürün yerleştirilmesi amacıyla yapabileceği çalışmalar arasında sayılmamıştır?",
+     "o": [
+      "Anket ve kamuoyu yoklaması düzenlemek",
+      "Kamu görevlileri için eğitim programları hazırlamak",
+      "Bilimsel toplantılar düzenlemek",
+      "Uzman sivil toplum kuruluşlarıyla işbirliği yapmak",
+      "Kurumların yıllık bütçe tekliflerini onaylamak"
+     ],
+     "a": 4,
+     "e": "Yönetmelik, Kurulun etik kültürün yerleştirilmesi ve geliştirilmesi için araştırma, yayın, anket, kamuoyu yoklaması, bilimsel toplantılar ve benzeri etkinlikler düzenleyebileceğini, eğitim programları hazırlayıp koordine edebileceğini ve bakanlıklar, üniversiteler, mahalli idareler ile konusunda uzman sivil toplum kuruluşlarıyla işbirliği yapabileceğini belirtir. Kurumların bütçe tekliflerini onaylamak bu görevler arasında yer almaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 25.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 25"
+    },
+    {
+     "q": "Kamu Görevlileri Etik Kurulu, bir genel müdürlüğün ihale süreciyle ilgili inceleme yaparken ihaleye katılan özel bir şirketin temsilcisini bilgi almak üzere çağırmıştır. Şirket, “Özel bir kuruluş olduğumuz için Kurula bilgi verme yükümlülüğümüz yoktur.” cevabını vermiştir. Doğru değerlendirme hangisidir?",
+     "o": [
+      "Özel kuruluş temsilcisi çağrılabilir; ancak yalnız yazılı görüş bildirmesi istenebilir.",
+      "Kurul, kapsamdaki kuruluşlardan olduğu gibi özel kuruluşlardan da temsilci çağırıp bilgi alma yetkisine sahiptir.",
+      "Kurul yalnız Kanun kapsamındaki kamu kurum ve kuruluşlarından bilgi isteyebilir; özel kuruluşların temsilcileri Kurula çağrılamaz.",
+      "Özel kuruluştan bilgi yalnız Cumhuriyet savcısı aracılığıyla istenebilir.",
+      "Özel kuruluş ancak mahkeme kararı varsa Kurula bilgi verebilir."
+     ],
+     "a": 1,
+     "e": "5176 sayılı Kanun ve Yönetmeliğin bilgi ve belge isteme yetkisi başlıklı hükümleri, Kurulun kapsamdaki kuruluşlardan ve özel kuruluşlardan ilgili temsilcileri çağırıp bilgi alma yetkisine sahip olduğunu açıkça belirtir. Bu nedenle şirketin özel kuruluş olduğu gerekçesi Kurulun yetkisini ortadan kaldırmaz. Yetki için mahkeme kararı ya da savcılık aracılığı gerekmez. Bakanlıklar ve kamu kurumları ise istenen bilgi ve belgeleri süresi içinde vermek zorundadır. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 27.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 27"
+    },
+    {
+     "q": "Bir kurumda etik komisyonu oluşturulmuştur. Yönetmeliğe göre komisyon üyelerinin ne kadar süreyle görev yapacağını kim belirler?",
+     "o": [
+      "Kurum veya kuruluşun üst yöneticisi",
+      "Kamu Görevlileri Etik Kurulu",
+      "Komisyon üyeleri kendi aralarında",
+      "Çalışma ve Sosyal Güvenlik müfettişleri",
+      "Kurumun yetkili disiplin kurulu"
+     ],
+     "a": 0,
+     "e": "Etik komisyonu başlıklı maddeye göre komisyon, kurum veya kuruluşun üst yöneticisi tarafından kurum içinden en az üç kişiyle oluşturulur. Aynı madde, etik komisyonu üyelerinin ne kadar süreyle görev yapacağı ve diğer hususların da kurum ve kuruluşun üst yöneticisince belirleneceğini öngörür. Kurul bu konuda süre belirlemez; komisyon yalnız Kurul ile işbirliği içinde çalışır ve üyelerin özgeçmiş ile iletişim bilgileri üç ay içinde Kurula bildirilir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 29.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 29"
+    },
+    {
+     "q": "Okuma yazma bilen ancak bilgisayarı olmayan emekli öğretmen Hüsnü Bey, etik ihlal başvurusunu çizgili bir deftere okunaklı el yazısıyla yazıp imzalamıştır. Başvuruyu alan görevli “Dilekçenin bilgisayar çıktısı olması gerekir.” diyerek kabul etmek istememektedir. Doğru değerlendirme hangisidir?",
+     "o": [
+      "El yazısıyla yazılan dilekçe sözlü başvuru sayılır ve kurum yetkililerince tutanağa geçirilip imzalatılmadan işleme konulmaz.",
+      "El yazısı dilekçe ancak noter onayı taşırsa kabul edilir.",
+      "Dilekçenin daktilo veya bilgisayar çıktısı olması şart değildir; okunaklı ve anlaşılır olması yeterlidir.",
+      "El yazısı dilekçe yalnız Türkiye'de oturan yabancılar için kabul edilir.",
+      "Bilgisayar çıktısı şartı yalnız Kurul Başkanlığına yapılan başvurularda aranır."
+     ],
+     "a": 2,
+     "e": "Başvuru usulü başlıklı madde, başvuru dilekçelerinin daktilo ile yazılması veya bilgisayar çıktısı olması koşulunun aranmadığını, dilekçelerin okunaklı ve anlaşılır olmasının yeterli olduğunu açıkça belirtir. Dilekçede ad, soyad, oturma yeri veya iş adresi ile imza bulunmalıdır; Hüsnü Bey'in dilekçesi bu unsurları taşıdığı sürece kabul edilmelidir. Noter onayı ya da başvurunun türüne göre farklı biçim şartı Yönetmelikte yoktur. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33"
+    },
+    {
+     "q": "Bir vatandaş, Ek-2 listesindeki bir genel müdür hakkındaki etik ihlal dilekçesini 2 Mart'ta postaya vermiş; dilekçe 6 Mart'ta Kurul kayıtlarına geçmiştir. Yönetmeliğe göre bu başvurunun başvuru tarihi ve sürelerin başlangıcı hangisidir?",
+     "o": [
+      "6 Mart; dilekçenin Kurul kayıtlarına geçtiği tarih esas alınır.",
+      "Dilekçenin genel müdüre tebliğ edildiği tarih esas alınır.",
+      "3 Mart; postaya verildiği günü izleyen gün esas alınır.",
+      "2 Mart; postaya verildiği tarih esas alınır.",
+      "Kurul toplantısında gündeme alındığı tarih esas alınır."
+     ],
+     "a": 0,
+     "e": "Yönetmeliğe göre başvurunun Kurul kayıtlarına geçtiği tarih başvuru tarihidir. Dilekçeler posta yoluyla da Kurula gönderilebilir; bu durumda dilekçenin Kurul kayıtlarına geçtiği tarih süre başlangıcına esas alınır. Olayda dilekçe 6 Mart'ta kayda girdiğinden başvuru tarihi 6 Mart'tır. Postaya veriliş tarihi olan 2 Mart ya da gündeme alınma tarihi esas alınmaz. Kurulun üç aylık inceleme süresi de başvurunun kayda alındığı tarihte başlar. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33"
+    },
+    {
+     "q": "Türkiye'de oturan Alman uyruklu Klaus, bir kaymakam hakkındaki etik ihlal başvurusunu 14 Nisan saat 23.50'de Kurulun elektronik posta adresine göndermiş; Kurul personeli e-postayı 15 Nisan sabahı açmıştır. Yönetmeliğe göre başvuru tarihi hangisidir?",
+     "o": [
+      "Başvuru tarihi, Klaus'un pasaport bilgilerinin doğrulandığı gündür.",
+      "14 Nisan; e-postanın Kurulun adresine ulaştığı tarih esas alınır.",
+      "15 Nisan; Kurul personelinin e-postayı açtığı tarih esas alınır.",
+      "16 Nisan; ulaşma tarihini izleyen ilk iş günü esas alınır.",
+      "Başvuru tarihi, raportörün ön raporu Başkana sunduğu gündür."
+     ],
+     "a": 1,
+     "e": "Elektronik ortamda yapılacak başvurular başlıklı maddeye göre elektronik posta yoluyla yapılan başvurularda başvurunun Kurulun elektronik posta adresine ulaştığı tarih başvuru tarihidir. Klaus'un e-postası 14 Nisan'da adrese ulaştığından başvuru tarihi 14 Nisan'dır; personelin e-postayı ertesi gün açması sonucu değiştirmez. Türkiye'de oturan yabancılar e-posta başvurularında ayrıca pasaport numarası ve uyruğunu belirtmelidir; bu bir şekil şartıdır, tarih belirleyici değildir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 34.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 34"
+    },
+    {
+     "q": "Etik ihlal başvurusunu dilekçeyle bizzat Kurul Başkanlığına getiren Zeynep Hanım, dilekçesinin kaydedildiğini gösteren bir belge istemiştir. Yönetmeliğe göre bu talep hakkında hangisi doğrudur?",
+     "o": [
+      "Başvuran hazır olduğunda dilekçe kaydedilir ve kendisine tarih ve sayı içeren alındı verilir.",
+      "Alındı yalnız elektronik posta başvurularında verilir.",
+      "Alındı yalnız avukat aracılığıyla yapılan başvurularda verilir.",
+      "Alındı belgesi ancak başvuru ön incelemede kabul edilebilir bulunduktan sonra posta yoluyla gönderilebilir.",
+      "Kayıt belgesi verilmez; başvuru sonucu Resmî Gazete'den takip edilir."
+     ],
+     "a": 0,
+     "e": "Başvuruların kabulü ve işleme konulması başlıklı maddeye göre başvuru dilekçeleri kaydedilir ve başvuran hazır ise kendisine tarih ve sayı içeren alındı verilir. Zeynep Hanım dilekçesini bizzat getirdiğinden alındı almaya hakkı vardır. Alındı verilmesi kabul edilebilirlik incelemesinin sonucuna bağlı değildir; kabul edilebilirlik incelemesi kayıttan sonra raportörce yapılır. Avukat aracılığı ya da başvurunun e-posta ile yapılması gibi bir koşul aranmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Yönetmeliğe göre raportörün hazırlayacağı ön raporda aşağıdakilerden hangisinin yer alması zorunlu tutulmamıştır?",
+     "o": [
+      "Şikâyet edilen kamu görevlisinin görevi",
+      "Başvuru konusu",
+      "Başvuranın adı ve soyadı",
+      "Raportörün önerisi",
+      "Başvuranın mesleği ve eğitim durumu"
+     ],
+     "a": 4,
+     "e": "Yönetmeliğe göre raportör başvuruyu görev, konu ve kabul edilebilirlik yönlerinden inceleyerek bir ön rapor hazırlar. Raporda başvuranın adı, soyadı, şikâyet edilen kamu görevlisinin adı, soyadı, görevi, başvuru konusu, raportörün önerisi, adı, soyadı ile tarih ve imzası yer alır. Başvuranın mesleği ve eğitim durumu raporda bulunması gereken unsurlar arasında sayılmamıştır; başvuru hakkı da mesleğe veya eğitime bağlı değildir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Etik Kurul, bir daire başkanından savunma istemiş; istem yazısı kendisine 19 Nisan'da bildirilmiştir. On günlük sürenin son günü olan 29 Nisan resmî tatil değildir; ancak savunma süresinin son günü resmî tatile rastlasaydı ne olurdu?",
+     "o": [
+      "Süre kendiliğinden 10 gün daha uzardı.",
+      "Süre tatilden önceki son çalışma gününde sona ererdi.",
+      "Savunma hakkı düşer ve Kurul savunmasız karar verirdi.",
+      "Tatili izleyen çalışma günü sürenin son günü sayılırdı.",
+      "Süre tatil gününde sona erer, savunma posta ile gönderilirse kabul edilirdi."
+     ],
+     "a": 3,
+     "e": "Yönetmeliğe göre başvurunun kabul edilebilir bulunması hâlinde şikâyet edilen kamu görevlisinin savunması alınır. Savunma süresi, istem yazısının bildirildiği tarihi izleyen günden itibaren 10 gündür ve sürenin son gününün resmî tatil gününe rastlaması durumunda tatili izleyen çalışma günü sürenin son günü olarak kabul edilir. Olayda 19 Nisan'ı izleyen günden başlayan süre 29 Nisan'da biter; tatile rastlasaydı izleyen çalışma gününe uzardı. Süre tatilden önceki güne çekilmez. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Bir vatandaşın bir genel müdür hakkındaki başvurusu 10 Ocak'ta Kurul kayıtlarına alınmış, raportör ön raporunu 25 Ocak'ta Başkana sunmuş, konu 5 Şubat'ta Kurul gündemine girmiştir. Yönetmeliğe göre Kurulun üç aylık inceleme süresi hangi tarihte başlar?",
+     "o": [
+      "10 Ocak",
+      "25 Ocak",
+      "5 Şubat",
+      "Genel müdürün savunmasını verdiği tarih",
+      "Genel müdürden savunma istendiği tarih"
+     ],
+     "a": 0,
+     "e": "Yönetmelik, Kurulun incelemesini en geç üç aylık süre içinde bitirerek üye tam sayısının salt çoğunluğu ile karar vereceğini ve bu sürenin başvurunun kayda alındığı tarihte başlayacağını açıkça belirtir. Başvuru 10 Ocak'ta kayda alındığından üç aylık süre 10 Ocak'ta başlar. Raportör raporunun sunulduğu 25 Ocak, gündeme alma tarihi 5 Şubat veya savunmaya ilişkin tarihler süre başlangıcı değildir; bunlar sürenin içinde kalan iç aşamalardır. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Kurula, bir genel müdürün etik ihlalde bulunduğunu ileri süren; ancak üzerinde gönderenin adı ve imzası bulunmayan bir mektup posta ile ulaşmıştır. Mektupta karalama amacı açıkça anlaşılmamaktadır. Yönetmeliğe göre bu başvuru hakkında hangisi doğrudur?",
+     "o": [
+      "Karalama amacı açıkça anlaşılmadığından başvuru normal usulle incelenir; kimlik tespiti inceleme sırasında yapılır.",
+      "Başvuru resen incelemeye dönüştürülerek doğrudan karar verilir.",
+      "İsimsiz dilekçe ancak elektronik posta ile gelmişse işleme konulmaz.",
+      "İsim ve imza bulunmayan dilekçe işleme konulmaz; mümkünse durum başvuru sahibine bildirilir.",
+      "Başvuru, imza tamamlanana kadar savunma aşamasında bekletilir."
+     ],
+     "a": 3,
+     "e": "Yönetmeliğe göre isim ve imza bulunmayan başvuru dilekçeleri ile gerekli unsurları içermeyen elektronik posta başvuruları işleme konulmaz ve mümkünse durum başvuru sahibine bildirilir. Bu kural karalama amacının açık olup olmamasından bağımsızdır; karalama amacı güden ve kimliği tespit edilemeyen başvuruların değerlendirmeye alınmaması ayrı bir hükümdür. İsimsiz dilekçe başvuru olarak işlem görmez. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Kurul, bir başvuruyu incelemeye almış; inceleme sürerken başvuru dilekçesindeki olayların gerçeğe aykırı olarak anlatıldığı belgelerle anlaşılmıştır. Yönetmeliğe göre başvuru hakkında yapılacak işlem hangisidir?",
+     "o": [
+      "Başvuru yeni kanıt sunulması için başvurana iade edilir.",
+      "Gerçeğe aykırı beyan içerdiğinin anlaşıldığı tarihte işlemden kaldırılır.",
+      "İnceleme tamamlanıp ihlal bulunmadığı kararı Resmî Gazete'de yayımlanır.",
+      "Başvuru sahibi hakkında Kurul tarafından disiplin cezası verilir.",
+      "Başvuru, şikâyet edilen görevlinin rızası alınarak dosyadan çıkarılır."
+     ],
+     "a": 1,
+     "e": "Yönetmelik, gerçeğe aykırı beyanları içerdiği sonradan anlaşılan başvuruların bu durumun anlaşıldığı tarihte işlemden kaldırılacağını öngörür. Bu nedenle incelemeye devam edilmez. Kurulun başvuru sahibine disiplin cezası verme yetkisi yoktur. Ayrıca ihlal bulunmadığına ilişkin kararlar kamuoyuna duyurulmaz; yalnız ilgililere yazılı olarak bildirilir. Başvurunun iadesi veya şikâyet edilen görevlinin rızası gibi bir usul öngörülmemiştir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Kurula elektronik posta ile başvuran bir kişi, kendisini “Ahmet Yılmaz” olarak tanıtmış ve bir T.C. kimlik numarası yazmıştır. Kurul yaptığı sorgulamada numaranın başka bir kişiye ait olduğunu ve başvurunun gerçeğe aykırı ad ve soyadla yapıldığını tespit etmiştir. Yönetmeliğe göre ne yapılır?",
+     "o": [
+      "Başvuru, numaranın gerçek sahibinin başvurusu kabul edilerek incelenir.",
+      "Gerçeğe aykırı ad ve soyadla yapılan başvuru işleme konulmaz.",
+      "Kurul, başvuranın kimliğini tespit için kolluğa arama kararı verir.",
+      "Başvuru, kimliği doğrulanmış bir başvuru gibi incelenmeye devam eder.",
+      "Başvuru, sözlü başvuru sayılarak tutanağa geçirilir."
+     ],
+     "a": 1,
+     "e": "Yönetmeliğe göre elektronik posta yoluyla yapılan başvurularda başvuru sahibinin verdiği T.C. kimlik numarası, kimliğin doğru olup olmadığının tespiti amacıyla gerektiğinde Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünün sisteminden sorgulanır; gerçeğe aykırı ad ve soyadı ile yapılan başvurular işleme konulmaz. Numaranın gerçek sahibi başvuru yapmadığından başvuru ona da mal edilemez. Kurulun arama kararı verme yetkisi bulunmamaktadır. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Kamu Görevlileri Etik Kurulunun sekretaryasında görev yapmış olan Murat Bey, başka bir kuruma atandıktan sonra Kurulda incelenen gizlilik dereceli bir dosyanın ayrıntılarını bir dergiye anlatmak istemektedir. Yönetmeliğe göre doğru değerlendirme hangisidir?",
+     "o": [
+      "Gizlilik yükümlülüğü, kararın kesinleşmesiyle kendiliğinden kalkar.",
+      "Görevden ayrılan personelin gizlilik yükümlülüğü sona erer.",
+      "Murat Bey, yalnız dosyadaki kişilerin adlarını gizleyerek bilgiyi açıklayabilir.",
+      "Gizlilik yükümlülüğü Kurul personelinin görevden ayrılmasından sonra da devam eder.",
+      "Gizlilik yükümlülüğü yalnız Kurul Başkanı ve üyeleri içindir, sekretarya personeli için değildir."
+     ],
+     "a": 3,
+     "e": "Yönetmeliğe göre Kurula gönderilen ve Kurulca edinilen bilgilerden gizlilik derecesi bulunanların korunmasında ve saklanmasında gizlilik ilkesine uyulur. Kurul Başkanı ve üyeleri ile sekretarya personeli gizlilik ilkesinin gereklerine uymakla yükümlüdür ve bu yükümlülük görevden ayrıldıktan sonra da devam eder. Bu nedenle Murat Bey'in başka kuruma atanmış olması ya da kararın kesinleşmesi yükümlülüğü kaldırmaz. Ayrıca incelenmesi biten belgeler yerine geri gönderilir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 35"
+    },
+    {
+     "q": "Kurul, bir genel müdürün etik ilkelere aykırı davrandığını ulusal basından öğrenmiş ve resen inceleme yapmaya karar vermiştir. Yönetmeliğe göre bu incelemede ilk rapor nasıl hazırlanır?",
+     "o": [
+      "Rapor, kurum etik komisyonu tarafından hazırlanarak doğrudan Kurul gündemine alınır.",
+      "Genel müdürün bağlı olduğu bakanlığın teftiş kurulu raporu hazırlayıp Kurula gönderir.",
+      "Kurul, ilk raporu genel müdürden savunma almadan Resmî Gazete'de ilan eder.",
+      "Resen incelemede rapor hazırlanmaz; Kurul basında çıkan bilgileri yeterli sayarak ilk toplantısında doğrudan karar verir.",
+      "Kurul Başkanınca görevlendirilen bir üyenin veya raportörün gözetiminde bilgiler toplanarak hazırlanan rapor Başkana sunulur."
+     ],
+     "a": 4,
+     "e": "Resen inceleme başlıklı maddeye göre Kurulun inceleme yetkisi içindeki bir kamu görevlisinin etik ilkelere aykırı davrandığının çeşitli yollarla öğrenilmesi üzerine Kurul resen inceleme yetkisini kullanabilir. Bu durumda Kurul Başkanınca görevlendirilecek bir üyenin veya raportörün gözetiminde gerekli bilgiler toplanarak hazırlanan rapor Başkana sunulur; konu Başkanın belirleyeceği gündemde görüşülür ve inceleme başvurular için öngörülen usule göre tamamlanır. Doğrudan karar verilmez. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 36.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 36"
+    },
+    {
+     "q": "Kurul Başkanı ani bir rahatsızlık nedeniyle, gündeminde bir valiye ilişkin başvurunun bulunduğu toplantıya katılamamıştır. Yönetmeliğe göre bu toplantıya kim başkanlık eder?",
+     "o": [
+      "Kurulun en yaşlı üyesi",
+      "Kurul sekretaryasını yürüten bakanlığın temsilcisi",
+      "Başkanın vekil olarak belirlediği üye",
+      "Kurulun en uzun süredir görev yapan üyesi",
+      "Toplantıya katılan üyelerin seçeceği geçici başkan"
+     ],
+     "a": 2,
+     "e": "Toplanma ve karar yeter sayısı başlıklı maddeye göre Kurul, Başkan veya Başkanın özrü nedeniyle toplantıya katılamaması durumunda vekil olarak belirlediği üyenin başkanlığında üye tam sayısının salt çoğunluğu ile toplanır ve aynı çoğunlukla karar verir. Bu nedenle toplantıya yaş, kıdem ya da üyelerin anlık seçimiyle değil, Başkanın önceden vekil olarak belirlediği üye başkanlık eder. Sekretarya hizmetini yürüten bakanlık temsilcisi Kurul üyesi değildir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 37.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 37"
+    },
+    {
+     "q": "Yönetmeliğe göre Kurul kararlarında aşağıdakilerden hangisinin yer alması öngörülmemiştir?",
+     "o": [
+      "Varsa azlık oyu",
+      "Başvuranın şikâyet edilen görevliyle akrabalık durumu",
+      "Kararın dayandığı belge ve bilgiler",
+      "Karara katılan Başkan ve üyelerin ad ve imzaları",
+      "Raportörün adı ve soyadı"
+     ],
+     "a": 1,
+     "e": "Yönetmelik, kararlarda başvuranın adı, soyadı ile şikâyet edilen kamu görevlisinin adı, soyadı, görevi, karar tarih ve sayısı ile kararın dayandığı belge ve bilgiler, savunma ve inceleme sonucu ile karara katılan Başkan ve üyelerin ad ve imzaları, varsa azlık oyu ve raportörün adı, soyadının yer alacağını belirtir. Başvuranla şikâyet edilen görevli arasındaki akrabalık durumu kararlarda bulunması gereken unsurlar arasında sayılmamıştır. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 37.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 37"
+    },
+    {
+     "q": "Kurul, bir genel müdür hakkındaki karar taslağını toplantıda görüşerek oylamış; ancak kararı imzalamak için üyelerin bir bölümü bir sonraki haftayı beklemiştir. Yönetmeliğe göre Kurul kararı hangi aşamada kesinleşir?",
+     "o": [
+      "Oylamanın yapıldığı anda",
+      "Karar ilgiliye tebliğ edildikten 30 gün sonra",
+      "Kurum yetkili disiplin kurulunun karara katılmasıyla",
+      "Danıştay'ın onayıyla",
+      "Başkan ve üyeler tarafından imzalanmakla"
+     ],
+     "a": 4,
+     "e": "Kararlar üzerine yapılacak işlem başlıklı maddeye göre Kurul kararları Başkan ve üyeler tarafından imzalanmakla kesinleşir; kesinleşen kararlara karşı idari yargı yolu açıktır. Bu nedenle oylama tek başına kesinleşme için yeterli değildir; imzaların tamamlanması gerekir. Danıştay onayı ya da disiplin kurulunun katılımı gibi bir aşama öngörülmemiştir. Tebliğden itibaren belirli bir sürenin geçmesi de kesinleşme şartı olarak düzenlenmemiştir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39"
+    },
+    {
+     "q": "Kurul, bir vatandaşın başvurusunu yargıda görülmekte olan bir uyuşmazlığa ilişkin olduğu için kabul edilebilir bulmamıştır. Yönetmeliğe göre kabul edilebilirliği bulunmayan başvurular hakkında verilen bu karar kime iletilir?",
+     "o": [
+      "Hiç kimseye bildirilmez, dosya arşive kaldırılır",
+      "Kurum etik komisyonuna ve Cumhuriyet başsavcılığına",
+      "Yalnızca başvuru sahibine",
+      "Başvuru sahibine ve şikâyet edilen görevliye, ayrıca Resmî Gazete'de yayımlanarak",
+      "Yalnızca şikâyet edilen görevlinin kurum amirine"
+     ],
+     "a": 2,
+     "e": "Yönetmelik, kabul edilebilirliği bulunmayan başvurular hakkında verilen kararların yalnızca başvuru sahibine iletileceğini öngörür. Yargı organlarınca incelenmekte olan veya karara bağlanmış uyuşmazlıklar hakkında başvuru yapılamadığından olaydaki başvuru kabul edilebilir değildir. Bu tür kararlar kamuoyuna duyurulmaz; şikâyet edilen görevliye veya savcılığa gönderilmesi de öngörülmemiştir. Kararın hiç bildirilmemesi ise açık hükümle bağdaşmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 39"
+    },
+    {
+     "q": "Bir vatandaş, 2026 yılında Etik Kurula başvurarak bir görevlinin 2004 yılında, yani Yönetmeliğin Resmî Gazete'de yayımlanmasından önce gerçekleştirdiği bir davranışın etik ihlal olduğunu ileri sürmüştür. Yönetmeliğe göre bu başvuru hakkında hangisi doğrudur?",
+     "o": [
+      "Başvuru yalnız şikâyet edilen görevli hâlen görevdeyse incelenir.",
+      "Yönetmeliğin yayımından önce gerçekleşen davranışlar şikâyet ve ihbar konusu yapılamaz.",
+      "Davranış etik ilkelere aykırıysa tarihine bakılmaksızın incelenir; zamanaşımı yalnız disiplin hukukunda söz konusudur.",
+      "Başvuru, Kurul üye tam sayısının üçte iki çoğunluğuyla incelemeye alınabilir.",
+      "Başvuru ancak davranış suç oluşturuyorsa incelenir."
+     ],
+     "a": 1,
+     "e": "Yönetmeliğin geçici 1. maddesi, Yönetmeliğin Resmî Gazete'de yayımı tarihinden önce gerçekleşen etik ilkelere aykırı davranışların şikâyet ve ihbar konusu yapılamayacağını belirtir. Yönetmelik 2005 yılında yayımlandığından 2004'teki davranış başvuruya konu edilemez. Ayrıca davranıştan itibaren iki yıl içinde yapılmayan başvurular da incelenmez; bu olayda her iki engel birlikte bulunmaktadır. Suç oluşturma ya da nitelikli çoğunluk gibi bir istisna öngörülmemiştir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. geçici 1.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. geçici 1"
+    },
+    {
+     "q": "5176 sayılı Kanun'a göre Kamu Görevlileri Etik Kurulunun on bir üyesinden kaçı Yargıtay, Danıştay ve Sayıştay üyeliğinden emekliye ayrılanlar arasından seçilir?",
+     "o": [
+      "3",
+      "2",
+      "1",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "e": "5176 sayılı Kanun'a göre Cumhurbaşkanı, Kurulun on bir üyesini şu kaynaklardan seçer: bakanlık görevi yapmış olanlardan bir, il belediye başkanlığı yapmış olanlardan bir, Yargıtay, Danıştay ve Sayıştay üyeliğinden emekliye ayrılanlardan 3 üye, müsteşarlık, büyükelçilik, valilik gibi görevlerde bulunanlardan üç, rektörlük veya dekanlık yapmış öğretim üyelerinden iki ve kamu kurumu niteliğindeki meslek kuruluşlarında en üst kademe yöneticiliği yapmış olanlardan bir üye. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2.",
+     "l": 2,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2"
+    },
+    {
+     "q": "5176 sayılı Kanun'a göre aşağıdakilerden hangisi Kamu Görevlileri Etik Kurulu üyelerinin seçildiği kaynaklar arasında sayılmamıştır?",
+     "o": [
+      "İl belediye başkanlığı yapmış olanlar",
+      "Kamu kurumu niteliğindeki meslek kuruluşlarında en üst kademe yöneticiliği yapmış olanlar",
+      "Bakanlık görevi yapmış olanlar",
+      "Türkiye Büyük Millet Meclisinde milletvekilliği yapmış olanlar",
+      "Rektörlük veya dekanlık yapmış öğretim üyeleri"
+     ],
+     "a": 3,
+     "e": "5176 sayılı Kanun'da Kurul üyelerinin seçileceği kaynaklar tek tek sayılmıştır: bakanlık görevi yapmış olanlar, il belediye başkanlığı yapmış olanlar, Yargıtay, Danıştay ve Sayıştay emeklileri, müsteşarlık, büyükelçilik, valilik ve bağımsız ve düzenleyici kurul başkanlığı görevinde bulunanlar, rektörlük veya dekanlık yapmış öğretim üyeleri ile kamu kurumu niteliğindeki meslek kuruluşlarında en üst kademe yöneticiliği yapmış olanlar. Milletvekilliği ayrı bir kaynak değildir. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2.",
+     "l": 2,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2"
+    },
+    {
+     "q": "Kamu Görevlileri Etik Kurulu üyesi emekli büyükelçi Ferda Hanım, uzun bir yurt dışı seyahati nedeniyle Kurulun arka arkaya üç toplantısına mazeret bildirmeden katılmamıştır. 5176 sayılı Kanun'a göre bu durumun sonucu hangisidir?",
+     "o": [
+      "Ferda Hanım'a Kurul Başkanınca uyarma cezası verilir.",
+      "Üyeliği, yılda on toplantıya ulaşıncaya kadar devam eder.",
+      "Üyeliği ancak Danıştay kararıyla sona erdirilebilir.",
+      "Ferda Hanım'ın huzur hakkı bir yıl süreyle kesilir.",
+      "Ferda Hanım istifa etmiş sayılır."
+     ],
+     "a": 4,
+     "e": "5176 sayılı Kanun'a göre Kurul Başkan ve üyelerinin toplantılara katılmaları esastır; arka arkaya üç toplantıya veya bir yıl içinde toplam on toplantıya katılmayan üyeler istifa etmiş sayılırlar. Ferda Hanım arka arkaya üç toplantıya katılmadığından yıllık on toplantı ölçütünün dolmasını beklemeye gerek olmaksızın istifa etmiş sayılır. Kanun bu durumda disiplin cezası, huzur hakkı kesintisi ya da yargı kararı öngörmez; sonuç doğrudan kanundan doğar. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2.",
+     "l": 2,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2"
+    },
+    {
+     "q": "Dört yıllık görev süresinin birinci yılını tamamlamış bir Kurul üyesi vefat etmiştir. 5176 sayılı Kanun'a göre boşalan üyelik ve yeni üyenin görev süresi hakkında hangisi doğrudur?",
+     "o": [
+      "Bir ay içinde atama yapılır; yeni üye dört yıllık tam süre için görev yapar.",
+      "Yeni üyeyi Kurul kendi üyeleri arasından seçer ve iki yıl görev yapar.",
+      "Bir ay içinde atama yapılır; yeni üye yerine atandığı üyenin kalan görev süresini tamamlar.",
+      "Boşalan üyeliğe atama yapılmaz, Kurul on üyeyle çalışmaya devam eder.",
+      "Üç ay içinde atama yapılır; yeni üye dört yıllık tam süre için görev yapar."
+     ],
+     "a": 2,
+     "e": "5176 sayılı Kanun'a göre görevden alma nedeniyle veya süresi dolmadan herhangi bir sebeple boşalan Kurul üyeliklerine bir ay içerisinde Cumhurbaşkanınca yeniden atama yapılır ve bu şekilde atanan üye, yerine atandığı üyenin görev süresini tamamlar. Vefat da süresi dolmadan boşalma sebeplerindendir. Olayda yeni üye kalan üç yılı tamamlar; dört yıllık yeni bir süre başlamaz. Kurulun on üyeyle devam etmesi veya üyeyi Kurulun seçmesi öngörülmemiştir. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2.",
+     "l": 3,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2"
+    },
+    {
+     "q": "5176 sayılı Kanun'a göre Kurul üyelerinin görev süresi dolmadan görevden alınmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Atamaya ilişkin şartları kaybeden üye, görev süresi dolmadan görevine son verilemeyeceği için dört yıllık sürenin sonuna kadar görevde kalır.",
+      "Üyeler, Kurulun üçte iki çoğunlukla alacağı kararla her zaman görevden alınabilir.",
+      "Ciddi hastalık nedeniyle iş göremeyen üye görevden alınamaz, yalnız izinli sayılır.",
+      "Görevi kötüye kullanmaktan veya yüz kızartıcı bir suçtan mahkûm olan üye Cumhurbaşkanı onayıyla görevden alınır.",
+      "Üyeler ancak TBMM kararıyla görevden alınabilir."
+     ],
+     "a": 3,
+     "e": "5176 sayılı Kanun, Kurul üyelerinin görev süresi dolmadan görevlerine son verilemeyeceğini kural olarak koyar. İstisnaları da sayar: ciddi bir hastalık veya engellilik nedeniyle iş göremeyen ya da atamaya ilişkin şartları kaybeden üyeler atandıkları usule göre süresi dolmadan görevden alınır; görevi kötüye kullanmaktan veya yüz kızartıcı bir suçtan mahkûm olan üyeler ise Cumhurbaşkanı onayıyla görevden alınır. Kurul kararı ya da TBMM kararıyla görevden alma öngörülmemiştir. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2.",
+     "l": 3,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2"
+    },
+    {
+     "q": "5176 sayılı Kanun'a göre Kamu Görevlileri Etik Kurulunun toplanması ile ilgili aşağıdakilerden hangisi doğrudur?",
+     "o": [
+      "Yılda iki defa olağan, gerektiğinde olağanüstü toplanır.",
+      "Başkanın daveti üzerine tüm üyelerin katılımıyla haftada bir toplanır ve hazır bulunanların çoğunluğuyla karar verir.",
+      "Üyelerin üçte birinin daveti üzerine en az dört üyeyle toplanır.",
+      "Başkanın daveti üzerine en az altı üyeyle toplanır ve ayda dört defa toplanır.",
+      "Çalışma ve Sosyal Güvenlik Bakanının daveti üzerine ayda bir toplanır."
+     ],
+     "a": 3,
+     "e": "5176 sayılı Kanun'a göre Kurul, Başkanın daveti üzerine en az altı üyeyle toplanır ve üye tam sayısının salt çoğunluğunun aynı yöndeki oyu ile karar verir; Kurul ayda dört defa toplanır. On bir üyeli Kurulda altı üye salt çoğunluğa karşılık gelir. Toplantıya çağırma yetkisi Başkana aittir; bakanın davetiyle veya üyelerin üçte birinin talebiyle toplanma öngörülmemiştir. Toplantıların tüm üyelerle yapılması şartı da yoktur. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2.",
+     "l": 1,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2"
+    },
+    {
+     "q": "Emekli bir Danıştay üyesi olan ve emekli aylığı almakta olan Nejat Bey, Kamu Görevlileri Etik Kurulu üyeliğine atanmıştır. 5176 sayılı Kanun'a göre Nejat Bey'in emekli aylığı hakkında hangisi doğrudur?",
+     "o": [
+      "Emekli aylığı kesilmeksizin Kurulda çalıştırılır.",
+      "Emekli aylığı ile huzur hakkından birini seçmek zorundadır.",
+      "Kurulda görev yaptığı sürece emekli aylığı durdurulur.",
+      "Emekli aylığı ancak Cumhurbaşkanı onay verirse ödenmeye devam eder.",
+      "Emekli aylığının yarısı kesilerek huzur hakkı ödenir."
+     ],
+     "a": 0,
+     "e": "5176 sayılı Kanun'a göre Kurul başkan veya üyeliğine atanacaklar hakkında 5434 sayılı Emekli Sandığı Kanunu'nun aylık kesilmesine ilişkin ilgili hükümleri uygulanmaz ve bu kişiler Kurulda emekli aylıkları kesilmeksizin çalıştırılır. Bu nedenle Nejat Bey hem emekli aylığını almaya devam eder hem de fiilen görev yaptığı her gün için Kanunda öngörülen huzur hakkını alır. Aylığın durdurulması, yarısının kesilmesi veya seçim zorunluluğu öngörülmemiştir. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2.",
+     "l": 3,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 2"
+    },
+    {
+     "q": "5176 sayılı Kanun'a göre hangi unvanların “genel müdür eşiti” sayılacağını, kurumların teşkilat yapısını ve hizmetlerinin niteliğini dikkate alarak kim belirler?",
+     "o": [
+      "Kamu Görevlileri Etik Kurulu",
+      "Her kurumun üst yöneticisi",
+      "Cumhurbaşkanlığı İnsan Kaynakları Ofisi",
+      "Danıştay İdari Dava Daireleri Kurulu",
+      "Türkiye Büyük Millet Meclisi"
+     ],
+     "a": 0,
+     "e": "5176 sayılı Kanun'a göre en az genel müdür veya eşiti seviyedeki kamu görevlileri hakkında Kurula başvurulabilir; hangi unvanların genel müdür eşiti sayılacağı ise kurum ve kuruluşların teşkilat yapısı ve yürüttükleri hizmetlerin niteliği dikkate alınarak Kurul tarafından belirlenir. Yönetmeliğe ekli Ek-2 listesi bu belirlemeyi yansıtır. Kurumların kendi üst yöneticileri veya başka bir organ bu belirlemeyi yapmaz. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 4.",
+     "l": 2,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 4"
+    },
+    {
+     "q": "Bir vatandaşın Kurula yaptığı başvuruda bir genel müdürün “usulsüz işler yaptığı” genel ifadesiyle ileri sürülmüş; ancak hiçbir olay, tarih, belge veya bilgi sunulmamıştır. Başvuruda karalama amacı da açıkça görülmemektedir. 5176 sayılı Kanun'a göre bu başvuru hakkında hangisi doğrudur?",
+     "o": [
+      "Kurul eksik bilgi ve belgeleri kendisi toplayarak genel müdür hakkında doğrudan karar verir.",
+      "Başvuru konusuyla ilgili yeterli bilgi ve belge sunulmadığından değerlendirmeye alınmaz.",
+      "Başvuru, kurumun yetkili disiplin kuruluna gönderilerek orada incelenir.",
+      "Başvuru, genel müdürün savunması alındıktan sonra değerlendirmeye alınır.",
+      "Karalama amacı açık olmadığı için başvuru her durumda esastan incelenir."
+     ],
+     "a": 1,
+     "e": "5176 sayılı Kanun'a göre başvurular 3071 sayılı Kanun esaslarına göre yapılır; ancak kamu görevlilerini karalama amacı güden, haklı bir gerekçeye dayanmayan ve başvuru konusuyla ilgili yeterli bilgi ve belge sunulmamış başvurular değerlendirmeye alınmaz. Yönetmelik de iddianın kişi, zaman ve yer belirtilerek somut biçimde gösterilmesini ister. Olayda karalama amacı açık olmasa bile bilgi ve belge eksikliği başvurunun değerlendirmeye alınmamasına yeter. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 4.",
+     "l": 3,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 4"
+    },
+    {
+     "q": "5176 sayılı Kanun'a göre Kamu Görevlileri Etik Kurulunca hazırlanan yönetmelikler nasıl yürürlüğe konulur?",
+     "o": [
+      "Danıştay'ın incelemesinden geçtikten sonra Kurul kararıyla",
+      "TBMM Plan ve Bütçe Komisyonunun onayıyla",
+      "Cumhurbaşkanı onayı ile",
+      "Kurul Başkanının imzasıyla doğrudan",
+      "Çalışma ve Sosyal Güvenlik Bakanının onayıyla"
+     ],
+     "a": 2,
+     "e": "5176 sayılı Kanun'un yönetmelik başlıklı maddesine göre Kanun'un uygulanmasına ilişkin hususlar Kurulca hazırlanacak yönetmeliklerle belirlenir ve Kurul tarafından hazırlanacak yönetmelikler Cumhurbaşkanı onayı ile yürürlüğe konulur. Bu hüküm 703 sayılı KHK ile değişmiş olup önceki metinde onay makamı Başbakandı. Bakan onayı, Kurul Başkanının tek başına imzası ya da TBMM komisyonu onayı öngörülmemiştir. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 7.",
+     "l": 1,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 7"
+    },
+    {
+     "q": "5176 sayılı Kanun'un amaç maddesinde kamu görevlilerinin uymaları gereken etik davranış ilkelerine örnek olarak aşağıdakilerden hangisi sayılmamıştır?",
+     "o": [
+      "Saydamlık",
+      "Kamu yararını gözetme",
+      "Kıdem önceliği",
+      "Hesap verebilirlik",
+      "Tarafsızlık"
+     ],
+     "a": 2,
+     "e": "5176 sayılı Kanun'un amaç ve kapsam maddesi, Kanun'un amacını kamu görevlilerinin uymaları gereken saydamlık, tarafsızlık, dürüstlük, hesap verebilirlik, kamu yararını gözetme gibi etik davranış ilkelerini belirlemek ve uygulamayı gözetmek üzere Kurulun kuruluş, görev ve çalışma usul ve esaslarını belirlemek olarak tanımlar. Kıdem önceliği bir etik davranış ilkesi olarak sayılmamıştır; personel mevzuatında yer alabilecek bir sıralama ölçütüdür. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 1.",
+     "l": 1,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 1"
+    },
+    {
+     "q": "Pasaport işlemi için gelen bir vatandaş, işleminin yasal süresinde yapılmaması üzerine idare mahkemesinde dava açacağını söyleyince görevli memur “Dava açarsan işini hiç yapmam.” demiştir. Bu davranış, kamu görevlilerinin imzaladığı Etik Sözleşmesinde yer alan hangi taahhüde açıkça aykırıdır?",
+     "o": [
+      "Kamu malları ve kaynaklarını israf etmeme",
+      "Mal bildirimini süresinde verme",
+      "Görevle ilişkili kişilerden hediye almama",
+      "Hukukun üstünlüğü ilkesi gereğince kurumun düzenlediği etik eğitim programlarına katılma",
+      "Kişilerin dilekçe, bilgi edinme, şikâyet ve dava açma haklarına saygılı davranma"
+     ],
+     "a": 4,
+     "e": "Yönetmeliğe ekli Kamu Görevlileri Etik Sözleşmesinde görevli, kişilerin dilekçe, bilgi edinme, şikâyet ve dava açma haklarına saygılı davranmayı; hizmetten yararlananlara karşı ilgili, nazik, ölçülü ve saygılı hareket etmeyi taahhüt eder. Vatandaşı dava açma hakkını kullanmaktan caydırmaya yönelik tehdit bu taahhüde doğrudan aykırıdır. Olayda hediye, israf ya da mal bildirimiyle ilgili bir unsur bulunmamaktadır. Etik sözleşme bir ay içinde imzalanır ve özlük dosyasına konur. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 23 ve Ek-1.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 23 ve Ek-1"
+    },
+    {
+     "q": "Yönetmeliğe ekli Etik Sözleşmesinde, görevin hangi ilkeler doğrultusunda yerine getirileceği sayılırken aşağıdakilerden hangisine yer verilmiştir?",
+     "o": [
+      "Kurumsal ayrıcalık",
+      "Gizli yönetim",
+      "Kişisel takdirin önceliği",
+      "Hukukun üstünlüğü",
+      "Hiyerarşik sadakat"
+     ],
+     "a": 3,
+     "e": "Ek-1 Etik Sözleşmesinde kamu görevlisi, görevini insan haklarına saygı, saydamlık, katılımcılık, dürüstlük, hesap verebilirlik, kamu yararını gözetme ve hukukun üstünlüğü ilkeleri doğrultusunda yerine getirmeyi taahhüt eder. Hiyerarşik sadakat, gizli yönetim, kurumsal ayrıcalık veya kişisel takdirin önceliği sözleşmede sayılan ilkeler değildir; bunların bir kısmı saydamlık ve eşitlik ilkeleriyle de çelişir. Sözleşme, imzalandıktan sonra personelin özlük dosyasına konur. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 23 ve Ek-1.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 23 ve Ek-1"
+    },
+    {
+     "q": "Bir vatandaş, bir ilçe kaymakamının başvurusunu bekletip kendisine ayrımcı davrandığını ileri sürerek etik ihlal başvurusu yapmak istemektedir. Kaymakamlar Yönetmeliğe ekli Ek-2 listesinde yer almaktadır. Başvuru nereye yapılmalıdır?",
+     "o": [
+      "İlçe idare kuruluna",
+      "İlçe etik komisyonuna",
+      "Valilik il disiplin kuruluna yöneltilmek üzere kaymakamlığa",
+      "İlçe Cumhuriyet başsavcılığına",
+      "Kamu Görevlileri Etik Kurulu Başkanlığına"
+     ],
+     "a": 4,
+     "e": "Başvuru usulü başlıklı maddeye göre başvuru, en az genel müdür ve Kurulca genel müdür düzeyinde oldukları kabul edilen Ek-2 listedeki unvanlarda bulunanlar için Kurul Başkanlığına, diğer görevliler için ise kurum yetkili disiplin kurullarına yöneltilmek üzere ilgili kurum amirliğine yapılır. Ek-2 listesinde valiler ve kaymakamlar sayıldığından kaymakam hakkındaki başvuru Kurul Başkanlığına yapılır. Etik komisyonu başvuru mercii değildir; savcılık ise etik ihlal başvurusunu incelemez. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33.",
+     "l": 2,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33"
+    },
+    {
+     "q": "Bir il emniyet müdürlüğü disiplin kurulu, bir komiser hakkında yapılan etik ihlal başvurusunu incelerken “Biz yalnız Disiplin Tüzüğündeki suç tanımlarına bakarız; etik ilkeler bizi bağlamaz.” görüşünü benimsemiştir. Yönetmeliğe göre doğru değerlendirme hangisidir?",
+     "o": [
+      "Disiplin kurulu başvuruyu Yönetmelikteki etik davranış ilkeleri ve başvuru usul ve esasları çerçevesinde incelemelidir.",
+      "Disiplin kurulu etik ilkeleri yalnız Kurulun yazılı talimatı varsa uygular.",
+      "Disiplin kurulu başvuruyu inceleyemez; başvuru etik komisyonuna devredilir.",
+      "Disiplin kurulu başvuruyu yalnız 657 sayılı Kanun ve disiplin yönetmeliğindeki fiil tanımlarına göre inceler; etik ilkeler ölçüt olarak kullanılmaz.",
+      "Disiplin kurulunun etik ihlal başvurusu inceleme yetkisi yoktur; başvuru Kurula gönderilmelidir."
+     ],
+     "a": 0,
+     "e": "Disiplin kurullarında inceleme ve karar verme usulü başlıklı maddeye göre Kurulun görev alanı dışındaki kamu görevlilerinin etik ilkelere aykırı davrandığı yolundaki başvurular, yetkili disiplin kurullarınca Yönetmelikte düzenlenen etik davranış ilkeleri ile başvuru usul ve esasları çerçevesinde incelenir. Komiser Ek-2 listesinde olmadığından inceleme yetkisi disiplin kuruluna aittir; ölçüt ise etik ilkelerdir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 38.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 38"
+    },
+    {
+     "q": "Bir ilçe emniyet müdürlüğünde lojistik büro amiri, ekip araçlarının periyodik bakımlarını ve lastik değişimlerini aylarca ihmal etmiş; araçların önemli bir kısmı arıza nedeniyle görev çıkışına hazır olmamıştır. Araçlar özel işte kullanılmamıştır. Bu ihmal Yönetmelikte hangi ilkenin hangi yönüne aykırıdır?",
+     "o": [
+      "Eski kamu görevlilerine ayrıcalık tanımama ilkesine",
+      "Hediye alma yasağı kapsamındaki, piyasa değerinin altında bir bedelle mal veya hizmet satın alma yasağına",
+      "Kamu malları ve kaynaklarının kullanımı ilkesindeki bu malları koruma ve her an hizmete hazır bulundurma yükümlülüğüne",
+      "Seçim kampanyalarında kurum kaynaklarını kullanmama yasağına",
+      "Bağlayıcı açıklama ve taahhütte bulunmama ilkesine"
+     ],
+     "a": 2,
+     "e": "Kamu malları ve kaynaklarının kullanımı ilkesi yalnız bu malların kamusal amaçlar dışında kullanılmasını yasaklamakla kalmaz; kamu görevlilerinin kamu bina ve taşıtları ile diğer kamu mallarını korumalarını ve her an hizmete hazır hâlde bulundurmak için gerekli tedbirleri almalarını da öngörür. Olayda araçlar özel işte kullanılmasa bile bakımlarının ihmali yüzünden hizmete hazır olmaması bu yükümlülüğün ihlalidir. Diğer şıklardaki ilkelerle olay arasında bağlantı yoktur. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 16.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 16"
+    },
+    {
+     "q": "Bir valilikte görevli memur Kenan, etik ilkelerin kapsamına ilişkin bir soruyu Kamu Görevlileri Etik Kurulunun görevlerinin ne olduğunu araştırarak cevaplamaya çalışmaktadır. 5176 sayılı Kanun'a göre aşağıdakilerden hangisi Kurulun görevleri arasında yer almaz?",
+     "o": [
+      "Kamuda etik kültürünü yerleştirmek üzere çalışmalar yapmak veya yaptırmak",
+      "İhlal iddialarını resen veya başvuru üzerine inceleyip sonucu ilgili makamlara bildirmek",
+      "Etik kültürüne ilişkin çalışmalara destek olmak",
+      "Etik davranış ilkelerini hazırlayacağı yönetmeliklerle belirlemek",
+      "Etik ihlal yapan kamu görevlisine doğrudan disiplin cezası vermek"
+     ],
+     "a": 4,
+     "e": "5176 sayılı Kanun'a göre Kurul; etik davranış ilkelerini hazırlayacağı yönetmeliklerle belirlemek, ilkelerin ihlal edildiği iddiasıyla resen veya başvurular üzerine inceleme ve araştırma yapıp sonucu ilgili makamlara bildirmek, kamuda etik kültürünü yerleştirmek üzere çalışmalar yapmak veya yaptırmak ve bu konudaki çalışmalara destek olmakla görevlidir. Kurulun doğrudan disiplin cezası verme yetkisi yoktur. Dayanak: 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 3.",
+     "l": 1,
+     "k": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun m. 3"
+    },
+    {
+     "q": "Sözlü olarak etik ihlal başvurusunda bulunmak üzere il emniyet müdürlüğüne gelen bir vatandaşın anlattıkları tutanağa geçirilmiştir. Yönetmeliğe göre bu tutanağa başvuru konusunun yanında başvurana ait hangi bilgilerin de alınması gerekir?",
+     "o": [
+      "Başvuranın noterden alınmış vekâletnamesi",
+      "Başvuranın imzası ve adresi",
+      "Başvuranın iki tanık adı ve imzası",
+      "Başvuranın sabıka kaydı",
+      "Başvuranın mesleği ve gelir durumu"
+     ],
+     "a": 1,
+     "e": "Başvuru usulü başlıklı maddeye göre başvurunun tutanağa geçirilmek koşuluyla sözlü yapılması durumunda başvuranın imzası ve adresi de tutanağa alınır. Bu düzenleme, sözlü başvuruyu yazılı dilekçedeki ad, adres ve imza unsurlarıyla eşdeğer hâle getirir. Tanık imzası, meslek, gelir durumu, sabıka kaydı ya da vekâletname Yönetmelikte aranmaz. Başvuru konusu ise kişi, zaman ve yer belirtilerek somut biçimde gösterilmelidir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33"
+    },
+    {
+     "q": "Bir vatandaş, Etik Kurula yaptığı dilekçede adres olarak oturduğu evin değil, çalıştığı fabrikanın adresini yazmıştır. Kurul personeli “Mutlaka ikamet adresi yazılmalıdır.” diyerek başvuruyu işleme koymak istememektedir. Doğru değerlendirme hangisidir?",
+     "o": [
+      "Dilekçede oturma yeri veya iş adresinden birinin bulunması yeterlidir; başvuru işleme konulmalıdır.",
+      "Yalnız oturma yeri adresi geçerlidir; başvuru işleme konulmaz.",
+      "İş adresi yalnız kamu görevlilerinin yaptığı başvurularda kabul edilir; diğer kişilerin başvurularında işleme konulmaz.",
+      "Adres yazılmasa da başvuru işleme konulur; adres şartı yoktur.",
+      "İş adresi yazılırsa işverenin onay yazısı da eklenmelidir."
+     ],
+     "a": 0,
+     "e": "Başvuru usulü başlıklı maddeye göre başvuru, gerçek kişiler tarafından adı, soyadı, oturma yeri veya iş adresi ile imzayı kapsayan dilekçelerle yapılır. Hüküm “veya” bağlacını kullandığından iş adresi de yeterlidir. Elektronik posta başvurularında da oturma yeri veya iş adresi belirtilmesi istenir. Adres şartının hiç bulunmadığı yönündeki şık yanlıştır; adres, ad ve imza gibi zorunlu unsurlardan birini oluşturur. İşveren onayı aranmaz. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33.",
+     "l": 1,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 33"
+    },
+    {
+     "q": "Bir başvuruyu incelemekte olan Kurul, inceleme sırasında şikâyet edilen genel müdürün aynı konuda idare mahkemesinde dava açtığını öğrenmiş ve incelemeyi durdurmuştur. Dava sonuçlandıktan sonra Yönetmeliğe göre başvuru hakkında nasıl hareket edilir?",
+     "o": [
+      "Kurul, yargı kararını yeniden değerlendirerek farklı sonuca ulaşabilir.",
+      "Başvuru, yargı kararının sonucuna göre değerlendirilir.",
+      "Başvuru kendiliğinden düşer ve hiçbir şekilde değerlendirilmez.",
+      "Başvuru, yargı kararından bağımsız olarak baştan incelenir.",
+      "Başvuru, ancak yeni bir başvuru yapılırsa incelenir."
+     ],
+     "a": 1,
+     "e": "Toplanma ve karar yeter sayısı ile kararlarda bulunacak hususlar başlıklı maddeye göre incelenmekte olan başvuru konusunun yargıya götürüldüğü anlaşılırsa inceleme bulunduğu aşamada durdurulur ve yargı kararı sonucuna göre değerlendirilir. Kurul yargı kararını yeniden değerlendirme veya ondan bağımsız inceleme yapma yetkisine sahip değildir. Başvurunun kendiliğinden düşmesi ya da yeni başvuru şartı da öngörülmemiştir. Dayanak: Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 37.",
+     "l": 3,
+     "k": "Kamu Görevlileri Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik m. 37"
     }
    ]
   },
@@ -26909,7 +27637,7 @@
      "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri Yönetmeliği m. 23, 24"
     },
     {
-     "q": "Bir il emniyet müdürlüğünde “Çevik Kuvvet Grup Amiri” unvanıyla görev yapan polis amirinin rütbesi Yönetmelikteki tabloya göre hangisidir?",
+     "q": "Bir il emniyet müdürlüğünde “Çevik Kuvvet Grup Amiri” unvanıyla görev yapan polis amirinin rütbesi, Yönetmelikteki tabloya göre aşağıdakilerden hangisi olabilir?",
      "o": [
       "Kıdemli başpolis memuru",
       "Başpolis memuru veya kıdemli başpolis memuru",
@@ -26918,7 +27646,7 @@
       "Komiser"
      ],
      "a": 3,
-     "e": "Rütbe ve görev unvanları tablosunda emniyet amiri (6. derece) için ilçe emniyet amiri, bürolar amiri ve çevik kuvvet grup amiri unvanları sayılır. Komiser yardımcısı ve komiser için “grup amiri” unvanı geçse de “çevik kuvvet grup amiri” ayrıca emniyet amiri rütbesine bağlanmıştır. Başpolis memuru ve kıdemli başpolis memuru polis amiri bile değildir; üçüncü sınıf emniyet müdürü ise şube müdürü gibi unvanlarla görev yapar. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri Yönetmeliği m. 5.",
+     "e": "Rütbe ve görev unvanları tablosunda “Çevik Kuvvet Grup Amiri” unvanı iki rütbede yer alır: emniyet amiri (6. derece) ve başkomiser (7. derece). Seçenekler arasında başkomiser bulunmadığından doğru cevap emniyet amiridir. Komiser için tabloda yalnız “grup amiri” unvanı geçer, “çevik kuvvet grup amiri” geçmez. Başpolis memuru ve kıdemli başpolis memuru polis amiri değildir; üçüncü sınıf emniyet müdürü ise şube müdürü, ilçe emniyet müdürü gibi unvanlarla görev yapar. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri Yönetmeliği m. 5.",
      "l": 2,
      "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri Yönetmeliği m. 5"
     },
@@ -28169,6 +28897,748 @@
      "e": "Değerlendirme kurulları her yıl mayıs ayında toplanır; ocak ayında toplandığı ifadesi yanlıştır. Diğer ifadeler doğrudur: Kıdem sırası mart ayında duyurulur, yöneticilik eğitimi nisan sonuna kadar tamamlanır, terfiler haziran ayında topluca yapılır ve Merkez Değerlendirme Kurulunun kararları Genel Müdür onayıyla yürürlüğe girer. Mart–nisan–mayıs–haziran sıralaması terfi takviminin bel kemiğidir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri Yönetmeliği m. 14, 15, 20.",
      "l": 1,
      "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri Yönetmeliği m. 14, 15, 20"
+    },
+    {
+     "q": "Emniyet hizmetleri sınıfına ait toplam kadro sayısının 200.000 olduğu varsayılmaktadır. 3201 sayılı Kanun'un 2026 yılında değiştirilen kadro oranları tablosuna göre komiser yardımcısı rütbesinde bulunabilecek toplam kadro sayısı en fazla kaçtır?",
+     "o": [
+      "Üst sınır yoktur; sayıyı her yıl YDK belirler",
+      "6.400",
+      "6.200",
+      "6.600",
+      "3.300"
+     ],
+     "a": 3,
+     "e": "3201 sayılı Kanun'a göre her amir rütbesinde bulunması gereken toplam kadro sayısı, emniyet hizmetleri sınıfına ait toplam kadro sayısına göre tablodaki on binde oranlara karşılık gelen sayıyı geçemez. 7587 sayılı Kanunla 24/6/2026 tarihinde değiştirilen tabloda komiser yardımcısı için oran on binde 330'dur. Buna göre 200.000 × 330 / 10.000 = 6.600 kadro üst sınırdır. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 2,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "Emniyet hizmetleri sınıfına ait toplam kadro sayısı 187.654 olarak belirlenmiştir. 3201 sayılı Kanun'daki güncel oranlara göre birinci sınıf emniyet müdürü rütbesindeki kadro sayısının üst sınırı hesaplanırken sonuç nasıl belirlenir?",
+     "o": [
+      "1.219; küsurat dikkate alınmaz",
+      "1.220; küsurat Yüksek Değerlendirme Kurulunca yuvarlanır",
+      "1.876; oran on binde yüz olarak uygulanır",
+      "1.219,75; küsuratlı sonuç aynen uygulanır",
+      "1.220; küsurat bir üst sayıya tamamlanır"
+     ],
+     "a": 0,
+     "e": "3201 sayılı Kanun'da 24/6/2026 tarihli 7587 sayılı Kanunla değiştirilen tabloya göre birinci sınıf emniyet müdürleri için oran on binde 65'tir. 187.654 × 65 / 10.000 = 1.219,75 sonucu çıkar. Kanun, hesaplamalarda küsuratın dikkate alınmayacağını açıkça belirttiğinden üst sınır 1.219'dur. Kadro sayısını aşmamak kaydıyla rütbedeki personel sayısını ise her yıl Yüksek Değerlendirme Kurulu tespit eder. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 3,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "3201 sayılı Kanun'un 2026 yılında değiştirilen amir rütbeleri kadro oranları tablosu hakkında aşağıdakilerden hangileri doğrudur?\nI. Birinci sınıf emniyet müdürü oranı, ikinci sınıf emniyet müdürü oranından düşüktür.\nII. Emniyet amiri oranı, dördüncü sınıf emniyet müdürü oranının üç katıdır.\nIII. Başkomiser oranı, komiser oranından yüksektir.",
+     "o": [
+      "I, II ve III",
+      "Yalnız I",
+      "I ve II",
+      "Yalnız III",
+      "II ve III"
+     ],
+     "a": 2,
+     "e": "7587 sayılı Kanunla 24/6/2026 tarihinde değiştirilen tabloya göre on binde oranlar şöyledir: birinci sınıf emniyet müdürü 65, ikinci sınıf 75, üçüncü sınıf 90, dördüncü sınıf 100, emniyet amiri 300, başkomiser 310, komiser 320, komiser yardımcısı 330. Buna göre I doğrudur (65 < 75), II doğrudur (300 = 3 × 100). III yanlıştır; başkomiser oranı (310) komiser oranından (320) düşüktür. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 3,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "Emniyet amiri Koray, dördüncü sınıf emniyet müdürlüğüne terfi için bütün şartları taşımasına rağmen üst rütbede kadro bulunmadığı için terfi edememiştir. 3201 sayılı Kanun'a göre Koray'ın mali hakları hakkında hangisi doğrudur?",
+     "o": [
+      "Üst rütbenin aylığı, ancak ertesi yıl terfi ederse geriye dönük ödenir",
+      "Üst rütbeye terfi eden emsallerine ödenen ek gösterge, zam ve tazminatlar ödenir",
+      "Terfi edemediği için mevcut rütbesinin mali haklarıyla yetinir, başka ödeme yapılmaz",
+      "Kendisine emsallerinin aldığı ek göstergenin yarısı ödenir",
+      "Kendisine yalnız kadrosuzluk tazminatı ödenir"
+     ],
+     "a": 1,
+     "e": "3201 sayılı Kanun'a göre bir üst rütbeye terfi etmek için belirlenen diğer şartları taşımakla birlikte, belirlenen rütbedeki hizmet ihtiyacı sebebiyle kadrosuzluktan terfi edemeyen personele, bir üst rütbeye terfi eden emsallerine ödenen ek gösterge, zam ve tazminatlar ödenir. Kadrosuzluk tazminatı ise kadrosuzluktan emekliye sevk edilenlere emeklilikten sonra ödenen ayrı bir tazminattır. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 2,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "Üçüncü sınıf emniyet müdürü Sevgi Hanım, beş yıl içinde üst rütbeye terfi edemediği için Yüksek Değerlendirme Kurulunun teklifi ve Bakan onayıyla kadrosuzluktan emekliye sevk edilmiştir. 3201 sayılı Kanun'a göre kendisine ödenecek kadrosuzluk tazminatının oranı, en yüksek Devlet memuru aylığının (ek gösterge dâhil) yüzde kaçıdır?",
+     "o": [
+      "%140",
+      "%110",
+      "%120",
+      "%150 (birinci sınıf oranı uygulanır)",
+      "%130"
+     ],
+     "a": 4,
+     "e": "3201 sayılı Kanun'a göre kadrosuzluktan emekliye sevk edilenlere en yüksek Devlet memuru aylığının (ek gösterge dâhil) emniyet amirlerine %110'u, dördüncü sınıf emniyet müdürlerine %120'si, üçüncü sınıf emniyet müdürlerine %130'u, ikinci sınıf emniyet müdürlerine %140'ı, birinci sınıf emniyet müdürlerine %150'si oranında kadrosuzluk tazminatı ödenir. Sevgi Hanım üçüncü sınıf emniyet müdürü olduğundan oran %130'dur. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 2,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "3201 sayılı Kanun'a göre kadrosuzluktan emekliye sevk edilen bir emniyet amirine ödenecek kadrosuzluk tazminatı hangi oranda hesaplanır?",
+     "o": [
+      "En yüksek Devlet memuru aylığının (ek gösterge dâhil) %130'u",
+      "En yüksek Devlet memuru aylığının (ek gösterge hariç) %150'si",
+      "Kendi son aylığının %50'si",
+      "En yüksek Devlet memuru aylığının (ek gösterge dâhil) %110'u",
+      "Emekli aylığının iki katı"
+     ],
+     "a": 3,
+     "e": "3201 sayılı Kanun'a göre kadrosuzluk tazminatı, emekliye sevk edilenin kendi aylığına göre değil en yüksek Devlet memuru aylığına (ek gösterge dâhil) göre hesaplanır. Oran rütbeye göre kademelidir ve en düşük oran emniyet amirleri için öngörülen %110'dur; dördüncü sınıf %120, üçüncü sınıf %130, ikinci sınıf %140, birinci sınıf emniyet müdürleri için %150'dir. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 1,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "İkinci sınıf emniyet müdürü Tamer Bey, 14 Mart tarihinde kadrosuzluktan emekliye sevk edilmiştir. 3201 sayılı Kanun'a göre kadrosuzluk tazminatı hangi tarihten itibaren ve hangi kurum tarafından ödenir?",
+     "o": [
+      "14 Mart'tan itibaren Emniyet Genel Müdürlüğünce",
+      "1 Nisan'dan itibaren Polis Bakım ve Yardım Sandığınca",
+      "1 Nisan'dan itibaren Sosyal Güvenlik Kurumunca",
+      "Takip eden yılın ocak ayından itibaren Sosyal Güvenlik Kurumunca",
+      "1 Mart'tan itibaren Hazine ve Maliye Bakanlığınca"
+     ],
+     "a": 2,
+     "e": "3201 sayılı Kanun'a göre kadrosuzluk tazminatı, emekliye sevk edildikleri tarihi takip eden ay başından itibaren ödenir. Tazminatı Sosyal Güvenlik Kurumu öder; Kurum ödediği tutarları üçer aylık devreler hâlinde faturası karşılığında Hazineden tahsil eder. 14 Mart'ta emekliye sevk edilen Tamer Bey için ödeme 1 Nisan'dan başlar. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 2,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "Kadrosuzluktan emekliye sevk edilen dördüncü sınıf emniyet müdürü Okan Bey'e kadrosuzluk tazminatının ne zamana kadar ödeneceği sorulmuştur. 3201 sayılı Kanun'a göre doğru cevap hangisidir?",
+     "o": [
+      "Emekli aylığı bağlanıncaya kadar",
+      "Ömür boyu",
+      "Altmış beş yaşına kadar, yaş haddine bakılmaksızın",
+      "Emekliye sevkten itibaren beş yıl süreyle",
+      "Rütbesinin ve makamının yaş haddinden az olmamak üzere altmış yaşına kadar"
+     ],
+     "a": 4,
+     "e": "3201 sayılı Kanun'a göre kadrosuzluk tazminatı, rütbelerinin ve makamının yaş haddinden az olmamak üzere altmış yaşına kadar olan sürede Sosyal Güvenlik Kurumunca ödenir. Tazminat emekli aylığıyla birlikte alınır; ancak emekli aylığı ve tazminat toplamı Genel Müdürlükte aynı kadrodaki emsaline mali haklar kapsamında yapılan toplam ödemeyi geçemez. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 3,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "Kadrosuzluk tazminatı almakta olan emekli birinci sınıf emniyet müdürü Nazım Bey, yaş haddinden önce vefat etmiştir. Eşi, tazminatın kendisine bağlanmasını istemektedir. 3201 sayılı Kanun'a göre hangisi doğrudur?",
+     "o": [
+      "Tazminat varislere intikal etmez",
+      "Tazminat yalnız çocuklara on sekiz yaşına kadar ödenir",
+      "Tazminat aynı oranda eşe bağlanır",
+      "Tazminatın yarısı eşe, yarısı çocuklara bağlanır",
+      "Tazminat vergi kesilerek varislere toplu olarak ödenir"
+     ],
+     "a": 0,
+     "e": "3201 sayılı Kanun'a göre kadrosuzluk tazminatı vergiye tabi değildir ve yaş haddinden önce ölenlerin varislerine intikal etmez. Tazminat kişiye bağlı bir hak olarak öngörülmüştür; bu nedenle Nazım Bey'in eşi veya çocukları bu tazminatı talep edemez. Varislerin hakları genel sosyal güvenlik hükümlerine göre belirlenir. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 1,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "3201 sayılı Kanun'daki kadrosuzluk tazminatına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Emekli aylığı ile tazminatın toplamı aynı kadrodaki emsale yapılan ödemeyi geçemez",
+      "Tazminat gelir vergisine tabidir",
+      "Tazminatı Sosyal Güvenlik Kurumu öder",
+      "Oranı rütbe yükseldikçe artar",
+      "Kurum ödediği tutarı üçer aylık devrelerle Hazineden tahsil eder"
+     ],
+     "a": 1,
+     "e": "3201 sayılı Kanun'a göre kadrosuzluk tazminatı Sosyal Güvenlik Kurumunca ödenir ve Kurum bu tutarı üçer aylık devreler hâlinde faturası karşılığında Hazineden tahsil eder. Emekli aylığı ve tazminat toplamı, Genel Müdürlükte aynı kadrodaki emsaline yapılan toplam ödemeyi geçemez. Oran emniyet amirinde %110'dan birinci sınıfta %150'ye yükselir. Kanun tazminatın vergiye tabi olmadığını açıkça belirtir. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 3,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "İl emniyet müdürü olarak görev yapan birinci sınıf emniyet müdürü Erdal Bey, rütbedeki altı yıllık süresini doldurmuş, hizmet ihtiyacı nedeniyle göreve devam ettirilmiştir. Bir süre sonra kendi isteğiyle emekliye ayrılmıştır. 3201 sayılı Kanun'a göre kadrosuzluk tazminatı hakkında hangisi doğrudur?",
+     "o": [
+      "Yalnız Yüksek Değerlendirme Kurulu karar verirse tazminatın yarısını alır",
+      "Tazminat ancak altmış yaşını doldurduktan sonra başlar",
+      "Kendi isteğiyle ayrılsa da kadrosuzluk tazminatından yararlanır",
+      "Tazminat yalnız emniyet amirlerine ödenir",
+      "Kendi isteğiyle ayrıldığından tazminattan yararlanamaz"
+     ],
+     "a": 2,
+     "e": "3201 sayılı Kanun'a göre kadrosuzluk tazminatı, kadrosuzluk nedeniyle emekliliğe sevk edilenler ile hizmet ihtiyacı nedeniyle göreve devam ettirilenlerden kendi isteği üzerine emekliye ayrılmak isteyenlere ödenir. Erdal Bey altı yılını doldurup hizmet ihtiyacıyla göreve devam ettirildiğinden, kendi isteğiyle emekli olsa da birinci sınıf emniyet müdürleri için öngörülen %150 oranında tazminattan yararlanır. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 3,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "Önlisans mezunu Polis Memuru Yiğit, meslekte dört yılını doldurmuştur ve komiser yardımcılığı sınavına başvurmak istemektedir. 3201 sayılı Kanun'a göre hangisi doğrudur?",
+     "o": [
+      "Meslekte iki yılı doldurduğu için başvurabilir",
+      "Dört yılı doldurduğu için sınavsız olarak ilk derece amirlik eğitimine alınır",
+      "Yalnız Bakan onayıyla başvurabilir",
+      "Önlisans mezunları yalnız sözlü sınava girerek ve birim amirinin olumlu görüşüyle başvurabilir",
+      "Komiser yardımcılığı sınavı lisans mezunu polis memurları arasında yapıldığından başvuramaz"
+     ],
+     "a": 4,
+     "e": "3201 sayılı Kanun'a göre ihtiyaç hâlinde meslekte fiilen iki yılını dolduran lisans mezunu polis memurları arasında yapılacak yazılı ve sözlü sınavda başarılı olanlardan, Polis Akademisi Başkanlığınca düzenlenecek ilk derece amirlik eğitimini başarıyla bitirenler komiser yardımcılığı rütbesine atanır. Lisans mezuniyeti aranan bir şart olduğundan önlisans mezunu Yiğit, hizmet süresi yeterli olsa da başvuramaz. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55.",
+     "l": 2,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55"
+    },
+    {
+     "q": "Yüksek Değerlendirme Kurulunda görev alacak polis başmüfettişi ve il emniyet müdürlerinin seçimine ilişkin duyuru ve aday başvuruları hakkında Yönetmeliğe göre hangisi doğrudur?",
+     "o": [
+      "Duyuruyu Personel Dairesi Başkanlığı yapar; adaylar dilekçeyle başvurur, liste soyadı sırasına göre düzenlenir",
+      "Duyuruyu Teftiş Kurulu Başkanlığı yapar; adaylar Bakanlığa başvurur ve liste sicil sırasına göre düzenlenir",
+      "Duyuruyu Polis Akademisi Başkanlığı yapar; aday listesi performans puanına göre düzenlenir",
+      "Duyuru yapılmaz; Genel Müdür adayları re'sen belirler ve listeyi Bakan onayına sunar; dilekçe alınmaz",
+      "Adaylar valiliklere başvurur ve liste kıdem sırasına göre düzenlenir"
+     ],
+     "a": 0,
+     "e": "Yönetmeliğe göre Yüksek Değerlendirme Kurulunda görev alacak polis başmüfettişi ile il emniyet müdürlerinin seçimine ilişkin duyuru Personel Dairesi Başkanlığınca yapılır. Adaylar Personel Dairesi Başkanlığına dilekçe ile başvurur ve aday listesi soyadı sırasına göre oluşturulur. Seçim eşit, gizli ve genel oy esasına göre kurul toplanmadan önce yapılır; oylama elektronik ortamda da yapılabilir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18"
+    },
+    {
+     "q": "Yüksek Değerlendirme Kuruluna üye seçimi yapılmaktadır. Yönetmeliğe göre polis başmüfettişleri ve il emniyet müdürleri seçimlerinde belirlenecek asıl ve yedek üye sayıları hangisinde doğru verilmiştir?",
+     "o": [
+      "Her iki seçimde de yalnız asıl üye belirlenir, yedek üye seçilmez",
+      "Başmüfettiş: bir asıl ve yedeksiz; il emniyet müdürü: iki asıl ve en çok oy alan bir yedek üye",
+      "Başmüfettiş: bir asıl, iki yedek; il emniyet müdürü: üç asıl, üç yedek",
+      "Başmüfettiş: bir asıl, bir yedek; il emniyet müdürü: iki asıl, iki yedek",
+      "Başmüfettiş: iki asıl, bir yedek; il emniyet müdürü: iki asıl, bir yedek"
+     ],
+     "a": 3,
+     "e": "Yönetmeliğe göre polis başmüfettişinin seçiminde, başmüfettişlerin kullanacağı oylar neticesinde en çok oyu alandan başlamak üzere bir asıl ve bir yedek üye belirlenir. İl emniyet müdürü üyelerin seçiminde ise il emniyet müdürlerinin oylarıyla iki asıl ve iki yedek üye belirlenir. Oyların eşitliğinde sicil numarası küçük olan seçilmiş sayılır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18"
+    },
+    {
+     "q": "İl Emniyet Müdürü Kaan Bey, Yüksek Değerlendirme Kuruluna il emniyet müdürü üye seçimi için oy kullanacaktır. Yönetmeliğe göre Kaan Bey en fazla kaç oy kullanabilir; bir polis başmüfettişi kendi seçiminde en fazla kaç oy kullanabilir?",
+     "o": [
+      "Her ikisi de birer oy",
+      "İl emniyet müdürü iki, polis başmüfettişi bir oy",
+      "Her ikisi de ikişer oy",
+      "İl emniyet müdürü bir, polis başmüfettişi iki oy; oylar elektronik ortamda kullanılamaz",
+      "İl emniyet müdürü üç, polis başmüfettişi iki oy"
+     ],
+     "a": 1,
+     "e": "Yönetmeliğe göre polis başmüfettişleri, kurulda görev yapacak polis başmüfettişini belirlemek için en fazla bir oy; il emniyet müdürleri ise kurulda görev yapacak iki il emniyet müdürünü belirlemek için en fazla iki oy kullanabilir. Oy sayısı, seçilecek asıl üye sayısıyla uyumlu olarak belirlenmiştir: başmüfettişlerden bir, il emniyet müdürlerinden iki asıl üye seçilir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18"
+    },
+    {
+     "q": "Yüksek Değerlendirme Kurulu üye seçiminde kullanılan oyların tasnif edilip tutanağa bağlanması ve seçimin genel yönetim ve denetimi konusunda Yönetmeliğe göre hangisi doğrudur?",
+     "o": [
+      "Tasnifi il seçim kurulları yapar; genel yönetimden Personel Dairesi Başkanı sorumludur",
+      "Tasnifi en az beş kişilik noter heyeti yapar; seçimin genel yönetim ve denetiminden ise Teftiş Kurulu Başkanı sorumludur",
+      "Tasnifi Polis Akademisi Başkanlığı yapar; genel yönetimden Genel Müdür sorumludur",
+      "Tasnifi Teftiş Kurulu yapar; genel yönetimden Bakan sorumludur",
+      "Tasnifi Personel Dairesinde en az üç kişilik komisyon yapar; genel yönetimden personelden sorumlu GMY sorumludur"
+     ],
+     "a": 4,
+     "e": "Yönetmeliğe göre polis başmüfettişi ile il emniyet müdürlerinin seçiminde kullanılan oyların tasnifi ve tutanağa bağlanması için Personel Dairesi Başkanlığında en az üç kişiden oluşan komisyon kurulur. Seçimin genel yönetim ve denetiminden personel işlerinden sorumlu Genel Müdür Yardımcısı sorumludur. Bu görevli aynı zamanda Merkez Değerlendirme Kurulunun başkanıdır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18"
+    },
+    {
+     "q": "Yüksek Değerlendirme Kuruluna seçilen il emniyet müdürlerinden Mehmet Bey, kurul toplantısından önce emekliye ayrılmıştır. Yönetmeliğe göre boşalan üyeliğe ne olur?",
+     "o": [
+      "Seçim tamamen yenilenir",
+      "En yüksek oyu alandan başlayarak yedek üye kurula katılır",
+      "Kurulun en kıdemli daire başkanı bu üyeliğe geçer",
+      "Genel Müdür, Bakanın onayını alarak istediği bir il emniyet müdürünü üyeliğe atar",
+      "Üyelik o yıl boş kalır ve kurul eksik toplanır"
+     ],
+     "a": 1,
+     "e": "Yönetmeliğe göre asıl üyelerin herhangi bir sebeple ayrılması veya kurula katılamayacak olması durumunda, en yüksek oy alandan başlayarak yedek üyeler kurula katılır. Bu nedenle seçimde il emniyet müdürleri için iki asıl yanında iki yedek üye de belirlenir. Seçimin yenilenmesi veya Genel Müdürün atama yapması öngörülmemiştir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 18"
+    },
+    {
+     "q": "Merkez Değerlendirme Kurulu mayıs ayında toplandığında Başkomiser Nihan'ın liyakatli olduğu kanaatine varmıştır; ancak Nihan'ın son yıla ait performans puanı kurul tarihi itibarıyla henüz doldurulmamıştır. Yönetmeliğe göre Kurulun vereceği karar hangisidir?",
+     "o": [
+      "Şartlı Terfi Eder",
+      "Terfi Etmez",
+      "Kadrosuzluktan Terfi Etmez",
+      "Performans Puanına Göre Terfi Eder",
+      "Soruşturma Sonucuna Göre Terfi Eder"
+     ],
+     "a": 3,
+     "e": "Yönetmeliğe göre kurullar, liyakat değerlendirmesi sonucunda 'Terfi Eder', 'Soruşturma Sonucuna Göre Terfi Eder', 'Performans Puanına Göre Terfi Eder', 'Terfi Etmez' veya 'Kadrosuzluktan Terfi Etmez' kararlarından birini verir. Son performans puanı kurul tarihi itibarıyla doldurulmamış olmakla birlikte liyakatli olduğu değerlendirilen personel hakkında 'Performans Puanına Göre Terfi Eder' kararı verilir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 20.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 20"
+    },
+    {
+     "q": "Yönetmeliğe göre Merkez ve Yüksek Değerlendirme Kurullarının raportörlük hizmetlerini hangi birim yürütür?",
+     "o": [
+      "Personel Dairesi Başkanlığı",
+      "Birinci Hukuk Müşavirliği",
+      "Teftiş Kurulu Başkanlığı",
+      "Polis Akademisi Başkanlığı",
+      "Strateji Geliştirme Daire Başkanlığı"
+     ],
+     "a": 0,
+     "e": "Yönetmeliğe göre kurulların raportörlük hizmetleri Personel Dairesi Başkanlığınca yürütülür. Personel Dairesi Başkanlığı ayrıca terfi değerlendirmesi yapılacak polis amirlerine ilişkin bilgi ve belgeleri kurullara sunar. Kurul üyeleri gibi raportör de kurulda kendisiyle ilgili görüşme olması hâlinde görüşme süresince toplantıya ve oylamaya katılamaz. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 20, 21.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 20, 21"
+    },
+    {
+     "q": "Personel Dairesi Başkanlığı, terfi değerlendirmesi yapılacak polis amirleri hakkında değerlendirme kuruluna sunulacak bilgileri hazırlamaktadır. Yönetmeliğe göre aşağıdakilerden hangisi bu bilgiler arasında sayılmamıştır?",
+     "o": [
+      "Rütbede değerlendirilmeyecek süreler ve bunların sebepleri",
+      "Bulunduğu rütbedeki performans puanlarının ortalaması ve son puanı",
+      "Personelin mal bildirimi ve banka hesap bilgileri",
+      "Başarı ve üstün başarı belgeleri",
+      "Birim Değerlendirme Komisyonu görüşü"
+     ],
+     "a": 2,
+     "e": "Yönetmeliğe göre Personel Dairesi Başkanlığınca kurula; sicil, ad, soyad, rütbe, grup, bekleme süreleri, terfi tarihleri, performans puanlarının ortalaması ile son performans puanı, cezalar, başarı ve üstün başarı belgeleri, rütbede değerlendirilmeyecek süre ve sebepleri, sınav ve yöneticilik eğitimi sonuçları, Birim Değerlendirme Komisyonu görüşü ve liyakate esas diğer bilgi ve belgeler sunulur. Mal bildirimi sayılmamıştır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 21.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 21"
+    },
+    {
+     "q": "Beş yıl içinde terfi edemeyen emniyet amirlerinin kadrosuzluktan emekliye sevki Yüksek Değerlendirme Kurulunda görüşülecektir. Yönetmeliğe göre bu personel için kurula sunulacak bilgiler arasında özellikle hangisi yer alır?",
+     "o": [
+      "Eşinin ve çocuklarının çalışma durumu",
+      "Yabancı dil sınavı sonuçları",
+      "Emeklilik veya yaşlılık aylığı bağlanması için gerekli şartları taşıyıp taşımadığı",
+      "Sahip olduğu taşınmazların listesi",
+      "Askerlik şubesinden alınan ve son altı ay içinde düzenlenmiş askerlik durum belgesi ile sağlık raporu"
+     ],
+     "a": 2,
+     "e": "Yönetmeliğe göre 3201 sayılı Kanun'un kadrosuzluktan emekliliğe ilişkin hükümleri kapsamında Yüksek Değerlendirme Kurulu gündemine gelecek personelin sicili, adı, soyadı, görev yeri, rütbesi, unvanı, cezaları, performans puanı ile emeklilik veya yaşlılık aylığı bağlanabilmesi için gerekli şartları haiz olup olmadığına ilişkin bilgiler kurula sunulur. Kadrosuzluktan emekliye sevk bu şartın varlığına bağlıdır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 21, 39.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 21, 39"
+    },
+    {
+     "q": "Yönetmeliğe göre dördüncü sınıftan üçüncü sınıf emniyet müdürlüğüne terfide aranan zorunlu ikinci bölge hizmeti şartı, aşağıdakilerden hangisi kapsamına girenler için aranmaz?",
+     "o": [
+      "Atama ve Yer Değiştirme Yönetmeliğinin 23 üncü maddesinin yedinci fıkrası kapsamına girenler",
+      "Üstün başarı belgesi bulunanlar",
+      "Polis Akademisi mezunu sayılanlar",
+      "Rütbedeki performans puanı ortalaması 4,50'nin üzerinde olan ve başarı belgesi bulunanlar",
+      "Yurt dışında misyon koruma görevi yapmış olanlar"
+     ],
+     "a": 0,
+     "e": "Yönetmeliğe göre dördüncü sınıftan üçüncü sınıfa ve üçüncü sınıftan ikinci sınıf emniyet müdürlüğüne terfi için zorunlu ikinci bölge hizmetinin en az bir kez yapılmış veya birinci bölgede geçici görevli olmamak kaydıyla hâlen yapılıyor olması şarttır. Ancak Emniyet Hizmetleri Sınıfı Mensupları Atama ve Yer Değiştirme Yönetmeliğinin 23 üncü maddesinin yedinci fıkrası kapsamına girenler için bu şart aranmaz. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 12.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 12"
+    },
+    {
+     "q": "Yönetmelikteki tanıma göre aşağıdakilerden hangisi 'Polis Akademisi mezunu sayılanlar' arasında yer alır?",
+     "o": [
+      "Akademide bir haftalık hizmet içi kursa katılan amirler",
+      "Polis meslek eğitim merkezlerinde temel eğitim alanlar",
+      "Akademide yalnızca yüksek lisans dersi alan ve bu derslerden başarılı olan diğer kamu görevlileri",
+      "Dört yıllık yükseköğrenimden sonra Akademide bir eğitim-öğretim dönemi özel eğitim görenler",
+      "İki yıllık meslek yüksekokulunu bitiren her polis memuru"
+     ],
+     "a": 3,
+     "e": "Yönetmelikteki tanıma göre Polis Akademisi mezunu sayılanlar; en az dört yıllık yükseköğrenimden sonra Akademide bir eğitim öğretim dönemi süresince özel eğitim görenler ile 4652 sayılı Polis Yüksek Öğretim Kanunu'na göre Polis Enstitüsünün yüksek kısmından mezun olanlardır. Kısa süreli kurslar, temel eğitim veya ön lisans eğitimi bu tanıma girmez. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 4.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 4"
+    },
+    {
+     "q": "Yönetmeliğe göre 'performans değerlendirme puanı' neyi ifade eder?",
+     "o": [
+      "Başarı belgesi sayısının üç ile çarpımını",
+      "Yalnız birim amirinin tek başına verdiği notu",
+      "Personelin her yıl kendi doldurduğu öz değerlendirme formunda kendisine verdiği puanı",
+      "Personelin terfi sınavında aldığı yazılı sınav puanını",
+      "Yetkili amirlerce düzenlenen performans raporlarındaki puan ortalamasını"
+     ],
+     "a": 4,
+     "e": "Yönetmelikte performans değerlendirme puanı, yetkili amirlerce düzenlenen performans değerlendirme raporlarında verilen puan ortalaması olarak tanımlanmıştır. Bu puanın 3,00 ile 3,99 arası iyi, 4,00 ile 5,00 arası çok iyi sayılır. Terfi sınavı puanı ve başarı belgeleri ayrı değerlendirme unsurlarıdır; öz değerlendirme ise tanımda yer almaz. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 4.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 4"
+    },
+    {
+     "q": "Polis memuru Aslı, ilk derece amirlik eğitimini Polis Amirleri Eğitimi Merkezinde tamamlamış ve komiser yardımcılığına atanmak istemektedir. 3201 sayılı Kanun ve Yönetmeliğe göre bu eğitimi düzenleyen ve sonundaki sınavı yapan makam hangisidir?",
+     "o": [
+      "Emniyet Genel Müdürlüğü Personel Dairesi Başkanlığı",
+      "Polis Akademisi Başkanlığı",
+      "İçişleri Bakanlığı Personel Genel Müdürlüğü",
+      "Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı",
+      "Merkez Değerlendirme Kurulu"
+     ],
+     "a": 1,
+     "e": "3201 sayılı Kanun'a göre lisans mezunu polis memurlarından yazılı ve sözlü sınavı kazananlar Polis Akademisi Başkanlığınca düzenlenecek ilk derece amirlik eğitimine alınır. Yönetmeliğe göre de Polis Akademisine bağlı Polis Amirleri Eğitimi Merkezinde bu eğitimi bitirenler, eğitimleri sonunda Polis Akademisi Başkanlığınca yapılacak sınavda başarılı olmaları hâlinde komiser yardımcısı rütbesine atanır. Dayanak: 3201 sayılı Emniyet Teşkilat Kanunu m. 55; Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 7.",
+     "l": 1,
+     "k": "3201 sayılı Emniyet Teşkilat Kanunu m. 55; Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 7"
+    },
+    {
+     "q": "Polis Moral Eğitim Merkezi Müdürü olarak atanacak Nurettin Bey'in Yönetmelikteki tabloya göre hangi rütbe ve meslek derecesinde bulunması gerekir?",
+     "o": [
+      "Birinci sınıf emniyet müdürü, 2. derece",
+      "Birinci sınıf emniyet müdürü, 1. derece",
+      "İkinci sınıf emniyet müdürü, 3. derece",
+      "Dördüncü sınıf emniyet müdürü, 5. derece",
+      "Üçüncü sınıf emniyet müdürü, 4. derece"
+     ],
+     "a": 0,
+     "e": "Yönetmelikteki rütbe, meslek derecesi ve görev unvanı tablosunda Polis Moral Eğitim Merkezi Müdürü, birinci sınıf emniyet müdürü rütbesinin 2. meslek derecesi karşılığı görev unvanları arasında sayılmıştır. Aynı derecede il emniyet müdürü, daire başkanı ve polis başmüfettişi de yer alır. Moral Eğitim Merkezi Müdür Yardımcısı ise üçüncü sınıf emniyet müdürü (4. derece) karşılığıdır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Emniyet Genel Müdürlüğü, bir ilin Özel Harekat Müdürlüğüne müdür ataması yapacaktır. Aday listesindeki Rıfat Bey'in rütbesinin uygun olup olmadığı incelenmektedir. Yönetmelikteki tabloya göre Özel Harekat Müdürü unvanı hangi rütbenin karşılığıdır?",
+     "o": [
+      "Birinci sınıf emniyet müdürü",
+      "Emniyet amiri",
+      "İkinci sınıf emniyet müdürü",
+      "Başkomiser",
+      "Dördüncü sınıf emniyet müdürü"
+     ],
+     "a": 2,
+     "e": "Yönetmelikteki tabloya 2020 değişikliğiyle eklenen 'Özel Harekat Müdürü' görev unvanı, ikinci sınıf emniyet müdürü rütbesinin 3. meslek derecesi karşılığı görev unvanları arasındadır. Aynı değişiklikle 'Başkanlıklarda Şube Müdürü' unvanı da ikinci sınıf emniyet müdürlerine ait görev unvanları arasına alınmıştır. Havacılık Müdürü de bu derecede yer alır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Kriminal Polis Laboratuvarı Müdürlüğüne atanması düşünülen Sedat Bey, bu görev için hangi rütbede bulunması gerektiğini sormaktadır. Yönetmelikteki tabloya göre bu unvanın karşılığı olan rütbe ve meslek derecesi hangisidir?",
+     "o": [
+      "Emniyet amiri, 6. derece",
+      "Birinci sınıf emniyet müdürü, 1. derece",
+      "Üçüncü sınıf emniyet müdürü, 4. derece",
+      "Dördüncü sınıf emniyet müdürü, 5. derece",
+      "İkinci sınıf emniyet müdürü, 3. derece"
+     ],
+     "a": 4,
+     "e": "Yönetmelikteki tabloda Kriminal Polis Laboratuvarı Müdürü, ikinci sınıf emniyet müdürü rütbesinin 3. meslek derecesi karşılığı görev unvanları arasında ilk sırada sayılmıştır. Bu derecede daire başkan yardımcısı, il emniyet müdür yardımcısı, polis müfettişi ve ilçe emniyet müdürü gibi unvanlar da bulunur. Ast-üst ilişkisi rütbe ve meslek derecesine göre belirlenir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Bir il emniyet müdürlüğünde Trafik Kayıt ve Tescil Büro Amirliği boşalmıştır. Müdürlük, bu göreve Komiser Hande, Başkomiser Tolga ve Emniyet Amiri Ayten arasından uygun rütbedeki kişiyi atamak istemektedir. Yönetmelikteki tabloya göre bu unvan hangi rütbenin karşılığıdır?",
+     "o": [
+      "Kıdemli başpolis memuru",
+      "Emniyet amiri",
+      "Dördüncü sınıf emniyet müdürü",
+      "Başkomiser",
+      "Komiser yardımcısı"
+     ],
+     "a": 3,
+     "e": "Yönetmelikteki tabloda Trafik Kayıt ve Tescil Büro Amiri unvanı yalnız başkomiser rütbesinin (7. derece) karşılığı görev unvanları arasında yer alır. Başkomiser rütbesinin diğer görev unvanları arasında karakol amiri, ilçe emniyet komiseri ve trafik istasyon amiri bulunur. Emniyet amirleri için ise bürolar amiri, ekipler amiri ve ilçe emniyet amiri gibi unvanlar öngörülmüştür. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Küçük bir ilçeye 'İlçe Emniyet Komiseri' unvanıyla görevlendirilecek Cem, unvanda 'komiser' sözcüğü bulunduğu için rütbesinin komiser olması gerektiğini düşünmektedir. Yönetmelikteki tabloya göre bu unvanın karşılığı olan rütbe ve meslek derecesi hangisidir?",
+     "o": [
+      "Emniyet amiri, 6. derece",
+      "Başkomiser, 7. derece",
+      "Dördüncü sınıf emniyet müdürü, 5. derece",
+      "Komiser, 8. derece",
+      "Komiser yardımcısı, 9. derece"
+     ],
+     "a": 1,
+     "e": "Yönetmelikteki tabloya göre İlçe Emniyet Komiseri unvanı başkomiser rütbesinin karşılığı olan 7. meslek derecesindeki görev unvanları arasında sayılmıştır. Buna karşılık 'İlçe Emniyet Amiri' unvanı emniyet amiri (6. derece) rütbesine, 'İlçe Emniyet Müdürü' ise emniyet müdürü rütbelerine aittir. Unvandaki 'komiser' ifadesi rütbenin komiser olduğu anlamına gelmez. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Bir şube müdürlüğünde birden çok büroyu yöneten 'Bürolar Amiri' kadrosuna atama yapılacaktır. Personel şubesi, 'Büro Amiri' ile 'Bürolar Amiri' unvanlarını karıştırmamak için tabloyu incelemektedir. Yönetmeliğe göre Bürolar Amiri unvanı hangi rütbenin karşılığıdır?",
+     "o": [
+      "Komiser",
+      "Kıdemli başpolis memuru",
+      "Başkomiser",
+      "Emniyet amiri",
+      "Üçüncü sınıf emniyet müdürü"
+     ],
+     "a": 3,
+     "e": "Yönetmelikteki tabloda Bürolar Amiri unvanı yalnız emniyet amiri rütbesinin (6. derece) karşılığı görev unvanları arasında yer alır. Emniyet amirine ait diğer unvanlar arasında ilçe emniyet amiri, ekipler amiri ve birlik amiri bulunur. 'Büro Amiri' unvanı ise emniyet amirinden komiser yardımcısına kadar birden fazla rütbede yer aldığından Bürolar Amiri ile karıştırılmamalıdır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Bir ilçe emniyet müdürlüğünde Ezgi telsiz memuru, Onur ise nokta memuru unvanıyla görev yapmaktadır. İkisi, tabloda bu unvanların hangi rütbeye karşılık geldiğini merak etmektedir. Yönetmelikteki tabloya göre bu unvanların rütbesi ve meslek derecesi hangisidir?",
+     "o": [
+      "Polis memuru, 11. derece",
+      "Kıdemli başpolis memuru, 10. derece",
+      "Polis memuru, 12. derece",
+      "Başpolis memuru, 11. derece",
+      "Komiser yardımcısı, 9. derece"
+     ],
+     "a": 2,
+     "e": "Yönetmelikteki tabloya göre polis memuru rütbesinin meslek derecesi 12'dir ve bu rütbenin görev unvanları büro memuru, ekip memuru, tim memuru, karakol memuru, nokta memuru, devriye memuru, koruma memuru, trafik memuru, telsiz memuru ve memurdur. Başpolis memuru 11., kıdemli başpolis memuru 10. derecededir; bunların unvanları arasında telsiz ve nokta memuru yer almaz. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Bir polis meslek eğitim merkezinde öğrenci sınıflarından sorumlu 'Sınıf Komiseri' görevlendirmesi yapılacaktır. Merkez müdürü, adayların rütbelerini tabloya göre kontrol etmektedir. Yönetmeliğe göre Sınıf Komiseri unvanı hangi rütbelerin karşılığıdır?",
+     "o": [
+      "Komiser yardımcısı veya komiser",
+      "Yalnız başkomiser",
+      "Kıdemli başpolis memuru veya başpolis memuru",
+      "Başkomiser veya emniyet amiri",
+      "Yalnız emniyet amiri"
+     ],
+     "a": 0,
+     "e": "Yönetmelikteki tabloda Sınıf Komiseri ve Sınıflar Amiri Yardımcısı unvanları hem komiser (8. derece) hem de komiser yardımcısı (9. derece) rütbelerinin görev unvanları arasında sayılmıştır. 'Sınıflar Amiri' unvanı ise başkomiser ve emniyet amiri rütbelerine aittir. Polis memuru grubundaki rütbelerin unvanları arasında sınıf komiserliği bulunmaz. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Bir şube müdürlüğünde Büro Amir Yardımcılığına atanmak isteyen Polis Memuru Gökhan'a, bu unvanın kendi rütbesinin unvanları arasında bulunmadığı söylenmiştir. Yönetmelikteki tabloya göre Büro Amir Yardımcısı unvanı hangi rütbelerin görev unvanları arasında yer alır?",
+     "o": [
+      "Yalnız başkomiser",
+      "Başpolis memuru ve kıdemli başpolis memuru",
+      "Yalnız polis memuru",
+      "Komiser yardımcısı ve komiser",
+      "Polis memuru ve başpolis memuru"
+     ],
+     "a": 1,
+     "e": "Yönetmelikteki tabloya göre Büro Amir Yardımcısı unvanı kıdemli başpolis memuru (10. derece) ile başpolis memuru (11. derece) rütbelerinin görev unvanları arasında yer alır. Büro Amiri unvanı ise komiser yardımcısından emniyet amirine kadar polis amiri rütbelerinde bulunur. Polis memurlarının unvanları arasında 'Büro Memuru' vardır; amir yardımcılığı yoktur. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Polis Akademisinde boşalan bölüm başkanlığına görevlendirme yapılacaktır. Adaylardan Leyla Hanım'ın rütbesinin bu unvana uygun olup olmadığı incelenmektedir. Yönetmelikteki tabloya göre Polis Akademisi Bölüm Başkanı unvanı hangi rütbenin karşılığıdır?",
+     "o": [
+      "Üçüncü sınıf emniyet müdürü",
+      "Birinci sınıf emniyet müdürü",
+      "Sınıf üstü emniyet müdürü",
+      "Dördüncü sınıf emniyet müdürü",
+      "İkinci sınıf emniyet müdürü"
+     ],
+     "a": 4,
+     "e": "Yönetmelikteki tabloda Polis Akademisi Bölüm Başkanı unvanı ikinci sınıf emniyet müdürü rütbesinin 3. meslek derecesi karşılığı görev unvanları arasında sayılmıştır. Polis Akademisi Başkan Yardımcısı birinci sınıf emniyet müdürü 2. derece, Polis Akademisi Başkanı ise birinci sınıf emniyet müdürü 1. derece karşılığıdır. Enstitü Sekreteri de ikinci sınıf emniyet müdürlerine ait unvanlardandır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Teftiş Kurulu Başkanlığında 'Teftiş Kurulu Grup Amiri' olarak görevlendirilecek amirin Yönetmelikteki tabloya göre rütbe ve meslek derecesi hangisidir?",
+     "o": [
+      "Birinci sınıf emniyet müdürü, 1. derece",
+      "Birinci sınıf emniyet müdürü, 2. derece",
+      "Üçüncü sınıf emniyet müdürü, 4. derece",
+      "Emniyet amiri, 6. derece",
+      "İkinci sınıf emniyet müdürü, 3. derece"
+     ],
+     "a": 1,
+     "e": "Yönetmelikteki tabloda Teftiş Kurulu Grup Amiri ve Teftiş Kurulu Başkan Yardımcısı unvanları birinci sınıf emniyet müdürü rütbesinin 2. meslek derecesi karşılığı görev unvanları arasında yer alır. Teftiş Kurulu Başkanı ise birinci sınıf emniyet müdürü 1. derece karşılığıdır. Polis başmüfettişi 2. derecede, polis müfettişi ise ikinci sınıf emniyet müdürü 3. derecede bulunur. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Yönetmelikteki tabloya göre 'Birinci Hukuk Müşaviri' ile 'Hukuk Müşaviri' unvanlarının rütbe karşılıkları hakkında hangisi doğrudur?",
+     "o": [
+      "Her iki unvan da yalnız birinci sınıf emniyet müdürü rütbesine aittir ve 1. ile 2. meslek derecelerinde birlikte yer alır",
+      "Birinci Hukuk Müşaviri ikinci sınıf; Hukuk Müşaviri başkomiser rütbesine aittir",
+      "Birinci Hukuk Müşaviri birinci sınıf 2. derecede; Hukuk Müşaviri ikinci, üçüncü ve dördüncü sınıf emniyet müdürlerinde yer alır",
+      "Birinci Hukuk Müşaviri sınıf üstü; Hukuk Müşaviri yalnız emniyet amiri rütbesine aittir",
+      "Her iki unvan da yalnız dördüncü sınıf emniyet müdürlüğüne ait olup hukuk fakültesi şartı aranmaz"
+     ],
+     "a": 2,
+     "e": "Yönetmelikteki tabloda Birinci Hukuk Müşaviri unvanı birinci sınıf emniyet müdürü 2. derece karşılığı unvanlar arasında yer alır; Birinci Hukuk Müşaviri ayrıca Merkez ve Yüksek Değerlendirme Kurullarının üyesidir. Hukuk Müşaviri unvanı ise ikinci sınıf (3. derece), üçüncü sınıf (4. derece) ve dördüncü sınıf (5. derece) emniyet müdürlerinin unvanları arasında sayılmıştır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Yönetmelikteki görev unvanı tablosuna göre aşağıdaki unvanlardan hangileri birden fazla rütbenin görev unvanları arasında yer alır?\nI. Trafik İstasyon Amiri\nII. Trafik Kayıt ve Tescil Büro Amiri\nIII. Bürolar Amiri\nIV. Öğretim Görevlisi",
+     "o": [
+      "I ve IV",
+      "Yalnız IV",
+      "I, III ve IV",
+      "I ve II",
+      "II ve III"
+     ],
+     "a": 0,
+     "e": "Yönetmelikteki tabloda Trafik İstasyon Amiri unvanı hem emniyet amiri hem başkomiser rütbelerinde yer alır. Öğretim Görevlisi unvanı birinci sınıf emniyet müdüründen komiser yardımcısına kadar pek çok rütbede sayılmıştır. Buna karşılık Trafik Kayıt ve Tescil Büro Amiri yalnız başkomiser, Bürolar Amiri ise yalnız emniyet amiri rütbesine aittir. Bu nedenle I ve IV doğrudur. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "İlçe emniyet müdürü olarak görev yapan Fikret Bey, il emniyet müdür yardımcılığına atanmak istemektedir. Personel Dairesi, bu unvanın tablodaki karşılığını kontrol etmektedir. Yönetmeliğe göre İl Emniyet Müdür Yardımcısı unvanının rütbe ve meslek derecesi hangisidir?",
+     "o": [
+      "Dördüncü sınıf emniyet müdürü, 5. derece",
+      "Birinci sınıf emniyet müdürü, 1. derece",
+      "Birinci sınıf emniyet müdürü, 2. derece",
+      "İkinci sınıf emniyet müdürü, 3. derece",
+      "Emniyet amiri, 6. derece"
+     ],
+     "a": 3,
+     "e": "Yönetmelikteki tabloya göre İl Emniyet Müdür Yardımcısı unvanı ikinci sınıf emniyet müdürü rütbesinin 3. meslek derecesi karşılığı görev unvanları arasında yer alır. İl Emniyet Müdürü birinci sınıf emniyet müdürü 2. derece karşılığıdır. İlçe Emniyet Müdür Yardımcısı unvanı ise üçüncü ve dördüncü sınıf emniyet müdürleri ile emniyet amirlerinin unvanları arasında sayılmıştır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 5"
+    },
+    {
+     "q": "Dördüncü sınıf emniyet müdürlüğü terfi sınavları için Genel Müdür onayıyla sınav komisyonu oluşturulacaktır. Polis Akademisinde kadrolu öğretim üyesi olan Prof. Dr. Selim'in komisyona üye olarak alınıp alınamayacağı sorulmuştur. Yönetmeliğe göre hangisi doğrudur?",
+     "o": [
+      "Öğretim üyesi ancak komisyon başkanı olarak görev alabilir",
+      "Komisyon yalnız emniyet müdürü rütbesindeki personelden oluşur",
+      "Öğretim üyelerinin görevlendirilmesi Yükseköğretim Kurulu kararına bağlıdır",
+      "Öğretim üyeleri yalnız gözetmen olarak görev alabilir",
+      "Gerekli görülen hâllerde Akademinin kadrolu öğretim üyeleri de komisyon üyesi olabilir"
+     ],
+     "a": 4,
+     "e": "Yönetmeliğe göre yazılı ve sözlü sınav komisyonları Genel Müdürün onayı ile belirlenir ve emniyet müdürü rütbesini haiz bir başkan ile dört üye ve yeteri kadar yedek üyeden oluşur. Gerekli görülen hâllerde Polis Akademisi Başkanlığında görevli kadrolu öğretim üyeleri de komisyon üyesi olarak görevlendirilebilir. Bu nedenle Prof. Dr. Selim komisyona üye olarak alınabilir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 26.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 26"
+    },
+    {
+     "q": "Terfi sınavlarına katılacak personel sayısının fazla olduğu bir yılda, Yönetmeliğe göre sınav komisyonlarının sayısı ve görev alanı hakkında hangisi doğrudur?",
+     "o": [
+      "Her rütbe için mutlaka ayrı komisyon kurulmalıdır",
+      "Her yıl yalnız bir komisyon kurulabilir",
+      "Komisyon sayısını her yıl Bakan belirler; aynı komisyon birden fazla rütbe için hiçbir durumda görevlendirilemez",
+      "Komisyon sayısı il sayısı kadar olmalıdır",
+      "Birden fazla komisyon kurulabileceği gibi birden fazla rütbe için tek komisyon da görevlendirilebilir"
+     ],
+     "a": 4,
+     "e": "Yönetmeliğe göre ihtiyaca göre birden fazla sınav komisyonu oluşturulabileceği gibi birden fazla rütbe için de tek bir komisyon görevlendirilebilir. Komisyonlar Genel Müdür onayıyla belirlenir. Ayrıca yazılı sınavlarda merkez ve taşra teşkilatından yeterli sayıda gözetmen ile sınavların yürütülmesine yardımcı olacak personel görevlendirilir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 26.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 26"
+    },
+    {
+     "q": "Yönetmeliğe göre yazılı terfi sınavlarında görev yapacak gözetmenler nereden görevlendirilir?",
+     "o": [
+      "Yalnız Polis Akademisinin öğrencilerinden",
+      "Merkez ve taşra teşkilatından yeterli sayıda",
+      "Yalnız Ölçme, Seçme ve Yerleştirme Merkezinden",
+      "Yalnız Teftiş Kurulu müfettişlerinden",
+      "Yalnız Millî Eğitim Bakanlığı öğretmenlerinden"
+     ],
+     "a": 1,
+     "e": "Yönetmeliğe göre yazılı sınavlarda merkez ve taşra teşkilatından yeterli sayıda gözetmen ile sınavların yürütülmesine yardımcı olmak üzere personel görevlendirmesi yapılır. Sınavların yapılması, soruların basımı, dağıtımı, saklanması ve komisyonların sekretarya işleri ise Polis Akademisi Başkanlığınca yürütülür. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 25, 26.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 25, 26"
+    },
+    {
+     "q": "Dördüncü sınıf emniyet müdürlüğü sözlü sınavında Emniyet Amiri Ceyda'ya beş komisyon üyesi sırasıyla 60, 40, 55, 45 ve 50 puan vermiştir. Yönetmeliğe göre Ceyda'nın sözlü sınav puanı ve sonucu hangisidir?",
+     "o": [
+      "50 puan; başarılı",
+      "60 puan; başarılı (en yüksek puan esas alınır)",
+      "250 puan; başarılı (puanlar toplanır)",
+      "40 puan; başarısız (en düşük puan esas alınır)",
+      "52,5 puan; başarılı (en yüksek ve en düşük puan atılır)"
+     ],
+     "a": 0,
+     "e": "Yönetmeliğe göre sözlü sınavda her üyenin vermiş olduğu puanların aritmetik ortalaması alınarak adayın sözlü sınav puanı tespit edilir ve yüz üzerinden elli ve üzeri puan alanlar başarılı sayılır. Ceyda'nın puanı (60 + 40 + 55 + 45 + 50) / 5 = 250 / 5 = 50'dir. Elli puan başarı sınırına eşit olduğundan Ceyda başarılıdır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 28.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 28"
+    },
+    {
+     "q": "Yönetmeliğe göre rütbe terfi sınav sonuçları nerede duyurulur?",
+     "o": [
+      "Yalnız adayların birim amirlerine gönderilen gizli yazıyla",
+      "Resmî Gazete'de",
+      "Polis Akademisi Başkanlığının resmî internet sayfasında",
+      "İçişleri Bakanlığının duyuru panosunda",
+      "Emniyet Genel Müdürlüğü dergisinde"
+     ],
+     "a": 2,
+     "e": "Yönetmeliğe göre sınav sonuçları Polis Akademisi Başkanlığının resmî internet sayfasında duyurulur. Sınavların tarih ve yerlerinin tespiti, yürütülmesi ve sekretarya işleri de Polis Akademisi Başkanlığına aittir. Yazılı sınav sonuçlarına maddi hata iddiasıyla ilandan itibaren yirmi dört saat içinde itiraz edilebilir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 29.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 29"
+    },
+    {
+     "q": "Kayseri'de görevli Emniyet Amiri Barış, dördüncü sınıf emniyet müdürlüğü yazılı sınav puanında maddi hata olduğunu düşünmektedir. Yönetmeliğe göre itirazını hangi yolla yapabilir?",
+     "o": [
+      "Yalnız Personel Dairesi Başkanlığına telefonla ve ilandan itibaren yedi gün içinde",
+      "Yalnız Bakanlığa e-posta göndererek",
+      "Yalnız idare mahkemesinde dava açarak",
+      "Sınav komisyonuna doğrudan veya iletilmek üzere kendi birimine yazılı olarak",
+      "Yalnız sözlü olarak, sınav salonundaki gözetmene"
+     ],
+     "a": 3,
+     "e": "Yönetmeliğe göre yazılı sınav sonuçlarına, maddi hata bulunduğu iddiasıyla neticelerin ilanından itibaren en geç yirmi dört saat içinde, Polis Akademisi Başkanlığında oluşturulan sınav komisyonlarına doğrudan veya bu komisyona gönderilmek üzere kadrosundaki birimine yazılı itirazda bulunulabilir. Komisyon maddi hata olup olmadığını inceler ve sonucu bir gün içinde duyurur. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 31.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 31"
+    },
+    {
+     "q": "Emniyet Amiri Volkan, dördüncü sınıf emniyet müdürlüğü yazılı sınavına çağrılmasına rağmen kardeşinin düğünü nedeniyle sınava katılmamıştır. Yönetmeliğe göre Volkan'ın durumu hakkında hangisi doğrudur?",
+     "o": [
+      "Mazeretinin bitiminden sonraki ilk sınava alınır ve terfi tarihi emsalleri gibi belirlenir",
+      "Sınav hakkı sayısından düşülmez ve sözlü sınava doğrudan alınır",
+      "Sınava girmiş ve başarılı olmuş sayılır",
+      "Aynı yıl içinde kendisi için ayrı bir sınav düzenlenir",
+      "Bu mazeret sayılanlar arasında olmadığından herhangi bir hak iddia edemez"
+     ],
+     "a": 4,
+     "e": "Yönetmeliğe göre yurt dışı misyon koruma, yurt dışı eğitim, kurs ve diğer yurt dışı görevler ile sağlık mazeretleri nedeniyle sınava giremeyenler, mazeretin bitimini müteakip açılacak ilk sınava katılır ve başarılı olup terfi edenlerin terfi tarihi emsalleri gibi değerlendirilir. Bunlar dışındaki sebeplerle sınava katılmayanlar ise herhangi bir hak iddiasında bulunamaz. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 33.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 33"
+    },
+    {
+     "q": "Yönetmeliğe göre yöneticilikle ilgili hizmet içi eğitimde uygulanacak müfredat programı ve personelin eğitim sırasında uyacağı hususlar hangi düzenlemeyle belirlenir?",
+     "o": [
+      "Personel Dairesi Başkanlığı talimatıyla",
+      "Cumhurbaşkanlığı kararıyla",
+      "İçişleri Bakanlığı genelgesiyle",
+      "Polis Akademisi Başkanlığınca hazırlanacak yönergeyle",
+      "Her il emniyet müdürlüğünün kendi birim amirince çıkarılan ve Bakanlıkça onaylanan düzenlemesiyle"
+     ],
+     "a": 3,
+     "e": "Yönetmeliğe göre yöneticilikle ilgili hizmet içi eğitimde uygulanacak müfredat programı ile personelin hizmet içi eğitim sırasında uyması gereken hususlar Polis Akademisi Başkanlığınca hazırlanacak yönergede düzenlenir. Eğitimin süresi, yeri ve zamanı da Polis Akademisi Başkanlığınca belirlenir; eğitim her yıl nisan ayı sonuna kadar tamamlanır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 35, 36.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 35, 36"
+    },
+    {
+     "q": "Yöneticilik hizmet içi eğitiminin sonundaki yazılı sınavda başarılı olan emniyet amirlerinin listesinin hangi birime gönderileceği sorulmuştur. Yönetmeliğe göre doğru cevap hangisidir?",
+     "o": [
+      "Polis Akademisi Başkanlığınca Personel Dairesi Başkanlığına",
+      "Teftiş Kurulu Başkanlığınca Bakanlığa",
+      "İl emniyet müdürlüklerince Yüksek Değerlendirme Kuruluna",
+      "Polis Akademisi Başkanlığınca doğrudan Bakana",
+      "Personel Dairesi Başkanlığınca Polis Akademisi Başkanlığına"
+     ],
+     "a": 0,
+     "e": "Yönetmeliğe göre yöneticilikle ilgili hizmet içi eğitim sonunda yapılacak yazılı sınavda elli ve üzerinde puan alan personel başarılı sayılır ve başarılı olanların listesi Polis Akademisi Başkanlığınca Personel Dairesi Başkanlığına gönderilir. Personel Dairesi Başkanlığı da bu sonuçları terfi değerlendirmesinde kurula sunulacak bilgiler arasına alır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 37.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik m. 37"
+    },
+    {
+     "q": "Polis Moral Eğitim Merkezinde görevli bir emniyet amirinin terfi değerlendirmesi için Birim Değerlendirme Komisyonu kurulacaktır. Yönetmeliğe göre merkeze doğrudan bağlı taşra teşkilatına ilişkin bu komisyonun başkanı kimdir?",
+     "o": [
+      "Taşra biriminin en kıdemli şube müdürü",
+      "Merkez birimin birim amiri",
+      "Bulunduğu ilin valisi",
+      "Personel Dairesi Başkanı",
+      "İlgili taşra teşkilatının birim amiri"
+     ],
+     "a": 1,
+     "e": "Yönetmeliğe göre merkeze doğrudan bağlı taşra teşkilatlarına ilişkin Birim Değerlendirme Komisyonları; merkez birimin birim amiri başkanlığında, ilgili taşra teşkilatının birim amiri, merkez birimdeki personel işlerinden sorumlu birim amir yardımcısı ve şube müdürü ile başkanın merkez birimden uygun göreceği bir birim amir yardımcısı olmak üzere beş üyeden oluşur. Taşra biriminin amiri üyedir, başkan değildir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1"
+    },
+    {
+     "q": "Merkeze doğrudan bağlı taşra teşkilatı olarak bölge hizmeti vermek üzere kurulmuş bir müdürlükte görevli Komiser Burcu'nun terfi değerlendirmesi için görüş formunu hangi komisyon düzenler?",
+     "o": [
+      "Bölgedeki bütün illerin ortak komisyonu",
+      "Merkez Değerlendirme Kurulu doğrudan",
+      "Müdürlüğün bağlı bulunduğu merkez birime ait değerlendirme komisyonu",
+      "Burcu'nun görev yaptığı ilin il emniyet müdürlüğü komisyonu",
+      "Teftiş Kurulu Başkanlığı bünyesindeki komisyon"
+     ],
+     "a": 2,
+     "e": "Yönetmeliğe göre merkeze doğrudan bağlı taşra teşkilatı olarak bölge hizmeti vermek üzere kurulan müdürlüklerde görevli personel hakkındaki değerlendirmeler, bu müdürlüklerin bağlı bulunduğu merkez birime ait değerlendirme komisyonlarınca yapılır. Komisyonlar kurullarca terfi değerlendirmesi yapılacak personel hakkında Ek-1'deki forma uygun Birim Değerlendirme Görüş Formu düzenler. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1.",
+     "l": 2,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1"
+    },
+    {
+     "q": "Birim Değerlendirme Komisyonu üyesi Şube Müdürü Ercan Bey'in kendisi de terfi değerlendirmesine tabidir ve hakkında görüş formu doldurulacaktır. Yönetmeliğe göre bu durumda hangisi doğrudur?",
+     "o": [
+      "Ercan Bey toplantıya katılır, ancak oy kullanmaz",
+      "Ercan Bey'in katılmaması nedeniyle komisyon toplanamaz ve karar alamaz",
+      "Ercan Bey görüşme süresince toplantıya katılamaz ve kendi formunu imzalayamaz",
+      "Ercan Bey kendi formunu doldurup imzalayabilir",
+      "Komisyon yeniden oluşturulana kadar bütün değerlendirmeler ertelenir"
+     ],
+     "a": 2,
+     "e": "Yönetmeliğe göre komisyon üyelerinden herhangi biri hakkında Birim Değerlendirme Formu doldurulması söz konusu olduğunda, durumu görüşülecek üye görüşme süresince toplantıya katılamaz ve kendisi hakkındaki değerlendirme formuna imza atamaz. Üyenin ayrılması toplantının devamına ve karar alınmasına engel teşkil etmez; bu nedenle komisyon çalışmasını sürdürür. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1.",
+     "l": 1,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1"
+    },
+    {
+     "q": "Birim Değerlendirme Komisyonu, Başkomiser Melek hakkında görüş formunda 'Değerlendirme yapılamamıştır' seçeneğini işaretlemiştir. Yönetmelik eki forma göre komisyonun ayrıca yapması gereken nedir?",
+     "o": [
+      "Formu Melek'e tebliğ ederek yedi gün itiraz süresi vermek",
+      "Hiçbir açıklama yapmadan formu kurula göndermek",
+      "Formu doğrudan Teftiş Kurulu Başkanlığına göndermek",
+      "Melek'i yeniden performans değerlendirmesine tabi tutmak",
+      "Bu değerlendirmeyi formun 'Genel Kanaat' bölümünde gerekçeli olarak açıklamak"
+     ],
+     "a": 4,
+     "e": "Yönetmelik eki Birim Değerlendirme Komisyonu Görüş Formunda personelin üst rütbenin gereklerini yerine getirebilmesi konusunda 'Yeterli olduğu değerlendirilmektedir', 'Yetersiz olduğu değerlendirilmektedir' ve 'Değerlendirme yapılamamıştır' seçenekleri bulunur. 'Yetersiz' veya 'Değerlendirme yapılamamıştır' şeklindeki değerlendirmenin formdaki 'Genel Kanaat' bölümünde gerekçeli olarak açıklanması gerekir. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1, Ek-1.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik ek m. 1, Ek-1"
+    },
+    {
+     "q": "Yönetmelik eki Birim Değerlendirme Komisyonu Görüş Formunda personelin değerlendirileceği ölçütler arasında aşağıdakilerden hangisi sayılmamıştır?",
+     "o": [
+      "Mesleki hedeflerin varlığı ve planlama yeteneği",
+      "Akademik yayın ve atıf sayısı",
+      "Yasa dışı oluşumlarla mücadelede azim ve kararlılığı",
+      "Personeli sevk ve idare ile denetleme yeteneği",
+      "Özel yaşam alanını mesleki konumuyla karıştırmama konusundaki tutarlılığı"
+     ],
+     "a": 1,
+     "e": "Yönetmelik eki görüş formu; mesleki hedeflerin varlığı ve planlama yeteneği, çalışma kurallarına uygunluk, personel ile iletişim ve çözüm odaklılık, iş ve yönetim hâkimiyeti, personeli sevk ve idare ile denetleme yeteneği, yararlı ilişkiler kurma, özel yaşamı mesleki konumla karıştırmama, yasa dışı oluşumlarla mücadele ve ülke menfaatlerini korumadaki hassasiyet ölçütlerini sayar. Akademik yayın sayısı sayılmamıştır. Dayanak: Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik Ek-1.",
+     "l": 3,
+     "k": "Emniyet Hizmetleri Sınıfı Personeli Rütbe Terfileri ve Değerlendirme Kurullarının Çalışma Usul ve Esaslarına İlişkin Yönetmelik Ek-1"
     }
    ]
   },
