@@ -179,12 +179,14 @@ Fiilin işlenmesinden hemen sonra takip edilerek yakalanan kişi **suçüstü** 
 
 ### Tanım ve şartlar
 
-**Gözaltı**, yakalanan kişinin soruşturmanın gerektirdiği hâllerde **Cumhuriyet savcısının emriyle**, hâkim önüne çıkarılıncaya kadar özgürlüğünün kısıtlanmasıdır. Gözaltı, yakalamadan **sonra** gelen ve ondan **daha ağır** bir tedbirdir. CMK m.91/2'ye göre gözaltına alma;
+**Gözaltı**, yakalanan kişinin soruşturmanın gerektirdiği hâllerde **kural olarak Cumhuriyet savcısının emriyle**, hâkim önüne çıkarılıncaya kadar özgürlüğünün kısıtlanmasıdır. Gözaltı, yakalamadan **sonra** gelen ve ondan **daha ağır** bir tedbirdir. CMK m.91/2'ye göre gözaltına alma;
 
 - Tedbirin soruşturma yönünden **zorunlu** olmasına ve
-- Kişinin bir suçu işlediği düşüncesini gösteren **somut delillerin** varlığına
+- Kişinin bir suçu işlediği şüphesini gösteren **somut delillerin** varlığına
 
 bağlıdır. Yani her yakalanan kişi gözaltına alınmaz; savcı, şartları yoksa kişinin serbest bırakılmasına karar verir.
+
+**İstisna: kolluk amirinin gözaltı kararı (CMK m.91/4).** **Suçüstü hâlleriyle sınırlı olmak** kaydıyla; toplumsal olaylar sırasında işlenen cebir ve şiddet içeren suçlar, TCK'daki kasten ve taksirle öldürme, kasten yaralama, cinsel saldırı, çocukların cinsel istismarı, hırsızlık, yağma, uyuşturucu imal ve ticareti, bulaşıcı hastalıklara ilişkin tedbirlere aykırı davranma, fuhuş, kötü muamele suçları ile 3713 sayılı Terörle Mücadele Kanunu'ndaki suçlarda, **mülki amirlerce belirlenecek kolluk amirleri** **yirmi dört saate kadar**; şiddet olaylarının yaygınlaşarak kamu düzenini ciddi şekilde bozabilecek toplumsal olaylar sırasında ve **toplu olarak işlenen suçlarda kırk sekiz saate kadar** gözaltına alma kararı verebilir. Gözaltı nedeni ortadan kalkınca veya işlemler tamamlanınca derhâl, her hâlde bu sürelerin sonunda Cumhuriyet savcısına bilgi verilir ve onun talimatına göre hareket edilir; kişi en geç kırk sekiz saat, toplu suçlarda dört gün içinde hâkim önüne çıkarılır.
 
 ### Gözaltı süreleri
 
@@ -214,7 +216,7 @@ Yakalanan kişi, müdafii, kanuni temsilcisi, eşi veya birinci ya da ikinci der
 Gözaltındaki kişinin "sorgulayacak kolluk görevlisini seçme" gibi bir hakkı **yoktur.**
 
 :::dikkat Sık yapılan hata: Yakalama ve gözaltını aynı sanmak
-**Yakalama** ilk adımdır ve suçüstünde herkes tarafından yapılabilir. **Gözaltı** ise ancak **Cumhuriyet savcısının emriyle** olur ve süreleri kanunla sınırlıdır. "Polis şüpheliyi gözaltına aldı" cümlesi gündelik dilde yaygındır; hukuki dilde doğrusu, kolluğun kişiyi **yakaladığı**, savcının **gözaltına alınmasına karar verdiğidir.** Mülki amir, kolluk amiri veya vatandaş gözaltı kararı veremez.
+**Yakalama** ilk adımdır ve suçüstünde herkes tarafından yapılabilir. **Gözaltı** ise **kural olarak Cumhuriyet savcısının emriyle** olur ve süreleri kanunla sınırlıdır. "Polis şüpheliyi gözaltına aldı" cümlesi gündelik dilde yaygındır; hukuki dilde kural olarak doğrusu, kolluğun kişiyi **yakaladığı**, savcının **gözaltına alınmasına karar verdiğidir.** Tek istisna CMK m.91/4'tür: orada sayılan suçlarda ve **yalnız suçüstü hâlinde**, mülki amirlerce belirlenen **kolluk amiri** 24 saate (toplumsal olaylarda ve toplu suçlarda 48 saate) kadar gözaltı kararı verebilir. Bunun dışında kolluk amiri gözaltı kararı veremez; mülki amir ve vatandaş ise hiçbir durumda gözaltı kararı veremez.
 :::
 
 :::ornek Örnek 4 — İşlem (gözaltı süresi hesabı)
@@ -231,7 +233,7 @@ E) Perşembe 10.00
 Üç kişi birlikte işlediği için suç **toplu suçtur.** Temel süre yakalama anından itibaren **24 saattir** (salı 10.00). Savcı süreyi iki kez birer gün uzattığına göre toplam süre 24 + 24 + 24 = **72 saat** olur ve pazartesi 10.00'dan itibaren **perşembe 10.00**'da dolar. B, uzatmaları hesaba katmaz; C yalnızca bir uzatmayı sayar; D ise yapılmamış üçüncü uzatmayı da eklemektedir (toplu suçta üst sınır 4 gündür, ama burada yalnız iki uzatma vardır). A ise 12 saatlik yol süresini temel süreyle karıştırır. **Doğru cevap: E.**
 :::
 
-**Sınav ipucu:** Gözaltı süre hesabında sırayı izleyin: suç bireysel mi toplu mu? → temel süre 24 saat → toplu suçta savcının her defasında birer günlük uzatmaları (en çok üç kez) → yol süresi (en çok 12 saat) ayrı tutulur. Gözaltı yakalamadan sonra gelir ve savcının emrini gerektirir.
+**Sınav ipucu:** Gözaltı süre hesabında sırayı izleyin: suç bireysel mi toplu mu? → temel süre 24 saat → toplu suçta savcının her defasında birer günlük uzatmaları (en çok üç kez) → yol süresi (en çok 12 saat) ayrı tutulur. Gözaltı yakalamadan sonra gelir ve kural olarak savcının emrini gerektirir (istisna: CMK m.91/4'teki suçüstü hâllerinde kolluk amirinin 24/48 saatlik kararı).
 
 ## 6. İfade Alma
 
@@ -407,7 +409,7 @@ Koruma tedbirleri temel hakları **sınırlar** (I), **geçicidir** (II) ve **ka
 |---|---|---|
 | Geçici yakalama | Suçüstünde herkes (CMK m.90/1) | Derhâl kolluğa teslim |
 | Kolluk yakalaması | Kolluk (CMK m.90/2) | Haklar derhâl bildirilir, savcıya haber verilir |
-| Gözaltı | Cumhuriyet savcısı (CMK m.91) | Bireysel 24 saat; toplu suçta 3 güne kadar uzatma |
+| Gözaltı | Kural olarak Cumhuriyet savcısı (CMK m.91); m.91/4'teki suçlarda suçüstü hâlinde kolluk amiri | Bireysel 24 saat; toplu suçta 3 güne kadar uzatma; m.91/4'te kolluk amiri 24 saat (toplu suçta 48 saat) |
 | Gözaltına itiraz | Sulh ceza hâkimi | Kişi veya yakınları başvurabilir |
 | Adli arama | Hâkim; gecikmede sakınca savcı; ulaşılamazsa kolluk amiri | Konutta kolluk amiri emriyle arama yapılamaz |
 | Önleme araması | Hâkim; gecikmede sakınca mülki amir (PVSK m.9) | Amaç suçu önlemek |
@@ -417,7 +419,7 @@ Koruma tedbirleri temel hakları **sınırlar** (I), **geçicidir** (II) ve **ka
 
 :::akilda Akılda kalsın
 - **Önce mi sonra mı?** Suçtan önce → idari kolluk (mülki amir); suçtan sonra → adli kolluk (savcı).
-- **Yakalama herkesin, gözaltı savcının, tutuklama hâkimin.**
+- **Yakalama herkesin, gözaltı (kural olarak) savcının, tutuklama hâkimin.** İstisna: CMK m.91/4'teki suçlarda suçüstü hâlinde kolluk amiri 24 (toplu suçta 48) saate kadar gözaltı kararı verebilir.
 - **24 – 3 – 48 – 4:** CMK'da bireysel gözaltı 24 saat; toplu suçta savcı 3 güne kadar uzatır; Anayasa'da en geç 48 saat, toplu suçta 4 gün.
 - **Arama sırası:** Hâkim → savcı → kolluk amiri; konutta kolluk amiri yok.
 - **Ölçülülüğün üç ayağı:** Elverişlilik, gereklilik, orantılılık.

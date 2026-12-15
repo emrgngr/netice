@@ -51,7 +51,7 @@ Sözleşmeli er kaynakları iki gruptur:
 - **Güvenlik soruşturması** (sonuç gelmemişse arşiv araştırması) olumlu olmak,
 - Fiziki kabiliyet testi ve mülakatta başarılı olmak.
 
-Asgari **tugay** komutanı tarafından "sözleşmeli erbaş ve er olur" belgesi düzenlenen personelin başvuruları öncelikle kabul edilir.
+Asgari **tugay veya eşidi birlik komutanı veya kurum amiri** tarafından haklarında "sözleşmeli erbaş ve er olur" belgesi düzenlenen personelin başvuruları öncelikle kabul edilir (m. 3/4).
 
 :::ornek Başvuru şartları
 Lise mezunu, askerliğini henüz yapmamış ve başvuru yılının 1 Ocak'ında 21 yaşında olan Can ile ilkokul mezunu, askerliğini er olarak bitirmiş ve aynı tarihte 26 yaşında olan Hakan sözleşmeli er olmak istiyor. 6191 sayılı Kanun'a göre hangisi doğrudur?
@@ -77,6 +77,8 @@ Can, ortaöğretim mezunu ve 20–25 yaş aralığında olduğu için ikinci gru
 - **Seferberlik, savaş veya terörle mücadeleden** kaynaklanan zorunlu hâllerde, ihtiyaç duyulanların sözleşmeleri talebe ve yaş haddine bakılmaksızın, durum devam ettiği sürece **Genelkurmay Başkanının onayıyla** uzatılabilir.
 
 Yedi yıllık üst sınır, sözleşmeli erliği uzman erbaşlıktan ayıran temel noktadır. Daha uzun süre askerî hizmette kalmak isteyen sözleşmeli erler, şartları taşıyorlarsa **uzman erbaşlığa** başvurabilir (3269 s.K. m. 4: en az üç yıl görev, 29 yaş).
+
+**Uzman erbaşlığa geçiş (Ek m. 5, 7517 s.K. ile 2024):** Sözleşmeli erbaş ve erlerden; en az lise (komando nitelikliler için en az ilköğretim) mezunu olan, istekli bulunan, başvuru tarihinde **ikinci hizmet yılını tamamlamış** olan, **fiziki yeterlilik ve değerlendirme testi ile yazılı ve/veya mülakat sınavlarında** başarılı olan, 3269 sayılı Kanun ve yönetmeliğindeki ceza, ahlak, disiplin, sağlık ve mesleki yeterlilik şartlarını sağlayan ve temel askerlik eğitiminde başarılı olanlar; ihtiyaç kadar ve **aynı kuvvet komutanlığı, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı içinde** kalmak şartıyla uzman erbaşlığa nasbedilir. Bunlar **uzman çavuş** rütbesinde göreve başlatılır; eğitim süresince sözleşmeli statüleri devam eder, başaramayanlar istekliyse sözleşmeli olarak hizmete devam eder; sözleşmeli erlikte geçen süreler uzman erbaşlık hizmet süresinden **sayılmaz**.
 
 ### Statü
 
@@ -104,7 +106,7 @@ E) Okan > Deniz > Burak
 
 ### Yedeklik dönemi ve sefer görevi
 
-Sözleşmeli erbaş ve erler de askerlik çağı içinde yedek personel sayılır. Terhis kaydı, yedeklik yoklaması, hizmete çağrılma, eğitim ve tatbikat gibi yedeklik dönemine ilişkin konularda Kanun'da hüküm yoksa askerlik mevzuatı uygulanır. Sefer görev emirleri, öncelikle sözleşmeli erbaş ve er olarak görev yapılan sınıf, branş, ihtisas ve rütbe esas alınarak çıkarılır. Böylece barışta kazanılan uzmanlık, seferberlik hâlinde de değerlendirilmiş olur. Sözleşmeli erlerin ilk ve sonraki birliklere tertibi kuvvet komutanlıkları, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığının personel başkanlıklarınca yapılır. Kadro görev yerinin bağlı olduğu kuvvet değişirse personelin kuvveti de ilgili bakanlıkça değiştirilebilir. Bu esneklik, özellikle jandarma ile kara kuvvetleri arasında yeniden yapılanma dönemlerinde personelin hizmet sürekliliğini korumayı amaçlar.
+Terhis kaydı, yedeklik yoklaması, hizmete çağrılma, eğitim ve tatbikat gibi yedeklik dönemine ilişkin konularda Kanun'da düzenlenmeyen hususlarda **1111 sayılı Askerlik Kanunu** ile **1076 sayılı Yedek Subaylar ve Yedek Askerî Memurlar Kanunu**nun ilgili hükümleri uygulanır (m. 4/7). Sefer görev emirleri, öncelikle sözleşmeli erbaş ve er olarak görev yapılan sınıf, branş, ihtisas ve rütbe esas alınarak çıkarılır. Böylece barışta kazanılan uzmanlık, seferberlik hâlinde de değerlendirilmiş olur. Sözleşmeli erlerin ilk ve sonraki birliklere tertibi kuvvet komutanlıkları, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığının personel başkanlıklarınca yapılır. Kadro görev yerinin bağlı olduğu kuvvet değişirse personelin kuvveti de ilgili bakanlıkça değiştirilebilir. Bu esneklik, özellikle jandarma ile kara kuvvetleri arasında yeniden yapılanma dönemlerinde personelin hizmet sürekliliğini korumayı amaçlar.
 
 ## 4. Rütbe İlerlemesi ve Sözleşmenin Yenilenmesi (m. 5)
 
@@ -191,7 +193,7 @@ Kanun'un 6/4-c maddesi iki ayrı ölçüt koyar: son bir yılda toplam otuz gün
 - Sözleşmeli erbaş ve erlerin aylık ücreti **15.330 gösterge** rakamının memur aylık katsayısıyla çarpımının, hizmet yılına göre cetveldeki oranla çarpılmasıyla bulunur.
 - Oran; **komando birliklerinde yüzde sekiz**, Amfibi Deniz Piyade Tugayında yüzde beş, sınır birliklerinde, gemide ve yüzer birliklerde yüzde üç artırılır.
 - Kendi kusuru olmadan ayrılanlara veya sözleşmesini bitirenlere hizmet yılına göre ayrılış ödemesi yapılır; disiplinsizlik veya vatandaşlık kaybı nedeniyle feshedilenlere yapılmaz.
-- Bir takvim yılında hastalık izni toplamı on beş günü aşanların ücretinden belirli kesinti yapılır; görev kaynaklı yaralanma ve uzun süreli hastalıklar hariçtir.
+- Bir takvim yılında kullanılan hastalık izni toplamı **on beş günü aşan** sözleşmeli er adayları ile sözleşmeli erbaş ve erlere, **aşan günlere isabet eden aylık ücret yüzde on eksik** ödenir. Resmî sağlık kurumlarınca düzenlenen **sağlık kurulu raporuyla** verilen hastalık izinleri, kanser, verem, akıl hastalığı gibi **uzun süreli tedavi** gerektiren hastalıklarda kullanılan izinler, resmî yataklı tedavi kurumlarında **yatarak tedavi** süreleri ile **terörle mücadele veya hudut birliklerindeki görevleri nedeniyle yaralananlar** bu hesaba girmez (m. 7/13).
 
 ### İzinler
 
@@ -208,7 +210,7 @@ Mazeret izinleri yıllık izinden düşülmez. Hizmet ihtiyacında asgari tugay 
 
 ### Barınma ve günlük düzen
 
-Giyecek, bakım, barınma ve iaşeleri yükümlü erler gibi Devletçe sağlanır. **Silahları kadro silahıdır**; uzman erbaşlardaki gibi zati tabanca hakkı Kanun'da düzenlenmemiştir. Sözleşme süresince **kışlada iskân** edilirler; ancak görevi aksatmamak şartıyla hafta içi mesai sonrası ve hafta sonu görev yerinden ayrılmalarına izin verilir ve izinliler subay-astsubay servislerinden yararlanabilir. Görevi nedeniyle saldırı veya kazaya uğrayanlar iyileşinceye kadar izinli sayılır ve ilişikleri kesilmez.
+Giyecek, bakım, barınma ve iaşeleri yükümlü erler gibi Devletçe sağlanır. **Silahları kadro silahıdır**; uzman erbaşlardaki gibi zati tabanca hakkı Kanun'da düzenlenmemiştir. Sözleşme süresince **kışlada iskân** edilirler; ancak görevi aksatmamak şartıyla hafta içi mesai sonrası ve hafta sonu görev yerinden ayrılmalarına izin verilir ve görev yerlerinden ayrılmalarına izin verilenler **mesaiye gidiş ve gelişlerinde** subay ve astsubay servislerinden yararlanabilir (m. 8/8). Görevi nedeniyle saldırı veya kazaya uğrayanlar iyileşinceye kadar izinli sayılır ve ilişikleri kesilmez.
 
 :::ornek Sözleşmeli erin hakları
 Aşağıdakilerden hangisi 6191 sayılı Kanun'a göre sözleşmeli erbaş ve erlerin hakları arasında yanlış verilmiştir?

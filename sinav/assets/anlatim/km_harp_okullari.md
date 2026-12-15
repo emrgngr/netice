@@ -98,9 +98,9 @@ E) Disiplin kurulu kararıyla doğrudan
 
 **Öğretim elemanları (m. 3, 17).** Öğretim üyeleri (profesör, doçent, doktor öğretim üyesi), öğretim görevlileri ve araştırma görevlilerinden oluşur; **asker veya sivil, Türk veya yabancı uyruklu** olabilir. Görevleri: amaç ve ilkelere uygun eğitim-öğretim, projeler, bilimsel araştırma ve yayın, akademik danışmanlık.
 
-**Atamalar (m. 18–20).** Doktor öğretim üyesi, doçent ve profesör kadroları **Rektörlükçe ilan** edilir; dosyalar **en az biri (profesörlükte en az ikisi) MSÜ dışından** olmak üzere üç (profesörlükte beş) öğretim üyesine gönderilir; akademik yönden uygun aday **Rektörün teklifi üzerine Bakan onayıyla** atanır. TSK personeli için ayrıca **müspet nitelik belgesi** aranır. İlk kez atanan doktor öğretim üyeleri **iki yıl** görev yapar ve süreleri ikişer yıl uzatılabilir.
+**Atamalar (m. 18–20).** Doktor öğretim üyesi, doçent ve profesör kadroları **Rektörlükçe ilan** edilir; dosyalar **en az biri (profesörlükte en az ikisi) MSÜ dışından** olmak üzere kadronun ait olduğu alandan gönderilir: doktor öğretim üyeliğinde (yabancı dil sınavını başaranların dosyaları) **üç öğretim üyesine**, doçentlikte **üç profesöre**, profesörlükte **beş profesöre**. Akademik yönden uygun aday **Rektörün teklifi üzerine Bakan onayıyla** atanır. **Doçentliğe ve profesörlüğe** atanmada, TSK kadrolarında görevli personel için ayrıca **müspet nitelik belgesi** aranır (m. 19–20); doktor öğretim üyeliği için böyle bir şart yoktur (m. 18). İlk kez atanan doktor öğretim üyeleri **iki yıl** görev yapar ve süreleri ikişer yıl uzatılabilir.
 
-**Akademik unvanların korunması (m. 22).** Öğretim üyeleri kazandıkları akademik unvanlardan yoksun bırakılamaz; ancak her unvan döneminde askerî yükseköğretim kurumlarında **fiilen iki yıl** görev yapmayanlar bu unvanları askerî yükseköğretim dışındaki çalışmalarında kullanamaz.
+**Akademik unvanların korunması (m. 22).** Öğretim üyeleri kazandıkları akademik unvanlardan yoksun bırakılamaz; ancak her unvan döneminde askerî yükseköğretim kurumlarında **fiilen iki yıl** görev yapmayanlar bu unvanları **harp okulları, diğer askerî yükseköğretim veya yükseköğretim kurumları dışındaki** çalışmalarında kullanamaz.
 
 **Olağanüstü hâller (m. 24).** Öğretim elemanları **olağanüstü hâl, seferberlik ve savaş hâllerinde** MSB'ce, özlük hakları saklı kalmak kaydıyla harp okulları dışında da görevlendirilir.
 
@@ -108,7 +108,7 @@ E) Disiplin kurulu kararıyla doğrudan
 
 **Yabancı uyruklu öğretim elemanları (m. 28).** Dekanlık talebi ve Rektörlüğün ihtiyaç göstermesiyle **Bakan onayıyla sözleşmeli** çalıştırılır.
 
-**Ders yükü (m. 30).** Öğretim üyelerinin maaş karşılığı haftalık ders yükü **en az on saattir**; on saati aşan kısım için **yirmi saati geçmemek** üzere ek ders ücreti ödenir. Kadrolu öğretim görevlileri için haftalık ders yükü **on iki saatten az olamaz**. Dekan yardımcıları ve bölüm başkanları için ders yükü öğretim üyelerinin **yarısı** kadardır.
+**Ders yükü (m. 30).** Öğretim üyelerinin maaş karşılığı haftalık ders yükü **en az on saattir**. Kanun'un lafzıyla: "Ders yükünün on saati aşması durumunda **yirmi saati geçmemek kaydıyla** ek ders ücreti ödenir." MSÜ Harp Okulları Yönetmeliği (m. 24/1) ise maaş karşılığı ders yükü sınırını aşan ders ve faaliyetler için "**en çok yirmi saate kadar** ek ders ücreti ödenir" der. Kadrolu öğretim görevlileri için haftalık ders yükü **on iki saatten az olamaz**. Dekan yardımcıları ve bölüm başkanları için ders yükü öğretim üyelerinin **yarısı** kadardır.
 
 **Denetim (m. 34–35).** Harp okullarının eğitim-öğretim, idari ve diğer faaliyetlerinin denetimi **Millî Savunma Bakanlığınca**; öğretim faaliyetlerinin **bilimsel yönden** denetimi **Rektörlükçe** yapılır. Bakan da bilimsel denetleme heyeti görevlendirebilir.
 
@@ -200,7 +200,7 @@ Bu şartlardan birini taşımadığı anlaşılanların adaylıkları veya öğr
 - Bulunması gereken yerden **altı günden fazla izinsiz uzaklaşmak** veya izin dönüşü mazeretsiz bu süre içinde dönmemek,
 - 6413 sayılı TSK Disiplin Kanununun 20. maddesindeki fiilleri işlemek.
 
-Soruşturmanın sağlıklı yürümesi için sakıncalı görülen öğrenci **Rektörün onayıyla on beş iş gününe kadar** geçici olarak okuldan uzaklaştırılabilir; süre Rektör onayıyla **bir katına**, Bakan onayıyla **bir yıla** kadar uzatılabilir. Uzaklaştırılan öğrenci **resmî elbise giyemez**, ancak statüsü devam eder.
+Soruşturmanın sağlıklı yürümesi için sakıncalı görülen öğrenci **Rektörün onayıyla on beş iş gününe kadar** geçici olarak okuldan uzaklaştırılabilir; süre Rektör onayıyla **bir katına**, Bakan onayıyla **bir yıla** kadar uzatılabilir. Soruşturma sonunda harp okuluyla **ilişiğinin kesilmesine karar verilen** öğrenci veya aday öğrenci, gerekli görülürse işlemler tamamlanmadan önce de **Bakan onayı alınıncaya kadar** okuldan uzaklaştırılabilir; **bu durumdaki** öğrenci **resmî elbise giyemez**, ancak mevcut statüsü devam eder (Yön. m. 53/3).
 
 **Sağlık ve süre nedeniyle çıkarılma (Yön. m. 55–56).** Sağlık nedeniyle **iki yıldan fazla sınıf kaybeden** öğrencinin ilişiği kesilir. Başka bir üniversitede kaydı bulunan öğrenci yazılı ikaza rağmen **bir ay içinde** kaydını sildirmezse ilişiği kesilir.
 
@@ -223,7 +223,7 @@ Harp okulundan çıkarılanların kimliklerinin **emniyet makamlarına bildirilm
 :::
 
 :::bilgi Sınav ipucu
-Sayıları tablo hâlinde ezberleyin: lisans **4 yıl**, hazırlık **1 yıl**, sağlık hariç **5**, sağlık dahil **6 yıl**; dekan ve yardımcıları **3 yıllık**, dekan yardımcısı en fazla **2**; ders yükü en az **10 saat**, ek ders en çok **20 saat**; devamsızlık **300 / 330 saat**; izinsiz uzaklaşma **6 gün**; geçici uzaklaştırma **15 iş günü**; tazminat **iki katı**. Makam zinciri: **kurul kararı → Rektör teklifi → Bakan onayı**. Mezun: **muvazzaf teğmen**.
+Sayıları tablo hâlinde ezberleyin: lisans **4 yıl**, hazırlık **1 yıl**, sağlık hariç **5**, sağlık dahil **6 yıl**; dekan ve yardımcıları **3 yıllık**, dekan yardımcısı en fazla **2**; ders yükü en az **10 saat**, ek ders ücreti "yirmi saati geçmemek kaydıyla" (Kanun m. 30; Yön. m. 24: "en çok yirmi saate kadar"); devamsızlık **300 / 330 saat**; izinsiz uzaklaşma **6 gün**; geçici uzaklaştırma **15 iş günü**; tazminat **iki katı**. Makam zinciri: **kurul kararı → Rektör teklifi → Bakan onayı**. Mezun: **muvazzaf teğmen**.
 :::
 
 :::akilda

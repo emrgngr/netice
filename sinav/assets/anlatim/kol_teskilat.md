@@ -84,7 +84,7 @@ Bu üç kurumun ortak özelliği, üçünün de **İçişleri Bakanlığına ba�
 
 - Özel güvenlik, genel kolluğun **yerine geçmez**, onu tamamlar.
 - Yetkileri, kanunda sayılan (ör. kimlik sorma, duyarlı kapıdan geçirme, üst ve eşya arama, suçüstü hâlinde yakalama gibi) ve **görev alanıyla sınırlı** yetkilerdir (5188 m.7).
-- İzin, denetim ve ruhsat bakımından **İçişleri Bakanlığının** ve valinin başkanlığındaki **il özel güvenlik komisyonunun** denetimine tabidir.
+- İzin, denetim ve ruhsat bakımından **İçişleri Bakanlığının** ve **valinin görevlendireceği bir vali yardımcısının başkanlığında** toplanan **il özel güvenlik komisyonunun** denetimine tabidir (5188 m.4).
 
 Sınavlarda özel güvenlik görevlisi kimi zaman "özel kolluk" örnekleri arasında anılır; ancak bilinmesi gereken asıl nokta şudur: özel güvenlik görevlisi **kamu görevlisi değildir**, genel kolluğun yetkilerini kullanamaz ve olayın büyümesi hâlinde derhâl genel kolluğa haber vermek zorundadır.
 
@@ -131,17 +131,18 @@ Polis amiri ve polis memuru yetiştirme görevi **Polis Akademisi Başkanlığı
 | 6 | 3. sınıf emniyet müdürü |
 | 7 | 2. sınıf emniyet müdürü |
 | 8 | 1. sınıf emniyet müdürü |
+| 9 | Sınıf üstü emniyet müdürü |
 
 Bu tabloda iki ince nokta sınavlarda sıkça sınanır:
 
-1. **Emniyet müdürü rütbesi dört sınıftır** ve sınıf numarası **büyüdükçe rütbe küçülür.** En alt emniyet müdürü rütbesi 4. sınıf, en üstü 1. sınıftır. Emniyet amirinin bir üst rütbesi bu nedenle "1. sınıf emniyet müdürü" değil, **4. sınıf emniyet müdürüdür.**
+1. **Sınıflı emniyet müdürü rütbesi dört sınıftır** ve sınıf numarası **büyüdükçe rütbe küçülür.** En alt emniyet müdürü rütbesi 4. sınıftır; 1. sınıf emniyet müdürünün üstünde ise en üst rütbe olan **sınıf üstü emniyet müdürü** bulunur (3201 m.55). Emniyet amirinin bir üst rütbesi bu nedenle "1. sınıf emniyet müdürü" değil, **4. sınıf emniyet müdürüdür.**
 2. **Polis memuru** bir amir rütbesi değildir; amir rütbelerinin altında görev yapan meslek personelidir. "Komiser yardımcısının bir alt rütbesi nedir?" türü sorularda dikkatli olun: amir rütbeleri komiser yardımcısıyla başlar.
 
 Polis amirleri, ilk amirlik rütbesine Polis Akademisi'nin amir yetiştiren programlarından mezun olarak ya da kanunda öngörülen şartları taşıyıp gerekli eğitimi tamamlayan polis memurları arasından yükselebilir. Terfi için rütbede bekleme süresi, sicil ve kurul değerlendirmeleri gibi şartlar kanunda ayrıntılı olarak sayılmıştır. Bir rütbede belirli bir süre bekleme, ardından ilgili kurulun değerlendirmesiyle bir üst rütbeye yükselme mantığı, polisin hiyerarşik ve disiplinli bir örgüt olduğunu gösterir.
 
 ### Çarşı ve mahalle bekçileri
 
-**Çarşı ve mahalle bekçileri**, **Emniyet Genel Müdürlüğü** bünyesinde, polisle birlikte **önleyici** kolluk hizmeti yürüten personeldir. Görev ve yetkileri **7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu** ile düzenlenmiştir. Bekçiler, görev alanlarında **devriye ve gözetim** yaparak suç işlenmesini önlemeye, kamu düzenini bozan durumları tespit edip ilgili birimlere bildirmeye ve kanunda sayılan sınırlı yetkileri kullanmaya yetkilidir. Kanunda sayılan yetkiler arasında; kimlik sorma, makul sebebin varlığı hâlinde durdurma, suçüstü hâlinde yakalama, kişilerin üzerinde veya aracında silah veya tehlikeli eşya bulunduğu şüphesiyle dışarıdan el ile kontrol gibi tedbirler yer alır. Bekçinin yetkileri polisinkinden **dardır**; örneğin bir soruşturmayı yürütmek ya da şüpheliden ifade almak gibi adli işlemler bekçinin görevi değildir.
+**Çarşı ve mahalle bekçileri**, genel kolluk kuvvetlerine yardımcı olmak üzere **emniyet ve jandarma teşkilatları bünyesinde** istihdam edilen silahlı bir kolluktur ve **önleyici** kolluk hizmeti yürütür (7245 m.2; jandarma bünyesindeki istihdama ilişkin hükümler 7533 sayılı Kanun ile 2024'te eklenmiştir). Görev ve yetkileri **7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu** ile düzenlenmiştir. Bekçiler, görev alanlarında **devriye ve gözetim** yaparak suç işlenmesini önlemeye, kamu düzenini bozan durumları tespit edip ilgili birimlere bildirmeye ve kanunda sayılan sınırlı yetkileri kullanmaya yetkilidir. Kanunda sayılan yetkiler arasında; kimlik sorma, makul sebebin varlığı hâlinde durdurma, suçüstü hâlinde yakalama, kişilerin üzerinde veya aracında silah veya tehlikeli eşya bulunduğu şüphesiyle dışarıdan el ile kontrol gibi tedbirler yer alır. Bekçinin yetkileri polisinkinden **dardır**; örneğin bir soruşturmayı yürütmek ya da şüpheliden ifade almak gibi adli işlemler bekçinin görevi değildir.
 
 :::ornek Örnek 2 — Rütbe sıralaması
 Emniyet amiri rütbesinde bulunan Ayşe Hanım, terfi şartlarını taşıyarak bir üst rütbeye yükselmiştir.
@@ -154,35 +155,37 @@ C) 4. sınıf emniyet müdürü
 D) 2. sınıf emniyet müdürü
 E) Komiser
 ---
-3201 sayılı Kanun m.55'e göre emniyet amiri rütbesinden sonra emniyet müdürlüğü rütbeleri başlar ve bu rütbeler **4. sınıftan 1. sınıfa doğru** yükselir. Dolayısıyla emniyet amirinin bir üst rütbesi **4. sınıf emniyet müdürüdür.** A ve E seçeneklerindeki başkomiser ve komiser, emniyet amirinin **altındaki** rütbelerdir. B ve D ise emniyet müdürlüğü rütbelerinin üst basamaklarıdır; sınıf numarası büyük olanın daha düşük rütbe olduğu unutulursa bu seçeneklere kayılır. **Doğru cevap: C.**
+3201 sayılı Kanun m.55'e göre emniyet amiri rütbesinden sonra emniyet müdürlüğü rütbeleri başlar ve bu rütbeler **4. sınıftan 1. sınıfa doğru** yükselir; en üstte **sınıf üstü emniyet müdürü** yer alır. Dolayısıyla emniyet amirinin bir üst rütbesi **4. sınıf emniyet müdürüdür.** A ve E seçeneklerindeki başkomiser ve komiser, emniyet amirinin **altındaki** rütbelerdir. B ve D ise emniyet müdürlüğü rütbelerinin üst basamaklarıdır; sınıf numarası büyük olanın daha düşük rütbe olduğu unutulursa bu seçeneklere kayılır. **Doğru cevap: C.**
 :::
 
-**Sınav ipucu:** Rütbe sıralamasında emniyet amiri rütbelerinin (komiser yardımcısından emniyet amirine) ve emniyet müdürlüğü rütbelerinin (dördüncü sınıftan birinci sınıfa) yönünü karıştırmayın; bekçilerin 7245 sayılı Kanun ile düzenlendiğini hatırlayın.
+**Sınav ipucu:** Rütbe sıralamasında emniyet amiri rütbelerinin (komiser yardımcısından emniyet amirine) ve emniyet müdürlüğü rütbelerinin (dördüncü sınıftan birinci sınıfa, en üstte sınıf üstü) yönünü karıştırmayın; bekçilerin 7245 sayılı Kanun ile düzenlendiğini hatırlayın.
 
 ## 4. Jandarma Genel Komutanlığı
 
 ### Niteliği ve bağlılığı
 
-**2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu'nun 3. maddesine** göre Jandarma Genel Komutanlığı; emniyet ve asayiş ile kamu düzeninin korunması ve kanunlarla verilen diğer görevleri yerine getiren **silahlı ve askerî nitelikte genel kolluk kuvvetidir.** Bu tanımdaki üç kavram ayrı ayrı önemlidir:
+**2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu'nun 3. maddesine** göre Türkiye Cumhuriyeti Jandarması; emniyet ve asayiş ile kamu düzeninin korunmasını sağlayan ve diğer kanunların ve Cumhurbaşkanlığı kararnamelerinin verdiği görevleri yerine getiren **silahlı genel kolluk kuvvetidir.** Bu tanımdaki iki kavram ayrı ayrı önemlidir:
 
 - **Silahlı:** Personel görevini silahlı olarak yapar.
-- **Askerî nitelikte:** Personel askerî rütbe taşır (er-erbaş, uzman jandarma, astsubay, subay) ve askerî disipline tabidir.
 - **Genel kolluk:** Sorumluluk bölgesinde her türlü asayiş olayına müdahale eder.
+
+2016 öncesindeki tanımda yer alan "askerî" nitelendirmesi, 668 sayılı KHK ile yapılan değişiklikle m.3'teki tanımdan çıkarılmıştır. Bununla birlikte jandarma personeli askerî rütbe taşır (er-erbaş, uzman jandarma, astsubay, subay) ve askerî disiplin mevzuatına tabidir; ancak sınavda Kanun'daki tanım sorulduğunda doğru ifade "silahlı genel kolluk kuvveti"dir.
 
 **Bağlılık bakımından** jandarma, 2016 yılında yapılan düzenlemeyle (668 sayılı Kanun Hükmünde Kararname ve onu kanunlaştıran düzenleme) Türk Silahlı Kuvvetleriyle organik bağı kesilerek **doğrudan İçişleri Bakanlığına** bağlanmıştır. Bu tarihten önce jandarma, kolluk görevleri bakımından İçişleri Bakanlığına, eğitim ve askerî görevler bakımından ise Genelkurmay Başkanlığına bağlı ikili bir yapıdaydı. Sınav sorularında "2016'daki düzenlemeyle jandarma hangi bakanlığa bağlandı?" sorusunun cevabı **İçişleri Bakanlığıdır**; "Adalet" veya "Millî Savunma" seçenekleri çeldiricidir.
 
 ### Görevleri
 
-2803 sayılı Kanun'un **7. maddesi**, jandarmanın görevlerini dört grupta toplar:
+2803 sayılı Kanun'un **7. maddesi**, jandarmanın görevlerini **üç grupta** toplar: mülki, adli ve askerî görevler.
 
 | Görev grubu | İçeriği ve örnekler |
 |---|---|
-| Mülki görevler | Emniyet ve asayişi sağlamak, suç işlenmesini önlemek, kaçakçılığı men etmek, kamu düzenini korumak (ör. kırsalda devriye, köy yollarında trafik denetimi) |
-| Adli görevler | İşlenmiş suçlarla ilgili olarak Cumhuriyet savcısı adına adli işlemleri yürütmek (delil toplama, şüpheliyi yakalama, tutanak düzenleme) |
-| Askerî görevler | Askerî kanun ve nizamlarla verilen görevler ile kanunda öngörülen hâllerde askerî hizmetler |
-| Diğer görevler | Kanunlarla verilen diğer görevler (ör. ceza infaz kurumlarının dış koruması) |
+| Mülki görevler | Emniyet ve asayiş ile kamu düzenini sağlamak, korumak ve kollamak; kaçakçılığı men, takip ve tahkik etmek; suç işlenmesini önlemek; **ceza infaz kurumları ve tutukevlerinin dış korunmasını yapmak**; adli ve askerî görevler dışında kalan, diğer kanun ve nizamlarla verilen görevleri yapmak (ör. kırsalda devriye, köy yollarında trafik denetimi) |
+| Adli görevler | İşlenmiş suçlarla ilgili olarak kanunlarda belirtilen işlemleri yapmak ve adli hizmetleri yerine getirmek (delil toplama, şüpheliyi yakalama, tutanak düzenleme) |
+| Askerî görevler | Kanunlarla ve Cumhurbaşkanlığı kararnameleriyle verilen askerî hizmetleri yerine getirmek |
 
-**Ceza infaz kurumlarının dış güvenliği** jandarmanın, iç güvenliği ise Adalet Bakanlığına bağlı infaz ve koruma memurlarının görevidir. Bu ayrım sınavlarda "iç güvenlik – dış güvenlik" çeldiricisiyle karşınıza çıkabilir.
+Kanun'da ayrı bir "diğer görevler" grubu yoktur; diğer kanunlarla verilen ve adli ya da askerî nitelik taşımayan görevler **mülki görevler** içinde sayılır.
+
+**Ceza infaz kurumlarının dış güvenliği** jandarmanın (mülki görev), iç güvenliği ise Adalet Bakanlığına bağlı infaz ve koruma memurlarının görevidir. Bu ayrım sınavlarda "iç güvenlik – dış güvenlik" çeldiricisiyle karşınıza çıkabilir.
 
 ### Görev ve sorumluluk alanı
 
@@ -197,11 +200,11 @@ Jandarmanın kuruluş yıldönümü **14 Haziran 1839** olarak kutlanır. Bu tar
 
 a) Bir köy yolunda trafik denetimi yaparak suç işlenmesini önlemek
 b) Kırsalda işlenen bir hırsızlık olayında savcı adına delil toplayıp şüpheliyi yakalamak
-c) Bir ceza infaz kurumunun dış korumasını sağlamak
+c) Kanunlarla ve Cumhurbaşkanlığı kararnameleriyle verilen askerî hizmetleri yerine getirmek
 
 1. Mülki görev
 2. Adli görev
-3. Diğer görevler (kanunlarla verilen)
+3. Askerî görev
 
 Doğru eşleştirme aşağıdakilerden hangisidir?
 
@@ -211,14 +214,14 @@ C) a-3, b-2, c-1
 D) a-2, b-3, c-1
 E) a-1, b-2, c-3
 ---
-Asayişi sağlamak ve suçu **önlemek** mülki (önleyici, idari) görevdir (a-1). İşlenmiş bir suçla ilgili olarak Cumhuriyet savcısı adına delil toplamak ve yakalama yapmak **adli** görevdir (b-2). Ceza infaz kurumlarının dış koruması tabloda **diğer görevler** grubunda örneklenmiştir (c-3). Ayrımın anahtarı zamandır: suç işlenmeden önceki faaliyet mülki, işlendikten sonraki faaliyet adlidir. A seçeneği bu iki grubu ters çevirir; diğerleri de en az iki eşleştirmede hatalıdır. **Doğru cevap: E.**
+Asayişi sağlamak ve suçu **önlemek** mülki (önleyici, idari) görevdir (a-1). İşlenmiş bir suçla ilgili olarak Cumhuriyet savcısı adına delil toplamak ve yakalama yapmak **adli** görevdir (b-2). Kanunlarla ve Cumhurbaşkanlığı kararnameleriyle verilen askerî hizmetler **askerî** görevdir (c-3). Ceza infaz kurumlarının dış korumasının da m.7'de **mülki** görevler arasında sayıldığını unutmayın; Kanun'da ayrı bir "diğer görevler" grubu yoktur. Ayrımın anahtarı zamandır: suç işlenmeden önceki faaliyet mülki, işlendikten sonraki faaliyet adlidir. A seçeneği bu iki grubu ters çevirir; diğerleri de en az iki eşleştirmede hatalıdır. **Doğru cevap: E.**
 :::
 
-**Sınav ipucu:** Jandarma tanımındaki üç anahtar kelime "silahlı, askerî nitelikte, genel kolluk"tur; 2016'dan beri doğrudan İçişleri Bakanlığına bağlıdır. Ceza infaz kurumlarında dış güvenlik jandarmanın, iç güvenlik infaz ve koruma memurlarınındır.
+**Sınav ipucu:** 2803 m.3'teki jandarma tanımının anahtar kelimeleri "silahlı" ve "genel kolluk"tur; 2016'dan beri doğrudan İçişleri Bakanlığına bağlıdır. Ceza infaz kurumlarında dış güvenlik jandarmanın, iç güvenlik infaz ve koruma memurlarınındır.
 
 ## 5. Sahil Güvenlik Komutanlığı
 
-**Sahil Güvenlik Komutanlığı**, **1982** yılında **2692 sayılı Sahil Güvenlik Komutanlığı Kanunu** ile kurulmuştur. Bugün **İçişleri Bakanlığına bağlı, silahlı ve askerî nitelikte genel kolluk kuvvetidir.** Jandarmada olduğu gibi Sahil Güvenlik de 2016 düzenlemeleriyle doğrudan İçişleri Bakanlığına bağlanmıştır.
+**Sahil Güvenlik Komutanlığı**, **1982** yılında **2692 sayılı Sahil Güvenlik Komutanlığı Kanunu** ile kurulmuştur. Bugün **İçişleri Bakanlığına bağlı, silahlı bir genel kolluk kuvvetidir** (2692 m.2); personeli askerî statüdedir. Jandarmada olduğu gibi Sahil Güvenlik de 2016 düzenlemeleriyle doğrudan İçişleri Bakanlığına bağlanmıştır.
 
 ### Görev alanı
 
@@ -373,9 +376,9 @@ Genel kolluk sorumluluk alanında **her türlü** asayiş ve güvenlik olayıyla
 | Kurum | Bağlılık ve nitelik | Dayanak ve görev alanı |
 |---|---|---|
 | Emniyet (polis) | İçişleri; sivil, silahlı genel kolluk | 10 Nisan 1845 kabul edilir; 3201 ve 2559 sayılı Kanunlar; belediye sınırları içi |
-| Jandarma | İçişleri (2016'dan beri doğrudan); silahlı ve askerî genel kolluk | 14 Haziran 1839 yıldönümü; 2803 sayılı Kanun; polis alanı dışı |
-| Sahil Güvenlik | İçişleri; silahlı ve askerî genel kolluk | 1982, 2692 sayılı Kanun; kıyılar, karasuları, iç sular |
-| Bekçiler | EGM bünyesinde önleyici personel | 7245 sayılı Kanun; mahalle ve çarşılar |
+| Jandarma | İçişleri (2016'dan beri doğrudan); silahlı genel kolluk (personeli askerî statüde) | 14 Haziran 1839 yıldönümü; 2803 sayılı Kanun; polis alanı dışı |
+| Sahil Güvenlik | İçişleri; silahlı genel kolluk (personeli askerî statüde) | 1982, 2692 sayılı Kanun; kıyılar, karasuları, iç sular |
+| Bekçiler | Emniyet ve jandarma teşkilatları bünyesinde silahlı, önleyici kolluk | 7245 sayılı Kanun; mahalle ve çarşılar |
 | Gümrük muhafaza | Ticaret Bakanlığı; özel kolluk | Gümrük bölgesi, kaçakçılık |
 | İnfaz koruma | Adalet Bakanlığı; özel kolluk | Ceza infaz kurumu içi |
 | Zabıta | Belediye; özel kolluk | 5393 m.51; belde düzeni |
@@ -384,7 +387,7 @@ Genel kolluk sorumluluk alanında **her türlü** asayiş ve güvenlik olayıyla
 :::akilda Akılda kalsın
 - **Üç genel kolluk, tek bakanlık:** Polis, Jandarma, Sahil Güvenlik → hepsi **İçişleri.**
 - **Şehir – kır – deniz:** Polis şehirde, jandarma polis alanı dışında, sahil güvenlik denizde.
-- **Rütbe merdiveni:** Komiser yardımcısı → komiser → başkomiser → emniyet amiri → 4. → 3. → 2. → 1. sınıf emniyet müdürü. "Sınıf numarası küçüldükçe rütbe büyür."
+- **Rütbe merdiveni:** Komiser yardımcısı → komiser → başkomiser → emniyet amiri → 4. → 3. → 2. → 1. sınıf emniyet müdürü → sınıf üstü emniyet müdürü. "Sınıf numarası küçüldükçe rütbe büyür."
 - **İş kimin?** Önleme → vali/kaymakam; suç sonrası → Cumhuriyet savcısı; özgürlüğü ağır kısıtlayan karar → hâkim.
 - **Başka bakanlığa bağlılar:** Gümrük muhafaza → Ticaret; infaz koruma → Adalet; TSK → Millî Savunma.
 :::
@@ -404,11 +407,11 @@ Genel kolluk sorumluluk alanında **her türlü** asayiş ve güvenlik olayıyla
 :::ornek Örnek 9 — Olumsuz kök
 Jandarma Genel Komutanlığı ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?
 
-A) Silahlı ve askerî nitelikte bir genel kolluk kuvvetidir.
+A) Silahlı bir genel kolluk kuvvetidir.
 B) İçişleri Bakanlığına bağlıdır.
 C) Kuruluş yıldönümü olarak 14 Haziran 1839 kabul edilir.
 D) Ceza infaz kurumlarının iç güvenliğini sağlamakla görevlidir.
-E) Görevleri mülki, adli, askerî ve diğer görevler olarak gruplandırılır.
+E) Görevleri mülki, adli ve askerî görevler olarak gruplandırılır.
 ---
 Ceza infaz kurumlarının **iç** güvenliği Adalet Bakanlığına bağlı infaz ve koruma memurlarının görevidir; jandarma kural olarak kurumların **dış** güvenliğini sağlar. Diğer ifadeler 2803 sayılı Kanun (m.3 ve m.7) ve tarihsel bilgilerle uyumludur. **Doğru cevap: D.**
 :::
