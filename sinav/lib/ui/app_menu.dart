@@ -20,6 +20,7 @@ import '../core/quick_answer.dart';
 import '../core/kolluk_sozluk.dart';
 import '../core/search.dart';
 import '../core/search_suggest.dart';
+import '../core/search_worker.dart';
 import '../core/vocab.dart';
 import '../l10n/l10n.dart';
 import 'ai_screens.dart';
@@ -230,24 +231,13 @@ List<MenuGroup> appMenu(BuildContext context) {
 // Arama dizini
 // ---------------------------------------------------------------------------
 
-/// İçerik dizini bir kez kurulur (10.000+ soru); notlar her aramada eklenir.
-List<SearchEntry>? _contentIndex;
-
-List<SearchEntry> _content() => _contentIndex ??= [
-      for (final e in Content.exams) SearchEntry(SearchKind.exam, e.name, subtitle: tr(e.detail), keywords: '${e.group} ${tr(e.group)} ${e.id} ${Content.regionNames[e.region] ?? ''}', ref: e, boost: 2),
-      for (final s in Content.subjects)
-        for (final t in s.topics) ...[
-          SearchEntry(SearchKind.topic, t.title, subtitle: s.name, keywords: t.mustKnow.join(' '), ref: t, boost: 1),
-          for (final h in t.haps) SearchEntry(SearchKind.hap, h.front, subtitle: '${s.name} · ${t.title}', keywords: h.back, ref: (t, h)),
-          for (final q in t.questions) SearchEntry(SearchKind.question, q.text, subtitle: '${s.name} · ${t.title}', keywords: q.options.join(' '), ref: q, boost: -1),
-        ],
-    ];
-
+/// Ekranın kendi küçük dizini: özellikler, notlar ve sınavlar. Konu, hap ve
+/// soru bankası (229.000+ kayıt) arka plandaki [SearchWorker] dizininde aranır.
 List<SearchEntry> searchIndex(BuildContext context) => [
       for (final g in appMenu(context))
         for (final m in g.items) SearchEntry(SearchKind.feature, m.title, subtitle: m.subtitle, keywords: '${g.title} ${m.keywords}', ref: m, boost: 3),
       for (final n in Library.instance.notes) SearchEntry(SearchKind.note, n.title, subtitle: n.file, keywords: n.body.length > 4000 ? n.body.substring(0, 4000) : n.body, ref: n),
-      ..._content(),
+      for (final e in Content.exams) SearchEntry(SearchKind.exam, e.name, subtitle: tr(e.detail), keywords: '${e.group} ${tr(e.group)} ${e.id} ${Content.regionNames[e.region] ?? ''}', ref: e, boost: 2),
     ];
 
 void openSearchResult(BuildContext context, SearchEntry e) {
@@ -635,16 +625,54 @@ class _SearchScreenState extends State<SearchScreen> {
     super.dispose();
   }
 
+  // Son aramanın numarası: eski sorguların geç gelen sonucu yok sayılır.
+  int _gen = 0;
+
+  /// Soru bankası dizini henüz hazırlanıyorsa (uygulama yeni açıldıysa) true.
+  bool _waiting = false;
+
   void _run() {
-    final r = runSearch(_index!, _q.text, perKind: 8, limit: 48);
-    final quick = quickAnswer(_q.text);
-    final sugs = _s.suggest(_q.text, limit: 8);
-    setState(() {
-      _results = r;
+    final text = _q.text;
+    final gen = ++_gen;
+    final words = searchWords(text);
+    final local = [for (final e in runSearch(_index!, text, perKind: 8, limit: 48)) (e, e.score(words) ?? 0)];
+    final sugs = _s.suggest(text, limit: 8);
+    final worker = SearchWorker.instance;
+    void show(List<(SearchEntry, double)> hits, QuickAnswer? quick) {
+      final all = [...local, ...hits]..sort((a, b) => b.$2.compareTo(a.$2));
+      _results = [for (final (e, _) in all.take(48)) e];
       _quick = quick;
       _sugs = sugs;
-      _ghost = SearchSuggest.completionOf(_q.text, sugs);
+      _ghost = SearchSuggest.completionOf(text, sugs);
       _sel = 0;
+    }
+
+    if (words.isEmpty) {
+      setState(() {
+        _waiting = false;
+        show(const [], null);
+      });
+      return;
+    }
+    // Dizin hazırsa sonuç milisaniyeler içinde gelir; ekran o zaman bir kez
+    // yenilenir (titreme olmaz). Hazır değilse yerel sonuçlar hemen gösterilir.
+    if (!worker.ready) {
+      setState(() {
+        _waiting = true;
+        show(const [], null);
+      });
+    } else {
+      setState(() {
+        _sugs = sugs;
+        _ghost = SearchSuggest.completionOf(text, sugs);
+      });
+    }
+    worker.search(text, perKind: 8, limit: 48).then((r) {
+      if (!mounted || gen != _gen) return;
+      setState(() {
+        _waiting = false;
+        show(r.hits, r.quick);
+      });
     });
   }
 
@@ -903,7 +931,7 @@ class _SearchScreenState extends State<SearchScreen> {
       ),
       body: empty
           ? _start()
-          : _results.isEmpty && _quick == null && _sugs.isEmpty
+          : _results.isEmpty && _quick == null && _sugs.isEmpty && !_waiting
               ? Center(
                   child: Padding(
                     padding: const EdgeInsets.all(24),
@@ -917,6 +945,15 @@ class _SearchScreenState extends State<SearchScreen> {
                     for (final s in _sugs.take(_results.isEmpty ? 8 : 5)) _sugRow(s),
                     Divider(color: c.line, height: 12),
                   ],
+                  if (_waiting)
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 10, 16, 6),
+                      child: Row(children: [
+                        const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2)),
+                        const SizedBox(width: 10),
+                        Expanded(child: Text(tr('Soru bankası hazırlanıyor…'), style: TextStyle(color: c.sub))),
+                      ]),
+                    ),
                   if (_quick case final q?)
                     Padding(
                       padding: const EdgeInsets.fromLTRB(8, 12, 8, 4),
