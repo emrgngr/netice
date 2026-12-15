@@ -2,7 +2,7 @@
  "_not": "OTOMATİK ÇEVİRİ (Azerbaijani (Latin script)): python3 tool/sinav_video/senaryo_cevir.py az. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
   "bolum": "BÖLMƏ {0}",
-  "kapak_alt": "Təqdimat və istifadə bələdçisi",
+  "kapak_alt": "Tanıtım və istifadə bələdçisi",
   "kapak_rozet": "200.000+ SUAL",
   "slogan": "Oxu. Həll et. Neticeni gör.",
   "maddeler": [
@@ -21,7 +21,7 @@
    "qismən",
    "yoxdur"
   ],
-  "_kaynak": "e12c183a57"
+  "_kaynak": "91694b0a99"
  },
  "kisa": [
   {
@@ -29,7 +29,7 @@
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "200.000+ SUAL.\nBÜTÜN İMTAHANLAR.",
-   "metin": "Otuz yeddi mindən çox sual, dörd yüzdən çox mövzu; Türkiyənin və dünyanın imtahanları bir tətbiqdə: Netice Sınav.",
+   "metin": "İki yüz mindən çox sual, dörd yüz doxsandan çox mövzu; Türkiyənin və dünyanın imtahanları tək tətbiqdə: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -38,7 +38,7 @@
       372,
       570
      ],
-     "kelime": "bir tətbiqdə",
+     "kelime": "tək",
      "yazi": "Hamısı bir yerdə",
      "kutu_pc": [
       396,
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "39819880c2"
+   "_kaynak": "eda69deec1"
   },
   {
    "id": "k_ozet",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Netice Sınav'a xoş gəldin. Bu videoda tətbiqi əvvəldən sona, bölmə-bölmə tanıyacaqsan. Dövlət qulluqçuları seçmə imtahanından liseylərə keçid sisteminə, xarici dil bilik səviyyəsini müəyyənləşdirmə imtahanından polis və hərbi imtahanlara, beynəlxalq dil və universitet imtahanlarına qədər; otuz yeddi mindən çox sualla hazırlığın üçün lazım olan hər şey tək tətbiqdədir.",
-     "_kaynak": "acf0675f87"
+     "metin": "Netice Sınav'a xoş gəldin. Bu videoda tətbiqi əvvəldən sona, bölmə-bölmə tanıyacaqsan. KPSS, yəni Kamu Personeli Seçmə İmtahanından LGS, yəni Liselərə Keçid Sistemindən, YDS, yəni Xarici Dil Bilik Səviyyəsini Müəyyənetmə İmtahanından polis və hərbi imtahanlara, beynəlxalq dil və universitet imtahanlarına qədər; iki yüz mindən çox sualla hazırlığın üçün lazım olan hər şey tək tətbiqdədir.",
+     "_kaynak": "dd095af8a8"
     },
     {
      "id": "d_vaat",
@@ -478,11 +478,11 @@
      "baslik": "490+ mövzu, 200.000-dən çox sual",
      "maddeler": [
       "93.800+ orijinal və 108.300+ açıq mənbəli sual",
-      "Müəllimlik: Akademiyaya Giriş İmtahanı və 25 sahə bilgisi branşı",
+      "Müəllimlik: Akademiyaya Giriş İmtahanı və 25 ixtisas",
       "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "Xarici dil imtahanında 23 dil"
      ],
-     "metin": "Sual bankı otuz yeddi mini keçdi; on yeddi mindən çox orijinal sualın yanında açıq lisenziyalı mənbələrdən iyirmi mindən çox sual var. LGS, yəni Liselərə Keçid Sistemi üçün Fen Bilimleri, İnkılap Tarihi və Din Kültürü; müəllim namizədləri üçün Milli Eğitim Bakanlığı Akademiyaya Giriş İmtahanı və iyirmi beş ÖABT sahə bilgisi testinin hamısı gəldi. Xarici dil səviyyəni müəyyənləşdirmə imtahanı YDS-də iyirmi üç dil var.",
+     "metin": "Sual bankı iki yüz mini keçdi; doxsan üç min səkkiz yüzdən çox orijinal sualın yanında açıq lisenziyalı mənbələrdən yüz səkkiz min üç yüzdən çox sual var. LGS üçün Fen Bilimleri, İnkılap Tarihi və Din Kültürü; müəllim namizədləri üçün Milli Eğitim Bakanlığı Akademiye Giriş Sınavı və iyirmi beş Öğretmenlik Alan Bilgisi Testi ixtisasının hamısı gəldi. YDS-də iyirmi üç dil var.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "2988c6c40d"
+     "_kaynak": "7cbefe737d"
     },
     {
      "id": "d_ozet",
@@ -733,6 +733,20 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sure_uyari",
+     "tur": "ekran",
+     "ekran": "tel_98_sure_uyarilari",
+     "ekran_pc": "pc_98_sure_uyarilari",
+     "baslik": "Vaxt xəbərdarlıq melodiyaları",
+     "maddeler": [
+      "10, 5 və 1 dəqiqə qalanda xəbərdarlıq",
+      "Vaxt bitəndə qısa melodiya",
+      "8 melodiya, səs və titrəyiş ayarı"
+     ],
+     "metin": "Vaxtlı denəmədə vaxtı idarə etmək asanlaşdı. On, beş və bir dəqiqə qalanda, vaxt bitəndə də qısa bir melodiya çalır; ekranda qalan vaxt kartı görünür. Profildə Vaxt xəbərdarlıqları bölməsindən səkkiz melodiyadan birini seç, səsi və titrəyişi tənzimlə.",
+     "_kaynak": "a11971ad81"
     },
     {
      "id": "d_serit",
@@ -1084,8 +1098,8 @@
   },
   {
    "id": "duello",
-   "baslik": "Dostunla duel",
-   "_kaynak": "44fae771e1",
+   "baslik": "Dostunla duel və canlı yarış",
+   "_kaynak": "c0326ebbf0",
    "sahneler": [
     {
      "id": "d_duello",
@@ -1135,6 +1149,38 @@
      ],
      "ekran_pc": "pc_11_duello",
      "_kaynak": "89b5d1e80e"
+    },
+    {
+     "id": "d_canli_yarisma",
+     "tur": "ekran",
+     "ekran": "tel_97_canli_yarisma",
+     "ekran_pc": "pc_97_canli_yarisma",
+     "ekran2": "tel_97b_yarisma_oda",
+     "ekran2_pc": "pc_97b_yarisma_oda",
+     "baslik": "Dostlarınla canlı yarış",
+     "maddeler": [
+      "İmtahanı, dərsi və sual sayını seç",
+      "QR kodu oxudan qoşulur, tətbiq lazım deyil",
+      "Eyni Wi-Fi-da, internetsiz",
+      "100 nəfərə qədər"
+     ],
+     "metin": "Eyni mühitdəki dostlarınla canlı yarış da qura bilərsən. İmtahanı, dərsi, çətinliyi və sual sayını seç; bir yarış otağı açılır. Dostların QR kodu telefon kamerası ilə oxudur, ləqəbini seçib brauzerdən qoşulur; tətbiq yükləmələri lazım deyil. Eyni Wi-Fi-da, internetsiz işləyir.",
+     "_kaynak": "0a4ba01f81"
+    },
+    {
+     "id": "d_yarisma_siralama",
+     "tur": "ekran",
+     "ekran": "tel_97c_yarisma_siralama",
+     "ekran_pc": "pc_97c_yarisma_siralama",
+     "baslik": "Sürətli və düzgün olan qazanır",
+     "maddeler": [
+      "Suallar hamıya eyni anda",
+      "Düzgün və sürətli cavab çox xal",
+      "Seriya xalı",
+      "Hər sualdan sonra sıralama, sonda kürsü"
+     ],
+     "metin": "Suallar hamının ekranına eyni anda gəlir. Düzgün və sürətli cavab çox xal alır, ardıcıl düzgün cavablar seriya xalı qazandırır. Hər sualdan sonra düzgün cavab və canlı sıralama görünür; yarışın sonunda kürsüyə çıxanlar bəlli olur.",
+     "_kaynak": "49ec83485a"
     }
    ]
   },
@@ -1195,9 +1241,26 @@
   },
   {
    "id": "guvenlik",
-   "baslik": "Təhlükəsizlik və Hərbi",
-   "_kaynak": "24c315f01a",
+   "baslik": "Netice Kolluk",
+   "_kaynak": "8a2d4be4f6",
    "sahneler": [
+    {
+     "id": "d_kolluk_bolum",
+     "tur": "ekran",
+     "ekran": "tel_96_netice_kolluk",
+     "ekran_pc": "pc_96_netice_kolluk",
+     "ekran2": "tel_96b_kolluk_mevzuat",
+     "ekran2_pc": "pc_96b_kolluk_mevzuat",
+     "baslik": "Netice Kolluk: hər şey tək yerdə",
+     "maddeler": [
+      "Menyuda ayrıca kateqoriya",
+      "Vəzifənə görə hazırlıq yolu",
+      "Mevzuat, dərs izahı, hap bilgi, sual bankı",
+      "72 terminlik kolluk lüğəti"
+     ],
+     "metin": "Menyunun ən üstündə artıq üç kateqoriya var: Milli imtahanlar, Beynəlxalq imtahanlar və Netice Kolluk. Netice Kolluk; polis, jandarma, sahil mühafizəsi, gözətçi, xüsusi mühafizə, hərbi personal, gömrük mühafizəsi və cəzaçəkmə müəssisələrinin mühafizəsi üçün kolluğu maraqlandıran hər şeyi tək yerdə toplayır. Vəzifəni seç, sənə uyğun bir hazırlıq yolu çıxsın. Mevzuat bölməsində qanun, yönetmelik və yönergələr rəsmi mətn bağlantısı ilə; dərs izahları, hap bilgilər, yeddi min səkkiz yüzdən çox və daim böyüyən sual bankı və dayaq maddəli lüğət yan-yanadır.",
+     "_kaynak": "0d176e0655"
+    },
     {
      "id": "d_guv_merkez",
      "tur": "ekran",
@@ -1205,8 +1268,8 @@
      "ekran2": "tel_71_guvenlik_sinavlari",
      "ekran_pc": "pc_70_guvenlik_merkezi",
      "ekran2_pc": "pc_71_guvenlik_sinavlari",
-     "baslik": "Hüquq-mühafizə və hərbi personal mərkəzi",
-     "metin": "Yeni Təhlükəsizlik və Hərbi bölməsi; polis, jandarma, sahil mühafizəsi və Türk Silahlı Qüvvələri personalı və namizədləri üçündür. Polis Akademiyası, polis məktəbləri, komissar köməkçiliyi və rütbə yüksəlişi, xüsusi əməliyyat, gözətçilik, Jandarma və Sahil Mühafizəsi Akademiyası, gizir və mütəxəssis çavuş, Milli Müdafiə Universiteti, gömrük mühafizəsi, icra mühafizəsi, xüsusi mühafizə, yanğınsöndürmə və missiya mühafizəsi vəzifələri buradadır.",
+     "baslik": "Kolluq və hərbi personal mərkəzi",
+     "metin": "Netice Kolluk; polis, jandarma, sahil mühafizəsi və Türk Silahlı Qüvvələri personalı ilə namizədləri üçündür. Polis Akademisi, polis məktəbləri, komiser yardımçılığı və rütbə yüksəlişi, xüsusi əməliyyat, gözətçilik, Jandarma və Sahil Mühafizəsi Akademiyası, astsubay və mütəxəssis çavuş, Milli Müdafiə Universiteti, gömrük mühafizəsi, cəzaçəkmə müəssisələrinin mühafizəsi, xüsusi mühafizə, yanğınsöndürmə və missiya mühafizəsi vəzifələri burada.",
      "isaretler": [
       {
        "kutu": [
@@ -1215,7 +1278,7 @@
         374,
         272
        ],
-       "kelime": "Yeni",
+       "kelime": "Netice Kolluk",
        "yazi": "Namizədlər və personal",
        "kutu_pc": [
         207,
@@ -1231,7 +1294,7 @@
         374,
         560
        ],
-       "kelime": "Polis Akademiyası",
+       "kelime": "Polis Akademisi",
        "yazi": "Təhlükəsizlik imtahanları",
        "ekran2": true,
        "kutu_pc": [
@@ -1242,7 +1305,7 @@
        ]
       }
      ],
-     "_kaynak": "d3a6283ccf"
+     "_kaynak": "d7c241f104"
     },
     {
      "id": "d_guv_dersler",
@@ -1773,8 +1836,8 @@
       "Vətəndaşlıq sualları, müəllif hüququsuz ədəbi mətnlər",
       "Hər sualda mənbə və lisenziya"
      ],
-     "metin": "On yeddi mindən çox sual bizim yazdığımız orijinal suallardır. Bunlara kommersiya istifadəsinə icazə verən açıq lisenziyalı mənbələrdən riyaziyyat məsələləri, iyirmi dildə tərcümə cümlələri, Amerika vətəndaşlıq sualları və müəllif hüququsuz ədəbi mətnlər əlavə edildi. Hər sualda mənbə və lisenziya yazılır.",
-     "_kaynak": "d954fb6a2d"
+     "metin": "Doxsan üç min səkkiz yüzdən çox sual bizim yazdığımız orijinal suallardır. Bunlara kommersiya istifadəsinə icazə verən açıq lisenziyalı mənbələrdən riyaziyyat məsələləri, iyirmi dildə tərcümə cümlələri, Amerika vətəndaşlıq sualları və müəllif hüququ olmayan ədəbi mətnlər əlavə edildi. Hər sualda mənbə və lisenziya yazılır.",
+     "_kaynak": "6d205bb558"
     }
    ]
   },

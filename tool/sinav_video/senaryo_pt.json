@@ -1,14 +1,14 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (Brazilian Portuguese): python3 tool/sinav_video/senaryo_cevir.py pt. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "CAPÍTULO {0}",
-  "kapak_alt": "Apresentação e guia de uso",
-  "kapak_rozet": "MAIS DE 200.000 QUESTÕES",
+  "bolum": "SEÇÃO {0}",
+  "kapak_alt": "Guia de apresentação e uso",
+  "kapak_rozet": "200.000+ QUESTÕES",
   "slogan": "Leia. Resolva. Veja o resultado.",
   "maddeler": [
    "Baixe grátis",
-   "Sem criar conta",
-   "Dados no seu aparelho"
+   "Sem precisar de conta",
+   "Seus dados no aparelho"
   ],
   "kars_sutunlar": [
    "Netice Sınav",
@@ -21,15 +21,15 @@
    "em parte",
    "não tem"
   ],
-  "_kaynak": "e12c183a57"
+  "_kaynak": "91694b0a99"
  },
  "kisa": [
   {
    "id": "k_kanca",
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
-   "manset": "MAIS DE 200.000 QUESTÕES.\nTODOS OS EXAMES.",
-   "metin": "Mais de trinta e sete mil questões, mais de quatrocentos tópicos; os exames da Turquia e do mundo em um único aplicativo: Netice Sınav.",
+   "manset": "200.000+ QUESTÕES.\nTODOS OS EXAMES.",
+   "metin": "Mais de duzentas mil questões, mais de quatrocentos e noventa tópicos; os exames da Turquia e do mundo em um único app: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "39819880c2"
+   "_kaynak": "eda69deec1"
   },
   {
    "id": "k_ozet",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Boas-vindas ao Netice Sınav. Neste vídeo você vai conhecer o app do começo ao fim, seção por seção. Do Exame de Seleção de Servidores Públicos ao Sistema de Ingresso no Ensino Médio, do Exame de Nível de Língua Estrangeira às provas policiais e militares, até as provas internacionais de idiomas e de universidades; com mais de trinta e sete mil questões, tudo o que você precisa para se preparar está em um só app.",
-     "_kaynak": "acf0675f87"
+     "metin": "Boas-vindas ao Netice Sınav. Neste vídeo você vai conhecer o app do começo ao fim, seção por seção. Do KPSS, o exame para servidores públicos, ao LGS, a prova de acesso ao ensino médio, do YDS, o exame de nível de língua estrangeira, aos concursos policiais e militares, e até exames internacionais de idiomas e de universidade: com mais de duzentas mil questões, tudo de que você precisa para se preparar está em um único app.",
+     "_kaynak": "dd095af8a8"
     },
     {
      "id": "d_vaat",
@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "Mais de 490 tópicos, mais de 200.000 questões",
+     "baslik": "490+ tópicos, mais de 200.000 questões",
      "maddeler": [
-      "Mais de 93.800 questões originais e mais de 108.300 de código aberto",
-      "Magistério: Exame de Ingresso à Academia e 25 disciplinas de área",
-      "LGS: Ciências, História da Revolução, Cultura Religiosa",
-      "23 idiomas no exame de língua estrangeira"
+      "93.800+ originais e 108.300+ de fontes abertas",
+      "Magistério: exame da Academia e 25 matérias",
+      "LGS: Ciências, História da Revolução, Religião",
+      "23 idiomas no exame de língua"
      ],
-     "metin": "O banco de questões passou de trinta e sete mil; além de mais de dezessete mil questões originais, há mais de vinte mil questões de fontes de licença aberta. Para o LGS, o exame de acesso aos liceus, chegaram Ciências, História da Revolução e Cultura Religiosa; para futuros professores, o Exame de Ingresso à Academia do Ministério da Educação e todas as vinte e cinco disciplinas do Teste de Conhecimento da Área de Ensino. No exame de nível de língua estrangeira, são vinte e três idiomas.",
+     "metin": "O banco de questões passou de duzentas mil: além de mais de noventa e três mil e oitocentas questões originais, há mais de cento e oito mil e trezentas de fontes de licença aberta. Para o LGS chegaram Ciências, História da Revolução e Cultura Religiosa; para quem quer ser professor, o exame de ingresso da Academia do Ministério da Educação e todas as vinte e cinco matérias do teste de conhecimento da área de ensino. No YDS são vinte e três idiomas.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "2988c6c40d"
+     "_kaynak": "7cbefe737d"
     },
     {
      "id": "d_ozet",
@@ -733,6 +733,20 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sure_uyari",
+     "tur": "ekran",
+     "ekran": "tel_98_sure_uyarilari",
+     "ekran_pc": "pc_98_sure_uyarilari",
+     "baslik": "Melodias de alerta de tempo",
+     "maddeler": [
+      "Aviso aos 10, 5 e 1 minuto",
+      "Melodia curta ao fim do tempo",
+      "8 melodias, som e vibração"
+     ],
+     "metin": "Ficou mais fácil controlar o tempo no simulado cronometrado. Faltando dez, cinco e um minuto, e quando o tempo acaba, toca uma melodia curta; um cartão com o tempo restante aparece na tela. No Perfil, em Alertas de tempo, escolha uma de oito melodias e ajuste o som e a vibração.",
+     "_kaynak": "a11971ad81"
     },
     {
      "id": "d_serit",
@@ -1084,8 +1098,8 @@
   },
   {
    "id": "duello",
-   "baslik": "Duelo com seu amigo",
-   "_kaynak": "44fae771e1",
+   "baslik": "Duelo e competição ao vivo com amigos",
+   "_kaynak": "c0326ebbf0",
    "sahneler": [
     {
      "id": "d_duello",
@@ -1135,6 +1149,38 @@
      ],
      "ekran_pc": "pc_11_duello",
      "_kaynak": "89b5d1e80e"
+    },
+    {
+     "id": "d_canli_yarisma",
+     "tur": "ekran",
+     "ekran": "tel_97_canli_yarisma",
+     "ekran_pc": "pc_97_canli_yarisma",
+     "ekran2": "tel_97b_yarisma_oda",
+     "ekran2_pc": "pc_97b_yarisma_oda",
+     "baslik": "Competição ao vivo com os amigos",
+     "maddeler": [
+      "Escolha o exame, a matéria e o número de questões",
+      "Escaneou o QR code, entrou; sem app",
+      "No mesmo Wi-Fi, sem internet",
+      "Até 100 pessoas"
+     ],
+     "metin": "Você também pode montar uma competição ao vivo com os amigos que estão no mesmo lugar. Escolha o exame, a matéria, a dificuldade e o número de questões; uma sala de competição é aberta. Seus amigos escaneiam o QR code com a câmera do celular, escolhem um apelido e entram pelo navegador; não precisam instalar nada. Funciona no mesmo Wi-Fi, sem internet.",
+     "_kaynak": "0a4ba01f81"
+    },
+    {
+     "id": "d_yarisma_siralama",
+     "tur": "ekran",
+     "ekran": "tel_97c_yarisma_siralama",
+     "ekran_pc": "pc_97c_yarisma_siralama",
+     "baslik": "Quem é rápido e acerta vence",
+     "maddeler": [
+      "Questões para todos ao mesmo tempo",
+      "Certa e rápida vale mais pontos",
+      "Pontos de sequência",
+      "Ranking a cada questão, pódio no fim"
+     ],
+     "metin": "As questões aparecem na tela de todo mundo ao mesmo tempo. Resposta certa e rápida vale muitos pontos, e acertos seguidos dão pontos de sequência. Depois de cada questão aparecem a resposta certa e o ranking ao vivo; no fim da competição, descobre-se quem sobe ao pódio.",
+     "_kaynak": "49ec83485a"
     }
    ]
   },
@@ -1195,9 +1241,26 @@
   },
   {
    "id": "guvenlik",
-   "baslik": "Segurança e Militar",
-   "_kaynak": "24c315f01a",
+   "baslik": "Netice Kolluk",
+   "_kaynak": "8a2d4be4f6",
    "sahneler": [
+    {
+     "id": "d_kolluk_bolum",
+     "tur": "ekran",
+     "ekran": "tel_96_netice_kolluk",
+     "ekran_pc": "pc_96_netice_kolluk",
+     "ekran2": "tel_96b_kolluk_mevzuat",
+     "ekran2_pc": "pc_96b_kolluk_mevzuat",
+     "baslik": "Netice Kolluk: tudo em um só lugar",
+     "maddeler": [
+      "Categoria própria no menu",
+      "Caminho de estudo pela sua função",
+      "Mevzuat, aulas, hap bilgi, banco de questões",
+      "Glossário com 72 termos"
+     ],
+     "metin": "No topo do menu agora há três categorias: Exames nacionais, Exames internacionais e Netice Kolluk. O Netice Kolluk reúne em um só lugar tudo o que interessa às forças de segurança: polícia, gendarmaria, guarda costeira, vigia de bairro, segurança privada, pessoal militar, guarda aduaneira e agentes penitenciários. Escolha a sua função e surge um caminho de estudo feito para você. Na aba Mevzuat, leis, regulamentos e diretrizes vêm com link para o texto oficial; ao lado ficam as aulas, os hap bilgi, um banco com mais de sete mil e oitocentas questões, sempre crescendo, e um glossário com os artigos de base.",
+     "_kaynak": "0d176e0655"
+    },
     {
      "id": "d_guv_merkez",
      "tur": "ekran",
@@ -1206,7 +1269,7 @@
      "ekran_pc": "pc_70_guvenlik_merkezi",
      "ekran2_pc": "pc_71_guvenlik_sinavlari",
      "baslik": "Central de segurança e pessoal militar",
-     "metin": "A nova seção de Segurança e Militar é para policiais, gendarmes, guarda costeira e pessoal das Forças Armadas Turcas, além de candidatos. Academia de Polícia, escolas de polícia, comissário assistente e promoção de posto, operações especiais, vigia, Academia da Gendarmaria e da Guarda Costeira, subtenente e sargento especialista, Universidade de Defesa Nacional, guarda alfandegária, agente penitenciário, segurança privada, bombeiro e proteção de missões: tudo aqui.",
+     "metin": "O Netice Kolluk é para pessoal e candidatos da polícia, gendarmaria, guarda costeira e Forças Armadas Turcas. Academia de Polícia, escolas de polícia, comissário assistente e promoção de patente, operações especiais, vigia de bairro, Academia da Gendarmaria e da Guarda Costeira, subtenente e sargento especialista, Universidade de Defesa Nacional, guarda aduaneira, agentes penitenciários, segurança privada, bombeiros e proteção de missões: está tudo aqui.",
      "isaretler": [
       {
        "kutu": [
@@ -1215,7 +1278,7 @@
         374,
         272
        ],
-       "kelime": "nova",
+       "kelime": "Netice Kolluk",
        "yazi": "Candidatos e pessoal",
        "kutu_pc": [
         207,
@@ -1232,7 +1295,7 @@
         560
        ],
        "kelime": "Academia de Polícia",
-       "yazi": "Concursos de segurança",
+       "yazi": "Exames de segurança",
        "ekran2": true,
        "kutu_pc": [
         207,
@@ -1242,7 +1305,7 @@
        ]
       }
      ],
-     "_kaynak": "d3a6283ccf"
+     "_kaynak": "d7c241f104"
     },
     {
      "id": "d_guv_dersler",
@@ -1773,8 +1836,8 @@
       "Questões de cidadania, textos literários livres",
       "Fonte e licença em cada questão"
      ],
-     "metin": "Mais de dezessete mil questões são originais, escritas por nós. A elas foram somados, de fontes com licença aberta que permitem uso comercial, problemas de matemática, frases de tradução em vinte idiomas, questões de cidadania americana e textos literários em domínio público. Cada questão mostra a fonte e a licença.",
-     "_kaynak": "d954fb6a2d"
+     "metin": "Mais de noventa e três mil e oitocentas questões são originais, escritas por nós. A elas foram somados, de fontes de licença aberta que permitem uso comercial, problemas de matemática, frases de tradução em vinte idiomas, questões de cidadania americana e textos literários sem direitos autorais. Cada questão mostra a fonte e a licença.",
+     "_kaynak": "6d205bb558"
     }
    ]
   },
