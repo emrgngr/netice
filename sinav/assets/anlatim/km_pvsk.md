@@ -78,7 +78,7 @@ Durdurulan kişiye **durdurma sebebi bildirilir**; sebebe ilişkin sorular sorul
 
 ### Dıştan kontrol
 
-Kişide veya araçta silah ya da tehlikeli eşya bulunduğuna dair **yeterli şüphe** varsa polis kendisini ve başkalarını korumak için gerekli tedbiri alabilir. Ancak bu amaçla **elbisenin çıkarılması** veya aracın **dışarıdan görünmeyen bölümlerinin açılması istenemez**. 2015 değişikliğiyle getirilen "el ile dıştan kontrol hariç" araç bölümlerinin açılmasına ilişkin ibare Anayasa Mahkemesinin 2017 kararıyla kısmen iptal edilmiştir; bu nedenle sınavda bu fıkrada güncel metne dikkat edilmelidir. Bu fıkra kapsamında yapılan araç aramalarında kişiye **arama gerekçesini içeren bir belge** verilir.
+Kişide veya araçta silah ya da tehlikeli eşya bulunduğuna dair **yeterli şüphe** varsa polis kendisini ve başkalarını korumak için gerekli tedbiri alabilir. Ancak bu amaçla **elbisenin çıkarılması** veya aracın **dışarıdan görünmeyen bölümlerinin açılması istenemez**. "El ile dıştan kontrol hariç" ifadesi metinde durmaktadır; 2015 değişikliğiyle eklenen ve kolluk amirinin yazılı emriyle dışarıdan görünmeyen bölümlerin aranmasına imkân veren hüküm ise Anayasa Mahkemesinin 2017 kararıyla iptal edilmiştir; bu nedenle sınavda bu fıkrada güncel metne dikkat edilmelidir. Bu fıkra kapsamında yapılan araç aramalarında kişiye **arama gerekçesini içeren bir belge** verilir.
 
 ### Kimlik sorma
 
@@ -163,7 +163,7 @@ Zabıta; **imdat istenmesi**, yangın, su baskını, boğulma gibi büyük tehli
 - C) Halkın rahatını bozacak veya rezalet çıkaracak derecede sarhoş olanlar, uyarıya rağmen devam edenler, kavga edenler
 - D) Usulüne aykırı olarak ülkeye girenler veya haklarında sınır dışı etme ya da geri verme kararı bulunanlar
 - E) Polisin kanuna uygun tedbirlerine karşı gelenler, direnenler, görevini engelleyenler
-- F) Toplum için tehlike oluşturan akıl hastası, uyuşturucu veya alkol bağımlısı serseri ya da hastalık bulaştırabilecek kişiler
+- F) Toplum için tehlike oluşturan akıl hastası, uyuşturucu veya alkol bağımlısı serseri ya da hastalık bulaştırabilecek kişiler (yalnız bir kurumda tedavi, eğitim veya ıslahları için alınan tedbirlerin yerine getirilmesi amacıyla)
 - G) Gözetim altında ıslahına veya yetkili merci önüne çıkarılmasına karar verilen küçükler
 - H) Başkalarının can güvenliğini tehlikeye düşürenler (2015 eki)
 
@@ -226,7 +226,7 @@ Amaç (direnişi kırmak) · Ölçülülük (kıracak ölçüde) · Kademelilik 
 - Teşhis eden ile edilenler **birbirini görmez**; işlem **en az iki kez** tekrarlanır ve şüphelinin aralarında olmayabileceği hatırlatılır.
 - Fotoğraf üzerinden teşhiste **tek fotoğraf** veya aynı kişinin farklı fotoğrafları kullanılamaz.
 
-**Ek m. 7 (İstihbarat):** Polis ülke seviyesinde ve sanal ortamda istihbarat faaliyetinde bulunur. Belirli ağır suçlar ile bilişim suçlarının önlenmesi amacıyla telekomünikasyon yoluyla iletişimin denetlenmesi **hâkim kararıyla** (gecikmesinde sakınca bulunan hallerde yetkili Emniyet yöneticisinin yazılı emri ve sonradan hâkim onayıyla) yapılabilir. **Yetkili hâkim Ankara ağır ceza mahkemesi üyesidir.** Kararlar **en fazla üç ay** için verilir ve üçer aylık sürelerle uzatılabilir. Tedbir bitince içerik kayıtları **en geç on gün** içinde yok edilir. Bu faaliyetlerin denetimi **yılda en az bir defa** yapılır.
+**Ek m. 7 (İstihbarat):** Polis ülke seviyesinde ve sanal ortamda istihbarat faaliyetinde bulunur. Belirli ağır suçlar ile bilişim suçlarının önlenmesi amacıyla telekomünikasyon yoluyla iletişimin denetlenmesi **hâkim kararıyla** (gecikmesinde sakınca bulunan hallerde yetkili Emniyet yöneticisinin yazılı emri ve sonradan hâkim onayıyla) yapılabilir. **Yetkili hâkim Ankara ağır ceza mahkemesi üyesidir.** Kararlar **en fazla üç ay** için verilir ve üçer ayı geçmeyecek şekilde en fazla üç defa uzatılabilir; terör örgütü faaliyetlerinde gerektiğinde birden çok kez uzatılabilir. Tedbir bitince içerik kayıtları **en geç on gün** içinde yok edilir. Bu faaliyetlerin denetimi **yılda en az bir defa** yapılır.
 
 **Ek m. 9:** Adli bir hizmet sırasında silah kullanmak zorunda kalan polis hakkındaki soruşturmayı **bizzat Cumhuriyet savcısı** yapar. Polis teşkilatı bulunmayan yerlerde PVSK'daki görev ve yetkileri **jandarma komutanları** kullanır (m. 25).
 
@@ -274,7 +274,7 @@ Genel güvenlik, kaçakçılık ve uyuşturucuyla ilgili önemli olayları takip
 
 ### Silah kullanan polis hakkında soruşturma ve muhbir ödülü (ek m. 9)
 
-Önleyici, caydırıcı ve koruyucu kolluk görevi sırasında silah kullanmak zorunda kalan polis hakkında cezai sorumluluk yönünden **memur yargılaması usulüne** göre işlem yapılır; **adli** bir görevi yerine getirirken silah kullanan polis hakkındaki soruşturmayı ise **bizzat Cumhuriyet savcısı** yürütür. Hakkında dava açılan polis **duruşmadan vareste** tutulabilir ve İçişleri Bakanlığınca uygun görülürse avukatlık ücreti EGM bütçesinden karşılanır. İlanla aranan şüpheli ve hükümlülerin yerini bildirip yakalanmasına yardım edenlere **para ödülü** verilebilir; ödül alanların kimliği **rızaları olmadıkça açıklanamaz**.
+Önleyici, caydırıcı, düzenleyici ve koruyucu kolluk görevi sırasında silah kullanmak zorunda kalan polis hakkında cezai sorumluluk yönünden **memur yargılaması usulüne** göre işlem yapılır; **adli** bir görevi yerine getirirken silah kullanan polis hakkındaki soruşturmayı ise **bizzat Cumhuriyet savcısı** yürütür. Hakkında dava açılan polis **duruşmadan vareste** tutulabilir ve İçişleri Bakanlığınca uygun görülürse avukatlık ücreti EGM bütçesinden karşılanır. İlanla aranan şüpheli ve hükümlülerin yerini bildirip yakalanmasına yardım edenlere **para ödülü** verilebilir; ödül alanların kimliği **rızaları olmadıkça açıklanamaz**.
 
 :::ornek
 Gece saat 01.30'da bir apartman dairesinden yüksek sesli müzik geldiğine dair ihbar alınır. Ekip, dairede izinli bir düğün ya da balo olmadığını, ev sahibinin uyarıya rağmen müziği kısmadığını tespit eder. Ekibin işlemi bakımından hangisi doğrudur?
