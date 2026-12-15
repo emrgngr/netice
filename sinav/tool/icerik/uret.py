@@ -9,7 +9,7 @@ Kaynak biçimi (bir ders):
     "summary": [["Başlık", "Metin"], ...],
     "mustKnow": ["..."],
     "haps": [{"id"?: "...", "f": "ön", "b": "arka", "hot"?: true}],
-    "questions": [{"id"?: "...", "q": "soru", "o": ["A", "B", ...], "a": 0, "e": "açıklama", "l"?: 1|2|3, "k"?: "dayanak"}]
+    "questions": [{"id"?: "...", "q": "soru", "o": ["A", "B", ...], "a": 0, "e": "açıklama", "l"?: 1|2|3, "k"?: "dayanak", "sil"?: true}]
   }]
 }
 id verilmezse h_<konu>_<n> / q_<konu>_<n> üretilir (sıra değişmemeli: ilerleme kayıtları bu kimliklere bağlı).
@@ -167,6 +167,8 @@ def main():
                 nh += 1
             lines.append('  ], questions: [')
             for i, q in enumerate(t.get('questions', [])):
+                if q.get('sil'):  # denetimde silinen soru: sırası korunur ki sonraki kimlikler kaymasın
+                    continue
                 qid = q.get('id') or 'q_%s_%d' % (tid, i + 1)
                 if qid in ids:
                     fail('tekrar eden kimlik ' + qid)

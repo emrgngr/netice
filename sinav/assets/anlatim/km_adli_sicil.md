@@ -37,7 +37,7 @@ Türk mahkemelerince vatandaş veya yabancı hakkında verilmiş ve kesinleşmi�
 |---|---|
 | **Hapis cezası** | Mahkûmiyet, koşullu salıverilme, denetim süresinin uzatılması, koşullu salıverilmenin geri alınması, infazın tamamlandığı |
 | **Ertelenen hapis** | Denetim süresi, iyi hâlle geçirilip infaz edilmiş sayılma, cezanın infaz kurumunda çektirilmesi kararı |
-| **Adli para cezası** | Mahkûmiyet; ödeme veya tazyik hapsiyle infaz edildiği |
+| **Adli para cezası** | Mahkûmiyet; ödeme veya hapse çevrilerek infaz edildiği |
 | **Seçenek yaptırım** | Kısa süreli hapse seçenek adli para cezası veya güvenlik tedbiri; tedbire uyulmayınca hapsin infazı; tedbirin değiştirilmesi |
 | **Hak yoksunluğu** | Ertelemeye bağlı istisna; meslek veya sanat yasağı; **sürücü belgesinin geri alınması** |
 | Diğer | Yabancı mahkeme kararının Türk hukukundaki sonuçları, şikâyetten vazgeçme veya etkin pişmanlık kararı, **ceza zamanaşımı**, **genel ve özel af**, Askerî Ceza Kanunu'ndaki fer'i cezalar, **akıl hastalığına bağlı güvenlik tedbiri** |
