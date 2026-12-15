@@ -54,7 +54,7 @@ Bunlardan biri veya birkaçı birlikte kullanılabilir. Makbuz ve biletlerde **y
 
 **İzin (m. 6).** **Kişiler ve kuruluşlar yetkili makamdan izin almadan yardım toplayamaz.** Bunun tek istisnası, kamu yararına çalışan dernek, kurum ve vakıflardan **Cumhurbaşkanınca** izin almadan yardım toplayabileceği belirlenip ilan edilenlerdir (Türk Kızılay, Türk Hava Kurumu gibi kuruluşlar bu yolla izinden muaf tutulabilir).
 
-**Kolluğun görevi.** **İzin alınmadan girişilen yardım toplama faaliyetleri güvenlik kuvvetlerince derhal menedilir** ve sorumlular hakkında işlem yapılır. Kolluk, sokakta kumbara veya makbuzla para toplayan kişilerden izin belgesi ve görevli kimlik belgesi ister; yoksa faaliyeti durdurur, tutanak düzenler ve mülki idareye bildirir.
+**Kolluğun görevi.** **İzin alınmadan girişilen yardım toplama faaliyetleri güvenlik kuvvetlerince derhal menedilir** ve sorumlular hakkında **kovuşturma** yapılır. Kolluk, sokakta kumbara veya makbuzla para toplayan kişilerden izin belgesi ve görevli kimlik belgesi ister; yoksa faaliyeti durdurur, tutanak düzenler ve mülki idareye bildirir.
 
 **İnternette izinsiz yardım toplama (m. 6, 7262 ile).**
 
@@ -62,6 +62,8 @@ Bunlardan biri veya birkaçı birlikte kullanılabilir. Makbuz ve biletlerde **y
 2. İçerik **en geç 24 saat içinde** çıkarılmazsa, sağlayıcıya ulaşılamazsa veya teknik nedenle bildirim yapılamazsa, valilik veya İçişleri Bakanlığı **erişimin engellenmesi** için **sulh ceza hâkimliğine** başvurur.
 3. Karara karşı **CMK hükümlerine göre itiraz** edilebilir.
 4. Erişim engeli **içeriğe erişimin engellenmesi (URL vb.)** yöntemiyle verilir; sitenin tamamı değil, ilgili içerik engellenir.
+
+**Anayasa Mahkemesi iptali.** Anayasa Mahkemesinin 18.1.2024 tarihli ve E. 2021/28, K. 2024/11 sayılı kararıyla 7262 sayılı Kanun'la getirilen bazı hükümler iptal edilmiştir: m. 6/3'ün üçüncü cümlesi, m. 9/2, m. 16/3, m. 29/3 ve m. 29/8. İptal, kararın Resmî Gazete'de yayımlanmasından **dokuz ay sonra** yürürlüğe girmiştir.
 
 **Yetkili makam (m. 7).**
 
@@ -75,7 +77,7 @@ Bunlardan biri veya birkaçı birlikte kullanılabilir. Makbuz ve biletlerde **y
 
 **Başvuru ve inceleme (m. 8–9).** Başvuru dilekçe (Yönetmelikte **Yardım Toplama Başvuru Formu**) ile yapılır. Gazete ve dergilerde dilekçeyi **sorumlu yazı işleri müdürü** verir. **Öğrenim kurumları** yararına veya kurum içinde yapılacak yardım toplamada **kurum sorumlusunun yazılı izni** eklenir. Yetkili makam; işin önemi, başvuranların yeterliği, amacın kamu yararına uygunluğu ve faaliyetin başarı şansını inceler ve sonucu **en geç iki ay içinde** bildirir.
 
-**Süre (m. 10).** Süreyi izin veren makam takdir eder; **bir yılı geçemez**. Haklı sebeplerle uzatılabilir.
+**Süre (m. 10).** Süreyi izin veren makam takdir eder; **bir yılı geçemez**. Haklı sebeplerle uzatılabilir. Uzatmadaki "bir yılı geçmemek üzere" ibaresi Anayasa Mahkemesinin 27.6.2024 tarihli ve E. 2023/181, K. 2024/128 sayılı kararıyla iptal edilmiştir (yürürlük 9.12.2024); bu nedenle Kanun'da uzatma süresi için bir üst sınır kalmamıştır.
 
 **Sorumlu kurul (m. 11).** **Gerçek kişiler en az üç kişiden** oluşan sorumlu kurul kurmak zorundadır. Tüzel kişilerde sorumlu kurul **yönetim organlarıdır**. Kurulda görev alanlar ve değişiklikler **on gün içinde** izin veren makama bildirilir.
 
@@ -100,7 +102,7 @@ C) Yalnız kumbaraların fotoğrafını çekmek
 D) Kişilerin belediyeden izin almasını beklemek
 E) Toplanan parayı hastaneye kendisi götürmek
 ---
-**Cevap: B.** m. 6'ya göre izin alınmadan girişilen yardım toplama faaliyetleri **güvenlik kuvvetlerince derhal menedilir** ve sorumlular hakkında işlem yapılır. İzinsiz toplamada idari para cezasına **vali** karar verir; dolandırıcılık şüphesi varsa ayrıca Cumhuriyet savcısına bilgi verilir.
+**Cevap: B.** m. 6'ya göre izin alınmadan girişilen yardım toplama faaliyetleri **güvenlik kuvvetlerince derhal menedilir** ve sorumlular hakkında kovuşturma yapılır. İzinsiz toplamada idari para cezasına **vali** karar verir; dolandırıcılık şüphesi varsa ayrıca Cumhuriyet savcısına bilgi verilir.
 :::
 
 ## 4. Kamu Görevlileri, Denetim ve Giderler
@@ -234,5 +236,5 @@ En çok sorulanlar: **izin makamı tablosu** (kaymakam–vali–yerleşim yeri v
 :::
 
 :::dayanak Kaynak ve dayanak
-2860 sayılı Yardım Toplama Kanunu (RG 25.06.1983; 5253, 5728 ve 7262 sayılı Kanunlar ile 700 sayılı KHK değişiklikleriyle) m. 1–34; Yardım Toplama Esas ve Usulleri Hakkında Yönetmelik (2860 s. K. m. 30'a dayanır; 2021 değişiklikleriyle) m. 1–26 ve ek m. 1. Metinler Adalet Bakanlığı mevzuat servisinden 14.12.2026 tarihinde alınmıştır.
+2860 sayılı Yardım Toplama Kanunu (RG 25.06.1983; 5253, 5728 ve 7262 sayılı Kanunlar ile 700 sayılı KHK değişiklikleriyle; AYM'nin E. 2021/28, K. 2024/11 ve E. 2023/181, K. 2024/128 sayılı iptal kararları işlenmiş hâli) m. 1–34; Yardım Toplama Esas ve Usulleri Hakkında Yönetmelik (2860 s. K. m. 30'a dayanır; 2021 değişiklikleriyle) m. 1–26 ve ek m. 1. Metinler Adalet Bakanlığı mevzuat servisinden 14.12.2026 tarihinde alınmıştır.
 :::

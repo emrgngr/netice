@@ -71,11 +71,12 @@ Sınav ipucu: "En az üç" kuralı iki kez geçer: daire başkanlığı ≥ 3 ş
 
 | Meslek derecesi | Rütbe | Örnek görev unvanları |
 |---|---|---|
-| Derece üstü | Sınıf Üstü Emniyet Müdürü | Genel Müdür Yardımcısı, Teftiş Kurulu Başkanı, Polis Akademisi Başkanı |
-| 1–2 | Birinci Sınıf Emniyet Müdürü | Daire Başkanı, İl Emniyet Müdürü, Polis Başmüfettişi |
+| Derece üstü | Sınıf Üstü Emniyet Müdürü | Emniyet Genel Müdürü |
+| 1 | Birinci Sınıf Emniyet Müdürü | Genel Müdür Yardımcısı, Teftiş Kurulu Başkanı, Polis Akademisi Başkanı |
+| 2 | Birinci Sınıf Emniyet Müdürü | Daire Başkanı, İl Emniyet Müdürü, Polis Başmüfettişi |
 | 3 | İkinci Sınıf Emniyet Müdürü | İl Emniyet Müdür Yardımcısı, Polis Müfettişi, İlçe Emniyet Müdürü |
-| 4 | Üçüncü Sınıf Emniyet Müdürü | Şube Müdürü, İlçe Emniyet Müdürü |
-| 5 | Dördüncü Sınıf Emniyet Müdürü | Şube Müdürü, Şube Müdür Yardımcısı |
+| 4 | Üçüncü Sınıf Emniyet Müdürü | Şube Müdürü, İlçe Emniyet Müdürü, İlçe Emniyet Müdür Yardımcısı |
+| 5 | Dördüncü Sınıf Emniyet Müdürü | Şube Müdürü, Şube Müdür Yardımcısı, İlçe Emniyet Müdürü |
 | 6 | Emniyet Amiri | İlçe Emniyet Amiri, Çevik Kuvvet Grup Amiri |
 | 7 | Başkomiser | Karakol Amiri, Büro Amiri |
 | 8 | Komiser | Grup Amiri, Ekip Amiri |

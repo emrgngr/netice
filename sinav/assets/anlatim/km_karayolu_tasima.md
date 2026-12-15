@@ -180,7 +180,7 @@ Kanun'daki ceza tutarları 27.03.2025 tarihli 7546 sayılı Kanun'la güncellenm
 Kanun ayrıca şu özel kuralları getirir:
 
 - Yetki belgesiz faaliyet gibi bazı hâllerde **48 saat**, mesleki yeterlilik belgesiz işletmecilikte **3 ay** geçmeden aynı kabahat için **ikinci bir ceza verilmez**. Böylece aynı aracın aynı gün birkaç kez cezalandırılması önlenir.
-- Bazı cezalar, aynı **takvim yılı içinde üçüncü ve sonraki** tekrarda **bir kat artırılır**.
+- m. 26/1'in **(b), (c), (ç), (f), (g), (h) ve (k)** bentlerindeki cezalar (ör. taşımadan kaçınma, başka taşımacının faaliyetini engelleme, acente ve komisyoncuların aykırılığı, tarifeye uymama, mesleki yeterlilik belgesiz işletmecilik), tebliğden itibaren aynı **takvim yılı içinde üçüncü ve sonraki** tekrarda **bir kat artırılır**; yetki belgesiz faaliyete ilişkin (a) bendi bu artırımın kapsamında değildir.
 - İdari para cezaları tebliğden itibaren **bir ay** içinde ödenir.
 - Yabancı plakalı taşıta verilen cezalar tebligat şartı aranmadan sürücü bilgilendirilerek tahsil edilir; ceza ödenmeden taşıtın **ülkeyi terk etmesine izin verilmez**.
 

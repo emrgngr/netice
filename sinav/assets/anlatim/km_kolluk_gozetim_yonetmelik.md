@@ -107,7 +107,7 @@ Sınavlarda en çok sorulan nokta Komisyonun bileşimidir. Komisyonda **kolluk t
 - **En az iki yılda bir** kamuoyu araştırması yapmak,
 - Hizmet içi eğitim programlarına ve mevzuat düzenlemelerine görüş bildirmek.
 
-**Koordinasyon toplantısı (m. 12):** Komisyon, ilgili kamu kurum ve kuruluşlarının katılımıyla **yılda en az bir defa** koordinasyon toplantısı düzenler. İlke kararları Bakanlık Makamına sunulur.
+**İlke kararları ve koordinasyon toplantısı (m. 12):** Komisyon, kolluk şikâyet sisteminde yeknesaklığı sağlamak için ilke kararları alır, teftiş ve denetim standartları ile rehberleri belirler; bu kararlar Bakanlık Makamına sunulur (m. 12/1-2). Ayrıca ilgili kamu kurum ve kuruluşlarının katılımıyla **yılda en az bir defa** koordinasyon toplantısı düzenler (m. 12/3).
 
 **Disiplin soruşturması istemi (m. 13):**
 
@@ -118,7 +118,7 @@ Sınavlarda en çok sorulan nokta Komisyonun bileşimidir. Komisyonda **kolluk t
 | Katalog suçlar | Soruşturmayı **mülkiye müfettişleri** yürütür |
 | Önceden açılmış soruşturma | Disiplin amiri önceden soruşturma açmışsa **devam** edilir; sonuçtan Komisyona bilgi verilir |
 | Sonuçlandırma | En geç **3 ay**; süre emrin müfettiş veya muhakkikçe alındığı tarihte başlar; haklı sebeple uzatılabilir, gecikme gerekçesi Komisyona bildirilir |
-| Suç öğrenilmesi | Kurul Başkanlığına bildirilir; 4483 kapsamındaki suçlarda bu Kanuna göre işlem yapılır, genel hükümlere tabi suçlarda **savcılığa suç duyurusu** yapılır; sonuç **7 iş günü** içinde Kurul Başkanlığına bildirilir |
+| Suç öğrenilmesi | Kurul Başkanlığına bildirilir; 4483 kapsamındaki suçlarda bu Kanuna göre işlem yapılır, genel hükümlere tabi suçlarda **savcılığa suç duyurusu** yapılır; 4483 kapsamında yetkili mercilerce yapılan işlemin sonucu **7 iş günü** içinde Kurul Başkanlığına bildirilir |
 
 **Teftiş ve denetim (m. 14–16):** Teftiş **rehberlik** anlayışına dayalı olarak süreçleri analiz eder ve geçmişe dönük hukuka uygunluğu inceler. Denetim, amirleri **işbaşında** değerlendirir ve **haberli veya habersiz** yapılabilir. Raporlar Bakanlık havalesinden sonra **7 iş günü** içinde Komisyona gönderilir; Komisyonun idari tedbir önerileri hakkında **nihai kararı Bakanlık Makamı** verir.
 
@@ -190,7 +190,7 @@ Komisyon en az beş üyenin hazır bulunmasıyla toplanır; bu nedenle toplantı
 
 Komisyonun sekretarya hizmetlerini **Mülkiye Teftiş Kurulu Başkanlığı** bünyesindeki üç şube müdürlüğü yürütür: **Soruşturma ve Denetim Hizmetleri** (gündemi hazırlar, şikâyet işlemlerini yürütür), **Merkezi Kayıt, Araştırma, İletişim ve Analiz Hizmetleri** (istatistik, yıllık rapor, kamuoyu araştırması) ve **Yönetim Hizmetleri** (bütçe, protokol, internet sayfası).
 
-Kanunun 4. ve 8. maddelerindeki görevler için **en az üç yıl kıdemli** mülkiye müfettişleri tahsis edilir. Müfettişler **Bakanlık Makamının emri ve onayı** üzerine Kurul Başkanından aldıkları emirle çalışır; görevler adil ve dengeli dağıtılır. Çıkar çatışması varsa müfettiş **çekinme** talebinde bulunur ve Kurul Başkanlığı **bir hafta içinde** karar verir. Müfettişlere AİHM içtihatları gibi konularda düzenli hizmet içi eğitim verilir; yıllık eğitim planı Komisyonun **şubat** toplantısında karara bağlanır. Müfettişler bir yılı geçmemek üzere yurt dışına gönderilebilir.
+Kanunun 4. ve 8. maddelerindeki görevler için **en az üç yıl kıdemli** mülkiye müfettişleri tahsis edilir. Müfettişler **Bakanlık Makamının emri ve onayı** üzerine Kurul Başkanından aldıkları emirle çalışır; görevler adil ve dengeli dağıtılır. Çıkar çatışması varsa müfettiş **çekinme** talebinde bulunur ve Kurul Başkanlığı **bir hafta içinde** karar verir. Müfettişlere hizmet içi eğitim verilir; yıllık eğitim planı Komisyonun **şubat** toplantısında karara bağlanır (m. 56). Müfettişlere AİHM ve yüksek mahkeme içtihatları gibi mesleki konularda kitap, bülten, dergi ve benzeri yayınlar dağıtılabilir (m. 57). Müfettişler mesleki bilgilerini artırmak üzere bir çalışma programı dâhilinde **bir yılı geçmemek üzere** yurt dışına gönderilebilir (m. 58).
 
 ## 7. Şikâyet Başvurusu ve Araştırma (m. 59–67)
 

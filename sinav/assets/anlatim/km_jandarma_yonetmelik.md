@@ -324,5 +324,5 @@ E) Yükümlü savcılığa sevk edilir
 :::
 
 :::dayanak
-Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği (Bakanlar Kurulu Kararı 12.12.2016/2016/9741; RG 21.1.2017/29995; dayanak: 2803 sayılı Kanun m. 24; 1721 ve 2361 sayılı Cumhurbaşkanı Kararlarıyla değişik). Konu anlatımında mevzuat.gov.tr'de yayımlanan güncel resmî metin esas alınmıştır.
+Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği (Bakanlar Kurulu Kararı 12.12.2016/2016/9741; RG 21.1.2017/29955; dayanak: 2803 sayılı Kanun m. 24; 1721 ve 2361 sayılı Cumhurbaşkanı Kararlarıyla değişik). Konu anlatımında mevzuat.gov.tr'de yayımlanan güncel resmî metin esas alınmıştır.
 :::

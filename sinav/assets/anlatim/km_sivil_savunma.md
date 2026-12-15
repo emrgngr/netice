@@ -199,7 +199,7 @@ E) Cezaları AFAD il müdürü verir.
 
 ## 6. 5902 Sayılı Kanun ve AFAD
 
-5902 sayılı **Afet ve Acil Durum Yönetimi Başkanlığı ile İlgili Bazı Düzenlemeler Hakkında Kanun** 2009'da yürürlüğe girmiştir. Bu Kanun'la **Sivil Savunma Genel Müdürlüğü**, **Afet İşleri Genel Müdürlüğü** ve **Türkiye Acil Durum Yönetimi Genel Müdürlüğü** kaldırılarak görevleri tek çatı altında, **AFAD**'da birleştirilmiştir. 2018'de **703 sayılı KHK** ile Kanun'un teşkilat ve görevlere ilişkin maddelerinin büyük bölümü yürürlükten kaldırılmış; AFAD'ın teşkilatı Cumhurbaşkanlığı kararnamesiyle düzenlenmiş ve Başkanlık **İçişleri Bakanlığına bağlı** hâle getirilmiştir.
+5902 sayılı **Afet ve Acil Durum Yönetimi Başkanlığı ile İlgili Bazı Düzenlemeler Hakkında Kanun** 2009'da yürürlüğe girmiştir. Bu Kanun'la **Sivil Savunma Genel Müdürlüğü**, **Afet İşleri Genel Müdürlüğü** ve **Türkiye Acil Durum Yönetimi Genel Müdürlüğü** kaldırılarak görevleri tek çatı altında, **AFAD**'da birleştirilmiştir. 2018'de **703 sayılı KHK** ile Kanun'un teşkilat ve görevlere ilişkin maddelerinin büyük bölümü yürürlükten kaldırılmış; AFAD'ın teşkilatı **4 sayılı Cumhurbaşkanlığı Kararnamesiyle** (m. 30 vd.) düzenlenmiş ve Başkanlık bu Kararname ile **İçişleri Bakanlığına bağlı** hâle getirilmiştir.
 
 Kanun'da hâlen yürürlükte olan başlıca hükümler şunlardır:
 
@@ -234,5 +234,5 @@ E) AFAD'ın araştırma ve proje alımlarında Kamu İhale Kanunu her zaman uygu
 - 5902: AFAD 2009'da kuruldu, 2018'den beri **İçişleri Bakanlığına** bağlı; büyükşehir **binde 1**, il özel idaresi **yüzde 1**.
 
 :::dayanak Kaynak ve dayanak
-7126 sayılı Sivil Savunma Kanunu (RG 13.06.1958/9931; 85, 107, 4684, 5217, 5728 sayılı Kanunlar ve 586 sayılı KHK değişiklikleri işlenmiş hâli) ve 5902 sayılı Afet ve Acil Durum Yönetimi Başkanlığı ile İlgili Bazı Düzenlemeler Hakkında Kanun (RG 17.06.2009/27261; 703 sayılı KHK, 6525, 7161 ve 7422 sayılı Kanun değişiklikleri işlenmiş hâli), mevzuat.gov.tr'deki güncel metinler (12.12.2026 tarihli resmî metinler esas alınmıştır). İlgili: 5326 sayılı Kabahatler Kanunu m. 32; 5237 sayılı TCK m. 217/A, 257, 258; 2935 sayılı Olağanüstü Hal Kanunu.
+7126 sayılı Sivil Savunma Kanunu (RG 13.06.1958/9931; 85, 107, 4684, 5217, 5728 sayılı Kanunlar ve 586 sayılı KHK değişiklikleri işlenmiş hâli) ve 5902 sayılı Afet ve Acil Durum Yönetimi Başkanlığı ile İlgili Bazı Düzenlemeler Hakkında Kanun (RG 17.06.2009/27261; 703 sayılı KHK, 6525, 7161 ve 7422 sayılı Kanun değişiklikleri işlenmiş hâli), mevzuat.gov.tr'deki güncel metinler (12.12.2026 tarihli resmî metinler esas alınmıştır). İlgili: 4 sayılı Cumhurbaşkanlığı Kararnamesi m. 30 vd. (AFAD teşkilatı); 5326 sayılı Kabahatler Kanunu m. 32; 5237 sayılı TCK m. 217/A, 257, 258; 2935 sayılı Olağanüstü Hal Kanunu.
 :::

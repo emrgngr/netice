@@ -63,22 +63,22 @@ Geçerli **çalışma izni ikamet izni sayılır** (m. 25). İkamet izninin veri
 
 ## 4. İkamet İzni Türleri ve Süreleri (m. 27–46)
 
-Yönetmelik altı ikamet izni türü sayar:
+Yönetmelik altı ikamet izni türü sayar. Sürelerde, Yönetmeliğin ilk metninden sonra 6735 ve 7196 sayılı Kanunlarla değiştirilen 6458 sayılı Kanun hükümleri (m. 31, 34, 46) esas alınır:
 
 | İzin türü | Süre |
 |---|---|
-| Kısa dönem ikamet izni | Her defasında en fazla 1 yıl |
-| Aile ikamet izni | Her defasında en fazla 2 yıl |
+| Kısa dönem ikamet izni | Her defasında en fazla 2 yıl (yatırımcılar ve KKTC vatandaşlarına en fazla 5 yıl) |
+| Aile ikamet izni | Her defasında en fazla 3 yıl; destekleyicinin izin süresini aşamaz |
 | Öğrenci ikamet izni | Öğrenim süresine göre |
 | Uzun dönem ikamet izni | Süresiz |
-| İnsani ikamet izni | Her defasında en fazla 1 yıl |
+| İnsani ikamet izni | Bakanlıkça belirlenen sürelerle |
 | İnsan ticareti mağduru ikamet izni | Başlangıçta 30 gün; 6'şar aylık uzatmalarla toplam en fazla 3 yıl |
 
-**Aile ikamet izni (m. 30–34):** Destekleyici; Türk vatandaşı, çıkma izniyle vatandaşlığı kaybeden kişi, Türkiye'de **en az bir yıldır** ikamet izniyle kalan yabancı, kimlik belgesi ikamet izni yerine geçen kişi veya mülteci ve ikincil koruma statüsü sahibi olabilir. İzin; destekleyicinin yabancı eşine, destekleyicinin veya eşinin ergin olmayan çocuğuna ve bağımlı ergin çocuğuna verilir. Destekleyicinin birden fazla eşi varsa **yalnız bir eşe** izin verilir. Aile ikamet izni 18 yaşına kadar öğrenci izni almadan ilk ve ortaöğretim hakkı sağlar. En az **üç yıl** aile ikamet izniyle kalıp 18 yaşını dolduran yabancı ve Türk vatandaşıyla evliliği boşanmayla sona eren yabancı, kısa dönem izne geçebilir. **Aile içi şiddet** mağduru olduğu mahkeme kararıyla belgelenen eşe üç yıl şartı aranmadan kısa dönem izin verilebilir. Destekleyicinin ölümünde izin süre sonuna kadar kullandırılır. Evliliğin sırf izin almak için yapıldığına dair makul şüphe varsa araştırma yapılır.
+**Aile ikamet izni (m. 30–34):** Destekleyici; Türk vatandaşı, çıkma izniyle vatandaşlığı kaybeden kişi, Türkiye'de **en az bir yıldır** ikamet izniyle kalan yabancı, kimlik belgesi ikamet izni yerine geçen kişi veya mülteci ve ikincil koruma statüsü sahibi olabilir. İzin; destekleyicinin yabancı eşine, destekleyicinin veya eşinin ergin olmayan çocuğuna ve bağımlı ergin çocuğuna verilir. Destekleyicinin birden fazla eşi varsa **yalnız bir eşe** izin verilir. Aile ikamet izni 18 yaşına kadar öğrenci izni almadan ilk ve ortaöğretim hakkı sağlar. En az **üç yıl** aile ikamet izniyle kalıp 18 yaşını dolduran yabancı ve Türk vatandaşıyla evliliği boşanmayla sona eren yabancı, kısa dönem izne geçebilir. **Aile içi şiddet** mağduru olduğu mahkeme kararıyla belgelenen eşe üç yıl şartı aranmadan kısa dönem izin verilebilir. Destekleyicinin ölümünde aile ikamet izni süresi sonuna kadar kullandırılır; bu kişilere süre şartı aranmadan kısa dönem ikamet izni de verilebilir. Evliliğin sırf izin almak için yapıldığına dair makul şüphe varsa araştırma yapılır.
 
 **Öğrenci ikamet izni (m. 35–39):** Yükseköğretimde ön lisans, lisans, yüksek lisans ve doktora öğrencileri ile aile izni olmayan ilk ve ortaöğretim öğrencileri alır. İlk ve orta derecelilere en fazla bir yıla kadar düzenlenir. Yüksek lisans ve doktora öğrencileri çalışma izni alırsa çalışabilir.
 
-**Uzun dönem ikamet izni (m. 40–43):** Bakanlık onayıyla valilikler tarafından **süresiz** verilir. Şartlar: kesintisiz **sekiz yıl** ikamet izniyle kalmış olmak, başvuru tarihinden geriye **son üç yılda sosyal yardım almamış** olmak, yeterli ve düzenli gelir (en az net asgari ücret; her aile üyesi için asgari ücretin üçte biri) ve geçerli **sağlık sigortası**. Kesinti hesabında bir yıllık dilimlerde 180 günü aşan kesinti bulunmamalıdır; sekiz yıl içinde bir seferde altı ayı aşan yurt dışı süre başvuruyu doğrudan olumsuz yapar. Kamu düzeni veya güvenliği bakımından ciddi tehdit oluşturanların izni iptal edilir. Sağlık, eğitim veya zorunlu kamu hizmeti dışında kesintisiz bir yıldan fazla yurt dışında kalanların izni iptal edilir; bunlar yeniden başvurabilir.
+**Uzun dönem ikamet izni (m. 40–43):** Bakanlık onayıyla valilikler tarafından **süresiz** verilir. Şartlar: kesintisiz **sekiz yıl** ikamet izniyle kalmış olmak, başvuru tarihinden geriye **son üç yılda sosyal yardım almamış** olmak, yeterli ve düzenli gelir (en az net asgari ücret; her aile üyesi için asgari ücretin üçte biri) ve geçerli **sağlık sigortası**. Kesinti hesabında başvuru tarihinden geriye doğru bir yıllık dilimlerin hiçbirinde toplam 180 günü, son beş yılda ise toplam 365 günü aşan kesinti bulunmamalıdır (Kanun m. 28: bir yılda toplam altı ay, son beş yılda toplam bir yıl); sekiz yıl içinde bir seferde veya peş peşe yurt dışında ya da ikametsiz olarak Türkiye'de geçirilen süre altı ayı aşarsa başvuru, dilim hesabına geçilmeden olumsuz sonuçlandırılır. Kamu düzeni veya güvenliği bakımından ciddi tehdit oluşturanların izni iptal edilir. Sağlık, eğitim veya zorunlu kamu hizmeti dışında kesintisiz bir yıldan fazla yurt dışında kalanların izni iptal edilir; bunlar yeniden başvurabilir.
 
 **İnsan ticareti mağduru ikamet izni (m. 45–46):** Mağdurlara veya mağdur olabileceği yönünde kuvvetli kanaat oluşanlara, yaşadıklarının etkisinden kurtulmaları ve yetkililerle işbirliği yapmaları için **otuz gün** süreli izin **valilikçe harçsız** verilir. Bu izinde geçerli pasaport, vize, geçim koşulu, adres kaydı, sağlık sigortası, sınır dışı kararı veya giriş yasağı bulunmaması gibi şartlar **aranmaz**. Mağdur rızasıyla sığınma evinde veya destek merkezinde kalır; barınma, sağlık, psiko-sosyal destek, tercüman ve eğitim desteği sağlanır. İzin altışar aylık sürelerle, toplam üç yılı geçmeyecek şekilde uzatılabilir.
 
@@ -135,7 +135,7 @@ Kırk sekiz saatlik süre, geri gönderme merkezi olan illerde yabancının merk
 
 ## 7. Uluslararası Koruma Başvurusu ve Değerlendirme (m. 65–101)
 
-**Başvuru:** Her yabancı veya vatansız kişi **kendi adına** başvurur; başvuru yasal temsilci veya avukat aracılığıyla yapılamaz. Başvuru sahibi, aynı gerekçeye dayanan ve kendisiyle birlikte gelen aile üyeleri adına da başvurabilir; ergin olmayanlardan ayrıca muvafakat aranmaz. Başvuru bilgilerini il müdürlüğü alır. Başvuru sınır kapısında veya ülke içinde **kolluğa** ya da başka bir kamu kurumuna yapılmak istenirse, bu birimler konuyu **derhal il müdürlüğüne bildirir** (m. 67). Başvuru sahibi kimlik bilgilerini doğru bildirmekle yükümlüdür; belgelerin sahte olduğundan şüphelenilirse inceleme yaptırılır. Kayıt işlemlerinde **gizlilik** esastır. Kayıttan sonra harçsız **Uluslararası Koruma Başvuru Kayıt Belgesi** verilir. Başvuru sahibinin ikamet edeceği il Genel Müdürlük veya yetki verilirse il müdürlüğünce belirlenir.
+**Başvuru:** Her yabancı veya vatansız kişi **kendi adına** başvurur; başvuru yasal temsilci veya avukat aracılığıyla yapılamaz. Başvuru sahibi, aynı gerekçeye dayanan ve kendisiyle birlikte gelen aile üyeleri adına da başvurabilir; ergin olmayanlardan ayrıca muvafakat aranmaz, ergin aile üyelerinin ise kendi adlarına başvuru yapılmasına muvafakati alınır. Başvuru bilgilerini il müdürlüğü alır. Başvuru sınır kapısında veya ülke içinde **kolluğa** ya da başka bir kamu kurumuna yapılmak istenirse, bu birimler konuyu **derhal il müdürlüğüne bildirir** (m. 67). Başvuru sahibi kimlik bilgilerini doğru bildirmekle yükümlüdür; belgelerin sahte olduğundan şüphelenilirse inceleme yaptırılır. Kayıt işlemlerinde **gizlilik** esastır. Kayıttan sonra harçsız **Uluslararası Koruma Başvuru Kayıt Belgesi** verilir. Başvuru sahibinin ikamet edeceği il Genel Müdürlük veya yetki verilirse il müdürlüğünce belirlenir.
 
 **Değerlendirme:** İl müdürlüğü önce başvurunun **kabul edilemez** olup olmadığını, sonra **hızlandırılmış değerlendirmeye** tabi olup olmadığını inceler. Kabul edilemez kararından önce mülakat yapılır. İlk iltica ülkesi ve güvenli üçüncü ülke kavramları ayrıca tanımlanmıştır.
 
@@ -200,7 +200,7 @@ Bu yönetmelikte birbirine benzeyen çok sayıda süre vardır. Sınavda en sık
 :::akilda Akılda kalsın
 - Kalış: her 180 günde 90 gün.
 - Giriş yasağı: 5 yıl + 10 yıl = en fazla 15 yıl; çıkış tarihinden başlar.
-- İkamet: kısa dönem 1 yıl, aile 2 yıl, insani 1 yıl, uzun dönem süresiz, insan ticareti mağduru 30 gün (+6 ay, toplam 3 yıl).
+- İkamet: kısa dönem 2 yıl (yatırımcı ve KKTC vatandaşı 5 yıl), aile 3 yıl, insani Bakanlıkça belirlenen süre, uzun dönem süresiz, insan ticareti mağduru 30 gün (+6 ay, toplam 3 yıl).
 - Eksik belge 30 gün; gerekçe sona erince yeni izin için 10 gün.
 - Uzun dönem: 8 yıl kesintisiz, son 3 yılda sosyal yardım yok, gelir ve sağlık sigortası.
 - Vatansızlık: 15 gün mülakat, 90 gün tespit, belge 2 yılda bir.

@@ -55,7 +55,7 @@ Geri çevirme işlemi yabancıya **tebliğ** edilir; tebligatta itiraz hakkını
 - **Kamu düzeni, kamu güvenliği veya kamu sağlığı** açısından sakıncalı görülen yabancıların girişini **Genel Müdürlük** yasaklayabilir.
 - **Sınır dışı edilen** yabancıların girişi **Genel Müdürlük veya valiliklerce** yasaklanır.
 - Süre **en fazla 5 yıldır**; ciddi tehdit hâlinde Genel Müdürlükçe **en fazla 10 yıl daha** artırılabilir.
-- Vize veya ikamet süresi dolan ama yetkililerce tespit edilmeden önce kendiliğinden çıkmak için valiliğe başvuran ve cezasını ödeyen yabancıya giriş yasağı konulmayabilir; terke davet süresinde ülkeyi terk edenlere de konulmayabilir.
+- Vize veya ikamet izni süresi sona eren ve bu durumu yetkililerce tespit edilmeden önce Türkiye dışına çıkmak için valiliğe başvurup hakkında sınır dışı etme kararı alınan yabancıya, idari para cezalarını ödemiş olması ve Bakanlıkça belirlenen ihlal sürelerini aşmaması kaydıyla giriş yasağı konulmayabilir (m. 9/4); terke davet süresinde ülkeyi terk edenlere de konulmayabilir.
 - Genel Müdürlük giriş yasağını kaldırabilir veya belirli süre için girişe izin verebilir.
 
 :::ornek Örnek 1 — Kabul edilemeyen yolcu
@@ -178,7 +178,7 @@ Belirli adreste ikamet, bildirimde bulunma, aile temelli geri dönüş, geri dö
 
 ### Geri gönderme merkezlerinde haklar (m. 58–59)
 
-Merkezleri **Bakanlık** işletir; Kızılay veya kamu yararına dernekler gibi kuruluşlarla protokolle işlettirebilir. Yabancıya **acil ve temel sağlık hizmeti** ücretsiz verilir; yakınlarına, **notere, avukata** ve telefona erişim, **konsolosluk** ve **BMMYK** görevlisiyle görüşme imkânı sağlanır; **aileler ayrı yerlerde barındırılır**, çocukların yüksek yararı gözetilir ve eğitimleri için MEB tedbir alır.
+Merkezleri **Bakanlık** işletir; Kızılay veya kamu yararına dernekler gibi kuruluşlarla protokolle işlettirebilir. Yabancıya **acil ve temel sağlık hizmeti** ücretsiz verilir; yakınlarına, **notere, avukata** ve telefona erişim, **konsolosluk** ve **BMMYK** görevlisiyle görüşme imkânı sağlanır; **aileler (diğer yabancılardan) ayrı yerlerde barındırılır**, çocukların yüksek yararı gözetilir ve eğitimleri için MEB tedbir alır.
 
 ### Masraflar (m. 60)
 

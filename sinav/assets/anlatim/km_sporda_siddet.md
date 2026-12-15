@@ -27,14 +27,14 @@ Kanun'un amacı; müsabaka **öncesinde, esnasında veya sonrasında** spor alan
 | **Taraftardan sorumlu kulüp temsilcisi** | Kulübün **yönetim kurulu üyeleri** arasından belirlediği kişi |
 
 :::dikkat Spor alanı stadın kapısında bitmez
-Kanun'daki suçların büyük bölümü "spor alanında" işlendiğinde uygulanır. Spor alanı; taraftar otobüsü, maç öncesi toplanılan meydan, statta yürüyüş güzergâhı ve takımın kamp oteli gibi yerleri de kapsar. Bu nedenle maçtan önce şehir merkezinde toplanan taraftarların yanında meşale taşıması da 6222 sayılı Kanun kapsamında değerlendirilir. Sınavlarda "Kanun yalnız stadyum içinde uygulanır" ifadesi yanlıştır.
+Kanun'daki suçların büyük bölümü "spor alanında" işlendiğinde uygulanır. Spor alanı; taraftar otobüsü, maç öncesi toplanılan meydan, statta yürüyüş güzergâhı ve takımın kamp oteli gibi yerleri de kapsar. Bu nedenle maçtan önce şehir merkezinde toplanan taraftarların bulunduğu yer de spor alanıdır; burada örneğin tezahürat (m. 14) veya kasten yaralama (m. 17) hükümleri uygulanabilir. Ancak yasak madde sokma yasağı ve cezaları (m. 12–13) yalnız **müsabaka, seyir, özel seyir ve antrenman alanları** ile **takım veya taraftarların toplu seyahat ettiği araçlar** için öngörülmüştür; şehir merkezindeki toplanma yeri bu hükmün kapsamı dışındadır. Sınavlarda "Kanun yalnız stadyum içinde uygulanır" ifadesi yanlıştır.
 :::
 
 ## 2. Kurullar ve Güvenlik Yükümlülükleri
 
 ### Spor güvenlik kurulları (m. 4)
 
-- **İl spor güvenlik kurulu**: **Vali** veya görevlendireceği **vali yardımcısı** başkanlığında; belediye, il jandarma komutanlığı, il emniyet müdürlüğü, gençlik ve spor, sağlık, millî eğitim müdürlükleri, federasyon ve amatör spor kulüpleri temsilcileri, valinin belirleyeceği bir **hukukçu** ve farklı kulüplerin **stat güvenliğinden sorumlu yönetim kurulu üyelerinden** oluşur.
+- **İl spor güvenlik kurulu**: **Vali** veya görevlendireceği **vali yardımcısı** başkanlığında; belediye, il jandarma komutanlığı, il emniyet müdürlüğü, gençlik ve spor, sağlık, millî eğitim müdürlükleri, ilgili federasyon ve **amatör spor kulüpleri konfederasyonu** temsilcileri, valinin belirleyeceği bir **hukukçu** ve farklı kulüplerin **stat güvenliğinden sorumlu yönetim kurulu üyelerinden** oluşur.
 - **İlçe spor güvenlik kurulu**: Spor kulübü bulunan ilçelerde **kaymakam** başkanlığında oluşur.
 - Kurullar özel güvenlik sayısını ve yerlerini belirler, kamera yerlerini tespit eder, fizikî engellerin kaldırılmasına karar verir ve tehlikeli yerlerden maç izlenmesini önler.
 
@@ -115,12 +115,14 @@ Alkollü içeceklerin sokulması, kullanılması ve satışı **federasyonların
 
 | Fiil | Ceza |
 |---|---|
-| Bulundurulması esasen suç olan silahı spor alanına sokmak | **6136 Ek m. 1**'e göre (cezanın **iki katı**) |
+| Bulundurulması esasen suç olan silahı bu alan ve araçlara sokmak | **6136 Ek m. 1**'e göre (cezanın **iki katı**) |
 | Yanıcı, patlayıcı, kesici vb. maddeleri **sokmak** | **6 ay – 2 yıl** hapis |
 | Bu maddeleri **seyircilere temin etmek** amacıyla sokmak veya temin etmek | **2 – 5 yıl** hapis |
 | Bu maddeleri **kullanarak** müsabaka veya antrenman düzenini **bozmak** | **1 – 5 yıl** hapis |
 | Sokulması yasak olmayan maddelerle (pet şişe, çakmak, bozuk para fırlatmak) düzeni bozmak | **100 gün** adli para |
 | Maç öncesi veya sırasında **uyuşturucu** ya da federasyon kurallarına aykırı **alkol** sokmak | **30 gün** adli para |
+
+Kullanarak düzeni bozma (1–5 yıl ve 100 gün) ile uyuşturucu veya alkol sokma (30 gün) cezaları (m. 13/4–6), fiil **daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde** uygulanır.
 
 :::ornek Örnek 3 — Meşale olayı
 Bir taraftar, stadyuma girerken montunun içine sakladığı iki meşaleyi arama noktasından geçirmiş, maçın 70. dakikasında meşaleyi yakıp sahaya atmış ve hakem maçı 10 dakika durdurmuştur. Bu taraftar hakkında öngörülen ceza aralığı hangisidir?
@@ -141,6 +143,7 @@ E) 2 – 5 yıl hapis
 - **Din, dil, ırk, etnik köken, cinsiyet veya mezhep** farkı gözeterek toplum kesimlerine hakaret: **1–3 yıl** hapis.
 - Bu suçların **pankart** taşıyarak, asarak veya **duvar yazısıyla** işlenmesi: ceza **yarı oranında artırılır**.
 - Fiillerin yazılı, görsel, işitsel veya **elektronik kitle iletişim** aracıyla işlenmesinde de madde uygulanır (sosyal medya).
+- Tezahürat cezaları, fiil **daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde** uygulanır.
 
 ### Bilet ve elektronik kart (m. 15)
 
@@ -199,7 +202,7 @@ Hakem, gözlemci, saha komiseri ve temsilciler her durumda kamu görevlisi deği
 - **Hakem, gözlemci, saha komiseri ve temsilciler**, görevleriyle bağlantılı olarak kendilerine karşı işlenen suçlarda **kamu görevlisi** sayılır (m. 20). Bu nedenle hakeme yönelik hakaret veya yaralama, kamu görevlisine karşı işlenmiş gibi **ağırlaştırılmış** cezayı gerektirir.
 - Özel güvenlik bulundurmayan kulübe eksik her görevli için **300 TL**; elektronik sistem yükümlülüklerine aykırılıkta her maç için süper ligde **100.000 TL**, bir alt ligde **80.000 TL**, basketbol, voleybol ve hentbolda **20.000 TL** idari para cezası (m. 21).
 - Kendisine tahsis edilenden başka yere oturmakta **ısrar eden** seyirci **zorla dışarı çıkarılır** (m. 21/4).
-- Sporda şiddeti teşvik eden basın açıklamasına **5.000–50.000 TL**; yönetici yaparsa **beş katına kadar** artırım ve **1 yıl** seyirden yasaklanma; haber sınırlarını aşarak yayımlayan yayın kuruluşuna **100.000–500.000 TL** idari para cezası (m. 22).
+- Sporda şiddeti teşvik eden basın açıklamasına, fiil **suç oluşturmadığı takdirde**, **5.000–50.000 TL**; yönetici yaparsa **beş katına kadar** artırım ve **1 yıl** seyirden yasaklanma; haber sınırlarını aşarak yayımlayan yayın kuruluşuna **100.000–500.000 TL** idari para cezası (m. 22).
 - Yargılama: HSK'nın **ihtisas mahkemesi** olarak görevlendirdiği **asliye ceza mahkemeleri**; idari para cezası ve idari yaptırımlara **Cumhuriyet savcısı** karar verir (m. 23).
 
 :::ornek Örnek 5 — Seyirden yasaklanma süresi

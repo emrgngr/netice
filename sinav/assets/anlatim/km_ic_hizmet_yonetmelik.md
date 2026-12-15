@@ -73,7 +73,7 @@ Sınavlarda iki kural sık karıştırılır. Kural, astın kanuna aykırı buld
 
 **Mükâfat:** Silahlı Kuvvetler mensuplarının göreceği en büyük mükâfat, ahlak ve ilimde parlayarak iyi sicil almak, terfi etmek ve yükselmektir. Ödüle hak kazanmak için görevin büyük zorluklar karşısında, gücün üstünde bir çabayla ve herkesin takdirini kazanacak biçimde yapılmış olması gerekir. Mükâfatlar **törenle, herkesin önünde** verilir; madalyalar en büyük üst eliyle takılır.
 
-**Ceza:** Cezanın amacı suçluyu uyarmanın yanında **diğerlerine ibret** olmasıdır; tam adaletle ve zamanında verilmelidir. Disiplin cezalarının verilmesi özel kanuna (6413 sayılı TSK Disiplin Kanunu) göredir. Subay, askerî memur, astsubay ve sivil personele verilen cezalar **en geç iki gün** içinde bir derece üst amire yazıyla bildirilir ve sicile işlenir. Cezasını bitiren personel **en geç 48 saat** içinde cezayı veren amire giderek cezasını çektiğini saygıyla bildirir.
+**Ceza:** Cezanın amacı suçluyu uyarmanın yanında **diğerlerine ibret** olmasıdır; tam adaletle ve zamanında verilmelidir. Disiplin cezalarının verilmesi özel kanuna (6413 sayılı TSK Disiplin Kanunu) göredir. Subay, askerî memur, astsubay ve sivil personele verilen cezalar **en geç iki gün** içinde bir derece üst amire yazıyla bildirilir ve sicile işlenir. Disiplin yoluyla cezalandırılan bu personel, cezasını bitirdikten sonra **en geç 48 saat** içinde cezayı veren amire (amir aynı garnizon dışında ve uzaktaysa en büyük amire) giderek cezasını çektiğini saygıyla bildirir (m. 56).
 
 :::ornek Şikâyet usulü
 Bir piyade bölüğünde yemeklerin yetersizliğinden rahatsız olan on iki er, ortak bir dilekçe hazırlayıp doğrudan tugay komutanına göndermiştir. Yönetmeliğe göre bu davranış için aşağıdakilerden hangisi doğrudur?

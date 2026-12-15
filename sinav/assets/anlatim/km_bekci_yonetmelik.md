@@ -28,28 +28,28 @@ Kadro ve kuruluş yönünden bağlı oldukları ve amir olarak yetkilendirilmiş
 
 **Görev bölgesi**, istihdam edilen teşkilatın yetkili amirlerince emniyet ve asayiş bakımından önemli yerler dikkate alınarak belirlenir. Emniyette **günlük görev belgesinde**, jandarmada **hizmet kâğıdında** gösterilir.
 
-**Çalışma süresi** haftalık **40 saattir**. Günlük saatler, görev bölgesindeki **güneşin batış ve doğuş saatleri** esas alınarak bu aralıkta belirlenir; yani bekçi esas olarak **gece** çalışan kolluk birimidir. Emniyet ve asayişin gerektirdiği hâller ile zorunluluk durumları dışında bu süre ve saatlerin dışında çalıştırılamaz.
+**Çalışma süresi** haftalık **40 saattir**. Günlük saatler, görev bölgesindeki **güneşin batış ve doğuş saatleri** esas alınarak bu aralıkta belirlenir; yani bekçi esas olarak **gece** çalışan kolluk birimidir. Bu süre ve saatler ancak aşağıdaki istisnai hâllerde aşılabilir (9/4/2026 tarihli değişiklik).
 
 İstisnalar iki kademelidir:
 
 | Durum | Yetkili makam | Şart |
 |---|---|---|
-| Personel yetersizliği, görev yoğunluğu | İl emniyet müdürü veya il jandarma komutanının **teklifi**, **valinin onayı** | Haftada **bir gün istirahat** verilmesi |
-| OHAL, terör, toplumsal olay, doğal afet, salgın, mevsim koşulları | Genel Müdür veya Genel Komutanın **teklifi**, **Bakan onayı** | Zorunluluk hâli |
+| Personel yetersizliği, görev yoğunluğu ve benzeri durumlar | **Valinin onayı** | Haftalık süre en fazla **56 saate** çıkarılabilir; durum ortadan kalkınca fazla çalışılan süre **istirahat süresine eklenir** |
+| OHAL, terör, toplumsal olay, doğal afet, salgın, mevsim koşulları | **Bakanın onayı** | Güvenlik, kamu düzeni ve görevi etkileyen zorunluluk hâlinde gece zaman dilimi **dışında** da çalıştırılabilir |
 
 **Görev bölgesini terk yasağı (m. 7):** Bekçi görevle ilgili bir zorunluluk olmadıkça bölgesini terk edemez; zaruri durumda terk ederse **gecikmeksizin sıralı amirlerine** bilgi verir.
 
 :::ornek Çalışma süresinin artırılması
 Bir ilde kış aylarında hırsızlık olaylarının artması ve bekçi sayısının yetersiz kalması üzerine, bekçilerin haftalık çalışma süresinin 48 saate çıkarılması isteniyor. Yönetmeliğe göre bu artış nasıl yapılır?
 
-A) İlçe emniyet müdürünün kararıyla, istirahat günü verilmeden
-B) İl emniyet müdürünün teklifi ve valinin onayıyla, haftada bir gün istirahat verilerek
+A) İlçe emniyet müdürünün kararıyla, fazla çalışma karşılığı verilmeden
+B) Valinin onayıyla; durum ortadan kalkınca fazla çalışılan süre istirahat süresine eklenerek
 C) Yalnız İçişleri Bakanının kararıyla
 D) Bekçilerin yazılı rızasıyla
 E) Haftalık 40 saat hiçbir durumda aşılamaz
 ---
 **Çözüm**
-Personel yetersizliği ve görev yoğunluğu gibi emniyet ve asayişin gerektirdiği hâllerde, il emniyet müdürü (jandarma bölgesinde il jandarma komutanı) teklif eder, vali onaylar. Bu artış ancak bekçilere haftada bir gün istirahat verilmesi kaydıyla yapılabilir. Bakan onayı ise OHAL, afet ve salgın gibi olağanüstü zorunluluk hâllerinde gerekir.
+Personel yetersizliği ve görev yoğunluğu gibi emniyet ve asayişin gerektirdiği hâllerde haftalık 40 saatlik süre **valinin onayıyla** en fazla 56 saate kadar artırılabilir; 48 saat bu sınırın içindedir. Belirtilen durumlar ortadan kalkınca fazla çalışılan süre istirahat süresine eklenir (m. 6/1, 9/4/2026 değişikliği). Bakan onayı ise OHAL, afet ve salgın gibi zorunluluk hâllerinde bekçilerin gece zaman dilimi dışında çalıştırılması için gerekir.
 **Doğru cevap: B.**
 :::
 
@@ -129,6 +129,7 @@ Kontrol defteri veya hizmet kâğıdı görev boyunca yanda taşınır ve amir i
 - Bölge sınırında karşılaşan bekçiler olay bilgilerini birbirine aktarır ve gecikmeden devriyeye devam eder.
 - Bekçi bölgesindeki cadde ve sokakları, parkları, sağlık kuruluşlarını, kamu binalarını ve eğlence yerlerini **öğrenmek zorundadır**.
 - Uzak bölgelere araçla bırakılıp görev sonunda geri alınabilir.
+- **Araçla devriye** görevleri **genel kolluk nezaretinde** yerine getirilir; bu durumda bekçiler genel kolluğa tevdi edilen görevlerde genel kolluğa yardımcı olur (m. 12/2).
 
 ## 6. Yardım İsteme ve Düdük İşaretleri (m. 13)
 
@@ -167,7 +168,7 @@ Sürekli çalınan düdük yardım isteği işaretidir. Bunu duyan bekçi derhal
 - Yangın ve su baskınında mahalleliyi uyarır, kurumlara bildirir, ekipler gelene kadar koruyucu tedbir alır,
 - Toplum güvenliğini tehdit eden hayvanda kişileri uzaklaştırır, kolluğa ve belediyeye haber verir.
 
-**Önleyici ve koruyucu görevler (m. 15):** Devriye yürütür; konut, iş yeri ve araçlardaki eksik tedbirler için sahibine ulaşır; şüpheli durum ve kişileri kolluğa bildirir; kamu düzenini bozan gösteri ve karışıklıklarda genel kolluk gelene kadar önleyici tedbir alır; **uyuşturucu, kumar ve fuhuş** şüphesi bulunan yerleri kolluğa bildirir; can, mal ve ırza yönelik suçüstü hâlinde derhal müdahale edip şüpheliyi yakalar; yardım isteyen kişiye kolluk gelene kadar refakat eder; elektrik, su, doğalgaz arızalarında alanı güvene alıp halkı uyarır; gürültü yapanları engeller; trafiği engelleyen taşıtların kaldırılmasını sağlar; afetlerde paniği önler.
+**Önleyici ve koruyucu görevler (m. 15):** Devriye yürütür; görev bölgesindeki konut, iş yeri ve araçların güvenliğini temin edecek tedbirleri alır; şüpheli durum ve kişileri kolluğa bildirir; görevlendirildikleri kamu bina ve tesislerinin koruma ve güvenliğini temin eder; **uyuşturucu, kumar ve fuhuş** şüphesi bulunan yerleri kolluğa bildirir; can, mal ve ırza yönelik suçüstü hâlinde derhal müdahale edip şüpheliyi yakalar; yardım isteyen kişiye kolluk gelene kadar refakat eder; elektrik, su, doğalgaz arızalarında alanı güvene alıp halkı uyarır; görev bölgesinde tespit ettiği **kabahat fiillerini önler ve genel kolluğa bildirir**; trafiği engelleyen taşıtların kaldırılmasını sağlar; afetlerde paniği önler.
 
 ## 8. Durdurma ve Kimlik Sorma (m. 16)
 
@@ -187,6 +188,7 @@ Bekçi önce **bekçi olduğunu gösteren belgeyi** gösterir, **durdurma sebebi
 - Silah veya tehlikeli eşya bulunduğuna dair **yeterli şüphe** varsa yapılır,
 - **İlk durdurulan yerde** ve mümkün olduğunca başkalarının göremeyeceği şekilde yapılır; **başka yere götürülerek** kontrol yapılamaz,
 - **Kişinin cinsiyetindeki bekçi** tarafından yapılır; yoksa kolluk birimine haber verilir,
+- Araçlarda yalnız aracın **dışarıdan bakıldığında içi görünen bölümleri** kontrol edilir; bu amaçla **üst ve araç araması yapılamaz** (m. 16/6-b),
 - **Elbise çıkarılması** veya aracın dışarıdan görünmeyen bölümlerinin **açılması istenemez**,
 - Suç delili bulunursa kişi yakalanıp kolluğa teslim edilir; daha geniş kontrol gerekiyorsa kolluğa teslim edilir,
 - **Talep hâlinde** olay yerinde derhal **tutanak** düzenlenir.
@@ -218,7 +220,7 @@ Bekçi, **işlenmekte olan** veya **işlendikten sonra izleri meydanda olan** su
 
 Çocuklara **kelepçe** ve benzeri aletler takılamaz; zorunlu hâllerde kaçma ve tehlikeyi önleyici tedbirler alınır. Bekçi olay yerinde delilleri korur, tanıkların kimlik ve adreslerini tespit ederek kolluğa bildirir.
 
-Bekçiler **2559 sayılı PVSK'nın 16. maddesindeki** zor ve silah kullanma yetkisine sahiptir. Yönetmelikte sayılmayan diğer kolluk görev ve yetkilerini ise **ancak genel kolluk kuvvetlerinin nezaretinde** kullanabilirler.
+Bekçiler **2559 sayılı PVSK'nın 16. maddesindeki** zor ve silah kullanma yetkisine sahiptir. Mevzuatla genel kolluk kuvvetlerine tevdi edilen görevlerde ise **genel kolluk kuvvetlerine yardımcı olurlar** (m. 19, 9/4/2026 değişikliği).
 
 ## 10. Selam, Emir, Çalıştırma Yasağı ve Disiplin (m. 20–29)
 
@@ -248,7 +250,7 @@ Yönetmeliğin 25. maddesi, aday bekçilerden memuriyetle bağdaşmayan davranı
 
 :::akilda Akılda kalsın
 - Bekçi **silahlı kolluktur**; emniyette **polis memuru ve üstü**, jandarmada **subay, astsubay, uzman jandarma çavuş** rütbece üstüdür.
-- Haftada **40 saat**, gece saatleri; artırım **vali onayı + 1 gün istirahat**; olağanüstü hâlde **Bakan onayı**.
+- Haftada **40 saat**, gece saatleri; artırım **vali onayıyla en fazla 56 saat**, fazlası istirahate eklenir; olağanüstü hâlde gece dışı çalıştırma **Bakan onayı**.
 - Teçhizat görevde zorunlu; görev dışında yalnız **zati tabanca**; tabanca kontrolü **her hafta**.
 - Cezaevi/nezarethane: **ikisi teslim**; patlayıcı yeri: **şarjör teslim**; mahkeme/TBMM: **silah teslim**.
 - Devriye **en az 2**, kıdemli **sağda**; düdük **1 yoklama, 2 çağırma, sürekli yardım**, cevap **3 kesik**.
@@ -256,5 +258,5 @@ Yönetmeliğin 25. maddesi, aday bekçilerden memuriyetle bağdaşmayan davranı
 :::
 
 :::dayanak
-Çarşı ve Mahalle Bekçilerinin Çalışma Usul ve Esasları ile Kıyafetlerine Dair Yönetmelik (dayanak: 7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu m. 12 ve 14). Konu anlatımında mevzuat.gov.tr'de yayımlanan 12.12.2026 tarihli güncel resmî metin esas alınmıştır.
+Çarşı ve Mahalle Bekçilerinin Çalışma Usul ve Esasları ile Kıyafetlerine Dair Yönetmelik (dayanak: 7245 sayılı Çarşı ve Mahalle Bekçileri Kanunu m. 12 ve 14; RG 5/4/2023-32154; m. 6, 12, 15, 16 ve 19'da 9/4/2026 tarihli ve 33219 sayılı Resmî Gazete'de yayımlanan değişiklikler). Konu anlatımında mevzuat.gov.tr'de yayımlanan 12.12.2026 tarihli güncel resmî metin esas alınmıştır.
 :::

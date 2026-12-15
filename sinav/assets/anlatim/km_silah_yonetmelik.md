@@ -35,7 +35,7 @@ Tabanca için iki ölçü sınırı vardır: namlu (fişek yatağı hariç) en f
 
 ## 2. Ruhsat Türleri, Süreleri ve Bulundurma Kuralları (m. 3–6)
 
-Yönetmelik iki temel ruhsat türü öngörür. **Bulundurma ruhsatı**, silahın yalnız ruhsatta yazılı mesken veya işyerinde bulundurulmasına izin verir. **Taşıma ruhsatı** ise silahın, Kanunun ek 1. maddesinde sayılan yasak yerler dışında her yerde ve her zaman üstte taşınmasına izin verir. Ek 1. maddedeki yasak yerler arasında mahkemeler, kamu kurumlarının belirli bölümleri, okullar, ibadethaneler, toplantı ve gösteri yürüyüşleri gibi yerler bulunur.
+Yönetmelik iki temel ruhsat türü öngörür. **Bulundurma ruhsatı**, silahın yalnız ruhsatta yazılı mesken veya işyerinde bulundurulmasına izin verir. **Taşıma ruhsatı** ise silahın, Kanunun ek 1. maddesinde sayılan yasak yerler dışında her yerde ve her zaman üstte taşınmasına izin verir. Ek 1. maddedeki yasak yerler şunlardır: duruşmalar ve mahkeme salonları, hastanelerin psikiyatri bölümleri ve akıl hastaneleri, ceza ve tutukevleri ile ıslah ve infaz kurumları; öğrenci yurtları ve eğitim-öğretim kurumları, siyasi parti toplantıları, toplantı ve gösteri yürüyüşleri, sendika ve dernekler ile bunların toplantı ve kongreleri, spor karşılaşması veya yarışmalarının yapıldığı yerler, grev ve lokavt yapılan iş yerleri; TBMM ana binaları ile Meclis Başkanlığınca belirlenen yerler.
 
 Ruhsatlar **beş yıl** süreyle geçerlidir ve her beş yılda bir yenilenir. Yenileme yapılmazsa ruhsat hemen iptal edilmez; süre bitiminden itibaren **altı ay** içinde yenileme yapılmazsa başka bir işleme gerek kalmadan iptal edilmiş sayılır. Bu altı aylık süre, unutkanlık nedeniyle kişilerin doğrudan suç işlemiş duruma düşmesini önleyen bir güvencedir. Süresi biten **taşıma ruhsatı**, yenisi verilinceye kadar **bulundurma ruhsatı** yerine geçer. Bu nedenle süresi geçmiş taşıma ruhsatıyla silahını üstünde taşıyan kişi, silahı evinde tutabileceği hâlde dışarıda taşıdığı için hukuka aykırı davranmış olur.
 
@@ -43,7 +43,7 @@ Bazı makam sahipleri için süre kaydı yoktur: Cumhurbaşkanı, bakanlar, TBMM
 
 Bulundurma ruhsatı için kişinin **21 yaşını doldurmuş Türk vatandaşı** olması gerekir. Silah yalnız ruhsatta gösterilen mesken veya işyerinde bulundurulabilir. Yönetmelik özellikle **taşıt araçlarının mesken veya işyeri sayılmayacağını** belirtir. Bulundurma ruhsatlı silahın başka bir yere nakli, mahallin en büyük mülki amirince verilen **Silah Nakil Belgesi** (EK-2) ile yapılır. Ruhsat sahibinin adresi değişirse bu durum bildirilir; dosya yeni adresin bulunduğu mülki amirliğe gönderilir ve harç alınmadan yeni ruhsat düzenlenir.
 
-Kamu görevlilerine verilen ruhsatlar harçsızdır. Ruhsatlı silahın mermileri için ayrıca ruhsat aranmaz. Demirbaş silahı, yetkili birden fazla personel sırayla taşıyabilir.
+Kamu görevlilerine verilen ruhsatlar harçsızdır. Ruhsatlı silahın mermileri için ayrıca ruhsat aranmaz. Demirbaş silah, kurum veya kuruluşun silah taşımaya yetkili birden fazla personeli tarafından taşınabilir (m. 5); ancak silahı yalnız **adına silah taşıma ruhsatı düzenlenen kişi** taşıyabilir, ruhsat sahibi de ruhsatta kayıtlı demirbaş silah dışında başka silah taşıyamaz (ek m. 3).
 
 :::dikkat Araç mesken değildir
 Sınavlarda sık kurulan tuzak şudur: Bulundurma ruhsatı olan kişi silahını otomobilinin torpidosunda tutmaktadır. Yönetmeliğe göre taşıt araçları mesken veya işyeri sayılmaz; dolayısıyla araçta silah bulundurmak, bulundurma ruhsatının kapsamı dışındadır. Silahın araçla bir yerden başka yere götürülmesi gerekiyorsa mutlaka Silah Nakil Belgesi alınmalıdır.
@@ -73,7 +73,7 @@ Yönetmelik, taşıma ruhsatını dört ayrı gruba göre düzenler.
 
 **Valilerin verebileceği ruhsatlar (m. 9):** Basın kartı sahipleri, kuyumcular (şirket hâlinde ise en fazla iki ortak), patlayıcı madde satıcıları, banka genel müdür, bölge ve şube müdürleri, pilotlar, belirli ciro ve vergi eşiğini aşan tacir ve sanayiciler, büyük tarım işletmesi sahipleri, büyük sürü sahipleri ve belirli büyüklükteki müteahhitler bu gruptadır. Ruhsatı valiler verir.
 
-**Emekli kamu görevlileri (m. 10):** Mülki idare amirliği hizmetleri sınıfından emekli olanlar, hâkim ve savcılar, Sayıştay başkan ve üyeleri, diplomatlar, emniyet hizmetleri sınıfı personeli ve MİT mensupları, orman muhafaza memurları, gümrük muhafaza personeli, ceza infaz kurumu müdürleri ve infaz koruma memurları, görevleriyle ilişiği kesilen güvenlik korucuları (en fazla bir silah) ve en az bir dönem seçimle görev yapmış muhtarlar, ikamet ettikleri yer valiliğine başvurarak taşıma ruhsatı alabilir. Görevine soruşturma veya yargı kararıyla son verilenler ile terör örgütleriyle iltisakı veya irtibatı olanlar bu haktan yararlanamaz.
+**Emekli kamu görevlileri (m. 10):** Mülki idare amirliği hizmetleri sınıfından emekli olanlar, hâkim ve savcılar, Sayıştay başkan ve üyeleri, diplomatlar, emniyet hizmetleri sınıfı personeli ve MİT mensupları, orman muhafaza memurları, gümrük muhafaza personeli, ceza infaz kurumu müdürleri ve infaz koruma memurları, görevleriyle ilişiği kesilen güvenlik korucuları (en fazla bir silah) ve en az bir dönem seçimle köy veya mahalle muhtarlığı, belediye başkanlığı ya da il genel meclis üyeliği yapmış olanlar, ikamet ettikleri yer valiliğine başvurarak taşıma ruhsatı alabilir. Soruşturma sonucu veya kesinleşmiş yargı kararıyla görevine son verilenler ile terör örgütleriyle iltisakı veya irtibatı olanlara ilişkin istisna yalnız bu son gruba (muhtar, belediye başkanı ve il genel meclis üyeleri, m. 10/1-o) özgüdür; diğer emekliler bakımından engel, meslekten veya Devlet memurluğundan çıkarılma gibi Kanunun 7/1-4. maddesinde ve Yönetmeliğin 16/1-j maddesinde sayılan hâllerdir.
 
 :::ornek Yetkili makam
 Bir şehidin annesi, oğlunun şehadetinden sonra tehdit aldığını belirterek taşıma ruhsatı için başvurmuştur. Bakanlık, bu tür başvuruları değerlendirme yetkisini daha önce yazılı olarak valiye devretmiştir. Yönetmeliğe göre aşağıdakilerden hangisi doğrudur?
@@ -151,7 +151,7 @@ Ruhsatlı silah satış veya hibe yoluyla başkasına devredilebilir. Devir, **n
 
 Silah satışları **15 günlük** dönemler hâlinde bildirilir. Emniyet hizmetleri sınıfı personelinin ruhsat işlemleri Emniyet Genel Müdürlüğünce yürütülür. Gümrüğe terk edilen silahların kimlere satılacağı Bakanlıkça belirlenir.
 
-Her silah için yılda en fazla **200 adet** mermi satın alınabilir. Mermiler Makine ve Kimya Endüstrisi ürünlerinden veya ithal yoluyla karşılanır.
+Her silah için yılda en fazla **200 adet** mermi satın alınabilir; bu miktar **İçişleri Bakanınca beş katına kadar** artırılabilir (m. 24). Mermiler Makine ve Kimya Endüstrisi ürünlerinden veya ithal yoluyla karşılanır.
 
 :::ornek Devir usulü
 Ruhsatlı tabancasını satmak isteyen bir vatandaş, alıcıyla noterde satış sözleşmesi imzalamıştır. Alıcı henüz ruhsat almadan silahı hemen teslim almak istemektedir. Yönetmeliğe göre aşağıdakilerden hangisi doğrudur?
@@ -226,7 +226,7 @@ Ek maddeler uygulamada önemlidir:
 - Engeller: ateşli silahla suç, taksirli hariç 1 yıldan fazla hapis, sayılan yüz kızartıcı suçlar, 6 ayda bildirmeme.
 - Şart kaybı ve ölüm: 6 ay; mirasçılarda tüm mirasçıların muvafakati.
 - Devir: noter, ruhsatsız teslim yok, devralan 60 gün; satış bildirimi 15 gün.
-- Yılda en fazla 200 mermi.
+- Yılda en fazla 200 mermi; Bakan beş katına kadar artırabilir.
 - Bıçak üstte taşınmaz; hatıra ve antika silaha yalnız bulundurma.
 - Poligon: yarı açık 80 m; trap-skeet 600 m.
 :::

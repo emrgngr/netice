@@ -36,7 +36,7 @@ Yönetmelik; **müsabaka öncesinde, esnasında ve sonrasında**, spor alanları
 | | İl spor güvenlik kurulu | İlçe spor güvenlik kurulu |
 |---|---|---|
 | **Başkan** | **Vali** veya görevlendireceği **vali yardımcısı** | **Kaymakam** |
-| **Üyeler** | Belediye, il jandarma komutanlığı, il emniyet müdürlüğü, gençlik ve spor, sağlık, millî eğitim il müdürlükleri, federasyon ve amatör spor kulüpleri konfederasyonu temsilcileri, valinin belirlediği **bir hukukçu**, farklı kulüplerden **en az iki** taraftardan sorumlu temsilci | İl kurulundaki kurumların ilçe temsilcileri, kaymakamın belirlediği bir hukukçu, varsa iki kulüp temsilcisi |
+| **Üyeler** | Belediye, il jandarma komutanlığı, il emniyet müdürlüğü, gençlik ve spor, sağlık, millî eğitim il müdürlükleri, federasyon ve amatör spor kulüpleri konfederasyonu temsilcileri, valinin belirlediği **bir hukukçu**, farklı spor kulüplerine mensup, taraftardan sorumlu kulüp temsilcisi **en az iki** yönetici | İl kurulundaki kurumların ilçe temsilcileri, kaymakamın belirlediği bir hukukçu, varsa farklı kulüplere mensup, taraftardan sorumlu kulüp temsilcisi en az iki yönetici |
 | **Toplantı** | **Ayda bir** olağan, gerekirse olağanüstü | Aynı |
 | **Karar** | Katılanların **oy çokluğu** | Aynı |
 
@@ -147,7 +147,7 @@ D) Maçı kendi kararıyla iptal etmek
 E) Taraftarları kulübe şikâyet etmek
 ---
 **Çözüm**
-Müsabaka güvenlik amiri, Kanun ve Yönetmeliğe aykırı davrananların tespitini ve şartlar uygunsa alan dışına çıkarılmasını sağlar. Mevcut şartlar ve kamu düzeni gerekçesiyle anında dışarı çıkarılması uygun görülmeyen kişi veya grupları ise kamera ve fotoğraf makinesi gibi teknik araçlarla tespit ettirir, eylemleri tanık veya belgelerle delillendirerek haklarında kanuni işlem yapılmasını sağlar. Maçı iptal etme yetkisi hakemdedir.
+Müsabaka güvenlik amiri, Kanun ve Yönetmeliğe aykırı davrananların tespitini ve şartlar uygunsa alan dışına çıkarılmasını sağlar. Mevcut şartlar ve kamu düzeni gerekçesiyle anında dışarı çıkarılması uygun görülmeyen kişi veya grupları ise kamera ve fotoğraf makinesi gibi teknik araçlarla tespit ettirir, eylemleri tanık veya belgelerle delillendirerek haklarında kanuni işlem yapılmasını sağlar. Maçı kendi kararıyla iptal etmek ise Yönetmelikte müsabaka güvenlik amirine tanınmış bir yetki değildir.
 **Doğru cevap: C.**
 :::
 

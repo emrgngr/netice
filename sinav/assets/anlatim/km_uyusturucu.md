@@ -157,7 +157,7 @@ E) Kenevir ekimi serbest olduğundan işlem yapılmaz.
 :::
 
 
-:::ornek Örnek 6 — İzin belgesinden fazla ekim
+:::ornek Örnek 4 — İzin belgesinden fazla ekim
 Tarım ve Orman Bakanlığından 5 dekar lif amaçlı kenevir izni alan bir çiftçi, bilerek 12 dekar alana ekim yapmıştır. Esrar elde etme amacı tespit edilmemiştir. Hangisi doğrudur?
 A) Fiil 4–12 yıl hapis gerektirir.
 B) Fiil yalnız idari para cezası gerektirir.
@@ -198,7 +198,7 @@ hâllerinde araç sahibine **iade edilmez**. Sahibi aracın değeri kadar **temi
 
 **Anayasa Mahkemesi**'nin 20.07.2022 tarihli kararı (E. 2020/98, K. 2022/87) ile tasfiye hükmü **(c) bendi** yönünden ve **satış dışı yöntemlerle tasfiye** yönünden iptal edilmiştir. Yani yalnız "önemli miktarda madde ele geçirilmesi" sebebiyle araç tasfiye edilemez.
 
-:::ornek Örnek 4 — Gizli bölmeli araç
+:::ornek Örnek 5 — Gizli bölmeli araç
 Gümrük kapısında, bagaj tabanında özel olarak yapılmış gizli bölmede uyuşturucu bulunan araç hakkında hangisi doğrudur?
 A) Araç sahibine derhal iade edilir.
 B) Araca el konulur; özel tertibat bulunduğu için iade edilmez, sahibi 30 gün içinde değeri kadar teminat verirse iade edilir, aksi hâlde satılarak tasfiye edilir.
@@ -209,7 +209,7 @@ E) Araç sahibine idari para cezası verilir, araç iade edilir.
 **Cevap: B.** Ek madde 2'ye göre suçu kolaylaştıracak **özel tertibatı** bulunan araç sahibine **iade edilmez**; sahibi **30 gün** içinde aracın değeri kadar teminat verirse iade edilir, aksi hâlde soruşturma sonucu beklenmeksizin **satış yoluyla** tasfiye edilir.
 :::
 
-:::ornek Örnek 5 — Öncül madde
+:::ornek Örnek 6 — Öncül madde
 Bir kimya firmasının deposunda Sağlık Bakanlığı izni olmadan 1988 BM Sözleşmesi Tablo I'de yer alan bir kimyasal bulunmuştur. Firmanın uyuşturucu üretimiyle bağlantısına dair delil yoktur. Hangi yaptırım uygulanır?
 A) TCK m. 188'e göre hapis cezası
 B) Mahalli mülki amirce 10.000–100.000 TL idari para cezası ve maddenin mülkiyetinin kamuya geçirilmesi

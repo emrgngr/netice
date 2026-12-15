@@ -22,8 +22,9 @@ Kolluk açısından bu Yönetmelik son derece önemlidir: polis ve jandarma pers
 | **Çocuk** | Daha erken yaşta ergin olsa bile **18 yaşını doldurmamış** kişi |
 | **Korunma ihtiyacı olan çocuk** | Bedensel, zihinsel, ahlaki, sosyal veya duygusal gelişimi ile kişisel güvenliği tehlikede olan, ihmal veya istismar edilen ya da suç mağduru çocuk |
 | **Suça sürüklenen çocuk** | Kanunlarda suç olarak tanımlanan bir fiili işlediği iddiasıyla hakkında soruşturma veya kovuşturma yapılan ya da işlediği fiilden dolayı güvenlik tedbirine karar verilen çocuk |
-| **Kurum** | Aile ve Sosyal Politikalar il veya ilçe müdürlüğü (bugünkü adıyla Aile ve Sosyal Hizmetler il müdürlüğü) |
-| **Hâkim** | Çocuk hâkimi; çocuk mahkemesi olmayan yerlerde ilgili mahkeme hâkimi |
+| **Kurum** | Çocuğun bakılıp gözetildiği, hakkında verilen tedbir kararlarının yerine getirildiği resmî veya özel kurumlar |
+| **Çocuk hâkimi** | Hakkında kovuşturma başlatılmış olanlar hariç, suça sürüklenen ve korunma ihtiyacı olan çocuklar hakkında tedbir kararlarını veren çocuk mahkemesi hâkimi |
+| **Mahkeme** | Çocuk mahkemeleri ile çocuk ağır ceza mahkemeleri; bunların bulunmadığı yerlerde aile veya asliye hukuk mahkemeleri ile ceza mahkemeleri |
 
 "Daha erken yaşta ergin olsa bile" ifadesi önemlidir. Türk Medeni Kanunu'na göre evlenme ile ergin olunabilir veya mahkeme kararıyla erginlik kazanılabilir. Ancak bu Yönetmelik ve 5395 sayılı Kanun bakımından 17 yaşında evlenmiş bir kişi de **çocuk** sayılır ve korunma tedbirlerinden yararlanabilir.
 
@@ -37,7 +38,7 @@ Yönetmelik, Kanun'a paralel olarak beş tedbir türü sayar. Bunları akılda t
 | **Eğitim** | Çocuğun bir eğitim kurumuna gündüzlü veya yatılı olarak devamı ya da bir meslek edinmesi için kursa veya iş yerine yerleştirilmesi |
 | **Bakım** | Çocuğa bakmakla yükümlü olanın herhangi bir nedenle görevini yerine getirememesi hâlinde çocuğun resmî veya özel bakım ya da koruyucu aile hizmeti veren bir kuruluşa yerleştirilmesi |
 | **Sağlık** | Çocuğun fiziksel ve ruhsal sağlığının korunması, tedavisi ile bağımlılık yapan maddeleri kullanan çocukların tedavi ve rehabilitasyonu |
-| **Barınma** | Barınma yeri olmayan çocuklu kişiye veya hamile kadına uygun bir barınma yeri sağlanması |
+| **Barınma** | Yeterli ve sağlıklı barınma yeri olmayan çocuklu kimselere veya hayatı tehlikede olan hamile kadınlar ile çocuklarına uygun barınma yeri sağlanması |
 
 Bu tedbirler **ceza değildir**. Amaç çocuğu cezalandırmak değil, onu korumak ve topluma kazandırmaktır. Bu nedenle bir tedbir hem suç mağduru çocuğa hem de suça sürüklenen çocuğa uygulanabilir. Örneğin hırsızlık şüphesiyle yakalanan 14 yaşındaki bir çocuk hakkında, ceza yargılaması sürerken aynı zamanda eğitim veya danışmanlık tedbiri verilebilir.
 
@@ -51,7 +52,7 @@ D) Sağlık
 E) Barınma
 ---
 **Çözüm**
-Bakım tedbiri, çocuğa bakmakla yükümlü olan kişinin herhangi bir nedenle bu görevi yerine getirememesi hâlinde uygulanır. Burada baba hastanede yattığı için bakım görevini yerine getiremez ve başka yakın yoktur. Çocuk resmî veya özel bir bakım kuruluşuna ya da koruyucu aileye yerleştirilir. Barınma tedbiri ise barınma yeri olmayan çocuklu kişiye veya hamile kadına yöneliktir; danışmanlık ve eğitim ise bakımsızlık sorununu tek başına çözmez.
+Bakım tedbiri, çocuğa bakmakla yükümlü olan kişinin herhangi bir nedenle bu görevi yerine getirememesi hâlinde uygulanır. Burada baba hastanede yattığı için bakım görevini yerine getiremez ve başka yakın yoktur. Çocuk resmî veya özel bir bakım kuruluşuna ya da koruyucu aileye yerleştirilir. Barınma tedbiri ise yeterli ve sağlıklı barınma yeri olmayan çocuklu kimselere veya hayatı tehlikede olan hamile kadınlar ile çocuklarına yöneliktir; danışmanlık ve eğitim ise bakımsızlık sorununu tek başına çözmez.
 **Doğru cevap: C.**
 :::
 
@@ -127,7 +128,7 @@ Tedbir kararı yargı kararıdır ve kural olarak çocuk hâkimince verilir. Ço
 **Doğru cevap: C.**
 :::
 
-## 6. Güvenlik Tedbirleri, Sosyal İnceleme ve Çocuğun Görüşü (m. 9–10)
+## 6. Güvenlik Tedbirleri, Sosyal İnceleme ve Çocuğun Görüşü (m. 8–9)
 
 Ceza sorumluluğu bakımından yaş grupları Türk Ceza Kanunu'nun 31. maddesinde düzenlenmiştir. Yönetmelik bu ayrıma göre uygulamayı şöyle belirler:
 
@@ -140,32 +141,32 @@ Ceza sorumluluğu bakımından yaş grupları Türk Ceza Kanunu'nun 31. maddesin
 
 Çocuklara özgü güvenlik tedbirleri, 5395 sayılı Kanun'daki koruyucu ve destekleyici tedbirlerle aynı içeriktedir (danışmanlık, eğitim, bakım, sağlık, barınma). Bu nedenle 11 yaşındaki bir çocuk ağır bir fiil işlese bile hapis cezası almaz, onun hakkında yalnız bu tedbirler uygulanır.
 
-**Sosyal inceleme:** Tedbir kararı verilmeden önce çocuğun ailesi, sosyal çevresi, eğitimi ve sağlık durumu hakkında sosyal çalışma görevlisince rapor hazırlanması esastır. Güvenlik tedbiri uygulanacak gruplarda sosyal inceleme **zorunludur**.
+**Sosyal inceleme:** Tedbir kararı verilmeden önce çocuk hakkında sosyal inceleme **yaptırılabilir**. Ancak fiil sırasında 12 yaşını bitirmiş 15 yaşını doldurmamış çocuklar ile 15–18 yaş arası sağır ve dilsizlerde, fiilin hukuki anlam ve sonuçlarını algılama ve davranışlarını yönlendirme yeteneğinin takdiri için sosyal inceleme yaptırılması **zorunludur** (m. 8/11).
 
 **Çocuğun görüşü:** **Yeterli idrak gücüne sahip** çocuğun görüşü alınır. Bu, BM Çocuk Haklarına Dair Sözleşme'nin "çocuğun görüşüne saygı" ilkesinin yansımasıdır.
 
-**Kurum bakımı son çaredir:** Çocuğun ailesinden ayrılması, ancak ailesi yanında desteklenmesinin mümkün olmadığı hâllerde başvurulacak **en son tedbirdir**. Önce danışmanlık, eğitim veya ailesi yanında sosyal ekonomik destek düşünülür.
+**Kurum bakımı son çaredir:** Çocuğun ailesinden ayrılması, ancak ailesi yanında desteklenmesinin mümkün olmadığı hâllerde başvurulacak **en son tedbirdir**. Önce çocuğu aile içinde destekleyen danışmanlık, eğitim ve sağlık tedbirleri düşünülür; ancak çocuğun teslim edileceği kişilerin durumu nedeniyle yarar ve esenliğinin tehlikeye düşebileceği tespit edilirse, diğer tedbirler yanında kurumda bakım veya barınma tedbiri öncelikle değerlendirilir (m. 8/12).
 
 ### Kararların gönderileceği yerler
 
 | Tedbir | Kararın gönderildiği yer |
 |---|---|
-| Danışmanlık ve barınma | Millî Eğitim Bakanlığı, Aile ve Sosyal Politikalar Bakanlığı veya yerel yönetimlerin ilgili birimleri |
+| Danışmanlık ve barınma | İl millî eğitim müdürlükleri, Aile ve Sosyal Politikalar il veya ilçe müdürlükleri ya da yerel yönetimler |
 | Eğitim | **İl millî eğitim müdürlüğü** veya Çalışma ve Sosyal Güvenlik Bakanlığı bölge müdürlüğü |
 | Bakım | Aile ve Sosyal Politikalar il veya ilçe müdürlüğü |
 | Sağlık | **İl sağlık müdürlüğü** |
 
 ## 7. Tedbirlerin Uygulanması ve Kolluğun Görevleri (m. 11–17)
 
-**Derhal uygulama (m. 11):** Tedbir kararları **kesinleşmesi beklenmeksizin derhal** uygulanır. Bunun nedeni basittir: itiraz süresini beklemek çocuğun zarar görmeye devam etmesi demektir.
+**Derhal uygulama (m. 9/2):** Tedbir kararları **kesinleşmesi beklenmeksizin derhal** uygulanır. Bunun nedeni basittir: itiraz süresini beklemek çocuğun zarar görmeye devam etmesi demektir.
 
-**Sona erme:** Tedbirler çocuğun **18 yaşını doldurmasıyla kendiliğinden** sona erer. Ancak eğitimine devam eden çocuk hakkında, **çocuğun rızası alınarak**, öğrenimi süresince tedbirin uzatılmasına karar verilebilir. Böylece üniversiteye başlayan ve devlet korumasında büyüyen genç, 18 yaşını doldurduğunda sokakta kalmaz.
+**Sona erme:** Tedbirler çocuğun **18 yaşını doldurmasıyla kendiliğinden** sona erer. Ancak eğitimine devam eden çocuk hakkında, **çocuğun rızası alınarak**, eğitim ve öğrenimine devam edebilmesi için tedbirin belli bir süre daha uygulanmasına karar verilebilir (m. 11/3). Böylece üniversiteye başlayan ve devlet korumasında büyüyen genç, 18 yaşını doldurduğunda sokakta kalmaz.
 
-**Bakım tedbiri (m. 14):** Bakım kararı verilen çocuk, **kolluk tarafından ilk sağlık kontrolünden geçirildikten sonra** ilgili kuruluşa teslim edilir. Çocuğun sağlık giderleri sosyal güvencesi yoksa Sağlık Bakanlığınca karşılanır.
+**Bakım tedbiri (m. 14):** Bakım kararı verilen çocuk, **kolluk tarafından ilk sağlık kontrolünden geçirildikten sonra** ilgili kuruluşa teslim edilir. Sağlık kontrolü ve tedaviye ilişkin hizmetlerden doğan tüm giderler Sağlık Bakanlığınca karşılanır.
 
 **Barınma tedbiri (m. 15):** Talep hâlinde barınılan yerin **adresi ve kimlik bilgileri gizli** tutulur. Bu hüküm özellikle şiddet gören anne ve çocuklarının failden korunması için hayati önemdedir.
 
-**Sağlık tedbiri (m. 16):** Başkalarının hayatı için tehlikeli akıl hastası olduğu anlaşılan çocuk **yüksek güvenlikli sağlık kuruluşunda** tedavi altına alınır ve kuruluş **en geç üçer aylık dönemlerde** hâkime bilgi verir. Uyuşturucu veya uyarıcı madde **bağımlılığı tedavisinde çocuğun rızası aranmaz**.
+**Sağlık tedbiri (m. 16):** Sağlık kurulu raporuna göre toplum açısından tehlikeli olan akıl hastası çocuk **yüksek güvenlikli sağlık kuruluşunda** tedavi altına alınır ve kuruluş **en geç üçer aylık dönemlerde** hâkime bilgi verir. Uyuşturucu veya uyarıcı madde **bağımlılığı tedavisinde çocuğun rızası aranmaz**.
 
 **Kolluğun yükümlülüğü (m. 17):** Kolluk, bakım ve barınma tedbirlerinin yerine getirilmesine ilişkin talepleri **geciktirmeksizin** yerine getirir. Çocuğun kuruluşa götürülmesi, ailesinden alınması gibi işlemlerde kolluk desteği esastır.
 
@@ -211,9 +212,9 @@ Kolluk amirlerinin il koordinasyon kurulunda yer alması, tedbirlerin uygulanmas
 
 **İzinsiz ayrılma:** Kuruluştan izinsiz ayrılan çocuk için **tutanak** tutulur, durum **en seri şekilde kolluğa** bildirilir ve **hâkime bilgi** verilir. Kolluk çocuğu bulduğunda kuruluşa iade eder.
 
-**Kayıt düzeni:** Tedbir kararlarının izlenmesi için **tedbir kararları defteri** ve her çocuk için **tedbir kartonu** tutulur.
+**Kayıt düzeni:** Tedbir kararlarının izlenmesi için hâkim veya mahkemece **koruyucu ve destekleyici tedbir kararları defteri** tutulur; kararlar ayrıca tarih ve karar sırasıyla **tedbir kararları kartonuna** konulur (m. 23–24).
 
-**Eğitim:** Kolluğun **çocuk birimi** personeline ve sosyal çalışma görevlilerine çocuk hakları, çocuk hukuku ve çocukla iletişim konularında eğitim verilir.
+**Eğitim:** Kolluğun **çocuk birimlerinde** görevli personeline kendi kurumlarınca çocuk hukuku, çocuk suçluluğunun önlenmesi, çocuk gelişimi ve psikolojisi, sosyal hizmet gibi konularda eğitim verilir; tedbir kararlarını uygulayan çalışanlar için de hizmet içi eğitim programları düzenlenir (m. 25).
 
 **Gizlilik:** Tedbir dosyaları **gizlidir**; dosyadaki bilgiler amacı dışında kullanılamaz ve açıklanamaz. **Avukat** bu gizlilik kuralına tabi değildir, dosyayı inceleyebilir.
 
