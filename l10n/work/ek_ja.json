@@ -4666,7 +4666,7 @@
 "Kâğıdı gelmeyen ve numarası buna çok yakın öğrenci: {0}. Numarasını yanlış kodlamış olabilir; formdaki adı kontrol edin.": "答案が提出されておらず、番号がこれにとても近い生徒：{0}。番号を誤ってマークした可能性があります。用紙の氏名を確認してください。",
 "Kâğıtta {0} kitapçığı işaretli ama cevaplar {1} kitapçığının anahtarına çok daha iyi uyuyor. {1} kitapçığıyla puanlandı; öğrencinin hangi soru kitapçığını kullandığını kontrol edin.": "答案では {0} の問題冊子がマークされていますが、解答は {1} の問題冊子の正答キーにずっとよく一致しています。{1} の冊子で採点しました。生徒が使った問題冊子を確認してください。",
 "Numara sola yaslanarak kodlanmış (baştaki sıfırlar yazılmamış); kâğıdı gelmeyen öğrencinin numarası bu rakamlarla başlıyor · lütfen kontrol edin": "番号が左寄せでマークされています（先頭の 0 が書かれていません）。答案が提出されていない生徒の番号はこの数字で始まっています。確認してください。",
-"Bu kâğıtların cevapları okundu ama formdaki öğrenci numarası listedeki hiçbir numarayla tam tutmadı (öğrenci bir rakamı yanlış kodlamış ya da bir rakam silik okunmuş olabilir). Numarası bu öğrenciye en yakın olan en üstte. Formun tamamını görmek için kâğıda dokunun; form bu öğrenciye aitse \"Form bu öğrenciye aittir\" düğmesine basın.": "これらの用紙の解答は読み取り済みですが、用紙の生徒番号がリストのどの番号ともぴったり一致しませんでした（生徒が数字を一つ書き間違えたか、数字が薄くて読み取れなかった可能性があります）。生徒番号がこの生徒に最も近いものが一番上に表示されています。用紙全体を見るには用紙をタップしてください。その用紙がこの生徒のものであれば、「Form bu öğrenciye aittir」ではなく「この用紙は生徒のものです」ボタンを押してください。",
+"Bu kâğıtların cevapları okundu ama formdaki öğrenci numarası listedeki hiçbir numarayla tam tutmadı (öğrenci bir rakamı yanlış kodlamış ya da bir rakam silik okunmuş olabilir). Numarası bu öğrenciye en yakın olan en üstte. Formun tamamını görmek için kâğıda dokunun; form bu öğrenciye aitse \"Form bu öğrenciye aittir\" düğmesine basın.": "これらの用紙の解答は読み取り済みですが、用紙の生徒番号がリストのどの番号ともぴったり一致しませんでした（生徒が数字を一つ書き間違えたか、数字が薄くて読み取れなかった可能性があります）。生徒番号がこの生徒に最も近いものが一番上に表示されています。用紙全体を見るには用紙をタップしてください。その用紙がこの生徒のものであれば、「この用紙は生徒のものです」ではなく「この用紙は生徒のものです」ボタンを押してください。",
 "Form bu öğrenciye aittir": "この用紙は生徒のものです",
 "\"Tümünü yeniden oku\" kâğıtları dört yönde yeniden okumayı dener. Okunamayan kâğıdı açıp cevaplarını elle de girebilirsiniz; elle girişte kitapçık türünü seçmek zorunludur.": "「すべて再読み取り」は、答案を四方向から読み直してみます。読み取れなかった答案は開いて、解答を手入力することもできます。手入力する場合は、問題冊子の種類を選ぶ必要があります。",
 "Ana sayfadaki Son sınavlar bölümünü üç biçimde görebilirsiniz: Tümü (her sınav ayrı kart), Sınıflar (sınıfa göre gruplu) ve Dersler (aynı dersin bütün şubeleri tek kartta).": "ホームの「最近のテスト」は三つの形で見られます。すべて（テストごとに一つのカード）、クラス（クラスごとにまとめて表示）、科目（同じ科目のすべての班を一つのカードに表示）です。",
@@ -4677,5 +4677,12 @@
 "Kâğıt başka bir öğrenciye eşleştiyse \"Form bu öğrenciye aittir\" ile doğru öğrenciye verin.": "答案が別の生徒に割り当てられている場合は、「この用紙は生徒のものです」を使って正しい生徒に割り当ててください。",
 "Okunamayan her kâğıt görüntüsüyle saklanır ve yanında nedeni yazar: bulanık, soluk, çok karanlık, köşe kareleri bulunamadı ya da boş sayfa.": "読み取れなかった答案は、すべて画像とともに保存され、理由が記録されます。理由は、ぼやけ、薄い、暗すぎる、コーナーマークが見つからない、白紙のいずれかです。",
 "Seçtiğiniz görünüm ve sıralama saklanır; uygulamayı yeniden açtığınızda aynı düzende gelir.": "選んだ表示と並び順は保存されます。アプリを開き直すと、同じ配置で表示されます。",
-"Son sınavlar: Tümü, Sınıflar, Dersler": "最近のテスト：すべて、クラス、科目"
+"Son sınavlar: Tümü, Sınıflar, Dersler": "最近のテスト：すべて、クラス、科目",
+"Yeni görünüm: Zümrüt Saray renkleri (zümrüt ve altın), telefonda ve bilgisayarda, gündüz ve gece.": "新しいデザイン：エメラルドパレスの配色（エメラルドとゴールド）を、スマホとパソコン、昼と夜のモードで。",
+"Ana sayfa › Son sınavlar: Tümü, Sınıflar ya da Dersler görünümü; arama, sıralama ve süzgeçler (durum, zaman, sınıf, ders).": "ホーム › 最近のテスト：すべて・クラス・科目の表示、検索、並べ替え、絞り込み（状態、期間、クラス、科目）。",
+"Kitapçıklar: her kitapçığın cevap anahtarı sınav ayarlarından yazılır ve düzeltilir; iki kitapçığın anahtarı aynıysa (ör. B = A) uyarı çıkar, anahtar girilince kâğıtlar yeniden okutmadan düzelir.": "問題冊子：各冊子の解答キーをテスト設定で入力・修正できます。2つの冊子のキーが同じ場合（例：B = A）は警告が表示され、キーを入力すると再スキャンせずに用紙が修正されます。",
+"Sonradan eklenen ya da elle girilen kâğıt artık sessizce A sayılmaz: kitapçık seçilir, sonuç listesinde kitapçık harfi görünür ve Değiştir ile yeniden puanlanır.": "後から追加した用紙や手入力した用紙が黙ってAとして扱われることはなくなりました。冊子を選び、結果一覧に冊子の記号が表示され、「変更」で採点し直せます。",
+"Okunamayan kâğıtlar: nedeni, ölçülen değer, bulunan köşeler ve \"Ne yapmalı\" adımları açıkça gösterilir.": "読み取れない用紙：原因、測定値、見つかった角、「対処方法」の手順がわかりやすく表示されます。",
+"Toplu okuma daha doğru: kitapçık uyumu, aynı numaralı kâğıtlar ve yanlış derse yönlenen kâğıtlar düzeltildi.": "一括読み取りがより正確に：冊子の照合、同じ番号の用紙、別の科目に振り分けられた用紙を修正しました。",
+"Kontrol bekleyen ve eşleşmeyen kâğıtlarda düğmenin adı daha açık: \"Form bu öğrenciye aittir\".": "確認待ち・未照合の用紙で、ボタン名がよりわかりやすくなりました：「この用紙は生徒のものです」。"
 }

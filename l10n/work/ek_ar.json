@@ -4628,7 +4628,7 @@
 "{0} anahtarı A ile tamamen aynı: {0} kâğıtları A anahtarıyla puanlanır. Soruların yeri farklıysa {0} kitapçığının kendi anahtarını yazın.": "مفتاح النموذج {0} مطابق تمامًا للنموذج A: تُصحَّح أوراق النموذج {0} بمفتاح A. إذا اختلف ترتيب الأسئلة، فاكتب مفتاح النموذج {0} الخاص به.",
 "{0} kitapçığının cevap anahtarı": "مفتاح إجابات النموذج {0}",
 "{0} kitapçığının cevap anahtarı A ile aynı": "مفتاح إجابات النموذج {0} مطابق لمفتاح A",
-"{0} kitapçığının cevap anahtarına {1} sorunun doğru şıkkını sırayla yazın (ör. ABCDE…).": "اكتب الإجابة الصحيحة لكل سؤال من أسئلة النموذج {0} بالترتيب في مفتاح إجابات النموذج {0} (مثال: ABCDE…).",
+"{0} kitapçığının cevap anahtarına {1} sorunun doğru şıkkını sırayla yazın (ör. ABCDE…).": "اكتب الإجابات الصحيحة لـ {1} سؤالًا بالترتيب في مفتاح إجابات النموذج {0} (مثال: ABCDE…).",
 "{0} kâğıt bu kitapçıkta ve A anahtarıyla puanlanıyor. Soruların yeri farklıysa Sınav ayarları › Kitapçık türü bölümünden kitapçığın kendi anahtarını girin; kâğıtlar yeniden okutmadan düzelir.": "هذه الورقة من النموذج {0} وتُصحَّح بمفتاح A. إذا اختلف ترتيب الأسئلة، فادخل مفتاح النموذج الخاص به من إعدادات الاختبار ثم نوع النموذج؛ ستُصحَّح الأوراق تلقائيًا دون إعادة مسحها.",
 "{0} soru gerekiyor, {1} yazıldı": "مطلوب {0} سؤالًا، تمت كتابة {1}",
 "Örn. ABCDE EDCBA …  (birden çok doğru şık: (AB))": "مثال: ABCDE EDCBA …  (أكثر من إجابة صحيحة: (AB))",
@@ -4677,5 +4677,12 @@
 "Kâğıt başka bir öğrenciye eşleştiyse \"Form bu öğrenciye aittir\" ile doğru öğrenciye verin.": "إذا طابقت الورقة طالبًا آخر، فأسندها إلى الطالب الصحيح من خلال \"الورقة تعود لهذا الطالب\".",
 "Okunamayan her kâğıt görüntüsüyle saklanır ve yanında nedeni yazar: bulanık, soluk, çok karanlık, köşe kareleri bulunamadı ya da boş sayfa.": "تُحفَظ كل ورقة تعذّرت قراءتها مع صورتها، ويُكتب بجانبها سببها: غير واضحة، باهتة، مظلمة جدًا، لم يُعثر على المربعات الزاوية، أو صفحة فارغة.",
 "Seçtiğiniz görünüm ve sıralama saklanır; uygulamayı yeniden açtığınızda aynı düzende gelir.": "يُحفَظ العرض والترتيب الذي تختاره، وعند إعادة فتح التطبيق يظهران بالترتيب نفسه.",
-"Son sınavlar: Tümü, Sınıflar, Dersler": "آخر الاختبارات: الكل، الصفوف، المواد"
+"Son sınavlar: Tümü, Sınıflar, Dersler": "آخر الاختبارات: الكل، الصفوف، المواد",
+"Yeni görünüm: Zümrüt Saray renkleri (zümrüt ve altın), telefonda ve bilgisayarda, gündüz ve gece.": "مظهر جديد: ألوان قصر الزمرد (الزمرد والذهبي) على الهاتف والحاسوب، نهارًا وليلًا.",
+"Ana sayfa › Son sınavlar: Tümü, Sınıflar ya da Dersler görünümü; arama, sıralama ve süzgeçler (durum, zaman, sınıf, ders).": "الرئيسية › آخر الاختبارات: عرض الكل أو الصفوف أو المواد؛ بحث وترتيب وتصفية (الحالة، الوقت، الصف، المادة).",
+"Kitapçıklar: her kitapçığın cevap anahtarı sınav ayarlarından yazılır ve düzeltilir; iki kitapçığın anahtarı aynıysa (ör. B = A) uyarı çıkar, anahtar girilince kâğıtlar yeniden okutmadan düzelir.": "النماذج: يُكتب مفتاح إجابة كل نموذج ويُصحَّح من إعدادات الاختبار؛ وإذا تطابق مفتاحا نموذجين (مثل B = A) ظهر تنبيه، وبعد إدخال المفتاح تُصحَّح الأوراق دون إعادة المسح.",
+"Sonradan eklenen ya da elle girilen kâğıt artık sessizce A sayılmaz: kitapçık seçilir, sonuç listesinde kitapçık harfi görünür ve Değiştir ile yeniden puanlanır.": "الورقة المضافة لاحقًا أو المُدخلة يدويًا لم تعد تُحسب بصمت كنموذج A: يُختار النموذج، ويظهر حرفه في قائمة النتائج، ويُعاد تصحيحها بزر تغيير.",
+"Okunamayan kâğıtlar: nedeni, ölçülen değer, bulunan köşeler ve \"Ne yapmalı\" adımları açıkça gösterilir.": "الأوراق غير المقروءة: يظهر بوضوح السبب والقيمة المقيسة والزوايا التي عُثر عليها وخطوات \"ما العمل\".",
+"Toplu okuma daha doğru: kitapçık uyumu, aynı numaralı kâğıtlar ve yanlış derse yönlenen kâğıtlar düzeltildi.": "قراءة جماعية أدق: إصلاح مطابقة النماذج والأوراق ذات الرقم نفسه والأوراق التي ذهبت إلى مادة خاطئة.",
+"Kontrol bekleyen ve eşleşmeyen kâğıtlarda düğmenin adı daha açık: \"Form bu öğrenciye aittir\".": "في الأوراق بانتظار المراجعة وغير المطابقة أصبح اسم الزر أوضح: \"الورقة تعود لهذا الطالب\"."
 }
