@@ -244,7 +244,66 @@ E) Yalnız ev sahibine idari para cezası verilir.
 **Cevap: B.** m. 60'a göre beyanda şüphe hâlinde **mülki idare amirinin emriyle** kolluk inceleme yapar ve sonucu **nüfus müdürlüğüne** bildirir. m. 67'ye göre nüfus müdürlüğüne **gerçek dışı beyanda bulunanlar** ve **tanıklık edenler** 6 aydan 4 yıla kadar hapisle cezalandırılır; ayrıca m. 68'e göre gerçeğe aykırı adres beyanı idari para cezası gerektirir.
 :::
 
-## 7. Sınav Stratejisi
+## 7. Evlenme, Soybağı, Evlat Edinme ve Kayıt Düzeltme (m. 22–40, 58)
+
+Kolluk, nüfus kayıtlarıyla iki noktada sık karşılaşır: **kimlik ve soybağı tespiti** (yakalanan kişinin, mağdur çocuğun veya cesedin kim olduğu) ve **sahte belgeyle nüfus kaydı** oluşturma girişimleri (sahte evlilik, sahte tanıma, kayıt dışı kişinin tescili). Bu bölüm, kayıtların kim tarafından, hangi sürede ve hangi belgeyle oluşturulup değiştirilebildiğini gösterir; bu kuralları bilmeyen kolluk personeli, nüfus kaydındaki bir değişikliğin hukuka uygun olup olmadığını değerlendiremez.
+
+### Evlendirme ve tescil (m. 22–23)
+
+**Evlendirme memuru**, belediye bulunan yerlerde **belediye başkanı** veya görevlendireceği memur, köylerde **muhtardır**. Bakanlık; il nüfus ve vatandaşlık müdürlüklerine, nüfus müdürlüklerine, dış temsilciliklere ve **il ve ilçe müftülüklerine** de evlendirme yetkisi verebilir. **Eşlerden biri yabancıysa** evlendirmeye belediye evlendirme memurlukları ile **nüfus müdürleri** yetkilidir (m. 22).
+
+Evlendirmeyi yapan, evlenmenin yapıldığı tarihten itibaren **on gün içinde** evlenme bildirimini nüfus müdürlüğüne gönderir; nüfus müdürlüğü tescil eder. Dış temsilciliklerde yapılan evlenmeler **otuz gün içinde** bildirilir. Evlenen kadının kaydı **kocasının hanesine taşınır**; kocası ölen kadın yeniden evlenmedikçe ölen kocasının kütüğünde kalır, ancak dilerse **babasının kütüğüne dönebilir** (m. 23).
+
+### Tanıma ve babalık (m. 28)
+
+**Tanıma**, mahkemede yapılmışsa **mahkeme**, noterde senetle yapılmışsa **noter** tarafından **on gün içinde** nüfus müdürlüğüne bildirilir; vasiyetnameyle yapılmışsa bildirimi vasiyetnameyi açan **hâkim** yapar; nüfus memuruna yapılan tanıma beyanı doğrudan **tescil edilir**. Tanınan veya babalık hükmüyle soybağı kurulan çocuklar **babalarının hanesine** baba adı ve soyadıyla nakledilir.
+
+### Evlat edinme (m. 29)
+
+Evlat edinme kararı mahkeme tarafından **on gün içinde** o yerin nüfus müdürlüğüne bildirilir; evlat edinilenin kaydı **evlat edinenin aile kütüğüne** taşınır. Yurt dışında yapılan evlat edinmeler asli şartlar bakımından Türk hukukuna uygun olmalıdır (m. 30).
+
+### Kayıt düzeltme, maddi hata ve kayıt iptali (m. 35–40)
+
+m. 35 nüfus hukukunun temel güvencesidir: **Kesinleşmiş mahkeme hükmü olmadıkça nüfus kütüklerinin hiçbir kaydı düzeltilemez** ve kayıtların anlamını değiştirecek şerhler konulamaz. İki istisna vardır:
+
+- **Maddi hata (m. 35/1, m. 38):** Dayanak belgesinde bulunduğu hâlde kütüğe **hatalı, eksik veya hiç yazılmamış** bilgiler ile **mükerrer kayıtlar** maddi hatadır; **Genel Müdürlük veya nüfus müdürlükleri** dayanak belgesine uygun olarak düzeltir.
+- **Din bilgisi (m. 35/2):** Kişinin **yazılı beyanına** göre tescil edilir, değiştirilir, boş bırakılır veya silinir.
+
+**Usulüne göre düzenlenmemiş bir belgeye** dayanılarak oluşturulan nüfus kayıtları, Genel Müdürlüğün veya nüfus müdürlüklerinin göstereceği lüzum üzerine **mahkemece verilecek kararla iptal edilir** (m. 40). Yani sahte belgeyle oluşturulmuş bir kayıt bile **idarece kendiliğinden silinemez**; iptal davası açılır. Bu dava, belgede sahtecilik yapanlar hakkındaki **ceza soruşturmasından bağımsızdır**: kolluk sahteciliği savcılığa bildirir, nüfus idaresi kaydın iptali için dava açar. Genel Müdürlük ve nüfus müdürlükleri, mahkeme kararlarına karşı **her türlü kanun yoluna başvurma** yetkisine sahiptir (m. 37).
+
+### Yazım dışı kalanlar (m. 58)
+
+Nüfus yazımlarında kayıt dışı kalanlar, Türkiye'de bulundukları yerin **nüfus müdürlüğüne**, yurt dışında **en yakın dış temsilciliğe**, **Türk vatandaşı olduklarını gösteren resmî belgelerle** başvurur; inceleme sonucunda engel yoksa tescil edilir. Nüfus yazımlarından **önce ölenler** kütüğe tescil edilmez; ancak kimlik ve ölüm belgesi ibraz edilirse **kanuni mirasçıların** kaydına açıklama yapılır.
+
+:::dikkat
+**Kayıt dışı kişiye "nüfusa yazdırılmak üzere" kolluk belgesi düzenlenmez.** Kimliksiz yakalanan ve hiçbir kaydı bulunmayan kişi için kolluğun görevi kimlik tespiti (5490 s. K., PVSK m. 4/A, CMK m. 147/1-a) ve gerekirse adli işlemdir. Tescil için gereken **resmî vatandaşlık belgelerini** nüfus müdürlüğü inceler; yabancı olduğu anlaşılan kişi hakkında ise **6458 sayılı YUKK** hükümleri uygulanır. Kolluk tutanağı, vatandaşlığı ispat eden bir belge değildir.
+:::
+
+:::ornek Örnek 6 — Sahte belgeyle tescil
+Kolluk, bir kişinin sahte doğum belgesiyle başka bir ailenin hanesine kayıt yaptırdığını tespit etmiştir. 5490 sayılı Kanun'a göre nüfus kaydının akıbeti hakkında hangisi doğrudur?
+
+A) Nüfus müdürlüğü kaydı derhâl kendiliğinden siler
+B) Kolluk tutanağıyla kayıt iptal edilir
+C) Usulüne göre düzenlenmemiş belgeye dayanılarak tesis edilen kayıt, Genel Müdürlük veya nüfus müdürlüğünün lüzumu üzerine mahkeme kararıyla iptal edilir; sahtecilik ayrıca savcılığa bildirilir
+D) Kayıt bir kez tesis edildiğinden değiştirilemez
+E) Valinin onayıyla kayıt iptal edilir
+---
+**Çözüm:** m. 40'a göre **usulüne göre düzenlenmemiş bir belgeye** dayanılarak tesis edilmiş kayıtlar, Genel Müdürlüğün ya da nüfus müdürlüklerinin göstereceği lüzum üzerine **mahkemece verilecek kararla** iptal edilir. m. 35 de kesinleşmiş mahkeme hükmü olmadan kayıt düzeltilemeyeceğini söyler. Belgede sahtecilik ise TCK kapsamında ayrı bir suçtur ve kolluk tarafından savcılığa bildirilir. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 7 — Maddi hata
+Bir vatandaşın doğum belgesinde doğum tarihi "12.03.2001" olarak yazılı olduğu hâlde nüfus kütüğüne "21.03.2001" olarak tescil edildiği anlaşılmıştır. Bu hatanın düzeltilmesi için hangisi doğrudur?
+
+A) Mutlaka asliye hukuk mahkemesinde dava açılmalıdır
+B) Dayanak belgesine aykırı tescil maddi hata olduğundan nüfus müdürlüğü veya Genel Müdürlük tarafından düzeltilir
+C) Hata kolluk tutanağıyla düzeltilir
+D) Hata hiçbir şekilde düzeltilemez
+E) Yalnızca noter onayıyla düzeltilir
+---
+**Çözüm:** m. 38'e göre **dayanak belgesinde bulunduğu hâlde** kütüğe **hatalı** tescil edilen bilgi **maddi hatadır** ve Genel Müdürlükçe veya nüfus müdürlüklerince düzeltilir (m. 35/1 istisnası). Dayanak belgesinin kendisi yanlışsa ise düzeltme ancak **kesinleşmiş mahkeme hükmüyle** yapılabilir. **Doğru cevap: B.**
+:::
+
+## 8. Sınav Stratejisi
 
 - Süreler: doğum **30 gün** (yurt dışı **60**), sağlık kuruluşu **5 iş günü**, ölüm ve gaiplik **10 gün**, adres **20 iş günü**, davete uyma **30 gün**, kayıt örneği geçerliliği **180 gün**.
 - Kolluğun görevleri hep **mülki amirin emriyle**: zorla getirme (m. 17), kişi tereddüdü (m. 41), ölü olması muhtemel kayıtlar (m. 33), beyanda şüphe (m. 60). İstisna: kimliksiz ve kayıtsız kişiyi **kendiliğinden bildirme** (m. 18).
