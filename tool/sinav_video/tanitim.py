@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Netice Sınav tanıtım videoları.
 
-  python3 tool/sinav_video/tanitim.py kisa|detay [--cihaz=mobil|masaustu] [--sessiz]
-      kisa  = 30 sn tanıtım, detay = bölüm bölüm rehber
+  python3 tool/sinav_video/tanitim.py kisa|detay|kolluk|kolluk_kisa [--cihaz=mobil|masaustu] [--sessiz]
+      kisa  = 30 sn tanıtım, detay = bölüm bölüm rehber,
+      kolluk = Netice Kolluk tanıtımı (~2,5 dk), kolluk_kisa = Netice Kolluk 30 sn
       mobil = dikey 1080x1920, telefon ekranları ('ekran', 'kutu')
       masaustu = yatay 1920x1080, bilgisayar ekranları ('ekran_pc', 'kutu_pc')
   python3 tool/sinav_video/tanitim.py kisa --cihaz=masaustu --kare=k_ozet:2.5   tek kare (PNG) deneme
@@ -15,6 +16,7 @@ Girdi
   build/video/muzik.mp3                    isteğe bağlı fon müziği (konuşmada kısılır)
 Çıktı (build/sinav_video/<cihaz>/; yön = dikey | yatay)
   kisa:  netice_sinav_30sn_<yön>.mp4
+  kolluk: netice_kolluk_tanitim_<yön>.mp4, kolluk_kisa: netice_kolluk_30sn_<yön>.mp4
   detay: netice_sinav_tanitim_detayli_<yön>.mp4, bolumler/netice_sinav_NN_<bölüm>_<yön>.mp4,
          youtube_bolum_zamanlari.txt
 """
@@ -44,9 +46,12 @@ OUT = f'{ROOT_OUT}/{CIHAZ}'
 VERT = CIHAZ == 'mobil'
 PC = not VERT
 W, H, FPS = (1080, 1920, 30) if VERT else (1920, 1080, 30)
-LEAD = 0.25 if MODE == 'kisa' else 0.35   # sahne başında sesten önceki boşluk
-TAIL = 0.3 if MODE == 'kisa' else 0.75
-LIMIT = 30.0 if MODE == 'kisa' else None   # kısa video bu süreyi aşmaz (ses gerekirse biraz hızlanır)
+KISA = MODE in ('kisa', 'kolluk_kisa')   # 30 sn'lik videolar
+KOLLUK = MODE.startswith('kolluk')   # Netice Kolluk tanıtımı: kalkan logolu
+TEK = MODE in ('kisa', 'kolluk_kisa', 'kolluk')   # bölümsüz, tek parça videolar (senaryodaki aynı adlı liste)
+LEAD = 0.25 if KISA else 0.35   # sahne başında sesten önceki boşluk
+TAIL = 0.3 if KISA else 0.75
+LIMIT = 30.0 if KISA else None   # kısa video bu süreyi aşmaz (ses gerekirse biraz hızlanır)
 FADE_IN, FADE_OUT = 0.35, 0.3
 
 # Zümrüt Gece renkleri (sinav/lib/ui/theme.dart, gece).
@@ -205,8 +210,38 @@ def make_bg():
 BG = None
 
 
+def kolluk_logo(h):
+    """Netice Kolluk yatay logosu: kalkan (A · Kalkan ızgara, sinav/lib/ui/kolluk_logo.dart) + yazı."""
+    key = ('kolluk', h)
+    if key in _fc:
+        return _fc[key]
+    sh = Image.open(f'{HERE}/kolluk_kalkan.png').convert('RGBA')
+    sh = sh.crop(sh.getbbox())
+    sh = sh.resize((round(h * sh.width / sh.height), h), Image.LANCZOS)
+    f1 = ImageFont.truetype(FONTS['xbold'], round(h * 0.40))
+    f2 = ImageFont.truetype(FONTS['bold'], round(h * 0.21))
+    gap = round(h * 0.035)
+    d0 = ImageDraw.Draw(Image.new('RGBA', (1, 1)))
+    w1 = d0.textlength('Netice', font=f1)
+    w2 = sum(d0.textlength(ch, font=f2) for ch in 'KOLLUK') + gap * 5
+    tw = round(max(w1, w2))
+    im = Image.new('RGBA', (sh.width + round(h * 0.2) + tw + 4, h), (0, 0, 0, 0))
+    im.alpha_composite(sh, (0, 0))
+    d = ImageDraw.Draw(im)
+    x0 = sh.width + round(h * 0.2)
+    d.text((x0, h * 0.50), 'Netice', font=f1, fill=INK + (255,), anchor='ls')
+    x = x0 + 2
+    for ch in 'KOLLUK':
+        d.text((x, h * 0.80), ch, font=f2, fill=EM + (255,), anchor='ls')
+        x += d.textlength(ch, font=f2) + gap
+    _fc[key] = im
+    return im
+
+
 def logo(h):
-    """Gece logosu (lacivert zemin saydamlaştırılır)."""
+    """Gece logosu (lacivert zemin saydamlaştırılır); Netice Kolluk videolarında kalkan logosu."""
+    if KOLLUK:
+        return kolluk_logo(h)
     key = ('logo', h)
     if key in _fc:
         return _fc[key]
@@ -638,14 +673,18 @@ def scene_cover(frame, seg, t):
         im.putalpha(im.getchannel('A').point(lambda v: round(v * a)))
         frame.alpha_composite(im, (round(W / 2 - im.width / 2), round(H * (0.30 if VERT else 0.28) - im.height / 2)))
     k2 = ease_out((t - 0.6) / 0.6)
-    text(frame, (W / 2, H * (0.30 if VERT else 0.28) + 190), UI['kapak_alt'], F('serif', 64), TEAL2, a=k2, anchor='mm')
+    alt = seg.sc.get('baslik') or UI['kapak_alt']
+    fs = 64
+    while fs > 40 and tl(ImageDraw.Draw(frame), alt, F('serif', fs)) > W - 140:
+        fs -= 2
+    text(frame, (W / 2, H * (0.30 if VERT else 0.28) + 190), alt, F('serif', fs), TEAL2, a=k2, anchor='mm')
     # Sürüm rozeti: 10.000+ özgün soru.
-    rozet(frame, W / 2, H * (0.30 if VERT else 0.28) - (230 if VERT else 190), UI['kapak_rozet'], t - 0.4)
+    rozet(frame, W / 2, H * (0.30 if VERT else 0.28) - (230 if VERT else 190), seg.sc.get('rozet') or UI['kapak_rozet'], t - 0.4)
     # Sınav etiketleri sırayla belirir.
     fnt = F('bold', 36)
     d = ImageDraw.Draw(frame)
     rows, cur, maxw = [], [], W - 360
-    for e in EXAMS:
+    for e in seg.sc.get('maddeler') or EXAMS:
         test_row = cur + [e]
         wsum = sum(tl(d, x, fnt) + 70 for x in test_row)
         if wsum > maxw and cur:
@@ -695,9 +734,9 @@ def scene_end(frame, seg, t):
     cy = H * (0.30 if VERT else 0.27)
     frame.alpha_composite(im, (round(W / 2 - im.width / 2), round(cy - im.height / 2)))
     k2 = ease_out((t - 0.5) / 0.6)
-    text(frame, (W / 2, cy + (200 if VERT else 170) + 20 * (1 - k2)), UI['slogan'], F('serif', 92 if VERT else 80), TEAL2,
+    text(frame, (W / 2, cy + (200 if VERT else 170) + 20 * (1 - k2)), seg.sc.get('baslik') or UI['slogan'], F('serif', 92 if VERT else 80), TEAL2,
          a=k2, anchor='mm')
-    items = UI['maddeler']
+    items = seg.sc.get('maddeler') or UI['maddeler']
     fnt = F('bold', 44 if VERT else 38)
     if VERT:
         for i, it in enumerate(items):
@@ -719,7 +758,7 @@ def scene_end(frame, seg, t):
         ys = cy + 470
     a4 = ease_out((t - 2.0) / 0.6)
     text(frame, (W / 2, ys), 'App Store  ·  Google Play  ·  Microsoft Store  ·  Mac', F('semi', 36 if VERT else 34), SUB, a=a4, anchor='mm')
-    text(frame, (W / 2, ys + (80 if VERT else 64)), 'neticeoptik.com/sinav', F('xbold', 52 if VERT else 44), INK, a=a4, anchor='mm')
+    text(frame, (W / 2, ys + (80 if VERT else 64)), 'neticeoptik.com/netice-kolluk' if KOLLUK else 'neticeoptik.com/sinav', F('xbold', 52 if VERT else 44), INK, a=a4, anchor='mm')
 
 
 def _mark(d, cx, cy, r, v, on_green, a):
@@ -885,8 +924,8 @@ def frame_at(seg, t, gstart, total):
 # ---------------------------------------------------------------- akış
 def build_segments(data):
     segs = []
-    if MODE == 'kisa':
-        for i, sc in enumerate(data['kisa']):
+    if TEK:
+        for i, sc in enumerate(data[MODE]):
             segs.append(Seg(sc, i))
         return segs, []
     chapters = []
@@ -999,8 +1038,9 @@ def main():
         parts = pool.map(render_segment, jobs, chunksize=1)
     music = f'{ROOT}/build/video/muzik.mp3'
     yon = 'dikey' if VERT else 'yatay'
-    if MODE == 'kisa':
-        out = f'{OUT}/netice_sinav_30sn_{yon}.mp4'
+    if TEK:
+        out = f'{OUT}/' + {'kisa': 'netice_sinav_30sn', 'kolluk_kisa': 'netice_kolluk_30sn',
+                           'kolluk': 'netice_kolluk_tanitim'}[MODE] + f'_{yon}.mp4'
         concat(parts, out, music)
         print(out, round(duration(out), 1), 'sn')
     else:

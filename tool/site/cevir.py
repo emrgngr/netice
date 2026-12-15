@@ -39,6 +39,7 @@ BELLEK = os.path.join(HERE, 'ceviri')
 SITE = 'https://www.neticeoptik.com'
 RELEASE = 'site-ceviri'
 KILAVUZ_SURUM = 'https://github.com/emrgngr/netice/releases/download/kilavuz-pdf'
+SINAV_KILAVUZ_SURUM = 'https://github.com/emrgngr/netice/releases/download/sinav-rehber'
 # Maliyet (2026-12-04): çeviri en ucuz modelle (Haiku 5.5, Opus'tan ~40 kat ucuz) ve düşük
 # "düşünme" ile yapılır. Daha yüksek kalite gerekirse GitHub'da CEVIRI_MODEL değişkeni
 # claude-sonnet-5-5 yapılabilir.
@@ -456,6 +457,13 @@ def sayfa_yaz(kaynak_html, sayfa, dil, bellek, cikti):
                          else f'{KILAVUZ_SURUM}/{ad}')
             if re.search(r'img/kilavuz_kapak\.jpg$', v) and os.path.exists(os.path.join(cikti, 'kilavuz', f'kapak_{dil}.jpg')):
                 el[a] = f'{kok}kilavuz/kapak_{dil}.jpg'
+            # Netice Sınav kılavuzu (sinav-rehber sürümünden; Netice Kolluk bölümü dahil) ve kapağı.
+            if re.search(r'kilavuz/Netice_Sinav_Kilavuzu_tr\.pdf$', v):
+                ad = f'Netice_Sinav_Kilavuzu_{dil}.pdf'
+                el[a] = (f'{kok}kilavuz/{ad}' if os.path.exists(os.path.join(cikti, 'kilavuz', ad))
+                         else f'{SINAV_KILAVUZ_SURUM}/{ad}')
+            if re.search(r'img/sinav/kilavuz_kapak\.jpg$', v) and os.path.exists(os.path.join(cikti, 'kilavuz', f'sinav_kapak_{dil}.jpg')):
+                el[a] = f'{kok}kilavuz/sinav_kapak_{dil}.jpg'
     # Mağaza rozetleri (Google Play, App Store, Mac App Store, Microsoft Store): o dilin
     # resmî rozeti (assets/badges; yoksa İngilizce), Türkçe sayfada da aynı kaynaktan.
     for im in soup.find_all('img'):

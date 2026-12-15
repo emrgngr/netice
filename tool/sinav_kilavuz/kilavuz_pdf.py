@@ -273,17 +273,22 @@ def kapak(c):
     para(c, T('İlk açılıştan sınav gününe, adım adım. Her bölümün sesli videosu var.'), st, W / 2 - 200, H - 456, 400)
     # Bölüm etiketleri.
     adlar = [T(b['baslik']) for b in VERI['bolumler']]
-    y = H - 540
+    y = H - 530
     st2 = stil('kb', 'B', 10, 13, white, 1)
     sutun = 3
     gw = (W - 2 * M - (sutun - 1) * 10) / sutun
+    # Bölüm sayısı arttıkça satır aralığı daralır; etiketler alttaki site adresine binmez.
+    satir = -(-len(adlar) // sutun)
+    ara = min(40, (y - 118) / max(1, satir))
+    kh = min(32, ara - 5)
     for i, a in enumerate(adlar):
         cx = M + (i % sutun) * (gw + 10)
-        cy = y - (i // sutun) * 40
+        cy = y - (i // sutun) * ara
         c.setFillColor(HexColor('#15224A'))
-        c.roundRect(cx, cy - 30, gw, 32, 10, stroke=0, fill=1)
-        rakam(c, cx + 16, cy - 14, i + 1, 8)
-        para(c, a, stil('kb2', 'B', 8.6, 10.5, white), cx + 30, cy - 6 + (0 if para_h(a, stil('kb2', 'B', 8.6, 10.5, white), gw - 36) > 12 else -5), gw - 36)
+        c.roundRect(cx, cy - kh + 2, gw, kh, 10, stroke=0, fill=1)
+        rakam(c, cx + 16, cy - kh / 2 + 2, i + 1, 8)
+        iki = para_h(a, stil('kb2', 'B', 8.6, 10.5, white), gw - 36) > 12
+        para(c, a, stil('kb2', 'B', 8.6, 10.5, white), cx + 30, cy - kh / 2 + 2 + (10 if iki else 5), gw - 36)
     tek(c, W / 2, 92, 'www.neticeoptik.com/sinav', 'B', 13, white, 'c')
     tek(c, W / 2, 72, T('Android, iPhone, Windows ve Mac'), 'R', 10, HexColor('#9AA6C8'), 'c')
     tek(c, W / 2, 54, date.today().strftime('%m/%Y'), 'R', 8.5, HexColor('#6B78A0'), 'c')

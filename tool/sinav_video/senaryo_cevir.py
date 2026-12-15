@@ -56,12 +56,13 @@ def main(dil):
     tr = json.load(open(f'{HERE}/senaryo_tr.json', encoding='utf-8'))
     p = f'{HERE}/senaryo_{dil}.json'
     eski = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
-    eski_sahne = {s['id']: s for s in eski.get('kisa', []) + [s for b in eski.get('bolumler', []) for s in b['sahneler']]}
+    eski_sahne = {s['id']: s for s in eski.get('kisa', []) + [s for b in eski.get('bolumler', []) for s in b['sahneler']]
+                  + eski.get('kolluk_kisa', []) + eski.get('kolluk', [])}
     eski_bolum = {b['id']: b for b in eski.get('bolumler', [])}
 
     # Çevrilecek parçalar: (anahtar, tür, Türkçe)
     istek = []
-    tum = tr['kisa'] + [s for b in tr['bolumler'] for s in b['sahneler']]
+    tum = tr['kisa'] + [s for b in tr['bolumler'] for s in b['sahneler']] + tr.get('kolluk_kisa', []) + tr.get('kolluk', [])
     yeniden = {s['id'] for s in tum if eski_sahne.get(s['id'], {}).get('_kaynak') != sahne_ozet(s)}
     for s in tum:
         if s['id'] not in yeniden:
@@ -179,6 +180,9 @@ def main(dil):
         baslik = cevrilen[f'bolum|{b["id"]}'] if b['id'] in bolum_yeni else eski_bolum[b['id']]['baslik']
         out['bolumler'].append({'id': b['id'], 'baslik': baslik, '_kaynak': ozet(b['baslik']),
                                 'sahneler': [sahne(s) for s in b['sahneler']]})
+    for k in ('kolluk_kisa', 'kolluk'):   # Netice Kolluk tanıtım videoları
+        if k in tr:
+            out[k] = [sahne(s) for s in tr[k]]
     json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(p, sum(len(s['metin']) for s in out['kisa'] + [s for b in out['bolumler'] for s in b['sahneler']]), 'karakter anlatım')
 

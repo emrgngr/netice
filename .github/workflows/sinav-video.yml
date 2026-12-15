@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       tur:
-        description: 'Hangi video: hepsi, kisa ya da detay'
+        description: 'Hangi video: hepsi, kisa, detay ya da kolluk'
         default: 'hepsi'
   push:
     branches: [ilk-surum, 'claude/**']
@@ -67,6 +67,10 @@ jobs:
           for c in mobil masaustu; do
             if [ "$tur" != "detay" ]; then python3 tool/sinav_video/tanitim.py kisa --cihaz=$c; fi
             if [ "$tur" != "kisa" ]; then python3 tool/sinav_video/tanitim.py detay --cihaz=$c; fi
+            if [ "$tur" = "hepsi" ] || [ "$tur" = "kolluk" ]; then
+              python3 tool/sinav_video/tanitim.py kolluk --cihaz=$c
+              python3 tool/sinav_video/tanitim.py kolluk_kisa --cihaz=$c
+            fi
           done
           ls -la build/sinav_video/*/ build/sinav_video/*/bolumler || true
       - name: Web sitesi kopyaları (720p)
@@ -82,6 +86,8 @@ jobs:
               ffmpeg -v error -y -ss 3 -i "$1" -frames:v 1 -vf scale=$sc -q:v 4 "build/sinav_site/sinav_${yon}_$2.jpg"
             }
             kopya $d/netice_sinav_30sn_$yon.mp4 tanitim
+            kopya $d/netice_kolluk_tanitim_$yon.mp4 kolluk_tanitim
+            kopya $d/netice_kolluk_30sn_$yon.mp4 kolluk_30sn
             for f in $d/bolumler/netice_sinav_*_$yon.mp4; do
               [ -e "$f" ] || continue
               ad=$(basename "$f" _$yon.mp4); ad=${ad#netice_sinav_}

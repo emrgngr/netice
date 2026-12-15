@@ -508,28 +508,127 @@
    "id": "guvenlik",
    "simge": "shield",
    "baslik": "Netice Kolluk",
-   "giris": "Polis, jandarma, sahil güvenlik, bekçi ve askerî personel için kolluğu ilgilendiren her şey tek yerde.",
+   "giris": "Polis, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza ve infaz koruma; adaylar ve görevdeki personel için kolluğu ilgilendiren her şey tek yerde. Bu bölüm Netice Kolluk'un dokuz sekmesini sırayla anlatır.",
    "video": "guvenlik",
    "konular": [
     {
-     "baslik": "Netice Kolluk bölümü",
+     "baslik": "Netice Kolluk bölümünü açma",
      "adimlar": [
-      "Menüyü aç; en üstteki Sınav kategorileri satırında Netice Kolluk kartına dokun.",
-      "Başla sekmesinde görevini seç (polis, Polis Akademisi adayı, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza, infaz ve koruma, rütbe terfi). Sana göre bir çalışma yolu çıkar; önce temel konularla başla.",
-      "Mevzuat sekmesinde kanun, yönetmelik ve yönergeler bölüm bölüm; her konunun altında resmî metin bağlantısı ve güncelleme tarihi var.",
-      "Ders anlatımları, Hap bilgiler ve Soru bankası sekmeleri yalnız kolluk konularını gösterir. Sözlükte 880'i aşkın terim dayanak maddesiyle açıklanır; Kariyer ve saha sekmesinde fiziki yeterlilik, mülakat, nöbet ve terfi araçları var."
+      "Sol üstteki menü düğmesine dokun. En üstteki Sınav kategorileri satırında üç kart var: Ulusal sınavlar, Uluslararası sınavlar ve Netice Kolluk. Netice Kolluk kartına dokun.",
+      "Bölüm, kalkan logolu başlıkla açılır. Üstte dokuz sekme yan yana durur: Başla, Teşkilatlar, Hatalar ve yanlışlar, Mevzuat, Ders anlatımları, Hap bilgiler, Soru bankası, Sözlük, Kariyer ve saha. Sekmeler arasında sağa sola kaydırarak ya da sekme adına dokunarak geçersin.",
+      "Başla sekmesinin üstündeki kartta mevzuat konusu, soru, hap bilgi, resmî metin ve sözlük terimi sayıları görünür. Sayılar yeni içerik eklendikçe kendiliğinden artar.",
+      "Hızlı yol: arama kutusuna \"kolluk\" yaz ya da ana sayfadaki kısayolu kullan. Bilgisayarda yan menüde Netice Kolluk grubu her zaman açıktır."
      ],
-     "ipucu": "Bilgiler resmî metne dayanır; kesin işlem için bağlantıdaki güncel metne bak.",
+     "ipucu": "Bölümdeki bilgiler resmî metne dayanır. Kesin işlem yapmadan önce konunun altındaki bağlantıdan güncel metne bak. Netice Sınav resmî bir kurumla bağlantılı değildir.",
      "ekran": "tel_96_netice_kolluk"
+    },
+    {
+     "baslik": "Görevine göre çalışma yolu",
+     "adimlar": [
+      "Başla sekmesinde Görevine göre çalışma yolu başlığının altından görevini seç: Polis (Emniyet), Polis Akademisi adayı, Jandarma, Sahil Güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza, infaz ve koruma ya da rütbe terfi.",
+      "Seçtiğin görev için bir yol kartı çıkar: kaç konu olduğu, önce çalışman gereken temel konular ve ilerleme yüzden görünür. Karta dokununca konular sırayla listelenir.",
+      "Konuları çalıştıkça yüzde artar. Yol kartından görevine özel 50 soruluk, 60 dakikalık sınav provasını da başlatabilirsin.",
+      "Bölümler başlığının altındaki kartlar seni doğrudan ilgili sekmeye götürür; Kolluk sınavları listesinden bir sınava dokunarak onu ana ekrana getirirsin."
+     ],
+     "ekran": "tel_96k_kolluk_rehberi"
+    },
+    {
+     "baslik": "Teşkilatlar: kim, nerede, hangi yetkiyle",
+     "adimlar": [
+      "Teşkilatlar sekmesinde kolluk teşkilatları kanundaki yerine göre altı kategoride gruplanır: genel kolluk, özel kolluk, yardımcı kolluk, askerî kolluk, koruma ve güvenlik, infaz ve gümrük.",
+      "Her kartta teşkilatın bağlı olduğu makam, o teşkilatla ilgili hata, yanlış ve konu sayısı yazar.",
+      "Karta dokununca ayrıntı sayfası açılır: bağlı olduğu makam, görev alanı, temel görev ve yetkiler, dayandığı mevzuat, katıldığı sınavlar, sık yapılan hatalar ve doğru bilinen yanlışlar. Her bilgi kanun ve madde numarasıyla verilir.",
+      "Ayrıntı sayfasının sonundaki Doğru mu, yanlış mı? testi yalnız o teşkilatla ilgili yanlışlardan soru sorar."
+     ],
+     "ipucu": "Görev alanı sorularında il ve ilçe belediye hudutları, mülki amirin kararı gibi ayrıntılar sık karıştırılır; teşkilat sayfasındaki dayanak maddesini mutlaka oku.",
+     "ekran": "tel_96c_kolluk_teskilat"
+    },
+    {
+     "baslik": "Hatalar ve doğru bilinen yanlışlar",
+     "adimlar": [
+      "Hatalar ve yanlışlar sekmesi, görevde en sık yapılan hataları ve sınavlarda en çok karıştırılan bilgileri toplar.",
+      "Üstteki süzgeçlerle Sahada (durdurma, arama, gözaltı, zor kullanma) ya da Masada (tutanak, bildirim, süre, yazışma) yapılan hataları ve Doğru bilinen yanlışları ayrı ayrı görürsün.",
+      "Her kartta önce hata kırmızı çarpıyla, sonra Doğrusu yeşil işaretle yazar. Kartın altında dayanak maddesi (ör. 2559 s. PVSK m. 4/A) ve Konuya git bağlantısı vardır.",
+      "Arama kutusuna arama, gözaltı, müdafi, disiplin gibi bir sözcük yaz; teşkilat süzgeciyle yalnız kendi teşkilatını göster.",
+      "Kartlarla çalış düğmesi hataları çevrilen kartlar hâlinde gösterir; Doğru mu, yanlış mı? testi yanlış bilinen ifadelerden hızlı bir sınav yapar."
+     ],
+     "ipucu": "Bir mevzuat konusunu açtığında o konunun kendi hataları ve yanlışları da konu sayfasının sonunda listelenir.",
+     "ekran": "tel_96d_kolluk_hatalar"
+    },
+    {
+     "baslik": "Mevzuat ve resmî metinler",
+     "adimlar": [
+      "Mevzuat sekmesinde kollukla ilgili kanun, yönetmelik, yönerge ve genelgeler sekiz bölümde toplanır: Teşkilat ve Yetki, Yönetmelikler, Ceza ve Ceza Muhakemesi, Kamu Düzeni ve Terörle Mücadele, Yabancılar, Sınır ve Göç, Trafik, Personel, Disiplin ve Etik, Askerî Mevzuat.",
+      "Resmî metinler listesinde her metnin türü, sayısı ve metin tarihi yazar. Sağdaki bağlantı simgesi resmî metni açar.",
+      "Arama kutusuna kanun adı ya da sayısı yaz (2559, CMK, silah…); liste anında süzülür.",
+      "Mevzuat güncelliği kartı, değişen metinleri ve konuların son güncelleme tarihini gösterir. Bir değişiklik olduğunda ana sayfada da Mevzuat kartı belirir."
+     ],
+     "ipucu": "Trafik konusunda güncel trafik cezaları tablosu ve trafik işlemleri ayrı başlıklar hâlinde anlatılır; tutarlar her yıl 1 Ocak'ta yeniden değerlenir.",
+     "ekran": "tel_96b_kolluk_mevzuat"
+    },
+    {
+     "baslik": "Ders anlatımları",
+     "adimlar": [
+      "Ders anlatımları sekmesinde bütün kolluk konuları ders ders listelenir. Üstteki çiplerle bir dersi seç ya da Tümü'nde kal.",
+      "Arama kutusuna gözaltı, 6284, disiplin gibi bir konu yaz. Her konu satırında okuma süresi, soru ve hap bilgi sayısı görünür.",
+      "Konuyu açınca anlatım madde madde, resmî metindeki madde numaralarıyla gelir. Konunun altında dayanak, resmî metin bağlantısı ve güncelleme tarihi, sonda da o konunun sık yapılan hataları ve doğru bilinen yanlışları yer alır.",
+      "Bölüm düğmesi bir dersin bütün konularını tek sayfada açar; buradan derse özel test de başlatabilirsin."
+     ],
+     "ekran": "tel_96e_kolluk_anlatim"
+    },
+    {
+     "baslik": "Hap bilgiler ve saha kartları",
+     "adimlar": [
+      "Hap bilgiler sekmesinde kartlar ayrı kümeler hâlinde durur: Sık çıkan hap bilgiler, Süreler ve sayılar, Özet hap kartları, Madde kartları, Tüm hap kartları ve Sözlük kartları. Her kümenin üstünde kart sayısı yazar.",
+      "Süreler ve sayılar; gözaltı, itiraz, ruhsat, disiplin gibi süre geçen bütün bilgileri bir araya toplar. Sınavdan önce hızlı tekrar için idealdir.",
+      "Madde kartları kanun ve yönetmeliklerin her maddesini kart yapar: önce madde başlığını görürsün, kartı çevirince resmî metin gelir.",
+      "Saha kartları görevde sık başvurulan bilgileri (ifade alma, kimlik sorma, zor kullanma gibi) kısa kartlarda verir. Bölüm bölüm hap kartlarıyla tek bir dersin kartlarını çalışırsın."
+     ],
+     "ipucu": "Kartı bildiysen sağa, bilmediysen sola kaydır; bilmediklerin tekrar listesine düşer.",
+     "ekran": "tel_96f_kolluk_hap"
+    },
+    {
+     "baslik": "Soru bankası, provalar ve gerekçeli cevaplar",
+     "adimlar": [
+      "Soru bankası sekmesinde hazır testler var: Karma kolluk testi (tüm mevzuattan 20 soru, her sorudan sonra açıklama), Kolluk sınav provası (50 soru, 60 dakika, sonunda net ve konu konu analiz) ve görevine özel prova.",
+      "Kanun numarası testi sayıdan kanunu, kanundan sayıyı sorar. Sözlük testinde tanımı okuyup kavramı bulursun.",
+      "Tüm soru bankası düğmesi sınavına göre süzgeç, arama ve çözmediğin sorular seçenekleriyle büyük bankayı açar. Bölüm bölüm soru bankasından tek bir derse 20 soruluk test başlatırsın.",
+      "Kolluk sorularının çoğu kurgusal olay (vaka) üzerine kuruludur. Cevaplayınca gerekçeli çözüm açılır: doğru şıkkın nedeni, yanlış şıkların neden yanlış olduğu ve Dayanak satırında kanun ve madde numarası.",
+      "Yanlış yaptığın sorular kendiliğinden Yanlış defterine düşer; tekrar zamanı gelince hatırlatılır."
+     ],
+     "ipucu": "Soru bankası sürekli büyür; yeni sorular eklendikçe sayılar Başla sekmesinde güncellenir.",
+     "ekran": "tel_96g_kolluk_soru"
+    },
+    {
+     "baslik": "Kolluk sözlüğü",
+     "adimlar": [
+      "Sözlük sekmesinde kolluk sınavlarında ve görevde en çok geçen kavramlar kısa tanım ve dayanak maddesiyle yer alır. Resmî tanımı olan terimlerde Resmî tanım etiketi görünür.",
+      "Çiplerle alan seç: ceza muhakemesi, ceza hukuku, kolluk yetkileri, aile, çocuk ve tanık, kamu düzeni, yabancılar, trafik, personel ve disiplin, askerî, teşkilat ve eğitim, bilişim ve kişisel veri. Her çipte terim sayısı yazar.",
+      "Arama kutusuna suçüstü, makul sebep, firar gibi bir terim yaz.",
+      "Kartlarla çalış seçili alanın terimlerini kart yapar; Sözlük testi 20 soruluk tanım testi açar."
+     ],
+     "ekran": "tel_96h_kolluk_sozluk"
+    },
+    {
+     "baslik": "Kolluk rehberi ve Hızlı cevap",
+     "adimlar": [
+      "Başla sekmesindeki Kolluk rehberi kartı; arama, saha kartları ve görev yollarını tek sayfada açar.",
+      "Rehberde ara kutusuna ifade alma, gözaltı süresi gibi bir soru yaz ya da alttaki hazır çiplerden birine dokun.",
+      "Uygulamanın genel arama kutusunda da kolluk sorusu yazınca en üstte Hızlı cevap kartı çıkar: kısa cevap, dayandığı madde ve konuya git bağlantısı.",
+      "Rehberin altında görevine göre çalışma yolları ve mevzuat güncelliği de yer alır."
+     ],
+     "ipucu": "Hızlı cevap kartı internetsiz çalışır; görevde, sahada hızlıca kontrol etmek için kullanabilirsin.",
+     "ekran": "tel_93_hizli_cevap"
     },
     {
      "baslik": "Kariyer ve saha araçları",
      "adimlar": [
-      "Netice Kolluk bölümünde Kariyer ve saha sekmesini aç.",
-      "Polis Akademisi, komiser yardımcılığı, bekçilik, Jandarma ve Sahil Güvenlik Akademisi, astsubay, uzman erbaş, Millî Savunma Üniversitesi ve diğer sınavlar burada.",
+      "Netice Kolluk bölümünde Kariyer ve saha sekmesini aç. Beş araç var: Fiziki yeterlilik, Mülakat provası, Nöbet modu, Terfi ve sınav takvimi ve Güvenlik merkezi.",
+      "Güvenlik merkezinde Polis Akademisi, komiser yardımcılığı, bekçilik, Jandarma ve Sahil Güvenlik Akademisi, astsubay, uzman erbaş, Millî Savunma Üniversitesi ve diğer sınavlar, emekliler için bölüm ve kurum paketi bulunur.",
       "Kolluk Meslek Bilgisi, Askerî Genel Bilgiler ve Mülakat dersleri de bu bölümdedir."
      ],
-     "ekran": "tel_70_guvenlik_merkezi"
+     "ipucu": "Soru sayısı ve süreler uygulamanın deneme boyutudur. Resmî şartlar, tarihler ve puanlar için kurumun güncel kılavuzunu kontrol et.",
+     "ekran": "tel_96i_kolluk_kariyer"
     },
     {
      "baslik": "Fiziki yeterlilik kronometresi",
