@@ -128,7 +128,7 @@ E) Sözlü emir geçersiz olduğundan işlem yapmamalıdır.
 
 ### Sulh ceza hâkiminin yetkisi
 
-**Suçüstü hâli** ile **gecikmesinde sakınca bulunan hâllerde**, Cumhuriyet savcısına **erişilemiyorsa** veya olay genişliği itibarıyla savcının **iş gücünü aşıyorsa**, **sulh ceza hâkimi de bütün soruşturma işlemlerini yapabilir**. Bu durumda adlî kolluk, sulh ceza hâkiminin emrettiği tedbirleri alır ve araştırmaları yapar. Bu hüküm CMK m. 162 ile uyumludur.
+**Suçüstü hâli** ile **gecikmesinde sakınca bulunan hâllerde**, Cumhuriyet savcısına **erişilemiyorsa** veya olay genişliği itibarıyla savcının **iş gücünü aşıyorsa**, **sulh ceza hâkimi de bütün soruşturma işlemlerini yapabilir**. Bu durumda adlî kolluk, sulh ceza hâkiminin emrettiği tedbirleri alır ve araştırmaları yapar. Bu hüküm CMK m. 163 ile uyumludur.
 
 :::ornek Örnek 5 — Sulh ceza hâkimi
 Büyük bir patlamanın ardından olay yerinde çok sayıda yaralı ve şüpheli bulunmakta, nöbetçi savcıya ulaşılamamaktadır. Bu durumda bütün soruşturma işlemlerini yapabilecek makam hangisidir?

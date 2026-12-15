@@ -147,7 +147,7 @@
       "Ticaret il müdürü"
      ],
      "a": 1,
-     "e": "M. 3: Gümrük ve Ticaret Bakanlığında gümrük muhafaza kaçakçılık ve istihbarat müdürü en üst dereceli kolluk amiridir.",
+     "e": "M. 3: gümrük teşkilatında gümrük muhafaza kaçakçılık ve istihbarat müdürü en üst dereceli kolluk amiridir.",
      "l": 3,
      "k": "Adlî Kolluk Yön. m. 3"
     },
@@ -1112,7 +1112,7 @@
       "Soruşturmayı doğrudan sulh ceza hâkimine devretmek"
      ],
      "a": 3,
-     "e": "CMK'da iletişimin denetlenmesine konu katalog suçlarda savcı, soruşturmanın aşamaları hakkında başsavcıya yazılı bilgi vermekle yükümlüdür.",
+     "e": "Yönetmeliğe göre (m. 6) CMK'da iletişimin denetlenmesine konu olabilen katalog suçlara ilişkin soruşturmalarda Cumhuriyet savcısı, soruşturmanın aşamaları hakkında Cumhuriyet başsavcısına yazılı bilgi vermekle yükümlüdür.",
      "l": 3
     },
     {
@@ -3795,11 +3795,11 @@
     {
      "q": "Cumhuriyet başsavcısının adlî kolluk sorumluları hakkında düzenlediği değerlendirme raporunda Yönetmeliğe göre aşağıdakilerden hangisi değerlendirilmez?",
      "o": [
-      "Mülki amir – sorumluyu görevlendirme",
-      "En üst dereceli kolluk amiri – iddianame düzenleme",
-      "Sulh ceza hâkimi – adlî kolluk sorumlusunu görevlendirme",
-      "Vali – yıl sonu adlî değerlendirme raporunu düzenleme",
-      "Adlî kolluk sorumlusu – kovuşturmaya yer olmadığı kararı verme"
+      "Kişinin siyasi görüşü ve dernek üyelikleri",
+      "Soruşturma ve kovuşturma işlemlerindeki ehliyeti",
+      "Çalışkanlığı",
+      "İş disiplini",
+      "Başarısı"
      ],
      "a": 0,
      "e": "Değerlendirme raporunda adlî kolluk sorumlusunun soruşturma ve kovuşturma işlemlerindeki ehliyeti, çalışkanlığı, iş disiplini ve başarısı değerlendirilir; rapor ilgilinin sicilinin düzenlenmesinde dikkate alınır. Kişinin siyasi görüşü ve dernek üyelikleri ise mesleki performansla ilgili değildir ve böyle bir değerlendirme ayrımcılık yasağı ile de bağdaşmaz. Rapor yıl sonunda düzenlenir ve mülki idare amirlerine gönderilir. Dayanak: Adlî Kolluk Yönetmeliği m. 11.",
@@ -3907,11 +3907,11 @@
     {
      "q": "Adlî Kolluk Yönetmeliğine göre adlî kolluk görevlilerinin hizmet öncesi eğitim programında aşağıdakilerden hangisinin yer alması öngörülmüştür?",
      "o": [
-      "Sertifikasız personel olduğundan işlem tümüyle yok sayılır.",
-      "Sahil güvenlik ekipleri karada hiçbir adlî işlem yapamaz.",
-      "Savcı talebiyle adlî görev yapan birime CMK uygulanır.",
-      "İşlem ancak mülki amirin onayıyla geçerli olur.",
-      "Ekip ifade alamaz ve hiçbir tutanak da düzenleyemez."
+      "Ticaret hukukunun temel kavramları",
+      "Muhasebe ve bilanço analizi",
+      "TCK'nın temel ilkeleri ile CMK'daki soruşturma işlemlerinin hukuki çerçevesi",
+      "Mühendislik hesap yöntemleri",
+      "Taşınmaz değerleme teknikleri"
      ],
      "a": 2,
      "e": "Hizmet öncesi eğitimde kolluk personelinin adlî kolluk görevlerini yapabilecek şekilde yetiştirilmesi esastır. Müfredatta Türk Ceza Kanununun temel ilkeleri, ceza sorumluluğu ve özel hükümleri ile Ceza Muhakemesi Kanunu ve diğer kanunlardaki soruşturma işlemlerinin hukuki çerçevesine yer verilir. Ticaret hukuku, muhasebe, mühendislik veya değerleme teknikleri ise adlî kolluğun temel eğitim konuları arasında sayılmamıştır. Dayanak: Adlî Kolluk Yönetmeliği m. 9.",
@@ -8804,7 +8804,8 @@
      "a": 4,
      "e": "Yakalama anında kişinin kaçmasını ve zarar vermesini önlemek için ilk olarak kaba üst araması yapılır. Gözaltına alınacak kişinin sağlık durumu, nezarethaneye konulmadan önce hekim kontrolüyle belirlenir. Ardından kişi gözaltı biriminde usulünce aranır, eşyaları tutanakla emanete alınır ve nezarethaneye konulur. İşlemler tamamlanınca kişi EK-C Sevk/Serbest Bırakma Tutanağıyla başsavcılığa sevk edilir veya serbest bırakılır; bu aşamadan önce de yeniden hekim raporu alınır. Dayanak: Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği m. 6, m. 9, m. 10 ve m. 17.",
      "l": 3,
-     "k": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği m. 6, 9, 10, 17"
+     "k": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği m. 6, 9, 10, 17",
+     "sil": true
     },
     {
      "q": "Polis memuru Esat, gözaltındaki şüpheli ile müdafiinin görüşmesi sırasında \"güvenlik gereği\" diyerek kapıyı açık bırakıp hemen yanında bekler ve konuşmaları dinler. Yönetmeliğe göre bu uygulama hakkında hangisi doğrudur?",
@@ -10739,16 +10740,16 @@
      "l": 2
     },
     {
-     "q": "Hakkında tutuklama kararı bulunan firari hükümlü Kadir sokakta yakalanmıştır. Polis memurunun Kadir'in üstünü araması için ayrıca bir karar veya emir gerekir mi?",
+     "q": "Hakkında yakalama emri bulunan firari hükümlü Kadir sokakta yakalanmıştır. Polis memurunun Kadir'in üstünü araması için ayrıca bir karar veya emir gerekir mi?",
      "o": [
       "Gerekir; sulh ceza hâkiminden ayrıca karar alınır",
       "Gerekir; mülki amirin izni alınır",
       "Gerekir; savcının yazılı emri şarttır",
       "Üst araması hiçbir şekilde yapılamaz",
-      "Gerekmez; tutuklama kararı bulunan kişinin yakalandığında üstünde yapılacak aramada ayrıca karar aranmaz"
+      "Gerekmez; hakkında yakalama emri bulunan kişinin yakalandığında üstünde yapılacak aramada ayrıca karar aranmaz"
      ],
      "a": 4,
-     "e": "Hakkında tutuklama kararı, yakalama emri veya zorla getirme kararı bulunan kişi yakalandığında üstünde yapılacak arama için ayrıca arama emri veya kararı aranmaz.",
+     "e": "Hakkında tutuklama kararı, yakalama emri veya zorla getirme kararı bulunan kişi yakalandığında üstünde yapılacak arama için ayrıca arama emri veya kararı aranmaz. Firari hükümlü hakkında yakalama emri düzenlendiğinden polis memuru Kadir'in üstünü doğrudan arayabilir; hâkim kararı, savcı emri veya mülki amir izni gerekmez.",
      "l": 2
     },
     {
