@@ -3112,7 +3112,7 @@
     ],
     [
      "Müdafi ve ifade (m. 20–24)",
-     "İfadede en çok 3 müdafi. 18 yaş altı, sağır-dilsiz, malul ve üst sınırı en az 5 yıl hapis gerektiren suçlarda talep aranmadan müdafi. Müdafiyle vekâletname aranmadan, başkalarının duyamayacağı ortamda görüşme. İfadede kimlik, isnat, haklar (susma, müdafi, delil toplanmasını isteme) bildirilir. Yasak yöntemlerle alınan ifade rıza olsa bile delil olamaz. Yeniden ifadeyi yalnız savcı alır."
+     "İfadede en çok 3 müdafi. 18 yaş altı, sağır-dilsiz, malul ve (Yönetmelik metnine göre) üst sınırı en az 5 yıl hapis gerektiren suçlarda talep aranmadan müdafi; CMK m. 150/3 ise alt sınırı 5 yıldan fazla hapis ölçütünü kullanır ve kanun üstündür. Müdafiyle vekâletname aranmadan, başkalarının duyamayacağı ortamda görüşme. İfadede kimlik, isnat, haklar (susma, müdafi, delil toplanmasını isteme) bildirilir. Yasak yöntemlerle alınan ifade rıza olsa bile delil olamaz. Yeniden ifadeyi yalnız savcı alır."
     ],
     [
      "Gizlilik, yer gösterme, eğitim (m. 27–34)",
@@ -3128,7 +3128,7 @@
     "Muayeneye götüren ile ifade alan görevli farklı olmalı (m. 9).",
     "Nezarethanede en çok 5 kişi; 7 m², 2,5 m yükseklik (m. 11, 25).",
     "12 yaş altı suç nedeniyle yakalanamaz; 12–18 yaş çocuklara kelepçe takılamaz (m. 19).",
-    "İfadede en çok 3 müdafi; üst sınırı en az 5 yıl hapis olan suçta zorunlu müdafi (m. 20).",
+    "İfadede en çok 3 müdafi; zorunlu müdafi ölçütü Yönetmelikte (m. 20) \"üst sınırı en az 5 yıl\", CMK m. 150/3'te \"alt sınırı 5 yıldan fazla\" hapistir; kanun üstündür.",
     "Yasak yöntemle alınan ifade rızayla verilse bile delil olamaz; yeniden ifadeyi savcı alır (m. 24).",
     "Yönetmeliği Adalet Bakanı yürütür (m. 34)."
    ],
@@ -3164,7 +3164,7 @@
     },
     {
      "f": "Zorunlu müdafi hâlleri?",
-     "b": "18 yaş altı, sağır-dilsiz, kendini savunamayacak malul; üst sınırı en az 5 yıl hapis gerektiren suç (m. 20)."
+     "b": "18 yaş altı, sağır-dilsiz, kendini savunamayacak malul; Yönetmelik metninde üst sınırı en az 5 yıl hapis gerektiren suç (m. 20). CMK m. 150/3 (2006) ölçütü alt sınırı 5 yıldan fazla hapis olarak değiştirmiştir; uygulamada kanun esas alınır."
     },
     {
      "f": "Nezarethane ölçüleri?",
@@ -3587,7 +3587,7 @@
      "k": "Yakalama Gözaltı Yön. m. 20"
     },
     {
-     "q": "Talep aranmaksızın müdafi görevlendirilmesini gerektiren suç ölçütü hangisidir?",
+     "q": "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği m. 20'nin metnine göre talep aranmaksızın müdafi görevlendirilmesini gerektiren suç ölçütü hangisidir?",
      "o": [
       "Alt sınırı en az 2 yıl hapis",
       "Üst sınırı en az 5 yıl hapis",
@@ -3596,7 +3596,7 @@
       "Adli para cezası"
      ],
      "a": 1,
-     "e": "M. 20: Üst sınırı en az beş yıl hapis cezasını gerektiren suçlarda talep aranmaksızın müdafi görevlendirilir.",
+     "e": "M. 20: Üst sınırı en az beş yıl hapis cezasını gerektiren suçlarda talep aranmaksızın müdafi görevlendirilir. Dikkat: 2006'da değişen CMK m. 150/3 bu ölçütü \"alt sınırı beş yıldan fazla hapis\" olarak belirler; Yönetmelik metni eski kalmıştır ve kanun üstün olduğundan uygulamada CMK esas alınır.",
      "l": 2,
      "k": "Yakalama Gözaltı Yön. m. 20"
     },
@@ -4333,7 +4333,7 @@
       "Kabahat nedeniyle idari para cezası verilecek kişi"
      ],
      "a": 3,
-     "e": "Talep aranmaksızın müdafi; 18 yaşını doldurmamış, sağır veya dilsiz ya da malul şüpheliler ile üst sınırı en az beş yıl hapis gerektiren suçlarda görevlendirilir. On yıl üst sınırlı suç bu kapsamdadır.",
+     "e": "Talep aranmaksızın müdafi; 18 yaşını doldurmamış, sağır veya dilsiz ya da malul şüpheliler ile üst sınırı en az beş yıl hapis gerektiren suçlarda görevlendirilir. On yıl üst sınırlı suç Yönetmelik metnine göre bu kapsamdadır. Dikkat: 2006'da değişen CMK m. 150/3 bu ölçütü \"alt sınırı beş yıldan fazla hapis\" olarak belirler; Yönetmelik metni eski kalmıştır ve kanun üstün olduğundan uygulamada CMK esas alınır.",
      "l": 3
     },
     {
