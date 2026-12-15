@@ -280,7 +280,7 @@ Genel sağlık sigortalısı sayılmayan TSK mensuplarının tedavi giderleri il
 **Rapor almak yetmez, amire bildirmek zorunludur.** m. 61 ve m. 63, hastalığın yanında muayene ve tedavinin **safahat ve sonuçlarının** da amire bildirilmesini ister. İzinde iken sivil hastaneden rapor alıp birliğe bildirmeden görevine gelmeyen bir uzman jandarmanın durumu, izin süresinin aşılması ve disiplin hükümleri bakımından ayrıca değerlendirilir. "Rapor sistemde zaten görünüyor" gerekçesi kanuni bildirim yükümlülüğünü ortadan kaldırmaz.
 :::
 
-:::ornek Örnek 6 — Görev yeri dışında hastalanma
+:::ornek Görev yeri dışında hastalanma
 Geçici görevle başka bir ile giden bir jandarma astsubayı, görev yerinde rahatsızlanmıştır. İlde bir jandarma alay komutanlığı bulunmaktadır. 211 sayılı Kanun m. 63'e göre doğru davranış hangisidir?
 
 A) Doğrudan kendi birliğine dönerek birlik tabibine muayene olmalıdır
@@ -292,7 +292,7 @@ E) Sağlık sorunu nedeniyle görevi kendiliğinden sona erer
 **Çözüm:** m. 63/1'e göre görev yeri dışında hastalanan personel, bulunduğu yerdeki **en yakın kıta komutanlığına** ya da askerî kurum amirliğine haber verir. Bu amir hastayı **en yakın askerî veya sivil sağlık kuruluşuna sevk eder** ve durumu hastanın **birliğine** ve **garnizon komutanlığına** bildirir. Askerî birlik bulunmayan yerlerde ise doğrudan sivil sağlık kuruluşuna başvurulur. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 7 — Rütbe sahibinin ödevi
+:::ornek Rütbe sahibinin ödevi
 Bir karakol komutanı, emrindeki personele silahların bakımının her gün yapılmasını sözlü olarak emretmiş, ancak hiçbir denetim yapmamıştır. Silahlardan birinin uzun süre bakımsız kaldığı ve arızalandığı anlaşılmıştır. 211 sayılı Kanun m. 75 bakımından hangisi doğrudur?
 
 A) Komutan emri verdiği için hiçbir sorumluluğu yoktur

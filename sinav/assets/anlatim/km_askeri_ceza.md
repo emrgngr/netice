@@ -272,7 +272,7 @@ Ayrıca taksirli suçlar hariç, **üç aydan fazla** hapis cezasıyla birlikte 
 
 m. 131, askerî eşyayı **bilerek satın alan** veya **rehin kabul eden sivilleri** de kapsar; bu nedenle askerî malzeme satışı yapılan bir işyerinde kolluğun yaptığı aramada, satıcı sivil olsa bile bu madde gündeme gelir.
 
-:::ornek Örnek 6 — TSK'dan çıkarma
+:::ornek TSK'dan çıkarma
 Bir astsubay, görevi dışında işlediği **dolandırıcılık** suçundan **5 ay** hapis cezasına mahkûm edilmiş, hükümde TSK'dan çıkarma cezasına yer verilmemiştir. 1632 sayılı Kanun m. 30'a göre sonuç nedir?
 
 A) Ceza bir yıldan az olduğundan çıkarma söz konusu olmaz
@@ -284,7 +284,7 @@ E) Çıkarma ancak disiplin kurulu kararıyla olur
 **Çözüm:** m. 30/B'de sayılan **dolandırıcılık** gibi yüz kızartıcı suçlardan hükümlülükte ceza süresine bakılmaz; m. 30/1'e göre bu husus **mahkeme hükmünde belirtilmemiş olsa dahi** TSK'dan çıkarmayı gerektirir. Rütbenin geri alınması erbaşlar için öngörülen cezadır. **Doğru cevap: C.**
 :::
 
-:::ornek Örnek 7 — Askerî öğrenci
+:::ornek Askerî öğrenci
 Jandarma ve Sahil Güvenlik Akademisi'nde öğrenim gören bir askerî öğrenci, kasten yaralama suçundan **4 ay** hapis cezasına mahkûm olmuştur. Bu durumda hangisi doğrudur?
 
 A) Ceza bir yılın altında olduğundan öğrencilik devam eder
@@ -296,7 +296,7 @@ E) Rütbenin geri alınması cezası uygulanır
 **Çözüm:** m. 32'ye göre askerî öğrenciler için eşik **üç aydan fazla hapis**tir (subay ve astsubaylardaki bir yıllık eşikten düşüktür). Kasten yaralama taksirli suç değildir; 4 aylık mahkûmiyet askerî öğrencilik hukukunu kaybettirme sonucunu doğurur, öğrencinin muvazzaf personel yetiştiren askerî okullara girme hakkı da sona erer. **Doğru cevap: B.**
 :::
 
-:::ornek Örnek 8 — Erteleme yasağı
+:::ornek Erteleme yasağı
 Daha önce sırf askerî bir suçtan mahkûm olmuş bir uzman jandarma, yeni bir sırf askerî suçtan **2 ay** hapis cezası almıştır. Mahkeme cezayı ertelemek istemektedir. 1632 sayılı Kanun m. 47'ye göre hangisi doğrudur?
 
 A) Ceza üç aydan az olduğundan ertelenebilir
