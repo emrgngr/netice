@@ -7,6 +7,7 @@ import '../core/mevzuat.dart';
 import 'exam_picker.dart';
 import 'library_screen.dart';
 import 'scope.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
@@ -32,6 +33,7 @@ class StudyScreen extends StatelessWidget {
             onPressed: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const LibraryScreen())),
             icon: const Icon(Icons.headphones_rounded),
           ),
+          if (subjects.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.exam(context, p.activeExam), icon: const Icon(Icons.picture_as_pdf_outlined)),
           TextButton.icon(onPressed: () => ExamPicker.open(context), icon: const Icon(Icons.swap_horiz_rounded), label: Text(p.exam.name)),
           const SizedBox(width: 8),
         ],

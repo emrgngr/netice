@@ -8,6 +8,7 @@ import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -171,7 +172,16 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
         );
 
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Soru bankası'))),
+      appBar: AppBar(title: Text(tr('Soru bankası')), actions: [
+        if (pool.isNotEmpty)
+          IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.questions(
+                context,
+                tr('Soru bankası · {0}', [Content.topic(topicId ?? '')?.title ?? selSubject?.name ?? exam.name]),
+                pool,
+                subtitle: exam.name,
+              ), icon: const Icon(Icons.picture_as_pdf_outlined)),
+        const SizedBox(width: 4),
+      ]),
       body: all.isEmpty
           ? EmptyState(
               icon: Icons.inventory_2_outlined,

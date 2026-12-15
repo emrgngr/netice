@@ -17,6 +17,7 @@ import 'ui/scope.dart';
 import 'ui/shell.dart';
 import 'ui/splash_screen.dart';
 import 'ui/system_bar_guard.dart';
+import 'core/search_suggest.dart';
 import 'ui/theme.dart';
 
 Future<void> main() async {
@@ -39,6 +40,8 @@ Future<void> main() async {
   // Pro: kayıtlı durum + mağazadan geri yükleme (beklenmez).
   SinavPro.instance.start();
   runApp(SinavApp(progress: p));
+  // Arama önerileri: açılış bittikten sonra arka planda hazırlanır (arama ilk açılışta da anında öneri verir).
+  Future.delayed(const Duration(seconds: 3), SearchSuggest.instance.load);
 }
 
 class SinavApp extends StatelessWidget {
