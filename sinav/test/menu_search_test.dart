@@ -98,6 +98,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.enterText(find.byType(TextField), 'ifade alma');
     await tester.pump();
+    await tester.pump();
     expect(find.byType(QuickAnswerCard), findsOneWidget);
     expect(find.textContaining('Resmî metne göre güncellendi'), findsOneWidget);
     await tester.tap(find.text('Konunun tamamı'));

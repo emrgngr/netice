@@ -19,6 +19,7 @@ import 'ui/shell.dart';
 import 'ui/splash_screen.dart';
 import 'ui/system_bar_guard.dart';
 import 'core/search_suggest.dart';
+import 'core/search_worker.dart';
 import 'ui/theme.dart';
 
 Future<void> main() async {
@@ -52,6 +53,9 @@ Future<void> main() async {
   runApp(SinavApp(progress: p));
   // Arama önerileri: açılış bittikten sonra arka planda hazırlanır (arama ilk açılışta da anında öneri verir).
   Future.delayed(const Duration(seconds: 3), SearchSuggest.instance.load);
+  // Arama dizini (229.000+ soru, konu, hap): açılıştan hemen sonra ayrı bir
+  // işlemcide bir kez kurulur; böylece aramalar anında (milisaniyeler) gelir.
+  Future.delayed(const Duration(milliseconds: 800), SearchWorker.instance.start);
 }
 
 class SinavApp extends StatelessWidget {
