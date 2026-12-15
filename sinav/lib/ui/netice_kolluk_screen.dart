@@ -1,4 +1,5 @@
-/// Netice Kolluk: kolluğu ilgilendiren her şey tek bölümde. Polis,
+/// Netice Kolluk: kolluğu ilgilendiren her şey tek bölümde; teşkilatlar,
+/// sahada ve masada sık yapılan hatalar ve doğru bilinen yanlışlar dahil. Polis,
 /// jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük
 /// muhafaza ve infaz koruma adayları ile görevdeki personel için mevzuat,
 /// ders anlatımları, hap bilgiler, soru bankası, sözlük ve kariyer araçları.
@@ -12,6 +13,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../core/content.dart';
+import '../core/kolluk_basucu.dart';
 import '../core/kolluk_rehber.dart';
 import '../core/kolluk_sozluk.dart';
 import '../core/mevzuat_kaynak.dart';
@@ -19,6 +21,7 @@ import '../core/models.dart';
 import '../core/search.dart';
 import '../l10n/l10n.dart';
 import 'hap_screen.dart';
+import 'kolluk_basucu_screen.dart';
 import 'kolluk_logo.dart';
 import 'kolluk_rehber_screen.dart';
 import 'question_bank_screen.dart';
@@ -32,10 +35,12 @@ import 'widgets.dart';
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
 
 /// Sekmeler (sıra = ekrandaki sıra).
-enum KollukSekme { basla, mevzuat, anlatim, hap, soru, sozluk, kariyer }
+enum KollukSekme { basla, teskilat, hatalar, mevzuat, anlatim, hap, soru, sozluk, kariyer }
 
 String _sekmeAdi(KollukSekme s) => switch (s) {
       KollukSekme.basla => tr('Başla'),
+      KollukSekme.teskilat => tr('Teşkilatlar'),
+      KollukSekme.hatalar => tr('Hatalar ve yanlışlar'),
       KollukSekme.mevzuat => tr('Mevzuat'),
       KollukSekme.anlatim => tr('Ders anlatımları'),
       KollukSekme.hap => tr('Hap bilgiler'),
@@ -46,6 +51,8 @@ String _sekmeAdi(KollukSekme s) => switch (s) {
 
 IconData _sekmeSimge(KollukSekme s) => switch (s) {
       KollukSekme.basla => Icons.flag_rounded,
+      KollukSekme.teskilat => Icons.account_tree_outlined,
+      KollukSekme.hatalar => Icons.rule_rounded,
       KollukSekme.mevzuat => Icons.gavel_rounded,
       KollukSekme.anlatim => Icons.menu_book_rounded,
       KollukSekme.hap => Icons.medication_outlined,
@@ -88,6 +95,8 @@ class NeticeKollukScreen extends StatelessWidget {
           listenable: MevzuatIzleme.instance..load(),
           builder: (context, _) => const TabBarView(children: [
             _Basla(),
+            KollukTeskilatlarSekmesi(),
+            KollukHatalarSekmesi(),
             _Mevzuat(),
             _Anlatim(),
             _Hap(),
@@ -175,6 +184,8 @@ class _Basla extends StatelessWidget {
             icon: _sekmeSimge(s),
             title: _sekmeAdi(s),
             text: switch (s) {
+              KollukSekme.teskilat => tr('{0} teşkilat, 6 kategori: görev alanı, yetkiler, mevzuat', [kollukTeskilatlari.length]),
+              KollukSekme.hatalar => tr('Sahada ve masada {0} sık hata, {1} doğru bilinen yanlış', [kollukHatalari.length, yanlisBilinenler.length]),
               KollukSekme.mevzuat => tr('8 mevzuat bölümü ve {0} resmî metin', [kollukKanunlari.length]),
               KollukSekme.anlatim => tr('{0} konu, madde madde anlatım', [kollukKonulari.length]),
               KollukSekme.hap => tr('Sık çıkanlar, süreler ve saha kartları'),

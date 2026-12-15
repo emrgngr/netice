@@ -54,7 +54,7 @@ void main() {
     expect(q.options[q.answer], t.terim);
   });
 
-  testWidgets('Netice Kolluk: yedi sekme açılır, testler başlar', (tester) async {
+  testWidgets('Netice Kolluk: tüm sekmeler açılır, testler başlar', (tester) async {
     tester.view.physicalSize = const Size(1080, 2400);
     tester.view.devicePixelRatio = 2.6;
     addTearDown(tester.view.reset);
