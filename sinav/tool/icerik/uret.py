@@ -201,6 +201,9 @@ def main():
     print('TOPLAM %d konu, %d soru' % (sum(x[1] for x in stats), sum(x[3] for x in stats)))
     print('DAYANAK madde %d, elle %d, hesap %d, konu %d, yok %d' % (
         src_count['madde'], src_count['elle'], src_count['hesap'], src_count['konu'], src_count[None]))
+    # Arama kutusunun otomatik tamamlama önerileri içerikle birlikte yenilenir.
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tool', 'arama', 'oneriler.py')], check=False)
 
 
 if __name__ == '__main__':

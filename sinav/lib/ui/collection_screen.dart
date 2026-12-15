@@ -7,6 +7,7 @@ import '../core/models.dart';
 import '../core/progress.dart';
 import 'hap_screen.dart';
 import 'scope.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'topic_screen.dart';
 import 'widgets.dart';
@@ -30,7 +31,10 @@ class CollectionScreen extends StatelessWidget {
     final shiny = all.where((h) => h.hot && p.seenHaps.contains(h.id)).length;
     final shinyAll = all.where((h) => h.hot).length;
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Hap bilgi koleksiyonu'))),
+      appBar: AppBar(title: Text(tr('Hap bilgi koleksiyonu')), actions: [
+        if (all.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.haps(context, tr('{0} hap bilgileri', [p.exam.name]), all), icon: const Icon(Icons.picture_as_pdf_outlined)),
+        const SizedBox(width: 4),
+      ]),
       body: all.isEmpty
           ? EmptyState(icon: Icons.collections_bookmark_outlined, title: tr('Koleksiyon yakında'), text: tr('Bu sınavın hap bilgileri hazırlanıyor.'))
           : PageBody(max: 980, children: [

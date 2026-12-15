@@ -12,6 +12,7 @@ import 'quiz_screen.dart';
 import 'score_screen.dart';
 import 'tools_screen.dart';
 import 'scope.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -33,7 +34,10 @@ class TestsScreen extends StatelessWidget {
     final history = p.results.where((r) => r.examId == exam.id).toList().reversed.toList();
     final full = history.where((r) => r.full).toList();
     return Scaffold(
-      appBar: AppBar(title: Text(tr('Deneme'))),
+      appBar: AppBar(title: Text(tr('Deneme')), actions: [
+        if (all.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.exam(context, exam.id), icon: const Icon(Icons.picture_as_pdf_outlined)),
+        const SizedBox(width: 4),
+      ]),
       body: all.isEmpty
           ? EmptyState(icon: Icons.timer_outlined, title: tr('Denemeler yakında'), text: tr('{0} denemeleri hazırlanıyor.', [exam.name]))
           : PageBody(max: 1080, children: [
@@ -65,6 +69,18 @@ class TestsScreen extends StatelessWidget {
                     },
                     icon: const Icon(Icons.play_arrow_rounded),
                     label: Text(tr('Denemeyi başlat')),
+                  ),
+                  const SizedBox(height: 8),
+                  TextButton.icon(
+                    onPressed: () => PdfExport.questions(
+                      context,
+                      tr('{0} deneme kitapçığı', [exam.name]),
+                      mixedMock(exam.id, count),
+                      subtitle: tr('{0} soru · {1} dakika', [count, minutes]),
+                    ),
+                    style: TextButton.styleFrom(foregroundColor: Colors.white),
+                    icon: const Icon(Icons.picture_as_pdf_outlined),
+                    label: Text(tr('Kâğıda bas: PDF deneme kitapçığı')),
                   ),
                 ]),
               ),
