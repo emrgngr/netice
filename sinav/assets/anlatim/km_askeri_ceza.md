@@ -222,7 +222,93 @@ Kanun'un 148. maddesi siyasi toplantılara resmî veya sivil kıyafetle katılma
 **Doğru cevap: B.**
 :::
 
-## 7. Kolluk ve Askerî Sınavlar İçin Değerlendirme
+## 7. Fer'î Askerî Cezalar, Erteleme, Ağırlaştırıcı Hâller ve Askerî Eşya Suçları (m. 29–51, 130–132)
+
+Askerî Ceza Kanunu'nun genel hükümleri, askerî personel ve jandarma için bir mahkûmiyetin **meslekten çıkış** sonucunu doğurup doğurmayacağını belirler. Bu nedenle sınavlarda olduğu kadar meslek hayatında da en çok sonuç doğuran maddeler bunlardır. Kanun metnindeki "askerî mahkeme" ifadeleri, 2017 Anayasa değişikliğinden sonra barış zamanında görevli **adli yargı mahkemeleri** bakımından okunur.
+
+### Fer'î askerî cezalar (m. 29)
+
+Asker kişiler hakkında asıl cezanın yanında verilen **fer'î** (ek) askerî cezalar üçtür:
+
+1. **Türk Silahlı Kuvvetlerinden çıkarma** (subay, astsubay, uzman jandarma ve özel kanunlarında belirtilen asker kişiler için),
+2. **Rütbenin geri alınması** (erbaşlar için),
+3. **Askerî öğrencilik hukukunu kaybettirme** (askerî öğrenciler için).
+
+### TSK'dan çıkarma (m. 30)
+
+Subay, astsubay, uzman jandarma ve özel kanunlarında bu cezanın uygulanacağı belirtilen asker kişiler hakkında, askerî veya adliye mahkemelerince asıl ceza ile birlikte **TSK'dan çıkarma cezası da verilir**; **mahkeme hükmünde belirtilmemiş olsa dahi** aşağıdaki hâllerde çıkarma sonucu doğar:
+
+- **(A)** **Taksirli suçlar hariç** olmak üzere ölüm, ağır hapis veya **bir yıldan fazla hapis** cezasıyla hükümlülük,
+- **(B)** Süresine bakılmaksızın: **Devletin şahsiyetine karşı suçlar**; zimmet, irtikâp, **rüşvet, hırsızlık, dolandırıcılık, sahtecilik**, inancı (güveni) kötüye kullanma, hileli iflas gibi **yüz kızartıcı veya şeref ve haysiyeti kırıcı suçlar**; kullanma ve tüketim kaçakçılığı hariç **kaçakçılık**, resmî ihale ve alım satımlara **fesat karıştırma** ve **Devlet sırlarını açığa vurma** suçlarından hükümlülük.
+
+Ayrıca taksirli suçlar hariç, **üç aydan fazla** hapis cezasıyla birlikte çıkarma cezası **verilebilir** (takdirî).
+
+:::dikkat
+**"Hükümde yazmıyor" savunması geçersizdir.** m. 30'daki zorunlu hâllerde TSK'dan çıkarma, mahkeme kararında ayrıca belirtilmemiş olsa bile **kanun gereği** sonuç doğurur. Bir uzman jandarmanın 4 ay hapis cezası alması tek başına (A) bendini işletmez (sınır "bir yıldan fazla"); ancak suç **hırsızlık veya dolandırıcılık** ise ceza kaç ay olursa olsun (B) bendi gereği çıkarma sonucu doğar. Taksirli suçlar (ör. taksirle yaralama) her iki bentte de çıkarma sebebi değildir.
+:::
+
+### Askerî öğrencilik hukukunu kaybettirme ve rütbenin geri alınması (m. 32, 35)
+
+**Askerî öğrenciler** hakkında taksirli suçlar hariç ölüm, ağır hapis veya **üç aydan fazla hapis** cezasına hükümlülükte ya da m. 30/B'deki suçlarda **askerî öğrencilik hukukunu kaybettirme** cezası verilir; hükümde belirtilmese de çıkarmayı gerektirir. Üç ay veya daha az hapiste ise bu ceza **verilebilir**. Ceza, ayrıca hüküm gerekmeksizin askerî öğrencilik sıfatının ve **muvazzaf personel yetiştiren askerî okullara girme hakkının** kaybı sonucunu doğurur (m. 32). Öğrenciler için eşiğin **üç ay** olması (subay ve astsubayda bir yıl), Jandarma ve Sahil Güvenlik Akademisi ile harp okulu öğrencilerine yönelik sınav sorularının sık konusudur.
+
+**Erbaşlar** hakkında m. 30'daki hâllerde **rütbenin geri alınması** cezası uygulanır; hükümde belirtilmese de idarece **re'sen** uygulanır. Ceza, rütbenin geri alınarak **erliğe indirilmesi** ve özel kanunda saklı tutulmayan askerî hizmetten doğan bütün hakların kaybı sonucunu doğurur (m. 35).
+
+### Kusurluluk ve erteleme (m. 46–47)
+
+- **Şahsi tehlike korkusu** vazife ve hizmette **cezayı hafifletmez**; disiplin tecavüzü, kabahatler ve hizmet esnasında işlenen suçlarda **iradi sarhoşluk** cezayı hafifletmez (m. 46).
+- TCK'nın erteleme hükümleri askerî suçlarda da uygulanır; ancak şu hâllerde hapis cezası **ertelenmez** (m. 47; 6722 s. K., 2016): **(A)** sırf askerî suçtan hükmolunan netice cezanın **üç ay veya daha fazla** olması; **(B)** fiilin disiplini ağır şekilde ihlal etmesi, birliğin güvenliğini tehlikeye düşürmesi, muharebe hazırlığını zafiyete uğratması veya büyük zarar doğurması; **(C)** fiilin **savaş veya seferberlikte** işlenmesi; **(D)** daha önce **sırf askerî bir suçtan mahkûmiyet**.
+
+### Şikâyet, izin ve ağırlaştırıcı sebepler (m. 48, 51)
+
+**Askerî suçların takibi şikâyete bağlı değildir** (m. 48/A). Bu nedenle mağdur asker kişinin "şikâyetçi değilim" demesi soruşturmayı durdurmaz. m. 51'e göre özel hüküm yoksa şu hâller cezanın **artırılmasını** gerektirir: **(A)** suçu **astlarla birlikte** işlemek veya astların suçuna iştirak etmek; **(B)** suçu **silahın veya resmî nüfuz ve yetkinin kötüye kullanılması** suretiyle **hizmet sırasında** işlemek; **(C)** suçun **birden çok kişi tarafından toplu olarak** veya **herkesin gözü önünde** işlenmesi.
+
+### Askerî eşya ve hırsızlık suçları (m. 130–132)
+
+| Madde | Fiil | Ceza |
+|---|---|---|
+| **m. 130** | Askerî eşyayı kasten **terk**, tahrip, **özürsüz kaybetme**, harap olmasına sebebiyet verme veya **özel menfaati için kullanma** | **3 ay–2 yıl** hapis; eşya silah, mühimmat, savaş aracı veya gereci ise **artırılır**; zarar ayrıca **ödettirilir** |
+| **m. 131** | Hizmet nedeniyle emanet edilen para ve eşyayı veya her türlü askerî erzak, eşya ve hayvanı **çalma, zimmete geçirme, satma, rehin verme**; bunları bilerek alma veya gizleme | **5 yıla kadar** ağır hapis; az vahim hâlde **6 ay–3 yıl**; silah ve cephanede **artırılır**; seferberlikte **10 yıldan az olmamak** üzere |
+| **m. 132** | **Üstünün, arkadaşının veya astının** bir şeyini çalma | **6 ay–5 yıl** hapis |
+
+m. 131, askerî eşyayı **bilerek satın alan** veya **rehin kabul eden sivilleri** de kapsar; bu nedenle askerî malzeme satışı yapılan bir işyerinde kolluğun yaptığı aramada, satıcı sivil olsa bile bu madde gündeme gelir.
+
+:::ornek Örnek 6 — TSK'dan çıkarma
+Bir astsubay, görevi dışında işlediği **dolandırıcılık** suçundan **5 ay** hapis cezasına mahkûm edilmiş, hükümde TSK'dan çıkarma cezasına yer verilmemiştir. 1632 sayılı Kanun m. 30'a göre sonuç nedir?
+
+A) Ceza bir yıldan az olduğundan çıkarma söz konusu olmaz
+B) Hükümde yazmadığı için çıkarma uygulanamaz
+C) Dolandırıcılık m. 30/B'de sayıldığından süreye bakılmaksızın ve hükümde belirtilmese de TSK'dan çıkarmayı gerektirir
+D) Yalnızca rütbe geri alınır
+E) Çıkarma ancak disiplin kurulu kararıyla olur
+---
+**Çözüm:** m. 30/B'de sayılan **dolandırıcılık** gibi yüz kızartıcı suçlardan hükümlülükte ceza süresine bakılmaz; m. 30/1'e göre bu husus **mahkeme hükmünde belirtilmemiş olsa dahi** TSK'dan çıkarmayı gerektirir. Rütbenin geri alınması erbaşlar için öngörülen cezadır. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 7 — Askerî öğrenci
+Jandarma ve Sahil Güvenlik Akademisi'nde öğrenim gören bir askerî öğrenci, kasten yaralama suçundan **4 ay** hapis cezasına mahkûm olmuştur. Bu durumda hangisi doğrudur?
+
+A) Ceza bir yılın altında olduğundan öğrencilik devam eder
+B) Üç aydan fazla hapis cezası olduğundan askerî öğrencilik hukukunu kaybettirme cezası, hükümde yazmasa da sonuç doğurur
+C) Yalnızca kınama cezası verilir
+D) Taksirli suç olduğu için sonuç doğmaz
+E) Rütbenin geri alınması cezası uygulanır
+---
+**Çözüm:** m. 32'ye göre askerî öğrenciler için eşik **üç aydan fazla hapis**tir (subay ve astsubaylardaki bir yıllık eşikten düşüktür). Kasten yaralama taksirli suç değildir; 4 aylık mahkûmiyet askerî öğrencilik hukukunu kaybettirme sonucunu doğurur, öğrencinin muvazzaf personel yetiştiren askerî okullara girme hakkı da sona erer. **Doğru cevap: B.**
+:::
+
+:::ornek Örnek 8 — Erteleme yasağı
+Daha önce sırf askerî bir suçtan mahkûm olmuş bir uzman jandarma, yeni bir sırf askerî suçtan **2 ay** hapis cezası almıştır. Mahkeme cezayı ertelemek istemektedir. 1632 sayılı Kanun m. 47'ye göre hangisi doğrudur?
+
+A) Ceza üç aydan az olduğundan ertelenebilir
+B) Daha önce sırf askerî suçtan mahkûmiyet bulunduğundan ceza ertelenemez
+C) Erteleme yalnızca savaş zamanında yasaktır
+D) Askerî suçlarda TCK erteleme hükümleri hiç uygulanmaz
+E) Erteleme için mağdurun şikâyetten vazgeçmesi gerekir
+---
+**Çözüm:** m. 47'ye göre TCK erteleme hükümleri askerî suçlarda da uygulanır; ancak **(D)** bendine göre **daha önce sırf askerî bir suçtan mahkûm olunması** hâlinde hapis cezası **ertelenmez**. Ceza üç aydan az olsa bile bu engel tek başına yeterlidir. Askerî suçların takibi şikâyete bağlı değildir (m. 48). **Doğru cevap: B.**
+:::
+
+## 8. Kolluk ve Askerî Sınavlar İçin Değerlendirme
 
 Askerî Ceza Kanunu, Jandarma ve Sahil Güvenlik Akademisi, Millî Savunma Üniversitesi ve astsubay sınavlarında özellikle **firar süreleri**, **askerî şahıs tanımı**, **toplu asker karşısı**, **silahlı eşkıyanın düşman sayılması**, **itaatsizlik türleri** ve **siyasi faaliyet yasağı** yönünden sorulur. Polis Akademisi sınavlarında ise kolluğun firari askerleri yakalaması ve askerî suç-genel suç ayrımı bakımından bilgi gerekir: firari bir asker yakalandığında kolluk onu en yakın askerî makama teslim eder, ancak askerî olmayan bir suç işlemişse genel hükümlere göre işlem yapılır. Kanun'u çalışırken 6413 sayılı Disiplin Kanunu ve 211 sayılı İç Hizmet Kanunu ile birlikte düşünmek, "disiplin cezası mı, suç mu?" ayrımını yapmayı kolaylaştırır.
 
