@@ -39,7 +39,7 @@ Disiplinin amacı, birliğin **güven içinde, uyum hâlinde ve tek bir irade il
 |---|---|
 | 211 sayılı TSK İç Hizmet Kanunu | Hizmet düzeni, amir-ast ilişkileri, TSK'nın görevi (m. 35) |
 | 1632 sayılı Askerî Ceza Kanunu | Askerî suçlar ve cezalar |
-| 6413 sayılı TSK Disiplin Kanunu (2013) | Disipline aykırı eylemler, disiplin cezaları ve disiplin mahkemeleri |
+| 6413 sayılı TSK Disiplin Kanunu (2013) | Disiplinsizlikler, disiplin cezaları ve disiplin kurulları (disiplin mahkemeleri bu Kanunla kaldırılmıştır) |
 | 926 sayılı TSK Personel Kanunu | Subay ve astsubayların statüsü, rütbe, terfi |
 
 Bu dört kanunun numaralarını birbirinden ayırt edebilmek sınavlarda doğrudan puan getirir. **6413** "disiplin", **1632** "ceza", **211** "iç hizmet", **926** "personel" olarak eşleştirilmelidir.
@@ -61,7 +61,7 @@ Aşağıda bazı kanun numaraları ile düzenledikleri alanlar eşleştirilmişt
 
 I. 211 – Hizmet düzeni ve amir-ast ilişkileri
 
-II. 1632 – Disiplin cezaları ve disiplin mahkemeleri
+II. 1632 – Disiplinsizlikler, disiplin cezaları ve disiplin kurulları
 
 III. 6413 – Askerî suçlar ve cezalar
 
@@ -75,7 +75,7 @@ C) III ve IV
 D) I ve IV
 E) I, II ve IV
 ---
-211 sayılı İç Hizmet Kanunu hizmet düzenini ve amir-ast ilişkilerini (I), 926 sayılı Personel Kanunu ise subay ve astsubayların statüsünü, rütbe ve terfiyi (IV) düzenler; bu iki eşleştirme doğrudur. II ve III yer değiştirmiştir: disiplin cezaları ve disiplin mahkemeleri **6413** sayılı Disiplin Kanunu'nun, askerî suçlar ve cezalar ise **1632** sayılı Askerî Ceza Kanunu'nun konusudur. Bu nedenle II'yi içeren A, B ve E ile III'ü içeren C yanlıştır. **Doğru cevap: D.**
+211 sayılı İç Hizmet Kanunu hizmet düzenini ve amir-ast ilişkilerini (I), 926 sayılı Personel Kanunu ise subay ve astsubayların statüsünü, rütbe ve terfiyi (IV) düzenler; bu iki eşleştirme doğrudur. II ve III yer değiştirmiştir: disiplinsizlikler, disiplin cezaları ve disiplin kurulları **6413** sayılı Disiplin Kanunu'nun, askerî suçlar ve cezalar ise **1632** sayılı Askerî Ceza Kanunu'nun konusudur. Bu nedenle II'yi içeren A, B ve E ile III'ü içeren C yanlıştır. **Doğru cevap: D.**
 :::
 
 **Sınav ipucu:** Disiplinin "karşılıklı" olduğunu unutmayın: amirin hakaret, keyfîlik veya kişisel iş gördürme davranışları da disipline aykırı seçenek olarak sorulur.
@@ -131,10 +131,10 @@ Askerî disiplinin "tam itaat" esasına dayanması, her emrin körü körüne uy
 
 Anayasa'nın 137. maddesine göre:
 
-1. Kamu görevlisi, üstünden aldığı emri yönetmelik, tüzük, kanun veya Anayasa hükümlerine **aykırı görürse yerine getirmez** ve bu aykırılığı **emri verene bildirir.**
+1. Kamu görevlisi, üstünden aldığı emri yönetmelik, Cumhurbaşkanlığı kararnamesi, kanun veya Anayasa hükümlerine **aykırı görürse yerine getirmez** ve bu aykırılığı **emri verene bildirir.**
 2. Ancak üstü **emrinde ısrar eder ve bu emri yazı ile yenilerse**, emir yerine getirilir; bu hâlde emri yerine getiren **sorumlu olmaz.**
 3. **Konusu suç teşkil eden emir, hiçbir surette yerine getirilmez;** yerine getiren kimse **sorumluluktan kurtulamaz.**
-4. Kanunla gösterilen istisnalar saklıdır.
+4. "Askerî hizmetlerin görülmesi ve acele hâllerde kamu düzeni ve kamu güvenliğinin korunması için kanunla gösterilen istisnalar saklıdır."
 
 Bu maddeyi bir karar şeması gibi düşünün:
 
@@ -148,6 +148,12 @@ Bu maddeyi bir karar şeması gibi düşünün:
 ### Türk Ceza Kanunu'nun 24. maddesi
 
 5237 sayılı TCK'nın 24. maddesi de aynı esası ceza hukuku açısından düzenler: Yetkili bir merciden verilen ve yerine getirilmesi görev gereği zorunlu olan bir emri uygulayan kişiye sorumluluk yüklenmez. Ancak **konusu suç teşkil eden emir hiçbir surette yerine getirilemez; aksi hâlde yerine getiren ile emri veren birlikte sorumlu olur.** Emrin hukuka uygunluğunun denetlenmesinin kanunla engellendiği hâllerde ise sorumluluk emri verene aittir.
+
+### Askerî personel için özel hüküm (211 sayılı Kanun m. 14)
+
+Anayasa m. 137'nin son fıkrası askerî hizmetler için kanunla gösterilen istisnaları saklı tuttuğundan, askerî personelde emre itaat ayrıca **211 sayılı İç Hizmet Kanunu'nun 14. maddesiyle** düzenlenir. Bu maddeye göre ast, amir ve üstüne askerî usullere uygun tam bir saygı göstermek ve **amirlerine mutlak surette itaat etmek** zorundadır; belirli olan görevleri ve aldığı emri zamanında yapar, emri değiştiremez ve yetkisini aşamaz. **İcradan doğacak sorumluluk emri verene aittir.** Yani askerî hizmette ast, kural olarak aldığı emri zamanında yerine getirir; emrin icrasından doğan sorumluluk emri veren amire aittir.
+
+Bu kuralın istisnası **konusu suç teşkil eden emirdir.** TCK m. 24/3'e göre böyle bir emir hiçbir surette yerine getirilemez; aksi hâlde yerine getiren ile emri veren birlikte sorumlu olur. Dolayısıyla 211 m. 14'teki "sorumluluk emri verene aittir" kuralı, suç teşkil eden emri uygulayan astı korumaz.
 
 :::dikkat Sık yapılan hata: "Yazılı emir her şeyi kurtarır" yanılgısı
 Adayların en sık yaptığı hata, yazılı ısrar kuralını suç teşkil eden emirlere de uygulamaktır. Yazılı yenileme kuralı yalnızca **mevzuata aykırı ama suç oluşturmayan** emirler içindir. Konusu **suç** olan emir, kim verirse versin ve nasıl verilirse verilsin (sözlü, yazılı, ısrarlı) **yerine getirilmez**; getiren de sorumlu olur. "Emir aldım" savunması suç teşkil eden emirde geçerli değildir.
@@ -177,14 +183,18 @@ I, Anayasa m. 137'nin birinci aşamasıdır: aykırı emir yerine getirilmez ve 
 
 ### Askerî and
 
-Askerliğe başlayan her personel, Türk Sancağı önünde **askerî and** içer. Andın içeriği şu temel taahhütleri kapsar:
+211 sayılı İç Hizmet Kanunu'nun 37. maddesine göre Silahlı Kuvvetlere katılan her asker **and içer.** Kanundaki and sureti şöyledir:
 
-- Barışta ve savaşta, karada, denizde ve havada, her zaman ve her yerde **milletine ve Cumhuriyetine doğruluk ve sadakatle hizmet etmek**,
-- **Kanun ve nizamlara ve komutanlarına itaat etmek**,
-- **Askerliğin şanını ve Türk Sancağının şerefini canından aziz bilmek**,
-- Gerektiğinde **vatan, Cumhuriyet ve vazife uğrunda** seve seve hayatını feda etmek.
+*"Barışta ve savaşta, karada, denizde ve havada her zaman ve her yerde milletime ve cumhuriyetime doğruluk ve muhabbetle, hizmet ve kanunlara ve nizamlara ve amirlerime itaat edeceğime ve askerliğin namusunu Türk Sancağının şanını canımdan aziz bilip icabında vatan, cumhuriyet ve vazife uğrunda seve seve hayatımı feda eyliyeceğime namusum üzerine andiçerim."*
 
-And, "**namusum üzerine and içerim**" sözüyle tamamlanır. Andın içeriği tarafsızlık esasına dayanır: And millete, Cumhuriyete, kanunlara ve vazifeye yöneliktir; herhangi bir siyasi görüşe, partiye ya da kişiye bağlılık içermez.
+Andın içerdiği temel taahhütler şunlardır:
+
+- Barışta ve savaşta, karada, denizde ve havada, her zaman ve her yerde **milletine ve cumhuriyetine doğruluk ve muhabbetle hizmet etmek**,
+- **Kanunlara ve nizamlara ve amirlerine itaat etmek**,
+- **Askerliğin namusunu ve Türk Sancağının şanını canından aziz bilmek**,
+- İcabında **vatan, cumhuriyet ve vazife uğrunda** seve seve hayatını feda etmek.
+
+And, "**namusum üzerine andiçerim**" sözüyle tamamlanır. Andın içeriği tarafsızlık esasına dayanır: And millete, Cumhuriyete, kanunlara ve vazifeye yöneliktir; herhangi bir siyasi görüşe, partiye ya da kişiye bağlılık içermez.
 
 ### Temel askerî değerler
 
@@ -395,7 +405,7 @@ I, teslim olanlara **insani muamele** ilkesine; III ise saldırıların yalnız 
 | Tekmil / silsile | Görev sonucunu amire bildirmek / dilek ve şikâyeti hiyerarşik yolla iletmek |
 | Hukuka aykırı emir | Bildir; yazılı ısrarda uygula (sorumlu olmazsın) |
 | Suç teşkil eden emir | Asla uygulanmaz; uygulayan ve emri veren sorumlu (Anayasa m. 137, TCK m. 24) |
-| Askerî and | "Namusum üzerine and içerim" ile biter |
+| Askerî and | 211 sayılı Kanun m. 37; "namusum üzerine andiçerim" ile biter |
 | Tarafsızlık | TSK mensupları partiye üye olamaz (m. 68); silah altındaki er-erbaş ve askerî öğrenci oy kullanamaz (m. 67) |
 | Gizlilik | Çok Gizli > Gizli > Özel > Hizmete Özel; "bilmesi gereken" |
 | Etik | 5176 sayılı Kanun (2004); hediye yasağı, çıkar çatışması, kamu malı |
@@ -435,5 +445,5 @@ Aşırı uç cevaplardan (her emri sorgusuz uygulamak ya da her emri reddetmek) 
 **Sınav ipucu:** Mülakatta cevabınızı "kural – değer – somut davranış" sırasıyla kurmak, hem bilgiyi hem de muhakemeyi gösterir.
 
 :::dayanak Kaynak ve dayanak
-2709 sayılı Türkiye Cumhuriyeti Anayasası m. 67, 68 ve 137; 5237 sayılı Türk Ceza Kanunu m. 24; 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu ve İç Hizmet Yönetmeliği (emir, amir-ast ilişkileri, askerî and); 1632 sayılı Askerî Ceza Kanunu; 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu; 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun ve Kamu Görevlilerinin Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik; 1949 Cenevre Sözleşmeleri. Askerî and metni anlamı korunarak özetlenmiştir; resmî metin İç Hizmet Yönetmeliği'nde yer alır. Anlatım özgün olarak hazırlanmıştır.
+2709 sayılı Türkiye Cumhuriyeti Anayasası m. 67, 68 ve 137; 5237 sayılı Türk Ceza Kanunu m. 24 (özellikle 3. fıkra); 211 sayılı Türk Silahlı Kuvvetleri İç Hizmet Kanunu (m. 14 astın itaat yükümlülüğü, m. 37 askerî and) ve İç Hizmet Yönetmeliği (emir, amir-ast ilişkileri); 1632 sayılı Askerî Ceza Kanunu; 6413 sayılı Türk Silahlı Kuvvetleri Disiplin Kanunu (disiplinsizlikler, disiplin cezaları, disiplin kurulları); 5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun ve Kamu Görevlilerinin Etik Davranış İlkeleri ile Başvuru Usul ve Esasları Hakkında Yönetmelik; 1949 Cenevre Sözleşmeleri. Askerî and metni 211 sayılı Kanun'un 37. maddesindeki resmî metinden aynen alınmıştır. Anlatım özgün olarak hazırlanmıştır.
 :::
