@@ -50,6 +50,15 @@ String get currentPlatform => Platform.isAndroid
 /// (legal.dart) ile pubspec.yaml'daki sürüm birlikte artırılır.
 /// Metinler Türkçe yazılır, tr() ile çevrilir (l10n akışı).
 List<ReleaseNote> releaseNotes() => [
+      ReleaseNote('1.0.30', [
+        ReleaseItem(tr('Yeni görünüm: Zümrüt Saray renkleri (zümrüt ve altın), telefonda ve bilgisayarda, gündüz ve gece.')),
+        ReleaseItem(tr('Ana sayfa › Son sınavlar: Tümü, Sınıflar ya da Dersler görünümü; arama, sıralama ve süzgeçler (durum, zaman, sınıf, ders).')),
+        ReleaseItem(tr('Kitapçıklar: her kitapçığın cevap anahtarı sınav ayarlarından yazılır ve düzeltilir; iki kitapçığın anahtarı aynıysa (ör. B = A) uyarı çıkar, anahtar girilince kâğıtlar yeniden okutmadan düzelir.')),
+        ReleaseItem(tr('Sonradan eklenen ya da elle girilen kâğıt artık sessizce A sayılmaz: kitapçık seçilir, sonuç listesinde kitapçık harfi görünür ve Değiştir ile yeniden puanlanır.')),
+        ReleaseItem(tr('Okunamayan kâğıtlar: nedeni, ölçülen değer, bulunan köşeler ve "Ne yapmalı" adımları açıkça gösterilir.')),
+        ReleaseItem(tr('Toplu okuma daha doğru: kitapçık uyumu, aynı numaralı kâğıtlar ve yanlış derse yönlenen kâğıtlar düzeltildi.')),
+        ReleaseItem(tr('Kontrol bekleyen ve eşleşmeyen kâğıtlarda düğmenin adı daha açık: "Form bu öğrenciye aittir".')),
+      ]),
       ReleaseNote('1.0.29', [
         ReleaseItem(tr('Windows: program açılırken pencere hemen görünür; açılış daha hızlı ve akıcı.'), {'windows'}),
         ReleaseItem(tr('Açılış animasyonunu beklemek istemezseniz tıklayarak ya da bir tuşa basarak geçebilirsiniz.')),
