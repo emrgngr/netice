@@ -17,6 +17,7 @@ import 'library_screen.dart';
 import 'mevzuat_screen.dart';
 import 'question_bank_screen.dart';
 import 'scope.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -61,6 +62,7 @@ class _TopicScreenState extends State<TopicScreen> {
     final removed = MevzuatService.instance.removedIn(topic);
     return Scaffold(
       appBar: AppBar(title: Text(s?.name ?? tr('Konu')), actions: [
+        IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.topic(context, topic), icon: const Icon(Icons.picture_as_pdf_outlined)),
         IconButton(tooltip: tr('Podcast olarak dinle'), onPressed: () => makePodcast(context, topic: topic), icon: const Icon(Icons.headphones_rounded)),
         const SizedBox(width: 4),
       ]),

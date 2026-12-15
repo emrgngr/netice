@@ -6,6 +6,8 @@
 /// buraya da eklenir; menü ve arama kendiliğinden günceller.
 library;
 
+import 'dart:math' as math;
+
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -15,7 +17,9 @@ import '../core/library.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/quick_answer.dart';
+import '../core/kolluk_sozluk.dart';
 import '../core/search.dart';
+import '../core/search_suggest.dart';
 import '../core/vocab.dart';
 import '../l10n/l10n.dart';
 import 'ai_screens.dart';
@@ -48,6 +52,7 @@ import 'security_screen.dart';
 import 'share_card.dart';
 import 'shell.dart';
 import 'social_links.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'tools_screen.dart';
 import 'topic_screen.dart';
@@ -143,6 +148,8 @@ List<MenuGroup> appMenu(BuildContext context) {
           (c) => _push(c, HapScreen(title: tr('Hap bilgi'), haps: Content.hapsOf(examId))), keywords: 'kart flashcard'),
       MenuEntry(Icons.headphones_rounded, tr('Kütüphane ve podcast'), tr('Notların, özetlerin ve dinlediğin konular'), _to(const LibraryScreen()),
           keywords: 'podcast dinle ses not özet çıkar dosya pdf'),
+      MenuEntry(Icons.picture_as_pdf_outlined, tr('PDF çıktısı al'), tr('Sınav, konu, test ve hap bilgileri PDF olarak yazdır ya da paylaş'),
+          (c) => PdfExport.exam(c, examId), keywords: 'pdf yazdır çıktı paylaş indir kaydet kitapçık kağıt print'),
       MenuEntry(Icons.slow_motion_video_rounded, tr('Kısa anlatımlar'), tr('60 saniyede "Sınavda çıkar" kartları'), _to(const ShortLessonsScreen())),
       MenuEntry(Icons.hexagon_outlined, tr('Konu haritası'), tr('Konuları tek tek fethet'), _to(const ConquerScreen())),
       MenuEntry(Icons.collections_bookmark_outlined, tr('Hap koleksiyonu'), tr('Kartları topla, parlakları bul'), _to(const CollectionScreen())),
@@ -581,16 +588,36 @@ class SearchScreen extends StatefulWidget {
 
 class _SearchScreenState extends State<SearchScreen> {
   late final _q = TextEditingController(text: widget.query);
+  final _field = FocusNode();
   List<SearchEntry>? _index;
   List<SearchEntry> _results = const [];
+  List<Suggestion> _sugs = const [];
+  String? _ghost; // yazılanın soluk görünen devamı
   QuickAnswer? _quick;
   int _sel = 0;
+
+  SearchSuggest get _s => SearchSuggest.instance;
+
+  @override
+  void initState() {
+    super.initState();
+    _s.load().then((_) {
+      if (mounted) _run();
+    });
+  }
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     if (_index == null) {
       _index = searchIndex(context);
+      // Uygulamanın kendi adları da öneri olur (arayüz dilinde).
+      _s.addExtra([
+        for (final g in appMenu(context))
+          for (final m in g.items) (m.title, SuggestKind.feature, 30.0),
+        for (final e in Content.exams) (e.name, SuggestKind.exam, 24.0),
+        for (final t in kollukSozluk) (t.terim, SuggestKind.term, 22.0),
+      ]);
       _run();
     }
   }
@@ -599,21 +626,44 @@ class _SearchScreenState extends State<SearchScreen> {
   void dispose() {
     SearchScreen._open = false;
     _q.dispose();
+    _field.dispose();
     super.dispose();
   }
 
   void _run() {
     final r = runSearch(_index!, _q.text, perKind: 8, limit: 48);
     final quick = quickAnswer(_q.text);
+    final sugs = _s.suggest(_q.text, limit: 8);
     setState(() {
       _results = r;
       _quick = quick;
+      _sugs = sugs;
+      _ghost = SearchSuggest.completionOf(_q.text, sugs);
       _sel = 0;
     });
   }
 
+  /// Öneriyi kutuya yazar ve arar.
+  void _use(String text, {bool record = true}) {
+    _q.value = TextEditingValue(text: text, selection: TextSelection.collapsed(offset: text.length));
+    if (record) _s.record(text);
+    _run();
+    _field.requestFocus();
+  }
+
+  /// Soluk görünen devamı kabul eder (Tab, → ya da tamamla düğmesi).
+  bool _acceptGhost() {
+    final g = _ghost;
+    if (g == null) return false;
+    final t = _q.text + g;
+    _q.value = TextEditingValue(text: t, selection: TextSelection.collapsed(offset: t.length));
+    _run();
+    return true;
+  }
+
   void _pick(SearchEntry e) {
     final o = widget.origin;
+    _s.record(_q.text.trim().length >= 3 ? _q.text : e.title);
     Navigator.pop(context);
     if (o != null && o.mounted) openSearchResult(o, e);
   }
@@ -628,6 +678,14 @@ class _SearchScreenState extends State<SearchScreen> {
   KeyEventResult _key(FocusNode _, KeyEvent ev) {
     if (ev is! KeyDownEvent && ev is! KeyRepeatEvent) return KeyEventResult.ignored;
     final k = ev.logicalKey;
+    if (k == LogicalKeyboardKey.tab && _ghost != null) {
+      _acceptGhost();
+      return KeyEventResult.handled;
+    }
+    if (k == LogicalKeyboardKey.arrowRight && _ghost != null && _q.selection.isCollapsed && _q.selection.baseOffset == _q.text.length) {
+      _acceptGhost();
+      return KeyEventResult.handled;
+    }
     if (_results.isNotEmpty && (k == LogicalKeyboardKey.arrowDown || k == LogicalKeyboardKey.arrowUp)) {
       setState(() => _sel = (_sel + (k == LogicalKeyboardKey.arrowDown ? 1 : -1)) % _results.length);
       return KeyEventResult.handled;
@@ -657,10 +715,101 @@ class _SearchScreenState extends State<SearchScreen> {
         SearchKind.note => Icons.sticky_note_2_outlined,
       };
 
+  static IconData _sugIcon(SuggestKind k) => switch (k) {
+        SuggestKind.recent => Icons.history_rounded,
+        SuggestKind.topic => Icons.menu_book_outlined,
+        SuggestKind.subject => Icons.class_outlined,
+        SuggestKind.hap => Icons.medication_outlined,
+        SuggestKind.phrase => Icons.search_rounded,
+        SuggestKind.feature => Icons.apps_rounded,
+        SuggestKind.exam => Icons.school_outlined,
+        SuggestKind.term => Icons.gavel_rounded,
+      };
+
+  /// Öneri satırı: yazılan kısım normal, tamamlanan kısım kalın (arama motorlarındaki gibi).
+  Widget _sugRow(Suggestion s) {
+    final c = context.c;
+    final q = foldSearch(_q.text);
+    final base = TextStyle(color: c.ink, fontSize: 15.5);
+    final pre = s.folded.startsWith(q) && foldSearch(s.text.substring(0, math.min(_q.text.trim().length, s.text.length))) == q
+        ? _q.text.trim().length
+        : 0;
+    return InkWell(
+      onTap: () => _use(s.text),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+        child: Row(children: [
+          Icon(_sugIcon(s.kind), size: 20, color: s.kind == SuggestKind.recent ? c.accInk : c.sub),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Text.rich(
+              TextSpan(children: [
+                TextSpan(text: s.text.substring(0, pre), style: base),
+                TextSpan(text: s.text.substring(pre), style: base.copyWith(fontWeight: FontWeight.w800)),
+              ]),
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+            ),
+          ),
+          Tooltip(
+            message: tr('Kutuya al'),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(99),
+              onTap: () => _use('${s.text} ', record: false),
+              child: Padding(padding: const EdgeInsets.all(6), child: Icon(Icons.north_west_rounded, size: 18, color: c.mute)),
+            ),
+          ),
+        ]),
+      ),
+    );
+  }
+
+  /// Kutu boşken: son aramalar ve sık arananlar.
+  Widget _start() {
+    final c = context.c;
+    final p = ProgressScope.read(context);
+    final recent = _s.recent;
+    // Etkin sınavın en çok sorulan konuları + herkesin sık aradıkları.
+    final topTopics = [...Content.topicsOf(p.activeExam)]..sort((a, b) => b.questions.length.compareTo(a.questions.length));
+    final popular = <String>{
+      for (final t in topTopics.take(6)) t.title,
+      for (final s in [tr('İfade alma'), tr('Gözaltı süresi'), tr('Anayasa'), tr('Paragraf'), tr('Podcast'), tr('Puan hesaplama'), tr('Sınav takvimi'), tr('Düello'), tr('Mülakat'), tr('PDF çıktısı al')]) s,
+    };
+    Widget chip(String s, {IconData? icon, VoidCallback? onDelete}) => InputChip(
+          avatar: icon == null ? null : Icon(icon, size: 18, color: c.accInk),
+          label: Text(s),
+          onPressed: () => _use(s),
+          onDeleted: onDelete,
+          deleteIcon: onDelete == null ? null : const Icon(Icons.close_rounded, size: 16),
+        );
+    return ListView(padding: const EdgeInsets.all(20), children: [
+      Text(tr('Ne arıyorsun?'), style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink)),
+      const SizedBox(height: 6),
+      Text(tr('Yazmaya başla: sık sorulan kelimeler, ifadeler ve konular anında önerilir. Tab ya da → ile tamamla. İnternet gerekmez.'),
+          style: TextStyle(color: c.sub)),
+      if (recent.isNotEmpty) ...[
+        const SizedBox(height: 18),
+        Row(children: [
+          Expanded(child: Text(_upper(tr('Son aramaların')), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8))),
+          TextButton(onPressed: () => setState(_s.clearHistory), child: Text(tr('Temizle'))),
+        ]),
+        const SizedBox(height: 4),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          for (final r in recent) chip(r, icon: Icons.history_rounded, onDelete: () => setState(() => _s.removeRecent(r))),
+        ]),
+      ],
+      const SizedBox(height: 18),
+      Text(_upper(tr('Sık arananlar')), style: TextStyle(color: c.mute, fontSize: 12, fontWeight: FontWeight.w800, letterSpacing: .8)),
+      const SizedBox(height: 8),
+      Wrap(spacing: 8, runSpacing: 8, children: [for (final s in popular) chip(s, icon: Icons.trending_up_rounded)]),
+    ]);
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = context.c;
     final empty = _q.text.trim().isEmpty;
+    final fieldStyle = TextStyle(color: c.ink, fontSize: 17);
     final rows = <Widget>[];
     SearchKind? last;
     for (var i = 0; i < _results.length; i++) {
@@ -691,23 +840,51 @@ class _SearchScreenState extends State<SearchScreen> {
         titleSpacing: 0,
         title: Focus(
           onKeyEvent: _key,
-          child: TextField(
-            controller: _q,
-            autofocus: true,
-            onChanged: (_) => _run(),
-            textInputAction: TextInputAction.search,
-            onSubmitted: (_) {
-              if (_results.isNotEmpty) _pick(_results[_sel]);
-            },
-            style: TextStyle(color: c.ink, fontSize: 17),
-            decoration: InputDecoration(
-              hintText: tr('Konu, soru, hap bilgi ya da özellik ara'),
-              border: InputBorder.none,
-              hintStyle: TextStyle(color: c.mute),
+          child: Stack(alignment: AlignmentDirectional.centerStart, children: [
+            // Önerinin devamı yazılanın hemen arkasında soluk görünür.
+            if (_ghost != null)
+              IgnorePointer(
+                child: Text.rich(
+                  TextSpan(children: [
+                    TextSpan(text: _q.text, style: fieldStyle.copyWith(color: Colors.transparent)),
+                    TextSpan(text: _ghost, style: fieldStyle.copyWith(color: c.mute)),
+                  ]),
+                  maxLines: 1,
+                  overflow: TextOverflow.clip,
+                  softWrap: false,
+                ),
+              ),
+            TextField(
+              controller: _q,
+              focusNode: _field,
+              autofocus: true,
+              onChanged: (_) => _run(),
+              textInputAction: TextInputAction.search,
+              onSubmitted: (_) {
+                if (_results.isNotEmpty) {
+                  _pick(_results[_sel]);
+                } else if (_q.text.trim().isNotEmpty) {
+                  _s.record(_q.text);
+                }
+              },
+              style: fieldStyle,
+              decoration: InputDecoration(
+                hintText: tr('Konu, soru, hap bilgi ya da özellik ara'),
+                border: InputBorder.none,
+                isDense: true,
+                contentPadding: EdgeInsets.zero,
+                hintStyle: TextStyle(color: c.mute),
+              ),
             ),
-          ),
+          ]),
         ),
         actions: [
+          if (_ghost != null)
+            IconButton(
+              tooltip: tr('Tamamla'),
+              onPressed: _acceptGhost,
+              icon: const Icon(Icons.keyboard_tab_rounded),
+            ),
           if (!empty)
             IconButton(
               tooltip: tr('Temizle'),
@@ -720,24 +897,8 @@ class _SearchScreenState extends State<SearchScreen> {
         ],
       ),
       body: empty
-          ? ListView(padding: const EdgeInsets.all(20), children: [
-              Text(tr('Ne arıyorsun?'), style: TextStyle(fontSize: 20, fontWeight: FontWeight.w800, color: c.ink)),
-              const SizedBox(height: 6),
-              Text(tr('Konular, hap bilgiler, 10.000+ soru, sınavlar, notların ve uygulamadaki her özellik. İnternet gerekmez.'),
-                  style: TextStyle(color: c.sub)),
-              const SizedBox(height: 16),
-              Wrap(spacing: 8, runSpacing: 8, children: [
-                for (final s in [tr('İfade alma'), tr('Gözaltı süresi'), tr('Anayasa'), tr('Paragraf'), tr('Podcast'), tr('Puan hesaplama'), tr('Sınav takvimi'), tr('Düello'), tr('Mülakat')])
-                  ActionChip(
-                    label: Text(s),
-                    onPressed: () {
-                      _q.text = s;
-                      _run();
-                    },
-                  ),
-              ]),
-            ])
-          : _results.isEmpty && _quick == null
+          ? _start()
+          : _results.isEmpty && _quick == null && _sugs.isEmpty
               ? Center(
                   child: Padding(
                     padding: const EdgeInsets.all(24),
@@ -746,6 +907,11 @@ class _SearchScreenState extends State<SearchScreen> {
                   ),
                 )
               : ListView(padding: const EdgeInsets.fromLTRB(8, 0, 8, 24), children: [
+                  // Öneriler: yazmaya başlayınca en sık sorulan ifadeler, konular ve kendi aramaların.
+                  if (_sugs.isNotEmpty) ...[
+                    for (final s in _sugs.take(_results.isEmpty ? 8 : 5)) _sugRow(s),
+                    Divider(color: c.line, height: 12),
+                  ],
                   if (_quick case final q?)
                     Padding(
                       padding: const EdgeInsets.fromLTRB(8, 12, 8, 4),

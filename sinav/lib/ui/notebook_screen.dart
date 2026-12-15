@@ -10,6 +10,7 @@ import 'dayanak_ui.dart';
 import 'quiz_screen.dart';
 import 'report.dart';
 import 'scope.dart';
+import 'pdf_export_sheet.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import '../l10n/l10n.dart';
@@ -32,7 +33,10 @@ class NotebookScreen extends StatelessWidget {
 
     return Scaffold(
       bottomNavigationBar: const AdBannerBar(AdPage.notebook),
-      appBar: AppBar(title: Text(tr('Defter'))),
+      appBar: AppBar(title: Text(tr('Defter')), actions: [
+        if (wrong.isNotEmpty) IconButton(tooltip: tr('PDF olarak al / paylaş'), onPressed: () => PdfExport.questions(context, tr('Yanlışlarım · {0}', [p.exam.name]), wrong), icon: const Icon(Icons.picture_as_pdf_outlined)),
+        const SizedBox(width: 4),
+      ]),
       body: PageBody(children: [
         Row(children: [
           Expanded(
