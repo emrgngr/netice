@@ -6,6 +6,7 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/official_calendar.dart';
+import '../core/pro.dart';
 import '../core/progress.dart';
 import 'daily_pack_screen.dart';
 import 'duel_screen.dart';
@@ -16,6 +17,8 @@ import 'exam_picker.dart';
 import 'focus_screen.dart';
 import 'hap_screen.dart';
 import 'library_screen.dart';
+import 'pro_deger_ui.dart';
+import 'pro_screen.dart';
 import 'promo_card.dart';
 import 'question_bank_screen.dart';
 import 'quiz_screen.dart';
@@ -186,6 +189,17 @@ class _Header extends StatelessWidget {
         )
       else
         const Spacer(),
+      if (SinavPro.instance.isPro) ...[
+        Tooltip(
+          message: tr('Netice Sınav Pro'),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(40),
+            onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+            child: const ProRozet(size: 11),
+          ),
+        ),
+        const SizedBox(width: 8),
+      ],
       _RoundButton(icon: Icons.swap_horiz_rounded, tooltip: tr('Sınav değiştir'), onTap: () => ExamPicker.open(context)),
       const SizedBox(width: 8),
       _RoundButton(icon: Icons.person_outline_rounded, tooltip: tr('Profil'), onTap: () => Shell.go(context, 4)),

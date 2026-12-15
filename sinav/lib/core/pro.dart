@@ -44,7 +44,7 @@ enum ProPlan {
 
   String get note => switch (this) {
         ProPlan.monthly => tr('Reklamsız · ayda {0} yapay zekâ hakkı · istediğin zaman iptal', [aiLimit]),
-        ProPlan.yearly => tr('Ayda yaklaşık 29 TL · reklamsız · ayda {0} yapay zekâ hakkı', [aiLimit]),
+        ProPlan.yearly => tr('Günde 1 TL\'den az (ayda yaklaşık 29 TL) · reklamsız · ayda {0} yapay zekâ hakkı', [aiLimit]),
         ProPlan.aiYearly => tr('Ayda yaklaşık 50 TL · reklamsız · ayda {0} yapay zekâ hakkı', [aiLimit]),
       };
 
@@ -66,6 +66,8 @@ class ProFeature {
   static List<ProFeature> get all => [
         ProFeature(tr('Çözüm yolu: her soruda özel öğretmen'),
             tr('Çözemediğin soru adım adım, şık şık anlatılır; anlamazsan daha basit, istersen derin çözüm (yalnız Pro). Anlatım kendiliğinden açılır, {0} anlatım çözüm defterinde saklanır.', [2000])),
+        ProFeature(tr('Netice Kolluk Akademi Pro\'da'),
+            tr('Teşkilatlar, sahada ve masada sık yapılan hatalar, doğru bilinen yanlışlar ve binlerce kolluk sorusu: Pro\'da reklamsız, çözüm yollu, mevzuatı stüdyo sesiyle dinleyerek. Ayrı kolluk paketi yok; tek Pro her şeyi açar.')),
         ProFeature(tr('Hiç reklam yok'), tr('Ana sayfa, test arası ve hap kartlarında reklam gösterilmez.')),
         ProFeature(tr('Daha çok yapay zekâ'),
             tr('Ücretsiz sürümde ayda {0} hak; Pro\'da {1}, Pro + Yapay Zekâ\'da {2}.', [SinavPro.aiLimitFree, SinavPro.aiLimitPro, SinavPro.aiLimitProAi])),
@@ -107,6 +109,12 @@ class SinavPro extends ChangeNotifier {
 
   ProPlan? _plan;
   DateTime? _verifiedAt;
+
+  /// Pro'nun ilk açıldığı gün ("Kazandıkların" özeti buradan sayar).
+  DateTime? since;
+
+  /// Satın alma az önce tamamlandı: hoş geldin ekranı bir kez gösterilir.
+  bool welcomePending = false;
   DateTime? _debugNow;
   bool? _debugSales;
 
@@ -150,8 +158,9 @@ class SinavPro extends ChangeNotifier {
 
   /// Testler için.
   @visibleForTesting
-  void debugSet({ProPlan? plan, DateTime? verifiedAt, DateTime? now, bool? sales}) {
+  void debugSet({ProPlan? plan, DateTime? verifiedAt, DateTime? now, bool? sales, DateTime? since}) {
     _plan = plan;
+    this.since = since;
     _verifiedAt = verifiedAt ?? (plan != null ? DateTime.now() : null);
     _debugNow = now;
     _debugSales = sales;
@@ -171,13 +180,14 @@ class SinavPro extends ChangeNotifier {
       if (j is! Map) return;
       _plan = ProPlan.byProduct('${j['urun'] ?? ''}');
       _verifiedAt = DateTime.tryParse('${j['dogrulama'] ?? ''}');
+      since = DateTime.tryParse('${j['baslangic'] ?? ''}');
     } catch (_) {}
   }
 
   Future<void> _save() async {
     try {
       final f = await _file();
-      await f.writeAsString(jsonEncode({'urun': _plan?.productId, 'dogrulama': _verifiedAt?.toIso8601String()}));
+      await f.writeAsString(jsonEncode({'urun': _plan?.productId, 'dogrulama': _verifiedAt?.toIso8601String(), 'baslangic': since?.toIso8601String()}));
     } catch (_) {}
   }
 
@@ -213,6 +223,8 @@ class SinavPro extends ChangeNotifier {
           // Birden çok plan varsa en yüksek olanı tutulur.
           if (_plan == null || plan == null || p.index >= _plan!.index || _plan == p) _plan = p;
           _verifiedAt = DateTime.now();
+          since ??= _verifiedAt;
+          if (d.status == PurchaseStatus.purchased) welcomePending = true;
           message = d.status == PurchaseStatus.purchased ? tr('Pro açıldı. Teşekkürler!') : null;
           await _save();
         case PurchaseStatus.error:

@@ -18,12 +18,16 @@ import '../core/kolluk_rehber.dart';
 import '../core/kolluk_sozluk.dart';
 import '../core/mevzuat_kaynak.dart';
 import '../core/models.dart';
+import '../core/pro.dart';
+import '../core/pro_deger.dart';
 import '../core/search.dart';
 import '../l10n/l10n.dart';
 import 'hap_screen.dart';
 import 'kolluk_basucu_screen.dart';
 import 'kolluk_logo.dart';
 import 'kolluk_rehber_screen.dart';
+import 'pro_deger_ui.dart';
+import 'pro_screen.dart';
 import 'question_bank_screen.dart';
 import 'quiz_screen.dart';
 import 'scope.dart';
@@ -140,7 +144,9 @@ class _Basla extends StatelessWidget {
             const SizedBox(width: 14),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Text(tr('Netice Kolluk'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 22)),
+                Text(kollukAkademiAdi, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 22, height: 1.2)),
+                const SizedBox(height: 2),
+                Text(kollukAkademiSlogan, style: const TextStyle(color: Color(0xFFF6DC8C), fontWeight: FontWeight.w800, height: 1.3)),
                 Text(tr('Kolluğu ilgilendiren her şey tek yerde'), style: TextStyle(color: Colors.white.withValues(alpha: .9), fontWeight: FontWeight.w600)),
               ]),
             ),
@@ -220,6 +226,26 @@ class _Basla extends StatelessWidget {
             },
           ),
       ]),
+      if (!SinavPro.instance.isPro) ...[
+        const SizedBox(height: 16),
+        SCard(
+          key: const ValueKey('kolluk-akademi-pro-davet'),
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen())),
+          child: Row(children: [
+            const ProRozet(size: 11),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Netice Kolluk Akademi Pro\'da tam güçte'), style: TextStyle(fontWeight: FontWeight.w900, color: c.ink)),
+                const SizedBox(height: 2),
+                Text(tr('Reklamsız çalış, her soruda çözüm yolunu aç, mevzuatı stüdyo sesiyle dinle. Tek Pro, ayrı kolluk paketi yok.'),
+                    style: TextStyle(color: c.sub, height: 1.35)),
+              ]),
+            ),
+            Icon(Icons.chevron_right_rounded, color: c.sub),
+          ]),
+        ),
+      ],
       const SizedBox(height: 14),
       Text(tr('Bilgiler resmî metne dayanır; kesin işlem için bağlantıdaki güncel metne bakın. Netice Sınav resmî bir kurumla bağlantılı değildir.'),
           style: TextStyle(color: c.mute, fontSize: 12, height: 1.4)),
