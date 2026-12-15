@@ -16,6 +16,7 @@ import 'ad_slot.dart' show AdQr;
 import 'bank/booklet_wizard_screen.dart';
 import 'pro_screen.dart' show ProBadge, requirePro;
 import 'service_cards.dart' show RoundedPanel;
+import 'illustrations.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -508,7 +509,7 @@ class _RaceScreenState extends State<RaceScreen> {
       builder: (context, c) {
         final wide = c.maxWidth >= 900;
         final left = <Widget>[
-          HeroPanel(
+          HeroPanel(art: IllustrationKind.duel, 
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [

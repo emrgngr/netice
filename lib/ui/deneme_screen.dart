@@ -12,6 +12,7 @@ import 'pro_screen.dart';
 import 'report_preview_screen.dart';
 import 'sections_screen.dart';
 import 'student_detail_screen.dart';
+import 'illustrations.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
@@ -97,7 +98,7 @@ class DenemeScreen extends StatelessWidget {
       body: results.isEmpty
           ? Center(child: Padding(padding: const EdgeInsets.all(24), child: Text(tr('Sonuçlar için önce kâğıt okutun.'))))
           : ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 40), children: [
-              HeroPanel(
+              HeroPanel(art: IllustrationKind.exams, 
                 child: Wrap(spacing: 28, runSpacing: 14, children: [
                   _HeroNum(tr('ORTALAMA TOPLAM NET'), '${_f(rep.meanTotalNet)} / ${exam.questionCount}'),
                   if (w) _HeroNum(tr('ORTALAMA PUAN'), _f(rep.meanWeighted ?? 0)),

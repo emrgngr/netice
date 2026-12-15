@@ -1391,7 +1391,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
       ),
     );
 
-    final hero = HeroPanel(
+    final hero = HeroPanel(art: IllustrationKind.scan, 
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

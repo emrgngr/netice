@@ -8,6 +8,7 @@ import '../core/progress.dart';
 import '../main.dart';
 import 'exam_screen.dart';
 import 'sheet_image_screen.dart';
+import 'illustrations.dart';
 import 'theme.dart';
 import 'transfer_ui.dart';
 import 'service_cards.dart' show PanelBoard;
@@ -56,7 +57,7 @@ class StudentDetailScreen extends StatelessWidget {
       bottomNavigationBar: const AdBannerBar(AdPage.student),
       body: Watermark(
         child: PanelBoard(padding: EdgeInsets.fromLTRB(20, 8, 20, 32 + MediaQuery.paddingOf(context).bottom), children: [
-          HeroPanel(
+          HeroPanel(art: IllustrationKind.students, 
             child: Row(children: [
               ScoreRing(
                 value: avg,

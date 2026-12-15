@@ -192,6 +192,7 @@ class _QuestionBankScreenState extends State<QuestionBankScreen> {
           : PageBody(max: 1080, children: [
               SCard(
                 gradient: heroGradient(c),
+                art: 'soru_bankasi',
                 radius: 26,
                 padding: const EdgeInsets.all(20),
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

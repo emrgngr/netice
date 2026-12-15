@@ -26,6 +26,7 @@ class ExamDayScreen extends StatelessWidget {
       body: PageBody(max: 620, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'term',
           radius: 26,
           padding: const EdgeInsets.all(20),
           child: Row(children: [

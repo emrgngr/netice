@@ -4,10 +4,15 @@ import 'package:material_ui/material_ui.dart';
 
 import 'theme.dart';
 
-/// Uygulamanın kendi çizimleri (vektör, her boyutta net). Boş ekranlarda,
+/// Uygulamanın kendi çizimleri (Canva ile üretilmiş premium 3B görseller,
+/// yedeği vektör çizim). Boş ekranlarda,
 /// tanıtımda ve yardımda kullanılır; tek renk ailesi: lacivert, zümrüt,
 /// kehribar ve kâğıt beyazı.
-enum IllustrationKind { welcome, school, students, exams, scan, results, guide, backup, term, empty }
+enum IllustrationKind {
+  welcome, school, students, exams, scan, results, guide, backup, term, empty,
+  // Yalnız Canva görseli olanlar (vektör yedeği: empty).
+  trophy, video, reports, devices, features, duel, privacy, terms
+}
 
 class Illustration extends StatelessWidget {
   final IllustrationKind kind;
@@ -21,9 +26,18 @@ class Illustration extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dark = onDark || Theme.of(context).brightness == Brightness.dark;
+    // Premium 3B çizim (Canva, saydam zemin; gündüz ve gecede aynı görünür).
+    // Görsel yüklenemezse eski vektör çizim gösterilir.
     return SizedBox.square(
       dimension: size,
-      child: CustomPaint(painter: _IllustrationPainter(kind, dark)),
+      child: Image.asset(
+        'assets/cizim/${kind.name}.webp',
+        width: size,
+        height: size,
+        fit: BoxFit.contain,
+        filterQuality: FilterQuality.medium,
+        errorBuilder: (_, _, _) => CustomPaint(painter: _IllustrationPainter(kind, dark)),
+      ),
     );
   }
 }
@@ -226,7 +240,8 @@ class _IllustrationPainter extends CustomPainter {
     _c = canvas;
     _u = size.width / 100;
     _background();
-    switch (kind) {
+    final k = kind.index > IllustrationKind.empty.index ? IllustrationKind.empty : kind;
+    switch (k) {
       case IllustrationKind.welcome:
         _sheet(18, 22, 40, 54, angle: -0.12);
         // telefon
@@ -420,6 +435,7 @@ class _IllustrationPainter extends CustomPainter {
         _c.drawCircle(_p(74, 62), 7.5 * _u, _stroke(Colors.white, 1.2));
         _sparkle(74, 62, 4, Colors.white);
       case IllustrationKind.empty:
+      default:
         final box = _rr(26, 40, 48, 36, 5);
         _shadow(box);
         _c.drawRRect(box, _fill(_paper));

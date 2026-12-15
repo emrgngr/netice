@@ -649,3 +649,27 @@ dialog.ek-buyut { max-width: min(1280px, 96vw); overflow: visible; }
 .plan.best { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold), var(--shadow); }
 .plan .tag { background: linear-gradient(180deg, #F6DC8C, #D4A63C); color: #2B1F05; }
 footer { background: radial-gradient(800px 300px at 100% 0%, rgba(243,210,122,.10), transparent 60%), var(--band); border-top: 2px solid rgba(212,166,60,.55); }
+
+/* ——— Canva premium görseller (2026-12-15) ——— */
+.hero-art.canva-art img { position: static; width: 100%; height: auto; filter: none; animation: deco-float 9s ease-in-out infinite;
+  -webkit-mask-image: radial-gradient(closest-side, #000 58%, transparent 100%); mask-image: radial-gradient(closest-side, #000 58%, transparent 100%); }
+@media (min-width: 1100px) { .hero-art.canva-art { width: 520px; height: 520px; top: -40px; right: -30px; } }
+.kl-amac { display: grid; gap: 24px; align-items: center; }
+.kl-amac-art img { width: 100%; max-width: 420px; height: auto; border-radius: 28px; box-shadow: 0 30px 60px -30px rgba(4,47,36,.55); display: block; margin-inline: auto; }
+@media (min-width: 900px) { .kl-amac { grid-template-columns: 1.4fr 1fr; } .kl-amac-art { order: 2; } }
+.band.dark { background: linear-gradient(rgba(4,47,36,.78), rgba(4,47,36,.78)), url("img/canva/desen_zumrut.webp") center/cover, var(--band); }
+.card .art[src*="canva/"], .step .art[src*="canva/"] { width: 112px; height: 112px; filter: drop-shadow(0 10px 18px rgba(4,47,36,.18)); }
+.yeni-liste .card .art { float: right; margin: -6px -6px 6px 10px; }
+[dir="rtl"] .hero-art.canva-art { transform: none; }
+@media (max-width: 1099px) { .hero-art.canva-art { display: block; position: relative; width: min(320px, 78vw); margin: -8px auto -16px; pointer-events: none; } }
+
+/* ——— Canva sayfa başlığı görselleri (2026-12-15) ——— */
+.band.sayfa-ust { position: relative; overflow: hidden; }
+.sayfa-art { display: block; width: 132px; height: auto; margin: -8px 0 4px; filter: drop-shadow(0 14px 24px rgba(4,47,36,.22)); pointer-events: none; }
+.stack > .sayfa-art { align-self: flex-start; }
+@media (min-width: 700px) { .sayfa-art { width: 160px; } }
+@media (min-width: 1280px) {
+  .sayfa-art { position: absolute; top: 40px; left: calc(50% + 410px); width: 250px; margin: 0; animation: deco-float 9s ease-in-out infinite; }
+  [dir="rtl"] .sayfa-art { left: auto; right: calc(50% + 410px); }
+}
+.why-stats .why-art { grid-column: 1 / -1; justify-self: center; width: min(220px, 60%); height: auto; margin-bottom: -6px; filter: drop-shadow(0 18px 30px rgba(0,0,0,.35)); animation: deco-float 9s ease-in-out infinite; }

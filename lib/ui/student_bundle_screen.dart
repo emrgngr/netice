@@ -31,6 +31,7 @@ import 'report_preview_screen.dart';
 import 'section_icons.dart';
 import 'select_delete.dart' show SelectCheck;
 import 'service_cards.dart' show ServiceGrid;
+import 'illustrations.dart';
 import 'theme.dart';
 import 'widgets.dart';
 import 'ad_slot.dart';
@@ -512,7 +513,7 @@ class _StudentBundleScreenState extends State<StudentBundleScreen> {
       ]),
     );
 
-    final summary = HeroPanel(
+    final summary = HeroPanel(art: IllustrationKind.reports, 
       child: Row(children: [
         GlossyIcon(Icons.print_rounded, const Color(0xFF34D399), NColors.deepEmerald, size: wide ? 60 : 50),
         const SizedBox(width: 16),

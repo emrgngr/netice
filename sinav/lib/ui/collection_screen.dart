@@ -40,6 +40,7 @@ class CollectionScreen extends StatelessWidget {
           : PageBody(max: 980, children: [
               SCard(
                 gradient: heroGradient(c),
+                art: 'soru_bankasi',
                 radius: 24,
                 padding: const EdgeInsets.all(18),
                 child: Row(children: [
@@ -184,6 +185,7 @@ class ConquerScreen extends StatelessWidget {
           : PageBody(max: 980, children: [
               SCard(
                 gradient: heroGradient(c),
+                art: 'sinavlar',
                 radius: 24,
                 padding: const EdgeInsets.all(18),
                 child: Row(children: [

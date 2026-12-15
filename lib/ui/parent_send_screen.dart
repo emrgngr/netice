@@ -24,6 +24,7 @@ import '../reports/student_bundle.dart' show StudentDoc;
 import 'exam_screen.dart';
 import 'pro_screen.dart';
 import 'student_bundle_screen.dart';
+import 'illustrations.dart';
 import 'theme.dart';
 import 'service_cards.dart' show LayoutToggle, TileGrid;
 import 'widgets.dart';
@@ -829,7 +830,7 @@ class _ParentSendScreenState extends State<ParentSendScreen> {
       ),
       body: SafeArea(
         child: ListView(padding: const EdgeInsets.fromLTRB(16, 16, 16, 32), children: [
-          HeroPanel(
+          HeroPanel(art: IllustrationKind.students, 
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(tr('{0} / {1} veliye gönderildi', [sent, rows.length]),
                   style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800)),

@@ -48,6 +48,7 @@ class SecurityScreen extends StatelessWidget {
       body: PageBody(max: 980, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'kolluk',
           child: Row(children: [
             const Icon(Icons.shield_outlined, color: Colors.white, size: 36),
             const SizedBox(width: 14),

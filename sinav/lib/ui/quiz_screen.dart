@@ -650,6 +650,7 @@ class ResultScreen extends StatelessWidget {
       body: PageBody(children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'trophy',
           radius: 26,
           padding: const EdgeInsets.all(20),
           child: Row(children: [

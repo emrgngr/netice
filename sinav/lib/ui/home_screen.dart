@@ -228,6 +228,7 @@ class _Hero extends StatelessWidget {
     final next = HomeScreen.nextTopic(p);
     return SCard(
       gradient: heroGradient(c),
+      art: 'exams',
       padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
       radius: 26,
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
