@@ -1,5 +1,5 @@
 {
- "_aciklama": "Kolluk (polis, jandarma, sahil güvenlik, bekçi, askerî) sınavları için resmî mevzuat listesi. metin_getir.py adla arar (bedesten.adalet.gov.tr / mevzuat.gov.tr), resmî metni ve künyeyi indirir. grup: konu grubu. tur: KANUN, CB_KARARNAME, CB_YONETMELIK, YONETMELIK (kurum), TUZUK, KHK.",
+ "_aciklama": "Kolluk (polis, jandarma, sahil güvenlik, bekçi, askerî) sınavları için resmî mevzuat listesi. metin_getir.py adla arar (bedesten.adalet.gov.tr / mevzuat.gov.tr), resmî metni ve künyeyi indirir. grup: konu grubu. tur: KANUN, CB_KARARNAME, CB_YONETMELIK, YONETMELIK (kurum), TUZUK, KHK. konu: metnin madde kartlarının ekleneceği konu (yoksa kendi kimliği). kisa: kartlardaki kısa ad.",
  "liste": [
   {
    "id": "km_pvsk",
@@ -553,6 +553,468 @@
    "mid": "227119",
    "tur": "YONETMELIK",
    "grup": "Yönetmelikler"
+  },
+  {
+   "id": "km_guvenlik_sorusturmasi",
+   "ad": "Güvenlik Soruşturması ve Arşiv Araştırması Kanunu",
+   "mid": "104125",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin",
+   "kisa": "7315 s. K.",
+   "no": "7315"
+  },
+  {
+   "id": "km_guvenlik_sorusturmasi_yon",
+   "ad": "Güvenlik Soruşturması ve Arşiv Araştırması Yapılmasına Dair Yönetmelik",
+   "mid": "116851",
+   "tur": "CB_YONETMELIK",
+   "grup": "Personel ve disiplin",
+   "kisa": "Güvenlik Soruşturması Yön.",
+   "no": "5649",
+   "konu": "km_guvenlik_sorusturmasi"
+  },
+  {
+   "id": "km_saglik_sartlari",
+   "ad": "Emniyet Teşkilatı Sağlık Şartları Yönetmeliği",
+   "mid": "106133",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "Sağlık Şartları Yön.",
+   "no": "24288"
+  },
+  {
+   "id": "km_polis_sinav",
+   "ad": "Polis Memuru veya Komiser Yardımcısı Rütbelerine Aday Memur Olarak Atanacaklara Uygulanacak Sınav Yönetmeliği",
+   "mid": "349971",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "Polis Aday Memur Sınav Yön.",
+   "no": "42733"
+  },
+  {
+   "id": "km_cik_yonetmelik",
+   "ad": "Ceza İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yönetmelik",
+   "mid": "116920",
+   "tur": "CB_YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "CİK Yönetim Yön.",
+   "no": "2324"
+  },
+  {
+   "id": "km_yardim_toplama",
+   "ad": "Yardım Toplama Kanunu",
+   "mid": "104548",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "2860 s. K.",
+   "no": "2860"
+  },
+  {
+   "id": "km_yardim_toplama_yon",
+   "ad": "Yardım Toplama Esas ve Usulleri Hakkında Yönetmelik",
+   "mid": "111282",
+   "tur": "YONETMELIK",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "Yardım Toplama Yön.",
+   "no": "12088",
+   "konu": "km_yardim_toplama"
+  },
+  {
+   "id": "km_teror_zarar",
+   "ad": "Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Kanun",
+   "mid": "103787",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "5233 s. K.",
+   "no": "5233"
+  },
+  {
+   "id": "km_teror_zarar_yon",
+   "ad": "Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakkında Yönetmelik",
+   "mid": "103151",
+   "tur": "YONETMELIK",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "5233 Yön.",
+   "no": "20047955",
+   "konu": "km_teror_zarar"
+  },
+  {
+   "id": "km_bahis_kumar",
+   "ad": "Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanun",
+   "mid": "103801",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "7258 s. K.",
+   "no": "7258"
+  },
+  {
+   "id": "km_rulet",
+   "ad": "Rulet, Tilt, Langırt ve Benzeri Oyun Alet ve Makinaları Hakkında Kanun",
+   "mid": "105017",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "1072 s. K.",
+   "no": "1072",
+   "konu": "km_bahis_kumar"
+  },
+  {
+   "id": "km_genelge_bahis",
+   "ad": "Sanal Ortamda Yasa Dışı Bahis, Şans Oyunları ve Kumarla Mücadele Eylem Planı ile İlgili Cumhurbaşkanlığı Genelgesi",
+   "mid": "117085",
+   "tur": "CB_GENELGE",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "Genelge 2022/18",
+   "konu": "km_cb_genelgeleri"
+  },
+  {
+   "id": "km_genelge_akaryakit",
+   "ad": "Akaryakıt Kaçakçılığı ile Mücadeleye Yönelik Tedbirler ile İlgili Cumhurbaşkanlığı Genelgesi",
+   "mid": "117099",
+   "tur": "CB_GENELGE",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "Genelge 2021/22",
+   "konu": "km_cb_genelgeleri"
+  },
+  {
+   "id": "km_genelge_vize",
+   "ad": "AB ile Vize Serbestisi Diyaloğu Süreci ile İlgili Cumhurbaşkanlığı Genelgesi",
+   "mid": "117079",
+   "tur": "CB_GENELGE",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "Genelge 19",
+   "konu": "km_cb_genelgeleri"
+  },
+  {
+   "id": "km_mit",
+   "ad": "Devlet İstihbarat Hizmetleri ve Millî İstihbarat Teşkilatı Kanunu",
+   "mid": "102920",
+   "tur": "KANUN",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "2937 s. K.",
+   "no": "2937"
+  },
+  {
+   "id": "km_vatandaslik",
+   "ad": "Türk Vatandaşlığı Kanunu",
+   "mid": "104076",
+   "tur": "KANUN",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "5901 s. K.",
+   "no": "5901"
+  },
+  {
+   "id": "km_vatandaslik_yon",
+   "ad": "Türk Vatandaşlığı Kanununun Uygulanmasına İlişkin Yönetmelik",
+   "mid": "116845",
+   "tur": "CB_YONETMELIK",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "Vatandaşlık Yön.",
+   "no": "2010139",
+   "konu": "km_vatandaslik"
+  },
+  {
+   "id": "km_sinir",
+   "ad": "Kara Sınırlarının Korunması ve Güvenliği Hakkında Kanun",
+   "mid": "104712",
+   "tur": "KANUN",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "3497 s. K.",
+   "no": "3497"
+  },
+  {
+   "id": "km_sinir_yon",
+   "ad": "Kara Sınırlarının Korunması ve Güvenliği Hakkında Yönetmelik",
+   "mid": "112864",
+   "tur": "YONETMELIK",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "Kara Sınırları Yön.",
+   "no": "9007",
+   "konu": "km_sinir"
+  },
+  {
+   "id": "km_sinir_yonetimi",
+   "ad": "Sınır Yönetimi Alanında Kurumlararası İşbirliği ve Koordinasyon Hakkında Yönetmelik",
+   "mid": "117083",
+   "tur": "CB_YONETMELIK",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "Sınır Yönetimi Yön.",
+   "no": "20168520",
+   "konu": "km_sinir"
+  },
+  {
+   "id": "km_hava_liman",
+   "ad": "Sivil Hava Meydanları, Limanlar ve Sınır Kapılarında Güvenliğin Sağlanması, Görev ve Hizmetlerin Yürütülmesi Hakkında Yönetmelik",
+   "mid": "117084",
+   "tur": "CB_YONETMELIK",
+   "grup": "Yabancılar, sınır ve göç",
+   "kisa": "Hava Meydanları Güvenlik Yön.",
+   "no": "979707",
+   "konu": "km_sinir"
+  },
+  {
+   "id": "km_seferberlik",
+   "ad": "Seferberlik ve Savaş Hali Kanunu",
+   "mid": "102983",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat",
+   "kisa": "2941 s. K.",
+   "no": "2941"
+  },
+  {
+   "id": "km_seferberlik_yon",
+   "ad": "Seferberlik ve Savaş Hâli Yönetmeliği",
+   "mid": "227160",
+   "tur": "CB_YONETMELIK",
+   "grup": "Askerî mevzuat",
+   "kisa": "Seferberlik Yön.",
+   "no": "8510",
+   "konu": "km_seferberlik"
+  },
+  {
+   "id": "km_harp_okullari",
+   "ad": "Harp Okulları Kanunu",
+   "mid": "103485",
+   "tur": "KANUN",
+   "grup": "Askerî mevzuat",
+   "kisa": "4566 s. K.",
+   "no": "4566"
+  },
+  {
+   "id": "km_msu_harp_yon",
+   "ad": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği",
+   "mid": "104721",
+   "tur": "YONETMELIK",
+   "grup": "Askerî mevzuat",
+   "kisa": "MSÜ Harp Okulları Yön.",
+   "no": "38435",
+   "konu": "km_harp_okullari"
+  },
+  {
+   "id": "km_secim",
+   "ad": "Seçimlerin Temel Hükümleri ve Seçmen Kütükleri Hakkında Kanun",
+   "mid": "103246",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "298 s. K.",
+   "no": "298"
+  },
+  {
+   "id": "km_nakdi_tazminat",
+   "ad": "Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun",
+   "mid": "104578",
+   "tur": "KANUN",
+   "grup": "Personel ve disiplin",
+   "kisa": "2330 s. K.",
+   "no": "2330"
+  },
+  {
+   "id": "km_muzir",
+   "ad": "Küçükleri Muzır Neşriyattan Koruma Kanunu",
+   "mid": "105382",
+   "tur": "KANUN",
+   "grup": "Kamu düzeni ve terörle mücadele",
+   "kisa": "1117 s. K.",
+   "no": "1117"
+  },
+  {
+   "id": "ek_atama_yer",
+   "ad": "Emniyet Hizmetleri Sınıfı Mensupları Atama ve Yer Değiştirme Yönetmeliği",
+   "mid": "117013",
+   "tur": "CB_YONETMELIK",
+   "grup": "Personel ve disiplin",
+   "kisa": "Atama ve Yer Değiştirme Yön.",
+   "no": "923393",
+   "konu": "km_emniyet_rutbe"
+  },
+  {
+   "id": "ek_baspolis",
+   "ad": "Emniyet Hizmetleri Sınıfı Başpolis Memuru ve Kıdemli Başpolis Memuru Rütbelerine Yükselme Esaslarına Dair Yönetmelik",
+   "mid": "110302",
+   "tur": "YONETMELIK",
+   "grup": "Personel ve disiplin",
+   "kisa": "Başpolis Yön.",
+   "no": "14392",
+   "konu": "km_emniyet_rutbe"
+  },
+  {
+   "id": "ek_brans",
+   "ad": "Emniyet Hizmetleri Sınıfı Branş Yönetmeliği",
+   "mid": "109916",
+   "tur": "YONETMELIK",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "Branş Yön.",
+   "no": "15222",
+   "konu": "km_emniyet_teskilat"
+  },
+  {
+   "id": "ek_cevik",
+   "ad": "Polis Çevik Kuvvet Yönetmeliği",
+   "mid": "112756",
+   "tur": "YONETMELIK",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "Çevik Kuvvet Yön.",
+   "no": "9225",
+   "konu": "km_emniyet_teskilat"
+  },
+  {
+   "id": "ek_kimlik_kart",
+   "ad": "Emniyet Teşkilatı Personeli Kimlik Kartları Yönetmeliği",
+   "mid": "107066",
+   "tur": "YONETMELIK",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "Kimlik Kartları Yön.",
+   "no": "21320",
+   "konu": "km_emniyet_teskilat"
+  },
+  {
+   "id": "ek_disiplin_kurul",
+   "ad": "Emniyet Teşkilatı Disiplin Kurullarının Çalışma Esas ve Yöntemlerine İlişkin Yönetmelik",
+   "mid": "112782",
+   "tur": "YONETMELIK",
+   "grup": "Personel ve disiplin",
+   "kisa": "Disiplin Kurulları Yön.",
+   "no": "9194",
+   "konu": "km_kolluk_disiplin"
+  },
+  {
+   "id": "ek_zati_tabanca",
+   "ad": "Emniyet Hizmetleri Sınıfı Zati Demirbaş Tabanca Yönetmeliği",
+   "mid": "348165",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "Zati Tabanca Yön.",
+   "no": "42673",
+   "konu": "km_silah_yonetmelik"
+  },
+  {
+   "id": "ek_jgk_atama",
+   "ad": "Jandarma Genel Komutanlığı Subay, Astsubay ve Uzman Jandarma Atama Yönetmeliği",
+   "mid": "104405",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "JGK Atama Yön.",
+   "no": "39028",
+   "konu": "km_jandarma_yonetmelik"
+  },
+  {
+   "id": "ek_jgk_izin",
+   "ad": "Jandarma Genel Komutanlığı İzin Yönetmeliği",
+   "mid": "103608",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "JGK İzin Yön.",
+   "no": "39871",
+   "konu": "km_jandarma_yonetmelik"
+  },
+  {
+   "id": "ek_jgk_madalya",
+   "ad": "Jandarma Genel Komutanlığı Madalya ve Nakdi Ödül Yönetmeliği",
+   "mid": "104756",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "JGK Madalya Yön.",
+   "no": "38394",
+   "konu": "km_jandarma_yonetmelik"
+  },
+  {
+   "id": "ek_sgk_atama",
+   "ad": "Sahil Güvenlik Komutanlığı Subay ve Astsubay Atama Yönetmeliği",
+   "mid": "105196",
+   "tur": "YONETMELIK",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "SGK Atama Yön.",
+   "no": "34329",
+   "konu": "km_sahil_guvenlik"
+  },
+  {
+   "id": "ek_sgk_odul",
+   "ad": "Sahil Güvenlik Komutanlığı Ödül Yönetmeliği",
+   "mid": "104820",
+   "tur": "YONETMELIK",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "SGK Ödül Yön.",
+   "no": "38271",
+   "konu": "km_sahil_guvenlik"
+  },
+  {
+   "id": "ek_jsga_yeterlilik",
+   "ad": "Jandarma ve Sahil Güvenlik Akademisi Yeterlilik Sınavı Hakkında Yönetmelik",
+   "mid": "352588",
+   "tur": "YONETMELIK",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "JSGA Yeterlilik Yön.",
+   "no": "46171",
+   "konu": "km_jsga"
+  },
+  {
+   "id": "ek_jsga_egitim_merkezi",
+   "ad": "Jandarma ve Sahil Güvenlik Akademisi Eğitim Merkezi Komutanlığı Eğitim-Öğretim Yönetmeliği",
+   "mid": "105164",
+   "tur": "YONETMELIK",
+   "grup": "Teşkilat ve yetki",
+   "kisa": "JSGA Eğitim Merkezi Yön.",
+   "no": "34475",
+   "konu": "km_jsga"
+  },
+  {
+   "id": "ek_og_saglik",
+   "ad": "Özel Güvenlik Görevlileri Sağlık Şartları Yönetmeliği",
+   "mid": "104529",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "ÖG Sağlık Şartları Yön.",
+   "no": "38750",
+   "konu": "km_ozel_guvenlik_yonetmelik"
+  },
+  {
+   "id": "ek_infaz_saglik",
+   "ad": "Ceza ve Tevkifevleri Genel Müdürlüğü İnfaz ve Koruma Memuru Unvanına Atanacaklarda Aranan Sağlık Şartları Yönetmeliği",
+   "mid": "104470",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "İnfaz Koruma Sağlık Yön.",
+   "no": "38931",
+   "konu": "km_cik_yonetmelik"
+  },
+  {
+   "id": "ek_cik_esya",
+   "ad": "Ceza İnfaz Kurumlarında Bulundurulabilecek Eşya ve Maddeler Hakkında Yönetmelik",
+   "mid": "112937",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "CİK Eşya Yön.",
+   "no": "8344",
+   "konu": "km_cik_yonetmelik"
+  },
+  {
+   "id": "ek_acik_cik",
+   "ad": "Açık Ceza İnfaz Kurumlarına Ayrılma Yönetmeliği",
+   "mid": "109103",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "Açık CİK Yön.",
+   "no": "16564",
+   "konu": "km_cik_yonetmelik"
+  },
+  {
+   "id": "ek_izleme_kurul",
+   "ad": "Ceza İnfaz Kurumları ve Tutukevleri İzleme Kurulları Yönetmeliği",
+   "mid": "114119",
+   "tur": "YONETMELIK",
+   "grup": "Yönetmelikler",
+   "kisa": "İzleme Kurulları Yön.",
+   "no": "5027",
+   "konu": "km_cik_yonetmelik"
+  },
+  {
+   "id": "ek_surucu_saglik",
+   "ad": "Sürücü Adayları ve Sürücülerde Aranacak Sağlık Şartları ile Muayenelerine Dair Yönetmelik",
+   "mid": "112000",
+   "tur": "YONETMELIK",
+   "grup": "Trafik",
+   "kisa": "Sürücü Sağlık Yön.",
+   "no": "10664",
+   "konu": "km_ktk"
   }
  ]
 }

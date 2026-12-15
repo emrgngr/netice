@@ -233,7 +233,61 @@ E) Şüphelinin müdafii izin verirse kolluk ifadeyi yeniden alır.
 **Cevap: B.** CMK m. 148/5'e göre şüphelinin **aynı olayla ilgili** olarak yeniden ifadesinin alınması ihtiyacı ortaya çıktığında, bu işlem **ancak Cumhuriyet savcısı** tarafından yapılabilir. Kolluk yeni delili tutanakla savcıya bildirir.
 :::
 
-## 7. Sınav Stratejisi
+## 7. Yakalamadan Hâkim Önüne: Kolluğu Doğrudan Bağlayan Diğer Hükümler (m. 91–99, 109–112, 141–144)
+
+Bu bölüm, önceki bölümlerde ayrıntılanmayan ama kolluğun her gün uyguladığı CMK maddelerini toplar. Gözaltının ayrıntılı işleyişi "Yakalama, Gözaltına Alma ve İfade Alma Yönetmeliği" konusunda anlatılır; burada kanun düzeyindeki çerçeve verilir.
+
+### Gözaltı ve kolluk amirinin gözaltı yetkisi (m. 91)
+
+Yakalanan kişi savcılıkça bırakılmazsa soruşturmanın tamamlanması için **gözaltına alınmasına** karar verilebilir. Gözaltı süresi, yakalama yerine en yakın hâkime gönderme için zorunlu süre hariç **24 saati** geçemez; bu zorunlu süre de **12 saatten** fazla olamaz. Gözaltı, tedbirin soruşturma yönünden **zorunlu** olmasına ve suç şüphesini gösteren **somut delillerin** varlığına bağlıdır. Toplu suçlarda savcı **yazılı emirle**, her defasında 1 günü geçmemek üzere süreyi **3 gün** uzatabilir; uzatma emri gözaltındakine **derhâl tebliğ** edilir.
+
+2015'te eklenen **dördüncü fıkra**, **yalnız suçüstü hâlleriyle sınırlı** olmak üzere mülki amirlerce belirlenen **kolluk amirlerine** gözaltı kararı verme yetkisi tanır: sayılan suçlarda **24 saate**, şiddet olaylarının yaygınlaşarak kamu düzenini ciddi biçimde bozabileceği **toplumsal olaylar** sırasında ve **toplu suçlarda 48 saate** kadar. Sayılan suçlar şunlardır: toplumsal olaylarda işlenen cebir ve şiddet içeren suçlar; TCK'daki kasten ve taksirle öldürme, kasten yaralama, cinsel saldırı, çocukların cinsel istismarı, hırsızlık, yağma, uyuşturucu imal ve ticareti, bulaşıcı hastalık tedbirlerine aykırılık, fuhuş ve kötü muamele; Terörle Mücadele Kanunundaki suçlar; 2911 sayılı Kanunun 33/1-a bendindeki suçlar; İl İdaresi Kanununa göre ilan edilen **sokağa çıkma yasağını ihlal** ve Kaçakçılık Kanununun 3. maddesindeki suçlar. Gözaltı nedeni ortadan kalkınca ya da işlemler bitince **derhâl**, her hâlde sürenin sonunda **savcıya bilgi verilir** ve talimatına göre hareket edilir. Kişi en geç **48 saat**, toplu suçlarda **4 gün** içinde hâkim önüne çıkarılır.
+
+Yakalama, gözaltı veya uzatma emrine karşı yakalanan kişi, müdafii, kanuni temsilcisi, eşi ya da birinci veya ikinci derece kan hısımı **sulh ceza hâkimine** başvurabilir; hâkim incelemeyi **evrak üzerinde** yapar ve **en geç 24 saat** dolmadan karar verir.
+
+### Gözaltının denetimi ve nakil (m. 92–93)
+
+Cumhuriyet başsavcıları veya görevlendirdikleri savcılar nezarethaneleri, ifade alma odalarını, gözaltındakilerin durumunu, gözaltı neden ve sürelerini, bütün kayıt ve işlemleri **denetler** ve sonucu **Nezarethaneye Alınanlar Defterine** yazar. Yakalanan veya tutuklanan kişiye nakil sırasında **kaçacağına** ya da kendisi veya başkaları için **tehlike** oluşturduğuna dair belirtiler varsa **kelepçe takılabilir**; yani kelepçe her nakilde otomatik değil, belirtiye bağlı bir tedbirdir. Çocuklar için Çocuk Koruma Kanununun özel hükmü saklıdır.
+
+### Yakalama emri ile yakalananlar (m. 94, 98)
+
+Hâkim veya mahkemenin yakalama emri üzerine yakalanan kişi **en geç 24 saat içinde** yetkili hâkim veya mahkeme önüne çıkarılır; çıkarılamıyorsa aynı süre içinde bulunduğu yer adliyesindeki **sesli ve görüntülü iletişim sistemiyle (SEGBİS)** sorgusu yapılır veya ifadesi alınır. 2021'de eklenen hükme göre yalnız **ifadesi alınmak amacıyla** çıkarılan yakalama emriyle **mesai dışında** yakalanan ve belirlenen tarihte hazır bulunmayı **taahhüt eden** kişinin serbest bırakılmasını savcı emredebilir; bu imkân **her yakalama emri için bir kez** kullanılır.
+
+Yakalama emrini soruşturmada çağrıya gelmeyen veya çağrı yapılamayan şüpheli için savcının istemiyle **sulh ceza hâkimi** verir. Ancak yakalanmışken **kolluğun elinden kaçan** şüpheli veya sanık ile **cezaevinden kaçan** tutuklu veya hükümlü için **savcılar ve kolluk kuvvetleri de** yakalama emri düzenleyebilir. Yakalama emrinde kişinin açık eşkâli, biliniyorsa kimliği, yüklenen suç ve yakalanınca nereye gönderileceği yazılır.
+
+### Bildirimler ve tutanak (m. 95–97)
+
+- **Yakınlara bildirim (m. 95):** Yakalama, gözaltı veya gözaltının uzatılmasında **savcının emriyle** bir yakına ya da kişinin belirlediği birine **gecikmeksizin** haber verilir; yabancıda, yazılı olarak karşı çıkmazsa **konsolosluğuna** bildirilir.
+- **Şikâyete bağlı suçlar (m. 96):** Şikâyetten önce yakalama yapılmışsa yakalama, **şikâyete yetkili kişiye**, birden fazlaysa en az birine bildirilir.
+- **Yakalama tutanağı (m. 97):** Kişinin hangi suç nedeniyle, hangi koşullarda, nerede ve ne zaman yakalandığı, yakalamayı kimlerin yaptığı, hangi kolluk mensubunca tespit edildiği ve **haklarının tam olarak anlatıldığı** tutanağa açıkça yazılır.
+
+### Adli kontrol (m. 109–112)
+
+Tutuklama sebepleri varsa tutuklama yerine **adli kontrol** kararı verilebilir; tutuklama yasağı olan hâllerde de adli kontrol uygulanabilir. Başlıca yükümlülükler: **yurt dışına çıkamamak**, belirlenen yerlere düzenli **imza vermek**, taşıt kullanamamak ve **sürücü belgesini teslim** etmek, bağımlılık tedavisine tabi olmak, **güvence** yatırmak, silah bulunduramamak ve silahları adli emanete teslim etmek, **konutunu terk etmemek**, belirli bir yerleşim bölgesini terk etmemek ve belirlenen yer veya bölgelere **gitmemek**. Soruşturmada karar mercii savcının istemiyle **sulh ceza hâkimidir**; devamı **en geç dört ayda bir** değerlendirilir. Adli kontrol yükümlülüğünü **isteyerek** yerine getirmeyen hakkında, verilecek cezanın süresi ne olursa olsun **hemen tutuklama** kararı verilebilir. Kolluk, imza yükümlülüğünün takibinde ve ihlalin savcılığa bildiriminde görev alır; ihlal tutanağı bu nedenle önemlidir.
+
+### Koruma tedbirleri nedeniyle tazminat (m. 141–144)
+
+Kanuna aykırı yakalanan, kanuni gözaltı süresi içinde **hâkim önüne çıkarılmayan**, hakları hatırlatılmadan tutuklanan, yakalanması **yakınlarına bildirilmeyen**, hakkındaki **arama kararı ölçüsüz** biçimde uygulanan, eşyasına koşulları oluşmadan **el konulan** veya eşyası korunmayan, amaç dışı kullanılan ya da **zamanında geri verilmeyen** kişiler maddi ve manevi her türlü zararlarını **Devletten** isteyebilir. Başvuru, kararın kesinleştiğinin tebliğinden itibaren **3 ay**, her hâlde kesinleşmeyi izleyen **1 yıl** içinde yapılır. İftira veya yalan tanıklık nedeniyle gözaltına alınma ve tutuklamada Devlet, iftira eden veya yalan tanıklık yapan kişiye **rücu eder**. Gerçek dışı beyanla suçu üstlenerek gözaltına alınmasına neden olan kişi ise tazminat isteyemez.
+
+Bu maddeler kolluk için şunu gösterir: hakların bildirilmemesi, yakınlara haber verilmemesi, aramanın ölçüsüz yapılması ve el konulan eşyanın özensiz korunması yalnız disiplin sorunu değil, **Devletin tazminat ödemesine** yol açan hukuka aykırılıklardır.
+
+:::ornek
+Bir mahallede toplumsal olaylar sırasında iş yerlerine taş atan ve yağma yapan 6 kişi suçüstü yakalanır. Mülki amirce belirlenmiş kolluk amiri gözaltı kararı vermek ister. CMK m. 91/4'e göre hangisi doğrudur?
+
+A) Kolluk amiri yalnız 24 saate kadar gözaltı kararı verebilir; toplumsal olaylarda bu yetki yoktur.
+B) Toplumsal olaylar ve toplu suçlarda kolluk amiri 48 saate kadar gözaltı kararı verebilir; işlemler bitince ya da sürenin sonunda savcıya bilgi verilir ve kişiler en geç 4 gün içinde hâkim önüne çıkarılır.
+C) Kolluk amiri gözaltını savcıya bilgi vermeden 4 güne kadar sürdürebilir.
+D) Bu yetki suçüstü olmayan hâllerde de kullanılır.
+E) Kolluk amirinin gözaltı kararına itiraz edilemez.
+---
+**Cevap: B.** CMK m. 91/4 suçüstüyle sınırlı olarak kolluk amirine sayılan suçlarda 24 saate, toplumsal olaylar ve toplu suçlarda 48 saate kadar gözaltı yetkisi verir. Gözaltı nedeni kalkınca veya en geç sürenin sonunda savcıya bilgi verilip talimatına uyulur; kişi en geç 48 saat, toplu suçlarda 4 gün içinde hâkim önüne çıkarılır. Gözaltına karşı sulh ceza hâkimine başvuru yolu açıktır (m. 91/5).
+:::
+
+:::dikkat "Kolluk da yakalama emri düzenleyebilir" ifadesinin sınırı
+Kolluk kuvvetleri yalnız **kendi elinden kaçan** şüpheli veya sanık ile **ceza infaz kurumu veya tutukevinden kaçan** tutuklu veya hükümlü için yakalama emri düzenleyebilir (m. 98/2). Çağrıya gelmeyen şüpheli için yakalama emrini sulh ceza hâkimi verir.
+:::
+
+## 8. Sınav Stratejisi
 
 - **Kim karar verir?** Tutuklama: sulh ceza hâkimi (soruşturma), mahkeme (kovuşturma). Gizli soruşturmacı: yalnız hâkim. Dinleme, teknik takip, beden muayenesi: hâkim, gecikmede savcı (24 saatte onay). El koyma: hâkim, savcı, savcıya ulaşılamazsa kolluk amirinin yazılı emri.
 - **Süre soruları**: el koyma onayı 24 + 48 saat; dinleme 2 + 1 ay; konum tespiti 2 + 1 ay; teknik takip 3 hafta + 1 hafta; soruşturmada tutukluluk 6 ay ve 1 yıl; KDAE 5 yıl ve üst sınır 3 yıl; zorunlu müdafi için alt sınır 5 yıldan fazla.

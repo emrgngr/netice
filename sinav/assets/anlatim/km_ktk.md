@@ -161,7 +161,79 @@ E) 90 gün
 **Çözüm:** Aşım miktarı 110 − 50 = 60 km/s'dir. Yerleşim yeri içinde 56–65 km/s aşım sekizinci kademedir; 25.000 TL ceza ve belgenin **60 gün** geri alınması öngörülür. **Doğru cevap: D.**
 :::
 
-## 4. Geçiş Üstünlüğü, Telefon ve Emniyet Kemeri (m. 71–78)
+## 4. Yol Kuralları: Tescil, Belgeler, Geçme, Kavşak, Duraklama ve Park (m. 21, 44, 46, 54, 57, 60–61, 66)
+
+Trafik denetiminde en sık yazılan tutanaklar ağır ihlallerden değil, günlük yol kurallarından doğar. Bu bölüm denetimde ve sınavda en çok sorulan kuralları madde madde toplar. Cezaların tutarları kanunda yazılıdır ve değişikliklerle sık güncellendiğinden işlem sırasında güncel metne bakılmalıdır; sınavlarda daha çok **kural, mesafe ve sıralama** sorulur.
+
+### Tescil belgesi ve plaka (m. 21)
+
+Tescil edilen araçlar **tescil belgesi ve tescil plakası alınmadan** karayoluna çıkarılamaz; yalnız ilk tescilde verilen **geçici belgelerin** geçerlilik süresi içinde tescil belgesi aranmaz. Aykırılık tespit edilen araç eksiklikler giderilinceye kadar **trafikten men edilir**. Tescil belgesi geçersiz hâle gelince **sürekli**, üzerinde eksik veya yanlış bilgi varsa **geçici** olarak trafik zabıtasınca geri alınır. **Hurdaya çıkarılmış** aracın karayolunda sürülmesi yasaktır; tespit hâlinde sürücüye idari para cezası verilir, araç trafikten men edilir, ayrıca **mülki amirce el konulur** ve mülkiyeti kamuya geçer.
+
+### Sürücü belgesi sahibinin yükümlülükleri (m. 44)
+
+Sürücü belgesi sahipleri **ikamet adresi değişikliğini 30 gün içinde** belgeyi veren kuruluşa bildirmek ve araç kullanırken **belgelerini yanlarında bulundurup** yetkililerin her isteyişinde **göstermek** zorundadır. Belgeyi yanında bulundurmamak belgesiz araç kullanmakla aynı şey değildir: belgesi olduğu hâlde yanında olmayan sürücü m. 44'e, hiç belgesi olmayan sürücü m. 36'ya aykırı davranmış olur.
+
+### Trafik sağdan akar (m. 46)
+
+Karayollarında trafik **sağdan akar**. Aksine işaret yoksa sürücüler aracını gidiş yönüne göre yolun sağından sürer, geçme ve dönüşler dışında şerit değiştirmez.
+
+### Geçme kuralları ve yasakları (m. 54)
+
+Geçme için üç şart birlikte aranır: arkadaki sürücünün **kendisini geçmeye başlamamış** olması, öndeki sürücünün başka bir aracı **geçme işareti vermemiş** olması ve geçmede kullanılacak şeridin karşıdan gelenler dahil herkes için tehlike yaratmayacak kadar **ileriye kadar boş** olması. Geçme, geçilecek aracın **solundaki şeritten** yapılır; geçilecek sürücü ses veya ışıkla uyarılır, güvenli mesafe gidildikten sonra işaret verilerek şeride dönülür. **Sağdan ve banketten geçmek yasaktır**; ancak sola dönüş işareti vererek başka yola veya mülke girecek ya da sola yanaşıp duracak aracın **sağından geçilebilir**. Gidişe ayrılmış çok şeritli yolda şerit değiştirmeden bir şeritteki araçların diğerinden hızlı gitmesi **geçme sayılmaz**.
+
+**Geçmenin yasak olduğu yerler:** işaretle yasaklanan yerler; **görüşün yetersiz olduğu tepe ve dönemeçler**; **yaya ve okul geçitlerine** yaklaşım; **kavşaklar ve demiryolu geçitleri** ile bunlara yaklaşım; gidiş ve geliş için birer şeridi olan iki yönlü **köprü ve tüneller**.
+
+### Kavşaklarda geçiş hakkı (m. 57)
+
+Kavşağa yaklaşan sürücü yavaşlar ve geçiş hakkı olanın önce geçmesine imkân verir. Trafik polisi, levha veya ışık bulunmayan kavşaklarda geçiş hakkı sırasıyla şöyledir:
+
+1. Bütün sürücüler **geçiş üstünlüğü** olan araçlara,
+2. Bütün sürücüler doğru geçmekte olan **tramvaylara**,
+3. Tramvay hattı bulunan yola çıkanlar bu yoldan gelenlere,
+4. **Bölünmüş yola** çıkanlar bu yoldan geçenlere,
+5. **Tali yoldan ana yola** çıkanlar ana yoldan gelenlere,
+6. **Dönel kavşağa** gelenler **kavşak içindeki** araçlara,
+7. Bir **iz veya mülkten** çıkanlar karayolundan gelenlere,
+
+geçiş hakkı vermek zorundadır. Kavşak kollarının yoğunluk farkı işaretle belirlenmemişse **motorsuz araçlar motorlulara**, motorlu araçlardan **soldaki sağdan gelene** yol verir. Işık yeşil olsa bile sürücüyü kavşak içinde durmaya zorlayacak ya da diğer yönün geçişini engelleyecek yoğunlukta **kavşağa girmek yasaktır**. Trafik polisi, yetkili kişi veya ışıkla yönetilen kavşakta kavşak **en kısa zamanda** geçilir; gereksiz yavaşlamak, durmak, araçtan inmek yasaktır. Aksine işaret yoksa her kavşakta **raylı araçlara ilk geçiş hakkı** verilir.
+
+### Duraklama ve park yasakları (m. 60–61)
+
+| Yer | Duraklama | Park |
+|---|---|---|
+| Kavşak, tünel, rampa, köprü ve bağlantı yolları | Yasak; yerleşim içinde **5 m**, dışında **100 m** mesafede de yasak | Yasak |
+| İşaret levhalarına yaklaşım yönü | Yerleşim içinde **15 m**, dışında **100 m** | Yasak |
+| Yaya ve okul geçitleri, sol şerit (raylı sistem hariç) | Yasak | Yasak |
+| Otobüs, tramvay ve taksi durakları | Yasak | Durak levhasına iki yönden **15 m** içinde yasak |
+| Yangın muslukları | — | İki yönden **5 m** içinde yasak |
+| Kamuya ait yerlerin giriş-çıkış kapıları | — | İki yönden **5 m** içinde yasak |
+| Alt ve üst geçitler, köprüler | — | Üzerinde veya **10 m** mesafede yasak |
+| Geçiş üstünlüğü olan araçların giriş-çıkış levhası | — | **15 m** içinde yasak |
+| Engelliler için ayrılmış park yeri | — | Yasak; ceza **iki kat** |
+
+Duraklamanın yasak olduğu her yerde park da yasaktır; tersi doğru değildir. Yasaklara aykırı park edilmiş araçlar **trafik zabıtasınca kaldırılabilir**; kaldırma giderleri ve ceza ödenmeden araç **teslim edilmez**.
+
+### Bisiklet, skuter ve motosiklet (m. 66)
+
+Ayrı bisiklet yolu veya şeridi varken bisiklet ve **elektrikli skuter** taşıt yolunda; bunların hiçbiri **yaya yolunda** sürülemez; bir şeritte **ikiden fazlası yan yana** gidemez. Motosiklet sürücüsü aracını **devamlı iki eliyle** sürer. Elektrikli skuterle sırtta taşınan kişisel eşya dışında **yük ve yolcu taşınamaz**; skuter **otoyol, şehirlerarası yol** ve azami hızı **50 km/s üzerinde** olan yollarda kullanılamaz. 2026'da eklenen hükümle motosiklet ve motorlu bisikletle **tek teker, sele üzerinde ayağa kalkma, kendi etrafında döndürme** gibi akrobatik sürüş, izinli gösteriler dışında yasaklanmış; ihlalde idari para cezasıyla birlikte sürücü belgesi **60 gün geri alınır** ve araç **60 gün trafikten men edilir**.
+
+:::ornek
+Yerleşim yeri içinde bir sürücü, aracını dört yollu bir kavşağın köşesine 3 metre mesafede ve bir yangın musluğunun 4 metre yakınına park ederek iş yerine giriyor. Trafik ekibinin değerlendirmesi bakımından hangisi doğrudur?
+
+A) Kavşağa 3 metre mesafede durmak serbesttir; yalnız yangın musluğu yönünden ceza verilir.
+B) Yerleşim yeri içinde kavşağa 5 metre mesafe içinde duraklamak ve dolayısıyla park etmek, ayrıca yangın musluğuna 5 metre içinde park etmek yasaktır; araç trafik zabıtasınca kaldırılabilir.
+C) Yasak yalnız yerleşim yeri dışında 100 metre için geçerlidir.
+D) Araç ancak sahibinin rızasıyla kaldırılabilir.
+E) Yangın musluğu yasağı yalnız itfaiye araçları için geçerlidir.
+---
+**Cevap: B.** KTK m. 60/d'ye göre kavşaklara yerleşim içinde 5 m mesafede duraklamak yasaktır; duraklamanın yasak olduğu yerde park da yasaktır (m. 61/a). Yangın musluklarına iki yönden 5 m içinde park yasaktır (m. 61/d). Yasaklara aykırı park edilen araçlar trafik zabıtasınca kaldırılabilir.
+:::
+
+:::dikkat Kavşakta "sağdan gelen" kuralı en son uygulanır
+Sağdan gelene yol verme kuralı, yalnız **işaret, ışık ve polis bulunmayan** ve kollar arasında öncelik belirlenmemiş kavşaklarda, motorlu araçlar arasında uygulanır. Ana yol-tali yol, dönel kavşak, bölünmüş yol ve geçiş üstünlüğü kuralları bundan önce gelir.
+:::
+
+## 5. Geçiş Üstünlüğü, Telefon ve Emniyet Kemeri (m. 71–78)
 
 ### Geçiş üstünlüğü (m. 71)
 
@@ -189,7 +261,7 @@ Emniyet kemeri takma kuralına uymayan sürücü veya yolcuya **2.500 TL** idari
 Geçiş üstünlüğü sırası için "**Can – Ateş – Zabıta – Trafik – Afet – Makam**" dizisini hatırlayın: önce hasta, sonra yangın, sonra asayiş.
 :::
 
-## 5. Trafik Kazaları (m. 81–84)
+## 6. Trafik Kazaları (m. 81–84)
 
 ### Kazaya karışanların yükümlülükleri (m. 81)
 
@@ -234,7 +306,7 @@ Bu hâller, kaza tespit tutanağında kusur dağılımının temelini oluşturur
 Sınavlarda "öndeki araç ani fren yaptı" gibi ayrıntılar verilse de Kanun'un saydığı hâller arasında **arkadan çarpma** açıkça yer alır; çünkü sürücü takip mesafesini korumakla yükümlüdür. Öndeki aracın kusuru ayrıca değerlendirilebilir, ancak arkadan çarpan araç sürücüsü asli kusurlu sayılır.
 :::
 
-## 6. Cezaların Uygulanması (m. 112–118)
+## 7. Cezaların Uygulanması (m. 112–118)
 
 ### Belge geri alma yetkisi ve tutanak (m. 112, m. 114)
 
@@ -272,7 +344,7 @@ E) Sınır yoktur
 **Çözüm:** Bir ay içinde ödenmeyen cezaya her ay %5 faiz uygulanır; ancak m. 115'e göre bu suretle bulunacak **tutar cezanın iki katını geçemez**. 10.000 TL'nin iki katı **20.000** TL'dir. **Doğru cevap: C.**
 :::
 
-## 7. Kolluk Uygulamasında 2918 Sayılı Kanun
+## 8. Kolluk Uygulamasında 2918 Sayılı Kanun
 
 Polis ve jandarma personeli için Kanun'un pratik önemi şu noktalarda toplanır:
 

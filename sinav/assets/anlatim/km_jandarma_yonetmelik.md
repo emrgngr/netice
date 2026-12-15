@@ -239,6 +239,78 @@ Jandarmaya doğrudan emir verme yetkisi mülki amirler ile adli makamlara aittir
 **Doğru cevap: B.**
 :::
 
+## 8. Bildirim, Kurumlar Arası İlişkiler ve Görevin İcrası (m. 59–77)
+
+Yönetmeliğin son bölümü, jandarmanın **kime, neyi, ne zaman bildireceğini**, polis ve sahil güvenlikle **sorumluluk alanı sınırında** nasıl çalışacağını ve personelin **sivil kıyafetle** veya **başka il ve bölgelerde** hangi şartlarla görev yapabileceğini düzenler. Sahada en çok uyuşmazlık çıkan konular bunlardır.
+
+### Mülki amire ve savcılığa bildirim (m. 59, 61)
+
+Jandarma; bölgesindeki **her türlü suç ve sonuçlarını**, emniyet ve asayişi bozan veya bozacak olayları, **yangın, su baskını gibi afetleri**, haber aldığı **salgın ve bulaşıcı hastalıkları**, Devletin bölünmez bütünlüğüne ve Cumhuriyete yönelik propaganda bilgilerini ve il veya ilçenin asayişini etkileyecek soruşturmaları **vakit geçirmeksizin mülki amire sözlü veya yazılı** olarak bildirir. **Suçla ilgili olaylar aynı zamanda Cumhuriyet savcılığına da bildirilir** (m. 59). Jandarma CMK ve diğer mevzuattaki soruşturma görevlerini yerine getirir; genel hayatın akışını ilgilendiren olaylarda ayrıca mülki amire bilgi verir (m. 61). Adli kolluk makamlarıyla iş birliği **Adli Kolluk Yönetmeliği**ne göre yürütülür (m. 62).
+
+### İcra müdürlükleri ve askerî makamlar (m. 63–64)
+
+İcra müdürlüklerinin talebi üzerine kolluk tarafından **yakalanan araçlar en yakın yediemin otoparkına** teslim edilir ve **en geç üç iş günü** içinde teslim alınması için **en yakın icra müdürlüğüne bildirilir** (m. 63). Jandarmanın askerî makamlarla ilişkisi, yönetmeliğin **8. ve 41. maddelerinde** belirtilen hâllerle (askerî görevler ve askerî adli işlemler) **sınırlıdır** (m. 64).
+
+### Polis ve sahil güvenlikle ilişki (m. 65)
+
+m. 65, kolluk birimleri arasındaki en önemli iş bölümü kuralıdır:
+
+1. **Jandarma sorumluluk alanında** bir suçla karşılaşan **polis veya sahil güvenlik**, olaya **müdahale eder**, **jandarmaya haber verir** ve jandarmanın istemi üzerine gerekli yardımı yapar.
+2. Polis veya sahil güvenlik, **jandarma gelinceye kadar olay yerinde soruşturma yapamaz**; durumu **olduğu gibi korur** ve delillerin kaybolmaması için önlem alır.
+3. El konulan nesneler gelen jandarmaya **alındı belgesiyle teslim** edilir. Jandarma **makul sürede gelemezse** Cumhuriyet savcısına haber verilir ve **talimata göre** hareket edilir.
+4. Zorunlu durumlarda **jandarma da** polis veya sahil güvenlik sorumluluk alanında aynı kurallara göre hareket eder.
+5. Faillerin belirlenmesi ve yakalanmasında, haber toplama faaliyetlerinde birbirlerine **yardım etmek** ve ilgili olayları **birbirlerine bildirmek** zorunludur.
+
+:::dikkat
+**"Müdahale et, koru, devret"; "soruşturmayı başlat" değil.** Jandarma bölgesinde trafik kazası, yaralama veya hırsızlığa ilk ulaşan polis ekibi, faili yakalayabilir, yaralıya yardım edebilir ve olay yerini koruyabilir; ancak ifade alma, olay yeri incelemesi ve tutanakların düzenlenmesi gibi **soruşturma işlemlerini** jandarma gelmeden yapmaz. El konulan eşya **alındı belgesiyle** devredilmezse delil zinciri kopar. Jandarma gecikirse kararı ekip değil, **Cumhuriyet savcısı** verir.
+:::
+
+### Denetim (m. 67)
+
+**Bakan** her kademedeki jandarma birimini denetler veya bu denetim Bakan adına **Mülkiye Teftiş Kurulu Başkanlığınca** yapılır; bu denetim **illerde vali, ilçelerde kaymakam** tarafından yapılır. **Jandarma Genel Komutanı** da tüm birimleri kendi görevleriyle ilgili denetler; Teftiş Kurulu Başkanlığı, İç Denetim Birimi Başkanlığı ve denetleme birimleri Genel Komutan adına denetim yapar. Jandarma birimleri ayrıca **sıralı amirler** tarafından denetlenir.
+
+### Görevin icra tarzı: kıyafet ve tertiplenme (m. 70)
+
+Emniyet ve asayişle ilgili görev alan personelin **resmî kıyafetle görev yapması esastır**. Ancak suç ve suçluların **gizli takibi**, yakalanması, **istihbarat, kaçakçılık ve terörle mücadele** hizmetleri için gerektiğinde **mülki amirin veya il jandarma komutanının izniyle** değişik kılık ve kıyafetle görev yapılabilir. Mülki amirin onayıyla birimler farklı tertiplenmeyle görevlendirilebilir; terörle mücadele, istihbarat ve kaçakçılık görevlerinde görev tamamlanıncaya kadar görev sahasında kalabilirler. Jandarma, polis ve sahil güvenlik **müşterek görev** yapabilir.
+
+### Geçici görevlendirme ve iller arası ekipler (m. 71–73)
+
+Her kolluk kendi sorumluluk alanındaki görevi **kendi kuvvetiyle** yapmak zorundadır. Ancak bir kolluk kendi alanında **yetersiz kalırsa** veya gelişen olaylarda yetersiz kalacağı anlaşılırsa, **mülki amirin onayıyla** diğerinin alanında **geçici** olarak görevlendirilebilir. Bu görev **hiçbir zaman süreklilik taşımaz**; sonuç alınınca yardıma gelen kuvvet kendi görevine döner (m. 71).
+
+Kamu düzeni, **kaçakçılık ve uyuşturucu** ile ilgili önemli olaylar için **Bakanlıkça doğrudan veya valinin talebiyle** merkez veya taşra ekipleri görevlendirilebilir; soruşturma başka illerde araştırma gerektiriyorsa **valiliklerce iller arası** ekip görevlendirilebilir. Bu ekiplerin kolluk yetkileri **jandarma sorumluluk alanıyla sınırlı değildir**; ancak görev yaptıkları yerin **mülki amirine bilgi vermek** zorundadır ve ona karşı da sorumludur (m. 72). Bakanın onayıyla JGK, SGK ve EGM silah, mühimmat, taşıt ve taşınmazlarını birbirlerine **geçici tahsis** edebilir veya **bedelsiz devredebilir** (m. 73).
+
+### Yoklama kaçağı, bakaya ve firari (m. 74)
+
+Yoklama kaçakları ve bakayalar, yakalanmaları için **MSB tarafından Bakanlığa**, **askerlik şubelerince mülki amire** bildirilir. Yakalanarak muhafaza altına alınan yükümlüler **vakit geçirmeksizin ve en geç 24 saat içinde en yakın askerlik şubesine** getirilir; şube teslim alamazsa jandarmanın tutanağıyla **derhâl serbest bırakılır**. **Firar, izin veya hava değişimi tecavüzünde** olup hakkında **adli makamlarca yakalama kararı** çıkarılmış olanlar ele geçirilinceye kadar jandarma tarafından aranır; yakalananlar hakkında **adli makamın talimatına** göre işlem yapılır.
+
+### Planlar (m. 75)
+
+Jandarma birimleri **suçları önleme ve suçlara müdahale planı**, **doğal afet ve yardım planı** ile **koruma ve müdahale harekât planı** hazırlar. Planlar **mülki amirin onayıyla** yürürlüğe girer; birer örneği mülki amirlik, jandarma, sahil güvenlik ve polisin ilgili birimlerinde saklanır ve JGK'ya gönderilir. Tebligat işlemleri 7201 sayılı Kanun'a göre yapılır (m. 77).
+
+:::ornek Jandarma bölgesinde polis müdahalesi
+İlçe sınırındaki bir köy yolunda, jandarma sorumluluk alanında meydana gelen silahlı yaralama olayına ilk olarak devriye görevinden dönen bir polis ekibi ulaşmıştır. Ekip şüpheliyi yakalamış ve olay yerinde bir tabanca bulmuştur. Jandarma Teşkilat, Görev ve Yetkileri Yönetmeliği m. 65'e göre doğru işlem hangisidir?
+
+A) Polis ekibi soruşturmayı tamamlayıp dosyayı savcılığa gönderir
+B) Polis ekibi olaya müdahale eder, jandarmaya haber verir, olay yerini korur; tabancayı gelen jandarmaya alındı belgesiyle teslim eder; jandarma makul sürede gelemezse savcıya haber verip talimata göre hareket eder
+C) Polis ekibi olay jandarma bölgesinde olduğu için müdahale etmez
+D) Polis ekibi tabancayı emniyet müdürlüğü emanetine kaldırır
+E) Polis ekibi şüpheliyi serbest bırakıp jandarmaya bildirir
+---
+**Çözüm:** m. 65/1'e göre jandarma sorumluluk alanında suçla karşılaşan polis **müdahale eder ve jandarmaya haber verir**; jandarma gelinceye kadar **soruşturma yapamaz**, olay yerini **olduğu gibi korur**, el koyduğu nesneyi **alındı belgesiyle** jandarmaya teslim eder; jandarma makul sürede gelemezse **Cumhuriyet savcısına** haber verir. **Doğru cevap: B.**
+:::
+
+:::ornek Yoklama kaçağının teslimi
+Jandarma, cuma akşamı saat 19.00'da bir yoklama kaçağını yakalamıştır. En yakın askerlik şubesi hafta sonu kapalıdır ve yükümlüyü teslim alamayacağını bildirmiştir. Yönetmelik m. 74'e göre hangisi doğrudur?
+
+A) Yükümlü pazartesiye kadar nezarethanede tutulur
+B) Yükümlü en geç 24 saat içinde şubeye getirilmelidir; şube teslim alamıyorsa jandarmanın tutanağına istinaden derhâl serbest bırakılır
+C) Yükümlü doğrudan askerî birliğe teslim edilir
+D) Yükümlü hakkında gözaltı kararı alınır
+E) Yükümlü savcılığa sevk edilir
+---
+**Çözüm:** m. 74/1'e göre yakalanan yoklama kaçağı ve bakayalar **vakit geçirmeksizin ve en geç 24 saat** içinde en yakın askerlik şubesine getirilir; **şube teslim alamazsa** jandarmanın tutanağıyla **derhâl serbest bırakılır**. Yoklama kaçaklığı bu aşamada gözaltı gerektiren bir suç işlemi değildir; idari para cezası ve askerlik işlemleri 7179 sayılı Kanun'a göre yürür. **Doğru cevap: B.**
+:::
+
 :::akilda Akılda kalsın
 - JGK **İçişleri Bakanlığına** bağlı; Bakan teşkilatın **en üst amiri**; Genel Komutan Bakana karşı sorumlu.
 - Görev alanı: **belediye sınırları dışı** ve polis olmayan yerler; Bakan kararıyla il/ilçenin tamamı.

@@ -112,8 +112,12 @@ List<MenuGroup> appMenu(BuildContext context) {
       ]),
     // Netice Kolluk: kolluğu ilgilendiren her şey (mevzuat, anlatım, hap, soru bankası, sözlük, kariyer).
     MenuGroup(Icons.local_police_rounded, tr('Netice Kolluk'), [
-      MenuEntry(Icons.local_police_rounded, tr('Netice Kolluk'), tr('Mevzuat, ders anlatımı, hap bilgi, soru bankası, sözlük'), (c) => NeticeKollukScreen.open(c),
+      MenuEntry(Icons.local_police_rounded, tr('Netice Kolluk'), tr('Teşkilatlar, mevzuat, ders anlatımı, hap bilgi, sık hatalar, soru bankası, sözlük'), (c) => NeticeKollukScreen.open(c),
           keywords: 'kolluk polis jandarma bekçi sahil güvenlik özel güvenlik gümrük infaz askerî tsk polis akademisi'),
+      MenuEntry(Icons.account_tree_outlined, tr('Kolluk teşkilatları'), tr('Genel, yardımcı ve özel kolluk; görev alanı, yetkiler, mevzuat'),
+          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.teskilat), keywords: 'teşkilat emniyet jandarma sahil güvenlik bekçi korucu gümrük muhafaza orman zabıta infaz mit sınır'),
+      MenuEntry(Icons.rule_rounded, tr('Sık yapılan hatalar ve doğru bilinen yanlışlar'), tr('Sahada ve masada en çok yapılan hatalar, doğrusu ve dayanağı'),
+          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.hatalar), keywords: 'hata yanlış doğru bilinen yanlış saha masa fezleke tutanak resmî yazı arama gözaltı müdafi'),
       MenuEntry(Icons.gavel_rounded, tr('Kolluk mevzuatı'), tr('8 bölüm: teşkilat, ceza, kamu düzeni, yabancılar, trafik, personel, askerî, yönetmelikler'),
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.mevzuat), keywords: 'kanun yönetmelik yönerge pvsk cmk tck 2559 resmî metin'),
       MenuEntry(Icons.menu_book_rounded, tr('Kolluk ders anlatımları'), tr('Konu konu, madde madde anlatım'),

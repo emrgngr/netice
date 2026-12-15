@@ -270,6 +270,10 @@ E) İşlemlerin sivil kıyafetli görevlilerce yapılması
 - Müdafiin şüpheliyle **görüşme**, ifade veya sorguda **yanında olma** ve **hukuki yardım** hakkı **engellenemez, kısıtlanamaz**.
 - Şüpheli müdafi seçemeyeceğini beyan ederse **talebi hâlinde baro** görevlendirir.
 - **Talep aranmaksızın (zorunlu) müdafi:** şüpheli **18 yaşını doldurmamış**, **sağır veya dilsiz** ya da kendini savunamayacak derecede **malul** ise; suç **üst sınırı en az beş yıl hapis** gerektiriyorsa.
+
+:::dikkat Yönetmelik eski, kanun yeni: zorunlu müdafi ölçütü
+Yönetmeliğin 20. maddesi hâlâ "**üst sınırı en az beş yıl** hapis" der. Ancak 5560 sayılı Kanunla 2006'da değişen **CMK m. 150/3**, zorunlu müdafi ölçütünü "**alt sınırı beş yıldan fazla** hapis cezasını gerektiren suçlar" olarak belirler. Normlar hiyerarşisinde kanun yönetmelikten üstün olduğundan uygulamada CMK esas alınır. Sınavda soru "Yönetmeliğe göre" diye soruyorsa yönetmelik metni, "CMK'ya göre" ya da genel olarak soruyorsa kanun ölçütü işaretlenir.
+:::
 - Görüşme **vekâletname aranmaksızın**, **her zaman**, konuşulanları **başkalarının duyamayacağı** ortamda yapılır; yazışmalar **denetlenemez**; istenirse **kalem ve kâğıt** verilir; her kolluk biriminde **görüşme odası** ayrılır.
 - Müdafi soruşturma evresinde dosyayı inceleyebilir ve harçsız örnek alabilir. "Kollukta bulunan dosya için savcının yazılı emri gerekir" ibaresi **Danıştay kararıyla iptal** edilmiştir; kısıtlama fıkralarının yürütmesi de 2024'te durdurulmuştur. İddianameden sonra dosyanın tamamı incelenebilir.
 

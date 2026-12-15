@@ -803,6 +803,7 @@ class KollukSureScreen extends StatefulWidget {
 class _KollukSureScreenState extends State<KollukSureScreen> {
   final _q = TextEditingController();
   String ders = '';
+  int goster = 150;
   late final List<SureBilgi> hepsi = kollukSureleri();
 
   @override
@@ -822,7 +823,7 @@ class _KollukSureScreenState extends State<KollukSureScreen> {
           b,
     ];
     final gruplar = <Topic, List<SureBilgi>>{};
-    for (final b in liste) {
+    for (final b in liste.take(goster)) {
       gruplar.putIfAbsent(b.topic, () => []).add(b);
     }
     return Scaffold(
@@ -832,7 +833,7 @@ class _KollukSureScreenState extends State<KollukSureScreen> {
         const SizedBox(height: 10),
         TextField(
           controller: _q,
-          onChanged: (_) => setState(() {}),
+          onChanged: (_) => setState(() => goster = 150),
           decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Süre ara: gözaltı, itiraz, ruhsat…')),
         ),
         const SizedBox(height: 10),
@@ -846,11 +847,14 @@ class _KollukSureScreenState extends State<KollukSureScreen> {
               backgroundColor: c.card,
               side: BorderSide(color: ders == id ? c.btn : c.line),
               labelStyle: TextStyle(fontWeight: FontWeight.w700, color: ders == id ? Colors.white : c.ink),
-              onSelected: (_) => setState(() => ders = id),
+              onSelected: (_) => setState(() {
+                ders = id;
+                goster = 150;
+              }),
             ),
         ]),
         const SizedBox(height: 8),
-        Text(tr('{0} bilgi', [liste.length]), style: TextStyle(color: c.mute, fontSize: 12.5)),
+        Text(tr('{0} bilgi', [fmtInt(liste.length)]), style: TextStyle(color: c.mute, fontSize: 12.5)),
         if (liste.isEmpty)
           Padding(padding: const EdgeInsets.all(20), child: Text(tr('Sonuç yok.'), textAlign: TextAlign.center, style: TextStyle(color: c.sub))),
         for (final e in gruplar.entries) ...[
@@ -877,6 +881,15 @@ class _KollukSureScreenState extends State<KollukSureScreen> {
             ]),
           ),
         ],
+        if (liste.length > goster)
+          Padding(
+            padding: const EdgeInsets.only(top: 12),
+            child: OutlinedButton.icon(
+              onPressed: () => setState(() => goster += 200),
+              icon: const Icon(Icons.expand_more_rounded),
+              label: Text(tr('Daha fazla göster ({0} bilgi kaldı)', [fmtInt(liste.length - goster)])),
+            ),
+          ),
       ]),
     );
   }

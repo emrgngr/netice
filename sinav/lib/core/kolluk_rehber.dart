@@ -47,8 +47,11 @@ List<Kanun> get kollukKanunlari => [for (final k in kanunlar) if (k.konular.any(
 
 /// Rehberdeki sayılar (mevzuat dersleri).
 class KollukSayilar {
-  final int ders, konu, soru, hap;
-  const KollukSayilar(this.ders, this.konu, this.soru, this.hap);
+  final int ders, konu, soru, hap, madde;
+  const KollukSayilar(this.ders, this.konu, this.soru, this.hap, this.madde);
+
+  /// Özet hap kartları (madde kartları hariç).
+  int get ozet => hap - madde;
 }
 
 KollukSayilar kollukSayilar() {
@@ -59,6 +62,7 @@ KollukSayilar kollukSayilar() {
     konular.length,
     konular.fold(0, (a, t) => a + t.questions.length),
     konular.fold(0, (a, t) => a + t.haps.length),
+    konular.fold(0, (a, t) => a + t.haps.where((h) => h.madde).length),
   );
 }
 
@@ -261,7 +265,16 @@ const sahaKartlari = <SahaKarti>[
 // Süreler ve sayılar
 // ---------------------------------------------------------------------------
 
-final _sureRe = RegExp(r'\d+\s*(saat|gün|hafta|ay|yıl|dakika)\b', caseSensitive: false);
+final _sureRe = RegExp(
+  r'(\d+|\(\d+\)|\b(?:bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|yirmi|otuz|kırk|elli|altmış|yetmiş|seksen|doksan|yüz)) ?(?:iş )?(saat|gün|hafta|ay|yıl|dakika)(?![a-zçğıöşü]{3,})',
+  caseSensitive: false,
+);
+
+/// Madde kartı metnini cümlelere böler (fıkra numaraları ve kaynak notu çıkarılır).
+List<String> _cumleler(String s) => [
+      for (final c in s.replaceAll(RegExp(r'\s*\([^()]*m\. [^()]*\)\s*$'), '').split(RegExp(r'(?<=[.;:])\s+(?=\(\d+\)|[A-ZÇĞİÖŞÜ])')))
+        if (c.replaceFirst(RegExp(r'^\(\d+\)\s*'), '').trim() case final t when t.length > 20) t,
+    ];
 
 /// İçinde süre geçen bilgi (hap kartı ya da "Sınavda çıkar" maddesi).
 class SureBilgi {
@@ -275,7 +288,11 @@ class SureBilgi {
 List<SureBilgi> kollukSureleri() => [
       for (final t in kollukMevzuatKonulari) ...[
         for (final h in t.haps)
-          if (_sureRe.hasMatch(h.back) || _sureRe.hasMatch(h.front)) SureBilgi(t, h.front, h.back),
+          if (!h.madde && (_sureRe.hasMatch(h.back) || _sureRe.hasMatch(h.front))) SureBilgi(t, h.front, h.back),
+        for (final h in t.haps)
+          if (h.madde)
+            for (final c in _cumleler(h.back))
+              if (_sureRe.hasMatch(c)) SureBilgi(t, h.front, c),
         for (final m in t.mustKnow)
           if (_sureRe.hasMatch(m)) SureBilgi(t, '', m),
       ],

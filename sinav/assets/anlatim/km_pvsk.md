@@ -230,7 +230,69 @@ Amaç (direnişi kırmak) · Ölçülülük (kıracak ölçüde) · Kademelilik 
 
 **Ek m. 9:** Adli bir hizmet sırasında silah kullanmak zorunda kalan polis hakkındaki soruşturmayı **bizzat Cumhuriyet savcısı** yapar. Polis teşkilatı bulunmayan yerlerde PVSK'daki görev ve yetkileri **jandarma komutanları** kullanır (m. 25).
 
-## 9. Çözümlü Örnekler
+## 9. Kanunun Az Bilinen Diğer Hükümleri (m. 14, 15, 17, 19, 22–24, ek m. 1, 3, 4, 5, 9)
+
+PVSK'nın en çok sorulan maddeleri durdurma, önleme araması ve zor kullanmadır; ancak kanunun geri kalan maddeleri hem sahada hem de görevde yükselme sınavlarında karşınıza çıkar. Bu bölüm, önceki bölümlerde ayrıntılanmayan hükümleri madde sırasıyla toplar.
+
+### Gece gürültüsü (m. 14)
+
+Şehir ve kasabalarda, konut içinde ya da dışında, **saat 24.00'ten sonra** çevredeki halkın rahat ve huzurunu bozacak şekilde gürültü yapanlar **polisçe men edilir**. Zabıtadan izin alınarak yapılan **düğün, müsamere ve balolar** bu yasaktan muaftır. Madde, yasağa uymayanlar için mülga 765 sayılı TCK'nın 546. maddesine atıf yapar; bugün gürültü fiili **5326 sayılı Kabahatler Kanununun 36. maddesinde** idari para cezası gerektiren bir kabahattir ve bu cezaya **kolluk veya belediye zabıtası** karar verir. Fiil ticari bir işletmenin faaliyeti çerçevesinde işlenirse işletme sahibine daha yüksek tutarlı ceza verilir. Kanundaki tutarlar her yıl yeniden değerleme oranında güncellendiğinden sınavda tutar yerine "kimin karar verdiği" ve "hangi kanunun uygulandığı" sorulur.
+
+### İfadeye başvurulacak kişileri çağırma (m. 15)
+
+Polis yaptığı soruşturma sırasında **ifadesine başvurulması gereken kişileri çağırır** ve gerekli soruları sorar. 2015'te eklenen fıkrayla polis, **müşteki, mağdur veya tanık** ifadelerini, **talepleri hâlinde** ikamet ettikleri yerde veya işyerinde de alabilir; bunun usul ve esaslarını İçişleri Bakanlığı belirler. Bu imkân **şüpheli için değil**, müşteki, mağdur ve tanık içindir ve kişinin **talebine** bağlıdır. Adli bir soruşturmada çağrıya uymayan tanık hakkında zorla getirme kararını kolluk değil, CMK hükümlerine göre savcı verir.
+
+### Polise karşı gelenler (m. 17)
+
+Kanun ve usule uygun olarak verilen polis emrine **itaat etmeyenler** ve aldığı tedbirlere uymayanlar ile görev sırasında polise **direnen** veya görevinden alıkoymak amacıyla polise zorla karşı koyan ve yakalanmadıkları takdirde davranışlarına devam etmeleri muhtemel olan kişiler **karakola götürülür** ve haklarında düzenlenen evrakla birlikte **adliyeye verilir**. Bu fiillerin ceza karşılığı bugün başka kanunlardadır: hukuka uygun emre aykırılık Kabahatler Kanunu m. 32'de kabahat, görevi yaptırmamak için direnme ise TCK m. 265'te suçtur. Burada ayrım önemlidir: emre basit aykırılık kabahattir ve idari para cezası gerektirir; cebir veya tehditle görevi engelleme suçtur ve adli işlem gerektirir.
+
+### Trafik ve tehlikeli araç kullanımı (m. 19)
+
+Polis sokak, meydan ve umuma açık yerlerde düzeni sağlar; mevzuata uygun olmayan taşıtları işletmekten ve bu taşıtları **sarhoş olarak** ya da trafiğin düzenini ve güvenliğini bozacak şekilde kullananları **çalışmaktan men eder**. Bugün trafik düzeninin ayrıntısı 2918 sayılı Karayolları Trafik Kanunundadır; m. 19 polisin genel men yetkisinin dayanağıdır.
+
+### İçişleri Bakanının emir yetkisi ve diğer kanunlar (m. 22–24)
+
+- **m. 22:** Bu kanundaki görev ve yetkilerin kullanılması için en büyük mülki amirlerin vereceği emirleri **İçişleri Bakanı da doğrudan** verebilir.
+- **m. 23:** Genel ve özel kanunlarla polise verilen, PVSK'da yazılı olmayan görev ve yetkiler **saklıdır**; yani PVSK polisin yetkilerini tek başına sınırlamaz.
+- **m. 24:** Özel zabıta teşkilatı olan işlerde, o teşkilattan memur **bulunmayan yerlerde** polis bunlara ait **inzibati işlemleri** yapmaya yetkilidir. Örneğin orman muhafaza memuru bulunmayan bir yerde orman suçuna ilk müdahaleyi polis yapar.
+
+### Oyun, temsil ve gösteriler (ek m. 1)
+
+Umumi veya umuma açık yerler ile umuma açık yer niteliğindeki ulaşım araçlarında kişi ve topluluklar, mahallin en büyük mülki amirine **en az 48 saat önce yazılı bildirimde** bulunarak oyun, temsil ve gösteri düzenleyebilir. Bildirimde oyuna katılan yönetici ve diğer kişilerin kimlik, adres ve uyrukları belirtilir. Devletin ülkesi ve milletiyle bölünmez bütünlüğüne, anayasal düzene veya genel ahlaka aykırı olduğu tespit edilenler için mülki amir **derhâl suç duyurusunda** bulunur. Bu düzen de 2911 sayılı Kanundaki gibi **izne değil bildirime** dayanır.
+
+### Adresten ayrılmama yükümlülüğü (ek m. 3)
+
+Polis; Devletin bütünlüğü, genel güvenliği ve anayasal düzen ile **kaçakçılık ve uyuşturucu** suçlarına ilişkin soruşturmalarda ifadesine başvurulacak kişilerden ve **kimlik tespiti** yapılıncaya kadar ilgililerden, tespit edilmiş **ikametgâh veya iş adreslerinden ayrılmamalarını yazılı olarak** isteyebilir. Yeni adreslerini bildirmeleri şartıyla ayrılmalarına **mahallin en büyük mülki amirinin yazılı emriyle** izin verilir.
+
+### Her polisin suça el koyma görevi (ek m. 4)
+
+Polis, görevli olduğu mülki sınırlar içinde **hizmet branşı, yeri ve zamanına bakılmaksızın** bir suçla karşılaştığında suça el koymak, önlemek, şüpheli ve delilleri tespit ve muhafaza ederek **yetkili zabıtaya teslim etmekle** görevli ve yetkilidir. Bu şekilde müdahale eden polise karşı işlenen suçlar **görevli memura karşı**, müdahale eden polisin işlediği suçlar da **görevli memurun işlediği** suç sayılır. Yani izinli veya başka branşta çalışan polis de karşılaştığı suçta görevlidir.
+
+### Merkezden ve iller arası ekipler (ek m. 5)
+
+Genel güvenlik, kaçakçılık ve uyuşturucuyla ilgili önemli olayları takip etmek için İçişleri Bakanlığı doğrudan ya da valinin talebiyle **merkez ekipleri** görevlendirebilir; soruşturma başka illere uzanırsa valilikler **iller arası ekip** görevlendirebilir. Bu ekiplerin yetkileri **polis bölgesi sınırlarıyla bağlı değildir**; ancak görev yaptıkları yerin **en büyük mülki amirine bilgi vermek** zorunda ve ona karşı da sorumludurlar. Genel ve özel kolluk bu ekiplere her türlü yardımı yapmakla yükümlüdür.
+
+### Silah kullanan polis hakkında soruşturma ve muhbir ödülü (ek m. 9)
+
+Önleyici, caydırıcı ve koruyucu kolluk görevi sırasında silah kullanmak zorunda kalan polis hakkında cezai sorumluluk yönünden **memur yargılaması usulüne** göre işlem yapılır; **adli** bir görevi yerine getirirken silah kullanan polis hakkındaki soruşturmayı ise **bizzat Cumhuriyet savcısı** yürütür. Hakkında dava açılan polis **duruşmadan vareste** tutulabilir ve İçişleri Bakanlığınca uygun görülürse avukatlık ücreti EGM bütçesinden karşılanır. İlanla aranan şüpheli ve hükümlülerin yerini bildirip yakalanmasına yardım edenlere **para ödülü** verilebilir; ödül alanların kimliği **rızaları olmadıkça açıklanamaz**.
+
+:::ornek
+Gece saat 01.30'da bir apartman dairesinden yüksek sesli müzik geldiğine dair ihbar alınır. Ekip, dairede izinli bir düğün ya da balo olmadığını, ev sahibinin uyarıya rağmen müziği kısmadığını tespit eder. Ekibin işlemi bakımından hangisi doğrudur?
+
+A) Gece gürültüsü yalnız belediye zabıtasının görevidir; polis işlem yapamaz.
+B) Polis gürültüyü men eder; uymayan kişiye Kabahatler Kanunu m. 36'ya göre idari para cezası verilebilir ve bu cezaya kolluk karar verebilir.
+C) Fiil TCK'da suç olduğundan kişi gözaltına alınır.
+D) İşlem için önce Cumhuriyet savcısından yazılı emir alınmalıdır.
+E) Saat 24.00'ten sonraki gürültü için yalnız mülki amir ceza verebilir.
+---
+**Cevap: B.** PVSK m. 14'e göre saat 24.00'ten sonra çevrenin huzurunu bozan gürültü polisçe men edilir. Bugün fiilin yaptırımı Kabahatler Kanunu m. 36'daki idari para cezasıdır ve bu cezaya kolluk veya belediye zabıtası karar verir. Fiil suç olmadığından gözaltı ve savcı emri söz konusu değildir.
+:::
+
+:::dikkat Ek m. 4 ile CMK'yı karıştırmayın
+Ek m. 4, polisin **hangi branşta olursa olsun** karşılaştığı suça el koyma görevini düzenler; el koyduktan sonra şüpheli ve deliller **yetkili zabıtaya teslim edilir** ve soruşturma CMK hükümlerine göre savcının emriyle yürür. "Benim branşım değil" diyerek müdahale etmemek görevi ihmal anlamına gelebilir.
+:::
+
+## 10. Çözümlü Örnekler
 
 :::ornek Örnek 1 — Amirin emri
 Bir komiser, kanuna aykırı gördüğü bir emri alan polis memuruna emrini yazılı olarak yeniliyor. Emrin konusu suç değildir. PVSK m. 2'ye göre hangisi doğrudur?
@@ -335,7 +397,7 @@ E) Kararı yalnız Emniyet Genel Müdürü verebilir.
 Doğru cevap **C**. M. 13/A'ya göre tedbir en çok bir ay için verilir, bir defa bir ay uzatılabilir; mülki amirin kararı derhal mahkemeye sunulur ve mahkeme en geç yirmi dört saatte karar verir.
 :::
 
-## 10. Özet Tablo
+## 11. Özet Tablo
 
 | Madde | Konu | Kilit bilgi |
 |---|---|---|
@@ -353,7 +415,7 @@ Doğru cevap **C**. M. 13/A'ya göre tedbir en çok bir ay için verilir, bir de
 | Ek 6 | Adli görev, teşhis | Savcıya derhal bildirim; tek fotoğrafla teşhis yasak |
 | Ek 7 | İstihbarat | Ankara ağır ceza üyesi; en fazla 3 ay |
 
-## 11. Sınava Hazırlık: Soru Tipleri ve Stratejiler
+## 12. Sınava Hazırlık: Soru Tipleri ve Stratejiler
 
 - **Madde-kavram eşleştirme:** Durdurma 4/A, parmak izi 5, önleme araması 9, yakalama 13, zor ve silah 16 numaralarını ezberleyin; seçeneklerde madde numarası sık verilir.
 - **"Hangisi değildir" soruları:** Durdurma amaçları, parmak izi alınacak kişiler ve önleme araması yerleri listelerinden biri dışarıda bırakılarak sorulur. Listeleri gruplayarak öğrenin.

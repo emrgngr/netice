@@ -189,7 +189,46 @@ E) Engel, içerik sağlayıcı para cezası ödeyince kalkar.
 **Cevap: B.** m. 8/7'ye göre soruşturma sonucunda **kovuşturmaya yer olmadığı kararı** verilmesi hâlinde içeriğin çıkarılması ve/veya erişimin engellenmesi kararı **kendiliğinden hükümsüz kalır**; Cumhuriyet savcısı internet adresini belirterek KYOK kararının bir örneğini **Başkanlığa** gönderir. Kovuşturmada **beraat** hâlinde de aynı sonuç doğar (m. 8/8).
 :::
 
-## 6. Sınav Stratejisi
+## 6. Başkanlığın Görevleri ve Kolluk ile Koordinasyon (m. 10–11)
+
+7590 sayılı Kanun'la (2026) Kanun'daki "Başkanlık" ifadesi **Siber Güvenlik Başkanlığını** ifade eder hâle gelmiştir; m. 10/1'e göre Kanun'la verilen görevler **Başkanlık** tarafından yerine getirilir. Aynı Kanun, m. 10'un üçüncü ve beşinci fıkralarını **yürürlükten kaldırmıştır**; bu nedenle eski kaynaklarda bu fıkralara dayandırılan açıklamalar güncel değildir.
+
+### Görev ve yetkiler (m. 10/4)
+
+Kanunlarla verilen diğer yetkiler saklı kalmak üzere Başkanlığın bu Kanun kapsamındaki görevleri şunlardır:
+
+- **(a) Koordinasyon:** Bakanlıklar, **kolluk kuvvetleri**, ilgili kamu kurumları, içerik, yer ve erişim sağlayıcılar ve ilgili sivil toplum kuruluşları arasında koordinasyon oluşturarak, Kanun kapsamındaki suçları oluşturan içerikli yayınları **önlemeye**, internetin güvenli kullanımını sağlamaya ve bilişim bilincini geliştirmeye yönelik çalışmalar yapmak; gerektiğinde **çalışma kurulları** oluşturmak.
+- **(b) İzleme ve tedbir:** Yayın içeriklerini **izleyerek** Kanun kapsamındaki suçların işlendiğinin tespiti hâlinde erişimin engellenmesine yönelik tedbirleri almak.
+- **(c)** İzlemenin hangi seviye, zaman ve şekilde yapılacağını belirlemek.
+- **(ç)** İşletmecilerin yetkilendirmesinde ve **mülki idare amirlerince ticari amaçlı toplu kullanım sağlayıcılara** (internet kafe vb.) verilecek izin belgelerinde kullanılacak **filtreleme ve bloke etme** sistemlerinin esaslarını belirlemek.
+- **(d) İhbar merkezi:** m. 8 ve m. 8/A'daki suçların önlenmesi için **izleme ve bilgi ihbar merkezi** dâhil teknik altyapıyı kurmak ve işletmek.
+- **(e)** Filtreleme, perdeleme ve izleme için donanım ve yazılımın asgari kriterlerini belirlemek.
+- **(f)** Uluslararası kurum ve kuruluşlarla iş birliği ve koordinasyon sağlamak.
+- **(g) Kolluğa yardım:** m. 8/1'deki katalog suçların internette işlenmesini konu alan her türlü temsilî görüntü, yazı veya ses içeren ürünlerin tanıtımı, ülkeye sokulması, bulundurulması, kiraya verilmesi veya satışının önlenmesi için **yetkili ve görevli kolluk kuvvetleri ile soruşturma mercilerine**, teknik imkânları dâhilinde **her türlü yardımda bulunmak** ve koordinasyonu sağlamak.
+
+Başkanlık ayrıca içerik, yer ve erişim sağlayıcılarla koordinasyon sağlar, tedbirlerin aldırılması için faaliyet yürütür (m. 10/6; 7545 s. K., 2025) ve araştırma-geliştirme merkezleri kurabilir (m. 10/7). Kanun'un uygulamasına ilişkin esas ve usuller **Cumhurbaşkanınca çıkarılan yönetmeliklerle** düzenlenir (m. 11).
+
+### Kolluk–Başkanlık iş bölümü
+
+Uygulamada iş bölümü şöyledir: **Kolluk** (EGM Siber Suçlarla Mücadele Daire Başkanlığı ve il birimleri, JGK siber birimleri) suçu araştırır, faili tespit eder ve delili toplar; **savcılık ve hâkim** adli tedbirlere karar verir; **Başkanlık** ise idari tedbiri uygular, erişim sağlayıcılara kararları iletir ve teknik destek sağlar. Kolluğun **kendi başına erişim engeli kararı verme yetkisi yoktur**; m. 8/A'daki acil durumlarda karar **Cumhurbaşkanlığı veya ilgili bakanlıkların talebi** üzerine **Başkan** tarafından verilir.
+
+:::dikkat
+**Erişim engeli talep edilmeden önce delil sabitlenmelidir.** Erişim engeli veya içeriğin çıkarılması uygulandıktan sonra içerik görünmez olur. Bu nedenle kolluk, ihbar edilen içeriği önce **tarih-saat damgalı ekran görüntüsü, URL ve kaynak kodu** ile tespit tutanağına bağlamalı, gerekirse savcılık aracılığıyla yer sağlayıcıdan içerik ve trafik bilgisini istemeli, ancak bundan sonra erişim engeli sürecini başlatmalıdır. Sırayı tersine çevirmek, sık yapılan masa hatalarından biridir.
+:::
+
+:::ornek Örnek 6 — Kolluğa teknik destek
+Bir il emniyet müdürlüğü siber birimi, çocukların cinsel istismarı içerikli görüntülerin satıldığı bir internet sitesini tespit etmiştir. 5651 sayılı Kanun m. 10/4'e göre Başkanlığın bu soruşturmadaki rolü hakkında hangisi doğrudur?
+
+A) Başkanlık soruşturmayı devralır ve kolluk görevden çekilir
+B) Başkanlık, katalog suç içerikli ürünlerin satışının önlenmesi için yetkili kolluk ve soruşturma mercilerine teknik imkânları dâhilinde her türlü yardımda bulunur ve koordinasyonu sağlar
+C) Başkanlık yalnızca idari para cezası verebilir
+D) Başkanlığın kolluğa yardım etme görevi yoktur
+E) Kolluk, Başkanlık onayı olmadan delil toplayamaz
+---
+**Çözüm:** m. 10/4-g'ye göre Başkanlık, m. 8/1'deki katalog suçlara (çocukların cinsel istismarı dâhil) ilişkin ürünlerin satışı ve dağıtımının önlenmesi için **yetkili ve görevli kolluk kuvvetleri ile soruşturma mercilerine** teknik imkânları dâhilinde **her türlü yardımda bulunur ve koordinasyonu sağlar**. Soruşturma savcılığın yönetiminde kolluk tarafından yürütülür; Başkanlık ayrıca m. 8 uyarınca erişimin engellenmesi tedbirini uygular. **Doğru cevap: B.**
+:::
+
+## 7. Sınav Stratejisi
 
 - **Aktör soruları**: üreten içerik sağlayıcı, barındıran yer sağlayıcı, bağlayan erişim sağlayıcı, ortak internet sunan toplu kullanım sağlayıcı (internet kafe), paylaşım platformu sosyal ağ sağlayıcı.
 - **Sayılar**: trafik bilgisi yer sağlayıcıda 1–2 yıl, erişim sağlayıcıda 6 ay–2 yıl; faaliyete son verme bildirimi 3 ay önce; internet kafe izin bilgileri 30 gün içinde Başkanlığa; faaliyet durdurma 3 gün; karar uygulaması 4 saat; savcı kararı 24 + 24 saat; 8/A ve 9/A'da 24 saat onaya sunma, 48 saat hâkim kararı; adli para cezası 500–3.000 gün; sosyal ağ temsilcisi için 1 milyon, tam yetkili temsilci için 10 milyon günlük erişim.

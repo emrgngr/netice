@@ -241,7 +241,94 @@ E) Yalnız istifası kabul edilmez.
 **Cevap: B.** m. 15/10'a göre **ilk derece amirlik eğitimi** alanlar **6 yıl** mecburi hizmetle yükümlüdür; m. 15/11'e göre süre içinde istifa edenler yükümlülük süresinin **eksik kısmıyla orantılı** öğretim masraflarını **yasal faiziyle** tazminat olarak öder. Masrafın tamamı (C) veya iki katı (D) değil, eksik süreyle orantılı kısmı ödenir.
 :::
 
-## 7. Sınav Stratejisi
+## 7. Öğretim Elemanları, Enstitüler, Denetim ve Döner Sermaye (m. 22–29)
+
+Polis Akademisi sınavlarında ve Akademi'de görev alacak amirlerin bilmesi gereken bu bölüm, Akademi'nin **kimlerle ders verdiğini**, **lisansüstü eğitimin nasıl örgütlendiğini** ve **kimin denetlediğini** düzenler. Bu hükümler, Akademi'nin hem bir yükseköğretim kurumu (2547 ve 2914 sayılı kanunlara bağlılık) hem de bir emniyet teşkilatı birimi (3201 sayılı Kanun'a bağlılık) olmasından doğan çift karakteri en açık biçimde gösterir.
+
+### Öğretim elemanları (m. 22–23)
+
+m. 22'ye göre Akademi'de öğretim elemanı olarak görevlendirilebilecek personel şunlardır:
+
+- **(a)** 3201 sayılı Kanun m. 13'te **üç ile dokuzuncu meslek derecesi** arasında sayılan emniyet hizmetleri sınıfı mensupları (meslek mensubu öğretim görevlileri),
+- **(b)** Akademi kadrosuna atanacak öğretim elemanları (kadrolu öğretim elemanları),
+- **(c)** İhtiyaç hâlinde **sözleşmeli veya ek ders ücretli** olarak görevlendirilen üniversite öğretim üyeleri ve yardımcıları, yükseköğrenim görmüş meslek mensupları, diğer kamu görevlileri ve okutacakları ders konusunda **uzman serbest meslek sahipleri**.
+
+Akademi'deki öğretim elemanları, kendi istekleri ve **Başkanın onayıyla** başka Türk veya yabancı yükseköğretim kurumlarında ek ders verebilir; gerekli hâllerde **Başkanın teklifi, Genel Müdürün görüşü ve Bakanın onayıyla** Akademi'yi oluşturan diğer kuruluş ve birimlerde de görevlendirilebilir (6638 s. K., 2015).
+
+Öğretim elemanlarının görevleri: eğitim-öğretim ve uygulamalı çalışmalar yapmak, proje ve seminer yönetmek, **bilimsel araştırma ve yayın** yapmak, anabilim dalı başkanının programına göre öğrencilere **rehberlik** etmek ve yetkili organların verdiği diğer görevleri yerine getirmektir.
+
+**Yabancı uyruklu öğretim elemanları** (m. 23), Akademi'nin ihtiyacı, **Genel Müdürün teklifi**, Maliye (Hazine ve Maliye) Bakanlığının olumlu görüşü ve **Bakanın onayıyla sözleşmeli** olarak çalıştırılabilir.
+
+### Bilimsel faaliyet raporları (m. 24)
+
+Her öğretim dönemi sonunda **anabilim dalı başkanları**, dönemin eğitim-öğretim ve araştırma faaliyetleri ile gelecek yılın çalışma planını gösteren raporu **bölüm başkanı aracılığıyla dekana**, dekan da görüşünü ekleyerek **Başkana** sunar. Başkan gereken tedbirleri alır ve görüşlerini Genel Müdürlüğe bildirir. Her öğretim elemanı araştırma, yayın, ders ve seminer listesi ile kongre tebliğlerinin **ikişer örneğini** dekana sunmak zorundadır. Yayınlar Akademi ve Genel Müdürlükte arşivlenir, bir nüshası **YÖK Dokümantasyon Merkezine** gönderilir.
+
+### Hak ve yükümlülükler (m. 25)
+
+| Statü | Uygulanacak hükümler |
+|---|---|
+| **Öğretim görevlisi olarak görevlendirilen meslek mensupları** | Rütbelerine göre **Emniyet Teşkilatı mevzuatı**; il emniyet teşkilatındaki emsallerinin yan ödeme, tazminat ve fazla çalışma haklarından aynen yararlanırlar. **Genel Müdürlüğün izniyle** bilimsel ve mesleki yayın yapabilir, toplantılara katılabilir, ideolojik, yıkıcı ve bölücü nitelikte olmayan yazı yazabilirler. |
+| **Kadrolu öğretim elemanları** | **Genel Müdürün teklifi, Bakanın onayıyla** atanır; görev süreleri, özlük hakları, akademik unvan, emeklilik ve izinlerde **2547 ve 2914** sayılı kanunlar, diğer konularda **3201** sayılı Kanun uygulanır. |
+| **Yöneticiler ve emniyet hizmetleri sınıfından öğretim elemanları** (Başkan, yardımcıları, enstitü sekreteri, bölüm başkanları, PMYO ve eğitim merkezi müdürleri vb.) | Aldıkları **emniyet hizmetleri tazminatının**, kadrolu öğretim elemanları ise **üniversite ödeneğinin %30'u** oranında ayrıca ödeme alır; bu ödemeden yalnızca damga vergisi kesilir (m. 25/c). |
+| **Ek ders ücretliler** | Kendi statülerinin hak ve yükümlülüklerini taşır; okuttukları ders sayısına göre ek ders ücreti alırlar (m. 25/d). |
+
+:::dikkat
+**Meslek mensubu öğretim görevlisi hâlâ polistir.** Genel Müdür, öğretim elemanları hakkında gerekli gördüğünde **ek sicil** düzenleyebilir ve bu sicil bütün değerlendirmelerde esas alınır (m. 25/e). Akademi'de ders veren bir emniyet müdürü veya başkomiser, rütbesine göre Emniyet Teşkilatı mevzuatına tabidir: disiplin, terfi ve özlük konularında 3201 ve 7068 sayılı kanunlar uygulanır; yayın ve toplantı faaliyetleri için **Genel Müdürlük izni** gerekir. Kadrolu (akademik) öğretim elemanlarında ise özlük ve unvan konuları **2547/2914** sayılı kanunlara göre yürür. Sınavda iki statünün karıştırılması sık yapılan hatadır.
+:::
+
+### Enstitüler ve lisansüstü eğitim (m. 26–27)
+
+Akademi, 2547 sayılı Kanun'daki esaslara göre yurt içinde ve dışında **öğretim elemanı yetiştirebilir**. Bu amaçla Başkan, **Bilimsel Denetleme Kurulunun görüşünü** alarak **lisansüstü** eğitim yapacak **enstitüler** kurar. Enstitünün organları:
+
+- **Enstitü müdürü:** Enstitüdeki tüm idari ve bilimsel faaliyetlerin yönetim, gözetim ve denetiminden **Başkana karşı** sorumludur; yokluğunda uygun göreceği bir müdür yardımcısı vekâlet eder.
+- **Enstitü kurulu:** Müdürün başkanlığında müdür yardımcıları ve enstitüde ders veren öğretim üyelerinin kendi aralarından **üç yıl** için seçeceği **üç üyeden** oluşur.
+- **Enstitü yönetim kurulu:** Müdürün başkanlığında müdür yardımcıları, **enstitü sekreteri** ve müdürün göstereceği **altı aday** arasından enstitü kurulunca **üç yıl** için seçilen **üç öğretim üyesinden** oluşur.
+
+Enstitü kurulu ve yönetim kurulu, fakülte öğretim kurulu ile fakülte yönetim kurulunun görevlerini enstitü için yerine getirir. **Enstitü sekreteri**, idari personel ve öğrenci işlerinin yönetim ve denetiminden enstitü müdürüne karşı sorumludur (m. 27).
+
+### Denetim, sosyal hizmetler ve döner sermaye (m. 28–29)
+
+Akademi, **Bakanlık ve Genel Müdürlük denetim elemanlarınca** mesleki eğitim, idari ve mali yönden **yılda en az bir defa** denetlenir. **Bilimsel denetim** ise 2547 sayılı Kanun uyarınca **Yükseköğretim Kurulu** tarafından yapılır (m. 28/1). Başkanlık, öğrencilerin beden ve ruh sağlığı, iaşe, barınma, dinlenme, muayene-tedavi, spor ve sosyal ihtiyaçları için gereken tedbirleri alır; öğrencilerin kişisel ve ailevi sorunları için **rehberlik ve psikolojik danışma merkezleri** kurulur.
+
+İlgili bölümlerin isteği, **Eğitim ve Öğretim Yüksek Kurulunun önerisi**, Başkanın olumlu görüşü ve **Genel Müdürün onayıyla** döner sermaye işletmesi kurulabilir (m. 29). Döner sermaye gelirlerinden tahsil edilen kısmın **en az %15'i** Akademi'nin mal-hizmet alımı, bakım-onarım ve inşaat ihtiyaçları için kullanılır; bu oranı **%75'e kadar** artırmaya **Akademi Yönetim Kurulu** yetkilidir. Gelirlerin **en az %5'i** bilimsel araştırma projelerinin finansmanına ayrılır.
+
+:::ornek Örnek 6 — Denetimin ikili yapısı
+Polis Akademisi'nde bir enstitünün yüksek lisans programlarının bilimsel niteliği ile aynı enstitünün harcamalarının denetimi söz konusudur. 4652 sayılı Kanun m. 28'e göre bu denetimleri kim yapar?
+
+A) Her ikisini de Yükseköğretim Kurulu yapar
+B) Her ikisini de Emniyet Genel Müdürlüğü denetim elemanları yapar
+C) Bilimsel denetimi Yükseköğretim Kurulu; idari ve mali denetimi Bakanlık ve Genel Müdürlük denetim elemanları yapar
+D) Bilimsel denetimi Bilimsel Denetleme Kurulu; mali denetimi Sayıştay yapar
+E) Her ikisini de Akademi Yönetim Kurulu yapar
+---
+**Çözüm:** m. 28/1'e göre Akademi, **mesleki eğitim, idari ve mali** yönden **Bakanlık ve Genel Müdürlük** denetim elemanlarınca **yılda en az bir kez** denetlenir; **bilimsel denetim** ise 2547 sayılı Kanun uyarınca **YÖK** tarafından yapılır. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 7 — Öğretim elemanı statüsü
+Akademi'de öğretim görevlisi olarak görevlendirilen bir emniyet amiri, ulusal bir dergide mesleki bir makale yayımlamak istemektedir. 4652 sayılı Kanun'a göre hangisi doğrudur?
+
+A) Akademik özgürlük gereği hiçbir izin gerekmez
+B) Genel Müdürlüğün izniyle bilimsel ve mesleki konularda yayın yapabilir
+C) Yalnızca YÖK izniyle yayın yapabilir
+D) Meslek mensubu öğretim görevlileri yayın yapamaz
+E) Bakanın onayı ve Cumhurbaşkanlığı izni gerekir
+---
+**Çözüm:** m. 25/a'ya göre öğretim görevlisi olarak görevlendirilen meslek mensupları, rütbelerine göre Emniyet Teşkilatı mevzuatına tabidir ve **Genel Müdürlüğün izniyle** bilimsel ve mesleki konularda yayın yapabilir, toplantılara katılabilir, tebliğ sunabilir. **Doğru cevap: B.**
+:::
+
+:::ornek Örnek 8 — Enstitü yönetim kurulu
+Polis Akademisi'ndeki bir enstitünün yönetim kurulunun seçimli üyeleri hakkında hangisi doğrudur?
+
+A) Başkanın atadığı beş öğretim üyesi, süre sınırı yok
+B) Müdürün göstereceği altı aday arasından enstitü kurulunca üç yıl için seçilen üç öğretim üyesi
+C) Öğrencilerin seçtiği iki temsilci
+D) Genel Müdürün atadığı dört emniyet amiri
+E) Fakülte yönetim kurulunun seçtiği iki üye, dört yıl için
+---
+**Çözüm:** m. 26'ya göre enstitü yönetim kurulu; müdür, müdür yardımcıları, **enstitü sekreteri** ve müdürün göstereceği **altı aday** arasından **enstitü kurulunca üç yıl** için seçilen **üç öğretim üyesinden** oluşur. **Doğru cevap: B.**
+:::
+
+## 8. Sınav Stratejisi
 
 - Polis Akademisi: **Polis Teşkilatının en yüksek öğretim kurumu**, **bilimsel özerk**; fakülte, enstitü, PMYO; program koordinasyonu **EGM**.
 - Atamalar: Başkan **4 yıl**; dekan **3 profesör arasından YÖK**, **3 yıl**; PMYO müdürü **birinci sınıf emniyet müdürü**, **3 yıl**; bölüm başkanı **en çok 3 yıl**; anabilim dalı başkanı **2 yıl** (seçim).
