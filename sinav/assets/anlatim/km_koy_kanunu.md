@@ -121,7 +121,7 @@ E) Bir sonraki ayın onuncu gününe kadar nüfus memuruna bildirmek
 
 ### Köy işleri (m. 37)
 
-Muhtar; köylünün zorunlu işlerini (m. 13: su birikintilerini kurutmak, içme suyunu kapalı yoldan getirmek, kuyu ağızlarını kapatmak gibi) ihtiyar meclisiyle görüşerek yaptırır, isteğe bağlı işler (m. 14: yolları taşla döşemek, ahırları odalardan ayırmak gibi) için köylüye **öğüt verir**, köylüyü işe çağırır, köy işleri için parayı toplar ve harcar. Köy işlerinin çoğu bütün köylünün katıldığı **imece** ile yapılır (m. 15).
+Muhtar; köylünün zorunlu işlerini (m. 13: su birikintilerini kurutmak, içme suyunu kapalı yoldan getirmek, kuyu ağızlarına bilezik yapıp etrafını harçlı döşemeyle çevirmek, evlerde odalarla ahırları bir duvarla ayırmak gibi) ihtiyar meclisiyle görüşerek yaptırır, isteğe bağlı işler (m. 14: yolları taşla döşemek, ahırları odalardan ayrı bir yere yapmak gibi) için köylüye **öğüt verir**, köylüyü işe çağırır, köy işleri için parayı toplar ve harcar. Köy işlerinin çoğu bütün köylünün katıldığı **imece** ile yapılır (m. 15).
 
 ### Muhtarın korunması ve denetimi (m. 38–41)
 
@@ -176,14 +176,14 @@ Korucu yalnız şu hâllerde silah kullanabilir:
 Bu hâller dışında silah kullanan korucu **ceza görür**. Silah kullanmak zorunda kalsa bile korucu **mümkün olduğunca öldürmeden, yaralayarak** yakalamaya dikkat eder. Bu düzenleme, 2559 sayılı Polis Vazife ve Selahiyet Kanunu'ndaki **orantılılık** ve **kademeli güç kullanma** ilkesinin köy korucusu için öngörülmüş erken bir örneğidir.
 
 :::ornek Örnek 4 — Korucu sayısı
-Nüfusu 2.000 olan bir köyde Köy Kanunu'na göre en az kaç korucu bulunmalıdır?
+Nüfusu 1.500 olan bir köyde Köy Kanunu'na göre en az kaç korucu bulunmalıdır?
 A) 1
 B) 2
 C) 3
 D) 4
 E) 5
 ---
-**Cevap: C.** m. 69'a göre her köyde **en az bir** korucu bulunur; nüfusu **1.000'den yukarı** köylerde **her 500 kişiye** bir korucu daha tutulur. 2.000 nüfuslu köyde 1.000'i aşan kısım 1.000 kişidir; bu da 1.000 ÷ 500 = **2** ek korucu demektir. Toplam: 1 + 2 = **3** korucu.
+**Cevap: B.** m. 69'a göre her köyde **en az bir** korucu bulunur; nüfusu **1.000'den yukarı** köylerde **her 500 kişiye** bir korucu daha tutulur. 1.500 nüfuslu köyde 1.000'i aşan kısım 500 kişidir; bu da 500 ÷ 500 = **1** ek korucu demektir. Toplam: 1 + 1 = **2** korucu. (Nüfusu 2.000 ve üzeri olan yerleşim m. 1'e göre köy değil kasaba sayılacağından örnekte 2.000'in altında bir nüfus esas alınmıştır.)
 :::
 
 ### Yasaklar ve yaptırımlar (m. 80–82)

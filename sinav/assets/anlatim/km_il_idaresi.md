@@ -60,14 +60,14 @@ E) İl sınırlarının değiştirilmesi
 - Bakanlıklar il genel idaresine ait işleri **doğrudan valiliklere** yazar; valilikler de bakanlıklarla doğrudan yazışır.
 - Kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuatın **ilanını ve uygulanmasını** sağlar; bunun için **genel emirler** çıkarabilir ve ilan eder.
 - Adli ve askerî teşkilat dışındaki **bütün devlet daire ve kurumlarını**, **özel iş yerlerini**, il özel idaresi, **belediye ve köy idarelerini** denetler ve teftiş eder.
-- İlin her yönden genel idaresini ve gidişini düzenler; ilde teşkilatı bulunmayan bir işi en yakın ilgili daireye gördürebilir.
+- İlin her yönden genel idaresini ve gidişini düzenler (m. 9/E); ilde teşkilatı veya görevli memuru bulunmayan işlerin yürütülmesini, bu işlerin görülmesiyle yakın ilgisi bulunan herhangi bir idare şube veya daire başkanından isteyebilir; bu suretle verilen işlerin yapılması zorunludur (m. 9/F).
 - **Cumhuriyet Bayramında** ildeki resmî törenlere başkanlık eder ve tebrikleri kabul eder.
 - Ceza infaz kurumlarının **muhafazasını** ve **Cumhuriyet savcısı ile birlikte** hükümlü ve tutukluların **sağlık şartlarını** gözetim ve denetimi altında bulundurur (m. 10/B).
 - Yabancıların hukuki durumları ve deniz, kara, hava ticaretini ilgilendiren işlerde **konsolosluklarla** yazışır, onların başvuru ve ziyaretlerini kabul eder (m. 12).
 
 ### Amirlik, disiplin ve sicil (m. 13–20)
 
-Vali, adli ve askerî daireler hariç bakanlıkların il teşkilatında çalışan bütün memurların **en büyük amiridir** (m. 13). Bu sıfatla memurların çalışmalarını gözetir, teşkilatın işleyişini denetler ve savunmalarını aldıktan sonra **uyarma, kınama ve beş güne kadar aylıktan kesme** cezası verir. Daha ağır cezalar için yetkili disiplin kurullarına teklifte bulunur; bu kurullar teklifi incelemek ve karara bağlamak zorundadır. **Valilerce resen verilen cezalar kesindir** ve tebliğden itibaren sicile işlenir. Vali, tayini merkeze ait memurlara acele hâllerde **15 güne kadar** izin verebilir.
+Vali, adli ve askerî daireler hariç bakanlıkların il teşkilatında çalışan bütün memurların **en büyük amiridir** (m. 13). Bu sıfatla memurların çalışmalarını gözetir, teşkilatın işleyişini denetler ve savunmalarını aldıktan sonra **uyarma, kınama ve beş güne kadar aylıktan kesme** cezası verir. Daha ağır cezalar için yetkili disiplin kurullarına teklifte bulunur; bu kurullar teklifi incelemek ve karara bağlamak zorundadır. **Valilerce resen verilen cezalar kesindir** ve tebliğden itibaren sicile işlenir. Vali, tayini merkeze ait memurlara acele hâllerde **15 güne kadar** izin verebilir. Resmî mevzuat metnindeki dipnota göre Danıştay 5. Dairesinin 30/6/1977 tarihli ve E. 1974/5278, K. 1977/3905 sayılı kararında, m. 13'teki bu bent hükmünün 657 sayılı Kanun'un değişik 237/b maddesi gereğince 30/11/1970 tarihinden itibaren uygulanma imkânını kaybettiği belirtilmiştir; kaymakamın disiplin yetkisini düzenleyen m. 31/I için de aynı dipnota atıf yapılmaktadır.
 
 Vali denetimleri sırasında iş başında kalmasında sakınca gördüğü memura **sorumluluğu altında işten el çektirebilir** ve durumu ait olduğu makama derhâl bildirir (m. 16). Denetimi altında bulunmayan dairelerde öğrendiği yolsuzlukları ilgili makamlara bildirir (m. 17).
 

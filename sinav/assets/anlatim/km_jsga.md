@@ -198,7 +198,7 @@ Akademi Öğrenci Disiplin Kurulunun **çıkarma cezası** gerektiren kararları
 
 ### Yatay ve dikey geçiş (m. 27/4, 31–32)
 
-Öğrenciler **başka eğitim kurumlarına yatay veya dikey geçiş yapamaz**. Ancak **Meslek Yüksekokulundan Fakülteye**, Senatonun belirlediği kontenjan ve koşullarla, **astsubay nasbedilmeden** öğrenci olarak **dikey geçiş** yapılabilir; geçen öğrenciler Fakülte öğrencileriyle aynı haklara sahip olur ve MYO'da aldıkları dersler için muafiyet isteyebilir (bir yarıyılda en fazla 50 AKTS). Dikey geçiş dışında ders muafiyeti talep edilemez.
+Öğrenciler **başka eğitim kurumlarına yatay veya dikey geçiş yapamaz**. Ancak **Meslek Yüksekokulundan Fakülteye**, Senatonun belirlediği kontenjan ve koşullarla, **astsubay nasbedilmeden** öğrenci olarak **dikey geçiş** yapılabilir; geçen öğrenciler Fakülte öğrencileriyle aynı haklara sahip olur ve MYO'da aldıkları dersler için muafiyet isteyebilir. Muafiyetle geçen öğrenci ilgili kurulca belirlenen yarıyıldan başlar; ilk yılında alt yıllarda almadığı dersleri alabilir, ancak bu derslerin toplam kredisi **50 AKTS'yi** geçemez. Dikey geçiş dışında ders muafiyeti talep edilemez.
 
 ### İzinler (m. 34–35)
 
