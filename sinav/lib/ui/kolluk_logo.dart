@@ -44,7 +44,10 @@ class KollukLogo extends StatelessWidget {
   Widget build(BuildContext context) => CustomPaint(size: Size.square(size), painter: _LogoPainter(stil));
 }
 
-/// Yatay logo: işaret + "Netice" + altında aralıklı "KOLLUK".
+/// Yatay logo: işaret + "Netice" + altında altın sarısı "KOLLUK".
+/// KOLLUK, N harfinin altından başlar ve "Netice" genişliğine tam oturur
+/// (kullanıcı kararı 2026-12-15, seçenek C · Büyük KOLLUK). Renk sitedeki
+/// altın sarısı; açık zeminde okunsun diye koyu altın.
 class KollukLockup extends StatelessWidget {
   final double height;
   final KollukLogoStil stil;
@@ -55,19 +58,40 @@ class KollukLockup extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final ink = onDark ? Colors.white : (Theme.of(context).brightness == Brightness.dark ? Colors.white : const Color(0xFF0F1B3D));
+    final dark = onDark || Theme.of(context).brightness == Brightness.dark;
+    final ink = dark ? Colors.white : const Color(0xFF0F1B3D);
+    final base = DefaultTextStyle.of(context).style;
+    final ust = base.merge(TextStyle(fontSize: height * .5, height: 1, fontWeight: FontWeight.w800, color: ink, letterSpacing: -.5));
+    final alt = base.merge(TextStyle(fontSize: height * .31, height: 1, fontWeight: FontWeight.w900, color: dark ? kollukAltin : kollukAltinKoyu));
+    final scale = MediaQuery.textScalerOf(context);
+    final tp = TextPainter(text: TextSpan(text: 'Netice', style: ust), textDirection: TextDirection.ltr, textScaler: scale)..layout();
+    final kp = TextPainter(text: TextSpan(text: 'KOLLUK', style: alt), textDirection: TextDirection.ltr, textScaler: scale)..layout();
+    final w = math.max(tp.width, kp.width);
+    tp.dispose();
+    kp.dispose();
     return Row(mainAxisSize: MainAxisSize.min, children: [
       KollukLogo(size: height, stil: stil),
       SizedBox(width: height * .26),
       Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text('Netice', style: TextStyle(fontSize: height * .5, height: 1, fontWeight: FontWeight.w800, color: ink, letterSpacing: -.5)),
-        SizedBox(height: height * .07),
-        Text('KOLLUK',
-            style: TextStyle(fontSize: height * .25, height: 1, fontWeight: FontWeight.w900, color: onDark ? _zumrut : (ink == Colors.white ? _zumrut : _zumrutKoyu), letterSpacing: height * .12)),
+        Text('Netice', style: ust, maxLines: 1, softWrap: false),
+        SizedBox(height: height * .08),
+        SizedBox(
+          width: w,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [for (final c in 'KOLLUK'.split('')) Text(c, style: alt, maxLines: 1, softWrap: false)],
+          ),
+        ),
       ]),
     ]);
   }
 }
+
+/// Sitedeki altın sarısı (koyu zeminde KOLLUK yazısı).
+const kollukAltin = Color(0xFFF3D27A);
+
+/// Açık zeminde okunan koyu altın.
+const kollukAltinKoyu = Color(0xFF8A6414);
 
 Path _kalkan(Rect r) {
   final w = r.width, h = r.height, x = r.left, y = r.top;

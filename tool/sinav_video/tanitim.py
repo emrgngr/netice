@@ -66,6 +66,7 @@ TEAL2 = (94, 234, 212)
 EM = (16, 185, 129)
 BTN = (5, 135, 95)     # zümrüt düğme: üzerindeki yazı her zaman beyaz
 GOLD = (251, 191, 36)
+KOLLUK_ALTIN = (243, 210, 122)  # sitedeki altın sarısı #F3D27A
 
 FONTS = {
     'reg': f'{ROOT}/sinav/assets/fonts/PlusJakartaSans_500Medium.ttf',
@@ -219,21 +220,23 @@ def kolluk_logo(h):
     sh = sh.crop(sh.getbbox())
     sh = sh.resize((round(h * sh.width / sh.height), h), Image.LANCZOS)
     f1 = ImageFont.truetype(FONTS['xbold'], round(h * 0.40))
-    f2 = ImageFont.truetype(FONTS['bold'], round(h * 0.21))
-    gap = round(h * 0.035)
+    # KOLLUK: sitedeki altın sarısı, N'nin altından başlar, "Netice" genişliğine tam oturur
+    # (kullanıcı kararı 2026-12-15, seçenek C · Büyük KOLLUK; uygulamadaki KollukLockup ile aynı oran).
+    f2 = ImageFont.truetype(FONTS['xbold'], round(h * 0.40 * 0.62))
     d0 = ImageDraw.Draw(Image.new('RGBA', (1, 1)))
     w1 = d0.textlength('Netice', font=f1)
-    w2 = sum(d0.textlength(ch, font=f2) for ch in 'KOLLUK') + gap * 5
-    tw = round(max(w1, w2))
+    harf = [d0.textlength(ch, font=f2) for ch in 'KOLLUK']
+    tw = round(max(w1, sum(harf)))
+    gap = max(0, (tw - sum(harf)) / 5)
     im = Image.new('RGBA', (sh.width + round(h * 0.2) + tw + 4, h), (0, 0, 0, 0))
     im.alpha_composite(sh, (0, 0))
     d = ImageDraw.Draw(im)
     x0 = sh.width + round(h * 0.2)
     d.text((x0, h * 0.50), 'Netice', font=f1, fill=INK + (255,), anchor='ls')
-    x = x0 + 2
-    for ch in 'KOLLUK':
-        d.text((x, h * 0.80), ch, font=f2, fill=EM + (255,), anchor='ls')
-        x += d.textlength(ch, font=f2) + gap
+    x = x0
+    for ch, cw in zip('KOLLUK', harf):
+        d.text((x, h * 0.84), ch, font=f2, fill=KOLLUK_ALTIN + (255,), anchor='ls')
+        x += cw + gap
     _fc[key] = im
     return im
 
