@@ -136,6 +136,7 @@ class TeskilatDetayScreen extends StatelessWidget {
       body: PageBody(max: 900, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'kolluk',
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
               Icon(teskilatSimge(t.id), color: Colors.white, size: 40),

@@ -91,7 +91,11 @@ class SCard extends StatelessWidget {
   final Color? color;
   final Gradient? gradient;
   final double radius;
-  const SCard({super.key, required this.child, this.padding = const EdgeInsets.all(16), this.onTap, this.color, this.gradient, this.radius = 20});
+
+  /// Kahraman kartta sağda duran Canva çizimi (`assets/cizim/<art>.webp`). Dar ekranda
+  /// sağ altta silik bir filigran olur, yazının önüne geçmez.
+  final String? art;
+  const SCard({super.key, required this.child, this.padding = const EdgeInsets.all(16), this.onTap, this.color, this.gradient, this.radius = 20, this.art});
 
   @override
   Widget build(BuildContext context) {
@@ -110,10 +114,35 @@ class SCard extends StatelessWidget {
         child: InkWell(
           borderRadius: BorderRadius.circular(radius),
           onTap: onTap,
-          child: Padding(padding: padding, child: gradient == null ? child : _goldButtons(context, child)),
+          child: Padding(padding: padding, child: _withArt(gradient == null ? child : _goldButtons(context, child))),
         ),
       ),
     );
+  }
+
+  Widget _withArt(Widget inner) {
+    final a = art;
+    if (a == null) return inner;
+    return LayoutBuilder(builder: (context, cons) {
+      final wide = cons.maxWidth >= 520;
+      final img = Image.asset('assets/cizim/$a.webp',
+          width: wide ? 108 : 92,
+          height: wide ? 108 : 92,
+          fit: BoxFit.contain,
+          filterQuality: FilterQuality.medium,
+          errorBuilder: (_, _, _) => const SizedBox.shrink());
+      if (wide) {
+        return Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
+          Expanded(child: inner),
+          const SizedBox(width: 14),
+          ExcludeSemantics(child: img),
+        ]);
+      }
+      return Stack(children: [
+        Positioned(right: 0, bottom: 0, child: IgnorePointer(child: ExcludeSemantics(child: Opacity(opacity: .2, child: img)))),
+        inner,
+      ]);
+    });
   }
 
   /// Yeşil kahraman kartta dolu düğme altın olur (yeşil üstünde yeşil kaybolmasın).
@@ -340,7 +369,30 @@ class EmptyState extends StatelessWidget {
   final String title;
   final String text;
   final Widget? action;
-  const EmptyState({super.key, required this.icon, required this.title, required this.text, this.action});
+
+  /// Simgenin yerine gösterilecek Canva çizimi; verilmezse simgeden seçilir.
+  final String? art;
+  const EmptyState({super.key, required this.icon, required this.title, required this.text, this.action, this.art});
+
+  static final _simgeCizim = <int, String>{
+    Icons.apartment_rounded.codePoint: 'school',
+    Icons.collections_bookmark_outlined.codePoint: 'soru_bankasi',
+    Icons.flag_outlined.codePoint: 'exams',
+    Icons.forum_outlined.codePoint: 'students',
+    Icons.group_add_outlined.codePoint: 'students',
+    Icons.map_outlined.codePoint: 'sinavlar',
+    Icons.military_tech_outlined.codePoint: 'trophy',
+    Icons.timer_outlined.codePoint: 'yarisma',
+    Icons.celebration_outlined.codePoint: 'trophy',
+    Icons.hourglass_top_rounded.codePoint: 'yarisma',
+    Icons.school_outlined.codePoint: 'school',
+    Icons.task_alt_rounded.codePoint: 'results',
+    Icons.route_outlined.codePoint: 'guide',
+    Icons.inventory_2_outlined.codePoint: 'soru_bankasi',
+  };
+
+  /// Simgeye uygun Canva çizimi (yoksa null: eski yuvarlak simge kalır).
+  static String? cizimFor(IconData i) => _simgeCizim[i.codePoint];
 
   @override
   Widget build(BuildContext context) {
@@ -348,12 +400,17 @@ class EmptyState extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 40, horizontal: 24),
       child: Column(children: [
-        Container(
-          width: 76,
-          height: 76,
-          decoration: BoxDecoration(color: c.accSoft, shape: BoxShape.circle),
-          child: Icon(icon, size: 36, color: c.accInk),
-        ),
+        if ((art ?? cizimFor(icon)) case final a?)
+          ExcludeSemantics(
+            child: Image.asset('assets/cizim/$a.webp',
+                width: 132,
+                height: 132,
+                fit: BoxFit.contain,
+                filterQuality: FilterQuality.medium,
+                errorBuilder: (_, _, _) => _circle(c)),
+          )
+        else
+          _circle(c),
         const SizedBox(height: 16),
         Text(title, textAlign: TextAlign.center, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 6),
@@ -362,6 +419,13 @@ class EmptyState extends StatelessWidget {
       ]),
     );
   }
+
+  Widget _circle(SinavColors c) => Container(
+        width: 76,
+        height: 76,
+        decoration: BoxDecoration(color: c.accSoft, shape: BoxShape.circle),
+        child: Icon(icon, size: 36, color: c.accInk),
+      );
 }
 
 String fmtDuration(int seconds) {

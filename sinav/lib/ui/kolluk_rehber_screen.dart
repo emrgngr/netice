@@ -357,6 +357,7 @@ class _Hero extends StatelessWidget {
         );
     return SCard(
       gradient: heroGradient(c),
+      art: 'kolluk',
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
           const Icon(Icons.local_police_outlined, color: Colors.white, size: 34),
@@ -600,6 +601,7 @@ class KollukRolScreen extends StatelessWidget {
       body: PageBody(max: 900, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'kolluk',
           child: Row(children: [
             Ring(
               value: v,

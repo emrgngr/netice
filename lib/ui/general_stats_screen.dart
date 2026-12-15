@@ -211,7 +211,7 @@ class _GeneralStatsScreenState extends State<GeneralStatsScreen> {
     return [
       const AdSlot.card(AdPage.compare, padding: EdgeInsets.only(top: 14)),
       const SizedBox(height: 14),
-      HeroPanel(
+      HeroPanel(art: IllustrationKind.results, 
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('GENEL BAŞARI'),
               style: TextStyle(color: Colors.white70, fontSize: 12, fontWeight: FontWeight.w700, letterSpacing: 1.2)),

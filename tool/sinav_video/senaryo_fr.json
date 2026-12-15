@@ -1,14 +1,14 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (French): python3 tool/sinav_video/senaryo_cevir.py fr. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "CHAPITRE {0}",
+  "bolum": "SECTION {0}",
   "kapak_alt": "Présentation et guide d'utilisation",
   "kapak_rozet": "200 000+ QUESTIONS",
   "slogan": "Lis. Résous. Vois ton résultat.",
   "maddeler": [
    "Téléchargement gratuit",
    "Aucun compte requis",
-   "Tes données restent sur ton appareil"
+   "Tes données sur ton appareil"
   ],
   "kars_sutunlar": [
    "Netice Sınav",
@@ -29,7 +29,7 @@
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "200 000+ QUESTIONS.\nTOUS LES EXAMENS.",
-   "metin": "Plus de trente-sept mille questions, plus de quatre cents sujets ; les examens de la Turquie et du monde dans une seule application : Netice Sınav.",
+   "metin": "Plus de deux cent mille questions, plus de quatre cent quatre-vingt-dix thèmes ; les examens de la Turquie et du monde dans une seule application : Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "9066f54bb7"
+   "_kaynak": "eda69deec1"
   },
   {
    "id": "k_ozet",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Bienvenue sur Netice Sınav. Dans cette vidéo, tu vas découvrir l'application de A à Z, section par section. Du concours de la fonction publique à l'examen d'entrée au lycée, de l'examen de niveau en langues étrangères aux concours de police et de l'armée, jusqu'aux examens internationaux de langues et d'université : avec plus de trente-sept mille questions, tout ce qu'il te faut pour te préparer est dans une seule application.",
-     "_kaynak": "acf0675f87"
+     "metin": "Bienvenue sur Netice Sınav. Dans cette vidéo, tu vas découvrir l'application de A à Z, section par section. Du concours de la fonction publique KPSS à l'examen d'entrée au lycée LGS, de l'examen de niveau en langues étrangères YDS aux concours de la police et de l'armée, jusqu'aux examens internationaux de langues et d'université : avec plus de deux cent mille questions, tout ce dont tu as besoin pour te préparer est dans une seule application.",
+     "_kaynak": "dd095af8a8"
     },
     {
      "id": "d_vaat",
@@ -475,14 +475,14 @@
      "tur": "ekran",
      "ekran": "tel_78_lgs_dersler",
      "ekran_pc": "pc_78_lgs_dersler",
-     "baslik": "490+ sujets, plus de 200 000 questions",
+     "baslik": "490+ thèmes, plus de 200 000 questions",
      "maddeler": [
-      "93 800+ questions originales et 108 300+ en source ouverte",
-      "Enseignement : examen d'accès à l'Académie et 25 matières disciplinaires",
-      "LGS : Sciences, Histoire de la Révolution, Culture religieuse",
+      "93 800+ questions originales et 108 300+ en sources ouvertes",
+      "Enseignement : examen d'accès à l'Académie et 25 matières",
+      "LGS : Sciences, Histoire des révolutions, Culture religieuse",
       "23 langues à l'examen de langues"
      ],
-     "metin": "La banque de questions a dépassé trente-sept mille : en plus de plus de dix-sept mille questions originales, il y a plus de vingt mille questions issues de sources sous licence ouverte. Pour le LGS, l'examen d'entrée au lycée, voilà les Sciences, l'Histoire de la Révolution et la Culture religieuse ; pour les futurs enseignants, l'examen d'accès à l'Académie du ministère de l'Éducation nationale et les vingt-cinq matières du test de connaissances disciplinaires ÖABT. Et pour l'examen de niveau de langues étrangères, il y a vingt-trois langues.",
+     "metin": "La banque de questions a dépassé deux cent mille questions : en plus de plus de quatre-vingt-treize mille huit cents questions originales, il y a plus de cent huit mille trois cents questions issues de sources sous licence ouverte. Pour le LGS, voici les Sciences, l'Histoire des révolutions et la Culture religieuse ; pour les futurs enseignants, l'examen d'accès à l'Académie du ministère de l'Éducation et les vingt-cinq matières du test de connaissances disciplinaires ÖABT. Et pour le YDS, il y a vingt-trois langues.",
      "isaretler": [
       {
        "kutu": [
@@ -491,7 +491,7 @@
         374,
         480
        ],
-       "kelime": "les Sciences",
+       "kelime": "Sciences",
        "yazi": "Nouveau : Sciences",
        "kutu_pc": [
         440,
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0ca6980fbc"
+     "_kaynak": "7cbefe737d"
     },
     {
      "id": "d_ozet",
@@ -733,6 +733,20 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sure_uyari",
+     "tur": "ekran",
+     "ekran": "tel_98_sure_uyarilari",
+     "ekran_pc": "pc_98_sure_uyarilari",
+     "baslik": "Mélodies d'alerte de temps",
+     "maddeler": [
+      "Alerte à 10, 5 et 1 minute de la fin",
+      "Courte mélodie à la fin du temps",
+      "8 mélodies, réglage du son et de la vibration"
+     ],
+     "metin": "Gérer son temps en examen chronométré est devenu plus simple. À dix, cinq et une minute de la fin, puis à la fin du temps, une courte mélodie retentit et une carte du temps restant s'affiche. Dans le profil, section Alertes de durée, choisis l'une des huit mélodies et règle le son et la vibration.",
+     "_kaynak": "a11971ad81"
     },
     {
      "id": "d_serit",
@@ -1084,8 +1098,8 @@
   },
   {
    "id": "duello",
-   "baslik": "Duel avec ton ami",
-   "_kaynak": "44fae771e1",
+   "baslik": "Duel avec un ami et concours en direct",
+   "_kaynak": "c0326ebbf0",
    "sahneler": [
     {
      "id": "d_duello",
@@ -1135,6 +1149,38 @@
      ],
      "ekran_pc": "pc_11_duello",
      "_kaynak": "89b5d1e80e"
+    },
+    {
+     "id": "d_canli_yarisma",
+     "tur": "ekran",
+     "ekran": "tel_97_canli_yarisma",
+     "ekran_pc": "pc_97_canli_yarisma",
+     "ekran2": "tel_97b_yarisma_oda",
+     "ekran2_pc": "pc_97b_yarisma_oda",
+     "baslik": "Concours en direct avec tes amis",
+     "maddeler": [
+      "Choisis l'examen, la matière et le nombre de questions",
+      "Scanne le QR code pour rejoindre, sans application",
+      "Sur le même Wi-Fi, sans internet",
+      "Jusqu'à 100 personnes"
+     ],
+     "metin": "Tu peux aussi organiser un concours en direct avec des amis dans le même lieu. Choisis l'examen, la matière, la difficulté et le nombre de questions ; une salle de concours s'ouvre. Tes amis scannent le QR code avec l'appareil photo du téléphone, choisissent un pseudo et rejoignent depuis le navigateur ; pas besoin d'installer l'application. Ça marche sur le même Wi-Fi, sans internet.",
+     "_kaynak": "0a4ba01f81"
+    },
+    {
+     "id": "d_yarisma_siralama",
+     "tur": "ekran",
+     "ekran": "tel_97c_yarisma_siralama",
+     "ekran_pc": "pc_97c_yarisma_siralama",
+     "baslik": "Le plus rapide et le plus juste gagne",
+     "maddeler": [
+      "Questions pour tous en même temps",
+      "Réponse juste et rapide, plus de points",
+      "Points de série",
+      "Classement après chaque question, podium à la fin"
+     ],
+     "metin": "Les questions arrivent en même temps sur l'écran de tout le monde. Une réponse juste et rapide rapporte beaucoup de points, et les bonnes réponses d'affilée donnent des points de série. Après chaque question, la bonne réponse et le classement en direct s'affichent ; à la fin du concours, on connaît les gagnants du podium.",
+     "_kaynak": "49ec83485a"
     }
    ]
   },
@@ -1195,9 +1241,26 @@
   },
   {
    "id": "guvenlik",
-   "baslik": "Sécurité et Militaire",
-   "_kaynak": "24c315f01a",
+   "baslik": "Netice Kolluk",
+   "_kaynak": "8a2d4be4f6",
    "sahneler": [
+    {
+     "id": "d_kolluk_bolum",
+     "tur": "ekran",
+     "ekran": "tel_96_netice_kolluk",
+     "ekran_pc": "pc_96_netice_kolluk",
+     "ekran2": "tel_96b_kolluk_mevzuat",
+     "ekran2_pc": "pc_96b_kolluk_mevzuat",
+     "baslik": "Netice Kolluk : tout au même endroit",
+     "maddeler": [
+      "Une catégorie dédiée dans le menu",
+      "Parcours selon ta fonction",
+      "Mevzuat, cours, fiches, banque de questions",
+      "Dictionnaire de 72 termes"
+     ],
+     "metin": "En haut du menu, il y a maintenant trois catégories : Examens nationaux, Examens internationaux et Netice Kolluk. Netice Kolluk réunit au même endroit tout ce qui concerne les forces de l'ordre : police, gendarmerie, garde-côtes, gardiens de quartier, sécurité privée, personnel militaire, douane et administration pénitentiaire. Choisis ta fonction, et un parcours de révision adapté à toi apparaît. Dans l'onglet mevzuat, les lois, règlements et directives sont réunis avec un lien vers le texte officiel, à côté des cours, des hap bilgi, d'une banque de plus de sept mille huit cents questions en pleine croissance et d'un dictionnaire avec articles de référence.",
+     "_kaynak": "0d176e0655"
+    },
     {
      "id": "d_guv_merkez",
      "tur": "ekran",
@@ -1206,7 +1269,7 @@
      "ekran_pc": "pc_70_guvenlik_merkezi",
      "ekran2_pc": "pc_71_guvenlik_sinavlari",
      "baslik": "Centre des forces de l'ordre et du personnel militaire",
-     "metin": "La nouvelle section Sécurité et Militaire s'adresse au personnel et aux candidats de la police, de la gendarmerie, des garde-côtes et des Forces armées turques. Académie de police, écoles de police, commissaire adjoint et promotion de grade, forces spéciales, gardiens de quartier, Académie de la gendarmerie et des garde-côtes, sous-officiers et sergents spécialistes, Université de la Défense nationale, garde douanière, surveillants pénitentiaires, sécurité privée, pompiers et protection de missions : tout est ici.",
+     "metin": "Netice Kolluk s'adresse au personnel et aux candidats de la police, de la gendarmerie, des garde-côtes et des Forces armées turques. L'Académie de police, les écoles de police, le poste de commissaire adjoint et la promotion de grade, les opérations spéciales, la garde de quartier, l'Académie de la gendarmerie et des garde-côtes, les sous-officiers et sergents spécialistes, l'Université de la défense nationale, la douane, l'administration pénitentiaire, la sécurité privée, les pompiers et la protection de mission, tout est ici.",
      "isaretler": [
       {
        "kutu": [
@@ -1215,7 +1278,7 @@
         374,
         272
        ],
-       "kelime": "nouvelle",
+       "kelime": "Netice Kolluk",
        "yazi": "Candidats et personnel",
        "kutu_pc": [
         207,
@@ -1242,7 +1305,7 @@
        ]
       }
      ],
-     "_kaynak": "d3a6283ccf"
+     "_kaynak": "d7c241f104"
     },
     {
      "id": "d_guv_dersler",
@@ -1773,8 +1836,8 @@
       "Questions de citoyenneté, textes littéraires libres de droits",
       "Source et licence pour chaque question"
      ],
-     "metin": "Plus de dix-sept mille questions sont des questions originales écrites par nous. À cela s'ajoutent, issus de sources sous licence ouverte autorisant l'usage commercial, des problèmes de maths, des phrases de traduction en vingt langues, des questions de citoyenneté américaine et des textes littéraires libres de droits. Chaque question indique sa source et sa licence.",
-     "_kaynak": "d954fb6a2d"
+     "metin": "Plus de quatre-vingt-treize mille huit cents questions sont des questions originales écrites par nous. À celles-ci s'ajoutent, issus de sources sous licence ouverte autorisant l'usage commercial, des problèmes de mathématiques, des phrases de traduction en vingt langues, des questions de citoyenneté américaine et des textes littéraires libres de droits. Chaque question indique sa source et sa licence.",
+     "_kaynak": "6d205bb558"
     }
    ]
   },

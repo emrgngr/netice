@@ -81,6 +81,8 @@ def main(dil):
             tail = t[len(t.rstrip(' ')):]
             own[t] = lead + v.strip(' ') + tail
         print(f'{dil}: {min(i + 80, len(todo))}/{len(todo)}')
+    # Koddan kalkmış metinler atılır (l10n_test 'koddan kalkmış metin' hatası vermesin).
+    own = {k: v for k, v in own.items() if k in src}
     json.dump(dict(sorted(own.items())), open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 
 

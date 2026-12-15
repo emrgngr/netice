@@ -1,8 +1,8 @@
 {
  "_not": "OTOMATİK ÇEVİRİ (Indonesian): python3 tool/sinav_video/senaryo_cevir.py id. Kaynak senaryo_tr.json; elle düzeltilen sahne, Türkçesi değişene kadar korunur.",
  "_ui": {
-  "bolum": "BAB {0}",
-  "kapak_alt": "Panduan pengenalan dan penggunaan",
+  "bolum": "BAGIAN {0}",
+  "kapak_alt": "Pengenalan dan panduan penggunaan",
   "kapak_rozet": "200.000+ SOAL",
   "slogan": "Baca. Kerjakan. Lihat hasilnya.",
   "maddeler": [
@@ -29,7 +29,7 @@
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "200.000+ SOAL.\nSEMUA UJIAN.",
-   "metin": "Lebih dari tiga puluh tujuh ribu soal, lebih dari empat ratus topik; ujian Turki dan ujian dunia dalam satu aplikasi: Netice Sınav.",
+   "metin": "Lebih dari dua ratus ribu soal, lebih dari empat ratus sembilan puluh topik; ujian Turki dan dunia dalam satu aplikasi: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -49,7 +49,7 @@
     }
    ],
    "ekran_pc": "pc_00_ilk_acilis",
-   "_kaynak": "9066f54bb7"
+   "_kaynak": "eda69deec1"
   },
   {
    "id": "k_ozet",
@@ -268,8 +268,8 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Selamat datang di Netice Sınav. Di video ini kamu akan mengenal aplikasinya dari awal sampai akhir, bagian demi bagian. Dari ujian seleksi pegawai negeri KPSS, ujian masuk SMA LGS, ujian tingkat bahasa asing YDS, ujian polisi dan militer, sampai ujian bahasa dan universitas internasional; dengan lebih dari tiga puluh tujuh ribu soal, semua yang kamu butuhkan untuk persiapan ada dalam satu aplikasi.",
-     "_kaynak": "acf0675f87"
+     "metin": "Selamat datang di Netice Sınav. Di video ini kamu akan mengenal aplikasinya dari awal sampai akhir, bagian demi bagian. Dari KPSS, ujian seleksi pegawai negeri, sampai LGS, sistem masuk SMA, dari YDS, tes tingkat kemampuan bahasa asing, sampai ujian polisi dan militer, ujian bahasa internasional dan ujian universitas; dengan lebih dari dua ratus ribu soal, semua yang kamu butuhkan untuk persiapan ada dalam satu aplikasi.",
+     "_kaynak": "dd095af8a8"
     },
     {
      "id": "d_vaat",
@@ -478,11 +478,11 @@
      "baslik": "490+ topik, lebih dari 200.000 soal",
      "maddeler": [
       "93.800+ soal orisinal dan 108.300+ soal sumber terbuka",
-      "Guru: Ujian Masuk Akademi dan 25 cabang bidang",
-      "LGS: IPA, Sejarah Revolusi, Agama",
+      "Guru: Ujian Masuk Akademi dan 25 cabang ÖABT",
+      "LGS: IPA, Sejarah Revolusi, Budaya Agama",
       "23 bahasa di ujian bahasa asing"
      ],
-     "metin": "Bank soal sudah melewati tiga puluh tujuh ribu; selain lebih dari tujuh belas ribu soal orisinal, ada lebih dari dua puluh ribu soal dari sumber berlisensi terbuka. Untuk LGS, ujian masuk SMA, hadir IPA, Sejarah Revolusi, dan Agama. Untuk calon guru, ada ujian masuk akademi dari MEB dan seluruh dua puluh lima cabang tes pengetahuan bidang ÖABT. Di ujian bahasa asing YDS, ada dua puluh tiga bahasa.",
+     "metin": "Bank soal sudah melewati dua ratus ribu; selain lebih dari sembilan puluh tiga ribu delapan ratus soal orisinal, ada lebih dari seratus delapan ribu tiga ratus soal dari sumber berlisensi terbuka. Untuk LGS ada IPA, Sejarah Revolusi, dan Budaya Agama; untuk calon guru ada ujian masuk akademi dari MEB dan seluruh dua puluh lima cabang ÖABT. Di ujian bahasa asing YDS ada dua puluh tiga bahasa.",
      "isaretler": [
       {
        "kutu": [
@@ -501,7 +501,7 @@
        ]
       }
      ],
-     "_kaynak": "0ca6980fbc"
+     "_kaynak": "7cbefe737d"
     },
     {
      "id": "d_ozet",
@@ -733,6 +733,20 @@
      ],
      "ekran_pc": "pc_07_deneme",
      "_kaynak": "a9b84d980e"
+    },
+    {
+     "id": "d_sure_uyari",
+     "tur": "ekran",
+     "ekran": "tel_98_sure_uyarilari",
+     "ekran_pc": "pc_98_sure_uyarilari",
+     "baslik": "Melodi peringatan waktu",
+     "maddeler": [
+      "Peringatan sisa 10, 5, dan 1 menit",
+      "Melodi pendek saat waktu habis",
+      "8 melodi, atur suara dan getar"
+     ],
+     "metin": "Mengatur waktu di tryout berwaktu jadi lebih mudah. Saat sisa sepuluh, lima, dan satu menit, dan saat waktu habis, melodi pendek berbunyi; kartu sisa waktu muncul di layar. Di Profil, bagian Peringatan waktu, pilih salah satu dari delapan melodi, lalu atur suara dan getarannya.",
+     "_kaynak": "a11971ad81"
     },
     {
      "id": "d_serit",
@@ -1084,8 +1098,8 @@
   },
   {
    "id": "duello",
-   "baslik": "Duel dengan temanmu",
-   "_kaynak": "44fae771e1",
+   "baslik": "Duel dan kompetisi langsung bareng teman",
+   "_kaynak": "c0326ebbf0",
    "sahneler": [
     {
      "id": "d_duello",
@@ -1135,6 +1149,38 @@
      ],
      "ekran_pc": "pc_11_duello",
      "_kaynak": "89b5d1e80e"
+    },
+    {
+     "id": "d_canli_yarisma",
+     "tur": "ekran",
+     "ekran": "tel_97_canli_yarisma",
+     "ekran_pc": "pc_97_canli_yarisma",
+     "ekran2": "tel_97b_yarisma_oda",
+     "ekran2_pc": "pc_97b_yarisma_oda",
+     "baslik": "Kompetisi langsung bareng teman",
+     "maddeler": [
+      "Pilih ujian, pelajaran, dan jumlah soal",
+      "Pindai kode QR untuk gabung, tanpa aplikasi",
+      "Di Wi-Fi yang sama, tanpa internet",
+      "Sampai 100 orang"
+     ],
+     "metin": "Kamu juga bisa bikin kompetisi langsung dengan teman-temanmu di tempat yang sama. Pilih ujian, pelajaran, tingkat kesulitan, dan jumlah soal; sebuah ruang kompetisi akan terbuka. Teman-temanmu memindai kode QR dengan kamera ponsel, memilih nama panggilan, lalu bergabung lewat browser; tidak perlu memasang aplikasi. Jalan di Wi-Fi yang sama, tanpa internet.",
+     "_kaynak": "0a4ba01f81"
+    },
+    {
+     "id": "d_yarisma_siralama",
+     "tur": "ekran",
+     "ekran": "tel_97c_yarisma_siralama",
+     "ekran_pc": "pc_97c_yarisma_siralama",
+     "baslik": "Yang cepat dan benar menang",
+     "maddeler": [
+      "Soal untuk semua serentak",
+      "Benar dan cepat, poin banyak",
+      "Poin beruntun",
+      "Peringkat tiap soal, podium di akhir"
+     ],
+     "metin": "Soal muncul di layar semua orang pada saat yang sama. Jawaban benar dan cepat dapat poin banyak, jawaban benar berturut-turut memberi poin beruntun. Setelah tiap soal, jawaban benar dan peringkat langsung tampil; di akhir kompetisi, para juara naik podium.",
+     "_kaynak": "49ec83485a"
     }
    ]
   },
@@ -1195,9 +1241,26 @@
   },
   {
    "id": "guvenlik",
-   "baslik": "Keamanan dan Militer",
-   "_kaynak": "24c315f01a",
+   "baslik": "Netice Kolluk",
+   "_kaynak": "8a2d4be4f6",
    "sahneler": [
+    {
+     "id": "d_kolluk_bolum",
+     "tur": "ekran",
+     "ekran": "tel_96_netice_kolluk",
+     "ekran_pc": "pc_96_netice_kolluk",
+     "ekran2": "tel_96b_kolluk_mevzuat",
+     "ekran2_pc": "pc_96b_kolluk_mevzuat",
+     "baslik": "Netice Kolluk: semua di satu tempat",
+     "maddeler": [
+      "Kategori tersendiri di menu",
+      "Jalur belajar sesuai tugasmu",
+      "Mevzuat, materi, hap bilgi, bank soal",
+      "Kamus kolluk 72 istilah"
+     ],
+     "metin": "Di bagian paling atas menu sekarang ada tiga kategori: Ujian nasional, Ujian internasional, dan Netice Kolluk. Netice Kolluk mengumpulkan semua hal tentang penegak hukum di satu tempat: polisi, jandarma, penjaga pantai, bekçi, satpam, personel militer, polisi bea cukai, dan petugas lembaga pemasyarakatan. Pilih tugasmu, lalu jalur belajar yang sesuai akan muncul. Di tab Mevzuat ada undang-undang, peraturan, dan pedoman dengan tautan teks resmi; berdampingan dengan materi pelajaran, hap bilgi, bank soal yang berisi lebih dari tujuh ribu delapan ratus soal dan terus bertambah, serta kamus dengan pasal rujukan.",
+     "_kaynak": "0d176e0655"
+    },
     {
      "id": "d_guv_merkez",
      "tur": "ekran",
@@ -1205,8 +1268,8 @@
      "ekran2": "tel_71_guvenlik_sinavlari",
      "ekran_pc": "pc_70_guvenlik_merkezi",
      "ekran2_pc": "pc_71_guvenlik_sinavlari",
-     "baslik": "Pusat personel kepolisian dan militer",
-     "metin": "Bagian baru Keamanan dan Militer untuk personel dan calon polisi, jandarma, penjaga pantai, dan Angkatan Bersenjata Turki. Akademi Kepolisian, sekolah polisi, asisten komisaris dan kenaikan pangkat, pasukan khusus, bekçi, Akademi Jandarma dan Penjaga Pantai, bintara dan sersan ahli, Universitas Pertahanan Nasional, penjaga bea cukai, petugas lembaga pemasyarakatan, satpam, pemadam kebakaran, dan tugas perlindungan misi, semuanya ada di sini.",
+     "baslik": "Pusat penegak hukum dan militer",
+     "metin": "Netice Kolluk untuk personel dan calon personel polisi, jandarma, penjaga pantai, dan Angkatan Bersenjata Turki. Akademi Kepolisian, sekolah polisi, asisten komisaris dan kenaikan pangkat, pasukan khusus, bekçi, Akademi Jandarma dan Penjaga Pantai, bintara dan sersan ahli, Universitas Pertahanan Nasional, polisi bea cukai, petugas pemasyarakatan, satpam, pemadam kebakaran, dan perlindungan misi, semuanya ada di sini.",
      "isaretler": [
       {
        "kutu": [
@@ -1215,7 +1278,7 @@
         374,
         272
        ],
-       "kelime": "baru",
+       "kelime": "Netice Kolluk",
        "yazi": "Calon dan personel",
        "kutu_pc": [
         207,
@@ -1242,7 +1305,7 @@
        ]
       }
      ],
-     "_kaynak": "d3a6283ccf"
+     "_kaynak": "d7c241f104"
     },
     {
      "id": "d_guv_dersler",
@@ -1773,8 +1836,8 @@
       "Soal kewarganegaraan, teks sastra bebas hak cipta",
       "Sumber dan lisensi di setiap soal"
      ],
-     "metin": "Lebih dari tujuh belas ribu soal adalah soal orisinal yang kami tulis sendiri. Ditambahkan juga dari sumber berlisensi terbuka yang mengizinkan penggunaan komersial: soal matematika, kalimat terjemahan dalam dua puluh bahasa, soal kewarganegaraan Amerika, dan teks sastra bebas hak cipta. Setiap soal mencantumkan sumber dan lisensinya.",
-     "_kaynak": "d954fb6a2d"
+     "metin": "Lebih dari sembilan puluh tiga ribu delapan ratus soal adalah soal orisinal yang kami tulis sendiri. Ditambahkan dari sumber berlisensi terbuka yang mengizinkan penggunaan komersial: soal matematika, kalimat terjemahan dalam dua puluh bahasa, soal kewarganegaraan Amerika, dan teks sastra bebas hak cipta. Setiap soal mencantumkan sumber dan lisensinya.",
+     "_kaynak": "6d205bb558"
     }
    ]
   },

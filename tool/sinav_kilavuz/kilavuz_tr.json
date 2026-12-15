@@ -160,6 +160,17 @@
      "ekran": "tel_07_deneme"
     },
     {
+     "baslik": "Süre uyarı melodileri",
+     "adimlar": [
+      "Profil › Süre uyarıları bölümünü aç.",
+      "Süre uyarılarını aç; sesi ve titreşimi ayarla. Sessiz çalışırken yalnız titreşimle uyarılırsın.",
+      "8 melodiden birini seç: Kristal, Piyano, Marimba, Okul zili, Arp, Yumuşak flüt, Dijital saat, Meditasyon kâsesi. Oynat düğmesiyle dinle.",
+      "Hangi anlarda uyarılacağını seç: 10, 5 ve 1 dakika kala ve süre bitince (istersen yarı sürede ve son saniyelerde tık sesi)."
+     ],
+     "ipucu": "Uyarı çalınca ekranda \"5 dakika kaldı\" gibi bir kart da belirir.",
+     "ekran": "tel_98_sure_uyarilari"
+    },
+    {
      "baslik": "Soru şeridi, işaretleme ve kaydırma",
      "adimlar": [
       "Üstteki soru şeridi kaydığın soruyla birlikte ilerler. Cevapladığın sorular yeşil, boşlar gri, işaretlediklerin turuncu görünür; bulunduğun soru çerçevelidir.",
@@ -409,8 +420,8 @@
   {
    "id": "duello",
    "simge": "duel",
-   "baslik": "Arkadaşınla düello",
-   "giris": "Aynı 10 soruyu çözün, çok doğru yapan kazansın.",
+   "baslik": "Arkadaşınla düello ve canlı yarışma",
+   "giris": "Aynı Wi-Fi'daki arkadaşlarınla canlı yarış ya da uzaktaki arkadaşına düello kodu gönder.",
    "video": "duello",
    "konular": [
     {
@@ -423,6 +434,18 @@
      ],
      "ipucu": "Düello için hesap ya da sunucu gerekmez; kod her şeyi taşır.",
      "ekran": "tel_11_duello"
+    },
+    {
+     "baslik": "Canlı yarışma kur",
+     "adimlar": [
+      "Ana sayfadaki Canlı yarışma kısayoluna ya da menüde Yarış ve topluluk grubuna dokun.",
+      "Sınavı, dersi (ya da yanlış defterini), zorluğu, soru sayısını ve soru süresini seç; Yarışmayı başlat de.",
+      "Arkadaşların aynı Wi-Fi'da (ya da senin telefonunun kişisel erişim noktasında) karekodu telefon kamerasıyla okutur veya ekrandaki adresi tarayıcıya yazar, oyun PIN'ini ve takma adını girip katılır. Uygulama yüklemeleri gerekmez.",
+      "Herkes katılınca Başlat'a bas. Sorular herkesin ekranına aynı anda gelir; doğru ve hızlı cevap çok puan alır, üst üste doğrular seri puanı kazandırır.",
+      "Her sorudan sonra doğru cevap, kısa açıklama ve sıralama görünür; sonunda kürsü."
+     ],
+     "ipucu": "İnternet gerekmez; 100 kişiye kadar katılabilir. Sen de yarışmaya katılırsın.",
+     "ekran": "tel_97_canli_yarisma"
     }
    ]
   },
@@ -484,14 +507,25 @@
   {
    "id": "guvenlik",
    "simge": "shield",
-   "baslik": "Güvenlik ve Askerî",
-   "giris": "Polis, jandarma, sahil güvenlik ve TSK sınavlarına hazırlananlar için.",
+   "baslik": "Netice Kolluk",
+   "giris": "Polis, jandarma, sahil güvenlik, bekçi ve askerî personel için kolluğu ilgilendiren her şey tek yerde.",
    "video": "guvenlik",
    "konular": [
     {
-     "baslik": "Güvenlik merkezi",
+     "baslik": "Netice Kolluk bölümü",
      "adimlar": [
-      "Menüden Güvenlik merkezi bölümünü aç.",
+      "Menüyü aç; en üstteki Sınav kategorileri satırında Netice Kolluk kartına dokun.",
+      "Başla sekmesinde görevini seç (polis, Polis Akademisi adayı, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza, infaz ve koruma, rütbe terfi). Sana göre bir çalışma yolu çıkar; önce temel konularla başla.",
+      "Mevzuat sekmesinde kanun, yönetmelik ve yönergeler bölüm bölüm; her konunun altında resmî metin bağlantısı ve güncelleme tarihi var.",
+      "Ders anlatımları, Hap bilgiler ve Soru bankası sekmeleri yalnız kolluk konularını gösterir. Sözlükte 880'i aşkın terim dayanak maddesiyle açıklanır; Kariyer ve saha sekmesinde fiziki yeterlilik, mülakat, nöbet ve terfi araçları var."
+     ],
+     "ipucu": "Bilgiler resmî metne dayanır; kesin işlem için bağlantıdaki güncel metne bak.",
+     "ekran": "tel_96_netice_kolluk"
+    },
+    {
+     "baslik": "Kariyer ve saha araçları",
+     "adimlar": [
+      "Netice Kolluk bölümünde Kariyer ve saha sekmesini aç.",
       "Polis Akademisi, komiser yardımcılığı, bekçilik, Jandarma ve Sahil Güvenlik Akademisi, astsubay, uzman erbaş, Millî Savunma Üniversitesi ve diğer sınavlar burada.",
       "Kolluk Meslek Bilgisi, Askerî Genel Bilgiler ve Mülakat dersleri de bu bölümdedir."
      ],
@@ -528,7 +562,8 @@
      "baslik": "Menü",
      "adimlar": [
       "Sol üstteki menü simgesine dokun.",
-      "Uygulamanın bütün bölümleri gruplar hâlinde tek listede görünür.",
+      "En üstte üç sınav kategorisi var: Ulusal sınavlar, Uluslararası sınavlar ve Netice Kolluk. Bir karta dokununca o kategorinin sınavları ya da bölümü açılır.",
+      "Altında uygulamanın bütün bölümleri gruplar hâlinde tek listede görünür; Menüde ara kutusuyla bir bölümü adından bul.",
       "Bu kılavuz da menüde, Ayarlar ve yardım grubundadır."
      ],
      "ekran": "tel_81_menu"
@@ -631,23 +666,105 @@
   }
  ],
  "sss": [
-  {"k": "Genel", "s": "Netice Sınav ücretli mi?", "c": "Hayır. Uygulama ücretsiz indirilir; konular, sorular ve denemeler ücretsizdir."},
-  {"k": "Genel", "s": "Hesap açmam gerekiyor mu?", "c": "Hayır. Hesap gerekmez. Çalışma verilerin yalnız senin cihazında tutulur."},
-  {"k": "Genel", "s": "Hangi cihazlarda çalışır?", "c": "Android telefon ve tablet, iPhone ve iPad, Windows bilgisayar ve Mac."},
-  {"k": "Genel", "s": "İnternet gerekir mi?", "c": "Konular, sorular, denemeler ve podcast internetsiz çalışır. Yapay zekâ özellikleri, lig, Türkiye geneli deneme, gruplar ve videolar için internet gerekir."},
-  {"k": "Genel", "s": "Netice Sınav'ı benzer uygulamalardan ayıran ne?", "c": "Benzer uygulamalarda olan konu anlatımı, soru bankası, süreli deneme, yapay zekâ açıklaması, fotoğraftan soru, akıllı kartlar, düello ve lig Netice Sınav'da da var. Bunlara ek olarak Türkiye'nin ve dünyanın 180'i aşkın sınavı tek uygulamadadır; internetsiz ve hesapsız çalışır, kendi notundan podcast ve soru üretir, mevzuat değişince uyarır, polis ve asker adaylarına fiziki yeterlilik ve mülakat provası sunar; telefon, tablet ve bilgisayarda 15 dilde kullanılır. Yardım › Videolar'daki \"Neden Netice Sınav?\" videosunda karşılaştırma tablosu var."},
-  {"k": "Çalışma", "s": "Sorular nereden geliyor?", "c": "93.800'ü aşkın soru bizim yazdığımız özgün sorulardır; resmî kaynaklara dayanır ve denetlenir. Bunlara ticari kullanıma izin veren açık lisanslı kaynaklardan 108.300'ü aşkın soru eklendi (GSM8K, Tatoeba, ABD vatandaşlık sınavı, Gutenberg); bu sorularda kaynak ve lisans yazar, hepsi Açık kaynaklar ve lisanslar sayfasındadır. ÖSYM ve MEB'in çıkmış soruları kopyalanmaz, kendi sayfalarında açılır."},
-  {"k": "Çalışma", "s": "Hatalı bir soru buldum, ne yapmalıyım?", "c": "Sorunun sağ üstündeki bayrağa dokun ve kısaca yaz. Bildirdiklerin Bildirdiklerim bölümünde görünür."},
-  {"k": "Çalışma", "s": "Sınav tarihim değişti, nasıl düzeltirim?", "c": "Profil > Sınavlarım bölümünde sınav tarihine dokun ve yeni tarihi seç. Kendi girdiğin tarih resmî tarihin önüne geçer."},
-  {"k": "Çalışma", "s": "Birden fazla sınava hazırlanabilir miyim?", "c": "Evet. Menüdeki Sınavlarım bölümünden istediğin kadar sınav ekle; ana sayfanın üstünden aralarında geçiş yap."},
-  {"k": "Çalışma", "s": "Yurt dışı sınavlarına da hazırlanabilir miyim?", "c": "Evet. Sınavlarım'daki Uluslararası sınavlar başlığında IELTS, TOEFL, SAT, GRE, GMAT, Goethe ve benzeri sınavlar, Diğer ülkelerin sınavları başlığında ülke ülke sınavlar var. İçeriği hazır olmayan sınavlarda İçerik yakında yazar."},
-  {"k": "Çalışma", "s": "Denemede bir soruyu sonra bakmak için nasıl ayırırım?", "c": "Sorunun üstündeki İşaretle düğmesine dokun. İşaretli sorular şeritte turuncu görünür; Tüm sorular panelinde İşaretli süzgeciyle hepsini bir arada bulursun."},
-  {"k": "Çalışma", "s": "Çözüm yolu internetsiz çalışır mı?", "c": "Evet. Soru türü, yöntem, ipuçları, adım adım çözüm, konu bilgileri, benzer sorular ve hata türü internetsiz çalışır. Yalnız yapay zekâ öğretmen anlatımı internet ister; bir kez gelen anlatım Çözüm defterinde saklanır."},
-  {"k": "Çalışma", "s": "Yapay zekâ öğretmen hakkımı harcar mı?", "c": "Her yeni anlatım bir hak, Derin çözüm (Pro) iki hak kullanır. Çözüm defterinden yeniden açtığın ve daha önce başka öğrencilerin istediği hazır çözümler hak harcamaz."},
-  {"k": "Ayarlar", "s": "Uygulamanın dilini nasıl değiştiririm?", "c": "Profil > Ayarlar > Dil. Menüler 15 dilde görünür. Türkiye sınavlarının içerikleri Türkçedir; uluslararası sınavların soruları sınavın kendi dilindedir (IELTS İngilizce, Goethe Almanca)."},
-  {"k": "Ayarlar", "s": "Yazılar küçük, nasıl büyütürüm?", "c": "Profil > Ayarlar > Yazı boyutu ya da menüden Okuma ve ses."},
-  {"k": "Ayarlar", "s": "Gece görünümünü nasıl açarım?", "c": "Profil > Ayarlar > Görünüm bölümünden Gece'yi seç. Otomatik seçilirse akşam kendiliğinden gece görünümüne geçer."},
-  {"k": "Destek", "s": "Videoları ve kılavuzu paylaşabilir miyim?", "c": "Evet. Kılavuz bölümlerindeki Videoyu paylaş düğmesiyle videoyu, Kılavuzu paylaş düğmesiyle PDF'i WhatsApp, Instagram ya da e-postayla gönderebilirsin."},
-  {"k": "Destek", "s": "Size nasıl ulaşırım?", "c": "Menüden Bize yaz bölümüne dokun ya da info@neticeoptik.com adresine e-posta gönder."}
+  {
+   "k": "Genel",
+   "s": "Netice Sınav ücretli mi?",
+   "c": "Hayır. Uygulama ücretsiz indirilir; konular, sorular ve denemeler ücretsizdir."
+  },
+  {
+   "k": "Genel",
+   "s": "Hesap açmam gerekiyor mu?",
+   "c": "Hayır. Hesap gerekmez. Çalışma verilerin yalnız senin cihazında tutulur."
+  },
+  {
+   "k": "Genel",
+   "s": "Hangi cihazlarda çalışır?",
+   "c": "Android telefon ve tablet, iPhone ve iPad, Windows bilgisayar ve Mac."
+  },
+  {
+   "k": "Genel",
+   "s": "İnternet gerekir mi?",
+   "c": "Konular, sorular, denemeler ve podcast internetsiz çalışır. Yapay zekâ özellikleri, lig, Türkiye geneli deneme, gruplar ve videolar için internet gerekir."
+  },
+  {
+   "k": "Genel",
+   "s": "Netice Sınav'ı benzer uygulamalardan ayıran ne?",
+   "c": "Benzer uygulamalarda olan konu anlatımı, soru bankası, süreli deneme, yapay zekâ açıklaması, fotoğraftan soru, akıllı kartlar, düello ve lig Netice Sınav'da da var. Bunlara ek olarak Türkiye'nin ve dünyanın 180'i aşkın sınavı tek uygulamadadır; internetsiz ve hesapsız çalışır, kendi notundan podcast ve soru üretir, mevzuat değişince uyarır, polis ve asker adaylarına fiziki yeterlilik ve mülakat provası sunar; telefon, tablet ve bilgisayarda 15 dilde kullanılır. Yardım › Videolar'daki \"Neden Netice Sınav?\" videosunda karşılaştırma tablosu var."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Sorular nereden geliyor?",
+   "c": "93.800'ü aşkın soru bizim yazdığımız özgün sorulardır; resmî kaynaklara dayanır ve denetlenir. Bunlara ticari kullanıma izin veren açık lisanslı kaynaklardan 108.300'ü aşkın soru eklendi (GSM8K, Tatoeba, ABD vatandaşlık sınavı, Gutenberg); bu sorularda kaynak ve lisans yazar, hepsi Açık kaynaklar ve lisanslar sayfasındadır. ÖSYM ve MEB'in çıkmış soruları kopyalanmaz, kendi sayfalarında açılır."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Hatalı bir soru buldum, ne yapmalıyım?",
+   "c": "Sorunun sağ üstündeki bayrağa dokun ve kısaca yaz. Bildirdiklerin Bildirdiklerim bölümünde görünür."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Sınav tarihim değişti, nasıl düzeltirim?",
+   "c": "Profil > Sınavlarım bölümünde sınav tarihine dokun ve yeni tarihi seç. Kendi girdiğin tarih resmî tarihin önüne geçer."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Birden fazla sınava hazırlanabilir miyim?",
+   "c": "Evet. Menüdeki Sınavlarım bölümünden istediğin kadar sınav ekle; ana sayfanın üstünden aralarında geçiş yap."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Yurt dışı sınavlarına da hazırlanabilir miyim?",
+   "c": "Evet. Sınavlarım'daki Uluslararası sınavlar başlığında IELTS, TOEFL, SAT, GRE, GMAT, Goethe ve benzeri sınavlar, Diğer ülkelerin sınavları başlığında ülke ülke sınavlar var. İçeriği hazır olmayan sınavlarda İçerik yakında yazar."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Denemede bir soruyu sonra bakmak için nasıl ayırırım?",
+   "c": "Sorunun üstündeki İşaretle düğmesine dokun. İşaretli sorular şeritte turuncu görünür; Tüm sorular panelinde İşaretli süzgeciyle hepsini bir arada bulursun."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Arkadaşlarımla canlı yarışma için internet gerekir mi?",
+   "c": "Hayır. Yarışmayı kuran telefon ya da bilgisayar ile katılanlar aynı Wi-Fi'da (ya da kurucunun kişisel erişim noktasında) olmalı. Katılanlar uygulama yüklemeden, karekodu okutup tarayıcıdan girer. Uzaktaki bir arkadaşınla ise düello kodu göndererek yarışabilirsin."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Netice Kolluk bölümü kimler için?",
+   "c": "Polis, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza ve infaz koruma adayları ile görevdeki personel için. Menüdeki Netice Kolluk kartından açılır; mevzuat, ders anlatımı, hap bilgi, soru bankası ve sözlük tek yerdedir. Sorular resmî değildir; kesin bilgi için resmî metne bak."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Çözüm yolu internetsiz çalışır mı?",
+   "c": "Evet. Soru türü, yöntem, ipuçları, adım adım çözüm, konu bilgileri, benzer sorular ve hata türü internetsiz çalışır. Yalnız yapay zekâ öğretmen anlatımı internet ister; bir kez gelen anlatım Çözüm defterinde saklanır."
+  },
+  {
+   "k": "Çalışma",
+   "s": "Yapay zekâ öğretmen hakkımı harcar mı?",
+   "c": "Her yeni anlatım bir hak, Derin çözüm (Pro) iki hak kullanır. Çözüm defterinden yeniden açtığın ve daha önce başka öğrencilerin istediği hazır çözümler hak harcamaz."
+  },
+  {
+   "k": "Ayarlar",
+   "s": "Uygulamanın dilini nasıl değiştiririm?",
+   "c": "Profil > Ayarlar > Dil. Menüler 15 dilde görünür. Türkiye sınavlarının içerikleri Türkçedir; uluslararası sınavların soruları sınavın kendi dilindedir (IELTS İngilizce, Goethe Almanca)."
+  },
+  {
+   "k": "Ayarlar",
+   "s": "Yazılar küçük, nasıl büyütürüm?",
+   "c": "Profil > Ayarlar > Yazı boyutu ya da menüden Okuma ve ses."
+  },
+  {
+   "k": "Ayarlar",
+   "s": "Gece görünümünü nasıl açarım?",
+   "c": "Profil > Ayarlar > Görünüm bölümünden Gece'yi seç. Otomatik seçilirse akşam kendiliğinden gece görünümüne geçer."
+  },
+  {
+   "k": "Destek",
+   "s": "Videoları ve kılavuzu paylaşabilir miyim?",
+   "c": "Evet. Kılavuz bölümlerindeki Videoyu paylaş düğmesiyle videoyu, Kılavuzu paylaş düğmesiyle PDF'i WhatsApp, Instagram ya da e-postayla gönderebilirsin."
+  },
+  {
+   "k": "Destek",
+   "s": "Size nasıl ulaşırım?",
+   "c": "Menüden Bize yaz bölümüne dokun ya da info@neticeoptik.com adresine e-posta gönder."
+  }
  ]
 }

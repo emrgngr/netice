@@ -115,6 +115,7 @@ class _ScoreScreenState extends State<ScoreScreen> {
     final target = p.targetScores[p.activeExam];
     return SCard(
       gradient: heroGradient(c),
+      art: 'results',
       radius: 24,
       padding: const EdgeInsets.all(20),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

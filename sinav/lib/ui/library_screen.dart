@@ -44,6 +44,7 @@ class LibraryScreen extends StatelessWidget {
           body: PageBody(max: 980, children: [
             SCard(
               gradient: heroGradient(c),
+              art: 'guide',
               radius: 26,
               padding: const EdgeInsets.all(20),
               child: Row(children: [

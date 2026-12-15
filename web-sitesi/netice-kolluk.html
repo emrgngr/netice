@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netice Kolluk · Polis, jandarma, bekçi ve askerî personel için mevzuat, ders ve soru bankası</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Netice Kolluk: Netice Sınav içinde kolluk personeli ve adayları için bölüm. 92 mevzuat konusu, 125 resmî metin (kanun, yönetmelik, Cumhurbaşkanlığı genelgesi), 8.200'ü aşkın ve sürekli artan gerekçeli cevaplı soru, 7.300'ü aşkın hap bilgi, 880'i aşkın terimlik kolluk sözlüğü; Polis Akademisi, bekçi, jandarma, sahil güvenlik, askerî ve terfi sınavları.">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Netice Kolluk · Polis, jandarma, bekçi ve askerî personel için mevzuat, ders ve soru bankası">
+<meta property="og:description" content="Netice Kolluk: Netice Sınav içinde kolluk personeli ve adayları için bölüm. 92 mevzuat konusu, 125 resmî metin (kanun, yönetmelik, Cumhurbaşkanlığı genelgesi), 8.200'ü aşkın ve sürekli artan gerekçeli cevaplı soru, 7.300'ü aşkın hap bilgi, 880'i aşkın terimlik kolluk sözlüğü; Polis Akademisi, bekçi, jandarma, sahil güvenlik, askerî ve terfi sınavları.">
+<meta property="og:image" content="https://www.neticeoptik.com/img/sinav/simge.png">
+<style>
+.sinav-sayfa .pembe { color: #F3D27A; }
+.sinav-sayfa .sinav-logo { height: 64px; width: auto; margin-bottom: 18px; display: block; }
+.sinav-sayfa .sinav-yakinda { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; color: var(--muted); font-weight: 600; margin-top: 8px; }
+.sinav-sayfa .yakinda-rozet { background: linear-gradient(180deg, #F6DC8C, #D4A63C); color: #2B1F05; border-radius: 999px; padding: 6px 14px; font-weight: 800; }
+.sinav-sayfa .grid .card h3 { margin-top: 0; }
+.sinav-sayfa .teller { display: flex; gap: 18px; justify-content: center; }
+.sinav-sayfa .teller .tel { width: min(46%, 260px); border-radius: 26px; overflow: hidden; border: 6px solid #0B241C; box-shadow: var(--shadow); }
+.sinav-sayfa .teller .tel img { display: block; width: 100%; height: auto; }
+.sinav-sayfa .sv-sekmeler { margin: 18px 0 20px; }
+.sinav-sayfa .sv-sekme { border: 0; cursor: pointer; font: inherit; font-weight: 600; color: inherit; }
+.sinav-sayfa .sv-sekme.secili { background: var(--mint-fill); color: #fff; }
+.sinav-sayfa .sv-no { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; border-radius: 999px; background: rgba(4,120,87,.16); text-align: center; margin-right: 8px; font-size: .82rem; }
+.sinav-sayfa .sv-sekme.secili .sv-no { background: rgba(255,255,255,.22); color: #fff; }
+.sinav-sayfa .sv-cerceve { border-radius: 18px; overflow: hidden; background: #04140F; box-shadow: var(--shadow); aspect-ratio: 16 / 9; margin: 0 auto; max-width: 1100px; }
+.sinav-sayfa .sv-cerceve.dikey { aspect-ratio: 9 / 16; max-width: 400px; }
+.sinav-sayfa .sv-cerceve video { display: block; width: 100%; height: 100%; object-fit: contain; background: #04140F; }
+.sinav-sayfa .sv-not { text-align: center; margin-top: 12px; }
+.sinav-sayfa .sv-yon { background: none; border: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+.sinav-sayfa .surum-rozet { display: inline-flex; align-items: center; gap: 8px; width: fit-content; background: var(--mint-fill); color: #fff; border-radius: 999px; padding: 6px 14px; font-weight: 800; font-size: .9rem; text-decoration: none; }
+.sinav-sayfa .yeni-liste { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+.sinav-sayfa .yeni-liste .card b.sayi { font-family: var(--display); font-size: 2rem; font-weight: 800; letter-spacing: -.03em; color: var(--mint); font-variant-numeric: tabular-nums; }
+.sinav-sayfa .yeni-not { margin-top: 22px; }
+.sinav-sayfa .guv-kitle { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 8px; }
+.sinav-sayfa .band.dark .card { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.12); color: var(--band-fg); }
+.sinav-sayfa .band.dark .card p { color: var(--band-muted); }
+.sinav-sayfa .guv-kurum { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; justify-content: space-between; padding: 22px 24px; border-radius: var(--radius); background: var(--mint-fill); color: #fff; }
+.sinav-sayfa .guv-kurum h3, .sinav-sayfa .guv-kurum p { color: #fff; margin: 0; }
+.sinav-sayfa .guv-kurum .btn { background: #fff; color: #05603F; }
+.sinav-sayfa .guv-not { font-size: .9rem; margin-top: 18px; }
+.duello-kod { font-family: var(--mono); font-size: clamp(28px, 7vw, 44px); font-weight: 600; letter-spacing: .08em; padding: 18px 22px; border-radius: var(--radius); background: var(--surface); border: 2px dashed var(--mint); text-align: center; word-break: break-all; }
+.kl-marka { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.kl-marka span { font-family: var(--display); font-weight: 800; font-size: 1.5rem; letter-spacing: .08em; color: #F3D27A; }
+.sinav-sayfa .hero .teller { align-self: center; }
+@media (min-width: 980px) { .hero.kl-hero .wrap { grid-template-columns: 1.15fr .85fr; align-items: center; } }
+.kl-sayilar .facts { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 900px) { .kl-sayilar .facts { grid-template-columns: repeat(6, 1fr); } }
+.kl-sekmeler { display: grid; gap: 10px; padding-left: 22px; margin: 6px 0 0; }
+.kl-sekmeler b { color: var(--mint); }
+.kl-sinav ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+.kl-sayilar .fact b { color: var(--mint); }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1366926624731215" crossorigin="anonymous"></script>
+</head>
+<body class="sinav-sayfa">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Netice ana sayfa"><picture><source srcset="img/logo_beyaz.png" media="(prefers-color-scheme: dark)"><img class="logo" src="img/logo.png" alt="Netice"></picture></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menü</button>
+    <nav class="menu" id="menu">
+      <a href="index.html">Ana sayfa</a>
+      <a href="ozellikler.html">Özellikler ve fiyatlar</a>
+      <a href="ornek-raporlar.html">Kılavuz ve örnekler</a>
+      <a href="ekranlar.html">Ekranlar</a>
+      <a href="akademi.html">Netice Akademi</a>
+      <a href="neden-netice.html">Neden Netice?</a>
+      <a href="sinav.html">Netice Sınav</a>
+      <a href="netice-kolluk.html" aria-current="page">Netice Kolluk</a>
+      <a href="indir.html">İndir ve SSS</a>
+      <a class="btn primary" href="indir.html">Ücretsiz indir</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero sinav-hero kl-hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="kl-marka"><img src="img/sinav/kolluk_logo.svg" alt="Netice Kolluk logosu" width="72" height="72"><span>NETİCE KOLLUK</span></div>
+        <span class="eyebrow">Polis · Jandarma · Sahil Güvenlik · Bekçi · Askerî personel · Gümrük muhafaza · İnfaz ve koruma · Özel güvenlik</span>
+        <h1>Görevin için ne gerekiyorsa <span class="pembe">tek yerde.</span></h1>
+        <p class="lead">Netice Kolluk, Netice Sınav uygulamasının içinde kolluk personeli ve adayları için kurulmuş ayrı bir bölüm. Mevzuat, ders anlatımı, hap bilgi, soru bankası, kolluk sözlüğü ve kariyer araçları yan yana: hem sınava hazırlanırken hem görevdeyken başvurulacak yer.</p>
+        <div class="row">
+          <a class="btn primary" href="sinav.html#indir">Netice Sınav'ı edin</a>
+          <a class="btn ghost" href="#amac">Neden kuruldu?</a>
+          <a class="btn ghost" href="#sinavlar">Hangi sınavlar?</a>
+        </div>
+        <div class="trust"><span>Kayıt gerekmez</span><span>İnternetsiz çalışır</span><span>Verilerin cihazında</span><span>Resmî kaynağa bağlantılı</span></div>
+      </div>
+      <div class="teller">
+        <div class="tel"><img src="img/sinav/tel_kolluk.jpg" alt="Netice Kolluk başlangıç sekmesi: mevzuat konusu, soru ve hap bilgi sayıları, görevine göre çalışma yolu" width="560" height="1212"></div>
+        <div class="tel"><img src="img/sinav/tel_kolluk_menu.jpg" alt="Menünün başında Ulusal sınavlar, Uluslararası sınavlar ve Netice Kolluk kartları" width="560" height="1212"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt kl-sayilar">
+    <div class="wrap">
+      <div class="facts">
+        <div class="fact"><b>92</b><span class="muted">mevzuat konusu</span></div>
+        <div class="fact"><b>125</b><span class="muted">resmî metin bağlantısı</span></div>
+        <div class="fact"><b>8.200+</b><span class="muted">soru, sürekli artıyor</span></div>
+        <div class="fact"><b>7.300+</b><span class="muted">hap bilgi</span></div>
+        <div class="fact"><b>880+</b><span class="muted">terimlik kolluk sözlüğü</span></div>
+        <div class="fact"><b>17</b><span class="muted">kolluk ve askerî sınav</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="amac">
+    <div class="wrap">
+      <div class="kl-amac">
+      <div class="kl-amac-art" aria-hidden="true"><img src="img/canva/hero_kolluk.webp" alt="" width="900" height="900" loading="lazy"></div>
+      <div class="head">
+        <span class="eyebrow">Kuruluş mantığı ve amaç</span>
+        <h2>Neden ayrı bir bölüm?</h2>
+        <p class="lead">Kolluk personelinin bilmesi gereken bilgi; kanunlara, yönetmeliklere, yönergelere, ders kitaplarına ve kurum duyurularına dağılmış durumda. Sınava hazırlanan aday da görevdeki personel de aynı soruya cevap arıyor: "Bu konuda mevzuat ne diyor, hangi madde, en son ne zaman değişti?" Netice Kolluk bu dağınıklığı toplamak için kuruldu.</p>
+      </div>
+      </div>
+      <div class="grid c3">
+        <div class="card"><h3>📚 Tek kaynak</h3><p>Mevzuat, konu anlatımı, hap bilgi ve sorular aynı konunun altında birbirine bağlı. Bir maddeyi okuyup hemen o maddeyle ilgili soruları çözebilirsin.</p></div>
+        <div class="card"><img class="art" src="img/canva/kolluk.webp" alt="" width="96" height="96" aria-hidden="true" loading="lazy"><h3>Dayanağı belli bilgi</h3><p>Her konunun altında dayanak maddesi, resmî metin bağlantısı ve "resmî metne göre güncellendi" tarihi var. Bilgiyi nereden aldığını her zaman görürsün.</p></div>
+        <div class="card"><h3>🎯 Göreve göre yol</h3><p>Başla sekmesinde görevini seçersin: polis, jandarma, sahil güvenlik, bekçi, askerî personel ya da aday. Uygulama sana uygun konuları ve çalışma sırasını önerir.</p></div>
+        <div class="card"><h3>🔄 Güncel kalır</h3><p>Mevzuat değiştiğinde uygulamada bilgi kartı çıkar, ilgili konular ve sorular güncellenir. Eski bilgiyle sınava girmezsin.</p></div>
+        <div class="card"><h3>📴 Görevde de çalışır</h3><p>İnternet gerekmez. Nöbette, yolda, sahada; telefonda ya da bilgisayarda aynı içerik.</p></div>
+        <div class="card"><h3>🔒 Gizlilik önce</h3><p>Hesap, sicil numarası ya da kimlik bilgisi istenmez. Çalışma verilerin, puanların ve notların yalnız senin cihazında kalır.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark" id="fayda">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Kolluk personeline faydası</span>
+        <h2>Sınavda da görevde de işine yarar</h2>
+        <p class="lead">Netice Kolluk yalnız sınav hazırlığı için değil; günlük görevde aklına takılan bir konuya hızlıca bakman için de tasarlandı.</p>
+      </div>
+      <div class="grid c3">
+        <div class="card"><h3>✅ Gerekçeli cevap ve çözüm</h3><p>Her sorunun altında doğru cevabın gerekçesi yazar. Takıldığında adım adım Çözüm yolu ve kademeli ipucu; yanlışların Çözüm defterine düşer.</p></div>
+        <div class="card"><h3>⚡ Hızlı cevap</h3><p>İfade alma, gözaltı süresi, arama, silah ruhsatı, trafik cezası… Aramaya yaz; kısa cevap, dayanak maddesi ve resmî metin bağlantısı en üstte çıkar.</p></div>
+        <div class="card"><h3>📈 Terfi ve rütbe sınavları</h3><p>Komiser yardımcılığı, rütbe terfi, kurs ve görevde yükselme sınavları için konu konu çalışma, deneme ve yanlış tekrarı.</p></div>
+        <div class="card"><h3>🗣️ Ortak dil</h3><p>880'i aşkın terimlik kolluk sözlüğü: her terimin tanımı ve dayanağı. Yeni başlayan personel ve adaylar için meslek dilini öğrenmenin kolay yolu.</p></div>
+        <div class="card"><h3>⏱️ Fiziki yeterlilik ve mülakat</h3><p>Parkur ve koşu kronometresi, gelişim grafiği, haftalık antrenman planı; sesli mülakat provası ve STAR yöntemiyle ipuçları.</p></div>
+        <div class="card"><h3>🌙 Nöbet ve vardiya düzeni</h3><p>12/24, 12/36, 24/48 gibi düzenini seç; izinli günlerine göre çalışma saati önerilir, terfi ve sınav tarihleri takvimine eklenir.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="gorevler">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Görevlere göre</span>
+        <h2>Hangi görevde ne bulursun?</h2>
+      </div>
+      <div class="grid c3">
+        <div class="card"><h3>👮 Emniyet</h3><p>Polis memurları, komiserler ve adaylar: Polis Vazife ve Salahiyet Kanunu, ceza ve ceza muhakemesi, trafik, toplantı ve gösteri yürüyüşleri, yabancılar ve uluslararası koruma, personel ve disiplin mevzuatı.</p></div>
+        <div class="card"><h3>🛡️ Jandarma ve Sahil Güvenlik</h3><p>Teşkilat, görev ve yetki mevzuatı, kırsal alanda kolluk görevleri, deniz yetki alanları, kaçakçılıkla mücadele; astsubay ve uzman erbaş sınavlarına hazırlık.</p></div>
+        <div class="card"><h3>🔦 Çarşı ve mahalle bekçileri</h3><p>Bekçilerin görev ve yetkileri, kimlik sorma, durdurma, yakalama ve kayıt işlemleri; bekçi alım sınavlarına hazırlık.</p></div>
+        <div class="card"><h3>🎖️ Askerî personel</h3><p>Askerî Genel Bilgiler dersi, personel ve disiplin mevzuatı, MSÜ, astsubay meslek yüksekokulları, uzman çavuş, sözleşmeli er, terfi ve kurs sınavları.</p></div>
+        <div class="card"><h3>🏛️ Gümrük muhafaza, infaz ve koruma</h3><p>Kaçakçılık ve gümrük mevzuatı; ceza infaz kurumları ve tutukevleri mevzuatı, infaz koruma memurluğu sınavına hazırlık.</p></div>
+        <div class="card"><h3>🧥 Özel güvenlik ve diğerleri</h3><p>Özel güvenlik görevlisi sınavı, güvenlik korucusu, itfaiye eri; misyon koruma ve yurt dışı görev (BM, NATO) için ayrı ders.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="sekmeler">
+    <div class="wrap">
+      <div class="feature">
+        <div class="stack">
+          <span class="eyebrow">Bölümün içi</span>
+          <h2>Yedi sekme, tek düzen</h2>
+          <ol class="kl-sekmeler">
+            <li><b>Başla:</b> görevini seç, sana uygun çalışma yolu ve özet sayılar.</li>
+            <li><b>Mevzuat:</b> teşkilat kanunları, yönetmelikler, ceza ve ceza muhakemesi, kamu hukuku, yabancılar, trafik, personel ve askerî mevzuat; madde madde anlatım ve resmî metin bağlantısı.</li>
+            <li><b>Ders anlatımları:</b> Kolluk Meslek Bilgisi, Askerî Genel Bilgiler, Misyon Koruma ve Yurt Dışı Görev, Mülakat ve Fiziki Yeterlilik dahil ayrıntılı konu anlatımı.</li>
+            <li><b>Hap bilgiler:</b> 7.300'ü aşkın kısa kart (madde madde mevzuat kartları dahil); sınavdan önce ya da nöbet arasında 5 dakikalık hızlı tekrar.</li>
+            <li><b>Soru bankası:</b> 8.200'ü aşkın soru (yeni sorular düzenli ekleniyor), her soruda gerekçeli cevap, adım adım çözüm yolu, konu testleri, süreli denemeler, yanlış tekrarı.</li>
+            <li><b>Sözlük:</b> 880'i aşkın kolluk terimi, tanım ve dayanak maddesiyle; kendini sözlük testiyle dene.</li>
+            <li><b>Kariyer ve saha:</b> fiziki yeterlilik kronometresi, mülakat provası, nöbet modu, terfi ve sınav takvimi.</li>
+          </ol>
+        </div>
+        <div class="teller">
+          <div class="tel"><img src="img/sinav/tel_mevzuat.jpg" alt="Netice Kolluk mevzuat bölümleri: teşkilat, yönetmelikler, ceza, kamu düzeni, yabancılar, trafik" width="560" height="1212" loading="lazy"></div>
+          <div class="tel"><img src="img/sinav/tel_kronometre.jpg" alt="Fiziki yeterlilik kronometresi: tur, hedef süre ve gelişim grafiği" width="560" height="1212" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="sinavlar">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Sınavlar</span>
+        <h2>Hazırlanabileceğin kolluk ve askerî sınavlar</h2>
+        <p class="lead">Her sınav için konu listesi, deneme ve geri sayım hazır. Soru sayıları ve süreler deneme boyutudur; resmî şartlar ve tarihler için kurumun güncel duyurusuna bakmanı öneririz.</p>
+      </div>
+      <div class="grid c3 kl-sinav">
+        <div class="card"><h3>Emniyet</h3><ul><li>Polis Akademisi giriş sınavı</li><li>Polis okulları (polis memurluğu)</li><li>Komiser yardımcılığı ve rütbe terfi</li><li>Özel harekât</li><li>Çarşı ve mahalle bekçisi</li></ul></div>
+        <div class="card"><h3>Jandarma, Sahil Güvenlik ve TSK</h3><ul><li>Jandarma ve Sahil Güvenlik Akademisi</li><li>Jandarma ve Sahil Güvenlik astsubay ve uzman erbaş</li><li>MSÜ askerî öğrenci</li><li>Astsubay meslek yüksekokulları</li><li>Uzman çavuş ve sözleşmeli er</li><li>TSK terfi ve kurs sınavları</li></ul></div>
+        <div class="card"><h3>Diğer güvenlik kadroları</h3><ul><li>Güvenlik korucusu</li><li>Gümrük muhafaza memurluğu</li><li>İnfaz ve koruma memurluğu</li><li>Özel güvenlik görevlisi (ÖGG)</li><li>İtfaiye eri</li><li>Misyon koruma ve yurt dışı görev (BM, NATO)</li></ul></div>
+      </div>
+
+      <div class="guv-kurum">
+        <div class="stack" style="gap:6px">
+          <h3>Kurum paketi: birlik ve müdürlükler için toplu kullanım</h3>
+          <p>Eğitim şubesi bir grup kurar, personel kodla katılır; eğitim panosundan ödev verilir, ilerleme izlenir, kurum ligiyle birlikler arası deneme yarışı yapılır.</p>
+        </div>
+        <a class="btn" href="mailto:info@neticeoptik.com?subject=Netice%20Kolluk%20kurum%20paketi">info@neticeoptik.com</a>
+      </div>
+      <p class="muted guv-not">Netice Kolluk resmî bir kurum yayını değildir; herhangi bir kurumun amblemini kullanmaz. Bilgiler resmî metne dayanır ve kaynağı gösterilir, ancak bağlayıcı olan her zaman yürürlükteki resmî metindir.</p>
+    </div>
+  </section>
+
+  <section class="band dark">
+    <div class="wrap" style="text-align:center">
+      <h2>Netice Kolluk, Netice Sınav'ın içinde ücretsiz.</h2>
+      <p class="lead" style="margin:10px auto 22px">Uygulamayı aç, menünün başındaki Netice Kolluk kartına dokun.</p>
+      <div class="row" style="justify-content:center"><a class="btn primary" href="sinav.html#indir">Netice Sınav'ı edin</a><a class="btn ghost" href="sinav.html#guvenlik">Netice Sınav sayfasında gör</a></div>
+    </div>
+  </section>
+</main>
+
+
+
+<footer>
+  <div class="wrap">
+    <div class="stack" style="gap:10px">
+      <a class="brand" href="index.html" aria-label="Netice ana sayfa"><img class="logo" src="img/logo_beyaz.png" alt="Netice"></a>
+      <p>Optik okuma, soru bankası ve sınav analizi. Kayıt gerekmez, verileriniz cihazınızda.</p>
+      <div class="sosyal" data-sosyal><a class="s-instagram acik" data-sosyal-ag="instagram" href="https://www.instagram.com/neticeoptik/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="3" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="2.4" fill="none" stroke="#fff" stroke-width="1.6"/><circle cx="14.9" cy="9.1" r=".8" fill="#fff"/></svg></a><a class="s-facebook acik" data-sosyal-ag="facebook" href="https://www.facebook.com/neticeoptik" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M11.3 19v-9.4c0-1.8 1-3.2 3.2-3.2h.9M8.6 11.3h6" fill="none" stroke="#fff" stroke-width="2.3"/></svg></a><a class="s-youtube acik" data-sosyal-ag="youtube" href="https://www.youtube.com/@neticeoptik" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><rect x="5.3" y="7.2" width="13.4" height="9.6" rx="2.4" fill="#fff"/><path d="M10.8 9.4l4.1 2.6-4.1 2.6z" fill="#FF0000"/></svg></a><a class="s-x acik" data-sosyal-ag="x" href="https://x.com/neticeoptik" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M7.7 7.2l8.6 9.6" stroke="#fff" stroke-width="2.4"/><path d="M16.1 7.2L7.9 16.8" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/></svg></a></div>
+    </div>
+    <nav aria-label="Sayfalar"><a href="index.html">Ana sayfa</a><a href="ozellikler.html">Özellikler ve fiyatlar</a><a href="ornek-raporlar.html">Kılavuz ve örnekler</a><a href="ekranlar.html">Ekranlar</a><a href="akademi.html">Netice Akademi</a><a href="neden-netice.html">Neden Netice?</a><a href="sinav.html">Netice Sınav</a><a href="netice-kolluk.html">Netice Kolluk</a><a href="indir.html">İndir ve SSS</a><a href="indir.html#iletisim">İletişim</a><a href="gizlilik.html">Gizlilik ve KVKK</a><a href="kullanim-sartlari.html">Kullanım şartları</a><a href="gizlilik.html#cerez" data-cerez-ayar>Çerez tercihleri</a></nav>
+    <div class="stack f-ilet" style="gap:8px"><span class="f-baslik">İletişim</span><a href="mailto:info@neticeoptik.com">info@neticeoptik.com</a><a class="f-wa" href="https://wa.me/905558259585" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><span class="wa-ikon"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#fff" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2zm0 16a7.2 7.2 0 0 1-3.7-1l-.3-.2-2.7.7.7-2.6-.2-.3A7.2 7.2 0 1 1 12 19.2zm4-5.4c-.2-.1-1.3-.7-1.5-.7-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a5.9 5.9 0 0 1-2.9-2.6c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.4a.8.8 0 0 0-.6.3 2.5 2.5 0 0 0-.8 1.9 4.4 4.4 0 0 0 .9 2.3 10 10 0 0 0 3.8 3.4c1.4.6 2 .7 2.7.6.4-.1 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1l-.3-.2z"/></svg></span><span>WhatsApp ile yazın</span></a><address translate="no">Çaydaçıra Mahallesi<br>4131 Sokak<br>Merkez / ELAZIĞ<br>TÜRKİYE</address></div>
+    <div class="stack f-indir" style="gap:10px"><span class="f-baslik">Uygulamayı indirin</span><div class="f-rozet"><a href="https://apps.apple.com/app/id6838423827" target="_blank" rel="noopener"><img src="img/app_store_tr.svg" alt="App Store'dan indirin" height="40"></a><a href="https://play.google.com/store/apps/details?id=com.netice.netice" target="_blank" rel="noopener"><img src="img/google_play_tr.png" alt="Google Play'den alın" height="40"></a><a href="https://apps.microsoft.com/detail/9NWZCSG73NHL" target="_blank" rel="noopener"><img src="img/microsoft_tr.svg" alt="Microsoft Store'dan alın" height="40"></a><a href="https://apps.apple.com/app/id6838423827" target="_blank" rel="noopener"><img src="img/mac_app_store_tr.svg" alt="Mac App Store'dan indirin" height="40"></a></div></div>
+  </div>
+  <div class="wrap f-alt"><span>© 2026 Netice</span></div>
+</footer>
+<div class="cerez" id="cerez" role="dialog" aria-label="Çerez izni" hidden>
+  <p>Reklamlarımızın işe yarayıp yaramadığını ölçmek için Meta (Facebook, Instagram) çerezi kullanmak istiyoruz. Uygulamadaki öğrenci ve sınav bilgileriniz bu çereze hiç girmez. <a href="gizlilik.html#cerez">Ayrıntılar</a></p>
+  <div class="cerez-dugme"><button type="button" data-cerez="hayir">Reddet</button><button type="button" data-cerez="evet">Kabul et</button></div>
+</div>
+<script src="site.js"></script>
+</body>
+</html>

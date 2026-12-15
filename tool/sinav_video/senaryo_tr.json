@@ -6,7 +6,7 @@
    "tur": "ekran",
    "ekran": "tel_00_ilk_acilis",
    "manset": "200.000+ SORU.\nTÜM SINAVLAR.",
-   "metin": "Otuz yedi bini aşkın soru, dört yüzü aşkın konu; Türkiye'nin ve dünyanın sınavları tek uygulamada: Netice Sınav.",
+   "metin": "İki yüz bini aşkın soru, dört yüz doksanı aşkın konu; Türkiye'nin ve dünyanın sınavları tek uygulamada: Netice Sınav.",
    "isaretler": [
     {
      "kutu": [
@@ -237,7 +237,7 @@
     {
      "id": "d_kapak",
      "tur": "kapak",
-     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. Kamu Personeli Seçme Sınavı'ndan Liselere Geçiş Sistemi'ne, Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan polis ve askerî sınavlara, uluslararası dil ve üniversite sınavlarına kadar; otuz yedi bini aşkın soruyla hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
+     "metin": "Netice Sınav'a hoş geldin. Bu videoda uygulamayı baştan sona, bölüm bölüm tanıyacaksın. Kamu Personeli Seçme Sınavı'ndan Liselere Geçiş Sistemi'ne, Yabancı Dil Bilgisi Seviye Tespit Sınavı'ndan polis ve askerî sınavlara, uluslararası dil ve üniversite sınavlarına kadar; iki yüz bini aşkın soruyla hazırlığın için ihtiyacın olan her şey tek bir uygulamada."
     },
     {
      "id": "d_vaat",
@@ -442,7 +442,7 @@
       "LGS: Fen Bilimleri, İnkılap Tarihi, Din Kültürü",
       "Yabancı dil sınavında 23 dil"
      ],
-     "metin": "Soru bankası otuz yedi bini aştı; on yedi bini aşkın özgün sorunun yanında açık lisanslı kaynaklardan yirmi bini aşkın soru var. Liselere Geçiş Sistemi için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü; öğretmen adayları için Milli Eğitim Bakanlığı Akademiye Giriş Sınavı ve yirmi beş Öğretmenlik Alan Bilgisi Testi branşının tamamı geldi. Yabancı Dil Bilgisi Seviye Tespit Sınavı'nda yirmi üç dil var.",
+     "metin": "Soru bankası iki yüz bini aştı; doksan üç bin sekiz yüzü aşkın özgün sorunun yanında açık lisanslı kaynaklardan yüz sekiz bin üç yüzü aşkın soru var. Liselere Geçiş Sistemi için Fen Bilimleri, İnkılap Tarihi ve Din Kültürü; öğretmen adayları için Milli Eğitim Bakanlığı Akademiye Giriş Sınavı ve yirmi beş Öğretmenlik Alan Bilgisi Testi branşının tamamı geldi. Yabancı Dil Bilgisi Seviye Tespit Sınavı'nda yirmi üç dil var.",
      "isaretler": [
       {
        "kutu": [
@@ -685,6 +685,19 @@
       }
      ],
      "ekran_pc": "pc_07_deneme"
+    },
+    {
+     "id": "d_sure_uyari",
+     "tur": "ekran",
+     "ekran": "tel_98_sure_uyarilari",
+     "ekran_pc": "pc_98_sure_uyarilari",
+     "baslik": "Süre uyarı melodileri",
+     "maddeler": [
+      "10, 5 ve 1 dakika kala uyarı",
+      "Süre bitince kısa melodi",
+      "8 melodi, ses ve titreşim ayarı"
+     ],
+     "metin": "Süreli denemede süreyi yönetmek kolaylaştı. On, beş ve bir dakika kala, süre bitince de kısa bir melodi çalar; ekranda kalan süre kartı belirir. Profilde Süre uyarıları bölümünden sekiz melodiden birini seç, sesi ve titreşimi ayarla."
     },
     {
      "id": "d_serit",
@@ -1024,7 +1037,7 @@
   },
   {
    "id": "duello",
-   "baslik": "Arkadaşınla düello",
+   "baslik": "Arkadaşınla düello ve canlı yarışma",
    "sahneler": [
     {
      "id": "d_duello",
@@ -1073,6 +1086,36 @@
       }
      ],
      "ekran_pc": "pc_11_duello"
+    },
+    {
+     "id": "d_canli_yarisma",
+     "tur": "ekran",
+     "ekran": "tel_97_canli_yarisma",
+     "ekran_pc": "pc_97_canli_yarisma",
+     "ekran2": "tel_97b_yarisma_oda",
+     "ekran2_pc": "pc_97b_yarisma_oda",
+     "baslik": "Arkadaşlarınla canlı yarışma",
+     "maddeler": [
+      "Sınavı, dersi ve soru sayısını seç",
+      "Karekodu okutan katılır, uygulama gerekmez",
+      "Aynı Wi-Fi'da, internetsiz",
+      "100 kişiye kadar"
+     ],
+     "metin": "Aynı ortamdaki arkadaşlarınla canlı yarışma da kurabilirsin. Sınavı, dersi, zorluğu ve soru sayısını seç; bir yarışma odası açılır. Arkadaşların karekodu telefon kamerasıyla okutur, takma adını seçip tarayıcıdan katılır; uygulama yüklemeleri gerekmez. Aynı Wi-Fi'da, internetsiz çalışır."
+    },
+    {
+     "id": "d_yarisma_siralama",
+     "tur": "ekran",
+     "ekran": "tel_97c_yarisma_siralama",
+     "ekran_pc": "pc_97c_yarisma_siralama",
+     "baslik": "Hızlı ve doğru olan kazanır",
+     "maddeler": [
+      "Sorular herkese aynı anda",
+      "Doğru ve hızlı cevap çok puan",
+      "Seri puanı",
+      "Her sorudan sonra sıralama, sonunda kürsü"
+     ],
+     "metin": "Sorular herkesin ekranına aynı anda gelir. Doğru ve hızlı cevap çok puan alır, üst üste doğrular seri puanı kazandırır. Her sorudan sonra doğru cevap ve canlı sıralama görünür; yarışmanın sonunda kürsüye çıkanlar belli olur."
     }
    ]
   },
@@ -1131,8 +1174,24 @@
   },
   {
    "id": "guvenlik",
-   "baslik": "Güvenlik ve Askerî",
+   "baslik": "Netice Kolluk",
    "sahneler": [
+    {
+     "id": "d_kolluk_bolum",
+     "tur": "ekran",
+     "ekran": "tel_96_netice_kolluk",
+     "ekran_pc": "pc_96_netice_kolluk",
+     "ekran2": "tel_96b_kolluk_mevzuat",
+     "ekran2_pc": "pc_96b_kolluk_mevzuat",
+     "baslik": "Netice Kolluk: her şey tek yerde",
+     "maddeler": [
+      "Menüde ayrı kategori",
+      "Görevine göre çalışma yolu",
+      "Mevzuat, ders anlatımı, hap bilgi, soru bankası",
+      "72 terimlik kolluk sözlüğü"
+     ],
+     "metin": "Menünün en üstünde artık üç kategori var: Ulusal sınavlar, Uluslararası sınavlar ve Netice Kolluk. Netice Kolluk; polis, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza ve infaz koruma için kolluğu ilgilendiren her şeyi tek yerde toplar. Görevini seç, sana göre bir çalışma yolu çıksın. Mevzuat sekmesinde kanun, yönetmelik ve yönergeler resmî metin bağlantısıyla; ders anlatımları, hap bilgiler, sekiz bin iki yüzü aşkın ve sürekli büyüyen soru bankası ve dayanak maddeli sözlük yan yana."
+    },
     {
      "id": "d_guv_merkez",
      "tur": "ekran",
@@ -1141,7 +1200,7 @@
      "ekran_pc": "pc_70_guvenlik_merkezi",
      "ekran2_pc": "pc_71_guvenlik_sinavlari",
      "baslik": "Kolluk ve askerî personel merkezi",
-     "metin": "Yeni Güvenlik ve Askerî bölümü; polis, jandarma, sahil güvenlik ve Türk Silahlı Kuvvetleri personeli ile adayları için. Polis Akademisi, polis okulları, komiser yardımcılığı ve rütbe terfi, özel harekât, bekçilik, Jandarma ve Sahil Güvenlik Akademisi, astsubay ve uzman erbaş, Millî Savunma Üniversitesi, gümrük muhafaza, infaz koruma, özel güvenlik, itfaiye ve misyon koruma görevleri burada.",
+     "metin": "Netice Kolluk; polis, jandarma, sahil güvenlik ve Türk Silahlı Kuvvetleri personeli ile adayları için. Polis Akademisi, polis okulları, komiser yardımcılığı ve rütbe terfi, özel harekât, bekçilik, Jandarma ve Sahil Güvenlik Akademisi, astsubay ve uzman erbaş, Millî Savunma Üniversitesi, gümrük muhafaza, infaz koruma, özel güvenlik, itfaiye ve misyon koruma görevleri burada.",
      "isaretler": [
       {
        "kutu": [
@@ -1679,7 +1738,7 @@
       "Vatandaşlık soruları, telifsiz edebî metinler",
       "Her soruda kaynak ve lisans"
      ],
-     "metin": "On yedi bini aşkın soru bizim yazdığımız özgün sorulardır. Bunlara ticari kullanıma izin veren açık lisanslı kaynaklardan matematik problemleri, yirmi dilde çeviri cümleleri, Amerikan vatandaşlık soruları ve telifsiz edebî metinler eklendi. Her soruda kaynak ve lisans yazar."
+     "metin": "Doksan üç bin sekiz yüzü aşkın soru bizim yazdığımız özgün sorulardır. Bunlara ticari kullanıma izin veren açık lisanslı kaynaklardan matematik problemleri, yirmi dilde çeviri cümleleri, Amerikan vatandaşlık soruları ve telifsiz edebî metinler eklendi. Her soruda kaynak ve lisans yazar."
     }
    ]
   },

@@ -821,7 +821,7 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
         // Masaüstü: özet paneli ile puan dağılımı yan yana, eşit yükseklikte.
         IntrinsicHeight(
           child: Row(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            Expanded(flex: 5, child: HeroPanel(
+            Expanded(flex: 5, child: HeroPanel(art: IllustrationKind.results, 
         child: Row(children: [
           ScoreRing(
             value: st.mean / exam.rule.maxScore * 100,
@@ -867,7 +867,7 @@ class _ResultsTabState extends State<_ResultsTab> with SelectableState<_ResultsT
           ]),
         )
       else ...[
-      HeroPanel(
+      HeroPanel(art: IllustrationKind.results, 
         child: Row(children: [
           ScoreRing(
             value: st.mean / exam.rule.maxScore * 100,
@@ -1320,7 +1320,7 @@ class _AnalysisTab extends StatelessWidget {
     const levelColors = [NColors.emerald, Color(0xFF34D399), NColors.amber, Color(0xFFF59E0B), NColors.coral];
 
     return PanelBoard(padding: const EdgeInsets.fromLTRB(20, 12, 20, 100), children: [
-      HeroPanel(
+      HeroPanel(art: IllustrationKind.results, 
         padding: const EdgeInsets.all(18),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('RAPOR AL'),

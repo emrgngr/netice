@@ -533,7 +533,12 @@ class _Kategoriler extends StatelessWidget {
                   child: Padding(
                     padding: const EdgeInsets.fromLTRB(10, 12, 10, 12),
                     child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                      if (i == 2) const KollukLogo(size: 30) else Icon(it.$2, color: c.accInk, size: 26),
+                      if (i == 2)
+                        const KollukLogo(size: 30)
+                      else
+                        // Premium 3B görsel (Canva); yüklenemezse eski simge.
+                        Image.asset('assets/cizim/${i == 0 ? 'ulusal' : 'uluslararasi'}.webp',
+                            width: 30, height: 30, errorBuilder: (_, _, _) => Icon(it.$2, color: c.accInk, size: 26)),
                       const SizedBox(height: 8),
                       SizedBox(
                         height: 36,
