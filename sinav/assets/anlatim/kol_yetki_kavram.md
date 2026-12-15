@@ -252,7 +252,7 @@ Kolluk, şüphelinin **ifadesini alır**; şüphelinin hâkim veya mahkeme taraf
 
 ### Zorunlu müdafi
 
-CMK m.150'ye göre; şüpheli **18 yaşını doldurmamışsa**, kendisini savunamayacak derecede **malulse**, **sağır veya dilsizse** ya da üst sınırı beş yıldan fazla hapis cezasını gerektiren suçlardan dolayı soruşturma yapılıyorsa, istemi aranmaksızın müdafi görevlendirilir.
+CMK m.150'ye göre; şüpheli **18 yaşını doldurmamışsa**, kendisini savunamayacak derecede **malulse**, **sağır veya dilsizse** ya da alt sınırı beş yıldan fazla hapis cezasını gerektiren suçlardan dolayı soruşturma yapılıyorsa, istemi aranmaksızın müdafi görevlendirilir.
 
 :::ornek Örnek 5 — Senaryo: İfade alma
 Bir hırsızlık şüphelisinin ifadesini alan kolluk görevlisi, şüpheliye "İtiraf edersen savcıya söyler, seni hemen bıraktırırım; konuşmazsan sabaha kadar burada uyutmadan bekletiriz." demiştir. Şüpheli bunun üzerine suçu üstlenen bir ifade vermiştir.
