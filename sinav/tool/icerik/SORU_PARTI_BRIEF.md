@@ -35,6 +35,10 @@ Sana verilen her KONU için `content/ek/<konu_id>__<parti>.json` dosyası (parti
 ## Doğruluk ve telif
 - Açık kaynaklardaki (kanun metinleri, resmî yönetmelikler, açık ders kitapları, ansiklopedik bilgi) BİLGİYE dayan,
   ama soruları tamamen kendin yaz. ÖSYM, MEB, yayınevi ya da kurs sorularını KOPYALAMA, uyarlama da.
+- MEVZUAT GÜNCELLİĞİ: kural/süre/rakam yazmadan önce kanunun GÜNCEL metnini oku (www.mevzuat.gov.tr; curl zaman aşımına
+  düşerse PDF'i WebFetch ile indir, pdftotext ile oku; bedesten.adalet.gov.tr ve resmigazete.gov.tr yedek). Bellekteki bilgiye
+  güvenme: 2024–2026 değişiklikleri (ör. TCK 7550/7593, 926 7551/7578, 3269/6191 7588, PAEM ve JSGA yönetmelik değişiklikleri,
+  Anayasa m.145 mülga → m.142, Genelkurmay MSB'ye bağlı) ve AYM iptalleri soruları sık bozuyor. Dönemsel TL tutarı sorma.
 - Emin olmadığın madde numarası, tarih, rakam, süre yazma. Madde numarası yerine kuralın kendisini sor.
 - Türkçe TDK yazımına uygun; yabancı dil derslerinde soru o dilin sınav biçiminde.
 - Aynı soru kökünü kalıp değiştirip çoğaltma (yalnız isim/sayı değiştirerek "yeni" soru yapma); her soru ayrı bir bilgiyi ölçsün.
