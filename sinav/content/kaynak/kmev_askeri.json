@@ -3166,7 +3166,7 @@
     ],
     [
      "Genel haklar ve yükümlülükler (m. 5–10, 112–116)",
-     "Subay ve astsubaylar mal bildiriminde bulunur. Kanunda yazılı hâller dışında subaylığa ve astsubaylığa son verilemez, aylık ve hakları elinden alınamaz. Emeklilik ocak, şubat, temmuz veya ağustos aylarında istenebilir. Muvazzaf subay ve astsubaylar nasıptan itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez; yabancı uyruklu kişiyle Bakanlıkça uygun görülmeyen evlilik yapan veya Türk vatandaşlığını kaybedenler istifa etmiş sayılır. İstifa hakkını kazananlar ocak ve şubat aylarında istifa isteyebilir."
+     "Subay ve astsubaylar mal bildiriminde bulunur. Kanunda yazılı hâller dışında subaylığa ve astsubaylığa son verilemez, aylık ve hakları elinden alınamaz. Emeklilik ocak, şubat, temmuz veya ağustos aylarında istenebilir; bu aylar dışındaki istemler ancak ilgili kuvvet komutanı, JGK veya SGK Komutanının uygun görmesiyle kabul edilebilir (m. 8). Muvazzaf subay ve astsubaylar nasıptan itibaren fiilen on beş yıl hizmet etmedikçe istifa edemez; yabancı uyruklu kişiyle Bakanlıkça uygun görülmeyen evlilik yapan veya Türk vatandaşlığını kaybedenler istifa etmiş sayılır. İstifa hakkını kazananlar ocak ve şubat aylarında istifa isteyebilir; bu aylar dışındaki istifa ancak ilgili kuvvet komutanının uygun görmesiyle kabul edilebilir (m. 116)."
     ],
     [
      "Subay rütbeleri ve bekleme süreleri (m. 29–32)",
@@ -3190,7 +3190,7 @@
     "Mareşal/büyükamiral: savaşta olağanüstü yararlık, kanunla (m. 29).",
     "Astsubay: astçavuş 8 ay, çavuş 3, kıdemli çavuş 3, üstçavuştan itibaren 6 yıl (m. 78).",
     "İstifa yükümlülüğü: fiilen 15 yıl (m. 112).",
-    "Emeklilik ayları: ocak, şubat, temmuz, ağustos; istifa ayları ocak, şubat (m. 8, 116).",
+    "Emeklilik ayları: ocak, şubat, temmuz, ağustos; istifa ayları ocak, şubat; bu aylar dışındaki istemler ancak kuvvet komutanının uygun görmesiyle kabul edilir (m. 8, 116).",
     "Yıllık izin 30 gün + mazeret 15 gün; devir toplam 60 günü geçemez (m. 125, 129)."
    ],
    "haps": [
@@ -3211,7 +3211,7 @@
     },
     {
      "f": "Ocak-Şubat-Temmuz-Ağustos",
-     "b": "Emeklilik bu dört ayda istenir; istifa yalnız ocak ve şubatta.",
+     "b": "Emeklilik bu dört ayda istenir; istifa ocak ve şubatta. Bu aylar dışında ancak kuvvet komutanı uygun görürse kabul edilir.",
      "hot": false
     },
     {
@@ -15581,7 +15581,7 @@
     ],
     [
      "Terfi, tedavi ve izin (m. 9–11)",
-     "Kademe ilerlemesi için kademede en az bir yıl ve olumlu sicil; derece yükselmesi için derecede en az üç yıl ve üçüncü kademede bir yıl gerekir. En az bir yıl başarılı hizmet eden uzman onbaşılar uzman çavuşluğa terfi eder. Hava değişimi ve istirahat toplamı son bir yılda üç ayı geçemez; geçenlerin ilişiği kesilir. Yıllık izin otuz gün (yol hariç), mazeret izni on beş güne kadardır; yakının ölümü ve eşin doğumunda on gün, kendisinin veya çocuğunun evlenmesinde yedi gün, afetlerde yılda otuz güne kadar izin verilir; devredilen izinle toplam altmış günü geçemez."
+     "Kademe ilerlemesi için kademede en az bir yıl ve olumlu sicil; derece yükselmesi için derecede en az üç yıl ve üçüncü kademede bir yıl gerekir. En az bir yıl başarılı hizmet eden uzman onbaşılar uzman çavuşluğa terfi eder. Hava değişimi ve istirahat toplamı son bir yılda üç ayı geçemez; geçenlerin ilişiği kesilir. Görevden dolayı saldırı, kaza veya meslek hastalığında iyileşinceye kadar ilişik kesilmez; kanser gibi uzun süreli hastalıklarda toplam üç yıla kadar tedavi, istirahat veya hava değişimi verilebilir. Yıllık izin otuz gün (yol hariç), mazeret izni on beş güne kadardır; yakının ölümü ve eşin doğumunda on gün, kendisinin veya çocuğunun evlenmesinde yedi gün, afetlerde yılda otuz güne kadar izin verilir; devredilen izinle toplam altmış günü geçemez."
     ],
     [
      "Sözleşmenin feshi ve astsubaylığa geçiş (m. 12–15)",
@@ -15594,7 +15594,7 @@
     "İlk sözleşme 2–5 yıl; sonrakiler 1–5 yıl, yaş haddine kadar (m. 5).",
     "Er ve emsal erbaşın üstü; askerî öğrencilerle astlık-üstlük yok (m. 6).",
     "Sicil tam notu 100; olumlu sicil ≥ %60; sicil yılı 2 Mayıs (m. 8/A).",
-    "Hava değişimi + istirahat son 1 yılda 3 ayı geçerse ilişik kesilir (m. 10).",
+    "Hava değişimi + istirahat son 1 yılda 3 ayı geçerse ilişik kesilir; görevden doğan saldırı, kaza, meslek hastalığı ile uzun süreli hastalıklar (toplam 3 yıla kadar) istisnadır (m. 10).",
     "Yıllık izin 30 gün, mazeret 15 gün; devirle en fazla 60 gün (m. 11).",
     "İntibak dönemi ilk 5 ay (m. 12).",
     "Bir sözleşme yılında mazeretsiz 7 gün göreve gelmemek → fesih (m. 12/C).",
@@ -19303,7 +19303,7 @@
       "Uzman Erbaş Kanunu"
      ],
      "a": 0,
-     "e": "Sözleşmeli erbaş ve erler de askerlik çağı içinde yedek personel sayılır; terhis kaydı, yedeklik yoklaması, hizmete çağrılma gibi konularda Kanun’da hüküm yoksa askerlik mevzuatı uygulanır.",
+     "e": "Terhis kaydı, yedeklik yoklaması, hizmete çağrılma gibi konularda Kanun’da hüküm yoksa askerlik mevzuatı (Kanun’un atfıyla 1111 ve 1076 sayılı Kanunlar) uygulanır (6191 m. 4/7).",
      "l": 2
     },
     {
@@ -19541,16 +19541,16 @@
      "l": 2
     },
     {
-     "q": "Sözleşmeli Er Fatih, bir takvim yılı içinde görevle ilgisi olmayan bir hastalık nedeniyle toplam yirmi gün hastalık izni kullanmıştır. 6191 sayılı Kanun’a göre hangisi doğrudur?",
+     "q": "Sözleşmeli Er Fatih, bir takvim yılı içinde görevle ilgisi olmayan bir hastalık nedeniyle tek hekim raporlarıyla toplam yirmi gün hastalık izni kullanmıştır. 6191 sayılı Kanun’a göre hangisi doğrudur?",
      "o": [
       "Hiçbir kesinti yapılmaz",
       "Sözleşmesi feshedilir",
-      "On beş günü aşan hastalık izni nedeniyle ücretinden belirli kesinti yapılır",
+      "On beş günü aşan beş güne isabet eden aylık ücreti yüzde on eksik ödenir",
       "Yıllık izninden düşülür",
       "Ücretinin tamamı kesilir"
      ],
      "a": 2,
-     "e": "Bir takvim yılında hastalık izni toplamı on beş günü aşanların ücretinden belirli kesinti yapılır; görev kaynaklı yaralanma ve uzun süreli hastalıklar hariçtir.",
+     "e": "6191 m. 7/13: bir takvim yılında kullanılan hastalık izni toplamı on beş günü aşanlara, aşan günlere isabet eden aylık ücretleri yüzde on eksik ödenir. Sağlık kurulu raporuyla verilen izinler, kanser, verem gibi uzun süreli tedavi gerektiren hastalıklar, yatarak tedavi süreleri ile terörle mücadele veya hudut birliklerindeki görevleri nedeniyle yaralananlar bu hesaba girmez. Fatih’in 20 günlük iznin 15 günü aşan 5 günü için kesinti yapılır; sözleşme feshedilmez, izin yıllık izinden düşülmez.",
      "l": 3
     },
     {
@@ -19576,7 +19576,7 @@
       "Ayrılmak için garnizon komutanının yazılı onayı gerekir"
      ],
      "a": 3,
-     "e": "Sözleşmeli erbaş ve erler sözleşme süresince kışlada iskân edilir; görevi aksatmamak şartıyla hafta içi mesai sonrası ve hafta sonu ayrılmalarına izin verilir ve subay-astsubay servislerinden yararlanabilirler.",
+     "e": "Sözleşmeli erbaş ve erler sözleşme süresince kışlada iskân edilir; görevi aksatmamak şartıyla hafta içi mesai sonrası ve hafta sonu ayrılmalarına izin verilir ve izin verilenler mesaiye gidiş ve gelişlerinde subay ve astsubay servislerinden yararlanabilir (6191 m. 8/8).",
      "l": 2
     },
     {
@@ -19693,7 +19693,7 @@
       "Sözleşmeli erlik, askerlik yükümlülüğünü de yerine getirme yolu olur."
      ],
      "a": 4,
-     "e": "Askerliğini yapmamış, en az ortaöğretim mezunu ve yaş şartlarını taşıyan kişiler de sözleşmeli er olabilir; bu grup için sözleşmeli erlik askerlik yükümlülüğünün de yerine getirilmesini sağlayan bir yoldur.",
+     "e": "Askerliğini yapmamış, en az ortaöğretim mezunu ve yaş şartlarını taşıyan kişiler de sözleşmeli er olabilir; bu grup için sözleşmeli erlik askerlik yükümlülüğünün de yerine getirilmesini sağlayan bir yoldur. Sözleşmesi sona erenlerin hizmette geçen sürelerinin üçte biri yükümlülük süresini karşılıyorsa askerliğini yapmış sayılır; karşılamıyorsa kalan süre tamamlattırılır (6191 ek m. 3).",
      "l": 2
     },
     {
@@ -19762,7 +19762,7 @@
      "l": 2
     },
     {
-     "q": "Sözleşmeli Er Selin’in kadro görevi bir gözetleme kulesindedir. Bölük komutanı ona ayrıca nöbet ve koğuş düzeniyle ilgili görevler de vermiştir. 6191 sayılı Kanun’a göre bu durum hakkında hangisi doğrudur?",
+     "q": "Sözleşmeli Er Selim’in kadro görevi bir gözetleme kulesindedir. Bölük komutanı ona ayrıca nöbet ve koğuş düzeniyle ilgili görevler de vermiştir. 6191 sayılı Kanun’a göre bu durum hakkında hangisi doğrudur?",
      "o": [
       "Yalnızca kadro görevini yapabilir, başka görev verilemez.",
       "İç Hizmet Kanunu’ndaki er görevlerini de yapar.",
@@ -19849,7 +19849,7 @@
       "Yalnızca sözlü uyarı"
      ],
      "a": 3,
-     "e": "Terör örgütleriyle eylem birliği içinde olmak, yardım etmek veya propagandasını yapmak sözleşmenin fesih sebeplerindendir. Ayrıca adli süreç yürütülür; fesih işlemi adli sonucu beklemek zorunda değildir.",
+     "e": "Terör örgütleriyle eylem birliği içinde olmak, yardım etmek veya propagandasını yapmak sözleşmenin fesih sebeplerindendir. (6191 m. 6/4-ı, 2024 eki).",
      "l": 1
     },
     {
@@ -19931,16 +19931,16 @@
      "l": 2
     },
     {
-     "q": "Hafta sonu görev yerinden ayrılmasına izin verilen Sözleşmeli Er Kader, şehir merkezine gitmek için askerî servis araçlarını kullanmak istemektedir. 6191 sayılı Kanun’a göre hangisi doğrudur?",
+     "q": "Hafta içi mesai sonrasında görev yerinden ayrılmasına izin verilen Sözleşmeli Er Kadir, ertesi sabah mesaiye gelirken askerî servis araçlarını kullanmak istemektedir. 6191 sayılı Kanun’a göre hangisi doğrudur?",
      "o": [
       "Servis yalnızca yükümlü erlere ayrılmıştır.",
       "Servisi kullanabilmesi için ücretinin yarısını ödemesi gerekir.",
-      "İzinliler subay ve astsubay servislerinden yararlanabilir.",
+      "Görev yerinden ayrılmasına izin verilenler mesaiye gidiş ve gelişlerinde subay ve astsubay servislerinden yararlanabilir.",
       "Sözleşmeli erler hiçbir askerî araçtan yararlanamaz.",
       "Yalnızca sözleşmeli çavuşlar servisten yararlanabilir."
      ],
      "a": 2,
-     "e": "Sözleşmeli erbaş ve erler kışlada iskân edilir; ancak görevi aksatmamak şartıyla hafta içi mesai sonrası ve hafta sonu görev yerinden ayrılmalarına izin verilir ve izinliler subay ve astsubay servislerinden yararlanabilir.",
+     "e": "6191 m. 8/8: sözleşmeli erbaş ve erler kışlada iskân edilir; ancak görevi aksatmamak şartıyla hafta içi mesai sonrası ve hafta sonu görev yerlerinden ayrılmalarına izin verilir. Görev yerlerinden ayrılmaları için izin verilenler, mesaiye gidiş ve gelişlerinde subay ve astsubay servislerinden istifade edebilir (2024’te 7517 sayılı Kanunla eklendi). Ücret ödeme veya rütbe şartı yoktur.",
      "l": 3
     },
     {
@@ -19970,7 +19970,7 @@
      "l": 3
     },
     {
-     "q": "Yedi yılını tamamlayıp ayrılan eski sözleşmeli er Hülya, bir yıl önce ek madde 1 kapsamında başvuru yapmış ancak atanamamıştır. Bu yıl tekrar değerlendirilmek istemektedir. 6191 sayılı Kanun’a göre hangisi doğrudur?",
+     "q": "Yedi yılını tamamlayıp ayrılan eski sözleşmeli er Hüseyin, bir yıl önce ek madde 1 kapsamında başvuru yapmış ancak atanamamıştır. Bu yıl tekrar değerlendirilmek istemektedir. 6191 sayılı Kanun’a göre hangisi doğrudur?",
      "o": [
       "Başvuru yalnızca beş yılda bir yapılabilir.",
       "Bir kez başvuran ikinci kez başvuramaz.",
@@ -20070,7 +20070,7 @@
       "Yaralanma süresi askerlikten sayılmaz."
      ],
      "a": 0,
-     "e": "6191 sayılı Kanun, hava değişimi ve istirahatin üç ayı aşması hâlinde fesih ile hastalık izninde ücret kesintisi gibi sınırlamalarda görev nedeniyle yaralanma ve uzun süreli tedavi gerektiren hastalıkları ayrık tutar. Böylece görev nedeniyle zarar gören personel korunur.",
+     "e": "6191 sayılı Kanun, hava değişimi ve istirahatin üç ayı aşması hâlinde fesih kuralında görev nedeniyle saldırı veya kazaya uğrayanları ve uzun süreli tedavi gerektiren hastalıkları ayrık tutar (m. 6/8); görevi nedeniyle saldırıya uğrayanlar iyileşinceye kadar izinli sayılır ve ilişikleri kesilmez (m. 8/1). Hastalık izni ücret kesintisinde de terörle mücadele veya hudut görevleri nedeniyle yaralananlar hariç tutulur (m. 7/13). Böylece görev nedeniyle zarar gören personel korunur.",
      "l": 3
     },
     {
@@ -20475,9 +20475,9 @@
       "Askerliğini yapmamış lise mezunları sözleşmeli er olamaz"
      ],
      "a": 1,
-     "e": "6191 sayılı Kanun, askerliğini yapmamış ortaöğretim mezunlarını ikinci kaynak grubu olarak düzenler. Bu kişiler için sözleşmeli erlik, askerlik yükümlülüğünün de yerine getirilmesini sağlayan bir yol hâline gelir; ayrıca altı aylık askerlik yapılması gerekmez. Sözleşmeli erler askerlik çağı içinde yedek personel sayılır ve yedeklik dönemine ilişkin konularda askerlik mevzuatı uygulanır. Bedelli ödeme şartı yoktur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 3.",
+     "e": "6191 sayılı Kanun, askerliğini yapmamış ortaöğretim mezunlarını ikinci kaynak grubu olarak düzenler. Bu kişiler için sözleşmeli erlik, askerlik yükümlülüğünün de yerine getirilmesini sağlayan bir yol hâline gelir; sözleşmesi sona erenlerin hizmette geçen sürelerinin üçte biri yükümlülük süresini karşılıyorsa askerliğini yapmış sayılır, karşılamıyorsa kalan süre tamamlattırılır (ek m. 3). Askerliğe başlamadan sözleşmeli erliğe kabul edilenlerin sevkleri de sözleşmeli er oluncaya kadar MSB’ce tehir edilir. Bedelli ödeme şartı yoktur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 3, ek m. 3.",
      "l": 3,
-     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 3"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 3, ek m. 3"
     },
     {
      "q": "Sahil Güvenlik Komutanlığında bir hücumbotta görev yapmak isteyen lise mezunu Tuna, sözleşmeli er olarak bu komutanlığa başvurup başvuramayacağını sormaktadır. 6191 sayılı Kanun’un uygulama alanı bakımından hangisi doğrudur?",
@@ -20531,9 +20531,9 @@
       "Millî Savunma Bakanlığı Hukuk Müşavirliği"
      ],
      "a": 0,
-     "e": "Kanun, sözleşmeli erbaş ve erlerin ilk ve sonraki birliklere tertibinin kuvvet komutanlıkları, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığının personel başkanlıklarınca yapılacağını düzenler. Mert jandarma bünyesinde istihdam edileceğinden tertibini Jandarma Genel Komutanlığı Personel Başkanlığı yapar. Askerlik şubeleri yükümlülerin askeralma işlemlerini yürütür; valilik veya eğitim bölüğü komutanının bu konuda yetkisi yoktur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu.",
+     "e": "Kanun, sözleşmeli erbaş ve erlerin ilk ve sonraki birliklere tertibinin kuvvet komutanlıkları, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığının personel başkanlıklarınca yapılacağını düzenler. Mert jandarma bünyesinde istihdam edileceğinden tertibini Jandarma Genel Komutanlığı Personel Başkanlığı yapar. Askerlik şubeleri yükümlülerin askeralma işlemlerini yürütür; valilik veya eğitim bölüğü komutanının bu konuda yetkisi yoktur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8.",
      "l": 2,
-     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8"
     },
     {
      "q": "Sözleşmeli Er Kadir’in görev yaptığı kadro yeri yeniden yapılanma sonucunda Kara Kuvvetlerinden Jandarma Genel Komutanlığına bağlanmıştır. Kadir’in kuvvetinin değiştirilmesi hakkında 6191 sayılı Kanun’a göre hangisi doğrudur?",
@@ -20545,12 +20545,12 @@
       "Kuvveti ilgili bakanlıkça değiştirilebilir; sözleşmesi devam eder"
      ],
      "a": 4,
-     "e": "Kanun, kadro görev yerinin bağlı olduğu kuvvet değişirse personelin kuvvetinin de ilgili bakanlıkça değiştirilebileceğini düzenler. Bu esneklik, özellikle yeniden yapılanma dönemlerinde personelin hizmet sürekliliğini korumayı amaçlar. Bu nedenle Kadir’in sözleşmesinin feshedilmesi veya yeniden ön sözleşme yapılması gerekmez. Değişikliğin yalnız kişinin talebine bağlanması ya da askerlik şubesince yapılması Kanun’da öngörülmemiştir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu.",
+     "e": "Kanun, kadro görev yerinin bağlı olduğu kuvvet değişirse personelin kuvvetinin de ilgili komutanlığın görüşü alınarak ilgisine göre Millî Savunma Bakanlığı veya İçişleri Bakanlığınca değiştirilebileceğini düzenler. Bu esneklik, özellikle yeniden yapılanma dönemlerinde personelin hizmet sürekliliğini korumayı amaçlar. Bu nedenle Kadir’in sözleşmesinin feshedilmesi veya yeniden ön sözleşme yapılması gerekmez. Değişikliğin yalnız kişinin talebine bağlanması ya da askerlik şubesince yapılması Kanun’da öngörülmemiştir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8.",
      "l": 3,
-     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8"
     },
     {
-     "q": "Sözleşmeli Onbaşı Hasan hakkında askerî mahkemede yürütülen bir yargılamada, mahkûmiyetle birlikte rütbesinin geri alınması da talep edilmiştir. 6191 sayılı Kanun’a göre bu talep hakkında hangisi doğrudur?",
+     "q": "Sözleşmeli Onbaşı Hasan hakkında yürütülen bir ceza yargılamasında, mahkûmiyetle birlikte rütbesinin geri alınması da talep edilmiştir. 6191 sayılı Kanun’a göre bu talep hakkında hangisi doğrudur?",
      "o": [
       "Rütbe ancak disiplin kurulunca geri alınabilir",
       "Rütbenin geri alınması uygulanır ve Hasan sözleşmeli er olur",
@@ -20811,7 +20811,7 @@
       "Askerî öğrenci olarak harp okuluna doğrudan geçmek"
      ],
      "a": 3,
-     "e": "6191 sayılı Kanun, sözleşmeli erlikte toplam hizmeti kural olarak yedi yılla sınırlar ve Kanun’un amaçları arasında sözleşmeli erbaş ve erlerin uzman erbaşlığa geçirilmesi de yer alır. 3269 sayılı Kanun’a göre en az üç yıl görev yapmış sözleşmeli erbaş ve erler, sonraki sözleşme süreleri içinde ve 29 yaşını bitirmemiş olmak kaydıyla uzman erbaşlığa başvurabilir. Cengiz 28 yaşında olduğundan bu yol açıktır. Sözleşmenin kendiliğinden uzaması öngörülmemiştir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 1.",
+     "e": "6191 sayılı Kanun, sözleşmeli erlikte toplam hizmeti kural olarak yedi yılla sınırlar ve Kanun’un amaçları arasında sözleşmeli erbaş ve erlerin uzman erbaşlığa geçirilmesi de yer alır. 3269 sayılı Kanun’a göre en az üç yıl görev yapmış sözleşmeli erbaş ve erler, sonraki sözleşme süreleri içinde ve 29 yaşını bitirmemiş olmak kaydıyla uzman erbaşlığa başvurabilir. Cengiz 28 yaşında olduğundan bu yol açıktır; ayrıca 2024’te eklenen ek 5. madde, ikinci hizmet yılını tamamlayıp sınavları ve temel askerlik eğitimini başaranların uzman erbaşlığa nasbını öngörür. Sözleşmenin kendiliğinden uzaması öngörülmemiştir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 1.",
      "l": 2,
      "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 1"
     },
@@ -20839,7 +20839,7 @@
       "Arif’in sözleşmesi yaralanma tarihinde sona erer"
      ],
      "a": 2,
-     "e": "Kanun, görevi nedeniyle saldırı veya kazaya uğrayan sözleşmeli erbaş ve erlerin iyileşinceye kadar izinli sayılacağını ve ilişiklerinin kesilmeyeceğini düzenler. Ayrıca hava değişimi ve istirahat toplamının üç ayı geçmesi hâlinde fesih kuralı görev nedeniyle yaralananlara uygulanmaz; on beş günü aşan hastalık izinlerine ilişkin ücret kesintisi de görev kaynaklı yaralanmalarda yapılmaz. Bu nedenle Arif hem görevini hem de haklarını korur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8.",
+     "e": "Kanun, görevi nedeniyle saldırı veya kazaya uğrayan sözleşmeli erbaş ve erlerin iyileşinceye kadar izinli sayılacağını ve ilişiklerinin kesilmeyeceğini düzenler. Ayrıca hava değişimi ve istirahat toplamının üç ayı geçmesi hâlinde fesih kuralı görev nedeniyle yaralananlara uygulanmaz; terörle mücadele veya hudut görevleri nedeniyle yaralananlar on beş günü aşan hastalık izni ücret kesintisinin de dışında tutulur. Bu nedenle Arif hem görevini hem de haklarını korur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8.",
      "l": 2,
      "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8"
     },
@@ -20881,9 +20881,9 @@
       "657 sayılı Devlet Memurları Kanunu"
      ],
      "a": 1,
-     "e": "Kanun, sözleşmeli erbaş ve erlerin askerlik çağı içinde yedek personel sayılacağını ve terhis kaydı, yedeklik yoklaması, hizmete çağrılma, eğitim ve tatbikat gibi yedeklik dönemine ilişkin konularda Kanun’da hüküm bulunmayan hâllerde askerlik mevzuatının uygulanacağını düzenler. Bu nedenle Utku’nun yedeklik işlemleri askerlik şubesince askerlik mevzuatına göre yürütülür. Memur, iş veya il idaresi mevzuatı bu konularda uygulanmaz. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu.",
+     "e": "Kanun, terhis kaydı, yedeklik yoklaması, hizmete çağrılma, eğitim ve tatbikat gibi yedeklik dönemine ilişkin konularda Kanun’da hüküm bulunmayan hâllerde askerlik mevzuatının (1111 ve 1076 sayılı Kanunlar) uygulanacağını düzenler. Bu nedenle Utku’nun yedeklik işlemleri askerlik şubesince askerlik mevzuatına göre yürütülür. Memur, iş veya il idaresi mevzuatı bu konularda uygulanmaz. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 4.",
      "l": 2,
-     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 4"
     },
     {
      "q": "Lise mezunu Er Hakan, askerliğinin üçüncü ayında birliğinde duyurulan sözleşmeli er alımına başvurmak istemektedir. Başvuru yılının 1 Ocak’ında 22 yaşındadır. Askerliğini henüz tamamlamadığı için hangi kaynak grubunda değerlendirileceğini sormaktadır. 6191 sayılı Kanun’a göre hangisi doğrudur?",
@@ -21152,7 +21152,7 @@
      "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu ek m. 1"
     },
     {
-     "q": "Sözleşmeli erlikteki dördüncü yılında bulunan ve başvuru yılının 1 Ocak’ında 27 yaşında olan Sözleşmeli Onbaşı Mert, uzman erbaşlığa geçmek istemektedir. Mert’in ayrıca sağlaması gereken belge hangisidir?",
+     "q": "Sözleşmeli erlikteki dördüncü yılında bulunan ve başvuru yılının 1 Ocak’ında 27 yaşında olan Sözleşmeli Onbaşı Mert, 3269 sayılı Kanun’un 4. maddesindeki başvuru yoluyla uzman erbaş olmak istemektedir. Mert’in ayrıca sağlaması gereken belge hangisidir?",
      "o": [
       "Askerlik şubesinden alınan yoklama belgesi",
       "En az lisans mezuniyet belgesi",
@@ -21245,7 +21245,7 @@
       "Ön sözleşme"
      ],
      "a": 0,
-     "e": "Kanun’da askerî eğitim, sözleşmeli er adaylarına okul, kurum, kıta veya eğitim merkezlerinde kadro görevine yönelik olarak verilen eğitim şeklinde tanımlanır. Ön sözleşme bu eğitime alınma amacıyla yapılan sözleşmedir; eğitimin kendisi değildir. Temel askerlik eğitimi kavramı bedelli askerlikte ve uzman erbaşların astsubaylığa geçişinde kullanılır; intibak eğitimi ise uzman erbaşlara ilişkin bir kavramdır. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 2.",
+     "e": "Kanun’da askerî eğitim, sözleşmeli er adaylarına okul, kurum, kıta veya eğitim merkezlerinde kadro görevine yönelik olarak verilen eğitim şeklinde tanımlanır. Ön sözleşme bu eğitime alınma amacıyla yapılan sözleşmedir; eğitimin kendisi değildir. Temel askerlik eğitimi Kanun’da yalnız uzman erbaşlığa geçirilecek sözleşmeli erbaş ve erlerin tabi tutulacağı eğitim için anılır (ek m. 5); intibak ise 3269 sayılı Kanun’daki uzman erbaşlara ilişkin bir kavramdır. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 2.",
      "l": 1,
      "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 2"
     },
@@ -21404,18 +21404,18 @@
      "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 4"
     },
     {
-     "q": "Sözleşmeli erlikte iki yılını tamamlayan ve 24 yaşında olan Sözleşmeli Er Can, uzman erbaşlığa başvurmak istemektedir. 3269 sayılı Kanun’daki şartlar dikkate alındığında hangisi doğrudur?",
+     "q": "Sözleşmeli erlikte ikinci hizmet yılını tamamlamış, lise mezunu Sözleşmeli Er Can, 6191 sayılı Kanun’un ek 5. maddesi kapsamında uzman erbaşlığa geçirilmek istemektedir. Bu madde bakımından hangisi doğrudur?",
      "o": [
       "Sözleşmeli erler uzman erbaşlığa hiçbir zaman geçemez",
-      "Sözleşmeli erlikte iki yıl, uzman erbaşlık için yeterli süredir",
-      "Yaşı 29’un altında olduğundan hemen başvurabilir",
-      "Can ancak yedi yılını doldurduktan sonra başvurabilir",
-      "Üç yıl görev şartı dolmadığından başvuramaz"
+      "Geçiş için önce yedi hizmet yılını doldurması gerekir",
+      "Süre şartını sağlar; diğer şartları da taşırsa uzman erbaşlığa geçirilebilir",
+      "Sözleşmeli erlikteki hizmeti uzman erbaşlık hizmetinden sayılır",
+      "Uzman erbaşlığa uzman onbaşı rütbesiyle başlatılır"
      ],
-     "a": 4,
-     "e": "3269 sayılı Kanun, sözleşmeli erbaş ve erlerden uzman erbaşlığa başvuracakların en az üç yıl görev yapmış olmalarını, sonraki sözleşme süreleri içinde başvurmalarını, başvuru yılının 1 Ocak’ında 29 yaşını bitirmemiş olmalarını ve olumlu nitelik belgesine sahip bulunmalarını arar. Can’ın yaşı uygundur; ancak iki yıllık görev süresi üç yıl şartını karşılamaz. Yedi yıl şartı yoktur; uzman erbaşlığa geçiş 6191 sayılı Kanun’un amaçları arasında da sayılmıştır. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 4.",
+     "a": 2,
+     "e": "6191 ek m. 5 (2024): en az lise mezunu (komandolar için ilköğretim) olan, istekli bulunan, başvuru tarihinde ikinci hizmet yılını tamamlamış, fiziki yeterlilik testi ile yazılı ve/veya mülakat sınavlarında başarılı olan, 3269 sayılı Kanun ve yönetmeliğindeki nitelikleri taşıyan ve temel askerlik eğitiminde başarılı olan sözleşmeli erbaş ve erler, aynı kuvvet içinde uzman erbaşlığa nasbedilir. Bunlar uzman çavuş rütbesiyle başlar ve sözleşmeli erlikte geçen süreleri uzman erbaşlık hizmetinden sayılmaz. Can ikinci hizmet yılını tamamladığından süre şartını sağlar; yedi yıl şartı yoktur. (3269 m. 4/1-b’deki üç yıl ve 29 yaş şartlı başvuru yolu ayrıdır.) Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu ek m. 5.",
      "l": 2,
-     "k": "3269 sayılı Uzman Erbaş Kanunu m. 4"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu ek m. 5"
     },
     {
      "q": "Komando tugayında görev yapan Sözleşmeli Er Volkan, bir sınır birliğine tayin edilmiştir. Hizmet yılına göre oranı değişmemiştir. 6191 sayılı Kanun’a göre Volkan’ın ücretine esas oranda tayin nedeniyle nasıl bir değişiklik olur?",
@@ -21572,16 +21572,16 @@
      "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 8"
     },
     {
-     "q": "Başvuru yılının 1 Ocak’ında 30 yaşında olan ve beş yıldır sözleşmeli er olarak görev yapan Sözleşmeli Çavuş Erdem, uzman erbaşlığa başvurmak istemektedir. Nitelik belgesi olumludur. 3269 sayılı Kanun’a göre hangisi doğrudur?",
+     "q": "Başvuru yılının 1 Ocak’ında 30 yaşında olan ve beş yıldır sözleşmeli er olarak görev yapan Sözleşmeli Çavuş Erdem, 3269 sayılı Kanun’un 4. maddesindeki başvuru yoluyla uzman erbaş olmak istemektedir. Nitelik belgesi olumludur. 3269 sayılı Kanun’a göre hangisi doğrudur?",
      "o": [
       "Erdem yalnız astsubaylığa doğrudan geçebilir",
       "Beş yıl görev yaptığı için yaş sınırı aranmaz",
-      "29 yaşını bitirdiği için uzman erbaşlığa başvuramaz",
+      "29 yaşını bitirdiği için bu yoldan başvuramaz",
       "Sözleşmeli çavuşlar için yaş sınırı 32’dir",
       "Başvurusu, yedinci yılını doldurduğunda kabul edilir"
      ],
      "a": 2,
-     "e": "3269 sayılı Kanun, en az üç yıl görev yapmış sözleşmeli erbaş ve erlerin uzman erbaşlığa başvurabilmesi için başvuru yılının 1 Ocak’ında 29 yaşını bitirmemiş olmalarını şart koşar. Erdem’in görev süresi ve nitelik belgesi uygundur; ancak 30 yaşında olduğundan yaş şartını karşılamaz. Hizmet süresinin uzunluğu yaş şartını ortadan kaldırmaz; rütbeye göre farklı bir yaş sınırı da öngörülmemiştir. Bekleme yaş sorununu çözmez. Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 4.",
+     "e": "3269 sayılı Kanun, en az üç yıl görev yapmış sözleşmeli erbaş ve erlerin uzman erbaşlığa başvurabilmesi için başvuru yılının 1 Ocak’ında 29 yaşını bitirmemiş olmalarını şart koşar. Erdem’in görev süresi ve nitelik belgesi uygundur; ancak 30 yaşında olduğundan yaş şartını karşılamaz. Hizmet süresinin uzunluğu yaş şartını ortadan kaldırmaz; rütbeye göre farklı bir yaş sınırı da öngörülmemiştir. Bekleme yaş sorununu çözmez. (6191 ek m. 5’teki nasp yolu ayrı şartlara bağlıdır.) Dayanak: 3269 sayılı Uzman Erbaş Kanunu m. 4.",
      "l": 2,
      "k": "3269 sayılı Uzman Erbaş Kanunu m. 4"
     },
@@ -21623,9 +21623,9 @@
       "Koğuş görevleri verilebilir, ancak sınıf değişikliği sözleşmenin feshi demektir"
      ],
      "a": 3,
-     "e": "Kanun, sözleşmeli erbaş ve erlerin kadro görevleriyle birlikte 211 sayılı İç Hizmet Kanunu’nda erbaş ve erler için belirtilen görevleri de yapacağını ve sınıflarının kuvvet komutanlıklarınca, jandarmada ise Jandarma Genel Komutanlığınca değiştirilebileceğini düzenler. Bu nedenle koğuş düzeni ve nöbet görevleri Furkan’a verilebilir; sınıf değişikliği de mümkündür ve sözleşmenin feshi anlamına gelmez. Askerlik şubesinin bu konuda yetkisi yoktur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu.",
+     "e": "Kanun, sözleşmeli erbaş ve erlerin kadro görevleriyle birlikte 211 sayılı İç Hizmet Kanunu’nda erbaş ve erler için belirtilen görevleri de yapacağını ve sınıflarının kuvvet komutanlıklarınca, jandarmada ise Jandarma Genel Komutanlığınca değiştirilebileceğini düzenler. Bu nedenle koğuş düzeni ve nöbet görevleri Furkan’a verilebilir; sınıf değişikliği de mümkündür ve sözleşmenin feshi anlamına gelmez. Askerlik şubesinin bu konuda yetkisi yoktur. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 4.",
      "l": 2,
-     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 4"
     },
     {
      "q": "Kendi isteğiyle değil, sözleşme süresini doldurarak ayrılan Sözleşmeli Er Hasan’a hizmet yılına göre ayrılış ödemesi yapılmıştır. Aynı dönemde disiplinsizlik nedeniyle sözleşmesi feshedilen Sözleşmeli Er Hüseyin de ödeme talep etmiştir. 6191 sayılı Kanun’a göre hangisi doğrudur?",
@@ -21665,9 +21665,9 @@
       "Sefer görev emrini yalnız valilik çıkarabilir"
      ],
      "a": 1,
-     "e": "Kanun, sözleşmeli erbaş ve erlerin askerlik çağı içinde yedek personel sayılacağını ve sefer görev emirlerinin öncelikle sözleşmeli erbaş ve er olarak görev yapılan sınıf, branş, ihtisas ve rütbe esas alınarak çıkarılacağını düzenler. Böylece Yunus’un tanksavar branşındaki uzmanlığı seferberlikte değerlendirilir. İkamet yeri, sadece yükümlülük dönemindeki sınıf veya valilik yetkisi gibi ölçütler Kanun’da öngörülmemiştir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu.",
+     "e": "Kanun, sefer görev emirlerinin öncelikle sözleşmeli erbaş ve er olarak görev yapılan sınıf, branş, ihtisas ve rütbe esas alınarak çıkarılacağını düzenler. Böylece Yunus’un tanksavar branşındaki uzmanlığı seferberlikte değerlendirilir. İkamet yeri, sadece yükümlülük dönemindeki sınıf veya valilik yetkisi gibi ölçütler Kanun’da öngörülmemiştir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 4.",
      "l": 2,
-     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 4"
     },
     {
      "q": "Sözleşmeli erbaş ve erlerin hastalık izinlerine ilişkin olarak, bir takvim yılında görevle ilgisi olmayan bir hastalık nedeniyle on iki gün hastalık izni kullanan Sözleşmeli Er Emre’nin ücretinden kesinti yapılıp yapılmayacağı sorulmuştur. 6191 sayılı Kanun’a göre hangisi doğrudur?",
@@ -21679,7 +21679,7 @@
       "Her hastalık izni günü için kesinti yapılır"
      ],
      "a": 3,
-     "e": "Kanun, bir takvim yılında hastalık izni toplamı on beş günü aşan sözleşmeli erbaş ve erlerin ücretinden belirli kesinti yapılacağını, görev kaynaklı yaralanma ve uzun süreli hastalıkların ise bu kesintinin dışında olduğunu düzenler. Emre’nin hastalık izni on iki gündür ve on beş günlük sınırı aşmadığından kesinti yapılmaz. Her gün için kesinti veya on günlük sınır Kanun’da yer almaz; hastalık izni yıllık izinden düşülmez ve fesih sebebi değildir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 7.",
+     "e": "Kanun, bir takvim yılında hastalık izni toplamı on beş günü aşan sözleşmeli erbaş ve erlerin aşan günlere isabet eden aylık ücretlerinin yüzde on eksik ödeneceğini; sağlık kurulu raporuyla verilen izinler, uzun süreli tedavi gerektiren hastalıklar, yatarak tedavi süreleri ile terörle mücadele veya hudut görevleri nedeniyle yaralananların bu hesabın dışında olduğunu düzenler. Emre’nin hastalık izni on iki gündür ve on beş günlük sınırı aşmadığından kesinti yapılmaz. Her gün için kesinti veya on günlük sınır Kanun’da yer almaz; hastalık izni yıllık izinden düşülmez ve fesih sebebi değildir. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 7.",
      "l": 2,
      "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu m. 7"
     },
@@ -21723,7 +21723,8 @@
      "a": 2,
      "e": "Kanun, sözleşmeli erbaş ve erlerin askerlik çağı içinde yedek personel sayılacağını ve terhis kaydı, yedeklik yoklaması, hizmete çağrılma, eğitim ve tatbikat gibi yedeklik dönemine ilişkin konularda Kanun’da hüküm bulunmayan hâllerde askerlik mevzuatının uygulanacağını düzenler. Askerî öğrencilik ve sivil memurluk farklı statülerdir. Bakaya ve yoklama kaçağı ise askerlik ödevini yerine getirmeyen yükümlüler için kullanılan kavramlardır. Dayanak: 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu.",
      "l": 1,
-     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu"
+     "k": "6191 sayılı Sözleşmeli Erbaş ve Er Kanunu",
+     "sil": true
     },
     {
      "q": "Sözleşmeli Er Fatih’in birinci sözleşme yılında mazeretsiz olarak toplam dört gün, Sözleşmeli Er Gökhan’ın ise aynı sözleşme yılı içinde ocakta üç, temmuzda dört gün olmak üzere toplam yedi gün göreve gelmediği tespit edilmiştir. Firar suçu oluşmamıştır. 6191 sayılı Kanun’a göre hangisi doğrudur?",
@@ -22235,7 +22236,7 @@
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 25 ve m. 40"
     },
     {
-     "q": "Çağrı ilanı pazartesi günü saat 20.00'de TRT'nin son duyurusuyla yapılmıştır. Sefer görev emirli yedek subay Burcu'nun birliğine katılması için yönetmelikte öngörülen son an hangisidir?",
+     "q": "Çağrı ilanı pazartesi günü saat 20.00'de TRT'nin son duyurusuyla yapılmıştır. Sefer görev emirli yedek subay Burak'nun birliğine katılması için yönetmelikte öngörülen son an hangisidir?",
      "o": [
       "Salı saat 02.00",
       "Salı saat 20.00",
@@ -22305,7 +22306,7 @@
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 42"
     },
     {
-     "q": "Ağır ceza mahkemesinde hâkim olarak görev yapan Elif'in yedek subay olarak sefer görev emri bulunmaktadır. Seferberlik ilan edildiğinde Elif'in durumu hakkında hangisi doğrudur?",
+     "q": "Ağır ceza mahkemesinde hâkim olarak görev yapan Emre'in yedek subay olarak sefer görev emri bulunmaktadır. Seferberlik ilan edildiğinde Emre'in durumu hakkında hangisi doğrudur?",
      "o": [
       "Altı saat içinde yola çıkmak zorundadır.",
       "Adalet Bakanlığının iznine bağlı olarak gider.",
@@ -22314,7 +22315,7 @@
       "Sefer görevi ertelenmiş sayılır."
      ],
      "a": 4,
-     "e": "Yönetmelik, kural olarak yaş sınırı içindeki yedek personelin sefer hizmetinden muaf tutulamayacağını söyler; ancak bazı kamu görevlilerinin sefer görevi, varsa, ertelenmiş sayılır. Hâkimler ve Cumhuriyet savcıları bu grupta sayılmıştır. Bu nedenle Elif ayrıca başvuru yapmadan ertelenmiş kabul edilir. Altı saatte yola çıkma kuralı ertelenmeyenler içindir; Adalet Bakanlığı izni gibi bir şart aranmaz. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 48.",
+     "e": "Yönetmelik, kural olarak yaş sınırı içindeki yedek personelin sefer hizmetinden muaf tutulamayacağını söyler; ancak bazı kamu görevlilerinin sefer görevi, varsa, ertelenmiş sayılır. Hâkimler ve Cumhuriyet savcıları bu grupta sayılmıştır. Bu nedenle Emre ayrıca başvuru yapmadan ertelenmiş kabul edilir. Altı saatte yola çıkma kuralı ertelenmeyenler içindir; Adalet Bakanlığı izni gibi bir şart aranmaz. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 48.",
      "l": 1,
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 48"
     },
@@ -22333,7 +22334,7 @@
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 48"
     },
     {
-     "q": "Kaymakam Ahmet ile ilçe millî eğitim şube müdürü Hülya'nın her ikisinin de yedek subay olarak sefer görev emri vardır. Yönetmeliğe göre bunlardan hangisinin sefer görevi ertelenmiş sayılır?",
+     "q": "Kaymakam Ahmet ile ilçe millî eğitim şube müdürü Hüseyin'nın her ikisinin de yedek subay olarak sefer görev emri vardır. Yönetmeliğe göre bunlardan hangisinin sefer görevi ertelenmiş sayılır?",
      "o": [
       "Yalnız Hülya'nın",
       "İkisinin de",
@@ -22398,7 +22399,7 @@
       "Seferberlik kalksa bile savaş hâli kaldırılmadıkça hiçbir yedek personel terhis edilmez."
      ],
      "a": 1,
-     "e": "Yönetmelik, seferberlik veya savaş hâlinin kaldırılmasıyla birlikte yedek personelin terhisini düzenler: yedek personel, seferberliğin kaldırılmasına karar verildiği tarih itibarıyla birliklerince terhis edilir. Terhis için kişinin dilekçesi veya ayrıca bir kararname aranmaz. Altı aylık bekleme süresi öngörülmemiştir; ayrıca soruda savaş hâli değil seferberlik söz konusudur. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 47.",
+     "e": "Yönetmelik, seferberlik ve savaş hâllerinde görevlendirilen yedek personelin terhisini düzenler: yedek personel, seferberliğin kaldırılmasına karar verildiği tarih itibarıyla birliklerince terhis edilir. Terhis için kişinin dilekçesi veya ayrıca bir kararname aranmaz. Altı aylık bekleme süresi öngörülmemiştir; ayrıca soruda savaş hâli değil seferberlik söz konusudur. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 47.",
      "l": 2,
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 47"
     },
@@ -22935,7 +22936,7 @@
      "k": "2941 sayılı Seferberlik ve Savaş Hali Kanunu m. 10"
     },
     {
-     "q": "Seferberlik ve Savaş Hâli Yönetmeliğine göre aşağıdakilerden hangilerinin, varsa, sefer görevi ertelenmiş sayılır?\nI. Millî istihbarat hizmetleri sınıfı mensubu Kaan\nII. TBMM üyesi Gülay\nIII. Özel bir yazılım şirketinde mühendis olan Barış",
+     "q": "Seferberlik ve Savaş Hâli Yönetmeliğine göre aşağıdakilerden hangilerinin, varsa, sefer görevi ertelenmiş sayılır?\nI. Millî istihbarat hizmetleri sınıfı mensubu Kaan\nII. TBMM üyesi Gökay\nIII. Özel bir yazılım şirketinde mühendis olan Barış",
      "o": [
       "Yalnız I",
       "Yalnız II",
@@ -22944,7 +22945,7 @@
       "I, II ve III"
      ],
      "a": 2,
-     "e": "Yönetmelik, yaş sınırı içindeki yedeklerin kural olarak sefer hizmetinden muaf tutulamayacağını belirttikten sonra bazı görevlilerin sefer görevini ertelenmiş sayar. Bunlar arasında TBMM üyeleri ile millî istihbarat hizmetleri sınıfı mensupları da bulunur; bu nedenle Kaan ve Gülay ertelenmiş sayılır. Özel sektörde çalışan mühendis Barış listede yer almaz; onun için ancak kilit personel olması ve teklif yapılması hâlinde erteleme gündeme gelebilir. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 48.",
+     "e": "Yönetmelik, yaş sınırı içindeki yedeklerin kural olarak sefer hizmetinden muaf tutulamayacağını belirttikten sonra bazı görevlilerin sefer görevini ertelenmiş sayar. Bunlar arasında TBMM üyeleri ile millî istihbarat hizmetleri sınıfı mensupları da bulunur; bu nedenle Kaan ve Gökay ertelenmiş sayılır. Özel sektörde çalışan mühendis Barış listede yer almaz; onun için ancak kilit personel olması ve teklif yapılması hâlinde erteleme gündeme gelebilir. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 48.",
      "l": 2,
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 48"
     },
@@ -23019,7 +23020,7 @@
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 25 ve m. 40"
     },
     {
-     "q": "Seferberlik duyurusunu radyoda dinleyen yedek astsubay Melike, kendisinin bu çağrı kapsamında olup olmadığını öğrenmek istemektedir. Yönetmeliğe göre Melike bunu neyle kontrol eder?",
+     "q": "Seferberlik duyurusunu radyoda dinleyen yedek astsubay Melih, kendisinin bu çağrı kapsamında olup olmadığını öğrenmek istemektedir. Yönetmeliğe göre Melih bunu neyle kontrol eder?",
      "o": [
       "Nüfus cüzdanındaki seri numarası ve doğum yeri bilgisiyle",
       "Duyurudaki çağrı işareti ve birlik seferberlik numarasıyla",
@@ -23243,7 +23244,7 @@
      "k": "2941 sayılı Seferberlik ve Savaş Hali Kanunu m. 7"
     },
     {
-     "q": "Bir büyükelçilikte daimi görevle bulunan Dışişleri memuru Yasin'in yedek subay olarak sefer görev emri vardır. Seferberlik ilan edildiğinde Yasin'in durumu hakkında Yönetmeliğe göre hangisi doğrudur?",
+     "q": "Cumhurbaşkanı kararıyla yurt dışında daimi göreve atanmış ve bir büyükelçilikte görev yapan kamu görevlisi Yasin'in yedek subay olarak sefer görev emri vardır. Seferberlik ilan edildiğinde Yasin'in durumu hakkında Yönetmeliğe göre hangisi doğrudur?",
      "o": [
       "Görevini bırakıp kırk sekiz saat içinde Türkiye'deki birliğine katılmalıdır.",
       "Yalnız büyükelçinin yazılı izni varsa görevinde kalabilir, aksi hâlde döner.",
@@ -23252,12 +23253,12 @@
       "Bulunduğu ülkenin ordusunda görev almak üzere konsolosluğa başvurmalıdır."
      ],
      "a": 3,
-     "e": "Yönetmelik, sefer görevi varsa ertelenmiş sayılan görevliler arasında yurt dışında daimi görevde bulunan kamu personelini de sayar. Bu nedenle Yasin'in ayrıca başvurmasına gerek yoktur. 'Yurt dışındakiler konsolosluğa başvurur' kuralı ertelenmemiş yedekler içindir. Sefer görev emrinin iptali söz konusu değildir; erteleme, görev emrini ortadan kaldırmadan yükümlülüğü geri bırakır. Büyükelçi izni gibi bir şart da yoktur. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 48.",
+     "e": "Yönetmelik, sefer görevi varsa ertelenmiş sayılan görevliler arasında Cumhurbaşkanı kararıyla yurt dışında daimi görevlere atanan kamu personelini de sayar (m. 48/2-ğ). Bu nedenle Yasin'in ayrıca başvurmasına gerek yoktur. 'Yurt dışındakiler konsolosluğa başvurur' kuralı ertelenmemiş yedekler içindir. Sefer görev emrinin iptali söz konusu değildir; erteleme, görev emrini ortadan kaldırmadan yükümlülüğü geri bırakır. Büyükelçi izni gibi bir şart da yoktur. Dayanak: Seferberlik ve Savaş Hâli Yönetmeliği m. 48.",
      "l": 3,
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 48"
     },
     {
-     "q": "Danıştay üyesi Nesrin ile bir bakan yardımcısı olan Tuncay'ın her ikisinin de yedek sefer görev emri bulunmaktadır. Yönetmelikteki kendiliğinden erteleme listesine göre hangisi doğrudur?",
+     "q": "Danıştay üyesi Neşet ile bir bakan yardımcısı olan Tuncay'ın her ikisinin de yedek sefer görev emri bulunmaktadır. Yönetmelikteki kendiliğinden erteleme listesine göre hangisi doğrudur?",
      "o": [
       "Her ikisinin de sefer görevi ertelenmiş sayılır.",
       "Yalnız Nesrin'in sefer görevi ertelenmiş sayılır.",
@@ -23271,7 +23272,7 @@
      "k": "Seferberlik ve Savaş Hâli Yönetmeliği m. 48"
     },
     {
-     "q": "Millî Savunma Bakanlığına bağlı bir askerî fabrikada sivil memur olarak çalışan Zafer'in yedek sefer görev emri vardır. Yönetmeliğe göre Zafer'in durumu hakkında hangisi doğrudur?",
+     "q": "Millî Savunma Bakanlığı kadro ve kuruluşunda yer alan bir askerî fabrikada sivil memur olarak çalışan Zafer'in yedek sefer görev emri vardır. Yönetmeliğe göre Zafer'in durumu hakkında hangisi doğrudur?",
      "o": [
       "Sivil memur olduğu için ertelenmesi mümkün değildir, birliğe katılır.",
       "Fabrika müdürünün kararıyla en çok bir hafta ertelenebilir.",
@@ -24000,7 +24001,7 @@
       "Tam Teşekküllü Hastane Uygun Raporu"
      ],
      "a": 1,
-     "e": "Yönetmelik m. 30/l: Kara ve Deniz Harp Okulu için 'Askerî Öğrenci Olur', Hava Harp Okulu için 'Askerî Öğrenci Olur, Uçucu Yetiştirmeye Elverişlidir' raporu alınır.",
+     "e": "Yönetmelik m. 30/1-k: Kara ve Deniz Harp Okulu için 'Askerî Öğrenci Olur', Hava Harp Okulu için 'Askerî Öğrenci Olur, Uçucu Yetiştirmeye Elverişlidir' raporu alınır.",
      "l": 2,
      "k": "MSÜ Harp Okulları Yön. m. 30"
     },
@@ -24103,7 +24104,7 @@
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 30"
     },
     {
-     "q": "Bir askerî liseden iki yıl önce kendi isteğiyle ayrılan Onur, şimdi Kara Harp Okuluna başvurmak istemektedir. Yönetmeliğe göre Onur'un durumu hakkında hangisi doğrudur?",
+     "q": "Bir astsubay meslek yüksekokulundan iki yıl önce kendi isteğiyle ayrılan Onur, şimdi Kara Harp Okuluna başvurmak istemektedir. Yönetmeliğe göre Onur'un durumu hakkında hangisi doğrudur?",
      "o": [
       "Disiplin nedeniyle çıkarılmadığı için hiçbir engel yoktur.",
       "Askerî okuldan herhangi bir sebeple ayrılmış olması giriş engelidir.",
@@ -24299,7 +24300,7 @@
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 53"
     },
     {
-     "q": "Soruşturma nedeniyle Kara Harp Okulundan geçici olarak uzaklaştırılan öğrenci Taylan, bu süre içinde bir aile düğününe harp okulu üniformasıyla katılmak istemektedir. Yönetmeliğe göre hangisi doğrudur?",
+     "q": "Disiplin kurulu, Kara Harp Okulu öğrencisi Taylan'ın okulla ilişiğinin kesilmesine karar vermiş; Bakan onayı beklenirken Taylan harp okulu komutanlığınca okuldan uzaklaştırılmıştır. Taylan bu süre içinde bir aile düğününe harp okulu üniformasıyla katılmak istemektedir. Yönetmeliğe göre hangisi doğrudur?",
      "o": [
       "Öğrencilik statüsü sona erdiği için hiçbir askerî kıyafet giyemez ve kaydı silinir.",
       "Uzaklaştırma süresince resmî elbiseyi her zaman giymek zorundadır.",
@@ -24308,7 +24309,7 @@
       "Resmî elbise giyemez; ancak öğrencilik statüsü devam eder."
      ],
      "a": 4,
-     "e": "Yönetmelik, geçici olarak okuldan uzaklaştırılan öğrencinin bu süre içinde resmî elbise giyemeyeceğini, ancak öğrencilik statüsünün devam edeceğini belirtir. Uzaklaştırma bir disiplin cezası değil, soruşturmanın sağlıklı yürümesi için alınan geçici bir tedbirdir; bu nedenle kayıt silinmez. Taylan düğüne resmî elbiseyle katılamaz. Tören veya düğün için istisna öngörülmemiştir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 53.",
+     "e": "Yönetmelik m. 53/3'e göre ilişiğinin kesilmesine karar verilen öğrenci, harp okulu komutanlığınca gerekli görülürse işlemler tamamlanmadan önce de Bakan onayı alınıncaya kadar okuldan uzaklaştırılabilir; bu durumdaki öğrenci resmî elbise giyemez, ancak mevcut statüsü devam eder. Karar Bakan onayıyla kesinleşmediğinden kayıt henüz silinmiş değildir. Taylan düğüne resmî elbiseyle katılamaz; tören veya düğün için istisna öngörülmemiştir. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 53.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 53"
     },
@@ -24665,14 +24666,14 @@
     {
      "q": "Hava Harp Okulunda bir profesör kadrosu ilan edilmiştir. Kanuna göre adayın dosyası kaç profesöre gönderilir ve bunlardan en az kaçı MSÜ dışından olmalıdır?",
      "o": [
-      "Üç öğretim üyesine; en az biri dışarıdan",
-      "Beş öğretim üyesine; en az ikisi dışarıdan",
-      "Yedi öğretim üyesine; en az üçü dışarıdan",
-      "Beş öğretim üyesine; hepsi dışarıdan",
-      "İki öğretim üyesine; hiçbirinin dışarıdan olması gerekmez"
+      "Üç profesöre; en az biri dışarıdan",
+      "Beş profesöre; en az ikisi dışarıdan",
+      "Yedi profesöre; en az üçü dışarıdan",
+      "Beş profesöre; hepsi dışarıdan",
+      "İki profesöre; hiçbirinin dışarıdan olması gerekmez"
      ],
      "a": 1,
-     "e": "Kanuna göre doktor öğretim üyesi, doçent ve profesör kadroları Rektörlükçe ilan edilir; dosyalar en az biri MSÜ dışından olmak üzere üç öğretim üyesine gönderilir, profesörlükte ise bu sayı beştir ve en az ikisi MSÜ dışından olmalıdır. Akademik yönden uygun görülen aday Rektörün teklifi üzerine Bakan onayıyla atanır. Üç ve bir kuralı doktor öğretim üyesi ve doçent kadroları içindir. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 18–20.",
+     "e": "Kanun m. 20'ye göre profesör kadrosuna başvuran adayların dosyaları, en az ikisi Millî Savunma Üniversitesi dışındaki üniversitelerden olmak üzere kadronun ait olduğu alandan beş profesör öğretim üyesine gönderilir; akademik yönden uygun görülen aday Rektörün teklifi üzerine Bakan onayıyla atanır. Doçent kadrolarında dosyalar en az biri MSÜ dışından üç profesöre (m. 19), doktor öğretim üyesi kadrolarında ise en az biri MSÜ dışından üç öğretim üyesine (m. 18) gönderilir. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 18–20.",
      "l": 3,
      "k": "4566 sayılı Harp Okulları Kanunu m. 18–20"
     },
@@ -24686,21 +24687,21 @@
       "Üç yıl görev yapar; uzatma ancak YÖK onayıyla yapılır."
      ],
      "a": 3,
-     "e": "Kanuna göre ilk kez atanan doktor öğretim üyeleri iki yıl süreyle görev yapar ve bu süreler ikişer yıl uzatılabilir. Atama, akademik değerlendirme sonrasında Rektörün teklifi üzerine Bakan onayıyla yapılır. Bir, üç veya dört yıllık süreler ya da süresiz atama bu kadro için öngörülmemiştir. Üç yıllık süre dekan ve dekan yardımcıları ile araştırma görevlileri bakımından söz konusudur. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 20.",
+     "e": "Kanuna göre ilk kez atanan doktor öğretim üyeleri iki yıl görev yapar; bu sürenin sonunda dekanlığın olumlu görüşü ve Rektörün teklifi üzerine Bakan onayıyla görev süresi iki yıllık sürelerle uzatılabilir. Bir, üç veya dört yıllık süreler ya da süresiz atama bu kadro için öngörülmemiştir. Üç yıllık süre dekan ve dekan yardımcıları ile araştırma görevlileri bakımından söz konusudur. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 18.",
      "l": 3,
-     "k": "4566 sayılı Harp Okulları Kanunu m. 20"
+     "k": "4566 sayılı Harp Okulları Kanunu m. 18"
     },
     {
-     "q": "Doçent Bora, harp okulunda doçent unvanını aldıktan sonra fiilen yalnız bir yıl görev yapıp ayrılmış ve bir özel üniversitede çalışmaya başlamıştır. Kanunun akademik unvanların korunmasına ilişkin kuralına göre hangisi doğrudur?",
+     "q": "Doçent Bora, harp okulunda doçent unvanını aldıktan sonra fiilen yalnız bir yıl görev yapıp ayrılmış ve özel bir şirkette danışman olarak çalışmaya başlamıştır. Kanunun akademik unvanların korunmasına ilişkin kuralına göre hangisi doğrudur?",
      "o": [
-      "Bu unvanı askerî yükseköğretim dışındaki çalışmalarında kullanamaz.",
+      "Bu unvanı yükseköğretim kurumları dışındaki çalışmalarında kullanamaz.",
       "Unvanından tamamen ve süresiz olarak yoksun bırakılır.",
       "Unvanını her yerde hiçbir sınırlama olmaksızın kullanır.",
       "Unvanı ancak Bakan onayıyla askerî alan dışında kullanabilir.",
       "Fiilen iki yıl dolmadan ayrıldığı için unvanı doktor öğretim üyeliğine geri düşürülür."
      ],
      "a": 0,
-     "e": "Kanun, öğretim üyelerinin kazandıkları akademik unvanlardan yoksun bırakılamayacağını, ancak her unvan döneminde askerî yükseköğretim kurumlarında fiilen iki yıl görev yapmayanların bu unvanları askerî yükseköğretim dışındaki çalışmalarında kullanamayacağını belirtir. Bora yalnız bir yıl görev yaptığından unvanını özel üniversitede kullanamaz; ancak unvanı tamamen elinden alınmaz ve alt unvana düşürülmez. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 22.",
+     "e": "Kanun m. 22'ye göre öğretim üyeleri kazandıkları akademik unvanlardan yoksun bırakılamaz; ancak her unvan dönemi içinde harp okullarında veya diğer askerî yükseköğretim kurumlarında fiilen iki yıl görev yapmayanlar bu unvanları harp okulları, diğer askerî yükseköğretim veya yükseköğretim kurumları dışındaki çalışmalarında kullanamaz. Bora yalnız bir yıl görev yaptığından unvanını şirketteki danışmanlık çalışmasında kullanamaz; ancak unvanı tamamen elinden alınmaz ve alt unvana düşürülmez. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 22.",
      "l": 3,
      "k": "4566 sayılı Harp Okulları Kanunu m. 22"
     },
@@ -24758,7 +24759,8 @@
      "a": 1,
      "e": "Kanuna göre öğretim üyelerinin maaş karşılığı haftalık ders yükü en az on saattir; on saati aşan kısım için yirmi saati geçmemek üzere ek ders ücreti ödenir. Hakan'ın ilk on saati maaş karşılığıdır. Ek ders ücreti on saati aşan ve yirminci saate kadar olan kısım için ödenir; bu da en çok 10 saattir. 14 saat sınır gözetilmeden yapılan çıkarmanın sonucudur; 24 saatin tamamına ek ders ödenmez. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 30.",
      "l": 3,
-     "k": "4566 sayılı Harp Okulları Kanunu m. 30"
+     "k": "4566 sayılı Harp Okulları Kanunu m. 30",
+     "sil": true
     },
     {
      "q": "Deniz Harp Okulunda kadrolu öğretim görevlisi olan Nur'un haftalık ders yükü için Kanunda öngörülen alt sınır kaç saattir?",
@@ -24805,14 +24807,14 @@
     {
      "q": "Yabancı bir ülkeden gelen ve Türkçesi yetersiz olan bir öğrenci, antlaşma kapsamında Kara Harp Okuluna kabul edilmiştir. Yönetmeliğe göre bu öğrenci için hangisi öngörülmüştür?",
      "o": [
-      "Misafir öğrenci olarak kabul edilir; Türkçe hazırlık sınıfı açılabilir.",
+      "Misafir öğrenci olarak kabul edilir; Türkçe hazırlık sınıfı açılır.",
       "Türk öğrencilerle aynı sınava girmeden mezun olamaz ve hazırlık sınıfı okuyamaz.",
       "Ancak Türk vatandaşlığına geçerse eğitime başlayabilir.",
       "Türkçe bilmediği için doğrudan kendi ülkesine iade edilir.",
       "Yalnız İngilizce programda okur; Türkçe ders alması yasaktır."
      ],
      "a": 0,
-     "e": "Kanuna göre yabancı ülke öğrencilerinin harp okullarına kabulü antlaşmalar veya Cumhurbaşkanı kararıyla olur. Yönetmelik bu öğrencileri misafir öğrenci olarak adlandırır ve Türkçe yeterliliği olmayanlar için Türkçe hazırlık sınıfı açılabileceğini öngörür. Vatandaşlık şartı aranmaz; Türkçe bilmemek iade sebebi değildir. Türkçe ders alma yasağı da yoktur. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 31; 4566 sayılı Harp Okulları Kanunu m. 36.",
+     "e": "Kanuna göre yabancı ülke öğrencilerinin harp okullarına kabulü antlaşmalar veya Cumhurbaşkanı kararıyla olur. Yönetmelik bu öğrencileri misafir öğrenci olarak adlandırır ve Türkçe yeterliliği olmayanlar için harp okulu bünyesinde veya Rektörlüğün uygun göreceği bir yerleşkede Türkçe hazırlık sınıfı açılacağını öngörür. Vatandaşlık şartı aranmaz; Türkçe bilmemek iade sebebi değildir. Türkçe ders alma yasağı da yoktur. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 31; 4566 sayılı Harp Okulları Kanunu m. 36.",
      "l": 2,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 31; 4566 sayılı Harp Okulları Kanunu m. 36"
     },
@@ -25064,12 +25066,12 @@
       "Harp okulu öğretim kurulu"
      ],
      "a": 0,
-     "e": "Kanunda başlangıçta yer alan enstitü müdürü, bilimsel denetleme kurulu ve yüksek disiplin kurulu ile lisansüstü eğitime ilişkin maddeler 2017–2018 düzenlemeleriyle mülga olmuştur; lisansüstü eğitim artık Millî Savunma Üniversitesinin enstitülerinde yürütülür. Bugün harp okulu organları harp okulu kurulları, harp okulu komutanı, dekan ve öğrenci alay komutanıdır; yönetim ve öğretim kurulları bu kurulların parçasıdır. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 8.",
+     "e": "Kanunda başlangıçta yer alan enstitü müdürü, bilimsel denetleme kurulu ve yüksek disiplin kurulu ile lisansüstü eğitime ilişkin maddeler 2017–2018 düzenlemeleriyle mülga olmuştur; lisansüstü eğitim artık Millî Savunma Üniversitesinin enstitülerinde yürütülür. Bugün harp okulu organları harp okulu kurulları, harp okulu komutanı, dekan ve öğrenci alay komutanıdır; yönetim ve öğretim kurulları bu kurulların parçasıdır. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 8, m. 13, m. 14, m. 16 ve m. 39.",
      "l": 3,
-     "k": "4566 sayılı Harp Okulları Kanunu m. 8"
+     "k": "4566 sayılı Harp Okulları Kanunu m. 8, m. 16"
     },
     {
-     "q": "Doktor öğretim üyesi kadrosuna başvuran ve TSK personeli olan Binbaşı Levent için akademik değerlendirmenin yanında Kanunda ayrıca aranan belge hangisidir?",
+     "q": "Doçent kadrosuna başvuran ve TSK kadrolarında görevli Binbaşı Levent için, 2547 sayılı Kanundaki doçentliğe yükseltilme şartlarının yanında 4566 sayılı Kanunda ayrıca aranan belge hangisidir?",
      "o": [
       "Yabancı dil yeterlik belgesi",
       "Kuvvet komutanının tavsiye mektubu",
@@ -25078,9 +25080,9 @@
       "Müspet nitelik belgesi"
      ],
      "a": 4,
-     "e": "Kanuna göre öğretim üyesi kadrolarına atamada akademik değerlendirme sonrasında uygun görülen aday Rektörün teklifi üzerine Bakan onayıyla atanır; adayın TSK personeli olması hâlinde ayrıca müspet nitelik belgesi aranır. Bu belge, askerî personelin özlük ve nitelik bakımından uygunluğunu gösterir. Tavsiye mektubu veya mal bildirimi bu atama için Kanunda öngörülmüş özel bir şart değildir. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 18–20.",
+     "e": "Kanun m. 19'a göre doçentliğe atanmak için 2547 sayılı Kanunda düzenlenen doçentliğe yükseltilme şartlarını yerine getirmek ve TSK kadrolarında görevli personel için hakkında müspet nitelik belgesi doldurulmuş olmak gerekir; m. 20 profesörlük için aynı belgeyi arar. Doktor öğretim üyesi kadrosuna atamayı düzenleyen m. 18'de bu belge sayılmaz. Tavsiye mektubu, mal bildirimi veya sağlık kurulu raporu bu atama için Kanunda öngörülmüş özel bir şart değildir. Dayanak: 4566 sayılı Harp Okulları Kanunu m. 19–20.",
      "l": 3,
-     "k": "4566 sayılı Harp Okulları Kanunu m. 18–20"
+     "k": "4566 sayılı Harp Okulları Kanunu m. 19–20"
     },
     {
      "q": "Harp okullarında doktor öğretim üyesi, doçent ve profesör kadrolarına yapılacak atamalarda son onay makamı kimdir?",
@@ -25265,7 +25267,7 @@
      "k": "4566 sayılı Harp Okulları Kanunu m. 38; Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 30"
     },
     {
-     "q": "Harp okulunu kazanan aday Berkay'ın ailesi, yüklenme ve kefalet senetlerini düzenlemeyi kabul etmemektedir. Yönetmeliğe göre bu durumun sonucu nedir?",
+     "q": "Harp okulunu kazanan on yedi yaşındaki aday Berkay'ın kanuni temsilcisi, yüklenme ve kefalet senetlerinin düzenlenmesini kabul etmemektedir. Yönetmeliğe göre bu durumun sonucu nedir?",
      "o": [
       "Senet yalnız mezuniyetten sonra istendiği için kayıt yapılır.",
       "Senetsiz kayıt yapılır, yalnız harçlık ödenmez.",
@@ -25274,7 +25276,7 @@
       "Berkay kendi adına senet imzalamadan doğrudan kaydedilir."
      ],
      "a": 2,
-     "e": "Yönetmelik, giriş şartları arasında yüklenme ve kefalet senetlerini düzenlemeyi kabul etmeyi de sayar. Bu senetler, Kanunda öngörülen masrafların tahsili ve mecburi hizmet gibi yükümlülüklerin güvencesidir. Şartlardan birini taşımayanın adaylığı sona erdirildiğinden Berkay'ın kaydı yapılmaz. Senedin isteğe bağlı olduğu veya mezuniyete bırakıldığı yönündeki seçenekler Yönetmeliğe aykırıdır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 30.",
+     "e": "Yönetmelik m. 30/1-n, yüklenme ve kefalet senetlerinin düzenlenmesini adayın kendisinin veya on sekiz yaşından küçükse kanuni temsilcisi vasıtasıyla kabul etmesini giriş şartları arasında sayar. Bu senetler, Kanunda öngörülen masrafların tahsili ve mecburi hizmet gibi yükümlülüklerin güvencesidir. Şartlardan birini taşımayanın adaylığı sona erdirildiğinden Berkay'ın kaydı yapılmaz. Senedin isteğe bağlı olduğu veya mezuniyete bırakıldığı yönündeki seçenekler Yönetmeliğe aykırıdır. Dayanak: Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 30.",
      "l": 1,
      "k": "Millî Savunma Üniversitesi Harp Okulları Yönetmeliği m. 30"
     },

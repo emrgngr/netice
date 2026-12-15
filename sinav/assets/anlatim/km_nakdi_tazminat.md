@@ -76,7 +76,7 @@ E) Vatandaşın yararlanması Cumhurbaşkanı kararına bağlıdır.
 | **Diğer engelli hâle gelenler** | 100 kat tutarın **%25'inden %75'ine kadar**, engellilik derecesine göre |
 | **Yaralananlar** | 100 kat tutarın **%20'sini geçmemek** üzere, yaralanma derecesine göre |
 
-Dikkat edilirse **ağır malule ödenen tazminat (200 kat), ölüm tazminatının (100 kat) iki katıdır**. Kanun koyucu, ömür boyu bakıma muhtaç kalan kişinin ihtiyacını daha yüksek görmüştür. Benzer bir mantık 5233 sayılı Kanunda da (birinci derece kayıpta 72 kata kadar, ölümde 50 kat) görülür.
+Dikkat edilirse **ağır malule ödenen tazminat (200 kat), ölüm tazminatının (100 kat) iki katıdır**. Kanun koyucu, ömür boyu bakıma muhtaç kalan kişinin ihtiyacını daha yüksek görmüştür. Benzer bir mantık 5233 sayılı Kanunda da görülür: (7000) gösterge rakamının memur aylık katsayısıyla çarpımı esas alınarak birinci derece çalışma gücü kaybında **49 katından 72 katına kadar**, ölümde ise **50 kat** ödeme yapılır (5233 m. 9).
 
 **Hesap esası.** Tazminatın tespitine esas aylık, **tazminat verilmesine dair karar tarihindeki** en yüksek Devlet memuru aylığının (ek gösterge dahil) **brüt** tutarıdır. Olay tarihindeki aylık değil, **karar tarihindeki** aylık esas alınır; böylece enflasyon karşısında hak sahibi korunur.
 

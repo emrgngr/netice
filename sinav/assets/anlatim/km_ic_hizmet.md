@@ -150,7 +150,7 @@ Görevin bulunmayı gerektirdiği yerden **izinsiz hiçbir asker gündüz ve gec
 - Üniforma ile **bar, genelev, meyhane** ve benzeri yerlere girilemez.
 - Subay, askerî memur ve astsubaylar görev dışında sivil giyebilir.
 - Subay ve astsubaylar hizmet dışında da **zati tabancalarını göze görünmeyecek şekilde** taşıyabilir.
-- Favori, keçi sakal, sakal ve bıyık bırakılamaz; istisnaları Genelkurmay Başkanı belirler. Jandarma ve Sahil Güvenlik mensuplarının kıyafeti MSB ve İçişleri Bakanlığının ortak yönetmeliğiyle düzenlenir.
+- Kanundaki ifadeyle "**favori, biş, sakal ve bıyık** bırakılamaz" (m. 34/d); istisnaları Genelkurmay Başkanı belirler. Jandarma ve Sahil Güvenlik mensuplarının kıyafeti MSB ve İçişleri Bakanlığının ortak yönetmeliğiyle düzenlenir.
 
 ### Genel görevler, and, sancak ve siyasi yasak (m. 35–44)
 
@@ -272,7 +272,7 @@ Subay, astsubay, uzman jandarma, sivil personel, askerî öğrenciler, erbaş ve
 | **İzindeyken** hastalanan subay, astsubay, uzman jandarma, uzman erbaş, sivil personel | Tercihine göre askerî veya sivil sağlık kuruluşuna başvurabilir; durumunu **en kısa sürede amirine bildirir** (izindeki erbaş-er ve öğrenciler m. 63/1'e tabidir) | m. 63/2 |
 | Acil vaka | En yakın askerî veya sivil sağlık kuruluşuna başvurulur, durum **en kısa sürede amire bildirilir** | m. 64 |
 
-Amirler, hastalanmış olduğu hâlde bunu bildirmediği tespit edilen erbaş ve erleri **muayene ve tedaviye** veya m. 59 kapsamında **kontrole göndermeye yetkilidir** (m. 62). Muayene ve tedavi sonuçlarının **göreve uyarlık bakımından takibi** kıta komutanları, karargâh ve askerî kurum amirleri ile tabipleri tarafından yapılır (m. 61/3).
+Amirler, hastalanmış olduğu hâlde bunu bildirmediği tespit edilen öğrenciler ile erbaş ve erleri **muayene ve tedaviye** veya m. 59 kapsamında **kontrole göndermeye yetkilidir** (m. 62). Muayene ve tedavi sonuçlarının **göreve uyarlık bakımından takibi** kıta komutanları, karargâh ve askerî kurum amirleri ile tabipleri tarafından yapılır (m. 61/3).
 
 Genel sağlık sigortalısı sayılmayan TSK mensuplarının tedavi giderleri ilgisine göre **MSB, Jandarma Genel Komutanlığı veya Sahil Güvenlik Komutanlığı** bütçesinden karşılanır. Terörle mücadele harekâtı, sınır ötesi harekât, üs bölgesi ve yüzer birlik gibi koşullarda birlik envanterindeki ilaç ve tıbbi sarf malzemesi personelin tedavisinde **ücretsiz** kullanılabilir (m. 65; 7161 s. K., 2019).
 

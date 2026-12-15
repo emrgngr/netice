@@ -87,7 +87,7 @@ Uzman erbaşlar istihdam edildikleri **kadro görevleriyle birlikte** TSK İç H
 |---|---|
 | Kademe ilerlemesi | Kademede en az **bir yıl** çalışmak, o yıl olumlu sicil almak, ilerlenebilecek kademe bulunmak |
 | Derece yükselmesi | Derecede en az **üç yıl** ve üçüncü kademede bir yıl çalışmak, her kademede olumlu sicil almak, yükselinebilecek derece bulunmak |
-| Uzman çavuşluğa terfi | Uzman onbaşı olarak en az **bir yıl** hizmet ve görevde başarı |
+| Uzman çavuşluğa terfi | Uzman onbaşı olarak en az **bir yıl** hizmet ve görevde başarı; kural olarak **lise mezuniyeti** de aranır. Ek m. 1'e göre özel ihtisas gerektiren alanlarda **çok üstün başarı belgesi** alarak uzman erbaş olarak alınan ilköğretim mezunlarında uzman çavuşluğa yükselmede lise şartı aranmaz |
 
 Muvazzaf askerlikten sonra uzman erbaşlığa geçenlerin askerlikte geçen süreleri de kademe ilerlemesinde değerlendirilir.
 
@@ -109,7 +109,7 @@ Kanun'a göre sicil üstlerinin verdiği notların ortalaması o yılın sicil n
 
 ### Hava değişimi sınırı
 
-Uzman erbaşlar ve bakmakla yükümlü oldukları aile fertlerinin sağlık işlemlerinde 211 sayılı İç Hizmet Kanunu uygulanır. Ancak önemli bir sınır vardır: **hava değişimi ve istirahat süresinin toplamı**, tedavi süresi hariç, istirahatin başladığı tarihten geriye doğru **son bir yıl içinde üç ayı geçemez**. Üç ayı geçenlerin TSK ile **ilişiği kesilir**. Sağlık nedeniyle sözleşmesi sona erenlere, tedavileri devam ettiği sürece on iki ayı geçmemek üzere görevdeki emsallerinin net maaşının üçte ikisi kadar sağlık yardımı ödenir.
+Uzman erbaşlar ve bakmakla yükümlü oldukları aile fertlerinin sağlık işlemlerinde 211 sayılı İç Hizmet Kanunu uygulanır. Ancak önemli bir sınır vardır: **hava değişimi ve istirahat süresinin toplamı**, tedavi süresi hariç, istirahatin başladığı tarihten geriye doğru **son bir yıl içinde üç ayı geçemez**. Üç ayı geçenlerin TSK ile **ilişiği kesilir**. İki istisna vardır: (1) Barışta veya savaşta, görev esnasında ya da görev dışında **görevlerinden dolayı bir saldırıya veya kazaya uğrayan** ya da **meslek hastalığına yakalananların** iyileşinceye kadar ilişiği kesilmez, izinli sayılırlar; (2) **kanser, tüberküloz, kronik böbrek yetmezliği, ruh ve sinir hastalıkları** gibi uzun süreli tedavi gerektiren hastalığa yakalananlar, sağlık kurulu raporuyla **toplam ve fiilen üç yılı geçmemek** üzere tedavi, istirahat veya hava değişimine tabi tutulabilir; bunların da ilişiği kesilmez (m. 10/1). Sağlık nedeniyle sözleşmesi sona erenlere, tedavileri devam ettiği sürece on iki ayı geçmemek üzere görevdeki emsallerinin net maaşının üçte ikisi kadar sağlık yardımı ödenir.
 
 Sözleşmesi kendi kusuru olmadan yenilenmeyenler veya vefat, kadro kaldırılması gibi nedenlerle sözleşmesi sona erenler ile aileleri, uzman erbaş olarak hizmet ettikleri süre kadar ve on yılı geçmemek üzere kamu sağlık kuruluşlarından ücretsiz yararlanmaya devam eder.
 
@@ -157,17 +157,19 @@ Gelirinin çok üstünde borçlanmayı alışkanlık hâline getirenler; içki, 
 
 ### Diğer fesih sebepleri (m. 12/4)
 
-Ceza ertelense, hükmün açıklanması geri bırakılsa veya affa uğrasa dahi:
+**(b) bendi:** Verilen ceza **ertelense, seçenek yaptırıma çevrilse, hükmün açıklanması geri bırakılsa veya affa uğrasa dahi** şu kişilerin sözleşmesi feshedilir (bu kayıt yalnız (b) bendi içindir):
 
 - Devletin şahsiyetine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik gibi **yüz kızartıcı suçlar** ile **firar, amire fiilen taarruz, emre itaatsizlikte ısrar, üste hakaret, mukavemet, fesat, isyan** suçlarından mahkûm olanlar,
-- Askerî Ceza Kanunu'nun 148. maddesindeki **siyasi faaliyet** suçlarından mahkûm olanlar,
+- Askerî Ceza Kanunu'nun 148. maddesindeki **siyasi faaliyet** suçlarından mahkûm olanlar.
+
+**Diğer bentler:** Aşağıdaki hâllerde de sözleşme feshedilerek TSK ile ilişik kesilir:
+
+- Aldıkları sicile göre **kademe ilerlemesi yapamayanlar** (a),
 - Taksirli suçlar hariç **otuz günden fazla** hürriyeti bağlayıcı cezaya mahkûm olanlar,
 - Son bir yıl içinde toplam **otuz gün** veya daha fazla oda hapsi ya da hizmet yerini terk etmeme cezası alanlar veya en az iki disiplin amirinden toplam **sekiz** ya da daha fazla disiplin cezası alanlar,
 - MSB'ce uygun görülmeyen **yabancı uyruklu** kişiyle evlenenler,
 - Türk vatandaşlığını kaybedenler,
-- Terör örgütleriyle eylem birliği içinde olan veya propagandasını yapanlar
-
-hakkında sözleşme feshedilir.
+- Terör örgütleriyle eylem birliği içinde olan veya propagandasını yapanlar.
 
 :::ornek Mazeretsiz göreve gelmeme
 Bir uzman onbaşı, aynı sözleşme yılı içinde mart ayında üç gün, haziran ayında iki gün ve eylül ayında iki gün olmak üzere mazeretsiz olarak göreve gelmiyor. Bu süreler içinde firar suçunun şartları oluşmamıştır. 3269 sayılı Kanun'a göre uzman onbaşının durumu nedir?
@@ -185,7 +187,7 @@ Kanun'un 12/C maddesinin (e) bendi, mazeretsiz olarak bir sözleşme yılı içi
 
 ### Fesih kararlarının değerlendirilmesi
 
-Fesih sebeplerinin büyük bölümü, kişinin askerî hizmete güvenilir biçimde devam edip edemeyeceğiyle ilgilidir. Bu nedenle cezanın ertelenmesi, seçenek yaptırıma çevrilmesi veya hükmün açıklanmasının geri bırakılması bile fesih sonucunu engellemez. Görevde başarısızlık, intibak edememe ve kendisinden istifade edilememe hâllerinin her birinde durumun **rapor, tutanak ve her türlü belge ile kanıtlanması** şarttır; amirin soyut kanaati tek başına yeterli değildir. Bu kanıtlama şartı, idarenin takdir yetkisini sınırlar ve uzman erbaşın idari yargıda dava açması hâlinde mahkemenin denetim yapabilmesini sağlar. Uygulamada fesih işlemlerine karşı idare mahkemelerinde iptal davası açılabilir; mahkeme özellikle fesih gerekçesinin somut belgelere dayanıp dayanmadığını inceler.
+Fesih sebeplerinin büyük bölümü, kişinin askerî hizmete güvenilir biçimde devam edip edemeyeceğiyle ilgilidir. Bu nedenle **m. 12/4-b**'de sayılan suçlarda cezanın ertelenmesi, seçenek yaptırıma çevrilmesi, hükmün açıklanmasının geri bırakılması veya af bile fesih sonucunu engellemez; bu kayıt diğer bentler (örneğin otuz günden fazla hapis cezası) için öngörülmemiştir. Görevde başarısızlık, intibak edememe ve kendisinden istifade edilememe hâllerinin her birinde durumun **rapor, tutanak ve her türlü belge ile kanıtlanması** şarttır; amirin soyut kanaati tek başına yeterli değildir. Bu kanıtlama şartı, idarenin takdir yetkisini sınırlar ve uzman erbaşın idari yargıda dava açması hâlinde mahkemenin denetim yapabilmesini sağlar. Uygulamada fesih işlemlerine karşı idare mahkemelerinde iptal davası açılabilir; mahkeme özellikle fesih gerekçesinin somut belgelere dayanıp dayanmadığını inceler.
 
 :::dikkat Bir kez ilişiği kesilen tekrar alınmaz
 Kanun'un 12. maddesinin son fıkrasına göre, **her ne sebeple olursa olsun** sözleşmesi feshedilerek TSK ile ilişiği kesilen uzman erbaşlar **tekrar TSK'ya alınmaz**. Bu hüküm, intibak dönemindeki fesih için de, disiplin veya mahkûmiyet nedeniyle fesih için de geçerlidir. Sınavlarda "bir yıl sonra yeniden başvurabilir" gibi ifadeler yanlıştır.

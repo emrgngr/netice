@@ -267,5 +267,5 @@ PAEM ile İç Güvenlik Fakültesi Yönetmeliklerini karşılaştıran sorular s
 :::
 
 :::dayanak
-Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği (dayanak: 4652 sayılı Polis Yükseköğretim Kanunu ek m. 1; 3201 sayılı Emniyet Teşkilat Kanunu m. 55). Konu anlatımında mevzuat.gov.tr'de yayımlanan 12.12.2026 tarihli güncel resmî metin esas alınmıştır.
+Polis Akademisi Başkanlığı Polis Amirleri Eğitimi Merkezi Giriş ve Eğitim-Öğretim Yönetmeliği (dayanak: 4652 sayılı Polis Yükseköğretim Kanunu ek m. 1; 3201 sayılı Emniyet Teşkilat Kanunu m. 55). Konu anlatımında Yönetmeliğin RG 22.05.2024 (32553) tarihli metni, RG 18.07.2025 (32959) değişikliği dahil güncel hâliyle esas alınmıştır.
 :::

@@ -4,7 +4,7 @@
 - Akademik takvim, AKTS kredisi, ders alma kuralları ve devam zorunluluğu (m. 10–15)
 - Sınav türleri, harf notları, başarı değerlendirmesi ve itiraz (m. 19–24)
 - Katsayılı dersler, staj, yeterlilik sınavı ve diplomalar (m. 21–30)
-- Kayıt silme, dikey geçiş, izinler, evlilik yasağı ve mecburi hizmet (m. 27–40)
+- İstifa ve kayıt silme, dikey geçiş, izinler ve evlilik yasağı (m. 27–40)
 :::
 
 ## 1. Yönetmeliğin Amacı, Kapsamı ve Dayanağı (m. 1–3)
@@ -17,7 +17,7 @@ Bu konu bir kanun değil, **yönetmeliktir**: Jandarma ve Sahil Güvenlik Akadem
 - **Kapsam (m. 2):** Programlar ve süreleri, sınav ve değerlendirme, başarı durumu, staj, öğrenci ve öğretim elemanlarının izinleri, dikey geçiş, öğrenciliğin sona ermesi, mezuniyet ve diploma işlemleri.
 - **Dayanak (m. 3):** **2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 13/A** ile **2547 sayılı Yükseköğretim Kanunu m. 14**.
 
-Jandarma astsubay, JSGA ve uzman jandarma sınavlarına hazırlananlar için bu Yönetmelik iki açıdan önemlidir: Hem sınavlarda doğrudan soru kaynağıdır hem de Akademiye girecek adayın **okul hayatının kurallarını** (devam, not, izin, evlilik yasağı, mecburi hizmet) önceden öğrenmesini sağlar.
+Jandarma astsubay, JSGA ve uzman jandarma sınavlarına hazırlananlar için bu Yönetmelik iki açıdan önemlidir: Hem sınavlarda doğrudan soru kaynağıdır hem de Akademiye girecek adayın **okul hayatının kurallarını** (devam, not, izin, evlilik yasağı, istifa koşulları) önceden öğrenmesini sağlar.
 
 :::akilda
 JSGA Eğitim-Öğretim Yönetmeliği **2017**; dayanağı **2803 m. 13/A** ve **2547 m. 14**. Fakülte = **lisans + subay**; Meslek Yüksekokulu = **ön lisans + astsubay**.
@@ -161,7 +161,7 @@ Stajlar **Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı birlik
 
 ### Yeterlilik sınavı ve diploma (m. 28–30)
 
-Öğrencinin **subay veya astsubay nasbedilmesi** için öğrenimini başarıyla tamamlaması **ve** eğitim sonunda yapılacak **yeterlilik sınavında başarılı olması** şarttır. Sınav komisyonu üyeleri eşlerinin (boşanmış olsalar bile), üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarının katıldığı sınavda görev alamaz.
+Öğrencinin **subay veya astsubay nasbedilmesi** için öğrenimini başarıyla tamamlaması **ve** eğitim sonunda yapılacak **yeterlilik sınavında başarılı olması** şarttır (m. 28/1). Sınav komisyonlarına ve sınavın içeriğine ilişkin eski m. 28/2-3 hükümleri **RG 09.06.2026 (33275)** ile yürürlükten kaldırılmıştır.
 
 | Birim | Akademik programı tamamlayana | Ayrıca katsayılı dersler, meslek, atış, tatbikat ve yeterlilik sınavını başarana |
 |---|---|---|
@@ -181,11 +181,13 @@ E) Lisans diploması alır.
 **Cevap: C.** m. 30/2'ye göre akademik programı başaranlara **ön lisans diploması**; buna ek olarak katsayılı dersleri, meslek derslerini, **atış ve tatbikat** eğitimlerini ve yeterlilik sınavını başaranlara **astsubay diploması** verilir. m. 22/2-c'ye göre atış tatbikat eğitiminin **en az 2/3'üne** katılmayan öğrenci başarısız sayılır; yarısına katılmak yetmez.
 :::
 
-## 6. Kayıt Silme, Geçiş, İzinler ve Mecburi Hizmet (m. 27–40)
+## 6. İstifa, Kayıt Silme, Geçiş ve İzinler (m. 27–40)
 
-### Kayıt silme (m. 27)
+### İstifa ve kayıt silme (m. 27)
 
-Öğrenci isterse **tazminat ödemek şartıyla** yazılı başvuruyla ayrılabilir. Ayrıca şu öğrencilerin ilişiği, ilgili **yönetim kurulu kararı**, **Dekanın veya MYO Komutanının teklifi** ve **Başkanın onayıyla** kesilir:
+**İstifa (m. 27/1, RG 14.11.2025 değişikliği):** Subay veya astsubay nasbedilmek üzere lisans veya ön lisans eğitimi yapanlar (yabancı uyruklular hariç), ancak eğitime başladıkları **ilk eğitim-öğretim yılının son gününe kadar**, **öğretim masraflarının iki katını kanuni faiziyle birlikte** tazminat olarak ödeyerek istifa edebilir.
+
+Ayrıca şu öğrencilerin ilişiği, ilgili **yönetim kurulu kararı**, **Dekanın veya MYO Komutanının teklifi** ve **Başkanın onayıyla** kesilir:
 
 a) **Disiplin notu** yetersiz hâle düşenler,
 b) **Çıkarma cezası** verilenler,
@@ -210,16 +212,16 @@ Akademi Öğrenci Disiplin Kurulunun **çıkarma cezası** gerektiren kararları
 
 Olağanüstü durumlarda Dekan ve Yüksekokul Komutanının önerisi, **Başkanın onayıyla** eğitime ara verilebilir; ara bir haftada üç ders gününü geçerse süre döneme eklenir.
 
-### Mecburi hizmet ve diğer hükümler (m. 36–41)
+### Diğer hükümler (m. 37–41)
 
-- **Mecburi hizmet (m. 36):** Fakülte veya Yüksekokulda lisans veya ön lisans eğitimi yapanlar (yabancı uyruklular hariç) **her öğretim yılı karşılığında iki yıl** mecburi hizmetle yükümlüdür. İlişik kesilmesini gerektiren suç işleyenler veya **ölüm ve sağlık sebebi dışında** ayrılanlar, eksik kalan süreyle orantılı öğretim masraflarını öder.
+- **Mecburi hizmet:** Yönetmelikteki "her öğretim yılı için iki yıl" mecburi hizmet hükmü (eski m. 36) **RG 14.11.2025 (33077)** ile yürürlükten kaldırılmıştır. Jandarmada mecburi hizmet artık **2803 sayılı Kanun Ek m. 14**'e göre belirlenir: muvazzaf subay ve astsubaylar için **nasbedildikleri tarihten itibaren fiilen 15 yıl**.
 - **Yabancı uyruklu öğrenciler (m. 37–38):** İkili anlaşmalara göre **İçişleri Bakanının onayıyla** alınır; sınavlı veya sınavsız alınmalarına **Senato** karar verir; Türkçe yeterlilik sınavında başarısız olanlar **bir yıl** Türkçe hazırlık eğitimi alır.
 - **Sosyal faaliyetler (m. 39):** İl içi geziler **Dekanlık**, il dışı geziler **Başkanlık** izniyle yapılır.
 - **Evlilik yasağı (m. 40):** Öğrencilerin öğrenim sırasında **evlenmesine izin verilmez**. Evli, hamile, çocuklu olan veya nikâhsız birlikte yaşayan öğrencilerin **ilişiği kesilir** ve tazminat hükümleri uygulanır.
 - **Öğretim elemanlarının izni (m. 41):** Akademisyenler yıllık izinlerini yaz ve yarıyıl tatillerinde kullanır.
 
-:::dikkat Mecburi hizmet hesaplaması farklıdır
-JSGA'da mecburi hizmet **her öğretim yılı için iki yıl** olarak hesaplanır: dört yıllık Fakülte için 8 yıl, iki yıllık MYO için 4 yıl eder. Polis Akademisi fakültesinde de kural "eğitim süresinin iki katı"dır; ancak **subay ve astsubaylar** için ayrıca kendi personel kanunlarındaki (örneğin Sahil Güvenlik'te nasıptan itibaren 15 yıl) mecburi hizmet hükümleri de uygulanır. Soruda hangi mevzuatın sorulduğuna dikkat edin.
+:::dikkat Eski "öğretim yılı başına 2 yıl" kuralı kalktı
+Eski kaynaklarda geçen "JSGA'da her öğretim yılı için iki yıl mecburi hizmet (m. 36)" kuralı **14.11.2025'te yürürlükten kaldırılmıştır**. Güncel durumda öğrenci ancak **ilk eğitim-öğretim yılının son gününe kadar**, masrafların **iki katını kanuni faiziyle** ödeyerek istifa edebilir (m. 27/1). Jandarma subay ve astsubayının mecburi hizmeti ise **2803 Ek m. 14**'e göre **nasıptan itibaren fiilen 15 yıldır**. Soruda hangi mevzuatın sorulduğuna dikkat edin.
 :::
 
 :::ornek Örnek 4 — Kayıt silme
@@ -256,8 +258,8 @@ E) Dikey geçiş yalnız astsubay nasbedildikten sonra mümkündür.
 - Mazeretsiz sınav **0**; sınav ilanı **10 gün** önce; itiraz **5 iş günü**; ek sınav **4 ders** (azami süreyi dolduran) / **2 ders**.
 - Katsayılı dersler geçme notu **60**; staj fakülte **2**, MYO **1**; yeterlilik sınavı nasıp için şart.
 - İlişik kesme: yönetim kurulu + Dekan/MYO Komutanı teklifi + **Başkan onayı**; yatay geçiş **yok**, MYO'dan fakülteye **dikey geçiş var**.
-- **9** izin türü; günübirlik yılda **10 gün**; **evlilik yasak**; mecburi hizmet **her öğretim yılı için 2 yıl**.
+- **9** izin türü; günübirlik yılda **10 gün**; **evlilik yasak**; istifa yalnız **ilk eğitim-öğretim yılı sonuna kadar**, masrafların **2 katı + kanuni faiz** ödenerek (m. 27/1); Yönetmelikteki mecburi hizmet maddesi (m. 36) **kaldırıldı**.
 
 :::dayanak Kaynak ve dayanak
-Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği (RG 18.10.2017), mevzuat.gov.tr'deki güncel metin (12.12.2026 tarihli resmî metin esas alınmıştır). Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 13/A; 2547 sayılı Yükseköğretim Kanunu m. 14. İlgili: Jandarma ve Sahil Güvenlik Akademisi Yabancı Dil Hazırlık Eğitim ve Öğretim Yönetmeliği (RG 30.09.2017/30196); JSGA Öğrenci Ödül ve Disiplin Yönetmeliği.
+Jandarma ve Sahil Güvenlik Akademisi Lisans ve Ön Lisans Eğitim-Öğretim Yönetmeliği (RG 18.10.2017), mevzuat.gov.tr'deki güncel metin; RG 14.11.2025 (33077) ve RG 09.06.2026 (33275) değişiklikleri dahil. Mecburi hizmet: 2803 sayılı Kanun Ek m. 14. Dayanak: 2803 sayılı Jandarma Teşkilat, Görev ve Yetkileri Kanunu m. 13/A; 2547 sayılı Yükseköğretim Kanunu m. 14. İlgili: Jandarma ve Sahil Güvenlik Akademisi Yabancı Dil Hazırlık Eğitim ve Öğretim Yönetmeliği (RG 30.09.2017/30196); JSGA Öğrenci Ödül ve Disiplin Yönetmeliği.
 :::
