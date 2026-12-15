@@ -71,7 +71,7 @@ E) Memur hakkında disiplin soruşturması açılır
 
 Memur görevini dikkat ve itinayla yapmak, kendisine teslim edilen Devlet malını korumak zorundadır. Memurun **kasıt, kusur, ihmal veya tedbirsizliği** sonucu idare zarara uğramışsa zarar memurdan **rayiç bedel** üzerinden ödettirilir. Küçük miktarlı zararlar memurun kabulü hâlinde disiplin amiri kararıyla ödettirilebilir.
 
-Kişiler, kamu hukukuna tabi görevlerle ilgili zararları için **personel aleyhine değil, ilgili kurum aleyhine** dava açar; kurum ödediği tazminatı kusurlu personele **rücu** eder. Zimmet hâlinde rücu ceza davası beklenmeden yapılır. **İşkence** veya kötü muamele nedeniyle Avrupa İnsan Hakları Mahkemesi kararıyla ödenen tazminatlar da sorumlu personele rücu edilir. Bu hüküm, kolluk personelinin insan haklarına uygun davranma yükümlülüğünün mali boyutunu gösterir.
+Kişiler, kamu hukukuna tabi görevlerle ilgili zararları için **personel aleyhine değil, ilgili kurum aleyhine** dava açar; kurum ödediği tazminatı kusurlu personele **rücu** eder. Zimmet hâlinde zimmete geçirilen miktar, ceza takibatının sonucu beklenmeden Hazinece hak sahibine ödenir; kurumun memura rücu hakkı saklıdır (m. 13). **İşkence** veya kötü muamele nedeniyle Avrupa İnsan Hakları Mahkemesi kararıyla ödenen tazminatlar da sorumlu personele rücu edilir. Bu hüküm, kolluk personelinin insan haklarına uygun davranma yükümlülüğünün mali boyutunu gösterir.
 
 ## 4. Yasaklar (m. 15, 26–31)
 

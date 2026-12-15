@@ -252,7 +252,7 @@ Uyarma, kınama ve aylıktan kesmeyi disiplin amiri; kademe ilerlemesinin durdur
 
 | Durum | Süre |
 |---|---|
-| Analık izni | Doğumdan önce 8, sonra 8 hafta (toplam 16 hafta); çoğul gebelikte doğum öncesine 2 hafta eklenir |
+| Analık izni | Doğumdan önce 8, sonra 16 hafta (toplam 24 hafta; 7578 sayılı Kanunla 2026'dan beri); çoğul gebelikte doğum öncesine 2 hafta eklenir; tabip raporuyla doğumdan önceki 2 haftaya kadar çalışılabilir |
 | Babalık izni (eşin doğum yapması) | 10 gün |
 | Kendisinin veya çocuğunun evlenmesi; eşinin, çocuğunun, kendisinin veya eşinin anne, baba ve kardeşinin ölümü | 7 gün |
 | Süt izni | İlk 6 ay günde 3 saat, ikinci 6 ay günde 1,5 saat |
@@ -288,7 +288,7 @@ E) 15
 İlk altı ay: 3 saat × 5 gün = 15 saat. İkinci altı ay: 1,5 saat × 5 gün = 7,5 saat. Fark: 15 − 7,5 = 7,5 saat. **Doğru cevap: D.**
 :::
 
-**Sınav ipucu:** İzinlerde sayıları gruplayın: "20/30" yıllık izin; "8+8" analık; "10" babalık ve amirin takdiri; "7" evlenme-ölüm; "3/1,5" süt; "24 ay" aylıksız. Öğretmen sorularında "tatilde kullanılmış sayılır" kuralını unutmayın.
+**Sınav ipucu:** İzinlerde sayıları gruplayın: "20/30" yıllık izin; "8+16" analık; "10" babalık ve amirin takdiri; "7" evlenme-ölüm; "3/1,5" süt; "24 ay" aylıksız. Öğretmen sorularında "tatilde kullanılmış sayılır" kuralını unutmayın.
 
 ## 6. Kamu Görevlileri Etiği ve Öğretmenlik Meslek Etiği
 
@@ -348,7 +348,7 @@ Görev ile kişisel ya da yakınlarının çıkarı arasında çatışma doğdu�
 | Devamsızlık | 1–2 gün aylıktan kesme; kesintisiz 3–9 gün kademe; yılda 20 gün çıkarma |
 | Yetki (m. 126) | Amir / disiplin kurulu / yüksek disiplin kurulu |
 | Zamanaşımı (m. 127) | 1 ay (çıkarmada 6 ay) öğrenmeden; 2 yıl işlemeden |
-| İzinler | 20/30 gün yıllık; 8+8 hafta analık; 10 gün babalık; 7 gün evlenme-ölüm; 24 ay aylıksız |
+| İzinler | 20/30 gün yıllık; 8+16 hafta analık; 10 gün babalık; 7 gün evlenme-ölüm; 24 ay aylıksız |
 | Etik | 5176 sayılı Kanun; çıkar çatışması, hediye, gizlilik, adalet |
 
 :::akilda Akılda kalsın
