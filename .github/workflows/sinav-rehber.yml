@@ -27,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: sinav-rehber-${{ github.ref }}
@@ -150,6 +151,9 @@ jobs:
           for c in mobil masaustu; do
             python3 tool/sinav_video/tanitim.py kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
             python3 tool/sinav_video/tanitim.py detay --dil=$DIL --cihaz=$c --ekranlar=$E $S
+            # Netice Kolluk tanıtımı (~2,5 dk) ve 30 sn'lik kısa sürümü.
+            python3 tool/sinav_video/tanitim.py kolluk --dil=$DIL --cihaz=$c --ekranlar=$E $S
+            python3 tool/sinav_video/tanitim.py kolluk_kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
           done
       - name: Sürüme yükle
         if: steps.ses.outputs.tamam == 'evet' || steps.ses.outputs.tamam == 'sessiz'
@@ -160,6 +164,8 @@ jobs:
             cp $d/$c/netice_sinav_30sn_$yon.mp4 $o/sinav_${DIL}_30sn_$yon.mp4
             cp $d/$c/netice_sinav_tanitim_detayli_$yon.mp4 $o/sinav_${DIL}_rehber_$yon.mp4
             cp $d/$c/youtube_bolum_zamanlari.txt $o/sinav_${DIL}_youtube_bolumleri_$yon.txt
+            cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/sinav_${DIL}_kolluk_tanitim_$yon.mp4
+            cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/sinav_${DIL}_kolluk_30sn_$yon.mp4
             for f in $d/$c/bolumler/netice_sinav_*_$yon.mp4; do
               b=$(basename "$f" _$yon.mp4); b=${b#netice_sinav_}; id=${b#*_}
               cp "$f" "$o/sinav_${DIL}_${id}_$yon.mp4"
@@ -200,12 +206,20 @@ jobs:
                   yeni = json.load(open(f, encoding='utf-8'))
                   for k, v in yeni.items():
                       eski.setdefault(k, v)
+                  # Koddan kalkmış metinler (eski dalın çevirileri) geri gelmesin: kaynakta olmayanlar atılır.
+                  kaynak = set(json.load(open('sinav/tool/l10n/_kaynak.json', encoding='utf-8')))
+                  eski = {k: v for k, v in eski.items() if k in kaynak}
                   json.dump(dict(sorted(eski.items())), open(hedef, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
           PY
             git add tool/sinav_video sinav/assets/l10n
             git diff --cached --quiet && { echo "Değişiklik yok"; exit 0; }
             git commit -q -m "Netice Sınav: rehber senaryosu ve arayüz çevirileri"
-            git push -q origin "HEAD:$B" && exit 0
+            git push -q origin "HEAD:$B" && break
             sleep $((i*15))
+            [ $i = 5 ] && exit 1
           done
-          exit 1
+      - name: Web sitesini yenile (kılavuz PDF'leri sitede belge olarak)
+        if: github.ref_name == 'ilk-surum'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run web-sitesi.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}" || echo "::warning::web sitesi yeniden başlatılamadı"

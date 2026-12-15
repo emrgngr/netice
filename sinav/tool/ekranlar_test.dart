@@ -55,6 +55,9 @@ import 'package:netice_sinav/ui/app_menu.dart';
 import 'package:netice_sinav/ui/exam_picker.dart';
 import 'package:netice_sinav/ui/tests_screen.dart';
 import 'package:netice_sinav/ui/netice_kolluk_screen.dart';
+import 'package:netice_sinav/ui/kolluk_basucu_screen.dart';
+import 'package:netice_sinav/ui/kolluk_rehber_screen.dart';
+import 'package:netice_sinav/core/kolluk_basucu.dart';
 import 'package:netice_sinav/ui/live_race_screen.dart';
 import 'package:netice_sinav/ui/time_alert_screen.dart';
 import 'package:netice_sinav/core/live_race.dart';
@@ -681,6 +684,36 @@ void main() {
         await shot(tester, app(p, night, LiveRaceHostScreen(race: r, offline: true, auto: false, music: false)), size, '${d}_97c_yarisma_siralama_$m');
         await tester.pumpWidget(const SizedBox());
         await shot(tester, app(p, night, const TimeAlertScreen()), size, '${d}_98_sure_uyarilari_$m');
+      }
+    }
+    debugDisableShadows = true;
+  });
+
+  // Netice Kolluk sekmeleri (kılavuz "Netice Kolluk" bölümü ve Netice Kolluk tanıtım videoları).
+  testWidgets('netice kolluk sekmeler', (tester) async {
+    debugDisableShadows = false;
+    await tester.runAsync(loadFonts);
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (c) async => Directory.systemTemp.createTempSync('ks').path);
+    const tel = Size(390, 844);
+    const pc = Size(1366, 820);
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      for (final (size, d) in [(tel, 'tel'), (pc, 'pc')]) {
+        final p = demoProgress();
+        for (final (s, n) in const [
+          (KollukSekme.teskilat, '96c_kolluk_teskilat'),
+          (KollukSekme.hatalar, '96d_kolluk_hatalar'),
+          (KollukSekme.anlatim, '96e_kolluk_anlatim'),
+          (KollukSekme.hap, '96f_kolluk_hap'),
+          (KollukSekme.soru, '96g_kolluk_soru'),
+          (KollukSekme.sozluk, '96h_kolluk_sozluk'),
+          (KollukSekme.kariyer, '96i_kolluk_kariyer'),
+        ]) {
+          await shot(tester, app(p, night, NeticeKollukScreen(sekme: s)), size, '${d}_${n}_$m');
+        }
+        await shot(tester, app(p, night, TeskilatDetayScreen(teskilat: kollukTeskilatlari.first)), size, '${d}_96j_teskilat_detay_$m');
+        await shot(tester, app(p, night, const KollukRehberiScreen()), size, '${d}_96k_kolluk_rehberi_$m');
+        await tester.pumpWidget(const SizedBox());
       }
     }
     debugDisableShadows = true;

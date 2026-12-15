@@ -14,6 +14,8 @@ on:
       - 'web-sitesi/**'
       - 'tool/site/**'
       - 'tool/ornek_raporlar_test.dart'
+      - 'sinav/tool/site_ornek_pdf_test.dart'
+      - 'sinav/lib/core/pdf_export.dart'
       - 'lib/ui/sample_reports.dart'
       - 'lib/reports/**'
       - '.github/workflows/web-sitesi.yml'
@@ -22,6 +24,8 @@ on:
       - 'web-sitesi/**'
       - 'tool/site/**'
       - 'tool/ornek_raporlar_test.dart'
+      - 'sinav/tool/site_ornek_pdf_test.dart'
+      - 'sinav/lib/core/pdf_export.dart'
       - 'lib/ui/sample_reports.dart'
       - 'lib/reports/**'
       - '.github/workflows/web-sitesi.yml'
@@ -189,6 +193,15 @@ jobs:
           flutter test tool/ornek_raporlar_test.dart --dart-define=LANGS=tr,en,de,fr,es,it,pt,ru,ar,az,zh,ja,ko,hi,id
           tool/site/ornek_raporlar.sh site build/site
 
+      # Netice Sınav ve Netice Kolluk Akademi PDF çıktısı örnekleri (sinav/tool/site_ornek_pdf_test.dart), 15 dil.
+      # Başarısız olursa depodaki Türkçe örnekler (web-sitesi/belgeler, img/raporlar) kalır.
+      - name: Netice Sınav PDF örnekleri (15 dil)
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          (cd sinav && flutter pub get && flutter test tool/site_ornek_pdf_test.dart --dart-define=LANGS=tr,en,de,fr,es,it,pt,ru,ar,az,zh,ja,ko,hi,id)
+          KAYNAK=sinav/build/site_ornek tool/site/ornek_raporlar.sh site build/site
+
       # Ekranlar sayfası (ekranlar.html): iki uygulamanın ekranları 15 dilde (site-ekranlar.yml üretir).
       # Sürüm yoksa sayfa depodaki Türkçe görsellerle (web-sitesi/img/ekranlar) yayınlanır.
       - name: Ekranlar sayfası görselleri (site-ekranlar sürümü, 15 dil)
@@ -212,6 +225,14 @@ jobs:
         run: |
           mkdir -p build/site/kilavuz
           gh release download kilavuz-pdf -D build/site/kilavuz --clobber 2>/dev/null || echo "Henüz kılavuz sürümü yok; bağlantılar GitHub sürümüne gider."
+          # Netice Sınav kılavuzu (Netice Kolluk bölümü dahil, 15 dil) ve ilk sayfadan kapak görseli.
+          gh release download sinav-rehber -p 'Netice_Sinav_Kilavuzu_*.pdf' -D build/site/kilavuz --clobber 2>/dev/null || echo "Netice Sınav kılavuzu indirilemedi; bağlantılar GitHub sürümüne gider."
+          command -v pdftoppm >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null || true
+          for f in build/site/kilavuz/Netice_Sinav_Kilavuzu_*.pdf; do
+            [ -e "$f" ] || continue
+            d=$(basename "$f" .pdf); d=${d##*_}
+            pdftoppm -f 1 -l 1 -jpeg -jpegopt quality=82 -scale-to 700 -singlefile "$f" "build/site/kilavuz/sinav_kapak_$d" || true
+          done
           ls -la build/site/kilavuz
 
       # Maliyet (2026-12-04): PR önizlemesinde çeviri yapılmaz (yeni cümleler orada Türkçe kalır);
