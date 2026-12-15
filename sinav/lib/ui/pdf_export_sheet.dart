@@ -9,7 +9,10 @@ import '../core/content.dart';
 import '../core/mevzuat.dart';
 import '../core/models.dart';
 import '../core/pdf_export.dart';
+import '../core/pdf_kota.dart';
 import '../l10n/l10n.dart';
+import 'pro_deger_ui.dart';
+import 'pro_screen.dart';
 import 'theme.dart';
 
 /// Neyin PDF'i alınıyor: sheet buna göre seçenek gösterir.
@@ -152,6 +155,13 @@ class _PdfSheetState extends State<_PdfSheet> {
 
   Future<Uint8List?> _build() async {
     if (_bytes != null && _bytesKey == _key) return _bytes;
+    // Ücretsiz sürümde yeni belge hakkı (aynı belgeyi paylaş/yazdır/kaydet tek sayılır).
+    final kota = PdfKota.instance;
+    await kota.load();
+    if (!kota.izinVar) {
+      if (mounted) await _sinirDoldu();
+      return null;
+    }
     setState(() => busy = true);
     try {
       final topics = _topics;
@@ -171,6 +181,7 @@ class _PdfSheetState extends State<_PdfSheet> {
         answers: mode == PdfMode.result ? widget.answers : null,
       );
       final bytes = await buildStudyPdf(req, opt);
+      await kota.kullan();
       _bytes = bytes;
       _bytesKey = _key;
       return bytes;
@@ -182,6 +193,34 @@ class _PdfSheetState extends State<_PdfSheet> {
       if (mounted) setState(() => busy = false);
     }
   }
+
+  Future<void> _sinirDoldu() => showDialog<void>(
+        context: context,
+        builder: (d) {
+          final c = d.c;
+          return AlertDialog(
+            key: const ValueKey('pdf-sinir-doldu'),
+            icon: const ProRozet(size: 13),
+            title: Text(PdfKota.donem == PdfDonem.gun ? tr('Bugünkü PDF hakkın doldu') : tr('Bu ayki PDF hakkın doldu')),
+            content: Text(
+              tr('Ücretsiz sürümde {0} PDF alabilirsin. Pro\'da konu anlatımı, hap bilgi ve test PDF\'leri sınırsız; Netice Kolluk Akademi dahil.',
+                  [PdfKota.donem == PdfDonem.gun ? tr('günde {0}', [PdfKota.sinir]) : tr('ayda {0}', [PdfKota.sinir])]),
+              style: TextStyle(color: c.ink, height: 1.4),
+            ),
+            actions: [
+              TextButton(onPressed: () => Navigator.pop(d), child: Text(tr('Kapat'))),
+              FilledButton(
+                style: FilledButton.styleFrom(backgroundColor: c.btn, foregroundColor: Colors.white),
+                onPressed: () {
+                  Navigator.pop(d);
+                  Navigator.of(context).push(MaterialPageRoute(builder: (_) => const ProScreen()));
+                },
+                child: Text(tr('Pro\'yu gör')),
+              ),
+            ],
+          );
+        },
+      );
 
   void _toast(String s) => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(s)));
 
@@ -334,6 +373,33 @@ class _PdfSheetState extends State<_PdfSheet> {
               child: Text(tr('Bu kadar büyük bir belge hazırlanamaz. Daha az ders ya da konu başına daha az soru seç.'),
                   textAlign: TextAlign.center, style: TextStyle(color: c.bad, fontWeight: FontWeight.w600)),
             ),
+          ListenableBuilder(
+            listenable: PdfKota.instance..load(),
+            builder: (context, _) {
+              final k = PdfKota.instance;
+              if (k.sinirsiz) {
+                return Padding(
+                  padding: const EdgeInsets.only(top: 8),
+                  child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                    const ProRozet(size: 9),
+                    const SizedBox(width: 6),
+                    Text(tr('Sınırsız PDF'), style: TextStyle(color: c.sub, fontWeight: FontWeight.w700)),
+                  ]),
+                );
+              }
+              return Padding(
+                key: const ValueKey('pdf-kalan'),
+                padding: const EdgeInsets.only(top: 8),
+                child: Text(
+                  PdfKota.donem == PdfDonem.gun
+                      ? tr('Bugün kalan PDF hakkın: {0}/{1} · Pro\'da sınırsız', [k.kalan, PdfKota.sinir])
+                      : tr('Bu ay kalan PDF hakkın: {0}/{1} · Pro\'da sınırsız', [k.kalan, PdfKota.sinir]),
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: k.kalan == 0 ? c.bad : c.sub, fontWeight: FontWeight.w600),
+                ),
+              );
+            },
+          ),
           const SizedBox(height: 12),
           if (busy)
             Padding(

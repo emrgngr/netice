@@ -3,6 +3,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/pro.dart';
 import '../l10n/l10n.dart';
+import 'pro_deger_ui.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -36,8 +37,23 @@ class ProScreen extends StatelessWidget {
                 const SizedBox(height: 6),
                 Text(tr('Sorular, özetler, denemeler ve tüm bölümler herkese ücretsiz. Pro reklamları kaldırır, yapay zekâ hakkını artırır ve podcastlerini profesyonel stüdyo sesiyle dinletir.'),
                     style: const TextStyle(color: Colors.white, height: 1.45)),
+                const SizedBox(height: 10),
+                Text(tr('Tek Pro, her şey dahil: 180\'i aşkın sınav ve Netice Kolluk Akademi. Ayrı paket yok.'),
+                    style: const TextStyle(color: Color(0xFFF6DC8C), fontWeight: FontWeight.w800, height: 1.4)),
+                if (active != null) ...[
+                  const SizedBox(height: 12),
+                  OutlinedButton.icon(
+                    style: OutlinedButton.styleFrom(foregroundColor: Colors.white, side: const BorderSide(color: Colors.white70)),
+                    onPressed: () => ProHosGeldinScreen.open(context),
+                    icon: const Icon(Icons.card_giftcard_rounded),
+                    label: Text(tr('Pro\'nun sana açtıkları')),
+                  ),
+                ],
               ]),
             ),
+            if (active != null) const ProKazancKarti(),
+            const SizedBox(height: 14),
+            const KollukAkademiProKarti(),
             const SizedBox(height: 14),
             TileGrid(wide: 3, children: [
               for (final f in ProFeature.all)
@@ -46,6 +62,12 @@ class ProScreen extends StatelessWidget {
             const SizedBox(height: 6),
             SectionTitle(tr('Planlar')),
             TileGrid(phone: 1, wide: 3, minTile: 200, children: [for (final p in ProPlan.values) _PlanCard(plan: p, active: active == p)]),
+            const SizedBox(height: 10),
+            const ProFiyatGuvencesi(),
+            SectionTitle(tr('Neden Netice Sınav Pro?')),
+            const ProKarsilastirmaTablosu(),
+            SectionTitle(tr('Fiyat karşılaştırması')),
+            const ProFiyatKarsilastirma(),
             const SizedBox(height: 10),
             if (!pro.salesOpen)
               Padding(
