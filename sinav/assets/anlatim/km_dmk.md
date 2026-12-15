@@ -133,7 +133,111 @@ E) Bu yıl 40 gün
 **Çözüm:** Hizmeti 10 yıldan fazla olduğundan yıllık izni **30 gündür** (m. 102). m. 103'e göre **cari yıl ile bir önceki yıl hariç** önceki yıllara ait izinler düşer; dolayısıyla geçen yılın izni hâlâ kullanılabilir. **Doğru cevap: B.**
 :::
 
-## 6. Memurluğun Sona Ermesi (m. 94–98)
+## 6. Memurluğa Giriş, Sınıflar, Aylıksız İzin ve Özlük Dosyası (m. 36, 40, 48, 53, 108, 109, 122)
+
+Bu bölüm, kolluk sınavlarında "genel şartlar" ve "izin" sorularının kaynağı olan, ancak çoğu zaman yalnızca özel kanunlar üzerinden okunduğu için gözden kaçan 657 sayılı Kanun hükümlerini toplar. Polis, bekçi, jandarma ve sahil güvenlik personeli için özel kanunlar (3201, 7315, 2803, 2692, 7068) ek şartlar getirse de, temel çerçeve burada çizilir: kanun açıkça "özel şartlar" bendinde kurumların kendi mevzuatına atıf yapar.
+
+### Hizmet sınıfları (m. 36)
+
+657 sayılı Kanun memurları hizmet sınıflarına ayırır. Kolluk açısından üç sınıf doğrudan önemlidir:
+
+- **VII. Emniyet Hizmetleri Sınıfı:** Özel kanunlarına göre **çarşı ve mahalle bekçisi, polis, komiser yardımcısı, komiser, başkomiser, emniyet amiri ve emniyet müdürü** ile emniyet müdürü sıfatını kazanmış emniyet mensubu memurları kapsar (kanun metninde eski unvan "komiser muavini" geçer).
+- **VIII. Jandarma Hizmetleri Sınıfı:** Jandarma Genel Komutanlığı kadrolarında bulunan **subay, astsubay ve uzman jandarmaları** kapsar (2016'da KHK-668 ile eklendi, 6755 sayılı Kanun'la kanunlaştı).
+- **IX. Sahil Güvenlik Hizmetleri Sınıfı:** Sahil Güvenlik Komutanlığı kadrolarındaki **subay ve astsubayları** kapsar.
+
+Sınıf ayrımı pratikte şu sonucu doğurur: m. 45'e göre hiçbir memur, sınıfının dışında ve sınıfının derecesinin altında bir görevde çalıştırılamaz. Emniyet Hizmetleri Sınıfındaki bir polis memurunun sürekli olarak Genel İdare Hizmetleri sınıfına ait bir kadroda istihdamı bu ilkeye aykırıdır; geçici görevlendirmeler ise kurum mevzuatındaki usule bağlıdır.
+
+### Yaş ve genel şartlar (m. 40, 48)
+
+m. 40'a göre genel olarak **18 yaşını tamamlayanlar** Devlet memuru olabilir; meslek veya sanat okulu bitirenler en az 15 yaşını doldurmuş olmak ve kazai rüşt kararı almak şartıyla atanabilir. Kolluk teşkilatlarında ise özel kanun ve yönetmelikler daha yüksek alt yaş ve üst yaş sınırı belirler; bu yüzden sınavda "657'ye göre" ile "Polis Akademisi mevzuatına göre" ayrımına dikkat edilmelidir.
+
+m. 48/A'daki **genel şartlar** şunlardır:
+
+1. **Türk vatandaşı olmak**,
+2. m. 40'taki yaş şartlarını taşımak,
+3. m. 41'deki öğrenim şartlarını taşımak,
+4. **Kamu haklarından mahrum bulunmamak**,
+5. TCK m. 53'teki süreler geçmiş olsa bile; **kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis** cezasına ya da **affa uğramış olsa bile** devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar, **zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama veya kaçakçılık** suçlarından mahkûm olmamak,
+6. Askerlik durumu itibarıyla; askerlikle ilgisi bulunmamak, askerlik çağına gelmemiş bulunmak ya da askerlik çağına gelmişse muvazzaf askerliğini yapmış, ertelenmiş veya yedek sınıfa geçirilmiş olmak,
+7. m. 53 saklı kalmak kaydıyla görevini devamlı yapmasına engel olabilecek **akıl hastalığı** bulunmamak.
+
+(8. bent olarak 2016'da eklenen güvenlik soruşturması şartı Anayasa Mahkemesinin 24.07.2019 tarihli, E. 2018/73, K. 2019/65 sayılı kararıyla iptal edilmiştir; güvenlik soruşturması ve arşiv araştırması bugün **7315 sayılı Kanun**'a dayanır.)
+
+m. 48/B'deki **özel şartlar** ise hizmet sınıfı için gereken diplomaya sahip olmak ve **kurumların özel kanun veya diğer mevzuatında aranan şartları** taşımaktır. Polis Akademisi'ne giriş, polis meslek eğitimi, uzman jandarma veya sahil güvenlik astsubaylığı için aranan boy-kilo, sağlık, yaş, ehliyet gibi koşullar bu bende dayanır.
+
+:::dikkat
+**Affa uğramış olmak kurtarmaz.** m. 48/A-5'te sayılan katalog suçlarda (rüşvet, zimmet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık vb.) **ceza süresine bakılmaz**; mahkûmiyet tek başına engeldir. Diğer kasıtlı suçlarda ise **bir yıl veya daha fazla hapis** sınırı aranır. Taksirli suçtan mahkûmiyet bu bent kapsamında engel değildir.
+:::
+
+:::ornek Örnek 4 — Genel şart
+Polis meslek eğitimine başvuran bir aday, 6 yıl önce **dolandırıcılık** suçundan **5 ay** hapis cezasına mahkûm olmuş, ceza ertelenmemiş ve infaz edilmiştir. Adayın durumu 657 sayılı Kanun m. 48 bakımından nasıl değerlendirilir?
+
+A) Ceza bir yılın altında olduğundan engel yoktur
+B) TCK m. 53'teki süre geçtiği için engel kalkmıştır
+C) Dolandırıcılık katalog suçlar arasında olduğundan ceza süresine bakılmaksızın engeldir
+D) Yalnızca kamu haklarından mahrumiyet kararı varsa engeldir
+E) Yalnızca güvenlik soruşturması olumsuz çıkarsa engeldir
+---
+**Çözüm:** m. 48/A-5, "bir yıl veya daha fazla hapis" ölçütünü genel kasıtlı suçlar için koyar; ardından sayılan **dolandırıcılık** gibi suçlarda süre aranmaz ve TCK m. 53'teki sürelerin geçmiş olması da sonucu değiştirmez. **Doğru cevap: C.**
+:::
+
+### Engelli personel (m. 53)
+
+Kurumlar, bu Kanun'a göre çalıştırdıkları personele ait kadrolarda **%3 oranında engelli** çalıştırmak zorundadır; oran yurt dışı teşkilat hariç **toplam dolu kadro** sayısına göre hesaplanır. Engelliler için sınavlar ayrı zamanlı ve merkezî olarak yapılır. Kolluk teşkilatlarında silahlı ve fiilî kolluk kadroları için özel sağlık şartları uygulandığından, engelli istihdamı çoğunlukla genel idare, teknik ve yardımcı hizmetler kadrolarında gerçekleşir.
+
+### Aylıksız izin (m. 108)
+
+Aylıksız izin, kolluk personelinin aile ve sağlık durumlarında en çok başvurduğu ancak koşulları en çok karıştırılan kurumdur:
+
+- **(A) Hastalık:** m. 105'in son fıkrası uyarınca verilen hastalık izninin bitiminden itibaren, **sağlık kurulu raporuyla** belgelendirilmesi şartıyla, istek üzerine **18 aya kadar** aylıksız izin **verilebilir**.
+- **(B) Doğum:** Doğum yapan memura doğum sonrası analık izninin (veya yarım gün çalışma izninin) bitiminden; **eşi doğum yapan memura doğum tarihinden** itibaren istek üzerine **24 aya kadar** aylıksız izin **verilir** (takdire bağlı değildir).
+- **(C) Evlat edinme:** Üç yaşını doldurmamış çocuğu evlat edinen memura, 8 haftalık iznin bitiminden itibaren **24 aya kadar** aylıksız izin verilir; iki eş de memursa toplam 24 ayı geçmemek üzere iki bölüm hâlinde paylaşılabilir.
+- **(D) Eşin yurt dışı görevi:** Yurt dışına sürekli görevle atanan, en az **altı ay** geçici görevlendirilen ya da kamu kurumlarınca yurt dışına gönderilen kişilerin **memur olan eşlerine** görev süresince aylıksız izin **verilebilir**; uluslararası kuruluşlarda çalışanların eşlerinde üst sınır **10 yıldır** (7537 s. K., 2024).
+- **(E) Beş yıl şartlı genel izin:** **Beş hizmet yılını** tamamlamış memura, memuriyeti boyunca **en fazla iki defada** kullanılmak üzere **toplam bir yıla kadar** aylıksız izin verilebilir. Olağanüstü hâl veya genel hayata müessir afet bölgelerine zorunlu olarak atananlara bu bölgelerdeki görev süresince bu fıkra uygulanmaz.
+- **(F) Dönüş:** Mazeret sebebi izin bitmeden ortadan kalkarsa **on gün içinde** göreve dönmek zorunludur. İzin bitiminde veya sebebin kalkmasını izleyen **on gün içinde** dönmeyen memur **memuriyetten çekilmiş sayılır**.
+- **(G) Askerlik:** Muvazzaf askerliğe ayrılan memur, askerlik süresince **görev yeri saklı** kalarak aylıksız izinli sayılır.
+
+:::dikkat
+**"Verilir" ile "verilebilir" farkı sınav sorusudur.** Doğum (B) ve evlat edinme (C) hâlinde aylıksız izin **verilir**: talep varsa idare reddedemez. Hastalık (A), eşin yurt dışı görevi (D) ve beş yıl şartlı izin (E) hâlinde ise izin **verilebilir**: idarenin takdiri vardır ve hizmet gereği gerekçesiyle reddedilebilir.
+:::
+
+:::ornek Örnek 5 — Aylıksız izin
+Eşi doğum yapan bir komiser yardımcısı, doğum tarihinden itibaren aylıksız izin talep ediyor. Amiri, birimde personel eksikliği bulunduğunu gerekçe göstererek talebi reddetmek istiyor. 657 sayılı Kanun m. 108'e göre doğru değerlendirme hangisidir?
+
+A) Amir takdir yetkisi kullanarak talebi reddedebilir
+B) İzin yalnızca doğum yapan memura verilebileceğinden talep yersizdir
+C) Talep üzerine 24 aya kadar aylıksız izin verilmesi zorunludur
+D) İzin en fazla 18 ay verilebilir ve sağlık kurulu raporu gerekir
+E) Beş hizmet yılını tamamlamamışsa izin verilemez
+---
+**Çözüm:** m. 108/B, **eşi doğum yapan memura doğum tarihinden itibaren** istek üzerine **24 aya kadar** aylıksız izin "**verilir**" der. Hüküm emredici olduğundan personel eksikliği ret gerekçesi olamaz; beş yıl şartı yalnızca (E) fıkrasındaki genel aylıksız izin için aranır. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 6 — Dönüş süresi
+Hastalık nedeniyle aylıksız izinde olan bir polis memurunun sağlık durumu, iznin bitimine üç ay kala tamamen düzeliyor. Memur, iyileştiği tarihten 20 gün sonra göreve başvuruyor. Sonuç ne olur?
+
+A) İzin süresi dolmadığından bir sorun yoktur
+B) Memur kınama cezası alır
+C) On gün içinde dönmediğinden memuriyetten çekilmiş sayılır
+D) Otuz gün içinde dönmek yeterlidir
+E) Yalnızca aylıktan kesme cezası verilir
+---
+**Çözüm:** m. 108/F'ye göre mazeret sebebi izin bitmeden ortadan kalkarsa **on gün içinde** göreve dönülmesi zorunludur; dönmeyen memur **memuriyetten çekilmiş sayılır**. Bu bir disiplin cezası değil, kanundan doğan bir sona erme hâlidir. **Doğru cevap: C.**
+:::
+
+### Özlük dosyası, başarı belgesi ve ödül (m. 109, 122)
+
+m. 109'a göre memurlar **T.C. kimlik numarası** esas alınarak personel bilgi sistemine kaydedilir ve her memur için bir **özlük dosyası** tutulur. Dosyaya mesleki bilgiler, **mal bildirimleri**, varsa inceleme, soruşturma ve denetim raporları, **disiplin cezaları** ile ödül ve başarı belgesi bilgileri konur. Kademe ilerlemesi, derece yükselmesi, emeklilik ve hizmetle ilişiğin kesilmesinde özlük dosyası göz önünde bulundurulur. Kolluk personelinin rütbe terfi ve atama değerlendirmelerinde bu dosya ile özel kanunlardaki değerlendirme belgeleri birlikte esas alınır.
+
+m. 122'ye göre olağanüstü gayretiyle kamu kaynağında önemli tasarruf sağlayan, kamu zararını önleyen veya hizmetin etkinliğini somut verilerle yükselten memura merkezde bakan, illerde **vali**, ilçelerde **kaymakam** tarafından **başarı belgesi** verilebilir. **Üç defa başarı belgesi** alana **üstün başarı belgesi** verilir; üstün başarı belgesi alanlara bakan veya vali uygun görürse en yüksek Devlet memuru aylığının (ek gösterge dâhil) **%200'üne kadar ödül** verilebilir.
+
+Bir mali yılda ödüllendirilecek kişi sayısı kurumun dolu kadro mevcudunun **binde onunu** geçemez; ancak **Emniyet Genel Müdürlüğü, Jandarma Genel Komutanlığı, Sahil Güvenlik Komutanlığı**, Millî Eğitim Bakanlığı ve gümrük kadroları için bu sınır **binde yirmidir**. Kolluk personeli ayrıca kendi özel mevzuatındaki (ör. 3201 s. K. m. 86 madalya ve ödül hükümleri, jandarma ve sahil güvenlik ödül yönetmelikleri) ödüllere de tabidir.
+
+:::akilda
+**Sayılar:** 18 yaş • %3 engelli • 18 ay hastalık aylıksız izni (verilebilir) • 24 ay doğum/evlat edinme (verilir) • 5 yıl hizmet + 2 defada toplam 1 yıl genel aylıksız izin • 10 gün dönüş • 3 başarı = üstün başarı • %200 ödül • kolluk için binde 20 kontenjan.
+:::
+
+## 7. Memurluğun Sona Ermesi (m. 94–98)
 
 Memur kurumuna **yazılı** başvurarak memurluktan çekilebilir; yerine atanan gelinceye veya çekilme isteği kabul edilinceye kadar görevine devam eder. Yerine atanan kişi bir aya kadar gelmezse üstüne haber vererek görevini bırakabilir. İzinsiz veya kabul edilmiş bir mazereti olmaksızın görevini **kesintisiz 10 gün** terk eden memur, yazılı başvuru aranmadan **çekilmiş sayılır**.
 
@@ -148,7 +252,7 @@ Devlet memurluğuna alınamaz.
 
 Memurluk; **memurluktan çıkarılma**, memurluk şartlarından birini taşımadığının sonradan anlaşılması veya kaybedilmesi, **çekilme**, istek, yaş haddi veya malullük nedeniyle **emeklilik** ve **ölüm** hâllerinde sona erer (m. 98).
 
-## 7. Disiplin (m. 125–136)
+## 8. Disiplin (m. 125–136)
 
 ### Cezalar (m. 125)
 
@@ -182,7 +286,7 @@ Kurullar ceza türünü değiştiremez; teklifi kabul veya reddeder. Ret hâlind
 
 Disiplin cezası verildiği tarihten itibaren hüküm ifade eder; aylıktan kesme takip eden aybaşında uygulanır. Uyarma ve kınama cezaları **5 yıl**, diğerleri **10 yıl** sonra özlük dosyasından silinmesi için başvurulabilir. Uyarma, kınama ve aylıktan kesmeye karşı **disiplin kuruluna**, kademe ilerlemesinin durdurulmasına karşı **yüksek disiplin kuruluna** itiraz edilir. İtiraz süresi **tebliğden itibaren 7 gün**, itiraz merciinin karar süresi **30 gündür**. Tüm disiplin cezalarına karşı **idari yargı** yolu açıktır.
 
-:::ornek Örnek 4 — İtiraz
+:::ornek Örnek 7 — İtiraz
 Disiplin amiri tarafından kınama cezası verilen memur, cezaya nereye ve ne kadar süre içinde itiraz edebilir?
 
 A) Yüksek disiplin kuruluna, 15 gün
@@ -194,7 +298,7 @@ E) Bakana, 10 gün
 **Çözüm:** m. 135'e göre uyarma, kınama ve aylıktan kesmeye karşı **disiplin kuruluna**, tebliğden itibaren **7 gün** içinde itiraz edilir; merci 30 gün içinde karar verir. İdari yargı yolu da ayrıca açıktır. **Doğru cevap: B.**
 :::
 
-## 8. Görevden Uzaklaştırma (m. 137–145)
+## 9. Görevden Uzaklaştırma (m. 137–145)
 
 Görevden uzaklaştırma, görevi başında kalmasında sakınca görülen memur hakkında alınan **ihtiyati bir tedbirdir**; ceza değildir.
 
@@ -209,7 +313,7 @@ Görevden uzaklaştırma, görevi başında kalmasında sakınca görülen memur
 Emniyet ve jandarma personeli için görevden uzaklaştırma ve disiplin konularında **7068 sayılı Kanun** ve 3201 sayılı Kanun'daki özel hükümler öncelikle uygulanır. Sınav sorusunda "657 sayılı Kanun'a göre" ifadesi varsa yukarıdaki genel kuralları, "7068 sayılı Kanun'a göre" ifadesi varsa kolluk disiplin hükümlerini esas alın.
 :::
 
-:::ornek Örnek 5 — Görevden uzaklaştırma
+:::ornek Örnek 8 — Görevden uzaklaştırma
 Disiplin soruşturması nedeniyle görevden uzaklaştırılan bir memur hakkında 657 sayılı Kanun'a göre aşağıdakilerden hangisi yanlıştır?
 
 A) Uzaklaştırmayı izleyen 10 iş günü içinde soruşturmaya başlanmalıdır

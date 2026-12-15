@@ -206,6 +206,97 @@ E) Hâkim 15 gün içinde karar verir.
 **Cevap: B.** Madde 9'a göre Kurum, çocuğun Kuruma geldiği tarihten itibaren **en geç 5 gün** içinde çocuk hâkimine başvurur (3 Mart + 5 = 8 Mart). Hâkim **3 gün** içinde karar verir; acil korunma kararı **en fazla 30 gün** için verilir ve bu sürede sosyal inceleme yapılır.
 :::
 
+## 7. Sosyal İnceleme, Denetim ve Çocuk Teslimi (m. 33–41/İ)
+
+Kolluk personeli çoğu zaman çocuk dosyasının yalnızca ilk halkasını görür: yakalama, ifade, bildirim. Oysa dosya, kolluğun hazırladığı tutanaklar üzerinden **sosyal inceleme**, **denetim** ve gerekirse **çocuk teslimi** aşamalarına taşınır. Bu aşamaları bilmek, hem sahada yapılan işlemi doğru kurmayı hem de mahkeme veya müdürlükten gelen yardım taleplerini doğru karşılamayı sağlar.
+
+### Sosyal çalışma görevlisi ve sosyal inceleme (m. 33–35)
+
+Adalet Bakanlığı, en az lisans mezunları arasından **sosyal çalışma görevlisi** atar; görevliler adli destek ve mağdur hizmetleri müdürlüğüne bağlı olarak mahkemelerde çalışır (m. 33). Görevleri (m. 34):
+
+- Görevlendirildikleri çocuk hakkında **derhâl sosyal inceleme** yapmak ve raporu görevlendiren mercie sunmak,
+- **Adli süreçteki çocuğun ifadesinin alınması veya sorgusu sırasında yanında bulunmak**,
+- Mahkeme ve çocuk hâkimlerinin verdiği diğer görevleri yerine getirmek.
+
+İlgililer, sosyal çalışma görevlisine yardımcı olmak ve çocuk hakkında istenen bilgiyi vermek **zorundadır** (m. 34/2). Bu yükümlülük kolluk birimlerini de kapsar: çocuğun yakalanma koşulları, olay yeri tespitleri ve önceki kayıtlar istendiğinde gecikmeden paylaşılmalıdır.
+
+m. 35'e göre mahkeme, çocuk hâkimi veya Cumhuriyet savcısı gerektiğinde çocuğun **bireysel özelliklerini ve sosyal çevresini** gösteren inceleme yaptırır. Rapor, çocuğun işlediği fiilin hukuki anlam ve sonuçlarını algılama yeteneğinin (TCK m. 31) takdirinde göz önünde tutulur. Derhâl tedbir gereken durumlarda inceleme sonradan da yaptırılabilir. **8 Ağustos 2026 tarihli 7593 sayılı Kanun**la değişik üçüncü fıkraya göre **on beş yaşını doldurmamış çocuk hakkında sosyal inceleme yaptırılması zorunludur**; on beş yaşını doldurmuş çocuk hakkında inceleme yaptırılmazsa gerekçesi iddianamede veya kararda gösterilir.
+
+:::dikkat
+**Sosyal inceleme kolluğun işi değildir; ancak kolluğun eksik tutanağı incelemeyi zayıflatır.** Kolluk, çocuğun yaşını belgelendirmek (kimlik, nüfus kaydı), olayı nesnel biçimde yazmak ve çocuğun ailesiyle ilgili gözlemleri ayrı bir bölümde aktarmakla yetinmelidir. "Çocuk suça yatkın", "ailesi ilgisiz" gibi değerlendirme cümleleri tutanağa yazılmaz; bu değerlendirme sosyal inceleme raporunun konusudur.
+:::
+
+### Denetim (m. 36–41)
+
+Hakkında **koruyucu ve destekleyici tedbir** kararı verilen, **kamu davasının açılmasının ertelenmesi** kararı onanan veya **hükmün açıklanmasının geri bırakılması** kararı verilen çocuğun denetim altına alınmasına karar verilebilir (m. 36). Denetim görevlisini **denetimli serbestlik müdürlüğü** görevlendirir; ancak korunma ihtiyacı olan çocuklar, suç tarihinde **12 yaşını bitirmemiş** çocuklar ve aileye teslim kararı verilenler için denetim **gözetim esaslarına göre Aile ve Sosyal Hizmetler Bakanlığınca** (kanun metninde SHÇEK) yürütülür (m. 37).
+
+Denetim görevlisi çocuğu eğitim, aile, iş ve sosyal çevreye uyum için destekler, kaldığı yerleri ziyaret eder, yükümlülüklere uyulup uyulmadığını izler ve **üç ayda bir** Cumhuriyet savcısına veya mahkemeye rapor verir (m. 38). Çocuğun yakınları denetim görevlisinin yetkilerine **müdahale edemez**. Denetim, kararda öngörülen sürenin dolmasıyla sona erer; tedbirden beklenen yarar elde edilmişse süre dolmadan kaldırılabilir; çocuğun başka suçtan **tutuklanması** veya **cezasının infazına başlanması** ile de kendiliğinden sona erer (m. 40).
+
+Sosyal inceleme raporu ile denetim planı ve raporunun bir örneğini çocuğun **avukatı veya yasal temsilcisi** savcılıktan veya mahkemeden alabilir; çocuğa raporun içeriği hakkında bilgi verilir. Çocuğun yararına aykırıysa, **çocuk ve avukatı hariç** diğer kişilerin raporları incelemesi kısmen veya tamamen yasaklanabilir (m. 41).
+
+:::ornek Örnek 6 — Sosyal inceleme zorunluluğu
+14 yaşındaki bir çocuk, mala zarar verme suçundan şüpheli olarak çocuk bürosu savcılığına sevk edilmiştir. Savcı, dosyanın basit olduğunu düşünerek sosyal inceleme yaptırmadan iddianame düzenlemek istemektedir. 5395 sayılı Kanun'un güncel hâline göre hangisi doğrudur?
+
+A) Savcı takdir yetkisiyle sosyal incelemeyi atlayabilir
+B) Sosyal inceleme yalnızca 12 yaşından küçükler için zorunludur
+C) Çocuk 15 yaşını doldurmadığından sosyal inceleme yaptırılması zorunludur
+D) Sosyal incelemeyi kolluğun çocuk birimi yapar
+E) İnceleme yapılmazsa gerekçesi kolluk tutanağına yazılır
+---
+**Çözüm:** 7593 sayılı Kanun'la (2026) değişik m. 35/3'e göre **on beş yaşını doldurmamış** çocuk hakkında sosyal inceleme **zorunludur**. Gerekçe gösterilerek inceleme yaptırmama imkânı yalnızca **15 yaşını doldurmuş** çocuklar için vardır ve gerekçe iddianamede veya kararda gösterilir. İncelemeyi sosyal çalışma görevlisi yapar. **Doğru cevap: C.**
+:::
+
+### Çocuk teslimi ve kişisel ilişki kararlarının yerine getirilmesi (m. 41/A–41/İ)
+
+7343 sayılı Kanun'la (2021) aile mahkemelerinin **çocuk teslimi** ve **çocukla kişisel ilişki kurulması** ilam ve tedbir kararları icra dairelerinden alınmış, Adalet Bakanlığının **adli destek ve mağdur hizmetleri müdürlüklerine** verilmiştir. Kararlar çocuğun **üstün yararı** esas alınarak, müdürlüğün görevlendirdiği **psikolog, pedagog, sosyal çalışmacı, çocuk gelişimci, rehber öğretmen** gibi uzmanlar, uzman yoksa **öğretmen** eliyle yerine getirilir. Müdürlük bulunmayan yerlerde görevi Adalet Bakanlığınca belirlenen hukuk mahkemesi yazı işleri müdürlüğü yürütür; yetkili müdürlük **çocuğun yerleşim yeri** müdürlüğüdür (m. 41/A).
+
+Süreç şöyle işler (m. 41/B ve 41/C):
+
+1. Yükümlü kararı rızasıyla yerine getirmezse hak sahibi müdürlüğe başvurur.
+2. Müdürlük her türlü iletişim aracıyla yükümlüye ulaşır, çocuğu belirlenen gün ve saatte belirlenen yere getirmesini bildirir ve bunu **tutanağa** bağlar.
+3. Yükümlüye ulaşılamaz, yükümlü getirmeyeceğini söyler veya getirmezse 7201 sayılı Tebligat Kanunu'na göre **teslim emri** tebliğ edilir. Emirde, çocuğun getirilmemesi hâlinde **uzman veya öğretmen eliyle, gerekirse kolluktan yardım alınarak ve zor kullanılarak** teslim alınacağı ve emre uyulmazsa **disiplin hapsi** uygulanacağı yazılır.
+4. Yükümlü emre uymazsa çocuk **nerede bulunursa bulunsun** müdürlükçe alınarak hak sahibine teslim edilir. Bu hâlde **kolluktan yardım istenebilir** ve **kolluk birimleri, zor kullanma dâhil bu konudaki talepleri derhâl yerine getirir** (m. 41/B-5).
+5. Teslimden sonra yükümlü haklı sebep olmadan çocuğu yeniden alırsa yeni hüküm, irtibat veya teslim emri gerekmeden aynı yol uygulanır; çocuğun üstün yararı gerektiriyorsa müdürlük doğrudan beşinci fıkrayı uygulayabilir (m. 41/B-6, 7).
+
+Teslim işlemleri müdürlükçe belirlenen **teslim mekânlarında** yapılır; valilik ve belediyeler mekân, araç ve sürücü sağlar, kamu kurumları **mekânların güvenliği** dâhil her türlü desteği vermekle yükümlüdür (m. 41/D). Müdürlük işlemlerine karşı **bir hafta** içinde aile mahkemesine **şikâyet**, şikâyet kararına karşı **iki hafta** içinde **itiraz** yolu açıktır (m. 41/E).
+
+**Yaptırım (m. 41/F):**
+
+- **Çocuk teslimi** emrine aykırı davranan veya emrin yerine getirilmesini engelleyen, **bir ay** içinde yapılacak şikâyet üzerine, fiil suç oluştursa dahi **üç aya kadar disiplin hapsi** ile cezalandırılır.
+- **Kişisel ilişki** emrine aykırılıkta yaptırım **üç günden on güne kadar disiplin hapsidir**.
+- Kişisel ilişki için çocuğu teslim alan hak sahibi, süre bitiminde çocuğu belirlenen yere getirmezse yine **üç aya kadar disiplin hapsi** uygulanır.
+- Şikâyete bakan mahkeme, işlemi yapan müdürlüğün bulunduğu yer **aile mahkemesidir**.
+
+Teslim sırasında çekilen ses veya görüntülerin internette yayınlanması nedeniyle kişilik hakları ihlal edilenler 5651 sayılı Kanun **m. 9** uyarınca içeriğin çıkarılmasını veya erişimin engellenmesini isteyebilir (m. 41/G). İşlemler **harçtan istisnadır**; giderler (avukatlık ücreti hariç) Adalet Bakanlığı bütçesinden karşılanır (m. 41/H).
+
+:::dikkat
+**Kolluk çocuğu kendisi teslim almaz; müdürlüğe yardım eder.** Çocuk teslimi kararını yerine getiren makam müdürlük ve onun görevlendirdiği **uzman veya öğretmendir**. Kolluk, müdürlüğün talebi üzerine güvenliği sağlar ve gerekirse **zor kullanır**; ancak teslim işlemini uzman yönetir. Ebeveynlerden birinin "mahkeme kararı var, çocuğu alın" diyerek doğrudan karakola başvurması, kolluğa kendiliğinden teslim yetkisi vermez: kişi müdürlüğe yönlendirilir. Çocuğun kaçırıldığı, alıkonulduğu veya tehlikede olduğu yönünde suç şüphesi varsa ise olay ayrıca adli olay olarak savcılığa bildirilir.
+:::
+
+:::ornek Örnek 7 — Teslimde kolluğun rolü
+Boşanmış bir anne, elindeki çocuk teslimi ilamını göstererek karakola gelir ve babanın çocuğu teslim etmediğini, ekiplerin hemen gidip çocuğu alarak kendisine vermesini ister. 5395 sayılı Kanun m. 41/A–41/B'ye göre en doğru işlem hangisidir?
+
+A) Ekip derhâl babanın evine giderek çocuğu zorla alır ve anneye teslim eder
+B) Kolluk ilamı icra dairesine gönderir
+C) Anne, çocuğun yerleşim yerindeki adli destek ve mağdur hizmetleri müdürlüğüne yönlendirilir; müdürlük talep ederse kolluk zor kullanma dâhil yardım eder
+D) Kolluk babayı gözaltına alır
+E) Kolluk, babaya disiplin hapsi uygular
+---
+**Çözüm:** Teslim kararlarını **müdürlük**, uzman veya öğretmen eliyle yerine getirir (m. 41/A). Kolluğun görevi, müdürlüğün **talebi üzerine** yardım etmek ve gerekiyorsa **zor kullanmaktır** (m. 41/B-5). Disiplin hapsine **aile mahkemesi** şikâyet üzerine karar verir; 2021'den beri bu işler icra dairesinde değildir. **Doğru cevap: C.**
+:::
+
+:::ornek Örnek 8 — Disiplin hapsi
+Kişisel ilişki kararı gereği hafta sonu çocuğu teslim alan baba, süre bitiminde çocuğu belirlenen yere getirmemiştir. Anne iki hafta sonra şikâyette bulunur. Babanın karşılaşacağı yaptırım ve görevli mahkeme hangisidir?
+
+A) Üç günden on güne kadar disiplin hapsi; asliye ceza mahkemesi
+B) Üç aya kadar disiplin hapsi; işlemi yapan müdürlüğün bulunduğu yer aile mahkemesi
+C) Yalnızca idari para cezası; kaymakamlık
+D) Üç aya kadar hapis; ağır ceza mahkemesi
+E) Yaptırım yoktur
+---
+**Çözüm:** m. 41/F-3'e göre kişisel ilişki için çocuğu teslim alan hak sahibi süre bitiminde çocuğu getirmezse, **bir ay** içindeki şikâyet üzerine **üç aya kadar disiplin hapsi** uygulanır; şikâyet iki haftada yapıldığından süre içindedir. Görevli mahkeme, m. 41/F-4'e göre işlemi yapan müdürlüğün bulunduğu yer **aile mahkemesidir**. Üç-on gün aralığı, **yükümlünün** kişisel ilişki emrine aykırılığı içindir. **Doğru cevap: B.**
+:::
+
 :::akilda Akılda kalsın
 - Çocuk: **18 yaşını doldurmamış** (erken ergin olsa bile)
 - Tedbirler: **danışmanlık, eğitim, bakım, sağlık, barınma**; 2026 yönlendirme: **20–300 saat**, dijital **3 ay–2 yıl**
