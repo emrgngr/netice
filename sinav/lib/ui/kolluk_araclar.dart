@@ -15,6 +15,8 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../core/kolluk_tutanak.dart';
+import '../core/search.dart' show foldSearch, searchWords;
 import '../l10n/l10n.dart';
 import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
@@ -361,106 +363,76 @@ class _KontrolDetayState extends State<_KontrolDetay> {
 // Tutanak taslakları
 // ---------------------------------------------------------------------------
 
-class _Tutanak {
-  final String id;
-  final String ad;
-  final List<String> alanlar;
-  final String Function(Map<String, String> v) metin;
-  const _Tutanak(this.id, this.ad, this.alanlar, this.metin);
-}
-
-List<_Tutanak> _tutanaklar() {
-  String a(Map<String, String> v, String k) => (v[k] ?? '').trim().isEmpty ? '……………' : v[k]!.trim();
-  final tarih = tr('Tarih ve saat'), yer = tr('Yer'), gorevli = tr('Görevliler (ad, sicil)'), kisi = tr('Kişi (ad soyad, T.C. kimlik no)');
-  final olay = tr('Olayın özeti'), bulunan = tr('Bulunan / teslim edilen eşya'), sonuc = tr('Sonuç ve yapılan işlem');
-  return [
-    _Tutanak('yakalama', tr('Yakalama ve gözaltına alma tutanağı'), [tarih, yer, gorevli, kisi, olay, sonuc], (v) => [
-          tr('YAKALAMA VE GÖZALTINA ALMA TUTANAĞI'),
-          '',
-          '$tarih: ${a(v, tarih)}',
-          '$yer: ${a(v, yer)}',
-          '',
-          tr('{0} tarihinde {1} adresinde, {2} hakkında aşağıdaki olay nedeniyle yakalama işlemi yapılmıştır:', [a(v, tarih), a(v, yer), a(v, kisi)]),
-          a(v, olay),
-          '',
-          tr('Yakalanan şahsa yakalama nedeni ve kanuni hakları (susma, müdafi seçme ve yardımından yararlanma, yakınına haber verilmesini isteme) bildirilmiş, hak formu verilmiştir. Cumhuriyet savcısına bilgi verilmiştir.'),
-          '',
-          '${tr('Sonuç')}: ${a(v, sonuc)}',
-          '',
-          tr('İşbu tutanak birlikte okunarak imza altına alınmıştır.'),
-          '',
-          '${tr('Görevliler')}: ${a(v, gorevli)}',
-          '${tr('Yakalanan')}: ${a(v, kisi)}',
-        ].join('\n')),
-    _Tutanak('ust', tr('Üst ve eşya araması tutanağı'), [tarih, yer, gorevli, kisi, tr('Arama dayanağı (karar/emir)'), bulunan, sonuc], (v) => [
-          tr('ÜST VE EŞYA ARAMASI TUTANAĞI'),
-          '',
-          '$tarih: ${a(v, tarih)}',
-          '$yer: ${a(v, yer)}',
-          '${tr('Arama dayanağı (karar/emir)')}: ${a(v, tr('Arama dayanağı (karar/emir)'))}',
-          '',
-          tr('{0} hakkında yukarıdaki dayanakla üst ve eşya araması yapılmıştır.', [a(v, kisi)]),
-          '${tr('Bulunan eşya')}: ${a(v, bulunan)}',
-          '${tr('Sonuç')}: ${a(v, sonuc)}',
-          '',
-          tr('İşbu tutanak birlikte okunarak imza altına alınmış, istenmesi hâlinde bir örneği verilmiştir.'),
-          '',
-          '${tr('Görevliler')}: ${a(v, gorevli)}',
-          '${tr('Aranan')}: ${a(v, kisi)}',
-        ].join('\n')),
-    _Tutanak('olay_yeri', tr('Olay yeri tespit tutanağı'), [tarih, yer, gorevli, olay, tr('Olay yerinde görülenler'), sonuc], (v) => [
-          tr('OLAY YERİ TESPİT TUTANAĞI'),
-          '',
-          '$tarih: ${a(v, tarih)}',
-          '$yer: ${a(v, yer)}',
-          '',
-          '${tr('Olayın özeti')}: ${a(v, olay)}',
-          '${tr('Olay yerinde görülenler')}: ${a(v, tr('Olay yerinde görülenler'))}',
-          tr('Olay yeri koruma altına alınmış, delillerin bozulmaması için gerekli tedbirler alınmış, Cumhuriyet savcısına bilgi verilmiştir.'),
-          '${tr('Sonuç')}: ${a(v, sonuc)}',
-          '',
-          '${tr('Görevliler')}: ${a(v, gorevli)}',
-        ].join('\n')),
-    _Tutanak('teslim', tr('Teslim ve tesellüm tutanağı'), [tarih, yer, tr('Teslim eden'), tr('Teslim alan'), bulunan], (v) => [
-          tr('TESLİM VE TESELLÜM TUTANAĞI'),
-          '',
-          '$tarih: ${a(v, tarih)}',
-          '$yer: ${a(v, yer)}',
-          '',
-          tr('Aşağıda yazılı eşya/belge, {0} tarafından {1} teslim edilmiştir:', [a(v, tr('Teslim eden')), a(v, tr('Teslim alan'))]),
-          a(v, bulunan),
-          '',
-          tr('İşbu tutanak birlikte okunarak imza altına alınmıştır.'),
-          '',
-          '${tr('Teslim eden')}: ${a(v, tr('Teslim eden'))}',
-          '${tr('Teslim alan')}: ${a(v, tr('Teslim alan'))}',
-        ].join('\n')),
-  ];
-}
-
-class KollukTutanakScreen extends StatelessWidget {
+/// Tutanak taslakları: kategori kategori, aramalı. Veri lib/core/kolluk_tutanak.dart.
+class KollukTutanakScreen extends StatefulWidget {
   const KollukTutanakScreen({super.key});
 
   static void open(BuildContext context) => _push(context, const KollukTutanakScreen());
 
   @override
+  State<KollukTutanakScreen> createState() => _KollukTutanakScreenState();
+}
+
+class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
+  String _q = '';
+  String? _kat;
+
+  @override
   Widget build(BuildContext context) {
     final c = context.c;
+    final hepsi = kollukTutanaklari();
+    final words = searchWords(_q);
+    final liste = [
+      for (final t in hepsi)
+        if ((_kat == null || t.kategori == _kat) && (words.isEmpty || words.every(foldSearch('${t.ad} ${t.kategori} ${t.dayanak}').contains))) t,
+    ];
     return Scaffold(
       appBar: AppBar(title: Text(tr('Tutanak taslakları'))),
       body: PageBody(max: 900, children: [
-        Text(tr('Alanları doldur; taslak kendiliğinden yazılır. Kopyala ya da paylaş; birimindeki resmî şablona aktar.'), style: TextStyle(color: c.sub, height: 1.4)),
+        Text(tr('{0} tutanak, {1} kategoride. Alanları doldur; taslak kendiliğinden yazılır. Kopyala ya da paylaş; birimindeki resmî şablona aktar.',
+                [hepsi.length, kollukTutanakKategorileri().length]),
+            style: TextStyle(color: c.sub, height: 1.4)),
         const SizedBox(height: 12),
-        TileGrid(children: [
-          for (final t in _tutanaklar())
-            FeatureTile(
-              key: ValueKey('tutanak-${t.id}'),
-              icon: Icons.description_outlined,
-              title: t.ad,
-              trailing: tr('{0} alan', [t.alanlar.length]),
-              onTap: () => _push(context, _TutanakDetay(t: t)),
+        TextField(
+          key: const ValueKey('tutanak-ara'),
+          onChanged: (v) => setState(() => _q = v),
+          decoration: InputDecoration(prefixIcon: const Icon(Icons.search_rounded), hintText: tr('Tutanak ara: arama, alkol, el koyma, çocuk…')),
+        ),
+        const SizedBox(height: 10),
+        Wrap(spacing: 8, runSpacing: 8, children: [
+          for (final k in [null, ...kollukTutanakKategorileri()])
+            ChoiceChip(
+              label: Text(k ?? tr('Tümü')),
+              selected: _kat == k,
+              showCheckmark: false,
+              selectedColor: c.btn,
+              backgroundColor: c.card,
+              side: BorderSide(color: _kat == k ? c.btn : c.line),
+              labelStyle: TextStyle(fontWeight: FontWeight.w700, color: _kat == k ? Colors.white : c.ink),
+              onSelected: (_) => setState(() => _kat = k),
             ),
         ]),
+        for (final k in kollukTutanakKategorileri())
+          if (liste.where((t) => t.kategori == k).toList() case final grup when grup.isNotEmpty) ...[
+            SectionTitle('$k (${grup.length})'),
+            TileGrid(children: [
+              for (final t in grup)
+                FeatureTile(
+                  key: ValueKey('tutanak-${t.id}'),
+                  icon: Icons.description_outlined,
+                  title: t.ad,
+                  text: t.dayanak,
+                  textLines: 2,
+                  trailing: tr('{0} alan', [t.alanlar.length]),
+                  onTap: () => _push(context, _TutanakDetay(t: t)),
+                ),
+            ]),
+          ],
+        if (liste.isEmpty)
+          Padding(
+            padding: const EdgeInsets.all(16),
+            child: Text(tr('Sonuç yok.'), textAlign: TextAlign.center, style: TextStyle(color: c.sub)),
+          ),
         Padding(
           padding: const EdgeInsets.only(top: 16),
           child: Text(
@@ -474,7 +446,7 @@ class KollukTutanakScreen extends StatelessWidget {
 }
 
 class _TutanakDetay extends StatefulWidget {
-  final _Tutanak t;
+  final KollukTutanakSablon t;
   const _TutanakDetay({required this.t});
 
   @override
@@ -509,6 +481,12 @@ class _TutanakDetayState extends State<_TutanakDetay> {
         IconButton(tooltip: tr('Paylaş'), onPressed: () => SharePlus.instance.share(ShareParams(text: metin)), icon: const Icon(Icons.ios_share_rounded)),
       ]),
       body: PageBody(max: 900, children: [
+        Row(children: [
+          Icon(Icons.gavel_rounded, size: 16, color: c.accInk),
+          const SizedBox(width: 6),
+          Expanded(child: Text(widget.t.dayanak, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700, fontSize: 13))),
+        ]),
+        const SizedBox(height: 12),
         for (final a in widget.t.alanlar)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
@@ -516,7 +494,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
               controller: ctrl[a],
               onChanged: (_) => setState(() {}),
               minLines: 1,
-              maxLines: a.contains(tr('özeti')) || a.contains(tr('eşya')) || a.contains(tr('görülenler')) ? 5 : 1,
+              maxLines: widget.t.uzun.contains(a) ? 5 : 1,
               decoration: InputDecoration(labelText: a),
             ),
           ),
@@ -614,7 +592,7 @@ List<(IconData, String, String, void Function(BuildContext))> kollukSahaAraclari
       (Icons.handyman_outlined, tr('Saha becerileri'), tr('Telsiz alfabesi, eşkal hafızası, toparlanma'), KollukSahaScreen.open),
       (Icons.timer_outlined, tr('Süre hesaplayıcı'), tr('Gözaltı, şikâyet, itiraz, indirimli ödeme'), KollukSureHesapScreen.open),
       (Icons.checklist_rounded, tr('Adım adım kontrol listeleri'), tr('Yakalama, ifade, aile içi şiddet, önleme araması'), KollukKontrolScreen.open),
-      (Icons.description_outlined, tr('Tutanak taslakları'), tr('Doldur, kopyala, paylaş'), KollukTutanakScreen.open),
+      (Icons.description_outlined, tr('Tutanak taslakları'), tr('{0} tutanak: doldur, kopyala, paylaş', [kollukTutanaklari().length]), KollukTutanakScreen.open),
     ];
 
 /// Ölçüyü göstermek için: tutar biçimi (testler).
