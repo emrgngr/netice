@@ -8,7 +8,8 @@ name: Netice Sınav kılavuzu ve rehber videoları (15 dil)
 #   - 30 sn tanıtım + baştan sona rehber + bölüm bölüm videolar, dikey (9:16) ve yatay (16:9) (tool/sinav_video/tanitim.py)
 # Çıktılar 'sinav-rehber' sürümünde; uygulamanın Yardım ekranı buradan oynatır (sinav/lib/core/guide.dart):
 #   sinav_<dil>_<bölüm>_<dikey|yatay>.mp4   (bölüm: 30sn, rehber, giris, baslarken, calis, ...)
-#   Netice_Sinav_Kilavuzu_<dil>.pdf
+#   Netice_Sinav_Kilavuzu_<dil>.pdf, Netice_Kolluk_Kilavuzu_<dil>.pdf (üçüncü uygulama, --kolluk)
+#   kolluk_<dil>_<rehber|30sn>_<dikey|yatay>.mp4 (Netice Kolluk uygulamasının Yardım ekranı)
 # Çevrilen senaryolar ve arayüz çevirileri sonda aynı dala işlenir.
 # Gerekenler: ANTHROPIC_API_KEY, ELEVENLABS_API_KEY (isteğe bağlı ELEVENLABS_VOICE_ID değişkeni).
 on:
@@ -113,11 +114,19 @@ jobs:
         run: |
           flutter pub get
           flutter test tool/ekranlar_test.dart --dart-define=DIL=$DIL
+          # Netice Kolluk uygulamasının kendi ekranları (Türkçe; kılavuzun Başlarken ve Akademi sayfaları).
+          # Diğer dillerde kılavuz o dilin Netice Sınav ekranlarını kullanır.
+          if [ "$DIL" = tr ] && [ -f tool/kolluk/onizleme_test.dart ]; then
+            flutter test tool/kolluk/onizleme_test.dart --dart-define=NETICE_APP=kolluk || echo "::warning::Netice Kolluk ekranları alınamadı; Netice Sınav ekranları kullanılır."
+          fi
       - name: Kılavuz PDF
         run: |
           mkdir -p build/sinav_rehber
           python3 tool/sinav_kilavuz/kilavuz_pdf.py "$DIL" "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf"
           for i in 1 2 3 4; do gh release upload sinav-rehber "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf" --clobber && break; sleep $((i*15)); done
+          # Netice Kolluk (üçüncü uygulama) kılavuzu: kilavuz_tr.json 'kolluk' yapısı.
+          python3 tool/sinav_kilavuz/kilavuz_pdf.py "$DIL" "build/sinav_rehber/Netice_Kolluk_Kilavuzu_$DIL.pdf" --kolluk
+          for i in 1 2 3 4; do gh release upload sinav-rehber "build/sinav_rehber/Netice_Kolluk_Kilavuzu_$DIL.pdf" --clobber && break; sleep $((i*15)); done
       - name: Seslendirme
         id: ses
         if: inputs.video != 'hayır'
@@ -166,6 +175,9 @@ jobs:
             cp $d/$c/youtube_bolum_zamanlari.txt $o/sinav_${DIL}_youtube_bolumleri_$yon.txt
             cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/sinav_${DIL}_kolluk_tanitim_$yon.mp4
             cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/sinav_${DIL}_kolluk_30sn_$yon.mp4
+            # Netice Kolluk uygulamasının Yardım ekranı: kolluk_<dil>_<rehber|30sn>_<yön>.mp4 (sinav/lib/core/guide.dart).
+            cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/kolluk_${DIL}_rehber_$yon.mp4
+            cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/kolluk_${DIL}_30sn_$yon.mp4
             for f in $d/$c/bolumler/netice_sinav_*_$yon.mp4; do
               b=$(basename "$f" _$yon.mp4); b=${b#netice_sinav_}; id=${b#*_}
               cp "$f" "$o/sinav_${DIL}_${id}_$yon.mp4"

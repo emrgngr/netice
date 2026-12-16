@@ -14,6 +14,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import '../core/content.dart';
 import '../core/kolluk_basucu.dart';
+import '../core/kolluk_kutuphane.dart';
 import '../core/kolluk_rehber.dart';
 import '../core/kolluk_sozluk.dart';
 import '../core/mevzuat_kaynak.dart';
@@ -24,6 +25,8 @@ import '../core/search.dart';
 import '../l10n/l10n.dart';
 import 'hap_screen.dart';
 import 'kolluk_basucu_screen.dart';
+import 'kolluk_duyuru_screen.dart';
+import 'kolluk_kutuphane_screen.dart';
 import 'kolluk_logo.dart';
 import 'kolluk_rehber_screen.dart';
 import 'pro_deger_ui.dart';
@@ -39,13 +42,14 @@ import 'widgets.dart';
 void _push(BuildContext context, Widget w) => Navigator.of(context).push(MaterialPageRoute(builder: (_) => w));
 
 /// Sekmeler (sıra = ekrandaki sıra).
-enum KollukSekme { basla, teskilat, hatalar, mevzuat, anlatim, hap, soru, sozluk, kariyer }
+enum KollukSekme { basla, teskilat, hatalar, mevzuat, kutuphane, anlatim, hap, soru, sozluk, kariyer }
 
 String _sekmeAdi(KollukSekme s) => switch (s) {
       KollukSekme.basla => tr('Başla'),
       KollukSekme.teskilat => tr('Teşkilatlar'),
       KollukSekme.hatalar => tr('Hatalar ve yanlışlar'),
       KollukSekme.mevzuat => tr('Mevzuat'),
+      KollukSekme.kutuphane => tr('Kütüphane'),
       KollukSekme.anlatim => tr('Ders anlatımları'),
       KollukSekme.hap => tr('Hap bilgiler'),
       KollukSekme.soru => tr('Soru bankası'),
@@ -58,6 +62,7 @@ IconData _sekmeSimge(KollukSekme s) => switch (s) {
       KollukSekme.teskilat => Icons.account_tree_outlined,
       KollukSekme.hatalar => Icons.rule_rounded,
       KollukSekme.mevzuat => Icons.gavel_rounded,
+      KollukSekme.kutuphane => Icons.local_library_rounded,
       KollukSekme.anlatim => Icons.menu_book_rounded,
       KollukSekme.hap => Icons.medication_outlined,
       KollukSekme.soru => Icons.inventory_2_outlined,
@@ -77,6 +82,8 @@ class NeticeKollukScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.c;
+    // Kütüphane arka planda hazırlanmaya başlasın; sekmeye gelince arama anında çalışır.
+    KollukKutuphane.instance.hazirla();
     return DefaultTabController(
       length: KollukSekme.values.length,
       initialIndex: sekme.index,
@@ -102,6 +109,7 @@ class NeticeKollukScreen extends StatelessWidget {
             KollukTeskilatlarSekmesi(),
             KollukHatalarSekmesi(),
             _Mevzuat(),
+            KollukKutuphaneSekmesi(),
             _Anlatim(),
             _Hap(),
             _Soru(),
@@ -166,6 +174,7 @@ class _Basla extends StatelessWidget {
           ]),
         ]),
       ),
+      const KollukDuyuruSlider(),
       SectionTitle(tr('Görevine göre çalışma yolu')),
       KollukRolKarti(rol: rol),
       const SizedBox(height: 10),
@@ -193,6 +202,7 @@ class _Basla extends StatelessWidget {
               KollukSekme.teskilat => tr('{0} teşkilat, 6 kategori: görev alanı, yetkiler, mevzuat', [kollukTeskilatlari.length]),
               KollukSekme.hatalar => tr('Sahada ve masada {0} sık hata, {1} doğru bilinen yanlış', [kollukHatalari.length, yanlisBilinenler.length]),
               KollukSekme.mevzuat => tr('8 mevzuat bölümü ve {0} resmî metin', [kollukKanunlari.length]),
+              KollukSekme.kutuphane => tr('Bütün resmî metinler madde madde; her kelimede anında arama'),
               KollukSekme.anlatim => tr('{0} konu, madde madde anlatım', [kollukKonulari.length]),
               KollukSekme.hap => tr('Sık çıkanlar, süreler ve saha kartları'),
               KollukSekme.soru => tr('{0} soru; test, prova, kanun numarası', [fmtInt(n.soru)]),
@@ -201,6 +211,19 @@ class _Basla extends StatelessWidget {
             },
             onTap: () => _sekmeyeGit(context, s),
           ),
+        FeatureTile(
+          icon: Icons.campaign_outlined,
+          title: tr('Resmî duyurular ve şartlar'),
+          text: tr('EGM, Polis Akademisi, Jandarma, JSGA, MSB, ÖSYM ilanları; sınav sınav başvuru şartları'),
+          onTap: () => KollukDuyuruScreen.open(context),
+        ),
+        FeatureTile(
+          key: const ValueKey('nk-uygun'),
+          icon: Icons.how_to_reg_outlined,
+          title: tr('Uygun muyum?'),
+          text: tr('Doğum tarihini ve öğrenimini gir; başvurabileceğin kolluk sınavlarını gör'),
+          onTap: () => KollukDuyuruScreen.open(context, sekme: 2),
+        ),
         FeatureTile(
           icon: Icons.local_police_outlined,
           title: tr('Kolluk rehberi'),
@@ -278,6 +301,18 @@ class _MevzuatState extends State<_Mevzuat> {
     return PageBody(max: 980, children: [
       Text(tr('Kollukla ilgili kanun, yönetmelik ve yönergeler sekiz bölümde. Her konuda anlatım, hap bilgi, soru ve resmî metin bağlantısı var.'),
           style: TextStyle(color: c.sub, height: 1.4)),
+      const SizedBox(height: 12),
+      SCard(
+        key: const ValueKey('kolluk-kutuphane-kart'),
+        padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
+        onTap: () => _sekmeyeGit(context, KollukSekme.kutuphane),
+        child: ListTile(
+          leading: CircleAvatar(backgroundColor: c.accSoft, child: Icon(Icons.local_library_rounded, color: c.accInk)),
+          title: Text(tr('Kolluk kütüphanesi'), style: TextStyle(fontWeight: FontWeight.w900, color: c.ink)),
+          subtitle: Text(tr('Bütün resmî metinler madde madde; her kelimede anında arama'), style: TextStyle(color: c.sub)),
+          trailing: Icon(Icons.chevron_right_rounded, color: c.mute),
+        ),
+      ),
       SectionTitle(tr('Mevzuat bölümleri')),
       TileGrid(children: [for (final s in kollukMevzuat) KollukDersTile(s: s)]),
       SectionTitle(tr('Resmî metinler ({0})', [kollukKanunlari.length])),
@@ -297,6 +332,16 @@ class _MevzuatState extends State<_Mevzuat> {
       const KollukGuncellik(),
     ]);
   }
+}
+
+/// Mevzuat listesindeki kaydın kütüphanedeki karşılığı (km_* konu ya da aynı kimlik).
+String? _kutuphaneId(Kanun k) {
+  final kk = KollukKutuphane.instance;
+  for (final id in [k.id, ...k.konular]) {
+    if (!id.startsWith('km_')) continue;
+    if (!kk.hazir || kk.bul(id) != null) return id;
+  }
+  return null;
 }
 
 class _KanunSatiri extends StatelessWidget {
@@ -326,11 +371,19 @@ class _KanunSatiri extends StatelessWidget {
           style: TextStyle(color: c.sub, fontSize: 12.5),
         ),
         onTap: konular.isEmpty ? () => launchUrl(k.url, mode: LaunchMode.externalApplication) : () => _push(context, TopicScreen(topic: konular.first)),
-        trailing: IconButton(
-          tooltip: tr('Resmî metin'),
-          icon: Icon(Icons.open_in_new_rounded, color: c.accInk),
-          onPressed: () => launchUrl(k.url, mode: LaunchMode.externalApplication),
-        ),
+        trailing: Row(mainAxisSize: MainAxisSize.min, children: [
+          if (_kutuphaneId(k) case final id?)
+            IconButton(
+              tooltip: tr('Kütüphanede oku'),
+              icon: Icon(Icons.local_library_rounded, color: c.accInk),
+              onPressed: () => KollukMevzuatScreen.openId(context, id),
+            ),
+          IconButton(
+            tooltip: tr('Resmî metin'),
+            icon: Icon(Icons.open_in_new_rounded, color: c.accInk),
+            onPressed: () => launchUrl(k.url, mode: LaunchMode.externalApplication),
+          ),
+        ]),
       ),
     );
   }

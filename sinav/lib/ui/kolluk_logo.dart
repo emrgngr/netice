@@ -10,6 +10,8 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import '../core/flavor.dart';
+
 enum KollukLogoStil {
   /// A: Lacivert kalkan içinde Netice ızgarası, sağ üstte zümrüt onay.
   kalkanIzgara,
@@ -22,10 +24,19 @@ enum KollukLogoStil {
 
   /// D: Kalkan içinde adalet terazisi (mevzuat) ve onay.
   terazi,
+
+  /// Üçüncü uygulamanın logosu (kullanıcı kararı 2026-12-16): üç altın rütbe
+  /// şeridi, onaysız, zeminsiz. Açık zeminde koyu altın.
+  rutbe,
+
+  /// Aynı şeritler lacivert yuvarlak köşeli karede (uygulama simgesi gibi).
+  rutbeKare,
 }
 
 /// Uygulamada kullanılan logo.
-const kollukLogoStil = KollukLogoStil.kalkanIzgara;
+/// Netice Kolluk logosu her yerde rütbe şeridi (kullanıcı kararı 2026-12-16)
+/// (karede; yatay logoda zeminsiz şeritler, zemine göre altın tonu).
+const kollukLogoStil = KollukLogoStil.rutbeKare;
 
 const _lacivert1 = Color(0xFF1B2F6B);
 const _lacivert2 = Color(0xFF0B1433);
@@ -41,7 +52,8 @@ class KollukLogo extends StatelessWidget {
   const KollukLogo({super.key, this.size = 40, this.stil = kollukLogoStil});
 
   @override
-  Widget build(BuildContext context) => CustomPaint(size: Size.square(size), painter: _LogoPainter(stil));
+  Widget build(BuildContext context) =>
+      CustomPaint(size: Size.square(size), painter: _LogoPainter(stil, acik: Theme.of(context).brightness == Brightness.light));
 }
 
 /// Yatay logo: işaret + "Netice" + altında altın sarısı "KOLLUK".
@@ -54,7 +66,10 @@ class KollukLockup extends StatelessWidget {
 
   /// Koyu zeminde yazılar beyaz.
   final bool onDark;
-  const KollukLockup({super.key, this.height = 40, this.stil = kollukLogoStil, this.onDark = false});
+
+  /// Yalnız "Netice / KOLLUK" yazısı (açılışta kalkan ayrıca çizilir).
+  final bool sadeceYazi;
+  const KollukLockup({super.key, this.height = 40, this.stil = kollukLogoStil, this.onDark = false, this.sadeceYazi = false});
 
   @override
   Widget build(BuildContext context) {
@@ -65,13 +80,15 @@ class KollukLockup extends StatelessWidget {
     final alt = base.merge(TextStyle(fontSize: height * .31, height: 1, fontWeight: FontWeight.w900, color: dark ? kollukAltin : kollukAltinKoyu));
     final scale = MediaQuery.textScalerOf(context);
     final tp = TextPainter(text: TextSpan(text: 'Netice', style: ust), textDirection: TextDirection.ltr, textScaler: scale)..layout();
-    final kp = TextPainter(text: TextSpan(text: 'KOLLUK', style: alt), textDirection: TextDirection.ltr, textScaler: scale)..layout();
+    final kp = TextPainter(text: TextSpan(text: _altYazi, style: alt), textDirection: TextDirection.ltr, textScaler: scale)..layout();
     final w = math.max(tp.width, kp.width);
     tp.dispose();
     kp.dispose();
     return Row(mainAxisSize: MainAxisSize.min, children: [
-      KollukLogo(size: height, stil: stil),
-      SizedBox(width: height * .26),
+      if (!sadeceYazi) ...[
+        Theme(data: Theme.of(context).copyWith(brightness: dark ? Brightness.dark : Brightness.light), child: KollukLogo(size: height, stil: stil == KollukLogoStil.rutbeKare ? KollukLogoStil.rutbe : stil)),
+        SizedBox(width: height * .26),
+      ],
       Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text('Netice', style: ust, maxLines: 1, softWrap: false),
         SizedBox(height: height * .08),
@@ -79,13 +96,16 @@ class KollukLockup extends StatelessWidget {
           width: w,
           child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [for (final c in 'KOLLUK'.split('')) Text(c, style: alt, maxLines: 1, softWrap: false)],
+            children: [for (final c in _altYazi.split('')) Text(c, style: alt, maxLines: 1, softWrap: false)],
           ),
         ),
       ]),
     ]);
   }
 }
+
+/// Yatay logodaki alt yazı: Netice Sınav'da KOLLUK, ayrı uygulamada uygulamanın adı.
+const _altYazi = AppFlavor.kolluk ? AppFlavor.altYazi : 'KOLLUK';
 
 /// Sitedeki altın sarısı (koyu zeminde KOLLUK yazısı).
 const kollukAltin = Color(0xFFF3D27A);
@@ -167,7 +187,30 @@ void _izgara(Canvas c, Rect r, {bool onayDahil = false}) {
 
 class _LogoPainter extends CustomPainter {
   final KollukLogoStil stil;
-  _LogoPainter(this.stil);
+
+  /// Açık zemin: rütbe şeritleri koyu altın.
+  final bool acik;
+  _LogoPainter(this.stil, {this.acik = false});
+
+  void _seritler(Canvas c, double w, {required bool koyuAltin, double olcek = 1}) {
+    final k = w / 200 * olcek;
+    final ox = w / 2 - 100 * k, oy = w / 2 - 100 * k;
+    final renk = koyuAltin ? const [Color(0xFFD9A93C), Color(0xFF8A6414)] : const [Color(0xFFF8E2A0), Color(0xFFC99A34)];
+    for (var i = 0; i < 3; i++) {
+      final b = 146.0 - i * 30;
+      final p = Path()
+        ..moveTo(ox + 46 * k, oy + b * k)
+        ..lineTo(ox + 100 * k, oy + (b - 34) * k)
+        ..lineTo(ox + 154 * k, oy + b * k);
+      final kutu = Rect.fromLTRB(ox + 37 * k, oy + (b - 43) * k, ox + 163 * k, oy + (b + 9) * k);
+      c.drawPath(p, Paint()
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = 18 * k
+        ..strokeCap = StrokeCap.round
+        ..strokeJoin = StrokeJoin.round
+        ..shader = LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: renk).createShader(kutu));
+    }
+  }
 
   @override
   void paint(Canvas c, Size s) {
@@ -176,6 +219,16 @@ class _LogoPainter extends CustomPainter {
     final lac = Paint()
       ..shader = const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [_lacivert1, _lacivert2]).createShader(full);
     switch (stil) {
+      case KollukLogoStil.rutbe:
+        _seritler(c, w, koyuAltin: acik);
+      case KollukLogoStil.rutbeKare:
+        final kare = RRect.fromRectAndRadius(full, Radius.circular(w * .225));
+        c.drawRRect(kare, Paint()
+          ..shader = const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF22397F), Color(0xFF0A1230)]).createShader(full));
+        c.drawRRect(kare, Paint()
+          ..shader = RadialGradient(center: const Alignment(-.4, -.6), radius: .8, colors: [Colors.white.withValues(alpha: .18), Colors.white.withValues(alpha: 0)])
+              .createShader(full));
+        _seritler(c, w, koyuAltin: false, olcek: .8);
       case KollukLogoStil.kalkanIzgara:
         final r = Rect.fromLTWH(w * .06, w * .02, w * .88, w * .96);
         final k = _kalkan(r);
@@ -246,5 +299,5 @@ class _LogoPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_LogoPainter o) => o.stil != stil;
+  bool shouldRepaint(_LogoPainter o) => o.stil != stil || o.acik != acik;
 }

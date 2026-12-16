@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'ads/ad_admin.dart';
 import 'ads/ads.dart';
+import 'core/flavor.dart';
 import 'core/library.dart';
 import 'core/mevzuat.dart';
 import 'core/pro.dart';
@@ -89,7 +90,7 @@ class SinavApp extends StatelessWidget {
                 SystemNavigator.setFrameworkHandlesBack(n.canHandlePop);
                 return true;
               },
-              title: 'Netice Sınav',
+              title: AppFlavor.name,
               locale: L10n.locale,
               supportedLocales: [for (final l in AppLanguage.all) Locale(l.code)],
               localizationsDelegates: GlobalMaterialLocalizations.delegates,

@@ -156,6 +156,15 @@ def main(argv=None):
                                                         'mevzuatTur', 'mevzuatTertip', 'url')}
                                 for c in adaylar[:8]]
             p, secilen = (100, adaylar[0]) if k.get('mid') else sec(adaylar, k)
+            if k.get('mid'):
+                # Kimlikle alınan metnin künyesi (Resmî Gazete, resmî bağlantı) için adla da ara.
+                try:
+                    for x in ara(k['ad'], [])[0]:
+                        if str(x.get('mevzuatId')) == str(k['mid']):
+                            secilen = {**x, **secilen}
+                            break
+                except Exception:  # noqa: BLE001
+                    pass
             if secilen:
                 kayit['secilen'] = {x: secilen.get(x) for x in secilen if not isinstance(secilen.get(x), (list,))}
                 kayit['puan'] = p
