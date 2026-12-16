@@ -2052,8 +2052,8 @@
    "tur": "ekran",
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "21.000+ FRAGEN\nBEGRÜNDETE ANTWORTEN",
-   "metin": "Über einundzwanzigtausend Fragen; zu jeder Antwort gibt es die Begründung und die Rechtsgrundlage.",
+   "manset": "25.000+ FRAGEN\nBEGRÜNDETE ANTWORTEN",
+   "metin": "Über fünfundzwanzigtausend Fragen, und zu jeder Antwort gibt es die Begründung und die Rechtsgrundlage dazu.",
    "isaretler": [
     {
      "kutu": [
@@ -2062,7 +2062,7 @@
       374,
       600
      ],
-     "kelime": "Begründung",
+     "kelime": "die Begründung",
      "yazi": "Mit Rechtsgrundlage",
      "kutu_pc": [
       208,
@@ -2072,7 +2072,7 @@
      ]
     }
    ],
-   "_kaynak": "bfac908f59"
+   "_kaynak": "6274216abd"
   },
   {
    "id": "klk_hata",
@@ -2156,36 +2156,36 @@
     "Kein Konto nötig",
     "Funktioniert offline"
    ],
-   "metin": "In Netice Sınav, kostenlos: Netice Kolluk.",
-   "_kaynak": "528380455a"
+   "metin": "Netice Kolluk: auf dem Handy und am Computer, kostenlos.",
+   "_kaynak": "31173ebdb5"
   }
  ],
  "kolluk": [
   {
    "id": "kl_kapak",
    "tur": "kapak",
-   "baslik": "Alles rund um den Sicherheitsdienst an einem Ort",
-   "rozet": "21.000+ FRAGEN",
+   "baslik": "Alles zum Vollzugsdienst an einem Ort",
+   "rozet": "25.000+ FRAGEN",
    "maddeler": [
     "Polizei",
     "Gendarmerie",
     "Küstenwache",
     "Nachtwächter",
-    "Private Sicherheit",
+    "Privater Sicherheitsdienst",
     "Militärpersonal",
-    "Zollschutz",
-    "Strafvollzug"
+    "Zollwache",
+    "Justizvollzug"
    ],
-   "metin": "Netice Kolluk wurde für Polizei, Gendarmerie, Küstenwache, Nachtwächter, private Sicherheit, Militärpersonal, Zollschutz und Strafvollzug gemacht. Bewerber bereiten sich auf die Prüfung vor, Personal im Dienst auf den Einsatz. Alles rund um den Sicherheitsdienst an einem Ort.",
-   "_kaynak": "d0ba97a5a0"
+   "metin": "Netice Kolluk wurde für Polizei, Gendarmerie, Küstenwache, Nachtwächter, privaten Sicherheitsdienst, Militärpersonal, Zollwache und Justizvollzug entwickelt. Bewerber bereiten sich auf die Prüfung vor, Personal im Dienst auf den Einsatz. Alles, was den Vollzugsdienst betrifft, an einem Ort.",
+   "_kaynak": "dae19871f2"
   },
   {
    "id": "kl_basla",
    "tur": "ekran",
    "ekran": "tel_96_netice_kolluk",
    "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "Ein eigener Bereich im Menü",
-   "metin": "Tippe oben im Menü auf die Karte Netice Kolluk. Im Tab „Start“ empfängt dich die Netice Kolluk Akademie und gibt dir eine Übersicht über den Bereich: zweiundneunzig mevzuat-Themen, über einundzwanzigtausend Fragen, über siebentausenddreihundert Hap-Infos und amtliche Texte. Die Zahlen wachsen von selbst, sobald neue Inhalte hinzukommen.",
+   "baslik": "Tab Akademie",
+   "metin": "Netice Kolluk ist jetzt eine eigene App: auf Handy, Tablet und Computer. Tippe unten auf den Tab Akademie. Im Bereich Start begrüßt dich die Netice Kolluk Akademie und zeigt dir eine Übersicht: zweiundneunzig mevzuat-Themen, über fünfundzwanzigtausend Fragen, über siebentausenddreihundert Hap-Infos und amtliche Texte. Die Zahlen wachsen von selbst, sobald neue Inhalte dazukommen.",
    "isaretler": [
     {
      "kutu": [
@@ -2194,7 +2194,7 @@
       374,
       480
      ],
-     "kelime": "Übersicht",
+     "kelime": "eine Übersicht",
      "yazi": "Bereichsübersicht",
      "kutu_pc": [
       210,
@@ -2204,7 +2204,7 @@
      ]
     }
    ],
-   "_kaynak": "8bdc7789dc"
+   "_kaynak": "a4d992bc96"
   },
   {
    "id": "kl_yol",
@@ -2393,8 +2393,8 @@
    "tur": "ekran",
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
-   "baslik": "Fragenpool und begründete Antworten",
-   "metin": "Über einundzwanzigtausend Fragen zu fiktiven Fällen. Jede Antwort hat eine Begründung und eine Rechtsgrundlage. Gemischte Tests, eine Probeprüfung mit fünfzig Fragen, ein Gesetzesnummern-Test und eine Probe speziell für deine Aufgabe warten auf dich.",
+   "baslik": "Fragenbank und begründete Antworten",
+   "metin": "Über fünfundzwanzigtausend Fragen, die auf fiktiven Fällen beruhen. Zu jeder Antwort gibt es eine Begründung und die Rechtsgrundlage. Gemischte Tests, eine Prüfungssimulation mit fünfzig Fragen, ein Gesetzesnummern-Test und eine Simulation speziell für deinen Dienst warten auf dich.",
    "isaretler": [
     {
      "kutu": [
@@ -2403,7 +2403,7 @@
       374,
       600
      ],
-     "kelime": "Probeprüfung",
+     "kelime": "Prüfungssimulation",
      "yazi": "50 Fragen, 60 Minuten",
      "kutu_pc": [
       208,
@@ -2413,7 +2413,7 @@
      ]
     }
    ],
-   "_kaynak": "2f26b633a9"
+   "_kaynak": "9c9645cebf"
   },
   {
    "id": "kl_sozluk",
@@ -2489,8 +2489,8 @@
     "Kein Konto nötig",
     "Funktioniert offline"
    ],
-   "metin": "Netice Kolluk steckt in der App Netice Sınav und ist kostenlos. Die Infos beruhen auf dem amtlichen Text; für verbindliche Vorgänge schau in die aktuelle Fassung. Viel Erfolg im Dienst.",
-   "_kaynak": "e1f0a67ef7"
+   "metin": "Netice Kolluk ist kostenlos: auf Handy, Tablet und Computer. Die Angaben beruhen auf amtlichen Texten; für verbindliche Maßnahmen schau in den aktuellen Text. Viel Erfolg im Dienst.",
+   "_kaynak": "fda09b0e7c"
   }
  ]
 }
