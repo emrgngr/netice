@@ -72,7 +72,7 @@ class Content {
     Exam(id: 'yks_tyt', name: 'YKS TYT', group: 'Üniversite', detail: 'Temel Yeterlilik Testi', questionCount: 120, minutes: 165, usualMonth: 6, subjectIds: ['turkce', 'matematik', 'tarih', 'cografya', 'fizik', 'kimya', 'biyoloji', 'din']),
     Exam(id: 'yks_ayt', name: 'YKS AYT', group: 'Üniversite', detail: 'Alan Yeterlilik Testleri', questionCount: 160, minutes: 180, usualMonth: 6, subjectIds: ['matematik', 'matematik_ayt', 'edebiyat', 'tarih', 'cografya', 'fizik', 'kimya', 'biyoloji']),
     Exam(id: 'yks_ydt', name: 'YKS YDT', group: 'Üniversite', detail: 'Yabancı Dil Testi', questionCount: 80, minutes: 120, usualMonth: 6, subjectIds: _yds),
-    Exam(id: 'lgs', name: 'LGS', group: 'Lise', detail: '8. sınıf merkezi sınav', questionCount: 90, minutes: 155, usualMonth: 6, subjectIds: ['turkce', 'matematik', 'fen', 'inkilap', 'din', 'grammar', 'vocabulary']),
+    Exam(id: 'lgs', name: 'LGS', group: 'Lise', detail: '8. sınıf merkezi sınav', questionCount: 90, minutes: 155, usualMonth: 6, subjectIds: ['lgs_turkce', 'turkce', 'lgs_matematik', 'fen', 'inkilap', 'din', 'grammar', 'vocabulary']),
     Exam(id: 'ehliyet', name: 'Ehliyet (e-sınav)', group: 'Sürücü', detail: 'Trafik, motor, ilk yardım, adap', questionCount: 50, minutes: 45, usualMonth: 0, subjectIds: ['trafik', 'ilkyardim', 'motor', 'trafik_adabi']),
     Exam(id: 'tus', name: 'TUS', group: 'Sağlık', detail: 'Temel + Klinik Tıp Bilimleri', questionCount: 200, minutes: 300, usualMonth: 3, subjectIds: ['tip_temel', 'biyoloji']),
     Exam(id: 'dus', name: 'DUS', group: 'Sağlık', detail: 'Diş hekimliği uzmanlık', questionCount: 120, minutes: 150, usualMonth: 4, subjectIds: ['tip_temel', 'biyoloji']),

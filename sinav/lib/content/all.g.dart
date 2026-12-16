@@ -4,7 +4,9 @@ import 'tarih.g.dart';
 import 'cografya.g.dart';
 import 'vatandaslik.g.dart';
 import 'turkce.g.dart';
+import 'lgs_turkce.g.dart';
 import 'matematik.g.dart';
+import 'lgs_matematik.g.dart';
 import 'matematik_ayt.g.dart';
 import 'edebiyat.g.dart';
 import 'fizik.g.dart';
@@ -163,7 +165,9 @@ const allSubjects = <Subject>[
   subject_cografya,
   subject_vatandaslik,
   subject_turkce,
+  subject_lgs_turkce,
   subject_matematik,
+  subject_lgs_matematik,
   subject_matematik_ayt,
   subject_edebiyat,
   subject_fizik,
