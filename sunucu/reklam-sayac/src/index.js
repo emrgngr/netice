@@ -10,6 +10,14 @@
 // firmanın kendi yazdığı başvuruyu POST /basvuru ile bırakır (ad, firma,
 // telefon/e-posta, mesaj). IP adresi saklanmaz. Başvuruları yalnız uygulama
 // sahibi görür ve siler; 365 günden eskiler kendiliğinden silinir.
+//
+// Kullanıcı yorumları: web sitesindeki "Yorum yazın" formu POST /yorum ile yorumu
+// bırakır (görünen ad, ülke, uygulama, yıldız, metin, yayın izni). E-posta ya da IP
+// alınmaz. Yorum, uygulama sahibi panelden onaylayana kadar yayımlanmaz:
+//   GET  /yorumlar          (sahip) tüm yorumlar
+//   POST /yorum/<id>        (sahip) {durum:"onayli"|"reddedildi"|"bekliyor", yanit, one}
+//   DELETE /yorum/<id>      (sahip) kalıcı siler
+//   GET  /yorumlar/yayinda  (herkes) yalnız onaylı yorumlar
 
 import { DurableObject } from "cloudflare:workers";
 import {
@@ -19,6 +27,11 @@ import {
   newApplicationId,
   parseApplication,
   parseEvents,
+  parseReview,
+  parseReviewUpdate,
+  publicReview,
+  newReviewId,
+  YORUM_ID_RE,
   summarize,
 } from "./lib.js";
 
@@ -49,6 +62,42 @@ export class Sayac extends DurableObject {
     this.sql.exec(`CREATE TABLE IF NOT EXISTS basvuru (
       id TEXT PRIMARY KEY, zaman TEXT NOT NULL, ad TEXT NOT NULL, firma TEXT NOT NULL, telefon TEXT NOT NULL,
       eposta TEXT NOT NULL, mesaj TEXT NOT NULL, alan TEXT NOT NULL, dil TEXT NOT NULL, ulke TEXT NOT NULL)`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS yorum (
+      id TEXT PRIMARY KEY, zaman TEXT NOT NULL, ad TEXT NOT NULL, ulke TEXT NOT NULL, uygulama TEXT NOT NULL,
+      yildiz INTEGER NOT NULL, baslik TEXT NOT NULL, metin TEXT NOT NULL, rol TEXT NOT NULL, dil TEXT NOT NULL,
+      durum TEXT NOT NULL, yanit TEXT NOT NULL DEFAULT '', one INTEGER NOT NULL DEFAULT 0, onay_zaman TEXT)`);
+  }
+
+  yorumEkle(y, limit) {
+    const today = dayString(new Date());
+    const row = this.sql.exec("SELECT COUNT(*) AS c FROM yorum WHERE substr(zaman, 1, 10) = ?", today).one();
+    if (row.c >= limit) return null;
+    const id = newReviewId();
+    this.sql.exec(
+      "INSERT INTO yorum (id, zaman, ad, ulke, uygulama, yildiz, baslik, metin, rol, dil, durum) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'bekliyor')",
+      id, new Date().toISOString(), y.ad, y.ulke, y.uygulama, y.yildiz, y.baslik, y.metin, y.rol, y.dil,
+    );
+    // Yayımlanmamış (bekleyen ya da reddedilen) yorumlar 90 gün sonra kendiliğinden silinir.
+    this.sql.exec("DELETE FROM yorum WHERE durum != 'onayli' AND zaman < ?", new Date(Date.now() - 90 * 86400000).toISOString());
+    return id;
+  }
+
+  yorumlar(yalnizOnayli) {
+    return this.sql.exec(yalnizOnayli
+      ? "SELECT * FROM yorum WHERE durum = 'onayli' ORDER BY one DESC, zaman DESC LIMIT 500"
+      : "SELECT * FROM yorum ORDER BY zaman DESC LIMIT 1000").toArray();
+  }
+
+  yorumGuncelle(id, d) {
+    if (d.durum !== undefined) this.sql.exec("UPDATE yorum SET durum = ?, onay_zaman = ? WHERE id = ?", d.durum, d.durum === "onayli" ? new Date().toISOString() : null, id);
+    if (d.yanit !== undefined) this.sql.exec("UPDATE yorum SET yanit = ? WHERE id = ?", d.yanit, id);
+    if (d.one !== undefined) this.sql.exec("UPDATE yorum SET one = ? WHERE id = ?", d.one, id);
+    return this.sql.exec("SELECT * FROM yorum WHERE id = ?", id).toArray()[0] || null;
+  }
+
+  yorumSil(id) {
+    this.sql.exec("DELETE FROM yorum WHERE id = ?", id);
+    return true;
   }
 
   basvuruEkle(b, limit) {
@@ -159,6 +208,52 @@ export default {
       const id = await stub.basvuruEkle(b, Number(env.APPLICATION_LIMIT) || 200);
       if (!id) return fail("limit", "Daily limit reached", 429);
       return json({ ok: true, id });
+    }
+
+    if (request.method === "POST" && url.pathname === "/yorum") {
+      if (request.headers.get("x-netice-app") !== APP_KEY) return fail("forbidden", "Unknown client", 403);
+      if (Number(request.headers.get("content-length") || 0) > 8192) return fail("too_large", "Too large", 413);
+      let y;
+      try {
+        y = parseReview(await request.json());
+      } catch (e) {
+        if (e instanceof RequestError) return fail(e.code, e.message, e.status);
+        return fail("bad_request", "Invalid JSON", 400);
+      }
+      const id = await stub.yorumEkle(y, Number(env.REVIEW_LIMIT) || 300);
+      if (!id) return fail("limit", "Daily limit reached", 429);
+      return json({ ok: true, id });
+    }
+
+    if (request.method === "GET" && url.pathname === "/yorumlar/yayinda") {
+      const rows = await stub.yorumlar(true);
+      return new Response(JSON.stringify({ yorumlar: rows.map(publicReview) }), {
+        headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=60", ...cors },
+      });
+    }
+
+    if (url.pathname === "/yorumlar" || url.pathname.startsWith("/yorum/")) {
+      const token = (request.headers.get("authorization") || "").replace(/^Bearer\s+/i, "").trim();
+      if (!(await isOwner(token, env))) return fail("forbidden", "Owner key required", 403);
+      if (request.method === "GET" && url.pathname === "/yorumlar") return json({ yorumlar: await stub.yorumlar(false) });
+      const id = url.pathname.slice("/yorum/".length);
+      if (YORUM_ID_RE.test(id)) {
+        if (request.method === "DELETE") {
+          await stub.yorumSil(id);
+          return json({ ok: true });
+        }
+        if (request.method === "POST") {
+          let d;
+          try {
+            d = parseReviewUpdate(await request.json());
+          } catch (e) {
+            if (e instanceof RequestError) return fail(e.code, e.message, e.status);
+            return fail("bad_request", "Invalid JSON", 400);
+          }
+          const r = await stub.yorumGuncelle(id, d);
+          return r ? json({ ok: true, yorum: r }) : fail("not_found", "Not found", 404);
+        }
+      }
     }
 
     if (url.pathname === "/basvurular" || url.pathname.startsWith("/basvuru/")) {

@@ -109,3 +109,68 @@ export function newApplicationId(rand = Math.random) {
   for (let i = 0; i < 12; i++) s += chars[Math.floor(rand() * chars.length)];
   return s;
 }
+
+// ---- Kullanıcı yorumları (web sitesindeki "Yorum yazın" formu) ----
+// Yorum onaylanmadan yayımlanmaz. Yayın izni kutusu işaretlenmemişse kabul edilmez.
+
+export const YORUM_LIMITS = { ad: 60, baslik: 100, metin: 1000 };
+export const YORUM_UYGULAMALAR = ["netice", "sinav", "kolluk"];
+export const YORUM_ROLLER = ["ogretmen", "ogrenci", "yonetici", "veli", "kolluk", "diger", ""];
+export const YORUM_DURUMLAR = ["bekliyor", "onayli", "reddedildi"];
+
+/**
+ * Formdan gelen yorumu doğrular.
+ * Biçim: {"ad":"Ayşe K.","ulke":"DE","uygulama":"netice","yildiz":5,"baslik":"…","metin":"…",
+ *         "rol":"ogretmen","dil":"de","izin":true,"web":""}
+ */
+export function parseReview(body) {
+  if (!body || typeof body !== "object") throw new RequestError("bad_request", "Invalid body");
+  if (String(body.web ?? "").trim()) throw new RequestError("spam", "Rejected", 400);
+  if (body.izin !== true) throw new RequestError("consent_required", "Publishing consent required");
+  const out = {
+    ad: clean(body.ad, YORUM_LIMITS.ad).replace(/\s+/g, " "),
+    ulke: /^[A-Z]{2}$/.test(String(body.ulke ?? "")) ? String(body.ulke) : "",
+    uygulama: YORUM_UYGULAMALAR.includes(body.uygulama) ? body.uygulama : "",
+    yildiz: Math.floor(Number(body.yildiz)),
+    baslik: clean(body.baslik, YORUM_LIMITS.baslik).replace(/\s+/g, " "),
+    metin: clean(body.metin, YORUM_LIMITS.metin).replace(/\n{3,}/g, "\n\n"),
+    rol: YORUM_ROLLER.includes(body.rol) ? body.rol : "",
+    dil: /^[a-z]{2}$/.test(String(body.dil ?? "")) ? String(body.dil) : "",
+  };
+  if (out.ad.length < 2) throw new RequestError("name_required", "Name required");
+  if (!out.ulke) throw new RequestError("country_required", "Country required");
+  if (!out.uygulama) throw new RequestError("app_required", "App required");
+  if (!(out.yildiz >= 1 && out.yildiz <= 5)) throw new RequestError("stars_required", "Stars 1-5 required");
+  if (out.metin.length < 15) throw new RequestError("text_required", "Review text too short");
+  if (/https?:\/\/|www\./i.test(out.metin + " " + out.baslik + " " + out.ad)) throw new RequestError("no_links", "Links are not allowed");
+  return out;
+}
+
+/** Panelin yaptığı değişiklik: durum ve (yazım düzeltmesi için) metinler. */
+export function parseReviewUpdate(body) {
+  if (!body || typeof body !== "object") throw new RequestError("bad_request", "Invalid body");
+  const out = {};
+  if (body.durum !== undefined) {
+    if (!YORUM_DURUMLAR.includes(body.durum)) throw new RequestError("bad_status", "Invalid status");
+    out.durum = body.durum;
+  }
+  if (body.yanit !== undefined) out.yanit = clean(body.yanit, 600);
+  if (body.one !== undefined) out.one = body.one ? 1 : 0;
+  return out;
+}
+
+/** Yayındaki yorumun ziyaretçiye giden hâli (kişisel olmayan alanlar). */
+export function publicReview(r) {
+  return {
+    id: r.id, kaynak: "site", uygulama: r.uygulama, yildiz: r.yildiz, baslik: r.baslik, metin: r.metin,
+    ad: r.ad, ulke: r.ulke, rol: r.rol, dil: r.dil, tarih: String(r.zaman || "").slice(0, 10),
+    yanit: r.yanit || "", one: r.one ? 1 : 0,
+  };
+}
+
+/** Yorum kimliği: yo_ + 12 harf/rakam. */
+export const YORUM_ID_RE = /^yo_[a-z0-9]{12}$/;
+
+export function newReviewId(rand = Math.random) {
+  return "yo_" + newApplicationId(rand).slice(3);
+}

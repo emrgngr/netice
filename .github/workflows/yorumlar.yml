@@ -1,0 +1,67 @@
+# Web sitesindeki "Kullanıcılarımız ne diyor?" şeridinin mağaza yorumları.
+# App Store ve Google Play'deki GERÇEK yorumları çeker, 15 dile çevirir ve `reklamlar`
+# dalına reklam/magaza_yorumlar.json olarak yazar. Site bu dosyayı kendi sunucusundan
+# okur (_worker.js /yorumlar.json); yeniden yayın gerekmez.
+# Google Play yalnız son 7 günün yorumlarını verdiği için iş her gün çalışır.
+# Panel (/yonetim/reklam.html › Yorumlar) "Mağaza yorumlarını şimdi çek" ile de başlatır.
+name: Kullanıcı yorumları
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 4 * * *'
+
+concurrency:
+  group: yorumlar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet requests google-auth 'PyJWT[crypto]' anthropic pycountry
+
+      - name: reklamlar dalı
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin reklamlar >/dev/null; then
+            git fetch --depth 1 origin reklamlar
+            git worktree add rk FETCH_HEAD
+          else
+            git worktree add --detach rk
+            (cd rk && git checkout --orphan reklamlar-yeni && git rm -rfq .)
+          fi
+
+      - name: Yorumları topla ve çevir
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CEVIRI_MODEL: ${{ vars.CEVIRI_MODEL }}
+        run: python3 tool/site/yorumlar.py rk/reklam/magaza_yorumlar.json
+
+      - name: Kaydet
+        run: |
+          set -euo pipefail
+          cd rk
+          [ -f reklam/magaza_yorumlar.json ] || { echo "Henüz yorum yok."; exit 0; }
+          git add reklam/magaza_yorumlar.json
+          if git diff --cached --quiet; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Mağaza yorumları güncellendi"
+          for i in 1 2 3 4; do
+            git push origin HEAD:refs/heads/reklamlar && exit 0
+            git fetch --depth 1 origin reklamlar && git rebase FETCH_HEAD || true
+            sleep $((i * 5))
+          done
+          exit 1

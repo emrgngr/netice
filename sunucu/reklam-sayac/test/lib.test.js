@@ -88,3 +88,39 @@ test("web sitesi reklam formu alanı kabul edilir", () => {
   assert.equal(parseApplication({ ...ok, alan: "tum_yapiskan/site" }).alan, "tum_yapiskan/site");
   assert.equal(parseApplication({ ...ok, alan: "index_ust/../site" }).alan, "");
 });
+
+import { parseReview, parseReviewUpdate, publicReview, newReviewId, YORUM_ID_RE } from "../src/lib.js";
+
+const iyiYorum = { ad: "  Ayşe   K. ", ulke: "DE", uygulama: "netice", yildiz: 5, baslik: "Harika", metin: "Optik formları saniyeler içinde okuyor.", rol: "ogretmen", dil: "de", izin: true };
+
+test("yorum doğrulanır ve temizlenir", () => {
+  const y = parseReview(iyiYorum);
+  assert.equal(y.ad, "Ayşe K.");
+  assert.equal(y.yildiz, 5);
+  assert.equal(y.uygulama, "netice");
+  assert.equal(y.ulke, "DE");
+});
+
+test("yorum: izin, yıldız, ülke, uygulama, bağlantı ve tuzak denetimi", () => {
+  const hata = (ek) => { try { parseReview({ ...iyiYorum, ...ek }); return null; } catch (e) { return e.code; } };
+  assert.equal(hata({ izin: false }), "consent_required");
+  assert.equal(hata({ izin: "true" }), "consent_required");
+  assert.equal(hata({ yildiz: 0 }), "stars_required");
+  assert.equal(hata({ yildiz: 6 }), "stars_required");
+  assert.equal(hata({ ulke: "Almanya" }), "country_required");
+  assert.equal(hata({ uygulama: "baska" }), "app_required");
+  assert.equal(hata({ metin: "kısa" }), "text_required");
+  assert.equal(hata({ metin: "Çok iyi, bakın https://ornek.com adresine" }), "no_links");
+  assert.equal(hata({ web: "bot" }), "spam");
+  assert.equal(hata({ ad: "A" }), "name_required");
+});
+
+test("yorum güncelleme ve yayın hâli", () => {
+  assert.deepEqual(parseReviewUpdate({ durum: "onayli" }), { durum: "onayli" });
+  assert.throws(() => parseReviewUpdate({ durum: "x" }));
+  const p = publicReview({ id: "yo_abc", zaman: "2026-12-16T10:00:00Z", ad: "A B", ulke: "TR", uygulama: "sinav", yildiz: 4, baslik: "", metin: "m", rol: "", dil: "tr", durum: "onayli", yanit: "", one: 0 });
+  assert.equal(p.tarih, "2026-12-16");
+  assert.equal(p.kaynak, "site");
+  assert.equal(p.durum, undefined);
+  assert.match(newReviewId(), YORUM_ID_RE);
+});

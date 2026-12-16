@@ -65,6 +65,7 @@
     alanlar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>',
     takvim: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
     istatistik: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+    yorumlar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M9 10.5l1.5 1.5L15 8"/></svg>',
     basvurular: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg>',
     ayarlar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>',
     duzenle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L20 8l-4-4L4 16z"/></svg>',
@@ -85,6 +86,7 @@
     ['takvim', 'Takvim', 'Hangi reklam ne zaman yayında'],
     ['istatistik', 'İstatistik', 'Görülme, tıklama ve tıklama oranı'],
     ['basvurular', 'Başvurular', '"Reklam verin" formundan gelenler'],
+    ['yorumlar', 'Yorumlar', 'Kullanıcı yorumları: onaylayın, gizleyin, şeridi ayarlayın'],
     ['ayarlar', 'Ayarlar', 'Genel ayarlar, fiyat listesi, yedek'],
   ];
 
@@ -300,6 +302,7 @@
       git(location.hash.slice(1) || 'genel');
       ozetAl().then(function () { ciz(); });
       basvuruAl().then(function () { menuCiz(); if (S.sekme === 'genel' || S.sekme === 'basvurular') ciz(); });
+      yorumAl().then(function () { menuCiz(); if (S.sekme === 'yorumlar') ciz(); });
     });
   }
 
@@ -307,7 +310,7 @@
   function menuCiz() {
     var yeni = S.basvurular ? yeniBasvuruSayisi() : 0;
     $('#menu').innerHTML = SEKMELER.map(function (s) {
-      return '<button type="button" data-sekme="' + s[0] + '"' + (S.sekme === s[0] ? ' aria-current="page"' : '') + '>' + IKON[s[0]] + '<span class="etiket">' + s[1] + '</span>' + (s[0] === 'basvurular' && yeni ? '<span class="ry-rozet">' + yeni + '</span>' : '') + '</button>';
+      return '<button type="button" data-sekme="' + s[0] + '"' + (S.sekme === s[0] ? ' aria-current="page"' : '') + '>' + IKON[s[0]] + '<span class="etiket">' + s[1] + '</span>' + (s[0] === 'basvurular' && yeni ? '<span class="ry-rozet">' + yeni + '</span>' : '') + (s[0] === 'yorumlar' && yorumBekleyen() ? '<span class="ry-rozet">' + yorumBekleyen() + '</span>' : '') + '</button>';
     }).join('');
     $$('#menu button').forEach(function (b) { b.onclick = function () { git(b.dataset.sekme); }; });
   }
@@ -323,7 +326,7 @@
     var s = SEKMELER.filter(function (x) { return x[0] === S.sekme; })[0];
     $('#baslik').textContent = s[1];
     $('#altbaslik').textContent = s[2];
-    var f = { genel: genelCiz, kampanyalar: kampanyalarCiz, alanlar: alanlarCiz, takvim: takvimCiz, istatistik: istatistikCiz, basvurular: basvurularCiz, ayarlar: ayarlarCiz }[S.sekme];
+    var f = { genel: genelCiz, kampanyalar: kampanyalarCiz, alanlar: alanlarCiz, takvim: takvimCiz, istatistik: istatistikCiz, basvurular: basvurularCiz, yorumlar: yorumlarCiz, ayarlar: ayarlarCiz }[S.sekme];
     $('#icerik').innerHTML = '';
     f($('#icerik'));
     durumGuncelle();
@@ -870,6 +873,171 @@
         fetch(SAYAC + '/basvuru/' + id, { method: 'DELETE', headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) {
           if (!r.ok) throw new Error('Silinemedi (' + r.status + ')');
           S.basvurular = S.basvurular.filter(function (x) { return x.id !== id; }); delete S.ic.b[id]; icKaydet(); menuCiz(); ciz();
+        }).catch(function (e) { bildir(e.message, true); });
+      };
+    });
+  }
+
+  // ---------- Kullanıcı yorumları ----------
+  // Site formundan gelenler reklam sayacında (onay bekler); mağaza yorumları `reklamlar` dalında
+  // reklam/magaza_yorumlar.json (yorumlar.yml her gün çeker); şerit ayarları reklam/yorum_ayar.json.
+  var YORUM_AYAR = 'reklam/yorum_ayar.json';
+  var MAGAZA_YORUM = 'reklam/magaza_yorumlar.json';
+  var UYG_AD = { netice: 'Netice', sinav: 'Netice Sınav', kolluk: 'Netice Kolluk' };
+  var ROL_AD = { ogretmen: 'Öğretmen', ogrenci: 'Öğrenci', yonetici: 'Okul yöneticisi', akademisyen: 'Akademisyen', veli: 'Veli', kolluk: 'Kolluk personeli', diger: 'Diğer' };
+  function yorumBekleyen() { return (S.yorumSite || []).filter(function (y) { return y.durum === 'bekliyor'; }).length; }
+  function ghJson(yol) {
+    return gh('/repos/' + DEPO + '/contents/' + yol + '?ref=' + DAL).then(function (r) {
+      if (r.status === 404) return { veri: null, sha: null };
+      if (!r.ok) throw new Error(yol + ' okunamadı (' + r.status + ')');
+      return r.json().then(function (j) {
+        if (j.content) return { veri: JSON.parse(b64Coz(j.content) || 'null'), sha: j.sha };
+        // 1 MB'tan büyük dosyada içerik gelmez: ham hâli indirilir.
+        return gh('/repos/' + DEPO + '/git/blobs/' + j.sha).then(function (x) { return x.json(); }).then(function (b) { return { veri: JSON.parse(b64Coz(b.content || '') || 'null'), sha: j.sha }; });
+      });
+    });
+  }
+  function yorumAl(zorla) {
+    if (S.yorumSite && !zorla) return Promise.resolve();
+    S.yorumHata = '';
+    var a = fetch(SAYAC + '/yorumlar', { headers: { Authorization: 'Bearer ' + S.anahtar } })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { S.yorumSite = j.yorumlar || []; })
+      .catch(function () { S.yorumSite = S.yorumSite || []; S.yorumHata = 'Site yorumları okunamadı (reklam sayacı). Biraz sonra Yenile\'ye basın.'; });
+    var b = ghJson(MAGAZA_YORUM).then(function (x) { S.yorumMagaza = x.veri || { yorumlar: [], ceviri: {} }; }).catch(function () { S.yorumMagaza = S.yorumMagaza || { yorumlar: [], ceviri: {} }; });
+    var c = ghJson(YORUM_AYAR).then(function (x) { S.yorumAyar = x.veri || {}; S.yorumAyarSha = x.sha; }).catch(function () { S.yorumAyar = S.yorumAyar || {}; });
+    return Promise.all([a, b, c]);
+  }
+  function yorumAyarKaydet(mesaj) {
+    var v = JSON.parse(JSON.stringify(S.yorumAyar || {}));
+    v.guncelleme = new Date().toISOString();
+    return dalHazir().then(function () { return ghJson(YORUM_AYAR); }).then(function (x) {
+      return gh('/repos/' + DEPO + '/contents/' + YORUM_AYAR, { method: 'PUT', body: { message: mesaj || 'Site yorum ayarları (panel)', content: b64(JSON.stringify(v, null, 1)), branch: DAL, sha: x.sha || undefined } });
+    }).then(function (r) {
+      if (!r.ok) throw new Error('Kaydedilemedi (' + r.status + ')');
+      return r.json();
+    }).then(function (j) { S.yorumAyarSha = j.content && j.content.sha; bildir('Kaydedildi. Sitede en geç 5 dakika içinde görünür.'); })
+      .catch(function (e) { bildir(e.message, true); });
+  }
+  function yorumGuncelle(id, veri) {
+    return fetch(SAYAC + '/yorum/' + id, { method: 'POST', headers: { Authorization: 'Bearer ' + S.anahtar, 'content-type': 'application/json' }, body: JSON.stringify(veri) })
+      .then(function (r) { if (!r.ok) throw new Error('Kaydedilemedi (' + r.status + ')'); return r.json(); })
+      .then(function (j) {
+        S.yorumSite = S.yorumSite.map(function (y) { return y.id === id ? j.yorum : y; });
+        menuCiz(); ciz();
+      }).catch(function (e) { bildir(e.message, true); });
+  }
+  function yildizYaz(n) { var s = ''; for (var i = 1; i <= 5; i++) s += i <= n ? '★' : '☆'; return '<span class="ry-yildiz" title="' + n + '/5">' + s + '</span>'; }
+  function ulkeYaz(k) { if (!k) return ''; try { return new Intl.DisplayNames(['tr'], { type: 'region' }).of(k); } catch (e) { return k; } }
+  function yorumKarti(y, tur) {
+    var ayar = S.yorumAyar || {};
+    var gizli = (ayar.gizli || []).indexOf(y.id) >= 0;
+    var one = (ayar.one || []).indexOf(y.id) >= 0 || y.one === 1;
+    var esik = ayar.enAzYildiz || 4;
+    var kaynak = y.kaynak === 'appstore' ? 'App Store' : y.kaynak === 'play' ? 'Google Play' : 'Site formu';
+    var cev = (S.yorumMagaza && S.yorumMagaza.ceviri || {})[y.id];
+    var durumEt = tur === 'site' ? ({ bekliyor: '<span class="ry-rozet-durum d-planli">Onay bekliyor</span>', onayli: '<span class="ry-rozet-durum d-yayinda">Yayında</span>', reddedildi: '<span class="ry-rozet-durum d-durduruldu">Reddedildi</span>' }[y.durum] || '')
+      : (gizli ? '<span class="ry-rozet-durum d-durduruldu">Gizli</span>' : y.yildiz < esik ? '<span class="ry-rozet-durum d-taslak">' + esik + '★ altı: gösterilmez</span>' : '<span class="ry-rozet-durum d-yayinda">Yayında</span>');
+    var dugmeler = tur === 'site'
+      ? (y.durum !== 'onayli' ? '<button class="btn primary" type="button" data-yd="onayli">Onayla ve yayımla</button>' : '<button class="btn ghost" type="button" data-yd="bekliyor">Yayından kaldır</button>') +
+        (y.durum !== 'reddedildi' ? '<button class="btn ghost" type="button" data-yd="reddedildi">Reddet</button>' : '') +
+        '<button class="btn ghost" type="button" data-yone>' + (one ? 'Öne çıkarmayı kaldır' : 'Öne çıkar') + '</button>' +
+        '<button class="btn ghost" type="button" data-yyanit>' + (y.yanit ? 'Yanıtı düzenle' : 'Yanıt yaz') + '</button>' +
+        '<button class="ry-ikon tehlike" type="button" data-ysil title="Kalıcı sil">' + IKON.sil + '</button>'
+      : '<button class="btn ghost" type="button" data-ygizle>' + (gizli ? 'Sitede göster' : 'Sitede gizle') + '</button>' +
+        '<button class="btn ghost" type="button" data-yone>' + (one ? 'Öne çıkarmayı kaldır' : 'Öne çıkar') + '</button>';
+    return '<article class="ry-basvuru ry-yorum' + (gizli || y.durum === 'reddedildi' ? ' soluk' : '') + '" data-id="' + esc(y.id) + '" data-tur="' + tur + '">' +
+      '<div class="ry-basvuru-bas"><div><b>' + esc(y.ad || 'Adsız') + '</b><small>' + esc([ulkeYaz(y.ulke), ROL_AD[y.rol] || '', kaynak].filter(Boolean).join(' · ')) + '</small></div>' + durumEt + '</div>' +
+      '<div class="ry-ipucu">' + yildizYaz(y.yildiz) + ' · ' + esc(UYG_AD[y.uygulama] || y.uygulama) + ' · ' + esc(String(y.tarih || y.zaman || '').slice(0, 10)) + (y.dil ? ' · ' + esc(DIL_ADLARI[y.dil] || y.dil) : '') + (one ? ' · ★ öne çıkarıldı' : '') + (cev ? ' · 15 dile çevrildi' : '') + '</div>' +
+      (y.baslik ? '<b>' + esc(y.baslik) + '</b>' : '') + '<p style="white-space:pre-line">' + esc(y.metin) + '</p>' +
+      (y.yanit ? '<div class="ry-ipucu"><b>Yanıtınız:</b> ' + esc(y.yanit) + '</div>' : '') +
+      '<div class="row">' + dugmeler + '</div></article>';
+  }
+  function yorumlarCiz(kap) {
+    if (!S.yorumSite || !S.yorumMagaza) { kap.innerHTML = '<div class="ry-bos">Yükleniyor…</div>'; yorumAl().then(function () { menuCiz(); ciz(); }); return; }
+    var ayar = S.yorumAyar = S.yorumAyar || {};
+    S.ySuz = S.ySuz || (yorumBekleyen() ? 'bekliyor' : 'yayinda');
+    var magaza = (S.yorumMagaza.yorumlar || []);
+    var site = S.yorumSite;
+    var esik = ayar.enAzYildiz || 4;
+    var gizli = ayar.gizli || [];
+    var yayinda = site.filter(function (y) { return y.durum === 'onayli' && y.yildiz >= esik && ayar.siteKapali !== true; }).length +
+      magaza.filter(function (y) { return gizli.indexOf(y.id) < 0 && y.yildiz >= esik; }).length;
+    var enAz = ayar.enAz || 6;
+    var sek = [['bekliyor', 'Onay bekleyen', site.filter(function (y) { return y.durum === 'bekliyor'; }).length],
+      ['yayinda', 'Yayındaki site yorumları', site.filter(function (y) { return y.durum === 'onayli'; }).length],
+      ['reddedildi', 'Reddedilen', site.filter(function (y) { return y.durum === 'reddedildi'; }).length],
+      ['magaza', 'Mağaza yorumları', magaza.length]];
+    var l = S.ySuz === 'magaza' ? magaza : site.filter(function (y) { return y.durum === (S.ySuz === 'yayinda' ? 'onayli' : S.ySuz); });
+    var uSuz = S.yUyg || 'hepsi';
+    if (uSuz !== 'hepsi') l = l.filter(function (y) { return y.uygulama === uSuz; });
+    kap.innerHTML =
+      '<div class="ry-kpiler">' +
+        kpi('Sitede gösterilen', sayi(yayinda), yayinda >= enAz ? 'şerit açık (en az ' + enAz + ')' : 'şerit gizli: ' + (enAz - yayinda) + ' yorum daha gerekli', yayinda >= enAz) +
+        kpi('Onay bekleyen', sayi(yorumBekleyen()), 'site formundan', yorumBekleyen() > 0) +
+        kpi('Mağaza yorumu', sayi(magaza.length), S.yorumMagaza.guncelleme ? 'son çekme ' + new Date(S.yorumMagaza.guncelleme).toLocaleString('tr-TR', { dateStyle: 'short', timeStyle: 'short' }) : 'henüz çekilmedi') +
+      '</div>' +
+      (S.yorumHata ? '<div class="ry-uyari">' + esc(S.yorumHata) + '</div>' : '') +
+      '<div class="ry-kart"><div class="ry-kart-bas"><div class="ry-suzgec">' + sek.map(function (s) { return '<button class="ry-cip" type="button" data-ys="' + s[0] + '" aria-pressed="' + (S.ySuz === s[0]) + '">' + s[1] + ' (' + s[2] + ')</button>'; }).join('') + '</div>' +
+      '<div class="row"><select id="y-uyg"><option value="hepsi">Tüm uygulamalar</option>' + Object.keys(UYG_AD).map(function (k) { return '<option value="' + k + '"' + (uSuz === k ? ' selected' : '') + '>' + UYG_AD[k] + '</option>'; }).join('') + '</select><button class="btn ghost" type="button" id="y-yenile">Yenile</button></div></div>' +
+      (l.length ? '<div class="ry-basvurular">' + l.map(function (y) { return yorumKarti(y, S.ySuz === 'magaza' ? 'magaza' : 'site'); }).join('') + '</div>'
+        : '<div class="ry-bos">' + (S.ySuz === 'magaza' ? 'Henüz mağaza yorumu yok. Yorumlar App Store ve Google Play\'den her gün kendiliğinden çekilir.' : S.ySuz === 'bekliyor' ? 'Onay bekleyen yorum yok. Ziyaretçiler "Kullanıcı yorumları" sayfasındaki formu doldurunca burada görünür.' : 'Bu bölümde yorum yok.') + '</div>') +
+      '</div>' +
+      '<div class="ry-iki"><div class="ry-kart"><div class="ry-kart-bas"><h2>Şerit ayarları</h2></div>' +
+        '<label>Şerit en az kaç yorumla görünsün<input type="number" min="1" max="50" data-ya="enAz" value="' + esc(ayar.enAz || 6) + '"><span class="ry-ipucu">Daha azsa şerit sitede hiç görünmez (boş ya da yapay görünmesin diye). Ana sayfada üç uygulamanın toplamı, uygulama sayfalarında o uygulamanınki sayılır.</span></label>' +
+        '<label>En az kaç yıldızlı yorumlar gösterilsin<select data-ya="enAzYildiz">' + [1, 2, 3, 4, 5].map(function (n) { return '<option value="' + n + '"' + (esik === n ? ' selected' : '') + '>' + n + ' yıldız ve üzeri' + (n === 1 ? ' (hepsi)' : '') + '</option>'; }).join('') + '</select><span class="ry-ipucu">Şeridin altında ziyaretçiye "Gösterilen en düşük puan" olarak açıkça yazılır.</span></label>' +
+        '<label>Kayma hızı<select data-ya="hiz">' + [['yavas', 'Yavaş'], ['orta', 'Orta'], ['hizli', 'Hızlı']].map(function (h) { return '<option value="' + h[0] + '"' + ((ayar.hiz || 'orta') === h[0] ? ' selected' : '') + '>' + h[1] + '</option>'; }).join('') + '</select></label>' +
+        '<label class="ry-onay"><input type="checkbox" data-ya="siteKapali"' + (ayar.siteKapali ? ' checked' : '') + '> Site formundan gelen yorumları geçici olarak gösterme</label>' +
+        '<div class="row"><button class="btn primary" type="button" id="y-ayar-kaydet">Ayarları kaydet</button></div></div>' +
+      '<div class="ry-kart"><div class="ry-kart-bas"><h2>Mağaza yorumları ve önizleme</h2></div><p class="ry-ipucu">App Store ve Google Play yorumları her sabah kendiliğinden çekilir ve 15 dile çevrilir. Google Play yalnız son 7 günün yorumlarını verdiği için bu iş her gün çalışır; eski yorumlar saklanır.</p>' +
+        '<div class="row"><button class="btn ghost" type="button" id="y-cek">Mağaza yorumlarını şimdi çek</button><a class="btn ghost" href="/?yorum-demo=1#yorumlar" target="_blank" rel="noopener">Şeridin görünüşü (örnekle)</a><a class="btn ghost" href="/yorumlar.html" target="_blank" rel="noopener">Tüm yorumlar sayfası</a></div>' +
+        '<p class="ry-ipucu">Kural: yalnız gerçek kullanıcı yorumları yayımlanır. Örnek görünüm yalnız sizin için, her kartta "ÖRNEK" yazar.</p></div></div>';
+    $$('[data-ys]', kap).forEach(function (b) { b.onclick = function () { S.ySuz = b.dataset.ys; ciz(); }; });
+    $('#y-uyg').onchange = function (e) { S.yUyg = e.target.value; ciz(); };
+    $('#y-yenile').onclick = function () { yorumAl(true).then(function () { menuCiz(); ciz(); }); };
+    $$('[data-ya]', kap).forEach(function (el) {
+      el.onchange = function () {
+        var k = el.dataset.ya;
+        if (el.type === 'checkbox') ayar[k] = el.checked; else if (el.type === 'number' || k === 'enAzYildiz') ayar[k] = Number(el.value); else ayar[k] = el.value;
+      };
+    });
+    $('#y-ayar-kaydet').onclick = function () { yorumAyarKaydet().then(ciz); };
+    $('#y-cek').onclick = function () {
+      gh('/repos/' + DEPO).then(function (r) { return r.json(); }).then(function (repo) {
+        return gh('/repos/' + DEPO + '/actions/workflows/yorumlar.yml/dispatches', { method: 'POST', body: { ref: repo.default_branch || 'main' } });
+      }).then(function (r) {
+        if (r.status === 204) bildir('Başlatıldı. Birkaç dakika sonra Yenile\'ye basın.');
+        else bildir('Başlatılamadı (' + r.status + '). Anahtarın "Actions: yazma" izni olmayabilir; iş her sabah kendiliğinden çalışır.', true);
+      }).catch(function (e) { bildir(e.message, true); });
+    };
+    $$('.ry-yorum', kap).forEach(function (el) {
+      var id = el.dataset.id, tur = el.dataset.tur;
+      var y = (tur === 'site' ? site : magaza).filter(function (x) { return x.id === id; })[0];
+      $$('[data-yd]', el).forEach(function (b) { b.onclick = function () { yorumGuncelle(id, { durum: b.dataset.yd }); }; });
+      var yone = $('[data-yone]', el);
+      if (yone) yone.onclick = function () {
+        if (tur === 'site') { yorumGuncelle(id, { one: !(y.one === 1) }); return; }
+        var o = ayar.one = ayar.one || [];
+        var i = o.indexOf(id); if (i >= 0) o.splice(i, 1); else o.push(id);
+        yorumAyarKaydet(i >= 0 ? 'Yorum öne çıkarma kaldırıldı' : 'Yorum öne çıkarıldı').then(ciz);
+      };
+      var gz = $('[data-ygizle]', el);
+      if (gz) gz.onclick = function () {
+        var g = ayar.gizli = ayar.gizli || [];
+        var i = g.indexOf(id); if (i >= 0) g.splice(i, 1); else g.push(id);
+        yorumAyarKaydet(i >= 0 ? 'Mağaza yorumu yeniden gösterildi' : 'Mağaza yorumu gizlendi').then(ciz);
+      };
+      var yy = $('[data-yyanit]', el);
+      if (yy) yy.onclick = function () {
+        var t = prompt('Sitede yorumun altında "Netice ekibinin yanıtı" olarak görünür (boş bırakırsanız kaldırılır):', y.yanit || '');
+        if (t !== null) yorumGuncelle(id, { yanit: t.trim() });
+      };
+      var ys = $('[data-ysil]', el);
+      if (ys) ys.onclick = function () {
+        if (!confirm((y.ad || 'Bu') + ' yorumu kalıcı olarak silinsin mi?')) return;
+        fetch(SAYAC + '/yorum/' + id, { method: 'DELETE', headers: { Authorization: 'Bearer ' + S.anahtar } }).then(function (r) {
+          if (!r.ok) throw new Error('Silinemedi (' + r.status + ')');
+          S.yorumSite = S.yorumSite.filter(function (x) { return x.id !== id; }); menuCiz(); ciz();
         }).catch(function (e) { bildir(e.message, true); });
       };
     });

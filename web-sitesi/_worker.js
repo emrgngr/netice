@@ -61,6 +61,54 @@ async function siteReklamMedya(ad, request) {
   return new Response(buf.slice(start, end + 1), { status: 206, headers: h });
 }
 
+// Kullanıcı yorumları şeridi (yorumlar.js): gerçek mağaza yorumları (yorumlar.yml →
+// reklamlar dalı reklam/magaza_yorumlar.json, çevirileriyle), sitedeki formdan gelen ve
+// panelde onaylanan yorumlar (reklam sayacı /yorumlar/yayinda) ve panel ayarları
+// (reklam/yorum_ayar.json: gizlenen yorumlar, en az yıldız, şeridin açılacağı en az sayı).
+// Hiçbir yorum burada üretilmez ya da değiştirilmez; yalnız birleştirilir ve süzülür.
+const YORUM_SAYAC = 'https://netice-reklam-sayac.bilgi-7ff.workers.dev/yorumlar/yayinda';
+async function jsonAl(url, ttl) {
+  try {
+    const r = await fetch(url, { cf: { cacheTtl: ttl, cacheEverything: true } });
+    return r.ok ? await r.json() : null;
+  } catch (e) { return null; }
+}
+async function yorumlar() {
+  const [magaza, ayarHam, site] = await Promise.all([
+    jsonAl(REKLAM_KOK + 'magaza_yorumlar.json', 600),
+    jsonAl(REKLAM_KOK + 'yorum_ayar.json', 120),
+    jsonAl(YORUM_SAYAC, 60),
+  ]);
+  const ayar = ayarHam || {};
+  const gizli = new Set(Array.isArray(ayar.gizli) ? ayar.gizli : []);
+  const one = new Set(Array.isArray(ayar.one) ? ayar.one : []);
+  const enAzYildiz = Math.max(1, Math.min(5, Number(ayar.enAzYildiz) || 4));
+  const ceviri = (magaza && magaza.ceviri) || {};
+  const liste = [].concat((magaza && magaza.yorumlar) || [], (site && site.yorumlar) || [])
+    .filter((y) => y && y.id && y.metin && !gizli.has(y.id) && Number(y.yildiz) >= enAzYildiz && (y.kaynak !== 'site' || ayar.siteKapali !== true))
+    .map((y) => {
+      const c = ceviri[y.id];
+      const o = {
+        id: y.id, kaynak: y.kaynak, uygulama: y.uygulama, yildiz: Number(y.yildiz) || 0, baslik: y.baslik || '',
+        metin: y.metin, ad: y.ad || '', ulke: y.ulke || '', dil: y.dil || (c && c.dil) || '', tarih: y.tarih || '',
+        one: one.has(y.id) || y.one === 1 ? 1 : 0,
+      };
+      if (y.rol) o.rol = y.rol;
+      if (y.yanit) o.yanit = y.yanit;
+      if (c && c.c) o.c = c.c;
+      return o;
+    })
+    .sort((a, b) => b.one - a.one || (b.tarih > a.tarih ? 1 : b.tarih < a.tarih ? -1 : 0))
+    .slice(0, 400);
+  const out = {
+    ayar: { enAz: Math.max(1, Number(ayar.enAz) || 6), enAzYildiz, hiz: ['yavas', 'orta', 'hizli'].includes(ayar.hiz) ? ayar.hiz : 'orta' },
+    yorumlar: liste,
+  };
+  return new Response(JSON.stringify(out), {
+    headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=120' },
+  });
+}
+
 // Videolarda ileri/geri sarma: tarayıcı videonun bir parçasını (Range) ister;
 // sunucu 206 ile yalnız o parçayı vermezse video sarılamaz. Yalnız /video/* için
 // çalışır (_routes.json); diğer her şey doğrudan statik dosyadır.
@@ -71,6 +119,7 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === '/sosyal.json') return sosyal();
     if (url.pathname === '/site-reklam.json') return siteReklam();
+    if (url.pathname === '/yorumlar.json') return yorumlar();
     if (url.pathname.startsWith('/site-reklam/medya/')) return siteReklamMedya(url.pathname.slice('/site-reklam/medya/'.length), request);
     if (/^\/google[0-9a-f]+\.html$/.test(url.pathname)) {
       const r = await env.ASSETS.fetch(new Request(new URL(url.pathname.slice(0, -5), url), request));

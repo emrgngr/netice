@@ -1,0 +1,279 @@
+{
+ "_aciklama": "ÖRNEK yorumlar: yalnız ?yorum-demo=1 önizlemesinde ve her kartta ÖRNEK etiketiyle gösterilir. Gerçek kullanıcı yorumu değildir; sitede gerçek yorum yerine asla kullanılmaz.",
+ "ayar": {
+  "enAz": 1,
+  "enAzYildiz": 4,
+  "hiz": "orta"
+ },
+ "yorumlar": [
+  {
+   "id": "ornek_1",
+   "kaynak": "appstore",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "Zaman kazandırıyor",
+   "metin": "Optik formları telefonla saniyeler içinde okuyor, sınıf raporu anında hazır. Dönem sonu karnesi çok pratik.",
+   "ad": "Örnek Öğretmen",
+   "ulke": "TR",
+   "dil": "tr",
+   "tarih": "2026-12-14",
+   "rol": "ogretmen",
+   "yanit": "Güzel sözleriniz için teşekkür ederiz!"
+  },
+  {
+   "id": "ornek_2",
+   "kaynak": "play",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "Great for my classes",
+   "metin": "I scan a whole class of answer sheets in two minutes. The item analysis report is better than paid tools I used before.",
+   "ad": "Sample Teacher",
+   "ulke": "GB",
+   "dil": "en",
+   "tarih": "2026-12-12",
+   "rol": "ogretmen",
+   "c": {
+    "tr": {
+     "baslik": "Derslerim için harika",
+     "metin": "Bir sınıfın bütün cevap kâğıtlarını iki dakikada okutuyorum. Madde analizi raporu daha önce kullandığım ücretli araçlardan daha iyi."
+    }
+   }
+  },
+  {
+   "id": "ornek_3",
+   "kaynak": "appstore",
+   "uygulama": "sinav",
+   "yildiz": 5,
+   "baslik": "Sehr hilfreich",
+   "metin": "Die Probeprüfungen und die Lösungswege haben mir bei der Vorbereitung sehr geholfen. Alles funktioniert auch offline.",
+   "ad": "Beispiel",
+   "ulke": "DE",
+   "dil": "de",
+   "tarih": "2026-12-10",
+   "rol": "ogrenci",
+   "c": {
+    "tr": {
+     "baslik": "Çok faydalı",
+     "metin": "Deneme sınavları ve çözüm yolları hazırlığımda çok yardımcı oldu. Her şey internetsiz de çalışıyor."
+    }
+   }
+  },
+  {
+   "id": "ornek_4",
+   "kaynak": "site",
+   "uygulama": "netice",
+   "yildiz": 4,
+   "baslik": "",
+   "metin": "Arabic and English forms together in one school — the app handles both languages very well. A great help for our international section.",
+   "ad": "Sample User",
+   "ulke": "AE",
+   "dil": "en",
+   "tarih": "2026-12-09",
+   "rol": "yonetici",
+   "c": {
+    "tr": {
+     "baslik": "",
+     "metin": "Bir okulda Arapça ve İngilizce formlar bir arada — uygulama iki dili de çok iyi yönetiyor. Uluslararası bölümümüz için büyük kolaylık."
+    }
+   }
+  },
+  {
+   "id": "ornek_5",
+   "kaynak": "site",
+   "uygulama": "kolluk",
+   "yildiz": 5,
+   "baslik": "Mevzuat cebimde",
+   "metin": "Görev sırasında aradığım kanun maddesini hızlı aramayla hemen buluyorum. Terfi sınavı soruları da çok işe yaradı.",
+   "ad": "Örnek Personel",
+   "ulke": "TR",
+   "dil": "tr",
+   "tarih": "2026-12-15",
+   "rol": "kolluk"
+  },
+  {
+   "id": "ornek_6",
+   "kaynak": "play",
+   "uygulama": "sinav",
+   "yildiz": 5,
+   "baslik": "",
+   "metin": "Konu anlatımları kısa ve anlaşılır, çözüm defteri sayesinde hatalarımı tekrar ediyorum. YKS hazırlığında en çok kullandığım uygulama.",
+   "ad": "Örnek Öğrenci",
+   "ulke": "TR",
+   "dil": "tr",
+   "tarih": "2026-12-11",
+   "rol": "ogrenci"
+  },
+  {
+   "id": "ornek_7",
+   "kaynak": "appstore",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "Excelente",
+   "metin": "Leo los exámenes de opción múltiple con la cámara y obtengo estadísticas por pregunta. Muy recomendable para docentes.",
+   "ad": "Ejemplo",
+   "ulke": "MX",
+   "dil": "es",
+   "tarih": "2026-12-08",
+   "rol": "ogretmen",
+   "c": {
+    "tr": {
+     "baslik": "Mükemmel",
+     "metin": "Çoktan seçmeli sınavları kamerayla okuyorum ve soru bazında istatistik alıyorum. Öğretmenlere kesinlikle tavsiye ederim."
+    }
+   }
+  },
+  {
+   "id": "ornek_8",
+   "kaynak": "play",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "Sangat membantu",
+   "metin": "Aplikasi ini memudahkan koreksi ujian di sekolah kami. Laporannya rapi dan bisa dibagikan ke orang tua.",
+   "ad": "Contoh",
+   "ulke": "ID",
+   "dil": "id",
+   "tarih": "2026-12-07",
+   "rol": "ogretmen",
+   "c": {
+    "tr": {
+     "baslik": "Çok yardımcı",
+     "metin": "Bu uygulama okulumuzda sınav düzeltmeyi kolaylaştırdı. Raporlar düzenli ve velilerle paylaşılabiliyor."
+    }
+   }
+  },
+  {
+   "id": "ornek_9",
+   "kaynak": "site",
+   "uygulama": "sinav",
+   "yildiz": 4,
+   "baslik": "Très pratique",
+   "metin": "Les fiches de révision et les quiz chronométrés sont parfaits pour réviser dans le bus.",
+   "ad": "Exemple",
+   "ulke": "FR",
+   "dil": "fr",
+   "tarih": "2026-12-06",
+   "rol": "ogrenci",
+   "c": {
+    "tr": {
+     "baslik": "Çok pratik",
+     "metin": "Tekrar kartları ve süreli testler otobüste çalışmak için mükemmel."
+    }
+   }
+  },
+  {
+   "id": "ornek_10",
+   "kaynak": "appstore",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "",
+   "metin": "Kitapçık türleri A–H ile karışık sınav hazırlamak çok kolay. Bilgisayar sürümüyle taranmış formları toplu okutuyorum.",
+   "ad": "Örnek Öğretmen",
+   "ulke": "AZ",
+   "dil": "tr",
+   "tarih": "2026-12-05",
+   "rol": "ogretmen"
+  },
+  {
+   "id": "ornek_11",
+   "kaynak": "play",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "Отлично",
+   "metin": "Быстро проверяю тесты и сразу вижу, какие темы класс понял хуже. Очень удобно.",
+   "ad": "Пример",
+   "ulke": "KZ",
+   "dil": "ru",
+   "tarih": "2026-12-04",
+   "rol": "ogretmen",
+   "c": {
+    "tr": {
+     "baslik": "Harika",
+     "metin": "Testleri hızlıca okutuyorum ve sınıfın hangi konuları daha az anladığını hemen görüyorum. Çok kullanışlı."
+    }
+   }
+  },
+  {
+   "id": "ornek_12",
+   "kaynak": "site",
+   "uygulama": "kolluk",
+   "yildiz": 5,
+   "baslik": "",
+   "metin": "Tutanak taslakları ve kontrol listeleri sahada gerçekten işe yarıyor. Netice Sınav içindeki bölümden geçtim, ayrı uygulama çok daha derli toplu.",
+   "ad": "Örnek Personel",
+   "ulke": "TR",
+   "dil": "tr",
+   "tarih": "2026-12-13",
+   "rol": "kolluk"
+  },
+  {
+   "id": "ornek_13",
+   "kaynak": "appstore",
+   "uygulama": "sinav",
+   "yildiz": 5,
+   "baslik": "とても便利",
+   "metin": "模擬試験の結果がすぐに分かり、苦手な分野がはっきりします。",
+   "ad": "サンプル",
+   "ulke": "JP",
+   "dil": "ja",
+   "tarih": "2026-12-03",
+   "rol": "ogrenci",
+   "c": {
+    "tr": {
+     "baslik": "Çok kullanışlı",
+     "metin": "Deneme sınavı sonuçlarını hemen görüyorum, zayıf olduğum konular netleşiyor."
+    }
+   }
+  },
+  {
+   "id": "ornek_14",
+   "kaynak": "site",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "Ottimo strumento",
+   "metin": "Uso Netice per le verifiche di matematica: correzione automatica e report per ogni studente.",
+   "ad": "Esempio",
+   "ulke": "IT",
+   "dil": "it",
+   "tarih": "2026-12-02",
+   "rol": "ogretmen",
+   "c": {
+    "tr": {
+     "baslik": "Mükemmel araç",
+     "metin": "Netice'yi matematik sınavları için kullanıyorum: otomatik okuma ve her öğrenci için rapor."
+    }
+   }
+  },
+  {
+   "id": "ornek_15",
+   "kaynak": "play",
+   "uygulama": "sinav",
+   "yildiz": 4,
+   "baslik": "",
+   "metin": "Duello modunda arkadaşlarımla yarışmak çalışmayı eğlenceli hale getiriyor. Daha fazla deneme eklenmesini isterim.",
+   "ad": "Örnek Öğrenci",
+   "ulke": "TR",
+   "dil": "tr",
+   "tarih": "2026-12-01",
+   "rol": "ogrenci"
+  },
+  {
+   "id": "ornek_16",
+   "kaynak": "appstore",
+   "uygulama": "netice",
+   "yildiz": 5,
+   "baslik": "아주 좋아요",
+   "metin": "시험지 채점이 정말 빨라졌습니다. 반별 분석 보고서가 특히 유용합니다.",
+   "ad": "예시",
+   "ulke": "KR",
+   "dil": "ko",
+   "tarih": "2026-11-30",
+   "rol": "ogretmen",
+   "c": {
+    "tr": {
+     "baslik": "Çok iyi",
+     "metin": "Sınav kâğıdı okuma gerçekten hızlandı. Sınıf bazında analiz raporu özellikle faydalı."
+    }
+   }
+  }
+ ]
+}
