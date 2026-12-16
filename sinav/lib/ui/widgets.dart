@@ -6,6 +6,7 @@ import 'kolluk_logo.dart';
 import 'theme.dart';
 import '../core/flavor.dart';
 import '../l10n/l10n.dart';
+import 'brand_mark.dart';
 
 /// Netice ızgarası (4×4 daire, sağ üstte onay) + altında SINAV.
 class BrandMark extends StatelessWidget {
@@ -80,7 +81,7 @@ class BrandLockup extends StatelessWidget {
       BrandMark(size: height),
       SizedBox(width: height * .28),
       Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Text('Netice', style: TextStyle(fontSize: height * .56, height: 1, fontWeight: FontWeight.w800, color: c.ink, letterSpacing: -.5)),
+        BrandText('Netice', style: TextStyle(fontSize: height * .56, height: 1, fontWeight: FontWeight.w800, color: c.ink, letterSpacing: -.5)),
         SizedBox(height: height * .06),
         Text('SINAV', style: TextStyle(fontSize: height * .26, height: 1, fontWeight: FontWeight.w800, color: c.em, letterSpacing: height * .14)),
       ]),

@@ -55,6 +55,7 @@ import 'music_screen.dart';
 import 'app_menu.dart';
 import 'search_ui.dart';
 import 'sheet.dart';
+import 'brand_mark.dart';
 
 /// Ana sayfa / pano. Geniş ekranda (masaüstü) yan menülü pano,
 /// dar ekranda (telefon) büyük "Okut" düğmeli mobil düzen.
@@ -1407,7 +1408,7 @@ class _DashboardState extends State<_Dashboard> with SelectableState<_Dashboard,
                       greeting,
                       style: const TextStyle(color: Colors.white70, fontSize: 13, fontWeight: FontWeight.w500),
                     ),
-                    Text(
+                    BrandText(
                       tr('Netice'),
                       style: TextStyle(
                         color: Colors.white,

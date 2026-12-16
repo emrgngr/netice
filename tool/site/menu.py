@@ -2,6 +2,8 @@
 Kullanım: python3 tool/site/menu.py web-sitesi
 Yeni sayfa eklenince ya da menü değişince çalıştırın; aria-current sayfaya göre konur."""
 import re, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import marka
 KOK = pathlib.Path(sys.argv[1])
 CHEV = '<svg class="m-ok" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 def ik(d):
@@ -76,4 +78,5 @@ for p in sorted(KOK.glob('*.html')):
     s = s[:m.start()] + header(p.name, cta.group(1) if cta else 'indir.html') + s[m.end():]
     if 'nav-cekmece' not in s.split('</head>')[0]:
         s = s.replace('</head>', ERKEN + '\n</head>', 1)
+    s = marka.uygula(s)  # NETİCE marka işareti (™/®), bkz. marka.py
     p.write_text(s, encoding='utf-8'); print('ok', p.name)

@@ -51,6 +51,25 @@ def font(lang, size, bold=False):
     return ImageFont.truetype(os.path.join(ROOT, path), size, **kw)
 
 
+# NETİCE marka işareti: başvuru sürdüğü için ™; tescil gelince '®' yapın
+# (lib/ui/brand_mark.dart, sinav/lib/ui/brand_mark.dart, tool/site/marka.py ile birlikte).
+MARKA = '™'
+
+
+def marka_yaz(draw, xy, s, fnt, fill, anchor='la'):
+    """Marka adını (ör. "Netice") yazar, sağ üstüne küçük ™ koyar."""
+    mf = font('en', max(10, int(fnt.size * 0.3)), bold=True)
+    mw = draw.textlength(MARKA, font=mf) + fnt.size * 0.04
+    x, y = xy
+    if anchor[0] == 'r':
+        x -= mw
+    elif anchor[0] == 'm':
+        x -= mw / 2
+    draw.text((x, y), s, font=fnt, fill=fill, anchor=anchor)
+    x0, y0, x1, y1 = draw.textbbox((x, y), s, font=fnt, anchor=anchor)
+    draw.text((x1 + fnt.size * 0.04, y0 - fnt.size * 0.02), MARKA, font=mf, fill=fill, anchor='la')
+
+
 def wrap(draw, text, fnt, width, lang):
     # Çince/Japoncada boşluk yok: karakter karakter böl.
     units = list(text) if lang in ('zh', 'ja') else text.split(' ')
@@ -329,7 +348,7 @@ class Video:
             wf = font('en', 112, bold=True)
             y = 760 + 34 * (1 - a)
             ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-            ImageDraw.Draw(ov).text((W / 2, y), 'Netice', font=wf, anchor='mm', fill=(255, 255, 255, int(255 * a)))
+            marka_yaz(ImageDraw.Draw(ov), (W / 2, y), 'Netice', wf, (255, 255, 255, int(255 * a)), anchor='mm')
             k = (t - 2.15) / 0.9
             if 0 < k < 1:
                 mask = ov.getchannel('A')

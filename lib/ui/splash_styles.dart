@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'theme.dart';
 import '../l10n/l10n.dart';
+import 'brand_mark.dart';
 
 /// Açılış ekranı için alternatif sahneler (önizleme / seçim için).
 ///
@@ -224,7 +225,7 @@ class SplashScene extends StatelessWidget {
               stops: [0, (x - 0.12).clamp(0.0, 1.0), x.clamp(0.0, 1.0)],
             ).createShader(r);
           },
-          child: Text(tr('Netice'),
+          child: BrandText(tr('Netice'),
               style: TextStyle(
                   fontFamily: 'PlusJakartaSans',
                   fontSize: wide ? 60 : 46,

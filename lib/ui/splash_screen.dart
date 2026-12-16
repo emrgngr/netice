@@ -12,6 +12,7 @@ import '../main.dart';
 import 'splash_styles.dart';
 import 'theme.dart';
 import '../l10n/l10n.dart';
+import 'brand_mark.dart';
 
 /// Açılış animasyonu. Gündüz (07:00–19:00) inci beyazı zeminde nane ve
 /// şampanya tonlu yumuşak ışık; gece derin lacivertte zümrüt ve çivit ışık.
@@ -270,7 +271,7 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
                         stops: [0, (x - 0.12).clamp(0.0, 1.0), x.clamp(0.0, 1.0)],
                       ).createShader(r);
                     },
-                    child: Text(tr('Netice'),
+                    child: BrandText(tr('Netice'),
                         style: TextStyle(
                             fontFamily: 'PlusJakartaSans',
                             fontSize: 46,

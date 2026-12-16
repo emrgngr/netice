@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
 
 import '../l10n/l10n.dart';
+import 'brand_mark.dart';
 
 /// Açılış müziğinin vuruşları. Beş açılış sesinin (assets/sounds/acilis_*.mp3)
 /// hepsi aynı ritimdedir: 0,51 sn'den başlayarak 0,223 sn arayla beş nota,
@@ -110,7 +111,7 @@ class SinavSplashScene extends StatelessWidget {
               stops: [0, (x - 0.12).clamp(0.0, 1.0), x.clamp(0.0, 1.0)],
             ).createShader(r);
           },
-          child: Text('Netice',
+          child: BrandText('Netice',
               style: TextStyle(
                   fontFamily: 'PlusJakartaSans',
                   fontSize: wide ? 60 : 46,
@@ -653,7 +654,7 @@ class SinavHeroScene extends StatelessWidget {
               child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                 SizedBox.square(dimension: wide ? 30 : 24, child: CustomPaint(painter: _MiniMark(night: night))),
                 const SizedBox(width: 8),
-                Text('Netice',
+                BrandText('Netice',
                     style: TextStyle(fontFamily: 'PlusJakartaSans', fontWeight: FontWeight.w800, fontSize: wide ? 26 : 21, letterSpacing: -0.6, color: ink)),
               ]),
             ),
