@@ -57,7 +57,8 @@ def header(sayfa, indir_href):
     <a class="brand" href="index.html" aria-label="Netice ana sayfa"><picture><source srcset="img/logo_beyaz.png" media="(prefers-color-scheme: dark)"><img class="logo" src="img/logo.png" alt="Netice"></picture></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menü"><span class="m-btn-yazi">Menü</span></button>
     <nav class="menu" id="menu" aria-label="Ana menü">
-      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', akt(uyg) or sayfa == 'ozellikler.html')}
+      <a class="m-duz m-ana" href="index.html"{cur('index.html')}>Ana Sayfa</a>
+      {grup('uygulamalar', 'Uygulamalar', u, 'm-mega', sayfa in ('sinav.html', 'netice-kolluk.html', 'ozellikler.html'))}
       {grup('ogren', 'Öğren', o, 'm-liste', akt(ogr))}
       <a class="m-duz" href="ozellikler.html#fiyatlar"{cur('ozellikler.html')}>Fiyatlar</a>
       <a class="m-duz" href="neden-netice.html"{cur('neden-netice.html')}>Neden Netice?</a>
