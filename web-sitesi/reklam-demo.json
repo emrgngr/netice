@@ -1,0 +1,15 @@
+{
+ "ayarlar": { "koseGecikme": 2 },
+ "kampanyalar": [
+  { "id": "demo1", "ad": "Örnek Kitabevi deneme setleri", "reklamveren": "Örnek Kitabevi", "durum": "aktif", "tur": "gorsel", "gorsel": "/img/reklam-demo/ornek_bant.webp", "mobilGorsel": "/img/reklam-demo/ornek_kart.webp", "baglanti": "/reklam-ver.html", "utm": false, "kod": "NETICE20",
+    "alanlar": ["index_ust", "ozellikler_ust", "ornek-raporlar_ust", "ekranlar_ust", "akademi_ust", "neden-netice_ust", "sinav_ust", "netice-kolluk_ust", "kilavuzlar_ust", "indir_ust", "duello_ust"], "oncelik": 3 },
+  { "id": "demo2", "ad": "Örnek eğitim teknolojileri", "reklamveren": "Örnek Eğitim Teknolojileri", "durum": "aktif", "tur": "slider", "sure": 3, "gecis": "kaydir",
+    "slaytlar": [ { "gorsel": "/img/reklam-demo/ornek_bant2.webp" }, { "gorsel": "/img/reklam-demo/ornek_bant3.webp" }, { "gorsel": "/img/reklam-demo/ornek_bant.webp" } ],
+    "baglanti": "/reklam-ver.html", "utm": false,
+    "alanlar": ["index_orta", "ozellikler_orta", "ornek-raporlar_orta", "ekranlar_orta", "akademi_orta", "neden-netice_orta", "sinav_orta", "netice-kolluk_orta", "indir_orta"] },
+  { "id": "demo3", "ad": "Örnek Yayınları metin reklamı", "reklamveren": "Örnek Yayınları", "durum": "aktif", "tur": "metin", "tema": "zumrut", "baslik": "LGS ve YKS soru bankaları okulunuza kadar", "metin": "Öğretmenlere özel ücretsiz örnek kitap ve toplu sipariş indirimi.", "dugme": "Örnek iste", "logo": "/apple-touch-icon.png", "baglanti": "/reklam-ver.html", "utm": false,
+    "alanlar": ["index_alt", "ozellikler_alt", "ornek-raporlar_alt", "ekranlar_alt", "akademi_alt", "neden-netice_alt", "sinav_alt", "netice-kolluk_alt", "kilavuzlar_alt", "indir_alt", "duello_alt"] },
+  { "id": "demo4", "ad": "Örnek Yayınları şerit", "reklamveren": "Örnek Yayınları", "durum": "aktif", "tur": "gorsel", "gorsel": "/img/reklam-demo/ornek_serit.webp", "baglanti": "/reklam-ver.html", "utm": false, "alanlar": ["tum_yapiskan"] },
+  { "id": "demo5", "ad": "Örnek Kırtasiye köşe", "reklamveren": "Örnek Kırtasiye", "durum": "aktif", "tur": "gorsel", "gorsel": "/img/reklam-demo/ornek_kart.webp", "baglanti": "/reklam-ver.html", "utm": false, "alanlar": ["tum_kose"] }
+ ]
+}

@@ -248,6 +248,10 @@ jobs:
       - name: AdSense kodu her sayfada
         run: python3 tool/site/adsense.py build/site
 
+      # Sitenin kendi reklam alanları (reklam.js; yönetim paneli /yonetim/reklam.html).
+      - name: Site reklam alanları her sayfada
+        run: python3 tool/site/site_reklam.py build/site
+
       - name: Türkçe bilgisayar videosu (yüksek kaliteli sürüm varsa)
         run: |
           if [ -f build/site/video/tr/bilgisayar.mp4 ]; then

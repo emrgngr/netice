@@ -39,3 +39,25 @@ Görseller uygulamaların kendi ekran araçlarıyla alınır: `site-ekranlar.yml
 (`tool/masaustu_tum_sayfalar_test.dart`, `sinav/tool/ekranlar_test.dart`) üretip "site-ekranlar" sürümüne
 `ekranlar_<dil>.zip` olarak koyar ve siteyi yeniden yayınlar (her pazartesi de kendiliğinden çalışır).
 `img/ekranlar/*.jpg` Türkçe görsellerdir ve sürüm yoksa yedek olarak kalır.
+
+## Kendi reklam alanları ve reklam yönetim paneli
+
+Sitede, Google AdSense'ten ayrı olarak reklamverenlerle doğrudan anlaşılan kendi reklam alanları vardır.
+
+- **Panel:** `https://www.neticeoptik.com/yonetim/reklam.html` (arama motorlarına kapalı). Giriş, uygulamadaki
+  *Reklam yönetimi › Ayarlar › Yayın anahtarı* ile aynı GitHub anahtarıyla yapılır. Sekmeler: Genel bakış,
+  Kampanyalar (görsel, kayan görseller, video, metin reklamı; plan, dil/cihaz hedefleme, öncelik, ağırlık, sıklık,
+  A/B görseli, indirim kodu), Reklam alanları (aç/kapat, boşken: gizle / "Burada reklamınız olsun" / AdSense birimi),
+  Takvim ve haftalık doluluk, İstatistik (CSV), Başvurular, Ayarlar (fiyat listesi, yedek).
+- **Veri:** `reklamlar` dalında `reklam/site_reklamlar.json`, görseller `reklam/site_medya/`. Site bunları
+  `_worker.js` üzerinden okur (`/site-reklam.json`, `/site-reklam/medya/…`); yayından sonra en geç ~5 dakikada görünür.
+  Depo herkese açık olduğu için anlaşma ücreti, iç notlar ve başvuru durumları yalnız paneli açan tarayıcıda tutulur.
+- **Alanlar:** `reklam.js` her sayfada üst/orta/alt bandı kendisi yerleştirir (HTML'e dokunmak gerekmez), ayrıca tüm
+  sitede yapışkan alt şerit ve köşe kutusu (telefonda köşe kutusu çıkmaz). Elle yer açmak için
+  `<div data-reklam-alani="index_ust"></div>`. Betik yayında `tool/site/site_reklam.py` ile her sayfaya eklenir
+  (yönetim paneli ve `sonuc.html` hariç).
+- **Sayım:** görülme (reklamın yarısı 1 sn ekranda) ve tıklama, kampanya (`w_<id>`) ve alan (`z_<alan>`) başına günlük
+  toplam olarak reklam sayacına (`sunucu/reklam-sayac`) gider; çerez ya da kimlik yok.
+- **Önizleme adresleri** (sayılmaz): `?reklam-alanlari=1` tüm alanları çerçeveyle gösterir, `?reklam-demo=1` örnek
+  reklamlar (`reklam-demo.json`), `?reklam-taslak=1` paneldeki yayınlanmamış taslak.
+- **Reklam verin sayfası:** `reklam-ver.html`; form reklam sayacının `/basvuru` adresine `<alan>/site` olarak gider.
