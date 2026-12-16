@@ -10,6 +10,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:netice_sinav/core/kolluk_duyuru.dart';
+import 'package:netice_sinav/core/kolluk_sartlar.dart';
 import 'package:netice_sinav/ui/kolluk_duyuru_screen.dart';
 import 'package:netice_sinav/ui/netice_kolluk_screen.dart';
 
@@ -68,6 +69,8 @@ void main() {
     debugDisableShadows = false;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (c) async => Directory.systemTemp.createTempSync('kd').path);
     await tester.runAsync(loadFonts);
+    // Önizleme aracı (tool/) da bir testtir; analiz yalnız test/ klasörünü test sayar.
+    // ignore: invalid_use_of_visible_for_testing_member
     final cfg = KollukDuyurular.yapilandirmaOku(jsonDecode(File('assets/kolluk_duyuru/kaynaklar.json').readAsStringSync()) as Map);
     final s = KollukDuyurular.instance
       ..kaynaklar = cfg.kaynaklar
@@ -82,10 +85,17 @@ void main() {
       await _shot(tester, app(p, night, const KollukDuyuruScreen()), const Size(390, 1700), 'tel_2_duyurular_$g');
       await _shot(tester, app(p, night, const KollukDuyuruScreen(sekme: 1)), const Size(390, 1500), 'tel_3_sartlar_$g');
       await _shot(tester, app(p, night, const KollukSartScreen(sinav: 'guv_msu')), const Size(390, 2100), 'tel_4_msu_sartlari_$g');
-      await _shot(tester, app(p, night, const KollukSartScreen(sinav: 'guv_polis_akademisi')), const Size(390, 2600), 'tel_5_polis_akademisi_$g');
+      await _shot(tester, app(p, night, const KollukSartScreen(sinav: 'guv_polis_akademisi')), const Size(390, 6200), 'tel_5_polis_akademisi_$g');
+      await _shot(tester, app(p, night, const KollukSartScreen(sinav: 'guv_polis_okullari')), const Size(390, 4300), 'tel_6_polis_okullari_$g');
+      KollukDuyuruScreen.debugUygunluk(dogum: DateTime(2004, 6, 15), ogrenim: Ogrenim.lise, askerlik: true, yil: 2027);
+      await _shot(tester, app(p, night, const KollukDuyuruScreen(sekme: 2)), const Size(390, 3600), 'tel_7_uygun_muyum_$g');
+      await _shot(tester, app(p, night, const KollukSartScreen(sinav: 'guv_itfaiye')), const Size(390, 3600), 'tel_8_itfaiye_$g');
       await _shot(tester, app(p, night, const NeticeKollukScreen()), const Size(1366, 900), 'pc_1_basla_$g');
       await _shot(tester, app(p, night, const KollukDuyuruScreen()), const Size(1366, 1300), 'pc_2_duyurular_$g');
-      await _shot(tester, app(p, night, const KollukSartScreen(sinav: 'guv_bekci')), const Size(1366, 1200), 'pc_3_bekci_sartlari_$g');
+      await _shot(tester, app(p, night, const KollukSartScreen(sinav: 'guv_bekci')), const Size(1366, 2300), 'pc_3_bekci_sartlari_$g');
+      await _shot(tester, app(p, night, const KollukDuyuruScreen(sekme: 1)), const Size(1366, 1500), 'pc_4_sinav_rehberi_$g');
+      await _shot(tester, app(p, night, const KollukKarsilastirScreen()), const Size(1500, 1900), 'pc_5_karsilastirma_$g');
+      await _shot(tester, app(p, night, const KollukDuyuruScreen(sekme: 2)), const Size(1366, 2600), 'pc_6_uygun_muyum_$g');
     }
     debugDisableShadows = true;
   });

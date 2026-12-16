@@ -1,0 +1,174 @@
+name: Netice Kolluk sürüm paketi
+
+# Üçüncü uygulama (Netice Kolluk): Netice Sınav kodundan, yalnız kolluk
+# içeriğiyle derlenir. Önce tool/kolluk/kimlik.py uygulama kimliğini, adını ve
+# simgelerini değiştirir; sonra --dart-define=NETICE_APP=kolluk ile derlenir.
+# Sürüm adı sinav/tool/kolluk/surum.txt'den gelir. Dosyalar 'kolluk-son-surum'
+# sürüm sayfasına konur (Android APK + Google Play AAB, Windows klasör + MSIX,
+# Mac DMG).
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**', ilk-surum]
+    paths: ['sinav/tool/kolluk/**', 'sinav/lib/core/flavor.dart', '.github/workflows/kolluk-surum.yml']
+
+defaults:
+  run:
+    working-directory: sinav
+
+env:
+  DEFINE: --dart-define=NETICE_APP=kolluk
+
+jobs:
+  test:
+    name: Testler (Netice Kolluk)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test test/kolluk_uygulama_test.dart $DEFINE
+
+  android:
+    name: Android (APK + AAB)
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: python3 -m pip install --quiet pillow || pip3 install --quiet --break-system-packages pillow
+      - run: python3 tool/kolluk/kimlik.py
+      - run: flutter pub get
+      - name: Yükleme anahtarını hazırla
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            echo "$KEYSTORE_BASE64" | base64 -d > android/app/upload-keystore.jks
+            printf 'storeFile=upload-keystore.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
+              "$KEYSTORE_PASSWORD" "${KEY_ALIAS:-netice}" "$KEYSTORE_PASSWORD" > android/key.properties
+          else
+            echo "::warning::ANDROID_KEYSTORE_BASE64 yok; deneme anahtarıyla imzalanıyor."
+          fi
+      - run: flutter build apk --release $DEFINE --build-name=$(cat tool/kolluk/surum.txt) --build-number=${{ github.run_number }}
+      - run: flutter build appbundle --release $DEFINE --build-name=$(cat tool/kolluk/surum.txt) --build-number=${{ github.run_number }}
+      - uses: actions/upload-artifact@v5
+        with:
+          name: android
+          path: |
+            sinav/build/app/outputs/flutter-apk/app-release.apk
+            sinav/build/app/outputs/bundle/release/app-release.aab
+
+  windows:
+    name: Windows (klasör + MSIX)
+    needs: test
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: python -m pip install --quiet pillow
+      - run: python tool/kolluk/kimlik.py
+      - run: flutter pub get
+      - shell: pwsh
+        run: flutter build windows --release $env:DEFINE --build-name=$(Get-Content tool/kolluk/surum.txt)
+      - name: Visual C++ kitaplıklarını programın yanına koy
+        shell: pwsh
+        run: |
+          foreach ($d in 'msvcp140.dll','vcruntime140.dll','vcruntime140_1.dll') {
+            Copy-Item "$env:WINDIR\System32\$d" build/windows/x64/runner/Release/
+          }
+      - name: Klasör ZIP
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force build/installer | Out-Null
+          Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath build/installer/Netice-Kolluk-Windows-Klasor.zip
+      - name: Microsoft Store paketi (MSIX)
+        shell: pwsh
+        run: |
+          $v = (Get-Content tool/kolluk/surum.txt).Trim()
+          dart run msix:create --store --build-windows false --version "$v.0"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item build/windows/x64/runner/Release/*.msix build/installer/Netice-Kolluk-MicrosoftStore.msix
+      - uses: actions/upload-artifact@v5
+        with:
+          name: windows
+          path: sinav/build/installer/
+          compression-level: 0
+
+  macos:
+    name: Mac (DMG)
+    needs: test
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.50.0
+          channel: stable
+          cache: true
+      - run: python3 -m pip install --quiet pillow || pip3 install --quiet --break-system-packages pillow
+      - run: python3 tool/kolluk/kimlik.py
+      - run: flutter pub get
+      - run: flutter build macos --release $DEFINE --build-name=$(cat tool/kolluk/surum.txt) --build-number=${{ github.run_number }}
+      - name: DMG
+        run: |
+          APP=$(ls -d build/macos/Build/Products/Release/*.app | head -1)
+          mkdir -p build/dmg
+          cp -R "$APP" build/dmg/
+          ln -s /Applications build/dmg/Uygulamalar
+          codesign --force --deep --sign - build/dmg/*.app
+          hdiutil create -volname "Netice Kolluk" -srcfolder build/dmg -ov -format UDZO build/Netice-Kolluk-Mac.dmg
+      - uses: actions/upload-artifact@v5
+        with:
+          name: mac
+          path: sinav/build/Netice-Kolluk-Mac.dmg
+          compression-level: 0
+
+  paket:
+    name: Sürüm sayfasına yükle
+    needs: [android, windows, macos]
+    if: ${{ !cancelled() && needs.android.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: d
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+          N: ${{ github.run_number }}
+        run: |
+          mkdir -p out
+          cp d/android/flutter-apk/app-release.apk out/Netice-Kolluk-Android.apk
+          cp d/android/bundle/release/app-release.aab out/Netice-Kolluk-GooglePlay.aab
+          [ -d d/windows ] && cp d/windows/* out/ || true
+          [ -f d/mac/Netice-Kolluk-Mac.dmg ] && cp d/mac/Netice-Kolluk-Mac.dmg out/ || true
+          ls -la out
+          gh release view kolluk-son-surum -R "$R" >/dev/null 2>&1 || \
+            gh release create kolluk-son-surum -R "$R" --target "${{ github.sha }}" --prerelease --title "Netice Kolluk son sürüm" --notes "Netice Kolluk kurulum dosyaları."
+          gh release edit kolluk-son-surum -R "$R" --notes "Derleme $N · ${{ github.ref_name }} · ${{ github.sha }}"
+          gh release upload kolluk-son-surum -R "$R" --clobber out/*

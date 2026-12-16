@@ -5,6 +5,8 @@ import 'app_menu.dart';
 import 'back_nav.dart';
 import 'badge_toast.dart';
 import 'home_screen.dart';
+import 'netice_kolluk_screen.dart';
+import '../core/flavor.dart';
 import 'notebook_screen.dart';
 import 'profile_screen.dart';
 import 'scope.dart';
@@ -68,7 +70,10 @@ class _ShellState extends State<Shell> {
 
   static List<(IconData, IconData, String)> get _items => [
     (Icons.home_outlined, Icons.home_rounded, tr('Ana sayfa')),
-    (Icons.layers_outlined, Icons.layers_rounded, tr('Çalış')),
+    // Netice Kolluk'ta ikinci sekme Kolluk Akademi (mevzuat, anlatım, hap, soru, sözlük).
+    AppFlavor.kolluk
+        ? (Icons.local_police_outlined, Icons.local_police_rounded, tr('Akademi'))
+        : (Icons.layers_outlined, Icons.layers_rounded, tr('Çalış')),
     (Icons.timer_outlined, Icons.timer_rounded, tr('Deneme')),
     (Icons.sticky_note_2_outlined, Icons.sticky_note_2_rounded, tr('Defter')),
     (Icons.person_outline_rounded, Icons.person_rounded, tr('Profil')),
@@ -76,7 +81,7 @@ class _ShellState extends State<Shell> {
 
   Widget _page() => switch (tab) {
         0 => const HomeScreen(),
-        1 => const StudyScreen(),
+        1 => AppFlavor.kolluk ? const NeticeKollukScreen() : const StudyScreen(),
         2 => const TestsScreen(),
         3 => const NotebookScreen(),
         _ => const ProfileScreen(),
