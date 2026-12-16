@@ -109,8 +109,8 @@ Future<void> shareGuidePdf(BuildContext context) async {
 
 class _HelpScreenState extends State<HelpScreen> {
   String _q = '';
-  late final _sections = guideSections();
-  late final _faqs = guideFaqs();
+  late final _sections = guideKolluk ? kollukGuideSections() : guideSections();
+  late final _faqs = guideKolluk ? kollukGuideFaqs() : guideFaqs();
 
   static String _norm(String s) => s
       .toLowerCase()
