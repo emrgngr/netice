@@ -43,6 +43,10 @@ class GuideFaq {
   const GuideFaq(this.category, this.q, this.a);
 }
 
+/// Netice Kolluk derlemesi mi (`--dart-define=NETICE_APP=kolluk`)? Kolluk uygulaması kendi
+/// kılavuzunu (kollukGuideSections), kendi PDF'ini ve kendi tanıtım videolarını gösterir.
+const bool guideKolluk = String.fromEnvironment('NETICE_APP') == 'kolluk';
+
 /// Rehber videoları.
 class GuideVideo {
   static const base = 'https://github.com/emrgngr/netice/releases/download/sinav-rehber';
@@ -67,7 +71,10 @@ class GuideVideo {
   static String defaultLang() => languages.contains(L10n.code) ? L10n.code : 'en';
 
   /// [wide] verilmezse bilgisayarda yatay, telefonda dikey.
-  static String fileName(String lang, String id, [bool? wide]) => 'sinav_${lang}_${id}_${(wide ?? desktop) ? 'yatay' : 'dikey'}.mp4';
+  /// Netice Kolluk'ta tanıtım ve baştan sona rehber Netice Kolluk'un kendi videolarıdır
+  /// (`kolluk_<dil>_...`); ortak özelliklerin bölüm videoları Netice Sınav'la aynıdır.
+  static String fileName(String lang, String id, [bool? wide]) =>
+      '${guideKolluk && (id == full || id == promo) ? 'kolluk' : 'sinav'}_${lang}_${id}_${(wide ?? desktop) ? 'yatay' : 'dikey'}.mp4';
 
   static String urlFor(String lang, String id, [bool? wide]) => '$base/${fileName(lang, id, wide)}';
 
@@ -115,7 +122,7 @@ class GuideVideo {
 
 /// Kılavuzun PDF'i (her uygulama dili için ayrı).
 class GuidePdf {
-  static String fileName(String lang) => 'Netice_Sinav_Kilavuzu_$lang.pdf';
+  static String fileName(String lang) => guideKolluk ? 'Netice_Kolluk_Kilavuzu_$lang.pdf' : 'Netice_Sinav_Kilavuzu_$lang.pdf';
   static String urlFor(String lang) => '${GuideVideo.base}/${fileName(lang)}';
 
   /// PDF'i indirip cihazda saklar (yazdırmak ya da paylaşmak için).

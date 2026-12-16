@@ -35,7 +35,7 @@ def header(sayfa, indir_href):
     u = '<div class="m-urunler">' + ''.join(urun(*x, sayfa) for x in uyg) + '</div>'
     u += ('<ul class="m-serit"><li><a href="ozellikler.html">Tüm özellikler</a></li><li><a href="ekranlar.html">Ekran görüntüleri</a></li>'
           '<li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul>')
-    ogr = [('kilavuzlar.html','kilavuz','Kullanım kılavuzları','İki uygulamanın kılavuzu, 15 dilde PDF'),
+    ogr = [('kilavuzlar.html','kilavuz','Kullanım kılavuzları','Üç uygulamanın kılavuzu, 15 dilde PDF'),
            ('akademi.html','akademi','Netice Akademi','Baştan sona eğitim videoları'),
            ('ornek-raporlar.html','rapor','Örnek raporlar','Karne, analiz ve sınav belgeleri'),
            ('ekranlar.html','ekran','Ekranlar','Telefon ve bilgisayar ekran görüntüleri')]

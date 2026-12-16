@@ -1961,8 +1961,8 @@
    "tur": "ekran",
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "21.000+ SORU\nGEREKÇELİ CEVAP",
-   "metin": "Yirmi bir bini aşkın soru; her cevabın gerekçesi ve dayanak maddesi yanında.",
+   "manset": "25.000+ SORU\nGEREKÇELİ CEVAP",
+   "metin": "Yirmi beş bini aşkın soru; her cevabın gerekçesi ve dayanak maddesi yanında.",
    "isaretler": [
     {
      "kutu": [
@@ -2062,7 +2062,7 @@
     "Hesap gerekmez",
     "İnternetsiz çalışır"
    ],
-   "metin": "Netice Sınav içinde, ücretsiz: Netice Kolluk."
+   "metin": "Netice Kolluk: telefonda ve bilgisayarda, ücretsiz."
   }
  ],
  "kolluk": [
@@ -2070,7 +2070,7 @@
    "id": "kl_kapak",
    "tur": "kapak",
    "baslik": "Kolluğu ilgilendiren her şey tek yerde",
-   "rozet": "21.000+ SORU",
+   "rozet": "25.000+ SORU",
    "maddeler": [
     "Polis",
     "Jandarma",
@@ -2088,8 +2088,8 @@
    "tur": "ekran",
    "ekran": "tel_96_netice_kolluk",
    "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "Menüde ayrı bir bölüm",
-   "metin": "Menünün en üstündeki Netice Kolluk kartına dokun. Başla sekmesinde Netice Kolluk Akademi seni karşılar ve bölümün özetini verir: doksan iki mevzuat konusu, yirmi bir bini aşkın soru, yedi bin üç yüzü aşkın hap bilgi ve resmî metinler. Sayılar yeni içerik eklendikçe kendiliğinden artar.",
+   "baslik": "Akademi sekmesi",
+   "metin": "Netice Kolluk artık ayrı bir uygulama: telefonda, tablette ve bilgisayarda. Alttaki Akademi sekmesine dokun. Başla bölümünde Netice Kolluk Akademi seni karşılar ve özetini verir: doksan iki mevzuat konusu, yirmi beş bini aşkın soru, yedi bin üç yüzü aşkın hap bilgi ve resmî metinler. Sayılar yeni içerik eklendikçe kendiliğinden artar.",
    "isaretler": [
     {
      "kutu": [
@@ -2291,7 +2291,7 @@
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
    "baslik": "Soru bankası ve gerekçeli cevaplar",
-   "metin": "Kurgusal olaylara dayanan yirmi bir bini aşkın soru. Her cevapta gerekçe ve dayanak maddesi var. Karma test, elli soruluk sınav provası, kanun numarası testi ve görevine özel prova seni bekliyor.",
+   "metin": "Kurgusal olaylara dayanan yirmi beş bini aşkın soru. Her cevapta gerekçe ve dayanak maddesi var. Karma test, elli soruluk sınav provası, kanun numarası testi ve görevine özel prova seni bekliyor.",
    "isaretler": [
     {
      "kutu": [
@@ -2382,7 +2382,7 @@
     "Hesap gerekmez",
     "İnternetsiz çalışır"
    ],
-   "metin": "Netice Kolluk, Netice Sınav uygulamasının içinde ve ücretsiz. Bilgiler resmî metne dayanır; kesin işlem için güncel metne bak. Görevinde başarılar."
+   "metin": "Netice Kolluk ücretsiz; telefonda, tablette ve bilgisayarda. Bilgiler resmî metne dayanır; kesin işlem için güncel metne bak. Görevinde başarılar."
   }
  ]
 }
