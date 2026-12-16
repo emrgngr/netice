@@ -68,6 +68,8 @@ void main() {
     debugDisableShadows = false;
     tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (c) async => Directory.systemTemp.createTempSync('kd').path);
     await tester.runAsync(loadFonts);
+    // Önizleme aracı (tool/) da bir testtir; analiz yalnız test/ klasörünü test sayar.
+    // ignore: invalid_use_of_visible_for_testing_member
     final cfg = KollukDuyurular.yapilandirmaOku(jsonDecode(File('assets/kolluk_duyuru/kaynaklar.json').readAsStringSync()) as Map);
     final s = KollukDuyurular.instance
       ..kaynaklar = cfg.kaynaklar
