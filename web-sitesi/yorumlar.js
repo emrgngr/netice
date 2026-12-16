@@ -268,6 +268,13 @@
       if (oz) ozetCiz(oz, x);
     }
     if (demo) document.documentElement.classList.add('y-demo');
+    // Hiç yorum yokken süzgeçler yerine açıklama ve "İlk yorumu yazın" gösterilir.
+    var hic = $('.yl-hic', kap.parentNode);
+    if (!l.length && hic) {
+      hic.hidden = false;
+      [arac, kap, bos, $('.yl-ozet', kap.parentNode), $('.yorum-not', kap.parentNode), $('.yl-suz-not', kap.parentNode)].forEach(function (e) { if (e) e.hidden = true; });
+      return;
+    }
     $$('[data-yl]', arac).forEach(function (s) {
       s.addEventListener('change', function () {
         var k = s.getAttribute('data-yl');
