@@ -430,6 +430,38 @@
     return x;
   }
 
+
+  // ---- Ev reklamları: kendi diğer sitelerimiz ----
+  // Sayfanın alt bandı boşsa (ücretli reklam yoksa) arada bir (varsayılan %35) bu iki siteden
+  // biri gösterilir. Ücretli reklam her zaman önce gelir. Panelde Ayarlar'a
+  // "evReklam": false yazılırsa kapanır, "evReklamOrani": 0–1 sıklığı değiştirir.
+  var EV_REKLAMLARI = [
+    { id: 'ev_cooktatlihayat', ev: true, durum: 'aktif', tur: 'metin', tema: 'altin', reklamveren: 'Cook Tatlı Hayat',
+      logo: '/img/diger/cooktatlihayat.svg', baglanti: 'https://www.cooktatlihayat.com/', utmKampanya: 'ev_cooktatlihayat',
+      baslik: { tr: 'Mutfakta tatlı bir mola', en: 'A sweet break in the kitchen', de: 'Eine süße Pause in der Küche', fr: 'Une pause gourmande en cuisine', es: 'Un dulce descanso en la cocina', it: 'Una dolce pausa in cucina', pt: 'Uma pausa doce na cozinha', ru: 'Сладкая пауза на кухне', ar: 'استراحة حلوة في المطبخ', az: 'Mətbəxdə şirin bir fasilə', zh: '厨房里的甜蜜时光', ja: 'キッチンで甘いひととき', ko: '주방에서의 달콤한 휴식', hi: 'रसोई में एक मीठा ब्रेक', id: 'Rehat manis di dapur' },
+      metin: { tr: 'Lezzetli tarifler ve tatlı fikirler Cook Tatlı Hayat\'ta.', en: 'Tasty recipes and sweet ideas at Cook Tatlı Hayat.', de: 'Leckere Rezepte und süße Ideen bei Cook Tatlı Hayat.', fr: 'Recettes savoureuses et idées sucrées sur Cook Tatlı Hayat.', es: 'Recetas deliciosas e ideas dulces en Cook Tatlı Hayat.', it: 'Ricette gustose e idee dolci su Cook Tatlı Hayat.', pt: 'Receitas saborosas e ideias doces no Cook Tatlı Hayat.', ru: 'Вкусные рецепты и сладкие идеи на Cook Tatlı Hayat.', ar: 'وصفات لذيذة وأفكار حلوة على Cook Tatlı Hayat.', az: 'Dadlı reseptlər və şirin ideyalar Cook Tatlı Hayat-da.', zh: '在 Cook Tatlı Hayat 发现美味食谱和甜点灵感。', ja: 'Cook Tatlı Hayat でおいしいレシピと甘いアイデアを。', ko: 'Cook Tatlı Hayat에서 맛있는 레시피와 달콤한 아이디어를.', hi: 'Cook Tatlı Hayat पर स्वादिष्ट रेसिपी और मीठे आइडिया।', id: 'Resep lezat dan ide manis di Cook Tatlı Hayat.' } },
+    { id: 'ev_sepetmix', ev: true, durum: 'aktif', tur: 'metin', tema: 'acik', reklamveren: 'SepetMix',
+      logo: '/img/diger/sepetmix.svg', baglanti: 'https://www.sepetmix.com/', utmKampanya: 'ev_sepetmix',
+      baslik: { tr: 'Aradığınız ürünler tek sepette', en: 'Everything you need in one basket', de: 'Alles, was Sie brauchen, in einem Korb', fr: 'Tout ce qu\'il vous faut dans un seul panier', es: 'Todo lo que buscas en una sola cesta', it: 'Tutto ciò che cerchi in un solo carrello', pt: 'Tudo o que você procura numa só cesta', ru: 'Всё нужное — в одной корзине', ar: 'كل ما تبحث عنه في سلة واحدة', az: 'Axtardığınız məhsullar bir səbətdə', zh: '所需商品，一篮搞定', ja: '欲しいものをひとつのカゴに', ko: '필요한 모든 것을 한 장바구니에', hi: 'आपकी ज़रूरत की हर चीज़ एक टोकरी में', id: 'Semua yang Anda cari dalam satu keranjang' },
+      metin: { tr: 'SepetMix\'te kolay ve keyifli alışveriş.', en: 'Easy, enjoyable shopping at SepetMix.', de: 'Einfach und entspannt einkaufen bei SepetMix.', fr: 'Des achats simples et agréables sur SepetMix.', es: 'Compras fáciles y agradables en SepetMix.', it: 'Shopping facile e piacevole su SepetMix.', pt: 'Compras fáceis e agradáveis na SepetMix.', ru: 'Удобные и приятные покупки в SepetMix.', ar: 'تسوق سهل وممتع مع SepetMix.', az: 'SepetMix-də asan və xoş alış-veriş.', zh: '在 SepetMix 轻松愉快地购物。', ja: 'SepetMix で手軽で楽しいお買い物を。', ko: 'SepetMix에서 쉽고 즐거운 쇼핑을.', hi: 'SepetMix पर आसान और मज़ेदार ख़रीदारी।', id: 'Belanja mudah dan menyenangkan di SepetMix.' } },
+  ];
+  var EV_METIN = {
+    etiket: { tr: 'Sitelerimizden', en: 'Our other sites', de: 'Unsere Websites', fr: 'Nos autres sites', es: 'Nuestros sitios', it: 'I nostri siti', pt: 'Nossos sites', ru: 'Наши сайты', ar: 'مواقعنا الأخرى', az: 'Saytlarımızdan', zh: '我们的其他网站', ja: '姉妹サイト', ko: '자매 사이트', hi: 'हमारी अन्य साइटें', id: 'Situs kami lainnya' },
+    dugme: { tr: 'Siteyi ziyaret et', en: 'Visit site', de: 'Website besuchen', fr: 'Visiter le site', es: 'Visitar sitio', it: 'Visita il sito', pt: 'Visitar site', ru: 'Перейти на сайт', ar: 'زيارة الموقع', az: 'Sayta keçin', zh: '访问网站', ja: 'サイトを見る', ko: '사이트 방문', hi: 'साइट देखें', id: 'Kunjungi situs' },
+  };
+  function evSec(ayar) {
+    if (ayar.evReklam === false || MOD_DEMO || MOD_TASLAK) return null;
+    var oran = ayar.evReklamOrani == null ? 0.35 : Number(ayar.evReklamOrani);
+    if (!MOD_ALANLAR && !(Math.random() < oran)) return null;
+    // Sırayla dönsün: bu oturumda en son gösterilmeyeni seç.
+    var sira = (oturum.ev = ((oturum.ev || 0) + 1) % EV_REKLAMLARI.length);
+    oturumYaz();
+    var e = EV_REKLAMLARI[sira];
+    var y = function (o) { return (o && (o[dil] || o.en)) || ''; };
+    return { id: e.id, durum: e.durum, tur: e.tur, tema: e.tema, reklamveren: e.reklamveren, logo: e.logo, baglanti: e.baglanti,
+      utmKampanya: e.utmKampanya, baslik: y(e.baslik), metin: y(e.metin), dugme: y(EV_METIN.dugme), ev: true };
+  }
+
   function calistir(veri) {
     veri = veri || {};
     var ayar = veri.ayarlar || {};
@@ -448,6 +480,7 @@
     });
     if (ayar.kapali && !MOD_ALANLAR) { Object.keys(konumlar).forEach(function (id) { if (konumlar[id].className === 'nr-bant') konumlar[id].remove(); }); return; }
     var herhangi = false;
+    var evGosterildi = false;
 
     sayfaAlanlari.concat(ozelAlanlar).forEach(function (alan) {
       var aa = alanAyar[alan.id] || {};
@@ -464,13 +497,19 @@
         return true;
       }) : [];
       var k = sec(adaylar, kullanilan);
+      var evAyar = ayar;
+      if (!k && acik && alan.konum === 'alt' && !evGosterildi) {
+        k = evSec(ayar);
+        if (k) { evGosterildi = true; evAyar = Object.assign({}, ayar, { etiket: EV_METIN.etiket }); }
+      }
       var bos = aa.bos || (VARSAYILAN_DAVET[alan.id] && !veri.alanlar ? 'davet' : (ayar.bosAlan || 'gizle'));
       if (alan.sayfa === '*' && bos === 'davet') bos = 'gizle';
       var icerik = null;
       if (k) {
         kullanilan[k.id] = 1;
         var surum = k.gorselB && k.tur === 'gorsel' ? (Math.random() < 0.5 ? 'a' : 'b') : 'a';
-        icerik = kreatif(k, alan, ayar, surum);
+        icerik = kreatif(k, alan, evAyar, surum);
+        if (k.ev) icerik.classList.add('nr-ev');
         izle(icerik, k, alan, surum);
       } else if (acik && bos === 'davet') {
         icerik = davet(alan, ayar);
