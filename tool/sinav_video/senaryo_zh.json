@@ -2052,8 +2052,8 @@
    "tur": "ekran",
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "21,000+题\n答案有理有据",
-   "metin": "两万一千多道题，每个答案都附有理由和依据条文。",
+   "manset": "25.000+ 题\n附解析的答案",
+   "metin": "超过两万五千道题,每个答案都附有解析和依据条文。",
    "isaretler": [
     {
      "kutu": [
@@ -2062,7 +2062,7 @@
       374,
       600
      ],
-     "kelime": "理由",
+     "kelime": "解析",
      "yazi": "附依据条文",
      "kutu_pc": [
       208,
@@ -2072,7 +2072,7 @@
      ]
     }
    ],
-   "_kaynak": "bfac908f59"
+   "_kaynak": "6274216abd"
   },
   {
    "id": "klk_hata",
@@ -2150,42 +2150,42 @@
   {
    "id": "klk_kapanis",
    "tur": "kapanis",
-   "baslik": "做好履职准备。",
+   "baslik": "为你的职责做好准备。",
    "maddeler": [
     "免费下载",
     "无需账号",
     "离线可用"
    ],
-   "metin": "就在 Netice Sınav 里，免费使用：Netice Kolluk。",
-   "_kaynak": "528380455a"
+   "metin": "Netice Kolluk:手机和电脑都能用,完全免费。",
+   "_kaynak": "31173ebdb5"
   }
  ],
  "kolluk": [
   {
    "id": "kl_kapak",
    "tur": "kapak",
-   "baslik": "执法相关的一切，一站搞定",
-   "rozet": "21,000+题",
+   "baslik": "所有与执法相关的内容,一站搞定",
+   "rozet": "25.000+ 题",
    "maddeler": [
     "警察",
     "宪兵",
     "海岸警卫",
-    "夜间巡逻员",
+    "巡守员",
     "私人保安",
-    "军职人员",
-    "海关保护",
-    "狱政保护"
+    "军事人员",
+    "海关缉私",
+    "监狱管理"
    ],
-   "metin": "Netice Kolluk 专为警察、宪兵、海岸警卫、夜间巡逻员、私人保安、军职人员、海关保护和狱政保护人员打造。考生备考，在岗人员备战一线。和执法相关的一切，一站搞定。",
-   "_kaynak": "d0ba97a5a0"
+   "metin": "Netice Kolluk 专为警察、宪兵、海岸警卫、巡守员、私人保安、军事人员、海关缉私和监狱管理人员打造。考生备战考试,在职人员准备实战。所有与执法相关的内容,一站搞定。",
+   "_kaynak": "dae19871f2"
   },
   {
    "id": "kl_basla",
    "tur": "ekran",
    "ekran": "tel_96_netice_kolluk",
    "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "菜单里的独立板块",
-   "metin": "点一下菜单最上方的 Netice Kolluk 卡片。在“开始”页签里，Netice Kolluk 学院会迎接你，并给出本板块的概览：九十二个法规主题、两万一千多道题、七千三百多张知识卡片，还有官方原文。每次新增内容，数字都会自动增加。",
+   "baslik": "学院标签",
+   "metin": "Netice Kolluk 现在是独立的应用,手机、平板和电脑都能用。点下方的“学院”标签。在“开始”页面,Netice Kolluk 学院会迎接你,并给你一份概览:九十二个 mevzuat 主题,超过两万五千道题,超过七千三百条知识卡片,还有官方文本。这些数字会随着新内容的加入自动增长。",
    "isaretler": [
     {
      "kutu": [
@@ -2195,7 +2195,7 @@
       480
      ],
      "kelime": "概览",
-     "yazi": "板块概览",
+     "yazi": "章节概览",
      "kutu_pc": [
       210,
       126,
@@ -2204,7 +2204,7 @@
      ]
     }
    ],
-   "_kaynak": "8bdc7789dc"
+   "_kaynak": "a4d992bc96"
   },
   {
    "id": "kl_yol",
@@ -2393,8 +2393,8 @@
    "tur": "ekran",
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
-   "baslik": "题库与附理由的答案",
-   "metin": "两万一千多道基于虚构案例的题目。每个答案都有理由和依据条文。综合测试、五十题模拟考试、法律编号测试，还有针对岗位的模拟，都在等你。",
+   "baslik": "题库与附解析的答案",
+   "metin": "超过两万五千道基于虚构情境的题目。每个答案都有解析和依据条文。综合测试、五十题的模拟考试、法律编号测试,还有针对你职务的专项模拟,都在等你。",
    "isaretler": [
     {
      "kutu": [
@@ -2404,7 +2404,7 @@
       600
      ],
      "kelime": "模拟考试",
-     "yazi": "50题，60分钟",
+     "yazi": "50题,60分钟",
      "kutu_pc": [
       208,
       126,
@@ -2413,7 +2413,7 @@
      ]
     }
    ],
-   "_kaynak": "2f26b633a9"
+   "_kaynak": "9c9645cebf"
   },
   {
    "id": "kl_sozluk",
@@ -2483,14 +2483,14 @@
   {
    "id": "kl_kapanis",
    "tur": "kapanis",
-   "baslik": "做好履职准备。",
+   "baslik": "为你的职责做好准备。",
    "maddeler": [
     "免费下载",
     "无需账号",
     "离线可用"
    ],
-   "metin": "Netice Kolluk 就在 Netice Sınav 应用里，而且免费。内容依据官方原文；要办理具体事务，请以最新文本为准。祝你履职顺利。",
-   "_kaynak": "e1f0a67ef7"
+   "metin": "Netice Kolluk 免费,手机、平板和电脑都能用。内容依据官方文本;办理具体事务时,请查看最新文本。祝你工作顺利。",
+   "_kaynak": "fda09b0e7c"
   }
  ]
 }

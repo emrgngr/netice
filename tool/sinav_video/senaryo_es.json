@@ -2052,8 +2052,8 @@
    "tur": "ekran",
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "21.000+ PREGUNTAS\nRESPUESTA JUSTIFICADA",
-   "metin": "Más de veintiún mil preguntas; cada respuesta con su justificación y su artículo de respaldo.",
+   "manset": "MÁS DE 25.000 PREGUNTAS\nRESPUESTAS JUSTIFICADAS",
+   "metin": "Más de veinticinco mil preguntas, cada respuesta con su justificación y el artículo en que se basa.",
    "isaretler": [
     {
      "kutu": [
@@ -2063,7 +2063,7 @@
       600
      ],
      "kelime": "justificación",
-     "yazi": "Con artículo de respaldo",
+     "yazi": "Con el artículo de respaldo",
      "kutu_pc": [
       208,
       126,
@@ -2072,7 +2072,7 @@
      ]
     }
    ],
-   "_kaynak": "bfac908f59"
+   "_kaynak": "6274216abd"
   },
   {
    "id": "klk_hata",
@@ -2150,42 +2150,42 @@
   {
    "id": "klk_kapanis",
    "tur": "kapanis",
-   "baslik": "Prepárate para tu cargo.",
+   "baslik": "Prepárate para tu labor.",
    "maddeler": [
     "Descarga gratis",
-    "Sin necesidad de cuenta",
+    "No necesitas cuenta",
     "Funciona sin internet"
    ],
-   "metin": "Dentro de Netice Sınav, gratis: Netice Kolluk.",
-   "_kaynak": "528380455a"
+   "metin": "Netice Kolluk: en el teléfono y en la computadora, gratis.",
+   "_kaynak": "31173ebdb5"
   }
  ],
  "kolluk": [
   {
    "id": "kl_kapak",
    "tur": "kapak",
-   "baslik": "Todo lo del ámbito policial en un solo lugar",
-   "rozet": "21.000+ PREGUNTAS",
+   "baslik": "Todo para las fuerzas del orden en un solo lugar",
+   "rozet": "MÁS DE 25.000 PREGUNTAS",
    "maddeler": [
     "Policía",
     "Gendarmería",
-    "Guardacostas",
-    "Vigilante",
+    "Guardia costera",
+    "Vigilante de barrio",
     "Seguridad privada",
     "Personal militar",
     "Guardia aduanera",
     "Custodia penitenciaria"
    ],
-   "metin": "Netice Kolluk está hecho para policía, gendarmería, guardacostas, vigilantes, seguridad privada, personal militar, guardia aduanera y custodia penitenciaria. Los aspirantes se preparan para el examen y el personal en servicio, para el trabajo de campo. Todo lo que le interesa a las fuerzas del orden, en un solo lugar.",
-   "_kaynak": "d0ba97a5a0"
+   "metin": "Netice Kolluk está hecha para policía, gendarmería, guardia costera, vigilantes de barrio, seguridad privada, personal militar, guardia aduanera y custodios de prisiones. Los aspirantes se preparan para el examen y el personal en servicio, para el trabajo en campo. Todo lo que le interesa a las fuerzas del orden, en un solo lugar.",
+   "_kaynak": "dae19871f2"
   },
   {
    "id": "kl_basla",
    "tur": "ekran",
    "ekran": "tel_96_netice_kolluk",
    "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "Una sección aparte en el menú",
-   "metin": "Toca la tarjeta Netice Kolluk, en la parte superior del menú. En la pestaña \"Başla\", Netice Kolluk Akademi te da la bienvenida y te muestra el resumen de la sección: noventa y dos temas de mevzuat, más de veintiún mil preguntas, más de siete mil trescientos hap bilgi, o datos clave, y textos oficiales. Las cifras aumentan solas a medida que se agrega contenido nuevo.",
+   "baslik": "Pestaña Academia",
+   "metin": "Netice Kolluk ahora es una aplicación independiente: en el teléfono, la tableta y la computadora. Toca la pestaña Academia, abajo. En la sección Inicio, Netice Kolluk Academia te da la bienvenida y te muestra el resumen: noventa y dos temas de mevzuat, más de veinticinco mil preguntas, más de siete mil trescientos hap bilgi y textos oficiales. Las cifras crecen solas conforme se agrega contenido nuevo.",
    "isaretler": [
     {
      "kutu": [
@@ -2194,7 +2194,7 @@
       374,
       480
      ],
-     "kelime": "el resumen de la sección",
+     "kelime": "el resumen",
      "yazi": "Resumen de la sección",
      "kutu_pc": [
       210,
@@ -2204,7 +2204,7 @@
      ]
     }
    ],
-   "_kaynak": "8bdc7789dc"
+   "_kaynak": "a4d992bc96"
   },
   {
    "id": "kl_yol",
@@ -2394,7 +2394,7 @@
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
    "baslik": "Banco de preguntas y respuestas justificadas",
-   "metin": "Más de veintiún mil preguntas basadas en casos ficticios. Cada respuesta tiene su justificación y su artículo de respaldo. Te esperan un test mixto, un simulacro de cincuenta preguntas, un test de números de ley y un simulacro propio de tu cargo.",
+   "metin": "Más de veinticinco mil preguntas basadas en casos ficticios. Cada respuesta incluye justificación y el artículo en que se basa. Te esperan test mixto, simulacro de cincuenta preguntas, test por número de ley y simulacro específico para tu cargo.",
    "isaretler": [
     {
      "kutu": [
@@ -2403,7 +2403,7 @@
       374,
       600
      ],
-     "kelime": "simulacro",
+     "kelime": "simulacro de cincuenta preguntas",
      "yazi": "50 preguntas, 60 minutos",
      "kutu_pc": [
       208,
@@ -2413,7 +2413,7 @@
      ]
     }
    ],
-   "_kaynak": "2f26b633a9"
+   "_kaynak": "9c9645cebf"
   },
   {
    "id": "kl_sozluk",
@@ -2483,14 +2483,14 @@
   {
    "id": "kl_kapanis",
    "tur": "kapanis",
-   "baslik": "Prepárate para tu cargo.",
+   "baslik": "Prepárate para tu labor.",
    "maddeler": [
     "Descarga gratis",
-    "Sin necesidad de cuenta",
+    "No necesitas cuenta",
     "Funciona sin internet"
    ],
-   "metin": "Netice Kolluk está dentro de la app Netice Sınav y es gratis. La información se basa en el texto oficial; para trámites definitivos, consulta el texto vigente. Éxitos en tu cargo.",
-   "_kaynak": "e1f0a67ef7"
+   "metin": "Netice Kolluk es gratis; en el teléfono, la tableta y la computadora. La información se basa en textos oficiales; para trámites definitivos, consulta el texto vigente. Mucho éxito en tu labor.",
+   "_kaynak": "fda09b0e7c"
   }
  ]
 }
