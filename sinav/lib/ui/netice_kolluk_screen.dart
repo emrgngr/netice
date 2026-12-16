@@ -182,6 +182,7 @@ class _Basla extends StatelessWidget {
       SCard(
         key: const ValueKey('netice-kolluk-hero'),
         gradient: heroGradient(c),
+        art: 'akademi',
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Row(children: [
             const KollukLogo(size: 72),

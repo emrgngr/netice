@@ -227,11 +227,17 @@ jobs:
           gh release download kilavuz-pdf -D build/site/kilavuz --clobber 2>/dev/null || echo "Henüz kılavuz sürümü yok; bağlantılar GitHub sürümüne gider."
           # Netice Sınav kılavuzu (Netice Kolluk bölümü dahil, 15 dil) ve ilk sayfadan kapak görseli.
           gh release download sinav-rehber -p 'Netice_Sinav_Kilavuzu_*.pdf' -D build/site/kilavuz --clobber 2>/dev/null || echo "Netice Sınav kılavuzu indirilemedi; bağlantılar GitHub sürümüne gider."
+          gh release download sinav-rehber -p 'Netice_Kolluk_Kilavuzu_*.pdf' -D build/site/kilavuz --clobber 2>/dev/null || echo "Netice Kolluk kılavuzu indirilemedi; bağlantılar GitHub sürümüne gider."
           command -v pdftoppm >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null || true
           for f in build/site/kilavuz/Netice_Sinav_Kilavuzu_*.pdf; do
             [ -e "$f" ] || continue
             d=$(basename "$f" .pdf); d=${d##*_}
             pdftoppm -f 1 -l 1 -jpeg -jpegopt quality=82 -scale-to 700 -singlefile "$f" "build/site/kilavuz/sinav_kapak_$d" || true
+          done
+          for f in build/site/kilavuz/Netice_Kolluk_Kilavuzu_*.pdf; do
+            [ -e "$f" ] || continue
+            d=$(basename "$f" .pdf); d=${d##*_}
+            pdftoppm -f 1 -l 1 -jpeg -jpegopt quality=82 -scale-to 700 -singlefile "$f" "build/site/kilavuz/kolluk_kapak_$d" || true
           done
           ls -la build/site/kilavuz
 
@@ -247,6 +253,10 @@ jobs:
       # Google AdSense kodu her sayfanın <head> bölümünde olmalı (çeviriler dahil).
       - name: AdSense kodu her sayfada
         run: python3 tool/site/adsense.py build/site
+
+      # Sitenin kendi reklam alanları (reklam.js; yönetim paneli /yonetim/reklam.html).
+      - name: Site reklam alanları her sayfada
+        run: python3 tool/site/site_reklam.py build/site
 
       - name: Türkçe bilgisayar videosu (yüksek kaliteli sürüm varsa)
         run: |

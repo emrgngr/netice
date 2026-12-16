@@ -210,7 +210,7 @@ class Progress extends ChangeNotifier {
   bool splashSound = true;
 
   /// Açılış sesi çeşidi: enerjik (varsayılan), sinematik, piyano, kristal, enerjik, klasik.
-  String splashTune = 'enerjik';
+  String splashTune = AppFlavor.kolluk ? 'sinematik' : 'enerjik';
 
   /// Süreli testlerde süre uyarıları (TimeAlerts): açık/kapalı, ses, titreşim,
   /// melodi teması, ses düzeyi, ara uyarılar (kalan sn), yarı süre, son
@@ -1008,7 +1008,7 @@ class Progress extends ChangeNotifier {
       ]);
     splashSound = m['splashSound'] != false;
     // Eski sürümlerin kaydettiği varsayılan okunmaz (anahtar değişti): herkes Enerjik ile başlar.
-    splashTune = splashTunes.contains(m['splashTune3']) ? m['splashTune3'] as String : 'enerjik';
+    splashTune = splashTunes.contains(m['splashTune3']) ? m['splashTune3'] as String : (AppFlavor.kolluk ? 'sinematik' : 'enerjik');
     final ta = m['timeAlert'] is Map ? m['timeAlert'] as Map : const {};
     timeAlertOn = ta['on'] != false;
     timeAlertSound = ta['sound'] != false;

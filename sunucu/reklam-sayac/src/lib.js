@@ -75,6 +75,7 @@ const clean = (v, max) =>
 /**
  * Formdan gelen başvuruyu doğrular.
  * Biçim: {"ad":"…","firma":"…","telefon":"…","eposta":"…","mesaj":"…","alan":"home/card","dil":"tr","ulke":"TR"}
+ * Web sitesinin "Reklam verin" formu alanı "<alan kimliği>/site" olarak yollar (ör. index_ust/site).
  * Ad ve mesaj zorunlu; telefon ya da e-postadan en az biri gerekir.
  * "web" alanı (görünmez tuzak) doluysa istek yok sayılır.
  */
@@ -87,7 +88,7 @@ export function parseApplication(body) {
     telefon: clean(body.telefon, BASVURU_LIMITS.telefon),
     eposta: clean(body.eposta, BASVURU_LIMITS.eposta).toLowerCase(),
     mesaj: clean(body.mesaj, BASVURU_LIMITS.mesaj),
-    alan: /^[a-z_]{2,20}\/(card|banner)$/.test(String(body.alan ?? "")) ? String(body.alan) : "",
+    alan: /^[a-z0-9_-]{2,40}\/(card|banner|site)$/.test(String(body.alan ?? "")) ? String(body.alan) : "",
     dil: /^[a-z]{2}$/.test(String(body.dil ?? "")) ? String(body.dil) : "",
     ulke: /^[A-Z]{2}$/.test(String(body.ulke ?? "")) ? String(body.ulke) : "",
   };

@@ -575,6 +575,7 @@ class _SartListesi extends StatelessWidget {
       builder: (context, _) => PageBody(max: 1000, children: [
         SCard(
           gradient: heroGradient(c),
+          art: 'sartlar',
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(tr('Kolluk sınavları rehberi'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 20)),
             const SizedBox(height: 6),
@@ -646,7 +647,7 @@ class _BeyazDugme extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => FilledButton.icon(
-        style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: const Color(0xFF0B3D2E)),
+        style: FilledButton.styleFrom(backgroundColor: Colors.white, foregroundColor: context.c.hero2),
         onPressed: onTap,
         icon: Icon(icon, size: 18),
         label: Text(text, style: const TextStyle(fontWeight: FontWeight.w800)),
@@ -754,6 +755,7 @@ class _UygunlukState extends State<_Uygunluk> {
     return PageBody(max: 900, children: [
       SCard(
         gradient: heroGradient(c),
+        art: 'uygun',
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
           Text(tr('Uygun muyum?'), style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 20)),
           const SizedBox(height: 6),
@@ -918,6 +920,7 @@ class KollukSartScreen extends StatelessWidget {
           return PageBody(max: 900, children: [
             SCard(
               gradient: heroGradient(c),
+              art: 'sartlar',
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 if (sart?.meslekIci ?? false)
                   Container(
