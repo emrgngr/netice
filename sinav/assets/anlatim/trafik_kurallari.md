@@ -281,11 +281,11 @@ Işıkta ve trafik nedeniyle durmak (A, B) trafiğin gereği olan **zorunlu duru
 
 - **Yakını gösteren (kısa) far:** Gece karşı yönden araç gelirken, öndeki aracı yakından izlerken ve aydınlatılmış yerleşim yeri içinde kullanılır. Karşıdaki sürücünün gözünün kamaşması önlenir.
 - **Uzağı gösteren (uzun) far:** Aydınlatılmamış yollarda, karşıdan araç gelmediğinde ve önde yakın araç yokken kullanılır.
-- **Tünel:** Tünel aydınlatılmış olsa bile **yakını gösteren farlar** yakılır; gözün karanlığa uyumu ve diğer sürücülerce görülme bunu gerektirir.
+- **Tünel:** Yeterince aydınlatılmış tünelde **yakını gösteren farlar** yakılır. **Yeterince aydınlatılmamış** tünele girerken ise **uzağı gösteren farlar** yakılır; karşı yönden araç gelince yakını gösteren farlara geçilir (Karayolları Trafik Yönetmeliği m. 127).
 - **Sis farı ve sis lambası:** Yalnızca görüşü önemli ölçüde azaltan **sis, kar ve yoğun yağışta** kullanılır. Açık havada kullanılan arka sis lambası, arkadaki sürücünün gözünü alır ve fren lambasıyla karıştırılabilir.
 - **Dörtlü ikaz (flaşör):** Arıza, kaza ya da ani tehlike durumunda diğer sürücüleri uyarmak için kullanılır; "her yere park etme izni" değildir.
 
-**Sınav ipucu:** Işık kullanımı sorularında tünelde aydınlatma olsa bile kısa farın yakıldığını, sis lambasının yalnız görüşü azaltan koşullarda kullanıldığını hatırlayın.
+**Sınav ipucu:** Işık kullanımı sorularında tünelde aydınlatma yeterliyse kısa, yetersizse uzun farın yakıldığını, sis lambasının yalnız görüşü azaltan koşullarda kullanıldığını hatırlayın.
 
 ## 12. Emniyet Kemeri, Cep Telefonu ve Alkol
 
@@ -293,7 +293,7 @@ Işıkta ve trafik nedeniyle durmak (A, B) trafiğin gereği olan **zorunlu duru
 
 **Cep telefonu:** Araç kullanırken cep telefonunu elde tutarak konuşmak, mesaj yazmak, internete bakmak yasaktır. Telefon ancak **eller serbest** donanımıyla (kulaklık, araç bağlantı sistemi) kullanılabilir. Ancak eller serbest konuşma da dikkati böler; uzun ve yoğun konuşmalardan kaçınmak gerekir.
 
-**Alkol:** KTK m. 48 ve yönetmelik uyarınca **hususi otomobil** sürücüleri için yasal sınır **0,50 promil**dir. Ticari araç, kamu hizmeti, yolcu ve yük taşıma gibi diğer araç sürücüleri için kurallar çok daha sıkıdır ve bu sürücülerin alkollü araç kullanması yasaktır. Alkol; tepki süresini uzatır, görüş alanını daraltır (tünel görüşü), mesafe ve hız tahminini bozar ve sürücüde sahte bir özgüven yaratır. Uyuşturucu veya uyarıcı madde etkisi altında araç kullanmak ise kesinlikle yasaktır ve ağır yaptırımlara bağlanmıştır. Bazı ilaçlar da uyku hâli yapabilir; prospektüsünde "araç kullanmayınız" uyarısı bulunan ilaçlarda bu uyarıya uyulmalıdır.
+**Alkol:** KTK m. 48 ve yönetmelik uyarınca **hususi otomobil** sürücüleri için yasal sınır **0,50 promil**dir. Hususi otomobil dışındaki **diğer araç sürücüleri** için sınır **0,20 promil**dir; bu değerin üstünde araç sürmek yasaktır (Karayolları Trafik Yönetmeliği m. 97). Aday sürücüler için de araç cinsine bakılmaksızın 0,20 promil sınırı uygulanır. Alkol; tepki süresini uzatır, görüş alanını daraltır (tünel görüşü), mesafe ve hız tahminini bozar ve sürücüde sahte bir özgüven yaratır. Uyuşturucu veya uyarıcı madde etkisi altında araç kullanmak ise kesinlikle yasaktır ve ağır yaptırımlara bağlanmıştır. Bazı ilaçlar da uyku hâli yapabilir; prospektüsünde "araç kullanmayınız" uyarısı bulunan ilaçlarda bu uyarıya uyulmalıdır.
 
 :::dikkat Sık yapılan hata
 "Arka koltukta kemer takmak zorunlu değildir" yargısı **yanlıştır**: Kemer bulunan her koltukta kemer takılır. Aynı şekilde "0,50 promil sınırı tüm sürücüler için geçerlidir" yargısı da yanlıştır; bu sınır **hususi otomobil** sürücüleri içindir. Sınavda "herkes", "her zaman", "hiçbir koşulda" gibi kesin ifadeler taşıyan şıklara dikkat edin.
@@ -420,10 +420,10 @@ Görev hâlinde ışıklı ve sesli işaret kullanan araç **geçiş üstünlü�
 | Sola dönüş | Karşıdan düz gelene yol ver |
 | Dar eğimli yol | İnen araç yol verir |
 | Kaldırımsız yolda yaya | Yolun en solundan, trafiğe karşı |
-| Alkol (hususi otomobil) | 0,50 promil; diğer sürücüler için daha sıkı |
+| Alkol | Hususi otomobil 0,50 promil; diğer araçlar ve aday sürücü 0,20 promil |
 | Aday sürücülük | 2 yıl |
 | Otoyolda çıkış kaçırılırsa | Sonraki çıkış; geri gitmek yasak |
-| Tünel | Aydınlatılmış olsa da kısa far |
+| Tünel | Aydınlatılmışsa kısa far; yeterince aydınlatılmamışsa uzun far (karşılaşmada kısa) |
 | Arıza | Dörtlü ikaz + önde ve arkada reflektör |
 
 :::akilda Akılda kalsın
