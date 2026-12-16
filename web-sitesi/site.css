@@ -769,6 +769,11 @@ footer .f-site-acik { color: var(--band-fg); font-size: .85rem; line-height: 1.3
 footer .f-diger + .f-alt { margin-top: 18px; }
 @media (max-width: 560px) { footer .f-diger-liste, footer .f-site { width: 100%; } }
 
+/* NETİCE marka işareti (™, tescil gelince ®): tool/site/marka.py ekler */
+.marka-isaret { font-size: .62em; font-weight: 700; line-height: 1; vertical-align: super; margin-left: 1px; letter-spacing: 0; }
+.brand .marka-isaret { align-self: flex-start; font-size: .72rem; margin: 2px 0 0 -8px; opacity: .9; }
+footer .f-alt { flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; }
+.f-alt .f-marka { opacity: .75; font-size: .92em; }
 /* Sınav listeleri (tool/site/sinav_listesi.py üretir: sinav.html, netice-kolluk.html). */
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .sl { display: grid; gap: 30px; }

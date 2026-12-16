@@ -35,9 +35,9 @@ For a system AX = B with n unknowns:
 
 | Condition | Result |
 |---|---|
-| rank(A) = rank([A|B]) = n | unique solution |
-| rank(A) = rank([A|B]) = r < n | infinitely many solutions, n − r free parameters |
-| rank(A) ≠ rank([A|B]) | no solution (inconsistent) |
+| rank(A) = rank([A∣B]) = n | unique solution |
+| rank(A) = rank([A∣B]) = r < n | infinitely many solutions, n − r free parameters |
+| rank(A) ≠ rank([A∣B]) | no solution (inconsistent) |
 
 A homogeneous system AX = 0 is always consistent; it has a non-trivial solution exactly when det(A) = 0 (for a square A).
 
@@ -303,7 +303,7 @@ Exam tip: In NAT numerical-methods questions, carry at least four decimals throu
 | Topic | Formula or rule | Typical trap |
 |---|---|---|
 | Eigenvalues | sum = trace, product = det | reading diagonal of a non-triangular matrix |
-| Systems | compare rank(A) and rank([A|B]) | forgetting the augmented matrix |
+| Systems | compare rank(A) and rank([A∣B]) | forgetting the augmented matrix |
 | Maxima/minima | f′ = 0, then f″ or rt − s² | ignoring endpoints |
 | Linear ODE | IF = e^(∫P dx) | not dividing by the coefficient of y′ first |
 | 2nd-order ODE | auxiliary equation roots | wrong form for repeated roots |
@@ -314,7 +314,7 @@ Exam tip: In NAT numerical-methods questions, carry at least four decimals throu
 
 :::akilda Key takeaways
 - Trace and determinant are the quickest checks for any eigenvalue answer.
-- Consistency of AX = B depends on rank(A) and rank([A|B]); free parameters = unknowns − rank.
+- Consistency of AX = B depends on rank(A) and rank([A∣B]); free parameters = unknowns − rank.
 - On a closed interval, compare critical points and endpoints.
 - Constant-coefficient ODEs reduce to the roots of the auxiliary equation; repeated roots need the extra factor x.
 - B² − 4AC decides whether a PDE is elliptic, parabolic or hyperbolic.

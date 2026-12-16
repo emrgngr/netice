@@ -87,6 +87,17 @@ for ad, dosya in [('J', '400Regular'), ('J5', '500Medium'), ('J6', '600SemiBold'
         yol = os.path.join(KOK, 'assets', 'fonts', f'PlusJakartaSans_{dosya}.ttf')
     pdfmetrics.registerFont(TTFont(ad, yol))
 pdfmetrics.registerFontFamily('J', normal='J', bold='J7', italic='J', boldItalic='J7')
+# NETİCE marka işareti (başvuru sürdüğü için ™; tescil gelince '®'). Her dilde çizilebilsin diye Latin yazı tipi.
+MARKA = '™'
+pdfmetrics.registerFont(TTFont('MK', os.path.join(KOK, 'assets', 'fonts', 'PlusJakartaSans_800ExtraBold.ttf')))
+
+
+def marka(c, x, y, ad, font, boy):
+    """(x, y)'den başlayan marka adının sağ üstüne küçük ™ koyar."""
+    c.saveState()
+    c.setFont('MK', boy * 0.42)
+    c.drawString(x + pdfmetrics.stringWidth(ad, font, boy) + boy * 0.05, y + boy * 0.42, MARKA)
+    c.restoreState()
 
 W, H = A4
 M = 40  # kenar boşluğu
@@ -614,6 +625,7 @@ def kapak(c):
     c.setFillColor(white)
     c.setFont('J8', 22)
     yaz(c, M + 80, H - 116, 'Netice')
+    marka(c, M + 80, H - 116, 'Netice', 'J8', 22)
 
     # Slogan ve kısa tanıtım
     y = H - 175

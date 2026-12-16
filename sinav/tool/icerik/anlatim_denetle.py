@@ -24,7 +24,8 @@ DIL |= {sid for sid in (os.path.basename(p)[:-5] for p in glob.glob(os.path.join
 KISA = {'motor', 'trafik', 'trafik_adabi', 'ilkyardim'}
 
 topics = {}
-for p in glob.glob(os.path.join(ROOT, 'content', 'kaynak', '*.json')):
+# content/yeni/*.json: henüz derse eklenmemiş konu dosyaları (tek konulu ders biçimi, bkz. KONU_HARITASI_BRIEF.md)
+for p in glob.glob(os.path.join(ROOT, 'content', 'kaynak', '*.json')) + glob.glob(os.path.join(ROOT, 'content', 'yeni', '*.json')):
     d = json.load(open(p, encoding='utf-8'))
     for t in d['topics']:
         topics[t['id']] = d['id']

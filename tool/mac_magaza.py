@@ -27,7 +27,7 @@ SHOTS = 'tool/magaza/mac-app-store'
 TR = {
     'promotionalText': 'Taranmış optik formları toplu okuyun; puan, analiz ve karneler saniyeler içinde hazır. Soru bankası ve kitapçık oluşturucu dahil. Kayıt gerekmez.',
     'keywords': 'form,quiz,öğretmen,karne,test,kitapçık,soru,bankası,analiz,net,puan,lgs,yks,omr,ölçme,değerlendirme',
-    'description': """Netice, okullar, dershaneler, kurslar, meslek yüksekokulları, üniversiteler, polis ve askerî okullar için hazırlanmış optik okuma ve sınav analizi programıdır. iPhone ve iPad'deki Netice'nin bütün gücü, şimdi Mac'in büyük ekranında.
+    'description': """Netice™, okullar, dershaneler, kurslar, meslek yüksekokulları, üniversiteler, polis ve askerî okullar için hazırlanmış optik okuma ve sınav analizi programıdır. iPhone ve iPad'deki Netice'nin bütün gücü, şimdi Mac'in büyük ekranında.
 
 Kayıt gerekmez, verileriniz Mac'inizde kalır.
 
@@ -72,7 +72,7 @@ Sorularınız için: info@neticeoptik.com""",
 EN = {
     'promotionalText': 'Read scanned answer sheets in bulk; scores, analysis and report cards in seconds. Question bank and test builder included. No sign-up needed.',
     'keywords': 'grader,grading,quiz,teacher,bubble,sheet,answer,test,maker,mark,school,report,card,question,bank',
-    'description': """Netice is an answer sheet scanning and exam analysis program for schools, tutoring centres, courses, colleges, universities and academies. Everything Netice does on iPhone and iPad, now on the big screen of your Mac.
+    'description': """Netice™ is an answer sheet scanning and exam analysis program for schools, tutoring centres, courses, colleges, universities and academies. Everything Netice does on iPhone and iPad, now on the big screen of your Mac.
 
 No sign-up needed. Your data stays on your Mac.
 

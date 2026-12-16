@@ -7,6 +7,7 @@ import '../core/flavor.dart';
 import '../l10n/l10n.dart';
 import 'kolluk_logo.dart' show kollukAltin, kollukAltinKoyu;
 import 'splash_scene.dart' show SplashBeat;
+import 'brand_mark.dart';
 
 /// Netice Kolluk açılışı ("Işık"), sinema filmi logosu tarzında, açılış
 /// sesiyle eş zamanlı (kullanıcı isteği 2026-12-16 16:48 TSİ):
@@ -58,7 +59,7 @@ class KollukSplashScene extends StatelessWidget {
               // "Netice" büyükten küçülerek oturur.
               Opacity(
                 opacity: word,
-                child: Transform.scale(scale: 1 + .35 * (1 - word), child: Text('Netice', style: nStyle)),
+                child: Transform.scale(scale: 1 + .35 * (1 - word), child: BrandText('Netice', style: nStyle)),
               ),
               SizedBox(height: nSize * .12),
               // KOLLUK: N'nin altından başlar, "Netice" genişliğine oturur;

@@ -4,7 +4,18 @@ import 'tarih.g.dart';
 import 'cografya.g.dart';
 import 'vatandaslik.g.dart';
 import 'turkce.g.dart';
+import 'lgs_turkce.g.dart';
 import 'matematik.g.dart';
+import 'lgs_matematik.g.dart';
+import 'matematik_5.g.dart';
+import 'fen_5.g.dart';
+import 'sosyal_5.g.dart';
+import 'turkce_5.g.dart';
+import 'matematik_6.g.dart';
+import 'turkce_6.g.dart';
+import 'fen_6.g.dart';
+import 'sosyal_6.g.dart';
+import 'matematik_ayt.g.dart';
 import 'edebiyat.g.dart';
 import 'fizik.g.dart';
 import 'kimya.g.dart';
@@ -202,7 +213,18 @@ const allSubjects = <Subject>[
   subject_cografya,
   subject_vatandaslik,
   subject_turkce,
+  subject_lgs_turkce,
   subject_matematik,
+  subject_lgs_matematik,
+  subject_matematik_5,
+  subject_fen_5,
+  subject_sosyal_5,
+  subject_turkce_5,
+  subject_matematik_6,
+  subject_turkce_6,
+  subject_fen_6,
+  subject_sosyal_6,
+  subject_matematik_ayt,
   subject_edebiyat,
   subject_fizik,
   subject_kimya,
