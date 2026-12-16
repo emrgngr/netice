@@ -13,6 +13,7 @@ import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'app_menu.dart';
 import 'hap_screen.dart';
+import 'kolluk_araclar.dart';
 import 'kolluk_basucu_screen.dart';
 import 'kolluk_duyuru_screen.dart';
 import 'kolluk_logo.dart';
@@ -69,6 +70,11 @@ class KollukAnaSayfa extends StatelessWidget {
         _Gorevim(rolId: rol.id, ad: p.nickname),
         const SizedBox(height: 14),
         const _HizliCevap(),
+        SectionTitle(tr('Saha araçları')),
+        TileGrid(phone: 1, wide: 3, minTile: 220, children: [
+          for (final (i, ad, aciklama, ac) in kollukSahaAraclari())
+            FeatureTile(icon: i, title: ad, text: aciklama, textLines: 2, onTap: () => ac(context)),
+        ]),
         SectionTitle(tr('Sahada en çok lazım olanlar')),
         TileGrid(phone: 2, wide: 4, minTile: 150, children: [
           for (final k in sahaKartlari.take(7))
@@ -111,6 +117,22 @@ class KollukAnaSayfa extends StatelessWidget {
           FeatureTile(icon: Icons.schedule_rounded, title: tr('Nöbet modu'), arrow: false, onTap: () => _push(context, const ShiftScreen())),
           FeatureTile(icon: Icons.military_tech_outlined, title: tr('Terfi takvimi'), arrow: false, onTap: () => _push(context, const PersonalDatesScreen())),
         ]),
+        const SizedBox(height: 14),
+        SCard(
+          key: const ValueKey('neden-netice-kolluk'),
+          onTap: () => NedenNeticeKollukScreen.open(context),
+          child: Row(children: [
+            Icon(Icons.workspace_premium_outlined, color: c.accInk),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Neden Netice Kolluk?'), style: TextStyle(fontWeight: FontWeight.w900, color: c.ink)),
+                Text(tr('Benzer uygulamalarla karşılaştır'), style: TextStyle(color: c.sub, fontSize: 12.5)),
+              ]),
+            ),
+            Icon(Icons.chevron_right_rounded, color: c.sub),
+          ]),
+        ),
         const SizedBox(height: 16),
         Text(tr('Bilgiler resmî metne dayanır; kesin işlem için bağlantıdaki güncel metne bakın. Netice Kolluk resmî bir kurumla bağlantılı değildir.'),
             style: TextStyle(color: c.mute, fontSize: 12, height: 1.4)),

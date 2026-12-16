@@ -61,6 +61,7 @@ import 'topic_screen.dart';
 import 'widgets.dart';
 import 'word_games_screen.dart';
 import 'kolluk_ana_sayfa.dart';
+import 'kolluk_araclar.dart';
 import 'notebook_screen.dart';
 import 'tests_screen.dart';
 import '../core/flavor.dart';
@@ -264,6 +265,7 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
     MenuGroup(Icons.local_police_rounded, tr('Sahada'), [
       MenuEntry(Icons.bolt_rounded, tr('Hızlı cevap ve kolluk rehberi'), tr('Soru yaz, dayanak maddesiyle kısa cevap al; internetsiz'), _to(const KollukRehberiScreen()),
           keywords: 'rehber hızlı cevap ara gözaltı arama ifade'),
+      for (final (i, ad, aciklama, ac) in kollukSahaAraclari()) MenuEntry(i, ad, aciklama, ac, keywords: 'araç hesap süre tutanak kontrol listesi'),
       MenuEntry(Icons.grid_view_rounded, tr('Saha kartları'), tr('Durdurma, yakalama, gözaltı, arama ve diğer durumlar'), _to(const KollukSahaKartlariScreen()),
           keywords: 'saha kartı durdurma yakalama gözaltı arama'),
       MenuEntry(Icons.hourglass_bottom_rounded, tr('Süreler ve sayılar'), tr('Gözaltı, itiraz, ruhsat, disiplin… bütün süreler'), _to(const KollukSureScreen()),
@@ -323,6 +325,8 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
       MenuEntry(Icons.local_fire_department_outlined, tr('Seri kartı'), tr('Serini paylaş'), (c) => ShareCardScreen.open(c, ShareKind.streak)),
     ]),
     MenuGroup(Icons.tune_rounded, tr('Ayarlar ve yardım'), [
+      MenuEntry(Icons.workspace_premium_outlined, tr('Neden Netice Kolluk?'), tr('Benzer uygulamalarla karşılaştırma'), NedenNeticeKollukScreen.open,
+          keywords: 'karşılaştır rakip fark'),
       MenuEntry(Icons.menu_book_outlined, tr('Kullanım kılavuzu'), tr('Bölüm bölüm anlatım, PDF ve sık sorulanlar'), (c) => HelpScreen.open(c), keywords: 'yardım kılavuz'),
       MenuEntry(Icons.play_circle_outline_rounded, tr('Video rehber'), tr('Her bölüm için sesli video'), (c) => HelpScreen.open(c, tab: 1), keywords: 'video'),
       MenuEntry(Icons.workspace_premium_outlined, tr('Netice Kolluk Pro'), tr('Reklamsız, daha çok yapay zekâ, stüdyo sesli podcast'), _to(const ProScreen()),

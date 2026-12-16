@@ -6,6 +6,7 @@ import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/progress.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
+import 'package:netice_sinav/ui/kolluk_araclar.dart';
 import 'package:netice_sinav/ui/onboarding_screen.dart';
 import 'package:netice_sinav/ui/shell.dart';
 import 'package:netice_sinav/ui/splash_screen.dart';
@@ -37,6 +38,7 @@ void main() {
         await tester.tap(find.text(tr('Başlayalım')));
         await tester.pump(const Duration(seconds: 1));
         await tester.tap(find.byKey(const ValueKey('ilk-gorev-polis')));
+        await tester.pump(const Duration(milliseconds: 500));
       });
       await shot(tester, app(_p(), night, const Shell()), tel, '../kolluk_uygulama/tel_02_ana_$m');
       await shot(tester, app(_p(), night, const Shell()), telUzun, '../kolluk_uygulama/tel_02b_ana_tam_$m');
@@ -45,6 +47,20 @@ void main() {
       }
       await shot(tester, app(_p(), night, const Shell()), pc, '../kolluk_uygulama/pc_02_ana_$m');
       await shot(tester, app(_p(), night, const Shell(initialTab: 1)), pc, '../kolluk_uygulama/pc_03_mevzuat_$m');
+    }
+    // Saha araçları ve karşılaştırma.
+    for (final night in [false, true]) {
+      final m = night ? 'gece' : 'gunduz';
+      await shot(tester, app(_p(), night, const KollukSureHesapScreen()), tel, '../kolluk_uygulama/tel_10_sure_$m');
+      await shot(tester, app(_p(), night, const KollukKontrolScreen()), tel, '../kolluk_uygulama/tel_11_kontrol_$m', then: () async {
+        await tester.tap(find.byKey(const ValueKey('kontrol-yakalama')));
+        await tester.pumpAndSettle();
+      });
+      await shot(tester, app(_p(), night, const KollukTutanakScreen()), tel, '../kolluk_uygulama/tel_12_tutanak_$m', then: () async {
+        await tester.tap(find.byKey(const ValueKey('tutanak-yakalama')));
+        await tester.pumpAndSettle();
+      });
+      await shot(tester, app(_p(), night, const NedenNeticeKollukScreen()), const Size(390, 1300), '../kolluk_uygulama/tel_13_neden_$m');
     }
     // Menü açık kalır; bu yüzden en sonda.
     for (final night in [false, true]) {
