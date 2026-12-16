@@ -14,9 +14,9 @@ import sys
 
 SITELER = [
     # (adres, logo, ad, kısa açıklama)
-    ('https://www.cooktatlihayat.com', 'img/diger/cooktatlihayat.svg', 'Cook Tatlı Hayat',
+    ('https://www.cooktatlihayat.com', 'img/diger/cooktatlihayat_yazi.png', 'Çook Tatlı Hayat',
      'Lezzetli tarifler ve tatlı fikirler'),
-    ('https://www.sepetmix.com', 'img/diger/sepetmix.svg', 'SepetMix',
+    ('https://www.sepetmix.com', 'img/diger/sepetmix_yazi.png', 'SepetMix',
      'Aradığınız ürünler tek sepette'),
 ]
 
@@ -26,8 +26,8 @@ BAS, SON = '<!-- diger-siteler -->', '<!-- /diger-siteler -->'
 def blok():
     kartlar = ''.join(
         f'<a class="f-site" href="{adres}/?utm_source=neticeoptik.com&amp;utm_medium=footer" target="_blank" rel="noopener">'
-        f'<img src="{logo}" alt="" width="40" height="40" loading="lazy">'
-        f'<div class="f-site-yazi"><div class="f-site-ad" translate="no">{ad}</div><div class="f-site-acik">{acik}</div></div></a>'
+        f'<span class="f-site-logo"><img src="{logo}" alt="{ad}" translate="no" height="34" loading="lazy"></span>'
+        f'<div class="f-site-acik">{acik}</div></a>'
         for adres, logo, ad, acik in SITELER)
     return (f'{BAS}<div class="wrap f-diger"><div class="f-baslik">Diğer sitelerimiz</div>'
             f'<div class="f-diger-liste">{kartlar}</div></div>{SON}\n  ')
