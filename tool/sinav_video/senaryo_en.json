@@ -2052,8 +2052,8 @@
    "tur": "ekran",
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "21,000+ QUESTIONS\nEXPLAINED ANSWERS",
-   "metin": "Over twenty-one thousand questions, with the reasoning and the legal article for every answer.",
+   "manset": "25,000+ QUESTIONS\nEXPLAINED ANSWERS",
+   "metin": "More than twenty-five thousand questions, each answer with its rationale and the legal article it's based on.",
    "isaretler": [
     {
      "kutu": [
@@ -2062,8 +2062,8 @@
       374,
       600
      ],
-     "kelime": "reasoning",
-     "yazi": "With legal reference",
+     "kelime": "rationale",
+     "yazi": "With the legal article",
      "kutu_pc": [
       208,
       126,
@@ -2072,7 +2072,7 @@
      ]
     }
    ],
-   "_kaynak": "bfac908f59"
+   "_kaynak": "6274216abd"
   },
   {
    "id": "klk_hata",
@@ -2150,14 +2150,14 @@
   {
    "id": "klk_kapanis",
    "tur": "kapanis",
-   "baslik": "Be ready for duty.",
+   "baslik": "Get ready for duty.",
    "maddeler": [
     "Free download",
     "No account needed",
     "Works offline"
    ],
-   "metin": "Inside Netice Sınav, free of charge: Netice Kolluk.",
-   "_kaynak": "528380455a"
+   "metin": "Netice Kolluk: on your phone and on your computer, free of charge.",
+   "_kaynak": "31173ebdb5"
   }
  ],
  "kolluk": [
@@ -2165,7 +2165,7 @@
    "id": "kl_kapak",
    "tur": "kapak",
    "baslik": "Everything for law enforcement in one place",
-   "rozet": "21,000+ QUESTIONS",
+   "rozet": "25,000+ QUESTIONS",
    "maddeler": [
     "Police",
     "Gendarmerie",
@@ -2174,18 +2174,18 @@
     "Private security",
     "Military personnel",
     "Customs enforcement",
-    "Prison guard"
+    "Prison guards"
    ],
-   "metin": "Netice Kolluk is made for police, gendarmerie, coast guard, night watchmen, private security, military personnel, customs enforcement and prison guards. Candidates get ready for the exam, and personnel on duty get ready for the field. Everything related to law enforcement, in one place.",
-   "_kaynak": "d0ba97a5a0"
+   "metin": "Netice Kolluk is made for police, gendarmerie, coast guard, night watchmen, private security, military personnel, customs enforcement and prison guards. Candidates prepare for the exam, and serving personnel prepare for the field. Everything about law enforcement, in one place.",
+   "_kaynak": "dae19871f2"
   },
   {
    "id": "kl_basla",
    "tur": "ekran",
    "ekran": "tel_96_netice_kolluk",
    "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "A separate section in the menu",
-   "metin": "Tap the Netice Kolluk card at the very top of the menu. On the Start tab, Netice Kolluk Akademi welcomes you and gives you a summary of the section: ninety-two mevzuat topics, over twenty-one thousand questions, over seven thousand three hundred key fact cards, and official texts. The numbers grow on their own as new content is added.",
+   "baslik": "Academy tab",
+   "metin": "Netice Kolluk is now a separate app: on your phone, tablet and computer. Tap the Academy tab at the bottom. In the Start section, Netice Kolluk Academy welcomes you and gives you an overview: ninety-two mevzuat topics, more than twenty-five thousand questions, more than seven thousand three hundred key fact cards, and official texts. The numbers grow on their own as new content is added.",
    "isaretler": [
     {
      "kutu": [
@@ -2194,8 +2194,8 @@
       374,
       480
      ],
-     "kelime": "summary",
-     "yazi": "Section summary",
+     "kelime": "overview",
+     "yazi": "Section overview",
      "kutu_pc": [
       210,
       126,
@@ -2204,7 +2204,7 @@
      ]
     }
    ],
-   "_kaynak": "8bdc7789dc"
+   "_kaynak": "a4d992bc96"
   },
   {
    "id": "kl_yol",
@@ -2394,7 +2394,7 @@
    "ekran": "tel_96g_kolluk_soru",
    "ekran_pc": "pc_96g_kolluk_soru",
    "baslik": "Question bank and explained answers",
-   "metin": "Over twenty-one thousand questions based on fictional scenarios. Every answer has its reasoning and legal article. A mixed quiz, a fifty-question practice exam, a law number quiz and a role-specific mock exam are waiting for you.",
+   "metin": "More than twenty-five thousand questions based on fictional cases. Every answer has a rationale and the legal article behind it. A mixed test, a fifty-question exam rehearsal, a law number test and a rehearsal for your own duty are waiting for you.",
    "isaretler": [
     {
      "kutu": [
@@ -2403,7 +2403,7 @@
       374,
       600
      ],
-     "kelime": "practice exam",
+     "kelime": "exam rehearsal",
      "yazi": "50 questions, 60 minutes",
      "kutu_pc": [
       208,
@@ -2413,7 +2413,7 @@
      ]
     }
    ],
-   "_kaynak": "2f26b633a9"
+   "_kaynak": "9c9645cebf"
   },
   {
    "id": "kl_sozluk",
@@ -2483,14 +2483,14 @@
   {
    "id": "kl_kapanis",
    "tur": "kapanis",
-   "baslik": "Be ready for duty.",
+   "baslik": "Get ready for duty.",
    "maddeler": [
     "Free download",
     "No account needed",
     "Works offline"
    ],
-   "metin": "Netice Kolluk is inside the Netice Sınav app, and it's free. The information is based on official texts; for any definitive procedure, check the current text. Good luck in your duty.",
-   "_kaynak": "e1f0a67ef7"
+   "metin": "Netice Kolluk is free, on your phone, tablet and computer. The information is based on official texts; for any definitive procedure, check the current text. Good luck in your duty.",
+   "_kaynak": "fda09b0e7c"
   }
  ]
 }
