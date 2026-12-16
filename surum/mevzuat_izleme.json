@@ -947,7 +947,7 @@
  "tbk": {
   "ad": "Türk Borçlar Kanunu",
   "hash": "023ea3068c38ca0733307221b8ef5a1cfc69485a6cefe94e98df7b05cdf47ac9",
-  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
+  "hata": "URLError: <urlopen error timed out>",
   "son_degisim": null,
   "son_kontrol": "2026-12-16",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5",
@@ -1055,11 +1055,11 @@
  "ttk": {
   "ad": "Türk Ticaret Kanunu",
   "hash": "4a03cf5d6cb58cfd3cc99462d725c6b1d90dae58f505d6588abc990795839ef6",
-  "kaynak": "mevzuat.gov.tr",
+  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
   "son_degisim": null,
   "son_kontrol": "2026-12-16",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": true
+  "url_ok": false
  },
  "tutun": {
   "ad": "Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun",
