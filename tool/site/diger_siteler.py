@@ -14,7 +14,7 @@ import sys
 
 SITELER = [
     # (adres, logo, ad, kısa açıklama)
-    ('https://www.cooktatlihayat.com', 'img/diger/cooktatlihayat.svg', 'Cook Tatlı Hayat',
+    ('https://www.cooktatlihayat.com', 'img/diger/cooktatlihayat.svg', 'Çook Tatlı Hayat',
      'Lezzetli tarifler ve tatlı fikirler'),
     ('https://www.sepetmix.com', 'img/diger/sepetmix.svg', 'SepetMix',
      'Aradığınız ürünler tek sepette'),
