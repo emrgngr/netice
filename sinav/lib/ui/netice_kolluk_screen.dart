@@ -55,7 +55,7 @@ String _sekmeAdi(KollukSekme s) => switch (s) {
       KollukSekme.hap => tr('Hap bilgiler'),
       KollukSekme.soru => tr('Soru bankası'),
       KollukSekme.sozluk => tr('Sözlük'),
-      KollukSekme.kariyer => tr('Kariyer ve saha'),
+      KollukSekme.kariyer => AppFlavor.kolluk ? tr('Kariyer ve saha') : tr('Kariyer'),
     };
 
 IconData _sekmeSimge(KollukSekme s) => switch (s) {
@@ -70,6 +70,12 @@ IconData _sekmeSimge(KollukSekme s) => switch (s) {
       KollukSekme.sozluk => Icons.translate_rounded,
       KollukSekme.kariyer => Icons.military_tech_outlined,
     };
+
+/// Netice Sınav'da gösterilen sekmeler. Tam mevzuat kütüphanesi (ve saha
+/// araçları) yalnız Netice Kolluk uygulamasında; Sınav'da kolluk sınavlarının
+/// soruları ve konu anlatımları kalır, yerine "Netice Kolluk'u indir" kartı çıkar.
+List<KollukSekme> get kollukGorunenSekmeler =>
+    AppFlavor.kolluk ? KollukSekme.values : [for (final s in KollukSekme.values) if (s != KollukSekme.kutuphane) s];
 
 /// Kolluk sınavları (Güvenlik grubu).
 List<Exam> get kollukSinavlari => [for (final e in Content.exams) if (e.group == 'Güvenlik') e];
@@ -104,10 +110,10 @@ class NeticeKollukScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    final liste = sekmeler.isEmpty ? KollukSekme.values : sekmeler;
+    final liste = sekmeler.isEmpty ? kollukGorunenSekmeler : sekmeler;
     final ilk = liste.indexOf(sekme);
     // Kütüphane arka planda hazırlanmaya başlasın; sekmeye gelince arama anında çalışır.
-    KollukKutuphane.instance.hazirla();
+    if (AppFlavor.kolluk) KollukKutuphane.instance.hazirla();
     return DefaultTabController(
       length: liste.length,
       initialIndex: ilk < 0 ? 0 : ilk,
@@ -212,6 +218,7 @@ class _Basla extends StatelessWidget {
         ]),
       ),
       const KollukDuyuruSlider(),
+      if (!AppFlavor.kolluk) const KollukIndirKarti(),
       SectionTitle(tr('Görevine göre çalışma yolu')),
       KollukRolKarti(rol: rol),
       const SizedBox(height: 10),
@@ -231,7 +238,7 @@ class _Basla extends StatelessWidget {
       ]),
       SectionTitle(tr('Bölümler')),
       TileGrid(children: [
-        for (final s in KollukSekme.values.skip(1))
+        for (final s in kollukGorunenSekmeler.skip(1))
           FeatureTile(
             icon: _sekmeSimge(s),
             title: _sekmeAdi(s),
@@ -339,7 +346,8 @@ class _MevzuatState extends State<_Mevzuat> {
       Text(tr('Kollukla ilgili kanun, yönetmelik ve yönergeler sekiz bölümde. Her konuda anlatım, hap bilgi, soru ve resmî metin bağlantısı var.'),
           style: TextStyle(color: c.sub, height: 1.4)),
       const SizedBox(height: 12),
-      SCard(
+      if (!AppFlavor.kolluk) const KollukIndirKarti(kompakt: true),
+      if (AppFlavor.kolluk) SCard(
         key: const ValueKey('kolluk-kutuphane-kart'),
         padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
         onTap: () => _sekmeyeGit(context, KollukSekme.kutuphane),
@@ -373,6 +381,7 @@ class _MevzuatState extends State<_Mevzuat> {
 
 /// Mevzuat listesindeki kaydın kütüphanedeki karşılığı (km_* konu ya da aynı kimlik).
 String? _kutuphaneId(Kanun k) {
+  if (!AppFlavor.kolluk) return null; // Tam kütüphane yalnız Netice Kolluk'ta.
   final kk = KollukKutuphane.instance;
   for (final id in [k.id, ...k.konular]) {
     if (!id.startsWith('km_')) continue;
@@ -881,4 +890,104 @@ class _KollukMaddeKartlariScreenState extends State<KollukMaddeKartlariScreen> {
       ]),
     );
   }
+}
+
+// ---------------------------------------------------------------------------
+// Vitrin: Netice Sınav'dan Netice Kolluk'a
+// ---------------------------------------------------------------------------
+
+/// Netice Sınav'daki kolluk bölümünde "Tam deneyim için Netice Kolluk'u indir"
+/// kartı. Mağaza bağlantıları açılana kadar sitedeki uygulama sayfasına gider.
+class KollukIndirKarti extends StatelessWidget {
+  /// Kısa biçim (Mevzuat sekmesinde, kütüphane kartının yerinde).
+  final bool kompakt;
+  const KollukIndirKarti({super.key, this.kompakt = false});
+
+  static void indir() => launchUrl(Uri.parse(AppFlavor.kollukSayfasi), mode: LaunchMode.externalApplication);
+
+  static List<(IconData, String)> get ozellikler => [
+        (Icons.local_library_rounded, tr('Tam mevzuat kütüphanesi')),
+        (Icons.local_police_outlined, tr('Saha senaryoları')),
+        (Icons.translate_rounded, tr('Saha tercümanı')),
+        (Icons.checklist_rounded, tr('Kontrol listeleri')),
+        (Icons.description_outlined, tr('Tutanak taslakları')),
+        (Icons.timer_outlined, tr('Süre hesaplayıcı')),
+        (Icons.handyman_outlined, tr('Saha becerileri')),
+      ];
+
+  @override
+  Widget build(BuildContext context) {
+    const altin = Color(0xFFF6DC8C);
+    final dugme = FilledButton.icon(
+      key: const ValueKey('kolluk-indir'),
+      onPressed: indir,
+      style: FilledButton.styleFrom(
+        backgroundColor: const Color(0xFFE9C46A),
+        foregroundColor: const Color(0xFF2B1F05),
+        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
+      ),
+      icon: const Icon(Icons.download_rounded, size: 20),
+      label: Text(tr("Netice Kolluk'u indir"), style: const TextStyle(fontWeight: FontWeight.w900)),
+    );
+    return Padding(
+      padding: const EdgeInsets.only(top: 12, bottom: 4),
+      child: SCard(
+        key: const ValueKey('kolluk-indir-karti'),
+        gradient: const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [Color(0xFF213876), Color(0xFF0A1330)]),
+        onTap: indir,
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
+            const _KoyuLogo(size: 52),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(tr('Tam deneyim için Netice Kolluk'),
+                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w900, fontSize: 18, height: 1.2)),
+                const SizedBox(height: 3),
+                Text(tr('Polis, jandarma ve tüm kolluk personeli için ayrı uygulama'),
+                    style: const TextStyle(color: altin, fontWeight: FontWeight.w700, height: 1.3)),
+              ]),
+            ),
+          ]),
+          const SizedBox(height: 10),
+          Text(
+            kompakt
+                ? tr("Bütün resmî metinlerin madde madde okunduğu tam kütüphane Netice Kolluk'ta. Burada sınav soruları ve konu anlatımları seni bekliyor.")
+                : tr("Saha araçları ve tam mevzuat kütüphanesi Netice Kolluk uygulamasında. Netice Sınav'da kolluk sınavlarının soruları, konu anlatımları, hap bilgiler ve sözlük kalıyor."),
+            style: TextStyle(color: Colors.white.withValues(alpha: .9), height: 1.4),
+          ),
+          if (!kompakt) ...[
+            const SizedBox(height: 12),
+            Wrap(spacing: 8, runSpacing: 8, children: [
+              for (final (i, ad) in ozellikler)
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                  decoration: BoxDecoration(
+                    color: Colors.white.withValues(alpha: .08),
+                    borderRadius: BorderRadius.circular(20),
+                    border: Border.all(color: altin.withValues(alpha: .45)),
+                  ),
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                    Icon(i, size: 16, color: altin),
+                    const SizedBox(width: 6),
+                    Flexible(child: Text(ad, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 13))),
+                  ]),
+                ),
+            ]),
+          ],
+          const SizedBox(height: 14),
+          dugme,
+        ]),
+      ),
+    );
+  }
+}
+
+/// Koyu zeminde logo: açık tema koyu altın çizer, burada her zaman açık altın.
+class _KoyuLogo extends StatelessWidget {
+  final double size;
+  const _KoyuLogo({required this.size});
+
+  @override
+  Widget build(BuildContext context) => Theme(data: ThemeData(brightness: Brightness.dark), child: KollukLogo(size: size));
 }

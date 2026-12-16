@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/kolluk_rehber.dart';
 import 'package:netice_sinav/core/kolluk_sozluk.dart';
 import 'package:netice_sinav/core/progress.dart';
@@ -16,7 +17,7 @@ Widget _app(Progress p, Widget home, {bool dark = false}) => ProgressScope(
     );
 
 Future<void> _sekme(WidgetTester tester, KollukSekme s) async {
-  DefaultTabController.of(tester.element(find.byType(TabBarView))).animateTo(s.index);
+  DefaultTabController.of(tester.element(find.byType(TabBarView))).animateTo(kollukGorunenSekmeler.indexOf(s));
   await tester.pumpAndSettle();
 }
 
@@ -64,7 +65,7 @@ void main() {
     expect(find.byKey(const ValueKey('netice-kolluk-hero')), findsOneWidget);
     expect(find.textContaining('POMEM'), findsNothing);
 
-    for (final s in KollukSekme.values) {
+    for (final s in kollukGorunenSekmeler) {
       await _sekme(tester, s);
       expect(tester.takeException(), isNull, reason: s.name);
     }
@@ -88,7 +89,7 @@ void main() {
     addTearDown(tester.view.reset);
     await tester.pumpWidget(_app(demoProgress(), const NeticeKollukScreen(), dark: true));
     await tester.pumpAndSettle();
-    for (final s in KollukSekme.values) {
+    for (final s in kollukGorunenSekmeler) {
       await _sekme(tester, s);
       expect(tester.takeException(), isNull, reason: s.name);
     }
@@ -114,5 +115,18 @@ void main() {
     await tester.tap(find.text('Çevirmek için dokun'));
     await tester.pumpAndSettle();
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('Vitrin: tam kütüphane yalnız Netice Kolluk\'ta; Sınav\'da indirme kartı', (tester) async {
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 2.6;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(_app(demoProgress(), const NeticeKollukScreen()));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('ksekme-kutuphane')), AppFlavor.kolluk ? findsOneWidget : findsNothing);
+    expect(find.byKey(const ValueKey('kolluk-indir-karti')), AppFlavor.kolluk ? findsNothing : findsOneWidget);
+    // Soru bankası ve ders anlatımları iki uygulamada da var.
+    expect(find.byKey(const ValueKey('ksekme-soru')), findsOneWidget);
+    expect(find.byKey(const ValueKey('ksekme-anlatim')), findsOneWidget);
   });
 }

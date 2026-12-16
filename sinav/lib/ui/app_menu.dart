@@ -132,9 +132,10 @@ List<MenuGroup> appMenu(BuildContext context) {
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.hatalar), keywords: 'hata yanlış doğru bilinen yanlış saha masa fezleke tutanak resmî yazı arama gözaltı müdafi'),
       MenuEntry(Icons.gavel_rounded, tr('Kolluk mevzuatı'), tr('8 bölüm: teşkilat, ceza, kamu düzeni, yabancılar, trafik, personel, askerî, yönetmelikler'),
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.mevzuat), keywords: 'kanun yönetmelik yönerge pvsk cmk tck 2559 resmî metin'),
-      MenuEntry(Icons.local_library_rounded, tr('Kolluk kütüphanesi'), tr('Bütün resmî metinler madde madde; her kelimede anında arama'),
-          (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.kutuphane),
-          keywords: 'kütüphane mevzuat tam metin madde kanun yönetmelik genelge resmî gazete ara bul ifade kelime'),
+      // Vitrin: tam kütüphane ve saha araçları yalnız Netice Kolluk uygulamasında.
+      MenuEntry(Icons.download_rounded, tr("Netice Kolluk'u indir"), tr('Saha araçları, tercüman, tutanaklar ve tam mevzuat kütüphanesi ayrı uygulamada'),
+          (_) => KollukIndirKarti.indir(),
+          keywords: 'kütüphane saha tercüman tutanak kontrol listesi senaryo uygulama indir mağaza'),
       MenuEntry(Icons.menu_book_rounded, tr('Kolluk ders anlatımları'), tr('Konu konu, madde madde anlatım'),
           (c) => NeticeKollukScreen.open(c, sekme: KollukSekme.anlatim), keywords: 'konu anlatım ders'),
       MenuEntry(Icons.medication_outlined, tr('Kolluk hap bilgileri'), tr('Sık çıkanlar, süreler ve sayılar, saha kartları'),
