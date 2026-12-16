@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/flavor.dart';
 import 'swipe_back.dart';
 
 /// Netice Sınav renkleri: "Zümrüt Saray" ailesi (Netice ile aynı aile).
@@ -43,7 +44,13 @@ class SinavColors extends ThemeExtension<SinavColors> {
   // Zümrüt Saray (2026-12-14 kullanıcı seçimi): zümrüt kahraman, altın vurgu,
   // sıcak fildişi zemin. Dolu yeşil düğmede yazı beyaz; yeşil kahraman panelde
   // ana düğme altındır (SCard gradyanlı kartlarda otomatik).
-  static const day = SinavColors(
+  /// Gündüz renkleri: Netice Kolluk derlemesinde lacivert-altın "Rütbe" ailesi.
+  static const day = AppFlavor.kolluk ? kollukDay : sinavDay;
+
+  /// Gece renkleri: Netice Kolluk derlemesinde lacivert-altın "Rütbe" ailesi.
+  static const night = AppFlavor.kolluk ? kollukNight : sinavNight;
+
+  static const sinavDay = SinavColors(
     bg: Color(0xFFF6F4EE),
     bg2: Color(0xFFFFFFFF),
     card: Color(0xFFFFFFFF),
@@ -68,7 +75,7 @@ class SinavColors extends ThemeExtension<SinavColors> {
     dark: false,
   );
 
-  static const night = SinavColors(
+  static const sinavNight = SinavColors(
     bg: Color(0xFF07140F),
     bg2: Color(0xFF0A1B15),
     card: Color(0xFF10231C),
@@ -85,6 +92,59 @@ class SinavColors extends ThemeExtension<SinavColors> {
     emSoft: Color(0x2910B981),
     hero1: Color(0xFF0E5A45),
     hero2: Color(0xFF04211A),
+    dot: Color(0xFFF6F3EC),
+    empty: Color(0x4DFFFFFF),
+    good: Color(0xFF34D399),
+    bad: Color(0xFFF87171),
+    warn: Color(0xFFFBBF24),
+    dark: true,
+  );
+
+  // Netice Kolluk "Rütbe" (2026-12-16): logodaki lacivert kare ve altın şeritlerle
+  // aynı aile. Kahraman paneller gece mavisi, vurgu altın; dolu düğme lacivert,
+  // yazısı beyaz. Doğru/yanlış renkleri (yeşil/kırmızı) anlamları için korunur.
+  static const kollukDay = SinavColors(
+    bg: Color(0xFFF4F3EF),
+    bg2: Color(0xFFFFFFFF),
+    card: Color(0xFFFFFFFF),
+    line: Color(0xFFE3E1DA),
+    ink: Color(0xFF0F1B3D),
+    sub: Color(0xFF515B70),
+    mute: Color(0xFF878D9A),
+    acc: Color(0xFF9A6B17),
+    acc2: Color(0xFFE2B857),
+    accSoft: Color(0xFFF6EEDA),
+    accInk: Color(0xFF8A6414),
+    em: Color(0xFF1D3A8A),
+    btn: Color(0xFF1B2F6E),
+    emSoft: Color(0xFFE6EAF4),
+    hero1: Color(0xFF213876),
+    hero2: Color(0xFF0A1330),
+    dot: Color(0xFF0F1B3D),
+    empty: Color(0xFFCFCDC6),
+    good: Color(0xFF047857),
+    bad: Color(0xFFDC2626),
+    warn: Color(0xFFD97706),
+    dark: false,
+  );
+
+  static const kollukNight = SinavColors(
+    bg: Color(0xFF060A17),
+    bg2: Color(0xFF09102A),
+    card: Color(0xFF0F1833),
+    line: Color(0xFF1F2B4F),
+    ink: Color(0xFFFFFFFF),
+    sub: Color(0xFFB9C1D8),
+    mute: Color(0xFF7F8AA8),
+    acc: Color(0xFFE9C46A),
+    acc2: Color(0xFFF1D58C),
+    accSoft: Color(0x26E9C46A),
+    accInk: Color(0xFFF1D58C),
+    em: Color(0xFF8EA6F2),
+    btn: Color(0xFF2C4AA6),
+    emSoft: Color(0x298EA6F2),
+    hero1: Color(0xFF1B2D66),
+    hero2: Color(0xFF050A1E),
     dot: Color(0xFFF6F3EC),
     empty: Color(0x4DFFFFFF),
     good: Color(0xFF34D399),
@@ -116,7 +176,7 @@ ThemeData buildTheme(SinavColors c, {String font = 'PlusJakartaSans'}) {
     primary: c.btn,
     onPrimary: Colors.white,
     secondary: c.acc,
-    onSecondary: c.dark ? const Color(0xFF07140F) : Colors.white,
+    onSecondary: c.dark ? c.bg : Colors.white,
     error: c.bad,
     onError: Colors.white,
     surface: c.card,

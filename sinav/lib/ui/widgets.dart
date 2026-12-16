@@ -110,7 +110,7 @@ class SCard extends StatelessWidget {
       gradient: gradient,
       borderRadius: BorderRadius.circular(radius),
       border: gradient == null ? Border.all(color: c.line) : null,
-      boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0A4A39).withValues(alpha: .07), blurRadius: 18, offset: const Offset(0, 6))],
+      boxShadow: c.dark ? null : [BoxShadow(color: c.hero2.withValues(alpha: .07), blurRadius: 18, offset: const Offset(0, 6))],
     );
     return Container(
       decoration: box,
@@ -130,12 +130,7 @@ class SCard extends StatelessWidget {
     if (a == null) return inner;
     return LayoutBuilder(builder: (context, cons) {
       final wide = cons.maxWidth >= 520;
-      final img = Image.asset('assets/cizim/$a.webp',
-          width: wide ? 108 : 92,
-          height: wide ? 108 : 92,
-          fit: BoxFit.contain,
-          filterQuality: FilterQuality.medium,
-          errorBuilder: (_, _, _) => const SizedBox.shrink());
+      final img = CizimImage(a, size: wide ? 108 : 92);
       if (wide) {
         return Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           Expanded(child: inner),
@@ -144,7 +139,7 @@ class SCard extends StatelessWidget {
         ]);
       }
       return Stack(children: [
-        Positioned(right: 0, bottom: 0, child: IgnorePointer(child: ExcludeSemantics(child: Opacity(opacity: .2, child: img)))),
+        Positioned(right: 0, bottom: 0, child: IgnorePointer(child: ExcludeSemantics(child: Opacity(opacity: AppFlavor.kolluk ? .3 : .2, child: img)))),
         inner,
       ]);
     });
@@ -168,7 +163,29 @@ class SCard extends StatelessWidget {
   }
 }
 
-/// Zümrüt kahraman kart zemini.
+/// Canva çizimi. Netice Kolluk derlemesi önce lacivert-altın takımı
+/// (`assets/cizim_kolluk/`), Netice Sınav önce zümrüt takımı (`assets/cizim/`)
+/// kullanır; çizim o takımda yoksa ötekine, o da yoksa [yoksa]'ya düşer.
+class CizimImage extends StatelessWidget {
+  final String ad;
+  final double size;
+  final Widget? yoksa;
+  const CizimImage(this.ad, {super.key, required this.size, this.yoksa});
+
+  static const _kolluk = 'assets/cizim_kolluk';
+  static const _sinav = 'assets/cizim';
+
+  Widget _img(String dir, ImageErrorWidgetBuilder err) => Image.asset('$dir/$ad.webp',
+      width: size, height: size, fit: BoxFit.contain, filterQuality: FilterQuality.medium, errorBuilder: err);
+
+  @override
+  Widget build(BuildContext context) {
+    final (ilk, ikinci) = AppFlavor.kolluk ? (_kolluk, _sinav) : (_sinav, _kolluk);
+    return _img(ilk, (_, _, _) => _img(ikinci, (_, _, _) => yoksa ?? SizedBox(width: size, height: size)));
+  }
+}
+
+/// Kahraman kart zemini (Netice Sınav'da zümrüt, Netice Kolluk'ta gece mavisi).
 LinearGradient heroGradient(SinavColors c) =>
     LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [c.hero1, c.hero2]);
 
@@ -407,12 +424,7 @@ class EmptyState extends StatelessWidget {
       child: Column(children: [
         if ((art ?? cizimFor(icon)) case final a?)
           ExcludeSemantics(
-            child: Image.asset('assets/cizim/$a.webp',
-                width: 132,
-                height: 132,
-                fit: BoxFit.contain,
-                filterQuality: FilterQuality.medium,
-                errorBuilder: (_, _, _) => _circle(c)),
+            child: CizimImage(a, size: 132, yoksa: _circle(c)),
           )
         else
           _circle(c),
@@ -599,7 +611,7 @@ class GroupPanel extends StatelessWidget {
         color: c.card,
         borderRadius: BorderRadius.circular(22),
         border: Border.all(color: c.line),
-        boxShadow: c.dark ? null : [BoxShadow(color: const Color(0xFF0A4A39).withValues(alpha: .07), blurRadius: 18, offset: const Offset(0, 6))],
+        boxShadow: c.dark ? null : [BoxShadow(color: c.hero2.withValues(alpha: .07), blurRadius: 18, offset: const Offset(0, 6))],
       ),
       clipBehavior: Clip.antiAlias,
       child: Material(
