@@ -4,7 +4,7 @@ Animasyonla aynı zaman çizelgesi (SplashBeat): şerit notaları note(i) =
 0,508 + 0,223·i − 0,04 sn, vuruş 2,36 sn. Hepsi sentezlenir (telifsiz).
 
   python3 tool/kolluk/melodi.py <çıktı klasörü>
-  → kolluk_toren.wav, kolluk_gorev.wav, kolluk_operasyon.wav (ffmpeg ile mp3'e çevrilir)
+  → kolluk_muhur.wav, kolluk_toren.wav, kolluk_gorev.wav, kolluk_operasyon.wav (ffmpeg ile mp3'e çevrilir)
 """
 import sys
 import wave
@@ -300,9 +300,115 @@ def toren(path):
     m.yaz(path)
 
 
+# ---------------------------------------------------------------------------
+# Mühür: yaylılar, arp, koro ve kule çanı (öbür melodilerde olmayan çalgılar).
+# ---------------------------------------------------------------------------
+
+
+def yayli(f, dur, a=0.25, amp=1.0, vib=5.2):
+    """Yaylı takımı: hafif vibrato, yumuşak yay atağı, dört çalgı hafif akortsuz."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for j, dc in enumerate((-6, -2, 2, 6)):
+        ph0 = j * 1.7
+        v = 1 + 0.0045 * np.sin(2 * np.pi * (vib + j * 0.13) * t + ph0) * np.minimum(1, t / 0.35)
+        ff = f * 2 ** (dc / 1200) * v
+        ph = 2 * np.pi * np.cumsum(ff) / SR
+        for k in range(1, 16):
+            if f * k > 9000:
+                break
+            out += ((-1) ** (k + 1)) / k * np.exp(-(k - 1) * 0.12) * np.sin(k * ph + ph0)
+    e = np.minimum(1, t / a) * np.clip((dur - t) / 0.25, 0, 1)
+    return amp * out / 4 * e
+
+
+def arp(f, dur=1.6, amp=0.5):
+    """Arp teli: Karplus-Strong."""
+    n = int(dur * SR)
+    p = max(2, int(SR / f))
+    buf = rng.uniform(-1, 1, p)
+    out = np.zeros(n)
+    for i in range(n):
+        out[i] = buf[i % p]
+        buf[i % p] = 0.996 * 0.5 * (buf[i % p] + buf[(i + 1) % p])
+    t = np.arange(n) / SR
+    return amp * out * np.minimum(1, t / 0.002)
+
+
+def koro(f, dur, a=0.4, amp=1.0):
+    """Koro "aa": harmonikler sesli harf formantlarıyla (800, 1150, 2900 Hz) süzülür."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for j, dc in enumerate((-8, -3, 3, 8)):
+        v = 1 + 0.004 * np.sin(2 * np.pi * (4.6 + j * 0.3) * t + j)
+        ph = 2 * np.pi * np.cumsum(f * 2 ** (dc / 1200) * v) / SR
+        for k in range(1, 40):
+            fk = f * k
+            if fk > 5000:
+                break
+            g = (np.exp(-((fk - 800) / 130) ** 2) + 0.6 * np.exp(-((fk - 1150) / 160) ** 2)
+                 + 0.15 * np.exp(-((fk - 2900) / 300) ** 2) + 0.2 * np.exp(-((fk - 300) / 200) ** 2))
+            out += g * np.sin(k * ph + j * k)
+    e = np.minimum(1, t / a) * np.clip((dur - t) / 0.4, 0, 1)
+    return amp * out / 4 * e
+
+
+def can(f, dur=3.0, amp=0.5):
+    """Kule çanı: çan kısmi sesleri (hum, prime, minör üçlü, beşli, nominal…)."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for r, g, d in [(0.5, 0.7, 2.4), (1.0, 1.0, 1.8), (1.19, 0.6, 1.4), (1.5, 0.4, 1.1),
+                    (2.0, 0.8, 1.0), (2.52, 0.35, 0.7), (2.66, 0.3, 0.6), (3.01, 0.25, 0.5), (4.1, 0.15, 0.3)]:
+        out += g * np.sin(2 * np.pi * f * r * t + r) * np.exp(-t / d)
+    return amp * out * np.minimum(1, t / 0.003)
+
+
+def muhur(path):
+    """Mühür: ağır ve resmî, premium. Yaylılar yükselir, arp şeritleri yazar,
+    koro kareyle girer, vuruşta kule çanı ve geniş re majör akoru."""
+    m = Mix()
+    D = 50
+    # Alttan yayılan yaylı zemini (re minör), yavaşça büyür.
+    m.add(0.0, yayli(hz(D - 12), HIT + 0.05, a=1.2, amp=0.32), -0.2)
+    m.add(0.0, yayli(hz(D - 24), HIT + 0.05, a=1.4, amp=0.30), 0.0)
+    m.add(0.15, yayli(hz(D + 3), HIT - 0.1, a=1.0, amp=0.16), 0.3)
+    # Şeritler: üç arp akoru, yukarı doğru (re–fa–la, fa–la–re, la–re–fa).
+    for i, chord in enumerate([[D + 12, D + 15, D + 19], [D + 15, D + 19, D + 24], [D + 19, D + 24, D + 27]]):
+        for j, nn in enumerate(chord):
+            m.add(note(i) + j * 0.018, arp(hz(nn), 1.4, 0.55), -0.4 + 0.4 * j, 1.0)
+    # Halka: tek arp notası.
+    m.add(note(3), arp(hz(D + 31), 1.2, 0.42), 0.3)
+    # Kare: koro girer (si bemol), yaylılar si bemole geçer.
+    m.add(note(4), koro(hz(D + 10), HIT - note(4) + 0.05, a=0.25, amp=0.22), -0.25)
+    m.add(note(4), koro(hz(D + 14), HIT - note(4) + 0.05, a=0.3, amp=0.16), 0.25)
+    m.add(note(4), yayli(hz(D - 2), HIT - note(4) + 0.05, a=0.2, amp=0.22), 0)
+    # Vuruşa doğru: la majör yeden, yaylılar kreşendo.
+    la = note(4) + 0.5
+    m.add(la, yayli(hz(D + 13), HIT - la + 0.03, a=0.15, amp=0.18), 0.35)
+    m.add(la, yayli(hz(D - 5), HIT - la + 0.03, a=0.15, amp=0.22), -0.1)
+    # Arp glissandosu vuruşa koşar.
+    g = [D + 7, D + 9, D + 12, D + 14, D + 16, D + 19, D + 21, D + 24, D + 26, D + 28, D + 31]
+    for k, nn in enumerate(g):
+        tt = HIT - 0.42 + k * 0.038
+        m.add(tt, arp(hz(nn), 0.9, 0.16 + 0.012 * k), -0.5 + k * 0.1)
+    # Final: kule çanı + re majör; yaylılar, koro ve derin bas.
+    m.add(HIT, can(hz(D - 2), 2.1, 0.55), 0)
+    m.add(HIT + 0.01, can(hz(D + 10), 2.0, 0.18), 0.25)
+    for nn, pan, amp in [(D - 24, 0, 0.35), (D - 12, -0.2, 0.3), (D - 5, 0.2, 0.2), (D, -0.3, 0.22), (D + 4, 0.3, 0.2), (D + 7, -0.1, 0.16), (D + 12, 0.15, 0.14)]:
+        m.add(HIT, yayli(hz(nn), 2.0, a=0.05, amp=amp), pan)
+    m.add(HIT, koro(hz(D + 12), 2.0, a=0.08, amp=0.2), -0.2)
+    m.add(HIT, koro(hz(D + 16), 2.0, a=0.08, amp=0.16), 0.2)
+    m.reverb(0.34, 2.4)
+    m.yaz(path)
+
+
 if __name__ == '__main__':
     out = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
     out.mkdir(parents=True, exist_ok=True)
+    muhur(out / 'kolluk_muhur.wav')
     toren(out / 'kolluk_toren.wav')
     gorev(out / 'kolluk_gorev.wav')
     operasyon(out / 'kolluk_operasyon.wav')
