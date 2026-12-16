@@ -378,6 +378,7 @@ class _Ust extends StatelessWidget {
     return SCard(
       key: const ValueKey('kutuphane-ust'),
       gradient: heroGradient(c),
+      art: 'kutuphane',
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [

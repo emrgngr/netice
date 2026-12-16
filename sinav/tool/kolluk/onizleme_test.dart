@@ -6,6 +6,8 @@ import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/progress.dart';
 import 'package:netice_sinav/l10n/l10n.dart';
 import 'package:netice_sinav/ui/app_menu.dart';
+import 'package:netice_sinav/ui/kolluk_duyuru_screen.dart';
+import 'package:netice_sinav/ui/kolluk_kutuphane_screen.dart';
 import 'package:netice_sinav/ui/onboarding_screen.dart';
 import 'package:netice_sinav/ui/shell.dart';
 import 'package:netice_sinav/ui/splash_screen.dart';
@@ -30,6 +32,11 @@ void main() {
     const pc = Size(1366, 820);
     for (final night in [false, true]) {
       final m = night ? 'gece' : 'gunduz';
+      // Premium tasarım: Canva çizimli kahraman kartlar (lacivert-altın takım).
+      await shot(tester, app(_p(), night, const KollukDuyuruScreen(sekme: 1)), tel, '../kolluk_uygulama/tel_06_sartlar_$m');
+      await shot(tester, app(_p(), night, const KollukDuyuruScreen(sekme: 2)), tel, '../kolluk_uygulama/tel_07_uygun_$m');
+      await shot(tester, app(_p(), night, const KollukKutuphaneScreen()), tel, '../kolluk_uygulama/tel_08_kutuphane_$m');
+      await shot(tester, app(_p(), night, const KollukDuyuruScreen(sekme: 1)), pc, '../kolluk_uygulama/pc_04_sartlar_$m');
       await shot(tester, app(_p(), night, SplashScreen(night: night, freezeAt: .97)), tel, '../kolluk_uygulama/tel_00_acilis_$m');
       await shot(tester, app(_p(), night, SplashScreen(night: night, freezeAt: .97)), pc, '../kolluk_uygulama/pc_00_acilis_$m');
       await shot(tester, app(demoProgress(fresh: true), night, const OnboardingScreen()), tel, '../kolluk_uygulama/tel_01_ilk_acilis_$m');
@@ -51,5 +58,5 @@ void main() {
         await tester.pump(const Duration(seconds: 1));
       });
     debugDisableShadows = true;
-  });
+  }, timeout: const Timeout(Duration(minutes: 45)));
 }
