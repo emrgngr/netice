@@ -81,3 +81,10 @@ test("başvuru kimliği biçimi", () => {
   assert.match(newApplicationId(), BASVURU_ID_RE);
   assert.ok(!BASVURU_ID_RE.test("ba_../../x"));
 });
+
+test("web sitesi reklam formu alanı kabul edilir", () => {
+  const ok = { ad: "Ali", telefon: "05321112233", mesaj: "Merhaba, reklam" };
+  assert.equal(parseApplication({ ...ok, alan: "netice-kolluk_ust/site" }).alan, "netice-kolluk_ust/site");
+  assert.equal(parseApplication({ ...ok, alan: "tum_yapiskan/site" }).alan, "tum_yapiskan/site");
+  assert.equal(parseApplication({ ...ok, alan: "index_ust/../site" }).alan, "");
+});

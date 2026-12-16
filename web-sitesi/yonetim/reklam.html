@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Reklam yönetimi · Netice</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/reklam.css">
+<link rel="stylesheet" href="panel.css">
+</head>
+<body class="ry">
+<!-- Netice web sitesi reklam yönetim paneli. Yalnız yayın anahtarı olan kişi kullanabilir;
+     anahtar bu tarayıcıda kalır, GitHub'dan başka hiçbir yere gönderilmez (istatistik ve
+     başvurular için reklam sayacı sunucusu anahtarın sahibini GitHub'a sorar). -->
+<div id="giris" class="ry-giris" hidden>
+  <form class="ry-giris-kart" id="giris-form">
+    <img src="/img/logo.png" alt="Netice" class="ry-giris-logo">
+    <h1>Reklam yönetimi</h1>
+    <p>Uygulamadaki <b>Reklam yönetimi › Ayarlar › Yayın anahtarı</b> kutusundaki anahtarın aynısını yapıştırın.</p>
+    <label>Yayın anahtarı<input id="giris-anahtar" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" required></label>
+    <label class="ry-onay"><input type="checkbox" id="giris-hatirla" checked> Bu bilgisayarda hatırla</label>
+    <button class="btn primary" type="submit">Giriş yap</button>
+    <p class="ry-hata" id="giris-hata" role="alert"></p>
+    <p class="ry-kucuk">Anahtar yalnız bu tarayıcıda saklanır. Ortak bilgisayarlarda "hatırla" kutusunu kaldırın.</p>
+  </form>
+</div>
+
+<div id="uygulama" class="ry-uyg" hidden>
+  <aside class="ry-yan">
+    <a class="ry-marka" href="/" target="_blank" rel="noopener"><img src="/img/logo_beyaz.png" alt="Netice"><span>Reklam<br>yönetimi</span></a>
+    <nav class="ry-menu" id="menu"></nav>
+    <div class="ry-kullanici" id="kullanici"></div>
+  </aside>
+  <div class="ry-ana">
+    <header class="ry-ust">
+      <div>
+        <h1 id="baslik">Genel bakış</h1>
+        <p class="ry-alt" id="altbaslik"></p>
+      </div>
+      <div class="ry-ust-sag">
+        <span class="ry-durum" id="yayin-durum"></span>
+        <a class="btn ghost" id="onizle-dugme" href="/?reklam-taslak=1" target="_blank" rel="noopener">Taslağı sitede gör</a>
+        <button class="btn primary" id="yayinla-dugme" type="button">Yayınla</button>
+      </div>
+    </header>
+    <main class="ry-icerik" id="icerik"></main>
+  </div>
+</div>
+
+<div class="ry-modal" id="modal" hidden></div>
+<div class="ry-bildirim" id="bildirim" role="status" aria-live="polite"></div>
+
+<script src="/reklam.js"></script>
+<script src="panel.js"></script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 Kaynak sayfalarda (web-sitesi/*.html) kod zaten var; bu betik yayından önce
 build/site altındaki tüm sayfaları (15 dil çevirileri, Akademi ve sonradan
 üretilen sayfalar dahil) tarar, kodu olmayana ekler. Google doğrulama
-dosyaları (google*.html) atlanır.
+dosyaları (google*.html) ve reklam yönetim paneli (yonetim/) atlanır.
 
 Kullanım: python3 tool/site/adsense.py build/site
 """
@@ -18,6 +18,9 @@ KOD = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsby
 def main(kok):
     eklenen = toplam = 0
     for d, _, dosyalar in os.walk(kok):
+        # Reklam yönetim paneli (yonetim/) kendi sayfamızdır; Google reklamı konmaz.
+        if os.path.relpath(d, kok).split(os.sep)[0] == 'yonetim':
+            continue
         for ad in dosyalar:
             if not ad.endswith('.html') or ad.startswith('google'):
                 continue
