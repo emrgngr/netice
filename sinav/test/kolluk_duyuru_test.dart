@@ -157,6 +157,9 @@ void main() {
   });
 
   test('sınav şartları: her kolluk sınavında var, dayanaklar gerçek kanun, POMEM yok', () {
+    final kutuphane = {
+      for (final m in (jsonDecode(utf8.decode(gzip.decode(File('assets/kolluk_kutuphane/kutuphane.json.gz').readAsBytesSync())))['mevzuat'] as List)) m['id'],
+    };
     final kolluk = [for (final e in Content.exams) if (e.group == 'Güvenlik') e.id];
     for (final id in kolluk) {
       expect(sinavSartlari(id), isNotNull, reason: id);
@@ -168,6 +171,7 @@ void main() {
       for (final g in s.gruplar) {
         for (final m in g.maddeler) {
           expect(kanun(m.kanun), isNotNull, reason: '${s.sinav}: ${m.kanun}');
+          expect(kutuphane, contains('km_${m.kanun}'), reason: 'kütüphanede açılmalı');
           expect(m.madde, startsWith('m. '));
         }
       }

@@ -16,6 +16,7 @@ import '../core/kolluk_sartlar.dart';
 import '../core/mevzuat_kaynak.dart';
 import '../l10n/l10n.dart';
 import 'scope.dart';
+import 'kolluk_kutuphane_screen.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -688,10 +689,11 @@ class _SartSatiri extends StatelessWidget {
             Text(m.metin, style: TextStyle(color: c.ink, height: 1.38)),
             const SizedBox(height: 3),
             InkWell(
-              onTap: k == null ? null : () => launchUrl(k.url, mode: LaunchMode.externalApplication),
+              // Kolluk kütüphanesinde ilgili maddeyi açar (resmî metin, internetsiz).
+              onTap: () => KollukMevzuatScreen.openId(context, 'km_${m.kanun}', maddeNo: RegExp(r'm\. (\d+)').firstMatch(m.madde)?[1]),
               child: Text(
                 '${k?.kisa ?? m.kanun} ${m.madde}',
-                style: TextStyle(color: c.accInk, fontSize: 12, fontWeight: FontWeight.w700, decoration: k == null ? null : TextDecoration.underline),
+                style: TextStyle(color: c.accInk, fontSize: 12, fontWeight: FontWeight.w700, decoration: TextDecoration.underline),
               ),
             ),
           ]),
