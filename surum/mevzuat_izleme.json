@@ -515,11 +515,11 @@
  "iyuk": {
   "ad": "İdari Yargılama Usulü Kanunu",
   "hash": "8dd3a0720a426ab21c75bb444bc4b509927647202a77c538d79b62144942bffb",
-  "kaynak": "mevzuat.gov.tr",
+  "hata": "kanun metni bulunamadı (iframe: URLError: <urlopen error timed out>)",
   "son_degisim": null,
   "son_kontrol": "2026-12-16",
   "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2577&MevzuatTur=1&MevzuatTertip=5",
-  "url_ok": true
+  "url_ok": false
  },
  "jandarma": {
   "ad": "Jandarma Teşkilat, Görev ve Yetkileri Kanunu",
