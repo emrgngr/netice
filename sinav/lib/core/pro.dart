@@ -20,14 +20,15 @@ import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../l10n/l10n.dart';
+import 'flavor.dart';
 import 'pdf_kota.dart';
 import 'studio_voice.dart';
 
 /// Pro planı. [server] yapay zekâ sunucusuna gönderilen plan adıdır.
 enum ProPlan {
-  monthly('netice_sinav_pro_aylik', 'pro', '59 TL / ay'),
-  yearly('netice_sinav_pro_yillik', 'pro', '349 TL / yıl'),
-  aiYearly('netice_sinav_pro_yz_yillik', 'pro_yz', '599 TL / yıl');
+  monthly(AppFlavor.kolluk ? 'netice_kolluk_pro_aylik' : 'netice_sinav_pro_aylik', 'pro', '59 TL / ay'),
+  yearly(AppFlavor.kolluk ? 'netice_kolluk_pro_yillik' : 'netice_sinav_pro_yillik', 'pro', '349 TL / yıl'),
+  aiYearly(AppFlavor.kolluk ? 'netice_kolluk_pro_yz_yillik' : 'netice_sinav_pro_yz_yillik', 'pro_yz', '599 TL / yıl');
 
   final String productId;
   final String server;
