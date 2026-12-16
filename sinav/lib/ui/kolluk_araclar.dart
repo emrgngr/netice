@@ -21,6 +21,7 @@ import '../l10n/l10n.dart';
 import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
 import 'kolluk_tercuman_screen.dart';
+import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
 
@@ -393,6 +394,8 @@ class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
                 [hepsi.length, kollukTutanakKategorileri().length]),
             style: TextStyle(color: c.sub, height: 1.4)),
         const SizedBox(height: 12),
+        const KollukKimlikKarti(),
+        const SizedBox(height: 12),
         TextField(
           key: const ValueKey('tutanak-ara'),
           onChanged: (v) => setState(() => _q = v),
@@ -453,21 +456,68 @@ class _TutanakDetay extends StatefulWidget {
   State<_TutanakDetay> createState() => _TutanakDetayState();
 }
 
+/// Aynı olayın tutanakları arasında taşınan bilgiler (yalnız bu oturumda,
+/// bellekte; kaydedilmez).
+final Map<String, String> _sonOlay = {};
+
+/// Olaydan olaya taşınan alanlar (kişi, yer, olay, savcı, araç, sürücü…).
+Set<String> _tasinanAlanlar() => {
+      tr('Yer (adres)'),
+      tr('Kişi (ad soyad, T.C. kimlik no)'),
+      tr('Olayın özeti'),
+      tr('Bilgi verilen Cumhuriyet savcısı'),
+      tr('Hazır bulunanlar / tanıklar'),
+      tr('Araç (plaka, marka, model, renk)'),
+      tr('Sürücü (ad soyad, T.C. kimlik no, belge no)'),
+      tr('Müdafi (ad soyad, baro sicil)'),
+    };
+
 class _TutanakDetayState extends State<_TutanakDetay> {
   late final ctrl = {for (final a in widget.t.alanlar) a: TextEditingController()};
 
+  /// Önceki tutanaktan alınan alanlar (bilgi şeridinde gösterilir).
+  final List<String> _alinan = [];
+
+  @override
+  void initState() {
+    super.initState();
+    final kimlik = ProgressScope.read(context).kollukKimlik;
+    final gorevli = kollukGorevliSatiri(kimlik);
+    for (final a in widget.t.alanlar) {
+      if (a == tr('Tarih ve saat')) {
+        ctrl[a]!.text = kollukTarihSaat(DateTime.now());
+      } else if (gorevli.isNotEmpty && (a.startsWith(tr('Görevliler')) || a == tr('Devreden') || a == tr('Zimmet veren') || a == tr('Teslim eden'))) {
+        ctrl[a]!.text = gorevli;
+      } else if (_sonOlay[a] case final v? when v.isNotEmpty) {
+        ctrl[a]!.text = v;
+        _alinan.add(a);
+      }
+    }
+  }
+
   @override
   void dispose() {
+    for (final e in ctrl.entries) {
+      if (_tasinanAlanlar().contains(e.key) && e.value.text.trim().isNotEmpty) _sonOlay[e.key] = e.value.text.trim();
+    }
     for (final c in ctrl.values) {
       c.dispose();
     }
     super.dispose();
   }
 
+  void _temizle() {
+    for (final a in _alinan) {
+      ctrl[a]!.clear();
+    }
+    _sonOlay.clear();
+    setState(_alinan.clear);
+  }
+
   @override
   Widget build(BuildContext context) {
     final c = context.c;
-    final metin = widget.t.metin({for (final e in ctrl.entries) e.key: e.value.text});
+    final metin = widget.t.metin({for (final e in ctrl.entries) e.key: e.value.text}, birim: ProgressScope.of(context).kollukKimlik['birim'] ?? '');
     return Scaffold(
       appBar: AppBar(title: Text(widget.t.ad), actions: [
         IconButton(
@@ -487,6 +537,24 @@ class _TutanakDetayState extends State<_TutanakDetay> {
           Expanded(child: Text(widget.t.dayanak, style: TextStyle(color: c.accInk, fontWeight: FontWeight.w700, fontSize: 13))),
         ]),
         const SizedBox(height: 12),
+        if (_alinan.isNotEmpty)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: SCard(
+              key: const ValueKey('tutanak-tasinan'),
+              color: c.accSoft,
+              padding: const EdgeInsets.fromLTRB(14, 8, 6, 8),
+              child: Row(children: [
+                Icon(Icons.link_rounded, color: c.accInk, size: 20),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(tr('Önceki tutanaktan alındı: {0}', [_alinan.map((a) => a.split(' (').first).join(', ')]),
+                      style: TextStyle(color: c.ink, fontSize: 13, height: 1.3)),
+                ),
+                TextButton(onPressed: _temizle, child: Text(tr('Temizle'), style: TextStyle(color: c.accInk, fontWeight: FontWeight.w800))),
+              ]),
+            ),
+          ),
         for (final a in widget.t.alanlar)
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
@@ -502,6 +570,72 @@ class _TutanakDetayState extends State<_TutanakDetay> {
         SCard(child: SelectableText(metin, style: TextStyle(color: c.ink, height: 1.5, fontSize: 13.5))),
       ]),
     );
+  }
+}
+
+/// Tutanaklarda kendiliğinden yazılan görevli bilgileri kartı.
+class KollukKimlikKarti extends StatelessWidget {
+  const KollukKimlikKarti({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final c = context.c;
+    final k = ProgressScope.of(context).kollukKimlik;
+    final satir = kollukGorevliSatiri(k);
+    return SCard(
+      key: const ValueKey('kolluk-kimlik-karti'),
+      onTap: () => kollukKimlikDuzenle(context),
+      padding: const EdgeInsets.fromLTRB(14, 12, 8, 12),
+      child: Row(children: [
+        CircleAvatar(backgroundColor: c.accSoft, child: Icon(Icons.badge_outlined, color: c.accInk)),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr('Tutanak bilgilerim'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w900)),
+            const SizedBox(height: 2),
+            Text(
+              satir.isEmpty
+                  ? tr('Adını, rütbeni, sicilini ve birimini bir kez yaz; her tutanağa kendiliğinden gelsin.')
+                  : [satir, if ((k['birim'] ?? '').isNotEmpty) k['birim']].join(' · '),
+              style: TextStyle(color: c.sub, fontSize: 13, height: 1.3),
+            ),
+          ]),
+        ),
+        Icon(Icons.edit_outlined, color: c.accInk),
+      ]),
+    );
+  }
+}
+
+/// Görevli bilgilerini düzenleme penceresi (yalnız cihazda kalır).
+Future<void> kollukKimlikDuzenle(BuildContext context) async {
+  final p = ProgressScope.read(context);
+  final alanlar = [('ad', tr('Ad soyad')), ('rutbe', tr('Rütbe / unvan')), ('sicil', tr('Sicil no')), ('birim', tr('Birim (şube, karakol, komutanlık)'))];
+  final ctrl = {for (final (k, _) in alanlar) k: TextEditingController(text: p.kollukKimlik[k] ?? '')};
+  final ok = await showDialog<bool>(
+    context: context,
+    builder: (ctx) => AlertDialog(
+      title: Text(tr('Tutanak bilgilerim')),
+      content: SingleChildScrollView(
+        child: Column(mainAxisSize: MainAxisSize.min, children: [
+          for (final (k, ad) in alanlar)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: TextField(key: ValueKey('kimlik-$k'), controller: ctrl[k], decoration: InputDecoration(labelText: ad)),
+            ),
+          Text(tr('Bu bilgiler yalnız cihazında kalır; tutanaklarda görevli ve birim satırlarına yazılır.'),
+              style: TextStyle(color: ctx.c.sub, fontSize: 12, height: 1.35)),
+        ]),
+      ),
+      actions: [
+        TextButton(onPressed: () => Navigator.pop(ctx, false), child: Text(tr('Vazgeç'))),
+        FilledButton(key: const ValueKey('kimlik-kaydet'), onPressed: () => Navigator.pop(ctx, true), child: Text(tr('Kaydet'))),
+      ],
+    ),
+  );
+  if (ok == true) p.setKollukKimlik({for (final e in ctrl.entries) e.key: e.value.text});
+  for (final c in ctrl.values) {
+    c.dispose();
   }
 }
 

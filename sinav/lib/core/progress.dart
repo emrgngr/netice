@@ -158,6 +158,10 @@ class Progress extends ChangeNotifier {
   /// Kolluk rehberinde seçilen görev (boşsa etkin sınava göre).
   String kollukRol = '';
 
+  /// Netice Kolluk tutanaklarında kendiliğinden yazılan görevli bilgileri
+  /// (ad, rutbe, sicil, birim). Yalnız cihazda kalır.
+  Map<String, String> kollukKimlik = {};
+
   List<String> exams = [];
   String activeExam = AppFlavor.defaultExam;
   final Map<String, String> examDates = {}; // sınav → yyyy-mm-dd
@@ -441,6 +445,11 @@ class Progress extends ChangeNotifier {
 
   void setKollukRol(String v) {
     kollukRol = v;
+    _changed();
+  }
+
+  void setKollukKimlik(Map<String, String> v) {
+    kollukKimlik = {for (final e in v.entries) if (e.value.trim().isNotEmpty) e.key: e.value.trim()};
     _changed();
   }
 
@@ -904,6 +913,7 @@ class Progress extends ChangeNotifier {
         'lineHeight': lineHeight,
         'ttsRate': ttsRate,
         'kollukRol': kollukRol,
+        'kollukKimlik': kollukKimlik,
         'applyDates': applyDates,
         'targetScores': targetScores,
         'hours': studyHours,
@@ -980,6 +990,7 @@ class Progress extends ChangeNotifier {
     lineHeight = (m['lineHeight'] as num?)?.toDouble() ?? 1.55;
     ttsRate = (m['ttsRate'] as num?)?.toDouble() ?? 1.0;
     kollukRol = '${m['kollukRol'] ?? ''}';
+    kollukKimlik = {for (final e in ((m['kollukKimlik'] as Map?) ?? const {}).entries) '${e.key}': '${e.value}'};
     applyDates
       ..clear()
       ..addAll({for (final e in ((m['applyDates'] as Map?) ?? {}).entries) '${e.key}': strs(e.value)});
