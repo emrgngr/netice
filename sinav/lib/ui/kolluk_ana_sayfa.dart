@@ -9,6 +9,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/kolluk_basucu.dart';
 import '../core/kolluk_rehber.dart';
+import '../core/kolluk_vaka.dart' show kollukVakalari;
 import '../core/models.dart';
 import '../l10n/l10n.dart';
 import 'app_menu.dart';
@@ -18,6 +19,7 @@ import 'kolluk_basucu_screen.dart';
 import 'kolluk_duyuru_screen.dart';
 import 'kolluk_logo.dart';
 import 'kolluk_rehber_screen.dart';
+import 'kolluk_vaka_screen.dart';
 import 'netice_kolluk_screen.dart';
 import 'notebook_screen.dart';
 import 'scope.dart';
@@ -70,6 +72,26 @@ class KollukAnaSayfa extends StatelessWidget {
         _Gorevim(rolId: rol.id, ad: p.nickname),
         const SizedBox(height: 14),
         const _HizliCevap(),
+        SectionTitle(tr('Suç ve vaka rehberi')),
+        TileGrid(phone: 2, wide: 4, minTile: 150, children: [
+          for (final v in kollukVakalari.take(7))
+            FeatureTile(
+              key: ValueKey('ana-vaka-${v.id}'),
+              icon: Icons.manage_search_rounded,
+              title: v.ad,
+              trailing: tr('{0} adım', [v.bolumler.fold<int>(0, (a, b) => a + b.adimlar.length)]),
+              arrow: false,
+              onTap: () => _push(context, KollukVakaDetay(id: v.id)),
+            ),
+          FeatureTile(
+            key: const ValueKey('ana-vaka-tumu'),
+            icon: Icons.format_list_bulleted_rounded,
+            title: tr('Tüm suçlar ve ortak adımlar'),
+            trailing: '${kollukVakalari.length}',
+            arrow: false,
+            onTap: () => KollukVakaScreen.open(context),
+          ),
+        ]),
         SectionTitle(tr('Saha araçları')),
         TileGrid(phone: 2, wide: 4, minTile: 150, children: [
           for (final (i, ad, aciklama, ac) in kollukSahaAraclari())

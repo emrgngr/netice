@@ -267,7 +267,11 @@ List<MenuGroup> _kollukMenu(BuildContext context) {
     MenuGroup(Icons.local_police_rounded, tr('Sahada'), [
       MenuEntry(Icons.bolt_rounded, tr('Hızlı cevap ve kolluk rehberi'), tr('Soru yaz, dayanak maddesiyle kısa cevap al; internetsiz'), _to(const KollukRehberiScreen()),
           keywords: 'rehber hızlı cevap ara gözaltı arama ifade'),
-      for (final (i, ad, aciklama, ac) in kollukSahaAraclari()) MenuEntry(i, ad, aciklama, ac, keywords: 'araç hesap süre tutanak kontrol listesi'),
+      for (final (i, ad, aciklama, ac) in kollukSahaAraclari())
+        MenuEntry(i, ad, aciklama, ac,
+            keywords: ad == tr('Suç ve vaka rehberi')
+                ? 'suç vaka soruşturma delil olay yeri ifade ilk müdahale yaralama hırsızlık tehdit hakaret aile içi şiddet uyuşturucu dolandırıcılık trafik kazası silah yağma cinsel istismar bilişim'
+                : 'araç hesap süre tutanak kontrol listesi'),
       MenuEntry(Icons.grid_view_rounded, tr('Saha kartları'), tr('Durdurma, yakalama, gözaltı, arama ve diğer durumlar'), _to(const KollukSahaKartlariScreen()),
           keywords: 'saha kartı durdurma yakalama gözaltı arama'),
       MenuEntry(Icons.hourglass_bottom_rounded, tr('Süreler ve sayılar'), tr('Gözaltı, itiraz, ruhsat, disiplin… bütün süreler'), _to(const KollukSureScreen()),
