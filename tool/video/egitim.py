@@ -29,7 +29,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from compose import draw_mark, ease_back, ease_out, clamp, duration, font, wrap  # noqa: E402
+from compose import draw_mark, ease_back, ease_out, clamp, duration, font, wrap, marka_yaz  # noqa: E402
 
 VERT = '--dikey' in sys.argv
 W, H, FPS = (1080, 1920, 30) if VERT else (1920, 1080, 30)
@@ -181,6 +181,15 @@ def text(frame, xy, s, fnt, fill, a=1.0, anchor='la'):
         return
     ov = Image.new('RGBA', frame.size, (0, 0, 0, 0))
     ImageDraw.Draw(ov).text(xy, s, font=fnt, fill=fill[:3] + (int(255 * a),), anchor=anchor, direction=DIR)
+    frame.alpha_composite(ov)
+
+
+def brand(frame, xy, fnt, fill, a=1.0, anchor='la'):
+    """"Netice" yazısı + marka işareti (™)."""
+    if a <= 0:
+        return
+    ov = Image.new('RGBA', frame.size, (0, 0, 0, 0))
+    marka_yaz(ImageDraw.Draw(ov), xy, 'Netice', fnt, fill[:3] + (int(255 * a),), anchor=anchor)
     frame.alpha_composite(ov)
 
 
@@ -406,7 +415,7 @@ def scene_cta_v(frame, sc, t, dur):
     mark, _ = draw_mark(190, t)
     frame.alpha_composite(mark, (int(cx - 95), 230))
     a = ease_out((t - 1.3) / 0.6)
-    text(frame, (cx, 520 + 20 * (1 - a)), 'Netice', F(110, True), (255, 255, 255), a, anchor='mm')
+    brand(frame, (cx, 520 + 20 * (1 - a)), F(110, True), (255, 255, 255), a, anchor='mm')
     a = ease_out((t - 1.7) / 0.6)
     d = ImageDraw.Draw(frame)
     sl = wrap(d, sc['baslik'], F(52, True), W - 140, LANG)
@@ -518,7 +527,7 @@ def scene_cta(frame, sc, t, dur):
     mark, tc = draw_mark(170, t)
     frame.alpha_composite(mark, (int(cx - 85), 90))
     a = ease_out((t - 1.3) / 0.6)
-    text(frame, (cx, 340 + 20 * (1 - a)), 'Netice', F(96, True), (255, 255, 255), a, anchor='mm')
+    brand(frame, (cx, 340 + 20 * (1 - a)), F(96, True), (255, 255, 255), a, anchor='mm')
     a = ease_out((t - 1.7) / 0.6)
     text(frame, (cx, 440), sc['baslik'], F(50, True), EMERALD, a, anchor='mm')
     fy = 510
@@ -713,7 +722,7 @@ def chrome(frame, sc, idx, t, total_t, steps_total):
         x = 70 if not RTL else W - 116
         top = 70 if VERT else 50
         frame.alpha_composite(mk, (x, top))
-        text(frame, (x + 62 if not RTL else x - 16, top + 23), 'Netice', F(30, True), (255, 255, 255), 1, anchor='rm' if RTL else 'lm')
+        brand(frame, (x + 62 if not RTL else x - 16, top + 23), F(30, True), (255, 255, 255), 1, anchor='rm' if RTL else 'lm')
         # Adım noktaları.
         n = steps_total
         cur = sc.get('adim', 0)

@@ -20,6 +20,7 @@ import 'dayanak.dart';
 import 'lesson.dart';
 import 'models.dart';
 import 'pdf_kota.dart' show SinavMagaza;
+import '../ui/brand_mark.dart';
 
 /// Belgeye hangi bölümlerin gireceği.
 class PdfOptions {
@@ -321,7 +322,7 @@ Future<Uint8List> _build(PdfRequest req, PdfOptions opt, _FontBytes fonts, _Word
             padding: const pw.EdgeInsets.only(bottom: 5),
             decoration: const pw.BoxDecoration(border: pw.Border(bottom: pw.BorderSide(color: _gold, width: .8))),
             child: pw.Row(children: [
-              pw.Text('Netice Sınav', style: pw.TextStyle(color: _em, fontWeight: pw.FontWeight.bold, fontSize: 9)),
+              pw.Text('Netice$kBrandMark Sınav', style: pw.TextStyle(color: _em, fontWeight: pw.FontWeight.bold, fontSize: 9)),
               pw.SizedBox(width: 8),
               pw.Expanded(
                 child: pw.Text(_x(req.title), maxLines: 1, overflow: pw.TextOverflow.clip, textAlign: pw.TextAlign.right,
@@ -394,7 +395,7 @@ pw.Widget _cover(PdfRequest req, _Words w, String date) => pw.Container(
       // Yeşil zemin üzerinde yazı daima beyaz (kullanıcı kuralı).
       child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
         pw.Row(children: [
-          pw.Text('NETİCE SINAV', style: pw.TextStyle(color: const PdfColor.fromInt(0xFFE9C46A), fontWeight: pw.FontWeight.bold, fontSize: 10, letterSpacing: 1.5)),
+          pw.Text('NETİCE$kBrandMark SINAV', style: pw.TextStyle(color: const PdfColor.fromInt(0xFFE9C46A), fontWeight: pw.FontWeight.bold, fontSize: 10, letterSpacing: 1.5)),
           pw.Spacer(),
           pw.Text(date, style: const pw.TextStyle(color: _white, fontSize: 9.5)),
         ]),
