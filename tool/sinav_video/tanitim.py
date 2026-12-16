@@ -277,7 +277,14 @@ def logo(h):
 _dev = {}
 
 
+# Netice Kolluk'un kendi ekranları (cd sinav && flutter test tool/kolluk/onizleme_test.dart
+# --dart-define=NETICE_APP=kolluk): senaryoda 'kolluk:<ad>' diye yazılır.
+KOLLUK_SHOTS = next((a.split('=', 1)[1] for a in sys.argv if a.startswith('--kolluk_ekranlar=')), f'{ROOT}/sinav/build/kolluk_uygulama')
+
+
 def shot_path(name):
+    if name.startswith('kolluk:'):
+        return f'{KOLLUK_SHOTS}/{name[len("kolluk:"):]}_gece.png'
     return f'{SHOTS}/{name}_gece.png'
 
 

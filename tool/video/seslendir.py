@@ -103,10 +103,22 @@ def main(lang):
     if '--sinav' in sys.argv:
         # Netice Sınav tanıtım videoları (tool/sinav_video/tanitim.py): kısa + bölüm bölüm.
         d = json.load(open(f'tool/sinav_video/senaryo_{lang}.json', encoding='utf-8'))
-        scenes = d['kisa'] + [s for b in d['bolumler'] for s in b['sahneler']] + d.get('kolluk_kisa', []) + d.get('kolluk', [])
+        scenes = d['kisa'] + [s for b in d['bolumler'] for s in b['sahneler']]
         # Türkçe sesler 'sinav-sesleri'nde; diğer diller ayrı sürümlerde (bir sürümde en çok 1000 dosya).
-        produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in scenes],
-                release='sinav-sesleri' if lang == 'tr' else f'sinav-sesleri-{lang}', check_credit=True)
+        rel = 'sinav-sesleri' if lang == 'tr' else f'sinav-sesleri-{lang}'
+        if '--yalniz-kolluk' not in sys.argv:
+            produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in scenes],
+                    release=rel, check_credit=True)
+        # Netice Kolluk tanıtımı yalnız Türkçe (kullanıcı kararı 2026-12-16). Daha ağır, kararlı ve tok
+        # bir anlatım: yüksek kararlılık ve benzerlik, hafif üslup, konuşmacı güçlendirme, biraz yavaş;
+        # sahneler önceki/sonraki metinle seslendirilir ki tonlama baştan sona tek parça aksın.
+        if lang == 'tr':
+            ayar = {'ses': os.environ.get('KOLLUK_VOICE_ID') or None, 'baglam': True,
+                    'voice_settings': {'stability': 0.62, 'similarity_boost': 0.85, 'style': 0.18,
+                                       'use_speaker_boost': True, 'speed': 0.94}}
+            for liste in ('kolluk_kisa', 'kolluk'):
+                produce(lang, [(f'sinav_{s["id"]}', s['metin'], f'build/sinav_video/audio/{s["id"]}.mp3') for s in d.get(liste, [])],
+                        release=rel, check_credit=True, ayar=ayar)
         return
     if '--akademi' in sys.argv:
         # Netice Akademi (tool/video/akademi.py): uzun eğitim videosu.
@@ -169,8 +181,10 @@ def credit_left():
         return None
 
 
-def produce(lang, jobs, release=RELEASE, check_credit=False):
-    """check_credit: önce önbellektekiler indirilir; eksiklerin karakter toplamı
+def produce(lang, jobs, release=RELEASE, check_credit=False, ayar=None):
+    """ayar: {'ses': voice_id, 'voice_settings': {...}, 'baglam': True} (Netice Kolluk anlatımı).
+    baglam: her sahne önceki/sonraki sahnenin metniyle seslendirilir; tonlama sahneden sahneye kopmaz.
+    check_credit: önce önbellektekiler indirilir; eksiklerin karakter toplamı
     kalan krediden fazlaysa hiç ses üretilmeden 3 koduyla çıkılır (yarım video olmasın)."""
     if not jobs:
         return
@@ -201,8 +215,13 @@ def produce(lang, jobs, release=RELEASE, check_credit=False):
                 time.sleep(5 * (attempt + 1))
         return False
 
+    ayar = ayar or {}
+    ek = json.dumps(ayar, sort_keys=True) if ayar else ''
+    komsu = {}
+    for i, (k, text, out) in enumerate(jobs):
+        komsu[k] = (jobs[i - 1][1] if i else '', jobs[i + 1][1] if i + 1 < len(jobs) else '')
     for k, text, out in jobs:
-        tag = hashlib.sha1(text.encode()).hexdigest()[:8]
+        tag = hashlib.sha1((text + ek).encode()).hexdigest()[:8]
         asset = f'ses_{lang}_{k}_{tag}.mp3'
         got = fetch(asset, out)
         if got:
@@ -227,12 +246,19 @@ def produce(lang, jobs, release=RELEASE, check_credit=False):
     for k, text, out, asset in missing:
         if not yedek:
             try:
-                vid = vid or voice_id()
-                data = api(f'/text-to-speech/{vid}?output_format=mp3_44100_128', {
+                vid = vid or ayar.get('ses') or voice_id()
+                govde = {
                     'text': text,
                     'model_id': MODEL,
-                    'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75},
-                })
+                    'voice_settings': ayar.get('voice_settings') or {'stability': 0.5, 'similarity_boost': 0.75},
+                }
+                if ayar.get('baglam'):
+                    once, sonra = komsu[k]
+                    if once:
+                        govde['previous_text'] = once
+                    if sonra:
+                        govde['next_text'] = sonra
+                data = api(f'/text-to-speech/{vid}?output_format=mp3_44100_128', govde)
             except QuotaError:
                 if not google_var():
                     sys.exit(3)

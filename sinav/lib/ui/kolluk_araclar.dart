@@ -15,9 +15,11 @@ import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../core/kolluk_vaka.dart' show kollukVakalari;
 import '../core/kolluk_tutanak.dart';
 import '../core/search.dart' show foldSearch, searchWords;
 import '../l10n/l10n.dart';
+import 'kolluk_vaka_screen.dart';
 import 'kolluk_saha_screen.dart';
 import 'kolluk_senaryo_screen.dart';
 import 'kolluk_tercuman_screen.dart';
@@ -448,6 +450,13 @@ class _KollukTutanakScreenState extends State<KollukTutanakScreen> {
   }
 }
 
+/// Kimliği verilen tutanak taslağını açar (Suç ve vaka rehberi bağlantıları).
+void kollukTutanakAc(BuildContext context, String id) {
+  for (final t in kollukTutanaklari()) {
+    if (t.id == id) return _push(context, _TutanakDetay(t: t));
+  }
+}
+
 class _TutanakDetay extends StatefulWidget {
   final KollukTutanakSablon t;
   const _TutanakDetay({required this.t});
@@ -721,6 +730,7 @@ class NedenNeticeKollukScreen extends StatelessWidget {
 
 /// Ana sayfa ve menüdeki "Saha araçları" kutusu için kısayol listesi.
 List<(IconData, String, String, void Function(BuildContext))> kollukSahaAraclari() => [
+      (Icons.manage_search_rounded, tr('Suç ve vaka rehberi'), tr('{0} suç: ilk müdahale, delil, ifade, arama, savcılık', [kollukVakalari.length]), KollukVakaScreen.open),
       (Icons.local_police_outlined, tr('Saha senaryoları'), tr('Olay yerinde ne yapardın? Adım adım karar, maddeye bağlı'), KollukSenaryoScreen.open),
       (Icons.translate_rounded, tr('Saha tercümanı'), tr('Yabancıyla konuş: hazır cümleler, 9 dil'), (c) => KollukTercumanScreen.open(c)),
       (Icons.handyman_outlined, tr('Saha becerileri'), tr('Telsiz alfabesi, eşkal hafızası, toparlanma'), KollukSahaScreen.open),

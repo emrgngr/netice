@@ -686,3 +686,11 @@ List<KollukTutanakSablon> kollukTutanaklari() {
     ),
   ];
 }
+
+/// Kimliği verilen tutanak taslağının adı (yoksa null).
+String? kollukTutanakAdi(String id) {
+  for (final t in kollukTutanaklari()) {
+    if (t.id == id) return t.ad;
+  }
+  return null;
+}
