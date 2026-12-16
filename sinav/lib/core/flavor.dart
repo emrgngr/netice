@@ -33,6 +33,9 @@ class AppFlavor {
   static const String feedName = kolluk ? 'kolluk' : 'sinav';
 
   /// Web sitesindeki sayfa.
+  /// Netice Kolluk'un sitedeki sayfası. Netice Sınav'daki "Netice Kolluk'u
+  /// indir" kartı buraya gider; mağaza bağlantıları açılınca sayfada olacak.
+  static const String kollukSayfasi = 'https://www.neticeoptik.com/netice-kolluk.html';
   static const String websiteUrl = kolluk ? 'https://www.neticeoptik.com/netice-kolluk.html' : 'https://www.neticeoptik.com/sinav';
 
   /// Ekrandaki metinlerde uygulama adı: Netice Kolluk derlemesinde "Netice Sınav"
