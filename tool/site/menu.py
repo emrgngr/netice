@@ -43,8 +43,10 @@ def header(sayfa, indir_href):
     des = [('indir.html#sss','sss','Sık sorulan sorular','Kurulum, okuma ve Pro hakkında'),
            ('indir.html#satin-alma','satin','Pro satın alma','Mağazadan güvenli ödeme'),
            ('sonuc.html','sonuc','Sonuçlarım','Öğrenciler sınav sonucunu görür'),
-           ('reklam-ver.html','reklam','Reklam verin','Sitemizde markanızı tanıtın'),
            ('indir.html#iletisim','ileti','İletişim','E-posta ve WhatsApp')]
+    # Reklam sayfası (reklam-ver.html) varsa Destek altında İletişim'den önce gösterilir.
+    if (KOK / 'reklam-ver.html').exists():
+        des.insert(3, ('reklam-ver.html','reklam','Reklam verin','Sitemizde markanızı tanıtın'))
     d = ''.join(kalem(*x, sayfa) for x in des)
     akt = lambda ls: any(x[0] == sayfa for x in ls)
     cur = lambda h: ' aria-current="page"' if h == sayfa else ''
