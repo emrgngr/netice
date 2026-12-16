@@ -319,7 +319,7 @@ Exam tip: In a Data Interpretation set, spend the first 30 seconds understanding
 | Mean | sum ÷ count; sum = mean × count |
 | Median | middle of sorted data |
 | Weighted average | closer to the larger group |
-| Standard deviation | unchanged by adding a constant; × \|k\| when scaled by k |
+| Standard deviation | unchanged by adding a constant; × ∣k∣ when scaled by k |
 | IQR | Q3 − Q1; resistant to outliers |
 | Normal | 68% / 95% / 99.7% within 1 / 2 / 3 SD |
 | Permutations | order matters: n!/(n − k)! |

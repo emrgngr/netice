@@ -157,9 +157,9 @@ If −2 ≤ x ≤ 3 and 1 ≤ y ≤ 4, then:
 
 | Statement | Meaning |
 |---|---|
-| \|x − a\| = k (k > 0) | x = a − k or x = a + k |
-| \|x − a\| < k | a − k < x < a + k |
-| \|x − a\| > k | x < a − k or x > a + k |
+| ∣x − a∣ = k (k > 0) | x = a − k or x = a + k |
+| ∣x − a∣ < k | a − k < x < a + k |
+| ∣x − a∣ > k | x < a − k or x > a + k |
 
 When the other side of an equation contains a variable, solve both cases and check each candidate in the original equation, because one case may produce an extraneous solution.
 
@@ -314,7 +314,7 @@ Exam tip: In sequence questions count *steps*, not terms: from term m to term n 
 | Quadratics | set to zero, factor; discriminant b² − 4ac |
 | Roots of x² + bx + c | sum −b, product c |
 | Inequalities | negative multiplier reverses the sign |
-| Absolute value | distance: \|x − a\| < k ⇔ a − k < x < a + k |
+| Absolute value | distance: ∣x − a∣ < k ⇔ a − k < x < a + k |
 | Exponential equations | common base, equal exponents |
 | Functions | substitute with brackets; inside first in compositions |
 | Sequences | aₙ = a₁ + (n − 1)d; aₙ = a₁rⁿ⁻¹ |
