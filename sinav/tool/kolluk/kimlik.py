@@ -47,6 +47,43 @@ def yuvarlak(im, oran=0.2237):
     return im
 
 
+def icerik():
+    """lib/content/all.g.dart'ı yalnız kolluk sınavlarının dersleriyle yeniden yazar.
+
+    Netice Sınav'ın 120'yi aşkın dersi derlemeye girmez; uygulama boyutu küçülür.
+    Hangi derslerin kalacağı lib/core/content.dart'taki 'Güvenlik' grubu
+    sınavlarının subjectIds listelerinden okunur (Content.exams ile aynı süzgeç).
+    """
+    src = open('lib/core/content.dart', encoding='utf-8').read()
+    sabit = {m.group(1): re.findall(r"'([^']+)'", m.group(2)) for m in re.finditer(r"static const (_\w+) = \[([^\]]*)\];", src)}
+    ids = set()
+    for m in re.finditer(r"Exam\((.*?)\),\n", src):
+        e = m.group(1)
+        if "group: 'Güvenlik'" not in e:
+            continue
+        liste = re.search(r"subjectIds: \[([^\]]*)\]", e).group(1)
+        ids |= set(re.findall(r"'([^']+)'", liste))
+        for ad in re.findall(r"\.\.\.(_\w+)", liste):
+            ids |= set(sabit[ad])
+    yol = 'lib/content/all.g.dart'
+    satirlar = open(yol, encoding='utf-8').read().split('\n')
+    tum = [l for l in satirlar if re.fullmatch(r"  subject_\w+,", l)]
+    kalan = []
+    for l in satirlar:
+        m = re.fullmatch(r"import '(\w+)\.g\.dart';", l)
+        if m and m.group(1) not in ids:
+            continue
+        m = re.fullmatch(r"  subject_(\w+),", l)
+        if m and m.group(1) not in ids:
+            continue
+        kalan.append(l)
+    yok = ids - {re.fullmatch(r"  subject_(\w+),", l).group(1) for l in tum}
+    if yok:
+        sys.exit(f'all.g.dart içinde bulunamayan dersler: {sorted(yok)}')
+    open(yol, 'w', encoding='utf-8').write('\n'.join(kalan))
+    print(f'İçerik: {len(ids)} / {len(tum)} ders derlemeye giriyor')
+
+
 def simgeler():
     kaynak = Image.open(SIMGE).convert('RGB')
     if kaynak.size != (1024, 1024):
@@ -94,6 +131,7 @@ def main():
     degistir('pubspec.yaml', 'display_name: Netice Sınav', f'display_name: {AD}', 1)
     degistir('pubspec.yaml', 'identity_name: EmineEbruGNGR.NeticeSinav', f'identity_name: {MSIX_KIMLIK}', 1)
     degistir('pubspec.yaml', 'logo_path: assets/brand/sinav_simge_1024.png', f'logo_path: {SIMGE}', 1)
+    icerik()
     simgeler()
     print(f'{AD} ({KIMLIK}) için hazır. Derlerken: --dart-define=NETICE_APP=kolluk')
 

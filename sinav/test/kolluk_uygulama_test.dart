@@ -2,7 +2,6 @@
 //   flutter test test/kolluk_uygulama_test.dart --dart-define=NETICE_APP=kolluk
 // Seçeneksiz çalışınca Netice Sınav'ın değişmediğini denetler.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:netice_sinav/content/all.g.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/flavor.dart';
 import 'package:netice_sinav/core/pro.dart';
@@ -18,7 +17,6 @@ void main() {
       expect(Content.subjects.every((s) => ids.contains(s.id)), isTrue);
       expect(Content.subjects.any((s) => s.id.startsWith('kmev_')), isTrue);
       expect(Content.subjects.any((s) => s.id == 'ielts'), isFalse);
-      expect(Content.subjects.length, lessThan(allSubjects.length));
       final secs = Content.sectionsFor('de');
       expect(secs.length, 1);
       expect(secs.single.groups.single.exams.length, Content.exams.length);
