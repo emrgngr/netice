@@ -106,7 +106,7 @@
     stilYuklendi = true;
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = '/reklam.css?v=1';
+    l.href = '/reklam.css?v=2';
     document.head.appendChild(l);
   }
 
@@ -437,11 +437,11 @@
   // "evReklam": false yazılırsa kapanır, "evReklamOrani": 0–1 sıklığı değiştirir.
   var EV_REKLAMLARI = [
     { id: 'ev_cooktatlihayat', ev: true, durum: 'aktif', tur: 'metin', tema: 'altin', reklamveren: 'Çook Tatlı Hayat',
-      logo: '/img/diger/cooktatlihayat.svg', baglanti: 'https://www.cooktatlihayat.com/', utmKampanya: 'ev_cooktatlihayat',
+      logo: '/img/diger/cooktatlihayat_yazi.png', baglanti: 'https://www.cooktatlihayat.com/', utmKampanya: 'ev_cooktatlihayat',
       baslik: { tr: 'Mutfakta tatlı bir mola', en: 'A sweet break in the kitchen', de: 'Eine süße Pause in der Küche', fr: 'Une pause gourmande en cuisine', es: 'Un dulce descanso en la cocina', it: 'Una dolce pausa in cucina', pt: 'Uma pausa doce na cozinha', ru: 'Сладкая пауза на кухне', ar: 'استراحة حلوة في المطبخ', az: 'Mətbəxdə şirin bir fasilə', zh: '厨房里的甜蜜时光', ja: 'キッチンで甘いひととき', ko: '주방에서의 달콤한 휴식', hi: 'रसोई में एक मीठा ब्रेक', id: 'Rehat manis di dapur' },
       metin: { tr: 'Lezzetli tarifler ve tatlı fikirler Çook Tatlı Hayat\'ta.', en: 'Tasty recipes and sweet ideas at Çook Tatlı Hayat.', de: 'Leckere Rezepte und süße Ideen bei Çook Tatlı Hayat.', fr: 'Recettes savoureuses et idées sucrées sur Çook Tatlı Hayat.', es: 'Recetas deliciosas e ideas dulces en Çook Tatlı Hayat.', it: 'Ricette gustose e idee dolci su Çook Tatlı Hayat.', pt: 'Receitas saborosas e ideias doces no Çook Tatlı Hayat.', ru: 'Вкусные рецепты и сладкие идеи на Çook Tatlı Hayat.', ar: 'وصفات لذيذة وأفكار حلوة على Çook Tatlı Hayat.', az: 'Dadlı reseptlər və şirin ideyalar Çook Tatlı Hayat-da.', zh: '在 Çook Tatlı Hayat 发现美味食谱和甜点灵感。', ja: 'Çook Tatlı Hayat でおいしいレシピと甘いアイデアを。', ko: 'Çook Tatlı Hayat에서 맛있는 레시피와 달콤한 아이디어를.', hi: 'Çook Tatlı Hayat पर स्वादिष्ट रेसिपी और मीठे आइडिया।', id: 'Resep lezat dan ide manis di Çook Tatlı Hayat.' } },
     { id: 'ev_sepetmix', ev: true, durum: 'aktif', tur: 'metin', tema: 'acik', reklamveren: 'SepetMix',
-      logo: '/img/diger/sepetmix.svg', baglanti: 'https://www.sepetmix.com/', utmKampanya: 'ev_sepetmix',
+      logo: '/img/diger/sepetmix_yazi.png', baglanti: 'https://www.sepetmix.com/', utmKampanya: 'ev_sepetmix',
       baslik: { tr: 'Aradığınız ürünler tek sepette', en: 'Everything you need in one basket', de: 'Alles, was Sie brauchen, in einem Korb', fr: 'Tout ce qu\'il vous faut dans un seul panier', es: 'Todo lo que buscas en una sola cesta', it: 'Tutto ciò che cerchi in un solo carrello', pt: 'Tudo o que você procura numa só cesta', ru: 'Всё нужное — в одной корзине', ar: 'كل ما تبحث عنه في سلة واحدة', az: 'Axtardığınız məhsullar bir səbətdə', zh: '所需商品，一篮搞定', ja: '欲しいものをひとつのカゴに', ko: '필요한 모든 것을 한 장바구니에', hi: 'आपकी ज़रूरत की हर चीज़ एक टोकरी में', id: 'Semua yang Anda cari dalam satu keranjang' },
       metin: { tr: 'SepetMix\'te kolay ve keyifli alışveriş.', en: 'Easy, enjoyable shopping at SepetMix.', de: 'Einfach und entspannt einkaufen bei SepetMix.', fr: 'Des achats simples et agréables sur SepetMix.', es: 'Compras fáciles y agradables en SepetMix.', it: 'Shopping facile e piacevole su SepetMix.', pt: 'Compras fáceis e agradáveis na SepetMix.', ru: 'Удобные и приятные покупки в SepetMix.', ar: 'تسوق سهل وممتع مع SepetMix.', az: 'SepetMix-də asan və xoş alış-veriş.', zh: '在 SepetMix 轻松愉快地购物。', ja: 'SepetMix で手軽で楽しいお買い物を。', ko: 'SepetMix에서 쉽고 즐거운 쇼핑을.', hi: 'SepetMix पर आसान और मज़ेदार ख़रीदारी।', id: 'Belanja mudah dan menyenangkan di SepetMix.' } },
   ];
