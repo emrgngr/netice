@@ -4,6 +4,11 @@
 Önce ekran görüntüleri:  cd sinav && flutter test tool/ekranlar_test.dart [--dart-define=DIL=<dil>]
 Sonra (depo kökünde):    python3 tool/sinav_kilavuz/kilavuz_pdf.py <dil> [çıktı.pdf]
 
+Netice Kolluk kılavuzu (ayrı uygulama): sonuna --kolluk ekle. Bölümler kilavuz_tr.json'daki
+'kolluk' yapısından gelir (tool/sinav_kilavuz/kolluk.py); uygulamaya özgü ekranlar
+sinav/build/kolluk_uygulama/'dan (cd sinav && flutter test tool/kolluk/onizleme_test.dart
+--dart-define=NETICE_APP=kolluk), yoksa Netice Sınav ekranları kullanılır.
+
 Metin kaynağı tool/sinav_kilavuz/kilavuz_tr.json (Türkçe). Diğer diller uygulamanın
 çeviri tablosundan gelir: sinav/assets/l10n/<dil>.json (Türkçe metin -> çeviri); PDF'e
 özgü birkaç başlık sinav/tool/l10n/ek.json'dadır. Çeviri eksikse İngilizcesi, o da
@@ -28,12 +33,21 @@ from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
 
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-DIL = sys.argv[1] if len(sys.argv) > 1 else 'tr'
-CIKTI = sys.argv[2] if len(sys.argv) > 2 else os.path.join(KOK, 'build', 'sinav_kilavuz', f'Netice_Sinav_Kilavuzu_{DIL}.pdf')
+KOLLUK = '--kolluk' in sys.argv   # Netice Kolluk (üçüncü uygulama) kılavuzu
+_arg = [a for a in sys.argv[1:] if not a.startswith('--')]
+DIL = _arg[0] if _arg else 'tr'
+AD = 'Netice Kolluk' if KOLLUK else 'Netice Sınav'
+CIKTI = _arg[1] if len(_arg) > 1 else os.path.join(KOK, 'build', 'sinav_kilavuz', f'{AD.replace(" ", "_").replace("ı", "i")}_Kilavuzu_{DIL}.pdf')
 EKRAN = os.path.join(KOK, 'sinav', 'build', 'ekranlar', '' if DIL == 'tr' else DIL)
+EKRAN_KOLLUK = os.path.join(KOK, 'sinav', 'build', 'kolluk_uygulama')
+SITE = 'www.neticeoptik.com/netice-kolluk' if KOLLUK else 'www.neticeoptik.com/sinav'
 RTL = DIL == 'ar'
 CJK = DIL in ('zh', 'ja')
 VERI = json.load(open(os.path.join(os.path.dirname(__file__), 'kilavuz_tr.json'), encoding='utf-8'))
+if KOLLUK:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import kolluk as _kolluk
+    VERI = _kolluk.cozumle(VERI)
 
 
 def _tablo(d):
@@ -51,6 +65,8 @@ def T(s, *args):
     if DIL != 'tr' and s not in _kendi:
         EKSIK.append(s)
     v = _ceviri.get(s, s)
+    if KOLLUK:
+        v = v.replace('Netice Sınav', 'Netice Kolluk')   # marka adı çevrilmez
     for i, a in enumerate(args):
         v = v.replace('{%d}' % i, str(a))
     return v
@@ -65,8 +81,10 @@ NAVY = HexColor('#0F1B3D')
 NAVY2 = HexColor('#16255A')
 NIGHT = HexColor('#08102A')
 EM = HexColor('#059669')      # zümrüt: üzerindeki yazı her zaman beyaz
+if KOLLUK:
+    EM = HexColor('#A9781C')  # Netice Kolluk: koyu altın (rütbe şeridi); üzerindeki yazı beyaz
 EM_L = HexColor('#10B981')
-TEAL = HexColor('#5EEAD4')
+TEAL = HexColor('#F1D58C') if KOLLUK else HexColor('#5EEAD4')
 PINK = HexColor('#E8467C')
 INK = HexColor('#0F1B3D')
 SUB = HexColor('#5A6383')
@@ -186,13 +204,27 @@ def tek(c, x, y, s, font, size, renk, hiza='l'):
 _img_cache = {}
 
 
+def _ekran_yolu(ad):
+    if ad.startswith('kolluk:'):
+        # Netice Kolluk uygulamasının kendi ekranı (o dilde, Türkçede kök klasörde); yoksa Netice Sınav ekranı.
+        kad, yedek = ad[len('kolluk:'):].partition('|')[::2]
+        for y in [os.path.join(EKRAN_KOLLUK, '' if DIL == 'tr' else DIL, f'{kad}_gunduz.png')]:
+            if os.path.exists(y):
+                return y
+        if not yedek:
+            return ''
+        ad = yedek
+    yol = os.path.join(EKRAN, f'{ad}_gunduz.png')
+    if not os.path.exists(yol):
+        yol = os.path.join(KOK, 'sinav', 'build', 'ekranlar', f'{ad}_gunduz.png')   # dilde yoksa Türkçesi
+    return yol
+
+
 def ekran(ad):
     """Ekran görüntüsü (gündüz); JPEG'e çevrilip küçültülür (PDF boyutu)."""
     if ad in _img_cache:
         return _img_cache[ad]
-    yol = os.path.join(EKRAN, f'{ad}_gunduz.png')
-    if not os.path.exists(yol):
-        yol = os.path.join(KOK, 'sinav', 'build', 'ekranlar', f'{ad}_gunduz.png')   # dilde yoksa Türkçesi
+    yol = _ekran_yolu(ad)
     if not os.path.exists(yol):
         print('UYARI ekran yok:', ad)
         _img_cache[ad] = None
@@ -239,6 +271,15 @@ def rakam(c, x, y, n, r=9):
 
 
 def logo(c, x, y, boy):
+    if KOLLUK:
+        # Rütbe şeridi (kullanıcı kararı 2026-12-16), köşeleri yuvarlatılmış.
+        c.saveState()
+        p = c.beginPath()
+        p.roundRect(x, y, boy, boy, boy * 0.22)
+        c.clipPath(p, stroke=0, fill=0)
+        c.drawImage(ImageReader(os.path.join(KOK, 'sinav', 'assets', 'brand', 'kolluk_simge_1024.png')), x, y, boy, boy)
+        c.restoreState()
+        return
     yol = os.path.join(KOK, 'sinav', 'assets', 'brand', 'sinav_simge_yuvarlak_1024.png')
     if not os.path.exists(yol):
         yol = os.path.join(KOK, 'sinav', 'assets', 'brand', 'sinav_simge_1024.png')
@@ -267,7 +308,7 @@ def kapak(c):
         for xx in range(30, int(W), 34):
             c.circle(xx, yy, 1.6, stroke=0, fill=1)
     logo(c, W / 2 - 80, H - 330, 160)
-    tek(c, W / 2, H - 395, 'Netice Sınav', 'X', 40, white, 'c')
+    tek(c, W / 2, H - 395, AD, 'X', 40, white, 'c')
     tek(c, W / 2, H - 432, T('Kullanım kılavuzu'), 'B', 20, TEAL, 'c')
     st = stil('kg', size=12, leading=18, renk=HexColor('#C9D2EA'), hiza=1)
     para(c, T('İlk açılıştan sınav gününe, adım adım. Her bölümün sesli videosu var.'), st, W / 2 - 200, H - 456, 400)
@@ -289,7 +330,7 @@ def kapak(c):
         rakam(c, cx + 16, cy - kh / 2 + 2, i + 1, 8)
         iki = para_h(a, stil('kb2', 'B', 8.6, 10.5, white), gw - 36) > 12
         para(c, a, stil('kb2', 'B', 8.6, 10.5, white), cx + 30, cy - kh / 2 + 2 + (10 if iki else 5), gw - 36)
-    tek(c, W / 2, 92, 'www.neticeoptik.com/sinav', 'B', 13, white, 'c')
+    tek(c, W / 2, 92, SITE, 'B', 13, white, 'c')
     tek(c, W / 2, 72, T('Android, iPhone, Windows ve Mac'), 'R', 10, HexColor('#9AA6C8'), 'c')
     tek(c, W / 2, 54, date.today().strftime('%m/%Y'), 'R', 8.5, HexColor('#6B78A0'), 'c')
     del st2
@@ -314,7 +355,7 @@ def icindekiler(c, baslar, no):
     y -= 60
     st = stil('v', size=10, leading=14.5, renk=SUB)
     kutu_h = para_h(T('Her bölümün sesli videosu uygulamada: Menü > Kullanım kılavuzu > Videoyu izle. Videoları indirip paylaşabilirsin.'), st, W - 2 * M - 60) + 26
-    c.setFillColor(HexColor('#E3F8EF'))
+    c.setFillColor(HexColor('#FBF3DE') if KOLLUK else HexColor('#E3F8EF'))
     c.roundRect(M, y - kutu_h, W - 2 * M, kutu_h, 12, stroke=0, fill=1)
     c.setFillColor(EM)
     c.circle(M + 24, y - kutu_h / 2, 11, stroke=0, fill=1)
@@ -436,13 +477,13 @@ def arka_kapak(c):
     c.setFillColor(NIGHT)
     c.rect(0, 0, W, H, stroke=0, fill=1)
     logo(c, W / 2 - 55, H / 2 + 60, 110)
-    tek(c, W / 2, H / 2 + 20, 'Netice Sınav', 'X', 28, white, 'c')
-    tek(c, W / 2, H / 2 - 10, T('Oku. Çöz. Neticeyi gör.'), 'B', 14, TEAL, 'c')
+    tek(c, W / 2, H / 2 + 20, AD, 'X', 28, white, 'c')
+    tek(c, W / 2, H / 2 - 10, T('Sahada doğru karar, sınavda net başarı.' if KOLLUK else 'Oku. Çöz. Neticeyi gör.'), 'B', 14, TEAL, 'c')
     st = stil('ak', size=11, leading=16, renk=HexColor('#C9D2EA'), hiza=1)
     para(c, T('Ücretsiz indir. Hesap gerekmez. Verilerin cihazında kalır.'), st, W / 2 - 200, H / 2 - 34, 400)
     c.setFillColor(EM)
     c.roundRect(W / 2 - 130, H / 2 - 120, 260, 40, 20, stroke=0, fill=1)
-    tek(c, W / 2, H / 2 - 105, 'www.neticeoptik.com/sinav', 'B', 13, white, 'c')
+    tek(c, W / 2, H / 2 - 105, SITE, 'B', 13, white, 'c')
     tek(c, W / 2, H / 2 - 150, 'App Store  ·  Google Play  ·  Microsoft Store  ·  Mac', 'R', 10, HexColor('#9AA6C8'), 'c')
     tek(c, W / 2, H / 2 - 172, 'info@neticeoptik.com', 'R', 10, HexColor('#9AA6C8'), 'c')
 
@@ -487,7 +528,7 @@ def main():
     baslar = ciz(canvas.Canvas(io.BytesIO(), pagesize=A4), {})
     EKSIK.clear()
     c = canvas.Canvas(CIKTI, pagesize=A4)
-    c.setTitle(f"Netice Sınav · {T('Kullanım kılavuzu')}")
+    c.setTitle(f"{AD} · {T('Kullanım kılavuzu')}")
     c.setAuthor('Netice')
     c.setSubject(T('Netice Sınav kullanım kılavuzu'))
     ciz(c, baslar)

@@ -1,35 +1,54 @@
 // Netice web sitesi: mobil menü, e-posta kopyalama ve video sekmeleri.
 (function () {
+  // Premium menü: masaüstünde açılır paneller, dar ekranda (ya da menü sığmazsa) sağdan açılan çekmece.
+  var kok = document.documentElement;
+  var nav = document.querySelector('header.nav');
   var btn = document.querySelector('.menu-btn');
   var menu = document.querySelector('.menu');
-  // Masaüstünde menü (özellikle çevrilmiş dillerde) tek satıra sığmıyorsa iki satıra geç; logo hiç sıkışmasın.
   var navWrap = document.querySelector('.nav .wrap');
+  var gruplar = [].slice.call(document.querySelectorAll('.m-grup'));
+  var perde = null;
+  if (nav && menu) { perde = document.createElement('div'); perde.className = 'm-perde'; nav.appendChild(perde); }
+  function grupKapat(haric) {
+    gruplar.forEach(function (g) { if (g !== haric) { g.classList.remove('acik'); var b = g.querySelector('.m-ac'); if (b) b.setAttribute('aria-expanded', 'false'); } });
+  }
+  function cekmeceKapat() {
+    if (!menu) return;
+    menu.classList.remove('open'); kok.classList.remove('menu-acik');
+    if (btn) btn.setAttribute('aria-expanded', 'false');
+  }
+  // Panel ekran dışına taşmasın (sağdaki "Destek" gibi): yatayda kaydır.
+  function hizala(g) {
+    var p = g.querySelector('.m-panel'); if (!p || kok.classList.contains('nav-cekmece')) return;
+    p.style.setProperty('--kay', '0px');
+    var r = p.getBoundingClientRect(), bosluk = 12, kay = 0;
+    if (r.right > window.innerWidth - bosluk) kay = window.innerWidth - bosluk - r.right;
+    if (r.left + kay < bosluk) kay = bosluk - r.left;
+    p.style.setProperty('--kay', Math.round(kay) + 'px');
+  }
   function menuOlc() {
     if (!navWrap || !menu) return;
-    var kok = document.documentElement;
-    kok.classList.remove('nav-dar', 'nav-sik', 'nav-acilir');
-    if (window.innerWidth <= 820) return; // telefonda zaten açılır menü
-    var sigmiyor = navWrap.scrollWidth > navWrap.clientWidth + 1;
-    var logo = navWrap.querySelector('.brand img.logo');
-    if (logo && logo.naturalWidth) {
-      var dogal = logo.naturalWidth / logo.naturalHeight * logo.getBoundingClientRect().height;
-      if (logo.getBoundingClientRect().width < dogal - 2) sigmiyor = true;
+    if (nav) kok.style.setProperty('--nav-h', nav.getBoundingClientRect().height + 'px');
+    var onceki = kok.classList.contains('nav-cekmece');
+    kok.classList.remove('nav-cekmece');
+    var dar = window.innerWidth <= 1060;
+    if (!dar) {
+      // Masaüstü: uzun dillerde menü sığmıyorsa çekmeceye geç (logo hiç sıkışmasın).
+      var sigmiyor = navWrap.scrollWidth > navWrap.clientWidth + 1;
+      var logo = navWrap.querySelector('.brand img.logo');
+      if (logo && logo.naturalWidth) {
+        var dogal = logo.naturalWidth / logo.naturalHeight * logo.getBoundingClientRect().height;
+        if (logo.getBoundingClientRect().width < dogal - 2) sigmiyor = true;
+      }
+      var son = navWrap.lastElementChild;
+      if (son && son.getBoundingClientRect().right > window.innerWidth) sigmiyor = true;
+      var ilk = menu.firstElementChild, cta = menu.lastElementChild;
+      if (ilk && cta && Math.abs(ilk.getBoundingClientRect().top - cta.getBoundingClientRect().top) > 8) sigmiyor = true;
+      dar = sigmiyor;
     }
-    var son = menu.lastElementChild, dil = navWrap.lastElementChild;
-    if (son && son.getBoundingClientRect().right > navWrap.getBoundingClientRect().right + 1) sigmiyor = true;
-    if (dil && dil !== menu && dil.getBoundingClientRect().right > window.innerWidth) sigmiyor = true;
-    if (!sigmiyor) return;
-    // İki satır: altta bütün menü. Menü satırı da kırılırsa önce sıkılaştır, yine sığmazsa açılır menü.
-    kok.classList.add('nav-dar');
-    var tekSatir = function () {
-      var ilk = menu.firstElementChild, son2 = menu.lastElementChild;
-      return !ilk || Math.abs(ilk.getBoundingClientRect().top - son2.getBoundingClientRect().top) < 8;
-    };
-    if (tekSatir()) return;
-    kok.classList.add('nav-sik');
-    if (tekSatir()) return;
-    kok.classList.remove('nav-dar', 'nav-sik');
-    kok.classList.add('nav-acilir');
+    if (dar) kok.classList.add('nav-cekmece');
+    else if (onceki) cekmeceKapat();
+    if (nav) kok.style.setProperty('--nav-h', nav.getBoundingClientRect().height + 'px');
   }
   menuOlc();
   window.addEventListener('resize', menuOlc);
@@ -38,9 +57,36 @@
   if (btn && menu) {
     btn.addEventListener('click', function () {
       var open = menu.classList.toggle('open');
+      kok.classList.toggle('menu-acik', open);
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (nav) kok.style.setProperty('--nav-h', nav.getBoundingClientRect().height + 'px');
+    });
+    menu.addEventListener('click', function (e) {
+      if (e.target.closest('a') && kok.classList.contains('nav-cekmece')) cekmeceKapat();
     });
   }
+  if (perde) perde.addEventListener('click', cekmeceKapat);
+  gruplar.forEach(function (g) {
+    var b = g.querySelector('.m-ac');
+    if (!b) return;
+    b.addEventListener('click', function () {
+      if (kok.classList.contains('nav-cekmece')) return;
+      var acik = !g.classList.contains('acik');
+      grupKapat(g);
+      g.classList.toggle('acik', acik);
+      b.setAttribute('aria-expanded', acik ? 'true' : 'false');
+      if (acik) hizala(g);
+    });
+    g.addEventListener('mouseenter', function () { hizala(g); });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.m-grup')) grupKapat(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var acikGrup = gruplar.filter(function (g) { return g.classList.contains('acik'); })[0];
+    grupKapat();
+    if (acikGrup) acikGrup.querySelector('.m-ac').focus();
+    if (menu && menu.classList.contains('open')) { cekmeceKapat(); if (btn) btn.focus(); }
+  });
   document.querySelectorAll('[data-copy]').forEach(function (b) {
     b.addEventListener('click', function () {
       var text = b.getAttribute('data-copy');
