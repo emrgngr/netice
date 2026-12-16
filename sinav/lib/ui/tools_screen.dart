@@ -216,6 +216,7 @@ class ReadingSettingsScreen extends StatelessWidget {
           TileGrid(phone: 2, wide: 4, minTile: 150, children: [
             for (final (id, name, text) in [
               if (AppFlavor.kolluk) ...[
+                ('muhur', tr('Mühür'), tr('Yaylılar, arp, koro ve kule çanı; ağır ve görkemli final')),
                 ('toren', tr('Tören'), tr('Ağır ve resmî: koyu bakır üflemeliler, derin timpani ve gong')),
                 ('operasyon', tr('Operasyon'), tr('Hızlı nabız, gergin sekans, kahramanca çözülen final')),
                 ('gorev', tr('Görev'), tr('Marş ritmi, parlak bakır üflemeliler, timpani ve büyük vuruş')),
