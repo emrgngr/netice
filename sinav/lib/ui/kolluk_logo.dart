@@ -54,7 +54,10 @@ class KollukLockup extends StatelessWidget {
 
   /// Koyu zeminde yazılar beyaz.
   final bool onDark;
-  const KollukLockup({super.key, this.height = 40, this.stil = kollukLogoStil, this.onDark = false});
+
+  /// Yalnız "Netice / KOLLUK" yazısı (açılışta kalkan ayrıca çizilir).
+  final bool sadeceYazi;
+  const KollukLockup({super.key, this.height = 40, this.stil = kollukLogoStil, this.onDark = false, this.sadeceYazi = false});
 
   @override
   Widget build(BuildContext context) {
@@ -70,8 +73,7 @@ class KollukLockup extends StatelessWidget {
     tp.dispose();
     kp.dispose();
     return Row(mainAxisSize: MainAxisSize.min, children: [
-      KollukLogo(size: height, stil: stil),
-      SizedBox(width: height * .26),
+      if (!sadeceYazi) ...[KollukLogo(size: height, stil: stil), SizedBox(width: height * .26)],
       Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text('Netice', style: ust, maxLines: 1, softWrap: false),
         SizedBox(height: height * .08),
