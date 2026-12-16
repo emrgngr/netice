@@ -1255,11 +1255,11 @@
      "maddeler": [
       "Categoria própria no menu",
       "Caminho de estudo por função",
-      "Mevzuat, aulas, hap bilgi, banco de questões",
-      "Dicionário com 72 termos policiais"
+      "Legislação, aulas, dicas, banco de questões",
+      "Dicionário com mais de 860 termos"
      ],
-     "metin": "No topo do menu agora existem três categorias: Exames nacionais, Exames internacionais e Netice Kolluk. O Netice Kolluk reúne num só lugar tudo o que interessa às forças de segurança: polícia, jandarmaria, guarda costeira, vigia, segurança privada, pessoal militar, guarda alfandegária e agentes de execução penal. Escolha a sua função e saia com um caminho de estudo feito para você. Na aba mevzuat, leis, regulamentos e diretrizes aparecem com link para o texto oficial; ao lado, as aulas, os hap bilgi, um banco com mais de oito mil e duzentas questões em constante crescimento e um dicionário com os artigos de base.",
-     "_kaynak": "a201172dd5"
+     "metin": "No topo do menu agora há três categorias: Exames nacionais, Exames internacionais e Netice Kolluk. O Netice Kolluk reúne em um só lugar tudo o que interessa às forças de segurança: polícia, gendarmaria, guarda costeira, guarda noturno, segurança privada, pessoal militar, fiscalização aduaneira e agentes penitenciários. Escolha a sua função e saia com um caminho de estudo feito para você. Na aba Mevzuat, leis, regulamentos e diretrizes vêm com link para o texto oficial; ao lado, as aulas, os hap bilgi, um banco com mais de vinte e um mil questões em constante crescimento e o dicionário com artigo de base.",
+     "_kaynak": "fd5ebf13d2"
     },
     {
      "id": "d_guv_merkez",
@@ -1989,6 +1989,508 @@
      "_kaynak": "787d08acf0"
     }
    ]
+  }
+ ],
+ "kolluk_kisa": [
+  {
+   "id": "klk_kanca",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "manset": "POLÍCIA, GENDARMARIA,\nGUARDA, MILITAR",
+   "rozet": "NETICE KOLLUK",
+   "metin": "Polícia, gendarmaria, guarda costeira, guarda noturno e pessoal militar: tudo o que interessa às forças de segurança, em um só lugar, no Netice Kolluk.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "em um só lugar",
+     "yazi": "Tudo em um só lugar",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "26651e9196"
+  },
+  {
+   "id": "klk_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "manset": "TODA A LEGISLAÇÃO\nARTIGO POR ARTIGO",
+   "metin": "Leis, regulamentos e circulares; cada assunto ligado ao texto oficial.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "texto oficial",
+     "yazi": "Com link do texto oficial",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "acc38e2375"
+  },
+  {
+   "id": "klk_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "manset": "21.000+ QUESTÕES\nRESPOSTA JUSTIFICADA",
+   "metin": "Mais de vinte e um mil questões; cada resposta vem com justificativa e artigo de base.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "justificativa",
+     "yazi": "Com artigo de base",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "bfac908f59"
+  },
+  {
+   "id": "klk_hata",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "manset": "NÃO ERRE\nNO CAMPO",
+   "metin": "Os erros mais comuns no campo e no escritório, com a forma correta.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "forma correta",
+     "yazi": "Erro e forma correta",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "1d72be7ad3"
+  },
+  {
+   "id": "klk_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "ekran2": "tel_96h_kolluk_sozluk",
+   "ekran2_pc": "pc_96h_kolluk_sozluk",
+   "manset": "HAP BİLGİ\nE DICIONÁRIO",
+   "metin": "Mais de sete mil e trezentos hap bilgi e um dicionário de segurança com artigo de base.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "hap bilgi",
+     "yazi": "7.300+ cartões",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "dicionário",
+     "yazi": "860+ termos",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ],
+     "ekran2": true
+    }
+   ],
+   "_kaynak": "749ab782c5"
+  },
+  {
+   "id": "klk_kapanis",
+   "tur": "kapanis",
+   "baslik": "Prepare-se para a sua função.",
+   "maddeler": [
+    "Baixe grátis",
+    "Sem precisar de conta",
+    "Funciona sem internet"
+   ],
+   "metin": "Dentro do Netice Sınav, de graça: Netice Kolluk.",
+   "_kaynak": "528380455a"
+  }
+ ],
+ "kolluk": [
+  {
+   "id": "kl_kapak",
+   "tur": "kapak",
+   "baslik": "Tudo da segurança pública em um só lugar",
+   "rozet": "21.000+ QUESTÕES",
+   "maddeler": [
+    "Polícia",
+    "Gendarmaria",
+    "Guarda Costeira",
+    "Guarda noturno",
+    "Segurança privada",
+    "Pessoal militar",
+    "Fiscalização aduaneira",
+    "Agente penitenciário"
+   ],
+   "metin": "O Netice Kolluk foi criado para polícia, gendarmaria, guarda costeira, guarda noturno, segurança privada, pessoal militar, fiscalização aduaneira e agentes penitenciários. Candidatos se preparam para a prova, quem já está na função se prepara para o campo. Tudo o que interessa às forças de segurança, em um só lugar.",
+   "_kaynak": "d0ba97a5a0"
+  },
+  {
+   "id": "kl_basla",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "baslik": "Uma seção própria no menu",
+   "metin": "Toque no cartão Netice Kolluk no topo do menu. Na aba Começar, a Netice Kolluk Akademi recebe você e mostra o resumo da seção: noventa e dois temas de legislação, mais de vinte e um mil questões, mais de sete mil e trezentos hap bilgi e os textos oficiais. Os números crescem sozinhos conforme entra conteúdo novo.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "resumo",
+     "yazi": "Resumo da seção",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "8bdc7789dc"
+  },
+  {
+   "id": "kl_yol",
+   "tur": "ekran",
+   "ekran": "tel_96k_kolluk_rehberi",
+   "ekran_pc": "pc_96k_kolluk_rehberi",
+   "baslik": "Caminho de estudo pela sua função",
+   "metin": "Escolha a sua função: policial, candidato à Academia de Polícia, gendarmaria, guarda costeira, guarda noturno, segurança privada, pessoal militar, fiscalização aduaneira, agente penitenciário ou promoção de patente. Sai um caminho de estudo para você: primeiro os temas básicos, depois um simulado de cinquenta questões da sua função.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      486,
+      374,
+      720
+     ],
+     "kelime": "caminho de estudo",
+     "yazi": "Caminho só seu",
+     "kutu_pc": [
+      208,
+      494,
+      1156,
+      600
+     ]
+    }
+   ],
+   "_kaynak": "f7615d35b3"
+  },
+  {
+   "id": "kl_teskilat",
+   "tur": "ekran",
+   "ekran": "tel_96c_kolluk_teskilat",
+   "ekran_pc": "pc_96c_kolluk_teskilat",
+   "ekran2": "tel_96j_teskilat_detay",
+   "ekran2_pc": "pc_96j_teskilat_detay",
+   "baslik": "Corporações",
+   "metin": "A aba Teşkilatlar reúne as corporações de segurança em seis categorias, conforme o lugar delas na lei. De cada uma, em uma só página: a autoridade a que se subordina, a área de atuação, os poderes e a legislação com o número do artigo.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      368,
+      374,
+      604
+     ],
+     "kelime": "seis categorias",
+     "yazi": "6 categorias",
+     "kutu_pc": [
+      208,
+      266,
+      1156,
+      450
+     ]
+    }
+   ],
+   "_kaynak": "69499ecbbe"
+  },
+  {
+   "id": "kl_hatalar",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "baslik": "Erros e falsos consensos",
+   "metin": "Os erros mais comuns na função se dividem em campo e escritório. Em cada cartão vem primeiro o erro, depois a forma correta e o artigo de base. Teste você mesmo os falsos consensos no teste Verdadeiro ou falso.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      224,
+      374,
+      320
+     ],
+     "kelime": "campo e escritório",
+     "yazi": "Campo e escritório",
+     "kutu_pc": [
+      248,
+      160,
+      770,
+      200
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "artigo de base",
+     "yazi": "Forma correta e base legal",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "810d484edd"
+  },
+  {
+   "id": "kl_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "baslik": "Legislação e textos oficiais",
+   "metin": "Leis, regulamentos, diretrizes e circulares da Presidência, em oito seções. O número e a data de cada texto aparecem, e o texto oficial abre com um toque. Quando a legislação muda, o app avisa você.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "oito seções",
+     "yazi": "8 seções de legislação",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "b8c6ed2956"
+  },
+  {
+   "id": "kl_anlatim",
+   "tur": "ekran",
+   "ekran": "tel_96e_kolluk_anlatim",
+   "ekran_pc": "pc_96e_kolluk_anlatim",
+   "ekran2": "tel_95_kolluk_konu",
+   "ekran2_pc": "pc_95_kolluk_konu",
+   "baslik": "Aula artigo por artigo",
+   "metin": "Aulas com os números dos artigos do texto oficial, tema por tema. Detenção, busca, uso da força, disciplina; no fim de cada tema, também os erros mais comuns dele.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      200,
+      374,
+      700
+     ],
+     "kelime": "tema por tema",
+     "yazi": "Temas aula por aula",
+     "kutu_pc": [
+      208,
+      186,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "c57fb7ccbe"
+  },
+  {
+   "id": "kl_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "baslik": "Hap bilgi e cartões de campo",
+   "metin": "Informações que mais caem, prazos e números, um cartão para cada artigo e cartões de campo. Vire o cartão, aprenda; o que você não sabe cai na lista de revisão.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "prazos e números",
+     "yazi": "Prazos reunidos",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "c43335ed75"
+  },
+  {
+   "id": "kl_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "baslik": "Banco de questões e respostas justificadas",
+   "metin": "Mais de vinte e um mil questões baseadas em casos fictícios. Cada resposta tem justificativa e artigo de base. Teste misto, simulado de cinquenta questões, teste de números de leis e simulado da sua função esperam por você.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "simulado",
+     "yazi": "50 questões, 60 minutos",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "2f26b633a9"
+  },
+  {
+   "id": "kl_sozluk",
+   "tur": "ekran",
+   "ekran": "tel_96h_kolluk_sozluk",
+   "ekran_pc": "pc_96h_kolluk_sozluk",
+   "baslik": "Dicionário de segurança",
+   "metin": "Mais de oitocentos e sessenta termos, com definição curta e artigo de base. Escolha uma área, pesquise, estude com cartões ou teste-se com o teste do dicionário.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "Escolha uma área",
+     "yazi": "11 áreas",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ]
+    }
+   ],
+   "_kaynak": "7fe2e8cb15"
+  },
+  {
+   "id": "kl_hizli",
+   "tur": "ekran",
+   "ekran": "tel_93_hizli_cevap",
+   "ekran_pc": "pc_93_hizli_cevap",
+   "baslik": "Resposta rápida",
+   "metin": "Digite na busca tomada de depoimento, prazo de detenção ou porte de arma; no topo aparece a resposta curta, o artigo de base e o link Ir ao tema. Funciona sem internet.",
+   "_kaynak": "de1b005ae0"
+  },
+  {
+   "id": "kl_kariyer",
+   "tur": "ekran",
+   "ekran": "tel_96i_kolluk_kariyer",
+   "ekran_pc": "pc_96i_kolluk_kariyer",
+   "ekran2": "tel_73_mulakat_provasi",
+   "ekran2_pc": "pc_73_mulakat_provasi",
+   "baslik": "Carreira e ferramentas de campo",
+   "metin": "Cronômetro de aptidão física, simulado de entrevista, modo plantão e calendário de promoções. Academia de Polícia, guarda noturno, subtenente e provas de promoção também estão aqui.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "Cronômetro",
+     "yazi": "Ferramentas de carreira",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      484
+     ]
+    }
+   ],
+   "_kaynak": "7264caf04c"
+  },
+  {
+   "id": "kl_kapanis",
+   "tur": "kapanis",
+   "baslik": "Prepare-se para a sua função.",
+   "maddeler": [
+    "Baixe grátis",
+    "Sem precisar de conta",
+    "Funciona sem internet"
+   ],
+   "metin": "O Netice Kolluk está dentro do app Netice Sınav e é gratuito. As informações se baseiam no texto oficial; para procedimentos definitivos, consulte o texto atualizado. Sucesso na sua função.",
+   "_kaynak": "e1f0a67ef7"
   }
  ]
 }

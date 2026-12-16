@@ -1253,13 +1253,13 @@
      "ekran2_pc": "pc_96b_kolluk_mevzuat",
      "baslik": "Netice Kolluk: 모든 것을 한곳에",
      "maddeler": [
-      "메뉴의 별도 카테고리",
+      "메뉴 속 별도 카테고리",
       "직무별 학습 경로",
-      "Mevzuat, 강의, 핵심 정보, 문제은행",
-      "72개 용어 치안 사전"
+      "Mevzuat, 강의, 핫 지식, 문제은행",
+      "860개 넘는 법 집행 용어사전"
      ],
-     "metin": "이제 메뉴 맨 위에 세 가지 카테고리가 있어요. 국내 시험, 국제 시험, 그리고 Netice Kolluk. Netice Kolluk는 경찰, 헌병, 해양경비, 야간 경비원, 민간 경비, 군 인력, 세관 보호, 교정 보호까지 치안과 관련된 모든 것을 한곳에 모아 줘요. 맡은 직무를 고르면, 나에게 맞는 학습 경로가 나와요. mevzuat 탭에서는 법률, 규정, 지침을 공식 문서 링크와 함께 볼 수 있고, 강의, 핵심 정보 카드, 팔천이백 문제가 넘고 계속 늘어나는 문제은행, 근거 조항이 달린 용어 사전이 나란히 있어요.",
-     "_kaynak": "a201172dd5"
+     "metin": "메뉴 맨 위에 이제 카테고리가 세 개 있어요. 국내 시험, 국제 시험, 그리고 Netice Kolluk. Netice Kolluk는 경찰, 헌병대, 해양경비, 야간 순찰원, 민간 경비, 군 인력, 세관 보호, 교정 보호까지, 법 집행과 관련된 모든 것을 한곳에 모았어요. 직무를 고르면 나에게 맞는 학습 경로가 나와요. mevzuat 탭에서는 법률, 규정, 지침을 공식 원문 링크와 함께 볼 수 있고, 강의, 핫 지식 카드, 이만 천 개가 넘고 계속 늘어나는 문제은행, 근거 조문이 달린 용어사전이 나란히 있어요.",
+     "_kaynak": "fd5ebf13d2"
     },
     {
      "id": "d_guv_merkez",
@@ -1989,6 +1989,508 @@
      "_kaynak": "787d08acf0"
     }
    ]
+  }
+ ],
+ "kolluk_kisa": [
+  {
+   "id": "klk_kanca",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "manset": "경찰, 헌병,\n순찰원, 군인",
+   "rozet": "NETİCE KOLLUK",
+   "metin": "경찰, 헌병대, 해양경비, 야간 순찰원, 군 인력까지. 법 집행에 관한 모든 것이 한곳, Netice Kolluk에 있어요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "한곳",
+     "yazi": "모든 것을 한곳에",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "26651e9196"
+  },
+  {
+   "id": "klk_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "manset": "모든 MEVZUAT\n조문별로",
+   "metin": "법률, 규정, 지침까지. 모든 주제가 공식 원문과 연결돼 있어요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "공식 원문",
+     "yazi": "공식 원문 링크",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "acc38e2375"
+  },
+  {
+   "id": "klk_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "manset": "21,000+ 문제\n해설 있는 답",
+   "metin": "이만 천 개가 넘는 문제. 모든 답에 해설과 근거 조문이 함께 있어요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "해설",
+     "yazi": "근거 조문 포함",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "bfac908f59"
+  },
+  {
+   "id": "klk_hata",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "manset": "현장에서\n실수하지 마",
+   "metin": "현장과 사무실에서 가장 자주 하는 실수를 정답과 함께 알려드려요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "정답과 함께",
+     "yazi": "실수와 정답",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "1d72be7ad3"
+  },
+  {
+   "id": "klk_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "ekran2": "tel_96h_kolluk_sozluk",
+   "ekran2_pc": "pc_96h_kolluk_sozluk",
+   "manset": "핫 지식\n그리고 사전",
+   "metin": "칠천 삼백 개가 넘는 핫 지식과 근거 조문이 달린 법 집행 용어사전이에요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "핫 지식",
+     "yazi": "7,300+ 카드",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "용어사전",
+     "yazi": "860+ 용어",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ],
+     "ekran2": true
+    }
+   ],
+   "_kaynak": "749ab782c5"
+  },
+  {
+   "id": "klk_kapanis",
+   "tur": "kapanis",
+   "baslik": "직무를 준비하세요.",
+   "maddeler": [
+    "무료 다운로드",
+    "계정 필요 없음",
+    "인터넷 없이 사용 가능"
+   ],
+   "metin": "Netice Sınav 안에서 무료로, Netice Kolluk.",
+   "_kaynak": "528380455a"
+  }
+ ],
+ "kolluk": [
+  {
+   "id": "kl_kapak",
+   "tur": "kapak",
+   "baslik": "법 집행의 모든 것을 한곳에",
+   "rozet": "21,000+ 문제",
+   "maddeler": [
+    "경찰",
+    "헌병대",
+    "해양경비",
+    "야간 순찰원",
+    "민간 경비",
+    "군 인력",
+    "세관 보호",
+    "교정 보호"
+   ],
+   "metin": "Netice Kolluk는 경찰, 헌병대, 해양경비, 야간 순찰원, 민간 경비, 군 인력, 세관 보호, 교정 보호를 위해 만들었어요. 지원자는 시험을, 현직자는 현장을 준비해요. 법 집행에 관한 모든 것이 한곳에 있어요.",
+   "_kaynak": "d0ba97a5a0"
+  },
+  {
+   "id": "kl_basla",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "baslik": "메뉴 속 별도 섹션",
+   "metin": "메뉴 맨 위의 Netice Kolluk 카드를 눌러 보세요. 시작 탭에서 Netice Kolluk 아카데미가 맞아 주고 구성 요약을 보여 줘요. mevzuat 주제 아흔두 개, 이만 천 개가 넘는 문제, 칠천 삼백 개가 넘는 핫 지식, 그리고 공식 원문이에요. 숫자는 새 콘텐츠가 추가될 때마다 저절로 늘어나요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "요약",
+     "yazi": "섹션 요약",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "8bdc7789dc"
+  },
+  {
+   "id": "kl_yol",
+   "tur": "ekran",
+   "ekran": "tel_96k_kolluk_rehberi",
+   "ekran_pc": "pc_96k_kolluk_rehberi",
+   "baslik": "직무별 학습 경로",
+   "metin": "직무를 골라 보세요. 경찰, 경찰대 지원자, 헌병대, 해양경비, 야간 순찰원, 민간 경비, 군 인력, 세관 보호, 교정 보호, 아니면 승진이에요. 나에게 맞는 학습 경로가 나와요. 먼저 기본 주제, 그다음 직무 맞춤 오십 문제 모의시험이에요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      486,
+      374,
+      720
+     ],
+     "kelime": "학습 경로",
+     "yazi": "나만의 경로",
+     "kutu_pc": [
+      208,
+      494,
+      1156,
+      600
+     ]
+    }
+   ],
+   "_kaynak": "f7615d35b3"
+  },
+  {
+   "id": "kl_teskilat",
+   "tur": "ekran",
+   "ekran": "tel_96c_kolluk_teskilat",
+   "ekran_pc": "pc_96c_kolluk_teskilat",
+   "ekran2": "tel_96j_teskilat_detay",
+   "ekran2_pc": "pc_96j_teskilat_detay",
+   "baslik": "조직",
+   "metin": "조직 탭은 법 집행 조직을 법에 따른 위치별로 여섯 개 카테고리로 묶어 줘요. 각 조직의 소속 기관, 업무 범위, 권한, 관련 법령이 조문 번호와 함께 한 페이지에 있어요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      368,
+      374,
+      604
+     ],
+     "kelime": "여섯 개 카테고리",
+     "yazi": "6개 카테고리",
+     "kutu_pc": [
+      208,
+      266,
+      1156,
+      450
+     ]
+    }
+   ],
+   "_kaynak": "69499ecbbe"
+  },
+  {
+   "id": "kl_hatalar",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "baslik": "실수와 잘못 알려진 상식",
+   "metin": "직무에서 가장 흔한 실수는 현장과 사무실로 나뉘어요. 카드마다 먼저 실수, 그다음 정답과 근거 조문이 적혀 있어요. 맞다고 잘못 알려진 내용은 맞음·틀림 테스트로 직접 확인해 보세요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      224,
+      374,
+      320
+     ],
+     "kelime": "현장과 사무실",
+     "yazi": "현장과 사무실",
+     "kutu_pc": [
+      248,
+      160,
+      770,
+      200
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "근거 조문",
+     "yazi": "정답과 근거",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "810d484edd"
+  },
+  {
+   "id": "kl_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "baslik": "Mevzuat와 공식 원문",
+   "metin": "법률, 규정, 지침, 대통령 지침이 여덟 개 섹션에 있어요. 각 문서의 번호와 날짜가 적혀 있고, 공식 원문은 한 번 터치로 열려요. mevzuat가 바뀌면 앱이 알려 드려요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "여덟 개 섹션",
+     "yazi": "mevzuat 8개 섹션",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "b8c6ed2956"
+  },
+  {
+   "id": "kl_anlatim",
+   "tur": "ekran",
+   "ekran": "tel_96e_kolluk_anlatim",
+   "ekran_pc": "pc_96e_kolluk_anlatim",
+   "ekran2": "tel_95_kolluk_konu",
+   "ekran2_pc": "pc_95_kolluk_konu",
+   "baslik": "조문별 강의",
+   "metin": "강의는 공식 원문의 조문 번호와 함께 주제별로 이어져요. 체포 구금, 수색, 물리력 사용, 징계까지요. 각 주제 끝에는 그 주제의 자주 하는 실수도 있어요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      200,
+      374,
+      700
+     ],
+     "kelime": "주제별로",
+     "yazi": "강의별 주제",
+     "kutu_pc": [
+      208,
+      186,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "c57fb7ccbe"
+  },
+  {
+   "id": "kl_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "baslik": "핫 지식과 현장 카드",
+   "metin": "자주 나오는 정보, 기간과 숫자, 조문별 카드, 그리고 현장 카드예요. 카드를 넘겨 외우고, 모르는 건 복습 목록에 쌓여요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "기간과 숫자",
+     "yazi": "기간을 한눈에",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "c43335ed75"
+  },
+  {
+   "id": "kl_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "baslik": "문제은행과 해설 있는 답",
+   "metin": "가상 사건에 기반한 이만 천 개가 넘는 문제예요. 모든 답에 해설과 근거 조문이 있어요. 종합 테스트, 오십 문제 모의시험, 법률 번호 테스트, 직무 맞춤 모의시험이 기다려요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "모의시험",
+     "yazi": "50문제, 60분",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "2f26b633a9"
+  },
+  {
+   "id": "kl_sozluk",
+   "tur": "ekran",
+   "ekran": "tel_96h_kolluk_sozluk",
+   "ekran_pc": "pc_96h_kolluk_sozluk",
+   "baslik": "법 집행 용어사전",
+   "metin": "팔백 육십 개가 넘는 용어를 짧은 정의와 근거 조문으로 담았어요. 분야를 고르고, 검색하고, 카드로 공부하거나 사전 테스트로 확인해 보세요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "분야를 고르고",
+     "yazi": "11개 분야",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ]
+    }
+   ],
+   "_kaynak": "7fe2e8cb15"
+  },
+  {
+   "id": "kl_hizli",
+   "tur": "ekran",
+   "ekran": "tel_93_hizli_cevap",
+   "ekran_pc": "pc_93_hizli_cevap",
+   "baslik": "빠른 답변",
+   "metin": "검색창에 진술 청취, 구금 기간, 총기 면허를 입력해 보세요. 맨 위에 짧은 답과 근거 조문, 주제로 이동 링크가 나와요. 인터넷 없이도 작동해요.",
+   "_kaynak": "de1b005ae0"
+  },
+  {
+   "id": "kl_kariyer",
+   "tur": "ekran",
+   "ekran": "tel_96i_kolluk_kariyer",
+   "ekran_pc": "pc_96i_kolluk_kariyer",
+   "ekran2": "tel_73_mulakat_provasi",
+   "ekran2_pc": "pc_73_mulakat_provasi",
+   "baslik": "커리어와 현장 도구",
+   "metin": "체력 검정 스톱워치, 면접 연습, 근무 모드, 승진 달력이 있어요. 경찰대, 야간 순찰원, 부사관, 승진 시험도 여기 있어요.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "스톱워치",
+     "yazi": "커리어 도구",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      484
+     ]
+    }
+   ],
+   "_kaynak": "7264caf04c"
+  },
+  {
+   "id": "kl_kapanis",
+   "tur": "kapanis",
+   "baslik": "직무를 준비하세요.",
+   "maddeler": [
+    "무료 다운로드",
+    "계정 필요 없음",
+    "인터넷 없이 사용 가능"
+   ],
+   "metin": "Netice Kolluk는 Netice Sınav 앱 안에 있고 무료예요. 정보는 공식 원문에 기반하니, 정확한 처리는 최신 원문을 확인하세요. 직무에서 좋은 결과 있기를 바라요.",
+   "_kaynak": "e1f0a67ef7"
   }
  ]
 }
