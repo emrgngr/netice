@@ -1,0 +1,2081 @@
+{
+ "id": "u_az",
+ "name": "DİM imtahanlarına hazırlıq",
+ "color": "0xFF1F5E7A",
+ "topics": [
+  {
+   "id": "uaz_riyaziyyat",
+   "title": "Riyaziyyat: ədədlər, cəbr, funksiyalar, həndəsə, ehtimal",
+   "minutes": 8,
+   "summary": [
+    [
+     "İmtahanın quruluşu",
+     "DİM-in buraxılış imtahanında riyaziyyat üzrə qapalı test tapşırıqları, kodlaşdırılan cavablı açıq tapşırıqlar və həlli yazılan açıq tapşırıqlar verilir. Qəbul imtahanının II mərhələsində riyaziyyat I və II ixtisas qruplarında əsas fənlərdəndir. Tapşırıqlar ədədlər, cəbr, funksiyalar, həndəsə, ehtimal və statistika bölmələrini əhatə edir."
+    ],
+    [
+     "Ədədlər və faiz",
+     "Bölünmə əlamətləri, ƏBOB və ƏKOB, adi və onluq kəsrlər, nisbət və tənasüb mütləq bilinməlidir. a ədədinin p%-i a·p/100 ilə tapılır. Ardıcıl faiz dəyişmələrində əmsallar vurulur: 20% artım 1,2-yə, 20% azalma 0,8-ə vurmaq deməkdir."
+    ],
+    [
+     "Qüvvət, kök, loqarifm",
+     "a^m · a^n = a^(m+n), (a^m)^n = a^(mn), a^(−n) = 1/a^n. √(ab) = √a·√b (a, b ≥ 0). log_a b = c o deməkdir ki, a^c = b; log_a(xy) = log_a x + log_a y, log_a(x^n) = n·log_a x. Üstlü tənliklərdə əsaslar eyniləşdirilir."
+    ],
+    [
+     "Tənliklər və sistemlər",
+     "Xətti tənlikdə məchullar bir tərəfə, ədədlər digər tərəfə keçirilir. Kvadrat tənlikdə D = b^2 − 4ac; D > 0 olduqda iki kök var. Viyet teoremi: x1 + x2 = −b/a, x1·x2 = c/a. Sistemlərdə toplama və ya əvəzetmə üsulundan istifadə olunur."
+    ],
+    [
+     "Bərabərsizliklər",
+     "Bərabərsizliyin hər iki tərəfi mənfi ədədə vurulduqda işarə dəyişir. Kvadrat bərabərsizlik köklər və parabolanın qolları vasitəsilə (intervallar üsulu) həll olunur. |x − a| ≤ r bərabərsizliyi a − r ≤ x ≤ a + r ikiqat bərabərsizliyinə çevrilir."
+    ],
+    [
+     "Funksiyalar və törəmə",
+     "y = ax^2 + bx + c parabolasının təpə nöqtəsinin absisi x0 = −b/(2a)-dır. Törəmə: (x^n)' = n·x^(n−1). f'(x) = 0 olan nöqtələr böhran nöqtələridir; törəmə işarəsini mənfidən müsbətə dəyişirsə, minimum nöqtəsidir. Silsilələr: an = a1 + (n−1)d, bn = b1·q^(n−1)."
+    ],
+    [
+     "Həndəsə",
+     "Üçbucağın daxili bucaqları cəmi 180°, qabarıq n-bucaqlınınkı (n − 2)·180°-dir. Pifaqor teoremi: c^2 = a^2 + b^2. Dairənin sahəsi πr^2, çevrənin uzunluğu 2πr. Kubun həcmi a^3, silindrin həcmi πr^2h, konusunku πr^2h/3."
+    ],
+    [
+     "Ehtimal və kombinatorika",
+     "Klassik ehtimal: P = əlverişli hallar / bütün bərabərimkanlı hallar. Əks hadisə: P(Ā) = 1 − P(A). n elementdən k-lı kombinasiyaların sayı C(n,k) = n!/(k!(n−k)!). Orta ədədi qiymətlər cəminin onların sayına nisbətidir."
+    ]
+   ],
+   "mustKnow": [
+    "a ədədinin p%-i: a·p/100; ardıcıl faiz dəyişmələrində əmsallar vurulur (1,2 · 0,8 = 0,96).",
+    "ƏBOB(a, b) · ƏKOB(a, b) = a · b (natural ədədlər üçün).",
+    "D = b^2 − 4ac; D > 0 – iki kök, D = 0 – bir kök, D < 0 – həqiqi kök yoxdur.",
+    "Viyet teoremi (ax^2 + bx + c = 0): x1 + x2 = −b/a, x1·x2 = c/a.",
+    "Bərabərsizlik mənfi ədədə vurulanda və ya bölünəndə işarə əksinə dəyişir.",
+    "Parabolanın təpəsi: x0 = −b/(2a), y0 = f(x0).",
+    "Arifmetik silsilə: an = a1 + (n − 1)d; həndəsi silsilə: Sn = b1(q^n − 1)/(q − 1), q ≠ 1.",
+    "Qabarıq n-bucaqlının daxili bucaqları cəmi (n − 2)·180°.",
+    "Dairənin sahəsi πr^2; silindrin həcmi πr^2h; kubun həcmi a^3.",
+    "P(A) = m/n; əks hadisənin ehtimalı 1 − P(A); C(n, k) = n!/(k!(n − k)!)."
+   ],
+   "haps": [
+    {
+     "f": "Viyet teoremi nəyi deyir?",
+     "b": "ax^2 + bx + c = 0 üçün x1 + x2 = −b/a, x1·x2 = c/a.",
+     "hot": true
+    },
+    {
+     "f": "Mal 20% bahalaşıb sonra 20% ucuzlaşdı. Nəticə?",
+     "b": "1,2 · 0,8 = 0,96 – ilkin qiymətdən 4% ucuz."
+    },
+    {
+     "f": "Parabolanın təpə nöqtəsinin absisi?",
+     "b": "x0 = −b/(2a)."
+    },
+    {
+     "f": "log_a(xy) və log_a(x^n) nəyə bərabərdir?",
+     "b": "log_a x + log_a y və n·log_a x."
+    },
+    {
+     "f": "C(n, k) düsturu?",
+     "b": "n!/(k!(n − k)!); məsələn, C(5, 2) = 10.",
+     "hot": true
+    },
+    {
+     "f": "Qabarıq n-bucaqlının daxili bucaqları cəmi?",
+     "b": "(n − 2)·180°; səkkizbucaqlıda 1080°."
+    }
+   ],
+   "questions": [
+    {
+     "q": "120 ədədinin 35%-ni tapın.",
+     "o": [
+      "4,2",
+      "85",
+      "42",
+      "35",
+      "48"
+     ],
+     "a": 2,
+     "e": "a ədədinin p%-i a·p/100 düsturu ilə tapılır: 120·35/100 = 42. Yoxlama: 120-nin 10%-i 12, 30%-i 36, 5%-i 6-dır, cəmi 36 + 6 = 42. 35 faizin özüdür, 85 isə 120 − 35 kimi mənasız fərqdir; 4,2 vergülün yerini səhv qoyanda, 48 isə 40% hesablananda alınır.",
+     "l": 1
+    },
+    {
+     "q": "36 və 48 ədədlərinin ən böyük ortaq bölənini (ƏBOB) tapın.",
+     "o": [
+      "12",
+      "6",
+      "144",
+      "4",
+      "24"
+     ],
+     "a": 0,
+     "e": "Sadə vuruqlara ayıraq: 36 = 2^2·3^2, 48 = 2^4·3. ƏBOB üçün ortaq vuruqlar kiçik qüvvət üstü ilə götürülür: 2^2·3 = 12. 6 və 4 də ortaq bölənlərdir, lakin ən böyüyü deyil. 144 ƏKOB-dur (2^4·3^2), 24 isə 48-in böləni olsa da 36-nın böləni deyil.",
+     "l": 1
+    },
+    {
+     "q": "12 və 18 ədədlərinin ən kiçik ortaq bölünənini (ƏKOB) tapın.",
+     "o": [
+      "72",
+      "36",
+      "216",
+      "6",
+      "54"
+     ],
+     "a": 1,
+     "e": "12 = 2^2·3, 18 = 2·3^2. ƏKOB üçün bütün vuruqlar böyük qüvvət üstü ilə götürülür: 2^2·3^2 = 36. Yoxlama: ƏBOB(12, 18) = 6 və 6·36 = 216 = 12·18. 6 ƏBOB-dur, 216 ədədlərin hasilidir, 72 ortaq bölünəndir, lakin ən kiçik deyil; 54 isə 12-yə bölünmür.",
+     "l": 1
+    },
+    {
+     "q": "3x − 5 = 2x + 7 tənliyini həll edin.",
+     "o": [
+      "6",
+      "2",
+      "−12",
+      "7",
+      "12"
+     ],
+     "a": 4,
+     "e": "Məchulları sola, ədədləri sağa keçirək (işarəni dəyişməklə): 3x − 2x = 7 + 5, yəni x = 12. Yoxlama: 3·12 − 5 = 31 və 2·12 + 7 = 31. 2 cavabı −5 sağa keçiriləndə işarə dəyişdirilməyəndə (7 − 5) alınır, −12 isə hər iki işarə səhvində yaranır.",
+     "l": 1
+    },
+    {
+     "q": "(2^3 · 2^5) : 2^6 ifadəsinin qiymətini tapın.",
+     "o": [
+      "1/4",
+      "2",
+      "8",
+      "16",
+      "4"
+     ],
+     "a": 4,
+     "e": "Eyni əsaslı qüvvətləri vurduqda üstlər toplanır, böldükdə çıxılır: 2^(3 + 5 − 6) = 2^2 = 4. 8 = 2^3 və 16 = 2^4 cavabları üstlərin toplanması və ya çıxılmasında edilən hesab səhvlərindən yaranır; 1/4 = 2^(−2) isə üstlərin fərqini tərsinə (6 − 8) götürməyin nəticəsidir.",
+     "l": 1
+    },
+    {
+     "q": "√50 + √8 ifadəsini sadələşdirin.",
+     "o": [
+      "10√2",
+      "3√2",
+      "√58",
+      "7√2",
+      "9√2"
+     ],
+     "a": 3,
+     "e": "Kök altından vuruq çıxaraq: √50 = √(25·2) = 5√2, √8 = √(4·2) = 2√2. Oxşar köklər toplanır: 5√2 + 2√2 = 7√2. √58 ən tipik səhvdir: √a + √b ≠ √(a + b). 3√2 fərqə (5√2 − 2√2), 10√2 isə hasildəki əmsalların vurulmasına uyğundur.",
+     "l": 1
+    },
+    {
+     "q": "x^2 − 7x + 10 = 0 tənliyinin böyük kökünü tapın.",
+     "o": [
+      "−5",
+      "5",
+      "2",
+      "10",
+      "7"
+     ],
+     "a": 1,
+     "e": "D = 49 − 40 = 9, √D = 3. x = (7 ± 3)/2, yəni x1 = 5, x2 = 2. Viyet teoremi ilə də yoxlamaq olar: 5 + 2 = 7, 5·2 = 10. Böyük kök 5-dir. 2 kiçik kökdür, 7 köklərin cəmi, 10 hasilidir; −5 isə köklərin işarəsini səhv götürəndə alınır.",
+     "l": 2
+    },
+    {
+     "q": "x^2 + 3x − 10 = 0 tənliyinin köklərinin hasilini tapın.",
+     "o": [
+      "3",
+      "−10",
+      "−3",
+      "7",
+      "10"
+     ],
+     "a": 1,
+     "e": "Viyet teoreminə görə ax^2 + bx + c = 0 tənliyində x1·x2 = c/a = −10/1 = −10. Həqiqətən, köklər 2 və −5-dir: 2·(−5) = −10. −3 köklərin cəmidir (−b/a), 3 isə cəmin işarəsi səhv götürüləndə alınır; 10 hasilin işarəsini itirəndə yaranır.",
+     "l": 1
+    },
+    {
+     "q": "2x − 3 > 5 bərabərsizliyinin ən kiçik tam həllini tapın.",
+     "o": [
+      "3",
+      "6",
+      "5",
+      "4",
+      "1"
+     ],
+     "a": 2,
+     "e": "2x > 8, buradan x > 4. Bərabərsizlik ciddidir, ona görə 4 həll deyil (2·4 − 3 = 5, 5 > 5 doğru deyil). 4-dən böyük ən kiçik tam ədəd 5-dir: 2·5 − 3 = 7 > 5. 4 cavabı ciddi bərabərsizliyi qeyri-ciddi kimi oxuyanlarda, 1 isə −3-ü sağa işarəsiz keçirəndə alınır.",
+     "l": 2
+    },
+    {
+     "q": "|x − 3| ≤ 2 bərabərsizliyinin neçə tam həlli var?",
+     "o": [
+      "3",
+      "5",
+      "4",
+      "2",
+      "6"
+     ],
+     "a": 1,
+     "e": "|x − 3| ≤ 2 ikiqat bərabərsizliyə çevrilir: −2 ≤ x − 3 ≤ 2, yəni 1 ≤ x ≤ 5. Uclar daxildir, ona görə tam həllər 1, 2, 3, 4, 5 – cəmi 5 ədəddir. 4 uclardan birini, 3 hər iki ucu atanda alınır; 2 isə modul daxilindəki radiusu cavab hesab etmək səhvidir.",
+     "l": 2
+    },
+    {
+     "q": "x + y = 10 və x − y = 4 sistemindən x·y hasilini tapın.",
+     "o": [
+      "21",
+      "24",
+      "40",
+      "12",
+      "16"
+     ],
+     "a": 0,
+     "e": "Tənlikləri toplayaq: 2x = 14, x = 7. Onda y = 10 − 7 = 3, hasil x·y = 21. Yoxlama: 7 − 3 = 4. 40 sağ tərəflərin hasilidir (10·4), 24 və 16 isə x və ya y səhv tapılanda (məsələn, x = 6 və ya x = 8) yaranan qiymətlərdir.",
+     "l": 2
+    },
+    {
+     "q": "f(x) = 2x^2 − 3x + 1 funksiyasının f(−1) qiymətini tapın.",
+     "o": [
+      "4",
+      "2",
+      "−4",
+      "0",
+      "6"
+     ],
+     "a": 4,
+     "e": "x = −1 yazaq: 2·(−1)^2 − 3·(−1) + 1 = 2·1 + 3 + 1 = 6. Ən çox edilən səhv −3x həddində işarəni itirməkdir: 2 − 3 + 1 = 0 alınır. (−1)^2-ni −1 kimi götürmək −2 + 3 + 1 = 2 verir. Kvadrata yüksəltmədə və mənfi ədədin vurulmasında işarələrə diqqət edin.",
+     "l": 1
+    },
+    {
+     "q": "Arifmetik silsilədə a1 = 3, fərq d = 4-dür. a10-u tapın.",
+     "o": [
+      "39",
+      "36",
+      "35",
+      "43",
+      "40"
+     ],
+     "a": 0,
+     "e": "Ümumi hədd düsturu: an = a1 + (n − 1)d. a10 = 3 + 9·4 = 39. 43 cavabı (n − 1) əvəzinə n götürüləndə (3 + 10·4) alınır, 40 isə 10·4 hasilinin özüdür. 36 birinci həddi unudanda (9·4), 35 isə a9-a yaxın səhv hesablamada yaranır.",
+     "l": 2
+    },
+    {
+     "q": "Həndəsi silsilədə b1 = 2, vuruq q = 3-dür. İlk 4 həddin cəmini tapın.",
+     "o": [
+      "162",
+      "240",
+      "54",
+      "80",
+      "26"
+     ],
+     "a": 3,
+     "e": "S4 = b1(q^4 − 1)/(q − 1) = 2·(81 − 1)/2 = 80. Hədləri yazmaqla yoxlayaq: 2 + 6 + 18 + 54 = 80. 54 dördüncü həddin özüdür, 162 beşinci həddir, 26 isə ilk üç həddin cəmidir. Sual cəmi soruşur, ayrıca həddi yox.",
+     "l": 2
+    },
+    {
+     "q": "log2 32 + log3 (1/9) ifadəsinin qiymətini tapın.",
+     "o": [
+      "5",
+      "3",
+      "7",
+      "1",
+      "−3"
+     ],
+     "a": 1,
+     "e": "log2 32 = 5, çünki 2^5 = 32. log3 (1/9) = −2, çünki 3^(−2) = 1/9. Cəm 5 + (−2) = 3. 7 cavabı 1/9-un loqarifmini +2 götürəndə alınır (mənfi qüvvət unudulur). 5 yalnız birinci toplananı, −3 isə işarələri tərsinə yazmağı göstərir.",
+     "l": 3
+    },
+    {
+     "q": "4^x = 8 tənliyini həll edin.",
+     "o": [
+      "1,5",
+      "2/3",
+      "3",
+      "0,5",
+      "2"
+     ],
+     "a": 0,
+     "e": "Hər iki tərəfi 2 əsasına gətirək: 4^x = 2^(2x), 8 = 2^3. Onda 2x = 3, x = 3/2 = 1,5. Yoxlama: 4^1,5 = (√4)^3 = 2^3 = 8. 2/3 cavabı nisbəti tərsinə yazanda, 2 isə 8 : 4 bölməsini edəndə alınır – üstlü tənlikdə əsasları bölmək olmaz.",
+     "l": 3
+    },
+    {
+     "q": "y = x^2 − 4x + 1 parabolasının təpə nöqtəsini tapın.",
+     "o": [
+      "(4; 1)",
+      "(−2; 13)",
+      "(2; 1)",
+      "(−2; −3)",
+      "(2; −3)"
+     ],
+     "a": 4,
+     "e": "Təpənin absisi x0 = −b/(2a) = 4/2 = 2. Ordinat y0 = 2^2 − 4·2 + 1 = 4 − 8 + 1 = −3. Deməli, təpə (2; −3)-dür. (−2; 13) x0 düsturunda mənfi işarəni səhv götürəndə alınır, (2; 1) ordinatı hesablamayıb c-ni yazmaqdır, (4; 1) isə parabolanın Oy oxu ilə kəsişməsinə simmetrik nöqtədir.",
+     "l": 2
+    },
+    {
+     "q": "f(x) = x^3 − 3x funksiyasının minimum nöqtəsini tapın.",
+     "o": [
+      "−1",
+      "√3",
+      "0",
+      "1",
+      "3"
+     ],
+     "a": 3,
+     "e": "f'(x) = 3x^2 − 3 = 0, buradan x = ±1. Törəmənin işarəsi: x < −1 olduqda müsbət, −1 < x < 1 olduqda mənfi, x > 1 olduqda müsbət. x = 1-də işarə mənfidən müsbətə dəyişir – bu, minimum nöqtəsidir; x = −1 maksimum nöqtəsidir. √3 və 0 funksiyanın sıfırlarıdır, böhran nöqtəsi deyil.",
+     "l": 3
+    },
+    {
+     "q": "f(x) = 3x^2 − 2x funksiyasının x = 2 nöqtəsində törəməsini tapın.",
+     "o": [
+      "12",
+      "4",
+      "10",
+      "14",
+      "8"
+     ],
+     "a": 2,
+     "e": "(x^n)' = n·x^(n−1) qaydasına görə f'(x) = 6x − 2. f'(2) = 12 − 2 = 10. 8 funksiyanın özünün qiymətidir: f(2) = 12 − 4 = 8. 12 yalnız 6x həddini, 14 isə −2-ni toplayaraq hesablamağın nəticəsidir. Törəmə ilə funksiyanın qiymətini qarışdırmayın.",
+     "l": 2
+    },
+    {
+     "q": "Üçbucağın iki bucağı 50° və 60°-dir. Üçüncü bucağı tapın.",
+     "o": [
+      "90°",
+      "80°",
+      "110°",
+      "70°",
+      "60°"
+     ],
+     "a": 3,
+     "e": "Üçbucağın daxili bucaqlarının cəmi 180°-dir: 180° − 50° − 60° = 70°. 110° məlum bucaqların cəmidir və həm də üçüncü bucağa qonşu xarici bucaqdır. Xarici bucaq ona qonşu olmayan iki daxili bucağın cəminə bərabərdir – bu xassə tez-tez çeldirici kimi istifadə olunur.",
+     "l": 1
+    },
+    {
+     "q": "Düzbucaqlı üçbucağın katetləri 6 sm və 8 sm-dir. Hipotenuzu tapın.",
+     "o": [
+      "100 sm",
+      "12 sm",
+      "7 sm",
+      "10 sm",
+      "14 sm"
+     ],
+     "a": 3,
+     "e": "Pifaqor teoremi: c^2 = a^2 + b^2 = 36 + 64 = 100, c = 10 sm. Bu, 3–4–5 Misir üçbucağının iki qat böyüdülmüş halıdır. 14 katetlərin cəmidir (hipotenuz həmişə katetlərin cəmindən kiçikdir), 100 isə kökdən çıxarmağı unudanda alınır.",
+     "l": 1
+    },
+    {
+     "q": "Radiusu 5 sm olan dairənin sahəsini tapın.",
+     "o": [
+      "10π sm^2",
+      "5π sm^2",
+      "25π sm^2",
+      "100π sm^2",
+      "50π sm^2"
+     ],
+     "a": 2,
+     "e": "Dairənin sahəsi S = πr^2 = π·25 = 25π sm^2. 10π çevrənin uzunluğudur (2πr) – sahə ilə uzunluğu qarışdırmaq ən çox yayılmış səhvdir. 100π diametrin kvadratını (10^2) götürəndə, 50π isə 2πr^2 kimi səhv düstur yazanda alınır.",
+     "l": 2
+    },
+    {
+     "q": "Düzbucaqlının perimetri 30 sm, bir tərəfi 9 sm-dir. Sahəsini tapın.",
+     "o": [
+      "21 sm^2",
+      "36 sm^2",
+      "45 sm^2",
+      "270 sm^2",
+      "54 sm^2"
+     ],
+     "a": 4,
+     "e": "P = 2(a + b), buradan a + b = 15, b = 15 − 9 = 6 sm. Sahə S = 9·6 = 54 sm^2. 21 sm ikinci tərəfi 30 − 9 kimi tapanda alınır (perimetri yarıya bölməmək). 270 perimetrlə tərəfi vurmaqdır, 45 isə b = 5 götürüləndə yaranır.",
+     "l": 2
+    },
+    {
+     "q": "Qabarıq düzgün çoxbucaqlının daxili bucaqlarının cəmi 1080°-dir. Onun neçə tərəfi var?",
+     "o": [
+      "10",
+      "6",
+      "8",
+      "7",
+      "9"
+     ],
+     "a": 2,
+     "e": "(n − 2)·180° = 1080°, buradan n − 2 = 6, n = 8. Bu, səkkizbucaqlıdır və hər daxili bucağı 1080° : 8 = 135°-dir. 6 cavabı n − 2-ni n ilə qarışdıranda alınır. Xarici bucaqların cəminin həmişə 360° olduğunu da yadda saxlayın: 360° : 8 = 45° = 180° − 135°.",
+     "l": 3
+    },
+    {
+     "q": "Kubun tam səthinin sahəsi 54 sm^2-dir. Kubun həcmini tapın.",
+     "o": [
+      "81 sm^3",
+      "27 sm^3",
+      "9 sm^3",
+      "18 sm^3",
+      "54 sm^3"
+     ],
+     "a": 1,
+     "e": "Kubun 6 bərabər üzü var: bir üzün sahəsi 54 : 6 = 9 sm^2, til a = 3 sm. Həcm V = a^3 = 27 sm^3. 9 bir üzün sahəsidir, 81 isə üzün sahəsini kvadrata yüksəldəndə alınır. Səth sahəsi (sm^2) ilə həcmi (sm^3) qarışdırmamaq üçün vahidlərə diqqət edin.",
+     "l": 3
+    },
+    {
+     "q": "Oturacağının radiusu 3 sm, hündürlüyü 5 sm olan silindrin həcmini tapın.",
+     "o": [
+      "45π sm^3",
+      "90π sm^3",
+      "30π sm^3",
+      "75π sm^3",
+      "15π sm^3"
+     ],
+     "a": 0,
+     "e": "Silindrin həcmi V = πr^2h = π·9·5 = 45π sm^3. 30π yan səthin sahəsidir (2πrh), 15π isə 45π-nin üçdə biri – eyni ölçülü konusun həcmidir. 90π isə həcm düsturuna artıq 2 vuruğu yazmaq (2πr^2h) səhvindən yaranır.",
+     "l": 3
+    },
+    {
+     "q": "Zər bir dəfə atılır. Cüt xal düşmə ehtimalı nədir?",
+     "o": [
+      "1/2",
+      "1/4",
+      "1/3",
+      "2/3",
+      "1/6"
+     ],
+     "a": 0,
+     "e": "Bütün bərabərimkanlı hallar 6-dır (1–6). Cüt xallar: 2, 4, 6 – 3 əlverişli hal. P = 3/6 = 1/2. 1/6 bir konkret xalın (məsələn, 4-ün) ehtimalıdır, 1/3 isə yalnız iki cüt xal sayılanda, 2/3 isə 4 hal götürüləndə alınır.",
+     "l": 1
+    },
+    {
+     "q": "Qutuda 4 qırmızı və 6 göy kürə var. Təsadüfən götürülən kürənin qırmızı olma ehtimalı nədir?",
+     "o": [
+      "1/4",
+      "2/3",
+      "3/5",
+      "1/10",
+      "2/5"
+     ],
+     "a": 4,
+     "e": "Ümumi kürə sayı 4 + 6 = 10, əlverişli hal 4-dür: P = 4/10 = 2/5. 2/3 qırmızıların göylərə nisbətidir (4 : 6) – ehtimal ümumi saya bölünür, digər rəngin sayına yox. 3/5 göy kürənin ehtimalıdır, 1/10 isə bir konkret kürənin seçilmə ehtimalıdır.",
+     "l": 2
+    },
+    {
+     "q": "İki qəpik eyni vaxtda atılır. Ən azı birində gerb düşmə ehtimalı nədir?",
+     "o": [
+      "1/4",
+      "2/3",
+      "1/2",
+      "3/4",
+      "1"
+     ],
+     "a": 3,
+     "e": "Bərabərimkanlı hallar: GG, GR, RG, RR – 4 hal. 'Ən azı bir gerb' hadisəsinin əksi 'heç bir gerb yoxdur' (RR) hadisəsidir, ehtimalı 1/4. Deməli, P = 1 − 1/4 = 3/4. 2/3 GR və RG hallarını bir hal sayıb 3 hal götürmək səhvidir; 1/4 isə əks hadisənin ehtimalıdır.",
+     "l": 3
+    },
+    {
+     "q": "5 nəfərlik qrupdan 2 nəfərlik nümayəndə heyəti neçə üsulla seçilə bilər?",
+     "o": [
+      "5",
+      "25",
+      "10",
+      "120",
+      "20"
+     ],
+     "a": 2,
+     "e": "Seçimdə sıra əhəmiyyət daşımır, ona görə kombinasiya tətbiq olunur: C(5, 2) = 5!/(2!·3!) = (5·4)/2 = 10. 20 yerləşdirmədir (sıra nəzərə alınanda, 5·4), 25 hər yerə 5 seçimin təkrarla götürülməsidir, 120 isə 5! – bütün qrupun düzülüşlərinin sayıdır.",
+     "l": 3
+    },
+    {
+     "q": "Mal əvvəlcə 20% bahalaşdı, sonra yeni qiymət 20% ucuzlaşdı. Malın qiyməti ilkin qiymətə nisbətən necə dəyişdi?",
+     "o": [
+      "dəyişmədi",
+      "4% ucuzlaşdı",
+      "20% ucuzlaşdı",
+      "2% ucuzlaşdı",
+      "4% bahalaşdı"
+     ],
+     "a": 1,
+     "e": "İlkin qiyməti 100 götürək. 20% bahalaşmadan sonra 120 olur. İkinci faiz yeni qiymətdən hesablanır: 120-nin 20%-i 24-dür, qiymət 96 olur. Yəni 1,2·0,8 = 0,96 – mal 4% ucuzlaşdı. 'Dəyişmədi' cavabı faizləri sadəcə toplamaq səhvidir: faizlər müxtəlif bazalardan hesablanır.",
+     "l": 2
+    },
+    {
+     "q": "1-dən 100-ə qədər (100 daxil) 3-ə və ya 5-ə bölünən neçə natural ədəd var?",
+     "o": [
+      "53",
+      "20",
+      "47",
+      "33",
+      "41"
+     ],
+     "a": 2,
+     "e": "3-ə bölünənlər: [100/3] = 33, 5-ə bölünənlər: [100/5] = 20. Həm 3-ə, həm 5-ə, yəni 15-ə bölünənlər iki dəfə sayılıb: [100/15] = 6. Daxiletmə–xaricetmə prinsipi: 33 + 20 − 6 = 47. 53 ortaq ədədləri çıxmamaq, 41 isə onları iki dəfə çıxmaq səhvidir; 53 həm də bölünməyənlərin sayıdır.",
+     "l": 3
+    },
+    {
+     "q": "cos α = 3/5 və α birinci rübün bucağıdır. tg α-nı tapın.",
+     "o": [
+      "4/5",
+      "3/4",
+      "5/4",
+      "4/3",
+      "5/3"
+     ],
+     "a": 3,
+     "e": "sin^2 α + cos^2 α = 1, buradan sin^2 α = 1 − 9/25 = 16/25. Birinci rübdə sinus müsbətdir: sin α = 4/5. tg α = sin α/cos α = (4/5) : (3/5) = 4/3. 3/4 kotangensdir, 4/5 sinusun özüdür, 5/3 isə 1/cos α-dır. Rübü nəzərə almaq işarəni müəyyən edir.",
+     "l": 3
+    },
+    {
+     "q": "4, 7, 9, 12 və 8 ədədlərinin ədədi ortasını tapın.",
+     "o": [
+      "8",
+      "7",
+      "40",
+      "10",
+      "9"
+     ],
+     "a": 0,
+     "e": "Ədədi orta = cəm / say. Cəm: 4 + 7 + 9 + 12 + 8 = 40, say 5-dir: 40 : 5 = 8. 40 cəmin özüdür. 9 ədədləri sıraladıqda (4, 7, 8, 9, 12) ortadakı ədədi səhv seçməkdən gəlir – əslində median da 8-dir. Statistikada orta, median və modanı fərqləndirin.",
+     "l": 1
+    },
+    {
+     "q": "x^2 − x − 6 ≤ 0 bərabərsizliyinin neçə tam həlli var?",
+     "o": [
+      "4",
+      "5",
+      "7",
+      "3",
+      "6"
+     ],
+     "a": 4,
+     "e": "Kökləri tapaq: x^2 − x − 6 = (x − 3)(x + 2), köklər −2 və 3. Parabolanın qolları yuxarıdır, ifadə köklər arasında mənfidir: −2 ≤ x ≤ 3. Bərabərsizlik qeyri-ciddi olduğuna görə uclar daxildir. Tam həllər: −2, −1, 0, 1, 2, 3 – cəmi 6. 4 uclar atılanda, 5 isə bir uc unudulanda alınır.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uaz_dil",
+   "title": "Azərbaycan dili: fonetikadan sintaksisədək, mətnlə iş",
+   "minutes": 8,
+   "summary": [
+    [
+     "İmtahanda dil bölməsi",
+     "Buraxılış imtahanında tədris dili (Azərbaycan dili) bölməsi qrammatika üzrə qapalı tapşırıqlardan və iki mətn (bədii və publisistik) əsasında qapalı və yazılı açıq tapşırıqlardan ibarətdir. Qəbul imtahanının II mərhələsində Azərbaycan dili III və IV qrupların imtahanlarına daxildir. Dövlət qulluğu və magistratura imtahanlarında da dil biliyi mətnlə iş vasitəsilə yoxlanılır."
+    ],
+    [
+     "Fonetika",
+     "Azərbaycan əlifbasında 32 hərf var; 9 sait: a, ı, o, u (qalın) və e, ə, i, ö, ü (incə). Dodaqlanan saitlər o, u, ö, ü-dür. Ahəng qanununa görə şəkilçinin saiti kökün son saitinə uyğunlaşır: kitab-lar, ev-lər. Samitlər kar və cingiltili olur; söz sonunda bəzi cingiltili samitlər kar tələffüz edilir, amma yazıda dəyişmir."
+    ],
+    [
+     "Leksika",
+     "Sinonimlər yazılışca fərqli, mənaca yaxın sözlərdir (gözəl – qəşəng), antonimlər əks mənalı sözlərdir (isti – soyuq), omonimlər isə yazılışı eyni, mənası tamamilə fərqli sözlərdir (yaş 'rütubətli' – yaş 'ömür'). Frazeoloji birləşmələr məcazi mənalı sabit ifadələrdir (göz qoymaq). Leksikada alınma sözlər, arxaizmlər, neologizmlər və dialektizmlər ayrıca qruplardır."
+    ],
+    [
+     "Söz tərkibi və nitq hissələri",
+     "Söz kök və şəkilçidən ibarətdir; sözdüzəldici şəkilçi yeni məna yaradır (bilik, gözlü), sözdəyişdirici şəkilçi isə qrammatik məna bildirir (evdə, gəldim). Əsas nitq hissələri: isim, sifət, say, əvəzlik, feil, zərf; köməkçi nitq hissələri: qoşma, bağlayıcı, ədat; modal sözlər və nida ayrıca qrupdur."
+    ],
+    [
+     "İsmin halları və feil",
+     "İsmin 6 halı var: adlıq, yiyəlik (-ın4), yönlük (-a2), təsirlik (-ı4), yerlik (-da2), çıxışlıq (-dan2). Feilin zamanları: keçmiş (şühudi -dı4, nəqli -mış4/-ıb4), indiki (-ır4), gələcək (qəti -acaq2, qeyri-qəti -ar2). Feili sifət, feili bağlama və məsdər feilin təsriflənməyən formalarıdır."
+    ],
+    [
+     "Söz birləşmələri və cümlə üzvləri",
+     "Təyini söz birləşmələrinin üç növü var: I növ – qızıl üzük, II növ – Bakı küçələri, III növ – kəndin yolu. Cümlənin baş üzvləri mübtəda və xəbər, ikinci dərəcəli üzvləri tamamlıq, təyin və zərflikdir. Tamamlıq vasitəli və vasitəsiz olur; zərfliyin tərzi-hərəkət, zaman, yer, səbəb, məqsəd, kəmiyyət, şərt kimi növləri var."
+    ],
+    [
+     "Cümlənin növləri",
+     "Məqsədə görə cümlələr nəqli, sual və əmr cümlələrinə bölünür; emosional cümlələr nida cümləsi adlanır. Quruluşa görə sadə və mürəkkəb cümlələr var. Mürəkkəb cümlə tabesiz (bərabərhüquqlu hissələr) və tabeli (baş və budaq cümlə) olur. Təktərkibli cümlələrin növləri: şəxssiz, qeyri-müəyyən şəxsli, ümumi şəxsli və adlıq cümlə."
+    ],
+    [
+     "Orfoqrafiya və durğu işarələri",
+     "'da/də' bağlayıcısı və 'ki' bağlayıcısı ayrı, sual ədatı '-mı4' isə bitişik yazılır. Təkrar və cüt sözlər defislə yazılır: tez-tez, ata-ana. Xitab, ara sözlər və həmcins üzvlər vergüllə ayrılır; ümumiləşdirici sözdən sonra gələn həmcins üzvlərdən əvvəl iki nöqtə qoyulur. Mübtəda ilə xəbər arasında xəbərlik şəkilçisi olmadıqda tire işlənə bilər."
+    ],
+    [
+     "Mətnlə iş",
+     "Mətn tapşırıqlarında əsas fikir, başlıq, müəllifin mövqeyi, sözün mətndəki mənası və mətndən çıxan nəticə soruşulur. Cavab mətnə əsaslanmalıdır, şəxsi bilik və təxminlə deyil. Çeldiricilər adətən mətndə olan sözləri təhrif olunmuş və ya ümumiləşdirilmiş şəkildə təkrarlayır."
+    ]
+   ],
+   "mustKnow": [
+    "Əlifbada 32 hərf, 9 sait var: qalın a, ı, o, u; incə e, ə, i, ö, ü.",
+    "Dodaqlanan saitlər: o, u, ö, ü; ahəng qanunu şəkilçinin saitini kökə uyğunlaşdırır.",
+    "Omonim – eyni yazılış, fərqli məna; sinonim – fərqli yazılış, yaxın məna; antonim – əks məna.",
+    "İsmin 6 halı: adlıq, yiyəlik, yönlük, təsirlik, yerlik, çıxışlıq.",
+    "Feilin təsriflənməyən formaları: məsdər (-maq2), feili sifət (-an2, -mış4, -acaq2, -dıq4), feili bağlama (-ıb4, -araq2, -anda2, -dıqca4 və s.).",
+    "Təyini söz birləşmələri: I növ (dəmir qapı), II növ (məktəb həyəti), III növ (məktəbin həyəti).",
+    "Baş üzvlər: mübtəda, xəbər; ikinci dərəcəli üzvlər: tamamlıq, təyin, zərflik.",
+    "Xitab və ara sözlər cümlə üzvü deyil və vergüllə ayrılır.",
+    "'da/də' və 'ki' bağlayıcıları ayrı, '-mı4' sual ədatı bitişik yazılır.",
+    "Mürəkkəb cümlə: tabesiz (bərabərhüquqlu) və tabeli (baş + budaq cümlə)."
+   ],
+   "haps": [
+    {
+     "f": "Dodaqlanan saitlər hansılardır?",
+     "b": "o, u, ö, ü."
+    },
+    {
+     "f": "İsmin 6 halı və sualları?",
+     "b": "Adlıq (kim? nə?), yiyəlik (kimin?), yönlük (kimə?), təsirlik (kimi?), yerlik (kimdə?), çıxışlıq (kimdən?).",
+     "hot": true
+    },
+    {
+     "f": "Təyini söz birləşmələrinin III növü necə qurulur?",
+     "b": "Birinci tərəf yiyəlik halda, ikinci tərəf mənsubiyyət şəkilçili: kitabın vərəqi."
+    },
+    {
+     "f": "Xitab cümlə üzvüdürmü?",
+     "b": "Xeyr. Xitab müraciət bildirir, cümlə üzvü deyil və vergüllə ayrılır.",
+     "hot": true
+    },
+    {
+     "f": "'Gəldin də' və 'evdə' – fərq nədir?",
+     "b": "Birincidə 'də' bağlayıcı/ədatdır, ayrı yazılır; ikincidə '-də' yerlik hal şəkilçisidir, bitişik yazılır."
+    },
+    {
+     "f": "Tabeli mürəkkəb cümlənin hissələri?",
+     "b": "Baş cümlə və ona tabe olan budaq cümlə; tabesizdə hissələr bərabərhüquqludur."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Hansı sırada yalnız dodaqlanan saitlər verilmişdir?",
+     "o": [
+      "ı, i, u, ü",
+      "a, o, u, ı",
+      "e, ə, i, ü",
+      "o, ö, e, ə",
+      "o, u, ö, ü"
+     ],
+     "a": 4,
+     "e": "Dodaqlanan saitlərin tələffüzündə dodaqlar irəli çıxır və dairəvi forma alır: o, u, ö, ü. Digər sıralarda dodaqlanmayan saitlər qarışıqdır: a, ı, e, ə, i dodaqlanmayan saitlərdir. Qalınlıq-incəlik (a, ı, o, u qalın; e, ə, i, ö, ü incə) ilə dodaqlanma əlamətini qarışdırmayın – bunlar müxtəlif təsnifatlardır.",
+     "l": 1
+    },
+    {
+     "q": "Azərbaycan əlifbasında neçə hərf var?",
+     "o": [
+      "9",
+      "33",
+      "32",
+      "29",
+      "23"
+     ],
+     "a": 2,
+     "e": "Müasir Azərbaycan əlifbası latın qrafikası əsasında 32 hərfdən ibarətdir: onlardan 9-u sait (a, ı, o, u, e, ə, i, ö, ü), 23-ü samit hərfdir. 9 və 23 rəqəmləri ayrılıqda sait və samit hərflərin sayıdır, 29 və 33 isə başqa əlifbalara (məsələn, türk və rus əlifbalarına) aid saylardır.",
+     "l": 1
+    },
+    {
+     "q": "Hansı sözdə şəkilçi ahəng qanununa uyğun deyil?",
+     "o": [
+      "gözlər",
+      "kitablər",
+      "dəftərlər",
+      "qələmlər",
+      "otaqlar"
+     ],
+     "a": 1,
+     "e": "Ahəng qanununa görə kökün son saiti qalındırsa, şəkilçinin saiti də qalın olur. 'Kitab' sözünün son saiti a qalındır, ona görə cəm şəkilçisi -lar olmalıdır: kitablar. 'Dəftər', 'qələm', 'göz' incə saitli olduğundan -lər, 'otaq' isə qalın saitli olduğundan -lar qəbul edir. Bu sözlərin hamısı düzgün yazılıb.",
+     "l": 1
+    },
+    {
+     "q": "Hansı sözdə bütün hecalar açıqdır?",
+     "o": [
+      "məktəb",
+      "dəftər",
+      "arı",
+      "kitab",
+      "qələm"
+     ],
+     "a": 2,
+     "e": "Saitlə bitən heca açıq, samitlə bitən heca qapalı hesab olunur. 'A-rı' sözünün hər iki hecası saitlə bitir – ikisi də açıqdır. 'Ki-tab', 'qə-ləm' sözlərində son heca samitlə bitir; 'dəf-tər', 'mək-təb' sözlərində isə hər iki heca qapalıdır. Hecalara ayırarkən hər hecada bir sait olduğunu xatırlayın.",
+     "l": 2
+    },
+    {
+     "q": "Hansı cütlük omonimdir?",
+     "o": [
+      "gəlmək – getmək",
+      "ağıllı – dərrakəli",
+      "isti – soyuq",
+      "yaş (rütubətli) – yaş (ömür)",
+      "gözəl – qəşəng"
+     ],
+     "a": 3,
+     "e": "Omonimlər yazılışı və tələffüzü eyni, mənaları isə arasında heç bir əlaqə olmayan sözlərdir. 'Yaş' sözü həm 'rütubətli', həm də 'ömür, il' mənasını bildirir – bu, omonimdir. 'Gözəl – qəşəng' və 'ağıllı – dərrakəli' sinonim, 'isti – soyuq' və 'gəlmək – getmək' isə antonim cütlükləridir.",
+     "l": 1
+    },
+    {
+     "q": "'Ürəyi yanmaq' frazeoloji birləşməsinin mənası hansıdır?",
+     "o": [
+      "bərk xəstələnmək",
+      "kiməsə və ya nəyəsə acımaq, təəssüflənmək",
+      "çox sevinmək",
+      "tələsik iş görmək",
+      "qəzəblənib qışqırmaq"
+     ],
+     "a": 1,
+     "e": "Frazeoloji birləşmələr məcazi mənada işlənən sabit söz birləşmələridir; onların mənası tərkibdəki sözlərin hərfi mənalarının cəmi deyil. 'Ürəyi yanmaq' kiməsə yazığı gəlmək, təəssüflənmək mənasını verir: 'Yetim uşağa ürəyi yandı.' Hərfi mənaya əsaslanan 'bərk xəstələnmək' variantı tipik çeldiricidir.",
+     "l": 2
+    },
+    {
+     "q": "Hansı sözdə şəkilçi sözdüzəldicidir?",
+     "o": [
+      "gəldim",
+      "evdən",
+      "biliksiz",
+      "kitabın",
+      "oxuyur"
+     ],
+     "a": 2,
+     "e": "Sözdüzəldici şəkilçi yeni leksik məna və çox vaxt yeni söz yaradır. 'Bil-ik-siz' sözündə -ik feildən isim, -siz isə isimdən sifət düzəldir. 'Evdən' (-dən çıxışlıq hal), 'kitabın' (-ın yiyəlik hal), 'gəldim' (-di zaman, -m şəxs) və 'oxuyur' (-ur zaman) sözlərindəki şəkilçilər sözdəyişdiricidir – yalnız qrammatik məna bildirir.",
+     "l": 2
+    },
+    {
+     "q": "Hansı sırada yalnız köməkçi nitq hissələri verilmişdir?",
+     "o": [
+      "isim, qoşma, ədat",
+      "feil, zərf, bağlayıcı",
+      "qoşma, bağlayıcı, ədat",
+      "sifət, qoşma, modal söz",
+      "say, əvəzlik, nida"
+     ],
+     "a": 2,
+     "e": "Azərbaycan dilində köməkçi nitq hissələri qoşma, bağlayıcı və ədatdır: onlar müstəqil leksik məna daşımır və cümlə üzvü olmur. İsim, sifət, say, əvəzlik, feil və zərf əsas nitq hissələridir. Modal sözlər və nida isə ayrıca qrup kimi öyrənilir, ona görə onların daxil olduğu sıralar düzgün deyil.",
+     "l": 1
+    },
+    {
+     "q": "'Dostumun məktubunu poçtdan aldım' cümləsində 'poçtdan' sözü hansı haldadır?",
+     "o": [
+      "yönlük",
+      "çıxışlıq",
+      "yerlik",
+      "yiyəlik",
+      "təsirlik"
+     ],
+     "a": 1,
+     "e": "'Poçtdan' sözü 'haradan?' sualına cavab verir və -dan şəkilçisi qəbul edib – bu, çıxışlıq haldır. Yerlik hal 'harada?' (-da2), yönlük 'haraya?' (-a2), yiyəlik 'haranın?' (-ın4), təsirlik isə 'haranı?' (-ı4) suallarına cavab verir. Cümlədə 'dostumun' yiyəlik, 'məktubunu' təsirlik haldadır.",
+     "l": 1
+    },
+    {
+     "q": "Hansı cümlədə feil nəqli keçmiş zamandadır?",
+     "o": [
+      "Sabah imtahana gedəcəyik.",
+      "Qonaqlar artıq gəlmişlər.",
+      "Uşaqlar həyətdə oynayır.",
+      "Hər yay kəndə gedərik.",
+      "Dünən kitabı oxudum."
+     ],
+     "a": 1,
+     "e": "Nəqli keçmiş zaman -mış4 və -ıb4 şəkilçiləri ilə düzəlir və hərəkətin danışan tərəfindən sonradan öyrənildiyini və ya nəticəsini bildirir: 'gəlmişlər'. 'Oxudum' şühudi keçmiş (-dı4), 'oynayır' indiki zaman, 'gedəcəyik' qəti gələcək, 'gedərik' isə qeyri-qəti gələcək zamandır.",
+     "l": 2
+    },
+    {
+     "q": "Hansı sözdə feili sifət şəkilçisi var?",
+     "o": [
+      "oxunmuş (kitab)",
+      "oxumaq",
+      "oxuyanda",
+      "oxuyaraq",
+      "oxuyub"
+     ],
+     "a": 0,
+     "e": "Feili sifət həm feilin, həm sifətin xüsusiyyətini daşıyır və isimdən əvvəl gələrək əlamət bildirir: 'oxunmuş kitab' (-mış4). 'Oxuyaraq', 'oxuyanda', 'oxuyub' feili bağlamalardır – hərəkətin tərzini, zamanını bildirir, 'oxumaq' isə məsdərdir (-maq2). Feili sifətin şəkilçiləri: -an2, -mış4, -acaq2, -dıq4, -ası2.",
+     "l": 3
+    },
+    {
+     "q": "'Kəndin yolu' söz birləşməsi təyini söz birləşməsinin hansı növünə aiddir?",
+     "o": [
+      "feili birləşmə",
+      "I növ",
+      "II növ",
+      "sabit birləşmə",
+      "III növ"
+     ],
+     "a": 4,
+     "e": "III növ təyini söz birləşməsində birinci tərəf yiyəlik hal (-ın4), ikinci tərəf mənsubiyyət şəkilçisi qəbul edir: kənd-in yol-u. II növdə yalnız ikinci tərəf şəkilçi alır (kənd yolu), I növdə isə heç bir tərəf şəkilçi almır (daş yol). Feili birləşmədə əsas tərəf feili formadır, sabit birləşmə isə frazeologiyaya aiddir.",
+     "l": 2
+    },
+    {
+     "q": "'Bakı küçələri' birləşməsi hansı növ təyini söz birləşməsidir?",
+     "o": [
+      "tabesiz birləşmə",
+      "I növ",
+      "III növ",
+      "feili sifət tərkibi",
+      "II növ"
+     ],
+     "a": 4,
+     "e": "II növ təyini söz birləşməsində birinci tərəf adlıq halda (şəkilçisiz), ikinci tərəf isə mənsubiyyət şəkilçisi ilə işlənir: Bakı küçə-lər-i. Bu birləşmə III növə çevrilə bilər: 'Bakının küçələri'. I növdə (məsələn, 'geniş küçə') heç bir tərəf şəkilçi almır. 'Tabesiz birləşmə' və 'feili sifət tərkibi' burada uyğun deyil.",
+     "l": 1
+    },
+    {
+     "q": "'Gənc rəssam şəkli diqqətlə çəkirdi' cümləsində 'diqqətlə' sözü hansı cümlə üzvüdür?",
+     "o": [
+      "tərzi-hərəkət zərfliyi",
+      "zaman zərfliyi",
+      "vasitəli tamamlıq",
+      "xəbər",
+      "təyin"
+     ],
+     "a": 0,
+     "e": "'Diqqətlə' sözü 'necə?' sualına cavab verir və hərəkətin icra tərzini bildirir – tərzi-hərəkət zərfliyidir. 'Rəssam' mübtəda, 'çəkirdi' xəbər, 'gənc' təyin, 'şəkli' isə vasitəsiz tamamlıqdır ('nəyi?'). -la2 qoşmasına bənzər şəkilçi sözü tamamlığa çevirmir: burada vasitə yox, tərz ifadə olunur.",
+     "l": 2
+    },
+    {
+     "q": "Hansı cümlədə vasitəsiz tamamlıq var?",
+     "o": [
+      "Səhərdən yağış yağır.",
+      "O, qardaşı ilə danışdı.",
+      "Biz dənizə tərəf getdik.",
+      "Kənddə gözəl bağlar var.",
+      "Müəllim şagirdlərin yazılarını yoxladı."
+     ],
+     "a": 4,
+     "e": "Vasitəsiz tamamlıq 'kimi? nəyi?' (müəyyən) və ya 'nə?' (qeyri-müəyyən) suallarına cavab verir və təsirlik halda olur: 'yazılarını' – nəyi yoxladı? 'Dənizə tərəf' yer zərfliyi, 'səhərdən' zaman zərfliyi, 'qardaşı ilə' vasitəli tamamlıq ('kimlə?'), 'kənddə' isə yer zərfliyidir.",
+     "l": 2
+    },
+    {
+     "q": "Hansı cümlədə xitab var?",
+     "o": [
+      "Arif, sabah tezdən gəl.",
+      "Arifin sabah dərsi var.",
+      "Ariflə sabah görüşəcəyik.",
+      "Arif sabah tezdən gələcək.",
+      "Sabah Arif də gələcək."
+     ],
+     "a": 0,
+     "e": "Xitab nitqin yönəldiyi şəxsi və ya əşyanı bildirir, cümlə üzvü deyil və vergüllə ayrılır: 'Arif, sabah tezdən gəl.' Digər cümlələrdə 'Arif' sözü cümlə üzvüdür: mübtəda ('Arif gələcək', 'Arif də gələcək'), təyin ('Arifin dərsi') və vasitəli tamamlıq ('Ariflə'). Xitab çox vaxt əmr cümlələrində işlənir.",
+     "l": 1
+    },
+    {
+     "q": "Hansı cümlədə ara söz var?",
+     "o": [
+      "Bu, çox çətin iş idi.",
+      "Biz bu işi birlikdə görəcəyik.",
+      "İşi bitirən kimi zəng edərəm.",
+      "Əlbəttə, bu işi vaxtında bitirəcəyik.",
+      "Bu iş vaxtında bitəcək."
+     ],
+     "a": 3,
+     "e": "Ara sözlər danışanın fikrə münasibətini (inam, ehtimal, nəticə və s.) bildirir, cümlə üzvü olmur və vergüllə ayrılır: əlbəttə, şübhəsiz, deyəsən, deməli, yəqin, məncə. Son cümlədəki vergül ara sözü deyil, işarə əvəzliyi 'bu'-nun mübtəda kimi ayrılmasını göstərir. Digər cümlələrdə münasibət bildirən söz yoxdur.",
+     "l": 2
+    },
+    {
+     "q": "Hansı cümlə təktərkiblidir?",
+     "o": [
+      "Bağda quşlar oxuyurdu.",
+      "Ana qapını açdı.",
+      "Uşaqlar səhər tezdən oyandılar.",
+      "Səhər tezdən qapını döydülər.",
+      "Qonaq evə daxil oldu."
+     ],
+     "a": 3,
+     "e": "Təktərkibli cümlədə yalnız bir baş üzv iştirak edir. 'Qapını döydülər' cümləsində mübtəda yoxdur və iş görən şəxs məlum deyil – bu, qeyri-müəyyən şəxsli təktərkibli cümlədir. Digər cümlələrdə həm mübtəda (uşaqlar, ana, qonaq, quşlar), həm də xəbər var – onlar cüttərkiblidir.",
+     "l": 3
+    },
+    {
+     "q": "Hansı mürəkkəb cümlə tabelidir?",
+     "o": [
+      "Bilirəm ki, sən bu işin öhdəsindən gələcəksən.",
+      "Külək əsir, ağaclar yırğalanırdı.",
+      "Yağış dayandı, göydə göy qurşağı göründü.",
+      "Gün çıxdı və hava isindi.",
+      "Mən kitab oxuyurdum, qardaşım isə dərs hazırlayırdı."
+     ],
+     "a": 0,
+     "e": "Tabeli mürəkkəb cümlədə bir hissə (budaq cümlə) digərinə (baş cümləyə) tabe olur və onu izah edir. 'Bilirəm ki, ...' cümləsində 'ki' bağlayıcısı budaq cümləni baş cümləyə bağlayır – budaq cümlə 'nəyi bilirəm?' sualına cavab verir (tamamlıq budaq cümləsi). Digər cümlələrin hissələri bərabərhüquqludur – tabesiz mürəkkəb cümlələrdir.",
+     "l": 3
+    },
+    {
+     "q": "Hansı cümlədə durğu işarəsi səhv qoyulub?",
+     "o": [
+      "Deyəsən, axşam yağış yağacaq.",
+      "Mən, dünən kitabxanaya getdim.",
+      "Bağda alma, armud və heyva ağacları var.",
+      "Ana, mənə bir stəkan su ver.",
+      "Kitab – bilik mənbəyi."
+     ],
+     "a": 1,
+     "e": "Mübtədadan sonra vergül qoyulmur: 'Mən dünən kitabxanaya getdim' düzgündür. 'Ana' xitabdır, 'deyəsən' ara sözdür – hər ikisi vergüllə ayrılır. Həmcins üzvlər vergüllə ayrılır, 'və'-dən əvvəl vergül qoyulmur. Mübtəda və xəbər isimlə ifadə olunub xəbərlik şəkilçisi olmadıqda aralarında tire qoyulur.",
+     "l": 3
+    },
+    {
+     "q": "Hansı cümlədə 'də' bağlayıcı kimi işlənib və ayrı yazılmalıdır?",
+     "o": [
+      "Şəhərdə yeni park salınıb.",
+      "Kitab stolun üstündədir.",
+      "Bağçadə çiçəklər açıb.",
+      "Mən də sizinlə gedəcəyəm.",
+      "Biz məktəbdə görüşdük."
+     ],
+     "a": 3,
+     "e": "'Da/də' bağlayıcısı (həm də 'həm, belə' mənasında) sözlə bitişik yox, ayrı yazılır: 'Mən də gedəcəyəm.' 'Üstündədir', 'məktəbdə', 'şəhərdə' sözlərindəki -də yerlik hal şəkilçisidir və bitişik yazılır. Yoxlama üsulu: 'da/də'-ni çıxarsanız cümlə mənasını saxlayırsa, bu bağlayıcıdır. 'Bağçadə' isə ahəngə zidd səhv yazılışdır, düzgünü 'bağçada'.",
+     "l": 1
+    },
+    {
+     "q": "Hansı sözün yazılışı düzgündür?",
+     "o": [
+      "teztez",
+      "tez–tez",
+      "tez-tez",
+      "tezi-tez",
+      "tez tez"
+     ],
+     "a": 2,
+     "e": "Təkrar sözlər defislə (qısa xətt) yazılır: tez-tez, qaça-qaça, yavaş-yavaş, gec-tez. Ayrı yazılış ('tez tez') və bitişik yazılış ('teztez') orfoqrafiya normasına ziddir. Uzun tire (–) cümlədə durğu işarəsi kimi işlənir, sözün tərkibində yox. 'Tezi-tez' isə dildə olmayan formadır.",
+     "l": 1
+    },
+    {
+     "q": "Hansı cümlədə ümumiləşdirici söz həmcins üzvlərdən əvvəl gəlir və ondan sonra iki nöqtə qoyulmalıdır?",
+     "o": [
+      "Bazardan alma və armud aldıq.",
+      "Biz bazara getdik, meyvə aldıq.",
+      "Bazardan meyvə aldıq: alma, armud, nar.",
+      "Alma, armud, nar – hamısı bazardan alındı.",
+      "Bazarda nə qədər meyvə var idi!"
+     ],
+     "a": 2,
+     "e": "Ümumiləşdirici söz həmcins üzvlərdən əvvəl gəldikdə ondan sonra iki nöqtə qoyulur: 'meyvə aldıq: alma, armud, nar'. Həmcins üzvlər ümumiləşdirici sözdən əvvəl gəldikdə isə tire işlənir: 'Alma, armud, nar – hamısı...'. Üçüncü cümlədə ümumiləşdirici söz yoxdur, dördüncü tabesiz mürəkkəb cümlədir, sonuncu nida cümləsidir.",
+     "l": 3
+    },
+    {
+     "q": "Hansı sırada yalnız alınma sözlər verilmişdir?",
+     "o": [
+      "göz, əl, baş",
+      "kitab, məktəb, qələm",
+      "dağ, qar, yol",
+      "ana, su, daş",
+      "ev, at, ot"
+     ],
+     "a": 1,
+     "e": "'Kitab', 'məktəb', 'qələm' sözləri ərəb dilindən alınmadır və dilimizdə çoxdan işlənir. 'Ana', 'su', 'daş', 'göz', 'əl', 'baş', 'dağ', 'qar', 'yol', 'ev', 'at', 'ot' isə türk mənşəli əsl Azərbaycan sözləridir. Alınma sözlər çox vaxt ahəng qanununa tabe olmur (kitab: i və a bir sözdə) – bu, onları tanımağa kömək edən əlamətdir.",
+     "l": 2
+    },
+    {
+     "q": "Hansı söz arxaizmdir?",
+     "o": [
+      "düşmən mənasında 'yağı'",
+      "internet",
+      "kompüter",
+      "telefon",
+      "mobil"
+     ],
+     "a": 0,
+     "e": "Arxaizmlər dildə əvvəllər işlənib, sonradan başqa sözlə əvəz olunmuş köhnəlmiş sözlərdir; tarixi əsərlərdə üslub məqsədilə işlənir. 'Yağı' (düşmən) qədim abidələrdə, o cümlədən dastanlarda rast gəlinən köhnəlmiş sözdür. 'Kompüter', 'internet', 'mobil', 'telefon' isə müasir dövrdə alınmış və geniş işlənən sözlərdir – onlar arxaizm deyil, bəziləri vaxtilə neologizm olmuşdur.",
+     "l": 3
+    },
+    {
+     "q": "Hansı cümlədə feil məchul növdədir?",
+     "o": [
+      "Fəhlələr yeni körpü tikdilər.",
+      "Uşaqlar səhər yuyundular.",
+      "Müəllim şagirdə şeiri əzbərlətdi.",
+      "Yeni körpü iki ilə tikildi.",
+      "Dostlar görüşüb qucaqlaşdılar."
+     ],
+     "a": 3,
+     "e": "Məchul növdə iş görən şəxs göstərilmir, əşya hərəkətə məruz qalır; -ıl4, -ın4 şəkilçiləri ilə düzəlir: tik-il-di. 'Tikdilər' məlum növdür (iş görən – fəhlələr). 'Yuyundular' qayıdış, 'qucaqlaşdılar' qarşılıq, 'əzbərlətdi' isə icbar növdür (hərəkət başqasına etdirilir).",
+     "l": 3
+    },
+    {
+     "q": "'Gülə-gülə' sözü hansı nitq hissəsinin formasıdır?",
+     "o": [
+      "məsdər",
+      "feili sifət",
+      "zərf düzəldən isim",
+      "feili bağlama",
+      "təkrar sifət"
+     ],
+     "a": 3,
+     "e": "'Gülə-gülə' -a2 şəkilçisinin təkrarı ilə düzələn feili bağlamadır və hərəkətin necə icra olunduğunu bildirir: 'O, gülə-gülə danışırdı.' Feili sifət isimdən əvvəl gələrək əlamət bildirir (gülən uşaq), məsdər hərəkətin adını bildirir (gülmək). Cümlədə feili bağlamalar adətən zərflik vəzifəsində çıxış edir.",
+     "l": 3
+    },
+    {
+     "q": "Hansı cümlədə 'ki' bağlayıcısının yazılışı səhvdir?",
+     "o": [
+      "Ümid edirəm ki, yağış yağmaz.",
+      "İstəyirəm ki, hamı razı qalsın.",
+      "Elə bilirdimki, sən gəlməyəcəksən.",
+      "Dedi ki, sabah gələcək.",
+      "Bilirsən ki, səni gözləyirik."
+     ],
+     "a": 2,
+     "e": "'Ki' bağlayıcısı həmişə əvvəlki sözdən ayrı yazılır və ondan sonra adətən vergül qoyulur: 'Elə bilirdim ki, sən gəlməyəcəksən.' 'Bilirdimki' bitişik yazılışı səhvdir. Digər cümlələrdə 'ki' düzgün yazılıb. 'Ki' bağlayıcısını -kı4 sifət düzəldən şəkilçi (axşamkı, indiki) ilə qarışdırmayın – o, bitişik yazılır.",
+     "l": 2
+    },
+    {
+     "q": "Mətn: «Hər payız kəndimizin ətəyindəki qoz ağacları sanki qızılı paltar geyinirdi. Babam deyərdi ki, ağac da insan kimidir: kökü dərin olanı fırtına yıxa bilməz. Uşaqlıqda bu sözləri sadəcə nağıl sanırdım. İndi isə hər dəfə çətinliklə üzləşəndə həmin ağacları xatırlayıram.» Mətnin əsas fikri hansıdır?",
+     "o": [
+      "Dərin köklü insan, ağac kimi, çətinliklərə davam gətirir.",
+      "Uşaqlar babalarının sözlərini nağıl hesab edir.",
+      "Kənddə qoz ağacları çox becərilir.",
+      "Fırtına ağacları kökündən çıxarır.",
+      "Payızda qoz ağacları sarıya çalır."
+     ],
+     "a": 0,
+     "e": "Mətndə babanın 'kökü dərin olanı fırtına yıxa bilməz' sözləri və müəllifin çətinlik zamanı ağacları xatırlaması əsas fikri açır: möhkəm köklərə (dəyərlərə, iradəyə) malik insan çətinliklərə tab gətirir. Payız mənzərəsi və uşaqlıq xatirəsi təsvir vasitəsidir, əsas fikir deyil. 'Fırtına ağacları kökündən çıxarır' mətnin dediyinin əksidir.",
+     "l": 2
+    },
+    {
+     "q": "Mətn: «Hər payız kəndimizin ətəyindəki qoz ağacları sanki qızılı paltar geyinirdi. Babam deyərdi ki, ağac da insan kimidir: kökü dərin olanı fırtına yıxa bilməz. Uşaqlıqda bu sözləri sadəcə nağıl sanırdım. İndi isə hər dəfə çətinliklə üzləşəndə həmin ağacları xatırlayıram.» Mətndə 'qızılı paltar geyinirdi' ifadəsində hansı bədii təsvir vasitəsindən istifadə olunub?",
+     "o": [
+      "omonim",
+      "antonim",
+      "sual-cavab",
+      "bənzətmə olmayan adi təsvir",
+      "təşxis (canlandırma)"
+     ],
+     "a": 4,
+     "e": "Təşxisdə cansız əşyaya canlıya məxsus hərəkət və ya xüsusiyyət aid edilir. Ağacların 'paltar geyinməsi' insana xas hərəkətdir – bu, canlandırmadır. Antonim və omonim leksik anlayışlardır və burada yoxdur. Bu ifadə məcazidir, ona görə 'adi təsvir' variantı da düzgün deyil; mətndə sual-cavab da işlənməyib.",
+     "l": 3
+    },
+    {
+     "q": "Mətn: «Hər payız kəndimizin ətəyindəki qoz ağacları sanki qızılı paltar geyinirdi. Babam deyərdi ki, ağac da insan kimidir: kökü dərin olanı fırtına yıxa bilməz. Uşaqlıqda bu sözləri sadəcə nağıl sanırdım. İndi isə hər dəfə çətinliklə üzləşəndə həmin ağacları xatırlayıram.» Mətndən hansı nəticə çıxmır?",
+     "o": [
+      "Baba ağacı insanla müqayisə edirdi.",
+      "Müəllif çətin anlarda ağacları xatırlayır.",
+      "Müəllif bu gün babasının sözlərinə başqa cür yanaşır.",
+      "Qoz ağacları kəndin ətəyində idi.",
+      "Müəllif uşaqlıqda babasının sözlərinin dərin mənasını anlamışdı."
+     ],
+     "a": 4,
+     "e": "Mətndə açıq deyilir: 'Uşaqlıqda bu sözləri sadəcə nağıl sanırdım.' Deməli, müəllif uşaqlıqda sözlərin dərin mənasını anlamamışdı – birinci variant mətnə ziddir. Qalan variantlar mətndən birbaşa çıxır: 'İndi isə...' (münasibət dəyişib), 'ağac da insan kimidir' (müqayisə), 'kəndimizin ətəyindəki', 'çətinliklə üzləşəndə...xatırlayıram'.",
+     "l": 3
+    },
+    {
+     "q": "Mətn: «Şəhərlərdə yaşıllıq zolaqlarının azalması təkcə mənzərəni korlamır. Ağaclar havanı tozdan təmizləyir, yayda küçələrin temperaturunu aşağı salır, səs-küyü azaldır. Mütəxəssislər hesab edir ki, yeni yaşayış massivləri layihələndirilərkən parklar sonradan deyil, ilk mərhələdə planlaşdırılmalıdır.» Mətn üçün ən uyğun başlıq hansıdır?",
+     "o": [
+      "Ağacların növləri",
+      "Şəhər yaşıllığı: bəzək yox, zərurət",
+      "Payızda şəhər parkları",
+      "Yeni binaların memarlığı",
+      "Səs-küylə mübarizə üsulları"
+     ],
+     "a": 1,
+     "e": "Mətn yaşıllığın yalnız mənzərə üçün deyil, havanın təmizlənməsi, temperaturun azalması və səs-küyün azaldılması üçün vacib olduğunu və parkların planlaşdırmada ilk mərhələdə nəzərə alınmasını vurğulayır. Bu fikri 'bəzək yox, zərurət' başlığı ifadə edir. Səs-küy mətnin yalnız bir detalıdır, ağac növləri və memarlıqdan isə ümumiyyətlə bəhs olunmur.",
+     "l": 2
+    },
+    {
+     "q": "Mətn: «Şəhərlərdə yaşıllıq zolaqlarının azalması təkcə mənzərəni korlamır. Ağaclar havanı tozdan təmizləyir, yayda küçələrin temperaturunu aşağı salır, səs-küyü azaldır. Mütəxəssislər hesab edir ki, yeni yaşayış massivləri layihələndirilərkən parklar sonradan deyil, ilk mərhələdə planlaşdırılmalıdır.» Mütəxəssislərin fikrinə görə nə edilməlidir?",
+     "o": [
+      "Parklar yaşayış massivi layihəsinin ilk mərhələsində planlaşdırılmalıdır.",
+      "Yaşıllıq zolaqları binalar tikildikdən sonra salınmalıdır.",
+      "Parklar yalnız şəhər mərkəzində salınmalıdır.",
+      "Mövcud ağaclar kəsilib yeniləri əkilməlidir.",
+      "Yaşayış massivlərinin tikintisi dayandırılmalıdır."
+     ],
+     "a": 0,
+     "e": "Mətnin son cümləsində mütəxəssislərin mövqeyi açıq ifadə olunub: parklar 'sonradan deyil, ilk mərhələdə planlaşdırılmalıdır'. Son variant bunun tam əksidir. Tikintinin dayandırılması, ağacların kəsilməsi və parkların yalnız mərkəzdə salınması haqqında mətndə heç nə deyilmir – bunlar mətnə əlavə edilmiş fikirlərdir.",
+     "l": 1
+    },
+    {
+     "q": "'O, işə həmişə vaxtında gəlir' cümləsində xəbər hansı nitq hissəsi ilə ifadə olunub?",
+     "o": [
+      "sifət",
+      "isim",
+      "əvəzlik",
+      "feil",
+      "zərf"
+     ],
+     "a": 3,
+     "e": "Xəbər mübtədaya aid hərəkəti bildirir və burada 'gəlir' feili ilə ifadə olunub (indiki zaman, III şəxs). 'O' əvəzlikdir və mübtəda vəzifəsindədir, 'həmişə' zaman, 'vaxtında' tərzi-hərəkət zərfliyidir, 'işə' isə yer (istiqamət) zərfliyidir. Xəbəri tapmaq üçün 'mübtəda nə edir?' sualını verin.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uaz_tarix",
+   "title": "Azərbaycan tarixi: qədim dövrdən müstəqilliyədək",
+   "minutes": 8,
+   "summary": [
+    [
+     "İmtahanda tarix",
+     "Azərbaycan tarixi qəbul imtahanının II mərhələsində II və III ixtisas qruplarının fənləri sırasındadır; ümumi tarix ilə birlikdə proqrama daxil edilir. Tapşırıqlar xronologiyanı, hadisə–şəxsiyyət uyğunluğunu, səbəb–nəticə əlaqələrini və mənbə ilə işi yoxlayır. Tarixləri dövrlərə bağlayaraq öyrənmək ən səmərəli üsuldur."
+    ],
+    [
+     "Ən qədim dövr",
+     "Azıx mağarası (Füzuli rayonu) ərazidə qədim insan məskənlərindən biridir; burada qədim insanın çənə sümüyü tapılıb. Qobustanın qayaüstü təsvirləri ovçuluq, mərasim və məişət səhnələrini əks etdirir və UNESCO-nun Ümumdünya İrsi siyahısındadır. Tunc və dəmir dövründə Xocalı–Gədəbəy mədəniyyəti yayılmışdı."
+    ],
+    [
+     "İlk dövlətlər",
+     "E.ə. I minillikdə Urmiya gölü ətrafında Manna dövləti yarandı. E.ə. IV əsrdə cənubda Atropatena, şimalda Albaniya dövləti formalaşdı. Albaniyanın paytaxtı əvvəl Qəbələ, sonra Bərdə oldu; VII əsrdə Cavanşir dövründə ölkə yüksəliş yaşadı. Albaniyada xristianlıq IV əsrdə yayıldı."
+    ],
+    [
+     "Ərəb xilafəti və feodal dövlətlər",
+     "VII əsrdə ərazi Ərəb xilafətinin tərkibinə qatıldı; IX əsrin əvvəllərində Babəkin rəhbərliyi ilə xürrəmilər hərəkatı başladı. Xilafət zəiflədikcə Sacilər, Salarilər, Şirvanşahlar, Rəvvadilər və Şəddadilər dövlətləri yarandı. Şirvanşahlar dövləti təxminən yeddi əsr yaşadı. XII əsrdə Atabəylər (Eldənizlər) dövləti qüdrətləndi, Nizami Gəncəvi yaşayıb-yaratdı."
+    ],
+    [
+     "Monqollardan Səfəvilərədək",
+     "XIII əsrdə ərazi monqol yürüşlərinə məruz qaldı və Hülakülər (Elxanilər) dövlətinin mərkəzinə çevrildi. XV əsrdə Qaraqoyunlu və Ağqoyunlu dövlətləri hökm sürdü; Uzun Həsən Ağqoyunlunu qüdrətləndirdi. 1501-ci ildə I Şah İsmayıl Səfəvi dövlətini yaratdı, paytaxt Təbriz oldu; 1514-cü ildə Çaldıran döyüşü baş verdi."
+    ],
+    [
+     "Xanlıqlar və Rusiya işğalı",
+     "XVIII əsrin ortalarında Nadir şahın ölümündən sonra ərazidə xanlıqlar yarandı: Quba, Qarabağ, Şəki, Şirvan, Gəncə və b. Quba xanı Fətəli xan xanlıqları birləşdirməyə çalışdı. Rusiya–İran müharibələrindən sonra Gülüstan (1813) və Türkmənçay (1828) müqavilələri ilə Azərbaycan torpaqları iki imperiya arasında bölüşdürüldü."
+    ],
+    [
+     "XIX əsr – XX əsrin əvvəlləri",
+     "XIX əsrin ikinci yarısında Bakı neft sənayesinin mərkəzinə çevrildi; 1872-ci ildə neft yataqlarında iltizam sistemi ləğv edildi. 1875-ci ildə Həsən bəy Zərdabi 'Əkinçi' qəzetini nəşr etdi. Maarifçilik hərəkatında M. F. Axundzadənin xüsusi rolu var."
+    ],
+    [
+     "Azərbaycan Xalq Cümhuriyyəti və sovet dövrü",
+     "28 may 1918-ci ildə Azərbaycan Xalq Cümhuriyyəti elan olundu; Milli Şuranın sədri M. Ə. Rəsulzadə idi. Cümhuriyyət qadınlara seçki hüququ verdi, 1919-cu ildə Bakı Dövlət Universitetini təsis etdi və 1920-ci ilin aprelində süqut etdi. Sovet dövründə 1937-ci il repressiyaları, İkinci Dünya müharibəsində Bakı neftinin rolu və 20 Yanvar 1990 faciəsi əsas mövzulardır."
+    ],
+    [
+     "Müstəqillik dövrü",
+     "18 oktyabr 1991-ci ildə 'Dövlət müstəqilliyi haqqında' Konstitusiya Aktı qəbul edildi. 1994-cü ildə 'Əsrin müqaviləsi' imzalandı, 1995-ci ildə Konstitusiya referendumla qəbul olundu. 2020-ci ildə 44 günlük Vətən müharibəsi baş verdi; 8 noyabr Şuşanın azad edilməsi ilə əlaqədar Zəfər Günü kimi qeyd olunur."
+    ]
+   ],
+   "mustKnow": [
+    "Azıx mağarası – Füzuli rayonu; Qobustan qayaüstü təsvirləri UNESCO irs siyahısındadır.",
+    "Manna – Urmiya gölü ətrafı; Atropatena və Albaniya – e.ə. IV əsr.",
+    "Albaniyanın paytaxtları: Qəbələ, sonra Bərdə; Cavanşir – VII əsr.",
+    "Babək hərəkatı – IX əsrin I yarısı, Ərəb xilafətinə qarşı.",
+    "Şirvanşahlar dövləti 861-ci ildən XVI əsrin ortalarınadək mövcud olub.",
+    "Səfəvi dövləti – 1501, I Şah İsmayıl; Çaldıran döyüşü – 1514.",
+    "Gülüstan müqaviləsi – 1813, Türkmənçay müqaviləsi – 1828.",
+    "'Əkinçi' qəzeti – 1875, Həsən bəy Zərdabi.",
+    "AXC – 28 may 1918; süqut – aprel 1920; BDU – 1919.",
+    "Müstəqillik Aktı – 18 oktyabr 1991; Konstitusiya – 12 noyabr 1995; Zəfər Günü – 8 noyabr."
+   ],
+   "haps": [
+    {
+     "f": "Azərbaycan Xalq Cümhuriyyəti nə vaxt elan edildi?",
+     "b": "28 may 1918-ci ildə (Tiflisdə, Milli Şura tərəfindən).",
+     "hot": true
+    },
+    {
+     "f": "Gülüstan və Türkmənçay müqavilələrinin illəri?",
+     "b": "1813 və 1828.",
+     "hot": true
+    },
+    {
+     "f": "Səfəvi dövlətinin banisi və yaranma ili?",
+     "b": "I Şah İsmayıl, 1501; paytaxt Təbriz."
+    },
+    {
+     "f": "'Əkinçi' qəzeti?",
+     "b": "1875, Həsən bəy Zərdabi – Azərbaycan dilində ilk qəzet."
+    },
+    {
+     "f": "Albaniyanın paytaxtları?",
+     "b": "Qəbələ, sonra Bərdə."
+    },
+    {
+     "f": "'Əsrin müqaviləsi' nə vaxt imzalandı?",
+     "b": "20 sentyabr 1994."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Qədim insanın çənə sümüyünün tapıldığı Azıx mağarası hansı rayon ərazisindədir?",
+     "o": [
+      "Naxçıvan",
+      "Gədəbəy",
+      "Füzuli",
+      "Qobustan",
+      "Şəki"
+     ],
+     "a": 2,
+     "e": "Azıx mağarası Füzuli rayonu ərazisindədir və Azərbaycanda ən qədim insan məskənlərindən biri sayılır; burada qədim insanın çənə sümüyü tapılmışdır. Qobustan qayaüstü təsvirləri ilə, Gədəbəy isə tunc–dəmir dövrü Xocalı–Gədəbəy mədəniyyəti ilə tanınır. Şəki və Naxçıvan da qədim abidələrlə zəngindir, lakin Azıx onlara aid deyil.",
+     "l": 1
+    },
+    {
+     "q": "Qobustanın qayaüstü təsvirləri ilə bağlı hansı fikir doğrudur?",
+     "o": [
+      "XIX əsrdə yaradılıb",
+      "Orta əsrlərdə ərəblər tərəfindən çəkilib",
+      "UNESCO-nun Ümumdünya İrsi siyahısına daxil edilib",
+      "Yalnız yazılı mətnlərdən ibarətdir",
+      "Naxçıvanda yerləşir"
+     ],
+     "a": 2,
+     "e": "Qobustan qayaüstü təsvirləri ibtidai insanların ovçuluq, mərasim rəqsləri, heyvan və qayıq təsvirlərini əks etdirir və Qobustan Qoruğu UNESCO-nun Ümumdünya İrsi siyahısına daxildir. Təsvirlərin əksəriyyəti çox qədim dövrlərə aiddir; orta əsr ərəbləri və XIX əsrlə əlaqələndirilməsi yanlışdır. Qobustan Bakıdan cənub-qərbdədir, Naxçıvanda deyil.",
+     "l": 1
+    },
+    {
+     "q": "Azərbaycan ərazisində yaranmış ən qədim dövlətlərdən biri olan Manna hansı ərazidə yerləşirdi?",
+     "o": [
+      "Şəki–Zaqatala bölgəsində",
+      "Urmiya gölü ətrafında",
+      "Abşeron yarımadasında",
+      "Göyçə gölü sahilində",
+      "Kür–Araz ovalığında"
+     ],
+     "a": 1,
+     "e": "Manna dövləti e.ə. I minillikdə Urmiya gölünün cənub və cənub-şərq ətrafında yaranmışdı və Assuriya, Urartu kimi qonşularla mübarizə aparırdı. Kür–Araz ovalığı və Şəki bölgəsi sonralar Albaniyanın tərkibində idi. Abşeron və Göyçə gölü Manna ilə bağlı deyil. Bu sual cənub və şimal ərazilərini fərqləndirməyi yoxlayır.",
+     "l": 2
+    },
+    {
+     "q": "E.ə. IV əsrdə Azərbaycanın cənubunda yaranan dövlət hansıdır?",
+     "o": [
+      "Manna",
+      "Atropatena",
+      "Şirvanşahlar",
+      "Sacilər",
+      "Albaniya"
+     ],
+     "a": 1,
+     "e": "Atropatena e.ə. IV əsrdə, Makedoniyalı İsgəndərin yürüşləri dövründə sərkərdə Atropatın adı ilə bağlı yaranmışdır və Azərbaycanın cənub ərazilərini əhatə edirdi. Albaniya eyni dövrdə şimalda formalaşmışdı. Manna daha qədim (e.ə. I minilliyin əvvəlləri), Şirvanşahlar və Sacilər isə orta əsr dövlətləridir.",
+     "l": 1
+    },
+    {
+     "q": "Albaniyanın paytaxtı Qəbələdən hansı şəhərə köçürülmüşdü?",
+     "o": [
+      "Bərdə",
+      "Gəncə",
+      "Ərdəbil",
+      "Təbriz",
+      "Şamaxı"
+     ],
+     "a": 0,
+     "e": "Albaniyanın ilk paytaxtı Qəbələ idi; V əsrdə paytaxt Bərdəyə köçürüldü və Bərdə sonrakı əsrlərdə də böyük ticarət və mədəniyyət mərkəzi olaraq qaldı. Şamaxı Şirvanşahların, Təbriz isə Eldənizlərin, Qaraqoyunlu, Ağqoyunlu və Səfəvilərin paytaxtı olmuşdur. Gəncə Şəddadilərin mərkəzi idi, Ərdəbil isə Səfəvi təriqətinin vətənidir.",
+     "l": 1
+    },
+    {
+     "q": "VII əsrdə Albaniyanın yüksəlişi və müstəqil xarici siyasəti hansı hökmdarın adı ilə bağlıdır?",
+     "o": [
+      "Fətəli xan",
+      "Atropat",
+      "Babək",
+      "Cavanşir",
+      "Uzun Həsən"
+     ],
+     "a": 3,
+     "e": "Mehranilər sülaləsindən olan Cavanşir VII əsrdə Albaniyanı idarə etmiş, Bizans, Sasani və Ərəb xilafəti arasında məharətli siyasət yürüdərək ölkənin müstəqilliyini qorumağa çalışmışdır. Atropat e.ə. IV əsrə, Babək IX əsrə, Uzun Həsən XV əsrə, Fətəli xan isə XVIII əsrə aiddir – xronologiya bu çeldiriciləri dərhal ayırır.",
+     "l": 2
+    },
+    {
+     "q": "Babəkin rəhbərlik etdiyi xürrəmilər hərəkatı kimə qarşı yönəlmişdi?",
+     "o": [
+      "Monqollara",
+      "Səlcuqlara",
+      "Sasanilərə",
+      "Rusiya imperiyasına",
+      "Ərəb xilafətinə"
+     ],
+     "a": 4,
+     "e": "Babək hərəkatı IX əsrin birinci yarısında Ərəb xilafətinin hakimiyyətinə və vergi zülmünə qarşı yönəlmiş geniş xalq hərəkatı idi; mərkəzi Bəzz qalası idi. Sasanilər VII əsrdə ərəblər tərəfindən süquta uğradılmışdı, Səlcuqlar XI əsrdə, monqollar XIII əsrdə gəldi, Rusiya imperiyası isə XIX əsrdə. Xronologiyanı bilmək bütün çeldiriciləri aradan qaldırır.",
+     "l": 1
+    },
+    {
+     "q": "Şirvanşahlar dövlətinin paytaxtı uzun müddət hansı şəhər olmuşdur?",
+     "o": [
+      "Təbriz",
+      "Gəncə",
+      "Bərdə",
+      "Naxçıvan",
+      "Şamaxı"
+     ],
+     "a": 4,
+     "e": "Şirvanşahlar dövlətinin paytaxtı əsasən Şamaxı olmuş, müəyyən dövrlərdə (xüsusən Şamaxıda baş verən güclü zəlzələlərdən sonra) Bakı da paytaxt funksiyasını daşımışdır; Bakıdakı Şirvanşahlar sarayı bunun nümunəsidir. Bərdə Albaniyanın, Təbriz Eldənizlər və Səfəvilərin, Gəncə Şəddadilərin, Naxçıvan isə Eldənizlərin ilk mərkəzi olmuşdur.",
+     "l": 2
+    },
+    {
+     "q": "XII əsrdə Eldənizlər (Atabəylər) dövlətinin banisi kimdir?",
+     "o": [
+      "Məhəmməd ibn Əbu Sac",
+      "Şəmsəddin Eldəniz",
+      "Fəribürz",
+      "Qara Yusif",
+      "Uzun Həsən"
+     ],
+     "a": 1,
+     "e": "Eldənizlər dövləti 1136-cı ildə Şəmsəddin Eldəniz tərəfindən əsası qoyulmuş Atabəylər dövlətidir; Nizami Gəncəvi bu dövrdə yaşamışdır. Uzun Həsən Ağqoyunlu, Qara Yusif Qaraqoyunlu hökmdarıdır (XV əsr). Məhəmməd ibn Əbu Sac Sacilər dövlətinin banisidir (IX əsr), Fəribürz isə Şirvanşahlardan biridir.",
+     "l": 3
+    },
+    {
+     "q": "Nizami Gəncəvinin beş poemadan ibarət əsəri necə adlanır?",
+     "o": [
+      "Divan",
+      "Leyli və Məcnun (Füzuli)",
+      "Şahnamə",
+      "Xəmsə",
+      "Kitabi-Dədə Qorqud"
+     ],
+     "a": 3,
+     "e": "Nizami Gəncəvi XII əsrdə yaşamış və 'Sirlər xəzinəsi', 'Xosrov və Şirin', 'Leyli və Məcnun', 'Yeddi gözəl', 'İsgəndərnamə' poemalarından ibarət 'Xəmsə'ni yaratmışdır. 'Kitabi-Dədə Qorqud' xalq dastanıdır, 'Leyli və Məcnun' poemasını XVI əsrdə Füzuli də yazmışdır. 'Şahnamə' Firdovsiyə məxsusdur.",
+     "l": 1
+    },
+    {
+     "q": "XIII əsrdə monqol yürüşlərindən sonra Azərbaycan hansı dövlətin mərkəzinə çevrildi?",
+     "o": [
+      "Səlcuqlar",
+      "Hülakülər (Elxanilər)",
+      "Osmanlı imperiyası",
+      "Teymurilər",
+      "Qızıl Orda"
+     ],
+     "a": 1,
+     "e": "Hülakü xanın əsasını qoyduğu Hülakülər (Elxanilər) dövlətinin mərkəzi Azərbaycan idi; Marağa və Təbriz paytaxt olmuşdur, Marağada Nəsirəddin Tusinin rəsədxanası fəaliyyət göstərmişdir. Qızıl Orda şimalda yerləşirdi və Azərbaycan uğrunda Hülakülərlə mübarizə aparırdı. Teymurilər XIV əsrin sonunda, Səlcuqlar isə monqollardan əvvəl hakim olub.",
+     "l": 2
+    },
+    {
+     "q": "1473-cü ildə Otluqbeli döyüşündə Ağqoyunlu hökmdarı Uzun Həsən kimə qarşı vuruşmuşdur?",
+     "o": [
+      "Rusiya çarına",
+      "Teymurilərə",
+      "Osmanlı sultanı II Mehmetə",
+      "Qaraqoyunlu hökmdarı Cahanşaha",
+      "Səfəvi şahı İsmayıla"
+     ],
+     "a": 2,
+     "e": "Otluqbeli döyüşündə (1473) Uzun Həsən Osmanlı sultanı II Mehmetə (Fateh) məğlub oldu; bu, Ağqoyunlunun qərbə genişlənməsinin qarşısını aldı. Cahanşahı Uzun Həsən daha əvvəl (1467) məğlub etmişdi. Şah İsmayıl Uzun Həsənin nəvəsidir və sonrakı dövrdə yaşayıb, Rusiya ilə bu dövrdə hərbi toqquşma olmayıb.",
+     "l": 3
+    },
+    {
+     "q": "Səfəvi dövləti nə vaxt yaradıldı və onun ilk paytaxtı hansı şəhər oldu?",
+     "o": [
+      "1501-ci il, İsfahan",
+      "1736-cı il, Təbriz",
+      "1514-cü il, Qəzvin",
+      "1501-ci il, Təbriz",
+      "1473-cü il, Ərdəbil"
+     ],
+     "a": 3,
+     "e": "I Şah İsmayıl 1501-ci ildə Şərur döyüşündə Ağqoyunluları məğlub edərək Təbrizdə taxta çıxdı və Səfəvi dövlətini yaratdı; ilk paytaxt Təbriz oldu. Sonralar paytaxt Qəzvinə, I Şah Abbas dövründə İsfahana köçürüldü. 1514 Çaldıran döyüşünün, 1473 Otluqbelinin, 1736 isə Nadirin şah elan olunmasının ilidir.",
+     "l": 2
+    },
+    {
+     "q": "1514-cü ildə Çaldıran döyüşü hansı dövlətlər arasında baş verdi?",
+     "o": [
+      "Ağqoyunlu və Qaraqoyunlu",
+      "Şirvanşahlar və Səfəvilər",
+      "Səfəvilər və Özbək xanlığı",
+      "Osmanlı və Rusiya",
+      "Səfəvilər və Osmanlı imperiyası"
+     ],
+     "a": 4,
+     "e": "Çaldıran döyüşündə (1514) Şah İsmayıl Xətainin qoşunu Osmanlı sultanı I Səlimin odlu silahla təchiz olunmuş ordusuna məğlub oldu və Osmanlı qoşunları müvəqqəti olaraq Təbrizə daxil oldu. Ağqoyunlu–Qaraqoyunlu mübarizəsi XV əsrə aiddir. Səfəvilər Özbəklərlə şərqdə müharibə aparırdı, Şirvanşahlar isə 1538-ci ildə Səfəvi dövlətinə birləşdirildi.",
+     "l": 2
+    },
+    {
+     "q": "1736-cı ildə Muğan qurultayında şah elan olunan şəxs kimdir?",
+     "o": [
+      "I Şah Abbas",
+      "Fətəli xan",
+      "Ağa Məhəmməd şah Qacar",
+      "Pənahəli xan",
+      "Nadir"
+     ],
+     "a": 4,
+     "e": "1736-cı ildə Muğan düzündə çağırılan qurultayda Səfəvi sülaləsinin hakimiyyətinə son qoyuldu və Nadir şah elan olundu. I Şah Abbas XVII əsrin əvvəllərində Səfəvi hökmdarı olmuşdur. Fətəli xan Quba, Pənahəli xan Qarabağ xanlarıdır (Nadirin ölümündən sonrakı dövr), Ağa Məhəmməd şah Qacar isə XVIII əsrin sonunda hakimiyyətə gəlmişdir.",
+     "l": 3
+    },
+    {
+     "q": "XVIII əsrdə Şimali Azərbaycan xanlıqlarını öz ətrafında birləşdirməyə çalışan Quba xanı kimdir?",
+     "o": [
+      "Fətəli xan",
+      "Cavad xan",
+      "Pənahəli xan",
+      "İbrahimxəlil xan",
+      "Hacı Çələbi"
+     ],
+     "a": 0,
+     "e": "Quba xanı Fətəli xan XVIII əsrin ikinci yarısında Şamaxı, Bakı, Dərbənd, Salyan və digər əraziləri öz hakimiyyəti altında birləşdirərək mərkəzləşmiş dövlət yaratmağa çalışmışdır. Pənahəli xan və oğlu İbrahimxəlil xan Qarabağ, Hacı Çələbi Şəki, Cavad xan isə Gəncə xanı olmuşdur; Cavad xan 1804-cü ildə Gəncənin müdafiəsində həlak olmuşdur.",
+     "l": 2
+    },
+    {
+     "q": "Qarabağ xanlığının mərkəzi kimi Şuşa qalasının əsası kim tərəfindən qoyulmuşdur?",
+     "o": [
+      "Nadir şah",
+      "Cavad xan",
+      "Hacı Çələbi",
+      "Pənahəli xan",
+      "Fətəli xan"
+     ],
+     "a": 3,
+     "e": "Qarabağ xanlığının banisi Pənahəli xan XVIII əsrin ortalarında Bayat, Şahbulaq qalalarından sonra Şuşa (Pənahabad) qalasını tikdirmiş və onu xanlığın paytaxtı etmişdir. Fətəli xan Quba, Hacı Çələbi Şəki, Cavad xan Gəncə xanıdır. Nadir şahın ölümü (1747) xanlıqların yaranmasına şərait yaratmışdır, lakin o, Şuşanın banisi deyil.",
+     "l": 1
+    },
+    {
+     "q": "Hansı müqavilə ilə Rusiya–İran müharibəsi başa çatdı və İrəvan və Naxçıvan xanlıqları Rusiyaya keçdi?",
+     "o": [
+      "Ərzurum müqaviləsi",
+      "Türkmənçay müqaviləsi (1828)",
+      "Gülüstan müqaviləsi (1813)",
+      "Kürəkçay müqaviləsi (1805)",
+      "Batum müqaviləsi (1918)"
+     ],
+     "a": 1,
+     "e": "1826–1828-ci illər Rusiya–İran müharibəsi Türkmənçay müqaviləsi ilə başa çatdı; İrəvan və Naxçıvan xanlıqları Rusiyaya birləşdirildi və Azərbaycan torpaqlarının Arazla bölünməsi təsbit olundu. Gülüstan müqaviləsi (1813) birinci müharibəni bitirmişdi və İrəvan, Naxçıvan xanlıqları ona daxil deyildi. Kürəkçay Qarabağ xanlığı ilə Rusiya arasında bağlanmışdı.",
+     "l": 3
+    },
+    {
+     "q": "1813-cü il Gülüstan müqaviləsi hansı müharibənin nəticəsində bağlanmışdır?",
+     "o": [
+      "Birinci Dünya müharibəsi",
+      "Rusiya–Osmanlı müharibəsi (1877–1878)",
+      "1804–1813-cü illər Rusiya–İran müharibəsi",
+      "1826–1828-ci illər Rusiya–İran müharibəsi",
+      "Krım müharibəsi"
+     ],
+     "a": 2,
+     "e": "Gülüstan müqaviləsi 1804–1813-cü illər Rusiya–İran müharibəsinə son qoydu; Şimali Azərbaycan xanlıqlarının əksəriyyəti (İrəvan və Naxçıvan istisna olmaqla) Rusiyanın hakimiyyəti altına keçdi. 1826–1828 müharibəsi Türkmənçayla bitdi. Krım müharibəsi (1853–1856) və 1877–1878 müharibələri sonradır, Birinci Dünya müharibəsi isə XX əsrə aiddir.",
+     "l": 2
+    },
+    {
+     "q": "Azərbaycan dilində ilk qəzet olan 'Əkinçi'nin naşiri kimdir?",
+     "o": [
+      "Cəlil Məmmədquluzadə",
+      "Mirzə Fətəli Axundzadə",
+      "Üzeyir Hacıbəyli",
+      "Məhəmməd Əmin Rəsulzadə",
+      "Həsən bəy Zərdabi"
+     ],
+     "a": 4,
+     "e": "'Əkinçi' qəzetini 1875-ci ildə Bakıda Həsən bəy Zərdabi nəşr etmişdir; qəzet maarifçilik ideyalarını, elmi bilikləri yaymışdır. M. F. Axundzadə maarifçi yazıçı və dramaturqdur, C. Məmmədquluzadə 1906-cı ildən 'Molla Nəsrəddin' jurnalını nəşr etmişdir. M. Ə. Rəsulzadə ictimai-siyasi xadim, Ü. Hacıbəyli isə bəstəkardır.",
+     "l": 1
+    },
+    {
+     "q": "1872-ci ildə Bakı neft sənayesinin inkişafına təkan verən hadisə hansıdır?",
+     "o": [
+      "Bakı–Tiflis dəmir yolunun çəkilməsi",
+      "Bakı–Batum neft kəmərinin istifadəyə verilməsi",
+      "Neftin milliləşdirilməsi",
+      "'Əsrin müqaviləsi'nin imzalanması",
+      "Neft yataqlarında iltizam sisteminin ləğvi"
+     ],
+     "a": 4,
+     "e": "1872-ci ildə neft yataqlarının iltizama (müvəqqəti icarəyə) verilməsi sistemi ləğv edildi və yataqlar hərracla uzunmüddətli icarəyə verilməyə başlandı; bu, yerli və xarici kapitalın axınına səbəb oldu. Bakı–Batum neft kəməri XX əsrin əvvəllərində, neftin milliləşdirilməsi 1920-ci ildə, 'Əsrin müqaviləsi' isə 1994-cü ildə olmuşdur.",
+     "l": 3
+    },
+    {
+     "q": "Azərbaycan Xalq Cümhuriyyətinin İstiqlal Bəyannaməsi hansı tarixdə qəbul edilmişdir?",
+     "o": [
+      "28 may 1918",
+      "28 aprel 1920",
+      "20 yanvar 1990",
+      "7 dekabr 1918",
+      "18 oktyabr 1991"
+     ],
+     "a": 0,
+     "e": "Azərbaycan Milli Şurası 28 may 1918-ci ildə Tiflisdə İstiqlal Bəyannaməsini qəbul etdi; bu gün indi Müstəqillik Günü kimi qeyd olunur. 7 dekabr 1918 AXC parlamentinin açılış günüdür, 28 aprel 1920 Cümhuriyyətin süqutu, 20 yanvar 1990 Bakıda faciə günü, 18 oktyabr 1991 isə müasir müstəqillik aktının qəbul tarixidir.",
+     "l": 1
+    },
+    {
+     "q": "Azərbaycan Xalq Cümhuriyyəti ilə bağlı hansı fikir doğru deyil?",
+     "o": [
+      "Qadınlara seçki hüququ verilib",
+      "Cümhuriyyət 1922-ci ilə qədər mövcud olub",
+      "Hökumət əvvəlcə Gəncədə fəaliyyət göstərib",
+      "Bakı Dövlət Universiteti təsis edilib",
+      "Milli Şuranın sədri M. Ə. Rəsulzadə olub"
+     ],
+     "a": 1,
+     "e": "AXC 1920-ci ilin 28 aprelində süqut etmişdir, ona görə '1922-ci ilə qədər mövcud olub' fikri yanlışdır (1922 Zaqafqaziya Federasiyasının və SSRİ-nin yaranma ilidir). Cümhuriyyət qadınlara seçki hüququ vermiş, 1919-cu ildə Bakı Dövlət Universitetini təsis etmişdir. Hökumət Bakı azad edilənədək (sentyabr 1918) Gəncədə yerləşirdi.",
+     "l": 3
+    },
+    {
+     "q": "AXC hökumətinin ilk başçısı kim olmuşdur?",
+     "o": [
+      "Nəsib bəy Yusifbəyli",
+      "Əlimərdan bəy Topçubaşov",
+      "Fətəli xan Xoyski",
+      "Həsən bəy Ağayev",
+      "Nəriman Nərimanov"
+     ],
+     "a": 2,
+     "e": "AXC-nin ilk hökumətinə Fətəli xan Xoyski başçılıq etmişdir. Nəsib bəy Yusifbəyli sonrakı dövrdə hökumət başçısı olub, Əlimərdan bəy Topçubaşov parlamentin sədri seçilmiş və Paris Sülh Konfransında nümayəndə heyətinə rəhbərlik etmişdir. Həsən bəy Ağayev parlament sədrinin müavini idi, N. Nərimanov isə sovet hakimiyyəti dövrünün rəhbərlərindəndir.",
+     "l": 3
+    },
+    {
+     "q": "İkinci Dünya müharibəsi illərində Azərbaycanın SSRİ üçün ən mühüm iqtisadi töhfəsi nə olmuşdur?",
+     "o": [
+      "Neft və neft məhsullarının istehsalı",
+      "Pambığın ixracı",
+      "Atom stansiyalarının istismarı",
+      "Kosmik texnikanın istehsalı",
+      "Avtomobil zavodlarının tikintisi"
+     ],
+     "a": 0,
+     "e": "Müharibə illərində Bakı SSRİ-də hasil edilən neftin və benzinin böyük hissəsini verirdi; bu, ordunun texnikası üçün həlledici əhəmiyyət daşıyırdı. Pambıqçılıq da inkişaf edirdi, lakin əsas töhfə neft idi. Kosmik texnika və atom stansiyaları müharibədən sonrakı dövrə aiddir, avtomobil sənayesi isə Azərbaycanın əsas sahəsi olmayıb.",
+     "l": 1
+    },
+    {
+     "q": "1990-cı ilin 20 yanvar hadisələri ilə bağlı hansı fikir doğrudur?",
+     "o": [
+      "Sovet qoşunları Bakıya yeridilmiş və dinc əhali arasında çoxlu qurban olmuşdur",
+      "Hadisə 1918-ci ildə baş vermişdir",
+      "Hadisə Gəncədə baş vermişdir",
+      "Bu hadisədən sonra AXC elan olunmuşdur",
+      "Bu gün Azərbaycanda Zəfər Günü kimi qeyd olunur"
+     ],
+     "a": 0,
+     "e": "1990-cı ilin 19-dan 20-nə keçən gecə sovet qoşunları Bakıya yeridildi, dinc əhali arasında çoxlu sayda ölən və yaralanan oldu; 20 Yanvar Ümumxalq Hüzn Günü kimi qeyd olunur. AXC 1918-ci ildə elan edilmişdi. Zəfər Günü 8 noyabrdır. Bu hadisə milli azadlıq hərəkatının güclənməsinə və müstəqilliyin bərpasına təkan vermişdir.",
+     "l": 2
+    },
+    {
+     "q": "'Dövlət müstəqilliyi haqqında' Konstitusiya Aktı nə vaxt qəbul edilmişdir?",
+     "o": [
+      "30 avqust 1991",
+      "28 may 1918",
+      "12 noyabr 1995",
+      "18 oktyabr 1991",
+      "20 sentyabr 1994"
+     ],
+     "a": 3,
+     "e": "Azərbaycan Respublikası Ali Soveti 18 oktyabr 1991-ci ildə 'Dövlət müstəqilliyi haqqında' Konstitusiya Aktını qəbul etmişdir; Akt müstəqilliyin AXC-nin varisliyi əsasında bərpasını təsbit edir. 30 avqust 1991 müstəqilliyin bərpası haqqında Bəyannamənin, 12 noyabr 1995 Konstitusiyanın, 20 sentyabr 1994 isə 'Əsrin müqaviləsi'nin tarixidir.",
+     "l": 2
+    },
+    {
+     "q": "Müstəqil Azərbaycan Respublikasının Konstitusiyası necə və nə vaxt qəbul edilmişdir?",
+     "o": [
+      "1918-ci ildə Milli Şura tərəfindən",
+      "1993-cü ildə prezident fərmanı ilə",
+      "2020-ci ildə parlament tərəfindən",
+      "12 noyabr 1995-ci ildə ümumxalq səsverməsi (referendum) ilə",
+      "1991-ci ildə Ali Sovetin qərarı ilə"
+     ],
+     "a": 3,
+     "e": "Azərbaycan Respublikasının Konstitusiyası 12 noyabr 1995-ci ildə referendum yolu ilə qəbul edilmişdir; bu gün Konstitusiya Günü kimi qeyd olunur. Sonradan ona referendumlarla dəyişikliklər edilmişdir. 1991-ci ildə qəbul olunan sənəd Konstitusiya Aktı idi, Konstitusiyanın özü deyil. AXC dövründə isə tam konstitusiya qəbul edilməyə macal tapmamışdı.",
+     "l": 3
+    },
+    {
+     "q": "1994-cü ildə imzalanan 'Əsrin müqaviləsi' nə ilə bağlıdır?",
+     "o": [
+      "Azərbaycanın BMT-yə üzv qəbul edilməsi",
+      "Xəzər dənizində neft yataqlarının birgə işlənməsi",
+      "Atəşkəsin elan olunması",
+      "Bakı–Tbilisi–Qars dəmir yolunun tikintisi",
+      "Yeni Konstitusiyanın qəbulu"
+     ],
+     "a": 1,
+     "e": "20 sentyabr 1994-cü ildə Bakıda Xəzər dənizinin Azərbaycan sektorundakı 'Azəri', 'Çıraq' və 'Günəşli' yataqlarının xarici neft şirkətləri ilə birgə işlənməsinə dair saziş imzalandı və o, 'Əsrin müqaviləsi' adlandırıldı. Azərbaycan BMT-yə 1992-ci ildə üzv olmuşdur, Konstitusiya 1995-ci ildə qəbul edilmişdir, Bakı–Tbilisi–Qars isə XXI əsrin layihəsidir.",
+     "l": 2
+    },
+    {
+     "q": "Azərbaycanda 8 noyabr hansı gün kimi qeyd olunur?",
+     "o": [
+      "Müstəqillik Günü",
+      "Dövlət Bayrağı Günü",
+      "Zəfər Günü",
+      "Konstitusiya Günü",
+      "Milli Qurtuluş Günü"
+     ],
+     "a": 2,
+     "e": "8 noyabr 2020-ci ildə Vətən müharibəsi zamanı Şuşa şəhərinin azad edilməsi ilə əlaqədar bu gün Zəfər Günü elan edilmişdir. Müstəqillik Günü 28 may, Konstitusiya Günü 12 noyabr, Milli Qurtuluş Günü 15 iyun, Dövlət Bayrağı Günü isə 9 noyabrdır. Bu sual əlamətdar günləri xronoloji cədvəllə öyrənməyin vacibliyini göstərir.",
+     "l": 1
+    },
+    {
+     "q": "Aşağıdakı hadisələrin xronoloji ardıcıllığı hansı variantda düzgündür? 1) Çaldıran döyüşü 2) Türkmənçay müqaviləsi 3) Babək hərəkatı 4) AXC-nin yaranması",
+     "o": [
+      "3, 1, 2, 4",
+      "1, 3, 2, 4",
+      "3, 2, 1, 4",
+      "3, 1, 4, 2",
+      "1, 2, 3, 4"
+     ],
+     "a": 0,
+     "e": "Hadisələri tarixlərinə görə düzək: Babək hərəkatı – IX əsrin I yarısı (3), Çaldıran döyüşü – 1514 (1), Türkmənçay müqaviləsi – 1828 (2), AXC – 1918 (4). Doğru ardıcıllıq 3, 1, 2, 4-dür. Xronoloji ardıcıllıq tapşırıqlarında ən qədim və ən yeni hadisəni əvvəlcə müəyyənləşdirmək variantların çoxunu dərhal aradan qaldırır.",
+     "l": 3
+    },
+    {
+     "q": "Hansı hökmdar və onun dövləti düzgün uyğunlaşdırılıb?",
+     "o": [
+      "Uzun Həsən – Ağqoyunlu",
+      "Cavanşir – Şirvanşahlar",
+      "I Şah İsmayıl – Qaraqoyunlu",
+      "Şəmsəddin Eldəniz – Sacilər",
+      "Qara Yusif – Səfəvilər"
+     ],
+     "a": 0,
+     "e": "Uzun Həsən XV əsrin ikinci yarısında Ağqoyunlu dövlətinin ən qüdrətli hökmdarı olmuşdur. Qara Yusif Qaraqoyunlu, Cavanşir Albaniya (Mehranilər), Şəmsəddin Eldəniz Eldənizlər (Atabəylər), I Şah İsmayıl isə Səfəvi dövlətinin hökmdarıdır. Uyğunlaşdırma tapşırıqlarında ən əmin olduğunuz cütlükdən başlayın.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uaz_mentiq",
+   "title": "Məntiq: ardıcıllıqlar, analogiya, nəticə, sözlü məsələlər",
+   "minutes": 8,
+   "summary": [
+    [
+     "Məntiq bölməsi harada var",
+     "Məntiq tapşırıqları DİM-in magistraturaya qəbul imtahanında və dövlət qulluğuna qəbul üzrə test imtahanında ayrıca bölmə kimi verilir. Bu tapşırıqlar xüsusi bilik deyil, düşünmə bacarığını – qanunauyğunluğu görmə, nəticə çıxarma, məlumatı təhlil etmə qabiliyyətini yoxlayır. Bölmənin dəqiq quruluşu hər il DİM-in rəsmi sənədlərində dərc olunur."
+    ],
+    [
+     "Ədədi ardıcıllıqlar",
+     "Ardıcıllıqda əvvəlcə qonşu hədlərin fərqi, sonra nisbəti yoxlanılır. Fərqlər sabitdirsə – arifmetik, nisbət sabitdirsə – həndəsi qanunauyğunluqdur. Fərqlərin özü də ardıcıllıq yarada bilər (1, 2, 3, ...; 4, 8, 16, ...). Növbələşən iki ardıcıllıq, kvadratlar, Fibonaççi tipli (hər hədd əvvəlki ikisinin cəmi) və ×a+b tipli qaydalar tez-tez rast gəlinir."
+    ],
+    [
+     "Hərfi ardıcıllıqlar və kodlaşdırma",
+     "Hərfi ardıcıllıqda hərflərin əlifbadakı sıra nömrələri ilə işləmək əlverişlidir. Azərbaycan əlifbasının sırası (A, B, C, Ç, D, E, Ə, F, G, Ğ, H, X, I, İ, J, K, Q, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z) bilinməlidir; xüsusilə Ç, Ə, Ğ, X, İ, Q, Ö, Ş, Ü hərflərinin yerinə diqqət edin. Kodlaşdırmada hər hərfin eyni qayda ilə dəyişdiyi yoxlanılır."
+    ],
+    [
+     "Analogiya",
+     "Analogiyada birinci cütlük arasındakı əlaqə müəyyənləşdirilir (peşə – iş yeri, alət – ölçdüyü kəmiyyət, hissə – bütöv, səbəb – nəticə) və ikinci cütlükdə eyni əlaqə axtarılır. Əlaqəni bir cümlə ilə ifadə etmək ('həkim xəstəxanada işləyir') düzgün cavabı tapmağı asanlaşdırır."
+    ],
+    [
+     "Məntiqi nəticə",
+     "Sillogizmdə iki müddəadan nəticə çıxarılır: 'Bütün A-lar B-dir, X A-dır, deməli X B-dir.' 'Əgər P, onda Q' şəklində müddəada Q doğru deyilsə, P də doğru deyil; lakin Q-nun doğruluğundan P-nin doğruluğu çıxmır. 'Bütün' ifadəsinin inkarı 'ən azı biri ... deyil' formasındadır."
+    ],
+    [
+     "Sıralama və tapmacalar",
+     "Sıralama məsələlərində şərtlər sxem və ya xətt üzərində qeyd edilir, ən dəqiq şərtdən (məsələn, 'sonuncudur') başlanır. Doğru–yalan tapmacalarında hər ehtimal ayrıca fərz edilir və şərtlə ziddiyyət yaradanlar atılır."
+    ],
+    [
+     "Sözlü məsələlər",
+     "Yaş, iş, hərəkət, faiz və çoxluq məsələləri sadə tənliklərlə həll olunur. Çoxluqlarda |A ∪ B| = |A| + |B| − |A ∩ B| düsturu, qarşı-qarşıya hərəkətdə sürətlərin cəmi, endirimdə isə ilkin qiymətin əmsala bölünməsi istifadə olunur."
+    ],
+    [
+     "Vaxt idarəsi",
+     "Məntiq tapşırıqlarında bir tapşırığa çox vaxt sərf etmək digər balları itirməyə səbəb olur. Qanunauyğunluğu 1 dəqiqə ərzində tapa bilmirsinizsə, tapşırığı işarələyib sonra qayıdın. Cavabı tapdıqdan sonra onu ardıcıllığın bütün hədləri ilə yoxlayın."
+    ]
+   ],
+   "mustKnow": [
+    "Ardıcıllıqda əvvəlcə fərqləri, sonra nisbətləri yoxlayın.",
+    "Fərqlər də ardıcıllıq yarada bilər: 2, 3, 5, 8, 12 (fərqlər 1, 2, 3, 4).",
+    "Növbələşən iki ardıcıllıq: tək və cüt yerdəki hədləri ayrıca araşdırın.",
+    "Fibonaççi tipli qayda: hər hədd əvvəlki iki həddin cəmidir.",
+    "Analogiyada əvvəlcə birinci cütlüyün əlaqəsini bir cümlə ilə ifadə edin.",
+    "'Əgər P, onda Q' və 'Q deyil' ⇒ 'P deyil'; 'Q' doğrudursa, P haqqında nəticə çıxmır.",
+    "'Bütün A-lar B-dir' ifadəsinin inkarı: 'Ən azı bir A B deyil'.",
+    "|A ∪ B| = |A| + |B| − |A ∩ B|.",
+    "Qarşı-qarşıya hərəkətdə görüş vaxtı: məsafə / (v1 + v2).",
+    "Həftə günləri məsələlərində günlərin sayı 7-yə bölünür, qalıq nəzərə alınır."
+   ],
+   "haps": [
+    {
+     "f": "Ardıcıllıqda qanunauyğunluğu necə axtarmalı?",
+     "b": "Fərqlər → nisbətlər → fərqlərin fərqi → növbələşən ardıcıllıqlar → ×a+b tipli qaydalar.",
+     "hot": true
+    },
+    {
+     "f": "'Əgər yağış yağırsa, yol yaş olur. Yol yaşdır.' Nəticə?",
+     "b": "Yağış haqqında mütləq nəticə çıxmır (yol başqa səbəbdən də yaş ola bilər).",
+     "hot": true
+    },
+    {
+     "f": "'Bütün şagirdlər gəldi' ifadəsinin inkarı?",
+     "b": "'Ən azı bir şagird gəlmədi.'"
+    },
+    {
+     "f": "Çoxluqların birləşməsinin elementlərinin sayı?",
+     "b": "|A ∪ B| = |A| + |B| − |A ∩ B|."
+    },
+    {
+     "f": "Azərbaycan əlifbasında K-dan sonra hansı hərf gəlir?",
+     "b": "Q (… J, K, Q, L …)."
+    },
+    {
+     "f": "Doğru–yalan tapmacasının həll üsulu?",
+     "b": "Hər ehtimalı ayrıca fərz edin, doğru deyənlərin sayını şərtlə müqayisə edin."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ardıcıllığı davam etdirin: 2, 5, 8, 11, ?",
+     "o": [
+      "14",
+      "16",
+      "12",
+      "15",
+      "13"
+     ],
+     "a": 0,
+     "e": "Qonşu hədlərin fərqi sabitdir: 5 − 2 = 3, 8 − 5 = 3, 11 − 8 = 3. Bu, arifmetik qanunauyğunluqdur, növbəti hədd 11 + 3 = 14-dür. 13 və 12 fərqi 2 və 1 götürəndə, 16 isə fərqi 5 götürəndə alınır. Ardıcıllıq tapşırığında ilk addım həmişə fərqləri hesablamaqdır.",
+     "l": 1
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 3, 6, 12, 24, ?",
+     "o": [
+      "72",
+      "27",
+      "30",
+      "36",
+      "48"
+     ],
+     "a": 4,
+     "e": "Hər hədd əvvəlkinin 2 mislidir: 6 = 3·2, 12 = 6·2, 24 = 12·2. Növbəti hədd 24·2 = 48. 30 və 27 fərqlərə baxıb sabit artım (6 və ya 3) güman etməkdən, 36 isə 24-ə 12 əlavə etməkdən alınır. Fərqlər (3, 6, 12) özləri ikiqat artır – bu da həndəsi qanunauyğunluğun əlamətidir.",
+     "l": 1
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 1, 4, 9, 16, 25, ?",
+     "o": [
+      "32",
+      "30",
+      "36",
+      "35",
+      "49"
+     ],
+     "a": 2,
+     "e": "Hədlər natural ədədlərin kvadratlarıdır: 1^2, 2^2, 3^2, 4^2, 5^2. Növbəti hədd 6^2 = 36. Fərqlərlə də yoxlamaq olar: 3, 5, 7, 9 – ardıcıl tək ədədlər, növbəti fərq 11, 25 + 11 = 36. 35 fərqi 10 götürəndə, 49 isə bir kvadrat atlayanda alınır.",
+     "l": 1
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 2, 3, 5, 8, 12, ?",
+     "o": [
+      "15",
+      "17",
+      "20",
+      "18",
+      "16"
+     ],
+     "a": 1,
+     "e": "Fərqlər: 3 − 2 = 1, 5 − 3 = 2, 8 − 5 = 3, 12 − 8 = 4. Fərqlər hər dəfə 1 artır, növbəti fərq 5-dir: 12 + 5 = 17. 16 fərqi yenə 4 götürəndə alınır. 20 = 12 + 8 cavabı hədləri Fibonaççi kimi toplamaq cəhdidir (8 + 12 = 20), lakin 3 + 5 = 8, 5 + 8 = 13 ≠ 12 olduğu üçün bu qayda işləmir.",
+     "l": 2
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 1, 1, 2, 3, 5, 8, ?",
+     "o": [
+      "13",
+      "21",
+      "12",
+      "11",
+      "16"
+     ],
+     "a": 0,
+     "e": "Bu, Fibonaççi ardıcıllığıdır: üçüncü həddən başlayaraq hər hədd əvvəlki iki həddin cəmidir: 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5, 3 + 5 = 8, 5 + 8 = 13. 11 fərqi sabit 3 götürəndə, 16 isə ikiqat artım güman ediləndə alınır; 21 isə növbəti deyil, ondan sonrakı həddir.",
+     "l": 2
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 2, 6, 7, 21, 22, 66, ?",
+     "o": [
+      "69",
+      "67",
+      "68",
+      "198",
+      "132"
+     ],
+     "a": 1,
+     "e": "Qayda iki əməlin növbələşməsidir: ×3, +1, ×3, +1, ... Yoxlayaq: 2·3 = 6, 6 + 1 = 7, 7·3 = 21, 21 + 1 = 22, 22·3 = 66. Növbəti addım +1-dir: 66 + 1 = 67. 198 növbəni pozub yenə 3-ə vurmaqdır, 132 isə 2-yə vurmaq səhvidir. Növbələşən əməlləri tapmaq üçün qonşu hədlərin həm fərqinə, həm nisbətinə baxın.",
+     "l": 3
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 100, 96, 88, 72, ?",
+     "o": [
+      "56",
+      "64",
+      "48",
+      "40",
+      "36"
+     ],
+     "a": 3,
+     "e": "Fərqlər: 100 − 96 = 4, 96 − 88 = 8, 88 − 72 = 16. Fərqlər hər dəfə 2 dəfə artır, növbəti fərq 32-dir: 72 − 32 = 40. 56 fərqi 16 təkrar götürəndə, 48 isə 24 çıxanda (fərqlərin arifmetik artdığını güman edəndə) alınır. 'Fərqlərin ardıcıllığı' qanunauyğunluğu ikinci səviyyəli təhlil tələb edir.",
+     "l": 3
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 5, 11, 23, 47, ?",
+     "o": [
+      "94",
+      "96",
+      "95",
+      "71",
+      "93"
+     ],
+     "a": 2,
+     "e": "Hər hədd əvvəlkinin 2 mislindən 1 çoxdur: 5·2 + 1 = 11, 11·2 + 1 = 23, 23·2 + 1 = 47. Növbəti hədd 47·2 + 1 = 95. 94 yalnız ikiqat artırıb 1 əlavə etməyi unutmaqdır, 71 isə fərqlərin (6, 12, 24) növbətisini 24 götürməkdir; əslində növbəti fərq 48-dir: 47 + 48 = 95.",
+     "l": 3
+    },
+    {
+     "q": "Azərbaycan əlifbası (A, B, C, Ç, D, E, Ə, F, G, Ğ, H, X, I, İ, J, K, Q, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z) əsasında ardıcıllığı davam etdirin: A, C, D, Ə, ?",
+     "o": [
+      "G",
+      "E",
+      "H",
+      "Ğ",
+      "F"
+     ],
+     "a": 0,
+     "e": "Hərflərin əlifbadakı sıra nömrələri: A – 1, C – 3, D – 5, Ə – 7. Hər dəfə bir hərf buraxılır (B, Ç, E, F), növbəti sıra nömrəsi 9-dur, bu da G hərfidir. F (8) buraxılan hərfdir, Ğ (10) isə iki addım atlamaqdır. Azərbaycan əlifbasında Ç, Ə, Ğ kimi hərflər sıranı dəyişir – latın əlifbası ilə hesablamaq səhvə aparır.",
+     "l": 1
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: AB, BC, CÇ, ÇD, ?",
+     "o": [
+      "EƏ",
+      "DE",
+      "ÇE",
+      "DƏ",
+      "ED"
+     ],
+     "a": 1,
+     "e": "Hər cütlükdə ikinci hərf növbəti cütlüyün birinci hərfi olur və cütlük əlifba üzrə bir addım irəliləyir: AB → BC → CÇ → ÇD → DE. Azərbaycan əlifbasında D-dən sonra E gəlir, ona görə 'DƏ' səhvdir (Ə E-dən sonradır). 'ED' hərflərin yerini dəyişir, 'ÇE' isə qaydanı pozur.",
+     "l": 1
+    },
+    {
+     "q": "Həkim : xəstəxana = Müəllim : ?",
+     "o": [
+      "lövhə",
+      "dərs",
+      "kitab",
+      "şagird",
+      "məktəb"
+     ],
+     "a": 4,
+     "e": "Birinci cütlükdə əlaqə 'peşə – iş yeri'dir: həkim xəstəxanada işləyir. Eyni əlaqə üzrə müəllim məktəbdə işləyir. 'Şagird' müəllimin işlədiyi şəxsdir (həkimdə 'xəstə' cütlüyünə uyğundur), 'kitab', 'lövhə' iş vasitələri, 'dərs' isə fəaliyyətin özüdür. Əlaqəni bir cümlə ilə ifadə etmək çeldiriciləri ayırmağa kömək edir.",
+     "l": 1
+    },
+    {
+     "q": "Quş : qanad = Balıq : ?",
+     "o": [
+      "dəniz",
+      "su",
+      "üzgəc",
+      "pul",
+      "qəlsəmə"
+     ],
+     "a": 2,
+     "e": "Əlaqə 'canlı – onun hərəkət orqanı'dır: quş qanad vasitəsilə uçur, balıq isə üzgəc vasitəsilə üzür. 'Qəlsəmə' tənəffüs orqanıdır və fərqli funksiya daşıyır, 'pul' örtük, 'su' və 'dəniz' isə yaşayış mühitidir (bu, 'quş : hava' cütlüyünə uyğun gələrdi). Analogiyada funksiya eyni olmalıdır, sadəcə hissə–bütöv əlaqəsi kifayət deyil.",
+     "l": 1
+    },
+    {
+     "q": "Termometr : temperatur = Barometr : ?",
+     "o": [
+      "külək sürəti",
+      "rütubət",
+      "yağıntının miqdarı",
+      "atmosfer təzyiqi",
+      "temperatur"
+     ],
+     "a": 3,
+     "e": "Əlaqə 'ölçü cihazı – ölçdüyü kəmiyyət'dir: termometr temperaturu, barometr isə atmosfer təzyiqini ölçür. Rütubəti hiqrometr, külək sürətini anemometr, yağıntını yağıntıölçən ölçür. 'Temperatur' cavabı birinci cütlüyü təkrarlamaqdır. Bu tip analogiya ümumi biliyə də əsaslanır.",
+     "l": 2
+    },
+    {
+     "q": "8 : 64 = 5 : ?",
+     "o": [
+      "40",
+      "125",
+      "20",
+      "25",
+      "10"
+     ],
+     "a": 3,
+     "e": "Birinci cütlükdə əlaqə 'ədəd – onun kvadratı'dır: 8^2 = 64. Eyni qayda ilə 5^2 = 25. 40 cavabı əlaqəni '8-ə vurmaq' kimi şərh etməkdən (5·8) yaranır, 125 kub, 10 isə 2-yə vurmaqdır. Ədədi analogiyalarda bir neçə qayda mümkün görünürsə, ən sadə və birmənalı olanı seçin.",
+     "l": 2
+    },
+    {
+     "q": "'Bütün həkimlər ali təhsillidir. Rauf həkimdir.' Hansı nəticə mütləq doğrudur?",
+     "o": [
+      "Rauf xəstəxanada işləyir.",
+      "Rauf ali təhsillidir.",
+      "Ali təhsili olmayan həkimlər var.",
+      "Bütün ali təhsillilər həkimdir.",
+      "Rauf yaxşı həkimdir."
+     ],
+     "a": 1,
+     "e": "Bu, klassik sillogizmdir: həkimlər çoxluğu ali təhsillilər çoxluğunun içindədir, Rauf həkimlər çoxluğuna daxildir, deməli, o, ali təhsillilər çoxluğundadır. 'Bütün ali təhsillilər həkimdir' – müddəanın çevrilməsidir və doğru deyil. 'Yaxşı həkim' və 'xəstəxanada işləyir' fikirləri verilənlərdə yoxdur, dördüncü variant isə birinci müddəaya ziddir.",
+     "l": 1
+    },
+    {
+     "q": "'Bütün pişiklər məməlidir. Bəzi məməlilər üzə bilir.' Hansı nəticə bu müddəalardan çıxarıla bilməz?",
+     "o": [
+      "Bəzi pişiklər üzə bilir.",
+      "Üzə bilən məməlilər var.",
+      "Məməli olmayan pişik yoxdur.",
+      "Hər pişik məməlidir.",
+      "Üzə bilən bəzi canlılar məməlidir."
+     ],
+     "a": 0,
+     "e": "Üzə bilən məməlilər pişiklər arasında da ola bilər, tamamilə başqa məməlilər (məsələn, delfinlər) də. Ona görə 'bəzi pişiklər üzə bilir' nəticəsi mütləq çıxmır. Qalan variantlar müddəaların özüdür və ya onların başqa ifadəsidir: 'hər pişik məməlidir' = 'məməli olmayan pişik yoxdur'; 'bəzi məməlilər üzə bilir' = 'üzə bilən məməlilər var' = 'üzə bilən bəzi canlılar məməlidir'.",
+     "l": 3
+    },
+    {
+     "q": "'Əgər yağış yağırsa, yol yaş olur. Yol yaş deyil.' Hansı nəticə doğrudur?",
+     "o": [
+      "Yol tezliklə yaş olacaq.",
+      "Yağış yağmır.",
+      "Yağış yağır.",
+      "Yağış yağır, amma yol qurudur.",
+      "Nəticə çıxarmaq olmaz."
+     ],
+     "a": 1,
+     "e": "'Əgər P, onda Q' müddəası və 'Q deyil' faktı birlikdə 'P deyil' nəticəsini verir (inkar yolu ilə nəticə). Yağış yağsaydı, yol yaş olardı; yol yaş deyilsə, deməli, yağış yağmır. 'Nəticə çıxarmaq olmaz' variantı yalnız Q doğru olanda (yol yaş olanda) uyğun olardı. 'Yağış yağır, amma yol qurudur' birinci müddəaya ziddir.",
+     "l": 2
+    },
+    {
+     "q": "'Əgər yağış yağırsa, yol yaş olur. Yol yaşdır.' Hansı fikir doğrudur?",
+     "o": [
+      "Yol yaş deyil.",
+      "Yağış mütləq yağır.",
+      "Yağış yağmır.",
+      "Yağışın yağıb-yağmadığını müəyyən etmək olmaz.",
+      "Yağış dayanıb."
+     ],
+     "a": 3,
+     "e": "'Əgər P, onda Q' və 'Q doğrudur' faktından P-nin doğruluğu çıxmır: yol başqa səbəbdən – məsələn, suvarma maşınından – yaş ola bilər. Bu, ən çox yayılmış məntiqi səhvdir (nəticədən səbəbə keçid). 'Yağış mütləq yağır' bu səhvin özüdür, 'yağış yağmır' və 'dayanıb' isə verilənlərlə əsaslandırılmır, 'yol yaş deyil' şərtə ziddir.",
+     "l": 3
+    },
+    {
+     "q": "Əli Vüqardan hündürdür, Vüqar Nicatdan hündürdür, Kamran isə Əlidən hündürdür. Ən alçaq kimdir?",
+     "o": [
+      "Vüqar",
+      "Müəyyən etmək olmaz",
+      "Nicat",
+      "Kamran",
+      "Əli"
+     ],
+     "a": 2,
+     "e": "Şərtləri bir xətt üzərində düzək: Kamran > Əli > Vüqar > Nicat. Hər müqayisə əvvəlkinə bağlanır, ona görə sıra tam müəyyəndir və ən alçaq Nicatdır. Ən hündür Kamrandır. 'Müəyyən etmək olmaz' variantı yalnız bəzi şəxslər arasında müqayisə olmayanda doğru olardı. Belə tapşırıqları hər zaman sxemlə həll edin.",
+     "l": 2
+    },
+    {
+     "q": "Beş nəfər – A, B, C, D, E – növbədə dayanıb. C sonuncudur, E bilavasitə C-dən qabaqdadır, D A-dan, A isə B-dən qabaqdadır. Növbədə üçüncü kimdir?",
+     "o": [
+      "C",
+      "B",
+      "E",
+      "D",
+      "A"
+     ],
+     "a": 1,
+     "e": "Ən dəqiq şərtdən başlayaq: C – 5-ci yer, E bilavasitə ondan qabaqda – 4-cü yer. Qalan 1, 2, 3-cü yerlərdə D, A, B var və D A-dan, A B-dən qabaqdadır: D – 1, A – 2, B – 3. Deməli, üçüncü B-dir. Sıralama tapşırıqlarında 'sonuncu', 'bilavasitə qabaqda' kimi sərt şərtlər yerləşdirmə variantlarını kəskin azaldır.",
+     "l": 3
+    },
+    {
+     "q": "Saat 3:30-da saat və dəqiqə əqrəbləri arasındakı kiçik bucaq neçə dərəcədir?",
+     "o": [
+      "75°",
+      "60°",
+      "105°",
+      "90°",
+      "85°"
+     ],
+     "a": 0,
+     "e": "Dəqiqə əqrəbi 30 dəqiqədə 180°-də (6-nın üzərində) olur. Saat əqrəbi hər saatda 30°, hər dəqiqədə 0,5° hərəkət edir: 3·30° + 30·0,5° = 105°. Bucaq 180° − 105° = 75°. 90° saat əqrəbinin 3:30-da da 3-ün üzərində qaldığını güman etməkdən yaranır – bu, ən tipik səhvdir. 105° isə saat əqrəbinin özünün mövqeyidir.",
+     "l": 3
+    },
+    {
+     "q": "Bu gün çərşənbədir. 10 gündən sonra həftənin hansı günü olacaq?",
+     "o": [
+      "bazar ertəsi",
+      "şənbə",
+      "cümə axşamı",
+      "bazar",
+      "cümə"
+     ],
+     "a": 1,
+     "e": "Həftə 7 gündən ibarətdir: 10 = 7 + 3, yəni 7 gün sonra yenə çərşənbə olacaq, üstəgəl 3 gün: cümə axşamı (1), cümə (2), şənbə (3). 'Cümə' 2 gün, 'bazar' isə 4 gün əlavə edəndə alınır. Böyük say verildikdə (məsələn, 100 gün) də eyni üsul: 7-yə bölüb qalığı götürün.",
+     "l": 1
+    },
+    {
+     "q": "Atanın yaşı oğlunun yaşından 3 dəfə çoxdur. 10 ildən sonra atanın yaşı oğlunun yaşından 2 dəfə çox olacaq. Oğul indi neçə yaşındadır?",
+     "o": [
+      "20",
+      "30",
+      "15",
+      "5",
+      "10"
+     ],
+     "a": 4,
+     "e": "Oğlun yaşı x, atanınkı 3x olsun. 10 ildən sonra: 3x + 10 = 2(x + 10) ⇒ 3x + 10 = 2x + 20 ⇒ x = 10. Yoxlama: ata 30, oğul 10; 10 ildən sonra 40 və 20 – həqiqətən 2 dəfə. 30 atanın yaşıdır, 20 isə oğlun 10 ildən sonrakı yaşıdır. Yaş məsələlərində 'neçə ildən sonra' hər iki şəxsə eyni əlavə olunur.",
+     "l": 2
+    },
+    {
+     "q": "Sinifdə 30 şagird var. Onlardan 18-i ingilis, 15-i alman dilini bilir, 5 şagird isə bu dillərin heç birini bilmir. Hər iki dili bilən neçə şagird var?",
+     "o": [
+      "5",
+      "10",
+      "8",
+      "3",
+      "13"
+     ],
+     "a": 2,
+     "e": "Ən azı bir dili bilənlər: 30 − 5 = 25. Daxiletmə–xaricetmə düsturu: |İ ∪ A| = |İ| + |A| − |İ ∩ A| ⇒ 25 = 18 + 15 − x ⇒ x = 8. 3 cavabı heç birini bilməyənləri nəzərə almayıb 18 + 15 − 30 hesablamaqdır, 13 isə 18 − 5 kimi mənasız fərqdir. Venn diaqramı çəkmək bu tip tapşırıqları sürətləndirir.",
+     "l": 2
+    },
+    {
+     "q": "Üç nəfərdən biri pəncərəni sındırıb. Anar: 'Mən sındırmamışam.' Bəhruz: 'Anar sındırıb.' Cavid: 'Mən sındırmamışam.' Məlumdur ki, onlardan yalnız biri doğru deyir. Pəncərəni kim sındırıb?",
+     "o": [
+      "Müəyyən etmək olmaz",
+      "Anar",
+      "Cavid",
+      "Anar və Bəhruz birlikdə",
+      "Bəhruz"
+     ],
+     "a": 2,
+     "e": "Hər ehtimalı yoxlayaq. Anar sındırıbsa: Anar yalan, Bəhruz doğru, Cavid doğru – iki doğru, şərtə zidd. Bəhruz sındırıbsa: Anar doğru, Bəhruz yalan, Cavid doğru – yenə iki. Cavid sındırıbsa: Anar doğru, Bəhruz yalan, Cavid yalan – yalnız bir doğru, şərt ödənir. Deməli, pəncərəni Cavid sındırıb. Şərtə görə bir nəfər sındırıb, ona görə 'birlikdə' variantı uyğun deyil.",
+     "l": 3
+    },
+    {
+     "q": "Hansı söz digərləri ilə eyni qrupa aid deyil?",
+     "o": [
+      "kartof",
+      "ərik",
+      "alma",
+      "armud",
+      "gilas"
+     ],
+     "a": 0,
+     "e": "Alma, armud, gilas və ərik ağacda bitən meyvələrdir, kartof isə tərəvəzdir (kök yumrusu). 'Artıq olanı tapın' tapşırıqlarında əvvəlcə dörd sözü birləşdirən ümumi əlaməti tapın, sonra ona uyğun gəlməyəni seçin. Əgər bir neçə əlamət mümkündürsə, ən aydın və ümumi olanı seçin.",
+     "l": 1
+    },
+    {
+     "q": "Hansı ədəd digərləri ilə eyni qrupa aid deyil: 2, 3, 5, 9, 11?",
+     "o": [
+      "11",
+      "2",
+      "5",
+      "3",
+      "9"
+     ],
+     "a": 4,
+     "e": "2, 3, 5 və 11 sadə ədədlərdir – yalnız 1-ə və özünə bölünürlər. 9 isə mürəkkəb ədəddir: 9 = 3·3. 2 cüt ədəd olduğu üçün artıq görünə bilər, amma onda qalan dörd ədədi birləşdirən əlamət ('tək ədəd') 9-u da əhatə edər və birmənalı cavab alınmaz. Doğru seçim dörd ədədi birləşdirən əlamətlə müəyyən olunur.",
+     "l": 1
+    },
+    {
+     "q": "Məhsul 25% endirimlə 60 manata satılır. Onun ilkin qiyməti nə qədər idi?",
+     "o": [
+      "100 manat",
+      "45 manat",
+      "75 manat",
+      "85 manat",
+      "80 manat"
+     ],
+     "a": 4,
+     "e": "25% endirimdən sonra qiymət ilkin qiymətin 75%-ni təşkil edir: 0,75·x = 60 ⇒ x = 80 manat. Yoxlama: 80-in 25%-i 20-dir, 80 − 20 = 60. 75 manat 60-ın 25%-ni (15) əlavə etməkdən yaranır – ən tipik səhvdir, çünki endirim ilkin qiymətdən hesablanır. 45 manat isə 60-dan 25% çıxmaqdır.",
+     "l": 2
+    },
+    {
+     "q": "Aralarındakı məsafə 240 km olan iki şəhərdən eyni vaxtda bir-birinə doğru iki avtomobil çıxdı. Onların sürəti 70 km/saat və 50 km/saatdır. Neçə saatdan sonra görüşəcəklər?",
+     "o": [
+      "2,4 saat",
+      "4 saat",
+      "1,5 saat",
+      "2 saat",
+      "3 saat"
+     ],
+     "a": 3,
+     "e": "Qarşı-qarşıya hərəkətdə avtomobillər bir saatda birlikdə 70 + 50 = 120 km yaxınlaşır. Görüş vaxtı t = 240 : 120 = 2 saat. 4 saat sürətlərin cəmi əvəzinə onların ortasını (60 km/saat) götürməkdən, 2,4 saat isə məsafəni 100-ə bölməkdən yaranır. Eyni istiqamətdə hərəkətdə isə sürətlərin fərqi götürülür.",
+     "l": 2
+    },
+    {
+     "q": "Qayda: 3 → 10, 5 → 26, 7 → ?",
+     "o": [
+      "36",
+      "49",
+      "50",
+      "42",
+      "51"
+     ],
+     "a": 2,
+     "e": "Hər ədəd kvadrata yüksəldilib 1 əlavə olunur: 3^2 + 1 = 10, 5^2 + 1 = 26. Deməli, 7^2 + 1 = 50. 49 yalnız kvadratdır (1 əlavə edilməyib). 42 isə qaydanı 'ədədin 6 misli' kimi səhv seçməkdir (6·7), lakin bu qayda 3 və 5 üçün ödənmir. Qaydanı bütün verilən cütlüklərdə yoxlamaq vacibdir.",
+     "l": 2
+    },
+    {
+     "q": "Ardıcıllığı davam etdirin: 1, 10, 3, 9, 5, 8, ?",
+     "o": [
+      "11",
+      "6",
+      "9",
+      "7",
+      "4"
+     ],
+     "a": 3,
+     "e": "Bu, növbələşən iki ardıcıllıqdır. Tək yerlərdə: 1, 3, 5 – hər dəfə 2 artır. Cüt yerlərdə: 10, 9, 8 – hər dəfə 1 azalır. Növbəti (7-ci) hədd tək yerdədir: 5 + 2 = 7. Cüt yerdəki ardıcıllığın növbəti həddi (7) isə 8-ci yerdə gələcək. 9 və 11 tək yerlərin növbəti hədlərini səhv saymaqdır.",
+     "l": 2
+    },
+    {
+     "q": "'Bütün şagirdlər imtahandan keçdi' ifadəsinin inkarı hansıdır?",
+     "o": [
+      "Bəzi şagirdlər imtahandan keçdi.",
+      "Heç bir şagird imtahandan keçmədi.",
+      "Bütün şagirdlər imtahandan kəsildi.",
+      "Şagirdlərin yarısı imtahandan keçmədi.",
+      "Ən azı bir şagird imtahandan keçmədi."
+     ],
+     "a": 4,
+     "e": "'Bütün ... keçdi' ifadəsini yalan etmək üçün bir istisna kifayətdir: 'Ən azı bir şagird keçmədi.' 'Heç bir şagird keçmədi' və 'bütün şagirdlər kəsildi' daha güclü iddiadır – əks ifadədir, inkar deyil. 'Bəzi şagirdlər keçdi' ilkin ifadə ilə birlikdə doğru ola bilər, 'yarısı' isə verilənlərdə olmayan miqdar əlavə edir.",
+     "l": 3
+    },
+    {
+     "q": "Azərbaycan əlifbası (A, B, C, Ç, D, E, Ə, F, G, Ğ, H, X, I, İ, J, K, Q, L, M, N, O, Ö, P, R, S, Ş, T, U, Ü, V, Y, Z) əsasında hər hərf əlifbada özündən sonra gələn hərflə əvəz olunur. KİTAB sözü necə kodlaşdırılar?",
+     "o": [
+      "QJUBC",
+      "QJUBÇ",
+      "LİUBC",
+      "QIUBC",
+      "LJUBC"
+     ],
+     "a": 0,
+     "e": "Əlifbada K-dan sonra Q, İ-dən sonra J, T-dən sonra U, A-dan sonra B, B-dən sonra C gəlir: KİTAB → QJUBC. 'L' cavabı latın və ya ingilis əlifbası ilə düşünməkdən yaranır (orada K-dan sonra L gəlir). 'I' İ-dən əvvəlki hərfdir, 'Ç' isə C-dən sonrakı hərfdir. Kodlaşdırma tapşırığında verilmiş əlifbanı dəqiq izləyin.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

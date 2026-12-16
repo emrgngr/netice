@@ -19,7 +19,8 @@ DIL = {'almanca', 'fransizca', 'arapca', 'rusca', 'japonca', 'portekizce', 'fars
        'ielts', 'toefl', 'sat_rw', 'gre_verbal', 'gmat', 'deutsch'}
 # Açık kaynak dil dersleri (tool/acik/tatoeba.py, tool/acik/gutenberg.py)
 DIL |= {sid for sid in (os.path.basename(p)[:-5] for p in glob.glob(os.path.join(ROOT, 'content', 'kaynak', '*.json')))
-        if sid.startswith(('ceviri_', 'tatoeba_', 'gutenberg_'))}
+        if sid.startswith(('ceviri_', 'tatoeba_', 'gutenberg_', 'u_'))}
+# u_*: ülke sınavı dersleri (sınavın dilinde, bkz. tool/icerik/ULKE_BRIEF.md).
 KISA = {'motor', 'trafik', 'trafik_adabi', 'ilkyardim'}
 
 topics = {}
@@ -80,7 +81,9 @@ for path in sorted(glob.glob(os.path.join(ROOT, 'assets', 'anlatim', '*.md'))):
             errs.append('%d: desteklenmeyen biçim' % n)
     if stack:
         errs.append('son kutu kapanmadı')
-    words = len(src.split())
+    # Çince/Japonca boşluksuz yazılır: iki CJK karakteri bir kelime sayılır.
+    cjk = len(re.findall(r'[\u3040-\u30ff\u3400-\u9fff]', src))
+    words = len(re.sub(r'[\u3040-\u30ff\u3400-\u9fff]', ' ', src).split()) + cjk // 2
     sid = topics.get(tid)
     low = 1200 if sid in KISA else 1800 if sid in DIL else 2500
     if words < low:

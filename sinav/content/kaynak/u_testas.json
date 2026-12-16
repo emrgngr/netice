@@ -1,0 +1,1589 @@
+{
+ "id": "u_testas",
+ "name": "TestAS Vorbereitung",
+ "color": "0xFF3A5A78",
+ "topics": [
+  {
+   "id": "utestas_quant",
+   "title": "Quantitative Probleme und mathematische Gleichungen",
+   "minutes": 9,
+   "summary": [
+    [
+     "Rolle im TestAS",
+     "Im papierbasierten Kerntest heißt die Aufgabengruppe „Quantitative Probleme lösen“; im digitalen Kernmodul prüft der Untertest „Mathematische Gleichungen“ dieselbe Fähigkeit in anderer Form. Gefragt ist kein Schulstoff der Oberstufe, sondern sicheres Rechnen mit Grundrechenarten, Prozenten, Verhältnissen und einfachen Gleichungen unter Zeitdruck."
+    ],
+    [
+     "Textaufgaben übersetzen",
+     "Jede Textaufgabe wird zuerst in eine Rechnung übersetzt: Was ist gegeben, was ist gesucht, welche Einheit hat das Ergebnis? Eine kurze Skizze oder Tabelle verhindert Lesefehler. Danach rechnet man mit möglichst einfachen Zahlen und prüft das Ergebnis rückwärts."
+    ],
+    [
+     "Prozent und Prozentpunkte",
+     "Prozentwert = Grundwert · Prozentsatz. Änderungen rechnet man am besten mit Faktoren (+20 % = ·1,2; −15 % = ·0,85). Prozentpunkte beschreiben die Differenz zweier Quoten, Prozent die relative Veränderung. Bezugswert ist immer der alte Wert."
+    ],
+    [
+     "Dreisatz und Verhältnisse",
+     "Proportional: doppelte Menge, doppelter Preis. Umgekehrt proportional: doppelt so viele Maschinen, halbe Zeit. Bei Verhältnissen a : b bildet man zuerst die Gesamtzahl der Teile oder einen gemeinsamen Faktor k."
+    ],
+    [
+     "Bewegung und Arbeit",
+     "Geschwindigkeit = Strecke : Zeit. Bei Gegenverkehr addieren sich Geschwindigkeiten. Bei Arbeitsaufgaben addiert man Leistungen pro Zeiteinheit (1/6 + 1/3), niemals die Zeiten. Durchschnittsgeschwindigkeiten bei gleichen Strecken sind harmonische, keine arithmetischen Mittel."
+    ],
+    [
+     "Mittelwerte und Mischungen",
+     "Mittelwert = Summe : Anzahl; fehlende Werte findet man über die Summe. Gewichtete Mittel berücksichtigen Gruppengrößen. Bei Mischungen bleibt die Menge des gelösten Stoffs konstant, wenn nur Wasser verdunstet oder hinzukommt."
+    ],
+    [
+     "Mathematische Gleichungen mit Buchstaben",
+     "Im digitalen Untertest stehen Buchstaben für ganze Zahlen (laut offizieller Beschreibung von 1 bis 20), und es gibt eine eindeutige Lösung. Man beginnt mit der Gleichung, die am wenigsten Unbekannte enthält, setzt ein oder addiert Gleichungen und macht am Ende die Probe."
+    ],
+    [
+     "Zeitmanagement",
+     "Nicht jede Aufgabe muss vollständig ausgerechnet werden: Überschlag, Ausschluss unmöglicher Antworten und Rückwärtsrechnen mit den Antwortoptionen sparen Zeit. Lange Aufgaben werden markiert und am Ende bearbeitet."
+    ]
+   ],
+   "mustKnow": [
+    "Prozentänderung = (neu − alt) : alt; Bezugswert ist der alte Wert.",
+    "+x % und danach −x % ergibt nie den Ausgangswert: 1,2 · 0,8 = 0,96.",
+    "Prozentpunkte ≠ Prozent: von 4 % auf 5 % sind +1 Prozentpunkt bzw. +25 %.",
+    "Umgekehrt proportional: Produkt bleibt gleich (6 Maschinen · 10 Tage = 4 · 15).",
+    "Arbeitsaufgaben: Leistungen addieren (1/a + 1/b), dann Kehrwert bilden.",
+    "Durchschnittsgeschwindigkeit = Gesamtstrecke : Gesamtzeit, nicht Mittel der Geschwindigkeiten.",
+    "Mittelwertaufgaben über die Summe lösen: Summe = Mittelwert · Anzahl.",
+    "Zinseszins: Kapital · (1 + p)^n; einfache Zinsen: Kapital · p · n.",
+    "Gleichungssysteme: einsetzen oder Gleichungen addieren, danach immer die Probe.",
+    "Mit den Antwortoptionen rückwärts rechnen, wenn das Aufstellen der Gleichung länger dauert."
+   ],
+   "haps": [
+    {
+     "f": "Preis +20 %, dann −20 %: Ergebnis?",
+     "b": "1,2 · 0,8 = 0,96 → 4 % weniger als am Anfang",
+     "hot": true
+    },
+    {
+     "f": "Zwei Pumpen: 6 h und 3 h allein. Zusammen?",
+     "b": "1/6 + 1/3 = 1/2 pro Stunde → 2 Stunden",
+     "hot": true
+    },
+    {
+     "f": "Hin 60 km/h, zurück 40 km/h – Durchschnitt?",
+     "b": "2·60·40 : 100 = 48 km/h (nicht 50)"
+    },
+    {
+     "f": "Quote von 4 % auf 5 %: Anstieg?",
+     "b": "+1 Prozentpunkt = +25 %"
+    },
+    {
+     "f": "Verhältnis 2 : 5, Gesamtmenge 1,4 L. Teil 1?",
+     "b": "7 Teile → 1 Teil = 0,2 L → 2 Teile = 0,4 L"
+    },
+    {
+     "f": "Strategie bei Buchstabengleichungen?",
+     "b": "Mit der einfachsten Gleichung beginnen, einsetzen, Probe in allen Gleichungen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Ein Laptop kostet 800 €. Im Sonderangebot wird der Preis um 15 % gesenkt. Wie viel kostet der Laptop im Angebot?",
+     "o": [
+      "785 €",
+      "680 €",
+      "720 €",
+      "650 €",
+      "692 €"
+     ],
+     "a": 1,
+     "e": "15 % von 800 € sind 0,15 · 800 = 120 €. Der Angebotspreis beträgt also 800 € − 120 € = 680 €. Schneller geht es mit dem Faktor: 800 · 0,85 = 680. Wer 15 € statt 15 % abzieht, erhält 785 €; 720 € entspräche einer Senkung um 10 %, 650 € einer Senkung um etwa 19 %. 692 € passt zu keiner sinnvollen Rechnung.",
+     "l": 1
+    },
+    {
+     "q": "Drei gleiche Hefte kosten zusammen 4,50 €. Wie viel kosten sieben dieser Hefte?",
+     "o": [
+      "9,00 €",
+      "11,00 €",
+      "12,00 €",
+      "10,50 €",
+      "10,00 €"
+     ],
+     "a": 3,
+     "e": "Dreisatz: Ein Heft kostet 4,50 € : 3 = 1,50 €. Sieben Hefte kosten 7 · 1,50 € = 10,50 €. 9,00 € wären sechs Hefte, 12,00 € acht Hefte. 10,00 € und 11,00 € entstehen durch grobes Runden. Im TestAS lohnt sich immer der Zwischenschritt über die Einheit (ein Stück), weil er Rechenfehler sichtbar macht.",
+     "l": 1
+    },
+    {
+     "q": "Für die Buchstaben A und B gilt: A + B = 12 und A − B = 4. Welchen Wert hat B?",
+     "o": [
+      "8",
+      "6",
+      "3",
+      "4",
+      "2"
+     ],
+     "a": 3,
+     "e": "Addiert man beide Gleichungen, fällt B weg: 2·A = 16, also A = 8. Eingesetzt in A + B = 12 ergibt sich B = 4. Probe: 8 − 4 = 4 stimmt. Die Zahl 8 ist der Wert von A, nicht von B – ein typischer Fehler, wenn man die Frage nicht genau liest. 6 wäre die Hälfte von 12 und erfüllt die zweite Gleichung nicht.",
+     "l": 1
+    },
+    {
+     "q": "Ein Regionalzug legt 240 km in 3 Stunden zurück. Wie hoch ist seine Durchschnittsgeschwindigkeit?",
+     "o": [
+      "60 km/h",
+      "80 km/h",
+      "70 km/h",
+      "72 km/h",
+      "90 km/h"
+     ],
+     "a": 1,
+     "e": "Durchschnittsgeschwindigkeit = Strecke : Zeit = 240 km : 3 h = 80 km/h. 60 km/h ergäbe nach 3 Stunden nur 180 km, 90 km/h dagegen 270 km. 70 und 72 km/h sind Schätzwerte ohne Rechengrundlage. Prüfen Sie Ihr Ergebnis immer rückwärts: 80 km/h · 3 h = 240 km.",
+     "l": 1
+    },
+    {
+     "q": "Ein Getränk wird aus Saft und Wasser im Verhältnis 2 : 5 gemischt. Wie viel Saft enthalten 1,4 Liter des fertigen Getränks?",
+     "o": [
+      "0,28 Liter",
+      "0,56 Liter",
+      "1,0 Liter",
+      "0,7 Liter",
+      "0,4 Liter"
+     ],
+     "a": 4,
+     "e": "Das Verhältnis 2 : 5 bedeutet 2 + 5 = 7 gleiche Teile. Ein Teil sind 1,4 L : 7 = 0,2 L, Saft sind 2 Teile = 0,4 L (Wasser 1,0 L). 0,56 L entsteht, wenn man fälschlich 2/5 der Gesamtmenge nimmt; 1,0 L ist die Wassermenge. 0,28 L und 0,7 L beruhen auf falschen Teilern. Bei Verhältnissen immer zuerst die Gesamtzahl der Teile bilden.",
+     "l": 1
+    },
+    {
+     "q": "Fünf Messwerte haben den Mittelwert 14. Vier davon lauten 12, 15, 9 und 18. Wie lautet der fünfte Messwert?",
+     "o": [
+      "14",
+      "15",
+      "16",
+      "17",
+      "20"
+     ],
+     "a": 2,
+     "e": "Mittelwert 14 bei fünf Werten bedeutet: Summe = 5 · 14 = 70. Die vier bekannten Werte ergeben 12 + 15 + 9 + 18 = 54. Der fehlende Wert ist 70 − 54 = 16. Die 14 ist der Mittelwert selbst und nur dann richtig, wenn die anderen Werte zufällig auch 14 im Mittel hätten (sie haben 13,5). Mit der Summenmethode löst man fast jede Mittelwertaufgabe.",
+     "l": 1
+    },
+    {
+     "q": "Eine Laborreihe dauert 2,5 Stunden. Wie viele Minuten sind das?",
+     "o": [
+      "125 Minuten",
+      "130 Minuten",
+      "150 Minuten",
+      "250 Minuten",
+      "145 Minuten"
+     ],
+     "a": 2,
+     "e": "Eine Stunde hat 60 Minuten: 2,5 · 60 = 150 Minuten (2 h = 120 min, 0,5 h = 30 min). 125 und 250 Minuten entstehen, wenn man die Dezimalzahl wie bei einer Hunderter-Einheit behandelt. 130 Minuten wäre 2 h 10 min. Bei Zeitangaben gilt: Die Nachkommastelle ist ein Bruchteil der Stunde, keine Minutenzahl.",
+     "l": 1
+    },
+    {
+     "q": "Für zwei Buchstaben gilt: A = 3 · C und A + C = 16. Welchen Wert hat A?",
+     "o": [
+      "4",
+      "8",
+      "12",
+      "9",
+      "16"
+     ],
+     "a": 2,
+     "e": "Setzt man A = 3·C in die zweite Gleichung ein, erhält man 3·C + C = 4·C = 16, also C = 4 und A = 3 · 4 = 12. Probe: 12 + 4 = 16. Die 4 ist der Wert von C, 16 die Summe. Diese Einsetzmethode ist der Standardweg bei Aufgaben zu mathematischen Gleichungen mit Buchstaben.",
+     "l": 1
+    },
+    {
+     "q": "Die Arbeitslosenquote einer Region steigt von 4 % auf 5 %. Um wie viel Prozent ist die Quote gestiegen?",
+     "o": [
+      "um 1 %",
+      "um 25 %",
+      "um 20 %",
+      "um 5 %",
+      "um 125 %"
+     ],
+     "a": 1,
+     "e": "Die Quote steigt um 1 Prozentpunkt (5 − 4). Die relative Veränderung beträgt aber 1 : 4 = 0,25, also 25 %. Die Antwort „1 %“ verwechselt Prozentpunkte mit Prozent. 20 % erhält man, wenn man fälschlich durch den neuen Wert 5 teilt. 125 % ist das Verhältnis neuer zu alter Wert, nicht der Zuwachs.",
+     "l": 1
+    },
+    {
+     "q": "Jemand legt 2000 € zu 3 % einfachen Zinsen (ohne Zinseszins) für 2 Jahre an. Wie viel Zinsen erhält er insgesamt?",
+     "o": [
+      "60 €",
+      "121,80 €",
+      "120 €",
+      "180 €",
+      "600 €"
+     ],
+     "a": 2,
+     "e": "Einfache Zinsen pro Jahr: 2000 € · 0,03 = 60 €. Für zwei Jahre ohne Zinseszins: 2 · 60 € = 120 €. 60 € sind nur die Zinsen eines Jahres. 121,80 € ergäbe sich mit Zinseszins (2000 · 1,03² − 2000). 600 € entsteht, wenn man 3 % als 0,3 rechnet. Lesen Sie genau, ob einfache Zinsen oder Zinseszins gemeint sind.",
+     "l": 1
+    },
+    {
+     "q": "Sechs gleiche Maschinen erledigen einen Auftrag in 10 Tagen. Wie lange brauchen vier dieser Maschinen für denselben Auftrag?",
+     "o": [
+      "15 Tage",
+      "6,7 Tage",
+      "12 Tage",
+      "14 Tage",
+      "20 Tage"
+     ],
+     "a": 0,
+     "e": "Hier liegt ein umgekehrt proportionaler Zusammenhang vor: weniger Maschinen, mehr Zeit. Der Auftrag umfasst 6 · 10 = 60 Maschinentage. Vier Maschinen brauchen 60 : 4 = 15 Tage. 6,7 Tage ergibt der falsche, direkt proportionale Dreisatz (10 · 4 : 6). 20 Tage wäre richtig für drei Maschinen. 12 und 14 Tage sind Schätzwerte.",
+     "l": 1
+    },
+    {
+     "q": "Ein Fahrrad wird zuerst um 20 % teurer, danach wird der neue Preis um 20 % gesenkt. Wie verhält sich der Endpreis zum ursprünglichen Preis?",
+     "o": [
+      "Er ist 4 % niedriger.",
+      "Er ist genau gleich.",
+      "Er ist 4 % höher.",
+      "Er ist 2 % niedriger.",
+      "Er ist 20 % niedriger."
+     ],
+     "a": 0,
+     "e": "Mit Faktoren gerechnet: 1,2 · 0,8 = 0,96. Der Endpreis beträgt also 96 % des Ausgangspreises, d. h. er ist 4 % niedriger. Beispiel: 100 € → 120 € → 96 €. „Genau gleich“ ist der klassische Denkfehler: Die Senkung bezieht sich auf einen größeren Grundwert (120 €) und wirkt deshalb stärker als die vorherige Erhöhung.",
+     "l": 2
+    },
+    {
+     "q": "Für drei Buchstaben gilt: A + B + C = 20, A = 2 · B und C = B + 4. Welchen Wert hat C?",
+     "o": [
+      "4",
+      "8",
+      "6",
+      "10",
+      "12"
+     ],
+     "a": 1,
+     "e": "Alles wird durch B ausgedrückt: 2·B + B + (B + 4) = 20, also 4·B + 4 = 20, 4·B = 16 und B = 4. Daraus folgen A = 8 und C = 4 + 4 = 8. Probe: 8 + 4 + 8 = 20. Die 4 ist der Wert von B. Dass A und C hier gleich groß sind, ist erlaubt – verschiedene Buchstaben dürfen denselben Wert haben, wenn die Aufgabe nichts anderes sagt.",
+     "l": 2
+    },
+    {
+     "q": "Pumpe P füllt ein Becken allein in 6 Stunden, Pumpe Q allein in 3 Stunden. Wie lange brauchen beide Pumpen zusammen?",
+     "o": [
+      "4,5 Stunden",
+      "1,5 Stunden",
+      "2 Stunden",
+      "3 Stunden",
+      "2,5 Stunden"
+     ],
+     "a": 2,
+     "e": "Man addiert die Leistungen pro Stunde: P schafft 1/6, Q schafft 1/3 = 2/6 des Beckens. Zusammen: 3/6 = 1/2 Becken pro Stunde, also 2 Stunden für das ganze Becken. 4,5 Stunden ist der Mittelwert der Einzelzeiten – das ist falsch, weil Zeiten nicht addiert oder gemittelt werden. Zusammen muss es immer schneller gehen als die schnellere Pumpe allein (3 h).",
+     "l": 2
+    },
+    {
+     "q": "Zwei Radfahrerinnen starten gleichzeitig an zwei Orten, die 90 km voneinander entfernt sind, und fahren aufeinander zu: die eine mit 20 km/h, die andere mit 25 km/h. Nach wie vielen Stunden treffen sie sich?",
+     "o": [
+      "nach 1,5 Stunden",
+      "nach 2,5 Stunden",
+      "nach 4,5 Stunden",
+      "nach 2 Stunden",
+      "nach 3 Stunden"
+     ],
+     "a": 3,
+     "e": "Bei Gegenverkehr addieren sich die Geschwindigkeiten: Der Abstand schrumpft um 20 + 25 = 45 km pro Stunde. 90 km : 45 km/h = 2 h. Probe: 2 · 20 = 40 km und 2 · 25 = 50 km, zusammen 90 km. 4,5 Stunden würde die langsamere Fahrerin allein für die ganze Strecke brauchen; 3,6 h die schnellere. Die anderen Werte haben keine Rechengrundlage.",
+     "l": 2
+    },
+    {
+     "q": "400 g einer Salzlösung enthalten 10 % Salz. Wie viel Gramm Wasser müssen verdunsten, damit die Lösung 16 % Salz enthält?",
+     "o": [
+      "60 g",
+      "100 g",
+      "150 g",
+      "240 g",
+      "250 g"
+     ],
+     "a": 2,
+     "e": "Die Salzmenge bleibt beim Verdunsten gleich: 10 % von 400 g = 40 g. Diese 40 g sollen 16 % der neuen Lösung sein: 40 : 0,16 = 250 g. Es müssen also 400 − 250 = 150 g Wasser verdunsten. 250 g ist die Masse der neuen Lösung, nicht die verdunstete Menge. 60 g entsteht, wenn man nur 6 % (16 − 10) von 400 g nimmt.",
+     "l": 2
+    },
+    {
+     "q": "Aus fünf Studierenden sollen eine Sprecherin oder ein Sprecher und eine Stellvertretung gewählt werden (zwei verschiedene Personen). Wie viele Möglichkeiten gibt es?",
+     "o": [
+      "10",
+      "25",
+      "120",
+      "9",
+      "20"
+     ],
+     "a": 4,
+     "e": "Die Reihenfolge ist wichtig, denn Sprecher und Stellvertretung sind unterschiedliche Ämter. Für das erste Amt gibt es 5 Möglichkeiten, danach für das zweite noch 4: 5 · 4 = 20. 10 wäre richtig, wenn nur ein Zweierteam ohne Rollen gewählt würde (20 : 2). 25 erlaubt dieselbe Person zweimal, 120 = 5! ordnet alle fünf Personen.",
+     "l": 2
+    },
+    {
+     "q": "Zwei faire Würfel werden gleichzeitig geworfen. Wie groß ist die Wahrscheinlichkeit, dass die Augensumme 7 beträgt?",
+     "o": [
+      "1/12",
+      "7/36",
+      "1/36",
+      "1/3",
+      "1/6"
+     ],
+     "a": 4,
+     "e": "Es gibt 6 · 6 = 36 gleich wahrscheinliche Ergebnisse. Die Summe 7 entsteht bei (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), also in 6 Fällen: 6/36 = 1/6. 1/36 gilt für ein einzelnes Paar, z. B. (3,4). 7/36 verwechselt die Summe mit der Anzahl günstiger Fälle. 1/12 ergibt sich, wenn man die Reihenfolge nicht beachtet und nur 3 Paare zählt.",
+     "l": 2
+    },
+    {
+     "q": "Eine Mutter ist heute dreimal so alt wie ihre Tochter. In 12 Jahren wird sie doppelt so alt sein wie die Tochter. Wie alt ist die Tochter heute?",
+     "o": [
+      "12 Jahre",
+      "8 Jahre",
+      "10 Jahre",
+      "24 Jahre",
+      "36 Jahre"
+     ],
+     "a": 0,
+     "e": "Tochter heute t, Mutter 3t. In 12 Jahren: 3t + 12 = 2 · (t + 12) = 2t + 24, also t = 12. Die Mutter ist heute 36. Probe: In 12 Jahren sind sie 24 und 48 – doppelt so alt. 36 ist das Alter der Mutter, 24 das Alter der Tochter in 12 Jahren. Wichtig: Beide Personen altern um dieselbe Zahl von Jahren.",
+     "l": 2
+    },
+    {
+     "q": "Für zwei Buchstaben gilt: A · B = 24, A + B = 11 und A ist größer als B. Welchen Wert hat A − B?",
+     "o": [
+      "2",
+      "3",
+      "8",
+      "5",
+      "11"
+     ],
+     "a": 3,
+     "e": "Gesucht sind zwei Zahlen mit Produkt 24 und Summe 11. Die Zerlegungen von 24 sind 1·24, 2·12, 3·8, 4·6; nur 3 + 8 = 11 passt. Da A > B, ist A = 8 und B = 3, also A − B = 5. Die Werte 3 und 8 sind die einzelnen Buchstaben, 11 ist die Summe. Systematisches Probieren mit den Teilern ist hier schneller als eine quadratische Gleichung.",
+     "l": 2
+    },
+    {
+     "q": "Ein Unternehmen verkaufte im Februar 150 Geräte und im März 135 Geräte. Um wie viel Prozent hat sich der Absatz von Februar auf März verändert?",
+     "o": [
+      "−10 %",
+      "−15 %",
+      "−11,1 %",
+      "+12,5 %",
+      "−12,5 %"
+     ],
+     "a": 0,
+     "e": "Die Veränderung beträgt 135 − 150 = −15 Geräte. Bezugswert ist immer der alte Wert (Februar): −15 : 150 = −0,10, also −10 %. −11,1 % erhält man, wenn man fälschlich durch den neuen Wert 135 teilt. −15 % verwechselt die absolute Zahl 15 mit Prozent. Positive Werte sind ausgeschlossen, da der Absatz gesunken ist.",
+     "l": 2
+    },
+    {
+     "q": "Ein Betrag von 5000 € wird zwei Jahre lang zu 2 % pro Jahr mit Zinseszins angelegt. Wie hoch ist das Guthaben nach zwei Jahren?",
+     "o": [
+      "5200 €",
+      "5100 €",
+      "5404 €",
+      "5020 €",
+      "5202 €"
+     ],
+     "a": 4,
+     "e": "Mit Zinseszins wird der Faktor 1,02 zweimal angewendet: 5000 · 1,02 = 5100 € nach einem Jahr, 5100 · 1,02 = 5202 € nach zwei Jahren. 5200 € entspricht einfachen Zinsen (2 · 100 €). 5100 € ist der Stand nach einem Jahr. 5404 € entsteht mit 4 % pro Jahr, 5020 € mit nur 0,2 %.",
+     "l": 2
+    },
+    {
+     "q": "Ein Rechteck hat einen Umfang von 30 cm. Seine Länge ist doppelt so groß wie seine Breite. Wie groß ist der Flächeninhalt?",
+     "o": [
+      "50 cm²",
+      "45 cm²",
+      "56,25 cm²",
+      "60 cm²",
+      "75 cm²"
+     ],
+     "a": 0,
+     "e": "Breite b, Länge 2b. Umfang: 2·(b + 2b) = 6b = 30, also b = 5 cm und Länge 10 cm. Fläche: 5 · 10 = 50 cm². 56,25 cm² wäre die Fläche eines Quadrats mit gleichem Umfang (7,5 · 7,5). 75 cm² entsteht, wenn man den halben Umfang 15 mit 5 multipliziert. Lesen Sie genau, ob Umfang oder Fläche gefragt ist.",
+     "l": 2
+    },
+    {
+     "q": "Ein Auto fährt eine Strecke hin mit 60 km/h und dieselbe Strecke zurück mit 40 km/h. Wie hoch ist die Durchschnittsgeschwindigkeit für die gesamte Fahrt?",
+     "o": [
+      "48 km/h",
+      "50 km/h",
+      "45 km/h",
+      "52 km/h",
+      "100 km/h"
+     ],
+     "a": 0,
+     "e": "Nimmt man eine Strecke von 120 km an: Hinweg 120 : 60 = 2 h, Rückweg 120 : 40 = 3 h. Gesamt 240 km in 5 h = 48 km/h. 50 km/h ist das arithmetische Mittel und falsch, weil das Auto länger mit der langsameren Geschwindigkeit fährt. Bei gleichen Strecken gilt das harmonische Mittel: 2 · 60 · 40 : (60 + 40) = 48.",
+     "l": 3
+    },
+    {
+     "q": "Jeder Buchstabe steht für eine ganze Zahl von 1 bis 20. Es gilt: A + B = C, C − A = 7 und 2 · A = B + 3. Welchen Wert hat C?",
+     "o": [
+      "5",
+      "12",
+      "7",
+      "10",
+      "14"
+     ],
+     "a": 1,
+     "e": "Aus A + B = C folgt C − A = B. Mit der zweiten Gleichung ist also B = 7. Eingesetzt in die dritte Gleichung: 2·A = 7 + 3 = 10, A = 5. Dann ist C = 5 + 7 = 12. Probe: 12 − 5 = 7, 2 · 5 = 10 = 7 + 3. Die 5 und die 7 sind A und B. Der Trick besteht darin, die erste Gleichung umzuformen, bevor man rechnet.",
+     "l": 3
+    },
+    {
+     "q": "Anna und Ben streichen zusammen einen Zaun in 12 Tagen. Anna allein bräuchte 20 Tage. Wie viele Tage bräuchte Ben allein?",
+     "o": [
+      "30 Tage",
+      "8 Tage",
+      "16 Tage",
+      "24 Tage",
+      "32 Tage"
+     ],
+     "a": 0,
+     "e": "Zusammen schaffen beide 1/12 des Zauns pro Tag, Anna allein 1/20. Bens Leistung: 1/12 − 1/20 = 5/60 − 3/60 = 2/60 = 1/30. Ben braucht also 30 Tage. 8 Tage (20 − 12) subtrahiert Zeiten statt Leistungen. Jede Antwort unter 20 Tagen ist unmöglich, denn sonst wäre Ben schneller als Anna und beide zusammen deutlich schneller als 12 Tage.",
+     "l": 3
+    },
+    {
+     "q": "In einem Kurs sind 40 % der Teilnehmenden Frauen. Die Frauen haben eine Durchschnittsnote von 2,0, die Männer von 2,5. Wie lautet die Durchschnittsnote des gesamten Kurses?",
+     "o": [
+      "2,25",
+      "2,3",
+      "2,2",
+      "2,4",
+      "2,35"
+     ],
+     "a": 1,
+     "e": "Es handelt sich um ein gewichtetes Mittel: 0,4 · 2,0 + 0,6 · 2,5 = 0,8 + 1,5 = 2,3. 2,25 ist das einfache Mittel und würde nur bei gleich großen Gruppen gelten. Da es mehr Männer gibt, liegt der Gesamtwert näher an 2,5. 2,2 und 2,4 entstehen bei vertauschten Gewichten bzw. Rundungsfehlern.",
+     "l": 3
+    },
+    {
+     "q": "Ein Händler kauft eine Ware für 80 € ein. Er gewährt seinen Kunden 20 % Rabatt auf den Listenpreis und möchte trotzdem 25 % Gewinn bezogen auf den Einkaufspreis erzielen. Wie hoch muss der Listenpreis sein?",
+     "o": [
+      "120 €",
+      "116 €",
+      "100 €",
+      "125 €",
+      "130 €"
+     ],
+     "a": 3,
+     "e": "Gewünschter Verkaufspreis: 80 · 1,25 = 100 €. Dieser Preis entsteht nach 20 % Rabatt, also ist 0,8 · Listenpreis = 100 €, Listenpreis = 125 €. 120 € entsteht, wenn man 20 % auf 100 € aufschlägt – nach 20 % Rabatt blieben dann nur 96 €. 100 € ist der Verkaufspreis nach Rabatt. Prozentangaben immer auf den richtigen Grundwert beziehen.",
+     "l": 3
+    },
+    {
+     "q": "Zwei Zahlen stehen im Verhältnis 3 : 5. Ihre Differenz beträgt 18. Wie groß ist ihre Summe?",
+     "o": [
+      "48",
+      "54",
+      "72",
+      "90",
+      "45"
+     ],
+     "a": 2,
+     "e": "Die Zahlen sind 3k und 5k. Differenz: 5k − 3k = 2k = 18, also k = 9. Die Zahlen sind 27 und 45, ihre Summe 72. 45 ist nur die größere Zahl. 48 entsteht mit k = 6 (18 : 3), 90 mit k = 11,25 bzw. 18 · 5. Bei Verhältnisaufgaben immer den gemeinsamen Faktor k bestimmen.",
+     "l": 3
+    },
+    {
+     "q": "In einer Urne liegen 3 rote und 2 blaue Kugeln. Es werden nacheinander zwei Kugeln ohne Zurücklegen gezogen. Wie groß ist die Wahrscheinlichkeit, dass beide Kugeln rot sind?",
+     "o": [
+      "9/25",
+      "3/10",
+      "6/25",
+      "1/5",
+      "1/2"
+     ],
+     "a": 1,
+     "e": "Erste Kugel rot: 3/5. Danach liegen noch 2 rote unter 4 Kugeln: 2/4. Pfadregel: 3/5 · 2/4 = 6/20 = 3/10. 9/25 = (3/5)² wäre richtig mit Zurücklegen. 6/25 und 1/5 entstehen durch falsche Nenner. Achten Sie beim Ziehen ohne Zurücklegen darauf, dass sich Zähler und Nenner im zweiten Schritt ändern.",
+     "l": 3
+    },
+    {
+     "q": "Von 30 Studierenden belegen 18 einen Englischkurs und 12 einen Französischkurs; 5 belegen beide Kurse. Wie viele Studierende belegen keinen der beiden Kurse?",
+     "o": [
+      "0",
+      "10",
+      "7",
+      "3",
+      "5"
+     ],
+     "a": 4,
+     "e": "Wer beide Kurse belegt, wurde doppelt gezählt. Mindestens einen Kurs belegen 18 + 12 − 5 = 25 Studierende. Keinen Kurs belegen 30 − 25 = 5. Die Antwort 0 ergibt sich, wenn man 18 + 12 = 30 rechnet und die Überschneidung vergisst. 10 entsteht, wenn man die 5 doppelt abzieht. Ein Mengendiagramm (Venn) macht solche Aufgaben übersichtlich.",
+     "l": 3
+    },
+    {
+     "q": "Eine Stadt hat 2000 Einwohner. Die Einwohnerzahl wächst jedes Jahr um 10 % gegenüber dem Vorjahr. Wie viele Einwohner hat die Stadt nach drei Jahren?",
+     "o": [
+      "2600",
+      "2660",
+      "2620",
+      "2331",
+      "2662"
+     ],
+     "a": 4,
+     "e": "Exponentielles Wachstum: jedes Jahr Faktor 1,1. 2000 → 2200 → 2420 → 2662. Also 2000 · 1,1³ = 2000 · 1,331 = 2662. 2600 entsteht bei linearem Wachstum (jedes Jahr +200). 2660 und 2620 sind Rundungs- oder Rechenfehler. 2331 verwechselt den Faktor 1,331 mit einer Einwohnerzahl.",
+     "l": 3
+    },
+    {
+     "q": "Für drei Buchstaben gilt: A : B = 4, A − B = 15 und C = A − 2 · B. Welchen Wert hat C?",
+     "o": [
+      "5",
+      "15",
+      "20",
+      "10",
+      "12"
+     ],
+     "a": 3,
+     "e": "Aus A : B = 4 folgt A = 4·B. Eingesetzt: 4·B − B = 3·B = 15, also B = 5 und A = 20. Dann C = 20 − 2 · 5 = 10. Probe: 20 : 5 = 4 und 20 − 5 = 15. 5 und 20 sind B und A; 15 ist A − B. Alle Werte liegen im erlaubten Bereich von 1 bis 20.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "utestas_relationen",
+   "title": "Beziehungen, Schlussfolgern, Zahlenreihen und Muster",
+   "minutes": 9,
+   "summary": [
+    [
+     "Was geprüft wird",
+     "Dieser Bereich misst schlussfolgerndes Denken: Regeln in Wörtern, Zahlen und Figuren erkennen und anwenden. Im papierbasierten Kerntest hießen die Aufgabengruppen „Beziehungen erschließen“, „Muster ergänzen“ und „Zahlenreihen fortsetzen“; im digitalen Kernmodul sind es „Figurale Sequenzen“ und „Lateinische Quadrate“."
+    ],
+    [
+     "Analogien (Beziehungen erschließen)",
+     "Bei Wortanalogien formuliert man die Beziehung des ersten Paares als Satz, z. B. „Ein Thermometer misst die Temperatur“, und prüft dann die Optionen. Häufige Beziehungstypen sind Teil–Ganzes, Werkzeug–Person, Ursache–Wirkung, Gegensatz, Messgerät–Größe. Wortart und Richtung müssen übereinstimmen."
+    ],
+    [
+     "Zahlenreihen",
+     "Zuerst die Differenzen bilden, dann die Quotienten prüfen. Wechseln Steigen und Fallen, liegen abwechselnde Rechenschritte oder zwei verschachtelte Teilreihen vor. Bekannte Folgen (Quadratzahlen, Fakultäten, Verdopplung + 1) sollte man sofort erkennen."
+    ],
+    [
+     "Figurenfolgen",
+     "Figuren verändern sich in Position, Drehung, Farbe oder Anzahl. Jede Eigenschaft wird getrennt verfolgt; oft haben sie unterschiedliche Perioden (z. B. Position alle 4, Farbe alle 2 Schritte). Die Lösung muss alle Regeln gleichzeitig erfüllen."
+    ],
+    [
+     "Matrizen (Muster ergänzen)",
+     "In 3 × 3-Matrizen gilt eine Regel pro Zeile oder Spalte: jedes Element genau einmal, Addition/Subtraktion, Überlagerung von Linien oder „entweder–oder“-Verknüpfung. Eine Regel ist nur gültig, wenn sie in allen vollständigen Zeilen funktioniert."
+    ],
+    [
+     "Lateinische Quadrate",
+     "Im 5 × 5-Raster kommt jeder Buchstabe A–E in jeder Zeile und Spalte genau einmal vor. Man kombiniert Zeilen- und Spalteninformationen; bei schweren Aufgaben bestimmt man zuerst Nachbarfelder oder fragt, wo ein bestimmter Buchstabe in einer Zeile überhaupt noch stehen kann."
+    ],
+    [
+     "Logisches Schlussfolgern",
+     "Gültig sind z. B. „Alle X sind Y; a ist X → a ist Y“ und der Modus tollens („Wenn A, dann B; nicht B → nicht A“). Ungültig sind die Umkehrung „Alle Y sind X“ und der Schluss von der Folge auf die Bedingung."
+    ],
+    [
+     "Arbeitsweise unter Zeitdruck",
+     "Regel schnell als Hypothese formulieren, an allen gegebenen Elementen prüfen, dann erst die Antwort wählen. Bleibt man hängen, Aufgabe markieren und später wiederkommen."
+    ]
+   ],
+   "mustKnow": [
+    "Analogie: Beziehung des ersten Paares als Satz formulieren und auf das zweite Paar übertragen.",
+    "Wortart und Richtung der Beziehung müssen in beiden Paaren gleich sein.",
+    "Zahlenreihen: Differenzen → Quotienten → abwechselnde Schritte → Teilreihen.",
+    "Differenzen 1, 4, 9, 16 = Quadratzahlen; Faktoren ·2, ·3, ·4 = Fakultäten.",
+    "Figurenfolgen: jede Eigenschaft (Position, Drehung, Farbe, Anzahl) getrennt verfolgen.",
+    "Periode bestimmen: Bei Periode 4 ist Bild 5 wie Bild 1.",
+    "Lateinisches Quadrat: Zeile und Spalte gemeinsam auswerten; ggf. fragen, wo ein Buchstabe noch stehen kann.",
+    "Matrix-Regel muss in allen vollständigen Zeilen gelten.",
+    "„Alle X sind Y“ erlaubt nicht „Alle Y sind X“.",
+    "Von der Folge darf man nicht auf die Bedingung schließen."
+   ],
+   "haps": [
+    {
+     "f": "Erste Strategie bei Zahlenreihen?",
+     "b": "Differenzen bilden; wenn sie schnell wachsen, Quotienten prüfen",
+     "hot": true
+    },
+    {
+     "f": "Lateinisches Quadrat – Grundregel?",
+     "b": "Jeder Buchstabe A–E genau einmal pro Zeile und Spalte",
+     "hot": true
+    },
+    {
+     "f": "Thermometer : Temperatur = Waage : ?",
+     "b": "Masse (nicht Kilogramm – das ist die Einheit)"
+    },
+    {
+     "f": "Modus tollens?",
+     "b": "Wenn A, dann B; nicht B → also nicht A"
+    },
+    {
+     "f": "2, 20, 4, 17, 8, 14 – Muster?",
+     "b": "Zwei Teilreihen: ·2 und −3"
+    },
+    {
+     "f": "Figurenfolge mit Drehung und Farbwechsel?",
+     "b": "Beide Eigenschaften getrennt verfolgen, Perioden bestimmen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Pinsel verhält sich zu Malerin wie Skalpell zu …",
+     "o": [
+      "Krankenhaus",
+      "Messer",
+      "Patient",
+      "Operation",
+      "Chirurgin"
+     ],
+     "a": 4,
+     "e": "Die Beziehung lautet „Werkzeug – Person, die damit beruflich arbeitet“. Die Malerin arbeitet mit dem Pinsel, die Chirurgin mit dem Skalpell. „Krankenhaus“ ist der Ort, „Operation“ die Tätigkeit, „Patient“ die behandelte Person und „Messer“ ein ähnliches Werkzeug. Formulieren Sie die Beziehung immer als Satz und prüfen Sie, ob er für beide Paare gleich gut passt.",
+     "l": 1
+    },
+    {
+     "q": "Durst verhält sich zu trinken wie Müdigkeit zu …",
+     "o": [
+      "schlafen",
+      "gähnen",
+      "Bett",
+      "Nacht",
+      "wach"
+     ],
+     "a": 0,
+     "e": "Beziehung: Ein Bedürfnis wird durch eine Handlung befriedigt. Durst stillt man durch Trinken, Müdigkeit beseitigt man durch Schlafen. „Gähnen“ ist ein Anzeichen der Müdigkeit, keine Lösung. „Bett“ und „Nacht“ sind Ort und Zeit, „wach“ ist ein Gegenteil. Achten Sie auch auf die Wortart: Im ersten Paar steht ein Verb, also muss auch die Lösung ein Verb sein.",
+     "l": 1
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 3, 7, 11, 15, …",
+     "o": [
+      "18",
+      "20",
+      "21",
+      "19",
+      "23"
+     ],
+     "a": 3,
+     "e": "Die Differenz zwischen benachbarten Zahlen ist immer +4 (3 → 7 → 11 → 15). Die nächste Zahl ist 15 + 4 = 19. 18 und 20 entstehen durch Zählfehler, 21 und 23 würden eine wachsende Differenz voraussetzen, die in der Reihe nicht vorkommt. Bei Zahlenreihen beginnt man immer mit der Differenzenfolge.",
+     "l": 1
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 2, 6, 18, 54, …",
+     "o": [
+      "162",
+      "108",
+      "72",
+      "158",
+      "216"
+     ],
+     "a": 0,
+     "e": "Jede Zahl ist das Dreifache der vorherigen: 2 · 3 = 6, 6 · 3 = 18, 18 · 3 = 54, also 54 · 3 = 162. 108 wäre 54 · 2, 72 wäre 54 + 18 (Addition der letzten Differenz). Wenn die Differenzen (4, 12, 36) schnell wachsen, sollte man an einen konstanten Faktor denken.",
+     "l": 1
+    },
+    {
+     "q": "Alle Ingenieurinnen und Ingenieure in einem Team können technische Zeichnungen lesen. Lena gehört zu den Ingenieurinnen dieses Teams. Welche Aussage folgt zwingend?",
+     "o": [
+      "Alle, die technische Zeichnungen lesen können, sind Ingenieure.",
+      "Lena kann technische Zeichnungen lesen.",
+      "Lena ist die beste Zeichnerin im Team.",
+      "Im Team gibt es nur Ingenieure.",
+      "Lena kann keine technischen Zeichnungen anfertigen."
+     ],
+     "a": 1,
+     "e": "Aus „Alle X sind Y“ und „Lena ist X“ folgt sicher „Lena ist Y“. Die Umkehrung „Alle Y sind X“ folgt nicht – auch andere Personen können Zeichnungen lesen. Über die Qualität („die beste“), die Zusammensetzung des Teams oder das Anfertigen von Zeichnungen sagen die Prämissen nichts. Bei Schlussfolgerungen zählt nur, was zwingend aus dem Text folgt.",
+     "l": 1
+    },
+    {
+     "q": "Welches Wortpaar ergänzt die Analogie sinnvoll? ? verhält sich zu Wald wie Ziegel zu ?",
+     "o": [
+      "Baum – Mauer",
+      "Blatt – Dach",
+      "Förster – Maurer",
+      "Holz – Lehm",
+      "grün – rot"
+     ],
+     "a": 0,
+     "e": "Beziehung: Viele gleiche Einzelteile bilden ein Ganzes. Viele Bäume bilden einen Wald, viele Ziegel bilden eine Mauer. „Blatt – Dach“ passt nicht, weil Blätter Teile eines Baums, nicht unmittelbar des Waldes sind und ein Dach meist nicht aus Ziegeln als einzigem Bauteil besteht. „Förster – Maurer“ sind Berufe, „Holz – Lehm“ Materialien, „grün – rot“ Farben.",
+     "l": 2
+    },
+    {
+     "q": "Ein Pfeil wird in einer Folge von Bildern gezeigt. Bild 1: Der Pfeil zeigt nach oben. Bild 2: nach rechts. Bild 3: nach unten. Wohin zeigt der Pfeil in Bild 4?",
+     "o": [
+      "nach oben",
+      "nach rechts",
+      "nach links",
+      "nach unten",
+      "schräg nach rechts oben"
+     ],
+     "a": 2,
+     "e": "Von Bild zu Bild dreht sich der Pfeil um 90° im Uhrzeigersinn: oben → rechts → unten → links. In Bild 4 zeigt er daher nach links. „Oben“ wäre erst in Bild 5 wieder an der Reihe. Eine schräge Richtung würde eine Drehung um 45° voraussetzen. Bei Figurenfolgen notiert man zuerst die Veränderung pro Schritt (Drehung, Verschiebung, Farbe).",
+     "l": 1
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 2, 3, 5, 8, 12, 17, …",
+     "o": [
+      "22",
+      "24",
+      "25",
+      "21",
+      "23"
+     ],
+     "a": 4,
+     "e": "Die Differenzen wachsen um jeweils 1: +1, +2, +3, +4, +5. Der nächste Schritt ist +6, also 17 + 6 = 23. 22 entsteht, wenn man die Differenz +5 wiederholt; 25 entspricht +8. Manche verwechseln die Reihe mit der Fibonacci-Folge (2, 3, 5, 8, 13 …) – sie weicht aber schon bei 12 ab.",
+     "l": 2
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 10, 13, 9, 12, 8, 11, …",
+     "o": [
+      "14",
+      "10",
+      "6",
+      "7",
+      "9"
+     ],
+     "a": 3,
+     "e": "Die Reihe wechselt zwischen zwei Operationen: +3 und −4 (10 → 13 → 9 → 12 → 8 → 11). Als Nächstes kommt −4: 11 − 4 = 7. Alternativ sieht man zwei Teilreihen: 10, 9, 8, 7 (Positionen 1, 3, 5, 7) und 13, 12, 11. 14 entsteht, wenn man +3 wiederholt, 10 und 9 sind Zählfehler.",
+     "l": 2
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 4, 8, 5, 10, 7, 14, …",
+     "o": [
+      "28",
+      "17",
+      "12",
+      "10",
+      "11"
+     ],
+     "a": 4,
+     "e": "Abwechselnd wird verdoppelt und 3 subtrahiert: 4 · 2 = 8, 8 − 3 = 5, 5 · 2 = 10, 10 − 3 = 7, 7 · 2 = 14, also 14 − 3 = 11. 28 wiederholt die Verdopplung, 17 addiert 3. Bei Reihen, die steigen und fallen, prüft man immer abwechselnde Rechenschritte.",
+     "l": 2
+    },
+    {
+     "q": "Lateinisches Quadrat (5 × 5): Jeder der Buchstaben A, B, C, D, E kommt in jeder Zeile und jeder Spalte genau einmal vor; ein Punkt ist ein leeres Feld. Zeile 1: A B . D E. Zeile 2: . . D E A. Zeile 3: C . ? A B. Zeile 4: . E . . C. Zeile 5: E . B . .. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "E",
+      "D",
+      "A",
+      "B",
+      "C"
+     ],
+     "a": 0,
+     "e": "In Zeile 3 stehen bereits C, A und B; es fehlen D und E für die Felder 2 und 3. Das Fragezeichen steht in Spalte 3, und dort steht in Zeile 2 bereits ein D. Also bleibt für das Fragezeichen nur E (das D gehört in Feld 2 von Zeile 3). A, B und C kommen in Zeile 3 schon vor. Strategie: Zeile und Spalte des gesuchten Feldes gemeinsam auswerten.",
+     "l": 2
+    },
+    {
+     "q": "In einer 3 × 3-Matrix kommen in jeder Zeile und jeder Spalte ein Kreis, ein Dreieck und ein Quadrat sowie die Füllungen schwarz, grau und weiß genau einmal vor. Zeile 1: schwarzer Kreis, graues Dreieck, weißes Quadrat. Zeile 2: weißes Dreieck, schwarzes Quadrat, grauer Kreis. Zeile 3: graues Quadrat, weißer Kreis, ?. Welche Figur fehlt?",
+     "o": [
+      "weißes Dreieck",
+      "schwarzer Kreis",
+      "schwarzes Dreieck",
+      "graues Dreieck",
+      "schwarzes Quadrat"
+     ],
+     "a": 2,
+     "e": "Form: In Zeile 3 fehlt noch das Dreieck (Quadrat und Kreis sind vorhanden); auch Spalte 3 enthält schon Quadrat und Kreis. Füllung: Zeile 3 hat grau und weiß, es fehlt schwarz; Spalte 3 enthält weiß und grau. Also: schwarzes Dreieck. „Weißes“ oder „graues Dreieck“ verletzen die Farbregel, „schwarzer Kreis“ und „schwarzes Quadrat“ die Formregel.",
+     "l": 2
+    },
+    {
+     "q": "Einige Studierende sind Leistungssportler. Alle Leistungssportler frühstücken jeden Tag. Welche Aussage folgt zwingend?",
+     "o": [
+      "Alle Studierenden frühstücken jeden Tag.",
+      "Kein Leistungssportler ist Student.",
+      "Alle, die jeden Tag frühstücken, sind Leistungssportler.",
+      "Einige Studierende frühstücken nicht jeden Tag.",
+      "Einige Studierende frühstücken jeden Tag."
+     ],
+     "a": 4,
+     "e": "Die Studierenden, die Leistungssportler sind, frühstücken jeden Tag – also gibt es mindestens einige Studierende, die täglich frühstücken. Über alle Studierenden sagt der Text nichts; ob einige nicht frühstücken, bleibt offen. „Kein Leistungssportler ist Student“ widerspricht der ersten Prämisse, und „alle Frühstückenden sind Sportler“ ist eine unzulässige Umkehrung.",
+     "l": 2
+    },
+    {
+     "q": "Thermometer verhält sich zu Temperatur wie Waage zu …",
+     "o": [
+      "Masse",
+      "Kilogramm",
+      "Gleichgewicht",
+      "Händler",
+      "Metall"
+     ],
+     "a": 0,
+     "e": "Beziehung: Messgerät – gemessene Größe. Ein Thermometer misst die Temperatur, eine Waage misst die Masse (umgangssprachlich das Gewicht). „Kilogramm“ ist eine Einheit, keine Größe – das Gegenstück wäre „Grad Celsius“, nicht „Temperatur“. „Gleichgewicht“ beschreibt das Funktionsprinzip mancher Waagen, „Händler“ einen Nutzer und „Metall“ ein Material.",
+     "l": 1
+    },
+    {
+     "q": "großzügig verhält sich zu geizig wie mutig zu …",
+     "o": [
+      "tapfer",
+      "kühn",
+      "feige",
+      "stark",
+      "ehrlich"
+     ],
+     "a": 2,
+     "e": "Beziehung: Gegensatzpaar von Charaktereigenschaften. Das Gegenteil von großzügig ist geizig, das Gegenteil von mutig ist feige. „Tapfer“ und „kühn“ sind Synonyme von mutig, also die falsche Beziehung. „Stark“ und „ehrlich“ sind andere Eigenschaften ohne Gegensatzbeziehung. Bei Analogien zuerst den Beziehungstyp bestimmen: Synonym, Gegensatz, Teil-Ganzes, Ursache-Wirkung usw.",
+     "l": 2
+    },
+    {
+     "q": "Ein Quadrat hat in einer Ecke einen Punkt. Von Bild zu Bild wandert der Punkt eine Ecke im Uhrzeigersinn weiter; gleichzeitig wechselt die Füllung des Quadrats zwischen weiß und grau. Bild 1: Punkt oben links, Quadrat weiß. Bild 2: Punkt oben rechts, Quadrat grau. Bild 3: Punkt unten rechts, Quadrat weiß. Wie sieht Bild 5 aus?",
+     "o": [
+      "Punkt oben links, Quadrat grau",
+      "Punkt unten links, Quadrat grau",
+      "Punkt oben links, Quadrat weiß",
+      "Punkt oben rechts, Quadrat weiß",
+      "Punkt unten links, Quadrat weiß"
+     ],
+     "a": 2,
+     "e": "Zwei Regeln laufen unabhängig: Der Punkt durchläuft vier Ecken (oben links, oben rechts, unten rechts, unten links), nach vier Schritten wiederholt sich die Position – Bild 5 hat also wieder oben links. Die Farbe wechselt mit Periode 2: ungerade Bilder weiß, gerade grau, also Bild 5 weiß. „Unten links, grau“ ist Bild 4. Bei Figurenfolgen jede Eigenschaft getrennt verfolgen.",
+     "l": 2
+    },
+    {
+     "q": "Lateinisches Quadrat (5 × 5): Jeder der Buchstaben A, B, C, D, E kommt in jeder Zeile und jeder Spalte genau einmal vor; ein Punkt ist ein leeres Feld. Zeile 1: B C ? E A. Die übrigen Zeilen sind noch leer. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": 3,
+     "e": "In Zeile 1 kommen bereits B, C, E und A vor. Da jeder der fünf Buchstaben in jeder Zeile genau einmal stehen muss, fehlt nur noch D. Alle anderen Optionen würden einen Buchstaben in derselben Zeile wiederholen. Dies ist die einfachste Form: Ist eine Zeile oder Spalte bis auf ein Feld gefüllt, ergibt sich der fehlende Buchstabe sofort.",
+     "l": 1
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 1, 2, 6, 24, 120, …",
+     "o": [
+      "240",
+      "720",
+      "600",
+      "144",
+      "840"
+     ],
+     "a": 1,
+     "e": "Die Faktoren steigen von Schritt zu Schritt: ·2, ·3, ·4, ·5. Als Nächstes kommt ·6: 120 · 6 = 720. 240 wiederholt ·2, 600 wiederholt ·5, 840 entspricht ·7. Die Reihe enthält die Fakultäten (n!). Steigt eine Reihe immer schneller an, prüft man nach den Differenzen die Quotienten.",
+     "l": 2
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 3, 4, 8, 17, 33, …",
+     "o": [
+      "49",
+      "50",
+      "58",
+      "57",
+      "66"
+     ],
+     "a": 2,
+     "e": "Differenzen: +1, +4, +9, +16 – das sind die Quadratzahlen 1², 2², 3², 4². Der nächste Schritt ist +5² = +25, also 33 + 25 = 58. 49 entsteht mit +16 (Wiederholung), 50 mit +17, 66 durch Verdopplung. Wer die Differenzen nur betrachtet, ohne sie als bekannte Folge zu erkennen, verliert hier Zeit.",
+     "l": 3
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 2, 20, 4, 17, 8, 14, 16, …",
+     "o": [
+      "32",
+      "11",
+      "12",
+      "10",
+      "13"
+     ],
+     "a": 1,
+     "e": "Zwei Reihen sind ineinander verschachtelt. Positionen 1, 3, 5, 7: 2, 4, 8, 16 (jeweils ·2). Positionen 2, 4, 6, 8: 20, 17, 14, … (jeweils −3). Gesucht ist die 8. Zahl, also 14 − 3 = 11. 32 wäre die nächste Zahl der ersten Teilreihe (Position 9). Bei Reihen mit großen Sprüngen sollte man früh an zwei Teilreihen denken.",
+     "l": 3
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 5, 6, 4, 7, 3, 8, …",
+     "o": [
+      "9",
+      "1",
+      "2",
+      "0",
+      "4"
+     ],
+     "a": 2,
+     "e": "Die Differenzen lauten +1, −2, +3, −4, +5: Der Betrag wächst um 1, das Vorzeichen wechselt. Als Nächstes kommt −6: 8 − 6 = 2. Man kann auch zwei Teilreihen sehen: 5, 4, 3, 2 (fallend) und 6, 7, 8 (steigend). 9 setzt die falsche Teilreihe fort, 1 und 0 entstehen durch Rechenfehler.",
+     "l": 3
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 2, 5, 11, 23, 47, …",
+     "o": [
+      "95",
+      "94",
+      "96",
+      "71",
+      "93"
+     ],
+     "a": 0,
+     "e": "Regel: verdoppeln und 1 addieren (2 · 2 + 1 = 5, 5 · 2 + 1 = 11, 11 · 2 + 1 = 23, 23 · 2 + 1 = 47). Also 47 · 2 + 1 = 95. Auch die Differenzen (3, 6, 12, 24) verdoppeln sich, die nächste ist 48: 47 + 48 = 95. 94 vergisst die +1, 71 addiert nur 24. Zusammengesetzte Regeln erkennt man oft an sich verdoppelnden Differenzen.",
+     "l": 3
+    },
+    {
+     "q": "Lateinisches Quadrat (5 × 5): Jeder der Buchstaben A, B, C, D, E kommt in jeder Zeile und jeder Spalte genau einmal vor; ein Punkt ist ein leeres Feld. Zeile 1: B . . E .. Zeile 2: . . . . B. Zeile 3: ? A . . E. Zeile 4: C . . . .. Zeile 5: A . . B .. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "C",
+      "E",
+      "B",
+      "A",
+      "D"
+     ],
+     "a": 4,
+     "e": "Das Fragezeichen steht in Zeile 3, Spalte 1. Zeile 3 enthält bereits A und E. Spalte 1 enthält B (Zeile 1), C (Zeile 4) und A (Zeile 5). Ausgeschlossen sind also A, B, C und E – es bleibt nur D. Wer nur die Zeile betrachtet, hat noch B, C und D zur Auswahl. Erst die Kombination von Zeile und Spalte führt zu einer eindeutigen Lösung.",
+     "l": 3
+    },
+    {
+     "q": "Lateinisches Quadrat (5 × 5): Jeder der Buchstaben A, B, C, D, E kommt in jeder Zeile und jeder Spalte genau einmal vor; ein Punkt ist ein leeres Feld. Zeile 1: . A . . D. Zeile 2: . . . . .. Zeile 3: B . ? C .. Zeile 4: . D . . .. Zeile 5: . . . . .. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "A",
+      "E",
+      "B",
+      "D",
+      "C"
+     ],
+     "a": 3,
+     "e": "In Zeile 3 fehlen A, D und E für die Spalten 2, 3 und 5. Spalte 2 enthält schon A und D, also muss dort E stehen. Spalte 5 enthält D, und E ist schon vergeben, also steht dort A. Für das Fragezeichen in Spalte 3 bleibt D. Diese Kettenlogik – erst Nachbarfelder klären, dann das gesuchte Feld – ist typisch für schwere Aufgaben.",
+     "l": 3
+    },
+    {
+     "q": "Kein Fisch ist ein Säugetier. Einige Wassertiere sind Säugetiere. Welche Aussage folgt zwingend?",
+     "o": [
+      "Alle Wassertiere sind Fische.",
+      "Einige Wassertiere sind keine Fische.",
+      "Kein Wassertier ist ein Fisch.",
+      "Einige Fische sind keine Wassertiere.",
+      "Einige Säugetiere sind Fische."
+     ],
+     "a": 1,
+     "e": "Die Wassertiere, die Säugetiere sind, können keine Fische sein, weil kein Fisch ein Säugetier ist. Also gibt es Wassertiere, die keine Fische sind. „Alle Wassertiere sind Fische“ ist damit widerlegt; „Kein Wassertier ist ein Fisch“ geht zu weit. Über Fische außerhalb des Wassers sagen die Prämissen nichts, und „einige Säugetiere sind Fische“ widerspricht der ersten Prämisse.",
+     "l": 3
+    },
+    {
+     "q": "Anna ist größer als Ben. Ben ist größer als Carla. Dina ist kleiner als Carla. Emil ist größer als Anna. Wer ist die zweitgrößte Person?",
+     "o": [
+      "Ben",
+      "Carla",
+      "Dina",
+      "Anna",
+      "Emil"
+     ],
+     "a": 3,
+     "e": "Aus den Angaben ergibt sich die Reihenfolge Emil > Anna > Ben > Carla > Dina. Emil ist am größten, Anna also am zweitgrößten. Ben ist an dritter Stelle. Bei Ordnungsaufgaben hilft eine Linie, auf der man die Personen nacheinander einträgt; jede neue Angabe wird an der richtigen Stelle eingefügt.",
+     "l": 2
+    },
+    {
+     "q": "Welches Wortpaar ergänzt die Analogie? Virus verhält sich zu Erkältung wie ? zu ?",
+     "o": [
+      "Arzt – Krankheit",
+      "Feuer – Feuerwehr",
+      "Regen – Wolke",
+      "Schnupfen – Taschentuch",
+      "Funke – Brand"
+     ],
+     "a": 4,
+     "e": "Beziehung: Ursache – Wirkung. Ein Virus verursacht eine Erkältung, ein Funke kann einen Brand verursachen. „Regen – Wolke“ hat die Reihenfolge vertauscht (die Wolke ist Ursache des Regens). „Feuer – Feuerwehr“ beschreibt Problem und Bekämpfung, „Arzt – Krankheit“ eine behandelnde Person, „Schnupfen – Taschentuch“ ein Symptom und ein Hilfsmittel. Die Richtung der Beziehung muss in beiden Paaren gleich sein.",
+     "l": 3
+    },
+    {
+     "q": "In einer 3 × 3-Matrix steht in jedem Feld eine Anzahl von Punkten. Zeile 1: 2, 5, 6. Zeile 2: 4, 3, 6. Zeile 3: 7, 2, ?. Nach derselben Regel in jeder Zeile: Wie viele Punkte gehören in das leere Feld?",
+     "o": [
+      "9",
+      "8",
+      "7",
+      "10",
+      "5"
+     ],
+     "a": 1,
+     "e": "Gesucht ist eine Regel, die für jede Zeile gilt: drittes Feld = erstes + zweites − 1 (2 + 5 − 1 = 6; 4 + 3 − 1 = 6). In Zeile 3: 7 + 2 − 1 = 8. Die Antwort 9 entsteht, wenn man nur addiert – das passt aber nicht zu Zeile 1 und 2. Eine Regel ist erst dann gültig, wenn sie in allen vollständigen Zeilen funktioniert.",
+     "l": 3
+    },
+    {
+     "q": "In einer Bildfolge entsteht Feld 3 aus Feld 1 und Feld 2: Linien, die nur in einem der beiden Felder vorkommen, bleiben erhalten; Linien, die in beiden Feldern vorkommen, verschwinden. Feld 1 enthält: obere Kante, linke Kante, Diagonale. Feld 2 enthält: obere Kante, rechte Kante. Was enthält Feld 3?",
+     "o": [
+      "obere Kante, linke Kante, rechte Kante, Diagonale",
+      "linke Kante, rechte Kante, Diagonale",
+      "nur die obere Kante",
+      "linke Kante und Diagonale",
+      "linke und rechte Kante"
+     ],
+     "a": 1,
+     "e": "Nach der Regel („entweder – oder“) verschwindet die obere Kante, weil sie in beiden Feldern vorkommt. Linke Kante und Diagonale kommen nur in Feld 1, die rechte Kante nur in Feld 2 vor – sie bleiben. Die Option mit allen vier Linien entspräche einer einfachen Überlagerung, „nur die obere Kante“ der Schnittmenge. Die übrigen Optionen lassen eine bleibende Linie weg.",
+     "l": 3
+    },
+    {
+     "q": "Kapitel verhält sich zu Buch wie Strophe zu …",
+     "o": [
+      "Reim",
+      "Dichter",
+      "Gedicht",
+      "Vers",
+      "Seite"
+     ],
+     "a": 2,
+     "e": "Beziehung: Teil – Ganzes. Ein Buch besteht aus Kapiteln, ein Gedicht aus Strophen. „Vers“ ist ein Teil der Strophe, also eine Ebene zu tief. „Reim“ ist ein Stilmittel, „Dichter“ der Verfasser und „Seite“ eine Einheit des Buchs. Prüfen Sie bei Teil-Ganzes-Analogien, ob die Ebene stimmt: Teil → nächstgrößeres Ganzes.",
+     "l": 1
+    },
+    {
+     "q": "Wie lautet die nächste Zahl? 81, 27, 9, 3, …",
+     "o": [
+      "0",
+      "2",
+      "−3",
+      "1",
+      "1/9"
+     ],
+     "a": 3,
+     "e": "Jede Zahl ist ein Drittel der vorherigen: 81 : 3 = 27, 27 : 3 = 9, 9 : 3 = 3, also 3 : 3 = 1. „0“ und „−3“ entstehen, wenn man fälschlich eine konstante Differenz annimmt (die Differenzen 54, 18, 6 sind aber nicht konstant). 1/9 wäre erst zwei Schritte später erreicht.",
+     "l": 1
+    },
+    {
+     "q": "Es gilt: Wenn es regnet, ist die Straße nass. Heute ist die Straße nicht nass. Welche Aussage folgt zwingend?",
+     "o": [
+      "Heute regnet es.",
+      "Die Straße ist trocken, weil die Sonne scheint.",
+      "Man kann nichts folgern.",
+      "Gestern hat es geregnet.",
+      "Heute regnet es nicht."
+     ],
+     "a": 4,
+     "e": "Aus „Wenn A, dann B“ und „nicht B“ folgt „nicht A“ (Modus tollens). Würde es regnen, müsste die Straße nass sein; sie ist es nicht – also regnet es nicht. „Es regnet“ widerspricht dem. Die Begründung mit der Sonne und Aussagen über gestern sind nicht im Text enthalten. „Man kann nichts folgern“ ist falsch, weil der Schluss gültig ist.",
+     "l": 2
+    },
+    {
+     "q": "Es gilt: Wer ein Stipendium der Stiftung erhält, hat sehr gute Noten. Mira hat sehr gute Noten. Was folgt zwingend?",
+     "o": [
+      "Mira erhält ein Stipendium der Stiftung.",
+      "Über ein Stipendium für Mira lässt sich nichts Sicheres sagen.",
+      "Mira erhält kein Stipendium der Stiftung.",
+      "Alle mit sehr guten Noten erhalten ein Stipendium.",
+      "Mira hat sich nicht beworben."
+     ],
+     "a": 1,
+     "e": "Die Regel lautet „Stipendium → sehr gute Noten“. Von der Folge (sehr gute Noten) darf man nicht auf die Bedingung (Stipendium) zurückschließen – das wäre der Fehlschluss der Bejahung des Konsequens. Mira könnte das Stipendium haben oder nicht. Auch „kein Stipendium“ folgt nicht. Die Umkehrung „Alle mit sehr guten Noten …“ und Aussagen über eine Bewerbung stehen nicht im Text.",
+     "l": 3
+    },
+    {
+     "q": "Lateinisches Quadrat (5 × 5): Jeder der Buchstaben A, B, C, D, E kommt in jeder Zeile und jeder Spalte genau einmal vor; ein Punkt ist ein leeres Feld. Zeile 1: . . . A .. Zeile 2: D . . . .. Zeile 3: . B . ? .. Zeile 4: . . D . .. Zeile 5: . . . C D. Welcher Buchstabe gehört an die Stelle des Fragezeichens?",
+     "o": [
+      "D",
+      "A",
+      "C",
+      "E",
+      "B"
+     ],
+     "a": 0,
+     "e": "Spalte 4 enthält A und C, also kommen für das Fragezeichen B, D oder E infrage; B steht schon in Zeile 3. Entscheidend ist die Frage: Wo kann das D in Zeile 3 stehen? Spalte 1 (D in Zeile 2), Spalte 3 (D in Zeile 4) und Spalte 5 (D in Zeile 5) sind gesperrt, Spalte 2 ist mit B belegt. Also muss D genau an der Stelle des Fragezeichens stehen.",
+     "l": 3
+    },
+    {
+     "q": "Ein Kreis wird in vier Viertel geteilt, von denen genau eines schwarz gefärbt ist. Bild 1: oben rechts schwarz. Bild 2: unten links schwarz. Bild 3: oben rechts schwarz. Bild 4: unten links schwarz. Welches Viertel ist in Bild 6 schwarz?",
+     "o": [
+      "oben rechts",
+      "oben links",
+      "unten rechts",
+      "unten links",
+      "kein Viertel"
+     ],
+     "a": 3,
+     "e": "Die Folge wechselt mit Periode 2 zwischen „oben rechts“ (ungerade Bilder) und „unten links“ (gerade Bilder). Bild 6 ist gerade, also ist das Viertel unten links schwarz. Bild 5 wäre oben rechts. Die übrigen Viertel kommen in der Folge gar nicht vor. Bei Figurenfolgen lohnt es sich, die Periode zu bestimmen und dann über gerade/ungerade zu entscheiden.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "utestas_module",
+   "title": "Fachmodule: Überblick und Übungsaufgaben",
+   "minutes": 10,
+   "summary": [
+    [
+     "Aufbau der Fachmodule",
+     "Nach dem Kernmodul bearbeitet man im digitalen TestAS ein selbst gewähltes Fachmodul. Nach offizieller Beschreibung dauert es etwa 90 Minuten und besteht aus Testlets: Zu einem fachlichen Informationstext oder einer Darstellung gehören mehrere Single-Choice-Fragen."
+    ],
+    [
+     "Die angebotenen Module",
+     "Der digitale TestAS bietet Fachmodule für Geistes-, Kultur- und Sozialwissenschaften, Ingenieurwissenschaften, Mathematik/Informatik/Naturwissenschaften, Wirtschaftswissenschaften sowie Lebenswissenschaften und Medizin an. Man wählt das Modul, das zum Studienwunsch passt und von der Hochschule anerkannt wird."
+    ],
+    [
+     "Ingenieurwissenschaften",
+     "Geprüft werden das Verstehen und Formalisieren technischer Zusammenhänge (Hebel, Zahnräder, Schaltungen, Zu- und Abfluss) sowie räumliches Vorstellungsvermögen (Körper, Würfel, Ansichten). Schulphysik und sichere Proportionalrechnung sind die wichtigsten Grundlagen."
+    ],
+    [
+     "Wirtschaftswissenschaften",
+     "Typisch sind Aufgaben zu Angebot und Nachfrage, Elastizität, Kosten und Gewinnschwelle, Prozentveränderungen in Tabellen und Abläufe (Prozesse, kritischer Pfad). Begriffe werden meist im Text erklärt; man muss sie korrekt anwenden."
+    ],
+    [
+     "Geistes-, Kultur- und Sozialwissenschaften",
+     "Im Mittelpunkt stehen Texte verstehen und interpretieren, Darstellungssysteme (Diagramme, Symbolsysteme) flexibel nutzen und Sprachstrukturen erkennen, etwa Regeln einer unbekannten Sprache aus wenigen Beispielen ableiten."
+    ],
+    [
+     "Mathematik, Informatik, Naturwissenschaften",
+     "Gefragt sind das Analysieren naturwissenschaftlicher Zusammenhänge und das Verstehen formaler Darstellungen: Pseudocode, logische Schaltungen, Dualzahlen, rekursive Folgen, exponentielles Wachstum, Diagramme aus Experimenten."
+    ],
+    [
+     "Auswertung",
+     "Kern- und Fachmodul werden getrennt ausgewertet; die g.a.s.t. gibt standardisierte Werte und Prozentränge an. Was ein Prozentrang bedeutet und welche Werte eine Hochschule erwartet, sollte man in den aktuellen offiziellen Informationen nachlesen."
+    ],
+    [
+     "Lernstrategie",
+     "Fachtypische Darstellungen schnell lesen, Informationen aus dem Text konsequent nutzen, nicht mit Vorwissen gegen den Text argumentieren und bei Rechnungen Einheiten und Plausibilität prüfen."
+    ]
+   ],
+   "mustKnow": [
+    "Fachmodul = ein Modul nach Wahl, passend zum Studienfach.",
+    "Aufgabenformat: Testlets aus Informationstext/Darstellung und mehreren Single-Choice-Fragen.",
+    "Hebelgesetz: Kraft · Hebelarm links = Kraft · Hebelarm rechts.",
+    "Direkt kämmende Zahnräder drehen gegensinnig; Drehzahl umgekehrt proportional zur Zähnezahl.",
+    "Parallelschaltung: 1/R = 1/R1 + 1/R2; Gesamtwiderstand kleiner als der kleinste Einzelwiderstand.",
+    "Gewinnschwelle = Fixkosten : (Preis − variable Kosten).",
+    "Elastizität = %-Mengenänderung : %-Preisänderung; Betrag > 1 → elastisch.",
+    "Korrelation ist keine Kausalität.",
+    "Kunstsprachen: Regeln (Endungen, Wortstellung) aus den Beispielen ableiten und vollständig anwenden.",
+    "Pseudocode und Rekursion mit einer Wertetabelle Schritt für Schritt nachverfolgen."
+   ],
+   "haps": [
+    {
+     "f": "Wie ist ein Fachmodul-Testlet aufgebaut?",
+     "b": "Informationstext oder Darstellung + mehrere Single-Choice-Fragen",
+     "hot": true
+    },
+    {
+     "f": "Break-even: Fixkosten 2000 €, Preis 9 €, variable Kosten 5 €?",
+     "b": "2000 : (9 − 5) = 500 Stück",
+     "hot": true
+    },
+    {
+     "f": "Zahnrad 40 Zähne, 30 U/min treibt 10 Zähne an?",
+     "b": "120 U/min, gegensinnig"
+    },
+    {
+     "f": "3×3×3-Würfel bemalt: genau 2 Farbflächen?",
+     "b": "12 (ein Würfel pro Kante)"
+    },
+    {
+     "f": "Dualzahl 1011 dezimal?",
+     "b": "8 + 2 + 1 = 11"
+    },
+    {
+     "f": "Reallohn bei +5 % Lohn und 3 % Inflation?",
+     "b": "etwa +2 %"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie viele Fachmodule bearbeitet eine Teilnehmerin beim digitalen TestAS an einem Testtermin in der Regel?",
+     "o": [
+      "alle sechs Fachmodule",
+      "zwei Fachmodule nach Wahl der Hochschule",
+      "ein selbst gewähltes Fachmodul",
+      "kein Fachmodul, nur das Kernmodul",
+      "drei Fachmodule, die per Los zugeteilt werden"
+     ],
+     "a": 2,
+     "e": "Laut offizieller Beschreibung besteht der digitale TestAS aus dem Kernmodul, das alle bearbeiten, und einem Fachmodul, das man aus mehreren Angeboten auswählt. Man wählt das Modul, das zum geplanten Studienfach passt. Ob und wie man zusätzlich ein weiteres Modul ablegen kann, steht im aktuellen offiziellen Leitfaden. Eine Zuteilung per Los oder durch die Hochschule gibt es nicht.",
+     "l": 1
+    },
+    {
+     "q": "Ein Bewerber möchte Maschinenbau studieren. Welches Fachmodul passt am besten?",
+     "o": [
+      "Wirtschaftswissenschaften",
+      "Geistes-, Kultur- und Sozialwissenschaften",
+      "Ingenieurwissenschaften",
+      "Medizin",
+      "Lebenswissenschaften"
+     ],
+     "a": 2,
+     "e": "Maschinenbau ist ein klassischer ingenieurwissenschaftlicher Studiengang; das Fachmodul Ingenieurwissenschaften prüft z. B. das Verstehen technischer Zusammenhänge und räumliches Vorstellungsvermögen. Wirtschaftswissenschaften passt zu BWL oder VWL, Geistes-, Kultur- und Sozialwissenschaften zu Fächern wie Soziologie oder Linguistik. Welche Module eine Hochschule akzeptiert, steht in deren Zulassungsinformationen.",
+     "l": 1
+    },
+    {
+     "q": "Wie sind die Aufgaben im Fachmodul des digitalen TestAS nach der offiziellen Beschreibung aufgebaut?",
+     "o": [
+      "als Testlets: ein fachlicher Informationstext mit mehreren Single-Choice-Fragen",
+      "als freie Aufsätze zu einem Fachthema",
+      "als mündliche Prüfung mit einer Fachkommission",
+      "als reine Wissensfragen ohne Text oder Material",
+      "als Gruppendiskussion mit anderen Teilnehmenden"
+     ],
+     "a": 0,
+     "e": "Die g.a.s.t. beschreibt das Fachmodul als Folge von Testlets: Zu einem kurzen fachlichen Informationstext oder einer Darstellung (Tabelle, Diagramm, Formel) gibt es mehrere Fragen mit genau einer richtigen Antwort. Geprüft werden Verständnis, Anwendung und Transfer, nicht auswendig gelerntes Spezialwissen. Aufsätze, mündliche Prüfungen oder Gruppendiskussionen gehören nicht zum TestAS.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Informationstext: Ein Hebel ist im Gleichgewicht, wenn Kraft · Hebelarm auf beiden Seiten des Drehpunkts gleich ist. Auf der linken Seite wirkt eine Kraft von 200 N im Abstand von 0,5 m vom Drehpunkt. Welche Kraft muss rechts im Abstand von 2 m wirken, damit Gleichgewicht herrscht?",
+     "o": [
+      "100 N",
+      "400 N",
+      "800 N",
+      "50 N",
+      "200 N"
+     ],
+     "a": 3,
+     "e": "Nach dem Hebelgesetz gilt F1 · a1 = F2 · a2: 200 N · 0,5 m = 100 Nm. Rechts: F2 · 2 m = 100 Nm, also F2 = 50 N. Der viermal längere Hebelarm braucht nur ein Viertel der Kraft. 800 N entsteht, wenn man das Verhältnis umdreht, 100 N ist das Drehmoment ohne Einheit Newtonmeter. 200 N würde nur bei gleichen Hebelarmen gelten.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Ein Zahnrad A mit 40 Zähnen treibt direkt ein Zahnrad B mit 10 Zähnen an. A dreht sich mit 30 Umdrehungen pro Minute im Uhrzeigersinn. Was gilt für B?",
+     "o": [
+      "120 U/min, gegen den Uhrzeigersinn",
+      "120 U/min, im Uhrzeigersinn",
+      "7,5 U/min, gegen den Uhrzeigersinn",
+      "7,5 U/min, im Uhrzeigersinn",
+      "30 U/min, gegen den Uhrzeigersinn"
+     ],
+     "a": 0,
+     "e": "Bei direkt kämmenden Zahnrädern ist die Zahl der Zähne, die pro Minute vorbeilaufen, gleich: 40 · 30 = 1200 Zähne pro Minute. B braucht für eine Umdrehung 10 Zähne, also 1200 : 10 = 120 U/min. Das kleinere Rad dreht sich schneller. Zwei direkt verbundene Zahnräder drehen sich immer gegensinnig. 7,5 U/min entsteht durch Vertauschen des Verhältnisses.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Ein Würfel aus 3 × 3 × 3 gleich großen kleinen Würfeln wird außen vollständig rot angestrichen und dann wieder in die kleinen Würfel zerlegt. Wie viele kleine Würfel haben genau zwei rote Flächen?",
+     "o": [
+      "8",
+      "6",
+      "24",
+      "1",
+      "12"
+     ],
+     "a": 4,
+     "e": "Genau zwei rote Flächen haben die Würfel an den Kanten, aber nicht an den Ecken. Ein Würfel hat 12 Kanten; bei 3 × 3 × 3 liegt auf jeder Kante zwischen den Ecken genau ein kleiner Würfel: 12 · 1 = 12. Die 8 Eckwürfel haben drei rote Flächen, die 6 Flächenmitten genau eine, und der eine innere Würfel keine. Zur Kontrolle: 8 + 12 + 6 + 1 = 27.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Ein großer Würfel besteht aus 4 × 4 × 4 kleinen Würfeln. Er wird außen vollständig angestrichen und dann zerlegt. Wie viele kleine Würfel bleiben ganz ohne Farbe?",
+     "o": [
+      "27",
+      "8",
+      "16",
+      "24",
+      "0"
+     ],
+     "a": 1,
+     "e": "Ohne Farbe bleiben nur die Würfel im Inneren, die keine Außenfläche berühren. Entfernt man auf jeder Seite eine Schicht, bleibt ein innerer Würfel mit der Kantenlänge 4 − 2 = 2, also 2 · 2 · 2 = 8 kleine Würfel. 27 wäre 3³ (nur eine Schicht abgezogen). 24 ist die Zahl der Würfel mit genau zwei Farbflächen (12 Kanten · 2). Allgemein: (n − 2)³ innere Würfel.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Zwei Widerstände von 6 Ω und 3 Ω sind parallel geschaltet. Für den Gesamtwiderstand R einer Parallelschaltung gilt 1/R = 1/R1 + 1/R2. Wie groß ist R?",
+     "o": [
+      "2 Ω",
+      "9 Ω",
+      "4,5 Ω",
+      "3 Ω",
+      "18 Ω"
+     ],
+     "a": 0,
+     "e": "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2, also R = 2 Ω. Bei der Parallelschaltung ist der Gesamtwiderstand immer kleiner als der kleinste Einzelwiderstand (hier 3 Ω). 9 Ω wäre die Reihenschaltung, 4,5 Ω der Mittelwert. 18 Ω ist das Produkt der Widerstände ohne Division durch die Summe (6 · 3 : 9 = 2).",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Ein Flaschenzug hat 4 tragende Seilabschnitte. Reibung und das Gewicht der Rollen werden vernachlässigt. Mit welcher Kraft muss man ziehen, um eine Last von 600 N anzuheben, und wie viel Seil muss man ziehen, um die Last um 1,5 m zu heben?",
+     "o": [
+      "150 N und 1,5 m",
+      "600 N und 6 m",
+      "150 N und 6 m",
+      "2400 N und 0,375 m",
+      "300 N und 3 m"
+     ],
+     "a": 2,
+     "e": "Die Last verteilt sich auf 4 Seilabschnitte: 600 N : 4 = 150 N Zugkraft. Nach der goldenen Regel der Mechanik spart man Kraft, muss aber den Weg vergrößern: Damit die Last 1,5 m steigt, muss jeder der 4 Abschnitte um 1,5 m kürzer werden, also 4 · 1,5 = 6 m Seil. 150 N und 1,5 m würde Arbeit „aus dem Nichts“ erzeugen. 300 N und 3 m entspräche 2 Seilabschnitten.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Ein Tank enthält zu Beginn 500 Liter. Ab dem Zeitpunkt t = 0 fließen pro Minute 20 Liter zu und 30 Liter ab. Welche Formel beschreibt das Volumen V (in Litern) nach t Minuten, und wann ist der Tank leer?",
+     "o": [
+      "V(t) = 500 + 10·t; nie",
+      "V(t) = 500 − 10·t; nach 50 Minuten",
+      "V(t) = 500 − 30·t; nach etwa 16,7 Minuten",
+      "V(t) = 500 − 50·t; nach 10 Minuten",
+      "V(t) = 10·t − 500; nach 50 Minuten"
+     ],
+     "a": 1,
+     "e": "Die Nettoänderung beträgt 20 − 30 = −10 Liter pro Minute. Also V(t) = 500 − 10·t. Der Tank ist leer, wenn 500 − 10·t = 0, d. h. t = 50 Minuten. Die Formel mit −30·t vergisst den Zulauf, −50·t addiert Zu- und Ablauf. 10·t − 500 hat das richtige Ergebnis für t, ergibt aber zu Beginn −500 Liter und beschreibt den Vorgang daher falsch.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Ingenieurwissenschaften – Eine Schraubenfeder dehnt sich proportional zur Kraft: 4 N verlängern sie um 2 cm. Zwei solche Federn werden hintereinander (in Reihe) gehängt und unten mit 10 N belastet. Um wie viel verlängert sich die gesamte Anordnung?",
+     "o": [
+      "5 cm",
+      "10 cm",
+      "2,5 cm",
+      "20 cm",
+      "4 cm"
+     ],
+     "a": 1,
+     "e": "Die Federkonstante beträgt 4 N : 2 cm = 2 N/cm. In Reihe trägt jede Feder die volle Kraft von 10 N und dehnt sich daher um 10 : 2 = 5 cm. Zusammen ergibt das 5 + 5 = 10 cm. 5 cm wäre die Dehnung einer einzelnen Feder, 2,5 cm gälte bei zwei parallel nebeneinander hängenden Federen, die sich die Last teilen. Die Reihenschaltung von Federn ist also „weicher“ als eine einzelne Feder.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Auf einem Markt liegt der tatsächliche Preis über dem Gleichgewichtspreis. Was ist die typische Folge?",
+     "o": [
+      "Angebotsüberhang: Es wird mehr angeboten als nachgefragt.",
+      "Nachfrageüberhang: Es wird mehr nachgefragt als angeboten.",
+      "Angebot und Nachfrage sind genau gleich.",
+      "Die Nachfrage steigt, weil der Preis hoch ist.",
+      "Die Anbieter verringern sofort ihre Kosten auf null."
+     ],
+     "a": 0,
+     "e": "Bei einem Preis über dem Gleichgewicht wollen Anbieter mehr verkaufen, Nachfrager aber weniger kaufen – es entsteht ein Angebotsüberhang. Im einfachen Marktmodell sinkt der Preis dann tendenziell. Ein Nachfrageüberhang entsteht bei Preisen unter dem Gleichgewicht. Bei normalen Gütern sinkt die nachgefragte Menge, wenn der Preis steigt.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Die Preiselastizität der Nachfrage ist die prozentuale Mengenänderung geteilt durch die prozentuale Preisänderung. Ein Kino erhöht den Ticketpreis um 10 %, die Zahl der verkauften Tickets sinkt um 20 %. Welche Aussage ist richtig?",
+     "o": [
+      "Die Elastizität beträgt −0,5; die Nachfrage ist unelastisch.",
+      "Die Elastizität beträgt −2; die Nachfrage ist unelastisch.",
+      "Die Elastizität beträgt +2; die Nachfrage ist elastisch.",
+      "Die Elastizität beträgt −10; die Nachfrage ist vollkommen elastisch.",
+      "Die Elastizität beträgt −2; die Nachfrage ist elastisch."
+     ],
+     "a": 4,
+     "e": "Elastizität = (−20 %) : (+10 %) = −2. Ist der Betrag größer als 1, reagiert die Menge stärker als der Preis – die Nachfrage ist elastisch. Folge: Der Umsatz sinkt (1,1 · 0,8 = 0,88). −0,5 entsteht durch Vertauschen von Zähler und Nenner. Das Vorzeichen ist negativ, weil Preis und Menge sich gegenläufig bewegen. −10 hat keine Rechengrundlage.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Ein Start-up hat monatliche Fixkosten von 2000 €. Jedes Produkt verursacht variable Kosten von 5 € und wird für 9 € verkauft. Ab wie vielen verkauften Stück pro Monat macht das Unternehmen keinen Verlust mehr?",
+     "o": [
+      "400 Stück",
+      "222 Stück",
+      "2000 Stück",
+      "1000 Stück",
+      "500 Stück"
+     ],
+     "a": 4,
+     "e": "Jedes Stück bringt einen Deckungsbeitrag von 9 € − 5 € = 4 €. Um die Fixkosten von 2000 € zu decken, braucht man 2000 : 4 = 500 Stück (Gewinnschwelle oder Break-even-Point). 400 Stück entsteht durch Division durch die variablen Kosten (2000 : 5), 222 durch Division durch den Preis (2000 : 9). Bei 500 Stück: Umsatz 4500 €, Kosten 2000 + 2500 = 4500 €.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Ein Unternehmen erzielte folgende Umsätze: 2023: 40 Mio. €, 2024: 50 Mio. €, 2025: 45 Mio. €. Welche Aussage ist richtig?",
+     "o": [
+      "Der Umsatz ist von 2024 auf 2025 um 5 % gesunken.",
+      "Von 2023 auf 2024 stieg der Umsatz um 20 %.",
+      "Der Umsatz 2025 lag unter dem Umsatz von 2023.",
+      "Der Umsatz 2025 lag 12,5 % über dem Umsatz von 2023.",
+      "Der Umsatz ist über den gesamten Zeitraum gleichmäßig gewachsen."
+     ],
+     "a": 3,
+     "e": "45 : 40 = 1,125, also lag der Umsatz 2025 um 12,5 % über 2023. Von 2024 auf 2025 sank er um 5 Mio. €, das sind 5 : 50 = 10 % (nicht 5 %). Von 2023 auf 2024 stieg er um 10 : 40 = 25 % (20 % entstünde mit dem falschen Bezugswert 50). Weil der Umsatz 2025 zurückging, war das Wachstum nicht gleichmäßig.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Ein Arbeitnehmer erhält eine Lohnerhöhung von 5 %. Im selben Zeitraum steigen die Verbraucherpreise um 3 %. Wie hat sich sein Reallohn ungefähr verändert?",
+     "o": [
+      "Er ist um 8 % gestiegen.",
+      "Er ist um 5 % gestiegen.",
+      "Er ist um etwa 2 % gestiegen.",
+      "Er ist um 3 % gesunken.",
+      "Er ist unverändert geblieben."
+     ],
+     "a": 2,
+     "e": "Der Reallohn misst die Kaufkraft des Lohns. Näherungsweise gilt: Reallohnänderung ≈ Nominallohnänderung − Inflationsrate = 5 % − 3 % = 2 %. Genau: 1,05 : 1,03 ≈ 1,019, also etwa +1,9 %. 5 % ist die nominale Erhöhung ohne Berücksichtigung der Preise, 8 % addiert fälschlich die Inflation. Gesunken wäre der Reallohn nur bei einer Inflation über 5 %.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Ein Auftrag besteht aus vier Schritten. A dauert 2 Tage. B (3 Tage) und C (4 Tage) können erst nach A beginnen, laufen aber parallel. D (1 Tag) kann erst beginnen, wenn B und C beendet sind. Wie lange dauert der Auftrag mindestens?",
+     "o": [
+      "10 Tage",
+      "7 Tage",
+      "6 Tage",
+      "8 Tage",
+      "9 Tage"
+     ],
+     "a": 1,
+     "e": "Nach A (2 Tage) starten B und C gleichzeitig. D muss auf den längeren der beiden warten, also auf C (4 Tage). Gesamtdauer: 2 + 4 + 1 = 7 Tage. Der kritische Pfad ist A – C – D. 10 Tage wären die Summe aller Schritte, wenn nichts parallel liefe. 6 Tage entstehen, wenn man fälschlich den kürzeren Schritt B nimmt. Verzögert sich B um einen Tag, ändert sich die Gesamtdauer nicht.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Eine Investition kostet heute 10 000 € und bringt nach genau einem Jahr 10 800 € zurück. Alternativ könnte man das Geld ein Jahr lang sicher zu 5 % anlegen. Um wie viel Euro ist die Investition nach einem Jahr vorteilhafter als die Geldanlage?",
+     "o": [
+      "800 €",
+      "500 €",
+      "1300 €",
+      "300 €",
+      "0 €"
+     ],
+     "a": 3,
+     "e": "Die Geldanlage ergibt 10 000 · 1,05 = 10 500 €. Die Investition bringt 10 800 €, also 300 € mehr. 800 € ist der Gewinn der Investition ohne Vergleich mit der Alternative, 500 € der Zinsertrag der Anlage. Der Vergleich mit der besten Alternative heißt Opportunitätskostenprinzip: Kosten einer Entscheidung sind auch der entgangene Ertrag der nächstbesten Möglichkeit.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Für einen Markt gilt: Nachfragemenge Q = 100 − 2·P und Angebotsmenge Q = 3·P (P = Preis in €). Wie hoch sind Gleichgewichtspreis und Gleichgewichtsmenge?",
+     "o": [
+      "P = 25 €, Q = 50",
+      "P = 20 €, Q = 60",
+      "P = 20 €, Q = 40",
+      "P = 50 €, Q = 0",
+      "P = 33,3 €, Q = 100"
+     ],
+     "a": 1,
+     "e": "Im Gleichgewicht ist Angebot = Nachfrage: 100 − 2·P = 3·P, also 100 = 5·P und P = 20 €. Eingesetzt: Q = 3 · 20 = 60 (Kontrolle: 100 − 40 = 60). P = 20 und Q = 40 nimmt fälschlich nur 2·P. P = 50 ist der Preis, bei dem die Nachfrage null wird. Bei P = 25 wäre die Nachfrage 50, das Angebot aber 75 – also kein Gleichgewicht.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Wirtschaftswissenschaften – Die Gesamtkosten für 10 Stück betragen 200 €, für 11 Stück 215 €. Welche Aussage ist richtig?",
+     "o": [
+      "Die Grenzkosten des 11. Stücks betragen 215 €.",
+      "Die Durchschnittskosten bei 11 Stück betragen 15 €.",
+      "Die Durchschnittskosten bei 10 Stück betragen 15 €.",
+      "Die Fixkosten betragen 15 €.",
+      "Die Grenzkosten des 11. Stücks betragen 15 €."
+     ],
+     "a": 4,
+     "e": "Grenzkosten sind die zusätzlichen Kosten einer weiteren Einheit: 215 € − 200 € = 15 €. Die Durchschnittskosten betragen bei 10 Stück 200 : 10 = 20 € und bei 11 Stück 215 : 11 ≈ 19,55 €. Die Fixkosten lassen sich aus zwei Punkten allein nicht sicher bestimmen. Grenzkosten und Durchschnittskosten werden in Prüfungen häufig vertauscht.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Geistes-, Kultur- und Sozialwissenschaften – Text: „Lange galt die Stadt als Ort der Anonymität, an dem soziale Bindungen zerfallen. Neuere Studien zeigen jedoch, dass Stadtbewohner ihre Beziehungen nicht verlieren, sondern anders organisieren: weniger über die Nachbarschaft, mehr über Interessen, Arbeit und digitale Netzwerke.“ Welche Aussage gibt den Kern des Textes am besten wieder?",
+     "o": [
+      "Stadtbewohner haben keine sozialen Bindungen mehr.",
+      "Nachbarschaft ist in Städten wichtiger als früher.",
+      "Digitale Netzwerke zerstören soziale Beziehungen.",
+      "Städtische Beziehungen verschwinden nicht, sondern verändern ihre Grundlage.",
+      "Neuere Studien bestätigen die These von der anonymen Stadt."
+     ],
+     "a": 3,
+     "e": "Der Text stellt eine ältere These (Zerfall der Bindungen) einer neueren Sicht gegenüber: Beziehungen werden „anders organisiert“, nicht verloren. Die Aussage „keine sozialen Bindungen mehr“ gibt nur die alte These wieder, die der Text zurückweist. Laut Text verliert die Nachbarschaft eher an Bedeutung. Digitale Netzwerke werden als neue Grundlage genannt, nicht als Zerstörer. Signalwort für die Wende ist „jedoch“.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Geistes-, Kultur- und Sozialwissenschaften – In einer erfundenen Sprache gilt: „kalu“ = Haus, „kalumi“ = Häuser, „tenu“ = Baum. Wie heißt „Bäume“?",
+     "o": [
+      "mitenu",
+      "tenuka",
+      "tenu mi",
+      "tenumi",
+      "kalutenu"
+     ],
+     "a": 3,
+     "e": "Aus „kalu“ (Haus) und „kalumi“ (Häuser) lässt sich ableiten, dass der Plural durch die Endung „-mi“ gebildet wird. Angewendet auf „tenu“ ergibt sich „tenumi“. „Mitenu“ setzt die Endung fälschlich als Präfix, „tenu mi“ schreibt sie als eigenes Wort. „Kalutenu“ kombiniert zwei Stämme. Solche Aufgaben prüfen, ob man Sprachstrukturen aus wenigen Beispielen erkennen kann.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Geistes-, Kultur- und Sozialwissenschaften – In einer erfundenen Sprache bedeutet „pa sori“ = ich sehe, „pa sorite“ = ich sah, „ki sori“ = du siehst, „pa na sori“ = ich sehe nicht. Wie heißt „du sahst nicht“?",
+     "o": [
+      "ki sorite na",
+      "na ki sorite",
+      "ki na sorite",
+      "ki na sori",
+      "pa na sorite"
+     ],
+     "a": 2,
+     "e": "Die Strukturen lauten: Personalwort am Anfang (pa = ich, ki = du), Vergangenheit durch die Endung „-te“ am Verb, Verneinung durch „na“ zwischen Personalwort und Verb. Also: ki + na + sorite = „ki na sorite“. „Ki na sori“ fehlt die Vergangenheitsendung, „pa na sorite“ bedeutet „ich sah nicht“. In den anderen Optionen steht „na“ an der falschen Stelle.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Geistes-, Kultur- und Sozialwissenschaften – In einem Diagramm bedeutet ein Pfeil X → Y „X ist Elternteil von Y“ und X = Y „X ist mit Y verheiratet“. Gegeben: A → B, B → C, D = A, B → E. Welche Aussage folgt sicher?",
+     "o": [
+      "D ist leiblicher Elternteil von B.",
+      "C und E sind Cousins.",
+      "B ist mit D verheiratet.",
+      "E ist Elternteil von C.",
+      "A ist Großelternteil von C und E."
+     ],
+     "a": 4,
+     "e": "A ist Elternteil von B, und B ist Elternteil von C und E – also ist A Großelternteil von C und E. C und E haben denselben Elternteil B und sind daher Geschwister (mindestens Halbgeschwister), keine Cousins. D ist mit A verheiratet; ob D leiblicher Elternteil von B ist, geht aus dem Diagramm nicht hervor. Mit D verheiratet ist A, nicht B. Zwischen C und E besteht kein Pfeil.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Geistes-, Kultur- und Sozialwissenschaften – Eine Umfrage zeigt: In Stadtteilen mit mehr Bibliotheken leben im Durchschnitt Menschen mit höheren Bildungsabschlüssen. Welche Schlussfolgerung ist methodisch am besten begründet?",
+     "o": [
+      "Bibliotheken verursachen höhere Bildungsabschlüsse.",
+      "Menschen mit hoher Bildung bauen Bibliotheken.",
+      "Mehr Bibliotheken senken das Bildungsniveau.",
+      "Die Umfrage beweist, dass Bildung erblich ist.",
+      "Es gibt einen Zusammenhang; ob Bibliotheken die Ursache sind, lässt sich daraus nicht ableiten."
+     ],
+     "a": 4,
+     "e": "Die Daten zeigen eine Korrelation, also ein gemeinsames Auftreten zweier Merkmale. Daraus folgt keine Kausalität: Es könnte eine dritte Ursache geben (z. B. Einkommen oder Stadtplanung), oder die Richtung des Zusammenhangs könnte umgekehrt sein. Die Behauptungen, Bibliotheken verursachten Bildung oder Gebildete bauten Bibliotheken, gehen über die Daten hinaus. Dass Bibliotheken das Bildungsniveau senken, widerspricht den Daten.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Geistes-, Kultur- und Sozialwissenschaften – Text: „Zwar wird oft behauptet, Übersetzungen könnten den Stil eines Gedichts nie bewahren. Doch gerade gelungene Übersetzungen zeigen, dass Rhythmus und Klang mit anderen sprachlichen Mitteln nachgebildet werden können.“ Welche Funktion hat der erste Satz?",
+     "o": [
+      "Er nennt eine Gegenposition, die anschließend eingeschränkt wird.",
+      "Er formuliert die Hauptthese des Autors.",
+      "Er liefert einen empirischen Beleg.",
+      "Er fasst das Ergebnis des Textes zusammen.",
+      "Er definiert den Begriff „Übersetzung“."
+     ],
+     "a": 0,
+     "e": "Die Konstruktion „Zwar … Doch …“ kündigt eine Einräumung an: Der erste Satz gibt eine verbreitete Meinung wieder, die der Autor im zweiten Satz relativiert. Die Hauptthese des Autors steht also im zweiten Satz. Ein empirischer Beleg oder eine Definition fehlt, und eine Zusammenfassung stünde am Ende. Konnektoren wie „zwar – aber/doch“, „einerseits – andererseits“ zeigen die Textstruktur.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Geistes-, Kultur- und Sozialwissenschaften – In einer erfundenen Sprache gilt: „miro tal“ = großer Fluss, „miro sen“ = kleiner Fluss, „doka tal“ = großer Berg, „doka tal-u“ = auf dem großen Berg. Wie heißt „auf dem kleinen Fluss“?",
+     "o": [
+      "sen miro-u",
+      "miro sen-u",
+      "miro-u sen",
+      "u miro sen",
+      "miro tal-u"
+     ],
+     "a": 1,
+     "e": "Die Beispiele zeigen: Das Substantiv steht vorn, das Adjektiv folgt (miro sen = kleiner Fluss). Die Ortsangabe „auf“ wird durch die Endung „-u“ am Ende der ganzen Wortgruppe ausgedrückt (doka tal-u). Also: „miro sen-u“. „Miro tal-u“ bedeutet „auf dem großen Fluss“. In den übrigen Optionen stehen Adjektiv oder Endung an der falschen Stelle.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Gegeben ist der Pseudocode: x ← 3; wiederhole 4-mal: x ← x · 2. Welchen Wert hat x danach?",
+     "o": [
+      "24",
+      "11",
+      "96",
+      "48",
+      "12"
+     ],
+     "a": 3,
+     "e": "Die Schleife verdoppelt x viermal: 3 → 6 → 12 → 24 → 48. Allgemein: x = 3 · 2⁴ = 48. 24 entsteht, wenn man nur dreimal verdoppelt, 96 bei fünf Durchläufen. 11 addiert 4 · 2 zu 3 und verwechselt Multiplikation mit Addition, 12 rechnet 3 · 4. Bei Schleifen hilft eine kleine Tabelle mit dem Wert nach jedem Durchlauf.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Die Dualzahl 1011 soll in eine Dezimalzahl umgerechnet werden. Welches Ergebnis ist richtig?",
+     "o": [
+      "11",
+      "13",
+      "1011",
+      "7",
+      "9"
+     ],
+     "a": 0,
+     "e": "Die Stellen einer Dualzahl haben von rechts nach links die Werte 1, 2, 4, 8. 1011 bedeutet also 1 · 8 + 0 · 4 + 1 · 2 + 1 · 1 = 11. 13 wäre 1101 (8 + 4 + 1), 9 wäre 1001, 7 wäre 0111. Wer 1011 als Dezimalzahl liest, verwechselt die Zahlensysteme. Das Stellenwertprinzip ist dasselbe wie im Zehnersystem, nur mit Zweierpotenzen.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Für eine logische Schaltung gilt Y = A UND (NICHT B). Welche Eingangskombination ergibt Y = 1?",
+     "o": [
+      "A = 1, B = 1",
+      "A = 1, B = 0",
+      "A = 0, B = 0",
+      "A = 0, B = 1",
+      "Keine Kombination ergibt Y = 1."
+     ],
+     "a": 1,
+     "e": "Y ist nur dann 1, wenn A = 1 ist und gleichzeitig NICHT B = 1, also B = 0. Bei A = 1, B = 1 ist NICHT B = 0, und die UND-Verknüpfung ergibt 0. Ist A = 0, ist das Ergebnis der UND-Verknüpfung immer 0, unabhängig von B. Es gibt also genau eine passende Kombination. Eine Wahrheitstabelle mit vier Zeilen löst solche Aufgaben sicher.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Eine Bakterienkultur verdoppelt sich unter Laborbedingungen alle 20 Minuten. Zu Beginn sind 500 Bakterien vorhanden. Wie viele sind es nach 2 Stunden?",
+     "o": [
+      "3 000",
+      "6 000",
+      "64 000",
+      "16 000",
+      "32 000"
+     ],
+     "a": 4,
+     "e": "2 Stunden = 120 Minuten = 6 Verdopplungszeiten. Anzahl: 500 · 2⁶ = 500 · 64 = 32 000. 3 000 (500 · 6) und 6 000 setzen lineares statt exponentielles Wachstum voraus. 64 000 entspricht sieben Verdopplungen, 16 000 fünf. Bei Wachstumsaufgaben zuerst die Zahl der Verdopplungen bestimmen, dann potenzieren.",
+     "l": 2
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Wasser hat eine molare Masse von 18 g/mol. Welche Stoffmenge entspricht 4,5 g Wasser?",
+     "o": [
+      "4 mol",
+      "0,5 mol",
+      "81 mol",
+      "0,25 mol",
+      "2,5 mol"
+     ],
+     "a": 3,
+     "e": "Stoffmenge n = Masse : molare Masse = 4,5 g : 18 g/mol = 0,25 mol. 81 mol entsteht durch Multiplikation statt Division (4,5 · 18). 4 mol ist der Kehrwert (18 : 4,5). 0,5 mol wäre 9 g. Prüfen Sie die Einheiten: g geteilt durch g/mol ergibt mol – so erkennt man die richtige Rechenoperation.",
+     "l": 1
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Gegeben ist der Pseudocode: s ← 0; für i von 1 bis 5: wenn i ungerade, dann s ← s + i, sonst s ← s − i. Welchen Wert hat s am Ende?",
+     "o": [
+      "15",
+      "9",
+      "3",
+      "−3",
+      "6"
+     ],
+     "a": 2,
+     "e": "Durchlauf: i = 1 (ungerade) → s = 1; i = 2 → s = −1; i = 3 → s = 2; i = 4 → s = −2; i = 5 → s = 3. Kurz: 1 − 2 + 3 − 4 + 5 = 3. 15 ist die Summe 1 bis 5 ohne Vorzeichenwechsel, 9 die Summe der ungeraden Zahlen allein, 6 die Summe der geraden Zahlen. Eine Wertetabelle verhindert Vorzeichenfehler.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Eine Folge ist rekursiv definiert: f(1) = 1 und f(n) = f(n − 1) + 2·n für n ≥ 2. Welchen Wert hat f(4)?",
+     "o": [
+      "13",
+      "20",
+      "19",
+      "9",
+      "27"
+     ],
+     "a": 2,
+     "e": "Schrittweise: f(2) = 1 + 2·2 = 5; f(3) = 5 + 2·3 = 11; f(4) = 11 + 2·4 = 19. 13 entsteht, wenn man im letzten Schritt nur 2 statt 2·n addiert (11 + 2). 20 ist die Summe 2 + 4 + 6 + 8 ohne f(1) = 1, 9 wäre 1 + 2·4. Rekursive Definitionen löst man Schritt für Schritt von unten nach oben.",
+     "l": 3
+    },
+    {
+     "q": "Fachmodul Mathematik, Informatik, Naturwissenschaften – Ein Messdiagramm zeigt: Die Reaktionsgeschwindigkeit eines Enzyms steigt von 10 °C bis 37 °C an und fällt danach steil ab; bei 60 °C ist kaum noch Aktivität messbar. Welche Interpretation ist am besten begründet?",
+     "o": [
+      "Das Enzym hat ein Temperaturoptimum um 37 °C; bei hohen Temperaturen verliert es seine Funktion.",
+      "Das Enzym arbeitet umso schneller, je höher die Temperatur ist.",
+      "Die Temperatur hat keinen Einfluss auf die Reaktionsgeschwindigkeit.",
+      "Das Enzym ist bei 10 °C am aktivsten.",
+      "Bei 60 °C ist das Enzym doppelt so aktiv wie bei 30 °C."
+     ],
+     "a": 0,
+     "e": "Der beschriebene Verlauf hat ein Maximum bei etwa 37 °C: Bis dahin steigt die Geschwindigkeit, danach fällt sie stark ab. Das passt zum Konzept des Temperaturoptimums; bei hohen Temperaturen werden viele Enzyme denaturiert. „Je höher, desto schneller“ gilt nur bis zum Optimum. Die anderen Aussagen widersprechen dem Diagramm direkt. Bei Grafikaufgaben zuerst Achsen, Maximum und Trend beschreiben.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

@@ -124,6 +124,35 @@ import 'tatoeba_por.g.dart';
 import 'tatoeba_rus.g.dart';
 import 'tatoeba_spa.g.dart';
 import 'toefl.g.dart';
+import 'u_ap.g.dart';
+import 'u_ar_lugha.g.dart';
+import 'u_ar_qudrat.g.dart';
+import 'u_ar_sci.g.dart';
+import 'u_az.g.dart';
+import 'u_br_enem.g.dart';
+import 'u_br_oab.g.dart';
+import 'u_de_einb.g.dart';
+import 'u_de_fs.g.dart';
+import 'u_es_exani.g.dart';
+import 'u_es_saber.g.dart';
+import 'u_fr_brevet.g.dart';
+import 'u_fr_code.g.dart';
+import 'u_id_cpns.g.dart';
+import 'u_id_utbk.g.dart';
+import 'u_in_biology.g.dart';
+import 'u_in_chemistry.g.dart';
+import 'u_in_gate.g.dart';
+import 'u_in_gs.g.dart';
+import 'u_in_math.g.dart';
+import 'u_in_physics.g.dart';
+import 'u_it.g.dart';
+import 'u_ja.g.dart';
+import 'u_ko.g.dart';
+import 'u_lsat.g.dart';
+import 'u_mcat.g.dart';
+import 'u_ru.g.dart';
+import 'u_testas.g.dart';
+import 'u_zh.g.dart';
 import 'ukraynaca.g.dart';
 import 'us_civics.g.dart';
 
@@ -253,6 +282,35 @@ const allSubjects = <Subject>[
   subject_tatoeba_rus,
   subject_tatoeba_spa,
   subject_toefl,
+  subject_u_ap,
+  subject_u_ar_lugha,
+  subject_u_ar_qudrat,
+  subject_u_ar_sci,
+  subject_u_az,
+  subject_u_br_enem,
+  subject_u_br_oab,
+  subject_u_de_einb,
+  subject_u_de_fs,
+  subject_u_es_exani,
+  subject_u_es_saber,
+  subject_u_fr_brevet,
+  subject_u_fr_code,
+  subject_u_id_cpns,
+  subject_u_id_utbk,
+  subject_u_in_biology,
+  subject_u_in_chemistry,
+  subject_u_in_gate,
+  subject_u_in_gs,
+  subject_u_in_math,
+  subject_u_in_physics,
+  subject_u_it,
+  subject_u_ja,
+  subject_u_ko,
+  subject_u_lsat,
+  subject_u_mcat,
+  subject_u_ru,
+  subject_u_testas,
+  subject_u_zh,
   subject_ukraynaca,
   subject_us_civics,
 ];

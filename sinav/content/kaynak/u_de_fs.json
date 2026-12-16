@@ -1,0 +1,1558 @@
+{
+ "id": "u_de_fs",
+ "name": "Führerschein Klasse B – Theorie",
+ "color": "0xFF7A5C14",
+ "topics": [
+  {
+   "id": "ude_fs_regeln",
+   "title": "Verkehrsregeln: Vorfahrt, Abstand, Geschwindigkeit, Überholen, Halten und Parken",
+   "minutes": 8,
+   "summary": [
+    [
+     "Grundregel § 1",
+     "Ständige Vorsicht und gegenseitige Rücksicht; niemand darf mehr als unvermeidbar geschädigt, gefährdet, behindert oder belästigt werden. Diese Regel steht über allem und erklärt viele Einzelvorschriften."
+    ],
+    [
+     "Vorfahrt",
+     "Ohne Zeichen gilt 'rechts vor links' (§ 8). Keine Vorfahrt hat, wer aus Feld- und Waldwegen kommt. Linksabbieger lassen den Gegenverkehr durch, Abbieger achten auf Radfahrer und Fußgänger (§ 9). Im Kreisverkehr (Zeichen 215) hat der Kreis Vorfahrt; beim Einfahren nicht blinken (§ 9a)."
+    ],
+    [
+     "Geschwindigkeit",
+     "Angepasst fahren (§ 3 Abs. 1). Innerorts 50 km/h, außerorts 100 km/h für Pkw, mit Anhänger 80 km/h; Autobahn Richtgeschwindigkeit 130 km/h. Bei Sichtweite unter 50 m höchstens 50 km/h."
+    ],
+    [
+     "Abstand",
+     "So viel Abstand, dass man auch bei plötzlichem Bremsen halten kann (§ 4). Faustregel 'halber Tacho' bzw. zwei Sekunden; bei Nässe und Glätte mehr."
+    ],
+    [
+     "Überholen",
+     "Links überholen; verboten bei unklarer Verkehrslage (§ 5 Abs. 3). Seitenabstand zu Radfahrern und Fußgängern innerorts mindestens 1,5 m, außerorts 2 m. Wer überholt wird, darf nicht beschleunigen. Rechts überholt werden Linksabbieger und Schienenfahrzeuge."
+    ],
+    [
+     "Autobahn und Stau",
+     "Rechtsfahrgebot (§ 2 Abs. 2); Rettungsgasse zwischen dem linken und dem daneben liegenden Streifen (§ 11 Abs. 2); Reißverschluss unmittelbar vor der Engstelle (§ 7 Abs. 4); im Stau links rechts nur geringfügig schneller (§ 7 Abs. 2a)."
+    ],
+    [
+     "Halten und Parken",
+     "Parken = Fahrzeug verlassen oder länger als drei Minuten halten (§ 12 Abs. 2). Haltverbot u. a. an engen Stellen, scharfen Kurven, Bahnübergängen, Feuerwehrzufahrten. Parkverbot u. a. 5 m vor und hinter Kreuzungen (bei baulichem Radweg 8 m davor), vor Ein- und Ausfahrten und Bordsteinabsenkungen."
+    ],
+    [
+     "Sonderrechte und Busse",
+     "Blaulicht und Einsatzhorn: sofort freie Bahn schaffen (§ 38). Busse mit Warnblinklicht an Haltestellen nur mit Schrittgeschwindigkeit passieren (§ 20). Zebrastreifen: Fußgängern das Überqueren ermöglichen, nicht überholen (§ 26)."
+    ],
+    [
+     "Insassen und Geräte",
+     "Gurtpflicht für alle, Kindersitz bis 12 Jahre bzw. 150 cm (§ 21 Abs. 1a). Handy nur, wenn es nicht in der Hand gehalten wird (§ 23 Abs. 1a)."
+    ]
+   ],
+   "mustKnow": [
+    "Rechts vor links, wenn nichts anderes geregelt ist (§ 8 StVO).",
+    "Linksabbieger lassen Gegenverkehr durch; Abbieger achten auf Radfahrer und Fußgänger (§ 9).",
+    "Kreisverkehr: Einfahren ohne Blinken, Ausfahren mit Blinken (§ 9a).",
+    "Innerorts 50, außerorts 100, mit Anhänger 80 km/h; Autobahn-Richtgeschwindigkeit 130 km/h.",
+    "Sichtweite unter 50 m: höchstens 50 km/h; Nebelschlussleuchte erst dann.",
+    "Abstand: halber Tacho / zwei Sekunden.",
+    "Überholabstand zu Radfahrern: innerorts 1,5 m, außerorts 2 m (§ 5 Abs. 4).",
+    "Rettungsgasse zwischen äußerst linkem und rechts daneben liegendem Streifen (§ 11 Abs. 2).",
+    "Parken = länger als drei Minuten halten oder Fahrzeug verlassen (§ 12 Abs. 2).",
+    "Parkverbot 5 m vor/hinter Kreuzungen, mit baulichem Radweg 8 m davor (§ 12 Abs. 3)."
+   ],
+   "haps": [
+    {
+     "f": "Wo wird die Rettungsgasse gebildet?",
+     "b": "Zwischen äußerst linkem und dem rechts daneben liegenden Fahrstreifen (§ 11 Abs. 2 StVO)",
+     "hot": true
+    },
+    {
+     "f": "Überholabstand Radfahrer?",
+     "b": "Innerorts mind. 1,5 m, außerorts mind. 2 m (§ 5 Abs. 4 StVO)",
+     "hot": true
+    },
+    {
+     "f": "Wann parkt man?",
+     "b": "Wer das Fahrzeug verlässt oder länger als 3 Minuten hält (§ 12 Abs. 2)"
+    },
+    {
+     "f": "Sichtweite unter 50 m?",
+     "b": "Höchstens 50 km/h; Nebelschlussleuchte erlaubt"
+    },
+    {
+     "f": "Kreisverkehr blinken?",
+     "b": "Beim Einfahren nicht, beim Ausfahren ja (§ 9a)"
+    },
+    {
+     "f": "Faustformel Abstand?",
+     "b": "Halber Tacho in Metern ≈ zwei Sekunden"
+    }
+   ],
+   "questions": [
+    {
+     "q": "An einer Kreuzung ohne Verkehrszeichen und ohne Ampel treffen Sie auf ein Fahrzeug, das von rechts kommt. Was gilt?",
+     "o": [
+      "Sie haben Vorfahrt, weil Sie schneller sind.",
+      "Wer zuerst hupt, hat Vorfahrt.",
+      "Das Fahrzeug von rechts hat Vorfahrt ('rechts vor links').",
+      "Das größere Fahrzeug hat Vorfahrt.",
+      "Wer geradeaus fährt, hat immer Vorfahrt."
+     ],
+     "a": 2,
+     "e": "Nach § 8 Abs. 1 StVO hat an Kreuzungen und Einmündungen Vorfahrt, wer von rechts kommt – sofern keine Verkehrszeichen oder Ampeln etwas anderes regeln. Geschwindigkeit, Fahrzeuggröße, Hupen oder die Fahrtrichtung spielen dafür keine Rolle. Ausnahmen: Wer aus Feld- oder Waldwegen kommt, hat gegenüber der durchgehenden Straße keine Vorfahrt.",
+     "l": 1,
+     "k": "StVO § 8 Abs. 1"
+    },
+    {
+     "q": "Sie kommen aus einem Feldweg auf eine asphaltierte Landstraße. Von links nähert sich ein Pkw. Was gilt?",
+     "o": [
+      "Sie müssen dem Pkw Vorfahrt gewähren, weil Sie aus einem Feldweg kommen.",
+      "Sie haben Vorfahrt, weil der Pkw von links kommt.",
+      "Beide müssen anhalten und sich verständigen.",
+      "Der Pkw muss warten, weil Sie zuerst da waren.",
+      "Es gilt das Reißverschlussverfahren."
+     ],
+     "a": 0,
+     "e": "§ 8 Abs. 1 Satz 2 Nr. 2 StVO: Die Regel 'rechts vor links' gilt nicht für Fahrzeuge, die aus einem Feld- oder Waldweg auf eine andere Straße kommen. Sie müssen den Verkehr auf der Straße durchlassen – gleich, ob er von rechts oder links kommt. Das Reißverschlussverfahren betrifft endende Fahrstreifen, nicht Einmündungen.",
+     "l": 2,
+     "k": "StVO § 8 Abs. 1 Satz 2"
+    },
+    {
+     "q": "Sie möchten an einer Kreuzung links abbiegen. Ihnen kommt ein Fahrzeug entgegen, das geradeaus fahren will. Wer muss warten?",
+     "o": [
+      "das entgegenkommende Fahrzeug",
+      "niemand, beide dürfen gleichzeitig fahren",
+      "wer langsamer ist",
+      "Sie als Linksabbieger",
+      "wer zuletzt geblinkt hat"
+     ],
+     "a": 3,
+     "e": "Nach § 9 Abs. 3 StVO muss, wer abbiegen will, entgegenkommende Fahrzeuge durchfahren lassen. Der Linksabbieger wartet also im Kreuzungsbereich, bis der Gegenverkehr vorbei ist. Das gilt auch dann, wenn der Linksabbieger auf einer Vorfahrtstraße fährt, denn es geht hier nicht um Vorfahrt, sondern um Vorrang des Gegenverkehrs.",
+     "l": 1,
+     "k": "StVO § 9 Abs. 3"
+    },
+    {
+     "q": "Sie biegen rechts ab. Ein Radfahrer fährt rechts neben Ihnen auf dem Radweg geradeaus. Wie verhalten Sie sich?",
+     "o": [
+      "Sie biegen zügig ab, weil Sie geblinkt haben.",
+      "Sie überholen den Radfahrer kurz vor der Kreuzung.",
+      "Sie hupen, damit der Radfahrer bremst.",
+      "Der Radfahrer muss warten, weil Fahrräder keine Vorfahrt haben.",
+      "Sie lassen den Radfahrer zuerst geradeaus fahren und achten besonders auf den toten Winkel."
+     ],
+     "a": 4,
+     "e": "Wer abbiegt, muss auch Radfahrer und Fußgänger, die in gleicher Richtung geradeaus fahren oder gehen, durchlassen (§ 9 Abs. 3 StVO). Rechtsabbiegeunfälle mit Radfahrern im toten Winkel sind besonders schwer. Deshalb: Schulterblick, Spiegel, langsam abbiegen. Kurz vor dem Abbiegen zu überholen ist gefährlich und regelwidrig.",
+     "l": 1,
+     "k": "StVO § 9 Abs. 3"
+    },
+    {
+     "q": "Sie fahren in einen Kreisverkehr mit dem Zeichen 215 ein. Welche Aussage ist richtig?",
+     "o": [
+      "Beim Einfahren müssen Sie rechts blinken.",
+      "Beim Einfahren dürfen Sie nicht blinken, beim Ausfahren müssen Sie blinken; der Verkehr im Kreis hat Vorfahrt.",
+      "Sie haben beim Einfahren Vorfahrt vor dem Verkehr im Kreis.",
+      "Sie dürfen auf der Kreisfahrbahn halten, um sich zu orientieren.",
+      "Sie dürfen den Kreis entgegen dem Uhrzeigersinn verlassen, indem Sie links abbiegen."
+     ],
+     "a": 1,
+     "e": "§ 9a Abs. 1 StVO: Im Kreisverkehr mit Zeichen 215 hat der Verkehr auf der Kreisfahrbahn Vorfahrt (an der Einfahrt steht Zeichen 205). Beim Einfahren ist das Blinken unzulässig, beim Ausfahren muss geblinkt werden. Auf der Kreisfahrbahn darf nicht gehalten werden. Gefahren wird immer rechts herum, also gegen den Uhrzeigersinn um die Mittelinsel.",
+     "l": 3,
+     "k": "StVO § 9a Abs. 1"
+    },
+    {
+     "q": "Wie hoch ist die zulässige Höchstgeschwindigkeit für Pkw innerhalb geschlossener Ortschaften, wenn keine Verkehrszeichen etwas anderes anordnen?",
+     "o": [
+      "30 km/h",
+      "40 km/h",
+      "70 km/h",
+      "60 km/h",
+      "50 km/h"
+     ],
+     "a": 4,
+     "e": "§ 3 Abs. 3 Nr. 1 StVO: Innerorts gilt für alle Kraftfahrzeuge 50 km/h. Tempo 30 gilt nur, wo es angeordnet ist, z. B. durch Zeichen 274 oder in Tempo-30-Zonen (Zeichen 274.1). Die geschlossene Ortschaft beginnt am Ortsschild (Zeichen 310) – nicht erst an den ersten Häusern.",
+     "l": 1,
+     "k": "StVO § 3 Abs. 3 Nr. 1"
+    },
+    {
+     "q": "Welche Höchstgeschwindigkeit gilt für einen Pkw ohne Anhänger auf einer Landstraße außerhalb geschlossener Ortschaften (keine Autobahn, keine Verkehrszeichen)?",
+     "o": [
+      "80 km/h",
+      "100 km/h",
+      "90 km/h",
+      "120 km/h",
+      "130 km/h"
+     ],
+     "a": 1,
+     "e": "§ 3 Abs. 3 Nr. 2 Buchst. c StVO: Außerorts gilt für Pkw und andere Kraftfahrzeuge bis 3,5 t eine Höchstgeschwindigkeit von 100 km/h. Für Pkw mit Anhänger gelten 80 km/h. 130 km/h ist die Richtgeschwindigkeit auf Autobahnen und Kraftfahrstraßen mit baulich getrennten Fahrbahnen – keine Höchstgeschwindigkeit für Landstraßen.",
+     "l": 1,
+     "k": "StVO § 3 Abs. 3 Nr. 2"
+    },
+    {
+     "q": "Was bedeutet die 'Richtgeschwindigkeit' von 130 km/h auf Autobahnen?",
+     "o": [
+      "Sie ist eine verbindliche Höchstgeschwindigkeit; jede Überschreitung kostet ein Bußgeld.",
+      "Sie gilt nur nachts.",
+      "Sie ist eine Empfehlung; wer schneller fährt, kann bei einem Unfall leichter (mit)haften.",
+      "Sie ist die Mindestgeschwindigkeit auf der Autobahn.",
+      "Sie gilt nur für Lkw."
+     ],
+     "a": 2,
+     "e": "Nach der Autobahn-Richtgeschwindigkeits-Verordnung wird empfohlen, auch bei günstigen Bedingungen nicht schneller als 130 km/h zu fahren. Es ist keine Pflicht. Wer jedoch schneller fährt und in einen Unfall verwickelt wird, kann sich nach der Rechtsprechung oft nicht auf ein unabwendbares Ereignis berufen und haftet mit. Angeordnete Tempolimits (Zeichen 274) gehen immer vor.",
+     "l": 2,
+     "k": "Autobahn-Richtgeschwindigkeits-Verordnung"
+    },
+    {
+     "q": "Bei Nebel beträgt die Sichtweite weniger als 50 m. Wie schnell dürfen Sie höchstens fahren?",
+     "o": [
+      "50 km/h",
+      "30 km/h",
+      "70 km/h",
+      "80 km/h",
+      "so schnell, wie die Nebelschlussleuchte erlaubt"
+     ],
+     "a": 0,
+     "e": "§ 3 Abs. 1 StVO: Beträgt die Sichtweite durch Nebel, Schneefall oder Regen weniger als 50 m, darf man nicht schneller als 50 km/h fahren, wenn nicht eine geringere Geschwindigkeit nötig ist. Erst dann darf auch die Nebelschlussleuchte eingeschaltet werden (§ 17 Abs. 3). Orientierung: Leitpfosten stehen außerorts in der Regel im Abstand von 50 m.",
+     "l": 3,
+     "k": "StVO § 3 Abs. 1; § 17 Abs. 3"
+    },
+    {
+     "q": "Welche Grundregel gilt nach § 3 StVO für die Geschwindigkeit, unabhängig von Schildern?",
+     "o": [
+      "Man darf immer so schnell fahren wie erlaubt.",
+      "Man darf das Tempolimit um 10 % überschreiten.",
+      "Man muss immer mindestens 50 km/h fahren.",
+      "Man darf nur so schnell fahren, dass man das Fahrzeug ständig beherrscht und innerhalb der übersehbaren Strecke anhalten kann.",
+      "Die Geschwindigkeit hängt nur vom Fahrzeugtyp ab."
+     ],
+     "a": 3,
+     "e": "§ 3 Abs. 1 StVO verlangt, die Geschwindigkeit an Straßen-, Verkehrs-, Sicht- und Wetterverhältnisse sowie an die eigenen Fähigkeiten und das Fahrzeug anzupassen. Man muss innerhalb der übersehbaren Strecke halten können. Ein Tempolimit ist nur die Obergrenze, kein Anspruch. Eine Toleranz von 10 % gibt es nicht als Erlaubnis; Messtoleranzen werden nur bei der Auswertung abgezogen.",
+     "l": 2,
+     "k": "StVO § 3 Abs. 1"
+    },
+    {
+     "q": "Welcher Sicherheitsabstand zum vorausfahrenden Fahrzeug wird außerorts bei normalen Bedingungen als Faustregel empfohlen?",
+     "o": [
+      "eine Fahrzeuglänge",
+      "'halber Tacho' in Metern, also etwa die Strecke von zwei Sekunden",
+      "5 Meter bei jeder Geschwindigkeit",
+      "so nah, dass man das Kennzeichen nicht mehr sieht",
+      "der volle Tachowert in Zentimetern"
+     ],
+     "a": 1,
+     "e": "§ 4 Abs. 1 StVO verlangt einen Abstand, der auch bei plötzlichem Bremsen des Vordermanns ein Anhalten ermöglicht. Faustregel: halber Tacho in Metern (bei 100 km/h also 50 m), das entspricht etwa zwei Sekunden Fahrzeit. Bei Nässe, Glätte oder schlechter Sicht muss der Abstand größer sein. Bußgelder drohen u. a., wenn weniger als 'ein Viertel Tacho' eingehalten wird.",
+     "l": 2,
+     "k": "StVO § 4 Abs. 1"
+    },
+    {
+     "q": "Wann ist das Überholen verboten?",
+     "o": [
+      "nachts",
+      "auf der Autobahn",
+      "bei unklarer Verkehrslage",
+      "bei Tempo 100",
+      "wenn man blinkt"
+     ],
+     "a": 2,
+     "e": "§ 5 Abs. 3 Nr. 1 StVO: Überholen ist unzulässig bei unklarer Verkehrslage – etwa wenn man nicht erkennen kann, ob der Vorausfahrende abbiegen will, oder wenn die Gegenfahrbahn nicht ausreichend einsehbar ist. Außerdem verbieten Zeichen 276/277 das Überholen. Auf Autobahnen, nachts oder bei Tempo 100 ist Überholen grundsätzlich erlaubt, wenn alle Voraussetzungen erfüllt sind.",
+     "l": 1,
+     "k": "StVO § 5 Abs. 3"
+    },
+    {
+     "q": "Welchen seitlichen Mindestabstand müssen Sie mit einem Pkw beim Überholen eines Radfahrers innerorts einhalten?",
+     "o": [
+      "1,5 m",
+      "1 m",
+      "50 cm",
+      "2 m",
+      "3 m"
+     ],
+     "a": 0,
+     "e": "§ 5 Abs. 4 Satz 3 StVO (seit 2020): Beim Überholen von Fußgängern, Radfahrern und Elektrokleinstfahrzeugen mit Kraftfahrzeugen beträgt der Seitenabstand innerorts mindestens 1,5 m, außerorts mindestens 2 m. Ist das wegen Gegenverkehr nicht möglich, muss man hinter dem Radfahrer bleiben. 1 m war früher eine Faustregel der Rechtsprechung, ist aber überholt.",
+     "l": 2,
+     "k": "StVO § 5 Abs. 4"
+    },
+    {
+     "q": "Sie werden auf einer Landstraße überholt. Was dürfen Sie NICHT tun?",
+     "o": [
+      "Ihre Geschwindigkeit beibehalten",
+      "etwas weiter rechts fahren",
+      "bei Bedarf leicht verlangsamen",
+      "Ihre Geschwindigkeit erhöhen",
+      "in den Spiegel schauen"
+     ],
+     "a": 3,
+     "e": "§ 5 Abs. 6 StVO: Wer überholt wird, darf seine Geschwindigkeit nicht erhöhen. Wer langsam fährt, muss sogar an geeigneter Stelle ermöglichen, dass Schnellere überholen können, notfalls durch Verlangsamen oder kurzes Anhalten. Rechts halten und Spiegel beobachten sind richtige Verhaltensweisen.",
+     "l": 1,
+     "k": "StVO § 5 Abs. 6"
+    },
+    {
+     "q": "Wann dürfen Sie ein Fahrzeug innerorts rechts überholen?",
+     "o": [
+      "nie",
+      "nur auf Busspuren",
+      "immer, wenn rechts Platz ist",
+      "nur Lkw",
+      "wenn sich das Fahrzeug zum Linksabbiegen eingeordnet und dies angekündigt hat"
+     ],
+     "a": 4,
+     "e": "Grundsätzlich wird links überholt (§ 5 Abs. 1 StVO). Ausnahme: Wer sich zum Linksabbiegen eingeordnet und dies angekündigt hat, ist rechts zu überholen (§ 5 Abs. 7). Auch Schienenfahrzeuge werden rechts überholt. Innerorts dürfen auf Fahrbahnen mit mehreren markierten Fahrstreifen in einer Richtung Fahrzeuge außerdem den Fahrstreifen frei wählen (§ 7 Abs. 3) – das ist kein Überholen im engeren Sinn.",
+     "l": 3,
+     "k": "StVO § 5 Abs. 1, 7; § 7 Abs. 3"
+    },
+    {
+     "q": "Auf der Autobahn stockt der Verkehr; die Fahrzeuge fahren nur noch Schrittgeschwindigkeit. Wo bilden Sie bei drei Fahrstreifen die Rettungsgasse?",
+     "o": [
+      "zwischen dem linken und dem mittleren Fahrstreifen",
+      "zwischen dem rechten und dem mittleren Fahrstreifen",
+      "auf dem Standstreifen",
+      "auf dem linken Fahrstreifen",
+      "Eine Rettungsgasse wird erst gebildet, wenn Einsatzfahrzeuge zu sehen sind."
+     ],
+     "a": 0,
+     "e": "§ 11 Abs. 2 StVO: Sobald Fahrzeuge auf Autobahnen oder Außerortsstraßen mit mindestens zwei Fahrstreifen je Richtung mit Schrittgeschwindigkeit fahren oder stehen, ist die Rettungsgasse zwischen dem äußerst linken und dem unmittelbar rechts daneben liegenden Fahrstreifen zu bilden. Linke Spur nach links, alle anderen nach rechts. Man wartet nicht, bis Blaulicht zu sehen ist.",
+     "l": 3,
+     "k": "StVO § 11 Abs. 2"
+    },
+    {
+     "q": "Ein Fahrstreifen endet, und der Verkehr ist dicht. Wie wird richtig eingefädelt?",
+     "o": [
+      "Fahrzeuge auf dem endenden Streifen wechseln möglichst früh.",
+      "Lkw fädeln vor Pkw ein.",
+      "Der durchgehende Streifen hat immer Vorrang, niemand lässt ein.",
+      "Wer schneller ist, darf zuerst.",
+      "Nach dem Reißverschlussverfahren: unmittelbar vor Beginn der Verengung abwechselnd je ein Fahrzeug."
+     ],
+     "a": 4,
+     "e": "§ 7 Abs. 4 StVO: Ist auf Straßen mit mehreren Fahrstreifen für eine Richtung das durchgehende Fahren auf einem Streifen nicht möglich, ist den Fahrzeugen auf dem anderen Streifen der Übergang unmittelbar vor Beginn der Verengung jeweils im Wechsel nach einem Fahrzeug zu ermöglichen. Frühes Wechseln verschenkt Platz und verlängert den Stau.",
+     "l": 2,
+     "k": "StVO § 7 Abs. 4"
+    },
+    {
+     "q": "Ab wann hält man nach der StVO nicht mehr, sondern 'parkt'?",
+     "o": [
+      "nach einer Minute",
+      "nach zehn Minuten",
+      "wenn man das Fahrzeug verlässt oder länger als drei Minuten hält",
+      "nur nachts",
+      "nur auf Parkplätzen"
+     ],
+     "a": 2,
+     "e": "§ 12 Abs. 2 StVO definiert: Wer sein Fahrzeug verlässt oder länger als drei Minuten hält, der parkt. Das ist wichtig für eingeschränkte Haltverbote (Zeichen 286), wo man bis zu drei Minuten halten darf, aber nicht parken. Ein- oder Aussteigenlassen sowie Be- oder Entladen sind auch länger erlaubt, solange zügig gearbeitet wird.",
+     "l": 1,
+     "k": "StVO § 12 Abs. 2"
+    },
+    {
+     "q": "Wie viele Meter vor und hinter Kreuzungen und Einmündungen ist das Parken mindestens unzulässig (gemessen von den Schnittpunkten der Fahrbahnkanten)?",
+     "o": [
+      "2 m",
+      "5 m",
+      "10 m",
+      "15 m",
+      "20 m"
+     ],
+     "a": 1,
+     "e": "§ 12 Abs. 3 Nr. 1 StVO: Parken ist unzulässig vor und hinter Kreuzungen und Einmündungen bis zu je 5 m von den Schnittpunkten der Fahrbahnkanten. Ist in Fahrtrichtung rechts neben der Fahrbahn ein Radweg baulich angelegt, gilt vor der Kreuzung oder Einmündung sogar bis zu 8 m – damit abbiegende Fahrer Radfahrer besser sehen.",
+     "l": 2,
+     "k": "StVO § 12 Abs. 3 Nr. 1"
+    },
+    {
+     "q": "An welcher Stelle ist schon das HALTEN (nicht nur das Parken) verboten?",
+     "o": [
+      "vor einer Grundstücksausfahrt",
+      "auf einem markierten Parkstreifen",
+      "vor einer Bordsteinabsenkung",
+      "auf einem Bahnübergang",
+      "am rechten Fahrbahnrand einer breiten Straße"
+     ],
+     "a": 3,
+     "e": "§ 12 Abs. 1 StVO nennt Orte mit Haltverbot: enge und unübersichtliche Straßenstellen, scharfe Kurven, Ein- und Ausfädelungsstreifen, Bahnübergänge sowie vor und in amtlich gekennzeichneten Feuerwehrzufahrten. Vor Grundstücksausfahrten und Bordsteinabsenkungen ist nur das Parken unzulässig (§ 12 Abs. 3), kurzes Halten also erlaubt. Prüfungsfalle: Halten und Parken unterscheiden.",
+     "l": 3,
+     "k": "StVO § 12 Abs. 1, 3"
+    },
+    {
+     "q": "Ein Linienbus hat an einer Haltestelle das Warnblinklicht eingeschaltet. Wie dürfen Sie rechts an ihm vorbeifahren?",
+     "o": [
+      "mit höchstens 30 km/h",
+      "nur mit Schrittgeschwindigkeit und so, dass Fahrgäste nicht gefährdet werden; notfalls warten",
+      "gar nicht, Sie müssen immer warten",
+      "mit normaler Geschwindigkeit, aber hupend",
+      "nur, wenn kein Kind zu sehen ist, mit 50 km/h"
+     ],
+     "a": 1,
+     "e": "§ 20 Abs. 4 StVO: An Omnibussen des Linienverkehrs und gekennzeichneten Schulbussen, die an Haltestellen mit eingeschaltetem Warnblinklicht halten, darf nur mit Schrittgeschwindigkeit und nur in einem Abstand vorbeigefahren werden, der eine Gefährdung von Fahrgästen ausschließt – auch im Gegenverkehr. Wenn nötig, muss man warten. Nähert sich ein Bus mit Warnblinklicht der Haltestelle, darf er nicht überholt werden.",
+     "l": 3,
+     "k": "StVO § 20 Abs. 3, 4"
+    },
+    {
+     "q": "Ein Polizeifahrzeug mit Blaulicht und Martinshorn nähert sich von hinten. Was müssen Sie tun?",
+     "o": [
+      "weiterfahren wie bisher",
+      "beschleunigen und vorausfahren",
+      "stark bremsen und mitten auf der Fahrbahn anhalten",
+      "sofort freie Bahn schaffen, z. B. rechts heranfahren",
+      "das Warnblinklicht einschalten und stehen bleiben, wo Sie sind"
+     ],
+     "a": 3,
+     "e": "§ 38 Abs. 1 StVO: Blaues Blinklicht zusammen mit dem Einsatzhorn ordnet an, dass alle anderen sofort freie Bahn zu schaffen haben. Man fährt vorsichtig nach rechts, verlangsamt oder hält an, ohne andere zu gefährden. Rote Ampeln darf man dafür nur mit größter Vorsicht und nur wenn unbedingt nötig überfahren; Bremsen mitten auf der Fahrbahn blockiert den Weg.",
+     "l": 1,
+     "k": "StVO § 38 Abs. 1"
+    },
+    {
+     "q": "Was gilt an einem Fußgängerüberweg (Zebrastreifen)?",
+     "o": [
+      "Fahrzeuge müssen Fußgängern, die den Überweg erkennbar benutzen wollen, das Überqueren ermöglichen und dürfen nur mit mäßiger Geschwindigkeit heranfahren.",
+      "Fußgänger müssen warten, bis kein Auto kommt.",
+      "Man darf Fußgänger auf dem Zebrastreifen überholen, wenn man schnell genug ist.",
+      "Zebrastreifen gelten nur tagsüber.",
+      "Radfahrer auf dem Zebrastreifen haben dieselben Rechte wie Fußgänger, auch wenn sie fahren."
+     ],
+     "a": 0,
+     "e": "§ 26 Abs. 1 StVO: An Fußgängerüberwegen haben Fahrzeuge (außer Schienenfahrzeugen) Fußgängern und Rollstuhlfahrern, die erkennbar den Überweg benutzen wollen, das Überqueren zu ermöglichen; sie dürfen nur mit mäßiger Geschwindigkeit heranfahren. An Überwegen darf nicht überholt werden (§ 26 Abs. 3). Radfahrer haben diesen Vorrang nur, wenn sie schieben.",
+     "l": 2,
+     "k": "StVO § 26"
+    },
+    {
+     "q": "Die Ampel zeigt Gelb, als Sie sich der Kreuzung nähern. Sie könnten ohne Gefahrbremsung noch anhalten. Was tun Sie?",
+     "o": [
+      "Gas geben, um noch durchzukommen",
+      "hupen und weiterfahren",
+      "vor der Kreuzung anhalten und auf das nächste Zeichen warten",
+      "nur langsamer werden und durchfahren",
+      "rechts auf den Gehweg ausweichen"
+     ],
+     "a": 2,
+     "e": "§ 37 Abs. 2 Nr. 1 StVO: Gelb ordnet an, vor der Kreuzung auf das nächste Zeichen zu warten. Nur wer so nah ist, dass er nicht mehr gefahrlos anhalten kann, darf weiterfahren. 'Gas geben bei Gelb' ist eine häufige Ursache für Rotlichtverstöße. Ein Rotlichtverstoß kostet Bußgeld, Punkte und in der Probezeit ein Aufbauseminar.",
+     "l": 1,
+     "k": "StVO § 37 Abs. 2"
+    },
+    {
+     "q": "Sie stehen an einer roten Ampel mit grünem Pfeilschild (Zeichen 720) rechts daneben. Was dürfen Sie?",
+     "o": [
+      "sofort ohne Halt rechts abbiegen",
+      "erst nach Hupen abbiegen",
+      "geradeaus fahren",
+      "links abbiegen",
+      "nach dem Anhalten rechts abbiegen, wenn eine Behinderung oder Gefährdung anderer, besonders von Fußgängern und Radfahrern, ausgeschlossen ist"
+     ],
+     "a": 4,
+     "e": "§ 37 Abs. 2 Nr. 1 StVO (Grünpfeil-Schild, Zeichen 720): Der Grünpfeil erlaubt das Rechtsabbiegen bei Rot, aber nur nach vorherigem Anhalten an der Haltlinie und wenn andere Verkehrsteilnehmer, insbesondere des freigegebenen Verkehrs, weder behindert noch gefährdet werden. Rollen ohne Anhalten ist ein Verstoß. Es gilt nur für das Rechtsabbiegen.",
+     "l": 2,
+     "k": "StVO § 37 Abs. 2 Nr. 1"
+    },
+    {
+     "q": "Wo sollten Sie auf einer Autobahn grundsätzlich fahren, wenn die Fahrbahn frei ist?",
+     "o": [
+      "möglichst weit rechts (Rechtsfahrgebot)",
+      "auf dem linken Fahrstreifen",
+      "auf dem mittleren Fahrstreifen",
+      "auf dem Standstreifen",
+      "auf dem Fahrstreifen, auf dem man eingefahren ist"
+     ],
+     "a": 0,
+     "e": "§ 2 Abs. 2 StVO: Es ist möglichst weit rechts zu fahren, nicht nur bei Gegenverkehr, beim Überholtwerden, an Kuppen, in Kurven oder bei Unübersichtlichkeit. Das gilt auch auf Autobahnen; ständiges Fahren auf dem mittleren Streifen bei freiem rechten Streifen ist ein Verstoß. Der Standstreifen ist kein Fahrstreifen und nur bei Freigabe oder im Notfall zu benutzen.",
+     "l": 1,
+     "k": "StVO § 2 Abs. 2"
+    },
+    {
+     "q": "Unter welchen Umständen dürfen Sie auf der Autobahn rechts schneller fahren als die Fahrzeuge auf dem linken Fahrstreifen?",
+     "o": [
+      "immer, wenn rechts frei ist",
+      "wenn auf dem linken Fahrstreifen Fahrzeuge stehen oder langsam fahren – mit nur geringfügig höherer Geschwindigkeit und äußerster Vorsicht",
+      "nur nachts",
+      "nur mit Warnblinklicht",
+      "nie, auch nicht im Stau"
+     ],
+     "a": 1,
+     "e": "§ 7 Abs. 2a StVO: Wenn auf der linken Fahrspur Fahrzeuge stehen oder langsam fahren, dürfen Fahrzeuge diese mit geringfügig höherer Geschwindigkeit und mit äußerster Vorsicht rechts überholen. Die Rechtsprechung orientiert sich an einem Unterschied von höchstens etwa 20 km/h. Bewusstes Rechtsüberholen bei normalem Verkehr ist dagegen verboten (§ 5 Abs. 1).",
+     "l": 3,
+     "k": "StVO § 7 Abs. 2a"
+    },
+    {
+     "q": "Sie fahren aus einer Grundstücksausfahrt über einen abgesenkten Bordstein auf die Straße. Was gilt?",
+     "o": [
+      "Sie haben Vorfahrt vor Fahrzeugen von links.",
+      "Fußgänger auf dem Gehweg müssen Ihnen ausweichen.",
+      "Sie haben Vorfahrt, wenn Sie blinken.",
+      "Sie müssen sich so verhalten, dass eine Gefährdung anderer ausgeschlossen ist; notfalls brauchen Sie einen Einweiser.",
+      "Es gilt 'rechts vor links'."
+     ],
+     "a": 3,
+     "e": "§ 10 StVO verlangt beim Einfahren aus Grundstücken, aus Fußgängerbereichen, verkehrsberuhigten Bereichen oder über abgesenkte Bordsteine, dass eine Gefährdung anderer ausgeschlossen ist – die höchste Sorgfaltsstufe. Man muss sich notfalls einweisen lassen. 'Rechts vor links' gilt hier nicht, und auch Fußgänger auf dem Gehweg haben Vorrang.",
+     "l": 3,
+     "k": "StVO § 10"
+    },
+    {
+     "q": "Sie haben auf einer Landstraße eine Panne. Wie sichern Sie die Unfallstelle richtig ab?",
+     "o": [
+      "Warndreieck direkt hinter das Auto stellen",
+      "das Warndreieck vor das Fahrzeug stellen",
+      "nur das Licht ausschalten",
+      "im Auto sitzen bleiben und warten",
+      "Warnblinklicht einschalten, Warnweste anziehen und das Warndreieck in ausreichender Entfernung, auf schnell befahrenen Straßen etwa 100 m hinter dem Fahrzeug, aufstellen"
+     ],
+     "a": 4,
+     "e": "§ 15 StVO: Bleibt ein Fahrzeug an einer Stelle liegen, wo es nicht rechtzeitig als stehendes Hindernis erkannt werden kann, ist sofort Warnblinklicht einzuschalten und mindestens ein auffällig warnendes Zeichen gut sichtbar in ausreichender Entfernung aufzustellen, bei schnellem Verkehr in etwa 100 m. Die Warnweste ist nach § 53a StVZO mitzuführen. Auf Autobahnen hinter die Schutzplanke gehen.",
+     "l": 3,
+     "k": "StVO § 15; StVZO § 53a"
+    },
+    {
+     "q": "Welche Regel gilt für die Benutzung des Mobiltelefons beim Fahren?",
+     "o": [
+      "Telefonieren mit dem Handy in der Hand ist erlaubt, wenn man langsam fährt.",
+      "Bei roter Ampel mit laufendem Motor darf man Nachrichten tippen.",
+      "Ein elektronisches Gerät darf nur benutzt werden, wenn man es dafür weder aufnimmt noch hält; bedienen ist nur mit kurzer Blickzuwendung erlaubt (z. B. Sprachsteuerung).",
+      "Nur Fahranfänger dürfen nicht telefonieren.",
+      "Mit Freisprechanlage ist Telefonieren verboten."
+     ],
+     "a": 2,
+     "e": "§ 23 Abs. 1a StVO: Fahrzeugführer dürfen ein elektronisches Gerät zur Kommunikation, Information oder Organisation nur benutzen, wenn es weder aufgenommen noch gehalten wird und die Bedienung nur eine kurze, den Verhältnissen angepasste Blickzuwendung erfordert (oder per Sprachsteuerung/Vorlesefunktion). Auch an der roten Ampel gilt das Verbot, solange der Motor nicht vollständig ausgeschaltet ist (Start-Stopp-Automatik zählt nicht).",
+     "l": 3,
+     "k": "StVO § 23 Abs. 1a"
+    },
+    {
+     "q": "Sie wollen ein Kind von 8 Jahren und 130 cm Größe im Pkw mitnehmen. Was ist vorgeschrieben?",
+     "o": [
+      "Das Kind muss in einer geeigneten, amtlich genehmigten Rückhalteeinrichtung (Kindersitz) gesichert werden.",
+      "Es reicht der normale Sicherheitsgurt.",
+      "Das Kind darf nur auf dem Beifahrersitz sitzen.",
+      "Ein Kindersitz ist erst ab 12 Jahren vorgeschrieben.",
+      "Das Kind darf auf dem Schoß eines Erwachsenen sitzen, wenn dieser angeschnallt ist."
+     ],
+     "a": 0,
+     "e": "§ 21 Abs. 1a StVO: Kinder bis zum vollendeten 12. Lebensjahr, die kleiner als 150 cm sind, dürfen in Fahrzeugen mit Sicherheitsgurten nur mitgenommen werden, wenn amtlich genehmigte und für das Kind geeignete Rückhalteeinrichtungen benutzt werden. Auf dem Schoß zu sitzen ist lebensgefährlich. Rückwärts gerichtete Kindersitze auf dem Beifahrerplatz sind nur bei deaktiviertem Airbag zulässig.",
+     "l": 2,
+     "k": "StVO § 21 Abs. 1a"
+    }
+   ]
+  },
+  {
+   "id": "ude_fs_zeichen",
+   "title": "Verkehrszeichen und Verkehrseinrichtungen",
+   "minutes": 8,
+   "summary": [
+    [
+     "Systematik",
+     "Die StVO unterscheidet Gefahrzeichen (§ 40, Anlage 1), Vorschriftzeichen (§ 41, Anlage 2), Richtzeichen (§ 42, Anlage 3) und Verkehrseinrichtungen (§ 43, Anlage 4). Zusatzzeichen gelten nur für das Zeichen, unter dem sie stehen (§ 39 Abs. 3)."
+    ],
+    [
+     "Rangfolge",
+     "Polizeibeamte gehen vor Ampeln, Ampeln vor Verkehrszeichen, Verkehrszeichen vor allgemeinen Regeln. Gelbe Markierungen heben weiße auf (§ 39 Abs. 5)."
+    ],
+    [
+     "Gefahrzeichen",
+     "Weißes Dreieck mit rotem Rand, Spitze oben. Außerorts meist 150–250 m vor der Gefahrstelle. Beispiele: 101 Gefahrstelle, 102 Kreuzung mit Vorfahrt von rechts, 123 Arbeitsstelle, 136 Kinder, 151 Bahnübergang."
+    ],
+    [
+     "Vorfahrtzeichen",
+     "205 Vorfahrt gewähren (Dreieck auf der Spitze), 206 Stoppschild (Achteck), 301 Vorfahrt an der nächsten Kreuzung, 306 Vorfahrtstraße (gelbe Raute), 307 Ende der Vorfahrtstraße, 201 Andreaskreuz."
+    ],
+    [
+     "Gebote und Verbote",
+     "Blaue runde Schilder gebieten (209 Fahrtrichtung, 215 Kreisverkehr, 237 Radweg). Runde Schilder mit rotem Rand verbieten (250 Fahrzeuge aller Art, 267 Einfahrt, 274 Höchstgeschwindigkeit, 276 Überholverbot)."
+    ],
+    [
+     "Halt- und Parkverbote",
+     "283 absolutes Haltverbot (rotes Kreuz auf Blau), 286 eingeschränktes Haltverbot (ein Schrägbalken: bis drei Minuten, Ein-/Aussteigen, Be-/Entladen erlaubt). Gelten nur auf der Straßenseite, auf der sie stehen."
+    ],
+    [
+     "Streckenverbote und Zonen",
+     "Streckenverbote gelten bis zum Aufhebungszeichen (278–282) oder bis zum Ende der angegebenen Länge. Zonen wie Tempo 30 (274.1) gelten in allen Straßen bis zum Zonenende."
+    ],
+    [
+     "Richtzeichen",
+     "Blaue oder gelbe Rechtecke: 310 Ortstafel (50 km/h), 325.1 verkehrsberuhigter Bereich (Schrittgeschwindigkeit), 330.1 Autobahn, 350 Fußgängerüberweg, 308 Vorrang vor dem Gegenverkehr."
+    ],
+    [
+     "Markierungen und Einrichtungen",
+     "Fahrstreifenbegrenzung 295 (durchgezogen) nicht überfahren, Leitlinie 340 (unterbrochen) darf überfahren werden, Haltlinie 294. Leitpfosten meist alle 50 m; Leitbaken und Absperrschranken markieren Hindernisse."
+    ]
+   ],
+   "mustKnow": [
+    "Gefahrzeichen: Dreieck, Spitze oben, außerorts 150–250 m vor der Gefahr (§ 40).",
+    "Zeichen 205: Vorfahrt gewähren; Zeichen 206: anhalten und Vorfahrt gewähren.",
+    "Zeichen 301: Vorfahrt nur an der nächsten Kreuzung; Zeichen 306: Vorfahrtstraße.",
+    "Zeichen 283: kein Halten; Zeichen 286: Halten bis drei Minuten.",
+    "Zeichen 274: Höchstgeschwindigkeit; Zeichen 282: Ende sämtlicher Streckenverbote.",
+    "Zeichen 325.1: verkehrsberuhigter Bereich, Schrittgeschwindigkeit.",
+    "Zeichen 310: Ortstafel, ab hier innerorts (50 km/h).",
+    "Polizeibeamte gehen Ampeln und Zeichen vor (§ 36).",
+    "Gelbe Markierungen heben weiße auf (§ 39 Abs. 5).",
+    "Zusatzzeichen gelten nur für das Zeichen darüber (§ 39 Abs. 3)."
+   ],
+   "haps": [
+    {
+     "f": "Zeichen 205 vs. 206?",
+     "b": "205 Vorfahrt gewähren (Dreieck); 206 STOP – immer anhalten (Achteck)",
+     "hot": true
+    },
+    {
+     "f": "Zeichen 283 vs. 286?",
+     "b": "283 absolutes Haltverbot; 286 eingeschränkt (bis 3 Min., Ein-/Aussteigen, Laden)",
+     "hot": true
+    },
+    {
+     "f": "Zeichen 301 vs. 306?",
+     "b": "301 Vorfahrt nur an nächster Kreuzung; 306 Vorfahrtstraße bis zur Aufhebung"
+    },
+    {
+     "f": "Gelbe Baustellenmarkierung?",
+     "b": "Hebt weiße Markierung auf (§ 39 Abs. 5 StVO)"
+    },
+    {
+     "f": "Baken vor Bahnübergang?",
+     "b": "3 Streifen ≈ 240 m, 2 ≈ 160 m, 1 ≈ 80 m"
+    },
+    {
+     "f": "Wer hat Vorrang: Polizist oder Ampel?",
+     "b": "Polizeibeamter (§ 36 Abs. 1, § 37 Abs. 1 StVO)"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Welche Form haben Gefahrzeichen (Anlage 1 zur StVO) in der Regel?",
+     "o": [
+      "blaues Rechteck",
+      "dreieckiges Schild mit der Spitze nach oben und rotem Rand",
+      "rundes Schild mit rotem Rand",
+      "achteckiges rotes Schild",
+      "gelbe Raute"
+     ],
+     "a": 1,
+     "e": "Gefahrzeichen (§ 40 StVO, Anlage 1) sind weiße Dreiecke mit rotem Rand, Spitze nach oben, z. B. Zeichen 101 'Gefahrstelle' oder Zeichen 136 'Kinder'. Runde Schilder sind meist Vorschriftzeichen, blaue Rechtecke Richtzeichen, das Achteck ist das Stoppschild (Zeichen 206) und die gelbe Raute die Vorfahrtstraße (Zeichen 306).",
+     "l": 1,
+     "k": "StVO § 40; Anlage 1"
+    },
+    {
+     "q": "In welcher Entfernung stehen Gefahrzeichen außerhalb geschlossener Ortschaften in der Regel vor der Gefahrstelle?",
+     "o": [
+      "direkt an der Gefahrstelle",
+      "etwa 10 bis 20 m",
+      "genau 1 km",
+      "etwa 150 bis 250 m",
+      "etwa 500 bis 800 m"
+     ],
+     "a": 3,
+     "e": "§ 40 Abs. 2 StVO: Außerhalb geschlossener Ortschaften stehen Gefahrzeichen im Allgemeinen 150 bis 250 m vor den Gefahrstellen. Ist die Entfernung erheblich größer, wird sie durch ein Zusatzzeichen angegeben. Innerorts stehen sie meist kurz vor der Gefahrstelle. Gefahrzeichen mahnen zu erhöhter Aufmerksamkeit und angepasster Geschwindigkeit.",
+     "l": 2,
+     "k": "StVO § 40 Abs. 2"
+    },
+    {
+     "q": "Was bedeutet Zeichen 205 – ein weißes, auf der Spitze stehendes Dreieck mit rotem Rand?",
+     "o": [
+      "Vorfahrt an der nächsten Kreuzung",
+      "Gefahrstelle",
+      "Vorfahrt gewähren",
+      "Halt! Vorfahrt gewähren – Anhalten ist Pflicht",
+      "Ende der Vorfahrtstraße"
+     ],
+     "a": 2,
+     "e": "Zeichen 205 ('Vorfahrt gewähren') verlangt, dem Verkehr auf der kreuzenden Straße Vorfahrt zu lassen. Anhalten ist nur nötig, wenn Verkehr kommt. Beim Stoppschild (Zeichen 206) muss man dagegen immer an der Haltlinie anhalten. Vorfahrt an der nächsten Kreuzung zeigt Zeichen 301, Ende der Vorfahrtstraße Zeichen 307.",
+     "l": 1,
+     "k": "StVO Anlage 2 Zeichen 205"
+    },
+    {
+     "q": "Sie kommen an ein achteckiges rotes Schild mit der Aufschrift STOP (Zeichen 206). Die Kreuzung ist frei und gut einsehbar. Was müssen Sie tun?",
+     "o": [
+      "an der Haltlinie bzw. an der Stelle mit Sicht anhalten und dann Vorfahrt gewähren",
+      "langsam weiterrollen, da frei ist",
+      "nur bremsbereit sein",
+      "hupen und durchfahren",
+      "nur nachts anhalten"
+     ],
+     "a": 0,
+     "e": "Zeichen 206 bedeutet 'Halt! Vorfahrt gewähren.' Man muss anhalten – auch wenn kein Verkehr kommt. Ist eine Haltlinie (Zeichen 294) vorhanden, hält man dort, sonst dort, wo die Straße eingesehen werden kann. Bloßes Rollen gilt als Verstoß und kostet Bußgeld und ggf. Punkte.",
+     "l": 1,
+     "k": "StVO Anlage 2 Zeichen 206"
+    },
+    {
+     "q": "Was zeigt Zeichen 306, eine gelbe Raute mit weißem Rand, an?",
+     "o": [
+      "Ende der Vorfahrtstraße",
+      "Autobahn",
+      "Vorfahrt nur an der nächsten Kreuzung",
+      "Parkplatz",
+      "Vorfahrtstraße – Sie haben an allen folgenden Kreuzungen Vorfahrt, bis ein anderes Zeichen kommt"
+     ],
+     "a": 4,
+     "e": "Zeichen 306 (Anlage 3, Richtzeichen) kennzeichnet eine Vorfahrtstraße: Man hat Vorfahrt an allen Kreuzungen und Einmündungen im Verlauf, bis Zeichen 307 (gelbe Raute, schwarz durchgestrichen) oder ein Zeichen 205/206 sie aufhebt. Innerorts gilt auf Vorfahrtstraßen außerdem ein Parkverbot auf der Fahrbahn. Zeichen 301 gibt Vorfahrt nur an der nächsten Kreuzung.",
+     "l": 1,
+     "k": "StVO Anlage 3 Zeichen 306"
+    },
+    {
+     "q": "Welche Bedeutung hat Zeichen 301 – ein weißes Dreieck mit rotem Rand und einem breiten schwarzen senkrechten Balken, den ein schmaler waagerechter Balken kreuzt?",
+     "o": [
+      "Gefahrstelle",
+      "Vorfahrtstraße für die ganze Strecke",
+      "Vorfahrt nur an der nächsten Kreuzung oder Einmündung",
+      "Einbahnstraße",
+      "Kreuzung mit Vorfahrt von rechts"
+     ],
+     "a": 2,
+     "e": "Zeichen 301 gibt Vorfahrt ausschließlich an der nächsten Kreuzung oder Einmündung. Danach gilt wieder die allgemeine Regel oder die nächste Beschilderung. Wer Zeichen 301 mit Zeichen 306 verwechselt, nimmt an der übernächsten Kreuzung fälschlich Vorfahrt in Anspruch. Kreuzung mit Vorfahrt von rechts kündigt Zeichen 102 an.",
+     "l": 2,
+     "k": "StVO Anlage 3 Zeichen 301"
+    },
+    {
+     "q": "Was bedeutet Zeichen 102 'Kreuzung oder Einmündung mit Vorfahrt von rechts'?",
+     "o": [
+      "Sie haben an der nächsten Kreuzung Vorfahrt.",
+      "Es gilt Kreisverkehr.",
+      "Rechts abbiegen ist verboten.",
+      "Es handelt sich um ein Gefahrzeichen, das auf die Regel 'rechts vor links' an der nächsten Kreuzung hinweist.",
+      "Vorfahrt hat, wer geradeaus fährt."
+     ],
+     "a": 3,
+     "e": "Zeichen 102 ist ein Gefahrzeichen (Anlage 1): Es warnt davor, dass an der nächsten Kreuzung oder Einmündung die Vorfahrt von rechts gilt – oft auf Straßen, auf denen man das nicht erwartet, etwa nach dem Ende einer Vorfahrtstraße. Es begründet selbst keine neue Regel, sondern erinnert an § 8 StVO.",
+     "l": 2,
+     "k": "StVO Anlage 1 Zeichen 102; § 8"
+    },
+    {
+     "q": "Ein rundes Schild mit rotem Rand und der Zahl 70 (Zeichen 274) steht am Straßenrand. Was bedeutet es?",
+     "o": [
+      "Mindestgeschwindigkeit 70 km/h",
+      "zulässige Höchstgeschwindigkeit 70 km/h",
+      "empfohlene Geschwindigkeit 70 km/h",
+      "Ende der Höchstgeschwindigkeit 70 km/h",
+      "70 m bis zur Gefahrstelle"
+     ],
+     "a": 1,
+     "e": "Zeichen 274 ist ein Vorschriftzeichen: Es verbietet, schneller als angegeben zu fahren. Eine Mindestgeschwindigkeit zeigt Zeichen 275 (blaues rundes Schild mit weißer Zahl), eine Empfehlung ein viereckiges blaues Richtzeichen (Richtgeschwindigkeit, Zeichen 380). Das Ende eines Tempolimits zeigt ein weißes Schild mit grauer Zahl und schwarzen Schrägstrichen (Zeichen 278).",
+     "l": 1,
+     "k": "StVO Anlage 2 Zeichen 274"
+    },
+    {
+     "q": "Wo endet ein durch Zeichen 274 angeordnetes Tempolimit, wenn kein Aufhebungszeichen folgt?",
+     "o": [
+      "nach 100 m",
+      "nach 1 km",
+      "nach fünf Minuten Fahrzeit",
+      "an der nächsten Kreuzung immer",
+      "Es gilt bis zum nächsten Ortsschild oder Aufhebungszeichen; ein Streckenverbot endet ohne Zeichen nur, wenn die Länge durch Zusatzzeichen angegeben ist oder die Gefahrstelle zweifelsfrei vorbei ist."
+     ],
+     "a": 4,
+     "e": "Streckenverbote (z. B. Zeichen 274, 276) gelten nach Anlage 2 ab der Stelle des Zeichens bis zu dem Ende, das durch ein Aufhebungszeichen (Zeichen 278–282) gekennzeichnet ist, oder bis zum Ende der durch Zusatzzeichen angegebenen Länge. Steht das Verbot zusammen mit einem Gefahrzeichen, endet es, wenn die Gefahrstelle zweifelsfrei vorbei ist. Ein festes Ende 'nach 1 km' gibt es nicht.",
+     "l": 3,
+     "k": "StVO Anlage 2 (Erläuterungen zu Streckenverboten)"
+    },
+    {
+     "q": "Was bedeutet Zeichen 276 – ein rundes weißes Schild mit rotem Rand, darin ein rotes und ein schwarzes Auto nebeneinander?",
+     "o": [
+      "Überholverbot für Kraftfahrzeuge aller Art (mehrspurige Kfz und Krafträder mit Beiwagen dürfen keine mehrspurigen Kfz überholen)",
+      "Parken für zwei Fahrzeuge",
+      "Gegenverkehr hat Vorrang",
+      "Autobahn beginnt",
+      "Abstand halten"
+     ],
+     "a": 0,
+     "e": "Zeichen 276 verbietet Führern von Kraftfahrzeugen, mehrspurige Kraftfahrzeuge und Krafträder mit Beiwagen zu überholen. Einspurige Fahrzeuge (Fahrräder, Mofas, Motorräder ohne Beiwagen) darf man weiter überholen, sofern es gefahrlos möglich ist. Das Ende zeigt Zeichen 280 oder 282 (Ende sämtlicher Streckenverbote).",
+     "l": 3,
+     "k": "StVO Anlage 2 Zeichen 276"
+    },
+    {
+     "q": "Ein weißes rundes Schild mit grauem Rand und mehreren schwarzen Schrägstrichen (Zeichen 282) bedeutet:",
+     "o": [
+      "Beginn eines Überholverbots",
+      "Ende der Autobahn",
+      "Verbot für Fahrzeuge aller Art",
+      "Gefahrstelle",
+      "Ende sämtlicher Streckenverbote"
+     ],
+     "a": 4,
+     "e": "Zeichen 282 hebt alle zuvor angeordneten Streckenverbote auf – etwa Tempolimits (Zeichen 274) und Überholverbote (Zeichen 276/277). Danach gelten wieder die allgemeinen Regeln, z. B. 100 km/h außerorts. Das Ende der Autobahn zeigt Zeichen 330.2, ein Verbot für Fahrzeuge aller Art Zeichen 250 (weißes Rund mit rotem Rand, leer).",
+     "l": 2,
+     "k": "StVO Anlage 2 Zeichen 282"
+    },
+    {
+     "q": "Was bedeutet ein rundes rotes Schild mit waagerechtem weißem Balken (Zeichen 267)?",
+     "o": [
+      "Einbahnstraße",
+      "Verbot der Einfahrt",
+      "Halteverbot",
+      "Ende aller Verbote",
+      "Kreisverkehr"
+     ],
+     "a": 1,
+     "e": "Zeichen 267 'Verbot der Einfahrt' steht z. B. am Ende einer Einbahnstraße: In diese Richtung darf man nicht hineinfahren. Mit Zusatzzeichen können Radfahrer ausgenommen sein. Die Einbahnstraße selbst wird durch Zeichen 220 (blaues Rechteck mit weißem Pfeil) gekennzeichnet. Halteverbote sind blau mit rotem Rand.",
+     "l": 1,
+     "k": "StVO Anlage 2 Zeichen 267"
+    },
+    {
+     "q": "Was ist der Unterschied zwischen Zeichen 283 (blaues Rund mit rotem Rand und rotem Kreuz) und Zeichen 286 (blaues Rund mit rotem Rand und einem roten Schrägbalken)?",
+     "o": [
+      "283 erlaubt Parken, 286 verbietet es.",
+      "Beide bedeuten das Gleiche.",
+      "283 ist absolutes Haltverbot (kein Halten), 286 eingeschränktes Haltverbot (Halten bis drei Minuten bzw. zum Ein- und Aussteigen oder Be- und Entladen erlaubt).",
+      "283 gilt nur nachts, 286 nur tagsüber.",
+      "283 gilt für Lkw, 286 für Pkw."
+     ],
+     "a": 2,
+     "e": "Zeichen 283 verbietet jedes Halten auf der Fahrbahn. Zeichen 286 verbietet nur das Halten über drei Minuten, ausgenommen zum Ein- oder Aussteigen und zum Be- oder Entladen – also im Ergebnis das Parken. Beide Zeichen gelten nur auf der Straßenseite, auf der sie stehen, und können durch Zusatzzeichen zeitlich beschränkt sein.",
+     "l": 3,
+     "k": "StVO Anlage 2 Zeichen 283, 286"
+    },
+    {
+     "q": "Was bedeutet ein blaues rechteckiges Schild, auf dem ein Haus, ein spielendes Kind, ein Erwachsener und ein Auto abgebildet sind (Zeichen 325.1)?",
+     "o": [
+      "Spielstraße – Autos verboten",
+      "Wohngebiet mit Vorfahrt",
+      "Tempo-30-Zone",
+      "verkehrsberuhigter Bereich: Schrittgeschwindigkeit, Fußgänger dürfen die ganze Straße nutzen, Kinderspiele sind überall erlaubt",
+      "Parkplatz für Anwohner"
+     ],
+     "a": 3,
+     "e": "Im verkehrsberuhigten Bereich (Anlage 3 Zeichen 325.1) gilt Schrittgeschwindigkeit; Fußgänger dürfen die Straße in ihrer ganzen Breite benutzen, Kinderspiele sind überall erlaubt. Fahrzeugführer dürfen Fußgänger weder gefährden noch behindern, Fußgänger dürfen den Fahrverkehr nicht unnötig behindern. Parken ist nur auf gekennzeichneten Flächen erlaubt. Ausfahrende haben keine Vorfahrt (§ 10).",
+     "l": 2,
+     "k": "StVO Anlage 3 Zeichen 325.1"
+    },
+    {
+     "q": "Was zeigt Zeichen 274.1 (Zone mit einem Tempo-30-Schild) an?",
+     "o": [
+      "Beginn einer Tempo-30-Zone; die Höchstgeschwindigkeit 30 km/h gilt in der ganzen Zone, bis Zeichen 274.2 sie aufhebt",
+      "30 m bis zur Gefahrstelle",
+      "Tempo 30 nur an der nächsten Kreuzung",
+      "Mindestgeschwindigkeit 30 km/h",
+      "Tempo 30 nur für Lkw"
+     ],
+     "a": 0,
+     "e": "Zeichen 274.1 kennzeichnet den Beginn einer Tempo-30-Zone; die Beschränkung gilt in allen Straßen der Zone, auch nach Kreuzungen und ohne Wiederholungsschilder, bis Zeichen 274.2 das Ende anzeigt. In Tempo-30-Zonen gilt in der Regel 'rechts vor links', da Vorfahrt regelnde Zeichen dort grundsätzlich nicht angeordnet werden.",
+     "l": 3,
+     "k": "StVO Anlage 2 Zeichen 274.1"
+    },
+    {
+     "q": "Ein gelbes Ortsschild mit schwarzem Ortsnamen (Zeichen 310) bedeutet für Kraftfahrzeuge:",
+     "o": [
+      "Ab hier ist Parken überall erlaubt.",
+      "Ab hier gilt die innerörtliche Höchstgeschwindigkeit von 50 km/h, wenn nichts anderes angeordnet ist.",
+      "Hier beginnt eine Autobahn.",
+      "Hier endet die Schulpflicht.",
+      "Ab hier gilt 30 km/h."
+     ],
+     "a": 1,
+     "e": "Zeichen 310 (Anlage 3) kennzeichnet den Beginn der geschlossenen Ortschaft. Ab diesem Schild gelten die innerörtlichen Regeln, insbesondere 50 km/h (§ 3 Abs. 3). Maßgeblich ist das Schild, nicht die Bebauung. Die Rückseite (Zeichen 311) zeigt das Ende der Ortschaft. Tempo 30 gilt nur bei besonderer Anordnung.",
+     "l": 1,
+     "k": "StVO Anlage 3 Zeichen 310"
+    },
+    {
+     "q": "Was bedeutet ein blaues rundes Schild mit weißem Fahrrad (Zeichen 237)?",
+     "o": [
+      "Radfahrer verboten",
+      "Fahrradparkplatz",
+      "Fahrradverleih",
+      "Sonderweg für Radfahrer; Radfahrer müssen ihn benutzen, andere Fahrzeuge dürfen ihn nicht benutzen",
+      "Fahrradstraße, Autos frei"
+     ],
+     "a": 3,
+     "e": "Zeichen 237 kennzeichnet einen Radweg mit Benutzungspflicht für Radfahrer in der jeweiligen Fahrtrichtung (wenn er benutzbar ist); andere Verkehrsteilnehmer dürfen ihn nicht benutzen (außer z. B. E-Scooter nach eigenen Regeln). Ein Radfahrverbot zeigt dagegen Zeichen 254 (weißes Rund mit rotem Rand und schwarzem Fahrrad). Fahrradstraßen sind Zeichen 244.1.",
+     "l": 1,
+     "k": "StVO Anlage 2 Zeichen 237"
+    },
+    {
+     "q": "Was gilt in einer Fahrradstraße (Zeichen 244.1)?",
+     "o": [
+      "Fußgänger haben Vorfahrt vor allen.",
+      "Autos dürfen beliebig schnell fahren.",
+      "Radfahrer müssen hintereinander fahren.",
+      "Nur E-Bikes sind erlaubt.",
+      "Autos dürfen grundsätzlich nicht hinein; nur wenn ein Zusatzzeichen andere Fahrzeuge zulässt, und dann gilt höchstens 30 km/h und Radfahrer dürfen nebeneinander fahren."
+     ],
+     "a": 4,
+     "e": "Anlage 2 zu Zeichen 244.1: Andere Fahrzeuge als Fahrräder und Elektrokleinstfahrzeuge dürfen die Fahrradstraße nur benutzen, wenn dies durch Zusatzzeichen erlaubt ist. Für alle gilt höchstens 30 km/h; Radverkehr darf weder gefährdet noch behindert werden, nötigenfalls muss der Kraftverkehr die Geschwindigkeit weiter verringern. Radfahrer dürfen nebeneinander fahren.",
+     "l": 3,
+     "k": "StVO Anlage 2 Zeichen 244.1"
+    },
+    {
+     "q": "Welches Zeichen kündigt an, dass Schienenfahrzeuge an einem Bahnübergang Vorrang haben, und steht unmittelbar vor dem Übergang?",
+     "o": [
+      "Zeichen 201 – Andreaskreuz (rot-weißes Kreuz)",
+      "Zeichen 205",
+      "Zeichen 306",
+      "Zeichen 350",
+      "Zeichen 101"
+     ],
+     "a": 0,
+     "e": "Das Andreaskreuz (Zeichen 201) zeigt: Schienenfahrzeuge haben Vorrang (§ 19 StVO). Vor dem Andreaskreuz muss man warten, wenn sich ein Zug nähert, rotes Blinklicht oder gelbes/rotes Lichtzeichen leuchtet oder sich Schranken senken. Zeichen 151 (Gefahrzeichen 'Bahnübergang') kündigt den Übergang vorher an; Baken mit drei, zwei und einem Streifen zeigen außerorts die Entfernung an.",
+     "l": 2,
+     "k": "StVO Anlage 2 Zeichen 201; § 19"
+    },
+    {
+     "q": "Vor einem Bahnübergang außerorts sehen Sie nacheinander Baken mit drei, zwei und einem roten Schrägstreifen. Was zeigen sie an?",
+     "o": [
+      "die Anzahl der Gleise",
+      "die erlaubte Geschwindigkeit in Zehnern",
+      "die ungefähre Entfernung zum Bahnübergang (etwa 240 m, 160 m und 80 m)",
+      "die Wartezeit in Minuten",
+      "die Zahl der Züge pro Stunde"
+     ],
+     "a": 2,
+     "e": "Die Baken stehen vor Bahnübergängen in Abständen von etwa 80 m: dreistreifige Bake etwa 240 m, zweistreifige etwa 160 m, einstreifige etwa 80 m vor dem Übergang. Sie helfen, rechtzeitig abzubremsen. Man muss sich Bahnübergängen mit mäßiger Geschwindigkeit nähern, und Kraftfahrzeuge dürfen ab dem Gefahrzeichen bzw. der ersten Bake bis über den Übergang hinweg keine Kraftfahrzeuge überholen (§ 19 Abs. 1).",
+     "l": 3,
+     "k": "StVO Anlage 1 (Zeichen 156 ff., Baken); § 19 Abs. 1"
+    },
+    {
+     "q": "Was bedeutet eine durchgezogene weiße Linie zwischen zwei Fahrstreifen (Fahrstreifenbegrenzung, Zeichen 295)?",
+     "o": [
+      "Sie darf überfahren werden, wenn die Gegenfahrbahn frei ist.",
+      "Sie markiert einen Parkstreifen.",
+      "Sie empfiehlt nur einen Abstand.",
+      "Sie gilt nur für Lkw.",
+      "Sie darf nicht überfahren werden; auch Wenden über sie hinweg ist verboten."
+     ],
+     "a": 4,
+     "e": "Zeichen 295 (Anlage 2) ordnet an: Fahrzeugführer dürfen die Fahrstreifenbegrenzung nicht überfahren oder über sie hinweg wenden. Sie trennt z. B. Fahrstreifen für den Gegenverkehr an unübersichtlichen Stellen; wer sie überfährt, um zu überholen, begeht einen schweren Verstoß. Eine unterbrochene Leitlinie (Zeichen 340, Anlage 3) darf dagegen überfahren werden, wenn der Verkehr nicht gefährdet wird.",
+     "l": 2,
+     "k": "StVO Anlage 2 Zeichen 295; Anlage 3 Zeichen 340"
+    },
+    {
+     "q": "In einer Baustelle sind gelbe Fahrbahnmarkierungen aufgebracht; darunter sind die alten weißen Linien noch sichtbar. Welche gelten?",
+     "o": [
+      "die weißen",
+      "die gelben; sie heben die weißen Markierungen auf",
+      "beide gleichzeitig",
+      "keine, man fährt nach Gefühl",
+      "die weißen nachts, die gelben tagsüber"
+     ],
+     "a": 1,
+     "e": "§ 39 Abs. 5 StVO: Gelbe Markierungen sind vorübergehend und heben weiße Markierungen auf. Sie werden vor allem an Baustellen verwendet. Wer der alten weißen Linie folgt, kann in den Gegenverkehr oder gegen Baustellenabsperrungen geraten. Auch durch gelbe Markierungen angeordnete Fahrstreifen sind verbindlich.",
+     "l": 2,
+     "k": "StVO § 39 Abs. 5"
+    },
+    {
+     "q": "Ein Zusatzzeichen steht unter einem Verkehrszeichen. Für welches Zeichen gilt es?",
+     "o": [
+      "nur für das Verkehrszeichen, unter dem es unmittelbar angebracht ist",
+      "für alle Zeichen am selben Mast",
+      "für alle Zeichen der nächsten 500 m",
+      "nur für Gefahrzeichen",
+      "Zusatzzeichen gelten nur nachts."
+     ],
+     "a": 0,
+     "e": "§ 39 Abs. 3 StVO: Zusatzzeichen gelten nur für das Verkehrszeichen, unter dem sie unmittelbar angebracht sind. Sie können ein Zeichen zeitlich, örtlich oder für bestimmte Fahrzeugarten beschränken, erweitern oder erläutern (z. B. '7–19 h', 'Anlieger frei', 'bei Nässe'). Zusatzzeichen sind weiß mit schwarzem Rand und schwarzer Schrift bzw. Symbolen.",
+     "l": 2,
+     "k": "StVO § 39 Abs. 3"
+    },
+    {
+     "q": "Ein Polizeibeamter steht auf der Kreuzung und hebt den Arm senkrecht nach oben. Gleichzeitig zeigt die Ampel Grün. Wie verhalten Sie sich?",
+     "o": [
+      "Sie fahren, weil die Ampel Grün zeigt.",
+      "Sie hupen, um den Polizisten zu informieren.",
+      "Sie halten vor der Kreuzung an; das Zeichen des Polizeibeamten geht der Ampel vor und bedeutet 'Halt vor der Kreuzung' (bzw. für Fahrzeuge in der Kreuzung: Kreuzung räumen).",
+      "Sie biegen ab, weil Abbiegen erlaubt ist.",
+      "Sie fahren mit Schrittgeschwindigkeit weiter."
+     ],
+     "a": 2,
+     "e": "§ 36 Abs. 1 StVO: Zeichen und Weisungen der Polizeibeamten sind zu befolgen; sie gehen allen anderen Anordnungen und sonstigen Regeln vor, auch Ampeln (§ 37 Abs. 1). Hochheben eines Arms bedeutet: 'Vor der Kreuzung auf das nächste Zeichen warten'; wer sich schon in der Kreuzung befindet, räumt sie. Die grüne Ampel ist in diesem Moment bedeutungslos.",
+     "l": 3,
+     "k": "StVO § 36 Abs. 1, 2"
+    },
+    {
+     "q": "Was zeigt Zeichen 350 – ein blaues quadratisches Schild mit weißem Dreieck und einem darauf gehenden Fußgänger – an?",
+     "o": [
+      "Fußgängerzone",
+      "Fußgänger verboten",
+      "Gehweg",
+      "Fußgängerüberweg (Zebrastreifen)",
+      "Wanderweg"
+     ],
+     "a": 3,
+     "e": "Zeichen 350 ist ein Richtzeichen (Anlage 3) und kennzeichnet einen Fußgängerüberweg; auf der Fahrbahn ist er mit Zeichen 293 (Zebrastreifen) markiert. Dort gilt § 26 StVO: Fußgängern das Überqueren ermöglichen, nur mit mäßiger Geschwindigkeit heranfahren, nicht überholen; auf dem Überweg und 5 m davor darf nicht gehalten werden. Fußgängerzonen und Gehwege haben eigene Zeichen (242.1, 239).",
+     "l": 3,
+     "k": "StVO Anlage 3 Zeichen 350; § 26"
+    },
+    {
+     "q": "Was bedeutet ein blaues rundes Schild mit einem weißen Pfeil, der nach rechts zeigt (Zeichen 209)?",
+     "o": [
+      "vorgeschriebene Fahrtrichtung rechts",
+      "Empfehlung, rechts abzubiegen",
+      "Umleitung",
+      "Rechts vor links",
+      "Ende der Einbahnstraße"
+     ],
+     "a": 0,
+     "e": "Runde blaue Schilder mit weißen Pfeilen sind Gebotszeichen (Anlage 2): Zeichen 209 schreibt die Fahrtrichtung rechts vor – Geradeausfahren und Linksabbiegen sind dann verboten. Eine Empfehlung wäre ein Richtzeichen (rechteckig). Umleitungen haben eigene, meist gelbe oder blaue Wegweiser. Einbahnstraßen kennzeichnet Zeichen 220.",
+     "l": 1,
+     "k": "StVO Anlage 2 Zeichen 209"
+    },
+    {
+     "q": "Welche Aussage über Zeichen 208 ('Vorrang des Gegenverkehrs') und Zeichen 308 ('Vorrang vor dem Gegenverkehr') an einer Engstelle ist richtig?",
+     "o": [
+      "Bei 208 dürfen Sie zuerst fahren.",
+      "Bei 208 müssen Sie den Gegenverkehr zuerst durchlassen; bei 308 (blaues Rechteck) dürfen Sie vor dem Gegenverkehr durch die Engstelle fahren.",
+      "Beide verbieten die Durchfahrt.",
+      "Beide sind nur Empfehlungen.",
+      "Bei 308 müssen Sie anhalten."
+     ],
+     "a": 1,
+     "e": "Zeichen 208 (rund, rot umrandet) ist ein Vorschriftzeichen: Dem Gegenverkehr ist Vorrang zu gewähren. Zeichen 308 (Anlage 3, blaues Rechteck) gibt dem eigenen Verkehr Vorrang vor dem Gegenverkehr. Vorrang heißt aber nicht, dass man rücksichtslos fahren darf: Wartet der Gegenverkehr nicht, gilt § 1 StVO und man muss Unfälle vermeiden.",
+     "l": 3,
+     "k": "StVO Anlage 2 Zeichen 208; Anlage 3 Zeichen 308"
+    },
+    {
+     "q": "Was zeigt ein weißes rundes Schild mit rotem Rand ohne Symbol (Zeichen 250)?",
+     "o": [
+      "Ende aller Verbote",
+      "Parken erlaubt",
+      "Verbot für Fahrzeuge aller Art",
+      "Gefahrstelle",
+      "Tempo frei"
+     ],
+     "a": 2,
+     "e": "Zeichen 250 verbietet allen Fahrzeugen die Einfahrt in die Straße; Krafträder und Fahrräder dürfen geschoben werden. Oft gibt es Zusatzzeichen wie 'Anlieger frei' oder 'Radfahrer frei'. Ein Ende von Verboten wird durch weiße Schilder mit grauem Rand und schwarzen Schrägstrichen angezeigt (Zeichen 278–282).",
+     "l": 2,
+     "k": "StVO Anlage 2 Zeichen 250"
+    },
+    {
+     "q": "Was bedeutet ein blaues Rechteck mit einem weißen Autobahnsymbol (Zeichen 330.1)?",
+     "o": [
+      "Autobahnmeisterei",
+      "Autobahn endet",
+      "Kraftfahrstraße",
+      "Parkplatz an der Autobahn",
+      "Beginn der Autobahn: Nur Kraftfahrzeuge mit bauartbedingter Höchstgeschwindigkeit über 60 km/h dürfen sie benutzen."
+     ],
+     "a": 4,
+     "e": "Zeichen 330.1 (Anlage 3) kennzeichnet den Beginn einer Autobahn. Dort gelten die Regeln des § 18 StVO: nur Kraftfahrzeuge mit einer bauartbedingten Höchstgeschwindigkeit von mehr als 60 km/h, Halten, Wenden und Rückwärtsfahren verboten, Einfahren nur an gekennzeichneten Anschlussstellen. Die Kraftfahrstraße hat das Zeichen 331.1 (Auto-Symbol).",
+     "l": 1,
+     "k": "StVO Anlage 3 Zeichen 330.1; § 18"
+    },
+    {
+     "q": "Wie sind Leitpfosten am Straßenrand außerorts gekennzeichnet, und was zeigen sie?",
+     "o": [
+      "rot-weiß gestreift, Halteverbot",
+      "blau, Parkmöglichkeit",
+      "gelb, Baustellenbeginn",
+      "weiß mit schwarzem Band; rechts rechteckige, links runde (bzw. zwei runde) Rückstrahler; Abstand meist 50 m",
+      "grün, Wanderweg"
+     ],
+     "a": 3,
+     "e": "Leitpfosten (Anlage 4 zur StVO, Verkehrseinrichtungen) markieren den Straßenverlauf. Rechts tragen sie in der Regel einen rechteckigen gelblich-weißen Rückstrahler, links runde. Ihr Abstand beträgt meist 50 m – hilfreich, um Sichtweite und Abstand zu schätzen. Rot-weiß gestreifte Einrichtungen (Leitbaken, Absperrschranken) markieren Hindernisse und Baustellen.",
+     "l": 3,
+     "k": "StVO Anlage 4 (Verkehrseinrichtungen)"
+    },
+    {
+     "q": "Was zeigt Zeichen 101, ein Gefahrzeichen mit einem schwarzen Ausrufezeichen?",
+     "o": [
+      "Gefahrstelle; oft durch Zusatzzeichen näher erläutert",
+      "Polizeikontrolle",
+      "Ende der Vorfahrt",
+      "Kindergarten",
+      "Unfallstelle mit Sperrung"
+     ],
+     "a": 0,
+     "e": "Zeichen 101 'Gefahrstelle' warnt allgemein vor einer Gefahr, die nicht durch ein spezielles Gefahrzeichen dargestellt ist. Häufig erklärt ein Zusatzzeichen die Art der Gefahr, z. B. 'Unfallschwerpunkt' oder 'Ölspur'. Man muss die Geschwindigkeit anpassen und besonders aufmerksam sein. Spezielle Warnungen sind z. B. Zeichen 136 (Kinder) oder 123 (Arbeitsstelle).",
+     "l": 1,
+     "k": "StVO Anlage 1 Zeichen 101"
+    }
+   ]
+  },
+  {
+   "id": "ude_fs_gefahren",
+   "title": "Gefahrenlehre, schwächere Verkehrsteilnehmer, Alkohol, Technik und Umwelt",
+   "minutes": 8,
+   "summary": [
+    [
+     "Anhalteweg",
+     "Anhalteweg = Reaktionsweg + Bremsweg. Faustformeln: Reaktionsweg (v : 10) · 3, Bremsweg (v : 10)², Gefahrbremsung halber Bremsweg. Doppelte Geschwindigkeit bedeutet vierfachen Bremsweg; bei 50 km/h beträgt der Anhalteweg etwa 40 m."
+    ],
+    [
+     "Gefahren erkennen",
+     "Gefahrenlehre heißt, Hinweise zu deuten: rollender Ball, Bus mit Warnblinklicht, Eiswagen, Schulweg, Wildwechsel. Wer früh erkennt, kann Tempo anpassen und bremsbereit sein (§ 3 Abs. 2a StVO)."
+    ],
+    [
+     "Schwächere Verkehrsteilnehmer",
+     "Kinder, ältere Menschen und Hilfsbedürftige brauchen besondere Rücksicht. Radfahrende Kinder bis 8 Jahre müssen auf dem Gehweg fahren, bis 10 dürfen sie es. Toter Winkel, Schulterblick und Holländischer Griff schützen Radfahrer."
+    ],
+    [
+     "Alkohol",
+     "0,0 ‰ in der Probezeit und unter 21 (§ 24c StVG); 0,5 ‰ Ordnungswidrigkeit (§ 24a); ab 0,3 ‰ mit Ausfallerscheinungen Straftat; ab 1,1 ‰ absolute Fahruntüchtigkeit (§ 316 StGB). Abbau nur durch Zeit, etwa 0,1–0,15 ‰ pro Stunde."
+    ],
+    [
+     "Cannabis und Drogen",
+     "Seit 22. August 2024 THC-Grenzwert 3,5 ng/ml im Blutserum (§ 24a Abs. 1a StVG); bei Cannabis zusätzlich Alkoholverbot; für Fahranfänger und unter 21 Cannabisverbot. Auch Medikamente können die Fahrtüchtigkeit beeinträchtigen."
+    ],
+    [
+     "Probezeit und Punkte",
+     "Probezeit zwei Jahre (§ 2a StVG); bei A-Verstoß oder zwei B-Verstößen Aufbauseminar und Verlängerung auf vier Jahre. Fahreignungsregister: ab 8 Punkten Entzug."
+    ],
+    [
+     "Technik",
+     "Mindestprofil 1,6 mm (§ 36 StVZO), Winterreifen mit Alpine-Symbol bei Winterglätte (§ 2 Abs. 3a StVO), HU alle 24 Monate, Neuwagen erstmals nach 36. Mitführen: Führerschein, Zulassungsbescheinigung Teil I, Warndreieck, Verbandkasten, Warnweste."
+    ],
+    [
+     "Fahrphysik",
+     "Aquaplaning: Gas weg, Lenkrad gerade. ABS: voll bremsen und lenken. Wild: abblenden, hupen, bremsen, nicht riskant ausweichen. Müdigkeit: Pause, nicht 'durchhalten'."
+    ],
+    [
+     "Umwelt und Unfall",
+     "Kein unnötiges Laufenlassen des Motors, kein unnützes Hin- und Herfahren (§ 30 StVO); vorausschauend und niedertourig fahren. Bei Unfällen: absichern, Notruf 112, Erste Hilfe (§ 323c StGB), nicht unerlaubt entfernen (§ 142 StGB)."
+    ]
+   ],
+   "mustKnow": [
+    "Reaktionsweg (v:10)·3, Bremsweg (v:10)², Gefahrbremsung halbiert den Bremsweg.",
+    "Doppelte Geschwindigkeit = vierfacher Bremsweg.",
+    "Probezeit/unter 21: 0,0 ‰ und kein Cannabis (§ 24c StVG).",
+    "0,5 ‰ bzw. 3,5 ng/ml THC: Ordnungswidrigkeit (§ 24a StVG).",
+    "Ab 1,1 ‰ absolute Fahruntüchtigkeit; ab 0,3 ‰ mit Ausfallerscheinungen Straftat.",
+    "Kinder bis 8 Jahre radeln auf dem Gehweg (§ 2 Abs. 5 StVO).",
+    "Probezeit zwei Jahre; ab 8 Punkten Entzug der Fahrerlaubnis.",
+    "Mindestprofiltiefe 1,6 mm; Winterreifen mit Alpine-Symbol bei Glätte.",
+    "HU alle 24 Monate, Neuwagen erstmals nach 36 Monaten.",
+    "Unfall: absichern, 112, Erste Hilfe; nicht vom Unfallort entfernen."
+   ],
+   "haps": [
+    {
+     "f": "Anhalteweg bei 50 km/h (normal)?",
+     "b": "15 m Reaktionsweg + 25 m Bremsweg = 40 m",
+     "hot": true
+    },
+    {
+     "f": "Promillegrenzen?",
+     "b": "0,0 ‰ Probezeit/unter 21; 0,5 ‰ OWi; 0,3 ‰ mit Ausfallerscheinungen Straftat; 1,1 ‰ absolut",
+     "hot": true
+    },
+    {
+     "f": "THC-Grenzwert seit 2024?",
+     "b": "3,5 ng/ml im Blutserum (§ 24a Abs. 1a StVG)"
+    },
+    {
+     "f": "Mindestprofiltiefe?",
+     "b": "1,6 mm (§ 36 StVZO); empfohlen 3 mm Sommer, 4 mm Winter"
+    },
+    {
+     "f": "Holländischer Griff?",
+     "b": "Fahrertür mit der rechten Hand öffnen – automatischer Schulterblick"
+    },
+    {
+     "f": "Aquaplaning – was tun?",
+     "b": "Gas weg/auskuppeln, Lenkrad gerade, nicht bremsen"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Wie berechnet man nach der Fahrschul-Faustformel den Reaktionsweg in Metern?",
+     "o": [
+      "Geschwindigkeit geteilt durch 10, zum Quadrat",
+      "Geschwindigkeit geteilt durch 10, mal 3",
+      "Geschwindigkeit mal 2",
+      "Geschwindigkeit geteilt durch 2",
+      "Geschwindigkeit geteilt durch 100"
+     ],
+     "a": 1,
+     "e": "Faustformel Reaktionsweg = (v : 10) · 3, mit v in km/h. Sie beruht auf einer Reaktionszeit von etwa einer Sekunde. Bei 50 km/h ergibt das 15 m. (v : 10)² ist die Formel für den normalen Bremsweg, v : 2 der Sicherheitsabstand 'halber Tacho'. Reaktionsweg plus Bremsweg ergibt den Anhalteweg.",
+     "l": 1,
+     "k": "Fahrschullehrplan (Faustformeln)"
+    },
+    {
+     "q": "Wie lang ist nach den Faustformeln der Anhalteweg bei 50 km/h und normaler Bremsung?",
+     "o": [
+      "25 m",
+      "15 m",
+      "30 m",
+      "65 m",
+      "40 m"
+     ],
+     "a": 4,
+     "e": "Reaktionsweg: (50 : 10) · 3 = 15 m. Bremsweg: (50 : 10)² = 25 m. Anhalteweg = 15 m + 25 m = 40 m. 25 m ist nur der Bremsweg, 15 m nur der Reaktionsweg. Bei einer Gefahrbremsung halbiert sich der Bremsweg auf 12,5 m, der Anhalteweg beträgt dann 27,5 m.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Faustformeln)"
+    },
+    {
+     "q": "Wie verändert sich der Bremsweg, wenn sich die Geschwindigkeit verdoppelt?",
+     "o": [
+      "Er bleibt gleich.",
+      "Er verdoppelt sich.",
+      "Er vervierfacht sich.",
+      "Er halbiert sich.",
+      "Er verdreifacht sich."
+     ],
+     "a": 2,
+     "e": "Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit: (v : 10)². Bei 50 km/h sind es 25 m, bei 100 km/h 100 m – also das Vierfache. Der Reaktionsweg verdoppelt sich dagegen nur (15 m → 30 m). Deshalb wirken schon kleine Tempoüberschreitungen stark auf die Unfallschwere.",
+     "l": 2,
+     "k": "Fahrschullehrplan (Faustformeln)"
+    },
+    {
+     "q": "Sie fahren 100 km/h. Wie lang ist nach den Faustformeln der Anhalteweg bei einer Gefahrbremsung?",
+     "o": [
+      "80 m",
+      "65 m",
+      "50 m",
+      "100 m",
+      "130 m"
+     ],
+     "a": 0,
+     "e": "Reaktionsweg: (100 : 10) · 3 = 30 m. Normaler Bremsweg: (100 : 10)² = 100 m; bei einer Gefahrbremsung wird er nach der Faustformel halbiert: 50 m. Anhalteweg = 30 m + 50 m = 80 m. 130 m wäre der Anhalteweg bei normaler Bremsung, 50 m nur der Gefahrbremsweg.",
+     "l": 3,
+     "k": "Fahrschullehrplan (Faustformeln)"
+    },
+    {
+     "q": "Welche Promillegrenze gilt in Deutschland für Fahranfänger in der Probezeit und für Fahrer unter 21 Jahren?",
+     "o": [
+      "0,8 ‰",
+      "0,3 ‰",
+      "0,5 ‰",
+      "0,0 ‰ – absolutes Alkoholverbot am Steuer",
+      "1,1 ‰"
+     ],
+     "a": 3,
+     "e": "§ 24c StVG verbietet Fahranfängern in der Probezeit und Personen vor Vollendung des 21. Lebensjahres, unter der Wirkung alkoholischer Getränke zu fahren oder ein alkoholisches Getränk zu sich zu nehmen. Praktisch gilt 0,0 ‰. Ein Verstoß ist in der Probezeit ein schwerwiegender (A-)Verstoß mit Aufbauseminar und Verlängerung der Probezeit.",
+     "l": 1,
+     "k": "StVG § 24c"
+    },
+    {
+     "q": "Ab welcher Blutalkoholkonzentration handelt jeder Kraftfahrer (außerhalb der Probezeit, über 21) ordnungswidrig, auch wenn er keine Ausfallerscheinungen zeigt?",
+     "o": [
+      "0,1 ‰",
+      "0,3 ‰",
+      "1,6 ‰",
+      "0,8 ‰",
+      "0,5 ‰"
+     ],
+     "a": 4,
+     "e": "§ 24a Abs. 1 StVG: Ordnungswidrig handelt, wer mit 0,5 ‰ oder mehr Alkohol im Blut (bzw. 0,25 mg/l in der Atemluft) ein Kraftfahrzeug führt. Folgen sind Bußgeld, Punkte und Fahrverbot. Ab 0,3 ‰ kann bereits eine Straftat vorliegen, wenn Fahrfehler oder Ausfallerscheinungen hinzukommen (§ 316 StGB). 1,6 ‰ ist die Grenze für die MPU-Anordnung.",
+     "l": 2,
+     "k": "StVG § 24a Abs. 1"
+    },
+    {
+     "q": "Ein Fahrer hat 0,4 ‰ und kommt in einer Kurve wegen alkoholbedingter Unaufmerksamkeit von der Fahrbahn ab. Wie ist das rechtlich einzuordnen?",
+     "o": [
+      "Es kann eine Straftat (Trunkenheit im Verkehr bzw. Gefährdung des Straßenverkehrs) sein, weil alkoholbedingte Ausfallerscheinungen vorliegen.",
+      "Es ist erlaubt, weil er unter 0,5 ‰ liegt.",
+      "Es ist nur eine Verwarnung ohne Folgen.",
+      "Es zählt nur als Parkverstoß.",
+      "Es ist nur in der Probezeit strafbar."
+     ],
+     "a": 0,
+     "e": "Schon ab etwa 0,3 ‰ spricht man von relativer Fahruntüchtigkeit: Kommen alkoholtypische Fahrfehler hinzu, ist Trunkenheit im Verkehr (§ 316 StGB) bzw. bei konkreter Gefährdung § 315c StGB erfüllt. Folgen: Geld- oder Freiheitsstrafe, Entziehung der Fahrerlaubnis, Punkte. Die 0,5-‰-Grenze ist kein Freibrief.",
+     "l": 3,
+     "k": "StGB §§ 315c, 316"
+    },
+    {
+     "q": "Ab welchem Wert gilt ein Kraftfahrer nach der Rechtsprechung als absolut fahruntüchtig – unabhängig von Ausfallerscheinungen?",
+     "o": [
+      "0,5 ‰",
+      "1,1 ‰",
+      "0,8 ‰",
+      "2,0 ‰",
+      "3,0 ‰"
+     ],
+     "a": 1,
+     "e": "Nach ständiger Rechtsprechung des Bundesgerichtshofs sind Kraftfahrer ab 1,1 ‰ absolut fahruntüchtig; die Fahrt ist dann immer eine Straftat nach § 316 StGB, ohne dass Fahrfehler nachgewiesen werden müssen. Für Radfahrer liegt der Wert nach der Rechtsprechung bei 1,6 ‰. 0,5 ‰ ist die Ordnungswidrigkeitsgrenze des § 24a StVG.",
+     "l": 3,
+     "k": "StGB § 316 (Rechtsprechung des BGH)"
+    },
+    {
+     "q": "Wie kann man den Alkoholabbau im Körper beschleunigen?",
+     "o": [
+      "mit starkem Kaffee",
+      "mit kalter Dusche",
+      "Gar nicht – nur Zeit hilft; der Körper baut etwa 0,1 bis 0,15 ‰ pro Stunde ab.",
+      "mit viel Essen",
+      "mit Bewegung an frischer Luft"
+     ],
+     "a": 2,
+     "e": "Die Leber baut Alkohol mit nahezu konstanter Geschwindigkeit ab – im Durchschnitt etwa 0,1 bis 0,15 ‰ pro Stunde. Kaffee, kalte Duschen, frische Luft oder Essen machen vielleicht wacher, senken aber den Blutalkohol nicht. Wer abends viel getrunken hat, kann am nächsten Morgen noch über der Grenze liegen ('Restalkohol').",
+     "l": 1
+    },
+    {
+     "q": "Welcher THC-Grenzwert gilt seit August 2024 für Kraftfahrer, die nicht in der Probezeit und mindestens 21 Jahre alt sind?",
+     "o": [
+      "1,0 ng/ml THC im Blutserum",
+      "2,0 ng/ml",
+      "5,0 ng/ml",
+      "3,5 ng/ml",
+      "Es gibt keinen Grenzwert, Cannabis ist erlaubt."
+     ],
+     "a": 3,
+     "e": "Seit dem 22. August 2024 gilt nach § 24a Abs. 1a StVG ein Grenzwert von 3,5 ng/ml THC im Blutserum; wer ihn erreicht oder überschreitet, handelt ordnungswidrig. Wer Cannabis und Alkohol gemischt konsumiert, für den gilt ein absolutes Alkoholverbot. Für Fahranfänger in der Probezeit und unter 21-Jährige gilt ein vollständiges Cannabisverbot am Steuer (§ 24c StVG).",
+     "l": 2,
+     "k": "StVG §§ 24a, 24c"
+    },
+    {
+     "q": "Ein Freund hat einen Joint geraucht und zwei Bier getrunken. Er meint, beides sei jeweils 'unter der Grenze'. Was gilt?",
+     "o": [
+      "Bei Mischkonsum von Cannabis und Alkohol gilt ein striktes Verbot; die Kombination verstärkt die Wirkung, er darf nicht fahren.",
+      "Er darf fahren, wenn er sich fit fühlt.",
+      "Er darf nur auf der Autobahn fahren.",
+      "Er darf fahren, wenn er langsam fährt.",
+      "Er darf fahren, wenn ein Beifahrer aufpasst."
+     ],
+     "a": 0,
+     "e": "Nach der Neuregelung 2024 sieht § 24a StVG für Cannabis-Konsumenten ein Alkoholverbot vor: Wer unter der Wirkung von Cannabis steht, darf nicht zusätzlich alkoholisiert fahren; dafür gibt es eine höhere Geldbuße. Alkohol und Cannabis verstärken sich gegenseitig; Reaktion und Wahrnehmung leiden stark. 'Sich fit fühlen' ist kein verlässliches Kriterium.",
+     "l": 3,
+     "k": "StVG § 24a"
+    },
+    {
+     "q": "Wie lange dauert die Probezeit für Fahranfänger in der Regel?",
+     "o": [
+      "sechs Monate",
+      "ein Jahr",
+      "fünf Jahre",
+      "drei Jahre",
+      "zwei Jahre"
+     ],
+     "a": 4,
+     "e": "Nach § 2a StVG beträgt die Probezeit zwei Jahre ab Erteilung der ersten Fahrerlaubnis. Begeht man einen schwerwiegenden (A-) oder zwei weniger schwerwiegende (B-)Verstöße, muss man an einem Aufbauseminar teilnehmen, und die Probezeit verlängert sich um zwei Jahre auf insgesamt vier Jahre.",
+     "l": 1,
+     "k": "StVG § 2a"
+    },
+    {
+     "q": "Wie viele Punkte im Fahreignungsregister führen zur Entziehung der Fahrerlaubnis?",
+     "o": [
+      "3 Punkte",
+      "5 Punkte",
+      "8 Punkte",
+      "12 Punkte",
+      "18 Punkte"
+     ],
+     "a": 2,
+     "e": "Nach dem Fahreignungs-Bewertungssystem (§ 4 StVG) gilt: 1–3 Punkte Vormerkung, 4–5 Punkte Ermahnung, 6–7 Punkte Verwarnung, ab 8 Punkten wird die Fahrerlaubnis entzogen. 18 Punkte war die Grenze im alten System vor 2014. Punkte verjähren je nach Schwere nach unterschiedlichen Fristen.",
+     "l": 2,
+     "k": "StVG § 4"
+    },
+    {
+     "q": "Sie sehen am Fahrbahnrand einen Ball auf die Straße rollen. Was sollten Sie erwarten und wie reagieren?",
+     "o": [
+      "Nichts, ein Ball ist ungefährlich.",
+      "Ein Kind könnte hinterherlaufen – sofort bremsbereit sein bzw. bremsen.",
+      "Hupen und Tempo halten.",
+      "Den Ball überfahren, um Zeit zu sparen.",
+      "Auf die Gegenfahrbahn ausweichen, ohne zu schauen."
+     ],
+     "a": 1,
+     "e": "Gefahrenlehre heißt: aus Hinweisen auf mögliche Gefahren schließen. Ein rollender Ball deutet fast immer auf spielende Kinder hin, die ihm ohne auf den Verkehr zu achten folgen. § 3 Abs. 2a StVO verlangt gegenüber Kindern, die Geschwindigkeit zu verringern und bremsbereit zu sein. Ausweichen ohne Blick gefährdet andere.",
+     "l": 1,
+     "k": "StVO § 3 Abs. 2a"
+    },
+    {
+     "q": "Ein älterer Mensch mit Rollator überquert langsam die Fahrbahn, obwohl kein Überweg in der Nähe ist. Wie verhalten Sie sich?",
+     "o": [
+      "Hupen, damit er schneller geht.",
+      "Lichthupe geben.",
+      "Knapp hinter ihm vorbeifahren.",
+      "Anhalten bzw. so langsam fahren, dass er gefahrlos hinüberkommt; Geduld haben.",
+      "Weiterfahren, da er keinen Vorrang hat."
+     ],
+     "a": 3,
+     "e": "§ 3 Abs. 2a StVO verpflichtet, sich gegenüber Kindern, Hilfsbedürftigen und älteren Menschen durch Verminderung der Fahrgeschwindigkeit und Bremsbereitschaft so zu verhalten, dass eine Gefährdung ausgeschlossen ist. Hupen oder Lichthupe erschrecken und können zu Stürzen führen. Auch wenn der Fußgänger keinen Vorrang hat, gilt § 1 StVO.",
+     "l": 1,
+     "k": "StVO § 3 Abs. 2a; § 1"
+    },
+    {
+     "q": "Bis zu welchem Alter MÜSSEN Kinder mit dem Fahrrad den Gehweg benutzen (sofern kein baulich getrennter Radweg vorhanden ist)?",
+     "o": [
+      "bis zum vollendeten 8. Lebensjahr",
+      "bis 6 Jahre",
+      "bis 10 Jahre",
+      "bis 12 Jahre",
+      "bis 14 Jahre"
+     ],
+     "a": 0,
+     "e": "§ 2 Abs. 5 StVO: Kinder bis zum vollendeten achten Lebensjahr müssen mit Fahrrädern Gehwege benutzen (oder einen baulich von der Fahrbahn getrennten Radweg), Kinder bis zum vollendeten zehnten Lebensjahr dürfen es. Eine geeignete Aufsichtsperson ab 16 darf das Kind auf dem Gehweg begleiten. Autofahrer müssen deshalb beim Ausfahren aus Grundstücken besonders auf Rad fahrende Kinder achten.",
+     "l": 3,
+     "k": "StVO § 2 Abs. 5"
+    },
+    {
+     "q": "Sie wollen nach dem Parken am Fahrbahnrand aussteigen. Wie vermeiden Sie einen Unfall mit Radfahrern ('Dooring')?",
+     "o": [
+      "Tür schnell öffnen, um niemanden lange zu behindern.",
+      "Vor dem Öffnen in Spiegel und über die Schulter schauen; die Tür mit der rechten Hand öffnen ('Holländischer Griff') und langsam öffnen.",
+      "Hupen und dann die Tür aufreißen.",
+      "Nur nachts in den Spiegel schauen.",
+      "Warnblinklicht einschalten und sofort aussteigen."
+     ],
+     "a": 1,
+     "e": "§ 14 Abs. 1 StVO: Wer ein- oder aussteigt, muss sich so verhalten, dass eine Gefährdung anderer ausgeschlossen ist. Der 'Holländische Griff' (Fahrertür mit der rechten Hand öffnen) dreht den Oberkörper automatisch nach hinten und erleichtert den Schulterblick. Plötzlich geöffnete Türen gehören zu den häufigsten Ursachen schwerer Radunfälle in Städten.",
+     "l": 2,
+     "k": "StVO § 14 Abs. 1"
+    },
+    {
+     "q": "Was ist der 'tote Winkel'?",
+     "o": [
+      "eine besonders scharfe Kurve",
+      "eine Lichtanlage am Bahnübergang",
+      "ein Parkverbot an Kreuzungen",
+      "der Bremsweg auf nasser Straße",
+      "ein Bereich neben oder hinter dem Fahrzeug, den man weder direkt noch über die Spiegel sieht"
+     ],
+     "a": 4,
+     "e": "Trotz Innen- und Außenspiegeln gibt es Bereiche, die man nicht einsehen kann. Besonders rechts hinten (beim Rechtsabbiegen) und links hinten (beim Spurwechsel) können Radfahrer, Motorräder oder Pkw verschwinden. Abhilfe: Schulterblick. Bei Lkw ist der tote Winkel deutlich größer; Radfahrer sollten sich nie rechts neben einen abbiegenden Lkw stellen.",
+     "l": 1
+    },
+    {
+     "q": "Nachts erscheint ein Reh im Scheinwerferlicht auf der Landstraße. Was ist richtig?",
+     "o": [
+      "Fernlicht anlassen und stark ausweichen.",
+      "Beschleunigen, um schnell vorbeizukommen.",
+      "Abblenden, hupen, kontrolliert bremsen und das Lenkrad festhalten; nicht riskant ausweichen.",
+      "Licht ausschalten.",
+      "Nach links auf die Gegenfahrbahn ausweichen."
+     ],
+     "a": 2,
+     "e": "Wild bleibt im Fernlicht oft wie gelähmt stehen. Abblenden und Hupen helfen, damit es flüchtet. Gleichzeitig kontrolliert bremsen und die Spur halten. Riskante Ausweichmanöver führen häufig zu schwereren Unfällen (Baum, Gegenverkehr) als der Zusammenstoß. Nach einem Wildunfall: Unfallstelle sichern, Polizei verständigen, das Tier nicht mitnehmen.",
+     "l": 2
+    },
+    {
+     "q": "Ihr Fahrzeug schwimmt bei starkem Regen auf einer Wasserschicht ('Aquaplaning'). Wie reagieren Sie?",
+     "o": [
+      "Stark bremsen und gegenlenken.",
+      "Die Handbremse ziehen.",
+      "Vollgas geben, um durch das Wasser zu kommen.",
+      "Auskuppeln bzw. Gas wegnehmen, Lenkrad gerade halten, nicht bremsen, bis die Reifen wieder greifen.",
+      "Den Motor abstellen."
+     ],
+     "a": 3,
+     "e": "Beim Aquaplaning verlieren die Reifen den Kontakt zur Fahrbahn; Lenken und Bremsen wirken kaum. Richtig ist, Gas wegzunehmen bzw. auszukuppeln und die Räder gerade zu halten, damit das Fahrzeug beim Wiederaufsetzen nicht ausbricht. Vorbeugen: Geschwindigkeit an Regen anpassen, ausreichende Profiltiefe – je mehr Profil, desto besser wird Wasser verdrängt.",
+     "l": 2
+    },
+    {
+     "q": "Welche Mindestprofiltiefe schreibt die StVZO für Pkw-Reifen vor?",
+     "o": [
+      "0,8 mm",
+      "1,6 mm",
+      "1,0 mm",
+      "3,0 mm",
+      "4,0 mm"
+     ],
+     "a": 1,
+     "e": "§ 36 Abs. 2 StVZO schreibt mindestens 1,6 mm Profiltiefe in den Hauptrillen über die gesamte Lauffläche vor. Experten empfehlen bei Sommerreifen mindestens 3 mm und bei Winterreifen mindestens 4 mm, weil Bremsweg und Aquaplaning-Gefahr mit abnehmendem Profil deutlich zunehmen. Zu wenig Profil kostet Bußgeld und Punkt.",
+     "l": 2,
+     "k": "StVZO § 36 Abs. 2"
+    },
+    {
+     "q": "Wann müssen Pkw nach der StVO Winterreifen haben?",
+     "o": [
+      "vom 1. Oktober bis 31. März, unabhängig vom Wetter",
+      "nur im Gebirge",
+      "bei Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte (situative Winterreifenpflicht)",
+      "nur auf Autobahnen",
+      "nie, Winterreifen sind freiwillig"
+     ],
+     "a": 2,
+     "e": "§ 2 Abs. 3a StVO: Bei winterlichen Straßenverhältnissen (Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte) dürfen Kraftfahrzeuge nur mit Reifen gefahren werden, die das Alpine-Symbol (Bergpiktogramm mit Schneeflocke) tragen. Eine feste Datumsregel gibt es nicht ('O bis O' ist nur eine Faustregel). Reifen nur mit M+S-Kennzeichnung genügen seit Oktober 2024 nicht mehr.",
+     "l": 3,
+     "k": "StVO § 2 Abs. 3a"
+    },
+    {
+     "q": "Wie oft muss ein privat genutzter Pkw in der Regel zur Hauptuntersuchung (HU)?",
+     "o": [
+      "alle zwei Jahre; bei Neufahrzeugen erstmals nach drei Jahren",
+      "jedes Jahr",
+      "alle fünf Jahre",
+      "nur beim Verkauf",
+      "nur nach einem Unfall"
+     ],
+     "a": 0,
+     "e": "§ 29 StVZO mit Anlage VIII: Pkw müssen alle 24 Monate zur Hauptuntersuchung; bei erstmals zugelassenen Pkw ist die erste HU nach 36 Monaten fällig. Die Plakette am hinteren Kennzeichen zeigt Monat und Jahr der nächsten Prüfung. Wer die Frist deutlich überschreitet, riskiert ein Bußgeld und ggf. einen Punkt.",
+     "l": 2,
+     "k": "StVZO § 29"
+    },
+    {
+     "q": "Welche Dokumente müssen Sie beim Fahren mit Ihrem Pkw mitführen?",
+     "o": [
+      "Personalausweis und Geburtsurkunde",
+      "Versicherungspolice und Steuerbescheid",
+      "Zulassungsbescheinigung Teil II (Fahrzeugbrief) und Kaufvertrag",
+      "Führerschein und Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+      "nur den Personalausweis"
+     ],
+     "a": 3,
+     "e": "Führerschein (§ 4 Abs. 2 FeV) und Zulassungsbescheinigung Teil I (§ 11 Abs. 6 FZV) sind mitzuführen und zuständigen Personen auf Verlangen auszuhändigen. Die Zulassungsbescheinigung Teil II (früher Fahrzeugbrief) dokumentiert das Eigentum und gehört sicher zu Hause aufbewahrt – nicht ins Auto, das erschwert Diebstahl und Weiterverkauf.",
+     "l": 1,
+     "k": "FeV § 4 Abs. 2; FZV § 11 Abs. 6"
+    },
+    {
+     "q": "Welche Ausrüstung muss in einem Pkw vorhanden sein?",
+     "o": [
+      "Feuerlöscher und Ersatzlampen",
+      "Ersatzrad und Wagenheber in jedem Fall",
+      "Schneeketten und Abschleppseil",
+      "Kindersitz und Dachbox",
+      "Warndreieck, Verbandkasten und mindestens eine Warnweste"
+     ],
+     "a": 4,
+     "e": "Nach der StVZO müssen in Pkw ein Verbandkasten (§ 35h), ein Warndreieck und mindestens eine Warnweste (§ 53a) mitgeführt werden. Feuerlöscher sind für bestimmte Busse vorgeschrieben, nicht für Pkw. Ersatzrad, Ketten oder Abschleppseil sind sinnvoll, aber nicht allgemein vorgeschrieben (Schneeketten nur, wo Zeichen 268 es anordnet).",
+     "l": 2,
+     "k": "StVZO §§ 35h, 53a"
+    },
+    {
+     "q": "Was ist ein Merkmal umweltbewussten Fahrens?",
+     "o": [
+      "im niedrigen Gang hochtourig fahren",
+      "mit offenen Fenstern auf der Autobahn rasen",
+      "den Motor im Stand warmlaufen lassen",
+      "früh hochschalten, vorausschauend rollen lassen, unnötige Lasten und Dachträger entfernen, Reifendruck prüfen",
+      "häufig stark beschleunigen und bremsen"
+     ],
+     "a": 3,
+     "e": "Spritsparend fährt, wer niedertourig (früh hochschalten) und vorausschauend fährt und die Schubabschaltung beim Rollen nutzt. Dachboxen und zu geringer Reifendruck erhöhen den Verbrauch. Warmlaufenlassen im Stand ist sogar verboten (§ 30 Abs. 1 StVO) und schadet dem Motor eher, weil er im Leerlauf langsam warm wird.",
+     "l": 1,
+     "k": "StVO § 30 Abs. 1"
+    },
+    {
+     "q": "Welche Verhaltensweise verbietet § 30 StVO ausdrücklich?",
+     "o": [
+      "das Benutzen der Klimaanlage",
+      "Fahren am Sonntag für Pkw",
+      "das unnötige Laufenlassen von Fahrzeugmotoren und unnützes Hin- und Herfahren innerhalb geschlossener Ortschaften, wenn andere dadurch belästigt werden",
+      "Radio hören",
+      "Fahren mit Winterreifen im Sommer"
+     ],
+     "a": 2,
+     "e": "§ 30 Abs. 1 StVO: Bei der Benutzung von Fahrzeugen sind unnötiger Lärm und vermeidbare Abgasbelästigungen verboten. Insbesondere ist es verboten, Fahrzeugmotoren unnötig laufen zu lassen und Fahrzeugtüren übermäßig laut zu schließen; unnützes Hin- und Herfahren innerorts ist verboten, wenn Andere dadurch belästigt werden. Das Sonntagsfahrverbot betrifft nur bestimmte Lkw (§ 30 Abs. 3).",
+     "l": 3,
+     "k": "StVO § 30"
+    },
+    {
+     "q": "Woran erkennen Sie, dass Sie bei langer Fahrt zu müde sind, und was sollten Sie tun?",
+     "o": [
+      "Müdigkeit kann man mit lauter Musik und offenem Fenster dauerhaft bekämpfen.",
+      "häufiges Gähnen, brennende Augen, Abweichen von der Spur – sofort eine Pause einlegen, notfalls kurz schlafen",
+      "Müdigkeit ist nur nachts gefährlich.",
+      "Man fährt schneller, um früher anzukommen.",
+      "Man trinkt Energydrinks und fährt weiter, egal wie lange."
+     ],
+     "a": 1,
+     "e": "Warnzeichen sind Gähnen, schwere Augenlider, Frösteln, Konzentrationsprobleme und das Verpassen von Abfahrten oder Schildern. Sekundenschlaf bei 100 km/h bedeutet etwa 28 m Blindflug pro Sekunde. Wirksam sind nur Pausen und Schlaf; Musik, Frischluft oder Koffein helfen höchstens kurz. Empfehlung: etwa alle zwei Stunden eine Pause.",
+     "l": 1
+    },
+    {
+     "q": "Bei der Vollbremsung eines Pkw mit ABS stellen Sie fest, dass das Bremspedal pulsiert. Was bedeutet das, und wie handeln Sie?",
+     "o": [
+      "Das ABS regelt; Bremspedal kräftig durchgetreten lassen und dabei um das Hindernis herumlenken, wenn nötig.",
+      "Die Bremse ist defekt; Fuß vom Pedal nehmen.",
+      "Man muss stotternd bremsen wie ohne ABS.",
+      "Die Handbremse zusätzlich ziehen.",
+      "Den Motor abstellen."
+     ],
+     "a": 0,
+     "e": "Das Antiblockiersystem verhindert das Blockieren der Räder; das Pulsieren zeigt, dass es arbeitet. Der Fahrer soll das Pedal voll durchtreten und halten. Dadurch bleibt das Fahrzeug lenkbar, man kann einem Hindernis ausweichen. 'Stotterbremsen' war eine Technik für Fahrzeuge ohne ABS und verlängert mit ABS den Bremsweg.",
+     "l": 3
+    },
+    {
+     "q": "Sie kommen als Erster an einen Unfall mit Verletzten. Welche Reihenfolge ist richtig?",
+     "o": [
+      "Fotos machen, dann weiterfahren",
+      "Abwarten, ob jemand anders hilft",
+      "Verletzte sofort aus dem Auto ziehen, ohne zu sichern",
+      "Nur die Polizei rufen und warten",
+      "Eigenes Fahrzeug sichern (Warnblinker, Warnweste), Unfallstelle absichern, Notruf 112, Erste Hilfe leisten"
+     ],
+     "a": 4,
+     "e": "Zuerst Eigenschutz und Absicherung (Warnblinklicht, Warnweste, Warndreieck), damit kein Folgeunfall entsteht; dann Notruf 112 (Wo? Was? Wie viele Verletzte? Welche Verletzungen? Warten auf Rückfragen) und Erste Hilfe. Wer nicht hilft, obwohl es zumutbar ist, macht sich nach § 323c StGB strafbar. Gaffen und Fotografieren von Verletzten ist zudem strafbar.",
+     "l": 2,
+     "k": "StGB § 323c; StVO § 34"
+    },
+    {
+     "q": "Sie haben beim Ausparken ein anderes Auto leicht beschädigt; der Halter ist nicht da. Was müssen Sie tun?",
+     "o": [
+      "Einen Zettel mit Ihrer Telefonnummer hinterlassen und wegfahren.",
+      "Den Schaden selbst reparieren.",
+      "Sofort wegfahren, da der Schaden gering ist.",
+      "Eine angemessene Zeit warten; erscheint niemand, die Polizei verständigen bzw. unverzüglich die Feststellungen nachträglich ermöglichen.",
+      "Nur der Versicherung später Bescheid geben."
+     ],
+     "a": 3,
+     "e": "§ 142 StGB (Unerlaubtes Entfernen vom Unfallort): Ein Unfallbeteiligter muss am Unfallort eine angemessene Zeit warten, um Feststellungen zu ermöglichen. Erscheint niemand, muss er die Feststellungen unverzüglich nachträglich ermöglichen, z. B. über die Polizei. Ein Zettel an der Windschutzscheibe reicht nicht und schützt nicht vor Strafbarkeit wegen 'Unfallflucht'.",
+     "l": 3,
+     "k": "StGB § 142; StVO § 34"
+    }
+   ]
+  }
+ ]
+}

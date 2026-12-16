@@ -1,0 +1,1644 @@
+{
+ "id": "u_fr_code",
+ "name": "Code de la route (examen théorique)",
+ "color": "0xFF1C4E80",
+ "topics": [
+  {
+   "id": "ufr_code_circulation",
+   "title": "Circulation : priorités, intersections, dépassement, vitesses, stationnement",
+   "minutes": 8,
+   "summary": [
+    [
+     "L'examen théorique général (ETG)",
+     "L'épreuve compte 40 questions à choix multiples illustrées par des photos ou des vidéos ; il faut au moins 35 bonnes réponses. Le programme officiel est réparti en dix thèmes : circulation routière, conducteur, route, autres usagers, notions diverses, premiers secours, prendre et quitter son véhicule, mécanique et équipements, sécurité des passagers et du véhicule, environnement."
+    ],
+    [
+     "Position sur la chaussée",
+     "Le conducteur circule près du bord droit de la chaussée autant que le permet l'état de la route (art. R412-9). Sur une route à plusieurs voies, on emprunte la voie la plus à droite ; les voies de gauche servent au dépassement. Les lignes continues ne doivent être ni franchies ni chevauchées (art. R412-19)."
+    ],
+    [
+     "Régimes de priorité",
+     "En l'absence de signalisation, la priorité à droite s'applique (art. R415-5). Le panneau stop impose l'arrêt à la limite de la chaussée puis de céder le passage (art. R415-6) ; le cédez-le-passage impose de céder sans arrêt obligatoire (art. R415-7). À l'entrée d'un carrefour à sens giratoire signalé, on cède le passage aux usagers qui circulent sur l'anneau (art. R415-10)."
+    ],
+    [
+     "Usagers prioritaires",
+     "On cède le passage au piéton qui s'engage régulièrement ou manifeste clairement son intention de traverser (art. R415-11). Les véhicules d'intérêt général prioritaires (police, pompiers, SAMU) annonçant leur approche par avertisseurs spéciaux bénéficient de la priorité de passage (art. R415-12)."
+    ],
+    [
+     "Dépassement",
+     "On dépasse par la gauche, après avoir vérifié que la voie est libre sur une distance suffisante, que l'on n'est pas soi-même en train d'être dépassé, et que l'on pourra se rabattre sans gêner (art. R414-4). Pour dépasser un cycliste, il faut laisser au moins 1 m en agglomération et 1,50 m hors agglomération."
+    ],
+    [
+     "Vitesses maximales",
+     "Agglomération : 50 km/h (art. R413-3). Hors agglomération (art. R413-2) : 80 km/h sur les routes bidirectionnelles sans séparateur central (sauf relèvement local signalé), 110 km/h sur les routes à chaussées séparées, 130 km/h sur autoroute. Par pluie : 110, 100 et 80. Visibilité inférieure à 50 m : 50 km/h partout (art. R413-4)."
+    ],
+    [
+     "Jeunes conducteurs",
+     "Pendant le permis probatoire, les vitesses sont abaissées (art. R413-5) : 110 km/h sur autoroute, 100 km/h sur route à chaussées séparées, 80 km/h ailleurs hors agglomération. Le signe distinctif « A » est apposé à l'arrière du véhicule."
+    ],
+    [
+     "Distances de sécurité",
+     "La distance avec le véhicule qui précède correspond au moins à l'espace parcouru en deux secondes (art. R412-12). Repère pratique : deux traits de la ligne de rive sur autoroute. Pour estimer la distance d'arrêt sur sol sec, on ajoute la distance parcourue pendant le temps de réaction (chiffre des dizaines × 3) et la distance de freinage (chiffre des dizaines au carré)."
+    ],
+    [
+     "Arrêt et stationnement",
+     "L'arrêt est une immobilisation momentanée, conducteur à bord ou à proximité ; le stationnement dure davantage. Certains stationnements sont « gênants » (art. R417-10) et d'autres « très gênants » (art. R417-11), comme le stationnement sur un trottoir ou sur une place réservée aux personnes handicapées sans carte."
+    ]
+   ],
+   "mustKnow": [
+    "ETG : 40 questions, au moins 35 bonnes réponses pour réussir.",
+    "Sans signalisation : priorité à droite (art. R415-5).",
+    "Stop : arrêt obligatoire à la limite de la chaussée (art. R415-6) ; cédez-le-passage : pas d'arrêt obligatoire (art. R415-7).",
+    "Giratoire signalé : on cède le passage aux véhicules déjà sur l'anneau (art. R415-10).",
+    "Vitesses : 50 en agglomération ; 80 / 110 / 130 hors agglomération ; par pluie 80 / 100 / 110 ; 50 si visibilité < 50 m.",
+    "Probatoire : 80 / 100 / 110 km/h et disque « A » à l'arrière.",
+    "Distance de sécurité : au moins 2 secondes (art. R412-12).",
+    "Dépasser un cycliste : 1 m en agglomération, 1,50 m hors agglomération.",
+    "Ligne continue : interdit de la franchir ou de la chevaucher (art. R412-19).",
+    "Stationnement sur trottoir ou place handicapé : très gênant (art. R417-11)."
+   ],
+   "haps": [
+    {
+     "f": "Différence entre stop et cédez-le-passage ?",
+     "b": "Stop : arrêt complet obligatoire puis céder le passage. Cédez-le-passage : on ralentit, on s'arrête seulement si un usager prioritaire arrive.",
+     "hot": true
+    },
+    {
+     "f": "Vitesses maximales par temps de pluie (permis définitif) ?",
+     "b": "Autoroute 110 km/h, route à chaussées séparées 100 km/h, autres routes hors agglomération 80 km/h.",
+     "hot": true
+    },
+    {
+     "f": "Calcul rapide de la distance d'arrêt sur sol sec à 70 km/h ?",
+     "b": "Réaction : 7 × 3 = 21 m ; freinage : 7 × 7 = 49 m ; total environ 70 m."
+    },
+    {
+     "f": "Distance latérale pour dépasser un cycliste ?",
+     "b": "Au moins 1 m en agglomération, 1,50 m hors agglomération."
+    },
+    {
+     "f": "Qui est prioritaire à l'entrée d'un giratoire signalé ?",
+     "b": "Les usagers qui circulent déjà sur l'anneau ; celui qui entre cède le passage."
+    },
+    {
+     "f": "Vitesse maximale si la visibilité est inférieure à 50 m ?",
+     "b": "50 km/h, sur toutes les routes, autoroutes comprises."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Combien de bonnes réponses faut-il au minimum pour réussir l'examen théorique général du permis B, composé de 40 questions ?",
+     "o": [
+      "35",
+      "32",
+      "36",
+      "30",
+      "38"
+     ],
+     "a": 0,
+     "e": "L'ETG comporte 40 questions et le candidat doit obtenir au moins 35 bonnes réponses, c'est-à-dire commettre au plus 5 fautes. Avec 30 ou 32 bonnes réponses, il échoue ; 36 et 38 bonnes réponses permettent de réussir, mais ce ne sont pas des seuils : le minimum exigé est bien 35.",
+     "l": 1,
+     "k": "Examen théorique général (format en vigueur)"
+    },
+    {
+     "q": "À une intersection sans aucun panneau ni feu, deux voitures arrivent en même temps. Laquelle doit céder le passage ?",
+     "o": [
+      "Celle qui roule le plus vite",
+      "Celle qui vient de la route la plus large",
+      "Celle qui a l'autre véhicule à sa droite",
+      "Celle qui tourne à droite",
+      "Celle qui arrive de la route en meilleur état"
+     ],
+     "a": 2,
+     "e": "Sans signalisation, c'est la règle générale de la priorité à droite qui s'applique : le conducteur doit céder le passage au véhicule venant de sa droite. La largeur de la route, son revêtement, la vitesse ou la direction prise ne créent aucune priorité. C'est une erreur fréquente de croire que la « grande » route est prioritaire sans panneau.",
+     "l": 1,
+     "k": "Code de la route, art. R415-5"
+    },
+    {
+     "q": "Que doit faire le conducteur face à un panneau octogonal rouge portant l'inscription STOP ?",
+     "o": [
+      "S'arrêter uniquement la nuit",
+      "Marquer un arrêt complet à la limite de la chaussée abordée, puis céder le passage",
+      "S'arrêter seulement si un véhicule arrive à droite",
+      "Ralentir fortement et passer si personne n'arrive",
+      "Klaxonner avant de s'engager"
+     ],
+     "a": 1,
+     "e": "Le stop impose toujours un arrêt complet, même si la route semble vide, à la limite de la chaussée abordée (souvent matérialisée par une ligne continue large). Le conducteur cède ensuite le passage aux véhicules circulant sur l'autre route, à gauche comme à droite, et ne s'engage qu'en toute sécurité. Un simple ralentissement est une infraction.",
+     "l": 1,
+     "k": "Code de la route, art. R415-6"
+    },
+    {
+     "q": "Un panneau triangulaire pointe en bas, bordé de rouge, est placé à l'entrée d'une intersection. Quelle affirmation est exacte ?",
+     "o": [
+      "On est prioritaire sur la route croisée",
+      "La priorité à droite s'applique normalement",
+      "On doit toujours s'arrêter complètement",
+      "Seuls les poids lourds doivent céder le passage",
+      "On doit céder le passage aux véhicules de l'autre route, sans arrêt obligatoire si la voie est libre"
+     ],
+     "a": 4,
+     "e": "Ce panneau est le cédez-le-passage. Il oblige à céder le passage aux usagers circulant sur l'autre route, de gauche comme de droite. Contrairement au stop, l'arrêt n'est obligatoire que si un usager prioritaire arrive ou si la visibilité l'impose. Il supprime donc la priorité à droite pour celui qui l'aborde et concerne tous les véhicules.",
+     "l": 1,
+     "k": "Code de la route, art. R415-7"
+    },
+    {
+     "q": "Vous arrivez à un carrefour à sens giratoire annoncé par un panneau cédez-le-passage. Un véhicule circule déjà sur l'anneau, à votre gauche. Que faites-vous ?",
+     "o": [
+      "J'entre car je viens de sa droite",
+      "J'entre en klaxonnant",
+      "J'entre si je vais tout droit",
+      "Je lui cède le passage avant d'entrer",
+      "J'attends qu'il ait fait un tour complet"
+     ],
+     "a": 3,
+     "e": "Dans un carrefour à sens giratoire signalé, le conducteur qui entre doit céder le passage aux usagers circulant sur la chaussée qui ceinture le carrefour, quelle que soit la route d'où il vient. Le fait de venir de leur droite ne donne donc aucune priorité ici. Attendre un tour complet n'a pas de sens : il suffit d'attendre que l'espace soit suffisant.",
+     "l": 1,
+     "k": "Code de la route, art. R415-10"
+    },
+    {
+     "q": "En agglomération, sauf signalisation contraire, quelle est la vitesse maximale autorisée pour une voiture ?",
+     "o": [
+      "45 km/h",
+      "30 km/h",
+      "50 km/h",
+      "60 km/h",
+      "70 km/h"
+     ],
+     "a": 2,
+     "e": "La vitesse maximale générale en agglomération est de 50 km/h. Le maire peut l'abaisser (zones 30, de plus en plus nombreuses) ou, sur certains axes, la relever à 70 km/h par une signalisation spécifique. Les valeurs 30 et 70 existent donc, mais elles résultent toujours d'un panneau ; 45 et 60 km/h ne correspondent à aucune règle générale.",
+     "l": 1,
+     "k": "Code de la route, art. R413-3"
+    },
+    {
+     "q": "Sur autoroute, par temps sec, quelle est la vitesse maximale autorisée pour un conducteur titulaire d'un permis définitif ?",
+     "o": [
+      "100 km/h",
+      "120 km/h",
+      "130 km/h",
+      "110 km/h",
+      "140 km/h"
+     ],
+     "a": 2,
+     "e": "Sur autoroute, la vitesse maximale est de 130 km/h par temps sec pour un conducteur au permis définitif. Elle passe à 110 km/h par temps de pluie ou d'autres précipitations, ainsi que pour le conducteur en permis probatoire. 120 et 140 km/h ne correspondent à aucune règle française ; 100 km/h est la limite des routes à chaussées séparées par pluie.",
+     "l": 1,
+     "k": "Code de la route, art. R413-2"
+    },
+    {
+     "q": "Vous roulez sur une route départementale à double sens, sans séparateur central, hors agglomération. Aucun panneau ne modifie la vitesse. Quelle vitesse maximale devez-vous respecter ?",
+     "o": [
+      "110 km/h",
+      "100 km/h",
+      "70 km/h",
+      "80 km/h",
+      "90 km/h"
+     ],
+     "a": 3,
+     "e": "Depuis 2018, la vitesse maximale sur les routes bidirectionnelles sans séparateur central est de 80 km/h. Le gestionnaire de la voirie peut la relever à 90 km/h sur certaines sections, mais seulement avec une signalisation adaptée. Sans panneau, on applique donc 80 km/h. 110 km/h concerne les routes à chaussées séparées par un terre-plein central.",
+     "l": 2,
+     "k": "Code de la route, art. R413-2"
+    },
+    {
+     "q": "Il pleut. Vous roulez sur une route à deux chaussées séparées par un terre-plein central, limitée habituellement à 110 km/h. Quelle est votre vitesse maximale ?",
+     "o": [
+      "100 km/h",
+      "70 km/h",
+      "110 km/h",
+      "80 km/h",
+      "90 km/h"
+     ],
+     "a": 0,
+     "e": "Par temps de pluie ou d'autres précipitations, les vitesses maximales hors agglomération sont abaissées : 130 devient 110 sur autoroute, 110 devient 100 sur les routes à chaussées séparées, et 80 reste 80 sur les autres routes. Ici la bonne valeur est donc 100 km/h. Garder 110 km/h serait un excès de vitesse.",
+     "l": 3,
+     "k": "Code de la route, art. R413-2"
+    },
+    {
+     "q": "Un épais brouillard limite la visibilité à environ 40 mètres sur l'autoroute. Quelle vitesse maximale s'impose ?",
+     "o": [
+      "50 km/h",
+      "70 km/h",
+      "80 km/h",
+      "110 km/h",
+      "90 km/h"
+     ],
+     "a": 0,
+     "e": "Lorsque la visibilité est inférieure à 50 mètres, la vitesse maximale est de 50 km/h sur toutes les routes, y compris sur autoroute. Il faut aussi allumer les feux de brouillard (arrière notamment) et augmenter fortement les distances. 110 km/h est la limite par pluie, pas par brouillard dense ; les autres valeurs ne correspondent à aucune règle.",
+     "l": 2,
+     "k": "Code de la route, art. R413-4"
+    },
+    {
+     "q": "Léa a obtenu son permis il y a huit mois (sans apprentissage anticipé). Quelle est sa vitesse maximale sur autoroute par temps sec ?",
+     "o": [
+      "90 km/h",
+      "100 km/h",
+      "130 km/h",
+      "110 km/h",
+      "120 km/h"
+     ],
+     "a": 3,
+     "e": "Pendant la période probatoire, la vitesse maximale est abaissée à 110 km/h sur les autoroutes, 100 km/h sur les routes à chaussées séparées et 80 km/h sur les autres routes hors agglomération. Léa doit aussi apposer le signe distinctif « A » à l'arrière de son véhicule. 130 km/h n'est permis qu'avec un permis définitif.",
+     "l": 1,
+     "k": "Code de la route, art. R413-5"
+    },
+    {
+     "q": "Quelle distance minimale faut-il laisser avec le véhicule qui vous précède ?",
+     "o": [
+      "Au moins la distance parcourue en 2 secondes",
+      "Aucune distance n'est imposée par le code",
+      "Une longueur de voiture par tranche de 50 km/h",
+      "La distance parcourue en 1 seconde",
+      "Au moins 10 mètres en toutes circonstances"
+     ],
+     "a": 0,
+     "e": "Le code de la route impose une distance de sécurité au moins égale à la distance parcourue pendant un délai de deux secondes. Cette règle s'adapte automatiquement à la vitesse : plus on roule vite, plus la distance en mètres est grande. Une valeur fixe en mètres serait insuffisante à vitesse élevée, et une seconde ne couvre pas le temps de réaction.",
+     "l": 1,
+     "k": "Code de la route, art. R412-12"
+    },
+    {
+     "q": "À 90 km/h sur sol sec, combien de mètres environ parcourt-on en deux secondes ?",
+     "o": [
+      "36 m",
+      "50 m",
+      "25 m",
+      "180 m",
+      "90 m"
+     ],
+     "a": 1,
+     "e": "90 km/h correspondent à 90 000 m en 3 600 s, soit 25 m par seconde. En deux secondes, le véhicule parcourt donc 25 × 2 = 50 m, ce qui est la distance de sécurité minimale à cette vitesse. Le repère « chiffre des dizaines × 6 » donne 9 × 6 = 54 m, ordre de grandeur cohérent. 25 m correspond à une seule seconde.",
+     "l": 2,
+     "k": "Code de la route, art. R412-12"
+    },
+    {
+     "q": "Avec la méthode d'estimation usuelle (réaction = dizaines × 3 ; freinage sur sol sec = dizaines au carré), quelle est la distance d'arrêt approximative à 50 km/h ?",
+     "o": [
+      "25 m",
+      "15 m",
+      "40 m",
+      "75 m",
+      "55 m"
+     ],
+     "a": 2,
+     "e": "À 50 km/h, le chiffre des dizaines est 5. Distance parcourue pendant le temps de réaction : 5 × 3 = 15 m. Distance de freinage sur sol sec : 5 × 5 = 25 m. Distance d'arrêt : 15 + 25 = 40 m. Les réponses 15 et 25 ne prennent qu'une des deux composantes ; 55 et 75 m surestiment fortement le résultat.",
+     "l": 2,
+     "k": "Repère pédagogique (distance d'arrêt)"
+    },
+    {
+     "q": "Avec la même méthode, quelle est la distance d'arrêt approximative à 90 km/h sur sol sec ?",
+     "o": [
+      "27 m",
+      "90 m",
+      "135 m",
+      "81 m",
+      "108 m"
+     ],
+     "a": 4,
+     "e": "À 90 km/h : réaction 9 × 3 = 27 m ; freinage sur sol sec 9 × 9 = 81 m ; total 27 + 81 = 108 m. On voit qu'en passant de 50 à 90 km/h, la distance d'arrêt fait plus que doubler (40 m contre 108 m), car le freinage croît avec le carré de la vitesse. 81 m oublie la réaction, 27 m oublie le freinage.",
+     "l": 3,
+     "k": "Repère pédagogique (distance d'arrêt)"
+    },
+    {
+     "q": "Pourquoi la distance de freinage augmente-t-elle beaucoup plus vite que la vitesse ?",
+     "o": [
+      "Parce que le poids du véhicule augmente avec la vitesse",
+      "Parce que le temps de réaction double avec la vitesse",
+      "Parce qu'elle est proportionnelle au carré de la vitesse",
+      "Parce que les freins chauffent seulement au-delà de 90 km/h",
+      "Parce que l'ABS se désactive à grande vitesse"
+     ],
+     "a": 2,
+     "e": "L'énergie cinétique d'un véhicule vaut 1/2 · m · v^2 : elle est proportionnelle au carré de la vitesse, et les freins doivent dissiper toute cette énergie. Doubler la vitesse multiplie donc environ par quatre la distance de freinage. Le temps de réaction, lui, ne dépend pas de la vitesse ; seule la distance parcourue pendant ce temps augmente proportionnellement.",
+     "l": 3,
+     "k": "Notions de physique appliquées à la conduite"
+    },
+    {
+     "q": "Vous suivez un cycliste hors agglomération. Quelle distance latérale minimale devez-vous laisser pour le dépasser ?",
+     "o": [
+      "0,50 m",
+      "Aucune, s'il roule sur l'accotement",
+      "2 m",
+      "1,50 m",
+      "1 m"
+     ],
+     "a": 3,
+     "e": "Pour dépasser un cycliste, un piéton, un cavalier ou un véhicule à traction animale, le conducteur doit laisser au moins 1 m en agglomération et 1,50 m hors agglomération. Hors agglomération, la vitesse plus élevée crée un souffle déstabilisant, d'où la marge plus large. Si l'on ne peut pas respecter cette distance, on attend derrière le cycliste.",
+     "l": 2,
+     "k": "Code de la route, art. R414-4"
+    },
+    {
+     "q": "Parmi ces conditions, laquelle n'est PAS exigée avant d'entreprendre un dépassement ?",
+     "o": [
+      "S'assurer qu'on peut le faire sans danger",
+      "Disposer d'une distance suffisante pour se rabattre sans gêner",
+      "Avertir de son intention par le clignotant",
+      "Avoir allumé ses feux de route",
+      "Vérifier qu'aucun conducteur derrière n'a commencé à vous dépasser"
+     ],
+     "a": 3,
+     "e": "Avant de dépasser, le conducteur doit s'assurer qu'il peut le faire sans danger, qu'il n'est pas lui-même en train d'être dépassé, que la voie est libre sur une distance suffisante, qu'il pourra se rabattre sans gêner, et il doit signaler son intention. Allumer ses feux de route n'est jamais une condition du dépassement ; de jour, cela n'a pas de sens.",
+     "l": 3,
+     "k": "Code de la route, art. R414-4"
+    },
+    {
+     "q": "Une ligne blanche continue sépare les deux sens de circulation. Que vous est-il interdit de faire ?",
+     "o": [
+      "La franchir ou la chevaucher",
+      "Rouler à sa droite",
+      "Allumer ses feux de croisement",
+      "Freiner à sa hauteur",
+      "Doubler un piéton en restant dans sa voie"
+     ],
+     "a": 0,
+     "e": "Une ligne continue ne doit être ni franchie ni chevauchée. On ne peut donc pas l'utiliser pour dépasser, ni tourner à gauche en la traversant. En revanche, rouler à sa droite est la règle normale. Dépasser un piéton sans franchir la ligne, freiner ou allumer ses feux de croisement ne posent aucun problème au regard de cette règle.",
+     "l": 1,
+     "k": "Code de la route, art. R412-19"
+    },
+    {
+     "q": "Vous circulez sur une route à trois voies dans votre sens, sans véhicule à dépasser. Quelle voie devez-vous emprunter ?",
+     "o": [
+      "La voie du milieu",
+      "La voie la plus à droite",
+      "La voie la plus à gauche",
+      "Celle où la circulation est la plus fluide",
+      "N'importe laquelle"
+     ],
+     "a": 1,
+     "e": "Le conducteur doit maintenir son véhicule près du bord droit de la chaussée ; sur une route à plusieurs voies de même sens, il circule donc sur la voie de droite et n'utilise les voies de gauche que pour dépasser. Rester sur la voie du milieu sans raison gêne les autres usagers et peut provoquer des dépassements par la droite, dangereux et interdits.",
+     "l": 1,
+     "k": "Code de la route, art. R412-9"
+    },
+    {
+     "q": "Un véhicule de pompiers arrive derrière vous, gyrophares et deux-tons en fonctionnement. Quelle est la bonne attitude ?",
+     "o": [
+      "Accélérer pour ne pas le gêner",
+      "Faciliter son passage en se déportant ou en ralentissant, sans manœuvre dangereuse",
+      "Continuer normalement, car il doit vous dépasser",
+      "S'arrêter immédiatement au milieu de la voie",
+      "Franchir un feu rouge pour lui ouvrir la route, quelle que soit la situation"
+     ],
+     "a": 1,
+     "e": "Les véhicules d'intérêt général prioritaires qui annoncent leur approche par leurs avertisseurs spéciaux ont la priorité de passage. Il faut faciliter leur passage : se serrer à droite, ralentir, voire s'arrêter dans un endroit sûr. Il ne faut pas créer de danger (arrêt brutal au milieu de la voie, accélération, franchissement d'un feu sans visibilité).",
+     "l": 2,
+     "k": "Code de la route, art. R415-12"
+    },
+    {
+     "q": "Un piéton attend au bord d'un passage piéton et regarde vers la chaussée en manifestant clairement son intention de traverser. Que faites-vous ?",
+     "o": [
+      "Je klaxonne pour l'avertir",
+      "Je lui fais signe de traverser sans ralentir",
+      "Je m'arrête pour lui céder le passage",
+      "Je passe, car il n'est pas encore engagé",
+      "Je change de voie et je continue"
+     ],
+     "a": 2,
+     "e": "Le conducteur doit céder le passage au piéton qui s'engage régulièrement dans la traversée ou qui manifeste clairement son intention de le faire. Il n'est donc pas nécessaire que le piéton ait déjà posé le pied sur la chaussée. L'infraction est lourdement sanctionnée (retrait de 6 points). Klaxonner ou contourner le piéton est dangereux.",
+     "l": 1,
+     "k": "Code de la route, art. R415-11"
+    },
+    {
+     "q": "Sur une route signalée par un losange jaune bordé de blanc, que se passe-t-il aux intersections ?",
+     "o": [
+      "Vous devez marquer un arrêt",
+      "Vous devez céder le passage à gauche",
+      "Vous êtes prioritaire, les usagers des routes croisées doivent vous céder le passage",
+      "La priorité à droite s'applique",
+      "Le stationnement y est autorisé partout"
+     ],
+     "a": 2,
+     "e": "Le panneau en losange jaune bordé de blanc (AB6) indique une route à caractère prioritaire : aux intersections, les usagers des routes croisées doivent céder le passage. Ce caractère prioritaire cesse au panneau de fin (même losange barré, AB7). Attention, cela n'autorise pas à rouler plus vite ni dispense de prudence ; le stationnement hors agglomération y est même interdit sur la chaussée.",
+     "l": 2,
+     "k": "Code de la route, art. R415-8 ; IISR (panneau AB6)"
+    },
+    {
+     "q": "Un agent de la circulation, placé au centre du carrefour, vous fait face et un feu vert est allumé pour vous. Que faites-vous ?",
+     "o": [
+      "Je passe en klaxonnant",
+      "Je passe, le feu vert prime",
+      "Je recule pour laisser la place",
+      "Je tourne à droite uniquement",
+      "Je m'arrête : les injonctions de l'agent priment sur les feux"
+     ],
+     "a": 4,
+     "e": "Les indications des agents réglant la circulation priment sur toutes les autres signalisations, y compris les feux. Un agent présentant sa face ou son dos à un usager lui impose l'arrêt. L'ordre de primauté est : agents, puis signalisation temporaire, puis feux, puis panneaux, puis marquages au sol, puis règles générales.",
+     "l": 3,
+     "k": "Code de la route, art. R411-28"
+    },
+    {
+     "q": "Quelle est la différence entre l'arrêt et le stationnement ?",
+     "o": [
+      "L'arrêt n'est permis que la nuit",
+      "L'arrêt est une immobilisation momentanée, conducteur à bord ou à proximité pour pouvoir repartir ; le stationnement dure plus longtemps",
+      "L'arrêt dure plus de dix minutes",
+      "Il n'y a aucune différence juridique",
+      "Le stationnement suppose que le moteur tourne"
+     ],
+     "a": 1,
+     "e": "L'arrêt est l'immobilisation momentanée d'un véhicule durant le temps nécessaire pour faire monter ou descendre des personnes, charger ou décharger, le conducteur restant aux commandes ou à proximité pour pouvoir le déplacer. Le stationnement est l'immobilisation hors de ces circonstances. Le code n'en fixe pas la durée en minutes ; le moteur n'entre pas en compte.",
+     "l": 2,
+     "k": "Code de la route, art. R110-2"
+    },
+    {
+     "q": "Vous laissez votre voiture garée sur le trottoir pour aller chercher un colis. Comment est qualifié ce stationnement ?",
+     "o": [
+      "Autorisé moins de cinq minutes",
+      "Simplement abusif",
+      "Autorisé si les feux de détresse sont allumés",
+      "Gênant uniquement la nuit",
+      "Très gênant"
+     ],
+     "a": 4,
+     "e": "Le stationnement d'un véhicule motorisé sur un trottoir est qualifié de très gênant pour la circulation publique : il oblige les piétons, notamment les personnes en fauteuil ou avec poussette, à descendre sur la chaussée. Les feux de détresse ne rendent jamais un stationnement interdit légal, et aucune durée courte ne l'autorise.",
+     "l": 2,
+     "k": "Code de la route, art. R417-11"
+    },
+    {
+     "q": "Un conducteur sans carte de stationnement pour personnes handicapées se gare sur une place réservée à ces personnes. Quelle affirmation est exacte ?",
+     "o": [
+      "C'est un stationnement très gênant, sanctionné et pouvant entraîner la mise en fourrière",
+      "C'est autorisé si la place est inoccupée depuis longtemps",
+      "Ce n'est qu'une simple incivilité sans sanction",
+      "C'est autorisé le dimanche",
+      "C'est autorisé s'il reste dans le véhicule"
+     ],
+     "a": 0,
+     "e": "Les places réservées aux véhicules portant une carte mobilité inclusion mention stationnement (ou l'ancienne carte européenne) ne peuvent être utilisées par d'autres. L'occupation sans titre est un stationnement très gênant : amende de quatrième classe et possibilité d'enlèvement en fourrière. Rester dans le véhicule ou le jour de la semaine ne change rien.",
+     "l": 2,
+     "k": "Code de la route, art. R417-11"
+    },
+    {
+     "q": "À une intersection avec feux tricolores, le feu passe au jaune fixe alors que vous êtes à quelques mètres de la ligne d'effet des feux et que vous ne pouvez plus vous arrêter en sécurité. Que faites-vous ?",
+     "o": [
+      "Je recule derrière la ligne",
+      "Je franchis l'intersection avec prudence",
+      "Je freine brutalement en toute circonstance",
+      "J'accélère fortement pour passer avant le rouge",
+      "Je m'arrête au milieu du carrefour"
+     ],
+     "a": 1,
+     "e": "Le feu jaune fixe signifie l'arrêt, sauf si le conducteur ne peut plus s'arrêter dans des conditions de sécurité suffisantes. Ici, freiner brutalement risquerait une collision arrière : on franchit donc l'intersection, avec prudence et sans accélérer. Accélérer pour « attraper » le jaune est dangereux, s'arrêter au milieu du carrefour bloque la circulation.",
+     "l": 3,
+     "k": "Code de la route, art. R412-31"
+    },
+    {
+     "q": "Le feu de votre voie est vert, mais le carrefour est encombré et vous risquez d'y rester immobilisé. Que faites-vous ?",
+     "o": [
+      "Je passe sur le trottoir pour contourner",
+      "J'avance, car le feu est vert",
+      "Je fais demi-tour",
+      "J'avance et je klaxonne",
+      "J'attends derrière la ligne que le carrefour se dégage"
+     ],
+     "a": 4,
+     "e": "Même lorsque le feu est vert, un conducteur ne doit pas s'engager dans une intersection si son véhicule risque d'y être immobilisé et d'empêcher le passage des véhicules circulant dans les autres voies. Bloquer le carrefour crée un embouteillage en chaîne (« blocage du carrefour ») et est sanctionné. On attend donc que l'espace soit libre de l'autre côté.",
+     "l": 3,
+     "k": "Code de la route, art. R415-2"
+    },
+    {
+     "q": "Vous voulez tourner à gauche à une intersection d'une route à double sens. Comment devez-vous vous placer ?",
+     "o": [
+      "Sur la voie de gauche réservée au sens inverse",
+      "Au milieu de l'intersection, sans clignotant",
+      "Sur l'accotement",
+      "Près de l'axe médian de la chaussée, après avoir indiqué votre intention",
+      "Sur le bord droit de la chaussée"
+     ],
+     "a": 3,
+     "e": "Pour tourner à gauche sur une route à double sens, on se rapproche de l'axe médian (sans le franchir s'il s'agit d'une ligne continue), après avoir regardé dans les rétroviseurs et mis son clignotant. Ce placement permet aux véhicules qui suivent de passer à droite. Rester au bord droit obligerait à couper la trajectoire des véhicules suivants.",
+     "l": 3,
+     "k": "Code de la route, art. R415-4"
+    },
+    {
+     "q": "Sur une chaussée à double sens, vous croisez un autre véhicule dans un passage étroit où deux véhicules ne peuvent passer de front. Un obstacle se trouve de votre côté. Qui doit en principe s'effacer ?",
+     "o": [
+      "Le véhicule le plus rapide",
+      "Vous, car l'obstacle est de votre côté",
+      "L'autre véhicule, car vous êtes à sa droite",
+      "Le véhicule le plus récent",
+      "Personne : chacun avance jusqu'au contact"
+     ],
+     "a": 1,
+     "e": "Lorsqu'un obstacle rend le croisement difficile, c'est le conducteur dont la voie est obstruée qui doit céder le passage à celui qui arrive en face, en s'arrêtant si nécessaire. La priorité à droite ne règle pas le croisement, elle ne concerne que les intersections. En montagne, des règles particulières peuvent s'ajouter, mais le principe de bon sens reste le même.",
+     "l": 3,
+     "k": "Code de la route, art. R414-1 et suivants"
+    },
+    {
+     "q": "Sur une route signalée par un panneau rond à fond blanc et bordure rouge montrant une voiture rouge à côté d'une voiture noire, que vous est-il interdit de faire ?",
+     "o": [
+      "Faire demi-tour",
+      "Rouler à plus de 50 km/h",
+      "Stationner",
+      "Klaxonner",
+      "Dépasser les véhicules à moteur autres que les deux-roues sans side-car"
+     ],
+     "a": 4,
+     "e": "Ce panneau (B3) interdit de dépasser tous les véhicules à moteur autres que ceux à deux roues sans side-car. On peut donc encore dépasser un cycliste ou un motocycliste, à condition de le faire en sécurité. L'interdiction court jusqu'au panneau de fin d'interdiction ou à la prochaine intersection selon la signalisation.",
+     "l": 3,
+     "k": "IISR (panneau B3)"
+    },
+    {
+     "q": "Vous roulez à 130 km/h sur la voie de gauche d'une autoroute à trois voies. La voie du centre est libre devant vous. Que devez-vous faire ?",
+     "o": [
+      "Vous rabattre sur la voie libre la plus à droite",
+      "Ralentir pour laisser passer les autres à droite",
+      "Rester à gauche et appeler de phares les véhicules qui vous suivent",
+      "Rester à gauche, car vous respectez la vitesse",
+      "Allumer vos feux de détresse"
+     ],
+     "a": 0,
+     "e": "Le principe de circulation à droite s'applique aussi sur autoroute : la voie de gauche sert au dépassement. Une fois le dépassement terminé, il faut se rabattre dès que possible, même si l'on roule à la vitesse maximale autorisée. Rester sur la voie de gauche incite les autres à dépasser par la droite, ce qui est interdit et dangereux.",
+     "l": 3,
+     "k": "Code de la route, art. R412-9"
+    }
+   ]
+  },
+  {
+   "id": "ufr_code_signalisation",
+   "title": "Signalisation : panneaux, marquages au sol et feux",
+   "minutes": 8,
+   "summary": [
+    [
+     "Lire un panneau par sa forme",
+     "La forme donne la famille : triangle pointe en haut = danger ; cercle = prescription (bordure rouge pour l'interdiction, fond bleu pour l'obligation) ; carré ou rectangle = indication ; octogone = stop ; losange = route prioritaire ; triangle pointe en bas = cédez-le-passage."
+    ],
+    [
+     "Couleurs",
+     "Le fond jaune signale une signalisation temporaire (chantier, déviation), prioritaire sur la signalisation permanente. Sur les panneaux directionnels, le bleu désigne l'autoroute, le vert les grands itinéraires, le blanc les itinéraires locaux, le marron les sites touristiques."
+    ],
+    [
+     "Panneaux de danger",
+     "Triangulaires à bordure rouge et fond blanc, ils annoncent un danger (virage, chaussée glissante, passage piéton, enfants, animaux). Hors agglomération, ils sont placés en principe à environ 150 m du danger, à environ 50 m en agglomération ; un panonceau peut préciser la distance."
+    ],
+    [
+     "Interdiction et obligation",
+     "Les panneaux ronds à bordure rouge interdisent (sens interdit, interdiction de dépasser, limitation de vitesse, stationnement interdit). Les panneaux ronds à fond bleu obligent (direction obligatoire, chemin obligatoire pour cyclistes, vitesse minimale). Les panneaux de fin d'interdiction sont blancs ou gris barrés de noir."
+    ],
+    [
+     "Panneaux de zone",
+     "Zone 30 : vitesse limitée à 30 km/h. Zone de rencontre : 20 km/h, piétons prioritaires et autorisés à circuler sur la chaussée. Aire piétonne : seuls certains véhicules autorisés, à l'allure du pas. Ces règles valent dans toute la zone jusqu'au panneau de sortie."
+    ],
+    [
+     "Marquages au sol",
+     "Les marquages blancs sont permanents, les marquages jaunes temporaires ou relatifs à l'arrêt et au stationnement. Ligne continue : interdiction de franchir ; ligne discontinue : franchissement possible ; ligne d'effet du stop : continue ; ligne du cédez-le-passage : discontinue large. Zigzag jaune : arrêt et stationnement interdits (arrêt de bus)."
+    ],
+    [
+     "Les feux",
+     "Rouge : arrêt absolu (art. R412-30). Jaune fixe : arrêt, sauf si l'on ne peut plus s'arrêter en sécurité (art. R412-31). Vert : passage autorisé si l'intersection est dégagée. Jaune clignotant : prudence accrue, les règles de priorité habituelles s'appliquent. Rouge clignotant (passage à niveau, sortie de véhicules de secours) : arrêt obligatoire."
+    ],
+    [
+     "Ordre de primauté",
+     "En cas de contradiction : agent, signalisation temporaire, feux, panneaux, marquages, puis règles générales. Un panneau temporaire jaune l'emporte sur un panneau permanent, et un feu de chantier sur un marquage."
+    ]
+   ],
+   "mustKnow": [
+    "Triangle = danger ; rond rouge = interdiction ; rond bleu = obligation ; carré = indication.",
+    "Fond jaune = signalisation temporaire, prioritaire sur la permanente.",
+    "Panneau de danger : environ 150 m avant hors agglomération, environ 50 m en agglomération.",
+    "Stop = octogone rouge ; cédez-le-passage = triangle pointe en bas.",
+    "Losange jaune = route prioritaire ; barré = fin de priorité.",
+    "Zone de rencontre : 20 km/h, piétons prioritaires sur la chaussée.",
+    "Feu jaune fixe = arrêt sauf impossibilité en sécurité ; feu rouge = arrêt absolu.",
+    "Feu jaune clignotant = prudence, les priorités ordinaires s'appliquent.",
+    "Zigzag jaune = arrêt et stationnement interdits.",
+    "Ordre : agent > temporaire > feux > panneaux > marquages."
+   ],
+   "haps": [
+    {
+     "f": "Que signifie un panneau rond blanc bordé de rouge, sans aucun symbole ?",
+     "b": "Circulation interdite à tout véhicule dans les deux sens (les piétons peuvent passer).",
+     "hot": true
+    },
+    {
+     "f": "Quelle signalisation l'emporte : marquage blanc continu ou marquage jaune discontinu de chantier ?",
+     "b": "Le marquage jaune, car il est temporaire et prime sur la signalisation permanente.",
+     "hot": true
+    },
+    {
+     "f": "Que faire à un feu jaune clignotant ?",
+     "b": "Passer avec prudence en appliquant les règles de priorité habituelles (signalisation présente ou priorité à droite)."
+    },
+    {
+     "f": "Vitesse dans une zone de rencontre ?",
+     "b": "20 km/h ; les piétons y sont prioritaires et peuvent circuler sur la chaussée."
+    },
+    {
+     "f": "Différence entre panneau rond rouge et panneau rond bleu ?",
+     "b": "Rond à bordure rouge = interdiction ; rond à fond bleu = obligation."
+    },
+    {
+     "f": "Que signifie un triangle rouge sur fond blanc avec un vélo et une flèche jaune sous un feu ?",
+     "b": "Les cyclistes peuvent franchir le feu rouge dans la direction de la flèche, en cédant le passage aux autres usagers."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Que signifie, en règle générale, un panneau de forme triangulaire, pointe vers le haut, bordé de rouge ?",
+     "o": [
+      "Il annonce la fin d'une interdiction",
+      "Il annonce un danger",
+      "Il indique une interdiction de stationner",
+      "Il donne une indication touristique",
+      "Il impose une obligation"
+     ],
+     "a": 1,
+     "e": "La forme triangulaire pointe en haut, bordure rouge et fond blanc, caractérise les panneaux de danger : virage, chaussée glissante, passage piéton, animaux, etc. Les obligations sont signalées par des ronds à fond bleu, les interdictions par des ronds à bordure rouge, les indications par des carrés ou rectangles. Les fins d'interdiction sont blanches barrées de noir.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR)"
+    },
+    {
+     "q": "Un panneau rond à fond bleu montre une flèche blanche tournée vers la droite. Que signifie-t-il ?",
+     "o": [
+      "Direction conseillée",
+      "Interdiction de tourner à droite",
+      "Voie réservée aux bus à droite",
+      "Obligation de tourner à droite",
+      "Priorité à droite"
+     ],
+     "a": 3,
+     "e": "Les panneaux ronds à fond bleu sont des panneaux d'obligation. Une flèche blanche indique la direction obligatoire : ici, tourner à droite avant le panneau ou à l'intersection. Une interdiction serait signalée par un rond à bordure rouge avec une flèche barrée. Il ne s'agit ni d'un conseil, ni d'une règle de priorité.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneaux B21"
+    },
+    {
+     "q": "Un panneau rond rouge porte une barre horizontale blanche en son centre. Que signifie-t-il ?",
+     "o": [
+      "Route barrée aux piétons",
+      "Fin de toutes les interdictions",
+      "Sens interdit à tout véhicule",
+      "Passage à niveau",
+      "Arrêt et stationnement interdits"
+     ],
+     "a": 2,
+     "e": "Le panneau rond à fond rouge avec une barre horizontale blanche est le « sens interdit » (B1) : aucun véhicule ne peut s'engager dans cette voie depuis ce côté. Il est différent du panneau rond blanc bordé de rouge (B0) qui interdit la circulation dans les deux sens. Arrêt et stationnement interdits se signalent par un rond bleu bordé de rouge avec deux barres croisées.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau B1"
+    },
+    {
+     "q": "Un panneau rond à fond bleu, bordé de rouge, est traversé par une seule barre rouge oblique. Que signifie-t-il ?",
+     "o": [
+      "Fin de stationnement payant",
+      "Arrêt et stationnement interdits",
+      "Stationnement interdit, l'arrêt restant autorisé",
+      "Sens interdit",
+      "Parking obligatoire"
+     ],
+     "a": 2,
+     "e": "Le rond bleu bordé de rouge avec une barre oblique (B6a1) interdit le stationnement, mais l'arrêt reste possible (dépose rapide d'un passager, conducteur à proximité). Avec deux barres rouges croisées (B6d), c'est l'arrêt et le stationnement qui sont interdits. Cette distinction est une question classique de l'examen.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneaux B6a1 et B6d"
+    },
+    {
+     "q": "Quelle est la forme du panneau qui impose un arrêt absolu à une intersection ?",
+     "o": [
+      "Octogonale",
+      "Triangulaire pointe en bas",
+      "Ronde",
+      "En losange",
+      "Carrée"
+     ],
+     "a": 0,
+     "e": "Le panneau stop (AB4) est le seul panneau octogonal : cette forme unique permet de le reconnaître même de dos ou couvert de neige. Le triangle pointe en bas est le cédez-le-passage, le losange signale une route prioritaire, le rond une prescription, le carré une indication. Au stop, l'arrêt est toujours obligatoire.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau AB4"
+    },
+    {
+     "q": "Un losange jaune bordé de blanc est barré d'un trait noir. Que signifie ce panneau ?",
+     "o": [
+      "Route à accès réglementé",
+      "Fin de zone 30",
+      "Fin de route prioritaire",
+      "Début de route prioritaire",
+      "Chaussée déformée"
+     ],
+     "a": 2,
+     "e": "Le losange jaune bordé de blanc signale une route à caractère prioritaire (AB6). Lorsqu'il est barré (AB7), il annonce la fin de ce caractère prioritaire : à partir de ce point, les intersections sont à nouveau réglées par la priorité à droite ou par une autre signalisation. Le conducteur doit donc redoubler de vigilance aux intersections suivantes.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau AB7"
+    },
+    {
+     "q": "Sur un chantier, un panneau à fond jaune indique un virage dangereux. Que signifie la couleur jaune ?",
+     "o": [
+      "Le panneau est réservé aux poids lourds",
+      "Il s'agit d'une signalisation temporaire",
+      "Le danger est moins important",
+      "Le panneau est facultatif",
+      "Le panneau ne s'applique que la nuit"
+     ],
+     "a": 1,
+     "e": "La couleur jaune caractérise la signalisation temporaire : chantiers, déviations, accidents. Elle prime sur la signalisation permanente lorsqu'elles se contredisent. Le danger n'est pas moindre, au contraire : un chantier modifie souvent le tracé, réduit la largeur et exige une attention accrue. Ce panneau s'applique à tous les usagers, de jour comme de nuit.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), signalisation temporaire"
+    },
+    {
+     "q": "Hors agglomération, à quelle distance environ un panneau de danger est-il normalement placé avant le danger annoncé ?",
+     "o": [
+      "10 m",
+      "500 m",
+      "50 m",
+      "300 m",
+      "150 m"
+     ],
+     "a": 4,
+     "e": "Hors agglomération, les panneaux de danger sont en principe implantés à environ 150 m du danger, ce qui laisse le temps de ralentir à vitesse élevée. En agglomération, la distance est réduite à environ 50 m. Si la distance est différente, un panonceau rectangulaire l'indique (par exemple « 300 m »). Il faut donc toujours lire les panonceaux.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), implantation des panneaux de danger"
+    },
+    {
+     "q": "Un panneau triangulaire bordé de rouge montre un point d'exclamation noir. Que signifie-t-il ?",
+     "o": [
+      "Un contrôle de police",
+      "Une interdiction de klaxonner",
+      "La fin d'une zone dangereuse",
+      "Un danger non désigné par un symbole particulier",
+      "Un accident récent"
+     ],
+     "a": 3,
+     "e": "Le point d'exclamation (A14) signale « autres dangers » : un danger pour lequel il n'existe pas de symbole spécifique. Il est souvent accompagné d'un panonceau qui précise la nature du danger (incendie, sortie de carrière, travaux…). Il n'annonce ni contrôle, ni interdiction, et ne marque pas la fin d'une zone.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau A14"
+    },
+    {
+     "q": "Vous entrez dans une zone de rencontre. Quelle affirmation est exacte ?",
+     "o": [
+      "La vitesse est limitée à 20 km/h et les piétons sont prioritaires même sur la chaussée",
+      "Le stationnement y est libre partout",
+      "Les cyclistes y sont interdits",
+      "La vitesse est limitée à 30 km/h et les piétons doivent rester sur le trottoir",
+      "Seuls les véhicules de livraison peuvent y circuler"
+     ],
+     "a": 0,
+     "e": "Dans une zone de rencontre, les piétons peuvent circuler sur la chaussée et y sont prioritaires sur les véhicules, sauf les tramways. La vitesse des véhicules est limitée à 20 km/h. Les chaussées y sont en principe à double sens pour les cyclistes. La zone 30, elle, limite à 30 km/h mais les piétons restent sur les trottoirs ; l'aire piétonne n'admet que certains véhicules au pas.",
+     "l": 2,
+     "k": "Code de la route, art. R110-2 (zone de rencontre)"
+    },
+    {
+     "q": "Dans une aire piétonne, un véhicule autorisé (livraison, riverain) doit circuler :",
+     "o": [
+      "À 50 km/h, s'il klaxonne",
+      "À 30 km/h au maximum",
+      "À 20 km/h au maximum",
+      "Uniquement la nuit",
+      "À l'allure du pas, en laissant la priorité aux piétons"
+     ],
+     "a": 4,
+     "e": "L'aire piétonne est une zone affectée à la circulation des piétons. Seuls certains véhicules y sont autorisés (desserte, riverains, secours, selon l'arrêté local) et ils doivent circuler à l'allure du pas, en laissant la priorité aux piétons. Les 20 km/h concernent la zone de rencontre ; les 30 km/h, la zone 30. Klaxonner ne donne aucun droit.",
+     "l": 2,
+     "k": "Code de la route, art. R110-2 (aire piétonne)"
+    },
+    {
+     "q": "Un feu jaune clignote à une intersection, sans autre signalisation. Que devez-vous faire ?",
+     "o": [
+      "Passer car vous êtes prioritaire",
+      "Vous arrêter obligatoirement",
+      "Faire demi-tour",
+      "Passer avec prudence en appliquant la priorité à droite",
+      "Attendre que le feu passe au vert"
+     ],
+     "a": 3,
+     "e": "Le feu jaune clignotant autorise le passage mais impose une prudence particulière. Il ne règle pas la priorité : on applique alors la signalisation présente ou, à défaut, la priorité à droite. Il ne faut ni s'arrêter systématiquement, ni se croire prioritaire. Le feu restera clignotant : attendre le vert n'a pas de sens.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), feux de signalisation"
+    },
+    {
+     "q": "À un passage à niveau, deux feux rouges clignotent alternativement et une sonnerie retentit. Que faites-vous ?",
+     "o": [
+      "Je passe si les barrières ne sont pas encore baissées",
+      "Je m'arrête et j'attends l'extinction des feux",
+      "Je passe en klaxonnant",
+      "Je contourne les demi-barrières",
+      "Je passe vite avant l'arrivée du train"
+     ],
+     "a": 1,
+     "e": "Le feu rouge clignotant impose l'arrêt absolu. À un passage à niveau, il annonce l'arrivée imminente d'un train : il est interdit de s'engager, même si les barrières ne sont pas encore abaissées, et à plus forte raison de les contourner. Un train ne peut pas s'arrêter rapidement : plusieurs centaines de mètres sont parfois nécessaires.",
+     "l": 1,
+     "k": "Code de la route, art. R412-30"
+    },
+    {
+     "q": "Sous un feu tricolore rouge, un panonceau triangulaire bordé de rouge montre un vélo et une flèche jaune vers la droite. Que permet-il ?",
+     "o": [
+      "Aux cyclistes de passer au rouge dans toutes les directions sans céder le passage",
+      "Aux cyclistes de tourner à droite au rouge, en cédant le passage aux autres usagers",
+      "Rien, c'est un panneau publicitaire",
+      "Aux voitures de tourner à droite au rouge",
+      "Aux piétons de traverser au rouge"
+     ],
+     "a": 1,
+     "e": "Ce panonceau « cédez-le-passage cycliste au feu » autorise les cyclistes (et, selon la signalisation, les engins de déplacement personnel motorisés) à franchir le feu rouge, uniquement dans la direction indiquée par la flèche, en cédant le passage aux piétons et aux véhicules. Il ne concerne pas les automobiles et ne supprime pas l'obligation de céder.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panonceau M12"
+    },
+    {
+     "q": "Quelle est la couleur de fond des panneaux directionnels indiquant une autoroute ?",
+     "o": [
+      "Bleu",
+      "Marron",
+      "Blanc",
+      "Jaune",
+      "Vert"
+     ],
+     "a": 0,
+     "e": "Sur la signalisation de direction, les autoroutes sont indiquées sur fond bleu, les grands itinéraires sur fond vert, les itinéraires locaux sur fond blanc. Le fond jaune est réservé aux signalisations temporaires (déviation), le marron aux indications touristiques et culturelles. Connaître ces couleurs permet d'anticiper ses choix de voie.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), signalisation de direction"
+    },
+    {
+     "q": "Un panneau carré à fond bleu montre une voiture blanche. Il annonce :",
+     "o": [
+      "Une station-service",
+      "Un parking",
+      "Le début d'une route à accès réglementé (route pour automobiles)",
+      "Une zone de rencontre",
+      "Une interdiction aux automobiles"
+     ],
+     "a": 2,
+     "e": "Le panneau carré bleu montrant une voiture blanche (C107) annonce une route à accès réglementé : piétons, cyclistes, cyclomoteurs et véhicules lents y sont interdits, comme sur autoroute, et les règles de circulation s'en rapprochent (pas d'arrêt sur la chaussée, pas de demi-tour). Un parking est indiqué par un « P », une station-service par un pictogramme de pompe.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau C107"
+    },
+    {
+     "q": "Un panneau rond blanc bordé de rouge affiche « 70 ». Il est suivi plus loin d'un panneau rond blanc où « 70 » est barré de traits noirs obliques. Que signifie le second ?",
+     "o": [
+      "Interdiction de rouler à 70 km/h",
+      "Fin de la limitation à 70 km/h",
+      "Rappel de la limitation à 70 km/h",
+      "Fin de toutes les interdictions",
+      "Vitesse minimale de 70 km/h"
+     ],
+     "a": 1,
+     "e": "Le second panneau (B33) annonce la fin de la limitation de vitesse à 70 km/h : la vitesse redevient celle prévue par la règle générale (par exemple 80 km/h sur une route bidirectionnelle hors agglomération). Le panneau de fin de toutes les interdictions (B31) est un rond blanc barré, sans chiffre. Une vitesse minimale serait indiquée par un rond bleu.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneaux B14 et B33"
+    },
+    {
+     "q": "Un panneau rond à fond bleu avec le chiffre « 30 » en blanc signifie :",
+     "o": [
+      "Vitesse minimale obligatoire de 30 km/h",
+      "Distance de 30 m avant un danger",
+      "Zone 30",
+      "Vitesse maximale de 30 km/h",
+      "Stationnement limité à 30 minutes"
+     ],
+     "a": 0,
+     "e": "Un rond bleu exprime une obligation : avec un chiffre, il impose une vitesse minimale (B25). La vitesse maximale est indiquée par un rond blanc bordé de rouge. La zone 30 est signalée par un panneau rectangulaire d'entrée de zone. Ce panneau est assez rare (tunnels, voies rapides), c'est justement pourquoi il est souvent testé.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau B25"
+    },
+    {
+     "q": "Le marquage au sol d'une ligne de stop se présente sous la forme :",
+     "o": [
+      "D'une flèche courbe",
+      "D'une ligne jaune en zigzag",
+      "D'une ligne blanche discontinue avec des triangles",
+      "D'un damier rouge et blanc",
+      "D'une ligne blanche continue et large, transversale à la chaussée"
+     ],
+     "a": 4,
+     "e": "Au stop, la limite où l'on doit s'arrêter est matérialisée par une ligne transversale continue et large, souvent complétée par l'inscription STOP au sol. Le cédez-le-passage est matérialisé par une ligne discontinue, parfois accompagnée d'un triangle peint. Le zigzag jaune concerne les arrêts de bus ; la flèche courbe annonce un rabattement.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), marquages"
+    },
+    {
+     "q": "Une ligne jaune en zigzag est peinte le long du trottoir. Que signifie-t-elle ?",
+     "o": [
+      "Le stationnement y est payant",
+      "Elle annonce un passage à niveau",
+      "Les livraisons y sont prioritaires",
+      "L'arrêt et le stationnement y sont interdits, sauf aux véhicules de transport en commun",
+      "Il s'agit d'une piste cyclable"
+     ],
+     "a": 3,
+     "e": "Le zigzag jaune matérialise un emplacement réservé à l'arrêt des véhicules de transport en commun (et parfois des taxis). Les autres véhicules ne peuvent ni s'y arrêter ni y stationner. Les marquages jaunes concernent souvent l'arrêt et le stationnement ; une ligne jaune continue sur la bordure interdit l'arrêt et le stationnement, une ligne jaune discontinue interdit le stationnement.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), marquages jaunes"
+    },
+    {
+     "q": "Sur une route, des flèches blanches courbes sont peintes sur la chaussée, orientées vers la droite. Qu'annoncent-elles ?",
+     "o": [
+      "Une piste cyclable",
+      "Une interdiction de tourner à droite",
+      "Un parking à droite",
+      "Qu'il faut se rabattre : une ligne continue ou une réduction du nombre de voies approche",
+      "Une sortie obligatoire"
+     ],
+     "a": 3,
+     "e": "Les flèches de rabattement, courbes et orientées vers la voie de droite, invitent le conducteur qui dépasse ou qui se trouve sur une voie qui va disparaître à revenir à droite. Elles annoncent souvent une ligne continue ou un rétrécissement. Elles ne signifient ni sortie obligatoire, ni interdiction ; les flèches de sélection, droites, indiquent la direction des voies.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), marquages (flèches de rabattement)"
+    },
+    {
+     "q": "Un marquage blanc continu et un marquage jaune discontinu se superposent sur une zone de travaux. Lequel devez-vous respecter ?",
+     "o": [
+      "Le marquage jaune, car il est temporaire",
+      "Le marquage blanc, car il est permanent",
+      "Les deux à la fois",
+      "Celui qui est le plus visible",
+      "Aucun des deux"
+     ],
+     "a": 0,
+     "e": "Le marquage jaune est temporaire. Pendant les travaux, il remplace le marquage blanc permanent, qui ne s'applique plus là où ils se contredisent. Cela découle de l'ordre de primauté : la signalisation temporaire l'emporte sur la signalisation permanente. On ne peut pas suivre deux indications contradictoires ; la visibilité n'est pas un critère.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), signalisation temporaire"
+    },
+    {
+     "q": "Le panneau d'entrée d'agglomération, avec le nom de la localité en lettres noires sur fond blanc bordé de rouge, a pour effet principal :",
+     "o": [
+      "D'imposer 30 km/h",
+      "De limiter la vitesse à 50 km/h, sauf autre indication",
+      "D'imposer l'allumage des feux de route",
+      "D'interdire l'usage du klaxon dans tous les cas",
+      "De rendre la route prioritaire"
+     ],
+     "a": 1,
+     "e": "Le panneau d'entrée d'agglomération (EB10) marque le début des règles propres à l'agglomération : vitesse maximale de 50 km/h sauf panneau contraire, usage de l'avertisseur sonore réservé au danger immédiat, feux de route interdits si l'éclairage est suffisant. Un panneau de localité sur fond bleu, en revanche, n'a qu'une valeur d'information et ne modifie pas la vitesse.",
+     "l": 2,
+     "k": "Code de la route, art. R413-3 ; Instruction interministérielle sur la signalisation routière (IISR), panneau EB10"
+    },
+    {
+     "q": "Le nom d'une localité est inscrit en blanc sur un panneau rectangulaire à fond bleu, à l'entrée d'un village. Quelle est la vitesse maximale si aucun autre panneau n'est présent sur cette route bidirectionnelle ?",
+     "o": [
+      "90 km/h",
+      "30 km/h",
+      "80 km/h, car ce panneau n'a qu'une valeur indicative",
+      "70 km/h",
+      "50 km/h"
+     ],
+     "a": 2,
+     "e": "Le panneau de localisation à fond bleu indique seulement le nom d'un lieu-dit ou d'une localité ; il ne marque pas l'entrée en agglomération au sens du code. La vitesse reste donc celle de la route hors agglomération, soit 80 km/h sur une route bidirectionnelle sans séparateur. C'est le panneau à fond blanc bordé de rouge qui impose 50 km/h. La prudence reste bien sûr de mise.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR) ; Code de la route, art. R413-2"
+    },
+    {
+     "q": "Un panneau triangulaire montre deux flèches verticales de sens opposé. Que signale-t-il ?",
+     "o": [
+      "Une section où la circulation se fait dans les deux sens",
+      "Une route à sens unique",
+      "Une voie de dépassement",
+      "Un échangeur",
+      "Un rétrécissement de chaussée"
+     ],
+     "a": 0,
+     "e": "Ce panneau de danger (A18) prévient que la circulation se fait à double sens, souvent après une section à sens unique ou en fin de chaussée séparée (sortie de voie express, déviation de chantier). Le danger est de se croire encore seul dans son sens et de dépasser sans précaution. Le sens unique est un panneau carré bleu avec une flèche blanche.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau A18"
+    },
+    {
+     "q": "Quelle signalisation prime en cas de contradiction entre un feu vert et un panneau stop placés au même endroit ?",
+     "o": [
+      "La priorité à droite",
+      "Aucun, il faut faire demi-tour",
+      "Le feu, tant qu'il fonctionne",
+      "Le panneau stop",
+      "Le marquage au sol"
+     ],
+     "a": 2,
+     "e": "Dans l'ordre de primauté, les feux l'emportent sur les panneaux, qui l'emportent sur les marquages. Lorsqu'un feu fonctionne, on suit ses indications ; le panneau stop placé au même endroit sert lorsque le feu est éteint ou clignote en jaune. Les agents et la signalisation temporaire passent avant les feux. Faire demi-tour n'est pas une réponse à une contradiction apparente.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), primauté des signalisations"
+    },
+    {
+     "q": "Que signifie un panneau rond blanc barré de plusieurs traits noirs obliques, sans aucun symbole ?",
+     "o": [
+      "Fin de toutes les interdictions précédemment signalées",
+      "Interdiction de circuler",
+      "Fin d'agglomération",
+      "Fin de route prioritaire",
+      "Fin d'autoroute"
+     ],
+     "a": 0,
+     "e": "Ce panneau (B31) annonce la fin de toutes les interdictions signalées précédemment et imposées aux véhicules en mouvement (interdiction de dépasser, limitation de vitesse…). On revient alors aux règles générales. La fin de route prioritaire est un losange barré, la fin d'agglomération un panneau rectangulaire barré d'une bande rouge, la fin d'autoroute un panneau bleu barré.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau B31"
+    },
+    {
+     "q": "Le feu de votre voie est rouge, mais une flèche verte s'allume dans un feu annexe vers la droite. Que pouvez-vous faire ?",
+     "o": [
+      "Faire demi-tour",
+      "Rester arrêté quoi qu'il arrive",
+      "Tourner à gauche",
+      "Tourner à droite, en respectant les règles de priorité",
+      "Aller tout droit"
+     ],
+     "a": 3,
+     "e": "Un feu vert en forme de flèche autorise uniquement le mouvement indiqué, ici tourner à droite, même si le feu principal est rouge pour les autres directions. Le conducteur reste tenu de céder le passage, en particulier aux piétons qui traversent la voie dans laquelle il s'engage. Aller tout droit ou tourner à gauche resterait interdit.",
+     "l": 3,
+     "k": "Code de la route, art. R412-30 ; Instruction interministérielle sur la signalisation routière (IISR)"
+    },
+    {
+     "q": "Quel est le sens d'un panneau rond blanc bordé de rouge montrant un camion noir ?",
+     "o": [
+      "Les camions sont prioritaires",
+      "Vitesse limitée pour les camions uniquement",
+      "Parking pour poids lourds",
+      "Rétrécissement à cause des camions",
+      "Accès interdit aux véhicules de transport de marchandises (selon le poids indiqué éventuellement)"
+     ],
+     "a": 4,
+     "e": "Un rond blanc bordé de rouge avec la silhouette d'un véhicule interdit l'accès à cette catégorie : ici, les véhicules affectés au transport de marchandises (B8). Un panonceau peut préciser un poids total au-delà duquel l'interdiction s'applique. Un parking pour poids lourds serait un panneau carré bleu ; la priorité ne se signale jamais par un rond.",
+     "l": 2,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau B8"
+    },
+    {
+     "q": "Sur une route de campagne, vous voyez un panneau triangulaire montrant une silhouette d'enfants. Comment adaptez-vous votre conduite ?",
+     "o": [
+      "Je m'arrête obligatoirement",
+      "Je ralentis et redouble d'attention : des enfants peuvent surgir",
+      "Je maintiens ma vitesse, ce n'est qu'une information",
+      "Je klaxonne pour prévenir les enfants",
+      "J'allume mes feux de détresse"
+     ],
+     "a": 1,
+     "e": "Ce panneau de danger (A13a) signale un endroit fréquenté par des enfants : école, aire de jeux, sortie de car scolaire. Les enfants ont un comportement imprévisible et une perception limitée des distances et des vitesses. Il faut ralentir et observer les bords de la route. L'arrêt n'est obligatoire que si un enfant traverse ; klaxonner peut les effrayer.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau A13a"
+    },
+    {
+     "q": "À la sortie d'une agglomération, quel panneau rencontrez-vous ?",
+     "o": [
+      "Un rond blanc barré de noir",
+      "Un triangle avec un point d'exclamation",
+      "Le nom de la localité sur fond blanc barré d'une bande rouge oblique",
+      "Un losange jaune",
+      "Un panneau carré bleu avec un P"
+     ],
+     "a": 2,
+     "e": "La sortie d'agglomération est signalée par le même panneau que l'entrée (nom de la localité sur fond blanc bordé de rouge), barré d'une bande rouge oblique (EB20). Les règles de l'agglomération cessent : on revient aux vitesses hors agglomération. Le rond blanc barré de noir est une fin d'interdiction, le losange une route prioritaire.",
+     "l": 1,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), panneau EB20"
+    },
+    {
+     "q": "Un feu tricolore est éteint à une intersection où ne figure aucun panneau. Quelle règle s'applique ?",
+     "o": [
+      "Le premier arrivé passe",
+      "Les véhicules allant tout droit sont prioritaires",
+      "L'arrêt obligatoire pour tous comme au stop",
+      "Les véhicules venant de la route la plus large passent d'abord",
+      "La priorité à droite"
+     ],
+     "a": 4,
+     "e": "Lorsque les feux sont éteints ou en panne et qu'aucun panneau ne les complète, l'intersection redevient une intersection ordinaire : la règle générale de la priorité à droite s'applique. S'il existe un panneau (stop, cédez-le-passage, losange), c'est lui qui règle la priorité. Le « premier arrivé » ou la largeur de la route ne sont pas des règles du code.",
+     "l": 1,
+     "k": "Code de la route, art. R415-5"
+    },
+    {
+     "q": "Une ligne blanche continue longe le bord droit de la chaussée, à côté de l'accotement. Comment s'appelle-t-elle et que signifie-t-elle ?",
+     "o": [
+      "Une piste cyclable obligatoire",
+      "Une ligne de dissuasion interdisant de rouler",
+      "Une ligne d'effet de stop",
+      "Une voie de bus",
+      "Une ligne de rive : elle délimite le bord de la chaussée"
+     ],
+     "a": 4,
+     "e": "La ligne de rive matérialise le bord de la chaussée. Continue, elle ne doit pas être franchie sauf nécessité (arrêt d'urgence, accès à un riverain) ; discontinue, elle signale un accès ou une zone où l'arrêt sur accotement est possible. Sur autoroute, les traits de la ligne de rive servent de repère pour la distance de sécurité de deux secondes.",
+     "l": 3,
+     "k": "Instruction interministérielle sur la signalisation routière (IISR), marquages (lignes de rive)"
+    }
+   ]
+  },
+  {
+   "id": "ufr_code_securite",
+   "title": "Conducteur, usagers vulnérables, premiers secours, mécanique et environnement",
+   "minutes": 8,
+   "summary": [
+    [
+     "Alcool",
+     "Le taux maximal est de 0,5 g d'alcool par litre de sang (0,25 mg par litre d'air expiré) ; il est de 0,2 g/l (0,10 mg/l) pour les conducteurs en permis probatoire et ceux de transport en commun (art. R234-1). À partir de 0,8 g/l (0,40 mg/l), c'est un délit (art. L234-1). L'organisme élimine environ 0,10 à 0,15 g/l par heure ; rien ne l'accélère."
+    ],
+    [
+     "Stupéfiants, médicaments, fatigue",
+     "Conduire après usage de stupéfiants est un délit, quelle que soit la quantité détectée (art. L235-1). Les médicaments portent un pictogramme à trois niveaux (jaune, orange, rouge = ne pas conduire). La fatigue allonge le temps de réaction ; on recommande une pause toutes les deux heures et l'arrêt dès les premiers signes de somnolence."
+    ],
+    [
+     "Distracteurs",
+     "Il est interdit de tenir en main un téléphone et de porter à l'oreille un écouteur ou une oreillette en conduisant (art. R412-6-1). Le conducteur doit rester en état et en position d'exécuter les manœuvres (art. R412-6). Regarder un écran pendant deux secondes à 90 km/h, c'est parcourir 50 m sans voir la route."
+    ],
+    [
+     "Ceinture et enfants",
+     "Le port de la ceinture est obligatoire à toutes les places équipées (art. R412-1). Le conducteur veille à ce que les mineurs soient attachés ; un enfant de moins de 10 ans voyage dans un système de retenue homologué adapté à sa morphologie (art. R412-2). Un siège dos à la route ne se place jamais devant un airbag frontal actif."
+    ],
+    [
+     "Usagers vulnérables",
+     "Piétons, cyclistes, utilisateurs d'engins de déplacement personnel et motocyclistes ne sont protégés par aucune carrosserie. Les enfants et les personnes âgées perçoivent mal les vitesses. Il faut contrôler les angles morts, ouvrir sa portière avec prudence, laisser 1 m (agglomération) ou 1,50 m (hors agglomération) en dépassant."
+    ],
+    [
+     "Premiers secours",
+     "Trois réflexes : protéger (baliser, gilet, triangle, feux de détresse), alerter (15 SAMU, 17 police, 18 pompiers, 112 numéro d'urgence européen, 114 par SMS pour les personnes sourdes ou malentendantes), secourir. On ne retire pas le casque d'un motard, on comprime une hémorragie, on met en position latérale de sécurité une victime inconsciente qui respire, on masse et on utilise un défibrillateur si elle ne respire pas."
+    ],
+    [
+     "Équipements obligatoires",
+     "Gilet de haute visibilité accessible depuis le poste de conduite et triangle de présignalisation (art. R416-19). Le gilet s'enfile avant de sortir du véhicule ; le triangle se place en amont, à environ 30 m, sauf si cela met le conducteur en danger, notamment sur autoroute."
+    ],
+    [
+     "Mécanique",
+     "Pneus : profondeur minimale de 1,6 mm dans les rainures principales, pression contrôlée à froid. Voyant rouge : arrêt dès que possible ; voyant orange : anomalie à faire vérifier. L'ABS évite le blocage des roues et permet de garder la direction ; l'ESP corrige les dérapages. Le contrôle technique est exigé pour les voitures de plus de quatre ans, puis tous les deux ans."
+    ],
+    [
+     "Environnement",
+     "L'éco-conduite réduit consommation, émissions de CO2 et bruit : anticiper, rouler à vitesse stable, monter les rapports tôt, couper le moteur lors des arrêts prolongés, surveiller la pression des pneus, retirer un coffre de toit inutile. La climatisation et la vitesse élevée augmentent la consommation."
+    ]
+   ],
+   "mustKnow": [
+    "Alcool : 0,5 g/l (0,25 mg/l air) ; probatoire 0,2 g/l (0,10 mg/l) ; délit à 0,8 g/l (0,40 mg/l).",
+    "Élimination de l'alcool : environ 0,10 à 0,15 g/l par heure ; café ou douche n'y changent rien.",
+    "Stupéfiants au volant : délit dès qu'ils sont détectés.",
+    "Téléphone tenu en main et oreillettes interdits (art. R412-6-1).",
+    "Ceinture à toutes les places ; enfant de moins de 10 ans en système de retenue homologué.",
+    "Gilet avant de sortir, triangle à environ 30 m (pas sur autoroute si danger).",
+    "Protéger, alerter, secourir ; numéros 15, 17, 18, 112, 114 (SMS).",
+    "Ne jamais retirer le casque d'un motard blessé ; PLS pour la victime inconsciente qui respire.",
+    "Pneus : 1,6 mm minimum ; voyant rouge = arrêt.",
+    "Permis probatoire : 6 points au départ, 12 points au bout de 3 ans sans infraction (2 ans avec AAC)."
+   ],
+   "haps": [
+    {
+     "f": "Taux d'alcool maximal pour un jeune conducteur ?",
+     "b": "0,2 g/l de sang, soit 0,10 mg/l d'air expiré : en pratique, aucun verre.",
+     "hot": true
+    },
+    {
+     "f": "Ordre des gestes sur un accident ?",
+     "b": "Protéger (baliser), alerter (15, 17, 18, 112), secourir.",
+     "hot": true
+    },
+    {
+     "f": "Victime inconsciente qui respire ?",
+     "b": "La placer en position latérale de sécurité, alerter et surveiller sa respiration."
+    },
+    {
+     "f": "Profondeur minimale des rainures d'un pneu ?",
+     "b": "1,6 mm dans les rainures principales ; les témoins d'usure l'indiquent."
+    },
+    {
+     "f": "Que fait l'ABS ?",
+     "b": "Il empêche le blocage des roues au freinage et permet de garder le contrôle de la direction."
+    },
+    {
+     "f": "Pictogramme rouge (niveau 3) sur une boîte de médicament ?",
+     "b": "Ne pas conduire : le médicament est incompatible avec la conduite."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Pour un conducteur titulaire d'un permis définitif, quel est le taux d'alcool maximal autorisé dans le sang ?",
+     "o": [
+      "0,2 g/l",
+      "1 g/l",
+      "0,25 g/l",
+      "0,8 g/l",
+      "0,5 g/l"
+     ],
+     "a": 4,
+     "e": "Le taux maximal est de 0,5 gramme d'alcool par litre de sang, ce qui correspond à 0,25 milligramme par litre d'air expiré (d'où la confusion fréquente avec 0,25). 0,2 g/l s'applique aux conducteurs en permis probatoire et aux conducteurs de transport en commun. À partir de 0,8 g/l, l'infraction devient un délit.",
+     "l": 1,
+     "k": "Code de la route, art. R234-1"
+    },
+    {
+     "q": "Un conducteur en permis probatoire peut-il conduire après avoir bu un verre de vin ?",
+     "o": [
+      "Oui, s'il a mangé",
+      "Oui, s'il attend dix minutes",
+      "Oui, la limite de 0,5 g/l s'applique à tous",
+      "Oui, à condition de rouler moins vite",
+      "Non : son taux maximal de 0,2 g/l est atteint ou dépassé dès un verre standard"
+     ],
+     "a": 4,
+     "e": "Pour les conducteurs en période probatoire, la limite est de 0,2 g/l de sang, soit 0,10 mg/l d'air expiré. Un seul verre standard (environ 10 g d'alcool) fait monter le taux d'environ 0,20 à 0,25 g/l chez beaucoup de personnes. En pratique, la règle équivaut à « zéro alcool ». Le repas, le temps court ou une vitesse réduite ne changent rien.",
+     "l": 1,
+     "k": "Code de la route, art. R234-1"
+    },
+    {
+     "q": "À partir de quel taux d'alcool dans le sang la conduite constitue-t-elle un délit ?",
+     "o": [
+      "0,2 g/l",
+      "0,8 g/l",
+      "0,6 g/l",
+      "1,2 g/l",
+      "0,5 g/l"
+     ],
+     "a": 1,
+     "e": "La conduite avec un taux égal ou supérieur à 0,8 g/l de sang (0,40 mg/l d'air expiré) est un délit puni notamment d'une peine d'emprisonnement, d'une amende, d'un retrait de 6 points et de peines complémentaires (suspension, annulation du permis). Entre 0,5 et 0,8 g/l, il s'agit d'une contravention, déjà sanctionnée par un retrait de 6 points.",
+     "l": 3,
+     "k": "Code de la route, art. L234-1"
+    },
+    {
+     "q": "Après une soirée, un conducteur a un taux de 0,6 g/l. Comment peut-il faire baisser ce taux plus vite ?",
+     "o": [
+      "En prenant une douche froide",
+      "En buvant beaucoup d'eau",
+      "En mangeant du sucre",
+      "Il ne peut pas : seul le temps permet l'élimination",
+      "En buvant un café serré"
+     ],
+     "a": 3,
+     "e": "Le foie élimine l'alcool à un rythme à peu près constant, de l'ordre de 0,10 à 0,15 g/l par heure. Café, douche, sucre ou eau peuvent donner une impression de réveil, mais ne modifient pas l'alcoolémie. Avec 0,6 g/l, il faut donc plusieurs heures pour redescendre sous le seuil. La seule solution : ne pas conduire, faire appel à un conducteur sobre.",
+     "l": 2,
+     "k": "Sécurité routière (alcool et conduite)"
+    },
+    {
+     "q": "Quelle affirmation sur la conduite après usage de stupéfiants est exacte ?",
+     "o": [
+      "C'est un délit dès que la présence de stupéfiants est établie, quelle que soit la quantité",
+      "C'est seulement une contravention",
+      "C'est interdit seulement pour les conducteurs professionnels",
+      "C'est autorisé pour le cannabis en petite quantité",
+      "C'est autorisé si l'usage date de la veille"
+     ],
+     "a": 0,
+     "e": "Le code de la route punit comme délit le fait de conduire après avoir fait usage de substances ou plantes classées comme stupéfiants, dès lors que l'analyse les détecte ; aucun seuil de tolérance n'est fixé. Les sanctions s'aggravent en cas d'alcool associé. Le cannabis est concerné ; ses effets (temps de réaction, attention) persistent plusieurs heures.",
+     "l": 3,
+     "k": "Code de la route, art. L235-1"
+    },
+    {
+     "q": "Une boîte de médicament porte un pictogramme rouge de niveau 3. Que devez-vous faire ?",
+     "o": [
+      "Conduire après avoir bu un café",
+      "Ne pas conduire pendant le traitement, selon l'avis médical",
+      "Conduire en réduisant la vitesse de 10 km/h",
+      "Ignorer, ce pictogramme concerne les poids lourds",
+      "Conduire uniquement de jour"
+     ],
+     "a": 1,
+     "e": "Les médicaments pouvant altérer la conduite portent un pictogramme à trois niveaux : niveau 1 jaune (soyez prudent), niveau 2 orange (soyez très prudent, avis d'un professionnel de santé), niveau 3 rouge (attention danger : ne pas conduire). Le niveau 3 signifie que la conduite est déconseillée pendant la durée indiquée par le médecin. Le café ne compense rien.",
+     "l": 1,
+     "k": "Pictogrammes « médicaments et conduite » (santé publique)"
+    },
+    {
+     "q": "Quels signes doivent vous amener à vous arrêter pour cause de fatigue ?",
+     "o": [
+      "Faim légère",
+      "Envie de rouler plus vite",
+      "Bâillements, paupières lourdes, raideur de la nuque, difficulté à maintenir la trajectoire",
+      "Envie d'écouter de la musique",
+      "Besoin de régler le rétroviseur"
+     ],
+     "a": 2,
+     "e": "Les signes annonciateurs de la somnolence sont les bâillements répétés, les picotements des yeux, les paupières lourdes, la raideur de la nuque, le besoin de bouger, les écarts de trajectoire, l'oubli des derniers kilomètres. Dès qu'ils apparaissent, il faut s'arrêter dans un lieu sûr et, si possible, faire une courte sieste. Ouvrir la fenêtre ou monter le son ne suffit pas.",
+     "l": 1,
+     "k": "Sécurité routière (fatigue et somnolence)"
+    },
+    {
+     "q": "Sur un long trajet, à quelle fréquence est-il recommandé de faire une pause ?",
+     "o": [
+      "Toutes les six heures",
+      "Seulement en cas de fatigue ressentie",
+      "Environ toutes les deux heures",
+      "Tous les 500 km",
+      "Une fois par jour"
+     ],
+     "a": 2,
+     "e": "La recommandation officielle est de faire une pause d'au moins un quart d'heure toutes les deux heures environ, même si l'on ne ressent pas de fatigue, car la vigilance baisse progressivement sans que le conducteur s'en rende compte. Attendre de « se sentir fatigué » est risqué, et une distance fixe comme 500 km représente souvent plus de quatre heures de conduite.",
+     "l": 1,
+     "k": "Sécurité routière (recommandation)"
+    },
+    {
+     "q": "Parmi ces usages du téléphone, lequel est autorisé pendant la conduite ?",
+     "o": [
+      "Porter un casque audio pour écouter de la musique",
+      "Téléphoner grâce au système intégré du véhicule, sans tenir l'appareil ni porter d'oreillette",
+      "Tenir le téléphone en main pour consulter un message à un feu rouge",
+      "Écrire un message en roulant lentement",
+      "Téléphoner avec une oreillette Bluetooth"
+     ],
+     "a": 1,
+     "e": "Il est interdit de tenir en main un téléphone et de porter à l'oreille tout dispositif susceptible d'émettre du son (oreillette, écouteurs, casque) pendant la conduite, y compris à l'arrêt à un feu, car le véhicule reste en circulation. Le système de communication intégré au véhicule (haut-parleurs) n'est pas visé par cette interdiction, même si la conversation reste une source de distraction.",
+     "l": 2,
+     "k": "Code de la route, art. R412-6-1"
+    },
+    {
+     "q": "Pourquoi téléphoner en conduisant, même avec un dispositif autorisé, reste-t-il dangereux ?",
+     "o": [
+      "Parce que les ondes perturbent le moteur",
+      "Parce que cela fait baisser la vitesse",
+      "Parce que cela vide la batterie du véhicule",
+      "Ce n'est pas dangereux s'il n'y a pas d'écran",
+      "Parce que la conversation mobilise l'attention et réduit la perception de l'environnement"
+     ],
+     "a": 4,
+     "e": "La conversation crée une distraction cognitive : le conducteur regarde la route mais traite moins bien ce qu'il voit, réagit plus tard et réduit son champ de vision utile. C'est pourquoi la Sécurité routière recommande de s'arrêter pour téléphoner. Les ondes n'ont pas d'effet sur le moteur, et l'absence d'écran ne supprime pas la charge mentale.",
+     "l": 2,
+     "k": "Code de la route, art. R412-6 ; Sécurité routière"
+    },
+    {
+     "q": "Quel est le capital de points d'un conducteur qui vient d'obtenir son premier permis, sans apprentissage anticipé de la conduite ?",
+     "o": [
+      "3 points",
+      "12 points",
+      "8 points",
+      "6 points",
+      "10 points"
+     ],
+     "a": 3,
+     "e": "Le permis probatoire commence avec 6 points. En l'absence d'infraction ayant donné lieu à retrait de points, le conducteur gagne des points chaque année et atteint 12 points au bout de trois ans (deux ans s'il a suivi l'apprentissage anticipé de la conduite). 12 points est donc le capital maximal du permis définitif, pas celui du débutant.",
+     "l": 1,
+     "k": "Code de la route, art. L223-1"
+    },
+    {
+     "q": "Avec l'apprentissage anticipé de la conduite (AAC), combien de temps dure la période probatoire en l'absence d'infraction ?",
+     "o": [
+      "1 an",
+      "4 ans",
+      "2 ans",
+      "6 mois",
+      "3 ans"
+     ],
+     "a": 2,
+     "e": "La période probatoire dure en principe trois ans. Elle est réduite à deux ans pour les conducteurs ayant suivi la formation de l'apprentissage anticipé de la conduite (conduite accompagnée). Pendant cette période, les vitesses et le taux d'alcool sont abaissés, et le signe distinctif « A » doit être apposé à l'arrière.",
+     "l": 2,
+     "k": "Code de la route, art. L223-1"
+    },
+    {
+     "q": "Qui est responsable du port de la ceinture par un passager de 15 ans assis à l'arrière ?",
+     "o": [
+      "Le conducteur",
+      "Personne : la ceinture est facultative à l'arrière",
+      "Ses parents, même absents",
+      "Le propriétaire du véhicule",
+      "Le passager lui-même uniquement"
+     ],
+     "a": 0,
+     "e": "La ceinture est obligatoire à toutes les places équipées, à l'avant comme à l'arrière. Pour un passager mineur, c'est le conducteur qui doit s'assurer qu'il est correctement attaché et c'est lui qui est sanctionné. Un passager majeur non attaché est en revanche personnellement responsable de son infraction.",
+     "l": 3,
+     "k": "Code de la route, art. R412-1 et R412-2"
+    },
+    {
+     "q": "Jusqu'à quel âge un enfant doit-il en principe voyager dans un système de retenue homologué adapté à sa morphologie ?",
+     "o": [
+      "Moins de 14 ans",
+      "Moins de 6 ans",
+      "Moins de 18 ans",
+      "Moins de 10 ans",
+      "Moins de 3 ans"
+     ],
+     "a": 3,
+     "e": "Le code de la route impose qu'un enfant de moins de dix ans soit retenu par un système homologué de retenue pour enfant adapté à sa taille et à son poids (siège, rehausseur). Des exceptions existent, notamment si la morphologie de l'enfant permet le port de la ceinture adulte ou en cas de contre-indication médicale. Les mineurs plus âgés utilisent la ceinture.",
+     "l": 2,
+     "k": "Code de la route, art. R412-2"
+    },
+    {
+     "q": "Vous installez un siège bébé dos à la route sur le siège passager avant. Quelle précaution est indispensable ?",
+     "o": [
+      "Ouvrir la fenêtre",
+      "Avancer le siège au maximum",
+      "Gonfler les pneus avant",
+      "Désactiver l'airbag frontal passager",
+      "Activer le verrouillage centralisé"
+     ],
+     "a": 3,
+     "e": "Un airbag frontal qui se déploie face à un siège dos à la route projetterait violemment la coque contre la tête de l'enfant. Il faut donc impérativement désactiver l'airbag passager (le constructeur indique comment) ou installer le siège à l'arrière. Les autres propositions n'ont aucun effet sur ce risque.",
+     "l": 2,
+     "k": "Sécurité routière (sièges auto)"
+    },
+    {
+     "q": "Votre voiture tombe en panne sur l'accotement d'une route départementale. Dans quel ordre agissez-vous ?",
+     "o": [
+      "Feux de détresse, gilet enfilé avant de sortir, puis triangle placé en amont",
+      "Sortir, poser le triangle, puis enfiler le gilet",
+      "Allumer les feux de route",
+      "Poser le triangle devant le véhicule",
+      "Rester dans la voiture, portes ouvertes"
+     ],
+     "a": 0,
+     "e": "On allume d'abord les feux de détresse pour être visible, on enfile le gilet de haute visibilité avant de descendre (il doit être accessible depuis le poste de conduite), on fait sortir les passagers du côté protégé, puis on place le triangle en amont, à environ 30 m, pour prévenir les usagers qui arrivent. Le triangle placé devant ne sert à rien.",
+     "l": 2,
+     "k": "Code de la route, art. R416-19"
+    },
+    {
+     "q": "Sur autoroute, votre véhicule est immobilisé sur la bande d'arrêt d'urgence. Que faites-vous ?",
+     "o": [
+      "Faire marche arrière jusqu'à la sortie",
+      "Gilet, feux de détresse, passagers derrière la glissière, puis appel par borne ou téléphone",
+      "Rester assis dans le véhicule, ceinture attachée",
+      "Réparer la roue côté circulation",
+      "Placer le triangle en marchant à 100 m sur la bande"
+     ],
+     "a": 1,
+     "e": "Sur autoroute, le plus grand danger est d'être percuté. Il faut allumer les feux de détresse, enfiler le gilet, faire descendre tous les occupants du côté opposé à la circulation et les mettre derrière la glissière, puis appeler les secours par borne ou par téléphone. Le placement du triangle n'est pas exigé si cela met le conducteur en danger. Marche arrière et réparation côté voies sont interdites et dangereuses.",
+     "l": 3,
+     "k": "Code de la route, art. R416-19 ; Sécurité routière"
+    },
+    {
+     "q": "Vous arrivez le premier sur un accident. Quel est le premier geste ?",
+     "o": [
+      "Protéger : baliser pour éviter un suraccident",
+      "Prendre des photos pour l'assurance",
+      "Retirer le casque du motard",
+      "Dégager immédiatement les victimes des véhicules",
+      "Donner à boire aux blessés"
+     ],
+     "a": 0,
+     "e": "La conduite à tenir commence par protéger : stationner après l'accident, allumer les feux de détresse, enfiler le gilet, baliser, faire éloigner les témoins de la chaussée. On alerte ensuite les secours, puis on secourt. On ne déplace une victime que si un danger réel et immédiat l'impose (incendie, risque de suraccident non maîtrisable). On ne donne jamais à boire à un blessé.",
+     "l": 1,
+     "k": "Premiers secours : protéger, alerter, secourir"
+    },
+    {
+     "q": "Quel numéro permet de joindre les secours depuis n'importe quel pays de l'Union européenne ?",
+     "o": [
+      "18",
+      "114",
+      "112",
+      "17",
+      "15"
+     ],
+     "a": 2,
+     "e": "Le 112 est le numéro d'urgence européen, joignable gratuitement depuis un téléphone fixe ou mobile dans tous les pays de l'Union européenne. En France, le 15 joint le SAMU, le 17 la police ou la gendarmerie, le 18 les sapeurs-pompiers, et le 114 permet aux personnes sourdes ou malentendantes d'alerter par SMS ou application.",
+     "l": 1,
+     "k": "Numéros d'urgence (France et Union européenne)"
+    },
+    {
+     "q": "Quelles informations faut-il donner en priorité lors de l'appel aux secours ?",
+     "o": [
+      "Votre avis sur le responsable",
+      "Le lieu précis, la nature de l'accident, le nombre de victimes et leur état apparent",
+      "Le nom des assurances des conducteurs",
+      "Le numéro de votre permis",
+      "La marque des véhicules"
+     ],
+     "a": 1,
+     "e": "Pour que les secours interviennent vite et avec les bons moyens, il faut préciser le lieu exact (route, sens, point de repère, borne), la nature de l'accident, le nombre de victimes et leur état (conscientes, respirent-elles, saignent-elles), ainsi que les risques particuliers (incendie, matières dangereuses). Il ne faut raccrocher que lorsque l'opérateur le demande.",
+     "l": 2,
+     "k": "Premiers secours : message d'alerte"
+    },
+    {
+     "q": "Un motocycliste accidenté est conscient et se plaint du cou. Que faites-vous ?",
+     "o": [
+      "Je le relève pour vérifier s'il peut marcher",
+      "Je laisse son casque, je lui parle et je l'incite à ne pas bouger en attendant les secours",
+      "Je lui retire son casque pour qu'il respire mieux",
+      "Je l'assieds sur le bord de la route",
+      "Je lui donne de l'eau"
+     ],
+     "a": 1,
+     "e": "Il ne faut jamais retirer le casque d'un motocycliste blessé : un mouvement de la tête pourrait aggraver une lésion de la colonne cervicale et entraîner une paralysie. Seuls les secouristes formés le font, si nécessaire. On rassure la victime, on lui demande de ne pas bouger, on la couvre et on surveille sa respiration. On ne donne ni à boire ni à manger.",
+     "l": 3,
+     "k": "Premiers secours (victime casquée)"
+    },
+    {
+     "q": "Une victime est inconsciente mais respire normalement. Quel geste effectuer après avoir alerté ?",
+     "o": [
+      "Commencer un massage cardiaque",
+      "La laisser sur le dos sans surveillance",
+      "La mettre en position latérale de sécurité et surveiller sa respiration",
+      "Lui donner une boisson sucrée",
+      "La faire asseoir"
+     ],
+     "a": 2,
+     "e": "La position latérale de sécurité (PLS) maintient libres les voies aériennes d'une victime inconsciente qui respire : la langue ne bascule pas et les vomissements peuvent s'écouler. On surveille ensuite la respiration jusqu'à l'arrivée des secours. Le massage cardiaque n'est indiqué que si la victime ne respire pas ou respire anormalement. On ne fait jamais boire une personne inconsciente.",
+     "l": 2,
+     "k": "Premiers secours (position latérale de sécurité)"
+    },
+    {
+     "q": "Une victime est inconsciente et ne respire plus. Que faites-vous ?",
+     "o": [
+      "Je la transporte moi-même à l'hôpital",
+      "Je la mets en position latérale de sécurité",
+      "J'alerte, je pratique un massage cardiaque et j'utilise un défibrillateur dès qu'il est disponible",
+      "Je lui donne de petites gifles jusqu'à son réveil",
+      "J'attends les secours sans rien faire pour ne pas aggraver"
+     ],
+     "a": 2,
+     "e": "Une victime inconsciente qui ne respire pas est en arrêt cardiaque : chaque minute compte. Il faut alerter (ou faire alerter), commencer immédiatement les compressions thoraciques et utiliser un défibrillateur automatisé externe dès qu'il est disponible ; l'appareil guide l'utilisateur par la voix. La PLS concerne uniquement une victime qui respire.",
+     "l": 3,
+     "k": "Premiers secours (arrêt cardiaque)"
+    },
+    {
+     "q": "Un blessé saigne abondamment d'une plaie au bras. Quel est le bon geste ?",
+     "o": [
+      "Comprimer directement la plaie avec la main protégée ou un tissu propre",
+      "Attendre les secours sans toucher",
+      "Laisser saigner pour nettoyer la plaie",
+      "Lui donner de l'alcool pour désinfecter",
+      "Lui faire lever et agiter le bras"
+     ],
+     "a": 0,
+     "e": "Face à une hémorragie, on appuie fortement et directement sur la plaie, avec la main protégée (gant, sac plastique) ou un tissu propre, puis on maintient la compression jusqu'à l'arrivée des secours après avoir alerté. On allonge la victime. Laisser saigner, faire bouger le membre ou attendre sans agir peut entraîner une perte de sang mortelle.",
+     "l": 2,
+     "k": "Premiers secours (hémorragie)"
+    },
+    {
+     "q": "En ville, vous êtes garé le long du trottoir et voulez descendre. Comment éviter de heurter un cycliste ?",
+     "o": [
+      "Allumer les feux de route",
+      "Ouvrir sans regarder, les cyclistes doivent anticiper",
+      "Ouvrir largement la portière d'un coup sec",
+      "Klaxonner avant d'ouvrir",
+      "Regarder dans le rétroviseur et par-dessus l'épaule, puis ouvrir la portière avec la main opposée"
+     ],
+     "a": 4,
+     "e": "L'ouverture de portière est une cause fréquente de chute grave de cyclistes. Avant d'ouvrir, on contrôle le rétroviseur et l'angle mort en tournant la tête. Ouvrir avec la main la plus éloignée de la portière (main droite pour le conducteur) oblige naturellement à pivoter le buste et à regarder derrière. On ouvre ensuite progressivement.",
+     "l": 3,
+     "k": "Code de la route, art. R417-7 ; Sécurité routière"
+    },
+    {
+     "q": "Pourquoi faut-il être particulièrement vigilant à côté d'un poids lourd qui tourne à droite en ville ?",
+     "o": [
+      "Parce qu'il n'a pas de clignotant",
+      "Parce qu'il roule plus vite que les voitures",
+      "Parce que ses angles morts sont très étendus et qu'il peut ne pas voir un cycliste ou un piéton",
+      "Parce qu'il est toujours prioritaire",
+      "Parce que ses freins sont moins efficaces"
+     ],
+     "a": 2,
+     "e": "Les poids lourds et les bus ont de vastes angles morts, notamment à droite et juste devant la cabine. Un cycliste ou un piéton placé là peut être invisible pour le conducteur, qui de plus balaie largement la chaussée en tournant. Les véhicules lourds portent une signalétique « angles morts » pour le rappeler. Il faut éviter de se placer dans ces zones.",
+     "l": 2,
+     "k": "Sécurité routière (angles morts)"
+    },
+    {
+     "q": "Quelle est la profondeur minimale légale des rainures principales d'un pneu de voiture ?",
+     "o": [
+      "1,6 mm",
+      "5 mm",
+      "1 cm",
+      "3 mm",
+      "0,5 mm"
+     ],
+     "a": 0,
+     "e": "La réglementation impose une profondeur minimale de 1,6 mm dans les rainures principales de la bande de roulement ; les témoins d'usure moulés dans les rainures indiquent ce seuil. En dessous, le pneu évacue mal l'eau et le risque d'aquaplanage augmente fortement. De nombreux spécialistes conseillent de changer les pneus avant d'atteindre cette limite.",
+     "l": 1,
+     "k": "Réglementation des pneumatiques (contrôle technique)"
+    },
+    {
+     "q": "Un voyant rouge s'allume au tableau de bord pendant que vous roulez. Que faites-vous ?",
+     "o": [
+      "J'accélère pour arriver plus vite au garage",
+      "Je m'arrête dès que possible en sécurité et je consulte la notice",
+      "Je coupe le moteur immédiatement au milieu de la voie",
+      "Je l'ignore s'il s'éteint au bout d'une minute",
+      "Je continue jusqu'à destination"
+     ],
+     "a": 1,
+     "e": "Par convention, un voyant rouge signale une anomalie grave ou un danger (pression d'huile, température du moteur, freinage) : il faut s'arrêter dès que possible, dans un endroit sûr, et consulter la notice ou un professionnel. Un voyant orange signale une anomalie à faire vérifier rapidement ; vert ou bleu, il informe d'un fonctionnement. Couper le moteur en pleine voie serait dangereux.",
+     "l": 1,
+     "k": "Mécanique et équipements (voyants)"
+    },
+    {
+     "q": "Quel est le rôle de l'ABS lors d'un freinage d'urgence ?",
+     "o": [
+      "Freiner automatiquement à la place du conducteur",
+      "Allumer les feux stop",
+      "Augmenter l'adhérence des pneus usés",
+      "Réduire toujours la distance de freinage de moitié",
+      "Empêcher le blocage des roues pour garder la possibilité de diriger le véhicule"
+     ],
+     "a": 4,
+     "e": "L'ABS module la pression de freinage pour éviter que les roues ne se bloquent. Le conducteur peut ainsi freiner à fond tout en gardant la possibilité de contourner un obstacle. Il ne réduit pas forcément la distance de freinage (sur gravier ou neige, elle peut même augmenter) et ne remplace ni l'adhérence des pneus ni la vigilance.",
+     "l": 3,
+     "k": "Mécanique et équipements (aides à la conduite)"
+    },
+    {
+     "q": "Quand une voiture particulière neuve doit-elle passer son premier contrôle technique ?",
+     "o": [
+      "Uniquement lors de la vente",
+      "Avant son dixième anniversaire",
+      "Avant son deuxième anniversaire, puis chaque année",
+      "Avant son quatrième anniversaire, puis tous les deux ans",
+      "Après 100 000 km"
+     ],
+     "a": 3,
+     "e": "Le premier contrôle technique d'une voiture particulière doit être effectué dans les six mois précédant le quatrième anniversaire de sa première mise en circulation, puis tous les deux ans. Lors d'une vente, le contrôle doit dater de moins de six mois. Le kilométrage n'entre pas en compte dans l'échéance.",
+     "l": 3,
+     "k": "Code de la route, art. R323-22 (contrôle technique)"
+    },
+    {
+     "q": "Laquelle de ces pratiques relève de l'éco-conduite ?",
+     "o": [
+      "Rouler avec un coffre de toit vide en permanence",
+      "Freiner tard et fort à chaque feu",
+      "Sous-gonfler les pneus pour plus de confort",
+      "Anticiper et monter rapidement les rapports à régime modéré",
+      "Laisser tourner le moteur pour le chauffer à l'arrêt"
+     ],
+     "a": 3,
+     "e": "L'éco-conduite consiste à anticiper pour éviter les freinages et accélérations inutiles, à rouler à vitesse stable, à passer les rapports tôt, à couper le moteur lors des arrêts prolongés, à vérifier la pression des pneus et à supprimer ce qui augmente la résistance à l'air. Elle réduit consommation, émissions et bruit, et améliore aussi la sécurité.",
+     "l": 1,
+     "k": "Environnement et éco-conduite"
+    },
+    {
+     "q": "Pourquoi des pneus sous-gonflés sont-ils à la fois dangereux et mauvais pour l'environnement ?",
+     "o": [
+      "Ils diminuent la consommation mais usent les freins",
+      "Ils améliorent l'adhérence sur sol mouillé",
+      "Ils réduisent le bruit et les émissions",
+      "Ils n'ont d'effet que sur le confort",
+      "Ils augmentent la consommation et dégradent la tenue de route et le freinage"
+     ],
+     "a": 4,
+     "e": "Un pneu sous-gonflé se déforme davantage : la résistance au roulement augmente (donc la consommation et les émissions de CO2), l'usure s'accélère, l'échauffement peut provoquer un éclatement, et la stabilité en virage comme l'efficacité du freinage diminuent. La pression se vérifie à froid, environ une fois par mois et avant un long trajet.",
+     "l": 3,
+     "k": "Mécanique et environnement (pneumatiques)"
+    },
+    {
+     "q": "Pourquoi le champ visuel utile du conducteur se rétrécit-il quand la vitesse augmente ?",
+     "o": [
+      "Parce que le cerveau se concentre sur le loin et perçoit moins les côtés",
+      "Ce n'est pas vrai : le champ visuel ne dépend pas de la vitesse",
+      "Parce que la vitesse fatigue immédiatement les yeux",
+      "Parce que le pare-brise se déforme",
+      "Parce que les phares éclairent moins loin"
+     ],
+     "a": 0,
+     "e": "À vitesse élevée, le regard se porte plus loin et le cerveau doit traiter davantage d'informations par seconde ; il délaisse alors la périphérie. On parle d'effet tunnel : le conducteur perçoit moins bien un piéton ou un véhicule surgissant sur le côté. C'est une raison supplémentaire de modérer sa vitesse en agglomération et près des intersections.",
+     "l": 3,
+     "k": "Sécurité routière (perception et vitesse)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2164 @@
+{
+ "id": "u_it",
+ "name": "Maturità e TOLC",
+ "color": "0xFF1B6E3C",
+ "topics": [
+  {
+   "id": "uit_italiano",
+   "title": "Italiano: letteratura, analisi del testo e grammatica",
+   "minutes": 10,
+   "summary": [
+    [
+     "La prima prova",
+     "La prima prova scritta della Maturità è uguale per tutti gli indirizzi e propone tre tipologie: A (analisi e interpretazione di un testo letterario italiano), B (analisi e produzione di un testo argomentativo) e C (riflessione critica di carattere espositivo-argomentativo su tematiche di attualità). Le conoscenze di storia letteraria servono anche nel colloquio."
+    ],
+    [
+     "Le origini e Dante",
+     "Il Dolce stil novo (Guinizzelli, Cavalcanti, il giovane Dante) celebra la donna-angelo e il cuore gentile. La Divina Commedia è un poema in 100 canti (1 + 33 + 33 + 33), in terzine di endecasillabi a rima incatenata; le guide di Dante sono Virgilio, Beatrice e, nell'Empireo, san Bernardo."
+    ],
+    [
+     "Petrarca e Boccaccio",
+     "Il Canzoniere (Rerum vulgarium fragmenta) raccoglie 366 componimenti dedicati soprattutto a Laura: è il modello della lirica europea. Il Decameron ha una cornice (la peste di Firenze del 1348) in cui dieci giovani raccontano cento novelle in dieci giornate."
+    ],
+    [
+     "Rinascimento",
+     "Ariosto scrive l'Orlando furioso in ottave, con ironia e intreccio di storie; Tasso nella Gerusalemme liberata canta la prima crociata. Machiavelli nel Principe cerca la «verità effettuale» della politica; Guicciardini teorizza il «particulare»."
+    ],
+    [
+     "Neoclassicismo e Romanticismo",
+     "Foscolo nei Sepolcri (1807, endecasillabi sciolti) difende il valore civile delle tombe. Leopardi passa dagli idilli (L'infinito) al pessimismo cosmico delle Operette morali, dove la Natura è indifferente. Manzoni, dopo Fermo e Lucia, pubblica la quarantana dei Promessi sposi (1840–42), unendo vero storico e invenzione."
+    ],
+    [
+     "Verismo e Decadentismo",
+     "Verga applica l'impersonalità e l'artificio della regressione (I Malavoglia, 1881; ciclo dei Vinti). Pascoli teorizza il fanciullino (1897) e scrive Myricae; D'Annunzio rappresenta l'estetismo (Il piacere, 1889) e il superomismo."
+    ],
+    [
+     "Il Novecento",
+     "Pirandello definisce l'umorismo come «sentimento del contrario» e racconta la crisi dell'identità (Il fu Mattia Pascal). Svevo crea l'inetto (La coscienza di Zeno, 1923). Ungaretti nasce come poeta della trincea (Il porto sepolto, poi L'allegria); Montale usa il correlativo oggettivo (Ossi di seppia, 1925)."
+    ],
+    [
+     "Analisi del testo",
+     "Metrica: endecasillabo, sinalefe, enjambement, sonetto (due quartine e due terzine). Figure: anafora, ossimoro, metafora, similitudine, sinestesia, chiasmo. Si analizzano prima comprensione e contenuto, poi forma, infine interpretazione e contestualizzazione."
+    ],
+    [
+     "Grammatica",
+     "Il periodo ipotetico usa congiuntivo imperfetto + condizionale presente (possibilità) e congiuntivo trapiantato + condizionale passato (irrealtà nel passato). Dopo i verbi di opinione serve il congiuntivo. Il pronome di termine femminile è «le», non «gli»; il complemento d'agente si introduce con «da»."
+    ]
+   ],
+   "mustKnow": [
+    "Prima prova: tipologie A (testo letterario), B (testo argomentativo), C (tema di attualità espositivo-argomentativo).",
+    "Divina Commedia: 100 canti, terzine di endecasillabi a rima incatenata (ABA BCB CDC).",
+    "Canzoniere di Petrarca: 366 componimenti, titolo latino Rerum vulgarium fragmenta.",
+    "Decameron: 10 narratori, 10 giornate, 100 novelle; cornice della peste del 1348.",
+    "Foscolo, Dei Sepolcri (1807); Leopardi, L'infinito (1819) e Operette morali; Manzoni, quarantana 1840–42.",
+    "Verga: impersonalità, regressione, ciclo dei Vinti; I Malavoglia (1881).",
+    "Pascoli: il fanciullino; D'Annunzio: estetismo e superuomo; Pirandello: sentimento del contrario; Svevo: l'inetto.",
+    "Sonetto: 14 endecasillabi, due quartine e due terzine.",
+    "Periodo ipotetico: «Se avessi tempo, verrei»; «Se avessi avuto tempo, sarei venuto».",
+    "Complemento di termine femminile: «le» («Le ho scritto», riferito a Maria), non «gli»."
+   ],
+   "haps": [
+    {
+     "f": "Le tre tipologie della prima prova?",
+     "b": "A analisi del testo letterario; B testo argomentativo; C riflessione critica su temi di attualità",
+     "hot": true
+    },
+    {
+     "f": "Metro della Divina Commedia?",
+     "b": "Terzina dantesca: endecasillabi a rima incatenata ABA BCB CDC",
+     "hot": true
+    },
+    {
+     "f": "Che cos'è l'artificio della regressione (Verga)?",
+     "b": "Il narratore si cala nel punto di vista e nel linguaggio della comunità popolare narrata"
+    },
+    {
+     "f": "Pirandello: avvertimento e sentimento del contrario?",
+     "b": "Comico = avvertimento del contrario; umorismo = riflessione che diventa sentimento del contrario (saggio L'umorismo, 1908)"
+    },
+    {
+     "f": "Sinalefe?",
+     "b": "Fusione in una sola sillaba metrica della vocale finale di una parola e di quella iniziale della successiva"
+    },
+    {
+     "f": "Periodo ipotetico dell'irrealtà nel passato?",
+     "b": "Se + congiuntivo trapassato, condizionale passato: «Se fossi partito, sarei arrivato»"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Da quanti canti è composta complessivamente la Divina Commedia di Dante Alighieri?",
+     "o": [
+      "99",
+      "33",
+      "100",
+      "90",
+      "120"
+     ],
+     "a": 2,
+     "e": "La Commedia ha un canto proemiale e tre cantiche di 33 canti ciascuna: 1 + 33 + 33 + 33 = 100. Il numero 100 è simbolo di perfezione, come il 3 e il 9 che ritornano nella struttura del poema. 99 è la somma delle sole tre cantiche dimenticando il proemio; 33 è il numero dei canti di una sola cantica; 90 e 120 non hanno alcun rapporto con l'architettura del poema.",
+     "l": 1
+    },
+    {
+     "q": "Quale schema metrico usa Dante nella Divina Commedia?",
+     "o": [
+      "Ottave di endecasillabi con rima ABABABCC",
+      "Sonetti di quattordici versi",
+      "Endecasillabi sciolti senza rima",
+      "Strofe di settenari a rima baciata",
+      "Terzine di endecasillabi a rima incatenata"
+     ],
+     "a": 4,
+     "e": "La terzina dantesca lega le strofe con lo schema ABA BCB CDC: il verso centrale di ogni terzina fornisce la rima della terzina successiva, creando una catena continua. L'ottava è il metro dei poemi cavallereschi (Ariosto, Tasso); gli endecasillabi sciolti sono tipici di Foscolo e del Leopardi idillico; il sonetto è una forma breve e chiusa, non un metro narrativo.",
+     "l": 1
+    },
+    {
+     "q": "Al termine del Purgatorio, nel Paradiso terrestre, chi prende il posto di Virgilio come guida di Dante?",
+     "o": [
+      "Beatrice",
+      "San Bernardo di Chiaravalle",
+      "Catone l'Uticense",
+      "Stazio",
+      "Matelda"
+     ],
+     "a": 0,
+     "e": "Virgilio, simbolo della ragione umana, può accompagnare Dante solo fino alla cima del Purgatorio; da lì la guida è Beatrice, figura della grazia e della teologia. San Bernardo subentra soltanto nell'Empireo, per la preghiera alla Vergine; Catone è il custode del Purgatorio, Stazio accompagna i due poeti per un tratto e Matelda immerge Dante nei fiumi Letè ed Eunoè.",
+     "l": 2
+    },
+    {
+     "q": "Quale caratteristica accomuna i poeti del Dolce stil novo, come Guinizzelli e Cavalcanti?",
+     "o": [
+      "Il rifiuto del volgare a favore del latino classico",
+      "La poesia comico-realistica che deride la donna amata",
+      "L'imitazione dei poemi cavallereschi in ottava rima",
+      "L'idea che l'amore nasca solo nel cuore gentile e che la donna sia una creatura angelica",
+      "La celebrazione della vita di corte degli Estensi"
+     ],
+     "a": 3,
+     "e": "Nella canzone «Al cor gentil rempaira sempre amore» Guinizzelli afferma che amore e nobiltà d'animo coincidono: la gentilezza non è di sangue ma di cuore, e la donna è una donna-angelo che eleva l'uomo. Gli stilnovisti scrivono in volgare; la poesia comico-realistica è di autori come Cecco Angiolieri; l'ottava e la corte estense appartengono al Rinascimento.",
+     "l": 3
+    },
+    {
+     "q": "Quanti componimenti contiene il Canzoniere di Francesco Petrarca, intitolato in latino Rerum vulgarium fragmenta?",
+     "o": [
+      "100",
+      "365",
+      "317",
+      "366",
+      "33"
+     ],
+     "a": 3,
+     "e": "Il Canzoniere raccoglie 366 componimenti in volgare, in gran parte sonetti (317), con canzoni, sestine, ballate e madrigali. Il numero è significativo: un testo per ogni giorno dell'anno più uno introduttivo. 317 è il numero dei soli sonetti, 365 dimentica il componimento proemiale, 100 e 33 richiamano invece la struttura della Commedia dantesca.",
+     "l": 2
+    },
+    {
+     "q": "Qual è la cornice narrativa del Decameron di Giovanni Boccaccio?",
+     "o": [
+      "Un pellegrinaggio verso Canterbury in cui ogni viaggiatore narra una storia",
+      "Il viaggio di un poeta attraverso i tre regni dell'oltretomba",
+      "Dieci giovani lasciano Firenze durante la peste del 1348 e si raccontano novelle per dieci giorni",
+      "Una corte rinascimentale in cui si discute del perfetto cortigiano",
+      "Una famiglia di pescatori siciliani colpita da una serie di disgrazie"
+     ],
+     "a": 2,
+     "e": "Sette ragazze e tre ragazzi si rifugiano in campagna per sfuggire alla peste del 1348 e, a turno, raccontano dieci novelle al giorno per dieci giornate: cento novelle in tutto. Il pellegrinaggio a Canterbury è la cornice di Chaucer, il viaggio nell'oltretomba è dantesco, il perfetto cortigiano è il tema di Castiglione e la famiglia di pescatori è quella dei Malavoglia di Verga.",
+     "l": 1
+    },
+    {
+     "q": "Quale poema di Torquato Tasso ha come argomento la prima crociata e la conquista di Gerusalemme guidata da Goffredo di Buglione?",
+     "o": [
+      "Orlando furioso",
+      "Orlando innamorato",
+      "Il Principe",
+      "Aminta",
+      "Gerusalemme liberata"
+     ],
+     "a": 4,
+     "e": "La Gerusalemme liberata, in ottave, unisce materia storica e religiosa a episodi amorosi e meravigliosi (Tancredi e Clorinda, Rinaldo e Armida), nel clima della Controriforma. L'Orlando furioso è di Ariosto e l'Orlando innamorato di Boiardo: entrambi trattano la materia carolingia. Il Principe è il trattato politico di Machiavelli e l'Aminta è una favola pastorale dello stesso Tasso.",
+     "l": 1
+    },
+    {
+     "q": "A quale autore si deve l'invito a seguire «la verità effettuale della cosa» piuttosto che «l'immaginazione di essa»?",
+     "o": [
+      "Francesco Guicciardini",
+      "Baldassarre Castiglione",
+      "Niccolò Machiavelli",
+      "Pietro Bembo",
+      "Ludovico Ariosto"
+     ],
+     "a": 2,
+     "e": "Nel capitolo XV del Principe Machiavelli dichiara di voler descrivere la politica come è realmente, non come dovrebbe essere: è il cuore del suo realismo politico. Guicciardini nei Ricordi parla del «particulare» e della «discrezione»; Castiglione descrive il cortigiano e la sprezzatura; Bembo codifica la lingua sul modello di Petrarca e Boccaccio; Ariosto è un poeta, non un teorico della politica.",
+     "l": 2
+    },
+    {
+     "q": "Quale opera di Ugo Foscolo, composta in endecasillabi sciolti e pubblicata nel 1807, riflette sul valore civile delle tombe?",
+     "o": [
+      "Ultime lettere di Jacopo Ortis",
+      "A Zacinto",
+      "Dei Sepolcri",
+      "Le Grazie",
+      "In morte del fratello Giovanni"
+     ],
+     "a": 2,
+     "e": "Dei Sepolcri, carme indirizzato a Ippolito Pindemonte, nasce dal dibattito sull'editto napoleonico di Saint-Cloud: per Foscolo le tombe non servono ai morti ma ai vivi, perché custodiscono la memoria e ispirano grandi azioni. L'Ortis è un romanzo epistolare; A Zacinto e In morte del fratello Giovanni sono sonetti; Le Grazie è un poemetto rimasto incompiuto.",
+     "l": 2
+    },
+    {
+     "q": "In quale componimento di Giacomo Leopardi si legge il verso «Sempre caro mi fu quest'ermo colle»?",
+     "o": [
+      "A Silvia",
+      "Il sabato del villaggio",
+      "La ginestra",
+      "Canto notturno di un pastore errante dell'Asia",
+      "L'infinito"
+     ],
+     "a": 4,
+     "e": "È il primo verso dell'Infinito (1819), idillio di quindici endecasillabi sciolti in cui una siepe che esclude lo sguardo spinge l'immaginazione a figurarsi spazi sconfinati e silenzi sovrumani. A Silvia e Il sabato del villaggio sono canti pisano-recanatesi; La ginestra è l'ultimo grande canto del poeta; il Canto notturno dà voce a un pastore che interroga la luna.",
+     "l": 1
+    },
+    {
+     "q": "Quale opera di Leopardi presenta la Natura come una forza indifferente alla felicità degli uomini, in un celebre dialogo con un viaggiatore nordico?",
+     "o": [
+      "Zibaldone di pensieri, nella sezione sul piacere",
+      "Il passero solitario, nei Canti",
+      "Dialogo della Natura e di un Islandese, nelle Operette morali",
+      "Palinodia al marchese Gino Capponi",
+      "L'infinito, negli Idilli"
+     ],
+     "a": 2,
+     "e": "Nel Dialogo della Natura e di un Islandese (Operette morali) l'Islandese fugge per tutta la Terra cercando di evitare il dolore, finché la Natura gli risponde che non ha creato il mondo per gli uomini e che la vita è un perpetuo circuito di produzione e distruzione: è il pessimismo cosmico. Lo Zibaldone è un diario di pensieri, non un dialogo; gli altri testi sono poesie con altri temi.",
+     "l": 3
+    },
+    {
+     "q": "Con quale titolo è nota la prima stesura del romanzo di Alessandro Manzoni poi diventato I promessi sposi?",
+     "o": [
+      "Gli sposi promessi",
+      "Fermo e Lucia",
+      "Storia della colonna infame",
+      "Adelchi",
+      "Il conte di Carmagnola"
+     ],
+     "a": 1,
+     "e": "Manzoni scrive tra il 1821 e il 1823 una prima versione intitolata Fermo e Lucia; la rielabora nell'edizione del 1827 (ventisettana) e infine, dopo la revisione linguistica sul fiorentino colto, pubblica l'edizione definitiva del 1840–42 (quarantana). La Storia della colonna infame è un saggio storico allegato alla quarantana; Adelchi e Il conte di Carmagnola sono tragedie.",
+     "l": 2
+    },
+    {
+     "q": "Nella Lettera sul Romanticismo Manzoni afferma che la poesia deve avere «l'utile per iscopo, il vero per soggetto e l'interessante per mezzo». Quale conseguenza ne deriva nei Promessi sposi?",
+     "o": [
+      "Il romanzo rinuncia a ogni riferimento storico per privilegiare il meraviglioso",
+      "La vicenda inventata di umili personaggi è inserita in un contesto storico documentato",
+      "La narrazione è affidata a un narratore impersonale che scompare dietro i fatti",
+      "La lingua scelta è il latino per rivolgersi ai dotti",
+      "Il romanzo imita fedelmente i poemi cavallereschi"
+     ],
+     "a": 1,
+     "e": "Manzoni unisce il vero storico (la Lombardia spagnola del Seicento, la peste del 1630, i bravi, le grida) al verosimile delle vicende di Renzo e Lucia, per offrire al lettore un insegnamento morale (l'utile) in forma piacevole (l'interessante). Il narratore manzoniano è onnisciente e commenta, a differenza dell'impersonalità verghiana; la lingua è l'italiano, rivisto sul fiorentino.",
+     "l": 3
+    },
+    {
+     "q": "Nei Malavoglia Verga racconta i fatti come li vedrebbe e li direbbe la comunità di Aci Trezza, con i suoi proverbi e il suo modo di ragionare. Come si chiama questa tecnica?",
+     "o": [
+      "Artificio della regressione",
+      "Flusso di coscienza",
+      "Narratore onnisciente",
+      "Correlativo oggettivo",
+      "Straniamento umoristico pirandelliano"
+     ],
+     "a": 0,
+     "e": "Con l'artificio della regressione il narratore rinuncia al proprio punto di vista colto e «regredisce» al livello dei personaggi popolari, usando discorso indiretto libero e proverbi: è lo strumento dell'impersonalità verista. Il flusso di coscienza è tipico del romanzo modernista; il narratore onnisciente è quello di Manzoni; il correlativo oggettivo riguarda la poesia di Montale.",
+     "l": 2
+    },
+    {
+     "q": "Come si chiama la barca dei Toscano, la famiglia protagonista dei Malavoglia, il cui naufragio con un carico di lupini avvia la rovina?",
+     "o": [
+      "Provvidenza",
+      "Speranza",
+      "Concetta",
+      "Santa Rosalia",
+      "Fortuna"
+     ],
+     "a": 0,
+     "e": "La barca si chiama ironicamente Provvidenza: padron 'Ntoni compra a credito un carico di lupini, la barca naufraga, muore il figlio Bastianazzo e la famiglia si ritrova con un debito che la travolgerà. Il nome è un esempio di ironia verghiana: nessuna provvidenza protegge i Vinti, a differenza di quanto accade nel romanzo di Manzoni. Gli altri nomi non compaiono come nome della barca.",
+     "l": 1
+    },
+    {
+     "q": "Secondo Giovanni Pascoli, chi è il «fanciullino» presente in ogni uomo?",
+     "o": [
+      "Il ricordo autobiografico dell'infanzia del poeta a San Mauro",
+      "Il superuomo che domina la massa con la propria volontà",
+      "Un personaggio di romanzo che non riesce a vivere",
+      "La parte capace di stupirsi e di cogliere le cose con meraviglia, come fa il poeta",
+      "Il lettore ideale a cui Pascoli dedica Myricae"
+     ],
+     "a": 3,
+     "e": "Nel saggio Il fanciullino (1897) Pascoli sostiene che in ciascuno di noi vive un fanciullo che vede tutto con occhi nuovi, scopre somiglianze nascoste e dà nomi alle cose: il poeta è colui che sa ascoltarne la voce. Il superuomo è un'idea dannunziana; il personaggio che non sa vivere è l'inetto di Svevo; il dato biografico di San Mauro (l'uccisione del padre) è un altro tema pascoliano.",
+     "l": 2
+    },
+    {
+     "q": "Quale romanzo di Gabriele D'Annunzio, pubblicato nel 1889, ha come protagonista l'esteta Andrea Sperelli?",
+     "o": [
+      "Il trionfo della morte",
+      "Le vergini delle rocce",
+      "Il fuoco",
+      "Alcyone",
+      "Il piacere"
+     ],
+     "a": 4,
+     "e": "Il piacere è il manifesto dell'estetismo italiano: Andrea Sperelli, aristocratico romano, vuole «fare la propria vita come si fa un'opera d'arte», ma il romanzo ne mostra anche la debolezza morale. Il trionfo della morte e Le vergini delle rocce appartengono alla fase del superuomo; Il fuoco è un romanzo successivo; Alcyone è una raccolta di liriche delle Laudi.",
+     "l": 2
+    },
+    {
+     "q": "Pirandello, nel saggio L'umorismo, descrive una vecchia signora goffamente truccata. Quando nasce il vero umorismo?",
+     "o": [
+      "Quando ridiamo subito della signora perché appare il contrario di come dovrebbe",
+      "Quando l'autore descrive la scena con totale impersonalità",
+      "Quando la signora diventa simbolo del superuomo",
+      "Quando la riflessione ci fa capire le ragioni dolorose di quel trucco e passiamo dall'avvertimento al sentimento del contrario",
+      "Quando il lettore prova solo compassione senza notare il contrasto"
+     ],
+     "a": 3,
+     "e": "Il primo riso nasce dall'avvertimento del contrario: la signora è l'opposto di come una signora anziana «dovrebbe» essere, ed è il comico. Se però riflettiamo che forse si trucca per trattenere l'amore di un marito più giovane, il riso si mescola alla pietà: è il sentimento del contrario, cioè l'umorismo. La sola risata è comicità; la sola compassione elimina il contrasto che l'umorismo conserva.",
+     "l": 3
+    },
+    {
+     "q": "Nel Fu Mattia Pascal di Pirandello, quale nome assume il protagonista dopo essere stato creduto morto?",
+     "o": [
+      "Vitangelo Moscarda",
+      "Adriano Meis",
+      "Serafino Gubbio",
+      "Zeno Cosini",
+      "Enrico IV"
+     ],
+     "a": 1,
+     "e": "Mattia Pascal legge sul giornale di essere stato riconosciuto in un annegato e si costruisce una nuova identità come Adriano Meis; scopre però che senza documenti e stato civile non può vivere davvero e torna a casa come «fu Mattia Pascal». Vitangelo Moscarda è il protagonista di Uno, nessuno e centomila, Serafino Gubbio quello dei Quaderni, Zeno Cosini è di Svevo, Enrico IV è il protagonista dell'omonimo dramma.",
+     "l": 2
+    },
+    {
+     "q": "Quale elemento caratterizza la struttura della Coscienza di Zeno di Italo Svevo (1923)?",
+     "o": [
+      "È un romanzo epistolare in cui Zeno scrive a un amico lontano",
+      "Il romanzo è presentato come il memoriale che Zeno scrive su invito del suo psicanalista, il dottor S.",
+      "È narrato da un narratore impersonale che adotta il punto di vista di un paese",
+      "È diviso in cento novelle raccontate da dieci narratori",
+      "È un poema in ottave sulla vita di un commerciante triestino"
+     ],
+     "a": 1,
+     "e": "Nella prefazione il dottor S. dichiara di pubblicare per vendetta le memorie del paziente: il narratore è quindi inattendibile, e il tempo è «misto», organizzato per temi (il fumo e l'ultima sigaretta, la morte del padre, il matrimonio, l'associazione commerciale). Il romanzo epistolare è l'Ortis; il narratore che regredisce è verghiano; le cento novelle sono del Decameron.",
+     "l": 3
+    },
+    {
+     "q": "Quale raccolta di Giuseppe Ungaretti nasce dall'esperienza della trincea durante la Prima guerra mondiale ed è confluita poi nel volume L'allegria?",
+     "o": [
+      "Ossi di seppia (1925)",
+      "Myricae (1891)",
+      "Il porto sepolto (1916)",
+      "Alcyone (1903)",
+      "Il canzoniere di Saba"
+     ],
+     "a": 2,
+     "e": "Il porto sepolto, stampato nel 1916, raccoglie liriche brevissime scritte al fronte del Carso, con versi spezzati, parole isolate e assenza di punteggiatura; confluisce in Allegria di naufragi e poi nell'Allegria. Ossi di seppia è la prima raccolta di Montale, Myricae di Pascoli, Alcyone di D'Annunzio, e il Canzoniere di Umberto Saba è un'opera distinta.",
+     "l": 3
+    },
+    {
+     "q": "Con quale espressione la critica indica il procedimento di Eugenio Montale che affida un'emozione a oggetti concreti (un muro scalcinato, un rivo strozzato, una foglia riarsa)?",
+     "o": [
+      "Fanciullino",
+      "Sentimento del contrario",
+      "Artificio della regressione",
+      "Poetica della parola-analogia",
+      "Correlativo oggettivo"
+     ],
+     "a": 4,
+     "e": "Il correlativo oggettivo, concetto elaborato da T. S. Eliot, consiste nel rappresentare uno stato d'animo attraverso oggetti e situazioni che lo evocano senza nominarlo: in Ossi di seppia il «male di vivere» prende la forma di cose aride e spezzate. Il fanciullino è pascoliano, il sentimento del contrario pirandelliano, la regressione verghiana; la parola-analogia richiama piuttosto l'Ermetismo.",
+     "l": 3
+    },
+    {
+     "q": "Nella frase «Era tardi, era buio, era freddo, e nessuno tornava» quale figura retorica è più evidente?",
+     "o": [
+      "Ossimoro",
+      "Chiasmo",
+      "Sinestesia",
+      "Anafora",
+      "Litote"
+     ],
+     "a": 3,
+     "e": "L'anafora è la ripetizione di una o più parole all'inizio di frasi o versi successivi: qui «era» apre tre segmenti consecutivi e crea un ritmo incalzante. L'ossimoro accosta termini opposti; il chiasmo dispone gli elementi in ordine incrociato (AB-BA); la sinestesia unisce sensazioni di sensi diversi; la litote afferma qualcosa negando il contrario («non è brutto»).",
+     "l": 1
+    },
+    {
+     "q": "Quale delle seguenti espressioni è un ossimoro?",
+     "o": [
+      "Un silenzio assordante",
+      "Una voce calda",
+      "Mille volte te l'ho detto",
+      "Le mani della sera",
+      "Bianco come la neve"
+     ],
+     "a": 0,
+     "e": "L'ossimoro accosta due termini di significato opposto: il silenzio, per definizione, non può assordare. «Una voce calda» è una sinestesia (udito e tatto); «mille volte» è un'iperbole; «le mani della sera» è una metafora con personificazione; «bianco come la neve» è una similitudine, introdotta da «come».",
+     "l": 1
+    },
+    {
+     "q": "Che cosa si intende per enjambement in un testo poetico?",
+     "o": [
+      "La ripetizione di un suono consonantico all'inizio di più parole",
+      "La frase non si conclude alla fine del verso ma prosegue in quello successivo, spezzando un legame sintattico",
+      "L'unione di due vocali in un'unica sillaba metrica",
+      "La rima tra la parola finale di un verso e una parola interna del verso seguente",
+      "L'inversione dell'ordine normale delle parole nella frase"
+     ],
+     "a": 1,
+     "e": "Con l'enjambement (o inarcatura) la fine del verso non coincide con la fine dell'unità sintattica: per esempio aggettivo e nome, o verbo e complemento, finiscono in due versi diversi, mettendo in risalto le parole spezzate. La ripetizione di suoni è l'allitterazione; l'unione di vocali è la sinalefe; la rima interna è la rimalmezzo; l'inversione delle parole è l'anastrofe o l'iperbato.",
+     "l": 2
+    },
+    {
+     "q": "Quale fenomeno metrico fa contare come un'unica sillaba la vocale finale di una parola e la vocale iniziale della parola successiva?",
+     "o": [
+      "Dialefe",
+      "Sineresi",
+      "Dieresi",
+      "Apocope",
+      "Sinalefe"
+     ],
+     "a": 4,
+     "e": "Nella sinalefe due vocali appartenenti a parole diverse si fondono in una sola sillaba metrica (nel verso dantesco «che la diritta via era smarrita» le vocali di «via» ed «era» si leggono unite, e il verso resta un endecasillabo). La dialefe è il fenomeno opposto, che le mantiene separate; sineresi e dieresi riguardano vocali dentro la stessa parola (unite o separate); l'apocope è la caduta della parte finale di una parola.",
+     "l": 3
+    },
+    {
+     "q": "Come è strutturato il sonetto nella forma della tradizione italiana?",
+     "o": [
+      "Otto endecasillabi con rima ABABABCC",
+      "Tre strofe di sei versi più un congedo",
+      "Dodici settenari divisi in tre quartine",
+      "Quattordici endecasillabi divisi in due quartine e due terzine",
+      "Un numero libero di versi senza rima"
+     ],
+     "a": 3,
+     "e": "Il sonetto, nato alla corte di Federico II con Giacomo da Lentini, ha quattordici endecasillabi: due quartine (spesso ABAB ABAB o ABBA ABBA) e due terzine (CDC DCD, CDE CDE e varianti). L'ottava ha otto versi con schema ABABABCC; la sestina ha sei strofe di sei versi più un congedo; i versi liberi sono tipici del Novecento.",
+     "l": 1
+    },
+    {
+     "q": "Completa con la forma corretta: «Se avessi più tempo, ______ volentieri in biblioteca con te».",
+     "o": [
+      "verrei",
+      "venivo",
+      "verrò",
+      "venissi",
+      "sarei venuto"
+     ],
+     "a": 0,
+     "e": "È un periodo ipotetico della possibilità: la condizione è espressa con il congiuntivo imperfetto (avessi) e la conseguenza con il condizionale presente (verrei). «Venivo» è un indicativo imperfetto, accettabile solo nel registro colloquiale; «verrò» è un futuro adatto al periodo della realtà; «venissi» ripete il congiuntivo; «sarei venuto» si riferisce al passato e richiederebbe «se avessi avuto».",
+     "l": 1
+    },
+    {
+     "q": "Completa correttamente: «Se ieri mi avessi avvisato, ______ a prenderti alla stazione».",
+     "o": [
+      "verrei",
+      "venivo",
+      "sarò venuto",
+      "fossi venuto",
+      "sarei venuto"
+     ],
+     "a": 4,
+     "e": "La condizione riguarda il passato e non si è realizzata: è il periodo ipotetico dell'irrealtà, con congiuntivo trapassato (avessi avvisato) nella protasi e condizionale passato (sarei venuto) nell'apodosi. «Verrei» indica una possibilità nel presente; «venivo» è colloquiale; «sarò venuto» è un futuro anteriore; «fossi venuto» è un congiuntivo e lascerebbe la frase senza conseguenza espressa.",
+     "l": 2
+    },
+    {
+     "q": "Quale frase è corretta secondo le regole dell'italiano standard?",
+     "o": [
+      "Credo che Marta abbia ragione su questo punto.",
+      "Credo che Marta ha ragione su questo punto.",
+      "Credo che Marta avrebbe ragione su questo punto, se ha ragione.",
+      "Credo che Marta aveva ragione domani.",
+      "Credo che Marta abbi ragione su questo punto."
+     ],
+     "a": 0,
+     "e": "I verbi di opinione come credere, pensare, ritenere reggono il congiuntivo nella subordinata oggettiva: «credo che abbia». L'indicativo «ha» è diffuso nel parlato ma è considerato scorretto nello scritto formale; «abbi» è l'imperativo, non il congiuntivo; la frase con «aveva... domani» mescola tempi incompatibili; quella con «avrebbe... se ha» costruisce male il periodo ipotetico.",
+     "l": 2
+    },
+    {
+     "q": "Nella frase «Il ponte fu progettato da un giovane ingegnere», che funzione logica ha «da un giovane ingegnere»?",
+     "o": [
+      "Complemento di causa efficiente",
+      "Complemento di moto da luogo",
+      "Complemento d'agente",
+      "Complemento di origine",
+      "Complemento oggetto"
+     ],
+     "a": 2,
+     "e": "Nella frase passiva chi compie l'azione è espresso con «da» + nome: se è una persona o un essere animato si parla di complemento d'agente; se è una cosa o un fenomeno si parla di causa efficiente («fu distrutto dal terremoto»). Il moto da luogo e l'origine usano anch'essi «da», ma indicano provenienza; il complemento oggetto non è mai preceduto da preposizione e manca nelle frasi passive.",
+     "l": 3
+    },
+    {
+     "q": "Nel periodo «Ti ho chiamato perché avevo bisogno di un consiglio», che tipo di subordinata è «perché avevo bisogno di un consiglio»?",
+     "o": [
+      "Finale",
+      "Consecutiva",
+      "Concessiva",
+      "Causale",
+      "Temporale"
+     ],
+     "a": 3,
+     "e": "La subordinata spiega il motivo per cui si compie l'azione della principale ed è introdotta da «perché» con l'indicativo: è una causale. Con il congiuntivo «perché» può introdurre una finale («ti ho chiamato perché tu mi aiutassi»). La consecutiva esprime un effetto («così... che»), la concessiva una circostanza nonostante la quale («sebbene»), la temporale un rapporto di tempo («quando»).",
+     "l": 1
+    },
+    {
+     "q": "Quale delle seguenti frasi contiene un errore nell'uso dei pronomi secondo l'italiano standard?",
+     "o": [
+      "Ho incontrato Lucia e le ho restituito il libro.",
+      "Ho incontrato Lucia e gli ho restituito il libro.",
+      "Ho incontrato i ragazzi e ho restituito loro il libro.",
+      "Ho incontrato Paolo e gli ho restituito il libro.",
+      "Ho incontrato i ragazzi e gli ho restituito il libro."
+     ],
+     "a": 1,
+     "e": "Il pronome atono di complemento di termine femminile singolare è «le»: riferito a Lucia, «gli» è un errore. Per il maschile singolare si usa «gli»; per il plurale la forma più formale è «loro» dopo il verbo, mentre «gli» al plurale è ormai accettato dalle grammatiche nello scritto non solenne. Perciò solo la frase con «Lucia... gli» viola la norma.",
+     "l": 3
+    },
+    {
+     "q": "In una prova di tipologia B, che cosa si chiede principalmente al candidato?",
+     "o": [
+      "Di individuare tesi e argomenti di un testo dato e di produrre un proprio testo argomentativo coerente",
+      "Di parafrasare e analizzare metricamente una poesia del Novecento",
+      "Di riassumere un romanzo letto durante l'anno",
+      "Di tradurre un brano dal latino",
+      "Di scrivere un racconto di fantasia a partire da un'immagine"
+     ],
+     "a": 0,
+     "e": "La tipologia B parte da un testo non letterario (saggistico, storico, scientifico, giornalistico): il candidato ne ricostruisce la tesi e gli argomenti, poi sviluppa un proprio ragionamento argomentativo. L'analisi metrica di una poesia è richiesta nella tipologia A; la tipologia C è una riflessione critica su temi di attualità; riassunti, traduzioni e racconti di fantasia non sono tipologie della prima prova.",
+     "l": 3
+    },
+    {
+     "q": "Quale tipologia della prima prova chiede l'analisi e l'interpretazione di un testo letterario italiano?",
+     "o": [
+      "Tipologia B",
+      "Tipologia A",
+      "Tipologia C",
+      "Seconda prova",
+      "Colloquio"
+     ],
+     "a": 1,
+     "e": "La tipologia A propone un testo in prosa o poesia della letteratura italiana dall'Unità a oggi, seguito da domande di comprensione, analisi formale e interpretazione. La tipologia B riguarda un testo argomentativo, la C una riflessione su temi d'attualità. La seconda prova riguarda le discipline caratterizzanti dell'indirizzo e il colloquio è la prova orale.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "uit_storia",
+   "title": "Storia: dal Risorgimento al secondo dopoguerra e la Costituzione",
+   "minutes": 10,
+   "summary": [
+    [
+     "Restaurazione e Risorgimento",
+     "Dopo il Congresso di Vienna (1814–15) l'Italia è divisa e in gran parte sotto influenza austriaca. I moti del 1820–21 e del 1830–31 falliscono; Mazzini fonda la Giovine Italia (1831) con un programma unitario e repubblicano. Nel 1848 Carlo Alberto concede lo Statuto e combatte la prima guerra d'indipendenza, persa."
+    ],
+    [
+     "L'Unità",
+     "Cavour allea il Piemonte alla Francia (accordi di Plombières, 1858): con la seconda guerra d'indipendenza (1859) si ottiene la Lombardia. Nel 1860 la spedizione dei Mille di Garibaldi conquista il Regno delle Due Sicilie. Il 17 marzo 1861 nasce il Regno d'Italia; il Veneto arriva nel 1866, Roma il 20 settembre 1870."
+    ],
+    [
+     "L'Italia liberale",
+     "La Destra storica pareggia il bilancio con forti imposte (tassa sul macinato) e combatte il brigantaggio; dal 1876 la Sinistra di Depretis pratica il trasformismo. Crispi avvia l'espansione coloniale (sconfitta di Adua, 1896). Giolitti dialoga con i socialisti, introduce il suffragio universale maschile (1912) e conquista la Libia (1911–12)."
+    ],
+    [
+     "La Grande guerra",
+     "L'Italia, prima neutrale, entra in guerra il 24 maggio 1915 dopo il Patto di Londra. Dopo la rotta di Caporetto (ottobre 1917) il fronte si stabilizza sul Piave; con Vittorio Veneto e l'armistizio di Villa Giusti (novembre 1918) l'Austria-Ungheria si arrende. Il mito della «vittoria mutilata» alimenta il malcontento."
+    ],
+    [
+     "Il fascismo",
+     "Dopo il biennio rosso (1919–20) Mussolini, fondatore dei Fasci di combattimento (1919), ottiene il governo con la marcia su Roma (ottobre 1922). Il delitto Matteotti (1924) e le leggi fascistissime (1925–26) creano la dittatura. Seguono i Patti Lateranensi (1929), la guerra d'Etiopia (1935–36) e le leggi razziali (1938)."
+    ],
+    [
+     "Seconda guerra mondiale e Resistenza",
+     "L'Italia entra in guerra il 10 giugno 1940. Il 25 luglio 1943 Mussolini è destituito; l'8 settembre viene annunciato l'armistizio. Al Nord nasce la Repubblica sociale italiana; la Resistenza, coordinata dal CLN, combatte fino alla Liberazione del 25 aprile 1945."
+    ],
+    [
+     "La Repubblica",
+     "Il 2 giugno 1946 il referendum istituzionale sceglie la Repubblica e, nello stesso giorno, si elegge l'Assemblea Costituente; le donne votano per la prima volta in elezioni politiche nazionali. La Costituzione entra in vigore il 1° gennaio 1948; nelle elezioni del 18 aprile 1948 vince la Democrazia cristiana."
+    ],
+    [
+     "Principi della Costituzione",
+     "Artt. 1–12: Repubblica democratica fondata sul lavoro (art. 1), diritti inviolabili e doveri di solidarietà (art. 2), uguaglianza formale e sostanziale (art. 3), rapporti con la Chiesa (art. 7), ripudio della guerra (art. 11), tricolore (art. 12). La forma repubblicana non può essere oggetto di revisione (art. 139)."
+    ],
+    [
+     "Ordinamento della Repubblica",
+     "Parlamento bicamerale: 400 deputati e 200 senatori elettivi (artt. 56–57, dopo la riforma del 2020). Il Presidente della Repubblica è eletto dal Parlamento in seduta comune per sette anni (artt. 83, 85). Il Governo deve avere la fiducia delle due Camere (art. 94); i decreti-legge si convertono entro 60 giorni (art. 77). La Corte costituzionale ha 15 giudici (art. 135)."
+    ]
+   ],
+   "mustKnow": [
+    "17 marzo 1861: proclamazione del Regno d'Italia; 20 settembre 1870: presa di Roma (Porta Pia).",
+    "Statuto Albertino 1848: costituzione concessa, flessibile; resta in vigore fino al 1947.",
+    "24 maggio 1915: ingresso dell'Italia nella Prima guerra mondiale; Caporetto ottobre 1917.",
+    "28 ottobre 1922 marcia su Roma; 1924 delitto Matteotti; 1929 Patti Lateranensi; 1938 leggi razziali.",
+    "10 giugno 1940 entrata in guerra; 25 luglio e 8 settembre 1943; 25 aprile 1945 Liberazione.",
+    "2 giugno 1946 referendum istituzionale; 1° gennaio 1948 entrata in vigore della Costituzione.",
+    "Art. 1: Repubblica democratica fondata sul lavoro; sovranità al popolo. Art. 3: uguaglianza formale e sostanziale.",
+    "Art. 11: ripudio della guerra; art. 48: voto personale, eguale, libero e segreto.",
+    "Artt. 56–57: 400 deputati, 200 senatori elettivi; art. 85: Presidente in carica sette anni.",
+    "Art. 138: revisione con doppia deliberazione a distanza di almeno tre mesi; art. 139: la forma repubblicana non è rivedibile."
+   ],
+   "haps": [
+    {
+     "f": "Quando nasce il Regno d'Italia?",
+     "b": "17 marzo 1861 (Vittorio Emanuele II re d'Italia)",
+     "hot": true
+    },
+    {
+     "f": "Che cosa avviene il 2 giugno 1946?",
+     "b": "Referendum istituzionale (vince la Repubblica) ed elezione dell'Assemblea Costituente",
+     "hot": true
+    },
+    {
+     "f": "Art. 3 della Costituzione: due commi?",
+     "b": "1° comma uguaglianza formale davanti alla legge; 2° comma uguaglianza sostanziale (rimuovere gli ostacoli)"
+    },
+    {
+     "f": "Quanti parlamentari dopo la riforma del 2020?",
+     "b": "400 deputati (art. 56) e 200 senatori elettivi (art. 57), più i senatori a vita"
+    },
+    {
+     "f": "Leggi fascistissime?",
+     "b": "1925–26: poteri al capo del governo, scioglimento dei partiti, tribunale speciale, fine della libertà di stampa"
+    },
+    {
+     "f": "Referendum abrogativo (art. 75)?",
+     "b": "Chiesto da 500.000 elettori o 5 Consigli regionali; valido se vota la maggioranza degli aventi diritto"
+    }
+   ],
+   "questions": [
+    {
+     "q": "In quale data viene proclamato il Regno d'Italia, con Vittorio Emanuele II re?",
+     "o": [
+      "17 marzo 1861",
+      "20 settembre 1870",
+      "4 marzo 1848",
+      "2 giugno 1946",
+      "5 maggio 1860"
+     ],
+     "a": 0,
+     "e": "Il primo Parlamento italiano, riunito a Torino, approva la legge che attribuisce a Vittorio Emanuele II il titolo di re d'Italia, promulgata il 17 marzo 1861. Il 20 settembre 1870 è la presa di Roma; il 4 marzo 1848 la concessione dello Statuto Albertino; il 2 giugno 1946 il referendum istituzionale; il 5 maggio 1860 la partenza dei Mille da Quarto.",
+     "l": 1
+    },
+    {
+     "q": "Quale caratteristica distingue lo Statuto Albertino del 1848 dalla Costituzione repubblicana?",
+     "o": [
+      "Era una costituzione rigida votata da un'Assemblea costituente",
+      "Era una costituzione concessa dal sovrano e flessibile, modificabile con legge ordinaria",
+      "Prevedeva l'elezione diretta del capo dello Stato",
+      "Riconosceva il suffragio universale maschile e femminile",
+      "Istituiva una Corte costituzionale per il controllo delle leggi"
+     ],
+     "a": 1,
+     "e": "Lo Statuto fu concesso (octroyée) da Carlo Alberto ed era flessibile: poteva essere modificato con leggi ordinarie, il che permise al fascismo di svuotarlo senza abrogarlo. La Costituzione del 1948 è invece votata dall'Assemblea Costituente e rigida (art. 138). Lo Statuto non prevedeva elezione del re, suffragio universale né Corte costituzionale.",
+     "l": 3
+    },
+    {
+     "q": "Chi fonda nel 1831 la Giovine Italia, associazione con un programma unitario, repubblicano e democratico?",
+     "o": [
+      "Giuseppe Mazzini",
+      "Camillo Benso di Cavour",
+      "Giuseppe Garibaldi",
+      "Vincenzo Gioberti",
+      "Carlo Cattaneo"
+     ],
+     "a": 0,
+     "e": "Mazzini fonda la Giovine Italia in esilio a Marsiglia: l'Italia deve diventare una, indipendente e repubblicana per iniziativa del popolo, con il motto «Dio e popolo». Cavour è il regista moderato dell'Unità sotto i Savoia; Garibaldi è l'uomo d'azione; Gioberti propone una confederazione presieduta dal papa (neoguelfismo); Cattaneo una soluzione federalista.",
+     "l": 1
+    },
+    {
+     "q": "Che cosa stabiliscono gli accordi di Plombières del 1858 tra Cavour e Napoleone III?",
+     "o": [
+      "Un'alleanza franco-piemontese contro l'Austria in caso di aggressione austriaca, in cambio di Nizza e Savoia alla Francia",
+      "La cessione del Veneto all'Italia dopo la guerra con la Prussia",
+      "La fine del potere temporale del papa e la presa di Roma",
+      "L'ingresso del Piemonte nella guerra di Crimea",
+      "L'unione del Regno delle Due Sicilie al Piemonte tramite plebiscito"
+     ],
+     "a": 0,
+     "e": "A Plombières Napoleone III promette aiuto militare se l'Austria attaccherà il Piemonte; in cambio la Francia riceverà Nizza e la Savoia. Cavour provoca l'Austria e nel 1859 scoppia la seconda guerra d'indipendenza. Il Veneto arriva nel 1866, Roma nel 1870; la guerra di Crimea (1855) è precedente; il Sud si unisce con i plebisciti del 1860 dopo i Mille.",
+     "l": 3
+    },
+    {
+     "q": "Quale impresa porta nel 1860 alla caduta del Regno delle Due Sicilie?",
+     "o": [
+      "La seconda guerra d'indipendenza guidata da Cavour",
+      "La breccia di Porta Pia",
+      "La spedizione dei Mille guidata da Garibaldi",
+      "La Repubblica romana di Mazzini",
+      "Le Cinque giornate di Milano"
+     ],
+     "a": 2,
+     "e": "Partiti da Quarto nel maggio 1860, i volontari di Garibaldi sbarcano a Marsala, conquistano la Sicilia e risalgono fino a Napoli; l'incontro di Teano con Vittorio Emanuele II consegna il Sud ai Savoia. La seconda guerra d'indipendenza (1859) dà la Lombardia; Porta Pia (1870) dà Roma; la Repubblica romana è del 1849; le Cinque giornate sono del 1848.",
+     "l": 1
+    },
+    {
+     "q": "Quale evento del 20 settembre 1870 completa l'annessione di Roma al Regno d'Italia?",
+     "o": [
+      "La battaglia di Solferino",
+      "L'incontro di Teano",
+      "La breccia di Porta Pia",
+      "La battaglia di Custoza",
+      "La firma dei Patti Lateranensi"
+     ],
+     "a": 2,
+     "e": "Approfittando della caduta di Napoleone III, protettore del papa, le truppe italiane entrano a Roma aprendo una breccia nelle mura presso Porta Pia: finisce il potere temporale e nel 1871 Roma diventa capitale. Solferino è una battaglia del 1859; Teano è l'incontro del 1860; Custoza indica sconfitte del 1848 e del 1866; i Patti Lateranensi sono del 1929.",
+     "l": 1
+    },
+    {
+     "q": "Che cosa si intende per «trasformismo», pratica politica avviata dal governo Depretis dopo il 1876?",
+     "o": [
+      "La trasformazione dello Stato liberale in dittatura",
+      "Il passaggio da un'economia agricola a una industriale",
+      "La conversione della monarchia in repubblica",
+      "La ricerca di maggioranze parlamentari assorbendo deputati dell'opposizione in cambio di favori, al di là degli schieramenti",
+      "La riforma che trasformò le province in regioni"
+     ],
+     "a": 3,
+     "e": "Con il trasformismo Depretis attira nella propria maggioranza deputati della Destra, attenuando la contrapposizione fra i due schieramenti e governando con accordi personali e clientelari. Non riguarda né la dittatura (che arriverà con il fascismo), né l'industrializzazione, né la forma istituzionale; le regioni nascono solo con la Costituzione repubblicana.",
+     "l": 2
+    },
+    {
+     "q": "Quale riforma elettorale caratterizza l'età giolittiana?",
+     "o": [
+      "L'introduzione del suffragio universale maschile nel 1912",
+      "Il voto alle donne nelle elezioni politiche",
+      "L'abolizione del Senato",
+      "L'elezione diretta del Presidente del Consiglio",
+      "Il sistema elettorale a liste bloccate per la Camera fascista"
+     ],
+     "a": 0,
+     "e": "La legge del 1912, approvata sotto Giolitti, estende il voto a quasi tutti gli uomini adulti (con requisiti di età diversi per chi era analfabeta o non aveva prestato servizio militare): le prime elezioni a suffragio quasi universale maschile si tengono nel 1913. Le donne votano alle politiche solo nel 1946; il Senato regio non viene abolito; le liste fasciste appartengono agli anni Venti.",
+     "l": 2
+    },
+    {
+     "q": "In quale data l'Italia entra nella Prima guerra mondiale?",
+     "o": [
+      "28 luglio 1914",
+      "10 giugno 1940",
+      "24 maggio 1915",
+      "4 novembre 1918",
+      "28 ottobre 1922"
+     ],
+     "a": 2,
+     "e": "Dopo un periodo di neutralità e il Patto di Londra (aprile 1915), con cui l'Intesa promette Trento, Trieste e altri territori, l'Italia dichiara guerra all'Austria-Ungheria ed entra nel conflitto il 24 maggio 1915. Il 28 luglio 1914 l'Austria dichiara guerra alla Serbia; il 10 giugno 1940 l'Italia entra nella Seconda guerra mondiale; il 4 novembre 1918 cessano le ostilità con l'Austria; il 28 ottobre 1922 è la marcia su Roma.",
+     "l": 1
+    },
+    {
+     "q": "Perché i nazionalisti italiani parlarono, dopo la Prima guerra mondiale, di «vittoria mutilata»?",
+     "o": [
+      "Perché l'Italia aveva perso la guerra ed era stata occupata dall'Austria",
+      "Perché la guerra era finita con un armistizio senza alcun guadagno territoriale",
+      "Perché la conferenza di pace non riconobbe all'Italia tutti i territori sperati, come la Dalmazia e Fiume",
+      "Perché le colonie africane erano state cedute alla Gran Bretagna",
+      "Perché la monarchia era stata sostituita da una repubblica"
+     ],
+     "a": 2,
+     "e": "L'Italia ottenne Trento, Trieste, l'Alto Adige e l'Istria, ma non la Dalmazia promessa dal Patto di Londra né Fiume, che non vi era compresa: D'Annunzio e i nazionalisti denunciarono una vittoria «mutilata», tema sfruttato poi dal fascismo (impresa di Fiume, 1919). L'Italia era tra i vincitori, ottenne territori e conservò monarchia e colonie.",
+     "l": 3
+    },
+    {
+     "q": "Che cosa si intende per «biennio rosso» in Italia?",
+     "o": [
+      "Gli anni 1943–45 della guerra partigiana",
+      "Il biennio 1848–49 dei moti risorgimentali",
+      "Gli anni 1935–36 della guerra d'Etiopia",
+      "Il periodo 1925–26 delle leggi fascistissime",
+      "Il periodo 1919–20 di grandi scioperi, occupazioni delle terre e delle fabbriche"
+     ],
+     "a": 4,
+     "e": "Nel 1919–20 la crisi del dopoguerra, l'inflazione e l'esempio della rivoluzione russa provocano lotte operaie e contadine culminate nell'occupazione delle fabbriche (settembre 1920). La paura della rivoluzione spinge proprietari e ceti medi verso lo squadrismo fascista. Le altre opzioni indicano periodi diversi: Resistenza, Quarantotto, Etiopia e costruzione della dittatura.",
+     "l": 2
+    },
+    {
+     "q": "Con quale evento dell'ottobre 1922 Mussolini ottiene l'incarico di formare il governo?",
+     "o": [
+      "Il delitto Matteotti",
+      "La marcia su Roma",
+      "La secessione dell'Aventino",
+      "La fondazione dei Fasci di combattimento",
+      "Il discorso del 3 gennaio 1925"
+     ],
+     "a": 1,
+     "e": "Il 28 ottobre 1922 migliaia di squadristi convergono su Roma; il re Vittorio Emanuele III rifiuta di firmare lo stato d'assedio e affida a Mussolini l'incarico di governo. Il delitto Matteotti (1924) e la secessione dell'Aventino sono successivi; i Fasci nascono a Milano nel 1919; con il discorso del 3 gennaio 1925 Mussolini si assume la responsabilità politica del delitto e apre la dittatura.",
+     "l": 1
+    },
+    {
+     "q": "Quale fu la conseguenza politica più importante del discorso di Mussolini del 3 gennaio 1925 e delle successive leggi fascistissime?",
+     "o": [
+      "Il ritorno al sistema proporzionale e la nascita di un governo di coalizione",
+      "L'abdicazione di Vittorio Emanuele III",
+      "La firma dell'alleanza militare con la Germania",
+      "La trasformazione del governo in dittatura con lo scioglimento dei partiti e la fine della libertà di stampa",
+      "La concessione del voto alle donne"
+     ],
+     "a": 3,
+     "e": "Dopo la crisi seguita al delitto Matteotti, Mussolini rivendica la responsabilità politica delle violenze; tra il 1925 e il 1926 le leggi fascistissime rafforzano i poteri del capo del governo, sciolgono i partiti d'opposizione, istituiscono il Tribunale speciale e controllano la stampa. Il re abdica solo nel 1946; il Patto d'acciaio è del 1939; il voto alle donne arriva nel 1946.",
+     "l": 3
+    },
+    {
+     "q": "Che cosa sancirono i Patti Lateranensi firmati l'11 febbraio 1929?",
+     "o": [
+      "La separazione completa tra Stato e Chiesa e l'abolizione dell'insegnamento religioso",
+      "La cessione di Roma al papa",
+      "L'alleanza tra Italia e Germania",
+      "Il riconoscimento delle conquiste coloniali italiane",
+      "Il reciproco riconoscimento tra Stato italiano e Santa Sede, con la nascita della Città del Vaticano e un concordato"
+     ],
+     "a": 4,
+     "e": "Con il Trattato, la Convenzione finanziaria e il Concordato si chiude la «questione romana» aperta nel 1870: nasce lo Stato della Città del Vaticano e il cattolicesimo è riconosciuto religione dello Stato. La Costituzione richiama i Patti nell'art. 7; il Concordato è stato modificato nel 1984. Non vi fu separazione completa né cessione di Roma.",
+     "l": 2
+    },
+    {
+     "q": "Quale provvedimento del regime fascista colpisce nel 1938 i cittadini ebrei?",
+     "o": [
+      "Le leggi razziali, che li escludono da scuole, impieghi pubblici e professioni",
+      "Le leggi fascistissime, che sciolgono i partiti",
+      "La legge Acerbo, che modifica il sistema elettorale",
+      "La Carta del lavoro, che regola i rapporti sindacali",
+      "Il Concordato con la Santa Sede"
+     ],
+     "a": 0,
+     "e": "Nell'autunno del 1938, dopo il «Manifesto della razza», il regime vara le leggi razziali: studenti e insegnanti ebrei sono espulsi dalle scuole, gli ebrei sono esclusi da impieghi pubblici e da molte professioni, sono vietati i matrimoni misti. Le leggi fascistissime sono del 1925–26, la legge Acerbo del 1923, la Carta del lavoro del 1927, il Concordato del 1929.",
+     "l": 1
+    },
+    {
+     "q": "In quale giorno l'Italia celebra la Liberazione dal nazifascismo?",
+     "o": [
+      "2 giugno",
+      "4 novembre",
+      "8 settembre",
+      "1° gennaio",
+      "25 aprile"
+     ],
+     "a": 4,
+     "e": "Il 25 aprile 1945 il CLN Alta Italia proclama l'insurrezione generale nelle città del Nord: è la data simbolo della Liberazione. Il 2 giugno è la Festa della Repubblica (referendum del 1946); il 4 novembre ricorda la fine della Grande guerra e le Forze armate; l'8 settembre 1943 è l'annuncio dell'armistizio; il 1° gennaio 1948 entra in vigore la Costituzione.",
+     "l": 1
+    },
+    {
+     "q": "Che cosa accadde in Italia dopo l'annuncio dell'armistizio dell'8 settembre 1943?",
+     "o": [
+      "La guerra in Italia finì immediatamente e gli Alleati occuparono tutta la penisola",
+      "L'esercito rimase senza ordini e i tedeschi occuparono il Centro-Nord, dove nacque la Repubblica sociale italiana",
+      "Mussolini fu arrestato per la prima volta per ordine del re",
+      "Il re proclamò la Repubblica e lasciò il trono",
+      "L'Italia dichiarò guerra agli Stati Uniti"
+     ],
+     "a": 1,
+     "e": "Il re e il governo Badoglio lasciarono Roma per Brindisi; l'esercito, privo di ordini chiari, si sbandò e migliaia di soldati furono catturati dai tedeschi, che occuparono il Centro-Nord. Liberato Mussolini, nacque la Repubblica sociale italiana. L'arresto di Mussolini era avvenuto il 25 luglio; la guerra continuò fino al 1945; la Repubblica nascerà nel 1946.",
+     "l": 3
+    },
+    {
+     "q": "Quali due decisioni prendono gli italiani il 2 giugno 1946?",
+     "o": [
+      "Approvano la Costituzione ed eleggono il primo Presidente della Repubblica",
+      "Eleggono il primo Parlamento repubblicano e il Senato",
+      "Ratificano i Patti Lateranensi e l'adesione alla NATO",
+      "Confermano la monarchia ed eleggono una Camera consultiva",
+      "Scelgono la Repubblica con il referendum istituzionale ed eleggono l'Assemblea Costituente"
+     ],
+     "a": 4,
+     "e": "Nel referendum la Repubblica prevale sulla monarchia; contemporaneamente si elegge l'Assemblea Costituente, che scriverà la Costituzione. È la prima consultazione politica nazionale con il voto delle donne. La Costituzione non è approvata dal popolo, ma dall'Assemblea (dicembre 1947); il primo Parlamento repubblicano è eletto il 18 aprile 1948; l'adesione alla NATO è del 1949.",
+     "l": 2
+    },
+    {
+     "q": "Quale affermazione sulle elezioni politiche del 18 aprile 1948 è corretta?",
+     "o": [
+      "Vinse il Fronte popolare, che formò un governo con i monarchici",
+      "Fu il referendum tra monarchia e repubblica",
+      "Si elessero i membri dell'Assemblea Costituente",
+      "La Democrazia cristiana ottenne una netta vittoria sul Fronte democratico popolare di comunisti e socialisti",
+      "Le donne votarono per la prima volta in Italia"
+     ],
+     "a": 3,
+     "e": "Le prime elezioni della Repubblica, in piena Guerra fredda, vedono la DC di De Gasperi superare il 48% dei voti contro il Fronte democratico popolare (PCI e PSI): l'Italia si colloca stabilmente nel blocco occidentale. Il referendum e la Costituente sono del 2 giugno 1946, quando le donne avevano già votato (anche alle amministrative della primavera 1946).",
+     "l": 3
+    },
+    {
+     "q": "Quale evento economico degli anni 1958–1963 circa trasforma l'Italia in una potenza industriale?",
+     "o": [
+      "La crisi del 1929, che spinse lo Stato a creare l'IRI",
+      "La politica autarchica del fascismo",
+      "Il blocco continentale imposto da Napoleone",
+      "La tassa sul macinato della Destra storica",
+      "Il «miracolo economico», con forte crescita industriale e grandi migrazioni interne dal Sud al Nord"
+     ],
+     "a": 4,
+     "e": "Grazie agli aiuti del Piano Marshall, al basso costo del lavoro e all'apertura del Mercato comune (Trattati di Roma, 1957), l'Italia conosce tassi di crescita elevatissimi; milioni di persone si spostano dalle campagne del Sud verso il triangolo industriale. L'IRI nasce nel 1933 dopo la crisi del 1929; l'autarchia è degli anni Trenta; le altre opzioni riguardano epoche lontane.",
+     "l": 3
+    },
+    {
+     "q": "Quale trattato del 1957, firmato anche dall'Italia, istituisce la Comunità economica europea?",
+     "o": [
+      "Il Trattato di Maastricht",
+      "I Trattati di Roma",
+      "Il Trattato di Versailles",
+      "Il Patto atlantico",
+      "Il Trattato di Parigi sulla CECA"
+     ],
+     "a": 1,
+     "e": "Il 25 marzo 1957 sei Paesi (Italia, Francia, Germania Ovest, Belgio, Paesi Bassi, Lussemburgo) firmano a Roma i trattati che istituiscono la CEE e l'Euratom. Maastricht (1992) crea l'Unione europea; Versailles (1919) chiude la Prima guerra mondiale con la Germania; il Patto atlantico (1949) fonda la NATO; il Trattato di Parigi (1951) istituisce la CECA.",
+     "l": 2
+    },
+    {
+     "q": "Secondo l'art. 1 della Costituzione, su che cosa è fondata la Repubblica italiana?",
+     "o": [
+      "Sulla famiglia",
+      "Sulla religione cattolica",
+      "Sulla proprietà privata",
+      "Sul lavoro",
+      "Sulla tradizione monarchica"
+     ],
+     "a": 3,
+     "e": "L'art. 1 afferma che l'Italia è una Repubblica democratica, fondata sul lavoro, e che la sovranità appartiene al popolo, che la esercita nelle forme e nei limiti della Costituzione. Il lavoro è inteso come fondamento della dignità e della partecipazione sociale. Famiglia (art. 29), religione (artt. 7–8) e proprietà (art. 42) sono tutelate in altri articoli, ma non sono il fondamento della Repubblica.",
+     "l": 1,
+     "k": "Costituzione, art. 1"
+    },
+    {
+     "q": "Che cosa prevede il secondo comma dell'art. 3 della Costituzione?",
+     "o": [
+      "Il divieto di qualsiasi tassazione progressiva",
+      "L'uguaglianza dei cittadini davanti alla legge senza distinzione di sesso, razza e lingua",
+      "Il diritto di voto per tutti i cittadini maggiorenni",
+      "Il compito della Repubblica di rimuovere gli ostacoli economici e sociali che limitano di fatto la libertà e l'uguaglianza",
+      "La libertà di manifestare il proprio pensiero"
+     ],
+     "a": 3,
+     "e": "L'art. 3 ha due commi: il primo sancisce l'uguaglianza formale (pari dignità sociale e uguaglianza davanti alla legge, senza distinzioni di sesso, razza, lingua, religione, opinioni politiche, condizioni personali e sociali); il secondo l'uguaglianza sostanziale, cioè l'impegno attivo dello Stato a rimuovere gli ostacoli. Il voto è all'art. 48, la libertà di pensiero all'art. 21, la progressività fiscale è prevista dall'art. 53.",
+     "l": 2,
+     "k": "Costituzione, art. 3"
+    },
+    {
+     "q": "Quale articolo della Costituzione afferma che l'Italia ripudia la guerra come strumento di offesa alla libertà degli altri popoli?",
+     "o": [
+      "Art. 1",
+      "Art. 11",
+      "Art. 7",
+      "Art. 21",
+      "Art. 139"
+     ],
+     "a": 1,
+     "e": "L'art. 11 ripudia la guerra come strumento di offesa e come mezzo di risoluzione delle controversie internazionali e consente, in condizioni di parità con gli altri Stati, limitazioni di sovranità per un ordinamento che assicuri pace e giustizia fra le Nazioni: è la base dell'adesione all'ONU e all'Unione europea. L'art. 1 riguarda la Repubblica e la sovranità, l'art. 7 la Chiesa, l'art. 21 la libertà di pensiero, l'art. 139 la forma repubblicana.",
+     "l": 1,
+     "k": "Costituzione, art. 11"
+    },
+    {
+     "q": "Quale articolo della Costituzione regola i rapporti tra lo Stato e la Chiesa cattolica richiamando i Patti Lateranensi?",
+     "o": [
+      "Art. 8",
+      "Art. 3",
+      "Art. 19",
+      "Art. 11",
+      "Art. 7"
+     ],
+     "a": 4,
+     "e": "L'art. 7 afferma che Stato e Chiesa cattolica sono, ciascuno nel proprio ordine, indipendenti e sovrani, e che i loro rapporti sono regolati dai Patti Lateranensi; le modifiche accettate dalle due parti non richiedono revisione costituzionale (come avvenuto nel 1984). L'art. 8 riguarda le altre confessioni religiose, l'art. 19 la libertà religiosa individuale, l'art. 3 l'uguaglianza, l'art. 11 la guerra.",
+     "l": 2,
+     "k": "Costituzione, art. 7"
+    },
+    {
+     "q": "Secondo l'art. 48 della Costituzione, come deve essere il voto?",
+     "o": [
+      "Pubblico e palese, per garantire la trasparenza",
+      "Delegabile a un familiare",
+      "Personale ed eguale, libero e segreto",
+      "Ponderato in base al reddito",
+      "Obbligatorio con sanzioni penali"
+     ],
+     "a": 2,
+     "e": "L'art. 48 stabilisce che sono elettori tutti i cittadini, uomini e donne, che hanno raggiunto la maggiore età, e che il voto è personale ed eguale, libero e segreto; il suo esercizio è un dovere civico. Non è delegabile (personale), non pesa di più per chi ha più reddito (eguale) e non è palese (segreto). Essere un dovere civico non significa che ci siano sanzioni penali per chi non vota.",
+     "l": 1,
+     "k": "Costituzione, art. 48"
+    },
+    {
+     "q": "Dopo la revisione costituzionale approvata nel 2020, quanti sono i deputati e i senatori elettivi?",
+     "o": [
+      "630 deputati e 315 senatori elettivi",
+      "400 deputati e 200 senatori elettivi",
+      "400 deputati e 315 senatori elettivi",
+      "630 deputati e 200 senatori elettivi",
+      "300 deputati e 150 senatori elettivi"
+     ],
+     "a": 1,
+     "e": "La legge costituzionale n. 1 del 2020, confermata dal referendum di settembre 2020, ha ridotto il numero dei parlamentari: gli artt. 56 e 57 prevedono ora 400 deputati (otto eletti nella circoscrizione Estero) e 200 senatori elettivi (quattro nella circoscrizione Estero), con effetto dalla legislatura iniziata nel 2022. I numeri 630 e 315 erano quelli precedenti; le altre combinazioni non sono mai state in vigore.",
+     "l": 2,
+     "k": "Costituzione, artt. 56 e 57"
+    },
+    {
+     "q": "Chi elegge il Presidente della Repubblica e per quanto tempo resta in carica?",
+     "o": [
+      "I cittadini con elezione diretta, per cinque anni",
+      "Il Senato da solo, per sette anni",
+      "Il Parlamento in seduta comune, per cinque anni",
+      "Il Parlamento in seduta comune, integrato dai delegati regionali, per sette anni",
+      "La Corte costituzionale, per nove anni"
+     ],
+     "a": 3,
+     "e": "Secondo l'art. 83 il Presidente è eletto dal Parlamento in seduta comune dei suoi membri, a cui partecipano tre delegati per ogni Regione (uno per la Valle d'Aosta); nei primi tre scrutini serve la maggioranza dei due terzi, poi basta la maggioranza assoluta. L'art. 85 fissa il mandato in sette anni, più lungo della legislatura (cinque anni). Può essere eletto chi ha compiuto cinquanta anni (art. 84).",
+     "l": 3,
+     "k": "Costituzione, artt. 83 e 85"
+    },
+    {
+     "q": "Entro quanti giorni un decreto-legge del Governo deve essere convertito in legge dalle Camere per non perdere efficacia fin dall'inizio?",
+     "o": [
+      "30 giorni",
+      "90 giorni",
+      "60 giorni",
+      "10 giorni",
+      "120 giorni"
+     ],
+     "a": 2,
+     "e": "L'art. 77 consente al Governo, in casi straordinari di necessità e d'urgenza, di adottare provvedimenti provvisori con forza di legge, che devono essere presentati alle Camere il giorno stesso; se non sono convertiti in legge entro sessanta giorni dalla pubblicazione perdono efficacia sin dall'inizio. I dieci giorni riguardano invece la presentazione del Governo alle Camere per la fiducia (art. 94).",
+     "l": 2,
+     "k": "Costituzione, art. 77"
+    },
+    {
+     "q": "Quale delle seguenti leggi NON può essere sottoposta a referendum abrogativo secondo l'art. 75 della Costituzione?",
+     "o": [
+      "Una legge tributaria",
+      "Una legge sulla caccia",
+      "Una legge elettorale ordinaria",
+      "Una legge sul divorzio",
+      "Una legge sul finanziamento pubblico dei partiti"
+     ],
+     "a": 0,
+     "e": "L'art. 75 esclude dal referendum abrogativo le leggi tributarie e di bilancio, di amnistia e di indulto e di autorizzazione a ratificare trattati internazionali. Leggi su caccia, divorzio o finanziamento dei partiti sono state oggetto di referendum; anche le leggi elettorali sono state sottoposte a referendum, con i limiti posti dalla Corte costituzionale. Il referendum è valido se partecipa la maggioranza degli aventi diritto.",
+     "l": 3,
+     "k": "Costituzione, art. 75"
+    },
+    {
+     "q": "Come è composta la Corte costituzionale secondo l'art. 135?",
+     "o": [
+      "Da 15 giudici, tutti eletti dal Parlamento",
+      "Da 9 giudici nominati dal Presidente del Consiglio",
+      "Da 15 giudici, nominati per un terzo dal Presidente della Repubblica, per un terzo dal Parlamento in seduta comune e per un terzo dalle supreme magistrature",
+      "Da 20 giudici, uno per ogni Regione",
+      "Da 15 giudici eletti direttamente dai cittadini"
+     ],
+     "a": 2,
+     "e": "L'art. 135 prevede quindici giudici: cinque nominati dal Presidente della Repubblica, cinque eletti dal Parlamento in seduta comune e cinque dalle supreme magistrature ordinaria e amministrative. Restano in carica nove anni e non sono rieleggibili. La Corte giudica la legittimità costituzionale delle leggi, i conflitti di attribuzione e le accuse contro il Presidente della Repubblica (art. 134).",
+     "l": 2,
+     "k": "Costituzione, art. 135"
+    },
+    {
+     "q": "Secondo l'art. 138, in quale caso una legge di revisione costituzionale NON può essere sottoposta a referendum popolare?",
+     "o": [
+      "Se è approvata con la maggioranza assoluta in seconda votazione",
+      "Se è approvata nella seconda votazione da ciascuna Camera con la maggioranza dei due terzi dei componenti",
+      "Se riguarda la forma repubblicana",
+      "Se il Presidente della Repubblica la promulga entro tre mesi",
+      "Se la chiedono cinque Consigli regionali"
+     ],
+     "a": 1,
+     "e": "Le leggi costituzionali richiedono due deliberazioni di ciascuna Camera a distanza non minore di tre mesi e, nella seconda, la maggioranza assoluta. Entro tre mesi un quinto dei membri di una Camera, 500.000 elettori o cinque Consigli regionali possono chiedere il referendum, salvo che la legge sia stata approvata in seconda votazione con i due terzi. La forma repubblicana, invece, non può essere oggetto di revisione affatto (art. 139).",
+     "l": 3,
+     "k": "Costituzione, artt. 138 e 139"
+    },
+    {
+     "q": "Quale principio costituzionale è violato da una legge che stabilisca pene diverse per lo stesso reato a seconda della religione dell'imputato?",
+     "o": [
+      "L'uguaglianza formale davanti alla legge (art. 3, primo comma)",
+      "Il ripudio della guerra (art. 11)",
+      "La tutela del paesaggio e dell'ambiente (art. 9)",
+      "La segretezza del voto (art. 48)",
+      "La durata settennale del mandato presidenziale (art. 85)"
+     ],
+     "a": 0,
+     "e": "L'art. 3, primo comma, vieta distinzioni di sesso, razza, lingua, religione, opinioni politiche, condizioni personali e sociali: trattare in modo diverso persone nella stessa situazione per la loro religione è una discriminazione incostituzionale, che la Corte costituzionale annullerebbe. Gli altri articoli riguardano materie non coinvolte: pace internazionale, ambiente (riformato nel 2022), elezioni e Presidente della Repubblica.",
+     "l": 3,
+     "k": "Costituzione, art. 3"
+    },
+    {
+     "q": "Quale disposizione della Costituzione vieta la riorganizzazione, sotto qualsiasi forma, del disciolto partito fascista?",
+     "o": [
+      "L'art. 49 sui partiti politici",
+      "L'art. 139 sulla forma repubblicana",
+      "L'art. 21 sulla libertà di stampa",
+      "L'art. 1 sulla sovranità popolare",
+      "La XII disposizione transitoria e finale"
+     ],
+     "a": 4,
+     "e": "La XII disposizione transitoria e finale vieta la riorganizzazione del partito fascista e consentiva limitazioni temporanee ai diritti politici dei capi responsabili del regime. L'art. 49 riconosce a tutti i cittadini il diritto di associarsi in partiti con metodo democratico, ma il divieto esplicito si trova nella disposizione XII. L'art. 139 protegge la forma repubblicana; artt. 21 e 1 riguardano stampa e sovranità.",
+     "l": 2,
+     "k": "Costituzione, disposizione transitoria e finale XII"
+    },
+    {
+     "q": "In quale data entra in vigore la Costituzione della Repubblica italiana?",
+     "o": [
+      "2 giugno 1946",
+      "22 dicembre 1947",
+      "18 aprile 1948",
+      "1° gennaio 1948",
+      "25 aprile 1945"
+     ],
+     "a": 3,
+     "e": "L'Assemblea Costituente approva la Costituzione il 22 dicembre 1947; il capo provvisorio dello Stato Enrico De Nicola la promulga il 27 dicembre e il testo entra in vigore il 1° gennaio 1948. Il 2 giugno 1946 è il referendum istituzionale, il 18 aprile 1948 sono le prime elezioni politiche repubblicane, il 25 aprile 1945 è la Liberazione.",
+     "l": 1,
+     "k": "Costituzione, disposizione transitoria e finale XVIII"
+    }
+   ]
+  },
+  {
+   "id": "uit_matematica",
+   "title": "Matematica: funzioni, analisi, probabilità e geometria analitica",
+   "minutes": 12,
+   "summary": [
+    [
+     "Le prove",
+     "Allo scientifico la matematica è disciplina della seconda prova (problemi e quesiti di analisi, geometria e probabilità). Nei TOLC la sezione di matematica è a risposta multipla con cinque opzioni, senza calcolatrice: +1 per la risposta esatta, 0 per quella non data, penalità per l'errata (−0,25 nel TOLC-I)."
+    ],
+    [
+     "Funzioni",
+     "Dominio: radicando di indice pari ≥ 0, argomento del logaritmo > 0, denominatore ≠ 0. Composizione (g∘f)(x) = g(f(x)); la funzione inversa si trova scambiando x e y e risolvendo. Una funzione è pari se f(−x) = f(x), dispari se f(−x) = −f(x)."
+    ],
+    [
+     "Limiti",
+     "Per i rapporti di polinomi all'infinito contano i termini di grado massimo. Le forme 0/0 si sciolgono scomponendo. Limiti notevoli: sin x / x → 1 per x → 0; (1 + 1/x)^x → e per x → +∞. Asintoto obliquo y = mx + q con m = lim f(x)/x e q = lim (f(x) − mx)."
+    ],
+    [
+     "Derivate",
+     "D(x^n) = n·x^(n−1); D(e^x) = e^x; D(ln x) = 1/x; D(sin x) = cos x; D(cos x) = −sin x. Regole del prodotto, del quoziente e della catena. Retta tangente: y − f(x0) = f'(x0)(x − x0)."
+    ],
+    [
+     "Studio di funzione",
+     "f' > 0: crescente; f' < 0: decrescente. Nei punti stazionari (f' = 0) si studia il segno di f' oppure f'': f'' < 0 massimo relativo, f'' > 0 minimo relativo. Il segno di f'' indica la concavità e i flessi."
+    ],
+    [
+     "Integrali",
+     "L'integrale indefinito è l'insieme delle primitive (+ c). Teorema fondamentale: l'integrale definito da a a b di f è F(b) − F(a). L'area fra due curve è l'integrale della differenza (sopra meno sotto). Integrazione per parti: ∫ f·g' = f·g − ∫ f'·g."
+    ],
+    [
+     "Probabilità e combinatoria",
+     "Probabilità classica = casi favorevoli / casi possibili. Evento contrario: P(non A) = 1 − P(A). Eventi indipendenti: P(A e B) = P(A)·P(B). Probabilità condizionata P(A|B) = P(A∩B)/P(B). Combinazioni C(n,k) = n! / (k!(n−k)!)."
+    ],
+    [
+     "Geometria analitica",
+     "Pendenza m = (y2 − y1)/(x2 − x1); rette parallele: stessa m; perpendicolari: m1·m2 = −1. Distanza tra punti √((x2−x1)^2 + (y2−y1)^2); distanza punto-retta |ax0 + by0 + c| / √(a^2 + b^2). Circonferenza x^2 + y^2 + ax + by + c = 0: centro (−a/2, −b/2). Vertice della parabola: x = −b/(2a)."
+    ],
+    [
+     "Esponenziali, logaritmi, disequazioni",
+     "log_a b = c significa a^c = b. Le equazioni esponenziali si risolvono portando i due membri alla stessa base. Una disequazione di secondo grado con a > 0 è negativa fra le radici e positiva all'esterno."
+    ]
+   ],
+   "mustKnow": [
+    "Dominio: radici pari ≥ 0, logaritmi > 0, denominatori ≠ 0.",
+    "lim sin x / x = 1 per x → 0; lim (1 + 1/x)^x = e per x → +∞.",
+    "Rapporto di polinomi dello stesso grado all'infinito: rapporto dei coefficienti direttivi.",
+    "Retta tangente: y = f(x0) + f'(x0)(x − x0).",
+    "f'(x0) = 0 e f''(x0) < 0: massimo relativo; f''(x0) > 0: minimo relativo.",
+    "∫ x^n dx = x^(n+1)/(n+1) + c (n ≠ −1); ∫ 1/x dx = ln|x| + c.",
+    "Area fra due curve: integrale di (funzione sopra − funzione sotto).",
+    "P(almeno uno) = 1 − P(nessuno); C(n,k) = n!/(k!(n−k)!).",
+    "Rette perpendicolari: m1·m2 = −1; distanza punto-retta |ax0 + by0 + c|/√(a^2 + b^2).",
+    "TOLC: niente calcolatrice; risposta errata penalizzata, non data = 0."
+   ],
+   "haps": [
+    {
+     "f": "lim per x → 0 di sin(kx)/x?",
+     "b": "k (limite notevole sin t / t → 1)",
+     "hot": true
+    },
+    {
+     "f": "Derivata di f(x)·g(x)?",
+     "b": "f'(x)·g(x) + f(x)·g'(x)",
+     "hot": true
+    },
+    {
+     "f": "Equazione della tangente in x0?",
+     "b": "y = f(x0) + f'(x0)(x − x0)"
+    },
+    {
+     "f": "Centro e raggio di x^2 + y^2 + ax + by + c = 0?",
+     "b": "Centro (−a/2, −b/2); r = √(a^2/4 + b^2/4 − c)"
+    },
+    {
+     "f": "Probabilità di almeno una testa in n lanci?",
+     "b": "1 − (1/2)^n"
+    },
+    {
+     "f": "Integrazione per parti?",
+     "b": "∫ f·g' dx = f·g − ∫ f'·g dx"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Qual è il dominio della funzione f(x) = √(x − 3)?",
+     "o": [
+      "x > 3",
+      "x ≥ 3",
+      "x ≤ 3",
+      "x ≠ 3",
+      "Tutti i numeri reali"
+     ],
+     "a": 1,
+     "e": "Una radice quadrata è definita nei reali solo se il radicando è maggiore o uguale a zero: x − 3 ≥ 0, cioè x ≥ 3. Il valore x = 3 è incluso perché √0 = 0 esiste. L'opzione x > 3 esclude erroneamente 3 (sarebbe corretta con la radice al denominatore), x ≤ 3 inverte il verso, x ≠ 3 è la condizione per un denominatore.",
+     "l": 1
+    },
+    {
+     "q": "Qual è il dominio di f(x) = ln(x^2 − 4)?",
+     "o": [
+      "−2 < x < 2",
+      "x ≥ 2",
+      "x < −2 oppure x > 2",
+      "x > 4",
+      "x ≠ ±2"
+     ],
+     "a": 2,
+     "e": "L'argomento del logaritmo deve essere strettamente positivo: x^2 − 4 > 0. Il trinomio ha radici −2 e 2 e, con coefficiente di x^2 positivo, è positivo all'esterno delle radici: x < −2 oppure x > 2. L'intervallo −2 < x < 2 è dove l'argomento è negativo; x ≥ 2 include 2 (argomento nullo) e dimentica i valori negativi; x ≠ ±2 ignora il segno.",
+     "l": 2
+    },
+    {
+     "q": "Date f(x) = 2x + 1 e g(x) = x^2, quanto vale (g∘f)(1), cioè g(f(1))?",
+     "o": [
+      "9",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 0,
+     "e": "Si calcola prima la funzione interna: f(1) = 2·1 + 1 = 3. Poi si applica g: g(3) = 3^2 = 9. Il valore 3 è solo f(1); 3 si otterrebbe anche invertendo l'ordine e calcolando f(g(1)) = f(1) = 3; 4 e 5 vengono da errori come sommare invece di comporre, 6 dal raddoppio di 3 invece del quadrato.",
+     "l": 1
+    },
+    {
+     "q": "Qual è la funzione inversa di f(x) = (x − 1)/2?",
+     "o": [
+      "f^(−1)(x) = 2x − 1",
+      "f^(−1)(x) = 2x + 1",
+      "f^(−1)(x) = (x + 1)/2",
+      "f^(−1)(x) = 2/(x − 1)",
+      "f^(−1)(x) = x/2 + 1"
+     ],
+     "a": 1,
+     "e": "Si pone y = (x − 1)/2 e si ricava x: 2y = x − 1, quindi x = 2y + 1. Scambiando le lettere, f^(−1)(x) = 2x + 1. Verifica: f(2x + 1) = (2x + 1 − 1)/2 = x. La forma 2x − 1 sbaglia il segno; (x + 1)/2 e x/2 + 1 non annullano la divisione per 2; 2/(x − 1) è il reciproco, che non coincide con l'inversa.",
+     "l": 2
+    },
+    {
+     "q": "Quanto vale il limite per x → +∞ di (3x^2 + 1)/(x^2 − 5)?",
+     "o": [
+      "0",
+      "+∞",
+      "3",
+      "−1/5",
+      "1"
+     ],
+     "a": 2,
+     "e": "Numeratore e denominatore sono polinomi di grado 2: all'infinito contano solo i termini di grado massimo, e il limite è il rapporto dei coefficienti direttivi, 3/1 = 3. Dividendo tutto per x^2 si ottiene (3 + 1/x^2)/(1 − 5/x^2) → 3. Il valore 0 si avrebbe con numeratore di grado minore, +∞ con grado maggiore; −1/5 è il valore in x = 0, non all'infinito.",
+     "l": 1
+    },
+    {
+     "q": "Quanto vale il limite per x → 2 di (x^2 − 4)/(x − 2)?",
+     "o": [
+      "4",
+      "0",
+      "2",
+      "Non esiste",
+      "+∞"
+     ],
+     "a": 0,
+     "e": "Sostituendo x = 2 si ottiene la forma indeterminata 0/0. Scomponendo x^2 − 4 = (x − 2)(x + 2) e semplificando per x ≠ 2 resta x + 2, che per x → 2 tende a 4. Rispondere 0 o +∞ significa fermarsi alla sostituzione; 2 è il punto, non il limite; il limite esiste perché la discontinuità è eliminabile.",
+     "l": 1
+    },
+    {
+     "q": "Quanto vale il limite per x → 0 di sin(3x)/x?",
+     "o": [
+      "1",
+      "0",
+      "1/3",
+      "Non esiste",
+      "3"
+     ],
+     "a": 4,
+     "e": "Si moltiplica e divide per 3: sin(3x)/x = 3·sin(3x)/(3x). Posto t = 3x, quando x → 0 anche t → 0 e sin t / t → 1 (limite notevole). Il limite vale quindi 3·1 = 3. Il risultato 1 dimentica il fattore 3, 1/3 lo inverte, 0 confonde sin(3x) → 0 con l'intero rapporto, che è una forma 0/0 risolta dal limite notevole.",
+     "l": 3
+    },
+    {
+     "q": "Quanto vale il limite per x → +∞ di (1 + 1/x)^(2x)?",
+     "o": [
+      "e^2",
+      "e",
+      "1",
+      "2e",
+      "+∞"
+     ],
+     "a": 0,
+     "e": "Si riscrive (1 + 1/x)^(2x) = [(1 + 1/x)^x]^2. Per il limite notevole la base (1 + 1/x)^x tende a e, quindi il limite è e^2. La risposta 1 nasce dall'errore 1 + 1/x → 1 e quindi 1^∞ = 1, ma 1^∞ è una forma indeterminata; e trascura l'esponente 2; 2e moltiplica invece di elevare al quadrato.",
+     "l": 2
+    },
+    {
+     "q": "Quale retta è asintoto obliquo della funzione f(x) = (x^2 + 1)/x?",
+     "o": [
+      "y = x + 1",
+      "y = 1",
+      "x = 0",
+      "y = 2x",
+      "y = x"
+     ],
+     "a": 4,
+     "e": "Si calcola m = lim f(x)/x = lim (x^2 + 1)/x^2 = 1 e q = lim (f(x) − x) = lim 1/x = 0: l'asintoto obliquo è y = x. In alternativa, f(x) = x + 1/x e il termine 1/x tende a 0. La retta x = 0 è l'asintoto verticale, non quello obliquo; y = 1 sarebbe orizzontale, ma f(x) non ha limite finito all'infinito; y = x + 1 e y = 2x hanno q o m sbagliati.",
+     "l": 3
+    },
+    {
+     "q": "Qual è la derivata di f(x) = x^3 − 5x + 2?",
+     "o": [
+      "3x^2 − 5x",
+      "x^2 − 5",
+      "3x^2 − 5",
+      "3x^3 − 5",
+      "3x^2 + 2"
+     ],
+     "a": 2,
+     "e": "Si deriva termine per termine con la regola D(x^n) = n·x^(n−1): D(x^3) = 3x^2, D(−5x) = −5, D(2) = 0. Quindi f'(x) = 3x^2 − 5. L'opzione 3x^2 − 5x non deriva il termine lineare; x^2 − 5 dimentica il coefficiente 3; 3x^3 − 5 non abbassa l'esponente; 3x^2 + 2 deriva male la costante, la cui derivata è zero.",
+     "l": 1
+    },
+    {
+     "q": "Qual è la derivata di f(x) = x·e^x?",
+     "o": [
+      "e^x",
+      "x·e^x",
+      "e^x(x + 1)",
+      "e^x + x",
+      "x·e^(x−1)"
+     ],
+     "a": 2,
+     "e": "Con la regola del prodotto, D(f·g) = f'·g + f·g': D(x)·e^x + x·D(e^x) = 1·e^x + x·e^x = e^x(x + 1). La derivata e^x considera solo il primo addendo; x·e^x solo il secondo; e^x + x somma in modo errato; x·e^(x−1) applica a e^x la regola delle potenze, che vale per x^n e non per l'esponenziale.",
+     "l": 2
+    },
+    {
+     "q": "Qual è la derivata di f(x) = ln(x^2 + 1)?",
+     "o": [
+      "1/(x^2 + 1)",
+      "2x·ln(x^2 + 1)",
+      "1/(2x)",
+      "2x/(x^2 + 1)",
+      "2x/(x^2 + 1)^2"
+     ],
+     "a": 3,
+     "e": "Per la regola della catena, D(ln g(x)) = g'(x)/g(x). Qui g(x) = x^2 + 1 e g'(x) = 2x, quindi f'(x) = 2x/(x^2 + 1). La forma 1/(x^2 + 1) dimentica la derivata interna; 2x·ln(x^2 + 1) moltiplica invece di dividere; 1/(2x) inverte la derivata interna; il quadrato al denominatore appartiene alla derivata di −1/(x^2 + 1), non del logaritmo.",
+     "l": 2
+    },
+    {
+     "q": "Qual è l'equazione della retta tangente alla parabola y = x^2 nel punto di ascissa 1?",
+     "o": [
+      "y = 2x + 1",
+      "y = x",
+      "y = 2x",
+      "y = 2x − 1",
+      "y = x + 1"
+     ],
+     "a": 3,
+     "e": "Il punto di tangenza è (1, 1). La pendenza è f'(1): f'(x) = 2x, quindi f'(1) = 2. Si applica y − 1 = 2(x − 1), cioè y = 2x − 1. Verifica: in x = 1 la retta dà 1, come la parabola. y = 2x + 1 e y = 2x hanno la pendenza giusta ma non passano per (1, 1); y = x e y = x + 1 usano la pendenza 1, che è il valore di f e non della derivata.",
+     "l": 2
+    },
+    {
+     "q": "Qual è il punto di massimo relativo della funzione f(x) = x^3 − 3x?",
+     "o": [
+      "(1, −2)",
+      "(−1, 2)",
+      "(0, 0)",
+      "(−1, −2)",
+      "(1, 2)"
+     ],
+     "a": 1,
+     "e": "f'(x) = 3x^2 − 3 = 0 per x = ±1. f''(x) = 6x: in x = −1 vale −6 < 0, quindi è un massimo relativo; in x = 1 vale 6 > 0, minimo. Il valore è f(−1) = −1 + 3 = 2: il massimo è (−1, 2). (1, −2) è il minimo relativo; (0, 0) è il punto di flesso; (−1, −2) e (1, 2) contengono errori di segno nel calcolo di f.",
+     "l": 3
+    },
+    {
+     "q": "In quale intervallo la funzione f(x) = x^3 − 3x^2 è decrescente?",
+     "o": [
+      "x < 0",
+      "x > 2",
+      "0 < x < 2",
+      "−2 < x < 0",
+      "x < 0 oppure x > 2"
+     ],
+     "a": 2,
+     "e": "f'(x) = 3x^2 − 6x = 3x(x − 2). Il prodotto è negativo fra le radici 0 e 2 (coefficiente di x^2 positivo), quindi f decresce per 0 < x < 2 e cresce per x < 0 e per x > 2. Le opzioni x < 0, x > 2 e la loro unione indicano intervalli di crescenza; −2 < x < 0 deriva da un errore nelle radici della derivata.",
+     "l": 3
+    },
+    {
+     "q": "Qual è l'integrale indefinito di f(x) = 2x?",
+     "o": [
+      "x^2 + c",
+      "2 + c",
+      "2x^2 + c",
+      "x^2/2 + c",
+      "2x + c"
+     ],
+     "a": 0,
+     "e": "Si cerca una funzione la cui derivata sia 2x: poiché D(x^2) = 2x, ∫ 2x dx = x^2 + c, con c costante arbitraria. Con la formula ∫ x^n dx = x^(n+1)/(n+1) si ottiene 2·x^2/2 = x^2. La risposta 2 + c è la derivata; 2x^2 + c ha derivata 4x; x^2/2 + c ha derivata x; 2x + c ha derivata 2.",
+     "l": 1
+    },
+    {
+     "q": "Quanto vale l'integrale definito di (3x^2 + 1) tra 0 e 1?",
+     "o": [
+      "1",
+      "4",
+      "2",
+      "3",
+      "6"
+     ],
+     "a": 2,
+     "e": "Una primitiva è F(x) = x^3 + x. Per il teorema fondamentale del calcolo integrale l'integrale vale F(1) − F(0) = (1 + 1) − 0 = 2. Il valore 1 dimentica il contributo di uno dei due addendi; 4 è il valore dell'integranda in x = 1, non l'area; 6 è la derivata 6x calcolata in 1, cioè si è derivato invece di integrare; 3 confonde il coefficiente con il risultato.",
+     "l": 2
+    },
+    {
+     "q": "Qual è l'area della regione compresa tra le curve y = x e y = x^2 per 0 ≤ x ≤ 1?",
+     "o": [
+      "1/2",
+      "1/6",
+      "1/3",
+      "5/6",
+      "1"
+     ],
+     "a": 1,
+     "e": "Nell'intervallo [0, 1] la retta y = x sta sopra la parabola (per esempio in x = 1/2: 1/2 > 1/4). L'area è l'integrale di (x − x^2) da 0 a 1: [x^2/2 − x^3/3] = 1/2 − 1/3 = 1/6. 1/2 è l'area sotto la retta, 1/3 quella sotto la parabola, 5/6 è la loro somma, 1 l'area del quadrato unitario.",
+     "l": 2
+    },
+    {
+     "q": "Quanto vale l'integrale definito di 1/x tra 1 ed e?",
+     "o": [
+      "e",
+      "e − 1",
+      "0",
+      "1",
+      "1/e"
+     ],
+     "a": 3,
+     "e": "Una primitiva di 1/x per x > 0 è ln x. L'integrale vale ln e − ln 1 = 1 − 0 = 1. La risposta e − 1 si ottiene sottraendo gli estremi invece dei logaritmi; e confonde il risultato con l'estremo superiore; 0 si avrebbe con estremi uguali; 1/e è il valore della funzione in x = e, non l'area.",
+     "l": 3
+    },
+    {
+     "q": "Qual è una primitiva di f(x) = x·cos x?",
+     "o": [
+      "x·sin x + cos x",
+      "x·sin x − cos x",
+      "(x^2/2)·sin x",
+      "−x·sin x + cos x",
+      "sin x + x·cos x"
+     ],
+     "a": 0,
+     "e": "Per parti con f = x e g' = cos x: f' = 1, g = sin x. ∫ x cos x dx = x sin x − ∫ sin x dx = x sin x + cos x + c. Verifica: D(x sin x + cos x) = sin x + x cos x − sin x = x cos x. La forma con −cos x ha derivata x cos x + 2 sin x; (x^2/2)·sin x integra i fattori separatamente; sin x + x·cos x è la derivata di x·sin x.",
+     "l": 3
+    },
+    {
+     "q": "Si lancia un dado regolare a sei facce. Qual è la probabilità di ottenere un multiplo di 3?",
+     "o": [
+      "1/2",
+      "1/6",
+      "2/3",
+      "1/3",
+      "1/4"
+     ],
+     "a": 3,
+     "e": "I multipli di 3 tra 1 e 6 sono 3 e 6: due casi favorevoli su sei possibili, tutti equiprobabili. P = 2/6 = 1/3. Il valore 1/6 conta un solo caso favorevole; 1/2 corrisponde ai numeri pari; 2/3 è la probabilità dell'evento contrario (non multiplo di 3); 1/4 non corrisponde a nessun rapporto con denominatore 6.",
+     "l": 1
+    },
+    {
+     "q": "Si lanciano due dadi regolari. Qual è la probabilità che la somma dei punteggi sia 7?",
+     "o": [
+      "1/12",
+      "7/36",
+      "1/11",
+      "1/7",
+      "1/6"
+     ],
+     "a": 4,
+     "e": "I casi possibili sono 6·6 = 36 coppie ordinate equiprobabili. Le coppie con somma 7 sono (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): sei casi. P = 6/36 = 1/6. 1/11 nasce dal considerare equiprobabili le 11 somme possibili da 2 a 12, che non lo sono; 1/12 conta solo le coppie non ordinate; 7/36 e 1/7 confondono il valore della somma con il numero dei casi.",
+     "l": 2
+    },
+    {
+     "q": "Un'urna contiene 3 palline rosse e 2 blu. Se ne estraggono due senza reimmissione. Qual è la probabilità che siano entrambe rosse?",
+     "o": [
+      "3/10",
+      "9/25",
+      "3/5",
+      "1/2",
+      "6/25"
+     ],
+     "a": 0,
+     "e": "Alla prima estrazione P(rossa) = 3/5; senza reimmissione restano 2 rosse su 4 palline, quindi P(rossa | prima rossa) = 2/4. P = 3/5 · 2/4 = 6/20 = 3/10. Con le combinazioni: C(3,2)/C(5,2) = 3/10. Il risultato 9/25 vale con reimmissione; 3/5 è solo la prima estrazione; 6/25 usa 3/5·2/5, confondendo i denominatori.",
+     "l": 2
+    },
+    {
+     "q": "Si lancia tre volte una moneta equilibrata. Qual è la probabilità di ottenere almeno una testa?",
+     "o": [
+      "3/8",
+      "1/2",
+      "1/8",
+      "3/4",
+      "7/8"
+     ],
+     "a": 4,
+     "e": "Conviene passare all'evento contrario: nessuna testa significa tre croci, con probabilità (1/2)^3 = 1/8. Quindi P(almeno una testa) = 1 − 1/8 = 7/8. 1/8 è proprio la probabilità del contrario; 3/8 è la probabilità di esattamente una testa (3 casi su 8); 1/2 e 3/4 nascono dal sommare in modo improprio le probabilità dei singoli lanci.",
+     "l": 3
+    },
+    {
+     "q": "In quanti modi diversi si possono scegliere 3 rappresentanti in un gruppo di 6 studenti, se l'ordine non conta?",
+     "o": [
+      "120",
+      "18",
+      "216",
+      "6",
+      "20"
+     ],
+     "a": 4,
+     "e": "L'ordine non conta, quindi si usano le combinazioni: C(6,3) = 6!/(3!·3!) = (6·5·4)/(3·2·1) = 120/6 = 20. Il valore 120 sono le disposizioni, in cui l'ordine conta; 216 = 6^3 sono le scelte con ripetizione e ordine; 18 = 6·3 e 6 non hanno significato combinatorio corretto per questo problema.",
+     "l": 3
+    },
+    {
+     "q": "Siano A e B due eventi con P(A) = 0,5, P(B) = 0,4 e P(A ∩ B) = 0,2. Quanto vale P(A|B)?",
+     "o": [
+      "0,4",
+      "0,2",
+      "0,8",
+      "0,5",
+      "0,1"
+     ],
+     "a": 3,
+     "e": "Per definizione P(A|B) = P(A ∩ B)/P(B) = 0,2/0,4 = 0,5. Si nota che P(A|B) = P(A): i due eventi sono indipendenti, come conferma P(A)·P(B) = 0,5·0,4 = 0,2 = P(A ∩ B). Il valore 0,4 è P(B|A) = 0,2/0,5; 0,2 è l'intersezione; 0,8 e 0,1 derivano da divisioni o prodotti sbagliati.",
+     "l": 2
+    },
+    {
+     "q": "Qual è l'equazione della retta passante per i punti (1, 2) e (3, 6)?",
+     "o": [
+      "y = 2x + 1",
+      "y = 2x",
+      "y = x + 1",
+      "y = 3x − 1",
+      "y = 4x − 2"
+     ],
+     "a": 1,
+     "e": "La pendenza è m = (6 − 2)/(3 − 1) = 4/2 = 2. Usando il punto (1, 2): y − 2 = 2(x − 1), cioè y = 2x. Verifica con (3, 6): 2·3 = 6. y = 2x + 1 ha la pendenza giusta ma non passa per i punti; y = x + 1 e y = 3x − 1 passano per (1, 2) ma non per (3, 6); y = 4x − 2 usa la differenza delle ordinate come pendenza.",
+     "l": 1
+    },
+    {
+     "q": "Qual è la distanza tra i punti A(1, 1) e B(4, 5)?",
+     "o": [
+      "5",
+      "7",
+      "25",
+      "√7",
+      "3"
+     ],
+     "a": 0,
+     "e": "Si applica la formula della distanza: √((4 − 1)^2 + (5 − 1)^2) = √(9 + 16) = √25 = 5. È la classica terna pitagorica 3-4-5. Il valore 7 somma i cateti invece di applicare il teorema di Pitagora; 25 dimentica la radice; √7 somma i cateti sotto radice; 3 è solo la differenza delle ascisse.",
+     "l": 1
+    },
+    {
+     "q": "Quali sono il centro e il raggio della circonferenza x^2 + y^2 − 4x + 6y − 3 = 0?",
+     "o": [
+      "Centro (−2, 3), raggio 4",
+      "Centro (2, −3), raggio √3",
+      "Centro (4, −6), raggio 4",
+      "Centro (2, −3), raggio 4",
+      "Centro (2, −3), raggio 16"
+     ],
+     "a": 3,
+     "e": "Con l'equazione x^2 + y^2 + ax + by + c = 0 il centro è (−a/2, −b/2) = (2, −3). Il raggio è √(4 + 9 − (−3)) = √16 = 4. Completando i quadrati: (x − 2)^2 + (y + 3)^2 = 3 + 4 + 9 = 16. (−2, 3) sbaglia i segni; (4, −6) dimentica di dividere per 2; √3 usa solo il termine noto; 16 è il quadrato del raggio.",
+     "l": 3
+    },
+    {
+     "q": "Qual è la retta passante per l'origine e perpendicolare alla retta y = 2x + 1?",
+     "o": [
+      "y = 2x",
+      "y = −2x",
+      "y = x/2",
+      "y = −x/2 + 1",
+      "y = −x/2"
+     ],
+     "a": 4,
+     "e": "Due rette (non verticali) sono perpendicolari se il prodotto delle pendenze è −1: m·2 = −1, quindi m = −1/2. La retta per l'origine con questa pendenza è y = −x/2. y = 2x è parallela; y = −2x cambia solo il segno; y = x/2 prende solo il reciproco; y = −x/2 + 1 è perpendicolare ma non passa per l'origine.",
+     "l": 2
+    },
+    {
+     "q": "Qual è il vertice della parabola y = x^2 − 4x + 3?",
+     "o": [
+      "(−2, 15)",
+      "(2, 3)",
+      "(4, 3)",
+      "(2, −1)",
+      "(1, 0)"
+     ],
+     "a": 3,
+     "e": "L'ascissa del vertice è x = −b/(2a) = 4/2 = 2; l'ordinata è y(2) = 4 − 8 + 3 = −1. Il vertice è (2, −1). In alternativa, y = (x − 2)^2 − 1. (−2, 15) sbaglia il segno di −b/(2a); (2, 3) non calcola l'ordinata; (4, 3) e (1, 0) sono punti della parabola (le intersezioni con l'asse x sono x = 1 e x = 3), ma non il vertice.",
+     "l": 3
+    },
+    {
+     "q": "Quanto dista l'origine dalla retta 3x + 4y − 10 = 0?",
+     "o": [
+      "10",
+      "10/7",
+      "2",
+      "5",
+      "√10"
+     ],
+     "a": 2,
+     "e": "La distanza del punto (x0, y0) dalla retta ax + by + c = 0 è |ax0 + by0 + c|/√(a^2 + b^2). Con (0, 0): |−10|/√(9 + 16) = 10/5 = 2. Il valore 10 dimentica il denominatore; 10/7 divide per la somma 3 + 4 invece che per √(9 + 16); 5 è il solo denominatore; √10 non deriva dalla formula.",
+     "l": 3
+    },
+    {
+     "q": "Quanto vale log in base 2 di 32?",
+     "o": [
+      "16",
+      "4",
+      "6",
+      "1/5",
+      "5"
+     ],
+     "a": 4,
+     "e": "Il logaritmo in base 2 di 32 è l'esponente da dare a 2 per ottenere 32: poiché 2^5 = 32, il valore è 5. Il numero 16 è 32/2, non un logaritmo; 4 corrisponde a log2 16; 6 a log2 64; 1/5 è il reciproco del risultato, che si avrebbe con log in base 32 di 2.",
+     "l": 1
+    },
+    {
+     "q": "Qual è la soluzione dell'equazione 2^(x + 1) = 16?",
+     "o": [
+      "x = 4",
+      "x = 3",
+      "x = 7",
+      "x = 8",
+      "x = 15"
+     ],
+     "a": 1,
+     "e": "Si scrive 16 come potenza di 2: 16 = 2^4. L'equazione diventa 2^(x + 1) = 2^4 e, poiché l'esponenziale è iniettiva, x + 1 = 4, quindi x = 3. Verifica: 2^4 = 16. x = 4 dimentica il +1; x = 7 e x = 15 risolvono x + 1 = 8 e x + 1 = 16; x = 8 divide 16 per 2.",
+     "l": 1
+    },
+    {
+     "q": "Qual è l'insieme delle soluzioni della disequazione x^2 − 5x + 6 < 0?",
+     "o": [
+      "x < 2 oppure x > 3",
+      "2 < x < 3",
+      "x > 3",
+      "−3 < x < −2",
+      "x < 2"
+     ],
+     "a": 1,
+     "e": "Le radici dell'equazione associata x^2 − 5x + 6 = 0 sono x = 2 e x = 3 (prodotto 6, somma 5). Con coefficiente di x^2 positivo, il trinomio è negativo fra le radici: 2 < x < 3. L'insieme esterno è la soluzione di > 0; −3 < x < −2 usa radici con segno sbagliato; x > 3 e x < 2 prendono solo una parte dell'insieme esterno.",
+     "l": 2
+    }
+   ]
+  },
+  {
+   "id": "uit_logica",
+   "title": "Logica e comprensione verbale (TOLC)",
+   "minutes": 10,
+   "summary": [
+    [
+     "Le sezioni nei TOLC",
+     "Molti TOLC del CISIA contengono una sezione di logica e una di comprensione verbale: nel TOLC-I, per esempio, 10 quesiti di logica e 10 di comprensione verbale, 20 minuti ciascuna. Ogni quesito ha cinque opzioni; la risposta errata è penalizzata, quella non data vale zero. Struttura e numeri variano da un TOLC all'altro: consulta il syllabus ufficiale."
+    ],
+    [
+     "Sillogismi",
+     "Da «Tutti gli A sono B» e «x è A» segue «x è B». Da «Tutti gli A sono B» e «Alcuni B sono C» non segue nulla di certo sugli A. Il metodo più sicuro è disegnare gli insiemi (diagrammi di Eulero-Venn) e cercare un controesempio."
+    ],
+    [
+     "Negazioni",
+     "La negazione di «Tutti sono» è «Almeno uno non è»; di «Qualcuno è» è «Nessuno è»; di «Nessuno è» è «Almeno uno è». La negazione di «Se A, allora B» è «A e non B»; quella di «A e B» è «non A oppure non B»."
+    ],
+    [
+     "Implicazioni",
+     "«Se A, allora B» equivale a «Se non B, allora non A» (contronominale). Non equivale né a «Se B, allora A» (inversa) né a «Se non A, allora non B». A è condizione sufficiente per B; B è condizione necessaria per A."
+    ],
+    [
+     "Successioni",
+     "Cerca differenze costanti (progressione aritmetica), rapporti costanti (geometrica), differenze che crescono secondo una regola, quadrati e cubi, regole miste (×2 + 1), successione di Fibonacci. Nelle successioni di lettere converti in posizioni: l'alfabeto italiano ha 21 lettere."
+    ],
+    [
+     "Analogie e intrusi",
+     "In un'analogia A : B = C : D il rapporto fra A e B (parte-tutto, strumento-funzione, contenuto-contenitore) deve essere identico a quello fra C e D. Nell'intruso si cerca la categoria comune a quattro elementi."
+    ],
+    [
+     "Problemi logici",
+     "Tabelle a doppia entrata per gli abbinamenti; ipotesi e contraddizione per i problemi di cavalieri e furfanti; formula dell'unione per gli insiemi; aritmetica modulare per i giorni della settimana; attenzione alle percentuali successive, che si moltiplicano."
+    ],
+    [
+     "Comprensione verbale",
+     "Individua tesi, argomenti, obiezioni e connettivi (tuttavia, quindi, infatti). Rispondi in base al testo, non alle tue conoscenze. Le opzioni sbagliate spesso esagerano, generalizzano o affermano qualcosa che il testo non dice."
+    ]
+   ],
+   "mustKnow": [
+    "Negazione di «tutti sono» = «almeno uno non è»; di «qualcuno è» = «nessuno è».",
+    "Negazione di «se A allora B» = «A e non B».",
+    "«Se A allora B» equivale a «se non B allora non A».",
+    "Affermare il conseguente (B, dunque A) è una fallacia.",
+    "A sufficiente per B; B necessaria per A.",
+    "|A ∪ B| = |A| + |B| − |A ∩ B|.",
+    "+20% e poi −20% = −4% (1,2 · 0,8 = 0,96).",
+    "Giorni della settimana: si ragiona con il resto della divisione per 7.",
+    "Alfabeto italiano: 21 lettere (senza J, K, W, X, Y).",
+    "Nella comprensione verbale vale solo ciò che il testo afferma o implica."
+   ],
+   "haps": [
+    {
+     "f": "Negazione di «Tutti gli studenti sono presenti»?",
+     "b": "Almeno uno studente non è presente",
+     "hot": true
+    },
+    {
+     "f": "Contronominale di «Se piove, la strada è bagnata»?",
+     "b": "Se la strada non è bagnata, non piove",
+     "hot": true
+    },
+    {
+     "f": "Negazione di «Se A, allora B»?",
+     "b": "A è vero e B è falso"
+    },
+    {
+     "f": "Condizione necessaria e sufficiente?",
+     "b": "Sufficiente: basta perché accada. Necessaria: senza di essa non accade"
+    },
+    {
+     "f": "Regola di 2, 3, 5, 9, 17, …?",
+     "b": "Differenze 1, 2, 4, 8, 16 (raddoppiano): il termine successivo è 33"
+    },
+    {
+     "f": "Tre parole per riconoscere un'opzione sbagliata nella comprensione?",
+     "b": "Esagera, generalizza, aggiunge ciò che il testo non dice"
+    }
+   ],
+   "questions": [
+    {
+     "q": "«Tutti i medici sono laureati. Luca è un medico.» Quale conclusione segue necessariamente?",
+     "o": [
+      "Tutti i laureati sono medici.",
+      "Luca non è laureato.",
+      "Alcuni laureati non sono medici.",
+      "Luca è laureato.",
+      "Luca lavora in un ospedale."
+     ],
+     "a": 3,
+     "e": "È un sillogismo valido: l'insieme dei medici è contenuto in quello dei laureati e Luca appartiene al primo, quindi anche al secondo. «Tutti i laureati sono medici» inverte l'inclusione; «alcuni laureati non sono medici» è plausibile ma non deducibile dalle premesse; l'ospedale introduce un'informazione che il testo non contiene; «Luca non è laureato» contraddice le premesse.",
+     "l": 1
+    },
+    {
+     "q": "«Nessun rettile è un mammifero. Tutti i serpenti sono rettili.» Quale conclusione è corretta?",
+     "o": [
+      "Alcuni serpenti sono mammiferi.",
+      "Tutti i rettili sono serpenti.",
+      "Alcuni mammiferi sono serpenti.",
+      "Nessun rettile è un serpente.",
+      "Nessun serpente è un mammifero."
+     ],
+     "a": 4,
+     "e": "I serpenti sono contenuti nei rettili e l'insieme dei rettili non ha elementi in comune con quello dei mammiferi: dunque nessun serpente può essere un mammifero. «Tutti i rettili sono serpenti» inverte l'inclusione; le opzioni che parlano di serpenti mammiferi contraddicono le premesse; «nessun rettile è un serpente» contraddice la seconda premessa.",
+     "l": 1
+    },
+    {
+     "q": "«Tutti i gatti sono felini. Alcuni felini sono neri.» Quale affermazione è corretta?",
+     "o": [
+      "Dalle premesse non si può stabilire se qualche gatto sia nero.",
+      "Alcuni gatti sono neri.",
+      "Nessun gatto è nero.",
+      "Tutti i felini neri sono gatti.",
+      "Tutti i gatti sono neri."
+     ],
+     "a": 0,
+     "e": "I felini neri potrebbero essere tutti fuori dall'insieme dei gatti (per esempio pantere nere): le premesse non garantiscono che l'intersezione fra gatti e animali neri sia non vuota, ma neppure la escludono. Per questo «alcuni gatti sono neri» e «nessun gatto è nero» non sono deducibili; le altre due affermazioni generalizzano senza fondamento. È l'errore tipico del termine medio non distribuito.",
+     "l": 2
+    },
+    {
+     "q": "Qual è la negazione logica dell'affermazione «Tutti gli studenti hanno superato l'esame»?",
+     "o": [
+      "Nessuno studente ha superato l'esame.",
+      "Tutti gli studenti hanno fallito l'esame.",
+      "Qualche studente ha superato l'esame.",
+      "Almeno uno studente non ha superato l'esame.",
+      "Solo uno studente ha superato l'esame."
+     ],
+     "a": 3,
+     "e": "Per rendere falsa un'affermazione universale basta un solo controesempio: la negazione di «tutti hanno superato» è «almeno uno non ha superato». «Nessuno ha superato» e «tutti hanno fallito» sono affermazioni più forti (contrarie, non contraddittorie): possono essere false entrambe insieme all'originale. «Qualche studente ha superato» è compatibile con l'originale; «solo uno» aggiunge un numero arbitrario.",
+     "l": 2
+    },
+    {
+     "q": "Qual è la negazione di «Qualche treno oggi è in ritardo»?",
+     "o": [
+      "Qualche treno oggi non è in ritardo.",
+      "Tutti i treni oggi sono in ritardo.",
+      "Almeno un treno oggi è puntuale.",
+      "Nessun treno oggi è in ritardo.",
+      "Molti treni oggi sono puntuali."
+     ],
+     "a": 3,
+     "e": "«Qualche treno è in ritardo» significa che esiste almeno un treno in ritardo; la sua negazione è che non ne esiste nessuno: «nessun treno è in ritardo». «Qualche treno non è in ritardo» e «almeno un treno è puntuale» possono essere veri insieme all'affermazione originale; «tutti in ritardo» la rafforza invece di negarla; «molti puntuali» non esclude che qualcuno sia in ritardo.",
+     "l": 1
+    },
+    {
+     "q": "Qual è la negazione dell'affermazione «Se piove, prendo l'ombrello»?",
+     "o": [
+      "Se non piove, non prendo l'ombrello.",
+      "Piove e non prendo l'ombrello.",
+      "Non piove e prendo l'ombrello.",
+      "Se prendo l'ombrello, piove.",
+      "Non piove e non prendo l'ombrello."
+     ],
+     "a": 1,
+     "e": "Un'implicazione «se A, allora B» è falsa solo quando A è vera e B è falsa: la sua negazione è quindi «A e non B», cioè «piove e non prendo l'ombrello». «Se non piove, non prendo l'ombrello» è l'implicazione contraria, che non nega l'originale; «se prendo l'ombrello, piove» è l'inversa; i casi con «non piove» rendono vera l'implicazione originale, perciò non possono negarla.",
+     "l": 3
+    },
+    {
+     "q": "Quale affermazione è logicamente equivalente a «Se un numero è divisibile per 4, allora è pari»?",
+     "o": [
+      "Se un numero è pari, allora è divisibile per 4.",
+      "Se un numero non è divisibile per 4, allora non è pari.",
+      "Se un numero non è pari, allora non è divisibile per 4.",
+      "Un numero è pari solo se è divisibile per 4.",
+      "Nessun numero pari è divisibile per 4."
+     ],
+     "a": 2,
+     "e": "L'implicazione «se A, allora B» equivale alla sua contronominale «se non B, allora non A»: se un numero è dispari non può essere multiplo di 4. L'inversa «se pari, allora divisibile per 4» è falsa (6 è pari ma non multiplo di 4); la contraria «se non divisibile per 4, non pari» è falsa per lo stesso esempio; «pari solo se divisibile per 4» è un'altra forma dell'inversa; l'ultima è falsa (8).",
+     "l": 2
+    },
+    {
+     "q": "«Se Marco studia, supera l'esame. Marco ha superato l'esame.» Che cosa si può concludere?",
+     "o": [
+      "Marco ha sicuramente studiato.",
+      "Marco non ha studiato.",
+      "Chi non studia non supera l'esame.",
+      "Marco studierà anche per il prossimo esame.",
+      "Non si può concludere con certezza che Marco abbia studiato."
+     ],
+     "a": 4,
+     "e": "Dedurre «A» da «se A allora B» e «B» è la fallacia dell'affermazione del conseguente: la premessa dice che studiare basta per superare l'esame, non che sia l'unico modo per superarlo (Marco potrebbe essere stato fortunato o già preparato). Per lo stesso motivo «chi non studia non supera l'esame» non è deducibile. «Marco non ha studiato» non segue; l'ultima opzione riguarda il futuro, di cui le premesse non parlano.",
+     "l": 3
+    },
+    {
+     "q": "«Per essere ammessi al colloquio è necessario aver consegnato la relazione.» Quale affermazione è sicuramente vera?",
+     "o": [
+      "Chi ha consegnato la relazione è sicuramente ammesso al colloquio.",
+      "Chi non è ammesso al colloquio non ha consegnato la relazione.",
+      "Consegnare la relazione è l'unico requisito per l'ammissione.",
+      "Chi non ha consegnato la relazione non è ammesso al colloquio.",
+      "Tutti hanno consegnato la relazione."
+     ],
+     "a": 3,
+     "e": "Una condizione necessaria è una condizione senza la quale l'effetto non si verifica: «ammesso → consegnata», quindi per contronominale «non consegnata → non ammesso». Non è detto che sia anche sufficiente, quindi chi ha consegnato potrebbe non essere ammesso per altri motivi, e chi non è ammesso potrebbe averla consegnata. Che sia l'unico requisito o che tutti l'abbiano consegnata sono informazioni che il testo non contiene.",
+     "l": 3
+    },
+    {
+     "q": "Quale numero completa la successione 3, 6, 12, 24, …?",
+     "o": [
+      "36",
+      "30",
+      "27",
+      "48",
+      "42"
+     ],
+     "a": 3,
+     "e": "Ogni termine è il doppio del precedente: è una progressione geometrica di ragione 2. Dopo 24 viene 24·2 = 48. Il valore 36 nasce dal pensare a differenze costanti di 12; 30 aggiunge 6 come tra i primi due termini; 27 aggiunge 3; 42 somma 24 e 18 senza una regola coerente con la successione.",
+     "l": 1
+    },
+    {
+     "q": "Quale numero completa la successione 1, 1, 2, 3, 5, 8, …?",
+     "o": [
+      "11",
+      "12",
+      "13",
+      "16",
+      "10"
+     ],
+     "a": 2,
+     "e": "È la successione di Fibonacci: ogni termine è la somma dei due precedenti (1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5, 3 + 5 = 8). Il successivo è 5 + 8 = 13. Il valore 11 aggiunge 3 come fra 5 e 8; 16 raddoppia l'ultimo termine; 12 e 10 non seguono alcuna regola coerente con tutti i termini dati.",
+     "l": 1
+    },
+    {
+     "q": "Quale numero completa la successione 2, 5, 10, 17, 26, …?",
+     "o": [
+      "35",
+      "37",
+      "36",
+      "34",
+      "39"
+     ],
+     "a": 1,
+     "e": "Le differenze tra termini consecutivi sono 3, 5, 7, 9: numeri dispari crescenti, quindi la differenza successiva è 11 e il termine è 26 + 11 = 37. In modo equivalente, i termini sono n^2 + 1 (1 + 1, 4 + 1, 9 + 1, 16 + 1, 25 + 1) e il sesto è 36 + 1 = 37. 36 è il quadrato senza il +1; 35 aggiunge 9 di nuovo; 34 e 39 non rispettano la regola.",
+     "l": 2
+    },
+    {
+     "q": "Quale numero completa la successione 2, 3, 5, 9, 17, …?",
+     "o": [
+      "25",
+      "31",
+      "34",
+      "26",
+      "33"
+     ],
+     "a": 4,
+     "e": "Le differenze sono 1, 2, 4, 8: raddoppiano a ogni passo, quindi la prossima è 16 e il termine è 17 + 16 = 33. In alternativa, ogni termine è il doppio del precedente meno 1 (2·17 − 1 = 33). 25 aggiunge 8 come nell'ultimo passo; 34 raddoppia senza sottrarre 1; 31 e 26 non sono coerenti con nessuna delle due letture.",
+     "l": 2
+    },
+    {
+     "q": "Quale numero completa la successione 4, 9, 19, 39, …?",
+     "o": [
+      "59",
+      "78",
+      "79",
+      "69",
+      "80"
+     ],
+     "a": 2,
+     "e": "Ogni termine si ottiene raddoppiando il precedente e aggiungendo 1: 4·2 + 1 = 9, 9·2 + 1 = 19, 19·2 + 1 = 39, quindi 39·2 + 1 = 79. Le differenze 5, 10, 20, 40 confermano la regola (raddoppiano). 59 aggiunge 20 come nel passo precedente; 78 raddoppia senza aggiungere 1; 80 aggiunge 1 prima di raddoppiare; 69 non segue una regola coerente.",
+     "l": 3
+    },
+    {
+     "q": "Usando l'alfabeto italiano di 21 lettere (A B C D E F G H I L M N O P Q R S T U V Z), quale lettera completa la successione A, C, F, L, …?",
+     "o": [
+      "P",
+      "Q",
+      "O",
+      "R",
+      "N"
+     ],
+     "a": 1,
+     "e": "Si convertono le lettere in posizioni: A = 1, C = 3, F = 6, L = 10. Le differenze sono 2, 3, 4, quindi la successiva è 5 e la posizione è 15, che nell'alfabeto italiano corrisponde a Q (M = 11, N = 12, O = 13, P = 14, Q = 15). Con l'alfabeto inglese di 26 lettere la posizione 15 sarebbe O e la quarta lettera sarebbe J: è proprio la trappola da evitare.",
+     "l": 3
+    },
+    {
+     "q": "Completa l'analogia: libro : biblioteca = quadro : ?",
+     "o": [
+      "pinacoteca",
+      "pittore",
+      "cornice",
+      "tela",
+      "colore"
+     ],
+     "a": 0,
+     "e": "Il rapporto è contenuto–luogo di raccolta: la biblioteca è il luogo in cui si conservano e consultano i libri, la pinacoteca quello in cui si conservano ed espongono i quadri. Pittore è l'autore (rapporto autore–opera), cornice e tela sono parti o accessori del quadro, colore è un materiale: nessuno riproduce la relazione della prima coppia.",
+     "l": 2
+    },
+    {
+     "q": "Completa l'analogia: ago : cucire = metro : ?",
+     "o": [
+      "tagliare",
+      "misurare",
+      "stoffa",
+      "sarto",
+      "lunghezza"
+     ],
+     "a": 1,
+     "e": "Il rapporto è strumento–azione: l'ago serve a cucire, il metro serve a misurare. Tagliare è l'azione delle forbici; stoffa è il materiale su cui si lavora; sarto è chi usa gli strumenti; lunghezza è la grandezza misurata, un nome e non un'azione. Per scegliere bene, formula la relazione con una frase («X serve a Y») e applicala alla seconda coppia.",
+     "l": 1
+    },
+    {
+     "q": "Quale elemento NON appartiene allo stesso gruppo degli altri: triangolo, quadrato, cubo, pentagono, esagono?",
+     "o": [
+      "triangolo",
+      "quadrato",
+      "pentagono",
+      "esagono",
+      "cubo"
+     ],
+     "a": 4,
+     "e": "Triangolo, quadrato, pentagono ed esagono sono poligoni, cioè figure piane; il cubo è un solido, una figura a tre dimensioni. Le altre opzioni condividono la categoria comune; il criterio del numero di lati non isola nessun elemento in modo univoco, mentre quello della dimensione sì. Negli esercizi sull'intruso cerca la categoria più semplice e oggettiva.",
+     "l": 1
+    },
+    {
+     "q": "Anna, Bruno e Carla hanno ciascuno un animale diverso: un cane, un gatto e un pesce. Anna non ha il cane; Bruno ha il gatto. Chi ha il cane?",
+     "o": [
+      "Anna",
+      "Bruno",
+      "Carla",
+      "Nessuno dei tre",
+      "Non si può stabilire"
+     ],
+     "a": 2,
+     "e": "Bruno ha il gatto, quindi il cane è di Anna o di Carla; Anna non ha il cane, perciò il cane è di Carla e ad Anna resta il pesce. Una tabella a doppia entrata (persone e animali) rende immediata l'eliminazione. «Non si può stabilire» sarebbe corretto solo se mancasse un'informazione, ma le due condizioni bastano a determinare tutti gli abbinamenti.",
+     "l": 2
+    },
+    {
+     "q": "Su un'isola ognuno dice sempre il vero o mente sempre. Ada dice: «Bea mente». Bea dice: «Cloe mente». Cloe dice: «Ada e Bea mentono». Chi dice il vero?",
+     "o": [
+      "Solo Ada",
+      "Solo Cloe",
+      "Ada e Cloe",
+      "Tutte e tre",
+      "Solo Bea"
+     ],
+     "a": 4,
+     "e": "Se Cloe dicesse il vero, Ada e Bea mentirebbero; ma se Ada mente, Bea dice il vero: contraddizione. Quindi Cloe mente. Allora l'affermazione di Bea («Cloe mente») è vera e Bea dice il vero; di conseguenza Ada, che dice «Bea mente», mente. Controllo: Cloe dice «Ada e Bea mentono», falso perché Bea è sincera, coerente con Cloe bugiarda. Dice il vero solo Bea.",
+     "l": 3
+    },
+    {
+     "q": "In una classe di 30 studenti, 18 studiano inglese, 15 studiano francese e 5 non studiano nessuna delle due lingue. Quanti studiano entrambe le lingue?",
+     "o": [
+      "3",
+      "5",
+      "10",
+      "8",
+      "13"
+     ],
+     "a": 3,
+     "e": "Gli studenti che studiano almeno una lingua sono 30 − 5 = 25. Per la formula dell'unione 25 = 18 + 15 − x, quindi x = 33 − 25 = 8. Verifica: solo inglese 10, solo francese 7, entrambe 8, nessuna 5: totale 30. Il valore 3 nasce da 33 − 30 dimenticando chi non studia lingue; 5 confonde i due dati; 10 è il numero di chi studia solo inglese; 13 non ha giustificazione.",
+     "l": 3
+    },
+    {
+     "q": "Il prezzo di un prodotto aumenta del 20% e, in seguito, diminuisce del 20%. Rispetto al prezzo iniziale, il prezzo finale è:",
+     "o": [
+      "inferiore del 4%",
+      "uguale",
+      "superiore del 4%",
+      "inferiore del 20%",
+      "inferiore del 2%"
+     ],
+     "a": 0,
+     "e": "Le variazioni percentuali successive si moltiplicano: 1,20 · 0,80 = 0,96, cioè il 96% del prezzo iniziale, quindi il 4% in meno. Con un prezzo di 100 euro: dopo l'aumento 120, dopo lo sconto 120 − 24 = 96. «Uguale» nasce dal sommare +20% e −20%; il calo del 20% dimentica l'aumento; −2% e +4% sono errori di calcolo o di segno.",
+     "l": 2
+    },
+    {
+     "q": "Se oggi è martedì, che giorno della settimana sarà tra 100 giorni?",
+     "o": [
+      "Giovedì",
+      "Martedì",
+      "Mercoledì",
+      "Venerdì",
+      "Lunedì"
+     ],
+     "a": 0,
+     "e": "Ogni 7 giorni il giorno della settimana si ripete. 100 = 7·14 + 2: dopo 98 giorni sarà di nuovo martedì, e 2 giorni dopo sarà giovedì. «Martedì» ignora il resto della divisione; «mercoledì» conta un resto di 1; «venerdì» conta un giorno in più; «lunedì» va all'indietro invece che in avanti.",
+     "l": 2
+    },
+    {
+     "q": "Un padre ha 40 anni e il figlio 10. Fra quanti anni l'età del padre sarà il doppio di quella del figlio?",
+     "o": [
+      "10",
+      "15",
+      "20",
+      "30",
+      "5"
+     ],
+     "a": 2,
+     "e": "Fra x anni il padre avrà 40 + x anni e il figlio 10 + x. Si impone 40 + x = 2(10 + x): 40 + x = 20 + 2x, quindi x = 20. Verifica: il padre avrà 60 anni e il figlio 30, e 60 = 2·30. Con x = 10 si avrebbe 50 e 20 (rapporto 2,5); con 15, 55 e 25; con 30, 70 e 40; con 5, 45 e 15 (rapporto 3). La differenza d'età, 30 anni, resta costante.",
+     "l": 3
+    },
+    {
+     "q": "Tre operai impiegano 6 giorni per completare un lavoro. Lavorando allo stesso ritmo, quanti giorni impiegherebbero 9 operai per lo stesso lavoro?",
+     "o": [
+      "18",
+      "3",
+      "2",
+      "4",
+      "12"
+     ],
+     "a": 2,
+     "e": "Numero di operai e giorni sono inversamente proporzionali: il lavoro totale è 3·6 = 18 giorni-operaio. Con 9 operai servono 18/9 = 2 giorni. Il valore 18 tratta la relazione come direttamente proporzionale (triplicando gli operai si triplicherebbero i giorni, il che è assurdo); 3, 4 e 12 nascono da calcoli che non rispettano la proporzionalità inversa.",
+     "l": 1
+    },
+    {
+     "q": "«Per molto tempo si è pensato che il sonno fosse una semplice pausa dell'attività mentale. Oggi numerosi studi indicano che, durante il sonno, il cervello riorganizza le informazioni acquisite nel corso della giornata: alcune tracce vengono rafforzate, altre indebolite. Per questo uno studente che rinuncia a dormire per ripassare tutta la notte rischia di ottenere l'effetto opposto a quello desiderato. Ciò non significa che il sonno sostituisca lo studio: senza informazioni da consolidare, non c'è nulla da rafforzare.» Qual è la tesi principale del brano?",
+     "o": [
+      "Il sonno contribuisce attivamente a consolidare ciò che si è appreso.",
+      "Il sonno è una pausa completa dell'attività mentale.",
+      "Dormire può sostituire lo studio.",
+      "Ripassare tutta la notte è il metodo più efficace.",
+      "Tutte le informazioni vengono rafforzate durante il sonno."
+     ],
+     "a": 0,
+     "e": "Il brano contrappone la vecchia idea del sonno come pausa a quella attuale, secondo cui il cervello riorganizza le informazioni: è questa la tesi. La pausa completa è l'opinione superata; la sostituzione dello studio è esplicitamente negata nell'ultima frase; il ripasso notturno è indicato come controproducente; infine il testo dice che alcune tracce si rafforzano e altre si indeboliscono, non tutte.",
+     "l": 2
+    },
+    {
+     "q": "«Per molto tempo si è pensato che il sonno fosse una semplice pausa dell'attività mentale. Oggi numerosi studi indicano che, durante il sonno, il cervello riorganizza le informazioni acquisite nel corso della giornata: alcune tracce vengono rafforzate, altre indebolite. Per questo uno studente che rinuncia a dormire per ripassare tutta la notte rischia di ottenere l'effetto opposto a quello desiderato. Ciò non significa che il sonno sostituisca lo studio: senza informazioni da consolidare, non c'è nulla da rafforzare.» Quale affermazione è coerente con il brano?",
+     "o": [
+      "Uno studente che dorme molto ma non studia non ottiene i benefici descritti.",
+      "Gli studi sul sonno hanno dimostrato che bisogna dormire almeno otto ore.",
+      "Durante il sonno il cervello cancella tutte le informazioni del giorno.",
+      "Chi studia di notte ricorda meglio di chi studia di giorno.",
+      "Il sonno è utile soltanto agli studenti."
+     ],
+     "a": 0,
+     "e": "L'ultima frase afferma che senza informazioni da consolidare non c'è nulla da rafforzare: il beneficio del sonno presuppone lo studio. Il numero di ore non è mai citato; la cancellazione totale contraddice il testo (alcune tracce sono rafforzate); il confronto fra studio notturno e diurno non è trattato; la limitazione «soltanto agli studenti» è una generalizzazione inventata.",
+     "l": 3
+    },
+    {
+     "q": "«Per molto tempo si è pensato che il sonno fosse una semplice pausa dell'attività mentale. Oggi numerosi studi indicano che, durante il sonno, il cervello riorganizza le informazioni acquisite nel corso della giornata: alcune tracce vengono rafforzate, altre indebolite. Per questo uno studente che rinuncia a dormire per ripassare tutta la notte rischia di ottenere l'effetto opposto a quello desiderato. Ciò non significa che il sonno sostituisca lo studio: senza informazioni da consolidare, non c'è nulla da rafforzare.» Nel brano, che cosa significa «l'effetto opposto a quello desiderato»?",
+     "o": [
+      "Addormentarsi durante l'esame.",
+      "Ricordare peggio ciò che si voleva imparare.",
+      "Imparare argomenti diversi da quelli studiati.",
+      "Non riuscire più a dormire.",
+      "Ottenere un voto troppo alto."
+     ],
+     "a": 1,
+     "e": "Lo studente rinuncia a dormire per ricordare meglio; l'effetto opposto è quindi ricordare peggio, perché manca la fase in cui il cervello rafforza le tracce. Addormentarsi all'esame e l'insonnia sono conseguenze possibili nella realtà, ma il testo non ne parla; imparare argomenti diversi e ottenere un voto troppo alto non sono «opposti» all'obiettivo di ricordare.",
+     "l": 1
+    },
+    {
+     "q": "«Quando un comune costruisce nuove piste ciclabili, il numero di ciclisti che le percorrono è spesso superiore alle previsioni. Alcuni ne deducono che la domanda esisteva già e attendeva soltanto un'offerta adeguata. Altri osservano che le piste attirano soprattutto chi già pedalava su strade più pericolose, spostando il traffico ciclistico senza crearne di nuovo. Probabilmente entrambe le spiegazioni contengono una parte di verità; per distinguerle bisognerebbe contare i ciclisti non solo sulle nuove piste, ma in tutta la città, prima e dopo i lavori.» Secondo l'autore, quale dato permetterebbe di distinguere fra le due spiegazioni?",
+     "o": [
+      "Il numero di ciclisti sulle sole nuove piste.",
+      "Il costo di costruzione delle piste ciclabili.",
+      "Il numero di ciclisti in tutta la città, prima e dopo la costruzione delle piste.",
+      "L'opinione dei commentatori sulle piste.",
+      "Il numero di incidenti stradali sulle nuove piste."
+     ],
+     "a": 2,
+     "e": "L'ultima frase lo dice esplicitamente: occorre contare i ciclisti in tutta la città, prima e dopo i lavori. Se il totale cresce, nascono nuovi ciclisti; se resta stabile, il traffico si è solo spostato. I conteggi sulle sole piste sono proprio il dato ambiguo da cui nasce il problema; costi, opinioni e incidenti non permettono di scegliere tra le due spiegazioni.",
+     "l": 2
+    },
+    {
+     "q": "«Quando un comune costruisce nuove piste ciclabili, il numero di ciclisti che le percorrono è spesso superiore alle previsioni. Alcuni ne deducono che la domanda esisteva già e attendeva soltanto un'offerta adeguata. Altri osservano che le piste attirano soprattutto chi già pedalava su strade più pericolose, spostando il traffico ciclistico senza crearne di nuovo. Probabilmente entrambe le spiegazioni contengono una parte di verità; per distinguerle bisognerebbe contare i ciclisti non solo sulle nuove piste, ma in tutta la città, prima e dopo i lavori.» Qual è la posizione dell'autore?",
+     "o": [
+      "Sostiene che la domanda di piste esisteva già e nient'altro.",
+      "Ritiene inutili le piste ciclabili.",
+      "Afferma che le piste spostano soltanto il traffico ciclistico.",
+      "Non prende alcuna posizione e non propone verifiche.",
+      "Ritiene plausibili entrambe le spiegazioni e propone un modo per verificarle."
+     ],
+     "a": 4,
+     "e": "L'autore presenta due interpretazioni, afferma che «probabilmente entrambe contengono una parte di verità» e indica il dato necessario per distinguerle: è una posizione equilibrata e metodologica. Le opzioni che scelgono una sola spiegazione riportano opinioni altrui come se fossero dell'autore; l'inutilità delle piste non è mai sostenuta; l'ultima opzione ignora la proposta di verifica.",
+     "l": 1
+    },
+    {
+     "q": "«Quando un comune costruisce nuove piste ciclabili, il numero di ciclisti che le percorrono è spesso superiore alle previsioni. Alcuni ne deducono che la domanda esisteva già e attendeva soltanto un'offerta adeguata. Altri osservano che le piste attirano soprattutto chi già pedalava su strade più pericolose, spostando il traffico ciclistico senza crearne di nuovo. Probabilmente entrambe le spiegazioni contengono una parte di verità; per distinguerle bisognerebbe contare i ciclisti non solo sulle nuove piste, ma in tutta la città, prima e dopo i lavori.» Quale dei seguenti dati INDEBOLIREBBE di più la seconda spiegazione (le piste spostano il traffico senza crearne di nuovo)?",
+     "o": [
+      "Dopo i lavori il numero totale di ciclisti in città è aumentato in modo marcato.",
+      "Sulle strade vicine alle nuove piste i ciclisti sono diminuiti.",
+      "Molti utenti delle piste dichiarano di pedalare da anni.",
+      "Le nuove piste sono più sicure delle strade precedenti.",
+      "Il numero di ciclisti sulle nuove piste è superiore alle previsioni."
+     ],
+     "a": 0,
+     "e": "La seconda spiegazione sostiene che il totale dei ciclisti non cambia: un forte aumento complessivo in città la contraddice direttamente. La diminuzione sulle strade vicine e il fatto che gli utenti pedalassero già la rafforzano; la maggiore sicurezza spiega perché i ciclisti si spostino, quindi è compatibile; il dato sulle previsioni è il fenomeno da spiegare, non una prova a favore di una delle due tesi.",
+     "l": 3
+    },
+    {
+     "q": "«Nel secolo scorso molti studiosi temevano che la diffusione della televisione avrebbe cancellato i dialetti nel giro di poche generazioni. In parte la previsione si è avverata: molte famiglie in cui un tempo si parlava solo dialetto oggi usano abitualmente l'italiano. Tuttavia i dialetti non sono scomparsi; si sono spostati in ambiti nuovi, come la canzone, il teatro e la conversazione scherzosa tra amici, dove servono più a esprimere un'appartenenza che a farsi capire.» Che funzione ha la parola «Tuttavia» nel brano?",
+     "o": [
+      "Introduce una conseguenza della diffusione della televisione.",
+      "Introduce una limitazione alla previsione appena descritta.",
+      "Introduce un esempio a sostegno della previsione.",
+      "Introduce la conclusione che i dialetti sono scomparsi.",
+      "Introduce una domanda retorica."
+     ],
+     "a": 1,
+     "e": "Prima di «Tuttavia» il testo riconosce che la previsione si è avverata in parte; dopo, precisa che i dialetti non sono scomparsi: il connettivo avversativo segnala una limitazione o correzione. Non introduce una conseguenza (sarebbe «quindi»), né un esempio (sarebbe «per esempio»); la scomparsa dei dialetti è proprio ciò che il testo nega; non c'è alcuna domanda.",
+     "l": 2
+    },
+    {
+     "q": "«Nel secolo scorso molti studiosi temevano che la diffusione della televisione avrebbe cancellato i dialetti nel giro di poche generazioni. In parte la previsione si è avverata: molte famiglie in cui un tempo si parlava solo dialetto oggi usano abitualmente l'italiano. Tuttavia i dialetti non sono scomparsi; si sono spostati in ambiti nuovi, come la canzone, il teatro e la conversazione scherzosa tra amici, dove servono più a esprimere un'appartenenza che a farsi capire.» Secondo il brano, quale funzione hanno oggi soprattutto i dialetti nei nuovi ambiti in cui sono usati?",
+     "o": [
+      "Farsi capire da chi non conosce l'italiano.",
+      "Esprimere un'appartenenza.",
+      "Sostituire l'italiano a scuola.",
+      "Comunicare informazioni tecniche.",
+      "Diffondere i programmi televisivi."
+     ],
+     "a": 1,
+     "e": "L'ultima frase afferma che nei nuovi ambiti (canzone, teatro, conversazione scherzosa) i dialetti servono più a esprimere un'appartenenza che a farsi capire. La funzione comunicativa di base è esplicitamente messa in secondo piano; scuola, linguaggio tecnico e televisione non sono indicati come ambiti di uso del dialetto, anzi la televisione è presentata come causa del suo arretramento.",
+     "l": 1
+    },
+    {
+     "q": "«Nel secolo scorso molti studiosi temevano che la diffusione della televisione avrebbe cancellato i dialetti nel giro di poche generazioni. In parte la previsione si è avverata: molte famiglie in cui un tempo si parlava solo dialetto oggi usano abitualmente l'italiano. Tuttavia i dialetti non sono scomparsi; si sono spostati in ambiti nuovi, come la canzone, il teatro e la conversazione scherzosa tra amici, dove servono più a esprimere un'appartenenza che a farsi capire.» Quale titolo riassume meglio il brano?",
+     "o": [
+      "La televisione ha cancellato i dialetti italiani",
+      "Perché gli studiosi sbagliano sempre le previsioni",
+      "L'italiano non è mai entrato nelle famiglie",
+      "I dialetti: non scomparsi, ma trasformati nelle loro funzioni",
+      "La storia della televisione in Italia"
+     ],
+     "a": 3,
+     "e": "Il brano descrive una previsione solo parzialmente avverata: i dialetti arretrano nell'uso quotidiano familiare ma sopravvivono con nuove funzioni. Il primo titolo coglie entrambe le parti. «La televisione ha cancellato i dialetti» contraddice il testo; «gli studiosi sbagliano sempre» generalizza un caso; l'italiano è anzi entrato nelle famiglie; la storia della televisione è solo lo sfondo, non il tema.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1545 @@
+{
+ "id": "u_id_cpns",
+ "name": "Persiapan CPNS (SKD)",
+ "color": "0xFF9E2A2B",
+ "topics": [
+  {
+   "id": "uid_cpns_twk",
+   "title": "Tes Wawasan Kebangsaan (TWK)",
+   "minutes": 8,
+   "summary": [
+    [
+     "Posisi TWK dalam SKD",
+     "TWK adalah salah satu dari tiga subtes Seleksi Kompetensi Dasar CPNS yang dikerjakan dengan sistem CAT BKN. Setiap jawaban benar bernilai 5 dan jawaban salah atau kosong bernilai 0. Nilai ambang batas TWK ditetapkan setiap tahun melalui keputusan Menteri PANRB."
+    ],
+    [
+     "Pancasila",
+     "Pancasila adalah dasar negara yang tercantum dalam alinea keempat Pembukaan UUD 1945 dan menjadi sumber segala sumber hukum negara. Soal sering menanyakan sejarah perumusan (BPUPKI, Panitia Sembilan, PPKI), lambang sila, dan pengamalan sila dalam kasus sehari-hari."
+    ],
+    [
+     "UUD 1945",
+     "UUD 1945 telah diubah empat kali (1999–2002). Pasal yang sering muncul: Pasal 1 (bentuk negara, kedaulatan, negara hukum), Pasal 7 (masa jabatan Presiden), Pasal 27–28J (hak dan kewajiban warga negara serta HAM), Pasal 29–34, Pasal 35–36B (atribut negara), dan Pasal 37 ayat (5)."
+    ],
+    [
+     "NKRI dan wawasan nusantara",
+     "Bentuk negara kesatuan berbentuk republik tidak dapat diubah. Wawasan nusantara memandang darat, laut, dan udara sebagai satu kesatuan; Deklarasi Djuanda 1957 menjadi tonggak konsep negara kepulauan yang diakui UNCLOS 1982."
+    ],
+    [
+     "Bhinneka Tunggal Ika",
+     "Semboyan dari Kakawin Sutasoma karya Mpu Tantular, berarti berbeda-beda tetapi tetap satu, dan diatur dalam Pasal 36A. Persatuan bukan penyeragaman: keberagaman suku, agama, bahasa daerah, dan budaya dihormati."
+    ],
+    [
+     "Nasionalisme dan integritas",
+     "Nasionalisme yang dikehendaki adalah cinta tanah air yang terbuka, bukan chauvinisme atau primordialisme. Integritas berarti jujur, konsisten, menolak gratifikasi, dan taat aturan meskipun tidak diawasi; nilai ini sejalan dengan nilai dasar ASN BerAKHLAK."
+    ],
+    [
+     "Bela negara",
+     "Bela negara adalah hak dan kewajiban setiap warga (Pasal 27 ayat (3), Pasal 30 ayat (1)). Bentuknya fisik maupun nonfisik. Nilai dasarnya meliputi cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara."
+    ],
+    [
+     "Bahasa negara",
+     "Pasal 36 menetapkan Bahasa Indonesia sebagai bahasa negara; rinciannya ada dalam UU 24/2009. Soal bahasa menguji kalimat efektif, ejaan EYD Edisi V, dan kewajiban penggunaan Bahasa Indonesia dalam dokumen resmi dan ruang publik."
+    ]
+   ],
+   "mustKnow": [
+    "SKD terdiri atas TWK, TIU, dan TKP; TWK benar = 5, salah/kosong = 0.",
+    "Pancasila tercantum dalam alinea keempat Pembukaan UUD 1945.",
+    "1 Juni 1945: pidato Soekarno; 22 Juni 1945: Piagam Jakarta; 18 Agustus 1945: PPKI mengesahkan UUD.",
+    "Pasal 1 ayat (3): Negara Indonesia adalah negara hukum.",
+    "Pasal 7: masa jabatan Presiden lima tahun, dapat dipilih kembali hanya satu kali.",
+    "Pasal 27 ayat (3) dan Pasal 30 ayat (1): hak dan kewajiban bela negara.",
+    "Pasal 35 bendera, 36 bahasa, 36A lambang dan semboyan, 36B lagu kebangsaan.",
+    "Pasal 37 ayat (5): bentuk NKRI tidak dapat diubah.",
+    "Lambang sila: bintang, rantai, beringin, kepala banteng, padi dan kapas.",
+    "Bhinneka Tunggal Ika berasal dari Kakawin Sutasoma karya Mpu Tantular."
+   ],
+   "haps": [
+    {
+     "f": "Pasal UUD 1945 tentang bahasa negara?",
+     "b": "Pasal 36: Bahasa Negara ialah Bahasa Indonesia. Rinciannya dalam UU 24/2009.",
+     "hot": true
+    },
+    {
+     "f": "Urutan lambang sila Pancasila?",
+     "b": "Bintang – rantai – pohon beringin – kepala banteng – padi dan kapas."
+    },
+    {
+     "f": "Pasal yang mengunci bentuk NKRI?",
+     "b": "Pasal 37 ayat (5): bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah.",
+     "hot": true
+    },
+    {
+     "f": "Hak yang tidak dapat dikurangi dalam keadaan apa pun?",
+     "b": "Pasal 28I ayat (1): hidup, tidak disiksa, kemerdekaan pikiran dan hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi, tidak dituntut atas hukum berlaku surut."
+    },
+    {
+     "f": "Lima nilai dasar bela negara?",
+     "b": "Cinta tanah air; sadar berbangsa dan bernegara; setia pada Pancasila; rela berkorban; kemampuan awal bela negara."
+    },
+    {
+     "f": "Chauvinisme vs patriotisme?",
+     "b": "Chauvinisme: mengagungkan bangsa sendiri dan merendahkan bangsa lain. Patriotisme: rela berkorban untuk tanah air."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Rumusan dasar negara yang disahkan PPKI pada 18 Agustus 1945 tercantum dalam bagian UUD 1945 yang mana?",
+     "o": [
+      "Alinea keempat Pembukaan UUD 1945",
+      "Penjelasan Umum UUD 1945",
+      "Aturan Tambahan UUD 1945",
+      "Alinea pertama Pembukaan UUD 1945",
+      "Pasal 1 ayat (1) UUD 1945"
+     ],
+     "a": 0,
+     "e": "Kelima sila Pancasila dirumuskan di akhir alinea keempat Pembukaan UUD 1945, bersama tujuan negara. Alinea pertama berisi pernyataan bahwa kemerdekaan adalah hak segala bangsa. Pasal 1 ayat (1) mengatur bentuk negara kesatuan berbentuk republik. Penjelasan sudah tidak menjadi bagian UUD setelah amandemen, dan Aturan Tambahan tidak memuat dasar negara.",
+     "l": 1,
+     "k": "Pembukaan UUD NRI Tahun 1945, alinea keempat"
+    },
+    {
+     "q": "Pernyataan \"kemerdekaan itu ialah hak segala bangsa dan oleh sebab itu penjajahan di atas dunia harus dihapuskan\" merupakan pokok pikiran alinea ...",
+     "o": [
+      "keempat Pembukaan UUD 1945",
+      "kedua Pembukaan UUD 1945",
+      "pertama Pembukaan UUD 1945",
+      "Pasal 28 UUD 1945",
+      "ketiga Pembukaan UUD 1945"
+     ],
+     "a": 2,
+     "e": "Alinea pertama memuat dalil objektif bahwa penjajahan bertentangan dengan perikemanusiaan dan perikeadilan. Alinea kedua menggambarkan perjuangan pergerakan yang mengantar ke pintu gerbang kemerdekaan, alinea ketiga menyatakan kemerdekaan atas berkat rahmat Allah, dan alinea keempat memuat tujuan negara serta dasar negara. Pasal 28 mengatur kemerdekaan berserikat, bukan antipenjajahan.",
+     "l": 1,
+     "k": "Pembukaan UUD NRI Tahun 1945, alinea pertama"
+    },
+    {
+     "q": "Menurut Pasal 1 ayat (3) UUD 1945 hasil amandemen, Negara Indonesia adalah ...",
+     "o": [
+      "negara hukum",
+      "negara kekuasaan",
+      "negara kerajaan konstitusional",
+      "negara serikat berdasar hukum adat",
+      "negara federal"
+     ],
+     "a": 0,
+     "e": "Pasal 1 ayat (3) menegaskan \"Negara Indonesia adalah negara hukum\" (ditambahkan pada perubahan ketiga). Konsekuensinya, semua tindakan penyelenggara negara harus berdasar hukum, bukan sekadar kekuasaan. Indonesia berbentuk kesatuan dan republik menurut Pasal 1 ayat (1), sehingga federal, kerajaan, dan negara serikat tidak sesuai.",
+     "l": 1,
+     "k": "UUD NRI Tahun 1945 Pasal 1 ayat (3)"
+    },
+    {
+     "q": "Bahasa negara Republik Indonesia ditetapkan dalam pasal UUD 1945 berikut ini, yaitu ...",
+     "o": [
+      "Pasal 36B",
+      "Pasal 36A",
+      "Pasal 35",
+      "Pasal 32",
+      "Pasal 36"
+     ],
+     "a": 4,
+     "e": "Pasal 36 berbunyi \"Bahasa Negara ialah Bahasa Indonesia\". Pasal 35 mengatur bendera Sang Merah Putih, Pasal 36A lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika, dan Pasal 36B lagu kebangsaan Indonesia Raya. Pasal 32 menyangkut kebudayaan nasional dan penghormatan terhadap bahasa daerah sebagai kekayaan budaya, bukan penetapan bahasa negara.",
+     "l": 1,
+     "k": "UUD NRI Tahun 1945 Pasal 36"
+    },
+    {
+     "q": "Semboyan Bhinneka Tunggal Ika diambil dari karya sastra ...",
+     "o": [
+      "Kakawin Sutasoma karya Mpu Tantular",
+      "Kitab Arjunawiwaha karya Mpu Kanwa",
+      "Kakawin Bharatayuddha karya Mpu Sedah dan Mpu Panuluh",
+      "Kitab Negarakertagama karya Mpu Prapanca",
+      "Kitab Pararaton"
+     ],
+     "a": 0,
+     "e": "Ungkapan \"Bhinneka tunggal ika tan hana dharma mangrwa\" terdapat dalam Kakawin Sutasoma gubahan Mpu Tantular pada masa Majapahit. Negarakertagama karya Mpu Prapanca juga dari Majapahit sehingga sering menjadi pengecoh. Arjunawiwaha, Pararaton, dan Bharatayuddha adalah karya lain yang tidak memuat semboyan tersebut.",
+     "l": 1
+    },
+    {
+     "q": "Lambang sila ketiga Pancasila pada perisai Garuda Pancasila adalah ...",
+     "o": [
+      "rantai emas",
+      "padi dan kapas",
+      "bintang emas",
+      "kepala banteng",
+      "pohon beringin"
+     ],
+     "a": 4,
+     "e": "Urutan lambang sila: bintang (sila pertama), rantai (sila kedua), pohon beringin (sila ketiga, Persatuan Indonesia), kepala banteng (sila keempat), serta padi dan kapas (sila kelima). Beringin dengan akar yang menjalar melambangkan persatuan dan tempat bernaung seluruh rakyat. Peserta sering tertukar antara beringin dan kepala banteng.",
+     "l": 1
+    },
+    {
+     "q": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Ketentuan ini terdapat dalam ...",
+     "o": [
+      "Pasal 28 UUD 1945",
+      "Pasal 27 ayat (3) UUD 1945",
+      "Pasal 31 ayat (1) UUD 1945",
+      "Pasal 34 ayat (1) UUD 1945",
+      "Pasal 33 ayat (3) UUD 1945"
+     ],
+     "a": 1,
+     "e": "Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Ketentuan yang mirip, Pasal 30 ayat (1), berbicara tentang usaha pertahanan dan keamanan negara. Pasal 28 mengatur kemerdekaan berserikat, Pasal 31 pendidikan, Pasal 33 ayat (3) penguasaan kekayaan alam, dan Pasal 34 ayat (1) pemeliharaan fakir miskin.",
+     "l": 1,
+     "k": "UUD NRI Tahun 1945 Pasal 27 ayat (3)"
+    },
+    {
+     "q": "Tanggal 1 Juni ditetapkan sebagai Hari Lahir Pancasila karena pada tanggal itu ...",
+     "o": [
+      "sila pertama diubah menjadi Ketuhanan Yang Maha Esa",
+      "Soekarno menyampaikan pidato yang memperkenalkan istilah Pancasila dalam sidang BPUPKI",
+      "Panitia Sembilan menandatangani Piagam Jakarta",
+      "proklamasi kemerdekaan dibacakan di Pegangsaan Timur",
+      "PPKI mengesahkan UUD 1945 beserta Pembukaannya"
+     ],
+     "a": 1,
+     "e": "Dalam sidang pertama BPUPKI, pidato Soekarno pada 1 Juni 1945 memperkenalkan nama Pancasila sebagai dasar negara. Piagam Jakarta ditandatangani 22 Juni 1945, proklamasi terjadi 17 Agustus 1945, dan PPKI mengesahkan UUD sekaligus mengubah rumusan sila pertama pada 18 Agustus 1945. Pengecoh lainnya adalah peristiwa berbeda dalam rangkaian sejarah yang sama.",
+     "l": 1
+    },
+    {
+     "q": "Sikap yang paling mencerminkan nasionalisme dalam kehidupan sehari-hari seorang pegawai adalah ...",
+     "o": [
+      "mengikuti upacara hanya ketika diawasi atasan",
+      "menolak bekerja sama dengan pegawai dari daerah lain",
+      "mengutamakan produk dalam negeri dan bangga menggunakan bahasa Indonesia dalam forum resmi",
+      "menghindari semua produk dan budaya asing tanpa pertimbangan",
+      "menganggap budaya daerah sendiri paling unggul"
+     ],
+     "a": 2,
+     "e": "Nasionalisme yang sehat adalah cinta tanah air yang terbuka: bangga pada produk dan bahasa nasional tanpa memusuhi bangsa lain. Menolak rekan dari daerah lain dan menganggap budaya sendiri paling unggul adalah primordialisme atau etnosentrisme. Menolak semua hal asing adalah chauvinisme sempit, sedangkan ikut upacara karena diawasi tidak menunjukkan sikap yang tulus.",
+     "l": 1
+    },
+    {
+     "q": "Paham yang mengagungkan bangsa sendiri secara berlebihan dan merendahkan bangsa lain disebut ...",
+     "o": [
+      "patriotisme",
+      "pluralisme",
+      "nasionalisme Pancasila",
+      "chauvinisme",
+      "kosmopolitanisme"
+     ],
+     "a": 3,
+     "e": "Chauvinisme adalah nasionalisme sempit yang menganggap bangsa sendiri paling unggul dan memandang rendah bangsa lain. Patriotisme berarti semangat rela berkorban untuk tanah air. Kosmopolitanisme memandang diri sebagai warga dunia. Nasionalisme Pancasila adalah cinta tanah air yang tetap menghormati bangsa lain, dan pluralisme menerima keberagaman.",
+     "l": 1
+    },
+    {
+     "q": "Menurut UUD 1945, perubahan yang tidak dapat dilakukan terhadap UUD adalah perubahan mengenai ...",
+     "o": [
+      "susunan Badan Pemeriksa Keuangan",
+      "kewenangan Mahkamah Konstitusi",
+      "jumlah anggota DPR",
+      "bentuk Negara Kesatuan Republik Indonesia",
+      "masa jabatan Presiden"
+     ],
+     "a": 3,
+     "e": "Pasal 37 ayat (5) menegaskan khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Pasal lain, termasuk masa jabatan Presiden, kewenangan MK, dan BPK, secara prinsip dapat diubah melalui prosedur Pasal 37. Jumlah anggota DPR bahkan diatur dengan undang-undang, bukan dikunci oleh UUD.",
+     "l": 2,
+     "k": "UUD NRI Tahun 1945 Pasal 37 ayat (5)"
+    },
+    {
+     "q": "Presiden dan Wakil Presiden memegang jabatan selama lima tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama ...",
+     "o": [
+      "hanya untuk satu kali masa jabatan",
+      "tanpa batas selama dipilih rakyat",
+      "atas persetujuan MPR untuk dua kali masa jabatan",
+      "paling banyak tiga kali masa jabatan",
+      "setelah jeda satu periode tanpa batas"
+     ],
+     "a": 0,
+     "e": "Pasal 7 UUD 1945 hasil perubahan pertama membatasi masa jabatan: lima tahun dan dapat dipilih kembali dalam jabatan yang sama hanya untuk satu kali masa jabatan. Pembatasan ini lahir dari pengalaman sebelum reformasi ketika rumusan lama tidak tegas. Opsi lain tidak memiliki dasar dalam UUD.",
+     "l": 2,
+     "k": "UUD NRI Tahun 1945 Pasal 7"
+    },
+    {
+     "q": "Ketentuan anggaran pendidikan sekurang-kurangnya dua puluh persen dari APBN serta APBD diatur dalam ...",
+     "o": [
+      "Pasal 28C ayat (1) UUD 1945",
+      "Pasal 31 ayat (4) UUD 1945",
+      "Pasal 23 ayat (1) UUD 1945",
+      "Pasal 34 ayat (3) UUD 1945",
+      "Pasal 31 ayat (1) UUD 1945"
+     ],
+     "a": 1,
+     "e": "Pasal 31 ayat (4) mewajibkan negara memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD. Pasal 31 ayat (1) mengatur hak setiap warga negara mendapat pendidikan. Pasal 23 ayat (1) mengatur APBN secara umum, Pasal 28C ayat (1) hak mengembangkan diri, dan Pasal 34 ayat (3) tanggung jawab negara atas fasilitas kesehatan dan pelayanan umum.",
+     "l": 2,
+     "k": "UUD NRI Tahun 1945 Pasal 31 ayat (4)"
+    },
+    {
+     "q": "\"Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat.\" Ketentuan ini paling erat berkaitan dengan nilai Pancasila sila ...",
+     "o": [
+      "kedua, kemanusiaan yang adil dan beradab",
+      "ketiga, persatuan Indonesia",
+      "pertama, Ketuhanan Yang Maha Esa",
+      "kelima, keadilan sosial bagi seluruh rakyat Indonesia",
+      "keempat, kerakyatan yang dipimpin oleh hikmat kebijaksanaan"
+     ],
+     "a": 3,
+     "e": "Pasal 33 ayat (3) mengatur penguasaan sumber daya alam oleh negara demi kemakmuran rakyat, wujud nyata keadilan sosial dan demokrasi ekonomi (sila kelima). Sila keempat menyangkut demokrasi politik dan musyawarah, sila ketiga persatuan, sila kedua martabat manusia, dan sila pertama kehidupan beragama. Kata kunci \"kemakmuran rakyat\" mengarah ke sila kelima.",
+     "l": 2,
+     "k": "UUD NRI Tahun 1945 Pasal 33 ayat (3)"
+    },
+    {
+     "q": "Perhatikan pernyataan berikut. (1) Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara. (2) TNI dan Polri merupakan kekuatan utama dalam sistem pertahanan dan keamanan rakyat semesta. (3) Rakyat merupakan kekuatan utama, sedangkan TNI sebagai kekuatan pendukung. Pernyataan yang sesuai dengan Pasal 30 UUD 1945 adalah ...",
+     "o": [
+      "(1) saja",
+      "(1) dan (2) saja",
+      "(2) dan (3) saja",
+      "(1), (2), dan (3)",
+      "(1) dan (3) saja"
+     ],
+     "a": 1,
+     "e": "Pasal 30 ayat (1) memuat hak dan kewajiban warga negara dalam usaha pertahanan dan keamanan, sedangkan ayat (2) menyebut sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Polri sebagai kekuatan utama dan rakyat sebagai kekuatan pendukung. Pernyataan (3) membalik peran itu sehingga salah. Jadi yang benar hanya (1) dan (2).",
+     "l": 2,
+     "k": "UUD NRI Tahun 1945 Pasal 30 ayat (1) dan (2)"
+    },
+    {
+     "q": "Dalam rapat RT, warga berbeda pendapat tentang penggunaan kas untuk perbaikan jalan atau pos ronda. Ketua RT memberi kesempatan semua warga berbicara, lalu keputusan diambil bersama dengan mempertimbangkan kepentingan umum. Sikap ini terutama mengamalkan sila ...",
+     "o": [
+      "keempat",
+      "ketiga",
+      "kelima",
+      "kedua",
+      "pertama"
+     ],
+     "a": 0,
+     "e": "Musyawarah untuk mufakat, memberi kesempatan setiap orang menyampaikan pendapat, dan keputusan yang mengutamakan kepentingan bersama adalah butir pengamalan sila keempat (kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan). Sila kelima memang menyangkut keadilan sosial, tetapi inti kasus ini adalah cara mengambil keputusan, bukan pembagian hasil.",
+     "l": 2
+    },
+    {
+     "q": "Bendera Negara Sang Merah Putih, Bahasa Indonesia, Lambang Negara Garuda Pancasila, dan lagu kebangsaan Indonesia Raya diatur lebih lanjut dalam ...",
+     "o": [
+      "Undang-Undang Nomor 23 Tahun 2019",
+      "Undang-Undang Nomor 3 Tahun 2002",
+      "Undang-Undang Nomor 24 Tahun 2009",
+      "Undang-Undang Nomor 20 Tahun 2023",
+      "Undang-Undang Nomor 12 Tahun 2011"
+     ],
+     "a": 2,
+     "e": "UU Nomor 24 Tahun 2009 mengatur bendera, bahasa, dan lambang negara, serta lagu kebangsaan sebagai pelaksanaan Pasal 35 sampai 36C UUD 1945. UU 3/2002 mengatur pertahanan negara, UU 20/2023 aparatur sipil negara, UU 12/2011 pembentukan peraturan perundang-undangan, dan UU 23/2019 pengelolaan sumber daya nasional untuk pertahanan negara.",
+     "l": 2,
+     "k": "UU Nomor 24 Tahun 2009"
+    },
+    {
+     "q": "Manakah kalimat berikut yang penggunaan bahasanya paling sesuai dengan kaidah bahasa Indonesia baku untuk surat dinas?",
+     "o": [
+      "Sehubungan rapat koordinasi, kami undang Bapak hadir di aula kantor.",
+      "Sehubungan dengan rapat koordinasi, maka kami mengundang Bapak untuk hadir di aula kantor.",
+      "Berhubung karena rapat koordinasi, kami mengundang Bapak untuk hadir di aula kantor.",
+      "Sehubungan dengan rapat koordinasi, kami mengundang Bapak untuk hadir di aula kantor.",
+      "Dikarenakan oleh rapat koordinasi, kami mengundang Bapak agar supaya hadir di aula kantor."
+     ],
+     "a": 3,
+     "e": "Kalimat yang benar memakai pasangan \"sehubungan dengan\" dan tidak diikuti \"maka\" setelah anak kalimat. Kalimat lain mengandung kesalahan: \"berhubung karena\" dan \"agar supaya\" pleonastis, \"sehubungan dengan ..., maka\" memakai dua penghubung sekaligus, dan \"kami undang Bapak hadir\" terlalu ringkas dan tidak lazim dalam surat dinas.",
+     "l": 2
+    },
+    {
+     "q": "Penulisan berikut yang sesuai dengan Ejaan yang Disempurnakan (EYD) Edisi V adalah ...",
+     "o": [
+      "Rapat itu dihadiri oleh Gubernur jawa tengah.",
+      "Rapat itu dihadiri Oleh Gubernur Jawa Tengah.",
+      "Rapat itu dihadiri oleh Gubernur Jawa Tengah.",
+      "Rapat itu dihadiri oleh gubernur Jawa Tengah.",
+      "Rapat itu di hadiri oleh Gubernur Jawa Tengah."
+     ],
+     "a": 2,
+     "e": "Nama jabatan yang diikuti nama wilayah tertentu ditulis dengan huruf kapital (Gubernur Jawa Tengah), dan awalan di- pada kata kerja pasif ditulis serangkai (dihadiri). Nama geografi Jawa Tengah harus berhuruf kapital di setiap unsurnya. Kata depan \"oleh\" di tengah kalimat tidak dikapitalkan.",
+     "l": 2
+    },
+    {
+     "q": "Nilai dasar bela negara yang tercermin dari sikap seorang petugas yang tetap bertugas melayani korban banjir meskipun rumahnya sendiri terdampak adalah ...",
+     "o": [
+      "cinta tanah air dalam bentuk menjaga perbatasan",
+      "memiliki kemampuan awal bela negara secara fisik",
+      "rela berkorban untuk bangsa dan negara",
+      "setia pada Pancasila sebagai ideologi negara",
+      "sadar berbangsa dan bernegara"
+     ],
+     "a": 2,
+     "e": "Mendahulukan kepentingan masyarakat di atas kepentingan pribadi, waktu, dan harta adalah wujud nilai rela berkorban untuk bangsa dan negara. Nilai lain (cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, kemampuan awal bela negara) juga termasuk nilai dasar bela negara, tetapi tidak paling tepat menggambarkan pengorbanan dalam kasus ini.",
+     "l": 2,
+     "k": "UU Nomor 23 Tahun 2019 tentang PSDN"
+    },
+    {
+     "q": "Deklarasi Djuanda tahun 1957 penting bagi wawasan nusantara karena ...",
+     "o": [
+      "menetapkan batas laut teritorial tiga mil dari garis pantai setiap pulau",
+      "membentuk provinsi-provinsi pertama Republik Indonesia",
+      "menyatakan laut di antara dan di sekitar pulau-pulau Indonesia sebagai bagian wilayah yang utuh",
+      "mengakhiri konfrontasi dengan Malaysia",
+      "menggantikan Pancasila sebagai dasar kesatuan wilayah"
+     ],
+     "a": 2,
+     "e": "Deklarasi Djuanda (13 Desember 1957) menolak aturan kolonial yang mengukur laut teritorial tiga mil dari setiap pulau sehingga ada laut bebas di antara pulau. Indonesia menyatakan dirinya negara kepulauan yang utuh; prinsip ini kemudian diakui dalam UNCLOS 1982. Pengecoh pertama justru menyebut aturan lama yang ditolak, dan opsi lain tidak berhubungan.",
+     "l": 2
+    },
+    {
+     "q": "Seorang ASN menolak hadiah dari pemohon izin yang urusannya sedang ia proses, lalu melaporkannya sesuai aturan. Sikap ini paling tepat disebut wujud ...",
+     "o": [
+      "toleransi beragama",
+      "kemampuan awal bela negara",
+      "nasionalisme kedaerahan",
+      "integritas",
+      "loyalitas kepada atasan"
+     ],
+     "a": 3,
+     "e": "Integritas adalah keselarasan antara nilai, kata, dan perbuatan: jujur, tidak menerima gratifikasi, dan tetap taat aturan meskipun ada peluang mengambil keuntungan. Loyalitas kepada atasan tidak relevan karena tidak ada perintah atasan. Toleransi beragama dan kemampuan awal bela negara adalah konsep lain, dan nasionalisme kedaerahan tidak sesuai.",
+     "l": 2
+    },
+    {
+     "q": "Perhatikan pernyataan tentang Bhinneka Tunggal Ika: (1) berarti berbeda-beda tetapi tetap satu; (2) menuntut penyeragaman budaya daerah agar bangsa bersatu; (3) dicantumkan pada pita yang dicengkeram Garuda Pancasila; (4) disebut dalam Pasal 36A UUD 1945. Pernyataan yang benar adalah ...",
+     "o": [
+      "(1), (2), (3), dan (4)",
+      "(1) dan (2)",
+      "(2) dan (3)",
+      "(1), (2), dan (4)",
+      "(1), (3), dan (4)"
+     ],
+     "a": 4,
+     "e": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu, tertulis pada pita yang dicengkeram Garuda, dan dinyatakan dalam Pasal 36A UUD 1945. Pernyataan (2) keliru karena persatuan Indonesia tidak berarti keseragaman; keberagaman budaya justru dihormati (lihat juga Pasal 32). Semua opsi yang memuat (2) otomatis salah.",
+     "l": 3,
+     "k": "UUD NRI Tahun 1945 Pasal 36A"
+    },
+    {
+     "q": "Hak berikut termasuk hak asasi yang menurut Pasal 28I ayat (1) UUD 1945 tidak dapat dikurangi dalam keadaan apa pun, kecuali ...",
+     "o": [
+      "hak untuk berserikat dan berkumpul",
+      "hak untuk tidak dituntut atas dasar hukum yang berlaku surut",
+      "hak untuk hidup",
+      "hak untuk tidak disiksa",
+      "hak beragama"
+     ],
+     "a": 0,
+     "e": "Pasal 28I ayat (1) menyebut hak hidup, hak untuk tidak disiksa, hak kemerdekaan pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak diakui sebagai pribadi di hadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut. Hak berserikat dan berkumpul (Pasal 28E ayat (3)) dapat dibatasi dengan undang-undang menurut Pasal 28J ayat (2).",
+     "l": 3,
+     "k": "UUD NRI Tahun 1945 Pasal 28I ayat (1), Pasal 28J ayat (2)"
+    },
+    {
+     "q": "Dalam rumusan Piagam Jakarta, sila pertama memuat \"tujuh kata\" yang kemudian dihapus. Perubahan ini disepakati oleh ... pada tanggal ...",
+     "o": [
+      "BPUPKI; 1 Juni 1945",
+      "PPKI; 18 Agustus 1945",
+      "PPKI; 17 Agustus 1945",
+      "KNIP; 29 Agustus 1945",
+      "Panitia Sembilan; 22 Juni 1945"
+     ],
+     "a": 1,
+     "e": "Rumusan sila pertama dalam Piagam Jakarta (22 Juni 1945) dirumuskan oleh Panitia Sembilan. Demi persatuan, PPKI dalam sidang 18 Agustus 1945 menyepakati rumusan \"Ketuhanan Yang Maha Esa\" ketika mengesahkan UUD. Tanggal 1 Juni adalah pidato Soekarno di BPUPKI, 17 Agustus proklamasi, dan KNIP baru dibentuk setelah itu.",
+     "l": 3
+    },
+    {
+     "q": "Perhatikan kasus: sebuah akun media sosial menyebarkan ajakan memboikot warga suku tertentu dan menyebut mereka \"bukan bagian dari bangsa\". Ancaman ini paling tepat dikategorikan sebagai ancaman ... terhadap ...",
+     "o": [
+      "militer; kedaulatan wilayah",
+      "hibrida; perbatasan darat",
+      "nonmiliter; sistem ekonomi nasional",
+      "militer; keselamatan presiden",
+      "nonmiliter; persatuan dan kesatuan bangsa"
+     ],
+     "a": 4,
+     "e": "Ujaran kebencian berbasis SARA tidak menggunakan kekuatan bersenjata sehingga tergolong ancaman nonmiliter di bidang sosial budaya dan ideologi. Sasarannya adalah persatuan dan kesatuan bangsa yang dilindungi semangat Bhinneka Tunggal Ika dan sila ketiga. Opsi militer tidak tepat karena tidak ada agresi bersenjata, dan ekonomi atau perbatasan tidak menjadi sasaran.",
+     "l": 3
+    },
+    {
+     "q": "Undang-undang menetapkan bahwa Bahasa Indonesia wajib digunakan dalam dokumen resmi negara. Ketika sebuah instansi menamai gedung barunya, tindakan yang paling sesuai dengan semangat UU Nomor 24 Tahun 2009 adalah ...",
+     "o": [
+      "memakai nama bahasa asing dengan terjemahan kecil di bawahnya",
+      "memakai nama berbahasa Indonesia; bahasa daerah atau asing boleh menyertai bila diperlukan",
+      "menggunakan singkatan asing tanpa padanan Indonesia",
+      "membebaskan pemilihan bahasa sepenuhnya kepada kontraktor",
+      "memakai nama berbahasa Inggris agar terlihat modern"
+     ],
+     "a": 1,
+     "e": "UU 24/2009 mewajibkan Bahasa Indonesia untuk nama bangunan atau gedung milik pemerintah maupun swasta, dengan kemungkinan bahasa daerah atau asing digunakan sebagai pendamping bila bernilai sejarah, budaya, atau keagamaan. Pemakaian nama asing sebagai nama utama, singkatan asing, atau menyerahkannya kepada pihak lain bertentangan dengan semangat pengutamaan bahasa negara.",
+     "l": 3,
+     "k": "UU Nomor 24 Tahun 2009 (bahasa pada nama bangunan)"
+    },
+    {
+     "q": "Pasal 28J ayat (2) UUD 1945 menyatakan bahwa dalam menjalankan hak dan kebebasannya setiap orang wajib tunduk pada pembatasan yang ditetapkan dengan undang-undang. Implikasi yang paling tepat dari ketentuan ini adalah ...",
+     "o": [
+      "kebebasan berpendapat tetap sah dibatasi undang-undang demi menghormati hak orang lain, moral, keamanan, dan ketertiban umum",
+      "pemerintah boleh membatasi hak apa pun cukup dengan surat edaran",
+      "pembatasan hanya berlaku bagi warga negara asing",
+      "pembatasan hak hanya dapat dilakukan oleh putusan pengadilan adat",
+      "hak asasi manusia di Indonesia sepenuhnya mutlak sehingga tidak boleh dibatasi"
+     ],
+     "a": 0,
+     "e": "Pasal 28J ayat (2) menyeimbangkan hak dan kewajiban: pembatasan dibolehkan, tetapi harus dengan undang-undang dan untuk tujuan yang sah (hak orang lain, moral, nilai agama, keamanan, ketertiban umum). Karena itu HAM bukan mutlak tanpa batas, pembatasan tidak cukup dengan surat edaran, dan tidak hanya berlaku bagi orang asing.",
+     "l": 3,
+     "k": "UUD NRI Tahun 1945 Pasal 28J ayat (2)"
+    },
+    {
+     "q": "Seorang kepala daerah menerbitkan kebijakan yang hanya mengangkat pegawai dari suku mayoritas di daerahnya. Kebijakan ini paling bertentangan dengan ketentuan ...",
+     "o": [
+      "Pasal 36B UUD 1945 tentang lagu kebangsaan",
+      "Pasal 33 ayat (1) UUD 1945 tentang asas kekeluargaan dalam perekonomian",
+      "Pasal 22E UUD 1945 tentang pemilihan umum",
+      "Pasal 27 ayat (1) dan Pasal 28D ayat (3) UUD 1945 tentang persamaan kedudukan dan kesempatan dalam pemerintahan",
+      "Pasal 18 ayat (1) UUD 1945 tentang pembagian daerah provinsi"
+     ],
+     "a": 3,
+     "e": "Pasal 27 ayat (1) menjamin persamaan kedudukan di dalam hukum dan pemerintahan, dan Pasal 28D ayat (3) menjamin hak memperoleh kesempatan yang sama dalam pemerintahan. Rekrutmen berbasis suku melanggar keduanya serta semangat sila ketiga. Pasal 18 ayat (1), 33 ayat (1), 36B, dan 22E membahas hal lain.",
+     "l": 3,
+     "k": "UUD NRI Tahun 1945 Pasal 27 ayat (1), Pasal 28D ayat (3)"
+    },
+    {
+     "q": "Hubungan Pancasila sebagai dasar negara dengan UUD 1945 yang paling tepat adalah ...",
+     "o": [
+      "Pancasila dan UUD 1945 berdiri sendiri tanpa hubungan",
+      "Pancasila menjadi sumber dari segala sumber hukum negara, dan UUD 1945 menjabarkannya dalam pasal-pasal",
+      "Pancasila dapat diubah setiap lima tahun bersamaan dengan pemilu",
+      "Pancasila hanya pedoman moral pribadi yang tidak berkaitan dengan hukum",
+      "UUD 1945 lebih tinggi kedudukannya daripada Pancasila karena dibuat oleh MPR"
+     ],
+     "a": 1,
+     "e": "UU Nomor 12 Tahun 2011 menyebut Pancasila sebagai sumber segala sumber hukum negara; Pembukaan UUD memuat Pancasila, dan batang tubuh menjabarkannya. Karena itu Pancasila bukan sekadar moral pribadi dan tidak terpisah dari UUD. Pancasila juga bukan objek yang diubah setiap pemilu, dan menempatkan UUD lebih tinggi dari Pancasila keliru.",
+     "l": 3,
+     "k": "UU Nomor 12 Tahun 2011 Pasal 2"
+    },
+    {
+     "q": "Dalam kerangka \"sistem pertahanan semesta\", keterlibatan seorang guru yang menanamkan nilai cinta tanah air kepada murid-muridnya merupakan bela negara dalam bentuk ...",
+     "o": [
+      "fisik melalui wajib militer",
+      "fisik sebagai komponen utama pertahanan",
+      "nonfisik yang hanya boleh dilakukan anggota TNI",
+      "militer melalui komponen cadangan",
+      "nonfisik melalui pendidikan kewarganegaraan dan pengabdian sesuai profesi"
+     ],
+     "a": 4,
+     "e": "Bela negara tidak hanya mengangkat senjata. Pendidikan kewarganegaraan dan pengabdian sesuai profesi adalah bentuk bela negara nonfisik. Komponen utama pertahanan adalah TNI, komponen cadangan dan wajib militer berkaitan dengan pertahanan fisik, dan bela negara nonfisik justru dilakukan seluruh warga, bukan khusus TNI.",
+     "l": 3,
+     "k": "UU Nomor 3 Tahun 2002 Pasal 9"
+    },
+    {
+     "q": "Pasal 29 ayat (2) UUD 1945 menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya. Dalam konteks pelayanan publik, ASN yang menerapkan ketentuan ini akan ...",
+     "o": [
+      "meminta warga menunjukkan bukti ibadah sebelum dilayani",
+      "mendahulukan warga yang seagama dengannya",
+      "mengarahkan warga agar berpindah keyakinan demi kerukunan",
+      "menolak melayani pada hari raya agama lain",
+      "melayani semua warga dengan setara tanpa membedakan agama mereka"
+     ],
+     "a": 4,
+     "e": "Kemerdekaan beragama berarti negara dan aparaturnya menjamin setiap penduduk beribadah menurut agamanya, sehingga pelayanan harus setara dan tidak diskriminatif. Mendahulukan yang seagama, meminta bukti ibadah, atau mengajak berpindah keyakinan melanggar jaminan tersebut. Menolak melayani pada hari raya agama lain juga tidak berdasar.",
+     "l": 2,
+     "k": "UUD NRI Tahun 1945 Pasal 29 ayat (2)"
+    },
+    {
+     "q": "Menurut Pasal 26 ayat (1) UUD 1945, yang menjadi warga negara ialah ...",
+     "o": [
+      "semua orang yang lahir di wilayah Indonesia tanpa pengecualian",
+      "setiap penduduk yang tinggal di Indonesia lebih dari lima tahun",
+      "orang-orang bangsa Indonesia asli dan orang-orang bangsa lain yang disahkan dengan undang-undang sebagai warga negara",
+      "orang yang terdaftar sebagai pemilih dalam pemilu",
+      "hanya orang yang kedua orang tuanya warga negara Indonesia"
+     ],
+     "a": 2,
+     "e": "Pasal 26 ayat (1) merumuskan warga negara sebagai orang-orang bangsa Indonesia asli dan orang bangsa lain yang disahkan dengan undang-undang. Rincian asas kewarganegaraan diatur dalam UU Nomor 12 Tahun 2006. Lahir di Indonesia, lama tinggal, atau terdaftar sebagai pemilih bukan rumusan UUD, dan pengecoh \"kedua orang tua WNI\" terlalu sempit.",
+     "l": 1,
+     "k": "UUD NRI Tahun 1945 Pasal 26 ayat (1)"
+    }
+   ]
+  },
+  {
+   "id": "uid_cpns_tiu",
+   "title": "Tes Intelegensia Umum (TIU)",
+   "minutes": 9,
+   "summary": [
+    [
+     "Posisi TIU dalam SKD",
+     "TIU mengukur kemampuan verbal, numerik, dan figural. Seperti TWK, jawaban benar bernilai 5 dan salah atau kosong bernilai 0, sehingga semua soal sebaiknya diisi. TIU biasanya menjadi subtes yang paling menyita waktu karena memerlukan hitungan dan penalaran."
+    ],
+    [
+     "Analogi dan sinonim–antonim",
+     "Kemampuan verbal diuji melalui padanan kata, lawan kata, dan analogi. Untuk analogi, rumuskan hubungan pasangan pertama dalam satu kalimat (alat, tempat, sebab-akibat, bagian-keseluruhan), lalu uji setiap opsi dengan kalimat yang sama dan perhatikan urutannya."
+    ],
+    [
+     "Silogisme dan ingkaran",
+     "Silogisme menarik kesimpulan pasti dari premis. Pola sah: modus ponens, modus tollens, dan silogisme hipotetis; konversi dan inversi tidak sah. Ingkaran \"semua\" adalah \"ada yang tidak\", dan ingkaran \"jika p maka q\" adalah \"p dan tidak q\"."
+    ],
+    [
+     "Penalaran analitis",
+     "Soal susunan duduk, jadwal, dan peringkat diselesaikan dengan tabel atau sketsa. Mulailah dari syarat yang paling pasti (posisi tetap), lalu syarat yang paling membatasi, dan uji kemungkinan sisa."
+    ],
+    [
+     "Berhitung cepat",
+     "Ubah persen dan desimal menjadi pecahan (25% = 1/4, 0,125 = 1/8). Untuk akar kuadrat, gunakan angka satuan dan batas puluhan. Untuk sistem persamaan, gunakan substitusi atau eliminasi lalu cek ke persamaan awal."
+    ],
+    [
+     "Deret angka dan huruf",
+     "Periksa selisih, selisih tingkat dua, rasio, deret selang-seling, dan pola kuadrat atau faktorial. Untuk huruf, ubah menjadi nomor urut alfabet (E = 5, J = 10, O = 15, T = 20, Y = 25)."
+    ],
+    [
+     "Perbandingan dan soal cerita",
+     "Bedakan perbandingan senilai dan berbalik nilai. Diskon bertingkat dihitung berurutan, untung-rugi dihitung dari harga beli, kecepatan berlawanan arah dijumlahkan, dan soal kerja sama memakai laju per satuan waktu."
+    ],
+    [
+     "Figural",
+     "Soal figural menguji pola posisi, rotasi, jumlah sisi, warna, pencerminan, dan jaring-jaring kubus. Periksa setiap atribut secara terpisah; untuk pola berulang gunakan sisa pembagian."
+    ]
+   ],
+   "mustKnow": [
+    "TIU benar = 5, salah/kosong = 0; jangan biarkan soal kosong.",
+    "Analogi: rumuskan hubungan dalam satu kalimat dan jaga urutannya.",
+    "Modus tollens: p → q, ¬q, maka ¬p.",
+    "Ingkaran \"semua p\" = \"ada yang tidak p\"; ingkaran \"p → q\" = \"p ∧ ¬q\".",
+    "Perbandingan berbalik nilai: pekerja × hari tetap.",
+    "Diskon bertingkat tidak dijumlahkan; kalikan faktor sisa (0,75 × 0,9).",
+    "Untung dan rugi dihitung dari harga beli.",
+    "Berlawanan arah: kecepatan dijumlahkan; searah: kecepatan dikurangkan.",
+    "Deret selang-seling: hitung posisi suku yang ditanyakan.",
+    "Kubus: pada deretan empat persegi, sisi berselang satu saling berhadapan."
+   ],
+   "haps": [
+    {
+     "f": "Ingkaran \"Jika p maka q\"?",
+     "b": "\"p dan tidak q\". Bukan \"jika tidak p maka tidak q\".",
+     "hot": true
+    },
+    {
+     "f": "Diskon 25% lalu 10% = diskon total?",
+     "b": "1 − 0,75 × 0,9 = 0,325 → 32,5%, bukan 35%.",
+     "hot": true
+    },
+    {
+     "f": "Nomor urut huruf kunci?",
+     "b": "E = 5, J = 10, O = 15, T = 20, Y = 25."
+    },
+    {
+     "f": "Rumus rata-rata gabungan?",
+     "b": "Jumlah total nilai dibagi jumlah total data; hitung dulu jumlah, bukan rata-rata dari rata-rata."
+    },
+    {
+     "f": "Soal kerja sama (keran)?",
+     "b": "Jumlahkan laju per jam (1/a + 1/b − 1/c), lalu waktu = 1 : laju gabungan."
+    },
+    {
+     "f": "Akar kuadrat cepat?",
+     "b": "Lihat angka satuan (9 → 3 atau 7), tentukan puluhannya dari batas kuadrat, lalu cek."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Sinonim kata INSINUASI adalah ...",
+     "o": [
+      "kepastian",
+      "penjelasan",
+      "pujian",
+      "sindiran",
+      "tuduhan terang-terangan"
+     ],
+     "a": 3,
+     "e": "Insinuasi berarti tuduhan atau kritik yang disampaikan secara tersembunyi, tidak terang-terangan, sehingga padanan terdekatnya adalah sindiran. \"Tuduhan terang-terangan\" justru berlawanan karena insinuasi bersifat tidak langsung. Pujian, kepastian, dan penjelasan tidak memiliki makna menyindir. Dalam soal sinonim, ingat konteks pemakaian kata dalam kalimat untuk menebak maknanya.",
+     "l": 1
+    },
+    {
+     "q": "Antonim kata PROGRESIF adalah ...",
+     "o": [
+      "modern",
+      "dinamis",
+      "agresif",
+      "revolusioner",
+      "konservatif"
+     ],
+     "a": 4,
+     "e": "Progresif berarti berhaluan ke arah kemajuan atau menghendaki perubahan. Lawan katanya adalah konservatif, yaitu cenderung mempertahankan keadaan atau tradisi yang berlaku. Revolusioner, dinamis, dan modern justru searah maknanya dengan progresif, sedangkan agresif berarti bersifat menyerang dan tidak berlawanan makna dengan progresif.",
+     "l": 1
+    },
+    {
+     "q": "DOKTER : STETOSKOP = ...",
+     "o": [
+      "GURU : SEKOLAH",
+      "PETANI : CANGKUL",
+      "PENJAHIT : KAIN",
+      "PETANI : SAWAH",
+      "PASIEN : OBAT"
+     ],
+     "a": 1,
+     "e": "Hubungannya adalah profesi dengan alat kerja yang dipakainya: dokter memakai stetoskop, petani memakai cangkul. Sawah dan sekolah adalah tempat kerja, bukan alat. Pasien dan obat bukan pasangan profesi-alat. Kain adalah bahan yang diolah penjahit, sedangkan alat penjahit adalah jarum atau mesin jahit. Rumuskan hubungan dalam satu kalimat sebelum melihat opsi.",
+     "l": 1
+    },
+    {
+     "q": "AIR : HAUS = ...",
+     "o": [
+      "BUKU : PINTAR",
+      "PAYUNG : HUJAN",
+      "PANAS : KERINGAT",
+      "MAKANAN : LAPAR",
+      "LAMPU : TERANG"
+     ],
+     "a": 3,
+     "e": "Air menghilangkan rasa haus; pasangan yang setara adalah makanan menghilangkan rasa lapar. Panas menyebabkan keringat dan lampu menghasilkan terang, keduanya hubungan sebab-akibat atau menghasilkan, bukan menghilangkan. Payung melindungi dari hujan tetapi tidak menghilangkannya, dan buku tidak secara langsung menghilangkan sesuatu. Kalimat uji: \"X menghilangkan Y\".",
+     "l": 1
+    },
+    {
+     "q": "KEMARAU PANJANG : KEKERINGAN = ...",
+     "o": [
+      "SUNGAI : AIR",
+      "AWAN : LANGIT",
+      "BANJIR : HUJAN DERAS",
+      "PANAS : MATAHARI",
+      "HUJAN DERAS : BANJIR"
+     ],
+     "a": 4,
+     "e": "Kemarau panjang menyebabkan kekeringan, jadi hubungannya sebab lalu akibat dengan urutan sebab di depan. Hujan deras menyebabkan banjir dengan urutan yang sama. \"Banjir : hujan deras\" memakai urutan terbalik (akibat : sebab), dan \"panas : matahari\" juga terbalik karena mataharilah sumber panas. Sungai-air dan awan-langit adalah hubungan tempat.",
+     "l": 2
+    },
+    {
+     "q": "Semua pegawai yang lulus pelatihan dasar mendapat sertifikat. Dimas tidak mendapat sertifikat. Kesimpulan yang tepat adalah ...",
+     "o": [
+      "Sebagian pegawai tidak mendapat sertifikat",
+      "Dimas lulus pelatihan dasar",
+      "Dimas tidak lulus pelatihan dasar",
+      "Dimas akan mendapat sertifikat tahun depan",
+      "Dimas belum menjadi pegawai"
+     ],
+     "a": 2,
+     "e": "Bentuknya: jika lulus maka mendapat sertifikat; Dimas tidak mendapat sertifikat, sehingga Dimas tidak lulus (modus tollens). Kita tidak tahu apakah Dimas pegawai atau bukan, jadi opsi \"belum menjadi pegawai\" tidak pasti. Opsi tentang tahun depan dan sebagian pegawai tidak didukung premis, dan \"Dimas lulus\" bertentangan dengan premis.",
+     "l": 1
+    },
+    {
+     "q": "Jika hujan turun, jalan menjadi licin. Jika jalan licin, banyak kendaraan tergelincir. Kesimpulan yang sah adalah ...",
+     "o": [
+      "Jika tidak hujan, tidak ada kendaraan tergelincir",
+      "Jika banyak kendaraan tergelincir, pasti hujan turun",
+      "Hujan turun dan jalan tidak licin",
+      "Jalan licin hanya karena hujan",
+      "Jika hujan turun, banyak kendaraan tergelincir"
+     ],
+     "a": 4,
+     "e": "Dua implikasi berantai p → q dan q → r menghasilkan p → r (silogisme hipotetis): jika hujan, banyak kendaraan tergelincir. Opsi \"jika tidak hujan, tidak ada yang tergelincir\" adalah inversi dan \"jika tergelincir pasti hujan\" adalah konversi, keduanya tidak sah. Premis tidak menyatakan hujan sebagai satu-satunya penyebab licin, dan opsi terakhir bertentangan dengan premis.",
+     "l": 2
+    },
+    {
+     "q": "Sebagian peserta seleksi adalah lulusan S1. Semua lulusan S1 boleh mendaftar formasi analis. Kesimpulan yang tepat adalah ...",
+     "o": [
+      "Sebagian peserta seleksi boleh mendaftar formasi analis",
+      "Semua peserta seleksi boleh mendaftar formasi analis",
+      "Sebagian peserta seleksi bukan lulusan S1",
+      "Tidak ada peserta seleksi yang boleh mendaftar formasi analis",
+      "Semua yang mendaftar formasi analis adalah peserta seleksi"
+     ],
+     "a": 0,
+     "e": "Peserta yang termasuk lulusan S1 pasti boleh mendaftar formasi analis, sehingga sebagian peserta boleh mendaftar. Kata \"semua\" terlalu luas karena hanya sebagian peserta yang lulusan S1. \"Sebagian bukan lulusan S1\" memang mungkin, tetapi tidak dapat dipastikan dari premis \"sebagian\". Opsi lain membalik hubungan atau bertentangan dengan premis.",
+     "l": 2
+    },
+    {
+     "q": "Tidak ada pegawai yang malas mendapat tunjangan kinerja penuh. Sebagian pegawai bagian umum malas. Kesimpulan yang tepat adalah ...",
+     "o": [
+      "Tidak ada pegawai bagian umum yang rajin",
+      "Sebagian pegawai bagian umum tidak mendapat tunjangan kinerja penuh",
+      "Semua pegawai bagian umum tidak mendapat tunjangan kinerja penuh",
+      "Sebagian pegawai bagian umum mendapat tunjangan kinerja penuh",
+      "Semua pegawai yang rajin mendapat tunjangan kinerja penuh"
+     ],
+     "a": 1,
+     "e": "Pegawai malas tidak mendapat tunjangan penuh; sebagian pegawai bagian umum malas, sehingga sebagian pegawai bagian umum itu pasti tidak mendapat tunjangan penuh. \"Semua\" terlalu luas. Pegawai bagian umum yang tidak malas mungkin mendapat tunjangan penuh, tetapi hal itu tidak dapat dipastikan. Premis tidak membahas pegawai rajin, sehingga dua opsi lain tidak sah.",
+     "l": 3
+    },
+    {
+     "q": "Ingkaran dari pernyataan \"Semua berkas pelamar sudah diverifikasi\" adalah ...",
+     "o": [
+      "Tidak ada berkas pelamar yang diverifikasi",
+      "Berkas pelamar tidak perlu diverifikasi",
+      "Ada berkas pelamar yang belum diverifikasi",
+      "Semua berkas pelamar belum diverifikasi",
+      "Sebagian berkas pelamar sudah diverifikasi"
+     ],
+     "a": 2,
+     "e": "Ingkaran dari \"semua p\" adalah \"ada (sekurang-kurangnya satu) yang tidak p\". Jadi cukup satu berkas yang belum diverifikasi untuk membuat pernyataan awal salah. \"Semua belum\" dan \"tidak ada yang diverifikasi\" terlalu kuat karena itu bukan sekadar kebalikan logis. \"Sebagian sudah\" tidak bertentangan dengan pernyataan awal, dan opsi terakhir mengubah topik.",
+     "l": 1
+    },
+    {
+     "q": "Ingkaran dari pernyataan \"Jika Rani lulus SKD, maka Rani mengikuti SKB\" adalah ...",
+     "o": [
+      "Jika Rani tidak lulus SKD, maka Rani tidak mengikuti SKB",
+      "Rani tidak lulus SKD dan Rani mengikuti SKB",
+      "Rani lulus SKD dan Rani tidak mengikuti SKB",
+      "Jika Rani mengikuti SKB, maka Rani lulus SKD",
+      "Rani tidak lulus SKD atau Rani tidak mengikuti SKB"
+     ],
+     "a": 2,
+     "e": "Ingkaran implikasi p → q adalah p ∧ ¬q: syaratnya terpenuhi, tetapi akibatnya tidak terjadi. Jadi \"Rani lulus SKD dan tidak mengikuti SKB\". Inversi (jika tidak p maka tidak q) dan konversi (jika q maka p) bukan ingkaran. Opsi \"tidak lulus dan mengikuti\" salah susunan, dan \"tidak lulus atau tidak mengikuti\" adalah ingkaran dari konjungsi, bukan implikasi.",
+     "l": 3
+    },
+    {
+     "q": "Lima pegawai P, Q, R, S, dan T duduk berjajar di kursi bernomor 1 sampai 5 dari kiri ke kanan. T duduk di kursi 1, R di kursi 5, Q duduk tepat di sebelah kanan P, dan S tidak bersebelahan dengan R. Siapa yang duduk di kursi 3?",
+     "o": [
+      "R",
+      "Q",
+      "P",
+      "S",
+      "T"
+     ],
+     "a": 2,
+     "e": "Kursi 2, 3, dan 4 diisi P, Q, dan S. Karena S tidak boleh bersebelahan dengan R (kursi 5), S tidak di kursi 4. Pasangan P–Q harus berurutan, jadi kemungkinannya P2–Q3 (sisa S4, dilarang) atau P3–Q4 (sisa S2, sah). Susunannya T, S, P, Q, R, sehingga kursi 3 ditempati P.",
+     "l": 3
+    },
+    {
+     "q": "Lima divisi (Keuangan, Umum, Hukum, Perencanaan, SDM) masing-masing rapat satu kali pada Senin sampai Jumat, satu divisi per hari. Perencanaan rapat hari Rabu. SDM tidak rapat pada Senin maupun Jumat. Umum rapat tepat sehari setelah Keuangan. Hukum rapat sebelum Keuangan. Divisi yang rapat hari Selasa adalah ...",
+     "o": [
+      "SDM",
+      "Hukum",
+      "Perencanaan",
+      "Umum",
+      "Keuangan"
+     ],
+     "a": 0,
+     "e": "Rabu sudah untuk Perencanaan, sehingga pasangan Keuangan–Umum hanya bisa Senin–Selasa atau Kamis–Jumat. Hukum harus sebelum Keuangan, jadi Keuangan tidak mungkin Senin; maka Keuangan Kamis dan Umum Jumat. Senin dan Selasa untuk Hukum dan SDM; SDM tidak boleh Senin, sehingga SDM hari Selasa dan Hukum hari Senin.",
+     "l": 3
+    },
+    {
+     "q": "Jika Dina ikut lomba, Eko tidak ikut. Fajar ikut hanya jika Eko ikut. Diketahui Dina ikut lomba. Pernyataan yang pasti benar adalah ...",
+     "o": [
+      "Fajar tidak ikut lomba",
+      "Eko ikut lomba",
+      "Dina tidak ikut lomba",
+      "Fajar ikut lomba",
+      "Eko dan Fajar sama-sama ikut"
+     ],
+     "a": 0,
+     "e": "Dina ikut, sehingga Eko tidak ikut. \"Fajar ikut hanya jika Eko ikut\" berarti Fajar ikut → Eko ikut. Karena Eko tidak ikut, dengan modus tollens Fajar tidak ikut. Opsi lain bertentangan dengan rantai penalaran ini, sedangkan \"Dina tidak ikut\" bertentangan dengan fakta yang diberikan.",
+     "l": 3
+    },
+    {
+     "q": "Hasil dari 25% × 480 + 3/4 × 120 adalah ...",
+     "o": [
+      "220",
+      "230",
+      "200",
+      "210",
+      "190"
+     ],
+     "a": 3,
+     "e": "25% dari 480 sama dengan 480 : 4 = 120. Tiga perempat dari 120 sama dengan 120 : 4 × 3 = 90. Jumlahnya 120 + 90 = 210. Ubah persen menjadi pecahan sederhana (25% = 1/4) agar perhitungan cepat tanpa kalkulator. Opsi lain muncul dari salah hitung salah satu suku, misalnya menghitung 3/4 × 120 sebagai 80 atau 100.",
+     "l": 1
+    },
+    {
+     "q": "Nilai dari √1.369 adalah ...",
+     "o": [
+      "33",
+      "39",
+      "43",
+      "37",
+      "47"
+     ],
+     "a": 3,
+     "e": "Angka satuan 9 menunjukkan akar berakhiran 3 atau 7. Karena 30² = 900 dan 40² = 1.600, akarnya di antara 30 dan 40, yaitu 33 atau 37. Periksa: 37² = 1.369 dan 33² = 1.089. Jadi √1.369 = 37. Teknik angka satuan dan batas puluhan ini mempercepat soal akar kuadrat tanpa perhitungan panjang.",
+     "l": 2
+    },
+    {
+     "q": "Jika 3x − 2y = 12 dan x + y = 9, maka nilai x · y adalah ...",
+     "o": [
+      "18",
+      "24",
+      "12",
+      "20",
+      "15"
+     ],
+     "a": 0,
+     "e": "Dari x + y = 9 diperoleh x = 9 − y. Substitusi: 3(9 − y) − 2y = 12, sehingga 27 − 5y = 12, 5y = 15, y = 3, dan x = 6. Periksa: 3 · 6 − 2 · 3 = 12 dan 6 + 3 = 9, benar. Maka x · y = 6 · 3 = 18. Pengecoh 15 dan 24 muncul jika salah tanda saat substitusi.",
+     "l": 2
+    },
+    {
+     "q": "Bilangan berikutnya dari deret 3, 7, 15, 31, 63, ... adalah ...",
+     "o": [
+      "125",
+      "95",
+      "127",
+      "131",
+      "126"
+     ],
+     "a": 2,
+     "e": "Setiap suku diperoleh dengan mengalikan suku sebelumnya dengan 2 lalu menambah 1: 3 × 2 + 1 = 7, 7 × 2 + 1 = 15, dan seterusnya, sehingga 63 × 2 + 1 = 127. Bisa juga dilihat dari selisihnya yang berlipat dua (4, 8, 16, 32, lalu 64). Angka 95 muncul jika selisih dianggap tetap 32, dan 126 jika lupa menambah 1.",
+     "l": 1
+    },
+    {
+     "q": "Bilangan berikutnya dari deret 4, 9, 8, 13, 16, 17, 32, ... adalah ...",
+     "o": [
+      "36",
+      "64",
+      "23",
+      "21",
+      "19"
+     ],
+     "a": 3,
+     "e": "Ini deret selang-seling. Suku ganjil: 4, 8, 16, 32 (dikali 2). Suku genap: 9, 13, 17 (ditambah 4). Suku berikutnya adalah suku ke-8, yaitu suku genap, sehingga 17 + 4 = 21. Angka 64 adalah suku ganjil berikutnya (suku ke-9), jebakan bagi yang tidak menghitung posisi. Hitung posisi suku sebelum menjawab.",
+     "l": 3
+    },
+    {
+     "q": "Bilangan berikutnya dari deret 1, 2, 6, 24, 120, ... adalah ...",
+     "o": [
+      "720",
+      "600",
+      "144",
+      "840",
+      "240"
+     ],
+     "a": 0,
+     "e": "Polanya adalah pengali yang bertambah: ×2, ×3, ×4, ×5, sehingga suku berikutnya 120 × 6 = 720. Deret ini adalah faktorial (1!, 2!, 3!, 4!, 5!, 6!). Angka 600 muncul jika pengali dianggap tetap 5, 240 jika dikali 2, dan 840 jika dikali 7. Selalu cek perbandingan antarsuku ketika bilangan naik sangat cepat.",
+     "l": 1
+    },
+    {
+     "q": "Huruf berikutnya dari deret A, C, F, J, O, ... adalah ...",
+     "o": [
+      "S",
+      "U",
+      "T",
+      "P",
+      "V"
+     ],
+     "a": 1,
+     "e": "Ubah huruf menjadi nomor urut alfabet: A = 1, C = 3, F = 6, J = 10, O = 15. Selisihnya +2, +3, +4, +5, sehingga berikutnya +6 menjadi 21, yaitu huruf U. Huruf T (20) dan V (22) muncul jika selisih dihitung meleset satu. Hafalkan posisi huruf kunci (E = 5, J = 10, O = 15, T = 20, Y = 25) agar cepat.",
+     "l": 2
+    },
+    {
+     "q": "Perbandingan uang Ani dan Budi adalah 3 : 5. Jika selisih uang mereka Rp60.000, jumlah uang keduanya adalah ...",
+     "o": [
+      "Rp240.000",
+      "Rp150.000",
+      "Rp300.000",
+      "Rp200.000",
+      "Rp180.000"
+     ],
+     "a": 0,
+     "e": "Selisih bagian adalah 5 − 3 = 2 bagian, setara Rp60.000, sehingga 1 bagian = Rp30.000. Jumlah uang 3 + 5 = 8 bagian = 8 × Rp30.000 = Rp240.000 (Ani Rp90.000, Budi Rp150.000). Rp150.000 adalah uang Budi saja, sedangkan Rp180.000 dan Rp300.000 muncul jika selisih dianggap 1 bagian atau salah mengalikan.",
+     "l": 2
+    },
+    {
+     "q": "Sebuah pekerjaan dapat diselesaikan 12 pekerja dalam 15 hari. Agar selesai dalam 10 hari, banyak pekerja tambahan yang diperlukan adalah ...",
+     "o": [
+      "4 orang",
+      "18 orang",
+      "8 orang",
+      "6 orang",
+      "3 orang"
+     ],
+     "a": 3,
+     "e": "Ini perbandingan berbalik nilai: jumlah pekerja × hari tetap. Total pekerjaan 12 × 15 = 180 hari-orang. Untuk 10 hari diperlukan 180 : 10 = 18 pekerja. Tambahan pekerja = 18 − 12 = 6 orang. Jawaban 18 adalah jumlah total pekerja, bukan tambahannya; baca pertanyaan sampai akhir. Angka 8 muncul jika dihitung sebagai perbandingan senilai.",
+     "l": 2
+    },
+    {
+     "q": "Mobil A berangkat dari kota P pukul 07.00 dengan kecepatan 60 km/jam menuju kota Q. Pada saat yang sama mobil B berangkat dari Q menuju P dengan kecepatan 80 km/jam. Jarak P–Q 280 km. Kedua mobil berpapasan pukul ...",
+     "o": [
+      "10.00",
+      "08.00",
+      "09.30",
+      "08.30",
+      "09.00"
+     ],
+     "a": 4,
+     "e": "Dua kendaraan bergerak berlawanan arah sehingga kecepatan dijumlahkan: 60 + 80 = 140 km/jam. Waktu berpapasan = 280 : 140 = 2 jam setelah berangkat, yaitu pukul 09.00. Saat itu mobil A telah menempuh 120 km dan mobil B 160 km, jumlahnya 280 km. Pengecoh 10.00 muncul jika kecepatan dikurangkan atau dirata-rata keliru.",
+     "l": 1
+    },
+    {
+     "q": "Sebuah tas seharga Rp400.000 mendapat diskon 25%, lalu diskon tambahan 10% dari harga setelah diskon pertama. Harga yang dibayar adalah ...",
+     "o": [
+      "Rp250.000",
+      "Rp260.000",
+      "Rp280.000",
+      "Rp270.000",
+      "Rp300.000"
+     ],
+     "a": 3,
+     "e": "Diskon bertingkat dihitung berurutan, bukan dijumlahkan. Setelah diskon 25%: 400.000 × 0,75 = 300.000. Diskon 10% berikutnya: 300.000 × 0,9 = 270.000. Jika diskon dijumlahkan menjadi 35%, hasilnya Rp260.000, jebakan yang paling sering. Rp300.000 adalah harga setelah diskon pertama saja.",
+     "l": 2
+    },
+    {
+     "q": "Rata-rata nilai 8 peserta adalah 75. Setelah satu peserta baru bergabung, rata-ratanya menjadi 76. Nilai peserta baru tersebut adalah ...",
+     "o": [
+      "80",
+      "84",
+      "85",
+      "83",
+      "76"
+     ],
+     "a": 1,
+     "e": "Jumlah nilai awal 8 × 75 = 600. Jumlah nilai baru 9 × 76 = 684. Nilai peserta baru = 684 − 600 = 84. Cara cepat: peserta baru harus menaikkan rata-rata 9 orang sebesar 1 poin, jadi nilainya 76 + 8 × 1 = 84. Pengecoh 76 adalah rata-rata baru, bukan nilai peserta baru.",
+     "l": 2
+    },
+    {
+     "q": "Keran A dapat mengisi penuh sebuah bak dalam 6 jam dan keran B dalam 4 jam, sedangkan saluran C dapat mengosongkan bak penuh dalam 12 jam. Jika bak kosong dan ketiganya dibuka bersamaan, bak akan penuh dalam ...",
+     "o": [
+      "4 jam",
+      "2 jam",
+      "3 jam",
+      "2,4 jam",
+      "1,5 jam"
+     ],
+     "a": 2,
+     "e": "Laju per jam: A mengisi 1/6, B mengisi 1/4, C mengosongkan 1/12. Laju gabungan 2/12 + 3/12 − 1/12 = 4/12 = 1/3 bak per jam, sehingga bak penuh dalam 3 jam. Jawaban 2,4 jam muncul jika saluran C diabaikan (A dan B saja), dan 2 jam jika laju C dijumlahkan, bukan dikurangkan.",
+     "l": 3
+    },
+    {
+     "q": "Perbandingan peserta laki-laki dan perempuan dalam sebuah kelas pelatihan adalah 4 : 5. Setelah 6 peserta laki-laki bergabung, perbandingannya menjadi 1 : 1. Banyak peserta mula-mula adalah ...",
+     "o": [
+      "60 orang",
+      "54 orang",
+      "63 orang",
+      "45 orang",
+      "36 orang"
+     ],
+     "a": 1,
+     "e": "Misalkan laki-laki 4k dan perempuan 5k. Setelah tambahan, 4k + 6 = 5k sehingga k = 6. Peserta mula-mula 4k + 5k = 9k = 54 orang (24 laki-laki dan 30 perempuan). Periksa: 24 + 6 = 30, sama dengan perempuan. Jawaban 60 adalah jumlah setelah penambahan, jebakan bagi yang tidak membaca kata \"mula-mula\".",
+     "l": 3
+    },
+    {
+     "q": "Seorang pedagang menjual barang seharga Rp360.000 dan memperoleh untung 20% dari harga beli. Jika ia ingin untung 35% dari harga beli, harga jualnya harus ...",
+     "o": [
+      "Rp414.000",
+      "Rp375.000",
+      "Rp486.000",
+      "Rp396.000",
+      "Rp405.000"
+     ],
+     "a": 4,
+     "e": "Harga jual = 120% harga beli, sehingga harga beli = 360.000 : 1,2 = 300.000. Untuk untung 35%, harga jual = 300.000 × 1,35 = 405.000. Jebakan Rp414.000 muncul jika 15% ditambahkan pada harga jual lama (360.000 × 1,15), dan Rp486.000 jika 35% dihitung dari harga jual lama. Untung selalu dihitung dari harga beli.",
+     "l": 3
+    },
+    {
+     "q": "Pada sebuah pola gambar, sebuah persegi memuat satu titik hitam. Pada gambar 1 titik berada di pojok kiri atas, gambar 2 di pojok kanan atas, gambar 3 di pojok kanan bawah, gambar 4 di pojok kiri bawah. Jika pola berlanjut, titik pada gambar 6 berada di ...",
+     "o": [
+      "tengah persegi",
+      "pojok kanan atas",
+      "pojok kanan bawah",
+      "pojok kiri bawah",
+      "pojok kiri atas"
+     ],
+     "a": 1,
+     "e": "Titik berpindah satu pojok searah jarum jam pada setiap gambar dan kembali ke posisi awal setiap 4 gambar. Gambar 5 sama dengan gambar 1 (kiri atas), gambar 6 sama dengan gambar 2 (kanan atas). Cara cepat: 6 dibagi 4 bersisa 2, maka posisinya sama dengan gambar 2. Pola berulang seperti ini sangat sering muncul dalam soal figural.",
+     "l": 1
+    },
+    {
+     "q": "Sebuah anak panah mula-mula menunjuk ke atas (utara). Pada setiap langkah anak panah diputar 45° searah jarum jam. Setelah 7 langkah, anak panah menunjuk ke arah ...",
+     "o": [
+      "utara (atas)",
+      "timur laut (kanan atas)",
+      "barat laut (kiri atas)",
+      "barat (kiri)",
+      "barat daya (kiri bawah)"
+     ],
+     "a": 2,
+     "e": "Tujuh langkah berarti perputaran 7 × 45° = 315° searah jarum jam dari utara. Putaran 315° searah jarum jam sama dengan 45° berlawanan arah jarum jam, sehingga anak panah menunjuk barat laut. Urutan arahnya: timur laut, timur, tenggara, selatan, barat daya, barat, barat laut. Pengecoh timur laut muncul jika arah putaran tertukar.",
+     "l": 2
+    },
+    {
+     "q": "Rangkaian gambar: segitiga hitam, persegi putih, segilima hitam, segienam putih. Gambar berikutnya adalah ...",
+     "o": [
+      "segitujuh putih",
+      "segitujuh hitam",
+      "segidelapan hitam",
+      "segidelapan putih",
+      "segienam hitam"
+     ],
+     "a": 1,
+     "e": "Ada dua aturan sekaligus. Banyak sisi bertambah satu (3, 4, 5, 6, lalu 7) dan warna berselang-seling hitam–putih, dimulai dari hitam. Gambar kelima berada pada posisi ganjil sehingga berwarna hitam. Jadi jawabannya segitujuh hitam. Dalam soal figural, periksa setiap atribut (bentuk, warna, jumlah, posisi, rotasi) secara terpisah.",
+     "l": 2
+    },
+    {
+     "q": "Sebuah jaring-jaring kubus terdiri atas empat persegi berderet mendatar bernomor 2, 3, 4, 5 dari kiri ke kanan, persegi 1 menempel di atas persegi 3, dan persegi 6 menempel di bawah persegi 3. Jika dirakit menjadi kubus, sisi yang berhadapan dengan sisi 3 adalah ...",
+     "o": [
+      "sisi 5",
+      "sisi 6",
+      "sisi 4",
+      "sisi 1",
+      "sisi 2"
+     ],
+     "a": 0,
+     "e": "Pada deretan empat persegi yang melingkar membentuk sisi samping kubus, sisi yang berjarak satu persegi (berselang satu) saling berhadapan: 2 berhadapan dengan 4, dan 3 berhadapan dengan 5. Persegi 1 dan 6 yang menempel di atas dan bawah persegi yang sama menjadi tutup dan alas, sehingga 1 berhadapan dengan 6. Sisi 1, 2, 4, dan 6 bersebelahan dengan sisi 3.",
+     "l": 3
+    },
+    {
+     "q": "Sebuah matriks gambar 3 × 3: baris pertama berisi 1, 2, dan 3 lingkaran; baris kedua 2, 3, dan 4 segitiga; baris ketiga 3 persegi, 4 persegi, dan satu kotak kosong. Isi kotak kosong yang tepat adalah ...",
+     "o": [
+      "5 segitiga",
+      "4 persegi",
+      "6 persegi",
+      "3 lingkaran",
+      "5 persegi"
+     ],
+     "a": 4,
+     "e": "Pada setiap baris bentuknya sama dan jumlahnya bertambah satu dari kiri ke kanan; setiap baris juga dimulai satu lebih banyak daripada baris sebelumnya. Baris ketiga berbentuk persegi dengan jumlah 3, 4, lalu 5. Bentuk segitiga dan lingkaran tidak cocok dengan baris ketiga, sedangkan 4 dan 6 persegi melanggar pola penambahan.",
+     "l": 1
+    }
+   ]
+  },
+  {
+   "id": "uid_cpns_tkp",
+   "title": "Tes Karakteristik Pribadi (TKP)",
+   "minutes": 8,
+   "summary": [
+    [
+     "Ciri khas TKP",
+     "TKP tidak memiliki jawaban salah mutlak: setiap opsi diberi skor 1 sampai 5, dan opsi yang paling sesuai dengan karakter ASN ideal mendapat skor 5. Tidak ada skor 0, sehingga semua soal harus dijawab. Di aplikasi ini, opsi dengan skor tertinggi ditandai sebagai jawaban benar."
+    ],
+    [
+     "Aspek yang diukur",
+     "Kisi-kisi TKP mencakup pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi dan komunikasi, profesionalisme, dan anti radikalisme. Setiap aspek diuji melalui soal situasi kerja."
+    ],
+    [
+     "Pelayanan publik",
+     "Jawaban terbaik ramah, proaktif, adil, sesuai prosedur, dan memberi solusi. Hindari opsi yang menolak, menunda, melempar tanggung jawab, atau membeda-bedakan warga."
+    ],
+    [
+     "Jejaring kerja",
+     "ASN yang baik membangun komunikasi, menerima keputusan bersama, menyelesaikan hambatan melalui dialog, dan menyepakati peran sejak awal dalam kerja sama multipihak."
+    ],
+    [
+     "Sosial budaya",
+     "Hormati adat dan keberagaman, adaptasi tanpa melanggar aturan, libatkan tokoh masyarakat, dan ingatkan perilaku diskriminatif secara santun."
+    ],
+    [
+     "TIK",
+     "Adaptif terhadap teknologi baru, verifikasi informasi sebelum membagikan, jaga kerahasiaan akun, lindungi data pribadi, dan manfaatkan teknologi untuk efisiensi."
+    ],
+    [
+     "Profesionalisme",
+     "Kelola prioritas, akui dan perbaiki kesalahan, terus belajar, dan tolak perintah yang melanggar hukum dengan sopan sambil menawarkan solusi sah."
+    ],
+    [
+     "Anti radikalisme",
+     "Setia pada Pancasila, menolak kekerasan dan intoleransi, mendeteksi dan melaporkan indikasi radikalisme melalui saluran resmi, serta menyebarkan narasi yang menyejukkan."
+    ]
+   ],
+   "mustKnow": [
+    "TKP: skor 1–5 per opsi, tidak ada skor 0; jangan biarkan soal kosong.",
+    "Enam aspek: pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, anti radikalisme.",
+    "Opsi terbaik biasanya proaktif, solutif, sesuai aturan, dan mengutamakan kepentingan umum.",
+    "Hindari opsi pasif (diam, menunggu), agresif (membalas, mempermalukan), atau melanggar aturan.",
+    "Gratifikasi ditolak dengan sopan dan dilaporkan sesuai ketentuan.",
+    "Perintah atasan yang melanggar hukum ditolak dengan sopan dan diberi alternatif yang sah.",
+    "Informasi diverifikasi ke sumber resmi sebelum dibagikan.",
+    "Akun dan kata sandi tidak boleh dipinjamkan.",
+    "Masalah dengan rekan: bicara pribadi dulu, lalu jalur resmi.",
+    "Nilai dasar ASN BerAKHLAK menjadi acuan memilih jawaban."
+   ],
+   "haps": [
+    {
+     "f": "Cara skor TKP?",
+     "b": "Setiap opsi bernilai 1–5; tidak ada nol. Pilih opsi yang paling ideal, bukan sekadar \"tidak salah\".",
+     "hot": true
+    },
+    {
+     "f": "Enam aspek TKP?",
+     "b": "Pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, anti radikalisme.",
+     "hot": true
+    },
+    {
+     "f": "Pola opsi skor 5?",
+     "b": "Proaktif + sesuai aturan + solusi konkret + kepentingan umum."
+    },
+    {
+     "f": "Pola opsi skor rendah?",
+     "b": "Pasif, menyalahkan, membalas, melempar tanggung jawab, atau melanggar aturan demi kemudahan."
+    },
+    {
+     "f": "Perintah atasan melanggar hukum?",
+     "b": "Tolak dengan sopan, jelaskan risikonya, tawarkan solusi yang sah."
+    },
+    {
+     "f": "BerAKHLAK?",
+     "b": "Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Menjelang jam pelayanan berakhir, seorang warga lanjut usia datang membawa berkas yang belum lengkap untuk mengurus administrasi kependudukan. Sikap Anda ...",
+     "o": [
+      "Menerima berkas yang belum lengkap agar ia tidak kecewa",
+      "Meminta ia datang lagi besok karena jam pelayanan hampir selesai",
+      "Meminta keluarganya saja yang datang lain kali",
+      "Mengarahkannya ke petugas lain yang masih bertugas",
+      "Memeriksa berkasnya, menjelaskan dengan sabar dokumen yang kurang, dan memberi daftar tertulis agar ia dapat melengkapinya"
+     ],
+     "a": 4,
+     "e": "Pilihan terbaik tetap melayani secara proaktif dan sesuai prosedur: memeriksa, menjelaskan dengan bahasa yang mudah dipahami, dan memberi daftar tertulis sehingga warga tidak bolak-balik. Menolak atau melempar ke petugas lain kurang berorientasi pelayanan. Menerima berkas tidak lengkap melanggar prosedur, dan meminta keluarganya datang mengabaikan hak warga untuk dilayani langsung.",
+     "l": 1
+    },
+    {
+     "q": "Seorang warga marah dan berbicara dengan nada tinggi di loket karena permohonannya terlambat diproses. Tindakan Anda ...",
+     "o": [
+      "Membalas dengan tegas agar ia menghargai petugas",
+      "Diam saja sampai ia berhenti marah lalu melanjutkan pekerjaan",
+      "Meminta satpam membawanya keluar agar antrean tidak terganggu",
+      "Menjelaskan bahwa keterlambatan adalah kesalahan bagian lain",
+      "Mendengarkan dengan tenang, meminta maaf atas keterlambatan, menelusuri penyebabnya, dan memberi kepastian waktu penyelesaian"
+     ],
+     "a": 4,
+     "e": "Menghadapi keluhan, sikap terbaik adalah empati, tidak defensif, dan memberi solusi konkret beserta kepastian waktu. Memanggil satpam berlebihan selama tidak ada ancaman fisik. Menyalahkan bagian lain merusak citra instansi, membalas dengan nada tinggi memperkeruh suasana, dan diam saja tidak menyelesaikan masalah warga.",
+     "l": 1
+    },
+    {
+     "q": "Anda bertugas di unit layanan perizinan. Seorang pemohon menawarkan uang \"tanda terima kasih\" agar izinnya diproses lebih cepat. Sikap Anda ...",
+     "o": [
+      "Menyarankan ia memberikannya setelah izin selesai",
+      "Menerima lalu membagikannya kepada rekan satu unit",
+      "Menerima karena diberikan secara sukarela",
+      "Menolak, tetapi memprosesnya lebih cepat sebagai bentuk keramahan",
+      "Menolak dengan sopan, menjelaskan bahwa layanan diproses sesuai standar tanpa biaya tambahan, dan melaporkan kejadian sesuai ketentuan"
+     ],
+     "a": 4,
+     "e": "Pemberian yang berkaitan dengan jabatan merupakan gratifikasi yang harus ditolak dan dilaporkan sesuai ketentuan. Pelayanan juga harus adil: mempercepat satu pemohon karena tawaran melanggar standar pelayanan. Menerima, membagikan kepada rekan, atau menunda pemberian sampai izin selesai tetap merupakan pelanggaran integritas.",
+     "l": 1
+    },
+    {
+     "q": "Kantor Anda menerapkan layanan daring, tetapi banyak warga desa kesulitan mengakses aplikasinya. Upaya terbaik Anda ...",
+     "o": [
+      "Menghentikan layanan daring karena tidak efektif",
+      "Menyediakan pendampingan di kantor desa dan mengusulkan panduan sederhana, sambil tetap membuka layanan tatap muka bagi yang membutuhkan",
+      "Menunggu instruksi pusat sebelum melakukan apa pun",
+      "Meminta warga belajar sendiri karena layanan daring sudah diwajibkan",
+      "Mengisi aplikasi atas nama warga tanpa melibatkan mereka"
+     ],
+     "a": 1,
+     "e": "Pelayanan publik harus inklusif. Pendampingan, panduan sederhana, dan alternatif tatap muka menjembatani kesenjangan digital tanpa membuang manfaat layanan daring. Membiarkan warga belajar sendiri tidak peduli, menghentikan layanan daring terlalu ekstrem, mengisi atas nama warga berisiko pada data pribadi, dan menunggu instruksi berarti pasif.",
+     "l": 2
+    },
+    {
+     "q": "Anda menemukan bahwa prosedur di unit Anda membuat warga harus datang tiga kali untuk satu layanan, padahal sebagian langkah bisa digabung. Sikap Anda ...",
+     "o": [
+      "Membiarkan karena prosedur sudah berlaku sejak lama",
+      "Menyusun usulan penyederhanaan prosedur dengan data waktu layanan dan menyampaikannya kepada atasan",
+      "Langsung mengubah prosedur sendiri tanpa izin",
+      "Menunggu sampai ada keluhan resmi dari masyarakat",
+      "Mengeluhkan prosedur itu kepada warga"
+     ],
+     "a": 1,
+     "e": "Inovasi pelayanan dilakukan melalui jalur resmi yang didukung data, sehingga usulan berbasis bukti kepada atasan adalah sikap terbaik. Mengubah prosedur sendiri melanggar kewenangan, membiarkan atau menunggu keluhan bersifat pasif, dan mengeluhkan prosedur kepada warga merusak kepercayaan publik terhadap instansi.",
+     "l": 2
+    },
+    {
+     "q": "Seorang kerabat datang ke kantor dan meminta didahulukan dalam antrean layanan. Sikap Anda ...",
+     "o": [
+      "Menolak melayaninya sama sekali agar tidak dianggap berpihak",
+      "Meminta rekan lain yang mendahulukannya",
+      "Melayaninya diam-diam saat jam istirahat",
+      "Memintanya mengambil nomor antrean seperti warga lain dan melayaninya sesuai urutan",
+      "Mendahulukannya karena ia keluarga sendiri"
+     ],
+     "a": 3,
+     "e": "Asas pelayanan publik menuntut perlakuan yang sama dan tidak diskriminatif. Kerabat tetap dilayani sesuai urutan. Mendahulukannya, langsung maupun lewat rekan atau di luar jam pelayanan, adalah konflik kepentingan. Menolak melayaninya juga tidak adil karena ia tetap berhak atas layanan yang sama.",
+     "l": 2
+    },
+    {
+     "q": "Anda baru dipindahkan ke unit lain dan belum mengenal rekan kerja. Langkah pertama yang paling tepat adalah ...",
+     "o": [
+      "Menunggu rekan yang lebih dulu menyapa",
+      "Membandingkan cara kerja unit baru dengan unit lama di depan rekan",
+      "Memperkenalkan diri, mempelajari tugas unit, dan aktif bertanya kepada rekan tentang alur kerja",
+      "Hanya berkomunikasi dengan atasan langsung",
+      "Bekerja sendiri sampai benar-benar memahami tugas"
+     ],
+     "a": 2,
+     "e": "Jejaring kerja dibangun secara proaktif: memperkenalkan diri, belajar, dan bertanya mempercepat adaptasi dan membangun hubungan baik. Menunggu disapa pasif, bekerja sendiri memperlambat adaptasi, berkomunikasi hanya dengan atasan mengabaikan rekan, dan membandingkan unit di depan rekan dapat menyinggung.",
+     "l": 1
+    },
+    {
+     "q": "Dalam rapat lintas instansi, usulan Anda ditolak dan instansi lain memilih alternatif berbeda. Sikap Anda ...",
+     "o": [
+      "Mengulang usulan yang sama pada rapat berikutnya sampai diterima",
+      "Melaporkan kepada atasan bahwa rapat tidak adil",
+      "Menerima keputusan, mendukung pelaksanaannya, dan menyampaikan catatan risiko secara konstruktif bila ada",
+      "Menerima, tetapi bekerja setengah hati",
+      "Tidak ikut melaksanakan karena usulan Anda lebih baik"
+     ],
+     "a": 2,
+     "e": "Kolaborasi menuntut kemampuan menerima keputusan bersama dan tetap berkontribusi. Menyampaikan catatan risiko secara konstruktif menunjukkan kepedulian tanpa menghambat. Menolak melaksanakan atau bekerja setengah hati merusak kerja sama, menyebut rapat tidak adil tanpa dasar tidak profesional, dan memaksakan usulan berulang kali tidak menghargai forum.",
+     "l": 3
+    },
+    {
+     "q": "Anda ditugasi menyelesaikan program bersama dinas lain, tetapi mitra dari dinas itu lambat mengirim data. Tindakan Anda ...",
+     "o": [
+      "Menghubungi mitra untuk memahami kendalanya, menyepakati jadwal baru, dan menawarkan bantuan format data",
+      "Menunggu saja karena keterlambatan bukan tanggung jawab Anda",
+      "Melaporkan mitra kepada pimpinannya tanpa berbicara lebih dulu",
+      "Mengeluhkan mitra di grup kerja internal",
+      "Menyelesaikan program tanpa data mereka"
+     ],
+     "a": 0,
+     "e": "Membangun jejaring berarti menyelesaikan hambatan melalui komunikasi langsung, kesepakatan, dan bantuan nyata. Langsung melapor tanpa dialog merusak hubungan, menyelesaikan program tanpa data menurunkan kualitas, menunggu tanpa tindakan tidak bertanggung jawab, dan mengeluh di grup tidak menyelesaikan masalah.",
+     "l": 2
+    },
+    {
+     "q": "Seorang rekan dari unit lain meminta bantuan Anda mengolah data, padahal pekerjaan Anda sendiri juga mendesak. Sikap Anda ...",
+     "o": [
+      "Mengerjakan bantuannya lebih dulu dan menunda pekerjaan sendiri",
+      "Menyarankan ia meminta bantuan orang lain saja",
+      "Menyanggupi tetapi tidak benar-benar mengerjakannya",
+      "Menolak karena itu bukan tugas Anda",
+      "Menjelaskan kondisi Anda, lalu menyepakati waktu bantuan atau menunjukkan cara pengolahannya agar ia bisa mengerjakannya"
+     ],
+     "a": 4,
+     "e": "Sikap terbaik menyeimbangkan tanggung jawab sendiri dengan kerja sama: berkomunikasi terbuka, menyepakati waktu, atau mentransfer pengetahuan. Menolak mentah-mentah merusak jejaring, mengorbankan pekerjaan mendesak tidak profesional, menyanggupi tanpa mengerjakan tidak jujur, dan melempar ke orang lain kurang peduli.",
+     "l": 2
+    },
+    {
+     "q": "Anda menjadi koordinator kegiatan yang melibatkan organisasi kemasyarakatan, perguruan tinggi, dan dunia usaha. Agar kerja sama efektif, langkah paling penting adalah ...",
+     "o": [
+      "Menyepakati tujuan, pembagian peran, dan jalur komunikasi sejak awal serta mengevaluasinya secara berkala",
+      "Menyerahkan pelaksanaan sepenuhnya kepada mitra yang paling besar",
+      "Mengutamakan mitra yang memberi dukungan dana terbesar",
+      "Menentukan semua keputusan sendiri agar cepat",
+      "Berkomunikasi hanya ketika ada masalah"
+     ],
+     "a": 0,
+     "e": "Jejaring multipihak berhasil jika tujuan, peran, dan komunikasi jelas serta ada evaluasi berkala. Memutuskan sendiri mengabaikan prinsip kolaborasi, menyerahkan seluruhnya kepada satu mitra melepas tanggung jawab koordinasi, mengutamakan pemberi dana menimbulkan ketidakadilan dan konflik kepentingan, dan komunikasi reaktif membuat masalah terlambat diketahui.",
+     "l": 3
+    },
+    {
+     "q": "Anda ditempatkan di daerah dengan adat istiadat yang sangat berbeda dari daerah asal Anda. Sikap yang paling tepat adalah ...",
+     "o": [
+      "Mempelajari adat setempat, menghormatinya dalam berinteraksi, dan menyesuaikan diri tanpa melanggar aturan kedinasan",
+      "Meminta warga menyesuaikan diri dengan kebiasaan Anda",
+      "Mengurangi interaksi dengan warga agar tidak salah langkah",
+      "Tetap menjalankan kebiasaan sendiri karena itu hak pribadi",
+      "Mengikuti semua kebiasaan setempat walaupun bertentangan dengan aturan"
+     ],
+     "a": 0,
+     "e": "Kepekaan sosial budaya berarti menghormati dan beradaptasi dengan budaya setempat, tetap dalam koridor aturan. Memaksakan kebiasaan sendiri atau meminta warga menyesuaikan diri bersikap etnosentris, menjauh dari warga menghambat pelayanan, dan mengikuti kebiasaan yang melanggar aturan mengorbankan integritas.",
+     "l": 1
+    },
+    {
+     "q": "Dalam tim kerja Anda terdapat rekan dari berbagai suku dan agama. Seorang rekan membuat lelucon yang menyinggung suku tertentu. Sikap Anda ...",
+     "o": [
+      "Mengingatkannya secara pribadi dengan sopan bahwa lelucon itu dapat menyakiti rekan lain",
+      "Melaporkannya ke media sosial agar menjadi pelajaran",
+      "Diam saja karena itu bukan urusan Anda",
+      "Ikut tertawa agar suasana tetap cair",
+      "Menegurnya keras di depan semua orang"
+     ],
+     "a": 0,
+     "e": "Menjaga harmoni berarti peka terhadap perasaan rekan dan berani mengingatkan dengan cara yang santun. Teguran pribadi menjaga martabat semua pihak. Ikut tertawa membenarkan perilaku diskriminatif, teguran keras di depan umum memicu konflik baru, diam membiarkan masalah berulang, dan menyebarkan ke media sosial tidak etis.",
+     "l": 2
+    },
+    {
+     "q": "Warga di wilayah kerja Anda menolak program kesehatan karena kekhawatiran yang terkait kepercayaan setempat. Langkah terbaik Anda ...",
+     "o": [
+      "Membatalkan program di wilayah tersebut",
+      "Menyebut kepercayaan warga sebagai takhayul dalam penyuluhan",
+      "Memaksakan program karena sudah menjadi kebijakan pemerintah",
+      "Menjalankan program hanya bagi warga yang setuju tanpa upaya lain",
+      "Berdialog dengan tokoh adat dan tokoh agama untuk memahami kekhawatiran warga lalu menyampaikan informasi program dengan cara yang sesuai budaya setempat"
+     ],
+     "a": 4,
+     "e": "Pendekatan sosial budaya yang efektif melibatkan tokoh masyarakat sebagai jembatan, memahami kekhawatiran, dan menyesuaikan cara komunikasi tanpa mengubah substansi program. Memaksakan atau merendahkan kepercayaan warga menimbulkan penolakan, membatalkan program merugikan kesehatan warga, dan melayani yang setuju saja tanpa upaya lain kurang optimal.",
+     "l": 3
+    },
+    {
+     "q": "Anda diminta menjadi panitia peringatan hari besar keagamaan yang bukan agama Anda di kantor. Sikap Anda ...",
+     "o": [
+      "Menerima tetapi tidak hadir saat acara",
+      "Mengusulkan agar setiap agama membuat acara terpisah tanpa kerja sama",
+      "Bersedia membantu pada aspek teknis kepanitiaan sesuai kemampuan sambil menghormati batas keyakinan masing-masing",
+      "Menolak karena bukan acara agama Anda",
+      "Meminta acara diganti menjadi acara umum"
+     ],
+     "a": 2,
+     "e": "Toleransi dan harmonis ditunjukkan dengan saling membantu dalam hal sosial dan teknis tanpa mencampuri keyakinan. Menolak mentah-mentah atau menerima lalu tidak hadir tidak mendukung kebersamaan. Meminta acara diganti tidak menghormati rekan, dan memisahkan acara tanpa kerja sama justru melemahkan semangat kebersamaan di kantor.",
+     "l": 2
+    },
+    {
+     "q": "Ketika memimpin rapat dengan peserta dari berbagai latar belakang, Anda melihat beberapa peserta dari kelompok minoritas tidak berbicara sama sekali. Tindakan Anda ...",
+     "o": [
+      "Menunjuk mereka sambil mengomentari bahwa mereka pasif",
+      "Memutuskan berdasarkan suara peserta yang paling aktif",
+      "Melanjutkan rapat karena mereka mungkin setuju saja",
+      "Memberi kesempatan secara khusus kepada mereka untuk menyampaikan pendapat dan memastikan masukan mereka dipertimbangkan",
+      "Menanyakan pendapat mereka setelah rapat ditutup saja"
+     ],
+     "a": 3,
+     "e": "Pemimpin rapat yang peka budaya memastikan semua suara terdengar, terutama yang cenderung diam karena faktor sosial. Diam belum tentu setuju. Mengomentari mereka pasif mempermalukan, bertanya setelah rapat membuat masukan tidak memengaruhi keputusan, dan mengikuti peserta paling aktif saja mengabaikan keberagaman pandangan.",
+     "l": 3
+    },
+    {
+     "q": "Instansi Anda mulai menggunakan aplikasi persuratan elektronik, tetapi Anda belum terbiasa. Sikap Anda ...",
+     "o": [
+      "Mengusulkan agar aplikasi dihapus karena menyulitkan",
+      "Mempelajari panduan, mengikuti pelatihan, dan bertanya kepada rekan yang sudah mahir agar segera dapat memakainya",
+      "Menggunakan aplikasi hanya jika diawasi atasan",
+      "Meminta rekan mengerjakan semua surat elektronik Anda",
+      "Tetap memakai surat kertas sampai aplikasi wajib sepenuhnya"
+     ],
+     "a": 1,
+     "e": "Adaptif terhadap teknologi berarti mau belajar dan segera menguasai sistem baru. Bertahan dengan cara lama, menyerahkan pekerjaan kepada rekan, atau memakai aplikasi hanya saat diawasi menunjukkan sikap tidak adaptif. Mengusulkan penghapusan aplikasi tanpa mencoba lebih dulu juga tidak konstruktif.",
+     "l": 1
+    },
+    {
+     "q": "Anda menerima pesan berantai di grup kantor tentang kebijakan baru yang belum jelas sumbernya. Tindakan Anda ...",
+     "o": [
+      "Memverifikasi ke sumber resmi sebelum menanggapi atau membagikan, lalu mengingatkan grup bila informasi itu tidak benar",
+      "Menanggapi dengan opini pribadi tentang kebijakan itu",
+      "Membagikan dengan catatan \"belum tentu benar\"",
+      "Menghapus pesan tanpa berkomentar",
+      "Langsung meneruskan agar rekan lain cepat tahu"
+     ],
+     "a": 0,
+     "e": "Literasi digital berarti memeriksa kebenaran informasi sebelum menyebarkan dan membantu meluruskan hoaks. Meneruskan tanpa cek, bahkan dengan catatan \"belum tentu benar\", tetap ikut menyebarkan informasi yang belum terverifikasi. Menghapus diam-diam tidak salah, tetapi kurang membantu rekan, dan beropini tanpa dasar memperkeruh suasana.",
+     "l": 3
+    },
+    {
+     "q": "Seorang rekan meminjam akun dan kata sandi Anda untuk mengakses sistem kepegawaian karena akunnya terkunci. Sikap Anda ...",
+     "o": [
+      "Memberikan kata sandi karena ia rekan yang dipercaya",
+      "Menyarankan ia memakai akun rekan lain",
+      "Memberikan kata sandi lalu menggantinya keesokan hari",
+      "Menolak dengan sopan dan membantunya menghubungi admin sistem untuk membuka akunnya",
+      "Login sendiri lalu membiarkannya memakai komputer Anda"
+     ],
+     "a": 3,
+     "e": "Keamanan informasi menuntut akun bersifat pribadi; setiap aktivitas dalam sistem tercatat atas nama pemilik akun. Solusi terbaik adalah menolak dan membantu jalur resmi melalui admin. Memberikan kata sandi atau login untuknya tetap berbagi akses, mengganti kata sandi kemudian tidak menghapus risikonya, dan menyarankan akun rekan lain sama bermasalahnya.",
+     "l": 2
+    },
+    {
+     "q": "Anda menemukan berkas berisi data pribadi warga (NIK, alamat, nomor telepon) tersimpan di folder bersama yang dapat diakses siapa pun. Tindakan Anda ...",
+     "o": [
+      "Segera membatasi akses atau melaporkannya kepada pengelola sistem agar data dilindungi sesuai ketentuan",
+      "Mengumumkan di grup kantor siapa yang lalai",
+      "Menghapus berkas tanpa memberi tahu siapa pun",
+      "Menyalin berkas untuk cadangan pribadi",
+      "Membiarkan karena bukan Anda yang mengunggahnya"
+     ],
+     "a": 0,
+     "e": "Pelindungan data pribadi adalah tanggung jawab setiap pegawai. Tindakan terbaik adalah mengamankan akses atau melapor kepada pengelola agar ditangani sesuai prosedur. Membiarkan berarti lalai, menyalin untuk pribadi justru menambah risiko kebocoran, mempermalukan rekan tidak menyelesaikan masalah, dan menghapus tanpa koordinasi dapat menghilangkan data yang diperlukan.",
+     "l": 3
+    },
+    {
+     "q": "Pimpinan meminta Anda menyiapkan laporan bulanan yang selama ini dikerjakan manual dan memakan waktu tiga hari. Pendekatan terbaik Anda ...",
+     "o": [
+      "Mengurangi isi laporan agar cepat selesai",
+      "Tetap mengerjakan manual karena sudah terbiasa",
+      "Memanfaatkan aplikasi pengolah data dan formulir daring untuk mengotomatiskan rekap, lalu memastikan hasilnya akurat",
+      "Menyerahkan pekerjaan kepada vendor tanpa pengawasan",
+      "Meminta tambahan staf untuk mengerjakan manual lebih cepat"
+     ],
+     "a": 2,
+     "e": "Pemanfaatan TIK untuk efisiensi sambil menjaga akurasi adalah sikap terbaik. Tetap manual atau menambah staf tidak memecahkan akar masalah, menyerahkan kepada vendor tanpa pengawasan melepas tanggung jawab dan berisiko terhadap data, sedangkan mengurangi isi laporan menurunkan kualitas informasi bagi pimpinan.",
+     "l": 3
+    },
+    {
+     "q": "Atasan memberi tugas mendadak dengan tenggat besok pagi, padahal Anda sedang menyelesaikan tugas lain. Sikap Anda ...",
+     "o": [
+      "Meminta rekan mengerjakan tugas baru tanpa memberi tahu atasan",
+      "Menyusun prioritas, mengonfirmasi kepada atasan tugas mana yang didahulukan, lalu menyelesaikan keduanya sebaik mungkin",
+      "Mengerjakan keduanya seadanya agar sama-sama selesai",
+      "Mengerjakan tugas baru dan mengabaikan tugas lama",
+      "Menolak karena tugas lain belum selesai"
+     ],
+     "a": 1,
+     "e": "Profesionalisme ditunjukkan dengan manajemen prioritas dan komunikasi terbuka kepada atasan. Menolak tanpa solusi tidak kooperatif, mengabaikan tugas lama tidak bertanggung jawab, mengerjakan seadanya menurunkan kualitas, dan melimpahkan tugas tanpa sepengetahuan atasan tidak akuntabel.",
+     "l": 1
+    },
+    {
+     "q": "Anda menyadari ada kesalahan angka dalam laporan yang sudah Anda serahkan kepada pimpinan. Tindakan Anda ...",
+     "o": [
+      "Segera memberi tahu pimpinan, menyerahkan laporan yang telah diperbaiki, dan memeriksa ulang bagian lain",
+      "Menunggu sampai pimpinan menemukan kesalahan itu",
+      "Menyalahkan sumber data dari unit lain",
+      "Diam saja karena belum ada yang menyadari",
+      "Memperbaiki diam-diam di arsip tanpa memberi tahu pimpinan"
+     ],
+     "a": 0,
+     "e": "Akuntabilitas berarti mengakui dan segera memperbaiki kesalahan secara terbuka. Pemeriksaan ulang menunjukkan komitmen pada kualitas. Diam, menunggu ditemukan, atau memperbaiki diam-diam membiarkan pimpinan memakai data yang salah, sedangkan menyalahkan unit lain mengelak dari tanggung jawab.",
+     "l": 1
+    },
+    {
+     "q": "Anda mendapat kesempatan mengikuti pelatihan peningkatan kompetensi, tetapi jadwalnya bertepatan dengan akhir pekan. Sikap Anda ...",
+     "o": [
+      "Menolak karena akhir pekan adalah waktu pribadi",
+      "Mengikutinya hanya untuk mendapat sertifikat",
+      "Mengirim rekan lain menggantikan Anda tanpa izin",
+      "Mengikutinya dengan sungguh-sungguh dan menerapkan hasilnya dalam pekerjaan",
+      "Mengikutinya tetapi meminta kompensasi pribadi sebelum berangkat"
+     ],
+     "a": 3,
+     "e": "Pengembangan kompetensi adalah bagian dari nilai kompeten dalam BerAKHLAK; ASN dituntut terus belajar dan menerapkan hasil belajarnya. Menolak menunjukkan kurangnya motivasi berkembang, ikut hanya demi sertifikat tidak bermakna, menuntut kompensasi lebih dulu tidak menunjukkan orientasi kinerja, dan mengirim pengganti tanpa izin melanggar prosedur.",
+     "l": 2
+    },
+    {
+     "q": "Atasan Anda memerintahkan agar daftar hadir kegiatan ditambah nama peserta fiktif supaya target serapan anggaran tercapai. Sikap Anda ...",
+     "o": [
+      "Menolak lalu tidak lagi mau mengerjakan tugas dari atasan tersebut",
+      "Mengikuti perintah, tetapi menyimpan bukti untuk melindungi diri",
+      "Mengikuti perintah karena itu tanggung jawab atasan",
+      "Menyebarkan perintah itu ke media sosial",
+      "Menolak dengan sopan, menjelaskan risiko hukumnya, dan menawarkan solusi lain yang sah untuk mencapai target"
+     ],
+     "a": 4,
+     "e": "Perintah yang melanggar hukum tidak wajib dipatuhi; loyalitas ASN adalah kepada aturan dan negara, bukan kepada pelanggaran. Menolak dengan sopan sambil menawarkan solusi sah menjaga integritas dan hubungan kerja. Mengikuti perintah tetap melanggar, menyebarkan ke media sosial bukan jalur pengaduan yang tepat, dan memboikot semua tugas tidak profesional.",
+     "l": 3
+    },
+    {
+     "q": "Anda mengetahui rekan satu tim sering meninggalkan kantor saat jam kerja untuk urusan pribadi sehingga pekerjaan tim tertunda. Sikap Anda ...",
+     "o": [
+      "Ikut meninggalkan kantor karena merasa tidak adil",
+      "Menutupi ketidakhadirannya karena ia teman dekat",
+      "Langsung melaporkannya kepada pimpinan tertinggi",
+      "Mengajaknya berbicara secara pribadi tentang dampaknya bagi tim; bila tidak berubah, menyampaikannya kepada atasan sesuai mekanisme",
+      "Mengerjakan semua tugasnya tanpa berkata apa pun"
+     ],
+     "a": 3,
+     "e": "Profesionalisme dan kepedulian berjalan bersama: dimulai dari teguran pribadi yang konstruktif, lalu jalur resmi jika tidak ada perubahan. Menutupi pelanggaran tidak jujur, melompati jenjang tidak sesuai mekanisme, ikut melanggar tidak dapat dibenarkan, dan diam-diam mengambil alih tugas membuat masalah terus berulang.",
+     "l": 3
+    },
+    {
+     "q": "Seorang rekan sering membagikan konten di grup kantor yang menyatakan bahwa Pancasila harus diganti dengan ideologi lain dan mengajak tidak menghormati simbol negara. Sikap Anda ...",
+     "o": [
+      "Membiarkan karena itu kebebasan berpendapat",
+      "Ikut berdebat panjang di grup sampai ia mengakui kesalahan",
+      "Mengingatkannya bahwa konten itu bertentangan dengan Pancasila dan sumpah ASN, lalu melaporkannya kepada atasan atau saluran resmi bila berlanjut",
+      "Keluar dari grup agar tidak terlibat",
+      "Membalas dengan ejekan terhadap kelompoknya"
+     ],
+     "a": 2,
+     "e": "ASN wajib setia kepada Pancasila dan UUD 1945. Konten yang mengajak mengganti ideologi negara tidak dapat dibiarkan atas nama kebebasan berpendapat. Mengingatkan dan melapor melalui jalur resmi adalah sikap anti radikalisme yang tepat. Keluar dari grup pasif, mengejek memicu permusuhan, dan debat panjang di grup tidak efektif.",
+     "l": 1
+    },
+    {
+     "q": "Anak tetangga Anda mulai menjauh dari keluarga, menganggap semua orang yang berbeda pandangan sebagai musuh, dan aktif di forum daring tertutup yang menghasut kekerasan. Tindakan terbaik Anda ...",
+     "o": [
+      "Menyebarkan kabar ke grup warga agar semua berhati-hati",
+      "Berbicara dengan orang tuanya dengan bijak, mendorong pendampingan oleh tokoh agama atau konselor, dan melapor kepada pihak berwenang bila ada indikasi rencana kekerasan",
+      "Mengusirnya dari lingkungan agar tidak memengaruhi anak lain",
+      "Menegurnya keras sambil merendahkan keyakinannya",
+      "Tidak ikut campur karena itu urusan keluarganya"
+     ],
+     "a": 1,
+     "e": "Pencegahan radikalisme menekankan deteksi dini, pendekatan keluarga, dan pendampingan, serta pelaporan bila ada indikasi kekerasan. Mengabaikan membuat risiko berkembang, mengusir dan mempermalukan justru dapat memperkuat keterasingan, menyebarkan kabar melanggar privasi, dan merendahkan keyakinan memicu perlawanan.",
+     "l": 2
+    },
+    {
+     "q": "Anda diundang ke sebuah kajian yang ternyata mengajarkan bahwa pemerintah sah adalah musuh dan aparat boleh dilawan dengan kekerasan. Sikap Anda ...",
+     "o": [
+      "Tetap ikut agar mendapatkan sudut pandang berbeda",
+      "Meminta penyelenggara mengurangi bagian kekerasannya saja",
+      "Mengunggah videonya ke media sosial dengan tanggapan Anda",
+      "Tidak mengikuti kegiatan tersebut, tidak menyebarkan materinya, dan melaporkannya kepada pihak berwenang",
+      "Mengikutinya diam-diam tanpa memberi tahu siapa pun"
+     ],
+     "a": 3,
+     "e": "Ajaran yang membenarkan kekerasan terhadap negara bertentangan dengan Pancasila dan hukum. Menjauh, tidak menyebarkan, dan melapor adalah sikap anti radikalisme yang tepat. Mengikuti dengan alasan mencari sudut pandang berisiko, meminta \"dikurangi\" tetap menoleransi, dan mengunggah video justru ikut menyebarkan materinya.",
+     "l": 2
+    },
+    {
+     "q": "Sebagai ASN di bagian kehumasan, Anda melihat banyak komentar intoleran dan provokatif di akun media sosial instansi menjelang hari besar keagamaan. Langkah terbaik Anda ...",
+     "o": [
+      "Membiarkan semua komentar agar terlihat demokratis",
+      "Menghapus semua komentar, termasuk kritik yang sopan",
+      "Menerapkan moderasi komentar sesuai kebijakan, menyebarkan konten yang menyejukkan dan menghargai keberagaman, serta mencatat akun penyebar ujaran kebencian untuk dilaporkan",
+      "Membalas setiap komentar dengan argumen panjang",
+      "Menutup akun media sosial instansi sementara"
+     ],
+     "a": 2,
+     "e": "Moderasi sesuai kebijakan, kontra-narasi yang menyejukkan, dan pelaporan ujaran kebencian adalah respons yang proporsional. Menutup akun menghentikan layanan informasi, membalas panjang memperluas jangkauan provokasi, membiarkan semuanya menormalkan intoleransi, dan menghapus kritik sopan melanggar keterbukaan informasi.",
+     "l": 3
+    },
+    {
+     "q": "Pernyataan berikut paling mencerminkan sikap moderat dan anti radikalisme seorang ASN, yaitu ...",
+     "o": [
+      "Menganggap kelompok sendiri paling benar dan kelompok lain harus diubah",
+      "Menjalankan ajaran agama dengan taat sambil menghormati pemeluk agama lain dan menaati hukum negara",
+      "Mendukung kekerasan bila tujuannya dianggap baik",
+      "Menolak bergaul dengan orang yang berbeda pandangan politik",
+      "Menghindari semua kegiatan keagamaan agar netral"
+     ],
+     "a": 1,
+     "e": "Moderasi berarti taat beragama sekaligus menghormati perbedaan, menolak kekerasan, dan menerima komitmen kebangsaan. Merasa paling benar dan ingin mengubah orang lain adalah ciri eksklusivisme, menjauhi kegiatan keagamaan bukan makna netralitas, kekerasan tidak pernah dibenarkan, dan menolak bergaul karena pandangan politik bersikap intoleran.",
+     "l": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1627 @@
+{
+ "id": "u_in_biology",
+ "name": "Biology (NEET)",
+ "color": "0xFF2E7D32",
+ "topics": [
+  {
+   "id": "uin_bio_cell_genetics",
+   "title": "Cell, Biomolecules, Genetics, Evolution and Biotechnology",
+   "minutes": 8,
+   "summary": [
+    [
+     "Cell structure",
+     "Prokaryotic cells lack a membrane-bound nucleus and organelles and have 70S ribosomes; eukaryotic cells have 80S cytoplasmic ribosomes. Single-membrane organelles include ER, Golgi, lysosomes, vacuoles and microbodies; mitochondria and chloroplasts are double-membraned and semi-autonomous. The plasma membrane follows the fluid mosaic model of Singer and Nicolson."
+    ],
+    [
+     "Cell cycle and division",
+     "Interphase (G1, S, G2) takes most of the cycle; DNA doubles in S. Mitosis keeps chromosome number constant, while meiosis halves it and produces variation by crossing over (pachytene) and independent assortment. Know the substages of prophase I: leptotene, zygotene, pachytene, diplotene, diakinesis."
+    ],
+    [
+     "Biomolecules and enzymes",
+     "Proteins are polymers of amino acids; RuBisCO is the most abundant protein in the biosphere and collagen in animals. Nucleosides are base plus sugar; nucleotides add phosphate. Enzymes fall into six classes; malonate competitively inhibits succinic dehydrogenase."
+    ],
+    [
+     "Mendelian inheritance",
+     "Monohybrid F2 ratio 3:1 (genotype 1:2:1), dihybrid 9:3:3:1. The test cross with the recessive parent reveals genotype. Incomplete dominance (snapdragon) gives 1:2:1 for both phenotype and genotype; ABO blood groups show co-dominance and multiple alleles."
+    ],
+    [
+     "Sex determination and disorders",
+     "X-linked recessive traits (haemophilia, colour blindness) show criss-cross inheritance. Sickle-cell anaemia is an autosomal recessive point mutation (Glu to Val at position 6 of beta-globin). Down's (trisomy 21), Turner's (45, XO) and Klinefelter's (47, XXY) are chromosomal disorders."
+    ],
+    [
+     "Molecular basis of inheritance",
+     "DNA is a double helix with 0.34 nm between base pairs and Chargaff's rule A = T, G = C. Replication is semiconservative (Meselson and Stahl). Eukaryotic RNA polymerases I, II and III make rRNA, hnRNA and tRNA/5S rRNA/snRNA; hnRNA undergoes capping, tailing and splicing. The lac operon is a model of negative regulation."
+    ],
+    [
+     "Genome and fingerprinting",
+     "The HGP found about 3164.7 million bp, under 2 per cent coding DNA, chromosome 1 with most genes and Y with fewest. DNA fingerprinting (Alec Jeffreys) uses VNTR polymorphism in repetitive DNA."
+    ],
+    [
+     "Evolution",
+     "Homologous organs show divergent evolution and analogous organs convergent evolution. Industrial melanism and antibiotic resistance illustrate natural selection. Hardy-Weinberg: p^2 + 2pq + q^2 = 1, disturbed by gene flow, drift, mutation, recombination and selection."
+    ],
+    [
+     "Biotechnology",
+     "Restriction enzymes (EcoRI: GAATTC) make sticky ends; vectors like pBR322 allow selection by insertional inactivation; blue-white screening uses lacZ. PCR doubles DNA each cycle using Taq polymerase. Applications: Bt cotton, RNAi against nematodes, recombinant insulin, ADA gene therapy."
+    ]
+   ],
+   "mustKnow": [
+    "Ribosomes and centrioles are non-membranous; mitochondria and chloroplasts contain 70S ribosomes and circular DNA.",
+    "Crossing over occurs in pachytene; synaptonemal complex forms in zygotene; chiasmata appear in diplotene.",
+    "After S phase a cell has 4C DNA; after meiosis I each cell is n with 2C; after meiosis II 1C.",
+    "RuBisCO is the most abundant protein in the biosphere; collagen in the animal world.",
+    "Dihybrid F2 9:3:3:1; test cross ratio 1:1 for a heterozygote; incomplete dominance gives 1:2:1.",
+    "Sickle-cell anaemia: GAG to GUG, glutamic acid replaced by valine at the 6th position of beta-globin.",
+    "DNA length = number of bp x 0.34 nm; human diploid DNA is about 2.2 m long.",
+    "Eukaryotic RNA polymerase II transcribes hnRNA; capping adds methyl guanosine triphosphate at 5', tailing adds poly-A at 3'.",
+    "Hardy-Weinberg: p + q = 1 and p^2 + 2pq + q^2 = 1.",
+    "PCR copies = 2^n after n cycles; EcoRI cuts between G and A in GAATTC."
+   ],
+   "haps": [
+    {
+     "f": "Where does crossing over occur in meiosis?",
+     "b": "Pachytene of prophase I, mediated by recombinase; chiasmata become visible in diplotene.",
+     "hot": true
+    },
+    {
+     "f": "Most abundant protein in the biosphere vs in animals?",
+     "b": "RuBisCO in the biosphere; collagen in the animal world."
+    },
+    {
+     "f": "Sickle-cell anaemia mutation?",
+     "b": "GAG to GUG in the beta-globin gene; Glu replaced by Val at position 6; autosomal recessive."
+    },
+    {
+     "f": "Three eukaryotic RNA polymerases?",
+     "b": "Pol I: 28S, 18S, 5.8S rRNA. Pol II: hnRNA. Pol III: tRNA, 5S rRNA, snRNA.",
+     "hot": true
+    },
+    {
+     "f": "Hardy-Weinberg equation?",
+     "b": "p^2 + 2pq + q^2 = 1, where p and q are allele frequencies and p + q = 1."
+    },
+    {
+     "f": "Insertional inactivation in pBR322 at BamHI?",
+     "b": "tetR is inactivated: recombinants grow on ampicillin but not on tetracycline."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which one of the following cell organelles is NOT bounded by any membrane?",
+     "o": [
+      "Lysosome",
+      "Central vacuole",
+      "Peroxisome",
+      "Golgi apparatus",
+      "Ribosome"
+     ],
+     "a": 4,
+     "e": "Ribosomes are non-membranous granular structures made of rRNA and protein; they are found free in the cytoplasm, on the rough ER, and inside mitochondria and chloroplasts. Lysosomes, peroxisomes and the Golgi apparatus are bounded by a single membrane, and the plant vacuole is bounded by the tonoplast. Centrioles are the other common non-membranous organelle asked in NEET.",
+     "l": 1
+    },
+    {
+     "q": "70S ribosomes are found in which of the following pairs of eukaryotic organelles?",
+     "o": [
+      "Peroxisomes and glyoxysomes",
+      "Golgi apparatus and lysosomes",
+      "Nucleus and nucleolus",
+      "Rough ER and smooth ER",
+      "Mitochondria and chloroplasts"
+     ],
+     "a": 4,
+     "e": "Mitochondria and chloroplasts are semi-autonomous: they have their own circular DNA and 70S ribosomes, like prokaryotes, which supports the endosymbiotic origin idea. Ribosomes attached to the rough ER are 80S cytoplasmic ribosomes; smooth ER has no ribosomes. The nucleolus makes rRNA but does not contain functional 70S ribosomes, and microbodies (peroxisomes, glyoxysomes) have none.",
+     "l": 1
+    },
+    {
+     "q": "The fluid mosaic model of the plasma membrane, which describes lipids as a quasi-fluid bilayer with proteins moving laterally in it, was proposed by:",
+     "o": [
+      "Singer and Nicolson",
+      "Danielli and Davson",
+      "Robertson",
+      "Schleiden and Schwann",
+      "Watson and Crick"
+     ],
+     "a": 0,
+     "e": "Singer and Nicolson proposed the fluid mosaic model in 1972. It explains that the quasi-fluid nature of lipids allows lateral movement of proteins, which is important for cell growth, secretion, endocytosis and cell division. Robertson gave the unit membrane concept, Danielli and Davson the earlier sandwich model, Schleiden and Schwann the cell theory, and Watson and Crick the DNA double helix.",
+     "l": 1
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Mitochondria are described as semi-autonomous organelles.\nReason (R): Mitochondria contain their own single circular DNA, a few RNA molecules and 70S ribosomes, and can synthesise some of their own proteins.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both statements are true. Mitochondria (and chloroplasts) are called semi-autonomous because the matrix contains circular DNA, RNA and 70S ribosomes that allow them to make some of their own proteins and to divide by fission. They are not fully autonomous because most of their proteins are coded by nuclear genes. The Reason therefore directly explains the Assertion.",
+     "l": 2
+    },
+    {
+     "q": "In meiosis I, crossing over between non-sister chromatids of homologous chromosomes takes place during:",
+     "o": [
+      "Pachytene",
+      "Zygotene",
+      "Diplotene",
+      "Leptotene",
+      "Diakinesis"
+     ],
+     "a": 0,
+     "e": "Pachytene is the stage of crossing over; the enzyme recombinase mediates exchange between non-sister chromatids and recombination nodules appear. Synapsis and the synaptonemal complex form in zygotene, the synaptonemal complex dissolves and chiasmata become visible in diplotene, and terminalisation of chiasmata occurs in diakinesis. Leptotene only shows gradual compaction of chromosomes.",
+     "l": 1
+    },
+    {
+     "q": "Consider the following statements about cell division:\nI. Chromosomes are best studied at metaphase of mitosis.\nII. The nuclear envelope and nucleolus reappear during telophase.\nIII. Sister chromatids separate during anaphase I of meiosis.\nIV. Cytokinesis in plant cells occurs by cell plate formation.\nWhich of the above are correct?",
+     "o": [
+      "I and III only",
+      "II and III only",
+      "I, III and IV only",
+      "I, II and IV only",
+      "I, II, III and IV"
+     ],
+     "a": 3,
+     "e": "Statement III is wrong: in anaphase I homologous chromosomes separate while sister chromatids remain attached at the centromere; sister chromatids separate only in anaphase II (and in mitotic anaphase). Metaphase is ideal for studying chromosome morphology, telophase shows reassembly of the nuclear envelope and nucleolus, and plant cells form a cell plate because the rigid wall prevents furrowing. So I, II and IV are correct.",
+     "l": 3
+    },
+    {
+     "q": "A diploid cell has 2C amount of DNA in G1 phase. What will be the DNA content of the cell at prophase I and of each daughter cell at the end of meiosis I, respectively?",
+     "o": [
+      "2C and 1C",
+      "4C and 2C",
+      "4C and 1C",
+      "2C and 2C",
+      "4C and 4C"
+     ],
+     "a": 1,
+     "e": "DNA is replicated in the S phase, so from G2 up to prophase I the content is 4C, although the chromosome number is still 2n. Meiosis I separates homologous chromosomes, so each daughter cell becomes haploid (n) but each chromosome still has two chromatids, giving 2C. Only after meiosis II does each cell carry 1C. Students often confuse chromosome number with DNA content.",
+     "l": 3
+    },
+    {
+     "q": "Malonate inhibits the activity of succinic dehydrogenase because it:",
+     "o": [
+      "denatures the enzyme by breaking its peptide bonds",
+      "converts succinate into fumarate before the enzyme can act",
+      "binds to an allosteric site and changes the shape of the enzyme permanently",
+      "removes the cofactor FAD from the enzyme",
+      "closely resembles succinate in structure and competes for the active site"
+     ],
+     "a": 4,
+     "e": "Malonate is a classic competitive inhibitor. Its structure closely resembles the substrate succinate, so it occupies the active site of succinic dehydrogenase and prevents substrate binding. Competitive inhibitors are used in medicine, for example to control bacterial pathogens. It does not denature the enzyme or break peptide bonds, and it does not act at an allosteric site or remove the prosthetic group.",
+     "l": 2
+    },
+    {
+     "q": "The most abundant protein in the whole of the biosphere is:",
+     "o": [
+      "Collagen",
+      "Haemoglobin",
+      "RuBisCO",
+      "Insulin",
+      "Keratin"
+     ],
+     "a": 2,
+     "e": "RuBisCO (ribulose bisphosphate carboxylase-oxygenase) is the most abundant protein in the biosphere because it is present in huge amounts in the chloroplasts of all green plants. Collagen is the most abundant protein in the animal world, which is the usual trap in this question. Haemoglobin, insulin and keratin are important proteins but far less abundant on a global scale.",
+     "l": 1
+    },
+    {
+     "q": "In a Mendelian dihybrid cross between pure-breeding round yellow (RRYY) and wrinkled green (rryy) pea plants, what fraction of the F2 progeny will be homozygous for both genes?",
+     "o": [
+      "1/16",
+      "1/4",
+      "9/16",
+      "3/16",
+      "1/2"
+     ],
+     "a": 1,
+     "e": "For each gene, the F1 selfing (Rr x Rr) gives homozygotes (RR or rr) with probability 1/2. Since the genes assort independently, the probability of being homozygous for both is 1/2 x 1/2 = 1/4, i.e. 4 out of 16 (RRYY, RRyy, rrYY, rryy). The answer 1/16 refers to only one specific homozygous genotype, such as RRYY, and 9/16 is the proportion showing both dominant traits. Answer: 1/4.",
+     "l": 2
+    },
+    {
+     "q": "To find out whether a tall pea plant is homozygous (TT) or heterozygous (Tt), Mendel crossed it with:",
+     "o": [
+      "another tall plant of unknown genotype",
+      "its own F1 parent",
+      "a homozygous dominant tall plant",
+      "a homozygous recessive dwarf plant",
+      "an F2 tall plant"
+     ],
+     "a": 3,
+     "e": "This is a test cross: the organism showing the dominant phenotype is crossed with the recessive parent (tt). If all offspring are tall, the plant was TT; if tall and dwarf appear in a 1:1 ratio, it was Tt. Crossing with a dominant or unknown plant would mask the recessive allele, and crossing with an F1 parent is a back cross that need not reveal the genotype clearly.",
+     "l": 1
+    },
+    {
+     "q": "In which of the following situations are the F2 phenotypic ratio and genotypic ratio identical in a monohybrid cross?",
+     "o": [
+      "Complete dominance, as in pea seed shape",
+      "Polygenic inheritance of skin colour",
+      "Epistasis between two genes",
+      "Incomplete dominance, as in flower colour of snapdragon",
+      "Linkage between two genes"
+     ],
+     "a": 3,
+     "e": "In incomplete dominance (Antirrhinum flower colour), the heterozygote Rr is pink, distinct from red RR and white rr. Every genotype therefore has its own phenotype and both ratios become 1:2:1. With complete dominance the phenotypic ratio is 3:1 while the genotypic ratio is 1:2:1. Polygenic, epistatic and linked traits involve more than one gene and do not fit a simple monohybrid case.",
+     "l": 2
+    },
+    {
+     "q": "A man with blood group A (genotype IAi) marries a woman with blood group B (genotype IBi). Which blood groups are possible among their children?",
+     "o": [
+      "A and B only",
+      "AB only",
+      "A, B, AB and O",
+      "A, B and AB only",
+      "O only"
+     ],
+     "a": 2,
+     "e": "The man produces IA and i gametes and the woman IB and i gametes. The four equally likely combinations are IAIB (AB), IAi (A), IBi (B) and ii (O), so all four groups are possible, each with probability 1/4. The ABO system shows multiple alleles and co-dominance: IA and IB are co-dominant to each other and both are dominant over i.",
+     "l": 2
+    },
+    {
+     "q": "A colour-blind man marries a woman who is homozygous for normal colour vision. Which of the following is expected among their children?",
+     "o": [
+      "All sons colour blind, all daughters normal",
+      "All daughters colour blind, all sons carriers",
+      "Half the sons colour blind, half the daughters carriers",
+      "All children colour blind",
+      "All sons normal, all daughters carriers"
+     ],
+     "a": 4,
+     "e": "Colour blindness is an X-linked recessive trait. The father (XcY) gives his X chromosome only to daughters and his Y chromosome to sons. Sons receive a normal X from the mother and are normal; daughters receive Xc from the father and a normal X from the mother, so they are carriers. This criss-cross pattern means the trait can reappear in grandsons through carrier daughters.",
+     "l": 2
+    },
+    {
+     "q": "A woman who is a carrier for haemophilia marries a normal man. What is the probability that their next child will be a haemophilic son?",
+     "o": [
+      "1/4",
+      "1/2",
+      "1/8",
+      "3/4",
+      "Zero"
+     ],
+     "a": 0,
+     "e": "Mother XHXh x father XHY gives four equally likely children: XHXH, XHXh, XHY and XhY. Only XhY is a haemophilic son, so the probability for any child is 1/4. If the question had asked the probability that a son is affected (given that the child is male), the answer would be 1/2. Read carefully whether the sex of the child is already given.",
+     "l": 3
+    },
+    {
+     "q": "Match the chromosomal disorder with its karyotype and choose the correct option:\nP. Down's syndrome\nQ. Turner's syndrome\nR. Klinefelter's syndrome\n(i) 45, XO\n(ii) 47, XXY\n(iii) Trisomy of chromosome 21",
+     "o": [
+      "P-(i), Q-(ii), R-(iii)",
+      "P-(iii), Q-(ii), R-(i)",
+      "P-(ii), Q-(iii), R-(i)",
+      "P-(i), Q-(iii), R-(ii)",
+      "P-(iii), Q-(i), R-(ii)"
+     ],
+     "a": 4,
+     "e": "Down's syndrome results from an extra copy of chromosome 21 (aneuploidy, 47 chromosomes). Turner's syndrome is due to the absence of one X chromosome in females (45, XO), giving sterile females with rudimentary ovaries. Klinefelter's syndrome is 47, XXY, giving males with gynaecomastia and sterility. All three arise from failure of segregation of chromatids or chromosomes during cell division.",
+     "l": 2
+    },
+    {
+     "q": "In sickle-cell anaemia, a single base substitution changes the sixth codon of the beta-globin gene. Which change at the protein level results?",
+     "o": [
+      "Valine is replaced by glutamic acid",
+      "Lysine is replaced by glutamic acid",
+      "Glutamic acid is replaced by valine",
+      "A stop codon terminates the chain early",
+      "One extra amino acid is inserted"
+     ],
+     "a": 2,
+     "e": "The codon GAG changes to GUG, so glutamic acid (Glu) at the sixth position of the beta-globin chain is replaced by valine (Val). The mutant haemoglobin polymerises under low oxygen tension and the RBCs become sickle shaped. The disease is autosomal recessive; heterozygotes (HbA HbS) are carriers. It is a point mutation, not a frameshift, insertion or nonsense mutation.",
+     "l": 2
+    },
+    {
+     "q": "Human skin colour, controlled by three or more genes each with a small additive effect, is an example of:",
+     "o": [
+      "Pleiotropy",
+      "Polygenic inheritance",
+      "Co-dominance",
+      "Multiple allelism",
+      "Sex-linked inheritance"
+     ],
+     "a": 1,
+     "e": "In polygenic inheritance a trait is controlled by several genes whose effects add up, and the environment also influences it, giving continuous variation (skin colour, height). Pleiotropy is the reverse situation: one gene affects several traits, as in phenylketonuria. Co-dominance and multiple alleles are illustrated by the ABO blood groups, and sex-linked traits include haemophilia.",
+     "l": 1
+    },
+    {
+     "q": "A double-stranded DNA sample contains 20 per cent adenine. What is the percentage of cytosine in it?",
+     "o": [
+      "20 per cent",
+      "30 per cent",
+      "40 per cent",
+      "60 per cent",
+      "80 per cent"
+     ],
+     "a": 1,
+     "e": "According to Chargaff's rules for double-stranded DNA, A = T and G = C. If A = 20 per cent, then T = 20 per cent, so A + T = 40 per cent. The remaining 60 per cent is G + C, and since G = C, cytosine = 30 per cent. The rule does not apply to single-stranded nucleic acids such as most RNAs or the DNA of phage phi X 174.",
+     "l": 1
+    },
+    {
+     "q": "If the distance between two consecutive base pairs is 0.34 nm, what is the approximate length of a linear double-stranded DNA molecule having 1 x 10^6 base pairs?",
+     "o": [
+      "0.34 nm",
+      "0.34 micrometre",
+      "0.34 mm",
+      "3.4 mm",
+      "0.34 m"
+     ],
+     "a": 2,
+     "e": "Length = number of base pairs x distance per base pair = 1 x 10^6 x 0.34 x 10^-9 m = 0.34 x 10^-3 m = 0.34 mm. Using the same method, the diploid human genome of about 6.6 x 10^9 bp gives about 2.2 m of DNA. Such calculations are frequent in NEET, so remember 0.34 nm per bp and convert units carefully.",
+     "l": 3
+    },
+    {
+     "q": "In the Meselson and Stahl experiment, E. coli grown for many generations in 15NH4Cl medium was transferred to 14NH4Cl medium. After two generations (about 40 minutes), the DNA extracted would show:",
+     "o": [
+      "only hybrid (15N/14N) DNA",
+      "only light (14N) DNA",
+      "50 per cent hybrid and 50 per cent light DNA",
+      "50 per cent heavy and 50 per cent light DNA",
+      "25 per cent heavy, 50 per cent hybrid and 25 per cent light DNA"
+     ],
+     "a": 2,
+     "e": "Replication is semiconservative. After one generation every DNA molecule is hybrid (one 15N strand, one 14N strand). In the second generation each hybrid molecule gives one hybrid and one fully light molecule, so the ratio is 1 hybrid : 1 light. Heavy DNA never reappears after transfer, which rules out conservative replication. The density bands were separated by CsCl density gradient centrifugation.",
+     "l": 3
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): In the absence of lactose, the structural genes of the lac operon are not transcribed.\nReason (R): The repressor protein coded by the i gene binds to the operator and prevents RNA polymerase from transcribing the operon.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both statements are true and R explains A. The i gene is constitutively expressed; its repressor binds the operator and blocks transcription of z, y and a. When lactose (the inducer) is present, it binds the repressor and inactivates it, so RNA polymerase can transcribe the polycistronic mRNA for beta-galactosidase, permease and transacetylase. This is negative regulation.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: The genetic code is degenerate because some amino acids are coded by more than one codon.\nStatement II: UAA, UAG and UGA are stop codons that do not code for any amino acid.\nChoose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement I is correct only for mitochondrial genes."
+     ],
+     "a": 0,
+     "e": "Both statements are correct. 61 of the 64 codons code for amino acids, so many amino acids have more than one codon (degeneracy). UAA, UAG and UGA are termination codons. AUG has a dual role: it codes for methionine and acts as the initiator codon. The code is also unambiguous, nearly universal and read in a contiguous fashion without punctuation.",
+     "l": 1
+    },
+    {
+     "q": "Consider these statements about the Human Genome Project findings:\nI. The human genome contains about 3164.7 million nucleotide bases.\nII. Less than 2 per cent of the genome codes for proteins.\nIII. Chromosome 1 has the most genes and the Y chromosome the fewest.\nIV. Repeated sequences make up a very small, negligible part of the genome.\nWhich statements are correct?",
+     "o": [
+      "I and II only",
+      "I, II and III only",
+      "II and IV only",
+      "III and IV only",
+      "I, II, III and IV"
+     ],
+     "a": 1,
+     "e": "Statements I, II and III are correct according to the salient features of the HGP: about 3164.7 million bp, less than 2 per cent coding, chromosome 1 with the most genes and Y with the fewest. Statement IV is wrong: repeated sequences make up a very large portion of the genome; they are thought to have no direct coding function but shed light on chromosome structure, dynamics and evolution.",
+     "l": 3
+    },
+    {
+     "q": "DNA fingerprinting, developed by Alec Jeffreys, is based mainly on polymorphism in:",
+     "o": [
+      "Exons coding for haemoglobin",
+      "Start and stop codons",
+      "Ribosomal RNA genes",
+      "Mitochondrial ATP synthase genes",
+      "Variable number tandem repeats (VNTRs)"
+     ],
+     "a": 4,
+     "e": "DNA fingerprinting uses repetitive DNA. Satellite DNA separates as minor peaks in density gradient centrifugation, and VNTRs (a class of mini-satellites) vary in copy number between individuals, giving different band sizes after Southern blotting with a labelled probe. It is used in forensics, paternity disputes and population studies. Coding exons are highly conserved and are not useful for distinguishing individuals.",
+     "l": 2
+    },
+    {
+     "q": "In a randomly mating population in Hardy-Weinberg equilibrium, 16 per cent of individuals show a recessive phenotype (aa). What is the frequency of heterozygous individuals (Aa)?",
+     "o": [
+      "0.24",
+      "0.36",
+      "0.40",
+      "0.48",
+      "0.60"
+     ],
+     "a": 3,
+     "e": "q^2 = 0.16, so q = 0.4 and p = 1 - 0.4 = 0.6. The frequency of heterozygotes is 2pq = 2 x 0.6 x 0.4 = 0.48. The frequency of AA is p^2 = 0.36, and 0.36 + 0.48 + 0.16 = 1, which checks the answer. Disturbing factors such as gene flow, genetic drift, mutation, recombination and natural selection change these frequencies over generations.",
+     "l": 3
+    },
+    {
+     "q": "The wings of a butterfly and the wings of a bird are an example of:",
+     "o": [
+      "Homologous organs showing divergent evolution",
+      "Analogous organs showing convergent evolution",
+      "Vestigial organs",
+      "Atavism",
+      "Adaptive radiation from a single ancestor"
+     ],
+     "a": 1,
+     "e": "Butterfly and bird wings perform the same function (flight) but have different anatomy and origin, so they are analogous organs resulting from convergent evolution. Homologous organs, such as the forelimbs of whales, bats, cheetahs and humans, share the same basic structure but perform different functions, showing divergent evolution. Other analogous examples include the eye of octopus and mammals.",
+     "l": 1
+    },
+    {
+     "q": "In post-industrialised England, dark-winged moths outnumbered white-winged moths on soot-covered tree trunks. This change is best explained by:",
+     "o": [
+      "Use and disuse of organs",
+      "Mutation pressure induced by smoke",
+      "Inheritance of acquired characters",
+      "Natural selection by predators",
+      "Genetic drift in small populations"
+     ],
+     "a": 3,
+     "e": "Industrial melanism is a classic example of natural selection. On dark, lichen-free trunks, white moths were easily seen and eaten by birds, while dark moths survived and reproduced more. No new variation was created by smoke; the dark form already existed. Use and disuse and inheritance of acquired characters are Lamarckian ideas that are not accepted. Genetic drift is random and not linked to camouflage.",
+     "l": 1
+    },
+    {
+     "q": "The restriction endonuclease EcoRI recognises a palindromic sequence and cuts DNA between which bases?",
+     "o": [
+      "Between A and T in 5'-GAATTC-3'",
+      "Between G and A in 5'-GAATTC-3'",
+      "Between T and C in 5'-GAATTC-3'",
+      "Between C and G in 5'-CCGG-3'",
+      "Between G and G in 5'-GGATCC-3'"
+     ],
+     "a": 1,
+     "e": "EcoRI recognises the palindrome 5'-GAATTC-3' and cuts each strand between G and A, a little away from the centre of the palindrome. This produces single-stranded overhangs called sticky ends (AATT) that help DNA ligase join fragments. The name comes from E. coli (E, co), strain RY13 (R) and the order of isolation (I). GGATCC is the BamHI site.",
+     "l": 1
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Recombinant bacterial colonies grown on a medium containing a chromogenic substrate appear white, while non-recombinant colonies appear blue.\nReason (R): Insertion of foreign DNA into the coding sequence of the lacZ gene inactivates beta-galactosidase.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. In blue-white selection, the cloning site lies within lacZ, which codes for beta-galactosidase. Non-recombinant plasmids have an intact enzyme that cleaves the chromogenic substrate to give blue colonies. An insert disrupts lacZ (insertional inactivation), so recombinants cannot produce the colour and remain white. This replaced the more cumbersome double-antibiotic selection.",
+     "l": 2
+    },
+    {
+     "q": "In pBR322, foreign DNA is ligated at the BamHI site, which lies in the tetracycline resistance gene. Transformed cells carrying the recombinant plasmid will:",
+     "o": [
+      "grow on both ampicillin and tetracycline media",
+      "grow on tetracycline but not on ampicillin",
+      "grow on ampicillin but not on tetracycline",
+      "grow on neither ampicillin nor tetracycline",
+      "grow only in the absence of any antibiotic and turn blue"
+     ],
+     "a": 2,
+     "e": "Insertion at BamHI inactivates the tetR gene, but ampR remains functional. Recombinants therefore grow on ampicillin and die on tetracycline, while non-recombinant transformants grow on both. This is insertional inactivation used for selection. Untransformed cells grow on neither antibiotic. Colour-based selection relates to lacZ in other vectors, not pBR322.",
+     "l": 2
+    },
+    {
+     "q": "Starting with a single double-stranded DNA template, how many copies of the target DNA are theoretically obtained after 5 cycles of PCR, assuming 100 per cent efficiency?",
+     "o": [
+      "5",
+      "10",
+      "25",
+      "32",
+      "64"
+     ],
+     "a": 3,
+     "e": "Each PCR cycle (denaturation, annealing of primers and extension by thermostable Taq polymerase) doubles the number of DNA molecules. After n cycles, the number of copies is 2^n, so after 5 cycles 2^5 = 32 copies are formed. About 30 cycles give roughly a billion copies. Taq polymerase, from Thermus aquaticus, survives the high denaturation temperature.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following pairs is correctly matched with respect to biotechnological applications in agriculture?",
+     "o": [
+      "cryIAb - controls cotton bollworm only",
+      "Ti plasmid - causes tumours in insects",
+      "Bt toxin - is active in the alkaline gut of humans",
+      "Agrobacterium - transfers T-DNA into animal cells",
+      "RNA interference - protects tobacco from Meloidogyne incognita"
+     ],
+     "a": 4,
+     "e": "Tobacco plants were protected from the nematode Meloidogyne incognita using RNAi: nematode-specific genes were introduced with Agrobacterium so that dsRNA silenced the parasite's mRNA. cryIAb controls corn borer, while cryIAc and cryIIAb control cotton bollworms. Bt protoxin is activated only in the alkaline gut of insects, not humans. Agrobacterium and its Ti plasmid infect dicot plants.",
+     "l": 3
+    },
+    {
+     "q": "The first clinical gene therapy, given in 1990 to a four-year-old girl, was for a deficiency of which enzyme?",
+     "o": [
+      "Hexosaminidase",
+      "Beta-galactosidase",
+      "Phenylalanine hydroxylase",
+      "Adenosine deaminase",
+      "Glucose-6-phosphate dehydrogenase"
+     ],
+     "a": 3,
+     "e": "The girl had adenosine deaminase (ADA) deficiency, which damages the immune system. Lymphocytes were grown in culture, a functional ADA cDNA was introduced with a retroviral vector, and the cells were returned to the patient. Since these cells are not immortal, periodic infusions are needed; introducing the gene into cells at early embryonic stages could be a permanent cure.",
+     "l": 3
+    },
+    {
+     "q": "Which one is correct regarding genetically engineered human insulin produced by Eli Lilly in 1983?",
+     "o": [
+      "It was produced as proinsulin with the C peptide retained",
+      "It was extracted from the pancreas of transgenic pigs",
+      "Two DNA sequences for chains A and B were introduced into E. coli and the chains were combined by disulphide bonds",
+      "It is a single polypeptide with no disulphide bonds",
+      "It was produced in transgenic cows' milk"
+     ],
+     "a": 2,
+     "e": "Eli Lilly prepared two DNA sequences corresponding to the A and B chains of human insulin, introduced them into plasmids of E. coli, produced the chains separately, and then joined them by creating disulphide bonds. Mature insulin lacks the C peptide that is present in proinsulin. Earlier insulin came from slaughtered cattle and pigs, which caused allergies in some patients.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uin_bio_human",
+   "title": "Human Physiology, Reproduction and Health",
+   "minutes": 8,
+   "summary": [
+    [
+     "Breathing",
+     "Respiratory volumes: TV about 500 mL, IRV 2500-3000 mL, ERV 1000-1100 mL, RV 1100-1200 mL. Gas exchange depends on partial pressure gradients, solubility and the thin respiratory membrane. About 97 per cent of O2 is carried by haemoglobin; CO2 is carried about 70 per cent as bicarbonate, 20-25 per cent as carbamino-haemoglobin and 7 per cent dissolved."
+    ],
+    [
+     "Body fluids and circulation",
+     "Neutrophils are the most abundant WBCs, basophils the least. Rh incompatibility causes erythroblastosis foetalis. The SAN is the pacemaker; a cardiac cycle lasts about 0.8 s and cardiac output is about 5 L/min. ECG: P (atrial depolarisation), QRS (ventricular depolarisation), T (ventricular repolarisation)."
+    ],
+    [
+     "Excretion",
+     "Ammonotelic, ureotelic and uricotelic animals differ by water availability. GFR is about 125 mL/min (180 L/day); about 99 per cent is reabsorbed. Henle's loop and vasa recta form a counter-current that concentrates urine. Renin-angiotensin, ADH and ANF regulate kidney function."
+    ],
+    [
+     "Locomotion",
+     "Sliding filament theory: Ca2+ binds troponin, myosin heads form cross bridges, I band shortens while A band stays constant. The skeleton has 206 bones and 12 pairs of ribs (7 true, 3 false, 2 floating). Disorders include myasthenia gravis, tetany, gout and osteoporosis."
+    ],
+    [
+     "Neural control",
+     "Resting potential results from higher K+ permeability and the Na+-K+ pump (3 Na+ out, 2 K+ in). Saltatory conduction in myelinated fibres is fast. The hypothalamus controls temperature, hunger and thirst; the medulla controls respiration and cardiovascular reflexes; the corpus callosum connects the hemispheres."
+    ],
+    [
+     "Chemical coordination",
+     "Peptide hormones act through membrane receptors and second messengers; steroid hormones through intracellular receptors. Key disorders: diabetes insipidus (ADH), acromegaly (excess GH in adults), cretinism and Graves' disease (thyroid). ANF lowers blood pressure; melatonin regulates diurnal rhythm."
+    ],
+    [
+     "Human reproduction",
+     "One primary spermatocyte gives four sperms; one primary oocyte gives one ovum. The LH surge induces ovulation. Fertilisation occurs in the ampullary region; the blastocyst implants. Placenta secretes hCG, hPL, oestrogens and progestogens; relaxin comes from the ovary late in pregnancy."
+    ],
+    [
+     "Reproductive health",
+     "Cu-IUDs suppress sperm motility; hormone IUDs make the uterus unsuitable for implantation; Saheli is a weekly pill. ART: ZIFT (up to 8 blastomeres into the fallopian tube), IUT (more than 8 into the uterus), GIFT, ICSI, AI."
+    ],
+    [
+     "Human health and disease",
+     "Malaria (Plasmodium; haemozoin causes fever), typhoid (Salmonella typhi; Widal test), antibodies H2L2, colostrum IgA (passive immunity). HIV uses macrophages as a factory and destroys helper T cells; ELISA is used for diagnosis."
+    ]
+   ],
+   "mustKnow": [
+    "Vital capacity = ERV + TV + IRV; total lung capacity = VC + RV.",
+    "CO2 is 20-25 times more soluble than O2; about 70 per cent of CO2 travels as bicarbonate.",
+    "Cardiac output = stroke volume x heart rate, about 5 L/min; SAN generates 70-75 action potentials per minute.",
+    "P wave: atrial depolarisation; QRS: ventricular depolarisation; T wave: ventricular repolarisation.",
+    "GFR about 125 mL/min or 180 L/day; nearly 99 per cent of filtrate is reabsorbed.",
+    "Ca2+ binds troponin to unmask active sites on actin; I band shortens, A band does not.",
+    "Na+-K+ pump moves 3 Na+ out and 2 K+ in; myelinated fibres show saltatory conduction.",
+    "Steroid hormones use intracellular receptors; peptide hormones use second messengers.",
+    "LH surge around day 14 induces ovulation; fertilisation in the ampullary region.",
+    "ZIFT: embryo up to 8 blastomeres into fallopian tube; IUT: more than 8 into uterus."
+   ],
+   "haps": [
+    {
+     "f": "Which capacity excludes residual volume?",
+     "b": "Vital capacity (ERV + TV + IRV). Total lung capacity includes RV.",
+     "hot": true
+    },
+    {
+     "f": "ECG waves?",
+     "b": "P: atrial depolarisation; QRS: ventricular depolarisation; T: ventricular repolarisation."
+    },
+    {
+     "f": "Daily glomerular filtrate and urine?",
+     "b": "About 180 L filtrate per day; about 1-1.5 L urine, since about 99 per cent is reabsorbed."
+    },
+    {
+     "f": "Which band does not change during muscle contraction?",
+     "b": "A band retains its length; I band shortens and Z lines come closer.",
+     "hot": true
+    },
+    {
+     "f": "Cause of chills and fever in malaria?",
+     "b": "Haemozoin released when infected RBCs rupture."
+    },
+    {
+     "f": "ZIFT vs IUT?",
+     "b": "ZIFT: embryo up to 8 blastomeres into fallopian tube. IUT: embryo with more than 8 blastomeres into uterus."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The volume of air that remains in the lungs even after a forcible expiration is called:",
+     "o": [
+      "Tidal volume",
+      "Expiratory reserve volume",
+      "Residual volume",
+      "Vital capacity",
+      "Functional residual capacity"
+     ],
+     "a": 2,
+     "e": "Residual volume (about 1100-1200 mL in NCERT) is the air that cannot be expelled even by forcible expiration; it keeps alveoli from collapsing. Expiratory reserve volume is the extra air expelled forcibly after a normal expiration. Tidal volume is air moved in a normal breath. Functional residual capacity is ERV + RV, and vital capacity is ERV + TV + IRV, which excludes RV.",
+     "l": 1
+    },
+    {
+     "q": "A person has a tidal volume of 500 mL, inspiratory reserve volume of 3000 mL, expiratory reserve volume of 1100 mL and residual volume of 1200 mL. What is the total lung capacity?",
+     "o": [
+      "4600 mL",
+      "5800 mL",
+      "3500 mL",
+      "2300 mL",
+      "1700 mL"
+     ],
+     "a": 1,
+     "e": "Total lung capacity = RV + ERV + TV + IRV = 1200 + 1100 + 500 + 3000 = 5800 mL. Vital capacity (ERV + TV + IRV) would be 4600 mL, inspiratory capacity (TV + IRV) 3500 mL, functional residual capacity (ERV + RV) 2300 mL, and expiratory capacity (TV + ERV) 1600 mL. Identify which volumes each capacity includes before adding.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Although the partial pressure gradient for CO2 between blood and alveoli is much smaller than that of O2, CO2 diffuses efficiently across the respiratory membrane.\nReason (R): The solubility of CO2 is 20-25 times higher than that of O2, so the amount of CO2 that can diffuse per unit difference in partial pressure is much higher.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both statements are true and R explains A. The pCO2 gradient is only from about 45 to 40 mm Hg, while pO2 goes from about 104 to 40 mm Hg, yet CO2 exchange is adequate because CO2 is far more soluble. The respiratory membrane is also very thin (less than a millimetre in total thickness of its three layers), which favours diffusion of both gases.",
+     "l": 2
+    },
+    {
+     "q": "Which set of conditions in the tissues favours dissociation of oxygen from oxyhaemoglobin (a right shift of the oxygen dissociation curve)?",
+     "o": [
+      "High pO2, low pCO2, low H+ concentration, lower temperature",
+      "Low pCO2, high pH, lower temperature",
+      "High pO2, high pCO2, low temperature",
+      "Low pO2, high pCO2, high H+ concentration, higher temperature",
+      "Low pO2, low H+ concentration, low temperature"
+     ],
+     "a": 3,
+     "e": "In tissues, low pO2, high pCO2, high H+ (low pH) and higher temperature reduce haemoglobin's affinity for oxygen, so oxygen is released. In the alveoli the opposite conditions (high pO2, low pCO2, less H+, lower temperature) favour formation of oxyhaemoglobin. The curve is sigmoid, and under these tissue conditions every 100 mL of oxygenated blood delivers about 5 mL of O2.",
+     "l": 2
+    },
+    {
+     "q": "About what proportion of carbon dioxide is transported from tissues to lungs as bicarbonate?",
+     "o": [
+      "About 7 per cent",
+      "About 20-25 per cent",
+      "About 70 per cent",
+      "About 50 per cent",
+      "About 97 per cent"
+     ],
+     "a": 2,
+     "e": "About 70 per cent of CO2 is carried as bicarbonate, formed with the help of carbonic anhydrase, which is present in high concentration in RBCs. About 20-25 per cent is carried by haemoglobin as carbamino-haemoglobin and about 7 per cent is dissolved in plasma. The figure 97 per cent belongs to oxygen, which is carried mostly by haemoglobin in RBCs, with about 3 per cent dissolved in plasma.",
+     "l": 2
+    },
+    {
+     "q": "Which white blood cells are the most abundant in human blood?",
+     "o": [
+      "Lymphocytes",
+      "Monocytes",
+      "Neutrophils",
+      "Basophils",
+      "Eosinophils"
+     ],
+     "a": 2,
+     "e": "Neutrophils form about 60-65 per cent of total WBCs and are phagocytic. Lymphocytes form 20-25 per cent and are responsible for immune responses; monocytes 6-8 per cent; eosinophils 2-3 per cent, associated with allergic reactions; basophils are the least (0.5-1 per cent) and secrete histamine, serotonin and heparin. Exam questions often ask both the most and least abundant types.",
+     "l": 1
+    },
+    {
+     "q": "Erythroblastosis foetalis can occur when:",
+     "o": [
+      "an Rh-positive mother carries an Rh-negative foetus in her first pregnancy",
+      "the father is Rh-negative and the mother Rh-positive",
+      "an Rh-negative mother carries an Rh-negative foetus",
+      "both parents have blood group O",
+      "an Rh-negative mother carries an Rh-positive foetus in a subsequent pregnancy"
+     ],
+     "a": 4,
+     "e": "When an Rh-negative mother carries an Rh-positive foetus, Rh antigens may reach her blood at delivery of the first child, and she makes anti-Rh antibodies. In a later Rh-positive pregnancy these antibodies cross the placenta and destroy foetal RBCs, causing severe anaemia and jaundice. The first child is usually unaffected. It is prevented by giving anti-Rh antibodies to the mother immediately after the first delivery.",
+     "l": 2
+    },
+    {
+     "q": "If the heart rate of a person is 72 beats per minute and the stroke volume is 70 mL, the cardiac output will be approximately:",
+     "o": [
+      "142 mL per minute",
+      "720 mL per minute",
+      "5040 mL per minute",
+      "7200 mL per minute",
+      "50.4 L per minute"
+     ],
+     "a": 2,
+     "e": "Cardiac output = stroke volume x heart rate = 70 mL x 72 = 5040 mL per minute, roughly 5 litres. This matches the NCERT statement that the cardiac output of a healthy person averages about 5000 mL. With 72 beats per minute, each cardiac cycle lasts 60/72, about 0.8 second. Athletes have higher cardiac output under exertion.",
+     "l": 2
+    },
+    {
+     "q": "In a standard ECG, the QRS complex represents:",
+     "o": [
+      "depolarisation of the atria",
+      "depolarisation of the ventricles",
+      "repolarisation of the atria",
+      "repolarisation of the ventricles",
+      "closure of the semilunar valves"
+     ],
+     "a": 1,
+     "e": "The P wave represents atrial depolarisation, the QRS complex represents ventricular depolarisation that initiates ventricular contraction, and the T wave represents return of the ventricles to normal (repolarisation). The end of the T wave marks the end of systole. By counting QRS complexes in a given time, heart rate can be determined. Valve closure produces heart sounds, not ECG waves.",
+     "l": 1
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): The sino-atrial node is called the pacemaker of the human heart.\nReason (R): The SAN can generate the maximum number of action potentials (about 70-75 per minute) and therefore initiates and maintains the rhythmic contractile activity of the heart.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both statements are correct and R explains A. Nodal tissue is autoexcitable, but the SAN, located in the right upper corner of the right atrium, generates action potentials at the highest rate, so it sets the pace. The impulse passes to the AVN, then the bundle of His, bundle branches and Purkinje fibres. The AVN would take over only at a lower rate.",
+     "l": 2
+    },
+    {
+     "q": "Consider the following statements about circulation in vertebrates:\nI. Fishes have a two-chambered heart and single circulation.\nII. Amphibians and most reptiles have a three-chambered heart in which the left atrium receives oxygenated blood.\nIII. Crocodiles, birds and mammals have a four-chambered heart.\nIV. In amphibians, oxygenated and deoxygenated blood are kept completely separate.\nWhich statements are correct?",
+     "o": [
+      "I and II only",
+      "I, II and III only",
+      "II, III and IV only",
+      "I and IV only",
+      "I, II, III and IV"
+     ],
+     "a": 1,
+     "e": "Statement IV is incorrect: in amphibians and reptiles (except crocodiles) the single ventricle receives blood from both atria, so mixed blood is pumped out; this is incomplete double circulation. Fishes pump only deoxygenated blood to the gills (single circulation) with two chambers. Crocodiles, birds and mammals have two atria and two ventricles with complete separation, giving double circulation.",
+     "l": 3
+    },
+    {
+     "q": "Which group of animals is correctly matched with its main nitrogenous excretory product?",
+     "o": [
+      "Bony fishes - uric acid",
+      "Mammals - ammonia",
+      "Marine fishes - ammonia only, never urea",
+      "Insects - urea",
+      "Birds and land snails - uric acid"
+     ],
+     "a": 4,
+     "e": "Birds, reptiles, land snails and insects are uricotelic: they excrete uric acid as pellets or paste with minimum water loss. Many bony fishes, aquatic amphibians and aquatic insects are ammonotelic. Mammals, many terrestrial amphibians and marine fishes are ureotelic. Ammonia is the most toxic and needs the most water; uric acid is the least toxic and needs the least water.",
+     "l": 1
+    },
+    {
+     "q": "If the glomerular filtration rate of a healthy adult is 125 mL per minute, approximately how much filtrate is formed in a day, and roughly how much urine is excreted?",
+     "o": [
+      "18 L filtrate, 1.5 L urine",
+      "180 L filtrate, about 1.5 L urine",
+      "180 L filtrate, 18 L urine",
+      "1.8 L filtrate, 1.5 L urine",
+      "125 L filtrate, 12.5 L urine"
+     ],
+     "a": 1,
+     "e": "125 mL per minute x 1440 minutes = 180,000 mL, i.e. about 180 L per day. Since nearly 99 per cent of the filtrate is reabsorbed by the renal tubules, only about 1-1.5 L of urine is released daily. This shows how important tubular reabsorption is. The glomerular filtrate passes through three layers: glomerular endothelium, basement membrane and the epithelium of Bowman's capsule (podocytes).",
+     "l": 3
+    },
+    {
+     "q": "Consider the following statements about the counter-current mechanism in the human kidney:\nI. The descending limb of Henle's loop is permeable to water but almost impermeable to electrolytes.\nII. The ascending limb is impermeable to water but allows transport of electrolytes.\nIII. Osmolarity increases from about 300 mOsmol/L in the cortex to about 1200 mOsmol/L in the inner medulla.\nIV. NaCl and urea help maintain the medullary concentration gradient.\nWhich statements are correct?",
+     "o": [
+      "I and II only",
+      "II and III only",
+      "I, II and IV only",
+      "III and IV only",
+      "I, II, III and IV"
+     ],
+     "a": 4,
+     "e": "All four statements are correct. Opposite flow in the two limbs of Henle's loop and in the vasa recta creates a counter-current. NaCl is transported by the ascending limb and exchanged with the descending limb of the vasa recta, and small amounts of urea enter the thin ascending limb, then return to the interstitium from the collecting tubule. This gradient allows mammals to produce concentrated (hypertonic) urine.",
+     "l": 3
+    },
+    {
+     "q": "A fall in glomerular blood flow or glomerular blood pressure activates the juxtaglomerular cells to release:",
+     "o": [
+      "Antidiuretic hormone",
+      "Renin",
+      "Atrial natriuretic factor",
+      "Aldosterone directly",
+      "Erythropoietin"
+     ],
+     "a": 1,
+     "e": "JG cells release renin, which converts angiotensinogen in blood to angiotensin I and then to angiotensin II, a powerful vasoconstrictor that raises glomerular blood pressure and GFR. Angiotensin II also stimulates the adrenal cortex to release aldosterone, which increases Na+ and water reabsorption. ADH comes from the neurohypophysis and ANF from the atria; ANF opposes the renin-angiotensin mechanism.",
+     "l": 2
+    },
+    {
+     "q": "During contraction of a skeletal muscle fibre, which change is observed in the sarcomere?",
+     "o": [
+      "The A band shortens while the I band remains constant",
+      "Both A and I bands lengthen",
+      "The I band shortens while the A band retains its length",
+      "The Z lines move away from each other",
+      "Thick filaments shorten by losing myosin"
+     ],
+     "a": 2,
+     "e": "According to the sliding filament theory, thin (actin) filaments slide over thick (myosin) filaments toward the centre of the sarcomere. Z lines are pulled closer, so the sarcomere and the I band shorten, but the A band, which corresponds to the length of thick filaments, retains its length. The filaments themselves do not shorten; they only overlap more.",
+     "l": 2
+    },
+    {
+     "q": "In skeletal muscle, calcium ions released from the sarcoplasmic reticulum initiate contraction by binding to:",
+     "o": [
+      "Myosin heads",
+      "Troponin on the thin filaments",
+      "Tropomyosin",
+      "Actin monomers directly",
+      "Acetylcholine receptors"
+     ],
+     "a": 1,
+     "e": "Ca2+ binds to the troponin subunit on actin filaments. This removes the masking of active sites on actin so that myosin heads can bind, forming cross bridges. Using energy from ATP hydrolysis, the myosin head pulls actin toward the centre of the A band. When Ca2+ is pumped back into the sarcoplasmic reticulum, the active sites are masked again and the muscle relaxes.",
+     "l": 2
+    },
+    {
+     "q": "Match the disorder with its cause:\nP. Myasthenia gravis\nQ. Tetany\nR. Gout\nS. Osteoporosis\n(i) Low Ca2+ in body fluid\n(ii) Autoimmune disorder of the neuromuscular junction\n(iii) Decreased bone mass, often linked to low oestrogen\n(iv) Accumulation of uric acid crystals in joints",
+     "o": [
+      "P-(ii), Q-(i), R-(iv), S-(iii)",
+      "P-(i), Q-(ii), R-(iii), S-(iv)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(iv), Q-(i), R-(ii), S-(iii)",
+      "P-(iii), Q-(i), R-(iv), S-(ii)"
+     ],
+     "a": 0,
+     "e": "Myasthenia gravis is an autoimmune disease affecting the neuromuscular junction, leading to fatigue and paralysis of skeletal muscle. Tetany involves rapid spasms due to low Ca2+. Gout is inflammation of joints due to uric acid crystals. Osteoporosis is an age-related decrease in bone mass with higher fracture risk, often linked to decreased oestrogen. Muscular dystrophy and arthritis are other disorders in this list.",
+     "l": 3
+    },
+    {
+     "q": "At rest, the inside of an axon is negatively charged with respect to the outside mainly because:",
+     "o": [
+      "the membrane is more permeable to Na+ than to K+",
+      "chloride ions are actively pumped out",
+      "negatively charged proteins leave the axon continuously",
+      "the sodium-potassium pump moves 3 Na+ out and 2 K+ in, and the membrane is more permeable to K+ than to Na+",
+      "acetylcholine accumulates inside the axon"
+     ],
+     "a": 3,
+     "e": "In the resting state, the axonal membrane is comparatively more permeable to K+ and nearly impermeable to Na+, and also impermeable to the negatively charged proteins of the axoplasm. The Na+-K+ pump transports 3 Na+ outwards for every 2 K+ inwards. As a result, the inner surface is negative and the outer surface positive, giving the resting potential. A stimulus makes the membrane freely permeable to Na+.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): A nerve impulse is conducted faster along a myelinated fibre than along a non-myelinated fibre of the same diameter.\nReason (R): In myelinated fibres, the impulse jumps from one node of Ranvier to the next.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. The myelin sheath, formed by Schwann cells in the PNS, insulates the axon, and depolarisation occurs only at the nodes of Ranvier, the gaps between adjacent sheaths. The impulse therefore jumps from node to node (saltatory conduction), which is faster and more energy efficient. Non-myelinated fibres are common in autonomous and somatic neural systems.",
+     "l": 2
+    },
+    {
+     "q": "Which part of the human brain contains centres that control body temperature, urge for eating and drinking, and also has neurosecretory cells?",
+     "o": [
+      "Hypothalamus",
+      "Medulla oblongata",
+      "Cerebellum",
+      "Corpus callosum",
+      "Pons"
+     ],
+     "a": 0,
+     "e": "The hypothalamus, at the base of the thalamus in the forebrain, contains centres for body temperature, eating and drinking, and groups of neurosecretory cells that secrete hypothalamic hormones. The medulla controls respiration, cardiovascular reflexes and gastric secretions. Pons consists of fibre tracts interconnecting different regions of the brain. The corpus callosum connects the two cerebral hemispheres.",
+     "l": 1
+    },
+    {
+     "q": "The tract of nerve fibres that connects the left and right cerebral hemispheres is called:",
+     "o": [
+      "Pons",
+      "Thalamus",
+      "Medulla",
+      "Corpus callosum",
+      "Spinal cord"
+     ],
+     "a": 3,
+     "e": "The cerebrum is divided longitudinally into left and right cerebral hemispheres connected by a tract of nerve fibres called the corpus callosum. The outer cerebral cortex is grey matter, and the inner part has white matter because of myelinated tracts. The thalamus is the major coordinating centre for sensory and motor signalling and is wrapped by the cerebrum. Pons and medulla belong to the hindbrain.",
+     "l": 1
+    },
+    {
+     "q": "Match the hormone condition with its cause:\nP. Diabetes insipidus\nQ. Acromegaly\nR. Cretinism\nS. Exophthalmic goitre (Graves' disease)\n(i) Excess growth hormone in adults\n(ii) Deficiency of ADH\n(iii) Hyperthyroidism\n(iv) Hypothyroidism during development",
+     "o": [
+      "P-(i), Q-(ii), R-(iii), S-(iv)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(iv), Q-(i), R-(ii), S-(iii)",
+      "P-(ii), Q-(i), R-(iv), S-(iii)",
+      "P-(iii), Q-(i), R-(iv), S-(ii)"
+     ],
+     "a": 3,
+     "e": "Impaired ADH synthesis or release causes diabetes insipidus with excessive water loss and dehydration. Excess growth hormone in adults, especially middle age, causes acromegaly with disfigurement of the face. Hypothyroidism during pregnancy causes defective development of the baby, leading to cretinism (stunted growth, mental retardation). Graves' disease is a form of hyperthyroidism with enlarged thyroid and protruding eyeballs.",
+     "l": 3
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Steroid hormones such as cortisol and testosterone mostly regulate gene expression in target cells.\nReason (R): Steroid hormones are lipid soluble and interact with intracellular receptors, forming hormone-receptor complexes that act on the genome.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. Being lipid-soluble, steroid hormones and iodothyronines pass through the plasma membrane and bind to intracellular (mostly nuclear) receptors; the complex interacts with DNA and regulates gene expression or chromosome function. Protein and peptide hormones such as insulin and FSH bind to membrane receptors and act through second messengers such as cAMP, IP3 and Ca2+.",
+     "l": 3
+    },
+    {
+     "q": "Atrial natriuretic factor (ANF), secreted by the atrial wall of the heart, acts to:",
+     "o": [
+      "increase blood pressure by constriction of blood vessels",
+      "stimulate secretion of renin",
+      "increase water reabsorption in collecting ducts",
+      "decrease blood pressure by causing dilation of blood vessels",
+      "increase blood glucose levels"
+     ],
+     "a": 3,
+     "e": "When blood pressure is increased, ANF is released from the atrial wall and causes dilation of blood vessels, which lowers blood pressure. It therefore acts as a check on the renin-angiotensin mechanism. ADH increases water reabsorption, the JG apparatus secretes renin, and glucagon raises blood glucose. NCERT also lists erythropoietin from the kidney and gastrointestinal hormones among hormones from non-endocrine tissues.",
+     "l": 1
+    },
+    {
+     "q": "Which hormone is secreted by the pineal gland and helps regulate the 24-hour (diurnal) rhythm of the body?",
+     "o": [
+      "Thymosin",
+      "Calcitonin",
+      "Oxytocin",
+      "Cortisol",
+      "Melatonin"
+     ],
+     "a": 4,
+     "e": "The pineal gland, on the dorsal side of the forebrain, secretes melatonin, which regulates the diurnal rhythm of sleep-wake cycle and body temperature and also influences metabolism, pigmentation, the menstrual cycle and defence capability. Thymosins come from the thymus and help differentiate T-lymphocytes. Oxytocin is released from the posterior pituitary, cortisol from the adrenal cortex and calcitonin from the thyroid.",
+     "l": 1
+    },
+    {
+     "q": "From 100 primary spermatocytes and 100 primary oocytes, how many functional gametes are produced, respectively?",
+     "o": [
+      "100 sperms and 100 ova",
+      "200 sperms and 100 ova",
+      "400 sperms and 100 ova",
+      "400 sperms and 400 ova",
+      "100 sperms and 400 ova"
+     ],
+     "a": 2,
+     "e": "Each primary spermatocyte completes meiosis to form four spermatids that become four sperms, giving 400 sperms. Each primary oocyte forms only one functional ovum because meiotic divisions are unequal: the first produces a secondary oocyte and a first polar body, and the second (completed only after sperm entry) produces the ovum and a second polar body. So 100 oocytes give 100 ova.",
+     "l": 3
+    },
+    {
+     "q": "In a 28-day menstrual cycle, ovulation is induced by:",
+     "o": [
+      "a fall in progesterone at the end of the cycle",
+      "a sudden fall in oestrogen at the beginning of the cycle",
+      "a rise in hCG from the placenta",
+      "relaxin secreted by the ovary",
+      "the LH surge at about the middle of the cycle"
+     ],
+     "a": 4,
+     "e": "Both LH and FSH reach a peak in the middle of the cycle, around the 14th day. The rapid secretion of LH, called the LH surge, induces rupture of the Graafian follicle and release of the ovum. The remaining follicle becomes the corpus luteum, which secretes large amounts of progesterone to maintain the endometrium. In the absence of fertilisation, the corpus luteum degenerates and menstruation follows.",
+     "l": 1
+    },
+    {
+     "q": "Which of the following statements about fertilisation and implantation in humans is correct?",
+     "o": [
+      "Fertilisation normally takes place in the uterus",
+      "The trophoblast gives rise to the embryo proper",
+      "Fertilisation takes place in the ampullary region of the fallopian tube and the blastocyst gets implanted in the endometrium",
+      "Implantation occurs at the morula stage in the cervix",
+      "The inner cell mass forms the placenta only"
+     ],
+     "a": 2,
+     "e": "Fertilisation occurs only when ovum and sperms are transported simultaneously to the ampullary region of the fallopian tube. Cleavage produces a morula and then a blastocyst, which becomes embedded in the endometrium (implantation). The outer trophoblast attaches to the endometrium and contributes to the placenta through chorionic villi, while the inner cell mass differentiates into the embryo. Inner cell mass cells act as stem cells.",
+     "l": 2
+    },
+    {
+     "q": "Consider these statements about hormones of pregnancy:\nI. The placenta secretes hCG, hPL, oestrogens and progestogens.\nII. Relaxin is secreted by the ovary in the later phase of pregnancy.\nIII. hCG, hPL and relaxin are produced in women only during pregnancy.\nIV. Oxytocin from the anterior pituitary causes the foetal ejection reflex.\nWhich statements are correct?",
+     "o": [
+      "I and II only",
+      "I, II and III only",
+      "II and IV only",
+      "I, III and IV only",
+      "I, II, III and IV"
+     ],
+     "a": 1,
+     "e": "Statements I, II and III follow NCERT: the placenta acts as an endocrine tissue, relaxin is secreted by the ovary in late pregnancy, and hCG, hPL and relaxin are produced only during pregnancy. Statement IV is wrong because oxytocin is released from the posterior pituitary (neurohypophysis), not the anterior lobe. Signals from the foetus and placenta induce mild uterine contractions, triggering oxytocin release.",
+     "l": 3
+    },
+    {
+     "q": "A couple's embryo at the 8-blastomere stage is transferred into the woman's fallopian tube after in vitro fertilisation. This technique is called:",
+     "o": [
+      "GIFT",
+      "Artificial insemination",
+      "IUT",
+      "ICSI",
+      "ZIFT"
+     ],
+     "a": 4,
+     "e": "In ZIFT (zygote intra fallopian transfer), the zygote or early embryo with up to 8 blastomeres is transferred into the fallopian tube. IUT (intra uterine transfer) transfers embryos with more than 8 blastomeres into the uterus. GIFT transfers an ovum collected from a donor into the fallopian tube of a female who cannot produce ova. ICSI injects a sperm directly into the ovum, and AI places semen into the vagina or uterus.",
+     "l": 3
+    },
+    {
+     "q": "Copper-releasing IUDs such as CuT and Multiload 375 prevent conception mainly by:",
+     "o": [
+      "blocking ovulation through suppression of LH",
+      "inducing permanent closure of the fallopian tubes",
+      "forming a physical barrier at the cervix like a diaphragm",
+      "killing the embryo after implantation",
+      "suppressing sperm motility and the fertilising capacity of sperms"
+     ],
+     "a": 4,
+     "e": "Copper ions released from Cu-IUDs suppress sperm motility and fertilising capacity. IUDs also increase phagocytosis of sperms in the uterus. Hormone-releasing IUDs (Progestasert, LNG-20) make the uterus unsuitable for implantation and the cervix hostile to sperms. Oral pills inhibit ovulation and implantation; tubectomy and vasectomy are terminal surgical methods. Saheli, a once-a-week pill, was developed at CDRI, Lucknow.",
+     "l": 2
+    },
+    {
+     "q": "The high fever and chills that recur every three to four days in malaria are caused by the release of:",
+     "o": [
+      "Sporozoites into the blood",
+      "Gametocytes into the mosquito gut",
+      "Histamine from mast cells",
+      "A toxic substance called haemozoin when RBCs rupture",
+      "Interferons from infected liver cells"
+     ],
+     "a": 3,
+     "e": "Plasmodium enters the human body as sporozoites through the bite of an infected female Anopheles mosquito. The parasites multiply in liver cells and then attack RBCs, causing their rupture. Rupture of RBCs releases haemozoin, a toxic substance responsible for chills and high recurring fever. Gametocytes develop in RBCs and are taken up by mosquitoes, where fertilisation and further development take place.",
+     "l": 2
+    },
+    {
+     "q": "Typhoid fever, caused by Salmonella typhi, is usually confirmed by which test?",
+     "o": [
+      "ELISA",
+      "Western blot",
+      "PCR for HIV",
+      "Widal test",
+      "Mantoux test"
+     ],
+     "a": 3,
+     "e": "Typhoid is confirmed by the Widal test. Salmonella typhi enters the small intestine through contaminated food and water and spreads via blood; symptoms include sustained high fever (39-40 degrees Celsius), weakness, stomach pain, constipation, headache and loss of appetite. Intestinal perforation and death may occur in severe cases. ELISA is widely used to diagnose HIV infection.",
+     "l": 1
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: In HIV infection, macrophages act as an HIV factory, continuing to produce viral particles.\nStatement II: HIV attacks helper T-lymphocytes, and their number progressively decreases in the infected person.\nChoose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement II is correct only for children below five years of age."
+     ],
+     "a": 0,
+     "e": "Both statements are correct. After entering the body, HIV infects macrophages, where its RNA is replicated into viral DNA by reverse transcriptase and incorporated into the host genome; macrophages keep producing virus. The virus then attacks helper T-lymphocytes (TH), decreasing their numbers and making the person susceptible to opportunistic infections. ELISA is a widely used diagnostic test.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uin_bio_plant_ecology",
+   "title": "Diversity, Plant Biology, Plant Reproduction and Ecology",
+   "minutes": 8,
+   "summary": [
+    [
+     "Classification",
+     "Whittaker's five kingdoms (1969): Monera, Protista, Fungi, Plantae, Animalia. Archaebacteria (methanogens, halophiles, thermoacidophiles) live in extreme habitats. Viroids are free RNA without protein coat. Diatoms form diatomaceous earth; Gonyaulax causes red tides."
+    ],
+    [
+     "Plant and animal kingdoms",
+     "Bryophytes: dominant haploid gametophyte; pteridophytes: dominant sporophyte with vascular tissue; gymnosperms: naked ovules (Cycas coralloid roots, Pinus mycorrhiza); angiosperms: double fertilisation. Animal phyla are classified by symmetry, coelom, segmentation and organisation."
+    ],
+    [
+     "Morphology and anatomy",
+     "Monocot stems have scattered, conjoint, closed bundles; dicot stems have a ring of open bundles; roots have radial bundles. Solanaceae: epipetalous stamens, swollen axile placenta, oblique carpels; Fabaceae: diadelphous stamens, marginal placentation; Liliaceae: trimerous with epiphyllous stamens."
+    ],
+    [
+     "Photosynthesis",
+     "PS II (P680) splits water and releases O2; PS I (P700). Cyclic photophosphorylation gives only ATP. The Calvin cycle needs 18 ATP and 12 NADPH per glucose. C4 plants fix CO2 with PEP carboxylase into OAA in mesophyll and use RuBisCO in bundle sheath, avoiding photorespiration."
+    ],
+    [
+     "Respiration",
+     "Glycolysis in cytoplasm (net 2 ATP), Krebs cycle in the matrix, ETS on the inner membrane. NCERT balance sheet: net 38 ATP per glucose. RQ: carbohydrates 1, fats about 0.7, proteins about 0.9. Yeast fermentation stops at about 13 per cent alcohol."
+    ],
+    [
+     "Plant growth",
+     "Arithmetic growth: Lt = L0 + rt; geometric growth: W1 = W0 e^(rt), giving a sigmoid curve in limited conditions. Auxins, gibberellins and cytokinins promote growth; ethylene ripens fruits; ABA is the stress hormone."
+    ],
+    [
+     "Sexual reproduction in plants",
+     "Tapetum nourishes pollen; exine of sporopollenin. The embryo sac is 7-celled and 8-nucleate. Double fertilisation gives a diploid zygote and triploid endosperm. Apomixis and polyembryony occur in citrus and mango; dioecy prevents both autogamy and geitonogamy."
+    ],
+    [
+     "Populations and ecosystems",
+     "Interactions: mutualism (+,+), commensalism (+,0), amensalism (-,0), parasitism and predation (+,-), competition (-,-). Logistic growth dN/dt = rN(K-N)/K. NPP = GPP - R; 10 per cent law; energy pyramid always upright; biomass pyramid inverted in the sea."
+    ],
+    [
+     "Biodiversity and conservation",
+     "Species-area relation log S = log C + Z log A (Z 0.1-0.2; 0.6-1.2 for continents). Evil Quartet: habitat loss, over-exploitation, alien invasions, co-extinctions. 34 hotspots; India has parts of three. Rivet popper hypothesis by Paul Ehrlich."
+    ]
+   ],
+   "mustKnow": [
+    "Five kingdom classification: R.H. Whittaker, 1969.",
+    "Viroids: free RNA without protein coat (T.O. Diener); potato spindle tuber disease.",
+    "Bryophytes: dominant gametophyte; pteridophytes: dominant sporophyte.",
+    "PS I reaction centre P700, PS II P680; water splitting is linked to PS II.",
+    "Calvin cycle: 18 ATP and 12 NADPH per glucose; C4 first product OAA from PEP.",
+    "RQ of fats is about 0.7; NCERT net yield of aerobic respiration is 38 ATP per glucose.",
+    "Embryo sac: 7-celled, 8-nucleate; endosperm is triploid.",
+    "Logistic growth: dN/dt = rN(K - N)/K; maximum growth at N = K/2.",
+    "Energy pyramid always upright; 10 per cent law (Lindeman).",
+    "Evil Quartet: habitat loss and fragmentation, over-exploitation, alien species invasions, co-extinctions."
+   ],
+   "haps": [
+    {
+     "f": "Calvin cycle cost of one glucose?",
+     "b": "6 turns: 18 ATP and 12 NADPH (3 ATP + 2 NADPH per CO2).",
+     "hot": true
+    },
+    {
+     "f": "C4 primary acceptor and first product?",
+     "b": "PEP accepts CO2 via PEP carboxylase, forming oxaloacetic acid (4C) in mesophyll cells."
+    },
+    {
+     "f": "Typical embryo sac?",
+     "b": "7-celled, 8-nucleate: egg apparatus (3), antipodals (3), central cell with 2 polar nuclei."
+    },
+    {
+     "f": "Which pyramid is never inverted?",
+     "b": "Pyramid of energy. Biomass pyramid is inverted in the sea.",
+     "hot": true
+    },
+    {
+     "f": "Value of Z in species-area relation?",
+     "b": "0.1-0.2 normally; 0.6-1.2 for very large areas such as continents."
+    },
+    {
+     "f": "Dioecy vs monoecy as outbreeding devices?",
+     "b": "Dioecy prevents autogamy and geitonogamy; monoecy prevents only autogamy."
+    }
+   ],
+   "questions": [
+    {
+     "q": "The five kingdom classification of organisms (Monera, Protista, Fungi, Plantae, Animalia) was proposed by:",
+     "o": [
+      "R.H. Whittaker",
+      "Carolus Linnaeus",
+      "Aristotle",
+      "Carl Woese",
+      "Ernst Mayr"
+     ],
+     "a": 0,
+     "e": "R.H. Whittaker proposed the five kingdom classification in 1969, using cell structure, body organisation, mode of nutrition, reproduction and phylogenetic relationships. Linnaeus used a two kingdom system (Plantae and Animalia) and gave binomial nomenclature. Aristotle made the earliest attempt using simple morphological characters. Carl Woese is associated with the three-domain idea, and Ernst Mayr with the biological species concept.",
+     "l": 1
+    },
+    {
+     "q": "Methanogens, which live in the guts of ruminant animals such as cows and buffaloes, belong to:",
+     "o": [
+      "Eubacteria (cyanobacteria)",
+      "Chrysophytes",
+      "Archaebacteria",
+      "Slime moulds",
+      "Mycoplasma"
+     ],
+     "a": 2,
+     "e": "Methanogens are archaebacteria. Archaebacteria live in extreme habitats: halophiles in salty areas, thermoacidophiles in hot springs and methanogens in marshy areas and the guts of ruminants. Their different cell wall structure is responsible for survival in such conditions. Methanogens produce methane (biogas) from the dung of these animals, which is used in biogas plants.",
+     "l": 1
+    },
+    {
+     "q": "Which statement about viroids is correct?",
+     "o": [
+      "They have a protein coat but no nucleic acid",
+      "They contain double-stranded DNA enclosed in a capsid",
+      "They are free RNA molecules lacking a protein coat and cause potato spindle tuber disease",
+      "They were discovered by D.J. Ivanowsky in 1892",
+      "They are prokaryotic cells without a cell wall"
+     ],
+     "a": 2,
+     "e": "Viroids, discovered by T.O. Diener in 1971, are infectious agents smaller than viruses, made of free RNA without a protein coat; the RNA has a low molecular weight. They cause potato spindle tuber disease. Ivanowsky worked on tobacco mosaic disease and viruses. Prions are infectious proteins, and mycoplasma are prokaryotes without a cell wall.",
+     "l": 2
+    },
+    {
+     "q": "Which group of protists has cell walls that form two thin overlapping shells and whose deposits form 'diatomaceous earth'?",
+     "o": [
+      "Dinoflagellates",
+      "Protozoans",
+      "Euglenoids",
+      "Slime moulds",
+      "Chrysophytes"
+     ],
+     "a": 4,
+     "e": "Chrysophytes include diatoms and golden algae (desmids). In diatoms the cell walls are embedded with silica, making them indestructible, and form two thin overlapping shells that fit like a soap box. Their deposits accumulate as diatomaceous earth, used in polishing and filtration of oils and syrups. Diatoms are the chief producers in the oceans. Dinoflagellates such as Gonyaulax cause red tides.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): In bryophytes, the main plant body is haploid.\nReason (R): The main plant body of a bryophyte is the gametophyte, while the sporophyte is dependent on it.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. In mosses and liverworts the dominant, free-living plant body is the gametophyte, which is haploid and produces sex organs (antheridia and archegonia). The diploid sporophyte remains attached to the gametophyte and derives nourishment from it. In pteridophytes, by contrast, the main plant body is a diploid sporophyte differentiated into true root, stem and leaves.",
+     "l": 2
+    },
+    {
+     "q": "Which feature is correctly matched with the gymnosperm in which it occurs?",
+     "o": [
+      "Motile antherozoids swimming through soil water - Ginkgo leaves",
+      "Fruits with enclosed seeds - Pinus",
+      "Free-living gametophyte - Cedrus",
+      "Coralloid roots associated with nitrogen-fixing cyanobacteria - Cycas",
+      "Double fertilisation - Cycas"
+     ],
+     "a": 3,
+     "e": "Cycas has specialised coralloid roots associated with nitrogen-fixing cyanobacteria, while Pinus roots have fungal association (mycorrhiza). Gymnosperms have naked ovules and produce no fruits, so seeds are not enclosed. Their gametophytes are not free-living; they remain within sporangia retained on the sporophyte. Double fertilisation is a characteristic of angiosperms.",
+     "l": 2
+    },
+    {
+     "q": "Match the phylum with the correct example:\nP. Porifera\nQ. Cnidaria\nR. Platyhelminthes\nS. Aschelminthes\n(i) Ascaris\n(ii) Physalia\n(iii) Taenia\n(iv) Spongilla",
+     "o": [
+      "P-(iv), Q-(ii), R-(iii), S-(i)",
+      "P-(ii), Q-(iv), R-(i), S-(iii)",
+      "P-(iv), Q-(iii), R-(ii), S-(i)",
+      "P-(i), Q-(ii), R-(iii), S-(iv)",
+      "P-(iv), Q-(i), R-(iii), S-(ii)"
+     ],
+     "a": 0,
+     "e": "Spongilla (freshwater sponge) is a poriferan with a water canal system. Physalia (Portuguese man-of-war) is a cnidarian with cnidoblasts. Taenia (tapeworm) is a flatworm with flame cells and dorso-ventrally flattened body. Ascaris (roundworm) belongs to Aschelminthes with a pseudocoelom. Such match questions are frequent from the Animal Kingdom chapter.",
+     "l": 3
+    },
+    {
+     "q": "Arrange the taxonomic categories of mango in ascending order from species to class:",
+     "o": [
+      "Dicotyledonae, Sapindales, Anacardiaceae, Mangifera, indica",
+      "Mangifera, indica, Sapindales, Anacardiaceae, Dicotyledonae",
+      "indica, Anacardiaceae, Mangifera, Sapindales, Dicotyledonae",
+      "indica, Mangifera, Sapindales, Anacardiaceae, Dicotyledonae",
+      "indica, Mangifera, Anacardiaceae, Sapindales, Dicotyledonae"
+     ],
+     "a": 4,
+     "e": "The hierarchy is species, genus, family, order, class. For mango: species indica, genus Mangifera, family Anacardiaceae, order Sapindales and class Dicotyledonae. The option starting from Dicotyledonae is in descending order. Note that family names of plants end in -aceae and orders often end in -ales, which helps to place them quickly in a sequence question.",
+     "l": 1
+    },
+    {
+     "q": "A transverse section of a plant organ shows scattered, conjoint, closed vascular bundles surrounded by bundle sheaths, and no distinct ground tissue differentiation. The organ is most likely:",
+     "o": [
+      "Dicot root",
+      "Monocot root",
+      "Dicot stem",
+      "Monocot stem",
+      "Dicot leaf"
+     ],
+     "a": 3,
+     "e": "A monocot stem has numerous scattered vascular bundles, each surrounded by a sclerenchymatous bundle sheath; they are conjoint and closed (no cambium), and the ground tissue is not differentiated into cortex, pericycle and pith. Dicot stems have bundles arranged in a ring and open. Roots have radial bundles with xylem and phloem on different radii. Dicot leaves show differentiated palisade and spongy mesophyll.",
+     "l": 2
+    },
+    {
+     "q": "A plant family shows five epipetalous stamens, a bicarpellary syncarpous superior ovary with obliquely placed carpels, and a swollen placenta with axile placentation. The family is:",
+     "o": [
+      "Fabaceae",
+      "Solanaceae",
+      "Liliaceae",
+      "Brassicaceae",
+      "Poaceae"
+     ],
+     "a": 1,
+     "e": "These are the classic features of Solanaceae (potato family): flowers bisexual, actinomorphic; stamens five, epipetalous; ovary bicarpellary, syncarpous, superior, bilocular, placenta swollen with many ovules, axile; carpels obliquely placed. Fabaceae has ten diadelphous stamens and a monocarpellary ovary with marginal placentation. Liliaceae has six tepals, six epiphyllous stamens and a tricarpellary ovary.",
+     "l": 3
+    },
+    {
+     "q": "The reaction centre chlorophyll a of Photosystem II has its absorption peak at:",
+     "o": [
+      "700 nm",
+      "680 nm",
+      "660 nm",
+      "730 nm",
+      "450 nm"
+     ],
+     "a": 1,
+     "e": "In PS II the reaction centre chlorophyll a absorbs maximally at 680 nm and is called P680; in PS I it absorbs at 700 nm (P700). The light harvesting complexes surround each reaction centre and contain other pigments. Red light around 660 nm and blue light are well absorbed by chlorophylls, but 660 nm is not the name of a reaction centre. PS II is associated with water splitting.",
+     "l": 1
+    },
+    {
+     "q": "How many molecules of ATP and NADPH are required in the Calvin cycle to produce one molecule of glucose?",
+     "o": [
+      "6 ATP and 6 NADPH",
+      "12 ATP and 18 NADPH",
+      "18 ATP and 12 NADPH",
+      "3 ATP and 2 NADPH",
+      "30 ATP and 12 NADPH"
+     ],
+     "a": 2,
+     "e": "Fixing one CO2 through carboxylation, reduction and regeneration requires 3 ATP and 2 NADPH. One glucose (C6) requires six turns of the cycle, so 6 x 3 = 18 ATP and 6 x 2 = 12 NADPH. The option 3 ATP and 2 NADPH is for one CO2. The cyclic flow of electrons can supply the extra ATP needed, since non-cyclic photophosphorylation alone produces ATP and NADPH in a fixed ratio.",
+     "l": 3
+    },
+    {
+     "q": "In C4 plants such as maize, the primary CO2 acceptor and the first stable product of CO2 fixation in mesophyll cells are, respectively:",
+     "o": [
+      "RuBP and 3-PGA",
+      "RuBP and oxaloacetic acid",
+      "PEP and malic acid in bundle sheath",
+      "PEP and oxaloacetic acid",
+      "Pyruvate and 3-PGA"
+     ],
+     "a": 3,
+     "e": "In the Hatch and Slack pathway, PEP (phosphoenol pyruvate, a 3-carbon molecule) in mesophyll cells accepts CO2 with the enzyme PEP carboxylase, forming the 4-carbon oxaloacetic acid (OAA). OAA is converted to malic or aspartic acid, which moves to the bundle sheath, where CO2 is released and enters the Calvin cycle using RuBisCO. Mesophyll cells lack RuBisCO; RuBP and 3-PGA are C3 features.",
+     "l": 3
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Photorespiration does not occur in C4 plants.\nReason (R): In C4 plants, the mechanism increases the CO2 concentration at the site of RuBisCO in bundle sheath cells, so the enzyme functions mainly as a carboxylase.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. RuBisCO has a greater affinity for CO2 than O2 when CO2 is high, and binding depends on the relative concentration. The C4 pathway concentrates CO2 in bundle sheath cells, minimising the oxygenase activity, so photorespiration, which wastes ATP and releases CO2 without producing sugar, does not occur. This is why C4 plants are more productive and tolerate higher temperatures.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: Cyclic photophosphorylation involves only Photosystem I and produces ATP but not NADPH.\nStatement II: Oxygen is evolved during cyclic photophosphorylation because water is split by Photosystem I.\nChoose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement II is correct only for C4 plants."
+     ],
+     "a": 2,
+     "e": "Statement I is correct: in cyclic flow, electrons from PS I return to the chlorophyll via the electron transport chain, producing only ATP; it occurs in stroma lamellae, which lack PS II and NADP reductase. Statement II is wrong: water splitting is linked to PS II, located on the inner side of the thylakoid membrane, and since PS II is not involved in cyclic flow, no O2 is released.",
+     "l": 2
+    },
+    {
+     "q": "In aerobic respiration in eukaryotes, the Krebs cycle takes place in:",
+     "o": [
+      "the cytoplasm",
+      "the inner mitochondrial membrane",
+      "the intermembrane space",
+      "the thylakoid lumen",
+      "the mitochondrial matrix"
+     ],
+     "a": 4,
+     "e": "Glycolysis occurs in the cytoplasm and produces pyruvate. Pyruvate enters the mitochondrial matrix, where oxidative decarboxylation forms acetyl CoA and the TCA (Krebs) cycle occurs. The electron transport system and oxidative phosphorylation are located on the inner mitochondrial membrane, where complex V (ATP synthase) makes ATP. The thylakoid lumen is a chloroplast compartment.",
+     "l": 1
+    },
+    {
+     "q": "The respiratory quotient (RQ) for the complete oxidation of tripalmitin, according to the equation 2 C51H98O6 + 145 O2 -> 102 CO2 + 98 H2O, is approximately:",
+     "o": [
+      "1.0",
+      "1.4",
+      "0.9",
+      "0.7",
+      "0.5"
+     ],
+     "a": 3,
+     "e": "RQ = volume of CO2 evolved / volume of O2 consumed = 102 / 145, which is approximately 0.7. Fats have RQ less than one because they are poorer in oxygen and need more O2 for oxidation. Carbohydrates have RQ = 1, proteins about 0.9, and organic acids more than 1. Anaerobic respiration can give an RQ of infinity because CO2 is produced without O2 consumption.",
+     "l": 3
+    },
+    {
+     "q": "Under the assumptions made in NCERT's balance sheet, what is the net gain of ATP during aerobic respiration of one molecule of glucose?",
+     "o": [
+      "2 ATP",
+      "8 ATP",
+      "30 ATP",
+      "36 ATP",
+      "38 ATP"
+     ],
+     "a": 4,
+     "e": "The NCERT balance sheet calculates a net gain of 38 ATP molecules per glucose under hypothetical assumptions: a sequential, orderly pathway, NADH from glycolysis transferred into mitochondria, and no intermediates withdrawn for other compounds. In reality these assumptions do not hold, so the actual yield is lower. Glycolysis alone gives a net gain of 2 ATP, which is also the yield of fermentation.",
+     "l": 2
+    },
+    {
+     "q": "Match the plant growth regulator with its effect:\nP. Gibberellin\nQ. Cytokinin\nR. Ethylene\nS. Abscisic acid\n(i) Delays leaf senescence\n(ii) Stomatal closure under stress\n(iii) Increases length of sugarcane stem\n(iv) Promotes fruit ripening",
+     "o": [
+      "P-(iii), Q-(i), R-(iv), S-(ii)",
+      "P-(i), Q-(iii), R-(ii), S-(iv)",
+      "P-(iii), Q-(iv), R-(i), S-(ii)",
+      "P-(iv), Q-(i), R-(iii), S-(ii)",
+      "P-(ii), Q-(i), R-(iv), S-(iii)"
+     ],
+     "a": 0,
+     "e": "Spraying sugarcane with gibberellins increases stem length and yield. Cytokinins delay leaf senescence by promoting nutrient mobilisation. Ethylene promotes ripening of fruits (and is applied as ethephon). Abscisic acid is the stress hormone: it stimulates closure of stomata, induces dormancy and acts as a growth inhibitor. Auxins cause apical dominance and are used in rooting and weed control.",
+     "l": 2
+    },
+    {
+     "q": "A root grows by adding a constant length of 2 mm per day from an initial length of 10 mm. Which type of growth does this represent and what will be its length after 5 days?",
+     "o": [
+      "Geometric growth; 320 mm",
+      "Arithmetic growth; 20 mm",
+      "Geometric growth; 20 mm",
+      "Arithmetic growth; 50 mm",
+      "Sigmoid growth; 12 mm"
+     ],
+     "a": 1,
+     "e": "In arithmetic growth only one daughter cell continues to divide while the other differentiates, so growth is linear: Lt = L0 + rt = 10 + 2 x 5 = 20 mm. Geometric growth follows W1 = W0 e^(rt), giving an exponential curve, and in a limited environment it leads to a sigmoid curve. The 320 mm option comes from wrongly doubling the length each day.",
+     "l": 3
+    },
+    {
+     "q": "The innermost wall layer of the microsporangium, which nourishes the developing pollen grains, is:",
+     "o": [
+      "Endothecium",
+      "Epidermis",
+      "Middle layers",
+      "Tapetum",
+      "Exine"
+     ],
+     "a": 3,
+     "e": "The microsporangium wall has four layers: epidermis, endothecium, middle layers and tapetum. The tapetum is the innermost layer; its cells have dense cytoplasm and generally more than one nucleus, and they nourish the developing pollen grains. The outer three layers perform protection and help in dehiscence of the anther. Exine is a layer of the pollen grain wall made of sporopollenin, not of the microsporangium.",
+     "l": 1
+    },
+    {
+     "q": "A typical angiosperm embryo sac at maturity is:",
+     "o": [
+      "8-celled and 8-nucleate",
+      "7-celled and 8-nucleate",
+      "7-celled and 7-nucleate",
+      "8-celled and 7-nucleate",
+      "6-celled and 8-nucleate"
+     ],
+     "a": 1,
+     "e": "The functional megaspore undergoes three successive free nuclear divisions to form eight nuclei. Six of them are surrounded by cell walls: three at the micropylar end (egg apparatus: egg and two synergids) and three antipodals at the chalazal end. The two polar nuclei remain in the large central cell. So the embryo sac is 7-celled and 8-nucleate. This is monosporic development.",
+     "l": 2
+    },
+    {
+     "q": "In an angiosperm, the egg cell has 12 chromosomes. What will be the chromosome numbers in the nucellus, the endosperm and the zygote, respectively?",
+     "o": [
+      "12, 24, 24",
+      "24, 36, 24",
+      "24, 24, 36",
+      "12, 36, 24",
+      "36, 24, 12"
+     ],
+     "a": 1,
+     "e": "The egg is haploid (n = 12), so the plant is diploid with 2n = 24. The nucellus is part of the ovule, which is sporophytic tissue, so it has 24. Endosperm forms by triple fusion of a male gamete with two polar nuclei, giving 3n = 36 (primary endosperm nucleus). The zygote is formed by syngamy of male gamete and egg, so it is 2n = 24.",
+     "l": 3
+    },
+    {
+     "q": "Development of more than one embryo in a seed, as seen in many citrus and mango varieties, is called:",
+     "o": [
+      "Parthenocarpy",
+      "Geitonogamy",
+      "Apogamy only",
+      "Polyembryony",
+      "Perisperm formation"
+     ],
+     "a": 3,
+     "e": "Polyembryony is the occurrence of more than one embryo in a seed. In many citrus and mango varieties, some nucellar cells divide, protrude into the embryo sac and develop into embryos without fertilisation, a form of apomixis. Parthenocarpy is fruit formation without fertilisation (banana). Geitonogamy is pollination between flowers of the same plant. Perisperm is persistent nucellus, as in black pepper and beet.",
+     "l": 2
+    },
+    {
+     "q": "Given below are two statements: one labelled Assertion (A) and the other labelled Reason (R).\nAssertion (A): Dioecy prevents both autogamy and geitonogamy.\nReason (R): In dioecious plants, male and female flowers are present on different plants.",
+     "o": [
+      "Both A and R are true and R is the correct explanation of A.",
+      "Both A and R are true but R is NOT the correct explanation of A.",
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are false."
+     ],
+     "a": 0,
+     "e": "Both are true and R explains A. If male and female flowers are borne on separate plants, as in papaya, self-pollination within a flower (autogamy) and between flowers of the same plant (geitonogamy) are both impossible. Monoecy, as in castor and maize, prevents autogamy but not geitonogamy. Other outbreeding devices include self-incompatibility and asynchronous release of pollen and stigma receptivity.",
+     "l": 3
+    },
+    {
+     "q": "An orchid growing as an epiphyte on a mango branch, and barnacles growing on the back of a whale, are examples of:",
+     "o": [
+      "Mutualism",
+      "Parasitism",
+      "Amensalism",
+      "Commensalism",
+      "Competition"
+     ],
+     "a": 3,
+     "e": "In commensalism one species benefits and the other is neither harmed nor benefited (+, 0). The orchid gets support and light, while the mango tree is unaffected; barnacles get a habitat and transport without harming the whale. Mutualism is (+, +), as in lichens and mycorrhizae; amensalism is (-, 0); parasitism (+, -); competition (-, -). The cattle egret and grazing cattle is another commensal example.",
+     "l": 1
+    },
+    {
+     "q": "A population grows according to the logistic equation dN/dt = rN[(K - N)/K]. If r = 0.1 per year, K = 1000 and the present population N = 500, the growth rate at this moment is:",
+     "o": [
+      "50 individuals per year",
+      "25 individuals per year",
+      "100 individuals per year",
+      "10 individuals per year",
+      "0 individuals per year"
+     ],
+     "a": 1,
+     "e": "Substituting: dN/dt = 0.1 x 500 x (1000 - 500)/1000 = 0.1 x 500 x 0.5 = 25 individuals per year. Without the resistance term, exponential growth would give 50 per year. When N = K the growth rate becomes zero. In logistic growth, the rate is highest at N = K/2, which is the case here. This Verhulst-Pearl model is considered more realistic than exponential growth.",
+     "l": 3
+    },
+    {
+     "q": "Which ecological pyramid can never be inverted in any ecosystem?",
+     "o": [
+      "Pyramid of numbers",
+      "Pyramid of biomass",
+      "Pyramid of energy",
+      "Both pyramids of numbers and biomass",
+      "Pyramid of standing crop"
+     ],
+     "a": 2,
+     "e": "The pyramid of energy is always upright because energy is lost as heat at each step, so the energy at a lower trophic level is always more than that at a higher level. The pyramid of biomass in the sea is generally inverted, since the biomass of fishes exceeds that of phytoplankton. Pyramids of numbers can be inverted, for example a single tree supporting many insects.",
+     "l": 1
+    },
+    {
+     "q": "If producers in a food chain fix 10,000 J of energy, how much energy is expected to be available to the tertiary consumer according to the 10 per cent law?",
+     "o": [
+      "1000 J",
+      "100 J",
+      "10 J",
+      "1 J",
+      "0.1 J"
+     ],
+     "a": 2,
+     "e": "Lindeman's 10 per cent law states that only about 10 per cent of energy is transferred from one trophic level to the next. Producers (10,000 J) to primary consumers 1000 J, to secondary consumers 100 J, to tertiary consumers 10 J. A common mistake is to stop one level early. This progressive decrease limits the length of food chains to usually 3-4 or at most 5 trophic levels.",
+     "l": 2
+    },
+    {
+     "q": "Which sequence correctly represents the steps of decomposition of detritus?",
+     "o": [
+      "Fragmentation, catabolism, leaching, mineralisation, humification",
+      "Leaching, fragmentation, mineralisation, catabolism, humification",
+      "Catabolism, fragmentation, leaching, mineralisation, humification",
+      "Humification, fragmentation, leaching, catabolism, mineralisation",
+      "Fragmentation, leaching, catabolism, humification, mineralisation"
+     ],
+     "a": 4,
+     "e": "Detritivores such as earthworms first break detritus into smaller particles (fragmentation). Water-soluble inorganic nutrients go down into the soil and precipitate as salts (leaching). Bacterial and fungal enzymes degrade detritus (catabolism). Humus, a dark amorphous substance resistant to microbial action, accumulates (humification), and is slowly degraded to release inorganic nutrients (mineralisation). Warm, moist, oxygen-rich conditions favour decomposition.",
+     "l": 2
+    },
+    {
+     "q": "In an ecosystem, if gross primary productivity is 1500 kcal per square metre per year and respiration losses of producers are 600 kcal per square metre per year, the net primary productivity is:",
+     "o": [
+      "2100 kcal per square metre per year",
+      "900 kcal per square metre per year",
+      "600 kcal per square metre per year",
+      "2.5 kcal per square metre per year",
+      "1500 kcal per square metre per year"
+     ],
+     "a": 1,
+     "e": "Net primary productivity = GPP - R = 1500 - 600 = 900 kcal per square metre per year. GPP is the rate of production of organic matter during photosynthesis; a considerable amount is used by plants in respiration. NPP is the biomass available for consumption by heterotrophs (herbivores and decomposers). Secondary productivity is the rate of formation of new organic matter by consumers.",
+     "l": 1
+    },
+    {
+     "q": "In the species-area relationship log S = log C + Z log A, the value of Z for very large areas such as entire continents is found to be much steeper, in the range of:",
+     "o": [
+      "0.01 to 0.05",
+      "0.1 to 0.2",
+      "0.6 to 1.2",
+      "2 to 5",
+      "Exactly 1.0 in all cases"
+     ],
+     "a": 2,
+     "e": "Alexander von Humboldt observed that species richness increases with explored area up to a limit. On a log scale, the relationship is a straight line with slope Z. For smaller areas, Z typically lies between 0.1 and 0.2 regardless of taxonomic group or region, but for very large areas like whole continents the slope is much steeper, about 0.6 to 1.2, as in frugivorous birds and mammals of tropical forests.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following correctly lists the 'Evil Quartet', the four major causes of biodiversity loss?",
+     "o": [
+      "Ozone depletion, acid rain, eutrophication, biomagnification only",
+      "Climate change, earthquakes, volcanoes, floods",
+      "Habitat loss, sacred groves, hotspots, gene banks",
+      "Mutation, genetic drift, gene flow, natural selection",
+      "Habitat loss and fragmentation, over-exploitation, alien species invasions, co-extinctions"
+     ],
+     "a": 4,
+     "e": "The Evil Quartet describes habitat loss and fragmentation (the most important cause), over-exploitation (for example Steller's sea cow and passenger pigeon), alien species invasions (Nile perch in Lake Victoria; Parthenium, Lantana, water hyacinth; African catfish Clarias gariepinus) and co-extinctions (a host fish and its specific parasites). Sacred groves and gene banks are conservation tools, not causes of loss.",
+     "l": 1
+    },
+    {
+     "q": "Given below are two statements.\nStatement I: Biodiversity hotspots are regions with very high species richness and a high degree of endemism; India has parts of three of them.\nStatement II: Although all hotspots together cover less than 2 per cent of the Earth's land area, they harbour a very large share of the world's species.\nChoose the correct answer.",
+     "o": [
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is correct but Statement II is incorrect.",
+      "Statement I is incorrect but Statement II is correct.",
+      "Statement II is correct only for marine ecosystems."
+     ],
+     "a": 0,
+     "e": "Both statements are correct. The number of hotspots worldwide is now 34. Three of them, the Western Ghats and Sri Lanka, Indo-Burma and the Himalaya, cover India's biodiversity-rich regions. Together, hotspots cover less than 2 per cent of the Earth's land area, yet their strict protection could reduce ongoing mass extinctions by almost 30 per cent. Hotspots are an in situ conservation strategy.",
+     "l": 2
+    },
+    {
+     "q": "The 'rivet popper' hypothesis, which compares species in an ecosystem to rivets in an aeroplane, was proposed by:",
+     "o": [
+      "David Tilman",
+      "Edward Wilson",
+      "Alexander von Humboldt",
+      "Robert May",
+      "Paul Ehrlich"
+     ],
+     "a": 4,
+     "e": "Paul Ehrlich, a Stanford ecologist, proposed the rivet popper hypothesis: the ecosystem is the aeroplane and species are rivets. Losing a few rivets may not affect flight, but as more are lost the plane becomes dangerously weak; loss of rivets on key parts like wings (key species driving major functions) is more serious. David Tilman's experiments linked diversity to stable productivity, and Robert May estimated global species diversity at about 7 million.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

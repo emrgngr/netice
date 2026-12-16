@@ -1,0 +1,1588 @@
+{
+ "id": "u_fr_brevet",
+ "name": "Diplôme national du brevet",
+ "color": "0xFF7A2D5C",
+ "topics": [
+  {
+   "id": "ufr_brevet_maths",
+   "title": "Mathématiques (cycle 4, épreuve du brevet)",
+   "minutes": 9,
+   "summary": [
+    [
+     "L'épreuve",
+     "L'épreuve écrite de mathématiques du DNB dure 2 heures et compte pour un coefficient 2. Elle comporte une première partie d'automatismes, sans calculatrice (environ 20 minutes, 6 points), puis une partie de raisonnement et de résolution de problèmes avec calculatrice (14 points), où la rédaction est évaluée."
+    ],
+    [
+     "Nombres et calculs",
+     "Fractions (même dénominateur pour additionner, multiplier numérateurs et dénominateurs, diviser = multiplier par l'inverse), puissances (10^a × 10^b = 10^(a+b)), notation scientifique a × 10^n avec 1 ≤ a < 10, priorités opératoires, nombres premiers et décomposition en facteurs premiers."
+    ],
+    [
+     "Calcul littéral et équations",
+     "Développer avec la distributivité, factoriser avec un facteur commun ou l'identité a^2 − b^2 = (a − b)(a + b). Résoudre ax + b = cx + d en regroupant les x ; une équation produit nul A × B = 0 équivaut à A = 0 ou B = 0. Tester une valeur en substituant."
+    ],
+    [
+     "Proportionnalité et pourcentages",
+     "Une situation est proportionnelle si l'on passe d'une grandeur à l'autre en multipliant par un même nombre. Diminuer de t % revient à multiplier par (1 − t/100), augmenter de t % à multiplier par (1 + t/100). Les évolutions successives se multiplient, elles ne s'additionnent pas."
+    ],
+    [
+     "Fonctions",
+     "Une fonction linéaire s'écrit f(x) = ax (droite passant par l'origine), une fonction affine f(x) = ax + b. L'image de x est f(x) ; un antécédent de y est une valeur x telle que f(x) = y. Le coefficient a se lit comme une pente : (f(x2) − f(x1)) / (x2 − x1)."
+    ],
+    [
+     "Statistiques et probabilités",
+     "Moyenne (éventuellement pondérée), médiane (valeur qui partage la série ordonnée en deux), étendue (max − min). Probabilité d'un événement dans une situation d'équiprobabilité = nombre de cas favorables / nombre de cas possibles ; elle est comprise entre 0 et 1."
+    ],
+    [
+     "Géométrie",
+     "Théorème de Pythagore et sa réciproque dans le triangle rectangle ; théorème de Thalès dans une configuration de droites parallèles ; trigonométrie (cos = adjacent/hypoténuse, sin = opposé/hypoténuse, tan = opposé/adjacent) ; transformations (symétries, translation, rotation, homothétie)."
+    ],
+    [
+     "Grandeurs et mesures",
+     "Aires (disque π r^2), volumes (cylindre π r^2 h, cône et pyramide : aire de base × hauteur / 3, boule 4/3 π r^3), conversions (1 dm^3 = 1 L), vitesse = distance / durée. Un agrandissement de rapport k multiplie les longueurs par k, les aires par k^2, les volumes par k^3."
+    ],
+    [
+     "Algorithmique",
+     "Les sujets proposent souvent un programme Scratch ou un programme de calcul : il faut l'exécuter pas à pas avec une valeur, puis parfois écrire l'expression littérale correspondante et la simplifier."
+    ]
+   ],
+   "mustKnow": [
+    "Épreuve de 2 h : automatismes sans calculatrice puis problèmes avec calculatrice.",
+    "a/b + c/d : réduire au même dénominateur ; diviser par une fraction = multiplier par son inverse.",
+    "10^a × 10^b = 10^(a+b) ; notation scientifique a × 10^n avec 1 ≤ a < 10.",
+    "(a + b)^2 = a^2 + 2ab + b^2 ; (a − b)^2 = a^2 − 2ab + b^2 ; (a − b)(a + b) = a^2 − b^2.",
+    "Produit nul : A × B = 0 si et seulement si A = 0 ou B = 0.",
+    "Baisse de t % : multiplier par 1 − t/100 ; hausses et baisses successives se multiplient.",
+    "Pythagore : BC^2 = AB^2 + AC^2 si le triangle est rectangle en A.",
+    "Thalès : AM/AB = AN/AC = MN/BC si (MN) // (BC).",
+    "CAH-SOH-TOA pour cos, sin, tan dans le triangle rectangle.",
+    "Agrandissement de rapport k : aires × k^2, volumes × k^3."
+   ],
+   "haps": [
+    {
+     "f": "Comment résoudre (x − 3)(2x + 1) = 0 ?",
+     "b": "Produit nul : x − 3 = 0 ou 2x + 1 = 0, donc x = 3 ou x = −1/2.",
+     "hot": true
+    },
+    {
+     "f": "Prix après +20 % puis −20 % ?",
+     "b": "× 1,2 × 0,8 = × 0,96 : baisse globale de 4 %, pas retour au prix initial.",
+     "hot": true
+    },
+    {
+     "f": "Volume d'un cône ou d'une pyramide ?",
+     "b": "Aire de la base × hauteur ÷ 3."
+    },
+    {
+     "f": "Médiane d'une série de 6 valeurs ordonnées ?",
+     "b": "Moyenne de la 3e et de la 4e valeur."
+    },
+    {
+     "f": "Réciproque de Pythagore : comment conclure ?",
+     "b": "Si le carré du plus grand côté est égal à la somme des carrés des deux autres, le triangle est rectangle."
+    },
+    {
+     "f": "Probabilité dans une situation d'équiprobabilité ?",
+     "b": "Nombre d'issues favorables ÷ nombre d'issues possibles."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Calculer 3/4 + 5/6 et donner le résultat sous forme d'une fraction irréductible.",
+     "o": [
+      "8/10",
+      "15/24",
+      "4/5",
+      "19/12",
+      "19/24"
+     ],
+     "a": 3,
+     "e": "On réduit au même dénominateur : le plus petit multiple commun de 4 et 6 est 12. 3/4 = 9/12 et 5/6 = 10/12, donc 3/4 + 5/6 = 19/12, fraction irréductible car 19 est premier et ne divise pas 12. Le résultat 8/10 vient de l'erreur classique qui additionne numérateurs et dénominateurs ; 19/24 utilise un dénominateur commun mal calculé. Réponse : 19/12.",
+     "l": 1
+    },
+    {
+     "q": "Quelle est l'écriture simplifiée de 10^3 × 10^(−5) ?",
+     "o": [
+      "10^(−15)",
+      "10^(−8)",
+      "10^(−2)",
+      "10^8",
+      "10^2"
+     ],
+     "a": 2,
+     "e": "Pour multiplier deux puissances de 10, on additionne les exposants : 10^3 × 10^(−5) = 10^(3 + (−5)) = 10^(−2), soit 0,01. Le résultat 10^(−15) vient d'une multiplication des exposants (règle des puissances de puissances), 10^8 d'une soustraction mal orientée, 10^2 d'une erreur de signe.",
+     "l": 1
+    },
+    {
+     "q": "Quelle est la notation scientifique de 0,00045 ?",
+     "o": [
+      "4,5 × 10^4",
+      "4,5 × 10^(−4)",
+      "45 × 10^(−4)",
+      "4,5 × 10^(−5)",
+      "4,5 × 10^(−3)"
+     ],
+     "a": 1,
+     "e": "La notation scientifique s'écrit a × 10^n avec 1 ≤ a < 10. On place la virgule après le premier chiffre non nul : 4,5. Pour passer de 4,5 à 0,00045, on déplace la virgule de 4 rangs vers la gauche, donc n = −4 : 0,00045 = 4,5 × 10^(−4). L'écriture 45 × 10^(−4) vaut 0,0045 et n'est de toute façon pas scientifique, car 45 ≥ 10.",
+     "l": 1
+    },
+    {
+     "q": "Développer et réduire l'expression (2x + 3)(x − 4).",
+     "o": [
+      "2x^2 − 5x − 12",
+      "2x^2 − 11x − 12",
+      "2x^2 + 5x − 12",
+      "2x^2 − 12",
+      "3x − 1"
+     ],
+     "a": 0,
+     "e": "On utilise la double distributivité : (2x + 3)(x − 4) = 2x × x + 2x × (−4) + 3 × x + 3 × (−4) = 2x^2 − 8x + 3x − 12 = 2x^2 − 5x − 12. Oublier les termes croisés donne 2x^2 − 12 ; une erreur de signe sur −8x donne 2x^2 + 5x − 12. On peut vérifier avec x = 1 : (5)(−3) = −15 et 2 − 5 − 12 = −15.",
+     "l": 2
+    },
+    {
+     "q": "Factoriser l'expression x^2 − 49.",
+     "o": [
+      "(x − 49)(x + 1)",
+      "(x + 7)^2",
+      "x(x − 49)",
+      "(x − 7)(x + 7)",
+      "(x − 7)^2"
+     ],
+     "a": 3,
+     "e": "On reconnaît une différence de deux carrés : x^2 − 49 = x^2 − 7^2. L'identité remarquable a^2 − b^2 = (a − b)(a + b) donne x^2 − 49 = (x − 7)(x + 7). Le carré (x − 7)^2 vaut x^2 − 14x + 49 : il contient un terme en x et un +49, ce qui ne correspond pas. On vérifie en développant : x^2 + 7x − 7x − 49 = x^2 − 49.",
+     "l": 3
+    },
+    {
+     "q": "Résoudre l'équation 5x − 7 = 2x + 8.",
+     "o": [
+      "x = 15",
+      "x = 3",
+      "x = −5",
+      "x = 5",
+      "x = 1/3"
+     ],
+     "a": 3,
+     "e": "On regroupe les termes en x d'un côté et les constantes de l'autre : 5x − 2x = 8 + 7, donc 3x = 15 et x = 15 ÷ 3 = 5. Vérification : 5 × 5 − 7 = 18 et 2 × 5 + 8 = 18, l'égalité est vraie. Répondre 15 revient à oublier de diviser par 3 ; −5 provient d'une erreur de signe lors du passage de −7.",
+     "l": 1
+    },
+    {
+     "q": "Quelles sont les solutions de l'équation (x − 3)(2x + 1) = 0 ?",
+     "o": [
+      "x = −3 ou x = 1/2",
+      "x = −3 ou x = −1/2",
+      "x = 3 ou x = −1/2",
+      "x = 3 ou x = −2",
+      "x = 3 uniquement"
+     ],
+     "a": 2,
+     "e": "Un produit de facteurs est nul si et seulement si l'un au moins des facteurs est nul. Donc x − 3 = 0, soit x = 3, ou 2x + 1 = 0, soit 2x = −1 et x = −1/2. Il y a deux solutions. Les erreurs fréquentes consistent à changer le signe de 3 ou à écrire x = −2 en oubliant de diviser −1 par 2.",
+     "l": 2
+    },
+    {
+     "q": "3 kg de pommes coûtent 7,20 €. Le prix est proportionnel à la masse. Combien coûtent 5 kg ?",
+     "o": [
+      "10,80 €",
+      "12,50 €",
+      "9,20 €",
+      "12 €",
+      "36 €"
+     ],
+     "a": 3,
+     "e": "Le prix d'un kilogramme est 7,20 ÷ 3 = 2,40 €. Pour 5 kg : 5 × 2,40 = 12 €. On peut aussi utiliser le produit en croix : 7,20 × 5 ÷ 3 = 36 ÷ 3 = 12. Le résultat 9,20 € ajoute 2 € pour 2 kg, ce qui n'est pas proportionnel ; 36 € est le produit 7,20 × 5 avant division par 3.",
+     "l": 1
+    },
+    {
+     "q": "Un article coûte 80 €. Son prix baisse de 15 %. Quel est le nouveau prix ?",
+     "o": [
+      "92 €",
+      "68 €",
+      "12 €",
+      "78,80 €",
+      "65 €"
+     ],
+     "a": 1,
+     "e": "Baisser de 15 % revient à multiplier par 1 − 15/100 = 0,85. Nouveau prix : 80 × 0,85 = 68 €. On peut aussi calculer la remise : 15 % de 80 = 0,15 × 80 = 12 €, puis 80 − 12 = 68 €. Le nombre 12 est la remise, non le prix ; 92 € correspondrait à une hausse ; 65 € retire 15 € au lieu de 15 %.",
+     "l": 2
+    },
+    {
+     "q": "Un prix augmente de 20 %, puis baisse de 20 %. Quelle est l'évolution globale ?",
+     "o": [
+      "Une baisse de 20 %",
+      "Aucune évolution",
+      "Une baisse de 4 %",
+      "Une baisse de 40 %",
+      "Une hausse de 4 %"
+     ],
+     "a": 2,
+     "e": "Les coefficients multiplicateurs se multiplient : 1,20 × 0,80 = 0,96. Le prix final vaut 96 % du prix initial, soit une baisse de 4 %. Par exemple, 100 € deviennent 120 € puis 120 × 0,8 = 96 €. L'erreur classique consiste à additionner les pourcentages (+20 − 20 = 0) : la baisse s'applique à un prix déjà augmenté, donc elle est plus importante en euros.",
+     "l": 3
+    },
+    {
+     "q": "On considère la fonction f définie par f(x) = 3x − 2. Quelle est l'image de −1 par f ?",
+     "o": [
+      "−1/3",
+      "5",
+      "−1",
+      "−5",
+      "1"
+     ],
+     "a": 3,
+     "e": "L'image de −1 est f(−1) = 3 × (−1) − 2 = −3 − 2 = −5. Le nombre 1/3 serait un antécédent de −1 : en effet 3x − 2 = −1 donne x = 1/3, mais la question porte sur l'image. Le résultat 1 vient d'une erreur de signe (−3 + 2 = −1, puis confusion). Il faut toujours remplacer x par la valeur entre parenthèses.",
+     "l": 1
+    },
+    {
+     "q": "Une fonction linéaire g vérifie g(4) = 10. Quelle est son expression ?",
+     "o": [
+      "g(x) = 10x",
+      "g(x) = 4x",
+      "g(x) = 0,4x",
+      "g(x) = x + 6",
+      "g(x) = 2,5x"
+     ],
+     "a": 4,
+     "e": "Une fonction linéaire s'écrit g(x) = ax. Comme g(4) = 10, on a 4a = 10, donc a = 10 ÷ 4 = 2,5. Ainsi g(x) = 2,5x. L'expression x + 6 vérifie aussi g(4) = 10, mais elle est affine, non linéaire ; 0,4x provient de la division 4 ÷ 10 inversée. Vérification : 2,5 × 4 = 10.",
+     "l": 2
+    },
+    {
+     "q": "Soit h(x) = 2x + 6. Quel est l'antécédent de 0 par h ?",
+     "o": [
+      "−3",
+      "3",
+      "0",
+      "6",
+      "−6"
+     ],
+     "a": 0,
+     "e": "On cherche x tel que h(x) = 0 : 2x + 6 = 0, donc 2x = −6 et x = −3. Vérification : 2 × (−3) + 6 = 0. Le nombre 6 est l'image de 0 (h(0) = 6) : c'est la confusion classique entre image et antécédent. Graphiquement, −3 est l'abscisse du point où la droite coupe l'axe des abscisses.",
+     "l": 2
+    },
+    {
+     "q": "Quelle est la médiane de la série 3 ; 8 ; 5 ; 12 ; 10 ; 6 ?",
+     "o": [
+      "7",
+      "7,33",
+      "8",
+      "5",
+      "9"
+     ],
+     "a": 0,
+     "e": "On range la série dans l'ordre croissant : 3 ; 5 ; 6 ; 8 ; 10 ; 12. Elle compte 6 valeurs (nombre pair) : la médiane est la moyenne de la 3e et de la 4e valeur, soit (6 + 8) ÷ 2 = 7. La moyenne de la série vaut 44 ÷ 6 ≈ 7,33 : ce n'est pas la médiane. Prendre la valeur centrale de la série non triée est une erreur fréquente.",
+     "l": 2
+    },
+    {
+     "q": "Un élève obtient 12 (coefficient 2), 15 (coefficient 1) et 9 (coefficient 3). Quelle est sa moyenne ?",
+     "o": [
+      "12",
+      "10,5",
+      "11",
+      "13",
+      "36"
+     ],
+     "a": 2,
+     "e": "La moyenne pondérée vaut (12 × 2 + 15 × 1 + 9 × 3) ÷ (2 + 1 + 3) = (24 + 15 + 27) ÷ 6 = 66 ÷ 6 = 11. La moyenne non pondérée (12 + 15 + 9) ÷ 3 = 12 ignore les coefficients. On divise par la somme des coefficients, et non par le nombre de notes. Le résultat 36 est seulement la somme des notes.",
+     "l": 2
+    },
+    {
+     "q": "Une urne contient 3 boules rouges, 5 boules bleues et 2 boules vertes, indiscernables au toucher. On tire une boule au hasard. Quelle est la probabilité qu'elle soit bleue ?",
+     "o": [
+      "1/2",
+      "1/5",
+      "5/8",
+      "1/3",
+      "5/3"
+     ],
+     "a": 0,
+     "e": "Il y a 3 + 5 + 2 = 10 boules, toutes ayant la même chance d'être tirées. Il y a 5 issues favorables. La probabilité est 5/10 = 1/2. Le résultat 1/3 confond le nombre de couleurs avec le nombre de boules ; 5/3 est supérieur à 1, ce qui est impossible pour une probabilité ; 5/8 ne compte que les boules non vertes.",
+     "l": 1
+    },
+    {
+     "q": "On lance un dé équilibré à six faces. Quelle est la probabilité d'obtenir un multiple de 3 ?",
+     "o": [
+      "5/6",
+      "1/3",
+      "1/2",
+      "2/3",
+      "1/6"
+     ],
+     "a": 1,
+     "e": "Les issues possibles sont 1, 2, 3, 4, 5, 6. Les multiples de 3 parmi elles sont 3 et 6 : deux issues favorables. La probabilité vaut 2/6 = 1/3. 1/2 compte à tort trois issues (3, 6 et 9, alors que 9 n'est pas une face) ; 1/6 ne compte qu'une seule issue ; 2/3 est la probabilité de ne pas obtenir de multiple de 3.",
+     "l": 1
+    },
+    {
+     "q": "On lance deux fois de suite une pièce équilibrée. Quelle est la probabilité d'obtenir deux fois « pile » ?",
+     "o": [
+      "1",
+      "2/4",
+      "1/3",
+      "1/4",
+      "1/2"
+     ],
+     "a": 3,
+     "e": "Les issues équiprobables sont PP, PF, FP et FF : il y en a 4. Une seule est favorable (PP). La probabilité vaut 1/4, ce que l'on retrouve aussi par le produit 1/2 × 1/2 sur un arbre. Le résultat 1/3 vient de l'erreur qui compte « deux piles, deux faces, un de chaque » comme trois issues équiprobables, alors que « un de chaque » correspond à deux issues. Réponse : 1/4.",
+     "l": 3
+    },
+    {
+     "q": "Un triangle ABC est rectangle en A avec AB = 6 cm et AC = 8 cm. Combien mesure BC ?",
+     "o": [
+      "48 cm",
+      "14 cm",
+      "10 cm",
+      "100 cm",
+      "7 cm"
+     ],
+     "a": 2,
+     "e": "Le triangle étant rectangle en A, [BC] est l'hypoténuse et le théorème de Pythagore donne BC^2 = AB^2 + AC^2 = 36 + 64 = 100. Donc BC = √100 = 10 cm. Le nombre 100 est BC^2, pas BC ; 14 cm additionne les longueurs, ce que le théorème ne permet pas ; 48 est l'aire du rectangle de côtés 6 et 8.",
+     "l": 1
+    },
+    {
+     "q": "Parmi ces triangles, définis par la longueur de leurs côtés (en cm), lequel est rectangle ?",
+     "o": [
+      "4 ; 5 ; 6",
+      "3 ; 5 ; 7",
+      "8 ; 10 ; 12",
+      "6 ; 7 ; 9",
+      "5 ; 12 ; 13"
+     ],
+     "a": 4,
+     "e": "On utilise la réciproque du théorème de Pythagore : on compare le carré du plus grand côté à la somme des carrés des deux autres. Pour 5 ; 12 ; 13 : 13^2 = 169 et 5^2 + 12^2 = 25 + 144 = 169, égalité : triangle rectangle. Pour 4 ; 5 ; 6 : 36 ≠ 41 ; pour 6 ; 7 ; 9 : 81 ≠ 85 ; pour 3 ; 5 ; 7 : 49 ≠ 34 ; pour 8 ; 10 ; 12 : 144 ≠ 164.",
+     "l": 2
+    },
+    {
+     "q": "Dans un triangle ABC, M est sur [AB] et N sur [AC], avec (MN) parallèle à (BC). On donne AM = 3 cm, AB = 5 cm et BC = 10 cm. Combien mesure MN ?",
+     "o": [
+      "6 cm",
+      "5 cm",
+      "16,7 cm",
+      "1,5 cm",
+      "8 cm"
+     ],
+     "a": 0,
+     "e": "Les droites (MN) et (BC) sont parallèles : d'après le théorème de Thalès, AM/AB = AN/AC = MN/BC. Donc MN/10 = 3/5, d'où MN = 10 × 3 ÷ 5 = 6 cm. Le résultat 16,7 cm (≈ 10 × 5 ÷ 3) inverse le rapport ; or MN doit être plus petit que BC puisque M est sur le segment [AB]. Ce contrôle de cohérence élimine aussi 8 cm.",
+     "l": 3
+    },
+    {
+     "q": "Dans un triangle ABC rectangle en A, l'hypoténuse BC mesure 12 cm et l'angle ABC mesure 30°. Combien mesure AC, le côté opposé à l'angle B ? (sin 30° = 0,5)",
+     "o": [
+      "6 cm",
+      "8 cm",
+      "0,5 cm",
+      "24 cm",
+      "10,4 cm"
+     ],
+     "a": 0,
+     "e": "Dans le triangle rectangle, sin(ABC) = côté opposé / hypoténuse = AC/BC. Donc AC = BC × sin 30° = 12 × 0,5 = 6 cm. Le résultat 24 cm provient d'une division au lieu d'une multiplication (12 ÷ 0,5) et donnerait un côté plus long que l'hypoténuse, ce qui est impossible. 10,4 cm ≈ 12 × cos 30° correspond au côté adjacent AB.",
+     "l": 3
+    },
+    {
+     "q": "Quelle est l'aire d'un disque de rayon 5 cm, arrondie au dixième ?",
+     "o": [
+      "25 cm²",
+      "15,7 cm²",
+      "31,4 cm²",
+      "157,1 cm²",
+      "78,5 cm²"
+     ],
+     "a": 4,
+     "e": "L'aire d'un disque est π × r^2 = π × 25 ≈ 78,5 cm². Le résultat 31,4 correspond au périmètre 2 × π × 5 (formule du périmètre, en cm) ; 15,7 est le demi-périmètre ; 157,1 vient de 2 × π × 25 ; 25 oublie π. Il faut bien distinguer aire (cm², rayon au carré) et périmètre (cm, rayon à la puissance 1).",
+     "l": 1
+    },
+    {
+     "q": "Un cylindre a un rayon de base de 3 cm et une hauteur de 10 cm. Quel est son volume exact ?",
+     "o": [
+      "9π cm³",
+      "90π cm³",
+      "30π cm³",
+      "900π cm³",
+      "60π cm³"
+     ],
+     "a": 1,
+     "e": "Le volume d'un cylindre est l'aire de la base multipliée par la hauteur : V = π × r^2 × h = π × 9 × 10 = 90π cm³, soit environ 282,7 cm³. 30π cm³ correspond au volume d'un cône de mêmes dimensions (division par 3) ; 60π cm³ utilise 2r au lieu de r^2 ; 900π cm³ élève la hauteur au carré.",
+     "l": 3
+    },
+    {
+     "q": "Une pyramide a pour base un carré de 6 cm de côté et une hauteur de 5 cm. Quel est son volume ?",
+     "o": [
+      "30 cm³",
+      "60 cm³",
+      "180 cm³",
+      "120 cm³",
+      "90 cm³"
+     ],
+     "a": 1,
+     "e": "Le volume d'une pyramide vaut (aire de la base × hauteur) ÷ 3. L'aire de la base est 6 × 6 = 36 cm². Donc V = 36 × 5 ÷ 3 = 180 ÷ 3 = 60 cm³. Le résultat 180 cm³ correspond au pavé de même base et même hauteur (oubli du ÷ 3) ; 90 cm³ divise par 2 au lieu de 3 ; 30 cm³ correspond à 6 × 5, sans calculer l'aire du carré.",
+     "l": 2
+    },
+    {
+     "q": "Une cuve contient 2,5 m³ d'eau. Combien de litres cela représente-t-il ?",
+     "o": [
+      "2,5 L",
+      "25 L",
+      "25 000 L",
+      "250 L",
+      "2 500 L"
+     ],
+     "a": 4,
+     "e": "On sait que 1 dm³ = 1 L et que 1 m³ = 1 000 dm³. Donc 1 m³ = 1 000 L et 2,5 m³ = 2,5 × 1 000 = 2 500 L. Les autres résultats viennent de conversions par 10 ou par 100, comme pour les longueurs ou les aires, alors que pour les volumes chaque unité vaut 1 000 fois la suivante.",
+     "l": 2
+    },
+    {
+     "q": "Un train parcourt 150 km en 1 h 30 min. Quelle est sa vitesse moyenne ?",
+     "o": [
+      "150 km/h",
+      "225 km/h",
+      "100 km/h",
+      "90 km/h",
+      "115,4 km/h"
+     ],
+     "a": 2,
+     "e": "La durée 1 h 30 min vaut 1,5 h (30 min = 0,5 h, et non 0,3 h). Vitesse moyenne = distance ÷ durée = 150 ÷ 1,5 = 100 km/h. Le résultat 115,4 km/h vient de l'erreur qui écrit 1 h 30 = 1,3 h ; 225 km/h multiplie au lieu de diviser. Vérification : à 100 km/h, en 1,5 h, on parcourt 150 km.",
+     "l": 2
+    },
+    {
+     "q": "Quelle est la décomposition en produit de facteurs premiers de 84 ?",
+     "o": [
+      "2² × 21",
+      "2² × 3 × 7",
+      "4 × 3 × 7",
+      "2 × 3² × 7",
+      "2 × 42"
+     ],
+     "a": 1,
+     "e": "On divise successivement par les nombres premiers : 84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7, soit 2² × 3 × 7. Les écritures 4 × 3 × 7, 2 × 42 et 2² × 21 sont égales à 84, mais 4, 42 et 21 ne sont pas premiers. 2 × 3² × 7 = 126 n'est pas égal à 84.",
+     "l": 3
+    },
+    {
+     "q": "Un fleuriste dispose de 84 roses et de 60 tulipes. Il veut réaliser le plus grand nombre possible de bouquets identiques en utilisant toutes les fleurs. Combien de bouquets fait-il ?",
+     "o": [
+      "12",
+      "24",
+      "6",
+      "420",
+      "4"
+     ],
+     "a": 0,
+     "e": "Le nombre de bouquets doit diviser à la fois 84 et 60 ; on cherche le plus grand diviseur commun. 84 = 2² × 3 × 7 et 60 = 2² × 3 × 5 : les facteurs communs sont 2² × 3 = 12. Il fait 12 bouquets de 7 roses et 5 tulipes. 6 et 4 sont des diviseurs communs mais pas les plus grands ; 420 est le plus petit multiple commun.",
+     "l": 3
+    },
+    {
+     "q": "Parmi ces nombres, lequel est premier ?",
+     "o": [
+      "27",
+      "51",
+      "39",
+      "31",
+      "21"
+     ],
+     "a": 3,
+     "e": "Un nombre premier admet exactement deux diviseurs : 1 et lui-même. 31 n'est divisible ni par 2, ni par 3, ni par 5 (et 7 × 7 = 49 > 31) : il est premier. En revanche 21 = 3 × 7, 27 = 3 × 9, 39 = 3 × 13 et 51 = 3 × 17. Le critère de divisibilité par 3 (somme des chiffres multiple de 3) permet de les éliminer rapidement.",
+     "l": 1
+    },
+    {
+     "q": "On agrandit une figure avec un rapport 3. Par combien son aire est-elle multipliée ?",
+     "o": [
+      "1,5",
+      "3",
+      "6",
+      "27",
+      "9"
+     ],
+     "a": 4,
+     "e": "Dans un agrandissement de rapport k, les longueurs sont multipliées par k, les aires par k^2 et les volumes par k^3. Avec k = 3 : l'aire est multipliée par 3^2 = 9. Le facteur 27 = 3^3 concerne les volumes d'un solide ; 3 concerne les longueurs. Exemple : un carré de côté 1 (aire 1) devient un carré de côté 3 (aire 9).",
+     "l": 3
+    },
+    {
+     "q": "Programme de calcul : choisir un nombre, lui ajouter 3, multiplier le résultat par 2, puis soustraire 6. Quel résultat obtient-on toujours ?",
+     "o": [
+      "Le nombre choisi",
+      "Toujours 0",
+      "Le triple du nombre choisi",
+      "Le nombre choisi augmenté de 3",
+      "Le double du nombre choisi"
+     ],
+     "a": 4,
+     "e": "Avec un nombre x : (x + 3) × 2 − 6 = 2x + 6 − 6 = 2x. Le programme renvoie donc toujours le double du nombre choisi. Test avec 7 : (7 + 3) × 2 − 6 = 20 − 6 = 14 = 2 × 7. Pour prouver une propriété générale, un seul exemple ne suffit pas : il faut le calcul littéral ; un exemple suffit en revanche pour montrer qu'une affirmation est fausse.",
+     "l": 3
+    },
+    {
+     "q": "On partage 360 € entre trois personnes selon le ratio 2 : 3 : 4. Quelle est la plus grande part ?",
+     "o": [
+      "144 €",
+      "120 €",
+      "160 €",
+      "90 €",
+      "180 €"
+     ],
+     "a": 2,
+     "e": "Le ratio 2 : 3 : 4 représente 2 + 3 + 4 = 9 parts égales. Une part vaut 360 ÷ 9 = 40 €. Les trois sommes sont 2 × 40 = 80 €, 3 × 40 = 120 € et 4 × 40 = 160 €. Vérification : 80 + 120 + 160 = 360. Le résultat 90 € vient d'une division de 360 par 4 seulement ; 120 € est la part intermédiaire.",
+     "l": 2
+    },
+    {
+     "q": "Calculer la valeur de l'expression 2x^2 − 3x + 1 pour x = −2.",
+     "o": [
+      "−13",
+      "15",
+      "23",
+      "3",
+      "−1"
+     ],
+     "a": 1,
+     "e": "On remplace x par −2 en mettant des parenthèses : 2 × (−2)^2 − 3 × (−2) + 1 = 2 × 4 + 6 + 1 = 8 + 6 + 1 = 15. L'erreur la plus courante consiste à écrire −2^2 = −4 au lieu de (−2)^2 = 4, ce qui donne −8 + 6 + 1 = −1. Une autre erreur de signe sur −3 × (−2) mène à 3.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ufr_brevet_francais",
+   "title": "Français : grammaire, orthographe et compréhension de texte",
+   "minutes": 9,
+   "summary": [
+    [
+     "L'épreuve",
+     "L'épreuve de français dure 3 heures (coefficient 2). Elle comprend un travail sur un texte littéraire, parfois accompagné d'une image, avec des questions de grammaire et compétences linguistiques puis de compréhension et d'interprétation (50 points), une dictée (10 points) et une rédaction au choix entre deux sujets (40 points). La maîtrise de la langue est évaluée dans toutes les épreuves."
+    ],
+    [
+     "Classes grammaticales",
+     "Nom, déterminant, adjectif, pronom, verbe, adverbe, préposition, conjonction de coordination (mais, ou, et, donc, or, ni, car) et de subordination (que, quand, parce que, si…). La classe d'un mot est fixe dans une phrase donnée ; sa fonction dépend de son rôle."
+    ],
+    [
+     "Fonctions",
+     "Sujet, complément d'objet direct (COD) ou indirect (COI), attribut du sujet (après être, sembler, paraître, devenir, rester…), complément circonstanciel (temps, lieu, cause, but, manière…), complément du nom, épithète, apposition, complément d'agent à la voix passive."
+    ],
+    [
+     "La phrase complexe",
+     "Les propositions peuvent être juxtaposées (virgule, point-virgule), coordonnées (conjonction de coordination) ou subordonnées. On distingue la subordonnée relative (introduite par qui, que, dont, où… ; elle complète un antécédent), la complétive (que, après un verbe) et la circonstancielle (quand, parce que, pour que, bien que…)."
+    ],
+    [
+     "Verbes",
+     "Indicatif (présent, imparfait, passé simple, futur, passé composé, plus-que-parfait…), conditionnel, subjonctif (après il faut que, bien que, pour que), impératif. Le passé simple et l'imparfait se partagent le récit : actions de premier plan contre arrière-plan, description, habitude."
+    ],
+    [
+     "Orthographe grammaticale",
+     "Participe passé : avec être, il s'accorde avec le sujet ; avec avoir, il s'accorde avec le COD seulement si celui-ci est placé avant. Homophones : a/à, est/et, son/sont, ces/ses/c'est/s'est, quel/qu'elle, leur/leurs. Infinitif en -er ou participe en -é : remplacer par vendre/vendu."
+    ],
+    [
+     "Lexique et figures",
+     "Préfixes et suffixes, familles de mots, synonymes, antonymes, sens propre et figuré. Figures : comparaison (avec outil), métaphore (sans outil), personnification, hyperbole, antithèse, oxymore, anaphore, énumération, gradation."
+    ],
+    [
+     "Lire un texte littéraire",
+     "Identifier le genre (récit, poésie, théâtre), le narrateur et le point de vue (interne, externe, omniscient), le registre (lyrique, épique, comique, tragique, fantastique, réaliste) ; justifier chaque réponse par une citation et l'analyser."
+    ],
+    [
+     "Versification",
+     "L'alexandrin compte 12 syllabes, le décasyllabe 10, l'octosyllabe 8 ; le e muet se prononce devant une consonne. Rimes plates (AABB), croisées (ABAB), embrassées (ABBA). Le sonnet comporte deux quatrains et deux tercets."
+    ]
+   ],
+   "mustKnow": [
+    "Épreuve de 3 h : questions sur texte (50 pts), dictée (10 pts), rédaction (40 pts).",
+    "Attribut du sujet après un verbe d'état (être, sembler, devenir, paraître, rester).",
+    "COD : on répond à « quoi ? / qui ? » sans préposition ; COI : avec préposition (à, de).",
+    "Relative : complète un antécédent ; complétive : complète un verbe, introduite par que.",
+    "Participe passé avec avoir : accord avec le COD placé avant.",
+    "Infinitif ou participe : remplacer par « vendre » / « vendu ».",
+    "Comparaison = outil (comme, tel) ; métaphore = sans outil.",
+    "Passé simple = premier plan ; imparfait = arrière-plan, description, habitude.",
+    "Alexandrin = 12 syllabes ; sonnet = 2 quatrains + 2 tercets.",
+    "Toujours justifier une interprétation par une citation entre guillemets."
+   ],
+   "haps": [
+    {
+     "f": "Accord de « écrit » dans « Les lettres que j'ai écrites » ?",
+     "b": "Accord au féminin pluriel : COD « que » (= les lettres) placé avant l'auxiliaire avoir.",
+     "hot": true
+    },
+    {
+     "f": "Comment distinguer -er et -é ?",
+     "b": "Remplacer par vendre / vendu : « il faut manger » (vendre), « il a mangé » (vendu).",
+     "hot": true
+    },
+    {
+     "f": "Différence entre comparaison et métaphore ?",
+     "b": "La comparaison utilise un outil (comme, tel, pareil à) ; la métaphore rapproche les deux termes sans outil."
+    },
+    {
+     "f": "Qu'est-ce qu'un attribut du sujet ?",
+     "b": "Un mot qui exprime une qualité du sujet, relié par un verbe d'état : « Elle paraît calme »."
+    },
+    {
+     "f": "Les trois points de vue narratifs ?",
+     "b": "Interne (à travers un personnage), externe (comme une caméra), omniscient (le narrateur sait tout)."
+    },
+    {
+     "f": "Qu'elle ou quelle ?",
+     "b": "« Qu'elle » si l'on peut dire « qu'il » : « je crois qu'elle (qu'il) viendra » ; sinon « quelle »."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Dans la phrase « Le vieux marin avançait lentement sur le quai », quelle est la classe grammaticale de « lentement » ?",
+     "o": [
+      "Adjectif qualificatif",
+      "Adverbe",
+      "Nom commun",
+      "Préposition",
+      "Verbe"
+     ],
+     "a": 1,
+     "e": "« Lentement » modifie le sens du verbe « avançait » en précisant la manière : c'est un adverbe, mot invariable. Beaucoup d'adverbes de manière se forment avec le suffixe -ment ajouté au féminin de l'adjectif (lente → lentement). L'adjectif, lui, qualifie un nom et s'accorde ; « vieux » est l'adjectif de cette phrase. « Sur » est la préposition.",
+     "l": 1
+    },
+    {
+     "q": "Dans « Ma grand-mère semble fatiguée ce soir », quelle est la fonction de « fatiguée » ?",
+     "o": [
+      "Complément du nom",
+      "Épithète",
+      "Complément circonstanciel de manière",
+      "Complément d'objet direct",
+      "Attribut du sujet"
+     ],
+     "a": 4,
+     "e": "« Sembler » est un verbe d'état : il relie le sujet « ma grand-mère » à une qualité qu'on lui attribue. « Fatiguée » est donc attribut du sujet et s'accorde avec lui (féminin singulier). Un COD suit un verbe d'action et répond à « quoi ? » ; une épithète est placée directement à côté du nom, sans verbe ; « ce soir » est le complément circonstanciel de temps.",
+     "l": 1
+    },
+    {
+     "q": "Dans « Chaque matin, Inès court le long du canal », quelle est la fonction de « chaque matin » ?",
+     "o": [
+      "Complément circonstanciel de temps",
+      "Sujet",
+      "Complément circonstanciel de lieu",
+      "Complément d'objet direct",
+      "Attribut du sujet"
+     ],
+     "a": 0,
+     "e": "« Chaque matin » indique quand se déroule l'action ; ce groupe peut être déplacé ou supprimé sans rendre la phrase incorrecte : c'est un complément circonstanciel de temps. « Le long du canal » est le complément circonstanciel de lieu. Le sujet est « Inès », qui fait l'action de courir. Le verbe « courir » n'a pas de COD ici.",
+     "l": 1
+    },
+    {
+     "q": "Dans « Le professeur parle à ses élèves », quelle est la fonction de « à ses élèves » ?",
+     "o": [
+      "Complément d'agent",
+      "Complément d'objet direct",
+      "Complément du nom",
+      "Complément circonstanciel de lieu",
+      "Complément d'objet indirect"
+     ],
+     "a": 4,
+     "e": "Le groupe « à ses élèves » complète le verbe « parler » par l'intermédiaire de la préposition « à » : on parle à quelqu'un. Il est essentiel au sens et ne peut pas être déplacé librement : c'est un complément d'objet indirect (COI). Le COD n'est jamais introduit par une préposition. Le complément d'agent n'existe qu'à la voix passive, introduit par « par » ou « de ».",
+     "l": 1
+    },
+    {
+     "q": "Dans « Je pense que la pluie cessera bientôt », quelle est la nature de la proposition « que la pluie cessera bientôt » ?",
+     "o": [
+      "Proposition principale",
+      "Subordonnée relative",
+      "Proposition indépendante",
+      "Subordonnée circonstancielle de cause",
+      "Subordonnée conjonctive complétive"
+     ],
+     "a": 4,
+     "e": "La proposition est introduite par la conjonction de subordination « que » et complète le verbe « penser » : elle est COD de « pense » (je pense quoi ?). C'est une subordonnée conjonctive complétive. Une relative serait introduite par un pronom relatif et complèterait un nom (son antécédent). Une circonstancielle de cause serait introduite par « parce que », « puisque »…",
+     "l": 3
+    },
+    {
+     "q": "Dans « Le roman que tu m'as prêté m'a passionné », quel est l'antécédent du pronom relatif « que » ?",
+     "o": [
+      "Tu",
+      "Prêté",
+      "Passionné",
+      "Roman",
+      "M'"
+     ],
+     "a": 3,
+     "e": "Le pronom relatif « que » reprend le nom « roman », qu'on appelle son antécédent ; la proposition subordonnée relative « que tu m'as prêté » complète ce nom. À l'intérieur de la relative, « que » est COD du verbe « as prêté » (tu m'as prêté le roman). « Tu » est le sujet de la relative ; « passionné » appartient au verbe principal « m'a passionné ».",
+     "l": 2
+    },
+    {
+     "q": "Quelle est la forme passive de la phrase « Le jury félicite les candidats » ?",
+     "o": [
+      "Le jury est félicité par les candidats.",
+      "Les candidats félicitent le jury.",
+      "Les candidats ont félicité le jury.",
+      "Les candidats se félicitent du jury.",
+      "Les candidats sont félicités par le jury."
+     ],
+     "a": 4,
+     "e": "Pour passer à la voix passive, le COD de la phrase active (« les candidats ») devient sujet, le verbe se construit avec l'auxiliaire « être » au même temps que le verbe actif (présent : « sont ») suivi du participe passé accordé (« félicités »), et l'ancien sujet devient complément d'agent introduit par « par ». Le sens de l'action ne change pas : c'est toujours le jury qui félicite.",
+     "l": 2
+    },
+    {
+     "q": "À quel temps et à quel mode est conjugué le verbe dans « Nous partirions volontiers avec vous » ?",
+     "o": [
+      "Subjonctif présent",
+      "Futur simple de l'indicatif",
+      "Passé simple de l'indicatif",
+      "Conditionnel présent",
+      "Imparfait de l'indicatif"
+     ],
+     "a": 3,
+     "e": "La terminaison -rions associe le radical du futur (partir-) et les terminaisons de l'imparfait (-ions) : c'est la marque du conditionnel présent. Au futur, on aurait « nous partirons » ; à l'imparfait, « nous partions » ; au subjonctif, « que nous partions » ; au passé simple, « nous partîmes ». Le conditionnel exprime ici un souhait ou une possibilité.",
+     "l": 2
+    },
+    {
+     "q": "Quelle est la forme correcte du verbe « venir » à la 3e personne du pluriel du passé simple ?",
+     "o": [
+      "Ils vinrèrent",
+      "Ils vinrent",
+      "Ils venèrent",
+      "Ils vinent",
+      "Ils venirent"
+     ],
+     "a": 1,
+     "e": "« Venir » appartient au troisième groupe et fait son passé simple en -in- : je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent. Les formes « venirent » et « venèrent » appliquent à tort des terminaisons d'autres groupes. Ce passé simple irrégulier est fréquent dans les textes du brevet et dans la dictée.",
+     "l": 3
+    },
+    {
+     "q": "Complétez : « Il faut que tu ___ tes devoirs avant le dîner » (faire).",
+     "o": [
+      "ferais",
+      "faisais",
+      "fasses",
+      "fais",
+      "feras"
+     ],
+     "a": 2,
+     "e": "La locution « il faut que » exige le subjonctif. Le subjonctif présent de « faire » est : que je fasse, que tu fasses, qu'il fasse… La forme « fais » est l'indicatif présent ; « feras » le futur ; « ferais » le conditionnel ; « faisais » l'imparfait. Astuce : remplacer par un verbe dont le subjonctif s'entend, « il faut que tu prennes ».",
+     "l": 2
+    },
+    {
+     "q": "Choisissez l'orthographe correcte : « Les lettres que j'ai ___ sont restées sans réponse. »",
+     "o": [
+      "écrits",
+      "écrite",
+      "écrit",
+      "écrites",
+      "écrire"
+     ],
+     "a": 3,
+     "e": "Avec l'auxiliaire « avoir », le participe passé s'accorde avec le COD si celui-ci est placé avant le verbe. Ici, le COD est le pronom relatif « que », qui reprend « les lettres » (féminin pluriel), et il est placé avant « ai écrit ». On écrit donc « écrites ». Si le COD était après (« j'ai écrit des lettres »), le participe resterait invariable.",
+     "l": 2
+    },
+    {
+     "q": "Choisissez l'orthographe correcte : « Mes cousines sont ___ hier soir. »",
+     "o": [
+      "partis",
+      "partir",
+      "partie",
+      "parti",
+      "parties"
+     ],
+     "a": 4,
+     "e": "Avec l'auxiliaire « être », le participe passé s'accorde en genre et en nombre avec le sujet. Le sujet « mes cousines » est féminin pluriel : on écrit « parties ». La forme « partis » serait au masculin pluriel ; « partir » est l'infinitif, impossible après l'auxiliaire. Pour vérifier, on peut remplacer par un verbe du troisième groupe : « elles sont venues ».",
+     "l": 1
+    },
+    {
+     "q": "Choisissez l'orthographe correcte : « Elles se sont ___ les mains avant de passer à table. »",
+     "o": [
+      "laver",
+      "lavée",
+      "lavé",
+      "lavées",
+      "lavés"
+     ],
+     "a": 2,
+     "e": "Pour un verbe pronominal, on cherche le COD. Ici, elles ont lavé quoi ? « les mains », COD placé après le verbe ; le pronom « se » est complément d'objet second (à qui ? à elles-mêmes). Le participe reste donc invariable : « lavé ». Comparez avec « Elles se sont lavées », où « se » est COD placé avant : le participe s'accorde. Ce cas est un classique de la dictée.",
+     "l": 3
+    },
+    {
+     "q": "Complétez avec les bons homophones : « Mon frère ___ parti ___ Lyon ___ ma sœur. »",
+     "o": [
+      "et / a / est",
+      "est / à / et",
+      "est / a / et",
+      "ai / à / et",
+      "et / à / est"
+     ],
+     "a": 1,
+     "e": "« Est » est le verbe être (on peut dire « était parti ») ; « à » est une préposition, sans accent si l'on peut le remplacer par « avait » ; ici on ne peut pas dire « avait Lyon », donc on écrit « à » ; « et » est une conjonction de coordination qui peut être remplacée par « et puis ». Les autres combinaisons confondent verbe, préposition et conjonction.",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Je suis certain ___ réussira son examen. »",
+     "o": [
+      "quelle",
+      "quel",
+      "qu'elle",
+      "quelles",
+      "qu'elles"
+     ],
+     "a": 2,
+     "e": "On peut remplacer par « qu'il » : « Je suis certain qu'il réussira » ; on écrit donc « qu'elle » (conjonction « que » élidée suivie du pronom « elle »). Le verbe « réussira » est au singulier, ce qui exclut « qu'elles ». « Quel/quelle » est un déterminant ou un pronom interrogatif ou exclamatif, qui accompagne un nom : « Quelle belle journée ! ».",
+     "l": 2
+    },
+    {
+     "q": "Laquelle de ces phrases est correctement orthographiée ?",
+     "o": [
+      "Elle porte des chaussures oranges et des chaussettes bleues claires.",
+      "Elle porte des chaussures orange et des chaussettes bleu clair.",
+      "Elle porte des chaussures orange et des chaussettes bleues clair.",
+      "Elle porte des chaussures oranges et des chaussettes bleu clairs.",
+      "Elle porte des chaussures orangées et des chaussettes bleus clairs."
+     ],
+     "a": 1,
+     "e": "Les adjectifs de couleur issus d'un nom (orange, marron, crème) restent invariables : « des chaussures orange ». Les adjectifs de couleur composés (bleu clair, vert foncé) restent aussi invariables : « des chaussettes bleu clair ». « Orangé » est en revanche un véritable adjectif qui s'accorderait (« orangées »), mais la dernière phrase accorde mal « bleus clairs ».",
+     "l": 3
+    },
+    {
+     "q": "Complétez : « J'ai vu tes amis et je ___ ai donné ___ cahiers. »",
+     "o": [
+      "l'heure / leurs",
+      "leurs / leur",
+      "leur / leur",
+      "leur / leurs",
+      "leurs / leurs"
+     ],
+     "a": 3,
+     "e": "Placé devant un verbe, « leur » est un pronom personnel (= à eux) et il est toujours invariable : « je leur ai donné ». Placé devant un nom, « leur » est un déterminant possessif qui s'accorde avec le nom : « leurs cahiers » (plusieurs cahiers). Pour vérifier : on peut remplacer le pronom par « lui » (je lui ai donné), le déterminant par « ses ».",
+     "l": 2
+    },
+    {
+     "q": "Complétez correctement : « Il ne faut pas ___ trop vite : tu as déjà ___ deux parts. »",
+     "o": [
+      "mangez / mangé",
+      "mangé / mangé",
+      "manger / mangé",
+      "manger / manger",
+      "mangé / manger"
+     ],
+     "a": 2,
+     "e": "On remplace par un verbe du troisième groupe, comme « vendre » ou « prendre » : « il ne faut pas prendre » (infinitif, donc « manger ») ; « tu as déjà pris » (participe passé, donc « mangé »). Après une préposition ou un verbe conjugué comme « faut », on trouve l'infinitif ; après l'auxiliaire « avoir », le participe passé.",
+     "l": 1
+    },
+    {
+     "q": "Quelle figure de style reconnaît-on dans « Cette enfant est un rayon de soleil » ?",
+     "o": [
+      "Une comparaison",
+      "Une anaphore",
+      "Une hyperbole",
+      "Une antithèse",
+      "Une métaphore"
+     ],
+     "a": 4,
+     "e": "La phrase rapproche l'enfant et un rayon de soleil pour suggérer sa joie et sa lumière, sans aucun outil de comparaison (comme, tel, semblable à) : c'est une métaphore. Avec un outil, « Cette enfant est lumineuse comme un rayon de soleil », ce serait une comparaison. L'hyperbole est une exagération, l'antithèse une opposition, l'anaphore une répétition en début de vers ou de phrase.",
+     "l": 1
+    },
+    {
+     "q": "Quelle figure de style est employée dans « Le vent hurlait de colère contre les volets » ?",
+     "o": [
+      "Une antithèse",
+      "Une énumération",
+      "Une comparaison",
+      "Une personnification",
+      "Une litote"
+     ],
+     "a": 3,
+     "e": "Le vent se voit attribuer des comportements humains : il « hurle de colère ». Prêter des sentiments ou des actions humaines à une chose ou à un animal, c'est la personnification. Il n'y a pas d'outil de comparaison ni d'opposition (antithèse) ; la litote dit moins pour suggérer plus (« ce n'est pas mauvais ») ; l'énumération est une suite de termes.",
+     "l": 1
+    },
+    {
+     "q": "Quelle figure associe deux termes de sens contraire dans un même groupe, comme dans « une obscure clarté » ?",
+     "o": [
+      "L'oxymore",
+      "L'antithèse",
+      "L'anaphore",
+      "L'hyperbole",
+      "La gradation"
+     ],
+     "a": 0,
+     "e": "L'oxymore rapproche, à l'intérieur d'un même groupe de mots, deux termes de sens opposé (« obscure » et « clarté ») pour créer une image surprenante. L'antithèse oppose aussi deux idées, mais dans des groupes ou des propositions distincts (« Je vis, je meurs »). La gradation enchaîne des termes d'intensité croissante ou décroissante.",
+     "l": 3
+    },
+    {
+     "q": "Transformez au discours indirect : Il a déclaré : « Je viendrai demain. »",
+     "o": [
+      "Il a déclaré qu'il viendrait le lendemain.",
+      "Il a déclaré : il viendrait le lendemain.",
+      "Il a déclaré qu'il venait hier.",
+      "Il a déclaré qu'il viendra demain.",
+      "Il a déclaré que je viendrai demain."
+     ],
+     "a": 0,
+     "e": "Au discours indirect, les paroles sont intégrées dans une subordonnée introduite par « que ». Le pronom change (« je » devient « il »), et comme le verbe introducteur est au passé, le futur devient conditionnel (« viendrait ») et « demain » devient « le lendemain ». Les guillemets et les deux-points disparaissent. Les autres propositions oublient l'un de ces changements.",
+     "l": 3
+    },
+    {
+     "q": "Un narrateur décrit les gestes d'un personnage sans jamais révéler ses pensées, comme le ferait une caméra. Quel point de vue adopte-t-il ?",
+     "o": [
+      "Le point de vue épique",
+      "Le point de vue omniscient",
+      "Le point de vue externe",
+      "Le point de vue lyrique",
+      "Le point de vue interne"
+     ],
+     "a": 2,
+     "e": "Dans le point de vue externe, le narrateur se limite à ce qu'un observateur pourrait voir et entendre ; il ne connaît pas l'intérieur des personnages. Le point de vue interne adopte le regard et les pensées d'un personnage ; le point de vue omniscient sait tout, y compris le passé et les pensées de chacun. « Lyrique » et « épique » sont des registres, non des points de vue.",
+     "l": 2
+    },
+    {
+     "q": "Un texte exprime avec émotion les sentiments personnels du poète (amour, mélancolie, nostalgie), souvent à la première personne. Quel est son registre ?",
+     "o": [
+      "Épique",
+      "Comique",
+      "Lyrique",
+      "Fantastique",
+      "Polémique"
+     ],
+     "a": 2,
+     "e": "Le registre lyrique exprime les sentiments intimes de l'auteur ou du poète : on y trouve la première personne, le vocabulaire des émotions, les exclamations, les apostrophes. Le registre épique amplifie des exploits héroïques ; le fantastique fait hésiter entre une explication rationnelle et surnaturelle ; le comique cherche à faire rire ; le polémique attaque une cible.",
+     "l": 1
+    },
+    {
+     "q": "Combien de syllabes compte un alexandrin ?",
+     "o": [
+      "8",
+      "14",
+      "6",
+      "12",
+      "10"
+     ],
+     "a": 3,
+     "e": "L'alexandrin est le vers de douze syllabes, le plus utilisé dans la poésie et le théâtre classiques français. Le décasyllabe en compte 10, l'octosyllabe 8. Pour compter, on prononce le e muet lorsqu'il est suivi d'une consonne, et on ne le compte pas devant une voyelle ni en fin de vers. L'alexandrin est souvent coupé en deux hémistiches de six syllabes. Réponse : 12 syllabes.",
+     "l": 1
+    },
+    {
+     "q": "Un poème est composé de deux quatrains suivis de deux tercets. Quelle est sa forme ?",
+     "o": [
+      "Un sonnet",
+      "Une ballade",
+      "Un rondeau",
+      "Un haïku",
+      "Une fable"
+     ],
+     "a": 0,
+     "e": "Le sonnet est un poème à forme fixe de quatorze vers, répartis en deux quatrains (strophes de quatre vers) et deux tercets (strophes de trois vers). Il se termine souvent par une « chute », vers final qui surprend ou résume. Le haïku compte trois vers courts, la fable est un récit qui illustre une morale, la ballade et le rondeau ont d'autres structures.",
+     "l": 2
+    },
+    {
+     "q": "Dans le schéma de rimes ABBA (par exemple : jour / nuage / rivage / amour), comment appelle-t-on ces rimes ?",
+     "o": [
+      "Riches",
+      "Embrassées",
+      "Internes",
+      "Plates (ou suivies)",
+      "Croisées"
+     ],
+     "a": 1,
+     "e": "Les rimes embrassées suivent le schéma ABBA : les deux rimes B sont « embrassées » par les rimes A. Les rimes croisées alternent (ABAB), les rimes plates se suivent deux à deux (AABB). « Riche » qualifie la qualité d'une rime (nombre de sons communs), non sa disposition ; une rime interne se trouve à l'intérieur du vers.",
+     "l": 2
+    },
+    {
+     "q": "Lisez ces vers de Victor Hugo (Les Contemplations, 1856) : « Demain, dès l'aube, à l'heure où blanchit la campagne, / Je partirai. Vois-tu, je sais que tu m'attends. » À quel temps est conjugué « partirai » et quelle valeur a-t-il ?",
+     "o": [
+      "Présent : il exprime une habitude",
+      "Imparfait : il décrit un décor",
+      "Futur simple : il exprime un projet ferme du poète",
+      "Passé simple : il raconte un souvenir",
+      "Conditionnel : il exprime un doute"
+     ],
+     "a": 2,
+     "e": "« Partirai » est au futur simple de l'indicatif (je partirai, tu partiras…). Associé à « Demain » et au rythme décidé du vers, il exprime une résolution ferme : le poète annonce un voyage qu'il fera coûte que coûte. Le conditionnel serait « partirais », avec un s final, et exprimerait un simple souhait. Ce poème, écrit en hommage à la fille disparue du poète, a une tonalité lyrique.",
+     "l": 2
+    },
+    {
+     "q": "Le poème « Le Dormeur du val » d'Arthur Rimbaud décrit d'abord un jeune soldat couché dans une nature paisible, puis se termine par : « Il a deux trous rouges au côté droit. » Quel est l'effet de ce dernier vers ?",
+     "o": [
+      "Une touche comique qui détend le lecteur",
+      "Un retour en arrière vers l'enfance du soldat",
+      "Une métaphore de la fatigue du soldat",
+      "Une description de la beauté du paysage",
+      "Une chute qui révèle brutalement que le soldat est mort"
+     ],
+     "a": 4,
+     "e": "Tout le sonnet présente le soldat comme endormi au milieu d'une nature accueillante. Le dernier vers, court et factuel, renverse cette lecture : les « deux trous rouges » sont des blessures par balle, le soldat est mort. Cette chute dénonce la guerre par contraste avec la paix de la nature. Il n'y a rien de comique ni de métaphorique dans ce constat.",
+     "l": 3
+    },
+    {
+     "q": "La fable de La Fontaine « Le Loup et l'Agneau » commence par la morale : « La raison du plus fort est toujours la meilleure. » Que signifie-t-elle dans le contexte de la fable ?",
+     "o": [
+      "La force physique est une qualité admirable",
+      "Les arguments les plus logiques finissent par l'emporter",
+      "Il faut toujours obéir aux lois",
+      "Le plus puissant impose sa loi, même s'il a tort",
+      "Le plus fort a toujours raison au sens moral"
+     ],
+     "a": 3,
+     "e": "Dans la fable, l'agneau réfute un à un les reproches du loup, qui le dévore pourtant. La morale est donc ironique : la « raison » du plus fort ne l'emporte pas parce qu'elle est juste, mais parce qu'il a la force. La Fontaine dénonce l'injustice des puissants. Comprendre l'ironie, c'est voir l'écart entre ce qui est dit et ce que l'auteur pense.",
+     "l": 3
+    },
+    {
+     "q": "Lisez cet extrait original : « Lucas referma la porte sans bruit. Dans le couloir, l'horloge semblait battre plus fort que d'habitude. Il retint son souffle et posa la main sur la poignée de la chambre interdite. » Quel sentiment domine chez le personnage ?",
+     "o": [
+      "L'appréhension mêlée de curiosité",
+      "La joie insouciante",
+      "L'ennui",
+      "La tristesse du deuil",
+      "La colère"
+     ],
+     "a": 0,
+     "e": "Plusieurs indices traduisent la tension : il agit « sans bruit », « retint son souffle », l'horloge « semblait battre plus fort » (perception amplifiée par la peur), et la « chambre interdite » suggère une transgression motivée par la curiosité. Rien n'évoque la colère, l'ennui ou la joie. Pour justifier, on relève ces expressions et on explique leur effet.",
+     "l": 3
+    },
+    {
+     "q": "Dans « Il pleuvait, pourtant nous sommes sortis », quel rapport logique le mot « pourtant » exprime-t-il ?",
+     "o": [
+      "Le temps",
+      "L'opposition (concession)",
+      "Le but",
+      "La cause",
+      "La conséquence"
+     ],
+     "a": 1,
+     "e": "« Pourtant » est un connecteur d'opposition ou de concession : on s'attendrait à ce que la pluie empêche de sortir, mais le fait contraire se produit. Comme « cependant », « néanmoins », « toutefois », il marque un écart avec ce qui était prévisible. La cause s'exprimerait avec « car », « parce que » ; la conséquence avec « donc », « c'est pourquoi » ; le but avec « pour que ».",
+     "l": 1
+    },
+    {
+     "q": "Dans « L'eau bout à 100 °C au niveau de la mer », quelle est la valeur du présent ?",
+     "o": [
+      "Présent d'habitude",
+      "Présent de vérité générale",
+      "Présent d'énonciation",
+      "Présent de narration",
+      "Présent à valeur de futur proche"
+     ],
+     "a": 1,
+     "e": "Cette phrase énonce une vérité valable en tout temps, indépendamment du moment où l'on parle : c'est un présent de vérité générale, fréquent dans les définitions, les proverbes et les morales. Le présent d'énonciation décrit ce qui se passe au moment où l'on parle ; le présent de narration rend vivante une action passée dans un récit.",
+     "l": 2
+    },
+    {
+     "q": "Dans « La tempête menaçait ; les pêcheurs rentrèrent au port », comment les deux propositions sont-elles reliées ?",
+     "o": [
+      "Elles sont juxtaposées",
+      "Elles sont coordonnées",
+      "La seconde est subordonnée à la première",
+      "Il n'y a qu'une seule proposition",
+      "La seconde est une relative"
+     ],
+     "a": 0,
+     "e": "Il y a deux verbes conjugués (« menaçait » et « rentrèrent »), donc deux propositions. Elles sont séparées par un point-virgule, sans mot de liaison : elles sont juxtaposées. Avec « mais », « donc », « car »…, elles seraient coordonnées ; avec « parce que » ou « quand », l'une serait subordonnée. Le lecteur déduit ici un lien de cause implicite.",
+     "l": 3
+    },
+    {
+     "q": "Dans un récit au passé, « Le soleil se couchait sur la plaine quand un cavalier surgit à l'horizon », quelle est la valeur de chacun des deux temps ?",
+     "o": [
+      "L'imparfait pose le décor en arrière-plan, le passé simple marque une action soudaine au premier plan",
+      "Les deux temps sont interchangeables sans changer le sens",
+      "L'imparfait exprime le futur dans le passé",
+      "Les deux temps expriment une habitude",
+      "Le passé simple décrit le décor, l'imparfait l'action"
+     ],
+     "a": 0,
+     "e": "Dans un récit, l'imparfait présente des actions en cours, des descriptions ou des habitudes : il pose ici le cadre (le coucher du soleil). Le passé simple présente des actions ponctuelles et achevées qui font avancer l'histoire : l'apparition soudaine du cavalier. Inverser les temps changerait la perspective du récit. Repérer cette opposition aide aussi dans la rédaction.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ufr_brevet_histgeo",
+   "title": "Histoire, géographie et enseignement moral et civique",
+   "minutes": 9,
+   "summary": [
+    [
+     "L'épreuve",
+     "L'épreuve écrite dure 2 heures. L'histoire-géographie (coefficient 1,5) associe un exercice d'analyse et de compréhension de documents et un exercice de raisonnement (développement construit, repères chronologiques et spatiaux) ; l'enseignement moral et civique (coefficient 0,5) part d'une situation pratique et de documents."
+    ],
+    [
+     "La Première Guerre mondiale",
+     "1914–1918 : guerre de position, tranchées, Verdun (1916), guerre totale qui mobilise les civils, l'économie et la propagande. Génocide des Arméniens (1915). Armistice le 11 novembre 1918 ; traité de Versailles signé le 28 juin 1919. La Révolution russe de 1917 porte les bolcheviks au pouvoir."
+    ],
+    [
+     "Les régimes totalitaires",
+     "URSS de Staline (collectivisation, Goulag, Grande Terreur), Allemagne nazie (Hitler chancelier le 30 janvier 1933, lois de Nuremberg en 1935, Nuit de Cristal en 1938), Italie fasciste (Mussolini au pouvoir en 1922). Points communs : parti unique, culte du chef, propagande, terreur, embrigadement de la jeunesse. En France, le Front populaire (1936) défend la démocratie et accorde les congés payés."
+    ],
+    [
+     "La Seconde Guerre mondiale",
+     "1939–1945 : guerre d'anéantissement. Défaite française de 1940, appel du général de Gaulle (18 juin), régime de Vichy et collaboration, Résistance unifiée par Jean Moulin. Génocide des Juifs et des Tsiganes, centres de mise à mort comme Auschwitz-Birkenau. Débarquement du 6 juin 1944, capitulation allemande le 8 mai 1945, bombes atomiques en août 1945."
+    ],
+    [
+     "Le monde depuis 1945",
+     "Guerre froide (1947–1991) entre États-Unis et URSS : blocus de Berlin, mur (1961–1989), crise de Cuba (1962). Décolonisation : indépendance de l'Inde (1947), guerres d'Indochine et d'Algérie (accords d'Évian, 1962). Construction européenne : CECA (1951), traité de Rome (1957), traité de Maastricht (1992), euro."
+    ],
+    [
+     "La France depuis 1944",
+     "Droit de vote des femmes (1944), Sécurité sociale, Ve République (Constitution de 1958, président élu au suffrage universel direct depuis 1962). Évolutions sociales : majorité à 18 ans (1974), loi Veil sur l'IVG (1975), place croissante des femmes dans la société."
+    ],
+    [
+     "Géographie de la France",
+     "Aires urbaines et métropolisation, espaces productifs (industriels, agricoles, touristiques, de services), espaces de faible densité, aménagement du territoire, territoires ultramarins (cinq départements et régions d'outre-mer : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) et grande zone économique exclusive. La France dans l'Union européenne et dans le monde."
+    ],
+    [
+     "EMC : valeurs et institutions",
+     "« La France est une République indivisible, laïque, démocratique et sociale » (art. 1 de la Constitution). Devise, hymne, drapeau, Marianne, 14 juillet. Laïcité : loi du 9 décembre 1905. Séparation des pouvoirs : président élu pour 5 ans, Parlement (Assemblée nationale et Sénat), justice indépendante, Conseil constitutionnel."
+    ],
+    [
+     "EMC : citoyenneté et défense",
+     "Le citoyen dispose de droits (vote à 18 ans, libertés) et de devoirs (respect des lois, impôt, défense). Recensement à 16 ans et journée défense et citoyenneté. Engagement : associations, élections, délégués. La Déclaration des droits de l'homme et du citoyen (1789) fait partie du bloc de constitutionnalité."
+    ]
+   ],
+   "mustKnow": [
+    "11 novembre 1918 : armistice ; 28 juin 1919 : traité de Versailles.",
+    "30 janvier 1933 : Hitler chancelier ; 1936 : Front populaire.",
+    "18 juin 1940 : appel du général de Gaulle ; Vichy et collaboration.",
+    "6 juin 1944 : débarquement en Normandie ; 8 mai 1945 : capitulation allemande.",
+    "Guerre froide 1947–1991 ; mur de Berlin 1961–1989 ; crise de Cuba 1962.",
+    "1957 : traité de Rome ; 1992 : traité de Maastricht.",
+    "1958 : Ve République ; 1962 : élection du président au suffrage universel direct.",
+    "1944 : droit de vote des femmes ; 1975 : loi Veil.",
+    "Laïcité : loi du 9 décembre 1905 ; République indivisible, laïque, démocratique et sociale.",
+    "Cinq DROM : Guadeloupe, Martinique, Guyane, La Réunion, Mayotte."
+   ],
+   "haps": [
+    {
+     "f": "Points communs des régimes totalitaires ?",
+     "b": "Parti unique, culte du chef, propagande, terreur policière, embrigadement de la jeunesse, contrôle de la société.",
+     "hot": true
+    },
+    {
+     "f": "Quatre repères de la Seconde Guerre mondiale en France ?",
+     "b": "Juin 1940 défaite et appel du 18 juin ; Vichy ; 6 juin 1944 débarquement ; août 1944 libération de Paris.",
+     "hot": true
+    },
+    {
+     "f": "Pourquoi parle-t-on de « guerre froide » ?",
+     "b": "Les deux superpuissances s'affrontent sans guerre directe entre elles : course aux armements, crises, guerres par alliés interposés, propagande."
+    },
+    {
+     "f": "Que garantit la loi du 9 décembre 1905 ?",
+     "b": "La liberté de conscience et le libre exercice des cultes ; la République ne reconnaît ni ne salarie aucun culte."
+    },
+    {
+     "f": "Durée des mandats : président, députés, sénateurs ?",
+     "b": "Président 5 ans ; députés 5 ans ; sénateurs 6 ans (élus au suffrage indirect)."
+    },
+    {
+     "f": "Qu'est-ce qu'un espace de faible densité ?",
+     "b": "Un espace peu peuplé (montagne, rural isolé, Guyane intérieure) souvent confronté à l'éloignement des services, mais doté de ressources (agriculture, tourisme, cadre de vie)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "À quelle date l'armistice qui met fin aux combats de la Première Guerre mondiale est-il signé ?",
+     "o": [
+      "1er août 1914",
+      "8 mai 1945",
+      "14 juillet 1918",
+      "28 juin 1919",
+      "11 novembre 1918"
+     ],
+     "a": 4,
+     "e": "L'armistice est signé le 11 novembre 1918 à Rethondes, entre l'Allemagne et les Alliés : il met fin aux combats. Le traité de paix avec l'Allemagne, le traité de Versailles, est signé plus tard, le 28 juin 1919. Le 1er août 1914 correspond à la mobilisation générale en France, et le 8 mai 1945 à la capitulation allemande de la Seconde Guerre mondiale.",
+     "l": 1
+    },
+    {
+     "q": "Pourquoi qualifie-t-on la Première Guerre mondiale de « guerre totale » ?",
+     "o": [
+      "Parce qu'elle a duré plus de dix ans",
+      "Parce que tous les pays du monde y ont participé",
+      "Parce qu'elle mobilise toutes les ressources humaines, économiques et morales des États, y compris les civils",
+      "Parce qu'elle s'est terminée par la destruction totale de l'Allemagne",
+      "Parce qu'elle n'a fait que des victimes militaires"
+     ],
+     "a": 2,
+     "e": "La guerre totale mobilise l'ensemble des sociétés : soldats au front, mais aussi économie tournée vers l'armement, travail des femmes dans les usines, emprunts, propagande et censure. Les civils sont aussi victimes (occupation, bombardements, génocide des Arméniens). Tous les pays du monde n'y ont pas participé, elle a duré de 1914 à 1918, et l'Allemagne n'a pas été détruite.",
+     "l": 2
+    },
+    {
+     "q": "Quelle bataille de 1916, symbole de l'enfer des tranchées, a opposé principalement les armées française et allemande pendant de longs mois ?",
+     "o": [
+      "Waterloo",
+      "Dien Bien Phu",
+      "Valmy",
+      "Stalingrad",
+      "Verdun"
+     ],
+     "a": 4,
+     "e": "La bataille de Verdun (février–décembre 1916) est devenue le symbole de la guerre de position : pilonnages d'artillerie, conditions de vie terribles, centaines de milliers de morts et de blessés pour des gains de terrain minimes. Stalingrad appartient à la Seconde Guerre mondiale, Waterloo (1815) et Valmy (1792) à des périodes antérieures, Dien Bien Phu (1954) à la guerre d'Indochine.",
+     "l": 1
+    },
+    {
+     "q": "Quel événement de 1915 est reconnu comme le premier génocide du XXe siècle ?",
+     "o": [
+      "La famine en Ukraine",
+      "La Grande Terreur en URSS",
+      "La Nuit de Cristal",
+      "Le génocide des Arméniens dans l'Empire ottoman",
+      "La rafle du Vel d'Hiv"
+     ],
+     "a": 3,
+     "e": "En 1915, le gouvernement des Jeunes-Turcs organise l'extermination des Arméniens de l'Empire ottoman (massacres, déportations, marches de la mort) : environ deux tiers des Arméniens de l'Empire périssent. C'est le premier génocide du XXe siècle. La Grande Terreur (1936–1938), la Nuit de Cristal (1938), la rafle du Vel d'Hiv (1942) et la famine ukrainienne (1932–1933) sont postérieures.",
+     "l": 3
+    },
+    {
+     "q": "Parmi ces éléments, lequel n'est PAS une caractéristique commune des régimes totalitaires de l'entre-deux-guerres ?",
+     "o": [
+      "Une propagande omniprésente",
+      "L'usage de la terreur contre les opposants",
+      "Le culte du chef",
+      "Un parti unique",
+      "Le pluralisme politique et des élections libres"
+     ],
+     "a": 4,
+     "e": "Les régimes totalitaires (URSS de Staline, Allemagne nazie, Italie fasciste) reposent sur un parti unique, le culte du chef, la propagande, l'embrigadement de la jeunesse et la terreur (police politique, camps). Ils suppriment le pluralisme et les élections libres, qui sont au contraire des caractéristiques de la démocratie. C'est donc l'intrus de la liste.",
+     "l": 1
+    },
+    {
+     "q": "Quel jour Adolf Hitler est-il nommé chancelier de l'Allemagne ?",
+     "o": [
+      "28 juin 1919",
+      "30 janvier 1933",
+      "22 juin 1941",
+      "9 novembre 1938",
+      "1er septembre 1939"
+     ],
+     "a": 1,
+     "e": "Hitler est nommé chancelier le 30 janvier 1933 par le président Hindenburg, dans un cadre légal ; il installe ensuite rapidement une dictature (suppression des partis, des syndicats, camps de concentration). Le 9 novembre 1938 correspond à la Nuit de Cristal, le 1er septembre 1939 à l'invasion de la Pologne, le 22 juin 1941 à l'attaque contre l'URSS.",
+     "l": 2
+    },
+    {
+     "q": "Quelles mesures sont associées au Front populaire en 1936 ?",
+     "o": [
+      "La séparation des Églises et de l'État",
+      "L'élection du président au suffrage universel direct",
+      "Les congés payés et la semaine de 40 heures",
+      "Le droit de vote des femmes et la Sécurité sociale",
+      "La légalisation de l'IVG"
+     ],
+     "a": 2,
+     "e": "Le gouvernement de Front populaire, dirigé par Léon Blum, fait adopter en 1936, après les grèves et les accords de Matignon, les congés payés (deux semaines) et la semaine de 40 heures, ainsi que des hausses de salaires. Le droit de vote des femmes et la Sécurité sociale datent de la Libération (1944–1945), la séparation des Églises et de l'État de 1905, la loi Veil de 1975.",
+     "l": 2
+    },
+    {
+     "q": "Que lance le général de Gaulle le 18 juin 1940 depuis Londres ?",
+     "o": [
+      "L'annonce de la libération de Paris",
+      "Le débarquement en Provence",
+      "Un appel à poursuivre le combat contre l'Allemagne",
+      "La proclamation de la Ve République",
+      "Un appel à signer l'armistice"
+     ],
+     "a": 2,
+     "e": "Le 18 juin 1940, à la radio de Londres (BBC), le général de Gaulle refuse la défaite et appelle les Français à continuer la lutte aux côtés des Britanniques : c'est l'acte fondateur de la France libre. À l'inverse, le maréchal Pétain demande l'armistice, signé le 22 juin 1940. La libération de Paris date d'août 1944, la Ve République de 1958.",
+     "l": 1
+    },
+    {
+     "q": "Qu'est-ce que la collaboration menée par le régime de Vichy ?",
+     "o": [
+      "Une politique de neutralité stricte",
+      "Une politique de coopération avec l'Allemagne nazie, y compris dans la persécution des Juifs",
+      "Un traité de paix avec les États-Unis",
+      "L'aide apportée aux résistants",
+      "Une alliance avec le Royaume-Uni contre l'Allemagne"
+     ],
+     "a": 1,
+     "e": "Après la défaite de 1940, le régime de Vichy dirigé par Pétain choisit de collaborer avec l'occupant : coopération économique, policière et politique. Il adopte des lois antisémites (statut des Juifs de 1940) et participe aux arrestations et déportations, comme lors de la rafle du Vel d'Hiv en juillet 1942. Vichy combat la Résistance au lieu de l'aider.",
+     "l": 2
+    },
+    {
+     "q": "Quel rôle a joué Jean Moulin dans la Résistance ?",
+     "o": [
+      "Il a unifié les mouvements de résistance intérieure et créé le Conseil national de la Résistance",
+      "Il a dirigé le régime de Vichy",
+      "Il a été le premier président de la Ve République",
+      "Il a commandé le débarquement en Normandie",
+      "Il a signé l'armistice de 1940"
+     ],
+     "a": 0,
+     "e": "Envoyé par le général de Gaulle, Jean Moulin unifie les principaux mouvements de résistance intérieure et réunit en 1943 le Conseil national de la Résistance, dont le programme inspirera les réformes de la Libération. Arrêté, torturé, il meurt en 1943. Pétain dirige Vichy ; le débarquement est commandé par les Alliés ; de Gaulle devient le premier président de la Ve République.",
+     "l": 2
+    },
+    {
+     "q": "Qu'appelle-t-on la Shoah ?",
+     "o": [
+      "La politique de collectivisation de Staline",
+      "Les camps de prisonniers de la Première Guerre mondiale",
+      "La guerre entre l'Allemagne et l'URSS",
+      "Le génocide des Juifs d'Europe par les nazis et leurs complices",
+      "Le bombardement d'Hiroshima"
+     ],
+     "a": 3,
+     "e": "La Shoah (« catastrophe » en hébreu) désigne l'extermination d'environ six millions de Juifs d'Europe par l'Allemagne nazie et ses complices : fusillades à l'Est, ghettos, centres de mise à mort comme Auschwitz-Birkenau ou Treblinka. Les Tsiganes ont aussi été victimes d'un génocide. Les autres propositions concernent d'autres événements, sans rapport avec ce crime.",
+     "l": 1
+    },
+    {
+     "q": "Quel événement du 6 juin 1944 ouvre un nouveau front à l'ouest de l'Europe ?",
+     "o": [
+      "Le débarquement allié en Normandie",
+      "Le bombardement de Hiroshima",
+      "La libération de Paris",
+      "La bataille de Stalingrad",
+      "La capitulation de l'Allemagne"
+     ],
+     "a": 0,
+     "e": "Le 6 juin 1944 (jour J), les forces alliées débarquent sur les plages de Normandie : c'est l'opération Overlord, qui ouvre un front à l'ouest. Paris est libéré en août 1944, l'Allemagne capitule le 8 mai 1945, Hiroshima est bombardée le 6 août 1945. La bataille de Stalingrad, achevée début 1943, marque un tournant à l'est.",
+     "l": 1
+    },
+    {
+     "q": "Pourquoi la Seconde Guerre mondiale est-elle qualifiée de « guerre d'anéantissement » ?",
+     "o": [
+      "Parce que les belligérants cherchent à détruire l'adversaire, y compris les populations civiles, au-delà de la seule défaite militaire",
+      "Parce qu'elle n'a duré que quelques mois",
+      "Parce qu'elle s'est déroulée uniquement en Europe",
+      "Parce que les armes y étaient moins puissantes qu'en 1914",
+      "Parce qu'aucun civil n'en a été victime"
+     ],
+     "a": 0,
+     "e": "La guerre d'anéantissement vise la destruction de l'ennemi : génocides, massacres de civils, bombardements massifs de villes, usage de l'arme atomique. Les civils représentent plus de la moitié des quelque 60 millions de morts. Le conflit est mondial (Europe, Asie, Pacifique, Afrique) et dure de 1939 à 1945, avec des armes bien plus destructrices qu'en 1914.",
+     "l": 3
+    },
+    {
+     "q": "Quel document reproduit en classe permet le mieux de montrer la propagande d'un régime totalitaire ?",
+     "o": [
+      "Un bulletin de vote présentant plusieurs partis",
+      "Un texte de loi garantissant la liberté de la presse",
+      "Une affiche officielle glorifiant le chef et la jeunesse du parti",
+      "Un journal d'opposition librement publié",
+      "Une photographie d'un débat parlementaire contradictoire"
+     ],
+     "a": 2,
+     "e": "La propagande se repère dans les sources produites par le régime lui-même : affiches, discours, films, manuels scolaires qui exaltent le chef, le parti, la jeunesse embrigadée et désignent des ennemis. Un journal d'opposition libre, un bulletin pluraliste, un débat contradictoire ou la liberté de la presse sont au contraire incompatibles avec un régime totalitaire.",
+     "l": 3
+    },
+    {
+     "q": "Quel événement symbolise le début de la fin de la guerre froide en Europe en novembre 1989 ?",
+     "o": [
+      "La crise de Cuba",
+      "La chute du mur de Berlin",
+      "Le blocus de Berlin",
+      "La construction du mur de Berlin",
+      "Le traité de Rome"
+     ],
+     "a": 1,
+     "e": "Le 9 novembre 1989, le mur de Berlin, construit en 1961 par la RDA pour empêcher les départs vers l'Ouest, est ouvert : il devient le symbole de l'effondrement des régimes communistes d'Europe de l'Est. L'Allemagne est réunifiée en 1990 et l'URSS disparaît en décembre 1991. Le blocus de Berlin (1948–1949) et la crise de Cuba (1962) sont des crises antérieures.",
+     "l": 1
+    },
+    {
+     "q": "Pourquoi la crise de Cuba (octobre 1962) est-elle considérée comme le moment le plus dangereux de la guerre froide ?",
+     "o": [
+      "Parce qu'elle a provoqué la construction du mur de Berlin",
+      "Parce qu'elle a entraîné la chute de l'URSS",
+      "Parce qu'elle a déclenché la Seconde Guerre mondiale",
+      "Parce que l'installation de missiles soviétiques à Cuba a fait craindre une guerre nucléaire entre les deux superpuissances",
+      "Parce que Cuba a envahi les États-Unis"
+     ],
+     "a": 3,
+     "e": "En 1962, les États-Unis découvrent que l'URSS installe à Cuba des missiles capables d'atteindre leur territoire. Ils imposent un blocus maritime ; pendant plusieurs jours, le monde craint une guerre nucléaire. La crise se résout par la négociation : retrait des missiles soviétiques en échange d'engagements américains. Ensuite, un « téléphone rouge » relie Washington et Moscou.",
+     "l": 2
+    },
+    {
+     "q": "Quels accords mettent fin à la guerre d'Algérie en 1962 ?",
+     "o": [
+      "Les accords de Matignon",
+      "Les accords d'Évian",
+      "Le traité de Maastricht",
+      "Le traité de Versailles",
+      "Les accords de Munich"
+     ],
+     "a": 1,
+     "e": "Les accords d'Évian, signés en mars 1962 entre le gouvernement français et le FLN, prévoient un cessez-le-feu et l'organisation d'un référendum d'autodétermination ; l'Algérie devient indépendante en juillet 1962, après une guerre commencée en 1954. Les accords de Matignon datent de 1936, ceux de Munich de 1938, le traité de Versailles de 1919, celui de Maastricht de 1992.",
+     "l": 3
+    },
+    {
+     "q": "Quel traité signé en 1957 crée la Communauté économique européenne (CEE) ?",
+     "o": [
+      "Le traité de Versailles",
+      "Le traité de Rome",
+      "Le traité de Maastricht",
+      "Le traité de Paris",
+      "Le traité de Lisbonne"
+     ],
+     "a": 1,
+     "e": "Le traité de Rome (1957) crée la CEE entre six pays (France, RFA, Italie, Belgique, Pays-Bas, Luxembourg) et organise un marché commun. Le traité de Paris (1951) avait créé la CECA ; le traité de Maastricht (1992) crée l'Union européenne et prévoit la monnaie unique ; le traité de Lisbonne (2007) réforme les institutions. Versailles concerne la paix de 1919.",
+     "l": 2
+    },
+    {
+     "q": "En quelle année les femmes obtiennent-elles le droit de vote en France ?",
+     "o": [
+      "1789",
+      "1905",
+      "1968",
+      "1944",
+      "1848"
+     ],
+     "a": 3,
+     "e": "Le droit de vote et d'éligibilité des femmes est accordé par une ordonnance du Gouvernement provisoire en 1944 ; elles votent pour la première fois en 1945. En 1848, le suffrage dit universel n'était en réalité que masculin. 1789 correspond à la Révolution, 1905 à la loi de séparation des Églises et de l'État, 1968 aux événements de mai.",
+     "l": 1
+    },
+    {
+     "q": "Quelle réforme de 1962, adoptée par référendum, renforce le pouvoir du président de la Ve République ?",
+     "o": [
+      "L'élection du président au suffrage universel direct",
+      "La réduction du mandat présidentiel à cinq ans",
+      "Le droit de vote à 18 ans",
+      "La création du Sénat",
+      "La suppression du Premier ministre"
+     ],
+     "a": 0,
+     "e": "En 1962, le général de Gaulle fait adopter par référendum l'élection du président de la République au suffrage universel direct : le président tire désormais sa légitimité directement du peuple. Le quinquennat a été adopté par référendum en 2000 ; le droit de vote à 18 ans date de 1974 ; le Sénat existait déjà, et le Premier ministre n'a jamais été supprimé.",
+     "l": 3
+    },
+    {
+     "q": "Quelle loi de 1975, portée par la ministre Simone Veil, marque une étape de l'émancipation des femmes ?",
+     "o": [
+      "La loi créant la Sécurité sociale",
+      "La loi instaurant les congés payés",
+      "La loi de séparation des Églises et de l'État",
+      "La loi accordant le droit de vote aux femmes",
+      "La loi légalisant l'interruption volontaire de grossesse (IVG)"
+     ],
+     "a": 4,
+     "e": "La loi Veil, promulguée en janvier 1975 après des débats très vifs à l'Assemblée nationale, dépénalise l'interruption volontaire de grossesse. Elle s'inscrit dans les transformations de la société des années 1960–1970 (contraception autorisée en 1967, majorité à 18 ans en 1974). Le droit de vote date de 1944, les congés payés de 1936, la laïcité de 1905.",
+     "l": 2
+    },
+    {
+     "q": "Qu'appelle-t-on la métropolisation ?",
+     "o": [
+      "Le développement de l'agriculture en périphérie",
+      "La concentration des populations, des activités et des pouvoirs de commandement dans les plus grandes villes",
+      "La disparition des grandes villes",
+      "La construction de villes nouvelles en outre-mer uniquement",
+      "Le départ des habitants des villes vers les campagnes isolées"
+     ],
+     "a": 1,
+     "e": "La métropolisation désigne le renforcement du poids des grandes villes, les métropoles, qui concentrent populations, emplois qualifiés, sièges d'entreprises, universités, fonctions de commandement et connexions (aéroports, TGV). En France, Paris domine, suivie de métropoles régionales comme Lyon, Marseille, Toulouse ou Lille. Le phénomène s'accompagne de l'étalement urbain en périphérie.",
+     "l": 3
+    },
+    {
+     "q": "Lequel de ces territoires est un département et région d'outre-mer (DROM) ?",
+     "o": [
+      "Saint-Pierre-et-Miquelon",
+      "La Polynésie française",
+      "Wallis-et-Futuna",
+      "La Nouvelle-Calédonie",
+      "La Réunion"
+     ],
+     "a": 4,
+     "e": "La France compte cinq départements et régions d'outre-mer : la Guadeloupe, la Martinique, la Guyane, La Réunion et Mayotte. Ils font partie de l'Union européenne comme régions ultrapériphériques. La Polynésie française, Saint-Pierre-et-Miquelon et Wallis-et-Futuna sont des collectivités d'outre-mer, la Nouvelle-Calédonie a un statut particulier.",
+     "l": 2
+    },
+    {
+     "q": "Grâce à quoi la France possède-t-elle l'une des plus vastes zones économiques exclusives (ZEE) du monde ?",
+     "o": [
+      "Grâce au tunnel sous la Manche",
+      "Grâce à ses massifs montagneux",
+      "Grâce à ses territoires ultramarins répartis dans tous les océans",
+      "Grâce à la longueur de ses fleuves",
+      "Grâce à la taille de la France métropolitaine seule"
+     ],
+     "a": 2,
+     "e": "La ZEE est l'espace maritime, jusqu'à 200 milles nautiques des côtes, où un État exploite les ressources. Les territoires ultramarins, dispersés dans l'Atlantique, l'océan Indien et le Pacifique, donnent à la France une ZEE d'une dizaine de millions de km², parmi les deux plus grandes du monde. La métropole seule n'y suffirait pas ; fleuves et montagnes n'y jouent aucun rôle.",
+     "l": 3
+    },
+    {
+     "q": "Quel problème rencontrent souvent les espaces de faible densité en France ?",
+     "o": [
+      "L'éloignement des services publics et des emplois",
+      "La forte concentration de sièges sociaux d'entreprises",
+      "Le manque total de ressources",
+      "La surpopulation et les embouteillages",
+      "L'absence complète d'activités touristiques"
+     ],
+     "a": 0,
+     "e": "Les espaces de faible densité (montagnes, campagnes isolées, intérieur de la Guyane) comptent peu d'habitants au km² : ils sont souvent éloignés des services (santé, écoles, commerces) et des emplois, ce qui pose des enjeux d'accessibilité. Ils disposent cependant de ressources : agriculture, tourisme, énergie, cadre de vie qui attire de nouveaux habitants. Surpopulation et sièges sociaux caractérisent les métropoles.",
+     "l": 1
+    },
+    {
+     "q": "Quel est l'objectif principal de l'aménagement du territoire ?",
+     "o": [
+      "Interdire la construction de routes",
+      "Concentrer toutes les activités à Paris",
+      "Réduire les inégalités entre les territoires et renforcer leur attractivité",
+      "Développer uniquement les zones frontalières",
+      "Supprimer les régions"
+     ],
+     "a": 2,
+     "e": "L'aménagement du territoire regroupe les actions de l'État, de l'Union européenne et des collectivités territoriales pour corriger les déséquilibres : réseaux de transport, accès au numérique, services publics, soutien aux espaces en difficulté, développement durable. Il vise un territoire plus équilibré et attractif, pas la concentration à Paris. Les régions sont des acteurs majeurs de l'aménagement.",
+     "l": 3
+    },
+    {
+     "q": "Que dit l'article 1er de la Constitution de 1958 à propos de la République ?",
+     "o": [
+      "Elle est démocratique mais pas sociale",
+      "Elle est indivisible et dirigée par le Parlement seul",
+      "Elle est laïque mais réservée aux citoyens majeurs",
+      "Elle est indivisible, laïque, démocratique et sociale",
+      "Elle est fédérale, religieuse et monarchique"
+     ],
+     "a": 3,
+     "e": "L'article 1er de la Constitution affirme que la France est une République indivisible, laïque, démocratique et sociale, qu'elle assure l'égalité devant la loi de tous les citoyens sans distinction d'origine, de race ou de religion, et qu'elle respecte toutes les croyances. La France n'est ni fédérale, ni religieuse, ni monarchique : ce sont des notions contraires à ces principes.",
+     "l": 2
+    },
+    {
+     "q": "Que garantit la laïcité selon la loi du 9 décembre 1905 ?",
+     "o": [
+      "Le financement public de tous les lieux de culte",
+      "L'interdiction de toute religion en France",
+      "La reconnaissance d'une religion officielle",
+      "L'obligation de pratiquer une religion",
+      "La liberté de conscience et le libre exercice des cultes, l'État ne reconnaissant ni ne salariant aucun culte"
+     ],
+     "a": 4,
+     "e": "La loi de 1905 de séparation des Églises et de l'État garantit la liberté de conscience et le libre exercice des cultes, dans le respect de l'ordre public ; la République ne reconnaît, ne salarie ni ne subventionne aucun culte. La laïcité n'interdit pas les religions : elle assure la neutralité de l'État et la liberté de chacun de croire ou de ne pas croire.",
+     "l": 1
+    },
+    {
+     "q": "Quels sont les symboles de la République mentionnés à l'article 2 de la Constitution ?",
+     "o": [
+      "La Déclaration de 1789 et le Code civil",
+      "Le Panthéon et l'Élysée",
+      "Le coq, la tour Eiffel et le 11 novembre",
+      "Le drapeau tricolore, La Marseillaise et la devise « Liberté, Égalité, Fraternité »",
+      "Le drapeau européen uniquement"
+     ],
+     "a": 3,
+     "e": "L'article 2 de la Constitution précise que la langue de la République est le français, que l'emblème national est le drapeau tricolore bleu, blanc, rouge, que l'hymne national est La Marseillaise, et que la devise est « Liberté, Égalité, Fraternité ». Son principe est « gouvernement du peuple, par le peuple et pour le peuple ». Marianne et le 14 juillet sont d'autres symboles, non cités dans cet article.",
+     "l": 3
+    },
+    {
+     "q": "Pour combien d'années le président de la République est-il élu ?",
+     "o": [
+      "5 ans",
+      "6 ans",
+      "4 ans",
+      "10 ans",
+      "7 ans"
+     ],
+     "a": 0,
+     "e": "Depuis le référendum de 2000, appliqué pour la première fois en 2002, le président de la République est élu pour cinq ans (quinquennat) au suffrage universel direct ; il ne peut exercer plus de deux mandats consécutifs. Auparavant, le mandat était de sept ans (septennat). Les sénateurs sont élus pour six ans, les députés pour cinq ans.",
+     "l": 1
+    },
+    {
+     "q": "Pourquoi la séparation des pouvoirs est-elle un principe essentiel de la démocratie ?",
+     "o": [
+      "Parce qu'elle donne tous les pouvoirs au Parlement",
+      "Parce qu'elle remplace les élections",
+      "Parce qu'elle empêche qu'une seule personne ou institution concentre tous les pouvoirs et protège ainsi les libertés",
+      "Parce qu'elle supprime la justice",
+      "Parce qu'elle permet au président de voter les lois seul"
+     ],
+     "a": 2,
+     "e": "Théorisée notamment par Montesquieu, la séparation des pouvoirs confie le pouvoir législatif (voter la loi) au Parlement, le pouvoir exécutif (appliquer la loi) au président et au gouvernement, et le pouvoir judiciaire (juger) à des juges indépendants. Chaque pouvoir limite les autres, ce qui protège les citoyens contre l'arbitraire. Aucune institution ne cumule tous les pouvoirs.",
+     "l": 3
+    },
+    {
+     "q": "Quelle démarche tout jeune Français doit-il effectuer à 16 ans dans le cadre du parcours de citoyenneté ?",
+     "o": [
+      "Passer le permis de conduire",
+      "Se faire recenser, avant de participer à la journée défense et citoyenneté",
+      "Voter aux élections présidentielles",
+      "S'inscrire obligatoirement dans un parti politique",
+      "Effectuer un service militaire de dix mois"
+     ],
+     "a": 1,
+     "e": "Le parcours de citoyenneté comprend l'enseignement de défense à l'école, le recensement obligatoire dès 16 ans à la mairie (ou en ligne), puis la participation à la journée défense et citoyenneté. L'attestation de recensement est demandée pour s'inscrire à certains examens et concours. Le vote est possible à 18 ans ; le service militaire obligatoire est suspendu depuis 1997.",
+     "l": 3
+    },
+    {
+     "q": "Lors de l'épreuve d'enseignement moral et civique, on vous présente une situation où un élève est harcelé sur les réseaux sociaux. Quelle réponse est la plus conforme aux valeurs de la République et au droit ?",
+     "o": [
+      "Signaler les faits à un adulte de l'établissement et aux plateformes, car le harcèlement est une atteinte à la dignité punie par la loi",
+      "Ne rien faire, car cela se passe en dehors du collège",
+      "Partager les messages pour les dénoncer publiquement",
+      "Conseiller à la victime de supprimer son compte sans en parler",
+      "Répondre aux harceleurs par des insultes"
+     ],
+     "a": 0,
+     "e": "Le harcèlement, y compris en ligne, porte atteinte à la dignité et à la sécurité de la personne ; il est sanctionné par la loi et l'école doit le traiter. La bonne démarche est de soutenir la victime, de signaler (adulte de confiance, plateformes, numéro national 3018) et de conserver les preuves. Insulter ou repartager les messages aggrave la situation ; se taire laisse la victime seule.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}
