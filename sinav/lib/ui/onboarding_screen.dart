@@ -7,6 +7,7 @@ import 'exam_picker.dart';
 import 'scope.dart';
 import 'theme.dart';
 import 'widgets.dart';
+import '../core/flavor.dart';
 import '../l10n/l10n.dart';
 
 /// İlk açılış: sınav seçimi, tarih, hedef ve günlük soru hedefi.
@@ -109,7 +110,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         const SizedBox(height: 30),
         const Center(child: BrandLockup(height: 64)),
         const SizedBox(height: 36),
-        Text(tr('Oku. Çöz. Neticeyi gör.'), textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink)),
+        Text(AppFlavor.kolluk ? tr('Sahada doğru karar, sınavda net başarı.') : tr('Oku. Çöz. Neticeyi gör.'), textAlign: TextAlign.center, style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: c.ink)),
         const SizedBox(height: 12),
         Text(tr('Konu özetleri, hap bilgiler, denemeler ve yanlış defteri tek yerde. Hesap açman gerekmez; verilerin cihazında kalır.'),
             textAlign: TextAlign.center, style: TextStyle(fontSize: 15.5, color: c.sub, height: 1.45)),

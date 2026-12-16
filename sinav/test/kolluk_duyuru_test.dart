@@ -5,7 +5,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:netice_sinav/core/content.dart';
 import 'package:netice_sinav/core/kolluk_duyuru.dart';
 import 'package:netice_sinav/core/kolluk_sartlar.dart';
-import 'package:netice_sinav/core/mevzuat_kaynak.dart';
 
 // Kurumların sayfalarından 2026-12-16'da alınan gerçek parçalar (kısaltılmış).
 const _egmDuyuru = '''
@@ -156,28 +155,112 @@ void main() {
     expect(tarihBul('tarih yok'), isNull);
   });
 
-  test('sınav şartları: her kolluk sınavında var, dayanaklar gerçek kanun, POMEM yok', () {
-    final kutuphane = {
-      for (final m in (jsonDecode(utf8.decode(gzip.decode(File('assets/kolluk_kutuphane/kutuphane.json.gz').readAsBytesSync())))['mevzuat'] as List)) m['id'],
-    };
+  test('sınav şartları: her kolluk sınavında var, her dayanak kütüphanede gerçek bir madde, POMEM yok', () {
+    final mev = (jsonDecode(utf8.decode(gzip.decode(File('assets/kolluk_kutuphane/kutuphane.json.gz').readAsBytesSync())))['mevzuat'] as List);
+    final maddeler = {for (final m in mev) m['id'] as String: {for (final x in m['m'] as List) x['n'] as String}};
     final kolluk = [for (final e in Content.exams) if (e.group == 'Güvenlik') e.id];
     for (final id in kolluk) {
       expect(sinavSartlari(id), isNotNull, reason: id);
     }
+    void dayanak(String sinav, SartMadde m) {
+      expect(maddeler.keys, contains(m.kanun), reason: '$sinav: ${m.kanun} kütüphanede yok');
+      expect(kaynakAdlari.keys, contains(m.kanun), reason: '$sinav: ${m.kanun} kısa adı yok');
+      expect(m.madde, startsWith('m. '), reason: '$sinav: ${m.madde}');
+      expect(maddeler[m.kanun], contains(m.maddeNo), reason: '$sinav: ${m.kanun} ${m.madde} → madde ${m.maddeNo} yok');
+    }
+
+    var toplam = 0;
     for (final s in kollukSartlari) {
       expect(kolluk, contains(s.sinav));
       expect(s.basvuruUrl, startsWith('https://'));
+      expect(s.ozet, isNotEmpty, reason: s.sinav);
+      expect(s.bilgiler, isNotEmpty, reason: s.sinav);
       RegExp(s.anahtar);
       for (final g in s.gruplar) {
         for (final m in g.maddeler) {
-          expect(kanun(m.kanun), isNotNull, reason: '${s.sinav}: ${m.kanun}');
-          expect(kutuphane, contains('km_${m.kanun}'), reason: 'kütüphanede açılmalı');
-          expect(m.madde, startsWith('m. '));
+          dayanak(s.sinav, m);
+          toplam++;
         }
       }
-      final hepsi = [s.not, s.basvuruAd, for (final g in s.gruplar) ...[g.baslik, for (final m in g.maddeler) m.metin]].join(' ');
+      for (final m in s.dikkat) {
+        dayanak(s.sinav, m);
+      }
+      for (final b in s.bilgiler) {
+        if (b.dayanak != null) dayanak(s.sinav, b.dayanak!);
+      }
+      for (final a in s.asamalar) {
+        if (a.dayanak != null) dayanak(s.sinav, a.dayanak!);
+      }
+      for (final y in s.yollar) {
+        if (y.kanun.isNotEmpty) dayanak(s.sinav, SartMadde('', y.kanun, y.madde));
+      }
+      for (final id in s.mevzuat) {
+        expect(maddeler.keys, contains(id), reason: '${s.sinav}: $id');
+      }
+      final hepsi = [
+        s.not, s.ozet, s.basvuruAd,
+        for (final b in s.bilgiler) b.deger,
+        for (final a in s.asamalar) '${a.baslik} ${a.metin}',
+        for (final m in s.dikkat) m.metin,
+        for (final g in s.gruplar) ...[g.baslik, for (final m in g.maddeler) m.metin],
+      ].join(' ');
       expect(hepsi.toUpperCase(), isNot(contains('POMEM')));
     }
+    // Neredeyse her sınavda şart maddesi var (resmî metni olmayan misyon görevi hariç).
+    expect(kollukSartlari.where((s) => s.maddeSayisi == 0).map((s) => s.sinav), ['guv_misyon']);
+    expect(toplam, greaterThan(180));
+  });
+
+  test('madde numarası: alt maddeler ve harfli maddeler', () {
+    expect(const SartMadde('', 'km_polis_akademisi', 'm. 10/A-d').maddeNo, '10/A');
+    expect(const SartMadde('', 'km_pa_amirler', 'm. 8/1-b-4').maddeNo, '8');
+    expect(const SartMadde('', 'km_dmk', 'm. 48 A-5').maddeNo, '48');
+    expect(const SartMadde('', 'ek_itfaiye', 'm. 15/C, 15/E').maddeNo, '15/C');
+  });
+
+  test('uygun muyum: yaş sınırları resmî ifadeye göre (1 Ocak / 1 Ekim / bugün)', () {
+    final bugun = DateTime(2026, 12, 16);
+    UygunlukSonucu bul(List<UygunlukSonucu> l, String sinav, String yol) => l.firstWhere((x) => x.sinav.sinav == sinav && x.yol.ad.startsWith(yol));
+    // 2027 sınavı: polis meslek yüksekokulu 1 Ekim 2027'de 18'i tamamlamış (≤ 01.10.2009), 1 Ocak 2027'de 26'dan gün almamış (≥ 01.01.2001).
+    var l = uygunluk(dogum: DateTime(2001, 1, 1), ogrenim: Ogrenim.lise, yil: 2027, bekar: true, bugun: bugun);
+    var r = bul(l, 'guv_polis_okullari', 'Polis meslek');
+    expect(r.enErken, DateTime(2001, 1, 1));
+    expect(r.enGec, DateTime(2009, 10, 1));
+    expect(r.uygun, isTrue);
+    l = uygunluk(dogum: DateTime(2000, 12, 31), ogrenim: Ogrenim.lise, yil: 2027, bekar: true, bugun: bugun);
+    expect(bul(l, 'guv_polis_okullari', 'Polis meslek').uygun, isFalse);
+    l = uygunluk(dogum: DateTime(2009, 10, 2), ogrenim: Ogrenim.lise, yil: 2027, bekar: true, bugun: bugun);
+    expect(bul(l, 'guv_polis_okullari', 'Polis meslek').yasUygun, isFalse);
+
+    // PAEM: lisans şartı ve 28 yaş.
+    l = uygunluk(dogum: DateTime(2000, 5, 5), ogrenim: Ogrenim.lise, yil: 2027, bekar: true, bugun: bugun);
+    r = bul(l, 'guv_polis_akademisi', 'PAEM');
+    expect(r.yasUygun, isTrue);
+    expect(r.ogrenimUygun, isFalse);
+
+    // Harp okulu: evli olan uygun değil.
+    l = uygunluk(dogum: DateTime(2008, 3, 3), ogrenim: Ogrenim.lise, yil: 2027, bekar: false, bugun: bugun);
+    expect(bul(l, 'guv_msu', 'Harp').uygun, isFalse);
+    expect(bul(l, 'guv_msu', 'Harp').bekarUygun, isFalse);
+
+    // Sözleşmeli er (askerliğini yapmamış): 1 Ocak 2027'de 20'den gün almış (≤ 31.12.2006), 25'i bitirmemiş (≥ 01.01.2002).
+    l = uygunluk(dogum: DateTime(2007, 1, 1), ogrenim: Ogrenim.lise, yil: 2027, bekar: true, bugun: bugun);
+    r = bul(l, 'guv_uzman_cavus', 'Sözleşmeli er (askerliğini yapmamış');
+    expect(r.enGec, DateTime(2006, 12, 31));
+    expect(r.yasUygun, isFalse);
+
+    // Bekçi askerlik şartı: "yapmadım" diyen erkek uygun değil; kadın/muaf için denetlenmez.
+    l = uygunluk(dogum: DateTime(2000, 1, 1), ogrenim: Ogrenim.lise, yil: 2027, bekar: true, askerlik: false, bugun: bugun);
+    expect(bul(l, 'guv_bekci', 'Çarşı').uygun, isFalse);
+    l = uygunluk(dogum: DateTime(2000, 1, 1), ogrenim: Ogrenim.lise, yil: 2027, bekar: true, bugun: bugun);
+    expect(bul(l, 'guv_bekci', 'Çarşı').uygun, isTrue);
+
+    // Özel güvenlik: bugün 18'i doldurmuş; silahlı için lise.
+    l = uygunluk(dogum: DateTime(2008, 12, 16), ogrenim: Ogrenim.ilkogretim, yil: 2026, bekar: true, bugun: bugun);
+    expect(bul(l, 'guv_ozel_guvenlik', 'Silahsız').uygun, isTrue);
+    expect(bul(l, 'guv_ozel_guvenlik', 'Silahlı').ogrenimUygun, isFalse);
+    l = uygunluk(dogum: DateTime(2008, 12, 17), ogrenim: Ogrenim.lise, yil: 2026, bekar: true, bugun: bugun);
+    expect(bul(l, 'guv_ozel_guvenlik', 'Silahsız').yasUygun, isFalse);
   });
 
   test('ilan eşleştirme: bekçi, MSÜ ve uzman erbaş ilanları doğru sınava', () {

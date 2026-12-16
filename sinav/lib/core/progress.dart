@@ -8,6 +8,7 @@ import 'package:path_provider/path_provider.dart';
 
 import 'badges.dart';
 import 'content.dart';
+import 'flavor.dart';
 import 'official_calendar.dart';
 import 'home_widget.dart';
 import 'models.dart';
@@ -158,7 +159,7 @@ class Progress extends ChangeNotifier {
   String kollukRol = '';
 
   List<String> exams = [];
-  String activeExam = 'kpss_lisans';
+  String activeExam = AppFlavor.defaultExam;
   final Map<String, String> examDates = {}; // sınav → yyyy-mm-dd
   final Map<String, int> targets = {}; // sınav → hedef başarı yüzdesi
   final Map<String, List<String>> applyDates = {}; // sınav → [başvuru başlangıç, bitiş] yyyy-mm-dd
@@ -1021,7 +1022,7 @@ class Progress extends ChangeNotifier {
     timeAlertEnd = ta['end'] != false;
     aiPlan = '${m['aiPlan'] ?? ''}';
     exams = strs(m['exams']);
-    activeExam = '${m['active'] ?? 'kpss_lisans'}';
+    activeExam = '${m['active'] ?? AppFlavor.defaultExam}';
     if (exams.isEmpty) exams = [activeExam];
     examDates
       ..clear()

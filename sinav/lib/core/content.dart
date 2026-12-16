@@ -1,4 +1,5 @@
 import '../content/all.g.dart';
+import 'flavor.dart';
 import 'models.dart';
 
 /// Sınav kataloğu ve içerik (KPSS GY-GK, YDS/YÖKDİL/YDT: İngilizce, Almanca, Fransızca, Arapça, Rusça).
@@ -26,7 +27,11 @@ class ExamSection {
 class Content {
   Content._();
 
-  static const exams = <Exam>[
+  /// Bu uygulamada gösterilen sınavlar (Netice Kolluk'ta yalnız kolluk sınavları).
+  static final List<Exam> exams = AppFlavor.kolluk ? [for (final e in allExams) if (e.group == AppFlavor.kollukGroup) e] : allExams;
+
+  /// Kataloğun tamamı.
+  static const allExams = <Exam>[
     Exam(id: 'kpss_lisans', name: 'KPSS GY-GK (Lisans)', group: 'Kamu', detail: 'Genel Yetenek + Genel Kültür', questionCount: 120, minutes: 130, usualMonth: 7, subjectIds: _kpss),
     Exam(id: 'kpss_onlisans', name: 'KPSS GY-GK (Ön lisans)', group: 'Kamu', detail: 'Genel Yetenek + Genel Kültür', questionCount: 120, minutes: 130, usualMonth: 10, subjectIds: _kpss),
     Exam(id: 'kpss_ortaogretim', name: 'KPSS GY-GK (Ortaöğretim)', group: 'Kamu', detail: 'Genel Yetenek + Genel Kültür', questionCount: 120, minutes: 130, usualMonth: 10, subjectIds: _kpss),
@@ -259,6 +264,10 @@ class Content {
   /// 2. Uluslararası sınavlar: bu dille ilgili gruplar ve sınavlar önce.
   /// 3. Diğer ülkelerin sınavları: ülke ülke (Türkçe dışındaki dillerde Türkiye de burada).
   static List<ExamSection> sectionsFor(String lang) {
+    // Netice Kolluk: tek bölüm, tek grup (kolluk sınavları), her dilde.
+    if (AppFlavor.kolluk) {
+      return [ExamSection('ulusal', 'Kolluk sınavları', [ExamGroup('tr:${AppFlavor.kollukGroup}', AppFlavor.kollukGroup, exams, region: 'tr')])];
+    }
     final home = regionsOfLang[lang] ?? const <String>[];
     List<ExamGroup> regionGroups(String r) => r == 'tr'
         ? [
@@ -359,6 +368,12 @@ class Content {
   // ---------------------------------------------------------------------------
 
   /// Dersler: content/kaynak/*.json → tool/icerik/uret.py → lib/content/*.g.dart.
-  static const subjects = allSubjects;
+  static final List<Subject> subjects = AppFlavor.kolluk ? _kollukSubjects() : allSubjects;
+
+  /// Netice Kolluk: yalnız kolluk sınavlarının dersleri (arama, soru bankası, menü).
+  static List<Subject> _kollukSubjects() {
+    final ids = {for (final e in exams) ...e.subjectIds};
+    return [for (final s in allSubjects) if (ids.contains(s.id)) s];
+  }
 
 }

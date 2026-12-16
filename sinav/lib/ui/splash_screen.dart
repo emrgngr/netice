@@ -7,6 +7,8 @@ import 'package:material_ui/material_ui.dart';
 import '../core/progress.dart' show splashTuneAsset;
 import 'scope.dart';
 import 'splash_scene.dart';
+import 'kolluk_splash.dart';
+import '../core/flavor.dart';
 
 /// Netice Sınav açılış animasyonu ve sesi. Sahne Profil › Okuma ve ses'ten
 /// seçilir: "SINAV" (varsayılan), "Optik tarama" ya da kapalı.
@@ -189,7 +191,9 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
       backgroundColor: _night ? const Color(0xFF0B1026) : const Color(0xFFF4F6FB),
       body: AnimatedBuilder(
         animation: _c,
-        builder: (context, _) => style == 'tarama' ? SinavSplashScene(t: _c.value, night: _night) : SinavHeroScene(t: _c.value, night: _night),
+        builder: (context, _) => AppFlavor.kolluk
+            ? KollukSplashScene(t: _c.value, night: _night)
+            : style == 'tarama' ? SinavSplashScene(t: _c.value, night: _night) : SinavHeroScene(t: _c.value, night: _night),
       ),
     );
   }

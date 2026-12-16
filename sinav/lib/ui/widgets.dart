@@ -2,7 +2,9 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import 'kolluk_logo.dart';
 import 'theme.dart';
+import '../core/flavor.dart';
 import '../l10n/l10n.dart';
 
 /// Netice ızgarası (4×4 daire, sağ üstte onay) + altında SINAV.
@@ -12,7 +14,8 @@ class BrandMark extends StatelessWidget {
   const BrandMark({super.key, this.size = 40, this.showWord = false});
 
   @override
-  Widget build(BuildContext context) => CustomPaint(size: Size.square(size), painter: _GridPainter(context.c));
+  Widget build(BuildContext context) =>
+      AppFlavor.kolluk ? KollukLogo(size: size) : CustomPaint(size: Size.square(size), painter: _GridPainter(context.c));
 }
 
 class _GridPainter extends CustomPainter {
@@ -70,6 +73,8 @@ class BrandLockup extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Netice Kolluk: kalkan + "Netice" + altın KOLLUK.
+    if (AppFlavor.kolluk) return KollukLockup(height: height);
     final c = context.c;
     return Row(mainAxisSize: MainAxisSize.min, children: [
       BrandMark(size: height),

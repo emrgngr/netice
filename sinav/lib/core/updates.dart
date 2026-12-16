@@ -9,6 +9,7 @@ import 'package:in_app_update/in_app_update.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../l10n/l10n.dart';
+import 'flavor.dart';
 import 'pro.dart';
 
 /// Güncellemeleri kullanıcıya duyurma (Netice'deki sistemin aynısı):
@@ -22,8 +23,8 @@ import 'pro.dart';
 const appVersion = '1.0.9';
 
 /// Mağaza ve indirme sayfaları.
-const playStoreUrl = 'https://play.google.com/store/apps/details?id=com.netice.sinav';
-const websiteUrl = 'https://www.neticeoptik.com/sinav';
+const playStoreUrl = 'https://play.google.com/store/apps/details?id=${AppFlavor.storeId}';
+const websiteUrl = AppFlavor.websiteUrl;
 
 /// Bir sürümün yenilik maddesi. [platforms] boşsa her yerde gösterilir;
 /// doluysa yalnız o platformlarda (android, ios, windows, macos).
@@ -141,7 +142,7 @@ class UpdateService extends ChangeNotifier with WidgetsBindingObserver {
   UpdateService._();
   static final instance = UpdateService._();
 
-  static const feedUrl = 'https://raw.githubusercontent.com/emrgngr/netice/reklamlar/surum/sinav.json';
+  static const feedUrl = 'https://raw.githubusercontent.com/emrgngr/netice/reklamlar/surum/${AppFlavor.feedName}.json';
 
   /// Mağazadaki en yeni sürüm (bu platform için); bilinmiyorsa null.
   String? latest;

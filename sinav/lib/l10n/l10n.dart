@@ -3,6 +3,8 @@ import 'dart:ui' show Locale, PlatformDispatcher, TextDirection;
 
 import 'package:flutter/services.dart' show rootBundle;
 
+import '../core/flavor.dart';
+
 /// Uygulamanın arayüz dilleri. Kaynak dil Türkçedir: çeviri tabloları
 /// (`assets/l10n/<dil>.json`) Türkçe metni anahtar olarak kullanır. Çevirisi
 /// olmayan metin İngilizce, o da yoksa Türkçe gösterilir. Ders içerikleri
@@ -89,7 +91,7 @@ class L10n {
 
 /// Metni etkin dile çevirir. Yer tutucular {0}, {1}… [args] ile doldurulur.
 String tr(String source, [List<Object?> args = const []]) {
-  var s = L10n.lookup(source);
+  var s = AppFlavor.brand(L10n.lookup(source));
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }

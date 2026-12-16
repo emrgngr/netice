@@ -13,6 +13,7 @@ import 'package:http/http.dart' as http;
 import 'package:path_provider/path_provider.dart';
 
 import '../l10n/l10n.dart';
+import 'flavor.dart';
 
 class GuideTopic {
   final String title;
@@ -45,7 +46,7 @@ class GuideFaq {
 
 /// Netice Kolluk derlemesi mi (`--dart-define=NETICE_APP=kolluk`)? Kolluk uygulaması kendi
 /// kılavuzunu (kollukGuideSections), kendi PDF'ini ve kendi tanıtım videolarını gösterir.
-const bool guideKolluk = String.fromEnvironment('NETICE_APP') == 'kolluk';
+const bool guideKolluk = AppFlavor.kolluk;
 
 /// Rehber videoları.
 class GuideVideo {
