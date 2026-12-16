@@ -1253,13 +1253,13 @@
      "ekran2_pc": "pc_96b_kolluk_mevzuat",
      "baslik": "Netice Kolluk：一站搞定",
      "maddeler": [
-      "菜单中独立分类",
-      "按岗位定制学习路线",
-      "法规、讲解、知识卡、题库",
-      "72条执法术语词典"
+      "菜单中的独立类别",
+      "按岗位定制学习路径",
+      "法规、讲解、知识卡片、题库",
+      "860多个术语的执法词典"
      ],
-     "metin": "菜单最上方现在有三个类别：国内考试、国际考试和 Netice Kolluk。Netice Kolluk 把警察、宪兵、海岸警卫、夜间巡逻员、私人保安、军事人员、海关稽查和监狱看守等所有与执法相关的内容，都集中在一个地方。选择你的岗位，就会为你生成专属的学习路线。在 mevzuat 标签里，法律、条例和细则都附有官方文本链接；课程讲解、hap bilgi 知识卡、八千二百多道还在不断增加的题库，以及附有依据条文的词典，全都并排放在一起。",
-     "_kaynak": "a201172dd5"
+     "metin": "菜单最上方现在有三个类别：国内考试、国际考试，还有 Netice Kolluk。Netice Kolluk 把警察、宪兵、海岸警卫、夜间巡逻员、私人保安、军职人员、海关保护和狱政保护这些执法相关的内容，全都集中在一个地方。选好你的岗位，就会生成专属于你的学习路径。在 mevzuat 页签里，法律、条例和细则都附有官方原文链接；课程讲解、知识卡片、两万一千多道还在不断增加的题库，以及附依据条文的词典，全都并排放在一起。",
+     "_kaynak": "fd5ebf13d2"
     },
     {
      "id": "d_guv_merkez",
@@ -1989,6 +1989,508 @@
      "_kaynak": "787d08acf0"
     }
    ]
+  }
+ ],
+ "kolluk_kisa": [
+  {
+   "id": "klk_kanca",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "manset": "警察、宪兵\n巡逻员、军人",
+   "rozet": "NETİCE KOLLUK",
+   "metin": "警察、宪兵、海岸警卫、夜间巡逻员和军职人员：和执法相关的一切，都在 Netice Kolluk，一站搞定。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "一站搞定",
+     "yazi": "一站搞定",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "26651e9196"
+  },
+  {
+   "id": "klk_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "manset": "全部法规\n逐条详解",
+   "metin": "法律、条例和通令，每个主题都连着官方原文。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "官方原文",
+     "yazi": "附官方原文链接",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "acc38e2375"
+  },
+  {
+   "id": "klk_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "manset": "21,000+题\n答案有理有据",
+   "metin": "两万一千多道题，每个答案都附有理由和依据条文。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "理由",
+     "yazi": "附依据条文",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "bfac908f59"
+  },
+  {
+   "id": "klk_hata",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "manset": "外勤不犯错",
+   "metin": "外勤和内勤最常犯的错误，连同正确做法一起讲。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "正确做法",
+     "yazi": "错误与正解",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "1d72be7ad3"
+  },
+  {
+   "id": "klk_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "ekran2": "tel_96h_kolluk_sozluk",
+   "ekran2_pc": "pc_96h_kolluk_sozluk",
+   "manset": "知识卡片\n与词典",
+   "metin": "七千三百多张知识卡片，还有附依据条文的执法词典。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "知识卡片",
+     "yazi": "7,300+张卡片",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "词典",
+     "yazi": "860+术语",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ],
+     "ekran2": true
+    }
+   ],
+   "_kaynak": "749ab782c5"
+  },
+  {
+   "id": "klk_kapanis",
+   "tur": "kapanis",
+   "baslik": "做好履职准备。",
+   "maddeler": [
+    "免费下载",
+    "无需账号",
+    "离线可用"
+   ],
+   "metin": "就在 Netice Sınav 里，免费使用：Netice Kolluk。",
+   "_kaynak": "528380455a"
+  }
+ ],
+ "kolluk": [
+  {
+   "id": "kl_kapak",
+   "tur": "kapak",
+   "baslik": "执法相关的一切，一站搞定",
+   "rozet": "21,000+题",
+   "maddeler": [
+    "警察",
+    "宪兵",
+    "海岸警卫",
+    "夜间巡逻员",
+    "私人保安",
+    "军职人员",
+    "海关保护",
+    "狱政保护"
+   ],
+   "metin": "Netice Kolluk 专为警察、宪兵、海岸警卫、夜间巡逻员、私人保安、军职人员、海关保护和狱政保护人员打造。考生备考，在岗人员备战一线。和执法相关的一切，一站搞定。",
+   "_kaynak": "d0ba97a5a0"
+  },
+  {
+   "id": "kl_basla",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "baslik": "菜单里的独立板块",
+   "metin": "点一下菜单最上方的 Netice Kolluk 卡片。在“开始”页签里，Netice Kolluk 学院会迎接你，并给出本板块的概览：九十二个法规主题、两万一千多道题、七千三百多张知识卡片，还有官方原文。每次新增内容，数字都会自动增加。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "概览",
+     "yazi": "板块概览",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "8bdc7789dc"
+  },
+  {
+   "id": "kl_yol",
+   "tur": "ekran",
+   "ekran": "tel_96k_kolluk_rehberi",
+   "ekran_pc": "pc_96k_kolluk_rehberi",
+   "baslik": "按岗位定制学习路径",
+   "metin": "选择你的岗位：警察、警察学院考生、宪兵、海岸警卫、夜间巡逻员、私人保安、军职人员、海关保护、狱政保护，或者晋升。系统会为你生成学习路径：先学基础主题，再做针对岗位的五十题模拟考试。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      486,
+      374,
+      720
+     ],
+     "kelime": "学习路径",
+     "yazi": "你的专属路径",
+     "kutu_pc": [
+      208,
+      494,
+      1156,
+      600
+     ]
+    }
+   ],
+   "_kaynak": "f7615d35b3"
+  },
+  {
+   "id": "kl_teskilat",
+   "tur": "ekran",
+   "ekran": "tel_96c_kolluk_teskilat",
+   "ekran_pc": "pc_96c_kolluk_teskilat",
+   "ekran2": "tel_96j_teskilat_detay",
+   "ekran2_pc": "pc_96j_teskilat_detay",
+   "baslik": "机构",
+   "metin": "“机构”页签按法律中的地位，把执法机构分成六个类别。每个机构的隶属部门、职责范围、权限和法规依据，连同条文编号，都在同一页里。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      368,
+      374,
+      604
+     ],
+     "kelime": "六个类别",
+     "yazi": "6个类别",
+     "kutu_pc": [
+      208,
+      266,
+      1156,
+      450
+     ]
+    }
+   ],
+   "_kaynak": "69499ecbbe"
+  },
+  {
+   "id": "kl_hatalar",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "baslik": "常见错误与似是而非的说法",
+   "metin": "执勤中最常见的错误，分为外勤和内勤。每张卡片先写错误，再写正确做法和依据条文。那些以为对、其实错的说法，可以用“对还是错”测试自己试试。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      224,
+      374,
+      320
+     ],
+     "kelime": "外勤和内勤",
+     "yazi": "外勤与内勤",
+     "kutu_pc": [
+      248,
+      160,
+      770,
+      200
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "依据条文",
+     "yazi": "正解与依据",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "810d484edd"
+  },
+  {
+   "id": "kl_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "baslik": "法规与官方原文",
+   "metin": "法律、条例、细则和总统通令，分为八个部分。每份文本都标有编号和日期，官方原文一点就开。法规一有变动，应用就会提醒你。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "八个部分",
+     "yazi": "8个法规部分",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "b8c6ed2956"
+  },
+  {
+   "id": "kl_anlatim",
+   "tur": "ekran",
+   "ekran": "tel_96e_kolluk_anlatim",
+   "ekran_pc": "pc_96e_kolluk_anlatim",
+   "ekran2": "tel_95_kolluk_konu",
+   "ekran2_pc": "pc_95_kolluk_konu",
+   "baslik": "逐条课程讲解",
+   "metin": "课程讲解对应官方原文的条文编号，一个主题一个主题地学。拘留、搜查、使用强制力、纪律；每个主题末尾，还有该主题的常见错误。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      200,
+      374,
+      700
+     ],
+     "kelime": "一个主题一个主题",
+     "yazi": "逐课主题",
+     "kutu_pc": [
+      208,
+      186,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "c57fb7ccbe"
+  },
+  {
+   "id": "kl_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "baslik": "知识卡片与外勤卡片",
+   "metin": "高频知识点、期限和数字、每一条的卡片，还有外勤卡片。翻开卡片学一学，不会的会进入复习列表。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "期限和数字",
+     "yazi": "期限一目了然",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "c43335ed75"
+  },
+  {
+   "id": "kl_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "baslik": "题库与附理由的答案",
+   "metin": "两万一千多道基于虚构案例的题目。每个答案都有理由和依据条文。综合测试、五十题模拟考试、法律编号测试，还有针对岗位的模拟，都在等你。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "模拟考试",
+     "yazi": "50题，60分钟",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "2f26b633a9"
+  },
+  {
+   "id": "kl_sozluk",
+   "tur": "ekran",
+   "ekran": "tel_96h_kolluk_sozluk",
+   "ekran_pc": "pc_96h_kolluk_sozluk",
+   "baslik": "执法词典",
+   "metin": "八百六十多个术语，附简短定义和依据条文。选个领域，搜索，用卡片学习，或者用词典测试检验自己。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "选个领域",
+     "yazi": "11个领域",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ]
+    }
+   ],
+   "_kaynak": "7fe2e8cb15"
+  },
+  {
+   "id": "kl_hizli",
+   "tur": "ekran",
+   "ekran": "tel_93_hizli_cevap",
+   "ekran_pc": "pc_93_hizli_cevap",
+   "baslik": "快速查答案",
+   "metin": "在搜索框输入问话笔录、拘留期限或枪支许可，最上方就会出现简短答案、依据条文和“前往该主题”的链接。离线也能用。",
+   "_kaynak": "de1b005ae0"
+  },
+  {
+   "id": "kl_kariyer",
+   "tur": "ekran",
+   "ekran": "tel_96i_kolluk_kariyer",
+   "ekran_pc": "pc_96i_kolluk_kariyer",
+   "ekran2": "tel_73_mulakat_provasi",
+   "ekran2_pc": "pc_73_mulakat_provasi",
+   "baslik": "职业与外勤工具",
+   "metin": "体能达标计时器、面试模拟、值班模式和晋升日历。警察学院、夜间巡逻员、士官和晋升考试，也都在这里。",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "计时器",
+     "yazi": "职业工具",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      484
+     ]
+    }
+   ],
+   "_kaynak": "7264caf04c"
+  },
+  {
+   "id": "kl_kapanis",
+   "tur": "kapanis",
+   "baslik": "做好履职准备。",
+   "maddeler": [
+    "免费下载",
+    "无需账号",
+    "离线可用"
+   ],
+   "metin": "Netice Kolluk 就在 Netice Sınav 应用里，而且免费。内容依据官方原文；要办理具体事务，请以最新文本为准。祝你履职顺利。",
+   "_kaynak": "e1f0a67ef7"
   }
  ]
 }

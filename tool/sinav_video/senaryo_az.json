@@ -1254,12 +1254,12 @@
      "baslik": "Netice Kolluk: hər şey bir yerdə",
      "maddeler": [
       "Menyuda ayrıca kateqoriya",
-      "Vəzifənə görə çalışma yolu",
-      "Mevzuat, dərs izahı, hap məlumat, sual bankı",
-      "72 terminlik kolluk lüğəti"
+      "Vəzifəyə görə çalışma yolu",
+      "Mevzuat, dərs izahı, hap bilgi, sual bankı",
+      "860-dan çox terminlik kolluk lüğəti"
      ],
-     "metin": "Menyunun ən üstündə artıq üç kateqoriya var: Milli imtahanlar, Beynəlxalq imtahanlar və Netice Kolluk. Netice Kolluk; polis, jandarma, sahil mühafizəsi, gözətçi, xüsusi mühafizə, hərbi personal, gömrük mühafizəsi və cəzaçəkmə müəssisələrinin mühafizəsi üçün kollukla bağlı hər şeyi bir yerdə toplayır. Vəzifəni seç, sənə uyğun bir çalışma yolu çıxsın. Mevzuat bölməsində qanun, yönətmelik və yönergələr rəsmi mətn linki ilə; dərs izahları, hap məlumatlar, səkkiz min iki yüzdən çox və daim böyüyən sual bankı və dayaq maddəli lüğət yan-yanadır.",
-     "_kaynak": "a201172dd5"
+     "metin": "Menyunun ən üstündə artıq üç kateqoriya var: Milli imtahanlar, Beynəlxalq imtahanlar və Netice Kolluk. Netice Kolluk; polis, jandarma, sahil mühafizəsi, gözətçi, özəl mühafizə, hərbi personal, gömrük mühafizəsi və cəzaçəkmə qurumlarının mühafizəsi üçün hüquq-mühafizə orqanlarını maraqlandıran hər şeyi bir yerdə toplayır. Vəzifəni seç, sənə uyğun çalışma yolu çıxsın. Mevzuat bölməsində qanun, nizamnamə və təlimatlar rəsmi mətn linki ilə; dərs izahları, hap bilgilər, iyirmi bir mindən çox və daim böyüyən sual bankı və dayaq maddəli lüğət yan-yanadır.",
+     "_kaynak": "fd5ebf13d2"
     },
     {
      "id": "d_guv_merkez",
@@ -1989,6 +1989,508 @@
      "_kaynak": "787d08acf0"
     }
    ]
+  }
+ ],
+ "kolluk_kisa": [
+  {
+   "id": "klk_kanca",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "manset": "POLİS, JANDARMA,\nGÖZƏTÇİ, ƏSGƏR",
+   "rozet": "NETİCE KOLLUK",
+   "metin": "Polis, jandarma, sahil mühafizəsi, gözətçi və hərbi personal: hüquq-mühafizəni maraqlandıran hər şey bir yerdə, Netice Kolluk-da.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "bir yerdə",
+     "yazi": "Hər şey bir yerdə",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "26651e9196"
+  },
+  {
+   "id": "klk_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "manset": "BÜTÜN MEVZUAT\nMADDƏ-MADDƏ",
+   "metin": "Qanun, nizamnamə və sərəncamlar; hər mövzu rəsmi mətnə bağlıdır.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "rəsmi mətnə",
+     "yazi": "Rəsmi mətn linkli",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "acc38e2375"
+  },
+  {
+   "id": "klk_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "manset": "21.000+ SUAL\nƏSASLANDIRILMIŞ CAVAB",
+   "metin": "İyirmi bir mindən çox sual; hər cavabın əsaslandırması və dayaq maddəsi yanındadır.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "əsaslandırması",
+     "yazi": "Dayaq maddəsi ilə",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "bfac908f59"
+  },
+  {
+   "id": "klk_hata",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "manset": "SAHƏDƏ SƏHV\nETMƏ",
+   "metin": "Sahədə və masa başında ən çox edilən səhvlər, düzgün cavabı ilə.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "düzgün cavabı ilə",
+     "yazi": "Səhv və düzgünü",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "1d72be7ad3"
+  },
+  {
+   "id": "klk_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "ekran2": "tel_96h_kolluk_sozluk",
+   "ekran2_pc": "pc_96h_kolluk_sozluk",
+   "manset": "HAP BİLGİ\nVƏ LÜĞƏT",
+   "metin": "Yeddi mindən çox hap bilgi və dayaq maddəli kolluk lüğəti.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "hap bilgi",
+     "yazi": "7.300+ kart",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "lüğəti",
+     "yazi": "860+ termin",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ],
+     "ekran2": true
+    }
+   ],
+   "_kaynak": "749ab782c5"
+  },
+  {
+   "id": "klk_kapanis",
+   "tur": "kapanis",
+   "baslik": "Vəzifənə hazır ol.",
+   "maddeler": [
+    "Pulsuz yüklə",
+    "Hesab lazım deyil",
+    "İnternetsiz işləyir"
+   ],
+   "metin": "Netice Sınav daxilində, pulsuz: Netice Kolluk.",
+   "_kaynak": "528380455a"
+  }
+ ],
+ "kolluk": [
+  {
+   "id": "kl_kapak",
+   "tur": "kapak",
+   "baslik": "Kolluğu maraqlandıran hər şey bir yerdə",
+   "rozet": "21.000+ SUAL",
+   "maddeler": [
+    "Polis",
+    "Jandarma",
+    "Sahil mühafizəsi",
+    "Gözətçi",
+    "Özəl mühafizə",
+    "Hərbi personal",
+    "Gömrük mühafizəsi",
+    "Cəzaçəkmə qurumlarının mühafizəsi"
+   ],
+   "metin": "Netice Kolluk; polis, jandarma, sahil mühafizəsi, gözətçi, özəl mühafizə, hərbi personal, gömrük mühafizəsi və cəzaçəkmə qurumlarının mühafizəsi üçün hazırlandı. Namizədlər imtahana, vəzifədəki personal sahəyə hazırlaşır. Hüquq-mühafizəni maraqlandıran hər şey bir yerdə.",
+   "_kaynak": "d0ba97a5a0"
+  },
+  {
+   "id": "kl_basla",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "baslik": "Menyuda ayrıca bölmə",
+   "metin": "Menyunun ən üstündəki Netice Kolluk kartına toxun. Başla bölməsində Netice Kolluk Akademiya səni qarşılayır və bölmənin xülasəsini verir: doxsan iki mevzuat mövzusu, iyirmi bir mindən çox sual, yeddi mindən çox hap bilgi və rəsmi mətnlər. Rəqəmlər yeni məzmun əlavə olunduqca özü artır.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "xülasəsini",
+     "yazi": "Bölmə xülasəsi",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "8bdc7789dc"
+  },
+  {
+   "id": "kl_yol",
+   "tur": "ekran",
+   "ekran": "tel_96k_kolluk_rehberi",
+   "ekran_pc": "pc_96k_kolluk_rehberi",
+   "baslik": "Vəzifəyə görə çalışma yolu",
+   "metin": "Vəzifəni seç: polis, Polis Akademiyası namizədi, jandarma, sahil mühafizəsi, gözətçi, özəl mühafizə, hərbi personal, gömrük mühafizəsi, cəzaçəkmə mühafizəsi ya da rütbə yüksəlişi. Sənə uyğun çalışma yolu çıxır; əvvəl əsas mövzular, sonra vəzifənə xas əlli suallıq imtahan sınağı.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      486,
+      374,
+      720
+     ],
+     "kelime": "çalışma yolu",
+     "yazi": "Sənə özəl yol",
+     "kutu_pc": [
+      208,
+      494,
+      1156,
+      600
+     ]
+    }
+   ],
+   "_kaynak": "f7615d35b3"
+  },
+  {
+   "id": "kl_teskilat",
+   "tur": "ekran",
+   "ekran": "tel_96c_kolluk_teskilat",
+   "ekran_pc": "pc_96c_kolluk_teskilat",
+   "ekran2": "tel_96j_teskilat_detay",
+   "ekran2_pc": "pc_96j_teskilat_detay",
+   "baslik": "Təşkilatlar",
+   "metin": "Təşkilatlar bölməsi kolluq təşkilatlarını qanundakı yerinə görə altı kateqoriyada toplayır. Hər təşkilatın bağlı olduğu orqan, fəaliyyət sahəsi, səlahiyyətləri və mevzuatı maddə nömrəsi ilə bir səhifədə.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      368,
+      374,
+      604
+     ],
+     "kelime": "altı kateqoriyada",
+     "yazi": "6 kateqoriya",
+     "kutu_pc": [
+      208,
+      266,
+      1156,
+      450
+     ]
+    }
+   ],
+   "_kaynak": "69499ecbbe"
+  },
+  {
+   "id": "kl_hatalar",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "baslik": "Səhvlər və doğru bilinən yanlışlar",
+   "metin": "Vəzifədə ən çox edilən səhvlər sahədə və masa başında olaraq ayrılır. Hər kartda əvvəl səhv, sonra düzgünü və dayaq maddəsi yazılır. Doğru bilinən yanlışları Doğru mu, yanlış mı testi ilə özün yoxla.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      224,
+      374,
+      320
+     ],
+     "kelime": "sahədə və masa başında",
+     "yazi": "Sahə və masa",
+     "kutu_pc": [
+      248,
+      160,
+      770,
+      200
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "dayaq maddəsi",
+     "yazi": "Düzgünü və dayağı",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "810d484edd"
+  },
+  {
+   "id": "kl_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "baslik": "Mevzuat və rəsmi mətnlər",
+   "metin": "Qanun, nizamnamə, təlimat və Prezident sərəncamları səkkiz bölmədə. Hər mətnin sayı və tarixi yazılır, rəsmi mətn bir toxunuşla açılır. Mevzuat dəyişəndə tətbiq səni xəbərdar edir.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "səkkiz bölmədə",
+     "yazi": "8 mevzuat bölməsi",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "b8c6ed2956"
+  },
+  {
+   "id": "kl_anlatim",
+   "tur": "ekran",
+   "ekran": "tel_96e_kolluk_anlatim",
+   "ekran_pc": "pc_96e_kolluk_anlatim",
+   "ekran2": "tel_95_kolluk_konu",
+   "ekran2_pc": "pc_95_kolluk_konu",
+   "baslik": "Maddə-maddə dərs izahı",
+   "metin": "Dərs izahları rəsmi mətndəki maddə nömrələri ilə, mövzu-mövzu. Saxlama, axtarış, güc tətbiqi, intizam; mövzunun sonunda həmin mövzunun tez-tez edilən səhvləri də var.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      200,
+      374,
+      700
+     ],
+     "kelime": "mövzu-mövzu",
+     "yazi": "Dərs-dərs mövzular",
+     "kutu_pc": [
+      208,
+      186,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "c57fb7ccbe"
+  },
+  {
+   "id": "kl_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "baslik": "Hap bilgilər və sahə kartları",
+   "metin": "Tez-tez çıxan məlumatlar, müddətlər və rəqəmlər, hər maddənin kartı və sahə kartları. Kartı çevir, öyrən; bilmədiklərin təkrar siyahısına düşür.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "müddətlər və rəqəmlər",
+     "yazi": "Müddətlər bir yerdə",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "c43335ed75"
+  },
+  {
+   "id": "kl_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "baslik": "Sual bankı və əsaslandırılmış cavablar",
+   "metin": "Qurmaca hadisələrə əsaslanan iyirmi bir mindən çox sual. Hər cavabda əsaslandırma və dayaq maddəsi var. Qarışıq test, əlli suallıq imtahan sınağı, qanun nömrəsi testi və vəzifənə özəl sınaq səni gözləyir.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "imtahan sınağı",
+     "yazi": "50 sual, 60 dəqiqə",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "2f26b633a9"
+  },
+  {
+   "id": "kl_sozluk",
+   "tur": "ekran",
+   "ekran": "tel_96h_kolluk_sozluk",
+   "ekran_pc": "pc_96h_kolluk_sozluk",
+   "baslik": "Kolluk lüğəti",
+   "metin": "Səkkiz yüz altmışdan çox termin, qısa tərif və dayaq maddəsi ilə. Sahə seç, axtar, kartlarla çalış ya da lüğət testi ilə özünü yoxla.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "Sahə seç",
+     "yazi": "11 sahə",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ]
+    }
+   ],
+   "_kaynak": "7fe2e8cb15"
+  },
+  {
+   "id": "kl_hizli",
+   "tur": "ekran",
+   "ekran": "tel_93_hizli_cevap",
+   "ekran_pc": "pc_93_hizli_cevap",
+   "baslik": "Sürətli cavab",
+   "metin": "Axtarışa ifadə alma, saxlama müddəti ya da silah icazəsi yaz; ən üstdə qısa cavab, dayaq maddəsi və mövzuya get linki çıxır. İnternetsiz işləyir.",
+   "_kaynak": "de1b005ae0"
+  },
+  {
+   "id": "kl_kariyer",
+   "tur": "ekran",
+   "ekran": "tel_96i_kolluk_kariyer",
+   "ekran_pc": "pc_96i_kolluk_kariyer",
+   "ekran2": "tel_73_mulakat_provasi",
+   "ekran2_pc": "pc_73_mulakat_provasi",
+   "baslik": "Karyera və sahə alətləri",
+   "metin": "Fiziki yetərlilik xronometri, müsahibə sınağı, növbə rejimi və yüksəliş təqvimi. Polis Akademiyası, gözətçilik, gizir və yüksəliş imtahanları da burada.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "xronometri",
+     "yazi": "Karyera alətləri",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      484
+     ]
+    }
+   ],
+   "_kaynak": "7264caf04c"
+  },
+  {
+   "id": "kl_kapanis",
+   "tur": "kapanis",
+   "baslik": "Vəzifənə hazır ol.",
+   "maddeler": [
+    "Pulsuz yüklə",
+    "Hesab lazım deyil",
+    "İnternetsiz işləyir"
+   ],
+   "metin": "Netice Kolluk, Netice Sınav tətbiqinin daxilindədir və pulsuzdur. Məlumatlar rəsmi mətnə əsaslanır; dəqiq əməliyyat üçün aktual mətnə bax. Vəzifəndə uğurlar.",
+   "_kaynak": "e1f0a67ef7"
   }
  ]
 }

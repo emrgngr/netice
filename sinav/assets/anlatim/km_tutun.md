@@ -218,7 +218,7 @@ Kolluk, yetkili olduğu hâllerde idari para cezasını **idari yaptırım karar
 
 - Kişinin **kimliği** tespit edilir; kimlik bildirmekten kaçınan kişi Kabahatler m. 40'a göre ayrıca cezalandırılır.
 - Tutanakta fiil, yer, zaman ve dayanak hükümler (4207 m. 2 ve 5/1, Kabahatler m. 39) açıkça gösterilir.
-- Ceza tebliğden itibaren **bir ay** içinde ödenir; **15 gün** içinde peşin ödenirse **dörtte bir indirim** uygulanır (Kabahatler m. 17/6).
+- Ceza tebliğden itibaren **bir ay** içinde ödenir; bu süre içinde ödenirse **dörtte bir (%25) indirim** uygulanır, ödeme kanun yoluna başvuru hakkını etkilemez (Kabahatler m. 17/6, 7417 değişikliği).
 - Kişi karara karşı tebliğden itibaren **15 gün** içinde **sulh ceza hâkimliğine** başvurabilir (Kabahatler m. 27).
 
 Özel binalarda kolluk **resen** değil, **şikâyet üzerine** harekete geçer; şikâyetçi genellikle işletme sorumlusu veya oradaki bir müşteridir. İşletmenin kendi yükümlülüklerini yerine getirmediğini gören kolluk ise durumu tutanağa bağlayarak **mülki amire** bildirir, çünkü işletmeye ceza verme yetkisi mülki amirdedir.

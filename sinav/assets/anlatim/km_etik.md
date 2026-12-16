@@ -191,7 +191,7 @@ Yanlışlıkla başka bir birime ulaşan başvurular, işleme konulmadan yetkili
 
 Kaydedilen başvuru bir **raportöre** verilir; raportör görev, konu ve kabul edilebilirlik yönünden ön rapor hazırlar. Başvuru kabul edilebilir bulunursa şikâyet edilen görevlinin **savunması** alınır; savunma süresi istem yazısının bildirildiği tarihi izleyen günden itibaren **10 gündür**. Kurul incelemesini **en geç üç ayda** bitirir ve **üye tam sayısının salt çoğunluğuyla** karar verir. Kurul ayrıca bir görevlinin etik ihlalini başka yollarla öğrendiğinde **resen inceleme** yapabilir (m. 36).
 
-Kurul kararları Başkan ve üyelerin imzasıyla kesinleşir ve **idari yargı yolu açıktır**. Etik ihlal tespit edilirse karar **Resmî Gazete** aracılığıyla kamuoyuna duyurulur; ihlal saptanamadığına ilişkin kararlar ise yalnız ilgililere bildirilir, kamuoyuna duyurulmaz (m. 39). Kurulun görev alanı dışındaki görevliler hakkında yetkili **disiplin kurulları** aynı ilkelere göre inceleme yapar; bu kararlar kurum yetkilisine, ilgili görevliye ve başvurana bildirilir ve **kamuoyuna duyurulmaz** (m. 38).
+Kurul kararları Başkan ve üyelerin imzasıyla kesinleşir ve **idari yargı yolu açıktır**. Yönetmelik m. 39, etik ihlal tespit edilen kararların **Resmî Gazete** aracılığıyla duyurulacağını yazmaya devam etse de bu hükmün kanuni dayanağı olan 5176 m. 5/3, Anayasa Mahkemesinin 2010 tarihli kararıyla **iptal edilmiştir**; bu nedenle ihlal kararlarının Resmî Gazete'de yayımlanması artık kanuni bir zorunluluk değildir. İhlal saptanamadığına ilişkin kararlar ise yalnız ilgililere bildirilir, kamuoyuna duyurulmaz (m. 39). Kurulun görev alanı dışındaki görevliler hakkında yetkili **disiplin kurulları** aynı ilkelere göre inceleme yapar; bu kararlar kurum yetkilisine, ilgili görevliye ve başvurana bildirilir ve **kamuoyuna duyurulmaz** (m. 38).
 
 ### Başvuru süresi (m. 40)
 
@@ -210,7 +210,7 @@ E) Başvuru yalnız savcılığa yapılabilir
 :::
 
 :::dikkat Kurul kararı disiplin cezası değildir
-Etik Kurulun ihlal tespiti, Resmî Gazete'de yayımlanan ve görevlinin itibarına yönelik bir yaptırım niteliğindedir; kendiliğinden disiplin cezası ya da ceza mahkûmiyeti doğurmaz. Aynı eylem ayrıca disiplin kanunlarına (polis ve jandarma için 7068 sayılı Kanun) veya Türk Ceza Kanunu'na (örneğin rüşvet, irtikâp, görevi kötüye kullanma) göre ayrıca değerlendirilebilir.
+Etik Kurulun ihlal tespiti, görevlinin itibarına yönelik bir yaptırım niteliğindedir; kendiliğinden disiplin cezası ya da ceza mahkûmiyeti doğurmaz. Aynı eylem ayrıca disiplin kanunlarına (polis ve jandarma için 7068 sayılı Kanun) veya Türk Ceza Kanunu'na (örneğin rüşvet, irtikâp, görevi kötüye kullanma) göre ayrıca değerlendirilebilir.
 :::
 
 ## 7. Kolluk Görevlisi İçin Etik
@@ -240,7 +240,7 @@ Etik sorularında önce **kapsamı** (TSK, yargı, üniversite dışarıda), son
 | Başvuru yolları? | Dilekçe, e-posta, tutanaklı sözlü; menfaat şartı yok |
 | Savunma? | 10 gün |
 | Kurul incelemesi? | En geç 3 ay, salt çoğunluk |
-| İhlal kararı? | Resmî Gazete'de yayımlanır; idari yargı yolu açık |
+| İhlal kararı? | İlgililere bildirilir (RG'de yayım hükmünün kanuni dayanağı 2010'da AYM'ce iptal edildi); idari yargı yolu açık |
 | Disiplin kurulu kararı? | Kamuoyuna duyurulmaz |
 | Başvuru süresi? | Davranıştan itibaren 2 yıl |
 
