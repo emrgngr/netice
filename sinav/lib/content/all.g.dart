@@ -15,6 +15,9 @@ import 'matematik_6.g.dart';
 import 'turkce_6.g.dart';
 import 'fen_6.g.dart';
 import 'sosyal_6.g.dart';
+import 'turkce_7.g.dart';
+import 'matematik_7.g.dart';
+import 'fen_7.g.dart';
 import 'matematik_ayt.g.dart';
 import 'edebiyat.g.dart';
 import 'fizik.g.dart';
@@ -224,6 +227,9 @@ const allSubjects = <Subject>[
   subject_turkce_6,
   subject_fen_6,
   subject_sosyal_6,
+  subject_turkce_7,
+  subject_matematik_7,
+  subject_fen_7,
   subject_matematik_ayt,
   subject_edebiyat,
   subject_fizik,
