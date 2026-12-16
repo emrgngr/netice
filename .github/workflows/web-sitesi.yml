@@ -16,6 +16,7 @@ on:
       - 'tool/ornek_raporlar_test.dart'
       - 'sinav/tool/site_ornek_pdf_test.dart'
       - 'sinav/lib/core/pdf_export.dart'
+      - 'sinav/lib/core/content.dart'
       - 'lib/ui/sample_reports.dart'
       - 'lib/reports/**'
       - '.github/workflows/web-sitesi.yml'
@@ -26,6 +27,7 @@ on:
       - 'tool/ornek_raporlar_test.dart'
       - 'sinav/tool/site_ornek_pdf_test.dart'
       - 'sinav/lib/core/pdf_export.dart'
+      - 'sinav/lib/core/content.dart'
       - 'lib/ui/sample_reports.dart'
       - 'lib/reports/**'
       - '.github/workflows/web-sitesi.yml'
@@ -240,6 +242,11 @@ jobs:
             pdftoppm -f 1 -l 1 -jpeg -jpegopt quality=82 -scale-to 700 -singlefile "$f" "build/site/kilavuz/kolluk_kapak_$d" || true
           done
           ls -la build/site/kilavuz
+
+      # Sınav listeleri (sinav.html, netice-kolluk.html) uygulamanın sınav kataloğundan
+      # (sinav/lib/core/content.dart) üretilir: yeni sınav eklenince site kendiliğinden güncellenir.
+      - name: Sınav listeleri (uygulamanın sınav kataloğundan)
+        run: python3 tool/site/sinav_listesi.py web-sitesi
 
       # Maliyet (2026-12-04): PR önizlemesinde çeviri yapılmaz (yeni cümleler orada Türkçe kalır);
       # dal birleşince bir kez çevrilir. Model: CEVIRI_MODEL değişkeni (varsayılan Haiku).
