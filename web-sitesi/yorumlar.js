@@ -247,7 +247,9 @@
     esikYaz($('.yorum-not', bolum), veri.ayar);
     guncelle();
     var z;
-    window.addEventListener('resize', function () { clearTimeout(z); z = setTimeout(guncelle, 250); });
+    var gen0 = window.innerWidth;
+    // Telefonda kaydırırken adres çubuğu yüksekliği değiştirir: yalnız genişlik değişince yeniden çiz.
+    window.addEventListener('resize', function () { if (window.innerWidth === gen0) return; gen0 = window.innerWidth; clearTimeout(z); z = setTimeout(guncelle, 250); });
   }
 
   // ------------------------------------------------------------------ tüm yorumlar sayfası
