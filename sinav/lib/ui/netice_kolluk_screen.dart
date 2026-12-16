@@ -218,6 +218,13 @@ class _Basla extends StatelessWidget {
           onTap: () => KollukDuyuruScreen.open(context),
         ),
         FeatureTile(
+          key: const ValueKey('nk-uygun'),
+          icon: Icons.how_to_reg_outlined,
+          title: tr('Uygun muyum?'),
+          text: tr('Doğum tarihini ve öğrenimini gir; başvurabileceğin kolluk sınavlarını gör'),
+          onTap: () => KollukDuyuruScreen.open(context, sekme: 2),
+        ),
+        FeatureTile(
           icon: Icons.local_police_outlined,
           title: tr('Kolluk rehberi'),
           text: tr('Arama, saha kartları ve görev yolları tek sayfada'),
