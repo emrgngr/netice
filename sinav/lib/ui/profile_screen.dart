@@ -1,7 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import '../core/flavor.dart';
 import '../core/kolluk_rehber.dart' show varsayilanRol;
+import '../core/kolluk_tutanak.dart' show kollukGorevliSatiri;
 import 'kolluk_ana_sayfa.dart' show gorevSec;
+import 'kolluk_araclar.dart' show kollukKimlikDuzenle;
 import 'kolluk_rehber_screen.dart' show rolAdi;
 import '../ads/ad_slot.dart';
 import '../ads/ad_admin_screen.dart';
@@ -148,6 +150,13 @@ class ProfileScreen extends StatelessWidget {
             title: tr('Görevim'),
             value: rolAdi(p.kollukRol.isEmpty ? varsayilanRol(p.activeExam) : p.kollukRol),
             onTap: () => gorevSec(context),
+          ),
+        if (AppFlavor.kolluk)
+          _Setting(
+            icon: Icons.description_outlined,
+            title: tr('Tutanak bilgilerim'),
+            value: kollukGorevliSatiri(p.kollukKimlik).isEmpty ? tr('Belirlenmedi') : kollukGorevliSatiri(p.kollukKimlik),
+            onTap: () => kollukKimlikDuzenle(context),
           ),
         _Setting(icon: Icons.school_outlined, title: AppFlavor.kolluk ? tr('Kolluk sınavlarım') : tr('Sınavlarım'), value: p.exams.map((e) => Content.exam(e).name).join(', '), onTap: () => ExamEditor.open(context)),
         _Setting(

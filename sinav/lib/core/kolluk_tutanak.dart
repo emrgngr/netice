@@ -55,10 +55,12 @@ class KollukTutanakSablon {
     return null;
   }
 
-  String metin(Map<String, String> v) {
+  /// [birim]: düzenleyen birim (görevli bilgilerinden), başlığın altına yazılır.
+  String metin(Map<String, String> v, {String birim = ''}) {
     String a(String k) => (v[k] ?? '').trim().isEmpty ? '……………' : v[k]!.trim();
     return [
       buyuk(ad),
+      if (birim.trim().isNotEmpty) '${tr('Düzenleyen birim')}: ${birim.trim()}',
       '',
       for (final k in alanlar) '$k: ${a(k)}',
       if (govde.isNotEmpty) '',
@@ -72,6 +74,20 @@ class KollukTutanakSablon {
 }
 
 /// Kategoriler (ekrandaki sıra).
+/// Görevli bilgilerinden tek satır: "Komiser Yardımcısı Ali Kaya (sicil 12345)".
+String kollukGorevliSatiri(Map<String, String> k) {
+  final ad = [k['rutbe'] ?? '', k['ad'] ?? ''].where((x) => x.trim().isNotEmpty).join(' ');
+  final sicil = (k['sicil'] ?? '').trim();
+  if (ad.isEmpty) return '';
+  return sicil.isEmpty ? ad : '$ad (${tr('sicil')} $sicil)';
+}
+
+/// Tutanak için bugünün tarihi ve saati: 16.12.2026 15:40.
+String kollukTarihSaat(DateTime d) {
+  String iki(int x) => x.toString().padLeft(2, '0');
+  return '${iki(d.day)}.${iki(d.month)}.${d.year} ${iki(d.hour)}:${iki(d.minute)}';
+}
+
 List<String> kollukTutanakKategorileri() => [
       tr('Yakalama ve gözaltı'),
       tr('Arama ve el koyma'),
