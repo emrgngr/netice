@@ -1254,12 +1254,12 @@
      "baslik": "Netice Kolluk : tout au même endroit",
      "maddeler": [
       "Une catégorie à part dans le menu",
-      "Parcours selon ta fonction",
-      "Mevzuat, cours, fiches, banque de questions",
-      "Glossaire de 72 termes"
+      "Un parcours selon ta fonction",
+      "Mevzuat, cours, fiches express, banque de questions",
+      "Lexique de plus de 860 termes"
      ],
-     "metin": "En haut du menu, il y a maintenant trois catégories : Examens nationaux, Examens internationaux et Netice Kolluk. Netice Kolluk réunit au même endroit tout ce qui concerne les forces de l'ordre : police, gendarmerie, garde-côtes, gardiens de quartier, sécurité privée, personnel militaire, douane et administration pénitentiaire. Choisis ta fonction, et un parcours de travail adapté à toi se met en place. Dans l'onglet mevzuat, les lois, règlements et directives sont là avec le lien vers le texte officiel ; les cours, les hap bilgi, une banque de plus de huit mille deux cents questions qui ne cesse de grandir, et le glossaire avec articles de référence sont côte à côte.",
-     "_kaynak": "a201172dd5"
+     "metin": "En haut du menu, il y a maintenant trois catégories : Examens nationaux, Examens internationaux et Netice Kolluk. Netice Kolluk réunit au même endroit tout ce qui concerne les forces de l'ordre : police, gendarmerie, garde-côtes, bekçi, sécurité privée, personnel militaire, douane et administration pénitentiaire. Choisis ta fonction, et un parcours d'étude se construit pour toi. Dans l'onglet Mevzuat, lois, règlements et directives sont liés au texte officiel ; à côté, tu trouves les cours, les hap bilgi, une banque de plus de vingt et un mille questions toujours en croissance, et un lexique avec articles de référence.",
+     "_kaynak": "fd5ebf13d2"
     },
     {
      "id": "d_guv_merkez",
@@ -1989,6 +1989,508 @@
      "_kaynak": "787d08acf0"
     }
    ]
+  }
+ ],
+ "kolluk_kisa": [
+  {
+   "id": "klk_kanca",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "manset": "POLICE, GENDARMERIE,\nBEKÇI, ARMÉE",
+   "rozet": "NETICE KOLLUK",
+   "metin": "Police, gendarmerie, garde-côtes, bekçi et personnel militaire : tout ce qui concerne les forces de l'ordre est au même endroit, dans Netice Kolluk.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "au même endroit",
+     "yazi": "Tout au même endroit",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "26651e9196"
+  },
+  {
+   "id": "klk_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "manset": "TOUT LE MEVZUAT\nARTICLE PAR ARTICLE",
+   "metin": "Lois, règlements et circulaires : chaque sujet est lié au texte officiel.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "texte officiel",
+     "yazi": "Lien vers le texte officiel",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "acc38e2375"
+  },
+  {
+   "id": "klk_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "manset": "21 000+ QUESTIONS\nRÉPONSES JUSTIFIÉES",
+   "metin": "Plus de vingt et un mille questions, chaque réponse avec sa justification et son article de référence.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "justification",
+     "yazi": "Avec l'article de référence",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "bfac908f59"
+  },
+  {
+   "id": "klk_hata",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "manset": "PAS D'ERREUR\nSUR LE TERRAIN",
+   "metin": "Les erreurs les plus fréquentes sur le terrain et au bureau, avec la bonne réponse.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "la bonne réponse",
+     "yazi": "L'erreur et la bonne réponse",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "1d72be7ad3"
+  },
+  {
+   "id": "klk_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "ekran2": "tel_96h_kolluk_sozluk",
+   "ekran2_pc": "pc_96h_kolluk_sozluk",
+   "manset": "FICHES EXPRESS\nET LEXIQUE",
+   "metin": "Plus de sept mille trois cents fiches express et un lexique des forces de l'ordre avec articles de référence.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "fiches express",
+     "yazi": "7 300+ fiches",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "lexique",
+     "yazi": "860+ termes",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ],
+     "ekran2": true
+    }
+   ],
+   "_kaynak": "749ab782c5"
+  },
+  {
+   "id": "klk_kapanis",
+   "tur": "kapanis",
+   "baslik": "Sois prêt pour ta mission.",
+   "maddeler": [
+    "Télécharge gratuitement",
+    "Aucun compte requis",
+    "Fonctionne hors ligne"
+   ],
+   "metin": "Dans Netice Sınav, gratuit : Netice Kolluk.",
+   "_kaynak": "528380455a"
+  }
+ ],
+ "kolluk": [
+  {
+   "id": "kl_kapak",
+   "tur": "kapak",
+   "baslik": "Tout pour les forces de l'ordre, au même endroit",
+   "rozet": "21 000+ QUESTIONS",
+   "maddeler": [
+    "Police",
+    "Gendarmerie",
+    "Garde-côtes",
+    "Bekçi",
+    "Sécurité privée",
+    "Personnel militaire",
+    "Douane",
+    "Administration pénitentiaire"
+   ],
+   "metin": "Netice Kolluk a été conçu pour la police, la gendarmerie, les garde-côtes, les bekçi, la sécurité privée, le personnel militaire, la douane et l'administration pénitentiaire. Les candidats se préparent à l'examen, le personnel en poste se prépare au terrain. Tout ce qui concerne les forces de l'ordre, au même endroit.",
+   "_kaynak": "d0ba97a5a0"
+  },
+  {
+   "id": "kl_basla",
+   "tur": "ekran",
+   "ekran": "tel_96_netice_kolluk",
+   "ekran_pc": "pc_96_netice_kolluk",
+   "baslik": "Une section à part dans le menu",
+   "metin": "Touche la carte Netice Kolluk tout en haut du menu. Dans l'onglet Démarrer, Netice Kolluk Akademi t'accueille et te donne le résumé de la section : quatre-vingt-douze sujets de mevzuat, plus de vingt et un mille questions, plus de sept mille trois cents fiches express et les textes officiels. Les chiffres augmentent tout seuls à mesure que du contenu est ajouté.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      480
+     ],
+     "kelime": "le résumé",
+     "yazi": "Résumé de la section",
+     "kutu_pc": [
+      210,
+      126,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "8bdc7789dc"
+  },
+  {
+   "id": "kl_yol",
+   "tur": "ekran",
+   "ekran": "tel_96k_kolluk_rehberi",
+   "ekran_pc": "pc_96k_kolluk_rehberi",
+   "baslik": "Un parcours selon ta fonction",
+   "metin": "Choisis ta fonction : policier, candidat à l'Académie de police, gendarme, garde-côte, bekçi, agent de sécurité privée, personnel militaire, douanier, surveillant pénitentiaire ou promotion de grade. Un parcours d'étude se construit pour toi : d'abord les sujets de base, puis un examen blanc de cinquante questions propre à ta fonction.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      486,
+      374,
+      720
+     ],
+     "kelime": "parcours d'étude",
+     "yazi": "Un parcours pour toi",
+     "kutu_pc": [
+      208,
+      494,
+      1156,
+      600
+     ]
+    }
+   ],
+   "_kaynak": "f7615d35b3"
+  },
+  {
+   "id": "kl_teskilat",
+   "tur": "ekran",
+   "ekran": "tel_96c_kolluk_teskilat",
+   "ekran_pc": "pc_96c_kolluk_teskilat",
+   "ekran2": "tel_96j_teskilat_detay",
+   "ekran2_pc": "pc_96j_teskilat_detay",
+   "baslik": "Organisations",
+   "metin": "L'onglet Organisations regroupe les organisations des forces de l'ordre en six catégories, selon leur place dans la loi. Pour chacune : l'autorité de rattachement, le domaine d'action, les pouvoirs et le mevzuat avec numéro d'article, sur une seule page.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      368,
+      374,
+      604
+     ],
+     "kelime": "six catégories",
+     "yazi": "6 catégories",
+     "kutu_pc": [
+      208,
+      266,
+      1156,
+      450
+     ]
+    }
+   ],
+   "_kaynak": "69499ecbbe"
+  },
+  {
+   "id": "kl_hatalar",
+   "tur": "ekran",
+   "ekran": "tel_96d_kolluk_hatalar",
+   "ekran_pc": "pc_96d_kolluk_hatalar",
+   "baslik": "Erreurs et idées reçues",
+   "metin": "Les erreurs les plus fréquentes en service sont classées en terrain et bureau. Sur chaque carte : d'abord l'erreur, puis la bonne réponse et l'article de référence. Teste les idées reçues toi-même avec le test Vrai ou faux.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      224,
+      374,
+      320
+     ],
+     "kelime": "terrain et bureau",
+     "yazi": "Terrain et bureau",
+     "kutu_pc": [
+      248,
+      160,
+      770,
+      200
+     ]
+    },
+    {
+     "kutu": [
+      16,
+      540,
+      374,
+      800
+     ],
+     "kelime": "article de référence",
+     "yazi": "Bonne réponse et référence",
+     "kutu_pc": [
+      248,
+      420,
+      1116,
+      590
+     ]
+    }
+   ],
+   "_kaynak": "810d484edd"
+  },
+  {
+   "id": "kl_mevzuat",
+   "tur": "ekran",
+   "ekran": "tel_96b_kolluk_mevzuat",
+   "ekran_pc": "pc_96b_kolluk_mevzuat",
+   "baslik": "Mevzuat et textes officiels",
+   "metin": "Lois, règlements, directives et circulaires de la Présidence, en huit sections. Le numéro et la date de chaque texte sont indiqués, et le texte officiel s'ouvre d'une touche. Quand le mevzuat change, l'appli te prévient.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "huit sections",
+     "yazi": "8 sections de mevzuat",
+     "kutu_pc": [
+      208,
+      200,
+      1156,
+      724
+     ]
+    }
+   ],
+   "_kaynak": "b8c6ed2956"
+  },
+  {
+   "id": "kl_anlatim",
+   "tur": "ekran",
+   "ekran": "tel_96e_kolluk_anlatim",
+   "ekran_pc": "pc_96e_kolluk_anlatim",
+   "ekran2": "tel_95_kolluk_konu",
+   "ekran2_pc": "pc_95_kolluk_konu",
+   "baslik": "Cours article par article",
+   "metin": "Des cours avec les numéros d'articles du texte officiel, sujet par sujet. Garde à vue, fouille, usage de la force, discipline ; à la fin de chaque sujet, tu trouves aussi ses erreurs fréquentes.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      200,
+      374,
+      700
+     ],
+     "kelime": "sujet par sujet",
+     "yazi": "Sujets cours par cours",
+     "kutu_pc": [
+      208,
+      186,
+      1156,
+      340
+     ]
+    }
+   ],
+   "_kaynak": "c57fb7ccbe"
+  },
+  {
+   "id": "kl_hap",
+   "tur": "ekran",
+   "ekran": "tel_96f_kolluk_hap",
+   "ekran_pc": "pc_96f_kolluk_hap",
+   "baslik": "Fiches express et fiches de terrain",
+   "metin": "Les infos fréquentes, délais et chiffres, une fiche par article et des fiches de terrain. Retourne la fiche, apprends ; ce que tu ne sais pas passe dans ta liste de révision.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "délais et chiffres",
+     "yazi": "Les délais réunis",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "c43335ed75"
+  },
+  {
+   "id": "kl_soru",
+   "tur": "ekran",
+   "ekran": "tel_96g_kolluk_soru",
+   "ekran_pc": "pc_96g_kolluk_soru",
+   "baslik": "Banque de questions et réponses justifiées",
+   "metin": "Plus de vingt et un mille questions basées sur des cas fictifs. Chaque réponse a sa justification et son article de référence. Test mixte, examen blanc de cinquante questions, test des numéros de lois et examen blanc propre à ta fonction t'attendent.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "examen blanc",
+     "yazi": "50 questions, 60 minutes",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      500
+     ]
+    }
+   ],
+   "_kaynak": "2f26b633a9"
+  },
+  {
+   "id": "kl_sozluk",
+   "tur": "ekran",
+   "ekran": "tel_96h_kolluk_sozluk",
+   "ekran_pc": "pc_96h_kolluk_sozluk",
+   "baslik": "Lexique des forces de l'ordre",
+   "metin": "Plus de huit cent soixante termes, avec définition courte et article de référence. Choisis un domaine, cherche, travaille avec les cartes ou teste-toi avec le test du lexique.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      326,
+      374,
+      696
+     ],
+     "kelime": "Choisis un domaine",
+     "yazi": "11 domaines",
+     "kutu_pc": [
+      248,
+      280,
+      1040,
+      432
+     ]
+    }
+   ],
+   "_kaynak": "7fe2e8cb15"
+  },
+  {
+   "id": "kl_hizli",
+   "tur": "ekran",
+   "ekran": "tel_93_hizli_cevap",
+   "ekran_pc": "pc_93_hizli_cevap",
+   "baslik": "Réponse rapide",
+   "metin": "Tape dans la recherche prise de déclaration, durée de garde à vue ou permis de port d'arme : en haut s'affichent la réponse courte, l'article de référence et un lien Aller au sujet. Fonctionne hors ligne.",
+   "_kaynak": "de1b005ae0"
+  },
+  {
+   "id": "kl_kariyer",
+   "tur": "ekran",
+   "ekran": "tel_96i_kolluk_kariyer",
+   "ekran_pc": "pc_96i_kolluk_kariyer",
+   "ekran2": "tel_73_mulakat_provasi",
+   "ekran2_pc": "pc_73_mulakat_provasi",
+   "baslik": "Outils de carrière et de terrain",
+   "metin": "Chronomètre d'aptitude physique, entraînement à l'entretien, mode garde et calendrier des promotions. Académie de police, bekçi, sous-officier et examens de promotion sont aussi ici.",
+   "isaretler": [
+    {
+     "kutu": [
+      16,
+      150,
+      374,
+      600
+     ],
+     "kelime": "Chronomètre",
+     "yazi": "Outils de carrière",
+     "kutu_pc": [
+      208,
+      126,
+      1156,
+      484
+     ]
+    }
+   ],
+   "_kaynak": "7264caf04c"
+  },
+  {
+   "id": "kl_kapanis",
+   "tur": "kapanis",
+   "baslik": "Sois prêt pour ta mission.",
+   "maddeler": [
+    "Télécharge gratuitement",
+    "Aucun compte requis",
+    "Fonctionne hors ligne"
+   ],
+   "metin": "Netice Kolluk est dans l'appli Netice Sınav, gratuitement. Les informations reposent sur le texte officiel ; pour une procédure précise, consulte le texte à jour. Bonne réussite dans ta mission.",
+   "_kaynak": "e1f0a67ef7"
   }
  ]
 }
