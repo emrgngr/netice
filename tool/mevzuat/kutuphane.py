@@ -71,6 +71,9 @@ def paragraflar(txt):
 def baslik_gibi(p):
     if len(p) > 140 or len(p) < 2:
         return False
+    # Sonundaki dipnot işareti ("… bir kat artırılır.[41]") cümleyi başlık gibi göstermesin
+    # (TCK m. 86/3'ün son cümlesi bu yüzden sonraki maddenin başlığına karışıyordu).
+    p = re.sub(r'(\[\d+\])+$', '', p).rstrip()
     if p.endswith(('.', ';', ',')) and not YAPI.match(p):
         return False
     if p.endswith(':') and len(p) > 40:
