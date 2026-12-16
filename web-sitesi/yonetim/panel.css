@@ -219,3 +219,7 @@ body.ry { background: var(--bg); min-height: 100vh; }
   .ry-tur { grid-template-columns: repeat(2, 1fr); }
   .ry-alan-sec-grup { grid-template-columns: 1fr; }
 }
+
+/* Kullanıcı yorumları sekmesi */
+.ry-yorum.soluk { opacity: .62; }
+.ry-yildiz { color: #D4A63C; letter-spacing: 1px; }

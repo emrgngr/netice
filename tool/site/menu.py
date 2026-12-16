@@ -16,6 +16,7 @@ IK = {
  'satin': '<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6.5 15h4"/>',
  'ileti': '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/>',
  'reklam': '<path d="M3 10v4a1 1 0 0 0 1 1h2l5 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
+ 'yorum': '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/>',
  'sonuc': '<path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>',
 }
 def kalem(href, ikon, ad, acik, sayfa):
@@ -43,6 +44,7 @@ def header(sayfa, indir_href):
     des = [('indir.html#sss','sss','Sık sorulan sorular','Kurulum, okuma ve Pro hakkında'),
            ('indir.html#satin-alma','satin','Pro satın alma','Mağazadan güvenli ödeme'),
            ('sonuc.html','sonuc','Sonuçlarım','Öğrenciler sınav sonucunu görür'),
+           ('yorumlar.html','yorum','Kullanıcı yorumları','Dünyadan görüşler; siz de yazın'),
            ('indir.html#iletisim','ileti','İletişim','E-posta ve WhatsApp')]
     # Reklam sayfası (reklam-ver.html) varsa Destek altında İletişim'den önce gösterilir.
     if (KOK / 'reklam-ver.html').exists():
