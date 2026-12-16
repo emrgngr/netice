@@ -567,6 +567,877 @@
      "a": 3,
      "e": "Müzik aletleri çalmaktan söz edilirken 'play the + çalgı' kullanılır (play the piano, play the violin). orchestra ilk kez anılan ve 'that' ile tanımlanan herhangi bir orkestradır; ünlüyle başladığı için 'an'. 'city centre' konuşanın ve dinleyenin bildiği belirli bir yerdir ve 'the' alır. Diğer seçeneklerde çalgı artikeli ya da a/an ayrımı hatalıdır.",
      "l": 3
+    },
+    {
+     "q": "The museum guide gave us some useful ---- about the history of the palace.",
+     "o": [
+      "informations",
+      "an information",
+      "information",
+      "many informations",
+      "a few information"
+     ],
+     "a": 2,
+     "e": "information İngilizcede sayılamaz bir isimdir: çoğul eki (-s) ve a/an almaz, 'some, much, a little, a piece of' ile kullanılır. Bu yüzden 'informations' ve 'many informations' yanlıştır; 'an information' artikel hatası içerir; 'a few' ise yalnız sayılabilen çoğul isimle kullanıldığından 'a few information' da yanlıştır. Türkçedeki 'bilgiler' çoğulu bu konuda en sık görülen aktarma hatasıdır.",
+     "l": 1
+    },
+    {
+     "q": "There isn't ---- milk left in the fridge, so I need to go to the shop.",
+     "o": [
+      "many",
+      "a few",
+      "few",
+      "several",
+      "much"
+     ],
+     "a": 4,
+     "e": "milk sayılamaz bir isimdir; olumsuz cümlede sayılamaz isimle 'much' kullanılır (There isn't much milk = fazla süt yok). many, a few, few ve several yalnız sayılabilen çoğul isimlerle (bottles of milk gibi) kullanılır. Ayrıca fiilin 'isn't' (tekil) olması da boşluktan sonra sayılamaz bir isim geldiğini doğrular. Yöntem: önce ismin türüne, sonra fiilin tekil/çoğul olmasına bak.",
+     "l": 1
+    },
+    {
+     "q": "I saw ---- owl in the garden last night; ---- owl was sitting on the fence.",
+     "o": [
+      "a / The",
+      "the / An",
+      "an / A",
+      "an / The",
+      "– / The"
+     ],
+     "a": 3,
+     "e": "Bir isim ilk kez anıldığında belirsizdir ve a/an alır; 'owl' sesli harf sesiyle başladığı için 'an' gelir. Aynı isim ikinci kez anıldığında artık dinleyici neyin kastedildiğini bilir ve 'the' kullanılır. 'a owl' ses kuralını bozar; 'the / An' sırayı tersine çevirir; 'an / A' ikinci anışta belirliliği göstermez; tekil sayılabilen bir isim artikelsiz (–) kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "Our flight was cancelled, so we had to wait ---- three hours at the airport.",
+     "o": [
+      "another",
+      "other",
+      "the others",
+      "others",
+      "the other"
+     ],
+     "a": 0,
+     "e": "'another' normalde tekil isim alır, ancak sayı ya da miktar bildiren bir öbekten önce 'fazladan, bir ... daha' anlamıyla kullanılabilir: another three hours (üç saat daha), another 20 pages. 'other' bu anlamı vermez; 'others' ve 'the others' zamirdir, arkasından isim almaz; 'the other three hours' ise belirli bir grubu gösterir ve 'daha' anlamını taşımaz. Bu kullanım cloze testlerde sık çıkar.",
+     "l": 1
+    },
+    {
+     "q": "I have ---- luggage than you, so I'll need a bigger trolley.",
+     "o": [
+      "many more",
+      "more",
+      "fewer",
+      "much",
+      "a few"
+     ],
+     "a": 1,
+     "e": "luggage (bagaj) sayılamaz bir isimdir ve 'than' bir karşılaştırma ister; sayılamaz isimle karşılaştırma 'more' (daha çok) ya da 'less' ile kurulur. 'many more' ve 'fewer' sayılabilen çoğul isimlere özgüdür; 'much' ve 'a few' karşılaştırma biçimi değildir ve 'than' ile kullanılamaz. Daha büyük bir el arabasına ihtiyaç duyulması da 'daha fazla' anlamını doğrular.",
+     "l": 1
+    },
+    {
+     "q": "The ---- were given special seats at the front of the hall.",
+     "o": [
+      "elderlies",
+      "elderly's",
+      "elderly",
+      "oldness",
+      "old one"
+     ],
+     "a": 2,
+     "e": "'the + sıfat' yapısı bir insan grubunu anlatır ve çoğul fiil alır: the elderly (yaşlılar), the poor, the unemployed. Bu sıfatlar çoğul eki almaz; 'elderlies' yanlıştır. 'elderly's' iyelik biçimidir ve burada anlamsızdır; 'oldness' soyut isimdir ve 'yaşlılık' anlamına gelir; 'old one' tekildir ve 'were' fiiliyle uyuşmaz. Fiilin 'were' olması çoğul bir grup kastedildiğini gösterir.",
+     "l": 1
+    },
+    {
+     "q": "The news about the merger ---- spread quickly across the company.",
+     "o": [
+      "have",
+      "has",
+      "are",
+      "were",
+      "have been"
+     ],
+     "a": 1,
+     "e": "news -s ile bitmesine rağmen sayılamaz ve tekil bir isimdir; bu yüzden tekil fiil alır: The news has spread. 'have', 'are', 'were' ve 'have been' çoğul fiil biçimleridir. Ayrıca 'have been spread' edilgen olurdu ve 'spread quickly across' (yayıldı) etken anlamıyla uyuşmaz. news, mathematics, physics, measles gibi isimler YDS'de özne-fiil uyumu tuzağı olarak sık kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "We stayed in Paris for ---- week and then travelled to Rome.",
+     "o": [
+      "a",
+      "an",
+      "much",
+      "few",
+      "any"
+     ],
+     "a": 0,
+     "e": "week tekil sayılabilen bir isimdir ve burada ilk kez, belirsiz olarak anılmaktadır; 'bir hafta' anlamı a ile verilir. week ünsüz sesle (/w/) başladığı için 'an' yanlıştır. much sayılamaz isimle kullanılır; few çoğul isim ister (few weeks); any ise olumlu bir cümlede tekil sayılabilen isimle 'herhangi bir' anlamı verir ve burada anlamsız olur.",
+     "l": 1
+    },
+    {
+     "q": "---- of the money donated last year ---- spent on building new classrooms.",
+     "o": [
+      "Most / were",
+      "Many / was",
+      "Much / were",
+      "Many / were",
+      "Most / was"
+     ],
+     "a": 4,
+     "e": "money sayılamaz bir isimdir. 'most of the + sayılamaz isim' tekil fiil alır; fiil, of'tan sonraki isme uyar: Most of the money was spent. 'Many of' yalnız sayılabilen çoğulla kullanılır, bu yüzden 'Many / was' ve 'Many / were' elenir. 'Much of the money' doğru olsa da fiil tekil olmalıdır; 'Much / were' bu nedenle yanlıştır. 'Most / were' ise fiil uyumunu bozar.",
+     "l": 2
+    },
+    {
+     "q": "The city council received so ---- complaints about the noise that it changed the opening hours of the club.",
+     "o": [
+      "much",
+      "a lot",
+      "few of",
+      "many",
+      "little"
+     ],
+     "a": 3,
+     "e": "'so + many/much/few/little + isim + that' kalıbında isim sayılabilen çoğulsa many/few, sayılamazsa much/little gelir. complaints sayılabilen çoğuldur ve sonuç (çalışma saatlerinin değiştirilmesi) çok sayıda şikâyet olduğunu gösterir; doğru cevap many'dir. much ve little sayılamazla kullanılır; 'so a lot' biçimi yoktur; 'few of' hem dil bilgisi hem anlam bakımından uymaz.",
+     "l": 2
+    },
+    {
+     "q": "There is ---- traffic in the city centre at this hour; it will take us ages to get through.",
+     "o": [
+      "a great many",
+      "a great deal of",
+      "a large number of",
+      "several",
+      "many"
+     ],
+     "a": 1,
+     "e": "traffic sayılamaz bir isimdir ve fiil de tekil 'is' biçimindedir. 'a great deal of' yalnız sayılamaz isimlerle kullanılır (a great deal of time/money/traffic). 'a great many', 'a large number of', 'several' ve 'many' sayılabilen çoğul isim ister (a large number of cars). Cümlenin ikinci yarısı (oradan geçmek çok uzun sürer) yoğunluk anlattığı için miktar bildiren olumlu bir ifade gerekir.",
+     "l": 2
+    },
+    {
+     "q": "The new engine uses ---- fuel and has ---- moving parts than the previous model.",
+     "o": [
+      "fewer / less",
+      "little / few",
+      "less / fewer",
+      "fewer / little",
+      "lesser / fewer"
+     ],
+     "a": 2,
+     "e": "Karşılaştırmada sayılamaz isimle 'less', sayılabilen çoğul isimle 'fewer' kullanılır. fuel sayılamaz olduğu için 'less fuel', parts sayılabilen çoğul olduğu için 'fewer moving parts' doğrudur. 'fewer / less' tam ters eşleşmedir; 'little / few' karşılaştırma biçimi değildir ve 'than' ile kullanılamaz; 'lesser' bir sıfattır ve 'daha önemsiz' anlamına gelir (a lesser problem), miktar bildirmez.",
+     "l": 2
+    },
+    {
+     "q": "Neither the manager nor the employees ---- aware of the change in the schedule.",
+     "o": [
+      "was",
+      "is",
+      "has been",
+      "being",
+      "were"
+     ],
+     "a": 4,
+     "e": "'neither ... nor' ve 'either ... or' ile bağlanan öznelerde fiil, kendisine en yakın özneyle uyuşur (yakınlık kuralı). Fiile en yakın özne 'the employees' çoğul olduğu için 'were' gelir. 'was', 'is' ve 'has been' tekil biçimlerdir ve ancak yakın özne tekil olsaydı (Neither the employees nor the manager was ...) doğru olurdu. 'being' çekimli fiil değildir, cümleyi tamamlamaz.",
+     "l": 2
+    },
+    {
+     "q": "Either of the two routes ---- to the city centre, so choose whichever you like.",
+     "o": [
+      "leads",
+      "lead",
+      "are leading",
+      "have led",
+      "leading"
+     ],
+     "a": 0,
+     "e": "'either of the + çoğul isim' öznesi resmî ve sınav İngilizcesinde tekil fiil alır, çünkü either 'ikisinden herhangi biri' demektir. Bu yüzden 'leads' doğrudur. 'lead', 'are leading' ve 'have led' çoğul biçimlerdir; 'leading' ise çekimli fiil olmadığı için cümleyi tamamlayamaz. Aynı kural 'neither of', 'each of' ve 'one of' için de geçerlidir: fiil, of'tan önceki tekil zamire uyar.",
+     "l": 2
+    },
+    {
+     "q": "The criteria for the award ---- been revised to include community service.",
+     "o": [
+      "has",
+      "is",
+      "was",
+      "have",
+      "does"
+     ],
+     "a": 3,
+     "e": "criteria, Yunanca kökenli 'criterion' sözcüğünün çoğuludur; bu yüzden çoğul fiil alır: The criteria have been revised. Akademik metinlerde phenomenon/phenomena, analysis/analyses, hypothesis/hypotheses, criterion/criteria çiftleri sık geçer. 'has' tekil, 'is/was' tekil ve 'been' ile birlikte present perfect kurmaz; 'does' ise 'been' ile bağlanamaz. Türk öğrenciler -a ile biteni tekil sanabilir; bu YDS'nin bilinen tuzaklarındandır.",
+     "l": 2
+    },
+    {
+     "q": "The government has launched a ---- plan to modernise the railway network.",
+     "o": [
+      "ten-years",
+      "ten-year",
+      "ten years'",
+      "tens-year",
+      "ten year's"
+     ],
+     "a": 1,
+     "e": "Sayı + isim bileşiği bir ismin önünde sıfat gibi kullanıldığında isim tekil kalır ve tire ile bağlanır: a ten-year plan, a five-star hotel, a two-hour meeting. 'ten-years' çoğul eki taşıdığı için yanlıştır. 'ten years' plan' iyelik biçimidir; 'a' artikeliyle birlikte kullanılamaz ('a ten years' plan' yanlış). 'tens-year' ve 'ten year's' biçimleri ise hem anlam hem yazım bakımından hatalıdır.",
+     "l": 2
+    },
+    {
+     "q": "The concert attracted ---- fans, many of whom had travelled from abroad.",
+     "o": [
+      "thousand of",
+      "thousands",
+      "thousand",
+      "thousands of",
+      "a thousands of"
+     ],
+     "a": 3,
+     "e": "Belirsiz büyük sayı anlatırken hundred, thousand, million gibi sayılar çoğul eki ve 'of' alır: thousands of fans (binlerce hayran). Kesin sayı verildiğinde ise çoğul eki ve of almazlar: three thousand fans. 'thousand of' ve 'a thousands of' biçimleri yanlıştır; 'thousands fans' of eksik olduğu için hatalıdır; 'thousand fans' önünde sayı ya da 'a' olmadan kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Last summer we sailed along ---- Aegean coast and then visited ---- Lake Van in eastern Turkey.",
+     "o": [
+      "– / the",
+      "the / the",
+      "the / –",
+      "an / –",
+      "– / –"
+     ],
+     "a": 2,
+     "e": "Denizler, okyanuslar, nehirler ve bunlara bağlı kıyılar 'the' alır: the Aegean (Sea), the Aegean coast. Buna karşılık tek bir gölün adı artikelsiz kullanılır: Lake Van, Lake Geneva. Bu yüzden 'the / –' doğrudur. 'the Lake Van' yaygın bir hatadır; 'an Aegean coast' belirli tek bir kıyıyı anlattığı için yanlıştır; artikelsiz 'Aegean coast' ise belirli coğrafi adı belirsiz bırakır.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'Hardly any of the volunteers had previous experience in disaster relief.'",
+     "o": [
+      "Very few of the volunteers had previous experience in disaster relief.",
+      "Quite a few of the volunteers had previous experience in disaster relief.",
+      "None of the volunteers had any experience apart from disaster relief.",
+      "Most of the volunteers had at least some experience in disaster relief.",
+      "Each volunteer had a little experience in disaster relief."
+     ],
+     "a": 0,
+     "e": "'hardly any' = 'neredeyse hiç, çok az' demektir ve 'very few' ile aynı olumsuz anlamı verir: gönüllülerin çok azının deneyimi vardı. 'Quite a few' (epeyce) ve 'Most' (çoğu) anlamı tersine çevirir. 'None ... apart from disaster relief' başka bir bilgiyi anlatır. 'Each volunteer had a little experience' herkesin biraz deneyimi olduğunu söyler; asıl cümle ise neredeyse hiç kimsenin deneyimli olmadığını söyler.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Bu konuda yapılan araştırmaların büyük bir kısmı yalnızca birkaç ülkede gerçekleştirilmiştir.'",
+     "o": [
+      "Most researches on this subject have been carried out in only a few countries.",
+      "A great deal of the researches on this subject were carried out in a few countries.",
+      "Most of the research on this subject has been carried out in only a little countries.",
+      "The most research on this subject has been carried out in only a few country.",
+      "Most of the research on this subject has been carried out in only a few countries."
+     ],
+     "a": 4,
+     "e": "'araştırmalar' Türkçede çoğul olsa da İngilizcede research sayılamazdır: 'most of the research ... has been'. 'yalnızca birkaç ülke' = 'only a few countries' (sayılabilen çoğul). 'researches' biçimi iki çeldiricide yanlıştır; 'a little countries' sayılabilen isimle sayılamaz belirleyici kullanır; 'The most research' ve tekil 'country' ise hatalıdır. Çeviride önce isim türünü, sonra miktar sözcüğünü kontrol et.",
+     "l": 3
+    },
+    {
+     "q": "The ---- the public has about how its data is used, ---- likely people are to share it.",
+     "o": [
+      "more informations / the more",
+      "more information / the more",
+      "much information / the much",
+      "most information / the most",
+      "more information / more"
+     ],
+     "a": 1,
+     "e": "'The + karşılaştırma ..., the + karşılaştırma ...' kalıbında iki yarıda da 'the' ve karşılaştırma biçimi zorunludur; karşılaştırılan isim 'more'un hemen arkasına gelir: The more information ..., the more likely ... information sayılamaz olduğu için çoğul eki almaz. 'much / the much' ve 'most / the most' karşılaştırma biçimi değildir; ikinci yarıda 'the' unutulan seçenek de kalıbı bozar.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following sentences uses nouns and quantifiers correctly?",
+     "o": [
+      "The equipments in the laboratory were replaced last year.",
+      "A number of the samples was contaminated during transport.",
+      "The equipment in the laboratory was replaced last year.",
+      "Every of the patients received a follow-up call.",
+      "There were less mistakes in the second draft than in the first."
+     ],
+     "a": 2,
+     "e": "equipment sayılamaz bir isimdir ve tekil fiil alır; doğru cümle 'The equipment ... was replaced' biçimindedir. 'equipments' yanlış çoğuldur. 'A number of + çoğul isim' çoğul fiil ister (were contaminated). 'every of' diye bir yapı yoktur; 'every one of' ya da 'each of' kullanılır. mistakes sayılabilen çoğul olduğu için 'less' değil 'fewer' gerekir. Bu soru beş ayrı kuralı aynı anda yoklar.",
+     "l": 3
+    },
+    {
+     "q": "How ---- times have you been to Istanbul?",
+     "o": [
+      "much",
+      "lot",
+      "few",
+      "more of",
+      "many"
+     ],
+     "a": 4,
+     "e": "'How many' sayılabilen çoğul isimlerle sayıyı, 'How much' sayılamaz isimlerle miktarı ya da fiyatı sorar. times (kez) sayılabilen çoğul bir isimdir; bu yüzden 'How many times' doğrudur. 'How much times' çok yapılan bir aktarma hatasıdır. 'lot' tek başına 'a' olmadan miktar belirleyicisi olmaz; 'How few' soru kalıbı olarak kullanılmaz; 'more of' ise isimden önce 'the' gerektirir ve soru kalıbı kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Several ---- were affected by the outbreak, so the farmer had to call a vet.",
+     "o": [
+      "sheeps",
+      "sheep's",
+      "a sheep",
+      "sheep",
+      "sheepes"
+     ],
+     "a": 3,
+     "e": "sheep düzensiz çoğul alan, tekil ve çoğul biçimi aynı olan isimlerdendir (sheep, deer, fish, species, aircraft). 'Several' sayılabilen çoğul isim ister ve 'were' fiili de çoğuldur; bu yüzden 'several sheep' doğrudur. 'sheeps' ve 'sheepes' var olmayan biçimlerdir; 'sheep's' iyelik bildirir; 'a sheep' tekildir ve several ile kullanılamaz.",
+     "l": 1
+    },
+    {
+     "q": "She bought two ---- of bread and ---- of milk at the corner shop.",
+     "o": [
+      "loaves / a carton",
+      "loafs / a carton",
+      "breads / a milk",
+      "pieces / a milks",
+      "loaves / a milks"
+     ],
+     "a": 0,
+     "e": "bread ve milk sayılamaz isimlerdir; sayılmaları için birim isimleri (partitive) kullanılır: a loaf of bread, a carton/bottle of milk. loaf sözcüğünün çoğulu f→v değişimiyle 'loaves' olur (leaf–leaves, knife–knives gibi); 'loafs' yanlıştır. 'breads' ve 'a milk' sayılamaz isme çoğul eki ya da artikel ekler; 'a milks' ise hem artikel hem çoğul ekiyle iki kez hatalıdır.",
+     "l": 1
+    },
+    {
+     "q": "---- honesty is the most important quality in a friend.",
+     "o": [
+      "The",
+      "An",
+      "A",
+      "Some",
+      "–"
+     ],
+     "a": 4,
+     "e": "honesty soyut ve sayılamaz bir isimdir; genel anlamda, belirli bir kişinin dürüstlüğünü değil dürüstlüğün kendisini anlatırken artikel almaz (sıfır artikel): Honesty is important. 'The honesty' ancak 'the honesty of the witness' gibi belirlenmiş bir kullanımda doğru olurdu. a/an sayılamaz isimle kullanılmaz; 'Some honesty' ise genelleme yapan bu cümlenin anlamını bozar.",
+     "l": 1
+    },
+    {
+     "q": "My brother is ---- engineer, and he works for ---- international company.",
+     "o": [
+      "a / a",
+      "the / an",
+      "– / an",
+      "an / an",
+      "an / a"
+     ],
+     "a": 3,
+     "e": "Meslek bildirirken İngilizcede tekil isim mutlaka a/an alır (He is an engineer); Türkçedeki 'O mühendis' yapısı nedeniyle artikelin atlanması tipik bir hatadır. Seçim yazıya değil sese bakar: 'engineer' ve 'international' sesli harf sesiyle başladığı için ikisi de 'an' alır. 'a / a' ve 'an / a' ses kuralını bozar; 'the / an' belirsiz bir meslek bildiriminde 'the' kullanır; '–' ise artikeli atlar.",
+     "l": 1
+    },
+    {
+     "q": "I need to buy ---- trousers for the wedding next month.",
+     "o": [
+      "a",
+      "a piece of",
+      "a pair of",
+      "one",
+      "an item"
+     ],
+     "a": 2,
+     "e": "trousers, jeans, scissors, glasses gibi iki parçadan oluşan nesneler her zaman çoğuldur ve 'a' ya da 'one' ile sayılmaz; tekil olarak sayılmaları için 'a pair of' kullanılır: a pair of trousers, two pairs of scissors. 'a trousers' ve 'one trousers' yanlıştır. 'a piece of' sayılamaz isimler içindir (a piece of advice). 'an item' arkasından 'of' gerektirir ve giysi için bu kalıpta kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "All of the luggage ---- checked by security before the passengers were allowed to board.",
+     "o": [
+      "were",
+      "was",
+      "have been",
+      "are",
+      "being"
+     ],
+     "a": 1,
+     "e": "luggage sayılamaz bir isimdir. all, most, some, none gibi miktar sözcükleri 'of the + isim' ile kullanıldığında fiil of'tan sonraki isme uyar: All of the luggage was checked (sayılamaz → tekil), All of the bags were checked (çoğul → çoğul). 'were', 'have been' ve 'are' çoğul biçimlerdir; ayrıca 'are' zaman uyumunu da bozar. 'being' çekimli fiil olmadığı için cümle eksik kalır.",
+     "l": 2
+    },
+    {
+     "q": "She spent ---- trying to repair the old car, but it still wouldn't start.",
+     "o": [
+      "the whole weekend",
+      "whole the weekend",
+      "the all weekend",
+      "all of weekend",
+      "the whole of weekend"
+     ],
+     "a": 0,
+     "e": "'the whole' tekil sayılabilen bir ismin bütününü anlatır ve 'the/a/possessive + whole + isim' sırasıyla gelir: the whole weekend, my whole life. 'whole the' sırası yanlıştır. 'all' artikelin önüne gelir (all the weekend ya da all weekend); 'the all' hatalıdır. 'all of' arkasından belirleyici ister (all of the weekend); 'the whole of' de aynı şekilde 'the' gerektirir (the whole of the weekend).",
+     "l": 2
+    },
+    {
+     "q": "Don't rush; we have ---- time before the train leaves.",
+     "o": [
+      "a plenty",
+      "plenty of",
+      "many",
+      "a great many",
+      "several"
+     ],
+     "a": 1,
+     "e": "time burada 'zaman' anlamında sayılamaz bir isimdir. 'plenty of' (bol bol, fazlasıyla) hem sayılabilen hem sayılamaz isimlerle kullanılır ve 'acele etme' bağlamına uyar. 'a plenty' artikelle kullanılmaz ve 'of' eksiktir. 'many', 'a great many' ve 'several' sayılabilen çoğul isim ister; 'many times' (birçok kez) gibi kullanımlar 'zaman' anlamı vermez.",
+     "l": 2
+    },
+    {
+     "q": "I wanted to buy some stamps, but there were ---- left at the post office.",
+     "o": [
+      "no",
+      "not any of",
+      "nothing",
+      "neither",
+      "none"
+     ],
+     "a": 4,
+     "e": "'no' bir sıfat gibi mutlaka isimle kullanılır (no stamps); isim tekrarlanmadığında zamir olan 'none' gelir: there were none left = hiç kalmamıştı. 'no left' isim eksik olduğu için yanlıştır. 'not any of' 'there were' ile olumsuzluğu ikiye katlar ve 'of'tan sonra isim ister. 'nothing' tekil fiil alır ve pullar için uygun değildir; 'neither' ise iki öge için kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "The majority of the voters ---- in favour of building a new park.",
+     "o": [
+      "were",
+      "was being",
+      "has",
+      "is",
+      "does"
+     ],
+     "a": 0,
+     "e": "'the majority of + çoğul isim' kalıbında fiil, of'tan sonraki çoğul isme uyar: The majority of the voters were in favour. 'a number of', 'a lot of', 'most of' gibi miktar ifadelerinde de aynı kural geçerlidir. 'has' ve 'does' hem tekil hem de 'in favour of' ile anlamsızdır; 'is' tekildir; 'was being' süreç anlattığı için durum bildiren 'lehinde olmak' anlamına uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Mount Everest is ---- highest mountain in ---- world.",
+     "o": [
+      "a / the",
+      "the / a",
+      "– / the",
+      "the / the",
+      "the / –"
+     ],
+     "a": 3,
+     "e": "En üstünlük biçimleri (the highest, the best) 'the' alır, çünkü tek bir öge belirtilir. Dünyada tek olan şeyler de 'the' ile kullanılır: the world, the sun, the sky. Bu yüzden 'the / the' doğrudur. 'a highest' en üstünlükle çelişir; 'a world' dünyanın tek olmasıyla çelişir; artikelsiz 'highest' ve artikelsiz 'world' bu kalıplarda yanlıştır. Dağ adı (Mount Everest) ise artikel almaz.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Odadaki öğrencilerin hiçbiri soruyu cevaplayamadı.'",
+     "o": [
+      "No of the students in the room could answer the question.",
+      "Any of the students in the room couldn't answer the question.",
+      "None of the students in the room could answer the question.",
+      "Neither of the students in the room could answer the question.",
+      "All of the students in the room couldn't answer the question."
+     ],
+     "a": 2,
+     "e": "Belirli bir gruptan 'hiçbiri' anlamı 'none of the + çoğul isim' ile verilir. 'No of' diye bir yapı yoktur; no doğrudan isimle kullanılır. 'Any of ... couldn't' İngilizcede özne konumunda olumsuz any kullanımı olduğu için yanlıştır. 'Neither' yalnız iki kişi için kullanılır, cümle ise sınıftaki öğrencileri anlatır. 'All ... couldn't' ise 'hepsi cevaplayamadı mı, bazıları mı' belirsizliği yaratır.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe cümleye en yakın çeviriyi seçiniz: 'Few people realise how much water is needed to produce a single cotton T-shirt.'",
+     "o": [
+      "Tek bir pamuklu tişört üretmek için ne kadar çok su gerektiğinin farkında olan çok az insan vardır.",
+      "Birkaç kişi tek bir pamuklu tişört üretmek için ne kadar su gerektiğini fark etmiştir.",
+      "Pek çok insan tek bir pamuklu tişört üretmek için ne kadar su gerektiğinin farkındadır.",
+      "Tek bir pamuklu tişört üretmek için gereken suyu bazı insanlar fark etmeyebilir.",
+      "Tek bir pamuklu tişört üretmek için çok az su gerektiğini birçok kişi bilmez."
+     ],
+     "a": 0,
+     "e": "'Few people' = 'çok az insan' (olumsuz vurgu), 'how much water' = 'ne kadar çok su'. Doğru çeviri bu iki unsuru korur. 'Birkaç kişi' a few'un karşılığıdır ve vurguyu olumluya çevirir. 'Pek çok insan' anlamı tersine çevirir. 'bazı insanlar fark etmeyebilir' olasılık ekler ve 'çok az' vurgusunu kaybeder. Son seçenek 'çok az su' diyerek miktar sözcüğünü yanlış ögeye bağlar.",
+     "l": 2
+    },
+    {
+     "q": "Diabetes ---- a growing concern in many developing countries.",
+     "o": [
+      "are becoming",
+      "have become",
+      "is becoming",
+      "become",
+      "were becoming"
+     ],
+     "a": 2,
+     "e": "-s ile biten bazı hastalık adları (diabetes, measles, mumps) ve bilim dalları (physics, economics) tekil isimdir ve tekil fiil alır. Bu yüzden 'Diabetes is becoming' doğrudur. 'are becoming', 'have become', 'become' ve 'were becoming' çoğul özneye göre çekimlenmiştir. Ayrıca 'growing concern' (giderek artan endişe) şimdiki bir süreci anlattığı için şimdiki zamanın sürerlik biçimi bağlama uygundur.",
+     "l": 2
+    },
+    {
+     "q": "The cattle on the farm ---- moved to higher pastures every summer.",
+     "o": [
+      "is",
+      "has",
+      "was",
+      "does",
+      "are"
+     ],
+     "a": 4,
+     "e": "cattle (büyükbaş hayvanlar) -s almadığı halde her zaman çoğul fiil alan bir isimdir; police ve people da bu gruptandır. Cümle 'every summer' ile tekrarlanan bir durumu, edilgen yapıyla anlatır: The cattle are moved. 'is', 'has', 'was' ve 'does' tekil biçimlerdir; ayrıca 'has moved' ya da 'does moved' edilgen anlam kurmaz. Bu isimler için 'a cattle' ya da 'cattles' biçimleri de yanlıştır.",
+     "l": 2
+    },
+    {
+     "q": "One of the most common mistakes that learners make ---- confusing 'economic' and 'economical'.",
+     "o": [
+      "are",
+      "were",
+      "have been",
+      "is",
+      "being"
+     ],
+     "a": 3,
+     "e": "'One of the + çoğul isim' öznesinde fiil 'one'a uyar ve tekil olur: One of the mistakes is ... Araya giren 'that learners make' sıfat cümlesi ve 'mistakes' çoğulu fiili etkilemez; YDS bu araya giren ögelerle sık tuzak kurar. 'are', 'were' ve 'have been' çoğul biçimlerdir; 'being' ise çekimli fiil olmadığı için cümle tamamlanmaz. Yöntem: özneyi bul, ara ögeleri parantez içine al.",
+     "l": 2
+    },
+    {
+     "q": "He has ---- excellent knowledge of Ottoman history, which made him the ideal guide for the tour.",
+     "o": [
+      "many",
+      "an",
+      "the many",
+      "few",
+      "several"
+     ],
+     "a": 1,
+     "e": "knowledge sayılamaz bir isimdir, ancak bir sıfatla nitelenip 'of' ile belirli bir alana bağlandığında 'a/an' alabilir: a good knowledge of French, an excellent knowledge of history. Burada 'excellent' sesli harfle başladığı için 'an' gelir. many, several ve few sayılabilen çoğul isim ister; 'the many' de çoğul gerektirir. Bu istisna (a knowledge of, a good education) ileri düzey bir ayrıntıdır.",
+     "l": 3
+    },
+    {
+     "q": "We had ---- time before the deadline, but luckily ---- colleagues offered to help, so we managed to finish.",
+     "o": [
+      "little / a few",
+      "few / a few",
+      "a little / few",
+      "little / a little",
+      "a few / little"
+     ],
+     "a": 0,
+     "e": "time sayılamaz, colleagues sayılabilen çoğuldur. İlk yarı sorunu anlatır (yetersiz zaman → olumsuz 'little'); 'but luckily' ise olumlu bir gelişme getirir (birkaç meslektaş → olumlu 'a few'). 'few time' sayılabilen belirleyiciyi sayılamazla kullanır; 'a little / few' anlamı tersine çevirir; 'a little colleagues' sayılamaz belirleyiciyi çoğul isimle kullanır; 'a few time' de aynı hatayı içerir.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'Not a single applicant met all the requirements for the position.'",
+     "o": [
+      "Only one applicant met all the requirements for the position.",
+      "None of the applicants met all the requirements for the position.",
+      "Few applicants failed to meet the requirements for the position.",
+      "All but one of the applicants met the requirements for the position.",
+      "Some of the applicants met none of the requirements for the position."
+     ],
+     "a": 1,
+     "e": "'Not a single applicant' = 'tek bir aday bile ... değil', yani hiçbir aday tüm koşulları karşılamadı; bu anlam 'None of the applicants' ile verilir. 'Only one applicant' bir adayın koşulları karşıladığını söyler. 'Few applicants failed' çoğunun başardığını anlatır. 'All but one' (biri hariç hepsi) anlamı tersine çevirir. Son seçenek bazı adayların hiçbir koşulu karşılamadığını söyler; bu farklı bir bilgidir.",
+     "l": 3
+    },
+    {
+     "q": "---- of households with access to high-speed internet ---- doubled over the past decade.",
+     "o": [
+      "A proportion / have",
+      "The number / have",
+      "A number / has",
+      "The amount / have",
+      "The proportion / has"
+     ],
+     "a": 4,
+     "e": "'The proportion of / The number of + çoğul isim' öznesinin çekirdeği tekil 'proportion/number'dır ve tekil fiil alır: The proportion of households has doubled. 'The number / have' fiil uyumunu bozar. 'A number of' 'birçok' anlamına gelir ve çoğul fiil ister; 'A number / has' bu yüzden yanlıştır. 'amount' sayılamaz isimler içindir (households sayılabilir). 'A proportion ... have' ise belirsiz bir orandan söz ettiği için 'iki katına çıktı' anlamını vermez.",
+     "l": 3
+    },
+    {
+     "q": "Microplastics have been found in ---- sample of seawater tested so far, which suggests that ---- part of the ocean is entirely free of them.",
+     "o": [
+      "all / any",
+      "each / none",
+      "some / every",
+      "every / no",
+      "every / none"
+     ],
+     "a": 3,
+     "e": "Boşluklardan sonra tekil sayılabilen isimler (sample, part) gelir. 'every sample' (her örnek) ile mikroplastiklerin yaygınlığı anlatılır; buradan 'okyanusun hiçbir bölümü tamamen temiz değildir' sonucu çıkar: 'no part'. 'all sample' tekil isimle kullanılamaz; 'none' zamirdir ve doğrudan isim almaz (none of the parts olmalıydı). 'some / every' anlam bakımından mantık zincirini kırar: her bölüm tamamen temizdir sonucu çıkmaz.",
+     "l": 3
+    },
+    {
+     "q": "Although a great deal of money has been invested in renewable energy, ----.",
+     "o": [
+      "a large number of power stations have switched to solar energy",
+      "there are much more wind farms than there used to be",
+      "only a small share of the country's electricity comes from renewable sources",
+      "plenty of citizens support the government's energy policy",
+      "the amount of solar panels installed has increased greatly"
+     ],
+     "a": 2,
+     "e": "'Although' bir zıtlık ister: büyük yatırıma rağmen sonuç beklenenin altındadır. Bu anlamı yalnız 'only a small share of the electricity' (elektriğin yalnızca küçük bir payı) verir. 'a large number of power stations have switched' ve 'plenty of citizens support' zıtlık değil, uyum anlatır. 'much more wind farms' sayılabilen çoğulla 'much' kullanır; 'the amount of solar panels' da sayılabilen isimle 'amount' kullanır, bu iki seçenek dil bilgisi bakımından da hatalıdır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following sentences contains an ERROR in the use of nouns or quantifiers?",
+     "o": [
+      "A number of passengers were injured in the accident.",
+      "Very little progress has been made since March.",
+      "The whole village turned out to welcome the team.",
+      "She gave me some good advices before the interview.",
+      "Both of my parents work in the health sector."
+     ],
+     "a": 3,
+     "e": "advice sayılamaz bir isimdir; çoğul eki almaz: some good advice ya da some good pieces of advice olmalıdır. Diğer cümleler doğrudur: 'A number of + çoğul isim' çoğul fiil alır (were injured); progress sayılamaz olduğu için 'very little progress has' doğrudur; 'the whole + tekil isim' (the whole village) kuralına uyar; 'both of my parents' çoğul fiil 'work' ile uyumludur.",
+     "l": 3
+    },
+    {
+     "q": "I'm afraid I have ---- friends in this city because I moved here only last month.",
+     "o": [
+      "little",
+      "few",
+      "a little",
+      "much",
+      "a great deal of"
+     ],
+     "a": 1,
+     "e": "friends sayılabilen çoğul bir isimdir; little, a little, much ve a great deal of yalnız sayılamaz isimlerle kullanıldığı için elenir. 'I'm afraid' (maalesef) ve 'only last month' ifadeleri bir yetersizlik, olumsuz bir durum anlatır; bu anlam 'few' (çok az, yok denecek kadar) ile verilir. Olumlu bir anlam olsaydı 'a few' (birkaç) gelirdi. Önce ismin türüne, sonra cümlenin olumlu ya da olumsuz tonuna bakılır.",
+     "l": 1
+    },
+    {
+     "q": "Please close ---- door when you leave; it's very cold in here.",
+     "o": [
+      "a",
+      "an",
+      "the",
+      "some",
+      "any"
+     ],
+     "a": 2,
+     "e": "Konuşanın ve dinleyenin hangi kapıdan söz edildiğini bildiği durumlarda isim belirlidir ve 'the' alır: odanın kapısı. 'a door' herhangi bir kapı anlamına gelir ve bu bağlamda anlamsızdır; 'an' ünsüzle başlayan 'door' ile kullanılamaz. 'some' ve 'any' tekil sayılabilen isimle bu anlamda kullanılmaz. Ortam tarafından belirlenen isimlerde (the window, the light, the kitchen) 'the' kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "How ---- does the course cost?",
+     "o": [
+      "many",
+      "few",
+      "lot",
+      "little of",
+      "much"
+     ],
+     "a": 4,
+     "e": "Fiyat sorulurken 'How much' kullanılır, çünkü para miktarı sayılamaz kabul edilir: How much does it cost? / How much is it? 'How many' sayılabilen çoğul isimlerin sayısını sorar (How many lessons?). 'How few' soru kalıbı değildir. 'lot' tek başına miktar belirleyicisi değildir; 'little of' ise soru kurmaz ve arkasından belirleyici ister. Bu, temel düzeyde en sık yapılan miktar hatalarından biridir.",
+     "l": 1
+    },
+    {
+     "q": "Both of my sisters ---- in Izmir.",
+     "o": [
+      "live",
+      "lives",
+      "is living",
+      "has lived",
+      "living"
+     ],
+     "a": 0,
+     "e": "'both' iki kişiyi birlikte anlatır ve her zaman çoğul fiil alır: Both of my sisters live in Izmir. 'lives', 'is living' ve 'has lived' tekil özneye göre çekimlenmiştir. 'living' çekimli fiil olmadığı için cümle tamamlanmaz. 'both of + belirleyici + çoğul isim' (both of my sisters) ya da 'both + çoğul isim' (both sisters) kalıpları kullanılır; ikiden fazlası için 'all' gelir.",
+     "l": 1
+    },
+    {
+     "q": "You can call me at ---- time; I'll be at home all day.",
+     "o": [
+      "some",
+      "every",
+      "any",
+      "no",
+      "few"
+     ],
+     "a": 2,
+     "e": "Olumlu cümlede 'any + tekil isim' 'herhangi bir, hangisi olursa' anlamı verir: Call me at any time (istediğin zaman ara). Bütün gün evde olacağını söylemesi bu anlamı destekler. 'some time' 'bir ara' anlamına gelir ve 'bütün gün evdeyim' ile vurgusu uyuşmaz. 'every time' 'her seferinde' demektir; 'no time' anlamı olumsuzlaştırır; 'few' çoğul isim ister (few times).",
+     "l": 1
+    },
+    {
+     "q": "A ---- of journalists gathered outside the court building, waiting for the verdict.",
+     "o": [
+      "flock",
+      "crowd",
+      "herd",
+      "piece",
+      "loaf"
+     ],
+     "a": 1,
+     "e": "Topluluk isimleri belirli varlık gruplarıyla kullanılır: a crowd of people/journalists (kalabalık), a flock of sheep/birds (sürü), a herd of cattle/elephants (sürü). İnsanlar için 'crowd' uygundur. 'flock' ve 'herd' hayvan sürüleri içindir; 'piece' sayılamaz isimleri birimlendirir (a piece of advice); 'loaf' ise yalnız ekmek için kullanılır. YDS kelime ve cloze sorularında bu eşleşmeler sık çıkar.",
+     "l": 1
+    },
+    {
+     "q": "There weren't ---- for everyone, so some guests had to stand.",
+     "o": [
+      "enough chairs",
+      "chairs enough",
+      "enough chair",
+      "enough of chairs",
+      "much chairs"
+     ],
+     "a": 0,
+     "e": "'enough' bir isimle kullanıldığında ismin ÖNÜNE gelir: enough chairs, enough money. Sıfatla kullanıldığında ise sıfatın ardına gelir (big enough). 'chairs enough' eski ve sınavda yanlış kabul edilen bir sıralamadır. 'enough chair' tekil isim kullanır; 'weren't' ise çoğul bir isim gerektirir. 'enough of' arkasından belirleyici ister (enough of the chairs); 'much chairs' sayılabilen isimle 'much' kullanır.",
+     "l": 1
+    },
+    {
+     "q": "Would you like ---- coffee? I've just made a fresh pot.",
+     "o": [
+      "any of",
+      "many",
+      "few",
+      "some",
+      "a few"
+     ],
+     "a": 3,
+     "e": "Teklif ve rica cümlelerinde, soru biçiminde olsa bile 'some' kullanılır, çünkü konuşan olumlu bir cevap bekler: Would you like some coffee? coffee burada sayılamaz bir isimdir. 'any of' arkasından belirleyici ister (any of the coffee) ve teklif anlamı vermez. 'many', 'few' ve 'a few' yalnız sayılabilen çoğul isimlerle kullanılır. some/any ayrımında cümlenin işlevi (teklif, rica) belirleyicidir.",
+     "l": 1
+    },
+    {
+     "q": "After ---- delay, the conference finally started at noon.",
+     "o": [
+      "a hour's",
+      "an hours'",
+      "an hours",
+      "a hours",
+      "an hour's"
+     ],
+     "a": 4,
+     "e": "Süre bildiren ifadeler iyelik ekiyle bir ismi niteleyebilir: an hour's delay (bir saatlik gecikme), two weeks' holiday. Tekil süre için 's, çoğul süre için s' kullanılır. 'hour' sözcüğünde h okunmadığı için sesli harf sesiyle başlar ve 'an' alır; 'a hour's' ve 'a hours' bu kuralı bozar. 'an hours'' ve 'an hours' tekil artikeli çoğul isimle kullanır. Aynı anlam 'a one-hour delay' ile de verilebilir.",
+     "l": 2
+    },
+    {
+     "q": "Many a student ---- struggled with this particular topic over the years.",
+     "o": [
+      "have",
+      "are",
+      "were",
+      "has",
+      "do"
+     ],
+     "a": 3,
+     "e": "'Many a + tekil isim' resmî ve edebi bir yapıdır; 'pek çok' anlamı taşısa da dil bilgisi bakımından tekildir ve tekil fiil alır: Many a student has struggled. 'over the years' süre ifadesi de present perfect (has struggled) ister. 'have' çoğul özneyle kullanılır ('Many students have struggled' doğru olurdu). 'are' ve 'were' be fiili olduğu için 'struggled' ile edilgen bir anlam kurar; 'do' ise V3 ile birleşmez.",
+     "l": 3
+    },
+    {
+     "q": "---- are known for drinking tea at almost any time of day, often with milk.",
+     "o": [
+      "The British",
+      "The Britishes",
+      "A British",
+      "British",
+      "The Britain"
+     ],
+     "a": 0,
+     "e": "-sh, -ch, -ss ile biten milliyet sıfatları (British, French, Irish, Swiss) bir halkın tamamını anlatırken 'the' alır ve çoğul eki almaz: The British, the French. Bu yapı 'the + sıfat' kuralının bir uzantısıdır ve çoğul fiil alır (are known). 'The Britishes' çoğul eki ekler; 'A British' tekil bir sıfatı kişi gibi kullanır; artikelsiz 'British' ise halkı genelleyemez; 'The Britain' ülke adıdır ve artikelle kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "I tried both keys on the ring, but ---- of them opened the back door, so I had to call a locksmith.",
+     "o": [
+      "none",
+      "either",
+      "neither",
+      "both",
+      "any"
+     ],
+     "a": 2,
+     "e": "İki öge (both keys) söz konusu olduğunda 'hiçbiri' anlamı 'neither' ile verilir; 'none' üç ya da daha çok öge için kullanılır. Çilingir çağırmak zorunda kalınması, anahtarlardan hiçbirinin kapıyı açmadığını gösterir. 'either' (ikisinden biri) ve 'both' (ikisi de) anlamı olumluya çevirir ve çilingir çağırma sonucuyla çelişir. 'any' olumlu cümlede bu anlamı vermez ve iki öge için uygun değildir.",
+     "l": 3
+    },
+    {
+     "q": "Either the students or their teacher ---- responsible for cleaning the laboratory after each session.",
+     "o": [
+      "are",
+      "is",
+      "were",
+      "have been",
+      "being"
+     ],
+     "a": 1,
+     "e": "'either ... or' ile bağlanan öznelerde fiil yakınındaki özneye uyar. Fiile en yakın özne 'their teacher' tekil olduğu için 'is' gelir. 'are' ve 'have been' çoğul biçimlerdir ve ancak sıra değişseydi (Either the teacher or the students are) doğru olurdu. 'were' hem çoğul hem de 'after each session' ile anlatılan genel duruma uymayan geçmiş zamandır. 'being' çekimli fiil değildir. Bu ayrıntı ileri düzey uyum sorularında çıkar.",
+     "l": 3
+    },
+    {
+     "q": "The ---- you drive, ---- fuel your car consumes.",
+     "o": [
+      "fast / the much",
+      "fastest / the most",
+      "faster / more",
+      "more fast / the many",
+      "faster / the more"
+     ],
+     "a": 4,
+     "e": "'The + karşılaştırma ..., the + karşılaştırma ...' kalıbı iki değişkenin birlikte değiştiğini anlatır: Ne kadar hızlı sürersen o kadar çok yakıt tüketir. İlk yarıda zarfın karşılaştırma biçimi (faster), ikinci yarıda 'the more + sayılamaz isim' (the more fuel) gelir. 'fast / the much' ve 'fastest / the most' karşılaştırma biçimi değildir; 'faster / more' ikinci 'the'yi atlar; 'more fast' tek heceli sözcükte yanlıştır ve 'many' sayılamaz fuel ile kullanılamaz.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Bu ülkedeki işsizlerin sayısı geçen yıldan bu yana neredeyse iki katına çıktı.'",
+     "o": [
+      "The number of unemployed people in this country has nearly doubled since last year.",
+      "A number of unemployed people in this country have nearly doubled since last year.",
+      "The number of the unemployeds in this country have nearly doubled since last year.",
+      "The amount of unemployed people in this country has nearly doubled for last year.",
+      "The unemployed in this country has nearly doubled its number since last year."
+     ],
+     "a": 0,
+     "e": "'… sayısı' = 'the number of + çoğul isim', fiil tekil (has doubled). 'bu yana' = since. 'A number of' 'birçok' anlamına gelir ve 'sayısı iki katına çıktı' anlamını vermez. 'unemployeds' yanlıştır, çünkü 'the + sıfat' çoğul eki almaz; ayrıca 'have' uyumu bozar. 'amount' sayılabilen isimle kullanılmaz ve 'for last year' süre bildirimi yanlıştır. Son seçenekte 'the unemployed' çoğul olduğu halde 'has' kullanılmıştır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'There was so little interest in the course that it had to be cancelled.'",
+     "o": [
+      "The course was cancelled even though a lot of people were interested in it.",
+      "The course had to be cancelled because hardly anyone was interested in it.",
+      "Few of the courses were cancelled because of the lack of interest.",
+      "Only a little interest was shown, but the course still went ahead.",
+      "Interest in the course was too great for it to be cancelled."
+     ],
+     "a": 1,
+     "e": "'so little interest that' = 'o kadar az ilgi vardı ki', yani ilgi yetersizliği iptale yol açtı. Bu anlam 'hardly anyone was interested' (neredeyse kimse ilgilenmedi) ve 'because' ile korunur. 'even though a lot of people were interested' ilgiyi çoğaltır ve neden-sonuç ilişkisini bozar. 'Few of the courses' birden çok kurstan söz eder. 'still went ahead' iptal bilgisini tersine çevirir; 'too great' ise ilgiyi büyütür.",
+     "l": 3
+    },
+    {
+     "q": "In many countries, ---- of the population now lives in cities, and ---- of urban residents is expected to rise further by 2050.",
+     "o": [
+      "the most / the number",
+      "many / the amount",
+      "much of / a number",
+      "most / the proportion",
+      "most / a proportion"
+     ],
+     "a": 3,
+     "e": "population topluluk ismi olarak 'most of the population lives' (tekil fiil) ile kullanılır; 'the most of' ise yanlıştır, çünkü 'most of' artikel almaz. İkinci boşlukta tekil fiil 'is expected' ve belirli bir oran anlatılır: 'the proportion of urban residents'. 'many of the population' sayılabilen çoğul ister; 'amount' sayılabilen residents ile kullanılmaz; 'a number ... is' uyumsuzdur; 'a proportion ... is expected to rise' belirsiz bir oranın artışından söz edemez.",
+     "l": 3
+    },
+    {
+     "q": "---- invention of ---- printing press made books available to a much wider audience.",
+     "o": [
+      "An / a",
+      "The / a",
+      "The / the",
+      "– / the",
+      "An / the"
+     ],
+     "a": 2,
+     "e": "invention 'of' ile belirlendiği için 'the' alır: the invention of ... Bir icadın türünü, sınıfını genel olarak anlatırken tekil sayılabilen isim 'the' ile kullanılır: the printing press, the telephone, the wheel (genel/türsel the). 'a printing press' tek, herhangi bir makineyi anlatır ve tarihî bir icattan söz eden cümleye uymaz. 'An invention' belirsizlik yaratır ve 'of' ile belirlenmiş tekil bir olayla çelişir; artikelsiz 'invention' ise tekil sayılabilen ismi açıkta bırakır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following sentences contains a subject–verb agreement ERROR?",
+     "o": [
+      "Neither of the two answers is correct.",
+      "The poor are often the hardest hit by inflation.",
+      "A great many people attended the ceremony.",
+      "Ten kilometres is too far to walk in this heat.",
+      "Each of the two sisters have their own bedroom."
+     ],
+     "a": 4,
+     "e": "'Each of the + çoğul isim' öznesi tekil fiil alır: Each of the two sisters has her (ya da their) own bedroom. 'have' bu yüzden hatalıdır. Diğerleri doğrudur: 'Neither of the + çoğul' tekil fiil alır (is); 'the poor' bir grubu anlatır ve çoğul fiil alır (are); 'a great many + çoğul isim' doğru bir kalıptır; mesafe, süre ve para tutarları tek bir birim gibi düşünüldüğünden 'Ten kilometres is' doğrudur.",
+     "l": 3
+    },
+    {
+     "q": "----, so the researchers could draw only tentative conclusions.",
+     "o": [
+      "A great deal of reliable data was available",
+      "Very little reliable data was available",
+      "Plenty of reliable data was collected",
+      "A large number of reliable data were available",
+      "Quite a lot of reliable evidence had been gathered"
+     ],
+     "a": 1,
+     "e": "Sonuç cümlesi (yalnızca geçici, kesin olmayan sonuçlara varılabildi) yetersiz bir neden ister; bu anlamı 'Very little reliable data' (çok az güvenilir veri) verir. 'A great deal of', 'Plenty of' ve 'Quite a lot of' bol miktar anlatır ve 'so' ile kurulan neden-sonuç ilişkisini bozar. 'A large number of data' ise akademik İngilizcede sayılamaz olarak kullanılan 'data' ile sayılabilen belirleyiciyi birleştirir ve anlam olarak da uyumsuzdur.",
+     "l": 3
+    },
+    {
+     "q": "The twins have ---- won scholarships to study abroad.",
+     "o": [
+      "both",
+      "all",
+      "either",
+      "neither",
+      "every"
+     ],
+     "a": 0,
+     "e": "both, all ve each özneden sonra, yardımcı fiil ile ana fiil arasında da kullanılabilir: They have both won. İkizler iki kişi olduğu için 'both' gelir; 'all' üç ve daha fazlası içindir. 'either' bu konumda kullanılmaz ve 'ikisinden biri' anlamı verir. 'neither' fiili olumsuzlaştırır ve 'have neither won' biçiminde kullanılamaz. 'every' bir belirleyicidir; arkasından tekil isim gelmesi gerekir.",
+     "l": 3
     }
    ]
   },
@@ -1134,6 +2005,877 @@
      "a": 2,
      "e": "'It is said that there is ...' cümlesinin kişisel karşılığı 'There is said to be ...' biçimindedir; there yapısı mastarda 'to be' ile korunur. being ve be çekimsiz biçimleri bu kalıpta kullanılmaz; 'to have' varlık değil sahiplik anlatır; 'that is' ise 'is said' sonrası kalıbı bozar (It is said that ... olmalıydı).",
      "l": 3
+    },
+    {
+     "q": "Between you and ----, I don't think the new plan will work.",
+     "o": [
+      "I",
+      "myself",
+      "mine",
+      "me",
+      "my"
+     ],
+     "a": 3,
+     "e": "'between' bir edattır (preposition) ve edattan sonra gelen zamirler nesne biçiminde olur: between you and me, for him and me. 'Between you and I' anadili İngilizce olanlarda bile görülen ama sınavda yanlış kabul edilen bir aşırı düzeltmedir. 'myself' dönüşlüdür ve özne 'I' olmadan burada kullanılamaz; 'mine' iyelik zamiri, 'my' ise iyelik sıfatıdır ve arkasından isim ister.",
+     "l": 1
+    },
+    {
+     "q": "Is this pen ----? I found it under your desk.",
+     "o": [
+      "yours",
+      "your",
+      "your's",
+      "you",
+      "yourself"
+     ],
+     "a": 0,
+     "e": "Cümlede isim tekrarlanmadığı için ismin yerini tutan iyelik zamiri gerekir: Is this pen yours? (Bu kalem senin mi?). 'your' iyelik sıfatıdır ve arkasından isim ister (your pen). İyelik zamirleri kesme işareti almaz; 'your's' yanlıştır (aynı şekilde her's, their's da hatalıdır). 'you' özne/nesne zamiridir, 'yourself' ise dönüşlüdür; ikisi de sahiplik bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "---- coat is this? Someone left it on the chair after the meeting.",
+     "o": [
+      "Who's",
+      "Whose",
+      "Who",
+      "Whom",
+      "Which's"
+     ],
+     "a": 1,
+     "e": "Sahibi sorulan bir nesne için 'Whose + isim' kullanılır: Whose coat is this? (Bu kimin paltosu?). 'Who's' 'who is / who has' kısaltmasıdır ve 'Who's coat' anlamsızdır; its/it's ayrımındaki tuzağın bir benzeridir. 'Who' ve 'Whom' sahiplik bildirmez ve isimden önce sıfat gibi kullanılmaz. 'Which's' diye bir biçim yoktur. Sesçe aynı olan whose/who's sınavda sık karıştırılır.",
+     "l": 1
+    },
+    {
+     "q": "Sarah is a close friend of ----; we have known each other since primary school.",
+     "o": [
+      "me",
+      "my",
+      "I",
+      "myself",
+      "mine"
+     ],
+     "a": 4,
+     "e": "'a friend of + iyelik zamiri' kalıbı 'arkadaşlarımdan biri' anlamı verir: a friend of mine, a colleague of hers. Burada 'of' sonrası iyelik zamiri (mine) gelir; buna 'çift iyelik' denir. 'a friend of me' Türkçeden aktarma sık bir hatadır. 'my' arkasından isim ister (my friend); 'I' özne zamiridir; 'myself' ise dönüşlüdür ve sahiplik bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "Please, everyone, help ---- to some cake and drinks.",
+     "o": [
+      "your",
+      "yours",
+      "yourselves",
+      "themselves",
+      "yourselfs"
+     ],
+     "a": 2,
+     "e": "'help oneself (to something)' = 'kendi kendine servis yapmak, buyurun almak' anlamında kalıplaşmış dönüşlü bir yapıdır. 'everyone' ile birden çok kişiye seslenildiği için çoğul 'yourselves' gerekir. -self sözcüğünün çoğulu -selves'tir; 'yourselfs' yanlıştır. 'themselves' üçüncü kişidir ve doğrudan seslenilen kişilere uymaz; 'your' ve 'yours' dönüşlü anlam vermez.",
+     "l": 1
+    },
+    {
+     "q": "These are my keys, and those are ----.",
+     "o": [
+      "him",
+      "his",
+      "he",
+      "he's",
+      "himself"
+     ],
+     "a": 1,
+     "e": "İsim (keys) tekrarlanmadığı için ismin yerini tutan iyelik zamiri gerekir. 'his' hem iyelik sıfatı (his keys) hem de iyelik zamiri (those are his) olarak aynı biçimde kullanılır. 'him' nesne, 'he' özne zamiridir; 'he's' ise 'he is / he has' kısaltmasıdır. 'himself' dönüşlüdür ve sahiplik bildirmez. Cümledeki 'my keys / his' paralelliği de cevabı destekler.",
+     "l": 1
+    },
+    {
+     "q": "---- was a lot of traffic on the way home, so we arrived late.",
+     "o": [
+      "It",
+      "This",
+      "There",
+      "Its",
+      "They"
+     ],
+     "a": 2,
+     "e": "Bir şeyin var olduğunu ya da bulunduğunu söylerken 'there + be' kullanılır: There was a lot of traffic (çok trafik vardı). Türkçedeki 'vardı' ifadesi İngilizcede 'It was' ya da 'It had' ile karşılanmaz; bu çok yaygın bir aktarma hatasıdır. 'This' ve 'They' belirli bir şeye gönderme yapar; 'Its' iyelik sıfatıdır ve özne olamaz. Hava ve zaman dışında 'var' anlamı için there kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Look at those birds! ---- are building a nest on our roof.",
+     "o": [
+      "Them",
+      "Their",
+      "There",
+      "Theirs",
+      "They"
+     ],
+     "a": 4,
+     "e": "Cümlede yüklem 'are building' olduğuna göre boşluğa özne gerekir; 'those birds' çoğul olduğundan özne zamiri 'They' gelir. 'Them' nesne zamiridir ve özne konumunda kullanılamaz. 'Their' iyelik sıfatıdır ve isim ister. 'There' sesçe 'their' ile aynıdır ama yer ya da varlık bildirir; 'There are building' anlamsızdır. 'Theirs' ise iyelik zamiridir.",
+     "l": 1
+    },
+    {
+     "q": "Everybody in the class ---- the answer to that question.",
+     "o": [
+      "know",
+      "are knowing",
+      "have known",
+      "knows",
+      "knowing"
+     ],
+     "a": 3,
+     "e": "everybody, everyone, someone, nobody, anything gibi belgisiz zamirler anlam olarak bir grubu kapsasa da dil bilgisi bakımından tekildir ve tekil fiil alır: Everybody knows. 'know' ve 'have known' çoğul özneye göre çekimlenmiştir. 'know' durum fiilidir ve genellikle sürerli biçimde kullanılmaz; 'are knowing' bu yüzden de yanlıştır. 'knowing' çekimli fiil değildir.",
+     "l": 1
+    },
+    {
+     "q": "I don't really like this shirt. Can I try ---- one?",
+     "o": [
+      "another",
+      "other",
+      "others",
+      "the others",
+      "an other"
+     ],
+     "a": 0,
+     "e": "'another' = 'başka bir', tekil sayılabilen isim ya da 'one' ile kullanılır: another one, another shirt. 'other' tekil isimle tek başına kullanılmaz (the other one ya da other shirts olur). 'others' ve 'the others' zamirdir, arkasından isim ya da 'one' gelmez. 'an other' iki sözcük olarak yazılmaz; doğru yazım bitişik 'another'dır.",
+     "l": 1
+    },
+    {
+     "q": "Students should never leave ---- bags unattended in the library.",
+     "o": [
+      "there",
+      "they're",
+      "them",
+      "their",
+      "theirs"
+     ],
+     "a": 3,
+     "e": "İsimden (bags) önce sahiplik bildiren iyelik sıfatı gelir; 'students' çoğul olduğu için 'their bags' doğrudur. 'there' ve 'they're' (they are) sesçe 'their' ile aynıdır ama anlamları farklıdır; yazılı sınavda bu üçlü sık karıştırılır. 'them' nesne zamiridir ve isimden önce sıfat gibi kullanılamaz. 'theirs' iyelik zamiridir; isimden önce değil, ismin yerine kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "---- used to be a small cinema on this corner, but it was demolished years ago.",
+     "o": [
+      "There",
+      "It",
+      "This",
+      "Here",
+      "That"
+     ],
+     "a": 0,
+     "e": "'There used to be' = 'eskiden ... vardı'; geçmişte var olan ama artık olmayan bir şeyi anlatır. 'there + be' yapısı modal ve yarı-modal fiillerle de kullanılır: there must be, there might be, there used to be. 'It used to be' belirli bir şeyi niteler (It used to be a cinema = Burası eskiden sinemaydı) ve 'a small cinema on this corner' yapısıyla uyuşmaz. 'Here used to be' yanlıştır; 'This/That' ise yine varlık bildirmez.",
+     "l": 1
+    },
+    {
+     "q": "---- must be some mistake; I definitely ordered the vegetarian menu.",
+     "o": [
+      "It",
+      "There",
+      "This",
+      "Its",
+      "They"
+     ],
+     "a": 1,
+     "e": "'There must be' = 'bir ... olmalı' (güçlü çıkarım + varlık). Konuşan, sipariş sırasında bir hata olduğunu düşünmektedir; bu 'bir hata var olmalı' anlamı there ile kurulur. 'It must be some mistake' sınav İngilizcesinde varlık değil tanım anlatır ve önceden anılmış bir şeye gönderme gerektirir. 'This' ve 'They' belirli bir göndergeye işaret eder; 'Its' iyelik sıfatıdır ve özne olamaz.",
+     "l": 1
+    },
+    {
+     "q": "I've looked everywhere, but I can't find my glasses ----.",
+     "o": [
+      "nowhere",
+      "somewhere",
+      "everywhere",
+      "no place",
+      "anywhere"
+     ],
+     "a": 4,
+     "e": "Olumsuz cümlelerde (can't find) belgisiz sözcüklerin 'any-' biçimi kullanılır: anywhere, anything, anybody. 'nowhere' ve 'no place' zaten olumsuzdur; 'can't' ile birlikte çift olumsuzluk oluşturur ve standart İngilizcede yanlıştır. 'somewhere' olumlu cümlelerde ve tekliflerde kullanılır. 'everywhere' ise 'her yerde bulamıyorum' gibi anlamsız bir sonuç verir ve cümlenin başındaki 'everywhere' ile çakışır.",
+     "l": 1
+    },
+    {
+     "q": "Each of us ---- a different opinion on the matter, so the discussion took hours.",
+     "o": [
+      "have",
+      "are having",
+      "has",
+      "were",
+      "having"
+     ],
+     "a": 2,
+     "e": "'Each of + çoğul zamir/isim' öznesinde fiil 'each'e uyar ve tekil olur: Each of us has. Araya giren 'us' fiili çoğul yapmaz; YDS bu ara ögelerle sık tuzak kurar. 'have' çoğul özneyle kullanılır; 'have an opinion' durum bildirdiği için 'are having' de uygun değildir. 'were' hem çoğul hem de 'a different opinion' ile be fiili olarak anlamsızdır; 'having' çekimli fiil değildir.",
+     "l": 1
+    },
+    {
+     "q": "I invited five friends to the party, but ---- of them could come.",
+     "o": [
+      "neither",
+      "none",
+      "no",
+      "nobody",
+      "any"
+     ],
+     "a": 1,
+     "e": "Üç ya da daha fazla kişiden oluşan bir grup için 'hiçbiri' anlamı 'none of them' ile verilir. 'neither of them' yalnız iki kişi için kullanılır; burada beş arkadaş vardır. 'no' bir isimle kullanılır, 'of' almaz (no friends). 'nobody of them' yanlış bir yapıdır. 'any of them could come' olumlu cümlede 'herhangi biri' anlamına gelir ve 'but' ile kurulan karşıtlığı bozar.",
+     "l": 1
+    },
+    {
+     "q": "Did someone help you, or did you paint the whole room ----?",
+     "o": [
+      "yourself",
+      "you",
+      "by you",
+      "your own",
+      "yours"
+     ],
+     "a": 0,
+     "e": "Dönüşlü zamir vurgu için de kullanılır: 'did you paint it yourself?' = 'kendin mi boyadın?' (başkasının yardımı olmadan). Burada 'someone help you' ile karşıtlık kurulduğu için vurgulayıcı dönüşlü zamir gerekir. 'you' ve 'by you' bu anlamı vermez; 'by you' edilgen yapıya özgüdür. 'your own' arkasından isim ister (your own room) ya da 'on your own' kalıbında kullanılır; 'yours' iyelik zamiridir.",
+     "l": 1
+    },
+    {
+     "q": "The music next door was too loud, so I asked them to turn ----.",
+     "o": [
+      "down it",
+      "down",
+      "it off down",
+      "it down",
+      "down them"
+     ],
+     "a": 3,
+     "e": "Ayrılabilen deyimsel fiillerde (turn down, switch off, pick up) nesne bir zamirse mutlaka fiil ile edat arasına girer: turn it down, pick them up. 'turn down it' zamirle yanlıştır (isimle 'turn down the music' doğru olurdu). 'down' tek başına nesneyi atlar; 'it off down' iki edatı birleştirir; 'down them' hem sıralama hatası içerir hem de tekil 'music' yerine çoğul zamir kullanır.",
+     "l": 1
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Burada yeterli park yeri yok.'",
+     "o": [
+      "It hasn't enough parking space here.",
+      "Here hasn't got enough parking space.",
+      "It isn't enough parking space here.",
+      "There aren't enough parking space here.",
+      "There isn't enough parking space here."
+     ],
+     "a": 4,
+     "e": "Türkçe 'var/yok' İngilizcede 'there is/are (not)' ile karşılanır; parking space burada sayılamaz bir isimdir, bu yüzden tekil 'There isn't' gelir. 'It hasn't' ve 'Here hasn't got' Türkçe yapıyı sözcük sözcük aktarır; yer ya da 'it' bir şeye sahip olmaz. 'It isn't enough parking space' anlamı 'yeterli park yeri değil' gibi tanımlamaya çevirir. 'There aren't' çoğul fiili sayılamaz isimle kullanır.",
+     "l": 1
+    },
+    {
+     "q": "A: Shall we take your car or mine to the airport?\nB: ----",
+     "o": [
+      "Let's take my; your is almost out of fuel.",
+      "Let's take mine; your's is almost out of fuel.",
+      "Let's take mine; yours is almost out of fuel.",
+      "Let's take my one; yours car is almost out of fuel.",
+      "Let's take myself; yours is almost out of fuel."
+     ],
+     "a": 2,
+     "e": "Diyalog tamamlama sorularında hem anlam hem dil bilgisi uyumu aranır. İsim (car) tekrarlanmadığı için iyelik zamirleri kullanılır: mine (benimki), yours (seninki). 'my' ve 'your' arkasından isim ister. 'your's' kesme işareti nedeniyle yanlıştır. 'my one' konuşma dilinde duyulsa da sınavda kabul edilmez ve 'yours car' iyelik zamirinden sonra isim kullanır. 'take myself' dönüşlü zamirle anlamsız bir cümle kurar.",
+     "l": 1
+    },
+    {
+     "q": "Come in, sit down and make ---- at home!",
+     "o": [
+      "you",
+      "your",
+      "yours",
+      "yourself",
+      "your own"
+     ],
+     "a": 3,
+     "e": "'make oneself at home' = 'evindeymiş gibi rahat ol' anlamında kalıplaşmış dönüşlü bir ifadedir; tek bir kişiye seslenildiğinde 'make yourself at home' olur. 'make you at home' nesne zamiriyle kalıbı bozar. 'your' ve 'your own' arkasından isim ister; 'yours' iyelik zamiridir. enjoy yourself, help yourself, behave yourself da aynı türden, dönüşlü zamir isteyen kalıplardır.",
+     "l": 1
+    },
+    {
+     "q": "She closed the door behind ---- and sat down at her desk.",
+     "o": [
+      "herself",
+      "she",
+      "hers",
+      "her own",
+      "her"
+     ],
+     "a": 4,
+     "e": "Yer bildiren edatlardan (behind, in front of, near, next to, with) sonra, özne ile aynı kişi kastedilse bile genellikle nesne zamiri kullanılır: She closed the door behind her. He put the bag next to him. Dönüşlü zamir burada fazlalıktır ve Türkçe 'arkasından/kendi arkasından' çevirisinden kaynaklanan bir hatadır. 'she' özne zamiridir; 'hers' ve 'her own' ise sahiplik bildirir.",
+     "l": 2
+    },
+    {
+     "q": "My parents prefer to have their tea without sugar, but I like ---- with two spoonfuls.",
+     "o": [
+      "my",
+      "me",
+      "mine",
+      "myself",
+      "my one"
+     ],
+     "a": 2,
+     "e": "İsim (tea) tekrarlanmadan 'benimkini' demek için iyelik zamiri 'mine' kullanılır. 'my' arkasından isim ister (my tea). 'me' nesne zamiridir ve 'I like me with two spoonfuls' anlamsız bir cümle kurar. 'myself' dönüşlüdür. Ayrıca tea sayılamaz bir isim olduğundan 'one' ile tekrar edilemez; 'my one' bu yüzden de yanlıştır. one/ones yalnız sayılabilen isimlerin yerini tutar.",
+     "l": 2
+    },
+    {
+     "q": "The two companies have agreed to share technology with ---- for the next five years.",
+     "o": [
+      "themselves",
+      "each other",
+      "them",
+      "theirselves",
+      "each others"
+     ],
+     "a": 1,
+     "e": "İki şirketin birbirine teknoloji aktarması karşılıklı bir eylemdir ve 'each other' (birbiri) ile anlatılır. 'themselves' her şirketin kendi kendine paylaşması gibi anlamsız bir sonuç verir. 'them' özneyle aynı varlıkları gösterdiği için belirsizdir ve 'üçüncü bir grup' anlamı çağrıştırır. 'theirselves' standart İngilizcede yoktur. 'each others' yanlış bir çoğuldur; iyelik biçimi 'each other's' olur.",
+     "l": 2
+    },
+    {
+     "q": "Only three of the guests arrived on time; ---- were stuck in traffic for hours.",
+     "o": [
+      "the others",
+      "other",
+      "another",
+      "the other",
+      "each other"
+     ],
+     "a": 0,
+     "e": "Belirli bir grubun bir bölümü anıldıktan sonra 'geri kalanların hepsi' anlamı 'the others' ile verilir: Three arrived; the others (the rest) were stuck. 'other' tek başına zamir olarak kullanılmaz, arkasından isim ister. 'another' ve 'the other' tekildir; 'were' çoğul fiiliyle uyuşmaz ve 'the other' ikiden kalan tek bir ögeyi anlatır. 'each other' karşılıklılık bildirir ve özne konumunda kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "This exercise is much easier than ---- we did yesterday.",
+     "o": [
+      "one",
+      "the ones",
+      "it",
+      "this",
+      "the one"
+     ],
+     "a": 4,
+     "e": "Daha önce anılan tekil sayılabilen bir ismin (exercise) tekrarını önlemek için 'one' kullanılır; ardından gelen 'we did yesterday' onu belirlediği için 'the one' olur. Belirleyici olmadan 'one we did' yanlıştır. 'the ones' çoğuldur ve tekil 'exercise' ile uyuşmaz. 'it' aynı alıştırmayı gösterir; oysa iki ayrı alıştırma karşılaştırılmaktadır. 'this' de arkasından yan cümle alarak bu göndermeyi kuramaz.",
+     "l": 2
+    },
+    {
+     "q": "---- who wish to attend the workshop should register by Friday.",
+     "o": [
+      "They",
+      "Those",
+      "Them",
+      "These",
+      "That"
+     ],
+     "a": 1,
+     "e": "'Those who' = 'şu kişiler ki, ... olanlar' anlamında, arkasından gelen sıfat cümlesiyle belirlenen genel bir insan grubunu gösterir: Those who wish to attend ... 'They who' eski ve edebî bir kullanımdır, sınavda yanlış kabul edilir. 'Them' nesne zamiridir ve özne olamaz. 'These who' kalıplaşmamış bir yapıdır. 'That' tekildir ve 'wish' çoğul fiiliyle uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Of the two proposals, the ---- was rejected because it was too expensive, while the latter was approved.",
+     "o": [
+      "formerly",
+      "latest",
+      "former",
+      "before",
+      "formal"
+     ],
+     "a": 2,
+     "e": "Daha önce anılan iki ögeden birincisi 'the former', ikincisi 'the latter' ile gösterilir; cümlede 'the latter' geçtiği için diğer yarıda 'the former' gerekir. 'formerly' bir zarftır ve 'eskiden' anlamına gelir. 'latest' (en son, en yeni) bir zaman sıfatıdır. 'before' edat/zarftır ve 'the' ile isim gibi kullanılmaz. 'formal' (resmî) ise sesçe benzeyen bir çeldiricidir.",
+     "l": 2
+    },
+    {
+     "q": "---- I find most surprising is how quickly the city has recovered from the earthquake.",
+     "o": [
+      "It",
+      "That",
+      "Which",
+      "What",
+      "There"
+     ],
+     "a": 3,
+     "e": "'What ... is ...' yapısı (pseudo-cleft) bir bilgiyi vurgulamak için kullanılır: What I find most surprising is ... (Beni en çok şaşırtan şey ...). Burada 'What' = 'the thing that' anlamındadır ve cümlenin öznesini oluşturur. 'It I find' ve 'There I find' dil bilgisi bakımından yanlıştır. 'That' ve 'Which' baştaki öznel yan cümleyi bu anlamla kuramaz; 'which' önünde bir isim ister.",
+     "l": 2
+    },
+    {
+     "q": "---- is no point in arguing about it; the decision has already been made.",
+     "o": [
+      "There",
+      "It",
+      "This",
+      "That",
+      "What"
+     ],
+     "a": 0,
+     "e": "'There is no point (in) + V-ing' = '... yapmanın anlamı yok' kalıplaşmış bir yapıdır. Benzer anlam 'It is no use + V-ing' ve 'It is pointless to V' ile de verilebilir; ancak 'point' sözcüğüyle kalıp 'There' ile kurulur. 'It is no point' yaygın bir karışıklıktır. 'This' ve 'That' belirli bir şeye işaret eder; 'What is no point' bir soru ya da yan cümle olur, bildirim cümlesi kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "The new software has made ---- possible for teachers to track each student's progress in real time.",
+     "o": [
+      "that",
+      "this",
+      "there",
+      "them",
+      "it"
+     ],
+     "a": 4,
+     "e": "make/find/consider + it + sıfat + to V yapısında 'it' ertelenmiş nesnedir; asıl nesne arkadan gelen to-infinitive öbeğidir (to track each student's progress). 'made possible for teachers to track' biçimi ise bu ertelenmiş nesne olmadan yanlıştır. 'that', 'this' ve 'there' bu göreve giremez; 'them' ise çoğuldur ve ileriye işaret etmez. Bu yapı YDS cümle tamamlama ve cloze sorularında sık çıkar.",
+     "l": 2
+    },
+    {
+     "q": "It was in 1923 ---- the Republic of Türkiye was proclaimed.",
+     "o": [
+      "which",
+      "that",
+      "what",
+      "where",
+      "it"
+     ],
+     "a": 1,
+     "e": "Vurgulu (cleft) yapı 'It + be + vurgulanan öge + that ...' biçimindedir: It was in 1923 that the Republic was proclaimed (Cumhuriyetin ilan edildiği yıl 1923'tü). Vurgulanan öge bir zaman ifadesi olsa da standart bağlaç 'that'tir. 'which' önünde bir isim gerektirir; 'what' bu kalıpta kullanılmaz; 'where' yer bildirir ve tarihle uyuşmaz; 'it' ise cümleyi bağlayamaz.",
+     "l": 2
+    },
+    {
+     "q": "Read the text: 'Honeybees communicate the location of food through a so-called waggle dance. By varying its duration and angle, they tell other workers how far and in which direction to fly.' In the text, 'its' refers to ----.",
+     "o": [
+      "the food",
+      "the location",
+      "the honeybees",
+      "the waggle dance",
+      "the direction"
+     ],
+     "a": 3,
+     "e": "Zamir göndermesi sorularında önce sayı (tekil/çoğul), sonra anlam uyumu kontrol edilir. 'its' tekildir; bu yüzden çoğul 'honeybees' elenir. Süresi (duration) ve açısı (angle) değiştirilebilen şey dansın kendisidir: 'its' = the waggle dance. Yiyeceğin ya da konumun bir 'açısı ve süresi' olmaz; 'direction' ise aynı cümlede daha sonra geçer ve zamirin göndergesi olamaz. Paragraf sorularında bu çözümleme hızla yapılmalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Bu konuda kimseye bir şey söylemedim.'",
+     "o": [
+      "I haven't said anything to anyone about this.",
+      "I haven't said nothing to nobody about this.",
+      "I have said anything to nobody about this.",
+      "I haven't said something to anyone about this.",
+      "I haven't said anything to no one about this."
+     ],
+     "a": 0,
+     "e": "Türkçede 'kimseye bir şey söylemedim' yapısında olumsuzluk birden çok sözcükle verilir; İngilizcede ise bir cümlede tek olumsuz öge bulunur: haven't + anything + anyone. 'nothing to nobody' ve 'anything to no one' çift olumsuzluk oluşturur. 'have said anything' olumlu cümlede any- kullanır. 'haven't said something' olumsuz cümlede some- kullanır ve 'belirli bir şeyi söylemedim' anlamına kayar.",
+     "l": 2
+    },
+    {
+     "q": "This isn't my umbrella; it must be ----.",
+     "o": [
+      "someone's else",
+      "else someone's",
+      "someone else's",
+      "someone else",
+      "somebody's elses"
+     ],
+     "a": 2,
+     "e": "'else' belgisiz zamirlerden sonra gelir (someone else = başka biri) ve iyelik eki öbeğin sonuna eklenir: someone else's (başka birinin). 'someone's else' ve 'else someone's' sıralama hatasıdır. 'someone else' iyelik bildirmez; 'şemsiye başka biri olmalı' gibi anlamsız bir sonuç verir. 'somebody's elses' iki ayrı yere ek koyar ve var olmayan bir biçimdir.",
+     "l": 2
+    },
+    {
+     "q": "---- should always read the terms and conditions carefully before signing a contract.",
+     "o": [
+      "It",
+      "One",
+      "There",
+      "Ones",
+      "Oneself"
+     ],
+     "a": 1,
+     "e": "'One' resmî İngilizcede 'insan, kişi' anlamında genel özne olarak kullanılır: One should always ... (İnsan her zaman ... meli). Gündelik dilde bunun yerine 'you' kullanılır. 'It should read' ve 'There should read' öznesiz kalır ve anlamsızdır. 'Ones' çoğul 'one'dır ve genel insan anlamı vermez; 'Oneself' dönüşlüdür ve özne konumunda kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "The company cut its prices by 30 per cent. ---- led to a sharp increase in sales within a month.",
+     "o": [
+      "These",
+      "Those",
+      "There",
+      "It's",
+      "This"
+     ],
+     "a": 4,
+     "e": "'This' önceki cümlenin bütününe (fiyatların indirilmesi olayına) gönderme yapabilir; akademik metinlerde ve paragraf sorularında çok sık kullanılan bir bağlama aracıdır. 'These' ve 'Those' çoğuldur; önceki cümlede çoğul bir olay yoktur ve fiil 'led' ile tekil bir neden anlatılmaktadır. 'There led' anlamsızdır. 'It's' (it is/has) ise 'led' fiiliyle birleşemez.",
+     "l": 2
+    },
+    {
+     "q": "My grandmother is 85, but she still lives on ---- in a small village.",
+     "o": [
+      "herself",
+      "own",
+      "her own",
+      "hers own",
+      "her"
+     ],
+     "a": 2,
+     "e": "'on one's own' = 'tek başına, yalnız' anlamında kalıplaşmış bir ifadedir ve iyelik sıfatı + own biçimindedir: on her own, on my own. Aynı anlam 'by herself' ile de verilebilir, ancak 'on herself' yanlıştır. 'on own' iyelik sıfatını atlar; 'hers own' iyelik zamirini sıfat gibi kullanır. 'on her' ise 'onun üzerinde' anlamına gelir ve cümleyi anlamsızlaştırır.",
+     "l": 2
+    },
+    {
+     "q": "If a customer is not satisfied with the product, ---- can return it within 30 days for a full refund.",
+     "o": [
+      "it",
+      "them",
+      "their",
+      "they",
+      "one's"
+     ],
+     "a": 3,
+     "e": "Cinsiyeti belirtilmemiş tekil bir kişiye (a customer, someone, a student) güncel ve akademik İngilizcede 'they/their/them' ile gönderme yapılır (tekil they). Özne konumunda olduğu için 'they' gelir. 'it' insanlar için kullanılmaz. 'them' nesne, 'their' iyelik sıfatıdır ve özne olamaz. 'one's' iyelik bildirir ve fiilden önce özne olamaz.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following sentences contains an error in the use of possessive forms?",
+     "o": [
+      "The committee published it's final report yesterday.",
+      "The decision is theirs, not ours.",
+      "Whose idea was it to start so early?",
+      "The cat licked its paws after eating.",
+      "That car is my brother's, not mine."
+     ],
+     "a": 0,
+     "e": "'it's' = 'it is' ya da 'it has' kısaltmasıdır; sahiplik bildiren iyelik sıfatı ise kesme işaretsiz 'its'tir: The committee published its final report. Diğer cümleler doğrudur: 'theirs' ve 'ours' iyelik zamiridir ve kesme işareti almaz; 'Whose idea' sahiplik sorar; 'its paws' doğru iyelik sıfatıdır; 'my brother's' isimde iyelik ekidir, 'mine' iyelik zamiridir.",
+     "l": 2
+    },
+    {
+     "q": "My sister is two years older than ----, but people often think we are twins.",
+     "o": [
+      "me am",
+      "myself",
+      "mine",
+      "I am",
+      "my"
+     ],
+     "a": 3,
+     "e": "Karşılaştırmada 'than'dan sonra özne + yardımcı fiil kullanmak resmî ve her zaman doğru olan biçimdir: older than I am. Gündelik dilde 'than me' de duyulur, ancak 'me am' biçimi nesne zamirini yardımcı fiille kullandığı için yanlıştır. 'myself' burada gereksiz bir dönüşlü zamirdir. 'mine' ve 'my' iyelik bildirir; kişinin yaşı değil kendisi karşılaştırılmaktadır.",
+     "l": 2
+    },
+    {
+     "q": "---- is high time the company updated its website; it looks as if it was designed twenty years ago.",
+     "o": [
+      "It",
+      "There",
+      "This",
+      "That",
+      "What"
+     ],
+     "a": 0,
+     "e": "'It is (high/about) time + özne + V2' kalıbı 'artık ... zamanı geldi (hatta geçti)' anlamı verir; fiil geçmiş zaman biçiminde olsa da anlam şimdiki/gelecek zamandır (updated). Kalıbın öznesi boş 'it'tir. 'There is high time' yaygın bir karışıklıktır ve yanlıştır. 'This', 'That' ve 'What' bu kalıplaşmış yapıda kullanılmaz. Benzer bir yapı 'It is time to V' biçimidir.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Bu sorunu kendi başımıza çözmeye karar verdik.'",
+     "o": [
+      "We decided to solve this problem by ourself.",
+      "We decided to solve this problem on our own.",
+      "We decided to solve this problem with our own.",
+      "We decided to solve this problem each other.",
+      "We decided ourselves solving this problem."
+     ],
+     "a": 1,
+     "e": "'kendi başımıza' = 'on our own' ya da 'by ourselves' (yardım almadan). 'ourself' biçimi çoğul 'we' ile kullanılmaz; doğrusu 'ourselves'tır. 'with our own' kalıplaşmış bir ifade değildir ve eksik kalır. 'each other' karşılıklılık bildirir ve 'birbirimizi çözmek' gibi anlamsız bir cümle kurar. Son seçenek 'decide' fiilini to-infinitive yerine -ing ile kullanır ve dönüşlü zamiri yanlış yere koyar.",
+     "l": 2
+    },
+    {
+     "q": "Some bird species adapt quickly to urban environments. ----, however, disappear as soon as their natural habitat is disturbed.",
+     "o": [
+      "Another",
+      "The other",
+      "Other",
+      "Each other",
+      "Others"
+     ],
+     "a": 4,
+     "e": "'Some ... Others ...' karşıtlığı bir grubun bazı üyelerini diğer belirsiz bazı üyeleriyle karşılaştırır: Bazı türler uyum sağlar; diğerleri (başka bazıları) ise yok olur. 'Others' zamirdir ve çoğul fiil 'disappear' ile uyuşur. 'Another' ve 'The other' tekildir ve 'disappear' ile uyuşmaz; ayrıca 'the other' ikiden kalanı gösterir. 'Other' tek başına zamir olamaz; 'Each other' ise özne konumunda kullanılamaz.",
+     "l": 2
+    },
+    {
+     "q": "The town ---- is quite small, but the surrounding countryside is full of interesting places to visit.",
+     "o": [
+      "himself",
+      "it",
+      "itself",
+      "its",
+      "oneself"
+     ],
+     "a": 2,
+     "e": "Vurgulayıcı dönüşlü zamir, nitelediği ismin hemen ardından gelerek 'kendisi, bizzat' anlamı verir: The town itself is small (kasabanın kendisi küçük, ama çevresi ...). Cansız tekil bir isim olduğu için 'itself' kullanılır. 'himself' insanlar içindir; 'it' özneyi tekrarlar ve 'The town it is' yanlıştır; 'its' iyelik sıfatıdır; 'oneself' genel 'one' öznesiyle kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "Read the text: 'Volunteers planted 2,000 saplings along the riverbank last spring. Most of them survived the dry summer, which surprised the organisers, who had expected far fewer to do so.' In the text, 'them' refers to ----.",
+     "o": [
+      "the volunteers",
+      "the saplings",
+      "the organisers",
+      "the riverbanks",
+      "the dry summers"
+     ],
+     "a": 1,
+     "e": "'Most of them survived the dry summer' ifadesinde kuru yazdan sağ çıkan, 'yaşayan' bir şey anlatılmaktadır; organizatörlerin 'çok daha azının' yaşamasını beklemesi de fidanlarla (saplings) ilgilidir. 'the volunteers' çoğul olsa da kuraklıktan 'sağ çıkmak' anlamı bağlamla uyuşmaz. 'the organisers' cümlede ayrı olarak anılır. 'riverbanks' ve 'summers' metinde tekil olarak geçer ve zamirle uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following sentences uses a reflexive pronoun where standard English does NOT need one?",
+     "o": [
+      "She looked at herself in the mirror before the interview.",
+      "We really enjoyed ourselves at the festival.",
+      "I couldn't concentrate myself because of the noise.",
+      "He cut himself while he was chopping onions.",
+      "Behave yourself while I'm away!"
+     ],
+     "a": 2,
+     "e": "concentrate, relax, feel, meet, worry gibi fiiller İngilizcede dönüşlü zamir almaz: I couldn't concentrate. Türkçedeki 'kendimi veremedim / kendimi rahat hissetmek' gibi ifadeler bu hatayı doğurur. Diğer cümleler doğrudur: özne ile nesne aynıysa (looked at herself, cut himself) dönüşlü zamir gerekir; 'enjoy oneself' ve 'behave oneself' ise dönüşlü zamir isteyen kalıplardır.",
+     "l": 3
+    },
+    {
+     "q": "---- students were not consulted before the new attendance rules were introduced.",
+     "o": [
+      "Us",
+      "Our",
+      "Ours",
+      "Ourselves",
+      "We"
+     ],
+     "a": 4,
+     "e": "'we/us + isim' yapısında zamirin biçimi, öbeğin cümledeki görevine göre seçilir. Burada öbek özne konumundadır (... were not consulted), bu yüzden özne zamiri gerekir: We students. Nesne konumunda olsaydı 'us' gelirdi: They didn't consult us students. 'Us students were' gündelik dilde duyulsa da sınavda yanlış kabul edilir. 'Our' arkasından isim alır ama 'öğrencilerimiz' anlamına kayar; 'Ours' ve 'Ourselves' isimden önce kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "The decision was taken by the committee members ----, not by the director, who was abroad at the time.",
+     "o": [
+      "theirselves",
+      "by themselves",
+      "itself",
+      "themselves",
+      "each other"
+     ],
+     "a": 3,
+     "e": "Vurgulayıcı dönüşlü zamir nitelediği ismin ardından gelir ve 'bizzat, kendileri' anlamı verir: by the committee members themselves (bizzat komite üyeleri tarafından). 'theirselves' standart İngilizcede yoktur. 'by themselves' öncesindeki 'by' ile tekrar oluşturur ve anlamı 'yalnız başlarına'ya kaydırır. 'itself' tekildir; 'members' çoğul olduğu için uyuşmaz. 'each other' karşılıklılık anlatır, vurgu yapmaz.",
+     "l": 3
+    },
+    {
+     "q": "The castle on the hill is said ---- in the twelfth century by a local ruler.",
+     "o": [
+      "to have been built",
+      "to be built",
+      "having built",
+      "that it was built",
+      "to have built"
+     ],
+     "a": 0,
+     "e": "'It is said that the castle was built ...' kişisel edilgen yapıya dönüştürüldüğünde 'The castle is said + to-infinitive' olur. Söyleme şimdi, inşa ise geçmişte olduğu için perfect infinitive gerekir; kale inşa edildiği için de edilgen biçim seçilir: to have been built. 'to be built' zamanı geçmişe taşımaz; 'to have built' etkendir (kale bir şey inşa etmiş olur). 'having built' ve 'that it was built' bu kalıba uymaz.",
+     "l": 3
+    },
+    {
+     "q": "---- expected to be a sharp rise in energy prices this winter, according to most analysts.",
+     "o": [
+      "It is",
+      "There is",
+      "There are",
+      "It has",
+      "They are"
+     ],
+     "a": 1,
+     "e": "'There + be + expected/said/likely + to be + isim' yapısı bir şeyin var olacağının beklendiğini anlatır: There is expected to be a sharp rise. Fiil, arkadan gelen asıl isme (a sharp rise, tekil) uyar; 'There are' bu yüzden yanlıştır. 'It is expected to be a sharp rise' it'i belirli bir şeye bağlar ve varlık anlamı vermez (doğrusu 'It is expected that there will be ...'). 'It has' ve 'They are' de kalıba uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'It appears that the suspect left the country last week.'",
+     "o": [
+      "The suspect appears to leave the country last week.",
+      "It appears the suspect to have left the country last week.",
+      "The suspect appears to have left the country last week.",
+      "The suspect is appeared to have left the country last week.",
+      "There appears that the suspect left the country last week."
+     ],
+     "a": 2,
+     "e": "'It appears/seems that + geçmiş zaman' cümlesi, özne başa alınarak 'X appears to have V3' biçimine dönüştürülür; görünme şimdi, ayrılma geçmişte olduğu için perfect infinitive (to have left) gerekir. 'to leave' zaman farkını kaybeder ve 'last week' ile çelişir. 'It appears the suspect to have' iki yapıyı karıştırır. appear geçişsiz bir fiildir ve edilgen olmaz ('is appeared'). 'There appears that' de yanlış bir birleşimdir.",
+     "l": 3
+    },
+    {
+     "q": "Read the text: 'Early maps were often decorated with sea monsters. Although these rarely reflected real sightings, they reveal a great deal about the fears of those who drew them.' In the text, 'those' refers to ----.",
+     "o": [
+      "the sea monsters",
+      "the real sightings",
+      "the fears",
+      "the early maps",
+      "the people who made the maps"
+     ],
+     "a": 4,
+     "e": "'those who + fiil' yapısı 'şu kişiler ki ...' anlamında insanları gösterir; 'drew them' (onları çizen) ifadesi göndergenin haritaları çizen kişiler olduğunu belirtir. 'the sea monsters' ve 'the early maps' çizilen şeylerdir, çizen değil; ayrıca 'them' zaten haritalara gönderme yapmaktadır. 'the real sightings' ve 'the fears' ise bir eylemi gerçekleştiren kişi olamaz. Bu soru tipinde zamiri izleyen fiile bakmak çözümü hızlandırır.",
+     "l": 3
+    },
+    {
+     "q": "It is not always easy to motivate ---- to study after a long day at work.",
+     "o": [
+      "oneself",
+      "one",
+      "ones",
+      "oneselves",
+      "itself"
+     ],
+     "a": 0,
+     "e": "Genel özne 'one' ile kurulan ya da genel bir doğruyu anlatan cümlelerde dönüşlü biçim 'oneself'tir: It is not easy to motivate oneself (insanın kendini motive etmesi). Eylemi yapan ile etkilenen aynı kişi olduğu için dönüşlü zamir gerekir. 'one' nesne olarak bu anlamı vermez ve 'başka birini' çağrıştırır. 'ones' çoğuldur; 'oneselves' diye bir biçim yoktur; 'itself' ise insanlar için kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "---- wins the election will face serious economic challenges in the first year.",
+     "o": [
+      "Whatever",
+      "Whom",
+      "Who ever's",
+      "Whoever",
+      "Anyone"
+     ],
+     "a": 3,
+     "e": "'Whoever' = 'kim ... ise, her kim', hem yan cümlenin hem de ana cümlenin öznesi olarak çalışır: Whoever wins (seçimi kim kazanırsa) will face ... 'Whatever' kişiler için değil şeyler için kullanılır. 'Whom' nesne biçimidir ve özne olamaz; ayrıca önünde bir isim gerektirir. 'Who ever's' iyelik ya da kısaltma biçimidir ve yanlıştır. 'Anyone wins' iki çekimli fiili bağlaçsız yan yana getirir; 'Anyone who wins' olsaydı doğru olurdu.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'The members of the team trust one another completely.'",
+     "o": [
+      "Every member of the team trusts the others completely.",
+      "Each member of the team trusts only himself or herself.",
+      "The team trusts itself more than it trusts other teams.",
+      "Nobody in the team is fully trusted by the others.",
+      "The team members completely trust some people outside the team."
+     ],
+     "a": 0,
+     "e": "'one another' ve 'each other' karşılıklılık bildirir: takımdaki her üye diğer üyelere tamamen güvenir. Bu anlam 'Every member ... trusts the others' ile korunur. 'trusts only himself or herself' dönüşlü anlam verir ve karşılıklılığı ortadan kaldırır. 'The team trusts itself' takımı tek bir varlık gibi ele alır ve başka takımlarla karşılaştırma ekler. 'Nobody ... is fully trusted' anlamı tersine çevirir; son seçenek ise takım dışındaki kişilerden söz eder.",
+     "l": 3
+    },
+    {
+     "q": "---- being a public holiday, most of the shops in the city centre were closed.",
+     "o": [
+      "There",
+      "It",
+      "This",
+      "That",
+      "Its"
+     ],
+     "a": 1,
+     "e": "Bağımsız (absolute) yapılarda yan cümle kısaltılırken boş özne korunur. 'As it was a public holiday' cümlesi kısaltılınca 'It being a public holiday' olur; burada 'it' bir günü/zamanı anlatan boş öznedir. 'There being' ise bir şeyin var olduğunu anlatır (There being no questions, ...) ve tatil gününü nitelemez. 'This', 'That' ve 'Its' bu kalıpta kullanılmaz; 'Its' iyelik sıfatıdır ve isim ister.",
+     "l": 3
+    },
+    {
+     "q": "According to the latest forecasts, ---- likely to be heavy snow in the eastern provinces tomorrow.",
+     "o": [
+      "it is",
+      "there are",
+      "it has",
+      "they are",
+      "there is"
+     ],
+     "a": 4,
+     "e": "'There is likely to be + isim' = '... olması muhtemel' anlamında varlık bildiren bir yapıdır. Fiil, arkadan gelen asıl isme uyar; snow sayılamaz olduğu için 'there is' gelir, 'there are' yanlıştır. 'It is likely to be heavy snow' it'i bir göndergeye bağlar; doğru biçim 'It is likely that there will be heavy snow' olurdu. 'it has' ve 'they are' ise kalıba uymaz. Benzer yapılar: there seems to be, there is bound to be.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe cümleye en yakın çeviriyi seçiniz: 'It was the lack of funding, not the lack of interest, that brought the project to an end.'",
+     "o": [
+      "Finansman eksikliği ve ilgi eksikliği birlikte projeyi sona erdirdi.",
+      "İlgi eksikliği finansman eksikliğine yol açtı ve proje sona erdi.",
+      "Projeyi sona erdiren şey ilgi eksikliği değil, finansman eksikliğiydi.",
+      "Proje, finansman yetersizliğine rağmen ilgi gördüğü için sona ermedi.",
+      "Projeyi sona erdiren şey finansman değil, ilgi eksikliğiydi."
+     ],
+     "a": 2,
+     "e": "'It was X, not Y, that ...' vurgulu (cleft) yapısı nedenin X olduğunu, Y olmadığını vurgular. Projeyi bitiren finansman eksikliğidir; ilgi eksikliği değildir. 'birlikte sona erdirdi' iki nedeni birleştirir. 'İlgi eksikliği finansman eksikliğine yol açtı' metinde olmayan bir neden-sonuç ilişkisi kurar. 'sona ermedi' anlamı tersine çevirir. Son seçenek iki ögenin yerini değiştirir; bu, çeviri sorularının en tehlikeli çeldirici tipidir.",
+     "l": 3
+    },
+    {
+     "q": "Researchers found that the patients who exercised regularly recovered faster than ----.",
+     "o": [
+      "that who did not",
+      "them who did not",
+      "the one that did not",
+      "those who did not",
+      "they did not do"
+     ],
+     "a": 3,
+     "e": "Karşılaştırmada ismin (the patients) tekrarını önlemek için çoğul 'those' kullanılır ve arkasından gelen 'who' yan cümlesi onu belirler: faster than those who did not (egzersiz yapmayanlardan). 'that' tekil ya da sayılamaz isimler içindir. 'them who' standart İngilizcede kullanılmaz. 'the one' tekildir ve çoğul 'patients' ile uyuşmaz. 'they did not do' ise anlamı bozar: hastalar bir şeyden daha hızlı iyileşmiş olur.",
+     "l": 3
+    },
+    {
+     "q": "In which of the following sentences is 'one' used INCORRECTLY?",
+     "o": [
+      "I'd like the blue jacket, not the black one.",
+      "I prefer fresh milk to the powdered one.",
+      "These apples are better than the ones we bought last week.",
+      "My old phone was slow, but this one is really fast.",
+      "If you need a pen, I can lend you one."
+     ],
+     "a": 1,
+     "e": "'one/ones' yalnız sayılabilen isimlerin yerini tutar. milk sayılamaz olduğu için 'the powdered one' yanlıştır; doğrusu 'I prefer fresh milk to powdered milk' ya da yalnızca 'to powdered' olur. Diğer cümlelerde one/ones sayılabilen isimlerin (jacket, apples, phone, pen) yerine doğru kullanılmıştır: tekil için one, çoğul için ones; sıfat ya da belirleyiciyle birlikte (the black one, this one) kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "It is not the cost of the new equipment ---- worries me, but the time it will take to install it.",
+     "o": [
+      "what",
+      "which",
+      "it",
+      "this",
+      "that"
+     ],
+     "a": 4,
+     "e": "'It is not X that ..., but Y' vurgulu (cleft) yapısı bir ögeyi olumsuzlayarak başka bir ögeyi öne çıkarır: Beni endişelendiren ekipmanın maliyeti değil, kurulumun alacağı süredir. Kalıpta bağlayıcı 'that'tir. 'what' kendisi 'the thing that' anlamı taşıdığından önünde bir isim olan bu kalıpta kullanılamaz. 'which' bu vurgu yapısının standart bağlayıcısı değildir. 'it' ve 'this' ise iki cümleyi bağlayamaz.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'Nobody in the office knew the password except the manager herself.'",
+     "o": [
+      "Only the manager knew the password; none of her colleagues in the office did.",
+      "The manager and all her colleagues in the office knew the password.",
+      "The manager did not know the password, but someone else in the office did.",
+      "None of the staff, including the manager, knew the office password.",
+      "The manager herself told everybody in the office what the password was."
+     ],
+     "a": 0,
+     "e": "'Nobody ... except the manager herself' = 'müdürün kendisi dışında kimse bilmiyordu', yani şifreyi yalnız müdür biliyordu. Burada 'herself' vurgulayıcıdır. 'The manager and all her colleagues' herkesin bildiğini söyler. Üçüncü seçenek müdürün bilmediğini söyleyerek anlamı tersine çevirir. 'including the manager' müdürü bilmeyenlere katar. Son seçenekte müdürün şifreyi herkese söylediği anlatılır; bu metinde yoktur.",
+     "l": 3
+    },
+    {
+     "q": "The scientists compared ---- results with ---- of the earlier study and found striking differences.",
+     "o": [
+      "theirs / that",
+      "their / that",
+      "them / those",
+      "their / those",
+      "there / those"
+     ],
+     "a": 3,
+     "e": "İlk boşlukta isimden (results) önce iyelik sıfatı gerekir: their results. İkinci boşlukta karşılaştırılan çoğul isim (results) tekrarlanmayacağı için 'those of' kullanılır: those of the earlier study. 'theirs' iyelik zamiridir ve arkasından isim almaz. 'their / that' tekil 'that'i çoğul 'results' yerine kullanır. 'them' nesne zamiridir; 'there' ise sesçe benzeyen ama yer/varlık bildiren bir sözcüktür.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following sentences uses 'it' or 'there' INCORRECTLY?",
+     "o": [
+      "There are many tourists in Cappadocia in the summer.",
+      "It is a long way from here to Kars.",
+      "It has many tourists in Cappadocia in the summer.",
+      "It is likely that prices will rise again.",
+      "There seems to have been a misunderstanding."
+     ],
+     "a": 2,
+     "e": "Türkçedeki 'var' anlamı İngilizcede 'there is/are' ile verilir; 'It has many tourists' bu anlamda kullanılamaz ve Türk öğrencilerin en tipik aktarma hatalarındandır. Diğer cümleler doğrudur: 'There are many tourists' varlık bildirir; mesafe için boş özne 'it' kullanılır (It is a long way); 'It is likely that' ertelenmiş özne yapısıdır; 'There seems to have been' ise varlık bildiren there'in seem ve perfect infinitive ile kullanımıdır.",
+     "l": 3
+    },
+    {
+     "q": "Although the twins look almost identical, ----.",
+     "o": [
+      "each of them has a completely different personality",
+      "each of them have a completely different personality",
+      "both of them has a very different personality",
+      "neither of them look like their parents at all",
+      "they resemble each other in almost every way"
+     ],
+     "a": 0,
+     "e": "'Although' bir karşıtlık ister: ikizler neredeyse aynı görünse de karakterleri farklıdır. Bu anlamı veren ve dil bilgisi bakımından doğru olan tek seçenek 'each of them has'tır; 'each of + çoğul' tekil fiil alır. 'each of them have' uyum hatası içerir. 'both of them has' çoğul özneyle tekil fiil kullanır. 'neither of them look' resmî İngilizcede tekil fiil ister ve karşıtlık kurmaz. Son seçenek karşıtlık değil, benzerlik anlatır.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Kendini tanımak, başkalarını tanımaktan daha zordur.'",
+     "o": [
+      "Knowing you is more difficult than knowing the others'.",
+      "Knowing yourself is more difficult than knowing another.",
+      "Knowing oneself is difficult than knowing other.",
+      "To know yourself is more difficult than to know each other.",
+      "Knowing yourself is more difficult than knowing others."
+     ],
+     "a": 4,
+     "e": "'kendini tanımak' genel bir eylemdir; dönüşlü zamir gerekir (knowing yourself / knowing oneself). 'başkalarını' = 'others' (çoğul zamir). 'Knowing you' dönüşlü anlamı kaybeder ve 'the others'' iyelik biçimi yanlıştır. 'another' tekildir ve 'bir başkasını' demektir. 'difficult than' karşılaştırma biçimi eksik olduğu için yanlıştır; 'other' tek başına zamir olamaz. 'each other' ise 'birbirini' anlamına gelir.",
+     "l": 3
     }
    ]
   },
@@ -1686,6 +3428,877 @@
      ],
      "a": 3,
      "e": "Olumsuz anlam taşıyan 'Little' (neredeyse hiç) cümle başına geldiğinde devrik yapı kurulur: Little did he know ... (hiç bilmiyordu ki ...). B ve D düz sıradadır; C'de yardımcı fiil olmadan ana fiil özneden önce gelmiştir; E'de yardımcı fiil ve ana fiil birlikte öznenin önüne alınmıştır. 'Little did I/he know' edebî ve akademik metinlerde sık görülen bir kalıptır.",
+     "l": 3
+    },
+    {
+     "q": "The soup smells ----; what did you put in it?",
+     "o": [
+      "delicious",
+      "deliciously",
+      "more deliciously",
+      "delight",
+      "deliciousness"
+     ],
+     "a": 0,
+     "e": "smell, taste, look, sound, feel gibi duyu fiilleri bir durumu ya da izlenimi anlatırken bağlaç fiil (linking verb) olarak çalışır ve arkasından SIFAT alır: The soup smells delicious (çorba nefis kokuyor). 'deliciously' ve 'more deliciously' zarftır; çorbanın koklama eylemini nasıl yaptığını anlatır gibi olur ve yanlıştır. 'delight' ve 'deliciousness' isimdir; bu yapıda yüklem tamamlayıcısı olarak kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "She speaks French ----, so she'll be our interpreter during the visit.",
+     "o": [
+      "fluent",
+      "fluency",
+      "more fluent",
+      "fluently",
+      "fluents"
+     ],
+     "a": 3,
+     "e": "Burada niteleme bir eylemin (speaks) nasıl yapıldığını anlatır; fiil nitelendiği için ZARF gerekir: She speaks French fluently. 'fluent' sıfattır ve isimden önce ya da bağlaç fiilden sonra kullanılır (She is fluent in French). 'fluency' isimdir; 'more fluent' sıfatın karşılaştırma biçimidir ve 'than' gerektirir; 'fluents' diye bir biçim yoktur. Yöntem: boşluğun neyi nitelediğine bak; fiilse zarf seç.",
+     "l": 1
+    },
+    {
+     "q": "I was really ---- in the documentary about deep-sea creatures.",
+     "o": [
+      "interesting",
+      "interest",
+      "interested",
+      "interestingly",
+      "interests"
+     ],
+     "a": 2,
+     "e": "-ed sıfatları kişinin hissettiğini, -ing sıfatları bir şeyin yarattığı etkiyi anlatır: I was interested (ben ilgiliydim) / The documentary was interesting (belgesel ilginçti). Özne 'I' olduğu ve 'in' edatı geldiği için 'interested in' gerekir. 'interesting' konuşanı 'ilginç bir kişi' yapar ve anlamı bozar. 'interest' ve 'interests' isim ya da fiil, 'interestingly' ise zarftır; 'was' sonrasında bu anlamı vermez.",
+     "l": 1
+    },
+    {
+     "q": "My house is ---- from the station than yours, so I usually take a taxi.",
+     "o": [
+      "more far",
+      "farer",
+      "farest",
+      "the most far",
+      "further"
+     ],
+     "a": 4,
+     "e": "far sözcüğü düzensiz karşılaştırma alır: far – further/farther – furthest/farthest. 'than' karşılaştırma biçimi istediği için 'further' doğrudur. 'more far' ve 'the most far' tek heceli düzensiz sıfatı more/most ile kurar; 'farer' ve 'farest' ise düzenli -er/-est eklemeye çalışan var olmayan biçimlerdir. good–better, bad–worse, far–further düzensizleri YDS'nin temel bilgisidir.",
+     "l": 1
+    },
+    {
+     "q": "This is the ---- day of the year so far; the temperature reached 40°C.",
+     "o": [
+      "hotest",
+      "hottest",
+      "most hot",
+      "hotter",
+      "more hottest"
+     ],
+     "a": 1,
+     "e": "'so far' ile tüm yılın günleri arasında bir en üstünlük yapılıyor; 'the + -est' gerekir. Tek heceli ve 'ünsüz–ünlü–ünsüz' ile biten sıfatlarda son ünsüz ikilenir: hot – hotter – hottest (big – biggest gibi). 'hotest' ikilemeyi atlar; 'most hot' tek heceli sıfatta yanlıştır; 'hotter' karşılaştırmadır ve 'the ... of the year' ile uyuşmaz; 'more hottest' iki üstünlük işaretini birleştirir.",
+     "l": 1
+    },
+    {
+     "q": "Ali is the ---- student in our class; he never makes careless mistakes in exams.",
+     "o": [
+      "carefullest",
+      "more careful",
+      "most carefully",
+      "most careful",
+      "carefuller"
+     ],
+     "a": 3,
+     "e": "careful iki heceli ve -ful ile biten bir sıfattır; -y ile bitmediği için karşılaştırma ve en üstünlüğü more/most ile kurulur: more careful, the most careful. 'carefullest' ve 'carefuller' -er/-est eklemeye çalışan yanlış biçimlerdir. 'more careful' karşılaştırmadır ve 'the ... in our class' en üstünlük kalıbıyla uyuşmaz. 'most carefully' zarftır; isim olan 'student'i nitelemez.",
+     "l": 1
+    },
+    {
+     "q": "He drove ---- than usual because the roads were icy.",
+     "o": [
+      "slowlier",
+      "more slowly",
+      "most slowly",
+      "the slowest",
+      "slowly more"
+     ],
+     "a": 1,
+     "e": "Fiil (drove) nitelendiği için zarf gerekir; -ly ile biten zarfların karşılaştırması 'more + zarf' ile yapılır: more slowly, more carefully. 'slowlier' var olmayan bir biçimdir. 'most slowly' ve 'the slowest' en üstünlük bildirir, oysa 'than usual' bir karşılaştırma ister. 'slowly more' sıralama hatasıdır. (Gündelik dilde 'drove slower' de duyulur, ama sınavda -ly zarfının karşılaştırma biçimi aranır.)",
+     "l": 1
+    },
+    {
+     "q": "Your bag is exactly the same colour ---- mine.",
+     "o": [
+      "than",
+      "like",
+      "from",
+      "to",
+      "as"
+     ],
+     "a": 4,
+     "e": "'the same (+ isim) as' kalıbı eşitlik bildirir: the same colour as mine (benimkiyle aynı renk). 'than' yalnız karşılaştırma biçimlerinden (bigger than) sonra gelir. 'like' 'gibi' anlamı verir ama 'the same' ile kalıp oluşturmaz. 'from' 'different from' kalıbında, 'to' ise 'similar to' kalıbında kullanılır. Bu üç kalıbı (the same as, similar to, different from) birlikte öğrenmek bu tür soruları kolaylaştırır.",
+     "l": 1
+    },
+    {
+     "q": "We have ---- finished the project; we only need to add the references.",
+     "o": [
+      "most",
+      "almost all",
+      "almost",
+      "the most",
+      "at most"
+     ],
+     "a": 2,
+     "e": "'almost' bir zarftır ve 'neredeyse' anlamıyla fiili nitelemek üzere yardımcı fiil ile ana fiil arasına girer: We have almost finished. 'most' ve 'the most' miktar sözcüğü ya da en üstünlük işaretidir; fiili nitelemez. 'almost all' arkasından isim ister (almost all the students). 'at most' 'en fazla' demektir ve sayıyla kullanılır. Türkçedeki 'çoğu/neredeyse' karışıklığı bu hatanın kaynağıdır.",
+     "l": 1
+    },
+    {
+     "q": "He works very ---- and deserves the promotion he has just been given.",
+     "o": [
+      "hard",
+      "hardly",
+      "harder than",
+      "hardness",
+      "hardy"
+     ],
+     "a": 0,
+     "e": "hard hem sıfat hem zarf olarak aynı biçimde kullanılır: He works hard (çok çalışır). 'hardly' ise tamamen farklı bir anlama sahiptir: 'neredeyse hiç' (He hardly works = neredeyse hiç çalışmaz) ve terfiyi hak etmesiyle çelişir. 'harder than' karşılaştırmadır ve 'very' ile kullanılmaz; arkasında da karşılaştırılan öge yoktur. 'hardness' isim, 'hardy' ise 'dayanıklı' anlamında başka bir sıfattır.",
+     "l": 1
+    },
+    {
+     "q": "I haven't seen my cousin ----; I wonder how she is getting on.",
+     "o": [
+      "late",
+      "lately",
+      "later",
+      "latest",
+      "latter"
+     ],
+     "a": 1,
+     "e": "'lately' = 'son zamanlarda' ve genellikle present perfect ile kullanılır: I haven't seen her lately. 'late' zarf olarak 'geç' demektir (She arrived late); '-ly' eklenince anlam değişir. 'later' 'daha sonra', 'latest' 'en son/en yeni' anlamına gelir. 'latter' ise iki ögeden ikincisini gösterir. hard/hardly, late/lately, near/nearly çiftleri YDS'nin klasik zarf tuzaklarıdır.",
+     "l": 1
+    },
+    {
+     "q": "She is a ---- author whose novels have been translated into forty languages.",
+     "o": [
+      "good-known",
+      "well-knowing",
+      "well-known",
+      "known-well",
+      "good-knowing"
+     ],
+     "a": 2,
+     "e": "Bileşik sıfatlar çoğunlukla 'zarf + geçmiş ortaç (V3)' biçiminde kurulur ve isimden önce tireyle yazılır: well-known, well-paid, badly-designed. 'good' bir sıfattır ve V3'ü nitelemez; 'good-known' bu yüzden yanlıştır. '-ing' biçimi etken anlam verir; yazar bir şeyi bilmiyor, tanınıyor (edilgen anlam). 'known-well' sıralama hatasıdır. Bu yapı okuma metinlerinde ve cloze sorularında sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "Everyone in the village was ---- friendly to us during our stay.",
+     "o": [
+      "extreme",
+      "too much",
+      "much",
+      "extremely",
+      "so much"
+     ],
+     "a": 3,
+     "e": "Sıfatı (friendly) nitelemek için derece zarfı gerekir: extremely, very, really, quite. 'extreme' bir sıfattır ve başka bir sıfatı nitelemez. 'too much' ve 'so much' isimle ya da fiille kullanılır (too much noise, I like it so much); sıfatın önüne gelmez. 'much' da olumlu cümlede yalın sıfatı nitelemez (much friendly yanlış); much yalnız karşılaştırma biçimini güçlendirir (much friendlier).",
+     "l": 1
+    },
+    {
+     "q": "The children behaved ---- at the party, so we were proud of them.",
+     "o": [
+      "well",
+      "good",
+      "best",
+      "goodly",
+      "better than"
+     ],
+     "a": 0,
+     "e": "'behave' bir eylem fiilidir ve nasıl davranıldığı ZARF ile anlatılır; 'good' sıfatının zarfı düzensiz olarak 'well'dir: They behaved well. 'good' sıfattır ve fiili nitelemez ('behaved good' yanlış). 'best' en üstünlüktür ve 'the' ya da bir karşılaştırma grubu gerektirir. 'goodly' bu anlamda kullanılmaz. 'better than' arkasından karşılaştırılan öge ister ve burada eksiktir.",
+     "l": 1
+    },
+    {
+     "q": "There are ---- people in this room; let's go somewhere quieter.",
+     "o": [
+      "too much",
+      "enough",
+      "very much",
+      "so",
+      "too many"
+     ],
+     "a": 4,
+     "e": "'too' 'gereğinden fazla' anlamı verir ve olumsuz bir sonuç doğurur (başka yere gidelim). people sayılabilen çoğul bir isim olduğu için 'too many' gerekir; 'too much' sayılamaz isimler içindir (too much noise). 'enough' 'yeterli' demektir ve sonuçla çelişir. 'very much' isimden önce gelmez. 'so people' yanlıştır; 'so many people' olsaydı arkasından 'that' cümlesi beklenirdi.",
+     "l": 1
+    },
+    {
+     "q": "She ---- to work by bus, but today she is walking because of the strike.",
+     "o": [
+      "goes usually",
+      "is usually going",
+      "usually is going",
+      "usually goes",
+      "usually go"
+     ],
+     "a": 3,
+     "e": "Sıklık zarfları (always, usually, often, rarely, never) ana fiilden önce gelir: She usually goes. Alışkanlık bildirdikleri için genellikle geniş zamanla (simple present) kullanılırlar. 'goes usually' zarfı fiil ile tamlayıcı arasına koyar. 'is usually going' ve 'usually is going' alışkanlık için sürerli zamanı kullanır; ayrıca ikincisinde zarf 'be'den önce gelmiştir. 'usually go' ise üçüncü tekil şahıs -s ekini atlar.",
+     "l": 1
+    },
+    {
+     "q": "This is the ---- building in the old town; it dates back to 1450.",
+     "o": [
+      "eldest",
+      "oldest",
+      "elder",
+      "older",
+      "most old"
+     ],
+     "a": 1,
+     "e": "old sözcüğünün iki en üstünlük biçimi vardır: oldest (genel) ve eldest (yalnız aile üyeleri için: my eldest son). Bir bina söz konusu olduğu için 'oldest' doğrudur. 'elder' de yalnız aile üyelerini karşılaştırırken ve isimden önce kullanılır (my elder sister). 'older' karşılaştırmadır ve 'the ... in the old town' en üstünlük kalıbıyla uyuşmaz. 'most old' tek heceli sıfatta yanlıştır.",
+     "l": 1
+    },
+    {
+     "q": "My brother is two years ---- than me.",
+     "o": [
+      "elder",
+      "eldest",
+      "older",
+      "more old",
+      "oldest"
+     ],
+     "a": 2,
+     "e": "'than' ile kurulan karşılaştırmada 'older' kullanılır. 'elder' aile üyeleri için isimden önce kullanılır (my elder brother), ancak 'than' ile kullanılmaz: 'elder than' yanlıştır. 'eldest' ve 'oldest' en üstünlük biçimidir ve 'than' almaz. 'more old' tek heceli sıfatlarda -er eki yerine more kullanır ve yanlıştır. 'two years older than' yaş farkı bildirmenin standart kalıbıdır.",
+     "l": 1
+    },
+    {
+     "q": "A cheetah can run much ---- than a horse.",
+     "o": [
+      "faster",
+      "more fast",
+      "fastly",
+      "more faster",
+      "fastest"
+     ],
+     "a": 0,
+     "e": "fast hem sıfat hem zarf olarak aynı biçimdedir ve '-ly' almaz; 'fastly' diye bir sözcük yoktur. Tek heceli olduğu için karşılaştırması '-er' ile yapılır: faster. 'much' karşılaştırma biçimini güçlendirir (much faster = çok daha hızlı). 'more fast' tek heceli sözcükte more kullanır; 'more faster' çift karşılaştırma hatasıdır; 'fastest' en üstünlüktür ve 'than' ile kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "The shop is ---- open on Sundays; it opens only on weekdays.",
+     "o": [
+      "ever",
+      "always",
+      "yet",
+      "still",
+      "never"
+     ],
+     "a": 4,
+     "e": "Cümlenin ikinci yarısı (yalnız hafta içi açılır) pazar günleri dükkânın hiç açık olmadığını gösterir: never open on Sundays. Sıklık zarfı 'be' fiilinden sonra gelir (is never). 'ever' olumlu bildirim cümlesinde bu anlamı vermez; soru ya da olumsuzla kullanılır. 'always' anlamı tersine çevirir. 'yet' olumsuz/soru cümlesinde sonda yer alır; 'still' ise 'hâlâ açık' anlamı verir ve ikinci yarıyla çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Read the instructions ---- before you start the exam.",
+     "o": [
+      "careful",
+      "carefully",
+      "carefulness",
+      "care",
+      "more careful"
+     ],
+     "a": 1,
+     "e": "'Read' bir eylem fiilidir ve nasıl okunacağı ZARF ile anlatılır: Read carefully (dikkatlice oku). 'careful' sıfattır; isimden önce ya da bağlaç fiilden sonra kullanılır (Be careful!). 'carefulness' ve 'care' isimdir. 'more careful' sıfatın karşılaştırma biçimidir; hem fiili nitelemez hem de karşılaştırılan bir öge yoktur. Emir cümlelerinde de zarf, fiil + nesneden sonra gelir.",
+     "l": 1
+    },
+    {
+     "q": "The project is ---- complete; only the final report is still missing.",
+     "o": [
+      "near",
+      "nearby",
+      "nearest",
+      "nearly",
+      "nearer"
+     ],
+     "a": 3,
+     "e": "'nearly' = 'neredeyse' anlamında bir derece zarfıdır ve sıfatı (complete) niteler. 'near' 'yakın/yakınında' anlamında sıfat ya da edattır; '-ly' eklenince anlam değişir (near/nearly, hard/hardly gibi). 'nearby' 'yakındaki/yakında' demektir ve yer bildirir. 'nearest' ve 'nearer' near'ın karşılaştırma ve en üstünlük biçimleridir; 'tamamlanmaya yakın' anlamını bu yapıda veremezler.",
+     "l": 1
+    },
+    {
+     "q": "The assembly instructions were so ---- that nobody in the office knew what to do first.",
+     "o": [
+      "confusing",
+      "confused",
+      "confuse",
+      "confusingly",
+      "confusion"
+     ],
+     "a": 0,
+     "e": "-ing sıfatı bir şeyin başkalarında yarattığı etkiyi anlatır: The instructions were confusing (talimatlar kafa karıştırıcıydı). -ed sıfatı ise kişinin hissettiğini anlatır: The staff were confused. Talimatlar bir şey hissedemeyeceği için 'confused' yanlıştır. 'so + sıfat + that' kalıbında boşluğa sıfat gerekir; 'confuse' fiil, 'confusion' isim, 'confusingly' ise zarftır ve 'were' sonrasında yüklem olamaz.",
+     "l": 2
+    },
+    {
+     "q": "The plan sounds ----, but I doubt that it will work in practice.",
+     "o": [
+      "reasonably",
+      "reason",
+      "reasonable",
+      "reasoning",
+      "more reasonably"
+     ],
+     "a": 2,
+     "e": "'sound' burada 'kulağa ... gelmek' anlamında bağlaç fiildir ve arkasından sıfat alır: It sounds reasonable (makul görünüyor). 'reasonably' zarftır; 'plan sesi makul bir şekilde çıkarıyor' gibi anlamsız bir yorum verir. 'reason' ve 'reasoning' isimdir. 'more reasonably' hem zarftır hem de karşılaştırma biçimidir ve 'than' olmadan eksik kalır. seem, appear, look, sound bu türde sık sorulan fiillerdir.",
+     "l": 2
+    },
+    {
+     "q": "Despite the pressure, the surgeon remained ---- throughout the operation.",
+     "o": [
+      "calmly",
+      "calmness",
+      "calming",
+      "more calmly",
+      "calm"
+     ],
+     "a": 4,
+     "e": "remain, stay, become, get, grow, seem gibi fiiller bir durumun sürdüğünü ya da değiştiğini anlatan bağlaç fiillerdir ve SIFAT alır: remained calm (sakin kaldı). 'calmly' zarftır ve fiilin yapılış biçimini anlatır; 'remain' ise bir eylem değil durum bildirir. 'calmness' isimdir; 'calming' 'sakinleştirici' anlamında etki bildiren bir sıfattır ve cerrahın durumunu anlatmaz. 'more calmly' ise karşılaştırılan bir öge ister.",
+     "l": 2
+    },
+    {
+     "q": "Prices have risen ---- since last year, so many families are struggling to pay their bills.",
+     "o": [
+      "sharp",
+      "sharply",
+      "sharpness",
+      "more sharp",
+      "sharpen"
+     ],
+     "a": 1,
+     "e": "'rise' bir eylem fiilidir; artışın nasıl olduğu zarfla anlatılır: Prices have risen sharply (fiyatlar keskin biçimde arttı). Akademik ve ekonomi metinlerinde sharply, steadily, significantly, slightly gibi zarflar grafik ve eğilim anlatımında çok sık geçer. 'sharp' sıfattır ve isim nitelendirir (a sharp rise). 'sharpness' isim, 'sharpen' fiildir. 'more sharp' ise hem sıfat hem de eksik bir karşılaştırmadır.",
+     "l": 2
+    },
+    {
+     "q": "She was wearing a ---- dress at the reception.",
+     "o": [
+      "red long beautiful",
+      "long beautiful red",
+      "beautiful long red",
+      "beautiful red long",
+      "red beautiful long"
+     ],
+     "a": 2,
+     "e": "İngilizcede birden çok sıfat genellikle şu sırayla dizilir: görüş (beautiful) – boyut/uzunluk (long) – yaş – şekil – renk (red) – köken – malzeme – amaç. Bu yüzden 'a beautiful long red dress' doğrudur. Görüş bildiren öznel sıfatlar en başta, nesnel özellikler (renk, malzeme) isme en yakın yerde durur. Diğer seçenekler bu sırayı bozar; örneğin renk sıfatı boyuttan önce gelmez.",
+     "l": 2
+    },
+    {
+     "q": "We had ---- weather on holiday that we spent every single day on the beach.",
+     "o": [
+      "such a lovely",
+      "so lovely",
+      "so a lovely",
+      "too lovely",
+      "such lovely"
+     ],
+     "a": 4,
+     "e": "'such + (sıfat) + isim + that' kalıbında isim sayılamaz ya da çoğulsa 'a' kullanılmaz: such lovely weather, such good advice, such kind people. weather sayılamaz olduğu için 'such a lovely weather' yanlıştır; bu Türk öğrencilerin sık hatalarındandır. 'so' yalnız sıfat ya da zarf alır, arkasından isim gelemez. 'so a lovely' yanlış bir sıralamadır; 'too' ise 'that' ile değil 'to V' ile kullanılır ve olumsuz anlam taşır.",
+     "l": 2
+    },
+    {
+     "q": "This box is too heavy ---- to lift on my own.",
+     "o": [
+      "for me",
+      "to me",
+      "for I",
+      "that I",
+      "enough me"
+     ],
+     "a": 0,
+     "e": "'too + sıfat + for + kişi + to V' kalıbı eylemi kimin yapamadığını belirtir: too heavy for me to lift (kaldıramayacağım kadar ağır). Kalıpta edat 'for'dur ve ardından nesne zamiri gelir. 'to me' bu yapıda kullanılmaz. 'for I' edattan sonra özne zamiri kullanır. 'that I' too ile kullanılmaz (so ... that olurdu). 'enough me' ise sıralama ve kalıp hatası içerir; enough sıfattan sonra gelir.",
+     "l": 2
+    },
+    {
+     "q": "This bag is not big ---- all my books and my laptop.",
+     "o": [
+      "enough for hold",
+      "to hold enough",
+      "too to hold",
+      "enough to hold",
+      "so to hold"
+     ],
+     "a": 3,
+     "e": "'sıfat + enough + to V' kalıbı 'V yapacak kadar sıfat' anlamı verir; enough sıfattan SONRA gelir ve arkasından to-infinitive alır: big enough to hold. 'enough for hold' edattan sonra yalın fiil kullanır; 'for' ancak bir kişi ya da isimle gelir (enough for me). 'to hold enough' sıralamayı bozar ve 'yeterince taşımak' gibi farklı bir anlam üretir. 'too to' ve 'so to' kalıp değildir.",
+     "l": 2
+    },
+    {
+     "q": "Have you finished your report ----? The manager wants to see it before lunch.",
+     "o": [
+      "still",
+      "since",
+      "yet",
+      "ago",
+      "ever yet"
+     ],
+     "a": 2,
+     "e": "'yet' soru ve olumsuz cümlelerde, cümle sonunda 'henüz/şimdiye kadar' anlamıyla kullanılır: Have you finished yet? 'still' genellikle orta konumda durur ve 'hâlâ' demektir (Are you still working?); soru sonunda bu anlamı vermez. 'since' arkasından bir başlangıç noktası ister. 'ago' geçmiş zamanla ve bir süreyle kullanılır (two days ago). 'ever yet' ise var olmayan bir birleşimdir.",
+     "l": 2
+    },
+    {
+     "q": "I ---- live with my parents, although I'm thirty and have a full-time job.",
+     "o": [
+      "still",
+      "yet",
+      "already",
+      "ever",
+      "since"
+     ],
+     "a": 0,
+     "e": "'still' = 'hâlâ'; bir durumun beklenenden uzun sürdüğünü anlatır ve 'although I'm thirty' ifadesindeki şaşırtıcılıkla uyuşur. Orta konumda, ana fiilden önce gelir: I still live. 'yet' olumlu cümlede bu konumda 'hâlâ' anlamı vermez. 'already' bir şeyin beklenenden erken olduğunu anlatır. 'ever' olumlu bildirimde kullanılmaz; 'since' ise bir başlangıç noktası ister.",
+     "l": 2
+    },
+    {
+     "q": "He ---- recognised me at the reunion; I had changed so much since school.",
+     "o": [
+      "hard",
+      "harder",
+      "hardest",
+      "hardly",
+      "very hard"
+     ],
+     "a": 3,
+     "e": "'hardly' = 'neredeyse hiç, güçlükle'; olumsuz bir anlam taşır ve fiilden önce gelir: He hardly recognised me (beni zar zor tanıdı). İkinci yarı (çok değişmiştim) bu anlamı destekler. 'hard' zarf olarak 'sıkı, çok çalışarak' demektir; '-ly' eki anlamı tamamen değiştirir. 'harder' ve 'hardest' karşılaştırma ve en üstünlüktür; 'very hard' ise 'çok sıkı tanıdı' gibi anlamsız bir sonuç verir.",
+     "l": 2
+    },
+    {
+     "q": "Choose the sentence with the correct word order: I like ----.",
+     "o": [
+      "very much Turkish coffee",
+      "Turkish very much coffee",
+      "much very Turkish coffee",
+      "Turkish coffee much very",
+      "Turkish coffee very much"
+     ],
+     "a": 4,
+     "e": "İngilizcede fiil ile nesnesi arasına zarf girmez; 'very much' gibi derece zarfları nesneden SONRA gelir: I like Turkish coffee very much. Türkçedeki 'Türk kahvesini çok severim' sırası 'I like very much Turkish coffee' hatasına yol açar. Sıfat ile isim de birbirinden ayrılmaz ('Turkish very much coffee' yanlış). 'much very' ise zarfların kendi iç sırasını bozar.",
+     "l": 2
+    },
+    {
+     "q": "This is one of the ---- decisions the council has ever made.",
+     "o": [
+      "more controversial",
+      "most controversial",
+      "controversialest",
+      "most controversially",
+      "much controversial"
+     ],
+     "a": 1,
+     "e": "'one of the + en üstünlük + çoğul isim' kalıbı 'en ... -lerden biri' anlamı verir; 'has ever made' de en üstünlükle sık kullanılan bir yapıdır. controversial çok heceli olduğu için 'the most controversial' olur. 'more controversial' karşılaştırmadır ve 'one of the' kalıbına uymaz. 'controversialest' çok heceli sıfata -est ekler. 'most controversially' zarftır ve ismi nitelemez; 'much controversial' ise much'ı yalın sıfatla kullanır.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'The box was too heavy for the children to carry.'",
+     "o": [
+      "The box was so heavy that the children couldn't carry it.",
+      "The box was heavy enough for the children to carry.",
+      "The children were strong enough to carry the heavy box.",
+      "The box wasn't heavy, so the children carried it easily.",
+      "The children carried the box although it was very heavy."
+     ],
+     "a": 0,
+     "e": "'too + sıfat + for X + to V' = 'X'in yapamayacağı kadar ...'; sonuç olumsuzdur: çocuklar kutuyu taşıyamadı. Aynı anlam 'so + sıfat + that + couldn't' ile verilir. 'heavy enough to carry' ve 'strong enough to carry' çocukların taşıyabildiğini söyler. 'wasn't heavy' anlamı tersine çevirir. Son seçenek de çocukların kutuyu taşıdığını söylediği için 'too' yapısının olumsuz sonucuyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'Nobody in the team runs as fast as Emre.'",
+     "o": [
+      "Emre runs faster than only some of his teammates.",
+      "Emre is the fastest runner in the team.",
+      "Emre is one of the slowest runners in the team.",
+      "Everyone in the team runs faster than Emre does.",
+      "Emre runs exactly as fast as the others in the team."
+     ],
+     "a": 1,
+     "e": "'Nobody ... as fast as X' = 'Kimse X kadar hızlı koşmaz', yani X en hızlıdır. Olumsuz eşitlik karşılaştırmasıyla anlatılan en üstünlük 'the fastest' ile aktarılır. 'faster than only some' Emre'yi ortalarda bir yere koyar. 'one of the slowest' ve 'Everyone runs faster than Emre' anlamı tersine çevirir. 'exactly as fast as the others' ise eşitlik bildirir; asıl cümle ise Emre'nin herkesten hızlı olduğunu söyler.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Bu kitap, beklediğimden çok daha ilginçti.'",
+     "o": [
+      "This book was very more interesting than I had expected.",
+      "This book was much more interested than I had expected.",
+      "This book was more much interesting than I had expected.",
+      "This book was much more interesting than I had expected.",
+      "This book was as interesting as I had expected."
+     ],
+     "a": 3,
+     "e": "'çok daha' = much/far/a lot + karşılaştırma; 'very more' yanlıştır, çünkü very karşılaştırma biçimini nitelemez. Kitap ilgi uyandırdığı için -ing sıfatı (interesting) gerekir; 'interested' kişinin duygusunu anlatır. 'more much' sıralama hatasıdır. 'as interesting as I had expected' eşitlik bildirir ve 'beklediğimden çok daha' anlamını kaybeder. Beklenti okumadan önce olduğu için 'had expected' de uygundur.",
+     "l": 2
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Hava o kadar soğuktu ki göl donmuştu.'",
+     "o": [
+      "It was such cold that the lake had frozen.",
+      "The weather was such a cold that the lake had frozen.",
+      "It was so cold that the lake had frozen.",
+      "It was too cold that the lake had frozen.",
+      "It was so cold the lake that had frozen."
+     ],
+     "a": 2,
+     "e": "'o kadar ... ki' = 'so + sıfat + that'. Arkasından isim gelmeyen 'cold' için 'so' kullanılır; 'such' isim ister (such cold weather). 'such a cold' sayılamaz 'weather' bağlamında yanlış artikel kullanır ve isim eksiktir. 'too ... that' bir kalıp değildir; too 'to V' ile kullanılır. Son seçenek 'that'i yanlış yere koyarak cümleyi bozar. Hava ve sıcaklık için boş özne 'it' kullanılır.",
+     "l": 2
+    },
+    {
+     "q": "The museum was so crowded ----.",
+     "o": [
+      "that we could see all the paintings easily",
+      "to see the paintings properly",
+      "enough to see the paintings properly",
+      "as we had expected it to be at the weekend",
+      "that we could hardly see any of the paintings"
+     ],
+     "a": 4,
+     "e": "'so + sıfat' yapısı 'that' ile bir sonuç cümlesi ister ve sonuç, sıfatın anlamıyla uyumlu olmalıdır: o kadar kalabalıktı ki tabloları neredeyse hiç göremedik. 'that we could see all the paintings easily' sonucu kalabalıkla çelişir. 'so ... to V' ve 'so ... enough' kalıp değildir. 'so crowded as we had expected' eşitlik kalıbını 'so' ile kurmaya çalışır; olumlu cümlede 'as ... as' gerekir.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following sentences has the adverb in the WRONG position?",
+     "o": [
+      "She has always wanted to visit Japan.",
+      "We can usually finish by six o'clock.",
+      "He speaks very well English.",
+      "I have already sent the invoice to the client.",
+      "They often go to the cinema on Fridays."
+     ],
+     "a": 2,
+     "e": "Zarf fiil ile nesnesi arasına girmez: 'He speaks English very well' olmalıdır. Diğer cümlelerde zarflar doğru yerdedir: sıklık zarfları yardımcı fiil ya da modal ile ana fiil arasına girer (has always wanted, can usually finish); 'already' present perfect'te orta konumda durur (have already sent); 'often' ana fiilden önce gelir (often go). Türkçede nesneden önce gelen zarflar bu hatanın kaynağıdır.",
+     "l": 2
+    },
+    {
+     "q": "She was ---- moved by the letter her grandfather had written before he died.",
+     "o": [
+      "deeply",
+      "deep",
+      "deepen",
+      "depth",
+      "deeper"
+     ],
+     "a": 0,
+     "e": "Edilgen yapıdaki geçmiş ortacı (moved) nitelemek için derece zarfı gerekir: deeply moved (derinden etkilenmiş). 'deep' de zarf olarak kullanılabilir, ama yalnız fiziksel derinlik için (dig deep, dive deep); duygusal yoğunluk 'deeply' ile anlatılır: deeply regret, deeply concerned. 'deepen' fiil, 'depth' isim, 'deeper' ise karşılaştırma biçimidir ve 'than' olmadan eksik kalır.",
+     "l": 2
+    },
+    {
+     "q": "This question is ---- difficult, but I think I can still answer it.",
+     "o": [
+      "too",
+      "very",
+      "enough",
+      "so much",
+      "such"
+     ],
+     "a": 1,
+     "e": "'very' derecenin yüksek olduğunu söyler ama eylemin yapılamayacağını ima etmez: çok zor, ama cevaplayabilirim. 'too' ise 'gereğinden fazla, yapılamayacak kadar' demektir ve 'but I can answer it' ile çelişir. 'enough' sıfattan sonra gelir (difficult enough). 'so much' sıfatı nitelemez; 'such' ise arkasından isim ister (such a difficult question). very/too ayrımı YDS'de anlam sorularında sık çıkar.",
+     "l": 2
+    },
+    {
+     "q": "Of all the routes we considered, this one is ---- dangerous, so we will take it.",
+     "o": [
+      "the less",
+      "least than",
+      "less",
+      "the least",
+      "the fewest"
+     ],
+     "a": 3,
+     "e": "'Of all the routes' bir grup içinde en üstünlük gerektirir; aşağı yönlü en üstünlük 'the least + sıfat' ile kurulur: the least dangerous (en az tehlikeli). 'the less' ve 'less' karşılaştırmadır ve bir grubun en ucunu belirtmez. 'least than' en üstünlük ile karşılaştırma işaretini karıştırır. 'the fewest' sayılabilen çoğul isimlerle kullanılır (the fewest mistakes); sıfatı nitelemez.",
+     "l": 2
+    },
+    {
+     "q": "After the ---- climb to the summit, we all felt completely ----.",
+     "o": [
+      "exhausted / exhausting",
+      "exhausting / exhausting",
+      "exhausted / exhausted",
+      "exhaust / exhaustion",
+      "exhausting / exhausted"
+     ],
+     "a": 4,
+     "e": "-ing sıfatı etkiyi yaratan şeyi (tırmanış yorucuydu = exhausting climb), -ed sıfatı ise kişinin hissini anlatır (biz bitkin hissettik = felt exhausted). 'exhausted climb' tırmanışın kendisini yorgun sayar; 'felt exhausting' ise kişiyi başkalarını yoran biri yapar. İki boşluğa aynı biçimi koyan seçenekler bu ayrımı görmez. 'exhaust / exhaustion' isim ve fiil biçimleridir ve sıfat konumuna girmez.",
+     "l": 2
+    },
+    {
+     "q": "The new model is only ---- more expensive than the old one, about 2 per cent, so most customers will hardly notice the difference.",
+     "o": [
+      "much",
+      "far",
+      "slightly",
+      "a lot",
+      "considerably"
+     ],
+     "a": 2,
+     "e": "Karşılaştırma biçimleri farkın büyüklüğüne göre farklı zarflarla nitelenir: küçük fark için slightly, a little, a bit; büyük fark için much, far, a lot, considerably, significantly. Cümlede farkın yalnız %2 olduğu ve müşterilerin bunu fark etmeyeceği söylendiği için 'slightly' gerekir. Diğer seçenekler dil bilgisi bakımından doğru olsa da büyük bir fark bildirdiği için bağlamla çelişir. Bu tür sorular dil bilgisi kadar anlam ipucunun okunmasını da ölçer.",
+     "l": 3
+    },
+    {
+     "q": "Her younger brother is now ---- player as she is, and they often compete in the same tournaments.",
+     "o": [
+      "as good a",
+      "as a good",
+      "so good as a",
+      "a as good",
+      "such good a"
+     ],
+     "a": 0,
+     "e": "'as + sıfat + a/an + tekil isim + as' kalıbı eşitlik karşılaştırmasının resmî bir biçimidir: as good a player as (onun kadar iyi bir oyuncu). Burada sıfat artikelden önce gelir; 'as a good player as' sıralaması yanlıştır. 'so good as a' olumlu cümlede 'so ... as' kullanır ve artikeli yanlış yere koyar. 'a as good' ve 'such good a' ise var olmayan sıralamalardır. Benzer yapılar: so good a book, too big a risk.",
+     "l": 3
+    },
+    {
+     "q": "The new suspension bridge is three times ---- the old one that it replaced.",
+     "o": [
+      "longer as",
+      "as long than",
+      "length of",
+      "the length of",
+      "the longer than"
+     ],
+     "a": 3,
+     "e": "Kat bildirmenin iki doğru yolu vardır: 'three times as long as' ve 'three times the length of' (isimle: the size of, the height of, the length of). Seçenekler arasında yalnız ikinci kalıp eksiksiz verilmiştir. 'longer as' karşılaştırma biçimini 'as' ile kullanır. 'as long than' iki farklı kalıbı karıştırır. 'length of' artikel 'the' olmadan eksiktir; 'the longer than' ise karşılaştırmaya artikel ekler.",
+     "l": 3
+    },
+    {
+     "q": "The restaurant is ---- regarded by food critics for its creative use of local ingredients.",
+     "o": [
+      "high",
+      "highly",
+      "higher",
+      "height",
+      "highness"
+     ],
+     "a": 1,
+     "e": "high ve highly farklı anlamlar taşır: 'high' zarf olarak fiziksel yükseklik bildirir (fly high, jump high); 'highly' ise 'son derece, çok' anlamında derece zarfıdır ve övgü bildiren fiillerle kalıplaşır: highly regarded, highly recommended, highly respected. 'higher' karşılaştırmadır ve 'than' ister. 'height' ve 'highness' isimdir; geçmiş ortacı nitelemez. -ly'nin anlam değiştirdiği bu çift ileri düzey kelime bilgisi ister.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following sentences means 'Nobody except Elif passed the exam'?",
+     "o": [
+      "Elif only passed the exam.",
+      "Elif passed only the exam.",
+      "Elif passed the exam only.",
+      "Even Elif passed the exam.",
+      "Only Elif passed the exam."
+     ],
+     "a": 4,
+     "e": "'only' nitelediği ögenin hemen önüne gelir ve konumu anlamı değiştirir. 'Only Elif passed' = 'Sınavı yalnız Elif geçti' (başka kimse geçmedi). 'Elif only passed' = Elif yalnızca geçti (yüksek not almadı). 'passed only the exam' ve 'the exam only' sınavdan başka bir şeyi geçmediğini anlatır. 'Even Elif passed' ise 'Elif bile geçti' anlamına gelir; Elif'in geçmesinin beklenmediğini vurgular, başkalarının durumunu söylemez.",
+     "l": 3
+    },
+    {
+     "q": "Although the second half of the match was ---- exciting than the first, the stadium remained full until the final whistle.",
+     "o": [
+      "far less",
+      "very less",
+      "much little",
+      "fewer",
+      "lesser"
+     ],
+     "a": 0,
+     "e": "Aşağı yönlü karşılaştırma 'less + sıfat + than' ile yapılır ve much/far/a lot ile güçlendirilir: far less exciting (çok daha az heyecanlı). 'very' karşılaştırma biçimini nitelemez; 'very less' yanlıştır. 'much little' karşılaştırma değildir. 'fewer' sayılabilen çoğul isimle kullanılır (fewer goals) ve sıfatı nitelemez. 'lesser' 'daha önemsiz' anlamında isimden önce kullanılır (a lesser problem). 'Although' ve stadyumun dolu kalması da 'daha az heyecanlı' anlamını doğrular.",
+     "l": 3
+    },
+    {
+     "q": "Not only ---- the deadline, but they also exceeded the budget by a large margin.",
+     "o": [
+      "they missed",
+      "missed they",
+      "had missed they",
+      "they did miss",
+      "did they miss"
+     ],
+     "a": 4,
+     "e": "'Not only' cümle başına geldiğinde ilk yan cümle soru düzeninde (devrik) kurulur: Not only did they miss the deadline, but they also ... Geçmiş zamanda yardımcı fiil 'did', ardından özne ve yalın fiil gelir. 'they missed' ve 'they did miss' devrik yapı kurmaz. 'missed they' yardımcı fiil olmadan özne ile fiilin yerini değiştirir; 'had missed they' ise yardımcı fiil ile özne arasına ana fiili sokar.",
+     "l": 3
+    },
+    {
+     "q": "Under no circumstances ---- leave the building during the fire drill without permission.",
+     "o": [
+      "employees should",
+      "should employees",
+      "employees can",
+      "should not employees",
+      "employees must not"
+     ],
+     "a": 1,
+     "e": "'Under no circumstances' (hiçbir koşulda) olumsuz anlamlı bir ifadedir ve cümle başına geldiğinde devrik yapı ister: modal + özne + fiil: should employees leave. 'employees should', 'employees can' ve 'employees must not' düz sıralı olduğu için yanlıştır; sonuncusu ayrıca çift olumsuzluk oluşturur. 'should not employees' de olumsuzluğu ikiye katlar. At no time, In no way, On no account da aynı kurala uyar.",
+     "l": 3
+    },
+    {
+     "q": "Not until the results were published ---- how serious the problem really was.",
+     "o": [
+      "the public realised",
+      "realised the public",
+      "did the public realise",
+      "the public did realise",
+      "had realised the public"
+     ],
+     "a": 2,
+     "e": "'Not until + zaman ifadesi/yan cümle' cümle başına geldiğinde devrik yapı ANA cümlede kurulur: Not until the results were published did the public realise ... (Sonuçlar yayımlanana kadar halk ... fark etmedi). 'the public realised' ve 'the public did realise' düz sıralıdır. 'realised the public' yardımcı fiil olmadan devirme yapar; 'had realised the public' ise sıralamayı bozar. Devrik yapı yan cümlede (were published) değil, ana cümlede olur.",
+     "l": 3
+    },
+    {
+     "q": "Nowhere in the 200-page report ---- any mention of the safety concerns raised by the workers.",
+     "o": [
+      "there is",
+      "there was",
+      "is it",
+      "is there",
+      "it is"
+     ],
+     "a": 3,
+     "e": "'Nowhere' olumsuz bir yer zarfıdır ve cümle başına geldiğinde devrik yapı ister. 'There is any mention' yapısı devrilince 'is there any mention' olur: Raporun hiçbir yerinde ... sözü edilmiyor. 'there is' ve 'there was' düz sıralıdır. 'is it' ve 'it is' varlık bildirmez; 'any mention' ile 'it' bağlanamaz. Ayrıca 'any' olumsuz anlamlı Nowhere'den sonra doğal olarak gelir.",
+     "l": 3
+    },
+    {
+     "q": "So ---- the storm that all flights from the airport were cancelled for two days.",
+     "o": [
+      "was severe",
+      "severe was",
+      "severely was",
+      "severe it was",
+      "severe were"
+     ],
+     "a": 1,
+     "e": "'So + sıfat + be + özne + that' resmî devrik bir yapıdır ve 'The storm was so severe that ...' cümlesinin vurgulu biçimidir: So severe was the storm that ... (Fırtına o kadar şiddetliydi ki ...). Sıfat 'so'dan hemen sonra, ardından fiil ve özne gelir. 'was severe' sıralamayı bozar; 'severely' zarftır ve be fiiliyle yüklem olamaz. 'severe it was' fazladan özne ekler; 'were' tekil 'the storm' ile uyuşmaz.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following is closest in meaning to the sentence: 'The hotel was not nearly as comfortable as the brochure had suggested.'",
+     "o": [
+      "The hotel was almost as comfortable as the brochure had suggested.",
+      "The hotel was more comfortable than the brochure had suggested.",
+      "The hotel was exactly as comfortable as the brochure had suggested.",
+      "The brochure suggested that the hotel was less comfortable than it was.",
+      "The hotel was much less comfortable than the brochure had suggested."
+     ],
+     "a": 4,
+     "e": "'not nearly as ... as' = 'hiç de ... kadar değil', yani büyük bir fark bildirir; anlamı 'much less ... than' ile korunur. Tuzak: 'nearly' sözcüğü 'almost' ile karıştırılarak 'almost as comfortable as' (neredeyse aynı) seçilir; oysa 'not nearly' tam tersine fark büyüktür. 'more comfortable' ve 'exactly as comfortable' anlamı bozar. Son seçenek broşürün oteli olduğundan kötü gösterdiğini söyler; bu da tersidir.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe cümleye en yakın çeviriyi seçiniz: 'The longer the negotiations continue, the less likely an agreement becomes.'",
+     "o": [
+      "Müzakereler ne kadar uzun sürerse bir anlaşma o kadar az olası hâle gelir.",
+      "Müzakereler uzun sürdüğü için anlaşma olasılığı azalmıştır.",
+      "Müzakereler ne kadar uzun sürerse anlaşma o kadar olası hâle gelir.",
+      "Anlaşma olasılığı azaldıkça müzakereler uzamaktadır.",
+      "Müzakereler kısa sürerse anlaşmaya varmak zorlaşır."
+     ],
+     "a": 0,
+     "e": "'The + comparative ..., the + comparative ...' yapısı 'ne kadar ... o kadar ...' ile çevrilir: süre uzadıkça anlaşma olasılığı azalır. 'uzun sürdüğü için azalmıştır' paralel değişimi tek bir neden-sonuç olayına çevirir ve genel ilkeyi kaybeder. 'o kadar olası' 'less' sözcüğünü atlayarak anlamı tersine çevirir. Dördüncü seçenek neden ile sonucun yerini değiştirir. Son seçenek ise 'kısa' sözcüğüyle metinde olmayan bir koşul kurar.",
+     "l": 3
+    },
+    {
+     "q": "Türkçe cümleye en yakın İngilizce karşılığı seçiniz: 'Bu, şimdiye kadar katıldığım en verimli toplantıydı.'",
+     "o": [
+      "This was the more productive meeting I had ever attended.",
+      "This was the most productively meeting I had ever attended.",
+      "This was the most productive meeting I had ever attended.",
+      "This was a most productive meeting than I had ever attended.",
+      "This was the productivest meeting I had never attended."
+     ],
+     "a": 2,
+     "e": "'şimdiye kadar ... en' = 'the + en üstünlük + isim + I have/had ever V3'. Ana cümle geçmişte (was) olduğu için o ana kadarki deneyim 'had ever attended' ile verilir. 'the more productive' karşılaştırmadır; 'most productively' zarftır ve ismi nitelemez. 'a most ... than' en üstünlüğü 'than' ile karıştırır. 'productivest' çok heceli sıfata -est ekler; 'never' ise 'katılmadığım' anlamını vererek cümleyi saçmalaştırır.",
+     "l": 3
+    },
+    {
+     "q": "----, the more confident she became in front of an audience.",
+     "o": [
+      "As more she practised",
+      "More she practised",
+      "The most she practised",
+      "The more she practised",
+      "The more practised she"
+     ],
+     "a": 3,
+     "e": "İki değişkenin birlikte değiştiğini anlatan kalıpta her iki yarı da 'the + karşılaştırma' ile başlar ve ardından düz sıralı bir cümle gelir: The more she practised, the more confident she became. 'As more' ve 'More' kalıbın zorunlu 'the'sini atlar ya da yanlış bağlaç kullanır. 'The most' en üstünlüktür ve bu kalıba girmez. 'The more practised she' ise fiili sıfat gibi kullanarak cümleyi yüklemsiz bırakır.",
+     "l": 3
+    },
+    {
+     "q": "Which of the following sentences contains an error in the use of adjectives or adverbs?",
+     "o": [
+      "He works hard and rarely takes a day off.",
+      "The cake in the oven smells wonderful.",
+      "The children seemed happily when they opened their presents.",
+      "It's a surprisingly cheap restaurant for this area.",
+      "They arrived late because of the storm."
+     ],
+     "a": 2,
+     "e": "'seem' bağlaç fiildir ve sıfat alır: The children seemed happy. 'happily' zarfı burada yanlıştır. Diğer cümleler doğrudur: 'hard' hem sıfat hem zarftır (works hard); 'rarely' sıklık zarfı olarak fiilden önce gelir; 'smells wonderful' duyu fiili + sıfattır; 'surprisingly' zarfı 'cheap' sıfatını niteler; 'late' zarf olarak 'geç' anlamına gelir ve '-ly' almaz (lately farklı anlam taşır).",
+     "l": 3
+    },
+    {
+     "q": "Of all the candidates who took part in the final interview, Selin performed ----.",
+     "o": [
+      "most impressive",
+      "the most impressively",
+      "the more impressively",
+      "impressivest",
+      "more impressive"
+     ],
+     "a": 1,
+     "e": "Fiil (performed) nitelendiği için zarf gerekir; 'Of all the candidates' ise bir grup içinde en üstünlük ister. Çok heceli zarflarda en üstünlük 'the most + zarf' ile kurulur: the most impressively. 'most impressive' ve 'more impressive' sıfattır ve 'performed' fiilini nitelemez. 'the more impressively' karşılaştırma biçimidir ve iki öge için kullanılır. 'impressivest' ise çok heceli sözcüğe -est ekleyen var olmayan bir biçimdir.",
+     "l": 3
+    },
+    {
+     "q": "Children under the age of six can travel ---- on all city buses and trams.",
+     "o": [
+      "freely",
+      "freedom",
+      "freeing",
+      "freer",
+      "free"
+     ],
+     "a": 4,
+     "e": "free ve freely farklı anlamlar taşır: 'travel free' = ücretsiz seyahat etmek; 'move/speak freely' = serbestçe, kısıtlanmadan. Altı yaş altı çocukların otobüse para ödemeden binmesi anlatıldığı için 'free' (ücretsiz) gerekir. 'freely' çocukların otobüslerde serbestçe dolaşabileceği gibi farklı bir anlam üretir. 'freedom' isimdir, 'freeing' fiilin -ing biçimidir, 'freer' ise karşılaştırma biçimidir ve 'than' ister.",
+     "l": 3
+    },
+    {
+     "q": "The receptionist greeted us ---- and offered us a cup of tea while we waited.",
+     "o": [
+      "friendly",
+      "friendlily",
+      "in a friend way",
+      "in a friendly way",
+      "friendlier"
+     ],
+     "a": 3,
+     "e": "-ly ile biten bazı sözcükler zarf değil SIFATTIR: friendly, lovely, lonely, silly, likely, costly. Bunların zarf biçimi yoktur; fiili nitelemek için 'in a + sıfat + way/manner' kullanılır: greeted us in a friendly way. 'friendly' fiilden sonra zarf gibi kullanılamaz; 'friendlily' standart İngilizcede kabul görmez. 'in a friend way' isimi sıfat gibi kullanır; 'friendlier' karşılaştırmadır ve 'than' ister.",
+     "l": 3
+    },
+    {
+     "q": "Renting a flat in the city centre now costs ---- renting a similar one in the suburbs.",
+     "o": [
+      "almost twice as much as",
+      "twice almost more than",
+      "as twice much as",
+      "almost twice more as",
+      "twice as many as"
+     ],
+     "a": 0,
+     "e": "Kat bildiren karşılaştırma 'twice/three times + as + much/many/sıfat + as' kalıbıyla kurulur; 'almost' (neredeyse) bu kalıbın önüne gelir: almost twice as much as. Para miktarı (cost) sayılamaz kabul edildiği için 'much' gerekir; 'many' sayılabilen çoğul isimler içindir. 'twice ... more than' ve 'more as' iki kalıbı karıştırır; 'as twice much' ise kat sözcüğünü yanlış yere koyar.",
+     "l": 3
+    },
+    {
+     "q": "The sequel is ---- entertaining as the original film; I enjoyed both of them equally.",
+     "o": [
+      "every bit more",
+      "every bit as",
+      "quite more",
+      "as every bit",
+      "much as"
+     ],
+     "a": 1,
+     "e": "'every bit as + sıfat + as' = 'tamamen, her bakımdan ... kadar' anlamında eşitliği vurgulayan bir kalıptır: every bit as entertaining as. Aynı yapıda 'just as' ve 'quite as' da kullanılabilir. 'every bit more' karşılaştırmayı 'as' ile birleştirir; 'quite more' yanlış bir güçlendirmedir. 'as every bit' sıralama hatasıdır. 'much as' ise 'her ne kadar ... olsa da' anlamında bir bağlaçtır ve eşitlik bildirmez.",
+     "l": 3
+    },
+    {
+     "q": "The new vaccine proved ---- effective in older patients, who are ---- the most vulnerable group during flu season.",
+     "o": [
+      "remarkable / often",
+      "remarkably / oftenly",
+      "remarkable / oftenly",
+      "remarkably / often",
+      "remark / often"
+     ],
+     "a": 3,
+     "e": "İlk boşluk bir sıfatı (effective) niteler; sıfatı nitelemek için zarf gerekir: remarkably effective (dikkat çekici derecede etkili). 'proved' bağlaç fiil olarak 'effective' sıfatını alır, ancak 'effective'i niteleyen sözcük zarftır. İkinci boşlukta sıklık zarfı 'often', 'be' fiilinden sonra gelir; 'oftenly' diye bir biçim yoktur. 'remarkable effective' iki sıfatı yan yana getirir; 'remark' ise isim ya da fiildir.",
      "l": 3
     }
    ]
