@@ -405,9 +405,123 @@ def muhur(path):
     m.yaz(path)
 
 
+# ---------------------------------------------------------------------------
+# Sinema: fragman tarzı (kullanıcı 2026-12-16 "melodiyi sinematik tarzda yap").
+# Yeni çalgılar: derin davul (boom), "braam" üflemeli küme, bas düşüşü,
+# kısa yaylı ostinato, ters çekilen nefes (emme), kalp atışı.
+# ---------------------------------------------------------------------------
+
+
+def boom(dur=1.6, amp=1.0, f0=72.0, f1=38.0):
+    """Fragman davulu: aşağı kayan derin vuruş + gövde gürültüsü."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    f = f1 + (f0 - f1) * np.exp(-t / 0.09)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    body = np.sin(ph) * np.exp(-t / 0.55)
+    x = rng.standard_normal(n)
+    k = np.exp(-np.arange(64) / 10.0)
+    thump = np.convolve(x, k / k.sum(), 'same') * np.exp(-t / 0.035) * 1.6
+    return amp * (body + thump) * np.minimum(1, t / 0.002)
+
+
+def braam(f, dur, amp=1.0, a=0.03, bright0=0.25, bright1=1.0, acilma=0.35):
+    """Bakır küme: hafif akortsuz testere dalgaları, parlaklık zamanla açılır, hırıltılı."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    b = bright0 + (bright1 - bright0) * np.minimum(1, t / acilma)
+    for dc in (-11, -4, 3, 10):
+        ff = f * 2 ** (dc / 1200)
+        for k in range(1, 40):
+            if ff * k > 9000:
+                break
+            w = (1 / k) * np.exp(-(k - 1) * (0.55 - 0.45 * b))
+            out += w * np.sin(2 * np.pi * ff * k * t + 0.7 * k + dc)
+    hir = 1 + 0.18 * np.sin(2 * np.pi * 31 * t)  # hırıltı
+    return amp * out / 4 * hir * env(n, a, 1.1, 0.35, rel=0.4)
+
+
+def bas_dusus(dur=1.6, amp=1.0, f0=110.0, f1=32.0):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    f = f1 + (f0 - f1) * np.exp(-t / 0.35)
+    return amp * np.sin(2 * np.pi * np.cumsum(f) / SR) * env(n, 0.004, 0.9, 0.0, rel=0.3)
+
+
+def spiccato(f, dur=0.16, amp=1.0):
+    """Kısa, sekerek çalınan yaylı notası."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for k in range(1, 18):
+        if f * k > 10000:
+            break
+        out += (1 / k) * np.sin(2 * np.pi * f * k * t + k)
+    return amp * out * np.minimum(1, t / 0.006) * np.exp(-t / 0.055)
+
+
+def emme(dur, amp=0.3):
+    """Ters çekilen nefes: gürültü yükselir ve aniden kesilir."""
+    n = int(dur * SR)
+    x = rng.standard_normal(n)
+    sp = np.fft.rfft(x)
+    fr = np.fft.rfftfreq(n, 1 / SR)
+    sp *= 1 / (1 + (fr / 2500) ** 2)
+    y = np.fft.irfft(sp, n)
+    y /= np.max(np.abs(y)) + 1e-9
+    return amp * y * np.linspace(0, 1, n) ** 3
+
+
+def sinema(path):
+    """Sinema: fragman açılışı. Derin uğultu, kalp atışı, hızlanan yaylı
+    ostinato; şeritlerde davul, karede gerilim; vuruştan hemen önce kısa
+    sessizlik, sonra dev braam + bas düşüşü + davul, re minörden re majöre."""
+    m = Mix()
+    D = 38  # Re (D2)
+    # Uğultu: alttan gelen derin zemin.
+    m.add(0.0, braam(hz(D - 12), HIT - 0.12, amp=0.22, a=1.1, bright0=0.0, bright1=0.25, acilma=2.0), 0)
+    # Kalp atışı (iki vuruş) girişte.
+    for tt in (0.05, 0.3):
+        m.add(tt, boom(0.5, 0.35, 60, 40), 0)
+    # Şeritler: üç derin davul + kısa braam darbesi.
+    for i in range(3):
+        m.add(note(i), boom(1.2, 0.38 + 0.1 * i), 0)
+        m.add(note(i), braam(hz(D + (0, 3, 7)[i]), 0.5, amp=0.2 + 0.05 * i, a=0.01, bright0=0.6), (-0.3, 0.3, 0)[i])
+    # Hızlanan yaylı ostinato (re–fa–la–fa), kreşendo.
+    seri = [D + 24, D + 27, D + 31, D + 27]
+    tt, k = note(0), 0
+    while tt < HIT - 0.14:
+        q = (tt - note(0)) / (HIT - note(0))
+        m.add(tt, spiccato(hz(seri[k % 4]), 0.16, 0.08 + 0.14 * q), -0.35 if k % 2 else 0.35)
+        m.add(tt, spiccato(hz(seri[k % 4] - 12), 0.16, 0.05 + 0.1 * q), 0)
+        tt += 0.112 - 0.04 * q
+        k += 1
+    # Kare: gerilim kümesi (si bemol – la yarım ses sürtünmesi) ve davul.
+    m.add(note(4), boom(1.0, 0.55), 0)
+    m.add(note(4), braam(hz(D + 10), HIT - note(4) - 0.12, amp=0.2, a=0.2, bright0=0.3, bright1=0.8, acilma=0.8), -0.2)
+    m.add(note(4), braam(hz(D + 9), HIT - note(4) - 0.12, amp=0.14, a=0.3, bright0=0.3, bright1=0.8, acilma=0.8), 0.2)
+    # Emme: vuruşa doğru çekilir, 0.12 sn önce kesilir (sessizlik anı).
+    m.add(HIT - 0.82, emme(0.7, 0.35), 0)
+    # VURUŞ: dev braam (re majör, geniş), bas düşüşü, iki davul, zil.
+    for nn, pan, amp in [(D - 12, 0, 0.5), (D, -0.15, 0.42), (D + 7, 0.15, 0.34), (D + 12, -0.3, 0.28), (D + 16, 0.3, 0.22), (D + 19, 0, 0.18)]:
+        m.add(HIT, braam(hz(nn), 2.0, amp=amp, a=0.008, bright0=1.0, bright1=0.55, acilma=1.2), pan)
+    m.add(HIT, bas_dusus(1.9, 0.75), 0)
+    m.add(HIT, boom(1.8, 1.1, 80, 34), 0)
+    m.add(HIT + 0.02, boom(1.4, 0.6, 95, 45), 0.1)
+    m.add(HIT, crash(2.0, 0.22), 0)
+    # Kuyruk: yaylı re majör ve koro, yavaşça söner.
+    for nn, pan in [(D + 24, -0.3), (D + 28, 0.3), (D + 31, 0)]:
+        m.add(HIT + 0.05, yayli(hz(nn), 1.9, a=0.25, amp=0.12), pan)
+    m.add(HIT + 0.05, koro(hz(D + 24), 1.9, a=0.3, amp=0.14), 0)
+    m.reverb(0.3, 2.6)
+    m.yaz(path)
+
+
 if __name__ == '__main__':
     out = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
     out.mkdir(parents=True, exist_ok=True)
+    sinema(out / 'kolluk_sinema.wav')
     muhur(out / 'kolluk_muhur.wav')
     toren(out / 'kolluk_toren.wav')
     gorev(out / 'kolluk_gorev.wav')
