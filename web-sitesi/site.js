@@ -338,3 +338,37 @@
     if (e.key === 'ArrowLeft') goster(sira + (rtl ? 1 : -1));
   });
 })();
+
+// Sınav listelerinde arama (tool/site/sinav_listesi.py): yazdıkça eşleşmeyen sınavları gizler.
+(function () {
+  var sade = function (s) { return (s || '').toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ı/g, 'i'); };
+  document.querySelectorAll('[data-sinav-listesi]').forEach(function (kok) {
+    var kutu = kok.querySelector('[data-sinav-ara]'); if (!kutu) return;
+    var yok = kok.querySelector('.sl-yok');
+    kok.querySelectorAll('.sl-daha').forEach(function (d) {
+      var ilk = d.textContent;
+      d.addEventListener('click', function () {
+        var k = d.closest('.sl-kart'), acik = k.classList.toggle('kisa') === false;
+        d.setAttribute('aria-expanded', acik ? 'true' : 'false');
+        d.textContent = acik ? (d.getAttribute('data-label') || '−') : ilk;
+      });
+    });
+    kutu.addEventListener('input', function () {
+      var q = sade(kutu.value.trim()), toplam = 0;
+      kok.classList.toggle('sl-araniyor', !!q);
+      kok.querySelectorAll('.sl-bolum').forEach(function (b) {
+        var bs = 0;
+        b.querySelectorAll('.sl-kart').forEach(function (k) {
+          var baslikUyar = q && sade(k.querySelector('h4').textContent).indexOf(q) >= 0, ks = 0;
+          k.querySelectorAll('li').forEach(function (li) {
+            var ok = !q || baslikUyar || sade(li.textContent).indexOf(q) >= 0;
+            li.hidden = !ok; if (ok) ks++;
+          });
+          k.hidden = ks === 0; bs += ks;
+        });
+        b.hidden = bs === 0; toplam += bs;
+      });
+      if (yok) yok.hidden = toplam > 0;
+    });
+  });
+})();
