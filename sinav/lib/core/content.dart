@@ -226,6 +226,7 @@ class Content {
     Exam(id: 'az_magistr', name: 'Magistratura imtahanı', group: 'Azerbaycan', region: 'az', langs: ['az'], detail: 'Yüksek lisans giriş sınavı', questionCount: 50, minutes: 60, usualMonth: 0, subjectIds: ['u_az']),
     Exam(id: 'us_citizenship', name: 'U.S. Citizenship Test (Civics)', group: 'ABD', region: 'us', langs: ['en'], detail: 'Vatandaşlık mülakatı: 128 resmî USCIS sorusu', questionCount: 20, minutes: 30, usualMonth: 0, subjectIds: ['us_civics']),
     // Bursluluk (İOKBS): öğrencinin okuduğu sınıfın programından 80 soru (Türkçe, Matematik, Fen, Sosyal 20'şer), 100 dk.
+    Exam(id: 'iokbs_5', name: 'Bursluluk (İOKBS) 5. sınıf', group: 'Lise', detail: 'Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler', questionCount: 80, minutes: 100, usualMonth: 4, subjectIds: ['turkce_5', 'matematik_5', 'fen_5', 'sosyal_5']),
     Exam(id: 'iokbs_8', name: 'Bursluluk (İOKBS) 8. sınıf', group: 'Lise', detail: 'Türkçe, Matematik, Fen, İnkılap Tarihi', questionCount: 80, minutes: 100, usualMonth: 4, subjectIds: ['lgs_turkce', 'lgs_matematik', 'fen', 'inkilap']),
   ];
 
