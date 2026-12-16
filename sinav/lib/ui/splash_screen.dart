@@ -91,6 +91,8 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
       SplashScreen.played = true;
       setState(() => _done = true);
     });
+    // Netice Kolluk açılışında tek ses: orkestral vuruş (kullanıcı kararı
+    // 2026-12-16); vuruş logonun belirdiği ana denk gelir.
     if (!p.splashSound) {
       _run(0);
       return;
@@ -98,7 +100,7 @@ class _SplashScreenState extends State<SplashScreen> with TickerProviderStateMix
     _wait.forward().whenComplete(() {
       if (mounted && !_running) _run(0);
     });
-    final player = await _prepare(p.splashTune);
+    final player = await _prepare(AppFlavor.kolluk ? 'kolluk' : p.splashTune);
     if (!mounted) {
       player?.dispose();
       return;

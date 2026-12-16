@@ -31,12 +31,21 @@ enum KollukLogoStil {
 
   /// Aynı şeritler lacivert yuvarlak köşeli karede (uygulama simgesi gibi).
   rutbeKare,
+
+  /// Netice logosu + N'nin altında altın varaklı KOLLUK (kullanıcı kararı
+  /// 2026-12-16 15:53 TSİ): lacivert karede inci ızgara, zümrüt onay,
+  /// altında altın KOLLUK. Küçük boyda (<40) yazı çizilmez.
+  neticeKare,
+
+  /// Yatay logodaki zeminsiz Netice ızgarası (zemine göre renk).
+  neticeIzgara,
 }
 
 /// Uygulamada kullanılan logo.
-/// Netice Kolluk logosu her yerde rütbe şeridi (kullanıcı kararı 2026-12-16)
-/// (karede; yatay logoda zeminsiz şeritler, zemine göre altın tonu).
-const kollukLogoStil = KollukLogoStil.rutbeKare;
+/// Netice Kolluk logosu her yerde Netice ızgarası + altın varaklı KOLLUK
+/// (kullanıcı kararı 2026-12-16; önceki rütbe şeridinin yerine). Yatay
+/// logoda zeminsiz ızgara, altında "Netice" ve altın KOLLUK.
+const kollukLogoStil = KollukLogoStil.neticeKare;
 
 const _lacivert1 = Color(0xFF1B2F6B);
 const _lacivert2 = Color(0xFF0B1433);
@@ -86,17 +95,33 @@ class KollukLockup extends StatelessWidget {
     kp.dispose();
     return Row(mainAxisSize: MainAxisSize.min, children: [
       if (!sadeceYazi) ...[
-        Theme(data: Theme.of(context).copyWith(brightness: dark ? Brightness.dark : Brightness.light), child: KollukLogo(size: height, stil: stil == KollukLogoStil.rutbeKare ? KollukLogoStil.rutbe : stil)),
+        Theme(data: Theme.of(context).copyWith(brightness: dark ? Brightness.dark : Brightness.light), child: KollukLogo(size: height, stil: switch (stil) {
+          KollukLogoStil.rutbeKare => KollukLogoStil.rutbe,
+          KollukLogoStil.neticeKare => KollukLogoStil.neticeIzgara,
+          _ => stil,
+        })),
         SizedBox(width: height * .26),
       ],
       Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
         Text('Netice', style: ust, maxLines: 1, softWrap: false),
         SizedBox(height: height * .08),
-        SizedBox(
-          width: w,
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [for (final c in _altYazi.split('')) Text(c, style: alt, maxLines: 1, softWrap: false)],
+        // Altın varak KOLLUK (üstten açık, alttan koyu).
+        ShaderMask(
+          blendMode: BlendMode.srcIn,
+          shaderCallback: (r) => LinearGradient(
+            begin: Alignment.topCenter,
+            end: Alignment.bottomCenter,
+            colors: dark
+                ? const [Color(0xFFFFF6D2), Color(0xFFF1CF73), Color(0xFFD9A93C), Color(0xFFB4842A)]
+                : const [Color(0xFFD9A93C), Color(0xFFB98B2E), Color(0xFF8A6414), Color(0xFF6E4E0C)],
+            stops: const [0, .35, .65, 1],
+          ).createShader(r),
+          child: SizedBox(
+            width: w,
+            child: Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [for (final c in _altYazi.split('')) Text(c, style: alt, maxLines: 1, softWrap: false)],
+            ),
           ),
         ),
       ]),
@@ -212,6 +237,43 @@ class _LogoPainter extends CustomPainter {
     }
   }
 
+  /// Altın varak boya (üstten açık, alttan koyu).
+  static Paint varak(Rect r, {bool koyu = false}) => Paint()
+    ..shader = LinearGradient(
+      begin: Alignment.topCenter,
+      end: Alignment.bottomCenter,
+      colors: koyu
+          ? const [Color(0xFFE9C46A), Color(0xFFB98B2E), Color(0xFF8A6414)]
+          : const [Color(0xFFFFF6D2), Color(0xFFF1CF73), Color(0xFFD9A93C), Color(0xFF9A6B17)],
+      stops: koyu ? const [0, .5, 1] : const [0, .35, .65, 1],
+    ).createShader(r);
+
+  void _neticeIzgara(Canvas c, Rect r) {
+    const rows = [
+      [1, 0, 0, 2],
+      [1, 1, 0, 1],
+      [1, 0, 1, 1],
+      [1, 0, 0, 1],
+    ];
+    final step = r.width / 4, rad = step * .38;
+    for (var y = 0; y < 4; y++) {
+      for (var x = 0; x < 4; x++) {
+        final o = Offset(r.left + step * (x + .5), r.top + step * (y + .5));
+        switch (rows[y][x]) {
+          case 1:
+            c.drawCircle(o, rad, Paint()..color = acik ? const Color(0xFF0F1B3D) : _inci);
+          case 0:
+            c.drawCircle(o, rad * .9, Paint()
+              ..style = PaintingStyle.stroke
+              ..strokeWidth = math.max(1, rad * .14)
+              ..color = acik ? const Color(0xFFC9CFDB) : Colors.white.withValues(alpha: .32));
+          default:
+            _onay(c, o, rad, zemin: const Color(0xFF10B981));
+        }
+      }
+    }
+  }
+
   @override
   void paint(Canvas c, Size s) {
     final w = s.width;
@@ -219,6 +281,35 @@ class _LogoPainter extends CustomPainter {
     final lac = Paint()
       ..shader = const LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [_lacivert1, _lacivert2]).createShader(full);
     switch (stil) {
+      case KollukLogoStil.neticeIzgara:
+        _neticeIzgara(c, full);
+      case KollukLogoStil.neticeKare:
+        final kare = RRect.fromRectAndRadius(full, Radius.circular(w * .225));
+        c.drawRRect(kare, Paint()
+          ..shader = const LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [Color(0xFF0E2048), Color(0xFF040B22)]).createShader(full));
+        // Izgaranın arkasında zümrüt-lacivert ışık.
+        c.drawRRect(kare, Paint()
+          ..shader = RadialGradient(center: const Alignment(0, -.45), radius: .75, colors: [const Color(0xFF1E8C7A).withValues(alpha: .38), const Color(0xFF1E8C7A).withValues(alpha: 0)])
+              .createShader(full));
+        final yazi = w >= 40;
+        final g = w * (yazi ? .50 : .62);
+        _izgara(c, Rect.fromLTWH((w - g) / 2, yazi ? w * .13 : (w - g) / 2, g, g), onayDahil: true);
+        if (yazi) {
+          final tp = TextPainter(
+            text: TextSpan(
+              text: 'KOLLUK',
+              style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: w * .105, height: 1, fontWeight: FontWeight.w800, letterSpacing: w * .03, foreground: varak(Rect.fromLTWH(0, w * .69, w, w * .11))),
+            ),
+            textDirection: TextDirection.ltr,
+          )..layout();
+          // Harf aralığı sondaki harften sonra da eklenir: ortalarken düş.
+          tp.paint(c, Offset((w - tp.width + w * .03) / 2, w * .69));
+          tp.dispose();
+        }
+        c.drawRRect(kare, Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = math.max(.6, w * .008)
+          ..color = const Color(0xFFE9C46A).withValues(alpha: .35));
       case KollukLogoStil.rutbe:
         _seritler(c, w, koyuAltin: acik);
       case KollukLogoStil.rutbeKare:

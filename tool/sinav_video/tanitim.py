@@ -212,7 +212,7 @@ BG = None
 
 
 def kolluk_logo(h):
-    """Netice Kolluk yatay logosu: rütbe şeridi (kolluk_kalkan.png, kullanıcı kararı 2026-12-16) + yazı."""
+    """Netice Kolluk yatay logosu: Netice ızgarası (kolluk_kalkan.png, kullanıcı kararı 2026-12-16) + "Netice" + KOLLUK."""
     key = ('kolluk', h)
     if key in _fc:
         return _fc[key]

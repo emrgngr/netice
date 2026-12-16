@@ -73,7 +73,7 @@ class BrandLockup extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Netice Kolluk: kalkan + "Netice" + altın KOLLUK.
+    // Netice Kolluk: Netice ızgarası + "Netice" + altın varaklı KOLLUK.
     if (AppFlavor.kolluk) return KollukLockup(height: height);
     final c = context.c;
     return Row(mainAxisSize: MainAxisSize.min, children: [

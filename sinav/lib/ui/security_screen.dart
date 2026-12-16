@@ -635,7 +635,8 @@ class _InterviewScreenState extends State<InterviewScreen> {
           gradient: heroGradient(c),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
-              Pill(groupName(q.group), bg: Colors.white.withValues(alpha: .16), fg: Colors.white),
+              // Uzun grup adı (ör. Fransızca) taşmasın.
+              Flexible(child: Pill(groupName(q.group), bg: Colors.white.withValues(alpha: .16), fg: Colors.white)),
               const Spacer(),
               IconButton(
                 tooltip: tr('Sesli oku'),

@@ -214,7 +214,7 @@ class Progress extends ChangeNotifier {
   bool splashSound = true;
 
   /// Açılış sesi çeşidi: enerjik (varsayılan), sinematik, piyano, kristal, enerjik, klasik.
-  String splashTune = AppFlavor.kolluk ? 'muhur' : 'enerjik';
+  String splashTune = 'enerjik';
 
   /// Süreli testlerde süre uyarıları (TimeAlerts): açık/kapalı, ses, titreşim,
   /// melodi teması, ses düzeyi, ara uyarılar (kalan sn), yarı süre, son
@@ -1019,7 +1019,7 @@ class Progress extends ChangeNotifier {
       ]);
     splashSound = m['splashSound'] != false;
     // Eski sürümlerin kaydettiği varsayılan okunmaz (anahtar değişti): herkes Enerjik ile başlar.
-    splashTune = splashTunes.contains(m['splashTune3']) ? m['splashTune3'] as String : (AppFlavor.kolluk ? 'muhur' : 'enerjik');
+    splashTune = splashTunes.contains(m['splashTune3']) ? m['splashTune3'] as String : ('enerjik');
     final ta = m['timeAlert'] is Map ? m['timeAlert'] as Map : const {};
     timeAlertOn = ta['on'] != false;
     timeAlertSound = ta['sound'] != false;
@@ -1113,11 +1113,9 @@ class Progress extends ChangeNotifier {
 }
 
 /// Açılış sesi çeşitleri (assets/sounds/acilis_ADI.mp3; klasik → acilis_sinav.mp3).
-/// Açılış melodileri. Mühür, Tören, Görev ve Operasyon yalnız Netice Kolluk'ta (diğer
-/// uygulamalarda yok; tool/kolluk/melodi.py ile sentezlenir).
-const splashTunes = AppFlavor.kolluk
-    ? ['muhur', 'toren', 'operasyon', 'gorev', 'enerjik', 'sinematik', 'piyano', 'kristal', 'klasik']
-    : ['enerjik', 'sinematik', 'piyano', 'kristal', 'klasik'];
+/// Netice Kolluk açılışında tek ses vardır: orkestral vuruş (acilis_kolluk.mp3,
+/// kullanıcı kararı 2026-12-16; kaynak tool/kolluk/melodi.py orkestral()).
+const splashTunes = ['enerjik', 'sinematik', 'piyano', 'kristal', 'klasik'];
 
 String splashTuneAsset(String tune) => 'sounds/acilis_${tune == 'klasik' ? 'sinav' : tune}.mp3';
 

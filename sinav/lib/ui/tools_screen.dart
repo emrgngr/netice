@@ -204,6 +204,7 @@ class ReadingSettingsScreen extends StatelessWidget {
             ),
         ]),
         const SizedBox(height: 8),
+        // Netice Kolluk açılışında tek ses (orkestral vuruş): yalnız aç/kapat.
         SwitchListTile(
           contentPadding: EdgeInsets.zero,
           value: p.splashSound,
@@ -212,15 +213,9 @@ class ReadingSettingsScreen extends StatelessWidget {
           onChanged: (v) => p.setSplash(sound: v),
           title: Text(tr('Açılış sesi'), style: TextStyle(color: c.ink, fontWeight: FontWeight.w700)),
         ),
-        if (p.splashSound)
+        if (p.splashSound && !AppFlavor.kolluk)
           TileGrid(phone: 2, wide: 4, minTile: 150, children: [
             for (final (id, name, text) in [
-              if (AppFlavor.kolluk) ...[
-                ('muhur', tr('Mühür'), tr('Yaylılar, arp, koro ve kule çanı; ağır ve görkemli final')),
-                ('toren', tr('Tören'), tr('Ağır ve resmî: koyu bakır üflemeliler, derin timpani ve gong')),
-                ('operasyon', tr('Operasyon'), tr('Hızlı nabız, gergin sekans, kahramanca çözülen final')),
-                ('gorev', tr('Görev'), tr('Marş ritmi, parlak bakır üflemeliler, timpani ve büyük vuruş')),
-              ],
               ('enerjik', tr('Enerjik'), tr('Modern synth notaları, davul ve el çırpma')),
               ('sinematik', tr('Sinematik'), tr('Tel tınısı, yükselen hava, sıcak akor ve derin vuruş')),
               ('piyano', tr('Piyano'), tr('Yumuşak piyano arpeji ve dolgun akor')),
