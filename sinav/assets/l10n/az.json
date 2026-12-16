@@ -98,6 +98,7 @@
 "Adınızı yazın.": "Adınızı yazın.",
 "Aile içi şiddet ve çocuk": "Ailə daxilində zorakılıq və uşaq",
 "Aile, çocuk ve tanık": "Ailə, uşaq və şahid",
+"Akademi": "Akademiya",
 "Akademi sekmesi": "Akademiya sekmesi",
 "Akademi'deki bilgiler resmî metne dayanır. Kesin işlem yapmadan önce konunun altındaki bağlantıdan güncel metne bak. Netice Kolluk resmî bir kurumla bağlantılı değildir ve resmî kurum amblemi kullanmaz.": "Akademiyadakı məlumatlar rəsmi mətnə əsaslanır. Hər hansı qərar verməzdən əvvəl mövzunun altındakı keçiddən ən son mətnə baxın. Netice Kolluk rəsmi qurumla əlaqəli deyil və rəsmi qurum emblemi istifadə etmir.",
 "Akademi: teşkilatlar, mevzuat, ders anlatımı, hap bilgi, sık hatalar, soru bankası, sözlük ve kariyer araçları.": "Akademiya: təşkilatlar, qanunvericilik, dərs izahı, qısa faktlar, tez-tez edilən səhvlər, sual bankı, lüğət və karyera alətləri.",
@@ -731,7 +732,6 @@
 "Geçerli kimlik belgesi (nüfus cüzdanı, ehliyet ya da pasaport)": "Etibarlı şəxsiyyət sənədi (şəxsiyyət vəsiqəsi, sürücülük vəsiqəsi və ya pasport)",
 "Geçmiş": "Tarixçə",
 "Geçti": "Keçdi",
-"Girebileceğin kolluk sınavlarını seç: resmî metne dayanan başvuru şartları ve ilgili kurumun son ilanları birlikte görünür.": "Girə biləcəyin kolluq imtahanlarını seç: rəsmi mətnə əsaslanan müraciət şərtləri və müvafiq qurumun son elanları birlikdə görünür.",
 "Gizlilik": "Məxfilik",
 "Gruba katıl": "Qrupa qoşul",
 "Grubundaki öğrenciler Türkiye geneli denemeyi çözünce burada görünür.": "Qrupundakı şagirdlər sınağı Türkiyə üzrə həll edəndə burada görünəcək.",
@@ -2455,7 +2455,6 @@
 "{0} · {1} · {2} bölüm{3}": "{0} · {1} · {2} bölmə{3}",
 "{0} çözüldü · {1} yanlış · {2} henüz çözülmedi": "{0} həll edildi · {1} səhv · {2} hələ həll edilməyib",
 "{0} öğrenci": "{0} şagird",
-"{0} şart, madde dayanaklı": "{0} şərt, maddə əsaslı",
 "{0} şartları": "{0} şərtləri",
 "{0} şu an tek sınavın, bu yüzden kaldırılamıyor. Önce listeden başka bir sınavın kutucuğunu işaretle, sonra bunun işaretini kaldırabilirsin.": "{0} hazırda yeganə imtahanındır, ona görə silinə bilməz. Əvvəlcə siyahıdan başqa imtahanın qutucuğunu işarələ, sonra bunun işarəsini götürə bilərsən.",
 "{0} şıkları kesinlikle yanlış. Kalanlar arasında düşün.": "{0} variantları qətiyyən səhvdir. Qalanları arasında düşün.",
@@ -2724,6 +2723,5 @@
 "🏆 Kazanan: {0}": "🏆 Qalib: {0}",
 "📊 Netice Sınav haftalık özet · {0}": "📊 Netice Sınav həftəlik xülasə · {0}",
 "🔥 {0} doğru üst üste": "🔥 {0} düzgün ardıcıl",
-"🔥 {0} günlük seri · {1} gün kaldı": "🔥 {0} günlük seriya · {1} gün qalıb",
-"Akademi": "Akademiya"
+"🔥 {0} günlük seri · {1} gün kaldı": "🔥 {0} günlük seriya · {1} gün qalıb"
 }

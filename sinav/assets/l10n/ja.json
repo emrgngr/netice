@@ -98,6 +98,7 @@
 "Adınızı yazın.": "お名前を入力してください。",
 "Aile içi şiddet ve çocuk": "家庭内暴力と子ども",
 "Aile, çocuk ve tanık": "家族、子ども、証人",
+"Akademi": "アカデミー",
 "Akademi sekmesi": "アカデミータブ",
 "Akademi'deki bilgiler resmî metne dayanır. Kesin işlem yapmadan önce konunun altındaki bağlantıdan güncel metne bak. Netice Kolluk resmî bir kurumla bağlantılı değildir ve resmî kurum amblemi kullanmaz.": "アカデミーの情報は公式テキストに基づいています。正式な手続きを行う前に、各トピックの下のリンクから最新のテキストを確認してください。Netice Kolluk は公的機関とは提携しておらず、公的機関の紋章も使用していません。",
 "Akademi: teşkilatlar, mevzuat, ders anlatımı, hap bilgi, sık hatalar, soru bankası, sözlük ve kariyer araçları.": "アカデミー：組織、法令、講義、ハプ情報、よくあるミス、問題バンク、用語集、キャリアツール。",
@@ -731,7 +732,6 @@
 "Geçerli kimlik belgesi (nüfus cüzdanı, ehliyet ya da pasaport)": "有効な身分証明書（身分証、運転免許証またはパスポート）",
 "Geçmiş": "履歴",
 "Geçti": "合格",
-"Girebileceğin kolluk sınavlarını seç: resmî metne dayanan başvuru şartları ve ilgili kurumun son ilanları birlikte görünür.": "受験できる治安機関の試験を選んでください。公式テキストに基づく応募条件と、該当機関の最新の公告が一緒に表示されます。",
 "Gizlilik": "プライバシー",
 "Gruba katıl": "グループに参加",
 "Grubundaki öğrenciler Türkiye geneli denemeyi çözünce burada görünür.": "グループのメンバーが全国の模試を解くと、ここに表示されるよ。",
@@ -2455,7 +2455,6 @@
 "{0} · {1} · {2} bölüm{3}": "{0} · {1} · {2}セクション{3}",
 "{0} çözüldü · {1} yanlış · {2} henüz çözülmedi": "解答済み {0} · 不正解 {1} · 未解答 {2}",
 "{0} öğrenci": "{0}人",
-"{0} şart, madde dayanaklı": "{0} 条件、条文の根拠付き",
 "{0} şartları": "{0} の条件",
 "{0} şu an tek sınavın, bu yüzden kaldırılamıyor. Önce listeden başka bir sınavın kutucuğunu işaretle, sonra bunun işaretini kaldırabilirsin.": "{0} は現在ただ1つの試験なので削除できません。先にリストで別の試験にチェックを入れてから、こちらのチェックを外してください。",
 "{0} şıkları kesinlikle yanlış. Kalanlar arasında düşün.": "{0}の選択肢は間違いなしです。残りの中から考えてみよう。",
@@ -2724,6 +2723,5 @@
 "🏆 Kazanan: {0}": "🏆 勝者: {0}",
 "📊 Netice Sınav haftalık özet · {0}": "📊 Netice Sınav 週間まとめ · {0}",
 "🔥 {0} doğru üst üste": "🔥 {0} 問連続正解",
-"🔥 {0} günlük seri · {1} gün kaldı": "🔥 {0} 日連続 · 残り {1} 日",
-"Akademi": "アカデミー"
+"🔥 {0} günlük seri · {1} gün kaldı": "🔥 {0} 日連続 · 残り {1} 日"
 }

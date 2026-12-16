@@ -98,6 +98,7 @@
 "Adınızı yazın.": "Bitte geben Sie Ihren Namen ein.",
 "Aile içi şiddet ve çocuk": "Häusliche Gewalt und Kinder",
 "Aile, çocuk ve tanık": "Familie, Kind und Zeuge",
+"Akademi": "Akademie",
 "Akademi sekmesi": "Akademie-Tab",
 "Akademi'deki bilgiler resmî metne dayanır. Kesin işlem yapmadan önce konunun altındaki bağlantıdan güncel metne bak. Netice Kolluk resmî bir kurumla bağlantılı değildir ve resmî kurum amblemi kullanmaz.": "Die Inhalte der Akademie beruhen auf amtlichen Texten. Prüfe vor jeder verbindlichen Handlung den aktuellen Text über den Link unter dem Thema. Netice Kolluk steht in keiner Verbindung zu einer amtlichen Behörde und verwendet kein offizielles Behördenwappen.",
 "Akademi: teşkilatlar, mevzuat, ders anlatımı, hap bilgi, sık hatalar, soru bankası, sözlük ve kariyer araçları.": "Akademie: Behörden, Rechtsvorschriften, Unterrichtsinhalte, Kurzwissen, häufige Fehler, Fragenbank, Glossar und Karrierewerkzeuge.",
@@ -731,7 +732,6 @@
 "Geçerli kimlik belgesi (nüfus cüzdanı, ehliyet ya da pasaport)": "Gültiger Ausweis (Personalausweis, Führerschein oder Reisepass)",
 "Geçmiş": "Verlauf",
 "Geçti": "Bestanden",
-"Girebileceğin kolluk sınavlarını seç: resmî metne dayanan başvuru şartları ve ilgili kurumun son ilanları birlikte görünür.": "Wähle die Vollzugsprüfungen, für die du dich bewerben kannst: Die auf amtlichen Texten beruhenden Voraussetzungen und die neuesten Ausschreibungen der jeweiligen Behörde werden gemeinsam angezeigt.",
 "Gizlilik": "Datenschutz",
 "Gruba katıl": "Gruppe beitreten",
 "Grubundaki öğrenciler Türkiye geneli denemeyi çözünce burada görünür.": "Sobald Mitglieder deiner Gruppe die Probe in der Türkei gelöst haben, erscheint sie hier.",
@@ -2455,7 +2455,6 @@
 "{0} · {1} · {2} bölüm{3}": "{0} · {1} · {2} Abschnitte{3}",
 "{0} çözüldü · {1} yanlış · {2} henüz çözülmedi": "{0} gelöst · {1} falsch · {2} noch nicht gelöst",
 "{0} öğrenci": "{0} Kinder",
-"{0} şart, madde dayanaklı": "{0} Voraussetzung(en), mit Rechtsgrundlage",
 "{0} şartları": "Voraussetzungen für {0}",
 "{0} şu an tek sınavın, bu yüzden kaldırılamıyor. Önce listeden başka bir sınavın kutucuğunu işaretle, sonra bunun işaretini kaldırabilirsin.": "{0} ist gerade deine einzige Prüfung und kann daher nicht entfernt werden. Hake zuerst eine andere Prüfung in der Liste an, dann kannst du diese abwählen.",
 "{0} şıkları kesinlikle yanlış. Kalanlar arasında düşün.": "{0} Antworten sind sicher falsch. Denk über die restlichen nach.",
@@ -2724,6 +2723,5 @@
 "🏆 Kazanan: {0}": "🏆 Gewinner: {0}",
 "📊 Netice Sınav haftalık özet · {0}": "📊 Netice Sınav Wochenübersicht · {0}",
 "🔥 {0} doğru üst üste": "🔥 {0} richtige in Folge",
-"🔥 {0} günlük seri · {1} gün kaldı": "🔥 {0} Tage in Folge · noch {1} Tage",
-"Akademi": "Akademie"
+"🔥 {0} günlük seri · {1} gün kaldı": "🔥 {0} Tage in Folge · noch {1} Tage"
 }
