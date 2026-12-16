@@ -8,8 +8,8 @@ name: Netice Sınav kılavuzu ve rehber videoları (15 dil)
 #   - 30 sn tanıtım + baştan sona rehber + bölüm bölüm videolar, dikey (9:16) ve yatay (16:9) (tool/sinav_video/tanitim.py)
 # Çıktılar 'sinav-rehber' sürümünde; uygulamanın Yardım ekranı buradan oynatır (sinav/lib/core/guide.dart):
 #   sinav_<dil>_<bölüm>_<dikey|yatay>.mp4   (bölüm: 30sn, rehber, giris, baslarken, calis, ...)
-#   Netice_Sinav_Kilavuzu_<dil>.pdf, Netice_Kolluk_Kilavuzu_<dil>.pdf (üçüncü uygulama, --kolluk)
-#   kolluk_<dil>_<rehber|30sn>_<dikey|yatay>.mp4 (Netice Kolluk uygulamasının Yardım ekranı)
+#   Netice_Sinav_Kilavuzu_<dil>.pdf, Netice_Kolluk_Kilavuzu_tr.pdf (üçüncü uygulama, --kolluk; yalnız Türkçe)
+#   kolluk_tr_<rehber|30sn>_<dikey|yatay>.mp4 (Netice Kolluk uygulamasının Yardım ekranı; yalnız Türkçe)
 # Çevrilen senaryolar ve arayüz çevirileri sonda aynı dala işlenir.
 # Gerekenler: ANTHROPIC_API_KEY, ELEVENLABS_API_KEY (isteğe bağlı ELEVENLABS_VOICE_ID değişkeni).
 on:
@@ -21,6 +21,9 @@ on:
       video:
         description: 'Videolar da üretilsin mi (hayır: yalnız PDF)'
         default: 'evet'
+      kapsam:
+        description: 'hepsi ya da kolluk (yalnız Netice Kolluk kılavuzu ve videoları; her zaman Türkçe)'
+        default: 'hepsi'
   # Dal itmesinde çalışır (ana dala birleşince yeniden üretilmez; sürüm dosyaları kalıcıdır).
   push:
     branches: ['claude/**']
@@ -40,6 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       diller: ${{ steps.d.outputs.diller }}
+      kapsam: ${{ steps.d.outputs.kapsam }}
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -52,6 +56,12 @@ jobs:
           # Uygulama kodu düzeltmesinden sonra (ör. bir dilde taşma) bu iş kendiliğinden çalışmaz: bu dosyaya da dokunup aynı commit'e [diller: ..] yaz.
           m=$(printf '%s' "$MESAJ" | grep -oP '\[diller:\s*\K[a-z ]+(?=\])' | head -1 || true)
           [ -n "$m" ] && d="$m"
+          # Netice Kolluk kılavuzu ve videoları yalnız Türkçe (kullanıcı kararı 2026-12-16).
+          # "[kapsam: kolluk]" ya da kapsam=kolluk: yalnız Netice Kolluk, yalnız Türkçe.
+          k="${{ inputs.kapsam || 'hepsi' }}"
+          printf '%s' "$MESAJ" | grep -q '\[kapsam:\s*kolluk\]' && k=kolluk
+          [ "$k" = kolluk ] && d=tr
+          echo "kapsam=$k" >> "$GITHUB_OUTPUT"
           [ "$d" = "hepsi" ] && d="tr en de fr es it pt ru ar az zh ja ko hi id"
           echo "diller=$(printf '%s\n' $d | jq -R . | jq -cs .)" >> "$GITHUB_OUTPUT"
       - name: Sürüm
@@ -72,6 +82,7 @@ jobs:
         dil: ${{ fromJSON(needs.hazirla.outputs.diller) }}
     env:
       DIL: ${{ matrix.dil }}
+      KAPSAM: ${{ needs.hazirla.outputs.kapsam }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v5
@@ -122,11 +133,15 @@ jobs:
       - name: Kılavuz PDF
         run: |
           mkdir -p build/sinav_rehber
-          python3 tool/sinav_kilavuz/kilavuz_pdf.py "$DIL" "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf"
-          for i in 1 2 3 4; do gh release upload sinav-rehber "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf" --clobber && break; sleep $((i*15)); done
-          # Netice Kolluk (üçüncü uygulama) kılavuzu: kilavuz_tr.json 'kolluk' yapısı.
-          python3 tool/sinav_kilavuz/kilavuz_pdf.py "$DIL" "build/sinav_rehber/Netice_Kolluk_Kilavuzu_$DIL.pdf" --kolluk
-          for i in 1 2 3 4; do gh release upload sinav-rehber "build/sinav_rehber/Netice_Kolluk_Kilavuzu_$DIL.pdf" --clobber && break; sleep $((i*15)); done
+          if [ "$KAPSAM" != kolluk ]; then
+            python3 tool/sinav_kilavuz/kilavuz_pdf.py "$DIL" "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf"
+            for i in 1 2 3 4; do gh release upload sinav-rehber "build/sinav_rehber/Netice_Sinav_Kilavuzu_$DIL.pdf" --clobber && break; sleep $((i*15)); done
+          fi
+          # Netice Kolluk (üçüncü uygulama) kılavuzu: kilavuz_tr.json 'kolluk' yapısı; yalnız Türkçe.
+          if [ "$DIL" = tr ]; then
+            python3 tool/sinav_kilavuz/kilavuz_pdf.py "$DIL" "build/sinav_rehber/Netice_Kolluk_Kilavuzu_$DIL.pdf" --kolluk
+            for i in 1 2 3 4; do gh release upload sinav-rehber "build/sinav_rehber/Netice_Kolluk_Kilavuzu_$DIL.pdf" --clobber && break; sleep $((i*15)); done
+          fi
       - name: Seslendirme
         id: ses
         if: inputs.video != 'hayır'
@@ -134,12 +149,13 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          KOLLUK_VOICE_ID: ${{ vars.KOLLUK_VOICE_ID }}
         run: |
           B=https://d8j0ntlcm91z4.cloudfront.net/user_3HBbhHFwxHnCS5yFDPNhwCMiEXw
           mkdir -p build/video
           curl -sSf --retry 3 -o build/video/muzik.mp3 "$B/$(python3 -c "import json;print(json.load(open('tool/video/muzik.json'))['muzik'])")" || echo "müzik indirilemedi, müziksiz"
           set +e
-          python3 tool/video/seslendir.py "$DIL" --sinav
+          if [ "$KAPSAM" = kolluk ]; then python3 tool/video/seslendir.py "$DIL" --sinav --yalniz-kolluk; else python3 tool/video/seslendir.py "$DIL" --sinav; fi
           k=$?
           set -e
           if [ $k = 3 ]; then
@@ -158,11 +174,15 @@ jobs:
           # müzikli ve altyazılı (tanitim.py sesi olmayan sahnenin süresini metinden hesaplar).
           S=""
           for c in mobil masaustu; do
-            python3 tool/sinav_video/tanitim.py kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
-            python3 tool/sinav_video/tanitim.py detay --dil=$DIL --cihaz=$c --ekranlar=$E $S
-            # Netice Kolluk tanıtımı (~2,5 dk) ve 30 sn'lik kısa sürümü.
-            python3 tool/sinav_video/tanitim.py kolluk --dil=$DIL --cihaz=$c --ekranlar=$E $S
-            python3 tool/sinav_video/tanitim.py kolluk_kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
+            if [ "$KAPSAM" != kolluk ]; then
+              python3 tool/sinav_video/tanitim.py kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
+              python3 tool/sinav_video/tanitim.py detay --dil=$DIL --cihaz=$c --ekranlar=$E $S
+            fi
+            # Netice Kolluk tanıtımı (~2,5 dk) ve 30 sn'lik kısa sürümü: yalnız Türkçe, uygulamanın kendi ekranlarıyla.
+            if [ "$DIL" = tr ]; then
+              python3 tool/sinav_video/tanitim.py kolluk --dil=$DIL --cihaz=$c --ekranlar=$E $S
+              python3 tool/sinav_video/tanitim.py kolluk_kisa --dil=$DIL --cihaz=$c --ekranlar=$E $S
+            fi
           done
       - name: Sürüme yükle
         if: steps.ses.outputs.tamam == 'evet' || steps.ses.outputs.tamam == 'sessiz'
@@ -170,18 +190,22 @@ jobs:
           d=build/sinav_video; o=build/sinav_rehber/video; mkdir -p $o
           for c in mobil masaustu; do
             [ $c = mobil ] && yon=dikey || yon=yatay
-            cp $d/$c/netice_sinav_30sn_$yon.mp4 $o/sinav_${DIL}_30sn_$yon.mp4
-            cp $d/$c/netice_sinav_tanitim_detayli_$yon.mp4 $o/sinav_${DIL}_rehber_$yon.mp4
-            cp $d/$c/youtube_bolum_zamanlari.txt $o/sinav_${DIL}_youtube_bolumleri_$yon.txt
-            cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/sinav_${DIL}_kolluk_tanitim_$yon.mp4
-            cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/sinav_${DIL}_kolluk_30sn_$yon.mp4
-            # Netice Kolluk uygulamasının Yardım ekranı: kolluk_<dil>_<rehber|30sn>_<yön>.mp4 (sinav/lib/core/guide.dart).
-            cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/kolluk_${DIL}_rehber_$yon.mp4
-            cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/kolluk_${DIL}_30sn_$yon.mp4
-            for f in $d/$c/bolumler/netice_sinav_*_$yon.mp4; do
-              b=$(basename "$f" _$yon.mp4); b=${b#netice_sinav_}; id=${b#*_}
-              cp "$f" "$o/sinav_${DIL}_${id}_$yon.mp4"
-            done
+            if [ "$KAPSAM" != kolluk ]; then
+              cp $d/$c/netice_sinav_30sn_$yon.mp4 $o/sinav_${DIL}_30sn_$yon.mp4
+              cp $d/$c/netice_sinav_tanitim_detayli_$yon.mp4 $o/sinav_${DIL}_rehber_$yon.mp4
+              cp $d/$c/youtube_bolum_zamanlari.txt $o/sinav_${DIL}_youtube_bolumleri_$yon.txt
+              for f in $d/$c/bolumler/netice_sinav_*_$yon.mp4; do
+                b=$(basename "$f" _$yon.mp4); b=${b#netice_sinav_}; id=${b#*_}
+                cp "$f" "$o/sinav_${DIL}_${id}_$yon.mp4"
+              done
+            fi
+            if [ "$DIL" = tr ]; then
+              cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/sinav_${DIL}_kolluk_tanitim_$yon.mp4
+              cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/sinav_${DIL}_kolluk_30sn_$yon.mp4
+              # Netice Kolluk uygulamasının Yardım ekranı: kolluk_tr_<rehber|30sn>_<yön>.mp4 (sinav/lib/core/guide.dart).
+              cp $d/$c/netice_kolluk_tanitim_$yon.mp4 $o/kolluk_${DIL}_rehber_$yon.mp4
+              cp $d/$c/netice_kolluk_30sn_$yon.mp4 $o/kolluk_${DIL}_30sn_$yon.mp4
+            fi
           done
           ls -la $o
           for f in $o/*; do

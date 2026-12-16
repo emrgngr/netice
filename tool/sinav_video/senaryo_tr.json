@@ -1906,152 +1906,43 @@
   {
    "id": "klk_kanca",
    "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
+   "ekran": "kolluk:tel_02_ana",
+   "ekran_pc": "kolluk:pc_02_ana",
    "manset": "POLİS, JANDARMA,\nBEKÇİ, ASKER",
    "rozet": "NETİCE KOLLUK",
-   "metin": "Polis, jandarma, sahil güvenlik, bekçi ve askerî personel: kolluğu ilgilendiren her şey tek yerde, Netice Kolluk'ta.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "tek yerde",
-     "yazi": "Her şey tek yerde",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ]
+   "metin": "Polis, jandarma, sahil güvenlik, bekçi: sahada ve sınavda ihtiyacın olan her şey, Netice Kolluk'ta."
+  },
+  {
+   "id": "klk_vaka",
+   "tur": "ekran",
+   "ekran": "kolluk:tel_15_vaka_detay",
+   "ekran_pc": "kolluk:pc_15_vaka_detay",
+   "manset": "SUÇTAN SUÇA\nADIM ADIM",
+   "metin": "Yirmi üç suçta ilk müdahaleden savcılığa adım adım rehber; her adım maddeye bağlı."
   },
   {
    "id": "klk_mevzuat",
    "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "manset": "TÜM MEVZUAT\nMADDE MADDE",
-   "metin": "Kanun, yönetmelik ve genelgeler; her konu resmî metne bağlı.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "resmî metne",
-     "yazi": "Resmî metin bağlantılı",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_08c_kutuphane_ara",
+   "ekran_pc": "kolluk:pc_08c_kutuphane_ara",
+   "manset": "TÜM MEVZUAT\nTAM METİN",
+   "metin": "Yüz otuzu aşkın resmî metin cihazında; aradığın ifade saliseler içinde."
   },
   {
-   "id": "klk_soru",
+   "id": "klk_tutanak",
    "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "manset": "25.000+ SORU\nGEREKÇELİ CEVAP",
-   "metin": "Yirmi beş bini aşkın soru; her cevabın gerekçesi ve dayanak maddesi yanında.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "gerekçesi",
-     "yazi": "Dayanak maddesiyle",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_12_tutanak",
+   "ekran_pc": "kolluk:pc_12_tutanak",
+   "manset": "56 TUTANAK\nHAZIR",
+   "metin": "Elli altı tutanak taslağı; bilgilerinle kendiliğinden dolar."
   },
   {
-   "id": "klk_hata",
+   "id": "klk_duyuru",
    "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "manset": "SAHADA HATA\nYAPMA",
-   "metin": "Sahada ve masada en sık yapılan hatalar, doğrusuyla.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "doğrusuyla",
-     "yazi": "Hata ve doğrusu",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ]
-  },
-  {
-   "id": "klk_hap",
-   "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "ekran2": "tel_96h_kolluk_sozluk",
-   "ekran2_pc": "pc_96h_kolluk_sozluk",
-   "manset": "HAP BİLGİ\nVE SÖZLÜK",
-   "metin": "Yedi bin üç yüzü aşkın hap bilgi ve dayanak maddeli kolluk sözlüğü.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "hap bilgi",
-     "yazi": "7.300+ kart",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "sözlüğü",
-     "yazi": "860+ terim",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ],
-     "ekran2": true
-    }
-   ]
+   "ekran": "kolluk:tel_18_duyuru",
+   "ekran_pc": "kolluk:pc_18_duyuru",
+   "manset": "DUYURULAR\nANA SAYFADA",
+   "metin": "Resmî duyurular ve başvuru şartları her gün ana sayfada."
   },
   {
    "id": "klk_kapanis",
@@ -2069,8 +1960,8 @@
   {
    "id": "kl_kapak",
    "tur": "kapak",
-   "baslik": "Kolluğu ilgilendiren her şey tek yerde",
-   "rozet": "25.000+ SORU",
+   "baslik": "Sahada doğru karar, sınavda net başarı",
+   "rozet": "TAM KOLLUK REHBERİ",
    "maddeler": [
     "Polis",
     "Jandarma",
@@ -2081,297 +1972,104 @@
     "Gümrük muhafaza",
     "İnfaz koruma"
    ],
-   "metin": "Netice Kolluk; polis, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza ve infaz koruma için hazırlandı. Adaylar sınava, görevdeki personel sahaya hazırlanır. Kolluğu ilgilendiren her şey tek yerde."
+   "metin": "Netice Kolluk; polis, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza ve infaz koruma için hazırlandı. Görevdeki personele sahada rehber, adaylara sınavda yol arkadaşı."
   },
   {
-   "id": "kl_basla",
+   "id": "kl_gorev",
    "tur": "ekran",
-   "ekran": "tel_96_netice_kolluk",
-   "ekran_pc": "pc_96_netice_kolluk",
-   "baslik": "Akademi sekmesi",
-   "metin": "Netice Kolluk artık ayrı bir uygulama: telefonda, tablette ve bilgisayarda. Alttaki Akademi sekmesine dokun. Başla bölümünde Netice Kolluk Akademi seni karşılar ve özetini verir: doksan iki mevzuat konusu, yirmi beş bini aşkın soru, yedi bin üç yüzü aşkın hap bilgi ve resmî metinler. Sayılar yeni içerik eklendikçe kendiliğinden artar.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      480
-     ],
-     "kelime": "özetini",
-     "yazi": "Bölüm özeti",
-     "kutu_pc": [
-      210,
-      126,
-      1156,
-      340
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_01b_gorev_secimi",
+   "baslik": "Görevini seç",
+   "metin": "İlk açılışta görevini seç. Ana sayfa, saha kartları ve çalışma yolu sana göre düzenlenir. Hesap gerekmez; bilgilerin yalnız senin cihazında kalır."
   },
   {
-   "id": "kl_yol",
+   "id": "kl_ana",
    "tur": "ekran",
-   "ekran": "tel_96k_kolluk_rehberi",
-   "ekran_pc": "pc_96k_kolluk_rehberi",
-   "baslik": "Görevine göre çalışma yolu",
-   "metin": "Görevini seç: polis, Polis Akademisi adayı, jandarma, sahil güvenlik, bekçi, özel güvenlik, askerî personel, gümrük muhafaza, infaz koruma ya da rütbe terfi. Sana göre bir çalışma yolu çıkar; önce temel konular, sonra görevine özel elli soruluk sınav provası.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      486,
-      374,
-      720
-     ],
-     "kelime": "çalışma yolu",
-     "yazi": "Sana özel yol",
-     "kutu_pc": [
-      208,
-      494,
-      1156,
-      600
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_02_ana",
+   "ekran_pc": "kolluk:pc_02_ana",
+   "ekran2": "kolluk:tel_18_duyuru",
+   "ekran2_pc": "kolluk:pc_18_duyuru",
+   "baslik": "Ana sayfa ve resmî duyurular",
+   "metin": "Ana sayfa, haber sitelerindeki gibi en üstte resmî duyurularla açılır. Emniyet, Jandarma, Sahil Güvenlik, Polis Akademisi ve sınav kurumlarının duyuruları kendiliğinden yenilenir. Hızlı cevap kutusuna sorunu yaz; kısa cevap ve dayanak maddesi internetsiz gelir."
   },
   {
-   "id": "kl_teskilat",
+   "id": "kl_vaka",
    "tur": "ekran",
-   "ekran": "tel_96c_kolluk_teskilat",
-   "ekran_pc": "pc_96c_kolluk_teskilat",
-   "ekran2": "tel_96j_teskilat_detay",
-   "ekran2_pc": "pc_96j_teskilat_detay",
-   "baslik": "Teşkilatlar",
-   "metin": "Teşkilatlar sekmesi kolluk teşkilatlarını kanundaki yerine göre altı kategoride toplar. Her teşkilatın bağlı olduğu makam, görev alanı, yetkileri ve mevzuatı madde numarasıyla tek sayfada.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      368,
-      374,
-      604
-     ],
-     "kelime": "altı kategoride",
-     "yazi": "6 kategori",
-     "kutu_pc": [
-      208,
-      266,
-      1156,
-      450
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_14_vaka",
+   "ekran_pc": "kolluk:pc_14_vaka",
+   "ekran2": "kolluk:tel_15_vaka_detay",
+   "ekran2_pc": "kolluk:pc_15_vaka_detay",
+   "baslik": "Suç ve vaka rehberi",
+   "metin": "Suç ve vaka rehberi, sahada en sık karşılaşılan suçtan başlar. Kasten yaralamadan hırsızlığa, aile içi şiddetten dolandırıcılığa yirmi üç suç. Her birinde ilk müdahale, olay yeri ve deliller, ifade, arama ve el koyma, savcılığa bilgi ve sık yapılan hatalar sırayla gelir."
   },
   {
-   "id": "kl_hatalar",
+   "id": "kl_vaka_adim",
    "tur": "ekran",
-   "ekran": "tel_96d_kolluk_hatalar",
-   "ekran_pc": "pc_96d_kolluk_hatalar",
-   "baslik": "Hatalar ve doğru bilinen yanlışlar",
-   "metin": "Görevde en sık yapılan hatalar sahada ve masada diye ayrılır. Her kartta önce hata, sonra doğrusu ve dayanak maddesi yazar. Doğru bilinen yanlışları Doğru mu, yanlış mı testiyle kendin dene.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      224,
-      374,
-      320
-     ],
-     "kelime": "sahada ve masada",
-     "yazi": "Saha ve masa",
-     "kutu_pc": [
-      248,
-      160,
-      770,
-      200
-     ]
-    },
-    {
-     "kutu": [
-      16,
-      540,
-      374,
-      800
-     ],
-     "kelime": "dayanak maddesi",
-     "yazi": "Doğrusu ve dayanağı",
-     "kutu_pc": [
-      248,
-      420,
-      1116,
-      590
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_15b_vaka_adimlar",
+   "ekran_pc": "kolluk:pc_15b_vaka_adimlar",
+   "baslik": "Her adım maddeye bağlı",
+   "metin": "Yaptığın adımı işaretle. Her adımın altındaki dayanak satırına dokun; resmî metin tam o maddede açılır. O suçla ilgili tutanak da tek dokunuşla hazır."
   },
   {
-   "id": "kl_mevzuat",
+   "id": "kl_kutuphane",
    "tur": "ekran",
-   "ekran": "tel_96b_kolluk_mevzuat",
-   "ekran_pc": "pc_96b_kolluk_mevzuat",
-   "baslik": "Mevzuat ve resmî metinler",
-   "metin": "Kanun, yönetmelik, yönerge ve Cumhurbaşkanlığı genelgeleri sekiz bölümde. Her metnin sayısı ve tarihi yazar, resmî metin bir dokunuşla açılır. Mevzuat değişince uygulama seni uyarır.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "sekiz bölümde",
-     "yazi": "8 mevzuat bölümü",
-     "kutu_pc": [
-      208,
-      200,
-      1156,
-      724
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_08_kutuphane",
+   "ekran_pc": "kolluk:pc_08_kutuphane",
+   "ekran2": "kolluk:tel_08c_kutuphane_ara",
+   "ekran2_pc": "kolluk:pc_08c_kutuphane_ara",
+   "baslik": "Mevzuat kütüphanesi",
+   "metin": "Mevzuat kütüphanesinde yüz otuzu aşkın kanun, yönetmelik ve genelge tam metin olarak cihazında. Herhangi bir ifadeyi yaz; sonuç saliseler içinde, internetsiz gelir."
   },
   {
-   "id": "kl_anlatim",
+   "id": "kl_okuyucu",
    "tur": "ekran",
-   "ekran": "tel_96e_kolluk_anlatim",
-   "ekran_pc": "pc_96e_kolluk_anlatim",
-   "ekran2": "tel_95_kolluk_konu",
-   "ekran2_pc": "pc_95_kolluk_konu",
-   "baslik": "Madde madde ders anlatımı",
-   "metin": "Ders anlatımları resmî metindeki madde numaralarıyla, konu konu. Gözaltı, arama, zor kullanma, disiplin; konunun sonunda o konunun sık yapılan hataları da var.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      200,
-      374,
-      700
-     ],
-     "kelime": "konu konu",
-     "yazi": "Ders ders konular",
-     "kutu_pc": [
-      208,
-      186,
-      1156,
-      340
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_08d_okuyucu",
+   "ekran_pc": "kolluk:pc_08d_okuyucu",
+   "baslik": "Madde madde okuyucu",
+   "metin": "Bir sonuca dokun; okuyucu tam o maddede açılır ve aradığın kelimeler işaretlidir. İçindekiler ile bölümler ve maddeler arasında hızla geçersin."
   },
   {
-   "id": "kl_hap",
+   "id": "kl_tutanak",
    "tur": "ekran",
-   "ekran": "tel_96f_kolluk_hap",
-   "ekran_pc": "pc_96f_kolluk_hap",
-   "baslik": "Hap bilgiler ve saha kartları",
-   "metin": "Sık çıkan bilgiler, süreler ve sayılar, her maddenin kartı ve saha kartları. Kartı çevir, öğren; bilmediklerin tekrar listesine düşer.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "süreler ve sayılar",
-     "yazi": "Süreler bir arada",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_12_tutanak",
+   "ekran_pc": "kolluk:pc_12_tutanak",
+   "baslik": "Elli altı tutanak taslağı",
+   "metin": "Elli altı tutanak taslağı on kategoride. Adını, rütbeni, sicilini ve birimini bir kez yaz; her tutanağa kendiliğinden gelsin. Tarih ve saat de hazır; kopyala ya da paylaş."
   },
   {
-   "id": "kl_soru",
+   "id": "kl_saha",
    "tur": "ekran",
-   "ekran": "tel_96g_kolluk_soru",
-   "ekran_pc": "pc_96g_kolluk_soru",
-   "baslik": "Soru bankası ve gerekçeli cevaplar",
-   "metin": "Kurgusal olaylara dayanan yirmi beş bini aşkın soru. Her cevapta gerekçe ve dayanak maddesi var. Karma test, elli soruluk sınav provası, kanun numarası testi ve görevine özel prova seni bekliyor.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "sınav provası",
-     "yazi": "50 soru, 60 dakika",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      500
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_16_senaryo",
+   "ekran_pc": "kolluk:pc_16_senaryo",
+   "ekran2": "kolluk:tel_17_tercuman",
+   "ekran2_pc": "kolluk:pc_17_tercuman",
+   "baslik": "Saha araçları",
+   "metin": "Saha senaryolarıyla olay yerinde karar vermeyi dene; her seçimin nedeni maddesiyle görünür. Kontrol listeleri, süre hesaplayıcı ve dokuz dilli saha tercümanı da her an elinin altında."
   },
   {
-   "id": "kl_sozluk",
+   "id": "kl_hata",
    "tur": "ekran",
-   "ekran": "tel_96h_kolluk_sozluk",
-   "ekran_pc": "pc_96h_kolluk_sozluk",
-   "baslik": "Kolluk sözlüğü",
-   "metin": "Sekiz yüz altmışı aşkın terim, kısa tanım ve dayanak maddesiyle. Alan seç, ara, kartlarla çalış ya da sözlük testiyle kendini dene.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      326,
-      374,
-      696
-     ],
-     "kelime": "Alan seç",
-     "yazi": "11 alan",
-     "kutu_pc": [
-      248,
-      280,
-      1040,
-      432
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_04_saha",
+   "ekran_pc": "kolluk:pc_04_saha",
+   "baslik": "Sık hatalar ve hap bilgiler",
+   "metin": "Saha sekmesinde görevde en sık yapılan hatalar doğrusuyla; hap bilgiler, saha kartları ve teşkilatlar. Mevzuat sekmesinde ders anlatımları ve kolluk sözlüğü."
   },
   {
-   "id": "kl_hizli",
+   "id": "kl_sartlar",
    "tur": "ekran",
-   "ekran": "tel_93_hizli_cevap",
-   "ekran_pc": "pc_93_hizli_cevap",
-   "baslik": "Hızlı cevap",
-   "metin": "Aramaya ifade alma, gözaltı süresi ya da silah ruhsatı yaz; en üstte kısa cevap, dayanak maddesi ve konuya git bağlantısı çıkar. İnternetsiz çalışır."
+   "ekran": "kolluk:tel_06_sartlar",
+   "ekran_pc": "kolluk:pc_06_sartlar",
+   "ekran2": "kolluk:tel_07_uygun",
+   "ekran2_pc": "kolluk:pc_07_uygun",
+   "baslik": "Başvuru şartları",
+   "metin": "Sınavdan önce okulların ve kurumların başvuru şartlarını gör: on yedi sınavın şartları madde dayanağıyla. Uygun muyum aracına bilgilerini gir; hangi sınava başvurabileceğini hemen öğren."
   },
   {
-   "id": "kl_kariyer",
+   "id": "kl_sinav",
    "tur": "ekran",
-   "ekran": "tel_96i_kolluk_kariyer",
-   "ekran_pc": "pc_96i_kolluk_kariyer",
-   "ekran2": "tel_73_mulakat_provasi",
-   "ekran2_pc": "pc_73_mulakat_provasi",
-   "baslik": "Kariyer ve saha araçları",
-   "metin": "Fiziki yeterlilik kronometresi, mülakat provası, nöbet modu ve terfi takvimi. Polis Akademisi, bekçilik, astsubay ve terfi sınavları da burada.",
-   "isaretler": [
-    {
-     "kutu": [
-      16,
-      150,
-      374,
-      600
-     ],
-     "kelime": "kronometresi",
-     "yazi": "Kariyer araçları",
-     "kutu_pc": [
-      208,
-      126,
-      1156,
-      484
-     ]
-    }
-   ]
+   "ekran": "kolluk:tel_05_sinav",
+   "ekran_pc": "kolluk:pc_05_sinav",
+   "baslik": "Sınava hazırlık",
+   "metin": "Sınav sekmesinde yirmi beş bini aşkın soru var; her cevabın gerekçesi ve dayanak maddesi yanında. Konu testi, deneme, elli soruluk prova ve görevine özel sınav seni bekliyor."
   },
   {
    "id": "kl_kapanis",

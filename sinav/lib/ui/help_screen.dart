@@ -570,7 +570,8 @@ class _GuideVideoScreenState extends State<GuideVideoScreen> {
               onPressed: () => shareGuideVideo(ctx, lang: _lang, id: widget.id, title: widget.title),
             ),
           ),
-          PopupMenuButton<String>(
+          if (GuideVideo.languages.length > 1)
+            PopupMenuButton<String>(
             tooltip: tr('Video dili'),
             icon: const Icon(Icons.translate_rounded),
             onSelected: (l) {
