@@ -71,7 +71,7 @@ class KollukAnaSayfa extends StatelessWidget {
         const SizedBox(height: 14),
         const _HizliCevap(),
         SectionTitle(tr('Saha araçları')),
-        TileGrid(phone: 1, wide: 3, minTile: 220, children: [
+        TileGrid(phone: 2, wide: 4, minTile: 150, children: [
           for (final (i, ad, aciklama, ac) in kollukSahaAraclari())
             FeatureTile(icon: i, title: ad, text: aciklama, textLines: 2, onTap: () => ac(context)),
         ]),

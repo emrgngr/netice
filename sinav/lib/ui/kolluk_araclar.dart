@@ -519,7 +519,7 @@ class _TutanakDetayState extends State<_TutanakDetay> {
             ),
           ),
         SectionTitle(tr('Taslak')),
-        SCard(child: SelectableText(metin, style: TextStyle(color: c.ink, height: 1.5, fontFamily: 'monospace', fontSize: 13))),
+        SCard(child: SelectableText(metin, style: TextStyle(color: c.ink, height: 1.5, fontSize: 13.5))),
       ]),
     );
   }
