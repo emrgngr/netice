@@ -1102,8 +1102,8 @@ class Progress extends ChangeNotifier {
 }
 
 /// Açılış sesi çeşitleri (assets/sounds/acilis_ADI.mp3; klasik → acilis_sinav.mp3).
-/// Netice Kolluk açılışı sessizdir (kullanıcı kararı 2026-12-16); kolluk melodileri
-/// tool/kolluk/melodi.py'de kaynak olarak durur, uygulamaya konmaz.
+/// Netice Kolluk açılışında tek ses vardır: orkestral vuruş (acilis_kolluk.mp3,
+/// kullanıcı kararı 2026-12-16; kaynak tool/kolluk/melodi.py orkestral()).
 const splashTunes = ['enerjik', 'sinematik', 'piyano', 'kristal', 'klasik'];
 
 String splashTuneAsset(String tune) => 'sounds/acilis_${tune == 'klasik' ? 'sinav' : tune}.mp3';

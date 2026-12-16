@@ -204,8 +204,8 @@ class ReadingSettingsScreen extends StatelessWidget {
             ),
         ]),
         const SizedBox(height: 8),
-        // Netice Kolluk açılışı sessiz: ses ayarı ve melodi seçimi yok.
-        if (!AppFlavor.kolluk) SwitchListTile(
+        // Netice Kolluk açılışında tek ses (orkestral vuruş): yalnız aç/kapat.
+        SwitchListTile(
           contentPadding: EdgeInsets.zero,
           value: p.splashSound,
           activeThumbColor: Colors.white,

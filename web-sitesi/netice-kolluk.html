@@ -59,6 +59,10 @@
 .kl-marka .kl-yazi { display: inline-flex; flex-direction: column; font-family: var(--display); line-height: 1; }
 .kl-marka .kl-yazi b { font-weight: 800; font-size: 2.25rem; letter-spacing: -.01em; color: #fff; }
 .kl-marka .kl-yazi i { display: flex; justify-content: space-between; margin-top: .3rem; font-style: normal; font-weight: 800; font-size: 1.4rem; color: #F3D27A; }
+/* Altın varak KOLLUK (logo kararı 2026-12-16): destekleyen tarayıcıda varak geçişi. */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .kl-marka .kl-yazi i { background: linear-gradient(180deg, #FFF6D2 0%, #F1CF73 35%, #D9A93C 65%, #9A6B17 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+}
 .sinav-sayfa .hero .teller { align-self: center; }
 @media (min-width: 980px) { .hero.kl-hero .wrap { grid-template-columns: 1.15fr .85fr; align-items: center; } }
 .kl-sayilar .facts { grid-template-columns: repeat(3, 1fr); }
@@ -90,7 +94,7 @@
     <a class="brand" href="index.html" aria-label="Netice ana sayfa"><picture><source srcset="img/logo_beyaz.png" media="(prefers-color-scheme: dark)"><img class="logo" src="img/logo.png" alt="Netice"></picture></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menü"><span class="m-btn-yazi">Menü</span></button>
     <nav class="menu" id="menu" aria-label="Ana menü">
-      <div class="m-grup aktif"><button type="button" class="m-ac" aria-expanded="false" aria-controls="m-uygulamalar">Uygulamalar</button><div class="m-panel m-mega" id="m-uygulamalar"><div class="m-urunler"><a class="m-urun u-netice" href="index.html"><img src="img/simge.png" alt="" width="44" height="44"><div class="m-yazi"><div class="m-ad">Netice</div><div class="m-acik">Öğretmenler için optik okuma, soru bankası ve sınav analizi</div></div></a><a class="m-urun u-sinav" href="sinav.html"><img src="img/sinav/simge.png" alt="" width="44" height="44"><div class="m-yazi"><div class="m-ad">Netice Sınav</div><div class="m-acik">Öğrenciler için konu anlatımı, deneme ve sınav hazırlığı</div></div></a><a class="m-urun u-kolluk" href="netice-kolluk.html" aria-current="page"><img src="img/sinav/kolluk_logo.svg" alt="" width="44" height="44"><div class="m-yazi"><div class="m-ad">Netice Kolluk</div><div class="m-acik">Polis, jandarma ve askerî personel için mevzuat ve sınav</div></div></a></div><ul class="m-serit"><li><a href="ozellikler.html">Tüm özellikler</a></li><li><a href="ekranlar.html">Ekran görüntüleri</a></li><li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul></div></div>
+      <div class="m-grup aktif"><button type="button" class="m-ac" aria-expanded="false" aria-controls="m-uygulamalar">Uygulamalar</button><div class="m-panel m-mega" id="m-uygulamalar"><div class="m-urunler"><a class="m-urun u-netice" href="index.html"><img src="img/simge.png" alt="" width="44" height="44"><div class="m-yazi"><div class="m-ad">Netice</div><div class="m-acik">Öğretmenler için optik okuma, soru bankası ve sınav analizi</div></div></a><a class="m-urun u-sinav" href="sinav.html"><img src="img/sinav/simge.png" alt="" width="44" height="44"><div class="m-yazi"><div class="m-ad">Netice Sınav</div><div class="m-acik">Öğrenciler için konu anlatımı, deneme ve sınav hazırlığı</div></div></a><a class="m-urun u-kolluk" href="netice-kolluk.html" aria-current="page"><img src="img/sinav/kolluk_simge.png" alt="" width="44" height="44"><div class="m-yazi"><div class="m-ad">Netice Kolluk</div><div class="m-acik">Polis, jandarma ve askerî personel için mevzuat ve sınav</div></div></a></div><ul class="m-serit"><li><a href="ozellikler.html">Tüm özellikler</a></li><li><a href="ekranlar.html">Ekran görüntüleri</a></li><li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul></div></div>
       <div class="m-grup"><button type="button" class="m-ac" aria-expanded="false" aria-controls="m-ogren">Öğren</button><div class="m-panel m-liste" id="m-ogren"><a class="m-kalem" href="kilavuzlar.html"><span class="m-ik" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7h8M8 11h6"/></svg></span><div class="m-yazi"><div class="m-ad">Kullanım kılavuzları</div><div class="m-acik">Üç uygulamanın kılavuzu, 15 dilde PDF</div></div></a><a class="m-kalem" href="akademi.html"><span class="m-ik" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></svg></span><div class="m-yazi"><div class="m-ad">Netice Akademi</div><div class="m-acik">Baştan sona eğitim videoları</div></div></a><a class="m-kalem" href="ornek-raporlar.html"><span class="m-ik" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 16v-3M12 16V9M16 16v-5"/></svg></span><div class="m-yazi"><div class="m-ad">Örnek raporlar</div><div class="m-acik">Karne, analiz ve sınav belgeleri</div></div></a><a class="m-kalem" href="ekranlar.html"><span class="m-ik" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><div class="m-yazi"><div class="m-ad">Ekranlar</div><div class="m-acik">Telefon ve bilgisayar ekran görüntüleri</div></div></a></div></div>
       <a class="m-duz" href="ozellikler.html#fiyatlar">Fiyatlar</a>
       <a class="m-duz" href="neden-netice.html">Neden Netice?</a>
@@ -104,7 +108,7 @@
   <section class="hero sinav-hero kl-hero">
     <div class="wrap">
       <div class="hero-copy">
-        <div class="kl-marka"><img src="img/sinav/kolluk_serit_koyu_zemin.svg" alt="" width="78" height="67" aria-hidden="true"><span class="kl-yazi" translate="no" role="img" aria-label="Netice Kolluk"><b>Netice</b><i aria-hidden="true"><span>K</span><span>O</span><span>L</span><span>L</span><span>U</span><span>K</span></i></span></div>
+        <div class="kl-marka"><img src="img/sinav/kolluk_izgara_koyu_zemin.svg" alt="" width="67" height="67" aria-hidden="true"><span class="kl-yazi" translate="no" role="img" aria-label="Netice Kolluk"><b>Netice</b><i aria-hidden="true"><span>K</span><span>O</span><span>L</span><span>L</span><span>U</span><span>K</span></i></span></div>
         <p class="kl-slogan"><b>Netice Kolluk Akademi</b> · Sahada doğru karar, sınavda net başarı.</p>
         <span class="eyebrow">Polis · Jandarma · Sahil Güvenlik · Bekçi · Askerî personel · Gümrük muhafaza · İnfaz ve koruma · Özel güvenlik</span>
         <h1>Görevin için ne gerekiyorsa <span class="pembe">tek yerde.</span></h1>
@@ -328,7 +332,7 @@
           <thead>
             <tr>
               <th scope="col">Özellik</th>
-              <th scope="col" class="me"><img src="img/sinav/kolluk_logo.svg" alt="" width="28" height="28" aria-hidden="true">Netice Kolluk Pro</th>
+              <th scope="col" class="me"><img src="img/sinav/kolluk_simge.png" alt="" width="28" height="28" aria-hidden="true">Netice Kolluk Pro</th>
               <th scope="col">Tek sınav uygulamaları</th>
               <th scope="col">Basılı kitap setleri</th>
               <th scope="col">Online video kursları</th>
@@ -372,7 +376,7 @@
   <section class="band dark" id="indir">
     <div class="wrap">
       <div class="head kl-dl-head">
-        <img class="kl-indir-logo" src="img/sinav/kolluk_serit_koyu_zemin.svg" alt="" width="104" height="89" aria-hidden="true">
+        <img class="kl-indir-logo" src="img/sinav/kolluk_izgara_koyu_zemin.svg" alt="" width="89" height="89" aria-hidden="true">
         <span class="eyebrow">İndir</span>
         <h2>Netice Kolluk'u cihazına kur</h2>
         <p class="lead">Telefon, tablet ve bilgisayar için ayrı uygulama. Ücretsiz iner, hesap istemez. Mağazalarda yayına girdiği gün bağlantılar burada açılır.</p>

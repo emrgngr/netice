@@ -8,15 +8,16 @@ import '../l10n/l10n.dart';
 import 'kolluk_logo.dart' show kollukAltin, kollukAltinKoyu;
 import 'splash_scene.dart' show SplashBeat;
 
-/// Netice Kolluk açılışı ("Altın mühür"), açılış sesiyle eş zamanlı:
-/// 1. Resmî belge gibi ince bir çerçeve kenarlardan çizilir; ortada güvenlik
-///    kâğıtlarındaki gibi ince altın gülbezek (guilloche) desen dönerek belirir.
-/// 2. Simgenin kare çerçevesi altın kalemle çizilir; üç rütbe şeridi ilk üç
-///    notada ince çizgi olarak yazılır.
-/// 3. Beşinci notada kare laciverde boyanır, şeritler altın varakla dolar.
-/// 4. Güçlü vuruşta simge kabartma gibi parlar: üzerinden ışık geçer, köşesinde
-///    yıldız parıltısı; gülbezek bir an aydınlanır.
-/// 5. "Netice" alttan, KOLLUK soldan perde açılır gibi belirir; çizgi ve slogan.
+/// Netice Kolluk açılışı ("Altın kalem"), orkestral açılış sesiyle eş zamanlı:
+/// 1. Resmî belge gibi ince bir çerçeve kenarlardan çizilir; Selçuklu yıldız
+///    deseni merkezden dalga gibi yayılır, simgenin çevresinde büyük yıldız.
+/// 2. Lacivert kare altın kalemle çizilir; boş halkalar belirir.
+/// 3. Altın bir kalem Netice'nin N harfini yazar; geçtiği hücrelere inci
+///    daireler altın halka dalgasıyla düşer.
+/// 4. Vuruşta kalem N'nin ucuna varır: zümrüt onay patlar, altın ışınlar ve
+///    varak tozu saçılır, kabartma ışığı kareden geçer.
+/// 5. "Netice" alttan yükselir; altın varaklı KOLLUK N'nin altından başlayıp
+///    soldan perde gibi açılır, üzerinden ışık geçer; çizgi ve slogan.
 /// [t] 0..1 = 0..3,2 sn (SplashScreen sürer).
 class KollukSplashScene extends StatelessWidget {
   final double t;
@@ -40,7 +41,12 @@ class KollukSplashScene extends StatelessWidget {
         final gold = night ? kollukAltin : kollukAltinKoyu;
         final textTop = cy + icon / 2 + (wide ? 40 : 32);
         final nSize = wide ? 62.0 : 46.0;
-        final kSize = nSize * .44;
+        final kSize = nSize * .40;
+        final nStyle = TextStyle(fontFamily: 'PlusJakartaSans', fontSize: nSize, height: 1.05, fontWeight: FontWeight.w800, letterSpacing: -1.2, color: ink);
+        final olc = TextPainter(text: TextSpan(text: 'Netice', style: nStyle), textDirection: TextDirection.ltr, textScaler: MediaQuery.textScalerOf(context))..layout();
+        final nWidth = olc.width - 1.2;
+        olc.dispose();
+        final isilti = -.2 + 1.4 * _seg(hit + .17, hit + .27, Curves.easeInOutSine);
 
         return Stack(children: [
           Positioned.fill(child: CustomPaint(painter: _Sahne(t: t, night: night, merkez: Offset(s.width / 2, cy), ikon: icon))),
@@ -55,21 +61,47 @@ class KollukSplashScene extends StatelessWidget {
                   heightFactor: 1,
                   child: Transform.translate(
                     offset: Offset(0, nSize * 1.1 * (1 - word)),
-                    child: Text('Netice',
-                        style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: nSize, height: 1.05, fontWeight: FontWeight.w800, letterSpacing: -1.2, color: ink)),
+                    child: Text('Netice', style: nStyle),
                   ),
                 ),
               ),
               SizedBox(height: nSize * .12),
-              // KOLLUK soldan sağa perde açılır gibi.
+              // KOLLUK: N'nin altından başlar, "Netice" genişliğine oturur;
+              // altın varak, soldan perde açılır gibi belirir, üzerinden ışık geçer.
               ShaderMask(
                 blendMode: BlendMode.dstIn,
                 shaderCallback: (r) => LinearGradient(
                   colors: const [Colors.white, Colors.white, Colors.transparent],
                   stops: [0, math.max(0, perde * 1.15 - .15), math.max(.0001, perde * 1.15)],
                 ).createShader(r),
-                child: Text(AppFlavor.altYazi,
-                    style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: kSize, height: 1, fontWeight: FontWeight.w900, letterSpacing: kSize * .62, color: gold)),
+                child: ShaderMask(
+                  blendMode: BlendMode.srcATop,
+                  shaderCallback: (r) => LinearGradient(
+                    colors: [Colors.white.withValues(alpha: 0), Colors.white.withValues(alpha: night ? .85 : .6), Colors.white.withValues(alpha: 0)],
+                    stops: [math.max(0, isilti - .12), isilti, math.min(1, isilti + .12)],
+                  ).createShader(r),
+                  child: ShaderMask(
+                    blendMode: BlendMode.srcIn,
+                    shaderCallback: (r) => LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: night
+                          ? const [Color(0xFFFFF6D2), Color(0xFFF1CF73), Color(0xFFD9A93C), Color(0xFF9A6B17)]
+                          : const [Color(0xFFE9C46A), Color(0xFFB98B2E), Color(0xFF8A6414), Color(0xFF6E4E0C)],
+                      stops: const [0, .35, .65, 1],
+                    ).createShader(r),
+                    child: SizedBox(
+                      width: nWidth,
+                      child: Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          for (final ch in AppFlavor.altYazi.split(''))
+                            Text(ch, style: TextStyle(fontFamily: 'PlusJakartaSans', fontSize: kSize, height: 1, fontWeight: FontWeight.w800, color: gold)),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
               ),
               SizedBox(height: wide ? 22 : 18),
               Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -143,8 +175,6 @@ class _Sahne extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     final hit = SplashBeat.hit;
-    final altinA = night ? const Color(0xFFF8E2A0) : const Color(0xFFD9A93C);
-    final altinB = night ? const Color(0xFFC99A34) : const Color(0xFF8A6414);
     final cizgi = night ? kollukAltin : kollukAltinKoyu;
 
     // 1) Zemin.
@@ -272,83 +302,229 @@ class _Sahne extends CustomPainter {
       }
     }
 
-    // 4) Simge.
+    // 4) Simge: Netice logosu. Lacivert kare altın kalemle çizilir, sonra
+    // altın bir kalem N harfini yazar; kalem geçtikçe inci daireler düşer,
+    // boş halkalar belirir. Kalem N'nin ucuna (sağ üst) vuruşta varır ve
+    // zümrüt onay patlar.
     final kenar = ikon;
     final kare = RRect.fromRectAndRadius(Rect.fromCenter(center: merkez, width: kenar, height: kenar), Radius.circular(kenar * .23));
-    final dolgu = _seg(_n(4) - .01, _n(4) + .07, Curves.easeOutCubic);
-    // Kare dolgusu (lacivert) ve gölge.
+    final dolgu = _seg(_n(0), _n(1) + .04, Curves.easeOutCubic);
     if (dolgu > 0) {
       canvas.drawRRect(
         kare.shift(Offset(0, kenar * .05)),
         Paint()
-          ..color = Colors.black.withValues(alpha: (night ? .45 : .22) * dolgu)
-          ..maskFilter = MaskFilter.blur(BlurStyle.normal, kenar * .08),
+          ..color = Colors.black.withValues(alpha: (night ? .5 : .25) * dolgu)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, kenar * .09),
       );
       canvas.drawRRect(
         kare,
         Paint()
-          ..shader = ui.Gradient.linear(kare.outerRect.topLeft, kare.outerRect.bottomRight, [
-            Color.lerp(const Color(0x00213876), const Color(0xFF2A438C), dolgu)!,
-            Color.lerp(const Color(0x00081130), const Color(0xFF081130), dolgu)!,
+          ..shader = ui.Gradient.linear(kare.outerRect.topCenter, kare.outerRect.bottomCenter, [
+            const Color(0xFF0E2048).withValues(alpha: dolgu),
+            const Color(0xFF040B22).withValues(alpha: dolgu),
           ]),
       );
+      // Izgaranın arkasında zümrüt ışık; vuruşta parlar.
+      final zIsik = dolgu * (.55 + .45 * _seg(_n(3), hit) + .6 * parla);
+      canvas.save();
+      canvas.clipRRect(kare);
+      canvas.drawCircle(
+        merkez,
+        kenar * .7,
+        Paint()
+          ..shader = ui.Gradient.radial(merkez, kenar * .7, [
+            const Color(0xFF1E8C7A).withValues(alpha: (.42 * zIsik).clamp(0.0, 1.0)),
+            const Color(0xFF1E8C7A).withValues(alpha: 0),
+          ]),
+      );
+      canvas.restore();
     }
-    // Kare çerçevesi altın kalemle çizilir.
-    final cerceve = _seg(_n(0) - .06, _n(2) + .02, Curves.easeInOutCubic);
+    final cerceve = _seg(_n(0) - .08, _n(1) + .02, Curves.easeInOutCubic);
     canvas.drawPath(
       _kes(Path()..addRRect(kare), cerceve),
       Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = math.max(1.2, kenar * .012)
-        ..color = (dolgu > 0 ? const Color(0xFFE9C46A) : cizgi).withValues(alpha: .9),
+        ..color = const Color(0xFFE9C46A).withValues(alpha: dolgu > 0 ? .55 : .9),
     );
 
-    // Şeritler: önce ince çizgi (yazılır), sonra varakla kalınlaşır.
-    final birim = kenar / 200;
-    final sol = merkez.dx - kenar / 2, ust = merkez.dy - kenar / 2;
-    Offset p(double x, double y) => Offset(sol + x * birim, ust + y * birim);
-    final kalin = _seg(_n(4), _n(4) + .08, Curves.easeOutBack);
-    for (var i = 0; i < 3; i++) {
-      final b = [146.0, 116.0, 86.0][i];
-      final yol = Path()
-        ..moveTo(p(46, b).dx, p(46, b).dy)
-        ..lineTo(p(100, b - 34).dx, p(100, b - 34).dy)
-        ..lineTo(p(154, b).dx, p(154, b).dy);
-      final yaz = _seg(_n(i) - .02, _n(i) + .07, Curves.easeInOutCubic);
-      if (yaz <= 0) continue;
-      final w = (2.2 + (18 - 2.2) * kalin) * birim;
-      final varakA = dolgu > .5 ? const Color(0xFFF8E2A0) : altinA;
-      final varakB = dolgu > .5 ? const Color(0xFFC99A34) : altinB;
-      canvas.drawPath(
-        _kes(yol, yaz),
-        Paint()
-          ..style = PaintingStyle.stroke
-          ..strokeCap = StrokeCap.round
-          ..strokeJoin = StrokeJoin.round
-          ..strokeWidth = w
-          ..shader = ui.Gradient.linear(p(100, b - 34), p(100, b), [varakA, varakB]),
-      );
-      // Kalemin ucu: yazarken küçük parlak nokta.
-      if (yaz < 1) {
-        final m = yol.computeMetrics().fold<double>(0, (a, m) => a + m.length);
-        final ucYol = _kes(yol, yaz).computeMetrics().toList();
-        if (ucYol.isNotEmpty) {
-          final son = ucYol.last;
-          final tan = son.getTangentForOffset(son.length);
-          if (tan != null && m > 0) {
+    // Izgara hücreleri.
+    final g = kenar * .64;
+    final adim = g / 4;
+    final rad = adim * .37;
+    Offset hc(int x, int y) => Offset(merkez.dx - g / 2 + adim * (x + .5), merkez.dy - g / 2 + adim * (y + .5));
+    // Kalemin yolu: sol sütun aşağıdan yukarı, çapraz aşağı, sağ sütun yukarı.
+    final nYol = Path()
+      ..moveTo(hc(0, 3).dx, hc(0, 3).dy)
+      ..lineTo(hc(0, 0).dx, hc(0, 0).dy)
+      ..lineTo(hc(3, 3).dx, hc(3, 3).dy)
+      ..lineTo(hc(3, 0).dx, hc(3, 0).dy);
+    final nOlcu = nYol.computeMetrics().first;
+    final kalem = _seg(_n(1) + .02, hit - .015, Curves.easeInOutSine);
+    // Her inci, kalem onun merkezine vardığında düşer.
+    double varis(Offset o) {
+      var en = 0.0, enYakin = double.infinity;
+      for (var k = 0.0; k <= 1.0001; k += 1 / 120) {
+        final tg = nOlcu.getTangentForOffset(nOlcu.length * k);
+        if (tg == null) continue;
+        final d = (tg.position - o).distance;
+        if (d < enYakin) {
+          enYakin = d;
+          en = k;
+        }
+      }
+      return en;
+    }
+
+    const satirlar = [
+      [1, 0, 0, 2],
+      [1, 1, 0, 1],
+      [1, 0, 1, 1],
+      [1, 0, 0, 1],
+    ];
+    final halka = _seg(_n(1) + .03, _n(3), Curves.easeInOutCubic);
+    for (var y = 0; y < 4; y++) {
+      for (var x = 0; x < 4; x++) {
+        final o = hc(x, y);
+        switch (satirlar[y][x]) {
+          case 0:
+            // Boş halka: altın kalemle çizilip cam halkaya döner.
+            if (halka > 0) {
+              canvas.drawArc(
+                Rect.fromCircle(center: o, radius: rad * .88),
+                -math.pi / 2,
+                2 * math.pi * halka,
+                false,
+                Paint()
+                  ..style = PaintingStyle.stroke
+                  ..strokeWidth = math.max(1, rad * .16)
+                  ..color = Color.lerp(const Color(0xFFE9C46A), const Color(0xFF8DB3D6), halka)!.withValues(alpha: .75),
+              );
+            }
+          case 1:
+            final v = varis(o);
+            final d = kalem <= 0 ? 0.0 : ((kalem - v + .02) / .09).clamp(0.0, 1.0);
+            if (d <= 0) continue;
+            final olcek = Curves.easeOutBack.transform(d);
+            // İnci: üstten ışıklı, alttan gölgeli.
+            canvas.drawCircle(o.translate(0, rad * .12), rad * olcek, Paint()..color = Colors.black.withValues(alpha: .35 * d));
             canvas.drawCircle(
-              tan.position,
-              kenar * .035,
+              o,
+              rad * olcek,
               Paint()
-                ..shader = ui.Gradient.radial(tan.position, kenar * .035, [Colors.white.withValues(alpha: .95), altinA.withValues(alpha: 0)]),
+                ..shader = ui.Gradient.radial(o.translate(-rad * .35, -rad * .4), rad * 1.3, const [Colors.white, Color(0xFFF4F0E6), Color(0xFFCFC6B0)], const [0, .5, 1]),
             );
-          }
+            // Düşüşte açılan altın halka dalgası.
+            if (d < 1) {
+              canvas.drawCircle(
+                o,
+                rad * (1 + 1.4 * d),
+                Paint()
+                  ..style = PaintingStyle.stroke
+                  ..strokeWidth = math.max(.8, rad * .1)
+                  ..color = const Color(0xFFF1CF73).withValues(alpha: .8 * (1 - d)),
+              );
+            }
+          default:
+            // Zümrüt onay: vuruşta patlar.
+            final on = _seg(hit - .005, hit + .06, Curves.easeOutBack);
+            if (on <= 0) continue;
+            final r = rad * 1.05 * on;
+            canvas.drawCircle(
+              o,
+              r * 2.6,
+              Paint()..shader = ui.Gradient.radial(o, r * 2.6, [const Color(0xFF34D399).withValues(alpha: .55 * parla.clamp(0.0, 1.0)), const Color(0x0034D399)]),
+            );
+            canvas.drawCircle(o, r, Paint()..shader = ui.Gradient.linear(o.translate(0, -r), o.translate(0, r), const [Color(0xFF34D399), Color(0xFF059669)]));
+            canvas.drawCircle(
+              o,
+              r,
+              Paint()
+                ..style = PaintingStyle.stroke
+                ..strokeWidth = r * .12
+                ..color = Colors.white.withValues(alpha: .9),
+            );
+            final ck = _seg(hit + .01, hit + .07, Curves.easeOutCubic);
+            final tik = Path()
+              ..moveTo(o.dx - r * .45, o.dy + r * .02)
+              ..lineTo(o.dx - r * .1, o.dy + r * .38)
+              ..lineTo(o.dx + r * .5, o.dy - r * .35);
+            canvas.drawPath(
+              _kes(tik, ck),
+              Paint()
+                ..style = PaintingStyle.stroke
+                ..strokeWidth = r * .26
+                ..strokeCap = StrokeCap.round
+                ..strokeJoin = StrokeJoin.round
+                ..color = Colors.white,
+            );
         }
       }
     }
 
-    // 5) Vuruş: kabartma ışığı kareden geçer, köşede yıldız parıltısı.
-    final gecis = _seg(hit - .01, hit + .12, Curves.easeInOutSine);
+    // Altın kalem izi (N) ve ucu; vuruştan sonra söner.
+    final izSon = 1 - _seg(hit, hit + .10);
+    if (kalem > 0 && izSon > 0) {
+      final iz = _kes(nYol, kalem);
+      canvas.drawPath(
+        iz,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = rad * .55
+          ..strokeCap = StrokeCap.round
+          ..strokeJoin = StrokeJoin.round
+          ..color = const Color(0xFFF1CF73).withValues(alpha: .10 * izSon)
+          ..maskFilter = MaskFilter.blur(BlurStyle.normal, rad * .35),
+      );
+      canvas.drawPath(
+        iz,
+        Paint()
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = math.max(1, rad * .09)
+          ..strokeCap = StrokeCap.round
+          ..strokeJoin = StrokeJoin.round
+          ..color = const Color(0xFFF1CF73).withValues(alpha: .55 * izSon),
+      );
+      final uc = nOlcu.getTangentForOffset(nOlcu.length * kalem)?.position;
+      if (uc != null && kalem < 1) {
+        canvas.drawCircle(
+          uc,
+          rad * .9,
+          Paint()
+            ..blendMode = BlendMode.plus
+            ..shader = ui.Gradient.radial(uc, rad * .9, [Colors.white.withValues(alpha: .95), const Color(0xFFF1CF73).withValues(alpha: .5), const Color(0x00F1CF73)], const [0, .35, 1]),
+        );
+      }
+    }
+
+    // 5) Vuruş: altın ışınlar ve varak tozu onaydan saçılır, kabartma ışığı
+    // kareden geçer, köşede yıldız parıltısı.
+    final cOnay = hc(3, 0);
+    final sac = _seg(hit, hit + .2, Curves.easeOutCubic);
+    if (sac > 0 && sac < 1) {
+      final isin = Paint()..blendMode = BlendMode.plus;
+      for (var k = 0; k < 12; k++) {
+        final a = k * math.pi / 6 + math.pi / 12;
+        final u = Offset(math.cos(a), math.sin(a));
+        final b0 = cOnay + u * (rad * 1.3 + kenar * .25 * sac);
+        final b1 = cOnay + u * (rad * 1.3 + kenar * (.25 + (k.isEven ? .55 : .35)) * sac);
+        isin.shader = ui.Gradient.linear(b0, b1, [const Color(0xFFF1CF73).withValues(alpha: .7 * (1 - sac)), const Color(0x00F1CF73)]);
+        isin.strokeWidth = math.max(1, rad * .14);
+        canvas.drawLine(b0, b1, isin);
+      }
+      final rnd = math.Random(7);
+      for (var k = 0; k < 46; k++) {
+        final a = rnd.nextDouble() * 2 * math.pi;
+        final hiz = .35 + rnd.nextDouble() * .9;
+        final pos = cOnay + Offset(math.cos(a), math.sin(a)) * kenar * hiz * sac + Offset(0, kenar * .35 * sac * sac);
+        canvas.drawCircle(
+          pos,
+          math.max(.7, rad * (.08 + rnd.nextDouble() * .12)) * (1 - sac * .5),
+          Paint()..color = Color.lerp(const Color(0xFFFFF6D2), const Color(0xFFD9A93C), rnd.nextDouble())!.withValues(alpha: (1 - sac) * .95),
+        );
+      }
+    }
+    final gecis = _seg(hit + .02, hit + .16, Curves.easeInOutSine);
     if (gecis > 0 && gecis < 1) {
       canvas.save();
       canvas.clipRRect(kare);
@@ -359,16 +535,16 @@ class _Sahne extends CustomPainter {
           ..blendMode = BlendMode.plus
           ..shader = ui.Gradient.linear(Offset(x - kenar * .25, kare.top), Offset(x + kenar * .25, kare.bottom), [
             Colors.white.withValues(alpha: 0),
-            Colors.white.withValues(alpha: .38),
+            Colors.white.withValues(alpha: .30),
             Colors.white.withValues(alpha: 0),
           ], [0, .5, 1]),
       );
       canvas.restore();
     }
-    final yildiz = _seg(hit + .03, hit + .09) * (1 - _seg(hit + .10, hit + .20));
+    final yildiz = _seg(hit + .04, hit + .10) * (1 - _seg(hit + .11, hit + .22));
     if (yildiz > 0) {
-      final c = Offset(kare.right - kenar * .12, kare.top + kenar * .12);
-      final L = kenar * .32 * yildiz;
+      final c = Offset(kare.left + kenar * .1, kare.bottom - kenar * .1);
+      final L = kenar * .3 * yildiz;
       final yp = Paint()
         ..shader = ui.Gradient.radial(c, L, [Colors.white, const Color(0x00FFFFFF)])
         ..blendMode = BlendMode.plus;

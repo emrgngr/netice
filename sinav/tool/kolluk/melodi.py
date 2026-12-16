@@ -576,9 +576,44 @@ def sinema(path):
     m.reverb(0.32, 2.6)
     m.yaz(path)
 
+def tremolo(f, dur, amp):
+    """Kontrbas/çello tremolosu, sona doğru kabarır."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    s = sum(np.sin(2 * np.pi * f * k * t * (1 + 0.002 * d)) / k ** 1.3 for k in range(1, 7) for d in (-1, 1))
+    return amp * s * (0.6 + 0.4 * np.sin(2 * np.pi * 13 * t)) * (t / dur) ** 2.5
+
+
+def orkestral(path):
+    """Uygulamadaki açılış sesi (acilis_kolluk.mp3): HIT'e kadar sessiz, son
+    0,9 sn kontrbas + timpani kabarması, logoda tutti re minör vuruş."""
+    m = Mix()
+    L = 0.9
+    for nn, amp in [(26, 0.22), (38, 0.16), (45, 0.1)]:
+        m.add(HIT - L, tremolo(hz(nn), L, amp), 0)
+    t0 = HIT - L
+    while t0 < HIT - 0.04:
+        m.add(t0, timpani(hz(38), 0.35, 0.12 + 0.45 * ((t0 - (HIT - L)) / L) ** 2), 0)
+        t0 += 0.06
+    m.add(HIT, timpani(hz(26), 2.2, 1.0), 0)
+    m.add(HIT, timpani(hz(38), 1.8, 0.7), 0)
+    m.add(HIT, boom(2.2, 0.9, 68, 28), 0)
+    m.add(HIT, bas_dusus(2.2, 0.6, 80, 30), 0)
+    for nn, pan, amp in [(26, 0, 0.4), (38, -0.2, 0.38), (45, 0.2, 0.3), (50, 0, 0.26), (53, -0.1, 0.2)]:
+        m.add(HIT, brass(hz(nn), 2.6, bright=0.8, det=(-0.004, 0, 0.004), a=0.02, d=0.5, sus=0.45) * amp, pan)
+    for nn, pan, amp in [(38, -0.3, 0.35), (50, 0.3, 0.3), (57, -0.2, 0.22), (62, 0.2, 0.18)]:
+        m.add(HIT, yayli(hz(nn), 2.8, a=0.03, amp=amp), pan)
+    for nn, amp in [(50, 0.25), (57, 0.2), (62, 0.15)]:
+        m.add(HIT + 0.05, koro(hz(nn), 2.6, a=0.15, amp=amp), 0)
+    m.add(HIT, crash(2.4, 0.18), 0)
+    m.add(HIT, gong(3.0, 0.25, 55), 0)
+    m.reverb(0.42, 3.2)
+    m.yaz(path)
+
+
 if __name__ == '__main__':
     out = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
     out.mkdir(parents=True, exist_ok=True)
+    orkestral(out / 'kolluk_orkestral.wav')
     sinema(out / 'kolluk_sinema.wav')
     muhur(out / 'kolluk_muhur.wav')
     toren(out / 'kolluk_toren.wav')

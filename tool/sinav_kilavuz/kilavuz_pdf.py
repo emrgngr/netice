@@ -272,7 +272,7 @@ def rakam(c, x, y, n, r=9):
 
 def logo(c, x, y, boy):
     if KOLLUK:
-        # Rütbe şeridi (kullanıcı kararı 2026-12-16), köşeleri yuvarlatılmış.
+        # Netice ızgarası + altın varaklı KOLLUK (kullanıcı kararı 2026-12-16), köşeleri yuvarlatılmış.
         c.saveState()
         p = c.beginPath()
         p.roundRect(x, y, boy, boy, boy * 0.22)

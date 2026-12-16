@@ -32,7 +32,7 @@ def grup(gid, ad, ic, sinif, aktif):
 def header(sayfa, indir_href):
     uyg = [('index.html','img/simge.png','Netice','Öğretmenler için optik okuma, soru bankası ve sınav analizi','u-netice'),
            ('sinav.html','img/sinav/simge.png','Netice Sınav','Öğrenciler için konu anlatımı, deneme ve sınav hazırlığı','u-sinav'),
-           ('netice-kolluk.html','img/sinav/kolluk_logo.svg','Netice Kolluk','Polis, jandarma ve askerî personel için mevzuat ve sınav','u-kolluk')]
+           ('netice-kolluk.html','img/sinav/kolluk_simge.png','Netice Kolluk','Polis, jandarma ve askerî personel için mevzuat ve sınav','u-kolluk')]
     u = '<div class="m-urunler">' + ''.join(urun(*x, sayfa) for x in uyg) + '</div>'
     u += ('<ul class="m-serit"><li><a href="ozellikler.html">Tüm özellikler</a></li><li><a href="ekranlar.html">Ekran görüntüleri</a></li>'
           '<li><a href="ornek-raporlar.html">Örnek raporlar</a></li></ul>')
