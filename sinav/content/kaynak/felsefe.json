@@ -5098,7 +5098,7 @@
       "[(p ∨ q) ∧ p] → ¬q"
      ],
      "a": 2,
-     "e": "Modus tollens, p → q ve ¬q öncüllerinden ¬p'ye varır; bunun önerme biçimi [(p → q) ∧ ¬q] → ¬p'dir ve her satırda doğrudur. İkinci ve üçüncü seçenekler ardılı onaylama ile öncülü olumsuzlama hatalarının biçimleridir ve totoloji değildir.",
+     "e": "Modus tollens, p → q ve ¬q öncüllerinden ¬p'ye varır; bunun önerme biçimi [(p → q) ∧ ¬q] → ¬p'dir ve her satırda doğrudur. [(p → q) ∧ q] → p ve [(p → q) ∧ ¬p] → ¬q seçenekleri ardılı onaylama ile öncülü olumsuzlama hatalarının biçimleridir ve totoloji değildir.",
      "l": 3
     },
     {

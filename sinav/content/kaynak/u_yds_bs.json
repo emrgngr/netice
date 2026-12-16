@@ -473,7 +473,7 @@
       "Başvurmadığım için ilanı öğrenemedim."
      ],
      "a": 2,
-     "e": "'Da sam saznao' (öğrenmiş olsaydım) ve 'prijavio bih se' (başvururdum) geçmişe ait gerçek dışı koşuldur; Türkçede doğal karşılığı '-seydim ... -rdım'dır. İkinci seçenek gerçekleşmiş olay bildirir; üçüncüsü öğrenmenin gerçekleştiğini söyleyerek koşulu bozar; dördüncüsü gerçek gelecek koşuldur; beşincisi neden-sonucu tersine çevirir. Çeviride koşulun gerçek dışılığını korumak puanın anahtarıdır.",
+     "e": "'Da sam saznao' (öğrenmiş olsaydım) ve 'prijavio bih se' (başvururdum) geçmişe ait gerçek dışı koşuldur; Türkçede doğal karşılığı '-seydim ... -rdım'dır. 'Öğrenir öğrenmez başvurdum' gerçekleşmiş olay bildirir; 'öğrenmiştim ama başvurmadım' öğrenmenin gerçekleştiğini söyleyerek koşulu bozar; 'öğrenirsem başvuracağım' gerçek gelecek koşuldur; 'başvurmadığım için öğrenemedim' neden-sonucu tersine çevirir. Çeviride koşulun gerçek dışılığını korumak puanın anahtarıdır.",
      "l": 3
     },
     {
@@ -723,7 +723,7 @@
       "Građani su prošle sedmice tražili novi park u centru grada."
      ],
      "a": 1,
-     "e": "Türkçe cümlede özne belediyedir (općina), eylem karar vermektir, zaman geçen haftadır (prošle sedmice), kararın içeriği yeni park yapılmasıdır. Doğru seçenek dördünü de korur. İkinci seçenek zamanı geleceğe kaydırır; üçüncüsü kararı gerçekleşmiş bir açılışa çevirir; dördüncüsü içeriği tersine çevirir (kapatma); beşincisi özneyi değiştirir (vatandaşlar talep etti).",
+     "e": "Türkçe cümlede özne belediyedir (općina), eylem karar vermektir, zaman geçen haftadır (prošle sedmice), kararın içeriği yeni park yapılmasıdır. Doğru seçenek dördünü de korur. 'sljedeće sedmice odlučiti' zamanı geleceğe kaydırır; 'otvoren je' kararı gerçekleşmiş bir açılışa çevirir; 'zatvori park' içeriği tersine çevirir (kapatma); 'Građani su tražili' özneyi değiştirir (vatandaşlar talep etti).",
      "l": 1
     },
     {
@@ -736,7 +736,7 @@
       "Stručnjaci su prouzrokovali veliku štetu jer nisu upozorili na poplavu."
      ],
      "a": 2,
-     "e": "'-saydı ... -mazdı' geçmişe ait gerçek dışı koşuldur; Boşnakçada 'da + perfekt (edilgen: su uzeta u obzir), kondicional (ne bi prouzrokovala)' ile verilir. İkinci seçenek koşulu gerçekleşmiş olaya çevirir; üçüncüsü gerçek gelecek koşuldur; dördüncüsü tavız kurar ve zararı tamamen siler; beşincisi rolleri değiştirir (zarara uzmanlar yol açtı). Rol değişimi en sinsi çeldiricidir.",
+     "e": "'-saydı ... -mazdı' geçmişe ait gerçek dışı koşuldur; Boşnakçada 'da + perfekt (edilgen: su uzeta u obzir), kondicional (ne bi prouzrokovala)' ile verilir. 'uzeta su u obzir, pa' koşulu gerçekleşmiş olaya çevirir; 'Ako stručnjaci budu upozorili' gerçek gelecek koşuldur; 'Iako su stručnjaci upozoravali' tavız kurar ve zararı tamamen siler; 'Stručnjaci su prouzrokovali' rolleri değiştirir (zarara uzmanlar yol açtı). Rol değişimi en sinsi çeldiricidir.",
      "l": 3
     },
     {
@@ -749,7 +749,7 @@
       "Uyumadan önce ekran karşısında zaman geçirmemeliyiz."
      ],
      "a": 0,
-     "e": "'Što više ..., to manje ...' orantı kalıbıdır: 'ne kadar çok ..., o kadar az ...'. Doğru çeviri bu ters orantıyı korur. İkinci seçenek orantıyı mutlak bir yargıya (hiç uyumuyoruz) çevirir; üçüncüsü neden-sonuç yönünü tersine çevirir; dördüncüsü orantının yönünü bozar; beşincisi metinde olmayan bir öğüt ekler. Orantı yapılarında iki yarının yönünü ayrı ayrı kontrol edin.",
+     "e": "'Što više ..., to manje ...' orantı kalıbıdır: 'ne kadar çok ..., o kadar az ...'. Doğru çeviri bu ters orantıyı korur. 'Hiç uyumuyoruz' diyen seçenek orantıyı mutlak bir yargıya çevirir; 'az uyuduğumuz için' neden-sonuç yönünü tersine çevirir; 'az zaman geçirirsek daha az uyuruz' orantının yönünü bozar; 'zaman geçirmemeliyiz' metinde olmayan bir öğüt ekler. Orantı yapılarında iki yarının yönünü ayrı ayrı kontrol edin.",
      "l": 2
     },
     {
@@ -762,7 +762,7 @@
       "Raporun yalnızca bir kısmını okuyup sorunun ciddi olmadığına karar verdi."
      ],
      "a": 1,
-     "e": "'Tek kad' (ancak ... -ince, daha önce değil) anlamanın geç gerçekleştiğini vurgular; 'cijeli izvještaj' raporun tamamıdır; 'koliko je ozbiljan' ne kadar ciddi olduğu. Doğru çeviri üç öğeyi de korur. İkinci seçenek okumayı ortadan kaldırır; üçüncüsü anlamayı olumsuzlar; dördüncüsü eylemlerin sırasını tersine çevirir; beşincisi 'tamamı'nı 'bir kısmı'na, ciddiyeti de olumsuza çevirir.",
+     "e": "'Tek kad' (ancak ... -ince, daha önce değil) anlamanın geç gerçekleştiğini vurgular; 'cijeli izvještaj' raporun tamamıdır; 'koliko je ozbiljan' ne kadar ciddi olduğu. Doğru çeviri üç öğeyi de korur. 'Raporu okumadan' okumayı ortadan kaldırır; 'ciddiyetini anlayamadı' anlamayı olumsuzlar; 'anlayınca okumayı bıraktı' eylemlerin sırasını tersine çevirir; 'yalnızca bir kısmını' seçeneği 'tamamı'nı 'bir kısmı'na, ciddiyeti de olumsuza çevirir.",
      "l": 3
     },
     {
@@ -775,7 +775,7 @@
       "Zbog utakmice niko nije obraćao pažnju na vrijeme."
      ],
      "a": 1,
-     "e": "'Uprkos + D' ile 'iako + cümle' aynı tavız ilişkisini kurar; 'odigrana prema planu' (plana göre oynandı) ile 'nije odgođena' (ertelenmedi) eş anlamlıdır. İkinci seçenek sonucu tersine çevirir; üçüncüsü havayı iyi gösterir; dördüncüsü olayı gelecekteki bir koşula bağlar; beşincisi metinde olmayan bir yorum ekler. Yeniden ifade sorularında ilişki türü ve sonuç birlikte korunmalıdır.",
+     "e": "'Uprkos + D' ile 'iako + cümle' aynı tavız ilişkisini kurar; 'odigrana prema planu' (plana göre oynandı) ile 'nije odgođena' (ertelenmedi) eş anlamlıdır. 'odgođena zbog lošeg vremena' sonucu tersine çevirir; 'Vrijeme je bilo lijepo' havayı iyi gösterir; 'samo ako vrijeme bude dobro' olayı gelecekteki bir koşula bağlar; 'niko nije obraćao pažnju' metinde olmayan bir yorum ekler. Yeniden ifade sorularında ilişki türü ve sonuç birlikte korunmalıdır.",
      "l": 2
     },
     {
@@ -788,7 +788,7 @@
       "Društvene mreže su jedini način na koji komuniciramo."
      ],
      "a": 3,
-     "e": "'Nema sumnje da' (hiç şüphe yok ki) 'jasno je da' (açıktır ki) ile eş anlamlıdır; 'promijenile' ile 'izmijenile' de örtüşür. İkinci seçenek kesinliği şüpheye çevirir; üçüncüsü yargıyı olumsuzlar; dördüncüsü gerçekleşmiş değişimi gelecekteki olasılığa (mogao bi) kaydırır; beşincisi 'tek yol' diyerek aşırı genelleme yapar. Kesinlik derecesi de anlamın bir parçasıdır.",
+     "e": "'Nema sumnje da' (hiç şüphe yok ki) 'jasno je da' (açıktır ki) ile eş anlamlıdır; 'promijenile' ile 'izmijenile' de örtüşür. 'Neki sumnjaju' kesinliği şüpheye çevirir; 'nisu nimalo uticale' yargıyı olumsuzlar; 'mogao bi se promijeniti' gerçekleşmiş değişimi gelecekteki olasılığa (mogao bi) kaydırır; 'jedini način' (tek yol) diyen seçenek aşırı genelleme yapar. Kesinlik derecesi de anlamın bir parçasıdır.",
      "l": 1
     },
     {
@@ -801,7 +801,7 @@
       "Festival je otkazan jer nije bilo dovoljno volontera."
      ],
      "a": 2,
-     "e": "Gerçek dışı koşul 'gönüllülerin yardımı olmasaydı festival düzenlenemezdi' der; demek ki gerçekte yardım vardı ve festival düzenlendi. Bu, 'zahvaljujući pomoći volontera' (gönüllülerin yardımı sayesinde) ile verilir. İkinci ve beşinci seçenekler festivalin düzenlenmediğini söyler; üçüncüsü rolleri değiştirir; dördüncüsü yardımı inkâr eder. Gerçek dışı koşulu gerçeğe çevirirken olumsuzluğu tersine çevirin.",
+     "e": "Gerçek dışı koşul 'gönüllülerin yardımı olmasaydı festival düzenlenemezdi' der; demek ki gerçekte yardım vardı ve festival düzenlendi. Bu, 'zahvaljujući pomoći volontera' (gönüllülerin yardımı sayesinde) ile verilir. 'nije organizovan iako' ve 'otkazan' seçenekleri festivalin düzenlenmediğini söyler; 'Volonteri su organizovali vlastiti festival' rolleri değiştirir; 'nisu tražili pomoć' yardımı inkâr eder. Gerçek dışı koşulu gerçeğe çevirirken olumsuzluğu tersine çevirin.",
      "l": 3
     },
     {

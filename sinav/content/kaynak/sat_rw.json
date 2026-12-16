@@ -351,7 +351,7 @@
       "Text 1 relies on sales data, while Text 2 relies only on predictions."
      ],
      "a": 2,
-     "e": "Text 1 reports the publishers' prediction based on convenience (capacity, weight); Text 2 uses sales and surveys to show readers value the physical book. The first option reverses Text 1; neither text says print became niche; Text 2 does not predict disappearance; the evidence types are reversed in the last option.",
+     "e": "Text 1 reports the publishers' prediction based on convenience (capacity, weight); Text 2 uses sales and surveys to show readers value the physical book. The option claiming readers dislike devices reverses Text 1; neither text says print became niche; Text 2 does not predict disappearance; the option pairing Text 1 with sales data reverses the evidence types.",
      "l": 3
     },
     {
@@ -1172,7 +1172,7 @@
       "Workers found it easier to separate work from personal life at home."
      ],
      "a": 1,
-     "e": "The text reports a benefit (\"saving time and money\") and a cost (\"boundary ... harder to maintain\"). The first option ignores the benefits; nothing says all wanted to return; money was saved, not spent; the last option reverses the finding.",
+     "e": "The text reports a benefit (\"saving time and money\") and a cost (\"boundary ... harder to maintain\"). \"No advantages\" ignores the benefits; nothing says all wanted to return; money was saved, not spent; \"easier to separate\" reverses the finding.",
      "l": 3
     },
     {
@@ -1406,7 +1406,7 @@
       "Velden lived longer than historians believed"
      ],
      "a": 2,
-     "e": "Paper made after Velden's death cannot carry a letter she wrote herself, so the letter is a later copy or by someone else. The first option ignores the watermark; calling the records \"certainly wrong\" has no support; the watermark existed; \"lived longer\" would require evidence about her death, which the text does not give. Note: Velden is a fictional example.",
+     "e": "Paper made after Velden's death cannot carry a letter she wrote herself, so the letter is a later copy or by someone else. \"Ten years before she died\" ignores the watermark; calling the records \"certainly wrong\" has no support; the watermark existed; \"lived longer\" would require evidence about her death, which the text does not give. Note: Velden is a fictional example.",
      "l": 2
     },
     {
@@ -1497,7 +1497,7 @@
       "Death rates vary from year to year."
      ],
      "a": 0,
-     "e": "The critic suggests funding and equipment explain the link. If the link remains when those factors are held similar, the critic's alternative explanation is weakened. The second option actually supports the critic; preferences, shared nurses and yearly variation do not address the confounding factor.",
+     "e": "The critic suggests funding and equipment explain the link. If the link remains when those factors are held similar, the critic's alternative explanation is weakened. \"Larger hospitals usually have more nurses\" actually supports the critic; preferences, shared nurses and yearly variation do not address the confounding factor.",
      "l": 3
     },
     {
@@ -1640,7 +1640,7 @@
       "Group B's drop of 4 beats per minute was greater than Group A's drop of 1 beat per minute, showing that more steps lowered heart rate."
      ],
      "a": 0,
-     "e": "The conclusion has two parts: a larger drop with more steps, and a levelling off. Only the first option covers both (−1, −4, −6, then −6 again at 13,000). Group D did not have a larger drop than Group C; the other choices are accurate but support only the first part.",
+     "e": "The conclusion has two parts: a larger drop with more steps, and a levelling off. Only the option noting that Group D showed no further drop covers both (−1, −4, −6, then −6 again at 13,000). Group D did not have a larger drop than Group C; the other choices are accurate but support only the first part.",
      "l": 3
     },
     {
@@ -3686,7 +3686,7 @@
       "The Great Wall of China is one of the most famous structures in the world, attracting many visitors."
      ],
      "a": 3,
-     "e": "Only the first choice contrasts earlier and later materials, showing change over time. The others mention one period, one material or general facts without describing a change.",
+     "e": "Only the choice pairing early rammed earth with later Ming brick and stone contrasts earlier and later materials, showing change over time. The others mention one period, one material or general facts without describing a change.",
      "l": 1
     },
     {
@@ -3699,7 +3699,7 @@
       "The rainforests of the Democratic Republic of the Congo are home to many animals, including the okapi."
      ],
      "a": 2,
-     "e": "The surprise is that an animal with zebra-like stripes is most closely related to the giraffe; the first choice states that contrast. The others mention habitat or stripes but not the relationship to the giraffe; one adds information not in the notes.",
+     "e": "The surprise is that an animal with zebra-like stripes is most closely related to the giraffe; the choice beginning \"Although its striped legs resemble a zebra's\" states that contrast. The others mention habitat or stripes but not the relationship to the giraffe; one adds information not in the notes.",
      "l": 1
     },
     {
@@ -3712,7 +3712,7 @@
       "Lamarr's radio guidance system, which she co-invented, used frequency hopping, as many people already know."
      ],
      "a": 0,
-     "e": "An unfamiliar audience needs to know who Lamarr was and what she invented; the first choice identifies her as an actress and explains the invention and its legacy. Other options omit her identity, omit the invention, omit the inventor, or assume prior knowledge (\"as many people already know\").",
+     "e": "An unfamiliar audience needs to know who Lamarr was and what she invented; the choice beginning \"Film actress Hedy Lamarr\" identifies her as an actress and explains the invention and its legacy. Other options omit her identity, omit the invention, omit the inventor, or assume prior knowledge (\"as many people already know\").",
      "l": 2
     },
     {
@@ -3751,7 +3751,7 @@
       "Researchers concluded that the digital calendar had both benefits and drawbacks for the families who took part."
      ],
      "a": 2,
-     "e": "The goal requires the conclusion plus evidence on both sides; the first choice includes fewer conflicts (benefit), feeling watched (drawback) and the conclusion. Others give only the method, only one side with an overstated claim, or the conclusion without evidence.",
+     "e": "The goal requires the conclusion plus evidence on both sides; the choice about the calendar cutting conflicts by 30% includes fewer conflicts (benefit), feeling watched (drawback) and the conclusion. Others give only the method, only one side with an overstated claim, or the conclusion without evidence.",
      "l": 3
     },
     {
@@ -3842,7 +3842,7 @@
       "Being that it was built in 1872, the lighthouse guided ships safely past the rocks for over a century."
      ],
      "a": 2,
-     "e": "An introductory participial phrase (\"Built in 1872\") combines the facts smoothly and correctly. The second option is wordy; the third adds an extra \"it\"; the fourth is a comma splice; \"being that\" is nonstandard and wrongly implies cause.",
+     "e": "An introductory participial phrase (\"Built in 1872\") combines the facts smoothly and correctly. \"and also it was guiding\" is wordy; \"The lighthouse, it was built\" adds an extra \"it\"; \"was built in 1872, it guided\" is a comma splice; \"being that\" is nonstandard and wrongly implies cause.",
      "l": 2
     },
     {
@@ -3868,7 +3868,7 @@
       "Some sections of the Roman road have been uncovered by archaeologists working in the region."
      ],
      "a": 0,
-     "e": "Only the first choice gives a reason for the straight route (quick, direct movement of armies). The others describe later use, paving, inns or excavation, none of which explains the straightness.",
+     "e": "Only the choice about armies moving quickly gives a reason for the straight route (quick, direct movement of armies). The others describe later use, paving, inns or excavation, none of which explains the straightness.",
      "l": 3
     },
     {
@@ -3946,7 +3946,7 @@
       "The Nile passes through many cities and farming regions."
      ],
      "a": 3,
-     "e": "Only the first choice states where the river ends: the Mediterranean Sea. The others give its length, the countries it crosses or general descriptions.",
+     "e": "Only \"The Nile empties into the Mediterranean Sea\" states where the river ends: the Mediterranean Sea. The others give its length, the countries it crosses or general descriptions.",
      "l": 1
     },
     {
@@ -3959,7 +3959,7 @@
       "Although fossil collector Mary Anning found the first correctly identified ichthyosaur skeleton, scientists of her day often used her finds without crediting her."
      ],
      "a": 4,
-     "e": "The goal combines her achievement with the lack of credit, which the first choice does. The others give background, overstate her fame, omit her name or omit the lack of credit.",
+     "e": "The goal combines her achievement with the lack of credit, which the choice beginning \"Although fossil collector Mary Anning\" does. The others give background, overstate her fame, omit her name or omit the lack of credit.",
      "l": 2
     },
     {
@@ -3972,7 +3972,7 @@
       "The internet has changed how people find information, and libraries will need to decide how they respond to this major change."
      ],
      "a": 1,
-     "e": "A conclusion should restate the essay's claim: the first choice ties libraries' value to what the internet cannot provide. The others give history, describe the internet's strengths, mention a side detail or remain neutral rather than affirming the argument.",
+     "e": "A conclusion should restate the essay's claim: the choice about what a search engine cannot offer ties libraries' value to what the internet cannot provide. The others give history, describe the internet's strengths, mention a side detail or remain neutral rather than affirming the argument.",
      "l": 3
     },
     {
@@ -3985,7 +3985,7 @@
       "Even in summer, temperatures near the summit can fall below freezing within an hour."
      ],
      "a": 4,
-     "e": "Only the first choice adds another weather danger (rapid freezing). The others describe scenery, photography, a café or history, which shift the focus away from the dangers.",
+     "e": "Only the choice about summit temperatures falling below freezing adds another weather danger (rapid freezing). The others describe scenery, photography, a café or history, which shift the focus away from the dangers.",
      "l": 2
     },
     {
