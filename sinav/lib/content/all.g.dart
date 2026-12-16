@@ -131,12 +131,16 @@ import 'u_ar_sci.g.dart';
 import 'u_az.g.dart';
 import 'u_br_enem.g.dart';
 import 'u_br_oab.g.dart';
+import 'u_cambridge.g.dart';
 import 'u_de_einb.g.dart';
 import 'u_de_fs.g.dart';
+import 'u_det.g.dart';
+import 'u_es_dil.g.dart';
 import 'u_es_exani.g.dart';
 import 'u_es_saber.g.dart';
 import 'u_fr_brevet.g.dart';
 import 'u_fr_code.g.dart';
+import 'u_fr_dil.g.dart';
 import 'u_id_cpns.g.dart';
 import 'u_id_utbk.g.dart';
 import 'u_in_biology.g.dart';
@@ -146,13 +150,49 @@ import 'u_in_gs.g.dart';
 import 'u_in_math.g.dart';
 import 'u_in_physics.g.dart';
 import 'u_it.g.dart';
+import 'u_it_dil.g.dart';
 import 'u_ja.g.dart';
+import 'u_ja_dil.g.dart';
 import 'u_ko.g.dart';
+import 'u_ko_dil.g.dart';
+import 'u_lgs_ingilizce.g.dart';
 import 'u_lsat.g.dart';
 import 'u_mcat.g.dart';
+import 'u_pt_dil.g.dart';
+import 'u_pte.g.dart';
 import 'u_ru.g.dart';
+import 'u_ru_dil.g.dart';
 import 'u_testas.g.dart';
+import 'u_toeic.g.dart';
+import 'u_yds_ar.g.dart';
+import 'u_yds_bg.g.dart';
+import 'u_yds_bs.g.dart';
+import 'u_yds_da.g.dart';
+import 'u_yds_de.g.dart';
+import 'u_yds_el.g.dart';
+import 'u_yds_fa.g.dart';
+import 'u_yds_fr.g.dart';
+import 'u_yds_gramer.g.dart';
+import 'u_yds_gramer2.g.dart';
+import 'u_yds_hu.g.dart';
+import 'u_yds_hy.g.dart';
+import 'u_yds_ja.g.dart';
+import 'u_yds_ka.g.dart';
+import 'u_yds_ko.g.dart';
+import 'u_yds_nl.g.dart';
+import 'u_yds_pl.g.dart';
+import 'u_yds_pt.g.dart';
+import 'u_yds_ro.g.dart';
+import 'u_yds_ru.g.dart';
+import 'u_yds_sq.g.dart';
+import 'u_yds_sr.g.dart';
+import 'u_yds_tipler.g.dart';
+import 'u_yds_tipler2.g.dart';
+import 'u_yds_uk.g.dart';
+import 'u_yds_zh.g.dart';
+import 'u_yokdil_alan.g.dart';
 import 'u_zh.g.dart';
+import 'u_zh_dil.g.dart';
 import 'ukraynaca.g.dart';
 import 'us_civics.g.dart';
 
@@ -289,12 +329,16 @@ const allSubjects = <Subject>[
   subject_u_az,
   subject_u_br_enem,
   subject_u_br_oab,
+  subject_u_cambridge,
   subject_u_de_einb,
   subject_u_de_fs,
+  subject_u_det,
+  subject_u_es_dil,
   subject_u_es_exani,
   subject_u_es_saber,
   subject_u_fr_brevet,
   subject_u_fr_code,
+  subject_u_fr_dil,
   subject_u_id_cpns,
   subject_u_id_utbk,
   subject_u_in_biology,
@@ -304,13 +348,49 @@ const allSubjects = <Subject>[
   subject_u_in_math,
   subject_u_in_physics,
   subject_u_it,
+  subject_u_it_dil,
   subject_u_ja,
+  subject_u_ja_dil,
   subject_u_ko,
+  subject_u_ko_dil,
+  subject_u_lgs_ingilizce,
   subject_u_lsat,
   subject_u_mcat,
+  subject_u_pt_dil,
+  subject_u_pte,
   subject_u_ru,
+  subject_u_ru_dil,
   subject_u_testas,
+  subject_u_toeic,
+  subject_u_yds_ar,
+  subject_u_yds_bg,
+  subject_u_yds_bs,
+  subject_u_yds_da,
+  subject_u_yds_de,
+  subject_u_yds_el,
+  subject_u_yds_fa,
+  subject_u_yds_fr,
+  subject_u_yds_gramer,
+  subject_u_yds_gramer2,
+  subject_u_yds_hu,
+  subject_u_yds_hy,
+  subject_u_yds_ja,
+  subject_u_yds_ka,
+  subject_u_yds_ko,
+  subject_u_yds_nl,
+  subject_u_yds_pl,
+  subject_u_yds_pt,
+  subject_u_yds_ro,
+  subject_u_yds_ru,
+  subject_u_yds_sq,
+  subject_u_yds_sr,
+  subject_u_yds_tipler,
+  subject_u_yds_tipler2,
+  subject_u_yds_uk,
+  subject_u_yds_zh,
+  subject_u_yokdil_alan,
   subject_u_zh,
+  subject_u_zh_dil,
   subject_ukraynaca,
   subject_us_civics,
 ];

@@ -1,0 +1,2068 @@
+{
+ "id": "u_yds_fr",
+ "name": "YDS/YÖKDİL Fransızca II",
+ "color": "0xFF2F4F8F",
+ "topics": [
+  {
+   "id": "uyfr_vocabulaire",
+   "title": "Kelime Bilgisi: Akademik Sözcükler, Deyimler, Fiil + Edat ve Faux Amis",
+   "minutes": 8,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS Fransızcada ilk soruların bir bölümü doğrudan kelime bilgisini ölçer; cloze, cümle tamamlama, çeviri ve okuma soruları da aynı sözcük dağarcığına dayanır. Sorular B2 düzeyinde başlar, C1 düzeyindeki akademik ve gazete dilinde biter. Kelime bilgisi bu nedenle bütün sınavın ortak paydasıdır."
+    ],
+    [
+     "Akademik fiiller",
+     "Raporların ve haberlerin dilinde sık geçen fiiller (souligner, mettre en évidence, entraîner, aggraver, atténuer, entériner, redouter) yüksek getirilidir. Bu fiilleri tek başına değil, birlikte kullanıldıkları isimlerle (conclure un accord, prendre des mesures, mener une enquête) ezberlemek gerekir."
+    ],
+    [
+     "Eşdizimlilik (collocation)",
+     "Fransızcada bazı isim-fiil çiftleri kalıplaşmıştır: lancer une campagne, poser une question, tenir compte de, prendre une décision, porter plainte. Türkçede 'karar vermek' denir ama Fransızcada 'donner une décision' değil 'prendre une décision' kullanılır; çeldiriciler çoğunlukla bu tür birebir çevirilerden kurulur."
+    ],
+    [
+     "Fiil + edat",
+     "Fiilin aldığı edat, Türkçedeki hâl ekine göre tahmin edilemez: dépendre de (-e bağlı), s'intéresser à (-le ilgilenmek), lutter contre (-e karşı savaşmak), s'abstenir de, céder à, répondre à. Bu kalıplar hem kelime hem dil bilgisi sorularında ve ilgi zamiri (dont, auquel) seçiminde belirleyicidir."
+    ],
+    [
+     "Eş ve zıt anlam",
+     "Eş anlam sorularında altı çizili sözcüğün cümledeki anlamı sorulur: demeurer = rester, mettre en évidence = souligner, entériner = ratifier. Zıt anlam ve 'bağlama uymayan sözcük' sorularında ise cümlenin yönü (olumlu/olumsuz, artış/azalış) çözümün anahtarıdır: aggraver ≠ atténuer, augmenter ≠ baisser."
+    ],
+    [
+     "Faux amis",
+     "İngilizce bilen Türk adaylar actuellement (şu anda, 'actually' değil), éventuel (olası, 'eventual' değil), prétendre (iddia etmek), assister à (katılmak), délai (süre), librairie (kitapçı) gibi sözcüklerde yanılır. Türkçeye Fransızcadan geçmiş sözcüklerde de anlam kayması vardır: rötar → retard, garson → serveur, eşarp → foulard."
+    ],
+    [
+     "Deyimler",
+     "Gazete ve deneme dilinde deyimler sık görülür: mettre de l'eau dans son vin (taviz vermek), enfoncer des portes ouvertes (bilineni söylemek), prendre de court (hazırlıksız yakalamak), coûter les yeux de la tête (çok pahalı olmak). Deyim sorusunda kelimelerin tek tek anlamına değil, bütünün mecaz anlamına bakılır."
+    ],
+    [
+     "Sesteş ve yakın sesli sözcükler",
+     "reporter/rapporter/emporter, prescrire/proscrire/souscrire, conte/compte gibi biçimce yakın sözcükler ÖSYM tarzı çeldiricilerin gözde malzemesidir. Ön ek değiştiğinde anlam tamamen değişir; bu yüzden ön ekleri (re-, pro-, pre-, sous-, dé-) anlam ailesi olarak çalışmak gerekir."
+    ],
+    [
+     "Çalışma yöntemi",
+     "Her gün 15–20 akademik sözcüğü bir eşdizim ve bir örnek cümleyle deftere yazın; haftalık tekrarda Türkçe karşılıktan Fransızcaya geri çağırın. Yanlış yaptığınız her soruyu 'eşdizim, edat, faux ami, deyim, yakın sesli' başlıklarından birine kaydedin."
+    ]
+   ],
+   "mustKnow": [
+    "dépendre de = -e bağlı olmak (à değil); s'intéresser à = -le ilgilenmek.",
+    "lutter contre / s'opposer à / remédier à / combattre + doğrudan nesne: edatlar birbirine karıştırılmamalı.",
+    "conclure un accord, prendre une décision, prendre des mesures, mener une enquête, lancer une campagne, tenir compte de.",
+    "actuellement = şu anda; en fait / en réalité = aslında. éventuel = olası, olası ise 'final' değil.",
+    "prétendre = (kanıtsız) iddia etmek; 'rol yapmak' = faire semblant / feindre.",
+    "assister à = (bir etkinlikte) bulunmak, katılmak; 'yardım etmek' = aider.",
+    "retard = gecikme (Türkçe 'rötar'); délai = süre, mühlet; reporter = ertelemek, rapporter = geri getirmek / rapor etmek.",
+    "aggraver (kötüleştirmek) ↔ atténuer / alléger (hafifletmek); redouter = korkmak, endişe etmek.",
+    "mettre de l'eau dans son vin = taviz vermek; enfoncer des portes ouvertes = herkesin bildiğini söylemek.",
+    "prescrire = (ilaç) yazmak; proscrire = yasaklamak; souscrire à = abone olmak / onaylamak."
+   ],
+   "haps": [
+    {
+     "f": "'-e bağlı olmak' Fransızcada hangi edatla kurulur?",
+     "b": "dépendre DE: Le succès dépend de la participation. Türkçedeki '-e' yönelme eki 'à' seçtirir; bu en sık tuzaktır.",
+     "hot": true
+    },
+    {
+     "f": "actuellement ne demektir?",
+     "b": "Şu anda, günümüzde (à l'heure actuelle). 'Aslında' anlamı için en fait / en réalité kullanılır.",
+     "hot": true
+    },
+    {
+     "f": "Rötar, gecikme: retard mı délai mı?",
+     "b": "retard = gecikme. délai = verilen süre, mühlet (dans un délai de trois jours)."
+    },
+    {
+     "f": "prétendre ≠ pretend",
+     "b": "prétendre = iddia etmek. 'Rol yapmak, -mış gibi yapmak' = faire semblant de / feindre."
+    },
+    {
+     "f": "mettre de l'eau dans son vin",
+     "b": "Taleplerini yumuşatmak, taviz vermek (ör. müzakerelerde)."
+    },
+    {
+     "f": "reporter / rapporter / emporter / supporter",
+     "b": "ertelemek / geri getirmek, rapor etmek / alıp götürmek / katlanmak, desteklemek (taraftar olarak)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Les autorités sanitaires ont décidé de ---- une nouvelle campagne de vaccination dès le mois prochain.",
+     "o": [
+      "jeter",
+      "lancer",
+      "tirer",
+      "poser",
+      "battre"
+     ],
+     "a": 1,
+     "e": "Fransızcada 'kampanya başlatmak' kalıbı lancer une campagne'dır; bu bir eşdizimdir. jeter (atmak, fırlatmak) ve tirer (çekmek, ateş etmek) 'lancer'ın fiziksel anlamına yakın oldukları için çeldiricidir ama kampanya ile kullanılmaz. poser bir soru (poser une question), battre ise rekor (battre un record) ile eşdizim kurar. Test edilen beceri: isim-fiil eşdizimi.",
+     "l": 1
+    },
+    {
+     "q": "Malgré les efforts du gouvernement, le taux de chômage n'a pas ---- de manière significative.",
+     "o": [
+      "réduit",
+      "raccourci",
+      "abrégé",
+      "rétréci",
+      "diminué"
+     ],
+     "a": 4,
+     "e": "Cümlede nesne yok; 'oran düşmedi' anlamı için geçişsiz kullanılabilen diminuer gerekir. réduire geçişlidir (réduire le chômage), nesnesiz kullanılamaz. raccourcir ve abréger uzunluk/süre kısaltmak, rétrécir ise kumaş ya da alan daralması için kullanılır; oranla eşdizim kurmazlar. Test edilen beceri: geçişli/geçişsiz fiil ve eşdizim.",
+     "l": 1
+    },
+    {
+     "q": "J'ai acheté ce dictionnaire bilingue dans une ---- située juste en face de l'université.",
+     "o": [
+      "bibliothèque",
+      "lecture",
+      "librairie",
+      "édition",
+      "bureau"
+     ],
+     "a": 2,
+     "e": "Satın alma eylemi kitapçıyı gösterir: librairie = kitapçı. İngilizce 'library' ile karıştırılan bibliothèque kütüphanedir; oradan kitap satın alınmaz, ödünç alınır. lecture 'okuma', édition 'baskı, yayımcılık', bureau 'büro, masa' anlamındadır. Bu soru İngilizce bilen Türk adayların en sık düştüğü faux ami tuzağını ölçer.",
+     "l": 1
+    },
+    {
+     "q": "Cette étude a pour objectif de répondre ---- plusieurs questions restées jusqu'ici sans réponse.",
+     "o": [
+      "à",
+      "de",
+      "pour",
+      "sur",
+      "avec"
+     ],
+     "a": 0,
+     "e": "répondre fiili dolaylı nesnesini à ile alır: répondre à une question, répondre à une lettre. Türkçedeki 'soruları yanıtlamak' belirtme hâli öğrenciyi doğrudan nesneye ya da 'de'ye yöneltebilir. pour amaç, sur konu, avec birliktelik bildirir; hiçbiri répondre ile kalıp oluşturmaz. Test edilen beceri: fiil + edat.",
+     "l": 1
+    },
+    {
+     "q": "Selon les organisateurs, le succès du festival dépend surtout ---- la participation des habitants du quartier.",
+     "o": [
+      "à",
+      "sur",
+      "par",
+      "de",
+      "avec"
+     ],
+     "a": 3,
+     "e": "dépendre de kalıbı sabittir: '-e bağlı olmak' = dépendre de. Türkçedeki yönelme eki (-e) en güçlü çeldirici olan à'yı seçtirir; İngilizcedeki 'depend on' ise sur'u akla getirir. Her ikisi de yanlıştır. par edilgen cümlede eylemi yapanı, avec birlikteliği gösterir. Bu soru Türk adayların en tipik transfer hatasını sınar.",
+     "l": 1
+    },
+    {
+     "q": "Le ministre a reconnu que la situation dans les hôpitaux demeurait préoccupante. Le verbe « demeurait » est le plus proche par le sens de :",
+     "o": [
+      "devenait",
+      "restait",
+      "empirait",
+      "diminuait",
+      "paraissait"
+     ],
+     "a": 1,
+     "e": "demeurer burada 'olduğu gibi kalmak' anlamındadır ve rester ile eş anlamlıdır. devenir 'olmak, dönüşmek' bir değişim bildirir; empirer 'kötüleşmek' ve diminuer 'azalmak' da değişimdir. paraître 'görünmek' ise durumun gerçekliğini değil izlenimi anlatır. Eş anlam sorularında sözcüğün cümle içindeki işlevine bakılır.",
+     "l": 1
+    },
+    {
+     "q": "Dans la phrase « Les prix de l'énergie ont fortement augmenté cette année », quel verbe exprime le sens contraire de « augmenter » ?",
+     "o": [
+      "grimper",
+      "croître",
+      "s'accroître",
+      "doubler",
+      "baisser"
+     ],
+     "a": 4,
+     "e": "augmenter 'artmak' anlamındadır; zıttı baisser (düşmek) olur. grimper (tırmanmak, fırlamak), croître ve s'accroître (artmak, büyümek) eş anlamlıdır; doubler (iki katına çıkmak) da bir artış türüdür. Zıt anlam sorularında seçeneklerin çoğu eş anlamlı olarak verilir; yönü değiştiren tek sözcüğü aramak gerekir.",
+     "l": 1
+    },
+    {
+     "q": "« Cette nouvelle voiture électrique coûte les yeux de la tête. » Cette expression signifie que la voiture :",
+     "o": [
+      "fatigue les yeux du conducteur",
+      "est vendue à bas prix",
+      "est extrêmement chère",
+      "demande beaucoup d'entretien",
+      "est difficile à trouver"
+     ],
+     "a": 2,
+     "e": "coûter les yeux de la tête 'çok pahalı olmak, ateş pahası olmak' anlamında bir deyimdir. Gözle ilgili çeldirici (fatigue les yeux) sözcüğü düz anlamıyla okuyan adayı yakalar. bas prix tam tersi anlam taşır; bakım ve bulunabilirlik ise deyimle ilgisizdir. Deyim sorularında bütünün mecaz anlamı aranır.",
+     "l": 1
+    },
+    {
+     "q": "Par rapport à l'année dernière, le nombre de visiteurs étrangers a ---- de 20 %.",
+     "o": [
+      "augmenté",
+      "élevé",
+      "levé",
+      "soulevé",
+      "relevé"
+     ],
+     "a": 0,
+     "e": "Yüzdeyle artışı anlatan kalıp augmenter de 20 %'dir ve fiil burada geçişsizdir. élever (yetiştirmek, yükseltmek), lever (kaldırmak), soulever (kaldırmak, gündeme getirmek) ve relever (yükseltmek, not etmek) geçişlidir ve bir nesne ister; 'de 20 %' yapısıyla kullanılmazlar. Test edilen beceri: oran ve değişim bildiren fiiller.",
+     "l": 1
+    },
+    {
+     "q": "Le train en provenance de Lyon a eu un ---- de quarante minutes à cause de la neige.",
+     "o": [
+      "délai",
+      "retardement",
+      "retrait",
+      "retard",
+      "détour"
+     ],
+     "a": 3,
+     "e": "Gecikme = retard (Türkçedeki 'rötar' buradan gelir). İngilizce 'delay' sözcüğü adayı délai'ye götürür; ancak délai 'tanınan süre, mühlet' demektir (dans un délai de trois jours). retardement yalnızca 'à retardement' (gecikmeli, saatli) kalıbında kullanılır. retrait 'geri çekme', détour 'dolambaçlı yol' anlamındadır.",
+     "l": 1
+    },
+    {
+     "q": "Le directeur assistera personnellement à la cérémonie d'ouverture. Ici, « assister à » signifie :",
+     "o": [
+      "aider",
+      "être présent à",
+      "organiser",
+      "remplacer quelqu'un à",
+      "annuler"
+     ],
+     "a": 1,
+     "e": "assister à bir etkinlikte hazır bulunmak, katılmak anlamındadır. İngilizce 'assist' (yardım etmek) etkisiyle aider seçilir; bu klasik faux ami tuzağıdır. Fransızcada 'yardım etmek' anlamı ancak doğrudan nesneyle ve sınırlı bağlamda (assister un chirurgien) görülür. organiser, remplacer ve annuler cümlenin anlamıyla uyuşmaz.",
+     "l": 2
+    },
+    {
+     "q": "Actuellement, plus de la moitié de la population mondiale vit en milieu urbain. Le mot « Actuellement » peut être remplacé par :",
+     "o": [
+      "En réalité",
+      "Finalement",
+      "Éventuellement",
+      "Effectivement",
+      "À l'heure actuelle"
+     ],
+     "a": 4,
+     "e": "actuellement 'şu anda, günümüzde' demektir ve à l'heure actuelle ile eş anlamlıdır. İngilizce 'actually' etkisiyle en réalité (aslında) seçilir; bu bir faux ami tuzağıdır. finalement 'sonunda', éventuellement 'belki, gerekirse' (İngilizce 'eventually' değil), effectivement 'gerçekten de' anlamındadır. Test edilen beceri: zarflarda anlam kayması.",
+     "l": 2
+    },
+    {
+     "q": "Après des années de négociations, les deux pays ont enfin ---- un accord visant à réduire leurs émissions de gaz à effet de serre.",
+     "o": [
+      "achevé",
+      "terminé",
+      "conclu",
+      "fermé",
+      "accompli"
+     ],
+     "a": 2,
+     "e": "Antlaşma yapmak, imzalamak kalıbı conclure un accord'dur. achever ve terminer 'bitirmek' anlamında olup bir işi sonlandırmayı anlatır; 'anlaşmayı bitirdiler' anlamı mantıksızdır. fermer (kapatmak) ve accomplir (başarmak, yerine getirmek) de bu isimle eşdizim kurmaz. Test edilen beceri: diplomatik ve hukuki eşdizimler.",
+     "l": 2
+    },
+    {
+     "q": "Selon plusieurs économistes, cette réforme fiscale risque d'---- les inégalités au lieu de les réduire.",
+     "o": [
+      "aggraver",
+      "alléger",
+      "atténuer",
+      "apaiser",
+      "combler"
+     ],
+     "a": 0,
+     "e": "'au lieu de les réduire' (azaltmak yerine) ifadesi zıt yönlü bir fiil ister: aggraver (kötüleştirmek, derinleştirmek). alléger ve atténuer 'hafifletmek', apaiser 'yatıştırmak', combler 'doldurmak, kapatmak' anlamındadır; hepsi 'réduire' ile aynı yöndedir ve 'au lieu de' bağlantısını anlamsız kılar. Test edilen beceri: bağlamdan yön çıkarımı.",
+     "l": 2
+    },
+    {
+     "q": "Les résultats de l'enquête ---- l'hypothèse formulée au départ par l'équipe de recherche.",
+     "o": [
+      "confient",
+      "conviennent",
+      "consentent",
+      "confirment",
+      "constituent"
+     ],
+     "a": 3,
+     "e": "Bir varsayımı doğrulamak = confirmer une hypothèse. Diğer seçenekler biçimce yakın 'con-' fiilleridir: confier (emanet etmek), convenir (uygun olmak, anlaşmak; nesne almaz bu anlamda), consentir à (razı olmak), constituer (oluşturmak). Biçimsel benzerlik, ÖSYM tarzı kelime sorularının tipik çeldirici kurgusudur.",
+     "l": 2
+    },
+    {
+     "q": "La municipalité a adopté un plan d'action pour ---- la pollution de l'air dans le centre-ville.",
+     "o": [
+      "lutter de",
+      "lutter contre",
+      "s'opposer contre",
+      "remédier",
+      "combattre contre"
+     ],
+     "a": 1,
+     "e": "lutter contre = -e karşı mücadele etmek. s'opposer fiili à ile kurulur (s'opposer à), contre ile değil. remédier de à ister (remédier à la pollution); edatsız kullanılamaz. combattre doğrudan nesne alır (combattre la pollution), 'contre' fazladır. Bu soru Türkçedeki '-e karşı' ifadesinin her fiile 'contre' olarak aktarılması hatasını ölçer.",
+     "l": 2
+    },
+    {
+     "q": "Après plusieurs semaines d'hésitation, il a fini par ---- à la pression de ses collègues et a accepté le poste.",
+     "o": [
+      "cesser",
+      "quitter",
+      "abandonner",
+      "arrêter",
+      "céder"
+     ],
+     "a": 4,
+     "e": "céder à quelque chose 'bir şeye boyun eğmek' demektir ve 'à la pression' ile doğal eşdizim kurar. cesser ve arrêter 'durmak, bırakmak' anlamında olup de ile kurulur; quitter ve abandonner doğrudan nesne alır ve 'à' ile kullanılmaz. Ayrıca 'pozisyonu kabul etti' sonucu, baskıya boyun eğme anlamını doğrular.",
+     "l": 2
+    },
+    {
+     "q": "Après des mois de grève, les syndicats ont finalement accepté de « mettre de l'eau dans leur vin ». Cela signifie qu'ils ont :",
+     "o": [
+      "célébré leur victoire",
+      "durci leur position",
+      "modéré leurs revendications",
+      "rompu les négociations",
+      "réduit leur consommation d'alcool"
+     ],
+     "a": 2,
+     "e": "mettre de l'eau dans son vin 'taleplerini yumuşatmak, taviz vermek' anlamındadır. Düz anlamlı çeldirici (alkol tüketimini azaltmak) deyimi kelime kelime okuyan adayı yakalar. durcir leur position tam tersidir; célébrer ve rompre ise grevin sonunda 'kabul ettiler' ifadesiyle uyuşmaz. Test edilen beceri: gazete dilinde deyim.",
+     "l": 2
+    },
+    {
+     "q": "Le rapport de la Cour des comptes met en évidence les lacunes du système de formation professionnelle. L'expression « met en évidence » signifie :",
+     "o": [
+      "souligne",
+      "dissimule",
+      "corrige",
+      "sous-estime",
+      "élimine"
+     ],
+     "a": 0,
+     "e": "mettre en évidence 'açıkça ortaya koymak, vurgulamak' anlamındadır; souligner en yakın karşılıktır. dissimuler (gizlemek) ve sous-estimer (küçümsemek) tam tersi yöndedir. corriger ve éliminer ise rapora bir eylem yükler; rapor eksiklikleri düzeltmez, yalnızca gösterir. Akademik metinlerde bu fiil çok sık geçer.",
+     "l": 2
+    },
+    {
+     "q": "Faute de moyens financiers suffisants, l'inauguration du nouveau musée a été ---- à une date ultérieure.",
+     "o": [
+      "rapportée",
+      "emportée",
+      "supportée",
+      "reportée",
+      "apportée"
+     ],
+     "a": 3,
+     "e": "'Daha sonraki bir tarihe' ifadesi ertelemeyi gösterir: reporter = ertelemek. rapporter (geri getirmek, aktarmak), emporter (alıp götürmek), supporter (katlanmak) ve apporter (getirmek) aynı köke farklı ön ekler eklenerek oluşur ve anlamları tamamen farklıdır. Yakın sesli sözcükler sorusu: ön ekin anlamını bilmek çözümü verir.",
+     "l": 2
+    },
+    {
+     "q": "Une fois le diagnostic posé, le médecin a ---- un traitement adapté à l'état du patient.",
+     "o": [
+      "proscrit",
+      "prescrit",
+      "décrit",
+      "inscrit",
+      "souscrit"
+     ],
+     "a": 1,
+     "e": "Doktorun tedavi ya da ilaç yazması prescrire'dır. proscrire 'yasaklamak', décrire 'betimlemek', inscrire 'kaydetmek', souscrire 'abone olmak, onaylamak' anlamındadır. Hepsi '-scrire' köküne farklı ön ek almış fiillerdir; özellikle prescrire/proscrire çifti zıt anlamlı olduğu için sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "Lors de l'élaboration du plan d'urbanisme, il faut tenir ---- des spécificités de chaque quartier.",
+     "o": [
+      "conte",
+      "comptes",
+      "contes",
+      "compter",
+      "compte"
+     ],
+     "a": 4,
+     "e": "tenir compte de = dikkate almak; bu kalıpta compte tekil ve artikelsizdir. conte 'masal' anlamında sesteş bir isimdir. Çoğul biçimler (comptes, contes) kalıba uymaz; compter mastarı ise tenir'den sonra gelemez. Sesteş sözcükler sorusu: telaffuz aynı, yazım ve anlam farklı.",
+     "l": 1
+    },
+    {
+     "q": "Les mesures adoptées l'an dernier se sont révélées ---- : elles n'ont produit aucun effet mesurable sur la consommation d'eau.",
+     "o": [
+      "indispensables",
+      "irréprochables",
+      "inefficaces",
+      "incontournables",
+      "inépuisables"
+     ],
+     "a": 2,
+     "e": "İki noktadan sonraki açıklama (hiçbir ölçülebilir etki üretmediler) bir başarısızlığı anlatır; inefficace 'etkisiz' doğru seçenektir. indispensable (vazgeçilmez), irréprochable (kusursuz), incontournable (kaçınılmaz, mutlaka dikkate alınması gereken) ve inépuisable (tükenmez) olumlu ya da ilgisiz anlamlar taşır. İki nokta işareti genellikle açıklama ilişkisi kurar.",
+     "l": 3
+    },
+    {
+     "q": "Cette théorie, longtemps considérée comme ----, est aujourd'hui remise en question par de nouvelles données archéologiques.",
+     "o": [
+      "incontestable",
+      "contestée",
+      "marginale",
+      "éphémère",
+      "obsolète"
+     ],
+     "a": 0,
+     "e": "'Bugün sorgulanıyor' ifadesi, eskiden kesin kabul edildiğini ima eder; incontestable (tartışılmaz) mantıksal karşıtlığı kurar. contestée (tartışmalı) ve marginale (marjinal) kabul edilmemiş bir kuramı anlatır; o durumda 'bugün sorgulanıyor' bir değişim bildirmez. éphémère ve obsolète de karşıtlığı kurmaz. Test edilen beceri: zaman karşıtlığından anlam çıkarma.",
+     "l": 3
+    },
+    {
+     "q": "De nombreux climatologues ---- que la hausse des températures n'entraîne, à terme, des migrations massives.",
+     "o": [
+      "rassurent",
+      "dissuadent",
+      "répriment",
+      "redoutent",
+      "épargnent"
+     ],
+     "a": 3,
+     "e": "redouter que (+ subjonctif, çoğu zaman 'ne' ile) 'korkmak, endişe etmek' demektir; cümledeki 'ne' explétif de korku fiilinin işaretidir. rassurer (güvence vermek), dissuader (caydırmak), réprimer (bastırmak) ve épargner (esirgemek) 'que' ile bir yan cümle almaz ve anlam bakımından da uymaz. Hem anlam hem yapı bilgisi ölçülür.",
+     "l": 3
+    },
+    {
+     "q": "Le décalage entre le discours officiel et la réalité du terrain ne cesse de ----, ce qui alimente la méfiance des citoyens.",
+     "o": [
+      "se combler",
+      "se creuser",
+      "se résoudre",
+      "s'épuiser",
+      "s'étouffer"
+     ],
+     "a": 1,
+     "e": "Vatandaşların güvensizliğini besleyen şey, aradaki farkın büyümesidir; se creuser 'derinleşmek, açılmak' bu anlamı verir. se combler (kapanmak) ve se résoudre (çözülmek) tam tersi yöndedir ve güvensizliği beslemez. s'épuiser (tükenmek) ve s'étouffer (boğulmak) 'décalage' ile eşdizim kurmaz. 'ne cesse de' yapısı sürekli artışı vurgular.",
+     "l": 3
+    },
+    {
+     "q": "Le conseil d'administration a entériné la décision prise par le comité de direction. Le verbe « entériné » signifie :",
+     "o": [
+      "rejeté",
+      "reporté",
+      "contesté",
+      "ignoré",
+      "ratifié"
+     ],
+     "a": 4,
+     "e": "entériner 'resmî olarak onaylamak, tasdik etmek' anlamındadır ve ratifier ile eş anlamlıdır. rejeter (reddetmek) ve contester (itiraz etmek) zıt anlamlıdır; reporter (ertelemek) ve ignorer (görmezden gelmek) ise kararla ilgili bir tutum bildirse de onay anlamı taşımaz. Bu sözcük C1 düzeyinde, hukuki ve kurumsal metinlere özgüdür.",
+     "l": 3
+    },
+    {
+     "q": "Selon certains critiques, ce rapport ne fait qu'« enfoncer des portes ouvertes ». Autrement dit, il :",
+     "o": [
+      "révèle des secrets",
+      "propose des solutions inédites",
+      "énonce des évidences",
+      "provoque une polémique",
+      "force une décision"
+     ],
+     "a": 2,
+     "e": "enfoncer des portes ouvertes 'zaten açık olan kapıyı kırmak', yani herkesin bildiği şeyi büyük bir keşifmiş gibi söylemek demektir. 'ne fait que' (yalnızca … yapıyor) yapısı eleştirel tonu güçlendirir. révéler des secrets ve propose des solutions inédites yeni bilgi sunmayı anlattığı için tam tersidir; polémique ve décision deyimle ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "Le nouveau dispositif vise à ---- l'accès des personnes à mobilité réduite aux transports publics.",
+     "o": [
+      "faciliter",
+      "facturer",
+      "falsifier",
+      "fragiliser",
+      "freiner"
+     ],
+     "a": 0,
+     "e": "Bir düzenlemenin amacı (vise à) engelli kişilerin ulaşıma erişimini kolaylaştırmak olmalıdır: faciliter l'accès. freiner (frenlemek) ve fragiliser (zayıflatmak) olumsuz yönlüdür. facturer (faturalandırmak) ve falsifier (sahtesini yapmak) anlamca uyuşmaz. Biçimce benzeyen 'f' ile başlayan fiiller dikkat dağıtmak için seçilmiştir.",
+     "l": 1
+    },
+    {
+     "q": "Pendant toute la séance, la commission s'est abstenue ---- tout commentaire sur l'enquête en cours.",
+     "o": [
+      "à",
+      "pour",
+      "sur",
+      "de",
+      "contre"
+     ],
+     "a": 3,
+     "e": "s'abstenir de = -den kaçınmak, -den geri durmak. Türkçedeki ayrılma eki (-den) burada doğru edatı verir; ancak aday 'yorum yapmaktan' düşüncesiyle sur (hakkında) seçmeye eğilimlidir. à, pour ve contre bu fiille kalıp oluşturmaz. Bu fiil siyasi ve hukuki metinlerde, oylamalarda (s'abstenir de voter) sık geçer.",
+     "l": 3
+    },
+    {
+     "q": "Le candidat a prétendu avoir obtenu son diplôme à l'étranger, mais il n'a fourni aucune preuve. Ici, « a prétendu » est le plus proche par le sens de :",
+     "o": [
+      "a feint",
+      "a affirmé",
+      "a refusé",
+      "a espéré",
+      "a regretté"
+     ],
+     "a": 1,
+     "e": "prétendre 'iddia etmek', yani kanıt sunmadan bir şeyi doğru diye ileri sürmek demektir; cümlenin devamı (hiçbir kanıt sunmadı) bunu doğrular. İngilizce 'pretend' (rol yapmak) etkisiyle feindre seçilir; bu bir faux ami tuzağıdır. refuser, espérer ve regretter ise 'avoir obtenu son diplôme' ile mantıksal bağlantı kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "La démission soudaine du directeur a pris tout le monde de court. Cette phrase signifie que la démission :",
+     "o": [
+      "a rassuré tout le monde",
+      "a été annoncée brièvement",
+      "a été critiquée par tous",
+      "a été préparée depuis longtemps",
+      "a surpris tout le monde"
+     ],
+     "a": 4,
+     "e": "prendre quelqu'un de court 'birini hazırlıksız yakalamak, şaşırtmak' anlamında bir deyimdir; 'soudaine' (ani) sıfatı da bunu destekler. 'court' sözcüğünü 'kısa' diye okuyan aday 'kısaca duyuruldu' seçeneğine kayar. 'uzun süredir hazırlanmıştı' ise anlamın tam tersidir. Deyimde sözcüklerin tek tek anlamına güvenilmez.",
+     "l": 2
+    },
+    {
+     "q": "Prudents, les auteurs de l'étude se gardent bien de tirer des conclusions hâtives. Cela signifie qu'ils :",
+     "o": [
+      "s'empressent de publier leurs conclusions",
+      "gardent leurs conclusions secrètes",
+      "évitent soigneusement de conclure trop vite",
+      "oublient de formuler des conclusions",
+      "se réjouissent de leurs conclusions rapides"
+     ],
+     "a": 2,
+     "e": "se garder de faire quelque chose 'bir şeyi yapmaktan özenle kaçınmak' demektir; 'bien' vurguyu artırır. 'Prudents' (temkinli) sıfatı da bu anlamı destekler. garder sözcüğünü 'saklamak' diye okuyan aday 'sonuçlarını gizli tutuyorlar' seçeneğine düşer. s'empresser de (acele etmek) tam tersidir. C1 düzeyinde dönüşlü fiil kalıbı.",
+     "l": 3
+    },
+    {
+     "q": "L'éventuelle fermeture de l'usine inquiète fortement les habitants de la région. Le mot « éventuelle » signifie ici :",
+     "o": [
+      "possible",
+      "définitive",
+      "finale",
+      "récente",
+      "progressive"
+     ],
+     "a": 0,
+     "e": "éventuel 'olası, muhtemel' demektir: henüz gerçekleşmemiş ama gerçekleşebilecek bir kapanış. İngilizce 'eventual' (en sonunda gerçekleşen) etkisiyle finale ya da définitive seçilir; bu bir faux ami tuzağıdır. 'inquiète' (endişelendiriyor) fiili de olayın henüz kesinleşmediğini gösterir. récente ve progressive bağlama dayanmaz.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyfr_grammaire",
+   "title": "İleri Dil Bilgisi: Subjonctif, Zaman Uyumu, Dolaylı Anlatım, Ortaçlar, Bileşik İlgi Zamirleri ve Edilgen",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS Fransızcadaki dil bilgisi soruları tek cümlelik boşluk doldurma biçimindedir; aynı yapılar cloze, cümle tamamlama ve çeviri sorularında yeniden ölçülür. Temel zamanları bilen aday için puan farkını subjonctif kullanımları, zaman uyumu, ortaç yapıları ve bileşik ilgi zamirleri yaratır."
+    ],
+    [
+     "Subjonctif: ne zaman?",
+     "Subjonctif; zorunluluk (il faut que), istek (vouloir que), duygu (regretter que, craindre que), şüphe ve olumsuz düşünce (douter que, ne pas penser que) bildiren ifadelerden ve bien que, pour que, avant que, à moins que, sans que, de crainte que gibi bağlaçlardan sonra gelir. Superlatif, le seul, le premier ve var olup olmadığı belirsiz bir öncülden sonraki ilgi cümlesinde de tercih edilir."
+    ],
+    [
+     "Subjonctif istemeyenler",
+     "après que, il est probable que, espérer que, penser que (olumlu), même si, parce que, puisque, tandis que, alors que ve tant que indicatif ile kurulur. 'il est possible que' subjonctif, 'il est probable que' indicatif ister; bu çift sınavın sevdiği tuzaktır. Quoi que, quel que, où que ve qui que gibi taviz kalıpları ise subjonctif ister."
+    ],
+    [
+     "Zaman uyumu",
+     "Ana cümle geçmişteyse yan cümlede zamanlar kayar: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel présent, futur antérieur → conditionnel passé. Subjonctif yan cümlede eşzamanlılık için subjonctif présent, öncelik için subjonctif passé kullanılır (Je doutais qu'il soit venu)."
+    ],
+    [
+     "Dolaylı anlatım",
+     "Dolaylı anlatımda zamanlar, kişi zamirleri ve iyelikler, zaman/yer zarfları değişir: demain → le lendemain, hier → la veille, aujourd'hui → ce jour-là, ici → là. Evet/hayır sorusu si ile, 'qu'est-ce que' ce que ile, 'qu'est-ce qui' ce qui ile aktarılır; emir kipi de + mastar olur."
+    ],
+    [
+     "Ortaç ve gérondif",
+     "Participe présent (-ant) değişmezdir ve nesne alabilir (les étudiants négligeant leurs devoirs). Adjectif verbal ise sıfattır, uyum yapar ve bazen farklı yazılır: fatigant/fatiguant, négligent/négligeant, convaincant/convainquant. Önceliği ayant/étant + participe passé, eşzamanlılığı ve tarzı gérondif (en + -ant) anlatır; gérondifin öznesi ana cümleninkiyle aynı olmalıdır."
+    ],
+    [
+     "Bileşik ilgi zamirleri",
+     "Edattan sonra şeyler için lequel, laquelle, lesquels, lesquelles kullanılır; à ve de ile kaynaşır: auquel, auxquels, duquel, desquelles. Edat öbeğinden (au bord de, à côté de, grâce à) sonra dont değil duquel/de laquelle gelir. Belirsiz öncülde ce que, ce qui, ce dont, ce à quoi kullanılır; kişiler için edattan sonra genellikle qui (à qui, avec qui) tercih edilir."
+    ],
+    [
+     "Edilgen çatı",
+     "Edilgen être + participe passé ile kurulur, ortaç özneyle uyum yapar ve eylemi yapan par ile verilir; duygu ve durum fiillerinde de (respecté de tous, entouré d'arbres). Dönüşlü edilgen (se vendre, se fermer) eylemi yapanı belirtmez; faire + mastar ettirgen yapıdır (faire réparer). on ile kurulan etken cümleler de edilgen anlam taşıyabilir."
+    ],
+    [
+     "Ortaç uyumu",
+     "avoir ile çekimlenen bileşik zamanlarda participe passé, kendisinden ÖNCE gelen doğrudan nesneyle uyum yapar: les décisions qu'il a prises, je les ai vues. Nesne fiilden sonra gelirse uyum yapılmaz (il a pris les décisions). Bu kural cloze sorularında doğru ortacı seçmeyi sağlar."
+    ]
+   ],
+   "mustKnow": [
+    "il faut que / bien que / pour que / avant que / à moins que / sans que / de crainte que + subjonctif.",
+    "après que + indicatif (Nous partirons après qu'il sera arrivé); avant que + subjonctif (+ ne explétif).",
+    "il est possible que + subjonctif; il est probable que + indicatif; espérer que + indicatif.",
+    "Je pense que + indicatif; Je ne pense pas que + subjonctif; même si + indicatif.",
+    "Quoi que (ne olursa olsun) + subj.; quoique (-e rağmen) + subj.; quel(le)(s) que soit/soient + isim.",
+    "Dolaylı anlatım: demain → le lendemain, hier → la veille; futur → conditionnel; passé composé → plus-que-parfait.",
+    "Evet/hayır sorusu dolaylı anlatımda si ile; 'est-ce que' ve soru sırası kalkar.",
+    "dont = de + öncül; edat öbeğinden sonra duquel / de laquelle (au bord de laquelle); penser à → ce à quoi.",
+    "participe présent değişmez, nesne alır (négligeant); adjectif verbal uyum yapar (négligent, fatigant).",
+    "Dönüşlü edilgende 'par' kullanılmaz; duygu fiillerinde edilgen 'de' ile (respecté de tous)."
+   ],
+   "haps": [
+    {
+     "f": "il est possible que / il est probable que: hangisi subjonctif ister?",
+     "b": "possible → subjonctif (qu'il vienne); probable → indicatif (qu'il viendra). Olasılık yüksekse gerçeklik kipi kullanılır.",
+     "hot": true
+    },
+    {
+     "f": "après que + ? / avant que + ?",
+     "b": "après que + indicatif (olmuş bir olay); avant que + subjonctif (henüz olmamış), çoğu zaman ne explétif ile.",
+     "hot": true
+    },
+    {
+     "f": "Dolaylı anlatımda 'demain' ve 'hier'",
+     "b": "demain → le lendemain; hier → la veille; aujourd'hui → ce jour-là; la semaine prochaine → la semaine suivante."
+    },
+    {
+     "f": "dont mu, duquel mi?",
+     "b": "Fiil ya da isim doğrudan 'de' alıyorsa dont (le livre dont je parle). Öncül bir edat öbeğinin içindeyse duquel/de laquelle (la rivière au bord de laquelle...)."
+    },
+    {
+     "f": "fatigant mi fatiguant mı?",
+     "b": "Sıfat: fatigant (yorucu, uyum yapar). Participe présent: fatiguant (yorarak, değişmez, nesne alabilir)."
+    },
+    {
+     "f": "Quoi que / quoique",
+     "b": "Quoi que vous fassiez = ne yaparsanız yapın. Quoiqu'il pleuve = yağmur yağmasına rağmen. İkisi de subjonctif ister."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Il est indispensable que chaque participant ---- le formulaire d'inscription avant vendredi.",
+     "o": [
+      "remplit",
+      "remplira",
+      "remplisse",
+      "remplirait",
+      "a rempli"
+     ],
+     "a": 2,
+     "e": "Il est indispensable que zorunluluk bildirir ve yan cümlede subjonctif ister: qu'il remplisse. remplit (présent), remplira (futur) ve a rempli (passé composé) indicatif biçimleridir; remplirait conditionnel'dir. Zorunluluk ifadelerinin (il faut que, il est nécessaire que, il est essentiel que) tamamı aynı kuralı izler. B1+ düzeyinde temel subjonctif tetikleyicisi.",
+     "l": 1
+    },
+    {
+     "q": "Bien qu'il ---- énormément travaillé ce semestre, il n'a pas obtenu la note espérée.",
+     "o": [
+      "ait",
+      "a",
+      "avait",
+      "aurait",
+      "aura"
+     ],
+     "a": 0,
+     "e": "bien que taviz (-e rağmen) bağlacıdır ve her zaman subjonctif ister. Çalışma, sonuçtan önce olduğu için subjonctif passé gerekir: qu'il ait travaillé. a ve avait indicatif, aurait conditionnel, aura futur yardımcı fiilidir. Türk adaylar 'même si' ile 'bien que'yu karıştırır: même si indicatif, bien que subjonctif ister.",
+     "l": 1
+    },
+    {
+     "q": "Depuis 2019, ce programme de recherche ---- par une équipe internationale de biologistes.",
+     "o": [
+      "dirige",
+      "a dirigé",
+      "dirigeait",
+      "est dirigé",
+      "dirigera"
+     ],
+     "a": 3,
+     "e": "Öznenin (programme) eylemi yapan değil, eylemden etkilenen olduğu ve 'par une équipe' ile eylemi yapanın verildiği görülür; edilgen gerekir: est dirigé. depuis + présent, hâlâ süren bir durumu anlatır. dirige, a dirigé, dirigeait ve dirigera etken çatıdadır ve nesneleri yoktur. Test edilen beceri: edilgen çatıyı par-agent ile tanımak.",
+     "l": 1
+    },
+    {
+     "q": "Il m'a affirmé : « Je partirai demain. » → Il m'a affirmé qu'il ---- le lendemain.",
+     "o": [
+      "partira",
+      "partirait",
+      "partirai",
+      "part",
+      "était parti"
+     ],
+     "a": 1,
+     "e": "Ana fiil geçmişte (a affirmé) olduğu için doğrudan anlatımdaki futur, dolaylı anlatımda conditionnel présent'e dönüşür: 'futur dans le passé'. Ayrıca demain → le lendemain olmuştur. partira zaman uyumunu bozar; partirai birinci tekil kişidir; part ve était parti zaman ilişkisini yanlış verir.",
+     "l": 1
+    },
+    {
+     "q": "C'est le laboratoire ---- nous avons obtenu les résultats les plus encourageants.",
+     "o": [
+      "dont",
+      "que",
+      "lequel",
+      "auquel",
+      "où"
+     ],
+     "a": 4,
+     "e": "Öncül bir yer (laboratoire) ve yan cümlede 'orada sonuç elde ettik' anlamı var; yer bildiren ilgi zamiri où gerekir (= dans lequel). que doğrudan nesne ister ama obtenir'in nesnesi zaten 'les résultats'tır. dont 'de' ile kurulan fiillerde, auquel 'à' ile kurulan fiillerde kullanılır; lequel tek başına edatsız kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "En ---- attentivement les consignes, vous éviterez la plupart des erreurs de manipulation.",
+     "o": [
+      "lu",
+      "lisez",
+      "lisant",
+      "lire",
+      "lisiez"
+     ],
+     "a": 2,
+     "e": "en + participe présent = gérondif; burada 'okuyarak' anlamında yol ve koşul bildirir. Gérondifin öznesi ana cümlenin öznesiyle (vous) aynıdır. lu participe passé'dir ve en ile kullanılmaz; lisez ve lisiez çekimli fiildir; lire mastarı en'den sonra gelemez (en tek mastar alan edat değildir). Temel ortaç bilgisi.",
+     "l": 1
+    },
+    {
+     "q": "Nous recherchons un appartement qui ---- au moins trois chambres ; en connaissez-vous un ?",
+     "o": [
+      "ait",
+      "avoir",
+      "ayant eu",
+      "eu",
+      "aurait eu"
+     ],
+     "a": 0,
+     "e": "Öncül (un appartement) henüz bulunmamış, varlığı belirsiz bir nesnedir; bu durumda ilgi cümlesinde subjonctif tercih edilir: qui ait. avoir mastarı ve eu ortacı çekimli fiil yerine geçemez; ayant eu ilgi zamirinden sonra kullanılamaz; aurait eu zamanı geçmişe kaydırır. 'en connaissez-vous un ?' sorusu belirsizliği vurgular.",
+     "l": 1
+    },
+    {
+     "q": "Les lettres ---- tu m'as envoyées l'été dernier sont enfin arrivées.",
+     "o": [
+      "qui",
+      "dont",
+      "où",
+      "que",
+      "lesquels"
+     ],
+     "a": 3,
+     "e": "envoyer bir doğrudan nesne alır (envoyer des lettres); yan cümlenin öznesi 'tu' olduğuna göre öncül nesnedir: que. Ortacın dişil çoğul yazılması (envoyées) da önce gelen doğrudan nesneyle uyumu gösterir. qui özne ister; dont 'de' ister; où yer/zaman bildirir; lesquels eril çoğuldur ve edatsız kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Les autorités doivent intervenir avant que la situation ne ---- incontrôlable.",
+     "o": [
+      "devient",
+      "devienne",
+      "deviendra",
+      "devenait",
+      "devenir"
+     ],
+     "a": 1,
+     "e": "avant que henüz gerçekleşmemiş bir olayı anlatır ve subjonctif ister: qu'elle devienne. Buradaki ne olumsuzluk değil, özenli dilde kullanılan 'ne explétif'tir; anlamı değiştirmez. devient, deviendra ve devenait indicatif biçimlerdir; devenir mastardır. Karşılaştırın: après que ise indicatif ister.",
+     "l": 2
+    },
+    {
+     "q": "Nous examinerons ce point en détail après que le directeur ---- arrivé.",
+     "o": [
+      "soit",
+      "serait",
+      "était",
+      "fût",
+      "sera"
+     ],
+     "a": 4,
+     "e": "après que, olmuş (ya da olacağı kesin) bir olayı anlattığı için normatif dil bilgisinde indicatif ister. Ana cümle gelecekte (examinerons) olduğundan öncelik futur antérieur ile verilir: après qu'il sera arrivé. soit, après que'yu avant que ile karıştıran adayın seçtiği yaygın hatadır. serait conditionnel, était zaman uyumuna aykırı, fût ise edebî subjonctif imparfait'tir.",
+     "l": 3
+    },
+    {
+     "q": "Le rapport ---- je fais référence dans mon article a été publié l'an dernier.",
+     "o": [
+      "dont",
+      "lequel",
+      "auquel",
+      "que",
+      "à qui"
+     ],
+     "a": 2,
+     "e": "faire référence à kalıbı 'à' edatı ister; öncül eril tekil bir şey (rapport) olduğu için à + lequel = auquel kullanılır. dont 'de' edatlı kalıplar içindir ve en güçlü çeldiricidir. lequel edatsız kullanılmaz; que doğrudan nesne ister; à qui kişiler için kullanılır. İlgi zamiri seçimi fiilin edatına bağlıdır.",
+     "l": 2
+    },
+    {
+     "q": "La rivière au bord ---- se trouve le village déborde presque chaque printemps.",
+     "o": [
+      "de laquelle",
+      "dont",
+      "duquel",
+      "laquelle",
+      "où"
+     ],
+     "a": 0,
+     "e": "Öncül 'rivière' bir edat öbeğinin (au bord de) içindedir. Bu durumda dont kullanılamaz; de + laquelle (dişil tekil) gerekir: au bord de laquelle. duquel eril öncül içindir. laquelle tek başına edat öbeğini tamamlamaz; où ise 'au bord' ile birlikte dil bilgisel değildir. C1'e yakın, sık sorulan bir kural.",
+     "l": 3
+    },
+    {
+     "q": "Ne vous inquiétez pas : c'est exactement ---- j'avais besoin pour terminer mon mémoire.",
+     "o": [
+      "ce que",
+      "ce qui",
+      "dont",
+      "ce dont",
+      "ce à quoi"
+     ],
+     "a": 3,
+     "e": "avoir besoin de kalıbı 'de' ister ve öncül belirsiz bir şeydir (ce); bu yüzden ce dont kullanılır. ce que doğrudan nesne, ce qui özne yerine geçer. Yalnız dont belirli bir öncül ister ('c'est le livre dont j'avais besoin'). ce à quoi 'à' edatlı fiiller içindir (penser à, s'attendre à).",
+     "l": 2
+    },
+    {
+     "q": "---- je pense le plus souvent ces derniers temps, c'est à mon avenir professionnel.",
+     "o": [
+      "Ce dont",
+      "Ce à quoi",
+      "Ce que",
+      "Ce qui",
+      "Auquel"
+     ],
+     "a": 1,
+     "e": "penser à kalıbı 'à' edatı ister; cümlenin ikinci yarısındaki 'c'est à mon avenir' de bunu doğrular. Belirsiz öncülde à + quoi kullanılır: ce à quoi. ce dont 'de' edatlı kalıplar içindir (parler de, avoir besoin de). ce que ve ce qui edatsızdır. Auquel belirli bir öncül ister. Vurgu yapısı (ce … c'est) ilgi zamirini seçtirir.",
+     "l": 2
+    },
+    {
+     "q": "C'est le seul chercheur qui ---- résoudre cette équation jusqu'à présent.",
+     "o": [
+      "pourra",
+      "pouvoir",
+      "puisse avoir",
+      "pourrait",
+      "ait pu"
+     ],
+     "a": 4,
+     "e": "le seul, le premier, le dernier ve üstünlük derecesinden sonra gelen ilgi cümlesinde, özellikle yazı dilinde subjonctif tercih edilir; 'jusqu'à présent' tamamlanmış bir durumu anlattığı için subjonctif passé gerekir: qui ait pu. pourra ve pourrait zamanı geleceğe ya da varsayıma taşır; pouvoir mastardır; puisse avoir ise dil bilgisel değildir.",
+     "l": 2
+    },
+    {
+     "q": "Je ne pense pas qu'il ---- raison sur ce point précis du débat.",
+     "o": [
+      "a",
+      "aura",
+      "ait",
+      "avait",
+      "aurait"
+     ],
+     "a": 2,
+     "e": "penser, croire, trouver gibi fikir fiilleri olumlu cümlede indicatif, olumsuz ve soru cümlesinde ise genellikle subjonctif ister: Je ne pense pas qu'il ait raison. a, aura ve avait indicatif; aurait conditionnel'dir. Türk adaylar 'düşünmüyorum' yapısında olumlu cümledeki kipi korumaya eğilimlidir; olumsuzluk kipi değiştirir.",
+     "l": 1
+    },
+    {
+     "q": "Selon la météo, il est probable que la cérémonie ---- reportée à cause de la tempête.",
+     "o": [
+      "sera",
+      "soit",
+      "fût",
+      "être",
+      "soient"
+     ],
+     "a": 0,
+     "e": "il est probable que yüksek olasılık bildirir ve indicatif ister: qu'elle sera reportée. Buna karşılık il est possible que subjonctif ister. soit, bu iki ifadeyi karıştıran adayın seçtiği tipik hatadır. fût edebî subjonctif imparfait, être mastar, soient ise çoğuldur ve özneyle uyuşmaz. ÖSYM tarzı en sevilen kip tuzaklarından biridir.",
+     "l": 2
+    },
+    {
+     "q": "« Il a fait réparer sa voiture chez un garagiste du quartier. » Cette phrase signifie que :",
+     "o": [
+      "il a réparé lui-même sa voiture",
+      "il a aidé un garagiste à réparer une voiture",
+      "sa voiture s'est réparée toute seule",
+      "un garagiste a réparé sa voiture à sa demande",
+      "il a refusé de faire réparer sa voiture"
+     ],
+     "a": 3,
+     "e": "faire + mastar ettirgen yapıdır: özne eylemi kendisi yapmaz, başkasına yaptırır. 'Arabasını tamir ettirdi' = Arabasını onun isteğiyle bir tamirci tamir etti. 'lui-même' seçeneği ettirgenliği görmezden gelir. 's'est réparée toute seule' dönüşlü yapıyı, 'a aidé' ise farklı bir ilişkiyi anlatır. Türkçedeki '-tir-' ekinin Fransızca karşılığıdır.",
+     "l": 2
+    },
+    {
+     "q": "Chaque soir, les fenêtres de la salle de lecture ---- par le gardien de l'immeuble.",
+     "o": [
+      "se ferment",
+      "sont fermées",
+      "ferment",
+      "ont fermé",
+      "fermant"
+     ],
+     "a": 1,
+     "e": "Eylemi yapan 'par le gardien' ile açıkça verilmiştir; bu durumda être + participe passé ile kurulan edilgen gerekir: sont fermées. Dönüşlü edilgen (se ferment) genel bir durumu anlatır ve par-agent almaz; Fransızcada 'se ferment par le gardien' denmez. ferment ve ont fermé etken çatıdadır; fermant çekimli fiil değildir.",
+     "l": 2
+    },
+    {
+     "q": "Elle m'a demandé : « As-tu fini ton rapport ? » → Elle m'a demandé ----.",
+     "o": [
+      "que j'avais fini mon rapport",
+      "si tu as fini ton rapport",
+      "est-ce que j'avais fini mon rapport",
+      "si j'aurais fini mon rapport",
+      "si j'avais fini mon rapport"
+     ],
+     "a": 4,
+     "e": "Evet/hayır sorusu dolaylı anlatımda si ile aktarılır; ana fiil geçmişte olduğu için passé composé plus-que-parfait'ye kayar; kişi ve iyelik de değişir (tu → je, ton → mon). que yalnızca bildirim cümlesini aktarır; est-ce que dolaylı anlatımda kalkar; si'den sonra conditionnel kullanılmaz (si j'aurais yanlıştır). Üç dönüşüm birlikte sınanır.",
+     "l": 2
+    },
+    {
+     "q": "Le porte-parole a déclaré : « Nous avons signé l'accord hier. » → Le porte-parole a déclaré qu'ils ----.",
+     "o": [
+      "ont signé l'accord hier",
+      "avaient signé l'accord hier",
+      "avaient signé l'accord la veille",
+      "signeraient l'accord le lendemain",
+      "avaient signé l'accord le lendemain"
+     ],
+     "a": 2,
+     "e": "Ana fiil geçmişteyken doğrudan anlatımdaki passé composé, dolaylı anlatımda plus-que-parfait olur; hier de la veille'e dönüşür. 'ont signé … hier' zaman uyumunu yapmaz; 'avaient signé … hier' yalnız zamanı dönüştürüp zarfı unutur; le lendemain 'ertesi gün' demektir ve olayı geleceğe taşır. Zaman ve zarf dönüşümü birlikte kontrol edilmelidir.",
+     "l": 2
+    },
+    {
+     "q": "---- ses études de médecine, elle est partie travailler dans un hôpital au Canada.",
+     "o": [
+      "Ayant terminé",
+      "Terminé",
+      "Avoir terminé",
+      "Être terminé",
+      "Terminer"
+     ],
+     "a": 0,
+     "e": "Bitirme eylemi ana eylemden (gitmek) önce gerçekleşmiştir; önceliği bildiren bileşik participe présent gerekir: ayant + participe passé. Terminé tek başına edilgen anlam verir ve nesne almaz. Avoir terminé ve Terminer mastarları cümle başında bir edat olmadan (après avoir terminé) kullanılamaz. Être terminé çatıyı edilgene çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Pour de nombreux employés, les horaires de nuit sont particulièrement ----.",
+     "o": [
+      "fatiguants",
+      "fatigant",
+      "fatiguant",
+      "fatigants",
+      "fatiguées"
+     ],
+     "a": 3,
+     "e": "Burada 'yorucu' anlamında bir sıfat (adjectif verbal) gerekir; sıfatlar özneyle uyum yapar: les horaires (eril çoğul) → fatigants. fatiguant ve fatiguants participe présent biçimidir (u'lu yazılır) ve değişmezdir; fatigant tekildir; fatiguées ise 'yorgun' anlamına gelir ve dişildir. Sıfat ile ortaç arasında yazım farkı olan çiftler sık sorulur.",
+     "l": 3
+    },
+    {
+     "q": "Les étudiants ---- régulièrement leurs devoirs seront convoqués par le directeur des études.",
+     "o": [
+      "négligents",
+      "négligeant",
+      "négligeants",
+      "négligent",
+      "négligés"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonra bir doğrudan nesne (leurs devoirs) vardır; nesne alabilen ve değişmeyen participe présent gerekir: négligeant. négligent(s) sıfattır (ihmalkâr), nesne almaz ve farklı yazılır. 'négligeants' diye bir biçim yoktur, çünkü participe présent çoğul eki almaz. négligés edilgen anlam verir. C1 düzeyinde biçim bilgisi.",
+     "l": 3
+    },
+    {
+     "q": "Les décisions que le comité a ---- lors de la dernière réunion ont surpris tout le monde.",
+     "o": [
+      "pris",
+      "prise",
+      "prit",
+      "prendre",
+      "prises"
+     ],
+     "a": 4,
+     "e": "avoir ile çekimlenen bileşik zamanlarda participe passé, kendisinden önce gelen doğrudan nesneyle uyum yapar. Doğrudan nesne que'dur ve 'les décisions' (dişil çoğul) öncülünü karşılar: prises. pris uyumsuz, prise tekildir; prit passé simple, prendre mastardır. Bu kural yazılı dilde ve cloze sorularında sık sınanır.",
+     "l": 2
+    },
+    {
+     "q": "Quelle que ---- la solution retenue, elle devra être validée par le conseil scientifique.",
+     "o": [
+      "est",
+      "sera",
+      "soit",
+      "serait",
+      "soient"
+     ],
+     "a": 2,
+     "e": "quel(le)(s) que + être + isim 'ne olursa olsun' anlamında taviz kurar ve subjonctif ister; quelle özneyle (la solution) cinsiyet ve sayıda uyum yapar. est ve sera indicatif, serait conditionnel'dir. soient çoğuldur ve tekil özneyle uyuşmaz. Bu yapı akademik metinlerde koşulsuzluk bildirmek için sık kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "---- vous fassiez dans ce domaine, faites-le avec rigueur et honnêteté.",
+     "o": [
+      "Quoi que",
+      "Quoique",
+      "Quel que",
+      "Quelque",
+      "Qui que"
+     ],
+     "a": 0,
+     "e": "Quoi que (iki sözcük) 'ne … -rsanız …-ın' anlamındadır ve faire fiilinin nesnesi yerindedir: ne yaparsanız yapın. Quoique (bitişik) 'e rağmen' anlamında bağlaçtır ve bir nesne yerini tutmaz. Quel que yalnızca être ile ve bir isimle kullanılır; Quelque 'birkaç, ne kadar' anlamındadır; Qui que kişiler için kullanılır.",
+     "l": 3
+    },
+    {
+     "q": "Le stagiaire a quitté le bureau sans que personne ne ---- remarqué.",
+     "o": [
+      "l'a",
+      "l'avait",
+      "l'aurait",
+      "l'ait",
+      "l'aura"
+     ],
+     "a": 3,
+     "e": "sans que her zaman subjonctif ister; fark etme eylemi ayrılmayla eşzamanlı ya da hemen öncesine ait tamamlanmış bir olay olarak düşünüldüğünden subjonctif passé kullanılır: l'ait remarqué. Diğer seçenekler indicatif (l'a, l'avait, l'aura) ya da conditionnel'dir (l'aurait). Buradaki ne explétif olumsuzluk anlamı katmaz.",
+     "l": 2
+    },
+    {
+     "q": "En septembre, je doutais encore qu'il ---- à la réunion de la veille.",
+     "o": [
+      "est venu",
+      "soit venu",
+      "était venu",
+      "viendrait",
+      "vienne"
+     ],
+     "a": 1,
+     "e": "douter que şüphe bildirir ve subjonctif ister. Gelme eylemi şüpheden önce gerçekleştiği için öncelik subjonctif passé ile verilir: qu'il soit venu. Modern Fransızcada ana cümle geçmişte olsa da subjonctif imparfait yerine subjonctif présent/passé kullanılır. vienne eşzamanlılık bildirir ve 'la veille' ile çelişir; est venu ve était venu indicatif'tir.",
+     "l": 3
+    },
+    {
+     "q": "Il avait promis qu'il ---- son rapport avant la fin du mois, mais il ne l'a jamais fait.",
+     "o": [
+      "rendra",
+      "rende",
+      "rendait",
+      "rendre",
+      "rendrait"
+     ],
+     "a": 4,
+     "e": "Geçmişteki bir vaatte gelecek bildirilirken 'futur dans le passé' kullanılır; bu da conditionnel présent'tir: qu'il rendrait. 'mais il ne l'a jamais fait' ifadesi vaadin geçmişte kaldığını kesinleştirir, bu yüzden rendra uygun değildir. rende subjonctif'tir ve promettre que onu istemez; rendait alışkanlık bildirir; rendre mastardır.",
+     "l": 2
+    },
+    {
+     "q": "Le directeur, ---- j'ai confié ce dossier sensible, est malheureusement absent aujourd'hui.",
+     "o": [
+      "dont",
+      "que",
+      "à qui",
+      "qui",
+      "à quoi"
+     ],
+     "a": 2,
+     "e": "confier quelque chose à quelqu'un kalıbında kişi 'à' ile gelir; öncül bir kişi olduğundan à qui kullanılır. que doğrudan nesne yerine geçer, ama doğrudan nesne zaten 'ce dossier'dır. dont 'de' ister; qui tek başına özne olur; à quoi belirsiz şeyler içindir. Kişiler için edattan sonra qui tercih edilir.",
+     "l": 1
+    },
+    {
+     "q": "Il s'agit d'une question ---- les spécialistes ne sont toujours pas d'accord.",
+     "o": [
+      "sur laquelle",
+      "dont",
+      "laquelle",
+      "que",
+      "à laquelle"
+     ],
+     "a": 0,
+     "e": "être d'accord sur quelque chose kalıbı 'sur' edatı ister; dişil tekil öncül (une question) için sur laquelle kullanılır. dont 'de' gerektirir ve 'être d'accord de' anlamca farklıdır (bir şeyi yapmayı kabul etmek). laquelle ve que edatsızdır; à laquelle yanlış edat taşır. Yapı, fiilin hangi edatı aldığını bilmeyi gerektirir.",
+     "l": 3
+    },
+    {
+     "q": "« Ce n'est qu'après la publication du rapport que le ministre a réagi. » Quelle phrase a le sens le plus proche ?",
+     "o": [
+      "Le ministre a réagi bien avant la publication du rapport.",
+      "Le ministre n'a pas réagi au rapport publié.",
+      "Le rapport a été publié parce que le ministre a réagi.",
+      "Le ministre n'a réagi qu'une fois le rapport publié.",
+      "Le ministre a réagi pendant que le rapport était publié."
+     ],
+     "a": 3,
+     "e": "ce n'est que … que vurgu yapısı 'ancak … -den sonra' anlamı verir: bakan ancak rapor yayımlandıktan sonra tepki gösterdi. Doğru seçenekte ne … que kısıtlaması ve 'une fois + participe' (bir kez … -ınca) yapısı aynı anlamı kurar. 'n'a pas réagi' kısıtlamayı olumsuzluk sanır; diğer seçenekler zaman sırasını ya da neden-sonuç ilişkisini bozar.",
+     "l": 3
+    },
+    {
+     "q": "Depuis plus de trente ans, ce professeur de philosophie est ---- tous ses étudiants.",
+     "o": [
+      "respecté à",
+      "respecté de",
+      "respecté pour",
+      "respecté avec",
+      "respecté chez"
+     ],
+     "a": 1,
+     "e": "Duygu ve sürekli durum bildiren fiillerin edilgeninde (aimer, respecter, craindre, connaître) eylemi yapan çoğu zaman 'de' ile verilir: respecté de tous. 'par' da mümkündür ama seçeneklerde yoktur. à, pour, avec ve chez edilgen yapıda eylemi yapanı belirtmez; 'respecté pour' yalnızca nedeni bildirir (respecté pour son honnêteté).",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyfr_texte_a_trous",
+   "title": "Cloze Test (Texte à trous) ve Cümle Tamamlama",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS Fransızcada kelime ve dil bilgisi sorularından sonra iki ayrı paragraf hâlinde cloze bölümü gelir; ardından cümle tamamlama soruları yer alır. Her iki bölüm de dil bilgisi ve kelime bilgisini metin ve cümle bağlamında sınar. Soru sayıları dönemden döneme değişebileceği için güncel ÖSYM kılavuzunu kontrol edin."
+    ],
+    [
+     "Cloze boşluk türleri",
+     "Bir cloze parçasındaki boşluklar beş türe ayrılır: fiil biçimi (zaman, kip, çatı), edat, bağlaç ya da bağlayıcı zarf, ilgi zamiri ve sözcük. Seçeneklere bir kez bakmak boşluğun türünü gösterir; tür belirlenince çözüm yöntemi de belirlenir."
+    ],
+    [
+     "Bağlayıcılar",
+     "Cloze'un kalbi cümleler arası ilişkidir: neden (car, puisque, en effet), sonuç (donc, par conséquent, dès lors), karşıtlık (pourtant, toutefois, en revanche, or), taviz (bien que, malgré, même si), koşul (si, à condition que, tant que) ve ekleme (de plus, par ailleurs). İlişkiyi önce Türkçe adlandırmak, doğru bağlacı seçmeyi kolaylaştırır."
+    ],
+    [
+     "Yapısal ipuçları",
+     "Bağlacın arkasındaki yapı çoğu zaman cevabı daraltır: malgré ve grâce à bir isim, bien que ve pour que subjonctif, même si ve tant que indicatif ister. sans quoi ve faute de quoi 'aksi hâlde' anlamında yeni bir cümle başlatır."
+    ],
+    [
+     "Cümle tamamlama mantığı",
+     "Cümle tamamlama sorularında verilen yarım cümle ile seçenek arasında hem dil bilgisel (kip, zaman, si'li yapı) hem anlamsal (neden-sonuç, karşıtlık) uyum aranır. Doğru seçenek ilk yarıdaki bağlacın gerektirdiği ilişkiyi kurar; çeldiriciler ya kipi bozar ya ilişkiyi tersine çevirir."
+    ],
+    [
+     "İleri bağlaç kalıpları",
+     "C1 düzeyindeki sorular plus … plus (ne kadar … o kadar), autant … autant (ne kadar … ise o kadar da), loin de (… şöyle dursun), quand bien même + conditionnel (… olsa bile), pour peu que + subjonctif (yeter ki), si concessif (… olsa da) ve en dépit de (rağmen) gibi kalıpları sınar."
+    ],
+    [
+     "Çeldirici türleri",
+     "ÖSYM tarzı çeldiriciler dört türdür: anlamı doğru ama yapısı yanlış bağlaç (même si + subj.), yapısı doğru ama ilişkisi ters bağlaç (pourtant yerine donc), paragrafın konusundan sapan seçenek ve ilk yarıyı tekrar eden seçenek."
+    ],
+    [
+     "Zaman yönetimi",
+     "Bir cloze parçası (beş boşluk) için 5–6 dakika, bir cümle tamamlama sorusu için yaklaşık 1 dakika hedefleyin. Önce yapı boşluklarını, sonra ilişki boşluklarını, en son sözcük boşluklarını çözün ve parçayı seçtiğiniz cevaplarla yeniden okuyun."
+    ]
+   ],
+   "mustKnow": [
+    "malgré / grâce à / à cause de / en dépit de + isim; bien que / pour que + subjonctif.",
+    "même si + indicatif; tant que + indicatif (çoğu zaman futur); quand bien même + conditionnel.",
+    "pourtant, toutefois, cependant, néanmoins = karşıtlık; dès lors, par conséquent, c'est pourquoi = sonuç.",
+    "or = oysa, ne var ki (yeni ve belirleyici bir bilgi sunar); en revanche = buna karşılık.",
+    "sans quoi / faute de quoi = aksi hâlde, yoksa.",
+    "Plus …, plus … / Moins …, moins … ; Autant …, autant … (karşılaştırmalı karşıtlık).",
+    "pour peu que + subjonctif = yeter ki, … -sa yeter; loin de + mastar = … şöyle dursun.",
+    "Si + imparfait → conditionnel présent; Si + plus-que-parfait → conditionnel passé; sans + isim → conditionnel passé.",
+    "Cloze'da önce yapı (zaman, edat, zamir), sonra ilişki (bağlaç), en son sözcük boşluklarını çözün.",
+    "Cümle tamamlamada ilk yarıdaki bağlaç seçeneğin kipini ve yönünü belirler."
+   ],
+   "haps": [
+    {
+     "f": "Même si mi, bien que mu?",
+     "b": "İkisi de taviz bildirir. même si + indicatif (même s'il pleut), bien que + subjonctif (bien qu'il pleuve). Boşluktan sonraki kip cevabı verir.",
+     "hot": true
+    },
+    {
+     "f": "Malgré + ?",
+     "b": "Yalnızca isim ya da zamir: malgré la pluie. 'Malgré que' + subjonctif günlük dilde vardır ama sınavda bien que tercih edilir.",
+     "hot": true
+    },
+    {
+     "f": "sans quoi",
+     "b": "'aksi takdirde, yoksa': Il faut agir vite, sans quoi la situation empirera."
+    },
+    {
+     "f": "Plus … plus …",
+     "b": "Ne kadar … o kadar …: Plus on lit, plus on apprend. İkinci yarı da plus/moins ile başlar."
+    },
+    {
+     "f": "Quand bien même",
+     "b": "'… olsa bile'; hem yan cümle hem ana cümle conditionnel: Quand bien même il viendrait, rien ne changerait."
+    },
+    {
+     "f": "Pour peu que",
+     "b": "'yeter ki, … azıcık … -sa' + subjonctif: Pour peu qu'il fasse beau, la récolte sera bonne."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Depuis une dizaine d'années, les jardins partagés se multiplient dans les grandes villes européennes. Ces espaces, [1] les habitants cultivent ensemble des légumes et des fleurs, répondent à un besoin croissant de nature. [2] leur taille souvent modeste, ils jouent un rôle social important : des voisins qui ne se parlaient pas [3] se retrouvent autour d'un projet commun. Les municipalités, conscientes de ces bienfaits, mettent désormais des terrains à la disposition des associations. [4], certains urbanistes estiment que ces jardins ne suffiront pas à rendre les villes plus vertes [5] ils ne seront pas intégrés à une politique globale d'aménagement.\n\nQuelle option convient le mieux pour le blanc [1] ?",
+     "o": [
+      "dont",
+      "que",
+      "lesquels",
+      "où",
+      "auxquels"
+     ],
+     "a": 3,
+     "e": "Öncül 'ces espaces' bir yerdir ve yan cümle 'sakinlerin bu alanlarda birlikte sebze yetiştirmesini' anlatır; yer bildiren où (= dans lesquels) gerekir. que doğrudan nesne ister ama cultiver'in nesnesi zaten 'des légumes'tir. dont 'de' gerektirir; lesquels edatsız kullanılmaz; auxquels 'à' isteyen bir fiil gerektirir. Test edilen beceri: metin içinde ilgi zamiri.",
+     "l": 1
+    },
+    {
+     "q": "Depuis une dizaine d'années, les jardins partagés se multiplient dans les grandes villes européennes. Ces espaces, [1] les habitants cultivent ensemble des légumes et des fleurs, répondent à un besoin croissant de nature. [2] leur taille souvent modeste, ils jouent un rôle social important : des voisins qui ne se parlaient pas [3] se retrouvent autour d'un projet commun. Les municipalités, conscientes de ces bienfaits, mettent désormais des terrains à la disposition des associations. [4], certains urbanistes estiment que ces jardins ne suffiront pas à rendre les villes plus vertes [5] ils ne seront pas intégrés à une politique globale d'aménagement.\n\nQuelle option convient le mieux pour le blanc [2] ?",
+     "o": [
+      "Grâce à",
+      "Malgré",
+      "À cause de",
+      "Bien que",
+      "Pour"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonra bir isim öbeği (leur taille souvent modeste) gelir ve cümle 'küçük olmalarına rağmen önemli bir sosyal rol oynuyorlar' karşıtlığını kurar: Malgré. Grâce à ve À cause de neden bildirir; küçüklük rolün nedeni değildir. Bien que da taviz bildirir ama çekimli fiil (subjonctif) ister, isimle kullanılmaz. Pour amaç bildirir.",
+     "l": 1
+    },
+    {
+     "q": "Depuis une dizaine d'années, les jardins partagés se multiplient dans les grandes villes européennes. Ces espaces, [1] les habitants cultivent ensemble des légumes et des fleurs, répondent à un besoin croissant de nature. [2] leur taille souvent modeste, ils jouent un rôle social important : des voisins qui ne se parlaient pas [3] se retrouvent autour d'un projet commun. Les municipalités, conscientes de ces bienfaits, mettent désormais des terrains à la disposition des associations. [4], certains urbanistes estiment que ces jardins ne suffiront pas à rendre les villes plus vertes [5] ils ne seront pas intégrés à une politique globale d'aménagement.\n\nQuelle option convient le mieux pour le blanc [3] ?",
+     "o": [
+      "désormais",
+      "dorénavant",
+      "aussitôt",
+      "ensuite",
+      "auparavant"
+     ],
+     "a": 4,
+     "e": "Cümle bir değişimi anlatır: daha önce konuşmayan komşular artık ortak bir projede buluşuyor. Imparfait (ne se parlaient pas) ile uyumlu olan 'önceden' anlamındaki auparavant'dır. désormais ve dorénavant 'bundan böyle' anlamındadır ve geçmişteki durumla çelişir. aussitôt 'hemen' ve ensuite 'sonra' anlamca uymaz.",
+     "l": 1
+    },
+    {
+     "q": "Depuis une dizaine d'années, les jardins partagés se multiplient dans les grandes villes européennes. Ces espaces, [1] les habitants cultivent ensemble des légumes et des fleurs, répondent à un besoin croissant de nature. [2] leur taille souvent modeste, ils jouent un rôle social important : des voisins qui ne se parlaient pas [3] se retrouvent autour d'un projet commun. Les municipalités, conscientes de ces bienfaits, mettent désormais des terrains à la disposition des associations. [4], certains urbanistes estiment que ces jardins ne suffiront pas à rendre les villes plus vertes [5] ils ne seront pas intégrés à une politique globale d'aménagement.\n\nQuelle option convient le mieux pour le blanc [4] ?",
+     "o": [
+      "Ainsi",
+      "De plus",
+      "Toutefois",
+      "C'est pourquoi",
+      "Par conséquent"
+     ],
+     "a": 2,
+     "e": "Önceki cümleler bahçelerin yararlarını anlatır; boşluktan sonraki cümle ise bazı şehircilerin bunların yetersiz kalacağını düşündüğünü söyler. Olumludan çekinceye geçiş karşıtlık bağlacı ister: Toutefois. Ainsi, C'est pourquoi ve Par conséquent sonuç; De plus ekleme bildirir ve aynı yönde devam eder. Test edilen beceri: paragraf içinde yön değişimi.",
+     "l": 2
+    },
+    {
+     "q": "Depuis une dizaine d'années, les jardins partagés se multiplient dans les grandes villes européennes. Ces espaces, [1] les habitants cultivent ensemble des légumes et des fleurs, répondent à un besoin croissant de nature. [2] leur taille souvent modeste, ils jouent un rôle social important : des voisins qui ne se parlaient pas [3] se retrouvent autour d'un projet commun. Les municipalités, conscientes de ces bienfaits, mettent désormais des terrains à la disposition des associations. [4], certains urbanistes estiment que ces jardins ne suffiront pas à rendre les villes plus vertes [5] ils ne seront pas intégrés à une politique globale d'aménagement.\n\nQuelle option convient le mieux pour le blanc [5] ?",
+     "o": [
+      "tant qu'",
+      "bien qu'",
+      "pour qu'",
+      "afin qu'",
+      "sans qu'"
+     ],
+     "a": 0,
+     "e": "Boşluktan sonraki fiil futur'dadır (ne seront pas intégrés); seçenekler arasında indicatif alan tek bağlaç tant que'dur: 'kapsamlı bir politikaya dahil edilmedikleri sürece'. bien que, pour que, afin que ve sans que subjonctif ister ve futur ile kullanılamaz. Anlam da koşulludur: bahçeler ancak entegre edilirse yeterli olacaktır.",
+     "l": 2
+    },
+    {
+     "q": "Le sommeil a longtemps été considéré comme une simple période de repos. Or, les recherches menées depuis une trentaine d'années [1] que le cerveau reste très actif pendant la nuit. C'est notamment au cours du sommeil profond que les informations acquises dans la journée [2] consolidées. Une expérience récente montre que des étudiants privés de sommeil retiennent nettement moins de vocabulaire que ceux [3] ont dormi normalement. [4] ces résultats soient encore discutés, ils invitent à repenser l'organisation des révisions avant un examen : mieux vaut dormir huit heures que de [5] des fiches jusqu'à l'aube.\n\nQuelle option convient le mieux pour le blanc [1] ?",
+     "o": [
+      "aient révélé",
+      "révélant",
+      "à révéler",
+      "ont révélé",
+      "être révélées"
+     ],
+     "a": 3,
+     "e": "Özne 'les recherches'tir ve cümlenin çekimli bir fiile ihtiyacı vardır: ont révélé que (… olduğunu ortaya koydu). aient révélé subjonctif'tir ama bir tetikleyici yoktur. révélant ve à révéler çekimli fiil değildir; être révélées edilgen bir mastardır ve 'que' ile bir nesne cümlesi alamaz. 'depuis une trentaine d'années' bağlamı geçmişten bugüne süren sonucu passé composé ile verir.",
+     "l": 1
+    },
+    {
+     "q": "Le sommeil a longtemps été considéré comme une simple période de repos. Or, les recherches menées depuis une trentaine d'années [1] que le cerveau reste très actif pendant la nuit. C'est notamment au cours du sommeil profond que les informations acquises dans la journée [2] consolidées. Une expérience récente montre que des étudiants privés de sommeil retiennent nettement moins de vocabulaire que ceux [3] ont dormi normalement. [4] ces résultats soient encore discutés, ils invitent à repenser l'organisation des révisions avant un examen : mieux vaut dormir huit heures que de [5] des fiches jusqu'à l'aube.\n\nQuelle option convient le mieux pour le blanc [2] ?",
+     "o": [
+      "ont",
+      "sont",
+      "soient",
+      "étant",
+      "avoir"
+     ],
+     "a": 1,
+     "e": "'les informations … consolidées' edilgen bir yapıdır: bilgiler pekiştirilir. Edilgen être ile kurulur: sont consolidées. ont + participe etken bileşik zaman olurdu ve anlamı bozar. 'C'est … que' vurgu yapısı subjonctif istemediği için soient yanlıştır; étant ve avoir çekimli fiil değildir. Ortacın dişil çoğul olması özneyle uyumu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "Le sommeil a longtemps été considéré comme une simple période de repos. Or, les recherches menées depuis une trentaine d'années [1] que le cerveau reste très actif pendant la nuit. C'est notamment au cours du sommeil profond que les informations acquises dans la journée [2] consolidées. Une expérience récente montre que des étudiants privés de sommeil retiennent nettement moins de vocabulaire que ceux [3] ont dormi normalement. [4] ces résultats soient encore discutés, ils invitent à repenser l'organisation des révisions avant un examen : mieux vaut dormir huit heures que de [5] des fiches jusqu'à l'aube.\n\nQuelle option convient le mieux pour le blanc [3] ?",
+     "o": [
+      "que",
+      "dont",
+      "où",
+      "lesquels",
+      "qui"
+     ],
+     "a": 4,
+     "e": "ceux 'öğrenciler'i karşılar ve yan cümlede 'normal uyuyanlar' anlamında özne görevindedir (ceux qui ont dormi). que nesne yerine geçer; dont 'de' ister; où yer/zaman bildirir; lesquels edatsız ilgi zamiri olarak kullanılmaz. Gösterme zamiri + qui/que yapısı karşılaştırmalı cümlelerde çok sık sorulur.",
+     "l": 1
+    },
+    {
+     "q": "Le sommeil a longtemps été considéré comme une simple période de repos. Or, les recherches menées depuis une trentaine d'années [1] que le cerveau reste très actif pendant la nuit. C'est notamment au cours du sommeil profond que les informations acquises dans la journée [2] consolidées. Une expérience récente montre que des étudiants privés de sommeil retiennent nettement moins de vocabulaire que ceux [3] ont dormi normalement. [4] ces résultats soient encore discutés, ils invitent à repenser l'organisation des révisions avant un examen : mieux vaut dormir huit heures que de [5] des fiches jusqu'à l'aube.\n\nQuelle option convient le mieux pour le blanc [4] ?",
+     "o": [
+      "Même si",
+      "Puisque",
+      "Bien que",
+      "Parce que",
+      "Dès que"
+     ],
+     "a": 2,
+     "e": "Boşluktan sonra subjonctif (soient) vardır ve cümle bir çekince bildirir: sonuçlar hâlâ tartışılsa da öneri değerlidir. Bien que hem taviz hem subjonctif şartını karşılar. Même si aynı anlamı taşır ama indicatif ister (même s'ils sont discutés); bu yüzden en güçlü çeldiricidir. Puisque ve Parce que neden, Dès que zaman bildirir ve indicatif ister.",
+     "l": 2
+    },
+    {
+     "q": "Le sommeil a longtemps été considéré comme une simple période de repos. Or, les recherches menées depuis une trentaine d'années [1] que le cerveau reste très actif pendant la nuit. C'est notamment au cours du sommeil profond que les informations acquises dans la journée [2] consolidées. Une expérience récente montre que des étudiants privés de sommeil retiennent nettement moins de vocabulaire que ceux [3] ont dormi normalement. [4] ces résultats soient encore discutés, ils invitent à repenser l'organisation des révisions avant un examen : mieux vaut dormir huit heures que de [5] des fiches jusqu'à l'aube.\n\nQuelle option convient le mieux pour le blanc [5] ?",
+     "o": [
+      "relire",
+      "dormir",
+      "oublier",
+      "ranger",
+      "perdre"
+     ],
+     "a": 0,
+     "e": "Cümle iki seçeneği karşılaştırır: sekiz saat uyumak, sabaha kadar kartları tekrar okumaktan iyidir. relire des fiches (notları yeniden okumak) sınav hazırlığı bağlamına uyar. dormir karşılaştırmayı anlamsız kılar; oublier ve perdre des fiches kimsenin seçtiği bir hazırlık yolu değildir; ranger (düzenlemek) de 'révisions' bağlamına uymaz. Sözcük boşluğu bağlamla çözülür.",
+     "l": 2
+    },
+    {
+     "q": "L'essor de l'intelligence artificielle suscite autant d'espoirs que de craintes. Certains économistes [1] que l'automatisation ne fasse disparaître de nombreux emplois peu qualifiés, tandis que d'autres rappellent que les grandes révolutions techniques ont souvent fini par créer de nouveaux métiers. La difficulté tient moins au nombre d'emplois qu'à leur nature : les métiers émergents exigent des compétences [2] une partie de la population active ne dispose pas. [3], la formation continue devient un enjeu central des politiques publiques. Encore faut-il que les dispositifs proposés soient accessibles [4] travailleurs les plus fragiles, [5] ces derniers risquent d'être durablement exclus du marché du travail.\n\nQuelle option convient le mieux pour le blanc [1] ?",
+     "o": [
+      "souhaitent",
+      "se félicitent",
+      "ignorent",
+      "redoutent",
+      "nient"
+     ],
+     "a": 3,
+     "e": "Bu iktisatçıların görüşü, 'tandis que' ile başlayan iyimser görüşle karşıtlık içindedir; yani endişe bildirir. Yan cümledeki ne explétif ve subjonctif (ne fasse disparaître) de korku fiillerinin işaretidir: redouter que. souhaiter ve se féliciter olumlu tutum bildirir ve karşıtlığı bozar. ignorer ve nier hem anlamca hem ne explétif açısından uymaz.",
+     "l": 3
+    },
+    {
+     "q": "L'essor de l'intelligence artificielle suscite autant d'espoirs que de craintes. Certains économistes [1] que l'automatisation ne fasse disparaître de nombreux emplois peu qualifiés, tandis que d'autres rappellent que les grandes révolutions techniques ont souvent fini par créer de nouveaux métiers. La difficulté tient moins au nombre d'emplois qu'à leur nature : les métiers émergents exigent des compétences [2] une partie de la population active ne dispose pas. [3], la formation continue devient un enjeu central des politiques publiques. Encore faut-il que les dispositifs proposés soient accessibles [4] travailleurs les plus fragiles, [5] ces derniers risquent d'être durablement exclus du marché du travail.\n\nQuelle option convient le mieux pour le blanc [2] ?",
+     "o": [
+      "que",
+      "dont",
+      "auxquelles",
+      "lesquelles",
+      "où"
+     ],
+     "a": 1,
+     "e": "Yan cümlede disposer de quelque chose (bir şeye sahip olmak) kalıbı vardır; 'de' edatlı fiillerde öncülü dont karşılar: des compétences dont une partie ne dispose pas. que doğrudan nesne gerektirir; auxquelles 'à' ister; lesquelles edatsız kullanılmaz; où yer/zaman bildirir. Fiilin edatını bilmek ilgi zamirini seçtirir.",
+     "l": 3
+    },
+    {
+     "q": "L'essor de l'intelligence artificielle suscite autant d'espoirs que de craintes. Certains économistes [1] que l'automatisation ne fasse disparaître de nombreux emplois peu qualifiés, tandis que d'autres rappellent que les grandes révolutions techniques ont souvent fini par créer de nouveaux métiers. La difficulté tient moins au nombre d'emplois qu'à leur nature : les métiers émergents exigent des compétences [2] une partie de la population active ne dispose pas. [3], la formation continue devient un enjeu central des politiques publiques. Encore faut-il que les dispositifs proposés soient accessibles [4] travailleurs les plus fragiles, [5] ces derniers risquent d'être durablement exclus du marché du travail.\n\nQuelle option convient le mieux pour le blanc [3] ?",
+     "o": [
+      "Pourtant",
+      "Au contraire",
+      "En revanche",
+      "Néanmoins",
+      "Dès lors"
+     ],
+     "a": 4,
+     "e": "Önceki cümle bir sorun koyar (yeni meslekler, çalışanların bir kısmında olmayan beceriler ister); boşluktan sonraki cümle bunun doğal sonucunu verir: mesleki sürekli eğitim önem kazanır. Sonuç bildiren Dès lors (bu durumda, dolayısıyla) gerekir. Pourtant, Néanmoins ve En revanche karşıtlık; Au contraire ise tam zıtlık bildirir.",
+     "l": 3
+    },
+    {
+     "q": "L'essor de l'intelligence artificielle suscite autant d'espoirs que de craintes. Certains économistes [1] que l'automatisation ne fasse disparaître de nombreux emplois peu qualifiés, tandis que d'autres rappellent que les grandes révolutions techniques ont souvent fini par créer de nouveaux métiers. La difficulté tient moins au nombre d'emplois qu'à leur nature : les métiers émergents exigent des compétences [2] une partie de la population active ne dispose pas. [3], la formation continue devient un enjeu central des politiques publiques. Encore faut-il que les dispositifs proposés soient accessibles [4] travailleurs les plus fragiles, [5] ces derniers risquent d'être durablement exclus du marché du travail.\n\nQuelle option convient le mieux pour le blanc [4] ?",
+     "o": [
+      "des",
+      "par les",
+      "aux",
+      "sur les",
+      "avec les"
+     ],
+     "a": 2,
+     "e": "accessible sıfatı kime erişilebilir olduğunu à ile bildirir: accessible à quelqu'un. à + les = aux. des 'de' edatını, par les eylemi yapanı, sur les ve avec les farklı ilişkileri bildirir; hiçbiri 'accessible' ile kalıp oluşturmaz. Sıfat + edat kalıpları da fiil + edat kalıpları gibi ezberlenmelidir.",
+     "l": 2
+    },
+    {
+     "q": "L'essor de l'intelligence artificielle suscite autant d'espoirs que de craintes. Certains économistes [1] que l'automatisation ne fasse disparaître de nombreux emplois peu qualifiés, tandis que d'autres rappellent que les grandes révolutions techniques ont souvent fini par créer de nouveaux métiers. La difficulté tient moins au nombre d'emplois qu'à leur nature : les métiers émergents exigent des compétences [2] une partie de la population active ne dispose pas. [3], la formation continue devient un enjeu central des politiques publiques. Encore faut-il que les dispositifs proposés soient accessibles [4] travailleurs les plus fragiles, [5] ces derniers risquent d'être durablement exclus du marché du travail.\n\nQuelle option convient le mieux pour le blanc [5] ?",
+     "o": [
+      "sans quoi",
+      "afin que",
+      "de sorte que",
+      "bien que",
+      "dès que"
+     ],
+     "a": 0,
+     "e": "Cümle bir koşul ve onun yerine getirilmemesinin sonucunu anlatır: 'Programlar en kırılgan çalışanlara erişilebilir olmalı, aksi hâlde bu kişiler kalıcı olarak dışlanabilir.' 'aksi takdirde' anlamı sans quoi ile verilir. afin que amaç bildirir ve subjonctif ister; de sorte que sonucu olumlu bağlar; bien que taviz bildirir; dès que zaman bildirir.",
+     "l": 3
+    },
+    {
+     "q": "Comme il pleuvait très fort ce matin-là, ----.",
+     "o": [
+      "les spectateurs ont sorti leurs lunettes de soleil",
+      "bien que le stade soit couvert",
+      "pour que le terrain reste sec",
+      "le match a été reporté à la semaine suivante",
+      "le soleil brillait sur toute la ville"
+     ],
+     "a": 3,
+     "e": "Comme cümle başında 'çünkü, -dığı için' anlamında neden bildirir; ana cümle şiddetli yağmurun doğal bir sonucunu vermelidir: maçın ertelenmesi. Güneş gözlüğü ve güneşin parlaması yağmurla çelişir. 'bien que …' ve 'pour que …' ana cümle değil yan cümledir ve cümleyi yarım bırakır. Test edilen beceri: neden-sonuç uyumu.",
+     "l": 1
+    },
+    {
+     "q": "Bien que la plupart des habitants soient favorables au projet, ----.",
+     "o": [
+      "la majorité l'a donc soutenu sans réserve",
+      "le conseil municipal a décidé de le reporter",
+      "parce qu'ils en voient les avantages",
+      "ils ont voté pour lui avec enthousiasme",
+      "c'est pourquoi il a été adopté rapidement"
+     ],
+     "a": 1,
+     "e": "Bien que bir taviz kurar; ana cümle beklenenin tersini anlatmalıdır: halk destekliyor ama belediye projeyi erteledi. Diğer seçenekler desteğin beklenen sonucunu (oy verdiler, kabul edildi, destekledi) anlatır; bu durumda taviz ilişkisi anlamsız olur. 'parce que …' yan cümledir ve cümleyi tamamlamaz. Taviz bağlacında 'beklenmedik sonuç' aranır.",
+     "l": 1
+    },
+    {
+     "q": "----, il faut d'abord identifier précisément les sources de pollution.",
+     "o": [
+      "Bien que la pollution diminue",
+      "Même si l'air est déjà parfaitement pur",
+      "Après avoir supprimé toute pollution",
+      "Faute d'avoir mesuré la pollution",
+      "Pour améliorer la qualité de l'air"
+     ],
+     "a": 4,
+     "e": "Ana cümle bir yöntem önerir (önce kirlilik kaynaklarını belirlemek gerekir); eksik kısım bu yöntemin amacını vermelidir: Pour + mastar. Hava zaten temizse kaynak belirlemeye gerek kalmaz; 'tüm kirliliği giderdikten sonra' sırayı tersine çevirir; 'Faute de' bir eksiklik nedeni bildirir. 'Bien que la pollution diminue' ilişkisi zayıf ve mantıksızdır.",
+     "l": 1
+    },
+    {
+     "q": "Si les jeunes lisaient davantage, ----.",
+     "o": [
+      "leur vocabulaire était plus riche",
+      "leur vocabulaire aurait été plus riche",
+      "leur vocabulaire serait plus riche",
+      "leur vocabulaire sera plus riche",
+      "qu'ils aient un vocabulaire plus riche"
+     ],
+     "a": 2,
+     "e": "Si + imparfait şimdiki zamanda varsayım bildirir ve ana cümlede conditionnel présent ister: serait. était imparfait'tir ve si'li yapının ana cümlesine uymaz; aurait été geçmişe ait varsayım (si + plus-que-parfait) içindir; sera gerçek koşul (si + présent) içindir. que + subjonctif ana cümle kuramaz. Temel si'li yapı uyumu.",
+     "l": 1
+    },
+    {
+     "q": "Les chercheurs ont prolongé l'expérience de six mois afin que ----.",
+     "o": [
+      "les résultats soient plus fiables",
+      "les résultats sont plus fiables",
+      "ils avaient déjà publié leurs conclusions",
+      "le financement était épuisé",
+      "personne ne s'intéressait plus au projet"
+     ],
+     "a": 0,
+     "e": "afin que amaç bildirir ve subjonctif ister: les résultats soient plus fiables. 'sont' aynı anlamı indicatif ile verir ve dil bilgisel olarak yanlıştır. Diğer seçenekler hem indicatif'tir hem de bir amaç bildirmez: önceden yayımlamak, paranın bitmesi ya da ilginin kalmaması deneyi uzatmanın amacı olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Plus les entreprises investissent dans la formation de leurs salariés, ----.",
+     "o": [
+      "leur productivité a tendance à augmenter",
+      "tant leurs salariés sont compétents",
+      "autant leur chiffre d'affaires diminue",
+      "plus leur productivité tend à augmenter",
+      "si bien que leur productivité augmente"
+     ],
+     "a": 3,
+     "e": "'Plus …, plus …' (ne kadar …, o kadar …) yapısı ikinci yarının da plus ya da moins ile başlamasını ister: plus leur productivité tend à augmenter. 'a tendance à' doğru anlamlıdır ama ikinci 'plus' eksiktir. 'tant' ve 'autant' bu yapıyı tamamlamaz; 'si bien que' sonuç bildirir ama karşılaştırmalı yapıyı yarım bırakır.",
+     "l": 2
+    },
+    {
+     "q": "Alors que les grandes métropoles perdent des habitants, ----.",
+     "o": [
+      "les grandes villes voient leur population diminuer",
+      "les petites communes rurales connaissent un regain d'attractivité",
+      "parce que les loyers y sont devenus trop élevés",
+      "les métropoles deviennent de plus en plus peuplées",
+      "afin que la campagne se développe davantage"
+     ],
+     "a": 1,
+     "e": "Alors que burada karşılaştırmalı karşıtlık bildirir (… -ken, öte yandan): büyük şehirler nüfus kaybederken küçük kırsal yerleşimler yeniden çekici hâle geliyor. 'grandes villes … diminuer' ilk yarıyı tekrar eder; 'de plus en plus peuplées' çelişki yaratır. parce que ve afin que yan cümledir ve ana cümleyi kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "----, cette découverte n'aurait jamais été possible.",
+     "o": [
+      "Grâce à la collaboration de plusieurs laboratoires",
+      "Bien que plusieurs laboratoires aient collaboré",
+      "Parce que plusieurs laboratoires ont collaboré",
+      "Pour que plusieurs laboratoires collaborent",
+      "Sans la collaboration de plusieurs laboratoires"
+     ],
+     "a": 4,
+     "e": "Ana cümlede conditionnel passé (n'aurait jamais été possible) gerçekleşmemiş bir varsayım bildirir; bu varsayım 'sans + isim' ile kurulur: işbirliği olmasaydı keşif mümkün olmazdı. Grâce à ve Parce que gerçekleşmiş bir nedeni bildirir ve 'hiç mümkün olmazdı' ile çelişir. Bien que taviz, Pour que amaç bildirir. Sans, si'siz bir şart cümlesi kurar.",
+     "l": 2
+    },
+    {
+     "q": "Le nouveau médicament a donné des résultats encourageants chez l'animal ; ----.",
+     "o": [
+      "il a donc été immédiatement retiré du marché",
+      "c'est pourquoi les essais ont été définitivement abandonnés",
+      "il reste toutefois à confirmer son efficacité chez l'être humain",
+      "en revanche, les résultats ont été très encourageants",
+      "de plus, il n'a jamais été testé sur des animaux"
+     ],
+     "a": 2,
+     "e": "İlk yarı olumlu bir sonuç bildirir; mantıklı devam bir çekincedir: hayvanlarda umut verici, ama insanda etkinliği henüz doğrulanmalı (toutefois). 'Piyasadan çekildi' ve 'denemeler bırakıldı' olumlu sonuçla çelişir. 'en revanche' karşıtlık işaret eder ama aynı bilgiyi tekrar eder. 'hayvanlarda hiç denenmedi' ilk yarıyla doğrudan çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Il ne suffit pas de multiplier les lois pour protéger l'environnement ; ----.",
+     "o": [
+      "encore faut-il qu'elles soient réellement appliquées",
+      "encore faut-il qu'elles sont réellement appliquées",
+      "c'est pourquoi il faut en voter toujours davantage",
+      "de même, il suffit de les voter",
+      "ainsi, la nature est déjà suffisamment protégée"
+     ],
+     "a": 0,
+     "e": "'Il ne suffit pas de …' (… yetmez) yapısı doğal olarak 'encore faut-il que' (bir de … gerekir) ile tamamlanır; il faut que subjonctif ister: soient appliquées. Aynı yapının indicatif'li biçimi (sont) dil bilgisel olarak yanlıştır. 'daha çok yasa çıkarılmalı' ve 'oylamak yeter' ilk yarıyla çelişir; 'doğa zaten korunuyor' mantıksızdır.",
+     "l": 2
+    },
+    {
+     "q": "Tant que les causes profondes de la crise ne seront pas traitées, ----.",
+     "o": [
+      "les mesures d'urgence ont été très efficaces",
+      "les mesures d'urgence auraient résolu la crise",
+      "la crise a définitivement disparu",
+      "les mesures d'urgence n'auront qu'un effet limité",
+      "bien que les mesures soient limitées"
+     ],
+     "a": 3,
+     "e": "Tant que + futur (… olmadığı sürece) bir gelecek koşulu kurar; ana cümle de gelecek zamanda olmalı ve olumsuz sonucu vermelidir: acil önlemlerin etkisi sınırlı kalacaktır. 'ont été', 'a disparu' geçmiş zamandır ve gelecek koşuluyla uyuşmaz; 'auraient résolu' gerçekleşmemiş varsayım bildirir. 'bien que …' yan cümledir ve ana cümleyi kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "De crainte que les données de ses clients ne soient piratées, ----.",
+     "o": [
+      "l'entreprise a publié tous les mots de passe en ligne",
+      "l'entreprise a renforcé la sécurité de ses serveurs",
+      "les pirates ont été arrêtés la semaine dernière",
+      "parce que ses serveurs étaient parfaitement sûrs",
+      "les clients ne craignent absolument rien"
+     ],
+     "a": 1,
+     "e": "De crainte que (… korkusuyla, … diye) bir önlemin gerekçesini verir; ana cümle bu korkuya karşı alınan önlemi anlatmalıdır: şirket sunucularının güvenliğini artırdı. Şifreleri yayımlamak korkuyla çelişir; korsanların tutuklanması şirketin eylemi değildir; 'parce que …' yan cümledir; 'müşteriler hiç korkmuyor' öznenin kaygısıyla ilişki kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Loin de freiner la croissance économique, ----.",
+     "o": [
+      "les normes environnementales ont fortement freiné la croissance",
+      "la croissance a été ralentie par ces nouvelles normes",
+      "bien que les normes aient été assouplies",
+      "les entreprises ont dû fermer plusieurs usines",
+      "les normes environnementales ont stimulé l'innovation dans de nombreux secteurs"
+     ],
+     "a": 4,
+     "e": "Loin de + mastar (… şöyle dursun, … bir yana) beklenenin tam tersini getirir: büyümeyi frenlemek şöyle dursun, normlar yeniliği teşvik etti. 'freiné' ve 'ralentie' seçenekleri reddedilen fikri doğrular; 'fabrika kapatmak' da olumsuz etkiyi destekler. Ayrıca gérondif/mastar öbeğinin öznesi ana cümleninkiyle aynı olmalıdır: les normes.",
+     "l": 3
+    },
+    {
+     "q": "Quand bien même l'économie repartirait l'an prochain, ----.",
+     "o": [
+      "le chômage est resté élevé l'année dernière",
+      "le chômage baissera immédiatement",
+      "le chômage resterait élevé pendant plusieurs années",
+      "parce que le chômage est élevé",
+      "qu'il y ait moins de chômeurs"
+     ],
+     "a": 2,
+     "e": "Quand bien même + conditionnel (… olsa bile) bir varsayıma rağmen değişmeyen bir sonucu bildirir ve ana cümlede de conditionnel ister: le chômage resterait élevé. 'est resté' geçmişe aittir; 'baissera immédiatement' hem futur'dur hem de taviz ilişkisini bozar. 'parce que …' ve 'qu'il y ait …' ana cümle kuramaz. C1 düzeyinde taviz kalıbı.",
+     "l": 3
+    },
+    {
+     "q": "Si l'écriture a profondément transformé la transmission du savoir, ----.",
+     "o": [
+      "l'oralité n'a pas pour autant disparu des sociétés modernes",
+      "l'oralité aurait certainement disparu",
+      "elle aurait transformé le savoir",
+      "c'est parce que les livres étaient rares",
+      "alors elle transformera aussi l'avenir"
+     ],
+     "a": 0,
+     "e": "Buradaki si bir koşul değil, bir tavizdir (si concessif): 'yazı bilginin aktarımını derinden dönüştürmüş olsa da'. Ana cümlede 'pour autant' (yine de, bu yüzden … değil) bu ilişkiyi tamamlar. 'aurait disparu' ve 'aurait transformé' si'yi şart cümlesi sanan adayın tuzağıdır; si + passé composé conditionnel passé almaz. Diğerleri ilişki kurmaz.",
+     "l": 3
+    },
+    {
+     "q": "Pour peu que les conditions météorologiques restent favorables, ----.",
+     "o": [
+      "la récolte a été catastrophique l'an dernier",
+      "bien que la récolte soit gravement menacée",
+      "les agriculteurs redoutent une sécheresse sévère",
+      "la récolte de cette année pourrait battre des records",
+      "la récolte aurait été bien meilleure"
+     ],
+     "a": 3,
+     "e": "Pour peu que + subjonctif 'yeter ki, … -sa yeter' anlamında olumlu bir koşul kurar; ana cümle bu koşulun olumlu sonucunu vermelidir: hasat rekor kırabilir. 'geçen yıl felaketti' zamanı uymaz; 'kuraklıktan korkuyorlar' koşulla çelişir; 'aurait été' gerçekleşmemiş geçmiş varsayımdır; 'bien que …' ana cümle değildir.",
+     "l": 3
+    },
+    {
+     "q": "Autant les premiers chapitres du roman sont captivants, ----.",
+     "o": [
+      "tant la fin paraît bâclée",
+      "autant la fin paraît bâclée",
+      "plus la fin est captivante",
+      "si bien que la fin est captivante",
+      "c'est pourquoi la fin est réussie"
+     ],
+     "a": 1,
+     "e": "Autant …, autant … yapısı iki durum arasında güçlü bir karşıtlık kurar: ilk bölümler ne kadar sürükleyiciyse son da o kadar özensiz görünüyor. İkinci yarı da autant ile başlamalıdır; tant yapıyı tamamlamaz. 'plus …' farklı bir karşılaştırma yapısıdır; 'si bien que' ve 'c'est pourquoi' sonuç bildirir ve karşıtlığı yok eder.",
+     "l": 3
+    },
+    {
+     "q": "----, les chercheurs ne sont pas parvenus à reproduire les résultats annoncés.",
+     "o": [
+      "Grâce à plusieurs tentatives",
+      "Bien qu'avoir fait plusieurs tentatives",
+      "Pour que plusieurs tentatives soient faites",
+      "Dès que les résultats ont été reproduits",
+      "En dépit de plusieurs tentatives"
+     ],
+     "a": 4,
+     "e": "Ana cümle bir başarısızlığı anlatır; eksik kısım 'birçok denemeye rağmen' tavizini vermelidir: En dépit de + isim. Grâce à olumlu neden bildirir ve başarısızlıkla çelişir. 'Bien que' mastarla kullanılmaz (bien qu'ils aient fait olmalıydı). 'Pour que' amaç bildirir; 'Dès que … reproduits' ana cümleyle doğrudan çelişir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyfr_lecture",
+   "title": "Paragraf ve Okuma: Anlam Bütünlüğü, Paragraf Tamamlama, Okuma Parçaları",
+   "minutes": 10,
+   "summary": [
+    [
+     "Sınavdaki yeri",
+     "YDS Fransızcanın ikinci yarısı okumaya dayanır: okuma parçaları (her parçada birkaç soru), paragraf tamamlama, anlam bütünlüğünü bozan cümle, anlamca en yakın cümle ve diyalog tamamlama. Bu bölümler toplam puanın büyük bölümünü oluşturur ve zaman baskısı en çok burada hissedilir."
+    ],
+    [
+     "Okuma parçası soru türleri",
+     "Ana fikir, ayrıntı (metne göre doğru/yanlış), çıkarım (metinden anlaşılan), bağlamda sözcük anlamı, zamirin neyi karşıladığı, yazarın tutumu ve parçanın amacı en sık sorulan türlerdir. Önce soruyu, sonra parçayı okumak ayrıntı sorularında zaman kazandırır."
+    ],
+    [
+     "Eş anlamlı ifade ilkesi",
+     "Doğru seçenek metindeki bilgiyi çoğu zaman farklı sözcüklerle verir (paraphrase); metindeki sözcüğü birebir tekrar eden seçenek ise çoğu zaman tuzaktır. 'les grandes surfaces' ↔ 'les supermarchés', 'ne nuit pas' ↔ 'n'a pas d'effet négatif' gibi eşleşmeleri aramak gerekir."
+    ],
+    [
+     "Yazarın tutumu ve kip",
+     "Fransızca metinlerde conditionnel (développeraient, deviendraient) bir iddianın doğrulanmamış olduğunu, başkasına ait olduğunu gösterir. 'pourtant', 'en revanche', 'loin de' gibi işaretçiler yazarın tutumunu açığa çıkarır. Bu işaretleri gözden kaçıran aday, bir varsayımı kesin bilgi sanır."
+    ],
+    [
+     "Anlam bütünlüğünü bozan cümle",
+     "Numaralı beş cümleden biri konuyla ilgili sözcükler içerse de paragrafın ana düşüncesinden ya da akışından sapar. Önce birinci cümleden konu ve bakış açısı belirlenir; ardından her cümlenin bir öncekiyle bağı (zamir, bağlaç, anahtar kavram) kontrol edilir."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluk başta, ortada ya da sonda olabilir. Başta ise genel bir giriş cümlesi, ortada ise önceki ve sonraki cümleyi bağlayan bir köprü, sonda ise bir sonuç ya da değerlendirme aranır. Boşluktan sonraki zamirler (elle, ils, cela) ve bağlaçlar (pourtant, ainsi) en güçlü ipucudur."
+    ],
+    [
+     "Anlamca en yakın cümle ve diyalog",
+     "Restatement sorularında anlamı koruyan seçenek aranır: olumsuzluk, kısıtlama (ne … que), karşılaştırma ve olasılık derecesi birebir korunmalıdır. Diyalog sorularında boşluktan sonraki replik, eksik repliğin içeriğini belirler."
+    ],
+    [
+     "Zaman yönetimi",
+     "Okuma parçaları için parça başına 6–8 dakika, paragraf ve anlam bütünlüğü soruları için soru başına 1–1,5 dakika hedeflenir. Uzun ve zor bir parçada takılmak yerine paragraf sorularına geçip sonra dönmek toplam puanı artırır."
+    ]
+   ],
+   "mustKnow": [
+    "Önce soru kökünü okuyun; ayrıntı sorusunda anahtar sözcüğü metinde tarayın.",
+    "Doğru seçenek çoğu zaman metni farklı sözcüklerle anlatır; birebir aynı sözcükler tuzak olabilir.",
+    "Conditionnel (serait, développeraient) doğrulanmamış iddia ya da başkasına ait görüş bildirir.",
+    "pourtant, toutefois, en revanche, or: yazarın asıl düşüncesi genellikle bu işaretçilerden sonra gelir.",
+    "Anlam bütünlüğünü bozan cümle konuyla ilgili sözcük taşıyabilir; ölçüt sözcük değil, düşünce akışıdır.",
+    "Paragraf tamamlamada boşluktan sonraki zamir (elle, ils, cela, ce phénomène) neyi karşılıyorsa boşluk onu tanıtmalıdır.",
+    "Restatement'ta ne … que (yalnızca), ne … guère (pek … değil), plus … que karşılaştırması aynen korunmalıdır.",
+    "'Selon le texte' ayrıntı; 'on peut déduire' çıkarım; 'l'auteur' tutum sorusudur.",
+    "Aşırı genelleme (toujours, jamais, tous) içeren seçenekler okuma sorularında çoğu zaman yanlıştır.",
+    "Diyalogda boşluktan sonraki replik, eksik repliğin cevabıdır; ondan geriye doğru çalışın."
+   ],
+   "haps": [
+    {
+     "f": "Okuma parçasında conditionnel ne anlatır?",
+     "b": "Kesinleşmemiş ya da başkasına ait bir iddiayı: 'les bilingues développeraient…' = 'geliştirdikleri öne sürülüyor'. Seçeneklerde bunu kesin bilgi gibi sunan şık yanlıştır.",
+     "hot": true
+    },
+    {
+     "f": "Anlam bütünlüğünü bozan cümleyi nasıl bulurum?",
+     "b": "1. cümleden konu + bakış açısını belirle; her cümlenin öncekiyle bağını (zamir, bağlaç, kavram) kontrol et. Konu sözcüğünü taşıyan ama akışı koparan cümle cevaptır.",
+     "hot": true
+    },
+    {
+     "f": "Paragraf tamamlamada en güçlü ipucu?",
+     "b": "Boşluktan hemen sonraki cümlenin başı: zamir (elle, cela), bağlaç (pourtant, ainsi) ya da 'ce phénomène' gibi geri gönderim."
+    },
+    {
+     "f": "or ne demektir?",
+     "b": "'oysa, ne var ki': akıl yürütmeye yeni ve belirleyici bir bilgi ekler. Genellikle yazarın asıl iddiası ondan sonra gelir."
+    },
+    {
+     "f": "Ana fikir sorusunda tuzak?",
+     "b": "Metnin yalnızca bir bölümünü anlatan, doğru ama dar seçenek. Ana fikir bütün paragrafları kapsamalıdır."
+    },
+    {
+     "f": "Restatement'ta neyi korurum?",
+     "b": "Olumsuzluk, kısıtlama (ne … que), karşılaştırma yönü, olasılık derecesi (pouvoir, devoir) ve neden-sonuç ilişkisi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "(I) Le vélo connaît un regain de popularité dans les villes françaises. (II) De nombreuses municipalités ont aménagé des pistes cyclables sécurisées. (III) Le Tour de France a été créé au début du XXe siècle par un journal sportif. (IV) Les services de vélos en libre-service attirent également de nouveaux usagers. (V) Enfin, l'essor du vélo électrique permet de parcourir de plus longues distances sans effort.\n\nQuelle phrase rompt l'unité de sens du paragraphe ?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragrafın konusu bisikletin şehir içi ulaşımda yeniden popüler olması ve bunun nedenleridir: bisiklet yolları (II), paylaşımlı bisikletler (IV), elektrikli bisiklet (V). III. cümle 'vélo' konusuna dokunsa da bir spor yarışmasının tarihini anlatır ve şehir ulaşımıyla ilgili akışı koparır. 'également' ve 'Enfin' sözcükleri II, IV ve V'nin aynı listeye ait olduğunu gösterir.",
+     "l": 1
+    },
+    {
+     "q": "(I) Le télétravail s'est largement répandu dans de nombreux secteurs ces dernières années. (II) Les premiers ordinateurs occupaient des salles entières et coûtaient extrêmement cher. (III) Pour beaucoup de salariés, il permet de réduire le temps passé dans les transports. (IV) Certains chercheurs soulignent toutefois qu'il peut aussi favoriser l'isolement. (V) Les entreprises cherchent donc un équilibre entre travail à domicile et présence au bureau.\n\nQuelle phrase rompt l'unité de sens du paragraphe ?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragraf uzaktan çalışmanın avantaj (III) ve dezavantajlarını (IV) tartışır ve şirketlerin denge arayışıyla (V, 'donc') sonuçlanır. II. cümle bilgisayar tarihine ait bir bilgidir; teknolojiyle dolaylı bir bağı olsa da tartışmanın akışını koparır. III'teki 'il' zamiri I'deki 'le télétravail'i karşılar; araya giren II bu gönderimi bozar.",
+     "l": 1
+    },
+    {
+     "q": "(I) Les abeilles jouent un rôle essentiel dans la pollinisation de nombreuses cultures. (II) Or leurs populations déclinent depuis plusieurs décennies dans de nombreuses régions du monde. (III) Les scientifiques attribuent ce déclin à plusieurs facteurs combinés, dont certains pesticides et la disparition des habitats naturels. (IV) Le miel était déjà apprécié dans l'Antiquité, où il servait aussi de remède. (V) Sans mesures de protection, ce phénomène pourrait menacer une partie de la production agricole.\n\nQuelle phrase rompt l'unité de sens du paragraphe ?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Paragraf arıların tozlaşmadaki rolünü (I), azalmalarını (II), nedenlerini (III) ve olası sonucunu (V) anlatan bir neden-sonuç zinciridir. IV. cümle arılarla ilgili bir ürün olan balın tarihini anlatır; konu sözcüğünü paylaşsa da azalma sorununa katkı yapmaz. V'deki 'ce phénomène' III'teki 'ce déclin'e gönderme yapar; IV bu bağı keser.",
+     "l": 2
+    },
+    {
+     "q": "(I) La traduction automatique a fait des progrès spectaculaires grâce aux réseaux de neurones. (II) Apprendre une langue étrangère dès l'enfance favoriserait, selon certaines études, la souplesse cognitive. (III) Les textes techniques simples sont désormais traduits avec une précision souvent suffisante. (IV) En revanche, la poésie et l'humour, qui reposent sur les jeux de mots et les sous-entendus, restent difficiles à rendre. (V) C'est pourquoi les traducteurs littéraires considèrent ces outils comme une aide plutôt que comme un substitut.\n\nQuelle phrase rompt l'unité de sens du paragraphe ?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Paragrafın konusu makine çevirisinin güçlü ve zayıf yanlarıdır. II. cümle 'langue' sözcüğüyle konuya yakın görünür, ama çocuklukta dil öğreniminin bilişsel etkilerinden söz eder; bu, makine çevirisiyle ilgili değildir. V'deki 'C'est pourquoi', IV'teki zorluğa (şiir ve mizah) bağlanır ve 'ces outils' makine çevirisi araçlarını karşılar. Anahtar sözcük benzerliği tuzaktır.",
+     "l": 3
+    },
+    {
+     "q": "(I) Les villes côtières sont particulièrement exposées à la montée du niveau de la mer. (II) Certaines ont commencé à construire des digues et à restaurer les zones humides, qui absorbent une partie de l'énergie des vagues. (III) Le tourisme balnéaire représente d'ailleurs une source de revenus considérable pour beaucoup de ces villes. (IV) D'autres envisagent même de déplacer progressivement des quartiers entiers vers l'intérieur des terres. (V) Ces stratégies d'adaptation coûtent cher, mais l'inaction coûterait sans doute davantage.\n\nQuelle phrase rompt l'unité de sens du paragraphe ?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Paragraf, kıyı şehirlerinin deniz seviyesinin yükselmesine karşı geliştirdiği uyum stratejilerini (setler, sulak alanlar, mahallelerin taşınması) ve bunların maliyetini anlatır. III. cümle aynı şehirlerden söz etse de turizm gelirine geçer ve uyum stratejileri akışını keser. IV'teki 'D'autres', II'deki 'Certaines'e karşılık gelir; III araya girerek bu bağı bozar. Konu aynı, odak farklıdır.",
+     "l": 3
+    },
+    {
+     "q": "Le petit-déjeuner est souvent présenté comme le repas le plus important de la journée. ----. Pourtant, des études récentes nuancent cette idée : chez certains adultes en bonne santé, sauter le petit-déjeuner n'aurait pas d'effet négatif notable.\n\nQuelle phrase complète le mieux le paragraphe ?",
+     "o": [
+      "Le dîner, en revanche, se prend généralement en famille",
+      "C'est pourquoi les médecins déconseillent fortement de le prendre",
+      "Personne n'a pourtant jamais recommandé de le prendre",
+      "Les boulangeries ouvrent souvent très tôt le matin",
+      "On affirme notamment qu'il fournit l'énergie nécessaire pour bien commencer la matinée"
+     ],
+     "a": 4,
+     "e": "Boşluk, kahvaltının önemli olduğu fikrini destekleyen bir açıklama içermelidir; çünkü sonraki cümle 'Pourtant' ile bu fikri sorgular. 'güne başlamak için enerji sağlar' iddiası bu görevi görür. 'doktorlar önermiyor' ve 'kimse önermedi' ilk cümleyle çelişir; akşam yemeği ve fırınlar konudan sapar. Boşluktan sonraki bağlaç, boşluğun yönünü belirler.",
+     "l": 1
+    },
+    {
+     "q": "Les musées ont longtemps été perçus comme des lieux réservés à une élite cultivée. ----. Ateliers pour enfants, visites nocturnes et applications numériques attirent désormais un public beaucoup plus varié.\n\nQuelle phrase complète le mieux le paragraphe ?",
+     "o": [
+      "C'est pourquoi leur fréquentation a fortement diminué",
+      "Les œuvres d'art coûtent souvent très cher à assurer",
+      "Depuis quelques années, ils multiplient pourtant les initiatives pour s'ouvrir à tous",
+      "Ils ont ainsi fermé leurs portes au grand public",
+      "En effet, seuls les spécialistes peuvent comprendre leurs collections"
+     ],
+     "a": 2,
+     "e": "İlk cümle eski algıyı (seçkinlere ayrılmış yerler), son cümle bugünkü durumu (çok daha çeşitli bir ziyaretçi kitlesi) anlatır. Boşluk bu değişimi tanıtmalıdır: müzeler herkese açılmak için girişimlerini artırıyor. Ziyaretçi azalması ve kapıları kapatmak son cümleyle çelişir; 'yalnızca uzmanlar anlayabilir' eski algıyı doğrular; sigorta maliyeti konudan sapar.",
+     "l": 1
+    },
+    {
+     "q": "La lecture sur écran se distingue de la lecture sur papier par plusieurs aspects. Les lecteurs ont tendance à parcourir rapidement le texte affiché, en sautant des passages entiers. ----. Les enseignants recommandent donc d'alterner les deux supports selon l'objectif de lecture.\n\nQuelle phrase complète le mieux le paragraphe ?",
+     "o": [
+      "Cette lecture en diagonale nuit souvent à la compréhension fine des textes longs",
+      "Le papier est fabriqué principalement à partir de pâte de bois",
+      "Par conséquent, l'écran garantit toujours une meilleure mémorisation",
+      "Les livres numériques sont généralement moins chers que les livres imprimés",
+      "En revanche, les lecteurs lisent très lentement sur écran"
+     ],
+     "a": 0,
+     "e": "Önceki cümle ekranda hızlı ve atlayarak okumayı anlatır; boşluk bu alışkanlığın sonucunu vermelidir ki öğretmenlerin önerisi ('donc') anlam kazansın. 'Bu çapraz okuma uzun metinlerin ayrıntılı anlaşılmasına zarar verir' cümlesi bu bağı kurar. 'ekran her zaman daha iyi hatırlamayı sağlar' hem aşırı genellemedir hem öneriyle çelişir; 'çok yavaş okurlar' önceki cümleyle çelişir; kâğıt üretimi ve fiyat konudan sapar.",
+     "l": 2
+    },
+    {
+     "q": "----. Elle concerne en effet aussi bien les objets du quotidien que les pratiques alimentaires ou les modes de déplacement. Ainsi, réduire ses déchets, acheter des produits locaux ou privilégier les transports en commun relèvent d'une même démarche.\n\nQuelle phrase complète le mieux le paragraphe ?",
+     "o": [
+      "La sobriété écologique concerne uniquement le secteur industriel",
+      "Les transports en commun sont souvent en retard aux heures de pointe",
+      "Il est difficile de définir précisément ce qu'est un déchet ménager",
+      "La sobriété écologique ne se limite pas à un seul domaine de la vie quotidienne",
+      "Les produits locaux sont parfois plus chers que les produits importés"
+     ],
+     "a": 3,
+     "e": "Boşluk paragrafın giriş cümlesidir ve sonraki cümledeki 'Elle' zamirinin karşıladığı dişil ismi tanıtmalıdır. Ayrıca 'en effet … aussi bien … que' yapısı, girişte bir genişlik iddiası olduğunu gösterir: 'ekolojik sadelik tek bir alanla sınırlı değildir'. 'yalnızca sanayi' bu genişlikle çelişir; diğer seçenekler 'Elle' zamirini karşılamaz ve paragrafın ana fikrini kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Les langues régionales de France ont longtemps été marginalisées au profit du français. À l'école, leur usage a même été découragé pendant des décennies. ----. Des associations, des écoles bilingues et des médias locaux contribuent aujourd'hui à leur transmission.\n\nQuelle phrase complète le mieux le paragraphe ?",
+     "o": [
+      "Elles ont donc complètement disparu de la vie quotidienne",
+      "Depuis quelques décennies, on observe cependant un mouvement de revalorisation",
+      "Le français est également parlé dans de nombreux pays d'Afrique",
+      "C'est pourquoi plus personne ne souhaite les apprendre",
+      "Par ailleurs, l'anglais est aujourd'hui la langue la plus enseignée"
+     ],
+     "a": 1,
+     "e": "Paragraf, bölgesel dillerin geçmişte dışlanmasından (ilk iki cümle) bugün aktarılmalarına katkı veren kurumlara (son cümle) geçer. Boşluk bu yön değişimini 'cependant' ile kurmalıdır: yeniden değer kazanma hareketi. 'tamamen ortadan kalktılar' ve 'kimse öğrenmek istemiyor' son cümleyle çelişir; Afrika'daki Fransızca ve İngilizce öğretimi konudan sapar.",
+     "l": 3
+    },
+    {
+     "q": "Sur les réseaux sociaux, les fausses informations se propagent souvent plus vite que les informations vérifiées. ----. Les contenus surprenants ou indignés provoquent davantage de réactions et de partages, si bien que les algorithmes les mettent encore plus en avant.\n\nQuelle phrase complète le mieux le paragraphe ?",
+     "o": [
+      "Pourtant, elles sont très rarement partagées par les utilisateurs",
+      "Les journalistes vérifient toujours soigneusement leurs sources",
+      "Les réseaux sociaux comptent aujourd'hui des milliards d'utilisateurs",
+      "En revanche, les informations vérifiées suscitent davantage d'émotions",
+      "Cela s'expliquerait en partie par la charge émotionnelle qu'elles véhiculent"
+     ],
+     "a": 4,
+     "e": "Boşluk, ilk cümledeki olgunun (sahte haberlerin daha hızlı yayılması) nedenini tanıtmalıdır; çünkü son cümle duygusal içeriklerin daha çok paylaşıldığını açıklar. 'Bu, kısmen taşıdıkları duygusal yükle açıklanabilir' cümlesi köprüyü kurar; conditionnel (s'expliquerait) temkinli bir açıklama bildirir. 'nadiren paylaşılır' ve 'doğrulanmış haberler daha çok duygu uyandırır' çelişir; diğerleri konudan sapar.",
+     "l": 3
+    },
+    {
+     "q": "Chaque année, une part importante de la nourriture produite dans le monde n'est jamais consommée. Ce gaspillage intervient à toutes les étapes : dans les champs, lors du transport, dans les magasins et, surtout dans les pays riches, au sein des foyers. Les consommateurs achètent souvent plus qu'ils ne peuvent manger et confondent parfois la date limite de consommation, qui concerne la sécurité sanitaire, avec la date de durabilité minimale, qui indique seulement que le produit peut perdre certaines qualités gustatives. Pour limiter ce phénomène, plusieurs pays ont adopté des lois obligeant les grandes surfaces à donner leurs invendus à des associations. Des applications mettent aussi en relation commerçants et clients pour vendre à bas prix les produits proches de leur date limite. Ces initiatives sont utiles, mais les spécialistes rappellent qu'un changement durable passe avant tout par l'éducation des consommateurs.\n\nQuelle est l'idée principale du texte ?",
+     "o": [
+      "Les applications mobiles ont définitivement résolu le problème du gaspillage.",
+      "Le gaspillage alimentaire concerne uniquement les supermarchés des pays riches.",
+      "Le gaspillage alimentaire touche toute la chaîne et exige surtout une meilleure éducation des consommateurs.",
+      "Les dates de péremption devraient être supprimées des emballages.",
+      "Les associations refusent les invendus des grandes surfaces."
+     ],
+     "a": 2,
+     "e": "Metin gıda israfının zincirin her aşamasında görüldüğünü anlatır, çözüm girişimlerini sıralar ve kalıcı değişimin tüketici eğitimine bağlı olduğunu söyleyerek biter. Doğru seçenek bütün paragrafı kapsar. 'kesin çözdü' ve 'yalnızca süpermarketler' aşırı genellemedir; tarihlerin kaldırılması ve derneklerin reddetmesi metinde yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Chaque année, une part importante de la nourriture produite dans le monde n'est jamais consommée. Ce gaspillage intervient à toutes les étapes : dans les champs, lors du transport, dans les magasins et, surtout dans les pays riches, au sein des foyers. Les consommateurs achètent souvent plus qu'ils ne peuvent manger et confondent parfois la date limite de consommation, qui concerne la sécurité sanitaire, avec la date de durabilité minimale, qui indique seulement que le produit peut perdre certaines qualités gustatives. Pour limiter ce phénomène, plusieurs pays ont adopté des lois obligeant les grandes surfaces à donner leurs invendus à des associations. Des applications mettent aussi en relation commerçants et clients pour vendre à bas prix les produits proches de leur date limite. Ces initiatives sont utiles, mais les spécialistes rappellent qu'un changement durable passe avant tout par l'éducation des consommateurs.\n\nSelon le texte, la date de durabilité minimale indique que :",
+     "o": [
+      "le produit peut perdre une partie de son goût sans être dangereux",
+      "le produit devient dangereux pour la santé",
+      "le produit doit être donné à une association",
+      "le produit ne peut plus être vendu en magasin",
+      "le produit a été fabriqué localement"
+     ],
+     "a": 0,
+     "e": "Metne göre 'date de durabilité minimale' yalnızca ürünün bazı tat özelliklerini kaybedebileceğini gösterir; sağlık güvenliğiyle ilgili olan 'date limite de consommation'dır. Doğru seçenek bu bilgiyi farklı sözcüklerle verir (perdre certaines qualités gustatives → perdre une partie de son goût). 'tehlikeli olur' iki tarihi karıştıran adayın tuzağıdır; diğer seçenekler metinde yoktur.",
+     "l": 1
+    },
+    {
+     "q": "Chaque année, une part importante de la nourriture produite dans le monde n'est jamais consommée. Ce gaspillage intervient à toutes les étapes : dans les champs, lors du transport, dans les magasins et, surtout dans les pays riches, au sein des foyers. Les consommateurs achètent souvent plus qu'ils ne peuvent manger et confondent parfois la date limite de consommation, qui concerne la sécurité sanitaire, avec la date de durabilité minimale, qui indique seulement que le produit peut perdre certaines qualités gustatives. Pour limiter ce phénomène, plusieurs pays ont adopté des lois obligeant les grandes surfaces à donner leurs invendus à des associations. Des applications mettent aussi en relation commerçants et clients pour vendre à bas prix les produits proches de leur date limite. Ces initiatives sont utiles, mais les spécialistes rappellent qu'un changement durable passe avant tout par l'éducation des consommateurs.\n\nDans le texte, le mot « invendus » désigne :",
+     "o": [
+      "les produits interdits à la vente",
+      "les produits vendus à bas prix",
+      "les produits achetés en trop par les clients",
+      "les produits que les magasins n'ont pas réussi à vendre",
+      "les produits importés de l'étranger"
+     ],
+     "a": 3,
+     "e": "invendu, 'vendre' fiilinden 'in-' olumsuzluk önekiyle türemiştir: satılamamış ürünler. Bağlam da bunu doğrular: süpermarketler bunları derneklere bağışlamak zorundadır. 'ucuza satılan' ürünler bir sonraki cümledeki uygulamalarla ilgilidir ve tuzaktır; 'müşterilerin fazla aldığı' ürünler hanelerdeki israfa aittir. Sözcük türetme bilgisi bağlamla birlikte kullanılır.",
+     "l": 1
+    },
+    {
+     "q": "Chaque année, une part importante de la nourriture produite dans le monde n'est jamais consommée. Ce gaspillage intervient à toutes les étapes : dans les champs, lors du transport, dans les magasins et, surtout dans les pays riches, au sein des foyers. Les consommateurs achètent souvent plus qu'ils ne peuvent manger et confondent parfois la date limite de consommation, qui concerne la sécurité sanitaire, avec la date de durabilité minimale, qui indique seulement que le produit peut perdre certaines qualités gustatives. Pour limiter ce phénomène, plusieurs pays ont adopté des lois obligeant les grandes surfaces à donner leurs invendus à des associations. Des applications mettent aussi en relation commerçants et clients pour vendre à bas prix les produits proches de leur date limite. Ces initiatives sont utiles, mais les spécialistes rappellent qu'un changement durable passe avant tout par l'éducation des consommateurs.\n\nLequel des éléments suivants n'est PAS mentionné dans le texte comme solution au gaspillage ?",
+     "o": [
+      "Les lois sur le don des invendus",
+      "La réduction de la taille des emballages",
+      "Les applications de vente à prix réduit",
+      "L'éducation des consommateurs",
+      "La mise en relation entre commerçants et clients"
+     ],
+     "a": 1,
+     "e": "Metinde çözüm olarak satılmayan ürünlerin bağışlanmasını zorunlu kılan yasalar, ucuz satış uygulamaları (satıcı ile müşteriyi buluşturan) ve tüketici eğitimi anılır. Ambalajların küçültülmesinden hiç söz edilmez. 'Hangisi değildir' sorularında her seçeneği metinde tek tek doğrulamak gerekir; doğrulanamayan seçenek cevaptır.",
+     "l": 2
+    },
+    {
+     "q": "Chaque année, une part importante de la nourriture produite dans le monde n'est jamais consommée. Ce gaspillage intervient à toutes les étapes : dans les champs, lors du transport, dans les magasins et, surtout dans les pays riches, au sein des foyers. Les consommateurs achètent souvent plus qu'ils ne peuvent manger et confondent parfois la date limite de consommation, qui concerne la sécurité sanitaire, avec la date de durabilité minimale, qui indique seulement que le produit peut perdre certaines qualités gustatives. Pour limiter ce phénomène, plusieurs pays ont adopté des lois obligeant les grandes surfaces à donner leurs invendus à des associations. Des applications mettent aussi en relation commerçants et clients pour vendre à bas prix les produits proches de leur date limite. Ces initiatives sont utiles, mais les spécialistes rappellent qu'un changement durable passe avant tout par l'éducation des consommateurs.\n\nQuelle est l'attitude des spécialistes cités à la fin du texte à l'égard des initiatives présentées ?",
+     "o": [
+      "Ils les rejettent comme totalement inefficaces.",
+      "Ils les considèrent comme la solution définitive.",
+      "Ils estiment qu'elles aggravent le gaspillage.",
+      "Ils ne donnent aucun avis à leur sujet.",
+      "Ils les jugent utiles mais insuffisantes à elles seules."
+     ],
+     "a": 4,
+     "e": "Son cümle 'Ces initiatives sont utiles, mais …' diye başlar: girişimler yararlıdır ama kalıcı değişim öncelikle tüketici eğitiminden geçer. 'mais' ve 'avant tout' bir sınırlama bildirir: yararlı ama tek başına yetersiz. 'tamamen etkisiz' ve 'kesin çözüm' iki uç yorumdur; 'israfı artırıyor' metinde yoktur. Tutum sorusunda 'mais'den sonraki kısım belirleyicidir.",
+     "l": 3
+    },
+    {
+     "q": "Pendant une grande partie du XXe siècle, le bilinguisme précoce était regardé avec méfiance : on craignait qu'il ne retarde l'acquisition du langage ou ne trouble l'enfant. Les recherches menées à partir des années 1960 ont progressivement renversé cette perception. Plusieurs études ont suggéré que les bilingues, habitués à passer d'une langue à l'autre, développeraient un meilleur contrôle de l'attention. Cette hypothèse, longtemps présentée comme un acquis, fait pourtant aujourd'hui l'objet de débats : certaines expériences plus récentes, portant sur des échantillons plus larges, n'ont pas retrouvé d'avantage significatif. Les chercheurs s'accordent en revanche sur un point : apprendre deux langues ne nuit pas au développement de l'enfant. Le débat porte donc moins sur les risques du bilinguisme que sur l'ampleur réelle de ses bénéfices cognitifs.\n\nQuelle est l'idée principale du texte ?",
+     "o": [
+      "Le bilinguisme retarde l'acquisition du langage chez l'enfant.",
+      "Toutes les études prouvent que les bilingues ont une meilleure attention.",
+      "Le bilinguisme n'est pas nuisible, mais l'ampleur de ses avantages cognitifs reste discutée.",
+      "Les recherches sur le bilinguisme ont cessé dans les années 1960.",
+      "Apprendre deux langues est déconseillé avant l'âge scolaire."
+     ],
+     "a": 2,
+     "e": "Metin, iki dilliliğin zararlı görüldüğü dönemden, bilişsel üstünlük hipotezine ve bu hipotezin bugün tartışılmasına uzanır; son cümle ana fikri özetler: tartışma risklerden çok yararların boyutuyla ilgilidir. 'dil gelişimini geciktirir' eski ve terk edilmiş bir görüştür; 'tüm çalışmalar kanıtlıyor' aşırı genellemedir; diğerleri metinle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Pendant une grande partie du XXe siècle, le bilinguisme précoce était regardé avec méfiance : on craignait qu'il ne retarde l'acquisition du langage ou ne trouble l'enfant. Les recherches menées à partir des années 1960 ont progressivement renversé cette perception. Plusieurs études ont suggéré que les bilingues, habitués à passer d'une langue à l'autre, développeraient un meilleur contrôle de l'attention. Cette hypothèse, longtemps présentée comme un acquis, fait pourtant aujourd'hui l'objet de débats : certaines expériences plus récentes, portant sur des échantillons plus larges, n'ont pas retrouvé d'avantage significatif. Les chercheurs s'accordent en revanche sur un point : apprendre deux langues ne nuit pas au développement de l'enfant. Le débat porte donc moins sur les risques du bilinguisme que sur l'ampleur réelle de ses bénéfices cognitifs.\n\nSelon le texte, que craignait-on au XXe siècle à propos du bilinguisme précoce ?",
+     "o": [
+      "Qu'il ralentisse l'apprentissage du langage et perturbe l'enfant",
+      "Qu'il rende l'enfant trop attentif",
+      "Qu'il empêche l'apprentissage d'une troisième langue",
+      "Qu'il soit trop coûteux pour les familles",
+      "Qu'il favorise l'échec scolaire en mathématiques"
+     ],
+     "a": 0,
+     "e": "Metnin ilk cümlesi korkuyu açıkça söyler: dil ediniminin gecikmesi (retarde l'acquisition du langage) ve çocuğun zihninin karışması (trouble l'enfant). Doğru seçenek aynı bilgiyi eş anlamlılarla verir: ralentir = retarder, perturber = troubler. Diğer seçenekler metinde geçmez. 'craindre que … ne' yapısındaki ne explétif olumsuzluk değildir; korkulan şey gecikmenin kendisidir.",
+     "l": 2
+    },
+    {
+     "q": "Pendant une grande partie du XXe siècle, le bilinguisme précoce était regardé avec méfiance : on craignait qu'il ne retarde l'acquisition du langage ou ne trouble l'enfant. Les recherches menées à partir des années 1960 ont progressivement renversé cette perception. Plusieurs études ont suggéré que les bilingues, habitués à passer d'une langue à l'autre, développeraient un meilleur contrôle de l'attention. Cette hypothèse, longtemps présentée comme un acquis, fait pourtant aujourd'hui l'objet de débats : certaines expériences plus récentes, portant sur des échantillons plus larges, n'ont pas retrouvé d'avantage significatif. Les chercheurs s'accordent en revanche sur un point : apprendre deux langues ne nuit pas au développement de l'enfant. Le débat porte donc moins sur les risques du bilinguisme que sur l'ampleur réelle de ses bénéfices cognitifs.\n\nL'emploi du conditionnel dans « les bilingues … développeraient un meilleur contrôle de l'attention » indique que :",
+     "o": [
+      "ce phénomène se produira obligatoirement dans le futur",
+      "l'auteur considère cette idée comme absurde",
+      "les bilingues ont perdu ce contrôle avec l'âge",
+      "il s'agit d'une hypothèse avancée par certaines études, non d'un fait établi",
+      "le phénomène dépend d'une condition exprimée par « si »"
+     ],
+     "a": 3,
+     "e": "Fransız basın ve bilim dilinde conditionnel, doğrulanmamış ya da başkasına ait bir bilgiyi aktarır ('… geliştirdikleri ileri sürülüyor'). Metnin devamı da bunu doğrular: 'Cette hypothèse … fait l'objet de débats'. Gelecek anlamı futur ile verilir; yazar fikri saçma bulmaz, temkinli aktarır. Cümlede 'si'li bir koşul yoktur. C1 düzeyinde kip-anlam ilişkisi.",
+     "l": 3
+    },
+    {
+     "q": "Pendant une grande partie du XXe siècle, le bilinguisme précoce était regardé avec méfiance : on craignait qu'il ne retarde l'acquisition du langage ou ne trouble l'enfant. Les recherches menées à partir des années 1960 ont progressivement renversé cette perception. Plusieurs études ont suggéré que les bilingues, habitués à passer d'une langue à l'autre, développeraient un meilleur contrôle de l'attention. Cette hypothèse, longtemps présentée comme un acquis, fait pourtant aujourd'hui l'objet de débats : certaines expériences plus récentes, portant sur des échantillons plus larges, n'ont pas retrouvé d'avantage significatif. Les chercheurs s'accordent en revanche sur un point : apprendre deux langues ne nuit pas au développement de l'enfant. Le débat porte donc moins sur les risques du bilinguisme que sur l'ampleur réelle de ses bénéfices cognitifs.\n\nD'après le texte, sur quel point les chercheurs sont-ils aujourd'hui d'accord ?",
+     "o": [
+      "Les bilingues ont un net avantage dans le contrôle de l'attention.",
+      "L'apprentissage de deux langues ne nuit pas au développement de l'enfant.",
+      "Le bilinguisme précoce présente des risques sérieux.",
+      "Les échantillons des études anciennes étaient trop larges.",
+      "Il faut attendre l'adolescence pour apprendre une seconde langue."
+     ],
+     "a": 1,
+     "e": "'Les chercheurs s'accordent en revanche sur un point' cümlesi cevabı açıkça verir: iki dil öğrenmek çocuğun gelişimine zarar vermez. 'belirgin dikkat üstünlüğü' tam da tartışılan noktadır, üzerinde uzlaşılan değil. Eski çalışmaların örneklemleri 'daha geniş' değil, yeni çalışmalarınkinden daha dardır; ergenliği bekleme önerisi metinde yoktur.",
+     "l": 2
+    },
+    {
+     "q": "Pendant une grande partie du XXe siècle, le bilinguisme précoce était regardé avec méfiance : on craignait qu'il ne retarde l'acquisition du langage ou ne trouble l'enfant. Les recherches menées à partir des années 1960 ont progressivement renversé cette perception. Plusieurs études ont suggéré que les bilingues, habitués à passer d'une langue à l'autre, développeraient un meilleur contrôle de l'attention. Cette hypothèse, longtemps présentée comme un acquis, fait pourtant aujourd'hui l'objet de débats : certaines expériences plus récentes, portant sur des échantillons plus larges, n'ont pas retrouvé d'avantage significatif. Les chercheurs s'accordent en revanche sur un point : apprendre deux langues ne nuit pas au développement de l'enfant. Le débat porte donc moins sur les risques du bilinguisme que sur l'ampleur réelle de ses bénéfices cognitifs.\n\nQuel adjectif décrit le mieux le ton de l'auteur ?",
+     "o": [
+      "alarmiste",
+      "enthousiaste",
+      "ironique",
+      "indifférent",
+      "nuancé"
+     ],
+     "a": 4,
+     "e": "Yazar eski korkuları, ardından gelen olumlu hipotezi ve bu hipotezin bugünkü sınırlarını dengeli biçimde aktarır; conditionnel ve 'pourtant', 'en revanche', 'moins … que' gibi işaretçiler temkinli ve dengeli bir tutum gösterir: nuancé. 'alarmiste' risk vurgusu, 'enthousiaste' coşkulu destek gerektirir; metinde alay (ironique) ya da ilgisizlik (indifférent) yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Le concept de « ville du quart d'heure », popularisé par l'urbaniste Carlos Moreno, propose que chaque habitant puisse accéder en un quart d'heure, à pied ou à vélo, aux services essentiels : travail, commerces, santé, éducation et loisirs. Séduisante sur le papier, cette idée soulève néanmoins de nombreuses questions. Ses défenseurs y voient un moyen de réduire la dépendance à l'automobile et de recréer une vie de quartier. Ses détracteurs objectent qu'elle risque d'accentuer la ségrégation sociale : les quartiers déjà bien équipés deviendraient encore plus attractifs, et donc plus chers, tandis que les périphéries resteraient à l'écart. D'autres soulignent qu'aucune ville ne peut offrir partout des emplois à proximité immédiate. Loin d'être une recette universelle, la ville du quart d'heure apparaît ainsi comme un horizon, dont la mise en œuvre dépend étroitement du contexte local.\n\nSelon le texte, quel est le principe de la « ville du quart d'heure » ?",
+     "o": [
+      "Limiter à quinze minutes la durée des trajets en voiture",
+      "Construire de nouveaux quartiers en quinze ans",
+      "Permettre aux habitants d'atteindre les services essentiels en quinze minutes à pied ou à vélo",
+      "Réduire de quinze minutes le temps de travail quotidien",
+      "Ouvrir les commerces quinze minutes plus tôt"
+     ],
+     "a": 2,
+     "e": "Metnin ilk cümlesi ilkeyi tanımlar: her sakin temel hizmetlere (iş, alışveriş, sağlık, eğitim, eğlence) yürüyerek ya da bisikletle on beş dakikada ulaşabilmelidir. 'araba yolculuğu' tuzaktır; çünkü kavramın amacı tam da otomobil bağımlılığını azaltmaktır. Diğer seçenekler 'quart d'heure' ifadesini farklı bağlamlara taşıyan uydurma yorumlardır.",
+     "l": 1
+    },
+    {
+     "q": "Le concept de « ville du quart d'heure », popularisé par l'urbaniste Carlos Moreno, propose que chaque habitant puisse accéder en un quart d'heure, à pied ou à vélo, aux services essentiels : travail, commerces, santé, éducation et loisirs. Séduisante sur le papier, cette idée soulève néanmoins de nombreuses questions. Ses défenseurs y voient un moyen de réduire la dépendance à l'automobile et de recréer une vie de quartier. Ses détracteurs objectent qu'elle risque d'accentuer la ségrégation sociale : les quartiers déjà bien équipés deviendraient encore plus attractifs, et donc plus chers, tandis que les périphéries resteraient à l'écart. D'autres soulignent qu'aucune ville ne peut offrir partout des emplois à proximité immédiate. Loin d'être une recette universelle, la ville du quart d'heure apparaît ainsi comme un horizon, dont la mise en œuvre dépend étroitement du contexte local.\n\nD'après les détracteurs du concept, quel risque cette approche présente-t-elle ?",
+     "o": [
+      "Elle pourrait renforcer les inégalités entre quartiers centraux et périphériques.",
+      "Elle augmenterait fortement la circulation automobile.",
+      "Elle ferait disparaître la vie de quartier.",
+      "Elle rendrait les quartiers centraux moins attractifs.",
+      "Elle obligerait tous les habitants à changer d'emploi."
+     ],
+     "a": 0,
+     "e": "Eleştirmenler kavramın sosyal ayrışmayı artırabileceğini söyler: donanımlı semtler daha çekici ve pahalı olur, çevre semtler geride kalır. Doğru seçenek bunu 'eşitsizliklerin güçlenmesi' olarak yeniden ifade eder. 'araba trafiği' ve 'mahalle hayatının yok olması' savunucuların hedefinin tersidir; 'merkez semtler daha az çekici olur' metindekinin tam tersidir.",
+     "l": 2
+    },
+    {
+     "q": "Le concept de « ville du quart d'heure », popularisé par l'urbaniste Carlos Moreno, propose que chaque habitant puisse accéder en un quart d'heure, à pied ou à vélo, aux services essentiels : travail, commerces, santé, éducation et loisirs. Séduisante sur le papier, cette idée soulève néanmoins de nombreuses questions. Ses défenseurs y voient un moyen de réduire la dépendance à l'automobile et de recréer une vie de quartier. Ses détracteurs objectent qu'elle risque d'accentuer la ségrégation sociale : les quartiers déjà bien équipés deviendraient encore plus attractifs, et donc plus chers, tandis que les périphéries resteraient à l'écart. D'autres soulignent qu'aucune ville ne peut offrir partout des emplois à proximité immédiate. Loin d'être une recette universelle, la ville du quart d'heure apparaît ainsi comme un horizon, dont la mise en œuvre dépend étroitement du contexte local.\n\nDans la phrase « Séduisante sur le papier, cette idée soulève néanmoins de nombreuses questions », l'expression « sur le papier » signifie :",
+     "o": [
+      "dans les journaux",
+      "par écrit uniquement",
+      "à première lecture d'un contrat",
+      "en théorie",
+      "selon les documents officiels"
+     ],
+     "a": 3,
+     "e": "'sur le papier' deyimi 'kâğıt üzerinde, teoride' anlamındadır ve hemen ardından gelen 'néanmoins … de nombreuses questions' karşıtlığı, uygulamada sorunlar olduğunu gösterir. 'gazetelerde' ve 'resmî belgelere göre' deyimi düz anlamıyla okuyan adayı yakalar. Bağlamda sözcük sorusunda deyimin cümledeki karşıtlık ilişkisi çözümü verir.",
+     "l": 2
+    },
+    {
+     "q": "Le concept de « ville du quart d'heure », popularisé par l'urbaniste Carlos Moreno, propose que chaque habitant puisse accéder en un quart d'heure, à pied ou à vélo, aux services essentiels : travail, commerces, santé, éducation et loisirs. Séduisante sur le papier, cette idée soulève néanmoins de nombreuses questions. Ses défenseurs y voient un moyen de réduire la dépendance à l'automobile et de recréer une vie de quartier. Ses détracteurs objectent qu'elle risque d'accentuer la ségrégation sociale : les quartiers déjà bien équipés deviendraient encore plus attractifs, et donc plus chers, tandis que les périphéries resteraient à l'écart. D'autres soulignent qu'aucune ville ne peut offrir partout des emplois à proximité immédiate. Loin d'être une recette universelle, la ville du quart d'heure apparaît ainsi comme un horizon, dont la mise en œuvre dépend étroitement du contexte local.\n\nLe pronom « dont » dans la dernière phrase (« dont la mise en œuvre dépend… ») renvoie à :",
+     "o": [
+      "une recette universelle",
+      "un horizon, c'est-à-dire la ville du quart d'heure",
+      "le contexte local",
+      "les périphéries",
+      "les emplois de proximité"
+     ],
+     "a": 1,
+     "e": "dont en yakın öncülü, yani 'un horizon' ismini karşılar; bu ufuk da cümlenin öznesi olan 'la ville du quart d'heure'dur: uygulanması yerel bağlama bağlı olan şey kavramın kendisidir. 'une recette universelle' olumsuz yapıda (Loin d'être) reddedilmiştir; 'le contexte local' dont'un içindeki cümlenin bir parçasıdır, öncülü değildir. Zamir gönderimi sorusu.",
+     "l": 3
+    },
+    {
+     "q": "Le concept de « ville du quart d'heure », popularisé par l'urbaniste Carlos Moreno, propose que chaque habitant puisse accéder en un quart d'heure, à pied ou à vélo, aux services essentiels : travail, commerces, santé, éducation et loisirs. Séduisante sur le papier, cette idée soulève néanmoins de nombreuses questions. Ses défenseurs y voient un moyen de réduire la dépendance à l'automobile et de recréer une vie de quartier. Ses détracteurs objectent qu'elle risque d'accentuer la ségrégation sociale : les quartiers déjà bien équipés deviendraient encore plus attractifs, et donc plus chers, tandis que les périphéries resteraient à l'écart. D'autres soulignent qu'aucune ville ne peut offrir partout des emplois à proximité immédiate. Loin d'être une recette universelle, la ville du quart d'heure apparaît ainsi comme un horizon, dont la mise en œuvre dépend étroitement du contexte local.\n\nQue peut-on déduire de la conclusion du texte ?",
+     "o": [
+      "Le modèle a échoué dans toutes les villes qui l'ont essayé.",
+      "Le modèle doit être imposé rapidement à toutes les grandes villes.",
+      "Le modèle ne concerne que les villes de moins de quinze mille habitants.",
+      "Le modèle a été abandonné par son créateur.",
+      "Le modèle doit être adapté à chaque ville plutôt qu'appliqué de façon identique partout."
+     ],
+     "a": 4,
+     "e": "Son cümle kavramı 'evrensel bir reçete değil, bir ufuk' olarak tanımlar ve uygulamanın yerel bağlama sıkıca bağlı olduğunu söyler. Buradan modelin her şehre uyarlanması gerektiği çıkarılır. 'her yerde başarısız oldu' ve 'yaratıcısı bıraktı' metinde yoktur; 'hızla dayatılmalı' sonuçla çelişir. Çıkarım sorusunda metnin söylemediği bilgi eklenmez.",
+     "l": 3
+    },
+    {
+     "q": "Le concept de « ville du quart d'heure », popularisé par l'urbaniste Carlos Moreno, propose que chaque habitant puisse accéder en un quart d'heure, à pied ou à vélo, aux services essentiels : travail, commerces, santé, éducation et loisirs. Séduisante sur le papier, cette idée soulève néanmoins de nombreuses questions. Ses défenseurs y voient un moyen de réduire la dépendance à l'automobile et de recréer une vie de quartier. Ses détracteurs objectent qu'elle risque d'accentuer la ségrégation sociale : les quartiers déjà bien équipés deviendraient encore plus attractifs, et donc plus chers, tandis que les périphéries resteraient à l'écart. D'autres soulignent qu'aucune ville ne peut offrir partout des emplois à proximité immédiate. Loin d'être une recette universelle, la ville du quart d'heure apparaît ainsi comme un horizon, dont la mise en œuvre dépend étroitement du contexte local.\n\nQuel est le but principal de l'auteur dans ce texte ?",
+     "o": [
+      "Convaincre les lecteurs de déménager en périphérie",
+      "Raconter la biographie de Carlos Moreno",
+      "Présenter un concept urbain ainsi que les arguments pour et contre",
+      "Dénoncer l'usage du vélo en ville",
+      "Décrire en détail l'histoire de l'urbanisme moderne"
+     ],
+     "a": 2,
+     "e": "Metin kavramı tanımlar, savunucularının ve eleştirmenlerinin görüşlerini aktarır ve dengeli bir sonuca varır; amaç bir kavramı artı ve eksileriyle tanıtmaktır. Carlos Moreno yalnızca kavramı yaygınlaştıran kişi olarak anılır; biyografi verilmez. Çevreye taşınma çağrısı ve bisiklet karşıtlığı metinde yoktur; şehircilik tarihi anlatılmaz.",
+     "l": 2
+    },
+    {
+     "q": "Quelle phrase a le sens le plus proche de : « Il est rare que les décisions prises dans l'urgence se révèlent les meilleures. » ?",
+     "o": [
+      "Les décisions prises dans l'urgence sont rarement les meilleures.",
+      "Les meilleures décisions sont toujours prises dans l'urgence.",
+      "Il est urgent de prendre les meilleures décisions possibles.",
+      "Les décisions urgentes sont souvent les plus efficaces.",
+      "On ne prend jamais de décision dans l'urgence."
+     ],
+     "a": 0,
+     "e": "'Il est rare que' (… nadirdir) ile 'rarement' (nadiren) aynı sıklık derecesini verir; özne ve yüklem korunmuştur. 'toujours' ve 'souvent … les plus efficaces' anlamı tersine çevirir; 'il est urgent' farklı bir yargıdır; 'jamais' sıklığı sıfıra indirir. Restatement sorularında sıklık ve olasılık derecesi birebir korunmalıdır.",
+     "l": 1
+    },
+    {
+     "q": "Quelle phrase a le sens le plus proche de : « Ce n'est pas tant le coût du projet qui inquiète les habitants que son impact sur l'environnement. » ?",
+     "o": [
+      "Les habitants s'inquiètent uniquement du coût du projet.",
+      "Le coût et l'impact du projet inquiètent autant les habitants.",
+      "Les habitants ne s'inquiètent ni du coût ni de l'impact du projet.",
+      "Les habitants s'inquiètent davantage de l'impact environnemental du projet que de son coût.",
+      "L'impact environnemental du projet rassure les habitants malgré son coût."
+     ],
+     "a": 3,
+     "e": "'ce n'est pas tant X que Y' yapısı 'X'ten çok Y' anlamına gelir: sakinleri asıl endişelendiren çevresel etkidir, maliyet ikinci plandadır. Doğru seçenek bunu 'davantage … que' karşılaştırmasıyla verir. 'yalnızca maliyet' ilişkiyi tersine çevirir; 'autant' (eşit) karşılaştırma yönünü siler; 'ne … ni' ve 'rassure' anlamı tamamen bozar. C1 düzeyinde vurgu yapısı.",
+     "l": 3
+    },
+    {
+     "q": "Quelle phrase a le sens le plus proche de : « Pour peu qu'on lui en laisse le temps, la nature sait se régénérer. » ?",
+     "o": [
+      "La nature se régénère rapidement, même sans temps.",
+      "Si on lui laisse suffisamment de temps, la nature est capable de se régénérer.",
+      "La nature ne peut jamais se régénérer seule.",
+      "Il faut peu de temps à la nature pour disparaître.",
+      "On ne sait pas si la nature peut se régénérer."
+     ],
+     "a": 1,
+     "e": "'Pour peu que' + subjonctif 'yeter ki, … -sa yeter' anlamında bir koşul kurar; 'savoir + mastar' burada 'yapabilmek' demektir. Doğru seçenek koşulu 'Si …' ile, yeteneği 'est capable de' ile verir. 'peu' sözcüğünü 'az zaman' diye okuyan aday 'kısa sürede' içeren seçeneklere kayar; 'jamais' ve 'on ne sait pas' anlamı tersine çevirir. Kalıp bilgisi restatement'ın anahtarıdır.",
+     "l": 3
+    },
+    {
+     "q": "— Tu as vu que la bibliothèque universitaire ferme plus tôt pendant les vacances ?\n— ----\n— Moi aussi. On pourrait réviser chez moi, si tu veux.\n\nQuelle réplique complète le mieux le dialogue ?",
+     "o": [
+      "Non, je ne vais jamais à la bibliothèque.",
+      "Super, je pourrai y rester jusqu'à minuit !",
+      "Les vacances commencent la semaine prochaine.",
+      "La bibliothèque a été rénovée l'année dernière.",
+      "Oui, et c'est embêtant : j'avais prévu d'y travailler tous les soirs."
+     ],
+     "a": 4,
+     "e": "Üçüncü replik 'Moi aussi' (ben de) ile başlar ve birlikte evde çalışmayı önerir; demek ki ikinci konuşmacı kütüphanenin erken kapanmasından olumsuz etkilendiğini söylemiştir. 'her akşam orada çalışmayı planlamıştım' bu bağı kurar. 'oraya hiç gitmiyorum' ve 'gece yarısına kadar kalabileceğim' öneriyle çelişir; tatil tarihi ve renovasyon 'Moi aussi'ye bağlanmaz.",
+     "l": 1
+    },
+    {
+     "q": "— Le directeur propose de reporter la réunion à jeudi.\n— ----\n— Dans ce cas, je lui demanderai s'il est possible de l'organiser en visioconférence.\n\nQuelle réplique complète le mieux le dialogue ?",
+     "o": [
+      "Parfait, jeudi me convient très bien.",
+      "La réunion a déjà eu lieu hier matin.",
+      "Jeudi, je serai en déplacement à Lyon toute la journée.",
+      "Je préfère les réunions en présentiel.",
+      "Le directeur est parti en vacances."
+     ],
+     "a": 2,
+     "e": "Son replik 'Dans ce cas' (bu durumda) ile video konferans çözümünü önerir; demek ki ikinci konuşmacı perşembe günü toplantıya fiziksel olarak katılamayacağını belirtmiştir: Lyon'da olacaktır. 'perşembe bana uyar' çözüm gerektirmez; 'yüz yüze tercih ederim' öneriyle çelişir; toplantının dün yapılmış olması ve müdürün tatilde olması ertelenme önerisiyle uyuşmaz.",
+     "l": 2
+    }
+   ]
+  }
+ ]
+}

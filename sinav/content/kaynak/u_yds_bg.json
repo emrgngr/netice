@@ -1,0 +1,1044 @@
+{
+ "id": "u_yds_bg",
+ "name": "YDS Bulgarca II",
+ "color": "0xFF276749",
+ "topics": [
+  {
+   "id": "uybg_gramatika",
+   "title": "İleri dil bilgisi ve akademik kelime (YDS Bulgarca)",
+   "minutes": 12,
+   "summary": [
+    [
+     "YDS'de yeri",
+     "Bulgarca e-YDS 80 sorudur; kelime ve dil bilgisi soruları sınavın başında gelir ve cloze, cümle tamamlama ve çeviri bölümlerinin temelini oluşturur. Bu konu, temel dersteki tanımlık, basit zamanlar ve zamirlerin üzerine B2–C1 yapılarını ekler. Soru sayılarını güncel ÖSYM kılavuzundan doğrulayın."
+    ],
+    [
+     "Fiil görünüşü",
+     "Bulgarca fiillerin çoğu bitmemiş (несвършен) ve bitmiş (свършен) çiftler hâlinde gelir: пиша/напиша, чета/прочета, решавам/реша. Bitmiş görünüşlü fiil şimdiki zamanda tek başına yüklem olmaz; да, ако, когато, щом'dan sonra kullanılır. Tekrar ve süreç bitmemiş, tek seferlik sonuç bitmiş görünüş ister."
+    ],
+    [
+     "Geçmiş zamanlar",
+     "Aorist (прочетох) tamamlanmış ve tanık olunan olay, imperfekt (четях) süren arka plan, belirsiz geçmiş (съм чел) sonucu ya da deneyimi bugüne bağlı olay, bileşik geçmiş (бях прочел) geçmişteki bir andan önce biten olay için kullanılır. Kesin zaman zarfı (вчера, миналия месец) genellikle aorist ister."
+    ],
+    [
+     "Aktarılan kip",
+     "Преизказно наклонение konuşanın olaya tanık olmadığını bildirir: Той заминал (gitmiş), Щял да дойде (gelecekmiş). Üçüncü kişide yardımcı fiil düşer; birinci-ikinci kişide kalır (ти си бил). Şaşırma (адмиратив) anlamı Türkçedeki 'meğer ...-mış' ile örtüşür."
+    ],
+    [
+     "Koşul ve şart",
+     "Gerçek dışı koşul: ако + geçmiş, щях да + şimdiki (ако имах, щях да помогна); olumsuzu нямаше да. Öğüt ve nezaket için şart kipi: бих + geçmiş ortaç (бих говорил, бихте ли ...?)."
+    ],
+    [
+     "Tanımlık",
+     "Belirli tanımlık sonektir ve tamlamanın ilk sözcüğüne eklenir (новата кола, най-добрият студент). Eril tekilde özne tam tanımlık -ът/-ят, diğer görevler kısa -а/-я alır. Kısa iyelik zamiri tanımlıklı sözcüğün ardından gelir: новата ти кола."
+    ],
+    [
+     "Zamirler",
+     "Edatlı ilgi zamiri: с която, за който, на които. чийто/чиято/чието/чиито sahip olunan isimle uyum gösterir. Vurgulu zamir öne alınınca kısa zamir tekrarlanır: Мен ме боли главата. Kısa zamir ve се, olumsuzluk не'den sonra gelir."
+    ],
+    [
+     "Edilgen ve zarf-fiil",
+     "Edilgen: съм/бъда + edilgen ortaç (е построен, ще бъде решен) ya da dönüşlü се (се строи). Edilgen ya da dönüşlü-edilgen fiil doğrudan nesne almaz. Zarf-fiil -йки (четейки) çekimsizdir, -щ ortacı (четящ) isim niteler."
+    ],
+    [
+     "Akademik kelime",
+     "последица, фактор, хипотеза, изследване, резултат; допринасям за, водя до, зависи от, влияя на, потвърждавам, отхвърлям. Edat bilgisini kelimeyle birlikte öğrenin: yanlış edatlı fiil YDS'nin favori çeldiricisidir."
+    ]
+   ],
+   "mustKnow": [
+    "Bitmiş görünüşlü fiil (напиша, реша) şimdiki zamanda tek başına yüklem olmaz; да, ако, когато, щом ile kullanılır.",
+    "-yordum = imperfekt (четях); -dım = aorist (прочетох); -mıştım = bileşik geçmiş (бях прочел).",
+    "Aktarılan kip 3. kişide yardımcı fiilsizdir: Той заминал; 'Той е заминал' tanıklı belirsiz geçmiştir.",
+    "Gelecek zamanın aktarılan biçimi: щял/щяла/щяло/щели да + şimdiki (щяло да вали = yağacakmış).",
+    "Gerçek dışı koşul: ако бях знаел, щях да дойда; olumsuz sonuç нямаше да + şimdiki.",
+    "Şart kipi: бих, би, би, бихме, бихте, биха + geçmiş ortaç (бих казал).",
+    "Eril tekil özne tam tanımlık alır (директорът), nesne ve edattan sonra kısa tanımlık (на директора).",
+    "чийто/чиято/чието/чиито sahip olunan isimle uyum gösterir: писателката, чиито книги ...",
+    "Kısa zamir sırası: не + kısa zamir/се + fiil: за да не се разшири; Мен ме боли.",
+    "Edat yönetimi: допринасям за, водя до, зависи от, влияя на, съгласявам се с, позовавам се на."
+   ],
+   "haps": [
+    {
+     "f": "'Той е заминал' ile 'Той заминал' farkı?",
+     "b": "е заминал = tanıklı belirsiz geçmiş; заминал = aktarılan kip (gitmiş, diyorlar)",
+     "hot": true
+    },
+    {
+     "f": "Писателката, ---- книги ... (çoğul kitaplar)",
+     "b": "чиито: чий- sahip olunan isimle uyum gösterir",
+     "hot": true
+    },
+    {
+     "f": "'Meğer sen ...-mışsın' Bulgarcada?",
+     "b": "Ти си бил ...! (адмиратив, aktarılan kip biçimi)"
+    },
+    {
+     "f": "Директорът mı директора mı? 'Müdüre verdim'",
+     "b": "на директора: edattan sonra kısa tanımlık"
+    },
+    {
+     "f": "Ако бяхме тръгнали по-рано, ---- (kaçırmazdık)",
+     "b": "нямаше да изпуснем"
+    },
+    {
+     "f": "Senin yeni araban (kısa iyelik)",
+     "b": "новата ти кола: zamir tanımlıklı ilk sözcükten sonra"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Всеки ден ---- на работа с автобус, но вчера ---- с колата на брат ми.",
+     "o": [
+      "ходя – отидох",
+      "отида – ходих",
+      "ходих – отивам",
+      "отидох – ходя",
+      "ще отида – съм ходил"
+     ],
+     "a": 0,
+     "e": "'Всеки ден' (her gün) alışkanlık bildirir ve şimdiki zamanda bitmemiş görünüşlü ходя gerekir. 'вчера' (dün) tek ve tamamlanmış bir olayı gösterir; bu da bitmiş görünüşlü fiilin aoristini (отидох) ister. отида tek başına çekimli şimdiki zaman olarak kullanılmaz (да, ако ile gelir); ходих–отивам ve отидох–ходя zamanları yer değiştirir; ще отида dünle çelişir. Test edilen beceri: zaman zarfına göre zaman ve görünüş seçimi.",
+     "l": 1
+    },
+    {
+     "q": "---- на фирмата подписа новия договор.",
+     "o": [
+      "Директора",
+      "Директоре",
+      "Директорът",
+      "Директорите",
+      "Директорка"
+     ],
+     "a": 2,
+     "e": "Bulgarcada eril tekil isimlerde belirli tanımlık iki biçimlidir: özne görevinde tam tanımlık -ът, diğer görevlerde (nesne, edattan sonra) kısa tanımlık -а. Cümlenin öznesi müdür olduğu için Директорът doğrudur. Директора kısa tanımlıktır ve özne olamaz; Директоре seslenme biçimidir; Директорите çoğuldur ve tekil fiil (подписа) ile uyuşmaz; Директорка tanımlıksız dişil isimdir. Bu kural yalnızca yazı dilinde geçerlidir ve sınavda sık sorulur.",
+     "l": 1
+    },
+    {
+     "q": "Предадох всички документи на ----.",
+     "o": [
+      "директорът",
+      "директоре",
+      "директоров",
+      "директорово",
+      "директора"
+     ],
+     "a": 4,
+     "e": "Edattan (на) sonra gelen eril tekil isim kısa tanımlık alır: на директора 'müdüre'. директорът tam tanımlıktır ve yalnızca özne görevinde kullanılır; Türk öğrencilerin en sık yanlışı budur. директоре seslenme biçimi, директоров ve директорово ise iyelik sıfatlarıdır (müdürün) ve isim yerine geçemez. Pratik kural: '-ът' yerine 'той' koyabiliyorsanız tam tanımlık, 'него' koyabiliyorsanız kısa tanımlık seçin.",
+     "l": 1
+    },
+    {
+     "q": "Трябва да ---- задачата за пет минути, иначе ще загубим точки.",
+     "o": [
+      "реших",
+      "реша",
+      "решил",
+      "решен",
+      "ще реша"
+     ],
+     "a": 1,
+     "e": "Bulgarcada mastar yoktur; 'трябва да' yapısından sonra çekimli şimdiki zaman biçimi gelir. Tek seferlik ve sonuca ulaşacak bir eylem olduğu için bitmiş görünüşlü реша uygundur. реших geçmiş zaman (aorist), решил geçmiş ortaç, решен edilgen ortaçtır; 'да ще реша' ise iki zaman işaretini üst üste koyar ve dil bilgisi açısından yanlıştır. Bu yapı Türkçedeki '-meli' kipinin karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "Мостът над реката ---- в началото на миналия век.",
+     "o": [
+      "построи",
+      "се строи",
+      "ще бъде построен",
+      "е построен",
+      "строящ"
+     ],
+     "a": 3,
+     "e": "Özne köprüdür ve inşa eden değil inşa edilen şeydir; ayrıca 'geçen yüzyılın başında' geçmişi gösterir. Bulgarcada edilgen, съм + edilgen geçmiş ortaç ile kurulur: е построен 'inşa edildi/edilmiştir'. построи etken çatıdır ve 'köprü (bir şey) inşa etti' anlamı verir; се строи şimdiki zamandaki dönüşlü edilgendir ve zamanla çelişir; ще бъде построен gelecek zamandır; строящ etken şimdiki ortaçtır ve yüklem olamaz.",
+     "l": 1
+    },
+    {
+     "q": "Жената, ---- говорих вчера, е известна лекарка.",
+     "o": [
+      "която",
+      "с която",
+      "който",
+      "чиято",
+      "което"
+     ],
+     "a": 1,
+     "e": "İlgi cümlesindeki fiil 'говоря с някого' (biriyle konuşmak) kalıbıyla kurulur; edat ilgi zamirinin önüne geçer ve zamir öncülle (жената, dişil tekil) uyum gösterir: с която. Edatsız която 'konuştuğum kadın'ı değil 'kadını konuştum' gibi bozuk bir yapı verir; който eril, което nötrdür; чиято iyelik bildirir ('kimin'). Çözüm yöntemi: ilgi cümlesini bağımsız cümle yapın: говорих вчера с жената.",
+     "l": 2
+    },
+    {
+     "q": "Цял ден валеше силен дъжд, ---- мачът беше отложен.",
+     "o": [
+      "въпреки че",
+      "макар",
+      "ако",
+      "докато",
+      "затова"
+     ],
+     "a": 4,
+     "e": "Birinci cümle neden (bütün gün şiddetli yağmur yağdı), ikinci cümle sonuçtur (maç ertelendi); sonuç bağlacı затова (bu yüzden) gerekir. въпреки че ve макар (да) zıtlık/ödünleme bildirir ve mantığı bozar; ако koşul, докато ise eşzamanlılık ya da '-e kadar' anlamı verir. Bağlaç sorularında iki cümlenin ilişkisini önce Türkçe adlandırın: neden-sonuç, zıtlık, koşul, amaç.",
+     "l": 1
+    },
+    {
+     "q": "---- лошото време всички полети до морето бяха отменени.",
+     "o": [
+      "Поради",
+      "Въпреки",
+      "Без",
+      "Според",
+      "Освен"
+     ],
+     "a": 0,
+     "e": "Kötü hava ile uçuşların iptali arasında neden-sonuç ilişkisi vardır: Поради 'nedeniyle'. Въпреки 'rağmen' ilişkiyi tersine çevirir; Без 'olmadan', Според 'göre', Освен 'dışında, -den başka' anlamındadır ve hiçbiri neden bildirmez. Bulgarcada hâl ekleri olmadığı için ilişkiler edatlarla kurulur; bu yüzden edat bilgisi Bulgarca YDS'nin en sık sorulan dil bilgisi alanlarından biridir.",
+     "l": 1
+    },
+    {
+     "q": "Мерките бяха определени от експертите като **необходими**. Altı çizili sözcüğe anlamca en yakın seçenek hangisidir?",
+     "o": [
+      "излишни",
+      "опасни",
+      "нужни",
+      "недостатъчни",
+      "временни"
+     ],
+     "a": 2,
+     "e": "необходим 'gerekli' demektir; en yakın eş anlamlısı нужен'dir (çoğul нужни). излишен 'gereksiz' olup zıt anlamlıdır ve en tehlikeli çeldiricidir; опасен 'tehlikeli', недостатъчен 'yetersiz', временен 'geçici' anlamındadır. Hepsi çoğul sıfat olarak dil bilgisi açısından uyar; soru yalnızca anlamı ölçer. Akademik metinlerde необходимо е да ... (… gereklidir) kalıbı çok sık geçer.",
+     "l": 1
+    },
+    {
+     "q": "\"Ако имах повече време, щях да ти помогна със задачата.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Daha çok vaktim olursa ödevde sana yardım edeceğim.",
+      "Daha çok vaktim olduğu için ödevde sana yardım ettim.",
+      "Daha çok vaktim olmasına rağmen ödevde sana yardım etmedim.",
+      "Daha çok vaktim olsaydı ödevde sana yardım ederdim.",
+      "Daha çok vaktim olunca ödevde sana yardım ederim."
+     ],
+     "a": 3,
+     "e": "Bulgarcada 'ако + geçmiş zaman (имах)' ile ana cümlede 'щях да + şimdiki biçim' gerçek dışı koşul kurar: 'olsaydı ... ederdim'. Olası koşul 'ако имам време, ще ти помогна' biçiminde olurdu ve 'olursa ... edeceğim' ile çevrilirdi. 'olduğu için' neden, 'rağmen' zıtlık, 'olunca' zaman bildirir. Test edilen beceri: щях да yapısının koşul işlevini tanımak.",
+     "l": 2
+    },
+    {
+     "q": "Изменението на климата вече има сериозни ---- върху селското стопанство.",
+     "o": [
+      "намерения",
+      "ваканции",
+      "доказателства",
+      "навици",
+      "последици"
+     ],
+     "a": 4,
+     "e": "'имам последици върху нещо' (bir şey üzerinde sonuçları/etkileri olmak) akademik Bulgarcanın sık eşdizimlerinden biridir; последица 'sonuç, etki' anlamındadır. намерение 'niyet', ваканция 'tatil', доказателство 'kanıt', навик 'alışkanlık' demektir. Hepsi çoğul ve dil bilgisi açısından uyumludur, bu yüzden soru eşdizim bilgisini ölçer. Benzer kelimeler: въздействие (etki), отражение (yansıma, etki).",
+     "l": 1
+    },
+    {
+     "q": "Докато ---- бележките си, токът внезапно спря.",
+     "o": [
+      "четях",
+      "прочетох",
+      "ще чета",
+      "прочета",
+      "съм чел"
+     ],
+     "a": 0,
+     "e": "докато (iken) bağlacı süren bir arka plan eylemini, ana cümle bu sırada olan ani olayı (elektrik kesildi) anlatır. Geçmişte süren eylem bitmemiş görünüşlü fiilin imperfektiyle verilir: четях 'okuyordum'. прочетох tamamlanmış eylemdir; ще чета gelecek zamandır; прочета tek başına yüklem olamaz; съм чел deneyim bildiren belirsiz geçmiştir. Türkçedeki '-yordum' = imperfekt eşleşmesi en güvenilir ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Когато полицията пристигна, крадците вече ----.",
+     "o": [
+      "ще избягат",
+      "бягат",
+      "да избягат",
+      "бяха избягали",
+      "избягали"
+     ],
+     "a": 3,
+     "e": "Geçmişteki bir olaydan (polisin gelmesi) önce tamamlanmış eylem minalo predvaritelno (bileşik geçmiş) ile anlatılır: бяха избягали 'kaçmışlardı'. ще избягат gelecek, бягат şimdiki zamandır; да избягат bağımsız yüklem olamaz. Yalın избягали ise aktarılan kipin (преизказно) biçimidir ve 'kaçmışlar (diyorlar)' anlamı verir; tanıklık edilen bir anlatıda uygun değildir. 'вече' (zaten) zarfı tamamlanmışlık ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "Ако бяхме тръгнали по-рано, ---- самолета.",
+     "o": [
+      "няма да изпуснем",
+      "не изпуснахме",
+      "нямаше да изпуснем",
+      "не изпускаме",
+      "да не изпуснем"
+     ],
+     "a": 2,
+     "e": "Koşul kısmı 'бяхме тръгнали' (yola çıkmış olsaydık) geçmişe dönük gerçek dışı bir durumu anlatır. Sonuç kısmı geleceğin geçmişi biçimiyle kurulur, olumsuzu нямаше да ile yapılır: нямаше да изпуснем 'kaçırmazdık'. няма да изпуснем gerçek gelecek, не изпуснахме gerçek geçmiş, не изпускаме şimdiki zamandır; да не изпуснем bağımsız ana cümle olamaz. Gerçekte ne oldu? Geç çıktılar ve uçağı kaçırdılar.",
+     "l": 3
+    },
+    {
+     "q": "Изследователите ---- резултатите си в международно научно списание миналия месец.",
+     "o": [
+      "публикуват",
+      "публикуваха",
+      "ще публикуват",
+      "публикувани",
+      "публикуващи"
+     ],
+     "a": 1,
+     "e": "Özne araştırmacılardır ve eylemi kendileri yapar; 'миналия месец' (geçen ay) tamamlanmış, zamanı belli bir geçmişi gösterir. Bu durumda aorist kullanılır: публикуваха 'yayımladılar'. публикуват şimdiki, ще публикуват gelecek zamandır ve zaman zarfıyla çelişir; публикувани edilgen ortaç, публикуващи etken şimdiki ortaçtır, ikisi de tek başına yüklem olamaz. Akademik metinlerde aorist ile belirsiz geçmiş (са публикували) ayrımı sık sorulur.",
+     "l": 2
+    },
+    {
+     "q": "Писателката, ---- книги са преведени на двайсет езика, посети София.",
+     "o": [
+      "чиито",
+      "чиято",
+      "чийто",
+      "която",
+      "които"
+     ],
+     "a": 0,
+     "e": "İlgi cümlesinde 'yazarın kitapları' denmektedir; bu iyelik ilişkisidir ve Bulgarcada чий- zamiriyle kurulur. Bu zamir öncülle değil SAHİP OLUNAN isimle uyum gösterir: книги çoğul olduğu için чиито. чиято dişil tekil, чийто eril tekil sahip olunan isim için kullanılır; yazar kadın olduğu için чиято'yu seçmek en tipik hatadır. която ve които iyelik bildirmez. Bu kural Türkçede ve Yunancada bulunmadığı için Türk adayları zorlar.",
+     "l": 3
+    },
+    {
+     "q": "---- иска да участва в конференцията, трябва да се регистрира до петък.",
+     "o": [
+      "Кой",
+      "Каквото",
+      "Някой",
+      "Чийто",
+      "Който"
+     ],
+     "a": 4,
+     "e": "Cümlede öncül isim yoktur; 'konferansa katılmak isteyen (kim isterse) cumaya kadar kaydolmalı' anlamı gerekir. Bulgarcada öncülsüz genel ilgi zamiri olarak който kullanılır (Който иска, може). Кой soru zamiridir ve cümleyi soruya çevirir; Каквото 'ne ... ise' anlamında cansız içindir; Някой 'biri' iki çekimli fiili bağlaçsız bırakır; Чийто iyelik bildirir. Atasözlerinde de aynı yapı görülür: Който рано ляга, рано става.",
+     "l": 2
+    },
+    {
+     "q": "---- беше много уморен, продължи да работи до късно вечерта.",
+     "o": [
+      "Тъй като",
+      "Въпреки че",
+      "За да",
+      "Освен ако",
+      "Щом"
+     ],
+     "a": 1,
+     "e": "Yorgun olmak ile geç saate kadar çalışmaya devam etmek arasında beklenene aykırı bir ilişki vardır; bu ödünleme bağlacı Въпреки че (-mesine rağmen) ile kurulur. Тъй като neden bildirir ve mantıksız bir anlam verir; За да amaç bildirir ve 'да + şimdiki' ister; Освен ако (-medikçe) koşul, Щом (-ir -mez, madem) zaman/koşul bildirir. Eş anlamlıları: макар че, макар и.",
+     "l": 1
+    },
+    {
+     "q": "\"Той замина за Лондон.\" cümlesinin aktarılan kipteki (преизказно наклонение) karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Той е заминал за Лондон.",
+      "Той беше заминал за Лондон.",
+      "Той щял да замине за Лондон.",
+      "Той заминал за Лондон.",
+      "Той заминаваше за Лондон."
+     ],
+     "a": 3,
+     "e": "Aktarılan kip, konuşanın olaya tanık olmadığını, bilgiyi başkasından duyduğunu gösterir. Üçüncü kişide aoristin aktarılan biçimi, geçmiş ortacın (заминал) yardımcı fiil olmadan kullanılmasıyla kurulur: Той заминал 'Londra'ya gitmiş (diyorlar)'. 'е заминал' tanıklı belirsiz geçmiştir ve en güçlü çeldiricidir; fark yalnızca 'е'nin varlığıdır. беше заминал bileşik geçmiş, щял да замине aktarılan gelecek-geçmiş, заминаваше imperfekttir.",
+     "l": 2
+    },
+    {
+     "q": "\"Утре ще вали сняг.\" cümlesini başkasından duyduğunu belirterek (преизказно) aktaran seçenek aşağıdakilerden hangisidir?",
+     "o": [
+      "Утре щеше да вали сняг.",
+      "Утре ще е валял сняг.",
+      "Утре щяло да вали сняг.",
+      "Утре валяло сняг.",
+      "Утре би валял сняг."
+     ],
+     "a": 2,
+     "e": "Gelecek zamanın aktarılan kipteki biçimi щял (щяла, щяло, щели) да + şimdiki biçim ile kurulur; öznesiz hava fiilleri nötr biçimi alır: щяло да вали 'yarın kar yağacakmış'. щеше да вали tanıklı geleceğin geçmişidir ve 'yağacaktı' demektir; ще е валял gelecekte tamamlanmış zamandır; валяло şimdiki/imperfektin aktarılan biçimidir ve gelecek anlamı taşımaz; би валял şart kipidir. Türkçedeki '-ecekmiş' eki iyi bir hatırlatıcıdır.",
+     "l": 3
+    },
+    {
+     "q": "\"Meğer sen çok iyi bir aşçıymışsın!\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Ти беше много добър готвач.",
+      "Ти ще бъдеш много добър готвач.",
+      "Ти си бил много добър готвач!",
+      "Ти би бил много добър готвач.",
+      "Ти си много добър готвач."
+     ],
+     "a": 2,
+     "e": "Bulgarcada aktarılan kip biçimleri, birinci ve ikinci kişide yardımcı fiili (си) korur ve yeni öğrenilen, şaşırtıcı bilgiyi de bildirebilir (адмиратив): Ти си бил ... 'meğer sen ...-mışsın'. Türkçedeki '-mış' ekiyle bu işlev neredeyse birebir örtüşür. беше tanıklı geçmiş ('idin'), ще бъдеш gelecek, би бил şart ('olurdun'), си ise sade şimdiki zamandır ve 'meğer' şaşkınlığını vermez.",
+     "l": 3
+    },
+    {
+     "q": "Мен ---- боли главата от сутринта.",
+     "o": [
+      "ми",
+      "мене си",
+      "аз",
+      "мой",
+      "ме"
+     ],
+     "a": 4,
+     "e": "Bulgarcada vurgulu zamir (мен) cümle başına alındığında aynı görevi taşıyan kısa zamir fiilin önünde tekrarlanır (удвояване на допълнението). боли fiili 'kimin' ağrıdığını belirtme hâlindeki kısa zamirle kurar: ме боли главата 'başım ağrıyor'. ми yönelme (dative) kısa zamiridir ve боли ile kullanılmaz; аз yalın hâldir; мой iyelik sıfatıdır; 'мене си' bozuk bir yapıdır. Kalıp: Мен ме е страх, Него го няма.",
+     "l": 3
+    },
+    {
+     "q": "\"Bu sorunun çözülmesi gerektiğini düşünüyorum.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Мисля, че този проблем трябва да бъде решен.",
+      "Мисля, че този проблем вече е решен.",
+      "Мислех, че този проблем ще бъде решен.",
+      "Мисля, че този проблем не може да бъде решен.",
+      "Мисля, че той трябва да реши този проблем."
+     ],
+     "a": 0,
+     "e": "'çözülmesi gerektiği' gereklilik + edilgen yapıdır: трябва да бъде решен. 'вече е решен' sorunu çözülmüş gösterir; 'Мислех ... ще бъде решен' düşünme zamanını geçmişe kaydırır ve gerekliliği kaldırır; 'не може да бъде решен' imkânsızlık bildirir; 'той трябва да реши' etken çatıdır ve gizli bir özne (o) ekler. Çeviri sorularında yüklemi, çatıyı, kipi ve zamanı ayrı ayrı karşılaştırın.",
+     "l": 2
+    },
+    {
+     "q": "Много фактори ---- за успеха на програмата.",
+     "o": [
+      "попречиха",
+      "сравниха",
+      "отхвърлиха",
+      "допринесоха",
+      "представиха"
+     ],
+     "a": 3,
+     "e": "допринасям за нещо 'bir şeye katkıda bulunmak' demektir ve 'за' edatıyla kurulur; bitmiş görünüşlü aorist biçimi допринесоха'dır. попреча 'на' edatıyla (engel olmak) kullanılır ve anlamı da terstir; сравня, отхвърля ve представя doğrudan nesne alır, 'за успеха' yapısıyla birleşmez. Test edilen beceri: fiilin hangi edatı aldığı. Akademik metinlerde допринасям за, водя до, зависи от, влияя на kalıplarını birlikte öğrenin.",
+     "l": 2
+    },
+    {
+     "q": "Резултатите от изследването не ---- първоначалната хипотеза на учените.",
+     "o": [
+      "се потвърдиха",
+      "потвърдиха",
+      "зависеха",
+      "се съгласиха",
+      "се позоваха"
+     ],
+     "a": 1,
+     "e": "Boşluktan sonra edatsız bir doğrudan nesne (първоначалната хипотеза) vardır; geçişli, etken bir fiil gerekir: Sonuçlar hipotezi doğrulamadı. 'се потвърдиха' dönüşlü-edilgendir ve nesne alamaz; en güçlü çeldiricidir. зависеха 'от', се съгласиха 'с', се позоваха 'на' edatıyla kullanılır. Çatı sorularında önce boşluktan sonra nesne olup olmadığını kontrol edin.",
+     "l": 3
+    },
+    {
+     "q": "---- студент в курса получи наградата на университета.",
+     "o": [
+      "Най-добрия",
+      "Най-доброто",
+      "Най-добри",
+      "Най-добрият",
+      "Най-добрата"
+     ],
+     "a": 3,
+     "e": "Bulgarcada belirli tanımlık sıfat tamlamasında ilk sözcüğe eklenir: най-добрият студент. Tamlama cümlenin öznesi olduğu için eril tam tanımlık (-ят) gerekir. Най-добрия kısa tanımlıktır ve öznede yanlıştır (konuşmada sık duyulur ama yazı dilinde hata sayılır); Най-доброто nötr, Най-добрата dişildir ve студент ile uyuşmaz; Най-добри çoğul ve tanımlıksızdır.",
+     "l": 2
+    },
+    {
+     "q": "Видях ---- кола пред блока.",
+     "o": [
+      "новата ти",
+      "нова ти",
+      "ти новата",
+      "новия ти",
+      "новото ти"
+     ],
+     "a": 0,
+     "e": "Kısa iyelik zamiri (ти = senin) tanımlıklı ilk sözcüğün hemen ardından gelir: новата ти кола 'senin yeni araban'. Tanımlıksız нова ти Bulgarcada mümkün değildir, çünkü kısa iyelik zamiri tanımlığı gerektirir. ти новата sıralamayı bozar; новия ти eril, новото ти nötr biçimdir ve кола (dişil) ile uyuşmaz. Kalıp: майка ми, брат ти, новата ни къща, старият им приятел.",
+     "l": 3
+    },
+    {
+     "q": "На твое място ---- с лекар, преди да вземеш решение.",
+     "o": [
+      "говорих",
+      "говоря",
+      "съм говорил",
+      "да говоря",
+      "бих говорил"
+     ],
+     "a": 4,
+     "e": "'На твое място' (senin yerinde olsam) varsayımsal bir öğüt verir; Bulgarcada bu şart kipiyle (условно наклонение) kurulur: бих + geçmiş ortaç, бих говорил 'konuşurdum'. говорих ve съм говорил geçmişte olmuş bir eylemi bildirir; говоря şimdiki zamandır ve varsayım anlamı taşımaz; да говоря tek başına ana yüklem olamaz. Şart kipi çekimi: бих, би, би, бихме, бихте, биха.",
+     "l": 2
+    },
+    {
+     "q": "Правителството взе спешни мерки, за да ---- кризата и в други сектори.",
+     "o": [
+      "се не разшири",
+      "няма да се разшири",
+      "не се разшири",
+      "не се е разширила",
+      "се разшири не"
+     ],
+     "a": 2,
+     "e": "за да amaç bildirir ve 'да + şimdiki biçim' ister; olumsuzu 'да не' ile yapılır ve kısa zamir/dönüşlülük eki (се) olumsuzluk ekinden sonra gelir: за да не се разшири 'yayılmasın diye'. 'се не разшири' ve 'се разшири не' sözcük sırasını bozar; 'няма да' gelecek zaman olumsuzudur ve да ile birleşmez; 'не се е разширила' belirsiz geçmiştir ve amaç anlamı taşımaz. Kural: не her zaman se/ме/го'dan önce gelir.",
+     "l": 3
+    },
+    {
+     "q": "---- внимателно текста, намерих отговора на последния въпрос.",
+     "o": [
+      "Прочетен",
+      "Четейки",
+      "Четох",
+      "Да чета",
+      "Четящ"
+     ],
+     "a": 1,
+     "e": "Boşluk ana cümleye bağlanan bir zarf öbeği ister: 'Metni dikkatle okurken/okuyarak cevabı buldum.' Bulgarcada bu işlev -йки ile biten zarf-fiille (деепричастие) karşılanır; çekimsizdir ve öznesi ana cümlenin öznesiyle aynıdır. Прочетен edilgen ortaçtır; Четох çekimli fiildir ve virgülle iki ana cümle oluşturur; Да чета bağımsız yan cümle olamaz; Четящ sıfat-fiildir ve isim niteler, zarf görevinde kullanılmaz.",
+     "l": 1
+    },
+    {
+     "q": "Въпреки че технологиите улесниха ежедневието ни, ----.",
+     "o": [
+      "те създадоха и нови проблеми, като зависимостта от екраните",
+      "затова ги използваме все повече",
+      "защото са изключително полезни",
+      "всички признават предимствата им",
+      "животът ни стана много по-удобен"
+     ],
+     "a": 0,
+     "e": "въпреки че (rağmen) ile başlayan yan cümleden sonra ana cümle beklenene aykırı bir bilgi vermelidir: teknoloji günlük hayatı kolaylaştırdı ama yeni sorunlar da yarattı. Diğer seçenekler olumlu düşünceyi sürdürür; ayrıca затова ve защото ödünleme bağlacıyla mantık bakımından çelişir. Cümle tamamlamada bağlacın kurduğu ilişki ilk eleme ölçütüdür; ardından zaman ve kişi uyumunu kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "\"Raporun yayımlanmasından sonra birçok uzman yöntemin değiştirilmesini önerdi.\" cümlesinin Bulgarca karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Преди публикуването на доклада много експерти предложиха методът да бъде променен.",
+      "След публикуването на доклада много експерти предложиха методът да бъде променен.",
+      "След публикуването на доклада малко експерти предложиха методът да бъде променен.",
+      "След публикуването на доклада много експерти отказаха методът да бъде променен.",
+      "След публикуването на доклада много експерти промениха метода."
+     ],
+     "a": 1,
+     "e": "Doğru seçenek zaman ilişkisini (След = sonra), niceliği (много = birçok), yüklemi (предложиха = önerdi) ve edilgen tümleci (методът да бъде променен = yöntemin değiştirilmesi) eksiksiz verir. Çeldiricilerin her biri tek öğeyi bozar: Преди (önce), малко (az), отказаха (reddetti), промениха метода (kendileri değiştirdi). Uzun çeviri sorularında öğe öğe karşılaştırma en güvenli yöntemdir.",
+     "l": 3
+    },
+    {
+     "q": "\"Гражданите трябваше да бъдат информирани навреме.\" cümlesinin Türkçe karşılığı aşağıdakilerden hangisidir?",
+     "o": [
+      "Vatandaşlar zamanında bilgilendirilecek.",
+      "Vatandaşlar zamanında bilgilendirildi.",
+      "Vatandaşların zamanında bilgilendirilmesi gerekiyordu.",
+      "Vatandaşları zamanında bilgilendirmeleri gerekmiyor.",
+      "Vatandaşlar zamanında bilgi vermek zorundaydı."
+     ],
+     "a": 2,
+     "e": "'трябваше да' geçmişteki bir gerekliliktir ('-mesi gerekiyordu'), 'да бъдат информирани' ise edilgendir ('bilgilendirilmeleri'). Bağlamda çoğu zaman bu gerekliliğin yerine getirilmediği ima edilir. 'bilgilendirilecek' gelecek, 'bilgilendirildi' olumlu geçmiş bildirir; 'gerekmiyor' olumsuz ve şimdiki zamandır; 'bilgi vermek zorundaydı' çatıyı etkene çevirir ve vatandaşları bilgi veren taraf yapar.",
+     "l": 3
+    },
+    {
+     "q": "Изследователят твърди, че бедността е един от основните ---- за отпадането от училище.",
+     "o": [
+      "фактор",
+      "производители",
+      "поръчки",
+      "традиции",
+      "фактори"
+     ],
+     "a": 4,
+     "e": "'един от основните + çoğul isim' kalıbı 'temel ...-lerden biri' anlamı verir ve çoğul bir isim ister: един от основните фактори 'temel etkenlerden biri'. фактор tekildir ve kalıba uymaz; производител 'üretici', поръчка 'sipariş', традиция 'gelenek' anlamındadır ve bağlama uymaz. Akademik kelime: фактор (etken), причина (neden), последица (sonuç), отпадане от училище (okul terki).",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uybg_chetene",
+   "title": "Cloze, cümle tamamlama, paragraf ve okuma (YDS Bulgarca)",
+   "minutes": 15,
+   "summary": [
+    [
+     "Bölümlerin yeri",
+     "Bulgarca e-YDS'de kelime-dil bilgisinden sonra cloze, cümle tamamlama, çeviri, okuma parçaları, diyalog, anlamca en yakın cümle, paragraf tamamlama ve anlam bütünlüğünü bozan cümle soruları gelir. Okumaya dayalı bölümler puanın büyük kısmını oluşturur; soru sayılarını güncel ÖSYM kılavuzundan doğrulayın."
+    ],
+    [
+     "Cloze test",
+     "Bir paragrafta beş boşluk vardır: bağlaç/bağlayıcı, ilgi zamiri (където, които, част от които), özne-yüklem uyumu, fiil yönetimi ve kelime. Önce paragrafı okuyun, sonra yapı boşluklarını, en son kelime boşluklarını çözün. 'за да ...', 'Въпреки това' gibi ifadeler mantığın ipucudur."
+    ],
+    [
+     "Cümle tamamlama",
+     "Verilen kısmın bağlacı ve zamanı tamamlayıcıyı sınırlar: ако + şimdiki → ще; колкото ... → толкова; въпреки ... → beklenene aykırı sonuç; моля някого → да. Önce dil bilgisi uyumuyla eleyin, sonra mantığı sınayın."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluktan önce ve sonra gelen gönderim sözcüklerini (това, проблема, явлението, затова) izleyin. Doğru cümle hem öncekine bağlanır hem sonrakini hazırlar; konuyla ilgili olmak tek başına yetmez."
+    ],
+    [
+     "Anlam bütünlüğünü bozan cümle",
+     "Beş cümleden biri aynı alana ait olsa da ana fikri ilerletmez (su–Karadeniz turizmi, dans ritmi–mutfak). 'впрочем' (bu arada) gibi konu değiştiren sözcükler ipucudur; zıtlık bildiren cümle ise çoğu zaman konunun meşru parçasıdır."
+    ],
+    [
+     "Anlamca en yakın cümle",
+     "Kesinlik derecesi (възможно е / със сигурност), olumsuzluk, sıra (едва след като = чак след като) ve gerçek dışı koşulun gerçek anlamı (ако не бяха ..., нямаше да ... = aslında yaptılar) korunmalıdır."
+    ],
+    [
+     "Diyalog tamamlama",
+     "Boşluktan sonraki replik cevabın yönünü belirler: 'Жалко!' bir ret, 'Значи ...?' bir belirsizlik ya da açıklama bekler. Zaman ve kişi tutarlılığını da kontrol edin."
+    ],
+    [
+     "Okuma parçası",
+     "Soru türleri: ana fikir (Текстът основно ...), ayrıntı (Според текста ...), çıkarım (Може да се заключи ...), sözcük ve yazar tutumu. Seçenekte metnin eş anlamlı yeniden ifadesini arayın; 'всички, никога, напълно, само' gibi mutlak ifadeler çoğunlukla çeldiricidir."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze'da sıra: paragrafı oku → yapı boşlukları (uyum, ilgi zamiri, fiil yönetimi) → bağlayıcılar → kelime.",
+    "Zıtlık: обаче, въпреки това, от друга страна; ödünleme: въпреки че, макар че; sonuç: затова, следователно; ekleme: освен това, същевременно.",
+    "Yer bildiren öncülden sonra където; çoğul öncülün bir kısmı için 'голяма част от които'.",
+    "преди + özne + да + fiil = -meden önce; 'след като' da almaz.",
+    "ако + şimdiki → ще; ако + geçmiş → щях да; ако + бях ... → щях да / нямаше да.",
+    "Колкото ..., толкова ... = -dıkça; yarım bırakılan ikili yapı tamamlanmalıdır.",
+    "Paragraf tamamlamada gönderim sözcükleri (това, проблема, затова) boşluktaki cümlenin içeriğini belirler.",
+    "Anlam bütünlüğünde çağrışımla bağlı ama ana fikre katkısı olmayan cümleyi seçin; 'впрочем' konu değişikliği işaretidir.",
+    "Anlamca en yakın cümlede kesinlik, olumsuzluk, sıra ve özne korunmalıdır.",
+    "Okumada zaman kayması tuzağı: eski görüş ile bugünkü görüşü, geçmiş ile bugünkü durumu karıştıran seçenekler."
+   ],
+   "haps": [
+    {
+     "f": "Cloze'da 'за да намалят разходите' amaç cümlesi gelirse?",
+     "b": "Önceki fiil bu amaca hizmet etmeli: въвеждат технологии; избягват/забравят mantıkla çelişir",
+     "hot": true
+    },
+    {
+     "f": "'Ако не бяха реагирали, нямаше да оцелее' gerçekte ne oldu?",
+     "b": "Doktorlar müdahale etti ve hasta hayatta kaldı",
+     "hot": true
+    },
+    {
+     "f": "Колкото по-..., ----",
+     "b": "толкова по-... (ne kadar ..., o kadar ...)"
+    },
+    {
+     "f": "'Едва след като' eş anlamlısı",
+     "b": "чак след като (ancak ...-dikten sonra)"
+    },
+    {
+     "f": "Anlam bütünlüğünde 'впрочем' ile başlayan cümle",
+     "b": "Genellikle konu dışına çıkışın işareti"
+    },
+    {
+     "f": "Okumada 'всички', 'никога', 'напълно' içeren seçenek",
+     "b": "Çoğunlukla aşırı genelleme tuzağı; metindeki kayıtlamayla karşılaştır"
+    }
+   ],
+   "questions": [
+    {
+     "q": "България е един от най-големите производители на розово масло в света. Маслодайната роза се отглежда главно в долината между Стара планина и Средна гора, [1] климатът и почвите са особено подходящи. Цветовете се берат рано сутрин, [2] слънцето да изпари ценните етерични масла. За един килограм масло [3] няколко тона розов цвят, затова продуктът е изключително скъп. [4], през последните години производителите се сблъскват с нови трудности: недостиг на работна ръка и чести засушавания. Някои от тях вече [5] модерни технологии, за да намалят разходите.\n\n[1] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "където",
+      "когато",
+      "която",
+      "чийто",
+      "откъдето"
+     ],
+     "a": 0,
+     "e": "Öncül 'долината' (vadi) bir yerdir ve ilgi cümlesi orada iklimin ve toprağın uygun olduğunu söyler: където 'ki orada, -diği yerde'. когато zaman bildirir; която özne/nesne görevinde kullanılır, oysa ilgi cümlesinin öznesi zaten var (климатът и почвите); чийто iyelik bildirir ve ardından sahip olunan isim gelmelidir; откъдето 'oradan' anlamında hareket noktası bildirir. Yer bildiren öncülden sonra където en doğal seçimdir.",
+     "l": 1
+    },
+    {
+     "q": "България е един от най-големите производители на розово масло в света. Маслодайната роза се отглежда главно в долината между Стара планина и Средна гора, [1] климатът и почвите са особено подходящи. Цветовете се берат рано сутрин, [2] слънцето да изпари ценните етерични масла. За един килограм масло [3] няколко тона розов цвят, затова продуктът е изключително скъп. [4], през последните години производителите се сблъскват с нови трудности: недостиг на работна ръка и чести засушавания. Някои от тях вече [5] модерни технологии, за да намалят разходите.\n\n[2] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "след като",
+      "защото",
+      "преди",
+      "въпреки че",
+      "докато"
+     ],
+     "a": 2,
+     "e": "Çiçekler sabah erkenden toplanır, güneş değerli yağları buharlaştırmadan önce. 'преди + özne + да + fiil' yapısı '-meden önce' anlamı verir ve boşluktan sonraki 'да' bunu doğrular. 'след като' (-dikten sonra) hem anlamı tersine çevirir hem de 'да' ile kullanılmaz; защото ve въпреки че gösterme kipiyle kurulur, 'да' almaz; докато 'да' ile '-e kadar' anlamı verir ve burada mantıksızdır.",
+     "l": 2
+    },
+    {
+     "q": "България е един от най-големите производители на розово масло в света. Маслодайната роза се отглежда главно в долината между Стара планина и Средна гора, [1] климатът и почвите са особено подходящи. Цветовете се берат рано сутрин, [2] слънцето да изпари ценните етерични масла. За един килограм масло [3] няколко тона розов цвят, затова продуктът е изключително скъп. [4], през последните години производителите се сблъскват с нови трудности: недостиг на работна ръка и чести засушавания. Някои от тях вече [5] модерни технологии, за да намалят разходите.\n\n[3] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "е необходима",
+      "необходимостта",
+      "е нужда",
+      "необходимо",
+      "са необходими"
+     ],
+     "a": 4,
+     "e": "Cümlenin öznesi 'няколко тона розов цвят' (birkaç ton gül çiçeği) çoğul ölçü bildirir; yüklem de çoğul olmalıdır: са необходими 'gereklidir'. е необходима dişil tekildir ve özneyle uyuşmaz; необходимостта ve нужда isimdir, yapıyı bozar; yalın необходимо yardımcı fiil olmadan yüklem kuramaz. Bu boşluk özne-yüklem uyumunu ve kalıbı (необходими са ... за ...) ölçer.",
+     "l": 2
+    },
+    {
+     "q": "България е един от най-големите производители на розово масло в света. Маслодайната роза се отглежда главно в долината между Стара планина и Средна гора, [1] климатът и почвите са особено подходящи. Цветовете се берат рано сутрин, [2] слънцето да изпари ценните етерични масла. За един килограм масло [3] няколко тона розов цвят, затова продуктът е изключително скъп. [4], през последните години производителите се сблъскват с нови трудности: недостиг на работна ръка и чести засушавания. Някои от тях вече [5] модерни технологии, за да намалят разходите.\n\n[4] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Следователно",
+      "Въпреки това",
+      "Например",
+      "Тоест",
+      "Защото"
+     ],
+     "a": 1,
+     "e": "Önceki cümle ürünün değerli ve pahalı olduğunu söyler; boşluktan sonra ise üreticilerin karşılaştığı yeni zorluklar gelir. Olumlu tablodan sorunlara geçiş zıtlık ilişkisidir: Въпреки това (buna rağmen). Следователно sonuç, Например örnek, Тоест açıklama (yani) bildirir; Защото yan cümle bağlacıdır ve virgülden sonra bağımsız bir cümle başlatamaz. Bağlayıcı boşluğunda iki cümlenin işlevini adlandırın.",
+     "l": 1
+    },
+    {
+     "q": "България е един от най-големите производители на розово масло в света. Маслодайната роза се отглежда главно в долината между Стара планина и Средна гора, [1] климатът и почвите са особено подходящи. Цветовете се берат рано сутрин, [2] слънцето да изпари ценните етерични масла. За един килограм масло [3] няколко тона розов цвят, затова продуктът е изключително скъп. [4], през последните години производителите се сблъскват с нови трудности: недостиг на работна ръка и чести засушавания. Някои от тях вече [5] модерни технологии, за да намалят разходите.\n\n[5] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "отказват",
+      "избягват",
+      "забравят",
+      "въвеждат",
+      "зависят"
+     ],
+     "a": 3,
+     "e": "Cümlenin sonundaki 'за да намалят разходите' (maliyetleri düşürmek için) amacı, modern teknolojilerin benimsendiğini gösterir: въвеждат модерни технологии 'modern teknolojiler uyguluyorlar'. отказват ve зависят edatsız nesne almaz (отказвам се от, завися от); избягвам ve забравям nesne alabilir ama amaç cümlesiyle mantıksal olarak çelişir. Bu soru hem fiil yönetimini hem paragrafın mantığını ölçer.",
+     "l": 3
+    },
+    {
+     "q": "През последното десетилетие много европейски градове инвестират в инфраструктура за велосипеди. Причината е ясна: колоезденето намалява задръстванията и замърсяването [1] подобрява здравето на гражданите. В София например бяха изградени нови велоалеи, [2] свързват жилищните квартали с центъра. Експертите обаче предупреждават, че само алеите не [3]. Необходима е и промяна в нагласите на шофьорите, [4] не спазват безопасно разстояние при изпреварване. Ако общините не вземат допълнителни мерки, броят на хората, които използват велосипед, едва ли [5] значително.\n\n[1] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "въпреки че",
+      "и същевременно",
+      "освен ако",
+      "вместо да",
+      "тъй като"
+     ],
+     "a": 1,
+     "e": "Cümle bisikletin iki olumlu etkisini sıralar: trafiği ve kirliliği azaltır VE aynı zamanda sağlığı iyileştirir. Ekleme bağlacı и същевременно (ve aynı zamanda) gerekir. въпреки че zıtlık, освен ако koşul (-medikçe), вместо да 'yerine', тъй като neden bildirir; hiçbiri iki faydayı yan yana koymaz ve bazıları (вместо да) 'да' gerektirir. Ekleme ilişkisi: и, също така, освен това, същевременно.",
+     "l": 1
+    },
+    {
+     "q": "През последното десетилетие много европейски градове инвестират в инфраструктура за велосипеди. Причината е ясна: колоезденето намалява задръстванията и замърсяването [1] подобрява здравето на гражданите. В София например бяха изградени нови велоалеи, [2] свързват жилищните квартали с центъра. Експертите обаче предупреждават, че само алеите не [3]. Необходима е и промяна в нагласите на шофьорите, [4] не спазват безопасно разстояние при изпреварване. Ако общините не вземат допълнителни мерки, броят на хората, които използват велосипед, едва ли [5] значително.\n\n[2] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "която",
+      "чиито",
+      "където",
+      "кои",
+      "които"
+     ],
+     "a": 4,
+     "e": "Öncül 'велоалеи' (bisiklet yolları) çoğuldur ve ilgi cümlesinde özne görevindedir (yollar mahalleleri merkeze bağlar); bu yüzden çoğul ilgi zamiri които gerekir. която dişil tekil olup sayı uyumunu bozar; чиито iyelik bildirir ve ardından isim ister; където yer bildirir ve ilgi cümlesini öznesiz bırakır; кои soru zamiridir. İlgi zamirinin sayısını öncülden, görevini ilgi cümlesinden belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "През последното десетилетие много европейски градове инвестират в инфраструктура за велосипеди. Причината е ясна: колоезденето намалява задръстванията и замърсяването [1] подобрява здравето на гражданите. В София например бяха изградени нови велоалеи, [2] свързват жилищните квартали с центъра. Експертите обаче предупреждават, че само алеите не [3]. Необходима е и промяна в нагласите на шофьорите, [4] не спазват безопасно разстояние при изпреварване. Ако общините не вземат допълнителни мерки, броят на хората, които използват велосипед, едва ли [5] значително.\n\n[3] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "са достатъчни",
+      "е достатъчен",
+      "бяха достатъчен",
+      "достатъчността",
+      "да са достатъчни"
+     ],
+     "a": 0,
+     "e": "Özne 'алеите' (yollar) çoğuldur; 'не' olumsuzluğundan sonra çoğul yüklem gelir: само алеите не са достатъчни 'yalnızca yollar yeterli değil'. е достатъчен eril tekil, бяха достатъчен sayı uyumsuz ve zaman olarak uyumsuzdur; достатъчността isimdir; 'не да са' Bulgarcada bu yapıda kullanılmaz. Uzmanların uyarısı genel bir yargı bildirdiği için şimdiki zaman uygundur.",
+     "l": 2
+    },
+    {
+     "q": "През последното десетилетие много европейски градове инвестират в инфраструктура за велосипеди. Причината е ясна: колоезденето намалява задръстванията и замърсяването [1] подобрява здравето на гражданите. В София например бяха изградени нови велоалеи, [2] свързват жилищните квартали с центъра. Експертите обаче предупреждават, че само алеите не [3]. Необходима е и промяна в нагласите на шофьорите, [4] не спазват безопасно разстояние при изпреварване. Ако общините не вземат допълнителни мерки, броят на хората, които използват велосипед, едва ли [5] значително.\n\n[4] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "голяма част от който",
+      "голяма част, които",
+      "голяма част от които",
+      "голяма част от чийто",
+      "голяма част от кого"
+     ],
+     "a": 2,
+     "e": "Öncül 'шофьорите' (sürücüler) çoğuldur ve ilgi cümlesi bunların büyük bölümünden söz eder: 'sürücülerin, ki birçoğu ...' → голяма част от които. Edat (от) ilgi zamirinin önüne geçer ve zamir çoğul olmalıdır. който tekil, чийто iyelik zamiri, кого ise soru zamiridir; 'голяма част, които' edatı düşürdüğü için anlam ve yapı bozulur. Akademik metinlerde 'много от които, част от които' kalıpları sık görülür.",
+     "l": 3
+    },
+    {
+     "q": "През последното десетилетие много европейски градове инвестират в инфраструктура за велосипеди. Причината е ясна: колоезденето намалява задръстванията и замърсяването [1] подобрява здравето на гражданите. В София например бяха изградени нови велоалеи, [2] свързват жилищните квартали с центъра. Експертите обаче предупреждават, че само алеите не [3]. Необходима е и промяна в нагласите на шофьорите, [4] не спазват безопасно разстояние при изпреварване. Ако общините не вземат допълнителни мерки, броят на хората, които използват велосипед, едва ли [5] значително.\n\n[5] numaralı boşluğa aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "се увеличаваше",
+      "се е увеличил",
+      "увеличен",
+      "ще се увеличи",
+      "да увеличат"
+     ],
+     "a": 3,
+     "e": "Koşul cümlesi 'Ако общините не вземат ... мерки' gerçekleşmesi olası bir gelecek koşuludur; sonuç kısmı da gelecek zamanla kurulur: едва ли ще се увеличи 'pek artmayacaktır'. се увеличаваше imperfekt, се е увеличил belirsiz geçmiştir ve ayrıca öznenin cinsiyle (броят, eril) uyumlu olsa da zaman uyuşmaz; увеличен edilgen ortaç, да увеличат ise çoğul ve geçişlidir. 'едва ли' (pek sanmam) olasılık zarfıdır.",
+     "l": 3
+    },
+    {
+     "q": "Ако общината не ремонтира пътя преди зимата, ----.",
+     "o": [
+      "ремонтът приключи миналия месец",
+      "щяхме да пътуваме по-бързо",
+      "шофьорите бяха доволни",
+      "защото зимата е студена",
+      "движението по него ще стане опасно"
+     ],
+     "a": 4,
+     "e": "'ако + şimdiki biçim (не ремонтира)' gerçekleşmesi olası bir koşuldur ve sonuç kısmında ще + gelecek beklenir: yol kıştan önce onarılmazsa trafik tehlikeli hâle gelecek. 'приключи миналия месец' ve 'бяха доволни' geçmiş zaman bildirir; 'щяхме да пътуваме' gerçek dışı koşulun sonucudur; 'защото ...' ana cümle değil yan cümledir. Cümle tamamlamada önce zaman ve kip uyumunu kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "----, отборът успя да спечели шампионата.",
+     "o": [
+      "Въпреки контузиите на няколко основни играчи",
+      "Поради слабата си игра през целия сезон",
+      "Тъй като загуби всички мачове",
+      "Ако не беше участвал",
+      "Веднага щом шампионатът беше отменен"
+     ],
+     "a": 0,
+     "e": "Ana cümle olumlu bir sonuç verir: takım şampiyonluğu kazanmayı başardı. 'успя' (başardı) fiili bir engelin aşıldığını ima eder; bu yüzden ödünleme öbeği 'birkaç temel oyuncunun sakatlığına rağmen' en uygun seçenektir. Zayıf oyun ve tüm maçları kaybetme nedenleri başarıyla çelişir; 'Ако не беше участвал' gerçek dışı koşuldur ve gerçek bir olayla birleşmez; şampiyonanın iptali kazanma fikrini ortadan kaldırır.",
+     "l": 2
+    },
+    {
+     "q": "Учителката помоли учениците ----.",
+     "o": [
+      "че прочетоха разказа",
+      "които четат разказа",
+      "четейки разказа вчера",
+      "да прочетат разказа до следващия час",
+      "ще прочете разказа"
+     ],
+     "a": 3,
+     "e": "моля някого да ... 'birinden ... yapmasını rica etmek' kalıbı 'да + şimdiki biçim' ister: да прочетат 'okumalarını'. 'че прочетоха' bilgi aktaran fiillerle (казвам, съобщавам) kullanılır, моля ile değil; 'които четат' ilgi cümlesidir ve tümleç olamaz; zarf-fiilli seçenek ve 'ще прочете' (tekil, gelecek) yapıya uymaz. Fiilin ardından gelen yapıyı bilmek cümle tamamlamanın anahtarıdır.",
+     "l": 2
+    },
+    {
+     "q": "Колкото по-рано започнете да се подготвяте за изпита, ----.",
+     "o": [
+      "защото изпитът е труден",
+      "докато учебниците са скъпи",
+      "толкова по-спокойни ще бъдете в деня на изпита",
+      "но изпитът е през юни",
+      "когато дойде лятото"
+     ],
+     "a": 2,
+     "e": "'Колкото ..., толкова ...' (ne kadar ..., o kadar ...) ikili bir yapıdır; birinci kısım verilince ikinci kısım толкова ile başlamalıdır. Doğru seçenek yapıyı tamamlar ve anlamlıdır: sınava ne kadar erken hazırlanırsanız sınav günü o kadar sakin olursunuz. Diğer seçenekler neden, eşzamanlılık, zıtlık ve zaman bağlaçlarıyla başlar ve yapıyı yarım bırakır. Türkçedeki '-dıkça' yapısının karşılığıdır.",
+     "l": 1
+    },
+    {
+     "q": "Министерството обяви, че ----, учебните занятия ще бъдат временно прекъснати.",
+     "o": [
+      "въпреки че времето е отлично и пътищата са чисти",
+      "заради силния снеговалеж и затворените пътища",
+      "освен ако учениците не го желаеха",
+      "веднага щом вече бяха започнали",
+      "тъй като училищата бяха закрити завинаги"
+     ],
+     "a": 1,
+     "e": "Derslerin geçici olarak durdurulması için makul bir neden gerekir: yoğun kar yağışı ve kapanan yollar nedeniyle. 'Hava mükemmel ve yollar açık olmasına rağmen' dil bilgisi açısından doğrudur ama duyurunun mantığıyla çelişir. 'освен ако ... желаеха' zaman uyumsuzdur; 'веднага щом вече бяха започнали' anlamsızdır; okullar kalıcı olarak kapandıysa derslerin 'geçici' kesintisinden söz edilemez. Zor sorularda mantık tutarlılığını sınayın.",
+     "l": 3
+    },
+    {
+     "q": "Мечките в Рила и Пирин са важна част от планинската екосистема. ---- Учените свързват това с разширяването на ски курортите, строежа на пътища и бракониерството. За да се справят с проблема, природозащитниците предлагат създаването на защитени коридори между горите.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "През последните години обаче местообитанията им все повече се свиват.",
+      "Мечката е символ на силата в много култури.",
+      "Мечките се хранят главно с растения и плодове.",
+      "Затова ски курортите бяха забранени навсякъде.",
+      "За щастие, местообитанията им непрекъснато се разширяват."
+     ],
+     "a": 0,
+     "e": "Boşluktan sonraki cümle 'учените свързват това с ...' (bilim insanları bunu ... ile ilişkilendiriyor) diyerek önceki cümlede adı konmuş bir soruna gönderme yapar; sonraki cümle de 'проблема' der. Demek ki boşlukta bir sorun tanımlanmalıdır: ayıların yaşam alanları daralıyor. Sembol ve beslenme cümleleri konu dışıdır; kayak merkezlerinin her yerde yasaklandığı iddiası metinle çelişir; 'yaşam alanları genişliyor' sorun fikrini ortadan kaldırır.",
+     "l": 2
+    },
+    {
+     "q": "По време на пандемията много университети преминаха към онлайн обучение. Студентите оцениха гъвкавостта му и спестеното време за пътуване. ---- Затова днес много преподаватели предпочитат смесен модел, който съчетава онлайн лекции с присъствени семинари.\n\nBoş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+     "o": [
+      "Освен това можеха да учат от всяко място с интернет.",
+      "Компютрите стават все по-евтини.",
+      "Така всички университети бяха закрити завинаги.",
+      "Онлайн обучението е по-разпространено в големите университети.",
+      "От друга страна, мнозина се оплакваха от липсата на пряк контакт с преподавателите и колегите си."
+     ],
+     "a": 4,
+     "e": "Son cümle 'Затова' ile yüz yüze seminerleri de içeren karma modelin tercih edildiğini söyler; bu tercih ancak çevrim içi eğitimin bir sakıncası belirtilirse gerekçelenir. Doğru seçenek doğrudan temas eksikliğini getirir. 'Ayrıca her yerden çalışabiliyorlardı' başka bir avantajdır ve yüz yüze seminer önerisini açıklamaz; ucuzlayan bilgisayarlar konu dışı; üniversitelerin kalıcı kapanması abartılı ve metinle çelişir; son seçenek akışa katkı yapmaz.",
+     "l": 3
+    },
+    {
+     "q": "(I) Водата е основен ресурс за живота на планетата. (II) Въпреки това в много региони запасите от питейна вода намаляват. (III) Причините са климатичните промени, замърсяването и прекомерното потребление. (IV) Черно море е популярна туристическа дестинация през лятото. (V) Затова специалистите призовават за по-разумно използване на водата в бита и земеделието.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Parçanın konusu içme suyu kaynaklarının azalması ve suyun akılcı kullanılmasıdır; (I), (II), (III) ve (V) bu çizgide ilerler ve (V) 'Затова' ile (III)'e bağlanır. (IV) Karadeniz'in yaz turizmindeki yerinden söz eder; 'su' çağrışımı yüzünden ilgili görünse de içme suyu sorununa hiçbir katkı yapmaz. Bu soru tipinde çağrışım tuzağına dikkat edin: aynı alana ait ama konuyu ilerletmeyen cümle akışı bozar.",
+     "l": 1
+    },
+    {
+     "q": "(I) Българските народни танци се отличават с голямо богатство от ритми. (II) Шопската салата е сред най-популярните ястия в българската кухня. (III) Много от танците са в така наречените неравноделни размери, като 7/8 и 11/16. (IV) Това прави изпълнението им истинско предизвикателство за чуждестранните музиканти. (V) Днес фолклорни ансамбли от различни страни изучават тези ритми.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Parça Bulgar halk danslarının ritim zenginliğini (I), aksak ölçüleri (III), bunun yabancı müzisyenler için zorluğunu (IV) ve bu ritimlerin dünyada incelenmesini (V) anlatır. (II) Bulgar mutfağından, şopska salatasından söz eder; 'Bulgar halk kültürü' çağrışımı nedeniyle ilgili görünse de ritim konusuna katkı yapmaz. Ayrıca (III)'teki 'Много от танците' doğrudan (I)'e bağlanır; (II) çıkarıldığında akış kusursuz olur.",
+     "l": 2
+    },
+    {
+     "q": "(I) Четенето на хартиени книги и на екран води до различни резултати в разбирането на текста. (II) Някои изследвания показват, че при по-дълги и сложни текстове читателите разбират повече от хартия. (III) Една от причините е, че на екран хората по-често преглеждат текста бързо, вместо да го четат внимателно. (IV) Освен това хартиената книга дава по-ясна представа за структурата на текста. (V) Електронните четци, впрочем, са по-леки от повечето печатни издания.\n\nYukarıdaki parçada düşüncenin akışını bozan cümle hangisidir?",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Parçanın konusu kâğıttan ve ekrandan okumanın metni anlamaya etkisidir. (II) bulguyu, (III) bir nedenini, (IV) 'Освен това' ile ikinci bir nedeni verir. (V) e-okuyucuların daha hafif olduğunu söyler; 'elektronik okuma' sözcüğü yüzünden ilgili görünür ama ağırlık, anlama ile ilgili değildir ve 'впрочем' (bu arada) da konudan sapmanın işaretidir. Zor sorularda anahtar sözcük tekrarına değil, cümlenin ana fikre katkısına bakın.",
+     "l": 3
+    },
+    {
+     "q": "„Не е сигурно дали общинският съвет ще одобри проекта.“ cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Общинският съвет със сигурност ще отхвърли проекта.",
+      "Възможно е общинският съвет да не одобри проекта.",
+      "Проектът вече е одобрен от общинския съвет.",
+      "Общинският съвет не знае за съществуването на проекта.",
+      "Сигурно е, че проектът скоро ще бъде одобрен."
+     ],
+     "a": 1,
+     "e": "Asıl cümle bir belirsizlik bildirir: belediye meclisinin projeyi onaylayıp onaylamayacağı kesin değil. Doğru seçenek aynı olasılığı 'Възможно е ... да не' ile verir. 'със сигурност ще отхвърли' belirsizliği kesinliğe çevirir; 'вече е одобрен' olayı tamamlanmış gösterir; meclisin projeyi bilmediği bilgisi eklenmiştir; son seçenek olumsuz olasılığı tamamen kaldırır. Anlamca en yakın cümle sorusunda kesinlik derecesi belirleyicidir.",
+     "l": 1
+    },
+    {
+     "q": "„Едва след като прочете договора внимателно, той го подписа.“ cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Той подписа договора, без да го прочете.",
+      "Той прочете договора, след като го подписа.",
+      "Той отказа да подпише договора, защото го прочете.",
+      "Той подписа договора чак след като го прочете внимателно.",
+      "Той прочете договора набързо и веднага го подписа."
+     ],
+     "a": 3,
+     "e": "'Едва след като' (ancak ...-dikten sonra) iki olayın sırasını ve vurguyu belirtir: önce dikkatle okudu, ancak ondan sonra imzaladı. Doğru seçenek aynı anlamı 'чак след като' ile verir; 'чак' ve 'едва' bu yapıda eş anlamlıdır. 'без да го прочете' okumayı yok sayar; üçüncü seçenek sırayı tersine çevirir; imzalamayı reddetme bilgisi anlamı değiştirir; 'набързо' (aceleyle) 'внимателно' ile çelişir.",
+     "l": 2
+    },
+    {
+     "q": "„Ако лекарите не бяха реагирали бързо, пациентът нямаше да оцелее.“ cümlesine anlamca en yakın cümle aşağıdakilerden hangisidir?",
+     "o": [
+      "Пациентът не оцеля, въпреки че лекарите реагираха бързо.",
+      "Лекарите не реагираха и пациентът почина.",
+      "Пациентът оцеля благодарение на бързата реакция на лекарите.",
+      "Пациентът реагира бързо и помогна на лекарите.",
+      "Лекарите ще реагират бързо, ако състоянието на пациента се влоши."
+     ],
+     "a": 2,
+     "e": "Geçmişe dönük gerçek dışı koşul, gerçekte olanın tersini anlatır: doktorlar hızlı müdahale etti ve hasta hayatta kaldı. Doğru seçenek bu gerçeği 'благодарение на' (sayesinde) ile ifade eder. İkinci ve üçüncü seçenekler gerçekleşmemiş olanı gerçekmiş gibi sunar; dördüncü seçenek özneleri karıştırır; sonuncusu geleceğe ait bir koşuldur. Kural: 'ако не бяха ..., нямаше да ...' = aslında yaptılar ve kötü sonuç olmadı.",
+     "l": 3
+    },
+    {
+     "q": "— Здравей, Мария! Ще дойдеш ли на концерта довечера?\n— ----\n— Жалко! Тогава после ще ти разкажа как е минал.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Да, разбира се, ще бъда там в седем.",
+      "Концертът беше страхотен.",
+      "За съжаление не мога, утре сутринта имам изпит.",
+      "Кой ще свири?",
+      "Благодаря, че ми разказа."
+     ],
+     "a": 2,
+     "e": "Boşluktan sonraki 'Жалко!' (Yazık!) ve 'sonra sana nasıl geçtiğini anlatırım' cevabı, Maria'nın konsere gelemeyeceğini gösterir. Doğru seçenek bir ret ve gerekçe içerir. 'Evet, yedide orada olacağım' yazık tepkisiyle çelişir; 'konser harikaydı' zaman hatası yapar; 'Kim çalacak?' soruya soruyla cevap verir ve 'Жалко' ile uyuşmaz; anlattığı için teşekkür ise sırayı bozar. Boşluktan sonraki repliği mutlaka okuyun.",
+     "l": 1
+    },
+    {
+     "q": "— Прочетох, че фирмата ви ще открие нов завод в Пловдив.\n— ----\n— Значи решението още не е окончателно?\n— Точно така, ще знаем повече следващия месец.\n\nDiyalogda boş bırakılan yere hangisi getirilmelidir?",
+     "o": [
+      "Да, откриването беше миналата седмица.",
+      "Не, никога не планираме да се разширяваме.",
+      "Пловдив е вторият по големина град в България.",
+      "Заводът беше затворен преди две години.",
+      "Обмисляме го, но всичко зависи от одобрението на финансирането."
+     ],
+     "a": 4,
+     "e": "Sonraki replik 'Yani karar henüz kesin değil mi?' diye sorar; boşluktaki cevap bir belirsizlik bildirmelidir. Doğru seçenek 'düşünüyoruz ama her şey finansmanın onayına bağlı' der. Açılışın geçen hafta yapıldığını söylemek kesinlik bildirir; 'asla genişlemeyi planlamıyoruz' kesin bir rettir; Plovdiv hakkında genel bilgi konuşmayı ilerletmez; fabrikanın kapandığı bilgisi soruyla ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Читалищата са характерна българска институция, която възниква в средата на XIX век. По онова време те играят ключова роля за развитието на образованието и националното самосъзнание: в тях се събират книги, организират се лекции и театрални представления. Днес в страната има хиляди читалища, но положението им е много различно. В големите градове някои от тях се превръщат в активни културни центрове с курсове по езици, танци и компютърна грамотност. В много малки селища обаче читалищата едва оцеляват, тъй като населението намалява, а финансирането е недостатъчно. Въпреки това местните жители често ги възприемат като последното място, където селото все още се събира заедно. Според някои експерти бъдещето на читалищата зависи от способността им да привличат млади хора.\n\nТекстът основно ----.",
+     "o": [
+      "представя историята и днешното положение на читалищата",
+      "сравнява българските и чуждестранните библиотеки",
+      "критикува младите хора, че не четат книги",
+      "описва как се строи сграда на читалище",
+      "доказва, че читалищата вече не съществуват"
+     ],
+     "a": 0,
+     "e": "Metin çitalişteleri XIX. yüzyıldaki doğuşları ve rolleri, bugün büyük şehirlerdeki ve küçük yerleşimlerdeki farklı durumları ve gelecekleri açısından ele alır; yani tarihlerini ve bugünkü durumlarını sunar. Yabancı kütüphanelerle karşılaştırma yapılmaz; gençler eleştirilmez, tersine geleceğin onları çekmeye bağlı olduğu söylenir; bina yapımından söz edilmez; binlerce çitalişte olduğu belirtildiği için son seçenek metinle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "Читалищата са характерна българска институция, която възниква в средата на XIX век. По онова време те играят ключова роля за развитието на образованието и националното самосъзнание: в тях се събират книги, организират се лекции и театрални представления. Днес в страната има хиляди читалища, но положението им е много различно. В големите градове някои от тях се превръщат в активни културни центрове с курсове по езици, танци и компютърна грамотност. В много малки селища обаче читалищата едва оцеляват, тъй като населението намалява, а финансирането е недостатъчно. Въпреки това местните жители често ги възприемат като последното място, където селото все още се събира заедно. Според някои експерти бъдещето на читалищата зависи от способността им да привличат млади хора.\n\nСпоред текста през XIX век читалищата ----.",
+     "o": [
+      "са предимно спортни клубове",
+      "се финансират изцяло от чужди държави",
+      "са забранени от властите",
+      "допринасят за образованието и националното самосъзнание",
+      "предлагат курсове по компютърна грамотност"
+     ],
+     "a": 3,
+     "e": "İkinci cümle açıkça söyler: o dönemde çitalişteler eğitimin ve ulusal bilincin gelişiminde kilit rol oynar. Doğru seçenek 'играят ключова роля за' ifadesini 'допринасят за' ile yeniden ifade eder. Spor kulübü, yabancı finansman ve yasaklanma metinde yoktur. Bilgisayar okuryazarlığı kursları bugünkü büyük şehir çitaliştelerine aittir; bu seçenek zamanı karıştıranlar için kurulmuş bir tuzaktır.",
+     "l": 2
+    },
+    {
+     "q": "Читалищата са характерна българска институция, която възниква в средата на XIX век. По онова време те играят ключова роля за развитието на образованието и националното самосъзнание: в тях се събират книги, организират се лекции и театрални представления. Днес в страната има хиляди читалища, но положението им е много различно. В големите градове някои от тях се превръщат в активни културни центрове с курсове по езици, танци и компютърна грамотност. В много малки селища обаче читалищата едва оцеляват, тъй като населението намалява, а финансирането е недостатъчно. Въпреки това местните жители често ги възприемат като последното място, където селото все още се събира заедно. Според някои експерти бъдещето на читалищата зависи от способността им да привличат млади хора.\n\nЗащо много читалища в малките селища едва оцеляват?",
+     "o": [
+      "Защото младите хора ги посещават прекалено често.",
+      "Защото населението намалява, а средствата не стигат.",
+      "Защото в тях вече няма никакви книги.",
+      "Защото са превърнати в големи културни центрове.",
+      "Защото местните жители не ги харесват."
+     ],
+     "a": 1,
+     "e": "Metin nedeni 'тъй като' ile verir: nüfus azalıyor ve finansman yetersiz. Doğru seçenek 'финансирането е недостатъчно' ifadesini 'средствата не стигат' ile yeniden ifade eder. Gençlerin çok sık gelmesi metinle çelişir; kitapların kalmadığı bilgisi yoktur; büyük kültür merkezine dönüşme büyük şehirlere özgüdür; yerel halk ise çitalişteleri köyün son buluşma yeri olarak görür, yani sever.",
+     "l": 2
+    },
+    {
+     "q": "Читалищата са характерна българска институция, която възниква в средата на XIX век. По онова време те играят ключова роля за развитието на образованието и националното самосъзнание: в тях се събират книги, организират се лекции и театрални представления. Днес в страната има хиляди читалища, но положението им е много различно. В големите градове някои от тях се превръщат в активни културни центрове с курсове по езици, танци и компютърна грамотност. В много малки селища обаче читалищата едва оцеляват, тъй като населението намалява, а финансирането е недостатъчно. Въпреки това местните жители често ги възприемат като последното място, където селото все още се събира заедно. Според някои експерти бъдещето на читалищата зависи от способността им да привличат млади хора.\n\nОт текста може да се заключи, че ----.",
+     "o": [
+      "всички читалища днес са в добро финансово състояние",
+      "читалищата в големите градове са закрити",
+      "експертите смятат, че младите хора не са важни за читалищата",
+      "за жителите на малките села читалището има важна социална роля",
+      "читалищата са създадени през XX век"
+     ],
+     "a": 3,
+     "e": "Metin, küçük köylerde çitaliştenin 'köyün hâlâ bir araya geldiği son yer' olarak algılandığını söyler; buradan bu kurumun köylüler için önemli bir toplumsal işlevi olduğu sonucu çıkar. Bütün çitaliştelerin mali durumunun iyi olduğu iddiası 'финансирането е недостатъчно' ile, büyük şehirlerdekilerin kapandığı iddiası 'активни културни центрове' ile çelişir; uzmanlar gençleri önemli görür; kuruluş XIX. yüzyıldır.",
+     "l": 3
+    },
+    {
+     "q": "Дълго време сънят се смяташе за пасивно състояние, в което мозъкът просто „почива“. Съвременните изследвания обаче показват, че по време на сън протичат активни процеси, свързани с паметта. Информацията, придобита през деня, се преработва и част от нея се затвърждава в дългосрочната памет. В експерименти участници, които спят, след като са научили списък с думи, обикновено си спомнят повече думи от онези, които са останали будни. Някои учени предупреждават, че ефектът зависи от вида на информацията и не бива да се преувеличава. Все пак повечето специалисти са единодушни, че хроничното недоспиване вреди на ученето, особено при подрастващите.\n\nСпоред текста в миналото сънят се е смятал за ----.",
+     "o": [
+      "състояние, в което мозъкът е пасивен",
+      "най-важния фактор за ученето",
+      "причина за загубата на памет",
+      "активен процес на запаметяване",
+      "явление, характерно само за децата"
+     ],
+     "a": 0,
+     "e": "İlk cümle eski görüşü verir: uyku, beynin yalnızca 'dinlendiği' pasif bir durum olarak görülürdü. 'Aktif ezberleme süreci' bugünkü araştırmaların görüşüdür ve eski görüşün tersidir; zaman kaymasıyla kurulmuş bir tuzaktır. Öğrenmenin en önemli etkeni, bellek kaybının nedeni ve yalnızca çocuklara özgü olma bilgileri metinde yer almaz. Ayrıntı sorularında 'в миналото', 'дълго време' gibi zaman işaretlerini eşleştirin.",
+     "l": 1
+    },
+    {
+     "q": "Дълго време сънят се смяташе за пасивно състояние, в което мозъкът просто „почива“. Съвременните изследвания обаче показват, че по време на сън протичат активни процеси, свързани с паметта. Информацията, придобита през деня, се преработва и част от нея се затвърждава в дългосрочната памет. В експерименти участници, които спят, след като са научили списък с думи, обикновено си спомнят повече думи от онези, които са останали будни. Някои учени предупреждават, че ефектът зависи от вида на информацията и не бива да се преувеличава. Все пак повечето специалисти са единодушни, че хроничното недоспиване вреди на ученето, особено при подрастващите.\n\nКакво показват експериментите със списъци с думи?",
+     "o": [
+      "Будните участници запомнят повече думи.",
+      "Сънят не влияе на запомнянето на думи.",
+      "Участниците забравят всички думи след сън.",
+      "Думите се запомнят само сутрин.",
+      "Участниците, които са спали, обикновено си спомнят повече думи."
+     ],
+     "a": 4,
+     "e": "Metin, kelime listesini öğrendikten sonra uyuyan katılımcıların uyanık kalanlardan genellikle daha fazla kelime hatırladığını söyler. Doğru seçenek 'обикновено' (genellikle) kayıtlamasını da korur. Uyanıkların daha çok hatırladığı iddiası karşılaştırmayı tersine çevirir; uykunun etkisiz olduğu ve her şeyin unutulduğu iddiaları metinle çelişir; sabah bilgisi metinde yoktur. Karşılaştırma sorularında kimin 'daha çok' olduğunu dikkatle eşleştirin.",
+     "l": 2
+    },
+    {
+     "q": "Дълго време сънят се смяташе за пасивно състояние, в което мозъкът просто „почива“. Съвременните изследвания обаче показват, че по време на сън протичат активни процеси, свързани с паметта. Информацията, придобита през деня, се преработва и част от нея се затвърждава в дългосрочната памет. В експерименти участници, които спят, след като са научили списък с думи, обикновено си спомнят повече думи от онези, които са останали будни. Някои учени предупреждават, че ефектът зависи от вида на информацията и не бива да се преувеличава. Все пак повечето специалисти са единодушни, че хроничното недоспиване вреди на ученето, особено при подрастващите.\n\nПозицията на учените, които „предупреждават“, е, че ----.",
+     "o": [
+      "сънят изобщо не е свързан с паметта",
+      "хората трябва да спят по-малко",
+      "ефектът на съня върху паметта може да бъде преувеличен",
+      "всички видове информация се запомнят еднакво",
+      "експериментите са напълно погрешни"
+     ],
+     "a": 2,
+     "e": "Uyaran bilim insanları etkinin bilginin türüne bağlı olduğunu ve abartılmaması gerektiğini söyler; yani uyku-bellek ilişkisini reddetmezler, büyüklüğü konusunda temkinlidirler. 'Hiç ilişkisi yok' ve 'deneyler tamamen yanlış' aşırı uç yorumlardır; daha az uyuma önerisi metinle çelişir; 'her tür bilgi eşit hatırlanır' iddiası, etkinin bilgi türüne bağlı olduğu söylemine terstir. Temkinli tutumu reddedici tutumla karıştırmayın.",
+     "l": 3
+    },
+    {
+     "q": "Дълго време сънят се смяташе за пасивно състояние, в което мозъкът просто „почива“. Съвременните изследвания обаче показват, че по време на сън протичат активни процеси, свързани с паметта. Информацията, придобита през деня, се преработва и част от нея се затвърждава в дългосрочната памет. В експерименти участници, които спят, след като са научили списък с думи, обикновено си спомнят повече думи от онези, които са останали будни. Някои учени предупреждават, че ефектът зависи от вида на информацията и не бива да се преувеличава. Все пак повечето специалисти са единодушни, че хроничното недоспиване вреди на ученето, особено при подрастващите.\n\nС кое от следните твърдения авторът би се съгласил?",
+     "o": [
+      "Мозъкът напълно спира да работи по време на сън.",
+      "Недоспиването е особено вредно за ученето при младите хора.",
+      "Будуването през нощта подобрява паметта.",
+      "Всички учени отричат ролята на съня за паметта.",
+      "Сънят е полезен само за физическото здраве."
+     ],
+     "a": 1,
+     "e": "Son cümle, uzmanların çoğunun kronik uykusuzluğun öğrenmeye zarar verdiği konusunda hemfikir olduğunu, özellikle ergenlerde bu etkinin belirgin olduğunu söyler; yazar bu sonucu 'Все пак' ile benimser. Beynin uykuda tamamen durduğu fikri metnin çürüttüğü eski görüştür; gece uyanık kalmanın belleği iyileştirdiği iddiası deneylerle çelişir; 'tüm bilim insanları reddediyor' ve 'yalnızca fiziksel sağlık' aşırı genellemelerdir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

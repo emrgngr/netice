@@ -1,0 +1,1070 @@
+{
+ "id": "u_yds_ko",
+ "name": "YDS Korece II",
+ "color": "0xFF5B21B6",
+ "topics": [
+  {
+   "id": "uyko_munbeop",
+   "title": "İleri dil bilgisi ve kelime: bağlama ekleri, saygı dili, edilgen/ettirgen, dolaylı anlatım, akademik kelimeler",
+   "minutes": 8,
+   "summary": [
+    [
+     "YDS'de dil bilgisi ve kelime",
+     "YDS Korece kitapçığında ilk bölüm boşluk doldurmaya dayanır: bir kelime, ek ya da kalıp boşluğa yerleştirilir. Temel ekler (은/는, 이/가, 에/에서) artık yeterli değildir; B2–C1 düzeyindeki bağlama ekleri, dolaylı anlatım, edilgen-ettirgen ve gazete-akademi dilinin kelimeleri belirleyicidir. Her soruda önce boşluğun iki yanındaki anlam ilişkisini (sebep, zıtlık, koşul, amaç) adlandırın."
+    ],
+    [
+     "İleri bağlama ekleri",
+     "Sebep: -느라고 (eylem yüzünden başka şeyi yapamama, özne aynı), -는 바람에 (beklenmedik, olumsuz sebep), -(으)ㄴ/는 탓에 (suçlama), -(으)ㄴ/는 덕분에 (olumlu sebep). Zıtlık ve taviz: -(으)ㄴ/는데도, -더라도, 아무리 -아/어도. Zaman: -자마자, -다가, -고서야. Derece: -(으)ㄹ수록, -(으)ㄹ 뿐만 아니라, -기는커녕."
+    ],
+    [
+     "Dolaylı anlatım (간접 인용)",
+     "Düz cümle: -는다고/ㄴ다고/다고 하다 (fiil), -다고 (sıfat), -(이)라고 (isim). Soru: -(느)냐고 묻다. Emir: -(으)라고 하다. Öneri: -자고 하다. 'Bana ver' anlamındaki istek -아/어 달라고 하다 ile aktarılır. Kısaltılmış biçimler (-대요, -냬요, -래요, -재요) konuşma dilinde sık görülür."
+    ],
+    [
+     "Edilgen (피동) ve ettirgen (사동)",
+     "Edilgen ekleri -이-, -히-, -리-, -기- (보이다, 잡히다, 열리다, 안기다) ve -아/어지다, -되다 yapılarıyla kurulur. Ettirgen ekleri -이-, -히-, -리-, -기-, -우-, -구-, -추- (먹이다, 입히다, 알리다, 웃기다, 깨우다) ile ya da -게 하다/시키다 ile kurulur. Aynı ek iki işlevde de görülebildiği için nesne ve öznenin kim olduğuna bakın."
+    ],
+    [
+     "Saygı dili (높임법)",
+     "Özneye saygı -(으)시- ve 께서, nesneye/alıcıya saygı 께 ve özel fiillerle (드리다, 뵙다, 여쭙다, 모시다) gösterilir. Konuşan kendini yükseltmez: 'Ben ... verdim' cümlesinde -시- kullanılmaz. Özel saygı sözcükleri: 진지, 연세, 댁, 성함, 생신, 말씀, 주무시다, 드시다, 계시다."
+    ],
+    [
+     "Kip ve kalıp anlatımlar",
+     "-기 마련이다 (doğası gereği olur), -기 십상이다 (kötü sonuç kolayca olur), -(으)ㄹ 뻔하다 (az kalsın), -(으)ㄹ 리가 없다 (olması imkânsız), -는 셈이다 (sayılır), -게 되다 (dış etkenle sonuçlanma), -기로 하다 (karar), -곤 하다 (alışkanlık), -(으)ㄴ 채로 (hâli bozulmadan)."
+    ],
+    [
+     "Akademik ve gazete kelimeleri",
+     "Çince kökenli (한자어) kelimeler YDS'nin bel kemiğidir: 증가/감소, 확대/축소, 상승/하락, 극복하다, 제시하다, 분석하다, 영향을 미치다, 대책을 마련하다, 반대에 부딪히다. Kökü bilinen hece (增 증 'artış', 減 감 'azalma') bilinmeyen kelimeyi çözmeyi kolaylaştırır."
+    ],
+    [
+     "Bağlaç zarfları",
+     "Paragraf ve cümle tamamlamada şu zarflar ilişkiyi açık eder: 그러나·하지만 (zıtlık), 반면에 (karşıtlık), 따라서·그러므로 (sonuç), 게다가·또한 (ekleme), 즉 (yani), 예를 들어 (örnek), 한편 (öte yandan, konu değişimi), 오히려 (aksine)."
+    ],
+    [
+     "Türk öğrencinin tipik hataları",
+     "-느라고'yu sıfatla kullanmak (배가 고프느라고 ×), -기 십상이다'yı olumlu sonuçla kurmak, kendine saygı eki eklemek (제가 주셨다 ×), edilgen ile -아/어 있다'yı birleştirirken etken kökü kullanmak (놓아 있다 × → 놓여 있다), dolaylı anlatımda isimden sonra -다고 yazmak (사장이다고 × → 사장이라고)."
+    ]
+   ],
+   "mustKnow": [
+    "-느라고: yalnız fiille, iki yan cümlede özne aynı, sonuç genellikle olumsuz; emir/öneri ile bitmez.",
+    "-는 바람에: beklenmedik, çoğunlukla olumsuz sonuç doğuran sebep; geçmiş zamanla biter.",
+    "-(으)ㄹ수록: 'ne kadar ... o kadar'; çoğu zaman -(으)면 -(으)ㄹ수록 biçiminde pekiştirilir.",
+    "Dolaylı anlatım: -다고 (düz), -냐고 (soru), -라고 (emir), -자고 (öneri), -(이)라고 (isim yüklem).",
+    "Edilgen ekleri -이/히/리/기-; ettirgen ekleri bunlara ek olarak -우/구/추-; -게 하다 genel ettirgendir.",
+    "Edilgen + -아/어 있다 sonuç durumunu bildirir: 놓여 있다, 열려 있다, 걸려 있다, 쓰여 있다.",
+    "Konuşan kendine saygı eki (-시-) kullanmaz; alıcıya saygı 께 + 드리다 ile verilir.",
+    "-기 마련이다 doğal sonuç, -기 십상이다 kolay olumsuz sonuç, -(으)ㄹ 뻔하다 'az kalsın' anlamı taşır.",
+    "-기는커녕 'şöyle dursun, tersine'; -(으)ㄹ 뿐만 아니라 'yalnız ... değil, aynı zamanda'.",
+    "-에 따르면 kaynak bildirir ('…ya göre'); -에 따라 değişime eşlik eder ('…a bağlı olarak'); -에 비해 karşılaştırır."
+   ],
+   "haps": [
+    {
+     "f": "-느라고 ile -는 바람에 farkı?",
+     "b": "-느라고: öznenin bilinçli eylemi başka işi engeller (숙제하느라고 못 잤다). -는 바람에: beklenmedik olay (버스가 고장 나는 바람에 늦었다).",
+     "hot": true
+    },
+    {
+     "f": "Dolaylı anlatımın dört kalıbı",
+     "b": "간다고 했다 (düz) · 가냐고 물었다 (soru) · 가라고 했다 (emir) · 가자고 했다 (öneri); isim: 학생이라고",
+     "hot": true
+    },
+    {
+     "f": "놓다 / 열다 / 걸다 → sonuç durumu",
+     "b": "놓여 있다 · 열려 있다 · 걸려 있다 (edilgen kök + -아/어 있다)"
+    },
+    {
+     "f": "먹다, 입다, 알다, 웃다, 깨다 → ettirgen",
+     "b": "먹이다 · 입히다 · 알리다 · 웃기다 · 깨우다"
+    },
+    {
+     "f": "-기 마련이다 vs -기 십상이다",
+     "b": "마련: kaçınılmaz doğal sonuç (노력하면 성공하기 마련이다). 십상: kötü sonucun kolay gelmesi (서두르면 실수하기 십상이다)."
+    },
+    {
+     "f": "에 따르면 / 에 따라 / 에 비해",
+     "b": "…ya göre (kaynak) / …a bağlı olarak (değişim) / …a kıyasla"
+    }
+   ],
+   "questions": [
+    {
+     "q": "이 문제는 너무 어려워서 아무리 생각___ 답을 모르겠다.",
+     "o": [
+      "하니까",
+      "하면",
+      "해서",
+      "해도",
+      "하려고"
+     ],
+     "a": 3,
+     "e": "'아무리' zarfı kendisinden sonra mutlaka taviz bildiren -아/어도 ekini çağırır: 'ne kadar düşünsem de'. -(으)면 koşul, -아/어서 ve -(으)니까 sebep, -(으)려고 amaç bildirir; hiçbiri 아무리 ile kalıp oluşturmaz ve 'cevabı bilemiyorum' sonucuyla mantıklı bağ kurmaz. Sınavda 아무리 gördüğünüz anda -아/어도 ya da -더라도 arayın.",
+     "l": 1
+    },
+    {
+     "q": "아침에 늦게 일어나는 ___ 버스를 놓쳤다.",
+     "o": [
+      "김에",
+      "바람에",
+      "덕분에",
+      "대신에",
+      "동안에"
+     ],
+     "a": 1,
+     "e": "-는 바람에 beklenmedik ve çoğunlukla istenmeyen bir sebebi bildirir: 'geç kalkınca (o yüzden) otobüsü kaçırdım'. 덕분에 olumlu sonuçlar için kullanılır ('sayesinde'), otobüsü kaçırmak olumlu değildir. 김에 'fırsat bu fırsat', 대신에 'yerine', 동안에 'süresince' anlamındadır. Sonucun olumsuz olması 바람에'i işaret eder.",
+     "l": 1
+    },
+    {
+     "q": "할머니께서는 지금 안방에서 ___.",
+     "o": [
+      "주무시고 계신다",
+      "자요",
+      "자고 있다",
+      "잠을 잔다",
+      "자고 싶다"
+     ],
+     "a": 0,
+     "e": "Özne 할머니께서 biçimindedir; 께서 saygı gösterilen bir özneyi işaret eder ve yüklemin de saygı biçiminde olmasını ister. 자다 fiilinin özel saygı karşılığı 주무시다, 있다'nın süreklilik yapısındaki saygı karşılığı 계시다'dır. Diğer seçeneklerin hepsi saygı bildirmeyen düz biçimlerdir; 'uyumak istiyor' ise anlamı da değiştirir. Özne ile yüklem arasında saygı uyumu YDS'nin klasik sorusudur.",
+     "l": 1
+    },
+    {
+     "q": "외국어는 연습을 많이 ___수록 실력이 빨리 는다.",
+     "o": [
+      "할",
+      "하기",
+      "한",
+      "하던",
+      "하는"
+     ],
+     "a": 0,
+     "e": "'Ne kadar çok ... o kadar' anlamı -(으)ㄹ수록 ekiyle kurulur ve ek fiil köküne -ㄹ biçiminde bağlanır: 할수록. -는, -(으)ㄴ, -던 sıfat-fiil ekleridir ve 수록 ile birleşmez; -기 ise adlaştırma ekidir. Cümlenin ikinci yarısındaki 'beceri hızla artar' ifadesi orantılı artışı gösterdiğinden doğru kalıp 할수록'tur.",
+     "l": 1
+    },
+    {
+     "q": "친구가 내일은 시간이 ___고 해서 약속을 다음 주로 미뤘다.",
+     "o": [
+      "없어",
+      "없냐",
+      "없으라",
+      "없자",
+      "없다"
+     ],
+     "a": 4,
+     "e": "Arkadaşın söylediği düz bir bildirim ('yarın vaktim yok') aktarılıyor; düz cümle dolaylı anlatımda -다고 하다 ile kurulur ve 없다 kökü doğrudan 없다고 olur. -냐고 soruyu, -자고 öneriyi, -(으)라고 emri aktarır; -어고 biçimi yoktur. Önce aktarılan cümlenin türünü (bildirme, soru, emir, öneri) belirleyin, ek kendiliğinden ortaya çıkar.",
+     "l": 1
+    },
+    {
+     "q": "갑자기 세게 분 바람 때문에 창문이 ___.",
+     "o": [
+      "열혔다",
+      "열렸다",
+      "열기었다",
+      "열게 했다",
+      "열었다"
+     ],
+     "a": 1,
+     "e": "Pencere kendi kendine değil, rüzgârın etkisiyle açılmıştır; özne 창문이 olduğu için edilgen biçim gerekir. 열다 fiilinin edilgeni -리- ekiyle 열리다 olur. 열었다 etken 'açtı' anlamındadır ve nesne ister; 열혔다 ve 열기었다 diye biçim yoktur; 열게 했다 ise ettirgen 'açtırdı' demektir. Edilgen eki fiile göre değişir (-이/히/리/기-), bu yüzden sık fiillerin edilgenini ezberleyin.",
+     "l": 1
+    },
+    {
+     "q": "어머니가 아픈 아이에게 약을 ___.",
+     "o": [
+      "먹게 됐다",
+      "먹어졌다",
+      "먹였다",
+      "먹었다",
+      "먹혔다"
+     ],
+     "a": 2,
+     "e": "Anne ilacı kendisi içmiyor, çocuğa içiriyor: ettirgen anlam. 먹다 fiilinin ettirgeni 먹이다'dır (먹였다 'yedirdi/içirdi'). 먹혔다 edilgendir ('yenildi'), 먹었다 kişinin kendisinin yediğini, 먹어졌다 'yenilebildi' gibi kendiliğinden oluşu, 먹게 됐다 ise 'yer hâle geldi' anlamını verir. Cümlede 'kime' (에게) ve 'neyi' (을) birlikte varsa ettirgen düşünün.",
+     "l": 1
+    },
+    {
+     "q": "다음 중 '증가하다'와 의미가 가장 가까운 것은?",
+     "o": [
+      "사라지다",
+      "줄어들다",
+      "유지하다",
+      "늘어나다",
+      "감소하다"
+     ],
+     "a": 3,
+     "e": "증가(增加) 'artış' demektir; 增 (증) hecesi artmayı, 加 (가) eklemeyi bildirir. Öz Korece karşılığı 늘어나다'dır. 줄어들다 ve 감소하다 tam tersine 'azalmak', 유지하다 'korumak/sürdürmek', 사라지다 'ortadan kalkmak' anlamındadır. YDS'de Çince kökenli bir kelimenin öz Korece eş anlamlısını bulmak sık sorulur; 증/감, 상/하 gibi hece çiftlerini öğrenin.",
+     "l": 1
+    },
+    {
+     "q": "집에 도착하___ 비가 쏟아지기 시작했다.",
+     "o": [
+      "느라고",
+      "더라도",
+      "자마자",
+      "도록",
+      "거든"
+     ],
+     "a": 2,
+     "e": "-자마자 'yapar yapmaz' anlamıyla iki eylemin hemen ardışık olduğunu bildirir: eve varır varmaz yağmur başladı. -도록 amaç/derece, -느라고 engelleyici sebep, -더라도 taviz ('olsa bile'), -거든 koşul ya da gerekçe bildirir ve geçmiş anlatımda zaman sırası kurmaz. Cümlede iki olayın zamanca bitişik olduğu sezgisi -자마자'yı seçtirir.",
+     "l": 1
+    },
+    {
+     "q": "선생님은 지각한 학생에게 교실을 청소___.",
+     "o": [
+      "해졌다",
+      "되었다",
+      "받았다",
+      "하게 했다",
+      "당했다"
+     ],
+     "a": 3,
+     "e": "Öğretmen temizliği kendisi yapmıyor, öğrenciye yaptırıyor; bu genel ettirgen yapı -게 하다 ile kurulur (청소하게 했다 'temizlettirdi'). 청소되었다 edilgen 'temizlendi', 청소받았다 ve 청소당했다 'temizlik alındı/maruz kaldı' gibi anlamsız ifadelerdir, 청소해졌다 ise kendiliğinden temizlendi anlamı verir. Kişiye (에게) bir iş yaptırılıyorsa -게 하다 ya da -시키다 arayın.",
+     "l": 1
+    },
+    {
+     "q": "올해 자동차 수출은 작년___ 10% 정도 증가했다.",
+     "o": [
+      "에 따라",
+      "에 대해",
+      "에 비해",
+      "에 의해",
+      "에 관해"
+     ],
+     "a": 2,
+     "e": "Bir yılın ihracatı öteki yılla karşılaştırılıyor: '…a kıyasla' anlamı -에 비해 ile verilir. -에 의해 edilgen cümlede eylemi yapanı ('tarafından'), -에 대해 ve -에 관해 konuyu ('hakkında'), -에 따라 değişimi ('…a bağlı olarak') bildirir. Rakam ve 증가/감소 gördüğünüz cümlelerde karşılaştırma kalıbı (에 비해, 보다) sık sorulur.",
+     "l": 1
+    },
+    {
+     "q": "정부는 미세먼지를 줄이기 ___ 새로운 대책을 발표했다.",
+     "o": [
+      "위해",
+      "덕분에",
+      "대신",
+      "탓에",
+      "때문에"
+     ],
+     "a": 0,
+     "e": "Hükümetin yeni önlemleri açıklamasının amacı ince tozu azaltmaktır: -기 위해(서) 'için, amacıyla' anlamını verir. -기 때문에 sebep bildirir ve 'azalttığı için açıkladı' gibi mantıksız bir anlam doğurur. 덕분에 ve 탓에 sebep ekidir ve -기 ile değil -(으)ㄴ/는 ile bağlanır; 대신 'yerine' demektir. Amaç–sebep karışıklığı YDS'nin en sık çeldiricisidir.",
+     "l": 2
+    },
+    {
+     "q": "최근 연구 결과에 ___ 하루 7시간 이상 자는 사람이 더 오래 산다고 한다.",
+     "o": [
+      "의하면서",
+      "관하면",
+      "비하면",
+      "대하면",
+      "따르면"
+     ],
+     "a": 4,
+     "e": "Bilginin kaynağı (araştırma sonucu) belirtiliyor ve cümle -다고 한다 ile aktarımla bitiyor; bu ikili -에 따르면 'e göre' kalıbını gerektirir. 대하다 ve 관하다 'hakkında' anlamındadır, -면 ile kaynak bildirmez; 비하면 karşılaştırma yapar; 의하면서 diye bir kalıp yoktur (doğrusu 의하면 olurdu). Cümle sonundaki -다고 한다 kaynak kalıbının en güçlü ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "동생은 시험 공부를 하___ 친구 생일 파티에 가지 못했다.",
+     "o": [
+      "느라고",
+      "자마자",
+      "더라도",
+      "거든",
+      "도록"
+     ],
+     "a": 0,
+     "e": "Özne aynı kişidir (동생) ve bilinçli bir eylem (sınava çalışmak) başka bir şeyi yapmayı engellemiştir; bu tam olarak -느라고'nun işlevidir ve genellikle 못 ile biten olumsuz sonuç cümlesiyle kullanılır. -도록 amaç, -자마자 ardışıklık, -거든 koşul, -더라도 taviz bildirir. 'X yüzünden Y'yi yapamadı' yapısı ve aynı özne gördüğünüzde -느라고'yu düşünün.",
+     "l": 2
+    },
+    {
+     "q": "아무리 바쁘___ 아침 식사는 거르지 않는 것이 좋다.",
+     "o": [
+      "므로",
+      "고서",
+      "더라도",
+      "니까",
+      "어서"
+     ],
+     "a": 2,
+     "e": "아무리 zarfı taviz kalıbı ister: -더라도 ya da -아/어도. 'Ne kadar meşgul olursanız olun kahvaltıyı atlamayın' anlamı -더라도 ile tam karşılanır. -(으)니까, -아/어서 ve -(으)므로 sebep bildirir; 'meşgul olduğun için kahvaltıyı atlama' mantıksızdır ve 아무리 ile birleşmez. -고서 ise art zamanlılık bildirir. İpucu kelime (아무리, 비록) ekten önce gelir.",
+     "l": 2
+    },
+    {
+     "q": "면접관이 나에게 왜 이 회사에 지원했___ 물었다.",
+     "o": [
+      "으라고",
+      "다고",
+      "자고",
+      "느냐고",
+      "라고"
+     ],
+     "a": 3,
+     "e": "Aktarılan cümle bir sorudur ('Neden başvurdunuz?') ve ana fiil 묻다 'sormak'tır; soru dolaylı anlatımda -(느)냐고 ile aktarılır: 지원했느냐고 (konuşma dilinde 지원했냐고). -다고 düz bildirim, -자고 öneri, -(으)라고 emir aktarır; 라고 tek başına isim yüklemine bağlanır. Soru sözcüğü (왜, 어디, 누구) + 묻다 ikilisi -냐고'nun kesin işaretidir.",
+     "l": 2
+    },
+    {
+     "q": "의사는 아버지에게 건강을 위해 담배를 끊___ 했다.",
+     "o": [
+      "어 달라고",
+      "으라고",
+      "자고",
+      "냐고",
+      "는다고"
+     ],
+     "a": 1,
+     "e": "Doktor babaya 'Sigarayı bırakın' diye talimat vermiştir; emir dolaylı anlatımda -(으)라고 하다 ile aktarılır. 끊다'nın kökü ünsüzle bittiği için 끊으라고 olur. -자고 öneriyi ('birlikte bırakalım'), -냐고 soruyu, -는다고 düz bildirimi aktarır. -어 달라고 ise konuşanın kendisi için bir şey istediği durumlarda kullanılır ('bana ... yap'); burada doktor kendisi için bir şey istemiyor.",
+     "l": 2
+    },
+    {
+     "q": "경기가 침체됨에 ___ 청년 실업률도 점점 높아지고 있다.",
+     "o": [
+      "관해",
+      "대해",
+      "비해",
+      "의해",
+      "따라"
+     ],
+     "a": 4,
+     "e": "Bir değişimin (ekonominin durgunlaşması) başka bir değişime (genç işsizliğin artışı) eşlik ettiği anlatılıyor: -(으)ㅁ에 따라 'ile birlikte, …dıkça'. 비해 karşılaştırma, 대해 ve 관해 konu bildirir, 의해 ise edilgende eylemi yapanı gösterir. Gazete dilinde '-(으)ㅁ에 따라' kalıbı çok sık geçer; 점점 'giderek' zarfı da paralel değişim ipucudur.",
+     "l": 2
+    },
+    {
+     "q": "이 약은 효과가 좋을 ___ 아니라 부작용도 거의 없다.",
+     "o": [
+      "뿐만",
+      "대로",
+      "정도",
+      "만큼",
+      "수록"
+     ],
+     "a": 0,
+     "e": "'Yalnız etkili değil, yan etkisi de yok' anlamı -(으)ㄹ 뿐만 아니라 ile kurulur; boşluktan sonra gelen 아니라 bu kalıbın kaçınılmaz parçasıdır. -(으)ㄹ 만큼 'kadar', -(으)ㄹ수록 'dıkça', -(으)ㄹ 정도 'derecede', -(으)ㄴ/는 대로 'gibi, …r …mez' anlamındadır ve hiçbiri 아니라 ile kalıp oluşturmaz. İkinci yan cümledeki 도 eki de ekleme ilişkisini doğrular.",
+     "l": 2
+    },
+    {
+     "q": "다음 중 높임 표현이 바르지 않은 것은?",
+     "o": [
+      "아버지께서는 지금 댁에 계십니다.",
+      "제가 할머니께 용돈을 주셨습니다.",
+      "어머니께서 손님께 차를 드렸습니다.",
+      "저는 어제 담임 선생님을 뵈었습니다.",
+      "할아버지께서 진지를 드십니다."
+     ],
+     "a": 1,
+     "e": "Konuşan kişi kendini yüceltemez; özne 제가 olduğu hâlde fiile -시- eki eklenmiştir (주셨습니다). Doğrusu '제가 할머니께 용돈을 드렸습니다' olmalıdır: alıcı yaşlı olduğu için 주다 yerine 드리다 kullanılır, özne konuşan olduğu için -시- kullanılmaz. Diğer cümlelerde saygı sözcükleri (진지, 드시다, 뵙다, 드리다, 댁, 계시다) doğru kişiye yöneltilmiştir.",
+     "l": 2
+    },
+    {
+     "q": "A: 다음 달에 미국으로 유학을 ___? B: 네, 벌써 비자도 받았어요.",
+     "o": [
+      "가라면서요",
+      "가자면서요",
+      "간다면서요",
+      "갔다면서요",
+      "가냐면서요"
+     ],
+     "a": 2,
+     "e": "A, daha önce duyduğu bir bilgiyi B'ye teyit ettiriyor: '…gidiyormuşsun, doğru mu?' Bu işlev -다면서요 (düz bildirim aktarımı + teyit) ile yerine getirilir. -자면서요 öneri, -냐면서요 soru, -라면서요 emir aktarımına dayanır ve bağlama uymaz. 갔다면서요 ise geçmiş zamandır; 다음 달 'gelecek ay' ifadesiyle çelişir. Diyalogda zaman zarfını mutlaka kontrol edin.",
+     "l": 2
+    },
+    {
+     "q": "기술의 발달은 생활을 편리하게 만들었다. ___ 가족 간의 대화 시간은 오히려 줄어들었다.",
+     "o": [
+      "그래서",
+      "따라서",
+      "예를 들면",
+      "게다가",
+      "반면에"
+     ],
+     "a": 4,
+     "e": "İlk cümle olumlu bir sonucu, ikinci cümle olumsuz bir karşıt sonucu anlatıyor; ayrıca 오히려 'aksine' zarfı zıtlığı pekiştiriyor. Bu ilişkiyi 반면에 'buna karşılık' kurar. 그래서 ve 따라서 sonuç, 게다가 ekleme, 예를 들면 örnekleme bildirir; hepsi iki cümle arasındaki karşıtlığı yok sayar. Bağlaç zarfı sorularında iki cümlenin olumlu-olumsuz yönünü işaretleyin.",
+     "l": 2
+    },
+    {
+     "q": "이 연구는 기존 이론의 한계를 ___ 새로운 분석 모델을 제시하였다.",
+     "o": [
+      "극복하고",
+      "모방하고",
+      "포기하고",
+      "숨기고",
+      "증가하고"
+     ],
+     "a": 0,
+     "e": "Akademik metinde yeni bir model önerilmesi, eski kuramın sınırlılıklarının aşılmasıyla ilişkilendirilir: 한계를 극복하다 'sınırları aşmak' yerleşik bir eşdizimdir. 포기하다 'vazgeçmek', 숨기다 'gizlemek', 모방하다 'taklit etmek' bağlamla çelişir; 증가하다 ise geçişsiz bir fiildir ve 을/를 nesnesi almaz. Kelime sorularında nesne-fiil uyumunu (eşdizim) ve geçişliliği birlikte denetleyin.",
+     "l": 2
+    },
+    {
+     "q": "그는 너무 급했는지 신발을 신은 ___ 거실로 뛰어 들어왔다.",
+     "o": [
+      "김에",
+      "채로",
+      "대로",
+      "탓에",
+      "만큼"
+     ],
+     "a": 1,
+     "e": "-(으)ㄴ 채로 bir durumun bozulmadan sürdüğünü ve bunun olağandışı olduğunu anlatır: 'ayakkabısını çıkarmadan, ayakkabıyla'. 김에 'fırsattan yararlanarak', 대로 'olduğu gibi/…dığı gibi', 만큼 'kadar', 탓에 olumsuz sebep bildirir. Kore evinde ayakkabıyla salona girmek alışılmadık bir davranıştır; '급했는지' (acelesi varmış olmalı) da bu olağandışılığı açıklar. Durum devamı + şaşırtıcılık = -(으)ㄴ 채로.",
+     "l": 3
+    },
+    {
+     "q": "합격 소식을 들은 동생은 기뻐하기___ 오히려 걱정스러운 표정을 지었다.",
+     "o": [
+      "만큼",
+      "는커녕",
+      "뿐만",
+      "조차",
+      "마저"
+     ],
+     "a": 1,
+     "e": "-기는커녕 'şöyle dursun, tersine' anlamıyla beklenen durumun gerçekleşmediğini, hatta tersinin olduğunu bildirir; arkasından çoğu kez 오히려 gelir. 조차 ve 마저 'bile' anlamındadır ve olumsuz ya da beklenmedik bir öğeyi vurgular, -기 ile bu bağlamı kurmaz. 만큼 derece, 뿐만 ise 아니라 ile birlikte ekleme bildirir. 'Sevinmek yerine endişelendi' karşıtlığı 는커녕'i gerektirir.",
+     "l": 3
+    },
+    {
+     "q": "주민들의 거센 반대에 ___ 공항 건설 계획은 결국 철회되었다.",
+     "o": [
+      "맞아",
+      "걸려",
+      "닥쳐",
+      "마주쳐",
+      "부딪혀"
+     ],
+     "a": 4,
+     "e": "반대에 부딪히다 'muhalefetle karşılaşmak, engele takılmak' gazete dilinin yerleşik eşdizimidir. 마주치다 biriyle tesadüfen karşılaşmayı, 맞다 doğru olmayı ya da darbe almayı, 걸리다 yakalanmayı/zaman almayı, 닥치다 bir felaketin başa gelmesini anlatır; hiçbiri '반대에' ile kalıp oluşturmaz. YDS kelime sorularında doğru cevap çoğu zaman tek tek kelimeye değil, kelimenin eşdizimine bağlıdır.",
+     "l": 3
+    },
+    {
+     "q": "수사 결과 그가 사건 당시 현장에 없었음___ 밝혀졌다.",
+     "o": [
+      "과",
+      "을",
+      "이",
+      "에",
+      "으로"
+     ],
+     "a": 2,
+     "e": "-(으)ㅁ ile adlaştırılmış yan cümle ('orada olmadığı') 밝혀지다 'ortaya çıkmak' edilgen fiilinin öznesidir; özne eki gerektiğinden 없었음이 olur. 을 nesne ekidir; 밝혀지다 edilgen olduğu için nesne almaz (etken 밝히다 olsaydı -을 gelirdi). 에, 과, 으로 bu yüklemle anlam ilişkisi kurmaz. Edilgen yüklem gördüğünüzde adlaştırılmış yapının özne ekini alacağını unutmayın.",
+     "l": 3
+    },
+    {
+     "q": "꾸준히 노력하는 사람은 언젠가 좋은 결과를 얻___.",
+     "o": [
+      "을 리가 없다",
+      "기 십상이다",
+      "을 뻔했다",
+      "곤 했다",
+      "기 마련이다"
+     ],
+     "a": 4,
+     "e": "'Düzenli çalışan, er geç iyi sonuç alır' genel bir doğruyu dile getirir; -기 마련이다 'doğası gereği böyle olur' anlamını taşır. -기 십상이다 da kolaylıkla olacak bir şeyi anlatır, ancak yalnızca olumsuz sonuçlar için kullanılır (실수하기 십상이다). -(으)ㄹ 뻔했다 'az kalsın', -곤 했다 geçmiş alışkanlık, -(으)ㄹ 리가 없다 imkânsızlık bildirir ve 언젠가 ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "빙판길에서 미끄러져 넘어질 ___ 다행히 옆 사람이 잡아 주었다.",
+     "o": [
+      "셈이었는데",
+      "리가 없었는데",
+      "나름이었는데",
+      "뻔했는데",
+      "만했는데"
+     ],
+     "a": 3,
+     "e": "Olay gerçekleşmeye çok yaklaşmış ama gerçekleşmemiştir: 'az kalsın düşecektim, neyse ki yanımdaki tuttu'. Bu anlamı -(으)ㄹ 뻔하다 verir; 다행히 'neyse ki' zarfı da olayın gerçekleşmediğini doğrular. -(으)ㄹ 만하다 'değer, yapılabilir', -는 셈이다 'sayılır', -(으)ㄹ 리가 없다 'olamaz', -기 나름이다 'kişiye bağlı' anlamındadır ve bağlamla örtüşmez.",
+     "l": 3
+    },
+    {
+     "q": "오래된 책상 위에 낡은 사진 한 장이 ___ 있었다.",
+     "o": [
+      "놓여",
+      "놓아",
+      "놓아서",
+      "놓고",
+      "놓게"
+     ],
+     "a": 0,
+     "e": "Bir eylemin sonucunda oluşan durum (fotoğrafın masanın üstünde durması) edilgen kök + -아/어 있다 ile anlatılır: 놓다 → 놓이다 → 놓여 있다. Etken kökle kurulan 놓아 있다 Türk öğrencinin sık hatasıdır. -고 있다 süren eylemi anlatır ve özne bir eylemci olmalıdır; 놓게 ve 놓아서 bu yapıyla birleşmez. 열려 있다, 걸려 있다, 쓰여 있다 aynı modele uyar.",
+     "l": 3
+    },
+    {
+     "q": "그렇게 꼼꼼한 사람이 중요한 회의 날짜를 잊었을 ___.",
+     "o": [
+      "만하다",
+      "뻔하다",
+      "리가 없다",
+      "셈이다",
+      "따름이다"
+     ],
+     "a": 2,
+     "e": "'Bu kadar titiz biri önemli toplantı tarihini unutmuş olamaz' çıkarımı, karakterden hareketle olasılığı reddeder; bu -(으)ㄹ 리가 없다'nın işlevidir. -(으)ㄹ 뻔하다 'az kalsın' anlamında olup geçmiş eki almaz ve 잊었을 뻔하다 kurulmaz; -(으)ㄹ 만하다 'değer', -는 셈이다 'sayılır', -(으)ㄹ 따름이다 'yalnızca …dır' anlamındadır. 그렇게 꼼꼼한 ifadesi imkânsızlık çıkarımının gerekçesidir.",
+     "l": 3
+    },
+    {
+     "q": "천재지변과 같은 특별한 사정이 없는 ___ 행사는 예정대로 진행됩니다.",
+     "o": [
+      "척",
+      "탓",
+      "채",
+      "한",
+      "김"
+     ],
+     "a": 3,
+     "e": "-는 한 'olmadığı sürece, …dıkça' anlamında koşul sınırı çizer: olağanüstü bir durum olmadığı sürece etkinlik planlandığı gibi yapılır. 탓 olumsuz sebep, 김 fırsat, 채 durumun sürmesi, 척 'gibi davranmak' anlamındadır. Resmî duyuru ve sözleşme dilinde '-지 않는 한', '-는 한' sık geçer; cümlenin ikinci yarısındaki 예정대로 'plana göre' ifadesi bu koşul ilişkisini destekler.",
+     "l": 3
+    },
+    {
+     "q": "다음 중 문법적으로 바르지 않은 문장은?",
+     "o": [
+      "피곤하더라도 오늘 숙제는 끝내야 한다.",
+      "날씨가 추운데도 그는 반팔 차림으로 나갔다.",
+      "배가 너무 고프느라고 밥을 세 그릇이나 먹었다.",
+      "책을 읽다가 나도 모르게 잠이 들었다.",
+      "시험에 합격하도록 밤늦게까지 공부했다."
+     ],
+     "a": 2,
+     "e": "-느라고 yalnızca bilinçli bir eylem bildiren fiillerle kullanılır; 고프다 bir sıfattır (durum bildirir), bu yüzden 고프느라고 kurulamaz. Doğrusu '배가 너무 고파서 …' olmalıdır. Diğer cümlelerde -(으)ㄴ데도 (rağmen), -도록 (amaç), -다가 (yaparken kesinti) ve -더라도 (taviz) kurallara uygun kullanılmıştır. Ekin hangi sözcük türüyle birleştiğini sorgulamak ileri düzey soruların anahtarıdır.",
+     "l": 3
+    },
+    {
+     "q": "매일 한국 뉴스를 듣___ 어느새 시사 어휘가 많이 늘었다.",
+     "o": [
+      "는 대신",
+      "다 보니",
+      "자마자",
+      "더라도",
+      "느라고"
+     ],
+     "a": 1,
+     "e": "-다 보니 'bir eylemi sürdürürken farkında olmadan bir sonuca ulaşmak' anlamını verir; 어느새 'farkında olmadan, bir bakmışsın' zarfı bu kalıbın tipik eşidir. -느라고 olumsuz sonuç (yapamama) bildirir, kelime dağarcığının artması olumlu olduğundan uymaz. -자마자 anlık ardışıklık, -더라도 taviz, -는 대신 'yerine/karşılığında' anlamındadır. Süreç + kendiliğinden sonuç = -다 보니.",
+     "l": 3
+    },
+    {
+     "q": "본사의 갑작스러운 결정으로 나는 다음 달부터 부산 지사에서 근무하___.",
+     "o": [
+      "곤 했다",
+      "기로 했다",
+      "려고 했다",
+      "고 말았다",
+      "게 되었다"
+     ],
+     "a": 4,
+     "e": "Görev yeri değişikliği konuşanın iradesiyle değil, genel merkezin kararıyla olmuştur; dış etkenle ortaya çıkan durum -게 되다 ile anlatılır. -기로 하다 kişinin kendi kararını bildirir ve '본사의 결정으로' ifadesiyle çelişir. -곤 했다 geçmiş alışkanlık, -(으)려고 했다 niyet, -고 말았다 istenmeden olan pişmanlık bildirir; gelecek zamanlı bir plan için uygun değildir.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyko_ilgi",
+   "title": "Cloze, cümle tamamlama, paragraf ve okuma parçaları",
+   "minutes": 9,
+   "summary": [
+    [
+     "Okuma becerisinin ağırlığı",
+     "YDS Korece kitapçığının büyük bölümü okumaya dayanır: cloze (metinde boşluk doldurma), cümle tamamlama, yakın anlamlı cümle, diyalog tamamlama, paragraf tamamlama, anlam bütünlüğünü bozan cümle ve okuma parçası soruları. Hedef düzey B2–C1'dir; metinler gazete, popüler bilim ve deneme türündendir."
+    ],
+    [
+     "Cloze testi",
+     "Kısa bir metinde 4–5 boşluk vardır; boşluklar ek, bağlaç zarfı, kelime ve kip kalıbı ölçer. Önce metnin tamamını okuyun, her boşluk için iki yandaki cümlenin ilişkisini belirleyin. Bağlaç zarfı boşluğunda önceki ve sonraki cümlenin olumlu/olumsuz yönü, kelime boşluğunda eşdizim belirleyicidir."
+    ],
+    [
+     "Cümle tamamlama",
+     "Verilen yarım cümlenin bağlama eki (-아/어서, -지만, -(으)ㄹ수록, -았/었더라면, 음에도 불구하고) tamamlayıcının mantığını belirler. Koşul-sonuç, sebep-sonuç ve karşıtlık uyumunu, zaman ve kip uyumunu (gerçek dışı koşul → -았/었을 것이다) birlikte denetleyin."
+    ],
+    [
+     "Yakın anlamlı cümle ve diyalog",
+     "Yakın anlam sorusunda kip ve derece kaymalarına dikkat: 연기 'erteleme' ile 취소 'iptal' aynı değildir; 거의 'neredeyse' ile 전혀 'hiç' farklıdır. Diyalog sorusunda boşluktan SONRA gelen repliğe bakın; doğru seçenek ona zemin hazırlamalıdır."
+    ],
+    [
+     "Paragraf tamamlama",
+     "Boşluk sondaysa sonuç ya da öneri (그러므로, 따라서) cümlesi, ortadaysa geçiş cümlesi aranır. Boşluktan sonraki cümlenin zamiri (이, 그, 이러한) ve bağlacı neye gönderme yaptığını gösterir."
+    ],
+    [
+     "Anlam bütünlüğünü bozan cümle",
+     "Beş numaralı cümleden biri konu ya da bakış açısı bakımından akışı bozar. Çoğu zaman aynı anahtar kelimeyi taşıyan ama farklı alt konuya geçen cümle doğru cevaptır. Ana fikri ilk ve son cümleden çıkarın, sonra her cümleyi ona bağlayın."
+    ],
+    [
+     "Okuma parçaları",
+     "Soru türleri: içerikle uyumlu/uyumsuz bilgi, ana fikir, başlık, kelime anlamı, yazarın tutumu, cümlenin işlevi. Önce soruları okuyun, metinde kanıt cümlesini bulun; seçeneklerdeki '반드시, 모두, 이미, 전혀' gibi mutlak ifadeler çoğunlukla çeldiricidir."
+    ],
+    [
+     "Sık hatalar",
+     "Tek bir tanıdık kelimeye göre cevap vermek, 'yalnızca metinde geçen kelimeyi tekrarlayan' seçeneğe kanmak, 검토하다 'incelemek' ile 시행하다 'uygulamak' gibi aşama farklarını kaçırmak, -는다고 한다 aktarımını yazarın görüşü sanmak."
+    ]
+   ],
+   "mustKnow": [
+    "Cloze'da önce metnin tamamı okunur; boşluk tek cümleyle değil, paragrafla çözülür.",
+    "그러나/하지만 zıtlık, 반면에 karşıtlık, 따라서/그러므로 sonuç, 게다가 ekleme, 즉 yeniden ifade, 한편 konu değişimi bildirir.",
+    "좀처럼, 결코, 전혀, 미처 olumsuz yüklemle kullanılır; olumlu cümlede çeldiricidir.",
+    "-았/었더라면 gerçek dışı koşul kurar; sonuç -았/었을 것이다 ile gelir.",
+    "-(으)ㅁ에도 불구하고 'rağmen' anlamındadır; sonuç beklenenin tersidir.",
+    "Diyalog tamamlamada boşluktan sonraki replik belirleyicidir.",
+    "Anlam bütünlüğünü bozan cümle çoğu zaman aynı anahtar kelimeyi taşır ama alt konuyu değiştirir.",
+    "Okuma sorularında 검토하다 (inceleniyor) ile 시행하다 (uygulanıyor) arasındaki aşama farkı sık tuzaktır.",
+    "다만 ile başlayan cümle önceki yargıya kısıtlama ya da uyarı ekler.",
+    "Yazarın tutumu sorusunda 바람직하다, 시급하다, 우려된다 gibi değerlendirme sözcüklerini işaretleyin."
+   ],
+   "haps": [
+    {
+     "f": "Cloze çözüm sırası",
+     "b": "1) Metnin tamamını oku 2) Her boşlukta ilişkiyi adlandır 3) Bağlaç zarfı / kelime / ek ayır 4) Seçilen cevabı yerine koyup yeniden oku",
+     "hot": true
+    },
+    {
+     "f": "Olumsuz yüklem isteyen zarflar",
+     "b": "좀처럼 · 결코 · 전혀 · 미처 · 별로 · 그다지",
+     "hot": true
+    },
+    {
+     "f": "Paragraf sonu boşluğu ne ister?",
+     "b": "Sonuç/öneri cümlesi: 그러므로, 따라서, -아/어야 한다, -는 것이 중요하다"
+    },
+    {
+     "f": "연기 vs 취소",
+     "b": "연기: ertelendi (sonra yapılacak) · 취소: iptal edildi (yapılmayacak)"
+    },
+    {
+     "f": "다만 / 오히려 / 한편",
+     "b": "kısıtlama, uyarı / aksine / öte yandan (yeni alt konu)"
+    },
+    {
+     "f": "Anlam bütünlüğünü bozan cümle",
+     "b": "Ana fikri ilk ve son cümleden çıkar; konu kelimesini taşıyıp alt konuyu değiştiren cümleyi bul."
+    }
+   ],
+   "questions": [
+    {
+     "q": "일회용 플라스틱 사용이 늘어나면서 해양 오염 문제가 심각해지고 있다. 바다로 흘러간 플라스틱은 잘게 부서져 미세플라스틱이 (1)___, 이를 먹은 물고기는 결국 사람의 식탁에 오르게 된다. (2)___ 많은 나라가 일회용 빨대와 비닐봉지 사용을 제한하는 법을 (3)___ 있다. 전문가들은 법적 규제(4)___ 개인의 소비 습관 변화가 함께 이루어져야 한다고 강조한다.\n\n(1)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "되도록",
+      "되고",
+      "되기는커녕",
+      "되더라도",
+      "되느라고"
+     ],
+     "a": 1,
+     "e": "Plastiğin parçalanıp mikroplastiğe dönüşmesi ve ardından balıkların bunu yemesi art arda gelen iki olaydır; -고 ekleme ve sıralama bildirir. -더라도 taviz ('dönüşse bile') ve -기는커녕 'şöyle dursun' karşıtlık kurar, -느라고 bilinçli eylem ister (plastiğin iradesi yoktur), -도록 amaç bildirir. Cloze'da ilk boşluk genellikle metnin akışını kuran basit bir bağlama ekidir.",
+     "l": 1
+    },
+    {
+     "q": "일회용 플라스틱 사용이 늘어나면서 해양 오염 문제가 심각해지고 있다. 바다로 흘러간 플라스틱은 잘게 부서져 미세플라스틱이 (1)___, 이를 먹은 물고기는 결국 사람의 식탁에 오르게 된다. (2)___ 많은 나라가 일회용 빨대와 비닐봉지 사용을 제한하는 법을 (3)___ 있다. 전문가들은 법적 규제(4)___ 개인의 소비 습관 변화가 함께 이루어져야 한다고 강조한다.\n\n(2)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "즉",
+      "이에 따라",
+      "예를 들어",
+      "그럼에도 불구하고",
+      "반면에"
+     ],
+     "a": 1,
+     "e": "Önceki cümleler sorunu (deniz kirliliği ve insan sağlığına dönüşü) anlatıyor, boşluktan sonraki cümle ise buna verilen tepkiyi (yasal kısıtlama) anlatıyor: sebep-sonuç ilişkisi. 이에 따라 'bunun üzerine, buna bağlı olarak' bu ilişkiyi kurar. 반면에 karşıtlık, 예를 들어 örnekleme, 그럼에도 불구하고 'buna rağmen' beklenmedik sonuç, 즉 yeniden ifade bildirir; hiçbiri sorun–önlem akışına uymaz.",
+     "l": 2
+    },
+    {
+     "q": "일회용 플라스틱 사용이 늘어나면서 해양 오염 문제가 심각해지고 있다. 바다로 흘러간 플라스틱은 잘게 부서져 미세플라스틱이 (1)___, 이를 먹은 물고기는 결국 사람의 식탁에 오르게 된다. (2)___ 많은 나라가 일회용 빨대와 비닐봉지 사용을 제한하는 법을 (3)___ 있다. 전문가들은 법적 규제(4)___ 개인의 소비 습관 변화가 함께 이루어져야 한다고 강조한다.\n\n(3)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "시행하고",
+      "폐지하고",
+      "포기하고",
+      "거절하고",
+      "위반하고"
+     ],
+     "a": 0,
+     "e": "Ülkelerin kirliliğe karşı tepkisi kısıtlayıcı yasaları 'uygulamak'tır: 법을 시행하다. 포기하다 'vazgeçmek' ve 폐지하다 'yürürlükten kaldırmak' metnin yönüyle çelişir; 위반하다 'ihlal etmek' devletin değil bireyin eylemidir; 거절하다 'reddetmek' yasayla eşdizim kurmaz. Kelime boşluğunda hem eşdizime (법을 ~) hem de paragrafın genel yönüne (sorunla mücadele) bakılır.",
+     "l": 1
+    },
+    {
+     "q": "일회용 플라스틱 사용이 늘어나면서 해양 오염 문제가 심각해지고 있다. 바다로 흘러간 플라스틱은 잘게 부서져 미세플라스틱이 (1)___, 이를 먹은 물고기는 결국 사람의 식탁에 오르게 된다. (2)___ 많은 나라가 일회용 빨대와 비닐봉지 사용을 제한하는 법을 (3)___ 있다. 전문가들은 법적 규제(4)___ 개인의 소비 습관 변화가 함께 이루어져야 한다고 강조한다.\n\n(4)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "대신에",
+      "조차",
+      "에 의해",
+      "뿐만 아니라",
+      "에 비해"
+     ],
+     "a": 3,
+     "e": "Uzmanlar yasal düzenlemeyle bireysel alışkanlık değişikliğinin 'birlikte' (함께) gerçekleşmesi gerektiğini söylüyor; 'yalnız … değil, … da' anlamı 뿐만 아니라 ile kurulur. 대신에 birini ötekinin yerine koyar ve 함께 ile çelişir; 에 비해 karşılaştırma, 에 의해 'tarafından' bildirir; 조차 'bile' anlamıyla olumsuz bağlam ister. Cümle içindeki 함께 kelimesi ekleme ilişkisinin kanıtıdır.",
+     "l": 2
+    },
+    {
+     "q": "코로나19 이후 재택근무가 (1)___ 확산되었다. 출퇴근 시간이 줄어 개인 시간이 늘었다는 긍정적인 평가가 있는 (2)___, 동료와의 소통이 어려워졌다는 불만도 적지 않다. 이에 많은 기업이 사무실 근무와 재택근무를 (3)___ '혼합형 근무'를 도입하고 있다.\n\n(1)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "급속도로",
+      "미처",
+      "결코",
+      "차라리",
+      "좀처럼"
+     ],
+     "a": 0,
+     "e": "Uzaktan çalışmanın 'hızla yayıldığı' anlatılıyor; 급속도로 olumlu yüklemle kullanılabilen bir hız zarfıdır. 좀처럼, 결코 ve 미처 yalnızca olumsuz yüklemle (않다, 못하다) kullanılır; 확산되었다 olumlu olduğundan bu seçenekler dil bilgisi bakımından elenir. 차라리 'iyisi mi, yeğdir ki' anlamıyla tercih bildirir. Olumsuzluk isteyen zarfları tanımak cloze'da hızlı eleme sağlar.",
+     "l": 1
+    },
+    {
+     "q": "코로나19 이후 재택근무가 (1)___ 확산되었다. 출퇴근 시간이 줄어 개인 시간이 늘었다는 긍정적인 평가가 있는 (2)___, 동료와의 소통이 어려워졌다는 불만도 적지 않다. 이에 많은 기업이 사무실 근무와 재택근무를 (3)___ '혼합형 근무'를 도입하고 있다.\n\n(2)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "탓에",
+      "김에",
+      "덕분에",
+      "반면",
+      "채로"
+     ],
+     "a": 3,
+     "e": "Boşluğun bir yanında olumlu değerlendirme (kişisel zamanın artması), öbür yanında olumsuz değerlendirme (iletişim güçlüğü) vardır; -는 반면 'buna karşılık' iki yüzü karşılaştırır. 덕분에 ve 탓에 sebep bildirir ve 'olumlu değerlendirme olduğu için şikâyet de var' gibi mantıksız bir bağ kurar. 김에 fırsat, 채로 durumun sürmesi anlamındadır. Karşıt değerlendirmeler arasında 반면 en tipik bağdır.",
+     "l": 2
+    },
+    {
+     "q": "코로나19 이후 재택근무가 (1)___ 확산되었다. 출퇴근 시간이 줄어 개인 시간이 늘었다는 긍정적인 평가가 있는 (2)___, 동료와의 소통이 어려워졌다는 불만도 적지 않다. 이에 많은 기업이 사무실 근무와 재택근무를 (3)___ '혼합형 근무'를 도입하고 있다.\n\n(3)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "감소한",
+      "금지한",
+      "결합한",
+      "중단한",
+      "분리한"
+     ],
+     "a": 2,
+     "e": "'Karma çalışma' (혼합형 근무), ofis ve evden çalışmanın birleştirilmesidir; 결합하다 'birleştirmek' tam karşılıktır. 분리하다 'ayırmak' karma kavramıyla çelişir; 금지하다 ve 중단하다 iki çalışma biçimini de ortadan kaldırır; 감소하다 geçişsizdir ve nesne almaz. Tırnak içindeki terim (혼합형) boşluğun tanımını verdiği için cevabın kanıtıdır; cloze'da terim ile tanım arasındaki uyumu arayın.",
+     "l": 3
+    },
+    {
+     "q": "충분한 수면은 기억력 향상에 중요한 역할을 한다. 잠을 자는 동안 뇌는 낮에 받아들인 정보를 정리하여 장기 기억으로 (1)___. 그런데 많은 학생들이 시험 기간에 잠을 (2)___ 공부한다. 연구에 따르면 이러한 방법은 오히려 학습 효과를 (3)___.\n\n(1)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "연기한다",
+      "낭비한다",
+      "삭제한다",
+      "출발한다",
+      "저장한다"
+     ],
+     "a": 4,
+     "e": "Paragraf uykunun belleği güçlendirdiğini söylüyor; beyin bilgiyi uzun süreli belleğe 'kaydeder': 장기 기억으로 저장한다. 삭제하다 'silmek' metnin olumlu yönüyle çelişir; 낭비하다 'israf etmek', 출발하다 'yola çıkmak', 연기하다 'ertelemek' bilgi ve bellek bağlamında eşdizim kurmaz. İlk cümledeki 기억력 향상 'bellek gelişimi' ifadesi boşluğun yönünü belirler.",
+     "l": 1
+    },
+    {
+     "q": "충분한 수면은 기억력 향상에 중요한 역할을 한다. 잠을 자는 동안 뇌는 낮에 받아들인 정보를 정리하여 장기 기억으로 (1)___. 그런데 많은 학생들이 시험 기간에 잠을 (2)___ 공부한다. 연구에 따르면 이러한 방법은 오히려 학습 효과를 (3)___.\n\n(2)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "늘려 가며",
+      "즐기면서",
+      "줄여 가며",
+      "미뤄 두며",
+      "푹 자면서"
+     ],
+     "a": 2,
+     "e": "Boşluktan önceki 그런데 bağlacı, uykunun önemine karşıt bir davranışın geleceğini haber veriyor; sonraki cümlede de bu yöntemin öğrenmeyi 'aksine' zayıflattığı söyleniyor. Öğrencilerin sınav döneminde uykuyu 'azaltarak' çalışması bu akışa uyar. 늘려 가며 ve 푹 자면서 uykuyu artırır ve 그런데 ile kurulan karşıtlığı bozar; 즐기면서 ve 미뤄 두며 anlamsızdır.",
+     "l": 2
+    },
+    {
+     "q": "충분한 수면은 기억력 향상에 중요한 역할을 한다. 잠을 자는 동안 뇌는 낮에 받아들인 정보를 정리하여 장기 기억으로 (1)___. 그런데 많은 학생들이 시험 기간에 잠을 (2)___ 공부한다. 연구에 따르면 이러한 방법은 오히려 학습 효과를 (3)___.\n\n(3)번 빈칸에 들어갈 가장 알맞은 것은?",
+     "o": [
+      "떨어뜨리자고 한다",
+      "떨어뜨린다고 한다",
+      "떨어뜨리라고 한다",
+      "높인다고 한다",
+      "높이냐고 한다"
+     ],
+     "a": 1,
+     "e": "Cümle 연구에 따르면 ile başlıyor; kaynak belirtilen bilgi düz bildirim aktarımı -다고 한다 ile biter. 오히려 'aksine' zarfı, uykusuz çalışmanın beklenenin tersine öğrenme etkisini 'düşürdüğünü' gösterir. 높인다고 한다 anlamca, -라고 (emir), -자고 (öneri) ve -냐고 (soru) ise aktarım türü bakımından yanlıştır. Bu boşluk hem kelimeyi hem dolaylı anlatımı birlikte ölçer.",
+     "l": 3
+    },
+    {
+     "q": "환경 보호는 정부만의 책임이 아니므로, ___.",
+     "o": [
+      "시민 한 사람 한 사람의 적극적인 참여가 필요하다",
+      "정부가 모든 정책을 혼자 결정해야 한다",
+      "환경 문제는 이미 완전히 해결되었다",
+      "시민들은 환경에 관심을 가질 필요가 없다",
+      "기업의 이익을 가장 먼저 생각해야 한다"
+     ],
+     "a": 0,
+     "e": "Yarım cümle 'çevreyi korumak yalnızca hükümetin sorumluluğu değildir' diyor ve -(으)므로 ile bir sonuç bekliyor. Mantıklı sonuç, sorumluluğun başkalarına, yani yurttaşlara da düştüğüdür. 정부가 혼자 결정 ve 시민들은 관심 필요 없다 seçenekleri ilk yargıyla çelişir; 'sorun çözüldü' ve 'şirket çıkarı önce' ise sebep-sonuç bağı kurmaz. Cümle tamamlamada önce ekin istediği ilişkiyi, sonra anlam yönünü kontrol edin.",
+     "l": 1
+    },
+    {
+     "q": "___, 그는 끝내 자신의 잘못을 인정하지 않았다.",
+     "o": [
+      "모든 사람이 그를 칭찬했으니까",
+      "증거가 전혀 없었기 때문에",
+      "처음부터 잘못을 사과했으므로",
+      "그가 진심으로 반성한 덕분에",
+      "명백한 증거가 제시되었음에도 불구하고"
+     ],
+     "a": 4,
+     "e": "Ana cümlede 끝내 'sonuna kadar, yine de' zarfı beklenen bir şeyin gerçekleşmediğini gösterir; beklentiyi doğuran durum güçlü bir kanıttır. -(으)ㅁ에도 불구하고 'rağmen' bu karşıtlığı kurar. 'Kanıt yoktu' seçeneği sebep olarak mantıklı görünse de 끝내'nın direnç anlamını karşılamaz; 'özür diledi', 'pişman oldu' seçenekleri ana cümleyle çelişir; 'herkes övdü' ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "인공지능 기술이 빠르게 발전할수록 ___.",
+     "o": [
+      "과거의 기술이 오히려 더 발전하였다",
+      "윤리 문제는 저절로 사라지기 마련이다",
+      "이를 윤리적으로 활용하기 위한 기준 마련이 더욱 시급해진다",
+      "기술의 발전은 이미 완전히 멈추었다",
+      "인공지능은 전혀 사용되지 않았다"
+     ],
+     "a": 2,
+     "e": "-(으)ㄹ수록 orantılı bir değişim ister: teknoloji geliştikçe başka bir şey de artmalı ya da azalmalıdır. 'Etik ölçütlerin hazırlanması daha da acil hâle gelir' ifadesindeki 더욱 ve -아/어지다 bu orantıyı tam karşılar. 'Kendiliğinden yok olur' akademik yazıda savunulamaz bir genellemedir; 'durdu', 'hiç kullanılmadı' ve 'geçmiş teknoloji daha gelişti' ise yarım cümledeki 발전할수록 ile çelişir.",
+     "l": 3
+    },
+    {
+     "q": "평소에 꾸준히 운동을 했더라면 ___.",
+     "o": [
+      "이번 마라톤에서 쉽게 지쳐 버렸다",
+      "다음 주부터 운동을 시작할 것이다",
+      "이번 마라톤에서 그렇게 쉽게 지치지는 않았을 것이다",
+      "운동은 건강에 별로 좋지 않다",
+      "마라톤 대회가 갑자기 취소되었다"
+     ],
+     "a": 2,
+     "e": "-았/었더라면 geçmişe ait gerçek dışı bir koşul kurar ('düzenli spor yapmış olsaydım') ve sonuç cümlesi de varsayımsal olmalıdır: -았/었을 것이다. Doğru seçenek bu kip uyumunu sağlar. 'Çabucak yoruldum' gerçekleşmiş olguyu anlatır ve koşul kipine uymaz; 'gelecek hafta başlayacağım' karar bildirir; diğer ikisi koşulla ilgisizdir. İleri düzey cümle tamamlamada kip uyumu ilk elemeyi yaptırır.",
+     "l": 3
+    },
+    {
+     "q": "이 지역은 젊은 인구가 계속 빠져나가고 있어서 ___.",
+     "o": [
+      "학교와 병원 같은 기반 시설을 유지하기가 점점 어려워지고 있다",
+      "주택 가격이 해마다 급등하고 있다",
+      "새로운 학교를 해마다 여러 개씩 짓고 있다",
+      "출퇴근길 교통 체증이 날로 심해지고 있다",
+      "학교마다 학생 수가 크게 늘고 있다"
+     ],
+     "a": 0,
+     "e": "Yarım cümle genç nüfusun bölgeden ayrıldığını anlatıyor ve -아/어서 ile bir sonuç bekliyor. Nüfus azalmasının mantıklı sonucu okul ve hastane gibi altyapının sürdürülmesinin zorlaşmasıdır. Diğer seçeneklerin hepsi (öğrenci artışı, trafik, yeni okul, konut fiyatı artışı) nüfus artışının sonuçlarıdır ve sebeple ters yönlüdür. Sebep-sonuç sorularında yönü (artış/azalış) eşleştirin.",
+     "l": 2
+    },
+    {
+     "q": "그 작가는 전쟁을 겪은 어린 시절의 기억을 바탕으로 ___.",
+     "o": [
+      "자신에게는 아무런 경험이 없다고 주장했다",
+      "전쟁이 남긴 상처를 섬세하게 그린 소설을 발표했다",
+      "어린 시절을 전혀 기억하지 못한다고 밝혔다",
+      "소설 쓰기를 완전히 포기해 버렸다",
+      "다른 작가들의 작품만 번역하였다"
+     ],
+     "a": 1,
+     "e": "-을/를 바탕으로 'temel alarak' yapısı, ardından o temelden üretilen bir ürün ya da eylem ister. Savaş anıları temel alınarak yazılan bir roman bu ilişkiyi kurar. 'Hiç hatırlamıyorum' ve 'hiç deneyimim yok' seçenekleri bellek ve deneyim önermesiyle çelişir; 'yazmayı bıraktı' ve 'yalnız çeviri yaptı' ise temel alınan malzemeden bir ürün ortaya koymaz.",
+     "l": 3
+    },
+    {
+     "q": "다음 문장과 의미가 가장 가까운 것은?\n\n그 계획은 예산 부족으로 무기한 연기되었다.",
+     "o": [
+      "예산이 부족했지만 계획은 곧바로 실행되었다.",
+      "예산이 충분해서 계획이 예정보다 앞당겨졌다.",
+      "그 계획은 완전히 취소되어 다시는 추진되지 않는다.",
+      "돈이 부족해서 그 계획이 언제 다시 추진될지 알 수 없게 되었다.",
+      "계획은 예정대로 다음 주에 시작된다."
+     ],
+     "a": 3,
+     "e": "무기한 연기 'süresiz erteleme' demektir: plan iptal edilmemiş, ancak ne zaman yeniden ele alınacağı belli değildir. Doğru seçenek hem sebebi (bütçe yetersizliği) hem belirsizliği korur. 'Tamamen iptal edildi' seçeneği en güçlü çeldiricidir; 연기 ile 취소 farkını görmezden gelir. Öteki seçenekler sebebi ya da zamanı tersine çevirir. Yakın anlam sorularında derece ve aşama farklarına odaklanın.",
+     "l": 1
+    },
+    {
+     "q": "다음 문장과 의미가 가장 가까운 것은?\n\n아무리 바빠도 가족과 함께하는 저녁 시간만큼은 꼭 지키려고 한다.",
+     "o": [
+      "가족과 함께하는 시간이 너무 많아서 바쁘다.",
+      "저녁 시간에만 바빠서 가족을 만나기 어렵다.",
+      "바쁠 때는 가족과 저녁을 먹지 않기로 했다.",
+      "바쁜 와중에도 가족과의 저녁 시간은 반드시 확보하려고 노력한다.",
+      "가족이 바빠서 함께 저녁을 먹을 수 없다."
+     ],
+     "a": 3,
+     "e": "Asıl cümle 'ne kadar meşgul olursam olayım, hiç değilse aileyle akşam vaktini mutlaka korumaya çalışırım' diyor; 만큼은 'hiç değilse, en azından şu' vurgusu yapar. Doğru seçenek 와중에도 (… arasında bile) ve 반드시 확보하려고 ile aynı anlamı verir. Diğer seçenekler ya kararı tersine çevirir ya da meşguliyetin sebebini değiştirir (aile zamanı yüzünden meşgul olmak, ailenin meşgul olması).",
+     "l": 2
+    },
+    {
+     "q": "다음 문장과 의미가 가장 가까운 것은?\n\n그는 그 사실을 이미 알고 있으면서도 모르는 척했다.",
+     "o": [
+      "그는 사실을 알고 싶어서 모르는 척 질문했다.",
+      "그는 사실을 몰랐기 때문에 모른다고 말했다.",
+      "그는 사실을 알게 되자마자 모두에게 알렸다.",
+      "그는 사실을 알았는지 몰랐는지 기억하지 못했다.",
+      "그는 사실을 알고 있었지만 모르는 것처럼 행동했다."
+     ],
+     "a": 4,
+     "e": "-(으)면서도 'olduğu hâlde', -는 척하다 ise 'gibi davranmak' anlamındadır: bildiği hâlde bilmiyormuş gibi davrandı. Doğru seçenek -지만 ve -는 것처럼 행동하다 ile aynı anlamı verir. 'Bilmediği için' seçeneği bilgiyi tersine çevirir; 'öğrenir öğrenmez herkese söyledi' davranışı değiştirir; 'öğrenmek istediği için' amaç ekleyerek yanlış yoruma yol açar; son seçenek ise ilgisizdir.",
+     "l": 3
+    },
+    {
+     "q": "대화의 빈칸에 들어갈 가장 알맞은 것은?\n\nA: 이번 프로젝트 마감이 언제까지예요?\nB: ___\nA: 그럼 서둘러야겠네요.",
+     "o": [
+      "프로젝트는 지난달에 이미 끝났어요.",
+      "마감이 아직 석 달이나 남아서 여유가 많아요.",
+      "다음 주 월요일까지라서 시간이 별로 없어요.",
+      "마감보다 회의 장소가 더 중요해요.",
+      "저는 그 프로젝트에 대해 들어 본 적이 없어요."
+     ],
+     "a": 2,
+     "e": "A'nın son repliği '그럼 서둘러야겠네요' (o hâlde acele etmeliyiz) yakın bir son tarih bilgisine tepkidir. Doğru seçenek tarihi verir ve 시간이 별로 없어요 ile aciliyeti gösterir. 'Üç ay var' acele gerekmediğini söyler; 'geçen ay bitti' ve 'hiç duymadım' acele etmeyi anlamsız kılar; son seçenek soruyu yanıtlamaz. Diyalogda boşluktan sonraki replik her zaman en güçlü ipucudur.",
+     "l": 1
+    },
+    {
+     "q": "대화의 빈칸에 들어갈 가장 알맞은 것은?\n\nA: 어제 회의에 왜 안 오셨어요? 다들 기다렸어요.\nB: ___\nA: 아, 그러셨군요. 지금은 좀 괜찮으세요?",
+     "o": [
+      "회의 시간을 깜빡 잊고 친구와 영화를 봤어요.",
+      "저는 어제 회의에 일찍 도착했어요.",
+      "다음 회의에는 꼭 참석하지 않을 거예요.",
+      "회의가 너무 재미있어서 끝까지 있었어요.",
+      "갑자기 몸이 안 좋아서 병원에 다녀왔어요."
+     ],
+     "a": 4,
+     "e": "A'nın son sorusu '지금은 좀 괜찮으세요?' (şimdi biraz daha iyi misiniz?) B'nin bir sağlık sorunu yaşadığını gösterir. Doğru seçenek hem gelmeme nedenini açıklar hem bu soruya zemin hazırlar. 'Toplantıyı unutup film izledim' gelmeme nedeni olabilir ama 'şimdi iyi misiniz' sorusunu açıklamaz; 'sonuna kadar kaldım' ve 'erken geldim' gelmemekle çelişir; son seçenek hem anlamca hem nezaket bakımından uyumsuzdur.",
+     "l": 1
+    },
+    {
+     "q": "빈칸에 들어갈 문장으로 가장 알맞은 것은?\n\n많은 사람들이 외국어를 배울 때 문법을 완벽하게 익힌 후에야 말하기를 시작하려고 한다. 그러나 언어는 사용하면서 익숙해지는 기술이다. 실수를 두려워하여 말하지 않으면 실력은 좀처럼 늘지 않는다. ___",
+     "o": [
+      "외국어 학습에서 실수는 무슨 수를 써서라도 피해야 한다.",
+      "그러므로 처음부터 틀리더라도 적극적으로 말해 보는 태도가 중요하다.",
+      "게다가 외국어를 배우는 사람의 수는 해마다 줄고 있다.",
+      "반면 운동 기술은 이론 학습만으로도 충분히 익힐 수 있다.",
+      "따라서 문법을 완벽하게 익히기 전에는 절대 말하면 안 된다."
+     ],
+     "a": 1,
+     "e": "Paragraf yaygın bir yanlış inancı (önce dilbilgisini mükemmelleştirmek) 그러나 ile çürütüyor ve hata korkusunun gelişimi engellediğini söylüyor. Son cümle bu düşünceden çıkan öneri olmalıdır: hata yapsa bile konuşmayı denemek. İlk iki çeldirici çürütülen görüşü savunur; öğrenci sayısındaki azalma ve spor becerisi karşılaştırması paragrafın konusundan sapar. Son boşluk = sonuç ya da öneri.",
+     "l": 2
+    },
+    {
+     "q": "빈칸에 들어갈 문장으로 가장 알맞은 것은?\n\n전기 자동차는 주행 중에 배기가스를 배출하지 않아 친환경적인 교통수단으로 주목받고 있다. ___ 만약 그 전기를 석탄 화력 발전으로 생산한다면, 전기 자동차의 환경적 장점은 크게 줄어든다. 따라서 전기 자동차의 보급과 함께 재생 에너지의 비중을 높이는 노력이 필요하다.",
+     "o": [
+      "예를 들어 휘발유 자동차는 엔진 소리가 매우 크다.",
+      "그래서 전기 자동차는 어떤 경우에도 환경에 해롭지 않다.",
+      "즉 전기 자동차는 주행 중에 배기가스를 많이 배출한다.",
+      "하지만 자동차를 움직이는 전기가 어떻게 만들어지는지도 함께 따져 보아야 한다.",
+      "게다가 전기 자동차의 가격은 해마다 저렴해지고 있다."
+     ],
+     "a": 3,
+     "e": "Boşluktan sonraki cümle 'o elektrik' (그 전기) diyerek daha önce elektriğin üretiminden söz edildiğini varsayar; demek ki boşluk elektriğin kaynağı konusunu açmalı ve ilk cümledeki olumlu yargıya 하지만 ile bir kayıt koymalıdır. Fiyat ve motor sesi seçenekleri konu dışıdır; 'hiçbir durumda zararsız' sonraki cümleyle çelişir; 'çok egzoz salar' ilk cümleyle çelişir. Gönderme sözcükleri (그, 이러한) boşluğun içeriğini ele verir.",
+     "l": 3
+    },
+    {
+     "q": "다음 글에서 전체 흐름과 관계없는 문장은?\n\n(I) 아침 식사는 하루를 시작하는 데 필요한 에너지를 공급한다. (II) 아침을 거르면 오전 중에 집중력이 떨어지기 쉽다. (III) 세계 커피 생산량의 상당 부분은 남미와 아프리카에서 나온다. (IV) 특히 성장기 학생들에게 규칙적인 아침 식사는 학업 성취와도 관련이 있다. (V) 따라서 간단하게라도 아침을 챙겨 먹는 습관을 들이는 것이 좋다.",
+     "o": [
+      "(I)",
+      "(II)",
+      "(III)",
+      "(IV)",
+      "(V)"
+     ],
+     "a": 2,
+     "e": "Paragrafın ana fikri kahvaltının enerji, dikkat ve akademik başarı açısından önemidir; (I), (II) ve (IV) bu fikri destekler, (V) ise sonuç önerisidir. (III) numaralı cümle kahve üretiminin coğrafi dağılımından söz eder; yiyecek alanına yakın görünse de kahvaltının önemi konusuyla bağı yoktur. Bu soru tipinde önce ilk ve son cümleden ana fikri çıkarın, sonra her cümlenin bu fikre hizmet edip etmediğini sınayın.",
+     "l": 1
+    },
+    {
+     "q": "다음 글에서 전체 흐름과 관계없는 문장은?\n\n(I) 도시의 녹지는 주민들의 정신 건강에 긍정적인 영향을 준다. (II) 공원을 자주 산책하는 사람은 스트레스 지수가 낮다는 연구 결과가 있다. (III) 또한 나무가 많은 지역은 여름철 기온이 상대적으로 낮게 유지된다. (IV) 최근 도심의 아파트 가격은 해마다 큰 폭으로 오르고 있다. (V) 그러므로 도시 계획에서 녹지 확보를 우선 과제로 삼아야 한다.",
+     "o": [
+      "(I)",
+      "(II)",
+      "(III)",
+      "(IV)",
+      "(V)"
+     ],
+     "a": 3,
+     "e": "Paragraf kent içi yeşil alanların ruh sağlığı ve iklim açısından yararlarını anlatıp (V)'te yeşil alanın öncelik olması gerektiği sonucuna varıyor. (III) 또한 ile ikinci bir yarar ekler ve akışa uyar. (IV) ise kent merkezindeki konut fiyatlarından söz eder; 'kent' kelimesini paylaşsa da yeşil alanın yararları konusuyla ilgisizdir ve (III) ile (V) arasındaki mantık bağını koparır.",
+     "l": 2
+    },
+    {
+     "q": "다음 글에서 전체 흐름과 관계없는 문장은?\n\n(I) 최근 한국어를 배우려는 외국인이 크게 늘었다. (II) 이는 한국 드라마와 대중음악의 세계적인 인기와 깊은 관련이 있다. (III) 실제로 한국어 강좌 수강생 가운데 상당수가 드라마를 자막 없이 보고 싶다는 이유를 든다. (IV) 한국 드라마는 대부분 16부작 내외로 제작되며 제작비도 해마다 늘고 있다. (V) 이에 따라 여러 나라의 대학에서 한국어 관련 학과를 새로 개설하는 추세이다.",
+     "o": [
+      "(I)",
+      "(II)",
+      "(III)",
+      "(IV)",
+      "(V)"
+     ],
+     "a": 3,
+     "e": "Paragrafın konusu Korece öğrenenlerin artışı ve bunun nedenleri ile sonuçlarıdır. (II) nedeni, (III) bu nedeni destekleyen kanıtı, (V) sonucu verir. (IV) 'Kore dizisi' anahtar kelimesini taşıdığı için bağlı görünür, ama dizilerin bölüm sayısı ve yapım maliyeti dil öğrenenlerin artışıyla ilgili değildir; alt konu değişmiştir. İleri düzey sorularda aykırı cümle anahtar kelimeyi paylaşır, bakış açısını değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "다음 글의 중심 내용으로 가장 알맞은 것은?\n\n스마트폰이 보급되면서 짧은 글을 빠르게 훑어보는 습관이 일반화되었다. 이러한 읽기 방식은 정보를 신속하게 얻는 데는 유리하지만, 긴 글의 논리를 따라가며 깊이 생각하는 능력을 약화시킬 수 있다. 전문가들은 하루에 일정 시간이라도 종이책을 천천히 읽는 습관을 기를 것을 권한다.",
+     "o": [
+      "깊이 생각하는 능력을 유지하려면 긴 글을 천천히 읽는 습관이 필요하다.",
+      "짧은 글을 훑어보는 것이 사고력을 기르는 가장 좋은 방법이다.",
+      "전문가들은 스마트폰 사용을 전면 금지해야 한다고 주장한다.",
+      "최근 종이책 판매량이 크게 늘어나고 있다.",
+      "스마트폰은 정보를 얻는 데 아무런 도움이 되지 않는다."
+     ],
+     "a": 0,
+     "e": "Paragraf sorunu (hızlı göz gezdirme alışkanlığının derin düşünmeyi zayıflatması) ve çözümü (yavaş okuma alışkanlığı) verir; ana fikir çözüm cümlesinde yoğunlaşır. 'Hiç yararı yok' seçeneği metindeki 유리하지만 ifadesini yok sayar; 'kitap satışları arttı' metinde yoktur; 'kısa metin en iyi yöntem' tersini söyler; 'tamamen yasaklansın' uzmanların önerisini abartır. Ana fikir sorularında aşırı genelleme ve abartı çeldiricilerine dikkat.",
+     "l": 2
+    },
+    {
+     "q": "다음 글의 제목으로 가장 알맞은 것은?\n\n최근 혼자 사는 1인 가구가 빠르게 늘고 있다. 이에 따라 소포장 식품, 소형 가전제품, 1인용 가구 등 이들을 겨냥한 상품이 잇따라 출시되고 있다. 기업들은 1인 가구의 생활 방식과 소비 성향을 분석하여 새로운 시장을 개척하려고 애쓰고 있다.",
+     "o": [
+      "대가족 제도의 부활과 그 의미",
+      "소형 가전제품의 잦은 고장 원인",
+      "식품 포장 기술의 발달 과정",
+      "1인 가구가 줄어드는 사회적 배경",
+      "1인 가구의 증가와 변화하는 소비 시장"
+     ],
+     "a": 4,
+     "e": "Başlık metnin tamamını kapsamalıdır: tek kişilik hanelerin artışı (neden) ve şirketlerin buna göre değişen ürün ve pazar stratejileri (sonuç). Doğru seçenek iki öğeyi birlikte taşır. 'Geniş aile' ve 'tek kişilik hanelerin azalması' metnin tersidir; 'küçük ev aletlerinin arızası' ve 'paketleme teknolojisi' metinde geçen bir ayrıntıyı başlığa yükseltir. Başlık sorusunda ne çok dar ne çok geniş seçeneği seçin.",
+     "l": 3
+    },
+    {
+     "q": "서울을 비롯한 여러 도시에서 공유 자전거 서비스가 운영되고 있다. 이용자는 스마트폰 앱으로 가까운 대여소를 찾아 자전거를 빌리고, 목적지 근처의 대여소에 반납하면 된다. 이 서비스는 짧은 거리를 이동할 때 자동차 대신 자전거를 이용하게 하여 교통 체증과 대기 오염을 줄이는 데 기여한다. 그러나 일부 이용자가 자전거를 아무 곳에나 세워 두거나 함부로 다루어 관리 비용이 늘어나는 문제도 생기고 있다. 이에 운영 기관은 지정된 장소에 반납하지 않으면 추가 요금을 부과하는 제도를 검토하고 있다.\n\n윗글의 내용과 일치하는 것은?",
+     "o": [
+      "공유 자전거 때문에 대기 오염이 더 심해졌다.",
+      "공유 자전거는 주로 장거리 이동을 위해 만들어졌다.",
+      "운영 기관은 이미 추가 요금 제도를 시행하고 있다.",
+      "자전거는 반드시 빌린 대여소에 다시 반납해야 한다.",
+      "이용자는 스마트폰 앱으로 가까운 대여소의 위치를 확인할 수 있다."
+     ],
+     "a": 4,
+     "e": "Metnin ikinci cümlesi kullanıcının akıllı telefon uygulamasıyla yakındaki istasyonu bulduğunu söyler; doğru seçenek bunun yeniden ifadesidir. Bisiklet varış noktasına yakın istasyona bırakılabilir, yani 'mutlaka aynı istasyon' yanlıştır; hizmet kısa mesafeler içindir; ek ücret sistemi 'inceleniyor' (검토하고 있다), henüz uygulanmıyor; hizmet hava kirliliğini azaltmaya katkı sağlar. Mutlak ifadeler (반드시, 이미) uyarı işaretidir.",
+     "l": 1
+    },
+    {
+     "q": "서울을 비롯한 여러 도시에서 공유 자전거 서비스가 운영되고 있다. 이용자는 스마트폰 앱으로 가까운 대여소를 찾아 자전거를 빌리고, 목적지 근처의 대여소에 반납하면 된다. 이 서비스는 짧은 거리를 이동할 때 자동차 대신 자전거를 이용하게 하여 교통 체증과 대기 오염을 줄이는 데 기여한다. 그러나 일부 이용자가 자전거를 아무 곳에나 세워 두거나 함부로 다루어 관리 비용이 늘어나는 문제도 생기고 있다. 이에 운영 기관은 지정된 장소에 반납하지 않으면 추가 요금을 부과하는 제도를 검토하고 있다.\n\n글쓴이가 지적한 공유 자전거 서비스의 문제점으로 가장 알맞은 것은?",
+     "o": [
+      "일부 이용자의 무책임한 사용으로 관리 비용이 늘어나고 있다.",
+      "이용 요금이 비싸서 이용자가 크게 줄었다.",
+      "자전거 때문에 교통 체증이 심해지고 있다.",
+      "대여소가 너무 적어서 자전거를 빌리기 어렵다.",
+      "스마트폰 앱이 자주 고장 나서 불편하다."
+     ],
+     "a": 0,
+     "e": "Sorun 그러나 ile başlayan dördüncü cümlede açıkça verilir: bazı kullanıcılar bisikleti rastgele yerlere bırakıyor ya da özensiz kullanıyor, bu da yönetim maliyetini artırıyor. Doğru seçenek 함부로 다루다 'hor kullanmak' ifadesini 무책임한 사용 ile yeniden ifade eder. İstasyon sayısı, ücret ve uygulama arızası metinde geçmez; trafik sıkışıklığı ise hizmetin azalttığı bir sorundur. Sorun soruları genellikle 그러나 cümlesinde yanıtlanır.",
+     "l": 2
+    },
+    {
+     "q": "서울을 비롯한 여러 도시에서 공유 자전거 서비스가 운영되고 있다. 이용자는 스마트폰 앱으로 가까운 대여소를 찾아 자전거를 빌리고, 목적지 근처의 대여소에 반납하면 된다. 이 서비스는 짧은 거리를 이동할 때 자동차 대신 자전거를 이용하게 하여 교통 체증과 대기 오염을 줄이는 데 기여한다. 그러나 일부 이용자가 자전거를 아무 곳에나 세워 두거나 함부로 다루어 관리 비용이 늘어나는 문제도 생기고 있다. 이에 운영 기관은 지정된 장소에 반납하지 않으면 추가 요금을 부과하는 제도를 검토하고 있다.\n\n밑줄 친 '기여한다'와 바꾸어 쓸 수 있는 말로 가장 알맞은 것은? (이 서비스는 … 대기 오염을 줄이는 데 기여한다.)",
+     "o": [
+      "요구한다",
+      "이바지한다",
+      "방해한다",
+      "의존한다",
+      "반대한다"
+     ],
+     "a": 1,
+     "e": "기여하다 (寄與) 'katkıda bulunmak' demektir ve -는 데 기여하다 kalıbıyla 'bir şeyin gerçekleşmesine katkı sağlamak' anlamına gelir. Öz Korece eş anlamlısı 이바지하다'dır ve aynı kalıpla (-는 데 이바지하다) kullanılır. 방해하다 'engellemek' tersidir; 요구하다 'talep etmek', 반대하다 'karşı çıkmak', 의존하다 'bağımlı olmak' bağlama uymaz. Kelime-anlam sorularında seçeneği cümleye yerleştirip yeniden okuyun.",
+     "l": 3
+    },
+    {
+     "q": "김치와 된장 같은 한국의 발효 식품은 미생물의 작용으로 만들어진다. 발효 과정에서 생긴 유산균은 장 건강에 도움을 주는 것으로 알려져 있다. 과거에는 겨울철 채소를 오래 보관하기 위한 방법으로 발효가 활용되었지만, 오늘날에는 건강식품으로서의 가치가 더 주목받고 있다. 다만 일부 발효 식품은 나트륨 함량이 높으므로 지나치게 많이 먹는 것은 바람직하지 않다.\n\n윗글의 내용과 일치하지 않는 것은?",
+     "o": [
+      "발효 식품은 미생물의 작용으로 만들어진다.",
+      "유산균은 장 건강에 도움을 준다고 알려져 있다.",
+      "발효 식품은 나트륨이 거의 없어서 마음껏 먹어도 된다.",
+      "오늘날 발효 식품은 건강식품으로 주목받고 있다.",
+      "발효는 원래 채소를 오래 보관하기 위한 방법으로 쓰였다."
+     ],
+     "a": 2,
+     "e": "Metnin son cümlesi bazı fermente gıdaların sodyum oranının yüksek olduğunu ve aşırı tüketimin doğru olmadığını söyler; 'sodyum yok, dilediğin kadar ye' seçeneği bununla çelişir. Diğer dört seçenek sırasıyla üçüncü, ikinci, birinci ve üçüncü cümlelerin doğru yeniden ifadeleridir. 'Uyuşmayan' sorusunda soru kökünü işaretleyin; dört doğru bilgiyi tek tek metinde bulup eleyerek ilerleyin.",
+     "l": 1
+    },
+    {
+     "q": "김치와 된장 같은 한국의 발효 식품은 미생물의 작용으로 만들어진다. 발효 과정에서 생긴 유산균은 장 건강에 도움을 주는 것으로 알려져 있다. 과거에는 겨울철 채소를 오래 보관하기 위한 방법으로 발효가 활용되었지만, 오늘날에는 건강식품으로서의 가치가 더 주목받고 있다. 다만 일부 발효 식품은 나트륨 함량이 높으므로 지나치게 많이 먹는 것은 바람직하지 않다.\n\n'다만'으로 시작하는 마지막 문장의 역할로 가장 알맞은 것은?",
+     "o": [
+      "발효 식품이 생겨난 원인을 설명한다.",
+      "완전히 새로운 주제로 화제를 바꾼다.",
+      "앞에서 말한 장점에 대해 주의할 점을 덧붙인다.",
+      "앞 내용의 구체적인 예를 든다.",
+      "앞 내용을 다른 말로 반복하여 요약한다."
+     ],
+     "a": 2,
+     "e": "다만 'yalnız, ancak şu var ki' önceki olumlu yargıya bir kısıtlama ya da uyarı ekler. Son cümle fermente gıdaların yararlarını reddetmeden sodyum konusunda dikkat edilmesi gerekeni belirtir. Örnek vermek (예를 들어), özetlemek (즉), konu değiştirmek (한편) ve neden açıklamak bu cümlenin işlevi değildir. Cümle işlevi sorularında başındaki bağlaç zarfının görevi doğrudan cevabı verir.",
+     "l": 2
+    },
+    {
+     "q": "김치와 된장 같은 한국의 발효 식품은 미생물의 작용으로 만들어진다. 발효 과정에서 생긴 유산균은 장 건강에 도움을 주는 것으로 알려져 있다. 과거에는 겨울철 채소를 오래 보관하기 위한 방법으로 발효가 활용되었지만, 오늘날에는 건강식품으로서의 가치가 더 주목받고 있다. 다만 일부 발효 식품은 나트륨 함량이 높으므로 지나치게 많이 먹는 것은 바람직하지 않다.\n\n글쓴이의 태도로 가장 알맞은 것은?",
+     "o": [
+      "발효 식품의 역사적 가치만을 일방적으로 강조한다.",
+      "발효 식품의 장점을 인정하면서도 적절한 양을 섭취할 것을 권한다.",
+      "발효 식품은 건강에 해로우므로 먹지 말 것을 주장한다.",
+      "발효 식품을 대체할 새로운 식품의 개발을 촉구한다.",
+      "발효 식품에 대해 아무런 평가도 하지 않고 사실만 나열한다."
+     ],
+     "a": 1,
+     "e": "Yazar fermente gıdaların bağırsak sağlığına yararını ve günümüzdeki değerini kabul eder, ardından 다만 ile aşırı tüketime karşı uyarır; 바람직하지 않다 'uygun değildir' değerlendirme bildiren bir ifadedir. Bu, 'dengeli, ölçülü tüketimi öneren' bir tutumdur. 'Hiç yemeyin' aşırıdır; 'yalnız tarihsel değer' metnin bugünkü sağlık vurgusunu yok sayar; 'hiç değerlendirme yok' 바람직하지 않다 ile çelişir; 'yeni gıda geliştirilmesi' metinde yoktur.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

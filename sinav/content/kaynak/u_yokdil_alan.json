@@ -1,0 +1,1615 @@
+{
+ "id": "u_yokdil_alan",
+ "name": "YÖKDİL Alan Okuması ve Terminoloji",
+ "color": "0xFF4E6A2E",
+ "topics": [
+  {
+   "id": "uyka_fen",
+   "title": "Fen Bilimleri: Akademik Terim ve Alan Metinleri (YÖKDİL Fen)",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sınavın yapısı",
+     "YÖKDİL Fen Bilimleri oturumu 80 soru ve 180 dakikadır; her doğru 1,25 puandır ve yanlışlar doğruyu götürmez. Soru sırası genel olarak şöyledir: kelime ve dil bilgisi boşlukları, iki cloze metni, cümle tamamlama, İngilizce-Türkçe ve Türkçe-İngilizce çeviri, paragraf tamamlama, anlamı bozan cümle ve okuma parçaları. Güncel dağılımı ÖSYM kılavuzundan kontrol edin."
+    ],
+    [
+     "Hedef düzey",
+     "Sorular çoğunlukla B1+ ile C1 arası akademik okuma becerisi ister. Kelime ve temel dil bilgisi soruları B1-B2, bağlaç ve cümle tamamlama B2, çeviri ve uzun okuma parçalarının çıkarım soruları B2-C1 düzeyindedir. Fen metinleri fizik, kimya, biyoloji, yer bilimleri, çevre ve mühendislik dergilerinden uyarlanmış ansiklopedik dildedir."
+    ],
+    [
+     "Fen terminolojisi",
+     "Fen metinlerinde süreç fiilleri (accelerate, dissolve, emit, absorb, decay, erode), ölçüm ve deney sözcükleri (sample, yield, measure, calibrate, replicate) ve malzeme sıfatları (ductile, brittle, volatile, inert, soluble) sık geçer. Latince-Yunanca kökler (thermo-, hydro-, geo-, photo-, -lysis, -meter) bilinmeyen terimi tahmin etmeyi sağlar."
+    ],
+    [
+     "Akademik fiil ve öbek fiiller",
+     "Bilim dilinde rule out (dışlamak), account for (açıklamak/hesaba katmak), give rise to (yol açmak), carry out (yürütmek), bring about (neden olmak) gibi öbek fiiller kelime sorularının gözdesidir. Şıklarda biçimce benzer öbek fiiller verilir; cümlenin mantığına uyanı seçmek gerekir."
+    ],
+    [
+     "Dil bilgisi odakları",
+     "Fen metinleri edilgen yapı (is measured, has been observed), geçmişe yönelik tahmin kipleri (might have been caused, must have formed), koşul cümleleri, ilgi yan cümleleri (which, whose), indirgenmiş yapılar ve devrik cümlelerle (Not only does..., Only after... did) doludur. Zaman uyumu ve bağlaç anlamı en çok puan getiren konulardır."
+    ],
+    [
+     "Cloze ve cümle tamamlama",
+     "Cloze metninde önce paragrafın ana fikrini, sonra boşluğun hemen öncesi ve sonrasındaki dil bilgisi ipuçlarını kullanın. Cümle tamamlamada bağlacın anlamı (although: zıtlık, since: neden, unless: olumsuz koşul) ve zaman uyumu belirleyicidir; dil bilgisi açısından doğru ama anlamca çelişen şıklar en güçlü çeldiricilerdir."
+    ],
+    [
+     "Çeviri soruları",
+     "Çeviride önce öznenin ve ana yüklemin karşılığını bulun, sonra olumsuzluk, zaman, kip ve nicelik sözcüklerini (less than, roughly, almost certainly) şıklarla karşılaştırın. Doğru şık anlamı eksiksiz aktarır; çeldiriciler genellikle bir nicelik, bir olumsuzluk ya da neden-sonuç ilişkisini bozar."
+    ],
+    [
+     "Paragraf soruları",
+     "Paragraf tamamlamada boşluktan önceki ve sonraki cümleyi bağlayan köprü cümleyi arayın; zamir ve bağlaç ipuçları kritiktir. Anlamı bozan cümle sorusunda konuyu değil odağı izleyin: aynı konudan söz edip akışı kesen cümle bozan cümledir. Okuma parçalarında soru kökündeki anahtar sözcükle metinde ilgili cümleyi bulun, sonra eş anlamlı ifadeyle verilmiş şıkkı seçin."
+    ]
+   ],
+   "mustKnow": [
+    "YÖKDİL: 80 soru, 180 dakika, her doğru 1,25 puan, yanlış doğruyu götürmez; boş bırakmak yerine eleyerek işaretlemek mantıklıdır.",
+    "Fen kitapçığındaki metinler fizik, kimya, biyoloji, yer bilimleri, çevre ve mühendislik alanlarındandır; alan bilgisi değil İngilizce okuma ölçülür.",
+    "ductile (sünek) ↔ brittle (kırılgan); volatile (uçucu); inert (tepkimeye girmeyen); soluble (çözünür); opaque (ışık geçirmeyen).",
+    "rule out = olasılığı dışlamak; account for = açıklamak/oluşturmak; give rise to = yol açmak; carry out = yürütmek.",
+    "Since + geçmiş tarih → ana cümlede present perfect: Since it was discovered in 1995, scientists have found...",
+    "might/may/could have + V3 = geçmişe dönük olasılık; must have + V3 = güçlü çıkarım; should have + V3 = yapılmalıydı ama yapılmadı.",
+    "Devrik yapı: Not only does X..., but it also...; Only after X had been done did Y...; Had X not happened, Y would have...",
+    "However + sıfat/zarf + özne + yüklem = ne kadar ... olursa olsun (However carefully they worked...).",
+    "Anlamı bozan cümle çoğu zaman aynı anahtar sözcüğü taşır ama paragrafın odağından (süreç, neden, sonuç) sapar.",
+    "Okumada \"It can be inferred\" sorusunda metinde açıkça yazanı değil, ondan zorunlu olarak çıkanı seçin; aşırı genelleme (all, always, never) içeren şıklar çoğu zaman yanlıştır."
+   ],
+   "haps": [
+    {
+     "f": "ductile / brittle",
+     "b": "ductile: tel hâline çekilebilen, sünek. brittle: kolay kırılan, gevrek. Metal teller sünek, cam ve seramik kırılgandır.",
+     "hot": true
+    },
+    {
+     "f": "rule out vs. account for",
+     "b": "rule out: bir olasılığı dışlamak (rule out contamination). account for: açıklamak ya da bir oranı oluşturmak (accounts for 30% of emissions)."
+    },
+    {
+     "f": "Geçmişe dönük tahmin kipleri",
+     "b": "must have been caused: kesine yakın çıkarım. might/could have been caused: olasılık. cannot have been caused: kesin olumsuz çıkarım.",
+     "hot": true
+    },
+    {
+     "f": "Fen metinlerinde sık önekler",
+     "b": "thermo- (ısı), hydro- (su), geo- (yer), photo- (ışık), bio- (yaşam), micro- (küçük), -lysis (ayrışma), -meter (ölçer)."
+    },
+    {
+     "f": "Anlamı bozan cümle nasıl yakalanır?",
+     "b": "Her cümlenin işlevini yazın (tanım, süreç, sonuç...). Konu aynı kalsa da odağı başka yöne çeviren, bir sonraki cümlenin zamirine bağlanamayan cümle bozandır."
+    },
+    {
+     "f": "Çeviride 3 kontrol noktası",
+     "b": "1) Özne ve ana yüklem, 2) zaman/kip/olumsuzluk, 3) nicelik ve derece sözcükleri (less than, roughly, almost certainly). Bir tanesi bozuksa şık elenir."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Because the new alloy is highly ----, it can be drawn into thin wires without breaking.",
+     "o": [
+      "ductile",
+      "brittle",
+      "volatile",
+      "opaque",
+      "inert"
+     ],
+     "a": 0,
+     "e": "Kelime sorusu (B1-B2). \"Kırılmadan ince tel hâline çekilebilir\" ifadesi sünekliği tanımlar: ductile. brittle (kırılgan) tam tersidir; volatile (uçucu) sıvılar için, opaque (ışık geçirmeyen) optik özellik için, inert (tepkimeye girmeyen) kimyasal özellik için kullanılır; hiçbiri tel çekilebilirlikle ilgili değildir.",
+     "l": 1
+    },
+    {
+     "q": "Researchers must ---- the possibility that the observed signal is caused by instrument noise before they can claim a genuine discovery.",
+     "o": [
+      "set up",
+      "rule out",
+      "bring about",
+      "take over",
+      "look up"
+     ],
+     "a": 1,
+     "e": "Öbek fiil sorusu (B2). Bir keşfi ilan etmeden önce sinyalin cihaz gürültüsünden kaynaklanma olasılığını dışlamak gerekir: rule out the possibility. set up (kurmak), bring about (neden olmak), take over (devralmak) ve look up (sözlükte aramak) \"possibility\" ile anlamlı bir eşdizim kurmaz; bring about olasılığa \"yol açmak\" anlamı vererek mantığı tersine çevirir.",
+     "l": 3
+    },
+    {
+     "q": "The catalyst ---- the reaction considerably, reducing the time required for completion from several hours to a few minutes.",
+     "o": [
+      "inhibits",
+      "dilutes",
+      "accelerates",
+      "neutralises",
+      "evaporates"
+     ],
+     "a": 2,
+     "e": "Kelime sorusu (B1). Cümlenin ikinci yarısı süreyi saatlerden dakikalara indirdiğini söylüyor; katalizör tepkimeyi hızlandırır: accelerates. inhibits (engellemek) zıt anlamlıdır; dilutes (seyreltmek), neutralises (nötrleştirmek) ve evaporates (buharlaşmak/buharlaştırmak) tepkime süresinin kısalmasını açıklamaz.",
+     "l": 1
+    },
+    {
+     "q": "Data from the two independent laboratories were remarkably ----, which greatly strengthened confidence in the reported measurement.",
+     "o": [
+      "ambiguous",
+      "negligible",
+      "redundant",
+      "consistent",
+      "arbitrary"
+     ],
+     "a": 3,
+     "e": "Kelime sorusu (B1-B2). İki bağımsız laboratuvarın verisinin ölçüme güveni artırması, verilerin birbiriyle tutarlı olmasıyla mümkündür: consistent. ambiguous (belirsiz) ve arbitrary (keyfî) güveni azaltır; negligible (önemsiz derecede küçük) ve redundant (gereksiz, fazlalık) güvenle mantıksal bağ kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Groundwater contamination may remain undetected for decades because pollutants ---- only slowly through successive layers of rock and soil.",
+     "o": [
+      "erode",
+      "condense",
+      "ignite",
+      "coagulate",
+      "percolate"
+     ],
+     "a": 4,
+     "e": "Alan terimi (B2-C1). Kirleticilerin kaya ve toprak katmanları arasından yavaşça sızması percolate fiiliyle anlatılır. erode (aşındırmak), condense (yoğuşmak), ignite (tutuşmak) ve coagulate (pıhtılaşmak) sıvının gözenekli ortamdan geçişini anlatmaz. \"through layers\" edatı da hareket bildiren fiil ister.",
+     "l": 3
+    },
+    {
+     "q": "Since the first exoplanet orbiting a Sun-like star ---- in 1995, astronomers ---- thousands of such worlds.",
+     "o": [
+      "was discovered / have identified",
+      "has been discovered / identified",
+      "is discovered / had identified",
+      "had been discovered / will identify",
+      "would be discovered / are identifying"
+     ],
+     "a": 0,
+     "e": "Zaman uyumu (B1). \"since\" sonrasında belirli geçmiş zaman (in 1995) simple past ister, gezegen keşfedildiği için edilgen: was discovered. Ana cümle geçmişten bugüne süren durumu anlatır: present perfect \"have identified\". Diğer şıklarda ya since-yan cümlesinde present perfect ya da ana cümlede past perfect/gelecek zaman gibi uyumsuz zamanlar var.",
+     "l": 1
+    },
+    {
+     "q": "The unexpected peak in the spectrum ---- by contamination of the sample, but the researchers were unable to confirm this.",
+     "o": [
+      "must cause",
+      "might have been caused",
+      "should have caused",
+      "can be causing",
+      "will have caused"
+     ],
+     "a": 1,
+     "e": "Kip ve edilgen yapı (B2). Geçmişteki bir olay için emin olunmayan bir açıklama (doğrulayamadılar) \"might have been + V3\" ile verilir; özne (peak) etkilendiği için edilgen gerekir. must cause şimdiki zamanlı ve kesin; should have caused eleştiri bildirir ve etken; can be causing ve will have caused zaman ve çatı bakımından uymaz.",
+     "l": 2
+    },
+    {
+     "q": "Graphene, ---- consists of a single layer of carbon atoms arranged in a hexagonal lattice, is stronger than steel of the same thickness.",
+     "o": [
+      "that",
+      "whose",
+      "which",
+      "where",
+      "what"
+     ],
+     "a": 2,
+     "e": "İlgi zamiri (B1). Virgüllerle ayrılmış, ek bilgi veren (non-defining) ilgi cümlesinde şey için which kullanılır; that bu tür cümlede kullanılmaz. whose sonrasında isim gerekir (whose structure...), where yer bildirir, what ise önünde isim olmadan kullanılır. Boşluktan sonra doğrudan fiil (consists) geldiği için özne konumunda which gerekir.",
+     "l": 1
+    },
+    {
+     "q": "---- the reaction is highly exothermic, the vessel must be cooled continuously to prevent a dangerous rise in pressure.",
+     "o": [
+      "Although",
+      "Unless",
+      "Whereas",
+      "Since",
+      "Even if"
+     ],
+     "a": 3,
+     "e": "Bağlaç (B1-B2). Tepkimenin çok ekzotermik olması kabın sürekli soğutulmasının nedenidir; neden bildiren Since gerekir. Although ve Whereas zıtlık, Unless olumsuz koşul (eğer ... değilse), Even if varsayımsal zıtlık bildirir; hiçbiri ısı açığa çıkması ile soğutma zorunluluğu arasındaki neden-sonuç ilişkisini kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "If the Earth's rotational axis ---- not tilted relative to its orbital plane, there ---- no seasons as we know them.",
+     "o": [
+      "was / will be",
+      "had been / would have",
+      "is / would be",
+      "has been / had been",
+      "were / would be"
+     ],
+     "a": 4,
+     "e": "Koşul cümlesi (B2). Dünya ekseni şu anda eğiktir; durum bugüne dair gerçek dışı bir varsayımdır, bu nedenle ikinci tip koşul gerekir: If + were (akademik dilde was yerine), ana cümlede would be. was / will be birinci tip ile karışmıştır; had been / would have yapı olarak eksiktir; is / would be ve has been / had been zaman uyumu taşımaz.",
+     "l": 2
+    },
+    {
+     "q": "Not only ---- the new solid-state battery charge faster than conventional cells, but it also lasts about twice as long.",
+     "o": [
+      "does",
+      "is",
+      "has",
+      "it does",
+      "it is"
+     ],
+     "a": 0,
+     "e": "Devrik yapı (C1). \"Not only\" cümle başına geldiğinde soru düzeni gerekir: Not only + yardımcı fiil + özne + yüklem. Yüklem \"charge\" yalın olduğu için yardımcı fiil does olmalıdır. is ve has ana fiil \"charge\" ile uyuşmaz; \"it does\" ve \"it is\" devrik düzen yerine düz düzen kurar ve cümlede ikinci bir özne yaratır.",
+     "l": 3
+    },
+    {
+     "q": "---- carefully the samples were stored, some degradation of the organic compounds was still observed after six months.",
+     "o": [
+      "Whatever",
+      "However",
+      "Although",
+      "Despite",
+      "Even"
+     ],
+     "a": 1,
+     "e": "Zıtlık bildiren özel yapı (C1). \"However + zarf/sıfat + özne + yüklem\" kalıbı \"ne kadar ... olursa olsun\" anlamı verir: However carefully the samples were stored. Whatever isim ister; Although tam cümle ister, \"Although carefully the samples...\" dizilişi bozuktur; Despite isim ya da -ing alır; Even tek başına bağlaç değildir.",
+     "l": 3
+    },
+    {
+     "q": "Cloze: \"Plate tectonics explains how the Earth's rigid outer shell is divided into large plates that move slowly ---- the hotter, more ductile mantle beneath them. Where two plates collide, one may sink below the other, producing deep trenches and chains of volcanoes.\" Which option best fills the blank?",
+     "o": [
+      "into",
+      "beyond",
+      "over",
+      "against",
+      "among"
+     ],
+     "a": 2,
+     "e": "Cloze, edat (B2). Levhalar altlarındaki mantonun üzerinde hareket eder: move over the mantle beneath them. into içine girmeyi, beyond ötesini, among çok sayıda öğe arasını anlatır. against \"çarpmak, karşı koymak\" çağrışımı taşır ve \"beneath them\" ifadesiyle verilen alt-üst konumunu karşılamaz.",
+     "l": 2
+    },
+    {
+     "q": "Cloze: \"Antibiotic-resistant bacteria were long thought to be a problem confined to hospitals. ----, recent surveys show that resistance genes are also widespread in rivers, wastewater and agricultural soils.\" Which option best fills the blank?",
+     "o": [
+      "Therefore",
+      "Similarly",
+      "In other words",
+      "However",
+      "For instance"
+     ],
+     "a": 3,
+     "e": "Cloze, geçiş ifadesi (B2). İlk cümle eski inancı (sorun hastanelerle sınırlı), ikinci cümle bu inancı çürüten yeni bulguyu verir; zıtlık bağlacı However gerekir. Therefore sonuç, Similarly benzerlik, In other words yeniden ifade, For instance örnek bildirir. \"were long thought\" kalıbı genellikle ardından bir zıtlık geleceğinin işaretidir.",
+     "l": 2
+    },
+    {
+     "q": "Cloze: \"Lithium-ion batteries store and release energy by ---- lithium ions back and forth between two electrodes through a liquid electrolyte.\" Which option best fills the blank?",
+     "o": [
+      "shuttle",
+      "to shuttle",
+      "shuttled",
+      "shuttles",
+      "shuttling"
+     ],
+     "a": 4,
+     "e": "Cloze, fiil biçimi (B1). \"by\" bir edattır ve edattan sonra fiil -ing (gerund) almalıdır: by shuttling. Yalın fiil (shuttle), to-mastar, geçmiş zaman/ortaç (shuttled) ve çekimli fiil (shuttles) edattan sonra kullanılamaz. Bu kural \"by + -ing = ... yaparak\" anlamını verir ve sınavda çok sık sorulur.",
+     "l": 1
+    },
+    {
+     "q": "Although wind power is now cheaper than coal-fired electricity in many regions, ----.",
+     "o": [
+      "its output varies with the weather and must be balanced by storage or other sources",
+      "it is therefore the most reliable source of electricity at all times",
+      "coal plants have been closed for exactly this reason",
+      "because the turbines are becoming larger each year",
+      "which makes it the least expensive option everywhere"
+     ],
+     "a": 0,
+     "e": "Cümle tamamlama (B2). Although zıtlık ister: rüzgâr ucuzdur AMA bir dezavantajı vardır. Doğru şık değişken üretimi ve dengeleme ihtiyacını söyler. \"therefore\" ile kurulan şık zıtlığı bozar; kömür santrallerinin kapanması zıtlık değil sonuçtur; \"because\" ve \"which\" ile başlayan şıklar tam bir ana cümle oluşturmadığı için dil bilgisi açısından da hatalıdır.",
+     "l": 2
+    },
+    {
+     "q": "----, the research team decided to repeat the experiment with a much larger sample.",
+     "o": [
+      "Unless the initial results were inconclusive",
+      "Since the initial results were inconclusive",
+      "So that the hypothesis had already been rejected",
+      "Whereas a larger sample is always more expensive",
+      "Even though no further data were needed"
+     ],
+     "a": 1,
+     "e": "Cümle tamamlama (B1-B2). Deneyi daha büyük örneklemle tekrarlamanın mantıklı nedeni ilk sonuçların kesin olmamasıdır: Since + neden. Unless olumsuz koşul olup geçmiş bir karara uymaz; So that amaç bildirir ve past perfect ile anlamsızdır; Whereas zıtlık kurar ama ana cümleyle karşıtlık yoktur; \"Even though no further data were needed\" deneyi tekrarlama gerekçesiyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "The closer a planet orbits to its star, ----.",
+     "o": [
+      "the more slowly it completes each orbit",
+      "its gravity had been weaker than expected",
+      "the shorter its orbital period tends to be",
+      "although it receives less radiation",
+      "so that its surface becomes colder"
+     ],
+     "a": 2,
+     "e": "Karşılaştırma yapısı (B2). \"The + karşılaştırma ..., the + karşılaştırma ...\" kalıbı ikinci kısımda da \"the + -er\" ister. Doğru şık hem yapıya hem bilimsel gerçeğe uyar: yıldıza yakın gezegenin yılı daha kısadır. \"the more slowly\" yapıya uysa da bilgisel olarak yanlıştır; diğer üç şık kalıbı tamamlamaz ve ayrıca anlamca hatalıdır.",
+     "l": 2
+    },
+    {
+     "q": "Unless engineers account for thermal expansion when designing long steel bridges, ----.",
+     "o": [
+      "the steel will never change its shape",
+      "they would have used concrete instead",
+      "which is why expansion joints are unnecessary",
+      "the structures may crack or buckle during periods of extreme heat",
+      "as long as temperatures remain constant"
+     ],
+     "a": 3,
+     "e": "Koşul (B2). Unless = if ... not: \"Mühendisler ısıl genleşmeyi hesaba katmazsa\" ifadesinin mantıklı sonucu yapının çatlaması ya da bükülmesidir; birinci tip koşulda may/will uygundur. \"would have used\" üçüncü tip koşul ister; \"never change its shape\" mantıkla çelişir; which ve as long as ile başlayan şıklar ana cümle kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Only after the spectrometer had been recalibrated against a certified standard ----.",
+     "o": [
+      "the team obtained readings that agreed with the reference values",
+      "had the readings been recorded before the calibration",
+      "the readings would have agreed with the reference values",
+      "the team obtaining consistent and reliable readings",
+      "did the team obtain readings that agreed with the reference values"
+     ],
+     "a": 4,
+     "e": "Devrik yapı (C1). \"Only after ...\" cümle başında olumsuz/kısıtlayıcı zarf öbeği olarak ana cümlede devrik düzen ister: did + özne + yalın fiil. Düz düzenli şık bu yüzden yanlıştır. \"had the readings been recorded before\" devrik olsa da kalibrasyondan önce kaydedilme anlamı mantığa ters düşer; would have şıkkı koşul gerektirir; -ing ile biten şıkta çekimli yüklem yoktur.",
+     "l": 3
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"Despite decades of research, the precise mechanism by which some superconductors lose all electrical resistance at relatively high temperatures remains poorly understood.\"",
+     "o": [
+      "Onlarca yıllık araştırmaya rağmen bazı süper iletkenlerin görece yüksek sıcaklıklarda tüm elektrik dirençlerini hangi kesin mekanizmayla yitirdiği hâlâ iyi anlaşılamamıştır.",
+      "Onlarca yıldır süren araştırmalar sayesinde bazı süper iletkenlerin yüksek sıcaklıklarda dirençlerini kaybetme mekanizması tam olarak anlaşılmıştır.",
+      "Bazı süper iletkenlerin görece düşük sıcaklıklarda elektrik dirençlerini kaybetmesinin nedeni, onlarca yıllık araştırmaya rağmen bilinmemektedir.",
+      "Onlarca yıllık araştırma, tüm süper iletkenlerin görece yüksek sıcaklıklarda elektrik direncini yitirdiğini kesin olarak göstermiştir.",
+      "Görece yüksek sıcaklıklarda direncini yitiren süper iletkenler üzerine araştırmalar onlarca yıldır sürse de bu malzemelerin üretimi hâlâ zordur."
+     ],
+     "a": 0,
+     "e": "İngilizce-Türkçe çeviri (B2-C1). Despite = rağmen; remains poorly understood = hâlâ iyi anlaşılamamıştır; relatively high = görece yüksek. \"sayesinde ... tam olarak anlaşılmıştır\" anlamı tersine çevirir; \"düşük sıcaklıklarda\" bilgiyi bozar; \"tüm süper iletkenler\" nicelik hatasıdır (some = bazı); üretim zorluğundan söz eden şık kaynakta olmayan bilgi ekler.",
+     "l": 3
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all known marine species.\"",
+     "o": [
+      "Mercan resifleri okyanus tabanının yaklaşık dörtte birini kaplar ve bilinen deniz türlerinin yüzde birinden azını barındırır.",
+      "Mercan resifleri okyanus tabanının yüzde birinden azını kaplamasına karşın bilinen tüm deniz türlerinin kabaca dörtte birini barındırır.",
+      "Okyanus tabanının yüzde birinden azını kaplayan mercan resifleri, deniz türlerinin dörtte birinin yok olmasına neden olur.",
+      "Bilinen deniz türlerinin dörtte biri, okyanus tabanının yüzde birinden azını kaplayan mercan resiflerinde yaşamaz.",
+      "Mercan resifleri okyanus tabanının yalnızca yüzde birini kaplasa da deniz türlerinin büyük çoğunluğunu destekler."
+     ],
+     "a": 1,
+     "e": "İngilizce-Türkçe çeviri (B1-B2). less than one percent = yüzde birinden az; yet = buna karşın; roughly a quarter = kabaca dörtte bir; support = barındırmak/desteklemek. İkinci şık oranların yerini değiştirir; \"yok olmasına neden olur\" ve \"yaşamaz\" anlamı bozar; son şık \"yüzde birinden azı\" yerine \"yüzde biri\", \"dörtte bir\" yerine \"büyük çoğunluk\" diyerek iki nicelik hatası yapar.",
+     "l": 1
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"Had the probe's heat shield not been redesigned after the earlier failure, the mission would almost certainly have been lost during atmospheric entry.\"",
+     "o": [
+      "Sondanın ısı kalkanı önceki başarısızlığa rağmen yeniden tasarlanmadığı için görev atmosfere giriş sırasında kaybedildi.",
+      "Önceki başarısızlıkta ısı kalkanı yeniden tasarlanmış olsaydı, sonda atmosfere girişte kaybolmazdı.",
+      "Önceki başarısızlığın ardından sondanın ısı kalkanı yeniden tasarlanmamış olsaydı, görev atmosfere giriş sırasında neredeyse kesinlikle kaybedilmiş olurdu.",
+      "Sondanın ısı kalkanı yeniden tasarlandığı için görev, önceki başarısızlığın aksine, atmosfere girişte büyük olasılıkla başarıya ulaşacaktır.",
+      "Görev atmosfere giriş sırasında neredeyse kesinlikle kaybedilecekti; bu nedenle ısı kalkanı önceki başarısızlıktan önce yeniden tasarlandı."
+     ],
+     "a": 2,
+     "e": "Devrik koşul çevirisi (C1). \"Had ... not been redesigned\" = \"yeniden tasarlanmamış olsaydı\" (üçüncü tip, gerçekleşmemiş geçmiş); \"would almost certainly have been lost\" = \"neredeyse kesinlikle kaybedilmiş olurdu\". Birinci çeldirici gerçek dışı varsayımı gerçek olay gibi verir; ikincisi olumsuzluğu kaldırıp bilgiyi değiştirir; üçüncüsü gelecek zamana kayar; sonuncusu zaman sırasını bozar.",
+     "l": 3
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Bu çalışmada, sıcaklık arttıkça enzim etkinliğinin belirli bir noktaya kadar yükseldiği, ardından hızla düştüğü gösterilmiştir.\"",
+     "o": [
+      "This study shows that enzyme activity rises steadily as long as temperature continues to increase.",
+      "In this study, enzyme activity was found to drop first and then rise rapidly as temperature increased.",
+      "This study has shown that temperature rises up to a certain point as enzyme activity increases.",
+      "This study has shown that, as temperature rises, enzyme activity increases up to a certain point and then drops sharply.",
+      "As enzyme activity decreases sharply, this study has shown that temperature reaches a certain point."
+     ],
+     "a": 3,
+     "e": "Türkçe-İngilizce çeviri (B1-B2). \"arttıkça\" = as temperature rises; \"belirli bir noktaya kadar\" = up to a certain point; \"ardından hızla düştüğü\" = then drops sharply. \"rises steadily as long as\" düşüşü yok sayar; \"drop first and then rise\" sırayı tersine çevirir; dördüncü şık özne ile nesneyi (sıcaklık-enzim) yer değiştirir; son şık neden-sonuç ilişkisini bozar.",
+     "l": 1
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Elde edilen bulgular, söz konusu bileşiğin hem toksik olmadığını hem de suda kolayca çözündüğünü ortaya koymaktadır.\"",
+     "o": [
+      "The findings reveal that the compound in question is neither toxic nor soluble in water.",
+      "The findings suggest that the compound becomes toxic whenever it dissolves easily in water.",
+      "Although the compound is non-toxic, the findings reveal that it hardly dissolves in water.",
+      "The findings obtained reveal whether the compound in question is toxic or easily dissolved in water.",
+      "The findings obtained reveal that the compound in question is both non-toxic and readily soluble in water."
+     ],
+     "a": 4,
+     "e": "Türkçe-İngilizce çeviri (B2). \"hem ... hem de\" = both ... and; \"toksik olmadığını\" = non-toxic; \"kolayca çözündüğünü\" = readily soluble. \"neither ... nor\" çözünürlüğü de olumsuzlar; ikinci şık iki bilgi arasında kaynakta olmayan koşul ilişkisi kurar; \"hardly dissolves\" (neredeyse hiç çözünmez) anlamı tersine çevirir; \"whether ... or\" kesin bulguyu bir soruya dönüştürür.",
+     "l": 2
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Deprem riskinin yüksek olduğu bölgelerde, binaların dayanıklılığını artırmaya yönelik önlemler, olası can kayıplarını önemli ölçüde azaltabilir.\"",
+     "o": [
+      "In regions where earthquake risk is high, measures aimed at increasing the resilience of buildings can considerably reduce potential loss of life.",
+      "Measures to increase building resilience are taken only in regions where earthquakes have caused considerable loss of life.",
+      "In regions with high earthquake risk, buildings are already resilient enough to prevent any loss of life.",
+      "Since earthquake risk is high in most regions, increasing the number of buildings can reduce possible loss of life.",
+      "In regions where earthquake risk is high, loss of life increased considerably despite measures aimed at building resilience."
+     ],
+     "a": 0,
+     "e": "Türkçe-İngilizce çeviri (B2-C1). Ana yüklem \"azaltabilir\" = can reduce; özne \"önlemler\" = measures aimed at increasing the resilience; \"olası\" = potential. Birinci şık önlemlerin yalnız belli bölgelerde alındığını iddia eder; ikinci şık önlem fikrini yok eder; üçüncüsü \"bina sayısını artırmak\" diyerek anlamı bozar; sonuncusu olasılık bildiren yapıyı gerçekleşmiş ve ters bir sonuca çevirir.",
+     "l": 3
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"Bioluminescence, the production of light by living organisms, is surprisingly common in the deep sea. ---- Some species use it to lure prey, while others emit sudden flashes to startle predators. A few even rely on light signals to find mates in the darkness.\"",
+     "o": [
+      "Fireflies are the best-known light-producing insects on land.",
+      "It serves a remarkable variety of functions in an environment that sunlight never reaches.",
+      "The deep sea is also characterised by extremely high pressure and low temperatures.",
+      "However, no deep-sea organism has yet been shown to produce its own light.",
+      "As a result, sunlight reaches the ocean floor in most regions."
+     ],
+     "a": 1,
+     "e": "Paragraf tamamlama (B1-B2). Boşluktan sonra ışığın farklı işlevleri sıralanıyor (av çekmek, yırtıcıyı ürkütmek, eş bulmak); boşluk bu listeyi tanıtan \"çeşitli işlevlere hizmet eder\" cümlesini ister. Ateş böcekleri karadan söz eder; basınç ve sıcaklık odaktan sapar; \"hiçbir canlı ışık üretmez\" ilk cümleyle çelişir; güneş ışığının tabana ulaştığı iddiası hem yanlış hem bağlamsızdır.",
+     "l": 1
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"Microplastics are plastic fragments smaller than five millimetres. They originate both from the breakdown of larger debris and from products such as synthetic clothing and cosmetics. Because they are so small, they are easily ingested by plankton and small fish and can thus move up the food chain. ----\"",
+     "o": [
+      "Plastic was first produced on an industrial scale in the early twentieth century.",
+      "Larger pieces of debris, by contrast, are rarely seen on beaches.",
+      "Consequently, researchers are increasingly concerned that these particles may eventually end up in human diets.",
+      "Fish are an important source of protein in many coastal countries.",
+      "Therefore, microplastics are mainly produced by plankton and small fish."
+     ],
+     "a": 2,
+     "e": "Paragraf tamamlama, son cümle (B2). Paragraf mikroplastiklerin besin zincirinde yukarı taşınmasıyla bitiyor; mantıklı sonuç insan beslenmesine ulaşma kaygısıdır ve Consequently bunu bağlar. Plastiğin tarihi ve balığın protein değeri odaktan sapar; büyük atıkların kumsalda nadir görüldüğü iddiası bağlamsızdır; plankton tarafından üretildiği iddiası metinle çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"For centuries, the age of the Earth was largely a matter of speculation. In the nineteenth century, some physicists tried to calculate it from the rate at which the planet must have cooled, arriving at figures of only tens of millions of years. ---- Radiometric dating, which measures the decay of unstable isotopes in rocks, eventually pushed the estimate to about 4.5 billion years.\"",
+     "o": [
+      "Radioactivity was later found to be harmful to human health.",
+      "This figure was later confirmed by radiometric methods.",
+      "Cooling rates are still regarded as the most reliable way of dating rocks.",
+      "These calculations, however, ignored the heat generated by radioactivity, which had not yet been discovered.",
+      "The Moon, by contrast, is thought to have formed after a giant collision."
+     ],
+     "a": 3,
+     "e": "Paragraf tamamlama, orta cümle (C1). Boşluk, on milyonlarca yıllık hesap ile 4,5 milyar yıllık radyometrik sonuç arasında köprü kurmalı: eski hesabın neden yanlış olduğunu açıklayan cümle gerekir (however + radyoaktivite ısısı). Sağlık etkisi ve Ay konusu odaktan sapar; \"radyometrik yöntemle doğrulandı\" sonraki cümleyle çelişir; soğuma hızının hâlâ en güvenilir yöntem olduğu iddiası paragrafın vardığı sonuca terstir.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) Glaciers form where more snow accumulates each winter than melts during the summer. (II) Over many years, the buried snow is compressed into dense ice that begins to flow under its own weight. (III) Ski resorts in mountainous regions attract millions of tourists every winter. (IV) As they move, glaciers grind down the underlying rock and carve characteristic U-shaped valleys. (V) The debris they carry is deposited as ridges called moraines when the ice finally melts.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 2,
+     "e": "Anlamı bozan cümle (B1). Paragraf buzulun oluşumu, akışı, aşındırması ve moren bırakması sürecini sırayla anlatır. III numaralı cümle kar ve dağ sözcükleriyle konuya bağlı görünse de turizmden söz ederek bilimsel süreçten kopar. IV numaralı cümledeki \"they\" zamiri doğrudan II'deki buz kütlesine bağlanır; III çıkarıldığında akış kusursuzdur.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) Semiconductors are materials whose electrical conductivity lies between that of conductors and insulators. (II) Their conductivity can be precisely controlled by adding tiny amounts of impurities, a process known as doping. (III) This property makes them the basis of transistors, which act as microscopic switches in electronic circuits. (IV) Copper, by contrast, has long been used in household wiring because of its very high conductivity. (V) Modern processors contain billions of such transistors on a single chip.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Anlamı bozan cümle (B2). Akış: yarı iletken tanımı → katkılama → transistör → bir çipteki milyarlarca transistör. V'teki \"such transistors\" ifadesi doğrudan III'e bağlanır; aradaki IV numaralı cümle \"by contrast\" ile meşru bir karşılaştırma gibi görünse de ev tesisatındaki bakıra geçerek odağı dağıtır. Bağlaç taşıması onu ilgili yapmaz; zincir ipucu \"such\" sözcüğüdür.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) Soil is far more than inert dirt; it is a living system teeming with microorganisms. (II) A single gram of healthy soil may contain billions of bacteria belonging to thousands of species. (III) These microbes decompose organic matter and release nutrients that plants need in order to grow. (IV) In return, plant roots secrete sugars that nourish the microbial communities around them. (V) Mechanised farming and synthetic fertilisers, however, have made modern agriculture more productive than ever before.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Anlamı bozan cümle (C1). Paragraf toprağın canlı bir sistem olduğunu ve mikroplarla bitki kökleri arasındaki karşılıklı ilişkiyi anlatır. V numaralı cümle \"however\" ile karşıtlık kuruyor gibi görünür, ama toprak canlılığı yerine tarımsal verime geçer ve canlı sistemle ilgili hiçbir şey söylemez. Son cümlenin bozan cümle olabileceğini unutmayın; tarama yaparken yalnızca ortadaki cümlelere odaklanmayın.",
+     "l": 3
+    },
+    {
+     "q": "Read the passage: \"Concrete is the most widely used construction material in the world, but it has a well-known weakness: it cracks. Even tiny cracks allow water and dissolved salts to reach the steel reinforcement inside, which then corrodes and weakens the structure. To address this, some engineers have begun adding dormant bacterial spores and a calcium-based nutrient to the concrete mix. When a crack forms and water seeps in, the spores are activated and the bacteria produce limestone, which gradually seals the gap. Laboratory tests suggest that cracks up to about half a millimetre wide can be closed in this way, although the technique has not yet been proven over the decades-long lifetime of real buildings.\" According to the passage, why are small cracks in concrete a serious problem?",
+     "o": [
+      "They allow water and salts to reach the internal steel, which then corrodes.",
+      "They make the concrete heavier and more expensive to transport.",
+      "They prevent bacteria from producing limestone inside the mix.",
+      "They show that steel reinforcement was never added to the structure.",
+      "They cause the calcium-based nutrient to dissolve too quickly."
+     ],
+     "a": 0,
+     "e": "Okuma, ayrıntı sorusu (B1-B2). İkinci cümle sorunun cevabını açıkça verir: çatlaklar su ve tuzun çelik donatıya ulaşmasına, çeliğin paslanmasına yol açar. Ağırlık ve taşıma maliyeti metinde yoktur; bakterinin kireçtaşı üretmesi çatlağın sonucu değil çözümüdür; donatı eksikliği ve besinin hızlı çözünmesi metinde geçmez. Doğru şık, metindeki \"corrodes\" sözcüğünü eş anlamlı yapıyla tekrar eder.",
+     "l": 1
+    },
+    {
+     "q": "Based on the same passage about self-healing concrete, it can be inferred that this type of concrete ----.",
+     "o": [
+      "can repair cracks of any width within a few hours",
+      "still needs long-term testing in real structures before its durability can be confirmed",
+      "has already replaced conventional concrete in most countries",
+      "does not need any steel reinforcement at all",
+      "works only when the structure is kept completely dry"
+     ],
+     "a": 1,
+     "e": "Okuma, çıkarım (B2). Son cümle tekniğin gerçek binaların onlarca yıllık ömrü boyunca henüz kanıtlanmadığını söyler; bu da uzun süreli testlere ihtiyaç olduğu sonucunu verir. \"her genişlikte çatlak\" yarım milimetre sınırına aykırıdır; yaygın kullanıma geçtiği bilgisi metinde yoktur; donatı gerekmez iddiası metinle çelişir; sistem suyla etkinleştiği için \"tamamen kuru\" şartı tersidir.",
+     "l": 2
+    },
+    {
+     "q": "The author's attitude towards self-healing concrete in the same passage can best be described as ----.",
+     "o": [
+      "openly hostile",
+      "completely indifferent",
+      "uncritically enthusiastic",
+      "deeply pessimistic",
+      "cautiously optimistic"
+     ],
+     "a": 4,
+     "e": "Okuma, yazarın tutumu (C1). Yazar tekniği olumlu sonuçlarla anlatır (laboratuvarda çatlaklar kapanıyor) ama \"although ... not yet been proven\" diyerek sınır koyar: temkinli iyimserlik. hostile ve pessimistic olumlu bulgularla çelişir; indifferent metnin değerlendirme içermesiyle uyuşmaz; uncritically enthusiastic ise yazarın çekincesini yok sayar. Tutum sorularında hem olumlu hem kısıtlayıcı ifadeleri birlikte tartın.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyka_saglik",
+   "title": "Sağlık Bilimleri: Tıbbi Terminoloji ve Klinik Metinler (YÖKDİL Sağlık)",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sınavın yapısı",
+     "YÖKDİL Sağlık Bilimleri oturumu da 80 soru ve 180 dakikadır; her doğru 1,25 puandır, yanlış doğruyu götürmez. Kelime-dil bilgisi boşlukları, cloze, cümle tamamlama, iki yönlü çeviri, paragraf tamamlama, anlamı bozan cümle ve okuma parçaları sırayla gelir. Metinler tıp, hemşirelik, eczacılık, diş hekimliği, beslenme, halk sağlığı ve veterinerlik alanlarından seçilir."
+    ],
+    [
+     "Hedef düzey",
+     "Kelime ve temel dil bilgisi soruları B1-B2, bağlaç, cümle tamamlama ve paragraf soruları B2, çeviri ile okuma parçalarının çıkarım ve tutum soruları B2-C1 düzeyindedir. Sorular hekimlik bilgisini değil, klinik ve epidemiyolojik metni doğru okuma becerisini ölçer."
+    ],
+    [
+     "Tıbbi terminoloji: önekler",
+     "Önekler terimin yönünü ve derecesini verir: hyper- (fazla), hypo- (az), brady- (yavaş), tachy- (hızlı), dys- (bozuk, güç), a-/an- (yokluk), peri- (çevre), endo- (iç), inter- (arası), intra- (içi), anti- (karşı), poly- (çok). Örnek: hypoglycaemia = kan şekerinin düşük olması, dyspnoea = nefes darlığı."
+    ],
+    [
+     "Tıbbi terminoloji: kökler ve sonekler",
+     "Kökler organı verir: cardi- (kalp), hepat- (karaciğer), nephr-/ren- (böbrek), gastr- (mide), neur- (sinir), derm- (deri), haem-/hem- (kan), oste- (kemik), pulmon-/pneum- (akciğer). Sonekler işlemi ya da durumu verir: -itis (iltihap), -ectomy (cerrahi çıkarma), -ostomy (ağız açma), -oma (tümör), -algia (ağrı), -pathy (hastalık), -emia/-aemia (kanda durum), -scopy (görüntüleme)."
+    ],
+    [
+     "Klinik ve araştırma dili",
+     "Sağlık metinlerinde araştırma tasarımı sözcükleri çok sık geçer: randomised controlled trial, placebo, double-blind, cohort, incidence (yeni vaka sıklığı), prevalence (toplam vaka yaygınlığı), adverse event (istenmeyen olay), efficacy (etkililik), risk factor, association ile causation ayrımı. Okuma sorularında \"ilişki nedensellik değildir\" çıkarımı çok sık sorulur."
+    ],
+    [
+     "Dil bilgisi odakları",
+     "Sağlık metinlerinde indirgenmiş ilgi cümleleri (patients treated with...), edilgen yapı, past perfect (by the time the ambulance arrived, the patient had...), üçüncü tip koşul ve devrik koşul (Had the tumour been detected earlier...), subjunctive (It is essential that every patient give...) ve No sooner ... than, Rarely has ... gibi devrik yapılar öne çıkar."
+    ],
+    [
+     "Çeviri soruları",
+     "Klinik cümlelerde karşılaştırma yönü (less likely than), nicelik (most cases, almost all), olasılık (may, can) ve kesinlik (it is not yet clear whether) çeviri şıklarında en sık bozulan öğelerdir. Doğru şık bu öğelerin hepsini korur; çeldiriciler karşılaştırmayı tersine çevirir ya da olasılığı kesinliğe dönüştürür."
+    ],
+    [
+     "Paragraf ve okuma",
+     "Paragraf tamamlamada \"For this reason, As a result, by contrast\" gibi bağlaçlar boşluğun işlevini gösterir. Anlamı bozan cümle sorularında sağlık konusuna değinen ama ticari, kişisel ya da başka bir alana kayan cümle aranır. Okuma parçalarında yazarın kanıta karşı tutumu (temkinli, eleştirel) ve sözcüğün bağlamdaki anlamı sık sorulur."
+    ]
+   ],
+   "mustKnow": [
+    "brady- yavaş, tachy- hızlı: bradycardia dakikada yaklaşık 60'ın altında, tachycardia yaklaşık 100'ün üstünde kalp hızıdır.",
+    "hyper- fazla, hypo- az: hyperglycaemia yüksek, hypoglycaemia düşük kan şekeri; hypertension yüksek tansiyon.",
+    "-itis iltihap (hepatitis), -ectomy çıkarma (appendectomy), -oma tümör (carcinoma), -algia ağrı (neuralgia), -pathy hastalık (neuropathy).",
+    "incidence: belirli sürede yeni vaka sıklığı; prevalence: belirli anda toplam vaka yaygınlığı.",
+    "association (ilişki) causation (nedensellik) değildir; gözlemsel çalışmalar neden-sonuç kanıtlayamaz.",
+    "asymptomatic belirtisiz; acute ani ve kısa süreli; chronic uzun süreli; benign iyi huylu; malignant kötü huylu.",
+    "Indirgenmiş edilgen ilgi cümlesi: Patients (who were) treated with the drug reported...",
+    "Subjunctive: It is essential/vital/important that + özne + yalın fiil (that every patient give consent).",
+    "No sooner had + özne + V3 + than...; Rarely/Seldom has + özne + V3...: devrik yapılar.",
+    "Çeviride karşılaştırmanın yönünü ve olasılık/kesinlik dengesini (may, is not yet clear) her şıkta ayrıca kontrol edin."
+   ],
+   "haps": [
+    {
+     "f": "brady- / tachy-",
+     "b": "brady- yavaş, tachy- hızlı. bradycardia: yavaş kalp atımı; tachycardia: hızlı kalp atımı; tachypnoea: hızlı solunum.",
+     "hot": true
+    },
+    {
+     "f": "incidence vs. prevalence",
+     "b": "incidence: belirli bir dönemde ortaya çıkan YENİ vaka oranı. prevalence: belirli bir anda var olan TOPLAM vaka oranı.",
+     "hot": true
+    },
+    {
+     "f": "-ectomy / -ostomy / -otomy",
+     "b": "-ectomy: çıkarma (appendectomy), -ostomy: kalıcı açıklık oluşturma (colostomy), -otomy: kesi yapma (tracheotomy)."
+    },
+    {
+     "f": "administer / prescribe / diagnose",
+     "b": "administer a drug: ilacı uygulamak; prescribe: reçete etmek; diagnose: tanı koymak; predispose to: yatkın kılmak."
+    },
+    {
+     "f": "association ≠ causation",
+     "b": "Gözlemsel çalışmalar iki değişken arasında ilişki gösterir; nedenselliği ancak iyi tasarlanmış randomize kontrollü çalışmalar destekler. Okuma sorularının gözde çıkarımı."
+    },
+    {
+     "f": "subside / relapse / exacerbate",
+     "b": "subside: hafiflemek, geçmek; relapse: nüksetmek, yeniden kötüleşmek; exacerbate: şiddetlendirmek, alevlendirmek."
+    }
+   ],
+   "questions": [
+    {
+     "q": "High blood pressure is often described as a \"silent killer\" because it is usually ---- until serious complications such as stroke or kidney failure develop.",
+     "o": [
+      "asymptomatic",
+      "contagious",
+      "benign",
+      "acute",
+      "terminal"
+     ],
+     "a": 0,
+     "e": "Kelime (B1-B2). \"Sessiz katil\" benzetmesi, ciddi komplikasyonlara kadar belirti vermediğini anlatır: asymptomatic. contagious (bulaşıcı) yüksek tansiyon için yanlıştır; benign (iyi huylu) tümörler için kullanılır ve \"katil\" ifadesiyle çelişir; acute (ani) sessiz ve uzun süren gidişe uymaz; terminal (son evre) \"komplikasyonlar gelişene kadar\" ifadesiyle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "The patient's fever and joint pain gradually ---- after three days of anti-inflammatory treatment, so the physician decided to reduce the dose.",
+     "o": [
+      "intensified",
+      "subsided",
+      "relapsed",
+      "proliferated",
+      "aggravated"
+     ],
+     "a": 1,
+     "e": "Kelime (B1-B2). Dozun azaltılması belirtilerin hafiflediğini gösterir: subsided (geçmek, yatışmak). intensified ve aggravated kötüleşmeyi, relapsed iyileşmeden sonra yeniden ortaya çıkmayı, proliferated ise hücrelerin çoğalmasını anlatır. Hiçbiri doz azaltma kararıyla mantıksal bağ kurmaz.",
+     "l": 1
+    },
+    {
+     "q": "Certain inherited genetic mutations ---- individuals to early-onset heart disease, even when they follow a healthy lifestyle.",
+     "o": [
+      "prescribe",
+      "diagnose",
+      "predispose",
+      "immunise",
+      "dispose"
+     ],
+     "a": 2,
+     "e": "Kelime, edat eşdizimi (B2). \"predispose someone to something\" = birini bir hastalığa yatkın kılmak; \"to\" edatı ve \"even when ... healthy lifestyle\" ifadesi bu anlamı doğrular. prescribe (reçete etmek) ve diagnose (tanı koymak) hekimin eylemidir; immunise bağışıklık kazandırır, anlamı terstir; dispose of (elden çıkarmak) biçimce benzeyen bir tuzaktır.",
+     "l": 3
+    },
+    {
+     "q": "In patients with ----, the heart beats unusually slowly, often fewer than sixty times per minute at rest.",
+     "o": [
+      "tachycardia",
+      "hypertension",
+      "dyspnoea",
+      "bradycardia",
+      "anaemia"
+     ],
+     "a": 3,
+     "e": "Tıbbi terim, önek (B2). brady- \"yavaş\", -cardia \"kalp\" demektir: bradycardia = yavaş kalp atımı. tachycardia (tachy- hızlı) tam zıt anlamlıdır ve en güçlü çeldiricidir. hypertension yüksek tansiyon, dyspnoea (dys- güç + -pnoea solunum) nefes darlığı, anaemia kansızlıktır; hiçbiri kalp hızını tanımlamaz.",
+     "l": 2
+    },
+    {
+     "q": "The incidence of type 2 diabetes has risen sharply in recent decades, ---- largely by sedentary lifestyles and diets high in processed sugar.",
+     "o": [
+      "hindered",
+      "cured",
+      "alleviated",
+      "deterred",
+      "fuelled"
+     ],
+     "a": 4,
+     "e": "Kelime, indirgenmiş edilgen yapı (C1). Virgülden sonraki ortaç öbeği artışın nedenini verir: \"hareketsiz yaşam ve şekerli beslenmeyle körüklenen\" = fuelled by. hindered, alleviated ve deterred azalmayı ya da engellemeyi anlatır ve \"risen sharply\" ile çelişir; cured (tedavi edilmiş) bir eğilim için anlamsızdır. by öbeği hep nedeni gösterir.",
+     "l": 3
+    },
+    {
+     "q": "By the time the ambulance arrived at the scene, the patient ---- consciousness.",
+     "o": [
+      "had already lost",
+      "has already lost",
+      "already loses",
+      "would already lose",
+      "was already losing"
+     ],
+     "a": 0,
+     "e": "Zaman uyumu (B1). \"By the time + simple past\" yapısı, ana cümlede o andan ÖNCE tamamlanmış eylemi ister: past perfect \"had already lost\". has already lost şimdiye bağlanır; already loses geniş zamandır; would already lose varsayım bildirir; was already losing süreci anlatır ve bilincin ambulans gelmeden kaybedildiği bilgisini vermez.",
+     "l": 1
+    },
+    {
+     "q": "Patients ---- with the new anticoagulant reported fewer bleeding complications than those receiving standard therapy.",
+     "o": [
+      "treating",
+      "treated",
+      "were treated",
+      "who treated",
+      "to treat"
+     ],
+     "a": 1,
+     "e": "İndirgenmiş ilgi cümlesi (B2). Asıl yüklem \"reported\" olduğu için boşluk ikinci bir çekimli fiil alamaz; \"were treated\" bu yüzden yanlıştır. Hastalar tedaviyi alan taraftır, yani edilgen anlam gerekir: (who were) treated. treating ve who treated etken anlam verir (hastalar tedavi ediyormuş gibi); to treat amaç bildirir.",
+     "l": 2
+    },
+    {
+     "q": "The clinical trial was stopped earlier than planned ---- a higher-than-expected number of serious adverse events in the treatment group.",
+     "o": [
+      "although",
+      "so that",
+      "owing to",
+      "even though",
+      "whereas"
+     ],
+     "a": 2,
+     "e": "Edat-bağlaç ayrımı (B1-B2). Boşluktan sonra cümle değil isim öbeği (a ... number of serious adverse events) gelir ve bu, durdurmanın nedenidir: owing to (nedeniyle). although, even though ve whereas zıtlık bildirir ve tam cümle ister; so that amaç bildirir ve yine tam cümle ister. because of ve due to da aynı yapıda kullanılabilirdi.",
+     "l": 1
+    },
+    {
+     "q": "It is essential that every participant ---- written informed consent before taking part in the study.",
+     "o": [
+      "gives",
+      "gave",
+      "will give",
+      "give",
+      "has given"
+     ],
+     "a": 3,
+     "e": "Subjunctive (C1). \"It is essential / vital / necessary that\" kalıbından sonra özne tekil olsa da fiil yalın hâlde kullanılır: that every participant give. Bu yapı resmî ve akademik İngilizcede zorunluluğu anlatır. gives günlük dilde duyulsa da ÖSYM tarzı sorularda beklenen biçim değildir; gave, will give ve has given zaman bildirir ve kalıba uymaz.",
+     "l": 3
+    },
+    {
+     "q": "Had the tumour been detected at an earlier stage, the patient ---- a far better prognosis.",
+     "o": [
+      "will have",
+      "would have",
+      "had had",
+      "has had",
+      "would have had"
+     ],
+     "a": 4,
+     "e": "Devrik üçüncü tip koşul (B2-C1). \"Had + özne + V3\" = \"If the tumour had been detected\": geçmişte gerçekleşmemiş bir durum. Ana cümle \"would have + V3\" ister: would have had. will have birinci tip, would have ikinci tip koşula aittir; had had ana cümlede kullanılmaz; has had şimdiki zamana bağlanır.",
+     "l": 2
+    },
+    {
+     "q": "Rarely ---- such a rapid recovery been observed in patients of this age group.",
+     "o": [
+      "has",
+      "have",
+      "did",
+      "was",
+      "is"
+     ],
+     "a": 0,
+     "e": "Devrik yapı ve özne-yüklem uyumu (C1). \"Rarely\" cümle başında devrik düzen ister; cümlede \"been observed\" bulunduğu için yardımcı fiil have/has olmalıdır. Özne \"such a rapid recovery\" tekildir: has. have çoğul özneye uyar; did, was ve is \"been observed\" ile dil bilgisi açısından birleşemez. Önce cümlenin içindeki fiil biçimine (been + V3) bakın.",
+     "l": 3
+    },
+    {
+     "q": "Cloze: \"Vaccines work by exposing the immune system to a harmless version or component of a pathogen. ----, the body learns to recognise the real microbe and can respond rapidly if it encounters it later.\" Which option best fills the blank?",
+     "o": [
+      "On the contrary",
+      "In this way",
+      "Nevertheless",
+      "Otherwise",
+      "Even so"
+     ],
+     "a": 1,
+     "e": "Cloze, geçiş ifadesi (B2). İkinci cümle birincide anlatılan mekanizmanın sonucunu verir: \"Bu yolla vücut gerçek mikrobu tanımayı öğrenir.\" In this way yöntem-sonuç ilişkisi kurar. On the contrary önceki ifadeyi reddeder; Nevertheless ve Even so zıtlık bildirir; Otherwise \"aksi hâlde\" anlamındadır ve olumsuz bir koşul gerektirir.",
+     "l": 2
+    },
+    {
+     "q": "Cloze: \"Chronic sleep deprivation impairs concentration, memory and mood. It has also been linked ---- a higher risk of obesity, type 2 diabetes and cardiovascular disease.\" Which option best fills the blank?",
+     "o": [
+      "from",
+      "by",
+      "to",
+      "at",
+      "on"
+     ],
+     "a": 2,
+     "e": "Cloze, edat eşdizimi (B1). \"be linked to\" (ile ilişkilendirilmek) akademik metinlerde en sık kullanılan kalıptır. from kaynak, by edilgen yapıda eylemi yapanı, at nokta ve zaman, on yüzey ve konu bildirir; hiçbiri \"link\" fiiliyle bu anlamda kullanılmaz. Benzer kalıplar: associated with, correlated with, attributed to.",
+     "l": 1
+    },
+    {
+     "q": "Cloze: \"Unlike bacteria, viruses cannot reproduce on their own; they must invade a host cell and ---- its machinery to make copies of themselves.\" Which option best fills the blank?",
+     "o": [
+      "sterilise",
+      "dilate",
+      "suture",
+      "hijack",
+      "inhale"
+     ],
+     "a": 3,
+     "e": "Cloze, kelime (B2). Virüs konak hücrenin mekanizmasını ele geçirip kendi kopyalarını yaptırır: hijack (ele geçirmek, kaçırmak). sterilise (mikroptan arındırmak), dilate (genişletmek), suture (dikmek) ve inhale (solumak) tıbbi sözcüklerdir ama virüsün hücre mekanizmasını kullanmasını anlatmaz. Alan sözcüğü görmek, onun doğru olduğu anlamına gelmez.",
+     "l": 2
+    },
+    {
+     "q": "Cloze: \"Several large studies have shown that regular aerobic exercise lowers blood pressure, ---- reducing the risk of heart attack and stroke.\" Which option best fills the blank?",
+     "o": [
+      "whereas",
+      "despite",
+      "unless",
+      "otherwise",
+      "thereby"
+     ],
+     "a": 4,
+     "e": "Cloze, sonuç zarfı (C1). \"thereby + -ing\" = \"böylece ... -arak\": egzersiz tansiyonu düşürür, böylece kalp krizi riskini azaltır. whereas ve unless tam cümle ister; despite + -ing dil bilgisi açısından mümkün olsa da \"riski azaltmasına rağmen\" zıtlığı anlamsızdır; otherwise \"aksi hâlde\" anlamı verir ve -ing ile kullanılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Although antibiotics are highly effective against bacterial infections, ----.",
+     "o": [
+      "they have no effect on viral illnesses such as the common cold",
+      "they are also widely used to cure bacterial pneumonia",
+      "because they were first introduced in the twentieth century",
+      "which is why doctors prescribe them for every infection",
+      "so they should always be taken without a prescription"
+     ],
+     "a": 0,
+     "e": "Cümle tamamlama (B1-B2). Although bir zıtlık ister: antibiyotikler bakteriye karşı etkilidir, AMA virüslere etkisizdir. \"bacterial pneumonia\" şıkkı zıtlık değil ek bilgi verir; because ve which ile başlayan şıklar ana cümle kurmaz; son şık hem mantıksız hem tıbben yanlıştır ve \"so\" ile zıtlık değil sonuç bağlar.",
+     "l": 1
+    },
+    {
+     "q": "Patients are advised to complete the full course of antibiotics, even if they feel better, ----.",
+     "o": [
+      "unless they want to recover fully from the infection",
+      "so that surviving bacteria do not have the chance to develop resistance",
+      "because the drug had been withdrawn from the market",
+      "whereas the infection has already been completely eliminated",
+      "although resistance is a serious public health concern"
+     ],
+     "a": 1,
+     "e": "Cümle tamamlama, amaç (B2). Tedaviyi tamamlama tavsiyesinin amacı, hayatta kalan bakterilerin direnç geliştirmesini önlemektir: so that + amaç. \"unless they want to recover\" tam tersini söyler; ilacın piyasadan çekilmesi tavsiyeyle çelişir; whereas zıtlık kurar ama \"enfeksiyon tamamen yok oldu\" bilgisi tavsiyeyi anlamsız kılar; although direnci gerekçe yerine engel gibi sunar.",
+     "l": 2
+    },
+    {
+     "q": "----, the surgeon decided to postpone the operation until the following week.",
+     "o": [
+      "Since all the preoperative test results were within normal limits",
+      "Provided that the patient had fully recovered",
+      "As the patient's blood pressure remained dangerously high",
+      "So that the anaesthetist could begin immediately",
+      "Whether or not the operating theatre is available"
+     ],
+     "a": 2,
+     "e": "Cümle tamamlama, neden (B1-B2). Ameliyatı ertelemenin mantıklı nedeni tehlikeli yükseklikteki tansiyondur: As = çünkü. Tüm sonuçların normal olması ertelemenin nedeni olamaz; \"provided that\" koşulu geçmiş bir karara uymaz ve mantığı bozar; \"so that ... begin immediately\" ertelemeyle çelişir; \"whether or not ... is available\" zaman uyumu ve mantık bakımından uymaz.",
+     "l": 1
+    },
+    {
+     "q": "No sooner had the new drug been approved by the regulatory agency ----.",
+     "o": [
+      "when reports of rare but serious side effects began to emerge",
+      "reports of rare but serious side effects began to emerge",
+      "that rare but serious side effects were reported",
+      "than reports of rare but serious side effects began to emerge",
+      "then rare but serious side effects had been reported"
+     ],
+     "a": 3,
+     "e": "Devrik yapı (C1). \"No sooner had + özne + V3\" kalıbı mutlaka \"than\" ile tamamlanır: ... olur olmaz. \"when\" Hardly/Scarcely ile kullanılır ve No sooner ile karıştırılan en güçlü çeldiricidir; bağlaçsız şık iki cümleyi bağlamaz; that ve then bu kalıbın parçası değildir. Bu soru tipinde anlam değil kalıp ölçülür.",
+     "l": 3
+    },
+    {
+     "q": "While genetic factors undoubtedly play a role in obesity, ----.",
+     "o": [
+      "obesity is therefore an entirely inherited condition",
+      "because some genes regulate appetite and fat storage",
+      "which explains why diet has no effect on body weight",
+      "so that weight gain can never be prevented",
+      "environmental influences such as diet and physical activity are generally considered more decisive"
+     ],
+     "a": 4,
+     "e": "Cümle tamamlama, zıtlık (B2). Buradaki While \"iken, -e karşın\" anlamında zıtlık kurar: genler rol oynar, AMA çevresel etkenler daha belirleyicidir. \"therefore ... entirely inherited\" zıtlık değil sonuç bildirir ve \"play a role\" ile çelişir; because ve which ile başlayan şıklar ana cümle kurmaz; \"so that ... never be prevented\" amaç yapısıyla anlamsızdır.",
+     "l": 2
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"Most cases of cervical cancer can be prevented through vaccination and regular screening.\"",
+     "o": [
+      "Rahim ağzı kanseri vakalarının çoğu, aşılama ve düzenli tarama yoluyla önlenebilir.",
+      "Rahim ağzı kanseri vakalarının tümü yalnızca aşılama yoluyla önlenebilmektedir.",
+      "Düzenli tarama ve aşılama, rahim ağzı kanserini tedavi etmenin en etkili yoludur.",
+      "Rahim ağzı kanseri vakalarının çoğu, aşılama ve düzenli tarama yapılmasına rağmen önlenememektedir.",
+      "Aşılama ve düzenli tarama yapılmazsa rahim ağzı kanserinin bazı vakaları ölümcül olabilir."
+     ],
+     "a": 0,
+     "e": "İngilizce-Türkçe çeviri (B1). most cases = vakaların çoğu; can be prevented = önlenebilir; through = yoluyla. \"tümü yalnızca aşılama\" iki nicelik hatası yapar; \"tedavi etmenin\" önlemeyi tedaviyle karıştırır; \"rağmen önlenememektedir\" anlamı tersine çevirir; son şık kaynakta olmayan bir koşul-sonuç ilişkisi ve \"ölümcül\" bilgisi ekler.",
+     "l": 1
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"Patients who received the drug were significantly less likely to be readmitted to hospital within a year than those who were given a placebo.\"",
+     "o": [
+      "Plasebo verilen hastaların bir yıl içinde yeniden hastaneye yatırılma olasılığı, ilacı alanlara göre anlamlı ölçüde daha düşüktü.",
+      "İlacı alan hastaların bir yıl içinde yeniden hastaneye yatırılma olasılığı, plasebo verilenlere göre anlamlı ölçüde daha düşüktü.",
+      "İlacı alan hastalar, plasebo verilenlere göre hastaneden bir yıl daha erken taburcu edildi.",
+      "İlacı alan hastaların neredeyse hiçbiri bir yıl içinde yeniden hastaneye yatırılmadı.",
+      "İlacı alan hastaların bir yıl içinde yeniden hastaneye yatırılma olasılığı, plasebo verilenlerinkiyle aynıydı."
+     ],
+     "a": 1,
+     "e": "İngilizce-Türkçe çeviri, karşılaştırma yönü (B2). \"less likely ... than those who were given a placebo\" = plasebo grubuna göre daha düşük olasılık; significantly = anlamlı ölçüde. Birinci çeldirici karşılaştırmanın yönünü tersine çevirir; \"bir yıl daha erken taburcu\" farklı bir ölçüttür; \"neredeyse hiçbiri\" kaynakta olmayan bir nicelik iddiasıdır; \"aynıydı\" farkı yok eder.",
+     "l": 2
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"It is not yet clear whether the cognitive benefits observed in the trial will persist once participants stop taking the supplement.\"",
+     "o": [
+      "Katılımcılar takviyeyi almayı bıraktığında çalışmada gözlemlenen bilişsel yararların ortadan kalkacağı artık açıktır.",
+      "Takviyeyi almayı bırakan katılımcılarda bilişsel yararlar gözlemlenmediği için çalışmanın sonuçları henüz belli değildir.",
+      "Çalışmada gözlemlenen bilişsel yararların, katılımcılar takviyeyi almayı bıraktıktan sonra da sürüp sürmeyeceği henüz belli değildir.",
+      "Çalışmada gözlemlenen bilişsel yararlar, katılımcılar takviyeyi almaya devam ettikçe artacaktır.",
+      "Katılımcıların takviyeyi almayı ne zaman bırakacağı henüz belli olmadığı için bilişsel yararlar ölçülememiştir."
+     ],
+     "a": 2,
+     "e": "İngilizce-Türkçe çeviri, belirsizlik (C1). \"It is not yet clear whether\" = \"... -ip -meyeceği henüz belli değildir\"; \"persist once ... stop\" = bıraktıktan sonra da sürmek. Birinci çeldirici belirsizliği kesinliğe çevirir; ikincisi kaynakta olmayan bir neden-sonuç kurar; üçüncüsü \"artacaktır\" diyerek yeni iddia ekler; dördüncüsü belirsizliği yanlış öğeye (bırakma zamanı) bağlar.",
+     "l": 3
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Düzenli el yıkama, hastane kaynaklı enfeksiyonların yayılmasını önlemenin en basit ve en etkili yollarından biridir.\"",
+     "o": [
+      "Hospital-acquired infections spread mainly because hand washing is too simple to be effective.",
+      "Regular hand washing is the only effective way to treat infections acquired in hospital.",
+      "Hand washing in hospitals has become simpler and more effective than ever before.",
+      "Regular hand washing is one of the simplest and most effective ways of preventing the spread of hospital-acquired infections.",
+      "Irregular hand washing is one of the simplest ways in which hospital-acquired infections are treated."
+     ],
+     "a": 3,
+     "e": "Türkçe-İngilizce çeviri (B1). \"en ... yollarından biri\" = one of the simplest and most effective ways; \"yayılmasını önleme\" = preventing the spread; \"hastane kaynaklı\" = hospital-acquired. \"too simple to be effective\" anlamı tersine çevirir; \"the only ... way to treat\" hem nicelik hem anlam (önleme/tedavi) hatasıdır; \"than ever before\" kaynakta olmayan bir karşılaştırmadır; son şık önlemeyi tedaviye çevirir.",
+     "l": 1
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Araştırmacılar, uyku süresi ile bağışıklık yanıtı arasında anlamlı bir ilişki bulmuş, ancak bu ilişkinin nedensel olup olmadığını belirleyememiştir.\"",
+     "o": [
+      "The researchers proved that short sleep duration causes a weaker immune response.",
+      "Although the researchers determined that the relationship was causal, they found no significant association between sleep duration and immune response.",
+      "The researchers were unable to find any association between sleep duration and immune response, which suggests that it is not causal.",
+      "The researchers found that the immune response determines how long a person needs to sleep.",
+      "The researchers found a significant association between sleep duration and immune response, but they were unable to determine whether this relationship was causal."
+     ],
+     "a": 4,
+     "e": "Türkçe-İngilizce çeviri (B2). \"anlamlı bir ilişki bulmuş\" = found a significant association; \"nedensel olup olmadığını belirleyememiştir\" = were unable to determine whether ... causal. \"proved ... causes\" nedenselliği kanıtlanmış gibi sunar; ikinci şık iki bilgiyi de ters çevirir; üçüncüsü ilişkiyi yok sayar; dördüncüsü nedenselliği tersten kurar. İlişki-nedensellik ayrımı sağlık metinlerinin temelidir.",
+     "l": 2
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Erken tanı konulduğu takdirde, hastalığın ilerlemesi uygun ilaç tedavisiyle büyük ölçüde yavaşlatılabilir.\"",
+     "o": [
+      "Provided that it is diagnosed early, the progression of the disease can be slowed down considerably with appropriate medication.",
+      "Even if it is diagnosed early, the progression of the disease cannot be slowed down by medication.",
+      "Since the disease was diagnosed too late, appropriate medication could not slow down its progression.",
+      "Early diagnosis is considerably more important than appropriate medication in stopping the disease completely.",
+      "Appropriate medication speeds up the diagnosis of the disease, provided that it progresses slowly."
+     ],
+     "a": 0,
+     "e": "Türkçe-İngilizce çeviri, koşul (B2-C1). \"-dığı takdirde\" = provided that / if; \"büyük ölçüde yavaşlatılabilir\" = can be slowed down considerably. \"Even if ... cannot\" olumsuzluk ve zıtlık ekler; \"Since ... too late\" gerçekleşmiş tek bir olayı anlatır; üçüncü şık kaynakta olmayan bir karşılaştırma ve \"tamamen durdurma\" iddiası kurar; son şık koşulu ve sonucu yer değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"The term 'placebo effect' refers to an improvement in symptoms that occurs after a patient receives an inactive treatment, such as a sugar pill. ---- For this reason, new drugs are usually tested against a placebo in randomised controlled trials.\"",
+     "o": [
+      "Sugar is a major contributor to tooth decay in children.",
+      "Because this effect can be surprisingly strong, it may easily be mistaken for the genuine action of a drug.",
+      "Most placebo pills are manufactured in the same factories as real medicines.",
+      "Consequently, placebos are now prescribed as the standard treatment for chronic pain.",
+      "Randomised trials were first used in agriculture rather than in medicine."
+     ],
+     "a": 1,
+     "e": "Paragraf tamamlama (B2). Boşluktan sonraki \"For this reason\" ifadesi, boşluğun ilaçların plaseboyla karşılaştırılmasını gerektiren bir neden içermesini ister: plasebo etkisi güçlüdür ve ilacın gerçek etkisi sanılabilir. Şekerin diş çürüğüne etkisi ve tarımdaki ilk denemeler odaktan sapar; fabrika bilgisi gerekçe sunmaz; \"standart tedavi\" iddiası metnin mantığıyla çelişir.",
+     "l": 2
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"---- In type 1 diabetes, the immune system destroys the insulin-producing cells of the pancreas. In type 2 diabetes, by contrast, the body still produces insulin but gradually becomes resistant to its effects.\"",
+     "o": [
+      "The pancreas also produces enzymes that help the body to digest food.",
+      "Regular exercise is recommended for everyone, regardless of age.",
+      "Diabetes is not a single disease but a group of disorders that share high blood sugar as a common feature.",
+      "Type 1 diabetes, however, is far more common than type 2 worldwide.",
+      "Insulin injections can be painful for some young patients."
+     ],
+     "a": 2,
+     "e": "Paragraf tamamlama, giriş cümlesi (B2). Paragraf iki diyabet türünü karşılaştırır; boşluk bu karşılaştırmayı tanıtan konu cümlesi olmalıdır: diyabet tek bir hastalık değil, ortak özelliği yüksek kan şekeri olan bir gruptur. Pankreas enzimleri ve egzersiz konudan sapar; \"however\" ile başlayan şık giriş cümlesi olamaz ve bilgisel olarak da yanlıştır; enjeksiyon ağrısı ayrıntıdır.",
+     "l": 2
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"Antimicrobial resistance occurs when bacteria, viruses or fungi change over time so that the medicines used to treat them no longer work. The overuse of antibiotics in human medicine and in livestock farming has accelerated this process. As a result, some common infections are becoming increasingly difficult to treat. ----\"",
+     "o": [
+      "Livestock farming is an important part of many national economies.",
+      "Fungi, unlike bacteria, are never affected by any medicine.",
+      "Nevertheless, the overuse of antibiotics has no effect on resistance.",
+      "Health authorities therefore stress that antibiotics should be prescribed only when they are genuinely necessary.",
+      "Viruses were first observed with the help of the electron microscope."
+     ],
+     "a": 3,
+     "e": "Paragraf tamamlama, sonuç cümlesi (B2-C1). Paragraf sorun (direnç), neden (aşırı kullanım) ve sonuç (tedavi güçlüğü) sırasıyla ilerler; doğal kapanış bir öneridir: antibiyotikler yalnız gerektiğinde reçete edilmeli. Hayvancılığın ekonomik önemi ve elektron mikroskobu odaktan sapar; mantarların hiç etkilenmediği iddiası metinle çelişir; \"no effect\" önceki cümleyi yalanlar.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) The skin is the largest organ of the human body and serves as its first line of defence. (II) It forms a physical barrier that prevents most microorganisms from entering the body. (III) It also helps to regulate body temperature through sweating and changes in blood flow. (IV) Cosmetic companies spend enormous sums every year on advertising anti-ageing creams. (V) In addition, sensory receptors in the skin allow us to feel touch, pain and temperature.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Anlamı bozan cümle (B1). Paragraf derinin işlevlerini sıralar: savunma (II), ısı düzenleme (III), duyu (V); \"also\" ve \"In addition\" bu listenin işaretleridir. IV numaralı cümle deriyle ilgili görünse de kozmetik reklamcılığına, yani ticari bir konuya geçer ve derinin işlevlerinden söz etmez. IV çıkarıldığında III ile V arasındaki \"In addition\" bağı kesintisiz işler.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) Anaemia is a condition in which the blood lacks enough healthy red blood cells or haemoglobin. (II) Blood donation centres usually ask donors to complete a short health questionnaire. (III) Because haemoglobin carries oxygen to the tissues, people with anaemia often feel tired, weak and short of breath. (IV) The most common cause worldwide is iron deficiency, which may result from poor diet or chronic blood loss. (V) Treatment therefore depends on the underlying cause and may involve iron supplements or dietary changes.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Anlamı bozan cümle (B2). Paragraf anemiyi tanımlar (I), belirtilerini açıklar (III), en sık nedenini verir (IV) ve tedaviyi bu nedene bağlar (V). II numaralı cümle \"kan\" sözcüğü nedeniyle ilgili görünse de kan bağışı merkezlerindeki prosedürden söz eder ve tanım ile belirtiler arasındaki akışı keser. III'teki \"haemoglobin\" doğrudan I'e bağlanır.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) Telemedicine allows patients to consult health professionals remotely through video calls and online platforms. (II) It has proved especially valuable for people living in rural areas, far from specialist clinics. (III) When hospitals are overcrowded, remote consultations can also reduce the risk of infections spreading in waiting rooms. (IV) Nevertheless, some conditions cannot be diagnosed without a physical examination, which limits its use. (V) Video calls have also become a popular way for families living in different countries to stay in touch.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 4,
+     "e": "Anlamı bozan cümle (C1). Paragraf uzaktan sağlık hizmetinin yararlarını (II, III) ve sınırını (IV) tartışır. V numaralı cümle \"video calls\" ve \"also\" sözcükleriyle bağlı görünür, ama sağlık hizmetinden çıkıp aile iletişimine geçer. IV'teki \"Nevertheless\" bir karşı görüş bildirdiği için akışı bozuyor sanılabilir; oysa yarar-sınır dengesi paragrafın doğal parçasıdır.",
+     "l": 3
+    },
+    {
+     "q": "Read the passage: \"The human gut contains trillions of microorganisms, collectively known as the gut microbiota. For a long time, these microbes were regarded mainly as passive residents that helped to digest certain fibres. Over the past two decades, however, research has revealed that they influence a remarkable range of bodily functions, from immune regulation to the production of certain vitamins. Some studies have even reported associations between the composition of the microbiota and mood disorders such as depression. Most of this evidence, however, comes from animal experiments or observational studies in humans, which cannot establish whether changes in the microbiota cause disease or simply result from it. Researchers therefore caution against the growing market of probiotic products that promise to improve mental health.\" What is the passage mainly about?",
+     "o": [
+      "How probiotic products cure depression in most patients",
+      "Why fibre is the most important part of the human diet",
+      "How views of the gut microbiota have changed, and the limits of the current evidence",
+      "How animal experiments are conducted in research laboratories",
+      "Why the gut microbiota has no influence on the immune system"
+     ],
+     "a": 2,
+     "e": "Okuma, ana fikir (B1-B2). Metin eski görüşü (pasif sakinler), yeni bulguları (bağışıklık, vitamin, ruh hâli) ve kanıtın sınırını (nedensellik kurulamıyor) birlikte verir; doğru şık bu iki yönü de kapsar. Probiyotiklerin depresyonu tedavi ettiği iddiası metne terstir; lif ve hayvan deneyleri yalnızca ayrıntıdır; bağışıklığa etkisizlik iddiası metinle çelişir.",
+     "l": 1
+    },
+    {
+     "q": "In the same passage about the gut microbiota, the word \"establish\" is closest in meaning to ----.",
+     "o": [
+      "found",
+      "disprove",
+      "ignore",
+      "postpone",
+      "prove"
+     ],
+     "a": 4,
+     "e": "Okuma, bağlamda sözcük anlamı (B2). \"cannot establish whether changes ... cause disease\" = nedenselliği kanıtlayamaz; burada establish \"prove, demonstrate\" anlamındadır. found (kurmak) establish'in başka bir anlamıdır (establish a company) ve bağlama uymayan en güçlü çeldiricidir; disprove zıt anlamlıdır; ignore ve postpone anlamca ilgisizdir.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following can be inferred from the same passage about probiotic products marketed to improve mental health?",
+     "o": [
+      "Their claimed benefits are not yet supported by conclusive evidence in humans.",
+      "They have been shown to be harmful in animal experiments.",
+      "They are currently the most effective treatment available for depression.",
+      "They contain fibres that the gut microbiota is unable to digest.",
+      "They were developed by the researchers mentioned in the passage."
+     ],
+     "a": 0,
+     "e": "Okuma, çıkarım (C1). Kanıtların çoğu hayvan deneyleri ve gözlemsel çalışmalardan geldiği, nedensellik kurulamadığı için araştırmacılar bu ürünlere karşı uyarır; buradan iddiaların insanlarda kesin kanıtla desteklenmediği sonucu çıkar. Zararlı olduğu, en etkili tedavi olduğu, lif içerdiği ya da araştırmacılarca geliştirildiği bilgisi metinde yoktur.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "uyka_sosyal",
+   "title": "Sosyal Bilimler: Kavramlar ve Alan Metinleri (YÖKDİL Sosyal)",
+   "minutes": 9,
+   "summary": [
+    [
+     "Sınavın yapısı",
+     "YÖKDİL Sosyal Bilimler oturumu 80 soru ve 180 dakikadır; her doğru 1,25 puandır, yanlış doğruyu götürmez. Soru tipleri Fen ve Sağlık kitapçıklarıyla aynıdır: kelime-dil bilgisi, cloze, cümle tamamlama, iki yönlü çeviri, paragraf tamamlama, anlamı bozan cümle ve okuma. Bu kitapçığı en çok aday seçer; sosyal, beşerî ve idari bilimler, eğitim, hukuk ve iktisat alanlarındaki adaylar buradadır."
+    ],
+    [
+     "Hedef düzey ve metin türleri",
+     "Kelime ve temel yapılar B1-B2, cümle tamamlama ve paragraf soruları B2, çeviri ile okuma parçalarının tutum ve çıkarım soruları B2-C1 düzeyindedir. Metinler sosyoloji, psikoloji, iktisat, tarih, siyaset bilimi, antropoloji, eğitim ve dil bilimi alanlarındandır; çoğu bir kuramı, bir tartışmayı ya da bir tarihsel süreci anlatır."
+    ],
+    [
+     "Kavram sözcükleri",
+     "Sosyal bilim metinlerinde soyut kavram sözcükleri yoğundur: cohesion (birlik), inequality (eşitsizlik), mobility (hareketlilik), conformity (uyma), cognition (biliş), incentive (teşvik), legitimacy (meşruiyet), ideology, hegemony. Bu sözcükler çoğu zaman undermine, foster, reinforce, challenge gibi değerlendirme fiilleriyle eşdizim kurar."
+    ],
+    [
+     "Tartışma dili",
+     "Sosyal metinler görüşleri karşılaştırır: argue, claim, contend, maintain (savunmak); challenge, question, dispute (sorgulamak); acknowledge, concede (kabul etmek). Okuma sorularında yazarın görüşü ile aktardığı görüşleri ayırmak gerekir; \"some scholars argue\" ile verilen bir iddia yazarın görüşü olmayabilir."
+    ],
+    [
+     "Dil bilgisi odakları",
+     "Tarih metinlerinde past perfect (By the end of the century, industrialisation had transformed...), iktisat ve psikolojide karşılaştırma ve koşul yapıları, tüm alanlarda whose/whereas/even when gibi bağlantı öğeleri ve It was not until ... that, So + sıfat + yardımcı fiil + özne gibi vurgulu yapılar sık sorulur."
+    ],
+    [
+     "Cloze ve cümle tamamlama",
+     "Sosyal metinlerde bağlaçlar tartışmanın yönünü belirler: whereas ve while karşılaştırma, at the same time hem olumlu hem olumsuz yön, even though beklenmedik sonuç bildirir. Eşdizim boşluklarında aynı edatı alan sözcükler (confined to, exposed to, attributed to) birlikte verilir; anlam elemesi gerekir."
+    ],
+    [
+     "Çeviri soruları",
+     "Sosyal bilim çevirilerinde en sık bozulan öğeler: karşıtlık (contrary to popular belief), zorunluluk derecesi (not necessarily), vurgu yapısı (What distinguishes X is not A but B), nicelik (many, some, all) ve görüşü kimin savunduğudur. Doğru şık hem bilgiyi hem görüş sahibini korur."
+    ],
+    [
+     "Paragraf ve okuma",
+     "Paragraf tamamlamada tartışmalı bir kavramın tanımından sonra \"However, its consequences remain a matter of debate\" türü köprü cümleleri sık gelir. Anlamı bozan cümle çoğu zaman konuyla aynı sözcüğü taşıyan güncel ya da gündelik bir ayrıntıdır. Okumada yazarın tutumu genellikle \"dengeli, temkinli, eleştirel\" sıfatlarıyla verilir."
+    ]
+   ],
+   "mustKnow": [
+    "undermine (zayıflatmak, baltalamak) ↔ foster / reinforce (beslemek, güçlendirmek); challenge (sorgulamak, meydan okumak).",
+    "abrupt (ani) ↔ gradual / protracted / incremental (aşamalı, uzun süreli).",
+    "conflicting beliefs: çelişen inançlar; cognitive dissonance: çelişen inançların yarattığı rahatsızlık.",
+    "opportunity cost: bir seçim yapılırken vazgeçilen en iyi alternatifin değeri; refer to = ifade etmek, göndermede bulunmak.",
+    "By the end of + geçmiş zaman → past perfect: By 1900, industrialisation had transformed...",
+    "Had + özne + V3 = If + özne + had + V3 (devrik üçüncü tip koşul).",
+    "It was not until X that Y: ancak X'ten sonra Y oldu. So widespread was the practice that...: vurgulu devrik yapı.",
+    "whereas / while: iki durumu karşılaştırır; at the same time: aynı şeyin öteki yüzünü ekler.",
+    "confined to (sınırlı), attributed to (atfedilen), exposed to (maruz kalan), devoted to (adanmış): aynı edat, farklı anlam.",
+    "Okumada yazarın görüşünü aktarılan görüşlerden ayırın; \"some argue\" yazarın görüşü değildir."
+   ],
+   "haps": [
+    {
+     "f": "undermine / foster / reinforce",
+     "b": "undermine: zayıflatmak (undermine trust). foster: geliştirmek, beslemek (foster cooperation). reinforce: pekiştirmek (reinforce inequality).",
+     "hot": true
+    },
+    {
+     "f": "It was not until ... that ...",
+     "b": "\"Ancak ...-den sonra ... oldu\" anlamı verir: It was not until the reforms were introduced that trade recovered. (Ticaret ancak reformlar yapıldıktan sonra toparlandı.)",
+     "hot": true
+    },
+    {
+     "f": "argue / concede / challenge",
+     "b": "argue, claim, contend: savunmak. concede, acknowledge: kabul etmek. challenge, dispute, question: sorgulamak, karşı çıkmak."
+    },
+    {
+     "f": "whereas vs. at the same time",
+     "b": "whereas: iki ayrı özneyi karşılaştırır (X grew, whereas Y declined). at the same time: aynı konunun öteki yüzünü ekler (It is useful; at the same time, it is risky)."
+    },
+    {
+     "f": "not necessarily",
+     "b": "\"mutlaka ... değil\" anlamı verir; tam olumsuzluk değildir. People do not necessarily become happier = mutlaka daha mutlu olmazlar."
+    },
+    {
+     "f": "Anlamı bozan cümle: sosyal metin tuzağı",
+     "b": "Konu sözcüğünü (silk, archives, online) taşıyan ama bugüne, gündelik hayata ya da başka bir kuruma geçen cümle. Zamir zinciri (This method, Such findings) en güvenilir ipucudur."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Many economists argue that rising inequality can ---- social cohesion, as people increasingly come to feel that the economic system is unfair.",
+     "o": [
+      "undermine",
+      "enhance",
+      "consolidate",
+      "foster",
+      "reinforce"
+     ],
+     "a": 0,
+     "e": "Kelime (B1-B2). Sistemin adaletsiz algılanması toplumsal birliği zayıflatır: undermine. enhance, consolidate, foster ve reinforce birliği güçlendirmek anlamındadır ve \"unfair\" algısıyla çelişir. Sosyal bilim metinlerinde değerlendirme fiillerinin olumlu ya da olumsuz yönünü cümlenin geri kalanındaki ipucuna (unfair, decline, crisis) göre belirleyin.",
+     "l": 1
+    },
+    {
+     "q": "Historians have long ---- over the causes of the First World War, and no single explanation has gained universal acceptance.",
+     "o": [
+      "conceded",
+      "debated",
+      "abstained",
+      "complied",
+      "persevered"
+     ],
+     "a": 1,
+     "e": "Kelime (B2). \"Hiçbir açıklama genel kabul görmemiştir\" ifadesi tarihçilerin tartıştığını gösterir: debated over. conceded (kabul etmek) uzlaşma ima eder ve ikinci yarıyla çelişir; abstained (çekimser kalmak, uzak durmak), complied (uymak) ve persevered (azimle sürdürmek) \"over the causes\" ile tartışma anlamı kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Cognitive dissonance refers to the mental discomfort people experience when they hold two ---- beliefs at the same time.",
+     "o": [
+      "complementary",
+      "identical",
+      "conflicting",
+      "trivial",
+      "tangible"
+     ],
+     "a": 2,
+     "e": "Kelime, psikoloji kavramı (B2). Bilişsel çelişki (cognitive dissonance), birbiriyle çelişen iki inancın aynı anda taşınmasından doğan rahatsızlıktır: conflicting. complementary (tamamlayıcı) ve identical (özdeş) rahatsızlık yaratmaz; trivial (önemsiz) ve tangible (somut, elle tutulur) inançların birbirine göre ilişkisini anlatmaz.",
+     "l": 2
+    },
+    {
+     "q": "Rather than being ----, the decline of the empire was a gradual process that unfolded over several centuries.",
+     "o": [
+      "prolonged",
+      "protracted",
+      "incremental",
+      "abrupt",
+      "sustained"
+     ],
+     "a": 3,
+     "e": "Kelime, karşıtlık (C1). \"Rather than being X, ... gradual\" yapısı X'in gradual'ın karşıtı olmasını ister: abrupt (ani). prolonged ve protracted (uzun süren), incremental (aşamalı) ve sustained (sürekli) gradual ile aynı yöndedir; bu yüzden \"rather than\" ile kurulan karşıtlığı bozar. Bu soruda bilinmeyen sözcükler çeldirici olarak kullanılmıştır; zıtlık ipucuyla çözülür.",
+     "l": 3
+    },
+    {
+     "q": "By the end of the nineteenth century, industrialisation ---- the social structure of most Western European countries.",
+     "o": [
+      "has transformed",
+      "transforms",
+      "would transform",
+      "is transforming",
+      "had transformed"
+     ],
+     "a": 4,
+     "e": "Zaman (B1). \"By the end of the nineteenth century\" geçmişte bir son noktadır; o noktaya kadar tamamlanmış dönüşüm past perfect ile anlatılır: had transformed. has transformed ve is transforming bugüne bağlanır; transforms geniş zamandır; would transform geçmişten bakılan gelecek ya da koşul bildirir. \"By + geçmiş zaman\" kalıbı tarih metinlerinde çok sık görülür.",
+     "l": 1
+    },
+    {
+     "q": "The national survey, ---- results were published last month, suggests that young people trust social media less than older adults do.",
+     "o": [
+      "whose",
+      "which",
+      "that",
+      "who",
+      "whom"
+     ],
+     "a": 0,
+     "e": "İlgi zamiri (B1). Boşluktan sonra bir isim (results) gelir ve bu isim ankete aittir: \"sonuçları geçen ay yayımlanan anket\". Sahiplik bildiren ilgi zamiri whose gerekir. which ve that ardından doğrudan isim almaz; who ve whom insanlar için kullanılır. whose, cansız varlıklar için de kullanılabilir.",
+     "l": 1
+    },
+    {
+     "q": "Classic experiments showed that people often conform to the majority view ---- the group's answer is obviously wrong.",
+     "o": [
+      "so that",
+      "even when",
+      "unless",
+      "as if",
+      "in case"
+     ],
+     "a": 1,
+     "e": "Bağlaç (B2). Deneylerin şaşırtıcı bulgusu, insanların grubun cevabı açıkça yanlış olduğunda BİLE ona uymasıdır: even when (-dığında bile). so that amaç, unless olumsuz koşul, as if \"sanki\" anlamı, in case önlem bildirir. unless seçilirse anlam \"grup yanlış değilse uyarlar\" olur ve bulgunun çarpıcılığı kaybolur.",
+     "l": 2
+    },
+    {
+     "q": "Inflation tends to rise when demand for goods and services grows faster ---- the economy's capacity to produce them.",
+     "o": [
+      "as",
+      "to",
+      "than",
+      "from",
+      "of"
+     ],
+     "a": 2,
+     "e": "Karşılaştırma (B1). \"faster\" üstünlük derecesidir ve karşılaştırma \"than\" ile yapılır: grows faster than capacity. as eşitlik karşılaştırmasında (as fast as) kullanılır; to, from ve of karşılaştırma bağlacı değildir. İktisat metinlerinde \"grow faster than, rise more slowly than\" yapıları çok sık görülür.",
+     "l": 1
+    },
+    {
+     "q": "---- the reforms been implemented a decade earlier, the economic crisis might have been far less severe.",
+     "o": [
+      "Were",
+      "Should",
+      "If",
+      "Had",
+      "Did"
+     ],
+     "a": 3,
+     "e": "Devrik koşul (B2-C1). Boşluktan sonra \"the reforms been implemented\" gelir; \"been\" ancak \"had\" ile birleşir: Had the reforms been implemented = If the reforms had been implemented. If tek başına \"been\" ile kullanılamaz (If the reforms had been...). Were ve Should de devrik koşul kurar, ama \"been\" ile birleşmez; Did yardımcı fiili de V3 almaz.",
+     "l": 2
+    },
+    {
+     "q": "So widespread ---- the practice of debt bondage in the region that many historians regard it as a defining feature of the period.",
+     "o": [
+      "it was",
+      "did",
+      "had",
+      "were",
+      "was"
+     ],
+     "a": 4,
+     "e": "Vurgulu devrik yapı (C1). \"So + sıfat\" cümle başına geldiğinde yardımcı fiil özneden önce gelir: So widespread was the practice ... that. Özne \"the practice\" tekildir; were çoğul özneyle kullanılır. \"it was\" devrik düzen yerine fazladan özne ekler; did ve had sıfatla (widespread) birleşmez. Normal düzen: The practice was so widespread that...",
+     "l": 3
+    },
+    {
+     "q": "The theory, ---- first proposed in the 1950s, continues to influence research on human motivation today.",
+     "o": [
+      "although",
+      "despite",
+      "because of",
+      "in spite",
+      "whereas"
+     ],
+     "a": 0,
+     "e": "İndirgenmiş zarf cümlesi (C1). \"although (it was) first proposed in the 1950s\" = 1950'lerde ortaya atılmış olsa da; although, özne ve be fiili düşürülerek V3 ile kullanılabilir. despite ve because of isim ister (\"despite being proposed\" olmalıydı); \"in spite\" tek başına eksiktir (in spite of); whereas iki ayrı özneyi karşılaştırır ve bu biçimde kısaltılmaz.",
+     "l": 3
+    },
+    {
+     "q": "Cloze: \"Social media platforms have transformed the way people access and share news. ----, they have been criticised for spreading misinformation and deepening political polarisation.\" Which option best fills the blank?",
+     "o": [
+      "For example",
+      "At the same time",
+      "In other words",
+      "Likewise",
+      "Accordingly"
+     ],
+     "a": 1,
+     "e": "Cloze, geçiş ifadesi (B2). Birinci cümle sosyal medyanın dönüştürücü etkisini, ikinci cümle aynı olgunun olumsuz yönünü verir; \"aynı zamanda, öte yandan\" anlamında At the same time uygundur. For example örnek, In other words yeniden ifade, Likewise benzerlik, Accordingly ise önceki bilginin doğal sonucunu bildirir; eleştiri, haber dönüşümünün zorunlu sonucu olarak sunulmamıştır.",
+     "l": 3
+    },
+    {
+     "q": "Cloze: \"The concept of 'opportunity cost' refers ---- the value of the best alternative that is given up when a choice is made.\" Which option best fills the blank?",
+     "o": [
+      "for",
+      "at",
+      "to",
+      "with",
+      "on"
+     ],
+     "a": 2,
+     "e": "Cloze, edat eşdizimi (B1). \"refer to\" = ifade etmek, anlamına gelmek; tanım cümlelerinde en sık kullanılan kalıptır. for, at, with ve on refer fiiliyle bu anlamda kullanılmaz. Benzer tanım kalıpları: is defined as, denotes, describes, is known as. Fırsat maliyeti iktisat metinlerinin temel kavramlarındandır.",
+     "l": 1
+    },
+    {
+     "q": "Cloze: \"Early childhood experiences play a crucial role in shaping personality. Children who receive consistent care, for example, are more likely to develop secure attachments, ---- those who experience neglect may struggle to form trusting relationships later in life.\" Which option best fills the blank?",
+     "o": [
+      "because",
+      "so that",
+      "unless",
+      "whereas",
+      "as long as"
+     ],
+     "a": 3,
+     "e": "Cloze, karşılaştırma bağlacı (B2). İki farklı grup (düzenli bakım gören ve ihmal edilen çocuklar) karşılaştırılır; iki özne arasındaki karşıtlık whereas ile bağlanır. because neden, so that amaç, unless olumsuz koşul, as long as koşul bildirir; hiçbiri iki grubun karşılaştırılmasını sağlamaz. while da burada kullanılabilirdi.",
+     "l": 2
+    },
+    {
+     "q": "Cloze: \"Although the printing press appeared in Europe in the fifteenth century, the ability to read remained ---- to a small elite for several hundred years in many regions.\" Which option best fills the blank?",
+     "o": [
+      "exposed",
+      "attributed",
+      "devoted",
+      "converted",
+      "confined"
+     ],
+     "a": 4,
+     "e": "Cloze, eşdizim (C1). Bütün şıklar \"to\" edatıyla kullanılabildiği için edat ipucu işe yaramaz; anlam gerekir: okuma becerisi küçük bir seçkin kesimle sınırlı kaldı = remained confined to. exposed to (maruz kalmak), attributed to (atfedilmek), devoted to (adanmak) ve converted to (dönüştürülmek, din değiştirmek) bu anlamı vermez. \"Although\" yapısı yayılmanın yavaş olduğunu destekler.",
+     "l": 3
+    },
+    {
+     "q": "Even though the country's economy grew steadily throughout the decade, ----.",
+     "o": [
+      "the gap between rich and poor households continued to widen",
+      "its gross domestic product increased every single year",
+      "because exports had risen sharply",
+      "so unemployment fell to record lows",
+      "which was mainly due to foreign investment"
+     ],
+     "a": 0,
+     "e": "Cümle tamamlama, zıtlık (B1-B2). \"Even though\" beklenmedik bir sonuç ister: ekonomi büyüdü AMA eşitsizlik arttı. GSYH'nin her yıl artması zıtlık değil tekrardır; \"so unemployment fell\" büyümenin beklenen sonucudur ve zıtlık kurmaz; because ve which ile başlayan şıklar ana cümle oluşturmaz.",
+     "l": 1
+    },
+    {
+     "q": "Unless governments invest substantially in education and retraining, ----.",
+     "o": [
+      "automation would not have affected employment at all",
+      "workers whose jobs are automated may struggle to find new employment",
+      "as technology creates new jobs every year",
+      "the economy had grown faster than expected",
+      "whether or not wages rise in the long run"
+     ],
+     "a": 1,
+     "e": "Cümle tamamlama, koşul (B2). Unless = if ... not: \"Hükümetler eğitime yatırım yapmazsa\" koşulunun mantıklı sonucu, işi otomasyona geçen çalışanların yeni iş bulmakta zorlanmasıdır; birinci tip koşul may/will ister. \"would not have affected\" üçüncü tip koşul ve anlamsız; \"had grown\" zaman uyumunu bozar; as ve whether ile başlayan şıklar ana cümle kurmaz.",
+     "l": 2
+    },
+    {
+     "q": "Psychologists distinguish between intrinsic motivation, ----, and extrinsic motivation, which depends on external rewards such as money or praise.",
+     "o": [
+      "which likewise depends on external rewards",
+      "whereas students prefer to study alone",
+      "which arises from genuine interest in an activity itself",
+      "because rewards are always effective",
+      "so that praise becomes unnecessary"
+     ],
+     "a": 2,
+     "e": "Cümle tamamlama, paralel yapı (B2). Cümle iki kavramı karşılaştırır ve ikincisi \"which depends on external rewards\" ile tanımlanmıştır; boşluk da paralel bir which-cümlesiyle birinciyi tanımlamalı ve onunla zıt olmalıdır: etkinliğin kendisine duyulan ilgi. \"likewise depends on external rewards\" ayrımı yok eder; diğer üç şık hem yapıya hem anlama uymaz.",
+     "l": 2
+    },
+    {
+     "q": "It was not until reliable census techniques were developed ----.",
+     "o": [
+      "when governments could accurately measure the size of their populations",
+      "governments could accurately measure the size of their populations",
+      "since governments had accurately measured the size of their populations",
+      "that governments could accurately measure the size of their populations",
+      "which governments could use to measure their populations accurately"
+     ],
+     "a": 3,
+     "e": "Vurgulu yapı (C1). \"It was not until X that Y\" kalıbı \"ancak X'ten sonra Y oldu\" anlamı verir ve \"that\" ile tamamlanır. when bu kalıpta kullanılmaz ve en güçlü çeldiricidir; bağlaçsız şık iki cümleyi bağlamaz; since ve past perfect anlam ve zaman bakımından uymaz; which bir ilgi cümlesi kurar ve kalıbı tamamlamaz.",
+     "l": 3
+    },
+    {
+     "q": "Whereas earlier historians focused mainly on kings, battles and treaties, ----.",
+     "o": [
+      "they also wrote about kings and battles in great detail",
+      "because written sources from the period were scarce",
+      "so the history of ordinary people was already well documented",
+      "which made political history entirely unnecessary",
+      "many contemporary historians also examine the everyday lives of ordinary people"
+     ],
+     "a": 4,
+     "e": "Cümle tamamlama, karşılaştırma (B2). Whereas iki farklı özneyi karşılaştırır: eski tarihçiler ile günümüz tarihçileri. \"they also wrote about kings\" aynı özneyle tekrar yapar, karşıtlık kurmaz; because ve which ile başlayan şıklar ana cümle değildir; \"so ... already well documented\" mantıksal olarak çelişir (eski tarihçiler sıradan insanlarla ilgilenmemişti).",
+     "l": 2
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"Over the past century, the proportion of the world's population living in cities has increased dramatically.\"",
+     "o": [
+      "Son yüzyılda dünya nüfusunun kentlerde yaşayan kesiminin oranı çarpıcı biçimde artmıştır.",
+      "Son yüzyılda kentlerde yaşayan dünya nüfusu, kırsal nüfusun gerisinde kalmıştır.",
+      "Gelecek yüzyılda dünya nüfusunun büyük kısmının kentlerde yaşayacağı tahmin edilmektedir.",
+      "Son yüzyılda dünya nüfusu çarpıcı biçimde artmış, ancak kentlerin oranı değişmemiştir.",
+      "Son yüzyılda kentlerin sayısı dünya nüfusundan daha hızlı artmıştır."
+     ],
+     "a": 0,
+     "e": "İngilizce-Türkçe çeviri (B1). \"the proportion of the world's population living in cities\" = dünya nüfusunun kentlerde yaşayan kesiminin oranı; \"has increased dramatically\" = çarpıcı biçimde artmıştır. İkinci şık kaynakta olmayan bir karşılaştırma kurar; üçüncüsü zamanı geleceğe taşır; dördüncüsü oranın değişmediğini söyler; sonuncusu oran yerine kent sayısından söz eder.",
+     "l": 1
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"Contrary to popular belief, people do not necessarily become happier as their income increases beyond a certain level.\"",
+     "o": [
+      "Yaygın kanıya uygun olarak, insanlar geliri arttıkça her zaman daha mutlu olurlar.",
+      "Yaygın kanının aksine, insanlar geliri belirli bir düzeyin ötesine geçtikçe mutlaka daha mutlu olmazlar.",
+      "Yaygın kanının aksine, insanlar geliri belirli bir düzeyin altına düştüğünde daha mutlu olurlar.",
+      "İnsanlar mutlu oldukça gelirleri belirli bir düzeyin ötesine geçer.",
+      "Yaygın kanının aksine, geliri belirli bir düzeyi aşan insanlar asla mutlu olamaz."
+     ],
+     "a": 1,
+     "e": "İngilizce-Türkçe çeviri (B2). \"Contrary to popular belief\" = yaygın kanının aksine; \"not necessarily\" = mutlaka ... değil (kısmi olumsuzluk); \"beyond a certain level\" = belirli bir düzeyin ötesinde. Birinci şık karşıtlığı ve olumsuzluğu kaldırır; ikincisi yönü tersine çevirir; üçüncüsü neden-sonucu tersine kurar; sonuncusu \"not necessarily\" ifadesini \"asla\" diye abartır.",
+     "l": 2
+    },
+    {
+     "q": "Choose the most accurate Turkish translation: \"What distinguishes this study from earlier research is not its sample size but the fact that it followed the same individuals over three decades.\"",
+     "o": [
+      "Bu çalışmayı önceki araştırmalardan ayıran hem örneklem büyüklüğü hem de aynı bireyleri otuz yıl boyunca izlemiş olmasıdır.",
+      "Önceki araştırmalar aynı bireyleri otuz yıl boyunca izlediği için bu çalışmadan daha büyük bir örnekleme sahiptir.",
+      "Bu çalışmayı önceki araştırmalardan ayıran, örneklem büyüklüğü değil, aynı bireyleri otuz yıl boyunca izlemiş olmasıdır.",
+      "Bu çalışmayı önceki araştırmalardan ayıran tek şey, otuz yıl içinde farklı bireylerden oluşan geniş bir örneklem kullanmasıdır.",
+      "Bu çalışma, önceki araştırmalar gibi aynı bireyleri izlemiş, ancak örneklem büyüklüğü bakımından onlardan ayrılmıştır."
+     ],
+     "a": 2,
+     "e": "Vurgulu yapı çevirisi (C1). \"What distinguishes X is not A but B\" = \"X'i ayıran A değil B'dir\". Doğru şık hem olumsuzlanan öğeyi (örneklem büyüklüğü) hem vurgulanan öğeyi (aynı bireyleri otuz yıl izleme) korur. \"hem ... hem de\" olumsuzluğu kaldırır; ikinci şık özneleri karıştırır; üçüncüsü \"farklı bireyler\" diyerek bilgiyi bozar; sonuncusu A ile B'nin yerini değiştirir.",
+     "l": 3
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Bu dönemde kadınların iş gücüne katılım oranı belirgin bir artış göstermiştir.\"",
+     "o": [
+      "During this period, women's participation in the labour force declined markedly.",
+      "Throughout history, the labour force has always included more women than men.",
+      "During this period, the number of women who left the labour force increased markedly.",
+      "During this period, the rate of women's participation in the labour force showed a marked increase.",
+      "This period marked the first time that women were allowed to work."
+     ],
+     "a": 3,
+     "e": "Türkçe-İngilizce çeviri (B1). \"katılım oranı\" = participation rate; \"belirgin bir artış göstermiştir\" = showed a marked increase. Birinci şık yönü tersine çevirir (declined); ikincisi kaynakta olmayan tarihsel bir genelleme yapar; üçüncüsü iş gücünden ayrılanların arttığını söyleyerek anlamı tersine çevirir; sonuncusu \"marked\" sözcüğünü başka anlamda kullanarak yeni bir iddia kurar.",
+     "l": 1
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Pek çok sosyolog, eğitimin toplumsal hareketliliği artırdığını savunurken bazıları eğitimin var olan eşitsizlikleri yeniden ürettiğini ileri sürmektedir.\"",
+     "o": [
+      "Many sociologists argue that education both increases social mobility and eliminates existing inequalities.",
+      "Since education reproduces existing inequalities, most sociologists claim that social mobility has increased.",
+      "Some sociologists argue that social mobility increases education, while many claim that inequality has no effect on it.",
+      "All sociologists agree that education reproduces inequalities rather than increasing social mobility.",
+      "While many sociologists argue that education increases social mobility, some claim that it reproduces existing inequalities."
+     ],
+     "a": 4,
+     "e": "Türkçe-İngilizce çeviri (B2). \"savunurken\" = while ... argue; \"pek çok\" = many, \"bazıları\" = some; \"yeniden üretmek\" = reproduce. Birinci şık iki görüşü tek görüşte birleştirir; ikincisi neden-sonuç kurar; üçüncüsü özne ve nesneyi yer değiştirir ve nicelikleri karıştırır; sonuncusu \"All ... agree\" diyerek tartışmayı uzlaşmaya çevirir.",
+     "l": 2
+    },
+    {
+     "q": "Choose the most accurate English translation: \"Söz konusu reformların uzun vadeli etkilerini değerlendirmek için henüz çok erken olsa da ilk veriler umut vericidir.\"",
+     "o": [
+      "Although it is still too early to assess the long-term effects of the reforms in question, the initial data are encouraging.",
+      "Since the initial data are encouraging, the long-term effects of the reforms can now be fully assessed.",
+      "It is too late to assess the long-term effects of the reforms, because the initial data were discouraging.",
+      "The initial data on the reforms are still too limited to be encouraging in the long term.",
+      "Although the initial data are encouraging, the reforms in question will have no long-term effects."
+     ],
+     "a": 0,
+     "e": "Türkçe-İngilizce çeviri (B2-C1). \"-se de\" = although; \"değerlendirmek için henüz çok erken\" = still too early to assess; \"ilk veriler umut vericidir\" = initial data are encouraging. Birinci şık değerlendirmenin artık yapılabileceğini söyler; ikincisi \"too late\" ve \"discouraging\" ile iki bilgiyi bozar; üçüncüsü umut verici bulguyu olumsuzlar; sonuncusu uzun vadeli etkiyi kesin olarak reddeder.",
+     "l": 3
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"The term 'globalisation' describes the growing interconnection of the world's economies, cultures and populations. ---- Supporters argue that it has lifted millions of people out of poverty, while critics claim that it has widened inequalities and weakened local cultures.\"",
+     "o": [
+      "The first international airlines were established in the early twentieth century.",
+      "Its consequences, however, remain a matter of intense debate.",
+      "Local cultures are always protected by national governments.",
+      "Therefore, all economists agree that globalisation benefits everyone equally.",
+      "Many people enjoy travelling abroad during their holidays."
+     ],
+     "a": 1,
+     "e": "Paragraf tamamlama (B1-B2). Boşluktan sonra destekçiler ve eleştirmenlerin görüşleri gelir; boşluk bu tartışmayı tanıtan köprü cümle olmalıdır: sonuçları tartışmalıdır. Havayolları ve tatil gündelik ayrıntıdır; yerel kültürlerin \"her zaman\" korunduğu iddiası eleştirmenlerin görüşüyle çelişir; \"tüm iktisatçılar hemfikir\" ifadesi sonraki tartışmayı yok sayar.",
+     "l": 1
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"The 'bystander effect' is a social psychological phenomenon in which individuals are less likely to offer help to a victim when other people are present. Researchers suggest that this occurs partly because responsibility is diffused among the onlookers: each person assumes that someone else will intervene. ----\"",
+     "o": [
+      "Psychology became an independent academic discipline in the late nineteenth century.",
+      "Crowds are usually found in large cities and at sporting events.",
+      "Paradoxically, therefore, a person in distress may be more likely to receive help from a single passer-by than from a large crowd.",
+      "Consequently, people always help victims more quickly when many others are present.",
+      "Victims of crime are often reluctant to report incidents to the police."
+     ],
+     "a": 2,
+     "e": "Paragraf tamamlama, sonuç cümlesi (B2). Paragraf olguyu ve nedenini (sorumluluğun dağılması) açıklar; mantıklı kapanış bu olgunun şaşırtıcı sonucudur: tek bir yoldan geçen, kalabalıktan daha olası yardım eder. Psikolojinin tarihi ve kalabalıkların yeri odaktan sapar; \"always help ... more quickly when many others are present\" olgunun tanımıyla çelişir; suç bildirimi başka bir konudur.",
+     "l": 2
+    },
+    {
+     "q": "Choose the sentence that best completes the paragraph: \"In the early modern period, European states began to collect detailed information about their populations, including births, deaths and property. ---- Officials used these records to calculate how many soldiers could be recruited and how much tax could be raised. In this sense, the rise of statistics was closely tied to the growth of state power.\"",
+     "o": [
+      "Population growth in Europe was largely the result of improved agricultural techniques.",
+      "Statistics is today taught as a branch of mathematics in most universities.",
+      "As a result, the state gradually lost much of its ability to collect taxes.",
+      "This effort was driven less by scientific curiosity than by practical administrative needs.",
+      "Ordinary citizens, by contrast, kept detailed diaries of their daily lives."
+     ],
+     "a": 3,
+     "e": "Paragraf tamamlama, orta cümle (C1). Boşluk, veri toplamayı askerlik ve vergi hesaplarına bağlayan cümleye geçiş sağlamalıdır: çabanın amacı bilimsel merak değil idari ihtiyaçtı. Tarım tekniği ve bugünkü üniversite eğitimi odaktan sapar; devletin vergi toplama gücünü kaybettiği iddiası son cümleyle çelişir; günlük tutan vatandaşlar konuyu devletten bireye kaydırır.",
+     "l": 3
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) The Silk Road was a network of trade routes linking China with the Mediterranean world. (II) Along these routes, merchants exchanged goods such as silk, spices, glass and precious metals. (III) Equally important was the exchange of ideas, religions and technologies between distant civilisations. (IV) Silk is still produced today in many countries, including China and India. (V) Buddhism, for instance, spread from India to China partly through these commercial networks.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 3,
+     "e": "Anlamı bozan cümle (B1). Paragraf İpek Yolu'nda mal (II) ve fikir (III) alışverişini anlatır; V'teki \"for instance\" Budizm'i III'teki din ve fikir alışverişinin örneği olarak verir. IV numaralı cümle \"silk\" sözcüğünü taşısa da tarihsel ağdan çıkıp bugünkü ipek üretimine geçer ve III ile V arasındaki örnek bağını koparır.",
+     "l": 1
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) Online shopping has grown rapidly, partly because delivery services have become faster and cheaper. (II) Behavioural economics challenges the traditional assumption that people always make rational decisions. (III) It draws on psychology to show that choices are often shaped by habits, emotions and the way options are presented. (IV) For example, consumers are more likely to choose a product described as 90 percent fat-free than one described as containing 10 percent fat. (V) Such findings have encouraged governments to design policies that gently nudge citizens towards better decisions.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 0,
+     "e": "Anlamı bozan cümle (B2). Paragrafın konusu davranışsal iktisattır: geleneksel varsayıma itiraz (II), psikolojiden yararlanma (III), örnek (IV), politika sonucu (V). III'teki \"It\" II'deki davranışsal iktisada gönderme yapar. I numaralı cümle tüketici davranışıyla ilgili görünse de çevrim içi alışverişin büyüme nedenine odaklanır ve paragrafın tartıştığı karar verme kuramıyla bağ kurmaz. Bozan cümle ilk cümle de olabilir.",
+     "l": 2
+    },
+    {
+     "q": "Which sentence is irrelevant to the overall flow of the paragraph? \"(I) Oral history involves recording the memories of people who witnessed past events. (II) Archives in many countries have digitised large collections of official documents, making them accessible online. (III) This method gives a voice to groups whose experiences are rarely recorded in official documents, such as workers, women and minorities. (IV) However, memories can be selective and may change over time, so historians must compare them with other sources. (V) Used carefully, oral testimony can therefore complement, rather than replace, written evidence.\"",
+     "o": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V"
+     ],
+     "a": 1,
+     "e": "Anlamı bozan cümle (C1). III'teki \"This method\" sözlü tarihe (I) gönderme yapar; arşivlerin sayısallaştırılması bir yöntem değil, resmî belgelere erişimle ilgili bir gelişmedir. II numaralı cümle \"official documents\" ifadesini III ile paylaştığı için ilgili sanılır; ama sözlü tarihin yararını (III), sınırını (IV) ve yerini (V) anlatan zinciri keser. Zamir zinciri ipucunu her zaman sınayın.",
+     "l": 3
+    },
+    {
+     "q": "Read the passage: \"Few questions in economics have generated as much heated debate as the effects of minimum wage laws. According to the standard textbook model, setting a wage floor above the market rate should reduce employment, since employers will hire fewer workers when labour becomes more expensive. Yet a number of empirical studies since the 1990s have found that moderate increases in the minimum wage have had little or no measurable effect on employment. Economists have proposed several explanations for this puzzle. One is that employers in many local labour markets have enough power to keep wages below the level that a fully competitive market would produce; in such cases, a higher minimum wage can raise pay without reducing jobs. Nevertheless, most researchers agree that very large increases could still lead to job losses, particularly in regions where average wages are low.\" According to the passage, the standard textbook model predicts that a minimum wage set above the market rate will ----.",
+     "o": [
+      "raise employment by increasing workers' spending",
+      "have no measurable effect on employment",
+      "increase the market power of employers",
+      "lower average wages in all regions",
+      "lead employers to hire fewer workers"
+     ],
+     "a": 4,
+     "e": "Okuma, ayrıntı (B1-B2). İkinci cümle ders kitabı modelini açıkça verir: emek pahalılaşınca işverenler daha az işçi alır, istihdam azalır. Doğru şık bunu eş anlamlı yapıyla söyler. \"no measurable effect\" modelin değil ampirik çalışmaların bulgusudur ve bu iki bilgiyi karıştırmak tipik tuzaktır; harcama, piyasa gücü ve tüm bölgelerde ücret düşüşü modelin öngörüsü değildir.",
+     "l": 1
+    },
+    {
+     "q": "In the same passage about minimum wage laws, the \"puzzle\" refers to the fact that ----.",
+     "o": [
+      "economists cannot agree on how wages should be measured",
+      "employers always pay more than the legal minimum wage",
+      "very large increases in the minimum wage have never been studied",
+      "textbook models were developed long before the 1990s",
+      "moderate minimum wage increases have often not reduced employment as the standard model predicts"
+     ],
+     "a": 4,
+     "e": "Okuma, gönderge (B2). \"this puzzle\" bir önceki cümleye gönderme yapar: kurama göre istihdam düşmeliydi, ama ılımlı artışlar ölçülebilir bir etki yaratmadı. Bu kuram-gözlem çelişkisi bilmecedir. Ücretin ölçülmesi ve işverenlerin her zaman fazla ödemesi metinde yoktur; büyük artışların hiç incelenmediği bilgisi metinde geçmez; modellerin tarihi bilmece değildir.",
+     "l": 2
+    },
+    {
+     "q": "Which of the following best describes the author's approach in the same passage about minimum wage laws?",
+     "o": [
+      "The author argues that minimum wage laws should be abolished altogether.",
+      "The author claims that minimum wage increases of any size never affect employment.",
+      "The author presents evidence that complicates a standard view while acknowledging the limits of that evidence.",
+      "The author dismisses empirical studies as unreliable and outdated.",
+      "The author believes that employers have no influence on the level of wages."
+     ],
+     "a": 2,
+     "e": "Okuma, yazarın yaklaşımı (C1). Yazar standart modeli verir, onu karmaşıklaştıran ampirik bulguları ve bir açıklamayı sunar, sonra \"Nevertheless\" ile büyük artışların istihdamı azaltabileceğini kabul eder: dengeli bir yaklaşım. Kaldırılma önerisi yoktur; \"any size never\" son cümleyle çelişir; ampirik çalışmalar küçümsenmez; işverenlerin ücreti etkileyebildiği metinde açıkça söylenir.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}

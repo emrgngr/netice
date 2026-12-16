@@ -1,0 +1,2557 @@
+{
+ "id": "u_fr_dil",
+ "name": "DELF, DALF, TCF et TEF",
+ "color": "0xFF2B4C8C",
+ "topics": [
+  {
+   "id": "ufrd_co",
+   "title": "Compréhension de l'oral : annonces, messages, interviews, débats et conférences",
+   "minutes": 9,
+   "summary": [
+    [
+     "Format DELF A1-B2",
+     "Questionnaires à choix multiples sur des documents sonores de plus en plus longs : annonces et messages courts (A1-A2), émissions et interviews (B1), reportages, débats et exposés (B2). Les questions ouvertes ont pratiquement disparu des nouvelles épreuves ; deux écoutes sont prévues pour la plupart des documents. Vérifiez le nombre exact d'exercices dans le manuel du candidat de votre niveau."
+    ],
+    [
+     "DALF C1-C2",
+     "Au C1, un document long de type conférence ou entretien (deux écoutes) et des documents brefs (une seule écoute). Au C2, compréhension et production orales sont liées : le candidat écoute un document puis en fait un compte rendu et défend un point de vue devant le jury."
+    ],
+    [
+     "TCF et TEF",
+     "QCM à difficulté progressive, de A1 à C2, une seule écoute par document. Le TCF (France Éducation international) et le TEF (CCI Paris Île-de-France) classent le candidat sur l'échelle du CECRL ; le TEF Canada et le TCF Canada donnent aussi une correspondance NCLC."
+    ],
+    [
+     "Lire avant d'écouter",
+     "Le temps de lecture des questions permet d'anticiper : type de document, nombre d'interlocuteurs, informations attendues (chiffre, lieu, opinion, cause). Soulignez les mots interrogatifs : pourquoi, que propose, quelle est l'attitude."
+    ],
+    [
+     "Reformulation",
+     "La bonne réponse paraphrase presque toujours le document (« travailler avec mes mains » → « travail manuel »). Une option qui répète les mots exacts du document est souvent un piège."
+    ],
+    [
+     "Pièges fréquents",
+     "Auto-correction (« non, finalement »), « au lieu de », hypothèses à l'irréel (« si... aurait »), opinion rapportée (« on dit que ») confondue avec l'opinion du locuteur, chiffres proches (douze / deux, quinze / cinquante)."
+    ],
+    [
+     "Marqueurs d'opinion",
+     "Concession (certes, il est vrai que), opposition (mais, or, pourtant), condition (encore faut-il, à condition que), mise à distance (à en croire, nous dit-on), atténuation (disons que, il m'arrive de). Ils déterminent l'attitude du locuteur."
+    ],
+    [
+     "Gestion de la deuxième écoute",
+     "Première écoute : sens global, nombre de locuteurs, thème. Deuxième écoute : vérifier les réponses incertaines et les nuances. Au TCF/TEF, il n'y a qu'une écoute : répondez immédiatement et ne revenez pas en arrière."
+    ]
+   ],
+   "mustKnow": [
+    "DELF et DALF : chaque épreuve est notée sur 25 ; il faut 50/100 au total et au moins 5/25 dans chaque épreuve.",
+    "Au DELF rénové, la compréhension de l'oral se fait presque exclusivement en QCM.",
+    "Au TCF et au TEF, chaque document n'est entendu qu'une fois et la difficulté augmente au fil des questions.",
+    "La bonne réponse est une reformulation ; méfiez-vous des options qui recopient les mots entendus.",
+    "« Au lieu de » introduit l'information annulée ; « non, finalement, plutôt » corrige ce qui précède.",
+    "Après « mais », « or », « pourtant », vient généralement l'idée dominante du locuteur.",
+    "« Si + plus-que-parfait, conditionnel passé » décrit un fait qui ne s'est PAS produit.",
+    "« À en croire », « nous dit-on », « paraît-il » signalent une mise à distance, souvent du scepticisme.",
+    "Une information plausible mais non dite est toujours fausse.",
+    "Notez chiffres, heures et lieux sur une grille rapide pendant l'écoute."
+   ],
+   "haps": [
+    {
+     "f": "« Voie 3 au lieu de voie 5 » : où aller ?",
+     "b": "Voie 3 : « au lieu de » introduit ce qui est remplacé.",
+     "hot": true
+    },
+    {
+     "f": "« J'aurais adoré venir » : accepte-t-il ?",
+     "b": "Non : conditionnel passé de regret = refus poli."
+    },
+    {
+     "f": "« Certes X, encore faut-il Y » : position ?",
+     "b": "X est admis, mais Y est une condition indispensable : position nuancée.",
+     "hot": true
+    },
+    {
+     "f": "« À en croire le ministre... » : ton ?",
+     "b": "Mise à distance, souvent sceptique."
+    },
+    {
+     "f": "Combien d'écoutes au TCF/TEF ?",
+     "b": "Une seule par document ; au DELF, en général deux."
+    },
+    {
+     "f": "« Ce n'est pas X, c'est Y » : thèse ?",
+     "b": "Y : la tournure met en relief l'idée défendue."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Transcription (annonce en gare) : « Le TER à destination de Rouen, prévu à 14 h 10, partira avec un retard d'environ vingt minutes. Il partira voie 3 au lieu de voie 5. » — À quelle heure, approximativement, le train partira-t-il ?",
+     "o": [
+      "À 14 h 10.",
+      "Vers 14 h 20.",
+      "À 15 h 10.",
+      "Vers 13 h 50.",
+      "Vers 14 h 30."
+     ],
+     "a": 4,
+     "e": "L'heure prévue est 14 h 10 et le retard annoncé est d'« environ vingt minutes » : 14 h 10 + 20 min = 14 h 30. Le piège classique consiste à recopier l'heure entendue (14 h 10) ou à confondre le retard avec un départ anticipé. Au DELF A1-A2, les annonces combinent souvent un chiffre de départ et une modification : il faut faire le petit calcul.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (même annonce) : « Le TER à destination de Rouen, prévu à 14 h 10, partira avec un retard d'environ vingt minutes. Il partira voie 3 au lieu de voie 5. » — Où les voyageurs doivent-ils aller ?",
+     "o": [
+      "Voie 5.",
+      "Voie 13.",
+      "Voie 3.",
+      "Au guichet de la gare.",
+      "Sur le quai du bus pour Rouen."
+     ],
+     "a": 2,
+     "e": "La structure « voie 3 au lieu de voie 5 » oppose la nouvelle information (voie 3) à l'ancienne (voie 5). « Au lieu de » introduit toujours ce qui est remplacé, donc ce qui n'est plus valable. Le distracteur « voie 5 » piège le candidat qui retient le dernier chiffre entendu. Retenez : nouvelle information + au lieu de + ancienne information.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (message sur répondeur) : « Bonjour Madame Lefèvre, c'est le cabinet du docteur Hamdi. Votre rendez-vous de jeudi est déplacé à vendredi, même heure. Si cela ne vous convient pas, rappelez-nous au 01 45 22 18 60. » — Pourquoi le cabinet appelle-t-il ?",
+     "o": [
+      "Pour annuler définitivement le rendez-vous.",
+      "Pour changer l'heure du rendez-vous.",
+      "Pour demander un nouveau numéro de téléphone.",
+      "Pour changer le jour du rendez-vous.",
+      "Pour rappeler un paiement en retard."
+     ],
+     "a": 3,
+     "e": "« Déplacé à vendredi, même heure » : le jour change (jeudi → vendredi) mais pas l'heure. Ce n'est donc ni une annulation ni un changement d'horaire. Les questions « Pourquoi... ? » au DELF A1-A2 portent sur l'intention globale du message ; les détails (numéro de téléphone) servent souvent de distracteurs.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (dialogue au marché) : « — Je voudrais un kilo de tomates, s'il vous plaît. — Voilà. Avec ceci ? — Une barquette de fraises... non, finalement, plutôt des cerises. » — Qu'est-ce que la cliente achète en plus des tomates ?",
+     "o": [
+      "Des fraises.",
+      "Des fraises et des cerises.",
+      "Des cerises.",
+      "Un deuxième kilo de tomates.",
+      "Rien d'autre."
+     ],
+     "a": 2,
+     "e": "La cliente se corrige : « non, finalement, plutôt des cerises ». Les marqueurs d'auto-correction (non, finalement, plutôt, en fait, je veux dire) annulent ce qui précède. C'est l'un des pièges les plus fréquents en compréhension de l'oral : le premier mot entendu (fraises) apparaît dans les options pour piéger l'écoute superficielle.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (message d'une amie) : « Salut Léa ! Ce samedi, on fête l'anniversaire de Tom chez moi à partir de 19 heures. Apporte un dessert si tu peux, on s'occupe des boissons. » — Que doit apporter Léa ?",
+     "o": [
+      "Des boissons.",
+      "Un cadeau pour Tom.",
+      "Une salade.",
+      "Un dessert.",
+      "Des chaises."
+     ],
+     "a": 3,
+     "e": "Le message dit « Apporte un dessert si tu peux » et précise « on s'occupe des boissons » : les boissons sont donc prises en charge par l'organisatrice. Le cadeau n'est pas mentionné : une option plausible mais absente du document est toujours fausse. Au DELF, ne répondez jamais avec votre logique personnelle, seulement avec ce qui est dit.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (météo à la radio) : « Demain matin, brouillard sur la Bretagne ; l'après-midi, le soleil reviendra mais il fera frais, autour de 12 degrés. Pluie attendue seulement dans la nuit de dimanche. » — Quel temps fera-t-il demain après-midi en Bretagne ?",
+     "o": [
+      "Pluvieux et frais.",
+      "Brouillard toute la journée.",
+      "Ensoleillé et frais.",
+      "Chaud, autour de 22 degrés.",
+      "Orageux."
+     ],
+     "a": 2,
+     "e": "Il faut associer chaque moment à son phénomène : matin = brouillard, après-midi = soleil et fraîcheur (12 °C), nuit de dimanche = pluie. Les bulletins météo mélangent les moments de la journée ; notez une mini-grille « moment / temps » pendant l'écoute. Le chiffre 22 est un piège de prononciation (douze / vingt-deux).",
+     "l": 1
+    },
+    {
+     "q": "Transcription (dialogue dans un magasin) : « — Ce pull coûte combien ? — Il était à 45 euros, mais aujourd'hui il y a 20 % de réduction. — Ah, donc 36 euros ? — Exactement. » — Combien la cliente paie-t-elle le pull ?",
+     "o": [
+      "36 euros.",
+      "45 euros.",
+      "20 euros.",
+      "25 euros.",
+      "65 euros."
+     ],
+     "a": 0,
+     "e": "Le prix initial est 45 € et la réduction de 20 % ramène le prix à 36 €, ce que confirme le vendeur (« Exactement »). Le distracteur 45 € correspond à l'ancien prix, 20 € reprend le pourcentage. Au niveau A2, les prix, horaires et quantités sont souvent présentés en deux temps : écoutez jusqu'à la confirmation finale.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (annonce dans un supermarché) : « Chers clients, notre magasin fermera exceptionnellement à 18 heures ce soir en raison d'un inventaire. Nous rouvrirons demain à l'heure habituelle, 8 h 30. » — Pourquoi le magasin ferme-t-il plus tôt ?",
+     "o": [
+      "À cause d'un inventaire.",
+      "À cause d'une grève.",
+      "Parce que c'est un jour férié.",
+      "Pour des travaux de rénovation.",
+      "Pour une fête du personnel."
+     ],
+     "a": 0,
+     "e": "« En raison de » introduit la cause : l'inventaire. Les autres causes (grève, jour férié, travaux) sont des raisons plausibles de fermeture mais ne sont pas mentionnées. Les connecteurs de cause (à cause de, en raison de, parce que, car, grâce à) sont des signaux d'écoute prioritaires pour les questions « Pourquoi ? ».",
+     "l": 1
+    },
+    {
+     "q": "Transcription (message vocal) : « Coucou, c'est Malik. Je suis désolé, je ne pourrai pas venir au cinéma ce soir, ma sœur est malade et je dois garder mes neveux. On se voit mercredi ? » — Que propose Malik ?",
+     "o": [
+      "D'aller au cinéma ce soir.",
+      "De garder ses neveux ensemble.",
+      "D'aller voir sa sœur à l'hôpital.",
+      "D'annuler définitivement la sortie.",
+      "De se voir mercredi."
+     ],
+     "a": 4,
+     "e": "Malik refuse pour ce soir puis fait une contre-proposition sous forme de question : « On se voit mercredi ? ». La question « Que propose... ? » attend cette contre-proposition. « Annuler définitivement » est trop fort : il reporte. Dans les messages d'excuse, la structure est souvent : excuse + raison + nouvelle proposition.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (dialogue) : « — Tu as aimé le restaurant hier ? — Le cadre était superbe, mais franchement, la cuisine m'a déçu, et c'était hors de prix. » — Quelle est l'opinion de la personne sur le restaurant ?",
+     "o": [
+      "Très positive sur tous les points.",
+      "Positive surtout pour les prix.",
+      "Neutre, elle n'a pas d'avis.",
+      "Positive sur la cuisine uniquement.",
+      "Plutôt négative malgré un beau décor."
+     ],
+     "a": 4,
+     "e": "Un seul point positif (le cadre superbe) est suivi de « mais » et de deux critiques : cuisine décevante et prix trop élevés (« hors de prix »). Après « mais », c'est généralement l'idée dominante. Les questions d'opinion au DELF demandent de peser l'ensemble : ici le bilan est plutôt négatif.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (interview radio) : « — Vous êtes boulangère depuis longtemps ? — Depuis 2009. Avant, j'étais comptable dans une banque, mais j'avais besoin de travailler avec mes mains. » — Pourquoi a-t-elle changé de métier ?",
+     "o": [
+      "Elle voulait faire un travail manuel.",
+      "Elle avait perdu son emploi à la banque.",
+      "Elle voulait gagner plus d'argent.",
+      "Sa famille possédait une boulangerie.",
+      "Elle n'aimait pas les chiffres depuis l'enfance."
+     ],
+     "a": 0,
+     "e": "La reformulation est la clé : « travailler avec mes mains » = « faire un travail manuel ». Les options correctes du DELF reprennent rarement les mots exacts du document ; elles utilisent un synonyme ou une paraphrase. Les autres raisons (licenciement, argent, famille) ne sont pas dites.",
+     "l": 1
+    },
+    {
+     "q": "Transcription (reportage) : « Depuis la rentrée, la mairie de Nantes teste la cantine 100 % végétarienne deux jours par semaine. Les parents sont partagés : certains saluent l'initiative écologique, d'autres craignent des carences pour leurs enfants. » — Quelle est la réaction des parents ?",
+     "o": [
+      "Elle est unanimement favorable.",
+      "Elle est divisée.",
+      "Elle est unanimement hostile.",
+      "Ils ne sont pas informés du projet.",
+      "Ils demandent des repas 100 % végétariens tous les jours."
+     ],
+     "a": 1,
+     "e": "« Les parents sont partagés » signifie qu'ils n'ont pas tous la même opinion ; la suite l'illustre (certains... d'autres...). La structure « certains... d'autres... » est un indice typique de divergence. Les options « unanimement » sont trop catégoriques. Au B1, une question porte presque toujours sur la position des acteurs d'un reportage.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (même reportage) : « Le test durera jusqu'en juin. La mairie fera ensuite le bilan avec les diététiciens avant de décider de l'étendre ou non à toutes les écoles. » — Que va-t-il se passer après le mois de juin ?",
+     "o": [
+      "Le dispositif sera automatiquement étendu à toutes les écoles.",
+      "Le dispositif sera supprimé.",
+      "Une évaluation décidera de la généralisation éventuelle.",
+      "Les parents voteront pour ou contre le projet.",
+      "Les diététiciens remplaceront les cuisiniers."
+     ],
+     "a": 2,
+     "e": "« Faire le bilan... avant de décider de l'étendre ou non » : la décision n'est pas prise, elle dépend d'une évaluation. « Automatiquement » et « supprimé » anticipent une décision qui n'existe pas. Le vote des parents n'est pas mentionné. Attention aux expressions d'incertitude (ou non, éventuellement, envisager) qui excluent les réponses catégoriques.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (débat radio) : « Le télétravail, je n'y suis pas opposé par principe. Encore faut-il que les salariés soient équipés correctement et que le droit à la déconnexion soit respecté. » — Quelle est la position de l'intervenant ?",
+     "o": [
+      "Favorable sous conditions.",
+      "Totalement opposé.",
+      "Enthousiaste sans réserve.",
+      "Indifférent à la question.",
+      "Opposé uniquement pour des raisons techniques."
+     ],
+     "a": 0,
+     "e": "« Je n'y suis pas opposé par principe » est une double négation qui signifie une ouverture ; « Encore faut-il que » introduit des conditions (équipement, déconnexion). La position nuancée « favorable sous conditions » est la seule fidèle. Au B2, les nuances (certes, encore faut-il, à condition que, sous réserve de) sont au cœur des questions.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (chronique) : « On nous répète que la lecture recule chez les jeunes. Or, les chiffres de l'édition jeunesse n'ont jamais été aussi bons. Ce qui change, ce n'est pas le goût de lire, c'est ce qu'on lit. » — Quelle idée le chroniqueur défend-il ?",
+     "o": [
+      "Les jeunes ne lisent plus du tout.",
+      "L'édition jeunesse est en crise.",
+      "Il faut obliger les jeunes à lire des classiques.",
+      "Les jeunes lisent toujours, mais d'autres types de livres.",
+      "Les adultes lisent moins que les jeunes."
+     ],
+     "a": 3,
+     "e": "Le connecteur « Or » introduit une objection à l'idée reçue (« la lecture recule ») ; la dernière phrase précise la thèse : le goût de lire reste, les contenus changent. La structure « ce n'est pas X, c'est Y » met Y en relief. Le premier énoncé, attribué à « on », n'est pas l'avis du chroniqueur : distinguez toujours idée rapportée et thèse personnelle.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (interview) : « — Votre start-up recycle les filets de pêche. Comment est née l'idée ? — Lors d'une plongée en Méditerranée : j'ai vu un dauphin pris dans un filet abandonné. Je me suis dit qu'il fallait faire quelque chose. » — Qu'est-ce qui a déclenché le projet ?",
+     "o": [
+      "Une étude scientifique sur la pollution.",
+      "Une expérience personnelle marquante sous l'eau.",
+      "Une demande d'un groupe de pêcheurs.",
+      "Un reportage télévisé sur les dauphins.",
+      "Un concours de start-up écologiques."
+     ],
+     "a": 1,
+     "e": "L'interviewée raconte une scène vécue (« lors d'une plongée... j'ai vu ») : c'est une expérience personnelle, reformulée de manière générale dans la bonne réponse. Les autres sources d'inspiration sont vraisemblables mais absentes. Au DELF B1-B2, les questions sur l'origine d'un projet attendent souvent ce type de reformulation abstraite d'un récit concret.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (bulletin d'information) : « Le gouvernement a annoncé hier une hausse de 4 % du budget de la recherche. Les syndicats jugent l'effort insuffisant, rappelant que l'inflation a dépassé ce chiffre l'an dernier. » — Que reprochent les syndicats ?",
+     "o": [
+      "Le budget de la recherche a baissé.",
+      "La hausse a été annoncée trop tard.",
+      "Le gouvernement n'a fait aucune annonce.",
+      "La hausse ne compense pas réellement l'inflation.",
+      "Les chercheurs reçoivent trop d'argent."
+     ],
+     "a": 3,
+     "e": "Les syndicats jugent l'effort « insuffisant » parce que l'inflation a été supérieure à 4 % : en valeur réelle, le budget n'augmente donc pas. Le budget n'a pas baissé en chiffres nominaux, d'où le piège de la deuxième option. Au B2, il faut comprendre le raisonnement implicite derrière une critique, pas seulement le mot « insuffisant ».",
+     "l": 2
+    },
+    {
+     "q": "Transcription (conversation) : « — Tu viens au concert samedi ? — J'aurais adoré, mais je suis de garde à l'hôpital. Une autre fois, sans faute ! » — Quelle est la réponse de la personne ?",
+     "o": [
+      "Elle accepte avec enthousiasme.",
+      "Elle refuse car elle n'aime pas ce concert.",
+      "Elle hésite et répondra plus tard.",
+      "Elle accepte mais arrivera en retard.",
+      "Elle refuse à regret à cause de son travail."
+     ],
+     "a": 4,
+     "e": "Le conditionnel passé « J'aurais adoré » exprime un regret : l'action souhaitée ne se réalisera pas. La raison (« je suis de garde à l'hôpital ») est professionnelle. Repérer la valeur des modes et des temps (conditionnel de regret, de politesse, d'hypothèse) est essentiel en compréhension orale B1.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (podcast) : « Contrairement à une idée répandue, le sommeil des adolescents n'est pas simplement décalé par paresse : leur horloge biologique sécrète la mélatonine plus tard dans la soirée. » — Selon le document, pourquoi les adolescents se couchent-ils tard ?",
+     "o": [
+      "Parce qu'ils sont paresseux.",
+      "Pour une raison physiologique liée à leur horloge interne.",
+      "Parce qu'ils utilisent trop les écrans.",
+      "Parce que leurs parents le permettent.",
+      "Parce qu'ils dorment mieux le matin."
+     ],
+     "a": 1,
+     "e": "« Contrairement à une idée répandue » annonce la réfutation d'un préjugé (la paresse) ; l'explication retenue est biologique (mélatonine sécrétée plus tard). Les écrans, très plausibles, ne sont pas cités. Au DELF B2, la formule « contrairement à... » est un signal fort : l'idée qui suit est la thèse, celle qui précède est rejetée.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (annonce radio) : « Le festival du court-métrage de Clermont accueillera cette année une section consacrée aux films réalisés au téléphone. Les inscriptions sont gratuites mais limitées aux moins de 25 ans. » — Quelle condition faut-il remplir pour participer à cette section ?",
+     "o": [
+      "Payer des frais d'inscription.",
+      "Être réalisateur professionnel.",
+      "Habiter à Clermont.",
+      "Avoir déjà réalisé un long-métrage.",
+      "Avoir moins de 25 ans."
+     ],
+     "a": 4,
+     "e": "La seule restriction mentionnée est l'âge (« limitées aux moins de 25 ans ») ; l'inscription est gratuite, ce qui élimine les frais. Les autres conditions sont inventées. Pour les questions de type « condition », repérez les marqueurs de restriction : réservé à, limité à, uniquement, à condition de, sous réserve de.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (entretien d'embauche) : « — Quel est selon vous votre principal défaut ? — Je dirais que j'ai du mal à déléguer. J'ai longtemps voulu tout contrôler, mais j'apprends à faire confiance à mon équipe. » — Que dit le candidat de lui-même ?",
+     "o": [
+      "Il reconnaît un défaut et dit qu'il progresse.",
+      "Il prétend ne pas avoir de défaut.",
+      "Il critique son ancienne équipe.",
+      "Il refuse de répondre à la question.",
+      "Il dit qu'il préfère travailler seul définitivement."
+     ],
+     "a": 0,
+     "e": "Le candidat nomme un défaut (« du mal à déléguer ») puis montre une évolution (« j'apprends à faire confiance »). La bonne réponse synthétise ces deux éléments. L'option sur le travail solitaire « définitivement » contredit l'idée de progrès. Les questions de synthèse B1-B2 réclament de combiner deux informations du même énoncé.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (reportage) : « Dans ce village des Alpes, l'école allait fermer faute d'élèves. La commune a proposé des logements à loyer réduit aux familles avec enfants. Résultat : douze élèves de plus en deux ans. » — Quel a été l'effet de la mesure ?",
+     "o": [
+      "Elle a provoqué la fermeture de l'école.",
+      "Elle a permis de maintenir l'école en attirant des familles.",
+      "Elle a fait augmenter les loyers du village.",
+      "Elle a attiré surtout des retraités.",
+      "Elle n'a eu aucun effet mesurable."
+     ],
+     "a": 1,
+     "e": "Le reportage suit la structure problème (école menacée) → solution (loyers réduits) → résultat (douze élèves de plus). « Faute d'élèves » exprime la cause du problème. La bonne réponse relie la solution et son résultat. Ce schéma problème-solution-résultat est très fréquent dans les documents radiophoniques du DELF B1.",
+     "l": 2
+    },
+    {
+     "q": "Transcription (conférence) : « Il serait réducteur d'imputer la désertification médicale au seul numerus clausus. Certes, sa suppression était nécessaire ; encore faut-il rendre les territoires attractifs pour que les jeunes médecins s'y installent. » — Quelle est la thèse de l'orateur ?",
+     "o": [
+      "La suppression du numerus clausus ne suffit pas sans politique d'attractivité.",
+      "Le numerus clausus est la seule cause de la désertification médicale.",
+      "Il faut rétablir le numerus clausus.",
+      "Les jeunes médecins refusent toute installation en région.",
+      "La désertification médicale est un faux problème."
+     ],
+     "a": 0,
+     "e": "« Il serait réducteur de... au seul... » rejette une explication monocausale ; « Certes... encore faut-il... » est une concession suivie d'une condition supplémentaire. La thèse : mesure nécessaire mais insuffisante. Au DALF C1, les documents longs reposent sur ces mouvements concessifs ; la réponse qui garde la nuance (nécessaire / pas suffisante) est la bonne.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (émission culturelle) : « Ce roman a été salué comme un chef-d'œuvre ; on me permettra d'être moins dithyrambique. La construction est habile, l'écriture souvent brillante, mais l'auteur semble davantage soucieux d'éblouir que d'émouvoir. » — Quelle est l'attitude du critique ?",
+     "o": [
+      "Un enthousiasme total pour le roman.",
+      "Un rejet complet de l'œuvre.",
+      "Une admiration réservée, assortie d'une critique de fond.",
+      "Une indifférence affichée.",
+      "Une critique portant uniquement sur le style."
+     ],
+     "a": 2,
+     "e": "« On me permettra d'être moins dithyrambique » marque une distance polie avec l'éloge général. Le critique reconnaît des qualités (construction, écriture) mais formule un reproche de fond : chercher à éblouir plutôt qu'à émouvoir. Ce n'est donc ni un rejet total ni un enthousiasme. Les questions d'attitude au C1 portent sur la modalisation : ironie, réserve, prudence.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (débat) : « — Vous dites que la voiture électrique est la solution. — Je dis qu'elle est une partie de la solution, nuance ! Si l'électricité est produite au charbon, le bilan carbone reste discutable. » — Quelle rectification l'intervenant apporte-t-il ?",
+     "o": [
+      "Il refuse qu'on lui prête une position trop absolue.",
+      "Il renonce à défendre la voiture électrique.",
+      "Il affirme que le charbon est une énergie propre.",
+      "Il reproche à son interlocuteur de mentir sur les chiffres.",
+      "Il approuve entièrement la reformulation de son interlocuteur."
+     ],
+     "a": 0,
+     "e": "L'interlocuteur caricature sa position (« la solution ») ; il corrige (« une partie de la solution, nuance ! ») et justifie par une condition (l'origine de l'électricité). C'est une rectification de degré, non un abandon. Au DALF, identifier qui dit quoi et comment un locuteur reformule ou conteste la parole de l'autre est un objectif central.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (chronique économique) : « Le chômage baisse, nous dit-on. Encore faudrait-il préciser que nombre de demandeurs d'emploi ont simplement basculé dans des catégories non comptabilisées. » — Quel est le ton du chroniqueur à l'égard de l'annonce ?",
+     "o": [
+      "Enthousiaste : il se réjouit de la baisse.",
+      "Neutre : il rapporte les chiffres sans commentaire.",
+      "Résigné : il pense que rien ne changera jamais.",
+      "Admiratif envers les demandeurs d'emploi.",
+      "Sceptique : il met en doute la portée réelle du chiffre."
+     ],
+     "a": 4,
+     "e": "L'incise « nous dit-on » met la source à distance ; « Encore faudrait-il préciser que » introduit une réserve qui relativise la baisse (effet de catégories statistiques). Le ton est sceptique. Les incises de discours rapporté (dit-on, paraît-il, à en croire...) sont des marqueurs d'énonciation essentiels aux niveaux C1-C2.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (cours universitaire) : « La notion de patrimoine immatériel a profondément déplacé la question : on ne protège plus seulement des monuments, mais des savoir-faire, des pratiques, voire des manières de dire. » — Quelle idée principale l'enseignante présente-t-elle ?",
+     "o": [
+      "Les monuments ne sont plus protégés aujourd'hui.",
+      "Le patrimoine immatériel est moins important que les monuments.",
+      "La définition du patrimoine s'est élargie aux pratiques vivantes.",
+      "Seuls les savoir-faire artisanaux sont désormais protégés.",
+      "La notion de patrimoine n'a pas évolué."
+     ],
+     "a": 2,
+     "e": "« Ne... plus seulement X, mais Y, voire Z » marque un élargissement : les monuments restent protégés, mais la notion s'étend à des pratiques. « Voire » renforce la progression. L'option « les monuments ne sont plus protégés » est la lecture erronée de « ne... plus » sans « seulement ». Restrictions et gradations sont souvent testées au DALF C1.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (entretien) : « — Regrettez-vous d'avoir quitté la politique ? — Regretter ? Le mot est fort. Disons qu'il m'arrive de penser à ce que j'aurais pu accomplir. » — Comment l'interviewé répond-il ?",
+     "o": [
+      "Il affirme regretter profondément son choix.",
+      "Il nuance la question en admettant une certaine nostalgie.",
+      "Il nie toute pensée liée à la politique.",
+      "Il annonce son retour en politique.",
+      "Il refuse catégoriquement de répondre."
+     ],
+     "a": 1,
+     "e": "Il récuse le terme (« Le mot est fort ») mais reformule à la baisse (« il m'arrive de penser à... ») : c'est une atténuation, pas un déni. Le conditionnel passé « j'aurais pu accomplir » évoque un possible non réalisé. Les réponses qui contestent les mots du journaliste sont fréquentes dans les interviews du DALF.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (reportage scientifique) : « Les premiers résultats sont prometteurs, mais l'échantillon reste modeste — une soixantaine de patients — et l'étude n'a pas encore été soumise à une revue à comité de lecture. » — Quelle précaution la journaliste souligne-t-elle ?",
+     "o": [
+      "Les résultats sont définitifs.",
+      "Les résultats doivent encore être confirmés.",
+      "L'étude a été rejetée par une revue.",
+      "Les patients ont refusé de participer.",
+      "L'échantillon est trop important pour être analysé."
+     ],
+     "a": 1,
+     "e": "Deux limites sont citées : échantillon modeste et absence d'évaluation par les pairs (« pas encore soumise »). La journaliste invite donc à la prudence. L'étude n'a pas été rejetée : elle n'a pas encore été soumise, nuance importante. Au C1, les documents scientifiques vulgarisés opposent souvent résultats encourageants et limites méthodologiques.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (débat de société) : « Interdire les téléphones au collège ? Pourquoi pas. Mais ne nous leurrons pas : l'enjeu n'est pas l'objet, c'est l'éducation à son usage, qui ne s'arrête pas aux grilles de l'établissement. » — Quelle est la conclusion implicite de l'intervenante ?",
+     "o": [
+      "Il faut interdire les téléphones partout, y compris à la maison.",
+      "Les téléphones ne posent aucun problème aux élèves.",
+      "Les collèges doivent fournir des téléphones aux élèves.",
+      "Une interdiction seule ne règle pas le problème de fond.",
+      "Elle est totalement opposée à toute règle au collège."
+     ],
+     "a": 3,
+     "e": "« Pourquoi pas » est une concession faible ; « ne nous leurrons pas » prépare la thèse : l'enjeu est l'éducation à l'usage, qui dépasse le collège. Conclusion implicite : interdire ne suffit pas. Elle n'est pas « totalement opposée » (pourquoi pas). Les questions d'inférence du C1 demandent ce que l'orateur laisse entendre sans le formuler.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (TCF, niveau avancé) : « À en croire les promoteurs du projet, la nouvelle ligne de tramway désengorgera le centre-ville d'ici trois ans. Les riverains, eux, redoutent surtout trois ans de chantier. » — Quelle opposition le document met-il en évidence ?",
+     "o": [
+      "Tramway contre métro.",
+      "Bénéfice promis à terme contre nuisances immédiates.",
+      "Centre-ville contre banlieue.",
+      "Riverains favorables contre promoteurs hostiles.",
+      "Coût élevé contre gratuité du transport."
+     ],
+     "a": 1,
+     "e": "« À en croire » met à distance la promesse des promoteurs (désengorgement futur) ; « eux » souligne le contraste avec les riverains, préoccupés par le chantier. L'opposition porte donc sur le temps : bénéfice futur / nuisance présente. L'option inversant les positions est un piège fréquent au TCF : vérifiez qui pense quoi.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (TEF, document radiophonique) : « Si la réforme était passée en l'état, les petites associations auraient perdu l'essentiel de leurs subventions. Grâce à la mobilisation, un amendement a finalement été adopté. » — Que s'est-il passé ?",
+     "o": [
+      "Les petites associations ont perdu leurs subventions.",
+      "La réforme a été entièrement abandonnée.",
+      "La mobilisation a échoué.",
+      "La réforme a été modifiée et les associations ont évité de lourdes pertes.",
+      "Les associations ont refusé l'amendement."
+     ],
+     "a": 3,
+     "e": "La phrase hypothétique « Si la réforme était passée en l'état... auraient perdu » (irréel du passé) décrit ce qui ne s'est pas produit. « Grâce à la mobilisation, un amendement a été adopté » : la réforme a été modifiée, non abandonnée. Confondre l'hypothèse et le fait réel est le piège majeur des structures si + plus-que-parfait.",
+     "l": 3
+    },
+    {
+     "q": "Transcription (conférence, DALF C2) : « Qu'on ne se méprenne pas : je ne plaide pas pour l'abandon de l'évaluation chiffrée. Je plaide pour qu'elle cesse d'être l'unique boussole des politiques éducatives. » — Quelle est exactement la position de l'orateur ?",
+     "o": [
+      "Il faut supprimer toute évaluation chiffrée.",
+      "L'évaluation chiffrée doit guider seule les politiques.",
+      "Les chiffres doivent rester un outil parmi d'autres.",
+      "L'orateur refuse de prendre position.",
+      "Les politiques éducatives n'ont besoin d'aucune évaluation."
+     ],
+     "a": 2,
+     "e": "« Qu'on ne se méprenne pas » prévient un contresens ; la négation « je ne plaide pas pour l'abandon » écarte la position radicale ; « qu'elle cesse d'être l'unique boussole » vise l'exclusivité. Position : maintenir l'évaluation chiffrée sans en faire le seul critère. Au C2, la précision de la reformulation est décisive : les options extrêmes sont des contresens.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ufrd_ce",
+   "title": "Compréhension des écrits : documents pratiques, articles, textes argumentatifs et littéraires",
+   "minutes": 9,
+   "summary": [
+    [
+     "Format DELF A1-B2",
+     "QCM sur des documents écrits authentiques : affiches, messages, annonces, programmes (A1-A2), articles et lettres (B1), articles d'opinion et textes argumentatifs (B2). Le B2 rénové propose un exercice de mise en relation de points de vue ; à ce niveau, les questions vrai/faux avec justification ont disparu des nouveaux sujets."
+    ],
+    [
+     "DALF C1-C2",
+     "Au C1, un texte long (article, essai, texte littéraire ou journalistique) suivi de questions de compréhension fine. Au C2, la compréhension des écrits est intégrée à la production écrite : le candidat lit un dossier puis produit un texte structuré."
+    ],
+    [
+     "TCF et TEF",
+     "QCM à difficulté progressive : documents de la vie quotidienne au début, textes argumentatifs et littéraires à la fin. Le temps est limité : environ une minute et demie par question en moyenne ; ne bloquez pas sur une question."
+    ],
+    [
+     "Lecture sélective et lecture fine",
+     "Documents pratiques : balayage rapide (repérer horaires, conditions, prix). Textes d'idées : lecture attentive des connecteurs et des marqueurs de position (loin de, on aurait tort de, encore faut-il)."
+    ],
+    [
+     "Reformulation",
+     "Les bonnes réponses paraphrasent : « offert » = « gratuit », « seul bémol » = « point négatif », « casse-tête » = « problème difficile ». Enrichissez votre lexique de synonymes."
+    ],
+    [
+     "Thèse et idée rejetée",
+     "Les textes argumentatifs présentent souvent une idée reçue pour la réfuter. Les tournures « on aurait tort de », « loin de », « contrairement à » signalent l'idée rejetée ; la thèse suit."
+    ],
+    [
+     "Pièges grammaticaux",
+     "« Ne... que » (restriction), « si » concessif, conditionnel journalistique (information non confirmée), double négation (« nul n'en disconvient », « il n'est pas jusqu'à... qui ne »)."
+    ],
+    [
+     "Questions de fonction",
+     "Au C1, on demande souvent le rôle d'un exemple, d'un connecteur ou d'une phrase : illustrer, nuancer, réfuter, conclure, concéder."
+    ]
+   ],
+   "mustKnow": [
+    "Une information plausible mais absente du texte est fausse.",
+    "« Ne... que » signifie « seulement » ; ce n'est pas une négation.",
+    "« Souhaité » ≠ « exigé » ≠ « indispensable » : distinguez le facultatif et l'obligatoire.",
+    "Le conditionnel journalistique (« favoriserait ») présente une information non confirmée.",
+    "« Si » peut être concessif (= bien que) : « Si l'idée séduit, son coût inquiète ».",
+    "« On aurait tort de », « loin de », « contrairement à » introduisent l'idée rejetée.",
+    "« Pour autant », « toutefois », « encore faut-il » nuancent ce qui précède.",
+    "« Nul n'en disconvient » = tout le monde est d'accord.",
+    "Au TCF/TEF, gérez le temps : les dernières questions, plus difficiles, demandent plus de lecture.",
+    "Au DELF B2, classez chaque avis en favorable, opposé ou nuancé avant de répondre."
+   ],
+   "haps": [
+    {
+     "f": "« Expérience souhaitée mais non exigée » : obligatoire ?",
+     "b": "Non : c'est un atout, pas une condition.",
+     "hot": true
+    },
+    {
+     "f": "« Il ne mange que deux fois » : sens ?",
+     "b": "Seulement deux fois (restriction, pas négation)."
+    },
+    {
+     "f": "« On aurait tort de croire que X » : X est...",
+     "b": "L'idée rejetée ; la thèse vient ensuite.",
+     "hot": true
+    },
+    {
+     "f": "« Le revers de la médaille » ?",
+     "b": "L'inconvénient d'une situation globalement positive."
+    },
+    {
+     "f": "« Il n'est pas jusqu'aux experts qui ne doutent » ?",
+     "b": "Même les experts doutent."
+    },
+    {
+     "f": "Conditionnel journalistique : « le ministre démissionnerait »",
+     "b": "Information non confirmée, rapportée avec prudence."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Document (affiche) : « Bibliothèque Victor-Hugo — Horaires d'été : du mardi au samedi, 10 h-17 h. Fermée le dimanche et le lundi. Retour des livres possible 24 h/24 dans la boîte extérieure. » — Un lecteur veut rendre un livre le dimanche. Que peut-il faire ?",
+     "o": [
+      "Venir à 10 heures.",
+      "Attendre le lundi matin.",
+      "Le rendre au guichet à 17 heures.",
+      "Rien, c'est impossible.",
+      "Le déposer dans la boîte extérieure."
+     ],
+     "a": 4,
+     "e": "La bibliothèque est fermée le dimanche, mais l'affiche précise : « Retour des livres possible 24 h/24 dans la boîte extérieure ». Le lundi est aussi un jour de fermeture, ce qui élimine la troisième option. En compréhension des écrits A1, croisez toujours deux informations du document (fermeture + exception) avant de répondre.",
+     "l": 1
+    },
+    {
+     "q": "Document (courriel) : « Salut Inès, je suis enfin installée à Bordeaux ! L'appartement est petit mais lumineux, et il est à cinq minutes à pied de la fac. Tu viens me voir en octobre ? Bises, Clara » — Pourquoi Clara écrit-elle ?",
+     "o": [
+      "Pour donner des nouvelles et inviter son amie.",
+      "Pour chercher un appartement.",
+      "Pour se plaindre de son logement.",
+      "Pour annuler une visite.",
+      "Pour demander de l'argent."
+     ],
+     "a": 0,
+     "e": "Clara annonce son installation et décrit son logement (nouvelles), puis pose une question d'invitation (« Tu viens me voir en octobre ? »). La remarque « petit mais lumineux » est équilibrée, pas une plainte. La question « Pourquoi écrit-il ? » demande l'intention globale ; résumez le message en un ou deux verbes : informer, inviter.",
+     "l": 1
+    },
+    {
+     "q": "Document (petite annonce) : « Donne cours de guitare à domicile, débutants acceptés. 20 € l'heure, premier cours offert. Mercredi et samedi uniquement. Tél. : 06 12 34 56 78. » — Quelle affirmation est exacte ?",
+     "o": [
+      "Les cours ont lieu tous les jours.",
+      "Les débutants ne sont pas acceptés.",
+      "Le premier cours est gratuit.",
+      "Les cours se déroulent dans une école de musique.",
+      "Une heure coûte 30 euros."
+     ],
+     "a": 2,
+     "e": "« Premier cours offert » signifie que le premier cours est gratuit : « offert » = « gratuit », reformulation typique. Les cours sont limités au mercredi et au samedi (« uniquement »), ils ont lieu « à domicile » et coûtent 20 €. Les options fausses modifient un seul élément du document : lisez chaque mot.",
+     "l": 1
+    },
+    {
+     "q": "Document (règlement d'un camping) : « Le silence est demandé entre 22 h et 7 h. Les barbecues à charbon sont interdits ; les barbecues électriques sont autorisés sur les emplacements. Les animaux doivent être tenus en laisse. » — Que peut-on faire au camping ?",
+     "o": [
+      "Faire du bruit à 23 heures.",
+      "Utiliser un barbecue à charbon.",
+      "Laisser son chien en liberté.",
+      "Écouter de la musique forte à 6 heures du matin.",
+      "Utiliser un barbecue électrique sur son emplacement."
+     ],
+     "a": 4,
+     "e": "Le règlement distingue deux types de barbecue : à charbon (interdit) et électrique (autorisé). Les autres options contredisent des règles explicites : silence de 22 h à 7 h, animaux en laisse. Les documents de type règlement opposent souvent « interdit » et « autorisé » : soulignez ces mots en lisant.",
+     "l": 1
+    },
+    {
+     "q": "Document (message sur un forum) : « Je cherche quelqu'un pour garder mon chat du 3 au 10 août. Il est très calme et ne demande qu'à manger deux fois par jour. Je laisse les clés à la voisine. » — Que doit faire la personne qui garde le chat ?",
+     "o": [
+      "Le promener chaque matin.",
+      "Le nourrir deux fois par jour.",
+      "L'emmener chez le vétérinaire.",
+      "Dormir dans l'appartement.",
+      "Récupérer les clés à la poste."
+     ],
+     "a": 1,
+     "e": "« Il ne demande qu'à manger deux fois par jour » : la tournure restrictive « ne... que » signifie « seulement ». La tâche se limite donc à le nourrir. Les clés sont chez la voisine, pas à la poste. Attention à « ne... que », qui n'est pas une négation mais une restriction : c'est un point fréquemment testé dès A2.",
+     "l": 1
+    },
+    {
+     "q": "Document (programme) : « Journée portes ouvertes du lycée Jean-Moulin : samedi 14 mars de 9 h à 13 h. Visite des laboratoires à 10 h, rencontre avec les professeurs à 11 h 30. Inscription non obligatoire. » — Un parent veut rencontrer les professeurs. À quelle heure doit-il venir ?",
+     "o": [
+      "À 11 h 30.",
+      "À 9 h.",
+      "À 10 h.",
+      "À 13 h.",
+      "Seulement s'il s'est inscrit à l'avance."
+     ],
+     "a": 0,
+     "e": "Le programme associe chaque activité à un horaire : laboratoires à 10 h, rencontre avec les professeurs à 11 h 30. L'inscription n'est « pas obligatoire », ce qui élimine la dernière option. Lire un programme, c'est relier une activité à une heure ou un lieu : faites ce repérage ligne par ligne.",
+     "l": 1
+    },
+    {
+     "q": "Document (notice de médicament, extrait simplifié) : « Adultes : 1 comprimé matin et soir, pendant le repas. Ne pas dépasser 4 comprimés par jour. Déconseillé aux enfants de moins de 12 ans. » — Combien de comprimés un adulte prend-il normalement par jour ?",
+     "o": [
+      "Un.",
+      "Quatre.",
+      "Douze.",
+      "Deux.",
+      "Trois."
+     ],
+     "a": 3,
+     "e": "« 1 comprimé matin et soir » = deux par jour. Le chiffre 4 est la dose maximale (« ne pas dépasser »), pas la dose normale ; 12 est l'âge limite pour les enfants. Les documents pratiques contiennent plusieurs chiffres qui jouent des rôles différents : associez chaque chiffre à son sens avant de répondre.",
+     "l": 1
+    },
+    {
+     "q": "Document (carte postale) : « Chers tous, la Corse est magnifique ! On fait de la randonnée tous les matins et l'après-midi, c'est plage. Seul bémol : les moustiques le soir. On rentre dimanche. Grosses bises, Paul et Sophie » — Qu'est-ce qui ne plaît pas à Paul et Sophie ?",
+     "o": [
+      "Les moustiques.",
+      "La randonnée.",
+      "La plage.",
+      "Le paysage.",
+      "Le retour dimanche."
+     ],
+     "a": 0,
+     "e": "« Seul bémol » signifie « seul point négatif ». Le reste du message est enthousiaste (magnifique, randonnée, plage). Connaître les expressions courantes qui introduisent une réserve (seul bémol, le seul hic, petit regret, dommage que) aide à répondre aux questions sur les sentiments dès le niveau A2.",
+     "l": 1
+    },
+    {
+     "q": "Document (offre d'emploi) : « Restaurant cherche serveur/serveuse pour l'été. Expérience souhaitée mais non exigée. Anglais indispensable. Logement possible. » — Quelle condition est obligatoire pour obtenir le poste ?",
+     "o": [
+      "Avoir de l'expérience.",
+      "Avoir son propre logement.",
+      "Parler anglais.",
+      "Travailler toute l'année.",
+      "Être étudiant."
+     ],
+     "a": 2,
+     "e": "L'offre distingue « souhaitée mais non exigée » (expérience : un plus, pas une obligation) et « indispensable » (anglais : obligatoire). Le logement est proposé par l'employeur. Au DELF A2, les offres d'emploi testent la différence entre exigé, souhaité et possible.",
+     "l": 1
+    },
+    {
+     "q": "Document (avis client) : « J'ai commandé une lampe le 2 mai, livrée le 20 au lieu du 7 comme promis. Le produit est joli, mais le service client n'a jamais répondu à mes messages. Je ne recommande pas ce site. » — Quel est le principal reproche du client ?",
+     "o": [
+      "La mauvaise qualité de la lampe.",
+      "Le prix trop élevé.",
+      "La couleur de la lampe.",
+      "Le retard de livraison et l'absence de réponse du service client.",
+      "La livraison avant la date prévue."
+     ],
+     "a": 3,
+     "e": "Le client critique deux points : livraison tardive (le 20 au lieu du 7) et service client muet ; le produit lui-même est « joli ». La conclusion (« Je ne recommande pas ») porte donc sur le service, non sur l'objet. Une question sur le « principal reproche » demande de distinguer critique et compliment dans le même texte.",
+     "l": 1
+    },
+    {
+     "q": "Document (invitation) : « Les habitants de la résidence des Tilleuls sont invités à la fête des voisins le vendredi 30 mai à partir de 19 h dans la cour. Chacun apporte un plat ou une boisson à partager. En cas de pluie, rendez-vous dans le hall. » — Que se passe-t-il s'il pleut ?",
+     "o": [
+      "La fête est annulée.",
+      "La fête est repoussée au samedi.",
+      "La fête a lieu dans la cour sous des tentes.",
+      "La fête a lieu dans le hall.",
+      "Chacun reste chez soi."
+     ],
+     "a": 3,
+     "e": "La condition « En cas de pluie » introduit la solution de repli : « rendez-vous dans le hall ». La fête n'est ni annulée ni repoussée. Les tournures « en cas de », « si », « sauf si » annoncent toujours une alternative, que les QCM interrogent régulièrement.",
+     "l": 1
+    },
+    {
+     "q": "Texte (article, B1) : « Les repair cafés se multiplient en France. Le principe est simple : des bénévoles aident gratuitement les habitants à réparer leurs objets en panne. Au-delà de l'économie réalisée, les participants évoquent surtout le plaisir de comprendre comment fonctionnent les choses. » — Selon le texte, quel bénéfice les participants mettent-ils en avant ?",
+     "o": [
+      "L'argent économisé avant tout.",
+      "Le plaisir d'apprendre le fonctionnement des objets.",
+      "La possibilité de vendre leurs objets réparés.",
+      "La rémunération des bénévoles.",
+      "La rencontre avec des professionnels de la réparation payants."
+     ],
+     "a": 1,
+     "e": "« Au-delà de l'économie réalisée, ... surtout le plaisir de comprendre » : « au-delà de » relègue l'économie au second plan et « surtout » met en avant le plaisir d'apprendre. Les bénévoles ne sont pas payés (« gratuitement »). Les questions B1 jouent sur la hiérarchie des idées : repérez les mots qui hiérarchisent (surtout, avant tout, au-delà de, d'abord).",
+     "l": 2
+    },
+    {
+     "q": "Texte (article, B1) : « Faut-il encore apprendre à écrire à la main ? Pour plusieurs chercheurs, oui : le geste d'écriture favoriserait la mémorisation mieux que la frappe au clavier. D'autres jugent ces études trop limitées pour en tirer des conclusions générales. » — Que peut-on dire des recherches évoquées ?",
+     "o": [
+      "Leurs conclusions ne font pas l'unanimité.",
+      "Elles prouvent définitivement que le clavier est plus efficace.",
+      "Elles ont toutes été réalisées sur des adultes.",
+      "Elles recommandent d'abandonner l'écriture manuscrite.",
+      "Elles sont acceptées par tous les chercheurs."
+     ],
+     "a": 0,
+     "e": "Le texte oppose « plusieurs chercheurs » et « d'autres » qui jugent les études « trop limitées » : il n'y a pas de consensus. Le conditionnel « favoriserait » marque d'ailleurs une affirmation prudente, non prouvée. Le conditionnel journalistique (information non confirmée) est un indice clé à partir du B1.",
+     "l": 2
+    },
+    {
+     "q": "Texte (lettre de lecteur, B1) : « Je lis avec étonnement que la ville veut supprimer la ligne de bus 12 pour cause de faible fréquentation. Faible ? Aux heures de pointe, elle est bondée ! Le problème, c'est qu'elle ne passe que toutes les quarante minutes. » — Quel argument la lectrice avance-t-elle ?",
+     "o": [
+      "Les bus sont vides à toutes les heures.",
+      "La ligne 12 est trop rapide.",
+      "Il faut créer une ligne de métro.",
+      "Elle approuve la suppression de la ligne.",
+      "Le manque de passagers s'explique par la faible fréquence des bus."
+     ],
+     "a": 4,
+     "e": "La lectrice conteste l'argument officiel (« Faible ? ») et propose une autre explication : la fréquentation est faible parce que le bus passe rarement. C'est un renversement de causalité. Elle n'approuve pas la suppression (« avec étonnement »). Les lettres de lecteurs au DELF B1 contiennent presque toujours une réfutation : identifiez l'argument contesté puis le contre-argument.",
+     "l": 2
+    },
+    {
+     "q": "Texte (article, B2) : « Longtemps perçue comme un loisir de retraités, la randonnée attire désormais les moins de 35 ans. Les réseaux sociaux y sont pour beaucoup : les photos de sommets partagées en ligne ont rendu la montagne désirable. Revers de la médaille, certains sites sont saturés l'été. » — Quel est le « revers de la médaille » évoqué ?",
+     "o": [
+      "Le vieillissement des randonneurs.",
+      "La disparition des réseaux sociaux.",
+      "Le manque d'intérêt des jeunes pour la montagne.",
+      "La surfréquentation de certains lieux.",
+      "Le prix élevé des équipements."
+     ],
+     "a": 3,
+     "e": "« Revers de la médaille » désigne l'inconvénient d'une situation positive : ici, la popularité entraîne la saturation de certains sites. Les deux premières idées (nouvelle clientèle jeune, rôle des réseaux) sont les aspects positifs. Les expressions figées (revers de la médaille, à double tranchant, effet boomerang) sont fréquentes dans les textes B2.",
+     "l": 2
+    },
+    {
+     "q": "Texte (article, B2) : « Contrairement à ce que laisse croire leur emballage vert, nombre de produits dits “naturels” contiennent des additifs controversés. Les associations de consommateurs dénoncent un écoblanchiment qui profite de la bonne volonté des acheteurs. » — Que dénoncent les associations ?",
+     "o": [
+      "Une présentation trompeuse qui exploite le souci écologique des clients.",
+      "Le prix trop bas des produits naturels.",
+      "L'absence d'emballages dans les magasins.",
+      "La mauvaise volonté des acheteurs.",
+      "L'interdiction des additifs."
+     ],
+     "a": 0,
+     "e": "« Écoblanchiment » (greenwashing) désigne une communication qui donne une image écologique trompeuse. Le texte précise : emballage vert mais additifs controversés, et exploitation de « la bonne volonté des acheteurs ». Ce sont les fabricants, non les acheteurs, qui sont critiqués. Le lexique de l'environnement et de la consommation est très présent au B2.",
+     "l": 2
+    },
+    {
+     "q": "Texte (B2, tâche « mettre en relation des points de vue ») : Avis 1 : « Le service civique devrait devenir obligatoire : il crée du lien entre jeunes de milieux différents. » Avis 2 : « Rendre l'engagement obligatoire, c'est le vider de son sens. » Avis 3 : « L'idée est bonne, à condition que les missions soient vraiment utiles et non du travail déguisé. » — Quel avis exprime une adhésion conditionnelle ?",
+     "o": [
+      "L'avis 1.",
+      "L'avis 2.",
+      "L'avis 3.",
+      "Les avis 1 et 2.",
+      "Aucun des trois avis."
+     ],
+     "a": 2,
+     "e": "L'avis 3 approuve (« L'idée est bonne ») mais pose une condition (« à condition que ») : c'est une adhésion conditionnelle. L'avis 1 est favorable sans réserve, l'avis 2 est opposé. Le nouvel exercice du DELF B2 demande de relier des opinions à des affirmations ; classez chaque avis en favorable, opposé ou nuancé avant de lire les questions.",
+     "l": 2
+    },
+    {
+     "q": "Texte (article, B2) : « Le télétravail a redessiné la carte immobilière : des villes moyennes, longtemps délaissées, voient affluer des cadres parisiens. Cette arrivée fait grimper les prix, au point que certains habitants peinent désormais à se loger. » — Quelle conséquence paradoxale le texte souligne-t-il ?",
+     "o": [
+      "Les cadres parisiens ne trouvent aucun logement en ville moyenne.",
+      "Les prix baissent dans les villes moyennes.",
+      "Le télétravail a été abandonné par les entreprises.",
+      "Les villes moyennes perdent des habitants.",
+      "Le regain d'attractivité des villes moyennes pénalise une partie de leurs habitants."
+     ],
+     "a": 4,
+     "e": "Le texte décrit un phénomène positif (attractivité retrouvée) qui produit un effet négatif (hausse des prix, difficulté à se loger). « Au point que » introduit une conséquence d'intensité. Le paradoxe est que les bénéficiaires supposés de la revitalisation en souffrent. Repérer un paradoxe est un objectif typique du B2.",
+     "l": 2
+    },
+    {
+     "q": "Texte (B2) : « L'auteure de l'essai ne nie pas les dangers des écrans ; elle conteste seulement l'idée qu'ils seraient responsables de tous les maux de la jeunesse. » — Quelle est la position de l'auteure ?",
+     "o": [
+      "Elle refuse d'attribuer aux écrans une responsabilité exclusive.",
+      "Elle pense que les écrans sont sans danger.",
+      "Elle rend les écrans responsables de tous les problèmes.",
+      "Elle ne s'intéresse pas aux écrans.",
+      "Elle propose d'interdire les écrans aux jeunes."
+     ],
+     "a": 0,
+     "e": "« Ne nie pas les dangers » : elle reconnaît des risques. « Conteste seulement l'idée qu'ils seraient responsables de tous les maux » : elle rejette une explication totale. Le conditionnel « seraient » rapporte une thèse dont elle se distancie. Les deux premières options inversent ou exagèrent la position : pièges de polarité.",
+     "l": 2
+    },
+    {
+     "q": "Texte (article, B1-B2) : « Grâce à un partenariat avec les agriculteurs locaux, la cantine de l'hôpital sert désormais 60 % de produits régionaux. Le coût des repas a légèrement augmenté, mais le gaspillage a reculé d'un tiers, les plats étant davantage appréciés. » — Pourquoi le gaspillage a-t-il diminué ?",
+     "o": [
+      "Parce que les repas coûtent plus cher.",
+      "Parce que les patients et le personnel apprécient davantage les plats.",
+      "Parce que les portions ont été réduites.",
+      "Parce que la cantine a fermé certains jours.",
+      "Parce que les agriculteurs récupèrent les restes."
+     ],
+     "a": 1,
+     "e": "La participiale « les plats étant davantage appréciés » exprime la cause du recul du gaspillage. La hausse du coût est une information à part, liée par « mais ». Les participes présents à valeur causale sont fréquents dans les articles et souvent mal compris : reformulez-les en « parce que ».",
+     "l": 2
+    },
+    {
+     "q": "Texte (B2) : « Si la gratuité des transports séduit, son financement reste un casse-tête : privées des recettes de billetterie, les collectivités doivent augmenter les impôts locaux ou réduire d'autres dépenses. » — Quel problème le texte pose-t-il ?",
+     "o": [
+      "Le manque d'intérêt du public pour la gratuité.",
+      "La hausse du prix des billets.",
+      "La difficulté de financer la gratuité.",
+      "La fermeture des réseaux de transport.",
+      "L'interdiction des impôts locaux."
+     ],
+     "a": 2,
+     "e": "« Si » a ici une valeur concessive (= bien que) : la gratuité séduit, mais son financement pose problème. « Casse-tête » = problème difficile à résoudre. La suite détaille les options (impôts, économies). Le « si » concessif, différent du « si » hypothétique, est un piège de lecture fréquent aux niveaux B2-C1.",
+     "l": 2
+    },
+    {
+     "q": "Texte (TEF, niveau B2) : « Avis aux usagers : à compter du 1er septembre, le renouvellement des cartes de résident s'effectuera exclusivement en ligne. Les personnes sans accès à internet pourront se faire accompagner dans les points numériques de la préfecture. » — Que prévoit le document pour les personnes sans internet ?",
+     "o": [
+      "Un rendez-vous au guichet traditionnel.",
+      "Un formulaire papier envoyé par la poste.",
+      "Un accompagnement dans des points numériques.",
+      "Une exemption de renouvellement.",
+      "Un report de la date de renouvellement."
+     ],
+     "a": 2,
+     "e": "La démarche devient « exclusivement en ligne », donc il n'y a plus de guichet traditionnel ni de formulaire papier. La solution prévue est l'accompagnement dans des « points numériques ». Les documents administratifs du TEF et du TCF exigent de repérer règle générale et dispositif d'exception.",
+     "l": 2
+    },
+    {
+     "q": "Texte (essai, C1) : « On aurait tort de voir dans la lenteur une simple résistance nostalgique au progrès. Ralentir, c'est aussi revendiquer un droit à l'attention, devenu rare dans une économie qui fait de notre temps de cerveau une marchandise. » — Quelle thèse l'auteur soutient-il ?",
+     "o": [
+      "La lenteur est un refus nostalgique du progrès.",
+      "L'économie moderne protège notre attention.",
+      "Il faut accélérer pour rester compétitif.",
+      "La lenteur n'a aucune portée politique.",
+      "La lenteur est une forme de résistance à la marchandisation de l'attention."
+     ],
+     "a": 4,
+     "e": "« On aurait tort de voir dans... une simple... » réfute une interprétation réductrice ; la thèse suit : ralentir = revendiquer un droit à l'attention contre sa marchandisation. La première option reprend précisément l'idée réfutée. Au DALF C1, la thèse se trouve souvent après une réfutation introduite par « on aurait tort », « il serait naïf de », « loin de ».",
+     "l": 3
+    },
+    {
+     "q": "Texte (C1) : « Que les algorithmes de recommandation enferment les lecteurs dans leurs goûts, nul ne le conteste plus guère. Reste à savoir si les libraires, qu'on dit menacés, ne sont pas précisément ceux qui en tireront profit, en incarnant le hasard et la découverte. » — Quelle hypothèse l'auteur avance-t-il ?",
+     "o": [
+      "Les libraires vont disparaître à cause des algorithmes.",
+      "Les libraires pourraient bénéficier de la standardisation produite par les algorithmes.",
+      "Les algorithmes favorisent la découverte de livres inattendus.",
+      "Personne n'admet que les algorithmes enferment les lecteurs.",
+      "Les lecteurs n'utilisent plus les librairies."
+     ],
+     "a": 1,
+     "e": "« Reste à savoir si... ne sont pas précisément ceux qui en tireront profit » formule une hypothèse à contre-courant : l'enfermement algorithmique pourrait valoriser le libraire, symbole du hasard. « Qu'on dit menacés » met à distance l'idée reçue. La troisième option inverse le rôle des algorithmes. Au C1, repérez les tournures d'hypothèse : reste à savoir si, il n'est pas exclu que.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C1) : « L'écrivain manie l'understatement avec une rare élégance : là où d'autres auraient crié leur douleur, il se contente d'observer que “ce fut une année un peu difficile”, phrase qui, par sa retenue même, bouleverse. » — Qu'est-ce qui produit l'émotion, selon le critique ?",
+     "o": [
+      "L'abondance des détails tragiques.",
+      "La sobriété de l'expression, qui contraste avec la gravité des faits.",
+      "Les cris de douleur du narrateur.",
+      "L'humour grinçant de l'auteur.",
+      "L'utilisation de termes techniques."
+     ],
+     "a": 1,
+     "e": "« Understatement » (litote, euphémisme) et « par sa retenue même » indiquent que c'est la discrétion du ton qui émeut, en décalage avec la douleur réelle. Les cris de douleur sont attribués aux « autres » écrivains, par opposition. Au DALF, les textes littéraires et critiques testent la compréhension des procédés stylistiques : litote, ironie, hyperbole.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C1, éditorial) : « La réforme se voulait une simplification ; elle aura surtout produit trois nouveaux formulaires. Belle ironie pour un texte intitulé “choc de simplification”. » — Quel est le ton de l'éditorialiste ?",
+     "o": [
+      "Admiratif.",
+      "Neutre et informatif.",
+      "Ironique et critique.",
+      "Résigné et indifférent.",
+      "Enthousiaste mais prudent."
+     ],
+     "a": 2,
+     "e": "Le contraste entre l'intention (« se voulait une simplification ») et le résultat (« trois nouveaux formulaires ») souligne un échec ; l'expression « Belle ironie » rend le ton explicite. « Se vouloir » indique une prétention non réalisée. Les éditoriaux du DALF sont rarement neutres : cherchez les indices d'évaluation et d'antiphrase.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C2) : « Il n'est pas jusqu'aux plus fervents défenseurs du nucléaire qui ne reconnaissent la question des déchets comme irrésolue. » — Que signifie cette phrase ?",
+     "o": [
+      "Les défenseurs du nucléaire nient le problème des déchets.",
+      "Même les partisans les plus convaincus du nucléaire admettent que la question des déchets n'est pas réglée.",
+      "La question des déchets a été résolue par les défenseurs du nucléaire.",
+      "Seuls les opposants au nucléaire parlent des déchets.",
+      "Les défenseurs du nucléaire ne s'intéressent pas aux déchets."
+     ],
+     "a": 1,
+     "e": "La tournure littéraire « Il n'est pas jusqu'à X qui ne... » signifie « même X... » : la double négation a une valeur positive et emphatique. Les défenseurs les plus fervents reconnaissent donc le problème. C'est une structure de niveau C2 que les candidats lisent souvent à contresens, en prenant les deux négations pour une négation simple.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C1, vulgarisation scientifique) : « Corrélation n'est pas causalité : que les consommateurs de chocolat obtiennent plus de prix Nobel par habitant ne prouve évidemment pas que le cacao rende génial ; une troisième variable, le niveau de richesse, explique sans doute les deux. » — Quel est l'objectif de l'exemple ?",
+     "o": [
+      "Prouver que le chocolat améliore l'intelligence.",
+      "Critiquer le jury des prix Nobel.",
+      "Encourager la consommation de chocolat.",
+      "Montrer qu'un lien statistique peut s'expliquer par un facteur commun.",
+      "Démontrer que les pays riches consomment peu de chocolat."
+     ],
+     "a": 3,
+     "e": "L'exemple illustre le principe énoncé au début (« Corrélation n'est pas causalité ») : deux phénomènes liés statistiquement peuvent dépendre d'une troisième variable (la richesse). La question porte sur la fonction de l'exemple (illustrer un principe), compétence clé au C1. « Évidemment pas » montre l'ironie envers l'interprétation naïve.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C1) : « Pour autant, il ne s'agit pas de céder au catastrophisme. » — Dans un article qui vient de décrire la hausse des températures, quelle fonction remplit cette phrase ?",
+     "o": [
+      "Elle conclut que la situation est catastrophique.",
+      "Elle nuance ce qui précède pour éviter une lecture alarmiste.",
+      "Elle introduit un exemple supplémentaire.",
+      "Elle répète la thèse principale.",
+      "Elle contredit les données scientifiques citées."
+     ],
+     "a": 1,
+     "e": "« Pour autant » introduit une restriction : malgré ce qui vient d'être dit, il ne faut pas en tirer une conclusion excessive. La phrase ne nie pas les données ; elle oriente la lecture vers la mesure. Les questions sur la fonction d'un connecteur ou d'une phrase sont typiques du DALF et du TCF avancé.",
+     "l": 3
+    },
+    {
+     "q": "Texte (TCF, niveau C1) : « Le mécénat culturel, souvent présenté comme un acte désintéressé, ouvre droit à des réductions d'impôts substantielles ; il serait toutefois excessif d'y voir un pur calcul fiscal, tant les motivations des entreprises sont diverses. » — Quelle est la position de l'auteur ?",
+     "o": [
+      "Le mécénat est un acte entièrement désintéressé.",
+      "Le mécénat n'est qu'une manœuvre fiscale.",
+      "Le mécénat n'est ni purement généreux ni purement intéressé.",
+      "Les entreprises ne font jamais de mécénat.",
+      "Les réductions d'impôts ont été supprimées."
+     ],
+     "a": 2,
+     "e": "L'auteur corrige d'abord l'image idéalisée (« souvent présenté comme désintéressé » / avantages fiscaux) puis l'image cynique (« excessif d'y voir un pur calcul »). Sa position est médiane. Les deux options extrêmes correspondent chacune à une thèse rejetée. Au TCF niveau C, la double réfutation est un schéma courant.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C2) : « Loin d'être le simple reflet de la société, le langage contribue à façonner nos représentations : nommer, c'est déjà ordonner le monde. » — Quelle conception du langage l'auteur défend-il ?",
+     "o": [
+      "Le langage se contente de refléter la société.",
+      "Le langage n'a aucun rapport avec la société.",
+      "Le langage est un outil purement technique.",
+      "Le langage a un pouvoir structurant sur notre perception du réel.",
+      "Nommer les choses ne change rien à leur perception."
+     ],
+     "a": 3,
+     "e": "« Loin d'être... » écarte une conception (le langage-miroir) au profit d'une autre (le langage qui « façonne » et « ordonne »). La maxime finale résume la thèse. La première option reprend l'idée rejetée. Le schéma « loin de X, Y » est un repère sûr de la thèse dans les textes d'idées.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C1) : « Les promoteurs de la semaine de quatre jours brandissent volontiers l'exemple islandais ; encore conviendrait-il de rappeler que l'expérience portait sur le secteur public et sur un temps de travail déjà réduit. » — Que reproche l'auteur aux promoteurs ?",
+     "o": [
+      "De généraliser un exemple dont le contexte est particulier.",
+      "D'ignorer l'exemple islandais.",
+      "De vouloir allonger la semaine de travail.",
+      "D'avoir inventé l'expérience islandaise.",
+      "De refuser tout débat sur le temps de travail."
+     ],
+     "a": 0,
+     "e": "« Brandissent volontiers » suggère un usage argumentatif un peu facile ; « encore conviendrait-il de rappeler » introduit les limites du contexte (secteur public, durée déjà réduite). L'auteur critique donc une généralisation abusive. Ce type de question sur la validité d'un argument est fréquent au DALF C1.",
+     "l": 3
+    },
+    {
+     "q": "Texte (C2) : « Qu'il faille réguler les plateformes, personne n'en disconvient ; c'est sur les moyens que le consensus se lézarde. » — Que signifie cette phrase ?",
+     "o": [
+      "Personne ne veut réguler les plateformes.",
+      "Le consensus est total sur les moyens.",
+      "Les plateformes refusent toute régulation.",
+      "La régulation a déjà été mise en place.",
+      "Tous sont d'accord sur le principe, mais pas sur la manière de faire."
+     ],
+     "a": 4,
+     "e": "« Personne n'en disconvient » = tout le monde en convient (double négation lexicale). « Le consensus se lézarde » (se fissure) sur les moyens. Accord sur le principe, désaccord sur les modalités. La proposition en tête « Qu'il faille... » est une subordonnée sujet mise en relief, structure soutenue fréquente à l'écrit C2.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ufrd_pe",
+   "title": "Production écrite : messages, lettres, essai argumentatif et synthèse (DALF)",
+   "minutes": 9,
+   "summary": [
+    [
+     "DELF A1-A2",
+     "A1 : remplir un formulaire et écrire un court message (environ 40 mots minimum). A2 : deux productions courtes (message personnel, réponse à une invitation, récit) avec un minimum d'environ 60 mots chacune. On évalue l'adéquation à la consigne, le lexique et la correction des structures simples."
+    ],
+    [
+     "DELF B1-B2",
+     "B1 : un texte (essai, article, courriel ou lettre) d'au moins 160 mots, exprimant une opinion argumentée. B2 : une production d'au moins 250 mots, souvent une lettre formelle ou un essai argumentatif ; on attend thèse, arguments, exemples, concessions et registre adapté."
+    ],
+    [
+     "DALF C1",
+     "Épreuve d'environ 2 h 30 : synthèse de documents (texte objectif d'environ 220 mots, plan thématique, aucune opinion) puis essai argumenté sur le même thème (environ 250 mots, genre et destinataire imposés). Deux domaines au choix : lettres et sciences humaines, ou sciences."
+    ],
+    [
+     "DALF C2",
+     "Production d'un texte structuré (article, éditorial, rapport...) à partir d'un dossier documentaire, en exploitant le dossier au service de sa propre argumentation. Vérifiez le format en vigueur dans le descriptif officiel."
+    ],
+    [
+     "TCF",
+     "Trois tâches de longueur croissante : un message pratique, un texte descriptif ou narratif (article, récit), puis une comparaison de deux points de vue suivie d'un avis argumenté. Les limites de mots indiquées dans la consigne doivent être respectées."
+    ],
+    [
+     "TEF",
+     "Section A : rédiger la suite d'un article (fait divers) à partir de son début. Section B : exprimer et défendre un point de vue argumenté (souvent sous forme de lettre ou de réaction). Un minimum de mots est fixé pour chaque section."
+    ],
+    [
+     "Critères communs",
+     "Respect de la consigne (genre, destinataire, longueur), cohérence et cohésion (plan, connecteurs, paragraphes), richesse et correction du lexique, morphosyntaxe, orthographe. Le registre doit être constant."
+    ],
+    [
+     "Méthode",
+     "Analyser la consigne (qui écrit, à qui, pourquoi, quel genre), faire un plan rapide, rédiger en paragraphes, garder cinq à dix minutes pour relire (accords, temps, accents, ponctuation)."
+    ]
+   ],
+   "mustKnow": [
+    "Le nombre minimal de mots fixé par la consigne doit être atteint ; un texte trop court est pénalisé.",
+    "Registre familier (tu, salut, bises) et formel (vous, Madame, Monsieur, salutations distinguées) ne se mélangent pas.",
+    "Lettre formelle : coordonnées, lieu et date, objet, formule d'appel, corps, formule de politesse, signature.",
+    "Essai : introduction (problématique), développement en paragraphes, conclusion (bilan et ouverture).",
+    "Concession : certes / il est vrai que... + néanmoins / toutefois...",
+    "Synthèse DALF : objective, plan thématique, documents croisés, reformulation, aucune opinion ni information extérieure.",
+    "Essai DALF : opinion attendue, genre et destinataire imposés, exemples pertinents.",
+    "Discours rapporté au passé : futur → conditionnel (il disait que cela changerait).",
+    "TCF : trois tâches ; la dernière compare deux points de vue puis exige un avis.",
+    "TEF : section A suite d'article, section B argumentation."
+   ],
+   "haps": [
+    {
+     "f": "Synthèse DALF : peut-on donner son avis ?",
+     "b": "Non. L'avis va dans l'essai argumenté qui suit.",
+     "hot": true
+    },
+    {
+     "f": "Plan « document 1, document 2, document 3 » ?",
+     "b": "À éviter : c'est une juxtaposition ; il faut un plan thématique.",
+     "hot": true
+    },
+    {
+     "f": "Clôture d'une lettre formelle ?",
+     "b": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+    },
+    {
+     "f": "Demande ferme et polie ?",
+     "b": "Je vous serais reconnaissant(e) de bien vouloir..."
+    },
+    {
+     "f": "« Il a dit qu'il viendra » : correct ?",
+     "b": "Non : « il a dit qu'il viendrait » (futur dans le passé)."
+    },
+    {
+     "f": "Trois éléments d'une bonne conclusion ?",
+     "b": "Bilan, réponse nuancée à la problématique, ouverture."
+    }
+   ],
+   "questions": [
+    {
+     "q": "DELF A1 — Vous écrivez un courriel à une amie pour l'inviter à votre anniversaire. Quelle formule d'ouverture convient ?",
+     "o": [
+      "Madame, Monsieur,",
+      "À qui de droit,",
+      "Salut Camille,",
+      "Monsieur le Directeur,",
+      "Objet : réclamation"
+     ],
+     "a": 2,
+     "e": "Entre amis, on utilise un registre familier : « Salut » ou « Coucou » suivi du prénom. « Madame, Monsieur » et « Monsieur le Directeur » relèvent de la lettre formelle ; « À qui de droit » est un calque administratif ; « Objet : réclamation » ne correspond pas à la tâche. Au DELF, l'adéquation au destinataire fait partie de la grille d'évaluation dès A1.",
+     "l": 1
+    },
+    {
+     "q": "DELF A1 — Pour remplir un formulaire d'inscription à un club de sport, que faut-il écrire dans la case « Nationalité » ?",
+     "o": [
+      "Brésilienne",
+      "Brésil",
+      "Rio de Janeiro",
+      "Portugais",
+      "Le 12 mars 2004"
+     ],
+     "a": 0,
+     "e": "La nationalité s'exprime par un adjectif (brésilien, brésilienne), accordé selon le genre de la personne. « Brésil » est le pays, « Rio de Janeiro » la ville, « portugais » la langue, la date correspond à la date de naissance. La première tâche du DELF A1 est souvent un formulaire : chaque case demande un type d'information précis.",
+     "l": 1
+    },
+    {
+     "q": "DELF A2 — Vous répondez à une invitation que vous devez refuser. Quelle phrase est la plus adaptée ?",
+     "o": [
+      "Je ne viens pas.",
+      "Merci beaucoup pour l'invitation, mais malheureusement je ne suis pas libre samedi.",
+      "Non merci, ça ne m'intéresse pas du tout.",
+      "Je viendrai avec plaisir samedi.",
+      "Je vous prie d'agréer mes salutations distinguées."
+     ],
+     "a": 1,
+     "e": "Un refus poli comporte un remerciement, un regret (« malheureusement ») et une raison. « Je ne viens pas » est trop sec, la troisième option est impolie, la quatrième accepte au lieu de refuser, la dernière est une formule de clôture formelle. Le DELF A2 évalue la capacité à remercier, accepter, refuser et s'excuser de façon appropriée.",
+     "l": 1
+    },
+    {
+     "q": "DELF A2 — Dans un message pour raconter un week-end passé, quel temps faut-il principalement employer pour les actions ?",
+     "o": [
+      "Le futur simple.",
+      "Le présent de l'impératif.",
+      "Le conditionnel présent.",
+      "Le subjonctif présent.",
+      "Le passé composé."
+     ],
+     "a": 4,
+     "e": "Pour raconter des actions ponctuelles et terminées, on utilise le passé composé (« Nous avons visité Lyon »), complété par l'imparfait pour les descriptions (« Il faisait beau »). Le futur, l'impératif, le conditionnel et le subjonctif ne servent pas à raconter le passé. La correction grammaticale des temps du passé est un critère important au A2.",
+     "l": 1
+    },
+    {
+     "q": "Quelle formule de politesse termine correctement une lettre formelle ?",
+     "o": [
+      "Bisous et à bientôt !",
+      "Ciao, Madame.",
+      "Salutations amicales, mon cher.",
+      "Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées.",
+      "Bonne journée, Madame, et à plus !"
+     ],
+     "a": 3,
+     "e": "La lettre formelle se termine par une formule codifiée : « Je vous prie d'agréer / Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées ». Les autres formules relèvent du registre familier ou mélangent les registres (« à plus »). Au DELF B1-B2 et au TEF, une clôture inadaptée pénalise le critère « respect de la consigne et du registre ».",
+     "l": 1
+    },
+    {
+     "q": "Dans un courriel à un ami, quelle phrase présente une erreur de registre ?",
+     "o": [
+      "Je vous saurais gré de bien vouloir me répondre rapidement, mon pote.",
+      "Tu me manques, on se voit bientôt ?",
+      "Ça fait longtemps ! Comment vas-tu ?",
+      "Je te raconte tout ce week-end.",
+      "Dis-moi si tu es dispo samedi."
+     ],
+     "a": 0,
+     "e": "« Je vous saurais gré de bien vouloir » est une formule très soutenue, incompatible avec le tutoiement implicite et le mot familier « mon pote » : la phrase mélange deux registres. Les autres phrases sont cohérentes avec un échange amical. Le mélange des registres est une faute fréquente que les correcteurs repèrent immédiatement.",
+     "l": 1
+    },
+    {
+     "q": "DELF A2 — On vous demande d'écrire au moins 60 mots. Quelle stratégie est la meilleure ?",
+     "o": [
+      "Respecter le minimum en développant chaque point de la consigne.",
+      "Écrire 20 mots très corrects.",
+      "Recopier la consigne pour atteindre le nombre de mots.",
+      "Écrire une liste de mots sans phrases.",
+      "Répondre à une autre question que celle posée."
+     ],
+     "a": 0,
+     "e": "Le nombre minimal de mots indiqué dans la consigne doit être respecté ; un texte trop court est pénalisé. Il faut atteindre ce volume en traitant tous les points demandés, et non en recopiant la consigne, ce qui n'est pas compté comme production personnelle. Hors sujet et listes de mots ne répondent pas à la tâche.",
+     "l": 1
+    },
+    {
+     "q": "Vous écrivez à votre propriétaire pour signaler une panne de chauffage. Quelle phrase d'introduction convient le mieux ?",
+     "o": [
+      "Salut ! Le chauffage est cassé, tu fais quoi ?",
+      "Je t'écris pour te dire que j'ai froid.",
+      "Il fait froid, au revoir.",
+      "Bonjour à tous, voici mes vacances.",
+      "Je me permets de vous écrire au sujet d'une panne de chauffage dans mon appartement."
+     ],
+     "a": 4,
+     "e": "« Je me permets de vous écrire au sujet de... » annonce poliment l'objet de la lettre dans un registre formel adapté à la relation locataire-propriétaire. Les deux premières options sont familières (tutoiement), la quatrième ne présente pas le problème, la dernière est hors sujet. Une bonne introduction annonce clairement le motif de la lettre.",
+     "l": 1
+    },
+    {
+     "q": "DELF A1 — Pour décrire votre logement dans un message, quelle phrase est correcte ?",
+     "o": [
+      "J'habite dans une petit appartement avec deux chambre.",
+      "Je habite un appartement petite.",
+      "J'habite dans un petit appartement avec deux chambres.",
+      "J'habites dans un petit appartement.",
+      "Habiter je petit appartement."
+     ],
+     "a": 2,
+     "e": "« Appartement » est masculin : « un petit appartement ». « Chambres » prend un -s au pluriel. « Je » s'élide devant une voyelle (« J'habite ») et le verbe à la première personne ne prend pas de -s. Au A1, la correction des articles, des accords et des conjugaisons au présent est directement évaluée.",
+     "l": 1
+    },
+    {
+     "q": "TEF — Section A de l'expression écrite : on vous donne le début d'un fait divers à poursuivre. Quel élément est indispensable ?",
+     "o": [
+      "Rédiger une lettre de réclamation.",
+      "Donner son opinion personnelle sur l'actualité en général.",
+      "Continuer le récit de façon cohérente avec le début, en respectant le style journalistique.",
+      "Écrire un poème sur le thème.",
+      "Recopier le début de l'article."
+     ],
+     "a": 2,
+     "e": "À la section A du TEF, le candidat rédige la suite d'un article à partir d'une amorce : il doit rester cohérent avec les faits donnés et adopter un ton journalistique (faits, chronologie, éventuelles réactions). Ce n'est ni une lettre, ni un texte d'opinion, ni un poème. Le minimum de mots indiqué par la consigne doit être respecté.",
+     "l": 1
+    },
+    {
+     "q": "Quel connecteur permet d'ajouter un argument ?",
+     "o": [
+      "Pourtant",
+      "Donc",
+      "Bien que",
+      "Au contraire",
+      "De plus"
+     ],
+     "a": 4,
+     "e": "« De plus » (ou en outre, par ailleurs, de surcroît) ajoute une idée de même sens. « Pourtant » et « au contraire » expriment l'opposition, « donc » la conséquence, « bien que » la concession. La maîtrise des connecteurs est un critère explicite des grilles de production écrite du DELF B1 et B2 (cohérence et cohésion).",
+     "l": 1
+    },
+    {
+     "q": "DELF B1 — Essai : « Faut-il limiter l'usage des téléphones portables au lycée ? » Quel plan est le plus adapté ?",
+     "o": [
+      "Une liste d'exemples personnels sans conclusion.",
+      "Introduction, arguments pour, arguments contre ou nuances, conclusion avec prise de position.",
+      "Une seule phrase très longue.",
+      "Une introduction et une conclusion sans développement.",
+      "Un dialogue entre deux élèves."
+     ],
+     "a": 1,
+     "e": "Un texte argumentatif de niveau B1 doit être organisé : introduction (problème), développement (arguments et exemples, éventuellement contre-arguments), conclusion (avis). La structure en paragraphes avec connecteurs est évaluée. Une liste d'anecdotes ou un dialogue ne correspond pas au genre demandé.",
+     "l": 2
+    },
+    {
+     "q": "DELF B2 — Dans une lettre formelle de réclamation, quelle phrase exprime le mieux une demande ferme mais polie ?",
+     "o": [
+      "Remboursez-moi immédiatement, sinon gare à vous !",
+      "Je vous serais reconnaissant de bien vouloir procéder au remboursement dans les plus brefs délais.",
+      "Si ça vous dit, vous pourriez peut-être me rembourser un jour.",
+      "Je veux mon argent.",
+      "Ce n'est pas grave si vous ne remboursez pas."
+     ],
+     "a": 1,
+     "e": "Le conditionnel de politesse (« Je vous serais reconnaissant de bien vouloir ») associé à une exigence précise (« dans les plus brefs délais ») crée une demande ferme et courtoise. La menace est inappropriée, la troisième option est trop hésitante et familière, la quatrième trop brutale, la dernière renonce à la demande. Le B2 évalue la capacité à adapter le ton à l'objectif.",
+     "l": 2
+    },
+    {
+     "q": "DELF B2 — Quelle phrase introduit le mieux une concession dans un texte argumentatif ?",
+     "o": [
+      "Certes, cette mesure représente un coût important ; néanmoins, ses bénéfices à long terme sont indéniables.",
+      "Cette mesure coûte cher et elle est bonne.",
+      "Cette mesure coûte cher, donc elle est bonne.",
+      "Cette mesure, c'est bien parce que voilà.",
+      "Je ne sais pas si cette mesure est bonne ou non."
+     ],
+     "a": 0,
+     "e": "La concession admet un argument adverse (« Certes, ... coût important ») avant de le dépasser (« néanmoins, ... bénéfices »). Elle montre la capacité à nuancer, attendue au B2. La deuxième option crée un lien logique absurde, la première juxtapose sans articulation, les deux dernières ne sont pas argumentées.",
+     "l": 2
+    },
+    {
+     "q": "Quelle conclusion convient le mieux à un essai argumentatif de niveau B2 ?",
+     "o": [
+      "Voilà, c'est fini.",
+      "Et vous, vous en pensez quoi ? Moi, je sais pas.",
+      "Le télétravail a été inventé au XXe siècle.",
+      "Pour commencer, définissons le télétravail.",
+      "En définitive, si le télétravail présente des limites, il constitue un progrès à condition d'être encadré ; reste à savoir comment préserver le lien social dans les équipes."
+     ],
+     "a": 4,
+     "e": "Une bonne conclusion fait le bilan (« En définitive »), prend position avec nuance (« à condition d'être encadré ») et ouvre la réflexion (« reste à savoir... »). La deuxième option est familière et sans position, la troisième est une information sans lien argumentatif, la dernière est une introduction.",
+     "l": 2
+    },
+    {
+     "q": "TCF — Tâche d'expression écrite : comparer deux points de vue sur un sujet puis donner son avis. Quelle démarche est attendue ?",
+     "o": [
+      "Recopier les deux documents.",
+      "Résumer brièvement chaque position, puis prendre position de façon argumentée.",
+      "Choisir un point de vue sans évoquer l'autre.",
+      "Raconter un souvenir sans rapport avec le sujet.",
+      "Écrire uniquement son avis en une phrase."
+     ],
+     "a": 1,
+     "e": "La tâche de comparaison du TCF demande de rendre compte des deux opinions, de les mettre en relation (opposition, convergence), puis d'exprimer son propre avis justifié dans la limite de mots indiquée. Recopier les documents n'est pas compté comme production personnelle ; ignorer une position ou répondre en une phrase ne remplit pas la tâche.",
+     "l": 2
+    },
+    {
+     "q": "Quelle phrase évite une répétition maladroite dans : « Le projet est ambitieux. Le projet nécessite des fonds. Le projet commencera en mai. » ?",
+     "o": [
+      "Ce projet ambitieux, qui nécessite des fonds, commencera en mai.",
+      "Le projet est ambitieux, le projet nécessite des fonds, le projet commencera en mai.",
+      "Projet ambitieux projet fonds projet mai.",
+      "Le projet est ambitieux. Le projet nécessite des fonds et le projet commence en mai.",
+      "Il est ambitieux. Il nécessite. Il commence."
+     ],
+     "a": 0,
+     "e": "La phrase complexe avec adjectif épithète et relative (« qui nécessite des fonds ») condense l'information et supprime les répétitions. Les autres options gardent les répétitions ou deviennent incorrectes (« Il nécessite » sans complément). La variété des structures syntaxiques est un critère de compétence linguistique au B1-B2.",
+     "l": 2
+    },
+    {
+     "q": "TEF — Section B de l'expression écrite : vous réagissez à une affirmation en écrivant à un journal. Quelle phrase serait la plus efficace pour défendre votre point de vue ?",
+     "o": [
+      "Tout le monde sait que j'ai raison.",
+      "C'est évident, point final.",
+      "Je pense ça parce que je le pense.",
+      "Prenons l'exemple des villes qui ont réduit l'éclairage nocturne : elles ont baissé leur facture d'énergie sans hausse de la délinquance.",
+      "Les gens qui ne sont pas d'accord sont bêtes."
+     ],
+     "a": 3,
+     "e": "Un argument est convaincant lorsqu'il est appuyé par un exemple concret et vérifiable. Les autres options sont des affirmations sans justification, une tautologie ou une attaque personnelle, qui affaiblissent l'argumentation. Au TEF comme au DELF, la grille valorise des arguments variés, illustrés et organisés.",
+     "l": 2
+    },
+    {
+     "q": "Lettre formelle : à quelle place se trouve habituellement la ligne « Objet : » ?",
+     "o": [
+      "À la fin, après la signature.",
+      "Au milieu du deuxième paragraphe.",
+      "Dans la formule de politesse finale.",
+      "Elle n'existe pas dans une lettre formelle.",
+      "Avant la formule d'appel, après les coordonnées et la date."
+     ],
+     "a": 4,
+     "e": "Dans la présentation française d'une lettre formelle, on trouve : coordonnées de l'expéditeur, du destinataire, lieu et date, puis « Objet : ... », ensuite la formule d'appel (« Madame, Monsieur, »). L'objet annonce le motif en quelques mots. Au DELF, la mise en page n'est pas notée en elle-même, mais elle contribue au respect du genre.",
+     "l": 2
+    },
+    {
+     "q": "Quelle phrase est correctement ponctuée et accentuée ?",
+     "o": [
+      "Neanmoins il faut reconnaitre, que les résultats sont decevants.",
+      "Néanmoins, il faut reconnaître que les résultats sont décevants.",
+      "Néanmoins il faut, reconnaître que les résultats sont décevants",
+      "néanmoins, il faut reconnaître que les résultats sont décevants.",
+      "Néanmoins ; il faut reconnaître ; que les résultats sont décevants."
+     ],
+     "a": 1,
+     "e": "Le connecteur en tête de phrase est suivi d'une virgule ; aucune virgule ne sépare le verbe de sa complétive (« reconnaître que »). Les accents (néanmoins, reconnaître, décevants) et la majuscule initiale sont obligatoires. L'orthographe et la ponctuation font partie de la compétence linguistique évaluée dans toutes les épreuves écrites.",
+     "l": 2
+    },
+    {
+     "q": "Pour un article de blog (DELF B1) racontant une expérience, quel titre est le plus approprié ?",
+     "o": [
+      "Madame, Monsieur,",
+      "Conclusion",
+      "Je vous prie d'agréer mes salutations",
+      "Mon premier marathon : quarante-deux kilomètres de doutes et de fierté",
+      "Objet : demande d'information"
+     ],
+     "a": 3,
+     "e": "Un article de blog ou de magazine comporte un titre accrocheur qui annonce le contenu et donne envie de lire. Les autres options sont des éléments de lettre formelle ou une étiquette de plan. Le DELF B1 peut demander un article, un courriel ou un essai : identifier le genre et ses marques formelles est la première étape.",
+     "l": 2
+    },
+    {
+     "q": "Quelle phrase exprime le mieux un but dans un texte argumentatif ?",
+     "o": [
+      "Afin que chacun puisse se loger dignement, l'État devrait encadrer les loyers.",
+      "Parce que chacun peut se loger, l'État encadre les loyers.",
+      "Bien que chacun se loge, l'État encadre les loyers.",
+      "Chacun se loge, alors l'État encadre.",
+      "Si chacun se loge, l'État encadrera."
+     ],
+     "a": 0,
+     "e": "« Afin que + subjonctif » exprime le but (puisse). Les autres phrases expriment la cause (parce que), la concession (bien que), la conséquence (alors) ou l'hypothèse (si). Varier l'expression des relations logiques (but, cause, conséquence, concession) est attendu au B2.",
+     "l": 2
+    },
+    {
+     "q": "DALF C1 — Synthèse de documents : quelle règle est fondamentale ?",
+     "o": [
+      "Donner son opinion dans chaque paragraphe.",
+      "Résumer chaque document l'un après l'autre.",
+      "Ne pas donner son opinion personnelle ni ajouter d'informations extérieures aux documents.",
+      "Recopier les phrases les plus importantes entre guillemets.",
+      "Ajouter des statistiques personnelles pour enrichir le texte."
+     ],
+     "a": 2,
+     "e": "La synthèse est un texte objectif qui confronte les idées des documents autour d'un plan thématique. Le candidat n'y exprime pas son avis (réservé à l'essai argumenté qui suit) et n'ajoute aucune information extérieure. Résumer les documents successivement (juxtaposition) ou citer des phrases entières est pénalisé : il faut reformuler et croiser.",
+     "l": 3
+    },
+    {
+     "q": "DALF C1 — Synthèse : lequel de ces plans est le plus pertinent pour trois documents sur le travail des seniors ?",
+     "o": [
+      "I. Document 1 ; II. Document 2 ; III. Document 3.",
+      "I. Les obstacles au maintien dans l'emploi ; II. Les leviers pour favoriser l'activité des seniors.",
+      "I. Mon expérience personnelle ; II. Mon opinion.",
+      "I. Introduction ; II. Conclusion.",
+      "I. Les seniors en Chine ; II. Les seniors au Brésil (absents des documents)."
+     ],
+     "a": 1,
+     "e": "Un plan de synthèse est thématique et transversal : chaque partie croise les documents autour d'une idée. Le plan « document par document » est une juxtaposition de résumés, défaut majeur. Opinion personnelle et informations extérieures sont exclues. L'introduction présente le thème commun et la problématique, sans citer longuement les sources.",
+     "l": 3
+    },
+    {
+     "q": "DALF C1 — Quelle phrase de synthèse confronte correctement deux documents ?",
+     "o": [
+      "Le document 1 dit que c'est cher. Le document 2 dit autre chose.",
+      "Je pense que le dispositif est rentable.",
+      "Si l'article de presse souligne le coût du dispositif, l'interview de l'économiste insiste au contraire sur son rendement à long terme.",
+      "« Le dispositif coûte 3 milliards » (doc. 1).",
+      "Comme chacun sait, le dispositif est une catastrophe."
+     ],
+     "a": 2,
+     "e": "La bonne phrase met en relation deux sources (« si... au contraire ») et reformule leurs idées sans opinion. La deuxième option est trop vague et juxtaposée, la troisième donne un avis personnel, la quatrième recopie une citation, la dernière exprime un jugement personnel catégorique. La confrontation des sources est le cœur de la synthèse.",
+     "l": 3
+    },
+    {
+     "q": "DALF C1 — Essai argumenté : la consigne demande de répondre au courrier d'un lecteur dans une revue. Quel élément est indispensable ?",
+     "o": [
+      "Rédiger une deuxième synthèse sans opinion.",
+      "Ignorer le destinataire et écrire un récit.",
+      "Recopier les documents de la synthèse.",
+      "Adopter le genre et le destinataire imposés, avec une thèse claire et des arguments illustrés.",
+      "Écrire un texte sans paragraphes pour gagner du temps."
+     ],
+     "a": 3,
+     "e": "Au DALF C1, l'essai argumenté suit la synthèse et porte sur le même thème, mais avec une situation de communication précise (courrier, article, lettre, contribution). Le candidat doit respecter ce genre, prendre position et argumenter. Contrairement à la synthèse, l'opinion personnelle y est attendue. Copier les documents est pénalisé.",
+     "l": 3
+    },
+    {
+     "q": "Quelle phrase relève du registre soutenu attendu dans un essai de niveau C1 ?",
+     "o": [
+      "Bon, faut quand même dire que c'est pas pareil partout.",
+      "C'est super différent selon les endroits, genre vraiment.",
+      "Ça dépend, quoi.",
+      "Partout c'est pas la même chose, voilà.",
+      "Il convient néanmoins de nuancer ce constat, tant les situations locales diffèrent."
+     ],
+     "a": 4,
+     "e": "« Il convient de nuancer », « tant » (à valeur causale intensive) et une syntaxe complète caractérisent le registre soutenu. Les autres phrases contiennent des marques orales et familières (« faut », « c'est pas », « genre », « quoi », « voilà ») inadaptées à un écrit académique. Au C1, la maîtrise du registre est un critère d'évaluation à part entière.",
+     "l": 3
+    },
+    {
+     "q": "Dans une synthèse, comment reformuler « Les jeunes ne lisent plus de journaux papier mais s'informent massivement sur les réseaux sociaux » ?",
+     "o": [
+      "Les jeunes ne lisent plus de journaux papier mais s'informent massivement sur les réseaux sociaux.",
+      "À mon avis, c'est triste que les jeunes ne lisent plus.",
+      "Les jeunes lisent beaucoup de journaux papier.",
+      "Les pratiques d'information des jeunes ont basculé de la presse imprimée vers les plateformes numériques.",
+      "Les réseaux sociaux sont dangereux pour la démocratie."
+     ],
+     "a": 3,
+     "e": "La reformulation conserve le sens (changement de support d'information) avec un vocabulaire différent et un niveau d'abstraction plus élevé (pratiques, presse imprimée, plateformes numériques). La deuxième option recopie, la troisième ajoute une opinion, la quatrième contredit, la dernière ajoute une idée absente. Reformuler sans déformer est la compétence centrale de la synthèse.",
+     "l": 3
+    },
+    {
+     "q": "Quelle transition relie le mieux deux parties d'un essai argumenté ?",
+     "o": [
+      "Partie 2.",
+      "Maintenant, autre chose.",
+      "Si ces arguments plaident en faveur de la réforme, ses détracteurs soulignent toutefois plusieurs écueils qu'il convient d'examiner.",
+      "Bref, on passe à la suite.",
+      "Je vais maintenant donner mon avis personnel sur un autre sujet."
+     ],
+     "a": 2,
+     "e": "Une transition efficace résume l'acquis de la partie précédente (« ces arguments plaident en faveur ») et annonce la suivante (« écueils qu'il convient d'examiner »). Les autres options sont des marques de plan non rédigées, familières ou hors sujet. Les correcteurs du C1 évaluent la cohérence globale, à laquelle les transitions contribuent fortement.",
+     "l": 3
+    },
+    {
+     "q": "DALF C2 — L'épreuve écrite demande de produire un texte structuré à partir d'un dossier. Quelle démarche est attendue ?",
+     "o": [
+      "Résumer le dossier document par document sans prise de position.",
+      "Exploiter le dossier de façon pertinente pour construire un texte argumenté conforme au genre demandé.",
+      "Ignorer le dossier et écrire sur un autre thème.",
+      "Recopier les passages les plus longs du dossier.",
+      "Rédiger une liste de mots-clés."
+     ],
+     "a": 1,
+     "e": "Au DALF C2, la production écrite (article, éditorial, lettre, rapport...) s'appuie sur un dossier documentaire : le candidat sélectionne les informations utiles, les reformule et les intègre à sa propre argumentation, dans le genre et pour le destinataire imposés. Ce n'est pas une synthèse neutre et la copie est sanctionnée. Le format exact est à vérifier dans le descriptif officiel.",
+     "l": 3
+    },
+    {
+     "q": "Quelle phrase contient une erreur de concordance des temps ?",
+     "o": [
+      "Il affirmait que la situation s'améliorerait l'année suivante.",
+      "Il affirme que la situation s'améliorera l'an prochain.",
+      "Il avait affirmé que la situation s'était améliorée.",
+      "Il affirmait que la situation s'améliorera l'année suivante.",
+      "Il affirma que la situation s'améliorait déjà."
+     ],
+     "a": 3,
+     "e": "Avec un verbe introducteur au passé (« affirmait »), le futur du discours direct devient un conditionnel présent (futur dans le passé) : « s'améliorerait ». « S'améliorera » est donc incorrect. Les autres phrases respectent la concordance. Ce type d'erreur, fréquent dans les synthèses qui rapportent les propos des documents, coûte des points en compétence linguistique.",
+     "l": 3
+    },
+    {
+     "q": "Dans un essai C1, quel exemple illustre le mieux l'argument « La gratuité des transports ne suffit pas à réduire l'usage de la voiture » ?",
+     "o": [
+      "Dans plusieurs villes ayant instauré la gratuité, les nouveaux usagers sont surtout d'anciens piétons et cyclistes, non des automobilistes.",
+      "Les bus sont souvent bleus.",
+      "J'aime prendre le train pour partir en vacances.",
+      "La voiture a été inventée à la fin du XIXe siècle.",
+      "Les transports en commun sont gratuits dans certaines villes."
+     ],
+     "a": 0,
+     "e": "Un bon exemple confirme précisément l'argument : ici, le report modal vient des modes doux, pas de la voiture, donc la gratuité ne réduit pas l'usage automobile. Les autres options sont anecdotiques, personnelles ou se contentent de constater la gratuité sans prouver l'idée. Au C1, la pertinence des exemples est jugée autant que leur présence.",
+     "l": 3
+    },
+    {
+     "q": "Quelle phrase introduit le mieux une problématique en introduction d'essai C1 ?",
+     "o": [
+      "Le climat, c'est important.",
+      "Dans cet essai, je vais parler de plein de choses.",
+      "Dès lors, une question se pose : la technologie peut-elle, à elle seule, résoudre la crise climatique ?",
+      "La technologie existe depuis longtemps.",
+      "Je suis d'accord avec tout."
+     ],
+     "a": 2,
+     "e": "La problématique transforme le thème en question débattue, que le développement va traiter. « Dès lors » relie le constat précédent à la question. Les autres options sont des banalités, des annonces vagues ou une prise de position sans réflexion. Une introduction de C1 contient : amorce, présentation du thème, problématique, annonce du plan.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ufrd_po",
+   "title": "Production orale : entretien, interaction, monologue suivi, exposé et débat",
+   "minutes": 9,
+   "summary": [
+    [
+     "DELF A1-A2",
+     "A1 : entretien dirigé, échange d'informations à partir de mots-clés, dialogue simulé (achat, réservation). A2 : entretien dirigé, monologue suivi sur un thème familier, exercice en interaction (jeu de rôle). Préparation courte pour la dernière partie."
+    ],
+    [
+     "DELF B1",
+     "Entretien dirigé, exercice en interaction (régler un problème, négocier) et expression d'un point de vue à partir d'un court document déclencheur, avec une préparation d'environ dix minutes pour cette dernière partie."
+    ],
+    [
+     "DELF B2",
+     "Présentation et défense d'un point de vue à partir d'un document court, suivies d'un échange avec l'examinateur, qui peut contredire le candidat. Les sujets rénovés intègrent aussi un exercice d'interaction ; vérifiez les durées de préparation dans le manuel du candidat."
+    ],
+    [
+     "DALF C1 et C2",
+     "C1 : exposé construit à partir d'un dossier de documents (une heure de préparation environ), puis entretien avec le jury. C2 : compte rendu d'un document sonore, développement argumenté, puis débat. Choix d'un domaine (lettres et sciences humaines, ou sciences)."
+    ],
+    [
+     "TCF",
+     "Trois tâches enregistrées : entretien dirigé sans préparation, exercice en interaction (le candidat pose des questions pour obtenir des informations), expression d'un point de vue sans préparation. Plus la langue est riche, plus le niveau attribué est élevé."
+    ],
+    [
+     "TEF",
+     "Section A : obtenir des renseignements à partir d'une annonce (questions nombreuses et variées). Section B : présenter un document et convaincre un interlocuteur, en répondant à ses objections."
+    ],
+    [
+     "Critères",
+     "Réalisation de la tâche, cohérence, interaction, étendue et maîtrise du lexique, correction grammaticale, prononciation intelligible. Un accent n'est pas pénalisé s'il ne gêne pas la compréhension."
+    ],
+    [
+     "Stratégies",
+     "Annoncer un plan, illustrer par des exemples concrets, reformuler la question pour gagner du temps, reconnaître une objection avant de la réfuter, utiliser des formules de transition plutôt que des hésitations."
+    ]
+   ],
+   "mustKnow": [
+    "Ne répondez jamais par un seul mot : développez avec deux ou trois phrases.",
+    "Demander poliment de répéter est une stratégie valorisée, pas une faute.",
+    "Dans un jeu de rôle, accomplissez la tâche : saluer, exposer, demander, négocier, conclure.",
+    "Annoncez un plan simple (deux ou trois parties) pour tout monologue ou exposé.",
+    "Je pense que + indicatif ; je ne pense pas que + subjonctif.",
+    "Face à une objection : reformuler, concéder, réfuter avec un exemple.",
+    "DALF C1 : l'exposé dégage une problématique, il ne résume pas les documents un par un.",
+    "TEF section A : poser des questions nombreuses et variées ; section B : convaincre.",
+    "TCF tâche 2 : c'est le candidat qui pose les questions.",
+    "Ne lisez pas vos notes : on évalue l'expression, pas la lecture."
+   ],
+   "haps": [
+    {
+     "f": "Vous n'avez pas compris la question ?",
+     "b": "« Pardon, pourriez-vous reformuler, s'il vous plaît ? »",
+     "hot": true
+    },
+    {
+     "f": "Objection du jury : trois temps ?",
+     "b": "Reformuler, concéder, réfuter avec un exemple.",
+     "hot": true
+    },
+    {
+     "f": "Gagner du temps sans « euh » ?",
+     "b": "« C'est une question intéressante ; laissez-moi réfléchir un instant. »"
+    },
+    {
+     "f": "Exposé DALF C1 : première étape ?",
+     "b": "Dégager une problématique à partir des documents et annoncer un plan."
+    },
+    {
+     "f": "Accord partiel ?",
+     "b": "« Je vous rejoins sur le principe, mais pas sur les moyens. »"
+    },
+    {
+     "f": "TEF section B : objectif ?",
+     "b": "Convaincre un interlocuteur à partir d'un document, en répondant à ses objections."
+    }
+   ],
+   "questions": [
+    {
+     "q": "DELF A1 — Entretien dirigé. L'examinateur demande : « Parlez-moi de votre famille. » Quelle réponse est la plus adaptée ?",
+     "o": [
+      "Oui.",
+      "Famille.",
+      "Je ne sais pas.",
+      "J'ai une sœur et un frère. Ma sœur s'appelle Nour, elle a vingt ans et elle est étudiante. Mon frère est plus jeune, il va au collège.",
+      "Ma famille est une famille, voilà."
+     ],
+     "a": 3,
+     "e": "À l'entretien dirigé, on attend des phrases simples mais complètes : qui, âge, activité. La bonne réponse donne plusieurs informations reliées. Les réponses d'un mot, le refus de répondre ou la phrase vide ne permettent pas d'évaluer la langue. Développez toujours un peu au-delà de la question.",
+     "l": 1
+    },
+    {
+     "q": "DELF A1 — Échange d'informations : vous tirez une carte avec le mot « week-end ». Quelle question pouvez-vous poser à l'examinateur ?",
+     "o": [
+      "Week-end ?",
+      "Vous week-end faire quoi ?",
+      "Qu'est-ce que vous faites le week-end ?",
+      "Est-ce que le week-end ?",
+      "Le week-end, je fais du sport."
+     ],
+     "a": 2,
+     "e": "Dans cet exercice, le candidat pose des questions à partir de mots-clés. La question doit être grammaticalement complète : « Qu'est-ce que vous faites le week-end ? » La dernière option est une affirmation, pas une question. Trois formes possibles : intonation (Vous faites quoi ?), est-ce que, inversion (Que faites-vous ?).",
+     "l": 1
+    },
+    {
+     "q": "DELF A1 — Dialogue simulé dans une boulangerie : vous voulez acheter deux croissants. Que dites-vous ?",
+     "o": [
+      "Donne deux croissants.",
+      "Bonjour, je voudrais deux croissants, s'il vous plaît.",
+      "Croissants, vite.",
+      "J'ai deux croissants.",
+      "Au revoir, deux croissants."
+     ],
+     "a": 1,
+     "e": "La formule polie « je voudrais... s'il vous plaît », précédée de « Bonjour », est attendue dans un échange commercial. L'impératif familier « donne », l'ordre brusque ou les formules inadaptées (« j'ai », « au revoir ») ne correspondent pas à la situation. La politesse fait partie des critères sociolinguistiques.",
+     "l": 1
+    },
+    {
+     "q": "Pendant l'oral, vous n'avez pas compris la question de l'examinateur. Que dites-vous ?",
+     "o": [
+      "Pardon, pouvez-vous répéter, s'il vous plaît ?",
+      "Quoi ?",
+      "Je réponds n'importe quoi.",
+      "Je reste silencieux.",
+      "Vous parlez mal."
+     ],
+     "a": 0,
+     "e": "Demander poliment une répétition est une stratégie de communication légitime et valorisée. « Quoi ? » est familier, se taire ou répondre au hasard fait perdre des points, critiquer l'examinateur est inapproprié. On peut aussi dire : « Excusez-moi, je n'ai pas bien compris » ou « Pouvez-vous parler plus lentement ? ».",
+     "l": 1
+    },
+    {
+     "q": "DELF A2 — Monologue suivi : « Présentez votre ville préférée. » Quel début est le meilleur ?",
+     "o": [
+      "Porto.",
+      "Ma ville préférée, c'est Porto. Je l'aime pour trois raisons : ses vieux quartiers, la cuisine et le fleuve.",
+      "Euh... je sais pas... ville...",
+      "J'aime pas les villes.",
+      "Ma ville préférée est la ville."
+     ],
+     "a": 1,
+     "e": "Un bon monologue annonce le sujet et son organisation (« pour trois raisons ») : l'examinateur suit facilement le discours. Les autres options sont trop courtes, hésitantes, hors consigne ou vides. Annoncer un plan simple dès A2 donne une impression de maîtrise et aide à parler plus longtemps.",
+     "l": 1
+    },
+    {
+     "q": "DELF A2 — Exercice en interaction : vous voulez échanger un pull trop petit dans un magasin. Quelle phrase est adaptée ?",
+     "o": [
+      "Ce pull est nul.",
+      "Rendez-moi mon argent tout de suite.",
+      "Bonjour, je voudrais acheter un pull.",
+      "Bonjour, j'ai acheté ce pull hier, mais il est trop petit. Est-ce que je peux l'échanger contre une taille plus grande ?",
+      "Il est petit, au revoir."
+     ],
+     "a": 3,
+     "e": "La réponse explique la situation (achat d'hier, problème de taille) et formule une demande polie précise (échange contre une autre taille). Les autres options sont agressives, hors situation ou incomplètes. Dans les jeux de rôle, il faut accomplir la tâche communicative : saluer, exposer, demander, négocier, remercier.",
+     "l": 1
+    },
+    {
+     "q": "Quel mot de liaison aide à organiser un monologue simple ?",
+     "o": [
+      "Euh",
+      "Voilà voilà",
+      "Ensuite",
+      "Bah",
+      "Genre"
+     ],
+     "a": 2,
+     "e": "« Ensuite » (comme d'abord, puis, enfin) structure le discours en étapes. Les autres mots sont des tics de langage ou des marques familières qui n'organisent rien et, répétés, donnent une impression d'hésitation. Remplacez les hésitations par des marqueurs utiles : « d'abord », « par exemple », « en plus », « pour finir ».",
+     "l": 1
+    },
+    {
+     "q": "TCF — Tâche 1 (entretien dirigé) : l'examinateur vous demande de vous présenter. Quelle réponse montre le niveau le plus élevé ?",
+     "o": [
+      "Je m'appelle Lucas. Ingénieur. Lyon.",
+      "Lucas.",
+      "Je suis Lucas et j'aime Lyon.",
+      "Je m'appelle Lucas, je suis ingénieur dans le secteur de l'énergie. Je me suis installé à Lyon il y a deux ans, après plusieurs années passées au Canada, ce qui m'a permis de progresser en français.",
+      "Je ne veux pas parler de moi."
+     ],
+     "a": 3,
+     "e": "Le TCF classe le candidat sur l'échelle A1-C2 : plus la réponse est riche (relative, passé composé, expressions de temps, lien logique), plus le niveau démontré est élevé. Des réponses télégraphiques limitent le niveau attribué. Ne récitez pas une présentation apprise par cœur : l'examinateur peut relancer pour vérifier la spontanéité.",
+     "l": 1
+    },
+    {
+     "q": "Quelle attitude est recommandée pendant l'épreuve orale ?",
+     "o": [
+      "Lire ses notes mot à mot sans lever les yeux.",
+      "Regarder l'examinateur, parler distinctement et réagir à ses questions.",
+      "Parler très vite pour montrer son niveau.",
+      "Répondre uniquement par oui ou non.",
+      "Interrompre l'examinateur pour finir plus vite."
+     ],
+     "a": 1,
+     "e": "La communication orale implique un contact avec l'interlocuteur : regard, débit clair, réactions adaptées. Lire ses notes mot à mot est pénalisé (on évalue l'expression, pas la lecture). Un débit trop rapide nuit à la compréhension et augmente les erreurs. Les réponses monosyllabiques empêchent d'évaluer la langue.",
+     "l": 1
+    },
+    {
+     "q": "DELF A2 — On vous demande : « Qu'est-ce que vous avez fait pendant vos dernières vacances ? » Quelle réponse est correcte ?",
+     "o": [
+      "Je suis allée à la mer avec des amies et nous avons fait du kayak tous les jours.",
+      "Je vais à la mer avec des amies.",
+      "J'ai allé à la mer avec des amies.",
+      "Je suis allé à la mer et nous faisons du kayak demain.",
+      "Je irai à la mer avec des amies."
+     ],
+     "a": 0,
+     "e": "La question au passé composé appelle une réponse au passé composé : « je suis allée » (auxiliaire être, accord au féminin pour une locutrice) et « nous avons fait ». « J'ai allé » est une erreur d'auxiliaire ; le présent ou le futur ne correspondent pas à la question. La correction des temps est évaluée à l'oral comme à l'écrit.",
+     "l": 1
+    },
+    {
+     "q": "TEF — Section A de l'expression orale : vous appelez pour obtenir des renseignements sur une annonce. Quel est l'objectif principal ?",
+     "o": [
+      "Raconter sa vie personnelle en détail.",
+      "Convaincre l'interlocuteur d'acheter quelque chose.",
+      "Poser des questions variées et pertinentes pour obtenir les informations utiles.",
+      "Lire l'annonce à voix haute.",
+      "Attendre que l'examinateur parle seul."
+     ],
+     "a": 2,
+     "e": "Dans la section A du TEF, le candidat joue le rôle d'une personne qui s'informe à partir d'une annonce : il doit poser de nombreuses questions variées (prix, conditions, dates, lieu) et formulées de manière différente. L'argumentation pour convaincre relève de la section B. Lire l'annonce ou rester passif ne remplit pas la tâche.",
+     "l": 1
+    },
+    {
+     "q": "DELF B1 — Expression d'un point de vue à partir d'un document : quelle phrase présente le mieux le document ?",
+     "o": [
+      "Le document est un document.",
+      "J'ai lu le texte et je suis d'accord.",
+      "Je n'ai pas compris le texte.",
+      "Ce texte parle de tout.",
+      "Ce court article aborde la question du travail des étudiants pendant leurs études et pose le problème de son impact sur la réussite."
+     ],
+     "a": 4,
+     "e": "Au B1, on commence par dégager le thème du document déclencheur et la question qu'il soulève, avant de donner son opinion. La bonne réponse identifie le type de document, le thème et la problématique. Les autres options sont vides, prématurées ou trop vagues. Une bonne présentation oriente toute la suite de l'exposé.",
+     "l": 2
+    },
+    {
+     "q": "DELF B1 — Exercice en interaction : votre colocataire (l'examinateur) refuse de partager les tâches ménagères. Quelle réplique fait avancer la discussion ?",
+     "o": [
+      "Tu es paresseux, c'est tout.",
+      "Je comprends que tu sois très occupé, mais on pourrait faire un planning : chacun choisit deux tâches par semaine. Qu'en penses-tu ?",
+      "D'accord, je ferai tout moi-même.",
+      "Je ne veux plus parler de ça.",
+      "Bon, ben, voilà."
+     ],
+     "a": 1,
+     "e": "La réplique reconnaît le point de vue de l'autre (« Je comprends que... »), propose une solution concrète et relance l'échange par une question. C'est l'attitude attendue dans une négociation : argumenter, proposer, chercher un compromis. Les autres options attaquent, capitulent ou bloquent l'interaction.",
+     "l": 2
+    },
+    {
+     "q": "DELF B2 — Défense d'un point de vue : comment annoncer son plan ?",
+     "o": [
+      "Je vais parler.",
+      "Voilà, j'ai fini mon plan.",
+      "Je ne fais pas de plan, je parle comme ça vient.",
+      "Mon plan est secret.",
+      "Je montrerai d'abord les avantages du dispositif, puis j'en examinerai les limites, avant de donner ma position."
+     ],
+     "a": 4,
+     "e": "Annoncer un plan clair (avantages, limites, position) montre que l'exposé est construit et aide le jury à suivre. Au B2, la cohérence de l'exposé est un critère d'évaluation. Improviser sans structure conduit souvent à répéter les mêmes idées. Annoncez deux ou trois parties, pas davantage.",
+     "l": 2
+    },
+    {
+     "q": "DELF B2 — Lors du débat, l'examinateur contredit votre position. Quelle réaction est la plus appropriée ?",
+     "o": [
+      "Vous avez tort, c'est tout.",
+      "Ah bon ? Alors je change d'avis complètement.",
+      "Je ne réponds pas aux critiques.",
+      "C'est un argument intéressant ; néanmoins, il me semble qu'il ne tient pas compte du coût pour les familles. Prenons un exemple...",
+      "C'est vous l'examinateur, vous savez mieux que moi."
+     ],
+     "a": 3,
+     "e": "L'examinateur joue souvent l'avocat du diable pour tester la capacité à défendre une position. La bonne réaction reconnaît l'argument, le nuance et le contre avec un exemple. Changer d'avis sans raison, refuser l'échange ou s'en remettre à l'examinateur montre une faible capacité d'interaction. On peut évoluer, mais en argumentant.",
+     "l": 2
+    },
+    {
+     "q": "Quelle expression permet de gagner du temps de façon naturelle quand on cherche ses idées ?",
+     "o": [
+      "Euh... euh... euh...",
+      "Je passe.",
+      "C'est une question intéressante ; laissez-moi réfléchir un instant.",
+      "Question suivante.",
+      "Je n'ai rien à dire."
+     ],
+     "a": 2,
+     "e": "Les formules de transition (« C'est une bonne question », « Comment dire... », « Disons que... ») permettent de réfléchir sans silence gênant et montrent une maîtrise des stratégies de communication. Les hésitations répétées, le refus ou l'aveu de vide donnent une impression négative. Préparez quelques formules de ce type avant l'examen.",
+     "l": 2
+    },
+    {
+     "q": "TCF — Tâche 2 (exercice en interaction) : vous devez vous renseigner auprès d'un organisateur de voyages. Quelle série de questions est la meilleure ?",
+     "o": [
+      "Voyage ? Prix ? Dates ?",
+      "Quelles sont les dates de départ ? Le prix comprend-il l'hébergement ? Est-il possible d'annuler sans frais ?",
+      "C'est bien ?",
+      "Vous aimez voyager ?",
+      "Pourquoi vous travaillez ici ?"
+     ],
+     "a": 1,
+     "e": "Dans la tâche d'interaction du TCF, on attend des questions pertinentes, variées dans leur forme (quel, inversion, est-il possible de) et utiles pour obtenir des informations concrètes. Les mots isolés, les questions vagues ou personnelles ne répondent pas à la situation. Variez les structures interrogatives pour montrer votre niveau.",
+     "l": 2
+    },
+    {
+     "q": "TEF — Section B de l'expression orale : vous devez convaincre un ami de participer à une activité présentée dans un document. Quelle réplique est la plus convaincante ?",
+     "o": [
+      "Viens, c'est tout.",
+      "Je m'en fiche si tu viens ou pas.",
+      "Écoute, je sais que tu manques de temps, mais ce stage ne dure qu'un week-end et il te permettrait de rencontrer des professionnels de ton secteur.",
+      "Ce stage est cher et ennuyeux.",
+      "Tu dois venir parce que je le dis."
+     ],
+     "a": 2,
+     "e": "Pour convaincre, on anticipe l'objection (« je sais que tu manques de temps ») et on la réfute avec des arguments adaptés au destinataire (durée courte, intérêt professionnel). Le registre amical (« écoute », tutoiement) correspond à la situation. Les injonctions sans arguments, l'indifférence ou les arguments négatifs vont à l'encontre de la tâche.",
+     "l": 2
+    },
+    {
+     "q": "Comment exprimer son accord partiel de façon nuancée ?",
+     "o": [
+      "Je suis d'accord avec vous sur le principe, mais pas sur les moyens.",
+      "Oui, oui, oui.",
+      "Non.",
+      "Peut-être, je sais pas.",
+      "C'est n'importe quoi."
+     ],
+     "a": 0,
+     "e": "« D'accord sur le principe, mais pas sur les moyens » exprime une adhésion partielle précise. Ce type de nuance est attendu dès le B1-B2, où l'on évalue la capacité à exprimer des degrés d'accord. Autres formules : « Je vous rejoins en partie », « Dans une certaine mesure », « Oui, à condition que... ».",
+     "l": 2
+    },
+    {
+     "q": "DELF B1 — Quelle phrase exprime correctement une opinion avec le subjonctif ?",
+     "o": [
+      "Je ne pense pas que c'est une bonne idée d'interdire les voitures.",
+      "Je pense que ce soit une bonne idée.",
+      "Je ne pense pas que ce sera être une bonne idée.",
+      "Je pense pas que être une bonne idée.",
+      "Je ne pense pas que ce soit une bonne idée d'interdire les voitures."
+     ],
+     "a": 4,
+     "e": "Après un verbe d'opinion à la forme négative (je ne pense pas que, je ne crois pas que), on emploie généralement le subjonctif : « ce soit ». À la forme affirmative (je pense que), on utilise l'indicatif. Les autres options sont incorrectes. Cette alternance est souvent testée à l'oral du B1-B2.",
+     "l": 2
+    },
+    {
+     "q": "DELF B2 — Vous concluez votre exposé. Quelle phrase convient ?",
+     "o": [
+      "Voilà, c'est tout.",
+      "J'ai fini, je peux partir ?",
+      "Je n'ai pas de conclusion.",
+      "Et donc voilà quoi.",
+      "Pour conclure, je dirais que cette mesure est utile à condition d'être accompagnée ; il resterait à savoir comment la financer."
+     ],
+     "a": 4,
+     "e": "La conclusion récapitule la position (utile sous condition) et propose une ouverture (financement), ce qui prépare naturellement le débat avec l'examinateur. Les autres options ferment l'échange de manière abrupte ou familière. Une conclusion soignée laisse une dernière impression positive au jury.",
+     "l": 2
+    },
+    {
+     "q": "Vous voulez illustrer un argument à l'oral. Quelle formule est la plus adaptée ?",
+     "o": [
+      "Exemple : rien.",
+      "Il y a des exemples, mais je ne les connais pas.",
+      "Je pense notamment à l'exemple de mon quartier, où l'installation d'un marché bio a rapproché les habitants.",
+      "Par exemple, euh, bon, voilà.",
+      "Exemple, c'est comme ça."
+     ],
+     "a": 2,
+     "e": "Un exemple concret et personnel, introduit par « je pense notamment à », rend l'argument crédible. L'oral du DELF et du TEF valorise les illustrations tirées de l'expérience du candidat ou de son pays. Les autres options annoncent un exemple sans le donner. Préparez quelques exemples réutilisables (ville, travail, études, voyages).",
+     "l": 2
+    },
+    {
+     "q": "DALF C1 — Exposé à partir de documents : quelle introduction est la plus appropriée ?",
+     "o": [
+      "Bonjour, je vais résumer les documents un par un.",
+      "J'aime le numérique.",
+      "Les écrans existent depuis longtemps.",
+      "Je ne sais pas par où commencer.",
+      "Les documents proposés interrogent la place des écrans dans l'apprentissage ; on peut dès lors se demander si le numérique favorise réellement la réussite scolaire. Je traiterai d'abord ses apports, puis ses effets pervers."
+     ],
+     "a": 4,
+     "e": "Au DALF C1, l'exposé n'est pas un résumé : il dégage une problématique à partir du dossier et présente un plan. La bonne réponse relie le thème des documents à une question débattue et annonce deux parties. Résumer document par document, donner un avis immédiat ou rester vague ne répond pas à la consigne.",
+     "l": 3
+    },
+    {
+     "q": "DALF C1 — Pendant l'entretien qui suit l'exposé, le jury vous pose une question à laquelle vous ne vous attendiez pas. Que faire ?",
+     "o": [
+      "Reformuler la question, prendre un instant, puis répondre avec nuance en reliant la question à votre exposé.",
+      "Répondre « je ne sais pas » et se taire.",
+      "Changer de sujet sans répondre.",
+      "Répéter mot pour mot une partie de l'exposé.",
+      "Contester la pertinence de la question."
+     ],
+     "a": 0,
+     "e": "Reformuler (« Si je comprends bien, vous me demandez si... ») permet de gagner du temps et de vérifier sa compréhension. Ensuite, on construit une réponse nuancée en s'appuyant sur ce qui a été dit. L'esquive, la répétition mécanique ou la contestation de la question sont jugées négativement. Le jury évalue la capacité à argumenter spontanément.",
+     "l": 3
+    },
+    {
+     "q": "Quelle formule permet de nuancer élégamment une affirmation à l'oral (niveau C) ?",
+     "o": [
+      "C'est faux, voilà.",
+      "Bon, c'est pas tout à fait ça, quoi.",
+      "Tout le monde sait ça.",
+      "Il conviendrait sans doute de relativiser ce constat, dans la mesure où les situations varient selon les régions.",
+      "Je dis ça, je dis rien."
+     ],
+     "a": 3,
+     "e": "Le conditionnel de prudence (« il conviendrait »), l'adverbe modalisateur (« sans doute ») et la subordonnée de cause (« dans la mesure où ») caractérisent une expression nuancée et soutenue. Les autres options sont catégoriques ou familières. Au C1-C2, la capacité à moduler son discours est l'un des critères principaux.",
+     "l": 3
+    },
+    {
+     "q": "DALF C2 — Après l'écoute d'un document, vous devez en présenter le contenu puis défendre un point de vue. Quelle démarche est attendue ?",
+     "o": [
+      "Donner uniquement son opinion sans parler du document.",
+      "Répéter le document mot à mot.",
+      "Raconter une anecdote sans lien avec le thème.",
+      "Laisser le jury parler pendant toute l'épreuve.",
+      "Rendre compte fidèlement du document, puis construire une argumentation personnelle structurée en lien avec la problématique."
+     ],
+     "a": 4,
+     "e": "Au DALF C2, l'épreuve orale combine compréhension et production : compte rendu du document entendu, puis développement argumenté et débat avec le jury. Ignorer le document ou le réciter montre une mauvaise compréhension de la tâche. L'argumentation doit être riche, nuancée et organisée ; vérifiez le format exact dans le descriptif officiel.",
+     "l": 3
+    },
+    {
+     "q": "Quelle réponse illustre le mieux la reformulation d'une objection du jury avant d'y répondre ?",
+     "o": [
+      "Je ne suis pas d'accord.",
+      "Vous soulignez, si je vous suis bien, que cette mesure pèserait d'abord sur les plus modestes. C'est un risque réel ; cependant, des compensations ciblées peuvent en limiter l'effet.",
+      "Oui, vous avez raison, j'ai tort.",
+      "Pouvez-vous répéter trois fois ?",
+      "Ce n'est pas la question."
+     ],
+     "a": 1,
+     "e": "Reformuler l'objection (« Vous soulignez, si je vous suis bien, que... ») montre l'écoute et la compréhension fine ; la concession (« C'est un risque réel ») suivie d'une réponse argumentée (« cependant... compensations ciblées ») est la démarche attendue au C1-C2. Le désaccord sec, la capitulation ou l'esquive sont pénalisés.",
+     "l": 3
+    },
+    {
+     "q": "Quelle transition orale relie le mieux deux parties d'un exposé de niveau C1 ?",
+     "o": [
+      "Maintenant, deuxième partie.",
+      "Bon, autre chose.",
+      "Après avoir examiné les bénéfices économiques du projet, intéressons-nous à présent à ses conséquences sociales, qui sont plus ambivalentes.",
+      "Et voilà pour ça.",
+      "Je passe à la suite, si vous voulez bien, ou pas."
+     ],
+     "a": 2,
+     "e": "La transition récapitule ce qui vient d'être traité (« Après avoir examiné... ») et annonce la partie suivante en la caractérisant (« plus ambivalentes »). L'infinitif passé et l'impératif de la première personne du pluriel (« intéressons-nous ») sont typiques de l'exposé. Les autres options sont mécaniques ou familières.",
+     "l": 3
+    },
+    {
+     "q": "Au DALF C1, vous choisissez entre deux domaines. Lesquels ?",
+     "o": [
+      "Économie ou droit.",
+      "Lettres et sciences humaines, ou sciences.",
+      "Littérature française ou littérature étrangère.",
+      "Oral ou écrit.",
+      "Français général ou français des affaires."
+     ],
+     "a": 1,
+     "e": "Le DALF C1 propose au candidat de choisir un domaine pour les épreuves de production : lettres et sciences humaines, ou sciences. Les documents de l'exposé et de la synthèse relèvent alors de ce domaine. Les autres options ne correspondent pas à l'organisation officielle. Vérifiez au moment de l'inscription les modalités de choix proposées par votre centre.",
+     "l": 3
+    },
+    {
+     "q": "Quelle formule permet de prendre position avec force tout en restant courtois, à l'oral C1 ?",
+     "o": [
+      "Je suis intimement convaincu que cette réforme, malgré ses imperfections, constitue une avancée.",
+      "Cette réforme est géniale, point barre.",
+      "Franchement, ceux qui sont contre sont nuls.",
+      "J'en sais rien, moi.",
+      "Bof, c'est une réforme comme les autres."
+     ],
+     "a": 0,
+     "e": "« Je suis intimement convaincu que » exprime une conviction forte dans un registre soutenu, et la concession intégrée (« malgré ses imperfections ») montre la capacité à nuancer. Les autres options sont familières, agressives ou dépourvues de position. Au C1, l'engagement doit rester argumenté et respectueux.",
+     "l": 3
+    },
+    {
+     "q": "TCF — Tâche 3 (expression d'un point de vue, sans préparation) : on vous demande « Les voyages forment-ils la jeunesse ? ». Quelle réponse est la plus aboutie ?",
+     "o": [
+      "Oui, j'aime voyager.",
+      "Non.",
+      "Les voyages, c'est cher.",
+      "Dans une large mesure, oui : voyager oblige à s'adapter et à remettre en question ses habitudes. Encore faut-il voyager autrement qu'en touriste pressé ; un séjour de trois jours dans un hôtel international ne forme guère.",
+      "Je n'ai jamais voyagé, donc je ne peux pas répondre."
+     ],
+     "a": 3,
+     "e": "La réponse donne une position nuancée (« dans une large mesure »), un argument (adaptation), une condition (« encore faut-il ») et une illustration, avec des structures de niveau avancé (« ne... guère »). La tâche 3 du TCF permet d'atteindre les niveaux les plus élevés : plus l'argumentation est riche et nuancée, plus le niveau attribué monte.",
+     "l": 3
+    },
+    {
+     "q": "Lors du débat au DALF, le jury vous demande d'élargir le sujet à votre pays. Quelle réponse est la mieux adaptée ?",
+     "o": [
+      "La comparaison est éclairante : dans mon pays, le même débat a eu lieu, mais la réponse a été plus décentralisée, ce qui a produit des résultats contrastés selon les régions.",
+      "Mon pays, c'est très différent, je préfère ne pas en parler.",
+      "Dans mon pays, tout est mieux.",
+      "Je ne connais rien à mon pays.",
+      "Ce n'est pas le sujet du document."
+     ],
+     "a": 0,
+     "e": "Le jury vérifie la capacité à transférer une problématique à un autre contexte. La bonne réponse compare, explique une différence (décentralisation) et en évalue les effets (résultats contrastés). Les autres options refusent l'échange, généralisent sans argument ou se dérobent. Préparez quelques exemples tirés de votre pays sur les grands thèmes de société.",
+     "l": 3
+    },
+    {
+     "q": "Quel critère n'est PAS au cœur de l'évaluation de la production orale au DALF C1 ?",
+     "o": [
+      "L'accent du candidat, tant qu'il ne gêne pas la compréhension.",
+      "La structuration de l'exposé.",
+      "La capacité à argumenter et à nuancer.",
+      "L'aisance et l'interaction avec le jury.",
+      "La richesse et la précision du lexique."
+     ],
+     "a": 0,
+     "e": "Les grilles évaluent la structuration, l'argumentation, l'interaction, le lexique, la morphosyntaxe et la phonologie au sens de l'intelligibilité. Un accent étranger n'est pas pénalisé en soi s'il ne gêne pas la compréhension : on attend une prononciation claire, pas une prononciation « native ». Les autres options font partie des critères centraux.",
+     "l": 3
+    }
+   ]
+  },
+  {
+   "id": "ufrd_langue",
+   "title": "Structures de la langue et lexique : grammaire par niveau, connecteurs, subjonctif, concordance, registres",
+   "minutes": 10,
+   "summary": [
+    [
+     "Place dans les examens",
+     "Le TCF tout public comporte une épreuve obligatoire de maîtrise des structures de la langue (QCM de grammaire et de lexique, difficulté progressive). Au DELF, au DALF et au TEF, la grammaire et le lexique sont évalués à travers les productions écrites et orales, et conditionnent la compréhension des documents."
+    ],
+    [
+     "A1-A2 : les fondations",
+     "Articles (définis, indéfinis, partitifs ; « de » après la négation), prépositions de lieu (à, en, au, aux), présent, passé composé (avoir/être, accords), imparfait d'habitude, futur proche, pronoms COD/COI, comparatifs (meilleur, mieux), relatifs qui, que, où."
+    ],
+    [
+     "B1-B2 : la phrase complexe",
+     "Subjonctif après les expressions de nécessité, de volonté, de sentiment, de doute et certaines conjonctions (bien que, pour que, avant que, à condition que) ; hypothèse (trois schémas avec si) ; discours rapporté et concordance des temps ; relatifs dont, lequel ; voix passive ; connecteurs logiques."
+    ],
+    [
+     "C1-C2 : nuance et registre",
+     "Concessives soutenues (quelque... que, quel que soit), subjonctif imparfait à reconnaître, « après que » + indicatif, participes et gérondifs, tournures littéraires (ne laisser pas de, il n'est pas jusqu'à... qui ne), locutions prépositionnelles (au gré de, à l'insu de), expressions figées."
+    ],
+    [
+     "Connecteurs",
+     "Cause (parce que, puisque, faute de), conséquence (donc, si bien que, à tel point que), opposition (mais, pourtant, en revanche), concession (bien que + subjonctif, même si + indicatif), but (pour que, afin que + subjonctif), condition (si, à condition que, pourvu que)."
+    ],
+    [
+     "Registres",
+     "Familier (bosser, un truc), courant (travailler, une chose), soutenu (œuvrer, un élément). Les épreuves demandent d'identifier le registre d'une phrase et de choisir le mot adapté à une lettre formelle ou à un essai."
+    ],
+    [
+     "Méthode pour les QCM",
+     "Repérer le déclencheur (conjonction, verbe introducteur, préposition), identifier la fonction du mot manquant, vérifier les accords (genre, nombre), éliminer les formes qui n'existent pas."
+    ],
+    [
+     "Gestion du temps au TCF",
+     "Les questions de structures sont nombreuses et rapides : ne restez pas bloqué ; une règle inconnue ne doit pas vous faire perdre les questions suivantes."
+    ]
+   ],
+   "mustKnow": [
+    "Après une négation : du, de la, un, des → de (« je ne bois pas de café »).",
+    "Au + pays masculin, en + pays féminin ou à initiale vocalique, à + ville.",
+    "Avoir : accord du participe avec le COD placé avant (« les fleurs que j'ai offertes »).",
+    "Bien que + subjonctif ; même si + indicatif.",
+    "Si + imparfait → conditionnel présent ; si + plus-que-parfait → conditionnel passé.",
+    "Discours rapporté au passé : futur → conditionnel ; demain → le lendemain.",
+    "Dont remplace un complément introduit par « de » (parler de, avoir besoin de).",
+    "Après que + indicatif ; avant que + subjonctif.",
+    "Quel que soit / quelle que soit / quels que soient / quelles que soient : accord avec le sujet.",
+    "Le participe passé de « falloir » est invariable (« les efforts qu'il a fallu »)."
+   ],
+   "haps": [
+    {
+     "f": "Bien que ... / Même si ...",
+     "b": "Bien que + subjonctif ; même si + indicatif.",
+     "hot": true
+    },
+    {
+     "f": "Si j'avais su, je ... (venir)",
+     "b": "serais venu (si + plus-que-parfait → conditionnel passé).",
+     "hot": true
+    },
+    {
+     "f": "Le livre ___ je parle",
+     "b": "dont (parler de)."
+    },
+    {
+     "f": "« Faire long feu » ?",
+     "b": "Échouer (et non durer longtemps)."
+    },
+    {
+     "f": "Après que ... ?",
+     "b": "Indicatif : après qu'il est parti."
+    },
+    {
+     "f": "___ soient les obstacles",
+     "b": "Quels que soient (accord avec « les obstacles »)."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Complétez : « Nous ___ au cinéma samedi dernier. »",
+     "o": [
+      "avons allé",
+      "sommes allés",
+      "allons",
+      "irons",
+      "sommes allé"
+     ],
+     "a": 1,
+     "e": "« Aller » fait partie des verbes qui se conjuguent avec l'auxiliaire être au passé composé ; le participe s'accorde avec le sujet « nous » (masculin pluriel ou mixte) : « sommes allés ». « Avons allé » emploie le mauvais auxiliaire, « sommes allé » oublie l'accord, « allons » et « irons » ne correspondent pas à « samedi dernier ».",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Elle habite ___ Portugal, mais elle travaille ___ Espagne. »",
+     "o": [
+      "au / en",
+      "en / au",
+      "à / à",
+      "dans / dans",
+      "au / à"
+     ],
+     "a": 0,
+     "e": "Devant un nom de pays masculin commençant par une consonne, on emploie « au » (au Portugal, au Canada) ; devant un pays féminin ou commençant par une voyelle, « en » (en Espagne, en Iran). Devant un nom de ville, « à » (à Lisbonne). Les prépositions de lieu sont un classique des structures de la langue au TCF.",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Tu veux du café ? — Non merci, je ne bois pas ___ café. »",
+     "o": [
+      "du",
+      "le",
+      "un",
+      "des",
+      "de"
+     ],
+     "a": 4,
+     "e": "Après une négation, les articles partitifs et indéfinis (du, de la, un, une, des) deviennent « de » (ou « d' ») : « je ne bois pas de café ». Exception : avec le verbe « être » (« ce n'est pas du café ») ou pour une opposition. Les articles définis (le, la, les) ne changent pas : « je n'aime pas le café ».",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Les fleurs que tu m'as ___ sont magnifiques. »",
+     "o": [
+      "offert",
+      "offerts",
+      "offerte",
+      "offertes",
+      "offrir"
+     ],
+     "a": 3,
+     "e": "Avec l'auxiliaire avoir, le participe passé s'accorde avec le complément d'objet direct placé avant le verbe. Ici, le COD est « que », qui reprend « les fleurs » (féminin pluriel) : « offertes ». Sans COD antéposé, il n'y aurait pas d'accord (« Tu m'as offert des fleurs »). Cette règle est souvent testée à l'écrit.",
+     "l": 1
+    },
+    {
+     "q": "Choisissez le pronom correct : « Tu as vu Marie ? — Oui, je ___ ai vue hier. »",
+     "o": [
+      "lui",
+      "l'",
+      "les",
+      "en",
+      "y"
+     ],
+     "a": 1,
+     "e": "« Voir quelqu'un » est un verbe transitif direct : le pronom COD féminin est « la », élidé en « l' » devant une voyelle. L'accord du participe (« vue ») confirme qu'il s'agit d'un COD féminin placé avant. « Lui » est un pronom COI (parler à quelqu'un), « en » remplace un complément introduit par « de », « y » un complément introduit par « à » (chose ou lieu).",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Il fait froid ; ___ ton manteau ! »",
+     "o": [
+      "mets",
+      "met",
+      "mettez-toi",
+      "mettre",
+      "mis"
+     ],
+     "a": 0,
+     "e": "L'impératif à la deuxième personne du singulier de « mettre » est « mets » (comme au présent : tu mets, sans le pronom). « Met » est la troisième personne. « Mettez-toi » mélange vouvoiement et tutoiement. Attention : les verbes en -er perdent le -s à l'impératif (« mange », « va »), mais pas les autres verbes.",
+     "l": 1
+    },
+    {
+     "q": "Quel est le contraire de « léger » ?",
+     "o": [
+      "long",
+      "lourd",
+      "clair",
+      "rapide",
+      "large"
+     ],
+     "a": 1,
+     "e": "Le contraire de « léger » (qui pèse peu) est « lourd ». « Long » s'oppose à « court », « clair » à « sombre » ou « foncé », « rapide » à « lent », « large » à « étroit ». Les questions d'antonymes et de synonymes simples sont fréquentes aux niveaux A1-A2 des épreuves de structures et de lexique.",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Quand j'étais petit, je ___ tous les étés chez mes grands-parents. »",
+     "o": [
+      "ai passé",
+      "passerai",
+      "passais",
+      "passe",
+      "passai"
+     ],
+     "a": 2,
+     "e": "L'imparfait exprime une habitude dans le passé : « Quand j'étais petit... tous les étés » appelle « passais ». Le passé composé s'emploie pour une action ponctuelle et délimitée. « Passai » (passé simple) appartient au récit littéraire et ne marquerait pas l'habitude. Les marqueurs « tous les », « souvent », « d'habitude » orientent vers l'imparfait.",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « C'est la ville ___ je suis né. »",
+     "o": [
+      "que",
+      "qui",
+      "dont",
+      "laquelle",
+      "où"
+     ],
+     "a": 4,
+     "e": "« Où » est le pronom relatif de lieu (et de temps) : « la ville où je suis né ». « Que » remplace un COD, « qui » un sujet, « dont » un complément introduit par « de » ; « laquelle » s'emploie après une préposition (« la ville dans laquelle »). Le choix du relatif dépend de la fonction du mot remplacé.",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Ce gâteau est ___ que celui d'hier. »",
+     "o": [
+      "plus bon",
+      "mieux",
+      "le meilleur",
+      "plus meilleur",
+      "meilleur"
+     ],
+     "a": 4,
+     "e": "Le comparatif de supériorité de l'adjectif « bon » est irrégulier : « meilleur » (et non « plus bon »). « Mieux » est le comparatif de l'adverbe « bien » (« Il chante mieux »). « Plus meilleur » est un pléonasme fautif. « Le meilleur » est le superlatif, qui ne s'emploie pas avec « que celui d'hier ».",
+     "l": 1
+    },
+    {
+     "q": "Choisissez la phrase correcte.",
+     "o": [
+      "Il y a trois ans que j'apprends le français.",
+      "Il y a trois ans que j'ai appris le français depuis.",
+      "Depuis trois ans j'ai appris le français hier.",
+      "Pendant trois ans que j'apprends le français.",
+      "Il y a trois ans j'apprends le français depuis."
+     ],
+     "a": 0,
+     "e": "« Il y a... que » + présent (ou « depuis » + présent) exprime une action commencée dans le passé et qui continue : « Il y a trois ans que j'apprends » = « J'apprends le français depuis trois ans ». Les autres phrases mélangent des marqueurs incompatibles. Distinguez « il y a » + passé composé (« Je suis arrivé il y a trois ans ») et « il y a... que » + présent.",
+     "l": 1
+    },
+    {
+     "q": "Complétez : « Il faut que vous ___ ce formulaire avant vendredi. »",
+     "o": [
+      "remplissez",
+      "remplirez",
+      "remplir",
+      "rempliriez",
+      "remplissiez"
+     ],
+     "a": 4,
+     "e": "« Il faut que » exprime la nécessité et impose le subjonctif : « que vous remplissiez ». Au présent du subjonctif, les terminaisons de « nous » et « vous » sont -ions, -iez. « Remplissez » est l'indicatif, « remplirez » le futur, « rempliriez » le conditionnel. Les déclencheurs du subjonctif (falloir que, vouloir que, bien que, pour que...) sont un classique du TCF.",
+     "l": 2
+    },
+    {
+     "q": "Complétez : « Bien qu'il ___ malade, il est venu à la réunion. »",
+     "o": [
+      "est",
+      "soit",
+      "était",
+      "sera",
+      "serait"
+     ],
+     "a": 1,
+     "e": "« Bien que » (comme « quoique ») exprime la concession et se construit toujours avec le subjonctif : « bien qu'il soit ». L'indicatif est fautif après « bien que », alors qu'il s'emploie après « même si » (« même s'il était malade »). Cette différence entre bien que et même si est très fréquemment évaluée.",
+     "l": 2
+    },
+    {
+     "q": "Complétez : « Si j'avais su, je ___ plus tôt. »",
+     "o": [
+      "viendrais",
+      "suis venu",
+      "serais venu",
+      "venais",
+      "serai venu"
+     ],
+     "a": 2,
+     "e": "L'irréel du passé se construit avec « si + plus-que-parfait » et le conditionnel passé dans la principale : « si j'avais su, je serais venu ». « Viendrais » (conditionnel présent) correspond à « si je savais ». Retenez les trois schémas : si + présent / futur ; si + imparfait / conditionnel présent ; si + plus-que-parfait / conditionnel passé.",
+     "l": 2
+    },
+    {
+     "q": "Complétez : « Le livre ___ je t'ai parlé est enfin traduit. »",
+     "o": [
+      "que",
+      "duquel je",
+      "où",
+      "dont",
+      "qui"
+     ],
+     "a": 3,
+     "e": "On dit « parler de quelque chose » : le relatif qui remplace un complément introduit par « de » est « dont ». « Que » conviendrait pour un COD (« le livre que j'ai lu »). « Où » exprime le lieu ou le temps, « qui » le sujet. L'option « duquel je » répète le sujet « je » et devient agrammaticale.",
+     "l": 2
+    },
+    {
+     "q": "Quel connecteur convient ? « Il a beaucoup travaillé ; ___, il a échoué à l'examen. »",
+     "o": [
+      "pourtant",
+      "donc",
+      "c'est pourquoi",
+      "par conséquent",
+      "ainsi"
+     ],
+     "a": 0,
+     "e": "Le résultat (échec) contredit ce qu'on attendait après un travail important : c'est une opposition, exprimée par « pourtant » (ou cependant, néanmoins). « Donc », « c'est pourquoi », « par conséquent » et « ainsi » expriment la conséquence logique, ce qui rendrait la phrase absurde. Identifiez toujours la relation entre les deux propositions avant de choisir.",
+     "l": 2
+    },
+    {
+     "q": "Transformez au discours indirect : « Je partirai demain », a-t-elle dit.",
+     "o": [
+      "Elle a dit qu'elle partira demain.",
+      "Elle a dit qu'elle partait demain.",
+      "Elle a dit que je partirai le lendemain.",
+      "Elle a dit qu'elle partirait le lendemain.",
+      "Elle a dit qu'elle est partie le lendemain."
+     ],
+     "a": 3,
+     "e": "Avec un verbe introducteur au passé, le futur devient conditionnel présent (« partirait »), « je » devient « elle » et « demain » devient « le lendemain ». Les autres options ne respectent pas la concordance, le changement de personne ou l'indicateur de temps. Ces transformations sont un point fort des épreuves de structures de la langue.",
+     "l": 2
+    },
+    {
+     "q": "Complétez : « C'est la raison pour ___ j'ai démissionné. »",
+     "o": [
+      "lequel",
+      "quoi",
+      "laquelle",
+      "qui",
+      "dont"
+     ],
+     "a": 2,
+     "e": "Après une préposition (« pour »), le relatif composé s'accorde avec l'antécédent : « la raison » est féminin singulier, donc « laquelle ». « Lequel » serait masculin. « Pour quoi » existe mais ne s'emploie pas avec un antécédent nominal comme « la raison ». « Dont » remplace un complément en « de ».",
+     "l": 2
+    },
+    {
+     "q": "Quelle phrase est au passif ?",
+     "o": [
+      "Les deux parties ont signé le contrat.",
+      "Le contrat est arrivé hier.",
+      "Les parties se sont mises d'accord.",
+      "Le contrat a été signé par les deux parties.",
+      "On signera le contrat demain."
+     ],
+     "a": 3,
+     "e": "La voix passive se forme avec l'auxiliaire être conjugué + participe passé accordé, le complément d'agent étant introduit par « par » : « a été signé par les deux parties ». « Est arrivé » est un passé composé actif avec être. « On signera » est une tournure active à valeur proche du passif, fréquente en français pour éviter le passif.",
+     "l": 2
+    },
+    {
+     "q": "Complétez : « Je cherche un logement qui ___ proche de mon travail. »",
+     "o": [
+      "est",
+      "soit",
+      "sera",
+      "était",
+      "serait été"
+     ],
+     "a": 1,
+     "e": "Dans une relative dont l'antécédent est recherché mais pas encore trouvé (existence incertaine), on emploie le subjonctif : « un logement qui soit proche ». Avec un logement déterminé et réel, on utiliserait l'indicatif (« J'ai trouvé un logement qui est proche »). Cette nuance est typique du niveau B2.",
+     "l": 2
+    },
+    {
+     "q": "Quel mot est le plus soutenu pour remplacer « commencer » dans un écrit formel ?",
+     "o": [
+      "démarrer",
+      "entamer",
+      "attaquer",
+      "s'y mettre",
+      "lancer le truc"
+     ],
+     "a": 1,
+     "e": "« Entamer » (des négociations, une réflexion) relève d'un registre soutenu adapté à l'écrit formel. « Démarrer » est courant, « attaquer » et « s'y mettre » familiers, « lancer le truc » très familier. Le TCF et le DALF évaluent la capacité à choisir le mot adapté au registre ; enrichissez vos paires courant / soutenu (finir → achever, montrer → révéler, dire → affirmer).",
+     "l": 2
+    },
+    {
+     "q": "Complétez : « Pourvu qu'il ___ beau demain ! »",
+     "o": [
+      "fasse",
+      "fait",
+      "fera",
+      "ferait",
+      "faisait"
+     ],
+     "a": 0,
+     "e": "« Pourvu que » en début de phrase exclamative exprime un souhait et se construit avec le subjonctif : « fasse » (subjonctif présent de « faire »). Au sens conditionnel (« à condition que »), il demande également le subjonctif. Les autres formes sont à l'indicatif ou au conditionnel et sont fautives ici.",
+     "l": 2
+    },
+    {
+     "q": "Complétez : « Il exigea que tous les dossiers ___ remis avant midi. » (registre littéraire, concordance stricte)",
+     "o": [
+      "soient été",
+      "étaient",
+      "seront",
+      "fussent",
+      "auraient"
+     ],
+     "a": 3,
+     "e": "En concordance stricte, avec une principale au passé (« exigea »), le subjonctif présent devient subjonctif imparfait : « qu'ils fussent remis ». Dans la langue courante, on emploierait le subjonctif présent (« soient remis »). « Soient été » n'existe pas. Le subjonctif imparfait se reconnaît surtout dans les textes littéraires du DALF : il faut savoir l'identifier.",
+     "l": 3
+    },
+    {
+     "q": "Quelle phrase est correcte ?",
+     "o": [
+      "Après qu'il soit parti, la réunion a repris.",
+      "Après qu'il parte, la réunion a repris.",
+      "Après qu'il est parti, la réunion a repris.",
+      "Après qu'il partirait, la réunion a repris.",
+      "Après qu'il partant, la réunion a repris."
+     ],
+     "a": 2,
+     "e": "Selon la norme, « après que » introduit un fait réalisé et se construit avec l'indicatif : « après qu'il est parti » (ou « après qu'il fut parti » en registre littéraire). L'emploi du subjonctif (« soit parti »), très répandu à l'oral, est considéré comme fautif par la grammaire normative, à l'inverse de « avant que », qui exige le subjonctif.",
+     "l": 3
+    },
+    {
+     "q": "Que signifie « Il ne laisse pas d'être inquiet » ?",
+     "o": [
+      "Il n'est jamais inquiet.",
+      "Il refuse d'être inquiet.",
+      "Il cesse enfin d'être inquiet.",
+      "Il laisse les autres s'inquiéter.",
+      "Il ne cesse pas d'être inquiet."
+     ],
+     "a": 4,
+     "e": "« Ne pas laisser de + infinitif » est une tournure littéraire qui signifie « ne pas cesser de, ne pas manquer de ». La phrase signifie donc qu'il reste inquiet. Ce type de structure soutenue apparaît dans les textes de niveau C et provoque souvent des contresens, car la négation produit un sens positif.",
+     "l": 3
+    },
+    {
+     "q": "Complétez : « Quelque ___ que soient vos arguments, ils ne me convaincront pas. »",
+     "o": [
+      "solides",
+      "solide",
+      "solidement",
+      "soit solides",
+      "solidité"
+     ],
+     "a": 0,
+     "e": "Dans la structure concessive « quelque + adjectif + que + subjonctif », « quelque » est adverbe (au sens de « si ») et reste invariable, mais l'adjectif s'accorde avec le nom : « quelque solides que soient vos arguments ». À distinguer de « quel que » + être (« quels que soient vos arguments »). Ces concessives sont typiques des registres soutenus du C1-C2.",
+     "l": 3
+    },
+    {
+     "q": "Complétez : « ___ soient les difficultés, nous tiendrons nos engagements. »",
+     "o": [
+      "Quelque",
+      "Quelques",
+      "Quelles que",
+      "Quel que",
+      "Quelle que"
+     ],
+     "a": 2,
+     "e": "« Quel que » + être au subjonctif : « quel » s'accorde avec le sujet inversé, ici « les difficultés » (féminin pluriel) : « Quelles que soient les difficultés ». « Quelque(s) » s'emploie devant un nom ou un adjectif, pas devant le verbe être. L'accord en genre et en nombre est la principale difficulté de cette structure.",
+     "l": 3
+    },
+    {
+     "q": "Dans quel registre se situe « Je vous saurais gré de bien vouloir me faire parvenir ce document » ?",
+     "o": [
+      "Soutenu, administratif.",
+      "Familier.",
+      "Courant, entre amis.",
+      "Argotique.",
+      "Oral relâché."
+     ],
+     "a": 0,
+     "e": "« Savoir gré » (être reconnaissant), le conditionnel de politesse et « bien vouloir » caractérisent la correspondance administrative et professionnelle soutenue. Cette formule serait déplacée dans un message amical. Identifier le registre d'une phrase est un type de question fréquent aux niveaux B2-C1 du TCF et du TEF.",
+     "l": 3
+    },
+    {
+     "q": "Quel connecteur exprime une conséquence d'intensité ? « La situation était tendue ___ les négociations ont été suspendues. »",
+     "o": [
+      "bien que",
+      "pour que",
+      "à moins que",
+      "à tel point que",
+      "pourvu que"
+     ],
+     "a": 3,
+     "e": "« À tel point que » (ou « si bien que », « tellement... que ») introduit une conséquence liée à l'intensité de la cause, avec l'indicatif. « Bien que » est concessif, « pour que » exprime le but, « à moins que » et « pourvu que » la condition ; ces quatre derniers demandent le subjonctif. La phrase exige ici une conséquence.",
+     "l": 3
+    },
+    {
+     "q": "Choisissez la phrase sans faute.",
+     "o": [
+      "Les mesures qu'il a fallues prendre ont été impopulaires.",
+      "Les mesures qu'il a fallu prendre ont été impopulaire.",
+      "Les mesures qu'il a fallu prendre ont été impopulaires.",
+      "Les mesures qu'il a fallu prendre a été impopulaires.",
+      "Les mesures qu'il a fallut prendre ont été impopulaires."
+     ],
+     "a": 2,
+     "e": "Le participe passé des verbes impersonnels (« falloir ») reste invariable : « qu'il a fallu prendre ». De plus, le COD « que » est le complément de « prendre », pas de « fallu ». L'adjectif attribut « impopulaires » s'accorde avec « les mesures ». « Fallut » est une forme de passé simple, fautive ici. Point classique des épreuves de C1-C2.",
+     "l": 3
+    },
+    {
+     "q": "Que signifie « faire long feu » dans « Le projet a fait long feu » ?",
+     "o": [
+      "Le projet a duré longtemps.",
+      "Le projet a été un grand succès.",
+      "Le projet a échoué.",
+      "Le projet a provoqué un incendie.",
+      "Le projet a été reporté de plusieurs années."
+     ],
+     "a": 2,
+     "e": "« Faire long feu », à l'origine une charge qui brûle trop lentement et ne part pas, signifie « échouer, ne pas aboutir ». Le contresens courant est de comprendre « durer longtemps ». « Ne pas faire long feu » signifie « ne pas durer ». Les expressions figées à sens trompeur sont des pièges de lexique fréquents au DALF.",
+     "l": 3
+    },
+    {
+     "q": "Complétez : « Il a agi ___ ses intérêts, au mépris de l'avis général. »",
+     "o": [
+      "en dépit d'",
+      "au gré de",
+      "faute de",
+      "à l'insu de",
+      "à l'encontre d'"
+     ],
+     "a": 1,
+     "e": "« Au gré de » signifie « selon, au fil de » : il a agi selon ses intérêts. « En dépit de » (malgré), « faute de » (par manque de), « à l'insu de » (sans que quelqu'un le sache) et « à l'encontre de » (contre) ne conviennent pas au sens, puisque la fin de la phrase indique qu'il a suivi ses intérêts personnels. Les locutions prépositionnelles soutenues sont un point fort du C1.",
+     "l": 3
+    },
+    {
+     "q": "Quelle phrase emploie correctement le participe présent ?",
+     "o": [
+      "Ne savant pas quoi répondre, il garda le silence.",
+      "Ne sachant pas quoi répondre, le silence fut gardé.",
+      "En ne sachant pas, il garda quoi le silence.",
+      "Ne sachante pas quoi répondre, elle garda le silence.",
+      "Ne sachant pas quoi répondre, il garda le silence."
+     ],
+     "a": 4,
+     "e": "Le participe présent de « savoir » est irrégulier : « sachant ». Il reste invariable (pas de « sachante »). Le sujet implicite du participe doit être le même que celui de la principale : dans « Ne sachant pas..., le silence fut gardé », c'est le silence qui ne saurait pas, construction fautive appelée participe « en l'air ». Point testé aux niveaux C.",
+     "l": 3
+    }
+   ]
+  }
+ ]
+}
