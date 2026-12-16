@@ -106,7 +106,7 @@
     stilYuklendi = true;
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = '/reklam.css?v=1';
+    l.href = '/reklam.css?v=2';
     document.head.appendChild(l);
   }
 
@@ -430,6 +430,38 @@
     return x;
   }
 
+
+  // ---- Ev reklamları: kendi diğer sitelerimiz ----
+  // Sayfanın alt bandı boşsa (ücretli reklam yoksa) arada bir (varsayılan %35) bu iki siteden
+  // biri gösterilir. Ücretli reklam her zaman önce gelir. Panelde Ayarlar'a
+  // "evReklam": false yazılırsa kapanır, "evReklamOrani": 0–1 sıklığı değiştirir.
+  var EV_REKLAMLARI = [
+    { id: 'ev_cooktatlihayat', ev: true, durum: 'aktif', tur: 'metin', tema: 'altin', reklamveren: 'Çook Tatlı Hayat',
+      logo: '/img/diger/cooktatlihayat_yazi.png', baglanti: 'https://www.cooktatlihayat.com/', utmKampanya: 'ev_cooktatlihayat',
+      baslik: { tr: 'Hayatın kolay hali', en: 'Life made easy', de: 'Das Leben leicht gemacht', fr: 'La vie en plus simple', es: 'La vida, más fácil', it: 'La vita resa facile', pt: 'A vida mais fácil', ru: 'Жизнь — проще', ar: 'الحياة بسهولة', az: 'Həyatın asan halı', zh: '让生活更轻松', ja: 'もっと簡単な毎日', ko: '더 쉬운 일상', hi: 'ज़िंदगी आसान', id: 'Hidup jadi mudah' },
+      metin: { tr: 'Güncel haberler, ekonomi, borsa, sinema, gezi rehberi ve yemek tarifleri tek yerde.', en: 'Latest news, economy, stock market, cinema, travel guide and recipes in one place.', de: 'Aktuelle Nachrichten, Wirtschaft, Börse, Kino, Reiseführer und Rezepte an einem Ort.', fr: 'Actualités, économie, bourse, cinéma, guide de voyage et recettes au même endroit.', es: 'Noticias, economía, bolsa, cine, guía de viajes y recetas en un solo lugar.', it: 'Notizie, economia, borsa, cinema, guida di viaggio e ricette in un unico posto.', pt: 'Notícias, economia, bolsa, cinema, guia de viagem e receitas num só lugar.', ru: 'Свежие новости, экономика, биржа, кино, путеводитель и рецепты в одном месте.', ar: 'آخر الأخبار والاقتصاد والبورصة والسينما ودليل السفر ووصفات الطعام في مكان واحد.', az: 'Son xəbərlər, iqtisadiyyat, birja, kino, səyahət bələdçisi və yemək reseptləri bir yerdə.', zh: '最新新闻、经济、股市、电影、旅行指南和美食菜谱，一站汇集。', ja: '最新ニュース、経済、株式、映画、旅行ガイド、料理レシピをひとつに。', ko: '최신 뉴스, 경제, 증시, 영화, 여행 가이드, 요리 레시피를 한곳에서.', hi: 'ताज़ा ख़बरें, अर्थव्यवस्था, शेयर बाज़ार, सिनेमा, यात्रा गाइड और व्यंजन विधियाँ एक ही जगह।', id: 'Berita terkini, ekonomi, bursa, sinema, panduan wisata, dan resep dalam satu tempat.' } },
+    { id: 'ev_sepetmix', ev: true, durum: 'aktif', tur: 'metin', tema: 'acik', reklamveren: 'SepetMix',
+      logo: '/img/diger/sepetmix_yazi.png', baglanti: 'https://www.sepetmix.com/', utmKampanya: 'ev_sepetmix',
+      baslik: { tr: '200.000+ çeşit ürün', en: '200,000+ products', de: 'Über 200.000 Produkte', fr: 'Plus de 200 000 produits', es: 'Más de 200.000 productos', it: 'Oltre 200.000 prodotti', pt: 'Mais de 200.000 produtos', ru: 'Более 200 000 товаров', ar: 'أكثر من 200,000 منتج', az: '200.000+ çeşid məhsul', zh: '20 万余种商品', ja: '20万点以上の商品', ko: '20만 개 이상의 상품', hi: '2,00,000+ उत्पाद', id: '200.000+ produk' },
+      metin: { tr: 'Aradığınız her şey, en uygun fiyatlarla güvenli alışverişte.', en: 'Everything you need, at the best prices, with safe shopping.', de: 'Alles, was Sie suchen, zu besten Preisen und sicher einkaufen.', fr: 'Tout ce que vous cherchez, aux meilleurs prix, en toute sécurité.', es: 'Todo lo que buscas, al mejor precio y con compra segura.', it: 'Tutto ciò che cerchi, ai prezzi migliori e in sicurezza.', pt: 'Tudo o que você procura, pelos melhores preços e com compra segura.', ru: 'Всё нужное по лучшим ценам и с безопасной покупкой.', ar: 'كل ما تبحث عنه بأفضل الأسعار وتسوق آمن.', az: 'Axtardığınız hər şey, ən uyğun qiymətlərlə təhlükəsiz alış-verişdə.', zh: '所需一切，超值价格，安全购物。', ja: '欲しいものが、お得な価格で安心のお買い物。', ko: '찾는 모든 것을 최저가로, 안전하게.', hi: 'आपकी ज़रूरत की हर चीज़, बेहतरीन दाम पर, सुरक्षित ख़रीदारी के साथ।', id: 'Semua yang Anda cari, harga terbaik, belanja aman.' } },
+  ];
+  var EV_METIN = {
+    etiket: { tr: 'Sitelerimizden', en: 'Our other sites', de: 'Unsere Websites', fr: 'Nos autres sites', es: 'Nuestros sitios', it: 'I nostri siti', pt: 'Nossos sites', ru: 'Наши сайты', ar: 'مواقعنا الأخرى', az: 'Saytlarımızdan', zh: '我们的其他网站', ja: '姉妹サイト', ko: '자매 사이트', hi: 'हमारी अन्य साइटें', id: 'Situs kami lainnya' },
+    dugme: { tr: 'Siteyi ziyaret et', en: 'Visit site', de: 'Website besuchen', fr: 'Visiter le site', es: 'Visitar sitio', it: 'Visita il sito', pt: 'Visitar site', ru: 'Перейти на сайт', ar: 'زيارة الموقع', az: 'Sayta keçin', zh: '访问网站', ja: 'サイトを見る', ko: '사이트 방문', hi: 'साइट देखें', id: 'Kunjungi situs' },
+  };
+  function evSec(ayar) {
+    if (ayar.evReklam === false || MOD_DEMO || MOD_TASLAK) return null;
+    var oran = ayar.evReklamOrani == null ? 0.35 : Number(ayar.evReklamOrani);
+    if (!MOD_ALANLAR && !(Math.random() < oran)) return null;
+    // Sırayla dönsün: bu oturumda en son gösterilmeyeni seç.
+    var sira = (oturum.ev = ((oturum.ev || 0) + 1) % EV_REKLAMLARI.length);
+    oturumYaz();
+    var e = EV_REKLAMLARI[sira];
+    var y = function (o) { return (o && (o[dil] || o.en)) || ''; };
+    return { id: e.id, durum: e.durum, tur: e.tur, tema: e.tema, reklamveren: e.reklamveren, logo: e.logo, baglanti: e.baglanti,
+      utmKampanya: e.utmKampanya, baslik: y(e.baslik), metin: y(e.metin), dugme: y(EV_METIN.dugme), ev: true };
+  }
+
   function calistir(veri) {
     veri = veri || {};
     var ayar = veri.ayarlar || {};
@@ -448,6 +480,7 @@
     });
     if (ayar.kapali && !MOD_ALANLAR) { Object.keys(konumlar).forEach(function (id) { if (konumlar[id].className === 'nr-bant') konumlar[id].remove(); }); return; }
     var herhangi = false;
+    var evGosterildi = false;
 
     sayfaAlanlari.concat(ozelAlanlar).forEach(function (alan) {
       var aa = alanAyar[alan.id] || {};
@@ -464,13 +497,19 @@
         return true;
       }) : [];
       var k = sec(adaylar, kullanilan);
+      var evAyar = ayar;
+      if (!k && acik && alan.konum === 'alt' && !evGosterildi) {
+        k = evSec(ayar);
+        if (k) { evGosterildi = true; evAyar = Object.assign({}, ayar, { etiket: EV_METIN.etiket }); }
+      }
       var bos = aa.bos || (VARSAYILAN_DAVET[alan.id] && !veri.alanlar ? 'davet' : (ayar.bosAlan || 'gizle'));
       if (alan.sayfa === '*' && bos === 'davet') bos = 'gizle';
       var icerik = null;
       if (k) {
         kullanilan[k.id] = 1;
         var surum = k.gorselB && k.tur === 'gorsel' ? (Math.random() < 0.5 ? 'a' : 'b') : 'a';
-        icerik = kreatif(k, alan, ayar, surum);
+        icerik = kreatif(k, alan, evAyar, surum);
+        if (k.ev) icerik.classList.add('nr-ev');
         izle(icerik, k, alan, surum);
       } else if (acik && bos === 'davet') {
         icerik = davet(alan, ayar);
