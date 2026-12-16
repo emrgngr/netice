@@ -4,7 +4,7 @@ Animasyonla aynı zaman çizelgesi (SplashBeat): şerit notaları note(i) =
 0,508 + 0,223·i − 0,04 sn, vuruş 2,36 sn. Hepsi sentezlenir (telifsiz).
 
   python3 tool/kolluk/melodi.py <çıktı klasörü>
-  → kolluk_gorev.wav, kolluk_operasyon.wav (ffmpeg ile mp3'e çevrilir)
+  → kolluk_toren.wav, kolluk_gorev.wav, kolluk_operasyon.wav (ffmpeg ile mp3'e çevrilir)
 """
 import sys
 import wave
@@ -237,8 +237,72 @@ def operasyon(path):
     m.yaz(path)
 
 
+def gong(dur=3.0, amp=0.35, f=55.0):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for k, (r, d) in enumerate([(1, 2.2), (1.47, 1.6), (2.09, 1.3), (2.56, 1.0), (3.12, 0.8), (4.03, 0.6), (5.4, 0.4)]):
+        out += np.sin(2 * np.pi * f * r * t + k) * np.exp(-t / d) / (1 + k * 0.5)
+    return amp * out * np.minimum(1, t / 0.08)
+
+
+def pad(f, dur, a=0.5, amp=1.0):
+    """Koyu yaylı/koro dokusu: yavaş atak, az üst harmonik."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for dc in (-9, -3, 4, 10):
+        ff = f * 2 ** (dc / 1200)
+        for k in range(1, 9):
+            out += (1 / k**1.6) * np.sin(2 * np.pi * ff * k * t + dc + k)
+    e = np.minimum(1, t / a) * np.clip((dur - t) / 0.4, 0, 1)
+    return amp * out / 4 * e
+
+
+def toren(path):
+    """Tören: ağır ve resmî. Koyu bakır üflemeliler, derin timpani, gong;
+    re minör → si bemol → la → re majör (tören finali)."""
+    m = Mix()
+    D = 50  # re2 bölgesi: ağır, derin
+    # Şeritler: üç ağır timpani vuruşu, her biri bir öncekinden güçlü.
+    for i in range(3):
+        g = 0.55 + 0.2 * i
+        m.add(note(i), timpani(hz(D - 12 + [0, 0, 7][i]), 1.0, 0.9 * g))
+        m.add(note(i), kick(0.4, 0.5 * g))
+    # Re minör: alçak bakır ve koyu yaylılar, yavaşça büyür.
+    m.add(note(0), pad(hz(D - 12), HIT - note(0) + 0.1, a=0.8, amp=0.32), 0)
+    m.chord(note(0), [D, D + 3, D + 7], note(4) - note(0) + 0.05, gain=0.1, bright=0.35, a=0.18, d=1.2, sus=0.7)
+    # Kare: si bemol majör; borular üstte fa.
+    m.add(note(4), timpani(hz(D - 14), 1.2, 0.9))
+    m.add(note(4), gong(1.6, 0.12, 46))
+    m.chord(note(4), [D - 4, D + 2, D + 5, D + 10], 0.55, gain=0.11, bright=0.45, a=0.08, d=1.0, sus=0.7)
+    m.add(note(4), brass(hz(D + 15), 0.55, bright=0.55, det=(-5, 5), a=0.07, d=1.0, sus=0.7), 0.15, 0.1)
+    # La majör (yeden); timpani tremolosu ile vuruşa doğru gerilim.
+    la = note(4) + 0.5
+    m.chord(la, [D - 5, D + 1, D + 4, D + 7], HIT - la + 0.02, gain=0.12, bright=0.5, a=0.08, d=1.0, sus=0.75)
+    m.add(la, brass(hz(D + 14), HIT - la + 0.02, bright=0.6, det=(-5, 5), a=0.07, d=1.0, sus=0.8), 0.15, 0.11)
+    t = la
+    k = 0
+    while t < HIT - 0.02:
+        kk = (t - la) / (HIT - la)
+        m.add(t, timpani(hz(D - 17), 0.25, 0.15 + 0.55 * kk), 0.2 if k % 2 else -0.2)
+        t += 0.06
+        k += 1
+    # Final: re majör; tam bakır, büyük davul, gong; uzun ve ağır sönüş.
+    m.add(HIT, kick(0.7, 1.3))
+    m.add(HIT, timpani(hz(D - 12), 2.0, 1.1))
+    m.add(HIT, gong(2.0, 0.3, 41))
+    m.add(HIT, crash(2.0, 0.06))
+    m.chord(HIT, [D - 12, D - 5, D, D + 4, D + 7, D + 12], 2.0, gain=0.13, bright=0.6, a=0.05, d=1.6, sus=0.45)
+    m.add(HIT, brass(hz(D + 16), 2.0, bright=0.7, det=(-6, 0, 6), a=0.05, d=1.4, sus=0.4), 0.1, 0.13)
+    m.add(HIT, pad(hz(D - 12), 2.0, a=0.05, amp=0.4))
+    m.reverb(0.3, 2.2)
+    m.yaz(path)
+
+
 if __name__ == '__main__':
     out = Path(sys.argv[1] if len(sys.argv) > 1 else '.')
     out.mkdir(parents=True, exist_ok=True)
+    toren(out / 'kolluk_toren.wav')
     gorev(out / 'kolluk_gorev.wav')
     operasyon(out / 'kolluk_operasyon.wav')
