@@ -29,10 +29,19 @@
   function menuOlc() {
     if (!navWrap || !menu) return;
     if (nav) kok.style.setProperty('--nav-h', nav.getBoundingClientRect().height + 'px');
+    // Dar ekranda (telefon) her zaman çekmece: sınıfı hiç kaldırma. Kaldırıp geri eklemek
+    // kapalı çekmecenin kayarak görünmesine ve sayfanın kaymasına yol açıyordu (2026-12-16).
+    if (window.innerWidth <= 1060) {
+      kok.classList.add('nav-cekmece');
+      if (nav) kok.style.setProperty('--nav-h', nav.getBoundingClientRect().height + 'px');
+      return;
+    }
     var onceki = kok.classList.contains('nav-cekmece');
+    // Ölçüm sırasında geçiş efektleri çalışmasın (çekmece görünüp kaybolmasın).
+    kok.classList.add('nav-olcum');
     kok.classList.remove('nav-cekmece');
-    var dar = window.innerWidth <= 1060;
-    if (!dar) {
+    var dar = false;
+    {
       // Masaüstü: uzun dillerde menü sığmıyorsa çekmeceye geç (logo hiç sıkışmasın).
       var sigmiyor = navWrap.scrollWidth > navWrap.clientWidth + 1;
       var logo = navWrap.querySelector('.brand img.logo');
@@ -49,9 +58,19 @@
     if (dar) kok.classList.add('nav-cekmece');
     else if (onceki) cekmeceKapat();
     if (nav) kok.style.setProperty('--nav-h', nav.getBoundingClientRect().height + 'px');
+    requestAnimationFrame(function () { kok.classList.remove('nav-olcum'); });
   }
   menuOlc();
-  window.addEventListener('resize', menuOlc);
+  // Telefonda adres çubuğu gizlenip açıldıkça yalnız yükseklik değişir: o zaman yeniden ölçme.
+  var sonGen = window.innerWidth;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth === sonGen) {
+      if (nav && kok.classList.contains('nav-cekmece')) kok.style.setProperty('--nav-h', nav.getBoundingClientRect().height + 'px');
+      return;
+    }
+    sonGen = window.innerWidth;
+    menuOlc();
+  });
   window.addEventListener('load', menuOlc);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(menuOlc);
   if (btn && menu) {
