@@ -381,6 +381,8 @@ class RenkPlakaCizer extends CustomPainter {
     final rnd = math.Random(tohum);
     final R = size.shortestSide / 2;
     final mer = Offset(size.width / 2, size.height / 2);
+    // Basılı plaka gibi açık zemin: gece modunda da sayı koyu boşluklarda kaybolmaz.
+    canvas.drawCircle(mer, R, Paint()..color = const Color(0xFFF6F1E4));
     final iz = _izgara;
     final sut = iz[0].length;
     // Sayının kapladığı kutu: yükseklik çapın %56'sı, en orantılı.
